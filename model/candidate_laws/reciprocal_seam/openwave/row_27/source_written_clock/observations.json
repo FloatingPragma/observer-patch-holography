@@ -3,264 +3,9 @@
  "probability_allowance": 0.0002,
  "cohorts": [
   {
-   "id": "042645c99fe2",
-   "cohort": "4c6e7e7c0d11",
+   "id": "072a1a259113",
+   "cohort": "e453c75b5623",
    "owner": 66,
-   "role": "calibration",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.5262613963511533,
-    "phase": 0.26313055883139475,
-    "phase_y": 0.06045113252089032
-   }
-  },
-  {
-   "id": "07b55a7fc918",
-   "cohort": "4c6e7e7c0d11",
-   "owner": 1,
-   "role": "calibration",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.5262613963511533,
-    "phase": 0.26313055883139475,
-    "phase_y": 0.06045113252089032
-   }
-  },
-  {
-   "id": "0e463bbf4690",
-   "cohort": "2704f017881d",
-   "owner": 66,
-   "role": "held_short",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.7506458688220591,
-    "phase": 0.45844097049072663,
-    "phase_y": 0.06936152574497051
-   }
-  },
-  {
-   "id": "0f04008bac13",
-   "cohort": "73627ed17d97",
-   "owner": 66,
-   "role": "held_long",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.7043427953738068,
-    "phase": 0.05651269836611211,
-    "phase_y": 0.6075315547563449
-   }
-  },
-  {
-   "id": "0f25c4be34f5",
-   "cohort": "4e7e8b65a6f9",
-   "owner": 66,
-   "role": "zero",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 1,
-    "phase": 0.5,
-    "phase_y": 0.5
-   }
-  },
-  {
-   "id": "128177958732",
-   "cohort": "192fb3817a23",
-   "owner": 66,
-   "role": "held_long",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.45901859580024285,
-    "phase": 0.9508184967755938,
-    "phase_y": 0.2876719343215365
-   }
-  },
-  {
-   "id": "128ba1a9d62a",
-   "cohort": "4e7e8b65a6f9",
-   "owner": 1,
-   "role": "held_long",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.4590185958002696,
-    "phase": 0.049181503224325185,
-    "phase_y": 0.28767193432155863
-   }
-  },
-  {
-   "id": "17895e76f6c5",
-   "cohort": "99f6daf2f37d",
-   "owner": 66,
-   "role": "calibration",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.526261396351142,
-    "phase": 0.7368694411685203,
-    "phase_y": 0.06045113252087517
-   }
-  },
-  {
-   "id": "183c77d6432c",
-   "cohort": "73627ed17d97",
-   "owner": 66,
-   "role": "calibration",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.6996325062548671,
-    "phase": 0.04944778753867082,
-    "phase_y": 0.415444891978051
-   }
-  },
-  {
-   "id": "1942befd3df5",
-   "cohort": "bf753752b685",
-   "owner": 66,
-   "role": "zero",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 1,
-    "phase": 0.5,
-    "phase_y": 0.5
-   }
-  },
-  {
-   "id": "19c3f79c16cb",
-   "cohort": "433a11b5b805",
-   "owner": 1,
-   "role": "held_short",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.7557651196562846,
-    "phase": 0.3778825278999099,
-    "phase_y": 0.08808796257562075
-   }
-  },
-  {
-   "id": "1b8b291d396a",
-   "cohort": "bf753752b685",
-   "owner": 66,
-   "role": "calibration",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.5262613963511533,
-    "phase": 0.26313055883139475,
-    "phase_y": 0.06045113252089032
-   }
-  },
-  {
-   "id": "22807ca31b0c",
-   "cohort": "73627ed17d97",
-   "owner": 66,
-   "role": "zero",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 1,
-    "phase": 0.5,
-    "phase_y": 0.5
-   }
-  },
-  {
-   "id": "2537c432a918",
-   "cohort": "bf753752b685",
-   "owner": 1,
-   "role": "held_long",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.3661371725791981,
-    "phase": 0.18306829497285743,
-    "phase_y": 0.13718456788125621
-   }
-  },
-  {
-   "id": "2a41ccde3c01",
-   "cohort": "4e7e8b65a6f9",
-   "owner": 66,
-   "role": "calibration",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.5702490138817774,
-    "phase": 0.14187384271322473,
-    "phase_y": 0.1582241501866251
-   }
-  },
-  {
-   "id": "2a538c34c084",
-   "cohort": "2704f017881d",
-   "owner": 1,
-   "role": "held_short",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.7506458688220591,
-    "phase": 0.45844097049072663,
-    "phase_y": 0.06936152574497051
-   }
-  },
-  {
-   "id": "2bf05631db50",
-   "cohort": "d76678d13e19",
-   "owner": 66,
-   "role": "held_long",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.8194875879350029,
-    "phase": 0.16905901184551406,
-    "phase_y": 0.6959738337503948
-   }
-  },
-  {
-   "id": "2e7b71ef8861",
-   "cohort": "2704f017881d",
-   "owner": 1,
    "role": "calibration",
    "initial": {
     "flux": 1,
@@ -273,83 +18,8 @@
    }
   },
   {
-   "id": "32b533407005",
-   "cohort": "2704f017881d",
-   "owner": 1,
-   "role": "zero",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 1,
-    "phase": 0.5,
-    "phase_y": 0.5
-   }
-  },
-  {
-   "id": "342ab0c918fe",
-   "cohort": "99f6daf2f37d",
-   "owner": 1,
-   "role": "held_long",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.36613717257918565,
-    "phase": 0.8169317050270696,
-    "phase_y": 0.13718456788124161
-   }
-  },
-  {
-   "id": "3b6bb579f122",
-   "cohort": "4e7e8b65a6f9",
-   "owner": 1,
-   "role": "calibration",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.5702490138817774,
-    "phase": 0.14187384271322473,
-    "phase_y": 0.1582241501866251
-   }
-  },
-  {
-   "id": "3c047222a7cf",
-   "cohort": "4c6e7e7c0d11",
-   "owner": 1,
-   "role": "zero",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 1,
-    "phase": 0.5,
-    "phase_y": 0.5
-   }
-  },
-  {
-   "id": "3d21a069e43b",
-   "cohort": "99f6daf2f37d",
-   "owner": 66,
-   "role": "held_short",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.7557651196562991,
-    "phase": 0.622117472100192,
-    "phase_y": 0.08808796257563331
-   }
-  },
-  {
-   "id": "3d43348a5b19",
-   "cohort": "5c90102b6ef0",
+   "id": "0e47b14b9a67",
+   "cohort": "e453c75b5623",
    "owner": 66,
    "role": "held_long",
    "initial": {
@@ -363,428 +33,8 @@
    }
   },
   {
-   "id": "3df7c62c47dd",
-   "cohort": "433a11b5b805",
-   "owner": 66,
-   "role": "zero",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 1,
-    "phase": 0.5,
-    "phase_y": 0.5
-   }
-  },
-  {
-   "id": "41dcb78267c0",
-   "cohort": "bf753752b685",
-   "owner": 1,
-   "role": "held_short",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.7557651196562846,
-    "phase": 0.3778825278999099,
-    "phase_y": 0.08808796257562075
-   }
-  },
-  {
-   "id": "4242ca9f7188",
-   "cohort": "bf753752b685",
-   "owner": 66,
-   "role": "held_long",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.3661371725791981,
-    "phase": 0.18306829497285743,
-    "phase_y": 0.13718456788125621
-   }
-  },
-  {
-   "id": "4837bf89a61c",
-   "cohort": "192fb3817a23",
-   "owner": 66,
-   "role": "calibration",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.5702490138817611,
-    "phase": 0.8581261572866745,
-    "phase_y": 0.15822415018660227
-   }
-  },
-  {
-   "id": "4f118d7411d1",
-   "cohort": "99f6daf2f37d",
-   "owner": 1,
-   "role": "calibration",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.526261396351142,
-    "phase": 0.7368694411685203,
-    "phase_y": 0.06045113252087517
-   }
-  },
-  {
-   "id": "50034d7b9911",
-   "cohort": "433a11b5b805",
-   "owner": 1,
-   "role": "held_long",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.3661371725791981,
-    "phase": 0.18306829497285743,
-    "phase_y": 0.13718456788125621
-   }
-  },
-  {
-   "id": "51f5eab7c2c0",
-   "cohort": "f5b9fba938fb",
-   "owner": 66,
-   "role": "held_long",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.3661371725791981,
-    "phase": 0.18306829497285743,
-    "phase_y": 0.13718456788125621
-   }
-  },
-  {
-   "id": "53b08b19c6f8",
-   "cohort": "73627ed17d97",
-   "owner": 1,
-   "role": "zero",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 1,
-    "phase": 0.5,
-    "phase_y": 0.5
-   }
-  },
-  {
-   "id": "543575eb0d9e",
-   "cohort": "d76678d13e19",
-   "owner": 1,
-   "role": "held_long",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.8194875879350029,
-    "phase": 0.16905901184551406,
-    "phase_y": 0.6959738337503948
-   }
-  },
-  {
-   "id": "54a1db2bef5d",
-   "cohort": "192fb3817a23",
-   "owner": 1,
-   "role": "held_short",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.7657526951282488,
-    "phase": 0.6952061686754754,
-    "phase_y": 0.12414090839363003
-   }
-  },
-  {
-   "id": "5985c6b97a7f",
-   "cohort": "4e7e8b65a6f9",
-   "owner": 66,
-   "role": "held_short",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.7657526951282388,
-    "phase": 0.30479383132464033,
-    "phase_y": 0.12414090839361128
-   }
-  },
-  {
-   "id": "59a2dd91aa75",
-   "cohort": "4c6e7e7c0d11",
-   "owner": 66,
-   "role": "held_long",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.3661371725791981,
-    "phase": 0.18306829497285743,
-    "phase_y": 0.13718456788125621
-   }
-  },
-  {
-   "id": "59bb56fe9a65",
-   "cohort": "2704f017881d",
-   "owner": 66,
-   "role": "calibration",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.5029735674280839,
-    "phase": 0.41716222694556143,
-    "phase_y": 0.0069188086611519095
-   }
-  },
-  {
-   "id": "5db03e935d16",
-   "cohort": "a8f93e40f83f",
-   "owner": 1,
-   "role": "zero",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 1,
-    "phase": 0.5,
-    "phase_y": 0.5
-   }
-  },
-  {
-   "id": "5f0777371a33",
-   "cohort": "a8f93e40f83f",
-   "owner": 1,
-   "role": "held_long",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.3661371725791981,
-    "phase": 0.18306829497285743,
-    "phase_y": 0.13718456788125621
-   }
-  },
-  {
-   "id": "5fc8f881015e",
-   "cohort": "192fb3817a23",
-   "owner": 1,
-   "role": "zero",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 1,
-    "phase": 0.5,
-    "phase_y": 0.5
-   }
-  },
-  {
-   "id": "65bd351f0ce7",
-   "cohort": "a8f93e40f83f",
-   "owner": 66,
-   "role": "calibration",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.5262613963511533,
-    "phase": 0.26313055883139475,
-    "phase_y": 0.06045113252089032
-   }
-  },
-  {
-   "id": "6648ffcfc7c4",
-   "cohort": "433a11b5b805",
-   "owner": 1,
-   "role": "calibration",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.5262613963511533,
-    "phase": 0.26313055883139475,
-    "phase_y": 0.06045113252089032
-   }
-  },
-  {
-   "id": "68f15b01db05",
-   "cohort": "f5b9fba938fb",
-   "owner": 66,
-   "role": "held_short",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.7557651196562846,
-    "phase": 0.3778825278999099,
-    "phase_y": 0.08808796257562075
-   }
-  },
-  {
-   "id": "7a7320097abd",
-   "cohort": "4c6e7e7c0d11",
-   "owner": 66,
-   "role": "held_short",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.7557651196562846,
-    "phase": 0.3778825278999099,
-    "phase_y": 0.08808796257562075
-   }
-  },
-  {
-   "id": "7ecc32f78f4b",
-   "cohort": "5c90102b6ef0",
-   "owner": 1,
-   "role": "zero",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 1,
-    "phase": 0.5,
-    "phase_y": 0.5
-   }
-  },
-  {
-   "id": "7f8f7d4bb618",
-   "cohort": "bf753752b685",
-   "owner": 1,
-   "role": "calibration",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.5262613963511533,
-    "phase": 0.26313055883139475,
-    "phase_y": 0.06045113252089032
-   }
-  },
-  {
-   "id": "80fa1914a7d3",
-   "cohort": "f5b9fba938fb",
-   "owner": 1,
-   "role": "held_long",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.3661371725791981,
-    "phase": 0.18306829497285743,
-    "phase_y": 0.13718456788125621
-   }
-  },
-  {
-   "id": "80ffb506f51f",
-   "cohort": "192fb3817a23",
-   "owner": 1,
-   "role": "calibration",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.5702490138817611,
-    "phase": 0.8581261572866745,
-    "phase_y": 0.15822415018660227
-   }
-  },
-  {
-   "id": "81e0c92d7cd8",
-   "cohort": "d76678d13e19",
-   "owner": 1,
-   "role": "zero",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 1,
-    "phase": 0.5,
-    "phase_y": 0.5
-   }
-  },
-  {
-   "id": "876bc3a43213",
-   "cohort": "f5b9fba938fb",
-   "owner": 1,
-   "role": "calibration",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.5262613963511533,
-    "phase": 0.26313055883139475,
-    "phase_y": 0.06045113252089032
-   }
-  },
-  {
-   "id": "89c8ac92640b",
-   "cohort": "433a11b5b805",
-   "owner": 66,
-   "role": "calibration",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.5262613963511533,
-    "phase": 0.26313055883139475,
-    "phase_y": 0.06045113252089032
-   }
-  },
-  {
-   "id": "8a49b75d7fc8",
-   "cohort": "73627ed17d97",
-   "owner": 66,
-   "role": "held_short",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.7981879834909141,
-    "phase": 0.19728168502962173,
-    "phase_y": 0.2364747672743106
-   }
-  },
-  {
-   "id": "8c063cc24aae",
-   "cohort": "d76678d13e19",
+   "id": "0f1cfc5307a2",
+   "cohort": "81886207697e",
    "owner": 66,
    "role": "held_short",
    "initial": {
@@ -798,8 +48,38 @@
    }
   },
   {
-   "id": "8c2b2b1cb4d2",
-   "cohort": "4c6e7e7c0d11",
+   "id": "116909b6400e",
+   "cohort": "01ec5051859e",
+   "owner": 1,
+   "role": "calibration",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.5702490138817774,
+    "phase": 0.14187384271322473,
+    "phase_y": 0.1582241501866251
+   }
+  },
+  {
+   "id": "1459ca58e95f",
+   "cohort": "01ec5051859e",
+   "owner": 1,
+   "role": "held_long",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.4590185958002696,
+    "phase": 0.049181503224325185,
+    "phase_y": 0.28767193432155863
+   }
+  },
+  {
+   "id": "16b91a70a512",
+   "cohort": "e9b769cc0817",
    "owner": 66,
    "role": "zero",
    "initial": {
@@ -813,23 +93,8 @@
    }
   },
   {
-   "id": "8c72474fb90d",
-   "cohort": "d76678d13e19",
-   "owner": 66,
-   "role": "calibration",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.7718034190824903,
-    "phase": 0.08163833463324546,
-    "phase_y": 0.5331122081202232
-   }
-  },
-  {
-   "id": "8feec9281f5f",
-   "cohort": "a8f93e40f83f",
+   "id": "1a3d208eff39",
+   "cohort": "ef43e7d42f6e",
    "owner": 1,
    "role": "calibration",
    "initial": {
@@ -843,69 +108,9 @@
    }
   },
   {
-   "id": "93ef9d714345",
-   "cohort": "73627ed17d97",
+   "id": "1ccd806cce53",
+   "cohort": "752647ffec9b",
    "owner": 1,
-   "role": "held_long",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.7043427953738068,
-    "phase": 0.05651269836611211,
-    "phase_y": 0.6075315547563449
-   }
-  },
-  {
-   "id": "961ab6380653",
-   "cohort": "5c90102b6ef0",
-   "owner": 66,
-   "role": "held_short",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.7506458688220591,
-    "phase": 0.45844097049072663,
-    "phase_y": 0.06936152574497051
-   }
-  },
-  {
-   "id": "962cde1c2f96",
-   "cohort": "192fb3817a23",
-   "owner": 66,
-   "role": "held_short",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.7657526951282488,
-    "phase": 0.6952061686754754,
-    "phase_y": 0.12414090839363003
-   }
-  },
-  {
-   "id": "9676ce8ddaa8",
-   "cohort": "d76678d13e19",
-   "owner": 66,
-   "role": "zero",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 1,
-    "phase": 0.5,
-    "phase_y": 0.5
-   }
-  },
-  {
-   "id": "a10a4ce1305a",
-   "cohort": "2704f017881d",
-   "owner": 66,
    "role": "held_long",
    "initial": {
     "flux": 1,
@@ -918,9 +123,54 @@
    }
   },
   {
-   "id": "a1181c2ab822",
-   "cohort": "4e7e8b65a6f9",
+   "id": "1d309dae6ad3",
+   "cohort": "b23c9f6423cb",
+   "owner": 66,
+   "role": "calibration",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.526261396351142,
+    "phase": 0.7368694411685203,
+    "phase_y": 0.06045113252087517
+   }
+  },
+  {
+   "id": "1f759de809a2",
+   "cohort": "7d03d0a6e0f0",
+   "owner": 66,
+   "role": "calibration",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.5262613963511533,
+    "phase": 0.26313055883139475,
+    "phase_y": 0.06045113252089032
+   }
+  },
+  {
+   "id": "2015bb2c6098",
+   "cohort": "81886207697e",
    "owner": 1,
+   "role": "held_long",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.8194875879350029,
+    "phase": 0.16905901184551406,
+    "phase_y": 0.6959738337503948
+   }
+  },
+  {
+   "id": "20d3071a22b5",
+   "cohort": "01ec5051859e",
+   "owner": 66,
    "role": "held_short",
    "initial": {
     "flux": 1,
@@ -933,24 +183,9 @@
    }
   },
   {
-   "id": "a87c2c47b9d9",
-   "cohort": "73627ed17d97",
-   "owner": 1,
-   "role": "calibration",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.6996325062548671,
-    "phase": 0.04944778753867082,
-    "phase_y": 0.415444891978051
-   }
-  },
-  {
-   "id": "aaa7ba986150",
-   "cohort": "99f6daf2f37d",
-   "owner": 1,
+   "id": "246652a2c707",
+   "cohort": "01ec5051859e",
+   "owner": 66,
    "role": "zero",
    "initial": {
     "flux": 1,
@@ -963,8 +198,53 @@
    }
   },
   {
-   "id": "ab2ad259c34f",
-   "cohort": "f5b9fba938fb",
+   "id": "2530505b7156",
+   "cohort": "b23c9f6423cb",
+   "owner": 1,
+   "role": "calibration",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.526261396351142,
+    "phase": 0.7368694411685203,
+    "phase_y": 0.06045113252087517
+   }
+  },
+  {
+   "id": "2599c3791a4b",
+   "cohort": "e9b769cc0817",
+   "owner": 1,
+   "role": "held_long",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.3661371725791981,
+    "phase": 0.18306829497285743,
+    "phase_y": 0.13718456788125621
+   }
+  },
+  {
+   "id": "27b6a6101a7c",
+   "cohort": "81886207697e",
+   "owner": 66,
+   "role": "zero",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 1,
+    "phase": 0.5,
+    "phase_y": 0.5
+   }
+  },
+  {
+   "id": "27c9f9f600e0",
+   "cohort": "ef43e7d42f6e",
    "owner": 1,
    "role": "held_short",
    "initial": {
@@ -978,23 +258,8 @@
    }
   },
   {
-   "id": "abce3976d3ea",
-   "cohort": "f5b9fba938fb",
-   "owner": 1,
-   "role": "zero",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 1,
-    "phase": 0.5,
-    "phase_y": 0.5
-   }
-  },
-  {
-   "id": "b06e4dc0aae4",
-   "cohort": "5c90102b6ef0",
+   "id": "2ee8b0bcb660",
+   "cohort": "752647ffec9b",
    "owner": 1,
    "role": "held_short",
    "initial": {
@@ -1008,233 +273,8 @@
    }
   },
   {
-   "id": "b237d54971e1",
-   "cohort": "2704f017881d",
-   "owner": 1,
-   "role": "held_long",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.3152399741544603,
-    "phase": 0.38587325520521265,
-    "phase_y": 0.04962369181749193
-   }
-  },
-  {
-   "id": "b2a67063e999",
-   "cohort": "4e7e8b65a6f9",
-   "owner": 1,
-   "role": "zero",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 1,
-    "phase": 0.5,
-    "phase_y": 0.5
-   }
-  },
-  {
-   "id": "b3640dc10be3",
-   "cohort": "d76678d13e19",
-   "owner": 1,
-   "role": "calibration",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.7718034190824903,
-    "phase": 0.08163833463324546,
-    "phase_y": 0.5331122081202232
-   }
-  },
-  {
-   "id": "ba11551b5801",
-   "cohort": "73627ed17d97",
-   "owner": 1,
-   "role": "held_short",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.7981879834909141,
-    "phase": 0.19728168502962173,
-    "phase_y": 0.2364747672743106
-   }
-  },
-  {
-   "id": "bcd049c7143d",
-   "cohort": "99f6daf2f37d",
-   "owner": 66,
-   "role": "zero",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 1,
-    "phase": 0.5,
-    "phase_y": 0.5
-   }
-  },
-  {
-   "id": "c102ed1ece9d",
-   "cohort": "4c6e7e7c0d11",
-   "owner": 1,
-   "role": "held_long",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.3661371725791981,
-    "phase": 0.18306829497285743,
-    "phase_y": 0.13718456788125621
-   }
-  },
-  {
-   "id": "c3a3e98d0b37",
-   "cohort": "99f6daf2f37d",
-   "owner": 1,
-   "role": "held_short",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.7557651196562991,
-    "phase": 0.622117472100192,
-    "phase_y": 0.08808796257563331
-   }
-  },
-  {
-   "id": "c41353c3992b",
-   "cohort": "a8f93e40f83f",
-   "owner": 66,
-   "role": "zero",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 1,
-    "phase": 0.5,
-    "phase_y": 0.5
-   }
-  },
-  {
-   "id": "c8ca5d5facf9",
-   "cohort": "2704f017881d",
-   "owner": 66,
-   "role": "zero",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 1,
-    "phase": 0.5,
-    "phase_y": 0.5
-   }
-  },
-  {
-   "id": "cdd7cff7deb9",
-   "cohort": "a8f93e40f83f",
-   "owner": 66,
-   "role": "held_long",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.3661371725791981,
-    "phase": 0.18306829497285743,
-    "phase_y": 0.13718456788125621
-   }
-  },
-  {
-   "id": "d470928c8f39",
-   "cohort": "433a11b5b805",
-   "owner": 66,
-   "role": "held_long",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.3661371725791981,
-    "phase": 0.18306829497285743,
-    "phase_y": 0.13718456788125621
-   }
-  },
-  {
-   "id": "d55521dcbe41",
-   "cohort": "a8f93e40f83f",
-   "owner": 1,
-   "role": "held_short",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.7557651196562846,
-    "phase": 0.3778825278999099,
-    "phase_y": 0.08808796257562075
-   }
-  },
-  {
-   "id": "e015d59e9dd1",
-   "cohort": "192fb3817a23",
-   "owner": 66,
-   "role": "zero",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 1,
-    "phase": 0.5,
-    "phase_y": 0.5
-   }
-  },
-  {
-   "id": "e2d52680b7ea",
-   "cohort": "f5b9fba938fb",
-   "owner": 66,
-   "role": "zero",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 1,
-    "phase": 0.5,
-    "phase_y": 0.5
-   }
-  },
-  {
-   "id": "e3a9eaacbaad",
-   "cohort": "5c90102b6ef0",
-   "owner": 1,
-   "role": "held_long",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.3152399741544603,
-    "phase": 0.38587325520521265,
-    "phase_y": 0.04962369181749193
-   }
-  },
-  {
-   "id": "e767e2ad8bf6",
-   "cohort": "d76678d13e19",
+   "id": "3052d121ef19",
+   "cohort": "81886207697e",
    "owner": 1,
    "role": "held_short",
    "initial": {
@@ -1248,8 +288,8 @@
    }
   },
   {
-   "id": "e8eb87b0fade",
-   "cohort": "a8f93e40f83f",
+   "id": "30f2b4f153bb",
+   "cohort": "ef43e7d42f6e",
    "owner": 66,
    "role": "held_short",
    "initial": {
@@ -1263,38 +303,8 @@
    }
   },
   {
-   "id": "ea85f5a79e74",
-   "cohort": "bf753752b685",
-   "owner": 1,
-   "role": "zero",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 1,
-    "phase": 0.5,
-    "phase_y": 0.5
-   }
-  },
-  {
-   "id": "ec55435a9bb0",
-   "cohort": "5c90102b6ef0",
-   "owner": 66,
-   "role": "zero",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 1,
-    "phase": 0.5,
-    "phase_y": 0.5
-   }
-  },
-  {
-   "id": "ee33c0b5a0b6",
-   "cohort": "5c90102b6ef0",
+   "id": "346ba3ad3969",
+   "cohort": "752647ffec9b",
    "owner": 1,
    "role": "calibration",
    "initial": {
@@ -1308,9 +318,99 @@
    }
   },
   {
-   "id": "ee93ffed38fd",
-   "cohort": "f5b9fba938fb",
+   "id": "36a344f159da",
+   "cohort": "81886207697e",
+   "owner": 1,
+   "role": "zero",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 1,
+    "phase": 0.5,
+    "phase_y": 0.5
+   }
+  },
+  {
+   "id": "3ad39cc13767",
+   "cohort": "752647ffec9b",
+   "owner": 1,
+   "role": "zero",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 1,
+    "phase": 0.5,
+    "phase_y": 0.5
+   }
+  },
+  {
+   "id": "3d7a11cb412f",
+   "cohort": "e3b51a2c0bbd",
+   "owner": 1,
+   "role": "held_long",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.3661371725791981,
+    "phase": 0.18306829497285743,
+    "phase_y": 0.13718456788125621
+   }
+  },
+  {
+   "id": "3db26659be64",
+   "cohort": "7d03d0a6e0f0",
+   "owner": 1,
+   "role": "held_long",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.3661371725791981,
+    "phase": 0.18306829497285743,
+    "phase_y": 0.13718456788125621
+   }
+  },
+  {
+   "id": "411efbb56941",
+   "cohort": "0c8cc7712ed4",
    "owner": 66,
+   "role": "zero",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 1,
+    "phase": 0.5,
+    "phase_y": 0.5
+   }
+  },
+  {
+   "id": "44cb3741aba8",
+   "cohort": "752647ffec9b",
+   "owner": 66,
+   "role": "held_long",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.3152399741544603,
+    "phase": 0.38587325520521265,
+    "phase_y": 0.04962369181749193
+   }
+  },
+  {
+   "id": "48924f7dff2f",
+   "cohort": "e9b769cc0817",
+   "owner": 1,
    "role": "calibration",
    "initial": {
     "flux": 1,
@@ -1323,8 +423,263 @@
    }
   },
   {
-   "id": "eefd47434b8d",
-   "cohort": "bf753752b685",
+   "id": "49b0db53a9ed",
+   "cohort": "752647ffec9b",
+   "owner": 66,
+   "role": "calibration",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.5029735674280839,
+    "phase": 0.41716222694556143,
+    "phase_y": 0.0069188086611519095
+   }
+  },
+  {
+   "id": "4a73c3338d26",
+   "cohort": "b549a5d624d1",
+   "owner": 66,
+   "role": "zero",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 1,
+    "phase": 0.5,
+    "phase_y": 0.5
+   }
+  },
+  {
+   "id": "4e97da0f703d",
+   "cohort": "bfac9b9745ba",
+   "owner": 66,
+   "role": "calibration",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.6996325062548671,
+    "phase": 0.04944778753867082,
+    "phase_y": 0.415444891978051
+   }
+  },
+  {
+   "id": "599063877449",
+   "cohort": "0c8cc7712ed4",
+   "owner": 66,
+   "role": "held_long",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.45901859580024285,
+    "phase": 0.9508184967755938,
+    "phase_y": 0.2876719343215365
+   }
+  },
+  {
+   "id": "59aa3c49e1db",
+   "cohort": "bfac9b9745ba",
+   "owner": 66,
+   "role": "zero",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 1,
+    "phase": 0.5,
+    "phase_y": 0.5
+   }
+  },
+  {
+   "id": "5b00249a1142",
+   "cohort": "7d03d0a6e0f0",
+   "owner": 66,
+   "role": "zero",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 1,
+    "phase": 0.5,
+    "phase_y": 0.5
+   }
+  },
+  {
+   "id": "5fc088fcec79",
+   "cohort": "ef43e7d42f6e",
+   "owner": 1,
+   "role": "held_long",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.3661371725791981,
+    "phase": 0.18306829497285743,
+    "phase_y": 0.13718456788125621
+   }
+  },
+  {
+   "id": "640d6b874e97",
+   "cohort": "7d03d0a6e0f0",
+   "owner": 1,
+   "role": "zero",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 1,
+    "phase": 0.5,
+    "phase_y": 0.5
+   }
+  },
+  {
+   "id": "643085ef8219",
+   "cohort": "b549a5d624d1",
+   "owner": 1,
+   "role": "zero",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 1,
+    "phase": 0.5,
+    "phase_y": 0.5
+   }
+  },
+  {
+   "id": "660e321d4ef4",
+   "cohort": "e453c75b5623",
+   "owner": 1,
+   "role": "held_long",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.3152399741544603,
+    "phase": 0.38587325520521265,
+    "phase_y": 0.04962369181749193
+   }
+  },
+  {
+   "id": "679764524389",
+   "cohort": "b23c9f6423cb",
+   "owner": 1,
+   "role": "held_long",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.36613717257918565,
+    "phase": 0.8169317050270696,
+    "phase_y": 0.13718456788124161
+   }
+  },
+  {
+   "id": "68a1c1da598d",
+   "cohort": "bfac9b9745ba",
+   "owner": 1,
+   "role": "held_long",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.7043427953738068,
+    "phase": 0.05651269836611211,
+    "phase_y": 0.6075315547563449
+   }
+  },
+  {
+   "id": "697044ab05d1",
+   "cohort": "ef43e7d42f6e",
+   "owner": 66,
+   "role": "zero",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 1,
+    "phase": 0.5,
+    "phase_y": 0.5
+   }
+  },
+  {
+   "id": "6cc5140c279b",
+   "cohort": "81886207697e",
+   "owner": 66,
+   "role": "calibration",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.7718034190824903,
+    "phase": 0.08163833463324546,
+    "phase_y": 0.5331122081202232
+   }
+  },
+  {
+   "id": "6f643ec6b985",
+   "cohort": "e3b51a2c0bbd",
+   "owner": 1,
+   "role": "zero",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 1,
+    "phase": 0.5,
+    "phase_y": 0.5
+   }
+  },
+  {
+   "id": "720f4f9931d1",
+   "cohort": "e453c75b5623",
+   "owner": 1,
+   "role": "calibration",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.5029735674280839,
+    "phase": 0.41716222694556143,
+    "phase_y": 0.0069188086611519095
+   }
+  },
+  {
+   "id": "72f883ee8d94",
+   "cohort": "b23c9f6423cb",
+   "owner": 1,
+   "role": "held_short",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.7557651196562991,
+    "phase": 0.622117472100192,
+    "phase_y": 0.08808796257563331
+   }
+  },
+  {
+   "id": "74b4ed630be4",
+   "cohort": "7d03d0a6e0f0",
    "owner": 66,
    "role": "held_short",
    "initial": {
@@ -1338,8 +693,218 @@
    }
   },
   {
-   "id": "f19b402f8437",
-   "cohort": "4e7e8b65a6f9",
+   "id": "76b42b47b6fe",
+   "cohort": "0c8cc7712ed4",
+   "owner": 66,
+   "role": "held_short",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.7657526951282488,
+    "phase": 0.6952061686754754,
+    "phase_y": 0.12414090839363003
+   }
+  },
+  {
+   "id": "77eb1d3e2323",
+   "cohort": "e9b769cc0817",
+   "owner": 66,
+   "role": "held_short",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.7557651196562846,
+    "phase": 0.3778825278999099,
+    "phase_y": 0.08808796257562075
+   }
+  },
+  {
+   "id": "7bda468af97e",
+   "cohort": "bfac9b9745ba",
+   "owner": 1,
+   "role": "calibration",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.6996325062548671,
+    "phase": 0.04944778753867082,
+    "phase_y": 0.415444891978051
+   }
+  },
+  {
+   "id": "7da321d20da2",
+   "cohort": "752647ffec9b",
+   "owner": 66,
+   "role": "zero",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 1,
+    "phase": 0.5,
+    "phase_y": 0.5
+   }
+  },
+  {
+   "id": "7f5a241be0ca",
+   "cohort": "ef43e7d42f6e",
+   "owner": 66,
+   "role": "held_long",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.3661371725791981,
+    "phase": 0.18306829497285743,
+    "phase_y": 0.13718456788125621
+   }
+  },
+  {
+   "id": "8259b3ad9790",
+   "cohort": "01ec5051859e",
+   "owner": 66,
+   "role": "calibration",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.5702490138817774,
+    "phase": 0.14187384271322473,
+    "phase_y": 0.1582241501866251
+   }
+  },
+  {
+   "id": "85d659c7df50",
+   "cohort": "7d03d0a6e0f0",
+   "owner": 1,
+   "role": "held_short",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.7557651196562846,
+    "phase": 0.3778825278999099,
+    "phase_y": 0.08808796257562075
+   }
+  },
+  {
+   "id": "873b6b631916",
+   "cohort": "bfac9b9745ba",
+   "owner": 1,
+   "role": "zero",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 1,
+    "phase": 0.5,
+    "phase_y": 0.5
+   }
+  },
+  {
+   "id": "873e322e1070",
+   "cohort": "e9b769cc0817",
+   "owner": 1,
+   "role": "zero",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 1,
+    "phase": 0.5,
+    "phase_y": 0.5
+   }
+  },
+  {
+   "id": "8c10d3ee5689",
+   "cohort": "b549a5d624d1",
+   "owner": 66,
+   "role": "held_short",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.7557651196562846,
+    "phase": 0.3778825278999099,
+    "phase_y": 0.08808796257562075
+   }
+  },
+  {
+   "id": "8f75e62aae78",
+   "cohort": "752647ffec9b",
+   "owner": 66,
+   "role": "held_short",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.7506458688220591,
+    "phase": 0.45844097049072663,
+    "phase_y": 0.06936152574497051
+   }
+  },
+  {
+   "id": "918ce04f411a",
+   "cohort": "e453c75b5623",
+   "owner": 1,
+   "role": "held_short",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.7506458688220591,
+    "phase": 0.45844097049072663,
+    "phase_y": 0.06936152574497051
+   }
+  },
+  {
+   "id": "922e077f49b1",
+   "cohort": "0c8cc7712ed4",
+   "owner": 1,
+   "role": "held_short",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.7657526951282488,
+    "phase": 0.6952061686754754,
+    "phase_y": 0.12414090839363003
+   }
+  },
+  {
+   "id": "939caf669e80",
+   "cohort": "b23c9f6423cb",
+   "owner": 66,
+   "role": "held_short",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.7557651196562991,
+    "phase": 0.622117472100192,
+    "phase_y": 0.08808796257563331
+   }
+  },
+  {
+   "id": "93eb8392bd57",
+   "cohort": "01ec5051859e",
    "owner": 66,
    "role": "held_long",
    "initial": {
@@ -1353,39 +918,9 @@
    }
   },
   {
-   "id": "f876d92c815b",
-   "cohort": "433a11b5b805",
+   "id": "95e41c3068f5",
+   "cohort": "b23c9f6423cb",
    "owner": 66,
-   "role": "held_short",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.7557651196562846,
-    "phase": 0.3778825278999099,
-    "phase_y": 0.08808796257562075
-   }
-  },
-  {
-   "id": "f8df29cc6d85",
-   "cohort": "99f6daf2f37d",
-   "owner": 66,
-   "role": "held_long",
-   "initial": {
-    "flux": 1,
-    "phase": 0.5
-   },
-   "final": {
-    "flux": 0.36613717257918565,
-    "phase": 0.8169317050270696,
-    "phase_y": 0.13718456788124161
-   }
-  },
-  {
-   "id": "fa65089ed3fd",
-   "cohort": "433a11b5b805",
-   "owner": 1,
    "role": "zero",
    "initial": {
     "flux": 1,
@@ -1398,8 +933,53 @@
    }
   },
   {
-   "id": "faf3f43cea8f",
-   "cohort": "192fb3817a23",
+   "id": "988b4d92a61d",
+   "cohort": "81886207697e",
+   "owner": 66,
+   "role": "held_long",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.8194875879350029,
+    "phase": 0.16905901184551406,
+    "phase_y": 0.6959738337503948
+   }
+  },
+  {
+   "id": "9e29434478a3",
+   "cohort": "b549a5d624d1",
+   "owner": 1,
+   "role": "calibration",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.5262613963511533,
+    "phase": 0.26313055883139475,
+    "phase_y": 0.06045113252089032
+   }
+  },
+  {
+   "id": "a13bae160f51",
+   "cohort": "7d03d0a6e0f0",
+   "owner": 1,
+   "role": "calibration",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.5262613963511533,
+    "phase": 0.26313055883139475,
+    "phase_y": 0.06045113252089032
+   }
+  },
+  {
+   "id": "a2f05c9657f2",
+   "cohort": "0c8cc7712ed4",
    "owner": 1,
    "role": "held_long",
    "initial": {
@@ -1413,8 +993,23 @@
    }
   },
   {
-   "id": "fc99dfdcdfe2",
-   "cohort": "5c90102b6ef0",
+   "id": "a3445bce5d55",
+   "cohort": "b549a5d624d1",
+   "owner": 1,
+   "role": "held_long",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.3661371725791981,
+    "phase": 0.18306829497285743,
+    "phase_y": 0.13718456788125621
+   }
+  },
+  {
+   "id": "a5d9004c617d",
+   "cohort": "0c8cc7712ed4",
    "owner": 66,
    "role": "calibration",
    "initial": {
@@ -1422,14 +1017,104 @@
     "phase": 0.5
    },
    "final": {
-    "flux": 0.5029735674280839,
-    "phase": 0.41716222694556143,
-    "phase_y": 0.0069188086611519095
+    "flux": 0.5702490138817611,
+    "phase": 0.8581261572866745,
+    "phase_y": 0.15822415018660227
    }
   },
   {
-   "id": "fdf04883c4db",
-   "cohort": "4c6e7e7c0d11",
+   "id": "a832ffd0e739",
+   "cohort": "e9b769cc0817",
+   "owner": 66,
+   "role": "calibration",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.5262613963511533,
+    "phase": 0.26313055883139475,
+    "phase_y": 0.06045113252089032
+   }
+  },
+  {
+   "id": "ada165e45adc",
+   "cohort": "e9b769cc0817",
+   "owner": 66,
+   "role": "held_long",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.3661371725791981,
+    "phase": 0.18306829497285743,
+    "phase_y": 0.13718456788125621
+   }
+  },
+  {
+   "id": "b373e823d178",
+   "cohort": "e3b51a2c0bbd",
+   "owner": 66,
+   "role": "calibration",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.5262613963511533,
+    "phase": 0.26313055883139475,
+    "phase_y": 0.06045113252089032
+   }
+  },
+  {
+   "id": "b3ea6a24bf58",
+   "cohort": "bfac9b9745ba",
+   "owner": 66,
+   "role": "held_long",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.7043427953738068,
+    "phase": 0.05651269836611211,
+    "phase_y": 0.6075315547563449
+   }
+  },
+  {
+   "id": "b63c427feca9",
+   "cohort": "e453c75b5623",
+   "owner": 1,
+   "role": "zero",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 1,
+    "phase": 0.5,
+    "phase_y": 0.5
+   }
+  },
+  {
+   "id": "b912f94cb254",
+   "cohort": "0c8cc7712ed4",
+   "owner": 1,
+   "role": "zero",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 1,
+    "phase": 0.5,
+    "phase_y": 0.5
+   }
+  },
+  {
+   "id": "bbe6d5092d8f",
+   "cohort": "b549a5d624d1",
    "owner": 1,
    "role": "held_short",
    "initial": {
@@ -1440,6 +1125,321 @@
     "flux": 0.7557651196562846,
     "phase": 0.3778825278999099,
     "phase_y": 0.08808796257562075
+   }
+  },
+  {
+   "id": "bcd0fe6589d1",
+   "cohort": "01ec5051859e",
+   "owner": 1,
+   "role": "zero",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 1,
+    "phase": 0.5,
+    "phase_y": 0.5
+   }
+  },
+  {
+   "id": "bf1d16f39d50",
+   "cohort": "b549a5d624d1",
+   "owner": 66,
+   "role": "calibration",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.5262613963511533,
+    "phase": 0.26313055883139475,
+    "phase_y": 0.06045113252089032
+   }
+  },
+  {
+   "id": "c0c69c80da8f",
+   "cohort": "81886207697e",
+   "owner": 1,
+   "role": "calibration",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.7718034190824903,
+    "phase": 0.08163833463324546,
+    "phase_y": 0.5331122081202232
+   }
+  },
+  {
+   "id": "c43643c79a15",
+   "cohort": "e3b51a2c0bbd",
+   "owner": 66,
+   "role": "held_long",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.3661371725791981,
+    "phase": 0.18306829497285743,
+    "phase_y": 0.13718456788125621
+   }
+  },
+  {
+   "id": "c5fc70d7a0bb",
+   "cohort": "e3b51a2c0bbd",
+   "owner": 66,
+   "role": "held_short",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.7557651196562846,
+    "phase": 0.3778825278999099,
+    "phase_y": 0.08808796257562075
+   }
+  },
+  {
+   "id": "cb718e68e937",
+   "cohort": "bfac9b9745ba",
+   "owner": 66,
+   "role": "held_short",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.7981879834909141,
+    "phase": 0.19728168502962173,
+    "phase_y": 0.2364747672743106
+   }
+  },
+  {
+   "id": "cbb5312c34ee",
+   "cohort": "0c8cc7712ed4",
+   "owner": 1,
+   "role": "calibration",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.5702490138817611,
+    "phase": 0.8581261572866745,
+    "phase_y": 0.15822415018660227
+   }
+  },
+  {
+   "id": "ce82f97b3039",
+   "cohort": "e3b51a2c0bbd",
+   "owner": 1,
+   "role": "calibration",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.5262613963511533,
+    "phase": 0.26313055883139475,
+    "phase_y": 0.06045113252089032
+   }
+  },
+  {
+   "id": "d086af687860",
+   "cohort": "e453c75b5623",
+   "owner": 66,
+   "role": "zero",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 1,
+    "phase": 0.5,
+    "phase_y": 0.5
+   }
+  },
+  {
+   "id": "d094b250424d",
+   "cohort": "e3b51a2c0bbd",
+   "owner": 1,
+   "role": "held_short",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.7557651196562846,
+    "phase": 0.3778825278999099,
+    "phase_y": 0.08808796257562075
+   }
+  },
+  {
+   "id": "d0e994d90051",
+   "cohort": "b23c9f6423cb",
+   "owner": 66,
+   "role": "held_long",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.36613717257918565,
+    "phase": 0.8169317050270696,
+    "phase_y": 0.13718456788124161
+   }
+  },
+  {
+   "id": "d121605c0dd8",
+   "cohort": "e453c75b5623",
+   "owner": 66,
+   "role": "held_short",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.7506458688220591,
+    "phase": 0.45844097049072663,
+    "phase_y": 0.06936152574497051
+   }
+  },
+  {
+   "id": "d47d88d2654e",
+   "cohort": "e9b769cc0817",
+   "owner": 1,
+   "role": "held_short",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.7557651196562846,
+    "phase": 0.3778825278999099,
+    "phase_y": 0.08808796257562075
+   }
+  },
+  {
+   "id": "e5c22118057b",
+   "cohort": "ef43e7d42f6e",
+   "owner": 1,
+   "role": "zero",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 1,
+    "phase": 0.5,
+    "phase_y": 0.5
+   }
+  },
+  {
+   "id": "e7bad4649746",
+   "cohort": "e3b51a2c0bbd",
+   "owner": 66,
+   "role": "zero",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 1,
+    "phase": 0.5,
+    "phase_y": 0.5
+   }
+  },
+  {
+   "id": "e8c2ce4fb9e3",
+   "cohort": "ef43e7d42f6e",
+   "owner": 66,
+   "role": "calibration",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.5262613963511533,
+    "phase": 0.26313055883139475,
+    "phase_y": 0.06045113252089032
+   }
+  },
+  {
+   "id": "f4d3762b2161",
+   "cohort": "7d03d0a6e0f0",
+   "owner": 66,
+   "role": "held_long",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.3661371725791981,
+    "phase": 0.18306829497285743,
+    "phase_y": 0.13718456788125621
+   }
+  },
+  {
+   "id": "f55591c908f9",
+   "cohort": "01ec5051859e",
+   "owner": 1,
+   "role": "held_short",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.7657526951282388,
+    "phase": 0.30479383132464033,
+    "phase_y": 0.12414090839361128
+   }
+  },
+  {
+   "id": "f969546919be",
+   "cohort": "bfac9b9745ba",
+   "owner": 1,
+   "role": "held_short",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.7981879834909141,
+    "phase": 0.19728168502962173,
+    "phase_y": 0.2364747672743106
+   }
+  },
+  {
+   "id": "f995be3aa774",
+   "cohort": "b549a5d624d1",
+   "owner": 66,
+   "role": "held_long",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 0.3661371725791981,
+    "phase": 0.18306829497285743,
+    "phase_y": 0.13718456788125621
+   }
+  },
+  {
+   "id": "ff241690395a",
+   "cohort": "b23c9f6423cb",
+   "owner": 1,
+   "role": "zero",
+   "initial": {
+    "flux": 1,
+    "phase": 0.5
+   },
+   "final": {
+    "flux": 1,
+    "phase": 0.5,
+    "phase_y": 0.5
    }
   }
  ]

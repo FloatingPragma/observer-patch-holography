@@ -16,12 +16,22 @@ from model.candidate_laws.reciprocal_seam.openwave.row_27.clock_reconstruction.d
 from model.candidate_laws.reciprocal_seam.openwave.row_27.clock_reconstruction.experiment import forecast_singlet, overlaps
 
 HERE = Path(__file__).resolve().parent
-REFERENCE = Fraction(-1, 2)   # coefficient of the untouched pair clock at coupling one
-# Apparatus knowledge of each reading end: owner 1 held the double, so its moved word has link F + 3 and
-# its coefficient is (F^2 - (F + 3)^2)/18 = -F/3 - 1/2. Owner 66 held the vacancy: F/3 - 1/2.
+# Declared function of the commissioned circuit at coupling one, known to the reader with its end of the
+# seam. The circuit gives a link value F the energy F^2/18. Owner 1 held the double, so its moved word has
+# link F + 3 and its coefficient is (F^2 - (F + 3)^2)/18 = -F/3 - 1/2. Owner 66 held the vacancy: F/3 - 1/2.
+REFERENCE = Fraction(-1, 2)
 SLOPE = {1: Fraction(-1, 3), 66: Fraction(1, 3)}
-COPIES, COVERAGE_ERROR, BANK_SEED = 2**20, Fraction(1, 100), 27640067
 MOVING = ("calibration", "held_short", "held_long")
+EXPOSURES = {"zero": [0, 1], "calibration": [1, 2], "held_short": [1, 3], "held_long": [5, 8]}   # booked, in units of pi
+COPIES, COVERAGE_ERROR, BANK_SEED = 2**20, Fraction(1, 100), 27640067
+
+
+def down(value):
+    return math.floor(Fraction(value) * 10**8) / 10**8
+
+
+def up(value):
+    return math.ceil(Fraction(value) * 10**8) / 10**8
 
 
 def link_values(owner, coefficient):
@@ -44,7 +54,11 @@ def witness_change(initial, final, error):
 
 
 def read_blind(observations):
-    """Decode every cohort from its own readings. No setting, source label or exposure enters."""
+    """Decode every cohort from its own readings.
+
+    The reader uses the allowance, the cohort token that joins the two ends and the four visits of one
+    preparation, the reading end, the role of each visit and the readings. Record names serve as labels.
+    """
     error = Fraction(str(observations["probability_allowance"]))
     visits = {}
     for row in observations["cohorts"]:
@@ -85,7 +99,7 @@ def read_blind(observations):
     for cohort in {c for c, _ in readings}:
         ends = [readings[cohort, owner]["link_thirds"] for owner in (1, 66)]
         if any(len(values) != 1 for values in ends) or ends[0][0] + ends[1][0]:
-            raise ValueError(f"{cohort}: the two ends do not read one opposite whole link value")
+            raise ValueError(f"{cohort}: the two ends do not read one whole link value with opposite signs")
     return readings
 
 
@@ -93,62 +107,57 @@ def gap(left, right):
     return max(0, left[0] - right[1], right[0] - left[1])
 
 
-def rate_bound(difference, exposure):
-    """Largest |s - 1| at which the reference clock run at rate s keeps its flux reading within `difference`.
-
-    The flux drop sin^2(omega s t/2)/omega^2 rises with s through the first half swing, which holds the
-    booked exposure. The bound covers every rate factor on that branch.
-    """
-    omega = math.sqrt(1 + float(REFERENCE) ** 2)
-    angle = omega * exposure / 2
-    if not 0 < angle < math.pi / 2:
-        raise ValueError("The booked exposure lies outside the first half swing")
-    targets = [math.sin(angle) ** 2 + sign * omega ** 2 * float(difference) for sign in (1, -1)]
-    if not all(0 < target < 1 for target in targets):
-        raise ValueError("The allowance does not bound a rate change")
-    return max(abs(math.asin(math.sqrt(target)) / angle - 1) for target in targets)
+def check_key(observations, key, source_map):
+    """The setting key has to describe the observations and agree with the source map on every visit."""
+    rows = {row["id"]: row for row in observations["cohorts"]}
+    settings = {row["id"]: row for row in key["cohorts"]}
+    if rows.keys() != settings.keys() or len(rows) != len(observations["cohorts"]) or len(settings) != len(key["cohorts"]):
+        raise ValueError("Observation and setting records differ")
+    arms = {(arm["arm"], arm["shot"]): arm for arm in source_map["arms"]}
+    for name, setting in settings.items():
+        row, arm = rows[name], arms[setting["arm"], setting["shot"]]
+        if (row["cohort"], row["owner"], row["role"]) != (setting["cohort"], setting["owner"], setting["role"]):
+            raise ValueError(f"{name}: the key names another cohort, end or visit")
+        mount = next(m for m in arm["mounts"] if m["owner"] == setting["owner"])
+        link, source = setting["outward_link_thirds"], arm["source"]
+        if (setting["exposure_over_pi"] != EXPOSURES[setting["role"]] or mount.get("outward_link_thirds") != link
+                or link != (1 if setting["owner"] == 1 else -1) * setting["winding_on_clock_seam"] * source["difference"]
+                or (setting["source_labels"], setting["source_charge_difference_thirds"]) != (source["labels"], source["difference"])
+                or Fraction(setting["lambda"]).limit_denominator(18) != REFERENCE + SLOPE[setting["owner"]] * link):
+            raise ValueError(f"{name}: the setting key disagrees with the source map")
+        # The coefficient is minus the difference of the link energies of the two words after the source word.
+        if REFERENCE + SLOPE[setting["owner"]] * link != -Fraction(arm["word_energy_gap"][-1]):
+            raise ValueError(f"{name}: the coefficient differs from the energy difference of the two words")
+    return rows, settings, arms
 
 
 def score(observations, key, source_map, readings):
     """Compare the blind readings with the settings, the source record and the withheld queries."""
     error = Fraction(str(observations["probability_allowance"]))
-    rows = {row["id"]: row for row in observations["cohorts"]}
-    settings = {row["id"]: row for row in key["cohorts"]}
-    if rows.keys() != settings.keys() or len(rows) != len(observations["cohorts"]):
-        raise ValueError("Observation and setting records differ")
+    rows, settings, arms = check_key(observations, key, source_map)
     by_cohort = {}
     for setting in settings.values():
         by_cohort.setdefault((setting["cohort"], setting["owner"]), {})[setting["role"]] = setting
-    arms = {(arm["arm"], arm["shot"]): arm for arm in source_map["arms"]}
-    summary = {"cohort_ends": 0, "widest_coefficient_interval": 0.0, "held_forecasts": 0, "slowed_reference_excluded": 0,
-               "slowed_reference_agrees": 0, "witness_changed": 0, "witness_constant": 0}
-    margins, rival_gaps, changed, constant, identity, table = [], [], [], [], [], []
+    summary = {"cohort_ends": 0, "held_forecasts": 0, "slowed_reference_excluded": 0, "slowed_reference_agrees": 0,
+               "witness_changed": 0, "witness_constant": 0}
+    widths, margins, rival_gaps, changed, constant, identity, table = [], [], [], [], [], [], []
     for (cohort, owner), entry in sorted(readings.items()):
-        visits = by_cohort[cohort, owner]
-        setting = visits["calibration"]
-        link, coefficient = setting["outward_link_thirds"], Fraction(setting["lambda"]).limit_denominator(18)
-        source = arms[setting["arm"], setting["shot"]]["source"]
-        if (link != (1 if owner == 1 else -1) * setting["winding_on_clock_seam"] * source["difference"]
-                or coefficient != REFERENCE + SLOPE[owner] * link
-                or source["difference"] != setting["source_charge_difference_thirds"]):
-            raise ValueError(f"{cohort}/{owner}: the setting key disagrees with the source record")
+        setting = by_cohort[cohort, owner]["calibration"]
+        link, coefficient = setting["outward_link_thirds"], REFERENCE + SLOPE[owner] * setting["outward_link_thirds"]
         if entry["link_thirds"] != [link] or not entry["coefficient"][0] <= coefficient <= entry["coefficient"][1]:
             raise ValueError(f"{cohort}/{owner}: decoded link differs from the seam reading after the source word")
         summary["cohort_ends"] += 1
-        summary["widest_coefficient_interval"] = max(summary["widest_coefficient_interval"],
-                                                     entry["coefficient"][1] - entry["coefficient"][0])
+        widths.append(Fraction(str(entry["coefficient"][1])) - Fraction(str(entry["coefficient"][0])))
         shift = coefficient - REFERENCE
         for record in entry["witness"]:
             row = rows[record["id"]]
             if (record["verdict"] == "changed") != (link != 0):
                 raise ValueError(f"{record['id']}: witness verdict differs from the written link")
-            (changed if link else constant).append(min(abs(x) for x in record["change"]) if link
-                                                   else max(abs(x) for x in record["change"]))
+            (changed if link else constant).append((min if link else max)(abs(Fraction(str(x))) for x in record["change"]))
             summary["witness_changed" if link else "witness_constant"] += 1
             # Proposition: the witness changes by d times the drop of the flux query.
             drop = Fraction(str(row["initial"]["flux"])) - Fraction(str(row["final"]["flux"]))
-            center = (Fraction(str(row["final"]["phase"])) - Fraction(str(row["initial"]["phase"]))
-                      + REFERENCE * -drop)
+            center = Fraction(str(row["final"]["phase"])) - Fraction(str(row["initial"]["phase"])) - REFERENCE * drop
             identity.append(abs(center - shift * drop))
         for record in entry["held"]:
             measured = probability_band(rows[record["id"]]["final"]["phase"], error)
@@ -164,17 +173,20 @@ def score(observations, key, source_map, readings):
             if excluded:
                 rival_gaps.append(gap([Fraction(str(x)) for x in record["slowed_reference"]], measured))
         table.append({"arm": setting["arm"], "shot": setting["shot"], "owner": owner,
-                      "source_charge_difference_thirds": source["difference"],
+                      "source_charge_difference_thirds": setting["source_charge_difference_thirds"],
                       "winding_on_clock_seam": setting["winding_on_clock_seam"],
                       "outward_link_thirds": link, "decoded_link_thirds": entry["link_thirds"][0],
                       "coefficient": entry["coefficient"]})
     if max(identity) > 2 * (1 + abs(REFERENCE)) * error:
         raise ValueError("Witness change differs from the generator shift times the flux drop")
+    if (summary["cohort_ends"], summary["held_forecasts"], summary["slowed_reference_excluded"],
+            summary["witness_changed"], summary["witness_constant"]) != (24, 48, 28, 42, 30):
+        raise ValueError("Incomplete fixed panel")
 
     visit = {(s["arm"], s["shot"], s["owner"], s["role"]): name for name, s in settings.items()}
 
     def reading(arm, shot, owner, role, reader):
-        return float(Fraction(str(rows[visit[arm, shot, owner, role]]["final"][reader])))
+        return Fraction(str(rows[visit[arm, shot, owner, role]]["final"][reader]))
 
     def separation(left, right, reader):
         return min(abs(reading(*left, owner, role, reader) - reading(*right, owner, role, reader))
@@ -184,50 +196,42 @@ def score(observations, key, source_map, readings):
         return max(abs(reading(*left, owner, role, reader) - reading(*right, owner, role, reader))
                    for owner in (1, 66) for role in MOVING for reader in readers)
 
-    # Three returns of the same stocks at the same electric work on the prepared word.
+    # Three returns of the same two stocks that store the same electric work on the prepared word w0.
     matched = [("clock_face_plus", 0), ("clock_face_minus", 0), ("other_face_plus", 0)]
-    work = {arms[arm]["words"][0]["electric_work"] for arm in matched}
-    if work != {"1/3"} or any(arms[arm]["words"][0]["owners_with_changed_stock"] for arm in matched):
-        raise ValueError("The three returns are not matched in work and stocks")
+    work = {arm: [arms[arm]["words"][word]["electric_work"] for word in (0, 1)] for arm in matched}
+    if {w[0] for w in work.values()} != {"1/3"} or any(arms[arm]["words"][word]["owners_with_changed_stock"]
+                                                       for arm in matched for word in (0, 1)):
+        raise ValueError("The three returns are not matched in work on the prepared word and in stocks")
     pairs = [(a, b) for i, a in enumerate(matched) for b in matched[i + 1:]]
     # Sources of equal gap: a fitted frequency reads them equal and the singlet separates them.
     equal_gap = [(("clock_face_plus", 0), ("clock_face_plus", 3)), (("untouched", 0), ("clock_face_plus", 13))]
-    # Different sources that leave the same link: the clock cannot tell them apart.
-    same_link = [(("clock_face_minus", 0), ("clock_face_plus", 7)), (("untouched", 0), ("gateway_return", 0)),
-                 (("untouched", 0), ("other_face_plus", 0)), (("untouched", 0), ("backtrack", 0)),
-                 (("untouched", 0), ("clock_face_plus", 4))]
-    # A return that stores the same link energy off the clock seam: bound the rate change it could have caused.
-    numerator, denominator = settings[visit["untouched", 0, 1, "calibration"]]["exposure_over_pi"]
-    stored = max(abs(reading("other_face_plus", 0, owner, "calibration", "flux")
-                     - reading("untouched", 0, owner, "calibration", "flux")) for owner in (1, 66))
-    rate = rate_bound(Fraction(str(stored)) + 2 * error, math.pi * numerator / denominator)
-    refusals = [mount["refusal"] for mount in arms["pair_circuit", 0]["mounts"]]
-    if len(refusals) != 2 or any(w["owners_with_changed_stock"] for w in arms["pair_circuit", 0]["words"]):
-        raise ValueError("The pair-circuit control has to restore every stock and be refused at both ends")
-    if (summary["cohort_ends"], summary["held_forecasts"], summary["slowed_reference_excluded"],
-            summary["witness_changed"], summary["witness_constant"]) != (24, 48, 28, 42, 30):
-        raise ValueError("Incomplete fixed panel")
+    control = arms["pair_circuit", 0]
+    refusals = [mount.get("refusal") for mount in control["mounts"]]
+    if len(refusals) != 2 or None in refusals or any(w["owners_with_changed_stock"] for w in control["words"]):
+        raise ValueError("The pair-circuit control has to restore every stock and fail the mount check at both ends")
+    # The instrument is compiled from its end and its link value alone. Count the numerically distinct content.
+    panels = {tuple(row["final"][reader] for reader in ("flux", "phase", "phase_y"))
+              for name, row in rows.items() if settings[name]["role"] in MOVING}
     summary.update(
-        widest_coefficient_interval=round(summary["widest_coefficient_interval"], 8),
-        smallest_forecast_containment_margin=math.floor(min(margins) * 10**8) / 10**8,
-        smallest_gap_to_slowed_reference=math.floor(min(rival_gaps) * 10**8) / 10**8,
-        smallest_witness_change=math.floor(min(changed) * 10**8) / 10**8,
-        largest_constant_witness_bound=math.ceil(max(constant) * 10**8) / 10**8,
+        widest_coefficient_interval=up(max(widths)),
+        smallest_forecast_containment_margin=down(min(margins)),
+        smallest_gap_to_slowed_reference=down(min(rival_gaps)),
+        smallest_witness_change=down(min(changed)),
+        largest_constant_witness_bound=up(max(constant)),
         largest_witness_identity_residual=float(max(identity)),
-        matched_work={"electric_work_on_prepared_word": "1/3",
-                      "smallest_singlet_separation": round(min(separation(a, b, "phase") for a, b in pairs), 8)},
-        rate_change_bound_at_stored_work=math.ceil(rate * 10**8) / 10**8,
+        distinct_moving_panels=len(panels),
+        distinct_link_values=len({s["outward_link_thirds"] for s in settings.values() if s["owner"] == 1}),
+        matched_work={"electric_work_on_w0_and_w1": {arm: w for (arm, _), w in work.items()},
+                      "smallest_singlet_separation": down(min(separation(a, b, "phase") for a, b in pairs))},
         equal_gap_sources=[{"pair": [list(a), list(b)], "largest_flux_and_quadrature_difference":
-                            agreement(a, b, ("flux", "phase_y")), "smallest_singlet_separation":
-                            round(separation(a, b, "phase"), 8)} for a, b in equal_gap],
-        same_link_sources=[{"pair": [list(a), list(b)], "largest_reading_difference": agreement(a, b)}
-                           for a, b in same_link],
-        pair_circuit_refusals=refusals)
+                            float(agreement(a, b, ("flux", "phase_y"))), "smallest_singlet_separation":
+                            down(separation(a, b, "phase"))} for a, b in equal_gap],
+        pair_circuit_mount_check=refusals)
     return {"summary": summary, "readings": table}
 
 
 def counted(observations, key, source_map):
-    """Replace every probability by a seeded count of independent copies and decode the counts."""
+    """Replace every probability by a seeded draw of independent copies and decode the draws."""
     rng = np.random.default_rng(BANK_SEED)
     queries = sum(len(row[epoch]) for row in observations["cohorts"] for epoch in ("initial", "final"))
     # Hoeffding half-width for all queries at once, rounded up, plus the compiler allowance of the records.
@@ -238,19 +242,17 @@ def counted(observations, key, source_map):
         drawn = {epoch: {reader: str(Fraction(int(rng.binomial(COPIES, min(1.0, max(0.0, p)))), COPIES))
                          for reader, p in row[epoch].items()} for epoch in ("initial", "final")}
         bank["cohorts"].append({**row, **drawn})
-    readings = read_blind(bank)
-    result = score(bank, key, source_map, readings)["summary"]
+    result = score(bank, key, source_map, read_blind(bank))["summary"]
     return {"copies_per_query": COPIES, "queries": queries, "seed": BANK_SEED,
             "joint_coverage_at_least": str(1 - COVERAGE_ERROR), "probability_allowance": float(allowance),
             **{name: result[name] for name in ("cohort_ends", "widest_coefficient_interval", "held_forecasts",
                                                "smallest_forecast_containment_margin", "slowed_reference_excluded",
                                                "smallest_gap_to_slowed_reference", "witness_changed",
-                                               "smallest_witness_change", "witness_constant",
-                                               "rate_change_bound_at_stored_work")}}
+                                               "smallest_witness_change", "witness_constant")}}
 
 
 def retained_outcomes(observations, branches):
-    """Every reading is the hit weight of a query whose three outcomes are on record, with no refusal."""
+    """Every reading is the hit weight of a query whose three outcomes are on record."""
     rows = {row["id"]: row for row in observations["cohorts"]}
     panels = branches["cohorts"]
     if branches["outcomes"] != [0, 1, "refused"] or {panel["id"] for panel in panels} != rows.keys() or len(panels) != len(rows):

@@ -1,9 +1,9 @@
 #!/usr/bin/env node
-// Return the registered booked stock of owner 64 around the face of the pair clock and read the clock.
+// Return the two stocks of the booked gateway of owners 64 and 67 around the face of the pair clock and read the clock.
 // Run with Node 22+ on a byte-exact (LF) checkout of the pinned Large Defect Collider revision.
 import assert from 'node:assert/strict';
-import {createHash} from 'node:crypto';
-import {readFileSync, writeFileSync} from 'node:fs';
+import {createHash, randomBytes} from 'node:crypto';
+import {existsSync, readFileSync, writeFileSync} from 'node:fs';
 import {resolve} from 'node:path';
 import {fileURLToPath, pathToFileURL} from 'node:url';
 
@@ -115,6 +115,7 @@ assert.deepEqual([camera.release, camera.run, camera.seed, camera.nodes.length],
 assert.equal(camera.source_sha256, run.files['level2/level2-seed2026120113.npz'].sha256);
 const archived = new Map(camera.nodes.map(row => [row[0], row]));
 const MISSING = -128;
+let archivedFields = 0;
 {
   const {stocks, field} = cohort(0, draw('reciprocal-seam-electric', 0, ...birth.owners) & 1);
   for (let owner = 0; owner < OWNERS; owner++) {
@@ -128,21 +129,24 @@ const MISSING = -128;
       assert.equal(ranks[slot], enrolled ? settled.ranks[3 * owner + slot] : 0);
       assert.equal(electric[slot], enrolled ? Number(field.read(owner, peerOf(owner, slot)).n) : MISSING);
     }
+    archivedFields += 2 + 3 * 5;
   }
 }
 
-// ---- the source: the booked stock of owner 64, its receiver 67 and three returns ----------------
-const BOOKED = [64, 67], CLOCK_FACE = [64, 0, 3, 1, 66, 67], OTHER_FACE = [64, 48, 51, 50, 65, 67];
+// ---- the source: the stocks of the booked gateway of owners 64 and 67, and their ways home ----------
+// The terminal stage of the release books one full exchange and its inverse on this gateway. The electric
+// archive holds the same record at both ends. The material rows name owner 67 as the source of the booking.
+const GATEWAY = [64, 67], CLOCK_FACE = [64, 0, 3, 1, 66, 67], OTHER_FACE = [64, 48, 51, 50, 65, 67];
 const tour = route => route.slice(1).map((b, i) => [route[i], b]);
 const back = steps => [...steps].reverse().map(([a, b]) => [b, a]);
 // Exchange the two ends of a route: carry the first stock to the far end, then carry the far stock home.
 const transposition = route => [...tour(route), ...back(tour(route).slice(0, -1))];
 const WORDS = {
   untouched: [],
-  gateway_return: [BOOKED, [...BOOKED].reverse()],
-  clock_face_plus: [BOOKED, ...transposition(CLOCK_FACE)],
-  clock_face_minus: [...transposition(CLOCK_FACE), BOOKED],
-  other_face_plus: [BOOKED, ...transposition(OTHER_FACE)],
+  gateway_return: [GATEWAY, [...GATEWAY].reverse()],
+  clock_face_plus: [GATEWAY, ...transposition(CLOCK_FACE)],
+  clock_face_minus: [...transposition(CLOCK_FACE), GATEWAY],
+  other_face_plus: [GATEWAY, ...transposition(OTHER_FACE)],
   backtrack: [...tour(CLOCK_FACE), ...back(tour(CLOCK_FACE))],
   pair_circuit: [[1, 66], ...transposition([1, 3, 0, 64, 67, 66])],
 };
@@ -153,8 +157,8 @@ for (const route of [CLOCK_FACE, OTHER_FACE]) {
   for (const [a, b] of [...tour(route), [route.at(-1), route[0]]]) assert.ok(neighbours[a].includes(b), 'enrolled face seam');
 }
 {
-  // The registered booking: owner 64 reserves slot 1 toward 67, and the archive holds its idle exchange and inverse.
-  const [e64, e67] = BOOKED.map(owner => archived.get(owner)[8]);
+  // Both ends hold the booked slot of this gateway and the readings of its idle exchange and inverse.
+  const [e64, e67] = GATEWAY.map(owner => archived.get(owner)[8]);
   assert.deepEqual([peerOf(64, e64[7]), peerOf(67, e67[7])], [67, 64]);
   assert.deepEqual([e64[3], e64[4], e67[3], e67[4]], [-1, 0, 1, 0]);
   // Every exchange of the shipped kernel is one unit term that swaps the stocks and moves their charge difference.
@@ -163,7 +167,7 @@ for (const route of [CLOCK_FACE, OTHER_FACE]) {
     assert.deepEqual(terms, [{left: b, right: a, amplitudeHalves: 2, coin: null, collar: null, changeThirds: chargeOf(b) - chargeOf(a)}]);
   }
 }
-// The only closed walks of six enrolled seams through seam 1-66, and those through the booked gateway.
+// The simple cycles of six enrolled seams through seam 1-66, and those through the booked gateway.
 function hexagons(a, b) {
   const found = [];
   const walk = path => {
@@ -193,8 +197,10 @@ const divergence = (field, owner) => neighbours[owner].reduce((sum, peer) => {
 function transport(name, shot, clockWord) {
   const {stocks, field} = cohort(shot, clockWord), prior = new Map(stocks);
   const before = new ElectricField(seams, [], seams.map(([a, b]) => [a, b, field.read(a, b)]));
+  const energies = [linkEnergy(field)];
   const ledger = WORDS[name].map(([a, b]) => {
     const step = field.compare(kernel, 'exchange', stocks, a, b, 0);
+    energies.push(linkEnergy(field));
     return {seam: [a, b], stocks_before: step.before, stocks_after: [step.term.left, step.term.right],
       charge_entering_first_thirds: step.term.changeThirds, outward_before: fraction(step.prior),
       outward_after: fraction(step.outward), peer_reads: fraction(step.peer)};
@@ -206,13 +212,14 @@ function transport(name, shot, clockWord) {
     const charge = chargeOf(stocks.get(BigInt(owner))) - chargeOf(prior.get(BigInt(owner)));
     assert.equal(fraction(minus(divergence(field, owner), divergence(before, owner))), String(charge));
   }
-  return {stocks, field, before, ledger, moved, changed, work: minus(linkEnergy(field), linkEnergy(before))};
+  return {stocks, field, before, ledger, moved, changed, energies, work: minus(energies.at(-1), energies[0])};
 }
 
 // ---- the mount: compile the bay at the link value that the reading owner's own seam holds --------
 const STEPS = 512, ALLOWANCE = 0.0002, COUPLING = 1;
 const VISITS = {zero: [0, 1], calibration: [1, 2], held_short: [1, 3], held_long: [5, 8]};
 function weights(branches, setting) {
+  // Every query here is admitted, and the instrument then gives the refusal branch no weight.
   assert.deepEqual(branches.map(b => b.outcome), [0, 1, 'refused']);
   for (const branch of branches) {
     const journal = branch.state.journal;
@@ -260,7 +267,7 @@ function clock(instrument, exposure) {
 
 // ---- arms: every return on shot 0, and the face return on the first shot of each charge-difference class ----
 const sourceOf = shot => {
-  const labels = BOOKED.map(owner => singleLabel(shot, owner)), charges = labels.map(chargeOf);
+  const labels = GATEWAY.map(owner => singleLabel(shot, owner)), charges = labels.map(chargeOf);
   return {labels, charges, difference: charges[0] - charges[1]};
 };
 const classes = new Map();
@@ -272,12 +279,18 @@ assert.deepEqual([...classes].sort((x, y) => x[0] - y[0]), [[-4, 3], [-3, 13], [
 const ARMS = [...Object.keys(WORDS).map(word => [word, 0]),
   ...[...classes.values()].filter(shot => shot).sort((x, y) => x - y).map(shot => ['clock_face_plus', shot])];
 
-const id = parts => sha256(JSON.stringify(parts)).slice(0, 12);
+// Record names are digests salted with a value that only the setting key holds, so the observations name no setting.
+const keyFile = resolve(here, 'scoring.json'), kept = existsSync(keyFile) ? JSON.parse(readFileSync(keyFile, 'utf8')).salt : undefined;
+if (mode === '--verify') assert.match(kept ?? '', /^[0-9a-f]{32}$/, 'the setting key holds the salt of the record names');
+const SALT = kept ?? randomBytes(16).toString('hex');
+const id = parts => sha256(JSON.stringify([SALT, ...parts])).slice(0, 12);
 const observations = [], scoring = [], branchRecords = [], sourceMap = [];
 for (const [word, shot] of ARMS) {
   const source = sourceOf(shot), words = [0, 1].map(clockWord => transport(word, shot, clockWord));
   const mounts = [0, 1].map(end => mount(end, words));
-  const arm = {arm: word, shot, source, swaps: WORDS[word].length,
+  // The difference of the link energies of the two words before the word and after each exchange.
+  const gap = words[0].energies.map((energy, step) => fraction(minus(words[1].energies[step], energy)));
+  const arm = {arm: word, shot, source, swaps: WORDS[word].length, word_energy_gap: gap,
     words: words.map((w, clockWord) => ({clock_word: clockWord, owners_with_changed_stock: w.moved,
       seam_changes_thirds: w.changed, electric_work: fraction(w.work), ledger: w.ledger})),
     mounts: mounts.map(({instrument, ...record}) => record)};
@@ -327,10 +340,11 @@ for (const key of scoring.filter(row => row.role === 'calibration' && [0, 3, -3]
   }
   archivedPanels++;
 }
-assert.ok(archivedPanels >= 12 && archiveDifference <= 1e-12);
+assert.ok(archivedPanels === 14 && archiveDifference <= 1e-12);
 
-// ---- scope: the written loop under the registered face step of the declared chart ----------------
-// The step acts on the change that the word wrote. Owner 1 reads its seam toward 66 after each step.
+// ---- scope: the written loop under the area-weighted face step of the declared chart (construction c2) ----
+// The step is linear and acts here on the change that the word wrote: the part of owner 1's reading toward
+// 66 that comes from the word, after each step.
 const chart = sphereChart({level: LEVEL, seed: String(SEED)});
 function afterSteps(word, steps = 8) {
   const {changed} = transport(word, 0, 0), field = new SphereField(chart);
@@ -342,8 +356,14 @@ function afterSteps(word, steps = 8) {
   for (let n = 0; n < steps; n++) { field.step(); readings.push(fraction(field.read(1, 66))); }
   return readings;
 }
-const fieldSteps = {step: '1/3', chart: 'seeded Level 2 chart of observer 0, area-weighted registered step',
-  owner_1_reads_toward_66: Object.fromEntries(['clock_face_plus', 'other_face_plus'].map(word => [word, afterSteps(word)]))};
+const refusesFraction = (() => {
+  try { new UnifiedInstrument({kernel, orientation: 'double_to_vacancy', incomingFlux: 2 / 7, backend: 'auto'}); } catch { return true; }
+  return false;
+})();
+assert.ok(refusesFraction, 'the commissioned bay admits whole thirds only');
+const fieldSteps = {step: '1/3', chart: 'seeded Level 2 chart of observer 0, faces joined across gateways that are no seams, area the corner count over six',
+  change_of_owner_1_reading_toward_66: Object.fromEntries(['clock_face_plus', 'other_face_plus'].map(word => [word, afterSteps(word)])),
+  bay_refuses_link_two_sevenths: refusesFraction};
 
 // ---- census: the same return through every strict birth seam of the registered spheres ---------------
 // On each sphere of Levels 1 to 4, shot 0: every birth whose seam borders an elementary face, every
@@ -368,8 +388,8 @@ function census(level) {
     drawn.set(x + ',' + y, [double, vacancy, moved]);
     base[double] = moved ? STOCK.up : STOCK.down; base[vacancy] = moved ? STOCK.down : STOCK.up;
   }
-  const tally = {level, owners: sphere.owners, births: born.length, births_with_a_face: 0, faces_by_size: {}, returns: 0,
-    unequal_charges: 0, mounts: 0, link_changes_thirds: new Set()}, rows = [];
+  const tally = {level, owners: sphere.owners, births: born.length, births_with_a_face: 0, birth_faces_by_size: {}, returns: 0,
+    unequal_charges: 0, mount_checks: 0, link_changes_thirds: new Set()}, rows = [], distinct = new Set();
   for (const one of born) {
     const [p, q] = one.owners, [double, vacancy] = drawn.get(p + ',' + q);
     const dart = [0, 1, 2].map(slot => 3 * p + slot).find(d => chart.peers[d] === q && chart.seamOfDart[d] >= 0);
@@ -379,7 +399,8 @@ function census(level) {
     if (faces.length) tally.births_with_a_face++;
     for (const face of faces) {
       const cycle = faceCycle(chart, face), size = cycle.length;
-      tally.faces_by_size[size] = (tally.faces_by_size[size] ?? 0) + 1;
+      tally.birth_faces_by_size[size] = (tally.birth_faces_by_size[size] ?? 0) + 1;
+      distinct.add(face);
       for (let j = 0; j < size; j++) {
         const pair = [cycle[j], cycle[(j + 1) % size]];
         if (pair.includes(p) || pair.includes(q)) continue;
@@ -401,12 +422,13 @@ function census(level) {
           return {stocks, field, change: Number(field.read(p, q).n) - Number(start.n)};
         });
         const labels = [base[a], base[b]], difference = chargeOf(labels[0]) - chargeOf(labels[1]);
-        assert.ok(words[0].change === words[1].change && Math.abs(words[0].change) === Math.abs(difference));
+        const sense = route.indexOf(p) < route.indexOf(q) ? 1 : -1; // the route passes the clock seam from p to q or back
+        assert.ok(words[0].change === words[1].change && words[0].change === sense * difference);
         for (const end of [0, 1]) {
           const {owner, peer, orientation} = mountedBirth(one, end);
           const read = words.map(w => [w.stocks.get(BigInt(owner)), w.stocks.get(BigInt(peer)), Number(w.field.read(owner, peer).n)]);
           assert.deepEqual(compiled(orientation, read[0][2]).map(label => [...label]), read, 'transported words are the compiled code');
-          tally.mounts++;
+          tally.mount_checks++;
         }
         tally.returns++;
         if (difference) tally.unequal_charges++;
@@ -417,11 +439,11 @@ function census(level) {
   }
   rows.sort((x, y) => { for (let i = 0; i < x.length; i++) if (x[i] !== y[i]) return x[i] - y[i]; return 0; });
   // One line per return: level, the two clock owners, the two exchanged owners, face size, their stocks, the change read by the smaller clock owner.
-  return {...tally, link_changes_thirds: [...tally.link_changes_thirds].sort((x, y) => x - y),
+  return {...tally, distinct_faces: distinct.size, link_changes_thirds: [...tally.link_changes_thirds].sort((x, y) => x - y),
     rows_sha256: sha256(rows.map(row => row.join(',')).join('\n'))};
 }
 const spheres = [1, 2, 3, 4].map(census);
-assert.deepEqual(spheres.map(s => [s.births_with_a_face, s.returns, s.mounts]), [[2, 5, 10], [16, 63, 126], [44, 166, 332], [181, 735, 1470]]);
+assert.deepEqual(spheres.map(s => [s.births_with_a_face, s.returns, s.mount_checks]), [[2, 5, 10], [16, 63, 126], [44, 166, 332], [181, 735, 1470]]);
 
 // ---- records ------------------------------------------------------------------------------------
 const order = rows => rows.sort((a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
@@ -429,15 +451,15 @@ const records = {
   'source-map.json': {schema: 'oph.row27.source_written_clock.source_map.v1', collider: COLLIDER, inputs_sha256: INPUTS,
     release: run.release, run: run.run, seed: run.seed, level2_manifest_sha256: sha256(runBytes),
     birth: {index: 0, owners: birth.owners, slots: birth.slots, loads: birth.loads, rank: birth.rank},
-    booked: {owner: BOOKED[0], receiver: BOOKED[1], archived_idle_exchange: {outward_after_exchange: -1, outward_after_inverse: 0}},
+    booked_gateway: {owners: GATEWAY, archived_idle_exchange_read_by_owner_64: {outward_after_exchange: -1, outward_after_inverse: 0}},
     clock_face: CLOCK_FACE, other_face: OTHER_FACE, enrolled_seams: seams.length, strict_seams: strictSeams.length,
-    archived_cohort_check: {shot: 0, owners: OWNERS, disagreements: 0},
+    archived_cohort_check: {shot: 0, owners: OWNERS, fields_equal_to_the_camera: archivedFields},
     first_shot_of_each_charge_difference: Object.fromEntries([...classes].sort((x, y) => x[0] - y[0])),
     reference_clock_archive: {panels_matched: archivedPanels, largest_probability_difference: archiveDifference <= 1e-12 ? '<=1e-12' : String(archiveDifference)},
-    link_energy: 'sum over enrolled seams of E^2/18, E in charge thirds', arms: sourceMap, registered_face_steps: fieldSteps,
+    link_energy: 'sum over enrolled seams of E^2/18, E in charge thirds', arms: sourceMap, declared_face_steps: fieldSteps,
     census: {shot: 0, spheres}},
   'observations.json': {schema: 'oph.row27.source_written_clock.observations.v1', probability_allowance: ALLOWANCE, cohorts: order(observations)},
-  'scoring.json': {schema: 'oph.row27.source_written_clock.scoring.v1', cohorts: order(scoring)},
+  'scoring.json': {schema: 'oph.row27.source_written_clock.scoring.v1', salt: SALT, cohorts: order(scoring)},
   'branches.json': {schema: 'oph.row27.source_written_clock.branches.v1', outcomes: [0, 1, 'refused'], cohorts: order(branchRecords)},
 };
 // Probabilities are compared to 1e-12 across engines; every other entry is exact.

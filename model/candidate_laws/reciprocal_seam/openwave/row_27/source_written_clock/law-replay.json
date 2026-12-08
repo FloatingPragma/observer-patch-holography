@@ -1,14 +1,23 @@
 {
  "schema": "oph.row27.source-written-clock.law-replay.v1",
  "input_sha256": {
-  "source-map.json": "64d13b34fb3fc15d2435bd07f295d2505be2adf135010e6a2b0be9b38ad275b0",
-  "level2-seed2026120113.npz": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb"
+  "source-map.json": "a42935fa2165876110afa52974cea2a0d01039cfd0a92f878301ae6594bb7579",
+  "level1-seed2026120113.npz": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "level2-seed2026120113.npz": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb",
+  "level3-seed2026120113.npz": "61bfc1810eefd91ab2fdd49aaba7e90a5ba15c5ad3598ba4e42c86052848d130",
+  "level4-seed2026120113.npz": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593"
  },
  "archived_owners_reproduced": 320,
+ "archived_bookings_reproduced": 55,
+ "booking_on_the_clock_face": {
+  "source": 67,
+  "receiver": 64
+ },
  "arms_equal_to_collider": 13,
  "exchange_steps_equal_to_collider": 224,
+ "declared_face_steps_equal_to_collider": 16,
  "census_returns_equal_to_collider": 969,
- "census_mounts_equal_to_collider": 1938,
+ "census_mount_checks_equal_to_collider": 1938,
  "closed_transport": {
   "sharp_stock_words": 117649,
   "words": [
@@ -20,7 +29,7 @@
   ],
   "checked": 588245
  },
- "changed_laws": [
+ "changed_charge_tables": [
   {
    "charge_thirds": [
     0,

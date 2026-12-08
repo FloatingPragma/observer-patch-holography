@@ -38,10 +38,12 @@
   ],
   "rank": 12
  },
- "booked": {
-  "owner": 64,
-  "receiver": 67,
-  "archived_idle_exchange": {
+ "booked_gateway": {
+  "owners": [
+   64,
+   67
+  ],
+  "archived_idle_exchange_read_by_owner_64": {
    "outward_after_exchange": -1,
    "outward_after_inverse": 0
   }
@@ -67,7 +69,7 @@
  "archived_cohort_check": {
   "shot": 0,
   "owners": 320,
-  "disagreements": 0
+  "fields_equal_to_the_camera": 5440
  },
  "first_shot_of_each_charge_difference": {
   "0": 4,
@@ -99,6 +101,9 @@
     "difference": 1
    },
    "swaps": 0,
+   "word_energy_gap": [
+    "1/2"
+   ],
    "words": [
     {
      "clock_word": 0,
@@ -193,6 +198,11 @@
     "difference": 1
    },
    "swaps": 2,
+   "word_energy_gap": [
+    "1/2",
+    "1/2",
+    "1/2"
+   ],
    "words": [
     {
      "clock_word": 0,
@@ -361,6 +371,19 @@
     "difference": 1
    },
    "swaps": 10,
+   "word_energy_gap": [
+    "1/2",
+    "1/2",
+    "1/2",
+    "1/2",
+    "0",
+    "-1/2",
+    "-1/2",
+    "1/3",
+    "5/6",
+    "5/6",
+    "5/6"
+   ],
    "words": [
     {
      "clock_word": 0,
@@ -879,6 +902,19 @@
     "difference": 1
    },
    "swaps": 10,
+   "word_energy_gap": [
+    "1/2",
+    "1/2",
+    "1/2",
+    "-1/3",
+    "-5/6",
+    "-5/6",
+    "-2/3",
+    "1/6",
+    "1/6",
+    "1/6",
+    "1/6"
+   ],
    "words": [
     {
      "clock_word": 0,
@@ -1397,6 +1433,19 @@
     "difference": 1
    },
    "swaps": 10,
+   "word_energy_gap": [
+    "1/2",
+    "1/2",
+    "1/2",
+    "1/2",
+    "1/2",
+    "1/2",
+    "1/2",
+    "1/2",
+    "1/2",
+    "1/2",
+    "1/2"
+   ],
    "words": [
     {
      "clock_word": 0,
@@ -1915,6 +1964,19 @@
     "difference": 1
    },
    "swaps": 10,
+   "word_energy_gap": [
+    "1/2",
+    "1/2",
+    "1/2",
+    "-1/3",
+    "-5/6",
+    "-5/6",
+    "-5/6",
+    "-1/3",
+    "1/2",
+    "1/2",
+    "1/2"
+   ],
    "words": [
     {
      "clock_word": 0,
@@ -2371,6 +2433,19 @@
     "difference": 1
    },
    "swaps": 10,
+   "word_energy_gap": [
+    "1/2",
+    "-1/2",
+    "0",
+    "1/2",
+    "4/3",
+    "11/6",
+    "11/6",
+    "4/3",
+    "1/2",
+    "0",
+    "-1/2"
+   ],
    "words": [
     {
      "clock_word": 0,
@@ -2889,6 +2964,19 @@
     "difference": 4
    },
    "swaps": 10,
+   "word_energy_gap": [
+    "1/2",
+    "1/2",
+    "1/2",
+    "1/2",
+    "1",
+    "1/2",
+    "1/2",
+    "7/3",
+    "11/6",
+    "11/6",
+    "11/6"
+   ],
    "words": [
     {
      "clock_word": 0,
@@ -3407,6 +3495,19 @@
     "difference": -4
    },
    "swaps": 10,
+   "word_energy_gap": [
+    "1/2",
+    "1/2",
+    "1/2",
+    "1/2",
+    "-1/3",
+    "-5/6",
+    "-5/6",
+    "-5/3",
+    "-5/6",
+    "-5/6",
+    "-5/6"
+   ],
    "words": [
     {
      "clock_word": 0,
@@ -3925,6 +4026,19 @@
     "difference": 0
    },
    "swaps": 10,
+   "word_energy_gap": [
+    "1/2",
+    "1/2",
+    "1/2",
+    "1/2",
+    "-1/3",
+    "-5/6",
+    "-5/6",
+    "-1/3",
+    "1/2",
+    "1/2",
+    "1/2"
+   ],
    "words": [
     {
      "clock_word": 0,
@@ -4381,6 +4495,19 @@
     "difference": -1
    },
    "swaps": 10,
+   "word_energy_gap": [
+    "1/2",
+    "1/2",
+    "1/2",
+    "1/2",
+    "-1/3",
+    "-5/6",
+    "-5/6",
+    "-2/3",
+    "1/6",
+    "1/6",
+    "1/6"
+   ],
    "words": [
     {
      "clock_word": 0,
@@ -4899,6 +5026,19 @@
     "difference": -3
    },
    "swaps": 10,
+   "word_energy_gap": [
+    "1/2",
+    "1/2",
+    "1/2",
+    "1/2",
+    "0",
+    "-1/2",
+    "-1/2",
+    "-1",
+    "-1/2",
+    "-1/2",
+    "-1/2"
+   ],
    "words": [
     {
      "clock_word": 0,
@@ -5417,6 +5557,19 @@
     "difference": 3
    },
    "swaps": 10,
+   "word_energy_gap": [
+    "1/2",
+    "1/2",
+    "1/2",
+    "1/2",
+    "1",
+    "1/2",
+    "1/2",
+    "2",
+    "3/2",
+    "3/2",
+    "3/2"
+   ],
    "words": [
     {
      "clock_word": 0,
@@ -5921,10 +6074,10 @@
    ]
   }
  ],
- "registered_face_steps": {
+ "declared_face_steps": {
   "step": "1/3",
-  "chart": "seeded Level 2 chart of observer 0, area-weighted registered step",
-  "owner_1_reads_toward_66": {
+  "chart": "seeded Level 2 chart of observer 0, faces joined across gateways that are no seams, area the corner count over six",
+  "change_of_owner_1_reading_toward_66": {
    "clock_face_plus": [
     "1",
     "2/7",
@@ -5947,7 +6100,8 @@
     "109117920536205619212683185169/727935754285585729091955181050",
     "-84183520416419983070391906156633829967/476447851841079697235767405973362330800"
    ]
-  }
+  },
+  "bay_refuses_link_two_sevenths": true
  },
  "census": {
   "shot": 0,
@@ -5957,18 +6111,19 @@
     "owners": 80,
     "births": 3,
     "births_with_a_face": 2,
-    "faces_by_size": {
+    "birth_faces_by_size": {
      "5": 1,
      "6": 1
     },
     "returns": 5,
     "unequal_charges": 3,
-    "mounts": 10,
+    "mount_checks": 10,
     "link_changes_thirds": [
      -4,
      0,
      1
     ],
+    "distinct_faces": 2,
     "rows_sha256": "0babc1bd3daaaf0663cbb46507db74d7f912d96283e8654ec650209b50572c35"
    },
    {
@@ -5976,12 +6131,12 @@
     "owners": 320,
     "births": 20,
     "births_with_a_face": 16,
-    "faces_by_size": {
+    "birth_faces_by_size": {
      "6": 21
     },
     "returns": 63,
     "unequal_charges": 39,
-    "mounts": 126,
+    "mount_checks": 126,
     "link_changes_thirds": [
      -4,
      -3,
@@ -5991,6 +6146,7 @@
      3,
      4
     ],
+    "distinct_faces": 18,
     "rows_sha256": "3335c39818f7280e449a22d617ebd1b77423e0fdfd60a78004f482609285851b"
    },
    {
@@ -5998,13 +6154,13 @@
     "owners": 1280,
     "births": 61,
     "births_with_a_face": 44,
-    "faces_by_size": {
+    "birth_faces_by_size": {
      "5": 2,
      "6": 54
     },
     "returns": 166,
     "unequal_charges": 102,
-    "mounts": 332,
+    "mount_checks": 332,
     "link_changes_thirds": [
      -4,
      -3,
@@ -6014,6 +6170,7 @@
      3,
      4
     ],
+    "distinct_faces": 55,
     "rows_sha256": "3dcc942e2191ef83a313163d288eedb1fbaa74c2a8c7abfe910c83f13d82fad3"
    },
    {
@@ -6021,13 +6178,13 @@
     "owners": 5120,
     "births": 218,
     "births_with_a_face": 181,
-    "faces_by_size": {
+    "birth_faces_by_size": {
      "5": 3,
      "6": 243
     },
     "returns": 735,
     "unequal_charges": 481,
-    "mounts": 1470,
+    "mount_checks": 1470,
     "link_changes_thirds": [
      -4,
      -3,
@@ -6037,6 +6194,7 @@
      3,
      4
     ],
+    "distinct_faces": 237,
     "rows_sha256": "718ac017e7e54ba93aae069710f9173b8fcd70d6be3cabd100ed7d881975303b"
    }
   ]
