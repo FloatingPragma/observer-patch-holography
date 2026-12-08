@@ -75,12 +75,13 @@ class ReceiptTests(Records):
         branches = stored("branches.json")
         self.assertEqual(experiment.retained_outcomes(self.observations, branches), 480)
         rows = {row["id"]: row for row in self.observations["cohorts"]}
-        for field, index, value in (("phase", 2, 1e-9), ("flux", 0, 0.25), ("phase_y", 1, float("nan"))):
+        for field, index, value, message in (("phase", 2, 1e-9, "invalid phase outcome law"), ("flux", 0, 0.25, "invalid flux outcome law"),
+                                             ("phase_y", 1, float("nan"), "invalid phase_y probability")):
             changed = copy.deepcopy(branches)
             changed["cohorts"][0]["final"][field][index] = value
-            with self.assertRaises(ValueError):
+            with self.assertRaisesRegex(ValueError, message):
                 experiment.retained_outcomes(self.observations, changed)
-        with self.assertRaises(ValueError):
+        with self.assertRaisesRegex(ValueError, "observation differs from its outcome branch"):
             check_projection(branches["cohorts"][0], dict(rows[branches["cohorts"][0]["id"]], initial={"flux": 0.5, "phase": 0.5}), 2e-10)
 
 
@@ -151,14 +152,43 @@ class KeyTests(Records):
                                  ("lambda", -0.25), ("source_charge_difference_thirds", 3), ("source_labels", [1, 1])):
                 key = copy.deepcopy(self.key)
                 next(s for s in key["cohorts"] if s["id"] == self.name("clock_face_plus", 0, 66, role))[field] = value
-                with self.subTest(role=role, field=field), self.assertRaisesRegex(ValueError, "setting key disagrees"):
+                # The salted name binds the exposure, and the source map binds every other field.
+                message = "names another" if field == "exposure_over_pi" else "setting key disagrees"
+                with self.subTest(role=role, field=field), self.assertRaisesRegex(ValueError, message):
                     self.score(key=key)
 
+    def test_a_consistently_relabelled_key_row_is_rejected(self):
+        """Key rows rewritten as other preparations with matching links and coefficients are refused."""
+        fields = ("arm", "outward_link_thirds", "lambda", "winding_on_clock_seam")
+        names = [self.name(arm, 0, 1, "held_short") for arm in ("gateway_return", "clock_face_plus")]
+        key = copy.deepcopy(self.key)
+        first, second = (next(s for s in key["cohorts"] if s["id"] == name) for name in names)
+        swapped = {k: first[k] for k in fields}
+        first.update({k: second[k] for k in fields})
+        second.update(swapped)                       # two rows exchange their preparations and keep their names
+        with self.assertRaisesRegex(ValueError, "names another"):
+            self.score(key=key)
+        key = copy.deepcopy(self.key)
+        next(s for s in key["cohorts"] if s["id"] == names[0]).update({k: self.settings[names[1]][k] for k in fields})
+        with self.assertRaisesRegex(ValueError, "one visit"):
+            self.score(key=key)
+        key = copy.deepcopy(self.key)
+        for row in key["cohorts"]:
+            if row["arm"] == "gateway_return":
+                row["arm"] = "backtrack"
+        with self.assertRaisesRegex(ValueError, "one visit"):
+            self.score(key=key)
+        key = copy.deepcopy(self.key)
+        next(s for s in key["cohorts"] if s["id"] == self.name("untouched", 0, 1, "zero"))["lambda"] = -0.49
+        with self.assertRaisesRegex(ValueError, "setting key disagrees"):
+            self.score(key=key)
+
     def test_a_key_that_names_another_visit_or_end_is_rejected(self):
-        for field, value in (("role", "held_long"), ("owner", 66), ("cohort", "0" * 12)):
+        for field, value, message in (("role", "held_long", "one visit"), ("owner", 66, "one visit"),
+                                      ("cohort", "0" * 12, "names another")):
             key = copy.deepcopy(self.key)
             next(s for s in key["cohorts"] if s["id"] == self.name("backtrack", 0, 1, "held_short"))[field] = value
-            with self.subTest(field=field), self.assertRaisesRegex(ValueError, "names another"):
+            with self.subTest(field=field), self.assertRaisesRegex(ValueError, message):
                 self.score(key=key)
 
     def test_the_coefficient_is_the_energy_difference_of_the_two_words(self):
@@ -235,7 +265,7 @@ class TransportTests(unittest.TestCase):
     def test_changed_charge_tables_are_restored_and_change_the_written_link(self):
         table = electric.CHARGE_THIRDS
         links = [source_map.replay(self.sphere, "clock_face_plus", 0)["mounts"][0]["outward_link_thirds"]]
-        for charges in source_map.CHANGED_LAWS:
+        for charges in source_map.CHANGED_TABLES:
             with source_map.calibration(charges):
                 links.append(source_map.replay(self.sphere, "clock_face_plus", 0)["mounts"][0]["outward_link_thirds"])
         self.assertEqual((links, electric.CHARGE_THIRDS), ([1, 0, 2], table))
@@ -246,8 +276,15 @@ class TransportTests(unittest.TestCase):
         try:
             self.sphere.rows = rows.copy()
             self.sphere.rows[67][22], self.sphere.rows[64][22] = source_map.LOST, source_map.ACQUIRED
-            with self.assertRaises(ValueError):
+            with self.assertRaisesRegex(ValueError, "booking on the clock face"):
                 self.sphere.check_archive()
+            self.sphere.rows = rows
+            archived = self.sphere.archived
+            self.sphere.archived = archived.copy()
+            self.sphere.archived[12][3] = 0          # an idle reading on an owner without a booking
+            with self.assertRaisesRegex(ValueError, "material rows do not"):
+                self.sphere.check_archive()
+            self.sphere.archived = archived
         finally:
             self.sphere.rows = rows
 

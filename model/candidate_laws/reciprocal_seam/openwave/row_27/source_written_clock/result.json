@@ -3,7 +3,7 @@
  "input_sha256": {
   "observations.json": "6b3867750d280b04c4b4201ccb52613c2ca01bc0a3fb49a5235afc9c59ec001a",
   "scoring.json": "d2e352944d0181627e8ec533a62e55395b5f1916ec7fc210b28f660076bee528",
-  "source-map.json": "a42935fa2165876110afa52974cea2a0d01039cfd0a92f878301ae6594bb7579",
+  "source-map.json": "a067fc97443677bfb0f10f4f34d3e0e18669cd481909707c5369e096d21c581f",
   "branches.json": "c6e6708f2d97c4a2d9a2cb0b081993c03c2cd94fead5dfd8d176a0265e4f23ed"
  },
  "blind": [
@@ -1630,6 +1630,8 @@
   "largest_constant_witness_bound": 0.0006003,
   "largest_witness_identity_residual": 1.56603532459e-06,
   "distinct_moving_panels": 21,
+  "distinct_held_forecasts": 14,
+  "distinct_witness_changes": 18,
   "distinct_link_values": 7,
   "matched_work": {
    "electric_work_on_w0_and_w1": {

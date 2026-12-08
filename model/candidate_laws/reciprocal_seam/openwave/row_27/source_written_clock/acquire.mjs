@@ -331,6 +331,7 @@ assert.equal(new Set(observations.map(r => r.id)).size, observations.length);
 // three thirds have to return the archived cohorts of the prepared link values 0, +3 and -3.
 const archive = JSON.parse(bytes('science/reference_clock/results.json'));
 let archivedPanels = 0, archiveDifference = 0;
+const archivedCohorts = new Set();
 for (const key of scoring.filter(row => row.role === 'calibration' && [0, 3, -3].includes(row.outward_link_thirds))) {
   const panel = archive.panels.find(p => p.readingOwner === key.owner && p.incomingFluxThirds === key.outward_link_thirds &&
     p.coupling === COUPLING && p.exposure.piNumerator === 1 && p.exposure.piDenominator === 2);
@@ -339,8 +340,9 @@ for (const key of scoring.filter(row => row.role === 'calibration' && [0, 3, -3]
     archiveDifference = Math.max(archiveDifference, Math.abs(branch.probability - fresh.final[group.reader][i]));
   }
   archivedPanels++;
+  archivedCohorts.add(archive.panels.indexOf(panel));
 }
-assert.ok(archivedPanels === 14 && archiveDifference <= 1e-12);
+assert.ok(archivedPanels === 14 && archivedCohorts.size === 6 && archiveDifference <= 1e-12);
 
 // ---- scope: the written loop under the area-weighted face step of the declared chart (construction c2) ----
 // The step is linear and acts here on the change that the word wrote: the part of owner 1's reading toward
@@ -455,7 +457,8 @@ const records = {
     clock_face: CLOCK_FACE, other_face: OTHER_FACE, enrolled_seams: seams.length, strict_seams: strictSeams.length,
     archived_cohort_check: {shot: 0, owners: OWNERS, fields_equal_to_the_camera: archivedFields},
     first_shot_of_each_charge_difference: Object.fromEntries([...classes].sort((x, y) => x[0] - y[0])),
-    reference_clock_archive: {panels_matched: archivedPanels, largest_probability_difference: archiveDifference <= 1e-12 ? '<=1e-12' : String(archiveDifference)},
+    reference_clock_archive: {ends_matched: archivedPanels, archived_panels: archivedCohorts.size,
+      largest_probability_difference: archiveDifference <= 1e-12 ? '<=1e-12' : String(archiveDifference)},
     link_energy: 'sum over enrolled seams of E^2/18, E in charge thirds', arms: sourceMap, declared_face_steps: fieldSteps,
     census: {shot: 0, spheres}},
   'observations.json': {schema: 'oph.row27.source_written_clock.observations.v1', probability_allowance: ALLOWANCE, cohorts: order(observations)},
@@ -479,4 +482,5 @@ for (const [name, data] of Object.entries(records)) {
   else close(JSON.parse(readFileSync(path, 'utf8')), JSON.parse(JSON.stringify(data)), name);
 }
 console.log(`${mode === '--write' ? 'Wrote' : 'Verified'} ${sourceMap.length} source arms, ${observations.length} clock panels, ` +
-  `${archivedPanels} panels of the reference-clock archive and ${spheres.reduce((sum, s) => sum + s.returns, 0)} census returns.`);
+  `${archivedPanels} ends against ${archivedCohorts.size} panels of the reference-clock archive and ` +
+  `${spheres.reduce((sum, s) => sum + s.returns, 0)} census returns.`);

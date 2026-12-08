@@ -33,7 +33,7 @@ OTHER_FACE = (64, 48, 51, 50, 65, 67)
 UP, DOWN = 4, 5
 # Changed charge tables of the calibration control: the colour charge set to zero and doubled. The alphabet,
 # the routing, the exchange rule and the weak charges of the clock pair stay as registered.
-CHANGED_LAWS = ((0, 0, 0, 0, 0, -3, -3), (0, 2, 2, 2, 0, -3, -3))
+CHANGED_TABLES = ((0, 0, 0, 0, 0, -3, -3), (0, 2, 2, 2, 0, -3, -3))
 ACQUIRED, LOST = 1, 7                # terminal status byte 22 of a material row: booking acquired, grant lost
 STEP = Fraction(1, 3)
 
@@ -155,7 +155,9 @@ class Sphere:
                 moved = rest + charge(stocks[peer]) - charge(stocks[owner])
                 if [int(x) for x in self.archived[owner][[3, 4, 7]]] != [moved, rest, own]:
                     raise ValueError(f"Archived booking of owner {owner} differs")
-        if sum(int(row[7]) != -128 for row in self.archived) != 2 * len(sources):
+        booked = [owner for owner, row in enumerate(self.archived) if int(row[7]) != -128]
+        if len(booked) != 2 * len(sources) or any([int(x) for x in row[[3, 4]]] != [-128, -128]
+                                                   for owner, row in enumerate(self.archived) if owner not in booked):
             raise ValueError("An electric row holds a booking that the material rows do not")
         # On the clock face the one acquired booking runs from owner 67 to owner 64, whose own proposal lost.
         face = {owner: int(self.rows[owner][22]) for owner in CLOCK_FACE}
@@ -414,7 +416,7 @@ def census(level):
     return tally
 
 
-def changed_law(sphere, charges):
+def changed_table(sphere, charges):
     """The face return of shot 0 under another charge table: every stock returns and the link follows the table.
 
     The exchange rule is the registered one. The control changes the calibration it acts on.
@@ -464,7 +466,7 @@ def run():
             "census_returns_equal_to_collider": sum(s["returns"] for s in spheres),
             "census_mount_checks_equal_to_collider": sum(s["mount_checks"] for s in spheres),
             "closed_transport": exhaustive(),
-            "changed_charge_tables": [changed_law(sphere, charges) for charges in CHANGED_LAWS]}
+            "changed_charge_tables": [changed_table(sphere, charges) for charges in CHANGED_TABLES]}
 
 
 if __name__ == "__main__":

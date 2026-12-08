@@ -114,16 +114,25 @@ def check_key(observations, key, source_map):
     if rows.keys() != settings.keys() or len(rows) != len(observations["cohorts"]) or len(settings) != len(key["cohorts"]):
         raise ValueError("Observation and setting records differ")
     arms = {(arm["arm"], arm["shot"]): arm for arm in source_map["arms"]}
+
+    def digest(*parts):
+        return hashlib.sha256(json.dumps([key["salt"], *parts], separators=(",", ":")).encode()).hexdigest()[:12]
+
+    if len({(s["arm"], s["shot"], s["owner"], s["role"]) for s in settings.values()}) != len(settings):
+        raise ValueError("Two key rows name one visit")
     for name, setting in settings.items():
         row, arm = rows[name], arms[setting["arm"], setting["shot"]]
-        if (row["cohort"], row["owner"], row["role"]) != (setting["cohort"], setting["owner"], setting["role"]):
+        # The salted names bind every row to its visit and every token to one preparation.
+        if (name != digest("source-written-clock", setting["arm"], setting["shot"], setting["owner"], setting["exposure_over_pi"])
+                or setting["cohort"] != digest("cohort", setting["arm"], setting["shot"])
+                or (row["cohort"], row["owner"], row["role"]) != (setting["cohort"], setting["owner"], setting["role"])):
             raise ValueError(f"{name}: the key names another cohort, end or visit")
         mount = next(m for m in arm["mounts"] if m["owner"] == setting["owner"])
         link, source = setting["outward_link_thirds"], arm["source"]
         if (setting["exposure_over_pi"] != EXPOSURES[setting["role"]] or mount.get("outward_link_thirds") != link
                 or link != (1 if setting["owner"] == 1 else -1) * setting["winding_on_clock_seam"] * source["difference"]
                 or (setting["source_labels"], setting["source_charge_difference_thirds"]) != (source["labels"], source["difference"])
-                or Fraction(setting["lambda"]).limit_denominator(18) != REFERENCE + SLOPE[setting["owner"]] * link):
+                or abs(Fraction(setting["lambda"]) - REFERENCE - SLOPE[setting["owner"]] * link) > Fraction(1, 10**12)):
             raise ValueError(f"{name}: the setting key disagrees with the source map")
         # The coefficient is minus the difference of the link energies of the two words after the source word.
         if REFERENCE + SLOPE[setting["owner"]] * link != -Fraction(arm["word_energy_gap"][-1]):
@@ -141,6 +150,7 @@ def score(observations, key, source_map, readings):
     summary = {"cohort_ends": 0, "held_forecasts": 0, "slowed_reference_excluded": 0, "slowed_reference_agrees": 0,
                "witness_changed": 0, "witness_constant": 0}
     widths, margins, rival_gaps, changed, constant, identity, table = [], [], [], [], [], [], []
+    distinct = {"forecasts": set(), "witness_changes": set()}
     for (cohort, owner), entry in sorted(readings.items()):
         setting = by_cohort[cohort, owner]["calibration"]
         link, coefficient = setting["outward_link_thirds"], REFERENCE + SLOPE[owner] * setting["outward_link_thirds"]
@@ -154,6 +164,8 @@ def score(observations, key, source_map, readings):
             if (record["verdict"] == "changed") != (link != 0):
                 raise ValueError(f"{record['id']}: witness verdict differs from the written link")
             (changed if link else constant).append((min if link else max)(abs(Fraction(str(x))) for x in record["change"]))
+            if link:
+                distinct["witness_changes"].add(tuple(record["change"]))
             summary["witness_changed" if link else "witness_constant"] += 1
             # Proposition: the witness changes by d times the drop of the flux query.
             drop = Fraction(str(row["initial"]["flux"])) - Fraction(str(row["final"]["flux"]))
@@ -165,6 +177,7 @@ def score(observations, key, source_map, readings):
             if not (forecast[0] <= measured[0] and measured[1] <= forecast[1]):
                 raise ValueError(f"{record['id']}: withheld singlet band leaves its forecast")
             margins.append(min(measured[0] - forecast[0], forecast[1] - measured[1]))
+            distinct["forecasts"].add(tuple(record["forecast"]))
             excluded = not overlaps(record["slowed_reference"], measured)
             if excluded != (link != 0):
                 raise ValueError(f"{record['id']}: wrong verdict on the slowed reference clock")
@@ -219,7 +232,8 @@ def score(observations, key, source_map, readings):
         smallest_witness_change=down(min(changed)),
         largest_constant_witness_bound=up(max(constant)),
         largest_witness_identity_residual=float(max(identity)),
-        distinct_moving_panels=len(panels),
+        distinct_moving_panels=len(panels), distinct_held_forecasts=len(distinct["forecasts"]),
+        distinct_witness_changes=len(distinct["witness_changes"]),
         distinct_link_values=len({s["outward_link_thirds"] for s in settings.values() if s["owner"] == 1}),
         matched_work={"electric_work_on_w0_and_w1": {arm: w for (arm, _), w in work.items()},
                       "smallest_singlet_separation": down(min(separation(a, b, "phase") for a, b in pairs))},
@@ -283,7 +297,7 @@ if __name__ == "__main__":
     mode.add_argument("--verify", action="store_true")
     args = parser.parse_args()
     if not args.write and not args.verify:
-        # With no setting key a reader still decodes every cohort.
+        # The reader needs no setting key.
         blind = read_blind(loads((HERE / "observations.json").read_bytes()))
         print(json.dumps([blind[k] for k in sorted(blind)], indent=1))
     else:
