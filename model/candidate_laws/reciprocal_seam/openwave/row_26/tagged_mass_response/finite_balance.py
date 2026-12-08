@@ -52,25 +52,19 @@ def encoder(sites, words, parities):
     return settings, averages
 
 
-def count_error(n, cap, systematic):
-    # Bernstein with x=8 gives simultaneous failure probability <=14 exp(-8).
-    return remote_fringe.sqrt_upper(16*cap/n) + Q(16, 3*n) + systematic + Q(1, 2**52)
-
-
 def read_energy(counts, n, cap, systematic):
     """Use only the two calibration counts and the five anonymously prepared banks."""
     if (type(n) is not int or n <= 0 or len(counts) != 7 or
             any(type(k) is not int or not 0 <= k <= n for k in counts)):
         raise ValueError("The two calibrations and five readings require complete binary banks")
-    if not 0 < cap <= 1 or systematic < 0:
-        raise ValueError("Invalid probability cap or systematic uncertainty")
-    delta = count_error(n, cap, systematic)
+    # Seven banks at exponent eight have simultaneous failure probability <=14 exp(-8).
+    delta = remote_fringe.binomial_error(n, cap, systematic, 8)
     rest, marker, *readings = [Q(k, n) for k in counts]
     gap = marker-rest
-    if gap <= 2*delta:
+    if abs(gap) <= 2*delta:
         raise ValueError("The two finite calibration banks do not resolve the marker")
     weights = [(p-rest)/gap for p in readings]
-    error = 2*delta/gap
+    error = 2*delta/abs(gap)
     if any(w < -error or w > 1+error for w in weights):
         raise ValueError("A held count is incompatible with the calibrated family")
     # Projection onto [0,1] cannot increase the error of a population estimate.
@@ -94,8 +88,8 @@ def experiment(sharp, birth, cap, n, rng, encoded, truth, stock_only):
                                       for pop in encoded)]
     counts = [int(rng.binomial(n, float(p))) for p in probabilities]
     value, radius = read_energy(counts, n, cap, systematic)
-    delta = count_error(n, cap, systematic)
-    min_observed_gap = marker-rest-marker_error-rest_error-2*delta
+    delta = remote_fringe.binomial_error(n, cap, systematic, 8)
+    min_observed_gap = abs(marker-rest)-marker_error-rest_error-2*delta
     if min_observed_gap <= 2*delta:
         raise ArithmeticError("The calibrated endpoints do not certify a finite inversion")
     worst_radius = 74*delta/min_observed_gap

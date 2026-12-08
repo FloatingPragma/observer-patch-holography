@@ -67,13 +67,29 @@ def tour(word, schedule, edges, faces):
     return positions, final
 
 
-def trace(edges, fields, faces, taps):
+def clock_hand(face, tap):
+    """Successive local seam readings and their signed increments on an isolated reference."""
+    field = ElectricField(links(face), dict.fromkeys(links(face), 1), faces=[face])
+    past = field.read(*tap)
+    while True:
+        now = field.read(*tap)
+        yield now, (now-past)/STEP
+        past = now
+        field.step(STEP)
+
+
+def trace(edges, fields, faces, taps, reference_faces, offsets=(0, 0)):
     apparatus = ElectricField(edges, fields, faces=faces)
-    samples = []
+    hands = [clock_hand(face, tap) for face, tap in zip(reference_faces, taps, strict=True)]
+    for hand, lead in zip(hands, offsets, strict=True):
+        for _ in range(lead):
+            next(hand)
+    tapes = [[] for _ in taps]
     for _ in range(WINDOW+1):
-        samples.append([apparatus.read(*tap) for tap in taps])
+        for tape, hand, tap in zip(tapes, hands, taps, strict=True):
+            tape.append((next(hand), apparatus.read(*tap)))
         apparatus.step(STEP)
-    return samples
+    return tapes
 
 
 def incidence_trace(edges, fields, faces, taps):
@@ -93,21 +109,30 @@ def incidence_trace(edges, fields, faces, taps):
     return series
 
 
-def local_calendar(face, tap):
-    # A matched isolated circulation clock at each receiver, paired at the
-    # corresponding local outlet appointments in each commissioned run.
-    field = ElectricField(links(face), dict.fromkeys(links(face),1), faces=[face])
-    past = field.read(*tap)
-    ticks = [(past,Q(0))]
-    for _ in range(WINDOW):
-        field.step(STEP)
-        now = field.read(*tap)
-        ticks.append((now,(now-past)/STEP))
-        past = now
+def decode_tape(tape, first=0):
     decoder = clock_decoder()
-    if [decoder.get(t) for t in ticks] != list(range(WINDOW+1)):
-        raise ArithmeticError("The local circulation hand did not identify every appointment")
-    return [[str(a),str(b)] for a,b in ticks]
+    readings = {}
+    for word, flux in tape:
+        mark = decoder.get(word)
+        if mark is None or not first <= mark <= first+WINDOW:
+            raise ValueError("The clock word lies outside the declared local aperture")
+        if mark in readings:
+            raise ValueError("Duplicate local clock mark")
+        readings[mark] = flux
+    if len(readings) != WINDOW+1:
+        raise ValueError("Missing local clock mark")
+    return readings
+
+
+def first_departures(signal, sham):
+    marks, values = [], []
+    for trial, blank in zip(signal, sham, strict=True):
+        if trial.keys() != blank.keys():
+            raise ValueError("The receiving clock apertures differ")
+        mark = next((k for k in sorted(trial) if trial[k] != blank[k]), None)
+        marks.append(mark)
+        values.append(None if mark is None else trial[mark]-blank[mark])
+    return marks, values
 
 
 def projected_material(acts, words):
@@ -144,6 +169,10 @@ def run():
     if sp.simplify(energies[1]-energies[0]) != sp.sqrt(3):
         raise ArithmeticError("The field comparison did not use the extremal material sources")
     panels = {}
+    word_marks = clock_decoder()
+    recorded_clocks = None
+    live = {}
+    advanced = {}
     field_work = {}
     for mode,schedule in MODES.items():
         after = [tour(w,schedule,edges,faces) for w in words]
@@ -155,10 +184,29 @@ def run():
         field_work[mode] = sum(v*v for v in fields.values())/Q(18)
         panels[mode] = {}
         for name,active in (("live",faces), ("middle_shuttered",[first,third])):
-            sample = trace(edges,fields,active,taps)
-            if sample != incidence_trace(edges,fields,active,taps):
+            tapes = trace(edges, fields, active, taps, faces[1:])
+            if [[flux for _, flux in pair] for pair in zip(*tapes, strict=True)] != incidence_trace(edges,fields,active,taps):
                 raise ArithmeticError("Independent curl evolution gives different observer records")
+            panel = [decode_tape(tape) for tape in tapes]
+            # Share the clock-word columns in the receipt only after comparing
+            # the paired records from each receiver, tour and shutter setting.
+            words_seen = []
+            for tape in tapes:
+                ordered_words = sorted((word for word, _ in tape), key=word_marks.__getitem__)
+                words_seen.append([[str(a), str(b)] for a, b in ordered_words])
+            if recorded_clocks is not None and words_seen != recorded_clocks:
+                raise ArithmeticError("Matched tours gave different local reference words")
+            recorded_clocks = words_seen
+            sample = [[readings[mark] for readings in panel] for mark in sorted(panel[0])]
             panels[mode][name] = sample
+            if name == "live":
+                live[mode] = panel
+        if mode in ("out_and_back", "forward"):
+            # Give only the far reference a head start; the signal is untouched.
+            leads = (0, 1)
+            tapes = trace(edges, fields, faces, taps, faces[1:], leads)
+            advanced[mode] = [decode_tape(tape, first=lead)
+                              for tape, lead in zip(tapes, leads, strict=True)]
     if (field_work["out_and_back"] != Q(23,18) or
             any(field_work[k]-field_work["out_and_back"] != 3 for k in ("forward","reverse"))):
         raise ArithmeticError("The signed tours need the same independently measured electric work")
@@ -170,18 +218,22 @@ def run():
                for n,b,r in zip(oppose,ref,line,strict=True)):
             raise ArithmeticError("Reversing the source current failed to reverse the observed signal")
         residuals[aperture] = signed
-    signal = residuals["live"]
-    first_marks = [next((n for n,line in enumerate(signal) if line[i]),None) for i in range(len(taps))]
-    if (first_marks != [1,2] or [signal[1][0],signal[2][1]] != [Q(1,3),Q(1,27)]
+    first_marks, arrivals = first_departures(live["forward"], live["out_and_back"])
+    advanced_marks, advanced_arrivals = first_departures(advanced["forward"], advanced["out_and_back"])
+    if (first_marks != [1,2] or arrivals != [Q(1,3),Q(1,27)]
             or any(any(line) for line in residuals["middle_shuttered"])):
         raise ArithmeticError("The receiving seams failed their marked arrivals or shutter control")
+    if advanced_marks != [1,3] or advanced_arrivals != arrivals:
+        raise ArithmeticError("Advancing the far reference failed to shift its recorded arrival")
     return dict(release=measure.RELEASE, run=measure.RUN, manifest_sha256=measure.MANIFEST,
                 camera_sha256=source_patch.CAMERA_SHA256, faces=faces, receiver_seams=taps,
                 neutral_word_order=[w[0][3] for w in words], lower_charge=measure.ROOT,
                 aligned_and_reversed_material=list(map(str,energies)),
                 field_energy={k:str(v) for k,v in field_work.items()},
-                local_clock_words=[local_calendar(f,t) for f,t in zip(faces[1:],taps,strict=True)],
-                first_local_marks=first_marks, positive_first_signed_flux=["1/3","1/27"],
+                local_clock_words=recorded_clocks,
+                first_local_marks=first_marks, positive_first_signed_flux=list(map(str, arrivals)),
+                far_reference_one_turn_ahead=dict(first_local_marks=advanced_marks,
+                                                   first_signed_flux=list(map(str, advanced_arrivals))),
                 raw_flux_by_local_mark={
                     k:{a:[list(map(str,line)) for line in s] for a,s in readings.items()}
                     for k,readings in panels.items()})

@@ -84,6 +84,11 @@ class RemoteReaderTest(unittest.TestCase):
         energy, error = finite_balance.read_energy(counts, copies, Q(1, 4), 0)
         self.assertEqual(energy, Q(309, 4))
         self.assertLess(error, Q(1, 8))
+        # A receiver which reports the complementary outcome reverses the
+        # calibration contrast while measuring the same original energy.
+        complemented = [copies-count for count in counts]
+        self.assertEqual(finite_balance.read_energy(complemented, copies, 1, 0),
+                         finite_balance.read_energy(counts, copies, 1, 0))
         with self.assertRaisesRegex(ValueError, "resolve the marker"):
             finite_balance.read_energy([counts[0], counts[0], *counts[2:]], copies, Q(1, 4), 0)
         with self.assertRaisesRegex(ValueError, "incompatible"):
@@ -113,3 +118,7 @@ class RemoteReaderTest(unittest.TestCase):
             remote_fringe.read_energy([*counts[:2], copies//2], copies, Q(1,4), 0, 86)
         with self.assertRaisesRegex(ValueError, "integer counts"):
             remote_fringe.read_energy([*counts[:2], True], copies, Q(1,4), 0, 86)
+        for cap, systematic in [(0, 0), (2, 0), (Q(1, 4), -Q(1, 100000))]:
+            with self.subTest(cap=cap, systematic=systematic):
+                with self.assertRaisesRegex(ValueError, "cap or systematic"):
+                    remote_fringe.read_energy(counts, copies, cap, systematic, 86)

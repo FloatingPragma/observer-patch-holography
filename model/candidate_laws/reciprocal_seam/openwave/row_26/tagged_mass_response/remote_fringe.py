@@ -75,6 +75,14 @@ def port_banks(acts, parked, moved, receiver):
     return result
 
 
+def binomial_error(n, probability_cap, systematic, exponent):
+    """Two-sided Bernstein allowance plus the certified simulation error."""
+    if not 0 < probability_cap <= 1 or not systematic >= 0:
+        raise ValueError("Invalid probability cap or systematic uncertainty")
+    variance_term = Q(2*exponent, n)*Q(probability_cap)
+    return sqrt_upper(variance_term) + Q(2*exponent, 3*n) + Q(systematic) + Q(1, 2**52)
+
+
 def read_energy(counts, n, probability_cap, systematic, sharp_energy):
     """Decode two calibration banks and one anonymous bank in measured contact units."""
     if (type(n) is not int or n <= 0 or len(counts) != 3 or
@@ -82,7 +90,7 @@ def read_energy(counts, n, probability_cap, systematic, sharp_energy):
         raise ValueError("The three binary banks require complete nonnegative integer counts")
     # A two-sided binomial Bernstein bound with x=7 covers the three banks
     # simultaneously with failure probability <=6 exp(-7)<0.01.
-    error = sqrt_upper(2*probability_cap*7/n) + Q(14,3*n) + systematic + Q(1,2**52)
+    error = binomial_error(n, probability_cap, systematic, 7)
     box = [(Q(c,n)-error,Q(c,n)+error) for c in counts]
     minus, plus, held = box
     if not minus[1] < plus[0]:

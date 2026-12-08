@@ -1,6 +1,7 @@
 """Calibrate charge arrivals on the seven-owner tree using all reachable dressed words."""
 
 from collections import deque
+from decimal import Decimal, localcontext
 from fractions import Fraction as Q
 import json
 from math import factorial
@@ -68,17 +69,18 @@ def chamber(opening, bonds, sites):
     return index, columns
 
 
-def charge_probabilities(index, columns, opening, sites):
+def charge_probabilities(index, columns, opening, sites, action):
     """Compute a rational Taylor centre for every charge site and a common probability error."""
-    # At t=1/2, exp[-it(H-27)] = exp[-i(2H-54)/4]. A scalar phase drops
+    # At action t the centered generator is (2H-54)/2. A scalar phase drops
     # out of every sharp charge probability. All powers below are integral.
     size = len(index)
     vector = [0]*size
     vector[index[opening]] = 1
-    denominator = factorial(DEGREE) * 4**DEGREE
+    base = 2*action.denominator
+    denominator = factorial(DEGREE) * base**DEGREE
     amplitudes = [[0,0] for _ in range(size)]
     for k in range(DEGREE+1):
-        coefficient = denominator // (factorial(k)*4**k)
+        coefficient = action.numerator**k * (denominator // (factorial(k)*base**k))
         if k % 4 in (1,2):
             coefficient = -coefficient
         for j, value in enumerate(vector):
@@ -94,14 +96,46 @@ def charge_probabilities(index, columns, opening, sites):
         real, imag = amplitudes[i]
         squared[word[0][4]] += real**2 + imag**2
     # Taylor's integral remainder on the real spectrum uses |exp(-ix)|=1.
-    error = (27*ACTION)**(DEGREE+1) / factorial(DEGREE+1)
+    error = (27*action)**(DEGREE+1) / factorial(DEGREE+1)
     radius = error*(2+error)
     return {u:(Q(n,denominator**2), radius) for u,n in squared.items()}
 
 
+def count_allowance(record, n_sources, n_sites):
+    """Reconstruct the archived familywise 99% Hoeffding radius before rounding."""
+    shots = record["shots_per_panel"]
+    if type(shots) is not int or shots != measure.SHOTS:
+        raise ValueError("The archived chamber has the wrong number of copies per bank")
+    # Bernhard counts all seven endpoints at each of two actions for all four
+    # preparations. The public receipt rounds their common radius to ten decimals.
+    bins = n_sources*len(measure.TIMES)*n_sites
+    with localcontext() as ctx:
+        ctx.prec = 50
+        radius = (Decimal(200*bins).ln() / (2*shots)).sqrt()
+        if record["simultaneous_99_halfwidth"] != Q(round(radius, 10)):
+            raise ValueError("The archived chamber disagrees with its simultaneous count allowance")
+        return Q(radius.next_plus())
+
+
+def check_panel(panel, probabilities, sites, allowance):
+    counts = panel["endpoint_counts"]
+    if (len(counts) != len(sites) or
+            any(type(n) is not int or not 0 <= n <= measure.SHOTS for n in counts) or
+            sum(counts) != measure.SHOTS):
+        raise ValueError("The archived chamber needs one complete nonnegative integer count per endpoint")
+    for owner, published, count in zip(sites, panel["forecast"], counts, strict=True):
+        p, err = probabilities[owner]
+        # Published numerical forecasts have twelve decimals. Allow half of a
+        # printed unit plus 1e-14 for the double-precision spectral calculation.
+        if not 0 <= published <= 1 or abs(p-published) > Q(51, 10**14) + err:
+            raise ArithmeticError("The dressed propagation misses the archived charge calibration")
+        if abs(published-Q(count, measure.SHOTS)) >= allowance:
+            raise ArithmeticError("A held seven-owner count exceeds its registered allowance")
+
+
 def sharp_banks(graph, words, receiver):
     """Return (probability, absolute error) per original sharp word for lower-stock arrival."""
-    native_graph, variants, _ = source_patch.load_sources()
+    native_graph, variants, targets = source_patch.load_sources()
     if len(words) != 4 or set(words) != set(variants.values()):
         raise ValueError("The reader needs all four original field-dressed source words")
     # Bank order and stocks come from the enrolled camera independently of the
@@ -113,28 +147,29 @@ def sharp_banks(graph, words, receiver):
         raise ValueError("The receiver or aperture differs from the original chamber")
     bonds = sorted({tuple(sorted((u,v))) for u in sites for v in graph[u] if v in sites})
     record = json.loads(measure.DATA.read_bytes(), parse_float=Q)
+    if ((record["release"], record["run"], record["manifest_sha256"], record["camera_sha256"])
+            != (measure.RELEASE, measure.RUN, measure.MANIFEST, source_patch.CAMERA_SHA256)):
+        raise ValueError("The archived chamber uses a different release, run, manifest or camera")
     if (len(bonds) != 6 or sites != record["aperture_endpoint_order"] or
-            [list(e) for e in bonds] != record["registered_bonds"] or
-            record["manifest_sha256"] != measure.MANIFEST):
+            [list(e) for e in bonds] != record["registered_bonds"]):
         raise ValueError("The six enrolled bonds are different from the measured aperture")
+    if (record["cast"] != dict(charged_owner=root, natal_pair=[birth, partner], receiver_order=targets)
+            or set(record["variants"]) != set(variants)):
+        raise ValueError("The archived chamber uses a different source or receiver ensemble")
+    allowance = count_allowance(record, len(variants), len(sites))
     index, columns = chamber(variants["park"], bonds, sites)
     if not set(words) <= index.keys():
         raise ValueError("Calibration words have different field records from this chamber")
     labels = {word: label for label,word in variants.items()}
     banks = []
     for opening in words:
-        probabilities = charge_probabilities(index, columns, opening, sites)
         panels = record["variants"][labels[opening]]["chamber"]["measurements"]
-        (panel,) = [p for p in panels if Q(p["exposure"]) == ACTION]
-        shots = record["shots_per_panel"]
-        if sum(panel["endpoint_counts"]) != shots:
-            raise ValueError("The archived calibration dropped charge outcomes")
-        for owner,published,count in zip(sites,panel["forecast"],panel["endpoint_counts"],strict=True):
-            p, err = probabilities[owner]
-            # The archived spectral probabilities were printed to twelve decimals.
-            if abs(p-published) > Q(51,10**14) + err:
-                raise ArithmeticError("The dressed propagation misses the archived charge calibration")
-            if abs(p-Q(count,shots)) > record["simultaneous_99_halfwidth"] + err:
-                raise ArithmeticError("A held seven-owner count exceeds its registered allowance")
-        banks.append(probabilities[receiver])
+        if sorted(Q(p["exposure"]) for p in panels) != sorted(measure.TIMES):
+            raise ValueError("The archived chamber requires both booked actions on every source")
+        for panel in panels:
+            action = Q(panel["exposure"])
+            probabilities = charge_probabilities(index, columns, opening, sites, action)
+            check_panel(panel, probabilities, sites, allowance)
+            if action == ACTION:
+                banks.append(probabilities[receiver])
     return banks

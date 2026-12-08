@@ -100,7 +100,63 @@ function prepare(destination, schedule, active) {
   return field;
 }
 
+function* localHand(i) {
+  const face = faces[i+1], links = cyclic(face);
+  const reference = new ElectricField(links,[face],links.map(([a,b]) => [a,b,rational(1)]));
+  let old = reference.read(...taps[i]);
+  while (true) {
+    const now = reference.read(...taps[i]);
+    const difference = rational(3n*(now.n*old.d-old.n*now.d),now.d*old.d);
+    yield [showFraction(now),showFraction(difference)];
+    old = now;
+    reference.step();
+  }
+}
+
+// Calibrate both receivers through the extra far reference mark in the offset control.
+const clockMaps = taps.map((_, i) => {
+  const hand = localHand(i), byWord = new Map();
+  for (let mark=0; mark<=9; mark++) {
+    const word = hand.next().value.join(",");
+    assert(!byWord.has(word));
+    byWord.set(word, mark);
+  }
+  return byWord;
+});
+
+function acquire(field, leads) {
+  const hands = taps.map((_, i) => localHand(i));
+  const tapes = taps.map(() => new Map());
+  for (const [i, lead] of leads.entries()) {
+    for (let advance=0; advance<lead; advance++) hands[i].next();
+  }
+  for (let appointment=0; appointment<9; appointment++) {
+    for (const [i, tap] of taps.entries()) {
+      const word = hands[i].next().value;
+      const mark = clockMaps[i].get(word.join(","));
+      assert(Number.isInteger(mark) && mark>=leads[i] && mark<leads[i]+9);
+      assert(!tapes[i].has(mark));
+      tapes[i].set(mark, {word, signal:field.read(...tap)});
+    }
+    field.step();
+  }
+  for (const tape of tapes) assert.equal(tape.size,9);
+  return tapes;
+}
+
+function firstDepartures(trial, sham) {
+  return trial.map((tape,i) => {
+    for (const mark of [...tape.keys()].sort((a,b) => a-b)) {
+      const x = tape.get(mark).signal, y = sham[i].get(mark).signal;
+      const difference = rational(x.n*y.d-y.n*x.d,x.d*y.d);
+      if (difference.n!==0n) return [mark, showFraction(difference)];
+    }
+    return [null, null];
+  });
+}
+
 for (const destination of destinations) {
+  const matched = {}, advanced = {};
   for (const [mode, schedule] of Object.entries(schedules)) {
     for (const [aperture, active] of [["live",faces],["middle_shuttered",[faces[0],faces[2]]]]) {
       const field = prepare(destination,schedule,active);
@@ -112,24 +168,24 @@ for (const destination of destinations) {
       assert.equal(showFraction(rational(energyNumerator,18n)),report.field_energy[mode]);
       const recorded = report.raw_flux_by_local_mark[mode][aperture];
       assert.equal(recorded.length,9);
-      for (const expected of recorded) {
-        assert.deepEqual(taps.map(([a,b]) => showFraction(field.read(a,b))),expected);
-        field.step();
+      const tapes = acquire(field,[0,0]);
+      for (const [i,tape] of tapes.entries()) {
+        assert.equal(report.local_clock_words[i].length,9);
+        for (const [mark,{word,signal}] of tape) {
+          assert.deepEqual(word,report.local_clock_words[i][mark]);
+          assert.equal(showFraction(signal),recorded[mark][i]);
+        }
       }
+      if (aperture === "live") matched[mode] = tapes;
+    }
+    if (mode === "forward" || mode === "out_and_back") {
+      advanced[mode] = acquire(prepare(destination,schedule,faces),[0,1]);
     }
   }
+  const departures = firstDepartures(matched.forward, matched.out_and_back);
+  assert.deepEqual(departures, report.first_local_marks.map((m,i) => [m,report.positive_first_signed_flux[i]]));
+  const control = report.far_reference_one_turn_ahead;
+  assert.deepEqual(firstDepartures(advanced.forward, advanced.out_and_back),
+                   control.first_local_marks.map((m,i) => [m,control.first_signed_flux[i]]));
 }
-for (let i=0;i<taps.length;i++) {
-  const face = faces[i+1], links = cyclic(face);
-  const field = new ElectricField(links,[face],links.map(([a,b]) => [a,b,rational(1)]));
-  let old=field.read(...taps[i]);
-  assert.equal(report.local_clock_words[i].length,9);
-  for (const expected of report.local_clock_words[i]) {
-    const now=field.read(...taps[i]);
-    const difference=rational(3n*(now.n*old.d-old.n*now.d),now.d*old.d);
-    assert.deepEqual([showFraction(now),showFraction(difference)],expected);
-    old=now;
-    field.step();
-  }
-}
-console.log("Collider replay passed for four source words, three tours, both face settings and two local clocks.");
+console.log("Collider replay passed for four source words, three tours, both shutters and the offset local clock.");
