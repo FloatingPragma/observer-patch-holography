@@ -1,0 +1,53 @@
+{
+ "schema": "oph.row27.source-written-clock.law-replay.v1",
+ "input_sha256": {
+  "source-map.json": "64d13b34fb3fc15d2435bd07f295d2505be2adf135010e6a2b0be9b38ad275b0",
+  "level2-seed2026120113.npz": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb"
+ },
+ "archived_owners_reproduced": 320,
+ "arms_equal_to_collider": 13,
+ "exchange_steps_equal_to_collider": 224,
+ "census_returns_equal_to_collider": 969,
+ "census_mounts_equal_to_collider": 1938,
+ "closed_transport": {
+  "sharp_stock_words": 117649,
+  "words": [
+   "backtrack",
+   "clock_face_minus",
+   "clock_face_plus",
+   "gateway_return",
+   "pair_circuit"
+  ],
+  "checked": 588245
+ },
+ "changed_laws": [
+  {
+   "charge_thirds": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -3,
+    -3
+   ],
+   "source_charge_difference_thirds": 0,
+   "outward_link_of_owner_1_thirds": 0,
+   "closed_transports_checked": 588245
+  },
+  {
+   "charge_thirds": [
+    0,
+    2,
+    2,
+    2,
+    0,
+    -3,
+    -3
+   ],
+   "source_charge_difference_thirds": 2,
+   "outward_link_of_owner_1_thirds": 2,
+   "closed_transports_checked": 588245
+  }
+ ]
+}

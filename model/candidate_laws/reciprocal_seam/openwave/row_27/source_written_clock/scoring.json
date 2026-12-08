@@ -1,0 +1,1925 @@
+{
+ "schema": "oph.row27.source_written_clock.scoring.v1",
+ "cohorts": [
+  {
+   "id": "042645c99fe2",
+   "cohort": "4c6e7e7c0d11",
+   "owner": 66,
+   "role": "calibration",
+   "arm": "gateway_return",
+   "shot": 0,
+   "exposure_over_pi": [
+    1,
+    2
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 0,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "07b55a7fc918",
+   "cohort": "4c6e7e7c0d11",
+   "owner": 1,
+   "role": "calibration",
+   "arm": "gateway_return",
+   "shot": 0,
+   "exposure_over_pi": [
+    1,
+    2
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 0,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "0e463bbf4690",
+   "cohort": "2704f017881d",
+   "owner": 66,
+   "role": "held_short",
+   "arm": "clock_face_plus",
+   "shot": 7,
+   "exposure_over_pi": [
+    1,
+    3
+   ],
+   "source_labels": [
+    4,
+    2
+   ],
+   "source_charge_difference_thirds": -1,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": 1,
+   "lambda": -0.16666666666666666
+  },
+  {
+   "id": "0f04008bac13",
+   "cohort": "73627ed17d97",
+   "owner": 66,
+   "role": "held_long",
+   "arm": "clock_face_plus",
+   "shot": 45,
+   "exposure_over_pi": [
+    5,
+    8
+   ],
+   "source_labels": [
+    4,
+    5
+   ],
+   "source_charge_difference_thirds": 3,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": -3,
+   "lambda": -1.5
+  },
+  {
+   "id": "0f25c4be34f5",
+   "cohort": "4e7e8b65a6f9",
+   "owner": 66,
+   "role": "zero",
+   "arm": "clock_face_plus",
+   "shot": 0,
+   "exposure_over_pi": [
+    0,
+    1
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": -1,
+   "lambda": -0.8333333333333334
+  },
+  {
+   "id": "128177958732",
+   "cohort": "192fb3817a23",
+   "owner": 66,
+   "role": "held_long",
+   "arm": "clock_face_plus",
+   "shot": 3,
+   "exposure_over_pi": [
+    5,
+    8
+   ],
+   "source_labels": [
+    5,
+    2
+   ],
+   "source_charge_difference_thirds": -4,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": 4,
+   "lambda": 0.8333333333333334
+  },
+  {
+   "id": "128ba1a9d62a",
+   "cohort": "4e7e8b65a6f9",
+   "owner": 1,
+   "role": "held_long",
+   "arm": "clock_face_plus",
+   "shot": 0,
+   "exposure_over_pi": [
+    5,
+    8
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": 1,
+   "lambda": -0.8333333333333334
+  },
+  {
+   "id": "17895e76f6c5",
+   "cohort": "99f6daf2f37d",
+   "owner": 66,
+   "role": "calibration",
+   "arm": "clock_face_plus",
+   "shot": 13,
+   "exposure_over_pi": [
+    1,
+    2
+   ],
+   "source_labels": [
+    5,
+    4
+   ],
+   "source_charge_difference_thirds": -3,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": 3,
+   "lambda": 0.5
+  },
+  {
+   "id": "183c77d6432c",
+   "cohort": "73627ed17d97",
+   "owner": 66,
+   "role": "calibration",
+   "arm": "clock_face_plus",
+   "shot": 45,
+   "exposure_over_pi": [
+    1,
+    2
+   ],
+   "source_labels": [
+    4,
+    5
+   ],
+   "source_charge_difference_thirds": 3,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": -3,
+   "lambda": -1.5
+  },
+  {
+   "id": "1942befd3df5",
+   "cohort": "bf753752b685",
+   "owner": 66,
+   "role": "zero",
+   "arm": "untouched",
+   "shot": 0,
+   "exposure_over_pi": [
+    0,
+    1
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 0,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "19c3f79c16cb",
+   "cohort": "433a11b5b805",
+   "owner": 1,
+   "role": "held_short",
+   "arm": "backtrack",
+   "shot": 0,
+   "exposure_over_pi": [
+    1,
+    3
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 0,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "1b8b291d396a",
+   "cohort": "bf753752b685",
+   "owner": 66,
+   "role": "calibration",
+   "arm": "untouched",
+   "shot": 0,
+   "exposure_over_pi": [
+    1,
+    2
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 0,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "22807ca31b0c",
+   "cohort": "73627ed17d97",
+   "owner": 66,
+   "role": "zero",
+   "arm": "clock_face_plus",
+   "shot": 45,
+   "exposure_over_pi": [
+    0,
+    1
+   ],
+   "source_labels": [
+    4,
+    5
+   ],
+   "source_charge_difference_thirds": 3,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": -3,
+   "lambda": -1.5
+  },
+  {
+   "id": "2537c432a918",
+   "cohort": "bf753752b685",
+   "owner": 1,
+   "role": "held_long",
+   "arm": "untouched",
+   "shot": 0,
+   "exposure_over_pi": [
+    5,
+    8
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 0,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "2a41ccde3c01",
+   "cohort": "4e7e8b65a6f9",
+   "owner": 66,
+   "role": "calibration",
+   "arm": "clock_face_plus",
+   "shot": 0,
+   "exposure_over_pi": [
+    1,
+    2
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": -1,
+   "lambda": -0.8333333333333334
+  },
+  {
+   "id": "2a538c34c084",
+   "cohort": "2704f017881d",
+   "owner": 1,
+   "role": "held_short",
+   "arm": "clock_face_plus",
+   "shot": 7,
+   "exposure_over_pi": [
+    1,
+    3
+   ],
+   "source_labels": [
+    4,
+    2
+   ],
+   "source_charge_difference_thirds": -1,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": -1,
+   "lambda": -0.16666666666666666
+  },
+  {
+   "id": "2bf05631db50",
+   "cohort": "d76678d13e19",
+   "owner": 66,
+   "role": "held_long",
+   "arm": "clock_face_plus",
+   "shot": 1,
+   "exposure_over_pi": [
+    5,
+    8
+   ],
+   "source_labels": [
+    3,
+    5
+   ],
+   "source_charge_difference_thirds": 4,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": -4,
+   "lambda": -1.8333333333333333
+  },
+  {
+   "id": "2e7b71ef8861",
+   "cohort": "2704f017881d",
+   "owner": 1,
+   "role": "calibration",
+   "arm": "clock_face_plus",
+   "shot": 7,
+   "exposure_over_pi": [
+    1,
+    2
+   ],
+   "source_labels": [
+    4,
+    2
+   ],
+   "source_charge_difference_thirds": -1,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": -1,
+   "lambda": -0.16666666666666666
+  },
+  {
+   "id": "32b533407005",
+   "cohort": "2704f017881d",
+   "owner": 1,
+   "role": "zero",
+   "arm": "clock_face_plus",
+   "shot": 7,
+   "exposure_over_pi": [
+    0,
+    1
+   ],
+   "source_labels": [
+    4,
+    2
+   ],
+   "source_charge_difference_thirds": -1,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": -1,
+   "lambda": -0.16666666666666666
+  },
+  {
+   "id": "342ab0c918fe",
+   "cohort": "99f6daf2f37d",
+   "owner": 1,
+   "role": "held_long",
+   "arm": "clock_face_plus",
+   "shot": 13,
+   "exposure_over_pi": [
+    5,
+    8
+   ],
+   "source_labels": [
+    5,
+    4
+   ],
+   "source_charge_difference_thirds": -3,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": -3,
+   "lambda": 0.5
+  },
+  {
+   "id": "3b6bb579f122",
+   "cohort": "4e7e8b65a6f9",
+   "owner": 1,
+   "role": "calibration",
+   "arm": "clock_face_plus",
+   "shot": 0,
+   "exposure_over_pi": [
+    1,
+    2
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": 1,
+   "lambda": -0.8333333333333334
+  },
+  {
+   "id": "3c047222a7cf",
+   "cohort": "4c6e7e7c0d11",
+   "owner": 1,
+   "role": "zero",
+   "arm": "gateway_return",
+   "shot": 0,
+   "exposure_over_pi": [
+    0,
+    1
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 0,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "3d21a069e43b",
+   "cohort": "99f6daf2f37d",
+   "owner": 66,
+   "role": "held_short",
+   "arm": "clock_face_plus",
+   "shot": 13,
+   "exposure_over_pi": [
+    1,
+    3
+   ],
+   "source_labels": [
+    5,
+    4
+   ],
+   "source_charge_difference_thirds": -3,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": 3,
+   "lambda": 0.5
+  },
+  {
+   "id": "3d43348a5b19",
+   "cohort": "5c90102b6ef0",
+   "owner": 66,
+   "role": "held_long",
+   "arm": "clock_face_minus",
+   "shot": 0,
+   "exposure_over_pi": [
+    5,
+    8
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": -1,
+   "outward_link_thirds": 1,
+   "lambda": -0.16666666666666666
+  },
+  {
+   "id": "3df7c62c47dd",
+   "cohort": "433a11b5b805",
+   "owner": 66,
+   "role": "zero",
+   "arm": "backtrack",
+   "shot": 0,
+   "exposure_over_pi": [
+    0,
+    1
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 0,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "41dcb78267c0",
+   "cohort": "bf753752b685",
+   "owner": 1,
+   "role": "held_short",
+   "arm": "untouched",
+   "shot": 0,
+   "exposure_over_pi": [
+    1,
+    3
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 0,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "4242ca9f7188",
+   "cohort": "bf753752b685",
+   "owner": 66,
+   "role": "held_long",
+   "arm": "untouched",
+   "shot": 0,
+   "exposure_over_pi": [
+    5,
+    8
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 0,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "4837bf89a61c",
+   "cohort": "192fb3817a23",
+   "owner": 66,
+   "role": "calibration",
+   "arm": "clock_face_plus",
+   "shot": 3,
+   "exposure_over_pi": [
+    1,
+    2
+   ],
+   "source_labels": [
+    5,
+    2
+   ],
+   "source_charge_difference_thirds": -4,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": 4,
+   "lambda": 0.8333333333333334
+  },
+  {
+   "id": "4f118d7411d1",
+   "cohort": "99f6daf2f37d",
+   "owner": 1,
+   "role": "calibration",
+   "arm": "clock_face_plus",
+   "shot": 13,
+   "exposure_over_pi": [
+    1,
+    2
+   ],
+   "source_labels": [
+    5,
+    4
+   ],
+   "source_charge_difference_thirds": -3,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": -3,
+   "lambda": 0.5
+  },
+  {
+   "id": "50034d7b9911",
+   "cohort": "433a11b5b805",
+   "owner": 1,
+   "role": "held_long",
+   "arm": "backtrack",
+   "shot": 0,
+   "exposure_over_pi": [
+    5,
+    8
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 0,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "51f5eab7c2c0",
+   "cohort": "f5b9fba938fb",
+   "owner": 66,
+   "role": "held_long",
+   "arm": "clock_face_plus",
+   "shot": 4,
+   "exposure_over_pi": [
+    5,
+    8
+   ],
+   "source_labels": [
+    1,
+    3
+   ],
+   "source_charge_difference_thirds": 0,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "53b08b19c6f8",
+   "cohort": "73627ed17d97",
+   "owner": 1,
+   "role": "zero",
+   "arm": "clock_face_plus",
+   "shot": 45,
+   "exposure_over_pi": [
+    0,
+    1
+   ],
+   "source_labels": [
+    4,
+    5
+   ],
+   "source_charge_difference_thirds": 3,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": 3,
+   "lambda": -1.5
+  },
+  {
+   "id": "543575eb0d9e",
+   "cohort": "d76678d13e19",
+   "owner": 1,
+   "role": "held_long",
+   "arm": "clock_face_plus",
+   "shot": 1,
+   "exposure_over_pi": [
+    5,
+    8
+   ],
+   "source_labels": [
+    3,
+    5
+   ],
+   "source_charge_difference_thirds": 4,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": 4,
+   "lambda": -1.8333333333333333
+  },
+  {
+   "id": "54a1db2bef5d",
+   "cohort": "192fb3817a23",
+   "owner": 1,
+   "role": "held_short",
+   "arm": "clock_face_plus",
+   "shot": 3,
+   "exposure_over_pi": [
+    1,
+    3
+   ],
+   "source_labels": [
+    5,
+    2
+   ],
+   "source_charge_difference_thirds": -4,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": -4,
+   "lambda": 0.8333333333333334
+  },
+  {
+   "id": "5985c6b97a7f",
+   "cohort": "4e7e8b65a6f9",
+   "owner": 66,
+   "role": "held_short",
+   "arm": "clock_face_plus",
+   "shot": 0,
+   "exposure_over_pi": [
+    1,
+    3
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": -1,
+   "lambda": -0.8333333333333334
+  },
+  {
+   "id": "59a2dd91aa75",
+   "cohort": "4c6e7e7c0d11",
+   "owner": 66,
+   "role": "held_long",
+   "arm": "gateway_return",
+   "shot": 0,
+   "exposure_over_pi": [
+    5,
+    8
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 0,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "59bb56fe9a65",
+   "cohort": "2704f017881d",
+   "owner": 66,
+   "role": "calibration",
+   "arm": "clock_face_plus",
+   "shot": 7,
+   "exposure_over_pi": [
+    1,
+    2
+   ],
+   "source_labels": [
+    4,
+    2
+   ],
+   "source_charge_difference_thirds": -1,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": 1,
+   "lambda": -0.16666666666666666
+  },
+  {
+   "id": "5db03e935d16",
+   "cohort": "a8f93e40f83f",
+   "owner": 1,
+   "role": "zero",
+   "arm": "other_face_plus",
+   "shot": 0,
+   "exposure_over_pi": [
+    0,
+    1
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 0,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "5f0777371a33",
+   "cohort": "a8f93e40f83f",
+   "owner": 1,
+   "role": "held_long",
+   "arm": "other_face_plus",
+   "shot": 0,
+   "exposure_over_pi": [
+    5,
+    8
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 0,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "5fc8f881015e",
+   "cohort": "192fb3817a23",
+   "owner": 1,
+   "role": "zero",
+   "arm": "clock_face_plus",
+   "shot": 3,
+   "exposure_over_pi": [
+    0,
+    1
+   ],
+   "source_labels": [
+    5,
+    2
+   ],
+   "source_charge_difference_thirds": -4,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": -4,
+   "lambda": 0.8333333333333334
+  },
+  {
+   "id": "65bd351f0ce7",
+   "cohort": "a8f93e40f83f",
+   "owner": 66,
+   "role": "calibration",
+   "arm": "other_face_plus",
+   "shot": 0,
+   "exposure_over_pi": [
+    1,
+    2
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 0,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "6648ffcfc7c4",
+   "cohort": "433a11b5b805",
+   "owner": 1,
+   "role": "calibration",
+   "arm": "backtrack",
+   "shot": 0,
+   "exposure_over_pi": [
+    1,
+    2
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 0,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "68f15b01db05",
+   "cohort": "f5b9fba938fb",
+   "owner": 66,
+   "role": "held_short",
+   "arm": "clock_face_plus",
+   "shot": 4,
+   "exposure_over_pi": [
+    1,
+    3
+   ],
+   "source_labels": [
+    1,
+    3
+   ],
+   "source_charge_difference_thirds": 0,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "7a7320097abd",
+   "cohort": "4c6e7e7c0d11",
+   "owner": 66,
+   "role": "held_short",
+   "arm": "gateway_return",
+   "shot": 0,
+   "exposure_over_pi": [
+    1,
+    3
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 0,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "7ecc32f78f4b",
+   "cohort": "5c90102b6ef0",
+   "owner": 1,
+   "role": "zero",
+   "arm": "clock_face_minus",
+   "shot": 0,
+   "exposure_over_pi": [
+    0,
+    1
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": -1,
+   "outward_link_thirds": -1,
+   "lambda": -0.16666666666666666
+  },
+  {
+   "id": "7f8f7d4bb618",
+   "cohort": "bf753752b685",
+   "owner": 1,
+   "role": "calibration",
+   "arm": "untouched",
+   "shot": 0,
+   "exposure_over_pi": [
+    1,
+    2
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 0,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "80fa1914a7d3",
+   "cohort": "f5b9fba938fb",
+   "owner": 1,
+   "role": "held_long",
+   "arm": "clock_face_plus",
+   "shot": 4,
+   "exposure_over_pi": [
+    5,
+    8
+   ],
+   "source_labels": [
+    1,
+    3
+   ],
+   "source_charge_difference_thirds": 0,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "80ffb506f51f",
+   "cohort": "192fb3817a23",
+   "owner": 1,
+   "role": "calibration",
+   "arm": "clock_face_plus",
+   "shot": 3,
+   "exposure_over_pi": [
+    1,
+    2
+   ],
+   "source_labels": [
+    5,
+    2
+   ],
+   "source_charge_difference_thirds": -4,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": -4,
+   "lambda": 0.8333333333333334
+  },
+  {
+   "id": "81e0c92d7cd8",
+   "cohort": "d76678d13e19",
+   "owner": 1,
+   "role": "zero",
+   "arm": "clock_face_plus",
+   "shot": 1,
+   "exposure_over_pi": [
+    0,
+    1
+   ],
+   "source_labels": [
+    3,
+    5
+   ],
+   "source_charge_difference_thirds": 4,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": 4,
+   "lambda": -1.8333333333333333
+  },
+  {
+   "id": "876bc3a43213",
+   "cohort": "f5b9fba938fb",
+   "owner": 1,
+   "role": "calibration",
+   "arm": "clock_face_plus",
+   "shot": 4,
+   "exposure_over_pi": [
+    1,
+    2
+   ],
+   "source_labels": [
+    1,
+    3
+   ],
+   "source_charge_difference_thirds": 0,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "89c8ac92640b",
+   "cohort": "433a11b5b805",
+   "owner": 66,
+   "role": "calibration",
+   "arm": "backtrack",
+   "shot": 0,
+   "exposure_over_pi": [
+    1,
+    2
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 0,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "8a49b75d7fc8",
+   "cohort": "73627ed17d97",
+   "owner": 66,
+   "role": "held_short",
+   "arm": "clock_face_plus",
+   "shot": 45,
+   "exposure_over_pi": [
+    1,
+    3
+   ],
+   "source_labels": [
+    4,
+    5
+   ],
+   "source_charge_difference_thirds": 3,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": -3,
+   "lambda": -1.5
+  },
+  {
+   "id": "8c063cc24aae",
+   "cohort": "d76678d13e19",
+   "owner": 66,
+   "role": "held_short",
+   "arm": "clock_face_plus",
+   "shot": 1,
+   "exposure_over_pi": [
+    1,
+    3
+   ],
+   "source_labels": [
+    3,
+    5
+   ],
+   "source_charge_difference_thirds": 4,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": -4,
+   "lambda": -1.8333333333333333
+  },
+  {
+   "id": "8c2b2b1cb4d2",
+   "cohort": "4c6e7e7c0d11",
+   "owner": 66,
+   "role": "zero",
+   "arm": "gateway_return",
+   "shot": 0,
+   "exposure_over_pi": [
+    0,
+    1
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 0,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "8c72474fb90d",
+   "cohort": "d76678d13e19",
+   "owner": 66,
+   "role": "calibration",
+   "arm": "clock_face_plus",
+   "shot": 1,
+   "exposure_over_pi": [
+    1,
+    2
+   ],
+   "source_labels": [
+    3,
+    5
+   ],
+   "source_charge_difference_thirds": 4,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": -4,
+   "lambda": -1.8333333333333333
+  },
+  {
+   "id": "8feec9281f5f",
+   "cohort": "a8f93e40f83f",
+   "owner": 1,
+   "role": "calibration",
+   "arm": "other_face_plus",
+   "shot": 0,
+   "exposure_over_pi": [
+    1,
+    2
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 0,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "93ef9d714345",
+   "cohort": "73627ed17d97",
+   "owner": 1,
+   "role": "held_long",
+   "arm": "clock_face_plus",
+   "shot": 45,
+   "exposure_over_pi": [
+    5,
+    8
+   ],
+   "source_labels": [
+    4,
+    5
+   ],
+   "source_charge_difference_thirds": 3,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": 3,
+   "lambda": -1.5
+  },
+  {
+   "id": "961ab6380653",
+   "cohort": "5c90102b6ef0",
+   "owner": 66,
+   "role": "held_short",
+   "arm": "clock_face_minus",
+   "shot": 0,
+   "exposure_over_pi": [
+    1,
+    3
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": -1,
+   "outward_link_thirds": 1,
+   "lambda": -0.16666666666666666
+  },
+  {
+   "id": "962cde1c2f96",
+   "cohort": "192fb3817a23",
+   "owner": 66,
+   "role": "held_short",
+   "arm": "clock_face_plus",
+   "shot": 3,
+   "exposure_over_pi": [
+    1,
+    3
+   ],
+   "source_labels": [
+    5,
+    2
+   ],
+   "source_charge_difference_thirds": -4,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": 4,
+   "lambda": 0.8333333333333334
+  },
+  {
+   "id": "9676ce8ddaa8",
+   "cohort": "d76678d13e19",
+   "owner": 66,
+   "role": "zero",
+   "arm": "clock_face_plus",
+   "shot": 1,
+   "exposure_over_pi": [
+    0,
+    1
+   ],
+   "source_labels": [
+    3,
+    5
+   ],
+   "source_charge_difference_thirds": 4,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": -4,
+   "lambda": -1.8333333333333333
+  },
+  {
+   "id": "a10a4ce1305a",
+   "cohort": "2704f017881d",
+   "owner": 66,
+   "role": "held_long",
+   "arm": "clock_face_plus",
+   "shot": 7,
+   "exposure_over_pi": [
+    5,
+    8
+   ],
+   "source_labels": [
+    4,
+    2
+   ],
+   "source_charge_difference_thirds": -1,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": 1,
+   "lambda": -0.16666666666666666
+  },
+  {
+   "id": "a1181c2ab822",
+   "cohort": "4e7e8b65a6f9",
+   "owner": 1,
+   "role": "held_short",
+   "arm": "clock_face_plus",
+   "shot": 0,
+   "exposure_over_pi": [
+    1,
+    3
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": 1,
+   "lambda": -0.8333333333333334
+  },
+  {
+   "id": "a87c2c47b9d9",
+   "cohort": "73627ed17d97",
+   "owner": 1,
+   "role": "calibration",
+   "arm": "clock_face_plus",
+   "shot": 45,
+   "exposure_over_pi": [
+    1,
+    2
+   ],
+   "source_labels": [
+    4,
+    5
+   ],
+   "source_charge_difference_thirds": 3,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": 3,
+   "lambda": -1.5
+  },
+  {
+   "id": "aaa7ba986150",
+   "cohort": "99f6daf2f37d",
+   "owner": 1,
+   "role": "zero",
+   "arm": "clock_face_plus",
+   "shot": 13,
+   "exposure_over_pi": [
+    0,
+    1
+   ],
+   "source_labels": [
+    5,
+    4
+   ],
+   "source_charge_difference_thirds": -3,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": -3,
+   "lambda": 0.5
+  },
+  {
+   "id": "ab2ad259c34f",
+   "cohort": "f5b9fba938fb",
+   "owner": 1,
+   "role": "held_short",
+   "arm": "clock_face_plus",
+   "shot": 4,
+   "exposure_over_pi": [
+    1,
+    3
+   ],
+   "source_labels": [
+    1,
+    3
+   ],
+   "source_charge_difference_thirds": 0,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "abce3976d3ea",
+   "cohort": "f5b9fba938fb",
+   "owner": 1,
+   "role": "zero",
+   "arm": "clock_face_plus",
+   "shot": 4,
+   "exposure_over_pi": [
+    0,
+    1
+   ],
+   "source_labels": [
+    1,
+    3
+   ],
+   "source_charge_difference_thirds": 0,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "b06e4dc0aae4",
+   "cohort": "5c90102b6ef0",
+   "owner": 1,
+   "role": "held_short",
+   "arm": "clock_face_minus",
+   "shot": 0,
+   "exposure_over_pi": [
+    1,
+    3
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": -1,
+   "outward_link_thirds": -1,
+   "lambda": -0.16666666666666666
+  },
+  {
+   "id": "b237d54971e1",
+   "cohort": "2704f017881d",
+   "owner": 1,
+   "role": "held_long",
+   "arm": "clock_face_plus",
+   "shot": 7,
+   "exposure_over_pi": [
+    5,
+    8
+   ],
+   "source_labels": [
+    4,
+    2
+   ],
+   "source_charge_difference_thirds": -1,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": -1,
+   "lambda": -0.16666666666666666
+  },
+  {
+   "id": "b2a67063e999",
+   "cohort": "4e7e8b65a6f9",
+   "owner": 1,
+   "role": "zero",
+   "arm": "clock_face_plus",
+   "shot": 0,
+   "exposure_over_pi": [
+    0,
+    1
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": 1,
+   "lambda": -0.8333333333333334
+  },
+  {
+   "id": "b3640dc10be3",
+   "cohort": "d76678d13e19",
+   "owner": 1,
+   "role": "calibration",
+   "arm": "clock_face_plus",
+   "shot": 1,
+   "exposure_over_pi": [
+    1,
+    2
+   ],
+   "source_labels": [
+    3,
+    5
+   ],
+   "source_charge_difference_thirds": 4,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": 4,
+   "lambda": -1.8333333333333333
+  },
+  {
+   "id": "ba11551b5801",
+   "cohort": "73627ed17d97",
+   "owner": 1,
+   "role": "held_short",
+   "arm": "clock_face_plus",
+   "shot": 45,
+   "exposure_over_pi": [
+    1,
+    3
+   ],
+   "source_labels": [
+    4,
+    5
+   ],
+   "source_charge_difference_thirds": 3,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": 3,
+   "lambda": -1.5
+  },
+  {
+   "id": "bcd049c7143d",
+   "cohort": "99f6daf2f37d",
+   "owner": 66,
+   "role": "zero",
+   "arm": "clock_face_plus",
+   "shot": 13,
+   "exposure_over_pi": [
+    0,
+    1
+   ],
+   "source_labels": [
+    5,
+    4
+   ],
+   "source_charge_difference_thirds": -3,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": 3,
+   "lambda": 0.5
+  },
+  {
+   "id": "c102ed1ece9d",
+   "cohort": "4c6e7e7c0d11",
+   "owner": 1,
+   "role": "held_long",
+   "arm": "gateway_return",
+   "shot": 0,
+   "exposure_over_pi": [
+    5,
+    8
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 0,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "c3a3e98d0b37",
+   "cohort": "99f6daf2f37d",
+   "owner": 1,
+   "role": "held_short",
+   "arm": "clock_face_plus",
+   "shot": 13,
+   "exposure_over_pi": [
+    1,
+    3
+   ],
+   "source_labels": [
+    5,
+    4
+   ],
+   "source_charge_difference_thirds": -3,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": -3,
+   "lambda": 0.5
+  },
+  {
+   "id": "c41353c3992b",
+   "cohort": "a8f93e40f83f",
+   "owner": 66,
+   "role": "zero",
+   "arm": "other_face_plus",
+   "shot": 0,
+   "exposure_over_pi": [
+    0,
+    1
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 0,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "c8ca5d5facf9",
+   "cohort": "2704f017881d",
+   "owner": 66,
+   "role": "zero",
+   "arm": "clock_face_plus",
+   "shot": 7,
+   "exposure_over_pi": [
+    0,
+    1
+   ],
+   "source_labels": [
+    4,
+    2
+   ],
+   "source_charge_difference_thirds": -1,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": 1,
+   "lambda": -0.16666666666666666
+  },
+  {
+   "id": "cdd7cff7deb9",
+   "cohort": "a8f93e40f83f",
+   "owner": 66,
+   "role": "held_long",
+   "arm": "other_face_plus",
+   "shot": 0,
+   "exposure_over_pi": [
+    5,
+    8
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 0,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "d470928c8f39",
+   "cohort": "433a11b5b805",
+   "owner": 66,
+   "role": "held_long",
+   "arm": "backtrack",
+   "shot": 0,
+   "exposure_over_pi": [
+    5,
+    8
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 0,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "d55521dcbe41",
+   "cohort": "a8f93e40f83f",
+   "owner": 1,
+   "role": "held_short",
+   "arm": "other_face_plus",
+   "shot": 0,
+   "exposure_over_pi": [
+    1,
+    3
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 0,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "e015d59e9dd1",
+   "cohort": "192fb3817a23",
+   "owner": 66,
+   "role": "zero",
+   "arm": "clock_face_plus",
+   "shot": 3,
+   "exposure_over_pi": [
+    0,
+    1
+   ],
+   "source_labels": [
+    5,
+    2
+   ],
+   "source_charge_difference_thirds": -4,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": 4,
+   "lambda": 0.8333333333333334
+  },
+  {
+   "id": "e2d52680b7ea",
+   "cohort": "f5b9fba938fb",
+   "owner": 66,
+   "role": "zero",
+   "arm": "clock_face_plus",
+   "shot": 4,
+   "exposure_over_pi": [
+    0,
+    1
+   ],
+   "source_labels": [
+    1,
+    3
+   ],
+   "source_charge_difference_thirds": 0,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "e3a9eaacbaad",
+   "cohort": "5c90102b6ef0",
+   "owner": 1,
+   "role": "held_long",
+   "arm": "clock_face_minus",
+   "shot": 0,
+   "exposure_over_pi": [
+    5,
+    8
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": -1,
+   "outward_link_thirds": -1,
+   "lambda": -0.16666666666666666
+  },
+  {
+   "id": "e767e2ad8bf6",
+   "cohort": "d76678d13e19",
+   "owner": 1,
+   "role": "held_short",
+   "arm": "clock_face_plus",
+   "shot": 1,
+   "exposure_over_pi": [
+    1,
+    3
+   ],
+   "source_labels": [
+    3,
+    5
+   ],
+   "source_charge_difference_thirds": 4,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": 4,
+   "lambda": -1.8333333333333333
+  },
+  {
+   "id": "e8eb87b0fade",
+   "cohort": "a8f93e40f83f",
+   "owner": 66,
+   "role": "held_short",
+   "arm": "other_face_plus",
+   "shot": 0,
+   "exposure_over_pi": [
+    1,
+    3
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 0,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "ea85f5a79e74",
+   "cohort": "bf753752b685",
+   "owner": 1,
+   "role": "zero",
+   "arm": "untouched",
+   "shot": 0,
+   "exposure_over_pi": [
+    0,
+    1
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 0,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "ec55435a9bb0",
+   "cohort": "5c90102b6ef0",
+   "owner": 66,
+   "role": "zero",
+   "arm": "clock_face_minus",
+   "shot": 0,
+   "exposure_over_pi": [
+    0,
+    1
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": -1,
+   "outward_link_thirds": 1,
+   "lambda": -0.16666666666666666
+  },
+  {
+   "id": "ee33c0b5a0b6",
+   "cohort": "5c90102b6ef0",
+   "owner": 1,
+   "role": "calibration",
+   "arm": "clock_face_minus",
+   "shot": 0,
+   "exposure_over_pi": [
+    1,
+    2
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": -1,
+   "outward_link_thirds": -1,
+   "lambda": -0.16666666666666666
+  },
+  {
+   "id": "ee93ffed38fd",
+   "cohort": "f5b9fba938fb",
+   "owner": 66,
+   "role": "calibration",
+   "arm": "clock_face_plus",
+   "shot": 4,
+   "exposure_over_pi": [
+    1,
+    2
+   ],
+   "source_labels": [
+    1,
+    3
+   ],
+   "source_charge_difference_thirds": 0,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "eefd47434b8d",
+   "cohort": "bf753752b685",
+   "owner": 66,
+   "role": "held_short",
+   "arm": "untouched",
+   "shot": 0,
+   "exposure_over_pi": [
+    1,
+    3
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 0,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "f19b402f8437",
+   "cohort": "4e7e8b65a6f9",
+   "owner": 66,
+   "role": "held_long",
+   "arm": "clock_face_plus",
+   "shot": 0,
+   "exposure_over_pi": [
+    5,
+    8
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": -1,
+   "lambda": -0.8333333333333334
+  },
+  {
+   "id": "f876d92c815b",
+   "cohort": "433a11b5b805",
+   "owner": 66,
+   "role": "held_short",
+   "arm": "backtrack",
+   "shot": 0,
+   "exposure_over_pi": [
+    1,
+    3
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 0,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "f8df29cc6d85",
+   "cohort": "99f6daf2f37d",
+   "owner": 66,
+   "role": "held_long",
+   "arm": "clock_face_plus",
+   "shot": 13,
+   "exposure_over_pi": [
+    5,
+    8
+   ],
+   "source_labels": [
+    5,
+    4
+   ],
+   "source_charge_difference_thirds": -3,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": 3,
+   "lambda": 0.5
+  },
+  {
+   "id": "fa65089ed3fd",
+   "cohort": "433a11b5b805",
+   "owner": 1,
+   "role": "zero",
+   "arm": "backtrack",
+   "shot": 0,
+   "exposure_over_pi": [
+    0,
+    1
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 0,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  },
+  {
+   "id": "faf3f43cea8f",
+   "cohort": "192fb3817a23",
+   "owner": 1,
+   "role": "held_long",
+   "arm": "clock_face_plus",
+   "shot": 3,
+   "exposure_over_pi": [
+    5,
+    8
+   ],
+   "source_labels": [
+    5,
+    2
+   ],
+   "source_charge_difference_thirds": -4,
+   "winding_on_clock_seam": 1,
+   "outward_link_thirds": -4,
+   "lambda": 0.8333333333333334
+  },
+  {
+   "id": "fc99dfdcdfe2",
+   "cohort": "5c90102b6ef0",
+   "owner": 66,
+   "role": "calibration",
+   "arm": "clock_face_minus",
+   "shot": 0,
+   "exposure_over_pi": [
+    1,
+    2
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": -1,
+   "outward_link_thirds": 1,
+   "lambda": -0.16666666666666666
+  },
+  {
+   "id": "fdf04883c4db",
+   "cohort": "4c6e7e7c0d11",
+   "owner": 1,
+   "role": "held_short",
+   "arm": "gateway_return",
+   "shot": 0,
+   "exposure_over_pi": [
+    1,
+    3
+   ],
+   "source_labels": [
+    2,
+    4
+   ],
+   "source_charge_difference_thirds": 1,
+   "winding_on_clock_seam": 0,
+   "outward_link_thirds": 0,
+   "lambda": -0.5
+  }
+ ]
+}
