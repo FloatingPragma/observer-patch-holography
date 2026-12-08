@@ -48,13 +48,18 @@ Galaxies rotate and bend light as if they held much more matter than
 their stars and gas. Observer Patch Holography proposes that the extra
 gravity comes from records that two observers share and neither reads
 alone, with no new particle. Such records enter the same entropy balance
-as matter, and once observers weigh them as a positive stress, the finite
-Einstein theorem makes them gravitate at the ordinary strength. On a
-declared material of clock pairs the chain closes from the source to the
-clock, release and light records of distant observers. The reciprocal
-seam law, the repair rule of the executable model, writes such records,
-and only a joint reading of both members of a formed pair and their link
-reveals them. In mixtures whose weights the experimenter chooses, two
+as matter. Where that balance holds for the whole record of a region, the
+finite Einstein theorem makes the modular contrast that a luminous
+inventory omits a source at the ordinary strength. Five observers in
+relative motion read its sign and pressure, and no separate weighing of
+it as a stress enters. On a declared material of clock pairs the chain
+closes from the source to the clock, release and light records of distant
+observers. The reciprocal seam law, the repair rule of the executable
+model, writes such records, and only a joint reading of both members of a
+formed pair and their link reveals them. Two guards of the law hold a
+modular charge of \(\ln(2)/66\) nats at fixed single and electric records,
+and the count of their boundary record falls by exactly that amount. In
+mixtures whose weights the experimenter chooses, two
 observers' combined inventory keeps its mean while its variance halves,
 and a third observer's joint entropy falls by \(0.130812\) nats at fixed
 arrival records. The tested calibrations allow every sign of the resting
@@ -65,8 +70,9 @@ held-out rotation curves as well as the empirical acceleration relation,
 overshoots the speeds of slowly rotating dwarfs by a median factor of
 \(2.27\) and falls below six of seven KiDS lensing bins. Distance and age
 records require more than one extra cold unit per baryon under stated
-density bounds. The remaining link is the experiment that weighs the
-resting stress of the shared record on one surveyed region.
+density bounds. The remaining links are the calibrated proper area of a
+surveyed region of the law, which ordinary matter needs as well, and the
+signed amount of such records in a galaxy.
 \end{abstract}
 
 \tableofcontents
@@ -121,7 +127,10 @@ theorem that ten timelike measurements determine the Einstein residual
 (Section~\ref{sec:finite-implication}) turns their readings into the
 Einstein equation with $G_N=1/(4\eta_*)$. An overlap stress identified in
 the same balance enters at the same coupling, without an additional
-particle species (Section~\ref{sec:overlap-must-gravitate}). A positive
+particle species (Section~\ref{sec:overlap-must-gravitate}). The balance
+is that of the whole record, so the entropy contrast that a luminous
+inventory omits is itself the source, read without a separate weighing
+(Proposition~\ref{prop:omitted-entropy-source}). A positive
 enclosed active overlap mass $\Delta M$ then gives a released probe the
 extra inward acceleration $G_N\Delta M/r^2$. Outside a compact stationary
 source of extra energy $\Delta E$, two static proper clocks that respond
@@ -209,6 +218,73 @@ contribution leaves a measurable Einstein residual. The static cold-source
 consequence is additional inward acceleration under the active-stress and
 boundary conditions of the attraction proposition of that paper (Lean
 \nolinkurl{DarkSector.inward_acceleration_of_extra_mass}).
+
+The stationarity bound of Section~\ref{sec:finite-implication} concerns the
+whole record of a region. The source that a luminous inventory omits can
+therefore be read from entropy records alone.
+
+\begin{proposition}[The luminous residual is the entropy of the omitted records]
+\label{prop:omitted-entropy-source}
+On a proper ball of radius $\ell$ and for a unit timelike direction $u$,
+let $s_u$ be the entropy contrast of the regional reader's whole record
+relative to the reference, at first order the change in the expectation
+of the reference's modular generator. Let $s^{\rm lum}_u$ be the part
+that the luminous inventory accounts for,
+$|s^{\rm lum}_u-2\pi C_\ell T^{\rm lum}_{uu}|\le e_b$, and let the area
+and stationarity bounds of Section~\ref{sec:finite-implication} hold for
+the whole record. Write $j_u=s_u-s^{\rm lum}_u$. Then
+\[
+ \Bigl|G_{uu}-\Lambda-\frac{2\pi}{\eta}T^{\rm lum}_{uu}
+ -\frac{j_u}{\eta C_\ell}\Bigr|
+ \le\frac{e_b+\eta e_a+e_s}{\eta C_\ell}.
+\]
+In the ten directions the numbers $j_u/(2\pi C_\ell)$ are the
+contractions of one symmetric tensor $J$, and
+\[
+ \|G+\Lambda g-(2\pi/\eta)(T^{\rm lum}+J)\|_{\max}
+ \le\frac{255}{32\pi\eta\ell^4}(e_b+\eta e_a+e_s).
+\]
+A reader at rest with contrast $j_0$ and four readers of Lorentz factor
+two along the directions of a tetrahedron with contrasts $j_1,\dots,j_4$
+fix the static source of the luminous residual, within twice the
+one-direction bound, as
+\[
+ \frac{1}{\eta C_\ell}\Bigl[\frac{j_1+j_2+j_3+j_4}{8}
+ -\frac32\,j_0\Bigr].
+\]
+For a contrast $j_0\gamma^2+k(\gamma^2-1)$ at Lorentz factor $\gamma$
+this is $(j_0+3k)/(2\eta C_\ell)$. A cold contrast $j_0\gamma^2$ gives
+$j_0/(2\eta C_\ell)=4\pi G_N\cdot15j_0/(8\pi^2\ell^4)$, and when it is
+uniform inside radius $R$ a probe released at an exterior radius $r$ has
+the extra inward acceleration $5j_0R^3/(8\pi\eta\ell^4r^2)$.
+\end{proposition}
+\begin{proof}
+Add $j_u/(2\pi C_\ell)$ to the luminous contraction. The bulk residual of
+the sum against $s_u$ is $s^{\rm lum}_u-2\pi C_\ell T^{\rm lum}_{uu}$, so
+the three bounds hold for the sum with the same allowances and the
+one-direction residual identity gives the first display. The exact inverse
+of the ten contractions gives $J$ and the second display. The
+five-direction decoder of the static scalar is linear with error factor
+two, and the last value is the radial Poisson integral of a uniform
+source. The Lean module \texttt{SharedRecordGravity} proves each step:
+\nolinkurl{luminous_residual_bound},
+\nolinkurl{shared_record_tensor_bound},
+\nolinkurl{shared_record_scalar_bound}, \nolinkurl{decoder_isotropic}
+and \nolinkurl{uniform_cold_acceleration}.
+\end{proof}
+
+No work or momentum reading of the omitted records enters. They gravitate
+through the stationarity of the whole record, at the coupling
+$2\pi/\eta=8\pi G_N$ of the luminous stress, so
+Premise~\ref{pre:universal} holds for them under the hypotheses of the
+proposition. The tensor $J$ is the anomalous stress of
+Section~\ref{sec:source} when $j_u$ is the anomalous modular energy. The
+source attracts when the mean contrast of the four moving readers exceeds
+three times that of the reader at rest. For a finite contrast the
+relative entropy to the reference joins the stationarity allowance. The
+premise that remains is the regional balance on the same balls: the
+calibrated proper area and its stationarity against the whole record, as
+for ordinary matter.
 
 The term ``non-luminous'' means that the calibrated electromagnetic channel
 omits the contribution. Material probes can detect the correlations carrying
@@ -716,6 +792,35 @@ decoder at observer~0 that receives tagged copies along the archived
 routes tells the two preparations apart once it holds both receipts of
 both births~\cite{rsPairTest}.
 
+\paragraph{A modular charge at the native reference and its boundary count.}
+Two guards of the level-202 slice, observers 1597173357 and 1597173370,
+report their opening loads on a service book where both designated births
+form. Independent uniform fine slots and the primary repair leave exactly
+132 fine openings, which fix the reference before any test. As counts out
+of 132, with the shared guard's load in rows and the private guard's in
+columns, the reference is \((1,5,0;\,10,100,10;\,0,5,1)\). A changed
+preparation \((0,6,0;\,11,98,11;\,0,6,0)\) keeps each guard's own
+distribution, every signed electric increment, every charge record and
+every collar outcome. The connected score
+\(K(a,b)=\log[p_A(a)p_B(b)/p(a,b)]\) of the reference then changes by
+\(+\ln(2)/66=0.010502\) nats, and the reversed preparation
+\((2,4,0;\,9,102,9;\,0,4,2)\) gives \(-\ln(2)/66\). Under fixed fine-stock
+marginals and the full sign and charge classes the attainable range is
+\([-\ln(2)/22,+\ln(2)/66]\), and two independent preparations on the
+complete level-2 sphere add to \(\ln(2)/33\). With the marginals fixed this is the
+contrast \(j\) of Proposition~\ref{prop:omitted-entropy-source}: the whole
+record changes by it and each single record by nothing. The counting form
+of the regional ceiling, \(H(p)+\sum_ip_i\log d_i=\log N-D(p\|p_*)\) for
+\(N\) equally weighted joint words with \(d_i\) completions of interior
+word \(i\), makes the boundary term \(\sum_ip_i\log d_i\) fall by exactly
+the modular contrast. Here it falls by \(\ln(2)/66\) nats on the changed
+preparation and rises by the same amount on the reversed one. The
+preparation weights are supplied, and a product reference or a reference
+that keeps both birth orientations gives zero. That the boundary count is
+\(\eta\) times a proper area read by an observer's ruler is the premise of
+the regional balance, for this record as for ordinary
+matter~\cite{rsPairTest}.
+
 \paragraph{What the tested work and energy stores read.}
 On the 80-observer sphere a driven strict write at seam 1--3, the only
 one of 105 always-enrolled wires that changes, costs more on the
@@ -755,6 +860,67 @@ of the level-2 sphere, and by an amount certified between \(-0.02597\) and
 \(-0.00127\) on a 328-owner neighbourhood of the level-202 slice. These
 nulls locate where a weighing has to attach and exclude no overlap
 stress~\cite{rsPairTest}.
+
+\paragraph{Which records fix the energy of an agreement.}
+For the two-collar source the comparison of stores has a general form. Let
+\(C\) project on equal signs of the two recorded collars and let
+\(H_\chi=H_0+\chi C\) for real \(\chi\).
+
+\begin{proposition}[Records that keep the sign word do not weigh the agreement]
+\label{prop:agreement-energy}
+Let the sign word be recorded, so that the source and every retained
+reference are block diagonal in the word, and let every admitted evolution,
+read and refusal act within each word. Then every outcome probability and
+every conditional record of every adaptive sequence of admitted operations
+is the same for all real \(\chi\), while the mean energy of the portfolio
+\((6,2,2,6)/16\) against \((4,4,4,4)/16\) changes by \(\chi/4\). Let
+\(W_{01\to00}\) and \(W_{10\to11}\) be the works of two reversible strokes
+that turn an unlike word into a like one, and \(D_0\) the same sum for
+\(H_0\). Then
+\[
+ \chi=\tfrac12\,(W_{01\to00}+W_{10\to11}-D_0),\qquad
+ \Delta E_{\rm joint}=\tfrac18\,(W_{01\to00}+W_{10\to11}-D_0),
+\]
+and input errors \(e_1,e_2,e_0\) give an error of at most
+\((e_1+e_2+e_0)/8\) on \(\Delta E_{\rm joint}\).
+\end{proposition}
+\begin{proof}
+Within one word \(\chi C\) is a number, so \(e^{-itH_\chi}\) and
+\(e^{-itH_0}\) differ there by a phase, which cancels in every subnormalized
+branch density. An admitted operation maps each word to itself and commutes
+with these phases, so the claim follows by induction over the sequence, also
+with a correlated quantum reference. The mean of \(C\) is \(3/4\) and \(1/2\)
+in the two portfolios. Each stroke raises \(C\) from 0 to 1, and every
+one-collar energy \(h_A(a)+h_B(b)\) cancels in the sum of the two works. The
+Lean declarations are \nolinkurl{AgreementEnergy.branch_invariant},
+\nolinkurl{agreement_shift}, \nolinkurl{two_stroke_identity} and
+\nolinkurl{two_stroke_error}~\cite{ophlean}.
+\end{proof}
+
+The same holds for every energy that is a function of the recorded word: of
+its four values only the combination
+\(\chi=(g_{00}-g_{01}-g_{10}+g_{11})/2\) survives the fixed single-sign odds.
+Records that keep the word therefore fix neither the sign nor the size of an
+agreement energy, and added sensitivity in the same readers does not change
+that. Three comparisons fix it: the two work strokes above with the ordinary
+contrast \(D_0\) subtracted, a comparison that is coherent between a like and
+an unlike word, or an independent statement of the complete generator.
+On the complete sphere of 320 observers the owner of one strict pair reads
+the pair through reads, phase commands and one exchange while a declared word
+of two signs carries \(H_\chi\)~\cite{ldcgravity}. On 90 families of runs,
+with every outcome word kept, the refusals and the words of weight zero
+included, the complete record laws at \(\chi=-1,0,+1\) agree in every number,
+and the energy contrast of the two portfolios differs by \(-1/4\), \(0\) and
+\(+1/4\). The two strokes return \(\chi\) on four declared energy tables.
+After an exposure \(t\) a word in a superposition of a like and an unlike
+word reads \((1+\cos\chi t)/2\) on an interferometric reader and
+\((1+\sin\chi t)/2\) on a quadrature reader, and a superposition of two
+words of equal agreement shows no \(\chi\). The sign word, its readers and
+the energy tables are declared apparatus: the run is a control of the
+proposition on the kernel of the law and weighs no agreement of the law.
+A positive \(\chi\) alone does not give a positive active source, since the
+pressures of Section~\ref{sec:overlap-must-gravitate} and the energy that the
+preparer takes up enter the same balance.
 
 \paragraph{From the measured correlation to extra attraction.}
 The overlap-response theorem and the attraction proposition of
@@ -969,6 +1135,11 @@ The finite logic is
  \text{additional clock, orbit and lensing response}.
  \end{gathered}
 \]
+Proposition~\ref{prop:omitted-entropy-source} gives a second reading of
+the first two arrows. Where the regional balance holds for the whole
+record, the entropy contrast that the luminous inventory omits is the
+source at the ordinary coupling, and five observers in relative motion
+read its sign and pressure from entropy records.
 The declared clock-pair material supplies the whole implication on one
 construction. On the reciprocal seam law the first line is measured on
 complete spheres and on the level-202 slice: in mixtures with chosen
@@ -991,10 +1162,17 @@ flat expansion branch under the stated density bounds, in 23 of 136
 galaxies a radial distribution that no nonnegative rescaling of the
 visible templates reproduces within five quoted speed errors, and less
 than the universal deep profile assigns in slowly rotating dwarfs and more
-in the outer lensing bins. The remaining link is the experiment that
-weighs the shared record of a formed pair against its randomized copy as
-a resting stress, with its sign and pressures, on one surveyed region of
-the law at the ordinary coupling.
+in the outer lensing bins. On the first reading the remaining link is the
+experiment that weighs the shared record of a formed pair against its
+randomized copy as a resting stress, with its sign and pressures, on one
+surveyed region of the law at the ordinary coupling. On the second no
+weighing remains. Two guards of the law hold a modular charge of
+\(\ln(2)/66\) nats that no single or electric record reads, and the
+count of their boundary record falls by exactly that amount
+(Section~\ref{sec:seam-overlap-records}). The remaining links are then the
+calibrated proper area of a surveyed region at fixed proper volume and
+the moving readers, which ordinary matter needs as well, and the signed
+amount of such records through a galaxy.
 \appendix
 
 \section{Collar sources and local constraints}
@@ -2584,6 +2762,14 @@ census, sphere field, sphere light, sphere vacuum and pair field), archive
 release \nolinkurl{20261203-electric-seams-v1}, seed
 \nolinkurl{2026120113}.
 \url{https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science}.
+
+\bibitem{ldcgravity}
+Pragma Research (2026). \emph{Large Defect Collider}: the reference clock
+and the energy of an agreement on the reciprocal seam law (two-query witness
+of the pair clock; work strokes and a coherent comparison on a two-collar
+source), archive release \nolinkurl{20261203-electric-seams-v1}, seed
+\nolinkurl{2026120113}.
+\url{https://github.com/muellerberndt/large-defect-collider/tree/2797d7aa87c66a8d0daf24219ffc6118add5ea14/science}.
 
 \bibitem{rsPairTest}
 Pragma Research (2026). \emph{Shared records and extra gravity on the

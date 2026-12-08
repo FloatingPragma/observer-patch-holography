@@ -5307,7 +5307,7 @@
    "category": "Dark Sector",
    "status": "Partial",
    "what": "Galaxies, lensing and cosmic structure require more gravitating mass than luminous matter provides; the unseen component is called dark matter.",
-   "why": "The overlap increases arrivals for matched probe signs and redistributes distant exits as two ordinary launches predict, while its excess flux through any enclosing surface is zero and its monopole assignment misses 29 of 40 lensing bins simultaneously.",
+   "why": "Where the regional balance holds for the whole record, omitted records gravitate at the ordinary coupling; two guards hold such a contrast of ln(2)/66 nats at fixed single records, and the ruler-read area of the balance is open.",
    "premises": [
     "PR-134",
     "PR-100",
@@ -5318,6 +5318,7 @@
     "PR-138"
    ],
    "lean": [
+    "Lean/ObserverPatchHolography/EinsteinBranch/SharedRecordGravity.lean",
     "Lean/ObserverPatchHolography/EinsteinBranch/LoadedEndpoint.lean",
     "Lean/ObserverPatchHolography/EinsteinBranch/ExteriorMaterialField.lean",
     "Lean/ObserverPatchHolography/EinsteinBranch/SourceApertures.lean",
@@ -5350,7 +5351,8 @@
     "Lean/ObserverPatchHolography/EinsteinBranch/OrdinaryPassage.lean",
     "Lean/ObserverPatchHolography/EinsteinBranch/SharedApertures.lean",
     "Lean/ObserverPatchHolography/EinsteinBranch/TaggedClockCurrent.lean",
-    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/stress_balance/StressBalance.lean"
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/stress_balance/StressBalance.lean",
+    "Lean/ObserverPatchHolography/EinsteinBranch/AgreementEnergy.lean"
    ],
    "model": [
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/source_work/README.md",
@@ -5825,7 +5827,9 @@
     "model/candidate_laws/interval_echo/openwave/review_packets/row_19/selected_collar/reference_bus.json",
     "model/candidate_laws/interval_echo/openwave/review_packets/row_19/selected_collar/modular_arrival_flight.json",
     "model/candidate_laws/interval_echo/openwave/review_packets/row_19/selected_collar/modular_stock_sky.json",
-    "model/candidate_laws/interval_echo/openwave/review_packets/row_19/selected_collar/parked_energy_charge.json"
+    "model/candidate_laws/interval_echo/openwave/review_packets/row_19/selected_collar/parked_energy_charge.json",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/agreement_energy/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/modular_shell_response/README.md"
    ],
    "papers": [
     "cosmology/oph_dark_matter_paper.pdf",
@@ -7326,7 +7330,7 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "A dark-matter particle would be a stable, electrically neutral, massive excitation that emits no light.",
-   "why": "Observers weigh an overlap source and resolve an area deficit on a conditioned cell at fixed single-port marginals. Its ordinary-coupled stress and an independent astronomical distribution remain open.",
+   "why": "The neutral partner of a strict birth keeps load one and the declared charge entry zero under primary repair, and its rest energy, a measured neutrality and a lifetime on a calibrated clock are open.",
    "premises": [],
    "lean": [
     "model/experiments/material_inertia/pair_spectrum/neutral_guide/polar_ring/Charge.lean",
@@ -7339,7 +7343,8 @@
     "Lean/ObserverPatchHolography/EinsteinBranch/PublishedSourcePopulation.lean",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/paid_shells/PaidShells.lean",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/stress_balance/StressBalance.lean",
-    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/ordinary_equilibrium/OrdinaryEquilibrium.lean"
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/ordinary_equilibrium/OrdinaryEquilibrium.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_19/NeutralSingle.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -7456,7 +7461,11 @@
     "model/candidate_laws/interval_echo/openwave/review_packets/row_19/DECISION.md",
     "model/candidate_laws/interval_echo/openwave/review_packets/row_19/recovery_identity/README.md",
     "model/candidate_laws/interval_echo/openwave/review_packets/row_19/recovery_identity/stored_source.json",
-    "model/candidate_laws/interval_echo/openwave/review_packets/row_19/selected_collar/PAIRED_GEOMETRY_RESULTS.md"
+    "model/candidate_laws/interval_echo/openwave/review_packets/row_19/selected_collar/PAIRED_GEOMETRY_RESULTS.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_19/NEUTRAL_PARTNER.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_19/neutral-partner.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_19/neutral_partner.py",
+    "model/candidate_laws/reciprocal_seam/openwave/row_19/submission_preparation/REVIEW.md"
    ],
    "papers": [
     "paper/executable_observer_construction.pdf"
@@ -7971,7 +7980,8 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/release/charged_reader/ChargedReader.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/central_release/ChargeEven.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/material_balance/BoundaryShare.lean",
-    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_current/StockTwin.lean"
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_current/StockTwin.lean",
+    "Lean/ObserverPatchHolography/EinsteinBranch/StaticScalarReadout.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -8093,7 +8103,8 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_27/marked_front/FirstArrival.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_27/source_optical_triangle/OpticalTriangle.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_27/localized_paths/LocalizedPaths.lean",
-    "model/candidate_laws/reciprocal_seam/openwave/row_27/common_light/CommonLight.lean"
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/common_light/CommonLight.lean",
+    "Lean/ObserverPatchHolography/EinsteinBranch/ReferenceClockInvariant.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -8200,7 +8211,8 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_27/localized_paths/readings.json",
     "model/candidate_laws/reciprocal_seam/openwave/row_27/localized_paths/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_27/common_light/readings.json",
-    "model/candidate_laws/reciprocal_seam/openwave/row_27/common_light/README.md"
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/common_light/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/reference_clock/README.md"
    ],
    "papers": [
     "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf",

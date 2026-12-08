@@ -123,7 +123,9 @@ positively curved ball: the volume of the $3+1$ description contracts. That
 is curvature. On the same small balls, observers moving in ten timelike
 directions compare the area deficit with curvature and the modular entropy
 response with independently measured stress, and the tower turns these
-readings into the Einstein equation. The measured entropy supplies a source
+readings into the Einstein equation. Five directions suffice for the source
+of the Newtonian pull, with the smallest error that such readings allow at
+their Lorentz factor (Theorem~\ref{thm:static-scalar}). The measured entropy supplies a source
 even when a direct microscopic force measurement has insufficient
 sensitivity.
 
@@ -524,6 +526,53 @@ on the upper triplet and an independent timing window, which bounds
 arbitrarily close recurrences, are added. With one committed record per
 Planck time, the rate of the cell hand is a measured ratio of two clocks of
 one observer.
+
+\paragraph{A rate change or a changed generator.}
+A source that slows a clock rescales the time of its evolution, and a source
+that shifts one level of the clock changes its generator. A fitted frequency
+does not tell the two apart. Two queries do.
+
+\begin{proposition}[A two-query witness of the reference clock]
+\label{prop:reference-clock-witness}
+Let a reference clock evolve by
+$\rho(t)=e^{-iH_rt}\rho(0)e^{iH_rt}$ with $H_r=E+\lambda_rP$ for two
+effects $E,P$, and let matched cohorts give
+$p_E(t)=\operatorname{Tr}[\rho(t)E]$ and
+$p_P(t)=\operatorname{Tr}[\rho(t)P]$. Then
+$W(t)=p_E(t)+\lambda_rp_P(t)$ is constant, also along $\rho(f(t))$ for
+every reparameterization $f$ of the clock's time. If the evolution
+conserves $H_r+dP$ instead, then $W(t)-W(0)=-d\,[p_P(t)-p_P(0)]$.
+\end{proposition}
+\begin{proof}
+$W(t)=\operatorname{Tr}[\rho(t)H_r]$, and $H_r$ commutes with its own flow
+at every value of the parameter. In the second case
+$\operatorname{Tr}[\rho(t)(H_r+dP)]$ is constant. The Lean declarations are
+\nolinkurl{ReferenceClock.witness_conserved},
+\nolinkurl{witness_reparameterization} and
+\nolinkurl{changed_generator_witness}.
+\end{proof}
+
+A change of $W$ beyond its error excludes a pure rate change of that
+reference clock, whatever the rate. A constant $W$ is necessary for a rate
+change and does not establish one.
+On the complete sphere of 320 observers the two owners of one strict pair
+read this witness on the pair clock of a commissioned circuit, whose
+detuning is the difference of the declared link energies of the pair's two
+words~\cite{ldcgravity}. The circuit at link value zero is the reference
+clock. At the booked exposure $\pi/2$ its witness moves by
+$-1.4\times10^{-7}$, inside the compiler allowance of $6.3\times10^{-6}$,
+and it stays inside the allowance at one half, two and three times that
+exposure while each of its three readings moves by at least $0.095$. At the
+prepared link values $-3$ and $+3$ the witness moves by $+0.4737$ and
+$-0.3004$, the values $d\sin^2(\omega t/2)/\omega^2$ of a changed generator
+with $d=\pm1$. The reference and the setting at $-3$ have equal gaps: their
+flux returns agree to $10^{-14}$, a frequency fitted to them is the same,
+and the witness separates the two by $0.4737$. On this construction a
+changed link value is a change of the generator of the pair clock and no
+change of its rate, so a frequency of that clock that varies with the link
+value of its seam is no reading of a lapse. The circuit, its coupling, the
+exposure and the link values are declared controls, and the weights are
+exact outcome weights.
 
 \subsection{Ranges and rulers}
 \label{sec:rs-ranges}
@@ -1021,6 +1070,83 @@ Stationarity and the first law at one reference yield the linearized equation
 there. The null route in Appendix~\ref{sec:einstein-tensor} uses nine null
 contractions, conservation and one vacuum datum to recover the same equation.
 
+\subsection{Five readings for the static source}
+\label{sec:static-scalar}
+
+The Newtonian limit uses one combination of the Einstein residual, the
+trace-reversed static scalar, and five moving observers read it directly.
+
+\begin{theorem}[Five regional comparisons bound the static source]
+\label{thm:static-scalar}
+In the common orthonormal tetrad of
+Theorem~\ref{thm:regional-einstein-bound} let $X$ be a symmetric form,
+\[
+ \mathcal R(X)=X_{00}-\tfrac12g_{00}\operatorname{tr}_gX
+ =\tfrac12(X_{00}+X_{11}+X_{22}+X_{33}),
+\]
+and let $q_j=X(u_j,u_j)$ for the future unit timelike vectors
+\[
+ u_0=(1,0,0,0),\quad u_1=(2,1,1,1),\quad u_2=(2,1,-1,-1),\quad
+ u_3=(2,-1,1,-1),\quad u_4=(2,-1,-1,1).
+\]
+Then
+\begin{equation}
+ \mathcal R(X)=\tfrac18(q_1+q_2+q_3+q_4)-\tfrac32q_0,
+ \label{eq:static-scalar-decoder}
+\end{equation}
+and $|q_j|\le\epsilon$ for the five readings gives
+$|\mathcal R(X)|\le2\epsilon$, with equality at
+$X=\epsilon\operatorname{diag}(-1,5/3,5/3,5/3)$. No exact linear reading
+of $\mathcal R$ on all symmetric forms uses fewer than five unit timelike
+directions. For $\Gamma>1$ the form
+$X_\Gamma=\epsilon\operatorname{diag}(-1,x,x,x)$,
+$x=(\Gamma^2+1)/(\Gamma^2-1)$, satisfies $|X_\Gamma(u,u)|\le\epsilon$ for
+every future unit timelike $u$ with Lorentz factor at most $\Gamma$ and has
+$\mathcal R(X_\Gamma)=\epsilon\,[1+3/(\Gamma^2-1)]$. No reading of such
+contractions, linear or otherwise and in any number of directions, therefore
+certifies a smaller bound, and the five directions attain it at $\Gamma=2$.
+\end{theorem}
+\begin{proof}
+The spatial parts of $u_1,\dots,u_4$ point to the vertices of a regular
+tetrahedron: they sum to zero and their products sum to four times the
+identity. The four contractions therefore add to
+$16X_{00}+4(X_{11}+X_{22}+X_{33})$, and $q_0=X_{00}$ gives
+\eqref{eq:static-scalar-decoder}. The absolute weights add to
+$4/8+3/2=2$, and the stated diagonal form has $q_0=-\epsilon$ and
+$q_1=\dots=q_4=\epsilon$.
+
+An exact reading with weights $w_j$ and probes $u_j=(\gamma_j,v_j)$ obeys
+$\sum_jw_ju_ju_j^{\mathsf T}=I_4/2$. Its time entry and spatial trace give
+$\sum_jw_j\gamma_j^2=1/2$ and $\sum_jw_j(\gamma_j^2-1)=3/2$, so
+$\sum_jw_j=-1$ and one weight is negative. If at most three weights were
+positive, a nonzero $y$ orthogonal to their probes would give
+$|y|^2/2=\sum_jw_j(u_j\cdot y)^2\le0$. Four positive weights and one
+negative weight are five directions.
+
+For $u=(\gamma,v)$ with $|v|^2=\gamma^2-1$,
+$X_\Gamma(u,u)/\epsilon=(x-1)\gamma^2-x$ rises from $-1$ at $\gamma=1$ to
+$+1$ at $\gamma=\Gamma$, and $\mathcal R(X_\Gamma)=\epsilon(3x-1)/2$. The
+Lean module \texttt{StaticScalarReadout} checks the decoder, its sharp bound,
+the witness $X_\Gamma$ and the corresponding inequality on the weights.
+\end{proof}
+
+Apply the three estimates \eqref{eq:record-three-estimates} in these five
+directions. With $\epsilon=(e_b+\eta e_a+e_s)/(\eta C_\ell)$,
+$X=G+\Lambda g-(2\pi/\eta)T$ and $G_N=1/(4\eta)$,
+\[
+ \bigl|R_{00}+\Lambda-4\pi G_N(T_{00}+T_{11}+T_{22}+T_{33})\bigr|
+ \le2\epsilon .
+\]
+Reading every component with the ten directions of
+Theorem~\ref{thm:regional-einstein-bound} first gives $17\epsilon/4$ for the
+same scalar. The rest direction and the six axial boosts of that theorem
+also read it, with weights $-59/32$ and $9/64$ and the sharp coefficient
+$43/16$, the value $1+3/(\Gamma^2-1)$ at their Lorentz factor $5/3$. The
+five readings fix the source of the lapse that released bodies and supported
+clocks follow. Light bending and delay also read the spatial metric, which
+needs the ten readings. The theorem is algebra on the three estimates: the
+proper regions, the stress and the coupling of a source enter as before.
+
 \subsection{Which parts are checked in Lean}
 
 The proof chain has a finite algebraic core and source-specific analytic
@@ -1042,6 +1168,9 @@ Common proper regions, curvature and action stress with three error bounds.\\
 Corollary~\ref{thm:record-einstein-limit} &
 \texttt{QuantitativeSmallBall}, \nolinkurl{tensor_tendsto_zero} &
 Compatible refinement and geometric convergence.\\
+Theorem~\ref{thm:static-scalar} &
+\texttt{StaticScalarReadout}, \nolinkurl{small_ball_scalar_bound} &
+Five proper-ball directions with the same three error bounds.\\
 Theorem~\ref{thm:spherical-record-realization} &
 \texttt{SphericalDust}, \nolinkurl{RegularShell.curvature_entries} &
 The shell metric and its sectional-curvature calculation; clock-pair quadrature.\\
@@ -1449,7 +1578,12 @@ radial integration here are analytic steps.
 A finite Einstein residual bounded by $\epsilon_E$ changes the Poisson
 source by at most $2\epsilon_E$. If the difference residual is bounded
 by $\epsilon_E$ on a ball of radius $R$, its exterior acceleration error
-is at most $2\epsilon_E R^3/(3r^2)$. Thus an independently measured
+is at most $2\epsilon_E R^3/(3r^2)$. The five readings of
+Theorem~\ref{thm:static-scalar} bound the change of the Poisson source by
+$2\epsilon$ in the regional errors themselves, where the ten readings give
+$\epsilon_E=17\epsilon/8$, so the interior of the source contributes at most
+$2\epsilon R^3/(3r^2)$ to the exterior acceleration. Exterior residuals,
+boundary data and weak-field remainders keep their own bounds. Thus an independently measured
 positive mass contrast gives a resolved attractive conclusion when it
 exceeds the propagated remainder. Appreciable pressures enter the same
 comparison and cannot be inferred from a modular charge's sign alone.
@@ -1523,6 +1657,37 @@ from the triangle inequality, checked by
 and \nolinkurl{totalStress_eq_luminous_add_dark} check the finite
 source-sum implication under their universal-coupling premise.
 \end{proof}
+
+\begin{corollary}[The omitted entropy is the source]
+\label{cor:omitted-entropy-source}
+In Theorem~\ref{thm:regional-einstein-bound} let the area and stationarity
+bounds hold for the whole record of each ball, and let the bulk bound hold
+for the part $s^{\rm lum}_u$ of its entropy contrast that a luminous
+inventory accounts for, against that inventory's stress $T^{\rm lum}$.
+Then the ten numbers $(s_u-s^{\rm lum}_u)/(2\pi C_\ell)$ are the
+contractions of one symmetric tensor $J$, and
+$G+\Lambda g-(2\pi/\eta)(T^{\rm lum}+J)$ obeys
+\eqref{eq:record-tensor-bound} with the same allowances.
+\end{corollary}
+\begin{proof}
+The bulk residual of $T^{\rm lum}+J$ against $s_u$ is that of
+$T^{\rm lum}$ against $s^{\rm lum}_u$, and the theorem applies to the sum.
+The Lean declaration \nolinkurl{shared_record_tensor_bound} of
+\texttt{SharedRecordGravity} proves the statement, and
+\nolinkurl{shared_record_scalar_bound} gives the static source from five
+readers within twice the one-direction bound.
+\end{proof}
+
+The corollary reads the source from entropy records alone. No work or
+momentum reading of the omitted records enters, and they gravitate at the
+coupling of the luminous stress because the stationarity is that of the
+whole record. A cold omitted contrast $j_0$ on balls of radius $\ell$
+has the static source $j_0/(2\eta C_\ell)$, and the mean contrast of four
+readers at Lorentz factor two has to exceed three times that of the reader
+at rest for the source to attract. On the reciprocal seam law two guards
+hold such a contrast of $\ln(2)/66$ nats at fixed single and electric
+records, and the count of their boundary record falls by exactly that
+amount~\cite{ophdarkmatter}.
 
 On this branch the extra response is required by the same balance as
 ordinary gravity: omitting a nonzero measured overlap stress would leave an
@@ -1737,6 +1902,29 @@ both members and their link, whose odd-exchange probability is 1 against
 $1/2$; all 27 of the 31 subsets of the pair's five registers that omit one
 member or the link read the same.
 
+\paragraph{Which records fix the energy of an agreement.}
+Let $C$ project on equal signs of the two recorded seams and let
+$H_\chi=H_0+\chi C$. When the sign word is recorded and every admitted
+evolution, read and refusal acts within each word, the term $\chi C$ is a
+number in each word, its phase cancels in every branch, and the complete
+record law of every adaptive sequence of such operations is the same for
+all real $\chi$. The mean energy of the three-quarters preparation against
+the fair one moves by $\chi/4$. Records of this kind therefore fix neither
+the sign nor the size of an agreement energy. Two reversible strokes that
+turn an unlike word into a like one fix it,
+$\chi=(W_{01\to00}+W_{10\to11}-D_0)/2$, where $D_0$ is the same sum for
+$H_0$ and every one-seam energy cancels; a comparison that is coherent
+between a like and an unlike word also reads $\chi$. The dark-sector paper states the
+proposition, with the checked declarations
+\nolinkurl{AgreementEnergy.branch_invariant} and
+\nolinkurl{two_stroke_identity}~\cite{ophdarkmatter}.
+On the complete sphere of 320 observers the owner of one strict pair and
+the holder of a declared word of two signs read the same complete record
+law at $\chi=-1,0,+1$ on 90 families of runs, while the energy contrast
+differs by $-1/4$, $0$ and $+1/4$. A reader that is coherent between a like
+and an unlike word reads $(1+\cos\chi t)/2$ after the exposure $t$. The sign
+word and its readers are declared apparatus~\cite{ldcgravity}.
+
 \paragraph{Area at fixed volume.}
 Radial ranging leaves the area of a shell free. Granting the 80-observer
 guide as a perfect proper radial ruler, three smooth round geometries
@@ -1923,7 +2111,7 @@ Premise & What the records establish & What the theorem requires & Measurement o
 (G2) & Trivial modular flow on journal labels; equal entropy with different work at agreement $1/4$ and $3/4$; zero material energy for an agreement-only change & A regional modular generator whose contraction is the stress of the same material & Regional modular energy against undriven work and momentum flux measured on the same ball\\
 (G3) & Every write conserves total load; both ends account for every unit in 25,600 records & A conserved stress with pressure and momentum flux & Momentum-flux and pressure readings of the same material\\
 (G4) & The record bound saturated at the reference the law selects; exposed-stock completion counts predict an area decrease under a declared edge record; a wiring count as area stopped for every varying edge record; light-measured areas the same for every preparation of the registered law & Fixed-volume stationarity of entropy plus calibrated proper area & Completions $d_i$ of the declared edge record with independent $A_i,V_i$ testing $\ln d_i-\eta A_i=c+\lambda V_i$, on an enrollment that responds to field energy\\
-(G5) & Matched level-201 and level-202 wiring; a level-10 clock calibration predicting level-202 counts & The three errors on shrinking balls in ten frames & The three errors on one source in ten frames between the cell and curvature scales\\
+(G5) & Matched level-201 and level-202 wiring; a level-10 clock calibration predicting level-202 counts & The three errors on shrinking balls in ten frames, five for the static source & The three errors on one source in ten frames between the cell and curvature scales, or in the five of Theorem~\ref{thm:static-scalar} for the pull alone\\
 (G6) & Exterior clocks, messages, electric readers and coherent probes unchanged by a source switch; a separately prepared probe responds; the finite Einstein implication in its vacuum instance; cap clocks of the field vacuum at $\sqrt{1-s}$ on complete spheres & One coupling and vacuum for all material & One ordinary calibration and vacuum predicting the probe response to independently identified sources\\
 \bottomrule
 \end{tabularx}
@@ -1944,7 +2132,8 @@ forces an area deficit (Theorem~\ref{thm:record-area-response}), and the
 Einstein tower turns three measured errors on balls of one region in ten
 frames into every component of the Einstein equation with $G_N=1/(4\eta_*)$
 (Theorem~\ref{thm:regional-einstein-bound},
-Corollary~\ref{thm:record-einstein-limit}), with the attraction of every
+Corollary~\ref{thm:record-einstein-limit}), and in five frames into the
+static source (Theorem~\ref{thm:static-scalar}), with the attraction of every
 positive enclosed source, including one too weak for a local experiment to
 resolve (Proposition~\ref{thm:record-newton-attraction}). The tower closes on
 the declared clock-pair material (Theorem~\ref{thm:spherical-record-realization}).
@@ -3547,6 +3736,15 @@ Pragma Research,
 light, sphere vacuum and pair field), archive release
 \nolinkurl{20261203-electric-seams-v1}, seed \nolinkurl{2026120113} (2026).
 \url{https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science}.
+
+\bibitem{ldcgravity}
+Pragma Research,
+\emph{Large Defect Collider: the reference clock and the energy of an
+agreement on the reciprocal seam law} (two-query witness of the pair clock;
+work strokes and a coherent comparison on a two-collar source), archive
+release \nolinkurl{20261203-electric-seams-v1}, seed
+\nolinkurl{2026120113} (2026).
+\url{https://github.com/muellerberndt/large-defect-collider/tree/2797d7aa87c66a8d0daf24219ffc6118add5ea14/science}.
 
 \bibitem{rsclocks}
 Pragma Research,
