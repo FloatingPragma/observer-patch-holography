@@ -100,10 +100,15 @@ owners of different geometry.
 | Family band attached to moving matter | PR-36, Partial; three-generations, Partial | [Family label](../premises/family_label/README.md): conserved three-valued record under the whole-stock route, one rate |
 | Family-labelled couplings with physical chirality | PR-50, Open | Not tested |
 | Muon and tau flavour production and detection | pc-numu, pc-nutau, Partial | Not tested |
-| One clock and ruler on the same events | PR-160, Partial; PR-52, Partial | Not used for this row |
+| One clock and ruler on the same events | PR-160, Partial; PR-52, Partial | [Light ranging](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light) of observer 0 on the complete small spheres; not yet used for this row |
 | Mixing angles | neutrino-mixing, Open; `ow-10-neutrino-oscillations`, Open | Not tested |
 
-Register: [observables](../../../../../docs/registers/OBSERVABLES.json).
+Register: [observables](../../../../../docs/registers/OBSERVABLES.json). The pair readers of the common apparatus act on
+the two-word code of a strict pair
+([bay census](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/bay_census);
+[declared construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres)). Reading a family
+sector with them needs a proved extension of their code map to that sector, and three analyser axes or three spectral
+bands alone identify no flavour: the family records with three transported rates of link 4 come first.
 
 ## The experiment
 

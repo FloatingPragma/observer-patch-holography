@@ -43,23 +43,34 @@ The sixth harmonic of the registered Level 8 sphere is 2.5 percent against 0.3 p
 
 Both rulers are functions of the agreed order of the records, which follows from the journal rule. They are no independent measurement. The reader compiles the tables of all pairs and fits the charts. An observer holds its own row: two ranges to each station and no bearing.
 
+## Light as a clock and a ruler
+
+Under the [declared construction](../../experiments/README.md#five-instruments-on-the-complete-small-spheres) light is the wave of a commissioned field on the face chart of the enrolled component, with one field step per tick of every station and one tick per committed record ([light](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light)). It is the identified signal that the journal rulers lack, read by named stations on their own seams, on the complete spheres of Levels 1 to 8 of the same seed and release.
+
+- *Range and bearing.* Observer 0 reads the range of a source station from the arrival step of the source's kick and its bearing from the flow record of its own three seams. Over 240 held-out sources the median error of the range is 1.4 to 1.7 percent on the regular spheres with every gateway enrolled and 7.9, 2.3 and 1.6 percent on registered Levels 4, 5 and 6; that of the bearing is 2.4° to 3.1° on the regular spheres (2.8° on Level 4) and 10.3°, 6.2° and 4.5° on the registered ones. Stations with even seams read 4.1° to 5.2° on the registered spheres.
+- *One speed.* Every station notes observer 0's pulse at one speed in every bearing: 0.990 to 0.995 of `R/c` per radian of the light sky for a kick of 6 ticks on Levels 4 to 7, both enrollments.
+- *A geometric test.* Light measures a closed round surface and no flat one. Each station counts the stations whose pulse arrives within t of its own; the fit of that count to a sphere reads `κR² = 1.012 ± 0.053` on the regular Level 4 sphere (1.204 ± 0.108 registered), and the best flat curve leaves 3 to 5 times the residual of the sphere fit. Three named stations that read each other's bearings find an angle excess of 29.9 ± 4.0° against 28.40° for a round sphere (registered Level 4, mean over placements); one triangle reads the corners of the screen inside it, about 60° each. Observer 0's own seam record returns the light radius `R/c` = 25.908435 ticks against 25.908438 from the spectrum (registered Level 4).
+- *Static clocks.* A pulse launched 7 ticks after another arrives exactly 7 ticks after it at every station, bitwise, on Levels 3 to 5 and both enrollments.
+
+The light ruler measures the two directions of the surface that the journal rulers measure ([field directions](../field_directions/README.md)). Its tick is declared: one field step per tick is a premise that no clock comparison measures, `R/c` scales as `1/h`, and every count in ticks divides by the number of field steps per committed record. The front of observer 0's first journal receipts moves at 0.787 to 0.842 of light on the registered spheres and at 1.066 to 1.089 on the regular ones.
+
 ## Scope
 
-The premise holds in part, on complete spheres of levels 6 to 8 and on one large face of the screen: every observer holds a clock, its own count of versions, and two ranges to every station on the same records, each the same from both ends, and a chart with two directions predicts the ranges to the precision of the table. The two directions describe the surface that stores the records. They are no reading of the dimension of space, and a bearing of a chart is no bearing in space.
+The premise holds in part. From the journals, on complete spheres of levels 6 to 8 and on one large face of the screen, every observer holds a clock, its own count of versions, and two ranges to every station on the same records, each the same from both ends, and a chart with two directions predicts the ranges to the precision of the table. On the declared construction light adds a range and a bearing that one observer reads on its own seams for the same events as its declared tick clock, and they pass the geometric test of a round sphere on Levels 4 to 6. The two directions describe the surface that stores the records and that light measures; a third direction is no reading of either.
 
-The test did not address four things. The law fixes no duration for a version, so neither ruler has a unit of time (PR-160). No clock travels between stations. No range is read in a description with three directions. The reader identifies no signal and has no calibrated clock, so it reads no limiting speed: a first receipt is a journal delivery with a front of one gateway per version, and read chains have no front.
+Open are three things. The law fixes no duration for a version, and the tick of the light clock is declared, so no ruler has a measured unit of time (PR-160). No clock travels between stations. No range is read in a description with three directions. The journal readers identify no signal: a first receipt is a journal delivery with a front of one gateway per version, and read chains have no front.
 
-The reading that the test does not exclude is that an identified signal has one speed in every bearing on observers' calibrated clocks. The record that decides it is the arrival of one identified signal at stations in six bearings, timed on the receivers' own calibrated clocks.
+Light gives the arrival of one identified signal at stations in every bearing at one speed, on the declared tick clocks. The record that remains is a clock comparison that measures the declared schedule, so that each station's tick is a calibrated clock.
 
 ## Rows
 
 | Row | What this result changes | Deciding record |
 | --- | --- | --- |
-| 20 | Two ranges that the same observers hold exist for the potential to be read against, on the surface that stores the records. | The potential difference of two terminals against a range in a description with three directions. |
-| 21 | A journal delivery crosses one gateway per version, and its front has six sides in the chain chart. No limiting speed is read. | An identified signal on calibrated clocks and ranges of named moving observers. |
-| 26, 27 | An observer's range exists for the rim of a region. | The rim area of a region at matched volume, read independently of the completion count. |
-| 28 | Unchanged. | The horizon identification of the calibrated screen area. |
-| 29, 30 | A count of versions and two ranges on the same records exist. | The arrival of one identified disturbance at stations of known range, on the receivers' own calibrated clocks. |
+| 20 | Two journal ranges and a light range that the same observers hold exist for the potential to be read against, on the surface that stores the records. | The potential difference of two terminals against a range in a description with three directions. |
+| 21 | A journal delivery crosses one gateway per version, and its front has six sides in the chain chart. Light has one speed in every bearing on the declared tick clocks, and the journal front moves at 0.787 to 0.842 of it on the registered spheres. | A clock comparison that measures the declared schedule; an identified signal on the calibrated clocks and ranges of named moving observers. |
+| 26, 27 | An observer's range exists for the rim of a region. On this law light reads the same ranges and bearings for every preparation of loads, pairs and field. | The rim area of a region at matched volume, read independently of the completion count, on a law whose light-read area responds to stress. |
+| 28 | Light returns the radius of the screen from observer 0's own record, 25.908435 ticks on registered Level 4, and a cell area in `(c·tick)²`. | The horizon identification of the calibrated screen area: a signal along the third direction. |
+| 29, 30 | A count of versions and two ranges on the same records exist, and light arrives at stations of known light range in every bearing on the declared tick clocks. | A clock comparison that measures the declared schedule, then the arrival of one identified disturbance on the receivers' calibrated clocks. |
 
 ## Reproduce
 

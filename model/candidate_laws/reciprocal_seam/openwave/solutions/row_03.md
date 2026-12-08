@@ -103,7 +103,11 @@ a beat along their own clocks, and the chain below proves that they do. On Recip
     registered work probe: its two energy models are constant on the one-load words of the cell, and a nonzero price is
     the declared bias. The record that would make the calibration independent is the populations of the four port-zero
     frames in a reference that a registered process of the law leaves, with (log population ratio) / (click line) one
-    positive constant on three independent gaps.
+    positive constant on three independent gaps. On the [declared
+    construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres) another gap meets the
+    relation of this link: a strict pair in the quantized field, whose owner reads a beat at the pair's field energy over
+    one action unit `κ` per record, the same `κ` for every pair, with no exposure booked (experiment below). It prices
+    the pair's gap, not the cell's, and `κ` is declared.
 11. **not yet shown.** The programmed scalar's chart and limit from the law's own records
     ([flagship line 2913](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2913)), so that the
     beat of links 4 to 6 and the tremble of link 8 belong to one excitation in one effective description.
@@ -122,7 +126,8 @@ a beat along their own clocks, and the chain below proves that they do. On Recip
 - **PR-157** (Partial): the plane-wave phase, with phase rate equal to energy. The resonance below discharges no part of
   that identification for the cell's gaps: the rung of the battery is a rate on the owner's own booked exposure, so the
   records of the owner and of the battery observer do not tell an energy reading of the gaps from a second clock at the
-  same lines.
+  same lines. On the declared construction a strict pair's phase rate equals its field energy over `κ` (below), which
+  supplies the identification on the gap of a strict pair, on that construction, and leaves the cell's gaps open.
 - **PR-156** (Open) and **PR-15** (Open): rest energy of a named excitation, and laboratory units (link 12).
 - **Programmed scalar** (link 8): proved on declared apparatus; from the law's own records not yet shown (link 11).
 - **Reunion of two alternatives of unequal proper duration**, another OPH reading of the row: it needs a translation
@@ -176,6 +181,33 @@ reference needs a process with feedback on the modes of the hand, such as a repa
 is a recoil on a mass shell ([row 02](row_02.md)). The same record serves row 02, as the work standard that a
 vacuum-referenced weighing needs.
 
+**Strict pairs in the quantized field (the relation of link 10 on the gap of a strict pair).** Preparation: the
+registered settlement of the complete Level 1, 3 and 4 spheres on the [declared
+construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres). A strict birth displaces the
+field on its seam by one charge unit, and the pair is held with no exchange booked between birth and reading.
+Observers: the owner of each pair reads its phase and quadrature readers at its own record counts `v`. Comparison: the
+beat that the owner reads against the energy that the step's conserved form gives the pair's static field. The owner
+reads `(1 + V cos Θ(v))/2` in phase and `(1 + V sin Θ(v))/2` in quadrature, with `Θ(v) = v θ_G + Φ_r(v)`. The phase
+advances per record by `θ_G = (h/2κ)‖d_G‖²`, the pair's Coulomb energy over `κ` per field step, for every strict pair
+off a bridge seam: 3, 57 and 210 pairs on Levels 1, 3 and 4, with κ-free rates `κθ_G/h` from 2.996 to 4.014 on
+Level 4. One `κ` serves every gap. The remainder is bounded, `|Φ_r| ≤ 0.030` rad at `κ = 18` on all three levels, so the beat is rigid on the
+owner's clock: the principal pair of Level 4 advances by `θ_G = 0.0631449` per record at `κ = 18` and reads
+`Θ(95) = 6.000029` rad against 5.99877 from its rate. Controls that can fail: a parked pair reads 1 in phase and 1/2 in
+quadrature at every version, and a schedule of one step per received origin reads `Θ(3) = 0.747088` against 0.207366.
+At three standard errors the reader separates the record schedule from parking with 237 replays and from the
+per-origin schedule with 3 (Level 4, last record). A pair on a bridge seam keeps its visibility at every `κ`, and its
+rate is a convention ([strict pairs in the
+field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field)).
+
+Outcome: the relation of link 10 holds on the gap of a strict pair, on the declared construction, and link 10 stays
+open for the cell's gap. On that construction a strict pair gives its owner a frequency-rigid beat,
+started by its birth, whose rate per record is the pair's field energy over one action unit, the same for every gap,
+with no exposure booked. The relation follows from the declared quantization and the locality premise of its electric
+factor, and `κ` is declared; its value in laboratory units is PR-15. The schedule of one field step per record and the
+clock of one tick per record are declared. The strict pair is a static two-state source and no released excitation,
+since the free body is stopped ([free body](../premises/free_body/README.md)), and its Coulomb energy is not identified
+with a rest energy (PR-156). The cell's gaps stay unpriced.
+
 ## The challenge
 
 A reading of the row takes the oscillation as a clock that a particle carries. The solution does not adopt that
@@ -200,6 +232,9 @@ description on the instrument's own clock. Measured, on release `20261201-versio
 202, with the Level 10 rate predicting all 32 held-out Level 202 counts to a rate ratio between 0.999752 and 1.000186.
 On one cell a commissioned battery gains rungs at the six lines that the owner reads on its own hand. The construction
 supplies that agreement, since the rung of the battery is a rate on the owner's booked exposure, and it prices no
-energy. Not yet shown: an independent energy reading of the same gap, whose deciding record is the populations of the
-port-zero frames in a reference that the law's own process leaves; the same tremble from the law's own records; and the
-gap identified with the rest energy that row 02 weighs.
+energy. On the declared construction of the quantized field each strict pair gives its owner a second beat, rigid
+within 0.030 rad, whose rate per record is the pair's field energy over one action unit `κ`, the same `κ` for every
+pair, with no exposure booked; the quantization, `κ`, the schedule and the clock are declared there, and the pair is
+static. Not yet shown: an independent energy reading of the cell's gap, whose deciding record is the populations of the
+port-zero frames in a reference that the law's own process leaves; the same tremble from the law's own records; a
+released excitation; and a gap identified with the rest energy that row 02 weighs.

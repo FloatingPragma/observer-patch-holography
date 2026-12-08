@@ -1,5 +1,15 @@
 # Row 28 · Cosmological constant
 
+**What light reads on the complete small spheres.** Under the [declared construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres) observer 0 records light of a commissioned field on its own three seams. The lines of the lowest round modes in that record give the light radius R/c of the screen: 25.908435 ticks on the registered Level 4 sphere, against 25.908438 from the spectrum. Light reads a closed round screen: three named stations that read each other's bearings find triangles whose angle excess averages 29.9 ± 4.0° against 28.40° for a round sphere (registered Level 4). Read as the horizon of a static de Sitter patch, the screen of `N` cells of light-read area `a` gives `A = N a`, `H = c/R` and `Λ = 3/R² = 12π/(aN)`, in units of the tick and of `c·tick`, on the registered seed:
+
+| Level | Owners `N` | `R/c`, ticks | Cell area `a`, `(c·tick)²` | `H`, per tick | `Λ`, per `(c·tick)²` |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 1 | 80 | 3.4654 | 1.88642 | 0.288563 | 0.249806 |
+| 3 | 1,280 | 12.7018 | 1.58392 | 0.0787288 | 0.0185947 |
+| 4 | 5,120 | 25.9084 | 1.64749 | 0.0385975 | 0.00446929 |
+
+With the declared step `h = 1/3` and one field step per committed record the cell area tends to 1.6340 `(c·tick)²`, and fifteen Level 8 spheres read 1.63303 ± 0.00039. `P* = 1.63097` lies 0.19 percent below that limit. `R/c` scales as `1/h` and `a` as `1/h²`, so the reading calibrates the cell area (PR-17) only once a record fixes the step and the schedule. In the vacuum of the field the modular period at the centre of a cap of share `s`, against a flat disc of equal area, reads `√(1 − s)` within 1.3 percent on the resolved caps of shares 0.2 to 0.5 on Levels 3 to 5, the lapse `q² = 1 − A_s/A` of the horizon reading. A hemisphere's temperature bracket reads 1.005 ± 0.024 of that prediction and the relative entropy near a cap edge is 2π times the boost energy (regular Level 4 sphere). These are kinematic identities of the vacuum of a round sphere, and light carries no signal along a third direction, so the horizon identification is not established. Level 202 is the declared premise. [Light](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light) · [Vacuum caps](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_vacuum)
+
 On the fixed-level horizon branch the calibrated area gives Λ directly. A quasar lens posterior admits 202 alone on the discrete grid. The local distance network and supernova matter fraction exclude the fixed amplitude in a separate conditional 95% comparison. On the native law two signal routes between the same owners give 2 and 6 services, and new paired writes deliver 16 independently recoverable bits. Neither comparison selects the vacuum rate. A blind carrier-size assay can recover smaller complete levels; the Level 202 receiver lacks its necessary landmark pair. [Compare reciprocal light frequencies](../row_28/reciprocal_frequency/README.md) · [Decode a continuing stream of repairs](../row_28/local_spectrum/README.md) · [Read a carrier level from geometric landmarks](../row_28/carrier_ruler/README.md) · [Independent level checks](../../../../../code/cosmology/level202_screen/LEVEL_CHECKS.md)
 
 On the central three-face component, two observers each decode nine winding commands at a known first appointment and four robust classes when the launch age is unknown. An equal-work write on an exterior face is locally visible while leaving the central ports unchanged. The measured capacity belongs to this observer interface. At fixed precision, one simultaneous electric launch with up to 54 circulation-energy units per Level 202 cell supplies fewer than 706 recoverable bits through these two readers, even with all subsequent free readings. A physical whole-horizon capacity remains open. Separately, two radial BAO readings and three galaxy clock windows give a conservative 95% vacuum-rate interval of 39.03–90.97 km/s/Mpc on a flat dust-plus-constant-vacuum branch. [Two independent writers and an unknown launch time](../row_28/central_capacity/README.md) · [Survey and clock calibration](../../../../../code/cosmology/level202_screen/BAO_LCDM.md)
@@ -118,17 +128,18 @@ L94-100](../../../../../docs/OPH_FALSIFICATION_PROGRAM.md).
 ## The premises
 
 Register ids refer to the [global register](../../../../../docs/registers/OBSERVABLES.json). The last column gives
-what [the exact test of this premise](../premises/horizon_area/README.md) found on complete spheres of Levels 1 to 4.
+what [the exact test of this premise](../premises/horizon_area/README.md) found on complete spheres of Levels 1 to 4,
+with the light and vacuum readings of the declared construction.
 
 | Premise of the chain | Register | On the tested law | The exact test |
 | --- | --- | --- | --- |
 | Level 202 carrier | PR-205, Demonstrated | Declared. The integer was pinned with two radial BAO distances and stellar differential ages ([Level 202 fragment, L8-15](../../../../../paper/tex_fragments/DISCRETE_SPHERICAL_CAPACITY.tex#L8)) | No task of the test |
-| Cell area `P* l_P²` | PR-17, Open | Declared calibration. The CODATA coupling reads back `P = 1.6309682094` ([closure fragment, L40-43](../../../../../paper/tex_fragments/CLOSURE_PRINCIPLE.tex#L40)) | Not tested |
-| The calibrated screen area is the horizon area that its observers measure | PR-207, Open | An added beacon clock on sampled replicas of the Level 202 radius-3,000 certified core ([beacon observation](../row_28/beacon_observation/results.json), journal SHA-256 `678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318`) reads `q = 0.99997528`, 99 percent interval `[0.99910304, 1.00084828]`. The interval contains one, so a flat and two de Sitter descriptions fit the same records ([vacuum paper, L174-205](../../../../../cosmology/oph_cosmological_vacuum_and_structure_formation.tex#L174)) | The screen as the horizon, the screen as an interior shell of a larger static horizon and a flat description give identical journals on every complete sphere, because the journal rule holds no clock reading and no proper area. An observer's record horizon is its enrolled component by the renewal rule. It is no reading of a de Sitter horizon and says nothing about PR-207, which is not established and not excluded |
+| Cell area `P* l_P²` | PR-17, Open | Declared calibration. The CODATA coupling reads back `P = 1.6309682094` ([closure fragment, L40-43](../../../../../paper/tex_fragments/CLOSURE_PRINCIPLE.tex#L40)) | Not tested by the journal readback. Light of the declared construction reads 1.88642, 1.58392 and 1.64749 `(c·tick)²` per cell on registered Levels 1, 3 and 4, with a limit of 1.6340 that lies 0.19 percent above `P*`. The value scales as `1/h²` with the declared step |
+| The calibrated screen area is the horizon area that its observers measure | PR-207, Open | An added beacon clock on sampled replicas of the Level 202 radius-3,000 certified core ([beacon observation](../row_28/beacon_observation/results.json), journal SHA-256 `678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318`) reads `q = 0.99997528`, 99 percent interval `[0.99910304, 1.00084828]`. The interval contains one, so a flat and two de Sitter descriptions fit the same records ([vacuum paper, L174-205](../../../../../cosmology/oph_cosmological_vacuum_and_structure_formation.tex#L174)) | The screen as the horizon, the screen as an interior shell of a larger static horizon and a flat description give identical journals on every complete sphere, because the journal rule holds no clock reading and no proper area. An observer's record horizon is its enrolled component by the renewal rule. It is no reading of a de Sitter horizon and says nothing about PR-207, which is not established and not excluded. Light reads a closed round screen, and the modular period of a cap of share `s` against a flat disc of equal area reads `√(1 − s)` within 1.3 percent, the lapse that the identification predicts for a shell of area `A_s`. That is a kinematic identity of the vacuum of a round sphere and rests on no signal between interior shells |
 | Capacity form: the correctable public capacity of that horizon is `C P*/4` nats | PR-105, Open | Exact bounds on record: zero writable nats for the sealed sharp journal at fixed preparation, at most `ln(2)/2 = 0.3466` nats per cell from strict births, at least `ln(20)/5 = 0.5991` with external writes, against `P*/4 = 0.4077` ([direct horizon code, items 1 and 2](../row_28/direct_horizon_code/README.md), [fixed capacity, L30](../row_28/fixed_capacity/README.md)) | The joint journal of all observers carries 1.9476 bits per cell, beside 0.5882 bits (0.4077 nats) for `P*/4`. That number is the Shannon entropy of the preparation draws (loads 1/7, 5/7, 1/7 and offers 15/16), because the journals are a one-to-one image of the home loads and the enrolled gateways. It is a different quantity from the capacity `log M_ε` of the papers, which counts recoverable endogenous writes. The papers state that these journals copy the preparers' registers and form no horizon repertoire ([capacity fragment, L293-297](../../../../../paper/tex_fragments/PUBLIC_RECORD_CAPACITY.tex#L293)). PR-105 for a restricted horizon code at a declared tolerance is not tested |
 | de Sitter branch and flat comoving clocks | PR-112 Open, `einstein` Conditional, PR-16 Open, PR-52 Partial | Waits for the premises of [row 26](row_26.md) and [row 27](row_27.md) | Not tested |
 | One area coefficient for the horizon and for ordinary matter | PR-28, Partial | Not yet shown: no proper area is read on this law, hence no `η` ([row 26](row_26.md); gate G6, [spacetime paper `tab:rs-premises`, L1366](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1366)) | Not tested |
-| A clock unit in seconds and a constant screen along the history | PR-15 Open, PR-104 Partial, PR-139 Open | One clock unit from Level 10 to Level 202. The law fixes no duration per journal version. The census is constant by construction | Not tested |
+| A clock unit in seconds and a constant screen along the history | PR-15 Open, PR-104 Partial, PR-139 Open | One clock unit from Level 10 to Level 202. The law fixes no duration per journal version. The declared construction counts one tick per committed record. The census is constant by construction | Not tested |
 | Matter fraction, for `H0` and the age only | PR-206, Demonstrated | Supplied: Planck 0.3153 | Not tested |
 
 ## The experiment
@@ -154,12 +165,18 @@ what [the exact test of this premise](../premises/horizon_area/README.md) found 
   read the ratio of their booked exposures, exactly one at equal duty on all 63 mark pairs and 0.49998054 when one
   exposure is doubled ([vacuum paper,
   L190-198](../../../../../cosmology/oph_cosmological_vacuum_and_structure_formation.tex#L190)): they resolve a change
-  of hand rate and hold no information on a static lapse.
+  of hand rate and hold no information on a static lapse. Light returns the radius from observer 0's own record,
+  25.908435 ticks against 25.908438 from the spectrum (registered Level 4).
+- The deciding signal: light of the declared construction is the prompt signal on the complete small spheres, with
+  one tick per committed record declared, and the cap modular clocks give `A_s/A + q² = 1` on the screen as a
+  kinematic identity. The bulk form needs a signal along the third direction. Observer 0 and a cap observer of share
+  `s`, at `r = R√s` under the horizon reading, exchange a signal reconstructed from screen records, and the round trip
+  on observer 0's clock is compared with `cT = 2R artanh(r/R)` against `2r` for a flat description.
 - Where, size and what it discharges: the [Large Defect
-  Collider](https://github.com/muellerberndt/large-defect-collider) on Level 8 (1,310,720 owners) and Level 10
-  (20,971,520 owners), once a proper clock and a prompt signal are qualified on a small complete sphere. That
-  instrument is not yet shown, and rows 20, 21, 26, 27, 29 and 30 wait for it as well: the two rulers that a reader
-  compiles from the agreed order carry no unit of time and identify no signal ([clock and
+  Collider](https://github.com/muellerberndt/large-defect-collider) on complete small spheres, where light is read on
+  Levels 1 to 8 ([light](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light)),
+  and on Level 8 (1,310,720 owners) and Level 10 (20,971,520 owners) for the cross-level plan. The two rulers that a
+  reader compiles from the agreed order carry no unit of time and identify no signal ([clock and
   ruler](../premises/clock_and_ruler/README.md)). The record discharges `screen_horizon` at the tested levels. The
   transfer to Level 202 needs the identification and the same cell area at both levels with an exact transport
   implication. A direct Level 202 reading is far below any resolution: granting 100 Planck times of proper round-trip
@@ -196,9 +213,13 @@ OPH our universe is the declared Level 202 screen of `20·4^202` cells of calibr
 is the de Sitter horizon that its observers measure, a theorem checked in Lean gives `Λ = 12π/A = 1.07082e-52 m^-2`,
 the same at every epoch of the screen, so that `w = -1` and two freely falling observers record `D''/D = c²Λ/3` on
 their own clocks. Proved are that implication and the equation of state of a fixed screen. Measured on the model are
-one clock unit across levels and beacon lapses whose interval contains one, which a flat description also gives. Open
-are the identification of the screen with the horizon, the calibration of the cell area, the Einstein branch on the
-law's own records and a native matter fraction and sound ruler, and the level is supplied (it was selected with BAO
-distances and stellar ages). The tests that can fail are a stationary shell whose surveyed area and lapse violate
-`A_s/A + q² = 1`, an evolving `w` (registered for the first DESI DR3 release) and a vacuum amplitude away from `Ω_Λ h²
-= 0.305449`, which stands 4.28 posterior standard deviations below the DESI DR2 BAO+CMB flat fit.
+one clock unit across levels and beacon lapses whose interval contains one, which a flat description also gives.
+Under the declared construction light reads the complete small spheres as closed round screens with a radius in ticks
+and a cell area that tends to 1.6340 `(c·tick)²`, and the modular clocks of vacuum caps follow the lapse
+`q² = 1 − A_s/A` of the horizon reading as a kinematic identity of a round screen. Open are the identification of the
+screen with the horizon, which needs a signal along the third direction, the calibration of the cell area, the
+Einstein branch on the law's own records and a native matter fraction and sound ruler, and the level is supplied (it
+was selected with BAO distances and stellar ages). The tests that can fail are a stationary shell whose surveyed area
+and lapse violate `A_s/A + q² = 1`, an evolving `w` (registered for the first DESI DR3 release) and a vacuum
+amplitude away from `Ω_Λ h² = 0.305449`, which stands 4.28 posterior standard deviations below the DESI DR2 BAO+CMB
+flat fit.

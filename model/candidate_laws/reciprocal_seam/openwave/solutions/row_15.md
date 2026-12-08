@@ -39,6 +39,11 @@ E² − c²p² from recoil, ranging and clock records, and converts with one anc
   `proton-mass` (Partial [PR-54, PR-15]); PR-156 (Open); PR-15 (Open, calibration).
 - The meter readings of row 13 (means 101 and 93.5) are means of sharp prepared states on a supplied generator, not rest
   lines; they enter no link.
+- The signed-gain calibration of the common apparatus predicts all 54 held reports of one declared source-phase model
+  ([calibration report](https://github.com/muellerberndt/large-defect-collider/blob/99e95f015a4f9751683e4ab60bfeb6d01fac87b4/science/unified_instrument/openwave_followon/calibration_report.md))
+  and fixes no physical energy unit. Within-sector line differences and declared source work leave the absolute
+  rest-energy reference of link 3 open as well; it needs an independent calibration on the same continuing object
+  whose inertia is compared.
 
 ## The experiment
 

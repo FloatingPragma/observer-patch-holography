@@ -66,8 +66,21 @@ The same observation in an OPH universe has these records:
    registered turn trials. A mirror arm weakened in one setting reads a difference on 144 and on 44 of those trials.
    As diagnostics of the computation, port inversion has no code map once the code charge reader, the strict write
    and the exchange are included, and the two reflections through the electric axis have an antiunitary one that
-   leaves collar and flux records unchanged. Whether the law's own records change under reflection on a complete
-   sphere, or through an unbooked operation of fixed sense or a non-real write amplitude, is not yet shown. **Open.**
+   leaves collar and flux records unchanged. The quantized field of the
+   [declared construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres) adds non-real
+   amplitudes: the vacuum overlap and phase advance of a strict pair, which its phase and quadrature readers read
+   ([pair field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field)), and the
+   commissioned phase gate of the pair readers, whose readings are unchanged when every gate is inverted
+   ([bay census](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/bay_census)). With the
+   readers' reference phases held, a mirror copy that reflects the owners and reverses every face orientation
+   (C → −C and b → −b, every seam reading moved to its mirror seam) takes the field step b′ = b − (h/A)CᵀE,
+   E′ = E + hCb′ to itself and keeps its conserved form Q = EᵀE + bᵀAb − h bᵀCᵀE. The pair's phase and visibility
+   depend on ‖d_G‖² and on squared mode couplings, and the two-pair conditional phase on inner products of
+   displacements, all of which the copy keeps. So the field gives no reflection-odd record by itself. This structural
+   observation does not cover a reading that sets the field's phase, which keeps its sense in the copy, against a
+   booked port turn that the copy reverses through the antiunitary code map above. Whether the law's own records
+   change under reflection on a complete sphere, through an unbooked operation of fixed spatial sense or a non-real
+   write amplitude, is not yet shown. **Open.**
 5. **The internal grading attached to spacetime spin and handedness.** PR-47 (Open); register `chirality` is
    Conditional. [`sec:rs-spin`, fragment L337](../../../../../paper/tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex#L337):
    205 Level 13 pair readings reject the weak axes as spatial spin axes. **Open.**
@@ -85,7 +98,7 @@ The same observation in an OPH universe has these records:
 
 | Premise | Register and status | First exact tests |
 | --- | --- | --- |
-| A parity-odd record of the native law | No register row; feeds PR-47 | [Mirror comparison](../experiments/mirror_birth/README.md): one mechanism stopped on two owners and one seam; not yet shown |
+| A parity-odd record of the native law | No register row; feeds PR-47 | [Mirror comparison](../experiments/mirror_birth/README.md): one mechanism stopped on two owners and one seam; the quantized field of the declared construction adds none by itself (link 4); not yet shown |
 | Spin and chirality attached to the matter grading | PR-47, Open; chirality, Conditional | Not tested |
 | Conjugation of the full process | PR-178, Partial | [Row 8](row_08.md), link 1, on the weak defect |
 | An identified neutron and proton | Rows 13, 14 | Not tested |
@@ -139,7 +152,8 @@ reflection; a precondition of PR-47 and of the "two plus a mirror" distinction o
   seam, did not run. The complete Level 2 sphere (320 observers, manifest SHA-256
   `1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594`) in the
   [Large Defect Collider](https://github.com/muellerberndt/large-defect-collider) did not run; there the mirror copy
-  also reflects the slot order of the gateways and the pointed charts. It precedes any Level 202 claim.
+  also reflects the slot order of the gateways and the pointed charts, and with the declared field included it
+  reverses every face orientation and every magnetic reading. It precedes any Level 202 claim.
 - Serves the `chirality` observable and row 06, which also needs spin attached to the observers' spatial records.
 
 ## The challenge
@@ -159,6 +173,9 @@ copies. On the Reciprocal Seam law the all-left internal representation is prove
 acts on doublets only (proved). Whether the law's own records change under reflection is not yet shown. One mechanism
 is stopped: on two owners and one seam the strict birth, the booked exchange and the booked port turns give two
 groups with mirror-copy apparatus the same readings at every setting, where the copy reverses port labels, analyzer
-axes, collar orientation, flux sign and the sense of every turn. The next records are an unbooked operation of fixed
-sense or a non-real write amplitude, and the same comparison on a complete sphere. The identified neutron, the free
-decay and the attachment of handedness to spin are not yet shown.
+axes, collar orientation, flux sign and the sense of every turn. The quantized field of the declared construction adds
+non-real amplitudes that are even under reflection: a mirror copy that reverses every face orientation has the same
+field step, the same pair phases and the same two-pair phases, so the field adds no reflection-odd record by itself.
+The next records are an unbooked operation of fixed spatial sense or a non-real write amplitude, and the same
+comparison on the complete Level 2 sphere with the field included. The identified neutron, the free decay and the
+attachment of handedness to spin are not yet shown.

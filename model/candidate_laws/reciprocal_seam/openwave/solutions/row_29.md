@@ -49,14 +49,24 @@ clock, against that of every other channel. A journal delivery or a driven input
    **proved**. On the law the pair is a **declared** preparation, B′ = B − hCᵀE then E′ = E + hCB′ with h = 1/3 on a
    declared face chart ([specification](../../SPEC.md#electric-seams)), and the action is "an output that the law has to
    produce before the theorem applies to it" ([flagship
-   L3002-3004](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L3002)).
+   L3002-3004](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L3002)). On the complete spheres
+   the step conserves the quadratic form Q = EᵀE + bᵀAb − h bᵀCᵀE exactly and keeps the bracket {E_s, Φ_f} = C_sf of
+   the readings, and up to a constant multiple no other bracket between a seam and a face it touches
+   ([field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_field)): the energy and
+   the bracket of the pair on that chart follow from the step. The action of the theorem from the law's own records is
+   not yet shown.
 4. **Released pulses obey the Maxwell recurrence.** With all bookings stopped, E(n+1) − 2E(n) + E(n−1) = −h²CCᵀE(n) and
    DE = 0 through six free steps on Level 1 and Level 202 charts; first readings −1/9 at step 1 and +1/81 at step 2,
    zero with the curl off ([row 29 record](../row_29/README.md#what-the-receiving-observers-compare)). Three fixed seams
    identify all 207 registered preparations in 70 updates at threshold 1/9 ([receivers
    record](../row_29/WAVE_RECEIVERS.md#reading-the-circuit-with-limited-precision)), and neutral two-contact records
    predict all 3,504 held magnetic readings on two camera openings ([row 29
-   record](../row_29/README.md#polarization-and-speed-on-the-level-202-screen)). **measured**.
+   record](../row_29/README.md#polarization-and-speed-on-the-level-202-screen)). **measured**. On the complete spheres
+   of Levels 1 to 4 the same step on the area-weighted chart of the enrolled graph is exactly reversible, keeps every
+   owner's Gauss comparison through 200 steps on Level 4 and has an exact cone of one ring of faces per step; on that
+   chart `CᵀC ≤ 9A` holds exactly, so h = 1/3 is stable on every sphere
+   ([field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_field)). **proved**,
+   **measured**.
 5. **On the screen the wave is transverse, with one channel.** Every divergence-free reading at a nonzero momentum of
    the regular screen is one face mode (Lean
    [`every_transverse_reading_is_one_face_mode`](../row_29/TangentMode.lean#L18)), **proved**. The longitudinal fraction
@@ -64,7 +74,8 @@ clock, against that of every other channel. A journal delivery or a driven input
    1/2 in the neutral range per reference interval squared ([row 29
    record](../row_29/README.md#how-close-is-the-screen-field-to-a-transverse-wave)), **measured**. A gauge field on a
    surface with two directions has one transverse polarization, **standard**: this counts the surface where the records
-   are stored.
+   are stored, and light of the declared construction measures the same two directions of space ([field
+   directions](../premises/field_directions/README.md)).
 6. **Three directions for the observers.** `thm:rank-three` ([flagship
    L1262-1274](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1262); Lean
    [`portGram_eq_four_p3`](../../../../../Lean/Screen/PortGramRepairBand.lean#L54)): one cell's slow response has three
@@ -94,39 +105,76 @@ clock, against that of every other channel. A journal delivery or a driven input
    of its mouths (80 of 80 owners on Level 1, 320 of 320 on Level 2); a planted radial seam gives rank three at 36
    receivers. This stops that reader on gateway-only charts and decides nothing about polarizations. A three-arm opening
    transmits two independent contrasts (determinant 1/1162261467) and fails the common-momentum test ([row 29
-   record](../row_29/README.md#can-two-signals-with-identical-speeds-be-different-polarizations)). (b) One limiting
-   speed on an observer's clock and ruler. The exact test of this premise ([clock and
-   ruler](../premises/clock_and_ruler/README.md)) gives an observer two ranges to each station and no bearing; a first
-   receipt is a journal delivery, and the test identifies no signal and reads no limiting speed. On the declared field,
-   directed tags reach squared speeds 3/4 and 9/16 against the wave's 1/2 on the one-exchange calendar, and booking on
-   alternate appointments reverses the order ([row 29
-   record](../row_29/README.md#is-the-wave-speed-the-limiting-signal-speed)). The race of the pulse against the journal
-   receipt and a neutral stock on one hand ([signal race](../experiments/signal_race/README.md)) reads the long-wave
-   band of a released pulse as one function of the chain range at 24 bearings on the Level 6 sphere with every gateway
-   enrolled: 0.70 percent over 300 pairs at a 16-record carrier, with the lattice phase speed to 0.3 percent. The
-   regular wiring supplies that roundness, and which channel returns first follows from declared calendar constants. On
-   the registered enrollment no declared face chart gives the pulse as one function of range: on the declared ring chart
-   A's released pulse changes no seam outside its own ring, a property of that chart. **measured**; **declared**: the
-   face chart, the step, the calendar and the carrier.
+   record](../row_29/README.md#can-two-signals-with-identical-speeds-be-different-polarizations)). On the two
+   directions that light and the agreed records measure, the field has one transverse polarization at every momentum,
+   so the hypothesis of `transverse_rank_two`, a momentum in three dimensions, is not met on the native description: a
+   scoped obstruction on that description, and a second response needs a record beyond the screen field. (b) One
+   limiting speed on an observer's clock and ruler. On the [declared
+   construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres) light gives a ruler and a
+   bearing on the same events as the declared tick clock
+   ([light](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light)): observer 0
+   reads the range of a source station from the arrival step of its kick and its bearing from its own three seams
+   (held-out median 7.9 percent and 10.3° on registered Level 4, 1.4 percent and 2.8° on the regular Level 4 sphere),
+   and every station notes observer 0's pulse at one speed in every bearing, 0.990 to 0.995 of R/c per radian at a
+   kick of 6 ticks and 0.976 to 0.990 at 12 ticks on Levels 4 to 7, static on the tick clocks. The journal rulers of
+   the [clock and ruler](../premises/clock_and_ruler/README.md) test give two ranges and no bearing, and the front of
+   first journal receipts moves at 0.787 to 0.842 of light on the registered spheres. On the declared field directed
+   tags reach squared speeds 3/4 and 9/16 against the wave's 1/2 on the one-exchange calendar, and booking on alternate
+   appointments reverses the order ([row 29 record](../row_29/README.md#is-the-wave-speed-the-limiting-signal-speed)).
+   The race of the pulse against the journal receipt and a neutral stock on one hand ([signal
+   race](../experiments/signal_race/README.md)) reads the long-wave band as one function of the chain range on the
+   Level 6 sphere with every gateway enrolled, 0.70 percent over 300 pairs at a 16-record carrier, a roundness that the
+   regular wiring supplies; which channel returns first follows from declared calendar constants. **measured**;
+   **declared**: the pentagon weight, the step, one field step per tick and one tick per committed record. Open: one
+   limiting speed over all channels on a clock that measures the schedule.
    [Register](../../../../../docs/registers/OBSERVABLES.json): PR-53, PR-87 (Open), PR-160 (Partial).
 9. **Matter as a receiver: open.** A material detector of the wave needs a seam value to change a matter record. For all
    49 ordered stock pairs a shift of the incoming electric word leaves the matter, amplitude and collar of every repair
    and exchange unchanged ([row 29 record](../row_29/README.md#is-the-wave-speed-the-limiting-signal-speed)),
    **measured**. The exact test of this premise ([seam field on matter](../premises/seam_field_on_matter/README.md))
-   carries this to transports around a face under every face step with a word phase affine in the word. PR-161 (Open).
+   carries this to transports around a face under every face step with a word phase affine in the word. On the
+   declared construction the field is quantized with the step's own bracket and one action unit κ: Stone and von
+   Neumann fix the implementer of the step up to a phase in each charge sector, and the locality premise of the electric
+   factor fixes it to exp(−i(h/κ)E_s²/2) on every seam that borders two faces. A strict pair then receives the field
+   ([strict pairs in the field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field)):
+   the field dephases its phase reader, and the word of a second pair shifts that reader through a conditional phase
+   that is exactly zero until the cone of the step connects the two seams (all 1,596 and 21,945 connected pairs of
+   pairs of Levels 3 and 4) and then runs at the rate of the two pairs' Coulomb overlap (median ratio 0.9992); at κ = 18
+   the hit fraction moves by up to 0.84 when the second pair is found in word 1 (Level 4), and pairs on bridge seams
+   read exactly zero. **proved** on the construction, **measured**; **declared**: the quantization and κ. The pairs are
+   static two-state sources whose words stay fixed; a detector that absorbs the wave and a transported charge are not
+   yet shown. PR-161 (Open).
 
 ## The premises
 
 - Electric seam field with gain one: declared; the exact test of this premise ([choice
   ledgers](../premises/choice_ledgers/README.md)) shows that each owner's Gauss comparison forces gain one.
 - The face update, its chart and its step: a declared preparation ([specification](../../SPEC.md#electric-seams); PR-66,
-  Demonstrated as a declared action). The step 1/3 is unstable on the enlarged 225-mode opening and stable at 1/4 ([row
-  29 record](../row_29/README.md#can-two-signals-with-identical-speeds-be-different-polarizations)).
+  Demonstrated as a declared action). On the complete spheres Gauss and the step on the native faces force the merge
+  rule of the chart and the additivity of face areas; the pentagon weight 5/6 and h = 1/3 are declared ([declared
+  construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres)). On that area-weighted chart
+  `CᵀC ≤ 9A` holds exactly, so h = 1/3 is stable on every sphere (every h < 2/3); with unit weight on joined faces the
+  step at 1/3 is unstable from Level 3 (largest eigenvalue 40.2 against the bound 36). Other charts keep their own
+  bounds: on the enlarged 225-mode opening of the [row 29
+  record](../row_29/README.md#can-two-signals-with-identical-speeds-be-different-polarizations) the step 1/3 is
+  unstable and 1/4 stable, and the unit-weight walk chart of the [signal race](../experiments/signal_race/README.md)
+  is unstable at 1/3 (63.51 against 36).
+- PR-188 (Open), canonical bosonic quantization of the field's normal modes: on the declared construction the field is
+  quantized with the step's own bracket and one action unit κ, and the implementer of the step is unique up to a phase
+  in each charge sector of the finite sphere. The vacuum is the ground state of the conserved form, invariant under one
+  step to 1.1 × 10⁻¹⁵ ([vacuum
+  caps](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_vacuum)), and its quanta
+  are the bosonic oscillators of the normal modes. The two quadrature readers of a strict pair read the complex vacuum
+  overlap, equal to the Weyl form of the quantization to 1.5 × 10⁻¹³ ([strict pairs in the
+  field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field)). κ is declared, and
+  its value in laboratory units is PR-15.
 - PR-20, PR-21 (Demonstrated), PR-22 (Partial): the inputs of the modal Maxwell package. "Equal weighting of primitive
   seams and the rank-three cell response give no equality between that channel and the theorem's three-dimensional mode"
   ([row 29 record](../row_29/README.md#can-the-existing-oph-theorems-finish-the-row-on-this-law)).
 - PR-53, PR-87 (Open), a frame and a third direction for the field: the field-directions test as in link 8; a second
-  response of one receiver at one momentum: not yet shown.
+  response of one receiver at one momentum: not yet shown. Light and the agreed records measure two directions of
+  space; the third direction of the static patch is the size of an observer's cap under the horizon reading, with no
+  signal along it ([field directions](../premises/field_directions/README.md)).
 - PR-160, PR-52 (Partial), clock and ruler on the same events: all 46 tripods reject a Euclidean ruler proportional to
   first-arrival delay ([receivers record](../row_29/WAVE_RECEIVERS.md#can-these-arrivals-serve-as-a-ruler)). In the
   ruler test the chain ruler fits a flat chart to 0.10 to 0.21 percent with every gateway enrolled, and both rulers miss
@@ -134,13 +182,17 @@ clock, against that of every other channel. A journal delivery or a driven input
   screen from a large face on Levels 6 and 7. The chain range belongs to its chain length, is a range only for chains
   long against the separation, and is no distance for a share of the pairs on the registered spheres. The front of first
   receipts has six sides along the gateway directions of the screen, with the closed-form amplitudes 2/35 and 2/143 of
-  counting gateways on a lattice of triangles: a property of the wiring that stores the records. A limiting speed on a
-  clock: not yet shown. Register row `ow-29-em-waves` (Partial) lists PR-53.
+  counting gateways on a lattice of triangles: a property of the wiring that stores the records. Light of the declared
+  construction is a ruler with range and bearing on the same events as the declared tick clock (link 8b). One limiting
+  speed over all channels on a clock that measures the schedule: not yet shown. Register row `ow-29-em-waves`
+  (Partial) lists PR-53.
 
 ## The experiment
 
 **E29-A, a second transverse response (link 8a; serves rows 20, 31).** Record sought: the rank-two transverse readout
-that `transverse_rank_two` and `thm:seam-maxwell-continuum` take as given. Step 1, static and exact: on the Level 1
+that `transverse_rank_two` and `thm:seam-maxwell-continuum` take as given. On the two directions that light measures the
+field has one transverse polarization, so the test asks whether a record beyond the screen field supplies a second
+response. Step 1, static and exact: on the Level 1
 joined chart (each owner's 30 cell seams and 20 faces joined to its gateways at the mouths, as in
 [`physical_layout`](../row_28/layer2_predictions/same_flight/compatibility.py); 2,400 internal and 105 gateway seams;
 the face rule that closes gateway faces through internal seams registered before the run) compute for every receiver the
@@ -155,12 +207,14 @@ which has to pass. Exact rationals on the complete Level 1 sphere; minutes.
 **E29-B, the limiting speed (link 8b).** The race E21-A of [row 21](row_21.md) ran with a released pulse as channel F
 and each reflector's own gateway seams as its detector ([signal race](../experiments/signal_race/README.md)): for every
 reflector, the two-way time on one hand against the observer's own range to it, for the pulse, the journal and a neutral
-stock. One limiting speed is not yet shown. The round reading of the long-wave band belongs to the control sphere with
-every gateway enrolled, to a 16-record carrier and to the chain ruler. The journal receipt and the first nonzero field
-reading return before it on the declared calendar, and on the registered enrollment no declared face chart gives the
-pulse as one function of range. Next record: the two-way time of the pulse on a face chart and a calendar fixed by a
-record of the law, at two carrier periods. Link 9: the decision on the phase of the coherent face step, then the delayed
-crossing of a face-free seam at two seam values ([seam field on matter](../premises/seam_field_on_matter/README.md)).
+stock. Its round reading of the long-wave band belongs to the control sphere with every gateway enrolled, to a 16-record
+carrier and to the chain ruler, and the journal receipt and the first nonzero field reading return before it on the
+declared calendar. On the area-weighted chart of the registered enrollment light has one speed in every bearing at
+kicks of 6 and 12 ticks (link 8b). One limiting speed over all channels is not yet shown. Next record: a clock
+comparison that fixes the face steps per committed record, then on that clock the two-way time of light against every
+other channel at two kick widths. Link 9: under the declared quantization the delayed crossing of one seam at two seam
+values reads the coefficient 1/κ on a transported charge ([seam field on
+matter](../premises/seam_field_on_matter/README.md)).
 
 ## The challenge
 
@@ -180,8 +234,11 @@ the Gauss difference at each owner, so an opening that satisfies Gauss's law ret
 the stated face-local, rotation-covariant quadratic action, and the continuum limit has two polarizations on a
 supplied three-direction domain under its stated hypotheses. Measured on Reciprocal Seam with a declared field
 update: released pulses obey the Maxwell recurrence, three receivers identify all 207 preparations, 3,504 held magnetic
-readings are predicted, and the screen wave is transverse with one channel per momentum. Not yet shown: a second
-transverse response at one momentum, and one limiting speed on an observer's clock. No record on file identifies a
-signal with a limiting speed: a journal delivery is no free wave, directed tags outrun the wave on one booking calendar,
-and in a race of three channels on one hand the round reading of the long-wave pulse belongs to a control sphere whose
-regular wiring supplies it.
+readings are predicted, and the screen wave is transverse with one channel per momentum. Measured on the declared
+construction: light, the wave of the field on the area-weighted chart of the complete spheres, has one speed in every
+bearing of the registered enrollment, is static on clocks of one tick per committed record and gives ranges and
+bearings on observers' own seams; the quantized field's vacuum is the ground state of its conserved form, and a strict
+pair's readers receive a second pair's field once the cone of the step connects them. Not yet shown: a second
+transverse response at one momentum, which the two measured directions do not carry, and one limiting speed over all
+channels on a clock that measures the schedule: directed tags outrun the wave on one booking calendar, and which
+channel returns first turns on declared constants.

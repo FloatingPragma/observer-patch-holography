@@ -100,8 +100,8 @@ Only a positive result there continues.
   a named owner and every booking stopped except the ordinary schedule.
 - Observers: herald H reads the rate class and its clock; receiver R_e reads charge −1 and the electron rate class; R₁
   and R₂ read neutral arrivals; H records the disappearance of the heralded record.
-- Joint records: receipts tie the four records to one event; the survival fraction against H's clock; the energy
-  balance on the dictionary of row 02.
+- Joint records: receipts tie the four records to one event; the survival fraction against H's clock, with every
+  censored trial and every refusal counted; the energy balance on the dictionary of row 02.
 - Controls that can fail: parent absent with injected daughters; the electron-class branch alone under the same
   schedule; a changed law with the conversion term between rate classes removed, keeping alphabet, routing and symmetry.
 - Where and size: native electric kernel of the [Large Defect Collider](https://github.com/muellerberndt/large-defect-collider);

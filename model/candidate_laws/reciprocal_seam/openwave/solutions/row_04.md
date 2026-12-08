@@ -119,8 +119,22 @@ The same observation in an OPH universe, radius-7,904 slice of the release (mani
   and the measured load they fix the sharp charge location even for a quiet service that copies the location.
 - **Charge calibration.** Declared: the comparator assigns −1 and 0 to the two weak levels ([row 01](row_01.md)).
 - **The nominated excitation.** The sharp charged single, load one with charge −e, an operational type. A coherent-pair
-  nomination needs the phase readings of link 8.
-- **Observer clock** (link 13): PR-175 (Partial) in the [register](../../../../../docs/registers/OBSERVABLES.json).
+  nomination needs the phase readings of link 8 on the same retained reference after ordinary admitted service, with
+  its collar and every refusal, and not only after supplied reversible controls. The common apparatus of the complete
+  Level 1, 3 and 4 spheres bears on that separate claim and leaves the sharp claim as it stands. Its pair readers give
+  the Born probabilities and the selective update on a fresh private copy of every strict birth
+  ([bay census](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/bay_census)), and its
+  quantized field dephases the two words of a strict pair while their word readings stay fixed
+  ([pair field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field);
+  [declared construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres)). The
+  [Level 4 instrument report](https://github.com/muellerberndt/large-defect-collider/blob/99e95f015a4f9751683e4ab60bfeb6d01fac87b4/science/level4_instrument/REPORT.md)
+  runs the reader apparatus at all 218 strict births and 436 endpoints, a coverage of the apparatus that enlarges
+  neither the service window nor a lifetime.
+- **Observer clock** (link 13): PR-175 (Partial) in the [register](../../../../../docs/registers/OBSERVABLES.json). The
+  light clock and the cap clocks of named observers on the complete small spheres
+  ([light](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light),
+  [vacuum](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_vacuum)) could time a
+  proper lifetime once one of them is coupled to the later contacts of the same excitation.
 
 ## The experiment
 

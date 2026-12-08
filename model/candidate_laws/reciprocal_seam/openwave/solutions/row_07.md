@@ -81,14 +81,21 @@ theorem, link 7, ties the two signs inside the effective description.
 6. **open (first open link, exchange route)** *Antisymmetric occupations.* A filled reference from the law's own
    process on which the field-held junction reads −1, and a register or link-end reading that turns the weak centre
    into (−1)^N on Gauss-invariant records (the law's "records carry no register of the order-six flux classes",
-   [L223](../../../../../paper/tex_fragments/DEFECT_PARTICLE_CLASSES.tex#L223)). PR-95.
+   [L223](../../../../../paper/tex_fragments/DEFECT_PARTICLE_CLASSES.tex#L223)). PR-95. The quantized field of the
+   [declared construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres)
+   ([pair field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field)) is bosonic:
+   its seam and face variables obey canonical commutation relations, so it supplies no fermionic occupation of matter.
 7. **standard** *Spin and statistics.* In a local, Lorentz-covariant effective description with positive energy,
    fields of half-integer spin anticommute at spacelike separation, so the exchange sign equals the full-turn sign
    (Fierz 1939; Pauli 1940; Streater and Wightman, PCT, Spin and Statistics, and All That). It consumes link 4 and the
    chain of row 21. On the finite observer net the theorem has no formulation (Lean
    [`InheritanceMatrix`, row 2](../../../../../Lean/QFT/InheritanceMatrix.lean#L43),
    [`causalEmbedding_proof_irrelevant`](../../../../../Lean/QFT/InheritanceMatrix.lean#L288)), so one discharged sign
-   gives the other only in that description.
+   gives the other only in that description. That description has three directions of space. Beyond one cell the light
+   of the declared construction measures two
+   ([sphere light](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light)). On two
+   directions the exchange of two excitations is a braid, and no full-turn argument restricts its phase to ±1, so the
+   native description beyond one cell does not supply the three-direction premise of the theorem.
 8. **open** *The half-turn clause.* The carrier reads six axes with both signs
    ([flagship `thm:carrier-selector`, L686-697](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L686)),
    and for every rule equivariant under the cell's rotations the cell's symmetry fixes the half-turn result
@@ -143,6 +150,10 @@ route to the sign is the exchange route E07b.
   winding word (0, 1) has to read +1. The exact test of this premise ran the first three on booked swaps.
 - **On record.** On the vacancy chamber with booked swaps the reading is +1, fixed by the declared unit amplitude
   (245 of 245 terms); repeating that reader decides nothing.
+- **Instrument.** The commissioned phase gate of the strict-pair readers
+  ([bay census](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/bay_census)) is exact:
+  after k gates R(π/4) the phase reader reads (1 + cos(kπ/4))/2, and a relative sign −1 reads as the value at k = 4.
+  It serves as a calibrated reader of the exchange sign once a filled reference exists.
 - **Where and size.** Exact on a seven-site junction (seconds), then the camera on the
   [Large Defect Collider](https://github.com/muellerberndt/large-defect-collider). Serves rows 07 and 13 and the
   exclusion that row 31 needs.
@@ -171,6 +182,7 @@ full turn and makes every code pattern a fermion. Measured on the Reciprocal Sea
 charge −e singles exchanged through the field-held junction read +1, a planted fermionic sign reads −1 on the same
 reader, and a prepared field imitates a minus only on routes that displace the field. That +1 is the declared
 amplitude of the booked swap. A turn booked as a transport of one cell's stocks reads +1 on the two orders of two
-perpendicular half-turns, by the same declared amplitude. Not yet shown: a two-valued record at fixed charge that
-follows the observer's sky,
-antisymmetric occupations from a filled reference, and the half-turn clause.
+perpendicular half-turns, by the same declared amplitude. Beyond one cell the light of the declared field
+construction measures two directions of space, where an exchange is a braid whose phase no full turn restricts to ±1,
+and the quantized field is bosonic. Not yet shown: a two-valued record at fixed charge that follows the observer's
+sky, antisymmetric occupations from a filled reference, and the half-turn clause.

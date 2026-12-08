@@ -80,7 +80,11 @@ The same observation in an OPH universe:
    `disjoint_cuts_one_marker`; [`ClosedCut.lean`](../row_01/closed_cut/ClosedCut.lean#L51) `deformation`;
    [`SeamField.lean`](../row_01/seam_field/SeamField.lean#L8) `preserves_budget`. Consume a G = 0 preparation and the
    registered writes. Give: every closed cut reads its enclosed charge, a deformation across neutral owners or a face
-   circulation changes no cut, and no completed prefix leaves a sharp half on two cuts.
+   circulation changes no cut, and no completed prefix leaves a sharp half on two cuts. On the complete spheres of
+   Levels 1 to 4 the field step of the [declared construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres)
+   leaves every owner's sum of its own seam readings unchanged, exactly, after each of 12 steps
+   ([sphere field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_field)), as the
+   incidence identity D C = 0 entails.
 9. **proved and measured.** Whole-unit transport, [`Fragmentation.lean`](../row_01/fragmentation/Fragmentation.lean#L23):
    `region_residue`, `throughout_history`, `excludes_one_third_excess`, `excludes_half_excess` (`sec:whole-charge`,
    [flagship line 1852](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1852); join "Region
@@ -133,21 +137,28 @@ an independent compact field phase. [Results and controls](../row_01/topology_cl
 **Smallest remaining deciding comparison.** An independently referenced absolute current across unequal loads would
 fix \(t\) in the stated family. For example, compare a booked upper single’s transfer into a vacancy against a parked
 reference, with the field reader calibrated independently of the stock table. It would read zero in the registered
-assignment and a half unit in the offset control. Separately establish the compact seam character and its coupling to
-the same records, or an equivalent genuine topological selector. An interferometer that already takes the absolute
-charge table as its programmed phase is not that comparison. [Formal scope](../row_01/topology_closeout/ChargeAttachment.lean)
+assignment and a half unit in the offset control. The quantized field of the
+[pair-field instrument](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field) is not
+the topological selector: it is the Schrödinger representation of the field step's own bracket on real seam and face
+variables, with non-compact Weyl relations and an implementer of the step that is unique up to a phase in each charge
+sector, so it holds no compact seam variable and no winding class. A compact seam character with its coupling to the
+same records, or an equivalent topological selector, is a separate construction. An interferometer that already
+takes the absolute charge table as its programmed phase is not that comparison. [Formal scope](../row_01/topology_closeout/ChargeAttachment.lean)
 
 ## The challenge
 
 **Literal clause.** The charge is to be topological. A reading of the row takes that as the winding of a field
 configuration in space. Proved on a balanced preparation (link 8): the reading on a closed cut of seams does not change
 when the cut is deformed across neutral owners or when the field circulates, and every owner's own Gauss comparison
-stays balanced. Not yet shown: that this invariance alone makes the reading whole.
+stays balanced. Not yet shown: that this invariance alone makes the reading whole. The quantized field of the
+declared construction has real seam and face variables and so carries no winding class; a compact seam character
+would be a separate construction.
 
 **Alternate explanation.** The integer comes from the gauge group of the matter code (its Z6 quotient makes every
 colour singlet whole, given Q = T3 + Y) and from the owners' Gauss comparison, which fixes the gain. With the zero of
 charge per unit of load supplied as an input (link 6, open), it accounts for the same whole-unit readings without a
-winding. It does not count towards the literal clause.
+winding. On the complete spheres of Levels 1 to 4 the field step keeps every owner's Gauss comparison exactly. This
+account does not count towards the literal clause.
 
 A reading of the row takes "excitation" as a lump that owns a charge. Read it as: a region whose closed cut reads
 nonzero; "two half-charged excitations" means two disjoint cuts that each read −½ on the same run.
@@ -161,11 +172,13 @@ charge balances.
 
 **Literal clause.** The charge is to be topological. Proved on a balanced preparation: every closed cut reads its
 enclosed charge and keeps it under deformation across neutral owners. Not yet shown: that this invariance alone makes
-the reading whole.
+the reading whole. The quantized field of the declared construction is non-compact, with real seam and face
+variables, and carries no winding class.
 
 **Alternate explanation.** The whole unit comes from the gauge group of the matter code and from the owners' Gauss
 comparison. Proved: only gain one keeps those comparisons balanced on any finite graph, completed services move charge
 between regions only in whole units, and colour singlets of the gauge group carry whole charge given Q = T3 + Y.
+Exact on the complete spheres of Levels 1 to 4: the field step keeps every owner's Gauss comparison.
 Measured: the same readers resolve two sharp halves when half the current is deposited, and the colour levels read one
 third of the weak unit, which fixes the isospin weight and excludes Q = Y. Not yet shown: the zero of charge per unit of
 load as a record of the law; the gauge paper's electroweak branch and the meter calibration supply it, and a response

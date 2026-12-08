@@ -81,7 +81,15 @@ The first open link is link 5.
    at three face values, and in exact arithmetic the same reader resolves a planted loop phase of 2⁻²⁰ of a turn. The
    specification states the face step on sharp values, and the unit weight of its coherent extension is a commissioned
    choice. With the electric term of a lattice gauge theory as that phase, exp(−i g (h/2)|E|²) with g > 0, the same
-   readers respond to seam and face values while every sharp record of the release is unchanged.
+   readers respond to seam and face values while every sharp record of the release is unchanged. On the [declared
+   construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres) that choice is made: the
+   field is quantized with the step's own bracket and one action unit `κ`, which fixes the step's implementer up to a
+   phase in each charge sector, and the locality premise of its electric factor gives `exp(−i(h/κ)E_s²/2)` on every
+   seam that borders two faces, the electric term with `g = 1/κ`. There the word of one strict pair changes the phase
+   record of another through the field
+   ([strict pairs in the field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field)).
+   A charge carried around a face was not run on that construction, so the commutator of R's transports is not yet
+   read.
 6. **open** *A two-valued record that follows R's directions at fixed charge* ([row 06](row_06.md), link 5; PR-47).
    The invariant product σ·Π exists only for such a record: for the sixty rotations of a cell 3 ⊗ 3 holds one
    invariant and 3 ⊗ 3′ none (character table of the icosahedral group), and the weak pair turns in the band 3′.
@@ -116,8 +124,10 @@ Register ids refer to the [register of observables and premises](../../../../../
   [exact test of this premise](../premises/seam_field_on_matter/README.md) stops one mechanism: a sharp seam or face
   value changing a matter record under the registered material operations and a face step with unit or affine word
   phase. Under a declared electric word phase exp(−i g (h/2)|E|²), g > 0, the delayed crossing has the value
-  dependence of `exchange_action_difference`. That phase is a declaration outside the specification, with its own
-  construction and evidence.
+  dependence of `exchange_action_difference`. No line of the specification fixes that phase. The declared
+  construction fixes it with `g = 1/κ` through its quantization and the locality premise of the electric factor, and
+  there a strict pair's word changes another pair's phase record through the field; a transported charge was not run
+  on it.
 - **PR-203** minimal spin coupling without a separate dipole term: Open, no test. **PR-47** spatial spin attachment:
   Open. The [exact test of this premise](../premises/spin_and_exchange/README.md) finds that on one cell, under the
   declared rechartings, booked moves and the code charge reader, no record of a charge −e stock carries a doublet at
@@ -135,7 +145,11 @@ Register ids refer to the [register of observables and premises](../../../../../
 `static_interaction_difference`, and serves rows 05, 08, 20, 21 and 31.
 
 - **First record: a declaration.** One sentence that fixes the amplitude of a sharp field word under the face step,
-  written independently of these rows. No run replaces it, since every run implements one extension.
+  written independently of these rows. No run replaces it, since every run implements one extension. The [declared
+  construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres) supplies it as a choice of
+  the construction, not of the specification: quantization with the step's own bracket and one action unit `κ`, one
+  factor per seam and per face, which gives the quadratic electric phase with `g = 1/κ` on every seam between two
+  faces.
 - **Preparation.** The registered one-cell birth: −1 double at port 0, +1 reference at port 5, strict write 0-1, the
   charge heralded at port 1 ([row 5](../row_05/README.md)). S sets face (0, 1, 7) forward, blank or reverse with the
   booked loops of that record.
@@ -145,7 +159,8 @@ Register ids refer to the [register of observables and premises](../../../../../
 - **Comparison.** R's readings at the three face values. The premise holds if the loop phase is q times the face
   value, in-phase reading (1 + cos(qΦ + φ₀))/2; four quadratic word phases give four slopes on this reader, so the
   comparison also selects the form. The electric part is read with one control bit and the matter reader: one seam
-  that lies in no face, crossed at once or one face step later, at two seam values.
+  crossed at once or one face step later, at two seam values. On the declared chart the Level 1 seam 0-3 borders two
+  faces and carries the quadratic phase; a bridge seam, which lies in no face, leaves that phase free.
 - **Controls that can fail.** A planted link phase per traversed seam has to move the quadrature reading (resolved
   to 2⁻²⁰ of a turn in exact arithmetic); a planted gradient phase has to leave R unchanged; a reader with the faces
   left out of its translation has to lose the planted phase.
@@ -200,6 +215,9 @@ remote seam.
 a derived circulation of the same excitation, which waits for the open links.
 
 **Alternate explanation.** The moment as the coupling of a two-valued record is not yet shown either. With the field
-step at unit weight, a commissioned choice, the loop phase reads the same at three face values, and the two-valued
-spatial record has no deciding record: a turn booked as a transport of one cell's stocks, with the code held, supplies
-none. This account is tracked apart and counts as no result on the literal clause.
+step at unit weight, a commissioned choice, the loop phase reads the same at three face values. The declared
+construction of the quantized field fixes the face step's electric phase with `g = 1/κ`, and there the field changes
+the phase record of a static strict pair; the loop of a carried charge was not run on it. The two-valued spatial
+record has no deciding record: a turn booked as a transport of one cell's stocks, with the code held, supplies none,
+and beyond one cell light measures two directions of space, in which turns have one axis. This account is tracked
+apart and counts as no result on the literal clause.

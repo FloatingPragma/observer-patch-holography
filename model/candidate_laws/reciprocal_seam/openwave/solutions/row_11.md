@@ -101,7 +101,9 @@ The same observation in an OPH universe has these records:
 | Spin and chirality of the branch | PR-47, Open | Not tested |
 | The numbers | `ow-11-lepton-spectrum`, Open; muon-mass, Open; tau-mass, Partial; koide, Open | Not compared |
 
-Register: [observables](../../../../../docs/registers/OBSERVABLES.json).
+Register: [observables](../../../../../docs/registers/OBSERVABLES.json). A rate class counts when a receiver separates
+it independently of the labels of its own apparatus, such as analyser axes or reference indices of a reader. The
+classes become masses only once one energy reference, one inertia comparison and one clock reference serve all three.
 
 ## The experiment
 

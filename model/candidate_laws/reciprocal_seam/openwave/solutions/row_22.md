@@ -111,6 +111,17 @@ owners of each booked path. Where and size: [row 22](../row_22/README.md) (exten
 12 (link 10), 13 (colour-specific binding), 18 (bound pair against breakup) and 23 (the planted link gives a coupling at
 two scales).
 
+**Ranging and the electric control of step (c).** The complete small spheres supply the ranging that step (c) needs:
+observer 0 reads the range of a source station from the arrival of its light pulse on its own seams, with a held-out
+median error of 1.4% on the fully enrolled Level 4 sphere and 7.9% on the registered one
+([light](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light);
+[declared construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres)). The quantized
+electric field of the same construction is the colour-blind control. On the native surface with two directions the
+potential of a static charge is logarithmic in the separation, −(g/4π) ln(1 − cos γ) plus a constant at angle γ
+([pair field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field)), so the work
+that separates two opposite charges grows logarithmically. A work-against-separation reading must exclude logarithmic
+growth before it supports a linear colour slope.
+
 ## The challenge
 
 A reading of the row takes two of its words, "potential" and "between", as a function of a coordinate distance

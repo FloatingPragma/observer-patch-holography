@@ -30,7 +30,14 @@ under exchanging the partners' placements. The quadrupole is the agreed differen
 3. **open** A preparation of the separated pair: on this law only a booked or declared transport supplies one (same
    record, PR-157).
 4. **open** Clock and energy calibration M2 (PR-15) for MeV.
-5. **open** Aligned spin one (PR-47) and a surveyed length unit (PR-160 Partial, row 20) for the quadrupole.
+5. **open** Aligned spin one (PR-47) and a surveyed length unit (PR-160 Partial, row 20) for the quadrupole. On the
+   complete small spheres the light of the
+   [declared construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres) gives ranges and
+   bearings ([sphere light](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light))
+   and measures two directions of space on a closed sphere. Beyond one cell that description holds no three-axis
+   quadrupole tensor and no pair of spatial turns that fail to commute, so the aligned spin one that the quadrupole
+   needs has no counterpart there.
+   The three directions of one cell (flagship `thm:rank-three`, [row 06](row_06.md), link 1) remain.
 6. **standard** One-pion exchange gives a tensor force that mixes a D state into the ground state; the mixture gives the
    quadrupole and the measured ratio of quadrupole to binding.
 
@@ -60,7 +67,9 @@ dependence it shows are shared by pp, nn and all-red pairs.
 A reading of the row takes "electric quadrupole" as a static shape: a charge cloud about a centre. In quantum mechanics
 a quadrupole exists only for spin one or higher and is defined on the aligned state; a placement-defined second moment
 measures the preparer's placement, and on another law recentring reversed its sign. OPH reads it as the agreed
-difference of nested aperture readings on an aligned, placement-symmetric ensemble.
+difference of nested aperture readings on an aligned, placement-symmetric ensemble. The reading also takes three
+directions of space as given. Light on the complete small spheres measures two, so the three-axis tensor is a reading
+on the three directions of one cell or on a decoded third direction, which is not yet shown.
 
 ## Answer to OpenWave
 
@@ -68,4 +77,6 @@ The row asks for deuteron binding below the separated nucleons and its electric 
 requirement reads: a weighing observer compares joined and separated arms on one reference, and charge receivers read
 nested apertures on an ensemble aligned by a spin record. Proved: the binding difference is offset-free when the
 inventories add. Not yet shown on Reciprocal Seam: identified nucleons and deuteron, a native separated reference, the
-energy calibration, aligned spin one and a ruler.
+energy calibration, aligned spin one and a ruler on the records of the compound. Light of the declared field
+construction ranges the complete small spheres in two directions of space, so beyond one cell the native description
+holds no three-axis quadrupole tensor; the three directions of one cell remain.

@@ -1,5 +1,7 @@
 # Row 26 · Newton limit
 
+**Light, vacuum caps and the area response on the complete small spheres.** Under the [declared construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres) light is the wave of a commissioned field on the face chart of the enrolled component, and every station reads it on its own seams. The arrival of observer 0's pulse follows one light speed within 1 percent on Levels 4 to 7. Observer 0 reads the range and bearing of a source station from its own three seams with held-out median errors of 7.9 percent and 10.3° on the registered Level 4 sphere, and 1.4 percent and 2.8° on the regular control sphere with every gateway enrolled. Three named stations that read each other's bearings find triangles whose angle excess averages 29.9 ± 4.0° against 28.40° for a round sphere (registered Level 4). In the vacuum of the field the entropy of a cap grows with its boundary, 0.0222 ± 0.0007 nats per seam on the registered Level 4 sphere, and `δS - δ⟨K⟩` vanishes at second order. The law draws every enrollment before any load is compared, and the field step is linear. Every length and area that light reads is therefore the same for every preparation of loads, pairs and field. On this law a region's light-read area has no response to its entropy, and for every edge record that varies over the interior words `thm:record-area-response` leaves a stationarity residual of at least half the entropy difference. For a changed law in which abstention rises with the local field energy, not run, the light instrument predicts a light-read area that falls with that energy at a fixed count of observers and, by geometric optics, a bend away from the energized region, opposite to a gravitating source. [Light](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light) · [Vacuum caps](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_vacuum) · [Field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_field)
+
 Three cells on one six-owner ring close the finite material energy-current balance. Two preparations have indistinguishable stock histories, but distinct energies and circulating currents. All three enclosing electric-flux contrasts vanish on the neutral sources, with a resolved charged control. These operators supply a material current. The gravitational response and its normalization require a separate same-source relation. [Weigh a circulating source](../row_26/mass_current/README.md)
 
 On both Level 202 cuts, a neutral guide acquires more material energy beside the upper level of a weighed dimer. Reading the guide and their shared contact predicts the independently measured energy left in the dimer. A separate phase calibration predicts the clamped switch work on the inner cut within 0.02288–0.02392 units. Independent energy meters read 0.02301–0.02389. The same readings admit different stresses under strain. The source-budget theorem still needs calibrated stress or surface traction and its gravitational normalization. [Where the measured source energy goes](../row_26/material_balance/README.md)
@@ -94,7 +96,9 @@ L203-207](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4a
    sphere the complete two-ended record of the rim, read sharply at both ends, has 16, 1 and 4 words at three interior
    words, and four counts of the wiring are the same at all three ([edge
    record](../experiments/edge_record/README.md)). The paper fixes no edge register: which record supplies `d_i` is
-   the declared convention of G4.
+   the declared convention of G4. Light of the declared construction reads the rim without the count and reads one
+   area for every interior word on this law, so a light-read area is stopped as `A_i` for every edge record that
+   varies over the interior words ([area and stress](../premises/area_and_stress/README.md)).
 4. **proved** Stationarity: [spacetime paper `thm:record-stationarity`,
    L229-245](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4ae1c65e726722e3f6758072dfb65732f04d4/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L229);
    Lean
@@ -121,6 +125,10 @@ L203-207](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4a
    ([source force, L54](../row_26/source_force/README.md)). The geometric half, `a_u = -C_ℓ(G_uu - Λ)`, is
    **standard** (small geodesic balls; Lean
    [`SmallBall.fixedVolumeAreaCoefficient`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/SmallBall.lean#L58)).
+   In the vacuum of the declared field the modular first law holds: `δS - δ⟨K⟩` vanishes at second order, and near a
+   cap edge the relative entropy of a kick is 2π times its boost energy (0.994 ± 0.010 magnetic and 1.007 ± 0.007
+   electric at width 12 on the regular Level 4 sphere). That is the vacuum instance; a sourced instance needs the stress
+   of the same material.
 7. **proved** Ten frames give every component: [spacetime paper `thm:regional-einstein-bound`,
    L327-365](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4ae1c65e726722e3f6758072dfb65732f04d4/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L327),
    which is [flagship `thm:einstein`,
@@ -150,6 +158,9 @@ L203-207](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4a
     L677-683](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4ae1c65e726722e3f6758072dfb65732f04d4/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L677)).
     On this law the records close none of G1 to G6 in full ([spacetime paper,
     L207-210](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4ae1c65e726722e3f6758072dfb65732f04d4/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L207)).
+    On the complete small spheres the vacuum instance holds on the declared field, with an area-law entropy of caps
+    and the modular first law. For a sourced region the chain is conditional on an area response that light does not
+    show on this law.
 
 ## The premises
 
@@ -158,16 +169,17 @@ L183-196](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4a
 Register ids refer to the [global register](../../../../../docs/registers/OBSERVABLES.json). The last column gives
 what the exact tests of the open premises found: [area and stress](../premises/area_and_stress/README.md) on the
 complete Level 1 and Level 2 spheres, and [clock and ruler](../premises/clock_and_ruler/README.md) on complete spheres
-of Levels 6 to 8. None of the six gates is closed on the law's own matter.
+of Levels 6 to 8, with the light and vacuum readings of the declared construction on complete spheres of Levels 3 to 8.
+None of the six gates is closed on the law's own matter.
 
 | Premise | Register | On the tested law | The exact tests |
 | --- | --- | --- | --- |
-| G1: proper regions, clocks and rulers in common frames | PR-16 Open, PR-52 Partial, PR-160 Partial | One causal order under every schedule, embeddings in 2+1 and in 3+1, one clock unit from Level 10 to Level 202. Ranges along a dispersive added guide. Native journals give order and shells of handoffs ([flagship, L1727-1732](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1727)) | Clock and ruler: a reader compiles two rulers from the agreed order of the records, first receipts and read chains. Both are functions of that order and no independent measurement, and neither has a unit of time. On the registered spheres both miss a flat chart with two directions by 2.5 to 5.4 percent on average, and for 4 to 16 percent of the pairs the chain range exceeds a detour through a third station by more than one percent. An observer with its own row holds two ranges to each station and no bearing. The reader identifies no signal, has no calibrated clock and reads no limiting speed. The six-sided front of first receipts is a property of the wiring that stores the records |
-| G2: a regional entropy that measures the stress of the same material | PR-23 Partial, PR-24 Partial | Energy meters on six and twelve bonds. Equal entropy 1.255482 nats with work 1/32 and 3/32, so the work is no function of the entropy ([spacetime paper, L1256-1269](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4ae1c65e726722e3f6758072dfb65732f04d4/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1256)) | Area and stress: on one formed pair the mean of a declared bond generator and the regional entropy move in opposite directions under an unread sign randomization, and the registered work meter reads no difference. No observer weighs the half exchange unit of that generator. G2 is open ([row 19](row_19.md)) |
+| G1: proper regions, clocks and rulers in common frames | PR-16 Open, PR-52 Partial, PR-160 Partial | One causal order under every schedule, embeddings in 2+1 and in 3+1, one clock unit from Level 10 to Level 202. Ranges along a dispersive added guide. Native journals give order and shells of handoffs ([flagship, L1727-1732](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1727)) | Clock and ruler: a reader compiles two rulers from the agreed order of the records, first receipts and read chains. Both are functions of that order and no independent measurement, and neither has a unit of time. On the registered spheres both miss a flat chart with two directions by 2.5 to 5.4 percent on average, and for 4 to 16 percent of the pairs the chain range exceeds a detour through a third station by more than one percent. From the journals an observer holds two ranges to each station and no bearing, and the journal reader identifies no signal. The six-sided front of first receipts is a property of the wiring that stores the records. Light of the declared construction is a signal: one light speed within 1 percent on Levels 4 to 7, range and bearing at observer 0 from its own three seams, and triangle excesses of a round screen. Its clock is declared, one tick per committed record, and no signal along a third direction is shown |
+| G2: a regional entropy that measures the stress of the same material | PR-23 Partial, PR-24 Partial | Energy meters on six and twelve bonds. Equal entropy 1.255482 nats with work 1/32 and 3/32, so the work is no function of the entropy ([spacetime paper, L1256-1269](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4ae1c65e726722e3f6758072dfb65732f04d4/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1256)) | Area and stress: on one formed pair the mean of a declared bond generator and the regional entropy move in opposite directions under an unread sign randomization, and the registered work meter reads no difference. No observer weighs the half exchange unit of that generator. G2 is open ([row 19](row_19.md)). In the vacuum of the declared field the modular first law holds to second order, the vacuum instance of G2 |
 | G3: conservation of that stress | PR-24 Partial | Every write conserves load. Both ends account for every unit in 25,600 records. Momentum flux is not yet shown | Not addressed |
-| G4: a saturated ceiling with a calibrated proper area at fixed proper volume | PR-26 Partial, PR-27 Partial | The record count and the fair reference on two apertures. The area is not yet shown | Area and stress: the coin reader's count of a region is 2 to the number of births whose seam crosses the rim. It has coefficient 1 against its own count by definition, which decides nothing about the area. None of four counts of the wiring and of the journals (carrier sides, enrolled rim seams, rim matching, shell count) gives one coefficient against the coin count at matched volume, and each is the same for every interior word of a region. That stops those four counts as the area with the coin count as the edge term. The coin register is a narrow register and no count of the whole recoverable boundary information. [Edge record](../experiments/edge_record/README.md): on the cut of owners 1 and 25 of the Level 1 sphere the complete two-ended record of the rim, read sharply at both ends, has four words per crossing birth, so its count is the square of the coin count: 16, 1 and 4 words at three interior words. The four counts are the same at all three. That stops a count of the wiring taken as the area on this cut for every edge record that varies over the interior words. The stop follows from the specification and is a diagnostic of the computation. Which record is the edge term is the declared convention of G4, and the records do not decide it |
+| G4: a saturated ceiling with a calibrated proper area at fixed proper volume | PR-26 Partial, PR-27 Partial | The record count and the fair reference on two apertures. The area is not yet shown | Area and stress: the coin reader's count of a region is 2 to the number of births whose seam crosses the rim. It has coefficient 1 against its own count by definition, which decides nothing about the area. None of four counts of the wiring and of the journals (carrier sides, enrolled rim seams, rim matching, shell count) gives one coefficient against the coin count at matched volume, and each is the same for every interior word of a region. That stops those four counts as the area with the coin count as the edge term. The coin register is a narrow register and no count of the whole recoverable boundary information. [Edge record](../experiments/edge_record/README.md): on the cut of owners 1 and 25 of the Level 1 sphere the complete two-ended record of the rim, read sharply at both ends, has four words per crossing birth, so its count is the square of the coin count: 16, 1 and 4 words at three interior words. The four counts are the same at all three. That stops a count of the wiring taken as the area on this cut for every edge record that varies over the interior words. The stop follows from the specification and is a diagnostic of the computation. Which record is the edge term is the declared convention of G4, and the records do not decide it. Light of the declared construction reads every region's area the same for every interior word, which stops a light-read area for every such edge record on this law. In the vacuum the cap entropy is 0.0222 ± 0.0007 nats per seam (registered Level 4), a number of the cell scale |
 | G5: ten frames with controlled errors on shrinking balls | PR-27 Partial, PR-28 Partial | Matched Level 201 and 202 wiring. The home worldlines of the chart span one direction ([shell mass](../row_26/shell_mass/README.md)) | Not addressed |
-| G6: one coupling and vacuum for all material | PR-28 Partial, PR-15 Open | Exterior clocks and messages are unchanged by a source switch. No `η` is read, since the area of G4 is not yet shown | Not addressed |
+| G6: one coupling and vacuum for all material | PR-28 Partial, PR-15 Open | Exterior clocks and messages are unchanged by a source switch, and light is the same for every source on this law. No `η` of ordinary matter is read, since the area of G4 is not yet shown | Not addressed |
 
 ## The experiment
 
@@ -212,24 +224,36 @@ it, bounds the error `e_s` of `thm:regional-einstein-bound` and reads `η`, henc
   analyser (`ln 4` with one label per single) (Lean
   [`ReciprocalSeam.EdgeRecord.area_contrast`](../experiments/edge_record/EdgeRecord.lean)). The labels of the exposed
   stocks are read on this cut through the registered exchange.
+- The ruler and its outcome on this law: light of the declared construction reads the rim without the count. Its face
+  chart is fixed by the enrollment and its step is linear, so it reads one rim area for every home-load word, and
+  `η(A(w_A) - A(w_B)) = 0`. Of the four candidates only the booking of the inside readings as interior agrees, and
+  under that booking the edge term is the same for both words, so the region's entropy has no area response. Under the
+  other three the residual is at least half the predicted contrast: `ln 4` for the complete two-ended record, `ln 2`
+  for the coin reader and `ln(5/2)` for the exposed stocks with five labels per single (`ln 2` with one) (Lean
+  [`QuantitativeSmallBall.shared_area_error_floor`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean#L268)).
 - Control that can fail: the ruler has to separate two planted flat arrangements of equal volume 25,280 and rim areas
   15,768.226 and 15,773.732 in chart units ([shared birth diamond,
-  L35](../row_26/causal_stationarity/SHARED_BIRTH_DIAMOND.md)). A ruler that follows the journal version returns equal
-  areas in every bin, and `thm:record-area-response` then gives a residual of half a bit. The two rulers of [clock and
+  L35](../row_26/causal_stationarity/SHARED_BIRTH_DIAMOND.md)). They differ in a chart with three directions. Light of
+  the declared construction runs on the closed two-dimensional screen with no signal along a third direction, so this
+  control lies outside its reach. A ruler that follows the journal version returns equal areas in every bin, and
+  `thm:record-area-response` then gives a residual of half a bit. The two rulers of [clock and
   ruler](../premises/clock_and_ruler/README.md) take the enrolled gateways alone, with no outcome of the repair, so
-  they return one area for every interior word.
+  they return one area for every interior word. On the screen light passes its own controls: observer 0's record
+  returns the radius 25.908435 ticks against 25.908438 from the spectrum (registered Level 4), and a pulse launched k
+  ticks later arrives exactly k ticks later.
 - Where and size: the [Large Defect Collider](https://github.com/muellerberndt/large-defect-collider), 4 birth owners,
-  14 stations, 30 events, 16 completions. The ruler is the open instrument: a narrowband delay on the observer's own
-  two-fringe clock, with three lamps and one held station ([row
-  programme](../ROW_PROGRAM.md#ten-open-premises-behind-the-rows)). The race of [row 21](row_21.md) ran a narrowband
-  two-way delay on hands under a declared calendar ([signal race](../experiments/signal_race/README.md)): it is one
-  function of the chain range on a control sphere with every gateway enrolled, where the regular wiring supplies that
-  roundness, and on no declared face chart of the registered enrollment. Its two-way protocol does not depend on the
-  zeros of the hands, an identity of the protocol, and assumes equal hand rates by the declared calendar. No source was
-  present.
-- What it settles: G4 on this region and no other gate. A count of rim records alone settles neither the stress nor
-  the frames nor the coupling. With all six gates closed on one region the theorem gives the pull, and a direct
-  reading of the pull is no further requirement.
+  14 stations, 30 events, 16 completions, first on the Level 1 cut, where light of the declared construction is read
+  on the complete sphere ([light](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light)).
+- What it settles: on the registered law the outcome follows from the structure of the law, and the run checks the
+  booking and the controls. A light-read area response needs a changed law or construction, with its own declaration
+  and evidence. A prediction for one such law, not run: if abstention rises with the local field energy, then, since
+  the medium factor of light rises by 7.88 per unit of abstained fraction on the torus, light crosses an energized
+  region in fewer ticks and the light-read area at a fixed count of observers falls with the energy. For waves short
+  against the region geometric optics then bends light away from the energized region, the opposite sign to the bend
+  toward a gravitating source. The bearing of light that passes a charged pair, against the same light without it, and
+  a tick comparison of two stations would decide that law and its sign. A count of rim records
+  alone settles neither the stress nor the frames nor the coupling. With all six gates closed on one region the
+  theorem gives the pull, and a direct reading of the pull is no further requirement.
 
 **C. The stress of the same source** (G2, G6): an undriven work and momentum-flux reading in ordinary units ([row
 19](row_19.md)). G3 and G5 follow with the same ruler and clock: momentum flux, and the three readings in ten moving
@@ -256,6 +280,11 @@ area deficit is curvature. Proved as implications, with Lean checks, are station
 response, the bound on every Einstein component from ten moving observers, the limit `G_N = 1/(4η*)` and the
 inverse-square attraction of every positive active source. Measured on the model are one agreed causal order, one
 clock unit across levels, conservation of load at every write and the record count of a region with the reference that
-repair selects. Open on the model's own matter are an area of the region's rim read by an observer's ruler at matched
-volume, a stress reading with pressures, a common frame, controlled refinement and one coupling, so the pull and its
-strength are not yet shown there. The chain closes on a declared clock-pair material.
+repair selects. Under the declared construction light reads a closed round screen with one light speed, ranges and
+bearings, and in the vacuum of its field caps carry an area-law entropy with the modular first law. On the registered
+law every length that light reads is the same for every preparation of loads, pairs and field, so a region's
+light-read area has no response to its entropy, and the pull is stopped there for light-read geometry. For a changed
+law in which abstention rises with the local field energy the light instrument predicts a light-read area that falls
+with the energy at a fixed count of observers and, by geometric optics, a bend away from the energized region,
+opposite to a gravitating source; the bearing of light past a charged pair would decide that law. Open on the model's own matter are a stress reading with pressures, a common frame,
+controlled refinement and one coupling. The chain closes on a declared clock-pair material.

@@ -41,6 +41,14 @@ first-escape record at an absorbing exterior receiver, censored trials counted, 
 - Rows 13, 14, 16; in the [register](../../../../../docs/registers/OBSERVABLES.json) `ow-17-nuclear-structure`
   (Partial on other laws' evidence only); `cosmo-bbn` (Open, [PR-114, PR-170, PR-15]) waits on this sector; PR-15
   (Open); PR-160 (Partial).
+- For links 3 and 5 the complete small spheres supply a light clock and ruler of named stations under the declared
+  schedule of one field step per tick: observer 0 reads the range of a source station from the arrival of its pulse,
+  with a held-out median error of 1.4% on the fully enrolled Level 4 sphere and 7.9% on the registered one, and its
+  bearing with a median error of 2.8° and 10.3°
+  ([light](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light);
+  [declared construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres)). A halo radius and
+  a survival distribution on that clock still need an identified nuclide, a ruler at the nuclide's own scale and an
+  exterior from which nothing returns; a complete sphere is closed and its field returns.
 
 ## The experiment
 

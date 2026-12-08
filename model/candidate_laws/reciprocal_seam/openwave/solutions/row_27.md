@@ -1,5 +1,7 @@
 # Row 27 · Local metric effects
 
+**Light, clocks and the response to a source on the complete small spheres.** Under the [declared construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres) light is the wave of a commissioned field on the face chart of the enrolled component, and a station's clock counts its own committed records, one tick each. Every station notes the arrival of observer 0's pulse at one light speed within 1 percent on Levels 4 to 7. Observer 0 reads the range and bearing of a source station from its own three seams, with held-out median errors of 7.9 percent and 10.3° on the registered Level 4 sphere and 1.6 percent and 4.5° on the registered Level 6 sphere. A pulse launched k ticks later arrives exactly k ticks later, so the medium is static on these clocks. In the vacuum of the field the modular period at the centre of a cap of share s, against a flat disc of equal area, reads √(1 − s) within 1.3 percent on the resolved caps of shares 0.2 to 0.5 on Levels 3 to 5. The law draws every enrollment before any load is compared and the field step is linear, so every tick ratio, two-way time and bearing of light is the same for every preparation of loads, pairs and field. On this law no source shifts, delays or bends light. [Light](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light) · [Vacuum caps](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_vacuum) · [Field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_field)
+
 One emitting clock reads 13 appointments around either orientation of an ordinary triangle. Local material conversion gives 8 or 12 on the two orientations. Equal stationary reciprocal optical lengths with common relay waits cannot give this contrast. An independent winding signal preserves its spacing across the same source preparations. A source-derived gravitational delay or bending angle remains open. [Time the same triangle in both directions](../row_27/common_light/README.md)
 
 Three disjoint source-side contacts distinguish two incoming signals on the sender’s own ports. Two shortest paths to the near receiver cancel on the intact faces. Withdrawing either face restores a signal with opposite sign. These records identify a direction and test how a mark travels. Calibrated proper flight times, angular deflection and the stress of this same source remain open. On a separate diagnostic load the source changes whether a charged mark is emitted. After subtracting a matched run without the independent pilot signal, the pilot travels identically on both source preparations. A separate identical tag sent into the source converts on one arm with probability one half, advancing the first far hit from appointment four to three and changing which two sender ports respond. With the tag withheld both arms are dark. [Source and two separate local signal contacts](../row_27/localized_paths/README.md)
@@ -121,6 +123,9 @@ observers of link 6 fix `γ = 1`.
    L96-104](../row_26/rim_capacity/README.md); [neutral field source, L39](../row_26/neutral_field_source/README.md)).
    The hands count booked exposure: 0 of 1,093 and 0 of 1,076 matched clock comparisons change under a source switch,
    and all 14 exposure pairs change when the native trial is changed ([row 27 record, L45-49](../row_27/README.md)).
+   On the complete small spheres light of the declared construction is an identified signal with one speed, and
+   observer 0 reads its bearing from its own three seams; the clock is declared, one tick per committed record. Under
+   that construction every light reading is the same for every preparation of loads, pairs and field.
 10. **declared** Where the chain closes: on the spherical clock-pair source the mass read by clocks and releases
     predicts for a held ray a bending of 0.31292047 rad, an excess radar time of 0.78721815 and a frequency ratio of
     0.9604420751, with the optical rule and `G_N` supplied ([spacetime paper,
@@ -132,16 +137,17 @@ observers of link 6 fix `γ = 1`.
 
 Register ids refer to the [global register](../../../../../docs/registers/OBSERVABLES.json). The last column gives
 what the exact tests of the open premises found: [area and stress](../premises/area_and_stress/README.md) and [clock
-and ruler](../premises/clock_and_ruler/README.md). None of the six gates is closed on the law's own matter.
+and ruler](../premises/clock_and_ruler/README.md), with the light and vacuum readings of the declared construction on
+complete spheres of Levels 3 to 8. None of the six gates is closed on the law's own matter.
 
 | Premise | Register | On the tested law | The exact tests |
 | --- | --- | --- | --- |
-| G1, clock: a hand that reads proper time on the events of the signal | PR-160 Partial, PR-15 Open | One clock unit from Level 10 to Level 202. Hands resolve an inserted wait and count booked exposure. On the radius-7,904 three-face chart two of 14 owners hold a terminal hand, neither at an endpoint of the pulse ([field clock endpoints](../row_27/FIELD_CLOCK_ENDPOINTS.md)) | Clock and ruler: each observer counts its own records by version, and a version is no elapsed time. The reader has no calibrated clock. Area and stress adds no reading for row 27 |
-| G1, light: an identified null channel with a bearing calibration | PR-53 Open | Electric marks are identified, delayed marks are resolved and the side of entry is read. A side of entry is no angle. First returns fit no flat and no geodesic ruler ([instrumented survey, L32-44](../row_26/instrumented_survey/README.md)) | Clock and ruler: the reader identifies no signal and reads no limiting speed. An observer with its own row holds two ranges to each station and no bearing. The six-sided front of first receipts is a property of the wiring that stores the records |
-| G1 and G4: a proper area at matched proper volume on the region whose entropy is read | PR-26 Partial, PR-52 Partial | The record count and the fair reference on two apertures. The area is not yet shown | Area and stress: four counts of the wiring and the journals are stopped as the area with the coin count as the edge term. The coin register is a narrow register. [Edge record](../experiments/edge_record/README.md): on one cut of the Level 1 sphere the same four counts are stopped as the area for every edge record that varies over the interior words, and which record is the edge term is a declared convention that the records do not decide. That test adds no reading for this row ([row 26](row_26.md)) |
+| G1, clock: a hand that reads proper time on the events of the signal | PR-160 Partial, PR-15 Open | One clock unit from Level 10 to Level 202. Hands resolve an inserted wait and count booked exposure. On the radius-7,904 three-face chart two of 14 owners hold a terminal hand, neither at an endpoint of the pulse ([field clock endpoints](../row_27/FIELD_CLOCK_ENDPOINTS.md)) | Clock and ruler: each observer counts its own records by version, and a version is no elapsed time. The declared construction counts one tick per committed record and one field step per tick, a premise that no clock comparison measures. On those clocks a pulse launched k ticks later arrives exactly k ticks later (Levels 3 to 5). In the field's vacuum the modular period of a cap of share s against a flat disc of equal area reads √(1 − s) within 1.3 percent. Area and stress adds no reading for row 27 |
+| G1, light: an identified null channel with a bearing calibration | PR-53 Open | Electric marks are identified, delayed marks are resolved and the side of entry is read. A side of entry is no angle. First returns fit no flat and no geodesic ruler ([instrumented survey, L32-44](../row_26/instrumented_survey/README.md)) | Clock and ruler: the journal reader identifies no signal, and from the journals an observer holds two ranges to each station and no bearing. The six-sided front of first receipts is a property of the wiring that stores the records. Light of the declared construction is the identified signal: one light speed within 1 percent on Levels 4 to 7, and observer 0 reads range and bearing from its own three seams, held-out median 7.9 percent and 10.3° on the registered Level 4 sphere, 1.4 percent and 2.8° on the regular one. On the registered spheres the front of first journal receipts moves at 0.79 to 0.84 of light (Levels 3 to 5). Light reads a closed two-dimensional screen, and no signal along a third direction is shown |
+| G1 and G4: a proper area at matched proper volume on the region whose entropy is read | PR-26 Partial, PR-52 Partial | The record count and the fair reference on two apertures. The area is not yet shown | Area and stress: four counts of the wiring and the journals are stopped as the area with the coin count as the edge term. The coin register is a narrow register. [Edge record](../experiments/edge_record/README.md): on one cut of the Level 1 sphere the same four counts are stopped as the area for every edge record that varies over the interior words, and which record is the edge term is a declared convention that the records do not decide. That test adds no reading for this row ([row 26](row_26.md)). Light of the declared construction reads every region's area the same for every interior word on this law |
 | G2, G3: the stress of the same source, with pressures, and its conservation | PR-23 Partial, PR-24 Partial | Weighed sources: circuits that store 27 and 54 units of electric-field energy ([neutral field source, L3](../row_26/neutral_field_source/README.md)) and a material energy of 81/20 per unit of birth agreement ([instrumented survey, L52](../row_26/instrumented_survey/README.md)). Their gravitational normalization is not yet shown | Open ([row 19](row_19.md)) |
-| G5, G6: ten frames, refinement, one coupling | PR-27 Partial, PR-28 Partial | No `η` is read | Not addressed |
-| The optical coefficient `γ = 1` | `gravity-clock-deflection-nonidentifiability`, Partial | Follows from link 6. A lapse alone does not fix it | Not addressed |
+| G5, G6: ten frames, refinement, one coupling | PR-27 Partial, PR-28 Partial | No `η` of ordinary matter is read. Light is the same for every source on this law | Not addressed |
+| The optical coefficient `γ = 1` | `gravity-clock-deflection-nonidentifiability`, Partial | Follows from link 6. A lapse alone does not fix it. Light of the declared construction bends past no source on this law, so no `γ` is read | Not addressed |
 
 ## The experiment
 
@@ -162,24 +168,32 @@ L1361](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_
   [light and clocks](../row_27/LIGHT_AND_CLOCKS.md)). The chart names a difference. It places no observer: the nearest
   of the 98 charted events lies over 43 chart lengths from the centre, and the archive holds no calibrated clock pair
   at those chart points.
-- Preparation and observers: native stations of the region whose own histories hold two identified marks, one
-  reflected mark and one delivered off-axis signal, each timed on the station's own hand, chosen so that the two
-  descriptions predict different readings for them.
-- Comparison: the spacing of the same two marks at two stations, the return of the reflected mark on the sender's hand
-  and the bearing against a local radial marker, each against the two forecasts. The histories on record distinguish
-  neither description, since every recorded causal comparison agrees in both.
-- Control that can fail: the reader has to resolve a commanded wait and has to return the held bend of 0.08080650 rad
-  and the excess return of 0.50946964 that beacons read on the declared spherical-dust source ([light and clocks,
+- Preparation and observers: stations of a complete small sphere that read light of the declared construction on
+  their own seams and time it on their own declared clocks, around a weighed source such as a charged pair, and the
+  same stations without it. On the Level 202 region, native stations whose own histories hold two identified marks,
+  one reflected mark and one delivered off-axis signal, chosen so that the two descriptions predict different readings
+  for them.
+- Comparison: the two-way time of one identified light signal past the source against the same pair of stations
+  without it, the spacing of the same two marks at two stations, and the bearing at observer 0 against its own seams.
+  On the registered law the enrollment is drawn before any load is compared and the step is linear, so the two arms
+  give the same readings: zero shift, zero excess delay and zero bend for every source. The histories on record of the
+  Level 202 region distinguish neither chart, since every recorded causal comparison agrees in both.
+- Control that can fail: a pulse launched k ticks later has to arrive exactly k ticks later, which light does on
+  Levels 3 to 5 with bitwise equal records, and the reader has to return the held bend of 0.08080650 rad and the
+  excess return of 0.50946964 that beacons read on the declared spherical-dust source ([light and clocks,
   L20](../row_27/LIGHT_AND_CLOCKS.md)). A hand that counts booked exposure returns the same count under every source
   switch and fails as the clock of this test.
-- Where and size: the [Large Defect Collider](https://github.com/muellerberndt/large-defect-collider), 15 stations and
-  98 events. A hand whose rate follows proper time and a prompt signal are the open instrument, which rows 20, 21, 28,
-  29 and 30 share. The race of [row 21](row_21.md) did not supply it ([signal
-  race](../experiments/signal_race/README.md)): its hands follow a declared calendar of one face step per committed
-  record, its two-way time does not depend on the zeros of the hands by an identity of the protocol and assumes equal
-  hand rates, its round long-wave reading belongs to a control sphere with every gateway enrolled, and no source was
-  present. The record for this row is the two-way time of one identified signal past a weighed source against the same
-  pair without it.
+- Where and size: the [Large Defect Collider](https://github.com/muellerberndt/large-defect-collider), complete
+  spheres of Levels 3 to 7 with [light](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light)
+  of the declared construction, and 15 stations and 98 events on the Level 202 region. Light supplies the prompt
+  signal and the declared tick the clock, which rows 20, 21, 28, 29 and 30 share; a clock comparison that measures the
+  declared schedule is not yet shown. On the registered law the outcome of the source comparison follows from the
+  structure of the law. A prediction for a changed law, not run: if abstention rises with the local field energy,
+  then, since the medium factor of light rises by 7.88 per unit of abstained fraction on the torus, light crosses an
+  energized region in fewer ticks and, by geometric optics for waves short against the region, bends away from it, the
+  opposite sign to the bend toward a gravitating source. The bearing and two-way time of light past a charged pair,
+  against the same light without it, would decide that law and its sign. It needs its own declared construction and
+  evidence.
 
 Once G1 to G6 hold on one region, links 6 to 8 give the three effects by theorem, also where they lie below the
 resolution of the instrument. A direct reading is then an additional comparison ([spacetime paper,
@@ -205,7 +219,13 @@ of one echo on the sender's clock, the bearing of one delivered signal against l
 checks, is the chain from a saturated ceiling of screen records to the Einstein equation with `G_N = 1/(4η*)`, and
 standard general relativity then gives the three effects around a static source. Measured on the model are one clock
 unit across levels, two marks timed at both ends of a route and an inserted wait resolved, while every source switch
-tested leaves those counts unchanged because the hands count booked exposure. Open are a proper area at matched
-volume, the stress and the coupling of the source, a hand that reads proper time and a signal with a bearing
-calibration, so the three effects are not yet shown on the model's own matter. The chain closes on a declared
-clock-pair material, where the held ray is bent and delayed as predicted.
+tested leaves those counts unchanged because the hands count booked exposure. Under the declared construction light
+gives observers one speed, ranges and bearings on their own seams, static on clocks of one tick per committed record,
+and the modular clocks of vacuum caps run at the lapse √(1 − A_s/A) of a round screen. On the registered law the
+enrollment is drawn before any load is compared and the light step is linear, so no source shifts, delays or bends
+light, and the three effects are stopped there for this light. For a changed law in which abstention rises with the
+local field energy the light instrument predicts fewer ticks across an energized region and, by geometric optics, a
+bend away from it, opposite to a gravitating source; the bearing and two-way time of light past a charged pair would
+decide that law. Open are a proper area at matched
+volume, the stress and the coupling of the source, and a clock comparison that measures the declared schedule. The
+chain closes on a declared clock-pair material, where the held ray is bent and delayed as predicted.

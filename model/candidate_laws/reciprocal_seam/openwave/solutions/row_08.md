@@ -52,7 +52,11 @@ The same observation in an OPH universe, on the tested law (radius-7,904 manifes
    quiet repairs, booked exchanges, source-free face steps. Gives one unit of current on the contact seam. **Proved.**
 4. **Field evolution.** Face chart, curl-free initial field and step h = 1/3 ([specification](../../SPEC.md#electric-seams);
    [fragment L380-388](../../../../../paper/tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex#L380)). The
-   registered face step is an update of numbers on the sharp seam and face values. **Declared.**
+   registered face step is an update of numbers on the sharp seam and face values. **Declared.** On the complete small
+   spheres the [declared construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres) merges
+   faces across every gateway that is no seam, as each owner's Gauss comparison requires, with the pentagon weight and
+   h = 1/3 declared; there the step is reversible, keeps every owner's charge reading and a quadratic form exactly, and
+   is stable ([field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_field)).
 5. **Remote calorimetry.** Owner 1557806886 recovers (1 − R)/2 = 35/408 squared-field units, certified interval
    [0.0856404, 0.0859244], first difference +1/729 e at tick 3; the nonclearing branch is dark; of the 20 archived
    clearing branches 17 give remote responses and 14 cross the nominated receiver's threshold by tick 64
@@ -87,14 +91,33 @@ The same observation in an OPH universe, on the tested law (radius-7,904 manifes
      three incident words (changes 17/2, 7/2 and −3/2). The same follows on any chart whose incident circulation can
      change while the matter records stay the same.
    - With the phase exp(−i g (h/2)|E|²), g > 0, on the flux sectors, the electric term of a lattice gauge theory, the
-     same registered readers respond while every sharp record is unchanged. That phase is a declaration outside the
-     specification. The full declared coupled action evaluated on the registered words gives the delayed crossing
-     −h q²/2, with no dependence on the seam value.
+     same registered readers respond while every sharp record is unchanged. The specification fixes no such phase. The
+     full declared coupled action evaluated on the registered words gives the delayed crossing −h q²/2, with no
+     dependence on the seam value.
+   - On the declared construction the phase follows from two stated premises. The field is quantized with the step's
+     own bracket and one action unit κ, so the step has one implementer up to a phase in each charge sector (Stone and
+     von Neumann on the finite sphere). Its electric factor is local, which fixes it to exp(−i(h/κ)E_s²/2) on every
+     seam between two faces, that is g = 1/κ; on a bridge seam, with one face on both sides, it stays free. κ is
+     declared (18 where a number is printed), and the coupling of the charge unit is 9/κ. Under it the field weights
+     matter alternatives ([pair field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field)).
+     The owner of pair A reads its phase reader at its own record count, the owner of pair B reads B's word, and the
+     conditional phase between them is exactly zero until the field's cone joins their seams, for all 1,596 connected
+     pairs of pairs on the complete Level 3 sphere and 21,945 on Level 4. At the earlier of the two owners' last records
+     the hit fraction of A's reader moves by up to 0.840 when B is found in word 1 (up to 0.425 half-way there; the 200
+     closest pairs of pairs of Level 4, κ = 18). Pairs of pairs with a pair on a bridge seam never connect.
+     **Measured** on that construction, for static pairs.
 
-   One ledger for matter and field is **open**.
+   One ledger for matter and field is **open**: the matter meter of link 7 and the field's conserved form are not yet
+   read on one energy scale.
 9. **Quanta and positronium.** A photon count needs quantized field modes (PR-188) and a propagating field with two
-   helicities (PR-53); a bound conjugate pair needs spin and an exchange sign (PR-47, PR-95, rows 06 and 07). J reverses
-   (E, B) and commutes with the free update ([native channel](../row_08/NATIVE_CHANNEL.md), **measured**). **Open.** Once
+   helicities (PR-53); a bound conjugate pair needs spin and an exchange sign (PR-47, PR-95, rows 06 and 07). On the
+   declared construction the field's modes are quantized: its vacuum is the ground state of the conserved form and
+   every mode carries bosonic quanta ([pair field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field)).
+   Light of that construction has one speed on the complete small spheres and measures two directions of space
+   ([light](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light)), where the
+   field has one transverse polarization, so a count of two helicities and the polarization correlation of two quanta
+   are not available on that description. J reverses (E, B) and commutes with the free update ([native
+   channel](../row_08/NATIVE_CHANNEL.md), **measured**). **Open.** Once
    these hold: **standard**, a pair with orbital L and spin S has charge parity (−1)^(L+S) and n quanta have (−1)^n, so
    para goes to even and ortho to odd counts, and two quanta are forbidden for spin one (Landau and Yang; Berestetskii,
    Lifshitz and Pitaevskii, Quantum Electrodynamics).
@@ -104,9 +127,9 @@ The same observation in an OPH universe, on the tested law (radius-7,904 manifes
 | Premise | Register and status | First exact tests |
 | --- | --- | --- |
 | Conjugation of the weak defect on its reference | PR-178, Partial; pc-e, Partial | Not tested |
-| The field acts on charged matter | PR-161, Open; PR-54, Partial | [Seam field on matter](../premises/seam_field_on_matter/README.md): stopped under word phases affine in the word; a declared electric word phase makes the readers respond |
+| The field acts on charged matter | PR-161, Open; PR-54, Partial | [Seam field on matter](../premises/seam_field_on_matter/README.md): stopped under word phases affine in the word; an electric word phase makes the readers respond. [Pair field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field): on the declared construction the word of one strict pair changes the phase record of another, exactly zero before the field's cone joins them (link 8) |
 | A field energy exists | PR-66, Demonstrated | Used in links 5 and 6 |
-| Field quanta and a photon mode | PR-188, Open; PR-53, Open | Not tested |
+| Field quanta and a photon mode | PR-188, Open; PR-53, Open | On the declared construction: bosonic quanta on the vacuum of the conserved form; light with one speed and one transverse polarization on the two directions it measures (link 9) |
 | Bound pair with spin and exchange sign | PR-47, Open; PR-95, Open | Not tested |
 | Energy per unit of load | Cancels here (link 7) | [Free body](../premises/free_body/README.md): free in every native record |
 
@@ -115,25 +138,33 @@ across laws.
 
 ## The experiment
 
-**Declared electric word phase, then the ledger (discharges the hypothesis of link 8: matter alternatives carry the
-weight of the field).**
+**Electric word phase, then the ledger (discharges the hypothesis of link 8: matter alternatives carry the weight of
+the field).**
 
-- Step 1 is a declaration and no run: one sentence that fixes the amplitude of a sharp word under the face step,
-  written independently of these rows. The candidate is exp(−i g (h/2)|E|²) with g > 0. It is a declared extension
-  with its own construction and evidence; every run implements one extension, so no run replaces it.
-- Step 2, the coefficient. On one face-free seam, two strict births on commissioned coherent copies with a second
-  booked birth on the same seam and n face steps between them. Observers: the X readers of each pair at the two ends.
-  The two births agree with probability 3/4 at unit weight and 1/2 + cos(g n h (3F + 9/2))/4 under the declared phase,
-  F the seam value; two waits decide g, with no control bit. A delayed crossing of one seam at two seam values, with
-  one control bit, gives the same decision.
+- Step 1, the phase: supplied on the declared construction by the quantization with κ and the locality premise of the
+  electric factor, with g = 1/κ on every seam between two faces (link 8). The specification fixes no phase for a
+  superposed word and the registered code updates sharp numbers, so the step holds on that construction.
+- Step 2, the coefficient. Two strict births on one seam, on commissioned coherent copies with a second booked birth
+  and n field steps between them. Observers: the X readers of each pair at the two ends. On a face-free seam the two
+  agree with probability 3/4 at unit weight and 1/2 + cos(g n h (3F + 9/2))/4 under the electric phase, F the seam
+  value. On the declared construction g = 1/κ follows; its face-free seams are bridges, whose factor stays free, and
+  on a seam between two faces the phase follows the reader law of the pair instrument, the Coulomb rate plus a bounded
+  radiated part. κ is declared, so two waits return the declared κ and fix nothing independent until a reading outside
+  the construction anchors κ.
 - Controls that can fail: a planted link phase down to 2⁻²⁰ of a turn must be resolved; a planted gradient phase must
   leave the readers unchanged; a sharp reading of the seam between the two births must return 1/2.
-- Step 3, the ledger. Under the declared phase, solve α ΔM + w(collar) + ΔU_field = 0 over k ∈ {−1, 0, +1} and all four
-  strict terms on the rank-49 aperture (16 edges, 3 faces), with one of the eight zero-curl sources of the
-  [contact survey](../row_08/CONTACT_SURVEY.md) as the control that must admit a solution.
+- Step 3, the ledger. On the declared construction the field side is the change of the conserved form, which every
+  step keeps exactly. A birth displaces the field by one charge unit on its seam; of the displacement's squared norm 9
+  the static Coulomb part is 5.992 to 9 over the strict pairs of Level 4 (median 6.768; 9 on a bridge, which radiates
+  nothing), and the radiated part is 0.973 to 3.008 off bridges (mean 2.319). A booked exchange of the pair's words between birth and reading reverses the
+  displacement: the Coulomb part of the pair's phase runs backwards, returns to zero when the wait after the exchange
+  equals the wait before it, and the field radiates a second time (a theorem of the pair instrument, checked by brute
+  force and not tabulated on the spheres). Solve α ΔM + w(collar) + ΔU_field = 0 over k ∈ {−1, 0, +1} and all four
+  strict terms on the rank-49 aperture (16 edges, 3 faces), with one of the eight zero-curl sources of the [contact
+  survey](../row_08/CONTACT_SURVEY.md) as the control that must admit a solution. Not yet run.
 - Where and size: exact arithmetic on one seam and one cell in seconds, the Level 1 route in the
   [Large Defect Collider](https://github.com/muellerberndt/large-defect-collider) in minutes.
-- Without the declaration the clause reads as two separately calibrated readings on one event: the material work at
+- Until the ledger is solved the clause reads as two separately calibrated readings on one event: the material work at
   the contact (63/2 exchange units) and the remote wave energy (35/408).
 - Serves rows 05, 20, 21 and 31, which wait on the same weight.
 
@@ -154,6 +185,9 @@ as follow-up. On the Reciprocal Seam law two conjugate weak charge readings clea
 with probability 1/2 (161 of 302 contacts on complete spheres, 20 of 37 on a Level 202 camera), and an observer that
 shares neither endpoint recovers the outgoing field energy 35/408 from seven of its own readings. Gauss's law of the
 seams and the field-energy balance of a hopping current are proved. With the registered material operations the matter
-records are the same for every sharp incident field, so one energy ledger for matter and field is not yet shown; it
-needs a declared field weight on matter alternatives, such as the electric term of a lattice gauge theory. Photon
-counts and positronium wait on field quanta and a bound pair with spin, both not yet shown.
+records are the same for every sharp incident field. On the declared construction, which quantizes the field with the
+step's own bracket and one action unit κ, the field's electric term weights matter alternatives: the word of one strict
+pair changes the phase record of another, exactly zero until the field's cone joins them. One energy ledger of the
+matter meter and the field's conserved form is not yet shown. The field there has bosonic quanta, and on the two
+directions of space that light measures it has one polarization, so photon counts with two polarizations and
+positronium, which also needs a bound pair with spin, are not yet shown.

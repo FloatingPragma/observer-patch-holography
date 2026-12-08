@@ -84,9 +84,18 @@ ratios differ beyond geometric dilution, form factor and instrument bandwidth.
   `alpha-s` (Open, [PR-14, PR-38, PR-39, PR-17, PR-37, PR-54, PR-15]).
 - PR-54 (Partial): a gauge connection acting on the code. With colour links ([row 22](row_22.md), E22) a Wilson-loop
   coupling at two plaquette scales is a second route.
-- PR-161 (Open): the seam field acts on charged matter, for any electric running by screening.
+- PR-161 (Open): the seam field acts on charged matter, for any electric running by screening. The quantized field of
+  the complete small spheres is one fixed linear step, and its static law between charges is one logarithmic Green
+  function with a single coupling g over all separations (rms residual 0.045 at Level 4;
+  [pair field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field)). The linear
+  field alone gives a scale-independent electric coupling; an electric running needs matter that the field acts on.
 - PR-37 (Open): conventions of the one-loop chain. PR-36 (Partial): family band.
-- PR-17, PR-15 (Open, calibration): area and energy anchors for the probe scale.
+- PR-17, PR-15 (Open, calibration): area and energy anchors for the probe scale. For a momentum read as phase across
+  ranged ports, observer 0 on the complete small spheres reads ranges from light arrivals on its own seams, with a
+  held-out median error of 1.4% on the fully enrolled Level 4 sphere and 7.9% on the registered one
+  ([light](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light);
+  [declared construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres)). These ranges are
+  in light units of its own ticks and fix no physical length anchor.
 
 ## The experiment
 

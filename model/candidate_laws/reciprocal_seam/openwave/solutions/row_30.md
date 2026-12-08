@@ -19,8 +19,9 @@ wavenumber read on a ruler, taken by separate instruments, obey ω² = c²k²�
 In an OPH universe a preparer releases an excitation. Observer O reads its frequency ω as a phase rate on its own cell
 clock, against a parked reference of the same kind. Receivers at stations that O has placed with its own ruler, by range
 and bearing, read the spatial phase, which gives k. O fits ω² = c²k² + ω₀² at two momenta and predicts a third held out.
-Two further comparisons make this the row's relation: the slope c equals the limiting speed that the race of [row
-21](row_21.md) is to supply and that is not yet shown ([signal race](../experiments/signal_race/README.md)), and ω₀
+Two further comparisons make this the row's relation: the slope c equals a limiting speed read independently, which
+light supplies on the declared field construction of the complete small spheres (link 3) and which the race of [row
+21](row_21.md) is to supply on the law's own signal ([signal race](../experiments/signal_race/README.md)), and ω₀
 stays the same when O turns the bearing of the launch.
 
 ## The chain
@@ -56,7 +57,16 @@ stays the same when O turns the bearing of the launch.
    to its chain length and is a range only for chains long against the separation. The front of first receipts has six
    sides along the gateway directions, a property of the wiring that stores the records; the test identifies no signal
    and reads no limiting speed. The two directions of the charts describe where the records are stored, and neither
-   ruler has a unit of time.
+   ruler has a unit of time. Light of the
+   [declared construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres) supplies a clock,
+   a ruler and a limiting speed on the complete small spheres
+   ([sphere light](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light)). Under
+   the declared schedule of one field step per tick of every station, the arrival notes of observer 0's pulse follow
+   one speed, t = t0 + k(R/c)θ with k from 0.990 to 0.995 on Levels 4 to 7, and observer 0 reads ranges from arrival
+   steps and bearings from three seam records, with held-out median errors of 1.4 % and 2.8° on the regular screen and
+   7.9 % and 10.3° on the registered seed at Level 4. These light records measure two directions of space on a closed
+   sphere: the angle excess of light triangles follows the enclosed area over R², and the lines of observer 0's own
+   record give R/c = 25.91 ticks at Level 4. **measured** on a **declared** construction.
 4. **Three directions.** `thm:rank-three` ([flagship
    L1262-1274](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1262); Lean
    [`portGram_eq_four_p3`](../../../../../Lean/Screen/PortGramRepairBand.lean#L54)): one cell's slow response has three
@@ -97,7 +107,10 @@ stays the same when O turns the bearing of the launch.
    ledgers](../premises/choice_ledgers/README.md)): every allowed transverse winding η gives ω² = c²k² + ω₀² to leading
    order in the inverse period, held-out misses at most 1.91 × 10⁻⁴; ω₀ = (√3/2)·s·a·|η| follows the winding that the
    preparation chose and vanishes at η = 0; the same frequencies fit a massless wave in two directions; the packet ran
-   at η = 0 and the massive frequencies were read at η = ±2.
+   at η = 0 and the massive frequencies were read at η = ±2. Light ranges the two directions of the screen on the
+   complete small spheres (link 3). This array is a declared periodic copy of the screen's tangent on which no light
+   is ranged, so no light record says whether the stock's transverse winding is motion along a light-ranged direction
+   or an internal register; E30-A decides whether the winding reads as a rest term.
 8. **The same relation from the law's own records: open (first open link).** Flagship `tab:acceptance`, row "Programmed
    scalar": "The same chart and limit from the law's own records"
    ([L2911-2914](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2911)); row "Mass": "A free
@@ -111,10 +124,15 @@ stays the same when O turns the bearing of the launch.
    settlement, the reunion detector accepts a launched code stock with probability 1 at its launch owner and with at
    most 1/25, the value of an independent stock, at every other owner
    ([one body or a relay](../experiments/one_body_or_relay/README.md)); on the primary pass the one transfer of load is
-   the single step of a strict birth.
+   the single step of a strict birth. The quantized field of the declared construction
+   ([pair field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field)) leaves each
+   strict pair where it is born, a static two-state source: its phase reader gives one frequency at k = 0, a phase of
+   hE/κ per field step with E the Coulomb energy of its link, which is one point and no dispersion.
    (b) O's clock and ruler on the same events: the central journal read as a field fails the uniform
    nearest-neighbour wave equation, and a first detection reads no gap (`prop:first-arrival-gap`, [spacetime paper
    L1079-1097](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1079)).
+   Light of the declared construction gives a clock and a ruler on the same stations (link 3); the events of a mover
+   to time and range are what (a) asks for.
    (c) A record that says which direction is space for O, which decides between the massless and the massive reading of
    link 7. [Register](../../../../../docs/registers/OBSERVABLES.json): PR-156, PR-87 (Open); PR-157, PR-160, PR-162,
    PR-52 (Partial).
@@ -129,7 +147,9 @@ stays the same when O turns the bearing of the launch.
   [`shell_selects_offset`](../premises/free_body/FreeBodyCensus.lean) fixes the mass term once kinetic increments at
   several momenta exist.
 - PR-160, PR-52 (Partial), clock and ruler on the same events: the cell clock and the record rulers exist separately,
-  and the rulers give ranges without a bearing. On the complete Level 1 sphere an exact reduction predicts an arrival
+  and the rulers give ranges without a bearing. Light of the declared construction gives one clock, ranges and
+  bearings on the same stations of the complete small spheres, with the step per tick declared (link 3). On the
+  complete Level 1 sphere an exact reduction predicts an arrival
   probability of 0.681742 against 358,054 of 524,288 direct launches under a declared exposure ([sphere
   record](../row_30/PORT_GRAPH.md)). A clocked dispersion on that sphere: not yet shown.
 - PR-162 (Partial), ports as directions of space, and the transverse winding: on the declared array the choice-ledger
@@ -157,7 +177,8 @@ relay. For link 8(a) a mover is not yet shown, and the deciding record is a seco
 own process.
 Then on the complete Level 1 sphere (80 owners, 960 ports): O, owner 0, reads ω by Ramsey quadratures on its two-fringe
 clock against a parked reference; three receivers placed by O's ruler read the spatial phase; O fits two momenta,
-predicts the third and compares the slope with a limiting speed. E21-A supplied none ([signal
+predicts the third and compares the slope with a limiting speed. On the declared field construction the light of link
+3 gives one on the same stations. On the law's own signal E21-A supplied none ([signal
 race](../experiments/signal_race/README.md)): its neutral stock is a booked transport whose time is the booking
 calendar. The record that would give one is the two-way time of a freely evolving stock under exchange exposure at those
 stations ([signal cone record](../row_21/signal_order/SIGNAL_CONE.md)). Controls that can fail: ordinary primary
@@ -184,6 +205,9 @@ observer reads ω on its cell clock and k across receivers that its own ruler ha
 instrument the walk converges to the Klein–Gordon equation on a flat chart with three directions, with explicit band and
 clock errors, and every finite menu of readouts of a free field has a smooth description with one time and three space
 directions. Measured on a declared periodic array of the law's bonds: a neutral stock propagates, and every transverse
-winding gives the relation to leading order, with ω₀ set by the winding the preparation chose. Not yet shown: the same
-relation from the law's own records, that is an excitation that the law itself moves, timed and ranged by one observer,
-with a record that fixes which direction is space.
+winding gives the relation to leading order, with ω₀ set by the winding the preparation chose. Measured on the declared
+field construction of the complete small spheres: light gives one clock, ranges, bearings and one limiting speed for the
+slope, and measures two directions of space on a closed sphere; a strict pair, which stays where it is born, gives one
+frequency at zero momentum, which is no dispersion. Not yet shown: the same relation from the law's own records, that
+is an excitation that the law itself moves, timed and ranged by one observer, with a record that fixes which direction
+is space.

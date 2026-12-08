@@ -41,7 +41,13 @@ The chain runs from one observer's records to a two-valued reading. Its first op
    unit directions, S² and future null rays are equivalent (Lean
    [`futureNullRayEquivCelestial`](../../../../../Lean/Geometry/CelestialNullCone.lean#L123)). Holds in one cell; as
    decoded space it consumes the realization map M1
-   ([L3031-3033](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L3031)), open.
+   ([L3031-3033](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L3031)), open. Beyond one
+   cell the light of the [declared construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres)
+   measures two directions of space on a closed sphere
+   ([sphere light](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light)):
+   observer 0 places each source by a range and one bearing, and the angle excess of light triangles follows the
+   enclosed area over R². On that description the turns of an observer's sky have one axis, and no pair of spatial
+   turns fails to commute. The three directions of this link are those of one cell.
 2. **standard, imported; finite part proved** *The group of the sky and its two-valued lift.*
    [Flagship `eq:lorentz`, L1518-1525](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1518):
    Conf⁺(S²) ≅ PSL(2,ℂ) ≅ SO⁺(3,1), "imported and not source-derived"
@@ -108,7 +114,11 @@ The chain runs from one observer's records to a two-valued reading. Its first op
    [transport record](../row_02/defect_comparison/electron_decision/spin_measurement/transport.json)). So the weak
    pair as a whole carries the weak sign. That sign marks weak doublets and no spin: it is +1 on the charged singlet.
    The spatial sign is −1 on all five multiplets and sits at fixed charge −e, an even multiple of e/6. An electron's
-   chiral halves differ in the first and share the second.
+   chiral halves differ in the first and share the second. The commissioned link and phase readers of a strict pair
+   ([bay census](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/bay_census)) give exact
+   Born probabilities on the pair's two-level code, certified on every strict birth of the complete Levels 1 to 4.
+   That code is the internal weak pair of this link, whose full-turn sign marks weak doublets and no spin, so these
+   readers hold no spatial-spin record.
 7. **standard, conditional on link 5** *The clause on the carrier.* The literal clause needs a derived field whose
    contribution supplies the ½. One candidate is the effective spin-½ field itself: the excitation is a quantum of
    it, J generates its sky rotations, and at rest ħ/2 is the circulating momentum density of the wave field
@@ -121,7 +131,12 @@ The chain runs from one observer's records to a two-valued reading. Its first op
    ([exact test of that premise](../premises/seam_field_on_matter/README.md)). Reading (e) of
    [experiment E06](../experiments/sky_turn/README.md) carries the charge once around each of the twenty faces by
    booked exchanges: the loop phases sum to 0 under the field-held reader, a commissioned joint reader, and a planted
-   unit of face flux reads 2π through the same reader. With sharp flux words no loop phase is read.
+   unit of face flux reads 2π through the same reader. With sharp flux words no loop phase is read. Beyond one cell
+   the quantized field of the declared construction
+   ([pair field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field)) lives on the
+   two directions of space that light measures, where its angular momentum has one axis: it can supply no half unit
+   that reads two outcomes on every axis. The field route of the clause therefore rests on the three directions of
+   one cell.
 
 ## The premises
 
@@ -135,6 +150,8 @@ Register ids refer to the [register of observables and premises](../../../../../
   compensating link phases and coherent records of the seam flux are outside its domain.
 - **M1** with PR-52 (Partial) and PR-164 (Open): R's directions as decoded space beyond one cell, and calibrated
   bearings ([flagship L2879-2885](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2879)).
+  Light of the declared construction gives ranges and bearings on the complete small spheres, in two directions of
+  space; three directions beyond one cell are not yet shown.
 - **PR-59** exterior grammar behind the hypercharges: Demonstrated, declared.
 - The [criteria file](../../../../evaluation/openwave_criteria.json) holds no note of this law for OW-06.
 
@@ -214,11 +231,13 @@ are tracked apart.
 
 **Literal clause.** Angular momentum ħ/2 carried by a field of the same excitation is not yet shown. It needs a
 derived field whose contribution supplies the ½: the effective spin-½ field, or a seam field through which the charge
-carries its half unit as a flux. Neither is on record on the tested law.
+carries its half unit as a flux. Neither is on record on the tested law. Beyond one cell a field lives on the two
+directions of space that light measures, where its angular momentum has one axis.
 
 **Alternate explanation.** Angular momentum is the generator of the rotations of an observer's own sky acting on its
 records, and ħ/2 is the eigenvalue ½ of a two-valued record at fixed charge. This account assigns the ½ to no
-carrier. It is a distinct claim, conditional on the open link 5, and it is no result on the literal clause.
+carrier. It needs turns about three axes, which one cell supplies and which light does not supply beyond one cell. It
+is a distinct claim, conditional on the open link 5, and it is no result on the literal clause.
 
 The two give the same two outcomes on every axis, the same half-angle law and the same sign after a full turn. They
 differ in reading (e) of the experiment: 2π over the closed sky when a seam field carries the half unit, 0 when the
@@ -238,11 +257,14 @@ the identity weak centre = e^{iπ·6Y}, which marks weak doublets and no spin.
 **Literal clause.** Angular momentum carried by a field of the same excitation is not yet shown. It needs a derived
 field that supplies the ½, and none is on record. The loop phases of the charge around the twenty faces of the
 receiver's cell sum to 0 with the registered exchange and the field held, where a planted unit of face flux reads 2π
-through the same reader.
+through the same reader. Beyond one cell the light of the declared field construction measures two directions of
+space on a closed sphere, where a field's angular momentum has one axis.
 
 **Alternate explanation.** The ½ as the eigenvalue of a two-valued record under the rotations of the observer's own
 sky is not yet shown either: no two-level record at fixed charge −e that those rotations move is on record. It is the
 record that separates a lepton from a scalar doublet with the same charges. One mechanism for it is stopped on one
 cell and on the 43-unit chamber: a turn booked as a transport of the cell's stocks, with the code held, returns +1 on
-the two orders of two perpendicular half-turns, the declared amplitude of the booked exchange. This account is tracked
-apart and counts as no result on the literal clause.
+the two orders of two perpendicular half-turns, the declared amplitude of the booked exchange. The turns about three
+axes that it needs are those of one cell: beyond one cell no pair of spatial turns fails to commute in the light
+description, and the exact readers of a strict pair read the internal weak pair, no spatial spin. This account is
+tracked apart and counts as no result on the literal clause.

@@ -87,6 +87,12 @@ The same observation in an OPH universe, on the tested law:
 Register: [observables](../../../../../docs/registers/OBSERVABLES.json). The commissioned chamber readings (8.501 ±
 0.022 against a source drop of 87.998 ± 0.044 on a polarized chamber; 42.5 for both halves on the all-vacant chamber,
 [daughter chamber](../row_09/DAUGHTER_CHAMBER.md)) depend on the receiver's background and decide no lightness.
+The quantized field of the complete Level 1, 3 and 4 spheres prices only the electric field energy of a strict pair's
+moved link ([pair field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field);
+[declared construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres)). The neutral
+daughter's zero Coulomb energy there follows from its charge assignment and earns no lightness credit. A neutral Gauss
+reading or a supplied small phase rate decides no lightness either. Link 6 needs the neutral's energy against the
+charged partner or the vacuum on a daughter branch that continues.
 
 ## The experiment
 

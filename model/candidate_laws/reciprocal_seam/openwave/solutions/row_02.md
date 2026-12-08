@@ -104,7 +104,21 @@ The same observation in an OPH universe, radius-3,000 core of the release (manif
   read as a defect that a relay of stocks carries, a translation branch is not yet shown: in one primary pass the
   difference stops after at most three hops and no owner changes load twice.
 - **PR-157** (Partial): the plane-wave phase p·x − Et along the translation.
-- **c and ranges** for the recoil: rows 21 and 29 (PR-164 Open; PR-175 and PR-176 Partial).
+- **c and ranges** for the recoil: rows 21 and 29 (PR-164 Open; PR-175 and PR-176 Partial). On the complete small
+  spheres the light of the [declared construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres)
+  supplies them ([sphere light](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light)):
+  one light speed, ranges from arrival steps and bearings from three seam records, with held-out median range errors
+  of 1.4 % on the regular screen and 7.9 % on the registered seed at Level 4. They wait on a translation branch of the
+  selected excitation.
+- **Field energy of one charge.** The quantized field of the declared construction gives the strict pair an energy
+  and a frequency ([pair field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field)):
+  per field step its phase reader advances by hE/κ, where E = ‖d_G‖²/2 is the Coulomb energy of the pair's link
+  displacement, h = 1/3 the step and κ the action unit. E, the κ-free part of the rate, lies between 2.996 and 4.014 on
+  the 210 pairs of Level 4 off a bridge seam (median 3.369); on a bridge seam the rate is a convention. The strict pair is the two-word record of one birth, not the selected −e single. The field
+  of one charge on the closed sphere follows the logarithmic Green function of a surface (g/c² = 0.9859 ± 0.0036 at
+  Level 4), so its field energy grows with the logarithm of the light range to the compensating charge. The field
+  assigns the single no rest energy independent of that placement and of the level. The free-body result stands: no
+  native operation moves a settled single.
 - **Writes conserve total load** (link 5). Confirmed on every operation in the census; on the further booked and
   declared operations of the record (the Level 13 circuit, joined-seam dwells, weighing instruments) not yet shown.
 - **Commissioned weighings** assign an energy to one charged stock ([weighings](../../particles/WEIGHING.md)); their
@@ -145,9 +159,16 @@ K(p2) as beats against the resting alternative of the same stock; D and E time a
 at p1, apply the anchor, predict K(p3) and hold it out. Controls: reversed impulse (drift), parked excitation (zero
 increment), a changed exchange rate (must move the dispersion). Step 1 read at most 1/25 for a code stock, so the law's
 own primary pass is stopped as that branch on its construction. The routes left are the freely moving object that
-observers track across records (row 21) and a vacuum reference with an independently calibrated supplier. On a booked
-branch the reunion comparison of this step has to include the seams of the route or to stay within codes of one
-charge: the matter-only projector reads 11/25 on a stock that a booked exchange delivered.
+observers track across records (row 21) and a vacuum reference with an independently calibrated supplier. The vacuum
+of the declared field is no such reference for one charge, whose field energy depends on the light range to its
+compensating charge. On a booked branch the reunion comparison of this step has to include the seams of the route or
+to stay within codes of one charge: the matter-only projector reads 11/25 on a stock that a booked exchange delivered.
+Two procedures for this step are implemented on the collider: a
+[continuation discriminator](https://github.com/muellerberndt/large-defect-collider/blob/99e95f015a4f9751683e4ab60bfeb6d01fac87b4/science/unified_instrument/openwave_followon/continuation_proof.md),
+by which a half-booking quadrature separates two supplied lifts of one completed exchange, and a
+[signed-gain calibration with held predictions](https://github.com/muellerberndt/large-defect-collider/blob/99e95f015a4f9751683e4ab60bfeb6d01fac87b4/science/unified_instrument/openwave_followon/calibration_report.md),
+whose frozen predictions enclose 54 of 54 held reports. Their remaining attachment is a continuing process of the
+selected excitation that the law itself selects, its exposure on its own events and an independent energy reference.
 
 ## The challenge
 
@@ -168,6 +189,8 @@ energy per unit of load changes no native record. Measured: weighing on added ap
 1.9993 times one, on a compact mode that native births do not reach. Stopped on the complete Level 1 and Level 2
 spheres: the law's own primary pass as the translation branch of a code stock with a held reference. Where a load
 difference ends at another owner, a reunion detector accepts that owner's stock with probability at most 1/25, the
-value of an independent stock, and the launch owner's with probability 1. Not yet shown: a recoil at two momenta on a
-translation branch of the selected excitation, which fixes the rest energy on a mass shell and lets the anchor predict
-a held kinetic reading.
+value of an independent stock, and the launch owner's with probability 1. On the declared field construction of the
+complete small spheres light supplies c and ranges, and the strict pair carries an energy and a frequency. Neither
+weighs the selected −e single: the field energy of one charge grows with the logarithm of its light range to the
+compensating charge. Not yet shown: a recoil at two momenta on a translation branch of the selected excitation, which
+fixes the rest energy on a mass shell and lets the anchor predict a held kinetic reading.

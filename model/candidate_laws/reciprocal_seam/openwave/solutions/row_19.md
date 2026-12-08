@@ -1,12 +1,14 @@
 # Row 19 · Dark matter
 
+**Light and the joint record on the complete small spheres.** Under the [declared construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres) light of a commissioned field gives the observers of the complete small spheres one light speed, ranges and bearings on their own seams, and a strict birth acts on that field as a displacement controlled by the pair. The law draws every enrollment before any load is compared and the field step is linear, so every length, range and bearing that light gives, and every tick comparison on the declared clocks, is the same for every preparation of loads, pairs and field. A formed pair, its randomized copy and its reversed copy give the same light-read geometry. On this law no observer's light or clock record weighs a joint record, as for every other source, and the particle-free account of excess gravity is stopped there for light-read geometry. The literal particle test is a separate question, and these instruments have no bearing on it. [Light](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light) · [Strict pairs in the field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field)
+
 For the ordinary calibration, opening two contacts changes the stationary guard-to-even energy by eight exchange units at the same measured range. The original source’s gravitational weight also depends on the offset response and supports. [Complete material energy and ranging](../row_26/mass_gravity/stress/strain/README.md)
 
 The two energy-balanced mixtures now give an independent test of gravitational weighting across the three calibrated preparations. A reciprocal optical bearing separates source assignments that predict the same radial clock ratios and drop speeds. Predicting a positive, normalized halo contribution from overlap remains a separate test. [Observed quantities and theorem](../row_26/mass_gravity/TWO_NULLS.md)
 
 [Compensated source control](../row_26/mass_gravity/stress/README.md). On the three reservoir arms, two preparations give zero mean material work with equal and opposite load and exchange contributions. They distinguish equal active weighting from an additional sector response if the enclosing region and gravity reader are calibrated.
 
-**Particle-free explanation — partial evidence.** A classically prepared joint guard record has positive modular charge ln(2)/66 at fixed individual and electric records. One booked exchange realizes a held contact-energy contrast of 17/66 at the separately determined ordinary gain. The return control removes that energy contrast. Five disjoint native placements give the same result. The enclosed-work control shows that the same joined readings admit an exactly compensating energy loss in a work store. The signed halo population, its active gravitational normalization and held lensing prediction are open. [Proof, measurements and controls](../experiments/modular_shell_response/README.md)
+**Particle-free explanation: partial evidence.** A classically prepared joint guard record has positive modular charge ln(2)/66 at fixed individual and electric records. One booked exchange realizes a held contact-energy contrast of 17/66 at the separately determined ordinary gain. The return control removes that energy contrast. Five disjoint native placements give the same result. The enclosed-work control shows that the same joined readings admit an exactly compensating energy loss in a work store. The signed halo population, its active gravitational normalization and held lensing prediction are open. [Proof, measurements and controls](../experiments/modular_shell_response/README.md)
 
 **Can a correlation be weighed independently?** On the complete 80-owner sphere, a held change in the joint placement of two charges changes field energy by 0.02643748 at fixed individual stock distributions, neighbouring stock-pair distributions and mean flux. A separate ordinary voltage calibration accounts for the entire difference. The particle-free target requires a positive residual at the ordinary gravitational coupling. The two-clock dust comparison supplies a held motion and lensing control for that implication. [Measurements, proof and controls](../experiments/gravity_records/README.md)
 
@@ -98,7 +100,8 @@ L82](../../../../../cosmology/oph_dark_matter_paper.tex#L82)).
    [`StationarityReadout.saturated_ceiling_on_fixed_volume_path`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/StationarityReadout.lean#L40),
    [`QuantitativeSmallBall.small_ball_tensor_bound`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean#L175)).
    They consume the gates G1 to G6 on one region, and none of the six is closed on the law's own matter ([row
-   26](row_26.md), [row 27](row_27.md)).
+   26](row_26.md), [row 27](row_27.md)). On this law light of the declared construction reads every length the same
+   for every preparation of loads, pairs and field, so the area response of G4 is absent there for every source.
 4. **proved** A measured overlap stress enters at the ordinary coupling: [spacetime paper `thm:overlap-response`,
    L700-723](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4ae1c65e726722e3f6758072dfb65732f04d4/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L700)
    ([dark-sector paper, L146-159](../../../../../cosmology/oph_dark_matter_paper.tex#L146)). With equal ordinary
@@ -153,10 +156,10 @@ E](../experiments/joint_record_payment/README.md) found on the same births.
 | The reference is fixed before the test | Part of PR-100 | The unforced cohort agrees in 213 of 403 releases (47.85 to 57.81 percent), consistent with the product reference, at which the modular contrast is zero ([gravity chain, L39 and L63](../row_19/GRAVITY_CHAIN.md)) | Not addressed |
 | One coupling for ordinary and overlap stress | PR-134, Open | A hypothesis in Lean | Not addressed |
 | The calibrated electromagnetic channel omits the record ("non-luminous", [dark-sector paper, L161-165](../../../../../cosmology/oph_dark_matter_paper.tex#L161)) | No id | Charge, flux and magnetic readings agree across the four two-collar arms. A calibrated electromagnetic inventory is not yet shown | The arms differ by a phase of the electric link, and no calibrated channel is defined |
-| G1, G4, G5: common geometry, proper area, frames | PR-26, PR-27, PR-28 Partial, PR-16 Open | As [row 26](row_26.md) and [row 27](row_27.md) | As row 26. The [edge record](../experiments/edge_record/README.md) of one Level 1 cut bears on G4 alone and reads no stress |
+| G1, G4, G5: common geometry, proper area, frames | PR-26, PR-27, PR-28 Partial, PR-16 Open | As [row 26](row_26.md) and [row 27](row_27.md) | As row 26. The [edge record](../experiments/edge_record/README.md) of one Level 1 cut bears on G4 alone and reads no stress. Light of the declared construction reads every region's area, range and bearing the same for every interior word and every pair preparation on this law |
 | Collar localization, recovery envelope, fourth-order scaling | PR-135, PR-136, Open | Hypotheses | The recovery remainder of the paper and the material energy stored in a seam have separate definitions ([dark-sector paper, L253-254](../../../../../cosmology/oph_dark_matter_paper.tex#L253)), and the test makes no statement about the first. The modular reading on the randomized preparation is equal in the three arms |
 | Distribution and abundance: deep profile, pressure, early population | PR-137, PR-138, `cosmo-dm-abundance`, Open | No record of the law. Astronomical fits with `a_0` fitted: 0.151 dex on 115 held-out SPARC galaxies, as the empirical relation. Six dwarfs overshot by a median factor 2.27. Six of seven KiDS-bright lensing bins underpredicted ([gravity chain, L17-23](../row_19/GRAVITY_CHAIN.md)) | Not addressed |
-| Literal clause: one freely persistent neutral excitation with a vacuum-referenced rest energy | `ow-19-dark-matter-candidate`, Partial | Neutral preparations on supplied apparatus. An energy offset per unit of load leaves their rest energy unidentified ([connected work and neutrality](../row_19/CONNECTED_WORK_AND_NEUTRALITY.md)) | Untouched by the test |
+| Literal clause: one freely persistent neutral excitation with a vacuum-referenced rest energy | `ow-19-dark-matter-candidate`, Partial | Neutral preparations on supplied apparatus. An energy offset per unit of load leaves their rest energy unidentified ([connected work and neutrality](../row_19/CONNECTED_WORK_AND_NEUTRALITY.md)) | Untouched by the test and by the light, vacuum and pair instruments |
 
 ## The experiment
 
@@ -203,7 +206,9 @@ Control that can fail: the meter has to read the vacancy and double standard at 
 share one preparation. It runs in the [Large Defect Collider](https://github.com/muellerberndt/large-defect-collider)
 on the 16-station region of the 80-observer sphere that no strict transfer crosses ([gravity chain,
 L115](../row_19/GRAVITY_CHAIN.md)), with the ruler of [row 26](row_26.md). A reading of this kind establishes the
-source premise that it measures and settles no other premise of the chain. With every premise closed on one region the
+source premise that it measures and settles no other premise of the chain. On the registered law the ruler of row 26
+is light, which reads no area response to any source, so the chain after F needs a law whose light-read area responds
+to stress, with its own declared construction. With every premise closed on one region the
 theorem gives the extra pull, and a direct detection of that pull is no further requirement.
 
 **Links 6 and 7** wait for F: the collar coefficient is the reading of F at several radii, and the profile needs a
@@ -224,11 +229,15 @@ record through every later quiet service ([connected work and
 neutrality](../row_19/CONNECTED_WORK_AND_NEUTRALITY.md)), an eight-stock neutral singlet in a commissioned chamber
 ([filtered neutral](../row_19/FILTERED_NEUTRAL.md)) and the neutral daughter of a strict repair ([row 9
 record](../row_09/FLUX_DAUGHTER.md)). A named excitation would also be no completed explanation of the observation:
-its abundance, its distribution and its gravity would have to follow.
+its abundance, its distribution and its gravity would have to follow. The light, vacuum and pair instruments of the
+complete small spheres have no bearing on this clause.
 
 **Alternate explanation.** OPH proposes the stress of records that two observers share and neither reads alone, at the
 coupling fixed on ordinary matter. It is not yet shown: the weighing of that record as a stress is the first open link
-of the chain. It earns no credit on the literal particle test and excludes no particle.
+of the chain. On the registered law light of the declared construction gives the same lengths, ranges and bearings for
+every preparation of pairs and loads, so neither this record nor any other source changes a light reading there, and
+the account needs a law whose light-read geometry responds to stress. It earns no credit on the literal particle test
+and excludes no particle.
 
 The two accounts give the same dilution of a conserved cold source ([dark-sector paper,
 L2347-2350](../../../../../cosmology/oph_dark_matter_paper.tex#L2347)). They differ elsewhere: a particle gives
@@ -248,7 +257,7 @@ fixed on ordinary matter.
 
 **Literal clause.** On the model neutral preparations exist and keep their records through the quiet services. One
 freely persistent neutral excitation with a rest energy against a matched vacuum is not yet shown, and nothing in the
-next paragraph counts toward this clause.
+next paragraph counts toward this clause. The light, vacuum and pair instruments have no bearing on it.
 
 **Alternate explanation.** In OPH gravity is the response of a region's boundary area to its entropy records, and the
 proposed source of the excess is the stress of records that two observers share and neither reads alone, which the
@@ -258,4 +267,7 @@ source. Measured on the model is the record: a correlation that lowers a third o
 nats at fixed single readings, and a formed pair that only a joint reading tells from a randomized copy. Not yet shown
 are the stress of that record as observers weigh it, its sign and pressures, the coupling, its amount and distribution
 and an early population. The registered work meter reads no difference, and the records of experiment E do not tell an
-energy of one exchange unit on the formed pair from none. This account earns no credit on the literal particle test.
+energy of one exchange unit on the formed pair from none. On the registered law light of the declared construction
+reads the same lengths, ranges and bearings for every preparation of pairs, loads and field, so no light record weighs
+the joint record there, and the account needs a law whose light-read geometry responds to stress. This account earns
+no credit on the literal particle test.

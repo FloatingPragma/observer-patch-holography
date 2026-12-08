@@ -47,7 +47,14 @@ closed cuts about a centre fixed by the composite's own records, with radii from
 - PR-156 (Open): one mass parameter for rest energy and inertia. The
   [exact test of this premise](../premises/free_body/README.md) sets row 14 to not yet shown: equal inventories make the
   ordering offset-free, unequal ones wait on row 02's route.
-- PR-15 (Open) for any energy unit; the balanced opening record of row 12; a ruler (PR-160).
+- PR-15 (Open) for any energy unit; the balanced opening record of row 12; a ruler (PR-160). On the complete small
+  spheres observer 0 reads the range of a source station from the arrival of its light pulse on its own seams, with a
+  held-out median error of 1.4% on the fully enrolled Level 4 sphere and 7.9% on the registered one, for stations
+  between 0.1π and 0.8π of its light sky
+  ([light](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light);
+  [declared construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres)). Shell radii in
+  that unit need the same ranging at the scale of the composite's ports, below the calibrated span, about a centre
+  fixed beforehand.
 
 ## The experiment
 
