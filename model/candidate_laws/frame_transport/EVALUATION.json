@@ -375,7 +375,7 @@
   {
    "id": "PR-15",
    "name": "clock and energy calibration anchors",
-   "statement": "Internal modular charge, energy gaps and repair-step counts carry no laboratory units. The attachment to measured clock and energy standards, including conversion to SI units, is an empirical calibration input.",
+   "statement": "The construction declares one committed record of an observer to be one Planck time of its clock. Internal modular charge, energy gaps and repair-step counts carry no laboratory units. The attachment to measured clock and energy standards, including conversion to SI units, is an empirical calibration input.",
    "type": "empirical_import",
    "role": "import",
    "status": "open",
@@ -1686,7 +1686,7 @@
   {
    "id": "PR-160",
    "name": "Step index to proper-time dictionary (source clock and duration)",
-   "statement": "In the declared chart the shared step advances coordinate time by tau, with the Maxwell step h equal to tau under rest-clock calibration. A hosted rest process uses that step index, and a moving clock accumulates the proper intervals of its trajectory, including sqrt(tau^2-4) on a timelike hop of spatial length two.",
+   "statement": "In the declared chart the shared step advances coordinate time by tau, with the Maxwell step h equal to tau under rest-clock calibration. A hosted rest process uses that step index, and a moving clock accumulates the proper intervals of its trajectory, including sqrt(tau^2-4) on a timelike hop of spatial length two. One face step runs per journal round, so the step index of a resting observer is its record tick.",
    "type": "derivable",
    "role": "law",
    "status": "open",
