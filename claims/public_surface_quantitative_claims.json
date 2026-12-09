@@ -7048,6 +7048,71 @@
           }
         }
       ]
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/recoil_aperture/README.md",
+      "heading": "## What each candidate returned",
+      "scope": "Commissioned exchange-parity projector on each registered pair after the electric phase kick at theta = pi/8. The registry lane identifies the projective instrument. The seven conditional predictions and odd-outcome fractions come from the electric1 banks in recoil_aperture/readings.json. They measure a local contact response in this preparation. The held recoil test separately evaluates the proposed rest-mass interpretation.",
+      "label_column": "Source, original marked row and receiving row",
+      "comparison_column": "Measured odd fraction",
+      "rows": [
+        {
+          "label": "Weak bookmark 79044312035368, 10459718 → 10459719",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-QUANTUM-INSTRUMENT-SELECTION-BY-CERTAIN-STATES"
+          }
+        },
+        {
+          "label": "Weak bookmark 79044382025234, 25873610 → 25873611",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-QUANTUM-INSTRUMENT-SELECTION-BY-CERTAIN-STATES"
+          }
+        },
+        {
+          "label": "Weak bookmark 79044422312126, 33133998 → 33133999",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-QUANTUM-INSTRUMENT-SELECTION-BY-CERTAIN-STATES"
+          }
+        },
+        {
+          "label": "Weak bookmark 79044641276783, 42033214 → 42033216",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-QUANTUM-INSTRUMENT-SELECTION-BY-CERTAIN-STATES"
+          }
+        },
+        {
+          "label": "Lower rim, 40 → 228",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-QUANTUM-INSTRUMENT-SELECTION-BY-CERTAIN-STATES"
+          }
+        },
+        {
+          "label": "Upper rim, 52 → 20",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-QUANTUM-INSTRUMENT-SELECTION-BY-CERTAIN-STATES"
+          }
+        },
+        {
+          "label": "Lower rim constituent exit, 248 → 251",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-QUANTUM-INSTRUMENT-SELECTION-BY-CERTAIN-STATES"
+          }
+        }
+      ]
     }
   ]
 }
