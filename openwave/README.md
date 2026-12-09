@@ -43,10 +43,8 @@ preparation packets in place, with `SHA256SUMS` for the archived files.
 
 These two numbered packages assess the **spherical-dust construction**. Both are **HOLD**. Its observers recover geometric predictions on the specified exterior, using a supplied gravitational coupling and a common rule for clock and light propagation. OpenWave currently lists both official M10 cells as 🚧 on the pinned Interval Echo law. [Dust candidate scorecard](../model/candidate_laws/interval_echo_published_records/SCORECARD.md) · [Official M10 gravity cells](https://github.com/openwave-labs/openwave/blob/61ec8473738ef1e3abdc0e37c2c4ce9e8abc125c/MODELS.md#L462-L463)
 
-| Row | Internal grade on spherical dust | Observer comparison | Numbered package |
-| --- | --- | --- | --- |
-| 26 · Newton limit | Partial | Released bodies and light ranges across several radii test the inward inverse-square profile. The construction supplies the strength. | [Review and verdict](26/PR.md) · [Replay and contents](26/README.md) |
-| 27 · Local metric phenomena | Demonstrated on this construction | Clock comparisons predict the bending and propagation delay of light on the same spherical source geometry. | [Review and verdict](27/PR.md) · [Replay and contents](27/README.md) |
+- **OW-26, Newton limit — Partial.** Observers range released probes at five radii and recover an inward inverse-square acceleration. The specified coupling sets its strength. [Review and verdict](26/PR.md) · [Replay and contents](26/README.md)
+- **OW-27, local metric phenomena — Demonstrated on the specified exterior.** Observers compare clock rates, light bearings and return times around the same spherical source. One geometry predicts all three readings. [Review and verdict](27/PR.md) · [Replay and contents](27/README.md)
 
 ## Reciprocal Seam gravity and dark matter
 
