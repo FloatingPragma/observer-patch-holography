@@ -9,7 +9,7 @@ under both and names what changed. The scoring then opens the setting key.
 
 from hashlib import sha256
 from itertools import product
-from math import asin, log, pi, sin, sqrt
+from math import asin, ceil, floor, log, pi, sin, sqrt, tau
 from pathlib import Path
 import argparse
 import json
@@ -88,16 +88,25 @@ def fit_hand(hand, allowance):
 
 def fit_light(reference, test, timing):
     far, near = (lambda r, name=name: r[name]["return_landmark"] for name in ("far", "near"))
+    require(timing >= 0 and all(near(r) - far(r) > 2 * timing for r in (reference, test)),
+            "the echo spacing is unresolved at this timing allowance")
     width = [-2 * timing, 2 * timing]
     factor = span(lambda a, b: (near(reference) - far(reference) + a) / (near(test) - far(test) + b), width, width)
-    wait = span(lambda k, a: far(test) - far(reference) / k + a, factor, width)
+    wait = span(lambda k, t, r: t - r / k, factor,
+                [far(test) - timing, far(test) + timing],
+                [far(reference) - timing, far(reference) + timing])
     return {"factor": factor, "wait": wait}
 
 
-def forecast_hand(visibility, rate, landmark, allowance):
-    if visibility[0] == 0.0 and visibility[1] <= 2 * allowance:
-        return [0.0, 0.0]
-    return span(lambda v, r: v * sin(min(r * landmark * STEP, pi) / 2) ** 2, visibility, rate)
+def forecast_hand(visibility, rate, landmark):
+    if visibility[0] == 0.0:
+        return [0.0, visibility[1]]  # The calibration cannot resolve a rate.
+    low, high = (r * landmark * STEP for r in rate)
+    ends = [sin(low / 2) ** 2, sin(high / 2) ** 2]
+    trough = ceil(low / tau) <= floor(high / tau)
+    peak = ceil((low - pi) / tau) <= floor((high - pi) / tau)
+    return [visibility[0] * (0.0 if trough else min(ends)),
+            visibility[1] * (1.0 if peak else max(ends))]
 
 
 def read(reference, test, booking, allowance, timing):
@@ -149,23 +158,24 @@ def read(reference, test, booking, allowance, timing):
         for n in booking["held_landmarks"]:
             band = [moved(held[n], prepared) - share, moved(held[n], prepared) + share]
             rate = before.get("rate", one)
-            predicted = {"common": forecast_hand(before["visibility"], span(lambda k, r: k * r, common, rate), n, allowance),
-                         "contact": forecast_hand(after["visibility"], after.get("rate", one), n, allowance)}
+            predicted = {"common": forecast_hand(before["visibility"], span(lambda k, r: k * r, common, rate), n),
+                         "contact": forecast_hand(after["visibility"], after.get("rate", one), n)}
             for model, interval in predicted.items():
                 forecasts[model].append({"record": f"hand {after['bond'][0]} at landmark {n}", "forecast": interval, "band": band,
                                          "holds": overlap(interval, band), "miss": gap(interval, band)})
     echo = test["light"]["near_held"]["return_landmark"]
     band = [echo - timing, echo + timing]
     held_reference = reference["light"]["near_held"]["return_landmark"]
-    predicted = {"common": span(lambda k: held_reference / k, common),
-                 "contact": span(lambda k, w: held_reference / k + w, light["factor"], light["wait"])}
+    reference_band = [held_reference - timing, held_reference + timing]
+    predicted = {"common": span(lambda r, k: r / k, reference_band, common),
+                 "contact": span(lambda r, k, w: r / k + w, reference_band, light["factor"], light["wait"])}
     for model, interval in predicted.items():
         forecasts[model].append({"record": "held echo off the near contact", "forecast": interval, "band": band,
                                  "holds": overlap(interval, band), "miss": gap(interval, band)})
     before, after = reference["tag"]["far_first_landmark"], test["tag"]["far_first_landmark"]
     require(len(before) == 1, "the reference tag has more than one first landmark")
     (landmark,) = map(float, before)
-    interval = span(lambda k: landmark / k, common)
+    interval = span(lambda r, k: r / k, [landmark - timing, landmark + timing], common)
     marks = {float(k): v for k, v in after.items()}
     inside = sum(v for k, v in marks.items() if overlap([k - timing, k + timing], interval))
     tag = {"share_at_the_retimed_landmark": inside, "holds_the_common_forecast": inside + allowance >= 1.0}

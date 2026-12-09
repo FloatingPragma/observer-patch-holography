@@ -81,6 +81,8 @@ The choices follow stated rules. The hands are the three bonds of the guard and 
 
 ## What a finite number of copies resolves
 
+The hand forecast carries the full allowed visibility through each later visit and includes a peak or trough whenever the allowed phase interval crosses it. A hand that could be dark only bounds the moved share between zero and its largest allowed visibility. Echo and tag forecasts carry the reference landmark's timing allowance through the fitted rate. The reader compares that forecast with the test landmark's own interval.
+
 As a resolution check each of the 3,328 computed probabilities of the hands is replaced by a seeded draw of 2²⁰ independent copies (seed 27640071), with one Hoeffding allowance of 0.00253 for all of them at 99 percent and seven times that for a moved share. The echoes and the tag shares are not drawn. An echo landmark rests on a nonzero reading of 1/729 or 1/531441 third, and a station's two-quadrature hand of the [registered clock audit](../../../clocks/audit.py) bounds each landmark reading within 0.069 landmarks at the same number of copies. No hand is drawn for that bound. The reader names all 13 test preparations as on the computed probabilities. With the vacancy at the guard the common model holds 12 of 36 withheld records and misses the others by at least 0.081, and the contact rival holds 36 of 36. For the detuned dwell the contact rival holds 7 of its 9 withheld records at this resolution against 3 of 9 on the computed probabilities, and the parity names the changed generator at both. These counts are draws from a computed law. They test the resolution of the reader and carry no claim about the law.
 
 ## Scope

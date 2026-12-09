@@ -78,6 +78,30 @@ class ReceiptTests(Records):
 
 
 class ReaderTests(Records):
+    def test_hand_forecast_after_a_half_turn_and_across_a_peak(self):
+        # Rate 1.8 is identifiable at mark 12 and crosses half a turn before mark 15.
+        high_rate = 1.8
+        expected = sin(high_rate * 15 * experiment.STEP / 2) ** 2
+        self.assertEqual(experiment.forecast_hand([1, 1], [high_rate, high_rate], 15), [expected, expected])
+        low_rate = 1.4
+        low, high = experiment.forecast_hand([1, 1], [low_rate, high_rate], 15)
+        self.assertAlmostEqual(low, min(expected, sin(low_rate * 15 * experiment.STEP / 2) ** 2))
+        self.assertEqual(high, 1)
+
+    def test_a_dark_calibration_keeps_its_visibility_allowance(self):
+        self.assertEqual(experiment.forecast_hand([0, 0.005], [1, 1], 15), [0, 0.005])
+
+    def test_held_echo_keeps_the_uncertainty_of_both_stations(self):
+        token = self.token("planted_common")
+        timing = 0.05
+        reading = experiment.read_all(self.observations, timing=timing)[token]
+        slow, fast = reading["light"]["factor"]
+        reference = self.record(self.observations, "planted_common", "reference")["light"]["near_held"]["return_landmark"]
+        self.assertEqual(reading["forecasts"]["common"][-1]["forecast"],
+                         [(reference - timing) / fast, (reference + timing) / slow])
+        with self.assertRaisesRegex(ValueError, "echo spacing is unresolved"):
+            experiment.read_all(self.observations, timing=3)
+
     def test_renamed_and_shuffled_records_read_alike(self):
         rng = random.Random(27)
         names = {name: f"{rng.getrandbits(64):016x}" for name in self.observations["records"]}
