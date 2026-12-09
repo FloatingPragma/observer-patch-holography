@@ -20,7 +20,7 @@ Both identities follow directly by applying the two analyzers to \((|A\rangle+e^
 
 At \(\theta=\pi/8\) each row has the following conditional probabilities. Each counting bank uses 131,072 simulated copies. All 198 separately addressed banks, including the shared-link test below, cover their analytic predictions within simultaneous 99% half-width 0.00636 under the stated independent sampling model. The receipt includes the signed kick reversals, ordinary service, sharp input and occupancy control.
 
-| Source, original marked row and receiving row | Charge difference in thirds | Predicted local energy | Simulated odd fraction (131,072 copies) | Predicted arrival after quarter-turn |
+| Source, original marked row and receiving row | Charge difference in thirds | Predicted local energy | Odd fraction measured on 131,072 simulated copies | Predicted arrival after quarter-turn |
 | --- | ---: | ---: | ---: | ---: |
 | Weak bookmark 79044312035368, 10459718 → 10459719 | 0 | 0 | 0 | 0.50000 |
 | Weak bookmark 79044382025234, 25873610 → 25873611 | −3 | 0.30866 | 0.31037 | 0.03806 |
