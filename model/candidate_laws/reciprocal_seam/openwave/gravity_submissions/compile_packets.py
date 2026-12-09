@@ -72,6 +72,10 @@ def compile_row(row, commit, output):
             "row_27.tagged_clock_survey.clocked_echo.reviewer",
             "gravity_submissions.areal_mass.experiment",
             "gravity_submissions.field_work.experiment",
+            "gravity_submissions.chamber_reference.experiment --verify",
+            "gravity_submissions.chamber_reference.reviewer",
+            "row_26.neutral_gradient.experiment --verify",
+            "row_27.tagged_clock_survey.optical_range_bound",
         ):
             replay_commands += f"  python -B -m model.candidate_laws.reciprocal_seam.openwave.{command}\n"
     if row == 27:

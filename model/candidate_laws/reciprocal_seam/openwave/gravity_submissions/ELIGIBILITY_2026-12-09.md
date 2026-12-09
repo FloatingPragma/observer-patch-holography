@@ -51,6 +51,12 @@ On the separate static, spherical dust construction, clock ratios, echoes, recip
 
 The default-branch OpenWave wording and M10 pin were checked again at 61ec8473738ef1e3abdc0e37c2c4ce9e8abc125c. Both internal row grades remain Open. These drafts and receipts are retrospective research.
 
+## Does an independently weighed source determine a geometric reading?
+
+Observer 203 can distinguish two prepared thermal references on the same six-owner chamber. On the weighed switch used for the neutral vacancy and 53–249 echo, the first-order chamber entropy contrasts are 0.00180059 and 0.00360119 nats per unit of mixing. At a fixed geometric reference, stationarity requires the change in proper boundary area times the independently calibrated entropy per area to cancel the corresponding slope at fixed proper volume. The source supplies a concrete target. The ordinary coupling and the independently identified ball remain open. [Exact finite preparation, tolerances and observer counts](chamber_reference/README.md)
+
+The 249–254–242 neutral vacancy is insensitive to this source at every exposure on the fixed bookings. Two opposite parity releases detect an added endpoint energy difference with an independently calibrated scale. Hence this null result rules out that particular electric mechanism for a universal free release on this guide. In the separate sharp 52–40 switch with 120 directed echo trials, subtracting the measured registration latency leaves three collinear face locations. The marks alone cannot supply the missing transverse extent. These tested sources and instruments do not determine a native geometric response for either row. The spherical-dust results retain their stated scope. [Neutral release and sensitivity control](../row_26/neutral_gradient/README.md) · [Optical bound and latency test](../row_27/tagged_clock_survey/OPTICAL_RANGE_BOUND.md)
+
 ## Package and release gates
 
 * **G0 and G1.** The existing computations are research and reproductions. Their known results and selected settings must be disclosed. For any fresh confirmatory row test, freeze the named source, native instruments and their calibration, predicted observer reading, matched alternatives, numerical rejection criterion, input hashes and seeds in advance. The guidelines require a pushed preregistration and an upstream task before a run claiming a cell. The owner handles upstream filing. A retrospective replay checks reproducibility.

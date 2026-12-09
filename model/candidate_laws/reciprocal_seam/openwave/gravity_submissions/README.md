@@ -1,5 +1,7 @@
 # Gravity and dark-sector OpenWave readiness
 
+On the same Level 202 source used for weighing and timing, observer 203’s energy reading now predicts the entropy slope of a 30-word chamber about two independently preparable references. They predict different slopes, which a fixed-volume area comparison could distinguish. A neutral release on the same arms gives exactly equal vacancy records despite responding to an imposed endpoint energy difference. [Full-chamber first law and deciding area comparison](chamber_reference/README.md) · [Neutral material control](../row_26/neutral_gradient/README.md) · [Six-station optical calibration](../row_27/tagged_clock_survey/OPTICAL_RANGE_BOUND.md)
+
 The [directional vacancy experiment](vacancy_direction/README.md) and [clocked exchange](../row_27/tagged_clock_survey/clocked_echo/README.md) carry the same source to material and timing records. The [shell-area calculation](areal_mass/README.md) shows what an independently calibrated geometric measurement can recover on a static spherical control. On the same aperture, observer 249 can [reconstruct the field work delivered at 203](field_work/README.md) from its own flux and tag histories. See the [filing assessment](ELIGIBILITY_2026-12-09.md) for both row criteria.
 
 The [current filing audit](ELIGIBILITY_2026-12-09.md) traces the stationary source through the new holder, entropy and scattered-signal experiments. It also tests the radial fall profile using independent clocks and bearings in the spherical dust construction. Both gravity rows are Open on Reciprocal Seam.

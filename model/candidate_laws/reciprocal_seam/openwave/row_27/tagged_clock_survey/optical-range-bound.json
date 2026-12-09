@@ -1,0 +1,38 @@
+{
+  "source_sha256": "bb7d8098d53ab541d56cf3e8ebc2314729562851b1d3d3458716d03e20f24ac2",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "station": "52",
+  "comparison_stations": [
+    "248",
+    "43",
+    "40",
+    "55"
+  ],
+  "local_clock_trials": 120,
+  "flat_minimum_dimension_by_common_subtraction": {
+    "0": 5,
+    "1/2": 5,
+    "65535/65536": 5,
+    "1": 1
+  },
+  "bounds": [
+    {
+      "half_range_error": "0",
+      "normal_ball_radius": "4",
+      "absolute_sectional_curvature_at_most": "1/16",
+      "clock_row_sum_up": 0.0,
+      "curvature_row_sum_up": 0.474484,
+      "joint_row_sum_up": 0.474484,
+      "observed_fourth_eigenvalue": "1/2"
+    },
+    {
+      "half_range_error": "1/1024",
+      "normal_ball_radius": "2049/512",
+      "absolute_sectional_curvature_at_most": "262144/4198401",
+      "clock_row_sum_up": 0.022467,
+      "curvature_row_sum_up": 0.474996,
+      "joint_row_sum_up": 0.497463,
+      "observed_fourth_eigenvalue": "1/2"
+    }
+  ]
+}

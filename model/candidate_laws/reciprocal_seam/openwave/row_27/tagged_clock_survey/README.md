@@ -51,6 +51,8 @@ The longest distance is three, so a sphere with shortest arcs requires $x\ge1/2$
 
 Commission observer 55 on a different outlet of the last face. Its measured distances to those four anchors exactly match those of 43. Their four inner products specify its spherical position uniquely. This fixes the held 55–43 distance at zero. Observer 55 measures one and 43 independently measures one in return. Thus the six exact half-ranges have no common simply connected three-dimensional constant-curvature optical interpretation with the stated shortest-path and proper-time correspondence. This test leaves variable-curvature metrics, other topologies or instruments, and correspondences with different timing errors to their own evidence.
 
+The variable-curvature follow-up uses five of these stations and tolerates 1/1024 of a mark per half-range under its normal-ball hypotheses. It also proves exactly how a common latency correction changes the flat dimension inferred from all six clocks. [Finite curvature and latency bounds](OPTICAL_RANGE_BOUND.md)
+
 ## Reproduce
 
 The experiment code is in [measure.py](measure.py). From the RER checkout run the following for a byte-for-byte replay from the small deposited inputs.
