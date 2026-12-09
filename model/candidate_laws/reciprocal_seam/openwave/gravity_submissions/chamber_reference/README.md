@@ -10,10 +10,7 @@ Let H be the independently specified action, M = 18H − 45I and Qⱼ the select
 
 For each reference σ, on fresh copies mix a small fraction s of the higher or lower sharp source into σ. Since −log σ = βH + cI and each preparation has trace one, the difference of the **slopes at s = 0** of the two chamber entropies is β times their independently weighed energy difference. This finite-dimensional first law applies even when an input fails to commute with H. It places no linearity requirement on entropy at finite mixing. The six owners' action predicts a difference of 0.0144047586265 contact units. Observer 203's 14 possible signed flux records each give a squared-flux score. Its mean difference on this switch equals that energy. These readings do not require a global clock. [Independent weighing](../../row_26/tagged_mass_response/released_source/CENTRAL_VARIANCE.md)
 
-| Reference β | Chamber entropy slope contrast on the weighed switch (nats per unit s) | On the equal-energy switch |
-| --- | ---: | ---: |
-| 1/8 | 0.00180059483 | 0 |
-| 1/4 | 0.00360118966 | 0 |
+The weighed switch gives **0.00180059483 nats per unit s at β = 1/8** and **0.00360118966 at β = 1/4**. The equal-energy switch gives exactly zero at both references.
 
 With 2²⁶ independent virtual copies per arm, 203 measures an energy difference of 0.01427391 with simultaneous 99% interval [0.01400812, 0.01453969] across the weighed and equal-energy comparisons. The control interval is [−0.00023531, 0.00029625]. A second set of virtual copies sends the two reference recipes themselves through the same receiver. The score changes by −0.01297719, with 99% interval [−0.01322713, −0.01272724]. The detector distinguishes these two references. Its single histogram does not uniquely determine an arbitrary chamber preparation. All counts here are simulated; the archived slice supplies the sites, ports, fluxes and opening. The entropy slopes follow from the preparation theorem and the energy comparison.
 
