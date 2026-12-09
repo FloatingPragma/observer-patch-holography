@@ -143,6 +143,14 @@ class ScoringTests(Records):
         with self.assertRaisesRegex(ArithmeticError, "outside the forecast"):
             self.score(observations=data)
 
+    def test_withheld_visit_missing_from_both_the_key_and_the_data(self):
+        data, key = copy.deepcopy(self.withheld), copy.deepcopy(self.key)
+        missing = self.record(data, "complex_mixture", "held_outer")
+        data["records"].remove(missing)
+        key["records"] = [row for row in key["records"] if row["id"] != missing["id"]]
+        with self.assertRaisesRegex(ValueError, "Every enrolled cohort"):
+            self.score(withheld=data, key=key)
+
     def test_withheld_record_changed_at_fixed_station_means_is_noticed(self):
         # The joint law of the first two stations changes and every station mean stays.
         data = copy.deepcopy(self.withheld)

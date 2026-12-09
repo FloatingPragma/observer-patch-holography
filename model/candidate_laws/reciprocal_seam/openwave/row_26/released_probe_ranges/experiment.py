@@ -152,6 +152,9 @@ def check_key(observations, withheld, key):
     seen = [row["id"] for row in (*observations["records"], *withheld["records"])]
     if sorted(seen) != sorted(settings) or len(set(seen)) != len(seen) or len(settings) != len(key["records"]):
         raise ValueError("Observation and setting records differ")
+    expected_visits = {(name, role) for name in key["cohorts"] for role in RELEASE}
+    if {(row["name"], row["role"]) for row in settings.values()} != expected_visits:
+        raise ValueError("Every enrolled cohort requires its calibration and all three withheld or standard visits")
     for name, spec in key["cohorts"].items():
         if spec["token"] != digest(key["salt"], "cohort", name):
             raise ValueError(f"{name}: the cohort token is no salted digest of its name")
