@@ -93,7 +93,7 @@ def read_energy(counts, n, probability_cap, systematic, sharp_energy):
     error = binomial_error(n, probability_cap, systematic, 7)
     box = [(Q(c,n)-error,Q(c,n)+error) for c in counts]
     minus, plus, held = box
-    if not minus[1] < plus[0]:
+    if max(minus[0], plus[0]) <= min(minus[1], plus[1]):
         raise ValueError("Calibration counts do not resolve opposite parities")
     # The mixture fraction is (p_held - p_minus)/(p_plus - p_minus).
     fractions = [(h-m)/(p-m) for h in held for p in plus for m in minus]

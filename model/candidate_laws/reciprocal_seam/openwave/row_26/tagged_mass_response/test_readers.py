@@ -112,6 +112,10 @@ class RemoteReaderTest(unittest.TestCase):
         self.assertGreater(weight[1], Q(7,8))
         self.assertLess(energy[0], Q(685,8))
         self.assertGreater(energy[1], Q(685,8))
+        # Complementing every binary outcome reverses the calibration contrast.
+        original = remote_fringe.read_energy(counts, copies, 1, 0, 86)
+        complementary = [copies - count for count in counts]
+        self.assertEqual(remote_fringe.read_energy(complementary, copies, 1, 0, 86), original)
         with self.assertRaisesRegex(ValueError, "do not resolve"):
             remote_fringe.read_energy([counts[0], counts[0], counts[2]], copies, Q(1,4), 0, 86)
         with self.assertRaisesRegex(ValueError, "outside"):
