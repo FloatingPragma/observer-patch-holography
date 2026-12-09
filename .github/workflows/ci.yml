@@ -197,8 +197,20 @@ jobs:
           sparse-checkout: |
             /docs/LSS/electric-field.js
             /docs/LSS/engine/lss.wasm
+            /docs/LSS/data/player-electric/face.json
       - name: Check the signed native columns for the material release
         run: python -B -O -W error -m model.candidate_laws.reciprocal_seam.openwave.row_26.material_equivalence.kernel --collider .ci/row26-material
+      - name: Reproduce passive source weighing and the exterior probe comparison
+        run: |
+          pkg=model.candidate_laws.reciprocal_seam.openwave.row_26.passive_weighing
+          dir=model/candidate_laws/reciprocal_seam/openwave/row_26/passive_weighing
+          camera=.ci/row26-material/docs/LSS/data/player-electric/face.json
+          node "$dir/collider.mjs" .ci/row26-material
+          python -B -W error -m "$pkg.passive" --camera "$camera" --verify
+          python -B -W error -m "$pkg.counts" --verify
+          python -B -W error -m "$pkg.clock" --verify
+          python -B -W error -m "$pkg.external_probe" --camera "$camera" --verify
+          python -B -W error -m unittest discover -s "$dir"
       - name: Reproduce exterior number, phase and clock measurements
         run: |
           pkg=model.candidate_laws.reciprocal_seam.openwave.row_26.compact_probe

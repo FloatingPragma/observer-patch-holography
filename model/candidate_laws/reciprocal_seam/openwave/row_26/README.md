@@ -132,6 +132,8 @@ python3 -S -B model/candidate_laws/reciprocal_seam/openwave/row_26/radial_area_t
 
 ## Source-switched exterior measurements
 
+On the tagged five-stock birth, two outside owners can each weigh every four-word preparation using only the freely exchanged lower charge. On a separate guide, two sources with identical complete material-energy distributions yield different probabilities for the return of the original colour stock. Closing the source–guide bond removes the difference and leaves the guide active. [Passive weighing, local clocks and exterior probe](passive_weighing/README.md)
+
 All 80 sources on the complete sphere were switched individually, with a second cohort preserving total inventory. Reciprocal transfer receipts verify local inventory continuity at every observer. The single-source changes reached two enrolled hops. The same records exclude this finite material current as a nonzero shell-independent gravitational flux. [Experiment, shell contrasts and result replay](EXTERIOR_SOURCE.md)
 
 ## Can outside observers locate an unannounced material source?
