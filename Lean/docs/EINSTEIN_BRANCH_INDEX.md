@@ -10,6 +10,8 @@ constructs an exact `1+3` algebraic carrier and an explicit order-faithful non-c
 control; it does not construct the tensor fields or continuum tower consumed
 by the Einstein branch.
 
+For an aligned radiation beam, one ordinary calibration fixes the tidal response on the observed domain if energy alone determines that response across preparations. The proof gives two routes: all positive Doppler factors, or a single factor of two throughout the admitted interval and a limiting weak-beam gain. A covariant material-reference countermodel agrees on the ordinary calibration but changes the held reading. On lotteries over three enrolled preparations, one explicit equal-energy comparison gives the exact worst-case response difference. These are conditional identifications for the specified readers. [Boost and weak-beam limits](../ObserverPatchHolography/EinsteinBranch/NullBeamResponse.lean) · [Three-preparation bound](../ObserverPatchHolography/EinsteinBranch/ThreePreparationResponse.lean) · [Observer measurement and controls](../../model/candidate_laws/reciprocal_seam/openwave/row_27/null_beam_response/README.md)
+
 Toolchain: `leanprover/lean4:v4.29.1`, Mathlib `v4.29.1`. The CI build imports
 `EinsteinBranch/AxiomAudit.lean`, which applies `assert_no_sorry` to every
 public theorem and prints a per-theorem axiom report. The reports contain at

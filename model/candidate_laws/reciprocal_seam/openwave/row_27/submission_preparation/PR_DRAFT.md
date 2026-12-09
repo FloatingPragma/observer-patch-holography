@@ -1,5 +1,7 @@
 # OW-27 draft · Compare light and clocks on one measured geometry
 
+On a prepared travelling beam, the Collider gives the three source intensities 0, 1 and 4. A finite theorem identifies the single pair of equal-mean lotteries whose raw response bounds every other such pair on this three-preparation family. A second theorem gives the conditions under which one ordinary beam calibration predicts other normal tidal readings from the measured energy. A normal free-ranging readout, independently calibrated on that source, remains open. [Beam measurements and proof domains](../null_beam_response/README.md)
+
 Observer 249 records source-dependent apparent group delays of +0.066392 and −0.020155 local sampling intervals at two frequencies. A second tap at 248 distinguishes a delayed launch from charged scattering. The earliest marked response stays fixed and the two original taps have zero relative group delay. A common proper-time delay and bending prediction for the same native mark remains open. [Native launches, controls and recovered histories](../scattering_and_delay/README.md)
 
 The dust control now predicts a central observer’s boundary area at fixed proper volume from an ordinary clock and the independently counted shell stock. At the target scale 1/8, halving the held collar response or omitting its stock from the count fails the forecast. It tests the ordinary-to-held relation on the supplied homogeneous shell law. [Independent rest-ball check on dust](../../gravity_submissions/rest_ball_area/README.md)

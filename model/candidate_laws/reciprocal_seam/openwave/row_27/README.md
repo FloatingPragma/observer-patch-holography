@@ -1,5 +1,7 @@
 # Can a switched source delay or deflect another observer’s signal?
 
+On a prepared travelling beam, the Collider gives the three source intensities 0, 1 and 4. A finite theorem identifies the single pair of equal-mean lotteries whose raw response bounds every other such pair on this three-preparation family. A second theorem gives the conditions under which one ordinary beam calibration predicts other normal tidal readings from the measured energy. A normal free-ranging readout, independently calibrated on that source, remains open. [Beam measurements and proof domains](null_beam_response/README.md)
+
 Observer 249 records source-dependent apparent group delays of +0.066392 and −0.020155 local sampling intervals at two frequencies. A second tap at 248 distinguishes a delayed launch from charged scattering. The earliest marked response stays fixed and the two original taps have zero relative group delay. A common proper-time delay and bending prediction for the same native mark remains open. [Two-frequency test and independent reconstruction](scattering_and_delay/README.md)
 
 Five stations on the 52–40 aperture rule out a three-dimensional optical interpretation of their first tagged returns on a single weakly curved normal ball, even allowing 1/1024 mark of error per half-range under the stated calibration. The native reader registers each tag one update after it reaches the receiving face. Both source openings give the same ranges. [What the delay allows observers to infer](tagged_clock_survey/OPTICAL_RANGE_BOUND.md)

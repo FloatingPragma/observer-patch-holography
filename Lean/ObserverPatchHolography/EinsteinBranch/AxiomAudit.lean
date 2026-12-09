@@ -1,4 +1,6 @@
 import Mathlib.Util.AssertNoSorry
+import ObserverPatchHolography.EinsteinBranch.NullBeamResponse
+import ObserverPatchHolography.EinsteinBranch.ThreePreparationResponse
 import ObserverPatchHolography.EinsteinBranch.Composition
 import ObserverPatchHolography.EinsteinBranch.DarkSector
 import ObserverPatchHolography.EinsteinBranch.NativeCommonGeometry
@@ -28,6 +30,38 @@ remaining logical dependencies to CI and human review.
 -/
 
 namespace OPH.EinsteinBranch
+
+/-! ## Aligned beam response and three-preparation comparisons -/
+
+assert_no_sorry NullBeamResponse.aligned_read
+assert_no_sorry NullBeamResponse.alignment_from_opposite_reads
+assert_no_sorry NullBeamResponse.doppler_observer
+assert_no_sorry NullBeamResponse.response_from_one_beam
+assert_no_sorry NullBeamResponse.held_from_one_comparison
+assert_no_sorry NullBeamResponse.single_boost_weak_limit
+assert_no_sorry NullBeamResponse.reference_covariance
+assert_no_sorry NullBeamResponse.ordinary_and_held
+assert_no_sorry NullBeamResponse.matched_mean_lottery
+assert_no_sorry ThreePreparationResponse.calibration
+assert_no_sorry ThreePreparationResponse.difference
+assert_no_sorry ThreePreparationResponse.upper
+assert_no_sorry ThreePreparationResponse.sharp
+assert_no_sorry ThreePreparationResponse.closes
+
+#print axioms NullBeamResponse.aligned_read
+#print axioms NullBeamResponse.alignment_from_opposite_reads
+#print axioms NullBeamResponse.doppler_observer
+#print axioms NullBeamResponse.response_from_one_beam
+#print axioms NullBeamResponse.held_from_one_comparison
+#print axioms NullBeamResponse.single_boost_weak_limit
+#print axioms NullBeamResponse.reference_covariance
+#print axioms NullBeamResponse.ordinary_and_held
+#print axioms NullBeamResponse.matched_mean_lottery
+#print axioms ThreePreparationResponse.calibration
+#print axioms ThreePreparationResponse.difference
+#print axioms ThreePreparationResponse.upper
+#print axioms ThreePreparationResponse.sharp
+#print axioms ThreePreparationResponse.closes
 
 assert_no_sorry SphericalDust.coincidence_from_reference_match
 assert_no_sorry SphericalDust.reference_match_mass_error
