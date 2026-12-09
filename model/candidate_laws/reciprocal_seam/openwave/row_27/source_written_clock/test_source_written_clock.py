@@ -122,6 +122,17 @@ class ReaderTests(Records):
         with self.assertRaisesRegex(ValueError, "zero-exposure"):
             experiment.read_blind(data)
 
+    def test_zero_visit_checks_both_phase_queries_even_at_unresolved_flux(self):
+        for query in ("phase", "phase_y"):
+            data = copy.deepcopy(self.observations)
+            visit = self.row(data, "untouched", 0, 1, "zero")
+            visit["final"].update(flux=0.9999)
+            visit["final"][query] = 0.51
+            self.assertEqual(experiment.reconstruct(visit["initial"], visit["final"], data["probability_allowance"]),
+                             {"status": "unresolved flux displacement"})
+            with self.subTest(query=query), self.assertRaisesRegex(ValueError, "zero-exposure"):
+                experiment.read_blind(data)
+
     def test_withheld_panels_of_the_other_orientation_leave_the_forecast(self):
         data = self.exchanged(("clock_face_plus", 0), ("clock_face_minus", 0), ("held_short", "held_long"))
         with self.assertRaisesRegex(ValueError, "leaves its forecast"):

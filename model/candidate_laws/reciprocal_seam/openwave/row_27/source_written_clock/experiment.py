@@ -73,6 +73,11 @@ def read_blind(observations):
         zero = reconstruct(panel["zero"]["initial"], panel["zero"]["final"], error)
         if zero["status"] != "unresolved flux displacement":
             raise ValueError(f"{cohort}/{owner}: the zero-exposure visit moved")
+        zero_bands = bands(panel["zero"]["final"], error)
+        for query, expected in (("flux", 1), ("phase", Fraction(1, 2)), ("phase_y", Fraction(1, 2))):
+            low, high = zero_bands[query]
+            if not low <= expected <= high:
+                raise ValueError(f"{cohort}/{owner}: zero-exposure {query} excludes the prepared word")
         source = panel["calibration"]
         flux, singlet = (probability_band(source["final"][reader], error) for reader in ("flux", "phase"))
         coefficient, _ = generator_reading(source["initial"], flux, singlet, error)
