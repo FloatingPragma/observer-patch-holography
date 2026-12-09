@@ -56,6 +56,8 @@ acceleration between the two preparations at `r` and at `2r`: `G_N ΔM_act/r²` 
 
 On the tagged Level 202 birth, two exterior charge receivers weigh the original mean material energy from nine passive charge-arrival probabilities. A held complex mixture reads 77.24461–77.42250 contact units with clock transfer, beside 77.33183–77.33460 from separate local meter counts. The original material generator predicts $232/3$. An exterior colour probe distinguishes two sources with identical complete material-energy distributions. Its contact-dependent return gives no calibrated radial acceleration. [Two passive scales and a released guide](../row_26/passive_weighing/README.md)
 
+**Ranges to a released neutral stock.** Read through the Einstein relation, the clock- and light-preserving family of the fixed-volume calculation is a fluid with pressure `−2/3` of its energy density. A member of positive energy density has an area deficit at matched volume and pushes a released body outward, and the range to a released body moves `5t²/(4R²)` times as far as the area. On the weighed Level 202 birth a second upper single is released on a guide beside the source. For every generator that is a sum of terms on booked contacts, the second derivative of its inward reading at release is a function of the stocks one contact from the release stations. On the registered law it is `35/2` times the population of the neutral member at the home across the bridge, with the source held, released on its six chamber contacts or released on every enrolled contact, and zero at the second and third release. Station records at energies 53 and 86 are therefore equal by the form of the generator, which tests no law. The guide stations separate, by 0.0930, two preparations that the exterior charge, clock and energy records of the six-contact weighing read alike. A planted inverse-square term, outside that form, reads `35/2`, `35/8` and `35/18`. One mechanism is stopped on its declared form: the direct response of a released stock is the contact binding of two like singles, 17 units at one seam, and carries no inverse-square pull. [Family, source map, blind reader and controls](../row_26/released_probe_ranges/README.md)
+
 **The mechanism, as the papers derive it** ([spacetime paper,
 L72-96](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4ae1c65e726722e3f6758072dfb65732f04d4/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L72);
 [flagship `sec:einstein`, L2358-2372](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2358)).
@@ -240,6 +242,9 @@ it, bounds the error `e_s` of `thm:regional-einstein-bound` and reads `η`, henc
   other three the residual is at least half the predicted contrast: `ln 4` for the complete two-ended record, `ln 2`
   for the coin reader and `ln(5/2)` for the exposed stocks with five labels per single (`ln 2` with one) (Lean
   [`QuantitativeSmallBall.shared_area_error_floor`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean#L268)).
+  A ruler of the stations at which released neutral stocks are found, beside the weighed Level 202 birth, returns
+  one record for every source word that agrees on the home across its bridge, for every generator that is a sum of
+  contact terms ([released stock ranges](../row_26/released_probe_ranges/README.md)).
 - Control that can fail: the ruler has to separate two planted flat arrangements of equal volume 25,280 and rim areas
   15,768.226 and 15,773.732 in chart units ([shared birth diamond,
   L35](../row_26/causal_stationarity/SHARED_BIRTH_DIAMOND.md)). They differ in a chart with three directions. Light of
