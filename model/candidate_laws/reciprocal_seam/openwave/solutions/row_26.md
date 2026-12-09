@@ -54,6 +54,8 @@ acceleration between the two preparations at `r` and at `2r`: `G_N ΔM_act/r²` 
 
 ## The chain
 
+On the tagged Level 202 birth, two exterior charge receivers weigh the original mean material energy from nine passive charge-arrival probabilities. A held complex mixture reads 77.24461–77.42250 contact units with clock transfer, beside 77.33183–77.33460 from separate local meter counts. The original material generator predicts $232/3$. An exterior colour probe distinguishes two sources with identical complete material-energy distributions. Its contact-dependent return gives no calibrated radial acceleration. [Two passive scales and a released guide](../row_26/passive_weighing/README.md)
+
 **The mechanism, as the papers derive it** ([spacetime paper,
 L72-96](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4ae1c65e726722e3f6758072dfb65732f04d4/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L72);
 [flagship `sec:einstein`, L2358-2372](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2358)).
