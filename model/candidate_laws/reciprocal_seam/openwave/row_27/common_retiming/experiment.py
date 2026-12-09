@@ -2,9 +2,12 @@
 
 The reader receives the records of a reference preparation and of a test
 preparation, the declared booking and an allowance. It receives no source
-label, no stock, no arm and no planted setting. From the calibration records it
-fits a common re-timing and a contact rival, forecasts the withheld records
-under both and names what changed. The scoring then opens the setting key.
+label, no stock of the guard or the reservoir, no orientation and no planted
+setting. The records hold each witness's own seven stock outcomes and the
+withheld records as well. The name of a change rests on the calibration records
+alone: the hands without a dwell and at landmark 12 and the two prompt echoes.
+The withheld hands, the held echo and the tag enter the scoring of the
+forecasts and the report on the tag. The scoring then opens the setting key.
 """
 
 from hashlib import sha256
@@ -22,6 +25,7 @@ KEY = HERE / "scoring.json"
 MAP = HERE / "source-map.json"
 OUT = HERE / "result.json"
 STEP = pi / 24
+ALLOWANCE = 1e-9
 SEED, COPIES = 27640071, 2**20
 # The two-quadrature hand of a station: gap, swing and exposure unit of the registered clock audit.
 GAP, SWING, UNIT = (5 - sqrt(5)) / 2, sqrt(3) / 12, pi / 6
@@ -76,6 +80,9 @@ def fit_hand(hand, allowance):
         require(parity["refused"] == 0, f"{hand['bond']}: a refused query entered a reading")
     require(sorted(visits) == [0, 8, 12, 15] and len(hand["visits"]) == 4, f"{hand['bond']}: incomplete visits")
     odd = prepared["parity"]["odd"]
+    # The hand rule holds where the exchanged word of every prepared word is absent and the partner stock is sharp.
+    # An absent exchanged word keeps the parity at or below one half; a birth seam, odd under the exchange, reads 1.
+    require(odd <= 0.5 + allowance, f"{hand['bond']}: a parity above one half lies outside the hand rule")
     visibility = [max(0.0, 2 * (odd - allowance)), min(1.0, 2 * (odd + allowance))]
     fit = {"bond": hand["bond"], "visibility": visibility, "dark": visibility[0] == 0.0,
            "parity_drift": {str(n): abs(v["parity"]["odd"] - odd) for n, v in visits.items() if n},
@@ -83,6 +90,9 @@ def fit_hand(hand, allowance):
     if not fit["dark"]:
         ratio = [min(1.0, max(0.0, fit["moved"]["12"][0] / visibility[1])), min(1.0, fit["moved"]["12"][1] / visibility[0])]
         fit["rate"] = [2 * asin(sqrt(x)) / (12 * STEP) for x in ratio]
+        require(fit["rate"][0] > 0, f"{hand['bond']}: a visible hand shows no moved share at the calibration visit")
+        # The point value: the same reading with no allowance.
+        fit["rate_point"] = 2 * asin(sqrt(min(1.0, moved(visits[12], prepared) / (2 * odd)))) / (12 * STEP)
     return fit
 
 
@@ -127,6 +137,7 @@ def read(reference, test, booking, allowance, timing):
                "largest_parity_drift": max(after["parity_drift"].values())}
         if not before["dark"] and not after["dark"]:
             row["factor"] = span(lambda x, y: x / y, after["rate"], before["rate"])
+            row["factor_point"] = after["rate_point"] / before["rate_point"]
         elif before["dark"] != after["dark"]:
             row["factor"] = None  # no factor maps a hand without visibility to one with visibility
         rows.append(row)
@@ -187,6 +198,7 @@ def read(reference, test, booking, allowance, timing):
 
 
 def read_all(observations, allowance=None, timing=0.0):
+    require(observations["allowance"] == ALLOWANCE, "another allowance than the declared one")
     allowance = observations["allowance"] if allowance is None else allowance
     return {token: read(observations["records"][names["reference"]], observations["records"][names["test"]],
                         observations["booking"], allowance, timing)
@@ -217,6 +229,8 @@ def draws(observations):
 
 def score(readings, key, observations, source_map):
     """Open the setting key: every record has to be the acquired record of its named setting."""
+    require(observations["schema"] == "oph.row27.common-retiming.observations.v1" and key["schema"] == "oph.row27.common-retiming.setting-key.v1",
+            "another schema of the observations or the setting key")
     require(set(readings) == set(key["comparisons"]) == set(observations["comparisons"]), "observation and setting records differ")
     rows, used = [], set()
     for index, token in enumerate(sha256(f"{key['salt']}|comparison|{i}".encode()).hexdigest()[:16] for i in range(len(readings))):
@@ -243,6 +257,7 @@ def score(readings, key, observations, source_map):
                      "tag_split": reading["tag_split"], "tag": reading["tag"], "held": reading["held"],
                      "light_factor": reading["light"]["factor"], "light_wait": reading["light"]["wait"],
                      "hand_factors": [row.get("factor") for row in reading["hands"]],
+                     "hand_factor_points": [row.get("factor_point") for row in reading["hands"]],
                      "visibility_changed": [row["bond"][0] for row in reading["hands"] if row["visibility_changed"]]})
         if setting["kind"] in ("null", "source", "loop_source"):
             # On a registered preparation every record has to follow the contact forecast at the one declared rate.
@@ -254,6 +269,12 @@ def score(readings, key, observations, source_map):
             require(rows[-1]["visibility_changed"] == ([h["bond"][0] for h in test["hands"][:3]] if moved_stock else []),
                     f"{token}: the visibility of a hand does not follow the stock at the guard")
             require(overlap(reading["light"]["factor"], [1.0, 1.0]) and overlap(reading["light"]["wait"], [0.0, 0.0]), f"{token}: a light record changes")
+        planted = setting["setting"] or {}
+        if setting["kind"] in ("planted_common", "planted_hand_rate"):
+            recovered = [f for f in rows[-1]["hand_factors"] if f] + ([reading["light"]["factor"]] if setting["kind"] == "planted_common" else [])
+            require(recovered and all(f[0] <= planted["factor"] <= f[1] for f in recovered), f"{token}: the recovered factor differs from the planted one")
+        if setting["kind"] == "planted_reply_wait":
+            require(reading["light"]["wait"][0] <= planted["wait"] <= reading["light"]["wait"][1], f"{token}: the recovered wait differs from the planted one")
     require(used == set(observations["records"]), "a record belongs to no comparison")
     return rows
 
@@ -276,6 +297,12 @@ def tag_tally(rows, kind):
             "least_share": min(t["share_at_the_retimed_landmark"] for t in chosen)}
 
 
+def spread(rows, field):
+    """The largest distance of a hand factor of the registered preparations from one."""
+    values = [f for row in rows if row["kind"] in ("null", "source", "loop_source") for f in row[field] if f is not None]
+    return max(abs(x - 1) for f in values for x in (f if isinstance(f, list) else [f]))
+
+
 def run(observations=None, key=None, source_map=None):
     stored = [json.loads(p.read_bytes()) for p in (OBSERVATIONS, KEY, MAP)]
     observations, key, source_map = (given or kept for given, kept in zip((observations, key, source_map), stored, strict=True))
@@ -288,6 +315,7 @@ def run(observations=None, key=None, source_map=None):
                                     "tag_split": sum(r["tag_split"] for r in table if r["kind"] == kind), "tag": tag_tally(table, kind),
                                     "common": tally(table, kind, "common"), "contact": tally(table, kind, "contact")} for kind in kinds}
     require(all(row["verdict_correct"] for row in rows), "a verdict differs from the setting")
+    require(spread(rows, "hand_factor_points") < 1e-11, "a point value of a hand factor differs from one")
     return rounded({
         "schema": "oph.row27.common-retiming.result.v1",
         "inputs_sha256": {p.name: sha256(p.read_bytes()).hexdigest() for p in (OBSERVATIONS, KEY, MAP)},
@@ -295,6 +323,9 @@ def run(observations=None, key=None, source_map=None):
         "comparisons": rows,
         "readings": readings,
         "summary": summary(rows),
+        "hand_factor_of_the_registered_preparations": {
+            "point_values_within": "1e-11", "allowance_interval_within": spread(rows, "hand_factors"),
+            "draw_interval_within": spread(drawn_rows, "hand_factors")},
         "draws": {"label": "seeded draws from the computed outcome law", "seed": SEED, "copies_per_query": COPIES,
                   "probabilities_drawn": entries, "allowance": allowance, "timing_allowance_landmarks": timing,
                   "verdicts_correct": sum(r["verdict_correct"] for r in drawn_rows), "of": len(drawn_rows),
@@ -311,7 +342,7 @@ def main():
         observations = json.loads(OBSERVATIONS.read_bytes())
         for token, reading in read_all(observations).items():
             held = reading["held"]
-            print(token, reading["verdict"], "tag split" if reading["tag_split"] else "tag at one landmark",
+            print(token, reading["verdict"], "withheld tag split" if reading["tag_split"] else "withheld tag at one landmark",
                   f"common {held['common']['holds']}/{held['common']['of']}", f"contact {held['contact']['holds']}/{held['contact']['of']}")
         return
     receipt = json.dumps(run(), indent=1, allow_nan=False) + "\n"
