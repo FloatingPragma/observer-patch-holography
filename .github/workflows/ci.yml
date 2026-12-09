@@ -274,7 +274,7 @@ jobs:
           python -B -O -W error -m "$rows.row_02.collider_energy.measure" --verify
           python -B -O -W error -m "$rows.row_02.collider_dispersion.study" --verify
           python -B -O -W error -m "$rows.row_26.collider_ranging.measure" --verify
-      - name: Fetch the pinned Row 27 electric reader and native kernel
+      - name: Fetch the pinned Collider camera, electric reader and native kernel
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: muellerberndt/large-defect-collider
@@ -285,6 +285,16 @@ jobs:
           sparse-checkout: |
             /docs/LSS/electric-field.js
             /docs/LSS/engine/lss.wasm
+            /docs/LSS/data/player-electric/face.json
+      - name: Weigh the coherent tagged source with local and routed receivers (OW26)
+        run: |
+          pkg=model.candidate_laws.reciprocal_seam.openwave.row_26.tagged_mass_response
+          python -B -W error -m "$pkg.source_patch" .ci/row27-collider/docs/LSS/data/player-electric/face.json
+          for reader in coherent parity_balance ramsey remote_fringe finite_balance field_control; do
+            python -B -W error -m "$pkg.$reader" --verify
+          done
+          python -B -W error -m unittest discover -s model/candidate_laws/reciprocal_seam/openwave/row_26/tagged_mass_response
+          node model/candidate_laws/reciprocal_seam/openwave/row_26/tagged_mass_response/field_control.mjs .ci/row27-collider
       - name: Reacquire the five-station transfer across all birth-current classes
         run: python -B -O -W error -m model.candidate_laws.reciprocal_seam.openwave.row_27.optical_transfer.native --verify --collider .ci/row27-collider
 

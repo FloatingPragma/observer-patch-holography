@@ -1,0 +1,49 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "original_neutral_seam": [
+    1597149967,
+    1597149964
+  ],
+  "charged_receiver": 1597149965,
+  "common_action": "1/112",
+  "electric_gain": 0,
+  "shots_per_bank": 36028797018963968,
+  "seed": 262720261209,
+  "original_sharp_energy": "86",
+  "order": [
+    "negative_exchange_parity",
+    "positive_exchange_parity",
+    "held"
+  ],
+  "arrival_counts": [
+    715351654059,
+    715510905217,
+    715489184200
+  ],
+  "other_counts": [
+    36028081667309909,
+    36028081508058751,
+    36028081529779768
+  ],
+  "model_probability_intervals": [
+    [
+      1.98548995085e-05,
+      1.98551579394e-05
+    ],
+    [
+      1.98592597257e-05,
+      1.98595103804e-05
+    ]
+  ],
+  "held_positive_parity_fraction": [
+    0.76442667,
+    0.96278389
+  ],
+  "original_energy_interval": [
+    85.53721611,
+    85.73557333
+  ],
+  "independent_original_energy": "685/8",
+  "dephased_energy": "86"
+}

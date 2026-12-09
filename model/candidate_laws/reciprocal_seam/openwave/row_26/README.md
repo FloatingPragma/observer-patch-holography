@@ -1,5 +1,7 @@
 # Fixed-volume gravity test at observer 13
 
+One charge receiver can weigh every coherent preparation on the four registered Level 202 neutral-partner words at a finite exposure. Five neutral preparation settings send the missing energy information to that receiver. Its seven-owner chamber bounds the original material energy within 0.08609 contact units. Two sources with identical unrouted arrival coefficients have energies 85.5 and 86.5. [Energy from routed and local records](tagged_mass_response/COHERENT_WEIGHING.md)
+
 A three-station echo, phase-sensitive source weighing and a released-reflector comparison now test the source-to-geometry inference. The spherical-dust positive control distinguishes boundary areas at the same annular volume. The corresponding proper source-ball calibration on Reciprocal Seam remains open. [Three regional comparisons](tagged_mass_response/README.md#three-tests-of-the-source-to-curvature-implication)
 
 Two bystanders can weigh a relative change in the complete material energy of a tagged group from the direction in which the charge moves. Reciprocal Seam preserves the independent electric probe’s arrival on those same source settings. In the separate dust construction a known added weight permits prediction in both directions between enclosed mass and proper exterior clocks. [Tagged source and held mixture](tagged_mass_response/README.md) · [Two-way dust balance](../../particles/defect_weighing/gravity/README.md#weighing-in-both-directions)
