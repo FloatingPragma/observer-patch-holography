@@ -1,0 +1,6203 @@
+{
+ "schema": "oph.row27.source_written_clock.source_map.v1",
+ "collider": "6984338a4bc666d2dd3816012174076f7d137806",
+ "inputs_sha256": {
+  "docs/LSS/work-bay-runtime.js": "c9155b8d08f04e12f94aed70554b66ece2add516bc779e19444f8a28ba5c248a",
+  "docs/LSS/work-bay.js": "abfa5923c5220871ef23eeda3f6d88d944118a27357dccba313391328d6d8f9f",
+  "docs/LSS/electric-field.js": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+  "docs/LSS/native-settlement.js": "7bd692b9b90cf0adfe6db1a13e312921e8e8742a1aa9a33de92792a05780b56c",
+  "docs/LSS/native-preparation.js": "f9237f597def927d38e59119106f3dc833ffd17a07743161613564a35e65fed6",
+  "docs/LSS/whole-sphere.js": "6dc15e5caa1d1525ed6de7e2e799b5001f9644f5be9f472c3cc607380afe34c3",
+  "docs/LSS/sphere-frame.js": "4a71efb45a73dc566d33c6e50009900f95ee7dc16f7dbeee9fe1f661f537efb0",
+  "docs/LSS/sphere-geometry.js": "6f9fee813ea1e3665991391be7ca8934a71d87e36f6ccf8a54224ab68dc45bdf",
+  "docs/LSS/causal-set.js": "0634517d1292858762860dd4e4392dddc95a2f5d69a20031c44846055a949532",
+  "docs/LSS/sphere-field.js": "f03c0a550c047cdd0fa3a1f424bd6e8b16a0f52a26886147bb3692eb9a023f6e",
+  "docs/LSS/engine/lss.wasm": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916",
+  "docs/LSS/engine/module.json": "290d84c11a72190aad6bb80e50afdcc182e6bad82bf3468ad827a7b936c65345",
+  "docs/LSS/data/player-electric/birth-level2.json": "6e8168ffcfda15e036368a0765b8906f05d1feae728cd26b96fcffc0b3f5524d",
+  "docs/LSS/data/player-electric/manifest.json": "7c894e222c2ec37a622f4a294868f983c25a73519d8206b102490abdb2dc2757",
+  "science/reference_clock/results.json": "307a577472c0e18de5e23de912d9d2f442d096e68a112c22494699a1e8ed54a2"
+ },
+ "release": "20261203-electric-seams-v1",
+ "run": "level2",
+ "seed": 2026120113,
+ "level2_manifest_sha256": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+ "birth": {
+  "index": 0,
+  "owners": [
+   1,
+   66
+  ],
+  "slots": [
+   2,
+   0
+  ],
+  "loads": [
+   2,
+   0
+  ],
+  "rank": 12
+ },
+ "booked_gateway": {
+  "owners": [
+   64,
+   67
+  ],
+  "archived_idle_exchange_read_by_owner_64": {
+   "outward_after_exchange": -1,
+   "outward_after_inverse": 0
+  }
+ },
+ "clock_face": [
+  64,
+  0,
+  3,
+  1,
+  66,
+  67
+ ],
+ "other_face": [
+  64,
+  48,
+  51,
+  50,
+  65,
+  67
+ ],
+ "enrolled_seams": 411,
+ "strict_seams": 20,
+ "archived_cohort_check": {
+  "shot": 0,
+  "owners": 320,
+  "fields_equal_to_the_camera": 5440
+ },
+ "first_shot_of_each_charge_difference": {
+  "0": 4,
+  "1": 0,
+  "3": 45,
+  "4": 1,
+  "-4": 3,
+  "-3": 13,
+  "-1": 7
+ },
+ "reference_clock_archive": {
+  "ends_matched": 14,
+  "archived_panels": 6,
+  "largest_probability_difference": "<=1e-12"
+ },
+ "link_energy": "sum over enrolled seams of E^2/18, E in charge thirds",
+ "arms": [
+  {
+   "arm": "untouched",
+   "shot": 0,
+   "source": {
+    "labels": [
+     2,
+     4
+    ],
+    "charges": [
+     1,
+     0
+    ],
+    "difference": 1
+   },
+   "swaps": 0,
+   "word_energy_gap": [
+    "1/2"
+   ],
+   "words": [
+    {
+     "clock_word": 0,
+     "owners_with_changed_stock": [],
+     "seam_changes_thirds": [],
+     "electric_work": "0",
+     "ledger": []
+    },
+    {
+     "clock_word": 1,
+     "owners_with_changed_stock": [],
+     "seam_changes_thirds": [],
+     "electric_work": "0",
+     "ledger": []
+    }
+   ],
+   "mounts": [
+    {
+     "owner": 1,
+     "peer": 66,
+     "orientation": "double_to_vacancy",
+     "transported": [
+      [
+       5,
+       4,
+       "0"
+      ],
+      [
+       4,
+       5,
+       "3"
+      ]
+     ],
+     "bay_code": [
+      [
+       5,
+       4,
+       "0"
+      ],
+      [
+       4,
+       5,
+       "3"
+      ]
+     ],
+     "outward_link_thirds": 0
+    },
+    {
+     "owner": 66,
+     "peer": 1,
+     "orientation": "vacancy_to_double",
+     "transported": [
+      [
+       4,
+       5,
+       "0"
+      ],
+      [
+       5,
+       4,
+       "-3"
+      ]
+     ],
+     "bay_code": [
+      [
+       4,
+       5,
+       "0"
+      ],
+      [
+       5,
+       4,
+       "-3"
+      ]
+     ],
+     "outward_link_thirds": 0
+    }
+   ]
+  },
+  {
+   "arm": "gateway_return",
+   "shot": 0,
+   "source": {
+    "labels": [
+     2,
+     4
+    ],
+    "charges": [
+     1,
+     0
+    ],
+    "difference": 1
+   },
+   "swaps": 2,
+   "word_energy_gap": [
+    "1/2",
+    "1/2",
+    "1/2"
+   ],
+   "words": [
+    {
+     "clock_word": 0,
+     "owners_with_changed_stock": [],
+     "seam_changes_thirds": [],
+     "electric_work": "0",
+     "ledger": [
+      {
+       "seam": [
+        64,
+        67
+       ],
+       "stocks_before": [
+        2,
+        4
+       ],
+       "stocks_after": [
+        4,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        67,
+        64
+       ],
+       "stocks_before": [
+        2,
+        4
+       ],
+       "stocks_after": [
+        4,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "1",
+       "outward_after": "0",
+       "peer_reads": "0"
+      }
+     ]
+    },
+    {
+     "clock_word": 1,
+     "owners_with_changed_stock": [],
+     "seam_changes_thirds": [],
+     "electric_work": "0",
+     "ledger": [
+      {
+       "seam": [
+        64,
+        67
+       ],
+       "stocks_before": [
+        2,
+        4
+       ],
+       "stocks_after": [
+        4,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        67,
+        64
+       ],
+       "stocks_before": [
+        2,
+        4
+       ],
+       "stocks_after": [
+        4,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "1",
+       "outward_after": "0",
+       "peer_reads": "0"
+      }
+     ]
+    }
+   ],
+   "mounts": [
+    {
+     "owner": 1,
+     "peer": 66,
+     "orientation": "double_to_vacancy",
+     "transported": [
+      [
+       5,
+       4,
+       "0"
+      ],
+      [
+       4,
+       5,
+       "3"
+      ]
+     ],
+     "bay_code": [
+      [
+       5,
+       4,
+       "0"
+      ],
+      [
+       4,
+       5,
+       "3"
+      ]
+     ],
+     "outward_link_thirds": 0
+    },
+    {
+     "owner": 66,
+     "peer": 1,
+     "orientation": "vacancy_to_double",
+     "transported": [
+      [
+       4,
+       5,
+       "0"
+      ],
+      [
+       5,
+       4,
+       "-3"
+      ]
+     ],
+     "bay_code": [
+      [
+       4,
+       5,
+       "0"
+      ],
+      [
+       5,
+       4,
+       "-3"
+      ]
+     ],
+     "outward_link_thirds": 0
+    }
+   ]
+  },
+  {
+   "arm": "clock_face_plus",
+   "shot": 0,
+   "source": {
+    "labels": [
+     2,
+     4
+    ],
+    "charges": [
+     1,
+     0
+    ],
+    "difference": 1
+   },
+   "swaps": 10,
+   "word_energy_gap": [
+    "1/2",
+    "1/2",
+    "1/2",
+    "1/2",
+    "0",
+    "-1/2",
+    "-1/2",
+    "1/3",
+    "5/6",
+    "5/6",
+    "5/6"
+   ],
+   "words": [
+    {
+     "clock_word": 0,
+     "owners_with_changed_stock": [],
+     "seam_changes_thirds": [
+      [
+       0,
+       3,
+       "1"
+      ],
+      [
+       0,
+       64,
+       "-1"
+      ],
+      [
+       1,
+       3,
+       "-1"
+      ],
+      [
+       1,
+       66,
+       "1"
+      ],
+      [
+       64,
+       67,
+       "-1"
+      ],
+      [
+       66,
+       67,
+       "1"
+      ]
+     ],
+     "electric_work": "1/3",
+     "ledger": [
+      {
+       "seam": [
+        64,
+        67
+       ],
+       "stocks_before": [
+        2,
+        4
+       ],
+       "stocks_after": [
+        4,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        64,
+        0
+       ],
+       "stocks_before": [
+        4,
+        0
+       ],
+       "stocks_after": [
+        0,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "0",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        0,
+        3
+       ],
+       "stocks_before": [
+        4,
+        0
+       ],
+       "stocks_after": [
+        0,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "0",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        3,
+        1
+       ],
+       "stocks_before": [
+        4,
+        5
+       ],
+       "stocks_after": [
+        5,
+        4
+       ],
+       "charge_entering_first_thirds": -3,
+       "outward_before": "0",
+       "outward_after": "-3",
+       "peer_reads": "3"
+      },
+      {
+       "seam": [
+        1,
+        66
+       ],
+       "stocks_before": [
+        4,
+        4
+       ],
+       "stocks_after": [
+        4,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "0",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        66,
+        67
+       ],
+       "stocks_before": [
+        4,
+        2
+       ],
+       "stocks_after": [
+        2,
+        4
+       ],
+       "charge_entering_first_thirds": 1,
+       "outward_before": "0",
+       "outward_after": "1",
+       "peer_reads": "-1"
+      },
+      {
+       "seam": [
+        66,
+        1
+       ],
+       "stocks_before": [
+        2,
+        4
+       ],
+       "stocks_after": [
+        4,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        1,
+        3
+       ],
+       "stocks_before": [
+        2,
+        5
+       ],
+       "stocks_after": [
+        5,
+        2
+       ],
+       "charge_entering_first_thirds": -4,
+       "outward_before": "3",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        3,
+        0
+       ],
+       "stocks_before": [
+        2,
+        0
+       ],
+       "stocks_after": [
+        0,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        0,
+        64
+       ],
+       "stocks_before": [
+        2,
+        0
+       ],
+       "stocks_after": [
+        0,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      }
+     ]
+    },
+    {
+     "clock_word": 1,
+     "owners_with_changed_stock": [],
+     "seam_changes_thirds": [
+      [
+       0,
+       3,
+       "1"
+      ],
+      [
+       0,
+       64,
+       "-1"
+      ],
+      [
+       1,
+       3,
+       "-1"
+      ],
+      [
+       1,
+       66,
+       "1"
+      ],
+      [
+       64,
+       67,
+       "-1"
+      ],
+      [
+       66,
+       67,
+       "1"
+      ]
+     ],
+     "electric_work": "2/3",
+     "ledger": [
+      {
+       "seam": [
+        64,
+        67
+       ],
+       "stocks_before": [
+        2,
+        4
+       ],
+       "stocks_after": [
+        4,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        64,
+        0
+       ],
+       "stocks_before": [
+        4,
+        0
+       ],
+       "stocks_after": [
+        0,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "0",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        0,
+        3
+       ],
+       "stocks_before": [
+        4,
+        0
+       ],
+       "stocks_after": [
+        0,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "0",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        3,
+        1
+       ],
+       "stocks_before": [
+        4,
+        4
+       ],
+       "stocks_after": [
+        4,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "0",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        1,
+        66
+       ],
+       "stocks_before": [
+        4,
+        5
+       ],
+       "stocks_after": [
+        5,
+        4
+       ],
+       "charge_entering_first_thirds": -3,
+       "outward_before": "3",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        66,
+        67
+       ],
+       "stocks_before": [
+        4,
+        2
+       ],
+       "stocks_after": [
+        2,
+        4
+       ],
+       "charge_entering_first_thirds": 1,
+       "outward_before": "0",
+       "outward_after": "1",
+       "peer_reads": "-1"
+      },
+      {
+       "seam": [
+        66,
+        1
+       ],
+       "stocks_before": [
+        2,
+        5
+       ],
+       "stocks_after": [
+        5,
+        2
+       ],
+       "charge_entering_first_thirds": -4,
+       "outward_before": "0",
+       "outward_after": "-4",
+       "peer_reads": "4"
+      },
+      {
+       "seam": [
+        1,
+        3
+       ],
+       "stocks_before": [
+        2,
+        4
+       ],
+       "stocks_after": [
+        4,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        3,
+        0
+       ],
+       "stocks_before": [
+        2,
+        0
+       ],
+       "stocks_after": [
+        0,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        0,
+        64
+       ],
+       "stocks_before": [
+        2,
+        0
+       ],
+       "stocks_after": [
+        0,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      }
+     ]
+    }
+   ],
+   "mounts": [
+    {
+     "owner": 1,
+     "peer": 66,
+     "orientation": "double_to_vacancy",
+     "transported": [
+      [
+       5,
+       4,
+       "1"
+      ],
+      [
+       4,
+       5,
+       "4"
+      ]
+     ],
+     "bay_code": [
+      [
+       5,
+       4,
+       "1"
+      ],
+      [
+       4,
+       5,
+       "4"
+      ]
+     ],
+     "outward_link_thirds": 1
+    },
+    {
+     "owner": 66,
+     "peer": 1,
+     "orientation": "vacancy_to_double",
+     "transported": [
+      [
+       4,
+       5,
+       "-1"
+      ],
+      [
+       5,
+       4,
+       "-4"
+      ]
+     ],
+     "bay_code": [
+      [
+       4,
+       5,
+       "-1"
+      ],
+      [
+       5,
+       4,
+       "-4"
+      ]
+     ],
+     "outward_link_thirds": -1
+    }
+   ]
+  },
+  {
+   "arm": "clock_face_minus",
+   "shot": 0,
+   "source": {
+    "labels": [
+     2,
+     4
+    ],
+    "charges": [
+     1,
+     0
+    ],
+    "difference": 1
+   },
+   "swaps": 10,
+   "word_energy_gap": [
+    "1/2",
+    "1/2",
+    "1/2",
+    "-1/3",
+    "-5/6",
+    "-5/6",
+    "-2/3",
+    "1/6",
+    "1/6",
+    "1/6",
+    "1/6"
+   ],
+   "words": [
+    {
+     "clock_word": 0,
+     "owners_with_changed_stock": [],
+     "seam_changes_thirds": [
+      [
+       0,
+       3,
+       "-1"
+      ],
+      [
+       0,
+       64,
+       "1"
+      ],
+      [
+       1,
+       3,
+       "1"
+      ],
+      [
+       1,
+       66,
+       "-1"
+      ],
+      [
+       64,
+       67,
+       "1"
+      ],
+      [
+       66,
+       67,
+       "-1"
+      ]
+     ],
+     "electric_work": "1/3",
+     "ledger": [
+      {
+       "seam": [
+        64,
+        0
+       ],
+       "stocks_before": [
+        2,
+        0
+       ],
+       "stocks_after": [
+        0,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        0,
+        3
+       ],
+       "stocks_before": [
+        2,
+        0
+       ],
+       "stocks_after": [
+        0,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        3,
+        1
+       ],
+       "stocks_before": [
+        2,
+        5
+       ],
+       "stocks_after": [
+        5,
+        2
+       ],
+       "charge_entering_first_thirds": -4,
+       "outward_before": "0",
+       "outward_after": "-4",
+       "peer_reads": "4"
+      },
+      {
+       "seam": [
+        1,
+        66
+       ],
+       "stocks_before": [
+        2,
+        4
+       ],
+       "stocks_after": [
+        4,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        66,
+        67
+       ],
+       "stocks_before": [
+        2,
+        4
+       ],
+       "stocks_after": [
+        4,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        66,
+        1
+       ],
+       "stocks_before": [
+        4,
+        4
+       ],
+       "stocks_after": [
+        4,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "1",
+       "outward_after": "1",
+       "peer_reads": "-1"
+      },
+      {
+       "seam": [
+        1,
+        3
+       ],
+       "stocks_before": [
+        4,
+        5
+       ],
+       "stocks_after": [
+        5,
+        4
+       ],
+       "charge_entering_first_thirds": -3,
+       "outward_before": "4",
+       "outward_after": "1",
+       "peer_reads": "-1"
+      },
+      {
+       "seam": [
+        3,
+        0
+       ],
+       "stocks_before": [
+        4,
+        0
+       ],
+       "stocks_after": [
+        0,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "1",
+       "outward_after": "1",
+       "peer_reads": "-1"
+      },
+      {
+       "seam": [
+        0,
+        64
+       ],
+       "stocks_before": [
+        4,
+        0
+       ],
+       "stocks_after": [
+        0,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "1",
+       "outward_after": "1",
+       "peer_reads": "-1"
+      },
+      {
+       "seam": [
+        64,
+        67
+       ],
+       "stocks_before": [
+        4,
+        2
+       ],
+       "stocks_after": [
+        2,
+        4
+       ],
+       "charge_entering_first_thirds": 1,
+       "outward_before": "0",
+       "outward_after": "1",
+       "peer_reads": "-1"
+      }
+     ]
+    },
+    {
+     "clock_word": 1,
+     "owners_with_changed_stock": [],
+     "seam_changes_thirds": [
+      [
+       0,
+       3,
+       "-1"
+      ],
+      [
+       0,
+       64,
+       "1"
+      ],
+      [
+       1,
+       3,
+       "1"
+      ],
+      [
+       1,
+       66,
+       "-1"
+      ],
+      [
+       64,
+       67,
+       "1"
+      ],
+      [
+       66,
+       67,
+       "-1"
+      ]
+     ],
+     "electric_work": "0",
+     "ledger": [
+      {
+       "seam": [
+        64,
+        0
+       ],
+       "stocks_before": [
+        2,
+        0
+       ],
+       "stocks_after": [
+        0,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        0,
+        3
+       ],
+       "stocks_before": [
+        2,
+        0
+       ],
+       "stocks_after": [
+        0,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        3,
+        1
+       ],
+       "stocks_before": [
+        2,
+        4
+       ],
+       "stocks_after": [
+        4,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        1,
+        66
+       ],
+       "stocks_before": [
+        2,
+        5
+       ],
+       "stocks_after": [
+        5,
+        2
+       ],
+       "charge_entering_first_thirds": -4,
+       "outward_before": "3",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        66,
+        67
+       ],
+       "stocks_before": [
+        2,
+        4
+       ],
+       "stocks_after": [
+        4,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        66,
+        1
+       ],
+       "stocks_before": [
+        4,
+        5
+       ],
+       "stocks_after": [
+        5,
+        4
+       ],
+       "charge_entering_first_thirds": -3,
+       "outward_before": "1",
+       "outward_after": "-2",
+       "peer_reads": "2"
+      },
+      {
+       "seam": [
+        1,
+        3
+       ],
+       "stocks_before": [
+        4,
+        4
+       ],
+       "stocks_after": [
+        4,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "1",
+       "outward_after": "1",
+       "peer_reads": "-1"
+      },
+      {
+       "seam": [
+        3,
+        0
+       ],
+       "stocks_before": [
+        4,
+        0
+       ],
+       "stocks_after": [
+        0,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "1",
+       "outward_after": "1",
+       "peer_reads": "-1"
+      },
+      {
+       "seam": [
+        0,
+        64
+       ],
+       "stocks_before": [
+        4,
+        0
+       ],
+       "stocks_after": [
+        0,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "1",
+       "outward_after": "1",
+       "peer_reads": "-1"
+      },
+      {
+       "seam": [
+        64,
+        67
+       ],
+       "stocks_before": [
+        4,
+        2
+       ],
+       "stocks_after": [
+        2,
+        4
+       ],
+       "charge_entering_first_thirds": 1,
+       "outward_before": "0",
+       "outward_after": "1",
+       "peer_reads": "-1"
+      }
+     ]
+    }
+   ],
+   "mounts": [
+    {
+     "owner": 1,
+     "peer": 66,
+     "orientation": "double_to_vacancy",
+     "transported": [
+      [
+       5,
+       4,
+       "-1"
+      ],
+      [
+       4,
+       5,
+       "2"
+      ]
+     ],
+     "bay_code": [
+      [
+       5,
+       4,
+       "-1"
+      ],
+      [
+       4,
+       5,
+       "2"
+      ]
+     ],
+     "outward_link_thirds": -1
+    },
+    {
+     "owner": 66,
+     "peer": 1,
+     "orientation": "vacancy_to_double",
+     "transported": [
+      [
+       4,
+       5,
+       "1"
+      ],
+      [
+       5,
+       4,
+       "-2"
+      ]
+     ],
+     "bay_code": [
+      [
+       4,
+       5,
+       "1"
+      ],
+      [
+       5,
+       4,
+       "-2"
+      ]
+     ],
+     "outward_link_thirds": 1
+    }
+   ]
+  },
+  {
+   "arm": "other_face_plus",
+   "shot": 0,
+   "source": {
+    "labels": [
+     2,
+     4
+    ],
+    "charges": [
+     1,
+     0
+    ],
+    "difference": 1
+   },
+   "swaps": 10,
+   "word_energy_gap": [
+    "1/2",
+    "1/2",
+    "1/2",
+    "1/2",
+    "1/2",
+    "1/2",
+    "1/2",
+    "1/2",
+    "1/2",
+    "1/2",
+    "1/2"
+   ],
+   "words": [
+    {
+     "clock_word": 0,
+     "owners_with_changed_stock": [],
+     "seam_changes_thirds": [
+      [
+       48,
+       51,
+       "1"
+      ],
+      [
+       48,
+       64,
+       "-1"
+      ],
+      [
+       50,
+       51,
+       "-1"
+      ],
+      [
+       50,
+       65,
+       "1"
+      ],
+      [
+       64,
+       67,
+       "-1"
+      ],
+      [
+       65,
+       67,
+       "1"
+      ]
+     ],
+     "electric_work": "1/3",
+     "ledger": [
+      {
+       "seam": [
+        64,
+        67
+       ],
+       "stocks_before": [
+        2,
+        4
+       ],
+       "stocks_after": [
+        4,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        64,
+        48
+       ],
+       "stocks_before": [
+        4,
+        2
+       ],
+       "stocks_after": [
+        2,
+        4
+       ],
+       "charge_entering_first_thirds": 1,
+       "outward_before": "0",
+       "outward_after": "1",
+       "peer_reads": "-1"
+      },
+      {
+       "seam": [
+        48,
+        51
+       ],
+       "stocks_before": [
+        4,
+        3
+       ],
+       "stocks_after": [
+        3,
+        4
+       ],
+       "charge_entering_first_thirds": 1,
+       "outward_before": "0",
+       "outward_after": "1",
+       "peer_reads": "-1"
+      },
+      {
+       "seam": [
+        51,
+        50
+       ],
+       "stocks_before": [
+        4,
+        0
+       ],
+       "stocks_after": [
+        0,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "0",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        50,
+        65
+       ],
+       "stocks_before": [
+        4,
+        4
+       ],
+       "stocks_after": [
+        4,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "0",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        65,
+        67
+       ],
+       "stocks_before": [
+        4,
+        2
+       ],
+       "stocks_after": [
+        2,
+        4
+       ],
+       "charge_entering_first_thirds": 1,
+       "outward_before": "0",
+       "outward_after": "1",
+       "peer_reads": "-1"
+      },
+      {
+       "seam": [
+        65,
+        50
+       ],
+       "stocks_before": [
+        2,
+        4
+       ],
+       "stocks_after": [
+        4,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        50,
+        51
+       ],
+       "stocks_before": [
+        2,
+        0
+       ],
+       "stocks_after": [
+        0,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        51,
+        48
+       ],
+       "stocks_before": [
+        2,
+        3
+       ],
+       "stocks_after": [
+        3,
+        2
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "-1",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        48,
+        64
+       ],
+       "stocks_before": [
+        2,
+        2
+       ],
+       "stocks_after": [
+        2,
+        2
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "-1",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      }
+     ]
+    },
+    {
+     "clock_word": 1,
+     "owners_with_changed_stock": [],
+     "seam_changes_thirds": [
+      [
+       48,
+       51,
+       "1"
+      ],
+      [
+       48,
+       64,
+       "-1"
+      ],
+      [
+       50,
+       51,
+       "-1"
+      ],
+      [
+       50,
+       65,
+       "1"
+      ],
+      [
+       64,
+       67,
+       "-1"
+      ],
+      [
+       65,
+       67,
+       "1"
+      ]
+     ],
+     "electric_work": "1/3",
+     "ledger": [
+      {
+       "seam": [
+        64,
+        67
+       ],
+       "stocks_before": [
+        2,
+        4
+       ],
+       "stocks_after": [
+        4,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        64,
+        48
+       ],
+       "stocks_before": [
+        4,
+        2
+       ],
+       "stocks_after": [
+        2,
+        4
+       ],
+       "charge_entering_first_thirds": 1,
+       "outward_before": "0",
+       "outward_after": "1",
+       "peer_reads": "-1"
+      },
+      {
+       "seam": [
+        48,
+        51
+       ],
+       "stocks_before": [
+        4,
+        3
+       ],
+       "stocks_after": [
+        3,
+        4
+       ],
+       "charge_entering_first_thirds": 1,
+       "outward_before": "0",
+       "outward_after": "1",
+       "peer_reads": "-1"
+      },
+      {
+       "seam": [
+        51,
+        50
+       ],
+       "stocks_before": [
+        4,
+        0
+       ],
+       "stocks_after": [
+        0,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "0",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        50,
+        65
+       ],
+       "stocks_before": [
+        4,
+        4
+       ],
+       "stocks_after": [
+        4,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "0",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        65,
+        67
+       ],
+       "stocks_before": [
+        4,
+        2
+       ],
+       "stocks_after": [
+        2,
+        4
+       ],
+       "charge_entering_first_thirds": 1,
+       "outward_before": "0",
+       "outward_after": "1",
+       "peer_reads": "-1"
+      },
+      {
+       "seam": [
+        65,
+        50
+       ],
+       "stocks_before": [
+        2,
+        4
+       ],
+       "stocks_after": [
+        4,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        50,
+        51
+       ],
+       "stocks_before": [
+        2,
+        0
+       ],
+       "stocks_after": [
+        0,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        51,
+        48
+       ],
+       "stocks_before": [
+        2,
+        3
+       ],
+       "stocks_after": [
+        3,
+        2
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "-1",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        48,
+        64
+       ],
+       "stocks_before": [
+        2,
+        2
+       ],
+       "stocks_after": [
+        2,
+        2
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "-1",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      }
+     ]
+    }
+   ],
+   "mounts": [
+    {
+     "owner": 1,
+     "peer": 66,
+     "orientation": "double_to_vacancy",
+     "transported": [
+      [
+       5,
+       4,
+       "0"
+      ],
+      [
+       4,
+       5,
+       "3"
+      ]
+     ],
+     "bay_code": [
+      [
+       5,
+       4,
+       "0"
+      ],
+      [
+       4,
+       5,
+       "3"
+      ]
+     ],
+     "outward_link_thirds": 0
+    },
+    {
+     "owner": 66,
+     "peer": 1,
+     "orientation": "vacancy_to_double",
+     "transported": [
+      [
+       4,
+       5,
+       "0"
+      ],
+      [
+       5,
+       4,
+       "-3"
+      ]
+     ],
+     "bay_code": [
+      [
+       4,
+       5,
+       "0"
+      ],
+      [
+       5,
+       4,
+       "-3"
+      ]
+     ],
+     "outward_link_thirds": 0
+    }
+   ]
+  },
+  {
+   "arm": "backtrack",
+   "shot": 0,
+   "source": {
+    "labels": [
+     2,
+     4
+    ],
+    "charges": [
+     1,
+     0
+    ],
+    "difference": 1
+   },
+   "swaps": 10,
+   "word_energy_gap": [
+    "1/2",
+    "1/2",
+    "1/2",
+    "-1/3",
+    "-5/6",
+    "-5/6",
+    "-5/6",
+    "-1/3",
+    "1/2",
+    "1/2",
+    "1/2"
+   ],
+   "words": [
+    {
+     "clock_word": 0,
+     "owners_with_changed_stock": [],
+     "seam_changes_thirds": [],
+     "electric_work": "0",
+     "ledger": [
+      {
+       "seam": [
+        64,
+        0
+       ],
+       "stocks_before": [
+        2,
+        0
+       ],
+       "stocks_after": [
+        0,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        0,
+        3
+       ],
+       "stocks_before": [
+        2,
+        0
+       ],
+       "stocks_after": [
+        0,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        3,
+        1
+       ],
+       "stocks_before": [
+        2,
+        5
+       ],
+       "stocks_after": [
+        5,
+        2
+       ],
+       "charge_entering_first_thirds": -4,
+       "outward_before": "0",
+       "outward_after": "-4",
+       "peer_reads": "4"
+      },
+      {
+       "seam": [
+        1,
+        66
+       ],
+       "stocks_before": [
+        2,
+        4
+       ],
+       "stocks_after": [
+        4,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        66,
+        67
+       ],
+       "stocks_before": [
+        2,
+        4
+       ],
+       "stocks_after": [
+        4,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        67,
+        66
+       ],
+       "stocks_before": [
+        2,
+        4
+       ],
+       "stocks_after": [
+        4,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "1",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        66,
+        1
+       ],
+       "stocks_before": [
+        2,
+        4
+       ],
+       "stocks_after": [
+        4,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "1",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        1,
+        3
+       ],
+       "stocks_before": [
+        2,
+        5
+       ],
+       "stocks_after": [
+        5,
+        2
+       ],
+       "charge_entering_first_thirds": -4,
+       "outward_before": "4",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        3,
+        0
+       ],
+       "stocks_before": [
+        2,
+        0
+       ],
+       "stocks_after": [
+        0,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "1",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        0,
+        64
+       ],
+       "stocks_before": [
+        2,
+        0
+       ],
+       "stocks_after": [
+        0,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "1",
+       "outward_after": "0",
+       "peer_reads": "0"
+      }
+     ]
+    },
+    {
+     "clock_word": 1,
+     "owners_with_changed_stock": [],
+     "seam_changes_thirds": [],
+     "electric_work": "0",
+     "ledger": [
+      {
+       "seam": [
+        64,
+        0
+       ],
+       "stocks_before": [
+        2,
+        0
+       ],
+       "stocks_after": [
+        0,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        0,
+        3
+       ],
+       "stocks_before": [
+        2,
+        0
+       ],
+       "stocks_after": [
+        0,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        3,
+        1
+       ],
+       "stocks_before": [
+        2,
+        4
+       ],
+       "stocks_after": [
+        4,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        1,
+        66
+       ],
+       "stocks_before": [
+        2,
+        5
+       ],
+       "stocks_after": [
+        5,
+        2
+       ],
+       "charge_entering_first_thirds": -4,
+       "outward_before": "3",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        66,
+        67
+       ],
+       "stocks_before": [
+        2,
+        4
+       ],
+       "stocks_after": [
+        4,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        67,
+        66
+       ],
+       "stocks_before": [
+        2,
+        4
+       ],
+       "stocks_after": [
+        4,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "1",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        66,
+        1
+       ],
+       "stocks_before": [
+        2,
+        5
+       ],
+       "stocks_after": [
+        5,
+        2
+       ],
+       "charge_entering_first_thirds": -4,
+       "outward_before": "1",
+       "outward_after": "-3",
+       "peer_reads": "3"
+      },
+      {
+       "seam": [
+        1,
+        3
+       ],
+       "stocks_before": [
+        2,
+        4
+       ],
+       "stocks_after": [
+        4,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "1",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        3,
+        0
+       ],
+       "stocks_before": [
+        2,
+        0
+       ],
+       "stocks_after": [
+        0,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "1",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        0,
+        64
+       ],
+       "stocks_before": [
+        2,
+        0
+       ],
+       "stocks_after": [
+        0,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "1",
+       "outward_after": "0",
+       "peer_reads": "0"
+      }
+     ]
+    }
+   ],
+   "mounts": [
+    {
+     "owner": 1,
+     "peer": 66,
+     "orientation": "double_to_vacancy",
+     "transported": [
+      [
+       5,
+       4,
+       "0"
+      ],
+      [
+       4,
+       5,
+       "3"
+      ]
+     ],
+     "bay_code": [
+      [
+       5,
+       4,
+       "0"
+      ],
+      [
+       4,
+       5,
+       "3"
+      ]
+     ],
+     "outward_link_thirds": 0
+    },
+    {
+     "owner": 66,
+     "peer": 1,
+     "orientation": "vacancy_to_double",
+     "transported": [
+      [
+       4,
+       5,
+       "0"
+      ],
+      [
+       5,
+       4,
+       "-3"
+      ]
+     ],
+     "bay_code": [
+      [
+       4,
+       5,
+       "0"
+      ],
+      [
+       5,
+       4,
+       "-3"
+      ]
+     ],
+     "outward_link_thirds": 0
+    }
+   ]
+  },
+  {
+   "arm": "pair_circuit",
+   "shot": 0,
+   "source": {
+    "labels": [
+     2,
+     4
+    ],
+    "charges": [
+     1,
+     0
+    ],
+    "difference": 1
+   },
+   "swaps": 10,
+   "word_energy_gap": [
+    "1/2",
+    "-1/2",
+    "0",
+    "1/2",
+    "4/3",
+    "11/6",
+    "11/6",
+    "4/3",
+    "1/2",
+    "0",
+    "-1/2"
+   ],
+   "words": [
+    {
+     "clock_word": 0,
+     "owners_with_changed_stock": [],
+     "seam_changes_thirds": [
+      [
+       0,
+       3,
+       "3"
+      ],
+      [
+       0,
+       64,
+       "-3"
+      ],
+      [
+       1,
+       3,
+       "-3"
+      ],
+      [
+       1,
+       66,
+       "3"
+      ],
+      [
+       64,
+       67,
+       "-3"
+      ],
+      [
+       66,
+       67,
+       "3"
+      ]
+     ],
+     "electric_work": "3",
+     "ledger": [
+      {
+       "seam": [
+        1,
+        66
+       ],
+       "stocks_before": [
+        5,
+        4
+       ],
+       "stocks_after": [
+        4,
+        5
+       ],
+       "charge_entering_first_thirds": 3,
+       "outward_before": "0",
+       "outward_after": "3",
+       "peer_reads": "-3"
+      },
+      {
+       "seam": [
+        1,
+        3
+       ],
+       "stocks_before": [
+        4,
+        0
+       ],
+       "stocks_after": [
+        0,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "0",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        3,
+        0
+       ],
+       "stocks_before": [
+        4,
+        0
+       ],
+       "stocks_after": [
+        0,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "0",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        0,
+        64
+       ],
+       "stocks_before": [
+        4,
+        2
+       ],
+       "stocks_after": [
+        2,
+        4
+       ],
+       "charge_entering_first_thirds": 1,
+       "outward_before": "0",
+       "outward_after": "1",
+       "peer_reads": "-1"
+      },
+      {
+       "seam": [
+        64,
+        67
+       ],
+       "stocks_before": [
+        4,
+        4
+       ],
+       "stocks_after": [
+        4,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "0",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        67,
+        66
+       ],
+       "stocks_before": [
+        4,
+        5
+       ],
+       "stocks_after": [
+        5,
+        4
+       ],
+       "charge_entering_first_thirds": -3,
+       "outward_before": "0",
+       "outward_after": "-3",
+       "peer_reads": "3"
+      },
+      {
+       "seam": [
+        67,
+        64
+       ],
+       "stocks_before": [
+        5,
+        4
+       ],
+       "stocks_after": [
+        4,
+        5
+       ],
+       "charge_entering_first_thirds": 3,
+       "outward_before": "0",
+       "outward_after": "3",
+       "peer_reads": "-3"
+      },
+      {
+       "seam": [
+        64,
+        0
+       ],
+       "stocks_before": [
+        5,
+        2
+       ],
+       "stocks_after": [
+        2,
+        5
+       ],
+       "charge_entering_first_thirds": 4,
+       "outward_before": "-1",
+       "outward_after": "3",
+       "peer_reads": "-3"
+      },
+      {
+       "seam": [
+        0,
+        3
+       ],
+       "stocks_before": [
+        5,
+        0
+       ],
+       "stocks_after": [
+        0,
+        5
+       ],
+       "charge_entering_first_thirds": 3,
+       "outward_before": "0",
+       "outward_after": "3",
+       "peer_reads": "-3"
+      },
+      {
+       "seam": [
+        3,
+        1
+       ],
+       "stocks_before": [
+        5,
+        0
+       ],
+       "stocks_after": [
+        0,
+        5
+       ],
+       "charge_entering_first_thirds": 3,
+       "outward_before": "0",
+       "outward_after": "3",
+       "peer_reads": "-3"
+      }
+     ]
+    },
+    {
+     "clock_word": 1,
+     "owners_with_changed_stock": [],
+     "seam_changes_thirds": [
+      [
+       0,
+       3,
+       "-3"
+      ],
+      [
+       0,
+       64,
+       "3"
+      ],
+      [
+       1,
+       3,
+       "3"
+      ],
+      [
+       1,
+       66,
+       "-3"
+      ],
+      [
+       64,
+       67,
+       "3"
+      ],
+      [
+       66,
+       67,
+       "-3"
+      ]
+     ],
+     "electric_work": "2",
+     "ledger": [
+      {
+       "seam": [
+        1,
+        66
+       ],
+       "stocks_before": [
+        4,
+        5
+       ],
+       "stocks_after": [
+        5,
+        4
+       ],
+       "charge_entering_first_thirds": -3,
+       "outward_before": "3",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        1,
+        3
+       ],
+       "stocks_before": [
+        5,
+        0
+       ],
+       "stocks_after": [
+        0,
+        5
+       ],
+       "charge_entering_first_thirds": 3,
+       "outward_before": "0",
+       "outward_after": "3",
+       "peer_reads": "-3"
+      },
+      {
+       "seam": [
+        3,
+        0
+       ],
+       "stocks_before": [
+        5,
+        0
+       ],
+       "stocks_after": [
+        0,
+        5
+       ],
+       "charge_entering_first_thirds": 3,
+       "outward_before": "0",
+       "outward_after": "3",
+       "peer_reads": "-3"
+      },
+      {
+       "seam": [
+        0,
+        64
+       ],
+       "stocks_before": [
+        5,
+        2
+       ],
+       "stocks_after": [
+        2,
+        5
+       ],
+       "charge_entering_first_thirds": 4,
+       "outward_before": "0",
+       "outward_after": "4",
+       "peer_reads": "-4"
+      },
+      {
+       "seam": [
+        64,
+        67
+       ],
+       "stocks_before": [
+        5,
+        4
+       ],
+       "stocks_after": [
+        4,
+        5
+       ],
+       "charge_entering_first_thirds": 3,
+       "outward_before": "0",
+       "outward_after": "3",
+       "peer_reads": "-3"
+      },
+      {
+       "seam": [
+        67,
+        66
+       ],
+       "stocks_before": [
+        5,
+        4
+       ],
+       "stocks_after": [
+        4,
+        5
+       ],
+       "charge_entering_first_thirds": 3,
+       "outward_before": "0",
+       "outward_after": "3",
+       "peer_reads": "-3"
+      },
+      {
+       "seam": [
+        67,
+        64
+       ],
+       "stocks_before": [
+        4,
+        4
+       ],
+       "stocks_after": [
+        4,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "-3",
+       "outward_after": "-3",
+       "peer_reads": "3"
+      },
+      {
+       "seam": [
+        64,
+        0
+       ],
+       "stocks_before": [
+        4,
+        2
+       ],
+       "stocks_after": [
+        2,
+        4
+       ],
+       "charge_entering_first_thirds": 1,
+       "outward_before": "-4",
+       "outward_after": "-3",
+       "peer_reads": "3"
+      },
+      {
+       "seam": [
+        0,
+        3
+       ],
+       "stocks_before": [
+        4,
+        0
+       ],
+       "stocks_after": [
+        0,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "-3",
+       "outward_after": "-3",
+       "peer_reads": "3"
+      },
+      {
+       "seam": [
+        3,
+        1
+       ],
+       "stocks_before": [
+        4,
+        0
+       ],
+       "stocks_after": [
+        0,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "-3",
+       "outward_after": "-3",
+       "peer_reads": "3"
+      }
+     ]
+    }
+   ],
+   "mounts": [
+    {
+     "owner": 1,
+     "peer": 66,
+     "orientation": "double_to_vacancy",
+     "transported": [
+      [
+       5,
+       4,
+       "3"
+      ],
+      [
+       4,
+       5,
+       "0"
+      ]
+     ],
+     "bay_code_at_kept_link": [
+      [
+       5,
+       4,
+       "3"
+      ],
+      [
+       4,
+       5,
+       "6"
+      ]
+     ],
+     "refusal": "the transported words are no pair code of any incoming link value"
+    },
+    {
+     "owner": 66,
+     "peer": 1,
+     "orientation": "vacancy_to_double",
+     "transported": [
+      [
+       4,
+       5,
+       "-3"
+      ],
+      [
+       5,
+       4,
+       "0"
+      ]
+     ],
+     "bay_code_at_kept_link": [
+      [
+       4,
+       5,
+       "-3"
+      ],
+      [
+       5,
+       4,
+       "-6"
+      ]
+     ],
+     "refusal": "the transported words are no pair code of any incoming link value"
+    }
+   ]
+  },
+  {
+   "arm": "clock_face_plus",
+   "shot": 1,
+   "source": {
+    "labels": [
+     3,
+     5
+    ],
+    "charges": [
+     1,
+     -3
+    ],
+    "difference": 4
+   },
+   "swaps": 10,
+   "word_energy_gap": [
+    "1/2",
+    "1/2",
+    "1/2",
+    "1/2",
+    "1",
+    "1/2",
+    "1/2",
+    "7/3",
+    "11/6",
+    "11/6",
+    "11/6"
+   ],
+   "words": [
+    {
+     "clock_word": 0,
+     "owners_with_changed_stock": [],
+     "seam_changes_thirds": [
+      [
+       0,
+       3,
+       "4"
+      ],
+      [
+       0,
+       64,
+       "-4"
+      ],
+      [
+       1,
+       3,
+       "-4"
+      ],
+      [
+       1,
+       66,
+       "4"
+      ],
+      [
+       64,
+       67,
+       "-4"
+      ],
+      [
+       66,
+       67,
+       "4"
+      ]
+     ],
+     "electric_work": "16/3",
+     "ledger": [
+      {
+       "seam": [
+        64,
+        67
+       ],
+       "stocks_before": [
+        3,
+        5
+       ],
+       "stocks_after": [
+        5,
+        3
+       ],
+       "charge_entering_first_thirds": -4,
+       "outward_before": "0",
+       "outward_after": "-4",
+       "peer_reads": "4"
+      },
+      {
+       "seam": [
+        64,
+        0
+       ],
+       "stocks_before": [
+        5,
+        0
+       ],
+       "stocks_after": [
+        0,
+        5
+       ],
+       "charge_entering_first_thirds": 3,
+       "outward_before": "0",
+       "outward_after": "3",
+       "peer_reads": "-3"
+      },
+      {
+       "seam": [
+        0,
+        3
+       ],
+       "stocks_before": [
+        5,
+        0
+       ],
+       "stocks_after": [
+        0,
+        5
+       ],
+       "charge_entering_first_thirds": 3,
+       "outward_before": "0",
+       "outward_after": "3",
+       "peer_reads": "-3"
+      },
+      {
+       "seam": [
+        3,
+        1
+       ],
+       "stocks_before": [
+        5,
+        5
+       ],
+       "stocks_after": [
+        5,
+        5
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "0",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        1,
+        66
+       ],
+       "stocks_before": [
+        5,
+        4
+       ],
+       "stocks_after": [
+        4,
+        5
+       ],
+       "charge_entering_first_thirds": 3,
+       "outward_before": "0",
+       "outward_after": "3",
+       "peer_reads": "-3"
+      },
+      {
+       "seam": [
+        66,
+        67
+       ],
+       "stocks_before": [
+        5,
+        3
+       ],
+       "stocks_after": [
+        3,
+        5
+       ],
+       "charge_entering_first_thirds": 4,
+       "outward_before": "0",
+       "outward_after": "4",
+       "peer_reads": "-4"
+      },
+      {
+       "seam": [
+        66,
+        1
+       ],
+       "stocks_before": [
+        3,
+        4
+       ],
+       "stocks_after": [
+        4,
+        3
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "-3",
+       "outward_after": "-4",
+       "peer_reads": "4"
+      },
+      {
+       "seam": [
+        1,
+        3
+       ],
+       "stocks_before": [
+        3,
+        5
+       ],
+       "stocks_after": [
+        5,
+        3
+       ],
+       "charge_entering_first_thirds": -4,
+       "outward_before": "0",
+       "outward_after": "-4",
+       "peer_reads": "4"
+      },
+      {
+       "seam": [
+        3,
+        0
+       ],
+       "stocks_before": [
+        3,
+        0
+       ],
+       "stocks_after": [
+        0,
+        3
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "-3",
+       "outward_after": "-4",
+       "peer_reads": "4"
+      },
+      {
+       "seam": [
+        0,
+        64
+       ],
+       "stocks_before": [
+        3,
+        0
+       ],
+       "stocks_after": [
+        0,
+        3
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "-3",
+       "outward_after": "-4",
+       "peer_reads": "4"
+      }
+     ]
+    },
+    {
+     "clock_word": 1,
+     "owners_with_changed_stock": [],
+     "seam_changes_thirds": [
+      [
+       0,
+       3,
+       "4"
+      ],
+      [
+       0,
+       64,
+       "-4"
+      ],
+      [
+       1,
+       3,
+       "-4"
+      ],
+      [
+       1,
+       66,
+       "4"
+      ],
+      [
+       64,
+       67,
+       "-4"
+      ],
+      [
+       66,
+       67,
+       "4"
+      ]
+     ],
+     "electric_work": "20/3",
+     "ledger": [
+      {
+       "seam": [
+        64,
+        67
+       ],
+       "stocks_before": [
+        3,
+        5
+       ],
+       "stocks_after": [
+        5,
+        3
+       ],
+       "charge_entering_first_thirds": -4,
+       "outward_before": "0",
+       "outward_after": "-4",
+       "peer_reads": "4"
+      },
+      {
+       "seam": [
+        64,
+        0
+       ],
+       "stocks_before": [
+        5,
+        0
+       ],
+       "stocks_after": [
+        0,
+        5
+       ],
+       "charge_entering_first_thirds": 3,
+       "outward_before": "0",
+       "outward_after": "3",
+       "peer_reads": "-3"
+      },
+      {
+       "seam": [
+        0,
+        3
+       ],
+       "stocks_before": [
+        5,
+        0
+       ],
+       "stocks_after": [
+        0,
+        5
+       ],
+       "charge_entering_first_thirds": 3,
+       "outward_before": "0",
+       "outward_after": "3",
+       "peer_reads": "-3"
+      },
+      {
+       "seam": [
+        3,
+        1
+       ],
+       "stocks_before": [
+        5,
+        4
+       ],
+       "stocks_after": [
+        4,
+        5
+       ],
+       "charge_entering_first_thirds": 3,
+       "outward_before": "0",
+       "outward_after": "3",
+       "peer_reads": "-3"
+      },
+      {
+       "seam": [
+        1,
+        66
+       ],
+       "stocks_before": [
+        5,
+        5
+       ],
+       "stocks_after": [
+        5,
+        5
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "3",
+       "outward_after": "3",
+       "peer_reads": "-3"
+      },
+      {
+       "seam": [
+        66,
+        67
+       ],
+       "stocks_before": [
+        5,
+        3
+       ],
+       "stocks_after": [
+        3,
+        5
+       ],
+       "charge_entering_first_thirds": 4,
+       "outward_before": "0",
+       "outward_after": "4",
+       "peer_reads": "-4"
+      },
+      {
+       "seam": [
+        66,
+        1
+       ],
+       "stocks_before": [
+        3,
+        5
+       ],
+       "stocks_after": [
+        5,
+        3
+       ],
+       "charge_entering_first_thirds": -4,
+       "outward_before": "-3",
+       "outward_after": "-7",
+       "peer_reads": "7"
+      },
+      {
+       "seam": [
+        1,
+        3
+       ],
+       "stocks_before": [
+        3,
+        4
+       ],
+       "stocks_after": [
+        4,
+        3
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "-3",
+       "outward_after": "-4",
+       "peer_reads": "4"
+      },
+      {
+       "seam": [
+        3,
+        0
+       ],
+       "stocks_before": [
+        3,
+        0
+       ],
+       "stocks_after": [
+        0,
+        3
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "-3",
+       "outward_after": "-4",
+       "peer_reads": "4"
+      },
+      {
+       "seam": [
+        0,
+        64
+       ],
+       "stocks_before": [
+        3,
+        0
+       ],
+       "stocks_after": [
+        0,
+        3
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "-3",
+       "outward_after": "-4",
+       "peer_reads": "4"
+      }
+     ]
+    }
+   ],
+   "mounts": [
+    {
+     "owner": 1,
+     "peer": 66,
+     "orientation": "double_to_vacancy",
+     "transported": [
+      [
+       5,
+       4,
+       "4"
+      ],
+      [
+       4,
+       5,
+       "7"
+      ]
+     ],
+     "bay_code": [
+      [
+       5,
+       4,
+       "4"
+      ],
+      [
+       4,
+       5,
+       "7"
+      ]
+     ],
+     "outward_link_thirds": 4
+    },
+    {
+     "owner": 66,
+     "peer": 1,
+     "orientation": "vacancy_to_double",
+     "transported": [
+      [
+       4,
+       5,
+       "-4"
+      ],
+      [
+       5,
+       4,
+       "-7"
+      ]
+     ],
+     "bay_code": [
+      [
+       4,
+       5,
+       "-4"
+      ],
+      [
+       5,
+       4,
+       "-7"
+      ]
+     ],
+     "outward_link_thirds": -4
+    }
+   ]
+  },
+  {
+   "arm": "clock_face_plus",
+   "shot": 3,
+   "source": {
+    "labels": [
+     5,
+     2
+    ],
+    "charges": [
+     -3,
+     1
+    ],
+    "difference": -4
+   },
+   "swaps": 10,
+   "word_energy_gap": [
+    "1/2",
+    "1/2",
+    "1/2",
+    "1/2",
+    "-1/3",
+    "-5/6",
+    "-5/6",
+    "-5/3",
+    "-5/6",
+    "-5/6",
+    "-5/6"
+   ],
+   "words": [
+    {
+     "clock_word": 0,
+     "owners_with_changed_stock": [],
+     "seam_changes_thirds": [
+      [
+       0,
+       3,
+       "-4"
+      ],
+      [
+       0,
+       64,
+       "4"
+      ],
+      [
+       1,
+       3,
+       "4"
+      ],
+      [
+       1,
+       66,
+       "-4"
+      ],
+      [
+       64,
+       67,
+       "4"
+      ],
+      [
+       66,
+       67,
+       "-4"
+      ]
+     ],
+     "electric_work": "16/3",
+     "ledger": [
+      {
+       "seam": [
+        64,
+        67
+       ],
+       "stocks_before": [
+        5,
+        2
+       ],
+       "stocks_after": [
+        2,
+        5
+       ],
+       "charge_entering_first_thirds": 4,
+       "outward_before": "0",
+       "outward_after": "4",
+       "peer_reads": "-4"
+      },
+      {
+       "seam": [
+        64,
+        0
+       ],
+       "stocks_before": [
+        2,
+        0
+       ],
+       "stocks_after": [
+        0,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        0,
+        3
+       ],
+       "stocks_before": [
+        2,
+        0
+       ],
+       "stocks_after": [
+        0,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        3,
+        1
+       ],
+       "stocks_before": [
+        2,
+        5
+       ],
+       "stocks_after": [
+        5,
+        2
+       ],
+       "charge_entering_first_thirds": -4,
+       "outward_before": "0",
+       "outward_after": "-4",
+       "peer_reads": "4"
+      },
+      {
+       "seam": [
+        1,
+        66
+       ],
+       "stocks_before": [
+        2,
+        4
+       ],
+       "stocks_after": [
+        4,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        66,
+        67
+       ],
+       "stocks_before": [
+        2,
+        5
+       ],
+       "stocks_after": [
+        5,
+        2
+       ],
+       "charge_entering_first_thirds": -4,
+       "outward_before": "0",
+       "outward_after": "-4",
+       "peer_reads": "4"
+      },
+      {
+       "seam": [
+        66,
+        1
+       ],
+       "stocks_before": [
+        5,
+        4
+       ],
+       "stocks_after": [
+        4,
+        5
+       ],
+       "charge_entering_first_thirds": 3,
+       "outward_before": "1",
+       "outward_after": "4",
+       "peer_reads": "-4"
+      },
+      {
+       "seam": [
+        1,
+        3
+       ],
+       "stocks_before": [
+        5,
+        5
+       ],
+       "stocks_after": [
+        5,
+        5
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "4",
+       "outward_after": "4",
+       "peer_reads": "-4"
+      },
+      {
+       "seam": [
+        3,
+        0
+       ],
+       "stocks_before": [
+        5,
+        0
+       ],
+       "stocks_after": [
+        0,
+        5
+       ],
+       "charge_entering_first_thirds": 3,
+       "outward_before": "1",
+       "outward_after": "4",
+       "peer_reads": "-4"
+      },
+      {
+       "seam": [
+        0,
+        64
+       ],
+       "stocks_before": [
+        5,
+        0
+       ],
+       "stocks_after": [
+        0,
+        5
+       ],
+       "charge_entering_first_thirds": 3,
+       "outward_before": "1",
+       "outward_after": "4",
+       "peer_reads": "-4"
+      }
+     ]
+    },
+    {
+     "clock_word": 1,
+     "owners_with_changed_stock": [],
+     "seam_changes_thirds": [
+      [
+       0,
+       3,
+       "-4"
+      ],
+      [
+       0,
+       64,
+       "4"
+      ],
+      [
+       1,
+       3,
+       "4"
+      ],
+      [
+       1,
+       66,
+       "-4"
+      ],
+      [
+       64,
+       67,
+       "4"
+      ],
+      [
+       66,
+       67,
+       "-4"
+      ]
+     ],
+     "electric_work": "4",
+     "ledger": [
+      {
+       "seam": [
+        64,
+        67
+       ],
+       "stocks_before": [
+        5,
+        2
+       ],
+       "stocks_after": [
+        2,
+        5
+       ],
+       "charge_entering_first_thirds": 4,
+       "outward_before": "0",
+       "outward_after": "4",
+       "peer_reads": "-4"
+      },
+      {
+       "seam": [
+        64,
+        0
+       ],
+       "stocks_before": [
+        2,
+        0
+       ],
+       "stocks_after": [
+        0,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        0,
+        3
+       ],
+       "stocks_before": [
+        2,
+        0
+       ],
+       "stocks_after": [
+        0,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        3,
+        1
+       ],
+       "stocks_before": [
+        2,
+        4
+       ],
+       "stocks_after": [
+        4,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        1,
+        66
+       ],
+       "stocks_before": [
+        2,
+        5
+       ],
+       "stocks_after": [
+        5,
+        2
+       ],
+       "charge_entering_first_thirds": -4,
+       "outward_before": "3",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        66,
+        67
+       ],
+       "stocks_before": [
+        2,
+        5
+       ],
+       "stocks_after": [
+        5,
+        2
+       ],
+       "charge_entering_first_thirds": -4,
+       "outward_before": "0",
+       "outward_after": "-4",
+       "peer_reads": "4"
+      },
+      {
+       "seam": [
+        66,
+        1
+       ],
+       "stocks_before": [
+        5,
+        5
+       ],
+       "stocks_after": [
+        5,
+        5
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "1",
+       "outward_after": "1",
+       "peer_reads": "-1"
+      },
+      {
+       "seam": [
+        1,
+        3
+       ],
+       "stocks_before": [
+        5,
+        4
+       ],
+       "stocks_after": [
+        4,
+        5
+       ],
+       "charge_entering_first_thirds": 3,
+       "outward_before": "1",
+       "outward_after": "4",
+       "peer_reads": "-4"
+      },
+      {
+       "seam": [
+        3,
+        0
+       ],
+       "stocks_before": [
+        5,
+        0
+       ],
+       "stocks_after": [
+        0,
+        5
+       ],
+       "charge_entering_first_thirds": 3,
+       "outward_before": "1",
+       "outward_after": "4",
+       "peer_reads": "-4"
+      },
+      {
+       "seam": [
+        0,
+        64
+       ],
+       "stocks_before": [
+        5,
+        0
+       ],
+       "stocks_after": [
+        0,
+        5
+       ],
+       "charge_entering_first_thirds": 3,
+       "outward_before": "1",
+       "outward_after": "4",
+       "peer_reads": "-4"
+      }
+     ]
+    }
+   ],
+   "mounts": [
+    {
+     "owner": 1,
+     "peer": 66,
+     "orientation": "double_to_vacancy",
+     "transported": [
+      [
+       5,
+       4,
+       "-4"
+      ],
+      [
+       4,
+       5,
+       "-1"
+      ]
+     ],
+     "bay_code": [
+      [
+       5,
+       4,
+       "-4"
+      ],
+      [
+       4,
+       5,
+       "-1"
+      ]
+     ],
+     "outward_link_thirds": -4
+    },
+    {
+     "owner": 66,
+     "peer": 1,
+     "orientation": "vacancy_to_double",
+     "transported": [
+      [
+       4,
+       5,
+       "4"
+      ],
+      [
+       5,
+       4,
+       "1"
+      ]
+     ],
+     "bay_code": [
+      [
+       4,
+       5,
+       "4"
+      ],
+      [
+       5,
+       4,
+       "1"
+      ]
+     ],
+     "outward_link_thirds": 4
+    }
+   ]
+  },
+  {
+   "arm": "clock_face_plus",
+   "shot": 4,
+   "source": {
+    "labels": [
+     1,
+     3
+    ],
+    "charges": [
+     1,
+     1
+    ],
+    "difference": 0
+   },
+   "swaps": 10,
+   "word_energy_gap": [
+    "1/2",
+    "1/2",
+    "1/2",
+    "1/2",
+    "-1/3",
+    "-5/6",
+    "-5/6",
+    "-1/3",
+    "1/2",
+    "1/2",
+    "1/2"
+   ],
+   "words": [
+    {
+     "clock_word": 0,
+     "owners_with_changed_stock": [],
+     "seam_changes_thirds": [],
+     "electric_work": "0",
+     "ledger": [
+      {
+       "seam": [
+        64,
+        67
+       ],
+       "stocks_before": [
+        1,
+        3
+       ],
+       "stocks_after": [
+        3,
+        1
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "0",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        64,
+        0
+       ],
+       "stocks_before": [
+        3,
+        0
+       ],
+       "stocks_after": [
+        0,
+        3
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        0,
+        3
+       ],
+       "stocks_before": [
+        3,
+        0
+       ],
+       "stocks_after": [
+        0,
+        3
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        3,
+        1
+       ],
+       "stocks_before": [
+        3,
+        5
+       ],
+       "stocks_after": [
+        5,
+        3
+       ],
+       "charge_entering_first_thirds": -4,
+       "outward_before": "0",
+       "outward_after": "-4",
+       "peer_reads": "4"
+      },
+      {
+       "seam": [
+        1,
+        66
+       ],
+       "stocks_before": [
+        3,
+        4
+       ],
+       "stocks_after": [
+        4,
+        3
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        66,
+        67
+       ],
+       "stocks_before": [
+        3,
+        1
+       ],
+       "stocks_after": [
+        1,
+        3
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "0",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        66,
+        1
+       ],
+       "stocks_before": [
+        1,
+        4
+       ],
+       "stocks_after": [
+        4,
+        1
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "1",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        1,
+        3
+       ],
+       "stocks_before": [
+        1,
+        5
+       ],
+       "stocks_after": [
+        5,
+        1
+       ],
+       "charge_entering_first_thirds": -4,
+       "outward_before": "4",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        3,
+        0
+       ],
+       "stocks_before": [
+        1,
+        0
+       ],
+       "stocks_after": [
+        0,
+        1
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "1",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        0,
+        64
+       ],
+       "stocks_before": [
+        1,
+        0
+       ],
+       "stocks_after": [
+        0,
+        1
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "1",
+       "outward_after": "0",
+       "peer_reads": "0"
+      }
+     ]
+    },
+    {
+     "clock_word": 1,
+     "owners_with_changed_stock": [],
+     "seam_changes_thirds": [],
+     "electric_work": "0",
+     "ledger": [
+      {
+       "seam": [
+        64,
+        67
+       ],
+       "stocks_before": [
+        1,
+        3
+       ],
+       "stocks_after": [
+        3,
+        1
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "0",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        64,
+        0
+       ],
+       "stocks_before": [
+        3,
+        0
+       ],
+       "stocks_after": [
+        0,
+        3
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        0,
+        3
+       ],
+       "stocks_before": [
+        3,
+        0
+       ],
+       "stocks_after": [
+        0,
+        3
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        3,
+        1
+       ],
+       "stocks_before": [
+        3,
+        4
+       ],
+       "stocks_after": [
+        4,
+        3
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        1,
+        66
+       ],
+       "stocks_before": [
+        3,
+        5
+       ],
+       "stocks_after": [
+        5,
+        3
+       ],
+       "charge_entering_first_thirds": -4,
+       "outward_before": "3",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        66,
+        67
+       ],
+       "stocks_before": [
+        3,
+        1
+       ],
+       "stocks_after": [
+        1,
+        3
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "0",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        66,
+        1
+       ],
+       "stocks_before": [
+        1,
+        5
+       ],
+       "stocks_after": [
+        5,
+        1
+       ],
+       "charge_entering_first_thirds": -4,
+       "outward_before": "1",
+       "outward_after": "-3",
+       "peer_reads": "3"
+      },
+      {
+       "seam": [
+        1,
+        3
+       ],
+       "stocks_before": [
+        1,
+        4
+       ],
+       "stocks_after": [
+        4,
+        1
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "1",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        3,
+        0
+       ],
+       "stocks_before": [
+        1,
+        0
+       ],
+       "stocks_after": [
+        0,
+        1
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "1",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        0,
+        64
+       ],
+       "stocks_before": [
+        1,
+        0
+       ],
+       "stocks_after": [
+        0,
+        1
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "1",
+       "outward_after": "0",
+       "peer_reads": "0"
+      }
+     ]
+    }
+   ],
+   "mounts": [
+    {
+     "owner": 1,
+     "peer": 66,
+     "orientation": "double_to_vacancy",
+     "transported": [
+      [
+       5,
+       4,
+       "0"
+      ],
+      [
+       4,
+       5,
+       "3"
+      ]
+     ],
+     "bay_code": [
+      [
+       5,
+       4,
+       "0"
+      ],
+      [
+       4,
+       5,
+       "3"
+      ]
+     ],
+     "outward_link_thirds": 0
+    },
+    {
+     "owner": 66,
+     "peer": 1,
+     "orientation": "vacancy_to_double",
+     "transported": [
+      [
+       4,
+       5,
+       "0"
+      ],
+      [
+       5,
+       4,
+       "-3"
+      ]
+     ],
+     "bay_code": [
+      [
+       4,
+       5,
+       "0"
+      ],
+      [
+       5,
+       4,
+       "-3"
+      ]
+     ],
+     "outward_link_thirds": 0
+    }
+   ]
+  },
+  {
+   "arm": "clock_face_plus",
+   "shot": 7,
+   "source": {
+    "labels": [
+     4,
+     2
+    ],
+    "charges": [
+     0,
+     1
+    ],
+    "difference": -1
+   },
+   "swaps": 10,
+   "word_energy_gap": [
+    "1/2",
+    "1/2",
+    "1/2",
+    "1/2",
+    "-1/3",
+    "-5/6",
+    "-5/6",
+    "-2/3",
+    "1/6",
+    "1/6",
+    "1/6"
+   ],
+   "words": [
+    {
+     "clock_word": 0,
+     "owners_with_changed_stock": [],
+     "seam_changes_thirds": [
+      [
+       0,
+       3,
+       "-1"
+      ],
+      [
+       0,
+       64,
+       "1"
+      ],
+      [
+       1,
+       3,
+       "1"
+      ],
+      [
+       1,
+       66,
+       "-1"
+      ],
+      [
+       64,
+       67,
+       "1"
+      ],
+      [
+       66,
+       67,
+       "-1"
+      ]
+     ],
+     "electric_work": "1/3",
+     "ledger": [
+      {
+       "seam": [
+        64,
+        67
+       ],
+       "stocks_before": [
+        4,
+        2
+       ],
+       "stocks_after": [
+        2,
+        4
+       ],
+       "charge_entering_first_thirds": 1,
+       "outward_before": "0",
+       "outward_after": "1",
+       "peer_reads": "-1"
+      },
+      {
+       "seam": [
+        64,
+        0
+       ],
+       "stocks_before": [
+        2,
+        0
+       ],
+       "stocks_after": [
+        0,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        0,
+        3
+       ],
+       "stocks_before": [
+        2,
+        0
+       ],
+       "stocks_after": [
+        0,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        3,
+        1
+       ],
+       "stocks_before": [
+        2,
+        5
+       ],
+       "stocks_after": [
+        5,
+        2
+       ],
+       "charge_entering_first_thirds": -4,
+       "outward_before": "0",
+       "outward_after": "-4",
+       "peer_reads": "4"
+      },
+      {
+       "seam": [
+        1,
+        66
+       ],
+       "stocks_before": [
+        2,
+        4
+       ],
+       "stocks_after": [
+        4,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        66,
+        67
+       ],
+       "stocks_before": [
+        2,
+        4
+       ],
+       "stocks_after": [
+        4,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        66,
+        1
+       ],
+       "stocks_before": [
+        4,
+        4
+       ],
+       "stocks_after": [
+        4,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "1",
+       "outward_after": "1",
+       "peer_reads": "-1"
+      },
+      {
+       "seam": [
+        1,
+        3
+       ],
+       "stocks_before": [
+        4,
+        5
+       ],
+       "stocks_after": [
+        5,
+        4
+       ],
+       "charge_entering_first_thirds": -3,
+       "outward_before": "4",
+       "outward_after": "1",
+       "peer_reads": "-1"
+      },
+      {
+       "seam": [
+        3,
+        0
+       ],
+       "stocks_before": [
+        4,
+        0
+       ],
+       "stocks_after": [
+        0,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "1",
+       "outward_after": "1",
+       "peer_reads": "-1"
+      },
+      {
+       "seam": [
+        0,
+        64
+       ],
+       "stocks_before": [
+        4,
+        0
+       ],
+       "stocks_after": [
+        0,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "1",
+       "outward_after": "1",
+       "peer_reads": "-1"
+      }
+     ]
+    },
+    {
+     "clock_word": 1,
+     "owners_with_changed_stock": [],
+     "seam_changes_thirds": [
+      [
+       0,
+       3,
+       "-1"
+      ],
+      [
+       0,
+       64,
+       "1"
+      ],
+      [
+       1,
+       3,
+       "1"
+      ],
+      [
+       1,
+       66,
+       "-1"
+      ],
+      [
+       64,
+       67,
+       "1"
+      ],
+      [
+       66,
+       67,
+       "-1"
+      ]
+     ],
+     "electric_work": "0",
+     "ledger": [
+      {
+       "seam": [
+        64,
+        67
+       ],
+       "stocks_before": [
+        4,
+        2
+       ],
+       "stocks_after": [
+        2,
+        4
+       ],
+       "charge_entering_first_thirds": 1,
+       "outward_before": "0",
+       "outward_after": "1",
+       "peer_reads": "-1"
+      },
+      {
+       "seam": [
+        64,
+        0
+       ],
+       "stocks_before": [
+        2,
+        0
+       ],
+       "stocks_after": [
+        0,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        0,
+        3
+       ],
+       "stocks_before": [
+        2,
+        0
+       ],
+       "stocks_after": [
+        0,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        3,
+        1
+       ],
+       "stocks_before": [
+        2,
+        4
+       ],
+       "stocks_after": [
+        4,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        1,
+        66
+       ],
+       "stocks_before": [
+        2,
+        5
+       ],
+       "stocks_after": [
+        5,
+        2
+       ],
+       "charge_entering_first_thirds": -4,
+       "outward_before": "3",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        66,
+        67
+       ],
+       "stocks_before": [
+        2,
+        4
+       ],
+       "stocks_after": [
+        4,
+        2
+       ],
+       "charge_entering_first_thirds": -1,
+       "outward_before": "0",
+       "outward_after": "-1",
+       "peer_reads": "1"
+      },
+      {
+       "seam": [
+        66,
+        1
+       ],
+       "stocks_before": [
+        4,
+        5
+       ],
+       "stocks_after": [
+        5,
+        4
+       ],
+       "charge_entering_first_thirds": -3,
+       "outward_before": "1",
+       "outward_after": "-2",
+       "peer_reads": "2"
+      },
+      {
+       "seam": [
+        1,
+        3
+       ],
+       "stocks_before": [
+        4,
+        4
+       ],
+       "stocks_after": [
+        4,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "1",
+       "outward_after": "1",
+       "peer_reads": "-1"
+      },
+      {
+       "seam": [
+        3,
+        0
+       ],
+       "stocks_before": [
+        4,
+        0
+       ],
+       "stocks_after": [
+        0,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "1",
+       "outward_after": "1",
+       "peer_reads": "-1"
+      },
+      {
+       "seam": [
+        0,
+        64
+       ],
+       "stocks_before": [
+        4,
+        0
+       ],
+       "stocks_after": [
+        0,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "1",
+       "outward_after": "1",
+       "peer_reads": "-1"
+      }
+     ]
+    }
+   ],
+   "mounts": [
+    {
+     "owner": 1,
+     "peer": 66,
+     "orientation": "double_to_vacancy",
+     "transported": [
+      [
+       5,
+       4,
+       "-1"
+      ],
+      [
+       4,
+       5,
+       "2"
+      ]
+     ],
+     "bay_code": [
+      [
+       5,
+       4,
+       "-1"
+      ],
+      [
+       4,
+       5,
+       "2"
+      ]
+     ],
+     "outward_link_thirds": -1
+    },
+    {
+     "owner": 66,
+     "peer": 1,
+     "orientation": "vacancy_to_double",
+     "transported": [
+      [
+       4,
+       5,
+       "1"
+      ],
+      [
+       5,
+       4,
+       "-2"
+      ]
+     ],
+     "bay_code": [
+      [
+       4,
+       5,
+       "1"
+      ],
+      [
+       5,
+       4,
+       "-2"
+      ]
+     ],
+     "outward_link_thirds": 1
+    }
+   ]
+  },
+  {
+   "arm": "clock_face_plus",
+   "shot": 13,
+   "source": {
+    "labels": [
+     5,
+     4
+    ],
+    "charges": [
+     -3,
+     0
+    ],
+    "difference": -3
+   },
+   "swaps": 10,
+   "word_energy_gap": [
+    "1/2",
+    "1/2",
+    "1/2",
+    "1/2",
+    "0",
+    "-1/2",
+    "-1/2",
+    "-1",
+    "-1/2",
+    "-1/2",
+    "-1/2"
+   ],
+   "words": [
+    {
+     "clock_word": 0,
+     "owners_with_changed_stock": [],
+     "seam_changes_thirds": [
+      [
+       0,
+       3,
+       "-3"
+      ],
+      [
+       0,
+       64,
+       "3"
+      ],
+      [
+       1,
+       3,
+       "3"
+      ],
+      [
+       1,
+       66,
+       "-3"
+      ],
+      [
+       64,
+       67,
+       "3"
+      ],
+      [
+       66,
+       67,
+       "-3"
+      ]
+     ],
+     "electric_work": "3",
+     "ledger": [
+      {
+       "seam": [
+        64,
+        67
+       ],
+       "stocks_before": [
+        5,
+        4
+       ],
+       "stocks_after": [
+        4,
+        5
+       ],
+       "charge_entering_first_thirds": 3,
+       "outward_before": "0",
+       "outward_after": "3",
+       "peer_reads": "-3"
+      },
+      {
+       "seam": [
+        64,
+        0
+       ],
+       "stocks_before": [
+        4,
+        0
+       ],
+       "stocks_after": [
+        0,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "0",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        0,
+        3
+       ],
+       "stocks_before": [
+        4,
+        0
+       ],
+       "stocks_after": [
+        0,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "0",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        3,
+        1
+       ],
+       "stocks_before": [
+        4,
+        5
+       ],
+       "stocks_after": [
+        5,
+        4
+       ],
+       "charge_entering_first_thirds": -3,
+       "outward_before": "0",
+       "outward_after": "-3",
+       "peer_reads": "3"
+      },
+      {
+       "seam": [
+        1,
+        66
+       ],
+       "stocks_before": [
+        4,
+        4
+       ],
+       "stocks_after": [
+        4,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "0",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        66,
+        67
+       ],
+       "stocks_before": [
+        4,
+        5
+       ],
+       "stocks_after": [
+        5,
+        4
+       ],
+       "charge_entering_first_thirds": -3,
+       "outward_before": "0",
+       "outward_after": "-3",
+       "peer_reads": "3"
+      },
+      {
+       "seam": [
+        66,
+        1
+       ],
+       "stocks_before": [
+        5,
+        4
+       ],
+       "stocks_after": [
+        4,
+        5
+       ],
+       "charge_entering_first_thirds": 3,
+       "outward_before": "0",
+       "outward_after": "3",
+       "peer_reads": "-3"
+      },
+      {
+       "seam": [
+        1,
+        3
+       ],
+       "stocks_before": [
+        5,
+        5
+       ],
+       "stocks_after": [
+        5,
+        5
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "3",
+       "outward_after": "3",
+       "peer_reads": "-3"
+      },
+      {
+       "seam": [
+        3,
+        0
+       ],
+       "stocks_before": [
+        5,
+        0
+       ],
+       "stocks_after": [
+        0,
+        5
+       ],
+       "charge_entering_first_thirds": 3,
+       "outward_before": "0",
+       "outward_after": "3",
+       "peer_reads": "-3"
+      },
+      {
+       "seam": [
+        0,
+        64
+       ],
+       "stocks_before": [
+        5,
+        0
+       ],
+       "stocks_after": [
+        0,
+        5
+       ],
+       "charge_entering_first_thirds": 3,
+       "outward_before": "0",
+       "outward_after": "3",
+       "peer_reads": "-3"
+      }
+     ]
+    },
+    {
+     "clock_word": 1,
+     "owners_with_changed_stock": [],
+     "seam_changes_thirds": [
+      [
+       0,
+       3,
+       "-3"
+      ],
+      [
+       0,
+       64,
+       "3"
+      ],
+      [
+       1,
+       3,
+       "3"
+      ],
+      [
+       1,
+       66,
+       "-3"
+      ],
+      [
+       64,
+       67,
+       "3"
+      ],
+      [
+       66,
+       67,
+       "-3"
+      ]
+     ],
+     "electric_work": "2",
+     "ledger": [
+      {
+       "seam": [
+        64,
+        67
+       ],
+       "stocks_before": [
+        5,
+        4
+       ],
+       "stocks_after": [
+        4,
+        5
+       ],
+       "charge_entering_first_thirds": 3,
+       "outward_before": "0",
+       "outward_after": "3",
+       "peer_reads": "-3"
+      },
+      {
+       "seam": [
+        64,
+        0
+       ],
+       "stocks_before": [
+        4,
+        0
+       ],
+       "stocks_after": [
+        0,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "0",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        0,
+        3
+       ],
+       "stocks_before": [
+        4,
+        0
+       ],
+       "stocks_after": [
+        0,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "0",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        3,
+        1
+       ],
+       "stocks_before": [
+        4,
+        4
+       ],
+       "stocks_after": [
+        4,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "0",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        1,
+        66
+       ],
+       "stocks_before": [
+        4,
+        5
+       ],
+       "stocks_after": [
+        5,
+        4
+       ],
+       "charge_entering_first_thirds": -3,
+       "outward_before": "3",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        66,
+        67
+       ],
+       "stocks_before": [
+        4,
+        5
+       ],
+       "stocks_after": [
+        5,
+        4
+       ],
+       "charge_entering_first_thirds": -3,
+       "outward_before": "0",
+       "outward_after": "-3",
+       "peer_reads": "3"
+      },
+      {
+       "seam": [
+        66,
+        1
+       ],
+       "stocks_before": [
+        5,
+        5
+       ],
+       "stocks_after": [
+        5,
+        5
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "0",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        1,
+        3
+       ],
+       "stocks_before": [
+        5,
+        4
+       ],
+       "stocks_after": [
+        4,
+        5
+       ],
+       "charge_entering_first_thirds": 3,
+       "outward_before": "0",
+       "outward_after": "3",
+       "peer_reads": "-3"
+      },
+      {
+       "seam": [
+        3,
+        0
+       ],
+       "stocks_before": [
+        5,
+        0
+       ],
+       "stocks_after": [
+        0,
+        5
+       ],
+       "charge_entering_first_thirds": 3,
+       "outward_before": "0",
+       "outward_after": "3",
+       "peer_reads": "-3"
+      },
+      {
+       "seam": [
+        0,
+        64
+       ],
+       "stocks_before": [
+        5,
+        0
+       ],
+       "stocks_after": [
+        0,
+        5
+       ],
+       "charge_entering_first_thirds": 3,
+       "outward_before": "0",
+       "outward_after": "3",
+       "peer_reads": "-3"
+      }
+     ]
+    }
+   ],
+   "mounts": [
+    {
+     "owner": 1,
+     "peer": 66,
+     "orientation": "double_to_vacancy",
+     "transported": [
+      [
+       5,
+       4,
+       "-3"
+      ],
+      [
+       4,
+       5,
+       "0"
+      ]
+     ],
+     "bay_code": [
+      [
+       5,
+       4,
+       "-3"
+      ],
+      [
+       4,
+       5,
+       "0"
+      ]
+     ],
+     "outward_link_thirds": -3
+    },
+    {
+     "owner": 66,
+     "peer": 1,
+     "orientation": "vacancy_to_double",
+     "transported": [
+      [
+       4,
+       5,
+       "3"
+      ],
+      [
+       5,
+       4,
+       "0"
+      ]
+     ],
+     "bay_code": [
+      [
+       4,
+       5,
+       "3"
+      ],
+      [
+       5,
+       4,
+       "0"
+      ]
+     ],
+     "outward_link_thirds": 3
+    }
+   ]
+  },
+  {
+   "arm": "clock_face_plus",
+   "shot": 45,
+   "source": {
+    "labels": [
+     4,
+     5
+    ],
+    "charges": [
+     0,
+     -3
+    ],
+    "difference": 3
+   },
+   "swaps": 10,
+   "word_energy_gap": [
+    "1/2",
+    "1/2",
+    "1/2",
+    "1/2",
+    "1",
+    "1/2",
+    "1/2",
+    "2",
+    "3/2",
+    "3/2",
+    "3/2"
+   ],
+   "words": [
+    {
+     "clock_word": 0,
+     "owners_with_changed_stock": [],
+     "seam_changes_thirds": [
+      [
+       0,
+       3,
+       "3"
+      ],
+      [
+       0,
+       64,
+       "-3"
+      ],
+      [
+       1,
+       3,
+       "-3"
+      ],
+      [
+       1,
+       66,
+       "3"
+      ],
+      [
+       64,
+       67,
+       "-3"
+      ],
+      [
+       66,
+       67,
+       "3"
+      ]
+     ],
+     "electric_work": "3",
+     "ledger": [
+      {
+       "seam": [
+        64,
+        67
+       ],
+       "stocks_before": [
+        4,
+        5
+       ],
+       "stocks_after": [
+        5,
+        4
+       ],
+       "charge_entering_first_thirds": -3,
+       "outward_before": "0",
+       "outward_after": "-3",
+       "peer_reads": "3"
+      },
+      {
+       "seam": [
+        64,
+        0
+       ],
+       "stocks_before": [
+        5,
+        0
+       ],
+       "stocks_after": [
+        0,
+        5
+       ],
+       "charge_entering_first_thirds": 3,
+       "outward_before": "0",
+       "outward_after": "3",
+       "peer_reads": "-3"
+      },
+      {
+       "seam": [
+        0,
+        3
+       ],
+       "stocks_before": [
+        5,
+        0
+       ],
+       "stocks_after": [
+        0,
+        5
+       ],
+       "charge_entering_first_thirds": 3,
+       "outward_before": "0",
+       "outward_after": "3",
+       "peer_reads": "-3"
+      },
+      {
+       "seam": [
+        3,
+        1
+       ],
+       "stocks_before": [
+        5,
+        5
+       ],
+       "stocks_after": [
+        5,
+        5
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "0",
+       "outward_after": "0",
+       "peer_reads": "0"
+      },
+      {
+       "seam": [
+        1,
+        66
+       ],
+       "stocks_before": [
+        5,
+        4
+       ],
+       "stocks_after": [
+        4,
+        5
+       ],
+       "charge_entering_first_thirds": 3,
+       "outward_before": "0",
+       "outward_after": "3",
+       "peer_reads": "-3"
+      },
+      {
+       "seam": [
+        66,
+        67
+       ],
+       "stocks_before": [
+        5,
+        4
+       ],
+       "stocks_after": [
+        4,
+        5
+       ],
+       "charge_entering_first_thirds": 3,
+       "outward_before": "0",
+       "outward_after": "3",
+       "peer_reads": "-3"
+      },
+      {
+       "seam": [
+        66,
+        1
+       ],
+       "stocks_before": [
+        4,
+        4
+       ],
+       "stocks_after": [
+        4,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "-3",
+       "outward_after": "-3",
+       "peer_reads": "3"
+      },
+      {
+       "seam": [
+        1,
+        3
+       ],
+       "stocks_before": [
+        4,
+        5
+       ],
+       "stocks_after": [
+        5,
+        4
+       ],
+       "charge_entering_first_thirds": -3,
+       "outward_before": "0",
+       "outward_after": "-3",
+       "peer_reads": "3"
+      },
+      {
+       "seam": [
+        3,
+        0
+       ],
+       "stocks_before": [
+        4,
+        0
+       ],
+       "stocks_after": [
+        0,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "-3",
+       "outward_after": "-3",
+       "peer_reads": "3"
+      },
+      {
+       "seam": [
+        0,
+        64
+       ],
+       "stocks_before": [
+        4,
+        0
+       ],
+       "stocks_after": [
+        0,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "-3",
+       "outward_after": "-3",
+       "peer_reads": "3"
+      }
+     ]
+    },
+    {
+     "clock_word": 1,
+     "owners_with_changed_stock": [],
+     "seam_changes_thirds": [
+      [
+       0,
+       3,
+       "3"
+      ],
+      [
+       0,
+       64,
+       "-3"
+      ],
+      [
+       1,
+       3,
+       "-3"
+      ],
+      [
+       1,
+       66,
+       "3"
+      ],
+      [
+       64,
+       67,
+       "-3"
+      ],
+      [
+       66,
+       67,
+       "3"
+      ]
+     ],
+     "electric_work": "4",
+     "ledger": [
+      {
+       "seam": [
+        64,
+        67
+       ],
+       "stocks_before": [
+        4,
+        5
+       ],
+       "stocks_after": [
+        5,
+        4
+       ],
+       "charge_entering_first_thirds": -3,
+       "outward_before": "0",
+       "outward_after": "-3",
+       "peer_reads": "3"
+      },
+      {
+       "seam": [
+        64,
+        0
+       ],
+       "stocks_before": [
+        5,
+        0
+       ],
+       "stocks_after": [
+        0,
+        5
+       ],
+       "charge_entering_first_thirds": 3,
+       "outward_before": "0",
+       "outward_after": "3",
+       "peer_reads": "-3"
+      },
+      {
+       "seam": [
+        0,
+        3
+       ],
+       "stocks_before": [
+        5,
+        0
+       ],
+       "stocks_after": [
+        0,
+        5
+       ],
+       "charge_entering_first_thirds": 3,
+       "outward_before": "0",
+       "outward_after": "3",
+       "peer_reads": "-3"
+      },
+      {
+       "seam": [
+        3,
+        1
+       ],
+       "stocks_before": [
+        5,
+        4
+       ],
+       "stocks_after": [
+        4,
+        5
+       ],
+       "charge_entering_first_thirds": 3,
+       "outward_before": "0",
+       "outward_after": "3",
+       "peer_reads": "-3"
+      },
+      {
+       "seam": [
+        1,
+        66
+       ],
+       "stocks_before": [
+        5,
+        5
+       ],
+       "stocks_after": [
+        5,
+        5
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "3",
+       "outward_after": "3",
+       "peer_reads": "-3"
+      },
+      {
+       "seam": [
+        66,
+        67
+       ],
+       "stocks_before": [
+        5,
+        4
+       ],
+       "stocks_after": [
+        4,
+        5
+       ],
+       "charge_entering_first_thirds": 3,
+       "outward_before": "0",
+       "outward_after": "3",
+       "peer_reads": "-3"
+      },
+      {
+       "seam": [
+        66,
+        1
+       ],
+       "stocks_before": [
+        4,
+        5
+       ],
+       "stocks_after": [
+        5,
+        4
+       ],
+       "charge_entering_first_thirds": -3,
+       "outward_before": "-3",
+       "outward_after": "-6",
+       "peer_reads": "6"
+      },
+      {
+       "seam": [
+        1,
+        3
+       ],
+       "stocks_before": [
+        4,
+        4
+       ],
+       "stocks_after": [
+        4,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "-3",
+       "outward_after": "-3",
+       "peer_reads": "3"
+      },
+      {
+       "seam": [
+        3,
+        0
+       ],
+       "stocks_before": [
+        4,
+        0
+       ],
+       "stocks_after": [
+        0,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "-3",
+       "outward_after": "-3",
+       "peer_reads": "3"
+      },
+      {
+       "seam": [
+        0,
+        64
+       ],
+       "stocks_before": [
+        4,
+        0
+       ],
+       "stocks_after": [
+        0,
+        4
+       ],
+       "charge_entering_first_thirds": 0,
+       "outward_before": "-3",
+       "outward_after": "-3",
+       "peer_reads": "3"
+      }
+     ]
+    }
+   ],
+   "mounts": [
+    {
+     "owner": 1,
+     "peer": 66,
+     "orientation": "double_to_vacancy",
+     "transported": [
+      [
+       5,
+       4,
+       "3"
+      ],
+      [
+       4,
+       5,
+       "6"
+      ]
+     ],
+     "bay_code": [
+      [
+       5,
+       4,
+       "3"
+      ],
+      [
+       4,
+       5,
+       "6"
+      ]
+     ],
+     "outward_link_thirds": 3
+    },
+    {
+     "owner": 66,
+     "peer": 1,
+     "orientation": "vacancy_to_double",
+     "transported": [
+      [
+       4,
+       5,
+       "-3"
+      ],
+      [
+       5,
+       4,
+       "-6"
+      ]
+     ],
+     "bay_code": [
+      [
+       4,
+       5,
+       "-3"
+      ],
+      [
+       5,
+       4,
+       "-6"
+      ]
+     ],
+     "outward_link_thirds": -3
+    }
+   ]
+  }
+ ],
+ "declared_face_steps": {
+  "step": "1/3",
+  "chart": "seeded Level 2 chart of observer 0, faces joined across gateways that are no seams, area the corner count over six",
+  "change_of_owner_1_reading_toward_66": {
+   "clock_face_plus": [
+    "1",
+    "2/7",
+    "-2378/3969",
+    "-28647203/28755405",
+    "-80498346248/124999745535",
+    "1440989748236987/10505228614252470",
+    "260051666093780538799/359692024266261737820",
+    "5468705634700590648035180289007/7945603826439274737885070111800",
+    "20205125258764689014855992969094986031/162517169801724218760505407545998591650"
+   ],
+   "other_face_plus": [
+    "0",
+    "-1/9",
+    "-113/567",
+    "-22742/178605",
+    "64162981/621116748",
+    "401271132182/1208330873505",
+    "2608627231911880225201/7117880678958446563320",
+    "109117920536205619212683185169/727935754285585729091955181050",
+    "-84183520416419983070391906156633829967/476447851841079697235767405973362330800"
+   ]
+  },
+  "bay_refuses_link_two_sevenths": true
+ },
+ "census": {
+  "shot": 0,
+  "spheres": [
+   {
+    "level": 1,
+    "owners": 80,
+    "births": 3,
+    "births_with_a_face": 2,
+    "birth_faces_by_size": {
+     "5": 1,
+     "6": 1
+    },
+    "returns": 5,
+    "unequal_charges": 3,
+    "mount_checks": 10,
+    "link_changes_thirds": [
+     -4,
+     0,
+     1
+    ],
+    "distinct_faces": 2,
+    "rows_sha256": "0babc1bd3daaaf0663cbb46507db74d7f912d96283e8654ec650209b50572c35"
+   },
+   {
+    "level": 2,
+    "owners": 320,
+    "births": 20,
+    "births_with_a_face": 16,
+    "birth_faces_by_size": {
+     "6": 21
+    },
+    "returns": 63,
+    "unequal_charges": 39,
+    "mount_checks": 126,
+    "link_changes_thirds": [
+     -4,
+     -3,
+     -1,
+     0,
+     1,
+     3,
+     4
+    ],
+    "distinct_faces": 18,
+    "rows_sha256": "3335c39818f7280e449a22d617ebd1b77423e0fdfd60a78004f482609285851b"
+   },
+   {
+    "level": 3,
+    "owners": 1280,
+    "births": 61,
+    "births_with_a_face": 44,
+    "birth_faces_by_size": {
+     "5": 2,
+     "6": 54
+    },
+    "returns": 166,
+    "unequal_charges": 102,
+    "mount_checks": 332,
+    "link_changes_thirds": [
+     -4,
+     -3,
+     -1,
+     0,
+     1,
+     3,
+     4
+    ],
+    "distinct_faces": 55,
+    "rows_sha256": "3dcc942e2191ef83a313163d288eedb1fbaa74c2a8c7abfe910c83f13d82fad3"
+   },
+   {
+    "level": 4,
+    "owners": 5120,
+    "births": 218,
+    "births_with_a_face": 181,
+    "birth_faces_by_size": {
+     "5": 3,
+     "6": 243
+    },
+    "returns": 735,
+    "unequal_charges": 481,
+    "mount_checks": 1470,
+    "link_changes_thirds": [
+     -4,
+     -3,
+     -1,
+     0,
+     1,
+     3,
+     4
+    ],
+    "distinct_faces": 237,
+    "rows_sha256": "718ac017e7e54ba93aae069710f9173b8fcd70d6be3cabd100ed7d881975303b"
+   }
+  ]
+ }
+}
