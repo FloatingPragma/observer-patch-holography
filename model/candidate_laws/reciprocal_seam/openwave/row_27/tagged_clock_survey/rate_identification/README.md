@@ -38,7 +38,7 @@ For any source arm write $z_f=\cos(60\omega_f)$. The $k$th row of the probabilit
 
 On the fourteen stationary sharp-input classes, the recovered probabilities suffice to weigh the source before its sharp measurement. On the full thirty-word stationary sector, even and odd parity mixtures can have identical unmodified flux populations and different energies. Use the existing three calibrated pre-read contact interventions on separate copies. Each gives its own flux populations through this same exterior stock instrument, so composing the invertible clock map with the three previously verified simultaneous energy-score equations weighs **every stationary preparation in that sector**, before the readout operations. Stationarity and the fixed word sector are essential. Fourteen dwells per contact setting are sufficient; no minimum is claimed for the unrestricted choice of dwell actions. The three-intervention minimum on this mark follows from the earlier exclusion of every pair even with perfect flux populations. [Three-contact theorem and passive control](../../../row_26/tagged_mass_response/remote_calorimeter/README.md)
 
-| Source comparison | Original energy difference | Clock estimate | Simultaneous 99% interval |
+| Source pair | Original energy difference | Clock estimate | Simultaneous 99% interval |
 |---|---:|---:|---:|
 | First matched variance | 0.02064637 | 0.02073944 | [0.0183523, 0.0231266] |
 | Independent matched variance | 0.01128395 | 0.01118456 | [0.0087974, 0.0135717] |
