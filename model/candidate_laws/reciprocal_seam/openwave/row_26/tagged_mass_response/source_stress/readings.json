@@ -1,0 +1,753 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r3000",
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "camera_sha256": "b2d6d94ff0977a06fd3d8d98edcb7b556595cbf7df7ab94b8fb0419928173de4",
+  "charged_owner": 1597149962,
+  "source_pair": [
+    1597149965,
+    1597149967
+  ],
+  "sharp_source_words": [
+    {
+      "neutral_owner": 1597149967,
+      "owners_colour1_colour2_colour3_neutral_lower": [
+        1597149957,
+        1597149959,
+        1597149956,
+        1597149967,
+        1597149962
+      ]
+    },
+    {
+      "neutral_owner": 1597149965,
+      "owners_colour1_colour2_colour3_neutral_lower": [
+        1597149957,
+        1597149959,
+        1597149956,
+        1597149965,
+        1597149962
+      ]
+    },
+    {
+      "neutral_owner": 1597149964,
+      "owners_colour1_colour2_colour3_neutral_lower": [
+        1597149957,
+        1597149959,
+        1597149956,
+        1597149964,
+        1597149962
+      ]
+    },
+    {
+      "neutral_owner": 1597149966,
+      "owners_colour1_colour2_colour3_neutral_lower": [
+        1597149957,
+        1597149959,
+        1597149956,
+        1597149966,
+        1597149962
+      ]
+    }
+  ],
+  "energy_order_neutral_owners": [
+    1597149967,
+    1597149965,
+    1597149964,
+    1597149966
+  ],
+  "budget_units": "native contact action generator, electric at unit gain",
+  "complete_energy_matrix": [
+    [
+      "1571/18",
+      "-1/2",
+      "-1/2",
+      "-1/2"
+    ],
+    [
+      "-1/2",
+      "977/18",
+      "0",
+      "0"
+    ],
+    [
+      "-1/2",
+      "0",
+      "1571/18",
+      "0"
+    ],
+    [
+      "-1/2",
+      "0",
+      "0",
+      "1571/18"
+    ]
+  ],
+  "compared_bonds": [
+    {
+      "owners": [
+        1597149953,
+        1597149964
+      ],
+      "load": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "odd": [
+        "0",
+        "0",
+        "1/2",
+        "0"
+      ],
+      "electric": "0",
+      "interferes": []
+    },
+    {
+      "owners": [
+        1597149954,
+        1597149966
+      ],
+      "load": [
+        0,
+        0,
+        0,
+        8
+      ],
+      "odd": [
+        "0",
+        "0",
+        "0",
+        "1/2"
+      ],
+      "electric": "0",
+      "interferes": []
+    },
+    {
+      "owners": [
+        1597149956,
+        1597149959
+      ],
+      "load": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "odd": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "electric": "1/18",
+      "interferes": []
+    },
+    {
+      "owners": [
+        1597149956,
+        1597150000
+      ],
+      "load": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "odd": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "electric": "0",
+      "interferes": []
+    },
+    {
+      "owners": [
+        1597149957,
+        1597149959
+      ],
+      "load": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "odd": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "electric": "2/9",
+      "interferes": []
+    },
+    {
+      "owners": [
+        1597149957,
+        1597149965
+      ],
+      "load": [
+        8,
+        0,
+        8,
+        8
+      ],
+      "odd": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "electric": "1/2",
+      "interferes": []
+    },
+    {
+      "owners": [
+        1597149957,
+        1597150002
+      ],
+      "load": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "odd": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "electric": "0",
+      "interferes": []
+    },
+    {
+      "owners": [
+        1597149958,
+        1597149959
+      ],
+      "load": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "odd": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "electric": "0",
+      "interferes": []
+    },
+    {
+      "owners": [
+        1597149958,
+        1597149964
+      ],
+      "load": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "odd": [
+        "0",
+        "0",
+        "1/2",
+        "0"
+      ],
+      "electric": "0",
+      "interferes": []
+    },
+    {
+      "owners": [
+        1597149961,
+        1597149966
+      ],
+      "load": [
+        0,
+        0,
+        0,
+        8
+      ],
+      "odd": [
+        "0",
+        "0",
+        "0",
+        "1/2"
+      ],
+      "electric": "0",
+      "interferes": []
+    },
+    {
+      "owners": [
+        1597149962,
+        1597149963
+      ],
+      "load": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "odd": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "electric": "0",
+      "interferes": []
+    },
+    {
+      "owners": [
+        1597149962,
+        1597149965
+      ],
+      "load": [
+        8,
+        0,
+        8,
+        8
+      ],
+      "odd": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "electric": "1/2",
+      "interferes": []
+    },
+    {
+      "owners": [
+        1597149962,
+        1597150009
+      ],
+      "load": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "odd": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "electric": "0",
+      "interferes": []
+    },
+    {
+      "owners": [
+        1597149964,
+        1597149967
+      ],
+      "load": [
+        8,
+        0,
+        8,
+        0
+      ],
+      "odd": [
+        "1/2",
+        "0",
+        "1/2",
+        "0"
+      ],
+      "electric": "0",
+      "interferes": [
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "owners": [
+        1597149965,
+        1597149967
+      ],
+      "load": [
+        8,
+        8,
+        0,
+        0
+      ],
+      "odd": [
+        "1/2",
+        "1/2",
+        "0",
+        "0"
+      ],
+      "electric": "0",
+      "interferes": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "owners": [
+        1597149966,
+        1597149967
+      ],
+      "load": [
+        8,
+        0,
+        0,
+        8
+      ],
+      "odd": [
+        "1/2",
+        "0",
+        "0",
+        "1/2"
+      ],
+      "electric": "0",
+      "interferes": [
+        [
+          0,
+          3
+        ]
+      ]
+    }
+  ],
+  "exposure": "1/512",
+  "copies_per_phase": 68719476736,
+  "seed": 2026120903,
+  "simultaneous_99_count_radius": 7.525317803558564e-06,
+  "coherent_controls": [
+    {
+      "neutral_owners": [
+        1597149967,
+        1597149965
+      ],
+      "even_minus_odd_work": "-1",
+      "sharp_total_variation": "0",
+      "native_full_release": {
+        "receiver": 1597149965,
+        "counts_plus_i_minus_i": [
+          34426818435,
+          34292545300
+        ],
+        "forecast_plus_i_minus_i": [
+          0.50097487792,
+          0.499023109991
+        ],
+        "probability_approximation_bound": 1.8935e-07,
+        "release_slope_bias_bound": 0.000967114,
+        "energy_contrast_simultaneous_99": [
+          -1.00928,
+          -0.99154
+        ]
+      }
+    },
+    {
+      "neutral_owners": [
+        1597149967,
+        1597149964
+      ],
+      "even_minus_odd_work": "-1",
+      "sharp_total_variation": "0",
+      "native_full_release": {
+        "receiver": 1597149964,
+        "counts_plus_i_minus_i": [
+          34426867302,
+          34292512117
+        ],
+        "forecast_plus_i_minus_i": [
+          0.500975563813,
+          0.499022442994
+        ],
+        "probability_approximation_bound": 2.02339e-07,
+        "release_slope_bias_bound": 0.002180137,
+        "energy_contrast_simultaneous_99": [
+          -1.01112,
+          -0.99093
+        ]
+      }
+    },
+    {
+      "neutral_owners": [
+        1597149967,
+        1597149966
+      ],
+      "even_minus_odd_work": "-1",
+      "sharp_total_variation": "0",
+      "native_full_release": {
+        "receiver": 1597149966,
+        "counts_plus_i_minus_i": [
+          34426858569,
+          34292441921
+        ],
+        "forecast_plus_i_minus_i": [
+          0.500975563535,
+          0.499022442716
+        ],
+        "probability_approximation_bound": 2.26579e-07,
+        "release_slope_bias_bound": 0.002204963,
+        "energy_contrast_simultaneous_99": [
+          -1.01163,
+          -0.99133
+        ]
+      }
+    },
+    {
+      "neutral_owners": [
+        1597149965,
+        1597149964
+      ],
+      "even_minus_odd_work": "0",
+      "sharp_total_variation": "0",
+      "native_full_release": {
+        "receiver": 1597149964,
+        "counts_plus_i_minus_i": [
+          34359496644,
+          34359631132
+        ],
+        "forecast_plus_i_minus_i": [
+          0.499998516322,
+          0.499998536811
+        ],
+        "probability_approximation_bound": 1.65616e-07,
+        "release_slope_bias_bound": 0.000189623,
+        "energy_contrast_simultaneous_99": [
+          -0.00707,
+          0.00907
+        ]
+      }
+    },
+    {
+      "neutral_owners": [
+        1597149965,
+        1597149966
+      ],
+      "even_minus_odd_work": "0",
+      "sharp_total_variation": "0",
+      "native_full_release": {
+        "receiver": 1597149966,
+        "counts_plus_i_minus_i": [
+          34359678778,
+          34359448913
+        ],
+        "forecast_plus_i_minus_i": [
+          0.499998516045,
+          0.499998536534
+        ],
+        "probability_approximation_bound": 1.89857e-07,
+        "release_slope_bias_bound": 0.000214446,
+        "energy_contrast_simultaneous_99": [
+          -0.00983,
+          0.00641
+        ]
+      }
+    },
+    {
+      "neutral_owners": [
+        1597149964,
+        1597149966
+      ],
+      "even_minus_odd_work": "0",
+      "sharp_total_variation": "0",
+      "native_full_release": {
+        "receiver": 1597149966,
+        "counts_plus_i_minus_i": [
+          34359837869,
+          34359683914
+        ],
+        "forecast_plus_i_minus_i": [
+          0.499998526284,
+          0.499998526294
+        ],
+        "probability_approximation_bound": 2.02845e-07,
+        "release_slope_bias_bound": 0.000238241,
+        "energy_contrast_simultaneous_99": [
+          -0.0093,
+          0.00701
+        ]
+      }
+    }
+  ],
+  "uniform_blank_probabilities": [
+    "1/4",
+    "1/4",
+    "1/4",
+    "1/4"
+  ],
+  "any_full_support_sharp_reference_parity_entropy_slopes": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "best_diagonal_modular_reader_operator_error_per_abs_beta": "sqrt(3)/2",
+  "phase_sensitive_reference": {
+    "reference": "half uniform four-position mixture, half uniformly chosen even parity on one star bond",
+    "sharp_counts": [
+      100664604,
+      55924776,
+      55922893,
+      55923183
+    ],
+    "shots_per_reference_basis": 268435456,
+    "comparisons": [
+      {
+        "neutral_owners": [
+          1597149967,
+          1597149965
+        ],
+        "counts": {
+          "real": [
+            100657352,
+            55923459,
+            111854645
+          ],
+          "quadrature": [
+            78295068,
+            78295990,
+            111844398
+          ]
+        },
+        "exact_entropy_slope": -0.649641492065,
+        "finite_entropy_secant": -0.649308084435,
+        "entropy_slope_simultaneous_99": [
+          -0.66024,
+          -0.63884
+        ]
+      },
+      {
+        "neutral_owners": [
+          1597149967,
+          1597149964
+        ],
+        "counts": {
+          "real": [
+            100661792,
+            55927830,
+            111845834
+          ],
+          "quadrature": [
+            78305367,
+            78283922,
+            111846167
+          ]
+        },
+        "exact_entropy_slope": -0.649641492065,
+        "finite_entropy_secant": -0.649308084434,
+        "entropy_slope_simultaneous_99": [
+          -0.66028,
+          -0.63888
+        ]
+      },
+      {
+        "neutral_owners": [
+          1597149967,
+          1597149966
+        ],
+        "counts": {
+          "real": [
+            100666791,
+            55931130,
+            111837535
+          ],
+          "quadrature": [
+            78289967,
+            78289682,
+            111855807
+          ]
+        },
+        "exact_entropy_slope": -0.649641492065,
+        "finite_entropy_secant": -0.649308084434,
+        "entropy_slope_simultaneous_99": [
+          -0.66026,
+          -0.63887
+        ]
+      },
+      {
+        "neutral_owners": [
+          1597149965,
+          1597149964
+        ],
+        "counts": {
+          "real": [
+            55918846,
+            55925350,
+            156591260
+          ],
+          "quadrature": [
+            55930600,
+            55914090,
+            156590766
+          ]
+        },
+        "exact_entropy_slope": 0.124003251822,
+        "finite_entropy_secant": 0.123901113657,
+        "entropy_slope_simultaneous_99": [
+          0.1134,
+          0.13479
+        ]
+      },
+      {
+        "neutral_owners": [
+          1597149965,
+          1597149966
+        ],
+        "counts": {
+          "real": [
+            55933923,
+            55926990,
+            156574543
+          ],
+          "quadrature": [
+            55922791,
+            55931700,
+            156580965
+          ]
+        },
+        "exact_entropy_slope": 0.124003251822,
+        "finite_entropy_secant": 0.123901113656,
+        "entropy_slope_simultaneous_99": [
+          0.11315,
+          0.13454
+        ]
+      },
+      {
+        "neutral_owners": [
+          1597149964,
+          1597149966
+        ],
+        "counts": {
+          "real": [
+            55923494,
+            55927548,
+            156584414
+          ],
+          "quadrature": [
+            55932589,
+            55909597,
+            156593270
+          ]
+        },
+        "exact_entropy_slope": 0.124003251822,
+        "finite_entropy_secant": 0.123901113656,
+        "entropy_slope_simultaneous_99": [
+          0.11336,
+          0.13475
+        ]
+      }
+    ],
+    "min_eigenvalue_lower_99": 0.124345,
+    "mixing_fraction": "1/4096",
+    "finite_entropy_secant_error_bound": 0.003907203907203907
+  }
+}

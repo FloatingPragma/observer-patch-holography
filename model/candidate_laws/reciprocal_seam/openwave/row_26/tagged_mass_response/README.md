@@ -75,6 +75,18 @@ There is a precise missing antecedent. The finite static mass-flux implication t
 
 A geometric control preserves every enrolled clock interval, light endpoint and causal comparison while changing the local Einstein curvature. A boundary-area reading at the same independently fixed proper volume distinguishes the alternatives. [Fixed-volume calculation and the regional Einstein premise](FIXED_VOLUME.md)
 
+## Three tests of the source-to-curvature implication
+
+| Question | Result | Domain |
+|---|---|---|
+| Can observers compare areas at fixed proper volume? | One inner area standard, reciprocal clock spacings, oblique bearings and radial echoes distinguish three source arms at the same annular volume. On the tagged electric aperture, the three-station echo times are 4, 4 and 6 local marks and the delayed marks transfer at unit rate in both source arms. | The annular reconstruction uses the static spherical dust comparison. The native echo triangle still needs a proper-distance and transverse-area calibration. [Annular survey](annular_survey/README.md) · [Native clocks and proper-ball controls](proper_ball/README.md) |
+| Does a regional entropy reading weigh the same local work? | Yes on one isolated two-level booking of the surveyed 52–40 seam. A reference prepared from the low-electric-work opening gives δS = β δ⟨H⟩ for every variation there, with β ≈ 0.860818 in inverse contact units. On the four-placement charged-birth interface, sharp counts miss three one-unit exchange contrasts. | The two-level reference and its reverse preparation predict different entropy slopes. The same preparation procedure on the 248–251 outlet gives β ≈ 0.110883, while its echo clock transfers at unit rate. A regional vacuum and the conversion from local contact work to proper stress still require independent calibration. [Regional comparison](source_stress/README.md) |
+| Can other observers weigh the source and detect the predicted tide? | Positive-charge bystanders recover a withheld −8.25-unit material change and predict two negative-charge counts. A central clock and two released reflectors would record expansion, constant separation or contraction in the three previously indistinguishable conformal geometries. | The native material readings identify the source. A freely falling reflector and calibrated radar range on the same source remain to be demonstrated. [Bystanders, reflectors and bounds](tidal_probe/README.md) |
+
+For a single projection the bound follows from the exact identity $b+\eta d-z=\eta C_\ell(G_{uu}-\Lambda)-(2\pi C_\ell)T_{uu}$. Here $b$ compares entropy and stress, $d$ compares area and curvature, and $z$ measures departure from generalized-entropy stationarity. All three refer to the same ball, reference and variations.
+
+A source observer need not resolve a tiny gravitational pull directly. On a common source ball a calibrated fixed-volume area variation, an independent regional stress/entropy comparison and generalized-entropy stationarity enter the finite Einstein bound. Each projected conclusion follows to the accuracy of those three comparisons. Combining the dust area with the charged birth's energy would compare different observers on different constructions. OW-26 and OW-27 remain open on Reciprocal Seam. [Finite regional bound](../../../../../../Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean)
+
 With the registered release mounted and the Collider checkout alongside RER, run from the research root:
 
 ```sh
