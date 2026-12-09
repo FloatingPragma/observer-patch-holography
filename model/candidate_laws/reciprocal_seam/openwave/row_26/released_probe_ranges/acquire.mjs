@@ -293,10 +293,12 @@ function completeSecond(packet) {
   return chains.map(a => chains.map(b => -(dot(a[0], b[2]) - 2 * dot(a[1], b[1]) + dot(a[2], b[0])) / 2));
 }
 const completeRelease = Object.fromEntries(PACKETS.map(packet => [packet, completeSecond(packet)]));
-function apparatus(name, guide, live, expected, {gain = 8, planted = null} = {}) {
+// A planted term adds an energy `planted[m]` for an upper single at station m, counted only while an upper
+// single sits at the home `gate` when a gate is given.
+function apparatus(name, guide, live, expected, {gain = 8, planted = null, gate = null} = {}) {
   const starts = OPENING.flatMap(word => guide.slice(0, 4).map(u => place(word, u)));
   const {words, index, diagonal, exchanges, digest} = closure(starts, live, expected, gain);
-  const twice = diagonal.map((d, n) => d + (planted
+  const twice = diagonal.map((d, n) => d + (planted && (gate === null || stockAt(words[n], gate) === 4)
     ? 2 * guide.reduce((sum, u, m) => sum + (stockAt(words[n], u) === 4 ? planted[m] : 0), 0) : 0));
   const electric = words.map(fluxSquares);
   const pattern = words.map(w => guide.reduce((mask, u, m) => mask | (stockAt(w, u) === 4 ? 1 << m : 0), 0));
@@ -373,19 +375,26 @@ const LIVE = {
   shutter: LINE.bonds,
   mirror: [MIRROR_LINE.bridge, ...MIRROR_LINE.bonds],
 };
-// Planted control: an on-site term on the guide stations whose step from station j to j+1 is 35/(2 j^2).
+// Two terms that the controller inserts on the held booking, both outside the declared form. The station check is
+// an on-site energy of an upper single on the guide stations, the same for every source word, whose step from
+// station j to j+1 is 35/(2 j^2). The planted tail takes the steps from station 2 on and counts them only while an
+// upper single sits at the contact home: a coupling of the contact home to stations beyond its contact. With the
+// contact coefficient of the first release it gives the standard step the leading coefficients 35/2, 35/8 and 35/18.
 const PLANTED_STEP = 35 / 2;
-const plantedPotential = GUIDE.map((_, m) => Array.from({length: m}, (__, j) => PLANTED_STEP / (j + 1) ** 2).reduce((a, b) => a + b, 0));
+const PLANTED = {station_check: {first: 1, gate: null}, planted_tail: {first: 2, gate: CONTACT}};
+const potential = first => GUIDE.map((_, m) => Array.from({length: m}, (__, j) => (j + 1 < first ? 0 : PLANTED_STEP / (j + 1) ** 2))
+  .reduce((a, b) => a + b, 0));
 const benches = {
   held: apparatus('held', GUIDE, LIVE.held, 33),
   released: apparatus('released', GUIDE, LIVE.released, 660),
   shutter: apparatus('shutter', GUIDE, LIVE.shutter, 20),
   mirror: apparatus('mirror', MIRROR_GUIDE, LIVE.mirror, 33),
   half_load: apparatus('half_load', GUIDE, LIVE.held, 33, {gain: 4}),
-  planted: apparatus('planted', GUIDE, LIVE.held, 33, {planted: plantedPotential}),
+  ...Object.fromEntries(Object.entries(PLANTED).map(([name, {first, gate}]) =>
+    [name, apparatus(name, GUIDE, LIVE.held, 33, {planted: potential(first), gate})])),
 };
 // The neutral stock writes no flux: on the held source every word keeps the electric reading 23/18.
-for (const name of ['held', 'shutter', 'mirror', 'half_load', 'planted']) assert.deepEqual(benches[name].electric, [23, 23]);
+for (const name of ['held', 'shutter', 'mirror', 'half_load', ...Object.keys(PLANTED)]) assert.deepEqual(benches[name].electric, [23, 23]);
 
 const ACTIONS = ['1/32', '1/16', '1/8', '1/4', '1/2', '1'];
 const transcripts = {};
@@ -486,7 +495,9 @@ const sourceMap = {
   },
   complete_release_second_derivative: completeRelease,
   placement_work_twice: Object.fromEntries(GUIDE.slice(0, 3).map(u => [u, OPENING.map(word => workTwice(word, u))])),
-  planted_step: PLANTED_STEP, planted_potential: plantedPotential.map(fixed),
+  planted_step: PLANTED_STEP,
+  planted: Object.fromEntries(Object.entries(PLANTED).map(([name, {first, gate}]) =>
+    [name, {first_step: first, gate, potential: potential(first).map(fixed)}])),
   benches: Object.fromEntries(Object.entries(benches).map(([name, b]) => [name, {
     guide: b.guide, live: b.live, load_gain: b.gain, words: b.size, columns_sha256: b.digest, electric_thirds_squared: b.electric,
   }])),
