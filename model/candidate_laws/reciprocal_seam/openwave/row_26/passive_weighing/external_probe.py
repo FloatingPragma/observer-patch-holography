@@ -223,16 +223,30 @@ def clock_interval(count, halfwidth, shots=SHOTS, *, open_booking, shutter_booki
     """Invert the shuttered guide on its commissioned first swing, 0 <= t <= 3."""
     if open_booking != shutter_booking or not CLOCK_RANGE[0] <= open_booking <= CLOCK_RANGE[1]:
         raise ValueError("Clock transfer requires matched bookings on the commissioned first swing")
+    if type(shots) is not int or shots <= 0 or type(count) is not int or not 0 <= count <= shots or halfwidth < 0:
+        raise ValueError("The shutter needs a complete binary bank and a nonnegative allowance")
+
     def clock(t):
         # Alternating Taylor enclosure for (1-cos(t))/2 on this branch.
         center = sum((-1)**(j+1)*t**(2*j)/factorial(2*j) for j in range(1,13))/2
         return center, center+t**26/(2*factorial(26))
+    observed = Q(count, shots)
+    lower_target, upper_target = observed - halfwidth, observed + halfwidth
+    start, end = map(Q, CLOCK_RANGE)
+    start_prob, end_prob = clock(start), clock(end)
+    if upper_target < start_prob[0] or lower_target > end_prob[1]:
+        raise ValueError("The reference hand left its monotone aperture")
+
     result = []
-    for lower in (True, False):
-        target = Q(count, shots)+(-halfwidth if lower else halfwidth)
+    for lower, target in ((True, lower_target), (False, upper_target)):
+        # The commissioned interval also constrains the inverse confidence set.
+        if lower and target <= start_prob[1]:
+            result.append(start)
+            continue
+        if not lower and target >= end_prob[0]:
+            result.append(end)
+            continue
         lo, hi = (t*10**6 for t in CLOCK_RANGE)
-        if not clock(Q(CLOCK_RANGE[0]))[1] < target < clock(Q(CLOCK_RANGE[1]))[0]:
-            raise ValueError("The reference hand left its monotone aperture")
         while hi-lo>1:
             mid = (lo+hi)//2
             bounds = clock(Q(mid, 10**6))

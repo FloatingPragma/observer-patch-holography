@@ -22,6 +22,20 @@ class PassiveWeighingTest(unittest.TestCase):
             with self.subTest(opened=opened, shuttered=shuttered), self.assertRaisesRegex(ValueError, "bookings"):
                 external_probe.clock_interval(hits, width, shots, open_booking=opened, shutter_booking=shuttered)
 
+    def test_clock_intervals_cover_both_ends_of_the_first_swing(self):
+        shots, width = 10**6, Q(1, 10**4)
+        for time in (0, 3):
+            hits = round(shots * math.sin(time / 2)**2)
+            lo, hi = external_probe.clock_interval(hits, width, shots, open_booking=time, shutter_booking=time)
+            self.assertLessEqual(lo, time)
+            self.assertLessEqual(time, hi)
+            self.assertLessEqual(0, lo)
+            self.assertLessEqual(hi, 3)
+        with self.assertRaisesRegex(ValueError, "aperture"):
+            external_probe.clock_interval(shots, width, shots, open_booking=3, shutter_booking=3)
+        with self.assertRaisesRegex(ValueError, "binary bank"):
+            external_probe.clock_interval(-1, width, shots, open_booking=0, shutter_booking=0)
+
     def test_local_parity_reader_and_held_meter(self):
         source = json.loads(passive.SOURCE.read_bytes())
         birth = source["neutral_basis"].index(1597149965)
