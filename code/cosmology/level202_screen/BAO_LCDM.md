@@ -50,3 +50,18 @@ Conversely the average of the three observed rates fixes a dimensional scale, yi
 The interval includes 55.27 km/s/Mpc for the conditional Level 202 screen and the Planck flat-model benchmark near 55.8. It excludes the adjacent screen levels on the same calibration. BAO and age data entered the selection of Level 202, so this is a retrospective check. The astronomical measurements show which observations the candidate law would have to predict. They supply no evidence that the finite area accessible to a Reciprocal Seam observer is a physical horizon, or that OPH outperforms ΛCDM on these data.
 
 For the first galaxy age window the source prints a D4000 slope of −0.426 in §3.3 and −0.462 in Figure 5. The replay uses the plotted fit. Multiplying each published rate by $(1+z)$ and its absolute fitted slope recovers the common calibration to rounding in all three windows. [Loubser et al., §3.3 and Figure 5](https://arxiv.org/html/2511.02730v1#S3.SS3)
+
+## What do the radial distances predict if the Planck parameters are free?
+
+Take the two endpoint radial acoustic readings at redshifts 0.510 and 2.330. Can they predict the four readings in between? Write $R=D_H/r_d$ and $x=(1+z)^3$. In a flat pressureless-matter plus constant-vacuum background, $R^{-2}=a+bx$, with $a=(H_\Lambda r_d/c)^2$ and $b\ge0$. For a redshift between the endpoints, interpolate the two measured inverse squares linearly in $x$, then take the inverse square root. This comparison supplies neither a matter fraction, a Hubble constant nor a sound horizon. It assumes the common comoving ruler and the usual radial distance relation used to extract the survey distances. The data were public before the test was designed. [DESI DR2 distance release](https://arxiv.org/abs/2503.14738) · [Input hashes, bounds and controls](runtime/radial_ruler.json)
+
+| Interior redshift | Predicted $D_H/r_d$ from endpoints | DESI $D_H/r_d$ |
+| ---: | ---: | ---: |
+| 0.706 | 19.58 | 19.46 |
+| 0.934 | 17.21 | 17.64 |
+| 1.321 | 13.92 | 14.18 |
+| 1.484 | 12.79 | 12.82 |
+
+Give the six original radial readings simultaneous Gaussian error bands using Bonferroni's inequality. Transform each positive band into two linear bounds on $a+bx$. Their common intersection is nonempty, so a single expansion history passes this 95% test at all six redshifts. Its projection gives **7,441–10,257 km/s** for $H_\Lambda r_d$, rounded outward. The projection has at least 95% coverage on the assumed branch and accommodates correlations among the bins. An injected 20% increase confined to the third bin of a synthetic affine history makes the intersection empty at the same experimental uncertainties. [Reproduce the calculation](radial_ruler.py)
+
+The distance data constrain a product. Any positive proposed vacuum rate can produce the same readings by taking $r_d=c\sqrt a/H_\Lambda$ and $\Omega_m=b/(a+b)$. This equality holds over the whole positive parameter family. The conditional Level 202 rate of 55.26745 km/s/Mpc turns the product into a **134.65–185.59 Mpc** acoustic ruler. Replacing the last pair with the overlapping improved forest analysis yields **136.94–178.51 Mpc**. These intervals are alternatives. An independently derived OPH ruler outside the applicable interval would challenge this combination of screen calibration and expansion law. Deciding between the mechanisms also requires a distinct prediction for an observer comparison. An exact choice of screen level alone cannot settle it. [Forest measurement](https://arxiv.org/abs/2607.27410) · [Level-selection and calibration history](LEVEL_CHECKS.md)

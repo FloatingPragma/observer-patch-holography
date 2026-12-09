@@ -218,3 +218,5 @@ stellar ages). The tests that can fail are a stationary shell whose surveyed are
 and lapse violate `A_s/A + q² = 1`, an evolving `w` (registered for the first DESI DR3 release) and a vacuum
 amplitude away from `Ω_Λ h² = 0.305449`, which stands 4.28 posterior standard deviations below the DESI DR2 BAO+CMB
 flat fit.
+
+Six radial acoustic distances also test the assumed late expansion without a Planck matter fraction or acoustic calibration. On the flat dust and constant-vacuum branch they bound the product of the vacuum expansion rate and ruler length to 7,441–10,257 km/s (conservative simultaneous 95% coverage). All four interior readings agree within the joint bands with the shape inferred from the two endpoints. A sound ruler derived from the candidate and the horizon identification are still needed for a dimensional prediction. [Endpoint test and assumptions](../../../../../code/cosmology/level202_screen/BAO_LCDM.md#what-do-the-radial-distances-predict-if-the-planck-parameters-are-free)

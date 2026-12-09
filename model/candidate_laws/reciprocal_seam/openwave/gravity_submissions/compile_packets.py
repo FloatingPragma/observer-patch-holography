@@ -64,6 +64,13 @@ def compile_row(row, commit, output):
             "gravity_submissions.radar_release.experiment",
             "gravity_submissions.receiver_ports.experiment --verify",
             "gravity_submissions.receiver_ports.reviewer",
+            "row_26.exterior_stock.experiment --verify",
+            "row_26.exterior_stock.reviewer",
+            "gravity_submissions.vacancy_direction.experiment --verify",
+            "gravity_submissions.vacancy_direction.reviewer",
+            "row_27.tagged_clock_survey.clocked_echo.experiment",
+            "row_27.tagged_clock_survey.clocked_echo.reviewer",
+            "gravity_submissions.areal_mass.experiment",
         ):
             replay_commands += f"  python -B -m model.candidate_laws.reciprocal_seam.openwave.{command}\n"
     if row == 27:
@@ -113,6 +120,7 @@ def compile_row(row, commit, output):
         "\nThe separate astronomical comparison uses the included DESI data and galaxy-clock "
         "summaries. Its bounds describe published sky observations. Run it with\n"
         "  python -B code/cosmology/level202_screen/ruler_free_vacuum.py\n"
+        "  python -B code/cosmology/level202_screen/radial_ruler.py --verify\n"
         "The independent level test holds Level 202 fixed and compares the discrete hierarchy "
         "with published late-time distance summaries. The included posterior quantiles suffice "
         "for its standard-library replay.\n"
