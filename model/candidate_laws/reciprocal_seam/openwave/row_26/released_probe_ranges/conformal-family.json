@@ -1,0 +1,63 @@
+{
+ "family": "g = (1 + alpha r^2 chi)^2 eta, chi = 1 near the central event",
+ "curvature_at_centre": {
+  "einstein_uu": "-12*alpha",
+  "einstein_xx": "8*alpha",
+  "ricci_uu": "6*alpha",
+  "ricci_scalar": "-36*alpha"
+ },
+ "null_cone": {
+  "null_directions_used": 10,
+  "independent_conditions": 9,
+  "free_parameters": 1
+ },
+ "einstein_fluid_reading": {
+  "pressure_over_energy_density": "-2/3",
+  "active_over_energy_density": "-1",
+  "isotropic_strain_exponent": "2"
+ },
+ "comparison_ball_radius": "1/4",
+ "members": {
+  "-1/16": {
+   "central_einstein_uu": "3/4",
+   "ricci_uu": "-3/8",
+   "area_at_matched_volume_over_flat": ["0.996853186012", "0.996853186013"],
+   "initial_inward_acceleration_at_radius": "-8/255",
+   "range_over_release_radius_at_central_clock": {
+    "1/4": "1.0039241123",
+    "1/2": "1.0157270019",
+    "1": "1.0633986189"
+   }
+  },
+  "0": {
+   "central_einstein_uu": "0",
+   "ricci_uu": "0",
+   "area_at_matched_volume_over_flat": ["1.000000000000", "1.000000000001"],
+   "initial_inward_acceleration_at_radius": "0",
+   "range_over_release_radius_at_central_clock": {
+    "1/4": "1.0000000000",
+    "1/2": "1.0000000000",
+    "1": "1.0000000000"
+   }
+  },
+  "1/16": {
+   "central_einstein_uu": "-3/4",
+   "ricci_uu": "3/8",
+   "area_at_matched_volume_over_flat": ["1.003103562554", "1.003103562555"],
+   "initial_inward_acceleration_at_radius": "8/257",
+   "range_over_release_radius_at_central_clock": {
+    "1/4": "0.9961114917",
+    "1/2": "0.9844764405",
+    "1": "0.9383913027"
+   }
+  }
+ },
+ "rate_per_unit_alpha_at_the_flat_member": {
+  "area_at_matched_volume": "4*R**2/5",
+  "range_to_released_body": "-t**2",
+  "separation_of_two_released_bodies": "-t**2",
+  "range_over_area": "-5*t**2/(4*R**2)"
+ },
+ "separation_follows_range_within": "1e-20",
+ "agrees_with_fixed_volume_receipt": true
+}

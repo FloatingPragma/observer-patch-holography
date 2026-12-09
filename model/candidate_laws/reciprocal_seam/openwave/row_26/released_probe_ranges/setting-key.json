@@ -1,0 +1,520 @@
+{
+ "salt": "f2217acd5de0427828300c25027eb4e9",
+ "basis": [
+  1597149967,
+  1597149964,
+  1597149965,
+  1597149966
+ ],
+ "contact_home": 1597149964,
+ "roles": {
+  "calibration": {
+   "packet": 1,
+   "action": "1/8"
+  },
+  "held_dwell": {
+   "packet": 1,
+   "action": "1/2"
+  },
+  "held_outer": {
+   "packet": 2,
+   "action": "1/8"
+  },
+  "held_outer_dwell": {
+   "packet": 2,
+   "action": "1/2"
+  }
+ },
+ "cohorts": {
+  "reference": {
+   "token": "b163d9590ceb",
+   "standard": "reference",
+   "mixture": [
+    {
+     "weight": "1",
+     "amplitudes": [
+      "1",
+      "0",
+      "0",
+      "0"
+     ]
+    }
+   ]
+  },
+  "contact_standard": {
+   "token": "ffb471a7f69d",
+   "standard": "contact",
+   "mixture": [
+    {
+     "weight": "1",
+     "amplitudes": [
+      "0",
+      "1",
+      "0",
+      "0"
+     ]
+    }
+   ]
+  },
+  "birth": {
+   "token": "2be42a8f9804",
+   "standard": null,
+   "mixture": [
+    {
+     "weight": "1",
+     "amplitudes": [
+      "0",
+      "0",
+      "1",
+      "0"
+     ]
+    }
+   ]
+  },
+  "mirror_side": {
+   "token": "330d2a6f4f53",
+   "standard": null,
+   "mixture": [
+    {
+     "weight": "1",
+     "amplitudes": [
+      "0",
+      "0",
+      "0",
+      "1"
+     ]
+    }
+   ]
+  },
+  "contact_side": {
+   "token": "3d6ba1d83fa6",
+   "standard": null,
+   "mixture": [
+    {
+     "weight": "1",
+     "amplitudes": [
+      "0",
+      "1",
+      "0",
+      "0"
+     ]
+    }
+   ]
+  },
+  "side_aligned": {
+   "token": "93bdaf6da5ba",
+   "standard": null,
+   "mixture": [
+    {
+     "weight": "1",
+     "amplitudes": [
+      "3/5",
+      "4/5",
+      "0",
+      "0"
+     ]
+    }
+   ]
+  },
+  "side_reversed": {
+   "token": "a17a93cb64d7",
+   "standard": null,
+   "mixture": [
+    {
+     "weight": "1",
+     "amplitudes": [
+      "3/5",
+      "-4/5",
+      "0",
+      "0"
+     ]
+    }
+   ]
+  },
+  "mirror_aligned": {
+   "token": "1089512b986d",
+   "standard": null,
+   "mixture": [
+    {
+     "weight": "1",
+     "amplitudes": [
+      "3/5",
+      "0",
+      "0",
+      "4/5"
+     ]
+    }
+   ]
+  },
+  "complex_mixture": {
+   "token": "f620cd9ee96c",
+   "standard": null,
+   "mixture": [
+    {
+     "weight": "2/3",
+     "amplitudes": [
+      "1/2",
+      "1/2",
+      "1/2",
+      "i/2"
+     ]
+    },
+    {
+     "weight": "1/3",
+     "amplitudes": [
+      "1/2",
+      "1/2",
+      "i/2",
+      "i/2"
+     ]
+    }
+   ]
+  },
+  "birth_contact_mixture": {
+   "token": "253426532b5e",
+   "standard": null,
+   "mixture": [
+    {
+     "weight": "1/2",
+     "amplitudes": [
+      "0",
+      "0",
+      "1",
+      "0"
+     ]
+    },
+    {
+     "weight": "1/2",
+     "amplitudes": [
+      "0",
+      "1",
+      "0",
+      "0"
+     ]
+    }
+   ]
+  }
+ },
+ "records": [
+  {
+   "id": "010ccdc5d843",
+   "cohort": "2be42a8f9804",
+   "name": "birth",
+   "role": "held_outer_dwell",
+   "packet": 2,
+   "action": "1/2"
+  },
+  {
+   "id": "07095ea690c0",
+   "cohort": "3d6ba1d83fa6",
+   "name": "contact_side",
+   "role": "held_dwell",
+   "packet": 1,
+   "action": "1/2"
+  },
+  {
+   "id": "0fd71d84cde1",
+   "cohort": "93bdaf6da5ba",
+   "name": "side_aligned",
+   "role": "held_outer",
+   "packet": 2,
+   "action": "1/8"
+  },
+  {
+   "id": "113ad2fa52fc",
+   "cohort": "a17a93cb64d7",
+   "name": "side_reversed",
+   "role": "held_outer",
+   "packet": 2,
+   "action": "1/8"
+  },
+  {
+   "id": "131bc1e65f6b",
+   "cohort": "330d2a6f4f53",
+   "name": "mirror_side",
+   "role": "calibration",
+   "packet": 1,
+   "action": "1/8"
+  },
+  {
+   "id": "153a1655a1d3",
+   "cohort": "b163d9590ceb",
+   "name": "reference",
+   "role": "held_outer",
+   "packet": 2,
+   "action": "1/8"
+  },
+  {
+   "id": "1854e5e4119a",
+   "cohort": "253426532b5e",
+   "name": "birth_contact_mixture",
+   "role": "held_outer_dwell",
+   "packet": 2,
+   "action": "1/2"
+  },
+  {
+   "id": "19cb02e89788",
+   "cohort": "f620cd9ee96c",
+   "name": "complex_mixture",
+   "role": "held_dwell",
+   "packet": 1,
+   "action": "1/2"
+  },
+  {
+   "id": "1a5827caf6bd",
+   "cohort": "3d6ba1d83fa6",
+   "name": "contact_side",
+   "role": "calibration",
+   "packet": 1,
+   "action": "1/8"
+  },
+  {
+   "id": "244c46611d7c",
+   "cohort": "330d2a6f4f53",
+   "name": "mirror_side",
+   "role": "held_outer_dwell",
+   "packet": 2,
+   "action": "1/2"
+  },
+  {
+   "id": "30b6e46f807b",
+   "cohort": "93bdaf6da5ba",
+   "name": "side_aligned",
+   "role": "held_outer_dwell",
+   "packet": 2,
+   "action": "1/2"
+  },
+  {
+   "id": "3376f6f644b0",
+   "cohort": "2be42a8f9804",
+   "name": "birth",
+   "role": "held_dwell",
+   "packet": 1,
+   "action": "1/2"
+  },
+  {
+   "id": "363c149741c1",
+   "cohort": "3d6ba1d83fa6",
+   "name": "contact_side",
+   "role": "held_outer_dwell",
+   "packet": 2,
+   "action": "1/2"
+  },
+  {
+   "id": "3b5b4bd87d12",
+   "cohort": "330d2a6f4f53",
+   "name": "mirror_side",
+   "role": "held_outer",
+   "packet": 2,
+   "action": "1/8"
+  },
+  {
+   "id": "3e015c456a65",
+   "cohort": "2be42a8f9804",
+   "name": "birth",
+   "role": "held_outer",
+   "packet": 2,
+   "action": "1/8"
+  },
+  {
+   "id": "3ea02d833a89",
+   "cohort": "253426532b5e",
+   "name": "birth_contact_mixture",
+   "role": "held_dwell",
+   "packet": 1,
+   "action": "1/2"
+  },
+  {
+   "id": "48e51ed04614",
+   "cohort": "ffb471a7f69d",
+   "name": "contact_standard",
+   "role": "held_outer",
+   "packet": 2,
+   "action": "1/8"
+  },
+  {
+   "id": "560e7456299e",
+   "cohort": "93bdaf6da5ba",
+   "name": "side_aligned",
+   "role": "calibration",
+   "packet": 1,
+   "action": "1/8"
+  },
+  {
+   "id": "5f8d97eb7aab",
+   "cohort": "253426532b5e",
+   "name": "birth_contact_mixture",
+   "role": "calibration",
+   "packet": 1,
+   "action": "1/8"
+  },
+  {
+   "id": "6062da1b8d5a",
+   "cohort": "330d2a6f4f53",
+   "name": "mirror_side",
+   "role": "held_dwell",
+   "packet": 1,
+   "action": "1/2"
+  },
+  {
+   "id": "62be886ead3d",
+   "cohort": "b163d9590ceb",
+   "name": "reference",
+   "role": "calibration",
+   "packet": 1,
+   "action": "1/8"
+  },
+  {
+   "id": "6dbabf1ad2cc",
+   "cohort": "a17a93cb64d7",
+   "name": "side_reversed",
+   "role": "held_dwell",
+   "packet": 1,
+   "action": "1/2"
+  },
+  {
+   "id": "708623a4246b",
+   "cohort": "b163d9590ceb",
+   "name": "reference",
+   "role": "held_outer_dwell",
+   "packet": 2,
+   "action": "1/2"
+  },
+  {
+   "id": "7202d6f45d9a",
+   "cohort": "f620cd9ee96c",
+   "name": "complex_mixture",
+   "role": "calibration",
+   "packet": 1,
+   "action": "1/8"
+  },
+  {
+   "id": "7dd58b5be98d",
+   "cohort": "b163d9590ceb",
+   "name": "reference",
+   "role": "held_dwell",
+   "packet": 1,
+   "action": "1/2"
+  },
+  {
+   "id": "9f89b2c36f91",
+   "cohort": "a17a93cb64d7",
+   "name": "side_reversed",
+   "role": "calibration",
+   "packet": 1,
+   "action": "1/8"
+  },
+  {
+   "id": "a55e667935bc",
+   "cohort": "2be42a8f9804",
+   "name": "birth",
+   "role": "calibration",
+   "packet": 1,
+   "action": "1/8"
+  },
+  {
+   "id": "aa8894c4fd5e",
+   "cohort": "ffb471a7f69d",
+   "name": "contact_standard",
+   "role": "held_dwell",
+   "packet": 1,
+   "action": "1/2"
+  },
+  {
+   "id": "b2b38b6639a7",
+   "cohort": "253426532b5e",
+   "name": "birth_contact_mixture",
+   "role": "held_outer",
+   "packet": 2,
+   "action": "1/8"
+  },
+  {
+   "id": "bd14683556f4",
+   "cohort": "f620cd9ee96c",
+   "name": "complex_mixture",
+   "role": "held_outer_dwell",
+   "packet": 2,
+   "action": "1/2"
+  },
+  {
+   "id": "bd797565f111",
+   "cohort": "1089512b986d",
+   "name": "mirror_aligned",
+   "role": "calibration",
+   "packet": 1,
+   "action": "1/8"
+  },
+  {
+   "id": "bfc278d545ad",
+   "cohort": "93bdaf6da5ba",
+   "name": "side_aligned",
+   "role": "held_dwell",
+   "packet": 1,
+   "action": "1/2"
+  },
+  {
+   "id": "c3f5995b311f",
+   "cohort": "1089512b986d",
+   "name": "mirror_aligned",
+   "role": "held_outer_dwell",
+   "packet": 2,
+   "action": "1/2"
+  },
+  {
+   "id": "c987eedaeaff",
+   "cohort": "1089512b986d",
+   "name": "mirror_aligned",
+   "role": "held_dwell",
+   "packet": 1,
+   "action": "1/2"
+  },
+  {
+   "id": "cf7d33712bef",
+   "cohort": "ffb471a7f69d",
+   "name": "contact_standard",
+   "role": "calibration",
+   "packet": 1,
+   "action": "1/8"
+  },
+  {
+   "id": "d3b9bfc5a7c2",
+   "cohort": "ffb471a7f69d",
+   "name": "contact_standard",
+   "role": "held_outer_dwell",
+   "packet": 2,
+   "action": "1/2"
+  },
+  {
+   "id": "e59d63d74d0b",
+   "cohort": "3d6ba1d83fa6",
+   "name": "contact_side",
+   "role": "held_outer",
+   "packet": 2,
+   "action": "1/8"
+  },
+  {
+   "id": "e7d1633a3da5",
+   "cohort": "f620cd9ee96c",
+   "name": "complex_mixture",
+   "role": "held_outer",
+   "packet": 2,
+   "action": "1/8"
+  },
+  {
+   "id": "f0cafed7bf5a",
+   "cohort": "a17a93cb64d7",
+   "name": "side_reversed",
+   "role": "held_outer_dwell",
+   "packet": 2,
+   "action": "1/2"
+  },
+  {
+   "id": "f36f8fa2778f",
+   "cohort": "1089512b986d",
+   "name": "mirror_aligned",
+   "role": "held_outer",
+   "packet": 2,
+   "action": "1/8"
+  }
+ ]
+}
