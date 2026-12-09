@@ -1,0 +1,59 @@
+{
+  "radius_4": {
+    "blank": [
+      {
+        "launch_sine": 0.5,
+        "bend_rad": 4.618527782440651e-14,
+        "excess_return_time": -5.684341886080802e-14,
+        "radial_frequency_ratio": 1.0
+      },
+      {
+        "launch_sine": 0.75,
+        "bend_rad": -1.0658141036401503e-14,
+        "excess_return_time": -2.2737367544323206e-13,
+        "radial_frequency_ratio": 1.0
+      }
+    ],
+    "ordinary": [
+      {
+        "launch_sine": 0.5,
+        "bend_rad": 0.16315354510497926,
+        "excess_return_time": 0.3761032841464953,
+        "radial_frequency_ratio": 0.9780192938436693
+      },
+      {
+        "launch_sine": 0.75,
+        "bend_rad": 0.07952661223275825,
+        "excess_return_time": 0.104271058921654,
+        "radial_frequency_ratio": 0.9780192938436693
+      }
+    ],
+    "held": [
+      {
+        "launch_sine": 0.5,
+        "bend_rad": 0.3129204697270218,
+        "excess_return_time": 0.7872181493125368,
+        "radial_frequency_ratio": 0.9604420750840975,
+        "altered_bend": 0.17472580443250152,
+        "altered_delay": 0.46321927514259187
+      },
+      {
+        "launch_sine": 0.75,
+        "bend_rad": 0.14625970009079836,
+        "excess_return_time": 0.20388503786546153,
+        "radial_frequency_ratio": 0.9604420750840975,
+        "altered_bend": 0.1037275777628004,
+        "altered_delay": 0.15606659060608763
+      }
+    ]
+  },
+  "beacon_120_degrees": {
+    "bend_rad": 0.08080650400320666,
+    "excess_return_time": 0.5094699859619141,
+    "bin_size": 9.5367431640625e-07,
+    "frequency_ratios_8_12": {
+      "forward": 0.993836292100157,
+      "reverse": 1.006201684708762
+    }
+  }
+}

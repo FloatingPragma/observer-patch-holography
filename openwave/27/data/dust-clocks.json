@@ -1,0 +1,308 @@
+{
+  "source": "Interval Echo with published records, spherical dust exterior",
+  "source_receipt_sha256_lf": "3afd090552ff64aa0b8d2dffeb8786f70d6d8ac789208a094d28bb94798866b6",
+  "fine_ticks_per_clock_bin": 16777216,
+  "clock_bin": 9.5367431640625e-07,
+  "beacon_separation_radians": 2.094395102393,
+  "held_mass_length_from_ordinary_clock": 0.143939393939,
+  "emission_covector_energies": [
+    1.0,
+    1.375
+  ],
+  "readings": {
+    "blank": {
+      "equal": {
+        "forward": {
+          "radii": [
+            12.0,
+            12.0
+          ],
+          "emitted_bins": [
+            524288,
+            1835008
+          ],
+          "received_bins": [
+            21794243,
+            23104963
+          ],
+          "frequency_ratio_interval": [
+            0.999998442,
+            1.000001558
+          ],
+          "covector_ratios": [
+            1.0,
+            1.0
+          ],
+          "receiver_bearing_radians": 0.5235987756
+        },
+        "reverse": {
+          "radii": [
+            12.0,
+            12.0
+          ],
+          "emitted_bins": [
+            786432,
+            2621440
+          ],
+          "received_bins": [
+            23104963,
+            24939971
+          ],
+          "frequency_ratio_interval": [
+            0.999998887,
+            1.000001113
+          ],
+          "covector_ratios": [
+            1.0,
+            1.0
+          ],
+          "receiver_bearing_radians": 0.5235987756
+        }
+      },
+      "unequal": {
+        "forward": {
+          "radii": [
+            8.0,
+            12.0
+          ],
+          "emitted_bins": [
+            524288,
+            1835008
+          ],
+          "received_bins": [
+            18282547,
+            19593267
+          ],
+          "frequency_ratio_interval": [
+            0.999998442,
+            1.000001558
+          ],
+          "covector_ratios": [
+            1.0,
+            1.0
+          ],
+          "receiver_bearing_radians": 0.4086378551
+        },
+        "reverse": {
+          "radii": [
+            12.0,
+            8.0
+          ],
+          "emitted_bins": [
+            786432,
+            2621440
+          ],
+          "received_bins": [
+            19593267,
+            21428275
+          ],
+          "frequency_ratio_interval": [
+            0.999998887,
+            1.000001113
+          ],
+          "covector_ratios": [
+            1.0,
+            1.0
+          ],
+          "receiver_bearing_radians": 0.6385596961
+        }
+      }
+    },
+    "ordinary": {
+      "equal": {
+        "forward": {
+          "radii": [
+            12.0,
+            12.0
+          ],
+          "emitted_bins": [
+            524288,
+            1835008
+          ],
+          "received_bins": [
+            21950100,
+            23260820
+          ],
+          "frequency_ratio_interval": [
+            0.999998442,
+            1.000001558
+          ],
+          "covector_ratios": [
+            1.0,
+            1.0
+          ],
+          "receiver_bearing_radians": 0.5472513645
+        },
+        "reverse": {
+          "radii": [
+            12.0,
+            12.0
+          ],
+          "emitted_bins": [
+            786432,
+            2621440
+          ],
+          "received_bins": [
+            23260820,
+            25095828
+          ],
+          "frequency_ratio_interval": [
+            0.999998887,
+            1.000001113
+          ],
+          "covector_ratios": [
+            1.0,
+            1.0
+          ],
+          "receiver_bearing_radians": 0.5472513645
+        }
+      },
+      "unequal": {
+        "forward": {
+          "radii": [
+            8.0,
+            12.0
+          ],
+          "emitted_bins": [
+            524288,
+            1835008
+          ],
+          "received_bins": [
+            19023401,
+            20338760
+          ],
+          "frequency_ratio_interval": [
+            0.996471656,
+            0.996474756
+          ],
+          "covector_ratios": [
+            0.9964726521,
+            0.9964726521
+          ],
+          "receiver_bearing_radians": 0.4312399273
+        },
+        "reverse": {
+          "radii": [
+            12.0,
+            8.0
+          ],
+          "emitted_bins": [
+            786432,
+            2621440
+          ],
+          "received_bins": [
+            19166211,
+            20994746
+          ],
+          "frequency_ratio_interval": [
+            1.003538873,
+            1.003541112
+          ],
+          "covector_ratios": [
+            1.0035398341,
+            1.0035398341
+          ],
+          "receiver_bearing_radians": 0.6748557146
+        }
+      }
+    },
+    "held": {
+      "equal": {
+        "forward": {
+          "radii": [
+            12.0,
+            12.0
+          ],
+          "emitted_bins": [
+            524288,
+            1835008
+          ],
+          "received_bins": [
+            22061352,
+            23372072
+          ],
+          "frequency_ratio_interval": [
+            0.999998442,
+            1.000001558
+          ],
+          "covector_ratios": [
+            1.0,
+            1.0
+          ],
+          "receiver_bearing_radians": 0.5640020276
+        },
+        "reverse": {
+          "radii": [
+            12.0,
+            12.0
+          ],
+          "emitted_bins": [
+            786432,
+            2621440
+          ],
+          "received_bins": [
+            23372072,
+            25207080
+          ],
+          "frequency_ratio_interval": [
+            0.999998887,
+            1.000001113
+          ],
+          "covector_ratios": [
+            1.0,
+            1.0
+          ],
+          "receiver_bearing_radians": 0.5640020276
+        }
+      },
+      "unequal": {
+        "forward": {
+          "radii": [
+            8.0,
+            12.0
+          ],
+          "emitted_bins": [
+            524288,
+            1835008
+          ],
+          "received_bins": [
+            19339150,
+            20657999
+          ],
+          "frequency_ratio_interval": [
+            0.993834748,
+            0.993837836
+          ],
+          "covector_ratios": [
+            0.9938361132,
+            0.9938361132
+          ],
+          "receiver_bearing_radians": 0.4471251848
+        },
+        "reverse": {
+          "radii": [
+            12.0,
+            8.0
+          ],
+          "emitted_bins": [
+            786432,
+            2621440
+          ],
+          "received_bins": [
+            19074679,
+            20898377
+          ],
+          "frequency_ratio_interval": [
+            1.006200561,
+            1.006202808
+          ],
+          "covector_ratios": [
+            1.0062021159,
+            1.0062021159
+          ],
+          "receiver_bearing_radians": 0.7004542038
+        }
+      }
+    }
+  }
+}

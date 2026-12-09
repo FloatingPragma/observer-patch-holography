@@ -39,11 +39,17 @@ records what a platform review would hold against each row. Research records, ex
 the law under `model/candidate_laws/reciprocal_seam/openwave/row_NN/`. Rows 1 and 4 also keep their earlier
 preparation packets in place, with `SHA256SUMS` for the archived files.
 
-## Gravity and dark-matter research drafts
+## Gravity packages on Interval Echo with published records
 
-The [Row 19 preparation packet](19/README.md) gives the particle-free account of the excess gravity, its theorem chain, the records of the law and the open area premise, on HOLD with no ✅ requested under the published wording.
+These two numbered packages assess the **spherical-dust construction**. Both are **HOLD**. Its observers recover geometric predictions on the specified exterior, using a supplied gravitational coupling and a common rule for clock and light propagation. OpenWave currently lists both official M10 cells as 🚧 on the pinned Interval Echo law. [Dust candidate scorecard](../model/candidate_laws/interval_echo_published_records/SCORECARD.md) · [Official M10 gravity cells](https://github.com/openwave-labs/openwave/blob/61ec8473738ef1e3abdc0e37c2c4ce9e8abc125c/MODELS.md#L462-L463)
 
-Reciprocal Seam’s gravity and dark-matter rows currently carry a scientific HOLD. Their candidate research drafts record the observer measurements and the open clauses for [19 · dark matter](../model/candidate_laws/reciprocal_seam/openwave/row_19/submission_preparation/PR_DRAFT.md), [26 · Newtonian gravity](../model/candidate_laws/reciprocal_seam/openwave/row_26/submission_preparation/PR_DRAFT.md) and [27 · clocks and light](../model/candidate_laws/reciprocal_seam/openwave/row_27/submission_preparation/PR_DRAFT.md).
-For **row 26**, observers can now weigh a coherent tagged source from calibrated charge arrivals. A released stock on the five-station guide reads its bridge contact at leading order. For **row 27**, a two-ended clock identifies an electric change of its generator. On the separate guarded source, the vacancy makes one hand visible and doubles the visibility of two others. A common geometry predicting inward acceleration, bent light and a proper clock shift remains open. [Row 26 research ZIP](https://floatingpragma.ai/experiments/data/gravity-openwave/ow-26-research.zip) · [Row 27 research ZIP](https://floatingpragma.ai/experiments/data/gravity-openwave/ow-27-research.zip) · [Three-source clock and recoil comparisons](../model/candidate_laws/reciprocal_seam/openwave/row_26/mass_gravity/README.md)
+| Row | Internal grade on spherical dust | Observer comparison | Numbered package |
+| --- | --- | --- | --- |
+| 26 · Newton limit | Partial | Released bodies and light ranges across several radii test the inward inverse-square profile. The construction supplies the strength. | [Review and verdict](26/PR.md) · [Replay and contents](26/README.md) |
+| 27 · Local metric phenomena | Demonstrated on this construction | Clock comparisons predict the bending and propagation delay of light on the same spherical source geometry. | [Review and verdict](27/PR.md) · [Replay and contents](27/README.md) |
 
-The [Reciprocal Seam re-pin draft](PR_Repin_Reciprocal_Seam/PR.md) has its own entry.
+## Reciprocal Seam gravity and dark matter
+
+On the current Reciprocal Seam law the two gravity rows remain Open. For OW-26, a weighed source changes a remote material crossing, and an equal-energy control also produces a directional change. For OW-27, the sender and receiver time the same echo, discriminate a wait at the receiver from a hold in transit, and recover the electrical work deposited at the scattering contact. The source-dependent change in gravitational geometry remains open. [OW-26 working evidence](../model/candidate_laws/reciprocal_seam/openwave/row_26/submission_preparation/PR_DRAFT.md) · [OW-27 working evidence](../model/candidate_laws/reciprocal_seam/openwave/row_27/submission_preparation/PR_DRAFT.md) · [Independent grading and Partial precedents](../model/candidate_laws/reciprocal_seam/openwave/gravity_submissions/ELIGIBILITY_2026-12-09.md#what-already-qualifies-as-partial-scientific-evidence)
+
+The [row 19 preparation packet](19/README.md) gives the particle-free account of the inferred extra gravity and the open source-to-geometry premise. It remains on HOLD under the published wording. [Native row 19 evidence](../model/candidate_laws/reciprocal_seam/openwave/row_19/submission_preparation/PR_DRAFT.md) · [Reciprocal Seam repin draft](PR_Repin_Reciprocal_Seam/PR.md)
