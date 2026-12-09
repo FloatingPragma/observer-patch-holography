@@ -148,11 +148,11 @@ def score(observations, key):
         band, reference = prediction["predicted"], prediction["reference"]
         observed = row["final"]["phase"]
         measured_band = probability_band(observed, error)
-        if not overlaps(band, measured_band):
+        margin = min(measured_band[0] - Fraction(str(band[0])),
+                     Fraction(str(band[1])) - measured_band[1])
+        if margin < 0:
             raise ValueError(f"{name}: withheld singlet query misses its forecast")
-        # A nonnegative margin means the forecast contains the entire held-out band.
-        containment_margins.append(min(measured_band[0]-Fraction(str(band[0])),
-                                       Fraction(str(band[1]))-measured_band[1]))
+        containment_margins.append(margin)
         reference_excluded = not overlaps(reference, measured_band)
         if reference_excluded != (setting["lambda"] != -.5):
             raise ValueError(f"{name}: incorrect reference-clock discrimination")

@@ -156,6 +156,19 @@ class ClockExperimentTests(unittest.TestCase):
             self.assertEqual((replay["training_id"], replay["predicted"]),
                              (record["training_id"], record["predicted"]))
 
+    def test_forecast_must_cover_both_edges_of_held_query(self):
+        data = json.loads((experiment.HERE/"observations.json").read_bytes())
+        key = json.loads((experiment.HERE/"scoring.json").read_bytes())
+        rows = experiment.indexed(data["cohorts"])
+        predictions = experiment.forecast_panels(
+            rows, experiment.indexed(key["cohorts"]), Fraction(str(data["probability_allowance"])))
+        name = next(iter(predictions))
+        # The forecast still contains the measured centre, but excludes its lower error bar.
+        predictions[name]["predicted"][0] = rows[name]["final"]["phase"]
+        with patch.object(experiment, "forecast_panels", return_value=predictions):
+            with self.assertRaisesRegex(ValueError, "withheld singlet"):
+                experiment.score(data, key)
+
     def test_equal_generator_at_other_endpoint_is_not_a_matched_calibration(self):
         data = json.loads((experiment.HERE/"observations.json").read_bytes())
         key = json.loads((experiment.HERE/"scoring.json").read_bytes())
