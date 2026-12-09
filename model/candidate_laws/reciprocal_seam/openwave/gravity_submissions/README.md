@@ -1,6 +1,6 @@
 # Gravity and dark-sector OpenWave readiness
 
-The [directional vacancy experiment](vacancy_direction/README.md) and [clocked exchange](../row_27/tagged_clock_survey/clocked_echo/README.md) carry the same source to material and timing records. The [shell-area calculation](areal_mass/README.md) shows what an independently calibrated geometric measurement can recover on a static spherical control. See the [filing assessment](ELIGIBILITY_2026-12-09.md) for both row criteria.
+The [directional vacancy experiment](vacancy_direction/README.md) and [clocked exchange](../row_27/tagged_clock_survey/clocked_echo/README.md) carry the same source to material and timing records. The [shell-area calculation](areal_mass/README.md) shows what an independently calibrated geometric measurement can recover on a static spherical control. On the same aperture, observer 249 can [reconstruct the field work delivered at 203](field_work/README.md) from its own flux and tag histories. See the [filing assessment](ELIGIBILITY_2026-12-09.md) for both row criteria.
 
 The [current filing audit](ELIGIBILITY_2026-12-09.md) traces the stationary source through the new holder, entropy and scattered-signal experiments. It also tests the radial fall profile using independent clocks and bearings in the spherical dust construction. Both gravity rows are Open on Reciprocal Seam.
 
