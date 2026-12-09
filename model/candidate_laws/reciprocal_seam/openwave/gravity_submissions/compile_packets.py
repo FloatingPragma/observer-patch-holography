@@ -47,7 +47,18 @@ def compile_row(row, commit, output):
         for module in row_replays.get(row, ())
     )
     if row in (26, 27):
-        replay_commands += "  python -B -m model.candidate_laws.reciprocal_seam.openwave.row_27.tagged_clock_survey.matched_pilot\n"
+        for command in (
+            "row_27.tagged_clock_survey.matched_pilot",
+            "row_26.tagged_mass_response.remote_calorimeter.calorimeter --verify",
+            "row_26.tagged_mass_response.remote_calorimeter.active_readout --verify",
+            "row_26.tagged_mass_response.remote_calorimeter.reviewer",
+            "row_26.tagged_mass_response.released_source.central_variance --verify",
+            "row_27.tagged_clock_survey.material_hands",
+            "row_26.tagged_mass_response.strain_identification.joint_support --verify",
+            "row_27.tagged_clock_survey.rate_identification.clock_spectrum --verify",
+            "row_26.tagged_mass_response.clock_monopole.release_test --verify",
+        ):
+            replay_commands += f"  python -B -m model.candidate_laws.reciprocal_seam.openwave.{command}\n"
     if row == 27:
         for module in ("measure", "pulse_spectrum", "paired_receivers"):
             replay_commands += f"  python -B -m model.candidate_laws.reciprocal_seam.openwave.row_27.tagged_clock_survey.{module}\n"
