@@ -50,3 +50,5 @@ Run the following command from the RER repository root. The optional `--run PATH
 ~~~
 python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_26.tagged_mass_response.released_source.matched_rim --verify
 ~~~
+
+A third pair isolates a positive difference in the squared electric flux of the central contact. Both stationary and sharp-read energy contrasts are 0.020646368104 contact units. Exterior owner 203 can recover it from one signed flux count per copy, and a separate clocked exchange measures the central gain. For first-order strain changes of the registered contact coefficients, the only remaining coefficient in the pressure contrast is the derivative of this one gain with proper strain. [Central variance, strain formula, clock calibration and actual scope](CENTRAL_VARIANCE.md)
