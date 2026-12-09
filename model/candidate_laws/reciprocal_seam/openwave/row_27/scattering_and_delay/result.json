@@ -1,0 +1,130 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "enrollment_sha256": "f00d8730c7944534901495f04ebf7ade44a55bfe6b0253e272872c71137b66f5",
+  "two_clock_receipt_sha256": "bb8ce3d6a88f910a55f3c0e216be7c294f9f1da2a5d90cbe3dd2b6c7cc0f73d1",
+  "readers": [
+    [
+      251,
+      249
+    ],
+    [
+      254,
+      249
+    ],
+    [
+      228,
+      248
+    ]
+  ],
+  "source_energy_contrast": 0.014404758626475622,
+  "incoming_signed_currents": [
+    "53 to 42",
+    "203 to 200"
+  ],
+  "contact_action": 120,
+  "spectra": {
+    "weighed": {
+      "source_probability_contrast_tag_on": [
+        -0.02138615691,
+        -0.0213861569
+      ],
+      "native_marked_contact_amplitudes": [
+        [
+          -0.00419514902,
+          -0.00419514901
+        ],
+        [
+          -0.00363589462,
+          -0.00363589461
+        ]
+      ],
+      "marked_probability_contrast": [
+        -0.0005592544,
+        -0.00055925439
+      ],
+      "source_difference_group_delay_samples": {
+        "-I": [
+          0.06639180683,
+          0.06639180684
+        ],
+        "3/5 - 4*I/5": [
+          -0.02015525628,
+          -0.02015525627
+        ]
+      }
+    },
+    "equal_energy": {
+      "source_probability_contrast_tag_on": [
+        -0.00181176015,
+        -0.00181176014
+      ],
+      "native_marked_contact_amplitudes": [
+        [
+          -0.00385209862,
+          -0.00385209861
+        ],
+        [
+          -0.00400033887,
+          -0.00400033886
+        ]
+      ],
+      "marked_probability_contrast": [
+        0.00014824025,
+        0.00014824026
+      ],
+      "source_difference_group_delay_samples": {
+        "-I": [
+          -0.01760904728,
+          -0.01760904727
+        ],
+        "3/5 - 4*I/5": [
+          0.00534261288,
+          0.00534261289
+        ]
+      }
+    }
+  },
+  "admitted_source_words": 30,
+  "source_and_delay_cases": 120,
+  "measured_reads_per_trace": 11,
+  "reconstruction_latency_local_readings": 2,
+  "first_extra_station_lottery_contrast": "3/1024",
+  "lottery_signed_quotas": [
+    324,
+    -864,
+    1220,
+    -864,
+    324,
+    3
+  ],
+  "copies_per_lottery": 4096,
+  "side_pilot_filtered_trace": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "upstream_polynomial": [
+    81,
+    -216,
+    305,
+    -216,
+    81
+  ],
+  "added_station_determinant": "-3*z**3*(3*z**2 - 4*z + 3)/((z - 1)**2*(81*z**4 - 225*z**3 + 317*z**2 - 225*z + 81)*(81*z**4 - 207*z**3 + 293*z**2 - 207*z + 81))",
+  "remote_null_filter": [
+    1,
+    9,
+    -12,
+    9
+  ]
+}

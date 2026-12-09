@@ -1,0 +1,209 @@
+{
+  "geometry": "homogeneous spherical dust, comoving central event at a=1",
+  "input_sha256": {
+    "null_beam.json": "8c363674a33058af6863c976085eaa51e223cb1c3a6d7bb8f11dd2901d31409b",
+    "results.json": "91d6b7b049112484b243f9ccedf0a97194e1105547eb6dc74e5610a57f032bbe"
+  },
+  "arms": {
+    "blank": {
+      "clock_h": [
+        0.0,
+        1e-12
+      ],
+      "radii": {
+        "8": {
+          "area_contrast_over_4pi_ell4": [
+            -1e-12,
+            0.0
+          ]
+        },
+        "512": {
+          "area_contrast_over_4pi_ell4": [
+            -1e-12,
+            0.0
+          ],
+          "held_rod_contrast_over_ell4": 0.0
+        },
+        "2048": {
+          "area_contrast_over_4pi_ell4": [
+            -1e-12,
+            0.0
+          ],
+          "held_rod_contrast_over_ell4": 0.0
+        },
+        "8192": {
+          "area_contrast_over_4pi_ell4": [
+            -1e-12,
+            0.0
+          ],
+          "held_rod_contrast_over_ell4": 0.0
+        }
+      },
+      "area_from_ordinary_clock_and_source_count_at_1_8": [
+        -1e-12,
+        0.0
+      ],
+      "source_prediction_overlaps_clock_survey": true
+    },
+    "ordinary": {
+      "clock_h": [
+        0.408248290463,
+        0.408248290464
+      ],
+      "radii": {
+        "8": {
+          "area_contrast_over_4pi_ell4": [
+            -0.034400783119,
+            -0.033340777112
+          ]
+        },
+        "512": {
+          "area_contrast_over_4pi_ell4": [
+            -0.033333589465,
+            -0.033333335149
+          ],
+          "held_rod_contrast_over_ell4": -0.418879328644693
+        },
+        "2048": {
+          "area_contrast_over_4pi_ell4": [
+            -0.033333349342,
+            -0.033333333446
+          ],
+          "held_rod_contrast_over_ell4": -0.41887903973900126
+        },
+        "8192": {
+          "area_contrast_over_4pi_ell4": [
+            -0.033333334334,
+            -0.03333333334
+          ],
+          "held_rod_contrast_over_ell4": -0.41887902168241165
+        }
+      },
+      "area_from_ordinary_clock_and_source_count_at_1_8": [
+        -0.034400783119,
+        -0.033340777112
+      ],
+      "source_prediction_overlaps_clock_survey": true
+    },
+    "held": {
+      "clock_h": [
+        0.536543369988,
+        0.536543369989
+      ],
+      "radii": {
+        "8": {
+          "area_contrast_over_4pi_ell4": [
+            -0.060801188022,
+            -0.057597973049
+          ]
+        },
+        "512": {
+          "area_contrast_over_4pi_ell4": [
+            -0.057576521737,
+            -0.057575762995
+          ],
+          "held_rod_contrast_over_ell4": -0.7235192275043602
+        },
+        "2048": {
+          "area_contrast_over_4pi_ell4": [
+            -0.057575805336,
+            -0.057575757914
+          ],
+          "held_rod_contrast_over_ell4": -0.7235183655622034
+        },
+        "8192": {
+          "area_contrast_over_4pi_ell4": [
+            -0.057575760561,
+            -0.057575757596
+          ],
+          "held_rod_contrast_over_ell4": -0.7235183116908882
+        }
+      },
+      "area_from_ordinary_clock_and_source_count_at_1_8": [
+        -0.060801188022,
+        -0.057597973049
+      ],
+      "source_prediction_overlaps_clock_survey": true
+    },
+    "half_collar_force": {
+      "clock_h": [
+        0.476731294622,
+        0.476731294623
+      ],
+      "radii": {
+        "8": {
+          "area_contrast_over_4pi_ell4": [
+            -0.047452102359,
+            -0.045468389427
+          ]
+        },
+        "512": {
+          "area_contrast_over_4pi_ell4": [
+            -0.045455021732,
+            -0.045454548832
+          ],
+          "held_rod_contrast_over_ell4": -0.571199237325276
+        },
+        "2048": {
+          "area_contrast_over_4pi_ell4": [
+            -0.045454575222,
+            -0.045454545665
+          ],
+          "held_rod_contrast_over_ell4": -0.5711987001037773
+        },
+        "8192": {
+          "area_contrast_over_4pi_ell4": [
+            -0.045454547315,
+            -0.045454545467
+          ],
+          "held_rod_contrast_over_ell4": -0.5711986665274734
+        }
+      },
+      "area_from_ordinary_clock_and_source_count_at_1_8": [
+        -0.060801188022,
+        -0.057597973049
+      ],
+      "source_prediction_overlaps_clock_survey": false
+    },
+    "blind_collar_work": {
+      "clock_h": [
+        0.536543369988,
+        0.536543369989
+      ],
+      "radii": {
+        "8": {
+          "area_contrast_over_4pi_ell4": [
+            -0.060801188022,
+            -0.057597973049
+          ]
+        },
+        "512": {
+          "area_contrast_over_4pi_ell4": [
+            -0.057576521737,
+            -0.057575762995
+          ],
+          "held_rod_contrast_over_ell4": -0.7235192275043602
+        },
+        "2048": {
+          "area_contrast_over_4pi_ell4": [
+            -0.057575805336,
+            -0.057575757914
+          ],
+          "held_rod_contrast_over_ell4": -0.7235183655622034
+        },
+        "8192": {
+          "area_contrast_over_4pi_ell4": [
+            -0.057575760561,
+            -0.057575757596
+          ],
+          "held_rod_contrast_over_ell4": -0.7235183116908882
+        }
+      },
+      "area_from_ordinary_clock_and_source_count_at_1_8": [
+        -0.034400783119,
+        -0.033340777112
+      ],
+      "source_prediction_overlaps_clock_survey": false
+    }
+  }
+}

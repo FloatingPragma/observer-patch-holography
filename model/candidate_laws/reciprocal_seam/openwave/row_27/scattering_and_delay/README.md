@@ -1,0 +1,46 @@
+# Can two receivers distinguish a delayed tag from a second electrical signal?
+
+A changed phase of the electrical signal at observer 249 can imitate a change of flight time. On the independently weighed 52–40 chamber, the predicted group delay changes by **+0.066392 local sampling intervals at one frequency and −0.020155 at another**. The earliest marked response stays at the third reading. An equal-energy switch also changes the phase. The finite law accounts for all these effects through a charged contact at 203. One more existing read, taken by 248, lets the two observers recover when the original tag was launched and when 203 changed the current. [Measured enrollments and original clock controls](../tagged_clock_survey/clocked_echo/README.md) · [This calculation](result.json)
+
+## Preparation, clock and source
+
+Use the original radius-7,904 Level 202 cut, six source owners around 52–40, 30 sharp chamber words, four activated faces and the neutral exchange clock mounted at 249. On fresh copies, 53 either launches a marked exchange to 42 and restores its stocks at the next appointment or withholds the tag. At the third appointment 203 applies the same charged dwell of action 120 on both preparations. After its single exchange decision, all other currents stay parked. The previously weighed higher-minus-reference difference is 0.01440475862648 contact units. The second pair of mixtures has exactly zero energy difference. At 249 read the two incoming signed fluxes on 251→249 and 254→249. The additional passive tap at 248 reads 228→248 on the middle face. The exposed flux has units of charge-thirds.
+
+Each receiver orders readings by its own local sampling appointments. The commissioned experiment books equal sampling cadences and one field advance between successive reads, except for the single charged dwell during which the field holds. The same clock mount and phase calibration are used in the two-clock experiment. Align each local stream to its repeatable launch preparation. Independent changes in clock epoch have no effect on the within-stream intervals. Combining the two receivers requires the enrolled appointment correspondence. No observer-independent time is inferred. The frequency results below are read in reciprocal sample units; they require a separate null-ray and proper-time identification for an interpretation as a gravitational delay.
+
+## What two frequencies say
+
+Compare mean local flux with and without the marked launch **with the charged dwell active in both arms**. Write $a$ for the tag-on minus tag-off exchange probability at 203 on each preparation. We propagate its actual incident fluxes through the Born rule for all 30 words. We compare the higher and reference arms at two frequencies. These are finite-law spectral predictions, without an added count sample. Group delay here is the negative frequency derivative of the response phase; it can change with pulse shape even when the first tagged event stays fixed. [Definition and excluded frequencies](https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.group_delay.html)
+
+On the weighed chamber the difference in $a$ is −0.0005592544. The higher-minus-reference group delay is +0.0663918068 local sampling intervals at $\omega=\pi/2$ and −0.0201552563 at the frequency with $\cos\omega=3/5$ and $\sin\omega=4/5$. On the equal-energy control the difference in $a$ is +0.0001482403. At those same two frequencies the group delays are −0.0176090473 and +0.0053426129 local sampling intervals, respectively.
+
+The earlier −0.02138616 is the source contrast with the tag present, before subtracting the unmarked response. The two comparisons answer different questions. The direct tagged current is −3 followed by +3 one appointment later. The charged contact adds four times $a$ at appointment three. Let $T,J$ be one port's responses to unit changes on the tag and charged seams. With the delay operator $z$, the marked response is $-3(1-z)T+4az^3J$. Dividing by the direct response gives $F=1-(4/3)azP(z)/(1-z)$, where $P$ is derived below. At $z=e^{-i\omega}$ the excess group delay equals $\mathrm{Re}(zF'/F)$. The code encloses this derivative at regular frequencies by rational complex arithmetic with interval-valued $a$. A true common flight delay would also have to account for the separately timed tagged events and local bearings on the same source.
+
+## What a second port can identify
+
+Let $Y_1,Y_2$ denote the two source-matched flux changes at 249. If all material currents are on the two upstream seams, then exactly
+
+$$zY_1+(9-12z+9z^2)Y_2=0.$$
+
+This holds for any two such current histories, including the actual stochastic contact conditioned on its word and outcome. It applies to differences from the matched parked background. The two transverse port readings can change in different proportions at individual appointments while their *frequency-domain ratio* is fixed at $-1/(18\cos\omega-12)$ wherever defined. Their relative group delay is zero on every regular frequency interval. There is no independently measured sky angle in these two signed fluxes. A restored unit positive exchange on the side seam 254→242, in contrast, gives exactly one at the first read of this filter and zero thereafter. This is a calibration along a third physical input seam.
+
+For the derivation, let $C$ be the signed seam-by-face matrix measured on the four booked faces. For one unit jump $p$ the native update gives $F_0=p$, $F_1=(I-CC^\mathsf{T}/9)p$ and $F_{n+1}=(2I-CC^\mathsf{T}/9)F_n-F_{n-1}$. For the three selected input seams and three readout taps the exact generating functions are the projections of $(1-z)[(1-z)^2I+zCC^\mathsf{T}/9]^{-1}p$. The rational reduction checks the displayed null filter and, on both taps at 249, $P(z)T=z^2J$ with $P=(9z^2-13z+9)(9z^2-11z+9)$. Initial background fields subtract on matched copies. The characteristic operator is independent of the source in this four-face experiment; the source enters the recorded current.
+
+There are actual, distinct preparations with the same two **mean** flux histories for all time. From 4096 equally likely booking slots, give one preparation 324, 1220 and 324 slots for restored tags at appointments 0, 2 and 4, plus three slots for a restored charged exchange at appointment 2. Give the other 864 slots each for restored tags at appointments 1 and 3. Leave every remaining slot blank. The signed tag quotas are four times the coefficients of $P$. With the physical tag and contact jumps −3 and +4 their transfer difference is proportional to $(1-z)(-PT+z^2J)=0$ on both far taps. This equivalence tests mean transfer and phase. Higher moments and shot-resolved records are different observables. In the standard clock experiment the charged dwell is delayed to mark 3 and cannot conceal the causal front at mark 3 at 249.
+
+## One added station resolves the two upstream currents
+
+At 249, a unit charged jump first gives −1/9 one read later; the original launch first gives −1/729 three reads later. At 248, either unit jump first gives −1/81 two reads later. Subtract the contributions of all previously reconstructed inputs. If $u,v$ are the current launch and scatter jumps and $y,x$ are these residuals at 249 and 248 respectively, $v=-9y$ and $u=-81x+9y$. Thus both currents at appointment $t$ are recovered by $t+2$. The first read at either of these stations cannot reveal $u$, so this latency is sharp for arbitrary upstream inputs at these taps. At the first step a component error bounded by $\epsilon$ propagates to at most $9\epsilon$ and $90\epsilon$; long noisy inversions require their own error analysis.
+
+In the two booking lotteries, 248 already sees **+3/1024 charge-thirds** of mean difference at its second read. The direct native replay decodes an on-time and a one-appointment-late launch separately from either contact outcome on every source word. The solution uses one extra scalar read channel beyond the insufficient two-port mean stream at 249. It identifies these two registered currents; general source changes, metric-dependent propagation, and a proper bearing require independent qualifications.
+
+## Reproduce
+
+From the RER root run
+
+~~~sh
+python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_27.scattering_and_delay.experiment
+python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_27.scattering_and_delay.reviewer
+~~~
+
+The independent reviewer fits a nine-coefficient recurrence to the first 20 local readings of three native impulses. Twelve further samples per input test the continuation, and a one-unit corrupted held reading fails. The reviewer differentiates phase numerically from the reconstructed transfer and the retained probability enclosures, independently of the face-matrix transfer reduction. Both implementations use the same native law and fixture. The producer accepts an optional mounted release via `--archive "/Volumes/My Passport/OPH Universes/Reciprocal Seam"`. Release `20261203-electric-seams-v1`, manifest SHA-256 `c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac`. [Receipt and source digests](result.json) · [Raw signed readout and reconstruction](experiment.py) · [Reviewer](reviewer.py)

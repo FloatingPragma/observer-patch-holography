@@ -1,0 +1,129 @@
+{
+  "pair_words": 36,
+  "ring": [
+    69,
+    71,
+    68,
+    56,
+    128,
+    280,
+    116,
+    119,
+    118
+  ],
+  "reference": [
+    3,
+    1
+  ],
+  "release_flux_in_rim_order": [
+    -2,
+    1,
+    0,
+    -1,
+    -1,
+    -1,
+    -2,
+    -3,
+    0
+  ],
+  "sharp_single_energy": 17,
+  "lowest_single_energy": 16,
+  "sharp_adjacent_pair_energy": 17,
+  "sharp_separated_pair_energy": 34,
+  "all_exposure_adjacent_floor": "15/16",
+  "low_band": [
+    16,
+    18
+  ],
+  "high_band": [
+    32,
+    36
+  ],
+  "low_multiplicity": 9,
+  "high_multiplicity": 27,
+  "translation_reflection_launches_per_step": 18,
+  "signed_range_scores": {
+    "native": {
+      "exact": [
+        "17",
+        "0",
+        "0"
+      ],
+      "first_pulse": [
+        16.899852505,
+        0.000257563,
+        3e-09
+      ]
+    },
+    "no_contact": {
+      "exact": [
+        "0",
+        "0",
+        "0"
+      ],
+      "first_pulse": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "planted_attractive": {
+      "exact": [
+        "1/2",
+        "1/6",
+        "1/12"
+      ],
+      "first_pulse": [
+        0.499987285,
+        0.166673777,
+        0.083329931
+      ]
+    },
+    "planted_repulsive": {
+      "exact": [
+        "-1/2",
+        "-1/6",
+        "-1/12"
+      ],
+      "first_pulse": [
+        -0.499987285,
+        -0.166673777,
+        -0.083329931
+      ]
+    },
+    "native_plus_attractive": {
+      "exact": [
+        "35/2",
+        "1/6",
+        "1/12"
+      ],
+      "first_pulse": [
+        17.390797894,
+        0.166931136,
+        0.083329935
+      ]
+    },
+    "native_plus_repulsive": {
+      "exact": [
+        "33/2",
+        "-1/6",
+        "-1/12"
+      ],
+      "first_pulse": [
+        16.408392404,
+        -0.166416025,
+        -0.083329928
+      ]
+    }
+  },
+  "first_half_transfer": {
+    "native": {
+      "adjacent": 0.99659066502,
+      "adjacent_other_homes": 1.588e-07
+    },
+    "no_contact": {
+      "adjacent": 0.37986932528,
+      "adjacent_other_homes": 0.00108445924
+    }
+  }
+}

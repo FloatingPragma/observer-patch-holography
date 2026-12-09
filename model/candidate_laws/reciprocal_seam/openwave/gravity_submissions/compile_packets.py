@@ -46,6 +46,15 @@ def compile_row(row, commit, output):
         f"  python -B -m model.candidate_laws.reciprocal_seam.openwave.{module} --verify\n"
         for module in row_replays.get(row, ())
     )
+    # These two fixed-volume and reference tests also constrain the ordinary
+    # source calibration used in the particle-free excess-gravity proposal.
+    for command in (
+        "gravity_submissions.rest_ball_area.experiment --verify",
+        "gravity_submissions.rest_ball_area.reviewer",
+        "gravity_submissions.rim_clock_extension.experiment --verify",
+        "gravity_submissions.rim_clock_extension.reviewer",
+    ):
+        replay_commands += f"  python -B -m model.candidate_laws.reciprocal_seam.openwave.{command}\n"
     if row in (26, 27):
         for command in (
             "row_27.tagged_clock_survey.matched_pilot",
@@ -75,6 +84,10 @@ def compile_row(row, commit, output):
             "gravity_submissions.chamber_reference.experiment --verify",
             "gravity_submissions.chamber_reference.reviewer",
             "row_26.neutral_gradient.experiment --verify",
+            "row_26.free_pair_binding.experiment --verify",
+            "row_26.free_pair_binding.reviewer",
+            "row_27.scattering_and_delay.experiment",
+            "row_27.scattering_and_delay.reviewer",
             "row_27.tagged_clock_survey.optical_range_bound",
         ):
             replay_commands += f"  python -B -m model.candidate_laws.reciprocal_seam.openwave.{command}\n"

@@ -12,6 +12,8 @@ A second pair of beacons 120° apart at radius 12 gives a bend of 0.080806504 ra
 
 The construction therefore demonstrates all the listed phenomena on one specified geometry. Its common optical and clock action still needs a same-source physical identification on the currently pinned candidate and on Reciprocal Seam. The agreement here carries no new measurement of $G$ or claim in SI units.
 
+A separate check of the homogeneous dust interior predicts a comoving observer’s fixed-volume boundary area from an ordinary clock and the held shell count. This tests one more prediction on the prescribed geometry. On Reciprocal Seam, a weighed source changes a charged scattering return enough to give apparent group delays of opposite sign at two frequencies. An extra receiving contact distinguishes launch and scattering on that aperture. A gravitational delay and bent bearing still need to follow for the same marked signal and calibrated source. [Dust clock and shell records](https://github.com/FloatingPragma/observer-patch-holography/blob/022436559967f0e938de121b5b41a488c23a6644/model/candidate_laws/interval_echo_published_records/spherical_dust/null_beam.json) · [Observer’s guide](https://floatingpragma.ai/experiments/reciprocal-seam-row-27.html)
+
 ## Scope and replay
 
 The proposed text covers the spherical-dust construction of Interval Echo with published records. The current M10 pin is Interval Echo at `09f062f77f7f540f2783f128ae6314c5d8b818ea`. The authors' dust controls are retrospective. The nominated carrier, a prospectively pushed same-law test and a signed outgoing diff would be needed for release. The separate current Reciprocal Seam observations and the official status are linked below.

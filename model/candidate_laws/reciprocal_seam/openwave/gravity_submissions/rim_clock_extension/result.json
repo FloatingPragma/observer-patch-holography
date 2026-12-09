@@ -1,0 +1,164 @@
+{
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "input_sha256": {
+    "rim-reference.json": "1f2079cb33029b5b7459cb6b0a228745a1573ccaa4682b183bc188d48fed5d6a",
+    "released_source/source.json": "69ead09a6409e5727b32e383d4f98708dfc952b2569196a3ab5aa0bad5f535ea",
+    "central-variance.json": "f2a71f69bd2296fdb76816e5bd6977b3a351291520ea0609557a7b2419e05af6",
+    "result.json": "bf176b0769107ac6ef263d3ff120a9f9c3e899f00d12c72df6228405914b6178",
+    "tagged_clock_survey/source.json": "4abdb3efb906883ae3a001127c2cf81bc9ba71a5d8e757c4edc133faf937f3e1"
+  },
+  "guarded_owners": [
+    55,
+    20,
+    228,
+    43
+  ],
+  "newton_bounds": {
+    "exp(-tH)": [
+      [
+        -1,
+        -1
+      ],
+      [
+        -4.497,
+        -4.494
+      ],
+      [
+        -14.502,
+        -14.499
+      ],
+      [
+        -40.363,
+        -40.36
+      ],
+      [
+        -94.433,
+        -94.43
+      ],
+      [
+        -175.409,
+        -175.406
+      ],
+      [
+        -275.099,
+        -275.096
+      ],
+      [
+        -394.375,
+        -394.372
+      ],
+      [
+        -391.857,
+        -391.854
+      ],
+      [
+        -241.162,
+        -241.159
+      ],
+      [
+        -30.506,
+        -30.503
+      ]
+    ],
+    "exp(+tH)": [
+      [
+        1,
+        1
+      ],
+      [
+        6.341,
+        6.344
+      ],
+      [
+        24.836,
+        24.839
+      ],
+      [
+        79.023,
+        79.026
+      ],
+      [
+        211.318,
+        211.321
+      ],
+      [
+        454.52,
+        454.523
+      ],
+      [
+        816.735,
+        816.738
+      ],
+      [
+        1352.718,
+        1352.721
+      ],
+      [
+        1834.942,
+        1834.945
+      ],
+      [
+        1672.008,
+        1672.011
+      ],
+      [
+        964.32,
+        964.323
+      ]
+    ]
+  },
+  "example_guarded_readouts": {
+    "1/8": {
+      "acceptance": 0.0645264377,
+      "x": 0.0622365944,
+      "z": -0.0311993776,
+      "change_in_opening_A_after_half_turn": 6.48643e-05
+    },
+    "1/4": {
+      "acceptance": 0.0627848153,
+      "x": 0.1229224814,
+      "z": -0.062100639,
+      "change_in_opening_A_after_half_turn": 0.0005115186
+    },
+    "isolated_thermometer": {
+      "acceptance": 0.059159565,
+      "x": 0.3604375973,
+      "z": -0.2015268869,
+      "change_in_opening_A_after_half_turn": 0.0170464706
+    }
+  },
+  "energy_matched_receiver": [
+    {
+      "arm": "higher",
+      "mean_action": 2.6250225345,
+      "beta_interval": [
+        -0.156128,
+        -0.156127
+      ],
+      "gibbs_score_interval": [
+        0.355005,
+        0.355016
+      ],
+      "held_score_99": [
+        0.408243313,
+        0.408619281
+      ]
+    },
+    {
+      "arm": "lower",
+      "mean_action": 2.6106177759,
+      "beta_interval": [
+        -0.141848,
+        -0.141847
+      ],
+      "gibbs_score_interval": [
+        0.353543,
+        0.353553
+      ],
+      "held_score_99": [
+        0.393969408,
+        0.394345376
+      ]
+    }
+  ]
+}

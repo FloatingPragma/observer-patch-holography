@@ -1,5 +1,7 @@
 # Reciprocal Seam OpenWave research
 
+Two freely moving neutral vacancies bind through adjacent load disagreements, and their material gradient vanishes at the two tested exterior separations. A charged scattering contact on the weighed chamber produces apparent delays of opposite signs at two frequencies. In the separate spherical-dust construction an ordinary clock and a shell count predict a held proper area at fixed volume. The research grades for native OW-26 and OW-27 stay Open. [Measurements, controls and filing assessment](gravity_submissions/ELIGIBILITY_2026-12-09.md)
+
 The December 9 gravity experiments weigh a tagged source from charge counts and predict held clock readings from a signed electric shift. The released-probe and light comparisons specify which same-source geometry hypotheses remain open. [Read the row 26 and 27 audit](gravity_submissions/README.md)
 
 The dated collider campaigns below use their original stock and detector. The current electric release traces over the field in a matter-only terminal comparison. At formation a separate joint matter-and-link meter reads the weak phase. Row 2’s coherent common-port pointer has been recomputed on both electric birth orientations. [Terminal calibration](../coupled/ELECTRIC_READERS.md) · [Current Row 2 pointer](row_02/common-port-electric.json)
