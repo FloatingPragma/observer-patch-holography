@@ -1,5 +1,7 @@
 # Can one pulse reveal a hidden change in the optical response?
 
+On fresh copies of the stationary matched-boundary preparations, the same receiver detects a change in the incoming electric background. Its separately tagged pulse keeps the same transfer on all 30 sharp outcomes. The source energy contrast before and after the sharp stock read is measured or calculated separately. [Joined source and receiver experiment](MATCHED_PILOT.md)
+
 On the marked 52–40 source, owner 248 launches a sharp stock exchange on its edge to 251. Owner 203 reads the signed electric flux on its separate edge to 200. Both outlets belong to one end face of the enrolled three-face path. Owner 203 compares its own flux in marked and blank runs on each source opening and reads its own exchange clock. The two openings differ by one half unit of electric link energy. The experiment uses the two sharp openings of the six-clock survey. The stationary six-owner ensembles use a different preparation. [Source and station definitions](README.md) · [Native signed clock records](pulse-spectrum.json)
 
 ## Six marks determine the three-face response

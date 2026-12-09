@@ -1,5 +1,7 @@
 # Six clocks on the 52–40 source test a spatial ruler
 
+On fresh copies of the stationary matched-boundary preparations, the same receiver detects a change in the incoming electric background. Its separately tagged pulse keeps the same transfer on all 30 sharp outcomes. The source energy contrast before and after the sharp stock read is measured or calculated separately. [Joined source and receiver experiment](MATCHED_PILOT.md)
+
 Six observers exchanged tagged electrical pulses and timed the replies on their own clocks. Four observers' ranges fit a flat three-dimensional tetrahedron. A fifth observer rules out that fit. A round three-dimensional optical geometry can fit all five. In that geometry the sixth observer and observer 43 would occupy the same point, given their times to four independent witnesses. In the held trial their round trip took two local marks. The first detectable response of these electrical taps has a simple, independently checkable timing law. Each receiver needs one field update to register the pulse after it reaches its face.
 
 This is a test of reading these particular first marks as prompt optical distances on a common stationary calibration. OW-27 remains open. A prediction of proper delay or redshift and deflection needs a calibrated relation between a physical signal, its arrival direction and the observers' clocks, or a finite implication from the independently weighed source to those records.

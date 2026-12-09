@@ -4,6 +4,8 @@
 
 Two calibrated stationary clocks on fixed spheres and their reciprocal radial light signals determine the exterior Schwarzschild mass length on the specified static branch. The native first responses still require identification as proper time and radial null propagation, and the source needs the independently normalized coupling. [Common clock and spherical mass comparison](../../row_26/tagged_mass_response/clock_monopole/README.md)
 
+On the very same two stationary source preparations, a sharp stock read and a matched pulse distinguish the source-dependent raw field from the response to the marked signal. Receiver 203 resolves a change of its baseline. Subtracting the blank gives the same normalized impulse in both arms. [Joined source and optical experiment](../../row_27/tagged_clock_survey/MATCHED_PILOT.md)
+
 On the radius-7,904 source, the five-contact chamber admits two stationary preparations separated by exactly half a contact-energy unit. Reconnecting the six external contacts to the specified colour references changes that contrast to 0.48244208. The exterior gravitational mass still needs the independently calibrated traction and clock response of this same source. [Stationary source and measured boundary work](../tagged_mass_response/released_source/README.md)
 
 On a new stationary preparation the six local holder-work contrasts vanish at an independently weighed interior energy difference of **0.388583939844 contact units**. The four leaves have equal reduced records in both arms. Six native input groups suffice and five cannot on the tested symmetric family. The remaining physical stress and source-to-exterior identifications keep OW-26 open. [Matched holders and source proof](../tagged_mass_response/released_source/MATCHED_RIM.md)

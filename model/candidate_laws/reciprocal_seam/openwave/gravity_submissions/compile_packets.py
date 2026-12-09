@@ -46,6 +46,8 @@ def compile_row(row, commit, output):
         f"  python -B -m model.candidate_laws.reciprocal_seam.openwave.{module} --verify\n"
         for module in row_replays.get(row, ())
     )
+    if row in (26, 27):
+        replay_commands += "  python -B -m model.candidate_laws.reciprocal_seam.openwave.row_27.tagged_clock_survey.matched_pilot\n"
     if row == 27:
         for module in ("measure", "pulse_spectrum", "paired_receivers"):
             replay_commands += f"  python -B -m model.candidate_laws.reciprocal_seam.openwave.row_27.tagged_clock_survey.{module}\n"
