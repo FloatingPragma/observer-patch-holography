@@ -1,5 +1,7 @@
 # Fixed-volume gravity test at observer 13
 
+Observers 52 and 40 can prepare a stationary six-owner source with a half-unit energy contrast and all five interior contacts active. They also determine how much work reconnecting its six outside contacts adds. The analytic correction of −0.0175579 contact units lies inside the independent simulated interval [−0.01885, −0.01609]. The exterior force inference still needs physical momentum or strain, the coupling and proper ranges. [Stationary source and measured support work](tagged_mass_response/released_source/README.md)
+
 One charge receiver can weigh every coherent preparation on the four registered Level 202 neutral-partner words at a finite exposure. Five neutral preparation settings send the missing energy information to that receiver. Its seven-owner chamber bounds the original material energy within 0.08609 contact units. Two sources with identical unrouted arrival coefficients have energies 85.5 and 86.5. [Energy from routed and local records](tagged_mass_response/COHERENT_WEIGHING.md)
 
 A three-station echo, phase-sensitive source weighing and a released-reflector comparison now test the source-to-geometry inference. The spherical-dust positive control distinguishes boundary areas at the same annular volume. The corresponding proper source-ball calibration on Reciprocal Seam remains open. [Three regional comparisons](tagged_mass_response/README.md#three-tests-of-the-source-to-curvature-implication)
