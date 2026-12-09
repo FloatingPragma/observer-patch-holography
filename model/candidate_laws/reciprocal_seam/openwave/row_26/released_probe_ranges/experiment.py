@@ -163,11 +163,16 @@ def check_key(observations, withheld, key):
             row = settings[record["id"]]
             spec = key["cohorts"][row["name"]]
             role = key["roles"][row["role"]]
-            if (record["id"] != digest(key["salt"], row["name"], row["role"])
-                    or record["cohort"] != spec["token"] or row["cohort"] != spec["token"]
-                    or record["role"] != row["role"] or record["standard"] != spec["standard"]
-                    or (row["packet"], row["action"]) != (role["packet"], role["action"]) or role["packet"] != RELEASE[row["role"]]):
-                raise ValueError(f"{record['id']}: the record and its setting differ")
+            if record["id"] != digest(key["salt"], row["name"], row["role"]):
+                raise ValueError(f"{record['id']}: the record and its setting differ: the name is no salted digest of the setting")
+            if record["cohort"] != spec["token"] or row["cohort"] != spec["token"]:
+                raise ValueError(f"{record['id']}: the record and its setting differ in the cohort token")
+            if record["role"] != row["role"]:
+                raise ValueError(f"{record['id']}: the record and its setting differ in the visit")
+            if record["standard"] != spec["standard"]:
+                raise ValueError(f"{record['id']}: the record and its setting differ in the standard label")
+            if (row["packet"], row["action"]) != (role["packet"], role["action"]) or role["packet"] != RELEASE[row["role"]]:
+                raise ValueError(f"{record['id']}: the record and its setting differ in the release or the action")
             if visible != (spec["standard"] is not None or row["role"] == "calibration"):
                 raise ValueError(f"{record['id']}: a held record lies in the wrong file")
     return settings
@@ -289,30 +294,55 @@ def score(observations, withheld, key, replay, transcripts, readings):
     basis = key["basis"]
     a_home, a_contact, a_birth, a_mirror = (basis.index(owner) for owner in
                                             (basis[0], key["contact_home"], basis[2], basis[3]))
-    short = "1/32"
-    planted = {str(k): inward("planted", k, short, a_home) - inward("held", k, short, a_home) for k in (1, 2, 3)}
-    step = inward("held", 1, short, a_contact) - inward("held", 1, short, a_home)
+    short, calibration = "1/32", key["roles"]["calibration"]["action"]
+    actions = list(transcripts["held"]["1"])
+
+    def step(bench, packet, action):
+        """The reader's observable: the inward reading of the contact standard minus that of the home standard."""
+        return inward(bench, packet, action, a_contact) - inward(bench, packet, action, a_home)
+
+    def added(packet, action):
+        """The station check minus the held bench on the home word: a contrast that the controller alone can form."""
+        return inward("station_check", packet, action, a_home) - inward("held", packet, action, a_home)
+
+    def leading(bench):
+        """Exact leading coefficients of the standard step at the three releases, from the law replay."""
+        cells = replay["benches"][bench]["second_derivative"]
+        return [str(Q(cells[k][a_contact][a_contact]) - Q(cells[k][a_home][a_home])) for k in ("1", "2", "3")]
+
+    def profile_of(change):
+        return {"at_releases_1_2_3": [down(change(k, short), 12) for k in (1, 2, 3)],
+                "second_over_first_by_action": {action: down(change(2, action) / change(1, action), 8) for action in actions},
+                "third_over_first_by_action": {action: down(change(3, action) / change(1, action), 8) for action in actions}}
+    with_minus_without = [str(Q(replay["benches"]["station_check"]["second_derivative"][k][a_home][a_home])
+                              - Q(replay["benches"]["held"]["second_derivative"][k][a_home][a_home])) for k in ("1", "2", "3")]
     profile = {
         "action": short,
-        "registered_change_at_releases_1_2_3": [down(inward("held", k, short, a_contact) - inward("held", k, short, a_home), 12)
-                                               for k in (1, 2, 3)],
-        "registered_second_over_first": down((inward("held", 2, short, a_contact) - inward("held", 2, short, a_home)) / step, 8),
-        "registered_second_over_first_by_action": {
-            action: down((inward("held", 2, action, a_contact) - inward("held", 2, action, a_home))
-                         / (inward("held", 1, action, a_contact) - inward("held", 1, action, a_home)), 8)
-            for action in transcripts["held"]["1"]},
-        "read_second_over_first": readings["second_over_first_release"],
         "inverse_square_second_over_first": 0.25,
-        "planted_change_at_releases_1_2_3": [down(planted[k], 12) for k in ("1", "2", "3")],
-        "planted_second_over_first": down(planted["2"] / planted["1"], 8),
-        "planted_third_over_first": down(planted["3"] / planted["1"], 8),
-        "exact_leading_coefficients": {"registered": ["35/2", "0", "0"], "planted": ["35/2", "35/8", "35/18"]},
+        "registered": {"label": "the standard step of the registered held bench",
+                       "leading_coefficients": leading("held"), **profile_of(lambda k, a: step("held", k, a))},
+        "read_second_over_first": readings["second_over_first_release"],
+        "planted_tail": {"label": "the standard step under the planted tail, a source-dependent term outside the declared form",
+                         "leading_coefficients": leading("planted_tail"),
+                         **profile_of(lambda k, a: step("planted_tail", k, a))},
+        "station_check": {"label": "an on-site term the same for every source word: a check of the station instrument",
+                          "leading_coefficients_with_minus_without": with_minus_without,
+                          "with_minus_without_on_the_home_word": profile_of(added),
+                          "standard_step_leading_coefficients": leading("station_check"),
+                          "standard_step": profile_of(lambda k, a: step("station_check", k, a))},
     }
     low, high = readings["second_over_first_release"]["calibration_dwell"]
-    if not (high < 0.05 and profile["registered_second_over_first"] < 0.001 and abs(profile["planted_second_over_first"] - 0.25) < 0.01
-            and abs(profile["planted_third_over_first"] - 1 / 9) < 0.005 and step > 0.008):
+    registered, tail = profile["registered"], profile["planted_tail"]
+    if not (high < 0.05 and registered["second_over_first_by_action"][short] < 0.001
+            and registered["leading_coefficients"] == ["35/2", "0", "0"]
+            and tail["leading_coefficients"] == ["35/2", "35/8", "35/18"]
+            and abs(tail["second_over_first_by_action"][short] - 0.25) < 0.01
+            and abs(tail["third_over_first_by_action"][short] - 1 / 9) < 0.005
+            and tail["second_over_first_by_action"][calibration] - high > 0.25
+            and profile["station_check"]["standard_step_leading_coefficients"] == ["35/2", "0", "0"]
+            and with_minus_without == ["35/2", "35/8", "35/18"]
+            and step("held", 1, short) > 0.008):
         raise ArithmeticError("The release profile or its planted control changed")
-    actions = list(transcripts["held"]["1"])
     controls = {
         "shutter_largest_difference_between_opening_words": max(
             abs(v - row[0]) for packet in transcripts["shutter"].values() for entry in packet.values()
@@ -323,19 +353,36 @@ def score(observations, withheld, key, replay, transcripts, readings):
         "half_load_step_at_calibration": down(inward("half_load", 1, "1/8", a_contact) - inward("half_load", 1, "1/8", a_home)),
         "registered_step_at_calibration": down(inward("held", 1, "1/8", a_contact) - inward("held", 1, "1/8", a_home)),
     }
+    # With the source held the bridge stays live: the neutral member at the contact home crosses onto the guide.
+    contact_standard = next(r for r in observations["records"] if r["standard"] == "contact" and r["role"] == "calibration")
+    patterns = checked(contact_standard, Q(str(observations["probability_allowance"])))
+    alone = Q(replay["source_alone_inward_first_release"][calibration])
+    member = {"contact_standard_two_upper_singles_at_calibration": down(sum(
+                  p for pattern, p in patterns.items() if pattern.count("1") == 2), 6),
+              "source_alone_inward_at_calibration": replay["source_alone_inward_first_release"][calibration],
+              "source_alone_over_standard_step": down(alone / Q(str(step("held", 1, calibration))), 6)}
     if controls["shutter_largest_difference_between_opening_words"] > 1e-12 or not controls["mirror_guide_follows_mirror_home"]:
         raise ArithmeticError("A control changed")
-    released = {action: {"home": down(inward("released", 1, action, a_home) - inward("held", 1, action, a_home), 12),
-                         "contact": down(inward("released", 1, action, a_contact) - inward("held", 1, action, a_contact), 12),
-                         "birth_minus_mirror": down(inward("released", 1, action, a_birth) - inward("released", 1, action, a_mirror), 12),
-                         "coherence_home_contact": transcripts["released"]["1"][action]["inward"][a_home][a_contact][0]}
-                for action in ("1/32", "1/8", "1/2")}
+    # Amplitudes (3, 4)/5 and (3, -4)/5 on the home word and the contact word differ by four times their product
+    # times the real element of the inward operator between the two words.
+    released = {}
+    for action in ("1/32", "1/8", "1/2"):
+        coherence = transcripts["released"]["1"][action]["inward"][a_home][a_contact][0]
+        aligned = 4 * Q(3, 5) * Q(4, 5) * Q(str(coherence))
+        released[action] = {
+            "home": down(inward("released", 1, action, a_home) - inward("held", 1, action, a_home), 12),
+            "contact": down(inward("released", 1, action, a_contact) - inward("held", 1, action, a_contact), 12),
+            "birth_minus_mirror": down(inward("released", 1, action, a_birth) - inward("released", 1, action, a_mirror), 12),
+            "coherence_home_contact": coherence,
+            "aligned_minus_reversed": down(aligned, 9),
+            "aligned_minus_reversed_over_standard_step": down(aligned / Q(str(step("held", 1, action))), 6)}
     return {
         "withheld_outcomes_inside_forecast": checks, "cohorts": rows,
         "mirror_pairs": mirror, "equal_readings_at_unequal_energy": equal,
         "coupling_needed_by_an_energy_law": couplings,
         "least_miss_of_an_affine_law_of_the_weighed_energy": down(affine),
-        "release_profile": profile, "controls": controls, "released_source_minus_held_source": released,
+        "release_profile": profile, "controls": controls, "source_member_on_the_guide": member,
+        "released_source_minus_held_source": released,
     }
 
 
