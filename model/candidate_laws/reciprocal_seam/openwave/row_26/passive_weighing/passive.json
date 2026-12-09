@@ -1,0 +1,74 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r3000",
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "camera_sha256": "b2d6d94ff0977a06fd3d8d98edcb7b556595cbf7df7ab94b8fb0419928173de4",
+  "source_sha256": "fed83171c3aacbc6af6988c453cc50aafc4be42458e6ca236708ff2f9c906b93",
+  "receiver": 1597149963,
+  "second_receiver_by_exact_symmetry": 1597150009,
+  "neutral_basis": [
+    1597149967,
+    1597149964,
+    1597149965,
+    1597149966
+  ],
+  "booked_actions": [
+    38,
+    439,
+    460,
+    467,
+    472,
+    486,
+    488,
+    507,
+    512
+  ],
+  "identity_and_arrival_weights": [
+    "86089891535413/1000000000000",
+    "-55549167063021/1000000000000",
+    "-65158381979111/1000000000000",
+    "-3840124175021/1000000000000",
+    "-20930121944399/500000000000",
+    "30796416365961/1000000000000",
+    "6382031164027/62500000000",
+    "-14398076139803/500000000000",
+    "6964477293441/200000000000",
+    "-9838466775929/200000000000"
+  ],
+  "complete_source_energy": [
+    [
+      86.0,
+      -0.5,
+      -0.5,
+      -0.5
+    ],
+    [
+      -0.5,
+      86.0,
+      0.0,
+      0.0
+    ],
+    [
+      -0.5,
+      0.0,
+      53.0,
+      0.0
+    ],
+    [
+      -0.5,
+      0.0,
+      0.0,
+      86.0
+    ]
+  ],
+  "real_observable_rank": 10,
+  "unobserved_real_directions": 6,
+  "arrival_rate_bound_per_action": "1/2",
+  "certificate": {
+    "effect_norm_error_upper": "748097/125000000000000000000000",
+    "rational_effect_norm_error_upper": "2303789/1000000000000000000000000",
+    "energy_norm_error_upper": "150927/1000000000000000000",
+    "inverse_contraction_upper": "27073/200000000000000000",
+    "exact_weight_deviation_upper": "1173557/1000000000000000"
+  }
+}

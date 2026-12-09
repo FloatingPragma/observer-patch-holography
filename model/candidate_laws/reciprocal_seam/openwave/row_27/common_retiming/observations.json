@@ -1,0 +1,8736 @@
+{
+ "schema": "oph.row27.common-retiming.observations.v1",
+ "booking": {
+  "exposure_per_landmark_at_reference_cadence": "pi/24",
+  "calibration_landmark": 12,
+  "held_landmarks": [
+   8,
+   15
+  ],
+  "prepared_landmark": 0,
+  "updates_per_landmark_at_reference_cadence": 1
+ },
+ "allowance": 1e-9,
+ "comparisons": {
+  "02c87f41c953c55e": {
+   "reference": "46b595bdad9b7c9b",
+   "test": "0406d85b623001c1"
+  },
+  "160477078a973d50": {
+   "reference": "fefb1fc32bb38e6f",
+   "test": "b2339d46a97993e7"
+  },
+  "3196a840e0f681f0": {
+   "reference": "434964ed00c5c22d",
+   "test": "41873ba3b67188dc"
+  },
+  "494eb91d5a466902": {
+   "reference": "d08899ef146e8984",
+   "test": "d1bbc5a1894049d8"
+  },
+  "57d7742dec95837b": {
+   "reference": "c2ba1b96152ed77d",
+   "test": "0341ad4e4f7cf571"
+  },
+  "616ec1d1d82673fb": {
+   "reference": "504277724a0cb6a5",
+   "test": "565669356744d5ce"
+  },
+  "8f96412f014b746b": {
+   "reference": "f69c720d8792fa97",
+   "test": "c1ebfe7be2e193d8"
+  },
+  "9df62b3f421c25b9": {
+   "reference": "d090681746d84997",
+   "test": "69ed90779cf42d40"
+  },
+  "bc289838830f1702": {
+   "reference": "b2dc67e86a9b4ea0",
+   "test": "2f4982eb0d5da8c3"
+  },
+  "c11fbdb5d3525992": {
+   "reference": "f1141e6ff3d12a84",
+   "test": "e732bb0212688191"
+  },
+  "c51e0d83515445e8": {
+   "reference": "e55e69f5694250b4",
+   "test": "642881a0837f5c9d"
+  },
+  "c83ae9000432b9fb": {
+   "reference": "5a65ce87d07a53e2",
+   "test": "fe641c5f35adc39c"
+  },
+  "d28f757a410eefd5": {
+   "reference": "8a7cb50a392b2eee",
+   "test": "945e86fd656475bb"
+  }
+ },
+ "records": {
+  "0341ad4e4f7cf571": {
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.573223304703,
+        0.426776695297,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.533493649054,
+        0.466506350946,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.611107441745,
+        0.388892558255,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.573223304703,
+        0.426776695297,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.533493649054,
+        0.466506350946,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.611107441745,
+        0.388892558255,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0.853553390593,
+        0,
+        0,
+        0.146446609407,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0.933012701892,
+        0,
+        0,
+        0.066987298108,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0.77778511651,
+        0,
+        0,
+        0.22221488349,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    }
+   ],
+   "light": {
+    "far": {
+     "receiver_landmark": 6,
+     "return_landmark": 12,
+     "first_return": "1/729"
+    },
+    "near": {
+     "receiver_landmark": 12,
+     "return_landmark": 24,
+     "first_return": "1/531441"
+    },
+    "near_held": {
+     "receiver_landmark": 12,
+     "return_landmark": 26,
+     "first_return": "1/531441"
+    }
+   },
+   "tag": {
+    "far_first_landmark": {
+     "8": 1
+    },
+    "sender_ports": {
+     "-1/3 1/3 0": 1
+    }
+   }
+  },
+  "0406d85b623001c1": {
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.700712483385,
+        0.299287516615,
+        0
+       ],
+       "parity": {
+        "odd": 0.450712483385,
+        "even": 0.549287516615,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.613785679777,
+        0.386214320223,
+        0
+       ],
+       "parity": {
+        "odd": 0.363785679777,
+        "even": 0.636214320223,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.741774801046,
+        0.258225198954,
+        0
+       ],
+       "parity": {
+        "odd": 0.491774801046,
+        "even": 0.508225198954,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.700712483385,
+        0.299287516615,
+        0
+       ],
+       "parity": {
+        "odd": 0.450712483385,
+        "even": 0.549287516615,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.613785679777,
+        0.386214320223,
+        0
+       ],
+       "parity": {
+        "odd": 0.363785679777,
+        "even": 0.636214320223,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.741774801046,
+        0.258225198954,
+        0
+       ],
+       "parity": {
+        "odd": 0.491774801046,
+        "even": 0.508225198954,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0.59857503323,
+        0,
+        0,
+        0.40142496677,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.90142496677,
+        "even": 0.09857503323,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0.772428640446,
+        0,
+        0,
+        0.227571359554,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.727571359554,
+        "even": 0.272428640446,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0.516450397909,
+        0,
+        0,
+        0.483549602091,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.983549602091,
+        "even": 0.016450397909,
+        "refused": 0
+       }
+      }
+     ]
+    }
+   ],
+   "light": {
+    "far": {
+     "receiver_landmark": 3,
+     "return_landmark": 6,
+     "first_return": "1/729"
+    },
+    "near": {
+     "receiver_landmark": 6,
+     "return_landmark": 12,
+     "first_return": "1/531441"
+    },
+    "near_held": {
+     "receiver_landmark": 6,
+     "return_landmark": 13,
+     "first_return": "1/531441"
+    }
+   },
+   "tag": {
+    "far_first_landmark": {
+     "4": 1
+    },
+    "sender_ports": {
+     "-1/3 1/3 0": 1
+    }
+   }
+  },
+  "2f4982eb0d5da8c3": {
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0.5,
+        0,
+        0,
+        0.5,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0.75,
+        0,
+        0,
+        0.25,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0.308658283817,
+        0,
+        0,
+        0.691341716183,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    }
+   ],
+   "light": {
+    "far": {
+     "receiver_landmark": 3,
+     "return_landmark": 6,
+     "first_return": "1/729"
+    },
+    "near": {
+     "receiver_landmark": 6,
+     "return_landmark": 12,
+     "first_return": "1/531441"
+    },
+    "near_held": {
+     "receiver_landmark": 6,
+     "return_landmark": 13,
+     "first_return": "1/531441"
+    }
+   },
+   "tag": {
+    "far_first_landmark": {
+     "4": 1
+    },
+    "sender_ports": {
+     "-1/3 1/3 0": 1
+    }
+   }
+  },
+  "41873ba3b67188dc": {
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0.5,
+        0,
+        0,
+        0.5,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0.75,
+        0,
+        0,
+        0.25,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0.308658283817,
+        0,
+        0,
+        0.691341716183,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    }
+   ],
+   "light": {
+    "far": {
+     "receiver_landmark": 3,
+     "return_landmark": 6,
+     "first_return": "1/729"
+    },
+    "near": {
+     "receiver_landmark": 6,
+     "return_landmark": 12,
+     "first_return": "1/531441"
+    },
+    "near_held": {
+     "receiver_landmark": 6,
+     "return_landmark": 13,
+     "first_return": "1/531441"
+    }
+   },
+   "tag": {
+    "far_first_landmark": {
+     "4": 1
+    },
+    "sender_ports": {
+     "-1/3 1/3 0": 1
+    }
+   }
+  },
+  "434964ed00c5c22d": {
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0.5,
+        0,
+        0,
+        0.5,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0.75,
+        0,
+        0,
+        0.25,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0.308658283817,
+        0,
+        0,
+        0.691341716183,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    }
+   ],
+   "light": {
+    "far": {
+     "receiver_landmark": 3,
+     "return_landmark": 6,
+     "first_return": "1/729"
+    },
+    "near": {
+     "receiver_landmark": 6,
+     "return_landmark": 12,
+     "first_return": "1/531441"
+    },
+    "near_held": {
+     "receiver_landmark": 6,
+     "return_landmark": 13,
+     "first_return": "1/531441"
+    }
+   },
+   "tag": {
+    "far_first_landmark": {
+     "4": 1
+    },
+    "sender_ports": {
+     "-1/3 1/3 0": 1
+    }
+   }
+  },
+  "46b595bdad9b7c9b": {
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0.5,
+        0,
+        0,
+        0.5,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0.75,
+        0,
+        0,
+        0.25,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0.308658283817,
+        0,
+        0,
+        0.691341716183,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    }
+   ],
+   "light": {
+    "far": {
+     "receiver_landmark": 3,
+     "return_landmark": 6,
+     "first_return": "1/729"
+    },
+    "near": {
+     "receiver_landmark": 6,
+     "return_landmark": 12,
+     "first_return": "1/531441"
+    },
+    "near_held": {
+     "receiver_landmark": 6,
+     "return_landmark": 13,
+     "first_return": "1/531441"
+    }
+   },
+   "tag": {
+    "far_first_landmark": {
+     "4": 1
+    },
+    "sender_ports": {
+     "-1/3 1/3 0": 1
+    }
+   }
+  },
+  "504277724a0cb6a5": {
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0.5,
+        0,
+        0,
+        0.5,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0.75,
+        0,
+        0,
+        0.25,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0.308658283817,
+        0,
+        0,
+        0.691341716183,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    }
+   ],
+   "light": {
+    "far": {
+     "receiver_landmark": 3,
+     "return_landmark": 6,
+     "first_return": "1/729"
+    },
+    "near": {
+     "receiver_landmark": 6,
+     "return_landmark": 12,
+     "first_return": "1/531441"
+    },
+    "near_held": {
+     "receiver_landmark": 6,
+     "return_landmark": 13,
+     "first_return": "1/531441"
+    }
+   },
+   "tag": {
+    "far_first_landmark": {
+     "4": 1
+    },
+    "sender_ports": {
+     "-1/3 1/3 0": 1
+    }
+   }
+  },
+  "565669356744d5ce": {
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0.5,
+        0,
+        0,
+        0,
+        0.5,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0.25,
+        0,
+        0,
+        0,
+        0.75,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0.691341716183,
+        0,
+        0,
+        0,
+        0.308658283817,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0.5,
+        0,
+        0,
+        0,
+        0.25,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0.25,
+        0,
+        0,
+        0,
+        0.375,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0.691341716183,
+        0,
+        0,
+        0,
+        0.154329141909,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0.5,
+        0,
+        0,
+        0,
+        0.25,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0.25,
+        0,
+        0,
+        0,
+        0.375,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0.691341716183,
+        0,
+        0,
+        0,
+        0.154329141909,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0.5,
+        0,
+        0,
+        0.5,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0.75,
+        0,
+        0,
+        0.25,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0.308658283817,
+        0,
+        0,
+        0.691341716183,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    }
+   ],
+   "light": {
+    "far": {
+     "receiver_landmark": 3,
+     "return_landmark": 6,
+     "first_return": "1/729"
+    },
+    "near": {
+     "receiver_landmark": 6,
+     "return_landmark": 12,
+     "first_return": "1/531441"
+    },
+    "near_held": {
+     "receiver_landmark": 6,
+     "return_landmark": 13,
+     "first_return": "1/531441"
+    }
+   },
+   "tag": {
+    "far_first_landmark": {
+     "3": 0.5,
+     "4": 0.5
+    },
+    "sender_ports": {
+     "-1/3 0 1/3": 0.5,
+     "-1/3 1/3 0": 0.5
+    }
+   }
+  },
+  "5a65ce87d07a53e2": {
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0.5,
+        0,
+        0,
+        0.5,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0.75,
+        0,
+        0,
+        0.25,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0.308658283817,
+        0,
+        0,
+        0.691341716183,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    }
+   ],
+   "light": {
+    "far": {
+     "receiver_landmark": 3,
+     "return_landmark": 6,
+     "first_return": "1/729"
+    },
+    "near": {
+     "receiver_landmark": 6,
+     "return_landmark": 12,
+     "first_return": "1/531441"
+    },
+    "near_held": {
+     "receiver_landmark": 6,
+     "return_landmark": 13,
+     "first_return": "1/531441"
+    }
+   },
+   "tag": {
+    "far_first_landmark": {
+     "4": 1
+    },
+    "sender_ports": {
+     "-1/3 1/3 0": 1
+    }
+   }
+  },
+  "642881a0837f5c9d": {
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0.5,
+        0,
+        0,
+        0.5,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0.75,
+        0,
+        0,
+        0.25,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0.308658283817,
+        0,
+        0,
+        0.691341716183,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    }
+   ],
+   "light": {
+    "far": {
+     "receiver_landmark": 3,
+     "return_landmark": 6,
+     "first_return": "1/729"
+    },
+    "near": {
+     "receiver_landmark": 6,
+     "return_landmark": 12,
+     "first_return": "1/531441"
+    },
+    "near_held": {
+     "receiver_landmark": 6,
+     "return_landmark": 13,
+     "first_return": "1/531441"
+    }
+   },
+   "tag": {
+    "far_first_landmark": {
+     "4": 1
+    },
+    "sender_ports": {
+     "-1/3 1/3 0": 1
+    }
+   }
+  },
+  "69ed90779cf42d40": {
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.573223304703,
+        0.426776695297,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.533493649054,
+        0.466506350946,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.611107441745,
+        0.388892558255,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.573223304703,
+        0.426776695297,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.533493649054,
+        0.466506350946,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.611107441745,
+        0.388892558255,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0.853553390593,
+        0,
+        0,
+        0.146446609407,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0.933012701892,
+        0,
+        0,
+        0.066987298108,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0.77778511651,
+        0,
+        0,
+        0.22221488349,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    }
+   ],
+   "light": {
+    "far": {
+     "receiver_landmark": 3,
+     "return_landmark": 6,
+     "first_return": "1/729"
+    },
+    "near": {
+     "receiver_landmark": 6,
+     "return_landmark": 12,
+     "first_return": "1/531441"
+    },
+    "near_held": {
+     "receiver_landmark": 6,
+     "return_landmark": 13,
+     "first_return": "1/531441"
+    }
+   },
+   "tag": {
+    "far_first_landmark": {
+     "4": 1
+    },
+    "sender_ports": {
+     "-1/3 1/3 0": 1
+    }
+   }
+  },
+  "8a7cb50a392b2eee": {
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0.5,
+        0,
+        0,
+        0.5,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0.75,
+        0,
+        0,
+        0.25,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0.308658283817,
+        0,
+        0,
+        0.691341716183,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    }
+   ],
+   "light": {
+    "far": {
+     "receiver_landmark": 3,
+     "return_landmark": 6,
+     "first_return": "1/729"
+    },
+    "near": {
+     "receiver_landmark": 6,
+     "return_landmark": 12,
+     "first_return": "1/531441"
+    },
+    "near_held": {
+     "receiver_landmark": 6,
+     "return_landmark": 13,
+     "first_return": "1/531441"
+    }
+   },
+   "tag": {
+    "far_first_landmark": {
+     "4": 1
+    },
+    "sender_ports": {
+     "-1/3 1/3 0": 1
+    }
+   }
+  },
+  "945e86fd656475bb": {
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0.5,
+        0,
+        0,
+        0,
+        0.5,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0.25,
+        0,
+        0,
+        0,
+        0.75,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0.691341716183,
+        0,
+        0,
+        0,
+        0.308658283817,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0.5,
+        0,
+        0,
+        0,
+        0.25,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0.25,
+        0,
+        0,
+        0,
+        0.375,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0.691341716183,
+        0,
+        0,
+        0,
+        0.154329141909,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0.5,
+        0,
+        0,
+        0,
+        0.25,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0.25,
+        0,
+        0,
+        0,
+        0.375,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0.691341716183,
+        0,
+        0,
+        0,
+        0.154329141909,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0.5,
+        0,
+        0,
+        0.5,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0.75,
+        0,
+        0,
+        0.25,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0.308658283817,
+        0,
+        0,
+        0.691341716183,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    }
+   ],
+   "light": {
+    "far": {
+     "receiver_landmark": 3,
+     "return_landmark": 6,
+     "first_return": "1/729"
+    },
+    "near": {
+     "receiver_landmark": 6,
+     "return_landmark": 12,
+     "first_return": "1/531441"
+    },
+    "near_held": {
+     "receiver_landmark": 6,
+     "return_landmark": 13,
+     "first_return": "1/531441"
+    }
+   },
+   "tag": {
+    "far_first_landmark": {
+     "3": 0.5,
+     "4": 0.5
+    },
+    "sender_ports": {
+     "-1/3 0 1/3": 0.5,
+     "-1/3 1/3 0": 0.5
+    }
+   }
+  },
+  "b2339d46a97993e7": {
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0.5,
+        0,
+        0,
+        0.5,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0.75,
+        0,
+        0,
+        0.25,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0.308658283817,
+        0,
+        0,
+        0.691341716183,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    }
+   ],
+   "light": {
+    "far": {
+     "receiver_landmark": 3,
+     "return_landmark": 6,
+     "first_return": "1/729"
+    },
+    "near": {
+     "receiver_landmark": 6,
+     "return_landmark": 12,
+     "first_return": "1/531441"
+    },
+    "near_held": {
+     "receiver_landmark": 6,
+     "return_landmark": 13,
+     "first_return": "1/531441"
+    }
+   },
+   "tag": {
+    "far_first_landmark": {
+     "4": 1
+    },
+    "sender_ports": {
+     "-1/3 1/3 0": 1
+    }
+   }
+  },
+  "b2dc67e86a9b4ea0": {
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0.5,
+        0,
+        0,
+        0.5,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0.75,
+        0,
+        0,
+        0.25,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0.308658283817,
+        0,
+        0,
+        0.691341716183,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    }
+   ],
+   "light": {
+    "far": {
+     "receiver_landmark": 3,
+     "return_landmark": 6,
+     "first_return": "1/729"
+    },
+    "near": {
+     "receiver_landmark": 6,
+     "return_landmark": 12,
+     "first_return": "1/531441"
+    },
+    "near_held": {
+     "receiver_landmark": 6,
+     "return_landmark": 13,
+     "first_return": "1/531441"
+    }
+   },
+   "tag": {
+    "far_first_landmark": {
+     "4": 1
+    },
+    "sender_ports": {
+     "-1/3 1/3 0": 1
+    }
+   }
+  },
+  "c1ebfe7be2e193d8": {
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0.5,
+        0,
+        0,
+        0.5,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0.75,
+        0,
+        0,
+        0.25,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0.308658283817,
+        0,
+        0,
+        0.691341716183,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    }
+   ],
+   "light": {
+    "far": {
+     "receiver_landmark": 3,
+     "return_landmark": 7,
+     "first_return": "1/729"
+    },
+    "near": {
+     "receiver_landmark": 6,
+     "return_landmark": 13,
+     "first_return": "1/531441"
+    },
+    "near_held": {
+     "receiver_landmark": 6,
+     "return_landmark": 14,
+     "first_return": "1/531441"
+    }
+   },
+   "tag": {
+    "far_first_landmark": {
+     "4": 1
+    },
+    "sender_ports": {
+     "-1/3 1/3 0": 1
+    }
+   }
+  },
+  "c2ba1b96152ed77d": {
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0.5,
+        0,
+        0,
+        0.5,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0.75,
+        0,
+        0,
+        0.25,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0.308658283817,
+        0,
+        0,
+        0.691341716183,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    }
+   ],
+   "light": {
+    "far": {
+     "receiver_landmark": 3,
+     "return_landmark": 6,
+     "first_return": "1/729"
+    },
+    "near": {
+     "receiver_landmark": 6,
+     "return_landmark": 12,
+     "first_return": "1/531441"
+    },
+    "near_held": {
+     "receiver_landmark": 6,
+     "return_landmark": 13,
+     "first_return": "1/531441"
+    }
+   },
+   "tag": {
+    "far_first_landmark": {
+     "4": 1
+    },
+    "sender_ports": {
+     "-1/3 1/3 0": 1
+    }
+   }
+  },
+  "d08899ef146e8984": {
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0.5,
+        0,
+        0,
+        0.5,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0.75,
+        0,
+        0,
+        0.25,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0.308658283817,
+        0,
+        0,
+        0.691341716183,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    }
+   ],
+   "light": {
+    "far": {
+     "receiver_landmark": 3,
+     "return_landmark": 6,
+     "first_return": "1/729"
+    },
+    "near": {
+     "receiver_landmark": 6,
+     "return_landmark": 12,
+     "first_return": "1/531441"
+    },
+    "near_held": {
+     "receiver_landmark": 6,
+     "return_landmark": 13,
+     "first_return": "1/531441"
+    }
+   },
+   "tag": {
+    "far_first_landmark": {
+     "4": 1
+    },
+    "sender_ports": {
+     "-1/3 1/3 0": 1
+    }
+   }
+  },
+  "d090681746d84997": {
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0.5,
+        0,
+        0,
+        0.5,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0.75,
+        0,
+        0,
+        0.25,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0.308658283817,
+        0,
+        0,
+        0.691341716183,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    }
+   ],
+   "light": {
+    "far": {
+     "receiver_landmark": 3,
+     "return_landmark": 6,
+     "first_return": "1/729"
+    },
+    "near": {
+     "receiver_landmark": 6,
+     "return_landmark": 12,
+     "first_return": "1/531441"
+    },
+    "near_held": {
+     "receiver_landmark": 6,
+     "return_landmark": 13,
+     "first_return": "1/531441"
+    }
+   },
+   "tag": {
+    "far_first_landmark": {
+     "4": 1
+    },
+    "sender_ports": {
+     "-1/3 1/3 0": 1
+    }
+   }
+  },
+  "d1bbc5a1894049d8": {
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0.5,
+        0,
+        0,
+        0,
+        0.5,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0.25,
+        0,
+        0,
+        0,
+        0.75,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0.691341716183,
+        0,
+        0,
+        0,
+        0.308658283817,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0.5,
+        0,
+        0,
+        0,
+        0.25,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0.25,
+        0,
+        0,
+        0,
+        0.375,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0.691341716183,
+        0,
+        0,
+        0,
+        0.154329141909,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0.5,
+        0,
+        0,
+        0,
+        0.25,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0.25,
+        0,
+        0,
+        0,
+        0.375,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0.691341716183,
+        0,
+        0,
+        0,
+        0.154329141909,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0.5,
+        0,
+        0,
+        0.5,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0.75,
+        0,
+        0,
+        0.25,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0.308658283817,
+        0,
+        0,
+        0.691341716183,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    }
+   ],
+   "light": {
+    "far": {
+     "receiver_landmark": 3,
+     "return_landmark": 6,
+     "first_return": "1/729"
+    },
+    "near": {
+     "receiver_landmark": 6,
+     "return_landmark": 12,
+     "first_return": "1/531441"
+    },
+    "near_held": {
+     "receiver_landmark": 6,
+     "return_landmark": 13,
+     "first_return": "1/531441"
+    }
+   },
+   "tag": {
+    "far_first_landmark": {
+     "3": 0.5,
+     "4": 0.5
+    },
+    "sender_ports": {
+     "-1/3 0 1/3": 0.5,
+     "-1/3 1/3 0": 0.5
+    }
+   }
+  },
+  "e55e69f5694250b4": {
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0.5,
+        0,
+        0,
+        0.5,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0.75,
+        0,
+        0,
+        0.25,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0.308658283817,
+        0,
+        0,
+        0.691341716183,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    }
+   ],
+   "light": {
+    "far": {
+     "receiver_landmark": 3,
+     "return_landmark": 6,
+     "first_return": "1/729"
+    },
+    "near": {
+     "receiver_landmark": 6,
+     "return_landmark": 12,
+     "first_return": "1/531441"
+    },
+    "near_held": {
+     "receiver_landmark": 6,
+     "return_landmark": 13,
+     "first_return": "1/531441"
+    }
+   },
+   "tag": {
+    "far_first_landmark": {
+     "4": 1
+    },
+    "sender_ports": {
+     "-1/3 1/3 0": 1
+    }
+   }
+  },
+  "e732bb0212688191": {
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0.5,
+        0,
+        0,
+        0.5,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0.75,
+        0,
+        0,
+        0.25,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0.308658283817,
+        0,
+        0,
+        0.691341716183,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    }
+   ],
+   "light": {
+    "far": {
+     "receiver_landmark": 3,
+     "return_landmark": 6,
+     "first_return": "1/729"
+    },
+    "near": {
+     "receiver_landmark": 6,
+     "return_landmark": 12,
+     "first_return": "1/531441"
+    },
+    "near_held": {
+     "receiver_landmark": 6,
+     "return_landmark": 13,
+     "first_return": "1/531441"
+    }
+   },
+   "tag": {
+    "far_first_landmark": {
+     "4": 1
+    },
+    "sender_ports": {
+     "-1/3 1/3 0": 1
+    }
+   }
+  },
+  "f1141e6ff3d12a84": {
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0.5,
+        0,
+        0,
+        0.5,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0.75,
+        0,
+        0,
+        0.25,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0.308658283817,
+        0,
+        0,
+        0.691341716183,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    }
+   ],
+   "light": {
+    "far": {
+     "receiver_landmark": 3,
+     "return_landmark": 6,
+     "first_return": "1/729"
+    },
+    "near": {
+     "receiver_landmark": 6,
+     "return_landmark": 12,
+     "first_return": "1/531441"
+    },
+    "near_held": {
+     "receiver_landmark": 6,
+     "return_landmark": 13,
+     "first_return": "1/531441"
+    }
+   },
+   "tag": {
+    "far_first_landmark": {
+     "4": 1
+    },
+    "sender_ports": {
+     "-1/3 1/3 0": 1
+    }
+   }
+  },
+  "f69c720d8792fa97": {
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0.5,
+        0,
+        0,
+        0.5,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0.75,
+        0,
+        0,
+        0.25,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0.308658283817,
+        0,
+        0,
+        0.691341716183,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    }
+   ],
+   "light": {
+    "far": {
+     "receiver_landmark": 3,
+     "return_landmark": 6,
+     "first_return": "1/729"
+    },
+    "near": {
+     "receiver_landmark": 6,
+     "return_landmark": 12,
+     "first_return": "1/531441"
+    },
+    "near_held": {
+     "receiver_landmark": 6,
+     "return_landmark": 13,
+     "first_return": "1/531441"
+    }
+   },
+   "tag": {
+    "far_first_landmark": {
+     "4": 1
+    },
+    "sender_ports": {
+     "-1/3 1/3 0": 1
+    }
+   }
+  },
+  "fe641c5f35adc39c": {
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0.5,
+        0,
+        0,
+        0,
+        0.5,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0.25,
+        0,
+        0,
+        0,
+        0.75,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0.691341716183,
+        0,
+        0,
+        0,
+        0.308658283817,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0.5,
+        0,
+        0,
+        0,
+        0.25,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0.25,
+        0,
+        0,
+        0,
+        0.375,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0.691341716183,
+        0,
+        0,
+        0,
+        0.154329141909,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0.5,
+        0,
+        0,
+        0,
+        0.25,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0.25,
+        0,
+        0,
+        0,
+        0.375,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0.691341716183,
+        0,
+        0,
+        0,
+        0.154329141909,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0.5,
+        0,
+        0,
+        0.5,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0.75,
+        0,
+        0,
+        0.25,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0.308658283817,
+        0,
+        0,
+        0.691341716183,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    }
+   ],
+   "light": {
+    "far": {
+     "receiver_landmark": 3,
+     "return_landmark": 6,
+     "first_return": "1/729"
+    },
+    "near": {
+     "receiver_landmark": 6,
+     "return_landmark": 12,
+     "first_return": "1/531441"
+    },
+    "near_held": {
+     "receiver_landmark": 6,
+     "return_landmark": 13,
+     "first_return": "1/531441"
+    }
+   },
+   "tag": {
+    "far_first_landmark": {
+     "3": 0.5,
+     "4": 0.5
+    },
+    "sender_ports": {
+     "-1/3 0 1/3": 0.5,
+     "-1/3 1/3 0": 0.5
+    }
+   }
+  },
+  "fefb1fc32bb38e6f": {
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0,
+        "even": 1,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.5,
+        0.5,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.75,
+        0.25,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.625,
+        0.375,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0,
+        0,
+        0,
+        0.845670858091,
+        0.154329141909,
+        0
+       ],
+       "parity": {
+        "odd": 0.25,
+        "even": 0.75,
+        "refused": 0
+       }
+      }
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visits": [
+      {
+       "landmark": 0,
+       "stock": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 12,
+       "stock": [
+        0,
+        0.5,
+        0,
+        0,
+        0.5,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 8,
+       "stock": [
+        0,
+        0.75,
+        0,
+        0,
+        0.25,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      },
+      {
+       "landmark": 15,
+       "stock": [
+        0,
+        0.308658283817,
+        0,
+        0,
+        0.691341716183,
+        0,
+        0
+       ],
+       "parity": {
+        "odd": 0.5,
+        "even": 0.5,
+        "refused": 0
+       }
+      }
+     ]
+    }
+   ],
+   "light": {
+    "far": {
+     "receiver_landmark": 3,
+     "return_landmark": 6,
+     "first_return": "1/729"
+    },
+    "near": {
+     "receiver_landmark": 6,
+     "return_landmark": 12,
+     "first_return": "1/531441"
+    },
+    "near_held": {
+     "receiver_landmark": 6,
+     "return_landmark": 13,
+     "first_return": "1/531441"
+    }
+   },
+   "tag": {
+    "far_first_landmark": {
+     "4": 1
+    },
+    "sender_ports": {
+     "-1/3 1/3 0": 1
+    }
+   }
+  }
+ }
+}

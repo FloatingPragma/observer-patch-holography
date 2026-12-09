@@ -1,0 +1,179 @@
+{
+  "calibration_gain": [
+    0.2499998675452315,
+    0.25000002649095976
+  ],
+  "ordinary_mass_standard": "1/3",
+  "counted_mass_standards": {
+    "blank": "0",
+    "ordinary": "1/3",
+    "held": "19/33"
+  },
+  "source_hashes": {
+    "publication.json.gz": "c6fbb3f32c125d53f9ac5988d56db73ab613c30b48e3fe8fa3a1525cc1370909",
+    "null_beam.json.gz": "8c363674a33058af6863c976085eaa51e223cb1c3a6d7bb8f11dd2901d31409b",
+    "dust-clocks.json.gz": "7169a7ba0f3915eed044712c37106a2d733cff920f1493128862335a99b7499f"
+  },
+  "arms": {
+    "blank": {
+      "events": 59,
+      "interior_mass_length": [
+        -5e-324,
+        3.673419846319649e-40
+      ],
+      "interior_shell_mass": [
+        -5e-324,
+        1.607122034248754e-40
+      ],
+      "interior_source_mass": [
+        -5e-324,
+        1.4693687170274323e-39
+      ],
+      "exterior_clock_mass": [
+        -0.000209265784544736,
+        0.0002092648722203063
+      ],
+      "exterior_bearing_mass": [
+        -3.5098870267473298e-06,
+        3.5106969928700733e-06
+      ],
+      "joint_mass_length": [
+        -5e-324,
+        3.673419846319649e-40
+      ]
+    },
+    "ordinary": {
+      "events": 59,
+      "interior_mass_length": [
+        0.08333333333333331,
+        0.08333333333333334
+      ],
+      "interior_shell_mass": [
+        0.03645832947006877,
+        0.03645835264966397
+      ],
+      "interior_source_mass": [
+        0.3333332980120574,
+        0.3333335099397849
+      ],
+      "exterior_clock_mass": [
+        0.3331398057211397,
+        0.33355625228832303
+      ],
+      "exterior_bearing_mass": [
+        0.3333300421400766,
+        0.3333367787632433
+      ],
+      "joint_mass_length": [
+        0.08333333333333331,
+        0.08333333333333334
+      ]
+    },
+    "held": {
+      "events": 59,
+      "interior_mass_length": [
+        0.1439393939393939,
+        0.14393939393939395
+      ],
+      "interior_shell_mass": [
+        0.06297347817557333,
+        0.06297351821305595
+      ],
+      "interior_source_mass": [
+        0.5757575147480991,
+        0.5757578808050829
+      ],
+      "exterior_clock_mass": [
+        0.5755115925699693,
+        0.5759263854511086
+      ],
+      "exterior_bearing_mass": [
+        0.5757544064710117,
+        0.5757609732163614
+      ],
+      "joint_mass_length": [
+        0.1439393939393939,
+        0.14393939393939395
+      ]
+    },
+    "half_collar_force": {
+      "events": 59,
+      "interior_mass_length": [
+        0.11363636363636362,
+        0.11363636363636365
+      ],
+      "interior_shell_mass": [
+        0.04971590382282106,
+        0.04971593543135996
+      ],
+      "interior_source_mass": [
+        0.4545454063800783,
+        0.4545456953724339
+      ]
+    },
+    "blind_collar_work": {
+      "events": 59,
+      "interior_mass_length": [
+        0.1439393939393939,
+        0.14393939393939395
+      ],
+      "interior_shell_mass": [
+        0.06297347817557333,
+        0.06297351821305595
+      ],
+      "interior_source_mass": [
+        0.5757575147480991,
+        0.5757578808050829
+      ]
+    }
+  },
+  "collar_fraction_of_ordinary_coupling": {
+    "held": [
+      0.9999990198342968,
+      1.00000140402123
+    ],
+    "half_collar_force": [
+      0.49999907281621075,
+      0.5000011391115528
+    ],
+    "blind_collar_work": [
+      0.9999990198342968,
+      1.00000140402123
+    ]
+  },
+  "native_tag_check": {
+    "selected_lower_birth_owners": [
+      1597149965,
+      1597173462
+    ],
+    "r3000_manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "rim_component": 79044077650042,
+    "r7904_manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+    "guard_optics_source_owners": [
+      1597173349,
+      1597173351,
+      1597173357,
+      1597173354,
+      1597173365,
+      1597173370
+    ],
+    "guard_receipt_sha256": "031876f0fbf03c0c35f907522b3222fe52149ee6c5e878c064d12ccfae06c439",
+    "matched_guard_branch_pairs": 64,
+    "guard_rate_and_measured_deliberate_wait": [
+      [
+        1.0,
+        2
+      ],
+      [
+        1.0,
+        2
+      ],
+      [
+        1.0,
+        3
+      ]
+    ],
+    "rim_receipt_sha256": "117c48aaac7bbd20854e5a93f128ac964b126b829e46bb2798e496226f366311",
+    "rim_scope": "On each selected path the adjacent retained singles contribute +2/3 in total. Including the strictly formed lower endpoint gives -1/3. Including the upper endpoint gives +2/3. These are sums of sharp local stock charges. Independently prepared neighbouring singles and a weak endpoint give these same records. The acquisition supplies no paired colour representation, binding, joint free motion or flavour measurement on the three-station support."
+  }
+}

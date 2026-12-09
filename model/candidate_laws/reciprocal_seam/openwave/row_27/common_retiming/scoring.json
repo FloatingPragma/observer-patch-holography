@@ -1,0 +1,81 @@
+{
+ "schema": "oph.row27.common-retiming.setting-key.v1",
+ "salt": "e68c6af9571087f7f5eb515a3aa4aba3",
+ "comparisons": {
+  "02c87f41c953c55e": {
+   "kind": "planted_detuning",
+   "orientation": "1,1",
+   "setting": {
+    "detuning": 1
+   }
+  },
+  "160477078a973d50": {
+   "kind": "null",
+   "orientation": "1,0",
+   "setting": null
+  },
+  "3196a840e0f681f0": {
+   "kind": "null",
+   "orientation": "0,0",
+   "setting": null
+  },
+  "494eb91d5a466902": {
+   "kind": "source",
+   "orientation": "0,1",
+   "setting": null
+  },
+  "57d7742dec95837b": {
+   "kind": "planted_common",
+   "orientation": "1,1",
+   "setting": {
+    "factor": 0.5
+   }
+  },
+  "616ec1d1d82673fb": {
+   "kind": "source",
+   "orientation": "0,0",
+   "setting": null
+  },
+  "8f96412f014b746b": {
+   "kind": "planted_reply_wait",
+   "orientation": "1,1",
+   "setting": {
+    "wait": 1
+   }
+  },
+  "9df62b3f421c25b9": {
+   "kind": "planted_hand_rate",
+   "orientation": "1,1",
+   "setting": {
+    "factor": 0.5
+   }
+  },
+  "bc289838830f1702": {
+   "kind": "null",
+   "orientation": "0,1",
+   "setting": null
+  },
+  "c11fbdb5d3525992": {
+   "kind": "null",
+   "orientation": "1,1",
+   "setting": null
+  },
+  "c51e0d83515445e8": {
+   "kind": "loop_source",
+   "orientation": "1,1",
+   "setting": {
+    "field": "three thirds around the face of 1597173349 1597173357 1597173354 1597173365 1597173373 1597173370"
+   }
+  },
+  "c83ae9000432b9fb": {
+   "kind": "source",
+   "orientation": "1,1",
+   "setting": null
+  },
+  "d28f757a410eefd5": {
+   "kind": "source",
+   "orientation": "1,0",
+   "setting": null
+  }
+ }
+}

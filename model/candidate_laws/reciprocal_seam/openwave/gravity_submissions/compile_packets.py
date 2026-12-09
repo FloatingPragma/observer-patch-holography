@@ -34,6 +34,34 @@ def compile_row(row, commit, output):
         files[name] = contents
     name = (draft / "PR_DRAFT.md").as_posix()
     files[name] = at_pin(name)
+    clock_mass = "row_26.tagged_mass_response.clock_monopole.clock_mass"
+    row_replays = {
+        26: ("row_26.tagged_mass_response.finite_balance", "row_26.passive_weighing.counts",
+             "row_26.released_probe_ranges.experiment", "row_26.tagged_mass_response.released_source.release",
+             "row_26.tagged_mass_response.released_source.matched_rim", clock_mass),
+        27: ("row_27.clock_reconstruction.experiment", "row_27.source_written_clock.experiment",
+             "row_27.common_retiming.experiment", clock_mass),
+    }
+    replay_commands = "".join(
+        f"  python -B -m model.candidate_laws.reciprocal_seam.openwave.{module} --verify\n"
+        for module in row_replays.get(row, ())
+    )
+    if row in (26, 27):
+        for command in (
+            "row_27.tagged_clock_survey.matched_pilot",
+            "row_26.tagged_mass_response.remote_calorimeter.calorimeter --verify",
+            "row_26.tagged_mass_response.remote_calorimeter.active_readout --verify",
+            "row_26.tagged_mass_response.remote_calorimeter.reviewer",
+            "row_26.tagged_mass_response.released_source.central_variance --verify",
+            "row_27.tagged_clock_survey.material_hands",
+            "row_26.tagged_mass_response.strain_identification.joint_support --verify",
+            "row_27.tagged_clock_survey.rate_identification.clock_spectrum --verify",
+            "row_26.tagged_mass_response.clock_monopole.release_test --verify",
+        ):
+            replay_commands += f"  python -B -m model.candidate_laws.reciprocal_seam.openwave.{command}\n"
+    if row == 27:
+        for module in ("measure", "pulse_spectrum", "paired_receivers"):
+            replay_commands += f"  python -B -m model.candidate_laws.reciprocal_seam.openwave.row_27.tagged_clock_survey.{module}\n"
     files["README.txt"] = (
         f"OW-{row} | Reciprocal Seam research packet | 20261203-electric-seams-v1\n\n"
         f"Start with {name}. It identifies the named observers, preparations, "
@@ -45,6 +73,7 @@ def compile_row(row, commit, output):
         "  LC_ALL=C shasum -a 256 -c SHA256SUMS\n\n"
         "Run the following independent comparisons with a Python environment containing "
         "the packages in model/requirements.txt. These use the included finite evidence.\n"
+        f"{replay_commands}"
         f"  python -B -m {MASS_GRAVITY}.two_nulls\n"
         f"  python -B -m {MASS_GRAVITY}.release.native_passage\n"
         f"  python -B -m {MASS_GRAVITY}.stress.strain.comparison\n"

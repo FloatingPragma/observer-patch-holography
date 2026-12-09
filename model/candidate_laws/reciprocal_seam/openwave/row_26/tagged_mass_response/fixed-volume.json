@@ -1,0 +1,46 @@
+{
+  "comparison_ball_volume_radius": "1/4",
+  "example_units": "arbitrary common chart length",
+  "area_derivative_over_4pi": "1/320",
+  "arms": {
+    "-1/16": {
+      "central_einstein_uu": "3/4",
+      "ricci_scalar": "9/4",
+      "coordinate_radius_over_control": [
+        "40094372671/40000000000",
+        "125294914597/125000000000"
+      ],
+      "area_over_control": [
+        "249213296503/250000000000",
+        "996853186013/1000000000000"
+      ],
+      "relative_area_approx": 0.996853186
+    },
+    "0": {
+      "central_einstein_uu": "0",
+      "ricci_scalar": "0",
+      "coordinate_radius_over_control": [
+        "1",
+        "1000000000001/1000000000000"
+      ],
+      "area_over_control": [
+        "1",
+        "1000000000001/1000000000000"
+      ],
+      "relative_area_approx": 1.0
+    },
+    "1/16": {
+      "central_einstein_uu": "-3/4",
+      "ricci_scalar": "-9/4",
+      "coordinate_radius_over_control": [
+        "498835776071/500000000000",
+        "997671552143/1000000000000"
+      ],
+      "area_over_control": [
+        "501551781277/500000000000",
+        "200620712511/200000000000"
+      ],
+      "relative_area_approx": 1.0031035626
+    }
+  }
+}

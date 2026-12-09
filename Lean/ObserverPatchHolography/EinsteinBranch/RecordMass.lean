@@ -50,4 +50,20 @@ preserves the acceleration on that body's entire set of weak-field probes. -/
 theorem passive_scale (mp mi k : ℝ) (hi : mi ≠ 0) (hk : k ≠ 0) :
     (k*mp)/(k*mi)=mp/mi := by field_simp
 
+/-- Weigh a static source from two calibrated exterior mass lengths and one
+independently known increment in source units. The common coupling is a
+hypothesis on the two preparations. The absolute baseline is withheld. -/
+theorem weigh_with_increment (m dm k μ₀ μ₁ : ℝ)
+    (hk : k ≠ 0) (hd : dm ≠ 0)
+    (h₀ : μ₀ = k * m) (h₁ : μ₁ = k * (m + dm)) :
+    k = (μ₁ - μ₀) / dm ∧ m = dm * μ₀ / (μ₁ - μ₀) := by
+  subst μ₀
+  subst μ₁
+  have diff : k * (m + dm) - k * m = k * dm := by ring
+  rw [diff]
+  constructor
+  · exact (eq_div_iff hd).2 rfl
+  · apply (eq_div_iff (mul_ne_zero hk hd)).2
+    ring
+
 end OPH.EinsteinBranch.RecordMass

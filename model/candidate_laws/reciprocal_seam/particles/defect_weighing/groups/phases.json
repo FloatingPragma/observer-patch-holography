@@ -1,0 +1,62 @@
+[
+  {
+    "run": "level202-r2582",
+    "manifest_sha256": "51ae4864b4f0fc8c6ad85a5cbd39d03dea83904c1167f4027500914d001621f1",
+    "predicted_contact_difference": "1",
+    "bookings": 9,
+    "phase_dial_radians": 1.52587890625e-05,
+    "shots_per_arm": 1125899906842624,
+    "quadrature_clicks": {
+      "even": 563050916444509,
+      "odd": 563059463822417
+    },
+    "ideal_finite_phase_slope": 0.9999999822951668,
+    "finite_slope_bias_bound": 0.0020332380663603544,
+    "simultaneous_count_error": 0.009879746973308276,
+    "reading": 0.9950457499362528,
+    "interval": [
+      0.9831327648965842,
+      1.0069587349759215
+    ]
+  },
+  {
+    "run": "level202-r3000",
+    "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "predicted_contact_difference": "1",
+    "bookings": 11,
+    "phase_dial_radians": 1.52587890625e-05,
+    "shots_per_arm": 1125899906842624,
+    "quadrature_clicks": {
+      "even": 562982170063179,
+      "odd": 562990759588964
+    },
+    "ideal_finite_phase_slope": 0.9999999976619924,
+    "finite_slope_bias_bound": 0.0037122631911188364,
+    "simultaneous_count_error": 0.009879746973308276,
+    "reading": 0.9999524086015299,
+    "interval": [
+      0.9863603984371028,
+      1.013544418765957
+    ]
+  },
+  {
+    "run": "level202-r7904",
+    "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+    "predicted_contact_difference": "1",
+    "bookings": 12,
+    "phase_dial_radians": 1.52587890625e-05,
+    "shots_per_arm": 1125899906842624,
+    "quadrature_clicks": {
+      "even": 563057340566557,
+      "odd": 563065931760663
+    },
+    "ideal_finite_phase_slope": 0.9999999800541755,
+    "finite_slope_bias_bound": 0.004819527268409729,
+    "simultaneous_count_error": 0.009879746973308276,
+    "reading": 1.0001466267276555,
+    "interval": [
+      0.9854473524859375,
+      1.0148459009693735
+    ]
+  }
+]

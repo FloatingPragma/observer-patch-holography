@@ -1,0 +1,156 @@
+{
+  "bonds": [
+    [
+      52,
+      40
+    ],
+    [
+      52,
+      55
+    ],
+    [
+      52,
+      20
+    ],
+    [
+      40,
+      228
+    ],
+    [
+      40,
+      43
+    ]
+  ],
+  "distinct_boundary_records": 8,
+  "finite_colour_completion": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "finite_contact_action": 0.25,
+  "finite_time_results": {
+    "dephased_A": {
+      "escaped_probability": 0.060681198,
+      "initial_energy": "1",
+      "remaining_seam_energy": 0.987517762,
+      "signed_quadratic_coefficient": "-1/5",
+      "transferred_energy": 0.012482238
+    },
+    "dephased_B": {
+      "escaped_probability": 0.060687563,
+      "initial_energy": "1/2",
+      "remaining_seam_energy": 0.511829792,
+      "signed_quadratic_coefficient": "1/5",
+      "transferred_energy": -0.011829792
+    },
+    "exchange_even": {
+      "escaped_probability": 0.060692392,
+      "initial_energy": "1/4",
+      "remaining_seam_energy": 0.279974755,
+      "signed_quadratic_coefficient": "1/2",
+      "transferred_energy": -0.029974755
+    },
+    "exchange_odd": {
+      "escaped_probability": 0.060676368,
+      "initial_energy": "5/4",
+      "remaining_seam_energy": 1.219372799,
+      "signed_quadratic_coefficient": "-1/2",
+      "transferred_energy": 0.030627201
+    }
+  },
+  "full_release_quadratic_escape": "1 for every density on the two original openings",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "one_step_color_completions": 81,
+  "owners_in_local_order": [
+    52,
+    40,
+    55,
+    20,
+    228,
+    43
+  ],
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "source_work_with_all_side_contacts_parked": "minus 2 contact units in every arm",
+  "stationary_six_owners": {
+    "holding_actions": 91,
+    "kept_contacts": 5,
+    "max_coherence_multiplier_bound": 1e-08,
+    "maximum_ideal_action": 51.77599079,
+    "moment_gram_rank": 14,
+    "parked_boundary": [
+      {
+        "inside": 55,
+        "opening_cost": "17/2",
+        "outer_stock": 0,
+        "outside": 53,
+        "steady_differential": 0.0
+      },
+      {
+        "inside": 20,
+        "opening_cost": "17/2",
+        "outer_stock": 0,
+        "outside": 23,
+        "steady_differential": 0.0
+      },
+      {
+        "inside": 20,
+        "opening_cost": "0",
+        "outer_stock": 1,
+        "outside": 200,
+        "steady_differential": -0.0175579152
+      },
+      {
+        "inside": 228,
+        "opening_cost": "0",
+        "outer_stock": 1,
+        "outside": 248,
+        "steady_differential": 0.0299454155
+      },
+      {
+        "inside": 43,
+        "opening_cost": "1/2",
+        "outer_stock": 4,
+        "outside": 41,
+        "steady_differential": 0.0381240467
+      },
+      {
+        "inside": 43,
+        "opening_cost": "1/2",
+        "outer_stock": 5,
+        "outside": 42,
+        "steady_differential": -0.0680694622
+      }
+    ],
+    "return_work_estimate": -0.01747298240661621,
+    "return_work_interval_99": [
+      -0.0188498,
+      -0.0160962
+    ],
+    "seed": 2026120926,
+    "source_energy_A_minus_B": "1/2",
+    "total_opening_differential": "0",
+    "total_steady_return_differential": -0.0175579152,
+    "total_steady_return_differential_exact": "-52650354826724025825473621994375745664498969089635172036402903636151852342154451431508697737639956555509543448632646131605373130043684124096544264476320678169710428084969574902838261513485/2998667791403371945465564496422260958780752885586094869147372587415381630441782103888512585040483302444127702540808890316559780244846036322456077494379015084359862246798660196757942776773372",
+    "unequal_stock_counts_A_B": [
+      [
+        4194304,
+        4194304,
+        1052772,
+        1153857,
+        3890916,
+        3344454
+      ],
+      [
+        4194304,
+        4194304,
+        1199990,
+        902146,
+        3571200,
+        3915237
+      ]
+    ],
+    "virtual_copies_per_bank": 4194304
+  }
+}

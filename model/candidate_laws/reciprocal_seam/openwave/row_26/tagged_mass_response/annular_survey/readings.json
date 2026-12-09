@@ -1,0 +1,2963 @@
+{
+  "construction": "Interval Echo with published records, spherical dust exterior",
+  "input_sha256_lf": "7169a7ba0f3915eed044712c37106a2d733cff920f1493128862335a99b7499f",
+  "inner_areal_radius_standard": 8,
+  "target_annular_proper_volume_over_4pi": "1216/3",
+  "clock_bin": 9.5367431640625e-07,
+  "reduced_station_labels": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11,
+    13,
+    19,
+    22,
+    23,
+    26,
+    27,
+    32
+  ],
+  "independent_clock_origins_tested": true,
+  "unresolved_radial_strip_rejected": true,
+  "archived_area_ratios": {
+    "blank": {
+      "equal": [
+        0.99999557,
+        1.00000443
+      ],
+      "unequal": [
+        2.24999002,
+        2.25000998
+      ]
+    },
+    "ordinary": {
+      "equal": [
+        0.99999557,
+        1.00000443
+      ],
+      "unequal": [
+        2.24999072,
+        2.2500107
+      ]
+    },
+    "held": {
+      "equal": [
+        0.99999557,
+        1.00000443
+      ],
+      "unequal": [
+        2.24998808,
+        2.25000806
+      ]
+    }
+  },
+  "wrong_source_inner_bearing": [
+    1.92396394,
+    1.92398104
+  ],
+  "arms": {
+    "blank": {
+      "records": [
+        {
+          "station": 1,
+          "radial_bins": [
+            1048576,
+            1572864
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              14757101,
+              16067821
+            ],
+            "receiver_bearing_radians": 0.5147166973
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              16067821,
+              17902829
+            ],
+            "receiver_bearing_radians": 0.5324808539
+          }
+        },
+        {
+          "station": 2,
+          "radial_bins": [
+            1114112,
+            2162688
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              14985835,
+              16296555
+            ],
+            "receiver_bearing_radians": 0.5061050976
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              16296555,
+              18131563
+            ],
+            "receiver_bearing_radians": 0.5410924536
+          }
+        },
+        {
+          "station": 3,
+          "radial_bins": [
+            1179648,
+            2752512
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              15215647,
+              16526367
+            ],
+            "receiver_bearing_radians": 0.4977530276
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              16526367,
+              18361375
+            ],
+            "receiver_bearing_radians": 0.5494445236
+          }
+        },
+        {
+          "station": 4,
+          "radial_bins": [
+            1245184,
+            3342336
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              15446489,
+              16757209
+            ],
+            "receiver_bearing_radians": 0.4896500432
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              16757209,
+              18592217
+            ],
+            "receiver_bearing_radians": 0.557547508
+          }
+        },
+        {
+          "station": 5,
+          "radial_bins": [
+            1310720,
+            3932160
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              15678315,
+              16989035
+            ],
+            "receiver_bearing_radians": 0.4817861835
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              16989035,
+              18824043
+            ],
+            "receiver_bearing_radians": 0.5654113677
+          }
+        },
+        {
+          "station": 6,
+          "radial_bins": [
+            1376256,
+            4521984
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              15911083,
+              17221803
+            ],
+            "receiver_bearing_radians": 0.4741519481
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              17221803,
+              19056811
+            ],
+            "receiver_bearing_radians": 0.5730456031
+          }
+        },
+        {
+          "station": 7,
+          "radial_bins": [
+            1441792,
+            5111808
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              16144751,
+              17455471
+            ],
+            "receiver_bearing_radians": 0.4667382763
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              17455471,
+              19290479
+            ],
+            "receiver_bearing_radians": 0.5804592749
+          }
+        },
+        {
+          "station": 8,
+          "radial_bins": [
+            1507328,
+            5701632
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              16379281,
+              17690001
+            ],
+            "receiver_bearing_radians": 0.4595365263
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              17690001,
+              19525009
+            ],
+            "receiver_bearing_radians": 0.5876610249
+          }
+        },
+        {
+          "station": 9,
+          "radial_bins": [
+            1572864,
+            6291456
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              16614636,
+              17925356
+            ],
+            "receiver_bearing_radians": 0.4525384555
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              17925356,
+              19760364
+            ],
+            "receiver_bearing_radians": 0.5946590957
+          }
+        },
+        {
+          "station": 10,
+          "radial_bins": [
+            1638400,
+            6881280
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              16850783,
+              18161503
+            ],
+            "receiver_bearing_radians": 0.4457362008
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              18161503,
+              19996511
+            ],
+            "receiver_bearing_radians": 0.6014613504
+          }
+        },
+        {
+          "station": 11,
+          "radial_bins": [
+            1703936,
+            7471104
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              17087687,
+              18398407
+            ],
+            "receiver_bearing_radians": 0.4391222608
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              18398407,
+              20233415
+            ],
+            "receiver_bearing_radians": 0.6080752904
+          }
+        },
+        {
+          "station": 12,
+          "radial_bins": [
+            1769472,
+            8060928
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              17325319,
+              18636039
+            ],
+            "receiver_bearing_radians": 0.4326894774
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              18636039,
+              20471047
+            ],
+            "receiver_bearing_radians": 0.6145080738
+          }
+        },
+        {
+          "station": 13,
+          "radial_bins": [
+            1835008,
+            8650752
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              17563648,
+              18874368
+            ],
+            "receiver_bearing_radians": 0.4264310197
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              18874368,
+              20709376
+            ],
+            "receiver_bearing_radians": 0.6207665315
+          }
+        },
+        {
+          "station": 14,
+          "radial_bins": [
+            1900544,
+            9240576
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              17802647,
+              19113367
+            ],
+            "receiver_bearing_radians": 0.4203403669
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19113367,
+              20948375
+            ],
+            "receiver_bearing_radians": 0.6268571843
+          }
+        },
+        {
+          "station": 15,
+          "radial_bins": [
+            1966080,
+            9830400
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              18042288,
+              19353008
+            ],
+            "receiver_bearing_radians": 0.4144112936
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19353008,
+              21188016
+            ],
+            "receiver_bearing_radians": 0.6327862576
+          }
+        },
+        {
+          "station": 16,
+          "radial_bins": [
+            2031616,
+            10294395
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              18224830,
+              19535550
+            ],
+            "receiver_bearing_radians": 0.4100095946
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19535550,
+              21370558
+            ],
+            "receiver_bearing_radians": 0.6371879566
+          }
+        },
+        {
+          "station": 17,
+          "radial_bins": [
+            2097152,
+            10370417
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              18229639,
+              19540359
+            ],
+            "receiver_bearing_radians": 0.4098949512
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19540359,
+              21375367
+            ],
+            "receiver_bearing_radians": 0.6373026
+          }
+        },
+        {
+          "station": 18,
+          "radial_bins": [
+            2162688,
+            10446438
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              18234447,
+              19545167
+            ],
+            "receiver_bearing_radians": 0.4097803683
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19545167,
+              21380175
+            ],
+            "receiver_bearing_radians": 0.6374171829
+          }
+        },
+        {
+          "station": 19,
+          "radial_bins": [
+            2228224,
+            10522460
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              18239256,
+              19549976
+            ],
+            "receiver_bearing_radians": 0.4096658459
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19549976,
+              21384984
+            ],
+            "receiver_bearing_radians": 0.6375317053
+          }
+        },
+        {
+          "station": 20,
+          "radial_bins": [
+            2293760,
+            10598482
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              18244065,
+              19554785
+            ],
+            "receiver_bearing_radians": 0.4095513838
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19554785,
+              21389793
+            ],
+            "receiver_bearing_radians": 0.6376461674
+          }
+        },
+        {
+          "station": 21,
+          "radial_bins": [
+            2359296,
+            10674504
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              18248875,
+              19559595
+            ],
+            "receiver_bearing_radians": 0.409436982
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19559595,
+              21394603
+            ],
+            "receiver_bearing_radians": 0.6377605692
+          }
+        },
+        {
+          "station": 22,
+          "radial_bins": [
+            2424832,
+            10750525
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              18253684,
+              19564404
+            ],
+            "receiver_bearing_radians": 0.4093226405
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19564404,
+              21399412
+            ],
+            "receiver_bearing_radians": 0.6378749107
+          }
+        },
+        {
+          "station": 23,
+          "radial_bins": [
+            2490368,
+            10826547
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              18258494,
+              19569214
+            ],
+            "receiver_bearing_radians": 0.4092083593
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19569214,
+              21404222
+            ],
+            "receiver_bearing_radians": 0.6379891919
+          }
+        },
+        {
+          "station": 24,
+          "radial_bins": [
+            2555904,
+            10902569
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              18263304,
+              19574024
+            ],
+            "receiver_bearing_radians": 0.4090941382
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19574024,
+              21409032
+            ],
+            "receiver_bearing_radians": 0.638103413
+          }
+        },
+        {
+          "station": 25,
+          "radial_bins": [
+            2621440,
+            10978591
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              18268115,
+              19578835
+            ],
+            "receiver_bearing_radians": 0.4089799773
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19578835,
+              21413843
+            ],
+            "receiver_bearing_radians": 0.6382175739
+          }
+        },
+        {
+          "station": 26,
+          "radial_bins": [
+            2686976,
+            11054612
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              18272925,
+              19583645
+            ],
+            "receiver_bearing_radians": 0.4088658765
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19583645,
+              21418653
+            ],
+            "receiver_bearing_radians": 0.6383316747
+          }
+        },
+        {
+          "station": 27,
+          "radial_bins": [
+            2752512,
+            11130634
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              18277736,
+              19588456
+            ],
+            "receiver_bearing_radians": 0.4087518358
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19588456,
+              21423464
+            ],
+            "receiver_bearing_radians": 0.6384457154
+          }
+        },
+        {
+          "station": 28,
+          "radial_bins": [
+            2818048,
+            11206656
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              18282547,
+              19593267
+            ],
+            "receiver_bearing_radians": 0.4086378551
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19593267,
+              21428275
+            ],
+            "receiver_bearing_radians": 0.6385596961
+          }
+        },
+        {
+          "station": 29,
+          "radial_bins": [
+            2883584,
+            11282678
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              18287359,
+              19598079
+            ],
+            "receiver_bearing_radians": 0.4085239344
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19598079,
+              21433087
+            ],
+            "receiver_bearing_radians": 0.6386736168
+          }
+        },
+        {
+          "station": 30,
+          "radial_bins": [
+            2949120,
+            11358700
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              18292170,
+              19602890
+            ],
+            "receiver_bearing_radians": 0.4084100736
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19602890,
+              21437898
+            ],
+            "receiver_bearing_radians": 0.6387874776
+          }
+        },
+        {
+          "station": 31,
+          "radial_bins": [
+            3014656,
+            11434721
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              18296982,
+              19607702
+            ],
+            "receiver_bearing_radians": 0.4082962726
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19607702,
+              21442710
+            ],
+            "receiver_bearing_radians": 0.6389012785
+          }
+        },
+        {
+          "station": 32,
+          "radial_bins": [
+            3080192,
+            11510743
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              18301794,
+              19612514
+            ],
+            "receiver_bearing_radians": 0.4081825316
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19612514,
+              21447522
+            ],
+            "receiver_bearing_radians": 0.6390150196
+          }
+        }
+      ],
+      "bracketing_stations": [
+        27,
+        29
+      ],
+      "lower_rim_volume_over_4pi": [
+        403.90829517,
+        404.6624781
+      ],
+      "upper_rim_volume_over_4pi": [
+        405.34775922,
+        406.10307002
+      ],
+      "fixed_volume_area_over_4pi": [
+        143.87938721,
+        144.12066383
+      ],
+      "reduced_survey": {
+        "bracketing_stations": [
+          27,
+          32
+        ],
+        "lower_rim_volume_over_4pi": [
+          403.26587017,
+          404.80475784
+        ],
+        "upper_rim_volume_over_4pi": [
+          406.86995869,
+          408.40957575
+        ],
+        "fixed_volume_area_over_4pi": [
+          143.87938721,
+          144.48104043
+        ]
+      },
+      "fixture_check_area_over_4pi": 144.0
+    },
+    "ordinary": {
+      "records": [
+        {
+          "station": 1,
+          "radial_bins": [
+            1048576,
+            1578240
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              14952619,
+              16263761
+            ],
+            "receiver_bearing_radians": 0.5487750341
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              16182194,
+              18016611
+            ],
+            "receiver_bearing_radians": 0.5677904585
+          }
+        },
+        {
+          "station": 2,
+          "radial_bins": [
+            1114112,
+            2173108
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              15221227,
+              16532767
+            ],
+            "receiver_bearing_radians": 0.5390832634
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              16370992,
+              18204853
+            ],
+            "receiver_bearing_radians": 0.5764998281
+          }
+        },
+        {
+          "station": 3,
+          "radial_bins": [
+            1179648,
+            2767666
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              15490314,
+              16802229
+            ],
+            "receiver_bearing_radians": 0.5297124966
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              16561538,
+              18394875
+            ],
+            "receiver_bearing_radians": 0.5849437682
+          }
+        },
+        {
+          "station": 4,
+          "radial_bins": [
+            1245184,
+            3361929
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              15759860,
+              17072129
+            ],
+            "receiver_bearing_radians": 0.5206473306
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              16753748,
+              18586591
+            ],
+            "receiver_bearing_radians": 0.5931330941
+          }
+        },
+        {
+          "station": 5,
+          "radial_bins": [
+            1310720,
+            3955916
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              16029845,
+              17342448
+            ],
+            "receiver_bearing_radians": 0.5118733619
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              16947545,
+              18779921
+            ],
+            "receiver_bearing_radians": 0.6010781132
+          }
+        },
+        {
+          "station": 6,
+          "radial_bins": [
+            1376256,
+            4549641
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              16300248,
+              17613167
+            ],
+            "receiver_bearing_radians": 0.5033770989
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              17142858,
+              18974791
+            ],
+            "receiver_bearing_radians": 0.6087886484
+          }
+        },
+        {
+          "station": 7,
+          "radial_bins": [
+            1441792,
+            5143117
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              16571050,
+              17884270
+            ],
+            "receiver_bearing_radians": 0.4951458844
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              17339618,
+              19171132
+            ],
+            "receiver_bearing_radians": 0.6162740614
+          }
+        },
+        {
+          "station": 8,
+          "radial_bins": [
+            1507328,
+            5736358
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              16842233,
+              18155739
+            ],
+            "receiver_bearing_radians": 0.4871678271
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              17537761,
+              19368877
+            ],
+            "receiver_bearing_radians": 0.6235432745
+          }
+        },
+        {
+          "station": 9,
+          "radial_bins": [
+            1572864,
+            6329375
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              17113779,
+              18427557
+            ],
+            "receiver_bearing_radians": 0.479431741
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              17737228,
+              19567966
+            ],
+            "receiver_bearing_radians": 0.6306047926
+          }
+        },
+        {
+          "station": 10,
+          "radial_bins": [
+            1638400,
+            6922179
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              17385671,
+              18699707
+            ],
+            "receiver_bearing_radians": 0.4719270905
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              17937962,
+              19768340
+            ],
+            "receiver_bearing_radians": 0.637466723
+          }
+        },
+        {
+          "station": 11,
+          "radial_bins": [
+            1703936,
+            7514781
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              17657892,
+              18972174
+            ],
+            "receiver_bearing_radians": 0.4646439416
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              18139911,
+              19969945
+            ],
+            "receiver_bearing_radians": 0.6441367957
+          }
+        },
+        {
+          "station": 12,
+          "radial_bins": [
+            1769472,
+            8107190
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              17930426,
+              19244943
+            ],
+            "receiver_bearing_radians": 0.457572918
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              18343023,
+              20172730
+            ],
+            "receiver_bearing_radians": 0.6506223819
+          }
+        },
+        {
+          "station": 13,
+          "radial_bins": [
+            1835008,
+            8699415
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              18203258,
+              19518000
+            ],
+            "receiver_bearing_radians": 0.450705161
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              18547253,
+              20376647
+            ],
+            "receiver_bearing_radians": 0.656930512
+          }
+        },
+        {
+          "station": 14,
+          "radial_bins": [
+            1900544,
+            9291464
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              18476374,
+              19791331
+            ],
+            "receiver_bearing_radians": 0.4440322931
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              18752555,
+              20581651
+            ],
+            "receiver_bearing_radians": 0.6630678931
+          }
+        },
+        {
+          "station": 15,
+          "radial_bins": [
+            1966080,
+            9883344
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              18749759,
+              20064922
+            ],
+            "receiver_bearing_radians": 0.4375463855
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              18958888,
+              20787697
+            ],
+            "receiver_bearing_radians": 0.6690409246
+          }
+        },
+        {
+          "station": 16,
+          "radial_bins": [
+            2031616,
+            10348794
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              18957704,
+              20273017
+            ],
+            "receiver_bearing_radians": 0.4327374986
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19116365,
+              20944965
+            ],
+            "receiver_bearing_radians": 0.6734742802
+          }
+        },
+        {
+          "station": 17,
+          "radial_bins": [
+            2097152,
+            10424853
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              18963178,
+              20278495
+            ],
+            "receiver_bearing_radians": 0.4326123196
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19120517,
+              20949112
+            ],
+            "receiver_bearing_radians": 0.6735897369
+          }
+        },
+        {
+          "station": 18,
+          "radial_bins": [
+            2162688,
+            10500911
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              18968652,
+              20283973
+            ],
+            "receiver_bearing_radians": 0.4324872101
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19124669,
+              20953258
+            ],
+            "receiver_bearing_radians": 0.6737051321
+          }
+        },
+        {
+          "station": 19,
+          "radial_bins": [
+            2228224,
+            10576970
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              18974127,
+              20289452
+            ],
+            "receiver_bearing_radians": 0.4323621701
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19128822,
+              20957405
+            ],
+            "receiver_bearing_radians": 0.673820466
+          }
+        },
+        {
+          "station": 20,
+          "radial_bins": [
+            2293760,
+            10653029
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              18979601,
+              20294930
+            ],
+            "receiver_bearing_radians": 0.4322371995
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19132974,
+              20961553
+            ],
+            "receiver_bearing_radians": 0.6739357385
+          }
+        },
+        {
+          "station": 21,
+          "radial_bins": [
+            2359296,
+            10729087
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              18985076,
+              20300408
+            ],
+            "receiver_bearing_radians": 0.4321122983
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19137128,
+              20965701
+            ],
+            "receiver_bearing_radians": 0.6740509496
+          }
+        },
+        {
+          "station": 22,
+          "radial_bins": [
+            2424832,
+            10805146
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              18990550,
+              20305887
+            ],
+            "receiver_bearing_radians": 0.4319874664
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19141281,
+              20969849
+            ],
+            "receiver_bearing_radians": 0.6741660995
+          }
+        },
+        {
+          "station": 23,
+          "radial_bins": [
+            2490368,
+            10881204
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              18996025,
+              20311366
+            ],
+            "receiver_bearing_radians": 0.4318627037
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19145435,
+              20973997
+            ],
+            "receiver_bearing_radians": 0.6742811882
+          }
+        },
+        {
+          "station": 24,
+          "radial_bins": [
+            2555904,
+            10957262
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              19001500,
+              20316844
+            ],
+            "receiver_bearing_radians": 0.4317380103
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19149590,
+              20978146
+            ],
+            "receiver_bearing_radians": 0.6743962156
+          }
+        },
+        {
+          "station": 25,
+          "radial_bins": [
+            2621440,
+            11033321
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              19006975,
+              20322323
+            ],
+            "receiver_bearing_radians": 0.4316133859
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19153744,
+              20982296
+            ],
+            "receiver_bearing_radians": 0.674511182
+          }
+        },
+        {
+          "station": 26,
+          "radial_bins": [
+            2686976,
+            11109379
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              19012450,
+              20327802
+            ],
+            "receiver_bearing_radians": 0.4314888307
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19157900,
+              20986446
+            ],
+            "receiver_bearing_radians": 0.6746260872
+          }
+        },
+        {
+          "station": 27,
+          "radial_bins": [
+            2752512,
+            11185437
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              19017925,
+              20333281
+            ],
+            "receiver_bearing_radians": 0.4313643445
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19162055,
+              20990596
+            ],
+            "receiver_bearing_radians": 0.6747409314
+          }
+        },
+        {
+          "station": 28,
+          "radial_bins": [
+            2818048,
+            11261495
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              19023401,
+              20338760
+            ],
+            "receiver_bearing_radians": 0.4312399273
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19166211,
+              20994746
+            ],
+            "receiver_bearing_radians": 0.6748557146
+          }
+        },
+        {
+          "station": 29,
+          "radial_bins": [
+            2883584,
+            11337553
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              19028876,
+              20344239
+            ],
+            "receiver_bearing_radians": 0.4311155789
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19170367,
+              20998897
+            ],
+            "receiver_bearing_radians": 0.6749704368
+          }
+        },
+        {
+          "station": 30,
+          "radial_bins": [
+            2949120,
+            11413611
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              19034351,
+              20349719
+            ],
+            "receiver_bearing_radians": 0.4309912995
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19174524,
+              21003049
+            ],
+            "receiver_bearing_radians": 0.6750850981
+          }
+        },
+        {
+          "station": 31,
+          "radial_bins": [
+            3014656,
+            11489669
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              19039827,
+              20355198
+            ],
+            "receiver_bearing_radians": 0.4308670889
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19178681,
+              21007200
+            ],
+            "receiver_bearing_radians": 0.6751996986
+          }
+        },
+        {
+          "station": 32,
+          "radial_bins": [
+            3080192,
+            11565727
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              19045303,
+              20360678
+            ],
+            "receiver_bearing_radians": 0.430742947
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19182839,
+              21011352
+            ],
+            "receiver_bearing_radians": 0.6753142382
+          }
+        }
+      ],
+      "bracketing_stations": [
+        23,
+        25
+      ],
+      "lower_rim_volume_over_4pi": [
+        404.37258347,
+        405.14035978
+      ],
+      "upper_rim_volume_over_4pi": [
+        405.81733013,
+        406.58623346
+      ],
+      "fixed_volume_area_over_4pi": [
+        143.40001593,
+        143.64076873
+      ],
+      "reduced_survey": {
+        "bracketing_stations": [
+          23,
+          26
+        ],
+        "lower_rim_volume_over_4pi": [
+          403.70834284,
+          405.28812657
+        ],
+        "upper_rim_volume_over_4pi": [
+          405.8768564,
+          407.45726151
+        ],
+        "fixed_volume_area_over_4pi": [
+          143.40001593,
+          143.76074215
+        ]
+      },
+      "fixture_check_area_over_4pi": 143.440781892
+    },
+    "held": {
+      "records": [
+        {
+          "station": 1,
+          "radial_bins": [
+            1048576,
+            1582255
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              15076636,
+              16388097
+            ],
+            "receiver_bearing_radians": 0.5726503384
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              16277563,
+              18111534
+            ],
+            "receiver_bearing_radians": 0.5925509165
+          }
+        },
+        {
+          "station": 2,
+          "radial_bins": [
+            1114112,
+            2180885
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              15359324,
+              16671482
+            ],
+            "receiver_bearing_radians": 0.5622073197
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              16452331,
+              18285327
+            ],
+            "receiver_bearing_radians": 0.6013427927
+          }
+        },
+        {
+          "station": 3,
+          "radial_bins": [
+            1179648,
+            2778965
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              15642268,
+              16955083
+            ],
+            "receiver_bearing_radians": 0.5521276438
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              16629129,
+              18461209
+            ],
+            "receiver_bearing_radians": 0.609864302
+          }
+        },
+        {
+          "station": 4,
+          "radial_bins": [
+            1245184,
+            3376528
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              15925459,
+              17238894
+            ],
+            "receiver_bearing_radians": 0.5423925301
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              16807859,
+              18639074
+            ],
+            "receiver_bearing_radians": 0.6181265796
+          }
+        },
+        {
+          "station": 5,
+          "radial_bins": [
+            1310720,
+            3973603
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              16208886,
+              17522907
+            ],
+            "receiver_bearing_radians": 0.5329845458
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              16988427,
+              18818824
+            ],
+            "receiver_bearing_radians": 0.6261402297
+          }
+        },
+        {
+          "station": 6,
+          "radial_bins": [
+            1376256,
+            4570216
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              16492539,
+              17807116
+            ],
+            "receiver_bearing_radians": 0.5238874737
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              17170746,
+              19000370
+            ],
+            "receiver_bearing_radians": 0.6339153509
+          }
+        },
+        {
+          "station": 7,
+          "radial_bins": [
+            1441792,
+            5166393
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              16776406,
+              18091510
+            ],
+            "receiver_bearing_radians": 0.515086198
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              17354734,
+              19183626
+            ],
+            "receiver_bearing_radians": 0.6414615607
+          }
+        },
+        {
+          "station": 8,
+          "radial_bins": [
+            1507328,
+            5762155
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              17060478,
+              18376081
+            ],
+            "receiver_bearing_radians": 0.5065666035
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              17540317,
+              19368513
+            ],
+            "receiver_bearing_radians": 0.6487880195
+          }
+        },
+        {
+          "station": 9,
+          "radial_bins": [
+            1572864,
+            6357525
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              17344743,
+              18660822
+            ],
+            "receiver_bearing_radians": 0.4983154874
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              17727423,
+              19554959
+            ],
+            "receiver_bearing_radians": 0.6559034536
+          }
+        },
+        {
+          "station": 10,
+          "radial_bins": [
+            1638400,
+            6952521
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              17629190,
+              18945722
+            ],
+            "receiver_bearing_radians": 0.4903204809
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              17915985,
+              19742892
+            ],
+            "receiver_bearing_radians": 0.6628161762
+          }
+        },
+        {
+          "station": 11,
+          "radial_bins": [
+            1703936,
+            7547162
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              17913810,
+              19230774
+            ],
+            "receiver_bearing_radians": 0.4825699803
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              18105941,
+              19932249
+            ],
+            "receiver_bearing_radians": 0.6695341093
+          }
+        },
+        {
+          "station": 12,
+          "radial_bins": [
+            1769472,
+            8141464
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              18198592,
+              19515967
+            ],
+            "receiver_bearing_radians": 0.4750530846
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              18297231,
+              20122969
+            ],
+            "receiver_bearing_radians": 0.6760648028
+          }
+        },
+        {
+          "station": 13,
+          "radial_bins": [
+            1835008,
+            8735444
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              18483527,
+              19801295
+            ],
+            "receiver_bearing_radians": 0.4677595404
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              18489801,
+              20314994
+            ],
+            "receiver_bearing_radians": 0.6824154538
+          }
+        },
+        {
+          "station": 14,
+          "radial_bins": [
+            1900544,
+            9329114
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              18768604,
+              20086748
+            ],
+            "receiver_bearing_radians": 0.4606796921
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              18683598,
+              20508270
+            ],
+            "receiver_bearing_radians": 0.6885929247
+          }
+        },
+        {
+          "station": 15,
+          "radial_bins": [
+            1966080,
+            9922491
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              19053815,
+              20372319
+            ],
+            "receiver_bearing_radians": 0.453804437
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              18878573,
+              20702747
+            ],
+            "receiver_bearing_radians": 0.6946037602
+          }
+        },
+        {
+          "station": 16,
+          "radial_bins": [
+            2031616,
+            10388996
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              19270659,
+              20589427
+            ],
+            "receiver_bearing_radians": 0.4487107716
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19027513,
+              20851323
+            ],
+            "receiver_bearing_radians": 0.6990644017
+          }
+        },
+        {
+          "station": 17,
+          "radial_bins": [
+            2097152,
+            10465082
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              19276366,
+              20595141
+            ],
+            "receiver_bearing_radians": 0.4485782235
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19031441,
+              20855242
+            ],
+            "receiver_bearing_radians": 0.6991805602
+          }
+        },
+        {
+          "station": 18,
+          "radial_bins": [
+            2162688,
+            10541167
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              19282074,
+              20600855
+            ],
+            "receiver_bearing_radians": 0.4484457511
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19035370,
+              20859161
+            ],
+            "receiver_bearing_radians": 0.6992966565
+          }
+        },
+        {
+          "station": 19,
+          "radial_bins": [
+            2228224,
+            10617253
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              19287781,
+              20606569
+            ],
+            "receiver_bearing_radians": 0.4483133546
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19039299,
+              20863080
+            ],
+            "receiver_bearing_radians": 0.6994126905
+          }
+        },
+        {
+          "station": 20,
+          "radial_bins": [
+            2293760,
+            10693338
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              19293489,
+              20612284
+            ],
+            "receiver_bearing_radians": 0.4481810337
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19043228,
+              20867000
+            ],
+            "receiver_bearing_radians": 0.6995286623
+          }
+        },
+        {
+          "station": 21,
+          "radial_bins": [
+            2359296,
+            10769423
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              19299196,
+              20617998
+            ],
+            "receiver_bearing_radians": 0.4480487885
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19047158,
+              20870921
+            ],
+            "receiver_bearing_radians": 0.699644572
+          }
+        },
+        {
+          "station": 22,
+          "radial_bins": [
+            2424832,
+            10845508
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              19304904,
+              20623712
+            ],
+            "receiver_bearing_radians": 0.4479166189
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19051088,
+              20874842
+            ],
+            "receiver_bearing_radians": 0.6997604196
+          }
+        },
+        {
+          "station": 23,
+          "radial_bins": [
+            2490368,
+            10921593
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              19310611,
+              20629427
+            ],
+            "receiver_bearing_radians": 0.4477845248
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19055019,
+              20878763
+            ],
+            "receiver_bearing_radians": 0.6998762051
+          }
+        },
+        {
+          "station": 24,
+          "radial_bins": [
+            2555904,
+            10997678
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              19316319,
+              20635141
+            ],
+            "receiver_bearing_radians": 0.4476525061
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19058950,
+              20882685
+            ],
+            "receiver_bearing_radians": 0.6999919286
+          }
+        },
+        {
+          "station": 25,
+          "radial_bins": [
+            2621440,
+            11073763
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              19322027,
+              20640856
+            ],
+            "receiver_bearing_radians": 0.4475205629
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19062882,
+              20886607
+            ],
+            "receiver_bearing_radians": 0.7001075902
+          }
+        },
+        {
+          "station": 26,
+          "radial_bins": [
+            2686976,
+            11149848
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              19327735,
+              20646570
+            ],
+            "receiver_bearing_radians": 0.4473886949
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19066814,
+              20890530
+            ],
+            "receiver_bearing_radians": 0.7002231899
+          }
+        },
+        {
+          "station": 27,
+          "radial_bins": [
+            2752512,
+            11225932
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              19333442,
+              20652285
+            ],
+            "receiver_bearing_radians": 0.4472569023
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19070747,
+              20894453
+            ],
+            "receiver_bearing_radians": 0.7003387277
+          }
+        },
+        {
+          "station": 28,
+          "radial_bins": [
+            2818048,
+            11302017
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              19339150,
+              20657999
+            ],
+            "receiver_bearing_radians": 0.4471251848
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19074679,
+              20898377
+            ],
+            "receiver_bearing_radians": 0.7004542038
+          }
+        },
+        {
+          "station": 29,
+          "radial_bins": [
+            2883584,
+            11378101
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              19344858,
+              20663714
+            ],
+            "receiver_bearing_radians": 0.4469935425
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19078613,
+              20902301
+            ],
+            "receiver_bearing_radians": 0.700569618
+          }
+        },
+        {
+          "station": 30,
+          "radial_bins": [
+            2949120,
+            11454185
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              19350566,
+              20669429
+            ],
+            "receiver_bearing_radians": 0.4468619753
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19082547,
+              20906225
+            ],
+            "receiver_bearing_radians": 0.7006849706
+          }
+        },
+        {
+          "station": 31,
+          "radial_bins": [
+            3014656,
+            11530270
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              19356274,
+              20675144
+            ],
+            "receiver_bearing_radians": 0.4467304831
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19086481,
+              20910150
+            ],
+            "receiver_bearing_radians": 0.7008002614
+          }
+        },
+        {
+          "station": 32,
+          "radial_bins": [
+            3080192,
+            11606354
+          ],
+          "forward": {
+            "emitted_bins": [
+              524288,
+              1835008
+            ],
+            "received_bins": [
+              19361982,
+              20680858
+            ],
+            "receiver_bearing_radians": 0.4465990658
+          },
+          "reverse": {
+            "emitted_bins": [
+              786432,
+              2621440
+            ],
+            "received_bins": [
+              19090416,
+              20914075
+            ],
+            "receiver_bearing_radians": 0.7009154907
+          }
+        }
+      ],
+      "bracketing_stations": [
+        19,
+        21
+      ],
+      "lower_rim_volume_over_4pi": [
+        403.95540376,
+        404.73287822
+      ],
+      "upper_rim_volume_over_4pi": [
+        405.40274447,
+        406.18134589
+      ],
+      "fixed_volume_area_over_4pi": [
+        142.92148291,
+        143.16182651
+      ],
+      "reduced_survey": {
+        "bracketing_stations": [
+          19,
+          22
+        ],
+        "lower_rim_volume_over_4pi": [
+          403.27436756,
+          404.88471799
+        ],
+        "upper_rim_volume_over_4pi": [
+          405.4467722,
+          407.05778423
+        ],
+        "fixed_volume_area_over_4pi": [
+          142.92148291,
+          143.28144066
+        ]
+      },
+      "fixture_check_area_over_4pi": 143.029387419
+    }
+  }
+}

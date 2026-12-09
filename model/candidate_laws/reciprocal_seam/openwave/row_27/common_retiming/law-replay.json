@@ -1,0 +1,25 @@
+{
+ "schema": "oph.row27.common-retiming.law-replay.v1",
+ "source_map_sha256": "7dda17c9641d4d400605595c6a3fdea6daf8040f75a8afa7bd9c6aedefc27baa",
+ "archived_enrollment_sha256": "15aa997ad9e757d238c8da4db8abc449bf5c485e1d181c5ed8815acafc5398a7",
+ "faces": 20,
+ "seams": 93,
+ "arms_reproduced": 8,
+ "wave_digests_compared": 8,
+ "load_meter_reference_to_source": [
+  [
+   "16",
+   "24"
+  ]
+ ],
+ "hand_readings_compared": 1152,
+ "hand_readings_within": 1e-11,
+ "light_branches": 128,
+ "distinct_light_transcripts": 1,
+ "exchange_pairs": 49,
+ "response_tables": 1,
+ "owning_receipt": "row_27/localized_paths/readings.json",
+ "owning_receipt_sha256": "64b12ae4e366457f2c232c976eec49981f9e0d1f2f6d3947a0d737b2d08bd925",
+ "electric_loop_energy_change": "87/2",
+ "load_interferometer_within": 1e-11
+}

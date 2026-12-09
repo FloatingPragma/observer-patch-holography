@@ -1,0 +1,261 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "component": 79044077650042,
+  "faces": [
+    [
+      248,
+      251,
+      249,
+      202,
+      203,
+      200
+    ],
+    [
+      52,
+      40,
+      228,
+      248,
+      200,
+      20
+    ],
+    [
+      40,
+      52,
+      55,
+      53,
+      42,
+      43
+    ]
+  ],
+  "seed": 2026120917,
+  "bookings": {
+    "source": {
+      "rows": [
+        52,
+        40
+      ],
+      "owners": [
+        1359216692,
+        1359216680
+      ],
+      "opening_stocks": [
+        4,
+        5
+      ],
+      "opening_and_swapped_flux": [
+        3,
+        0
+      ],
+      "electric_difference": "-1/2",
+      "bare_booked_exchange_gain": 1,
+      "ideal_gap": 1.118033988749895,
+      "shots_per_setting": 4294967296,
+      "sharp_transfer_counts": [
+        261522354,
+        966445078
+      ],
+      "calibration_exposures": [
+        0.5,
+        1.0
+      ],
+      "gap_interval_99": [
+        1.1137465464689051,
+        1.122659098164204
+      ],
+      "measured_half_turn": 2.809476059918887,
+      "references": [
+        {
+          "initial": "swapped",
+          "beta_per_contact_unit": 0.860817881928008,
+          "plus_counts_X_Y_Z": [
+            3006554100,
+            2146979434,
+            1718005902
+          ],
+          "phase_resolved_tests": [
+            {
+              "panel": "swap_minus_original",
+              "energy_difference": -0.5,
+              "predicted_modular_slope": -0.430408940964,
+              "measured_modular_slope_99": [
+                -0.45375,
+                -0.40703
+              ]
+            },
+            {
+              "panel": "even_minus_odd",
+              "energy_difference": -1.0,
+              "predicted_modular_slope": -0.860817881928,
+              "measured_modular_slope_99": [
+                -0.88426,
+                -0.83754
+              ]
+            },
+            {
+              "panel": "positive_minus_negative_quadrature",
+              "energy_difference": 0.0,
+              "predicted_modular_slope": 0.0,
+              "measured_modular_slope_99": [
+                -0.02285,
+                0.02387
+              ]
+            }
+          ]
+        },
+        {
+          "initial": "original",
+          "beta_per_contact_unit": -0.860817881928008,
+          "plus_counts_X_Y_Z": [
+            1288530407,
+            2147978760,
+            2576970767
+          ],
+          "phase_resolved_tests": [
+            {
+              "panel": "swap_minus_original",
+              "energy_difference": -0.5,
+              "predicted_modular_slope": 0.430408940964,
+              "measured_modular_slope_99": [
+                0.40704,
+                0.45375
+              ]
+            },
+            {
+              "panel": "even_minus_odd",
+              "energy_difference": -1.0,
+              "predicted_modular_slope": 0.860817881928,
+              "measured_modular_slope_99": [
+                0.83741,
+                0.88413
+              ]
+            },
+            {
+              "panel": "positive_minus_negative_quadrature",
+              "energy_difference": 0.0,
+              "predicted_modular_slope": -0.0,
+              "measured_modular_slope_99": [
+                -0.02385,
+                0.02286
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "echo_outlet": {
+      "rows": [
+        248,
+        251
+      ],
+      "owners": [
+        1359216888,
+        1359216891
+      ],
+      "opening_stocks": [
+        1,
+        4
+      ],
+      "opening_and_swapped_flux": [
+        0,
+        -1
+      ],
+      "electric_difference": "1/18",
+      "bare_booked_exchange_gain": 1,
+      "ideal_gap": 1.001542020962219,
+      "shots_per_setting": 4294967296,
+      "sharp_transfer_counts": [
+        262862856,
+        986921622
+      ],
+      "calibration_exposures": [
+        0.5,
+        1.0
+      ],
+      "gap_interval_99": [
+        0.9963879808947853,
+        1.0063094613099004
+      ],
+      "measured_half_turn": 3.1373182172178615,
+      "references": [
+        {
+          "initial": "original",
+          "beta_per_contact_unit": 0.11088305043931596,
+          "plus_counts_X_Y_Z": [
+            2266458696,
+            2146874183,
+            2154102315
+          ],
+          "phase_resolved_tests": [
+            {
+              "panel": "swap_minus_original",
+              "energy_difference": 0.055555555556,
+              "predicted_modular_slope": 0.006160169469,
+              "measured_modular_slope_99": [
+                -0.01072,
+                0.02307
+              ]
+            },
+            {
+              "panel": "even_minus_odd",
+              "energy_difference": -1.0,
+              "predicted_modular_slope": -0.110883050439,
+              "measured_modular_slope_99": [
+                -0.12781,
+                -0.09402
+              ]
+            },
+            {
+              "panel": "positive_minus_negative_quadrature",
+              "energy_difference": 0.0,
+              "predicted_modular_slope": 0.0,
+              "measured_modular_slope_99": [
+                -0.01633,
+                0.01746
+              ]
+            }
+          ]
+        },
+        {
+          "initial": "swapped",
+          "beta_per_contact_unit": -0.11088305043931596,
+          "plus_counts_X_Y_Z": [
+            2028530677,
+            2148074413,
+            2140840924
+          ],
+          "phase_resolved_tests": [
+            {
+              "panel": "swap_minus_original",
+              "energy_difference": 0.055555555556,
+              "predicted_modular_slope": -0.006160169469,
+              "measured_modular_slope_99": [
+                -0.02309,
+                0.0107
+              ]
+            },
+            {
+              "panel": "even_minus_odd",
+              "energy_difference": -1.0,
+              "predicted_modular_slope": 0.110883050439,
+              "measured_modular_slope_99": [
+                0.094,
+                0.12779
+              ]
+            },
+            {
+              "panel": "positive_minus_negative_quadrature",
+              "energy_difference": 0.0,
+              "predicted_modular_slope": -0.0,
+              "measured_modular_slope_99": [
+                -0.01745,
+                0.01634
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

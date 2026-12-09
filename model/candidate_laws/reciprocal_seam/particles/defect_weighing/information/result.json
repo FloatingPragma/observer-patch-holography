@@ -1,0 +1,43 @@
+{
+  "group_receipt_sha256": "598b67c6978fcdd902a6142c86c1519531165f173e3f8a9f3924d3f042d6f1f3",
+  "cuts": [
+    {
+      "face": 4643261487,
+      "run": "level202-r2582",
+      "manifest_sha256": "51ae4864b4f0fc8c6ad85a5cbd39d03dea83904c1167f4027500914d001621f1",
+      "pairs_with_identical_energy_spectra": 28,
+      "single_exchange_bit_readers": 12,
+      "endpoint_probability_positive_negative_blank": [
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "face": 4293383343,
+      "run": "level202-r3000",
+      "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "pairs_with_identical_energy_spectra": 28,
+      "single_exchange_bit_readers": 12,
+      "endpoint_probability_positive_negative_blank": [
+        0,
+        1,
+        0.5
+      ]
+    },
+    {
+      "face": 4096602096,
+      "run": "level202-r7904",
+      "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+      "pairs_with_identical_energy_spectra": 28,
+      "single_exchange_bit_readers": 12,
+      "endpoint_probability_positive_negative_blank": [
+        0,
+        1,
+        0.5
+      ]
+    }
+  ],
+  "energy_information_bits": 0,
+  "active_endpoint_information_bits": 1
+}

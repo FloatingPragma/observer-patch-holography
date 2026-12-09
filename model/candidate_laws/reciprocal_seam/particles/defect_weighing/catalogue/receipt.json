@@ -1,0 +1,189 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "runs": {
+    "level202-r2582": {
+      "manifest_sha256": "51ae4864b4f0fc8c6ad85a5cbd39d03dea83904c1167f4027500914d001621f1",
+      "catalogue_sha256": "a1d774e48009f0b482e68a0f41ce484739d2eea4f1112053b057f60875ae34c9",
+      "index_sha256": "926ecf61d208aa5a712e8ddd6b269668f2158bccc6054adec3be5f6c1f035467",
+      "reporting": 10003960,
+      "structural_classes": 35,
+      "boundary_truncated": 900,
+      "counts": {
+        "deliveries": 54765,
+        "footprints": 391354,
+        "seams": 427361
+      },
+      "contours": {
+        "coverage_partial": 33,
+        "distinct_nonmatching": 368,
+        "distinct_sign_match": 9914,
+        "receiver_quiet": 1263,
+        "shared_only": 43110,
+        "source_quiet": 77
+      },
+      "missing_fields": [
+        "whole-footprint rest energy",
+        "guide inertia",
+        "binding energy",
+        "particle identity"
+      ]
+    },
+    "level202-r3000": {
+      "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "catalogue_sha256": "9e8a82ece3dbd36c3c78ba804bfacc3c19dec5c527f6d13ea27c84a27d78a676",
+      "index_sha256": "eb8826f65cdddb4ba9e4ab87fb5546a6d6f382f58b66cd689ca2db0407d3873c",
+      "reporting": 13504501,
+      "structural_classes": 38,
+      "boundary_truncated": 1037,
+      "counts": {
+        "deliveries": 74020,
+        "footprints": 528330,
+        "seams": 576998
+      },
+      "contours": {
+        "coverage_partial": 25,
+        "distinct_nonmatching": 489,
+        "distinct_sign_match": 13460,
+        "receiver_quiet": 1720,
+        "shared_only": 58217,
+        "source_quiet": 109
+      },
+      "missing_fields": [
+        "whole-footprint rest energy",
+        "guide inertia",
+        "binding energy",
+        "particle identity"
+      ]
+    },
+    "level202-r7904": {
+      "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+      "catalogue_sha256": "288263d7ac90aeccaa828def34a8ed7deef9c4886a909f983947e0ce71854f86",
+      "index_sha256": "f317b1025e33b4aaa0108a3c5a7ee094f1495b5dd83f7bbf5b4c032225f8863e",
+      "reporting": 93721681,
+      "structural_classes": 68,
+      "boundary_truncated": 2590,
+      "counts": {
+        "deliveries": 514581,
+        "footprints": 3668264,
+        "seams": 4007686
+      },
+      "contours": {
+        "coverage_partial": 57,
+        "distinct_nonmatching": 3300,
+        "distinct_sign_match": 92921,
+        "receiver_quiet": 12162,
+        "shared_only": 405416,
+        "source_quiet": 725
+      },
+      "missing_fields": [
+        "whole-footprint rest energy",
+        "guide inertia",
+        "binding energy",
+        "particle identity"
+      ]
+    }
+  },
+  "largest_first_and_last_parts": [
+    {
+      "shard": "formations-0-efa73a415d730c4f.sqlite.gz",
+      "expanded_sha256": "efa73a415d730c4f7def67f48eb9892ce2fee6943eee0050e9aefcae31cd9d9d",
+      "footprints": 8192,
+      "strict_links": 8939,
+      "nonzero_links": 4480,
+      "primary_flux_thirds": {
+        "-3": 2312,
+        "0": 4459,
+        "3": 2168
+      },
+      "multi_link_footprints": 685,
+      "same_cost_control": {
+        "eligible": 98,
+        "matched": 72,
+        "common": {
+          "class_id": 1,
+          "site_work_gaps": 1,
+          "bond_work_half_gaps": 1,
+          "endpoint_load_entropy_change_nats": -0.6931471805599453,
+          "ordered_seam_load_entropy_change_nats": 0.0,
+          "information_bits": 0.12676977982300291,
+          "empirical_signed_entropy_nats": -0.0,
+          "first_settled_charge_thirds": -3,
+          "corrected_active": 0
+        },
+        "observed_flux_counts": {
+          "-3": 34,
+          "0": 38
+        },
+        "examples": [
+          {
+            "component_id": 79044077660776,
+            "class_id": 1,
+            "site_work_gaps": 1,
+            "bond_work_half_gaps": 1,
+            "endpoint_load_entropy_change_nats": -0.6931471805599453,
+            "ordered_seam_load_entropy_change_nats": 0.0,
+            "information_bits": 0.12676977982300291,
+            "empirical_signed_entropy_nats": -0.0,
+            "topology_status": "screen_compared",
+            "source_offset": 1359220258,
+            "partner_offset": 1359220270,
+            "receiver_offset": 1359220259,
+            "source_row": 3618,
+            "partner_row": 3630,
+            "receiver_row": 3619,
+            "formation_rank": 3,
+            "source_seam_slot": 2,
+            "corrected_active": 0,
+            "first_initial_charge_thirds": 0,
+            "first_settled_charge_thirds": -3,
+            "first_primary_flux_thirds": -3,
+            "second_primary_flux_thirds": 3,
+            "second_slot": 0,
+            "outcome": "shared_only",
+            "receiver_star_sum": -1
+          },
+          {
+            "component_id": 79044077657998,
+            "class_id": 1,
+            "site_work_gaps": 1,
+            "bond_work_half_gaps": 1,
+            "endpoint_load_entropy_change_nats": -0.6931471805599453,
+            "ordered_seam_load_entropy_change_nats": 0.0,
+            "information_bits": 0.12676977982300291,
+            "empirical_signed_entropy_nats": -0.0,
+            "topology_status": "screen_compared",
+            "source_offset": 1359219332,
+            "partner_offset": 1359220040,
+            "receiver_offset": 1359219335,
+            "source_row": 2692,
+            "partner_row": 3400,
+            "receiver_row": 2695,
+            "formation_rank": 1,
+            "source_seam_slot": 2,
+            "corrected_active": 0,
+            "first_initial_charge_thirds": -3,
+            "first_settled_charge_thirds": -3,
+            "first_primary_flux_thirds": 0,
+            "second_primary_flux_thirds": 0,
+            "second_slot": 0,
+            "outcome": "shared_only",
+            "receiver_star_sum": 1
+          }
+        ]
+      }
+    },
+    {
+      "shard": "formations-447-4b8a78dcedef9d49.sqlite.gz",
+      "expanded_sha256": "4b8a78dcedef9d49a6aedaa45e8514e18273582c5117d12b7dcb11da017f4a9a",
+      "footprints": 6440,
+      "strict_links": 7014,
+      "nonzero_links": 3533,
+      "primary_flux_thirds": {
+        "-3": 1726,
+        "0": 3481,
+        "3": 1807
+      },
+      "multi_link_footprints": 525
+    }
+  ]
+}

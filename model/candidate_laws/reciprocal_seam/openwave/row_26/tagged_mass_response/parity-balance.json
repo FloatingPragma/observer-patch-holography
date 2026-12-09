@@ -1,0 +1,136 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r3000",
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "camera_sha256": "b2d6d94ff0977a06fd3d8d98edcb7b556595cbf7df7ab94b8fb0419928173de4",
+  "neutral_owners": [
+    1597149967,
+    1597149964,
+    1597149965,
+    1597149966
+  ],
+  "parity_seams": [
+    [
+      1597149967,
+      1597149964
+    ],
+    [
+      1597149967,
+      1597149965
+    ],
+    [
+      1597149967,
+      1597149966
+    ]
+  ],
+  "remote_receivers": [
+    1597149963,
+    1597150009
+  ],
+  "remote_short_release_ratio_g0": "-49/24",
+  "probabilities_in_owner_order": [
+    "1/2",
+    "1/6",
+    "1/6",
+    "1/6"
+  ],
+  "diagonal_only_energy": "161/2",
+  "preparation": "Three booked neutral exchanges plus stock-conditioned phase settings; reverse the parked sign, or retain an orthogonal neutral-location record.",
+  "shots_per_bank": 1048576,
+  "seed": 202612082653,
+  "simultaneous_probability_allowance": "1/448",
+  "simultaneous_energy_allowance": "37/448",
+  "maximal_same_population_energy_difference": "sqrt(3)",
+  "panels": {
+    "aligned": {
+      "odd_probabilities": [
+        "1/3 - sqrt(3)/6",
+        "1/3 - sqrt(3)/6",
+        "1/3 - sqrt(3)/6"
+      ],
+      "counts": {
+        "neutral_location": [
+          524618,
+          173693,
+          174871,
+          175394
+        ],
+        "odd_exchange": [
+          47161,
+          47197,
+          46793
+        ]
+      },
+      "full_material_energy": "161/2 - sqrt(3)/2",
+      "inferred_contact_units": 79.63088798522949,
+      "simultaneous_99_interval": [
+        79.54829869951519,
+        79.7134772709438
+      ],
+      "contrast_to_stock_only_interval": [
+        -0.874631200517927,
+        -0.856774057660784
+      ]
+    },
+    "reversed": {
+      "odd_probabilities": [
+        "sqrt(3)/6 + 1/3",
+        "sqrt(3)/6 + 1/3",
+        "sqrt(3)/6 + 1/3"
+      ],
+      "counts": {
+        "neutral_location": [
+          524509,
+          175035,
+          173991,
+          175041
+        ],
+        "odd_exchange": [
+          652276,
+          652606,
+          652475
+        ]
+      },
+      "full_material_energy": "sqrt(3)/2 + 161/2",
+      "inferred_contact_units": 81.39075565338135,
+      "simultaneous_99_interval": [
+        81.30816636766704,
+        81.47334493909565
+      ],
+      "contrast_to_stock_only_interval": [
+        0.857541765485491,
+        0.875398908342634
+      ]
+    },
+    "which_location_recorded": {
+      "odd_probabilities": [
+        "1/3",
+        "1/3",
+        "1/3"
+      ],
+      "counts": {
+        "neutral_location": [
+          524192,
+          174540,
+          174403,
+          175441
+        ],
+        "odd_exchange": [
+          349637,
+          349790,
+          349365
+        ]
+      },
+      "full_material_energy": "161/2",
+      "inferred_contact_units": 80.51161670684814,
+      "simultaneous_99_interval": [
+        80.42902742113384,
+        80.59420599256245
+      ],
+      "contrast_to_stock_only_interval": [
+        -0.00863102504185268,
+        0.00922611781529018
+      ]
+    }
+  }
+}

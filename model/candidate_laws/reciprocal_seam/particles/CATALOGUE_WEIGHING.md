@@ -1,5 +1,7 @@
 # Observer weighings in the defect catalogue
 
+For the current electric release, observers can look up the primary energy of every complete footprint in each of the three signed Level 202 cuts. The two mass fields distinguish whole rest and active gravitational measurements. [Current catalogue balance and per-ID lookup](defect_weighing/catalogue/README.md#whole-catalogue-weighing-register)
+
 In the archived v3 campaign the configured Atlas and collider readers showed the excess energy and the direct guide inertia of the prepared weak-stock constituents indexed by each complete footprint. Binding energy and intrinsic rest mass of the **whole footprint** are separate fields. A missing measurement is not a zero.
 
 ## Indexed readouts

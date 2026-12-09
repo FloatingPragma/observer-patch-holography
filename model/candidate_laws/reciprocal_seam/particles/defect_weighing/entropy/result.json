@@ -1,0 +1,236 @@
+{
+  "source": [
+    1597149965,
+    1597149967
+  ],
+  "second": [
+    1597173462,
+    1597173463
+  ],
+  "formation_mouths": [
+    10,
+    8
+  ],
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "held_receipt_sha256": "8aa1a06d92f439b8bbf3d59a8b4a46b067b7a1fb5806404f900007c107b5ac2d",
+  "equal_degree": 5,
+  "loop_counts": [
+    1,
+    0,
+    5,
+    10,
+    65,
+    260,
+    1365,
+    6510,
+    32865
+  ],
+  "annihilator": "(x - 5)*(x + 1)*(x**2 - 5)",
+  "return_surprisal": [
+    {
+      "beta": 0.125,
+      "return_probability": 0.7390898407197756,
+      "surprisal": 5.302335794760295,
+      "derivative_of_surprisal": 42.33426672585584
+    },
+    {
+      "beta": 0.5,
+      "return_probability": 0.34252882041043853,
+      "surprisal": 21.07139947763627,
+      "derivative_of_surprisal": 41.75227546560726
+    },
+    {
+      "beta": 1.0,
+      "return_probability": 0.1735578991549015,
+      "surprisal": 41.751244022556556,
+      "derivative_of_surprisal": 40.99825018929702
+    },
+    {
+      "beta": 2.0,
+      "return_probability": 0.10030702927300653,
+      "surprisal": 82.2995195039873,
+      "derivative_of_surprisal": 40.25452620342833
+    },
+    {
+      "beta": 4.0,
+      "return_probability": 0.08432964040062167,
+      "surprisal": 162.47302186959746,
+      "derivative_of_surprisal": 40.01637970602888
+    }
+  ],
+  "single": {
+    "point_return_lines": [
+      [
+        "40",
+        "1/12"
+      ],
+      [
+        "85/2 - sqrt(5)/2",
+        "1/4"
+      ],
+      [
+        "43",
+        "5/12"
+      ],
+      [
+        "sqrt(5)/2 + 85/2",
+        "1/4"
+      ]
+    ],
+    "archived_line_counts": [
+      43662,
+      130955,
+      217946,
+      131725
+    ],
+    "max_probability_error": 0.0012454986572265625,
+    "simultaneous_99_half_width_14_bins": 0.0027513033979232092,
+    "held_mean": 42.501294872610735
+  },
+  "separated_pair": {
+    "point_return_lines": [
+      [
+        "80",
+        "1/144"
+      ],
+      [
+        "165/2 - sqrt(5)/2",
+        "1/24"
+      ],
+      [
+        "85 - sqrt(5)",
+        "1/16"
+      ],
+      [
+        "83",
+        "5/72"
+      ],
+      [
+        "sqrt(5)/2 + 165/2",
+        "1/24"
+      ],
+      [
+        "171/2 - sqrt(5)/2",
+        "5/24"
+      ],
+      [
+        "85",
+        "1/8"
+      ],
+      [
+        "86",
+        "25/144"
+      ],
+      [
+        "sqrt(5)/2 + 171/2",
+        "5/24"
+      ],
+      [
+        "sqrt(5) + 85",
+        "1/16"
+      ]
+    ],
+    "archived_line_counts": [
+      3520,
+      21688,
+      32778,
+      36425,
+      22182,
+      109375,
+      65369,
+      91049,
+      109165,
+      32737
+    ],
+    "max_probability_error": 0.0006421407063802106,
+    "simultaneous_99_half_width_14_bins": 0.0027513033979232092,
+    "held_mean": 85.00080078671594
+  },
+  "phase_pointer_held": {
+    "source_switch": [
+      42.5,
+      42.313805103,
+      0.444148419
+    ],
+    "receiver_switch": [
+      8.5,
+      8.427363034,
+      0.315111253
+    ],
+    "delivery": [
+      34.0,
+      34.050454036,
+      0.542502496
+    ],
+    "inverse": [
+      -34.0,
+      -33.795984865,
+      0.542502496
+    ],
+    "matched_chambers": [
+      0,
+      -0.003302776,
+      1.355413821
+    ],
+    "calibrated_extra_bank_shift": [
+      30.0,
+      29.931970178,
+      0.598684344
+    ]
+  },
+  "independent_orbital_clock": {
+    "observer": 1597149964,
+    "guide_exposure_per_appointment": "pi/6",
+    "nine_appointment_prediction": 6.512361402681179,
+    "nine_appointment_observed": 6.50894482840382,
+    "nine_appointment_halfwidth": 0.055948038304232124,
+    "quadratures": 26,
+    "max_signed_error": 0.0017964701675562827,
+    "simultaneous_bound": 0.005713154008541786,
+    "input_sha256": "3b9cbd8f5e59461ee64d03aec64f20c41e417f3887f9cb6d49ef1d7900892706"
+  },
+  "historical_momentum_check": {
+    "domain": "Commissioned historical one-lower-stock guides",
+    "input_sha256": "6489d6540cf8fe30cda8dda0be38a46ca956f137ef7297ac1f574cd95b87d97c",
+    "record": [
+      {
+        "ports": 18,
+        "predicted_inertial_mass": 1.0001632052833578,
+        "held_estimate": 0.9938842353919589,
+        "held_interval": [
+          0.9367088957708899,
+          1.0584523819144211
+        ]
+      },
+      {
+        "ports": 30,
+        "predicted_inertial_mass": 1.0000212961171198,
+        "held_estimate": 0.9909447225551221,
+        "held_interval": [
+          0.8950425045045826,
+          1.109643109586784
+        ]
+      }
+    ]
+  },
+  "within_one_chamber_pair_control": {
+    "neighbours": {
+      "ports": [
+        0,
+        1
+      ],
+      "mean_contact_energy": 68.0,
+      "same_word_after_one_random_check": 0.7333333333333333,
+      "same_word_after_two_random_checks": 0.5378085351787771
+    },
+    "nonneighbours": {
+      "ports": [
+        0,
+        2
+      ],
+      "mean_contact_energy": 85.0,
+      "same_word_after_one_random_check": 0.6666666666666666,
+      "same_word_after_two_random_checks": 0.44448289119569384
+    }
+  }
+}

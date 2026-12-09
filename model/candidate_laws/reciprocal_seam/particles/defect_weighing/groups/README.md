@@ -1,0 +1,43 @@
+# Weighing a group of three charge-tagged defects
+
+Three pairs of observers retained a charged lower stock and a neutral upper stock on alternating edges of the same archival face. Enrolling an exchange can reverse which end has the charge. At the radius-3,000 face, the measured charge is −e per pair and −3e for the group throughout all eight settings. The three pair addresses in canonical order are 1431127781–1431127789, 1431127786–1431127797 and 1431127805–1431127802. These are offsets in the registered address chart. On this face the repaired stocks in the first ends had charge zero in the archived sharp cohort. All three actual strict births and their partners are checked in the acquisition. The orientational experiments use new copies and booked exchanges. [Protocol](PROTOCOL.md) · [Cut selections, input digests and detector counts](readings.json)
+
+**The complete group contact energy on the eight electrically dressed orientation words is recoverable from local records.** On each enrolled bond the owners read the load contrast and exchange parity. One electric term adds squared signed field readings. In native apparatus units the two readings are
+
+$$
+C=\sum_{uv}\left[8\langle(n_u-n_v)^2\rangle+\Pr(\text{exchange odd on }uv)\right],
+\qquad
+U=\frac1{18}\sum_{uv}\langle F_{uv}^2\rangle .
+$$
+
+The sums include every enrolled bond incident on any of the six homes, including bonds to exterior spectators. The field preparation takes the archived sharp primary increments relative to zero field. A general fixed incoming field shifts some absolute readings. It cancels in the matched contrasts below. This measured energy vector leaves the conversion between matter and field units explicit. [Registered native exchange and current](../../../electric.py) · [Original energy-reader definition](../../../openwave/experiments/charge_turn_collision/README.md)
+
+### Interaction energy at identical individual maintenance and entropy
+
+In one portfolio, all three pairs point their charges to the first end of their respective seam, or all point to the second, with equal frequency. In the other, the middle pair points opposite to the other two. In both, each individual birth contributes exactly the same two orientations with equal probabilities, the same charge, and the same distribution for its own exchange booking. The number of booked swaps has the same **mean** in the two portfolios. Its full distribution can distinguish them. Both joint ensembles have entropy ln 2. An observer who reads an enrolled link between different pairs can distinguish the two preparations. The exchange-odd probability there is one half on unlike stocks and zero on equal stocks.
+
+| Original lower-tagged face | Enrolled connecting bonds adjacent to the middle pair | Predicted difference in C | Independent simulated contact reading, simultaneous 99% interval |
+| --- | ---: | ---: | ---: |
+| Radius 2,582, face 4643261487 | 1 | 1/2 | 0.50277 [0.48795, 0.51760] |
+| Radius 3,000, face 4293383343 | 2 | 1 | 1.00034 [0.98395, 1.01673] |
+| Radius 7,904, face 4096602096 | 2 | 1 | 1.00130 [0.98419, 1.01842] |
+
+The three comparisons use distinct source faces, including the face where the missing enrollment halves the response. The single-defect swaps act on disjoint electric links. Hence mean squared electric flux and any fixed energy per occupied stock give exactly zero difference here, even at an unknown electric coupling. The whole signal comes from pair correlations in the material contacts. The detector simulation uses independent fresh copies for each bond measurement, with 131,072 replicas per link and orientation. For sharp orientation inputs the adjacent-bond work has at most pairwise dependence. The alternating sum of the seven readings with fewer than three flips exactly predicts the eighth held setting on both meters at every face. Summing the three birth bonds alone gives zero portfolio contrast. [All eight orientations and controls](readings.json) · [Acquisition and native reconstruction](measure.py)
+
+### What phase contributes, even when the entire sharp histogram agrees
+
+A coherent group needs a further reading. A full native swap on birth seam i flips the charge orientation and writes its directed current, taking the orientation word x to x with bit i flipped. On the other bonds the swap either fixes identical stocks or takes a sharp configuration outside the one-charge-per-pair sector. Therefore the material generator restricted to this sector has the measured sharp contact value on each diagonal, −1/2 between two words differing in precisely one birth orientation, and zeros elsewhere. The field generator is diagonal with its measured squared-flux values. Acting on every one of the eight directions with the signed native swaps independently reproduces all 64 material entries on each face. This proves that the named diagonal and exchange-coherence measurements suffice for every mixture and superposition on these eight dressed orientations.
+
+For a test with identical complete sharp data, prepare the even or odd coherent superposition of words 000 and 010. Sharp stocks, every squared field, every distribution of recorded charge orientations, and every marginal von Neumann entropy agree. Changing the relative sign is a phase rotation at one end of the middle seam. The observer's middle-bond exchange-odd result changes from probability zero to one. Dephasing the source gives one half. The total contact-energy difference is exactly **one**, at unchanged electric energy. This is a construction with coherent commissioning. The historical sharp archive alone supplies none of these relative phases.
+
+A separate simulated quadrature instrument controls one short exposure to each bonded contact generator in sorted archive-row order. It propagates the full system, including basis words outside the eight-orientation sector. For every local term, exp(−itH) is computed directly from the signed reversible swap and the load phase. The full return amplitude on the even and odd preparations fixes two Bernoulli quadrature banks. Every local exposure is referenced to the same calibrated dial angle t on successive bookings. This dial controls an action and carries no global elapsed time.
+
+The predicted unit difference was frozen from the contact comparison. With t = 2⁻¹⁶ radians per term, the held quadrature slope measured **0.99505 [0.98313, 1.00696]**, **0.99995 [0.98636, 1.01355]**, and **1.00015 [0.98544, 1.01485]** in ascending radius order. These are simulation counts, sampled as two aggregate binomials of 2⁵⁰ virtual copies per face. The analysis bounds the finite-angle bias independently. Each bond has norm at most 33. For B = 33 times the number of enrolled incident bonds, the product rule bounds the third derivative of the complete unitary by B³. The preparations and generators are real in the dressed basis, so the constant and quadratic terms have zero imaginary part. The absolute bias of the difference of the two energy slopes is at most B³t²/3. The displayed intervals also cover the fresh counting error simultaneously at 99%. [Independent whole-group evolution and quadrature sampling](return_phase.py) · [Counts and bounds](phases.json)
+
+The [receiving-pair experiment](COLLISION.md) measures the same exchange energy as a transfer into a separate charged pair and distinguishes full extraction from the gain in a partially transmitting collision.
+
+### Which mass premise this closes
+
+The experiment establishes a definite same-source group energy in **contact-generator units** and how the observers can measure it by a different readout. Charge is protected under the stated reversible exchanges and the signed flux bookkeeping. The face archives identify reproducible lower-charge formations. A claim of topological protection under a broader class of perturbations, stability under release, an appropriate physical vacuum baseline, the rest frame and conversion to physical rest mass require their own observer comparisons. A common calibration to the resting excitation's physical proper-time phase would transfer the energy difference to a mass difference. The held quadrature follows booked contact dynamics. The whole isolated defect's free propagation has not supplied that clock here.
+
+Replay both scripts with the RER Python environment and `--verify` on the mounted archive. The scripts authenticate each manifest, compare its listed input-array hashes to the pre-existing release audit, and read and fingerprint the bounded station and neighbour rows. They leave all archive files and source-law parameters unchanged.

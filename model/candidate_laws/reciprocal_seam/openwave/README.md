@@ -1,5 +1,7 @@
 # Reciprocal Seam OpenWave research
 
+The December 9 gravity experiments weigh a tagged source from charge counts and predict held clock readings from a signed electric shift. The released-probe and light comparisons specify which same-source geometry hypotheses remain open. [Read the row 26 and 27 audit](gravity_submissions/README.md)
+
 The dated collider campaigns below use their original stock and detector. The current electric release traces over the field in a matter-only terminal comparison. At formation a separate joint matter-and-link meter reads the weak phase. Row 2’s coherent common-port pointer has been recomputed on both electric birth orientations. [Terminal calibration](../coupled/ELECTRIC_READERS.md) · [Current Row 2 pointer](row_02/common-port-electric.json)
 
 This directory holds OpenWave research and readiness reviews for Reciprocal Seam. Use the [candidate specification](../SPEC.md) to identify the exact construction, preparation and observer instrument for each proposed row. Its [local scorecard](../SCORECARD.md) records the current assessments.
@@ -22,7 +24,7 @@ The [law design study](law_design/README.md) gives the local form of a charge-pr
 
 ## Parallel experiments on mass and gravity
 
-The [submission-readiness review](gravity_submissions/README.md) keeps separate drafts for OW-19, OW-26, OW-27 and the related OW-28 cosmology criterion. It binds their research receipts and names the missing observer comparison in each row. None is ready for the numbered submission archive.
+The [submission-readiness review](gravity_submissions/README.md) keeps separate drafts for OW-19, OW-26, OW-27 and the related OW-28 cosmology criterion. It binds their research receipts and names the missing observer comparison in each row. Rows 26 and 27 remain research drafts. The [numbered row 19 packet](../../../../openwave/19/README.md) records its HOLD on the literal particle criterion.
 
 The causal conversion now guides the stationarity test. Two births give four boundary completions per overlap word. A separate probe responds to a launch but stays unchanged under the overlap intervention. The original 19-event order requires its own independently calibrated volume scale even after its marked local clocks agree. [Level 202 causal and boundary comparisons](row_26/causal_stationarity/README.md)
 

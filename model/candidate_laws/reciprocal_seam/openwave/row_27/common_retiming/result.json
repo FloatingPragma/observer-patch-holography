@@ -1,0 +1,5605 @@
+{
+ "schema": "oph.row27.common-retiming.result.v1",
+ "inputs_sha256": {
+  "observations.json": "8f1f0afc8173a397fc7929e052fec6f91044c13aa7cb38ee05409e8554306aa8",
+  "scoring.json": "3b789ae4a209d0cc8fc2ca531f2ca0d0f053c6a2b7b5bf9a33bb0f3b47e97b2e",
+  "source-map.json": "7dda17c9641d4d400605595c6a3fdea6daf8040f75a8afa7bd9c6aedefc27baa"
+ },
+ "allowance": 1e-09,
+ "comparisons": [
+  {
+   "token": "3196a840e0f681f0",
+   "kind": "null",
+   "orientation": "0,0",
+   "setting": null,
+   "verdict": "no change",
+   "expected": "no change",
+   "verdict_correct": true,
+   "tag_split": false,
+   "tag": {
+    "share_at_the_retimed_landmark": 1,
+    "holds_the_common_forecast": true
+   },
+   "held": {
+    "common": {
+     "holds": 9,
+     "of": 9,
+     "least_miss": null
+    },
+    "contact": {
+     "holds": 9,
+     "of": 9,
+     "least_miss": null
+    }
+   },
+   "light_factor": [
+    1.0,
+    1.0
+   ],
+   "light_wait": [
+    0.0,
+    0.0
+   ],
+   "hand_factors": [
+    null,
+    [
+     0.999999959,
+     1.000000041
+    ],
+    [
+     0.999999959,
+     1.000000041
+    ],
+    [
+     0.999999981,
+     1.000000019
+    ]
+   ],
+   "visibility_changed": []
+  },
+  {
+   "token": "616ec1d1d82673fb",
+   "kind": "source",
+   "orientation": "0,0",
+   "setting": null,
+   "verdict": "contact visibility",
+   "expected": "contact visibility",
+   "verdict_correct": true,
+   "tag_split": true,
+   "tag": {
+    "share_at_the_retimed_landmark": 0.5,
+    "holds_the_common_forecast": false
+   },
+   "held": {
+    "common": {
+     "holds": 3,
+     "of": 9,
+     "least_miss": 0.124999988
+    },
+    "contact": {
+     "holds": 9,
+     "of": 9,
+     "least_miss": null
+    }
+   },
+   "light_factor": [
+    1.0,
+    1.0
+   ],
+   "light_wait": [
+    0.0,
+    0.0
+   ],
+   "hand_factors": [
+    null,
+    [
+     0.999999971,
+     1.000000031
+    ],
+    [
+     0.999999971,
+     1.000000031
+    ],
+    [
+     0.999999981,
+     1.000000019
+    ]
+   ],
+   "visibility_changed": [
+    1597173359,
+    1597173354,
+    1597173349
+   ]
+  },
+  {
+   "token": "bc289838830f1702",
+   "kind": "null",
+   "orientation": "0,1",
+   "setting": null,
+   "verdict": "no change",
+   "expected": "no change",
+   "verdict_correct": true,
+   "tag_split": false,
+   "tag": {
+    "share_at_the_retimed_landmark": 1,
+    "holds_the_common_forecast": true
+   },
+   "held": {
+    "common": {
+     "holds": 9,
+     "of": 9,
+     "least_miss": null
+    },
+    "contact": {
+     "holds": 9,
+     "of": 9,
+     "least_miss": null
+    }
+   },
+   "light_factor": [
+    1.0,
+    1.0
+   ],
+   "light_wait": [
+    0.0,
+    0.0
+   ],
+   "hand_factors": [
+    null,
+    [
+     0.999999959,
+     1.000000041
+    ],
+    [
+     0.999999959,
+     1.000000041
+    ],
+    [
+     0.999999981,
+     1.000000019
+    ]
+   ],
+   "visibility_changed": []
+  },
+  {
+   "token": "494eb91d5a466902",
+   "kind": "source",
+   "orientation": "0,1",
+   "setting": null,
+   "verdict": "contact visibility",
+   "expected": "contact visibility",
+   "verdict_correct": true,
+   "tag_split": true,
+   "tag": {
+    "share_at_the_retimed_landmark": 0.5,
+    "holds_the_common_forecast": false
+   },
+   "held": {
+    "common": {
+     "holds": 3,
+     "of": 9,
+     "least_miss": 0.124999988
+    },
+    "contact": {
+     "holds": 9,
+     "of": 9,
+     "least_miss": null
+    }
+   },
+   "light_factor": [
+    1.0,
+    1.0
+   ],
+   "light_wait": [
+    0.0,
+    0.0
+   ],
+   "hand_factors": [
+    null,
+    [
+     0.999999971,
+     1.000000031
+    ],
+    [
+     0.999999971,
+     1.000000031
+    ],
+    [
+     0.999999981,
+     1.000000019
+    ]
+   ],
+   "visibility_changed": [
+    1597173359,
+    1597173354,
+    1597173349
+   ]
+  },
+  {
+   "token": "160477078a973d50",
+   "kind": "null",
+   "orientation": "1,0",
+   "setting": null,
+   "verdict": "no change",
+   "expected": "no change",
+   "verdict_correct": true,
+   "tag_split": false,
+   "tag": {
+    "share_at_the_retimed_landmark": 1,
+    "holds_the_common_forecast": true
+   },
+   "held": {
+    "common": {
+     "holds": 9,
+     "of": 9,
+     "least_miss": null
+    },
+    "contact": {
+     "holds": 9,
+     "of": 9,
+     "least_miss": null
+    }
+   },
+   "light_factor": [
+    1.0,
+    1.0
+   ],
+   "light_wait": [
+    0.0,
+    0.0
+   ],
+   "hand_factors": [
+    null,
+    [
+     0.999999959,
+     1.000000041
+    ],
+    [
+     0.999999959,
+     1.000000041
+    ],
+    [
+     0.999999981,
+     1.000000019
+    ]
+   ],
+   "visibility_changed": []
+  },
+  {
+   "token": "d28f757a410eefd5",
+   "kind": "source",
+   "orientation": "1,0",
+   "setting": null,
+   "verdict": "contact visibility",
+   "expected": "contact visibility",
+   "verdict_correct": true,
+   "tag_split": true,
+   "tag": {
+    "share_at_the_retimed_landmark": 0.5,
+    "holds_the_common_forecast": false
+   },
+   "held": {
+    "common": {
+     "holds": 3,
+     "of": 9,
+     "least_miss": 0.124999988
+    },
+    "contact": {
+     "holds": 9,
+     "of": 9,
+     "least_miss": null
+    }
+   },
+   "light_factor": [
+    1.0,
+    1.0
+   ],
+   "light_wait": [
+    0.0,
+    0.0
+   ],
+   "hand_factors": [
+    null,
+    [
+     0.999999971,
+     1.000000031
+    ],
+    [
+     0.999999971,
+     1.000000031
+    ],
+    [
+     0.999999981,
+     1.000000019
+    ]
+   ],
+   "visibility_changed": [
+    1597173359,
+    1597173354,
+    1597173349
+   ]
+  },
+  {
+   "token": "c11fbdb5d3525992",
+   "kind": "null",
+   "orientation": "1,1",
+   "setting": null,
+   "verdict": "no change",
+   "expected": "no change",
+   "verdict_correct": true,
+   "tag_split": false,
+   "tag": {
+    "share_at_the_retimed_landmark": 1,
+    "holds_the_common_forecast": true
+   },
+   "held": {
+    "common": {
+     "holds": 9,
+     "of": 9,
+     "least_miss": null
+    },
+    "contact": {
+     "holds": 9,
+     "of": 9,
+     "least_miss": null
+    }
+   },
+   "light_factor": [
+    1.0,
+    1.0
+   ],
+   "light_wait": [
+    0.0,
+    0.0
+   ],
+   "hand_factors": [
+    null,
+    [
+     0.999999959,
+     1.000000041
+    ],
+    [
+     0.999999959,
+     1.000000041
+    ],
+    [
+     0.999999981,
+     1.000000019
+    ]
+   ],
+   "visibility_changed": []
+  },
+  {
+   "token": "c83ae9000432b9fb",
+   "kind": "source",
+   "orientation": "1,1",
+   "setting": null,
+   "verdict": "contact visibility",
+   "expected": "contact visibility",
+   "verdict_correct": true,
+   "tag_split": true,
+   "tag": {
+    "share_at_the_retimed_landmark": 0.5,
+    "holds_the_common_forecast": false
+   },
+   "held": {
+    "common": {
+     "holds": 3,
+     "of": 9,
+     "least_miss": 0.124999988
+    },
+    "contact": {
+     "holds": 9,
+     "of": 9,
+     "least_miss": null
+    }
+   },
+   "light_factor": [
+    1.0,
+    1.0
+   ],
+   "light_wait": [
+    0.0,
+    0.0
+   ],
+   "hand_factors": [
+    null,
+    [
+     0.999999971,
+     1.000000031
+    ],
+    [
+     0.999999971,
+     1.000000031
+    ],
+    [
+     0.999999981,
+     1.000000019
+    ]
+   ],
+   "visibility_changed": [
+    1597173359,
+    1597173354,
+    1597173349
+   ]
+  },
+  {
+   "token": "c51e0d83515445e8",
+   "kind": "loop_source",
+   "orientation": "1,1",
+   "setting": {
+    "field": "three thirds around the face of 1597173349 1597173357 1597173354 1597173365 1597173373 1597173370"
+   },
+   "verdict": "no change",
+   "expected": "no change",
+   "verdict_correct": true,
+   "tag_split": false,
+   "tag": {
+    "share_at_the_retimed_landmark": 1,
+    "holds_the_common_forecast": true
+   },
+   "held": {
+    "common": {
+     "holds": 9,
+     "of": 9,
+     "least_miss": null
+    },
+    "contact": {
+     "holds": 9,
+     "of": 9,
+     "least_miss": null
+    }
+   },
+   "light_factor": [
+    1.0,
+    1.0
+   ],
+   "light_wait": [
+    0.0,
+    0.0
+   ],
+   "hand_factors": [
+    null,
+    [
+     0.999999959,
+     1.000000041
+    ],
+    [
+     0.999999959,
+     1.000000041
+    ],
+    [
+     0.999999981,
+     1.000000019
+    ]
+   ],
+   "visibility_changed": []
+  },
+  {
+   "token": "57d7742dec95837b",
+   "kind": "planted_common",
+   "orientation": "1,1",
+   "setting": {
+    "factor": 0.5
+   },
+   "verdict": "common re-timing",
+   "expected": "common re-timing",
+   "verdict_correct": true,
+   "tag_split": false,
+   "tag": {
+    "share_at_the_retimed_landmark": 1,
+    "holds_the_common_forecast": true
+   },
+   "held": {
+    "common": {
+     "holds": 9,
+     "of": 9,
+     "least_miss": null
+    },
+    "contact": {
+     "holds": 9,
+     "of": 9,
+     "least_miss": null
+    }
+   },
+   "light_factor": [
+    0.5,
+    0.5
+   ],
+   "light_wait": [
+    0.0,
+    0.0
+   ],
+   "hand_factors": [
+    null,
+    [
+     0.499999964,
+     0.500000036
+    ],
+    [
+     0.499999964,
+     0.500000036
+    ],
+    [
+     0.499999982,
+     0.500000018
+    ]
+   ],
+   "visibility_changed": []
+  },
+  {
+   "token": "9df62b3f421c25b9",
+   "kind": "planted_hand_rate",
+   "orientation": "1,1",
+   "setting": {
+    "factor": 0.5
+   },
+   "verdict": "hand rate only",
+   "expected": "hand rate only",
+   "verdict_correct": true,
+   "tag_split": false,
+   "tag": {
+    "share_at_the_retimed_landmark": 1,
+    "holds_the_common_forecast": true
+   },
+   "held": {
+    "common": {
+     "holds": 3,
+     "of": 9,
+     "least_miss": 0.091506339
+    },
+    "contact": {
+     "holds": 9,
+     "of": 9,
+     "least_miss": null
+    }
+   },
+   "light_factor": [
+    1.0,
+    1.0
+   ],
+   "light_wait": [
+    0.0,
+    0.0
+   ],
+   "hand_factors": [
+    null,
+    [
+     0.499999964,
+     0.500000036
+    ],
+    [
+     0.499999964,
+     0.500000036
+    ],
+    [
+     0.499999982,
+     0.500000018
+    ]
+   ],
+   "visibility_changed": []
+  },
+  {
+   "token": "8f96412f014b746b",
+   "kind": "planted_reply_wait",
+   "orientation": "1,1",
+   "setting": {
+    "wait": 1
+   },
+   "verdict": "reply wait",
+   "expected": "reply wait",
+   "verdict_correct": true,
+   "tag_split": false,
+   "tag": {
+    "share_at_the_retimed_landmark": 1,
+    "holds_the_common_forecast": true
+   },
+   "held": {
+    "common": {
+     "holds": 8,
+     "of": 9,
+     "least_miss": 1.0
+    },
+    "contact": {
+     "holds": 9,
+     "of": 9,
+     "least_miss": null
+    }
+   },
+   "light_factor": [
+    1.0,
+    1.0
+   ],
+   "light_wait": [
+    1.0,
+    1.0
+   ],
+   "hand_factors": [
+    null,
+    [
+     0.999999959,
+     1.000000041
+    ],
+    [
+     0.999999959,
+     1.000000041
+    ],
+    [
+     0.999999981,
+     1.000000019
+    ]
+   ],
+   "visibility_changed": []
+  },
+  {
+   "token": "02c87f41c953c55e",
+   "kind": "planted_detuning",
+   "orientation": "1,1",
+   "setting": {
+    "detuning": 1
+   },
+   "verdict": "changed generator",
+   "expected": "changed generator",
+   "verdict_correct": true,
+   "tag_split": false,
+   "tag": {
+    "share_at_the_retimed_landmark": 1,
+    "holds_the_common_forecast": true
+   },
+   "held": {
+    "common": {
+     "holds": 3,
+     "of": 9,
+     "least_miss": 0.011214308
+    },
+    "contact": {
+     "holds": 3,
+     "of": 9,
+     "least_miss": 0.016253621
+    }
+   },
+   "light_factor": [
+    1.0,
+    1.0
+   ],
+   "light_wait": [
+    0.0,
+    0.0
+   ],
+   "hand_factors": [
+    null,
+    [
+     0.873662718,
+     0.873662794
+    ],
+    [
+     0.873662718,
+     0.873662794
+    ],
+    [
+     0.873662738,
+     0.873662774
+    ]
+   ],
+   "visibility_changed": []
+  }
+ ],
+ "readings": {
+  "02c87f41c953c55e": {
+   "verdict": "changed generator",
+   "tag_split": false,
+   "tag": {
+    "share_at_the_retimed_landmark": 1,
+    "holds_the_common_forecast": true
+   },
+   "parity_allowance": 2e-09,
+   "light": {
+    "factor": [
+     1.0,
+     1.0
+    ],
+    "wait": [
+     0.0,
+     0.0
+    ]
+   },
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.0,
+      2e-09
+     ],
+     "visibility_test": [
+      0.0,
+      2e-09
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_test": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_changed": false,
+     "generator_changed": true,
+     "largest_parity_drift": 0.241774801,
+     "factor": [
+      0.873662718,
+      0.873662794
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_test": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_changed": false,
+     "generator_changed": true,
+     "largest_parity_drift": 0.241774801,
+     "factor": [
+      0.873662718,
+      0.873662794
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visibility_reference": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_test": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_changed": false,
+     "generator_changed": true,
+     "largest_parity_drift": 0.483549602,
+     "factor": [
+      0.873662738,
+      0.873662774
+     ]
+    }
+   ],
+   "forecasts": {
+    "common": [
+     {
+      "record": "hand 1597173359 at landmark 8",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       -7e-09,
+       7e-09
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173359 at landmark 15",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       -7e-09,
+       7e-09
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 8",
+      "forecast": [
+       0.124999995,
+       0.125000005
+      ],
+      "band": [
+       0.113785673,
+       0.113785687
+      ],
+      "holds": false,
+      "miss": 0.011214308
+     },
+     {
+      "record": "hand 1597173354 at landmark 15",
+      "forecast": [
+       0.345670847,
+       0.345670869
+      ],
+      "band": [
+       0.241774794,
+       0.241774808
+      ],
+      "holds": false,
+      "miss": 0.103896039
+     },
+     {
+      "record": "hand 1597173349 at landmark 8",
+      "forecast": [
+       0.124999995,
+       0.125000005
+      ],
+      "band": [
+       0.113785673,
+       0.113785687
+      ],
+      "holds": false,
+      "miss": 0.011214308
+     },
+     {
+      "record": "hand 1597173349 at landmark 15",
+      "forecast": [
+       0.345670847,
+       0.345670869
+      ],
+      "band": [
+       0.241774794,
+       0.241774808
+      ],
+      "holds": false,
+      "miss": 0.103896039
+     },
+     {
+      "record": "hand 1597173358 at landmark 8",
+      "forecast": [
+       0.249999995,
+       0.250000005
+      ],
+      "band": [
+       0.227571353,
+       0.227571367
+      ],
+      "holds": false,
+      "miss": 0.022428629
+     },
+     {
+      "record": "hand 1597173358 at landmark 15",
+      "forecast": [
+       0.691341707,
+       0.691341725
+      ],
+      "band": [
+       0.483549595,
+       0.483549609
+      ],
+      "holds": false,
+      "miss": 0.207792098
+     },
+     {
+      "record": "held echo off the near contact",
+      "forecast": [
+       13.0,
+       13.0
+      ],
+      "band": [
+       13.0,
+       13.0
+      ],
+      "holds": true,
+      "miss": 0.0
+     }
+    ],
+    "contact": [
+     {
+      "record": "hand 1597173359 at landmark 8",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       -7e-09,
+       7e-09
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173359 at landmark 15",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       -7e-09,
+       7e-09
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 8",
+      "forecast": [
+       0.097532043,
+       0.097532052
+      ],
+      "band": [
+       0.113785673,
+       0.113785687
+      ],
+      "holds": false,
+      "miss": 0.016253621
+     },
+     {
+      "record": "hand 1597173354 at landmark 15",
+      "forecast": [
+       0.286033169,
+       0.286033191
+      ],
+      "band": [
+       0.241774794,
+       0.241774808
+      ],
+      "holds": false,
+      "miss": 0.044258361
+     },
+     {
+      "record": "hand 1597173349 at landmark 8",
+      "forecast": [
+       0.097532043,
+       0.097532052
+      ],
+      "band": [
+       0.113785673,
+       0.113785687
+      ],
+      "holds": false,
+      "miss": 0.016253621
+     },
+     {
+      "record": "hand 1597173349 at landmark 15",
+      "forecast": [
+       0.286033169,
+       0.286033191
+      ],
+      "band": [
+       0.241774794,
+       0.241774808
+      ],
+      "holds": false,
+      "miss": 0.044258361
+     },
+     {
+      "record": "hand 1597173358 at landmark 8",
+      "forecast": [
+       0.19506409,
+       0.195064099
+      ],
+      "band": [
+       0.227571353,
+       0.227571367
+      ],
+      "holds": false,
+      "miss": 0.032507254
+     },
+     {
+      "record": "hand 1597173358 at landmark 15",
+      "forecast": [
+       0.572066349,
+       0.572066369
+      ],
+      "band": [
+       0.483549595,
+       0.483549609
+      ],
+      "holds": false,
+      "miss": 0.08851674
+     },
+     {
+      "record": "held echo off the near contact",
+      "forecast": [
+       13.0,
+       13.0
+      ],
+      "band": [
+       13.0,
+       13.0
+      ],
+      "holds": true,
+      "miss": 0.0
+     }
+    ]
+   },
+   "held": {
+    "common": {
+     "holds": 3,
+     "of": 9,
+     "least_miss": 0.011214308
+    },
+    "contact": {
+     "holds": 3,
+     "of": 9,
+     "least_miss": 0.016253621
+    }
+   }
+  },
+  "160477078a973d50": {
+   "verdict": "no change",
+   "tag_split": false,
+   "tag": {
+    "share_at_the_retimed_landmark": 1,
+    "holds_the_common_forecast": true
+   },
+   "parity_allowance": 2e-09,
+   "light": {
+    "factor": [
+     1.0,
+     1.0
+    ],
+    "wait": [
+     0.0,
+     0.0
+    ]
+   },
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.0,
+      2e-09
+     ],
+     "visibility_test": [
+      0.0,
+      2e-09
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_test": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": [
+      0.999999959,
+      1.000000041
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_test": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": [
+      0.999999959,
+      1.000000041
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visibility_reference": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_test": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": [
+      0.999999981,
+      1.000000019
+     ]
+    }
+   ],
+   "forecasts": {
+    "common": [
+     {
+      "record": "hand 1597173359 at landmark 8",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       -7e-09,
+       7e-09
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173359 at landmark 15",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       -7e-09,
+       7e-09
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 8",
+      "forecast": [
+       0.124999995,
+       0.125000005
+      ],
+      "band": [
+       0.124999993,
+       0.125000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 15",
+      "forecast": [
+       0.345670847,
+       0.345670869
+      ],
+      "band": [
+       0.345670851,
+       0.345670865
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 8",
+      "forecast": [
+       0.124999995,
+       0.125000005
+      ],
+      "band": [
+       0.124999993,
+       0.125000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 15",
+      "forecast": [
+       0.345670847,
+       0.345670869
+      ],
+      "band": [
+       0.345670851,
+       0.345670865
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 8",
+      "forecast": [
+       0.249999995,
+       0.250000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 15",
+      "forecast": [
+       0.691341707,
+       0.691341725
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "held echo off the near contact",
+      "forecast": [
+       13.0,
+       13.0
+      ],
+      "band": [
+       13.0,
+       13.0
+      ],
+      "holds": true,
+      "miss": 0.0
+     }
+    ],
+    "contact": [
+     {
+      "record": "hand 1597173359 at landmark 8",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       -7e-09,
+       7e-09
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173359 at landmark 15",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       -7e-09,
+       7e-09
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 8",
+      "forecast": [
+       0.124999995,
+       0.125000005
+      ],
+      "band": [
+       0.124999993,
+       0.125000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 15",
+      "forecast": [
+       0.345670847,
+       0.345670869
+      ],
+      "band": [
+       0.345670851,
+       0.345670865
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 8",
+      "forecast": [
+       0.124999995,
+       0.125000005
+      ],
+      "band": [
+       0.124999993,
+       0.125000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 15",
+      "forecast": [
+       0.345670847,
+       0.345670869
+      ],
+      "band": [
+       0.345670851,
+       0.345670865
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 8",
+      "forecast": [
+       0.249999995,
+       0.250000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 15",
+      "forecast": [
+       0.691341707,
+       0.691341725
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "held echo off the near contact",
+      "forecast": [
+       13.0,
+       13.0
+      ],
+      "band": [
+       13.0,
+       13.0
+      ],
+      "holds": true,
+      "miss": 0.0
+     }
+    ]
+   },
+   "held": {
+    "common": {
+     "holds": 9,
+     "of": 9,
+     "least_miss": null
+    },
+    "contact": {
+     "holds": 9,
+     "of": 9,
+     "least_miss": null
+    }
+   }
+  },
+  "3196a840e0f681f0": {
+   "verdict": "no change",
+   "tag_split": false,
+   "tag": {
+    "share_at_the_retimed_landmark": 1,
+    "holds_the_common_forecast": true
+   },
+   "parity_allowance": 2e-09,
+   "light": {
+    "factor": [
+     1.0,
+     1.0
+    ],
+    "wait": [
+     0.0,
+     0.0
+    ]
+   },
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.0,
+      2e-09
+     ],
+     "visibility_test": [
+      0.0,
+      2e-09
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_test": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": [
+      0.999999959,
+      1.000000041
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_test": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": [
+      0.999999959,
+      1.000000041
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visibility_reference": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_test": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": [
+      0.999999981,
+      1.000000019
+     ]
+    }
+   ],
+   "forecasts": {
+    "common": [
+     {
+      "record": "hand 1597173359 at landmark 8",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       -7e-09,
+       7e-09
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173359 at landmark 15",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       -7e-09,
+       7e-09
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 8",
+      "forecast": [
+       0.124999995,
+       0.125000005
+      ],
+      "band": [
+       0.124999993,
+       0.125000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 15",
+      "forecast": [
+       0.345670847,
+       0.345670869
+      ],
+      "band": [
+       0.345670851,
+       0.345670865
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 8",
+      "forecast": [
+       0.124999995,
+       0.125000005
+      ],
+      "band": [
+       0.124999993,
+       0.125000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 15",
+      "forecast": [
+       0.345670847,
+       0.345670869
+      ],
+      "band": [
+       0.345670851,
+       0.345670865
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 8",
+      "forecast": [
+       0.249999995,
+       0.250000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 15",
+      "forecast": [
+       0.691341707,
+       0.691341725
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "held echo off the near contact",
+      "forecast": [
+       13.0,
+       13.0
+      ],
+      "band": [
+       13.0,
+       13.0
+      ],
+      "holds": true,
+      "miss": 0.0
+     }
+    ],
+    "contact": [
+     {
+      "record": "hand 1597173359 at landmark 8",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       -7e-09,
+       7e-09
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173359 at landmark 15",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       -7e-09,
+       7e-09
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 8",
+      "forecast": [
+       0.124999995,
+       0.125000005
+      ],
+      "band": [
+       0.124999993,
+       0.125000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 15",
+      "forecast": [
+       0.345670847,
+       0.345670869
+      ],
+      "band": [
+       0.345670851,
+       0.345670865
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 8",
+      "forecast": [
+       0.124999995,
+       0.125000005
+      ],
+      "band": [
+       0.124999993,
+       0.125000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 15",
+      "forecast": [
+       0.345670847,
+       0.345670869
+      ],
+      "band": [
+       0.345670851,
+       0.345670865
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 8",
+      "forecast": [
+       0.249999995,
+       0.250000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 15",
+      "forecast": [
+       0.691341707,
+       0.691341725
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "held echo off the near contact",
+      "forecast": [
+       13.0,
+       13.0
+      ],
+      "band": [
+       13.0,
+       13.0
+      ],
+      "holds": true,
+      "miss": 0.0
+     }
+    ]
+   },
+   "held": {
+    "common": {
+     "holds": 9,
+     "of": 9,
+     "least_miss": null
+    },
+    "contact": {
+     "holds": 9,
+     "of": 9,
+     "least_miss": null
+    }
+   }
+  },
+  "494eb91d5a466902": {
+   "verdict": "contact visibility",
+   "tag_split": true,
+   "tag": {
+    "share_at_the_retimed_landmark": 0.5,
+    "holds_the_common_forecast": false
+   },
+   "parity_allowance": 2e-09,
+   "light": {
+    "factor": [
+     1.0,
+     1.0
+    ],
+    "wait": [
+     0.0,
+     0.0
+    ]
+   },
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.0,
+      2e-09
+     ],
+     "visibility_test": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_changed": true,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": null
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_test": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_changed": true,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": [
+      0.999999971,
+      1.000000031
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_test": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_changed": true,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": [
+      0.999999971,
+      1.000000031
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visibility_reference": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_test": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": [
+      0.999999981,
+      1.000000019
+     ]
+    }
+   ],
+   "forecasts": {
+    "common": [
+     {
+      "record": "hand 1597173359 at landmark 8",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": false,
+      "miss": 0.249999991
+     },
+     {
+      "record": "hand 1597173359 at landmark 15",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": false,
+      "miss": 0.691341707
+     },
+     {
+      "record": "hand 1597173354 at landmark 8",
+      "forecast": [
+       0.124999995,
+       0.125000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": false,
+      "miss": 0.124999988
+     },
+     {
+      "record": "hand 1597173354 at landmark 15",
+      "forecast": [
+       0.345670847,
+       0.345670869
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": false,
+      "miss": 0.34567084
+     },
+     {
+      "record": "hand 1597173349 at landmark 8",
+      "forecast": [
+       0.124999995,
+       0.125000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": false,
+      "miss": 0.124999988
+     },
+     {
+      "record": "hand 1597173349 at landmark 15",
+      "forecast": [
+       0.345670847,
+       0.345670869
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": false,
+      "miss": 0.34567084
+     },
+     {
+      "record": "hand 1597173358 at landmark 8",
+      "forecast": [
+       0.249999995,
+       0.250000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 15",
+      "forecast": [
+       0.691341707,
+       0.691341725
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "held echo off the near contact",
+      "forecast": [
+       13.0,
+       13.0
+      ],
+      "band": [
+       13.0,
+       13.0
+      ],
+      "holds": true,
+      "miss": 0.0
+     }
+    ],
+    "contact": [
+     {
+      "record": "hand 1597173359 at landmark 8",
+      "forecast": [
+       0.249999995,
+       0.250000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173359 at landmark 15",
+      "forecast": [
+       0.691341707,
+       0.691341725
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 8",
+      "forecast": [
+       0.249999995,
+       0.250000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 15",
+      "forecast": [
+       0.691341707,
+       0.691341725
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 8",
+      "forecast": [
+       0.249999995,
+       0.250000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 15",
+      "forecast": [
+       0.691341707,
+       0.691341725
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 8",
+      "forecast": [
+       0.249999995,
+       0.250000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 15",
+      "forecast": [
+       0.691341707,
+       0.691341725
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "held echo off the near contact",
+      "forecast": [
+       13.0,
+       13.0
+      ],
+      "band": [
+       13.0,
+       13.0
+      ],
+      "holds": true,
+      "miss": 0.0
+     }
+    ]
+   },
+   "held": {
+    "common": {
+     "holds": 3,
+     "of": 9,
+     "least_miss": 0.124999988
+    },
+    "contact": {
+     "holds": 9,
+     "of": 9,
+     "least_miss": null
+    }
+   }
+  },
+  "57d7742dec95837b": {
+   "verdict": "common re-timing",
+   "tag_split": false,
+   "tag": {
+    "share_at_the_retimed_landmark": 1,
+    "holds_the_common_forecast": true
+   },
+   "parity_allowance": 2e-09,
+   "light": {
+    "factor": [
+     0.5,
+     0.5
+    ],
+    "wait": [
+     0.0,
+     0.0
+    ]
+   },
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.0,
+      2e-09
+     ],
+     "visibility_test": [
+      0.0,
+      2e-09
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_test": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": [
+      0.499999964,
+      0.500000036
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_test": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": [
+      0.499999964,
+      0.500000036
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visibility_reference": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_test": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": [
+      0.499999982,
+      0.500000018
+     ]
+    }
+   ],
+   "forecasts": {
+    "common": [
+     {
+      "record": "hand 1597173359 at landmark 8",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       -7e-09,
+       7e-09
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173359 at landmark 15",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       -7e-09,
+       7e-09
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 8",
+      "forecast": [
+       0.033493648,
+       0.033493651
+      ],
+      "band": [
+       0.033493642,
+       0.033493656
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 15",
+      "forecast": [
+       0.111107437,
+       0.111107446
+      ],
+      "band": [
+       0.111107435,
+       0.111107449
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 8",
+      "forecast": [
+       0.033493648,
+       0.033493651
+      ],
+      "band": [
+       0.033493642,
+       0.033493656
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 15",
+      "forecast": [
+       0.111107437,
+       0.111107446
+      ],
+      "band": [
+       0.111107435,
+       0.111107449
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 8",
+      "forecast": [
+       0.066987297,
+       0.066987299
+      ],
+      "band": [
+       0.066987291,
+       0.066987305
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 15",
+      "forecast": [
+       0.222214879,
+       0.222214888
+      ],
+      "band": [
+       0.222214876,
+       0.22221489
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "held echo off the near contact",
+      "forecast": [
+       26.0,
+       26.0
+      ],
+      "band": [
+       26.0,
+       26.0
+      ],
+      "holds": true,
+      "miss": 0.0
+     }
+    ],
+    "contact": [
+     {
+      "record": "hand 1597173359 at landmark 8",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       -7e-09,
+       7e-09
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173359 at landmark 15",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       -7e-09,
+       7e-09
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 8",
+      "forecast": [
+       0.033493645,
+       0.033493653
+      ],
+      "band": [
+       0.033493642,
+       0.033493656
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 15",
+      "forecast": [
+       0.111107431,
+       0.111107453
+      ],
+      "band": [
+       0.111107435,
+       0.111107449
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 8",
+      "forecast": [
+       0.033493645,
+       0.033493653
+      ],
+      "band": [
+       0.033493642,
+       0.033493656
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 15",
+      "forecast": [
+       0.111107431,
+       0.111107453
+      ],
+      "band": [
+       0.111107435,
+       0.111107449
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 8",
+      "forecast": [
+       0.066987295,
+       0.066987302
+      ],
+      "band": [
+       0.066987291,
+       0.066987305
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 15",
+      "forecast": [
+       0.222214873,
+       0.222214894
+      ],
+      "band": [
+       0.222214876,
+       0.22221489
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "held echo off the near contact",
+      "forecast": [
+       26.0,
+       26.0
+      ],
+      "band": [
+       26.0,
+       26.0
+      ],
+      "holds": true,
+      "miss": 0.0
+     }
+    ]
+   },
+   "held": {
+    "common": {
+     "holds": 9,
+     "of": 9,
+     "least_miss": null
+    },
+    "contact": {
+     "holds": 9,
+     "of": 9,
+     "least_miss": null
+    }
+   }
+  },
+  "616ec1d1d82673fb": {
+   "verdict": "contact visibility",
+   "tag_split": true,
+   "tag": {
+    "share_at_the_retimed_landmark": 0.5,
+    "holds_the_common_forecast": false
+   },
+   "parity_allowance": 2e-09,
+   "light": {
+    "factor": [
+     1.0,
+     1.0
+    ],
+    "wait": [
+     0.0,
+     0.0
+    ]
+   },
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.0,
+      2e-09
+     ],
+     "visibility_test": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_changed": true,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": null
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_test": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_changed": true,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": [
+      0.999999971,
+      1.000000031
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_test": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_changed": true,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": [
+      0.999999971,
+      1.000000031
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visibility_reference": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_test": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": [
+      0.999999981,
+      1.000000019
+     ]
+    }
+   ],
+   "forecasts": {
+    "common": [
+     {
+      "record": "hand 1597173359 at landmark 8",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": false,
+      "miss": 0.249999991
+     },
+     {
+      "record": "hand 1597173359 at landmark 15",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": false,
+      "miss": 0.691341707
+     },
+     {
+      "record": "hand 1597173354 at landmark 8",
+      "forecast": [
+       0.124999995,
+       0.125000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": false,
+      "miss": 0.124999988
+     },
+     {
+      "record": "hand 1597173354 at landmark 15",
+      "forecast": [
+       0.345670847,
+       0.345670869
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": false,
+      "miss": 0.34567084
+     },
+     {
+      "record": "hand 1597173349 at landmark 8",
+      "forecast": [
+       0.124999995,
+       0.125000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": false,
+      "miss": 0.124999988
+     },
+     {
+      "record": "hand 1597173349 at landmark 15",
+      "forecast": [
+       0.345670847,
+       0.345670869
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": false,
+      "miss": 0.34567084
+     },
+     {
+      "record": "hand 1597173358 at landmark 8",
+      "forecast": [
+       0.249999995,
+       0.250000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 15",
+      "forecast": [
+       0.691341707,
+       0.691341725
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "held echo off the near contact",
+      "forecast": [
+       13.0,
+       13.0
+      ],
+      "band": [
+       13.0,
+       13.0
+      ],
+      "holds": true,
+      "miss": 0.0
+     }
+    ],
+    "contact": [
+     {
+      "record": "hand 1597173359 at landmark 8",
+      "forecast": [
+       0.249999995,
+       0.250000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173359 at landmark 15",
+      "forecast": [
+       0.691341707,
+       0.691341725
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 8",
+      "forecast": [
+       0.249999995,
+       0.250000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 15",
+      "forecast": [
+       0.691341707,
+       0.691341725
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 8",
+      "forecast": [
+       0.249999995,
+       0.250000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 15",
+      "forecast": [
+       0.691341707,
+       0.691341725
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 8",
+      "forecast": [
+       0.249999995,
+       0.250000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 15",
+      "forecast": [
+       0.691341707,
+       0.691341725
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "held echo off the near contact",
+      "forecast": [
+       13.0,
+       13.0
+      ],
+      "band": [
+       13.0,
+       13.0
+      ],
+      "holds": true,
+      "miss": 0.0
+     }
+    ]
+   },
+   "held": {
+    "common": {
+     "holds": 3,
+     "of": 9,
+     "least_miss": 0.124999988
+    },
+    "contact": {
+     "holds": 9,
+     "of": 9,
+     "least_miss": null
+    }
+   }
+  },
+  "8f96412f014b746b": {
+   "verdict": "reply wait",
+   "tag_split": false,
+   "tag": {
+    "share_at_the_retimed_landmark": 1,
+    "holds_the_common_forecast": true
+   },
+   "parity_allowance": 2e-09,
+   "light": {
+    "factor": [
+     1.0,
+     1.0
+    ],
+    "wait": [
+     1.0,
+     1.0
+    ]
+   },
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.0,
+      2e-09
+     ],
+     "visibility_test": [
+      0.0,
+      2e-09
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_test": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": [
+      0.999999959,
+      1.000000041
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_test": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": [
+      0.999999959,
+      1.000000041
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visibility_reference": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_test": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": [
+      0.999999981,
+      1.000000019
+     ]
+    }
+   ],
+   "forecasts": {
+    "common": [
+     {
+      "record": "hand 1597173359 at landmark 8",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       -7e-09,
+       7e-09
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173359 at landmark 15",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       -7e-09,
+       7e-09
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 8",
+      "forecast": [
+       0.124999995,
+       0.125000005
+      ],
+      "band": [
+       0.124999993,
+       0.125000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 15",
+      "forecast": [
+       0.345670847,
+       0.345670869
+      ],
+      "band": [
+       0.345670851,
+       0.345670865
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 8",
+      "forecast": [
+       0.124999995,
+       0.125000005
+      ],
+      "band": [
+       0.124999993,
+       0.125000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 15",
+      "forecast": [
+       0.345670847,
+       0.345670869
+      ],
+      "band": [
+       0.345670851,
+       0.345670865
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 8",
+      "forecast": [
+       0.249999995,
+       0.250000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 15",
+      "forecast": [
+       0.691341707,
+       0.691341725
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "held echo off the near contact",
+      "forecast": [
+       13.0,
+       13.0
+      ],
+      "band": [
+       14.0,
+       14.0
+      ],
+      "holds": false,
+      "miss": 1.0
+     }
+    ],
+    "contact": [
+     {
+      "record": "hand 1597173359 at landmark 8",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       -7e-09,
+       7e-09
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173359 at landmark 15",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       -7e-09,
+       7e-09
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 8",
+      "forecast": [
+       0.124999995,
+       0.125000005
+      ],
+      "band": [
+       0.124999993,
+       0.125000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 15",
+      "forecast": [
+       0.345670847,
+       0.345670869
+      ],
+      "band": [
+       0.345670851,
+       0.345670865
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 8",
+      "forecast": [
+       0.124999995,
+       0.125000005
+      ],
+      "band": [
+       0.124999993,
+       0.125000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 15",
+      "forecast": [
+       0.345670847,
+       0.345670869
+      ],
+      "band": [
+       0.345670851,
+       0.345670865
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 8",
+      "forecast": [
+       0.249999995,
+       0.250000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 15",
+      "forecast": [
+       0.691341707,
+       0.691341725
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "held echo off the near contact",
+      "forecast": [
+       14.0,
+       14.0
+      ],
+      "band": [
+       14.0,
+       14.0
+      ],
+      "holds": true,
+      "miss": 0.0
+     }
+    ]
+   },
+   "held": {
+    "common": {
+     "holds": 8,
+     "of": 9,
+     "least_miss": 1.0
+    },
+    "contact": {
+     "holds": 9,
+     "of": 9,
+     "least_miss": null
+    }
+   }
+  },
+  "9df62b3f421c25b9": {
+   "verdict": "hand rate only",
+   "tag_split": false,
+   "tag": {
+    "share_at_the_retimed_landmark": 1,
+    "holds_the_common_forecast": true
+   },
+   "parity_allowance": 2e-09,
+   "light": {
+    "factor": [
+     1.0,
+     1.0
+    ],
+    "wait": [
+     0.0,
+     0.0
+    ]
+   },
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.0,
+      2e-09
+     ],
+     "visibility_test": [
+      0.0,
+      2e-09
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_test": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": [
+      0.499999964,
+      0.500000036
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_test": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": [
+      0.499999964,
+      0.500000036
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visibility_reference": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_test": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": [
+      0.499999982,
+      0.500000018
+     ]
+    }
+   ],
+   "forecasts": {
+    "common": [
+     {
+      "record": "hand 1597173359 at landmark 8",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       -7e-09,
+       7e-09
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173359 at landmark 15",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       -7e-09,
+       7e-09
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 8",
+      "forecast": [
+       0.124999995,
+       0.125000005
+      ],
+      "band": [
+       0.033493642,
+       0.033493656
+      ],
+      "holds": false,
+      "miss": 0.091506339
+     },
+     {
+      "record": "hand 1597173354 at landmark 15",
+      "forecast": [
+       0.345670847,
+       0.345670869
+      ],
+      "band": [
+       0.111107435,
+       0.111107449
+      ],
+      "holds": false,
+      "miss": 0.234563399
+     },
+     {
+      "record": "hand 1597173349 at landmark 8",
+      "forecast": [
+       0.124999995,
+       0.125000005
+      ],
+      "band": [
+       0.033493642,
+       0.033493656
+      ],
+      "holds": false,
+      "miss": 0.091506339
+     },
+     {
+      "record": "hand 1597173349 at landmark 15",
+      "forecast": [
+       0.345670847,
+       0.345670869
+      ],
+      "band": [
+       0.111107435,
+       0.111107449
+      ],
+      "holds": false,
+      "miss": 0.234563399
+     },
+     {
+      "record": "hand 1597173358 at landmark 8",
+      "forecast": [
+       0.249999995,
+       0.250000005
+      ],
+      "band": [
+       0.066987291,
+       0.066987305
+      ],
+      "holds": false,
+      "miss": 0.18301269
+     },
+     {
+      "record": "hand 1597173358 at landmark 15",
+      "forecast": [
+       0.691341707,
+       0.691341725
+      ],
+      "band": [
+       0.222214876,
+       0.22221489
+      ],
+      "holds": false,
+      "miss": 0.469126816
+     },
+     {
+      "record": "held echo off the near contact",
+      "forecast": [
+       13.0,
+       13.0
+      ],
+      "band": [
+       13.0,
+       13.0
+      ],
+      "holds": true,
+      "miss": 0.0
+     }
+    ],
+    "contact": [
+     {
+      "record": "hand 1597173359 at landmark 8",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       -7e-09,
+       7e-09
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173359 at landmark 15",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       -7e-09,
+       7e-09
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 8",
+      "forecast": [
+       0.033493645,
+       0.033493653
+      ],
+      "band": [
+       0.033493642,
+       0.033493656
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 15",
+      "forecast": [
+       0.111107431,
+       0.111107453
+      ],
+      "band": [
+       0.111107435,
+       0.111107449
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 8",
+      "forecast": [
+       0.033493645,
+       0.033493653
+      ],
+      "band": [
+       0.033493642,
+       0.033493656
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 15",
+      "forecast": [
+       0.111107431,
+       0.111107453
+      ],
+      "band": [
+       0.111107435,
+       0.111107449
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 8",
+      "forecast": [
+       0.066987295,
+       0.066987302
+      ],
+      "band": [
+       0.066987291,
+       0.066987305
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 15",
+      "forecast": [
+       0.222214873,
+       0.222214894
+      ],
+      "band": [
+       0.222214876,
+       0.22221489
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "held echo off the near contact",
+      "forecast": [
+       13.0,
+       13.0
+      ],
+      "band": [
+       13.0,
+       13.0
+      ],
+      "holds": true,
+      "miss": 0.0
+     }
+    ]
+   },
+   "held": {
+    "common": {
+     "holds": 3,
+     "of": 9,
+     "least_miss": 0.091506339
+    },
+    "contact": {
+     "holds": 9,
+     "of": 9,
+     "least_miss": null
+    }
+   }
+  },
+  "bc289838830f1702": {
+   "verdict": "no change",
+   "tag_split": false,
+   "tag": {
+    "share_at_the_retimed_landmark": 1,
+    "holds_the_common_forecast": true
+   },
+   "parity_allowance": 2e-09,
+   "light": {
+    "factor": [
+     1.0,
+     1.0
+    ],
+    "wait": [
+     0.0,
+     0.0
+    ]
+   },
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.0,
+      2e-09
+     ],
+     "visibility_test": [
+      0.0,
+      2e-09
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_test": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": [
+      0.999999959,
+      1.000000041
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_test": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": [
+      0.999999959,
+      1.000000041
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visibility_reference": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_test": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": [
+      0.999999981,
+      1.000000019
+     ]
+    }
+   ],
+   "forecasts": {
+    "common": [
+     {
+      "record": "hand 1597173359 at landmark 8",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       -7e-09,
+       7e-09
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173359 at landmark 15",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       -7e-09,
+       7e-09
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 8",
+      "forecast": [
+       0.124999995,
+       0.125000005
+      ],
+      "band": [
+       0.124999993,
+       0.125000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 15",
+      "forecast": [
+       0.345670847,
+       0.345670869
+      ],
+      "band": [
+       0.345670851,
+       0.345670865
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 8",
+      "forecast": [
+       0.124999995,
+       0.125000005
+      ],
+      "band": [
+       0.124999993,
+       0.125000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 15",
+      "forecast": [
+       0.345670847,
+       0.345670869
+      ],
+      "band": [
+       0.345670851,
+       0.345670865
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 8",
+      "forecast": [
+       0.249999995,
+       0.250000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 15",
+      "forecast": [
+       0.691341707,
+       0.691341725
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "held echo off the near contact",
+      "forecast": [
+       13.0,
+       13.0
+      ],
+      "band": [
+       13.0,
+       13.0
+      ],
+      "holds": true,
+      "miss": 0.0
+     }
+    ],
+    "contact": [
+     {
+      "record": "hand 1597173359 at landmark 8",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       -7e-09,
+       7e-09
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173359 at landmark 15",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       -7e-09,
+       7e-09
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 8",
+      "forecast": [
+       0.124999995,
+       0.125000005
+      ],
+      "band": [
+       0.124999993,
+       0.125000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 15",
+      "forecast": [
+       0.345670847,
+       0.345670869
+      ],
+      "band": [
+       0.345670851,
+       0.345670865
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 8",
+      "forecast": [
+       0.124999995,
+       0.125000005
+      ],
+      "band": [
+       0.124999993,
+       0.125000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 15",
+      "forecast": [
+       0.345670847,
+       0.345670869
+      ],
+      "band": [
+       0.345670851,
+       0.345670865
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 8",
+      "forecast": [
+       0.249999995,
+       0.250000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 15",
+      "forecast": [
+       0.691341707,
+       0.691341725
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "held echo off the near contact",
+      "forecast": [
+       13.0,
+       13.0
+      ],
+      "band": [
+       13.0,
+       13.0
+      ],
+      "holds": true,
+      "miss": 0.0
+     }
+    ]
+   },
+   "held": {
+    "common": {
+     "holds": 9,
+     "of": 9,
+     "least_miss": null
+    },
+    "contact": {
+     "holds": 9,
+     "of": 9,
+     "least_miss": null
+    }
+   }
+  },
+  "c11fbdb5d3525992": {
+   "verdict": "no change",
+   "tag_split": false,
+   "tag": {
+    "share_at_the_retimed_landmark": 1,
+    "holds_the_common_forecast": true
+   },
+   "parity_allowance": 2e-09,
+   "light": {
+    "factor": [
+     1.0,
+     1.0
+    ],
+    "wait": [
+     0.0,
+     0.0
+    ]
+   },
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.0,
+      2e-09
+     ],
+     "visibility_test": [
+      0.0,
+      2e-09
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_test": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": [
+      0.999999959,
+      1.000000041
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_test": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": [
+      0.999999959,
+      1.000000041
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visibility_reference": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_test": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": [
+      0.999999981,
+      1.000000019
+     ]
+    }
+   ],
+   "forecasts": {
+    "common": [
+     {
+      "record": "hand 1597173359 at landmark 8",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       -7e-09,
+       7e-09
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173359 at landmark 15",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       -7e-09,
+       7e-09
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 8",
+      "forecast": [
+       0.124999995,
+       0.125000005
+      ],
+      "band": [
+       0.124999993,
+       0.125000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 15",
+      "forecast": [
+       0.345670847,
+       0.345670869
+      ],
+      "band": [
+       0.345670851,
+       0.345670865
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 8",
+      "forecast": [
+       0.124999995,
+       0.125000005
+      ],
+      "band": [
+       0.124999993,
+       0.125000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 15",
+      "forecast": [
+       0.345670847,
+       0.345670869
+      ],
+      "band": [
+       0.345670851,
+       0.345670865
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 8",
+      "forecast": [
+       0.249999995,
+       0.250000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 15",
+      "forecast": [
+       0.691341707,
+       0.691341725
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "held echo off the near contact",
+      "forecast": [
+       13.0,
+       13.0
+      ],
+      "band": [
+       13.0,
+       13.0
+      ],
+      "holds": true,
+      "miss": 0.0
+     }
+    ],
+    "contact": [
+     {
+      "record": "hand 1597173359 at landmark 8",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       -7e-09,
+       7e-09
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173359 at landmark 15",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       -7e-09,
+       7e-09
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 8",
+      "forecast": [
+       0.124999995,
+       0.125000005
+      ],
+      "band": [
+       0.124999993,
+       0.125000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 15",
+      "forecast": [
+       0.345670847,
+       0.345670869
+      ],
+      "band": [
+       0.345670851,
+       0.345670865
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 8",
+      "forecast": [
+       0.124999995,
+       0.125000005
+      ],
+      "band": [
+       0.124999993,
+       0.125000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 15",
+      "forecast": [
+       0.345670847,
+       0.345670869
+      ],
+      "band": [
+       0.345670851,
+       0.345670865
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 8",
+      "forecast": [
+       0.249999995,
+       0.250000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 15",
+      "forecast": [
+       0.691341707,
+       0.691341725
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "held echo off the near contact",
+      "forecast": [
+       13.0,
+       13.0
+      ],
+      "band": [
+       13.0,
+       13.0
+      ],
+      "holds": true,
+      "miss": 0.0
+     }
+    ]
+   },
+   "held": {
+    "common": {
+     "holds": 9,
+     "of": 9,
+     "least_miss": null
+    },
+    "contact": {
+     "holds": 9,
+     "of": 9,
+     "least_miss": null
+    }
+   }
+  },
+  "c51e0d83515445e8": {
+   "verdict": "no change",
+   "tag_split": false,
+   "tag": {
+    "share_at_the_retimed_landmark": 1,
+    "holds_the_common_forecast": true
+   },
+   "parity_allowance": 2e-09,
+   "light": {
+    "factor": [
+     1.0,
+     1.0
+    ],
+    "wait": [
+     0.0,
+     0.0
+    ]
+   },
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.0,
+      2e-09
+     ],
+     "visibility_test": [
+      0.0,
+      2e-09
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_test": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": [
+      0.999999959,
+      1.000000041
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_test": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": [
+      0.999999959,
+      1.000000041
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visibility_reference": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_test": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": [
+      0.999999981,
+      1.000000019
+     ]
+    }
+   ],
+   "forecasts": {
+    "common": [
+     {
+      "record": "hand 1597173359 at landmark 8",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       -7e-09,
+       7e-09
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173359 at landmark 15",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       -7e-09,
+       7e-09
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 8",
+      "forecast": [
+       0.124999995,
+       0.125000005
+      ],
+      "band": [
+       0.124999993,
+       0.125000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 15",
+      "forecast": [
+       0.345670847,
+       0.345670869
+      ],
+      "band": [
+       0.345670851,
+       0.345670865
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 8",
+      "forecast": [
+       0.124999995,
+       0.125000005
+      ],
+      "band": [
+       0.124999993,
+       0.125000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 15",
+      "forecast": [
+       0.345670847,
+       0.345670869
+      ],
+      "band": [
+       0.345670851,
+       0.345670865
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 8",
+      "forecast": [
+       0.249999995,
+       0.250000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 15",
+      "forecast": [
+       0.691341707,
+       0.691341725
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "held echo off the near contact",
+      "forecast": [
+       13.0,
+       13.0
+      ],
+      "band": [
+       13.0,
+       13.0
+      ],
+      "holds": true,
+      "miss": 0.0
+     }
+    ],
+    "contact": [
+     {
+      "record": "hand 1597173359 at landmark 8",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       -7e-09,
+       7e-09
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173359 at landmark 15",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       -7e-09,
+       7e-09
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 8",
+      "forecast": [
+       0.124999995,
+       0.125000005
+      ],
+      "band": [
+       0.124999993,
+       0.125000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 15",
+      "forecast": [
+       0.345670847,
+       0.345670869
+      ],
+      "band": [
+       0.345670851,
+       0.345670865
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 8",
+      "forecast": [
+       0.124999995,
+       0.125000005
+      ],
+      "band": [
+       0.124999993,
+       0.125000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 15",
+      "forecast": [
+       0.345670847,
+       0.345670869
+      ],
+      "band": [
+       0.345670851,
+       0.345670865
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 8",
+      "forecast": [
+       0.249999995,
+       0.250000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 15",
+      "forecast": [
+       0.691341707,
+       0.691341725
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "held echo off the near contact",
+      "forecast": [
+       13.0,
+       13.0
+      ],
+      "band": [
+       13.0,
+       13.0
+      ],
+      "holds": true,
+      "miss": 0.0
+     }
+    ]
+   },
+   "held": {
+    "common": {
+     "holds": 9,
+     "of": 9,
+     "least_miss": null
+    },
+    "contact": {
+     "holds": 9,
+     "of": 9,
+     "least_miss": null
+    }
+   }
+  },
+  "c83ae9000432b9fb": {
+   "verdict": "contact visibility",
+   "tag_split": true,
+   "tag": {
+    "share_at_the_retimed_landmark": 0.5,
+    "holds_the_common_forecast": false
+   },
+   "parity_allowance": 2e-09,
+   "light": {
+    "factor": [
+     1.0,
+     1.0
+    ],
+    "wait": [
+     0.0,
+     0.0
+    ]
+   },
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.0,
+      2e-09
+     ],
+     "visibility_test": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_changed": true,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": null
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_test": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_changed": true,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": [
+      0.999999971,
+      1.000000031
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_test": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_changed": true,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": [
+      0.999999971,
+      1.000000031
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visibility_reference": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_test": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": [
+      0.999999981,
+      1.000000019
+     ]
+    }
+   ],
+   "forecasts": {
+    "common": [
+     {
+      "record": "hand 1597173359 at landmark 8",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": false,
+      "miss": 0.249999991
+     },
+     {
+      "record": "hand 1597173359 at landmark 15",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": false,
+      "miss": 0.691341707
+     },
+     {
+      "record": "hand 1597173354 at landmark 8",
+      "forecast": [
+       0.124999995,
+       0.125000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": false,
+      "miss": 0.124999988
+     },
+     {
+      "record": "hand 1597173354 at landmark 15",
+      "forecast": [
+       0.345670847,
+       0.345670869
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": false,
+      "miss": 0.34567084
+     },
+     {
+      "record": "hand 1597173349 at landmark 8",
+      "forecast": [
+       0.124999995,
+       0.125000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": false,
+      "miss": 0.124999988
+     },
+     {
+      "record": "hand 1597173349 at landmark 15",
+      "forecast": [
+       0.345670847,
+       0.345670869
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": false,
+      "miss": 0.34567084
+     },
+     {
+      "record": "hand 1597173358 at landmark 8",
+      "forecast": [
+       0.249999995,
+       0.250000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 15",
+      "forecast": [
+       0.691341707,
+       0.691341725
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "held echo off the near contact",
+      "forecast": [
+       13.0,
+       13.0
+      ],
+      "band": [
+       13.0,
+       13.0
+      ],
+      "holds": true,
+      "miss": 0.0
+     }
+    ],
+    "contact": [
+     {
+      "record": "hand 1597173359 at landmark 8",
+      "forecast": [
+       0.249999995,
+       0.250000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173359 at landmark 15",
+      "forecast": [
+       0.691341707,
+       0.691341725
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 8",
+      "forecast": [
+       0.249999995,
+       0.250000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 15",
+      "forecast": [
+       0.691341707,
+       0.691341725
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 8",
+      "forecast": [
+       0.249999995,
+       0.250000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 15",
+      "forecast": [
+       0.691341707,
+       0.691341725
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 8",
+      "forecast": [
+       0.249999995,
+       0.250000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 15",
+      "forecast": [
+       0.691341707,
+       0.691341725
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "held echo off the near contact",
+      "forecast": [
+       13.0,
+       13.0
+      ],
+      "band": [
+       13.0,
+       13.0
+      ],
+      "holds": true,
+      "miss": 0.0
+     }
+    ]
+   },
+   "held": {
+    "common": {
+     "holds": 3,
+     "of": 9,
+     "least_miss": 0.124999988
+    },
+    "contact": {
+     "holds": 9,
+     "of": 9,
+     "least_miss": null
+    }
+   }
+  },
+  "d28f757a410eefd5": {
+   "verdict": "contact visibility",
+   "tag_split": true,
+   "tag": {
+    "share_at_the_retimed_landmark": 0.5,
+    "holds_the_common_forecast": false
+   },
+   "parity_allowance": 2e-09,
+   "light": {
+    "factor": [
+     1.0,
+     1.0
+    ],
+    "wait": [
+     0.0,
+     0.0
+    ]
+   },
+   "hands": [
+    {
+     "bond": [
+      1597173359,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.0,
+      2e-09
+     ],
+     "visibility_test": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_changed": true,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": null
+    },
+    {
+     "bond": [
+      1597173354,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_test": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_changed": true,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": [
+      0.999999971,
+      1.000000031
+     ]
+    },
+    {
+     "bond": [
+      1597173349,
+      1597173357
+     ],
+     "visibility_reference": [
+      0.499999998,
+      0.500000002
+     ],
+     "visibility_test": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_changed": true,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": [
+      0.999999971,
+      1.000000031
+     ]
+    },
+    {
+     "bond": [
+      1597173358,
+      1597173353
+     ],
+     "visibility_reference": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_test": [
+      0.999999998,
+      1.0
+     ],
+     "visibility_changed": false,
+     "generator_changed": false,
+     "largest_parity_drift": 0.0,
+     "factor": [
+      0.999999981,
+      1.000000019
+     ]
+    }
+   ],
+   "forecasts": {
+    "common": [
+     {
+      "record": "hand 1597173359 at landmark 8",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": false,
+      "miss": 0.249999991
+     },
+     {
+      "record": "hand 1597173359 at landmark 15",
+      "forecast": [
+       0.0,
+       2e-09
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": false,
+      "miss": 0.691341707
+     },
+     {
+      "record": "hand 1597173354 at landmark 8",
+      "forecast": [
+       0.124999995,
+       0.125000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": false,
+      "miss": 0.124999988
+     },
+     {
+      "record": "hand 1597173354 at landmark 15",
+      "forecast": [
+       0.345670847,
+       0.345670869
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": false,
+      "miss": 0.34567084
+     },
+     {
+      "record": "hand 1597173349 at landmark 8",
+      "forecast": [
+       0.124999995,
+       0.125000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": false,
+      "miss": 0.124999988
+     },
+     {
+      "record": "hand 1597173349 at landmark 15",
+      "forecast": [
+       0.345670847,
+       0.345670869
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": false,
+      "miss": 0.34567084
+     },
+     {
+      "record": "hand 1597173358 at landmark 8",
+      "forecast": [
+       0.249999995,
+       0.250000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 15",
+      "forecast": [
+       0.691341707,
+       0.691341725
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "held echo off the near contact",
+      "forecast": [
+       13.0,
+       13.0
+      ],
+      "band": [
+       13.0,
+       13.0
+      ],
+      "holds": true,
+      "miss": 0.0
+     }
+    ],
+    "contact": [
+     {
+      "record": "hand 1597173359 at landmark 8",
+      "forecast": [
+       0.249999995,
+       0.250000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173359 at landmark 15",
+      "forecast": [
+       0.691341707,
+       0.691341725
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 8",
+      "forecast": [
+       0.249999995,
+       0.250000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173354 at landmark 15",
+      "forecast": [
+       0.691341707,
+       0.691341725
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 8",
+      "forecast": [
+       0.249999995,
+       0.250000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173349 at landmark 15",
+      "forecast": [
+       0.691341707,
+       0.691341725
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 8",
+      "forecast": [
+       0.249999995,
+       0.250000005
+      ],
+      "band": [
+       0.249999993,
+       0.250000007
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "hand 1597173358 at landmark 15",
+      "forecast": [
+       0.691341707,
+       0.691341725
+      ],
+      "band": [
+       0.691341709,
+       0.691341723
+      ],
+      "holds": true,
+      "miss": 0.0
+     },
+     {
+      "record": "held echo off the near contact",
+      "forecast": [
+       13.0,
+       13.0
+      ],
+      "band": [
+       13.0,
+       13.0
+      ],
+      "holds": true,
+      "miss": 0.0
+     }
+    ]
+   },
+   "held": {
+    "common": {
+     "holds": 3,
+     "of": 9,
+     "least_miss": 0.124999988
+    },
+    "contact": {
+     "holds": 9,
+     "of": 9,
+     "least_miss": null
+    }
+   }
+  }
+ },
+ "summary": {
+  "null": {
+   "verdicts_correct": 4,
+   "tag_split": 0,
+   "tag": {
+    "at_the_retimed_landmark": 4,
+    "of": 4,
+    "least_share": 1
+   },
+   "common": {
+    "comparisons": 4,
+    "held_records": 36,
+    "hold": 36,
+    "least_miss": null
+   },
+   "contact": {
+    "comparisons": 4,
+    "held_records": 36,
+    "hold": 36,
+    "least_miss": null
+   }
+  },
+  "source": {
+   "verdicts_correct": 4,
+   "tag_split": 4,
+   "tag": {
+    "at_the_retimed_landmark": 0,
+    "of": 4,
+    "least_share": 0.5
+   },
+   "common": {
+    "comparisons": 4,
+    "held_records": 36,
+    "hold": 12,
+    "least_miss": 0.124999988
+   },
+   "contact": {
+    "comparisons": 4,
+    "held_records": 36,
+    "hold": 36,
+    "least_miss": null
+   }
+  },
+  "loop_source": {
+   "verdicts_correct": 1,
+   "tag_split": 0,
+   "tag": {
+    "at_the_retimed_landmark": 1,
+    "of": 1,
+    "least_share": 1
+   },
+   "common": {
+    "comparisons": 1,
+    "held_records": 9,
+    "hold": 9,
+    "least_miss": null
+   },
+   "contact": {
+    "comparisons": 1,
+    "held_records": 9,
+    "hold": 9,
+    "least_miss": null
+   }
+  },
+  "planted_common": {
+   "verdicts_correct": 1,
+   "tag_split": 0,
+   "tag": {
+    "at_the_retimed_landmark": 1,
+    "of": 1,
+    "least_share": 1
+   },
+   "common": {
+    "comparisons": 1,
+    "held_records": 9,
+    "hold": 9,
+    "least_miss": null
+   },
+   "contact": {
+    "comparisons": 1,
+    "held_records": 9,
+    "hold": 9,
+    "least_miss": null
+   }
+  },
+  "planted_hand_rate": {
+   "verdicts_correct": 1,
+   "tag_split": 0,
+   "tag": {
+    "at_the_retimed_landmark": 1,
+    "of": 1,
+    "least_share": 1
+   },
+   "common": {
+    "comparisons": 1,
+    "held_records": 9,
+    "hold": 3,
+    "least_miss": 0.091506339
+   },
+   "contact": {
+    "comparisons": 1,
+    "held_records": 9,
+    "hold": 9,
+    "least_miss": null
+   }
+  },
+  "planted_reply_wait": {
+   "verdicts_correct": 1,
+   "tag_split": 0,
+   "tag": {
+    "at_the_retimed_landmark": 1,
+    "of": 1,
+    "least_share": 1
+   },
+   "common": {
+    "comparisons": 1,
+    "held_records": 9,
+    "hold": 8,
+    "least_miss": 1.0
+   },
+   "contact": {
+    "comparisons": 1,
+    "held_records": 9,
+    "hold": 9,
+    "least_miss": null
+   }
+  },
+  "planted_detuning": {
+   "verdicts_correct": 1,
+   "tag_split": 0,
+   "tag": {
+    "at_the_retimed_landmark": 1,
+    "of": 1,
+    "least_share": 1
+   },
+   "common": {
+    "comparisons": 1,
+    "held_records": 9,
+    "hold": 3,
+    "least_miss": 0.011214308
+   },
+   "contact": {
+    "comparisons": 1,
+    "held_records": 9,
+    "hold": 3,
+    "least_miss": 0.016253621
+   }
+  }
+ },
+ "draws": {
+  "label": "seeded draws from the computed outcome law",
+  "seed": 27640071,
+  "copies_per_query": 1048576,
+  "probabilities_drawn": 3328,
+  "allowance": 0.002528566,
+  "timing_allowance_landmarks": 0.069082956,
+  "verdicts_correct": 13,
+  "of": 13,
+  "verdicts": {
+   "3196a840e0f681f0": "no change",
+   "616ec1d1d82673fb": "contact visibility",
+   "bc289838830f1702": "no change",
+   "494eb91d5a466902": "contact visibility",
+   "160477078a973d50": "no change",
+   "d28f757a410eefd5": "contact visibility",
+   "c11fbdb5d3525992": "no change",
+   "c83ae9000432b9fb": "contact visibility",
+   "c51e0d83515445e8": "no change",
+   "57d7742dec95837b": "common re-timing",
+   "9df62b3f421c25b9": "hand rate only",
+   "8f96412f014b746b": "reply wait",
+   "02c87f41c953c55e": "changed generator"
+  },
+  "summary": {
+   "null": {
+    "verdicts_correct": 4,
+    "tag_split": 0,
+    "tag": {
+     "at_the_retimed_landmark": 4,
+     "of": 4,
+     "least_share": 1
+    },
+    "common": {
+     "comparisons": 4,
+     "held_records": 36,
+     "hold": 36,
+     "least_miss": null
+    },
+    "contact": {
+     "comparisons": 4,
+     "held_records": 36,
+     "hold": 36,
+     "least_miss": null
+    }
+   },
+   "source": {
+    "verdicts_correct": 4,
+    "tag_split": 4,
+    "tag": {
+     "at_the_retimed_landmark": 0,
+     "of": 4,
+     "least_share": 0.5
+    },
+    "common": {
+     "comparisons": 4,
+     "held_records": 36,
+     "hold": 12,
+     "least_miss": 0.081356268
+    },
+    "contact": {
+     "comparisons": 4,
+     "held_records": 36,
+     "hold": 36,
+     "least_miss": null
+    }
+   },
+   "loop_source": {
+    "verdicts_correct": 1,
+    "tag_split": 0,
+    "tag": {
+     "at_the_retimed_landmark": 1,
+     "of": 1,
+     "least_share": 1
+    },
+    "common": {
+     "comparisons": 1,
+     "held_records": 9,
+     "hold": 9,
+     "least_miss": null
+    },
+    "contact": {
+     "comparisons": 1,
+     "held_records": 9,
+     "hold": 9,
+     "least_miss": null
+    }
+   },
+   "planted_common": {
+    "verdicts_correct": 1,
+    "tag_split": 0,
+    "tag": {
+     "at_the_retimed_landmark": 1,
+     "of": 1,
+     "least_share": 1
+    },
+    "common": {
+     "comparisons": 1,
+     "held_records": 9,
+     "hold": 9,
+     "least_miss": null
+    },
+    "contact": {
+     "comparisons": 1,
+     "held_records": 9,
+     "hold": 9,
+     "least_miss": null
+    }
+   },
+   "planted_hand_rate": {
+    "verdicts_correct": 1,
+    "tag_split": 0,
+    "tag": {
+     "at_the_retimed_landmark": 1,
+     "of": 1,
+     "least_share": 1
+    },
+    "common": {
+     "comparisons": 1,
+     "held_records": 9,
+     "hold": 3,
+     "least_miss": 0.051814537
+    },
+    "contact": {
+     "comparisons": 1,
+     "held_records": 9,
+     "hold": 9,
+     "least_miss": null
+    }
+   },
+   "planted_reply_wait": {
+    "verdicts_correct": 1,
+    "tag_split": 0,
+    "tag": {
+     "at_the_retimed_landmark": 1,
+     "of": 1,
+     "least_share": 1
+    },
+    "common": {
+     "comparisons": 1,
+     "held_records": 9,
+     "hold": 8,
+     "least_miss": 0.245746451
+    },
+    "contact": {
+     "comparisons": 1,
+     "held_records": 9,
+     "hold": 9,
+     "least_miss": null
+    }
+   },
+   "planted_detuning": {
+    "verdicts_correct": 1,
+    "tag_split": 0,
+    "tag": {
+     "at_the_retimed_landmark": 1,
+     "of": 1,
+     "least_share": 1
+    },
+    "common": {
+     "comparisons": 1,
+     "held_records": 9,
+     "hold": 6,
+     "least_miss": 0.037894321
+    },
+    "contact": {
+     "comparisons": 1,
+     "held_records": 9,
+     "hold": 7,
+     "least_miss": 0.004428963
+    }
+   }
+  }
+ }
+}

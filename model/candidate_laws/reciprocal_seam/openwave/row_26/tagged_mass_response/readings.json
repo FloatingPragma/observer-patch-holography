@@ -1,0 +1,392 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r3000",
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "held_relative_weighing": {
+    "native_exposure": "1/128",
+    "field_energy_gain_during_acquisition": 0,
+    "shots_per_cohort": 72057594037927936,
+    "complete_work_withheld": "-99/8",
+    "source_weights": {
+      "park": "1/8",
+      "1597149965": "3/8",
+      "1597149964": "1/4",
+      "1597149966": "1/4"
+    },
+    "port_prob_error_bound": 3.794088326798138e-11,
+    "simultaneous_99_count_halfwidth": 7.46060762678631e-11,
+    "ratio_finite_duration_bias": 0.20659464639902508,
+    "receiver_banks": {
+      "reference": {
+        "counts": [
+          1099083913952,
+          1099484190924
+        ],
+        "finite_ratio_interval": [
+          -6.208854370731397,
+          -5.725268697238114
+        ]
+      },
+      "held": {
+        "counts": [
+          1099103244803,
+          1098912312811
+        ],
+        "finite_ratio_interval": [
+          2.605803295551285,
+          3.089632131586693
+        ]
+      }
+    },
+    "inferred_work_interval": [
+      -13.710601122516904,
+      -11.178187341164259
+    ],
+    "predicted_negative_fraction_interval": [
+      0.33873294973225027,
+      0.415472761288391
+    ]
+  },
+  "camera_sha256": "b2d6d94ff0977a06fd3d8d98edcb7b556595cbf7df7ab94b8fb0419928173de4",
+  "cast": {
+    "charged_owner": 1597149962,
+    "natal_pair": [
+      1597149965,
+      1597149967
+    ],
+    "receiver_order": [
+      1597149965,
+      1597149963,
+      1597150009
+    ]
+  },
+  "aperture_endpoint_order": [
+    1597149962,
+    1597149965,
+    1597149963,
+    1597150009,
+    1597149967,
+    1597149964,
+    1597149966
+  ],
+  "registered_bonds": [
+    [
+      1597149962,
+      1597149963
+    ],
+    [
+      1597149962,
+      1597149965
+    ],
+    [
+      1597149962,
+      1597150009
+    ],
+    [
+      1597149964,
+      1597149967
+    ],
+    [
+      1597149965,
+      1597149967
+    ],
+    [
+      1597149966,
+      1597149967
+    ]
+  ],
+  "complete_cutoff_checked": 70,
+  "shots_per_panel": 4194304,
+  "simultaneous_99_halfwidth": 0.0010542618,
+  "target_probability_quadratic": "1/4",
+  "variants": {
+    "park": {
+      "complete_material_energy": "86",
+      "load": "80",
+      "exchange": "6",
+      "electric_energy": "23/18",
+      "return_probability_quadratic_loss": "3",
+      "full_release_fourth_order": {
+        "1597149965": [
+          "-2189/96",
+          "-11/16",
+          "-1/192"
+        ],
+        "1597149963": [
+          "-305/192",
+          "17/96",
+          "-1/192"
+        ],
+        "1597150009": [
+          "-5/48",
+          "0",
+          "-1/192"
+        ]
+      },
+      "chamber": {
+        "active_contact_mean": 51.0,
+        "measurements": [
+          {
+            "exposure": "1/4",
+            "forecast": [
+              0.994999695902,
+              5.026104e-05,
+              0.0024719046,
+              0.0024719046,
+              6.181532e-06,
+              2.6163e-08,
+              2.6163e-08
+            ],
+            "endpoint_counts": [
+              4173449,
+              212,
+              10342,
+              10272,
+              29,
+              0,
+              0
+            ]
+          },
+          {
+            "exposure": "1/2",
+            "forecast": [
+              0.99429290985,
+              6.1876405e-05,
+              0.002810867754,
+              0.002810867754,
+              2.2729756e-05,
+              3.7424e-07,
+              3.7424e-07
+            ],
+            "endpoint_counts": [
+              4170389,
+              254,
+              11708,
+              11848,
+              103,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "normalized_two_port_contrast_vs_park": "0"
+    },
+    "1597149964": {
+      "complete_material_energy": "86",
+      "load": "80",
+      "exchange": "6",
+      "electric_energy": "23/18",
+      "return_probability_quadratic_loss": "3",
+      "full_release_fourth_order": {
+        "1597149965": [
+          "-185/32",
+          "-11/32",
+          "-1/192"
+        ],
+        "1597149963": [
+          "-305/192",
+          "17/96",
+          "-1/192"
+        ],
+        "1597150009": [
+          "-5/48",
+          "0",
+          "-1/192"
+        ]
+      },
+      "chamber": {
+        "active_contact_mean": 34.0,
+        "measurements": [
+          {
+            "exposure": "1/4",
+            "forecast": [
+              0.984731446552,
+              0.010354857981,
+              0.002442384978,
+              0.002442384978,
+              2.8810656e-05,
+              5.7994e-08,
+              5.6861e-08
+            ],
+            "endpoint_counts": [
+              4130626,
+              43076,
+              10306,
+              10186,
+              110,
+              0,
+              0
+            ]
+          },
+          {
+            "exposure": "1/2",
+            "forecast": [
+              0.98466617709,
+              0.009694216751,
+              0.002802470301,
+              0.002802470301,
+              3.358167e-05,
+              5.6416e-07,
+              5.19726e-07
+            ],
+            "endpoint_counts": [
+              4130054,
+              40639,
+              11745,
+              11748,
+              117,
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "normalized_two_port_contrast_vs_park": "0"
+    },
+    "1597149965": {
+      "complete_material_energy": "53",
+      "load": "48",
+      "exchange": "5",
+      "electric_energy": "23/18",
+      "return_probability_quadratic_loss": "5/2",
+      "full_release_fourth_order": {
+        "1597149965": [
+          "-1/8",
+          "0",
+          "-1/192"
+        ],
+        "1597149963": [
+          "-91/64",
+          "-1/6",
+          "-1/192"
+        ],
+        "1597150009": [
+          "-185/32",
+          "-11/32",
+          "-1/192"
+        ]
+      },
+      "chamber": {
+        "active_contact_mean": 26.0,
+        "measurements": [
+          {
+            "exposure": "1/4",
+            "forecast": [
+              0.954021844774,
+              0.015324013095,
+              0.015323840486,
+              0.015323840486,
+              6.403208e-06,
+              2.8975e-08,
+              2.8975e-08
+            ],
+            "endpoint_counts": [
+              4001722,
+              64519,
+              64107,
+              63927,
+              29,
+              0,
+              0
+            ]
+          },
+          {
+            "exposure": "1/2",
+            "forecast": [
+              0.82571022076,
+              0.058029834681,
+              0.058114673563,
+              0.058114673563,
+              3.0173901e-05,
+              2.11767e-07,
+              2.11767e-07
+            ],
+            "endpoint_counts": [
+              3461733,
+              244225,
+              243999,
+              244229,
+              117,
+              1,
+              0
+            ]
+          }
+        ]
+      },
+      "normalized_two_port_contrast_vs_park": "187/8"
+    },
+    "1597149966": {
+      "complete_material_energy": "86",
+      "load": "80",
+      "exchange": "6",
+      "electric_energy": "23/18",
+      "return_probability_quadratic_loss": "3",
+      "full_release_fourth_order": {
+        "1597149965": [
+          "-185/32",
+          "-11/32",
+          "-1/192"
+        ],
+        "1597149963": [
+          "-305/192",
+          "17/96",
+          "-1/192"
+        ],
+        "1597150009": [
+          "-5/48",
+          "0",
+          "-1/192"
+        ]
+      },
+      "chamber": {
+        "active_contact_mean": 34.0,
+        "measurements": [
+          {
+            "exposure": "1/4",
+            "forecast": [
+              0.984731446552,
+              0.010354857981,
+              0.002442384978,
+              0.002442384978,
+              2.8810656e-05,
+              5.6861e-08,
+              5.7994e-08
+            ],
+            "endpoint_counts": [
+              4130298,
+              43396,
+              10291,
+              10200,
+              119,
+              0,
+              0
+            ]
+          },
+          {
+            "exposure": "1/2",
+            "forecast": [
+              0.98466617709,
+              0.009694216751,
+              0.002802470301,
+              0.002802470301,
+              3.358167e-05,
+              5.19726e-07,
+              5.6416e-07
+            ],
+            "endpoint_counts": [
+              4130152,
+              40384,
+              11790,
+              11830,
+              144,
+              2,
+              2
+            ]
+          }
+        ]
+      },
+      "normalized_two_port_contrast_vs_park": "0"
+    }
+  }
+}
