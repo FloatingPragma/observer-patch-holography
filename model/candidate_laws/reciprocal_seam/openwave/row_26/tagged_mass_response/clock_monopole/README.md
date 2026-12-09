@@ -42,3 +42,11 @@ From the RER repository root run
 ~~~
 python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_26.tagged_mass_response.clock_monopole.clock_mass --verify
 ~~~
+
+## Can the clock-inferred mass predict a released body's range?
+
+At surveyed area radius 2, the independent dust apparatus releases test bodies of masses 1 and 3 from rest. Each reads its own proper time and area radius. The three earlier calibration readings at the distant stations give the mass length without using these releases. For a positive external Schwarzschild mass in the clock interval $[m,M]$, the geodesic law is $r''=-\mu/r^2$. Let $R$ be the release radius and $t$ the probe's proper interval. When $4Mt^2<R^3$, the body cannot reach $R/2$ by $t$: the maximum acceleration before such a first crossing is $4M/R^2$. Hence $L=R-2Mt^2/R^2$ is a lower radius bound. Integrating the acceleration twice gives the finite displacement forecast $mt^2/(2R^2)\le R-r(t)\le Mt^2/(2L^2)$. This predicts all twelve recorded endpoints across the two source preparations, both test bodies and the three intervals. The intervals propagate the clock inversion error, the published radial integration error and tick quantization.
+
+There is a complementary consistency test using one frequency ratio and one released radius. At fixed area radii 2 and 4 the frequency transfer determines an interval for the light mass. Independently a release from $R$ to $r$ gives $2(R-r)r^2/t^2\le\mu\le2(R-r)R^2/t^2$. In the changed-law arm light misses the coincident stock and the released bodies respond to it. The clock mass lies in $[0.08333319,0.08333348]$. The radius after $1/32$ proper unit requires $[0.14393646,0.14394064]$. No choice of a common Schwarzschild mass fits. This control tests the assumption that light, clocks and motion share a geometry, and leaves the gravitational normalization on Reciprocal Seam open. [Release intervals and controls](release-test.json) · [Archived free releases](../../../../../interval_echo_published_records/spherical_dust/exterior_reader.json)
+
+Run `python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_26.tagged_mass_response.clock_monopole.release_test --verify` from the repository root.
