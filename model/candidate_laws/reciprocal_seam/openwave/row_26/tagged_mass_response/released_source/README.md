@@ -1,5 +1,7 @@
 # Keeping the weighed source stationary
 
+A second pair of stationary mixtures gives a positive energy difference of 0.388583939844 contact units and equal single-leaf reduced records. Every one-contact exterior switch then has the same work in the two arms. [Matched holders, minimal preparation and physical stress criterion](MATCHED_RIM.md)
+
 Observers 52 and 40 can keep a half-unit difference in their mean contact energy in either of two ways. They can hold the four contacts to their neighbours, or include those neighbours and keep all five interior contacts active. In the second construction, making the six exterior contacts active again changes the mean energy difference by **−0.0175579152**. From their own stock readings the boundary observers recover **−0.01747**, with a simulated 99% interval of **[−0.01885, −0.01609]** contact units. This experiment gives a stationary material source and a measured switch-work correction on the named apparatus. [Input rows](source.json) · [Results and count banks](result.json)
 
 ## Release of the two original owners

@@ -1,0 +1,44 @@
+# Can one pulse reveal a hidden change in the optical response?
+
+On the marked 52–40 source, owner 248 launches a sharp stock exchange on its edge to 251. Owner 203 reads the signed electric flux on its separate edge to 200. Both outlets belong to one end face of the enrolled three-face path. Owner 203 compares its own flux in marked and blank runs on each source opening and reads its own exchange clock. The two openings differ by one half unit of electric link energy. The experiment uses the two sharp openings of the six-clock survey. The stationary six-owner ensembles use a different preparation. [Source and station definitions](README.md) · [Native signed clock records](pulse-spectrum.json)
+
+## Six marks determine the three-face response
+
+Write $C$ for the enrolled oriented seam-by-face incidence. For a unit signed launch and zero marked magnetic increment at emission, the face variable obeys $B_{n+1}=A B_n-B_{n-1}$, with $A=2I-h^2J$, $J=C^tC$ and $h=1/3$ on the registered update. The source and receiver each couple only to face 1. Let $E_n$ be the receiver's signed marked-minus-blank record $n$ local marks after launch. Divide every consecutive change by the first one. For $P_0=1$, $P_1=x$, $P_{k+1}=xP_k-P_{k-1}$ this gives
+$$
+y_k=(E_{k+1}-E_k)/(E_1-E_0)=e_1^tP_k(A)e_1 .
+$$
+The first change fixes the receiver gain, independently on each opening. The next five normalized changes determine all five coefficients of any three-by-three real symmetric tridiagonal $A$ with nonzero neighbouring couplings, up to reversal of face orientations. The face order, time unit, linear channel, source and receiver couplings, and memory of one previous update are fixed in this comparison.
+
+Each $P_k$ is monic. The six readings therefore give the moments $m_k=e_1^tA^ke_1$, $0\leq k\leq5$. Let $L(x^k)=m_k$. Set $a_1=m_1$, $p_1=x-a_1$, $b_1^2=L(p_1^2)$, $a_2=L(xp_1^2)/b_1^2$, and $p_2=(x-a_2)p_1-b_1^2$. Then $b_2^2=L(p_2^2)/L(p_1^2)$ and $a_3=L(xp_2^2)/L(p_2^2)$. Indeed $p_1(A)e_1=b_1e_2$ and $p_2(A)e_1=b_1b_2e_3$. These identities recover the diagonal $a_i$ and the two squared couplings. The independently registered orientations fix their signs.
+
+In the two preparations owner 203 counts normalized changes $1,4/3,64/81,-20/81,-7072/6561,-23036/19683$. Each gives diagonal stiffnesses $(6,6,6)$ and neighbouring stiffnesses $(-1,-1)$ in registered orientation. This reconstruction predicts all three held changes at receiver marks 10, 11 and 12 in both openings. A planted increase of one unit of stiffness at the far face leaves the first five changes exactly equal and shifts the sixth normalized change by $-1/59049$. Before that mark a pulse cannot go from the first face to the last, experience a diagonal change there, and return to the first face in the recurrence. Thus observing through the sixth mark is necessary for this one-ended impulsive reader over the stated class. The change corresponds to a raw increment of $-1/531441$ in the registered flux units since the first increment is $1/9$. Nonoverlapping error intervals for these two specific raw forecasts require each radius to be below $1/1062882$ if they have equal uncertainty. The simulator comparison uses exact fractions. [Native replay and planted control](pulse_spectrum.py)
+
+The entire reconstructed wave operator is the same on both arms. It gives equal normalized transfer at every exposure on the specified linear three-face channel with matched initial and endpoint calibrations. This rules out a hidden change of these stiffnesses. A change in how local marks correspond to proper time, a different physical pilot, extra channels or a change of geometry that leaves this effective wave operator invariant remains possible. The counts contain neither a boosted proper-clock calibration nor a physical sky bearing.
+
+## One ray can supply both OW-27 comparisons
+
+Let a supported emitter send an identified short train of phases at its calibrated proper frequency. Two freely crossing receivers sample the same incoming wave near a common event with calibrated opposite speeds $v$ along a surveyed unit axis $e$ relative to the supported receiver frame $U$. Use $c=1$. The stationary reference arm fixes the axis transverse to its received direction. On the other arm, let $r$ be the change in stationary received-to-emitted frequency ratio and $s$ the direction cosine of the received ray along $e$. Static source and endpoints, matched surveyed positions and orientations, and an identified null signal make a change of $r$ a gravitational frequency comparison and a change of $s$ a deflected local bearing. In a general moving or dispersive apparatus these interpretations require separate calibration. The emission schedule, receiver speeds and readout gains may be checked locally on matched copies. Finite phase trains need a bound on change of direction and frequency over the sampling window.
+
+In either arm a material receiver of four-velocity $u$ counts a frequency proportional to $-k\cdot u$ for the signal's phase gradient $k$. Taking $u_\pm=\gamma(U\pm ve)$, dividing by the emitted frequency, and comparing each receiver to itself on the reference arm yields $q_\pm=r(1\mp vs)$. Thus the same two readings give
+$$
+r=(q_++q_-)/2,\qquad s=(q_--q_+)/[v(q_-+q_+)] .
+$$
+A known propagation plane and forward branch fix the signed change of bearing as $\arcsin s$. Without that plane, a nonzero $s$ still measures one nonzero deflection component. Stable receiver gains and $\gamma$ cancel in each matched ratio. No common time zero is used. For independent intervals of radius $\epsilon$ on observed $q_\pm$, provided both lower bounds are positive, $r$ has radius at most $\epsilon$ and $s$ has radius at most $2\epsilon/[v(q_-+q_+)]$ about the indicated central estimates. These bounds take equal speeds and the reference axis as calibrated. Their uncertainties and any variation across the finite phase train must be added for a laboratory application. One contraction cannot recover two unconstrained quantities. With $v=3/5$, the pairs $(r,s)=(24/25,1/6),(108/125,0),(1,17/75)$ all give $q_+=108/125$ and have distinct $q_-$. [Covariant frequency and direction comparisons](https://doi.org/10.1103/PhysRevD.89.064045)
+
+A continuum control fixes the source parameter independently of the optical readings. Choose a static Schwarzschild exterior with $\mu=1/2$ and a flat reference with $\mu=0$. An emitter at areal radius ten and a receiving station at radius six are held at the same angular separation in both preparations. Choose the separation so the direct inward reference ray has impact parameter two. In either arm the null-ray impact parameter $b$ is the unique direct-branch solution of
+$$
+\Delta\phi=\int_{1/10}^{1/6}\frac{b\,dx}{\sqrt{1-b^2x^2(1-2\mu x)}}.
+$$
+The integrand is strictly increasing in $b$ on this branch. The received angle to the inward radial marker satisfies $\sin\alpha=b\sqrt{1-2\mu/6}/6$, and $s=\sin(\alpha-\alpha_0)$. Each supported clock follows the same static metric, giving $r=\sqrt{(1-2\mu/10)/(1-2\mu/6)}=\sqrt{27/25}$. With $v=3/5$, interval arithmetic gives $1.0572<q_+<1.0574$ and $1.0210<q_-<1.0213$. The bending angle on this finite ray is approximately $-0.0290$ radians. Distinct emitter and receiver radii make the frequency comparison nonzero as well. These forecasts come from one mass-parameter input and shared source geometry. A source-independent metric predicts $q_+=q_-=1$. [Rational integral bounds and one-reader controls](paired_receivers.py)
+
+On Reciprocal Seam the outstanding identification is a source-predicted null phase gradient for light received by material clocks whose proper-rate and local velocity calibrations survive the source switch. The OW-26 source strength and the exterior metric's optical response must be tied to the same calibration. The finite projection then predicts the clock shift and bearing through two contractions of that ray. The native electrical pilot tested above supplies neither contraction. OW-27 remains open.
+
+Run from the research repository root. The optional `--archive ROOT` on the first command also checks the Level 202 run manifest and reacquires the material input rows.
+
+~~~sh
+python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_27.tagged_clock_survey.pulse_spectrum
+python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_27.tagged_clock_survey.paired_receivers
+~~~
+
+On a separate spherical dust construction, two observers recover the exterior mass length from three clock readings with their survey radii and source counts hidden. The same mass interval predicts the bending and proper delay measured at a different mirror array. The proof gives the two radial identities and the source normalization required to transfer that result to Reciprocal Seam. [Shared source-to-metric test](../../row_26/tagged_mass_response/clock_monopole/README.md)

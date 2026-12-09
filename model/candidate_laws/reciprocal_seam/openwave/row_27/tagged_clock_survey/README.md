@@ -4,6 +4,8 @@ Six observers exchanged tagged electrical pulses and timed the replies on their 
 
 This is a test of reading these particular first marks as prompt optical distances on a common stationary calibration. OW-27 remains open. A prediction of proper delay or redshift and deflection needs a calibrated relation between a physical signal, its arrival direction and the observers' clocks, or a finite implication from the independently weighed source to those records.
 
+A separate one-pulse experiment recovers all five independent stiffness coefficients from one of these six clocks and predicts its next three readings. [Wave reconstruction and the two proper-frequency predictions](ONE_PULSE.md)
+
 ## What the clocks record
 
 The same three hexagonal faces adjoin the charged 52–40 source throughout the survey. The two openings differ by a full dressed stock exchange there and by one half unit of electric link energy. Each observer has a separate six-seam reference whose two consecutive signed readings distinguish its local mark in the survey window. Their epochs differ. The transmitter exchanges the two stocks on its outlet. The receiver compares its signed field on fresh, source-matched marked and blank copies. It replies at the first resolved difference. The sender compares with an outward-only control to detect the reply. The twelve outlet ends are all distinct. Counts below are calculated records of commissioned runs on released wiring. The mounted archive checks the stock, flux, enrollment and local owner identities. [Underlying aperture and clocks](../../row_26/tagged_mass_response/proper_ball/README.md) · [Source inputs](source.json) · [All trials](records.json)

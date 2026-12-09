@@ -34,18 +34,21 @@ def compile_row(row, commit, output):
         files[name] = contents
     name = (draft / "PR_DRAFT.md").as_posix()
     files[name] = at_pin(name)
+    clock_mass = "row_26.tagged_mass_response.clock_monopole.clock_mass"
     row_replays = {
         26: ("row_26.tagged_mass_response.finite_balance", "row_26.passive_weighing.counts",
-             "row_26.released_probe_ranges.experiment", "row_26.tagged_mass_response.released_source.release"),
+             "row_26.released_probe_ranges.experiment", "row_26.tagged_mass_response.released_source.release",
+             "row_26.tagged_mass_response.released_source.matched_rim", clock_mass),
         27: ("row_27.clock_reconstruction.experiment", "row_27.source_written_clock.experiment",
-             "row_27.common_retiming.experiment"),
+             "row_27.common_retiming.experiment", clock_mass),
     }
     replay_commands = "".join(
         f"  python -B -m model.candidate_laws.reciprocal_seam.openwave.{module} --verify\n"
         for module in row_replays.get(row, ())
     )
     if row == 27:
-        replay_commands += "  python -B -m model.candidate_laws.reciprocal_seam.openwave.row_27.tagged_clock_survey.measure\n"
+        for module in ("measure", "pulse_spectrum", "paired_receivers"):
+            replay_commands += f"  python -B -m model.candidate_laws.reciprocal_seam.openwave.row_27.tagged_clock_survey.{module}\n"
     files["README.txt"] = (
         f"OW-{row} | Reciprocal Seam research packet | 20261203-electric-seams-v1\n\n"
         f"Start with {name}. It identifies the named observers, preparations, "
