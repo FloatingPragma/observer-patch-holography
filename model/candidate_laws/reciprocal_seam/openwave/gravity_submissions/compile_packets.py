@@ -57,6 +57,13 @@ def compile_row(row, commit, output):
             "row_26.tagged_mass_response.strain_identification.joint_support --verify",
             "row_27.tagged_clock_survey.rate_identification.clock_spectrum --verify",
             "row_26.tagged_mass_response.clock_monopole.release_test --verify",
+            "row_26.tagged_mass_response.strain_identification.holder_history --verify",
+            "row_27.tagged_clock_survey.material_scattering.experiment --verify",
+            "gravity_submissions.region_entropy.experiment --verify",
+            "gravity_submissions.check_source_comparisons",
+            "gravity_submissions.radar_release.experiment",
+            "gravity_submissions.receiver_ports.experiment --verify",
+            "gravity_submissions.receiver_ports.reviewer",
         ):
             replay_commands += f"  python -B -m model.candidate_laws.reciprocal_seam.openwave.{command}\n"
     if row == 27:

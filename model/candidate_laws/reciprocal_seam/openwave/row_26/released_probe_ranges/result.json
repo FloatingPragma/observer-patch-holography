@@ -595,27 +595,95 @@
   "least_miss_of_an_affine_law_of_the_weighed_energy": 0.0464823821,
   "release_profile": {
    "action": "1/32",
-   "registered_change_at_releases_1_2_3": [0.008348056616, 2.857372e-06, 1.54e-10],
-   "registered_second_over_first": 0.00034227,
-   "registered_second_over_first_by_action": {
-    "1": 0.697091,
-    "1/32": 0.00034227,
-    "1/16": 0.00142609,
-    "1/8": 0.00678097,
-    "1/4": 0.06678866,
-    "1/2": 0.20285711
+   "inverse_square_second_over_first": 0.25,
+   "registered": {
+    "label": "the standard step of the registered held bench",
+    "leading_coefficients": ["35/2", "0", "0"],
+    "at_releases_1_2_3": [0.008348056616, 2.857372e-06, 1.54e-10],
+    "second_over_first_by_action": {
+     "1": 0.697091,
+     "1/32": 0.00034227,
+     "1/16": 0.00142609,
+     "1/8": 0.00678097,
+     "1/4": 0.06678866,
+     "1/2": 0.20285711
+    },
+    "third_over_first_by_action": {
+     "1": 0.00702398,
+     "1/32": 1e-08,
+     "1/16": 3.1e-07,
+     "1/8": 6.14e-06,
+     "1/4": 0.00027788,
+     "1/2": 0.00419444
+    }
    },
    "read_second_over_first": {
     "calibration_dwell": [0.0067809788, 0.0067809792],
     "longer_dwell": [0.202857118, 0.2028571185]
    },
-   "inverse_square_second_over_first": 0.25,
-   "planted_change_at_releases_1_2_3": [0.008331442471, 0.002134896467, 0.000949127424],
-   "planted_second_over_first": 0.25624571,
-   "planted_third_over_first": 0.11392114,
-   "exact_leading_coefficients": {
-    "registered": ["35/2", "0", "0"],
-    "planted": ["35/2", "35/8", "35/18"]
+   "planted_tail": {
+    "label": "the standard step under the planted tail, a source-dependent term outside the declared form",
+    "leading_coefficients": ["35/2", "35/8", "35/18"],
+    "at_releases_1_2_3": [0.008347786836, 0.002134996054, 0.000949089002],
+    "second_over_first_by_action": {
+     "1": 22.02100317,
+     "1/32": 0.25575593,
+     "1/16": 0.27396498,
+     "1/8": 0.3636386,
+     "1/4": 1.36204313,
+     "1/2": 3.7424552
+    },
+    "third_over_first_by_action": {
+     "1": 40.45455081,
+     "1/32": 0.11369348,
+     "1/16": 0.12188043,
+     "1/8": 0.16253886,
+     "1/4": 0.63357797,
+     "1/2": 2.2807437
+    }
+   },
+   "station_check": {
+    "label": "an on-site term the same for every source word: a check of the station instrument",
+    "leading_coefficients_with_minus_without": ["35/2", "35/8", "35/18"],
+    "with_minus_without_on_the_home_word": {
+     "at_releases_1_2_3": [0.008331442471, 0.002134896467, 0.000949127424],
+     "second_over_first_by_action": {
+      "1": -15.41225452,
+      "1/32": 0.25624571,
+      "1/16": 0.2761138,
+      "1/8": 0.37625997,
+      "1/4": 1.70656549,
+      "1/2": 3.95907054
+     },
+     "third_over_first_by_action": {
+      "1": -30.59461705,
+      "1/32": 0.11392114,
+      "1/16": 0.12287578,
+      "1/8": 0.16832856,
+      "1/4": 0.79324936,
+      "1/2": 2.385635
+     }
+    },
+    "standard_step_leading_coefficients": ["35/2", "0", "0"],
+    "standard_step": {
+     "at_releases_1_2_3": [0.007182805325, 8.409533e-06, 1.91e-10],
+     "second_over_first_by_action": {
+      "1": 0.50009969,
+      "1/32": 0.00117078,
+      "1/16": 0.00780622,
+      "1/8": -0.02296639,
+      "1/4": -0.03792707,
+      "1/2": 0.04307126
+     },
+     "third_over_first_by_action": {
+      "1": -0.05073399,
+      "1/32": 2e-08,
+      "1/16": 8.1e-07,
+      "1/8": -1.646e-05,
+      "1/4": -0.00210663,
+      "1/2": -0.00343049
+     }
+    }
    }
   },
   "controls": {
@@ -624,24 +692,35 @@
    "half_load_step_at_calibration": 0.0667458426,
    "registered_step_at_calibration": 0.0929647642
   },
+  "source_member_on_the_guide": {
+   "contact_standard_two_upper_singles_at_calibration": 0.001719,
+   "source_alone_inward_at_calibration": "0.003539460727",
+   "source_alone_over_standard_step": 0.038073
+  },
   "released_source_minus_held_source": {
    "1/32": {
     "home": 2.308466e-06,
     "contact": -2.299937e-06,
     "birth_minus_mirror": -2e-12,
-    "coherence_home_contact": 5.872716467e-06
+    "coherence_home_contact": 5.872716467e-06,
+    "aligned_minus_reversed": 1.1275e-05,
+    "aligned_minus_reversed_over_standard_step": 0.00135
    },
    "1/8": {
     "home": 0.000484809812,
     "contact": -0.000458223387,
     "birth_minus_mirror": -9.1755e-08,
-    "coherence_home_contact": 0.000859238181095
+    "coherence_home_contact": 0.000859238181095,
+    "aligned_minus_reversed": 0.001649737,
+    "aligned_minus_reversed_over_standard_step": 0.017745
    },
    "1/2": {
     "home": 0.007763169595,
     "contact": -0.003133473808,
     "birth_minus_mirror": -0.000115693496,
-    "coherence_home_contact": -0.001683172115753
+    "coherence_home_contact": -0.001683172115753,
+    "aligned_minus_reversed": -0.003231691,
+    "aligned_minus_reversed_over_standard_step": -0.030409
    }
   }
  },

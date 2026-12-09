@@ -1,0 +1,139 @@
+{
+  "mixed_source_receiver": {
+    "plus_weight": "103161/131072",
+    "seed": 20261209278,
+    "draws_per_arm": 33554432,
+    "bins": [
+      "-8/81",
+      "-7/81",
+      "-2/27",
+      "-5/81",
+      "-4/81",
+      "-1/27",
+      "-2/81",
+      "-1/81",
+      "0",
+      "1/81",
+      "2/81",
+      "1/27",
+      "4/81",
+      "5/81"
+    ],
+    "squared_flux_scores": [
+      16,
+      9,
+      9,
+      16,
+      16,
+      9,
+      9,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "mixed_and_minus_counts": [
+      [
+        1915078,
+        2069289,
+        1022297,
+        1932936,
+        2008701,
+        4611110,
+        2247699,
+        1766682,
+        4148575,
+        3193245,
+        3108416,
+        839980,
+        1986664,
+        2703760
+      ],
+      [
+        1878382,
+        2110206,
+        1022833,
+        1865337,
+        1900885,
+        4654761,
+        2338283,
+        1838202,
+        4375290,
+        3024358,
+        3016467,
+        838618,
+        2061115,
+        2629695
+      ]
+    ],
+    "measured": [
+      0.003555555,
+      0.003555559
+    ],
+    "interval_99": [
+      0.003202235,
+      0.00390888
+    ],
+    "single_preparation_entropy_error_bound_nats": 1.227e-06,
+    "ideal_entropy_difference_nats": [
+      -2.211e-09,
+      -2.207e-09
+    ]
+  },
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "selector_and_counts_sha256": "f0887dc9533b51473ee6f4df99d5f1a1a1503a55bd31d77190bc7ee342873a00",
+  "owners": [
+    52,
+    40,
+    55,
+    20,
+    228,
+    43
+  ],
+  "receiver": 203,
+  "receiver_mark": 5,
+  "entropy_nats_arms_minus_plus": [
+    [
+      3.291183906,
+      3.29118391
+    ],
+    [
+      3.275327047,
+      3.275327051
+    ]
+  ],
+  "endpoint_slopes_nats": [
+    [
+      0.061513251,
+      0.061513255
+    ],
+    [
+      -0.091151285,
+      -0.091151281
+    ]
+  ],
+  "maximizing_plus_weight": [
+    0.388328,
+    0.388329
+  ],
+  "second_equal_entropy_plus_weight": [
+    0.787055,
+    0.787056
+  ],
+  "energy_gap_at_equal_entropy_contact_units": [
+    0.003644862,
+    0.00364487
+  ],
+  "half_mixture_information_nats": [
+    0.018615507,
+    0.018615511
+  ],
+  "external_bin_empirical_TV": "698157/33554432",
+  "external_bin_TV_lower_99": 0.020153667,
+  "information_lower_99_from_external_counts_nats": 0.000203083,
+  "draws_per_arm": 33554432
+}

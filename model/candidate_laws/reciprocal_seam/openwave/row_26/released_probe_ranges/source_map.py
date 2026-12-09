@@ -1,4 +1,4 @@
-"""Replay the released-stock benches on the registered Python law and derive their exact leading readings."""
+"""Replay the released-stock benches on the registered Python law and derive their exact leading coefficients."""
 
 import argparse
 import hashlib
@@ -8,6 +8,7 @@ from itertools import pairwise
 from math import comb
 from pathlib import Path
 
+import mpmath as mp
 import numpy as np
 
 from model.candidate_laws.reciprocal_seam.electric import CHARGE_THIRDS, DOUBLE, VACANT, repair_terms, swap_term
@@ -18,7 +19,13 @@ HERE = Path(__file__).resolve().parent
 CAMERA = "b2d6d94ff0977a06fd3d8d98edcb7b556595cbf7df7ab94b8fb0419928173de4"
 WEAK_UP, WEAK_DOWN = 4, 5
 TOLERANCE = 1e-12
-EXPECTED_WORDS = {"held": 33, "released": 660, "shutter": 20, "mirror": 33, "half_load": 33, "planted": 33}
+EXPECTED_WORDS = {"held": 33, "released": 660, "shutter": 20, "mirror": 33, "half_load": 33, "station_check": 33,
+                  "planted_tail": 33}
+# Terms that the controller inserts on the held booking, outside the declared form: the first station from which the
+# step 35/(2 j^2) of station j to j+1 counts, and whether the term counts only while an upper single sits at the
+# contact home. The station check is the same for every source word; the planted tail couples the contact home to the
+# stations beyond its contact.
+PLANTED = {"station_check": (1, False), "planted_tail": (2, True)}
 
 
 def fraction(text):
@@ -88,8 +95,9 @@ class Law:
     def column(self, word, live, gain=8, term=None):
         """Twice the column of gain * (load contrast)^2 + (I - S)/2 summed over the live contacts.
 
-        With `term`, the load part is replaced by an arbitrary function of the two stocks on a contact,
-        equal stocks included. That is the class of contact generators the leading reading is proved for.
+        With `term`, the load part is replaced by a function of the two stocks on a contact, equal stocks
+        included, common to every contact. The closed form of `leading_formula` is sketched for a symmetric
+        function, term(x, y) = term(y, x), on a wiring without triangles, and checked computationally.
         """
         stocks = dict(word[0])
         twice, outcomes = 0, []
@@ -181,31 +189,41 @@ def bench(law, source, opening, name, term=None):
         raise ValueError("A booked contact is not enrolled")
     starts = [place(word, owner) for word in opening for owner in guide[:4]]
     made = law.closure(starts, live, EXPECTED_WORDS[name], spec["load_gain"], term)
-    planted = [Q(0)] * len(guide)
-    if name == "planted":
+    planted, gate = [Q(0)] * len(guide), None
+    if name in PLANTED:
+        first, gated = PLANTED[name]
         step = fraction(source["planted_step"])
-        planted = [sum((step / (j + 1) ** 2 for j in range(m)), Q(0)) for m in range(len(guide))]
+        planted = [sum((step / j ** 2 for j in range(first, m + 1)), Q(0)) for m in range(len(guide))]
+        gate = source["contact_home"] if gated else None
+        record = source["planted"][name]
+        if ((record["first_step"], record["gate"]) != (first, gate)
+                or any(abs(float(v) - w) > TOLERANCE for v, w in zip(planted, record["potential"], strict=True))):
+            raise ArithmeticError(f"{name}: the acquisition plants a different term")
     upper = [[dict(word[0]).get(owner) == WEAK_UP for owner in guide] for word in made["words"]]
-    twice = [Q(d) + 2 * sum(v for v, here in zip(planted, row, strict=True) if here)
-             for d, row in zip(made["diagonal"], upper, strict=True)]
+    counted = [gate is None or dict(word[0]).get(gate) == WEAK_UP for word in made["words"]]
+    twice = [Q(d) + 2 * on * sum(v for v, here in zip(planted, row, strict=True) if here)
+             for d, row, on in zip(made["diagonal"], upper, counted, strict=True)]
     start = [[made["index"][place(word, owner)] for owner in guide[:4]] for word in opening]
     return {**made, "name": name, "guide": guide, "twice": twice, "upper": upper, "start": start, "live": live,
             "electric": [sum(v * v for v in word[1]) for word in made["words"]]}
 
 
 def leading_formula(law, word, live, guide, packet, gain=8, term=None, phase=1):
-    """Closed form of the second derivative at release on one sharp source word, for every contact generator.
+    """Closed form of the second derivative at release on one sharp source word (a sketch, checked computationally).
 
-    H is a sum over the live contacts of a diagonal function of the two stocks plus (I - S)/2. With w_k and
-    w_k+1 the words that hold the released stock at the two stations, E their diagonal energies and N the
-    inward reading, -<[H, [H, N]]> on the release of amplitudes (1, phase)/sqrt(2) is
+    H is a sum over the live contacts of a common symmetric diagonal function of the two stocks plus (I - S)/2, on
+    a wiring without triangles. With w_k and w_k+1 the words that hold the released stock at the two stations, E
+    their diagonal energies and N the inward reading, -<[H, [H, N]]> on the release of amplitudes
+    (1, phase)/sqrt(2) is
 
         phase * (E(w_k+1) - E(w_k)) + (1/4) sum over j, and over the station contacts c other than the
         release contact, of N(S_c w_j) - N(w_j).
 
     Only the diagonal terms of the contacts of the two stations differ between w_k and w_k+1, and S_c changes N
-    only across a contact of a station. The reading is therefore a function of the stocks at the homes that
-    share a live contact with a station, and of nothing else in the word.
+    only across a contact of a station. The leading coefficient is therefore a function of the stocks at the homes
+    that share a live contact with a station, and of nothing else in the word. The sketch covers the diagonal of
+    the operator on the opening words; `check_closed_form` checks it, and the vanishing of the elements between two
+    opening words, against the exact operator.
     """
     stations = guide[packet - 1], guide[packet]
     release = (min(stations), max(stations))
@@ -445,14 +463,107 @@ def mirror_records(law, source, opening, chamber, energy):
             "chamber_words": 42, "accepted_endings_per_station": 6}
 
 
+def check_triangle_free(law):
+    """The closed form of the leading coefficient uses that no three homes of the wiring are mutual neighbours."""
+    if any(set(law.neighbours(a)) & set(law.neighbours(b)) for a, b in law.edges):
+        raise ArithmeticError("The wiring holds a triangle")
+
+
+def check_closed_form(law, made, gain, opening, second):
+    """The closed form of `leading_formula` against the exact second derivative of one bench at every release."""
+    for k, matrix in second.items():
+        closed = [leading_formula(law, word, made["live"], made["guide"], int(k), gain) for word in opening]
+        if closed != [matrix[i][i] for i in range(4)] or any(matrix[i][j] for i in range(4) for j in range(4) if i != j):
+            raise ArithmeticError(f"{made['name']}: the closed form of the leading coefficient fails")
+
+
+def check_planted(report, a_contact, step, packets):
+    """The two planted terms against their exact leading coefficients at every release.
+
+    The station check adds step / k^2 to every opening word, so the standard step keeps its registered
+    coefficients. The planted tail moves the contact word alone: the standard step reads 35/2, 35/8 and 35/18.
+    """
+    for k in packets:
+        check, registered = report["station_check"]["second_derivative"][str(k)], report["held"]["second_derivative"][str(k)]
+        if any(Q(check[i][j]) - Q(registered[i][j]) != (step / k ** 2 if i == j else 0) for i in range(4) for j in range(4)):
+            raise ArithmeticError("The station check reads a different on-site step")
+        tail = report["planted_tail"]["second_derivative"][str(k)]
+        if tail != [[text(step / k ** 2 if i == j == a_contact else 0) for j in range(4)] for i in range(4)]:
+            raise ArithmeticError("The planted tail is read differently")
+
+
+def check_held_blocks(held, contact, a_contact):
+    """Held source: a home other than the contact home leaves the guide generator unchanged, entry by entry.
+
+    The three opening words that keep the contact home vacant therefore give one record at every action. Returns
+    the indices of those three words.
+    """
+    def block(a):
+        seen, todo = set(), list(held["start"][a])
+        while todo:
+            i = todo.pop()
+            if i not in seen:
+                seen.add(i)
+                todo.extend(held["exchanges"][i])
+        line = [contact, *held["guide"]]
+        label = {i: tuple(owner for owner in line if dict(held["words"][i][0]).get(owner) == WEAK_UP) for i in seen}
+        return {label[i]: (held["twice"][i], sorted(label[j] for j in held["exchanges"][i])) for i in seen}
+    vacant = [a for a in range(4) if a != a_contact]
+    if any(block(a) != block(vacant[0]) for a in vacant) or len(block(vacant[0])) != 6 or len(block(a_contact)) != 15:
+        raise ArithmeticError("An opening word away from the contact home changes the guide generator")
+    return vacant
+
+
+def check_cohort_records(held, key, stored):
+    """Every reader and withheld record, recomputed from its setting on the held bench, within the tolerance."""
+    propagate = Propagator(held)
+    names = {row["id"]: row for row in key["records"]}
+    if sorted(names) != sorted(row["id"] for row in stored):
+        raise ValueError("Records and setting key differ")
+    cache, gap = {}, 0.0
+    for row in stored:
+        setting = names[row["id"]]
+        where = setting["packet"], setting["action"]
+        if where not in cache:
+            cache[where] = propagate.patterns(setting["packet"], fraction(setting["action"]))
+        rho = density(key["cohorts"][setting["name"]]["mixture"])
+        for mask, effect in cache[where].items():
+            gap = max(gap, abs(float(np.real(np.trace(rho @ effect))) - row["outcomes"][format(mask, "05b")]))
+    if gap > TOLERANCE:
+        raise ArithmeticError(f"A cohort record differs from the registered law by {gap}")
+
+
+def source_alone(law, source, opening, actions):
+    """The held guide without the released stock: the inward reading of the first release on the contact word.
+
+    The bridge is live with the source held, so the neutral member at the contact home crosses onto the guide and
+    the stations count it. The six words are propagated exactly in the generator at 40 digits.
+    """
+    word = opening[source["neutral_basis"].index(source["contact_home"])]
+    made = law.closure([word], [tuple(edge) for edge in source["benches"]["held"]["live"]], 6)
+    guide = source["guide"]
+    sign = [(dict(w[0]).get(guide[0]) == WEAK_UP) - (dict(w[0]).get(guide[1]) == WEAK_UP) for w in made["words"]]
+    out = {}
+    with mp.workdps(40):
+        size = len(made["words"])
+        h = mp.matrix(size, size)
+        for i, twice in enumerate(made["diagonal"]):
+            h[i, i] = mp.mpf(twice) / 2
+            for j in made["exchanges"][i]:
+                h[j, i] = mp.mpf(-1) / 2
+        for action in actions:
+            value = fraction(action)
+            u = mp.expm(h * (-1j * mp.mpf(value.numerator) / value.denominator))
+            out[action] = mp.nstr(sum(sign[i] * abs(u[i, 0]) ** 2 for i in range(size)), 10)
+    return out
+
+
 def run(camera=None):
     source, transcripts, key = (load(HERE / name) for name in ("source-map.json", "transcripts.json", "setting-key.json"))
     if camera is not None:
         check_camera(camera, source)
     law = Law(source)
-    # The closed form of the leading reading uses that no three homes of the wiring are mutual neighbours.
-    if any(set(law.neighbours(a)) & set(law.neighbours(b)) for a, b in law.edges):
-        raise ArithmeticError("The wiring holds a triangle")
+    check_triangle_free(law)
     like = swap_term(WEAK_UP, WEAK_UP, 0)
     if (like.left, like.right, like.flux, like.amplitude) != (WEAK_UP, WEAK_UP, 0, 1):
         raise ArithmeticError("The registered exchange of two like stocks is the identity term")
@@ -481,16 +592,13 @@ def run(camera=None):
     for name in source["benches"]:
         made = bench(law, source, opening, name)
         spec = source["benches"][name]
-        # The planted term changes the diagonal alone: its exchange graph is that of the held bench.
+        # A planted term changes the diagonal alone: its exchange graph is that of the held bench.
         if made["digest"] != spec["columns_sha256"] or [min(made["electric"]), max(made["electric"])] != spec["electric_thirds_squared"]:
             raise ArithmeticError(f"{name}: the registered law reaches different words from the Collider")
         benches[name] = made
         second = {str(k): derivative(made, k, 2) for k in source["packets"]}
-        if name != "planted":
-            for k, matrix in second.items():
-                closed = [leading_formula(law, word, made["live"], made["guide"], int(k), spec["load_gain"]) for word in opening]
-                if closed != [matrix[i][i] for i in range(4)] or any(matrix[i][j] for i in range(4) for j in range(4) if i != j):
-                    raise ArithmeticError(f"{name}: the closed form of the leading reading fails")
+        if name not in PLANTED:
+            check_closed_form(law, made, spec["load_gain"], opening, second)
         report[name] = {"words": len(made["words"]), "columns_sha256": made["digest"],
                         "second_derivative": {k: [[text(v) for v in row] for row in m] for k, m in second.items()}}
         propagate = Propagator(made)
@@ -504,25 +612,10 @@ def run(camera=None):
     if worst > TOLERANCE:
         raise ArithmeticError(f"Spectral and Taylor propagation differ by {worst}")
 
-    # Held source: a home other than the contact home leaves the guide generator unchanged, entry by entry,
-    # so the three opening words that keep the contact home vacant give one record at every action.
     held = benches["held"]
+    vacant = check_held_blocks(held, contact, a_contact)
 
-    def block(a):
-        seen, todo = set(), list(held["start"][a])
-        while todo:
-            i = todo.pop()
-            if i not in seen:
-                seen.add(i)
-                todo.extend(held["exchanges"][i])
-        line = [contact, *held["guide"]]
-        label = {i: tuple(owner for owner in line if dict(held["words"][i][0]).get(owner) == WEAK_UP) for i in seen}
-        return {label[i]: (held["twice"][i], sorted(label[j] for j in held["exchanges"][i])) for i in seen}
-    vacant = [a for a in range(4) if a != a_contact]
-    if any(block(a) != block(vacant[0]) for a in vacant) or len(block(vacant[0])) != 6 or len(block(a_contact)) != 15:
-        raise ArithmeticError("An opening word away from the contact home changes the guide generator")
-
-    # Leading readings. The second derivative at release is 35/2 on the contact home and zero elsewhere,
+    # Leading coefficients. The second derivative at release is 35/2 on the contact home and zero elsewhere,
     # with the source held or released, and zero at the second and third release.
     def projector(index, value):
         return [[text(value if (i, j) == (index, index) else 0) for j in range(4)] for i in range(4)]
@@ -531,22 +624,21 @@ def run(camera=None):
     for name, (index, value) in expected.items():
         if (report[name]["second_derivative"]["1"] != projector(index, value)
                 or any(report[name]["second_derivative"][k] != projector(0, 0) for k in ("2", "3"))):
-            raise ArithmeticError(f"{name}: the leading reading changed")
+            raise ArithmeticError(f"{name}: the leading coefficient changed")
     step = fraction(source["planted_step"])
     for k in source["packets"]:
-        shutter, planted = report["shutter"]["second_derivative"][str(k)], report["planted"]["second_derivative"][str(k)]
+        shutter = report["shutter"]["second_derivative"][str(k)]
         want = Q(35, 4) if k == 1 else Q(0)                 # the closed bridge is a wall at the first station
         if shutter != [[text(want if i == j else 0) for j in range(4)] for i in range(4)]:
             raise ArithmeticError("The shuttered guide distinguishes the opening words")
-        if [planted[i][i] for i in vacant] != [text(step / k ** 2)] * 3:
-            raise ArithmeticError("The planted inverse-square term is read differently")
+    check_planted(report, a_contact, step, source["packets"])
     fourth = derivative(held, 2, 4)
     whole = {str(k): complete_release(law, source, opening, k) for k in source["packets"]}
     if {k: [[float(v) for v in row] for row in m] for k, m in whole.items()} != source["complete_release_second_derivative"]:
         raise ArithmeticError("The complete release differs from the Collider")
     if whole["1"] != [[Q(35, 2) * (i == j == a_contact) for j in range(4)] for i in range(4)] or any(
             v for k in ("2", "3") for row in whole[k] for v in row):
-        raise ArithmeticError("The complete release changes the leading reading")
+        raise ArithmeticError("The complete release changes the leading coefficient")
     opposite = derivative(held, 1, 2, phase=-1)
     for k in source["packets"]:
         closed = [leading_formula(law, word, law.incident({owner for owner, _ in place(word, source["guide"][k - 1])[0]}
@@ -558,22 +650,7 @@ def run(camera=None):
     sixth = derivative(held, 3, 6)
 
     # Records of the cohorts, recomputed from the setting key, against the acquisition.
-    propagate = Propagator(held)
-    names = {row["id"]: row for row in key["records"]}
-    stored = [*load(HERE / "observations.json")["records"], *load(HERE / "withheld.json")["records"]]
-    if sorted(names) != sorted(row["id"] for row in stored):
-        raise ValueError("Records and setting key differ")
-    cache, gap = {}, 0.0
-    for row in stored:
-        setting = names[row["id"]]
-        where = setting["packet"], setting["action"]
-        if where not in cache:
-            cache[where] = propagate.patterns(setting["packet"], fraction(setting["action"]))
-        rho = density(key["cohorts"][setting["name"]]["mixture"])
-        for mask, effect in cache[where].items():
-            gap = max(gap, abs(float(np.real(np.trace(rho @ effect))) - row["outcomes"][format(mask, "05b")]))
-    if gap > TOLERANCE:
-        raise ArithmeticError(f"A cohort record differs from the registered law by {gap}")
+    check_cohort_records(held, key, [*load(HERE / "observations.json")["records"], *load(HERE / "withheld.json")["records"]])
 
     population = [[Q(i == j == a_contact) for j in range(4)] for i in range(4)]
     cohorts = {name: {"weighed_energy": text(exact_quadratic(spec["mixture"], energy)),
@@ -597,6 +674,7 @@ def run(camera=None):
         "released_fourth_derivative_second_release": [[text(v) for v in row] for row in derivative(benches["released"], 2, 4)],
         "held_sixth_derivative_third_release": [[text(v) for v in row] for row in sixth],
         "placement_work": {owner: [text(Q(v, 2)) for v in row] for owner, row in source["placement_work_twice"].items()},
+        "source_alone_inward_first_release": source_alone(law, source, opening, source["actions"]),
         "cohorts": cohorts,
         "spectral_against_taylor_below": TOLERANCE,
     }

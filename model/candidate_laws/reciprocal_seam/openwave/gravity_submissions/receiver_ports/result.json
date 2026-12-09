@@ -1,0 +1,167 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "enrolled_source_words": 30,
+  "previous_scatter_receipt_sha256": "4a30025a3fb00768c7b33b40887b641cbe81e042d40658aacc8190fb2bdcfff0",
+  "incoming_taps": [
+    [
+      251,
+      249
+    ],
+    [
+      254,
+      249
+    ]
+  ],
+  "incident_faces": [
+    [
+      249,
+      254,
+      242,
+      197,
+      205,
+      202
+    ],
+    [
+      249,
+      251,
+      250,
+      253,
+      255,
+      254
+    ],
+    [
+      249,
+      202,
+      203,
+      200,
+      248,
+      251
+    ]
+  ],
+  "complete": [
+    true,
+    false,
+    true
+  ],
+  "charged_contact": [
+    203,
+    200
+  ],
+  "original_and_pilot_front_determinant": "1/81",
+  "direct": [
+    [
+      "1/9",
+      "0"
+    ],
+    [
+      "254/729",
+      "-11/243"
+    ],
+    [
+      "238/729",
+      "-569/6561"
+    ]
+  ],
+  "independent_pilot": [
+    [
+      "0",
+      "1/9"
+    ],
+    [
+      "-11/243",
+      "253/729"
+    ],
+    [
+      "-569/6561",
+      "233/729"
+    ]
+  ],
+  "full_minus_parked_exchange": [
+    [
+      "0",
+      "0"
+    ],
+    [
+      "-4/9",
+      "0"
+    ],
+    [
+      "-28/27",
+      "4/81"
+    ]
+  ],
+  "face_advances": [
+    1,
+    3,
+    4
+  ],
+  "determinant_to_original_flux": [
+    "0",
+    "11/243",
+    "3269/19683"
+  ],
+  "source_comparisons": {
+    "120": {
+      "3": {
+        "held_prediction": [
+          0.000372674574,
+          0.000372674576
+        ],
+        "transferred_interval_99": [
+          0.000317695843,
+          0.000413976173
+        ],
+        "equal_energy_prediction": [
+          -3.6484548e-05,
+          -3.6484547e-05
+        ]
+      },
+      "4": {
+        "held_prediction": [
+          0.001367309971,
+          0.001367309974
+        ],
+        "transferred_interval_99": [
+          0.001165597881,
+          0.001518841874
+        ],
+        "equal_energy_prediction": [
+          -0.000133858572,
+          -0.000133858569
+        ]
+      }
+    },
+    "540": {
+      "3": {
+        "held_prediction": [
+          -0.000543511583,
+          -0.000543511581
+        ],
+        "transferred_interval_99": [
+          -0.00058809712,
+          -0.000491816337
+        ],
+        "equal_energy_prediction": [
+          0.000101444669,
+          0.000101444671
+        ]
+      },
+      "4": {
+        "held_prediction": [
+          -0.001994095805,
+          -0.001994095802
+        ],
+        "transferred_interval_99": [
+          -0.002157676188,
+          -0.001804430535
+        ],
+        "equal_energy_prediction": [
+          0.000372191499,
+          0.000372191501
+        ]
+      }
+    }
+  }
+}
