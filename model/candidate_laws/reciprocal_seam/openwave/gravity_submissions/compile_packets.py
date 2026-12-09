@@ -34,6 +34,16 @@ def compile_row(row, commit, output):
         files[name] = contents
     name = (draft / "PR_DRAFT.md").as_posix()
     files[name] = at_pin(name)
+    row_replays = {
+        26: ("row_26.tagged_mass_response.finite_balance", "row_26.passive_weighing.counts",
+             "row_26.released_probe_ranges.experiment"),
+        27: ("row_27.clock_reconstruction.experiment", "row_27.source_written_clock.experiment",
+             "row_27.common_retiming.experiment"),
+    }
+    replay_commands = "".join(
+        f"  python -B -m model.candidate_laws.reciprocal_seam.openwave.{module} --verify\n"
+        for module in row_replays.get(row, ())
+    )
     files["README.txt"] = (
         f"OW-{row} | Reciprocal Seam research packet | 20261203-electric-seams-v1\n\n"
         f"Start with {name}. It identifies the named observers, preparations, "
@@ -45,6 +55,7 @@ def compile_row(row, commit, output):
         "  LC_ALL=C shasum -a 256 -c SHA256SUMS\n\n"
         "Run the following independent comparisons with a Python environment containing "
         "the packages in model/requirements.txt. These use the included finite evidence.\n"
+        f"{replay_commands}"
         f"  python -B -m {MASS_GRAVITY}.two_nulls\n"
         f"  python -B -m {MASS_GRAVITY}.release.native_passage\n"
         f"  python -B -m {MASS_GRAVITY}.stress.strain.comparison\n"
