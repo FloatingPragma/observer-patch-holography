@@ -1,0 +1,247 @@
+{
+  "DESI_source": "https://arxiv.org/html/2503.14738v3",
+  "input_sha256": {
+    "desi_gaussian_bao_ALL_GCcomb_mean.txt": "9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585",
+    "desi_gaussian_bao_ALL_GCcomb_cov.txt": "252a143274c8a07c78694c119617d36594f6d7965d00319ca611c6ffb886e509"
+  },
+  "replacement_source": "https://arxiv.org/html/2607.27410#S5.SS3",
+  "assumptions": "Published Gaussian marginal errors, a common comoving ruler, usual radial redshift-distance relation, and H squared affine in (1+z) cubed with nonnegative coefficients. The last interval also assumes the conditional Level 202 vacuum calibration.",
+  "H_vacuum_level202_km_s_Mpc": 55.26744968982199,
+  "DESI_DR2": {
+    "z": [
+      0.51,
+      0.706,
+      0.934,
+      1.321,
+      1.484,
+      2.33
+    ],
+    "observed": [
+      21.86294686,
+      19.45534918,
+      17.64149464,
+      14.17602155,
+      12.81699964,
+      8.631545674846294
+    ],
+    "marginal_sigma": [
+      0.42886832478046216,
+      0.33387003159912393,
+      0.20104324858099562,
+      0.22455135092000672,
+      0.5180117691713191,
+      0.10106245296844917
+    ],
+    "gaussian_simultaneous_multiplier": 2.63825727347675,
+    "four_interior_readings": [
+      {
+        "z": 0.706,
+        "radial_observed": 19.45534918,
+        "radial_forecast": 19.584501339456565,
+        "forecast_band": [
+          18.66421300478907,
+          20.500200854785707
+        ],
+        "observation_band": [
+          18.574514140737694,
+          20.336184219262304
+        ],
+        "intervals_intersect": true
+      },
+      {
+        "z": 0.934,
+        "radial_observed": 17.64149464,
+        "radial_forecast": 17.213585282351467,
+        "forecast_band": [
+          16.481545084640068,
+          17.940053534363503
+        ],
+        "observation_band": [
+          17.11109082714779,
+          18.17189845285221
+        ],
+        "intervals_intersect": true
+      },
+      {
+        "z": 1.321,
+        "radial_observed": 14.17602155,
+        "radial_forecast": 13.92389424527626,
+        "forecast_band": [
+          13.405853448006926,
+          14.438138847760822
+        ],
+        "observation_band": [
+          13.58359731516626,
+          14.76844578483374
+        ],
+        "intervals_intersect": true
+      },
+      {
+        "z": 1.484,
+        "radial_observed": 12.81699964,
+        "radial_forecast": 12.789626777089603,
+        "forecast_band": [
+          12.33413854214748,
+          13.242234923910688
+        ],
+        "observation_band": [
+          11.450351322237207,
+          14.183647957762794
+        ],
+        "intervals_intersect": true
+      }
+    ],
+    "positive_intercept_slope_vertices": [
+      [
+        0.0007657158096527924,
+        0.0003662929959651098
+      ],
+      [
+        0.0011705317918755363,
+        0.00031033163846655307
+      ],
+      [
+        0.0006162093978213986,
+        0.00037034180336438185
+      ],
+      [
+        0.0006999062165347744,
+        0.00034603218678448374
+      ],
+      [
+        0.0008315916393880258,
+        0.00031951053173602333
+      ]
+    ],
+    "H_vacuum_times_rd_km_s": [
+      7441.917679457882,
+      10256.80998080897
+    ],
+    "conditional_rd_Mpc": [
+      134.65281501542452,
+      185.58500597319684
+    ]
+  },
+  "alternative_forest": {
+    "z": [
+      0.51,
+      0.706,
+      0.934,
+      1.321,
+      1.484,
+      2.33
+    ],
+    "observed": [
+      21.86294686,
+      19.45534918,
+      17.64149464,
+      14.17602155,
+      12.81699964,
+      8.6
+    ],
+    "marginal_sigma": [
+      0.42886832478046216,
+      0.33387003159912393,
+      0.20104324858099562,
+      0.22455135092000672,
+      0.5180117691713191,
+      0.066
+    ],
+    "gaussian_simultaneous_multiplier": 2.63825727347675,
+    "four_interior_readings": [
+      {
+        "z": 0.706,
+        "radial_observed": 19.45534918,
+        "radial_forecast": 19.56767851103956,
+        "forecast_band": [
+          18.694739299947194,
+          20.430127502459353
+        ],
+        "observation_band": [
+          18.574514140737694,
+          20.336184219262304
+        ],
+        "intervals_intersect": true
+      },
+      {
+        "z": 0.934,
+        "radial_observed": 17.64149464,
+        "radial_forecast": 17.185172466562747,
+        "forecast_band": [
+          16.534013703555523,
+          17.823642806628904
+        ],
+        "observation_band": [
+          17.11109082714779,
+          18.17189845285221
+        ],
+        "intervals_intersect": true
+      },
+      {
+        "z": 1.321,
+        "radial_observed": 14.17602155,
+        "radial_forecast": 13.888003624596141,
+        "forecast_band": [
+          13.473524346970589,
+          14.293875736470895
+        ],
+        "observation_band": [
+          13.58359731516626,
+          14.76844578483374
+        ],
+        "intervals_intersect": true
+      },
+      {
+        "z": 1.484,
+        "radial_observed": 12.81699964,
+        "radial_forecast": 12.753159030908675,
+        "forecast_band": [
+          12.403325449652147,
+          13.096470678148279
+        ],
+        "observation_band": [
+          11.450351322237207,
+          14.183647957762794
+        ],
+        "intervals_intersect": true
+      }
+    ],
+    "positive_intercept_slope_vertices": [
+      [
+        0.0008159126624658177,
+        0.0003593538331135145
+      ],
+      [
+        0.0010829113115542752,
+        0.0003224442062474253
+      ],
+      [
+        0.000637395675122181,
+        0.00036418828061579144
+      ],
+      [
+        0.0006999062165347744,
+        0.00034603218678448374
+      ],
+      [
+        0.0007757192277437857,
+        0.00033076332491728115
+      ]
+    ],
+    "H_vacuum_times_rd_km_s": [
+      7568.769146436627,
+      9865.455637587573
+    ],
+    "conditional_rd_Mpc": [
+      136.94804426321278,
+      178.5039058786964
+    ]
+  },
+  "controls": {
+    "common_distance_dilation": 2,
+    "changed_radial_redshift": 0.934,
+    "fractional_increase": 0.2,
+    "exact_line_accepted": true,
+    "altered_reading_rejected": true
+  }
+}

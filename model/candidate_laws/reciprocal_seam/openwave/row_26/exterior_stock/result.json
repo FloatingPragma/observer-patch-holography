@@ -1,0 +1,154 @@
+{
+  "long_dwell_at_sixth_advance": {
+    "calibrated_quarter_turns": 256,
+    "held_crossing_difference": [
+      "0.0010962616219648",
+      "0.0010962616219651"
+    ],
+    "equal_energy_crossing_difference": [
+      "0.0000030470150679",
+      "0.0000030470150682"
+    ]
+  },
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "receiver": [
+    249,
+    254
+  ],
+  "neutral_calibration_donor": 251,
+  "source_words": 30,
+  "held_energy_contrast_contact_units": [
+    "0.0144047586264755",
+    "0.0144047586264758"
+  ],
+  "field_advances": {
+    "0": {
+      "distinct_incident_fluxes": 1,
+      "flux_second_moment_contrast_per_energy": "0",
+      "crossing_coefficient_of_reference_probability_squared_per_energy": "0",
+      "crossing_difference_at_half_reference": [
+        "-0.0000000000000001",
+        "0.0000000000000001"
+      ],
+      "even_parity_position_difference_at_half_reference": [
+        "-0.0000000000000001",
+        "0.0000000000000001"
+      ],
+      "equal_energy_crossing_difference_at_half_reference": [
+        "-0.0000000000000001",
+        "0.0000000000000001"
+      ],
+      "equal_energy_even_parity_position_difference_at_half_reference": [
+        "-0.0000000000000001",
+        "0.0000000000000001"
+      ]
+    },
+    "1": {
+      "distinct_incident_fluxes": 1,
+      "flux_second_moment_contrast_per_energy": "0",
+      "crossing_coefficient_of_reference_probability_squared_per_energy": "0",
+      "crossing_difference_at_half_reference": [
+        "-0.0000000000000001",
+        "0.0000000000000001"
+      ],
+      "even_parity_position_difference_at_half_reference": [
+        "-0.0000000000000001",
+        "0.0000000000000001"
+      ],
+      "equal_energy_crossing_difference_at_half_reference": [
+        "-0.0000000000000001",
+        "0.0000000000000001"
+      ],
+      "equal_energy_even_parity_position_difference_at_half_reference": [
+        "-0.0000000000000001",
+        "0.0000000000000001"
+      ]
+    },
+    "2": {
+      "distinct_incident_fluxes": 1,
+      "flux_second_moment_contrast_per_energy": "0",
+      "crossing_coefficient_of_reference_probability_squared_per_energy": "0",
+      "crossing_difference_at_half_reference": [
+        "-0.0000000000000001",
+        "0.0000000000000001"
+      ],
+      "even_parity_position_difference_at_half_reference": [
+        "-0.0000000000000001",
+        "0.0000000000000001"
+      ],
+      "equal_energy_crossing_difference_at_half_reference": [
+        "-0.0000000000000001",
+        "0.0000000000000001"
+      ],
+      "equal_energy_even_parity_position_difference_at_half_reference": [
+        "-0.0000000000000001",
+        "0.0000000000000001"
+      ]
+    },
+    "3": {
+      "distinct_incident_fluxes": 14,
+      "flux_second_moment_contrast_per_energy": "7/59049",
+      "crossing_coefficient_of_reference_probability_squared_per_energy": "-7/14348907",
+      "crossing_difference_at_half_reference": [
+        "-0.0000000022584942",
+        "-0.0000000022584939"
+      ],
+      "even_parity_position_difference_at_half_reference": [
+        "-0.0000000007569774",
+        "-0.0000000007569771"
+      ],
+      "equal_energy_crossing_difference_at_half_reference": [
+        "0.0000000000000011",
+        "0.0000000000000014"
+      ],
+      "equal_energy_even_parity_position_difference_at_half_reference": [
+        "-0.0000000000001346",
+        "-0.0000000000001343"
+      ]
+    },
+    "6": {
+      "distinct_incident_fluxes": 30,
+      "flux_second_moment_contrast_per_energy": "129258031/3486784401",
+      "crossing_coefficient_of_reference_probability_squared_per_energy": "-129258031/847288609443",
+      "crossing_difference_at_half_reference": [
+        "-0.0000007060470348",
+        "-0.0000007060470345"
+      ],
+      "even_parity_position_difference_at_half_reference": [
+        "-0.0000002558000749",
+        "-0.0000002558000746"
+      ],
+      "equal_energy_crossing_difference_at_half_reference": [
+        "0.0000000000228000",
+        "0.0000000000228003"
+      ],
+      "equal_energy_even_parity_position_difference_at_half_reference": [
+        "-0.0000000020161183",
+        "-0.0000000020161180"
+      ]
+    },
+    "8": {
+      "distinct_incident_fluxes": 30,
+      "flux_second_moment_contrast_per_energy": "-578296543232/205891132094649",
+      "crossing_coefficient_of_reference_probability_squared_per_energy": "578296543232/50031545098999707",
+      "crossing_difference_at_half_reference": [
+        "0.0000000535083188",
+        "0.0000000535083191"
+      ],
+      "even_parity_position_difference_at_half_reference": [
+        "0.0000000182367739",
+        "0.0000000182367742"
+      ],
+      "equal_energy_crossing_difference_at_half_reference": [
+        "0.0000000000025207",
+        "0.0000000000025210"
+      ],
+      "equal_energy_even_parity_position_difference_at_half_reference": [
+        "-0.0000000002607820",
+        "-0.0000000002607817"
+      ]
+    }
+  }
+}
