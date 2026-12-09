@@ -85,6 +85,8 @@ A geometric control preserves every enrolled clock interval, light endpoint and 
 
 For a single projection the bound follows from the exact identity $b+\eta d-z=\eta C_\ell(G_{uu}-\Lambda)-(2\pi C_\ell)T_{uu}$. Here $b$ compares entropy and stress, $d$ compares area and curvature, and $z$ measures departure from generalized-entropy stationarity. All three refer to the same ball, reference and variations.
 
+The seam gives a held geometric prediction. If its three measured entropy variations extend to the same stationary proper ball, then a single sharp-channel area derivative predicts **twice that area derivative** under the exchange-parity variation and **zero** under the quadrature variation. This ratio uses no fitted gravitational coupling. The predicted nonzero signs and the finite error allowances are specified before the area reading. [Same-source area prediction](source_stress/README.md#a-held-prediction-for-the-area-of-the-source-ball)
+
 A source observer need not resolve a tiny gravitational pull directly. On a common source ball a calibrated fixed-volume area variation, an independent regional stress/entropy comparison and generalized-entropy stationarity enter the finite Einstein bound. Each projected conclusion follows to the accuracy of those three comparisons. Combining the dust area with the charged birth's energy would compare different observers on different constructions. OW-26 and OW-27 remain open on Reciprocal Seam. [Finite regional bound](../../../../../../Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean)
 
 With the registered release mounted and the Collider checkout alongside RER, run from the research root:
