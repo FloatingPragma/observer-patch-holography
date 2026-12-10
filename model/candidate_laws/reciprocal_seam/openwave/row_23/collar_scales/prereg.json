@@ -1,0 +1,86 @@
+{
+  "title": "Row 23: does the colour coupling that observers read on collars of three sizes vary with collar size?",
+  "written": "2026-12-10, before any pair reading, any cut reading and any planted reading of this experiment was computed",
+  "row": {
+    "id": "OW-23",
+    "test": "coupling varies with scale (onset at the core radius)",
+    "reading_under_the_maintainers_answer_on_issue_783": "A coupling that named observers read with one fixed reader at several scales and find to vary with scale. The words in brackets name where the onset sits in a soliton picture and are not required."
+  },
+  "known_before_writing": [
+    "The sheet solutions/row_23.md with its experiment E23 and its first open link (link 6).",
+    "experiments/tagged_profiles (section 23): on shot 0, collars of 7, 12 and 19 owners that hold exactly three colour stocks read singlet, octet and decuplet probabilities (13/246, 67/123, 33/82), (1/30, 16/33, 53/110) and (1/18, 1/2, 4/9), and the heat-kernel equality fails at each size. That record is Open.",
+    "row_12/README.md: on commissioned Level 202 copies the antisymmetric weight of an unselected colour pair at one contact is 0.3304 with a 99 percent interval [0.30525, 0.35556].",
+    "premises/fractional_endpoints: shot 0 of Level 2 holds 125 colour outcomes at 223 load-one homes, and the Lean file ColourBlind proves that no registered seam comparison writes or reads a colour label.",
+    "Geometry of the Level 2 sphere read for this text, with no colour read: 320 owners, 411 enrolled seams, components of 317 and 3 owners, 223 load-one homes that no strict birth rewrote, diameter 28 enrolled seams.",
+    "The kernel text coupled/electric_run.cpp, function single_charge: the level of a load-one stock is 1 + (byte mod 5) of an independent SHA-256 draw per seed, shot and owner."
+  ],
+  "object": {
+    "release": "20261203-electric-seams-v1",
+    "sphere": "complete Level 2 sphere, seed 2026120113, 320 owners, settled by the ordinary primary service (strict and quiet repair), read before any booking",
+    "run_manifest_sha256": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+    "run_file_sha256": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb",
+    "copies": "Electric shots 0 to 63. Shot 0 is the archived cohort. Shots 1 to 63 are fresh copies with the same primary history, rebuilt from the kernel's hash draws by premises/fractional_endpoints/exact_recount.cohort. All 64 shots enter every pooled reading with equal standing. No shot is dropped."
+  },
+  "observers_and_readings": {
+    "owner": "Each owner reads the level of its own settled stock by the release's sharp read: vacant, colour level 1, 2 or 3, upper weak, lower weak or double. A colour stock is a load-one stock that no strict birth rewrote and whose level is 1, 2 or 3.",
+    "pair": "Two owners i and j that both hold a colour stock read the odd outcome of the exchange comparison (I - S_ij)/2 on fresh copies of their sharp word. For sharp levels (a, b) the odd probability is 1/2 when a differs from b and 0 when a equals b. The recorded reading is this exact probability. The archive holds no sampled outcome of this joint instrument.",
+    "collar": "The owners of a collar pool the pair readings of all unordered pairs of colour stocks inside the collar.",
+    "clock": "The row is static. Every reading is taken on the settled record of each owner, on separately prepared copies. No clock comparison enters."
+  },
+  "collars_fixed_from_enrollment_alone": {
+    "A": "the two owners of each enrolled seam: 411 collars of 2 owners (one contact)",
+    "B": "for each owner of a component with at least 7 owners, its 7 nearest owners, itself included, ordered by (enrolled distance, owner ID): 317 collars of 7 owners",
+    "C": "the same rule with 19 owners: 317 collars of 19 owners. Scale C is held out.",
+    "area": "A(n) = n owner cells. In the declared face chart c2 one owner cell has area 1/2. This is a count. A physical area needs PR-17.",
+    "pair_weight": "A pair that lies in k collars of a family is counted k times in that family."
+  },
+  "reader": {
+    "frequency": "For a family X and the 64 shots: N_X = number of counted pairs of colour stocks, U_X = number of those with unlike levels, u_X = U_X / N_X, p_a = u_X / 2 (antisymmetric, antitriplet weight).",
+    "coupling": "Two-stock form of the edge-sector law p_R = d_R exp(-t C_R) / Z (gauge paper, thm:edge-sector-law) with antitriplet (d = 3, C = 4/3) and sextet (d = 6, C = 10/3): t_X = (1/2) ln(2 p_a / (1 - p_a)) = (1/2) ln(2 u_X / (2 - u_X)). The multiplicity value p_a = 1/3 reads t = 0. With the two-dimensional Yang-Mills identification t = g^2 A / 2 of the sheet: g2_X = 2 t_X / A_X.",
+    "secondary_separation_reading": "The same reader on every distinct pair of colour stocks at enrolled distance exactly d, each pair once, for d = 1 to 8: t_sep(d). The pairs at d = 1 are the collars of family A.",
+    "resolution": "Delete-one-shot jackknife over the 64 shots, applied to each statistic and to each difference of statistics. One threshold serves every comparison: 3.5 jackknife standard errors. 'Resolved' means a magnitude above 3.5 standard errors. 'Within resolution' means at most 3.5. The threshold is chosen for about twenty comparisons at a simultaneous coverage near 99 percent on 63 degrees of freedom. The receipt holds every ratio to its standard error."
+  },
+  "forecast_written_before_any_reading": "Each load-one stock is the data half of a maximally entangled five-level preparation with its own held reference, so its level is an independent equiprobable draw (single_charge). No registered seam comparison writes or reads a colour label (ColourBlind: no_colour_written, run_class). The colour state on every collar is therefore maximally mixed: p_a = 1/3, t = 0 and g2 = 0 at every collar size, exactly in expectation. The forecast for scale C is g2 = 0 within resolution, whatever A and B read by chance.",
+  "held_out": {
+    "order": "The script reads A and B, writes both forecasts for C and reads C afterwards. The function that reads C takes the forecasts as its argument.",
+    "F_const": "g2_C = the mean of g2_A and g2_B weighted by the inverse squares of their jackknife standard errors (one coupling at every scale).",
+    "F_run": "Defined only when g2_A and g2_B are both resolved, have one sign and differ by more than 3.5 standard errors of their difference: 1/g2_C = 1/g2_B + (1/g2_B - 1/g2_A) ln(19/7) / ln(7/2), the one-loop form in the logarithm of the collar area (link 8 of the sheet)."
+  },
+  "criteria": {
+    "outcome_for_the_row": [
+      "R1: t_A and t_B are each resolved from zero.",
+      "R2: g2_A - g2_B is resolved.",
+      "R3: F_run is defined, g2_C lies within resolution of F_run and is resolved from F_const.",
+      "R4: t_sep(d) is resolved from zero at one d of 2 to 8 at least, so that the variation is carried by more than contact pairs counted into larger collars.",
+      "R5: every control passes."
+    ],
+    "outcome_against_the_row": "N: t_A, t_B and t_C are each within resolution of zero and the three differences g2_A - g2_B, g2_A - g2_C and g2_B - g2_C are each within resolution of zero. The coupling is constant across the three scales within the reader's resolution.",
+    "any_other_pattern": "Recorded as mixed, with every number, and no claim for the row.",
+    "grade_rule": "N or mixed: the record proposes Open. R1 to R5 together: the record proposes Partial at most, since the readings are exact predictions for sharp words on one sphere with an uncalibrated area."
+  },
+  "controls": {
+    "K1_gauss_must_not_vary": "Shot 0, opening arm U of experiments/held_reference_class/sphere_arms (held references uncharged, one compensating charge at the smallest owner of each component, balanced tree field, registered strict and quiet services). For every collar of A, B and C the facing owners sum their outward seam readings (electric.ElectricField.enclosed). The electric coupling of a scale is the sum of the absolute cut readings over the sum of the absolute enclosed calibrated charges. Pass: every cut equals its enclosed charge and the ratio is 1 at all three scales.",
+    "K1w_weakened_gauss_reader_must_fail": "The same sum with the last boundary seam of each collar left out. Pass: at every scale one collar at least reads a sum that differs from its enclosed charge. This shows that K1 can fail.",
+    "K1b_static_potential": "Supplied static field: the minimum-norm field of a unit probe at the collar centre (the lower owner of the seam for A, the home for B and C) with the compensating unit at the owner farthest from the centre in enrolled seams (smallest ID on a tie), a graph gradient E = phi_u - phi_w on the 317-owner component, solved in floating point. Reading: the sum over the boundary seams of the potential differences that the two owners of each seam read, per unit enclosed charge. Pass: 1 within 1e-9 on every collar of every scale, so that the mean potential step per boundary seam is the inverse of the number of boundary seams. The record states the mean number of boundary seams per scale as the geometric factor.",
+    "K2_planted_contact_coupling_must_be_resolved": {
+      "plant": "On each shot the enrolled seams are visited in the order of the release rows. A seam whose two owners both hold a colour stock and neither belongs to an earlier matched seam is matched. For a matched seam (a, b) with a < b the level of b is drawn again from an independent SHA-256 byte (domain 'row23-collar-scales-plant', seed, shot, a, b, trial; bytes of 252 and above rejected; r = byte mod 12): the level of a for r in {0, 1}, the next level in the cycle 1, 2, 3 for r in {2..6}, the level after that for r in {7..11}. Matched pairs are unlike with probability 5/6: the two-stock Gibbs preparation of t* = (1/2) ln(10/7). Every other pair stays independent with unlike probability 2/3.",
+      "exact_expectation": "With M_X the counted matched pairs of a family: u*_X = ((5/6) M_X + (2/3)(N_X - M_X)) / N_X, and t*_X from the reader's formula.",
+      "pass": [
+        "i: the reader on the matched pairs alone returns t within resolution of (1/2) ln(10/7).",
+        "ii: the planted t_A is resolved from zero.",
+        "iii: the planted g2_A - g2_B is resolved, so the reader resolves a planted variation.",
+        "iv: the planted t_A, t_B and t_C are each within resolution of the exact expectations t*_A, t*_B and t*_C.",
+        "v: the planted t_sep(1) is resolved from zero and the planted t_sep(d) is within resolution of zero at each d of 2 to 8."
+      ],
+      "what_it_decides": "The plant holds one fixed coupling on contact pairs with no dependence on collar size. A fall of its pooled collar reading from A to C is pair counting. A variation of the pooled collar reading alone therefore shows no coupling that depends on scale, which is why R4 is part of the outcome for the row."
+    },
+    "K3_release_binding": "On shot 0 the label reconstruction reproduces the archived electric cohort (assertions of Sphere.labels) and counts 125 colour stocks at 223 load-one homes, the count of the fractional-endpoints record. The rebuilt cohorts of all 64 shots pass the same charge assertions.",
+    "K4_colour_names": "Each of the six permutations of the three colour names leaves every count unchanged (test file)."
+  },
+  "what_counts_against_the_row": "Outcome N: a coupling that is constant across the three collar scales within the reader's resolution.",
+  "rules": [
+    "No criterion, threshold, collar, shot or control changes after a reading is computed.",
+    "A null or adverse outcome is recorded as it comes out.",
+    "The script holds the SHA-256 of this file and the test compares it."
+  ]
+}

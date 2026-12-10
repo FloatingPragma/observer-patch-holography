@@ -3105,12 +3105,14 @@
             },
             "reciprocal_seam": {
               "status": "open",
-              "note": "Exactly three settled colour tags give 82, 55 and 12 admitted collars at 7, 12 and 19 owners on the complete Level 2 shot zero. Neither tested colour-sector weight yields a common heat parameter at any size. No centre retains the same triple at both extreme sizes. A calibrated running coupling remains open.",
+              "note": "Exactly three settled colour tags give 82, 55 and 12 admitted collars at 7, 12 and 19 owners on the complete Level 2 shot zero. Neither tested colour-sector weight yields a common heat parameter at any size. No centre retains the same triple at both extreme sizes. A calibrated running coupling remains open. A test of 10 December with its criteria written beforehand reads a colour coupling on collars of 2, 7 and 19 owners of the complete Level 2 sphere, the largest held out. The coupling is zero at all three scales within the resolution, so it does not vary with scale, which is the outcome that counts against the row on this reader. The electric Gauss reading is one at every scale, and a planted contact coupling is resolved at 14 standard errors. The zero follows from the specification: stock levels are drawn independently and no registered seam comparison reads colour. A colour link that acts on the code is open.",
               "evidence": [
                 "model/candidate_laws/reciprocal_seam/openwave/premises/fractional_endpoints/README.md",
                 "model/candidate_laws/reciprocal_seam/openwave/experiments/tagged_profiles/README.md",
                 "model/candidate_laws/reciprocal_seam/openwave/experiments/tagged_profiles/result.json",
-                "model/candidate_laws/reciprocal_seam/openwave/experiments/tagged_profiles/check.py"
+                "model/candidate_laws/reciprocal_seam/openwave/experiments/tagged_profiles/check.py",
+                "model/candidate_laws/reciprocal_seam/openwave/row_23/collar_scales/README.md",
+                "model/candidate_laws/reciprocal_seam/openwave/row_23/collar_scales/collar-scales.json"
               ]
             }
           }

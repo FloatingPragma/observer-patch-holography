@@ -1,0 +1,554 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": 2026120113,
+ "level": 2,
+ "prereg_sha256": "07de3548ebf94b4da90b74b86a1fcdc96b331d7dca7c3c69a06f614d3dce528f",
+ "inputs": {
+  "run_manifest_sha256": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+  "run_file_sha256": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb",
+  "rows_u8_sha256": "a3f989aa83af6d3b13746c03f96d9c7421e86f4aa4d6a9a3a2c713e5d7967976",
+  "electric_i8_sha256": "9280cfcdaaa5ab654f365e88a8881784b8e8275cfcd64974fa893d3a3b7e419c"
+ },
+ "shots": 64,
+ "threshold_in_standard_errors": 3.5,
+ "geometry": {
+  "owners": 320,
+  "enrolled_seams": 411,
+  "components": [
+   317,
+   3
+  ],
+  "collars": {
+   "A": 411,
+   "B": 317,
+   "C": 317
+  },
+  "distinct_owner_pairs_inside_collars": {
+   "A": 411,
+   "B": 2609,
+   "C": 9112
+  }
+ },
+ "colour_stocks_per_shot": {
+  "total": 8500,
+  "least": 117,
+  "most": 148
+ },
+ "forecast_under_independent_equiprobable_levels": {
+  "unlike_fraction": "2/3",
+  "t": 0,
+  "g2": 0
+ },
+ "native": {
+  "A": {
+   "owners_per_collar": 2,
+   "collars": 411,
+   "pairs": 4606,
+   "unlike_pairs": 3046,
+   "unlike_fraction": "1523/2303",
+   "antisymmetric_weight": 0.330655667,
+   "t": {
+    "value": -0.006036947,
+    "standard_error": 0.006411843,
+    "ratio": -0.941530661,
+    "resolved": false
+   },
+   "g2": {
+    "value": -0.006036947,
+    "standard_error": 0.006411843,
+    "ratio": -0.941530661,
+    "resolved": false
+   }
+  },
+  "B": {
+   "owners_per_collar": 7,
+   "collars": 317,
+   "pairs": 72878,
+   "unlike_pairs": 48508,
+   "unlike_fraction": "24254/36439",
+   "antisymmetric_weight": 0.332802766,
+   "t": {
+    "value": -0.001194252,
+    "standard_error": 0.003765134,
+    "ratio": -0.317187029,
+    "resolved": false
+   },
+   "g2": {
+    "value": -0.000341215,
+    "standard_error": 0.001075753,
+    "ratio": -0.317187029,
+    "resolved": false
+   }
+  },
+  "forecasts_for_C": {
+   "structural": 0,
+   "F_const": -0.000497153,
+   "F_const_weights": [
+    0.027378107,
+    0.972621893
+   ],
+   "F_run_defined": false,
+   "F_run": null,
+   "read_from": [
+    "A",
+    "B"
+   ]
+  },
+  "C": {
+   "owners_per_collar": 19,
+   "collars": 317,
+   "pairs": 578718,
+   "unlike_pairs": 386179,
+   "unlike_fraction": "386179/578718",
+   "antisymmetric_weight": 0.333650414,
+   "t": {
+    "value": 0.000713261,
+    "standard_error": 0.002246672,
+    "ratio": 0.317474378,
+    "resolved": false
+   },
+   "g2": {
+    "value": 7.508e-05,
+    "standard_error": 0.000236492,
+    "ratio": 0.317474378,
+    "resolved": false
+   },
+   "g2_minus_F_const": {
+    "value": 0.000572233,
+    "standard_error": 0.001003952,
+    "ratio": 0.569980686,
+    "resolved": false
+   },
+   "g2_minus_F_run": null
+  },
+  "differences_of_g2": {
+   "A-B": {
+    "value": -0.005695732,
+    "standard_error": 0.005905046,
+    "ratio": -0.964553367,
+    "resolved": false
+   },
+   "A-C": {
+    "value": -0.006112027,
+    "standard_error": 0.006366754,
+    "ratio": -0.959991061,
+    "resolved": false
+   },
+   "B-C": {
+    "value": -0.000416295,
+    "standard_error": 0.000921915,
+    "ratio": -0.451554273,
+    "resolved": false
+   }
+  },
+  "separation": {
+   "1": {
+    "pairs": 4606,
+    "unlike_pairs": 3046,
+    "unlike_fraction": "1523/2303",
+    "t": {
+     "value": -0.006036947,
+     "standard_error": 0.006411843,
+     "ratio": -0.941530661,
+     "resolved": false
+    }
+   },
+   "2": {
+    "pairs": 7502,
+    "unlike_pairs": 5063,
+    "unlike_fraction": "5063/7502",
+    "t": {
+     "value": 0.009219377,
+     "standard_error": 0.007022293,
+     "ratio": 1.312872687,
+     "resolved": false
+    }
+   },
+   "3": {
+    "pairs": 10611,
+    "unlike_pairs": 7058,
+    "unlike_fraction": "7058/10611",
+    "t": {
+     "value": -0.001697314,
+     "standard_error": 0.005085541,
+     "ratio": -0.333752903,
+     "resolved": false
+    }
+   },
+   "4": {
+    "pairs": 13659,
+    "unlike_pairs": 9077,
+    "unlike_fraction": "313/471",
+    "t": {
+     "value": -0.002390443,
+     "standard_error": 0.004161874,
+     "ratio": -0.574366892,
+     "resolved": false
+    }
+   },
+   "5": {
+    "pairs": 17218,
+    "unlike_pairs": 11496,
+    "unlike_fraction": "5748/8609",
+    "t": {
+     "value": 0.001132109,
+     "standard_error": 0.004472824,
+     "ratio": 0.253108287,
+     "resolved": false
+    }
+   },
+   "6": {
+    "pairs": 20680,
+    "unlike_pairs": 13806,
+    "unlike_fraction": "6903/10340",
+    "t": {
+     "value": 0.001051373,
+     "standard_error": 0.004392618,
+     "ratio": 0.239349908,
+     "resolved": false
+    }
+   },
+   "7": {
+    "pairs": 24556,
+    "unlike_pairs": 16429,
+    "unlike_fraction": "2347/3508",
+    "t": {
+     "value": 0.002670091,
+     "standard_error": 0.003134236,
+     "ratio": 0.851911269,
+     "resolved": false
+    }
+   },
+   "8": {
+    "pairs": 27454,
+    "unlike_pairs": 18304,
+    "unlike_fraction": "9152/13727",
+    "t": {
+     "value": 5.4636e-05,
+     "standard_error": 0.003432491,
+     "ratio": 0.015917261,
+     "resolved": false
+    }
+   }
+  },
+  "shot_0_alone": {
+   "A": {
+    "pairs": 65,
+    "unlike_pairs": 41,
+    "unlike_fraction": "41/65",
+    "t": -0.040958561
+   },
+   "B": {
+    "pairs": 1008,
+    "unlike_pairs": 612,
+    "unlike_fraction": "17/28",
+    "t": -0.068600561
+   },
+   "C": {
+    "pairs": 8420,
+    "unlike_pairs": 5509,
+    "unlike_fraction": "5509/8420",
+    "t": -0.014006017
+   }
+  }
+ },
+ "criteria": {
+  "R1": false,
+  "R2": false,
+  "R3": false,
+  "R4": false,
+  "N": true,
+  "R5": true
+ },
+ "outcome": "N: the coupling is constant across the three collar scales within the reader's resolution",
+ "controls": {
+  "K1_gauss": {
+   "A": {
+    "collars": 411,
+    "cuts_equal_to_enclosed_charge": 411,
+    "sum_of_absolute_cuts_thirds": 1469,
+    "sum_of_absolute_enclosed_charges_thirds": 1469,
+    "electric_coupling": "1",
+    "weakened_reader_collars_that_differ": 401
+   },
+   "B": {
+    "collars": 317,
+    "cuts_equal_to_enclosed_charge": 317,
+    "sum_of_absolute_cuts_thirds": 3240,
+    "sum_of_absolute_enclosed_charges_thirds": 3240,
+    "electric_coupling": "1",
+    "weakened_reader_collars_that_differ": 314
+   },
+   "C": {
+    "collars": 317,
+    "cuts_equal_to_enclosed_charge": 317,
+    "sum_of_absolute_cuts_thirds": 6700,
+    "sum_of_absolute_enclosed_charges_thirds": 6700,
+    "electric_coupling": "1",
+    "weakened_reader_collars_that_differ": 315
+   }
+  },
+  "K1_passes": true,
+  "K1w_passes": true,
+  "K1b_static_potential": {
+   "A": {
+    "collars_on_the_317_owner_component": 409,
+    "boundary_sum_is_one_within_1e-9": true,
+    "mean_boundary_seams": "1412/409",
+    "mean_boundary_seams_decimal": 3.452322738,
+    "mean_potential_step_per_seam_per_unit_charge": "749/2454",
+    "mean_potential_step_per_seam_decimal": 0.305215974
+   },
+   "B": {
+    "collars_on_the_317_owner_component": 317,
+    "boundary_sum_is_one_within_1e-9": true,
+    "mean_boundary_seams": "2153/317",
+    "mean_boundary_seams_decimal": 6.791798107,
+    "mean_potential_step_per_seam_per_unit_charge": "3527/22824",
+    "mean_potential_step_per_seam_decimal": 0.154530319
+   },
+   "C": {
+    "collars_on_the_317_owner_component": 317,
+    "boundary_sum_is_one_within_1e-9": true,
+    "mean_boundary_seams": "3514/317",
+    "mean_boundary_seams_decimal": 11.085173502,
+    "mean_potential_step_per_seam_per_unit_charge": "536765/5711706",
+    "mean_potential_step_per_seam_decimal": 0.093976301
+   }
+  },
+  "K1b_passes": true,
+  "K2_planted_contact_coupling": {
+   "planted_unlike_probability_on_matched_pairs": "5/6",
+   "planted_t": 0.178337472,
+   "matched_pairs_alone": {
+    "pairs": 2617,
+    "unlike_pairs": 2217,
+    "unlike_fraction": "2217/2617",
+    "t": {
+     "value": 0.192519576,
+     "standard_error": 0.006740201,
+     "ratio": 28.562884043,
+     "resolved": true
+    },
+    "t_minus_planted": {
+     "value": 0.014182104,
+     "standard_error": 0.006740201,
+     "ratio": 2.104106961,
+     "resolved": false
+    }
+   },
+   "A": {
+    "owners_per_collar": 2,
+    "collars": 411,
+    "pairs": 4606,
+    "unlike_pairs": 3508,
+    "unlike_fraction": "1754/2303",
+    "antisymmetric_weight": 0.380807642,
+    "t": {
+     "value": 0.103512786,
+     "standard_error": 0.007346567,
+     "ratio": 14.089953752,
+     "resolved": true
+    },
+    "g2": {
+     "value": 0.103512786,
+     "standard_error": 0.007346567,
+     "ratio": 14.089953752,
+     "resolved": true
+    },
+    "matched_pairs_counted": 2617,
+    "exact_expected_unlike_fraction": "21041/27636",
+    "exact_expected_t": 0.103244215,
+    "t_minus_expected": {
+     "value": 0.000268571,
+     "standard_error": 0.00719813,
+     "ratio": 0.037311244,
+     "resolved": false
+    }
+   },
+   "B": {
+    "owners_per_collar": 7,
+    "collars": 317,
+    "pairs": 72878,
+    "unlike_pairs": 50703,
+    "unlike_fraction": "50703/72878",
+    "antisymmetric_weight": 0.347862181,
+    "t": {
+     "value": 0.032348815,
+     "standard_error": 0.003572946,
+     "ratio": 9.053820186,
+     "resolved": true
+    },
+    "g2": {
+     "value": 0.009242519,
+     "standard_error": 0.001020842,
+     "ratio": 9.053820186,
+     "resolved": true
+    },
+    "matched_pairs_counted": 12382,
+    "exact_expected_unlike_fraction": "50649/72878",
+    "exact_expected_t": 0.031532047,
+    "t_minus_expected": {
+     "value": 0.000816768,
+     "standard_error": 0.003602383,
+     "ratio": 0.226729925,
+     "resolved": false
+    }
+   },
+   "C": {
+    "owners_per_collar": 19,
+    "collars": 317,
+    "pairs": 578718,
+    "unlike_pairs": 393315,
+    "unlike_fraction": "131105/192906",
+    "antisymmetric_weight": 0.339815765,
+    "t": {
+     "value": 0.014515922,
+     "standard_error": 0.001886594,
+     "ratio": 7.694246607,
+     "resolved": true
+    },
+    "g2": {
+     "value": 0.001527992,
+     "standard_error": 0.000198589,
+     "ratio": 7.694246607,
+     "resolved": true
+    },
+    "matched_pairs_counted": 39632,
+    "exact_expected_unlike_fraction": "588626/868077",
+    "exact_expected_t": 0.012786423,
+    "t_minus_expected": {
+     "value": 0.0017295,
+     "standard_error": 0.001906117,
+     "ratio": 0.907341816,
+     "resolved": false
+    }
+   },
+   "differences": {
+    "A-B": {
+     "value": 0.094270267,
+     "standard_error": 0.006784329,
+     "ratio": 13.895297704,
+     "resolved": true
+    },
+    "A-C": {
+     "value": 0.101984794,
+     "standard_error": 0.007256691,
+     "ratio": 14.053897934,
+     "resolved": true
+    },
+    "B-C": {
+     "value": 0.007714527,
+     "standard_error": 0.000865594,
+     "ratio": 8.912403036,
+     "resolved": true
+    }
+   },
+   "separation": {
+    "1": {
+     "pairs": 4606,
+     "unlike_pairs": 3508,
+     "unlike_fraction": "1754/2303",
+     "t": {
+      "value": 0.103512786,
+      "standard_error": 0.007346567,
+      "ratio": 14.089953752,
+      "resolved": true
+     }
+    },
+    "2": {
+     "pairs": 7502,
+     "unlike_pairs": 5016,
+     "unlike_fraction": "228/341",
+     "t": {
+      "value": 0.002197806,
+      "standard_error": 0.007356038,
+      "ratio": 0.29877574,
+      "resolved": false
+     }
+    },
+    "3": {
+     "pairs": 10611,
+     "unlike_pairs": 7120,
+     "unlike_fraction": "7120/10611",
+     "t": {
+      "value": 0.004869137,
+      "standard_error": 0.005599254,
+      "ratio": 0.869604645,
+      "resolved": false
+     }
+    },
+    "4": {
+     "pairs": 13659,
+     "unlike_pairs": 9085,
+     "unlike_fraction": "9085/13659",
+     "t": {
+      "value": -0.001730628,
+      "standard_error": 0.004331673,
+      "ratio": -0.399528838,
+      "resolved": false
+     }
+    },
+    "5": {
+     "pairs": 17218,
+     "unlike_pairs": 11489,
+     "unlike_fraction": "11489/17218",
+     "t": {
+      "value": 0.000675014,
+      "standard_error": 0.004211514,
+      "ratio": 0.160278152,
+      "resolved": false
+     }
+    },
+    "6": {
+     "pairs": 20680,
+     "unlike_pairs": 13832,
+     "unlike_fraction": "1729/2585",
+     "t": {
+      "value": 0.00246413,
+      "standard_error": 0.003414214,
+      "ratio": 0.721727,
+      "resolved": false
+     }
+    },
+    "7": {
+     "pairs": 24556,
+     "unlike_pairs": 16322,
+     "unlike_fraction": "8161/12278",
+     "t": {
+      "value": -0.00223126,
+      "standard_error": 0.003517373,
+      "ratio": -0.634354045,
+      "resolved": false
+     }
+    },
+    "8": {
+     "pairs": 27454,
+     "unlike_pairs": 18432,
+     "unlike_fraction": "9216/13727",
+     "t": {
+      "value": 0.005290478,
+      "standard_error": 0.00275583,
+      "ratio": 1.919740453,
+      "resolved": false
+     }
+    }
+   },
+   "pass": {
+    "i": true,
+    "ii": true,
+    "iii": true,
+    "iv": true,
+    "v": true
+   },
+   "passes": true
+  },
+  "K3_release_binding": {
+   "shot_0_colour_stocks": 125,
+   "load_one_homes": 223,
+   "shots_with_charge_assertions_passed": 64,
+   "rebuilt_shot_0_equals_archived_cohort": true
+  },
+  "K3_passes": true
+ }
+}
