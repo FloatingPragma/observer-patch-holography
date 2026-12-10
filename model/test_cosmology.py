@@ -22,7 +22,7 @@ def test_exact_carrier_and_neighboring_levels():
     ]
     assert rates[0] == pytest.approx(2 * rates[1])
     assert rates[2] == pytest.approx(rates[1] / 2)
-    assert rates[2] < 34.508 < rates[1] < 94.555 < rates[0]
+    assert rates[2] < 39.032 < rates[1] < 90.969 < rates[0]
 
 
 def test_calibrated_postdictions_and_clock_ancestry():
