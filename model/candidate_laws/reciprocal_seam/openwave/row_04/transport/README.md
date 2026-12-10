@@ -1,6 +1,6 @@
 # Row 04 · What repeats when the charged single is serviced, moved and exposed
 
-**The charged single stays whole under every evolution the candidate holds. What differs is where observers read it.** A completed primary service leaves it at its address. A booked full exchange carries it whole to the address the booking names. Under the continuous contrast and exchange generator, commissioned beside the registered services, exactly one owner records it at every exposure and the address is distributed. The same completed service removes a double beside a vacancy with certainty. [Census](census.py) · [Receipt](transport.json) · [Complete local state](../full_local_state/README.md) · [Charge at the address](../addressed_charge/README.md)
+**The charged single stays whole under the three evolutions examined here: the completed primary service, the booked full exchange and the continuous contrast and exchange generator. What differs is where observers read it.** The port generator `H_p` of the [specification](../../../SPEC.md#material-repair-and-booked-measurements) is not run on the single in this record. A completed primary service leaves it at its address. A booked full exchange carries it whole to the address the booking names. Under the continuous contrast and exchange generator, commissioned beside the registered services, exactly one owner records it at every exposure and the address is distributed. The same completed service removes a double beside a vacancy with certainty. [Census](census.py) · [Receipt](transport.json) · [Complete local state](../full_local_state/README.md) · [Charge at the address](../addressed_charge/README.md)
 
 ## Observers and readings
 
@@ -62,7 +62,7 @@ Induction over the word gives the statement. The census checks it in exact arith
 ## What this decides
 
 - **What holds.** Under the completed primary service and the field step the complete local state repeats at the address. Under booked exchanges it repeats at the booked address. Under the continuous generator the count of charged singles repeats and each record shows the single whole at one owner.
-- **What fits.** The three items of the test form are on record for the home reading. A state in which the reading does not repeat: the double beside a vacancy, under the same service. A changed rule that keeps alphabet, routing and symmetry: an exchange in the place of the quiet service, with acceptance 0 at the home owner, and the half exchange of the [complete local state record](../full_local_state/README.md), with acceptance 1/2. The outcome that counts against the claim: a branch with another stock at the booked address, which no run returns.
+- **What fits.** The three items of the test form are on record for the home reading. A state in which the reading does not repeat: the double beside a vacancy, under the same service. A changed rule that keeps alphabet, routing and symmetry: an exchange in the place of the quiet service, with acceptance 0 at the home owner, and the half exchange of the [complete local state record](../full_local_state/README.md), with acceptance 1/2. The outcome that would count against the claim is a branch with another stock at the booked address. On words of services and exchanges the census cannot return it: a service returns every pair that holds a load-one stock, and an exchange moves the stock and the booked address together. That check confirms the bookkeeping of the census and is no test of the law.
 - **Not yet shown.**
   1. An elapsed lifetime on a calibrated clock.
   2. Which evolution a filing names as the free evolution of the candidate. Under the continuous generator the home reading repeats with probability $\cos^2(t/2)$ on one seam. Persistence at an address holds for the completed primary service, and with the booked address for exchanges. Persistence of the whole unit holds under all three.
@@ -74,7 +74,7 @@ Induction over the word gives the statement. The census checks it in exact arith
   3. Premarked and refused collar columns in the acquisition of the [complete local state record](../full_local_state/README.md).
   4. The pair read jointly by its two owners through the same words.
 
-An independent audit of this record is pending. Until it reports, the row's package keeps its statements as they stand.
+An [independent audit of 10 December 2026](../../AUDIT_20261210.md#follow-up-audit-of-row-04) read this record. It confirms the numbers and reads the expected OpenWave mark as 🚧: which inputs repeat under the service is the guard that the specification writes, readable before any run, and the double beside a vacancy is no state of the nominated single. Under the continuous generator every stock count is conserved by symmetry, the double included, so no state lacks the reading there, and the sum of the home readings over the owners is 1 by unitarity.
 
 ## The picture the criterion names
 

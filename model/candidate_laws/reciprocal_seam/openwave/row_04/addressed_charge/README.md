@@ -13,7 +13,7 @@
 | Continuity | [Specification, electric seams](../../../SPEC.md#electric-seams) and the [finite conservation proof](../../row_01/seam_field/SeamField.lean) | At every owner the outward flux sum less the charge is the same before and after every registered operation. This is what lets a [closed cut read the charge inside](../../row_01/closed_cut/NATIVE_READOUT.md). |
 | Disjoint supports | [Specification, material repair](../../../SPEC.md#material-repair-and-booked-measurements) | A service on one seam writes that seam and its two stocks. |
 
-No premise names a charge reading at an address.
+No premise protects a charge reading at an address. Continuity names the charge: its residual is the outward flux sum less the charge.
 
 ## Statement and proof
 
@@ -53,9 +53,9 @@ The 34 exchanges are those of the [quiet selector](../QUIET_SELECTOR.md).
 
 ## What this decides
 
-- **What holds.** The charge reading at the address of a load-one owner follows from the compared record and continuity. The choice ledger of this row needs no line that places the addressed charge among the protected readings.
+- **What holds.** The charge reading at the address of a load-one owner follows from the compared record and continuity. The compared record is unchanged because nothing is enabled at load one: the theorem `single_keeps_load_and_charge` takes that as its hypothesis, so the load half of its conclusion is a component of the hypothesis and the charge half follows from continuity. The open line of the choice ledger moves from the addressed charge to the flux of the seam and continuity.
 - **What fits.** The electric seams answer to the closed-cut readings of charge. Every electric rule under which a closed cut reads the charge inside has continuity and a flux that the observers on the cut read.
-- **Not yet shown.** An independent audit of this record, which is pending, and an audit of the argument on an exact outgoing version of the row's package. Until then the row's package keeps its choice ledger as it stands. The electric seams entered the specification on 3 December 2026 in a commit that also carries files of this row; the argument shows that the persistence turns on continuity alone.
+- **Not yet shown.** An origin of the quiet branch outside the law. The [independent audit of 10 December 2026](../../AUDIT_20261210.md#follow-up-audit-of-row-04) reads "identity when nothing is enabled" as a definition of the cited paper, independent in date and a declaration in kind. The persistence rests on that identity for loads and flux together with continuity. Continuity alone does not give it: a booked exchange obeys continuity and moves the charge. The electric seams entered the specification on 3 December 2026 in a commit that also carries files of this row. In the exhaustive check, the count of rewrites that change flux and charge together and the continuity break of an unwritten exchange are arithmetic identities of the charge table and test nothing of the law.
 - **What would show it.** The audit of the exact version that is filed.
 
 ## Replay
