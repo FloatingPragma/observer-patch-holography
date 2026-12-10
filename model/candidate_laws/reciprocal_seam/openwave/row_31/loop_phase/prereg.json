@@ -1,0 +1,72 @@
+{
+ "title": "The phase that a carried charge acquires from the flux of a face, on the declared construction (E31-A of the row 31 sheet, E05a of the row 05 sheet)",
+ "written": "2026-12-10, before any reading of this experiment was computed. No time-stamped log confirms the order beyond the modification times of this file and of the receipt.",
+ "rows": ["OW-31 Orbital quantization (atomic structure)", "OW-05 Magnetic moment (g near 2, magnetostatics)"],
+ "law": {
+  "name": "Reciprocal Seam",
+  "release": "20261203-electric-seams-v1",
+  "repository_head": "14422675ad6db67f7b01db50e46307cb5bea0d62",
+  "specification_sha256": "2ad70fc0230d88d299fde295ea3cdc0b0e8025b3179d5d76ab1ac978c8ab0551",
+  "run_manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "level1_archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "registered_electric_code_sha256": "990a421bad592d30eed5459e770b384b2e7720faafda13c3e87ad98f4c3de76d"
+ },
+ "question": "A source S sets the flux of one face to three values. A preparer P holds one stock in two alternatives: carried once around that face by booked full exchanges, or parked. Does the reading of the reader R who recombines the two alternatives move with the value that S set, in proportion to the charge of the carried stock and to the flux that the face reads?",
+ "what_is_on_record_before_this_run": "premises/seam_field_on_matter: with the registered material operations and a face step at unit weight (or any word phase affine in the word) the readings are the same at the three settings, on one cell and on the Level 1 route. The carried charge was not run on the declared construction of the specification (c2 to c5).",
+ "object": {
+  "construction": "Declared construction of SPEC.md: c2 face chart with area weights on the complete sphere, c3 one field step per comparison round, c4 quantization with the bracket {E_s, Phi_f} = C_sf, the action unit kappa = 18 and the seam-local electric factor exp(-i (h/kappa) E_s^2 / 2), c5 vacuum of the conserved quadratic form. Step h = 1/3.",
+  "carriers": {
+   "cell": "One twelve-port cell with its 30 seams and 20 triangular faces at unit weight, the chart of row 05 and of the premise test (registered ElectricField). The unit weight on the cell is a declaration of this test, as in those records: c2 speaks of complete spheres.",
+   "level1": "The complete Level 1 sphere of seed 2026120113 (80 owners, 105 enrolled seams) with the c2 chart: native faces joined across every gateway that is no seam, area equal to the corner count over six."
+  },
+  "declarations_of_this_test": {
+   "T1": "A booked full exchange acts on the quantized field by the displacement of its seam reading by the registered flux shift of swap_term, the operator that the pair-field instrument of the Collider assigns to the moved word of a strict birth. The relative phase of charge sectors is the one of c4.",
+   "T2": "The sharp incident word that S installs is the mean of a coherent state: the c5 vacuum displaced by that word.",
+   "T3": "The reader is the matter reader of the registered terminal convention: every seam and face register stays unread.",
+   "T4": "The control bit that selects the alternative and its controlled bookings are commissioned apparatus, as in the premise test."
+  },
+  "preparations": {
+   "cell": "As D2 and D3 of the premise test. Base word: compensator link 0-5 at -3 and the herald word 0-1 at +3. Neutral upper weak singles on every port. D2: the carried stock sits at port 1 and is carried over (1,7), (7,0), (0,1), once around face (0, 1, 7). D3: the stock at port 1 crosses seam 1-7 at once or one field step later.",
+   "level1": "Neutral upper weak singles at owners 28, 18 and 1 (declared stocks, as in the premise test). D2: the carried stock sits at owner 66 with the herald word 25-66 at +3 and is carried over (66,28), (28,18), (18,1), (1,25), (25,66). Rule for the face, fixed here: the route (1, 18, 28, 66, 25) of the premise test if its five seams bound one face of the c2 chart, otherwise the c2 face with the fewest seams and the lowest owner key. D3: the stock at owner 0 crosses seam 0-3 at once or one field step later."
+  },
+  "settings_of_S": "k = +1 (forward), 0 (blank), -1 (reverse). D2: S adds k units of e circulating around the face (3k thirds on each seam of the route in the sense of the route) to the base word and waits one field step. D3: S adds the seam value 5/3 k (cell, through the same circulation word as in the premise test) or 3k (Level 1 seam 0-3) and waits one field step.",
+  "carried_stocks": "lower weak single (charge -3 thirds), upper weak single (charge 0, the zero-charge control), one colour single (charge +1 third). The incident word is the same for the three stocks.",
+  "calendars": {
+   "prompt": "D2 with the exchanges of the loop inside the record at which P starts (no field step between them).",
+   "calendar": "D2 with one field step before the first exchange, one between consecutive exchanges and one after the last, the calendar of the premise test.",
+   "delayed": "D3: exchange, step, step for the prompt alternative; step, exchange, step for the delayed one."
+  }
+ },
+ "observers_and_readings": {
+  "S": "Source. Installs the incident word and waits one field step. The two ends of every seam read its signed value and the face reads its flux Phi_f = A_f B_f at the record at which P starts. These are exact rationals from the field step on S's sharp word.",
+  "P": "Preparer. Holds the stock in the two alternatives of the design under a control bit.",
+  "R": "Reader. Recombines the alternatives with every seam and face register unread and records one bit in phase and one in quadrature (a quarter turn on alternative 1). The readings are probabilities p = (1 + V cos theta)/2 and p_q = (1 - V sin theta)/2, with V exp(i theta) the overlap of the field states of alternative 0 and alternative 1.",
+  "clock": "Record counts of P and S under c3 and c6. A step count orders the comparisons and is no duration."
+ },
+ "reader_method": {
+  "closed_form": "Weyl relations of c4 for the displacement operators of T1. Phase: theta = (h / 2 kappa) times a sum over ordered pairs of displacement operators of the classical response of the field step, in exact rational arithmetic. Visibility: V = exp(-Q / 2 kappa) with Q the vacuum quadratic form of the difference of the two alternatives' classical field words at the reading, in double precision.",
+  "second_method": "Brute force on a hand-made chart of two owners joined by three gateways (three faces of area 1/3, two radiative modes): truncated Fock spaces of two local oscillators that are no normal modes, the step unitary, the displacement operators and the charge-sector phases as explicit matrices. Fock levels 30, 40, 50 in turn until the vacuum changes by less than 1e-9 under one step. It shares no formula with the closed form beyond the chart and the statement of c4."
+ },
+ "criteria_fixed_before_the_run": {
+  "A1_dependence": "D2 prompt, lower weak single, both carriers: the quadrature readings at forward and reverse differ by at least 0.01.",
+  "A2_coefficient": "D2 prompt, both carriers: kappa * (theta(k) - theta(0)) equals w * q * (Phi_f(k) - Phi_f(0)) exactly (rational equality), with q the charge of the carried stock in thirds, Phi_f(k) the flux reading of the enclosed face at P's start, and w = +1 when the stock travels in the sense in which the chart orients the face and -1 otherwise. theta is the phase of the overlap of the parked with the carried alternative. The same number follows from the seam owners' running sums A_s = -h (E_0 + ...) of their own readings. (The sign convention of this sentence was derived and corrected on 2026-12-10 before any reading was computed: the first wording had the written circulation c = -w q in place of w q.)",
+  "A3_charge": "The upper weak single reads exactly 1 in phase and 1/2 in quadrature with V = 1 at the three settings in every design. The phase differences of the colour single are -1/3 of those of the lower weak single (rational equality) in D2 prompt.",
+  "A4_electric_part": "D3, both carriers: kappa * (theta(k) - theta(0)) equals the value of exchange_action_difference in the registered orientation, -q h (E_s(k) - E_s(0)), with E_s the reading of the crossed seam at P's start (receipt action-sign.json of the premise test).",
+  "A5_reversal": "theta(+1) - theta(0) = -(theta(-1) - theta(0)) and V is the same at the three settings (to 1e-12) in every design.",
+  "A6_second_method": "On the three-face chart every reading of the closed form (D2 prompt, D2 calendar, D3, three settings, three stocks) agrees with the brute force within 1e-6."
+ },
+ "controls_that_can_fail": {
+  "K1_zero_charge": "A3, first sentence. A nonzero response of the neutral stock fails the test.",
+  "K2_gradient": "Adding a gradient G phi to the seam potentials (phi from a fixed generator seed) leaves the D2 prompt phase unchanged exactly.",
+  "K3_registered_lift": "The same D2 and D3 programs on the cell at unit weight, run with the code of the premise test, give matter readings that are equal at the three settings. The dependence is then carried by c4 and by no registered operation.",
+  "K4_action_unit": "At kappa = 36 every phase difference is half of its value at kappa = 18. The coefficient is the declared action unit.",
+  "K5_planted_wrong_form": "A closed form with the sign of the setting-dependent phase reversed, and one with kappa doubled, each deviate from the brute force by at least 0.01 in some reading. The brute force resolves the form.",
+  "K6_joint_reader": "Derived before the run: a reader that translates the seam and face registers by the difference of the two alternatives' words applies the displacement operator of that difference, so its amplitude is a number of modulus 1 whose phase is the same at the three settings. Checked on the three-face chart by brute force (phase equal within 1e-6, modulus within 1e-6 of 1). If the brute force contradicts this, the derivation is wrong and the record says so."
+ },
+ "outcomes": {
+  "pass": "A1 to A6 hold and K1 to K6 behave as stated. Then on the declared construction the phase of a carried charge is the charge times the flux that the enclosed face reads, over kappa, and the premise of link 4 (row 31) and link 5 (row 05) holds for a carried charge on that construction, conditional on c2 to c5 and T1 to T3.",
+  "against_the_rows": "A1 fails (the three settings give one reading on c4), or A3 fails (the response is not proportional to the carried charge), or A6 fails (the closed forms do not describe c4). Each is recorded as it comes out.",
+  "what_a_pass_does_not_give": "The pass is a consequence of the declarations c4 and T1: the coefficient is 1/kappa by construction (K4), and no registered operation carries the dependence (K3). It shows no discrete level, no bound state, no spacing, no static dipole and no precession. It is a premise of the chains of rows 05 and 31 and a clause of neither test. Whether any part of either row's observable is shown is decided in the README clause by clause, and this decision was written before the run: a pass alone carries no Partial for row 31 or row 05 under the precedents of rows 03, 14 and 22 of the audit of 10 December."
+ },
+ "not_adjusted_after_reading": "No setting, tolerance or criterion of this file is changed after a reading. A later addition is listed in the README as an addition."
+}

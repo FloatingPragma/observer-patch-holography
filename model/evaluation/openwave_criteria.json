@@ -704,12 +704,13 @@
           "results": {
             "reciprocal_seam": {
               "status": "open",
-              "note": "A strict birth and a booked return loop on the same charge give a signed, time-dependent exterior response. A finite theorem on source-free waits forces a steady magnetic contribution to vanish. Two incoming fluxes leave the primary material signatures unchanged. The native stationary source has no established static dipole, g-factor or Larmor response. Registered sharp field records do not select the phase of a coherent field step. A supplied quadratic phase is a control, not a native moment.",
+              "note": "A strict birth and a booked return loop on the same charge give a signed, time-dependent exterior response. A finite theorem on source-free waits forces a steady magnetic contribution to vanish. Two incoming fluxes leave the primary material signatures unchanged. The native stationary source has no established static dipole, g-factor or Larmor response. Registered sharp field records do not select the phase of a coherent field step. A supplied quadratic phase is a control, not a native moment. The loop phase of a carried charge, the charge times the flux of the enclosed face, is on record under the declared field quantization. No magnetic reading of a stationary charged state is on record: the dipole clause has an adverse finite theorem, and no rate or precession is read.",
               "evidence": [
                 "model/candidate_laws/reciprocal_seam/openwave/row_05/README.md",
                 "model/candidate_laws/reciprocal_seam/openwave/row_05/stationary_source.py",
                 "model/candidate_laws/reciprocal_seam/openwave/row_05/StationarySource.lean",
-                "model/candidate_laws/reciprocal_seam/openwave/premises/seam_field_on_matter/README.md"
+                "model/candidate_laws/reciprocal_seam/openwave/premises/seam_field_on_matter/README.md",
+                "model/candidate_laws/reciprocal_seam/openwave/row_31/loop_phase/README.md"
               ]
             },
             "interval_echo": {
@@ -4492,9 +4493,11 @@
             },
             "reciprocal_seam": {
               "status": "open",
-              "note": "A supplied coherent phase or continuum binding operator does not produce an identified native bound state with held hydrogenic lines.",
+              "note": "A supplied coherent phase or continuum binding operator does not produce an identified native bound state with held hydrogenic lines. A test of 10 December with its criteria written beforehand reads the phase that a carried charge acquires around a closed route, on one cell and on the complete Level 1 sphere under the declared field quantization. The phase equals the charge times the flux of the enclosed face exactly at three flux settings, the neutral stock reads none, the colour single reads minus one third of it, and a planted gradient leaves it unchanged. No registered operation at unit weight carries the dependence: it enters through the declared quantization and one declaration of the test. The only discrete set on record is the spectrum of the registered cell generator, the same at every flux and beside every source. Nothing is bound, and the row stays Open.",
               "evidence": [
-                "model/candidate_laws/reciprocal_seam/openwave/premises/seam_field_on_matter/README.md"
+                "model/candidate_laws/reciprocal_seam/openwave/premises/seam_field_on_matter/README.md",
+                "model/candidate_laws/reciprocal_seam/openwave/row_31/loop_phase/README.md",
+                "model/candidate_laws/reciprocal_seam/openwave/row_31/loop_phase/loop-phase.json"
               ]
             }
           }

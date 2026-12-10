@@ -1,0 +1,1891 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": 2026120113,
+ "kappa": 18,
+ "step": "1/3",
+ "inputs_sha256": {
+  "model/candidate_laws/reciprocal_seam/SPEC.md": "2ad70fc0230d88d299fde295ea3cdc0b0e8025b3179d5d76ab1ac978c8ab0551",
+  "model/candidate_laws/reciprocal_seam/electric.py": "990a421bad592d30eed5459e770b384b2e7720faafda13c3e87ad98f4c3de76d",
+  "model/candidate_laws/reciprocal_seam/runs/manifest.json": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "model/candidate_laws/reciprocal_seam/runs/level1-seed2026120113.npz": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "model/candidate_laws/reciprocal_seam/openwave/premises/seam_field_on_matter/alternatives.py": "3ac7737222cbabb00322b7777c32852a911f8e23de6fbc102a972b6c743ef7db",
+  "model/candidate_laws/reciprocal_seam/openwave/premises/seam_field_on_matter/interference.json": "4dbd2b9d39b9aa24be6fb6469c001ad567145eb0720239c0e272e5273f9f54ba",
+  "model/candidate_laws/reciprocal_seam/openwave/premises/seam_field_on_matter/action-sign.json": "b1eb8d2f72a8231444ffa1e8cf979c6ee34e91764ecdb2c0d7123ac7121a6671",
+  "model/candidate_laws/reciprocal_seam/openwave/row_31/loop_phase/prereg.json": "fa0fdaaf9a58ba4084dc790c5ba3a0f602b3e1138b4b50a078baf46ba4d17620"
+ },
+ "level1_c2_chart": {
+  "owners": 80,
+  "seams": 105,
+  "faces": 27,
+  "euler": 2,
+  "native_faces": 42,
+  "native_pentagons": 12,
+  "faces_of_six_corners": 11,
+  "bridges": [
+   [
+    0,
+    16
+   ],
+   [
+    12,
+    16
+   ],
+   [
+    17,
+    19
+   ],
+   [
+    45,
+    65
+   ]
+  ],
+  "faces_at_seam_0_3": 2,
+  "area_sum": "40"
+ },
+ "carriers": {
+  "one cell, face (0, 1, 7)": {
+   "chart": {
+    "owners": 12,
+    "seams": 30,
+    "faces": 20,
+    "zero_modes": 1,
+    "h2_w_max": 0.581785330833
+   },
+   "enclosed_face": {
+    "index": 1,
+    "area": "1",
+    "route_runs_in_its_sense": 1
+   },
+   "readings_of_S_at_the_start_of_P": {
+    "forward": {
+     "flux_of_the_enclosed_face_thirds": "-4",
+     "crossed_seam_reading_along_travel_thirds": "5/3"
+    },
+    "blank": {
+     "flux_of_the_enclosed_face_thirds": "-1",
+     "crossed_seam_reading_along_travel_thirds": "0"
+    },
+    "reverse": {
+     "flux_of_the_enclosed_face_thirds": "2",
+     "crossed_seam_reading_along_travel_thirds": "-5/3"
+    }
+   },
+   "designs": {
+    "D2 prompt": {
+     "lower weak single": {
+      "charge_thirds": -3,
+      "settings": {
+       "forward": {
+        "kappa_theta": "12",
+        "kappa_theta_from_seam_records": "12",
+        "theta_rad": 0.666666666667,
+        "V": 0.807412327628,
+        "in_phase": 0.817267531238,
+        "quadrature": 0.250360298984,
+        "at_kappa_36": {
+         "theta_rad": 0.333333333333,
+         "V": 0.898561254244,
+         "in_phase": 0.924550849443,
+         "quadrature": 0.352997761433
+        }
+       },
+       "blank": {
+        "kappa_theta": "3",
+        "kappa_theta_from_seam_records": "3",
+        "theta_rad": 0.166666666667,
+        "V": 0.807412327628,
+        "in_phase": 0.898112100985,
+        "quadrature": 0.433026708679,
+        "at_kappa_36": {
+         "theta_rad": 0.083333333333,
+         "V": 0.898561254244,
+         "in_phase": 0.947721527514,
+         "quadrature": 0.46260326609
+        }
+       },
+       "reverse": {
+        "kappa_theta": "-6",
+        "kappa_theta_from_seam_records": "-6",
+        "theta_rad": -0.333333333333,
+        "V": 0.807412327628,
+        "in_phase": 0.881484943766,
+        "quadrature": 0.632090515864,
+        "at_kappa_36": {
+         "theta_rad": -0.166666666667,
+         "V": 0.898561254244,
+         "in_phase": 0.943055049508,
+         "quadrature": 0.574533918534
+        }
+       }
+      },
+      "kappa_theta_minus_blank": {
+       "forward": "9",
+       "reverse": "-9"
+      },
+      "prediction_w_q_flux_difference": {
+       "forward": "9",
+       "reverse": "-9"
+      },
+      "kappa_theta_with_planted_gradient": {
+       "forward": "12",
+       "blank": "3",
+       "reverse": "-6"
+      }
+     },
+     "upper weak single": {
+      "charge_thirds": 0,
+      "settings": {
+       "forward": {
+        "kappa_theta": "0",
+        "kappa_theta_from_seam_records": "0",
+        "theta_rad": 0.0,
+        "V": 1.0,
+        "in_phase": 1.0,
+        "quadrature": 0.5,
+        "at_kappa_36": {
+         "theta_rad": 0.0,
+         "V": 1.0,
+         "in_phase": 1.0,
+         "quadrature": 0.5
+        }
+       },
+       "blank": {
+        "kappa_theta": "0",
+        "kappa_theta_from_seam_records": "0",
+        "theta_rad": 0.0,
+        "V": 1.0,
+        "in_phase": 1.0,
+        "quadrature": 0.5,
+        "at_kappa_36": {
+         "theta_rad": 0.0,
+         "V": 1.0,
+         "in_phase": 1.0,
+         "quadrature": 0.5
+        }
+       },
+       "reverse": {
+        "kappa_theta": "0",
+        "kappa_theta_from_seam_records": "0",
+        "theta_rad": 0.0,
+        "V": 1.0,
+        "in_phase": 1.0,
+        "quadrature": 0.5,
+        "at_kappa_36": {
+         "theta_rad": 0.0,
+         "V": 1.0,
+         "in_phase": 1.0,
+         "quadrature": 0.5
+        }
+       }
+      },
+      "kappa_theta_minus_blank": {
+       "forward": "0",
+       "reverse": "0"
+      },
+      "prediction_w_q_flux_difference": {
+       "forward": "0",
+       "reverse": "0"
+      },
+      "kappa_theta_with_planted_gradient": {
+       "forward": "0",
+       "blank": "0",
+       "reverse": "0"
+      }
+     },
+     "colour single": {
+      "charge_thirds": 1,
+      "settings": {
+       "forward": {
+        "kappa_theta": "-4",
+        "kappa_theta_from_seam_records": "-4",
+        "theta_rad": -0.222222222222,
+        "V": 0.976511279249,
+        "in_phase": 0.976249475138,
+        "quadrature": 0.607610441203,
+        "at_kappa_36": {
+         "theta_rad": -0.111111111111,
+         "V": 0.988185852585,
+         "in_phase": 0.991046106481,
+         "quadrature": 0.554786322395
+        }
+       },
+       "blank": {
+        "kappa_theta": "-1",
+        "kappa_theta_from_seam_records": "-1",
+        "theta_rad": -0.055555555556,
+        "V": 0.976511279249,
+        "in_phase": 0.987502352476,
+        "quadrature": 0.527111362115,
+        "at_kappa_36": {
+         "theta_rad": -0.027777777778,
+         "V": 0.988185852585,
+         "in_phase": 0.993902316278,
+         "quadrature": 0.513723038555
+        }
+       },
+       "reverse": {
+        "kappa_theta": "2",
+        "kappa_theta_from_seam_records": "2",
+        "theta_rad": 0.111111111111,
+        "V": 0.976511279249,
+        "in_phase": 0.985244815392,
+        "quadrature": 0.445860931294,
+        "at_kappa_36": {
+         "theta_rad": 0.055555555556,
+         "V": 0.988185852585,
+         "in_phase": 0.993330633302,
+         "quadrature": 0.472564510973
+        }
+       }
+      },
+      "kappa_theta_minus_blank": {
+       "forward": "-3",
+       "reverse": "3"
+      },
+      "prediction_w_q_flux_difference": {
+       "forward": "-3",
+       "reverse": "3"
+      },
+      "kappa_theta_with_planted_gradient": {
+       "forward": "-4",
+       "blank": "-1",
+       "reverse": "2"
+      }
+     }
+    },
+    "D2 calendar": {
+     "lower weak single": {
+      "charge_thirds": -3,
+      "settings": {
+       "forward": {
+        "kappa_theta": "2323/162",
+        "kappa_theta_from_seam_records": "2323/162",
+        "theta_rad": 0.796639231824,
+        "V": 0.836836629175,
+        "in_phase": 0.792521950019,
+        "quadrature": 0.200826480551,
+        "at_kappa_36": {
+         "theta_rad": 0.398319615912,
+         "V": 0.914787750888,
+         "in_phase": 0.921586368555,
+         "quadrature": 0.32259061146
+        }
+       },
+       "blank": {
+        "kappa_theta": "1471/486",
+        "kappa_theta_from_seam_records": "1471/486",
+        "theta_rad": 0.168152720622,
+        "V": 0.836836629175,
+        "in_phase": 0.912516780404,
+        "quadrature": 0.429972920472,
+        "at_kappa_36": {
+         "theta_rad": 0.084076360311,
+         "V": 0.914787750888,
+         "in_phase": 0.95577820675,
+         "quadrature": 0.461589278244
+        }
+       },
+       "reverse": {
+        "kappa_theta": "-4027/486",
+        "kappa_theta_from_seam_records": "-4027/486",
+        "theta_rad": -0.460333790581,
+        "V": 0.836836629175,
+        "in_phase": 0.874862751302,
+        "quadrature": 0.685881154689,
+        "at_kappa_36": {
+         "theta_rad": -0.23016689529,
+         "V": 0.914787750888,
+         "in_phase": 0.945331636505,
+         "quadrature": 0.60434984821
+        }
+       }
+      },
+      "kappa_theta_minus_blank": {
+       "forward": "2749/243",
+       "reverse": "-2749/243"
+      }
+     },
+     "upper weak single": {
+      "charge_thirds": 0,
+      "settings": {
+       "forward": {
+        "kappa_theta": "0",
+        "kappa_theta_from_seam_records": "0",
+        "theta_rad": 0.0,
+        "V": 1.0,
+        "in_phase": 1.0,
+        "quadrature": 0.5,
+        "at_kappa_36": {
+         "theta_rad": 0.0,
+         "V": 1.0,
+         "in_phase": 1.0,
+         "quadrature": 0.5
+        }
+       },
+       "blank": {
+        "kappa_theta": "0",
+        "kappa_theta_from_seam_records": "0",
+        "theta_rad": 0.0,
+        "V": 1.0,
+        "in_phase": 1.0,
+        "quadrature": 0.5,
+        "at_kappa_36": {
+         "theta_rad": 0.0,
+         "V": 1.0,
+         "in_phase": 1.0,
+         "quadrature": 0.5
+        }
+       },
+       "reverse": {
+        "kappa_theta": "0",
+        "kappa_theta_from_seam_records": "0",
+        "theta_rad": 0.0,
+        "V": 1.0,
+        "in_phase": 1.0,
+        "quadrature": 0.5,
+        "at_kappa_36": {
+         "theta_rad": 0.0,
+         "V": 1.0,
+         "in_phase": 1.0,
+         "quadrature": 0.5
+        }
+       }
+      },
+      "kappa_theta_minus_blank": {
+       "forward": "0",
+       "reverse": "0"
+      }
+     },
+     "colour single": {
+      "charge_thirds": 1,
+      "settings": {
+       "forward": {
+        "kappa_theta": "-2359/486",
+        "kappa_theta_from_seam_records": "-2359/486",
+        "theta_rad": -0.269661636946,
+        "V": 0.980402748636,
+        "in_phase": 0.972486032566,
+        "quadrature": 0.6305922525,
+        "at_kappa_36": {
+         "theta_rad": -0.134830818473,
+         "V": 0.990152891545,
+         "in_phase": 0.99058317513,
+         "quadrature": 0.566549496151
+        }
+       },
+       "blank": {
+        "kappa_theta": "-1579/1458",
+        "kappa_theta_from_seam_records": "-1579/1458",
+        "theta_rad": -0.060166133211,
+        "V": 0.980402748636,
+        "in_phase": 0.989314386376,
+        "quadrature": 0.529475730163,
+        "at_kappa_36": {
+         "theta_rad": -0.030083066606,
+         "V": 0.990152891545,
+         "in_phase": 0.994852442829,
+         "quadrature": 0.514891171394
+        }
+       },
+       "reverse": {
+        "kappa_theta": "3919/1458",
+        "kappa_theta_from_seam_records": "3919/1458",
+        "theta_rad": 0.149329370523,
+        "V": 0.980402748636,
+        "in_phase": 0.984745959105,
+        "quadrature": 0.427070290591,
+        "at_kappa_36": {
+         "theta_rad": 0.074664685261,
+         "V": 0.990152891545,
+         "in_phase": 0.993697106894,
+         "quadrature": 0.463069608678
+        }
+       }
+      },
+      "kappa_theta_minus_blank": {
+       "forward": "-2749/729",
+       "reverse": "2749/729"
+      }
+     }
+    },
+    "D3 delayed crossing": {
+     "lower weak single": {
+      "charge_thirds": -3,
+      "settings": {
+       "forward": {
+        "kappa_theta": "19/6",
+        "kappa_theta_from_seam_records": "19/6",
+        "theta_rad": 0.175925925926,
+        "V": 0.984278901742,
+        "in_phase": 0.984543231973,
+        "quadrature": 0.413865828773,
+        "at_kappa_36": {
+         "theta_rad": 0.087962962963,
+         "V": 0.992108311497,
+         "in_phase": 0.994136287588,
+         "quadrature": 0.456421854967
+        }
+       },
+       "blank": {
+        "kappa_theta": "3/2",
+        "kappa_theta_from_seam_records": "3/2",
+        "theta_rad": 0.083333333333,
+        "V": 0.984278901742,
+        "in_phase": 0.990431622003,
+        "quadrature": 0.459035829769,
+        "at_kappa_36": {
+         "theta_rad": 0.041666666667,
+         "V": 0.992108311497,
+         "in_phase": 0.995623615477,
+         "quadrature": 0.479337056916
+        }
+       },
+       "reverse": {
+        "kappa_theta": "-1/6",
+        "kappa_theta_from_seam_records": "-1/6",
+        "theta_rad": -0.009259259259,
+        "V": 0.984278901742,
+        "in_phase": 0.992118354509,
+        "quadrature": 0.504556781655,
+        "at_kappa_36": {
+         "theta_rad": -0.00462962963,
+         "V": 0.992108311497,
+         "in_phase": 0.996048839677,
+         "quadrature": 0.502296538814
+        }
+       }
+      },
+      "kappa_theta_minus_blank": {
+       "forward": "5/3",
+       "reverse": "-5/3"
+      },
+      "prediction_minus_q_h_seam_difference": {
+       "forward": "5/3",
+       "reverse": "-5/3"
+      }
+     },
+     "upper weak single": {
+      "charge_thirds": 0,
+      "settings": {
+       "forward": {
+        "kappa_theta": "0",
+        "kappa_theta_from_seam_records": "0",
+        "theta_rad": 0.0,
+        "V": 1.0,
+        "in_phase": 1.0,
+        "quadrature": 0.5,
+        "at_kappa_36": {
+         "theta_rad": 0.0,
+         "V": 1.0,
+         "in_phase": 1.0,
+         "quadrature": 0.5
+        }
+       },
+       "blank": {
+        "kappa_theta": "0",
+        "kappa_theta_from_seam_records": "0",
+        "theta_rad": 0.0,
+        "V": 1.0,
+        "in_phase": 1.0,
+        "quadrature": 0.5,
+        "at_kappa_36": {
+         "theta_rad": 0.0,
+         "V": 1.0,
+         "in_phase": 1.0,
+         "quadrature": 0.5
+        }
+       },
+       "reverse": {
+        "kappa_theta": "0",
+        "kappa_theta_from_seam_records": "0",
+        "theta_rad": 0.0,
+        "V": 1.0,
+        "in_phase": 1.0,
+        "quadrature": 0.5,
+        "at_kappa_36": {
+         "theta_rad": 0.0,
+         "V": 1.0,
+         "in_phase": 1.0,
+         "quadrature": 0.5
+        }
+       }
+      },
+      "kappa_theta_minus_blank": {
+       "forward": "0",
+       "reverse": "0"
+      },
+      "prediction_minus_q_h_seam_difference": {
+       "forward": "0",
+       "reverse": "0"
+      }
+     },
+     "colour single": {
+      "charge_thirds": 1,
+      "settings": {
+       "forward": {
+        "kappa_theta": "-7/18",
+        "kappa_theta_from_seam_records": "-7/18",
+        "theta_rad": -0.021604938272,
+        "V": 0.998240884021,
+        "in_phase": 0.999003958479,
+        "quadrature": 0.510782627454,
+        "at_kappa_36": {
+         "theta_rad": -0.010802469136,
+         "V": 0.999120054859,
+         "in_phase": 0.999530880049,
+         "quadrature": 0.505396376823
+        }
+       },
+       "blank": {
+        "kappa_theta": "1/6",
+        "kappa_theta_from_seam_records": "1/6",
+        "theta_rad": 0.009259259259,
+        "V": 0.998240884021,
+        "in_phase": 0.999099046397,
+        "quadrature": 0.495378580462,
+        "at_kappa_36": {
+         "theta_rad": 0.00462962963,
+         "V": 0.999120054859,
+         "in_phase": 0.999554673786,
+         "quadrature": 0.497687230357
+        }
+       },
+       "reverse": {
+        "kappa_theta": "13/18",
+        "kappa_theta_from_seam_records": "13/18",
+        "theta_rad": 0.04012345679,
+        "V": 0.998240884021,
+        "in_phase": 0.998718730958,
+        "quadrature": 0.479978935479,
+        "at_kappa_36": {
+         "theta_rad": 0.020061728395,
+         "V": 0.999120054859,
+         "in_phase": 0.999459501103,
+         "quadrature": 0.489978634666
+        }
+       }
+      },
+      "kappa_theta_minus_blank": {
+       "forward": "-5/9",
+       "reverse": "5/9"
+      },
+      "prediction_minus_q_h_seam_difference": {
+       "forward": "-5/9",
+       "reverse": "5/9"
+      }
+     }
+    }
+   }
+  },
+  "Level 1 sphere, route (1, 18, 28, 66, 25)": {
+   "chart": {
+    "owners": 80,
+    "seams": 105,
+    "faces": 27,
+    "zero_modes": 1,
+    "h2_w_max": 0.934160472501
+   },
+   "enclosed_face": {
+    "index": 2,
+    "area": "5/6",
+    "route_runs_in_its_sense": 1
+   },
+   "readings_of_S_at_the_start_of_P": {
+    "forward": {
+     "flux_of_the_enclosed_face_thirds": "4",
+     "crossed_seam_reading_along_travel_thirds": "481/174"
+    },
+    "blank": {
+     "flux_of_the_enclosed_face_thirds": "-1",
+     "crossed_seam_reading_along_travel_thirds": "0"
+    },
+    "reverse": {
+     "flux_of_the_enclosed_face_thirds": "-6",
+     "crossed_seam_reading_along_travel_thirds": "-481/174"
+    }
+   },
+   "designs": {
+    "D2 prompt": {
+     "lower weak single": {
+      "charge_thirds": -3,
+      "settings": {
+       "forward": {
+        "kappa_theta": "-12",
+        "kappa_theta_from_seam_records": "-12",
+        "theta_rad": -0.666666666667,
+        "V": 0.758945348277,
+        "in_phase": 0.798222740419,
+        "quadrature": 0.734654442777,
+        "at_kappa_36": {
+         "theta_rad": -0.333333333333,
+         "V": 0.871174694466,
+         "in_phase": 0.911611289494,
+         "quadrature": 0.642521870006
+        }
+       },
+       "blank": {
+        "kappa_theta": "3",
+        "kappa_theta_from_seam_records": "3",
+        "theta_rad": 0.166666666667,
+        "V": 0.758945348277,
+        "in_phase": 0.874214409165,
+        "quadrature": 0.437046950898,
+        "at_kappa_36": {
+         "theta_rad": 0.083333333333,
+         "V": 0.871174694466,
+         "in_phase": 0.934075766227,
+         "quadrature": 0.46374305248
+        }
+       },
+       "reverse": {
+        "kappa_theta": "18",
+        "kappa_theta_from_seam_records": "18",
+        "theta_rad": 1.0,
+        "V": 0.758945348277,
+        "in_phase": 0.705029960851,
+        "quadrature": 0.180684755185,
+        "at_kappa_36": {
+         "theta_rad": 0.5,
+         "V": 0.871174694466,
+         "in_phase": 0.882263860112,
+         "quadrature": 0.291168301444
+        }
+       }
+      },
+      "kappa_theta_minus_blank": {
+       "forward": "-15",
+       "reverse": "15"
+      },
+      "prediction_w_q_flux_difference": {
+       "forward": "-15",
+       "reverse": "15"
+      },
+      "kappa_theta_with_planted_gradient": {
+       "forward": "-12",
+       "blank": "3",
+       "reverse": "18"
+      }
+     },
+     "upper weak single": {
+      "charge_thirds": 0,
+      "settings": {
+       "forward": {
+        "kappa_theta": "0",
+        "kappa_theta_from_seam_records": "0",
+        "theta_rad": 0.0,
+        "V": 1.0,
+        "in_phase": 1.0,
+        "quadrature": 0.5,
+        "at_kappa_36": {
+         "theta_rad": 0.0,
+         "V": 1.0,
+         "in_phase": 1.0,
+         "quadrature": 0.5
+        }
+       },
+       "blank": {
+        "kappa_theta": "0",
+        "kappa_theta_from_seam_records": "0",
+        "theta_rad": 0.0,
+        "V": 1.0,
+        "in_phase": 1.0,
+        "quadrature": 0.5,
+        "at_kappa_36": {
+         "theta_rad": 0.0,
+         "V": 1.0,
+         "in_phase": 1.0,
+         "quadrature": 0.5
+        }
+       },
+       "reverse": {
+        "kappa_theta": "0",
+        "kappa_theta_from_seam_records": "0",
+        "theta_rad": 0.0,
+        "V": 1.0,
+        "in_phase": 1.0,
+        "quadrature": 0.5,
+        "at_kappa_36": {
+         "theta_rad": 0.0,
+         "V": 1.0,
+         "in_phase": 1.0,
+         "quadrature": 0.5
+        }
+       }
+      },
+      "kappa_theta_minus_blank": {
+       "forward": "0",
+       "reverse": "0"
+      },
+      "prediction_w_q_flux_difference": {
+       "forward": "0",
+       "reverse": "0"
+      },
+      "kappa_theta_with_planted_gradient": {
+       "forward": "0",
+       "blank": "0",
+       "reverse": "0"
+      }
+     },
+     "colour single": {
+      "charge_thirds": 1,
+      "settings": {
+       "forward": {
+        "kappa_theta": "4",
+        "kappa_theta_from_seam_records": "4",
+        "theta_rad": 0.222222222222,
+        "V": 0.96981758799,
+        "in_phase": 0.972984928157,
+        "quadrature": 0.393127196021,
+        "at_kappa_36": {
+         "theta_rad": 0.111111111111,
+         "V": 0.984793170158,
+         "in_phase": 0.989360225742,
+         "quadrature": 0.445401772377
+        }
+       },
+       "blank": {
+        "kappa_theta": "-1",
+        "kappa_theta_from_seam_records": "-1",
+        "theta_rad": -0.055555555556,
+        "V": 0.96981758799,
+        "in_phase": 0.984160670403,
+        "quadrature": 0.526925521878,
+        "at_kappa_36": {
+         "theta_rad": -0.027777777778,
+         "V": 0.984793170158,
+         "in_phase": 0.992206629476,
+         "quadrature": 0.513675924025
+        }
+       },
+       "reverse": {
+        "kappa_theta": "-6",
+        "kappa_theta_from_seam_records": "-6",
+        "theta_rad": -0.333333333333,
+        "V": 0.96981758799,
+        "in_phase": 0.958217933215,
+        "quadrature": 0.658659585825,
+        "at_kappa_36": {
+         "theta_rad": -0.166666666667,
+         "V": 0.984793170158,
+         "in_phase": 0.985573559621,
+         "quadrature": 0.581686689216
+        }
+       }
+      },
+      "kappa_theta_minus_blank": {
+       "forward": "5",
+       "reverse": "-5"
+      },
+      "prediction_w_q_flux_difference": {
+       "forward": "5",
+       "reverse": "-5"
+      },
+      "kappa_theta_with_planted_gradient": {
+       "forward": "4",
+       "blank": "-1",
+       "reverse": "-6"
+      }
+     }
+    },
+    "D2 calendar": {
+     "lower weak single": {
+      "charge_thirds": -3,
+      "settings": {
+       "forward": {
+        "kappa_theta": "4842168928173259712921/1335179099629721412000",
+        "kappa_theta_from_seam_records": "4842168928173259712921/1335179099629721412000",
+        "theta_rad": 0.201478127521,
+        "V": 0.934128180898,
+        "in_phase": 0.957616247355,
+        "quadrature": 0.406532172682,
+        "at_kappa_36": {
+         "theta_rad": 0.10073906376,
+         "V": 0.96650306823,
+         "in_phase": 0.980801502131,
+         "quadrature": 0.451399992043
+        }
+       },
+       "blank": {
+        "kappa_theta": "46832511642089838289/25113086513411688000",
+        "kappa_theta_from_seam_records": "46832511642089838289/25113086513411688000",
+        "theta_rad": 0.103603601292,
+        "V": 0.934128180898,
+        "in_phase": 0.964559667435,
+        "quadrature": 0.451696998233,
+        "at_kappa_36": {
+         "theta_rad": 0.051801800646,
+         "V": 0.96650306823,
+         "in_phase": 0.982603294095,
+         "quadrature": 0.474977894703
+        }
+       },
+       "reverse": {
+        "kappa_theta": "103266107326719818857/1001384324722291059000",
+        "kappa_theta_from_seam_records": "103266107326719818857/1001384324722291059000",
+        "theta_rad": 0.005729075062,
+        "V": 0.934128180898,
+        "in_phase": 0.967056425411,
+        "quadrature": 0.497324169405,
+        "at_kappa_36": {
+         "theta_rad": 0.002864537531,
+         "V": 0.96650306823,
+         "in_phase": 0.983249551438,
+         "quadrature": 0.498615709737
+        }
+       }
+      },
+      "kappa_theta_minus_blank": {
+       "forward": "2822688471042579972667/1602214919555665694400",
+       "reverse": "-2822688471042579972667/1602214919555665694400"
+      }
+     },
+     "upper weak single": {
+      "charge_thirds": 0,
+      "settings": {
+       "forward": {
+        "kappa_theta": "0",
+        "kappa_theta_from_seam_records": "0",
+        "theta_rad": 0.0,
+        "V": 1.0,
+        "in_phase": 1.0,
+        "quadrature": 0.5,
+        "at_kappa_36": {
+         "theta_rad": 0.0,
+         "V": 1.0,
+         "in_phase": 1.0,
+         "quadrature": 0.5
+        }
+       },
+       "blank": {
+        "kappa_theta": "0",
+        "kappa_theta_from_seam_records": "0",
+        "theta_rad": 0.0,
+        "V": 1.0,
+        "in_phase": 1.0,
+        "quadrature": 0.5,
+        "at_kappa_36": {
+         "theta_rad": 0.0,
+         "V": 1.0,
+         "in_phase": 1.0,
+         "quadrature": 0.5
+        }
+       },
+       "reverse": {
+        "kappa_theta": "0",
+        "kappa_theta_from_seam_records": "0",
+        "theta_rad": 0.0,
+        "V": 1.0,
+        "in_phase": 1.0,
+        "quadrature": 0.5,
+        "at_kappa_36": {
+         "theta_rad": 0.0,
+         "V": 1.0,
+         "in_phase": 1.0,
+         "quadrature": 0.5
+        }
+       }
+      },
+      "kappa_theta_minus_blank": {
+       "forward": "0",
+       "reverse": "0"
+      }
+     },
+     "colour single": {
+      "charge_thirds": 1,
+      "settings": {
+       "forward": {
+        "kappa_theta": "-10391595289808301209081/4005537298889164236000",
+        "kappa_theta_from_seam_records": "-10391595289808301209081/4005537298889164236000",
+        "theta_rad": -0.144128192139,
+        "V": 0.992457299849,
+        "in_phase": 0.991083502898,
+        "quadrature": 0.571273180001,
+        "at_kappa_36": {
+         "theta_rad": -0.072064096069,
+         "V": 0.996221511436,
+         "in_phase": 0.996817912525,
+         "quadrature": 0.535864840118
+        }
+       },
+       "blank": {
+        "kappa_theta": "-151210436939300650129/75339259540235064000",
+        "kappa_theta_from_seam_records": "-151210436939300650129/75339259540235064000",
+        "theta_rad": -0.111503350062,
+        "V": 0.992457299849,
+        "in_phase": 0.993147040037,
+        "quadrature": 0.555216572766,
+        "at_kappa_36": {
+         "theta_rad": -0.055751675031,
+         "V": 0.996221511436,
+         "in_phase": 0.997336830016,
+         "quadrature": 0.527756124941
+        }
+       },
+       "reverse": {
+        "kappa_theta": "-4265335878553000940977/3004152974166873177000",
+        "kappa_theta_from_seam_records": "-4265335878553000940977/3004152974166873177000",
+        "theta_rad": -0.078878507986,
+        "V": 0.992457299849,
+        "in_phase": 0.994685727728,
+        "quadrature": 0.53910119931,
+        "at_kappa_36": {
+         "theta_rad": -0.039439253993,
+         "V": 0.996221511436,
+         "in_phase": 0.997723411558,
+         "quadrature": 0.519640024159
+        }
+       }
+      },
+      "kappa_theta_minus_blank": {
+       "forward": "-2822688471042579972667/4806644758666997083200",
+       "reverse": "2822688471042579972667/4806644758666997083200"
+      }
+     }
+    },
+    "D3 delayed crossing": {
+     "lower weak single": {
+      "charge_thirds": -3,
+      "settings": {
+       "forward": {
+        "kappa_theta": "371/87",
+        "kappa_theta_from_seam_records": "371/87",
+        "theta_rad": 0.236909323116,
+        "V": 0.995080170508,
+        "in_phase": 0.983642793827,
+        "quadrature": 0.383227638485,
+        "at_kappa_36": {
+         "theta_rad": 0.118454661558,
+         "V": 0.997537052198,
+         "in_phase": 0.995273378823,
+         "quadrature": 0.441056613121
+        }
+       },
+       "blank": {
+        "kappa_theta": "3/2",
+        "kappa_theta_from_seam_records": "3/2",
+        "theta_rad": 0.083333333333,
+        "V": 0.995080170508,
+        "in_phase": 0.995813515033,
+        "quadrature": 0.458586297617,
+        "at_kappa_36": {
+         "theta_rad": 0.041666666667,
+         "V": 0.997537052198,
+         "in_phase": 0.998335629944,
+         "quadrature": 0.479223990874
+        }
+       },
+       "reverse": {
+        "kappa_theta": "-110/87",
+        "kappa_theta_from_seam_records": "-110/87",
+        "theta_rad": -0.07024265645,
+        "V": 0.995080170508,
+        "in_phase": 0.996313150808,
+        "quadrature": 0.534919804841,
+        "at_kappa_36": {
+         "theta_rad": -0.035121328225,
+         "V": 0.997537052198,
+         "in_phase": 0.998460940311,
+         "quadrature": 0.517513812025
+        }
+       }
+      },
+      "kappa_theta_minus_blank": {
+       "forward": "481/174",
+       "reverse": "-481/174"
+      },
+      "prediction_minus_q_h_seam_difference": {
+       "forward": "481/174",
+       "reverse": "-481/174"
+      }
+     },
+     "upper weak single": {
+      "charge_thirds": 0,
+      "settings": {
+       "forward": {
+        "kappa_theta": "0",
+        "kappa_theta_from_seam_records": "0",
+        "theta_rad": 0.0,
+        "V": 1.0,
+        "in_phase": 1.0,
+        "quadrature": 0.5,
+        "at_kappa_36": {
+         "theta_rad": 0.0,
+         "V": 1.0,
+         "in_phase": 1.0,
+         "quadrature": 0.5
+        }
+       },
+       "blank": {
+        "kappa_theta": "0",
+        "kappa_theta_from_seam_records": "0",
+        "theta_rad": 0.0,
+        "V": 1.0,
+        "in_phase": 1.0,
+        "quadrature": 0.5,
+        "at_kappa_36": {
+         "theta_rad": 0.0,
+         "V": 1.0,
+         "in_phase": 1.0,
+         "quadrature": 0.5
+        }
+       },
+       "reverse": {
+        "kappa_theta": "0",
+        "kappa_theta_from_seam_records": "0",
+        "theta_rad": 0.0,
+        "V": 1.0,
+        "in_phase": 1.0,
+        "quadrature": 0.5,
+        "at_kappa_36": {
+         "theta_rad": 0.0,
+         "V": 1.0,
+         "in_phase": 1.0,
+         "quadrature": 0.5
+        }
+       }
+      },
+      "kappa_theta_minus_blank": {
+       "forward": "0",
+       "reverse": "0"
+      },
+      "prediction_minus_q_h_seam_difference": {
+       "forward": "0",
+       "reverse": "0"
+      }
+     },
+     "colour single": {
+      "charge_thirds": 1,
+      "settings": {
+       "forward": {
+        "kappa_theta": "-197/261",
+        "kappa_theta_from_seam_records": "-197/261",
+        "theta_rad": -0.041932737335,
+        "V": 0.999452153268,
+        "in_phase": 0.99928679322,
+        "quadrature": 0.520948741832,
+        "at_kappa_36": {
+         "theta_rad": -0.020966368668,
+         "V": 0.999726039107,
+         "in_phase": 0.999753156532,
+         "quadrature": 0.51047954453
+        }
+       },
+       "blank": {
+        "kappa_theta": "1/6",
+        "kappa_theta_from_seam_records": "1/6",
+        "theta_rad": 0.009259259259,
+        "V": 0.999452153268,
+        "in_phase": 0.999704655059,
+        "quadrature": 0.495372972814,
+        "at_kappa_36": {
+         "theta_rad": 0.00462962963,
+         "V": 0.999726039107,
+         "in_phase": 0.999857662663,
+         "quadrature": 0.497685827621
+        }
+       },
+       "reverse": {
+        "kappa_theta": "284/261",
+        "kappa_theta_from_seam_records": "284/261",
+        "theta_rad": 0.060451255854,
+        "V": 0.999452153268,
+        "in_phase": 0.998813266585,
+        "quadrature": 0.46980932683,
+        "at_kappa_36": {
+         "theta_rad": 0.030225627927,
+         "V": 0.999726039107,
+         "in_phase": 0.999634702362,
+         "quadrature": 0.48489362677
+        }
+       }
+      },
+      "kappa_theta_minus_blank": {
+       "forward": "-481/522",
+       "reverse": "481/522"
+      },
+      "prediction_minus_q_h_seam_difference": {
+       "forward": "-481/522",
+       "reverse": "481/522"
+      }
+     }
+    }
+   }
+  }
+ },
+ "registered_lift_unit_weight_cell": {
+  "D2 prompt": {
+   "lower weak single": {
+    "forward": [
+     "1/2",
+     "1/2"
+    ],
+    "blank": [
+     "1/2",
+     "1/2"
+    ],
+    "reverse": [
+     "1/2",
+     "1/2"
+    ]
+   },
+   "upper weak single": {
+    "forward": [
+     "1",
+     "1/2"
+    ],
+    "blank": [
+     "1",
+     "1/2"
+    ],
+    "reverse": [
+     "1",
+     "1/2"
+    ]
+   },
+   "colour single": {
+    "forward": [
+     "1/2",
+     "1/2"
+    ],
+    "blank": [
+     "1/2",
+     "1/2"
+    ],
+    "reverse": [
+     "1/2",
+     "1/2"
+    ]
+   }
+  },
+  "D2 calendar": {
+   "lower weak single": {
+    "forward": [
+     "1/2",
+     "1/2"
+    ],
+    "blank": [
+     "1/2",
+     "1/2"
+    ],
+    "reverse": [
+     "1/2",
+     "1/2"
+    ]
+   },
+   "upper weak single": {
+    "forward": [
+     "1",
+     "1/2"
+    ],
+    "blank": [
+     "1",
+     "1/2"
+    ],
+    "reverse": [
+     "1",
+     "1/2"
+    ]
+   },
+   "colour single": {
+    "forward": [
+     "1/2",
+     "1/2"
+    ],
+    "blank": [
+     "1/2",
+     "1/2"
+    ],
+    "reverse": [
+     "1/2",
+     "1/2"
+    ]
+   }
+  },
+  "D3 delayed crossing": {
+   "lower weak single": {
+    "forward": [
+     "1/2",
+     "1/2"
+    ],
+    "blank": [
+     "1/2",
+     "1/2"
+    ],
+    "reverse": [
+     "1/2",
+     "1/2"
+    ]
+   },
+   "upper weak single": {
+    "forward": [
+     "1",
+     "1/2"
+    ],
+    "blank": [
+     "1",
+     "1/2"
+    ],
+    "reverse": [
+     "1",
+     "1/2"
+    ]
+   },
+   "colour single": {
+    "forward": [
+     "1/2",
+     "1/2"
+    ],
+    "blank": [
+     "1/2",
+     "1/2"
+    ],
+    "reverse": [
+     "1/2",
+     "1/2"
+    ]
+   }
+  }
+ },
+ "second_method": {
+  "theta": {
+   "chart": "theta",
+   "faces": 3,
+   "seams": 3,
+   "areas": [
+    "1/3",
+    "1/3",
+    "1/3"
+   ],
+   "fock_levels_per_oscillator": 40,
+   "vacuum_residual_under_one_step": 1.272e-10,
+   "largest_deviation_closed_minus_brute": 1.277e-15,
+   "planted_sign_reversed_largest_deviation": 0.297178,
+   "planted_kappa_doubled_largest_deviation": 0.069537,
+   "joint_reader_lower_weak_single": {
+    "D2 prompt": {
+     "largest_departure_of_the_modulus_from_one": 0.0,
+     "largest_phase_difference_between_settings": 0.0
+    },
+    "D2 calendar": {
+     "largest_departure_of_the_modulus_from_one": 0.0,
+     "largest_phase_difference_between_settings": 0.0
+    },
+    "D3 delayed crossing": {
+     "largest_departure_of_the_modulus_from_one": 0.0,
+     "largest_phase_difference_between_settings": 0.0
+    }
+   },
+   "readings": {
+    "D2 prompt | lower weak single | forward": {
+     "closed": [
+      0.9291331062,
+      0.3514111388
+     ],
+     "brute": [
+      0.9291331062,
+      0.3514111388
+     ]
+    },
+    "D2 prompt | lower weak single | blank": {
+     "closed": [
+      0.954129797,
+      0.5
+     ],
+     "brute": [
+      0.954129797,
+      0.5
+     ]
+    },
+    "D2 prompt | lower weak single | reverse": {
+     "closed": [
+      0.9291331062,
+      0.6485888612
+     ],
+     "brute": [
+      0.9291331062,
+      0.6485888612
+     ]
+    },
+    "D2 calendar | lower weak single | forward": {
+     "closed": [
+      0.9607596575,
+      0.4743758736
+     ],
+     "brute": [
+      0.9607596575,
+      0.4743758736
+     ]
+    },
+    "D2 calendar | lower weak single | blank": {
+     "closed": [
+      0.9586259611,
+      0.5511691864
+     ],
+     "brute": [
+      0.9586259611,
+      0.5511691864
+     ]
+    },
+    "D2 calendar | lower weak single | reverse": {
+     "closed": [
+      0.9437821172,
+      0.6265444201
+     ],
+     "brute": [
+      0.9437821172,
+      0.6265444201
+     ]
+    },
+    "D3 delayed crossing | lower weak single | forward": {
+     "closed": [
+      0.9795541664,
+      0.4329636529
+     ],
+     "brute": [
+      0.9795541664,
+      0.4329636529
+     ]
+    },
+    "D3 delayed crossing | lower weak single | blank": {
+     "closed": [
+      0.9795541664,
+      0.4329636529
+     ],
+     "brute": [
+      0.9795541664,
+      0.4329636529
+     ]
+    },
+    "D3 delayed crossing | lower weak single | reverse": {
+     "closed": [
+      0.9795541664,
+      0.4329636529
+     ],
+     "brute": [
+      0.9795541664,
+      0.4329636529
+     ]
+    },
+    "D2 prompt | upper weak single | forward": {
+     "closed": [
+      1.0,
+      0.5
+     ],
+     "brute": [
+      1.0,
+      0.5
+     ]
+    },
+    "D2 prompt | upper weak single | blank": {
+     "closed": [
+      1.0,
+      0.5
+     ],
+     "brute": [
+      1.0,
+      0.5
+     ]
+    },
+    "D2 prompt | upper weak single | reverse": {
+     "closed": [
+      1.0,
+      0.5
+     ],
+     "brute": [
+      1.0,
+      0.5
+     ]
+    },
+    "D2 calendar | upper weak single | forward": {
+     "closed": [
+      1.0,
+      0.5
+     ],
+     "brute": [
+      1.0,
+      0.5
+     ]
+    },
+    "D2 calendar | upper weak single | blank": {
+     "closed": [
+      1.0,
+      0.5
+     ],
+     "brute": [
+      1.0,
+      0.5
+     ]
+    },
+    "D2 calendar | upper weak single | reverse": {
+     "closed": [
+      1.0,
+      0.5
+     ],
+     "brute": [
+      1.0,
+      0.5
+     ]
+    },
+    "D3 delayed crossing | upper weak single | forward": {
+     "closed": [
+      1.0,
+      0.5
+     ],
+     "brute": [
+      1.0,
+      0.5
+     ]
+    },
+    "D3 delayed crossing | upper weak single | blank": {
+     "closed": [
+      1.0,
+      0.5
+     ],
+     "brute": [
+      1.0,
+      0.5
+     ]
+    },
+    "D3 delayed crossing | upper weak single | reverse": {
+     "closed": [
+      1.0,
+      0.5
+     ],
+     "brute": [
+      1.0,
+      0.5
+     ]
+    },
+    "D2 prompt | colour single | forward": {
+     "closed": [
+      0.9916321843,
+      0.5548517115
+     ],
+     "brute": [
+      0.9916321843,
+      0.5548517115
+     ]
+    },
+    "D2 prompt | colour single | blank": {
+     "closed": [
+      0.9946826406,
+      0.5
+     ],
+     "brute": [
+      0.9946826406,
+      0.5
+     ]
+    },
+    "D2 prompt | colour single | reverse": {
+     "closed": [
+      0.9916321843,
+      0.4451482885
+     ],
+     "brute": [
+      0.9916321843,
+      0.4451482885
+     ]
+    },
+    "D2 calendar | colour single | forward": {
+     "closed": [
+      0.9954799528,
+      0.5091766037
+     ],
+     "brute": [
+      0.9954799528,
+      0.5091766037
+     ]
+    },
+    "D2 calendar | colour single | blank": {
+     "closed": [
+      0.995225069,
+      0.4816499395
+     ],
+     "brute": [
+      0.995225069,
+      0.4816499395
+     ]
+    },
+    "D2 calendar | colour single | reverse": {
+     "closed": [
+      0.9934421059,
+      0.4541798967
+     ],
+     "brute": [
+      0.9934421059,
+      0.4541798967
+     ]
+    },
+    "D3 delayed crossing | colour single | forward": {
+     "closed": [
+      0.9981998692,
+      0.5046130936
+     ],
+     "brute": [
+      0.9981998692,
+      0.5046130936
+     ]
+    },
+    "D3 delayed crossing | colour single | blank": {
+     "closed": [
+      0.9981998692,
+      0.5046130936
+     ],
+     "brute": [
+      0.9981998692,
+      0.5046130936
+     ]
+    },
+    "D3 delayed crossing | colour single | reverse": {
+     "closed": [
+      0.9981998692,
+      0.5046130936
+     ],
+     "brute": [
+      0.9981998692,
+      0.5046130936
+     ]
+    }
+   }
+  },
+  "tetra_cut_added_after_prereg": {
+   "chart": "tetra_cut",
+   "faces": 3,
+   "seams": 5,
+   "areas": [
+    "1/2",
+    "1/2",
+    "1"
+   ],
+   "fock_levels_per_oscillator": 40,
+   "vacuum_residual_under_one_step": 9.543e-12,
+   "largest_deviation_closed_minus_brute": 3.109e-15,
+   "planted_sign_reversed_largest_deviation": 0.406791,
+   "planted_kappa_doubled_largest_deviation": 0.114278,
+   "joint_reader_lower_weak_single": {
+    "D2 prompt": {
+     "largest_departure_of_the_modulus_from_one": 0.0,
+     "largest_phase_difference_between_settings": 0.0
+    },
+    "D2 calendar": {
+     "largest_departure_of_the_modulus_from_one": 0.0,
+     "largest_phase_difference_between_settings": 0.0
+    },
+    "D3 delayed crossing": {
+     "largest_departure_of_the_modulus_from_one": 0.0,
+     "largest_phase_difference_between_settings": 0.0
+    }
+   },
+   "readings": {
+    "D2 prompt | lower weak single | forward": {
+     "closed": [
+      0.8380966221,
+      0.2339710769
+     ],
+     "brute": [
+      0.8380966221,
+      0.2339710769
+     ]
+    },
+    "D2 prompt | lower weak single | blank": {
+     "closed": [
+      0.9242487595,
+      0.4286298113
+     ],
+     "brute": [
+      0.9242487595,
+      0.4286298113
+     ]
+    },
+    "D2 prompt | lower weak single | reverse": {
+     "closed": [
+      0.9065300044,
+      0.640762457
+     ],
+     "brute": [
+      0.9065300044,
+      0.640762457
+     ]
+    },
+    "D2 calendar | lower weak single | forward": {
+     "closed": [
+      0.9574165014,
+      0.4779172801
+     ],
+     "brute": [
+      0.9574165014,
+      0.4779172801
+     ]
+    },
+    "D2 calendar | lower weak single | blank": {
+     "closed": [
+      0.9576799768,
+      0.5157016282
+     ],
+     "brute": [
+      0.9576799768,
+      0.5157016282
+     ]
+    },
+    "D2 calendar | lower weak single | reverse": {
+     "closed": [
+      0.9548276331,
+      0.5533790819
+     ],
+     "brute": [
+      0.9548276331,
+      0.5533790819
+     ]
+    },
+    "D3 delayed crossing | lower weak single | forward": {
+     "closed": [
+      0.9900110894,
+      0.4590709555
+     ],
+     "brute": [
+      0.9900110894,
+      0.4590709555
+     ]
+    },
+    "D3 delayed crossing | lower weak single | blank": {
+     "closed": [
+      0.9906849727,
+      0.4681517341
+     ],
+     "brute": [
+      0.9906849727,
+      0.4681517341
+     ]
+    },
+    "D3 delayed crossing | lower weak single | reverse": {
+     "closed": [
+      0.9911905874,
+      0.4772434343
+     ],
+     "brute": [
+      0.9911905874,
+      0.4772434343
+     ]
+    },
+    "D2 prompt | upper weak single | forward": {
+     "closed": [
+      1.0,
+      0.5
+     ],
+     "brute": [
+      1.0,
+      0.5
+     ]
+    },
+    "D2 prompt | upper weak single | blank": {
+     "closed": [
+      1.0,
+      0.5
+     ],
+     "brute": [
+      1.0,
+      0.5
+     ]
+    },
+    "D2 prompt | upper weak single | reverse": {
+     "closed": [
+      1.0,
+      0.5
+     ],
+     "brute": [
+      1.0,
+      0.5
+     ]
+    },
+    "D2 calendar | upper weak single | forward": {
+     "closed": [
+      1.0,
+      0.5
+     ],
+     "brute": [
+      1.0,
+      0.5
+     ]
+    },
+    "D2 calendar | upper weak single | blank": {
+     "closed": [
+      1.0,
+      0.5
+     ],
+     "brute": [
+      1.0,
+      0.5
+     ]
+    },
+    "D2 calendar | upper weak single | reverse": {
+     "closed": [
+      1.0,
+      0.5
+     ],
+     "brute": [
+      1.0,
+      0.5
+     ]
+    },
+    "D3 delayed crossing | upper weak single | forward": {
+     "closed": [
+      1.0,
+      0.5
+     ],
+     "brute": [
+      1.0,
+      0.5
+     ]
+    },
+    "D3 delayed crossing | upper weak single | blank": {
+     "closed": [
+      1.0,
+      0.5
+     ],
+     "brute": [
+      1.0,
+      0.5
+     ]
+    },
+    "D3 delayed crossing | upper weak single | reverse": {
+     "closed": [
+      1.0,
+      0.5
+     ],
+     "brute": [
+      1.0,
+      0.5
+     ]
+    },
+    "D2 prompt | colour single | forward": {
+     "closed": [
+      0.9796261637,
+      0.6083734173
+     ],
+     "brute": [
+      0.9796261637,
+      0.6083734173
+     ]
+    },
+    "D2 prompt | colour single | blank": {
+     "closed": [
+      0.9909588258,
+      0.5273035862
+     ],
+     "brute": [
+      0.9909588258,
+      0.5273035862
+     ]
+    },
+    "D2 prompt | colour single | reverse": {
+     "closed": [
+      0.9886852824,
+      0.4454770762
+     ],
+     "brute": [
+      0.9886852824,
+      0.4454770762
+     ]
+    },
+    "D2 calendar | colour single | forward": {
+     "closed": [
+      0.9949968946,
+      0.5120359033
+     ],
+     "brute": [
+      0.9949968946,
+      0.5120359033
+     ]
+    },
+    "D2 calendar | colour single | blank": {
+     "closed": [
+      0.9951406639,
+      0.4984151822
+     ],
+     "brute": [
+      0.9951406639,
+      0.4984151822
+     ]
+    },
+    "D2 calendar | colour single | reverse": {
+     "closed": [
+      0.9949097056,
+      0.4847956605
+     ],
+     "brute": [
+      0.9949097056,
+      0.4847956605
+     ]
+    },
+    "D3 delayed crossing | colour single | forward": {
+     "closed": [
+      0.9990514766,
+      0.4953790209
+     ],
+     "brute": [
+      0.9990514766,
+      0.4953790209
+     ]
+    },
+    "D3 delayed crossing | colour single | blank": {
+     "closed": [
+      0.9990134444,
+      0.4922985639
+     ],
+     "brute": [
+      0.9990134444,
+      0.4922985639
+     ]
+    },
+    "D3 delayed crossing | colour single | reverse": {
+     "closed": [
+      0.9989563978,
+      0.4892184003
+     ],
+     "brute": [
+      0.9989563978,
+      0.4892184003
+     ]
+    }
+   }
+  }
+ },
+ "registered_lift_equals_premise_receipt": {
+  "D2 calendar": true,
+  "D3 delayed crossing": true
+ },
+ "exchange_action_difference_on_record": "-E*h*q",
+ "criteria": {
+  "A1_dependence": true,
+  "A2_coefficient": true,
+  "A3_zero_charge_null": true,
+  "A3_charge_ratio": true,
+  "A4_electric_part": true,
+  "A5_reversal": true,
+  "A6_second_method": true,
+  "K2_gradient": true,
+  "K3_registered_lift_equal_at_three_settings": true,
+  "K4_action_unit": true,
+  "K5_planted_wrong_forms_resolved": true,
+  "K6_joint_reader_blind": true,
+  "pass": true
+ },
+ "summary": {
+  "carriers": {
+   "one cell, face (0, 1, 7)": {
+    "quadrature_forward_minus_reverse_D2_prompt": -0.3817302169,
+    "kappa_phase_difference_forward_D2_prompt": "9",
+    "kappa_phase_difference_forward_D2_calendar": "2749/243",
+    "kappa_phase_difference_forward_D2_calendar_as_float": 11.3127572016
+   },
+   "Level 1 sphere, route (1, 18, 28, 66, 25)": {
+    "quadrature_forward_minus_reverse_D2_prompt": 0.5539696876,
+    "kappa_phase_difference_forward_D2_prompt": "-15",
+    "kappa_phase_difference_forward_D2_calendar": "2822688471042579972667/1602214919555665694400",
+    "kappa_phase_difference_forward_D2_calendar_as_float": 1.7617414721
+   }
+  },
+  "zero_charge_lines": 18,
+  "second_method_comparisons_per_chart": 27
+ }
+}
