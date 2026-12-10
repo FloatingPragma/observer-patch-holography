@@ -1,0 +1,3381 @@
+{
+ "schema": "oph.row14.placement-selection.v1",
+ "release": "20261203-electric-seams-v1",
+ "inputs_sha256": {
+  "release_manifest": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "chamber": "c42bc001873a865d964048336c51c8ece1d0c9e4643555ef655bc2333dc86a8c",
+  "tagged_composites": "918cc601b333f6f44738d0f2bd23b674828c5a0564ad963e88d7e436146d87f0",
+  "native_columns": "e99cae00df62186567ee5f9aaa68f2533af92a73b63f3828a36c913aeafd8109",
+  "filed_profile": "bfc711e0f48677c4f8c079ff4a2cde1b9e96b06c2e0b47e257714816bb379bbe"
+ },
+ "preregistration_sha256": "b32189fd8d5b903f67381e4e0196062d40cd5b1326c54a6fc0b89d044987edb4",
+ "owners_stationary_home_donor": [48006007, 48006002, 48006004],
+ "chamber_seams": 92,
+ "occupied_home_ports": [0, 1, 4, 5, 7, 9, 10, 11],
+ "energy": {
+  "quantity": "exact mean of H = sum over seams of kappa (n_a - n_b)^2 + (I - S^E)/2 in a three-pair singlet state",
+  "function": "binding_bridge.moments(binding_occupations.registered_source(pairs, weak), edges, exchange, kappa)[0]",
+  "placement_energy": "least mean over the 15 matchings of the six colour ports",
+  "meter": "commissioned beside the registered services; coupling 8 chosen"
+ },
+ "filed_class": {
+  "pairs": [[0, 1], [5, 9], [7, 10]],
+  "lower_weak_ports": [4, 11],
+  "mean": "187/2",
+  "load_centres": [0, 5],
+  "contact_centres": [6],
+  "readings": {
+   "0": {
+    "shell_thirds": [1, 1, -2, 0],
+    "second_moment_e_range_squared": "-7/3",
+    "moment_sign": "negative",
+    "enclosed_thirds_to_range_0_1_2": [1, 2, 0],
+    "inner_charge_sign": "positive"
+   },
+   "5": {
+    "shell_thirds": [1, -3, 2, 0],
+    "second_moment_e_range_squared": "5/3",
+    "moment_sign": "positive",
+    "enclosed_thirds_to_range_0_1_2": [1, -2, 0],
+    "inner_charge_sign": "indefinite"
+   },
+   "6": {
+    "shell_thirds": [0, 2, -3, 1],
+    "second_moment_e_range_squared": "-1/3",
+    "moment_sign": "negative",
+    "enclosed_thirds_to_range_0_1_2": [0, 2, -1],
+    "inner_charge_sign": "positive"
+   }
+  },
+  "equals_filed_result_at_both_stations": true
+ },
+ "sign_count_of_the_averaged_load_moment_over_28_placements": {
+  "negative": 14,
+  "positive": 14
+ },
+ "readings_by_placement_and_centre": [
+  {
+   "lower_weak_ports": [0, 1],
+   "averaged_load_moment_e_range_squared": "7/3",
+   "centres": {
+    "0": {
+     "shell_thirds": [-3, 1, 2, 0],
+     "second_moment_e_range_squared": "3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [-3, -2, 0],
+     "inner_charge_sign": "negative"
+    },
+    "3": {
+     "shell_thirds": [0, 2, 1, -3],
+     "second_moment_e_range_squared": "-7",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [0, 2, 3],
+     "inner_charge_sign": "positive"
+    },
+    "5": {
+     "shell_thirds": [1, -3, 2, 0],
+     "second_moment_e_range_squared": "5/3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [1, -2, 0],
+     "inner_charge_sign": "indefinite"
+    }
+   }
+  },
+  {
+   "lower_weak_ports": [0, 4],
+   "averaged_load_moment_e_range_squared": "1/3",
+   "centres": {
+    "0": {
+     "shell_thirds": [-3, 5, -2, 0],
+     "second_moment_e_range_squared": "-1",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [-3, 2, 0],
+     "inner_charge_sign": "negative"
+    },
+    "3": {
+     "shell_thirds": [0, -2, 5, -3],
+     "second_moment_e_range_squared": "-3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [0, -2, 3],
+     "inner_charge_sign": "indefinite"
+    },
+    "5": {
+     "shell_thirds": [1, -3, 2, 0],
+     "second_moment_e_range_squared": "5/3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [1, -2, 0],
+     "inner_charge_sign": "indefinite"
+    },
+    "6": {
+     "shell_thirds": [0, 2, -3, 1],
+     "second_moment_e_range_squared": "-1/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [0, 2, -1],
+     "inner_charge_sign": "positive"
+    }
+   }
+  },
+  {
+   "lower_weak_ports": [0, 5],
+   "averaged_load_moment_e_range_squared": "3",
+   "centres": {
+    "0": {
+     "shell_thirds": [-3, 1, 2, 0],
+     "second_moment_e_range_squared": "3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [-3, -2, 0],
+     "inner_charge_sign": "negative"
+    },
+    "3": {
+     "shell_thirds": [0, 2, 1, -3],
+     "second_moment_e_range_squared": "-7",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [0, 2, 3],
+     "inner_charge_sign": "positive"
+    },
+    "5": {
+     "shell_thirds": [-3, 1, 2, 0],
+     "second_moment_e_range_squared": "3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [-3, -2, 0],
+     "inner_charge_sign": "negative"
+    },
+    "6": {
+     "shell_thirds": [0, 2, 1, -3],
+     "second_moment_e_range_squared": "-7",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [0, 2, 3],
+     "inner_charge_sign": "positive"
+    }
+   }
+  },
+  {
+   "lower_weak_ports": [0, 7],
+   "averaged_load_moment_e_range_squared": "1/3",
+   "centres": {
+    "0": {
+     "shell_thirds": [-3, 1, 2, 0],
+     "second_moment_e_range_squared": "3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [-3, -2, 0],
+     "inner_charge_sign": "negative"
+    },
+    "3": {
+     "shell_thirds": [0, 2, 1, -3],
+     "second_moment_e_range_squared": "-7",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [0, 2, 3],
+     "inner_charge_sign": "positive"
+    },
+    "5": {
+     "shell_thirds": [1, 1, -2, 0],
+     "second_moment_e_range_squared": "-7/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [1, 2, 0],
+     "inner_charge_sign": "positive"
+    }
+   }
+  },
+  {
+   "lower_weak_ports": [0, 9],
+   "averaged_load_moment_e_range_squared": "1/3",
+   "centres": {
+    "0": {
+     "shell_thirds": [-3, 5, -2, 0],
+     "second_moment_e_range_squared": "-1",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [-3, 2, 0],
+     "inner_charge_sign": "negative"
+    },
+    "3": {
+     "shell_thirds": [0, -2, 5, -3],
+     "second_moment_e_range_squared": "-3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [0, -2, 3],
+     "inner_charge_sign": "indefinite"
+    },
+    "5": {
+     "shell_thirds": [1, -3, 2, 0],
+     "second_moment_e_range_squared": "5/3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [1, -2, 0],
+     "inner_charge_sign": "indefinite"
+    },
+    "6": {
+     "shell_thirds": [0, 2, -3, 1],
+     "second_moment_e_range_squared": "-1/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [0, 2, -1],
+     "inner_charge_sign": "positive"
+    }
+   }
+  },
+  {
+   "lower_weak_ports": [0, 10],
+   "averaged_load_moment_e_range_squared": "1/3",
+   "centres": {
+    "0": {
+     "shell_thirds": [-3, 1, 2, 0],
+     "second_moment_e_range_squared": "3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [-3, -2, 0],
+     "inner_charge_sign": "negative"
+    },
+    "3": {
+     "shell_thirds": [0, 2, 1, -3],
+     "second_moment_e_range_squared": "-7",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [0, 2, 3],
+     "inner_charge_sign": "positive"
+    },
+    "5": {
+     "shell_thirds": [1, 1, -2, 0],
+     "second_moment_e_range_squared": "-7/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [1, 2, 0],
+     "inner_charge_sign": "positive"
+    }
+   }
+  },
+  {
+   "lower_weak_ports": [0, 11],
+   "averaged_load_moment_e_range_squared": "7/3",
+   "centres": {
+    "0": {
+     "shell_thirds": [-3, 1, 2, 0],
+     "second_moment_e_range_squared": "3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [-3, -2, 0],
+     "inner_charge_sign": "negative"
+    },
+    "3": {
+     "shell_thirds": [0, 2, 1, -3],
+     "second_moment_e_range_squared": "-7",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [0, 2, 3],
+     "inner_charge_sign": "positive"
+    },
+    "5": {
+     "shell_thirds": [1, -3, 2, 0],
+     "second_moment_e_range_squared": "5/3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [1, -2, 0],
+     "inner_charge_sign": "indefinite"
+    }
+   }
+  },
+  {
+   "lower_weak_ports": [1, 4],
+   "averaged_load_moment_e_range_squared": "-1/3",
+   "centres": {
+    "0": {
+     "shell_thirds": [1, 1, -2, 0],
+     "second_moment_e_range_squared": "-7/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [1, 2, 0],
+     "inner_charge_sign": "positive"
+    },
+    "3": {
+     "shell_thirds": [0, -2, 1, 1],
+     "second_moment_e_range_squared": "11/3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [0, -2, -1],
+     "inner_charge_sign": "negative"
+    },
+    "5": {
+     "shell_thirds": [1, -3, 2, 0],
+     "second_moment_e_range_squared": "5/3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [1, -2, 0],
+     "inner_charge_sign": "indefinite"
+    },
+    "6": {
+     "shell_thirds": [0, 2, -3, 1],
+     "second_moment_e_range_squared": "-1/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [0, 2, -1],
+     "inner_charge_sign": "positive"
+    }
+   }
+  },
+  {
+   "lower_weak_ports": [1, 5],
+   "averaged_load_moment_e_range_squared": "7/3",
+   "centres": {
+    "0": {
+     "shell_thirds": [1, -3, 2, 0],
+     "second_moment_e_range_squared": "5/3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [1, -2, 0],
+     "inner_charge_sign": "indefinite"
+    },
+    "5": {
+     "shell_thirds": [-3, 1, 2, 0],
+     "second_moment_e_range_squared": "3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [-3, -2, 0],
+     "inner_charge_sign": "negative"
+    },
+    "6": {
+     "shell_thirds": [0, 2, 1, -3],
+     "second_moment_e_range_squared": "-7",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [0, 2, 3],
+     "inner_charge_sign": "positive"
+    }
+   }
+  },
+  {
+   "lower_weak_ports": [1, 7],
+   "averaged_load_moment_e_range_squared": "-1/3",
+   "centres": {
+    "0": {
+     "shell_thirds": [1, -3, 2, 0],
+     "second_moment_e_range_squared": "5/3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [1, -2, 0],
+     "inner_charge_sign": "indefinite"
+    },
+    "3": {
+     "shell_thirds": [0, 2, -3, 1],
+     "second_moment_e_range_squared": "-1/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [0, 2, -1],
+     "inner_charge_sign": "positive"
+    },
+    "5": {
+     "shell_thirds": [1, 1, -2, 0],
+     "second_moment_e_range_squared": "-7/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [1, 2, 0],
+     "inner_charge_sign": "positive"
+    }
+   }
+  },
+  {
+   "lower_weak_ports": [1, 9],
+   "averaged_load_moment_e_range_squared": "-1/3",
+   "centres": {
+    "0": {
+     "shell_thirds": [1, 1, -2, 0],
+     "second_moment_e_range_squared": "-7/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [1, 2, 0],
+     "inner_charge_sign": "positive"
+    },
+    "5": {
+     "shell_thirds": [1, -3, 2, 0],
+     "second_moment_e_range_squared": "5/3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [1, -2, 0],
+     "inner_charge_sign": "indefinite"
+    },
+    "6": {
+     "shell_thirds": [0, 2, -3, 1],
+     "second_moment_e_range_squared": "-1/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [0, 2, -1],
+     "inner_charge_sign": "positive"
+    }
+   }
+  },
+  {
+   "lower_weak_ports": [1, 10],
+   "averaged_load_moment_e_range_squared": "-1/3",
+   "centres": {
+    "0": {
+     "shell_thirds": [1, -3, 2, 0],
+     "second_moment_e_range_squared": "5/3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [1, -2, 0],
+     "inner_charge_sign": "indefinite"
+    },
+    "3": {
+     "shell_thirds": [0, 2, -3, 1],
+     "second_moment_e_range_squared": "-1/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [0, 2, -1],
+     "inner_charge_sign": "positive"
+    },
+    "5": {
+     "shell_thirds": [1, 1, -2, 0],
+     "second_moment_e_range_squared": "-7/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [1, 2, 0],
+     "inner_charge_sign": "positive"
+    },
+    "6": {
+     "shell_thirds": [0, -2, 1, 1],
+     "second_moment_e_range_squared": "11/3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [0, -2, -1],
+     "inner_charge_sign": "negative"
+    }
+   }
+  },
+  {
+   "lower_weak_ports": [1, 11],
+   "averaged_load_moment_e_range_squared": "5/3",
+   "centres": {
+    "0": {
+     "shell_thirds": [1, -3, 2, 0],
+     "second_moment_e_range_squared": "5/3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [1, -2, 0],
+     "inner_charge_sign": "indefinite"
+    },
+    "3": {
+     "shell_thirds": [0, 2, -3, 1],
+     "second_moment_e_range_squared": "-1/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [0, 2, -1],
+     "inner_charge_sign": "positive"
+    },
+    "5": {
+     "shell_thirds": [1, -3, 2, 0],
+     "second_moment_e_range_squared": "5/3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [1, -2, 0],
+     "inner_charge_sign": "indefinite"
+    },
+    "6": {
+     "shell_thirds": [0, 2, -3, 1],
+     "second_moment_e_range_squared": "-1/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [0, 2, -1],
+     "inner_charge_sign": "positive"
+    }
+   }
+  },
+  {
+   "lower_weak_ports": [4, 5],
+   "averaged_load_moment_e_range_squared": "1/3",
+   "centres": {
+    "0": {
+     "shell_thirds": [1, 1, -2, 0],
+     "second_moment_e_range_squared": "-7/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [1, 2, 0],
+     "inner_charge_sign": "positive"
+    },
+    "5": {
+     "shell_thirds": [-3, 1, 2, 0],
+     "second_moment_e_range_squared": "3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [-3, -2, 0],
+     "inner_charge_sign": "negative"
+    },
+    "6": {
+     "shell_thirds": [0, 2, 1, -3],
+     "second_moment_e_range_squared": "-7",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [0, 2, 3],
+     "inner_charge_sign": "positive"
+    }
+   }
+  },
+  {
+   "lower_weak_ports": [4, 7],
+   "averaged_load_moment_e_range_squared": "-7/3",
+   "centres": {
+    "0": {
+     "shell_thirds": [1, 1, -2, 0],
+     "second_moment_e_range_squared": "-7/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [1, 2, 0],
+     "inner_charge_sign": "positive"
+    },
+    "3": {
+     "shell_thirds": [0, -2, 1, 1],
+     "second_moment_e_range_squared": "11/3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [0, -2, -1],
+     "inner_charge_sign": "negative"
+    },
+    "5": {
+     "shell_thirds": [1, 1, -2, 0],
+     "second_moment_e_range_squared": "-7/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [1, 2, 0],
+     "inner_charge_sign": "positive"
+    },
+    "6": {
+     "shell_thirds": [0, -2, 1, 1],
+     "second_moment_e_range_squared": "11/3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [0, -2, -1],
+     "inner_charge_sign": "negative"
+    }
+   }
+  },
+  {
+   "lower_weak_ports": [4, 9],
+   "averaged_load_moment_e_range_squared": "-7/3",
+   "centres": {
+    "0": {
+     "shell_thirds": [1, 5, -6, 0],
+     "second_moment_e_range_squared": "-19/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [1, 6, 0],
+     "inner_charge_sign": "positive"
+    },
+    "5": {
+     "shell_thirds": [1, -3, 2, 0],
+     "second_moment_e_range_squared": "5/3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [1, -2, 0],
+     "inner_charge_sign": "indefinite"
+    },
+    "6": {
+     "shell_thirds": [0, 2, -3, 1],
+     "second_moment_e_range_squared": "-1/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [0, 2, -1],
+     "inner_charge_sign": "positive"
+    }
+   }
+  },
+  {
+   "lower_weak_ports": [4, 10],
+   "averaged_load_moment_e_range_squared": "-7/3",
+   "centres": {
+    "0": {
+     "shell_thirds": [1, 1, -2, 0],
+     "second_moment_e_range_squared": "-7/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [1, 2, 0],
+     "inner_charge_sign": "positive"
+    },
+    "3": {
+     "shell_thirds": [0, -2, 1, 1],
+     "second_moment_e_range_squared": "11/3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [0, -2, -1],
+     "inner_charge_sign": "negative"
+    },
+    "5": {
+     "shell_thirds": [1, 1, -2, 0],
+     "second_moment_e_range_squared": "-7/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [1, 2, 0],
+     "inner_charge_sign": "positive"
+    },
+    "6": {
+     "shell_thirds": [0, -2, 1, 1],
+     "second_moment_e_range_squared": "11/3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [0, -2, -1],
+     "inner_charge_sign": "negative"
+    }
+   }
+  },
+  {
+   "lower_weak_ports": [4, 11],
+   "averaged_load_moment_e_range_squared": "-1/3",
+   "centres": {
+    "0": {
+     "shell_thirds": [1, 1, -2, 0],
+     "second_moment_e_range_squared": "-7/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [1, 2, 0],
+     "inner_charge_sign": "positive"
+    },
+    "5": {
+     "shell_thirds": [1, -3, 2, 0],
+     "second_moment_e_range_squared": "5/3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [1, -2, 0],
+     "inner_charge_sign": "indefinite"
+    },
+    "6": {
+     "shell_thirds": [0, 2, -3, 1],
+     "second_moment_e_range_squared": "-1/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [0, 2, -1],
+     "inner_charge_sign": "positive"
+    }
+   }
+  },
+  {
+   "lower_weak_ports": [5, 7],
+   "averaged_load_moment_e_range_squared": "1/3",
+   "centres": {
+    "0": {
+     "shell_thirds": [1, -3, 2, 0],
+     "second_moment_e_range_squared": "5/3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [1, -2, 0],
+     "inner_charge_sign": "indefinite"
+    },
+    "3": {
+     "shell_thirds": [0, 2, -3, 1],
+     "second_moment_e_range_squared": "-1/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [0, 2, -1],
+     "inner_charge_sign": "positive"
+    },
+    "5": {
+     "shell_thirds": [-3, 5, -2, 0],
+     "second_moment_e_range_squared": "-1",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [-3, 2, 0],
+     "inner_charge_sign": "negative"
+    },
+    "6": {
+     "shell_thirds": [0, -2, 5, -3],
+     "second_moment_e_range_squared": "-3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [0, -2, 3],
+     "inner_charge_sign": "indefinite"
+    }
+   }
+  },
+  {
+   "lower_weak_ports": [5, 9],
+   "averaged_load_moment_e_range_squared": "1/3",
+   "centres": {
+    "0": {
+     "shell_thirds": [1, 1, -2, 0],
+     "second_moment_e_range_squared": "-7/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [1, 2, 0],
+     "inner_charge_sign": "positive"
+    },
+    "5": {
+     "shell_thirds": [-3, 1, 2, 0],
+     "second_moment_e_range_squared": "3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [-3, -2, 0],
+     "inner_charge_sign": "negative"
+    },
+    "6": {
+     "shell_thirds": [0, 2, 1, -3],
+     "second_moment_e_range_squared": "-7",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [0, 2, 3],
+     "inner_charge_sign": "positive"
+    }
+   }
+  },
+  {
+   "lower_weak_ports": [5, 10],
+   "averaged_load_moment_e_range_squared": "1/3",
+   "centres": {
+    "0": {
+     "shell_thirds": [1, -3, 2, 0],
+     "second_moment_e_range_squared": "5/3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [1, -2, 0],
+     "inner_charge_sign": "indefinite"
+    },
+    "3": {
+     "shell_thirds": [0, 2, -3, 1],
+     "second_moment_e_range_squared": "-1/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [0, 2, -1],
+     "inner_charge_sign": "positive"
+    },
+    "5": {
+     "shell_thirds": [-3, 5, -2, 0],
+     "second_moment_e_range_squared": "-1",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [-3, 2, 0],
+     "inner_charge_sign": "negative"
+    },
+    "6": {
+     "shell_thirds": [0, -2, 5, -3],
+     "second_moment_e_range_squared": "-3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [0, -2, 3],
+     "inner_charge_sign": "indefinite"
+    }
+   }
+  },
+  {
+   "lower_weak_ports": [5, 11],
+   "averaged_load_moment_e_range_squared": "7/3",
+   "centres": {
+    "0": {
+     "shell_thirds": [1, -3, 2, 0],
+     "second_moment_e_range_squared": "5/3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [1, -2, 0],
+     "inner_charge_sign": "indefinite"
+    },
+    "5": {
+     "shell_thirds": [-3, 1, 2, 0],
+     "second_moment_e_range_squared": "3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [-3, -2, 0],
+     "inner_charge_sign": "negative"
+    },
+    "6": {
+     "shell_thirds": [0, 2, 1, -3],
+     "second_moment_e_range_squared": "-7",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [0, 2, 3],
+     "inner_charge_sign": "positive"
+    }
+   }
+  },
+  {
+   "lower_weak_ports": [7, 9],
+   "averaged_load_moment_e_range_squared": "-7/3",
+   "centres": {
+    "0": {
+     "shell_thirds": [1, 1, -2, 0],
+     "second_moment_e_range_squared": "-7/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [1, 2, 0],
+     "inner_charge_sign": "positive"
+    },
+    "3": {
+     "shell_thirds": [0, -2, 1, 1],
+     "second_moment_e_range_squared": "11/3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [0, -2, -1],
+     "inner_charge_sign": "negative"
+    },
+    "5": {
+     "shell_thirds": [1, 1, -2, 0],
+     "second_moment_e_range_squared": "-7/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [1, 2, 0],
+     "inner_charge_sign": "positive"
+    },
+    "6": {
+     "shell_thirds": [0, -2, 1, 1],
+     "second_moment_e_range_squared": "11/3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [0, -2, -1],
+     "inner_charge_sign": "negative"
+    }
+   }
+  },
+  {
+   "lower_weak_ports": [7, 10],
+   "averaged_load_moment_e_range_squared": "-7/3",
+   "centres": {
+    "0": {
+     "shell_thirds": [1, -3, 2, 0],
+     "second_moment_e_range_squared": "5/3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [1, -2, 0],
+     "inner_charge_sign": "indefinite"
+    },
+    "3": {
+     "shell_thirds": [0, 2, -3, 1],
+     "second_moment_e_range_squared": "-1/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [0, 2, -1],
+     "inner_charge_sign": "positive"
+    },
+    "5": {
+     "shell_thirds": [1, 5, -6, 0],
+     "second_moment_e_range_squared": "-19/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [1, 6, 0],
+     "inner_charge_sign": "positive"
+    }
+   }
+  },
+  {
+   "lower_weak_ports": [7, 11],
+   "averaged_load_moment_e_range_squared": "-1/3",
+   "centres": {
+    "0": {
+     "shell_thirds": [1, -3, 2, 0],
+     "second_moment_e_range_squared": "5/3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [1, -2, 0],
+     "inner_charge_sign": "indefinite"
+    },
+    "3": {
+     "shell_thirds": [0, 2, -3, 1],
+     "second_moment_e_range_squared": "-1/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [0, 2, -1],
+     "inner_charge_sign": "positive"
+    },
+    "5": {
+     "shell_thirds": [1, 1, -2, 0],
+     "second_moment_e_range_squared": "-7/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [1, 2, 0],
+     "inner_charge_sign": "positive"
+    },
+    "6": {
+     "shell_thirds": [0, -2, 1, 1],
+     "second_moment_e_range_squared": "11/3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [0, -2, -1],
+     "inner_charge_sign": "negative"
+    }
+   }
+  },
+  {
+   "lower_weak_ports": [9, 10],
+   "averaged_load_moment_e_range_squared": "-7/3",
+   "centres": {
+    "0": {
+     "shell_thirds": [1, 1, -2, 0],
+     "second_moment_e_range_squared": "-7/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [1, 2, 0],
+     "inner_charge_sign": "positive"
+    },
+    "3": {
+     "shell_thirds": [0, -2, 1, 1],
+     "second_moment_e_range_squared": "11/3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [0, -2, -1],
+     "inner_charge_sign": "negative"
+    },
+    "5": {
+     "shell_thirds": [1, 1, -2, 0],
+     "second_moment_e_range_squared": "-7/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [1, 2, 0],
+     "inner_charge_sign": "positive"
+    },
+    "6": {
+     "shell_thirds": [0, -2, 1, 1],
+     "second_moment_e_range_squared": "11/3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [0, -2, -1],
+     "inner_charge_sign": "negative"
+    }
+   }
+  },
+  {
+   "lower_weak_ports": [9, 11],
+   "averaged_load_moment_e_range_squared": "-1/3",
+   "centres": {
+    "0": {
+     "shell_thirds": [1, 1, -2, 0],
+     "second_moment_e_range_squared": "-7/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [1, 2, 0],
+     "inner_charge_sign": "positive"
+    },
+    "3": {
+     "shell_thirds": [0, -2, 1, 1],
+     "second_moment_e_range_squared": "11/3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [0, -2, -1],
+     "inner_charge_sign": "negative"
+    },
+    "5": {
+     "shell_thirds": [1, -3, 2, 0],
+     "second_moment_e_range_squared": "5/3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [1, -2, 0],
+     "inner_charge_sign": "indefinite"
+    },
+    "6": {
+     "shell_thirds": [0, 2, -3, 1],
+     "second_moment_e_range_squared": "-1/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [0, 2, -1],
+     "inner_charge_sign": "positive"
+    }
+   }
+  },
+  {
+   "lower_weak_ports": [10, 11],
+   "averaged_load_moment_e_range_squared": "-1/3",
+   "centres": {
+    "0": {
+     "shell_thirds": [1, -3, 2, 0],
+     "second_moment_e_range_squared": "5/3",
+     "moment_sign": "positive",
+     "enclosed_thirds_to_range_0_1_2": [1, -2, 0],
+     "inner_charge_sign": "indefinite"
+    },
+    "3": {
+     "shell_thirds": [0, 2, -3, 1],
+     "second_moment_e_range_squared": "-1/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [0, 2, -1],
+     "inner_charge_sign": "positive"
+    },
+    "5": {
+     "shell_thirds": [1, 1, -2, 0],
+     "second_moment_e_range_squared": "-7/3",
+     "moment_sign": "negative",
+     "enclosed_thirds_to_range_0_1_2": [1, 2, 0],
+     "inner_charge_sign": "positive"
+    }
+   }
+  }
+ ],
+ "verdict": "fail",
+ "couplings": {
+  "0": {
+   "class_energy_levels": {
+    "12": 20,
+    "25/2": 108,
+    "13": 141,
+    "27/2": 124,
+    "14": 27
+   },
+   "placement_energy_levels": {
+    "12": [[0, 1], [0, 5], [0, 7], [0, 10], [0, 11], [1, 5], [1, 7], [1, 9], [4, 5], [4, 11], [5, 9], [5, 11], [10, 11]],
+    "25/2": [[0, 4], [0, 9], [1, 4], [1, 10], [1, 11], [4, 7], [4, 9], [4, 10], [5, 7], [5, 10], [7, 9], [7, 10], [7, 11], [9, 10], [9, 11]]
+   },
+   "minimizing_set": [[0, 1], [0, 5], [0, 7], [0, 10], [0, 11], [1, 5], [1, 7], [1, 9], [4, 5], [4, 11], [5, 9], [5, 11], [10, 11]],
+   "gap_to_next_level": "1/2",
+   "moment_signs": ["negative", "positive"],
+   "inner_charge_signs": ["indefinite", "negative", "positive"],
+   "placements_meeting_the_sign_condition_alone": 1,
+   "sign_condition": false,
+   "verdict": "fail",
+   "fail_reasons": ["the minimizing set contains both signs", "a placement of the minimizing set changes sign between centres", "a placement of the minimizing set reads an indefinite inner charge"],
+   "placements_meeting_the_sign_condition_alone_of_28": 5,
+   "by_rule_on_the_minimizing_set": {
+    "load_centre_0": {
+     "moment_sign_counts": {
+      "negative": 4,
+      "positive": 9
+     },
+     "inner_charge_sign_counts": {
+      "indefinite": 4,
+      "negative": 5,
+      "positive": 4
+     }
+    },
+    "load_centre_5": {
+     "moment_sign_counts": {
+      "negative": 4,
+      "positive": 9
+     },
+     "inner_charge_sign_counts": {
+      "indefinite": 4,
+      "negative": 5,
+      "positive": 4
+     }
+    },
+    "load_rule_averaged_over_tied_centres": {
+     "moment_sign_counts": {
+      "negative": 4,
+      "positive": 9
+     }
+    },
+    "contact_energy_rule": {
+     "moment_sign_counts_over_placement_and_centre": {
+      "negative": 8,
+      "positive": 6
+     },
+     "inner_charge_sign_counts_over_placement_and_centre": {
+      "indefinite": 4,
+      "negative": 2,
+      "positive": 8
+     },
+     "placements_with_negative_moment_and_positive_inner_charge_at_every_centre": 8,
+     "placements_with_positive_moment_and_negative_inner_charge_at_every_centre": 1,
+     "placements": 13
+    }
+   },
+   "by_rule_on_all_28_placements": {
+    "load_centre_0": {
+     "moment_sign_counts": {
+      "negative": 13,
+      "positive": 15
+     },
+     "inner_charge_sign_counts": {
+      "indefinite": 10,
+      "negative": 7,
+      "positive": 11
+     }
+    },
+    "load_centre_5": {
+     "moment_sign_counts": {
+      "negative": 13,
+      "positive": 15
+     },
+     "inner_charge_sign_counts": {
+      "indefinite": 10,
+      "negative": 7,
+      "positive": 11
+     }
+    },
+    "load_rule_averaged_over_tied_centres": {
+     "moment_sign_counts": {
+      "negative": 14,
+      "positive": 14
+     }
+    },
+    "contact_energy_rule": {
+     "moment_sign_counts_over_placement_and_centre": {
+      "negative": 26,
+      "positive": 16
+     },
+     "inner_charge_sign_counts_over_placement_and_centre": {
+      "indefinite": 14,
+      "negative": 6,
+      "positive": 22
+     },
+     "placements_with_negative_moment_and_positive_inner_charge_at_every_centre": 14,
+     "placements_with_positive_moment_and_negative_inner_charge_at_every_centre": 1,
+     "placements": 28
+    }
+   },
+   "placements": [
+    {
+     "lower_weak_ports": [0, 1],
+     "energy": "12",
+     "minimizing_matchings": [[[4, 7], [5, 10], [9, 11]], [[4, 10], [5, 7], [9, 11]]],
+     "contact_centres_by_matching": [[5], [5]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 4],
+     "energy": "25/2",
+     "minimizing_matchings": [[[1, 10], [5, 7], [9, 11]], [[1, 11], [5, 7], [9, 10]], [[1, 11], [5, 10], [7, 9]]],
+     "contact_centres_by_matching": [[0, 5], [0, 5], [0, 5]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 5],
+     "energy": "12",
+     "minimizing_matchings": [[[1, 4], [7, 11], [9, 10]], [[1, 10], [4, 7], [9, 11]], [[1, 11], [4, 7], [9, 10]], [[1, 11], [4, 10], [7, 9]]],
+     "contact_centres_by_matching": [[0, 5], [0, 5], [0, 5], [0, 5]],
+     "sign_condition_alone": true
+    },
+    {
+     "lower_weak_ports": [0, 7],
+     "energy": "12",
+     "minimizing_matchings": [[[1, 4], [5, 10], [9, 11]]],
+     "contact_centres_by_matching": [[5]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 9],
+     "energy": "25/2",
+     "minimizing_matchings": [[[1, 4], [5, 10], [7, 11]], [[1, 11], [4, 7], [5, 10]], [[1, 11], [4, 10], [5, 7]]],
+     "contact_centres_by_matching": [[0, 5], [0, 5], [0, 5]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 10],
+     "energy": "12",
+     "minimizing_matchings": [[[1, 4], [5, 7], [9, 11]]],
+     "contact_centres_by_matching": [[5]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 11],
+     "energy": "12",
+     "minimizing_matchings": [[[1, 4], [5, 7], [9, 10]], [[1, 4], [5, 10], [7, 9]]],
+     "contact_centres_by_matching": [[5], [5]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 4],
+     "energy": "25/2",
+     "minimizing_matchings": [[[0, 9], [5, 10], [7, 11]]],
+     "contact_centres_by_matching": [[0, 5]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 5],
+     "energy": "12",
+     "minimizing_matchings": [[[0, 4], [7, 11], [9, 10]], [[0, 9], [4, 10], [7, 11]]],
+     "contact_centres_by_matching": [[0], [0]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 7],
+     "energy": "12",
+     "minimizing_matchings": [[[0, 4], [5, 10], [9, 11]]],
+     "contact_centres_by_matching": [[5]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 9],
+     "energy": "12",
+     "minimizing_matchings": [[[0, 4], [5, 10], [7, 11]]],
+     "contact_centres_by_matching": [[0]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 10],
+     "energy": "25/2",
+     "minimizing_matchings": [[[0, 4], [5, 7], [9, 11]]],
+     "contact_centres_by_matching": [[0, 5]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 11],
+     "energy": "25/2",
+     "minimizing_matchings": [[[0, 4], [5, 7], [9, 10]], [[0, 4], [5, 10], [7, 9]], [[0, 9], [4, 7], [5, 10]], [[0, 9], [4, 10], [5, 7]]],
+     "contact_centres_by_matching": [[0, 5], [0, 5], [0, 5], [0, 5]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [4, 5],
+     "energy": "12",
+     "minimizing_matchings": [[[0, 9], [1, 10], [7, 11]]],
+     "contact_centres_by_matching": [[0]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [4, 7],
+     "energy": "25/2",
+     "minimizing_matchings": [[[0, 9], [1, 11], [5, 10]]],
+     "contact_centres_by_matching": [[0, 5]],
+     "sign_condition_alone": true
+    },
+    {
+     "lower_weak_ports": [4, 9],
+     "energy": "25/2",
+     "minimizing_matchings": [[[0, 1], [5, 10], [7, 11]], [[0, 5], [1, 10], [7, 11]], [[0, 7], [1, 11], [5, 10]], [[0, 10], [1, 11], [5, 7]], [[0, 11], [1, 10], [5, 7]]],
+     "contact_centres_by_matching": [[0], [0], [0], [0], [0]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [4, 10],
+     "energy": "25/2",
+     "minimizing_matchings": [[[0, 9], [1, 11], [5, 7]]],
+     "contact_centres_by_matching": [[0, 5]],
+     "sign_condition_alone": true
+    },
+    {
+     "lower_weak_ports": [4, 11],
+     "energy": "12",
+     "minimizing_matchings": [[[0, 9], [1, 10], [5, 7]]],
+     "contact_centres_by_matching": [[0]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [5, 7],
+     "energy": "25/2",
+     "minimizing_matchings": [[[0, 4], [1, 10], [9, 11]], [[0, 4], [1, 11], [9, 10]], [[0, 9], [1, 11], [4, 10]]],
+     "contact_centres_by_matching": [[0, 5], [0, 5], [0, 5]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [5, 9],
+     "energy": "12",
+     "minimizing_matchings": [[[0, 4], [1, 10], [7, 11]]],
+     "contact_centres_by_matching": [[0]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [5, 10],
+     "energy": "25/2",
+     "minimizing_matchings": [[[0, 4], [1, 11], [7, 9]], [[0, 9], [1, 4], [7, 11]], [[0, 9], [1, 11], [4, 7]]],
+     "contact_centres_by_matching": [[0, 5], [0, 5], [0, 5]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [5, 11],
+     "energy": "12",
+     "minimizing_matchings": [[[0, 4], [1, 10], [7, 9]], [[0, 9], [1, 10], [4, 7]]],
+     "contact_centres_by_matching": [[0], [0]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [7, 9],
+     "energy": "25/2",
+     "minimizing_matchings": [[[0, 4], [1, 11], [5, 10]]],
+     "contact_centres_by_matching": [[0, 5]],
+     "sign_condition_alone": true
+    },
+    {
+     "lower_weak_ports": [7, 10],
+     "energy": "25/2",
+     "minimizing_matchings": [[[0, 4], [1, 5], [9, 11]], [[0, 4], [1, 11], [5, 9]], [[0, 5], [1, 4], [9, 11]], [[0, 9], [1, 4], [5, 11]], [[0, 9], [1, 11], [4, 5]]],
+     "contact_centres_by_matching": [[5], [5], [5], [5], [5]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [7, 11],
+     "energy": "25/2",
+     "minimizing_matchings": [[[0, 9], [1, 4], [5, 10]]],
+     "contact_centres_by_matching": [[0, 5]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [9, 10],
+     "energy": "25/2",
+     "minimizing_matchings": [[[0, 4], [1, 11], [5, 7]]],
+     "contact_centres_by_matching": [[0, 5]],
+     "sign_condition_alone": true
+    },
+    {
+     "lower_weak_ports": [9, 11],
+     "energy": "25/2",
+     "minimizing_matchings": [[[0, 4], [1, 10], [5, 7]]],
+     "contact_centres_by_matching": [[0, 5]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [10, 11],
+     "energy": "12",
+     "minimizing_matchings": [[[0, 9], [1, 4], [5, 7]]],
+     "contact_centres_by_matching": [[5]],
+     "sign_condition_alone": false
+    }
+   ]
+  },
+  "1": {
+   "class_energy_levels": {
+    "22": 20,
+    "45/2": 108,
+    "23": 141,
+    "47/2": 124,
+    "24": 27
+   },
+   "placement_energy_levels": {
+    "22": [[0, 1], [0, 5], [0, 7], [0, 10], [0, 11], [1, 5], [1, 7], [1, 9], [4, 5], [4, 11], [5, 9], [5, 11], [10, 11]],
+    "45/2": [[0, 4], [0, 9], [1, 4], [1, 10], [1, 11], [4, 7], [4, 9], [4, 10], [5, 7], [5, 10], [7, 9], [7, 10], [7, 11], [9, 10], [9, 11]]
+   },
+   "minimizing_set": [[0, 1], [0, 5], [0, 7], [0, 10], [0, 11], [1, 5], [1, 7], [1, 9], [4, 5], [4, 11], [5, 9], [5, 11], [10, 11]],
+   "gap_to_next_level": "1/2",
+   "moment_signs": ["negative", "positive"],
+   "inner_charge_signs": ["indefinite", "negative", "positive"],
+   "placements_meeting_the_sign_condition_alone": 0,
+   "sign_condition": false,
+   "verdict": "fail",
+   "fail_reasons": ["the minimizing set contains both signs", "a placement of the minimizing set changes sign between centres", "a placement of the minimizing set reads an indefinite inner charge"],
+   "placements_meeting_the_sign_condition_alone_of_28": 0,
+   "by_rule_on_the_minimizing_set": {
+    "load_centre_0": {
+     "moment_sign_counts": {
+      "negative": 4,
+      "positive": 9
+     },
+     "inner_charge_sign_counts": {
+      "indefinite": 4,
+      "negative": 5,
+      "positive": 4
+     }
+    },
+    "load_centre_5": {
+     "moment_sign_counts": {
+      "negative": 4,
+      "positive": 9
+     },
+     "inner_charge_sign_counts": {
+      "indefinite": 4,
+      "negative": 5,
+      "positive": 4
+     }
+    },
+    "load_rule_averaged_over_tied_centres": {
+     "moment_sign_counts": {
+      "negative": 4,
+      "positive": 9
+     }
+    },
+    "contact_energy_rule": {
+     "moment_sign_counts_over_placement_and_centre": {
+      "negative": 14
+     },
+     "inner_charge_sign_counts_over_placement_and_centre": {
+      "positive": 14
+     },
+     "placements_with_negative_moment_and_positive_inner_charge_at_every_centre": 13,
+     "placements_with_positive_moment_and_negative_inner_charge_at_every_centre": 0,
+     "placements": 13
+    }
+   },
+   "by_rule_on_all_28_placements": {
+    "load_centre_0": {
+     "moment_sign_counts": {
+      "negative": 13,
+      "positive": 15
+     },
+     "inner_charge_sign_counts": {
+      "indefinite": 10,
+      "negative": 7,
+      "positive": 11
+     }
+    },
+    "load_centre_5": {
+     "moment_sign_counts": {
+      "negative": 13,
+      "positive": 15
+     },
+     "inner_charge_sign_counts": {
+      "indefinite": 10,
+      "negative": 7,
+      "positive": 11
+     }
+    },
+    "load_rule_averaged_over_tied_centres": {
+     "moment_sign_counts": {
+      "negative": 14,
+      "positive": 14
+     }
+    },
+    "contact_energy_rule": {
+     "moment_sign_counts_over_placement_and_centre": {
+      "negative": 30,
+      "positive": 12
+     },
+     "inner_charge_sign_counts_over_placement_and_centre": {
+      "indefinite": 4,
+      "negative": 12,
+      "positive": 26
+     },
+     "placements_with_negative_moment_and_positive_inner_charge_at_every_centre": 16,
+     "placements_with_positive_moment_and_negative_inner_charge_at_every_centre": 4,
+     "placements": 28
+    }
+   },
+   "placements": [
+    {
+     "lower_weak_ports": [0, 1],
+     "energy": "22",
+     "minimizing_matchings": [[[4, 7], [5, 10], [9, 11]], [[4, 10], [5, 7], [9, 11]]],
+     "contact_centres_by_matching": [[3], [3]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 4],
+     "energy": "45/2",
+     "minimizing_matchings": [[[1, 10], [5, 7], [9, 11]], [[1, 11], [5, 7], [9, 10]], [[1, 11], [5, 10], [7, 9]]],
+     "contact_centres_by_matching": [[3, 6], [3, 6], [3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 5],
+     "energy": "22",
+     "minimizing_matchings": [[[1, 4], [7, 11], [9, 10]], [[1, 10], [4, 7], [9, 11]], [[1, 11], [4, 7], [9, 10]], [[1, 11], [4, 10], [7, 9]]],
+     "contact_centres_by_matching": [[3, 6], [3, 6], [3, 6], [3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 7],
+     "energy": "22",
+     "minimizing_matchings": [[[1, 4], [5, 10], [9, 11]]],
+     "contact_centres_by_matching": [[3]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 9],
+     "energy": "45/2",
+     "minimizing_matchings": [[[1, 4], [5, 10], [7, 11]], [[1, 11], [4, 7], [5, 10]], [[1, 11], [4, 10], [5, 7]]],
+     "contact_centres_by_matching": [[3, 6], [3, 6], [3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 10],
+     "energy": "22",
+     "minimizing_matchings": [[[1, 4], [5, 7], [9, 11]]],
+     "contact_centres_by_matching": [[3]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 11],
+     "energy": "22",
+     "minimizing_matchings": [[[1, 4], [5, 7], [9, 10]], [[1, 4], [5, 10], [7, 9]]],
+     "contact_centres_by_matching": [[3], [3]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 4],
+     "energy": "45/2",
+     "minimizing_matchings": [[[0, 9], [5, 10], [7, 11]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 5],
+     "energy": "22",
+     "minimizing_matchings": [[[0, 4], [7, 11], [9, 10]], [[0, 9], [4, 10], [7, 11]]],
+     "contact_centres_by_matching": [[6], [6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 7],
+     "energy": "22",
+     "minimizing_matchings": [[[0, 4], [5, 10], [9, 11]]],
+     "contact_centres_by_matching": [[3]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 9],
+     "energy": "22",
+     "minimizing_matchings": [[[0, 4], [5, 10], [7, 11]]],
+     "contact_centres_by_matching": [[6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 10],
+     "energy": "45/2",
+     "minimizing_matchings": [[[0, 4], [5, 7], [9, 11]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 11],
+     "energy": "45/2",
+     "minimizing_matchings": [[[0, 4], [5, 7], [9, 10]], [[0, 4], [5, 10], [7, 9]], [[0, 9], [4, 7], [5, 10]], [[0, 9], [4, 10], [5, 7]]],
+     "contact_centres_by_matching": [[3, 6], [3, 6], [3, 6], [3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [4, 5],
+     "energy": "22",
+     "minimizing_matchings": [[[0, 9], [1, 10], [7, 11]]],
+     "contact_centres_by_matching": [[6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [4, 7],
+     "energy": "45/2",
+     "minimizing_matchings": [[[0, 9], [1, 11], [5, 10]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [4, 9],
+     "energy": "45/2",
+     "minimizing_matchings": [[[0, 1], [5, 10], [7, 11]], [[0, 5], [1, 10], [7, 11]], [[0, 7], [1, 11], [5, 10]], [[0, 10], [1, 11], [5, 7]], [[0, 11], [1, 10], [5, 7]]],
+     "contact_centres_by_matching": [[6], [6], [6], [6], [6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [4, 10],
+     "energy": "45/2",
+     "minimizing_matchings": [[[0, 9], [1, 11], [5, 7]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [4, 11],
+     "energy": "22",
+     "minimizing_matchings": [[[0, 9], [1, 10], [5, 7]]],
+     "contact_centres_by_matching": [[6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [5, 7],
+     "energy": "45/2",
+     "minimizing_matchings": [[[0, 4], [1, 10], [9, 11]], [[0, 4], [1, 11], [9, 10]], [[0, 9], [1, 11], [4, 10]]],
+     "contact_centres_by_matching": [[3, 6], [3, 6], [3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [5, 9],
+     "energy": "22",
+     "minimizing_matchings": [[[0, 4], [1, 10], [7, 11]]],
+     "contact_centres_by_matching": [[6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [5, 10],
+     "energy": "45/2",
+     "minimizing_matchings": [[[0, 4], [1, 11], [7, 9]], [[0, 9], [1, 4], [7, 11]], [[0, 9], [1, 11], [4, 7]]],
+     "contact_centres_by_matching": [[3, 6], [3, 6], [3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [5, 11],
+     "energy": "22",
+     "minimizing_matchings": [[[0, 4], [1, 10], [7, 9]], [[0, 9], [1, 10], [4, 7]]],
+     "contact_centres_by_matching": [[6], [6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [7, 9],
+     "energy": "45/2",
+     "minimizing_matchings": [[[0, 4], [1, 11], [5, 10]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [7, 10],
+     "energy": "45/2",
+     "minimizing_matchings": [[[0, 4], [1, 5], [9, 11]], [[0, 4], [1, 11], [5, 9]], [[0, 5], [1, 4], [9, 11]], [[0, 9], [1, 4], [5, 11]], [[0, 9], [1, 11], [4, 5]]],
+     "contact_centres_by_matching": [[3], [3], [3], [3], [3]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [7, 11],
+     "energy": "45/2",
+     "minimizing_matchings": [[[0, 9], [1, 4], [5, 10]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [9, 10],
+     "energy": "45/2",
+     "minimizing_matchings": [[[0, 4], [1, 11], [5, 7]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [9, 11],
+     "energy": "45/2",
+     "minimizing_matchings": [[[0, 4], [1, 10], [5, 7]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [10, 11],
+     "energy": "22",
+     "minimizing_matchings": [[[0, 9], [1, 4], [5, 7]]],
+     "contact_centres_by_matching": [[3]],
+     "sign_condition_alone": false
+    }
+   ]
+  },
+  "2": {
+   "class_energy_levels": {
+    "32": 20,
+    "65/2": 108,
+    "33": 141,
+    "67/2": 124,
+    "34": 27
+   },
+   "placement_energy_levels": {
+    "32": [[0, 1], [0, 5], [0, 7], [0, 10], [0, 11], [1, 5], [1, 7], [1, 9], [4, 5], [4, 11], [5, 9], [5, 11], [10, 11]],
+    "65/2": [[0, 4], [0, 9], [1, 4], [1, 10], [1, 11], [4, 7], [4, 9], [4, 10], [5, 7], [5, 10], [7, 9], [7, 10], [7, 11], [9, 10], [9, 11]]
+   },
+   "minimizing_set": [[0, 1], [0, 5], [0, 7], [0, 10], [0, 11], [1, 5], [1, 7], [1, 9], [4, 5], [4, 11], [5, 9], [5, 11], [10, 11]],
+   "gap_to_next_level": "1/2",
+   "moment_signs": ["negative", "positive"],
+   "inner_charge_signs": ["indefinite", "negative", "positive"],
+   "placements_meeting_the_sign_condition_alone": 0,
+   "sign_condition": false,
+   "verdict": "fail",
+   "fail_reasons": ["the minimizing set contains both signs", "a placement of the minimizing set changes sign between centres", "a placement of the minimizing set reads an indefinite inner charge"],
+   "placements_meeting_the_sign_condition_alone_of_28": 0,
+   "by_rule_on_the_minimizing_set": {
+    "load_centre_0": {
+     "moment_sign_counts": {
+      "negative": 4,
+      "positive": 9
+     },
+     "inner_charge_sign_counts": {
+      "indefinite": 4,
+      "negative": 5,
+      "positive": 4
+     }
+    },
+    "load_centre_5": {
+     "moment_sign_counts": {
+      "negative": 4,
+      "positive": 9
+     },
+     "inner_charge_sign_counts": {
+      "indefinite": 4,
+      "negative": 5,
+      "positive": 4
+     }
+    },
+    "load_rule_averaged_over_tied_centres": {
+     "moment_sign_counts": {
+      "negative": 4,
+      "positive": 9
+     }
+    },
+    "contact_energy_rule": {
+     "moment_sign_counts_over_placement_and_centre": {
+      "negative": 14
+     },
+     "inner_charge_sign_counts_over_placement_and_centre": {
+      "positive": 14
+     },
+     "placements_with_negative_moment_and_positive_inner_charge_at_every_centre": 13,
+     "placements_with_positive_moment_and_negative_inner_charge_at_every_centre": 0,
+     "placements": 13
+    }
+   },
+   "by_rule_on_all_28_placements": {
+    "load_centre_0": {
+     "moment_sign_counts": {
+      "negative": 13,
+      "positive": 15
+     },
+     "inner_charge_sign_counts": {
+      "indefinite": 10,
+      "negative": 7,
+      "positive": 11
+     }
+    },
+    "load_centre_5": {
+     "moment_sign_counts": {
+      "negative": 13,
+      "positive": 15
+     },
+     "inner_charge_sign_counts": {
+      "indefinite": 10,
+      "negative": 7,
+      "positive": 11
+     }
+    },
+    "load_rule_averaged_over_tied_centres": {
+     "moment_sign_counts": {
+      "negative": 14,
+      "positive": 14
+     }
+    },
+    "contact_energy_rule": {
+     "moment_sign_counts_over_placement_and_centre": {
+      "negative": 30,
+      "positive": 12
+     },
+     "inner_charge_sign_counts_over_placement_and_centre": {
+      "indefinite": 4,
+      "negative": 12,
+      "positive": 26
+     },
+     "placements_with_negative_moment_and_positive_inner_charge_at_every_centre": 16,
+     "placements_with_positive_moment_and_negative_inner_charge_at_every_centre": 4,
+     "placements": 28
+    }
+   },
+   "placements": [
+    {
+     "lower_weak_ports": [0, 1],
+     "energy": "32",
+     "minimizing_matchings": [[[4, 7], [5, 10], [9, 11]], [[4, 10], [5, 7], [9, 11]]],
+     "contact_centres_by_matching": [[3], [3]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 4],
+     "energy": "65/2",
+     "minimizing_matchings": [[[1, 10], [5, 7], [9, 11]], [[1, 11], [5, 7], [9, 10]], [[1, 11], [5, 10], [7, 9]]],
+     "contact_centres_by_matching": [[3, 6], [3, 6], [3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 5],
+     "energy": "32",
+     "minimizing_matchings": [[[1, 4], [7, 11], [9, 10]], [[1, 10], [4, 7], [9, 11]], [[1, 11], [4, 7], [9, 10]], [[1, 11], [4, 10], [7, 9]]],
+     "contact_centres_by_matching": [[3, 6], [3, 6], [3, 6], [3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 7],
+     "energy": "32",
+     "minimizing_matchings": [[[1, 4], [5, 10], [9, 11]]],
+     "contact_centres_by_matching": [[3]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 9],
+     "energy": "65/2",
+     "minimizing_matchings": [[[1, 4], [5, 10], [7, 11]], [[1, 11], [4, 7], [5, 10]], [[1, 11], [4, 10], [5, 7]]],
+     "contact_centres_by_matching": [[3, 6], [3, 6], [3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 10],
+     "energy": "32",
+     "minimizing_matchings": [[[1, 4], [5, 7], [9, 11]]],
+     "contact_centres_by_matching": [[3]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 11],
+     "energy": "32",
+     "minimizing_matchings": [[[1, 4], [5, 7], [9, 10]], [[1, 4], [5, 10], [7, 9]]],
+     "contact_centres_by_matching": [[3], [3]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 4],
+     "energy": "65/2",
+     "minimizing_matchings": [[[0, 9], [5, 10], [7, 11]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 5],
+     "energy": "32",
+     "minimizing_matchings": [[[0, 4], [7, 11], [9, 10]], [[0, 9], [4, 10], [7, 11]]],
+     "contact_centres_by_matching": [[6], [6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 7],
+     "energy": "32",
+     "minimizing_matchings": [[[0, 4], [5, 10], [9, 11]]],
+     "contact_centres_by_matching": [[3]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 9],
+     "energy": "32",
+     "minimizing_matchings": [[[0, 4], [5, 10], [7, 11]]],
+     "contact_centres_by_matching": [[6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 10],
+     "energy": "65/2",
+     "minimizing_matchings": [[[0, 4], [5, 7], [9, 11]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 11],
+     "energy": "65/2",
+     "minimizing_matchings": [[[0, 4], [5, 7], [9, 10]], [[0, 4], [5, 10], [7, 9]], [[0, 9], [4, 7], [5, 10]], [[0, 9], [4, 10], [5, 7]]],
+     "contact_centres_by_matching": [[3, 6], [3, 6], [3, 6], [3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [4, 5],
+     "energy": "32",
+     "minimizing_matchings": [[[0, 9], [1, 10], [7, 11]]],
+     "contact_centres_by_matching": [[6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [4, 7],
+     "energy": "65/2",
+     "minimizing_matchings": [[[0, 9], [1, 11], [5, 10]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [4, 9],
+     "energy": "65/2",
+     "minimizing_matchings": [[[0, 1], [5, 10], [7, 11]], [[0, 5], [1, 10], [7, 11]], [[0, 7], [1, 11], [5, 10]], [[0, 10], [1, 11], [5, 7]], [[0, 11], [1, 10], [5, 7]]],
+     "contact_centres_by_matching": [[6], [6], [6], [6], [6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [4, 10],
+     "energy": "65/2",
+     "minimizing_matchings": [[[0, 9], [1, 11], [5, 7]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [4, 11],
+     "energy": "32",
+     "minimizing_matchings": [[[0, 9], [1, 10], [5, 7]]],
+     "contact_centres_by_matching": [[6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [5, 7],
+     "energy": "65/2",
+     "minimizing_matchings": [[[0, 4], [1, 10], [9, 11]], [[0, 4], [1, 11], [9, 10]], [[0, 9], [1, 11], [4, 10]]],
+     "contact_centres_by_matching": [[3, 6], [3, 6], [3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [5, 9],
+     "energy": "32",
+     "minimizing_matchings": [[[0, 4], [1, 10], [7, 11]]],
+     "contact_centres_by_matching": [[6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [5, 10],
+     "energy": "65/2",
+     "minimizing_matchings": [[[0, 4], [1, 11], [7, 9]], [[0, 9], [1, 4], [7, 11]], [[0, 9], [1, 11], [4, 7]]],
+     "contact_centres_by_matching": [[3, 6], [3, 6], [3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [5, 11],
+     "energy": "32",
+     "minimizing_matchings": [[[0, 4], [1, 10], [7, 9]], [[0, 9], [1, 10], [4, 7]]],
+     "contact_centres_by_matching": [[6], [6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [7, 9],
+     "energy": "65/2",
+     "minimizing_matchings": [[[0, 4], [1, 11], [5, 10]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [7, 10],
+     "energy": "65/2",
+     "minimizing_matchings": [[[0, 4], [1, 5], [9, 11]], [[0, 4], [1, 11], [5, 9]], [[0, 5], [1, 4], [9, 11]], [[0, 9], [1, 4], [5, 11]], [[0, 9], [1, 11], [4, 5]]],
+     "contact_centres_by_matching": [[3], [3], [3], [3], [3]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [7, 11],
+     "energy": "65/2",
+     "minimizing_matchings": [[[0, 9], [1, 4], [5, 10]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [9, 10],
+     "energy": "65/2",
+     "minimizing_matchings": [[[0, 4], [1, 11], [5, 7]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [9, 11],
+     "energy": "65/2",
+     "minimizing_matchings": [[[0, 4], [1, 10], [5, 7]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [10, 11],
+     "energy": "32",
+     "minimizing_matchings": [[[0, 9], [1, 4], [5, 7]]],
+     "contact_centres_by_matching": [[3]],
+     "sign_condition_alone": false
+    }
+   ]
+  },
+  "4": {
+   "class_energy_levels": {
+    "52": 20,
+    "105/2": 108,
+    "53": 141,
+    "107/2": 124,
+    "54": 27
+   },
+   "placement_energy_levels": {
+    "52": [[0, 1], [0, 5], [0, 7], [0, 10], [0, 11], [1, 5], [1, 7], [1, 9], [4, 5], [4, 11], [5, 9], [5, 11], [10, 11]],
+    "105/2": [[0, 4], [0, 9], [1, 4], [1, 10], [1, 11], [4, 7], [4, 9], [4, 10], [5, 7], [5, 10], [7, 9], [7, 10], [7, 11], [9, 10], [9, 11]]
+   },
+   "minimizing_set": [[0, 1], [0, 5], [0, 7], [0, 10], [0, 11], [1, 5], [1, 7], [1, 9], [4, 5], [4, 11], [5, 9], [5, 11], [10, 11]],
+   "gap_to_next_level": "1/2",
+   "moment_signs": ["negative", "positive"],
+   "inner_charge_signs": ["indefinite", "negative", "positive"],
+   "placements_meeting_the_sign_condition_alone": 0,
+   "sign_condition": false,
+   "verdict": "fail",
+   "fail_reasons": ["the minimizing set contains both signs", "a placement of the minimizing set changes sign between centres", "a placement of the minimizing set reads an indefinite inner charge"],
+   "placements_meeting_the_sign_condition_alone_of_28": 0,
+   "by_rule_on_the_minimizing_set": {
+    "load_centre_0": {
+     "moment_sign_counts": {
+      "negative": 4,
+      "positive": 9
+     },
+     "inner_charge_sign_counts": {
+      "indefinite": 4,
+      "negative": 5,
+      "positive": 4
+     }
+    },
+    "load_centre_5": {
+     "moment_sign_counts": {
+      "negative": 4,
+      "positive": 9
+     },
+     "inner_charge_sign_counts": {
+      "indefinite": 4,
+      "negative": 5,
+      "positive": 4
+     }
+    },
+    "load_rule_averaged_over_tied_centres": {
+     "moment_sign_counts": {
+      "negative": 4,
+      "positive": 9
+     }
+    },
+    "contact_energy_rule": {
+     "moment_sign_counts_over_placement_and_centre": {
+      "negative": 14
+     },
+     "inner_charge_sign_counts_over_placement_and_centre": {
+      "positive": 14
+     },
+     "placements_with_negative_moment_and_positive_inner_charge_at_every_centre": 13,
+     "placements_with_positive_moment_and_negative_inner_charge_at_every_centre": 0,
+     "placements": 13
+    }
+   },
+   "by_rule_on_all_28_placements": {
+    "load_centre_0": {
+     "moment_sign_counts": {
+      "negative": 13,
+      "positive": 15
+     },
+     "inner_charge_sign_counts": {
+      "indefinite": 10,
+      "negative": 7,
+      "positive": 11
+     }
+    },
+    "load_centre_5": {
+     "moment_sign_counts": {
+      "negative": 13,
+      "positive": 15
+     },
+     "inner_charge_sign_counts": {
+      "indefinite": 10,
+      "negative": 7,
+      "positive": 11
+     }
+    },
+    "load_rule_averaged_over_tied_centres": {
+     "moment_sign_counts": {
+      "negative": 14,
+      "positive": 14
+     }
+    },
+    "contact_energy_rule": {
+     "moment_sign_counts_over_placement_and_centre": {
+      "negative": 30,
+      "positive": 12
+     },
+     "inner_charge_sign_counts_over_placement_and_centre": {
+      "indefinite": 4,
+      "negative": 12,
+      "positive": 26
+     },
+     "placements_with_negative_moment_and_positive_inner_charge_at_every_centre": 16,
+     "placements_with_positive_moment_and_negative_inner_charge_at_every_centre": 4,
+     "placements": 28
+    }
+   },
+   "placements": [
+    {
+     "lower_weak_ports": [0, 1],
+     "energy": "52",
+     "minimizing_matchings": [[[4, 7], [5, 10], [9, 11]], [[4, 10], [5, 7], [9, 11]]],
+     "contact_centres_by_matching": [[3], [3]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 4],
+     "energy": "105/2",
+     "minimizing_matchings": [[[1, 10], [5, 7], [9, 11]], [[1, 11], [5, 7], [9, 10]], [[1, 11], [5, 10], [7, 9]]],
+     "contact_centres_by_matching": [[3, 6], [3, 6], [3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 5],
+     "energy": "52",
+     "minimizing_matchings": [[[1, 4], [7, 11], [9, 10]], [[1, 10], [4, 7], [9, 11]], [[1, 11], [4, 7], [9, 10]], [[1, 11], [4, 10], [7, 9]]],
+     "contact_centres_by_matching": [[3, 6], [3, 6], [3, 6], [3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 7],
+     "energy": "52",
+     "minimizing_matchings": [[[1, 4], [5, 10], [9, 11]]],
+     "contact_centres_by_matching": [[3]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 9],
+     "energy": "105/2",
+     "minimizing_matchings": [[[1, 4], [5, 10], [7, 11]], [[1, 11], [4, 7], [5, 10]], [[1, 11], [4, 10], [5, 7]]],
+     "contact_centres_by_matching": [[3, 6], [3, 6], [3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 10],
+     "energy": "52",
+     "minimizing_matchings": [[[1, 4], [5, 7], [9, 11]]],
+     "contact_centres_by_matching": [[3]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 11],
+     "energy": "52",
+     "minimizing_matchings": [[[1, 4], [5, 7], [9, 10]], [[1, 4], [5, 10], [7, 9]]],
+     "contact_centres_by_matching": [[3], [3]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 4],
+     "energy": "105/2",
+     "minimizing_matchings": [[[0, 9], [5, 10], [7, 11]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 5],
+     "energy": "52",
+     "minimizing_matchings": [[[0, 4], [7, 11], [9, 10]], [[0, 9], [4, 10], [7, 11]]],
+     "contact_centres_by_matching": [[6], [6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 7],
+     "energy": "52",
+     "minimizing_matchings": [[[0, 4], [5, 10], [9, 11]]],
+     "contact_centres_by_matching": [[3]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 9],
+     "energy": "52",
+     "minimizing_matchings": [[[0, 4], [5, 10], [7, 11]]],
+     "contact_centres_by_matching": [[6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 10],
+     "energy": "105/2",
+     "minimizing_matchings": [[[0, 4], [5, 7], [9, 11]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 11],
+     "energy": "105/2",
+     "minimizing_matchings": [[[0, 4], [5, 7], [9, 10]], [[0, 4], [5, 10], [7, 9]], [[0, 9], [4, 7], [5, 10]], [[0, 9], [4, 10], [5, 7]]],
+     "contact_centres_by_matching": [[3, 6], [3, 6], [3, 6], [3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [4, 5],
+     "energy": "52",
+     "minimizing_matchings": [[[0, 9], [1, 10], [7, 11]]],
+     "contact_centres_by_matching": [[6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [4, 7],
+     "energy": "105/2",
+     "minimizing_matchings": [[[0, 9], [1, 11], [5, 10]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [4, 9],
+     "energy": "105/2",
+     "minimizing_matchings": [[[0, 1], [5, 10], [7, 11]], [[0, 5], [1, 10], [7, 11]], [[0, 7], [1, 11], [5, 10]], [[0, 10], [1, 11], [5, 7]], [[0, 11], [1, 10], [5, 7]]],
+     "contact_centres_by_matching": [[6], [6], [6], [6], [6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [4, 10],
+     "energy": "105/2",
+     "minimizing_matchings": [[[0, 9], [1, 11], [5, 7]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [4, 11],
+     "energy": "52",
+     "minimizing_matchings": [[[0, 9], [1, 10], [5, 7]]],
+     "contact_centres_by_matching": [[6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [5, 7],
+     "energy": "105/2",
+     "minimizing_matchings": [[[0, 4], [1, 10], [9, 11]], [[0, 4], [1, 11], [9, 10]], [[0, 9], [1, 11], [4, 10]]],
+     "contact_centres_by_matching": [[3, 6], [3, 6], [3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [5, 9],
+     "energy": "52",
+     "minimizing_matchings": [[[0, 4], [1, 10], [7, 11]]],
+     "contact_centres_by_matching": [[6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [5, 10],
+     "energy": "105/2",
+     "minimizing_matchings": [[[0, 4], [1, 11], [7, 9]], [[0, 9], [1, 4], [7, 11]], [[0, 9], [1, 11], [4, 7]]],
+     "contact_centres_by_matching": [[3, 6], [3, 6], [3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [5, 11],
+     "energy": "52",
+     "minimizing_matchings": [[[0, 4], [1, 10], [7, 9]], [[0, 9], [1, 10], [4, 7]]],
+     "contact_centres_by_matching": [[6], [6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [7, 9],
+     "energy": "105/2",
+     "minimizing_matchings": [[[0, 4], [1, 11], [5, 10]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [7, 10],
+     "energy": "105/2",
+     "minimizing_matchings": [[[0, 4], [1, 5], [9, 11]], [[0, 4], [1, 11], [5, 9]], [[0, 5], [1, 4], [9, 11]], [[0, 9], [1, 4], [5, 11]], [[0, 9], [1, 11], [4, 5]]],
+     "contact_centres_by_matching": [[3], [3], [3], [3], [3]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [7, 11],
+     "energy": "105/2",
+     "minimizing_matchings": [[[0, 9], [1, 4], [5, 10]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [9, 10],
+     "energy": "105/2",
+     "minimizing_matchings": [[[0, 4], [1, 11], [5, 7]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [9, 11],
+     "energy": "105/2",
+     "minimizing_matchings": [[[0, 4], [1, 10], [5, 7]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [10, 11],
+     "energy": "52",
+     "minimizing_matchings": [[[0, 9], [1, 4], [5, 7]]],
+     "contact_centres_by_matching": [[3]],
+     "sign_condition_alone": false
+    }
+   ]
+  },
+  "8": {
+   "class_energy_levels": {
+    "92": 20,
+    "185/2": 108,
+    "93": 141,
+    "187/2": 124,
+    "94": 27
+   },
+   "placement_energy_levels": {
+    "92": [[0, 1], [0, 5], [0, 7], [0, 10], [0, 11], [1, 5], [1, 7], [1, 9], [4, 5], [4, 11], [5, 9], [5, 11], [10, 11]],
+    "185/2": [[0, 4], [0, 9], [1, 4], [1, 10], [1, 11], [4, 7], [4, 9], [4, 10], [5, 7], [5, 10], [7, 9], [7, 10], [7, 11], [9, 10], [9, 11]]
+   },
+   "minimizing_set": [[0, 1], [0, 5], [0, 7], [0, 10], [0, 11], [1, 5], [1, 7], [1, 9], [4, 5], [4, 11], [5, 9], [5, 11], [10, 11]],
+   "gap_to_next_level": "1/2",
+   "moment_signs": ["negative", "positive"],
+   "inner_charge_signs": ["indefinite", "negative", "positive"],
+   "placements_meeting_the_sign_condition_alone": 0,
+   "sign_condition": false,
+   "verdict": "fail",
+   "fail_reasons": ["the minimizing set contains both signs", "a placement of the minimizing set changes sign between centres", "a placement of the minimizing set reads an indefinite inner charge"],
+   "placements_meeting_the_sign_condition_alone_of_28": 0,
+   "by_rule_on_the_minimizing_set": {
+    "load_centre_0": {
+     "moment_sign_counts": {
+      "negative": 4,
+      "positive": 9
+     },
+     "inner_charge_sign_counts": {
+      "indefinite": 4,
+      "negative": 5,
+      "positive": 4
+     }
+    },
+    "load_centre_5": {
+     "moment_sign_counts": {
+      "negative": 4,
+      "positive": 9
+     },
+     "inner_charge_sign_counts": {
+      "indefinite": 4,
+      "negative": 5,
+      "positive": 4
+     }
+    },
+    "load_rule_averaged_over_tied_centres": {
+     "moment_sign_counts": {
+      "negative": 4,
+      "positive": 9
+     }
+    },
+    "contact_energy_rule": {
+     "moment_sign_counts_over_placement_and_centre": {
+      "negative": 14
+     },
+     "inner_charge_sign_counts_over_placement_and_centre": {
+      "positive": 14
+     },
+     "placements_with_negative_moment_and_positive_inner_charge_at_every_centre": 13,
+     "placements_with_positive_moment_and_negative_inner_charge_at_every_centre": 0,
+     "placements": 13
+    }
+   },
+   "by_rule_on_all_28_placements": {
+    "load_centre_0": {
+     "moment_sign_counts": {
+      "negative": 13,
+      "positive": 15
+     },
+     "inner_charge_sign_counts": {
+      "indefinite": 10,
+      "negative": 7,
+      "positive": 11
+     }
+    },
+    "load_centre_5": {
+     "moment_sign_counts": {
+      "negative": 13,
+      "positive": 15
+     },
+     "inner_charge_sign_counts": {
+      "indefinite": 10,
+      "negative": 7,
+      "positive": 11
+     }
+    },
+    "load_rule_averaged_over_tied_centres": {
+     "moment_sign_counts": {
+      "negative": 14,
+      "positive": 14
+     }
+    },
+    "contact_energy_rule": {
+     "moment_sign_counts_over_placement_and_centre": {
+      "negative": 30,
+      "positive": 12
+     },
+     "inner_charge_sign_counts_over_placement_and_centre": {
+      "indefinite": 4,
+      "negative": 12,
+      "positive": 26
+     },
+     "placements_with_negative_moment_and_positive_inner_charge_at_every_centre": 16,
+     "placements_with_positive_moment_and_negative_inner_charge_at_every_centre": 4,
+     "placements": 28
+    }
+   },
+   "placements": [
+    {
+     "lower_weak_ports": [0, 1],
+     "energy": "92",
+     "minimizing_matchings": [[[4, 7], [5, 10], [9, 11]], [[4, 10], [5, 7], [9, 11]]],
+     "contact_centres_by_matching": [[3], [3]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 4],
+     "energy": "185/2",
+     "minimizing_matchings": [[[1, 10], [5, 7], [9, 11]], [[1, 11], [5, 7], [9, 10]], [[1, 11], [5, 10], [7, 9]]],
+     "contact_centres_by_matching": [[3, 6], [3, 6], [3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 5],
+     "energy": "92",
+     "minimizing_matchings": [[[1, 4], [7, 11], [9, 10]], [[1, 10], [4, 7], [9, 11]], [[1, 11], [4, 7], [9, 10]], [[1, 11], [4, 10], [7, 9]]],
+     "contact_centres_by_matching": [[3, 6], [3, 6], [3, 6], [3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 7],
+     "energy": "92",
+     "minimizing_matchings": [[[1, 4], [5, 10], [9, 11]]],
+     "contact_centres_by_matching": [[3]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 9],
+     "energy": "185/2",
+     "minimizing_matchings": [[[1, 4], [5, 10], [7, 11]], [[1, 11], [4, 7], [5, 10]], [[1, 11], [4, 10], [5, 7]]],
+     "contact_centres_by_matching": [[3, 6], [3, 6], [3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 10],
+     "energy": "92",
+     "minimizing_matchings": [[[1, 4], [5, 7], [9, 11]]],
+     "contact_centres_by_matching": [[3]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 11],
+     "energy": "92",
+     "minimizing_matchings": [[[1, 4], [5, 7], [9, 10]], [[1, 4], [5, 10], [7, 9]]],
+     "contact_centres_by_matching": [[3], [3]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 4],
+     "energy": "185/2",
+     "minimizing_matchings": [[[0, 9], [5, 10], [7, 11]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 5],
+     "energy": "92",
+     "minimizing_matchings": [[[0, 4], [7, 11], [9, 10]], [[0, 9], [4, 10], [7, 11]]],
+     "contact_centres_by_matching": [[6], [6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 7],
+     "energy": "92",
+     "minimizing_matchings": [[[0, 4], [5, 10], [9, 11]]],
+     "contact_centres_by_matching": [[3]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 9],
+     "energy": "92",
+     "minimizing_matchings": [[[0, 4], [5, 10], [7, 11]]],
+     "contact_centres_by_matching": [[6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 10],
+     "energy": "185/2",
+     "minimizing_matchings": [[[0, 4], [5, 7], [9, 11]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 11],
+     "energy": "185/2",
+     "minimizing_matchings": [[[0, 4], [5, 7], [9, 10]], [[0, 4], [5, 10], [7, 9]], [[0, 9], [4, 7], [5, 10]], [[0, 9], [4, 10], [5, 7]]],
+     "contact_centres_by_matching": [[3, 6], [3, 6], [3, 6], [3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [4, 5],
+     "energy": "92",
+     "minimizing_matchings": [[[0, 9], [1, 10], [7, 11]]],
+     "contact_centres_by_matching": [[6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [4, 7],
+     "energy": "185/2",
+     "minimizing_matchings": [[[0, 9], [1, 11], [5, 10]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [4, 9],
+     "energy": "185/2",
+     "minimizing_matchings": [[[0, 1], [5, 10], [7, 11]], [[0, 5], [1, 10], [7, 11]], [[0, 7], [1, 11], [5, 10]], [[0, 10], [1, 11], [5, 7]], [[0, 11], [1, 10], [5, 7]]],
+     "contact_centres_by_matching": [[6], [6], [6], [6], [6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [4, 10],
+     "energy": "185/2",
+     "minimizing_matchings": [[[0, 9], [1, 11], [5, 7]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [4, 11],
+     "energy": "92",
+     "minimizing_matchings": [[[0, 9], [1, 10], [5, 7]]],
+     "contact_centres_by_matching": [[6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [5, 7],
+     "energy": "185/2",
+     "minimizing_matchings": [[[0, 4], [1, 10], [9, 11]], [[0, 4], [1, 11], [9, 10]], [[0, 9], [1, 11], [4, 10]]],
+     "contact_centres_by_matching": [[3, 6], [3, 6], [3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [5, 9],
+     "energy": "92",
+     "minimizing_matchings": [[[0, 4], [1, 10], [7, 11]]],
+     "contact_centres_by_matching": [[6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [5, 10],
+     "energy": "185/2",
+     "minimizing_matchings": [[[0, 4], [1, 11], [7, 9]], [[0, 9], [1, 4], [7, 11]], [[0, 9], [1, 11], [4, 7]]],
+     "contact_centres_by_matching": [[3, 6], [3, 6], [3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [5, 11],
+     "energy": "92",
+     "minimizing_matchings": [[[0, 4], [1, 10], [7, 9]], [[0, 9], [1, 10], [4, 7]]],
+     "contact_centres_by_matching": [[6], [6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [7, 9],
+     "energy": "185/2",
+     "minimizing_matchings": [[[0, 4], [1, 11], [5, 10]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [7, 10],
+     "energy": "185/2",
+     "minimizing_matchings": [[[0, 4], [1, 5], [9, 11]], [[0, 4], [1, 11], [5, 9]], [[0, 5], [1, 4], [9, 11]], [[0, 9], [1, 4], [5, 11]], [[0, 9], [1, 11], [4, 5]]],
+     "contact_centres_by_matching": [[3], [3], [3], [3], [3]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [7, 11],
+     "energy": "185/2",
+     "minimizing_matchings": [[[0, 9], [1, 4], [5, 10]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [9, 10],
+     "energy": "185/2",
+     "minimizing_matchings": [[[0, 4], [1, 11], [5, 7]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [9, 11],
+     "energy": "185/2",
+     "minimizing_matchings": [[[0, 4], [1, 10], [5, 7]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [10, 11],
+     "energy": "92",
+     "minimizing_matchings": [[[0, 9], [1, 4], [5, 7]]],
+     "contact_centres_by_matching": [[3]],
+     "sign_condition_alone": false
+    }
+   ]
+  },
+  "16": {
+   "class_energy_levels": {
+    "172": 20,
+    "345/2": 108,
+    "173": 141,
+    "347/2": 124,
+    "174": 27
+   },
+   "placement_energy_levels": {
+    "172": [[0, 1], [0, 5], [0, 7], [0, 10], [0, 11], [1, 5], [1, 7], [1, 9], [4, 5], [4, 11], [5, 9], [5, 11], [10, 11]],
+    "345/2": [[0, 4], [0, 9], [1, 4], [1, 10], [1, 11], [4, 7], [4, 9], [4, 10], [5, 7], [5, 10], [7, 9], [7, 10], [7, 11], [9, 10], [9, 11]]
+   },
+   "minimizing_set": [[0, 1], [0, 5], [0, 7], [0, 10], [0, 11], [1, 5], [1, 7], [1, 9], [4, 5], [4, 11], [5, 9], [5, 11], [10, 11]],
+   "gap_to_next_level": "1/2",
+   "moment_signs": ["negative", "positive"],
+   "inner_charge_signs": ["indefinite", "negative", "positive"],
+   "placements_meeting_the_sign_condition_alone": 0,
+   "sign_condition": false,
+   "verdict": "fail",
+   "fail_reasons": ["the minimizing set contains both signs", "a placement of the minimizing set changes sign between centres", "a placement of the minimizing set reads an indefinite inner charge"],
+   "placements_meeting_the_sign_condition_alone_of_28": 0,
+   "by_rule_on_the_minimizing_set": {
+    "load_centre_0": {
+     "moment_sign_counts": {
+      "negative": 4,
+      "positive": 9
+     },
+     "inner_charge_sign_counts": {
+      "indefinite": 4,
+      "negative": 5,
+      "positive": 4
+     }
+    },
+    "load_centre_5": {
+     "moment_sign_counts": {
+      "negative": 4,
+      "positive": 9
+     },
+     "inner_charge_sign_counts": {
+      "indefinite": 4,
+      "negative": 5,
+      "positive": 4
+     }
+    },
+    "load_rule_averaged_over_tied_centres": {
+     "moment_sign_counts": {
+      "negative": 4,
+      "positive": 9
+     }
+    },
+    "contact_energy_rule": {
+     "moment_sign_counts_over_placement_and_centre": {
+      "negative": 14
+     },
+     "inner_charge_sign_counts_over_placement_and_centre": {
+      "positive": 14
+     },
+     "placements_with_negative_moment_and_positive_inner_charge_at_every_centre": 13,
+     "placements_with_positive_moment_and_negative_inner_charge_at_every_centre": 0,
+     "placements": 13
+    }
+   },
+   "by_rule_on_all_28_placements": {
+    "load_centre_0": {
+     "moment_sign_counts": {
+      "negative": 13,
+      "positive": 15
+     },
+     "inner_charge_sign_counts": {
+      "indefinite": 10,
+      "negative": 7,
+      "positive": 11
+     }
+    },
+    "load_centre_5": {
+     "moment_sign_counts": {
+      "negative": 13,
+      "positive": 15
+     },
+     "inner_charge_sign_counts": {
+      "indefinite": 10,
+      "negative": 7,
+      "positive": 11
+     }
+    },
+    "load_rule_averaged_over_tied_centres": {
+     "moment_sign_counts": {
+      "negative": 14,
+      "positive": 14
+     }
+    },
+    "contact_energy_rule": {
+     "moment_sign_counts_over_placement_and_centre": {
+      "negative": 30,
+      "positive": 12
+     },
+     "inner_charge_sign_counts_over_placement_and_centre": {
+      "indefinite": 4,
+      "negative": 12,
+      "positive": 26
+     },
+     "placements_with_negative_moment_and_positive_inner_charge_at_every_centre": 16,
+     "placements_with_positive_moment_and_negative_inner_charge_at_every_centre": 4,
+     "placements": 28
+    }
+   },
+   "placements": [
+    {
+     "lower_weak_ports": [0, 1],
+     "energy": "172",
+     "minimizing_matchings": [[[4, 7], [5, 10], [9, 11]], [[4, 10], [5, 7], [9, 11]]],
+     "contact_centres_by_matching": [[3], [3]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 4],
+     "energy": "345/2",
+     "minimizing_matchings": [[[1, 10], [5, 7], [9, 11]], [[1, 11], [5, 7], [9, 10]], [[1, 11], [5, 10], [7, 9]]],
+     "contact_centres_by_matching": [[3, 6], [3, 6], [3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 5],
+     "energy": "172",
+     "minimizing_matchings": [[[1, 4], [7, 11], [9, 10]], [[1, 10], [4, 7], [9, 11]], [[1, 11], [4, 7], [9, 10]], [[1, 11], [4, 10], [7, 9]]],
+     "contact_centres_by_matching": [[3, 6], [3, 6], [3, 6], [3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 7],
+     "energy": "172",
+     "minimizing_matchings": [[[1, 4], [5, 10], [9, 11]]],
+     "contact_centres_by_matching": [[3]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 9],
+     "energy": "345/2",
+     "minimizing_matchings": [[[1, 4], [5, 10], [7, 11]], [[1, 11], [4, 7], [5, 10]], [[1, 11], [4, 10], [5, 7]]],
+     "contact_centres_by_matching": [[3, 6], [3, 6], [3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 10],
+     "energy": "172",
+     "minimizing_matchings": [[[1, 4], [5, 7], [9, 11]]],
+     "contact_centres_by_matching": [[3]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 11],
+     "energy": "172",
+     "minimizing_matchings": [[[1, 4], [5, 7], [9, 10]], [[1, 4], [5, 10], [7, 9]]],
+     "contact_centres_by_matching": [[3], [3]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 4],
+     "energy": "345/2",
+     "minimizing_matchings": [[[0, 9], [5, 10], [7, 11]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 5],
+     "energy": "172",
+     "minimizing_matchings": [[[0, 4], [7, 11], [9, 10]], [[0, 9], [4, 10], [7, 11]]],
+     "contact_centres_by_matching": [[6], [6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 7],
+     "energy": "172",
+     "minimizing_matchings": [[[0, 4], [5, 10], [9, 11]]],
+     "contact_centres_by_matching": [[3]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 9],
+     "energy": "172",
+     "minimizing_matchings": [[[0, 4], [5, 10], [7, 11]]],
+     "contact_centres_by_matching": [[6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 10],
+     "energy": "345/2",
+     "minimizing_matchings": [[[0, 4], [5, 7], [9, 11]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 11],
+     "energy": "345/2",
+     "minimizing_matchings": [[[0, 4], [5, 7], [9, 10]], [[0, 4], [5, 10], [7, 9]], [[0, 9], [4, 7], [5, 10]], [[0, 9], [4, 10], [5, 7]]],
+     "contact_centres_by_matching": [[3, 6], [3, 6], [3, 6], [3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [4, 5],
+     "energy": "172",
+     "minimizing_matchings": [[[0, 9], [1, 10], [7, 11]]],
+     "contact_centres_by_matching": [[6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [4, 7],
+     "energy": "345/2",
+     "minimizing_matchings": [[[0, 9], [1, 11], [5, 10]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [4, 9],
+     "energy": "345/2",
+     "minimizing_matchings": [[[0, 1], [5, 10], [7, 11]], [[0, 5], [1, 10], [7, 11]], [[0, 7], [1, 11], [5, 10]], [[0, 10], [1, 11], [5, 7]], [[0, 11], [1, 10], [5, 7]]],
+     "contact_centres_by_matching": [[6], [6], [6], [6], [6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [4, 10],
+     "energy": "345/2",
+     "minimizing_matchings": [[[0, 9], [1, 11], [5, 7]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [4, 11],
+     "energy": "172",
+     "minimizing_matchings": [[[0, 9], [1, 10], [5, 7]]],
+     "contact_centres_by_matching": [[6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [5, 7],
+     "energy": "345/2",
+     "minimizing_matchings": [[[0, 4], [1, 10], [9, 11]], [[0, 4], [1, 11], [9, 10]], [[0, 9], [1, 11], [4, 10]]],
+     "contact_centres_by_matching": [[3, 6], [3, 6], [3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [5, 9],
+     "energy": "172",
+     "minimizing_matchings": [[[0, 4], [1, 10], [7, 11]]],
+     "contact_centres_by_matching": [[6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [5, 10],
+     "energy": "345/2",
+     "minimizing_matchings": [[[0, 4], [1, 11], [7, 9]], [[0, 9], [1, 4], [7, 11]], [[0, 9], [1, 11], [4, 7]]],
+     "contact_centres_by_matching": [[3, 6], [3, 6], [3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [5, 11],
+     "energy": "172",
+     "minimizing_matchings": [[[0, 4], [1, 10], [7, 9]], [[0, 9], [1, 10], [4, 7]]],
+     "contact_centres_by_matching": [[6], [6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [7, 9],
+     "energy": "345/2",
+     "minimizing_matchings": [[[0, 4], [1, 11], [5, 10]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [7, 10],
+     "energy": "345/2",
+     "minimizing_matchings": [[[0, 4], [1, 5], [9, 11]], [[0, 4], [1, 11], [5, 9]], [[0, 5], [1, 4], [9, 11]], [[0, 9], [1, 4], [5, 11]], [[0, 9], [1, 11], [4, 5]]],
+     "contact_centres_by_matching": [[3], [3], [3], [3], [3]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [7, 11],
+     "energy": "345/2",
+     "minimizing_matchings": [[[0, 9], [1, 4], [5, 10]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [9, 10],
+     "energy": "345/2",
+     "minimizing_matchings": [[[0, 4], [1, 11], [5, 7]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [9, 11],
+     "energy": "345/2",
+     "minimizing_matchings": [[[0, 4], [1, 10], [5, 7]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [10, 11],
+     "energy": "172",
+     "minimizing_matchings": [[[0, 9], [1, 4], [5, 7]]],
+     "contact_centres_by_matching": [[3]],
+     "sign_condition_alone": false
+    }
+   ]
+  },
+  "32": {
+   "class_energy_levels": {
+    "332": 20,
+    "665/2": 108,
+    "333": 141,
+    "667/2": 124,
+    "334": 27
+   },
+   "placement_energy_levels": {
+    "332": [[0, 1], [0, 5], [0, 7], [0, 10], [0, 11], [1, 5], [1, 7], [1, 9], [4, 5], [4, 11], [5, 9], [5, 11], [10, 11]],
+    "665/2": [[0, 4], [0, 9], [1, 4], [1, 10], [1, 11], [4, 7], [4, 9], [4, 10], [5, 7], [5, 10], [7, 9], [7, 10], [7, 11], [9, 10], [9, 11]]
+   },
+   "minimizing_set": [[0, 1], [0, 5], [0, 7], [0, 10], [0, 11], [1, 5], [1, 7], [1, 9], [4, 5], [4, 11], [5, 9], [5, 11], [10, 11]],
+   "gap_to_next_level": "1/2",
+   "moment_signs": ["negative", "positive"],
+   "inner_charge_signs": ["indefinite", "negative", "positive"],
+   "placements_meeting_the_sign_condition_alone": 0,
+   "sign_condition": false,
+   "verdict": "fail",
+   "fail_reasons": ["the minimizing set contains both signs", "a placement of the minimizing set changes sign between centres", "a placement of the minimizing set reads an indefinite inner charge"],
+   "placements_meeting_the_sign_condition_alone_of_28": 0,
+   "by_rule_on_the_minimizing_set": {
+    "load_centre_0": {
+     "moment_sign_counts": {
+      "negative": 4,
+      "positive": 9
+     },
+     "inner_charge_sign_counts": {
+      "indefinite": 4,
+      "negative": 5,
+      "positive": 4
+     }
+    },
+    "load_centre_5": {
+     "moment_sign_counts": {
+      "negative": 4,
+      "positive": 9
+     },
+     "inner_charge_sign_counts": {
+      "indefinite": 4,
+      "negative": 5,
+      "positive": 4
+     }
+    },
+    "load_rule_averaged_over_tied_centres": {
+     "moment_sign_counts": {
+      "negative": 4,
+      "positive": 9
+     }
+    },
+    "contact_energy_rule": {
+     "moment_sign_counts_over_placement_and_centre": {
+      "negative": 14
+     },
+     "inner_charge_sign_counts_over_placement_and_centre": {
+      "positive": 14
+     },
+     "placements_with_negative_moment_and_positive_inner_charge_at_every_centre": 13,
+     "placements_with_positive_moment_and_negative_inner_charge_at_every_centre": 0,
+     "placements": 13
+    }
+   },
+   "by_rule_on_all_28_placements": {
+    "load_centre_0": {
+     "moment_sign_counts": {
+      "negative": 13,
+      "positive": 15
+     },
+     "inner_charge_sign_counts": {
+      "indefinite": 10,
+      "negative": 7,
+      "positive": 11
+     }
+    },
+    "load_centre_5": {
+     "moment_sign_counts": {
+      "negative": 13,
+      "positive": 15
+     },
+     "inner_charge_sign_counts": {
+      "indefinite": 10,
+      "negative": 7,
+      "positive": 11
+     }
+    },
+    "load_rule_averaged_over_tied_centres": {
+     "moment_sign_counts": {
+      "negative": 14,
+      "positive": 14
+     }
+    },
+    "contact_energy_rule": {
+     "moment_sign_counts_over_placement_and_centre": {
+      "negative": 30,
+      "positive": 12
+     },
+     "inner_charge_sign_counts_over_placement_and_centre": {
+      "indefinite": 4,
+      "negative": 12,
+      "positive": 26
+     },
+     "placements_with_negative_moment_and_positive_inner_charge_at_every_centre": 16,
+     "placements_with_positive_moment_and_negative_inner_charge_at_every_centre": 4,
+     "placements": 28
+    }
+   },
+   "placements": [
+    {
+     "lower_weak_ports": [0, 1],
+     "energy": "332",
+     "minimizing_matchings": [[[4, 7], [5, 10], [9, 11]], [[4, 10], [5, 7], [9, 11]]],
+     "contact_centres_by_matching": [[3], [3]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 4],
+     "energy": "665/2",
+     "minimizing_matchings": [[[1, 10], [5, 7], [9, 11]], [[1, 11], [5, 7], [9, 10]], [[1, 11], [5, 10], [7, 9]]],
+     "contact_centres_by_matching": [[3, 6], [3, 6], [3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 5],
+     "energy": "332",
+     "minimizing_matchings": [[[1, 4], [7, 11], [9, 10]], [[1, 10], [4, 7], [9, 11]], [[1, 11], [4, 7], [9, 10]], [[1, 11], [4, 10], [7, 9]]],
+     "contact_centres_by_matching": [[3, 6], [3, 6], [3, 6], [3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 7],
+     "energy": "332",
+     "minimizing_matchings": [[[1, 4], [5, 10], [9, 11]]],
+     "contact_centres_by_matching": [[3]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 9],
+     "energy": "665/2",
+     "minimizing_matchings": [[[1, 4], [5, 10], [7, 11]], [[1, 11], [4, 7], [5, 10]], [[1, 11], [4, 10], [5, 7]]],
+     "contact_centres_by_matching": [[3, 6], [3, 6], [3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 10],
+     "energy": "332",
+     "minimizing_matchings": [[[1, 4], [5, 7], [9, 11]]],
+     "contact_centres_by_matching": [[3]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [0, 11],
+     "energy": "332",
+     "minimizing_matchings": [[[1, 4], [5, 7], [9, 10]], [[1, 4], [5, 10], [7, 9]]],
+     "contact_centres_by_matching": [[3], [3]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 4],
+     "energy": "665/2",
+     "minimizing_matchings": [[[0, 9], [5, 10], [7, 11]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 5],
+     "energy": "332",
+     "minimizing_matchings": [[[0, 4], [7, 11], [9, 10]], [[0, 9], [4, 10], [7, 11]]],
+     "contact_centres_by_matching": [[6], [6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 7],
+     "energy": "332",
+     "minimizing_matchings": [[[0, 4], [5, 10], [9, 11]]],
+     "contact_centres_by_matching": [[3]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 9],
+     "energy": "332",
+     "minimizing_matchings": [[[0, 4], [5, 10], [7, 11]]],
+     "contact_centres_by_matching": [[6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 10],
+     "energy": "665/2",
+     "minimizing_matchings": [[[0, 4], [5, 7], [9, 11]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [1, 11],
+     "energy": "665/2",
+     "minimizing_matchings": [[[0, 4], [5, 7], [9, 10]], [[0, 4], [5, 10], [7, 9]], [[0, 9], [4, 7], [5, 10]], [[0, 9], [4, 10], [5, 7]]],
+     "contact_centres_by_matching": [[3, 6], [3, 6], [3, 6], [3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [4, 5],
+     "energy": "332",
+     "minimizing_matchings": [[[0, 9], [1, 10], [7, 11]]],
+     "contact_centres_by_matching": [[6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [4, 7],
+     "energy": "665/2",
+     "minimizing_matchings": [[[0, 9], [1, 11], [5, 10]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [4, 9],
+     "energy": "665/2",
+     "minimizing_matchings": [[[0, 1], [5, 10], [7, 11]], [[0, 5], [1, 10], [7, 11]], [[0, 7], [1, 11], [5, 10]], [[0, 10], [1, 11], [5, 7]], [[0, 11], [1, 10], [5, 7]]],
+     "contact_centres_by_matching": [[6], [6], [6], [6], [6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [4, 10],
+     "energy": "665/2",
+     "minimizing_matchings": [[[0, 9], [1, 11], [5, 7]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [4, 11],
+     "energy": "332",
+     "minimizing_matchings": [[[0, 9], [1, 10], [5, 7]]],
+     "contact_centres_by_matching": [[6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [5, 7],
+     "energy": "665/2",
+     "minimizing_matchings": [[[0, 4], [1, 10], [9, 11]], [[0, 4], [1, 11], [9, 10]], [[0, 9], [1, 11], [4, 10]]],
+     "contact_centres_by_matching": [[3, 6], [3, 6], [3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [5, 9],
+     "energy": "332",
+     "minimizing_matchings": [[[0, 4], [1, 10], [7, 11]]],
+     "contact_centres_by_matching": [[6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [5, 10],
+     "energy": "665/2",
+     "minimizing_matchings": [[[0, 4], [1, 11], [7, 9]], [[0, 9], [1, 4], [7, 11]], [[0, 9], [1, 11], [4, 7]]],
+     "contact_centres_by_matching": [[3, 6], [3, 6], [3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [5, 11],
+     "energy": "332",
+     "minimizing_matchings": [[[0, 4], [1, 10], [7, 9]], [[0, 9], [1, 10], [4, 7]]],
+     "contact_centres_by_matching": [[6], [6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [7, 9],
+     "energy": "665/2",
+     "minimizing_matchings": [[[0, 4], [1, 11], [5, 10]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [7, 10],
+     "energy": "665/2",
+     "minimizing_matchings": [[[0, 4], [1, 5], [9, 11]], [[0, 4], [1, 11], [5, 9]], [[0, 5], [1, 4], [9, 11]], [[0, 9], [1, 4], [5, 11]], [[0, 9], [1, 11], [4, 5]]],
+     "contact_centres_by_matching": [[3], [3], [3], [3], [3]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [7, 11],
+     "energy": "665/2",
+     "minimizing_matchings": [[[0, 9], [1, 4], [5, 10]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [9, 10],
+     "energy": "665/2",
+     "minimizing_matchings": [[[0, 4], [1, 11], [5, 7]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [9, 11],
+     "energy": "665/2",
+     "minimizing_matchings": [[[0, 4], [1, 10], [5, 7]]],
+     "contact_centres_by_matching": [[3, 6]],
+     "sign_condition_alone": false
+    },
+    {
+     "lower_weak_ports": [10, 11],
+     "energy": "332",
+     "minimizing_matchings": [[[0, 9], [1, 4], [5, 7]]],
+     "contact_centres_by_matching": [[3]],
+     "sign_condition_alone": false
+    }
+   ]
+  }
+ },
+ "coupling_scan": {
+  "couplings": [0, 1, 2, 4, 8, 16, 32],
+  "verdict_by_coupling": {
+   "0": "fail",
+   "1": "fail",
+   "2": "fail",
+   "4": "fail",
+   "8": "fail",
+   "16": "fail",
+   "32": "fail"
+  },
+  "same_minimizing_set_at_every_positive_coupling": true,
+  "same_signs_at_every_positive_coupling": true,
+  "same_matchings_and_contact_centres_at_every_positive_coupling": true,
+  "minimizing_set_at_zero_coupling_equals_positive": true,
+  "selection_independent_of_the_coupling": false
+ },
+ "controls": {
+  "planted_energy": [
+   {
+    "coefficient_exchange_units_per_e_range_squared": 1000,
+    "smallest_step_of_the_averaged_moment": "2/3",
+    "spread_of_unplanted_energies": "1/2",
+    "minimizing_set": [[4, 7], [4, 9], [4, 10], [7, 9], [7, 10], [9, 10]],
+    "averaged_load_moments_on_the_set": ["-7/3"],
+    "averaged_moment_signs_on_the_set": ["negative"],
+    "follows_the_planted_term": true,
+    "item_4_on_the_set": {
+     "moment_signs": ["negative", "positive"],
+     "inner_charge_signs": ["indefinite", "negative", "positive"],
+     "placements_meeting_the_sign_condition_alone": 0,
+     "sign_condition": false
+    }
+   },
+   {
+    "coefficient_exchange_units_per_e_range_squared": -1000,
+    "smallest_step_of_the_averaged_moment": "2/3",
+    "spread_of_unplanted_energies": "1/2",
+    "minimizing_set": [[0, 5]],
+    "averaged_load_moments_on_the_set": ["3"],
+    "averaged_moment_signs_on_the_set": ["positive"],
+    "follows_the_planted_term": true,
+    "item_4_on_the_set": {
+     "moment_signs": ["negative", "positive"],
+     "inner_charge_signs": ["negative", "positive"],
+     "placements_meeting_the_sign_condition_alone": 0,
+     "sign_condition": false
+    }
+   }
+  ],
+  "planted_energy_passes": true,
+  "relabelling": {
+   "coupling": 8,
+   "classes": 420,
+   "permutations_per_class": 6,
+   "relabelled_snapshots_equal_to_the_original": 2520,
+   "compared": "mean, all 92 seam means, load and contact-energy centres, shells and signs"
+  },
+  "filed_position": {
+   "coupling": 8,
+   "filed_class_among_420_classes": {
+    "mean": "187/2",
+    "level_from_the_minimum": 3,
+    "levels": 5,
+    "strictly_lower": 269,
+    "equal_including_itself": 124,
+    "of": 420
+   },
+   "filed_placement_among_28_placements": {
+    "mean": "92",
+    "level_from_the_minimum": 0,
+    "levels": 2,
+    "strictly_lower": 0,
+    "equal_including_itself": 13,
+    "of": 28
+   },
+   "filed_matching_attains_the_least_mean_of_its_placement": false
+  },
+  "reader_calibration": {
+   "placements_meeting_the_sign_condition_alone_by_coupling": {
+    "0": 5,
+    "1": 0,
+    "2": 0,
+    "4": 0,
+    "8": 0,
+    "16": 0,
+    "32": 0
+   },
+   "placements_meeting_it_at_zero_coupling": [[0, 5], [4, 7], [4, 10], [7, 9], [9, 10]]
+  }
+ },
+ "charged_composite": {
+  "charged_ports": [0, 1, 5, 7, 9, 10, 11],
+  "charged_stocks": 7,
+  "neutral_stocks": 8,
+  "charged_classes": 105,
+  "equal_inventory": false,
+  "by_coupling": [
+   {
+    "coupling": 0,
+    "charged_filed": "13",
+    "neutral_filed": "27/2",
+    "charged_least": "23/2",
+    "neutral_least": "12",
+    "neutral_minus_charged_filed": "1/2",
+    "neutral_minus_charged_least": "1/2"
+   },
+   {
+    "coupling": 1,
+    "charged_filed": "24",
+    "neutral_filed": "47/2",
+    "charged_least": "45/2",
+    "neutral_least": "22",
+    "neutral_minus_charged_filed": "-1/2",
+    "neutral_minus_charged_least": "-1/2"
+   },
+   {
+    "coupling": 2,
+    "charged_filed": "35",
+    "neutral_filed": "67/2",
+    "charged_least": "67/2",
+    "neutral_least": "32",
+    "neutral_minus_charged_filed": "-3/2",
+    "neutral_minus_charged_least": "-3/2"
+   },
+   {
+    "coupling": 4,
+    "charged_filed": "57",
+    "neutral_filed": "107/2",
+    "charged_least": "111/2",
+    "neutral_least": "52",
+    "neutral_minus_charged_filed": "-7/2",
+    "neutral_minus_charged_least": "-7/2"
+   },
+   {
+    "coupling": 8,
+    "charged_filed": "101",
+    "neutral_filed": "187/2",
+    "charged_least": "199/2",
+    "neutral_least": "92",
+    "neutral_minus_charged_filed": "-15/2",
+    "neutral_minus_charged_least": "-15/2"
+   },
+   {
+    "coupling": 16,
+    "charged_filed": "189",
+    "neutral_filed": "347/2",
+    "charged_least": "375/2",
+    "neutral_least": "172",
+    "neutral_minus_charged_filed": "-31/2",
+    "neutral_minus_charged_least": "-31/2"
+   },
+   {
+    "coupling": 32,
+    "charged_filed": "365",
+    "neutral_filed": "667/2",
+    "charged_least": "727/2",
+    "neutral_least": "332",
+    "neutral_minus_charged_filed": "-63/2",
+    "neutral_minus_charged_least": "-63/2"
+   }
+  ]
+ },
+ "colour_sector_minimum": {
+  "coupling": 8,
+  "arithmetic": "floating point; levels separated at 1e-9",
+  "lowest_eigenvalue_by_placement": [
+   {
+    "lower_weak_ports": [0, 1],
+    "value": 91.14921894,
+    "least_three_pair_mean": "92"
+   },
+   {
+    "lower_weak_ports": [0, 4],
+    "value": 91.6339746,
+    "least_three_pair_mean": "185/2"
+   },
+   {
+    "lower_weak_ports": [0, 5],
+    "value": 90.69722436,
+    "least_three_pair_mean": "92"
+   },
+   {
+    "lower_weak_ports": [0, 7],
+    "value": 91.42187824,
+    "least_three_pair_mean": "92"
+   },
+   {
+    "lower_weak_ports": [0, 9],
+    "value": 91.6339746,
+    "least_three_pair_mean": "185/2"
+   },
+   {
+    "lower_weak_ports": [0, 10],
+    "value": 91.42187824,
+    "least_three_pair_mean": "92"
+   },
+   {
+    "lower_weak_ports": [0, 11],
+    "value": 91.14921894,
+    "least_three_pair_mean": "92"
+   },
+   {
+    "lower_weak_ports": [1, 4],
+    "value": 91.92187824,
+    "least_three_pair_mean": "185/2"
+   },
+   {
+    "lower_weak_ports": [1, 5],
+    "value": 91.14921894,
+    "least_three_pair_mean": "92"
+   },
+   {
+    "lower_weak_ports": [1, 7],
+    "value": 91.54128094,
+    "least_three_pair_mean": "92"
+   },
+   {
+    "lower_weak_ports": [1, 9],
+    "value": 91.54128094,
+    "least_three_pair_mean": "92"
+   },
+   {
+    "lower_weak_ports": [1, 10],
+    "value": 91.92187824,
+    "least_three_pair_mean": "185/2"
+   },
+   {
+    "lower_weak_ports": [1, 11],
+    "value": 92.0,
+    "least_three_pair_mean": "185/2"
+   },
+   {
+    "lower_weak_ports": [4, 5],
+    "value": 91.42187824,
+    "least_three_pair_mean": "92"
+   },
+   {
+    "lower_weak_ports": [4, 7],
+    "value": 92.04128094,
+    "least_three_pair_mean": "185/2"
+   },
+   {
+    "lower_weak_ports": [4, 9],
+    "value": 91.88196601,
+    "least_three_pair_mean": "185/2"
+   },
+   {
+    "lower_weak_ports": [4, 10],
+    "value": 92.5,
+    "least_three_pair_mean": "185/2"
+   },
+   {
+    "lower_weak_ports": [4, 11],
+    "value": 91.54128094,
+    "least_three_pair_mean": "92"
+   },
+   {
+    "lower_weak_ports": [5, 7],
+    "value": 91.6339746,
+    "least_three_pair_mean": "185/2"
+   },
+   {
+    "lower_weak_ports": [5, 9],
+    "value": 91.42187824,
+    "least_three_pair_mean": "92"
+   },
+   {
+    "lower_weak_ports": [5, 10],
+    "value": 91.6339746,
+    "least_three_pair_mean": "185/2"
+   },
+   {
+    "lower_weak_ports": [5, 11],
+    "value": 91.14921894,
+    "least_three_pair_mean": "92"
+   },
+   {
+    "lower_weak_ports": [7, 9],
+    "value": 92.5,
+    "least_three_pair_mean": "185/2"
+   },
+   {
+    "lower_weak_ports": [7, 10],
+    "value": 91.88196601,
+    "least_three_pair_mean": "185/2"
+   },
+   {
+    "lower_weak_ports": [7, 11],
+    "value": 91.92187824,
+    "least_three_pair_mean": "185/2"
+   },
+   {
+    "lower_weak_ports": [9, 10],
+    "value": 92.04128094,
+    "least_three_pair_mean": "185/2"
+   },
+   {
+    "lower_weak_ports": [9, 11],
+    "value": 91.92187824,
+    "least_three_pair_mean": "185/2"
+   },
+   {
+    "lower_weak_ports": [10, 11],
+    "value": 91.54128094,
+    "least_three_pair_mean": "92"
+   }
+  ],
+  "minimizing_set": [[0, 5]],
+  "least_value": 90.69722436,
+  "gap_to_next_level": 0.45199458,
+  "load_rule_readings_on_the_set": {
+   "0,5": {
+    "0": {
+     "second_moment_e_range_squared": "3",
+     "moment_sign": "positive",
+     "inner_charge_sign": "negative"
+    },
+    "5": {
+     "second_moment_e_range_squared": "3",
+     "moment_sign": "positive",
+     "inner_charge_sign": "negative"
+    }
+   }
+  },
+  "load_rule_moment_signs_on_the_set": ["positive"],
+  "contact_energy_centres_read": false
+ }
+}
