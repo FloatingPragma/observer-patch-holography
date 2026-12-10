@@ -1,8 +1,10 @@
-# Row 29 · The face step forced by Gauss, face locality and resting charges
+# Row 29 · The two-stage steps that keep Gauss, rest and face locality
 
 Take every linear two-stage update of seam readings $E$ and face readings $B$: first $B' = B - NE$, then $E' = E + MB'$. On a chart where the boundary of every face holds exactly one cycle, Gauss at gain one with face locality forces the seam write $M = C\Lambda$, and resting charges at rest with face locality force the face read $N = VC^{\top}$, with free diagonal matrices $\Lambda$ and $V$. The seam readings then obey $E_{t+1} - 2E_t + E_{t-1} = -CKC^{\top}E_t$ with one weight $K_f = \lambda_f\nu_f$ per face.
 
-Exact elimination finds both solution spaces of dimension equal to the number of faces on the fully enrolled and the registered sphere of Levels 1 to 4, on sixteen further Level 1 seeds and on the Level 202 camera of the row 29 record. The registered step lies in both. The three camera receivers separate a changed law that breaks either requirement from the registered step at the first tick.
+Exact elimination finds both solution spaces of dimension equal to the number of faces on the fully enrolled and the registered sphere of Levels 1 to 4, on sixteen further Level 1 seeds and on the Level 202 camera of the row 29 record. The registered step lies in both. The three camera receivers separate a changed law that breaks either requirement from the registered step within two ticks: the changed face read at the first tick, and the changed seam write at the second tick on receiver 19.
+
+**Audit.** An [independent audit of 10 December 2026](../../AUDIT_20261210.md#audit-of-the-row-29-step-record) confirms the mathematics and the receipt and reads the result as a count inside a declared class. It is no forcing of the field step from independent requirements, and neither the grade of row 29 nor its expected mark changes. Three findings decide this. The requirement that resting charges stay at rest is no observation of the law: no registered operation relaxes a field to its potential field, and the requirement restates the face read through its kernel. The two-stage class carries the wave: the one-stage update $E' = E - \tfrac{1}{9}CC^{\top}E$ keeps every Gauss sum, fixes every resting field, is face-local and decays. The zero step and negative weights meet all three requirements, so waves and their speed rest on the declared positive weights and the calendar. The Lean lemmas prove the statement for one cycle in local form; charts, bridges and several cycles are prose and finite checks. The earlier [classification of the local quadratic action](../../../../../../code/maxwell_local_selection/PROOF.md) holds the same selection with the same limit.
 
 The weights $K_f$, the time unit, the faces of the chart and the class of steps stay declared. Reversibility selects nothing in this class. [Record](forced-step.json) · [Program](forced_step.py) · [Tests](test_forced_step.py) · [Lean lemmas for one cycle](CycleCirculation.lean)
 
@@ -58,7 +60,7 @@ $Q$ is positive definite exactly when every $K_f > 0$ and the largest eigenvalue
 
 ## Finite check
 
-The unknowns are the entries of $M$, or of $N$, on pairs of a face and a seam of its boundary. The equations are $DM = 0$, or $ND^{\top} = 0$, one per face and owner of its boundary graph. The dimension is the count of unknowns minus the exact rank, by fraction-free integer elimination. Both dimensions agree on every chart, as statement 1 requires.
+The unknowns are the entries of $M$, or of $N$, on pairs of a face and a seam of its boundary. The equations are $DM = 0$, or $ND^{\top} = 0$, one per face and owner of its boundary graph. The dimension is the count of unknowns minus the exact rank, by fraction-free integer elimination. Both dimensions agree on every chart, as statement 1 requires. The two linear systems are one matrix, so this agreement cannot fail and checks no more than the count itself.
 
 | Chart | Owners | Seams | Faces | Bridges | Faces with one simple cycle | One cycle with bridges | Several cycles | Dimension of (G) with (L) | Dimension of (S) with (L) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -84,7 +86,7 @@ The sphere charts are the declared chart of observer 0: its enrolled component, 
 
 ## Changed laws that the receivers separate
 
-Every changed law keeps the chart, the areas, the step $h$ and the two-stage form and changes one table. The counts are failures on the camera chart: nonzero entries of $DM$ for (G), entries off the boundary for (L), nonzero entries of $ND^{\top}$ for (S). $W$ is the diagonal matrix that gives each seam half the summed area of the faces on its sides, and $\lvert C\rvert$ is the unsigned incidence.
+Every changed law keeps the chart, the areas, the step $h$ and the two-stage form and changes one table, or the step $h$ in both tables for `other_time_unit`. The counts are failures on the camera chart: nonzero entries of $DM$ for (G), entries off the boundary for (L), nonzero entries of $ND^{\top}$ for (S). $W$ is the diagonal matrix that gives each seam half the summed area of the faces on its sides, and $\lvert C\rvert$ is the unsigned incidence.
 
 | Law | Changed table | (G) | (L) | (S) |
 | --- | --- | ---: | ---: | ---: |
