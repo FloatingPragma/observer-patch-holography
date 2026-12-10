@@ -16,7 +16,7 @@ On the declared c3 calendar one field update accompanies every comparison. Each 
 
 On independent banks the stations count the odd herald frequency $p$, the receiver sign $M$ after marking the source route, and the receiver sign $E$ conditioned on the other herald with erasure enabled. Ignoring a complete two-outcome source read gives the same reduced receiver records as marking the routes. Thus $M=pO+(1-p)E$, which predicts the missing sign $O$ on the odd herald. Both source outcomes are retained in this comparison. The vacuum calibration uses both receiver quadratures. Its visibility is the same for any known common coherent displacement, up to the calibrated reference phase.
 
-| Binary comparison | Simultaneous 99% interval, rounded outward |
+| Binary reading | Simultaneous 99% interval, rounded outward |
 |---|---:|
 | Odd source herald frequency | 0.02591 to 0.02612 |
 | Receiver sign with the source route marked | 0.27851 to 0.27940 |
