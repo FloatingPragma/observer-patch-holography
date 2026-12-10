@@ -1,0 +1,1092 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "release_data_read": false,
+ "seed": null,
+ "preregistration_sha256": "997eb775e687541c56a795d8f8fd30aa6c0a317f30e893d413af767f5b3a36b3",
+ "inputs_sha256": {
+  "model/candidate_laws/reciprocal_seam/SPEC.md": "2ad70fc0230d88d299fde295ea3cdc0b0e8025b3179d5d76ab1ac978c8ab0551",
+  "model/candidate_laws/reciprocal_seam/coupled/make_tables.py": "ac1ca382c1f16e02498db83818384a1c39466edd681db0034de313cc5c29ca00",
+  "model/candidate_laws/reciprocal_seam/coupled/gauge/atomic-rechart.json": "5a2c60a59c2ee4142c04240a2e927866aea42b4ca4a4d26ba7269ae73d427fd5",
+  "model/candidate_laws/reciprocal_seam/electric.py": "990a421bad592d30eed5459e770b384b2e7720faafda13c3e87ad98f4c3de76d",
+  "model/experiments/joined_seam/current_epoch.py": "e84de46ad683e722cade9bac1bf97a3ac47f719b0994b022da370e11850b981d",
+  "model/experiments/joined_seam/replay.py": "d777cf61d5647650e452575ffcd6a68ab5aa636987ebf69145db801bc0566806",
+  "model/candidate_laws/reciprocal_seam/openwave/experiments/sky_turn/cyc20.py": "a0e6033c36d3c55f121f9065f816021c9b641109214cf2c4c4effe4d7b8d1ec1",
+  "model/candidate_laws/reciprocal_seam/openwave/premises/spin_and_exchange/lifts.py": "1ab006b74e35d149380e036d95cbcea3b5ced4395ed55d96a9a25078a7bb5b6e"
+ },
+ "arithmetic": "exact in the field of twentieth roots of unity; one float comparison in K3",
+ "T1_registered_two_pulse_family": {
+  "ports": [
+   {
+    "port": 0,
+    "opposite": 3,
+    "lower_c_at_half_one_three_halves_two_turns": [
+     "-1",
+     "1",
+     "-1",
+     "1"
+    ],
+    "lower_reads_minus_e_at_half_and_one_turn": [
+     "1",
+     "1"
+    ],
+    "polar_c_at_half_one_two_turns": [
+     "-1",
+     "1",
+     "1"
+    ],
+    "planted_c_at_half_one_two_turns": [
+     "~0.000000000000+0.850650808352i",
+     "-1",
+     "1"
+    ]
+   },
+   {
+    "port": 1,
+    "opposite": 2,
+    "lower_c_at_half_one_three_halves_two_turns": [
+     "-1",
+     "1",
+     "-1",
+     "1"
+    ],
+    "lower_reads_minus_e_at_half_and_one_turn": [
+     "1",
+     "1"
+    ],
+    "polar_c_at_half_one_two_turns": [
+     "-1",
+     "1",
+     "1"
+    ],
+    "planted_c_at_half_one_two_turns": [
+     "0",
+     "-1",
+     "1"
+    ]
+   },
+   {
+    "port": 2,
+    "opposite": 1,
+    "lower_c_at_half_one_three_halves_two_turns": [
+     "-1",
+     "1",
+     "-1",
+     "1"
+    ],
+    "lower_reads_minus_e_at_half_and_one_turn": [
+     "1",
+     "1"
+    ],
+    "polar_c_at_half_one_two_turns": [
+     "-1",
+     "1",
+     "1"
+    ],
+    "planted_c_at_half_one_two_turns": [
+     "0",
+     "-1",
+     "1"
+    ]
+   },
+   {
+    "port": 3,
+    "opposite": 0,
+    "lower_c_at_half_one_three_halves_two_turns": [
+     "-1",
+     "1",
+     "-1",
+     "1"
+    ],
+    "lower_reads_minus_e_at_half_and_one_turn": [
+     "1",
+     "1"
+    ],
+    "polar_c_at_half_one_two_turns": [
+     "-1",
+     "1",
+     "1"
+    ],
+    "planted_c_at_half_one_two_turns": [
+     "~-0.000000000000-0.850650808352i",
+     "-1",
+     "1"
+    ]
+   },
+   {
+    "port": 4,
+    "opposite": 7,
+    "lower_c_at_half_one_three_halves_two_turns": [
+     "-1",
+     "1",
+     "-1",
+     "1"
+    ],
+    "lower_reads_minus_e_at_half_and_one_turn": [
+     "1",
+     "1"
+    ],
+    "polar_c_at_half_one_two_turns": [
+     "-1",
+     "1",
+     "1"
+    ],
+    "planted_c_at_half_one_two_turns": [
+     "0",
+     "-1",
+     "1"
+    ]
+   },
+   {
+    "port": 5,
+    "opposite": 6,
+    "lower_c_at_half_one_three_halves_two_turns": [
+     "-1",
+     "1",
+     "-1",
+     "1"
+    ],
+    "lower_reads_minus_e_at_half_and_one_turn": [
+     "1",
+     "1"
+    ],
+    "polar_c_at_half_one_two_turns": [
+     "-1",
+     "1",
+     "1"
+    ],
+    "planted_c_at_half_one_two_turns": [
+     "~-0.000000000000+0.525731112119i",
+     "-1",
+     "1"
+    ]
+   },
+   {
+    "port": 6,
+    "opposite": 5,
+    "lower_c_at_half_one_three_halves_two_turns": [
+     "-1",
+     "1",
+     "-1",
+     "1"
+    ],
+    "lower_reads_minus_e_at_half_and_one_turn": [
+     "1",
+     "1"
+    ],
+    "polar_c_at_half_one_two_turns": [
+     "-1",
+     "1",
+     "1"
+    ],
+    "planted_c_at_half_one_two_turns": [
+     "~0.000000000000-0.525731112119i",
+     "-1",
+     "1"
+    ]
+   },
+   {
+    "port": 7,
+    "opposite": 4,
+    "lower_c_at_half_one_three_halves_two_turns": [
+     "-1",
+     "1",
+     "-1",
+     "1"
+    ],
+    "lower_reads_minus_e_at_half_and_one_turn": [
+     "1",
+     "1"
+    ],
+    "polar_c_at_half_one_two_turns": [
+     "-1",
+     "1",
+     "1"
+    ],
+    "planted_c_at_half_one_two_turns": [
+     "0",
+     "-1",
+     "1"
+    ]
+   },
+   {
+    "port": 8,
+    "opposite": 11,
+    "lower_c_at_half_one_three_halves_two_turns": [
+     "-1",
+     "1",
+     "-1",
+     "1"
+    ],
+    "lower_reads_minus_e_at_half_and_one_turn": [
+     "1",
+     "1"
+    ],
+    "polar_c_at_half_one_two_turns": [
+     "-1",
+     "1",
+     "1"
+    ],
+    "planted_c_at_half_one_two_turns": [
+     "~-0.000000000000-0.850650808352i",
+     "-1",
+     "1"
+    ]
+   },
+   {
+    "port": 9,
+    "opposite": 10,
+    "lower_c_at_half_one_three_halves_two_turns": [
+     "-1",
+     "1",
+     "-1",
+     "1"
+    ],
+    "lower_reads_minus_e_at_half_and_one_turn": [
+     "1",
+     "1"
+    ],
+    "polar_c_at_half_one_two_turns": [
+     "-1",
+     "1",
+     "1"
+    ],
+    "planted_c_at_half_one_two_turns": [
+     "~0.000000000000-0.525731112119i",
+     "-1",
+     "1"
+    ]
+   },
+   {
+    "port": 10,
+    "opposite": 9,
+    "lower_c_at_half_one_three_halves_two_turns": [
+     "-1",
+     "1",
+     "-1",
+     "1"
+    ],
+    "lower_reads_minus_e_at_half_and_one_turn": [
+     "1",
+     "1"
+    ],
+    "polar_c_at_half_one_two_turns": [
+     "-1",
+     "1",
+     "1"
+    ],
+    "planted_c_at_half_one_two_turns": [
+     "~-0.000000000000+0.525731112119i",
+     "-1",
+     "1"
+    ]
+   },
+   {
+    "port": 11,
+    "opposite": 8,
+    "lower_c_at_half_one_three_halves_two_turns": [
+     "-1",
+     "1",
+     "-1",
+     "1"
+    ],
+    "lower_reads_minus_e_at_half_and_one_turn": [
+     "1",
+     "1"
+    ],
+    "polar_c_at_half_one_two_turns": [
+     "-1",
+     "1",
+     "1"
+    ],
+    "planted_c_at_half_one_two_turns": [
+     "~0.000000000000+0.850650808352i",
+     "-1",
+     "1"
+    ]
+   }
+  ],
+  "example_series_j_0_to_20": {
+   "port": 2,
+   "step_degrees": 36,
+   "lower_bright": [
+    "1",
+    "5/8 + 1/8*sqrt(5)",
+    "3/8 + 1/8*sqrt(5)",
+    "5/8 - 1/8*sqrt(5)",
+    "3/8 - 1/8*sqrt(5)",
+    "0",
+    "3/8 - 1/8*sqrt(5)",
+    "5/8 - 1/8*sqrt(5)",
+    "3/8 + 1/8*sqrt(5)",
+    "5/8 + 1/8*sqrt(5)",
+    "1",
+    "5/8 + 1/8*sqrt(5)",
+    "3/8 + 1/8*sqrt(5)",
+    "5/8 - 1/8*sqrt(5)",
+    "3/8 - 1/8*sqrt(5)",
+    "0",
+    "3/8 - 1/8*sqrt(5)",
+    "5/8 - 1/8*sqrt(5)",
+    "3/8 + 1/8*sqrt(5)",
+    "5/8 + 1/8*sqrt(5)",
+    "1"
+   ],
+   "polar_bright": [
+    "1",
+    "5/8 + 1/8*sqrt(5)",
+    "3/8 + 1/8*sqrt(5)",
+    "5/8 - 1/8*sqrt(5)",
+    "3/8 - 1/8*sqrt(5)",
+    "0",
+    "3/8 - 1/8*sqrt(5)",
+    "5/8 - 1/8*sqrt(5)",
+    "3/8 + 1/8*sqrt(5)",
+    "5/8 + 1/8*sqrt(5)",
+    "1",
+    "5/8 + 1/8*sqrt(5)",
+    "3/8 + 1/8*sqrt(5)",
+    "5/8 - 1/8*sqrt(5)",
+    "3/8 - 1/8*sqrt(5)",
+    "0",
+    "3/8 - 1/8*sqrt(5)",
+    "5/8 - 1/8*sqrt(5)",
+    "3/8 + 1/8*sqrt(5)",
+    "5/8 + 1/8*sqrt(5)",
+    "1"
+   ],
+   "planted_bright": [
+    "1",
+    "~0.975528258148",
+    "5/8 + 1/8*sqrt(5)",
+    "~0.793892626146",
+    "3/8 + 1/8*sqrt(5)",
+    "1/2",
+    "5/8 - 1/8*sqrt(5)",
+    "~0.206107373854",
+    "3/8 - 1/8*sqrt(5)",
+    "~0.024471741852",
+    "0",
+    "~0.024471741852",
+    "3/8 - 1/8*sqrt(5)",
+    "~0.206107373854",
+    "5/8 - 1/8*sqrt(5)",
+    "1/2",
+    "3/8 + 1/8*sqrt(5)",
+    "~0.793892626146",
+    "5/8 + 1/8*sqrt(5)",
+    "~0.975528258148",
+    "1"
+   ],
+   "lower_reads_minus_e": [
+    "1",
+    "3/8 + 1/8*sqrt(5)",
+    "3/8 - 1/8*sqrt(5)",
+    "3/8 - 1/8*sqrt(5)",
+    "3/8 + 1/8*sqrt(5)",
+    "1",
+    "3/8 + 1/8*sqrt(5)",
+    "3/8 - 1/8*sqrt(5)",
+    "3/8 - 1/8*sqrt(5)",
+    "3/8 + 1/8*sqrt(5)",
+    "1",
+    "3/8 + 1/8*sqrt(5)",
+    "3/8 - 1/8*sqrt(5)",
+    "3/8 - 1/8*sqrt(5)",
+    "3/8 + 1/8*sqrt(5)",
+    "1",
+    "3/8 + 1/8*sqrt(5)",
+    "3/8 - 1/8*sqrt(5)",
+    "3/8 - 1/8*sqrt(5)",
+    "3/8 + 1/8*sqrt(5)",
+    "1"
+   ]
+  },
+  "ports_where_the_colour_block_is_the_rotation_by_j_36deg_and_the_weak_block_is_cos_minus_i_sin_w_sigma": 12,
+  "ports_where_re_c_of_the_lower_single_equals_cos_j_36deg_at_every_j": 12,
+  "ports_where_the_polar_control_equals_cos_j_36deg_at_every_j": 12,
+  "ports_where_the_lower_single_reads_plus_one_after_one_full_turn": 12,
+  "ports_where_the_lower_single_reads_minus_one_after_one_full_turn": 0,
+  "ports_where_the_planted_record_reads_minus_one_then_plus_one": 12,
+  "ports_where_five_registered_vertex_turns_are_the_identity": 12
+ },
+ "T2_powers_of_the_certificate_lifts": {
+  "full_turn_sign_on_the_lower_single_by_order_of_the_port_map": {
+   "5": {
+    "maps": 24,
+    "both_words_minus_one": 0,
+    "both_words_plus_one": 0,
+    "one_word_each": 24,
+    "shortest_word_minus_one": 14,
+    "shortest_word_plus_one": 10
+   },
+   "2": {
+    "maps": 15,
+    "both_words_minus_one": 15,
+    "both_words_plus_one": 0,
+    "one_word_each": 0,
+    "shortest_word_minus_one": 15,
+    "shortest_word_plus_one": 0
+   },
+   "3": {
+    "maps": 20,
+    "both_words_minus_one": 0,
+    "both_words_plus_one": 0,
+    "one_word_each": 20,
+    "shortest_word_minus_one": 8,
+    "shortest_word_plus_one": 12
+   }
+  },
+  "port_maps_read": 59,
+  "lifts_read": 118,
+  "lifts_reading_plus_one": 44,
+  "lifts_reading_minus_one": 74,
+  "lifts_with_the_certificate_port_map_on_all_twelve_generators": 120,
+  "lifts_with_unit_determinant_on_both_blocks": 120,
+  "words_of_the_identity_map": {
+   "[]": {
+    "colour_1": "1",
+    "colour_2": "1",
+    "colour_3": "1",
+    "upper": "1",
+    "lower": "1",
+    "double": "1"
+   },
+   "[2,2,6,2,2,6]": {
+    "colour_1": "1",
+    "colour_2": "1",
+    "colour_3": "1",
+    "upper": "-1",
+    "lower": "-1",
+    "double": "1"
+   }
+  }
+ },
+ "T3_one_exposure_of_the_registered_generator": {
+  "ports_where_the_exposure_of_360deg_is_the_identity_on_the_five_levels": 12,
+  "ports_where_the_weak_block_is_exp_minus_i_t_over_2_times_the_turn_by_t_about_w": 12,
+  "lower_c_after_the_full_exposure_by_port": [
+   "1",
+   "1",
+   "1",
+   "1",
+   "1",
+   "1",
+   "1",
+   "1",
+   "1",
+   "1",
+   "1",
+   "1"
+  ],
+  "example_port": 2,
+  "example_lower_bright_j_0_to_10": [
+   "1",
+   "13/16 + 1/16*sqrt(5)",
+   "11/16 + 1/16*sqrt(5)",
+   "13/16 - 1/16*sqrt(5)",
+   "11/16 - 1/16*sqrt(5)",
+   "1/2",
+   "11/16 - 1/16*sqrt(5)",
+   "13/16 - 1/16*sqrt(5)",
+   "11/16 + 1/16*sqrt(5)",
+   "13/16 + 1/16*sqrt(5)",
+   "1"
+  ]
+ },
+ "F_fixed_charge": {
+  "half_turn_lifts": 30,
+  "probability_that_the_lower_single_reads_minus_e_after_one_half_turn_counts": {
+   "1/4": 8,
+   "3/8 - 1/8*sqrt(5)": 8,
+   "3/8 + 1/8*sqrt(5)": 8,
+   "0": 4,
+   "1": 2
+  },
+  "lifts_that_keep_the_charge": 2,
+  "lifts_that_fail_the_fixed_charge_reading": 28,
+  "maps_that_keep_the_charge": [
+   [
+    11,
+    2,
+    1,
+    8,
+    7,
+    10,
+    9,
+    4,
+    3,
+    6,
+    5,
+    0
+   ]
+  ],
+  "charge_keeping_lifts": [
+   {
+    "port_map": [
+     11,
+     2,
+     1,
+     8,
+     7,
+     10,
+     9,
+     4,
+     3,
+     6,
+     5,
+     0
+    ],
+    "word": [
+     6,
+     2,
+     2,
+     2,
+     6,
+     6,
+     6
+    ],
+    "amplitude_after_1_2_3_4_half_turns": {
+     "colour_1": [
+      "-1",
+      "1",
+      "-1",
+      "1"
+     ],
+     "colour_2": [
+      "-1",
+      "1",
+      "-1",
+      "1"
+     ],
+     "colour_3": [
+      "1",
+      "1",
+      "1",
+      "1"
+     ],
+     "upper": [
+      "i",
+      "-1",
+      "-i",
+      "1"
+     ],
+     "lower": [
+      "-i",
+      "-1",
+      "i",
+      "1"
+     ],
+     "double": [
+      "1",
+      "1",
+      "1",
+      "1"
+     ]
+    },
+    "lower_reads_minus_e_after_1_2_3_4_half_turns": [
+     "1",
+     "1",
+     "1",
+     "1"
+    ],
+    "lower_reads_minus_e_after_each_vertex_turn_of_one_half_turn": [
+     "3/4",
+     "1/2",
+     "1/4",
+     "5/8 + 1/8*sqrt(5)",
+     "5/8 + 1/8*sqrt(5)",
+     "3/4",
+     "1"
+    ],
+    "bright_after_one_and_two_full_turns": {
+     "colour_1": [
+      "1",
+      "1"
+     ],
+     "colour_2": [
+      "1",
+      "1"
+     ],
+     "colour_3": [
+      "1",
+      "1"
+     ],
+     "upper": [
+      "0",
+      "1"
+     ],
+     "lower": [
+      "0",
+      "1"
+     ],
+     "double": [
+      "1",
+      "1"
+     ]
+    }
+   },
+   {
+    "port_map": [
+     11,
+     2,
+     1,
+     8,
+     7,
+     10,
+     9,
+     4,
+     3,
+     6,
+     5,
+     0
+    ],
+    "word": [
+     6,
+     2,
+     2,
+     2,
+     2,
+     6,
+     6,
+     2
+    ],
+    "amplitude_after_1_2_3_4_half_turns": {
+     "colour_1": [
+      "-1",
+      "1",
+      "-1",
+      "1"
+     ],
+     "colour_2": [
+      "-1",
+      "1",
+      "-1",
+      "1"
+     ],
+     "colour_3": [
+      "1",
+      "1",
+      "1",
+      "1"
+     ],
+     "upper": [
+      "-i",
+      "-1",
+      "i",
+      "1"
+     ],
+     "lower": [
+      "i",
+      "-1",
+      "-i",
+      "1"
+     ],
+     "double": [
+      "1",
+      "1",
+      "1",
+      "1"
+     ]
+    },
+    "lower_reads_minus_e_after_1_2_3_4_half_turns": [
+     "1",
+     "1",
+     "1",
+     "1"
+    ],
+    "lower_reads_minus_e_after_each_vertex_turn_of_one_half_turn": [
+     "3/4",
+     "1/2",
+     "1/4",
+     "5/8 + 1/8*sqrt(5)",
+     "3/8 - 1/8*sqrt(5)",
+     "1/2",
+     "3/8 - 1/8*sqrt(5)",
+     "1"
+    ],
+    "bright_after_one_and_two_full_turns": {
+     "colour_1": [
+      "1",
+      "1"
+     ],
+     "colour_2": [
+      "1",
+      "1"
+     ],
+     "colour_3": [
+      "1",
+      "1"
+     ],
+     "upper": [
+      "0",
+      "1"
+     ],
+     "lower": [
+      "0",
+      "1"
+     ],
+     "double": [
+      "1",
+      "1"
+     ]
+    }
+   }
+  ]
+ },
+ "D_port_sum_and_relift": {
+  "registered_port_sum_diagonal": [
+   "4",
+   "4",
+   "4",
+   "-6",
+   "-6"
+  ],
+  "port_sum_is_scalar_on_each_block": true,
+  "exposure_of_the_port_sum_at_90deg": {
+   "colour": "1",
+   "weak": "-1"
+  },
+  "it_equals_the_certificate_word_of_the_identity_map": true,
+  "exposure_of_the_port_sum_at_45deg": {
+   "colour": "-1",
+   "weak": "i"
+  },
+  "charge_keeping_half_turn_relifted_by_the_45deg_exposure": [
+   {
+    "certificate_word": [
+     6,
+     2,
+     2,
+     2,
+     6,
+     6,
+     6
+    ],
+    "same_port_map_on_all_twelve_generators": true,
+    "determinant_on_the_five_level_code": "1",
+    "determinant_on_colour_and_weak_blocks": [
+     "-1",
+     "-1"
+    ],
+    "two_half_turns_are_the_identity_on_the_five_levels": true,
+    "amplitude_after_1_and_2_half_turns": {
+     "colour_1": [
+      "1",
+      "1"
+     ],
+     "colour_2": [
+      "1",
+      "1"
+     ],
+     "colour_3": [
+      "-1",
+      "1"
+     ],
+     "upper": [
+      "-1",
+      "1"
+     ],
+     "lower": [
+      "1",
+      "1"
+     ],
+     "double": [
+      "-1",
+      "1"
+     ]
+    },
+    "lower_reads_minus_e_after_1_and_2_half_turns": [
+     "1",
+     "1"
+    ]
+   },
+   {
+    "certificate_word": [
+     6,
+     2,
+     2,
+     2,
+     2,
+     6,
+     6,
+     2
+    ],
+    "same_port_map_on_all_twelve_generators": true,
+    "determinant_on_the_five_level_code": "1",
+    "determinant_on_colour_and_weak_blocks": [
+     "-1",
+     "-1"
+    ],
+    "two_half_turns_are_the_identity_on_the_five_levels": true,
+    "amplitude_after_1_and_2_half_turns": {
+     "colour_1": [
+      "1",
+      "1"
+     ],
+     "colour_2": [
+      "1",
+      "1"
+     ],
+     "colour_3": [
+      "-1",
+      "1"
+     ],
+     "upper": [
+      "1",
+      "1"
+     ],
+     "lower": [
+      "-1",
+      "1"
+     ],
+     "double": [
+      "-1",
+      "1"
+     ]
+    },
+    "lower_reads_minus_e_after_1_and_2_half_turns": [
+     "1",
+     "1"
+    ]
+   }
+  ]
+ },
+ "E_half_sky_turn": {
+  "ports_where_the_weak_block_of_the_half_sky_turn_is_minus_identity": 12,
+  "ports_where_it_is_plus_identity": 0,
+  "ports_where_the_colour_block_is_the_half_turn_about_the_port_axis_and_no_multiple_of_the_identity": 12,
+  "ports_where_the_polar_control_reads_minus_one": 12,
+  "ports_where_the_planted_record_is_returned_in_every_state": 0,
+  "classification": "DECLARED IDENTITY"
+ },
+ "J_generator_of_the_registered_turn": {
+  "ports_where_the_generator_reads_plus_1_and_minus_1_on_the_weak_pair": 12,
+  "ports_where_it_reads_plus_half_and_minus_half_on_the_weak_pair": 0,
+  "ports_where_it_reads_plus_1_0_minus_1_on_the_colour_triple": 12,
+  "trace_of_the_weak_block_of_the_registered_vertex_turn": [
+   "-1/2 + 1/2*sqrt(5)"
+  ],
+  "trace_of_a_turn_of_72deg_on_a_record_of_magnitude_one_half": [
+   "1/2 + 1/2*sqrt(5)"
+  ]
+ },
+ "P_planted_record_along_the_same_words": {
+  "note": "added after the first run of T1 to J; no criterion of prereg.json reads it",
+  "words_whose_planted_lift_has_the_certificate_port_map": 120,
+  "full_turn_words_read": 118,
+  "planted_minus_one_and_lower_minus_one": 46,
+  "planted_minus_one_and_lower_plus_one": 10,
+  "planted_plus_one_and_lower_minus_one": 28,
+  "planted_plus_one_and_lower_plus_one": 34,
+  "words_the_planted_record_reads_minus_one": 56,
+  "words_the_planted_record_reads_plus_one": 62,
+  "words_where_the_two_signs_agree": 80,
+  "words_where_the_two_signs_differ": 38,
+  "words_of_120_where_the_lower_sign_is_the_planted_sign_times_minus_one_to_the_number_of_vertex_turns": 120,
+  "words_of_the_identity_map": {
+   "[]": {
+    "planted": 1,
+    "lower": 1
+   },
+   "[2,2,6,2,2,6]": {
+    "planted": -1,
+    "lower": -1
+   }
+  },
+  "charge_keeping_half_turn_words": [
+   {
+    "word": [
+     6,
+     2,
+     2,
+     2,
+     6,
+     6,
+     6
+    ],
+    "vertex_turns_in_one_application_of_two_half_turns": 14,
+    "planted_after_two_and_four_half_turns": [
+     -1,
+     1
+    ],
+    "lower_after_two_and_four_half_turns": [
+     -1,
+     1
+    ]
+   },
+   {
+    "word": [
+     6,
+     2,
+     2,
+     2,
+     2,
+     6,
+     6,
+     2
+    ],
+    "vertex_turns_in_one_application_of_two_half_turns": 16,
+    "planted_after_two_and_four_half_turns": [
+     -1,
+     1
+    ],
+    "lower_after_two_and_four_half_turns": [
+     -1,
+     1
+    ]
+   }
+  ],
+  "five_vertex_turns_about_one_port": {
+   "ports_where_the_planted_record_reads_minus_one": 12,
+   "ports_where_the_lower_single_reads_plus_one": 12
+  },
+  "ten_vertex_turns_about_one_port": {
+   "ports_where_the_planted_record_reads_plus_one": 12,
+   "ports_where_the_lower_single_reads_plus_one": 12
+  }
+ },
+ "controls": {
+  "K1_planted_type_2": {
+   "ports_reading_minus_one_after_one_turn_and_plus_one_after_two": 12,
+   "ports_where_its_bloch_vector_follows_the_port_map_of_the_vertex_turn": 12,
+   "passes": true
+  },
+  "K2_polar": {
+   "ports_reading_cos_j_36deg": 12,
+   "passes": true
+  },
+  "K3_registered_replica": {
+   "vertex_turns_within_1e-12_of_the_float_replica_of_make_tables": true,
+   "generators_within_1e-12": true,
+   "lifts_covariant": 120,
+   "lifts_unit_determinant": 120,
+   "passes": true
+  },
+  "K4_fixed_charge_reader": {
+   "half_turn_lifts_that_fail_it": 28,
+   "passes": true
+  }
+ },
+ "criteria": {
+  "a1_reading_exists": true,
+  "a2_sign_belongs_to_the_turn": false,
+  "a2_parts": {
+   "T1_all_12_ports_read_minus_one": false,
+   "T2_all_118_lifts_read_minus_one": false,
+   "T3_all_12_ports_read_minus_one": false
+  },
+  "a3_sign_survives_a_covariant_relift": false,
+  "a4_sign_on_the_load_one_levels": false,
+  "clause_a": "DECLARED BY THE LIFT",
+  "b_half_turn": "DECLARED IDENTITY",
+  "b_native_reading_on_file_returns_under_the_half_turn": false,
+  "c06_half_unit": false,
+  "row_07_local_grade_the_record_proposes": "Open",
+  "row_06_local_grade_the_record_proposes": "Open"
+ },
+ "records_on_file": {
+  "sha256": {
+   "model/candidate_laws/reciprocal_seam/openwave/row_07/exchange-routes.json": "2e691ae50e1269bd8440d60e0466844c4991798a2af646523baeef134d8ceed6",
+   "model/candidate_laws/reciprocal_seam/openwave/row_07/rotation.json": "93e773943c8542f752d38b53f4857a96a81f30a4bec97c35b99e855715e9a0f4",
+   "model/candidate_laws/reciprocal_seam/openwave/premises/spin_and_exchange/charge-average.json": "7ff8434a9981920ae85bec5493f348915da27c6ea00235cdd5eb90cfe713faca",
+   "model/candidate_laws/reciprocal_seam/openwave/premises/spin_and_exchange/exchange.json": "f45f97912527d6fa4b7066dd686434446d0ead43dd00299fe6b658b444a94140",
+   "model/candidate_laws/reciprocal_seam/openwave/experiments/charge_turn_collision/result.json": "7bb9df89788add9c31fab94e2ced9b2f258d3adabd8a9c44c2083dd0e94f6034",
+   "model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/electron_decision/spin_measurement/weak-lift.json": "798fa9da6c1175fd58ecfd4520cbf5b533401cb8754ba71bf7dde30796e3f715",
+   "model/candidate_laws/reciprocal_seam/openwave/experiments/sky_turn/sky-turn.json": "908247312371074498ce6a1546cc5e66957226f7e1ee7fba6ac6eeb77a5f4e80",
+   "model/candidate_laws/reciprocal_seam/openwave/row_04/release-certificate.json": "f168da4588944475d2ad36af7196b9c184877e217f90b01d27cbfce8278a5a49"
+  },
+  "junction_exchange_of_two_lower_singles_field_held": {
+   "changed_seam_and_face_readings": [
+    0,
+    0
+   ],
+   "sharp_overlap": 1,
+   "bright_dark_counts": [
+    8192,
+    0
+   ],
+   "with_a_calibrated_path_minus": [
+    0,
+    8192
+   ],
+   "with_a_retained_origin_marker": [
+    4024,
+    4168
+   ],
+   "shots": 8192
+  },
+  "booked_exchange_terms_checked_and_distinct_amplitudes": [
+   245,
+   [
+    "-1/2",
+    "1",
+    "1/2",
+    "sqrt(2)/2"
+   ]
+  ],
+  "negative_material_terms": 4,
+  "field_held_junction_kernel_entries": [
+   14,
+   [
+    "1"
+   ]
+  ],
+  "cell_rechart_two_orders_of_perpendicular_half_turns": {
+   "geometric_columns": 1,
+   "weak_code_on_the_lower_single": -1,
+   "charge_thirds_after_the_first_half_turn": [
+    0,
+    0
+   ]
+  },
+  "charge_keeping_lifts_of_120": 4,
+  "weak_lift_record": {
+   "weak_analyzer_degrees_per_turn_of_72": 144,
+   "measured_ratio": 0.3847809997981565,
+   "joint_99_interval": [
+    0.36444290080039604,
+    0.40573458394303935
+   ],
+   "weak_ratio_exact": "3/2 - sqrt(5)/2",
+   "spin_half_ratio_exact": "sqrt(5)/2 + 3/2"
+  },
+  "six_ring_opposite_mismatch_thirds_updates_0_to_6": [
+   "3",
+   "8/3",
+   "20/9",
+   "473/243",
+   "4339/2187",
+   "14852/6561",
+   "151687/59049"
+  ],
+  "six_ring_controls_opposite_mismatch": {
+   "axis": 0,
+   "polar": 1
+  },
+  "booked_transport_two_orders_plus_one_of": [
+   180,
+   180
+  ],
+  "paired_weak_signs_level_202": {
+   "archive_sha256": "b57e52b2026fb4358390bc69ac56154097a756736ecaeaa46b83cc8519f8f6b4",
+   "formed_pairs": 21,
+   "further_contacts_per_endpoint": 2,
+   "independent_preparations_per_axis": 128,
+   "opposite_sign_reads": 8064,
+   "joint_confidence": 0.99,
+   "singlet_probability_lower_bound_per_pair": 0.970414
+  },
+  "paired_weak_signs_exact_native_and_phase_reversed": [
+   {
+    "X": "1",
+    "Y": "1",
+    "Z": "1"
+   },
+   {
+    "X": "0",
+    "Y": "0",
+    "Z": "1"
+   }
+  ]
+ }
+}

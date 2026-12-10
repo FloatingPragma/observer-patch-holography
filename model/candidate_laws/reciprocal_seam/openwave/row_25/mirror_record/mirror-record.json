@@ -1,0 +1,2311 @@
+{
+ "experiment": "Row 25: mirror record of one strict birth under the field's own ticks, and the registered joint meter",
+ "release": "20261203-electric-seams-v1",
+ "prereg_sha256": "afdd84afbe55cd8aed08ede42241c6a9cb4b678b7209af9918633623afedaf0d",
+ "inputs_sha256": {
+  "model/candidate_laws/reciprocal_seam/electric.py": "990a421bad592d30eed5459e770b384b2e7720faafda13c3e87ad98f4c3de76d",
+  "model/experiments/joined_seam/replay.py": "d777cf61d5647650e452575ffcd6a68ab5aa636987ebf69145db801bc0566806",
+  "model/experiments/joined_seam/current_epoch.py": "e84de46ad683e722cade9bac1bf97a3ac47f719b0994b022da370e11850b981d",
+  "model/executable_model/carrier.py": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd",
+  "model/candidate_laws/reciprocal_seam/coupled/make_tables.py": "ac1ca382c1f16e02498db83818384a1c39466edd681db0034de313cc5c29ca00",
+  "model/candidate_laws/reciprocal_seam/openwave/experiments/mirror_birth/common.py": "1662c4b4c0fa549c6ba5eedccf191538bcc312bfb3f94d2f388d1d317d612696",
+  "model/candidate_laws/reciprocal_seam/openwave/experiments/mirror_birth/outcome_law.py": "2b47c7f40090a1f02cd1a230be9cb19f56e90ee426d05236983f57ff9a0e9728",
+  "model/candidate_laws/reciprocal_seam/openwave/experiments/mirror_birth/outcome-law.json": "7f8e6141a1d76eab19443a20085ddeb85917483bb81fa293938563c97e00712a",
+  "model/candidate_laws/reciprocal_seam/openwave/experiments/mirror_birth/planted-terms.json": "52bb5843bd2465bb04324806912d1b3fe04667be2ee7e1094b587ac2d815cdb3",
+  "model/candidate_laws/reciprocal_seam/openwave/row_04/flux_phase.py": "ebc0ff321c6a17bc261bc90d8bb50cc25894a71b71db691969a4a4950c170fa3",
+  "model/candidate_laws/reciprocal_seam/openwave/row_04/free_meter.py": "89400f97eabdad4ac2fce10636826f31da07c21488400b9026b19b44b7ea603e",
+  "model/candidate_laws/reciprocal_seam/openwave/row_04/address_reference/experiment.py": "c15b34f63a4d4816f81b350c654372a23404a02f1b780f3d26969e5db13240c8",
+  "model/candidate_laws/reciprocal_seam/runs/manifest.json": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a"
+ },
+ "specification_clauses_found": [
+  "The step `h = 1/3`",
+  "One field step per comparison round",
+  "`exp(−i(h/κ)E_s²/2)`, bridge seams included",
+  "`κ = 18` where a number is printed",
+  "One tick of an observer is one committed record of that observer."
+ ],
+ "construction": "two owners, one seam; registered strict write; n ticks of the electric factor of c4",
+ "menus": {
+  "ticks": [
+   0,
+   1,
+   2,
+   3,
+   6,
+   12,
+   24
+  ],
+  "incident_flux_thirds": [
+   0,
+   3,
+   -3,
+   17
+  ],
+  "balanced_flux_thirds": {
+   "DV": "-3/2",
+   "VD": "3/2"
+  },
+  "mirrors": [
+   "mirror x",
+   "mirror y"
+  ]
+ },
+ "phase": {
+  "h": "1/3",
+  "kappa": 18,
+  "phase_per_tick_radians": {
+   "DV": {
+    "0": "1/12",
+    "3": "1/4",
+    "-3": "-1/12",
+    "17": "37/36",
+    "balanced -3/2": "0"
+   },
+   "VD": {
+    "0": "-1/12",
+    "3": "1/12",
+    "-3": "-1/4",
+    "17": "31/36",
+    "balanced 3/2": "0"
+   }
+  }
+ },
+ "distinct_weak_blocks_among_the_analyzers": 21,
+ "instrument_checks": {
+  "I1_tick_0_reproduces_the_mirror_record": {
+   "rows": [
+    {
+     "mirror": "mirror x",
+     "preparation": "DV",
+     "reader": "sharp",
+     "ends_kept_entries": 12544,
+     "ends_kept_entries_that_differ": 0,
+     "ends_exchanged_entries_that_differ": 0
+    },
+    {
+     "mirror": "mirror x",
+     "preparation": "DV",
+     "reader": "matter",
+     "ends_kept_entries": 9952,
+     "ends_kept_entries_that_differ": 0,
+     "ends_exchanged_entries_that_differ": 0
+    },
+    {
+     "mirror": "mirror x",
+     "preparation": "DV",
+     "reader": "connected",
+     "ends_kept_entries": 9848,
+     "ends_kept_entries_that_differ": 0,
+     "ends_exchanged_entries_that_differ": 0
+    },
+    {
+     "mirror": "mirror x",
+     "preparation": "VD",
+     "reader": "sharp",
+     "ends_kept_entries": 12544,
+     "ends_kept_entries_that_differ": 0,
+     "ends_exchanged_entries_that_differ": 0
+    },
+    {
+     "mirror": "mirror x",
+     "preparation": "VD",
+     "reader": "matter",
+     "ends_kept_entries": 9952,
+     "ends_kept_entries_that_differ": 0,
+     "ends_exchanged_entries_that_differ": 0
+    },
+    {
+     "mirror": "mirror x",
+     "preparation": "VD",
+     "reader": "connected",
+     "ends_kept_entries": 9848,
+     "ends_kept_entries_that_differ": 0,
+     "ends_exchanged_entries_that_differ": 0
+    },
+    {
+     "mirror": "mirror y",
+     "preparation": "DV",
+     "reader": "sharp",
+     "ends_kept_entries": 12544,
+     "ends_kept_entries_that_differ": 0,
+     "ends_exchanged_entries_that_differ": 0
+    },
+    {
+     "mirror": "mirror y",
+     "preparation": "DV",
+     "reader": "matter",
+     "ends_kept_entries": 9952,
+     "ends_kept_entries_that_differ": 0,
+     "ends_exchanged_entries_that_differ": 0
+    },
+    {
+     "mirror": "mirror y",
+     "preparation": "DV",
+     "reader": "connected",
+     "ends_kept_entries": 9848,
+     "ends_kept_entries_that_differ": 0,
+     "ends_exchanged_entries_that_differ": 0
+    },
+    {
+     "mirror": "mirror y",
+     "preparation": "VD",
+     "reader": "sharp",
+     "ends_kept_entries": 12544,
+     "ends_kept_entries_that_differ": 0,
+     "ends_exchanged_entries_that_differ": 0
+    },
+    {
+     "mirror": "mirror y",
+     "preparation": "VD",
+     "reader": "matter",
+     "ends_kept_entries": 9952,
+     "ends_kept_entries_that_differ": 0,
+     "ends_exchanged_entries_that_differ": 0
+    },
+    {
+     "mirror": "mirror y",
+     "preparation": "VD",
+     "reader": "connected",
+     "ends_kept_entries": 9848,
+     "ends_kept_entries_that_differ": 0,
+     "ends_exchanged_entries_that_differ": 0
+    }
+   ],
+   "filed_ends_kept_entries": {
+    "sharp": 12544,
+    "matter": 9952,
+    "connected": 9848
+   },
+   "pass": true
+  },
+  "I2_decomposition_returns_the_filed_planted_phase": {
+   "entries": 9952,
+   "entries_that_differ": 1104,
+   "largest_difference": 0.125,
+   "entries_where_the_decomposition_differs_from_the_direct_law": 0,
+   "filed": {
+    "entries": 9952,
+    "entries_that_differ": 1104,
+    "largest_difference": 0.125
+   },
+   "pass": true
+  },
+  "I3_weakened_mirror_arm_is_flagged": {
+   "entries": 9864,
+   "entries_that_differ": 896,
+   "filed": {
+    "entries": 9864,
+    "entries_that_differ": 896
+   },
+   "pass": true
+  },
+  "I4_proper_half_turn_reads_no_difference": {
+   "entries": 9952,
+   "entries_with_Da": 0,
+   "entries_with_Db": 0,
+   "entries_with_Dc": 0,
+   "entries_that_differ_at_phase_0": 0,
+   "largest_Dc": "0",
+   "largest_Dc_float": 0.0,
+   "reversed_clock_arm_entries_that_differ_at_a_nonzero_phase": 1104,
+   "pass": true
+  }
+ },
+ "groups_compared": [
+  {
+   "mirror": "mirror x",
+   "preparation": "DV",
+   "reader": "sharp",
+   "end_class": "ends kept",
+   "entries": 12544,
+   "entries_with_Da": 0,
+   "entries_with_Db": 0,
+   "entries_with_Dc": 0,
+   "entries_that_differ_at_phase_0": 0,
+   "largest_Dc": "0",
+   "largest_Dc_float": 0.0,
+   "reversed_clock_arm_entries_that_differ_at_a_nonzero_phase": 0
+  },
+  {
+   "mirror": "mirror x",
+   "preparation": "DV",
+   "reader": "sharp",
+   "end_class": "ends exchanged",
+   "entries": 12544,
+   "entries_with_Da": 0,
+   "entries_with_Db": 0,
+   "entries_with_Dc": 0,
+   "entries_that_differ_at_phase_0": 0,
+   "largest_Dc": "0",
+   "largest_Dc_float": 0.0,
+   "reversed_clock_arm_entries_that_differ_at_a_nonzero_phase": 0
+  },
+  {
+   "mirror": "mirror x",
+   "preparation": "DV",
+   "reader": "matter",
+   "end_class": "ends kept",
+   "entries": 9952,
+   "entries_with_Da": 0,
+   "entries_with_Db": 0,
+   "entries_with_Dc": 0,
+   "entries_that_differ_at_phase_0": 0,
+   "largest_Dc": "0",
+   "largest_Dc_float": 0.0,
+   "reversed_clock_arm_entries_that_differ_at_a_nonzero_phase": 0
+  },
+  {
+   "mirror": "mirror x",
+   "preparation": "DV",
+   "reader": "matter",
+   "end_class": "ends exchanged",
+   "entries": 9952,
+   "entries_with_Da": 0,
+   "entries_with_Db": 0,
+   "entries_with_Dc": 0,
+   "entries_that_differ_at_phase_0": 0,
+   "largest_Dc": "0",
+   "largest_Dc_float": 0.0,
+   "reversed_clock_arm_entries_that_differ_at_a_nonzero_phase": 0
+  },
+  {
+   "mirror": "mirror x",
+   "preparation": "DV",
+   "reader": "connected",
+   "end_class": "ends kept",
+   "entries": 9952,
+   "entries_with_Da": 0,
+   "entries_with_Db": 0,
+   "entries_with_Dc": 1104,
+   "entries_that_differ_at_phase_0": 0,
+   "largest_Dc": "1/4",
+   "largest_Dc_float": 0.25,
+   "reversed_clock_arm_entries_that_differ_at_a_nonzero_phase": 0
+  },
+  {
+   "mirror": "mirror x",
+   "preparation": "DV",
+   "reader": "connected",
+   "end_class": "ends exchanged",
+   "entries": 9952,
+   "entries_with_Da": 0,
+   "entries_with_Db": 0,
+   "entries_with_Dc": 1104,
+   "entries_that_differ_at_phase_0": 0,
+   "largest_Dc": "1/4",
+   "largest_Dc_float": 0.25,
+   "reversed_clock_arm_entries_that_differ_at_a_nonzero_phase": 0
+  },
+  {
+   "mirror": "mirror x",
+   "preparation": "VD",
+   "reader": "sharp",
+   "end_class": "ends kept",
+   "entries": 12544,
+   "entries_with_Da": 0,
+   "entries_with_Db": 0,
+   "entries_with_Dc": 0,
+   "entries_that_differ_at_phase_0": 0,
+   "largest_Dc": "0",
+   "largest_Dc_float": 0.0,
+   "reversed_clock_arm_entries_that_differ_at_a_nonzero_phase": 0
+  },
+  {
+   "mirror": "mirror x",
+   "preparation": "VD",
+   "reader": "sharp",
+   "end_class": "ends exchanged",
+   "entries": 12544,
+   "entries_with_Da": 0,
+   "entries_with_Db": 0,
+   "entries_with_Dc": 0,
+   "entries_that_differ_at_phase_0": 0,
+   "largest_Dc": "0",
+   "largest_Dc_float": 0.0,
+   "reversed_clock_arm_entries_that_differ_at_a_nonzero_phase": 0
+  },
+  {
+   "mirror": "mirror x",
+   "preparation": "VD",
+   "reader": "matter",
+   "end_class": "ends kept",
+   "entries": 9952,
+   "entries_with_Da": 0,
+   "entries_with_Db": 0,
+   "entries_with_Dc": 0,
+   "entries_that_differ_at_phase_0": 0,
+   "largest_Dc": "0",
+   "largest_Dc_float": 0.0,
+   "reversed_clock_arm_entries_that_differ_at_a_nonzero_phase": 0
+  },
+  {
+   "mirror": "mirror x",
+   "preparation": "VD",
+   "reader": "matter",
+   "end_class": "ends exchanged",
+   "entries": 9952,
+   "entries_with_Da": 0,
+   "entries_with_Db": 0,
+   "entries_with_Dc": 0,
+   "entries_that_differ_at_phase_0": 0,
+   "largest_Dc": "0",
+   "largest_Dc_float": 0.0,
+   "reversed_clock_arm_entries_that_differ_at_a_nonzero_phase": 0
+  },
+  {
+   "mirror": "mirror x",
+   "preparation": "VD",
+   "reader": "connected",
+   "end_class": "ends kept",
+   "entries": 9952,
+   "entries_with_Da": 0,
+   "entries_with_Db": 0,
+   "entries_with_Dc": 1104,
+   "entries_that_differ_at_phase_0": 0,
+   "largest_Dc": "1/4",
+   "largest_Dc_float": 0.25,
+   "reversed_clock_arm_entries_that_differ_at_a_nonzero_phase": 0
+  },
+  {
+   "mirror": "mirror x",
+   "preparation": "VD",
+   "reader": "connected",
+   "end_class": "ends exchanged",
+   "entries": 9952,
+   "entries_with_Da": 0,
+   "entries_with_Db": 0,
+   "entries_with_Dc": 1104,
+   "entries_that_differ_at_phase_0": 0,
+   "largest_Dc": "1/4",
+   "largest_Dc_float": 0.25,
+   "reversed_clock_arm_entries_that_differ_at_a_nonzero_phase": 0
+  },
+  {
+   "mirror": "mirror y",
+   "preparation": "DV",
+   "reader": "sharp",
+   "end_class": "ends kept",
+   "entries": 12544,
+   "entries_with_Da": 0,
+   "entries_with_Db": 0,
+   "entries_with_Dc": 0,
+   "entries_that_differ_at_phase_0": 0,
+   "largest_Dc": "0",
+   "largest_Dc_float": 0.0,
+   "reversed_clock_arm_entries_that_differ_at_a_nonzero_phase": 0
+  },
+  {
+   "mirror": "mirror y",
+   "preparation": "DV",
+   "reader": "sharp",
+   "end_class": "ends exchanged",
+   "entries": 12544,
+   "entries_with_Da": 0,
+   "entries_with_Db": 0,
+   "entries_with_Dc": 0,
+   "entries_that_differ_at_phase_0": 0,
+   "largest_Dc": "0",
+   "largest_Dc_float": 0.0,
+   "reversed_clock_arm_entries_that_differ_at_a_nonzero_phase": 0
+  },
+  {
+   "mirror": "mirror y",
+   "preparation": "DV",
+   "reader": "matter",
+   "end_class": "ends kept",
+   "entries": 9952,
+   "entries_with_Da": 0,
+   "entries_with_Db": 0,
+   "entries_with_Dc": 0,
+   "entries_that_differ_at_phase_0": 0,
+   "largest_Dc": "0",
+   "largest_Dc_float": 0.0,
+   "reversed_clock_arm_entries_that_differ_at_a_nonzero_phase": 0
+  },
+  {
+   "mirror": "mirror y",
+   "preparation": "DV",
+   "reader": "matter",
+   "end_class": "ends exchanged",
+   "entries": 9952,
+   "entries_with_Da": 0,
+   "entries_with_Db": 0,
+   "entries_with_Dc": 0,
+   "entries_that_differ_at_phase_0": 0,
+   "largest_Dc": "0",
+   "largest_Dc_float": 0.0,
+   "reversed_clock_arm_entries_that_differ_at_a_nonzero_phase": 0
+  },
+  {
+   "mirror": "mirror y",
+   "preparation": "DV",
+   "reader": "connected",
+   "end_class": "ends kept",
+   "entries": 9952,
+   "entries_with_Da": 0,
+   "entries_with_Db": 0,
+   "entries_with_Dc": 1104,
+   "entries_that_differ_at_phase_0": 0,
+   "largest_Dc": "1/4",
+   "largest_Dc_float": 0.25,
+   "reversed_clock_arm_entries_that_differ_at_a_nonzero_phase": 0
+  },
+  {
+   "mirror": "mirror y",
+   "preparation": "DV",
+   "reader": "connected",
+   "end_class": "ends exchanged",
+   "entries": 9952,
+   "entries_with_Da": 0,
+   "entries_with_Db": 0,
+   "entries_with_Dc": 1104,
+   "entries_that_differ_at_phase_0": 0,
+   "largest_Dc": "1/4",
+   "largest_Dc_float": 0.25,
+   "reversed_clock_arm_entries_that_differ_at_a_nonzero_phase": 0
+  },
+  {
+   "mirror": "mirror y",
+   "preparation": "VD",
+   "reader": "sharp",
+   "end_class": "ends kept",
+   "entries": 12544,
+   "entries_with_Da": 0,
+   "entries_with_Db": 0,
+   "entries_with_Dc": 0,
+   "entries_that_differ_at_phase_0": 0,
+   "largest_Dc": "0",
+   "largest_Dc_float": 0.0,
+   "reversed_clock_arm_entries_that_differ_at_a_nonzero_phase": 0
+  },
+  {
+   "mirror": "mirror y",
+   "preparation": "VD",
+   "reader": "sharp",
+   "end_class": "ends exchanged",
+   "entries": 12544,
+   "entries_with_Da": 0,
+   "entries_with_Db": 0,
+   "entries_with_Dc": 0,
+   "entries_that_differ_at_phase_0": 0,
+   "largest_Dc": "0",
+   "largest_Dc_float": 0.0,
+   "reversed_clock_arm_entries_that_differ_at_a_nonzero_phase": 0
+  },
+  {
+   "mirror": "mirror y",
+   "preparation": "VD",
+   "reader": "matter",
+   "end_class": "ends kept",
+   "entries": 9952,
+   "entries_with_Da": 0,
+   "entries_with_Db": 0,
+   "entries_with_Dc": 0,
+   "entries_that_differ_at_phase_0": 0,
+   "largest_Dc": "0",
+   "largest_Dc_float": 0.0,
+   "reversed_clock_arm_entries_that_differ_at_a_nonzero_phase": 0
+  },
+  {
+   "mirror": "mirror y",
+   "preparation": "VD",
+   "reader": "matter",
+   "end_class": "ends exchanged",
+   "entries": 9952,
+   "entries_with_Da": 0,
+   "entries_with_Db": 0,
+   "entries_with_Dc": 0,
+   "entries_that_differ_at_phase_0": 0,
+   "largest_Dc": "0",
+   "largest_Dc_float": 0.0,
+   "reversed_clock_arm_entries_that_differ_at_a_nonzero_phase": 0
+  },
+  {
+   "mirror": "mirror y",
+   "preparation": "VD",
+   "reader": "connected",
+   "end_class": "ends kept",
+   "entries": 9952,
+   "entries_with_Da": 0,
+   "entries_with_Db": 0,
+   "entries_with_Dc": 1104,
+   "entries_that_differ_at_phase_0": 0,
+   "largest_Dc": "1/4",
+   "largest_Dc_float": 0.25,
+   "reversed_clock_arm_entries_that_differ_at_a_nonzero_phase": 0
+  },
+  {
+   "mirror": "mirror y",
+   "preparation": "VD",
+   "reader": "connected",
+   "end_class": "ends exchanged",
+   "entries": 9952,
+   "entries_with_Da": 0,
+   "entries_with_Db": 0,
+   "entries_with_Dc": 1104,
+   "entries_that_differ_at_phase_0": 0,
+   "largest_Dc": "1/4",
+   "largest_Dc_float": 0.25,
+   "reversed_clock_arm_entries_that_differ_at_a_nonzero_phase": 0
+  }
+ ],
+ "numeric_decisions": 0,
+ "ticks_reader_M_summary": {
+  "cells_with_a_tick_of_at_least_1": 192,
+  "differing_entries_in_those_cells": [
+   1104
+  ]
+ },
+ "ticks_reader_M": [
+  {
+   "preparation": "DV",
+   "incident_flux_thirds": 0,
+   "tick": 0,
+   "chi_radians": "0",
+   "sin_chi": 0.0,
+   "cos_chi": 1.0,
+   "mirror x, ends kept": {
+    "entries_that_differ": 0,
+    "largest_difference": 0.0
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 0,
+    "largest_difference": 0.0
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 0,
+    "largest_difference": 0.0
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 0,
+    "largest_difference": 0.0
+   }
+  },
+  {
+   "preparation": "DV",
+   "incident_flux_thirds": 0,
+   "tick": 1,
+   "chi_radians": "1/12",
+   "sin_chi": 0.0832369162,
+   "cos_chi": 0.996529786701,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.02080922905
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.02080922905
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.02080922905
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.02080922905
+   }
+  },
+  {
+   "preparation": "DV",
+   "incident_flux_thirds": 0,
+   "tick": 2,
+   "chi_radians": "1/6",
+   "sin_chi": 0.165896132693,
+   "cos_chi": 0.986143231563,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.041474033173
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.041474033173
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.041474033173
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.041474033173
+   }
+  },
+  {
+   "preparation": "DV",
+   "incident_flux_thirds": 0,
+   "tick": 3,
+   "chi_radians": "1/4",
+   "sin_chi": 0.247403959255,
+   "cos_chi": 0.968912421711,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.061850989814
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.061850989814
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.061850989814
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.061850989814
+   }
+  },
+  {
+   "preparation": "DV",
+   "incident_flux_thirds": 0,
+   "tick": 6,
+   "chi_radians": "1/2",
+   "sin_chi": 0.479425538604,
+   "cos_chi": 0.87758256189,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.119856384651
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.119856384651
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.119856384651
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.119856384651
+   }
+  },
+  {
+   "preparation": "DV",
+   "incident_flux_thirds": 0,
+   "tick": 12,
+   "chi_radians": "1",
+   "sin_chi": 0.841470984808,
+   "cos_chi": 0.540302305868,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.210367746202
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.210367746202
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.210367746202
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.210367746202
+   }
+  },
+  {
+   "preparation": "DV",
+   "incident_flux_thirds": 0,
+   "tick": 24,
+   "chi_radians": "2",
+   "sin_chi": 0.909297426826,
+   "cos_chi": -0.416146836547,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.227324356706
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.227324356706
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.227324356706
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.227324356706
+   }
+  },
+  {
+   "preparation": "DV",
+   "incident_flux_thirds": 3,
+   "tick": 0,
+   "chi_radians": "0",
+   "sin_chi": 0.0,
+   "cos_chi": 1.0,
+   "mirror x, ends kept": {
+    "entries_that_differ": 0,
+    "largest_difference": 0.0
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 0,
+    "largest_difference": 0.0
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 0,
+    "largest_difference": 0.0
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 0,
+    "largest_difference": 0.0
+   }
+  },
+  {
+   "preparation": "DV",
+   "incident_flux_thirds": 3,
+   "tick": 1,
+   "chi_radians": "1/4",
+   "sin_chi": 0.247403959255,
+   "cos_chi": 0.968912421711,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.061850989814
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.061850989814
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.061850989814
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.061850989814
+   }
+  },
+  {
+   "preparation": "DV",
+   "incident_flux_thirds": 3,
+   "tick": 2,
+   "chi_radians": "1/2",
+   "sin_chi": 0.479425538604,
+   "cos_chi": 0.87758256189,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.119856384651
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.119856384651
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.119856384651
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.119856384651
+   }
+  },
+  {
+   "preparation": "DV",
+   "incident_flux_thirds": 3,
+   "tick": 3,
+   "chi_radians": "3/4",
+   "sin_chi": 0.681638760023,
+   "cos_chi": 0.731688868874,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.170409690006
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.170409690006
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.170409690006
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.170409690006
+   }
+  },
+  {
+   "preparation": "DV",
+   "incident_flux_thirds": 3,
+   "tick": 6,
+   "chi_radians": "3/2",
+   "sin_chi": 0.997494986604,
+   "cos_chi": 0.070737201668,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.249373746651
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.249373746651
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.249373746651
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.249373746651
+   }
+  },
+  {
+   "preparation": "DV",
+   "incident_flux_thirds": 3,
+   "tick": 12,
+   "chi_radians": "3",
+   "sin_chi": 0.14112000806,
+   "cos_chi": -0.9899924966,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.035280002015
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.035280002015
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.035280002015
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.035280002015
+   }
+  },
+  {
+   "preparation": "DV",
+   "incident_flux_thirds": 3,
+   "tick": 24,
+   "chi_radians": "6",
+   "sin_chi": -0.279415498199,
+   "cos_chi": 0.96017028665,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.06985387455
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.06985387455
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.06985387455
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.06985387455
+   }
+  },
+  {
+   "preparation": "DV",
+   "incident_flux_thirds": -3,
+   "tick": 0,
+   "chi_radians": "0",
+   "sin_chi": 0.0,
+   "cos_chi": 1.0,
+   "mirror x, ends kept": {
+    "entries_that_differ": 0,
+    "largest_difference": 0.0
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 0,
+    "largest_difference": 0.0
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 0,
+    "largest_difference": 0.0
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 0,
+    "largest_difference": 0.0
+   }
+  },
+  {
+   "preparation": "DV",
+   "incident_flux_thirds": -3,
+   "tick": 1,
+   "chi_radians": "-1/12",
+   "sin_chi": -0.0832369162,
+   "cos_chi": 0.996529786701,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.02080922905
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.02080922905
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.02080922905
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.02080922905
+   }
+  },
+  {
+   "preparation": "DV",
+   "incident_flux_thirds": -3,
+   "tick": 2,
+   "chi_radians": "-1/6",
+   "sin_chi": -0.165896132693,
+   "cos_chi": 0.986143231563,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.041474033173
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.041474033173
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.041474033173
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.041474033173
+   }
+  },
+  {
+   "preparation": "DV",
+   "incident_flux_thirds": -3,
+   "tick": 3,
+   "chi_radians": "-1/4",
+   "sin_chi": -0.247403959255,
+   "cos_chi": 0.968912421711,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.061850989814
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.061850989814
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.061850989814
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.061850989814
+   }
+  },
+  {
+   "preparation": "DV",
+   "incident_flux_thirds": -3,
+   "tick": 6,
+   "chi_radians": "-1/2",
+   "sin_chi": -0.479425538604,
+   "cos_chi": 0.87758256189,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.119856384651
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.119856384651
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.119856384651
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.119856384651
+   }
+  },
+  {
+   "preparation": "DV",
+   "incident_flux_thirds": -3,
+   "tick": 12,
+   "chi_radians": "-1",
+   "sin_chi": -0.841470984808,
+   "cos_chi": 0.540302305868,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.210367746202
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.210367746202
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.210367746202
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.210367746202
+   }
+  },
+  {
+   "preparation": "DV",
+   "incident_flux_thirds": -3,
+   "tick": 24,
+   "chi_radians": "-2",
+   "sin_chi": -0.909297426826,
+   "cos_chi": -0.416146836547,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.227324356706
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.227324356706
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.227324356706
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.227324356706
+   }
+  },
+  {
+   "preparation": "DV",
+   "incident_flux_thirds": 17,
+   "tick": 0,
+   "chi_radians": "0",
+   "sin_chi": 0.0,
+   "cos_chi": 1.0,
+   "mirror x, ends kept": {
+    "entries_that_differ": 0,
+    "largest_difference": 0.0
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 0,
+    "largest_difference": 0.0
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 0,
+    "largest_difference": 0.0
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 0,
+    "largest_difference": 0.0
+   }
+  },
+  {
+   "preparation": "DV",
+   "incident_flux_thirds": 17,
+   "tick": 1,
+   "chi_radians": "37/36",
+   "sin_chi": 0.856152831466,
+   "cos_chi": 0.51672268111,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.214038207866
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.214038207866
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.214038207866
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.214038207866
+   }
+  },
+  {
+   "preparation": "DV",
+   "incident_flux_thirds": 17,
+   "tick": 2,
+   "chi_radians": "37/18",
+   "sin_chi": 0.884787173029,
+   "cos_chi": -0.465995341654,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.221196793257
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.221196793257
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.221196793257
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.221196793257
+   }
+  },
+  {
+   "preparation": "DV",
+   "incident_flux_thirds": 17,
+   "tick": 3,
+   "chi_radians": "37/12",
+   "sin_chi": 0.058226369053,
+   "cos_chi": -0.998303405757,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.014556592263
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.014556592263
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.014556592263
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.014556592263
+   }
+  },
+  {
+   "preparation": "DV",
+   "incident_flux_thirds": 17,
+   "tick": 6,
+   "chi_radians": "37/6",
+   "sin_chi": -0.11625516506,
+   "cos_chi": 0.993219379894,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.029063791265
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.029063791265
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.029063791265
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.029063791265
+   }
+  },
+  {
+   "preparation": "DV",
+   "incident_flux_thirds": 17,
+   "tick": 12,
+   "chi_radians": "37/3",
+   "sin_chi": -0.230933765901,
+   "cos_chi": 0.972969473194,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.057733441475
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.057733441475
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.057733441475
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.057733441475
+   }
+  },
+  {
+   "preparation": "DV",
+   "incident_flux_thirds": 17,
+   "tick": 24,
+   "chi_radians": "74/3",
+   "sin_chi": -0.449383009103,
+   "cos_chi": 0.893339191533,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.112345752276
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.112345752276
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.112345752276
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.112345752276
+   }
+  },
+  {
+   "preparation": "VD",
+   "incident_flux_thirds": 0,
+   "tick": 0,
+   "chi_radians": "0",
+   "sin_chi": 0.0,
+   "cos_chi": 1.0,
+   "mirror x, ends kept": {
+    "entries_that_differ": 0,
+    "largest_difference": 0.0
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 0,
+    "largest_difference": 0.0
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 0,
+    "largest_difference": 0.0
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 0,
+    "largest_difference": 0.0
+   }
+  },
+  {
+   "preparation": "VD",
+   "incident_flux_thirds": 0,
+   "tick": 1,
+   "chi_radians": "-1/12",
+   "sin_chi": -0.0832369162,
+   "cos_chi": 0.996529786701,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.02080922905
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.02080922905
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.02080922905
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.02080922905
+   }
+  },
+  {
+   "preparation": "VD",
+   "incident_flux_thirds": 0,
+   "tick": 2,
+   "chi_radians": "-1/6",
+   "sin_chi": -0.165896132693,
+   "cos_chi": 0.986143231563,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.041474033173
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.041474033173
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.041474033173
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.041474033173
+   }
+  },
+  {
+   "preparation": "VD",
+   "incident_flux_thirds": 0,
+   "tick": 3,
+   "chi_radians": "-1/4",
+   "sin_chi": -0.247403959255,
+   "cos_chi": 0.968912421711,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.061850989814
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.061850989814
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.061850989814
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.061850989814
+   }
+  },
+  {
+   "preparation": "VD",
+   "incident_flux_thirds": 0,
+   "tick": 6,
+   "chi_radians": "-1/2",
+   "sin_chi": -0.479425538604,
+   "cos_chi": 0.87758256189,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.119856384651
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.119856384651
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.119856384651
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.119856384651
+   }
+  },
+  {
+   "preparation": "VD",
+   "incident_flux_thirds": 0,
+   "tick": 12,
+   "chi_radians": "-1",
+   "sin_chi": -0.841470984808,
+   "cos_chi": 0.540302305868,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.210367746202
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.210367746202
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.210367746202
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.210367746202
+   }
+  },
+  {
+   "preparation": "VD",
+   "incident_flux_thirds": 0,
+   "tick": 24,
+   "chi_radians": "-2",
+   "sin_chi": -0.909297426826,
+   "cos_chi": -0.416146836547,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.227324356706
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.227324356706
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.227324356706
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.227324356706
+   }
+  },
+  {
+   "preparation": "VD",
+   "incident_flux_thirds": 3,
+   "tick": 0,
+   "chi_radians": "0",
+   "sin_chi": 0.0,
+   "cos_chi": 1.0,
+   "mirror x, ends kept": {
+    "entries_that_differ": 0,
+    "largest_difference": 0.0
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 0,
+    "largest_difference": 0.0
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 0,
+    "largest_difference": 0.0
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 0,
+    "largest_difference": 0.0
+   }
+  },
+  {
+   "preparation": "VD",
+   "incident_flux_thirds": 3,
+   "tick": 1,
+   "chi_radians": "1/12",
+   "sin_chi": 0.0832369162,
+   "cos_chi": 0.996529786701,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.02080922905
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.02080922905
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.02080922905
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.02080922905
+   }
+  },
+  {
+   "preparation": "VD",
+   "incident_flux_thirds": 3,
+   "tick": 2,
+   "chi_radians": "1/6",
+   "sin_chi": 0.165896132693,
+   "cos_chi": 0.986143231563,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.041474033173
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.041474033173
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.041474033173
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.041474033173
+   }
+  },
+  {
+   "preparation": "VD",
+   "incident_flux_thirds": 3,
+   "tick": 3,
+   "chi_radians": "1/4",
+   "sin_chi": 0.247403959255,
+   "cos_chi": 0.968912421711,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.061850989814
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.061850989814
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.061850989814
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.061850989814
+   }
+  },
+  {
+   "preparation": "VD",
+   "incident_flux_thirds": 3,
+   "tick": 6,
+   "chi_radians": "1/2",
+   "sin_chi": 0.479425538604,
+   "cos_chi": 0.87758256189,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.119856384651
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.119856384651
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.119856384651
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.119856384651
+   }
+  },
+  {
+   "preparation": "VD",
+   "incident_flux_thirds": 3,
+   "tick": 12,
+   "chi_radians": "1",
+   "sin_chi": 0.841470984808,
+   "cos_chi": 0.540302305868,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.210367746202
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.210367746202
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.210367746202
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.210367746202
+   }
+  },
+  {
+   "preparation": "VD",
+   "incident_flux_thirds": 3,
+   "tick": 24,
+   "chi_radians": "2",
+   "sin_chi": 0.909297426826,
+   "cos_chi": -0.416146836547,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.227324356706
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.227324356706
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.227324356706
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.227324356706
+   }
+  },
+  {
+   "preparation": "VD",
+   "incident_flux_thirds": -3,
+   "tick": 0,
+   "chi_radians": "0",
+   "sin_chi": 0.0,
+   "cos_chi": 1.0,
+   "mirror x, ends kept": {
+    "entries_that_differ": 0,
+    "largest_difference": 0.0
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 0,
+    "largest_difference": 0.0
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 0,
+    "largest_difference": 0.0
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 0,
+    "largest_difference": 0.0
+   }
+  },
+  {
+   "preparation": "VD",
+   "incident_flux_thirds": -3,
+   "tick": 1,
+   "chi_radians": "-1/4",
+   "sin_chi": -0.247403959255,
+   "cos_chi": 0.968912421711,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.061850989814
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.061850989814
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.061850989814
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.061850989814
+   }
+  },
+  {
+   "preparation": "VD",
+   "incident_flux_thirds": -3,
+   "tick": 2,
+   "chi_radians": "-1/2",
+   "sin_chi": -0.479425538604,
+   "cos_chi": 0.87758256189,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.119856384651
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.119856384651
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.119856384651
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.119856384651
+   }
+  },
+  {
+   "preparation": "VD",
+   "incident_flux_thirds": -3,
+   "tick": 3,
+   "chi_radians": "-3/4",
+   "sin_chi": -0.681638760023,
+   "cos_chi": 0.731688868874,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.170409690006
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.170409690006
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.170409690006
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.170409690006
+   }
+  },
+  {
+   "preparation": "VD",
+   "incident_flux_thirds": -3,
+   "tick": 6,
+   "chi_radians": "-3/2",
+   "sin_chi": -0.997494986604,
+   "cos_chi": 0.070737201668,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.249373746651
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.249373746651
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.249373746651
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.249373746651
+   }
+  },
+  {
+   "preparation": "VD",
+   "incident_flux_thirds": -3,
+   "tick": 12,
+   "chi_radians": "-3",
+   "sin_chi": -0.14112000806,
+   "cos_chi": -0.9899924966,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.035280002015
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.035280002015
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.035280002015
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.035280002015
+   }
+  },
+  {
+   "preparation": "VD",
+   "incident_flux_thirds": -3,
+   "tick": 24,
+   "chi_radians": "-6",
+   "sin_chi": 0.279415498199,
+   "cos_chi": 0.96017028665,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.06985387455
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.06985387455
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.06985387455
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.06985387455
+   }
+  },
+  {
+   "preparation": "VD",
+   "incident_flux_thirds": 17,
+   "tick": 0,
+   "chi_radians": "0",
+   "sin_chi": 0.0,
+   "cos_chi": 1.0,
+   "mirror x, ends kept": {
+    "entries_that_differ": 0,
+    "largest_difference": 0.0
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 0,
+    "largest_difference": 0.0
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 0,
+    "largest_difference": 0.0
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 0,
+    "largest_difference": 0.0
+   }
+  },
+  {
+   "preparation": "VD",
+   "incident_flux_thirds": 17,
+   "tick": 1,
+   "chi_radians": "31/36",
+   "sin_chi": 0.758567025462,
+   "cos_chi": 0.651595018306,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.189641756366
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.189641756366
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.189641756366
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.189641756366
+   }
+  },
+  {
+   "preparation": "VD",
+   "incident_flux_thirds": 17,
+   "tick": 2,
+   "chi_radians": "31/18",
+   "sin_chi": 0.988556989685,
+   "cos_chi": -0.150847864237,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.247139247421
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.247139247421
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.247139247421
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.247139247421
+   }
+  },
+  {
+   "preparation": "VD",
+   "incident_flux_thirds": 17,
+   "tick": 3,
+   "chi_radians": "31/12",
+   "sin_chi": 0.529710594118,
+   "cos_chi": -0.848178452025,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.13242764853
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.13242764853
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.13242764853
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.13242764853
+   }
+  },
+  {
+   "preparation": "VD",
+   "incident_flux_thirds": 17,
+   "tick": 6,
+   "chi_radians": "31/6",
+   "sin_chi": -0.898578223481,
+   "cos_chi": 0.438813372957,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.22464455587
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.22464455587
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.22464455587
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.22464455587
+   }
+  },
+  {
+   "preparation": "VD",
+   "incident_flux_thirds": 17,
+   "tick": 12,
+   "chi_radians": "31/3",
+   "sin_chi": -0.788616282223,
+   "cos_chi": -0.614885647428,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.197154070556
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.197154070556
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.197154070556
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.197154070556
+   }
+  },
+  {
+   "preparation": "VD",
+   "incident_flux_thirds": 17,
+   "tick": 24,
+   "chi_radians": "62/3",
+   "sin_chi": 0.969817666533,
+   "cos_chi": -0.243831281175,
+   "mirror x, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.242454416633
+   },
+   "mirror x, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.242454416633
+   },
+   "mirror y, ends kept": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.242454416633
+   },
+   "mirror y, ends exchanged": {
+    "entries_that_differ": 1104,
+    "largest_difference": 0.242454416633
+   }
+  }
+ ],
+ "named_reading": {
+  "group_1": "port-frame 1 at A and 4 at B, both weak lines click",
+  "group_2": "port-frame 7 at A and 2 at B, both weak lines click",
+  "group_1_a_b_c": [
+   "1/4",
+   "-1/20 sqrt5",
+   "1/10 sqrt5"
+  ],
+  "group_2_a_b_c": [
+   "1/4",
+   "-1/20 sqrt5",
+   "-1/10 sqrt5"
+  ],
+  "ticks": [
+   {
+    "tick": 0,
+    "chi_radians": "0",
+    "group_1": 0.138196601125,
+    "group_2": 0.138196601125,
+    "group_2_reversed_clock": 0.138196601125
+   },
+   {
+    "tick": 1,
+    "chi_radians": "1/12",
+    "group_1": 0.157196923053,
+    "group_2": 0.119972242481,
+    "group_2_reversed_clock": 0.157196923053
+   },
+   {
+    "tick": 2,
+    "chi_radians": "1/6",
+    "group_1": 0.176841337924,
+    "group_2": 0.102650331943,
+    "group_2_reversed_clock": 0.176841337924
+   },
+   {
+    "tick": 3,
+    "chi_radians": "1/4",
+    "group_1": 0.19699350512,
+    "group_2": 0.086351090961,
+    "group_2_reversed_clock": 0.19699350512
+   },
+   {
+    "tick": 6,
+    "chi_radians": "1/2",
+    "group_1": 0.259086096234,
+    "group_2": 0.04468047734,
+    "group_2_reversed_clock": 0.259086096234
+   },
+   {
+    "tick": 12,
+    "chi_radians": "1",
+    "group_1": 0.377750998096,
+    "group_2": 0.001433733472,
+    "group_2_reversed_clock": 0.377750998096
+   },
+   {
+    "tick": 24,
+    "chi_radians": "2",
+    "group_1": 0.499851716572,
+    "group_2": 0.093201544942,
+    "group_2_reversed_clock": 0.499851716572
+   }
+  ]
+ },
+ "port_frame_pairs_mirror_x_double_at_A": {
+  "port_frame_pairs": 144,
+  "pairs_whose_both_lines_reading_differs_at_a_nonzero_phase": 104,
+  "largest_Dc_of_the_both_lines_reading": 0.4472135955,
+  "largest_difference_of_the_both_lines_reading_by_tick": [
+   {
+    "tick": 0,
+    "largest_difference": 0.0
+   },
+   {
+    "tick": 1,
+    "largest_difference": 0.037224680572
+   },
+   {
+    "tick": 2,
+    "largest_difference": 0.074191005981
+   },
+   {
+    "tick": 3,
+    "largest_difference": 0.110642414159
+   },
+   {
+    "tick": 6,
+    "largest_difference": 0.214405618894
+   },
+   {
+    "tick": 12,
+    "largest_difference": 0.376317264625
+   },
+   {
+    "tick": 24,
+    "largest_difference": 0.40665017163
+   }
+  ],
+  "entries": 1152,
+  "entries_with_Da": 0,
+  "entries_with_Db": 0,
+  "entries_with_Dc": 832,
+  "entries_that_differ_at_phase_0": 0,
+  "largest_Dc": "1/10 sqrt5",
+  "largest_Dc_float": 0.22360679775,
+  "reversed_clock_arm_entries_that_differ_at_a_nonzero_phase": 0
+ },
+ "controls": {
+  "K1_readers_that_resolve_no_phase": {
+   "entries_with_b_or_c_nonzero_in_either_group": 0,
+   "entries_that_differ_at_any_tick": 0,
+   "pass": true
+  },
+  "K2_balanced_flux": {
+   "rows": [
+    {
+     "preparation": "DV",
+     "incident_flux_thirds": "-3/2",
+     "flux_of_the_two_placements": [
+      "-3/2",
+      "3/2"
+     ],
+     "phase_per_tick": "0",
+     "entries_that_differ_summed_over_ticks_mirrors_and_end_classes": 0
+    },
+    {
+     "preparation": "VD",
+     "incident_flux_thirds": "3/2",
+     "flux_of_the_two_placements": [
+      "-3/2",
+      "3/2"
+     ],
+     "phase_per_tick": "0",
+     "entries_that_differ_summed_over_ticks_mirrors_and_end_classes": 0
+    }
+   ],
+   "pass": true
+  },
+  "K3_reversed_clock_arm": {
+   "reversed_clock_arm_entries_that_differ_at_a_nonzero_phase": 0,
+   "mirror_arm_entries_that_differ_at_a_nonzero_phase": 8832,
+   "pass": true
+  },
+  "K4_one_term_processes": {
+   "processes": {
+    "quiet service on (upper at A, lower at B)": {
+     "completed_terms": 1,
+     "stocks_after": [
+      4,
+      5
+     ],
+     "outward_flux_of_A_thirds": 0,
+     "entries_that_depend_on_the_tick": 0,
+     "entries_that_differ_at_any_tick_both_mirrors_three_readers": 0,
+     "weakened_arm_entries_that_differ_three_readers": 1284
+    },
+    "quiet service on (lower at A, upper at B)": {
+     "completed_terms": 1,
+     "stocks_after": [
+      5,
+      4
+     ],
+     "outward_flux_of_A_thirds": 0,
+     "entries_that_depend_on_the_tick": 0,
+     "entries_that_differ_at_any_tick_both_mirrors_three_readers": 0,
+     "weakened_arm_entries_that_differ_three_readers": 1284
+    },
+    "booked exchange of (upper at A, lower at B)": {
+     "completed_terms": 1,
+     "stocks_after": [
+      5,
+      4
+     ],
+     "outward_flux_of_A_thirds": -3,
+     "entries_that_depend_on_the_tick": 0,
+     "entries_that_differ_at_any_tick_both_mirrors_three_readers": 0,
+     "weakened_arm_entries_that_differ_three_readers": 1284
+    }
+   },
+   "pass": true
+  },
+  "K5_changed_laws": {
+   "conjugate_projectors": {
+    "entries": 1152,
+    "Da_or_Db_nonzero": 0,
+    "Dc_nonzero": 832,
+    "Dc_equal_to_registered": 0,
+    "Dc_exact_negative_of_registered": 832,
+    "Dc_other": 0,
+    "zero_in_both": 320
+   },
+   "exchanged_frames": {
+    "entries": 1152,
+    "Da_or_Db_nonzero": 0,
+    "Dc_nonzero": 832,
+    "Dc_equal_to_registered": 0,
+    "Dc_exact_negative_of_registered": 320,
+    "Dc_other": 512,
+    "zero_in_both": 320
+   },
+   "registered_law_entries_with_Dc": 832,
+   "pass": true
+  },
+  "K6_registered_meter_positive_control": {
+   "positive_control_passes": false,
+   "recorded_as": "blind to a reflection"
+  }
+ },
+ "reader_R": {
+  "preparations": {
+   "DV": {
+    "a_b_c_of_a_plus_b_cos_chi_plus_c_sin_chi": {
+     "X opposite": [
+      "1/2",
+      "1/2",
+      "0"
+     ],
+     "X equal": [
+      "1/2",
+      "-1/2",
+      "0"
+     ],
+     "X outside_weak": [
+      "0",
+      "0",
+      "0"
+     ],
+     "Y opposite": [
+      "1/2",
+      "1/2",
+      "0"
+     ],
+     "Y equal": [
+      "1/2",
+      "-1/2",
+      "0"
+     ],
+     "Y outside_weak": [
+      "0",
+      "0",
+      "0"
+     ],
+     "Z opposite": [
+      "1",
+      "0",
+      "0"
+     ],
+     "Z equal": [
+      "0",
+      "0",
+      "0"
+     ],
+     "Z outside_weak": [
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    "mirrors": {
+     "mirror x": {
+      "joint_effects_of_the_copy_equal_the_native_effects": true,
+      "planted_phase_readings_compared": 18,
+      "planted_phase_readings_that_differ": 0
+     },
+     "mirror y": {
+      "joint_effects_of_the_copy_equal_the_native_effects": true,
+      "planted_phase_readings_compared": 18,
+      "planted_phase_readings_that_differ": 0
+     }
+    },
+    "opposite_signs_X_Y_Z_at_chi_pi_over_6": [
+     "sqrt(3)/4 + 1/2",
+     "sqrt(3)/4 + 1/2",
+     "1"
+    ]
+   },
+   "VD": {
+    "a_b_c_of_a_plus_b_cos_chi_plus_c_sin_chi": {
+     "X opposite": [
+      "1/2",
+      "1/2",
+      "0"
+     ],
+     "X equal": [
+      "1/2",
+      "-1/2",
+      "0"
+     ],
+     "X outside_weak": [
+      "0",
+      "0",
+      "0"
+     ],
+     "Y opposite": [
+      "1/2",
+      "1/2",
+      "0"
+     ],
+     "Y equal": [
+      "1/2",
+      "-1/2",
+      "0"
+     ],
+     "Y outside_weak": [
+      "0",
+      "0",
+      "0"
+     ],
+     "Z opposite": [
+      "1",
+      "0",
+      "0"
+     ],
+     "Z equal": [
+      "0",
+      "0",
+      "0"
+     ],
+     "Z outside_weak": [
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    "mirrors": {
+     "mirror x": {
+      "joint_effects_of_the_copy_equal_the_native_effects": true,
+      "planted_phase_readings_compared": 18,
+      "planted_phase_readings_that_differ": 0
+     },
+     "mirror y": {
+      "joint_effects_of_the_copy_equal_the_native_effects": true,
+      "planted_phase_readings_compared": 18,
+      "planted_phase_readings_that_differ": 0
+     }
+    },
+    "opposite_signs_X_Y_Z_at_chi_pi_over_6": [
+     "sqrt(3)/4 + 1/2",
+     "sqrt(3)/4 + 1/2",
+     "1"
+    ]
+   }
+  },
+  "every_reading_is_even_in_chi": true,
+  "positive_control_passes": false,
+  "ticks_double_at_A_flux_0_opposite_signs_in_both_groups": [
+   {
+    "tick": 0,
+    "X": 1.0,
+    "Y": 1.0,
+    "Z": 1.0
+   },
+   {
+    "tick": 1,
+    "X": 0.99826489335,
+    "Y": 0.99826489335,
+    "Z": 1.0
+   },
+   {
+    "tick": 2,
+    "X": 0.993071615781,
+    "Y": 0.993071615781,
+    "Z": 1.0
+   },
+   {
+    "tick": 3,
+    "X": 0.984456210855,
+    "Y": 0.984456210855,
+    "Z": 1.0
+   },
+   {
+    "tick": 6,
+    "X": 0.938791280945,
+    "Y": 0.938791280945,
+    "Z": 1.0
+   },
+   {
+    "tick": 12,
+    "X": 0.770151152934,
+    "Y": 0.770151152934,
+    "Z": 1.0
+   },
+   {
+    "tick": 24,
+    "X": 0.291926581726,
+    "Y": 0.291926581726,
+    "Z": 1.0
+   }
+  ]
+ },
+ "instrument_checks_pass": {
+  "I1": true,
+  "I2": true,
+  "I3": true,
+  "I4": true
+ },
+ "verdict": "ODD",
+ "grade_rule": {
+  "reading_of_the_weak_write_itself": {
+   "entries_that_differ_at_tick_0": 0,
+   "entries_that_differ_at_the_balanced_flux": 0
+  },
+  "proposed_local_grade": "Open",
+  "expected_openwave_mark": "🚧"
+ }
+}

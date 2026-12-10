@@ -1,0 +1,74 @@
+{
+  "title": "Row 09: the complete output record of the registered primary service at every strict seam of a complete sphere",
+  "written": "2026-12-10, before any reading of this experiment was computed",
+  "question": "Do named observers on the registered law record a conversion with these parts: a configuration on record before a service, the law's own unbooked service, the certain disappearance of that configuration, and two persistent load-one products of which one shows no electric reading against the vacuum? The row's test reads 'light charge-0 states released in decays'. The experiment addresses the clauses 'charge-0 state' and 'released in a decay'. It does not address 'light'.",
+  "known_beforehand": [
+    "The specification writes the strict branch (a double and a vacancy become two weak load-one stocks, flux changes +e and 0 with probability 1/2 each) and the charge table (0, 1, 1, 1, 0, -3, -3) in thirds of e. For a kernel that implements both, the readings of K2 to K5 are fixed. The run tests that the registered kernel and the archive of the registered run do so at every instance of the complete sphere and that the reader separates the alternatives of C3.",
+    "The run manifest gives 3 strict, 102 quiet and 15 abstained services on Level 1 and records 0 nonzero strict seams in its sharp electric shot 0.",
+    "row_09/flux-daughter.json: 20 strict formations on Level 2, neutral at the former double in 12 and at the former vacancy in 8, on one sharp shot.",
+    "row_04/transport/transport.json: a double beside a vacancy repeats with probability 0 under one completed primary service.",
+    "premises/free_body/README.md: after settlement no enrolled contact of Level 1 or Level 2 has contrast two."
+  ],
+  "object": {
+    "law": "Reciprocal Seam, release 20261203-electric-seams-v1",
+    "run_manifest": "model/candidate_laws/reciprocal_seam/runs/manifest.json",
+    "run_manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+    "primary": "complete Level 1 sphere, 80 owners, seed 2026120113, archive level1-seed2026120113.npz, archive SHA-256 7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+    "replication": "complete Level 2, 3 and 4 spheres of the same seed and manifest, read with the same criteria. A fail on a level is reported as a fail of that level.",
+    "scope_of_operations": "The sealed preparation and the primary gateway batch (cuts 0 and 1). No field of the booked terminal comparison (cut 2) is read."
+  },
+  "observers_and_readings": {
+    "P": "The owner that holds the prepared load two at a strict seam. It reads its own sharp load before and after the service and the closed cut around itself: the sum of the outward flux changes of its enrolled seams from the prepared seam values, in thirds of e.",
+    "V": "The owner that holds the prepared load zero at the same seam. It reads the same two quantities.",
+    "pair_cut": "The closed cut around P and V together: the sum of the outward flux changes on the enrolled seams that leave the pair.",
+    "third_owners": "Each owner that completed an earlier service with P or V, or a later service with either product owner. Its gateway receipt holds the peer's sharp load at that service.",
+    "clock": "Order only. The Book depth orders the services of one owner. No duration is read and no depth is treated as a time."
+  },
+  "reader": {
+    "terms": "model.candidate_laws.reciprocal_seam.electric.repair_terms on the labels (double, vacancy), which calls the registered charged write. A probability is the sum over the collar coin of the squared amplitudes of a term.",
+    "flux": "model.candidate_laws.reciprocal_seam.electric.ElectricField on the mutually enrolled seams of the archive, started at the prepared reference. A cut is ElectricField.enclosed of the region.",
+    "replay": "Services are applied in ascending Book depth. At each service the receipt's two loads must equal the replayed loads, and the replayed settled loads must equal the archive's settled loads. A disagreement stops the reader.",
+    "labels": "A vacancy is label 0, a double label 6, a prepared single each of the five code labels 1 to 5, a formed half each of the two weak labels 4 and 5. A quiet service is evaluated on every pair of basis labels consistent with the two loads at service time.",
+    "independence": "Each owner takes part in at most one strict write (asserted). Each strict seam is therefore enumerated by itself in its two sharp flux branches, with every other seam at its prepared value.",
+    "table": "The declared charge table enters in two places: inside the registered terms, which write the flux change as the table difference, and in the sum 'prepared table value plus cut change' of K3. The cut itself is computed from seam flux values alone."
+  },
+  "criteria": {
+    "K1": "The primary gateway batch of the registered Level 1 run holds at least one strict seam, and the reader takes no field of cut 2.",
+    "K2": "At every strict seam the receipts of both owners read the loads (2, 0) at service time, equal to their prepared home loads. After the service the exact probability of load two at P is 0 and of load zero at V is 0, and the settled record reads load one at both.",
+    "K3": "At every strict seam the exact joint distribution of (load at P, cut change at P; load at V, cut change at V; pair-cut change) is {(1, 0; 1, 0; 0): 1/2, (1, +3; 1, -3; 0): 1/2}. Adding the declared table values of the prepared stocks (-3 at P, 0 at V), each branch holds one product with (load 1, charge 0) and one with (load 1, charge -3).",
+    "K4": "At every strict seam the branch in which V records an occupied stock with zero change of its closed cut, while P keeps load one and zero change of its closed cut, has probability exactly 1/2.",
+    "K5": "Every later completed service at P or at V in the registered batch returns, for both weak labels at that owner and every basis label of the peer, the same labels with amplitude one and no flux change. No owner settles at load two unless it was prepared at load two, and no mutually enrolled seam of the settled record holds the loads (2, 0)."
+  },
+  "pass": "K1 to K5 hold on Level 1 and controls C1, C3 and C4 behave as stated. C2 and C5 are reported with their counts.",
+  "controls_that_can_fail": {
+    "C1": "Stable inputs release nothing. At every quiet seam of the batch and every pair of basis labels consistent with its receipt loads, the registered service returns one term of amplitude one with the same labels and no flux change. A quiet service with an arrival at a vacant end, a changed label or a flux change fails the control and counts against the specificity of the reading.",
+    "C2": "Withheld service. Every gateway whose two owners read the loads (2, 0) in the settled record is a gateway without mutual enrollment. The count of such gateways is reported. With no instance on a sphere the control has no instance there, and the withhold column of row_09/flux-daughter.json carries it. A settled (2, 0) pair on a mutually enrolled seam fails the control and K5.",
+    "C3": "The reader separates the alternatives. (a) With the booked full exchange term (electric.swap_term) in the place of the strict write on each strict seam, V must record (load 2, cut change -3) and P (load 0, cut change +3) with probability one and no load-one product. (b) With the unguarded write (joined_seam.replay.charged_write, flux by electric.flux_after) in the place of the quiet service, the reader must report a positive probability of an arrival at the vacant end on at least one quiet seam of Level 1 that holds a single beside a vacancy. The four records at V, nothing (0, 0), neutral single (1, 0), charged single (1, -3) and double (2, -3), must be pairwise distinct. If the reader returns the record of the registered write under a changed law, the control fails and the result carries no information.",
+    "C4": "The cut reads flux and no label. Planting the output labels of the +3 branch on a strict seam while leaving its flux at the prepared value must make the Gauss comparison (cut change against the table change of the labels) nonzero at both owners. The registered terms must give zero at both owners in both branches.",
+    "C5": "Custody of the native cohort. The archive's sharp electric shot 0 must hold, at each strict seam, one of the two branches of K3 with reciprocal signs at the two owners, zero at every quiet seam, and at every owner a settled charge byte equal to the prepared byte plus the sum of its slot changes. This compares the archive with the reader and is no second reading."
+  },
+  "outcomes_against_the_row": [
+    "K1 fails: the complete sphere holds no unbooked conversion.",
+    "K2 fails: a configuration with loads (2, 0) survives its completed service.",
+    "K3 fails: some strict seam has a branch of positive probability without an occupied product of zero charge reading.",
+    "K4 fails with probability 0: no owner other than P ever records the neutral product.",
+    "K5 fails: the law's own later service alters a product, or the consumed configuration forms again.",
+    "C1 fails: the record of a release also appears at stable inputs."
+  ],
+  "reported_without_a_criterion": [
+    "Prepared doubles, the number that take part in a strict write and the number that settle at load two.",
+    "Gateways with prepared loads (2, 0): strict, quiet at service time, and without mutual enrollment.",
+    "Per strict seam: earlier services in which a third owner's receipt reads the parent's load two or the vacancy's load zero, and later services in which a third owner's receipt reads a product's load one.",
+    "The branch held by the archive's sharp shot 0 at each strict seam."
+  ],
+  "not_addressed": [
+    "Lightness. NeutralRelease.lean proves that the records fix the sum of the two products' energy offsets and no share.",
+    "Release beyond the birth seam. NeutralRelease.lean proves that an ordinary contact leaves an upper stock in place.",
+    "A rest energy, a lifetime or a species identity of the consumed configuration.",
+    "Whether an independent requirement forces the charge table."
+  ],
+  "grade_rule_fixed_beforehand": {
+    "row_09": "If the pass condition holds, the record proposes Partial on the clause 'a charge-0 state among the products of the law's own conversion of a configuration that does not repeat', by the threshold of row 12 (a table charge read by closed cuts) and row 19 (the same neutral partner, two of three words of its clause). If K1, K2, K3 or C1 fails, the record proposes that Open stands. The expected OpenWave mark is the stricter judgment and is decided by whether the reading is declared.",
+    "row_24": "No reading of this experiment bears on the clause that separates row 24 from row 09, a parent identified as a heavier charged branch. The proposal for row 24 is made on the existing records and does not depend on the outcome."
+  }
+}

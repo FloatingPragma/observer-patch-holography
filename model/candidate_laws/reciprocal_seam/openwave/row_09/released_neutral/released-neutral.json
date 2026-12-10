@@ -1,0 +1,2876 @@
+{
+ "experiment": "row 09, released neutral: output record of the registered primary service at strict seams",
+ "release": "20261203-electric-seams-v1",
+ "seed": 2026120113,
+ "prereg_sha256": "87b4fe519808ed4f1227d897d402bb2114a3a9c9e8fc05a625a3cac56aa52bb4",
+ "run_manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+ "unit": "e/3",
+ "reference": "change from the prepared seam flux; the declared table supplies the prepared charges",
+ "cut_2_fields_read": 0,
+ "kernel": {
+  "vacancy_owner_record_is": "[load, change of its closed cut in thirds of e]",
+  "registered_service_on_double_beside_vacancy": {
+   "load 1, cut change 0": "1/2",
+   "load 1, cut change -3": "1/2"
+  },
+  "registered_service_on_single_beside_vacancy": {
+   "colour 1": [
+    0,
+    0
+   ],
+   "colour 2": [
+    0,
+    0
+   ],
+   "colour 3": [
+    0,
+    0
+   ],
+   "neutral weak single": [
+    0,
+    0
+   ],
+   "charged single": [
+    0,
+    0
+   ]
+  },
+  "registered_service_returns_double_beside_each_occupied_peer_unchanged": 6,
+  "occupied_peer_labels": 6,
+  "full_exchange_on_double_beside_vacancy": [
+   2,
+   -3
+  ],
+  "unguarded_write_on_single_beside_vacancy": {
+   "neutral weak single": {
+    "load 0, cut change 0": "1/2",
+    "load 1, cut change 0": "1/2"
+   },
+   "charged single": {
+    "load 0, cut change 0": "1/2",
+    "load 1, cut change -3": "1/2"
+   }
+  }
+ },
+ "levels": {
+  "1": {
+   "owners": 80,
+   "gateways": 120,
+   "mutually_enrolled_seams": 105,
+   "strict_seams": 3,
+   "quiet_seams": 102,
+   "gateways_without_mutual_enrollment": 15,
+   "prepared_loads": [
+    12,
+    56,
+    12
+   ],
+   "settled_loads": [
+    9,
+    62,
+    9
+   ],
+   "prepared_doubles": 12,
+   "prepared_doubles_in_a_strict_write": 3,
+   "prepared_doubles_settled_at_load_two": 9,
+   "owners_settled_at_load_two_without_a_prepared_double": 0,
+   "gateways_with_prepared_loads_two_and_zero": {
+    "strict": 3,
+    "quiet at service time": 1,
+    "without mutual enrollment": 1
+   },
+   "contrast_two_pairs_in_the_settled_record": {
+    "on mutually enrolled seams": 0,
+    "on gateways without mutual enrollment": 1
+   },
+   "enrolled_seams_quiet_at_contrast_two": [],
+   "quiet": {
+    "quiet seams": 102,
+    "quiet seams with every label pair unchanged": 102,
+    "quiet label pairs": 1540,
+    "quiet label pairs returned unchanged": 1540,
+    "quiet seams with a vacant end": 26,
+    "quiet seams with a single beside a vacancy": 22,
+    "of these flagged under the unguarded write": 22,
+    "later services at a product owner": 2,
+    "later services at a product owner, unchanged": 2
+   },
+   "unguarded_write_weight_at_the_vacant_owner_summed_over_label_instances": {
+    "load 0, cut change 0": "107/2",
+    "load 1, cut change -3": "11",
+    "load 1, cut change 0": "11",
+    "load 1, cut change 1": "63/2"
+   },
+   "native_cohort": {
+    "agrees_with_reader": true,
+    "shot": 0,
+    "branches": {
+     "neutral at the vacancy's owner": 3
+    }
+   },
+   "strict_seam_records": [
+    {
+     "strict_seams": 3,
+     "charges_by_declared_table_thirds": [
+      [
+       -3,
+       0
+      ],
+      [
+       0,
+       -3
+      ]
+     ],
+     "exchange_alternative": {
+      "pair_cut_change_thirds": 0,
+      "parent_owner": [
+       0,
+       3
+      ],
+      "vacancy_owner": [
+       2,
+       -3
+      ]
+     },
+     "gauss_residuals_of_registered_terms": [
+      [
+       0,
+       0
+      ]
+     ],
+     "output_labels_and_flux": [
+      {
+       "outward_flux_thirds": 3,
+       "parent_owner": 4,
+       "probability": "1/2",
+       "vacancy_owner": 5
+      },
+      {
+       "outward_flux_thirds": 0,
+       "parent_owner": 5,
+       "probability": "1/2",
+       "vacancy_owner": 4
+      }
+     ],
+     "output_record": [
+      {
+       "pair_cut_change_thirds": 0,
+       "parent_owner": {
+        "cut_change_thirds": 0,
+        "load": 1
+       },
+       "probability": "1/2",
+       "vacancy_owner": {
+        "cut_change_thirds": 0,
+        "load": 1
+       }
+      },
+      {
+       "pair_cut_change_thirds": 0,
+       "parent_owner": {
+        "cut_change_thirds": 3,
+        "load": 1
+       },
+       "probability": "1/2",
+       "vacancy_owner": {
+        "cut_change_thirds": -3,
+        "load": 1
+       }
+      }
+     ],
+     "planted_labels_gauss_residual": [
+      -3,
+      3
+     ],
+     "prepared_loads": [
+      2,
+      0
+     ],
+     "probability_neutral_arrival_at_vacancy_owner": "1/2",
+     "probability_parent_reads_load_two_after": "0",
+     "probability_vacancy_owner_reads_load_zero_after": "0",
+     "receipt_loads_at_service": [
+      2,
+      0
+     ],
+     "settled_loads": [
+      1,
+      1
+     ]
+    }
+   ],
+   "third_owner_receipts": {
+    "earlier, reading the parent's load two": 4,
+    "earlier, reading the vacancy's load zero": 5,
+    "later, reading a product's load one": 2,
+    "any other reading": 0
+   },
+   "strict_seams_in_full": [
+    {
+     "parent_owner": 25,
+     "vacancy_owner": 66,
+     "book_depth": 8,
+     "receipt_loads_at_service": [
+      2,
+      0
+     ],
+     "prepared_loads": [
+      2,
+      0
+     ],
+     "settled_loads": [
+      1,
+      1
+     ],
+     "output_record": [
+      {
+       "parent_owner": {
+        "load": 1,
+        "cut_change_thirds": 0
+       },
+       "vacancy_owner": {
+        "load": 1,
+        "cut_change_thirds": 0
+       },
+       "pair_cut_change_thirds": 0,
+       "probability": "1/2"
+      },
+      {
+       "parent_owner": {
+        "load": 1,
+        "cut_change_thirds": 3
+       },
+       "vacancy_owner": {
+        "load": 1,
+        "cut_change_thirds": -3
+       },
+       "pair_cut_change_thirds": 0,
+       "probability": "1/2"
+      }
+     ],
+     "output_labels_and_flux": [
+      {
+       "parent_owner": 4,
+       "vacancy_owner": 5,
+       "outward_flux_thirds": 3,
+       "probability": "1/2"
+      },
+      {
+       "parent_owner": 5,
+       "vacancy_owner": 4,
+       "outward_flux_thirds": 0,
+       "probability": "1/2"
+      }
+     ],
+     "charges_by_declared_table_thirds": [
+      [
+       -3,
+       0
+      ],
+      [
+       0,
+       -3
+      ]
+     ],
+     "probability_parent_reads_load_two_after": "0",
+     "probability_vacancy_owner_reads_load_zero_after": "0",
+     "probability_neutral_arrival_at_vacancy_owner": "1/2",
+     "gauss_residuals_of_registered_terms": [
+      [
+       0,
+       0
+      ]
+     ],
+     "exchange_alternative": {
+      "parent_owner": [
+       0,
+       3
+      ],
+      "vacancy_owner": [
+       2,
+       -3
+      ],
+      "pair_cut_change_thirds": 0
+     },
+     "planted_labels_gauss_residual": [
+      -3,
+      3
+     ],
+     "third_owner_receipts": {
+      "earlier, reading the parent's load two": 1,
+      "earlier, reading the vacancy's load zero": 2,
+      "later, reading a product's load one": 1,
+      "any other reading": 0
+     },
+     "native_shot_0": "neutral at the vacancy's owner"
+    },
+    {
+     "parent_owner": 10,
+     "vacancy_owner": 11,
+     "book_depth": 32,
+     "receipt_loads_at_service": [
+      2,
+      0
+     ],
+     "prepared_loads": [
+      2,
+      0
+     ],
+     "settled_loads": [
+      1,
+      1
+     ],
+     "output_record": [
+      {
+       "parent_owner": {
+        "load": 1,
+        "cut_change_thirds": 0
+       },
+       "vacancy_owner": {
+        "load": 1,
+        "cut_change_thirds": 0
+       },
+       "pair_cut_change_thirds": 0,
+       "probability": "1/2"
+      },
+      {
+       "parent_owner": {
+        "load": 1,
+        "cut_change_thirds": 3
+       },
+       "vacancy_owner": {
+        "load": 1,
+        "cut_change_thirds": -3
+       },
+       "pair_cut_change_thirds": 0,
+       "probability": "1/2"
+      }
+     ],
+     "output_labels_and_flux": [
+      {
+       "parent_owner": 4,
+       "vacancy_owner": 5,
+       "outward_flux_thirds": 3,
+       "probability": "1/2"
+      },
+      {
+       "parent_owner": 5,
+       "vacancy_owner": 4,
+       "outward_flux_thirds": 0,
+       "probability": "1/2"
+      }
+     ],
+     "charges_by_declared_table_thirds": [
+      [
+       -3,
+       0
+      ],
+      [
+       0,
+       -3
+      ]
+     ],
+     "probability_parent_reads_load_two_after": "0",
+     "probability_vacancy_owner_reads_load_zero_after": "0",
+     "probability_neutral_arrival_at_vacancy_owner": "1/2",
+     "gauss_residuals_of_registered_terms": [
+      [
+       0,
+       0
+      ]
+     ],
+     "exchange_alternative": {
+      "parent_owner": [
+       0,
+       3
+      ],
+      "vacancy_owner": [
+       2,
+       -3
+      ],
+      "pair_cut_change_thirds": 0
+     },
+     "planted_labels_gauss_residual": [
+      -3,
+      3
+     ],
+     "third_owner_receipts": {
+      "earlier, reading the parent's load two": 1,
+      "earlier, reading the vacancy's load zero": 2,
+      "later, reading a product's load one": 1,
+      "any other reading": 0
+     },
+     "native_shot_0": "neutral at the vacancy's owner"
+    },
+    {
+     "parent_owner": 1,
+     "vacancy_owner": 3,
+     "book_depth": 36,
+     "receipt_loads_at_service": [
+      2,
+      0
+     ],
+     "prepared_loads": [
+      2,
+      0
+     ],
+     "settled_loads": [
+      1,
+      1
+     ],
+     "output_record": [
+      {
+       "parent_owner": {
+        "load": 1,
+        "cut_change_thirds": 0
+       },
+       "vacancy_owner": {
+        "load": 1,
+        "cut_change_thirds": 0
+       },
+       "pair_cut_change_thirds": 0,
+       "probability": "1/2"
+      },
+      {
+       "parent_owner": {
+        "load": 1,
+        "cut_change_thirds": 3
+       },
+       "vacancy_owner": {
+        "load": 1,
+        "cut_change_thirds": -3
+       },
+       "pair_cut_change_thirds": 0,
+       "probability": "1/2"
+      }
+     ],
+     "output_labels_and_flux": [
+      {
+       "parent_owner": 4,
+       "vacancy_owner": 5,
+       "outward_flux_thirds": 3,
+       "probability": "1/2"
+      },
+      {
+       "parent_owner": 5,
+       "vacancy_owner": 4,
+       "outward_flux_thirds": 0,
+       "probability": "1/2"
+      }
+     ],
+     "charges_by_declared_table_thirds": [
+      [
+       -3,
+       0
+      ],
+      [
+       0,
+       -3
+      ]
+     ],
+     "probability_parent_reads_load_two_after": "0",
+     "probability_vacancy_owner_reads_load_zero_after": "0",
+     "probability_neutral_arrival_at_vacancy_owner": "1/2",
+     "gauss_residuals_of_registered_terms": [
+      [
+       0,
+       0
+      ]
+     ],
+     "exchange_alternative": {
+      "parent_owner": [
+       0,
+       3
+      ],
+      "vacancy_owner": [
+       2,
+       -3
+      ],
+      "pair_cut_change_thirds": 0
+     },
+     "planted_labels_gauss_residual": [
+      -3,
+      3
+     ],
+     "third_owner_receipts": {
+      "earlier, reading the parent's load two": 2,
+      "earlier, reading the vacancy's load zero": 1,
+      "later, reading a product's load one": 0,
+      "any other reading": 0
+     },
+     "native_shot_0": "neutral at the vacancy's owner"
+    }
+   ],
+   "criteria": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "C1": true,
+    "C2": true,
+    "C3a": true,
+    "C3b": true,
+    "C4": true,
+    "C5": true,
+    "pass": true
+   },
+   "manifest_counts_match": true,
+   "inputs": {
+    "archive": "level1-seed2026120113.npz",
+    "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+    "primary_rows_sha256": "01741517ec180547959f4bcc4a11a32a1be2b951f77296aede5186b8bbe28d8a",
+    "electric_sha256": "800c8dcfd295d4d563499861cc39a1fa1d01b77475a44a7733d1ef97a9299b9a"
+   }
+  },
+  "2": {
+   "owners": 320,
+   "gateways": 480,
+   "mutually_enrolled_seams": 411,
+   "strict_seams": 20,
+   "quiet_seams": 391,
+   "gateways_without_mutual_enrollment": 69,
+   "prepared_loads": [
+    49,
+    223,
+    48
+   ],
+   "settled_loads": [
+    29,
+    263,
+    28
+   ],
+   "prepared_doubles": 48,
+   "prepared_doubles_in_a_strict_write": 20,
+   "prepared_doubles_settled_at_load_two": 28,
+   "owners_settled_at_load_two_without_a_prepared_double": 0,
+   "gateways_with_prepared_loads_two_and_zero": {
+    "strict": 20,
+    "quiet at service time": 8,
+    "without mutual enrollment": 1
+   },
+   "contrast_two_pairs_in_the_settled_record": {
+    "on mutually enrolled seams": 0,
+    "on gateways without mutual enrollment": 0
+   },
+   "enrolled_seams_quiet_at_contrast_two": [],
+   "quiet": {
+    "quiet seams": 391,
+    "quiet seams with every label pair unchanged": 391,
+    "quiet label pairs": 5989,
+    "quiet label pairs returned unchanged": 5989,
+    "quiet seams with a vacant end": 88,
+    "quiet seams with a single beside a vacancy": 80,
+    "of these flagged under the unguarded write": 80,
+    "later services at a product owner": 39,
+    "later services at a product owner, unchanged": 39
+   },
+   "unguarded_write_weight_at_the_vacant_owner_summed_over_label_instances": {
+    "load 0, cut change 0": "191",
+    "load 1, cut change -3": "40",
+    "load 1, cut change 0": "40",
+    "load 1, cut change 1": "111"
+   },
+   "native_cohort": {
+    "agrees_with_reader": true,
+    "shot": 0,
+    "branches": {
+     "neutral at the parent's owner": 12,
+     "neutral at the vacancy's owner": 8
+    }
+   },
+   "strict_seam_records": [
+    {
+     "strict_seams": 20,
+     "charges_by_declared_table_thirds": [
+      [
+       -3,
+       0
+      ],
+      [
+       0,
+       -3
+      ]
+     ],
+     "exchange_alternative": {
+      "pair_cut_change_thirds": 0,
+      "parent_owner": [
+       0,
+       3
+      ],
+      "vacancy_owner": [
+       2,
+       -3
+      ]
+     },
+     "gauss_residuals_of_registered_terms": [
+      [
+       0,
+       0
+      ]
+     ],
+     "output_labels_and_flux": [
+      {
+       "outward_flux_thirds": 3,
+       "parent_owner": 4,
+       "probability": "1/2",
+       "vacancy_owner": 5
+      },
+      {
+       "outward_flux_thirds": 0,
+       "parent_owner": 5,
+       "probability": "1/2",
+       "vacancy_owner": 4
+      }
+     ],
+     "output_record": [
+      {
+       "pair_cut_change_thirds": 0,
+       "parent_owner": {
+        "cut_change_thirds": 0,
+        "load": 1
+       },
+       "probability": "1/2",
+       "vacancy_owner": {
+        "cut_change_thirds": 0,
+        "load": 1
+       }
+      },
+      {
+       "pair_cut_change_thirds": 0,
+       "parent_owner": {
+        "cut_change_thirds": 3,
+        "load": 1
+       },
+       "probability": "1/2",
+       "vacancy_owner": {
+        "cut_change_thirds": -3,
+        "load": 1
+       }
+      }
+     ],
+     "planted_labels_gauss_residual": [
+      -3,
+      3
+     ],
+     "prepared_loads": [
+      2,
+      0
+     ],
+     "probability_neutral_arrival_at_vacancy_owner": "1/2",
+     "probability_parent_reads_load_two_after": "0",
+     "probability_vacancy_owner_reads_load_zero_after": "0",
+     "receipt_loads_at_service": [
+      2,
+      0
+     ],
+     "settled_loads": [
+      1,
+      1
+     ]
+    }
+   ],
+   "third_owner_receipts": {
+    "earlier, reading the parent's load two": 14,
+    "earlier, reading the vacancy's load zero": 18,
+    "later, reading a product's load one": 39,
+    "any other reading": 0
+   },
+   "strict_seam_row_fields": [
+    "parent owner",
+    "vacancy owner",
+    "Book depth",
+    "native shot 0: 1 where the neutral is at the vacancy's owner"
+   ],
+   "strict_seam_rows": [
+    [
+     166,
+     167,
+     1,
+     0
+    ],
+    [
+     17,
+     28,
+     2,
+     0
+    ],
+    [
+     311,
+     310,
+     6,
+     0
+    ],
+    [
+     193,
+     204,
+     7,
+     0
+    ],
+    [
+     36,
+     148,
+     8,
+     0
+    ],
+    [
+     1,
+     66,
+     12,
+     0
+    ],
+    [
+     122,
+     125,
+     16,
+     0
+    ],
+    [
+     101,
+     266,
+     17,
+     0
+    ],
+    [
+     276,
+     279,
+     18,
+     1
+    ],
+    [
+     257,
+     259,
+     19,
+     1
+    ],
+    [
+     285,
+     277,
+     19,
+     1
+    ],
+    [
+     20,
+     8,
+     30,
+     0
+    ],
+    [
+     188,
+     177,
+     30,
+     0
+    ],
+    [
+     234,
+     235,
+     30,
+     0
+    ],
+    [
+     10,
+     11,
+     31,
+     1
+    ],
+    [
+     100,
+     103,
+     31,
+     1
+    ],
+    [
+     84,
+     87,
+     33,
+     1
+    ],
+    [
+     253,
+     250,
+     35,
+     1
+    ],
+    [
+     218,
+     289,
+     42,
+     1
+    ],
+    [
+     264,
+     267,
+     46,
+     0
+    ]
+   ],
+   "criteria": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "C1": true,
+    "C2": true,
+    "C3a": true,
+    "C3b": true,
+    "C4": true,
+    "C5": true,
+    "pass": true
+   },
+   "manifest_counts_match": true,
+   "inputs": {
+    "archive": "level2-seed2026120113.npz",
+    "archive_sha256": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb",
+    "primary_rows_sha256": "a3f989aa83af6d3b13746c03f96d9c7421e86f4aa4d6a9a3a2c713e5d7967976",
+    "electric_sha256": "9280cfcdaaa5ab654f365e88a8881784b8e8275cfcd64974fa893d3a3b7e419c"
+   }
+  },
+  "3": {
+   "owners": 1280,
+   "gateways": 1920,
+   "mutually_enrolled_seams": 1671,
+   "strict_seams": 61,
+   "quiet_seams": 1610,
+   "gateways_without_mutual_enrollment": 249,
+   "prepared_loads": [
+    180,
+    919,
+    181
+   ],
+   "settled_loads": [
+    119,
+    1041,
+    120
+   ],
+   "prepared_doubles": 181,
+   "prepared_doubles_in_a_strict_write": 61,
+   "prepared_doubles_settled_at_load_two": 120,
+   "owners_settled_at_load_two_without_a_prepared_double": 0,
+   "gateways_with_prepared_loads_two_and_zero": {
+    "strict": 61,
+    "quiet at service time": 21,
+    "without mutual enrollment": 9
+   },
+   "contrast_two_pairs_in_the_settled_record": {
+    "on mutually enrolled seams": 0,
+    "on gateways without mutual enrollment": 4
+   },
+   "enrolled_seams_quiet_at_contrast_two": [],
+   "quiet": {
+    "quiet seams": 1610,
+    "quiet seams with every label pair unchanged": 1610,
+    "quiet label pairs": 25322,
+    "quiet label pairs returned unchanged": 25322,
+    "quiet seams with a vacant end": 330,
+    "quiet seams with a single beside a vacancy": 304,
+    "of these flagged under the unguarded write": 304,
+    "later services at a product owner": 118,
+    "later services at a product owner, unchanged": 118
+   },
+   "unguarded_write_weight_at_the_vacant_owner_summed_over_label_instances": {
+    "load 0, cut change 0": "1475/2",
+    "load 1, cut change -3": "152",
+    "load 1, cut change 0": "152",
+    "load 1, cut change 1": "867/2"
+   },
+   "native_cohort": {
+    "agrees_with_reader": true,
+    "shot": 0,
+    "branches": {
+     "neutral at the parent's owner": 33,
+     "neutral at the vacancy's owner": 28
+    }
+   },
+   "strict_seam_records": [
+    {
+     "strict_seams": 61,
+     "charges_by_declared_table_thirds": [
+      [
+       -3,
+       0
+      ],
+      [
+       0,
+       -3
+      ]
+     ],
+     "exchange_alternative": {
+      "pair_cut_change_thirds": 0,
+      "parent_owner": [
+       0,
+       3
+      ],
+      "vacancy_owner": [
+       2,
+       -3
+      ]
+     },
+     "gauss_residuals_of_registered_terms": [
+      [
+       0,
+       0
+      ]
+     ],
+     "output_labels_and_flux": [
+      {
+       "outward_flux_thirds": 3,
+       "parent_owner": 4,
+       "probability": "1/2",
+       "vacancy_owner": 5
+      },
+      {
+       "outward_flux_thirds": 0,
+       "parent_owner": 5,
+       "probability": "1/2",
+       "vacancy_owner": 4
+      }
+     ],
+     "output_record": [
+      {
+       "pair_cut_change_thirds": 0,
+       "parent_owner": {
+        "cut_change_thirds": 0,
+        "load": 1
+       },
+       "probability": "1/2",
+       "vacancy_owner": {
+        "cut_change_thirds": 0,
+        "load": 1
+       }
+      },
+      {
+       "pair_cut_change_thirds": 0,
+       "parent_owner": {
+        "cut_change_thirds": 3,
+        "load": 1
+       },
+       "probability": "1/2",
+       "vacancy_owner": {
+        "cut_change_thirds": -3,
+        "load": 1
+       }
+      }
+     ],
+     "planted_labels_gauss_residual": [
+      -3,
+      3
+     ],
+     "prepared_loads": [
+      2,
+      0
+     ],
+     "probability_neutral_arrival_at_vacancy_owner": "1/2",
+     "probability_parent_reads_load_two_after": "0",
+     "probability_vacancy_owner_reads_load_zero_after": "0",
+     "receipt_loads_at_service": [
+      2,
+      0
+     ],
+     "settled_loads": [
+      1,
+      1
+     ]
+    }
+   ],
+   "third_owner_receipts": {
+    "earlier, reading the parent's load two": 49,
+    "earlier, reading the vacancy's load zero": 43,
+    "later, reading a product's load one": 118,
+    "any other reading": 0
+   },
+   "strict_seam_row_fields": [
+    "parent owner",
+    "vacancy owner",
+    "Book depth",
+    "native shot 0: 1 where the neutral is at the vacancy's owner"
+   ],
+   "strict_seam_rows": [
+    [
+     193,
+     204,
+     1,
+     0
+    ],
+    [
+     634,
+     613,
+     1,
+     0
+    ],
+    [
+     850,
+     851,
+     1,
+     0
+    ],
+    [
+     999,
+     998,
+     2,
+     0
+    ],
+    [
+     17,
+     28,
+     3,
+     0
+    ],
+    [
+     340,
+     1000,
+     4,
+     1
+    ],
+    [
+     415,
+     414,
+     4,
+     0
+    ],
+    [
+     706,
+     769,
+     4,
+     1
+    ],
+    [
+     847,
+     846,
+     5,
+     0
+    ],
+    [
+     915,
+     913,
+     5,
+     1
+    ],
+    [
+     166,
+     167,
+     6,
+     0
+    ],
+    [
+     311,
+     310,
+     6,
+     0
+    ],
+    [
+     1169,
+     546,
+     6,
+     0
+    ],
+    [
+     502,
+     469,
+     7,
+     1
+    ],
+    [
+     555,
+     553,
+     7,
+     0
+    ],
+    [
+     737,
+     786,
+     7,
+     1
+    ],
+    [
+     939,
+     937,
+     8,
+     1
+    ],
+    [
+     1146,
+     1125,
+     8,
+     0
+    ],
+    [
+     1049,
+     726,
+     9,
+     0
+    ],
+    [
+     777,
+     838,
+     10,
+     0
+    ],
+    [
+     184,
+     136,
+     11,
+     0
+    ],
+    [
+     353,
+     1218,
+     11,
+     1
+    ],
+    [
+     443,
+     440,
+     12,
+     0
+    ],
+    [
+     1076,
+     1064,
+     12,
+     1
+    ],
+    [
+     890,
+     869,
+     15,
+     0
+    ],
+    [
+     1138,
+     1093,
+     15,
+     1
+    ],
+    [
+     122,
+     125,
+     16,
+     0
+    ],
+    [
+     276,
+     279,
+     16,
+     1
+    ],
+    [
+     257,
+     259,
+     17,
+     1
+    ],
+    [
+     285,
+     277,
+     17,
+     1
+    ],
+    [
+     1101,
+     1103,
+     18,
+     1
+    ],
+    [
+     403,
+     400,
+     19,
+     0
+    ],
+    [
+     655,
+     654,
+     20,
+     0
+    ],
+    [
+     447,
+     444,
+     21,
+     0
+    ],
+    [
+     323,
+     320,
+     22,
+     1
+    ],
+    [
+     351,
+     350,
+     22,
+     0
+    ],
+    [
+     800,
+     1088,
+     23,
+     1
+    ],
+    [
+     100,
+     103,
+     24,
+     1
+    ],
+    [
+     493,
+     495,
+     24,
+     1
+    ],
+    [
+     663,
+     661,
+     25,
+     1
+    ],
+    [
+     1109,
+     1111,
+     25,
+     0
+    ],
+    [
+     692,
+     695,
+     26,
+     0
+    ],
+    [
+     863,
+     860,
+     26,
+     0
+    ],
+    [
+     852,
+     855,
+     27,
+     1
+    ],
+    [
+     1132,
+     1135,
+     28,
+     0
+    ],
+    [
+     154,
+     177,
+     29,
+     1
+    ],
+    [
+     234,
+     235,
+     29,
+     0
+    ],
+    [
+     357,
+     365,
+     29,
+     0
+    ],
+    [
+     501,
+     503,
+     29,
+     1
+    ],
+    [
+     935,
+     934,
+     29,
+     0
+    ],
+    [
+     84,
+     87,
+     31,
+     1
+    ],
+    [
+     599,
+     596,
+     33,
+     0
+    ],
+    [
+     256,
+     0,
+     35,
+     1
+    ],
+    [
+     911,
+     909,
+     36,
+     1
+    ],
+    [
+     1208,
+     1160,
+     36,
+     1
+    ],
+    [
+     1213,
+     1215,
+     36,
+     0
+    ],
+    [
+     253,
+     250,
+     37,
+     1
+    ],
+    [
+     10,
+     11,
+     39,
+     1
+    ],
+    [
+     264,
+     267,
+     41,
+     0
+    ],
+    [
+     1154,
+     1166,
+     42,
+     0
+    ],
+    [
+     1,
+     3,
+     44,
+     1
+    ]
+   ],
+   "criteria": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "C1": true,
+    "C2": true,
+    "C3a": true,
+    "C3b": true,
+    "C4": true,
+    "C5": true,
+    "pass": true
+   },
+   "manifest_counts_match": true,
+   "inputs": {
+    "archive": "level3-seed2026120113.npz",
+    "archive_sha256": "61bfc1810eefd91ab2fdd49aaba7e90a5ba15c5ad3598ba4e42c86052848d130",
+    "primary_rows_sha256": "9fd15dcc40db767dcf6995fd6b8265733afe902e6d2e4df84401ba7b8adc5e01",
+    "electric_sha256": "232b8adbd9b1aac8d497e4462799ffc944527d787fea9af06c4c81ad02ed8dcb"
+   }
+  },
+  "4": {
+   "owners": 5120,
+   "gateways": 7680,
+   "mutually_enrolled_seams": 6789,
+   "strict_seams": 218,
+   "quiet_seams": 6571,
+   "gateways_without_mutual_enrollment": 891,
+   "prepared_loads": [
+    702,
+    3689,
+    729
+   ],
+   "settled_loads": [
+    484,
+    4125,
+    511
+   ],
+   "prepared_doubles": 729,
+   "prepared_doubles_in_a_strict_write": 218,
+   "prepared_doubles_settled_at_load_two": 511,
+   "owners_settled_at_load_two_without_a_prepared_double": 0,
+   "gateways_with_prepared_loads_two_and_zero": {
+    "strict": 218,
+    "quiet at service time": 59,
+    "without mutual enrollment": 35
+   },
+   "contrast_two_pairs_in_the_settled_record": {
+    "on mutually enrolled seams": 0,
+    "on gateways without mutual enrollment": 19
+   },
+   "enrolled_seams_quiet_at_contrast_two": [],
+   "quiet": {
+    "quiet seams": 6571,
+    "quiet seams with every label pair unchanged": 6571,
+    "quiet label pairs": 103199,
+    "quiet label pairs returned unchanged": 103199,
+    "quiet seams with a vacant end": 1366,
+    "quiet seams with a single beside a vacancy": 1278,
+    "of these flagged under the unguarded write": 1278,
+    "later services at a product owner": 396,
+    "later services at a product owner, unchanged": 396
+   },
+   "unguarded_write_weight_at_the_vacant_owner_summed_over_label_instances": {
+    "load 0, cut change 0": "6231/2",
+    "load 1, cut change -3": "639",
+    "load 1, cut change 0": "639",
+    "load 1, cut change 1": "3675/2"
+   },
+   "native_cohort": {
+    "agrees_with_reader": true,
+    "shot": 0,
+    "branches": {
+     "neutral at the parent's owner": 116,
+     "neutral at the vacancy's owner": 102
+    }
+   },
+   "strict_seam_records": [
+    {
+     "strict_seams": 218,
+     "charges_by_declared_table_thirds": [
+      [
+       -3,
+       0
+      ],
+      [
+       0,
+       -3
+      ]
+     ],
+     "exchange_alternative": {
+      "pair_cut_change_thirds": 0,
+      "parent_owner": [
+       0,
+       3
+      ],
+      "vacancy_owner": [
+       2,
+       -3
+      ]
+     },
+     "gauss_residuals_of_registered_terms": [
+      [
+       0,
+       0
+      ]
+     ],
+     "output_labels_and_flux": [
+      {
+       "outward_flux_thirds": 3,
+       "parent_owner": 4,
+       "probability": "1/2",
+       "vacancy_owner": 5
+      },
+      {
+       "outward_flux_thirds": 0,
+       "parent_owner": 5,
+       "probability": "1/2",
+       "vacancy_owner": 4
+      }
+     ],
+     "output_record": [
+      {
+       "pair_cut_change_thirds": 0,
+       "parent_owner": {
+        "cut_change_thirds": 0,
+        "load": 1
+       },
+       "probability": "1/2",
+       "vacancy_owner": {
+        "cut_change_thirds": 0,
+        "load": 1
+       }
+      },
+      {
+       "pair_cut_change_thirds": 0,
+       "parent_owner": {
+        "cut_change_thirds": 3,
+        "load": 1
+       },
+       "probability": "1/2",
+       "vacancy_owner": {
+        "cut_change_thirds": -3,
+        "load": 1
+       }
+      }
+     ],
+     "planted_labels_gauss_residual": [
+      -3,
+      3
+     ],
+     "prepared_loads": [
+      2,
+      0
+     ],
+     "probability_neutral_arrival_at_vacancy_owner": "1/2",
+     "probability_parent_reads_load_two_after": "0",
+     "probability_vacancy_owner_reads_load_zero_after": "0",
+     "receipt_loads_at_service": [
+      2,
+      0
+     ],
+     "settled_loads": [
+      1,
+      1
+     ]
+    }
+   ],
+   "third_owner_receipts": {
+    "earlier, reading the parent's load two": 201,
+    "earlier, reading the vacancy's load zero": 177,
+    "later, reading a product's load one": 396,
+    "any other reading": 0
+   },
+   "strict_seam_row_fields": [
+    "parent owner",
+    "vacancy owner",
+    "Book depth",
+    "native shot 0: 1 where the neutral is at the vacancy's owner"
+   ],
+   "strict_seam_rows": [
+    [
+     193,
+     204,
+     1,
+     0
+    ],
+    [
+     634,
+     613,
+     1,
+     0
+    ],
+    [
+     850,
+     851,
+     1,
+     0
+    ],
+    [
+     2394,
+     2417,
+     1,
+     0
+    ],
+    [
+     3017,
+     3019,
+     1,
+     0
+    ],
+    [
+     17,
+     28,
+     2,
+     0
+    ],
+    [
+     1576,
+     1764,
+     2,
+     0
+    ],
+    [
+     1780,
+     1748,
+     2,
+     0
+    ],
+    [
+     2184,
+     2187,
+     2,
+     0
+    ],
+    [
+     3240,
+     3252,
+     2,
+     1
+    ],
+    [
+     3792,
+     3664,
+     2,
+     0
+    ],
+    [
+     915,
+     913,
+     3,
+     1
+    ],
+    [
+     1694,
+     1689,
+     3,
+     1
+    ],
+    [
+     4032,
+     3936,
+     3,
+     1
+    ],
+    [
+     4702,
+     4703,
+     3,
+     0
+    ],
+    [
+     2650,
+     2651,
+     4,
+     1
+    ],
+    [
+     3140,
+     3143,
+     4,
+     1
+    ],
+    [
+     3507,
+     3505,
+     4,
+     0
+    ],
+    [
+     770,
+     1025,
+     5,
+     0
+    ],
+    [
+     847,
+     846,
+     5,
+     0
+    ],
+    [
+     4147,
+     4144,
+     5,
+     1
+    ],
+    [
+     4585,
+     4590,
+     5,
+     1
+    ],
+    [
+     4921,
+     4874,
+     5,
+     1
+    ],
+    [
+     4982,
+     4983,
+     5,
+     1
+    ],
+    [
+     166,
+     167,
+     6,
+     0
+    ],
+    [
+     311,
+     310,
+     6,
+     0
+    ],
+    [
+     502,
+     469,
+     6,
+     1
+    ],
+    [
+     737,
+     546,
+     6,
+     0
+    ],
+    [
+     844,
+     838,
+     6,
+     1
+    ],
+    [
+     1146,
+     1125,
+     6,
+     0
+    ],
+    [
+     2592,
+     2595,
+     6,
+     0
+    ],
+    [
+     3070,
+     3058,
+     6,
+     0
+    ],
+    [
+     3580,
+     3574,
+     6,
+     0
+    ],
+    [
+     425,
+     470,
+     7,
+     0
+    ],
+    [
+     1138,
+     1093,
+     7,
+     1
+    ],
+    [
+     1325,
+     1322,
+     7,
+     1
+    ],
+    [
+     1512,
+     1515,
+     7,
+     0
+    ],
+    [
+     3281,
+     3234,
+     7,
+     1
+    ],
+    [
+     3287,
+     3285,
+     7,
+     0
+    ],
+    [
+     999,
+     998,
+     8,
+     0
+    ],
+    [
+     1475,
+     1472,
+     8,
+     1
+    ],
+    [
+     3131,
+     3129,
+     8,
+     1
+    ],
+    [
+     4594,
+     4549,
+     8,
+     1
+    ],
+    [
+     324,
+     1352,
+     9,
+     0
+    ],
+    [
+     1978,
+     1979,
+     9,
+     1
+    ],
+    [
+     3587,
+     3585,
+     9,
+     1
+    ],
+    [
+     3628,
+     3617,
+     9,
+     1
+    ],
+    [
+     3755,
+     3752,
+     9,
+     1
+    ],
+    [
+     3877,
+     3885,
+     9,
+     0
+    ],
+    [
+     4442,
+     4465,
+     9,
+     0
+    ],
+    [
+     1101,
+     1103,
+     10,
+     1
+    ],
+    [
+     1869,
+     1861,
+     10,
+     0
+    ],
+    [
+     3352,
+     3376,
+     10,
+     0
+    ],
+    [
+     4275,
+     4272,
+     10,
+     0
+    ],
+    [
+     4837,
+     4839,
+     10,
+     0
+    ],
+    [
+     184,
+     136,
+     11,
+     0
+    ],
+    [
+     276,
+     279,
+     11,
+     1
+    ],
+    [
+     555,
+     553,
+     11,
+     0
+    ],
+    [
+     655,
+     654,
+     11,
+     0
+    ],
+    [
+     1566,
+     1554,
+     11,
+     0
+    ],
+    [
+     2226,
+     2181,
+     11,
+     0
+    ],
+    [
+     3225,
+     3230,
+     11,
+     1
+    ],
+    [
+     3826,
+     3827,
+     11,
+     0
+    ],
+    [
+     4065,
+     4067,
+     11,
+     0
+    ],
+    [
+     5102,
+     5097,
+     11,
+     0
+    ],
+    [
+     285,
+     277,
+     12,
+     1
+    ],
+    [
+     939,
+     937,
+     12,
+     1
+    ],
+    [
+     1838,
+     1833,
+     12,
+     0
+    ],
+    [
+     2721,
+     2732,
+     12,
+     0
+    ],
+    [
+     3812,
+     3624,
+     12,
+     0
+    ],
+    [
+     4103,
+     4101,
+     12,
+     1
+    ],
+    [
+     4140,
+     4129,
+     12,
+     0
+    ],
+    [
+     4706,
+     4801,
+     12,
+     1
+    ],
+    [
+     323,
+     320,
+     14,
+     1
+    ],
+    [
+     890,
+     869,
+     14,
+     0
+    ],
+    [
+     3525,
+     3570,
+     14,
+     0
+    ],
+    [
+     3738,
+     3741,
+     14,
+     0
+    ],
+    [
+     4893,
+     4890,
+     14,
+     1
+    ],
+    [
+     5050,
+     5029,
+     14,
+     1
+    ],
+    [
+     257,
+     259,
+     15,
+     1
+    ],
+    [
+     1186,
+     1233,
+     15,
+     0
+    ],
+    [
+     2640,
+     2643,
+     15,
+     0
+    ],
+    [
+     122,
+     125,
+     16,
+     0
+    ],
+    [
+     1365,
+     1367,
+     16,
+     1
+    ],
+    [
+     1476,
+     1384,
+     16,
+     1
+    ],
+    [
+     1407,
+     1406,
+     16,
+     0
+    ],
+    [
+     1820,
+     1809,
+     16,
+     1
+    ],
+    [
+     4992,
+     2368,
+     16,
+     0
+    ],
+    [
+     2392,
+     2395,
+     16,
+     0
+    ],
+    [
+     3187,
+     3184,
+     16,
+     1
+    ],
+    [
+     3669,
+     3671,
+     16,
+     0
+    ],
+    [
+     3725,
+     3717,
+     16,
+     1
+    ],
+    [
+     5023,
+     5021,
+     16,
+     0
+    ],
+    [
+     5068,
+     5071,
+     16,
+     0
+    ],
+    [
+     415,
+     414,
+     17,
+     0
+    ],
+    [
+     443,
+     440,
+     17,
+     0
+    ],
+    [
+     732,
+     726,
+     17,
+     1
+    ],
+    [
+     1109,
+     1111,
+     17,
+     0
+    ],
+    [
+     3372,
+     3361,
+     17,
+     0
+    ],
+    [
+     4262,
+     4263,
+     17,
+     0
+    ],
+    [
+     4316,
+     4310,
+     17,
+     1
+    ],
+    [
+     4325,
+     4346,
+     17,
+     1
+    ],
+    [
+     2140,
+     2143,
+     18,
+     0
+    ],
+    [
+     3645,
+     3642,
+     18,
+     1
+    ],
+    [
+     3925,
+     3933,
+     18,
+     1
+    ],
+    [
+     935,
+     934,
+     19,
+     0
+    ],
+    [
+     1049,
+     1051,
+     19,
+     0
+    ],
+    [
+     1358,
+     1359,
+     19,
+     0
+    ],
+    [
+     4224,
+     1600,
+     19,
+     0
+    ],
+    [
+     4782,
+     4783,
+     19,
+     0
+    ],
+    [
+     1076,
+     1064,
+     20,
+     1
+    ],
+    [
+     1460,
+     1463,
+     20,
+     1
+    ],
+    [
+     2261,
+     2263,
+     20,
+     1
+    ],
+    [
+     3304,
+     3220,
+     20,
+     1
+    ],
+    [
+     4842,
+     4853,
+     20,
+     0
+    ],
+    [
+     351,
+     350,
+     21,
+     0
+    ],
+    [
+     447,
+     444,
+     21,
+     0
+    ],
+    [
+     3842,
+     1665,
+     21,
+     1
+    ],
+    [
+     3901,
+     3893,
+     21,
+     1
+    ],
+    [
+     256,
+     0,
+     22,
+     1
+    ],
+    [
+     100,
+     103,
+     22,
+     1
+    ],
+    [
+     663,
+     661,
+     22,
+     1
+    ],
+    [
+     1444,
+     1464,
+     22,
+     0
+    ],
+    [
+     2663,
+     2661,
+     22,
+     1
+    ],
+    [
+     2922,
+     2933,
+     22,
+     0
+    ],
+    [
+     3665,
+     3676,
+     22,
+     1
+    ],
+    [
+     4120,
+     4123,
+     22,
+     0
+    ],
+    [
+     4997,
+     5042,
+     22,
+     1
+    ],
+    [
+     403,
+     400,
+     23,
+     0
+    ],
+    [
+     692,
+     695,
+     23,
+     0
+    ],
+    [
+     1667,
+     1666,
+     23,
+     0
+    ],
+    [
+     2672,
+     2648,
+     23,
+     0
+    ],
+    [
+     3044,
+     3064,
+     23,
+     1
+    ],
+    [
+     3762,
+     3774,
+     23,
+     0
+    ],
+    [
+     4504,
+     2084,
+     24,
+     1
+    ],
+    [
+     2698,
+     2701,
+     24,
+     1
+    ],
+    [
+     3711,
+     3708,
+     24,
+     1
+    ],
+    [
+     4015,
+     4012,
+     24,
+     1
+    ],
+    [
+     4030,
+     4031,
+     24,
+     1
+    ],
+    [
+     493,
+     495,
+     25,
+     1
+    ],
+    [
+     1230,
+     1218,
+     25,
+     0
+    ],
+    [
+     1420,
+     1409,
+     25,
+     0
+    ],
+    [
+     1526,
+     1493,
+     25,
+     1
+    ],
+    [
+     2227,
+     2225,
+     25,
+     1
+    ],
+    [
+     2512,
+     2515,
+     25,
+     0
+    ],
+    [
+     3049,
+     3051,
+     25,
+     1
+    ],
+    [
+     3290,
+     3313,
+     25,
+     0
+    ],
+    [
+     3323,
+     3320,
+     25,
+     1
+    ],
+    [
+     4436,
+     4568,
+     25,
+     1
+    ],
+    [
+     352,
+     144,
+     26,
+     0
+    ],
+    [
+     264,
+     267,
+     26,
+     0
+    ],
+    [
+     464,
+     336,
+     26,
+     1
+    ],
+    [
+     2763,
+     2761,
+     26,
+     0
+    ],
+    [
+     3057,
+     3068,
+     26,
+     1
+    ],
+    [
+     4231,
+     4229,
+     26,
+     0
+    ],
+    [
+     357,
+     365,
+     27,
+     0
+    ],
+    [
+     2051,
+     2049,
+     27,
+     0
+    ],
+    [
+     800,
+     992,
+     28,
+     1
+    ],
+    [
+     863,
+     860,
+     28,
+     0
+    ],
+    [
+     1208,
+     1160,
+     28,
+     1
+    ],
+    [
+     1213,
+     1215,
+     28,
+     0
+    ],
+    [
+     4353,
+     3202,
+     28,
+     0
+    ],
+    [
+     3776,
+     3600,
+     28,
+     1
+    ],
+    [
+     4166,
+     4172,
+     28,
+     0
+    ],
+    [
+     86,
+     217,
+     29,
+     0
+    ],
+    [
+     501,
+     503,
+     29,
+     1
+    ],
+    [
+     1132,
+     1135,
+     29,
+     0
+    ],
+    [
+     3022,
+     3023,
+     29,
+     1
+    ],
+    [
+     3095,
+     3093,
+     29,
+     1
+    ],
+    [
+     3473,
+     3554,
+     29,
+     1
+    ],
+    [
+     3862,
+     3868,
+     29,
+     1
+    ],
+    [
+     10,
+     11,
+     30,
+     1
+    ],
+    [
+     234,
+     235,
+     30,
+     0
+    ],
+    [
+     852,
+     855,
+     30,
+     1
+    ],
+    [
+     1609,
+     1614,
+     30,
+     1
+    ],
+    [
+     1708,
+     1711,
+     30,
+     0
+    ],
+    [
+     2959,
+     2957,
+     30,
+     1
+    ],
+    [
+     3690,
+     3693,
+     30,
+     0
+    ],
+    [
+     4538,
+     4541,
+     30,
+     1
+    ],
+    [
+     4669,
+     4666,
+     30,
+     1
+    ],
+    [
+     1357,
+     1349,
+     31,
+     1
+    ],
+    [
+     3046,
+     2857,
+     31,
+     0
+    ],
+    [
+     599,
+     596,
+     32,
+     0
+    ],
+    [
+     1288,
+     1336,
+     32,
+     0
+    ],
+    [
+     2298,
+     2299,
+     32,
+     1
+    ],
+    [
+     2498,
+     2510,
+     32,
+     0
+    ],
+    [
+     1289,
+     4998,
+     33,
+     0
+    ],
+    [
+     3260,
+     3249,
+     33,
+     1
+    ],
+    [
+     3571,
+     3568,
+     33,
+     0
+    ],
+    [
+     5063,
+     5060,
+     33,
+     1
+    ],
+    [
+     84,
+     87,
+     34,
+     1
+    ],
+    [
+     154,
+     177,
+     34,
+     1
+    ],
+    [
+     1996,
+     1990,
+     34,
+     1
+    ],
+    [
+     3358,
+     3353,
+     34,
+     0
+    ],
+    [
+     3572,
+     3540,
+     34,
+     1
+    ],
+    [
+     4380,
+     4369,
+     34,
+     0
+    ],
+    [
+     253,
+     250,
+     35,
+     1
+    ],
+    [
+     911,
+     909,
+     35,
+     1
+    ],
+    [
+     2773,
+     2775,
+     35,
+     0
+    ],
+    [
+     2994,
+     2995,
+     35,
+     1
+    ],
+    [
+     4692,
+     4724,
+     35,
+     1
+    ],
+    [
+     1831,
+     1828,
+     36,
+     0
+    ],
+    [
+     1959,
+     1958,
+     36,
+     0
+    ],
+    [
+     2598,
+     2604,
+     37,
+     1
+    ],
+    [
+     3034,
+     3037,
+     38,
+     1
+    ],
+    [
+     1442,
+     1454,
+     39,
+     0
+    ],
+    [
+     1572,
+     1575,
+     39,
+     1
+    ],
+    [
+     3332,
+     3335,
+     39,
+     0
+    ],
+    [
+     3349,
+     3351,
+     41,
+     1
+    ],
+    [
+     4747,
+     4744,
+     41,
+     0
+    ],
+    [
+     1154,
+     1166,
+     42,
+     0
+    ],
+    [
+     1,
+     3,
+     43,
+     1
+    ],
+    [
+     2486,
+     2492,
+     43,
+     0
+    ],
+    [
+     2621,
+     2623,
+     43,
+     0
+    ],
+    [
+     2329,
+     2331,
+     45,
+     1
+    ],
+    [
+     4178,
+     1697,
+     46,
+     1
+    ],
+    [
+     4851,
+     4850,
+     50,
+     0
+    ],
+    [
+     3495,
+     3493,
+     52,
+     0
+    ]
+   ],
+   "criteria": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "C1": true,
+    "C2": true,
+    "C3a": true,
+    "C3b": true,
+    "C4": true,
+    "C5": true,
+    "pass": true
+   },
+   "manifest_counts_match": true,
+   "inputs": {
+    "archive": "level4-seed2026120113.npz",
+    "archive_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+    "primary_rows_sha256": "8ab09f68a93efa33976d20e604bccc14947415e349408b4b4fc37ed8512d84c2",
+    "electric_sha256": "2d55906f1594dd4fc08ac02e08fb1a8194c0259b51f8a9398fc57689a4868e07"
+   }
+  }
+ },
+ "pass_on_level_1": true,
+ "replication": {
+  "2": true,
+  "3": true,
+  "4": true
+ }
+}

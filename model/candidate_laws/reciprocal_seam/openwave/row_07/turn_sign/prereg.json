@@ -1,0 +1,74 @@
+{
+  "title": "Full-turn sign of the charged single on the registered one-cell code (rows 07 and 06)",
+  "written": "2026-12-10, before any reading of this test was computed. No time-stamped log confirms the order; it rests on this note and on the fixed SHA-256 that the script holds.",
+  "repository_head_when_written": "14422675ad6db67f7b01db50e46307cb5bea0d62",
+  "law": "Reciprocal Seam, model/candidate_laws/reciprocal_seam/SPEC.md (sha256 2ad70fc0230d88d299fde295ea3cdc0b0e8025b3179d5d76ab1ac978c8ab0551), release 20261203-electric-seams-v1. No release data is read.",
+  "row_tests": {
+    "OW-07": "a measured sign of -1 under a 2 pi rotation or under the exchange of two cores; a half turn that the dynamics selects against a polar control earns partial",
+    "OW-06": "field-carried J = hbar/2 on the electron state; by the maintainers' answer on issue 783 the words 'field-carried' name a mechanism that is not required, and the reading is J = hbar/2 on the electron state"
+  },
+  "question": "On the registered five-level code of one twelve-port cell, does the charged lower single read -1 on a path meter after one full turn and +1 after two, with a polar control at +1, and is that sign a reading of the turn (the same for every way the registered operations compose one full turn) or of the lift that a word declares for the turn?",
+  "object": {
+    "cell": "one twelve-port cell with the frames of oriented_cell_frames (model/experiments/joined_seam/current_epoch.py): slow frame v, conjugate frame w",
+    "code": "the registered projectors of coupled/make_tables.py: P_p = (I - vv^T - i[v]x)/2 on the three colour levels and Q_p = (I + w.sigma)/2 on the two weak levels, unit frame vectors; generator H_p = P_p - Q_p (SPEC, material repair, item 4); pulse(p, t) = I + (e^{it} - 1) P_p + (e^{-it} - 1) Q_p",
+    "registered_vertex_turn": "rot[p] = pulse(opp(p), -2 pi/5) pulse(p, 2 pi/5), with opp(p) the port at -v_p",
+    "words": "the two words of vertex turns that coupled/gauge/atomic-rechart.json gives for each of the sixty proper port maps (120 lifts)",
+    "levels": "vacuum 0; colour 1, 2, 3 (+e/3); weak upper 4 (charge 0); weak lower 5 (-e), the charged single; determinant double 6 (-e), whose phase is the determinant of the weak block",
+    "arithmetic": "exact, in the field of twentieth roots of unity (experiments/sky_turn/cyc20.py); a float replica of the registered lines of make_tables.py is compared within 1e-12"
+  },
+  "observers": {
+    "R": "The receiver that holds one sharp stock at one port of its cell and a parked copy of it as phase reference. R reads a path meter: bright with probability (1 + Re c)/2 and, in the quadrature setting, (1 + Im c)/2, where c is the overlap of the turned arm with the parked arm. R reads the code charge of the turned arm with the registered table CHARGE_THIRDS. All readings are probabilities on R's records. No duration enters: a word has an order of booked steps on R's own record sequence and nothing else.",
+    "controller": "The observer that books the word of exposures or vertex turns on the code of the stock in the turned arm. Every turn of this test is such a booking. No completed primary service of the law turns a code: the quiet branch restores the staged stock, the strict write acts on a double beside a vacancy, a booked swap moves labels, and the face step writes no stock (SPEC).",
+    "cut_owners": "The owners on R's closed cut. No operation of this test moves a stock or writes a seam flux, so their reading is the prepared one. It is not computed here."
+  },
+  "readings": {
+    "T1": "For each of the 12 ports p and j = 0..20: c_j of the lower single under R_p(j) = pulse(opp(p), -j*36deg) pulse(p, j*36deg), the registered two-pulse family whose member j = 2 is the registered vertex turn. The colour block of R_p(j) is checked to be the rotation by j*36deg about v_p, so j = 10 is one full turn of R's slow-band directions about the port axis and j = 20 is two.",
+    "T2": "For each of the 59 nonidentity port maps g of order n and each of its two certificate words: the n-th power of the lift, read on every level. The n-th power of a lift has the identity port map, so it is a word for one full turn about the axis of g.",
+    "T3": "For each port p and j = 0..10: c_j of the lower single under one exposure pulse(p, j*36deg) of the registered generator, whose weak block turns the Bloch vector of the stock once about w_p as j runs to 10.",
+    "T4": "The certificate word of the identity map, [2,2,6,2,2,6], on every level.",
+    "F": "For each of the 30 lifts of the 15 half-turn maps: the probability that the lower single reads -e after one half-turn. On every map that keeps it at 1: the amplitudes of lower single, upper single, double and the three colour levels after k = 1..4 half-turns.",
+    "D": "The exponential of the registered port sum, exp(i theta sum_p H_p), at theta = 90deg (compared with the full-turn element) and at theta = 45deg. The half-turn about the charge-keeping axis multiplied by the 45deg element: its port map on all twelve generators, its determinant, and its readings after one and two half-turns on every level.",
+    "E": "For each port p: the weak block and the colour block of the half sky turn R_p(5), and the reading of the polar control and of the planted record there.",
+    "J": "For each port p: the eigenvalues of G_p = H_p - H_opp(p), the generator of the registered family R_p, on the weak pair and on the colour triple; the trace of the weak block of the registered vertex turn."
+  },
+  "controls_that_can_fail": {
+    "K1_planted_type_2": "A declared two-level record at fixed charge, turned by S_p(j) = cos(j*18deg) I - i sin(j*18deg) v_p.sigma, the continuous lift of the same sky turn, with the code held. It has to read c = -1 at j = 10 and c = +1 at j = 20 on the same path meter at all 12 ports, and S_p(2) has to carry v_q.sigma to v_g(q).sigma for the port map g of rot[p]. If it reads +1 at j = 10, the reader cannot see a full-turn sign and the test decides nothing.",
+    "K2_polar": "The colour level whose axis is perpendicular to v_p (each port has exactly one). It has to read c = cos(j*36deg): -1 at the half turn, +1 after one full turn and after two.",
+    "K3_registered_replica": "R_p(2) has to equal the float replica of the registered rot[p] of make_tables.py within 1e-12 at all 12 ports, H_p likewise, and every one of the 120 lifts has to carry H_q to H_g(q) exactly for its certificate map g with unit determinant on both blocks. Otherwise the test does not read the registered operation.",
+    "K4_fixed_charge_reader": "The fixed-charge reading of F has to fail on at least one half-turn lift (a lift that moves part of the lower level to charge 0), so that 'charge -e at every step' is a reading that can fail."
+  },
+  "criteria": {
+    "a1_reading_exists": "PASS if at least one registered word with the identity port map reads c = -1 on the lower single after one application and c = +1 after two, with code charge -e at probability 1 after every half-turn of the word, while the determinant double and the polar control read +1 after one application. FAIL otherwise.",
+    "a2_sign_belongs_to_the_turn": "PASS if every registered realization of one full turn that the test reads gives c = -1 on the lower single: T1 at j = 10 at all 12 ports, T2 on all 118 lifts, T3 at j = 10 at all 12 ports. FAIL if any of them reads +1.",
+    "a3_sign_survives_a_covariant_relift": "PASS if the half-turn of D (same port map on all twelve generators, unit determinant, differing from the certificate lift by a central exposure of the registered port sum) reads c = -1 on the lower single after two half-turns. FAIL if it reads +1.",
+    "a4_sign_on_the_load_one_levels": "The spin sign of the theorem stack is -1 on every load-one level (prop:defect-statistics takes every pattern as a fermion; Lean no_universal_fermion_minus_one states that no central element of the code does this). PASS if the word of a1 reads -1 on all five load-one levels. FAIL if it reads -1 on the two weak levels and +1 on the three colour levels: then the sign is the central element of the weak block, exp(i pi 6Y), and it marks the weak pair.",
+    "b_half_turn": "Classification only. This test holds no native process, so it cannot show that a dynamics selects a half turn. It classifies the half-turn return of E as ABSENT (no weak state returns under the half sky turn), DECLARED IDENTITY (the weak block of the half sky turn is +I or -I at every port, so every state returns and none lacks the reading) or STATE-DEPENDENT (some states return and some do not; those states would then be the ones to read on a native process). Only STATE-DEPENDENT leaves the clause open to a pass on a later native reading.",
+    "c06_half_unit": "PASS if G_p reads +1/2 and -1/2 on the weak pair in the unit in which it reads +1, 0, -1 on the colour triple, and the weak block of the registered vertex turn has trace +(1+sqrt5)/2 or -(1+sqrt5)/2 (a turn of 72deg on a record of magnitude 1/2). FAIL for any other values."
+  },
+  "decision_rule": {
+    "clause_a": "OUTCOME OF THE PROCESS only if a1, a2, a3 and a4 all pass. DECLARED BY THE LIFT if a1 passes and a2 or a3 fails. NOT SHOWN if a1 fails.",
+    "row_07_local_grade": "The record proposes Partial only if clause (a) is an outcome of the process or the classification of (b) is supported by a native reading on file. If the full-turn sign differs between registered realizations of one full turn (a2 fails), the sign is a property of the supplied word, as the supplied placement was in row 14, and the record proposes Open. The exchange clause is read on the filed junction record and not recomputed here.",
+    "row_06_local_grade": "The record proposes Partial only if c06 passes on a record at fixed charge -e. Otherwise Open.",
+    "expected_openwave_mark": "A reading fixed by a declared piece is the under-construction mark, whatever the local grade."
+  },
+  "outcomes_that_count_against_the_rows": [
+    "T1 reads +1 on the lower single at one full sky turn: on the registered generator the charged single has the period of the polar control.",
+    "a2 or a3 fails: the -1 is fixed by the lift that a word declares and is no reading of the turn.",
+    "a4 fails: the sign is the weak centre and marks the weak pair, the neutral upper single included, and not the charge-identified excitation.",
+    "E is a declared identity: no half turn is selected.",
+    "c06 fails: the generator of the registered turn does not read the half unit on the charged single's record."
+  ],
+  "known_before_the_run": [
+    "premises/spin_and_exchange/README.md: the identity-map word [2,2,6,2,2,6] returns the lower single with amplitude -1; 4 of 120 lifts keep the lower line, the identity and one half-turn, with phases 1, -1, -i, i; the determinant double reads +1; the full turn of the lifts is diag(1,1,1,-1,-1).",
+    "experiments/sky_turn/README.md: a turn of 72deg has two lifts with fifth powers -1 and +1, and the word [2] of the declared weak lift reads 1, 1 at k = 5, 10 where the long word reads 0, 1. So a2 is known to fail on the maps of order 5 through the two certificate words. Not on record: T1 at the steps between vertex turns, the sign by axis class under the shortest-word convention of make_tables.py, T3, D, E and J.",
+    "row_07/rotation.json: the two orders of two perpendicular weak half-turns read -1 on the lower single, and the first half-turn takes the lower single to charge 0.",
+    "From the algebra of the registered lines, before any number was computed: H_p has the eigenvalues +1, 0, -1, so its exposure has period 2 pi; the weak block of R_p(j) is cos(j*36deg) I - i sin(j*36deg) w_p.sigma. The author therefore expects T1 and T3 to read +1 at one full turn and a2 to fail. The run can contradict this expectation."
+  ],
+  "fixed_before_the_run": "Cell, frames, projectors, pulse, vertex turn, words, charge table and level order come from the registered code. This test declares the step of 36deg, the family R_p(j) between vertex turns, the planted record K1, the choice of the perpendicular colour level as polar control, the element of D and the readers of R. The script holds the SHA-256 of this file and the test compares it.",
+  "not_addressed": [
+    "The exchange clause: read on row_07/exchange-routes.json, replayed with --verify.",
+    "Native records: no release data, no Level 202 reading, no Collider run.",
+    "Turns of R's decoded directions over several cells, a filled reference, and a coherent seam register.",
+    "The closed-cut reader: no operation of this test acts on a seam."
+  ]
+}

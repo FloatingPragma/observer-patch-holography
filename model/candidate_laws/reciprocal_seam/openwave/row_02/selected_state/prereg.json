@@ -1,0 +1,68 @@
+{
+  "title": "Row 02, first clause: which state the registered primary service selects, and which it does not",
+  "written": "2026-12-10, before the census script existed and before any reading of this census was computed",
+  "row": "OW-02 Electron rest energy (mass)",
+  "test": "a localized state the dynamics selects, set to 511 keV by one anchor; validated when a second quantity fixed by that anchor agrees with measurement",
+  "clause_under_test": "a localized state the dynamics selects",
+  "clauses_outside_this_census": [
+    "set to 511 keV by one anchor",
+    "a second quantity fixed by that anchor agrees with measurement"
+  ],
+  "law": "Reciprocal Seam, model/candidate_laws/reciprocal_seam/SPEC.md, release 20261203-electric-seams-v1",
+  "objects": {
+    "law_table": "the completed native comparison electric.repair_terms on all 49 ordered pairs of the seven stock labels (vacancy, three colours, weak upper, weak lower, double), flux 0",
+    "level202": "archived run level202-r3000, material directory, manifest SHA-256 4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47, reporting core of 13,504,501 owners; a seam is counted once when both endpoints are core owners",
+    "level1": "complete sphere level1, seed 2026120113, manifest SHA-256 af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3, every seam",
+    "level2": "complete sphere level2, seed 2026120113, manifest SHA-256 1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594, every seam"
+  },
+  "observers_and_readings": {
+    "the two owners of a seam": "each reads in its gateway receipt its own load and the peer's load at service time and the kind of the service (quiet, strict, abstained), with the agreed dependency depth; each reads the signed primary flux of the seam in thirds of e",
+    "each owner": "its prepared home load, its settled home load, its payload class (vacant or double, prepared code stock, formed weak half), the slot of its strict partner, its prepared and settled sharp charge in thirds of e",
+    "clock": "none is used; dependency depth orders the services of one owner and is no elapsed time"
+  },
+  "reader": "one vectorized pass over rows.u8, electric.i8, neighbors.u32, reverse.u8 and core-mask.u8 (row schema coupled/row_schema.json), after the SHA-256 of every input is compared with the run manifest",
+  "criteria": {
+    "P1_formation": "The run holds at least one strict core seam. On every strict core seam both receipts read the loads {2, 0}, both endpoints settle at load one with payload class 2 and name each other as strict partner, the two settled charges are {-3, 0} thirds, and the two primary flux readings are opposite and equal the charge change of each endpoint. Pass: zero violations.",
+    "P2_unselected_state": "Every served core seam (quiet or strict) whose receipts read the loads {2, 0} is strict, and no served core seam has settled loads {2, 0}. Pass: zero quiet seams with service loads {2, 0} and zero served seams with settled loads {2, 0}. With P1 this says that the contact of a double with a vacancy is recorded and never repeats.",
+    "P3_localization": "Every served core seam on which an endpoint reads its own load as one is quiet at both ends with zero primary flux at both ends, and every core owner whose receipts read its own load as one at any served seam settles at load one. Every core owner prepared at load one settles at load one with payload class 1. Pass: zero violations.",
+    "P4_shared_record": "On every core seam the two receipts mirror each other: same kind, same depth, own and peer loads exchanged. Pass: zero violations.",
+    "T_law_table": "In electric.repair_terms the inputs that do not return themselves with probability one are exactly (vacancy, double) and (double, vacancy), and every term of their output holds one weak upper and one weak lower stock. Pass: exactly these 2 of 49."
+  },
+  "what_counts_against_the_clause": [
+    "any violation of P1, P2, P3 or P4 on the Level 202 core: the clause is not shown on that run and the record proposes Open",
+    "a law table in which every one of the 49 inputs returns itself: no state lacks the reading, so nothing is selected",
+    "zero strict core seams"
+  ],
+  "limits_reported_whatever_they_are": {
+    "L1_second_carrier": "the number of core owners that settle at load two, whose charge reading is -3 thirds. If it is above zero the record states that the service keeps a second localized carrier of the reading -e and that it removes a double only where the double meets a vacancy on a served seam. Expected above zero from the complete spheres (settled loads (9, 62, 9) and (29, 263, 28) in premises/free_body).",
+    "L2_unserved_contact": "the number of abstained core seams whose settled loads are {2, 0}: a double beside a vacancy that the process leaves because the seam is not served",
+    "L3_prepared_and_formed": "core owners settled at load one by payload class: prepared code stock and formed weak half; and the settled charge reading -3 thirds by class (formed weak half, prepared code stock, double)",
+    "L4_charge_address": "the share of strict core seams whose charged endpoint is the formerly vacant one, against the law's 1/2; two-sided normal test at 99 percent (|z| < 2.576)"
+  },
+  "controls_that_can_fail": {
+    "K1_withheld_write": "the identity in place of the service on the 49 inputs: it returns all 49 and forms no single from (double, vacancy). The control fails if the table reader reports any changed input.",
+    "K2_guard_removed": "the joined-seam write charged_write on all 49 inputs, without the coarse guard: the set of inputs it changes has to differ from the registered service's, and it has to change at least one input that holds a load-one stock. The control fails if its table equals the registered one.",
+    "K3_full_exchange": "electric.swap_term on the 49 inputs: it returns only the 7 inputs of equal labels. The control fails otherwise.",
+    "K4_planted_receipts": "on a copy in memory of the Level 1 arrays, three single changes: (a) one quiet seam at a load-one endpoint rewritten as strict, (b) one strict seam rewritten as quiet at both ends, (c) one receipt's peer load changed at one end only. The census has to report a violation of P3 for (a), of P1 or P2 for (b) and of P4 for (c). The control fails if any planted change passes.",
+    "K5_cross_reader": "the strict core seams of Level 202 equal the 577,724 enclosed births of row_02/electric_localization/full-r3000.json, the charged-at-vacant count equals its 288,965, and the Level 1 and Level 2 service counts and settled loads equal those of premises/free_body (3, 102, 15 and (9, 62, 9); 20, 391, 69 and (29, 263, 28)). The control fails on any difference."
+  },
+  "what_the_result_decides": "Whether the first clause of the row's test is a record of the registered process on the Level 202 core and the two complete spheres, with a state that lacks the reading and with its limits stated. It decides nothing on the energy clauses. Whether the first clause alone carries a Partial is a reading of the row; the README gives the argument each way, and an independent audit decides.",
+  "declared_pieces_named_beforehand": [
+    "The guard of the service (absolute load contrast two on a served blank seam) and its quiet branch are written in the specification and in electric.repair_terms. The law table reads that text back. The census reads whether the archived process returned it on every seam.",
+    "The charge readings pass through the declared charge table (0, 1, 1, 1, 0, -3, -3).",
+    "The preparation supplies loads zero, one and two with probabilities 1/7, 5/7 and 1/7, so most load-one stocks are prepared and are no outcome of a selection."
+  ],
+  "seen_before_this_file_was_written": [
+    "row_02/electric_localization/full-r3000.json and its replay with measure.py --verify (577,724 births, 288,965 charged at the former vacancy, 546,053 later quiet contacts at the charged end)",
+    "the gateway totals of level202-r3000/material/summary.json over all owners with halo (615,378 strict, 18,337,553 quiet, 2,613,805 abstained)",
+    "the Level 1 and Level 2 service counts and settled loads in premises/free_body/README.md",
+    "the source text of electric.repair_terms and of charged_write"
+  ],
+  "not_seen_before_this_file_was_written": [
+    "the table of service loads against service kind on any run",
+    "the settled populations of the Level 202 core by load and payload class",
+    "the abstained seams with settled loads {2, 0}",
+    "any reciprocity count"
+  ],
+  "bounds": "exact integer counts; one process; under five minutes"
+}
