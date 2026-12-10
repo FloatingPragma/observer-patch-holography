@@ -1,0 +1,7097 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "level": 3,
+  "seed": 2026120113,
+  "release_manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "archived_sphere_sha256": "61bfc1810eefd91ab2fdd49aaba7e90a5ba15c5ad3598ba4e42c86052848d130",
+  "collider_source_sha256": {
+    "export_wiring.mjs": "350c79ec297b3a074ec28e8ec9922586407f5fc32bae62097a26b53dc729b5cd",
+    "chart.py": "e7618db6212496e389b8352f61e2d0efadc8f529148687348c99cf1047787b7f",
+    "light.py": "83de7597c8430b83ea5b318255454fcf602e94d2fa5b7fe1d8b3213a2d7644df"
+  },
+  "owners": 1280,
+  "enrolled_component": 1278,
+  "clock": "One continuing comparison record per field step, declared c3 and c6.",
+  "max_samples_after_launch_per_leg": 60,
+  "R_over_c_from_optical_lines_ticks": 12.701837,
+  "observer": 0,
+  "launch_seam": 0,
+  "launch_seam_peer": 256,
+  "launch_face": 0,
+  "caps": [
+    {
+      "target_sky_share": 0.2,
+      "area_sixths": 718,
+      "total_area_sixths": 3840,
+      "actual_area_share": 0.186979167,
+      "rim_seams": 82,
+      "cap_templates": {
+        "static_patch_ticks": 11.758299,
+        "flat_radial_ticks": 10.984825
+      },
+      "complement_templates": {
+        "static_patch_ticks": 37.625763,
+        "flat_radial_ticks": 22.9059
+      },
+      "common_source_seam_at_t0": 1.0,
+      "cases": [
+        {
+          "floor": 0.001,
+          "detected_out": 82,
+          "detected_both": 82,
+          "min_median_max_ticks": [
+            8,
+            15.0,
+            24
+          ],
+          "two_way_replay": {
+            "seam": 391,
+            "owners": [
+              286,
+              287
+            ],
+            "arms": [
+              {
+                "launch_sign": 1,
+                "wait": 0,
+                "remote_record": 7,
+                "home_record": 15,
+                "home_difference": 0.0019146068
+              },
+              {
+                "launch_sign": -1,
+                "wait": 0,
+                "remote_record": 7,
+                "home_record": 15,
+                "home_difference": -0.0019146068
+              },
+              {
+                "launch_sign": 1,
+                "wait": 3,
+                "remote_record": 7,
+                "home_record": 18,
+                "home_difference": 0.0019146068
+              }
+            ]
+          },
+          "stations": [
+            {
+              "seam": 54,
+              "owners": [
+                33,
+                35
+              ],
+              "reply_face": 22,
+              "received": 9,
+              "reply_sign": 1,
+              "returned": 18,
+              "return_sign": -1
+            },
+            {
+              "seam": 55,
+              "owners": [
+                33,
+                82
+              ],
+              "reply_face": 19,
+              "received": 8,
+              "reply_sign": -1,
+              "returned": 18,
+              "return_sign": 1
+            },
+            {
+              "seam": 57,
+              "owners": [
+                34,
+                35
+              ],
+              "reply_face": 20,
+              "received": 9,
+              "reply_sign": -1,
+              "returned": 20,
+              "return_sign": 1
+            },
+            {
+              "seam": 58,
+              "owners": [
+                34,
+                46
+              ],
+              "reply_face": 22,
+              "received": 9,
+              "reply_sign": 1,
+              "returned": 18,
+              "return_sign": -1
+            },
+            {
+              "seam": 71,
+              "owners": [
+                41,
+                46
+              ],
+              "reply_face": 23,
+              "received": 7,
+              "reply_sign": -1,
+              "returned": 17,
+              "return_sign": 1
+            },
+            {
+              "seam": 73,
+              "owners": [
+                41,
+                390
+              ],
+              "reply_face": 27,
+              "received": 9,
+              "reply_sign": 1,
+              "returned": 18,
+              "return_sign": -1
+            },
+            {
+              "seam": 118,
+              "owners": [
+                81,
+                83
+              ],
+              "reply_face": 38,
+              "received": 8,
+              "reply_sign": 1,
+              "returned": 17,
+              "return_sign": -1
+            },
+            {
+              "seam": 119,
+              "owners": [
+                81,
+                338
+              ],
+              "reply_face": 19,
+              "received": 8,
+              "reply_sign": -1,
+              "returned": 18,
+              "return_sign": 1
+            },
+            {
+              "seam": 120,
+              "owners": [
+                82,
+                83
+              ],
+              "reply_face": 19,
+              "received": 8,
+              "reply_sign": -1,
+              "returned": 18,
+              "return_sign": 1
+            },
+            {
+              "seam": 122,
+              "owners": [
+                84,
+                116
+              ],
+              "reply_face": 39,
+              "received": 8,
+              "reply_sign": -1,
+              "returned": 21,
+              "return_sign": -1
+            },
+            {
+              "seam": 123,
+              "owners": [
+                84,
+                87
+              ],
+              "reply_face": 40,
+              "received": 8,
+              "reply_sign": 1,
+              "returned": 17,
+              "return_sign": -1
+            },
+            {
+              "seam": 128,
+              "owners": [
+                86,
+                345
+              ],
+              "reply_face": 37,
+              "received": 13,
+              "reply_sign": -1,
+              "returned": 23,
+              "return_sign": 1
+            },
+            {
+              "seam": 129,
+              "owners": [
+                86,
+                87
+              ],
+              "reply_face": 41,
+              "received": 6,
+              "reply_sign": -1,
+              "returned": 16,
+              "return_sign": 1
+            },
+            {
+              "seam": 148,
+              "owners": [
+                101,
+                109
+              ],
+              "reply_face": 46,
+              "received": 9,
+              "reply_sign": 1,
+              "returned": 17,
+              "return_sign": 1
+            },
+            {
+              "seam": 149,
+              "owners": [
+                101,
+                103
+              ],
+              "reply_face": 44,
+              "received": 5,
+              "reply_sign": -1,
+              "returned": 12,
+              "return_sign": -1
+            },
+            {
+              "seam": 151,
+              "owners": [
+                102,
+                153
+              ],
+              "reply_face": 44,
+              "received": 5,
+              "reply_sign": -1,
+              "returned": 12,
+              "return_sign": -1
+            },
+            {
+              "seam": 152,
+              "owners": [
+                102,
+                103
+              ],
+              "reply_face": 34,
+              "received": 5,
+              "reply_sign": 1,
+              "returned": 9,
+              "return_sign": 1
+            },
+            {
+              "seam": 154,
+              "owners": [
+                104,
+                107
+              ],
+              "reply_face": 45,
+              "received": 8,
+              "reply_sign": -1,
+              "returned": 18,
+              "return_sign": -1
+            },
+            {
+              "seam": 155,
+              "owners": [
+                104,
+                116
+              ],
+              "reply_face": 47,
+              "received": 8,
+              "reply_sign": 1,
+              "returned": 18,
+              "return_sign": 1
+            },
+            {
+              "seam": 159,
+              "owners": [
+                106,
+                107
+              ],
+              "reply_face": 47,
+              "received": 8,
+              "reply_sign": 1,
+              "returned": 18,
+              "return_sign": 1
+            },
+            {
+              "seam": 160,
+              "owners": [
+                106,
+                109
+              ],
+              "reply_face": 48,
+              "received": 8,
+              "reply_sign": -1,
+              "returned": 17,
+              "return_sign": -1
+            },
+            {
+              "seam": 215,
+              "owners": [
+                153,
+                155
+              ],
+              "reply_face": 61,
+              "received": 5,
+              "reply_sign": -1,
+              "returned": 12,
+              "return_sign": -1
+            },
+            {
+              "seam": 216,
+              "owners": [
+                154,
+                177
+              ],
+              "reply_face": 60,
+              "received": 5,
+              "reply_sign": -1,
+              "returned": 12,
+              "return_sign": -1
+            },
+            {
+              "seam": 217,
+              "owners": [
+                154,
+                155
+              ],
+              "reply_face": 34,
+              "received": 5,
+              "reply_sign": 1,
+              "returned": 9,
+              "return_sign": 1
+            },
+            {
+              "seam": 226,
+              "owners": [
+                164,
+                184
+              ],
+              "reply_face": 53,
+              "received": 5,
+              "reply_sign": 1,
+              "returned": 10,
+              "return_sign": 1
+            },
+            {
+              "seam": 228,
+              "owners": [
+                164,
+                216
+              ],
+              "reply_face": 62,
+              "received": 5,
+              "reply_sign": -1,
+              "returned": 13,
+              "return_sign": -1
+            },
+            {
+              "seam": 245,
+              "owners": [
+                177,
+                188
+              ],
+              "reply_face": 60,
+              "received": 5,
+              "reply_sign": -1,
+              "returned": 12,
+              "return_sign": -1
+            },
+            {
+              "seam": 254,
+              "owners": [
+                184,
+                187
+              ],
+              "reply_face": 55,
+              "received": 4,
+              "reply_sign": 1,
+              "returned": 8,
+              "return_sign": 1
+            },
+            {
+              "seam": 257,
+              "owners": [
+                186,
+                187
+              ],
+              "reply_face": 65,
+              "received": 5,
+              "reply_sign": -1,
+              "returned": 11,
+              "return_sign": -1
+            },
+            {
+              "seam": 258,
+              "owners": [
+                186,
+                189
+              ],
+              "reply_face": 70,
+              "received": 5,
+              "reply_sign": 1,
+              "returned": 10,
+              "return_sign": 1
+            },
+            {
+              "seam": 259,
+              "owners": [
+                188,
+                191
+              ],
+              "reply_face": 69,
+              "received": 5,
+              "reply_sign": -1,
+              "returned": 12,
+              "return_sign": -1
+            },
+            {
+              "seam": 260,
+              "owners": [
+                189,
+                191
+              ],
+              "reply_face": 70,
+              "received": 5,
+              "reply_sign": 1,
+              "returned": 10,
+              "return_sign": 1
+            },
+            {
+              "seam": 300,
+              "owners": [
+                216,
+                240
+              ],
+              "reply_face": 83,
+              "received": 5,
+              "reply_sign": -1,
+              "returned": 11,
+              "return_sign": 1
+            },
+            {
+              "seam": 310,
+              "owners": [
+                225,
+                236
+              ],
+              "reply_face": 87,
+              "received": 8,
+              "reply_sign": 1,
+              "returned": 15,
+              "return_sign": -1
+            },
+            {
+              "seam": 312,
+              "owners": [
+                225,
+                274
+              ],
+              "reply_face": 85,
+              "received": 8,
+              "reply_sign": -1,
+              "returned": 16,
+              "return_sign": 1
+            },
+            {
+              "seam": 320,
+              "owners": [
+                229,
+                231
+              ],
+              "reply_face": 81,
+              "received": 5,
+              "reply_sign": -1,
+              "returned": 10,
+              "return_sign": 1
+            },
+            {
+              "seam": 321,
+              "owners": [
+                229,
+                250
+              ],
+              "reply_face": 90,
+              "received": 5,
+              "reply_sign": 1,
+              "returned": 9,
+              "return_sign": -1
+            },
+            {
+              "seam": 323,
+              "owners": [
+                230,
+                231
+              ],
+              "reply_face": 91,
+              "received": 6,
+              "reply_sign": 1,
+              "returned": 10,
+              "return_sign": -1
+            },
+            {
+              "seam": 324,
+              "owners": [
+                230,
+                236
+              ],
+              "reply_face": 81,
+              "received": 9,
+              "reply_sign": 1,
+              "returned": 14,
+              "return_sign": -1
+            },
+            {
+              "seam": 333,
+              "owners": [
+                240,
+                243
+              ],
+              "reply_face": 83,
+              "received": 5,
+              "reply_sign": -1,
+              "returned": 11,
+              "return_sign": 1
+            },
+            {
+              "seam": 334,
+              "owners": [
+                241,
+                252
+              ],
+              "reply_face": 82,
+              "received": 6,
+              "reply_sign": -1,
+              "returned": 13,
+              "return_sign": 1
+            },
+            {
+              "seam": 335,
+              "owners": [
+                241,
+                243
+              ],
+              "reply_face": 92,
+              "received": 7,
+              "reply_sign": 1,
+              "returned": 11,
+              "return_sign": -1
+            },
+            {
+              "seam": 338,
+              "owners": [
+                245,
+                253
+              ],
+              "reply_face": 81,
+              "received": 6,
+              "reply_sign": -1,
+              "returned": 11,
+              "return_sign": 1
+            },
+            {
+              "seam": 339,
+              "owners": [
+                245,
+                247
+              ],
+              "reply_face": 92,
+              "received": 6,
+              "reply_sign": 1,
+              "returned": 10,
+              "return_sign": -1
+            },
+            {
+              "seam": 340,
+              "owners": [
+                246,
+                247
+              ],
+              "reply_face": 81,
+              "received": 6,
+              "reply_sign": -1,
+              "returned": 11,
+              "return_sign": 1
+            },
+            {
+              "seam": 341,
+              "owners": [
+                246,
+                252
+              ],
+              "reply_face": 92,
+              "received": 6,
+              "reply_sign": 1,
+              "returned": 10,
+              "return_sign": -1
+            },
+            {
+              "seam": 346,
+              "owners": [
+                250,
+                253
+              ],
+              "reply_face": 93,
+              "received": 5,
+              "reply_sign": 1,
+              "returned": 9,
+              "return_sign": -1
+            },
+            {
+              "seam": 373,
+              "owners": [
+                274,
+                286
+              ],
+              "reply_face": 85,
+              "received": 8,
+              "reply_sign": -1,
+              "returned": 16,
+              "return_sign": 1
+            },
+            {
+              "seam": 374,
+              "owners": [
+                276,
+                308
+              ],
+              "reply_face": 100,
+              "received": 8,
+              "reply_sign": -1,
+              "returned": 17,
+              "return_sign": 1
+            },
+            {
+              "seam": 375,
+              "owners": [
+                276,
+                279
+              ],
+              "reply_face": 11,
+              "received": 8,
+              "reply_sign": 1,
+              "returned": 14,
+              "return_sign": -1
+            },
+            {
+              "seam": 380,
+              "owners": [
+                278,
+                279
+              ],
+              "reply_face": 101,
+              "received": 8,
+              "reply_sign": -1,
+              "returned": 18,
+              "return_sign": 1
+            },
+            {
+              "seam": 381,
+              "owners": [
+                278,
+                284
+              ],
+              "reply_face": 11,
+              "received": 8,
+              "reply_sign": 1,
+              "returned": 14,
+              "return_sign": -1
+            },
+            {
+              "seam": 389,
+              "owners": [
+                284,
+                287
+              ],
+              "reply_face": 11,
+              "received": 8,
+              "reply_sign": 1,
+              "returned": 14,
+              "return_sign": -1
+            },
+            {
+              "seam": 391,
+              "owners": [
+                286,
+                287
+              ],
+              "reply_face": 85,
+              "received": 7,
+              "reply_sign": -1,
+              "returned": 15,
+              "return_sign": 1
+            },
+            {
+              "seam": 405,
+              "owners": [
+                296,
+                299
+              ],
+              "reply_face": 109,
+              "received": 8,
+              "reply_sign": -1,
+              "returned": 17,
+              "return_sign": 1
+            },
+            {
+              "seam": 406,
+              "owners": [
+                296,
+                308
+              ],
+              "reply_face": 11,
+              "received": 8,
+              "reply_sign": 1,
+              "returned": 14,
+              "return_sign": -1
+            },
+            {
+              "seam": 408,
+              "owners": [
+                297,
+                299
+              ],
+              "reply_face": 11,
+              "received": 8,
+              "reply_sign": 1,
+              "returned": 14,
+              "return_sign": -1
+            },
+            {
+              "seam": 409,
+              "owners": [
+                297,
+                454
+              ],
+              "reply_face": 109,
+              "received": 8,
+              "reply_sign": -1,
+              "returned": 17,
+              "return_sign": 1
+            },
+            {
+              "seam": 460,
+              "owners": [
+                338,
+                350
+              ],
+              "reply_face": 122,
+              "received": 8,
+              "reply_sign": -1,
+              "returned": 24,
+              "return_sign": -1
+            },
+            {
+              "seam": 471,
+              "owners": [
+                345,
+                350
+              ],
+              "reply_face": 37,
+              "received": 8,
+              "reply_sign": 1,
+              "returned": 18,
+              "return_sign": -1
+            },
+            {
+              "seam": 527,
+              "owners": [
+                388,
+                432
+              ],
+              "reply_face": 13,
+              "received": 9,
+              "reply_sign": 1,
+              "returned": 18,
+              "return_sign": -1
+            },
+            {
+              "seam": 528,
+              "owners": [
+                388,
+                391
+              ],
+              "reply_face": 141,
+              "received": 9,
+              "reply_sign": -1,
+              "returned": 18,
+              "return_sign": 1
+            },
+            {
+              "seam": 531,
+              "owners": [
+                390,
+                391
+              ],
+              "reply_face": 27,
+              "received": 8,
+              "reply_sign": 1,
+              "returned": 17,
+              "return_sign": -1
+            },
+            {
+              "seam": 544,
+              "owners": [
+                401,
+                403
+              ],
+              "reply_face": 145,
+              "received": 8,
+              "reply_sign": -1,
+              "returned": 16,
+              "return_sign": 1
+            },
+            {
+              "seam": 545,
+              "owners": [
+                401,
+                1058
+              ],
+              "reply_face": 11,
+              "received": 8,
+              "reply_sign": 1,
+              "returned": 14,
+              "return_sign": -1
+            },
+            {
+              "seam": 546,
+              "owners": [
+                402,
+                403
+              ],
+              "reply_face": 11,
+              "received": 8,
+              "reply_sign": 1,
+              "returned": 14,
+              "return_sign": -1
+            },
+            {
+              "seam": 547,
+              "owners": [
+                402,
+                414
+              ],
+              "reply_face": 145,
+              "received": 9,
+              "reply_sign": -1,
+              "returned": 17,
+              "return_sign": 1
+            },
+            {
+              "seam": 551,
+              "owners": [
+                405,
+                413
+              ],
+              "reply_face": 15,
+              "received": 8,
+              "reply_sign": 1,
+              "returned": 14,
+              "return_sign": -1
+            },
+            {
+              "seam": 553,
+              "owners": [
+                405,
+                438
+              ],
+              "reply_face": 147,
+              "received": 8,
+              "reply_sign": -1,
+              "returned": 20,
+              "return_sign": 1
+            },
+            {
+              "seam": 561,
+              "owners": [
+                413,
+                415
+              ],
+              "reply_face": 15,
+              "received": 8,
+              "reply_sign": 1,
+              "returned": 14,
+              "return_sign": -1
+            },
+            {
+              "seam": 562,
+              "owners": [
+                414,
+                415
+              ],
+              "reply_face": 145,
+              "received": 8,
+              "reply_sign": -1,
+              "returned": 16,
+              "return_sign": 1
+            },
+            {
+              "seam": 592,
+              "owners": [
+                432,
+                435
+              ],
+              "reply_face": 15,
+              "received": 8,
+              "reply_sign": 1,
+              "returned": 14,
+              "return_sign": -1
+            },
+            {
+              "seam": 593,
+              "owners": [
+                433,
+                444
+              ],
+              "reply_face": 15,
+              "received": 8,
+              "reply_sign": 1,
+              "returned": 14,
+              "return_sign": -1
+            },
+            {
+              "seam": 594,
+              "owners": [
+                433,
+                435
+              ],
+              "reply_face": 141,
+              "received": 8,
+              "reply_sign": -1,
+              "returned": 17,
+              "return_sign": 1
+            },
+            {
+              "seam": 600,
+              "owners": [
+                438,
+                444
+              ],
+              "reply_face": 160,
+              "received": 8,
+              "reply_sign": -1,
+              "returned": 20,
+              "return_sign": 1
+            },
+            {
+              "seam": 609,
+              "owners": [
+                448,
+                451
+              ],
+              "reply_face": 105,
+              "received": 10,
+              "reply_sign": 1,
+              "returned": 19,
+              "return_sign": -1
+            },
+            {
+              "seam": 610,
+              "owners": [
+                448,
+                1056
+              ],
+              "reply_face": 162,
+              "received": 8,
+              "reply_sign": -1,
+              "returned": 18,
+              "return_sign": 1
+            },
+            {
+              "seam": 611,
+              "owners": [
+                449,
+                460
+              ],
+              "reply_face": 11,
+              "received": 8,
+              "reply_sign": 1,
+              "returned": 14,
+              "return_sign": -1
+            },
+            {
+              "seam": 612,
+              "owners": [
+                449,
+                451
+              ],
+              "reply_face": 163,
+              "received": 9,
+              "reply_sign": -1,
+              "returned": 19,
+              "return_sign": 1
+            },
+            {
+              "seam": 621,
+              "owners": [
+                454,
+                460
+              ],
+              "reply_face": 165,
+              "received": 8,
+              "reply_sign": -1,
+              "returned": 18,
+              "return_sign": 1
+            },
+            {
+              "seam": 1418,
+              "owners": [
+                1056,
+                1059
+              ],
+              "reply_face": 162,
+              "received": 8,
+              "reply_sign": -1,
+              "returned": 18,
+              "return_sign": 1
+            },
+            {
+              "seam": 1420,
+              "owners": [
+                1058,
+                1059
+              ],
+              "reply_face": 11,
+              "received": 8,
+              "reply_sign": 1,
+              "returned": 14,
+              "return_sign": -1
+            }
+          ]
+        },
+        {
+          "floor": 0.01,
+          "detected_out": 82,
+          "detected_both": 82,
+          "min_median_max_ticks": [
+            10,
+            24.0,
+            67
+          ],
+          "two_way_replay": {
+            "seam": 374,
+            "owners": [
+              276,
+              308
+            ],
+            "arms": [
+              {
+                "launch_sign": 1,
+                "wait": 0,
+                "remote_record": 11,
+                "home_record": 24,
+                "home_difference": 0.0113228026
+              },
+              {
+                "launch_sign": -1,
+                "wait": 0,
+                "remote_record": 11,
+                "home_record": 24,
+                "home_difference": -0.0113228026
+              },
+              {
+                "launch_sign": 1,
+                "wait": 3,
+                "remote_record": 11,
+                "home_record": 27,
+                "home_difference": 0.0113228026
+              }
+            ]
+          },
+          "stations": [
+            {
+              "seam": 54,
+              "owners": [
+                33,
+                35
+              ],
+              "reply_face": 22,
+              "received": 16,
+              "reply_sign": -1,
+              "returned": 32,
+              "return_sign": -1
+            },
+            {
+              "seam": 55,
+              "owners": [
+                33,
+                82
+              ],
+              "reply_face": 19,
+              "received": 10,
+              "reply_sign": -1,
+              "returned": 26,
+              "return_sign": -1
+            },
+            {
+              "seam": 57,
+              "owners": [
+                34,
+                35
+              ],
+              "reply_face": 20,
+              "received": 12,
+              "reply_sign": -1,
+              "returned": 30,
+              "return_sign": -1
+            },
+            {
+              "seam": 58,
+              "owners": [
+                34,
+                46
+              ],
+              "reply_face": 22,
+              "received": 13,
+              "reply_sign": 1,
+              "returned": 29,
+              "return_sign": 1
+            },
+            {
+              "seam": 71,
+              "owners": [
+                41,
+                46
+              ],
+              "reply_face": 23,
+              "received": 10,
+              "reply_sign": -1,
+              "returned": 28,
+              "return_sign": -1
+            },
+            {
+              "seam": 73,
+              "owners": [
+                41,
+                390
+              ],
+              "reply_face": 27,
+              "received": 16,
+              "reply_sign": -1,
+              "returned": 32,
+              "return_sign": -1
+            },
+            {
+              "seam": 118,
+              "owners": [
+                81,
+                83
+              ],
+              "reply_face": 38,
+              "received": 11,
+              "reply_sign": 1,
+              "returned": 29,
+              "return_sign": -1
+            },
+            {
+              "seam": 119,
+              "owners": [
+                81,
+                338
+              ],
+              "reply_face": 19,
+              "received": 15,
+              "reply_sign": 1,
+              "returned": 31,
+              "return_sign": 1
+            },
+            {
+              "seam": 120,
+              "owners": [
+                82,
+                83
+              ],
+              "reply_face": 19,
+              "received": 11,
+              "reply_sign": -1,
+              "returned": 27,
+              "return_sign": -1
+            },
+            {
+              "seam": 122,
+              "owners": [
+                84,
+                116
+              ],
+              "reply_face": 39,
+              "received": 11,
+              "reply_sign": -1,
+              "returned": 27,
+              "return_sign": -1
+            },
+            {
+              "seam": 123,
+              "owners": [
+                84,
+                87
+              ],
+              "reply_face": 40,
+              "received": 12,
+              "reply_sign": 1,
+              "returned": 26,
+              "return_sign": 1
+            },
+            {
+              "seam": 128,
+              "owners": [
+                86,
+                345
+              ],
+              "reply_face": 37,
+              "received": 20,
+              "reply_sign": 1,
+              "returned": 49,
+              "return_sign": 1
+            },
+            {
+              "seam": 129,
+              "owners": [
+                86,
+                87
+              ],
+              "reply_face": 41,
+              "received": 8,
+              "reply_sign": -1,
+              "returned": 27,
+              "return_sign": 1
+            },
+            {
+              "seam": 148,
+              "owners": [
+                101,
+                109
+              ],
+              "reply_face": 46,
+              "received": 12,
+              "reply_sign": 1,
+              "returned": 26,
+              "return_sign": -1
+            },
+            {
+              "seam": 149,
+              "owners": [
+                101,
+                103
+              ],
+              "reply_face": 44,
+              "received": 7,
+              "reply_sign": -1,
+              "returned": 16,
+              "return_sign": -1
+            },
+            {
+              "seam": 151,
+              "owners": [
+                102,
+                153
+              ],
+              "reply_face": 44,
+              "received": 7,
+              "reply_sign": -1,
+              "returned": 16,
+              "return_sign": -1
+            },
+            {
+              "seam": 152,
+              "owners": [
+                102,
+                103
+              ],
+              "reply_face": 34,
+              "received": 7,
+              "reply_sign": 1,
+              "returned": 13,
+              "return_sign": 1
+            },
+            {
+              "seam": 154,
+              "owners": [
+                104,
+                107
+              ],
+              "reply_face": 45,
+              "received": 11,
+              "reply_sign": -1,
+              "returned": 25,
+              "return_sign": -1
+            },
+            {
+              "seam": 155,
+              "owners": [
+                104,
+                116
+              ],
+              "reply_face": 47,
+              "received": 11,
+              "reply_sign": 1,
+              "returned": 23,
+              "return_sign": 1
+            },
+            {
+              "seam": 159,
+              "owners": [
+                106,
+                107
+              ],
+              "reply_face": 47,
+              "received": 12,
+              "reply_sign": 1,
+              "returned": 24,
+              "return_sign": 1
+            },
+            {
+              "seam": 160,
+              "owners": [
+                106,
+                109
+              ],
+              "reply_face": 48,
+              "received": 10,
+              "reply_sign": -1,
+              "returned": 26,
+              "return_sign": 1
+            },
+            {
+              "seam": 215,
+              "owners": [
+                153,
+                155
+              ],
+              "reply_face": 61,
+              "received": 7,
+              "reply_sign": -1,
+              "returned": 17,
+              "return_sign": -1
+            },
+            {
+              "seam": 216,
+              "owners": [
+                154,
+                177
+              ],
+              "reply_face": 60,
+              "received": 7,
+              "reply_sign": -1,
+              "returned": 16,
+              "return_sign": -1
+            },
+            {
+              "seam": 217,
+              "owners": [
+                154,
+                155
+              ],
+              "reply_face": 34,
+              "received": 7,
+              "reply_sign": 1,
+              "returned": 13,
+              "return_sign": 1
+            },
+            {
+              "seam": 226,
+              "owners": [
+                164,
+                184
+              ],
+              "reply_face": 53,
+              "received": 7,
+              "reply_sign": 1,
+              "returned": 15,
+              "return_sign": 1
+            },
+            {
+              "seam": 228,
+              "owners": [
+                164,
+                216
+              ],
+              "reply_face": 62,
+              "received": 7,
+              "reply_sign": -1,
+              "returned": 17,
+              "return_sign": -1
+            },
+            {
+              "seam": 245,
+              "owners": [
+                177,
+                188
+              ],
+              "reply_face": 60,
+              "received": 7,
+              "reply_sign": -1,
+              "returned": 16,
+              "return_sign": -1
+            },
+            {
+              "seam": 254,
+              "owners": [
+                184,
+                187
+              ],
+              "reply_face": 55,
+              "received": 5,
+              "reply_sign": 1,
+              "returned": 10,
+              "return_sign": 1
+            },
+            {
+              "seam": 257,
+              "owners": [
+                186,
+                187
+              ],
+              "reply_face": 65,
+              "received": 8,
+              "reply_sign": -1,
+              "returned": 16,
+              "return_sign": -1
+            },
+            {
+              "seam": 258,
+              "owners": [
+                186,
+                189
+              ],
+              "reply_face": 70,
+              "received": 7,
+              "reply_sign": 1,
+              "returned": 14,
+              "return_sign": 1
+            },
+            {
+              "seam": 259,
+              "owners": [
+                188,
+                191
+              ],
+              "reply_face": 69,
+              "received": 7,
+              "reply_sign": -1,
+              "returned": 16,
+              "return_sign": -1
+            },
+            {
+              "seam": 260,
+              "owners": [
+                189,
+                191
+              ],
+              "reply_face": 70,
+              "received": 7,
+              "reply_sign": 1,
+              "returned": 14,
+              "return_sign": 1
+            },
+            {
+              "seam": 300,
+              "owners": [
+                216,
+                240
+              ],
+              "reply_face": 83,
+              "received": 7,
+              "reply_sign": -1,
+              "returned": 17,
+              "return_sign": -1
+            },
+            {
+              "seam": 310,
+              "owners": [
+                225,
+                236
+              ],
+              "reply_face": 87,
+              "received": 15,
+              "reply_sign": -1,
+              "returned": 28,
+              "return_sign": -1
+            },
+            {
+              "seam": 312,
+              "owners": [
+                225,
+                274
+              ],
+              "reply_face": 85,
+              "received": 11,
+              "reply_sign": -1,
+              "returned": 22,
+              "return_sign": 1
+            },
+            {
+              "seam": 320,
+              "owners": [
+                229,
+                231
+              ],
+              "reply_face": 81,
+              "received": 7,
+              "reply_sign": -1,
+              "returned": 14,
+              "return_sign": 1
+            },
+            {
+              "seam": 321,
+              "owners": [
+                229,
+                250
+              ],
+              "reply_face": 90,
+              "received": 7,
+              "reply_sign": 1,
+              "returned": 13,
+              "return_sign": -1
+            },
+            {
+              "seam": 323,
+              "owners": [
+                230,
+                231
+              ],
+              "reply_face": 91,
+              "received": 8,
+              "reply_sign": 1,
+              "returned": 18,
+              "return_sign": 1
+            },
+            {
+              "seam": 324,
+              "owners": [
+                230,
+                236
+              ],
+              "reply_face": 81,
+              "received": 28,
+              "reply_sign": -1,
+              "returned": 35,
+              "return_sign": 1
+            },
+            {
+              "seam": 333,
+              "owners": [
+                240,
+                243
+              ],
+              "reply_face": 83,
+              "received": 6,
+              "reply_sign": -1,
+              "returned": 16,
+              "return_sign": -1
+            },
+            {
+              "seam": 334,
+              "owners": [
+                241,
+                252
+              ],
+              "reply_face": 82,
+              "received": 8,
+              "reply_sign": -1,
+              "returned": 20,
+              "return_sign": -1
+            },
+            {
+              "seam": 335,
+              "owners": [
+                241,
+                243
+              ],
+              "reply_face": 92,
+              "received": 13,
+              "reply_sign": 1,
+              "returned": 20,
+              "return_sign": -1
+            },
+            {
+              "seam": 338,
+              "owners": [
+                245,
+                253
+              ],
+              "reply_face": 81,
+              "received": 8,
+              "reply_sign": -1,
+              "returned": 15,
+              "return_sign": 1
+            },
+            {
+              "seam": 339,
+              "owners": [
+                245,
+                247
+              ],
+              "reply_face": 92,
+              "received": 8,
+              "reply_sign": 1,
+              "returned": 15,
+              "return_sign": -1
+            },
+            {
+              "seam": 340,
+              "owners": [
+                246,
+                247
+              ],
+              "reply_face": 81,
+              "received": 8,
+              "reply_sign": -1,
+              "returned": 15,
+              "return_sign": 1
+            },
+            {
+              "seam": 341,
+              "owners": [
+                246,
+                252
+              ],
+              "reply_face": 92,
+              "received": 8,
+              "reply_sign": 1,
+              "returned": 15,
+              "return_sign": -1
+            },
+            {
+              "seam": 346,
+              "owners": [
+                250,
+                253
+              ],
+              "reply_face": 93,
+              "received": 7,
+              "reply_sign": 1,
+              "returned": 13,
+              "return_sign": -1
+            },
+            {
+              "seam": 373,
+              "owners": [
+                274,
+                286
+              ],
+              "reply_face": 85,
+              "received": 11,
+              "reply_sign": -1,
+              "returned": 22,
+              "return_sign": 1
+            },
+            {
+              "seam": 374,
+              "owners": [
+                276,
+                308
+              ],
+              "reply_face": 100,
+              "received": 11,
+              "reply_sign": -1,
+              "returned": 24,
+              "return_sign": 1
+            },
+            {
+              "seam": 375,
+              "owners": [
+                276,
+                279
+              ],
+              "reply_face": 11,
+              "received": 12,
+              "reply_sign": 1,
+              "returned": 19,
+              "return_sign": -1
+            },
+            {
+              "seam": 380,
+              "owners": [
+                278,
+                279
+              ],
+              "reply_face": 101,
+              "received": 12,
+              "reply_sign": -1,
+              "returned": 30,
+              "return_sign": -1
+            },
+            {
+              "seam": 381,
+              "owners": [
+                278,
+                284
+              ],
+              "reply_face": 11,
+              "received": 11,
+              "reply_sign": 1,
+              "returned": 18,
+              "return_sign": -1
+            },
+            {
+              "seam": 389,
+              "owners": [
+                284,
+                287
+              ],
+              "reply_face": 11,
+              "received": 16,
+              "reply_sign": -1,
+              "returned": 23,
+              "return_sign": 1
+            },
+            {
+              "seam": 391,
+              "owners": [
+                286,
+                287
+              ],
+              "reply_face": 85,
+              "received": 9,
+              "reply_sign": -1,
+              "returned": 20,
+              "return_sign": 1
+            },
+            {
+              "seam": 405,
+              "owners": [
+                296,
+                299
+              ],
+              "reply_face": 109,
+              "received": 16,
+              "reply_sign": 1,
+              "returned": 32,
+              "return_sign": 1
+            },
+            {
+              "seam": 406,
+              "owners": [
+                296,
+                308
+              ],
+              "reply_face": 11,
+              "received": 11,
+              "reply_sign": 1,
+              "returned": 18,
+              "return_sign": -1
+            },
+            {
+              "seam": 408,
+              "owners": [
+                297,
+                299
+              ],
+              "reply_face": 11,
+              "received": 16,
+              "reply_sign": -1,
+              "returned": 23,
+              "return_sign": 1
+            },
+            {
+              "seam": 409,
+              "owners": [
+                297,
+                454
+              ],
+              "reply_face": 109,
+              "received": 16,
+              "reply_sign": 1,
+              "returned": 32,
+              "return_sign": 1
+            },
+            {
+              "seam": 460,
+              "owners": [
+                338,
+                350
+              ],
+              "reply_face": 122,
+              "received": 12,
+              "reply_sign": -1,
+              "returned": 54,
+              "return_sign": -1
+            },
+            {
+              "seam": 471,
+              "owners": [
+                345,
+                350
+              ],
+              "reply_face": 37,
+              "received": 12,
+              "reply_sign": 1,
+              "returned": 41,
+              "return_sign": 1
+            },
+            {
+              "seam": 527,
+              "owners": [
+                388,
+                432
+              ],
+              "reply_face": 13,
+              "received": 12,
+              "reply_sign": 1,
+              "returned": 27,
+              "return_sign": 1
+            },
+            {
+              "seam": 528,
+              "owners": [
+                388,
+                391
+              ],
+              "reply_face": 141,
+              "received": 16,
+              "reply_sign": 1,
+              "returned": 33,
+              "return_sign": 1
+            },
+            {
+              "seam": 531,
+              "owners": [
+                390,
+                391
+              ],
+              "reply_face": 27,
+              "received": 12,
+              "reply_sign": 1,
+              "returned": 28,
+              "return_sign": 1
+            },
+            {
+              "seam": 544,
+              "owners": [
+                401,
+                403
+              ],
+              "reply_face": 145,
+              "received": 11,
+              "reply_sign": -1,
+              "returned": 22,
+              "return_sign": 1
+            },
+            {
+              "seam": 545,
+              "owners": [
+                401,
+                1058
+              ],
+              "reply_face": 11,
+              "received": 11,
+              "reply_sign": 1,
+              "returned": 18,
+              "return_sign": -1
+            },
+            {
+              "seam": 546,
+              "owners": [
+                402,
+                403
+              ],
+              "reply_face": 11,
+              "received": 11,
+              "reply_sign": 1,
+              "returned": 18,
+              "return_sign": -1
+            },
+            {
+              "seam": 547,
+              "owners": [
+                402,
+                414
+              ],
+              "reply_face": 145,
+              "received": 17,
+              "reply_sign": 1,
+              "returned": 28,
+              "return_sign": -1
+            },
+            {
+              "seam": 551,
+              "owners": [
+                405,
+                413
+              ],
+              "reply_face": 15,
+              "received": 17,
+              "reply_sign": -1,
+              "returned": 27,
+              "return_sign": 1
+            },
+            {
+              "seam": 553,
+              "owners": [
+                405,
+                438
+              ],
+              "reply_face": 147,
+              "received": 18,
+              "reply_sign": 1,
+              "returned": 67,
+              "return_sign": -1
+            },
+            {
+              "seam": 561,
+              "owners": [
+                413,
+                415
+              ],
+              "reply_face": 15,
+              "received": 17,
+              "reply_sign": -1,
+              "returned": 27,
+              "return_sign": 1
+            },
+            {
+              "seam": 562,
+              "owners": [
+                414,
+                415
+              ],
+              "reply_face": 145,
+              "received": 17,
+              "reply_sign": 1,
+              "returned": 28,
+              "return_sign": -1
+            },
+            {
+              "seam": 592,
+              "owners": [
+                432,
+                435
+              ],
+              "reply_face": 15,
+              "received": 17,
+              "reply_sign": -1,
+              "returned": 27,
+              "return_sign": 1
+            },
+            {
+              "seam": 593,
+              "owners": [
+                433,
+                444
+              ],
+              "reply_face": 15,
+              "received": 17,
+              "reply_sign": -1,
+              "returned": 27,
+              "return_sign": 1
+            },
+            {
+              "seam": 594,
+              "owners": [
+                433,
+                435
+              ],
+              "reply_face": 141,
+              "received": 17,
+              "reply_sign": 1,
+              "returned": 34,
+              "return_sign": 1
+            },
+            {
+              "seam": 600,
+              "owners": [
+                438,
+                444
+              ],
+              "reply_face": 160,
+              "received": 18,
+              "reply_sign": 1,
+              "returned": 51,
+              "return_sign": -1
+            },
+            {
+              "seam": 609,
+              "owners": [
+                448,
+                451
+              ],
+              "reply_face": 105,
+              "received": 18,
+              "reply_sign": -1,
+              "returned": 34,
+              "return_sign": -1
+            },
+            {
+              "seam": 610,
+              "owners": [
+                448,
+                1056
+              ],
+              "reply_face": 162,
+              "received": 15,
+              "reply_sign": 1,
+              "returned": 32,
+              "return_sign": 1
+            },
+            {
+              "seam": 611,
+              "owners": [
+                449,
+                460
+              ],
+              "reply_face": 11,
+              "received": 12,
+              "reply_sign": 1,
+              "returned": 19,
+              "return_sign": -1
+            },
+            {
+              "seam": 612,
+              "owners": [
+                449,
+                451
+              ],
+              "reply_face": 163,
+              "received": 17,
+              "reply_sign": 1,
+              "returned": 34,
+              "return_sign": 1
+            },
+            {
+              "seam": 621,
+              "owners": [
+                454,
+                460
+              ],
+              "reply_face": 165,
+              "received": 11,
+              "reply_sign": -1,
+              "returned": 29,
+              "return_sign": -1
+            },
+            {
+              "seam": 1418,
+              "owners": [
+                1056,
+                1059
+              ],
+              "reply_face": 162,
+              "received": 15,
+              "reply_sign": 1,
+              "returned": 32,
+              "return_sign": 1
+            },
+            {
+              "seam": 1420,
+              "owners": [
+                1058,
+                1059
+              ],
+              "reply_face": 11,
+              "received": 11,
+              "reply_sign": 1,
+              "returned": 18,
+              "return_sign": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_sky_share": 0.35,
+      "area_sixths": 1464,
+      "total_area_sixths": 3840,
+      "actual_area_share": 0.38125,
+      "rim_seams": 96,
+      "cap_templates": {
+        "static_patch_ticks": 18.313015,
+        "flat_radial_ticks": 15.685612
+      },
+      "complement_templates": {
+        "static_patch_ticks": 26.990592,
+        "flat_radial_ticks": 19.982699
+      },
+      "common_source_seam_at_t0": 1.0,
+      "cases": [
+        {
+          "floor": 0.001,
+          "detected_out": 96,
+          "detected_both": 96,
+          "min_median_max_ticks": [
+            17,
+            24.0,
+            33
+          ],
+          "two_way_replay": {
+            "seam": 695,
+            "owners": [
+              508,
+              511
+            ],
+            "arms": [
+              {
+                "launch_sign": 1,
+                "wait": 0,
+                "remote_record": 11,
+                "home_record": 24,
+                "home_difference": 0.0016800517
+              },
+              {
+                "launch_sign": -1,
+                "wait": 0,
+                "remote_record": 11,
+                "home_record": 24,
+                "home_difference": -0.0016800517
+              },
+              {
+                "launch_sign": 1,
+                "wait": 3,
+                "remote_record": 11,
+                "home_record": 27,
+                "home_difference": 0.0016800517
+              }
+            ]
+          },
+          "stations": [
+            {
+              "seam": 201,
+              "owners": [
+                144,
+                592
+              ],
+              "reply_face": 42,
+              "received": 10,
+              "reply_sign": 1,
+              "returned": 18,
+              "return_sign": 1
+            },
+            {
+              "seam": 202,
+              "owners": [
+                144,
+                147
+              ],
+              "reply_face": 57,
+              "received": 10,
+              "reply_sign": -1,
+              "returned": 21,
+              "return_sign": -1
+            },
+            {
+              "seam": 204,
+              "owners": [
+                145,
+                147
+              ],
+              "reply_face": 42,
+              "received": 10,
+              "reply_sign": 1,
+              "returned": 18,
+              "return_sign": 1
+            },
+            {
+              "seam": 205,
+              "owners": [
+                145,
+                594
+              ],
+              "reply_face": 57,
+              "received": 10,
+              "reply_sign": -1,
+              "returned": 21,
+              "return_sign": -1
+            },
+            {
+              "seam": 429,
+              "owners": [
+                320,
+                323
+              ],
+              "reply_face": 43,
+              "received": 10,
+              "reply_sign": 1,
+              "returned": 20,
+              "return_sign": 1
+            },
+            {
+              "seam": 430,
+              "owners": [
+                320,
+                1248
+              ],
+              "reply_face": 111,
+              "received": 10,
+              "reply_sign": -1,
+              "returned": 22,
+              "return_sign": -1
+            },
+            {
+              "seam": 431,
+              "owners": [
+                321,
+                332
+              ],
+              "reply_face": 45,
+              "received": 10,
+              "reply_sign": 1,
+              "returned": 20,
+              "return_sign": 1
+            },
+            {
+              "seam": 432,
+              "owners": [
+                321,
+                323
+              ],
+              "reply_face": 112,
+              "received": 10,
+              "reply_sign": -1,
+              "returned": 22,
+              "return_sign": -1
+            },
+            {
+              "seam": 438,
+              "owners": [
+                325,
+                327
+              ],
+              "reply_face": 115,
+              "received": 13,
+              "reply_sign": -1,
+              "returned": 26,
+              "return_sign": -1
+            },
+            {
+              "seam": 439,
+              "owners": [
+                325,
+                370
+              ],
+              "reply_face": 113,
+              "received": 12,
+              "reply_sign": 1,
+              "returned": 26,
+              "return_sign": 1
+            },
+            {
+              "seam": 440,
+              "owners": [
+                326,
+                327
+              ],
+              "reply_face": 45,
+              "received": 10,
+              "reply_sign": 1,
+              "returned": 20,
+              "return_sign": 1
+            },
+            {
+              "seam": 441,
+              "owners": [
+                326,
+                332
+              ],
+              "reply_face": 115,
+              "received": 10,
+              "reply_sign": -1,
+              "returned": 23,
+              "return_sign": -1
+            },
+            {
+              "seam": 467,
+              "owners": [
+                342,
+                1001
+              ],
+              "reply_face": 121,
+              "received": 15,
+              "reply_sign": 1,
+              "returned": 30,
+              "return_sign": -1
+            },
+            {
+              "seam": 468,
+              "owners": [
+                342,
+                348
+              ],
+              "reply_face": 125,
+              "received": 15,
+              "reply_sign": -1,
+              "returned": 30,
+              "return_sign": 1
+            },
+            {
+              "seam": 473,
+              "owners": [
+                346,
+                369
+              ],
+              "reply_face": 126,
+              "received": 11,
+              "reply_sign": -1,
+              "returned": 28,
+              "return_sign": -1
+            },
+            {
+              "seam": 475,
+              "owners": [
+                346,
+                349
+              ],
+              "reply_face": 128,
+              "received": 10,
+              "reply_sign": 1,
+              "returned": 25,
+              "return_sign": 1
+            },
+            {
+              "seam": 476,
+              "owners": [
+                348,
+                351
+              ],
+              "reply_face": 125,
+              "received": 11,
+              "reply_sign": -1,
+              "returned": 26,
+              "return_sign": 1
+            },
+            {
+              "seam": 477,
+              "owners": [
+                349,
+                351
+              ],
+              "reply_face": 128,
+              "received": 10,
+              "reply_sign": 1,
+              "returned": 25,
+              "return_sign": 1
+            },
+            {
+              "seam": 508,
+              "owners": [
+                369,
+                371
+              ],
+              "reply_face": 138,
+              "received": 11,
+              "reply_sign": -1,
+              "returned": 27,
+              "return_sign": -1
+            },
+            {
+              "seam": 509,
+              "owners": [
+                370,
+                371
+              ],
+              "reply_face": 113,
+              "received": 12,
+              "reply_sign": 1,
+              "returned": 26,
+              "return_sign": 1
+            },
+            {
+              "seam": 533,
+              "owners": [
+                392,
+                996
+              ],
+              "reply_face": 142,
+              "received": 14,
+              "reply_sign": -1,
+              "returned": 30,
+              "return_sign": 1
+            },
+            {
+              "seam": 535,
+              "owners": [
+                392,
+                440
+              ],
+              "reply_face": 144,
+              "received": 13,
+              "reply_sign": 1,
+              "returned": 26,
+              "return_sign": -1
+            },
+            {
+              "seam": 548,
+              "owners": [
+                404,
+                436
+              ],
+              "reply_face": 146,
+              "received": 11,
+              "reply_sign": -1,
+              "returned": 25,
+              "return_sign": 1
+            },
+            {
+              "seam": 550,
+              "owners": [
+                404,
+                1064
+              ],
+              "reply_face": 148,
+              "received": 12,
+              "reply_sign": 1,
+              "returned": 24,
+              "return_sign": -1
+            },
+            {
+              "seam": 596,
+              "owners": [
+                436,
+                439
+              ],
+              "reply_face": 159,
+              "received": 11,
+              "reply_sign": -1,
+              "returned": 25,
+              "return_sign": 1
+            },
+            {
+              "seam": 597,
+              "owners": [
+                437,
+                445
+              ],
+              "reply_face": 156,
+              "received": 11,
+              "reply_sign": -1,
+              "returned": 26,
+              "return_sign": 1
+            },
+            {
+              "seam": 598,
+              "owners": [
+                437,
+                439
+              ],
+              "reply_face": 160,
+              "received": 11,
+              "reply_sign": 1,
+              "returned": 23,
+              "return_sign": -1
+            },
+            {
+              "seam": 601,
+              "owners": [
+                440,
+                443
+              ],
+              "reply_face": 144,
+              "received": 13,
+              "reply_sign": 1,
+              "returned": 26,
+              "return_sign": -1
+            },
+            {
+              "seam": 604,
+              "owners": [
+                442,
+                443
+              ],
+              "reply_face": 155,
+              "received": 12,
+              "reply_sign": -1,
+              "returned": 27,
+              "return_sign": 1
+            },
+            {
+              "seam": 605,
+              "owners": [
+                442,
+                445
+              ],
+              "reply_face": 161,
+              "received": 13,
+              "reply_sign": 1,
+              "returned": 26,
+              "return_sign": -1
+            },
+            {
+              "seam": 622,
+              "owners": [
+                456,
+                1060
+              ],
+              "reply_face": 166,
+              "received": 13,
+              "reply_sign": -1,
+              "returned": 27,
+              "return_sign": 1
+            },
+            {
+              "seam": 624,
+              "owners": [
+                456,
+                504
+              ],
+              "reply_face": 164,
+              "received": 12,
+              "reply_sign": 1,
+              "returned": 23,
+              "return_sign": -1
+            },
+            {
+              "seam": 634,
+              "owners": [
+                465,
+                476
+              ],
+              "reply_face": 169,
+              "received": 12,
+              "reply_sign": -1,
+              "returned": 25,
+              "return_sign": 1
+            },
+            {
+              "seam": 636,
+              "owners": [
+                465,
+                1122
+              ],
+              "reply_face": 168,
+              "received": 13,
+              "reply_sign": 1,
+              "returned": 25,
+              "return_sign": -1
+            },
+            {
+              "seam": 650,
+              "owners": [
+                474,
+                497
+              ],
+              "reply_face": 173,
+              "received": 12,
+              "reply_sign": -1,
+              "returned": 25,
+              "return_sign": 1
+            },
+            {
+              "seam": 652,
+              "owners": [
+                474,
+                477
+              ],
+              "reply_face": 175,
+              "received": 12,
+              "reply_sign": 1,
+              "returned": 24,
+              "return_sign": -1
+            },
+            {
+              "seam": 653,
+              "owners": [
+                476,
+                479
+              ],
+              "reply_face": 173,
+              "received": 12,
+              "reply_sign": -1,
+              "returned": 25,
+              "return_sign": 1
+            },
+            {
+              "seam": 654,
+              "owners": [
+                477,
+                479
+              ],
+              "reply_face": 175,
+              "received": 12,
+              "reply_sign": 1,
+              "returned": 24,
+              "return_sign": -1
+            },
+            {
+              "seam": 683,
+              "owners": [
+                497,
+                508
+              ],
+              "reply_face": 173,
+              "received": 11,
+              "reply_sign": -1,
+              "returned": 24,
+              "return_sign": 1
+            },
+            {
+              "seam": 690,
+              "owners": [
+                504,
+                507
+              ],
+              "reply_face": 164,
+              "received": 13,
+              "reply_sign": 1,
+              "returned": 24,
+              "return_sign": -1
+            },
+            {
+              "seam": 693,
+              "owners": [
+                506,
+                507
+              ],
+              "reply_face": 180,
+              "received": 11,
+              "reply_sign": -1,
+              "returned": 25,
+              "return_sign": 1
+            },
+            {
+              "seam": 694,
+              "owners": [
+                506,
+                509
+              ],
+              "reply_face": 100,
+              "received": 11,
+              "reply_sign": 1,
+              "returned": 20,
+              "return_sign": -1
+            },
+            {
+              "seam": 695,
+              "owners": [
+                508,
+                511
+              ],
+              "reply_face": 171,
+              "received": 11,
+              "reply_sign": -1,
+              "returned": 24,
+              "return_sign": 1
+            },
+            {
+              "seam": 696,
+              "owners": [
+                509,
+                511
+              ],
+              "reply_face": 100,
+              "received": 11,
+              "reply_sign": 1,
+              "returned": 20,
+              "return_sign": -1
+            },
+            {
+              "seam": 697,
+              "owners": [
+                512,
+                515
+              ],
+              "reply_face": 86,
+              "received": 11,
+              "reply_sign": 1,
+              "returned": 21,
+              "return_sign": -1
+            },
+            {
+              "seam": 698,
+              "owners": [
+                512,
+                1120
+              ],
+              "reply_face": 185,
+              "received": 12,
+              "reply_sign": -1,
+              "returned": 24,
+              "return_sign": 1
+            },
+            {
+              "seam": 699,
+              "owners": [
+                513,
+                524
+              ],
+              "reply_face": 89,
+              "received": 10,
+              "reply_sign": 1,
+              "returned": 18,
+              "return_sign": -1
+            },
+            {
+              "seam": 700,
+              "owners": [
+                513,
+                515
+              ],
+              "reply_face": 186,
+              "received": 11,
+              "reply_sign": -1,
+              "returned": 22,
+              "return_sign": 1
+            },
+            {
+              "seam": 714,
+              "owners": [
+                522,
+                569
+              ],
+              "reply_face": 80,
+              "received": 11,
+              "reply_sign": 1,
+              "returned": 18,
+              "return_sign": -1
+            },
+            {
+              "seam": 716,
+              "owners": [
+                522,
+                525
+              ],
+              "reply_face": 190,
+              "received": 11,
+              "reply_sign": -1,
+              "returned": 22,
+              "return_sign": 1
+            },
+            {
+              "seam": 717,
+              "owners": [
+                524,
+                527
+              ],
+              "reply_face": 187,
+              "received": 10,
+              "reply_sign": 1,
+              "returned": 19,
+              "return_sign": -1
+            },
+            {
+              "seam": 718,
+              "owners": [
+                525,
+                527
+              ],
+              "reply_face": 190,
+              "received": 10,
+              "reply_sign": -1,
+              "returned": 21,
+              "return_sign": 1
+            },
+            {
+              "seam": 730,
+              "owners": [
+                533,
+                535
+              ],
+              "reply_face": 191,
+              "received": 11,
+              "reply_sign": 1,
+              "returned": 26,
+              "return_sign": 1
+            },
+            {
+              "seam": 731,
+              "owners": [
+                533,
+                566
+              ],
+              "reply_face": 193,
+              "received": 11,
+              "reply_sign": -1,
+              "returned": 27,
+              "return_sign": -1
+            },
+            {
+              "seam": 732,
+              "owners": [
+                534,
+                1193
+              ],
+              "reply_face": 62,
+              "received": 9,
+              "reply_sign": 1,
+              "returned": 17,
+              "return_sign": 1
+            },
+            {
+              "seam": 733,
+              "owners": [
+                534,
+                535
+              ],
+              "reply_face": 194,
+              "received": 14,
+              "reply_sign": -1,
+              "returned": 25,
+              "return_sign": -1
+            },
+            {
+              "seam": 775,
+              "owners": [
+                566,
+                572
+              ],
+              "reply_face": 205,
+              "received": 11,
+              "reply_sign": -1,
+              "returned": 23,
+              "return_sign": 1
+            },
+            {
+              "seam": 777,
+              "owners": [
+                569,
+                574
+              ],
+              "reply_face": 80,
+              "received": 11,
+              "reply_sign": 1,
+              "returned": 18,
+              "return_sign": -1
+            },
+            {
+              "seam": 781,
+              "owners": [
+                572,
+                575
+              ],
+              "reply_face": 205,
+              "received": 11,
+              "reply_sign": -1,
+              "returned": 23,
+              "return_sign": 1
+            },
+            {
+              "seam": 783,
+              "owners": [
+                574,
+                575
+              ],
+              "reply_face": 80,
+              "received": 11,
+              "reply_sign": 1,
+              "returned": 18,
+              "return_sign": -1
+            },
+            {
+              "seam": 791,
+              "owners": [
+                581,
+                589
+              ],
+              "reply_face": 209,
+              "received": 11,
+              "reply_sign": -1,
+              "returned": 25,
+              "return_sign": -1
+            },
+            {
+              "seam": 793,
+              "owners": [
+                581,
+                626
+              ],
+              "reply_face": 208,
+              "received": 12,
+              "reply_sign": 1,
+              "returned": 24,
+              "return_sign": 1
+            },
+            {
+              "seam": 799,
+              "owners": [
+                585,
+                590
+              ],
+              "reply_face": 62,
+              "received": 9,
+              "reply_sign": 1,
+              "returned": 17,
+              "return_sign": 1
+            },
+            {
+              "seam": 800,
+              "owners": [
+                585,
+                1190
+              ],
+              "reply_face": 211,
+              "received": 9,
+              "reply_sign": -1,
+              "returned": 21,
+              "return_sign": -1
+            },
+            {
+              "seam": 804,
+              "owners": [
+                589,
+                591
+              ],
+              "reply_face": 211,
+              "received": 12,
+              "reply_sign": -1,
+              "returned": 24,
+              "return_sign": -1
+            },
+            {
+              "seam": 805,
+              "owners": [
+                590,
+                591
+              ],
+              "reply_face": 207,
+              "received": 12,
+              "reply_sign": 1,
+              "returned": 23,
+              "return_sign": 1
+            },
+            {
+              "seam": 806,
+              "owners": [
+                592,
+                1248
+              ],
+              "reply_face": 42,
+              "received": 10,
+              "reply_sign": 1,
+              "returned": 18,
+              "return_sign": 1
+            },
+            {
+              "seam": 811,
+              "owners": [
+                594,
+                606
+              ],
+              "reply_face": 214,
+              "received": 10,
+              "reply_sign": -1,
+              "returned": 21,
+              "return_sign": -1
+            },
+            {
+              "seam": 822,
+              "owners": [
+                602,
+                625
+              ],
+              "reply_face": 216,
+              "received": 10,
+              "reply_sign": -1,
+              "returned": 22,
+              "return_sign": -1
+            },
+            {
+              "seam": 823,
+              "owners": [
+                602,
+                605
+              ],
+              "reply_face": 42,
+              "received": 10,
+              "reply_sign": 1,
+              "returned": 18,
+              "return_sign": 1
+            },
+            {
+              "seam": 824,
+              "owners": [
+                605,
+                607
+              ],
+              "reply_face": 42,
+              "received": 10,
+              "reply_sign": 1,
+              "returned": 18,
+              "return_sign": 1
+            },
+            {
+              "seam": 825,
+              "owners": [
+                606,
+                607
+              ],
+              "reply_face": 214,
+              "received": 10,
+              "reply_sign": -1,
+              "returned": 21,
+              "return_sign": -1
+            },
+            {
+              "seam": 851,
+              "owners": [
+                625,
+                627
+              ],
+              "reply_face": 223,
+              "received": 10,
+              "reply_sign": -1,
+              "returned": 23,
+              "return_sign": -1
+            },
+            {
+              "seam": 852,
+              "owners": [
+                626,
+                627
+              ],
+              "reply_face": 208,
+              "received": 12,
+              "reply_sign": 1,
+              "returned": 24,
+              "return_sign": 1
+            },
+            {
+              "seam": 1350,
+              "owners": [
+                996,
+                999
+              ],
+              "reply_face": 348,
+              "received": 14,
+              "reply_sign": -1,
+              "returned": 30,
+              "return_sign": 1
+            },
+            {
+              "seam": 1354,
+              "owners": [
+                998,
+                999
+              ],
+              "reply_face": 143,
+              "received": 19,
+              "reply_sign": -1,
+              "returned": 33,
+              "return_sign": 1
+            },
+            {
+              "seam": 1355,
+              "owners": [
+                998,
+                1004
+              ],
+              "reply_face": 350,
+              "received": 12,
+              "reply_sign": -1,
+              "returned": 27,
+              "return_sign": 1
+            },
+            {
+              "seam": 1358,
+              "owners": [
+                1001,
+                1006
+              ],
+              "reply_face": 121,
+              "received": 13,
+              "reply_sign": 1,
+              "returned": 28,
+              "return_sign": -1
+            },
+            {
+              "seam": 1363,
+              "owners": [
+                1004,
+                1007
+              ],
+              "reply_face": 350,
+              "received": 13,
+              "reply_sign": -1,
+              "returned": 28,
+              "return_sign": 1
+            },
+            {
+              "seam": 1365,
+              "owners": [
+                1006,
+                1007
+              ],
+              "reply_face": 139,
+              "received": 12,
+              "reply_sign": 1,
+              "returned": 24,
+              "return_sign": -1
+            },
+            {
+              "seam": 1421,
+              "owners": [
+                1060,
+                1080
+              ],
+              "reply_face": 166,
+              "received": 13,
+              "reply_sign": -1,
+              "returned": 27,
+              "return_sign": 1
+            },
+            {
+              "seam": 1422,
+              "owners": [
+                1061,
+                1069
+              ],
+              "reply_face": 358,
+              "received": 10,
+              "reply_sign": -1,
+              "returned": 23,
+              "return_sign": 1
+            },
+            {
+              "seam": 1424,
+              "owners": [
+                1061,
+                1082
+              ],
+              "reply_face": 167,
+              "received": 15,
+              "reply_sign": 1,
+              "returned": 27,
+              "return_sign": -1
+            },
+            {
+              "seam": 1426,
+              "owners": [
+                1064,
+                1067
+              ],
+              "reply_face": 148,
+              "received": 12,
+              "reply_sign": 1,
+              "returned": 24,
+              "return_sign": -1
+            },
+            {
+              "seam": 1431,
+              "owners": [
+                1066,
+                1067
+              ],
+              "reply_face": 359,
+              "received": 12,
+              "reply_sign": -1,
+              "returned": 26,
+              "return_sign": 1
+            },
+            {
+              "seam": 1432,
+              "owners": [
+                1066,
+                1069
+              ],
+              "reply_face": 360,
+              "received": 13,
+              "reply_sign": 1,
+              "returned": 25,
+              "return_sign": -1
+            },
+            {
+              "seam": 1446,
+              "owners": [
+                1080,
+                1083
+              ],
+              "reply_face": 355,
+              "received": 13,
+              "reply_sign": -1,
+              "returned": 29,
+              "return_sign": 1
+            },
+            {
+              "seam": 1449,
+              "owners": [
+                1082,
+                1083
+              ],
+              "reply_face": 167,
+              "received": 13,
+              "reply_sign": 1,
+              "returned": 25,
+              "return_sign": -1
+            },
+            {
+              "seam": 1489,
+              "owners": [
+                1120,
+                1123
+              ],
+              "reply_face": 185,
+              "received": 13,
+              "reply_sign": -1,
+              "returned": 25,
+              "return_sign": 1
+            },
+            {
+              "seam": 1491,
+              "owners": [
+                1122,
+                1123
+              ],
+              "reply_face": 168,
+              "received": 13,
+              "reply_sign": 1,
+              "returned": 25,
+              "return_sign": -1
+            },
+            {
+              "seam": 1563,
+              "owners": [
+                1185,
+                1196
+              ],
+              "reply_face": 62,
+              "received": 9,
+              "reply_sign": 1,
+              "returned": 17,
+              "return_sign": 1
+            },
+            {
+              "seam": 1564,
+              "owners": [
+                1185,
+                1187
+              ],
+              "reply_face": 194,
+              "received": 9,
+              "reply_sign": -1,
+              "returned": 20,
+              "return_sign": -1
+            },
+            {
+              "seam": 1565,
+              "owners": [
+                1186,
+                1187
+              ],
+              "reply_face": 62,
+              "received": 9,
+              "reply_sign": 1,
+              "returned": 17,
+              "return_sign": 1
+            },
+            {
+              "seam": 1566,
+              "owners": [
+                1186,
+                1198
+              ],
+              "reply_face": 194,
+              "received": 9,
+              "reply_sign": -1,
+              "returned": 20,
+              "return_sign": -1
+            },
+            {
+              "seam": 1573,
+              "owners": [
+                1190,
+                1196
+              ],
+              "reply_face": 381,
+              "received": 9,
+              "reply_sign": -1,
+              "returned": 22,
+              "return_sign": -1
+            },
+            {
+              "seam": 1576,
+              "owners": [
+                1193,
+                1198
+              ],
+              "reply_face": 62,
+              "received": 9,
+              "reply_sign": 1,
+              "returned": 17,
+              "return_sign": 1
+            }
+          ]
+        },
+        {
+          "floor": 0.01,
+          "detected_out": 96,
+          "detected_both": 96,
+          "min_median_max_ticks": [
+            23,
+            40.0,
+            71
+          ],
+          "two_way_replay": {
+            "seam": 654,
+            "owners": [
+              477,
+              479
+            ],
+            "arms": [
+              {
+                "launch_sign": 1,
+                "wait": 0,
+                "remote_record": 21,
+                "home_record": 40,
+                "home_difference": -0.0100922098
+              },
+              {
+                "launch_sign": -1,
+                "wait": 0,
+                "remote_record": 21,
+                "home_record": 40,
+                "home_difference": 0.0100922098
+              },
+              {
+                "launch_sign": 1,
+                "wait": 3,
+                "remote_record": 21,
+                "home_record": 43,
+                "home_difference": -0.0100922098
+              }
+            ]
+          },
+          "stations": [
+            {
+              "seam": 201,
+              "owners": [
+                144,
+                592
+              ],
+              "reply_face": 42,
+              "received": 17,
+              "reply_sign": -1,
+              "returned": 27,
+              "return_sign": -1
+            },
+            {
+              "seam": 202,
+              "owners": [
+                144,
+                147
+              ],
+              "reply_face": 57,
+              "received": 17,
+              "reply_sign": 1,
+              "returned": 35,
+              "return_sign": -1
+            },
+            {
+              "seam": 204,
+              "owners": [
+                145,
+                147
+              ],
+              "reply_face": 42,
+              "received": 17,
+              "reply_sign": -1,
+              "returned": 27,
+              "return_sign": -1
+            },
+            {
+              "seam": 205,
+              "owners": [
+                145,
+                594
+              ],
+              "reply_face": 57,
+              "received": 17,
+              "reply_sign": 1,
+              "returned": 35,
+              "return_sign": -1
+            },
+            {
+              "seam": 429,
+              "owners": [
+                320,
+                323
+              ],
+              "reply_face": 43,
+              "received": 18,
+              "reply_sign": -1,
+              "returned": 36,
+              "return_sign": 1
+            },
+            {
+              "seam": 430,
+              "owners": [
+                320,
+                1248
+              ],
+              "reply_face": 111,
+              "received": 14,
+              "reply_sign": -1,
+              "returned": 34,
+              "return_sign": 1
+            },
+            {
+              "seam": 431,
+              "owners": [
+                321,
+                332
+              ],
+              "reply_face": 45,
+              "received": 13,
+              "reply_sign": 1,
+              "returned": 27,
+              "return_sign": 1
+            },
+            {
+              "seam": 432,
+              "owners": [
+                321,
+                323
+              ],
+              "reply_face": 112,
+              "received": 14,
+              "reply_sign": -1,
+              "returned": 31,
+              "return_sign": -1
+            },
+            {
+              "seam": 438,
+              "owners": [
+                325,
+                327
+              ],
+              "reply_face": 115,
+              "received": 21,
+              "reply_sign": 1,
+              "returned": 42,
+              "return_sign": -1
+            },
+            {
+              "seam": 439,
+              "owners": [
+                325,
+                370
+              ],
+              "reply_face": 113,
+              "received": 15,
+              "reply_sign": 1,
+              "returned": 36,
+              "return_sign": -1
+            },
+            {
+              "seam": 440,
+              "owners": [
+                326,
+                327
+              ],
+              "reply_face": 45,
+              "received": 14,
+              "reply_sign": 1,
+              "returned": 28,
+              "return_sign": 1
+            },
+            {
+              "seam": 441,
+              "owners": [
+                326,
+                332
+              ],
+              "reply_face": 115,
+              "received": 14,
+              "reply_sign": -1,
+              "returned": 35,
+              "return_sign": 1
+            },
+            {
+              "seam": 467,
+              "owners": [
+                342,
+                1001
+              ],
+              "reply_face": 121,
+              "received": 22,
+              "reply_sign": -1,
+              "returned": 48,
+              "return_sign": 1
+            },
+            {
+              "seam": 468,
+              "owners": [
+                342,
+                348
+              ],
+              "reply_face": 125,
+              "received": 22,
+              "reply_sign": 1,
+              "returned": 48,
+              "return_sign": -1
+            },
+            {
+              "seam": 473,
+              "owners": [
+                346,
+                369
+              ],
+              "reply_face": 126,
+              "received": 15,
+              "reply_sign": -1,
+              "returned": 38,
+              "return_sign": 1
+            },
+            {
+              "seam": 475,
+              "owners": [
+                346,
+                349
+              ],
+              "reply_face": 128,
+              "received": 18,
+              "reply_sign": -1,
+              "returned": 46,
+              "return_sign": -1
+            },
+            {
+              "seam": 476,
+              "owners": [
+                348,
+                351
+              ],
+              "reply_face": 125,
+              "received": 19,
+              "reply_sign": 1,
+              "returned": 45,
+              "return_sign": -1
+            },
+            {
+              "seam": 477,
+              "owners": [
+                349,
+                351
+              ],
+              "reply_face": 128,
+              "received": 14,
+              "reply_sign": 1,
+              "returned": 42,
+              "return_sign": 1
+            },
+            {
+              "seam": 508,
+              "owners": [
+                369,
+                371
+              ],
+              "reply_face": 138,
+              "received": 15,
+              "reply_sign": -1,
+              "returned": 38,
+              "return_sign": 1
+            },
+            {
+              "seam": 509,
+              "owners": [
+                370,
+                371
+              ],
+              "reply_face": 113,
+              "received": 16,
+              "reply_sign": 1,
+              "returned": 37,
+              "return_sign": -1
+            },
+            {
+              "seam": 533,
+              "owners": [
+                392,
+                996
+              ],
+              "reply_face": 142,
+              "received": 23,
+              "reply_sign": 1,
+              "returned": 52,
+              "return_sign": -1
+            },
+            {
+              "seam": 535,
+              "owners": [
+                392,
+                440
+              ],
+              "reply_face": 144,
+              "received": 22,
+              "reply_sign": -1,
+              "returned": 64,
+              "return_sign": -1
+            },
+            {
+              "seam": 548,
+              "owners": [
+                404,
+                436
+              ],
+              "reply_face": 146,
+              "received": 21,
+              "reply_sign": 1,
+              "returned": 49,
+              "return_sign": -1
+            },
+            {
+              "seam": 550,
+              "owners": [
+                404,
+                1064
+              ],
+              "reply_face": 148,
+              "received": 22,
+              "reply_sign": -1,
+              "returned": 43,
+              "return_sign": -1
+            },
+            {
+              "seam": 596,
+              "owners": [
+                436,
+                439
+              ],
+              "reply_face": 159,
+              "received": 21,
+              "reply_sign": 1,
+              "returned": 45,
+              "return_sign": 1
+            },
+            {
+              "seam": 597,
+              "owners": [
+                437,
+                445
+              ],
+              "reply_face": 156,
+              "received": 21,
+              "reply_sign": 1,
+              "returned": 71,
+              "return_sign": -1
+            },
+            {
+              "seam": 598,
+              "owners": [
+                437,
+                439
+              ],
+              "reply_face": 160,
+              "received": 21,
+              "reply_sign": -1,
+              "returned": 54,
+              "return_sign": 1
+            },
+            {
+              "seam": 601,
+              "owners": [
+                440,
+                443
+              ],
+              "reply_face": 144,
+              "received": 23,
+              "reply_sign": -1,
+              "returned": 65,
+              "return_sign": -1
+            },
+            {
+              "seam": 604,
+              "owners": [
+                442,
+                443
+              ],
+              "reply_face": 155,
+              "received": 21,
+              "reply_sign": 1,
+              "returned": 54,
+              "return_sign": 1
+            },
+            {
+              "seam": 605,
+              "owners": [
+                442,
+                445
+              ],
+              "reply_face": 161,
+              "received": 22,
+              "reply_sign": -1,
+              "returned": 69,
+              "return_sign": 1
+            },
+            {
+              "seam": 622,
+              "owners": [
+                456,
+                1060
+              ],
+              "reply_face": 166,
+              "received": 22,
+              "reply_sign": 1,
+              "returned": 44,
+              "return_sign": 1
+            },
+            {
+              "seam": 624,
+              "owners": [
+                456,
+                504
+              ],
+              "reply_face": 164,
+              "received": 21,
+              "reply_sign": -1,
+              "returned": 35,
+              "return_sign": 1
+            },
+            {
+              "seam": 634,
+              "owners": [
+                465,
+                476
+              ],
+              "reply_face": 169,
+              "received": 20,
+              "reply_sign": 1,
+              "returned": 41,
+              "return_sign": 1
+            },
+            {
+              "seam": 636,
+              "owners": [
+                465,
+                1122
+              ],
+              "reply_face": 168,
+              "received": 21,
+              "reply_sign": -1,
+              "returned": 40,
+              "return_sign": -1
+            },
+            {
+              "seam": 650,
+              "owners": [
+                474,
+                497
+              ],
+              "reply_face": 173,
+              "received": 21,
+              "reply_sign": 1,
+              "returned": 41,
+              "return_sign": 1
+            },
+            {
+              "seam": 652,
+              "owners": [
+                474,
+                477
+              ],
+              "reply_face": 175,
+              "received": 21,
+              "reply_sign": -1,
+              "returned": 40,
+              "return_sign": -1
+            },
+            {
+              "seam": 653,
+              "owners": [
+                476,
+                479
+              ],
+              "reply_face": 173,
+              "received": 21,
+              "reply_sign": 1,
+              "returned": 41,
+              "return_sign": 1
+            },
+            {
+              "seam": 654,
+              "owners": [
+                477,
+                479
+              ],
+              "reply_face": 175,
+              "received": 21,
+              "reply_sign": -1,
+              "returned": 40,
+              "return_sign": -1
+            },
+            {
+              "seam": 683,
+              "owners": [
+                497,
+                508
+              ],
+              "reply_face": 173,
+              "received": 20,
+              "reply_sign": 1,
+              "returned": 40,
+              "return_sign": 1
+            },
+            {
+              "seam": 690,
+              "owners": [
+                504,
+                507
+              ],
+              "reply_face": 164,
+              "received": 22,
+              "reply_sign": -1,
+              "returned": 36,
+              "return_sign": 1
+            },
+            {
+              "seam": 693,
+              "owners": [
+                506,
+                507
+              ],
+              "reply_face": 180,
+              "received": 20,
+              "reply_sign": 1,
+              "returned": 68,
+              "return_sign": 1
+            },
+            {
+              "seam": 694,
+              "owners": [
+                506,
+                509
+              ],
+              "reply_face": 100,
+              "received": 21,
+              "reply_sign": -1,
+              "returned": 34,
+              "return_sign": 1
+            },
+            {
+              "seam": 695,
+              "owners": [
+                508,
+                511
+              ],
+              "reply_face": 171,
+              "received": 16,
+              "reply_sign": -1,
+              "returned": 33,
+              "return_sign": 1
+            },
+            {
+              "seam": 696,
+              "owners": [
+                509,
+                511
+              ],
+              "reply_face": 100,
+              "received": 16,
+              "reply_sign": 1,
+              "returned": 29,
+              "return_sign": -1
+            },
+            {
+              "seam": 697,
+              "owners": [
+                512,
+                515
+              ],
+              "reply_face": 86,
+              "received": 15,
+              "reply_sign": 1,
+              "returned": 32,
+              "return_sign": 1
+            },
+            {
+              "seam": 698,
+              "owners": [
+                512,
+                1120
+              ],
+              "reply_face": 185,
+              "received": 20,
+              "reply_sign": 1,
+              "returned": 39,
+              "return_sign": 1
+            },
+            {
+              "seam": 699,
+              "owners": [
+                513,
+                524
+              ],
+              "reply_face": 89,
+              "received": 13,
+              "reply_sign": 1,
+              "returned": 28,
+              "return_sign": 1
+            },
+            {
+              "seam": 700,
+              "owners": [
+                513,
+                515
+              ],
+              "reply_face": 186,
+              "received": 15,
+              "reply_sign": -1,
+              "returned": 33,
+              "return_sign": -1
+            },
+            {
+              "seam": 714,
+              "owners": [
+                522,
+                569
+              ],
+              "reply_face": 80,
+              "received": 15,
+              "reply_sign": 1,
+              "returned": 25,
+              "return_sign": -1
+            },
+            {
+              "seam": 716,
+              "owners": [
+                522,
+                525
+              ],
+              "reply_face": 190,
+              "received": 19,
+              "reply_sign": 1,
+              "returned": 53,
+              "return_sign": 1
+            },
+            {
+              "seam": 717,
+              "owners": [
+                524,
+                527
+              ],
+              "reply_face": 187,
+              "received": 14,
+              "reply_sign": 1,
+              "returned": 30,
+              "return_sign": 1
+            },
+            {
+              "seam": 718,
+              "owners": [
+                525,
+                527
+              ],
+              "reply_face": 190,
+              "received": 18,
+              "reply_sign": 1,
+              "returned": 52,
+              "return_sign": 1
+            },
+            {
+              "seam": 730,
+              "owners": [
+                533,
+                535
+              ],
+              "reply_face": 191,
+              "received": 20,
+              "reply_sign": -1,
+              "returned": 41,
+              "return_sign": 1
+            },
+            {
+              "seam": 731,
+              "owners": [
+                533,
+                566
+              ],
+              "reply_face": 193,
+              "received": 19,
+              "reply_sign": 1,
+              "returned": 42,
+              "return_sign": -1
+            },
+            {
+              "seam": 732,
+              "owners": [
+                534,
+                1193
+              ],
+              "reply_face": 62,
+              "received": 17,
+              "reply_sign": -1,
+              "returned": 27,
+              "return_sign": -1
+            },
+            {
+              "seam": 733,
+              "owners": [
+                534,
+                535
+              ],
+              "reply_face": 194,
+              "received": 21,
+              "reply_sign": 1,
+              "returned": 40,
+              "return_sign": -1
+            },
+            {
+              "seam": 775,
+              "owners": [
+                566,
+                572
+              ],
+              "reply_face": 205,
+              "received": 19,
+              "reply_sign": 1,
+              "returned": 42,
+              "return_sign": -1
+            },
+            {
+              "seam": 777,
+              "owners": [
+                569,
+                574
+              ],
+              "reply_face": 80,
+              "received": 19,
+              "reply_sign": -1,
+              "returned": 29,
+              "return_sign": 1
+            },
+            {
+              "seam": 781,
+              "owners": [
+                572,
+                575
+              ],
+              "reply_face": 205,
+              "received": 19,
+              "reply_sign": 1,
+              "returned": 42,
+              "return_sign": -1
+            },
+            {
+              "seam": 783,
+              "owners": [
+                574,
+                575
+              ],
+              "reply_face": 80,
+              "received": 19,
+              "reply_sign": -1,
+              "returned": 29,
+              "return_sign": 1
+            },
+            {
+              "seam": 791,
+              "owners": [
+                581,
+                589
+              ],
+              "reply_face": 209,
+              "received": 19,
+              "reply_sign": 1,
+              "returned": 40,
+              "return_sign": -1
+            },
+            {
+              "seam": 793,
+              "owners": [
+                581,
+                626
+              ],
+              "reply_face": 208,
+              "received": 19,
+              "reply_sign": -1,
+              "returned": 38,
+              "return_sign": 1
+            },
+            {
+              "seam": 799,
+              "owners": [
+                585,
+                590
+              ],
+              "reply_face": 62,
+              "received": 17,
+              "reply_sign": -1,
+              "returned": 27,
+              "return_sign": -1
+            },
+            {
+              "seam": 800,
+              "owners": [
+                585,
+                1190
+              ],
+              "reply_face": 211,
+              "received": 17,
+              "reply_sign": 1,
+              "returned": 38,
+              "return_sign": -1
+            },
+            {
+              "seam": 804,
+              "owners": [
+                589,
+                591
+              ],
+              "reply_face": 211,
+              "received": 20,
+              "reply_sign": 1,
+              "returned": 41,
+              "return_sign": -1
+            },
+            {
+              "seam": 805,
+              "owners": [
+                590,
+                591
+              ],
+              "reply_face": 207,
+              "received": 20,
+              "reply_sign": -1,
+              "returned": 35,
+              "return_sign": -1
+            },
+            {
+              "seam": 806,
+              "owners": [
+                592,
+                1248
+              ],
+              "reply_face": 42,
+              "received": 14,
+              "reply_sign": 1,
+              "returned": 24,
+              "return_sign": 1
+            },
+            {
+              "seam": 811,
+              "owners": [
+                594,
+                606
+              ],
+              "reply_face": 214,
+              "received": 13,
+              "reply_sign": -1,
+              "returned": 27,
+              "return_sign": -1
+            },
+            {
+              "seam": 822,
+              "owners": [
+                602,
+                625
+              ],
+              "reply_face": 216,
+              "received": 18,
+              "reply_sign": 1,
+              "returned": 38,
+              "return_sign": -1
+            },
+            {
+              "seam": 823,
+              "owners": [
+                602,
+                605
+              ],
+              "reply_face": 42,
+              "received": 18,
+              "reply_sign": -1,
+              "returned": 28,
+              "return_sign": -1
+            },
+            {
+              "seam": 824,
+              "owners": [
+                605,
+                607
+              ],
+              "reply_face": 42,
+              "received": 13,
+              "reply_sign": 1,
+              "returned": 23,
+              "return_sign": 1
+            },
+            {
+              "seam": 825,
+              "owners": [
+                606,
+                607
+              ],
+              "reply_face": 214,
+              "received": 13,
+              "reply_sign": -1,
+              "returned": 27,
+              "return_sign": -1
+            },
+            {
+              "seam": 851,
+              "owners": [
+                625,
+                627
+              ],
+              "reply_face": 223,
+              "received": 14,
+              "reply_sign": -1,
+              "returned": 34,
+              "return_sign": 1
+            },
+            {
+              "seam": 852,
+              "owners": [
+                626,
+                627
+              ],
+              "reply_face": 208,
+              "received": 19,
+              "reply_sign": -1,
+              "returned": 38,
+              "return_sign": 1
+            },
+            {
+              "seam": 1350,
+              "owners": [
+                996,
+                999
+              ],
+              "reply_face": 348,
+              "received": 23,
+              "reply_sign": 1,
+              "returned": 52,
+              "return_sign": -1
+            },
+            {
+              "seam": 1354,
+              "owners": [
+                998,
+                999
+              ],
+              "reply_face": 143,
+              "received": 38,
+              "reply_sign": -1,
+              "returned": 65,
+              "return_sign": 1
+            },
+            {
+              "seam": 1355,
+              "owners": [
+                998,
+                1004
+              ],
+              "reply_face": 350,
+              "received": 20,
+              "reply_sign": 1,
+              "returned": 47,
+              "return_sign": -1
+            },
+            {
+              "seam": 1358,
+              "owners": [
+                1001,
+                1006
+              ],
+              "reply_face": 121,
+              "received": 22,
+              "reply_sign": -1,
+              "returned": 48,
+              "return_sign": 1
+            },
+            {
+              "seam": 1363,
+              "owners": [
+                1004,
+                1007
+              ],
+              "reply_face": 350,
+              "received": 17,
+              "reply_sign": -1,
+              "returned": 44,
+              "return_sign": 1
+            },
+            {
+              "seam": 1365,
+              "owners": [
+                1006,
+                1007
+              ],
+              "reply_face": 139,
+              "received": 16,
+              "reply_sign": 1,
+              "returned": 35,
+              "return_sign": 1
+            },
+            {
+              "seam": 1421,
+              "owners": [
+                1060,
+                1080
+              ],
+              "reply_face": 166,
+              "received": 22,
+              "reply_sign": 1,
+              "returned": 44,
+              "return_sign": 1
+            },
+            {
+              "seam": 1422,
+              "owners": [
+                1061,
+                1069
+              ],
+              "reply_face": 358,
+              "received": 19,
+              "reply_sign": 1,
+              "returned": 41,
+              "return_sign": 1
+            },
+            {
+              "seam": 1424,
+              "owners": [
+                1061,
+                1082
+              ],
+              "reply_face": 167,
+              "received": 42,
+              "reply_sign": -1,
+              "returned": 62,
+              "return_sign": -1
+            },
+            {
+              "seam": 1426,
+              "owners": [
+                1064,
+                1067
+              ],
+              "reply_face": 148,
+              "received": 21,
+              "reply_sign": -1,
+              "returned": 42,
+              "return_sign": -1
+            },
+            {
+              "seam": 1431,
+              "owners": [
+                1066,
+                1067
+              ],
+              "reply_face": 359,
+              "received": 21,
+              "reply_sign": 1,
+              "returned": 43,
+              "return_sign": 1
+            },
+            {
+              "seam": 1432,
+              "owners": [
+                1066,
+                1069
+              ],
+              "reply_face": 360,
+              "received": 21,
+              "reply_sign": -1,
+              "returned": 41,
+              "return_sign": -1
+            },
+            {
+              "seam": 1446,
+              "owners": [
+                1080,
+                1083
+              ],
+              "reply_face": 355,
+              "received": 22,
+              "reply_sign": 1,
+              "returned": 46,
+              "return_sign": 1
+            },
+            {
+              "seam": 1449,
+              "owners": [
+                1082,
+                1083
+              ],
+              "reply_face": 167,
+              "received": 22,
+              "reply_sign": -1,
+              "returned": 42,
+              "return_sign": -1
+            },
+            {
+              "seam": 1489,
+              "owners": [
+                1120,
+                1123
+              ],
+              "reply_face": 185,
+              "received": 27,
+              "reply_sign": 1,
+              "returned": 46,
+              "return_sign": 1
+            },
+            {
+              "seam": 1491,
+              "owners": [
+                1122,
+                1123
+              ],
+              "reply_face": 168,
+              "received": 22,
+              "reply_sign": -1,
+              "returned": 41,
+              "return_sign": -1
+            },
+            {
+              "seam": 1563,
+              "owners": [
+                1185,
+                1196
+              ],
+              "reply_face": 62,
+              "received": 17,
+              "reply_sign": -1,
+              "returned": 27,
+              "return_sign": -1
+            },
+            {
+              "seam": 1564,
+              "owners": [
+                1185,
+                1187
+              ],
+              "reply_face": 194,
+              "received": 17,
+              "reply_sign": 1,
+              "returned": 36,
+              "return_sign": -1
+            },
+            {
+              "seam": 1565,
+              "owners": [
+                1186,
+                1187
+              ],
+              "reply_face": 62,
+              "received": 17,
+              "reply_sign": -1,
+              "returned": 27,
+              "return_sign": -1
+            },
+            {
+              "seam": 1566,
+              "owners": [
+                1186,
+                1198
+              ],
+              "reply_face": 194,
+              "received": 17,
+              "reply_sign": 1,
+              "returned": 36,
+              "return_sign": -1
+            },
+            {
+              "seam": 1573,
+              "owners": [
+                1190,
+                1196
+              ],
+              "reply_face": 381,
+              "received": 17,
+              "reply_sign": 1,
+              "returned": 51,
+              "return_sign": -1
+            },
+            {
+              "seam": 1576,
+              "owners": [
+                1193,
+                1198
+              ],
+              "reply_face": 62,
+              "received": 17,
+              "reply_sign": -1,
+              "returned": 27,
+              "return_sign": -1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_sky_share": 0.5,
+      "area_sixths": 1974,
+      "total_area_sixths": 3840,
+      "actual_area_share": 0.5140625,
+      "rim_seams": 104,
+      "cap_templates": {
+        "static_patch_ticks": 22.89901,
+        "flat_radial_ticks": 18.213965
+      },
+      "complement_templates": {
+        "static_patch_ticks": 21.888352,
+        "flat_radial_ticks": 17.708702
+      },
+      "common_source_seam_at_t0": 1.0,
+      "cases": [
+        {
+          "floor": 0.001,
+          "detected_out": 104,
+          "detected_both": 104,
+          "min_median_max_ticks": [
+            20,
+            30.5,
+            40
+          ],
+          "two_way_replay": {
+            "seam": 491,
+            "owners": [
+              357,
+              365
+            ],
+            "arms": [
+              {
+                "launch_sign": 1,
+                "wait": 0,
+                "remote_record": 15,
+                "home_record": 31,
+                "home_difference": 0.001553661
+              },
+              {
+                "launch_sign": -1,
+                "wait": 0,
+                "remote_record": 15,
+                "home_record": 31,
+                "home_difference": -0.001553661
+              },
+              {
+                "launch_sign": 1,
+                "wait": 3,
+                "remote_record": 15,
+                "home_record": 34,
+                "home_difference": 0.001553661
+              }
+            ]
+          },
+          "stations": [
+            {
+              "seam": 443,
+              "owners": [
+                328,
+                331
+              ],
+              "reply_face": 117,
+              "received": 20,
+              "reply_sign": -1,
+              "returned": 35,
+              "return_sign": -1
+            },
+            {
+              "seam": 444,
+              "owners": [
+                328,
+                376
+              ],
+              "reply_face": 118,
+              "received": 17,
+              "reply_sign": 1,
+              "returned": 35,
+              "return_sign": 1
+            },
+            {
+              "seam": 446,
+              "owners": [
+                329,
+                331
+              ],
+              "reply_face": 119,
+              "received": 15,
+              "reply_sign": 1,
+              "returned": 30,
+              "return_sign": 1
+            },
+            {
+              "seam": 447,
+              "owners": [
+                329,
+                1254
+              ],
+              "reply_face": 117,
+              "received": 13,
+              "reply_sign": -1,
+              "returned": 28,
+              "return_sign": -1
+            },
+            {
+              "seam": 491,
+              "owners": [
+                357,
+                365
+              ],
+              "reply_face": 114,
+              "received": 15,
+              "reply_sign": 1,
+              "returned": 31,
+              "return_sign": 1
+            },
+            {
+              "seam": 493,
+              "owners": [
+                357,
+                378
+              ],
+              "reply_face": 135,
+              "received": 15,
+              "reply_sign": -1,
+              "returned": 34,
+              "return_sign": -1
+            },
+            {
+              "seam": 496,
+              "owners": [
+                360,
+                980
+              ],
+              "reply_face": 123,
+              "received": 17,
+              "reply_sign": 1,
+              "returned": 38,
+              "return_sign": 1
+            },
+            {
+              "seam": 497,
+              "owners": [
+                360,
+                372
+              ],
+              "reply_face": 137,
+              "received": 17,
+              "reply_sign": -1,
+              "returned": 37,
+              "return_sign": -1
+            },
+            {
+              "seam": 501,
+              "owners": [
+                362,
+                373
+              ],
+              "reply_face": 114,
+              "received": 15,
+              "reply_sign": 1,
+              "returned": 31,
+              "return_sign": 1
+            },
+            {
+              "seam": 503,
+              "owners": [
+                362,
+                365
+              ],
+              "reply_face": 136,
+              "received": 15,
+              "reply_sign": -1,
+              "returned": 35,
+              "return_sign": -1
+            },
+            {
+              "seam": 511,
+              "owners": [
+                372,
+                375
+              ],
+              "reply_face": 137,
+              "received": 15,
+              "reply_sign": -1,
+              "returned": 35,
+              "return_sign": -1
+            },
+            {
+              "seam": 513,
+              "owners": [
+                373,
+                375
+              ],
+              "reply_face": 114,
+              "received": 15,
+              "reply_sign": 1,
+              "returned": 31,
+              "return_sign": 1
+            },
+            {
+              "seam": 516,
+              "owners": [
+                376,
+                379
+              ],
+              "reply_face": 118,
+              "received": 17,
+              "reply_sign": 1,
+              "returned": 35,
+              "return_sign": 1
+            },
+            {
+              "seam": 518,
+              "owners": [
+                378,
+                379
+              ],
+              "reply_face": 135,
+              "received": 15,
+              "reply_sign": -1,
+              "returned": 34,
+              "return_sign": -1
+            },
+            {
+              "seam": 573,
+              "owners": [
+                420,
+                423
+              ],
+              "reply_face": 155,
+              "received": 14,
+              "reply_sign": 1,
+              "returned": 29,
+              "return_sign": -1
+            },
+            {
+              "seam": 574,
+              "owners": [
+                420,
+                968
+              ],
+              "reply_face": 150,
+              "received": 15,
+              "reply_sign": -1,
+              "returned": 31,
+              "return_sign": 1
+            },
+            {
+              "seam": 579,
+              "owners": [
+                422,
+                423
+              ],
+              "reply_face": 150,
+              "received": 16,
+              "reply_sign": -1,
+              "returned": 32,
+              "return_sign": 1
+            },
+            {
+              "seam": 580,
+              "owners": [
+                422,
+                428
+              ],
+              "reply_face": 157,
+              "received": 16,
+              "reply_sign": 1,
+              "returned": 33,
+              "return_sign": -1
+            },
+            {
+              "seam": 584,
+              "owners": [
+                425,
+                430
+              ],
+              "reply_face": 154,
+              "received": 14,
+              "reply_sign": -1,
+              "returned": 32,
+              "return_sign": 1
+            },
+            {
+              "seam": 586,
+              "owners": [
+                425,
+                1046
+              ],
+              "reply_face": 158,
+              "received": 16,
+              "reply_sign": 1,
+              "returned": 32,
+              "return_sign": -1
+            },
+            {
+              "seam": 589,
+              "owners": [
+                428,
+                431
+              ],
+              "reply_face": 157,
+              "received": 17,
+              "reply_sign": 1,
+              "returned": 34,
+              "return_sign": -1
+            },
+            {
+              "seam": 591,
+              "owners": [
+                430,
+                431
+              ],
+              "reply_face": 153,
+              "received": 14,
+              "reply_sign": -1,
+              "returned": 32,
+              "return_sign": 1
+            },
+            {
+              "seam": 639,
+              "owners": [
+                468,
+                471
+              ],
+              "reply_face": 171,
+              "received": 18,
+              "reply_sign": -1,
+              "returned": 31,
+              "return_sign": 1
+            },
+            {
+              "seam": 640,
+              "owners": [
+                468,
+                1128
+              ],
+              "reply_face": 172,
+              "received": 18,
+              "reply_sign": 1,
+              "returned": 33,
+              "return_sign": -1
+            },
+            {
+              "seam": 641,
+              "owners": [
+                469,
+                471
+              ],
+              "reply_face": 173,
+              "received": 14,
+              "reply_sign": 1,
+              "returned": 27,
+              "return_sign": -1
+            },
+            {
+              "seam": 642,
+              "owners": [
+                469,
+                502
+              ],
+              "reply_face": 171,
+              "received": 14,
+              "reply_sign": -1,
+              "returned": 27,
+              "return_sign": 1
+            },
+            {
+              "seam": 664,
+              "owners": [
+                484,
+                487
+              ],
+              "reply_face": 180,
+              "received": 14,
+              "reply_sign": 1,
+              "returned": 28,
+              "return_sign": -1
+            },
+            {
+              "seam": 665,
+              "owners": [
+                484,
+                1032
+              ],
+              "reply_face": 181,
+              "received": 14,
+              "reply_sign": -1,
+              "returned": 30,
+              "return_sign": 1
+            },
+            {
+              "seam": 666,
+              "owners": [
+                485,
+                493
+              ],
+              "reply_face": 182,
+              "received": 15,
+              "reply_sign": 1,
+              "returned": 30,
+              "return_sign": -1
+            },
+            {
+              "seam": 667,
+              "owners": [
+                485,
+                487
+              ],
+              "reply_face": 183,
+              "received": 14,
+              "reply_sign": -1,
+              "returned": 31,
+              "return_sign": 1
+            },
+            {
+              "seam": 677,
+              "owners": [
+                490,
+                501
+              ],
+              "reply_face": 182,
+              "received": 14,
+              "reply_sign": 1,
+              "returned": 29,
+              "return_sign": -1
+            },
+            {
+              "seam": 679,
+              "owners": [
+                490,
+                493
+              ],
+              "reply_face": 178,
+              "received": 14,
+              "reply_sign": -1,
+              "returned": 30,
+              "return_sign": 1
+            },
+            {
+              "seam": 687,
+              "owners": [
+                501,
+                509
+              ],
+              "reply_face": 182,
+              "received": 15,
+              "reply_sign": 1,
+              "returned": 30,
+              "return_sign": -1
+            },
+            {
+              "seam": 689,
+              "owners": [
+                502,
+                508
+              ],
+              "reply_face": 171,
+              "received": 14,
+              "reply_sign": -1,
+              "returned": 27,
+              "return_sign": 1
+            },
+            {
+              "seam": 695,
+              "owners": [
+                508,
+                511
+              ],
+              "reply_face": 171,
+              "received": 11,
+              "reply_sign": -1,
+              "returned": 24,
+              "return_sign": 1
+            },
+            {
+              "seam": 696,
+              "owners": [
+                509,
+                511
+              ],
+              "reply_face": 100,
+              "received": 11,
+              "reply_sign": 1,
+              "returned": 20,
+              "return_sign": -1
+            },
+            {
+              "seam": 751,
+              "owners": [
+                548,
+                551
+              ],
+              "reply_face": 201,
+              "received": 15,
+              "reply_sign": 1,
+              "returned": 29,
+              "return_sign": -1
+            },
+            {
+              "seam": 752,
+              "owners": [
+                548,
+                1096
+              ],
+              "reply_face": 202,
+              "received": 16,
+              "reply_sign": -1,
+              "returned": 32,
+              "return_sign": 1
+            },
+            {
+              "seam": 753,
+              "owners": [
+                549,
+                557
+              ],
+              "reply_face": 203,
+              "received": 15,
+              "reply_sign": 1,
+              "returned": 29,
+              "return_sign": -1
+            },
+            {
+              "seam": 754,
+              "owners": [
+                549,
+                551
+              ],
+              "reply_face": 199,
+              "received": 15,
+              "reply_sign": -1,
+              "returned": 28,
+              "return_sign": 1
+            },
+            {
+              "seam": 758,
+              "owners": [
+                552,
+                1172
+              ],
+              "reply_face": 192,
+              "received": 14,
+              "reply_sign": 1,
+              "returned": 33,
+              "return_sign": 1
+            },
+            {
+              "seam": 759,
+              "owners": [
+                552,
+                564
+              ],
+              "reply_face": 204,
+              "received": 14,
+              "reply_sign": -1,
+              "returned": 28,
+              "return_sign": 1
+            },
+            {
+              "seam": 763,
+              "owners": [
+                554,
+                565
+              ],
+              "reply_face": 203,
+              "received": 17,
+              "reply_sign": 1,
+              "returned": 31,
+              "return_sign": -1
+            },
+            {
+              "seam": 765,
+              "owners": [
+                554,
+                557
+              ],
+              "reply_face": 199,
+              "received": 15,
+              "reply_sign": -1,
+              "returned": 28,
+              "return_sign": 1
+            },
+            {
+              "seam": 771,
+              "owners": [
+                564,
+                567
+              ],
+              "reply_face": 204,
+              "received": 12,
+              "reply_sign": -1,
+              "returned": 26,
+              "return_sign": 1
+            },
+            {
+              "seam": 773,
+              "owners": [
+                565,
+                567
+              ],
+              "reply_face": 205,
+              "received": 13,
+              "reply_sign": 1,
+              "returned": 25,
+              "return_sign": -1
+            },
+            {
+              "seam": 835,
+              "owners": [
+                612,
+                615
+              ],
+              "reply_face": 212,
+              "received": 15,
+              "reply_sign": 1,
+              "returned": 29,
+              "return_sign": 1
+            },
+            {
+              "seam": 836,
+              "owners": [
+                612,
+                1160
+              ],
+              "reply_face": 219,
+              "received": 15,
+              "reply_sign": -1,
+              "returned": 31,
+              "return_sign": -1
+            },
+            {
+              "seam": 837,
+              "owners": [
+                613,
+                621
+              ],
+              "reply_face": 222,
+              "received": 15,
+              "reply_sign": 1,
+              "returned": 29,
+              "return_sign": 1
+            },
+            {
+              "seam": 838,
+              "owners": [
+                613,
+                615
+              ],
+              "reply_face": 219,
+              "received": 15,
+              "reply_sign": -1,
+              "returned": 31,
+              "return_sign": -1
+            },
+            {
+              "seam": 842,
+              "owners": [
+                617,
+                622
+              ],
+              "reply_face": 221,
+              "received": 14,
+              "reply_sign": -1,
+              "returned": 30,
+              "return_sign": -1
+            },
+            {
+              "seam": 843,
+              "owners": [
+                617,
+                1238
+              ],
+              "reply_face": 214,
+              "received": 14,
+              "reply_sign": 1,
+              "returned": 25,
+              "return_sign": 1
+            },
+            {
+              "seam": 847,
+              "owners": [
+                621,
+                623
+              ],
+              "reply_face": 214,
+              "received": 14,
+              "reply_sign": 1,
+              "returned": 25,
+              "return_sign": 1
+            },
+            {
+              "seam": 848,
+              "owners": [
+                622,
+                623
+              ],
+              "reply_face": 220,
+              "received": 14,
+              "reply_sign": -1,
+              "returned": 31,
+              "return_sign": -1
+            },
+            {
+              "seam": 1319,
+              "owners": [
+                968,
+                1016
+              ],
+              "reply_face": 150,
+              "received": 15,
+              "reply_sign": -1,
+              "returned": 31,
+              "return_sign": 1
+            },
+            {
+              "seam": 1330,
+              "owners": [
+                980,
+                1012
+              ],
+              "reply_face": 123,
+              "received": 16,
+              "reply_sign": 1,
+              "returned": 37,
+              "return_sign": 1
+            },
+            {
+              "seam": 1370,
+              "owners": [
+                1012,
+                1015
+              ],
+              "reply_face": 351,
+              "received": 16,
+              "reply_sign": 1,
+              "returned": 38,
+              "return_sign": 1
+            },
+            {
+              "seam": 1371,
+              "owners": [
+                1013,
+                1021
+              ],
+              "reply_face": 349,
+              "received": 16,
+              "reply_sign": 1,
+              "returned": 33,
+              "return_sign": -1
+            },
+            {
+              "seam": 1372,
+              "owners": [
+                1013,
+                1015
+              ],
+              "reply_face": 346,
+              "received": 16,
+              "reply_sign": -1,
+              "returned": 35,
+              "return_sign": 1
+            },
+            {
+              "seam": 1374,
+              "owners": [
+                1016,
+                1019
+              ],
+              "reply_face": 150,
+              "received": 16,
+              "reply_sign": -1,
+              "returned": 32,
+              "return_sign": 1
+            },
+            {
+              "seam": 1376,
+              "owners": [
+                1018,
+                1019
+              ],
+              "reply_face": 348,
+              "received": 16,
+              "reply_sign": 1,
+              "returned": 32,
+              "return_sign": -1
+            },
+            {
+              "seam": 1377,
+              "owners": [
+                1018,
+                1021
+              ],
+              "reply_face": 342,
+              "received": 16,
+              "reply_sign": -1,
+              "returned": 34,
+              "return_sign": 1
+            },
+            {
+              "seam": 1391,
+              "owners": [
+                1032,
+                1035
+              ],
+              "reply_face": 181,
+              "received": 16,
+              "reply_sign": -1,
+              "returned": 32,
+              "return_sign": 1
+            },
+            {
+              "seam": 1394,
+              "owners": [
+                1034,
+                1081
+              ],
+              "reply_face": 354,
+              "received": 16,
+              "reply_sign": -1,
+              "returned": 33,
+              "return_sign": 1
+            },
+            {
+              "seam": 1395,
+              "owners": [
+                1034,
+                1035
+              ],
+              "reply_face": 355,
+              "received": 16,
+              "reply_sign": 1,
+              "returned": 32,
+              "return_sign": -1
+            },
+            {
+              "seam": 1405,
+              "owners": [
+                1044,
+                1076
+              ],
+              "reply_face": 146,
+              "received": 14,
+              "reply_sign": 1,
+              "returned": 28,
+              "return_sign": -1
+            },
+            {
+              "seam": 1406,
+              "owners": [
+                1044,
+                1047
+              ],
+              "reply_face": 356,
+              "received": 17,
+              "reply_sign": -1,
+              "returned": 33,
+              "return_sign": 1
+            },
+            {
+              "seam": 1409,
+              "owners": [
+                1046,
+                1047
+              ],
+              "reply_face": 158,
+              "received": 17,
+              "reply_sign": 1,
+              "returned": 33,
+              "return_sign": -1
+            },
+            {
+              "seam": 1441,
+              "owners": [
+                1076,
+                1079
+              ],
+              "reply_face": 359,
+              "received": 14,
+              "reply_sign": 1,
+              "returned": 28,
+              "return_sign": -1
+            },
+            {
+              "seam": 1444,
+              "owners": [
+                1078,
+                1079
+              ],
+              "reply_face": 356,
+              "received": 16,
+              "reply_sign": -1,
+              "returned": 32,
+              "return_sign": 1
+            },
+            {
+              "seam": 1445,
+              "owners": [
+                1078,
+                1084
+              ],
+              "reply_face": 362,
+              "received": 16,
+              "reply_sign": 1,
+              "returned": 32,
+              "return_sign": -1
+            },
+            {
+              "seam": 1447,
+              "owners": [
+                1081,
+                1086
+              ],
+              "reply_face": 354,
+              "received": 15,
+              "reply_sign": -1,
+              "returned": 32,
+              "return_sign": 1
+            },
+            {
+              "seam": 1451,
+              "owners": [
+                1084,
+                1087
+              ],
+              "reply_face": 362,
+              "received": 16,
+              "reply_sign": 1,
+              "returned": 32,
+              "return_sign": -1
+            },
+            {
+              "seam": 1453,
+              "owners": [
+                1086,
+                1087
+              ],
+              "reply_face": 361,
+              "received": 15,
+              "reply_sign": -1,
+              "returned": 33,
+              "return_sign": 1
+            },
+            {
+              "seam": 1463,
+              "owners": [
+                1096,
+                1144
+              ],
+              "reply_face": 199,
+              "received": 16,
+              "reply_sign": -1,
+              "returned": 29,
+              "return_sign": 1
+            },
+            {
+              "seam": 1493,
+              "owners": [
+                1124,
+                1144
+              ],
+              "reply_face": 188,
+              "received": 16,
+              "reply_sign": 1,
+              "returned": 31,
+              "return_sign": -1
+            },
+            {
+              "seam": 1494,
+              "owners": [
+                1124,
+                1127
+              ],
+              "reply_face": 199,
+              "received": 13,
+              "reply_sign": -1,
+              "returned": 26,
+              "return_sign": 1
+            },
+            {
+              "seam": 1497,
+              "owners": [
+                1126,
+                1127
+              ],
+              "reply_face": 186,
+              "received": 13,
+              "reply_sign": 1,
+              "returned": 24,
+              "return_sign": -1
+            },
+            {
+              "seam": 1498,
+              "owners": [
+                1126,
+                1132
+              ],
+              "reply_face": 199,
+              "received": 13,
+              "reply_sign": -1,
+              "returned": 26,
+              "return_sign": 1
+            },
+            {
+              "seam": 1499,
+              "owners": [
+                1128,
+                1131
+              ],
+              "reply_face": 172,
+              "received": 18,
+              "reply_sign": 1,
+              "returned": 33,
+              "return_sign": -1
+            },
+            {
+              "seam": 1500,
+              "owners": [
+                1129,
+                1134
+              ],
+              "reply_face": 169,
+              "received": 14,
+              "reply_sign": 1,
+              "returned": 27,
+              "return_sign": -1
+            },
+            {
+              "seam": 1501,
+              "owners": [
+                1129,
+                1131
+              ],
+              "reply_face": 199,
+              "received": 16,
+              "reply_sign": -1,
+              "returned": 29,
+              "return_sign": 1
+            },
+            {
+              "seam": 1505,
+              "owners": [
+                1132,
+                1135
+              ],
+              "reply_face": 199,
+              "received": 13,
+              "reply_sign": -1,
+              "returned": 26,
+              "return_sign": 1
+            },
+            {
+              "seam": 1506,
+              "owners": [
+                1134,
+                1135
+              ],
+              "reply_face": 186,
+              "received": 13,
+              "reply_sign": 1,
+              "returned": 24,
+              "return_sign": -1
+            },
+            {
+              "seam": 1534,
+              "owners": [
+                1160,
+                1208
+              ],
+              "reply_face": 373,
+              "received": 15,
+              "reply_sign": -1,
+              "returned": 33,
+              "return_sign": -1
+            },
+            {
+              "seam": 1548,
+              "owners": [
+                1172,
+                1204
+              ],
+              "reply_face": 192,
+              "received": 14,
+              "reply_sign": 1,
+              "returned": 33,
+              "return_sign": 1
+            },
+            {
+              "seam": 1567,
+              "owners": [
+                1188,
+                1208
+              ],
+              "reply_face": 210,
+              "received": 15,
+              "reply_sign": -1,
+              "returned": 31,
+              "return_sign": -1
+            },
+            {
+              "seam": 1568,
+              "owners": [
+                1188,
+                1191
+              ],
+              "reply_face": 379,
+              "received": 12,
+              "reply_sign": -1,
+              "returned": 28,
+              "return_sign": -1
+            },
+            {
+              "seam": 1569,
+              "owners": [
+                1189,
+                1197
+              ],
+              "reply_face": 380,
+              "received": 12,
+              "reply_sign": -1,
+              "returned": 27,
+              "return_sign": -1
+            },
+            {
+              "seam": 1570,
+              "owners": [
+                1189,
+                1191
+              ],
+              "reply_face": 381,
+              "received": 12,
+              "reply_sign": 1,
+              "returned": 25,
+              "return_sign": 1
+            },
+            {
+              "seam": 1577,
+              "owners": [
+                1194,
+                1205
+              ],
+              "reply_face": 380,
+              "received": 25,
+              "reply_sign": 1,
+              "returned": 40,
+              "return_sign": 1
+            },
+            {
+              "seam": 1579,
+              "owners": [
+                1194,
+                1197
+              ],
+              "reply_face": 194,
+              "received": 11,
+              "reply_sign": 1,
+              "returned": 22,
+              "return_sign": 1
+            },
+            {
+              "seam": 1587,
+              "owners": [
+                1204,
+                1207
+              ],
+              "reply_face": 382,
+              "received": 13,
+              "reply_sign": 1,
+              "returned": 28,
+              "return_sign": 1
+            },
+            {
+              "seam": 1589,
+              "owners": [
+                1205,
+                1207
+              ],
+              "reply_face": 377,
+              "received": 13,
+              "reply_sign": -1,
+              "returned": 30,
+              "return_sign": -1
+            },
+            {
+              "seam": 1621,
+              "owners": [
+                1236,
+                1268
+              ],
+              "reply_face": 214,
+              "received": 14,
+              "reply_sign": 1,
+              "returned": 25,
+              "return_sign": 1
+            },
+            {
+              "seam": 1622,
+              "owners": [
+                1236,
+                1239
+              ],
+              "reply_face": 388,
+              "received": 14,
+              "reply_sign": -1,
+              "returned": 30,
+              "return_sign": -1
+            },
+            {
+              "seam": 1626,
+              "owners": [
+                1238,
+                1239
+              ],
+              "reply_face": 214,
+              "received": 14,
+              "reply_sign": 1,
+              "returned": 25,
+              "return_sign": 1
+            },
+            {
+              "seam": 1641,
+              "owners": [
+                1253,
+                1261
+              ],
+              "reply_face": 391,
+              "received": 13,
+              "reply_sign": -1,
+              "returned": 29,
+              "return_sign": -1
+            },
+            {
+              "seam": 1642,
+              "owners": [
+                1253,
+                1255
+              ],
+              "reply_face": 112,
+              "received": 13,
+              "reply_sign": 1,
+              "returned": 25,
+              "return_sign": 1
+            },
+            {
+              "seam": 1644,
+              "owners": [
+                1254,
+                1255
+              ],
+              "reply_face": 117,
+              "received": 13,
+              "reply_sign": -1,
+              "returned": 28,
+              "return_sign": -1
+            },
+            {
+              "seam": 1645,
+              "owners": [
+                1256,
+                1259
+              ],
+              "reply_face": 214,
+              "received": 14,
+              "reply_sign": 1,
+              "returned": 25,
+              "return_sign": 1
+            },
+            {
+              "seam": 1646,
+              "owners": [
+                1256,
+                1268
+              ],
+              "reply_face": 392,
+              "received": 14,
+              "reply_sign": -1,
+              "returned": 30,
+              "return_sign": -1
+            },
+            {
+              "seam": 1649,
+              "owners": [
+                1258,
+                1259
+              ],
+              "reply_face": 392,
+              "received": 14,
+              "reply_sign": -1,
+              "returned": 30,
+              "return_sign": -1
+            },
+            {
+              "seam": 1650,
+              "owners": [
+                1258,
+                1261
+              ],
+              "reply_face": 214,
+              "received": 14,
+              "reply_sign": 1,
+              "returned": 25,
+              "return_sign": 1
+            }
+          ]
+        },
+        {
+          "floor": 0.01,
+          "detected_out": 104,
+          "detected_both": 104,
+          "min_median_max_ticks": [
+            29,
+            51.0,
+            102
+          ],
+          "two_way_replay": {
+            "seam": 1394,
+            "owners": [
+              1034,
+              1081
+            ],
+            "arms": [
+              {
+                "launch_sign": 1,
+                "wait": 0,
+                "remote_record": 25,
+                "home_record": 51,
+                "home_difference": 0.0102375363
+              },
+              {
+                "launch_sign": -1,
+                "wait": 0,
+                "remote_record": 25,
+                "home_record": 51,
+                "home_difference": -0.0102375363
+              },
+              {
+                "launch_sign": 1,
+                "wait": 3,
+                "remote_record": 25,
+                "home_record": 54,
+                "home_difference": 0.0102375363
+              }
+            ]
+          },
+          "stations": [
+            {
+              "seam": 443,
+              "owners": [
+                328,
+                331
+              ],
+              "reply_face": 117,
+              "received": 27,
+              "reply_sign": 1,
+              "returned": 51,
+              "return_sign": -1
+            },
+            {
+              "seam": 444,
+              "owners": [
+                328,
+                376
+              ],
+              "reply_face": 118,
+              "received": 24,
+              "reply_sign": -1,
+              "returned": 50,
+              "return_sign": 1
+            },
+            {
+              "seam": 446,
+              "owners": [
+                329,
+                331
+              ],
+              "reply_face": 119,
+              "received": 23,
+              "reply_sign": -1,
+              "returned": 62,
+              "return_sign": 1
+            },
+            {
+              "seam": 447,
+              "owners": [
+                329,
+                1254
+              ],
+              "reply_face": 117,
+              "received": 22,
+              "reply_sign": 1,
+              "returned": 46,
+              "return_sign": -1
+            },
+            {
+              "seam": 491,
+              "owners": [
+                357,
+                365
+              ],
+              "reply_face": 114,
+              "received": 23,
+              "reply_sign": -1,
+              "returned": 42,
+              "return_sign": -1
+            },
+            {
+              "seam": 493,
+              "owners": [
+                357,
+                378
+              ],
+              "reply_face": 135,
+              "received": 23,
+              "reply_sign": 1,
+              "returned": 50,
+              "return_sign": -1
+            },
+            {
+              "seam": 496,
+              "owners": [
+                360,
+                980
+              ],
+              "reply_face": 123,
+              "received": 33,
+              "reply_sign": 1,
+              "returned": 62,
+              "return_sign": -1
+            },
+            {
+              "seam": 497,
+              "owners": [
+                360,
+                372
+              ],
+              "reply_face": 137,
+              "received": 33,
+              "reply_sign": -1,
+              "returned": 61,
+              "return_sign": 1
+            },
+            {
+              "seam": 501,
+              "owners": [
+                362,
+                373
+              ],
+              "reply_face": 114,
+              "received": 23,
+              "reply_sign": -1,
+              "returned": 42,
+              "return_sign": -1
+            },
+            {
+              "seam": 503,
+              "owners": [
+                362,
+                365
+              ],
+              "reply_face": 136,
+              "received": 23,
+              "reply_sign": 1,
+              "returned": 51,
+              "return_sign": -1
+            },
+            {
+              "seam": 511,
+              "owners": [
+                372,
+                375
+              ],
+              "reply_face": 137,
+              "received": 24,
+              "reply_sign": 1,
+              "returned": 52,
+              "return_sign": -1
+            },
+            {
+              "seam": 513,
+              "owners": [
+                373,
+                375
+              ],
+              "reply_face": 114,
+              "received": 23,
+              "reply_sign": -1,
+              "returned": 42,
+              "return_sign": -1
+            },
+            {
+              "seam": 516,
+              "owners": [
+                376,
+                379
+              ],
+              "reply_face": 118,
+              "received": 25,
+              "reply_sign": -1,
+              "returned": 51,
+              "return_sign": 1
+            },
+            {
+              "seam": 518,
+              "owners": [
+                378,
+                379
+              ],
+              "reply_face": 135,
+              "received": 23,
+              "reply_sign": 1,
+              "returned": 50,
+              "return_sign": -1
+            },
+            {
+              "seam": 573,
+              "owners": [
+                420,
+                423
+              ],
+              "reply_face": 155,
+              "received": 24,
+              "reply_sign": -1,
+              "returned": 57,
+              "return_sign": -1
+            },
+            {
+              "seam": 574,
+              "owners": [
+                420,
+                968
+              ],
+              "reply_face": 150,
+              "received": 25,
+              "reply_sign": 1,
+              "returned": 50,
+              "return_sign": 1
+            },
+            {
+              "seam": 579,
+              "owners": [
+                422,
+                423
+              ],
+              "reply_face": 150,
+              "received": 26,
+              "reply_sign": 1,
+              "returned": 51,
+              "return_sign": 1
+            },
+            {
+              "seam": 580,
+              "owners": [
+                422,
+                428
+              ],
+              "reply_face": 157,
+              "received": 26,
+              "reply_sign": -1,
+              "returned": 74,
+              "return_sign": -1
+            },
+            {
+              "seam": 584,
+              "owners": [
+                425,
+                430
+              ],
+              "reply_face": 154,
+              "received": 25,
+              "reply_sign": 1,
+              "returned": 79,
+              "return_sign": -1
+            },
+            {
+              "seam": 586,
+              "owners": [
+                425,
+                1046
+              ],
+              "reply_face": 158,
+              "received": 26,
+              "reply_sign": -1,
+              "returned": 57,
+              "return_sign": 1
+            },
+            {
+              "seam": 589,
+              "owners": [
+                428,
+                431
+              ],
+              "reply_face": 157,
+              "received": 42,
+              "reply_sign": -1,
+              "returned": 90,
+              "return_sign": -1
+            },
+            {
+              "seam": 591,
+              "owners": [
+                430,
+                431
+              ],
+              "reply_face": 153,
+              "received": 25,
+              "reply_sign": 1,
+              "returned": 73,
+              "return_sign": 1
+            },
+            {
+              "seam": 639,
+              "owners": [
+                468,
+                471
+              ],
+              "reply_face": 171,
+              "received": 25,
+              "reply_sign": 1,
+              "returned": 42,
+              "return_sign": -1
+            },
+            {
+              "seam": 640,
+              "owners": [
+                468,
+                1128
+              ],
+              "reply_face": 172,
+              "received": 25,
+              "reply_sign": -1,
+              "returned": 48,
+              "return_sign": -1
+            },
+            {
+              "seam": 641,
+              "owners": [
+                469,
+                471
+              ],
+              "reply_face": 173,
+              "received": 23,
+              "reply_sign": -1,
+              "returned": 43,
+              "return_sign": -1
+            },
+            {
+              "seam": 642,
+              "owners": [
+                469,
+                502
+              ],
+              "reply_face": 171,
+              "received": 23,
+              "reply_sign": 1,
+              "returned": 40,
+              "return_sign": -1
+            },
+            {
+              "seam": 664,
+              "owners": [
+                484,
+                487
+              ],
+              "reply_face": 180,
+              "received": 23,
+              "reply_sign": -1,
+              "returned": 71,
+              "return_sign": -1
+            },
+            {
+              "seam": 665,
+              "owners": [
+                484,
+                1032
+              ],
+              "reply_face": 181,
+              "received": 19,
+              "reply_sign": -1,
+              "returned": 43,
+              "return_sign": -1
+            },
+            {
+              "seam": 666,
+              "owners": [
+                485,
+                493
+              ],
+              "reply_face": 182,
+              "received": 44,
+              "reply_sign": -1,
+              "returned": 94,
+              "return_sign": -1
+            },
+            {
+              "seam": 667,
+              "owners": [
+                485,
+                487
+              ],
+              "reply_face": 183,
+              "received": 23,
+              "reply_sign": 1,
+              "returned": 80,
+              "return_sign": 1
+            },
+            {
+              "seam": 677,
+              "owners": [
+                490,
+                501
+              ],
+              "reply_face": 182,
+              "received": 32,
+              "reply_sign": 1,
+              "returned": 82,
+              "return_sign": 1
+            },
+            {
+              "seam": 679,
+              "owners": [
+                490,
+                493
+              ],
+              "reply_face": 178,
+              "received": 44,
+              "reply_sign": 1,
+              "returned": 70,
+              "return_sign": 1
+            },
+            {
+              "seam": 687,
+              "owners": [
+                501,
+                509
+              ],
+              "reply_face": 182,
+              "received": 52,
+              "reply_sign": -1,
+              "returned": 102,
+              "return_sign": -1
+            },
+            {
+              "seam": 689,
+              "owners": [
+                502,
+                508
+              ],
+              "reply_face": 171,
+              "received": 23,
+              "reply_sign": 1,
+              "returned": 40,
+              "return_sign": -1
+            },
+            {
+              "seam": 695,
+              "owners": [
+                508,
+                511
+              ],
+              "reply_face": 171,
+              "received": 16,
+              "reply_sign": -1,
+              "returned": 33,
+              "return_sign": 1
+            },
+            {
+              "seam": 696,
+              "owners": [
+                509,
+                511
+              ],
+              "reply_face": 100,
+              "received": 16,
+              "reply_sign": 1,
+              "returned": 29,
+              "return_sign": -1
+            },
+            {
+              "seam": 751,
+              "owners": [
+                548,
+                551
+              ],
+              "reply_face": 201,
+              "received": 23,
+              "reply_sign": -1,
+              "returned": 49,
+              "return_sign": 1
+            },
+            {
+              "seam": 752,
+              "owners": [
+                548,
+                1096
+              ],
+              "reply_face": 202,
+              "received": 24,
+              "reply_sign": 1,
+              "returned": 52,
+              "return_sign": -1
+            },
+            {
+              "seam": 753,
+              "owners": [
+                549,
+                557
+              ],
+              "reply_face": 203,
+              "received": 23,
+              "reply_sign": -1,
+              "returned": 48,
+              "return_sign": 1
+            },
+            {
+              "seam": 754,
+              "owners": [
+                549,
+                551
+              ],
+              "reply_face": 199,
+              "received": 24,
+              "reply_sign": 1,
+              "returned": 40,
+              "return_sign": -1
+            },
+            {
+              "seam": 758,
+              "owners": [
+                552,
+                1172
+              ],
+              "reply_face": 192,
+              "received": 44,
+              "reply_sign": 1,
+              "returned": 80,
+              "return_sign": -1
+            },
+            {
+              "seam": 759,
+              "owners": [
+                552,
+                564
+              ],
+              "reply_face": 204,
+              "received": 44,
+              "reply_sign": -1,
+              "returned": 69,
+              "return_sign": 1
+            },
+            {
+              "seam": 763,
+              "owners": [
+                554,
+                565
+              ],
+              "reply_face": 203,
+              "received": 59,
+              "reply_sign": -1,
+              "returned": 84,
+              "return_sign": 1
+            },
+            {
+              "seam": 765,
+              "owners": [
+                554,
+                557
+              ],
+              "reply_face": 199,
+              "received": 23,
+              "reply_sign": 1,
+              "returned": 39,
+              "return_sign": -1
+            },
+            {
+              "seam": 771,
+              "owners": [
+                564,
+                567
+              ],
+              "reply_face": 204,
+              "received": 17,
+              "reply_sign": -1,
+              "returned": 42,
+              "return_sign": 1
+            },
+            {
+              "seam": 773,
+              "owners": [
+                565,
+                567
+              ],
+              "reply_face": 205,
+              "received": 21,
+              "reply_sign": -1,
+              "returned": 44,
+              "return_sign": 1
+            },
+            {
+              "seam": 835,
+              "owners": [
+                612,
+                615
+              ],
+              "reply_face": 212,
+              "received": 23,
+              "reply_sign": -1,
+              "returned": 41,
+              "return_sign": -1
+            },
+            {
+              "seam": 836,
+              "owners": [
+                612,
+                1160
+              ],
+              "reply_face": 219,
+              "received": 24,
+              "reply_sign": 1,
+              "returned": 44,
+              "return_sign": 1
+            },
+            {
+              "seam": 837,
+              "owners": [
+                613,
+                621
+              ],
+              "reply_face": 222,
+              "received": 23,
+              "reply_sign": -1,
+              "returned": 45,
+              "return_sign": 1
+            },
+            {
+              "seam": 838,
+              "owners": [
+                613,
+                615
+              ],
+              "reply_face": 219,
+              "received": 23,
+              "reply_sign": 1,
+              "returned": 43,
+              "return_sign": 1
+            },
+            {
+              "seam": 842,
+              "owners": [
+                617,
+                622
+              ],
+              "reply_face": 221,
+              "received": 38,
+              "reply_sign": 1,
+              "returned": 80,
+              "return_sign": -1
+            },
+            {
+              "seam": 843,
+              "owners": [
+                617,
+                1238
+              ],
+              "reply_face": 214,
+              "received": 38,
+              "reply_sign": -1,
+              "returned": 52,
+              "return_sign": -1
+            },
+            {
+              "seam": 847,
+              "owners": [
+                621,
+                623
+              ],
+              "reply_face": 214,
+              "received": 23,
+              "reply_sign": -1,
+              "returned": 37,
+              "return_sign": -1
+            },
+            {
+              "seam": 848,
+              "owners": [
+                622,
+                623
+              ],
+              "reply_face": 220,
+              "received": 24,
+              "reply_sign": 1,
+              "returned": 57,
+              "return_sign": 1
+            },
+            {
+              "seam": 1319,
+              "owners": [
+                968,
+                1016
+              ],
+              "reply_face": 150,
+              "received": 25,
+              "reply_sign": 1,
+              "returned": 50,
+              "return_sign": 1
+            },
+            {
+              "seam": 1330,
+              "owners": [
+                980,
+                1012
+              ],
+              "reply_face": 123,
+              "received": 26,
+              "reply_sign": -1,
+              "returned": 55,
+              "return_sign": 1
+            },
+            {
+              "seam": 1370,
+              "owners": [
+                1012,
+                1015
+              ],
+              "reply_face": 351,
+              "received": 25,
+              "reply_sign": -1,
+              "returned": 54,
+              "return_sign": 1
+            },
+            {
+              "seam": 1371,
+              "owners": [
+                1013,
+                1021
+              ],
+              "reply_face": 349,
+              "received": 20,
+              "reply_sign": 1,
+              "returned": 49,
+              "return_sign": -1
+            },
+            {
+              "seam": 1372,
+              "owners": [
+                1013,
+                1015
+              ],
+              "reply_face": 346,
+              "received": 21,
+              "reply_sign": -1,
+              "returned": 53,
+              "return_sign": 1
+            },
+            {
+              "seam": 1374,
+              "owners": [
+                1016,
+                1019
+              ],
+              "reply_face": 150,
+              "received": 25,
+              "reply_sign": 1,
+              "returned": 50,
+              "return_sign": 1
+            },
+            {
+              "seam": 1376,
+              "owners": [
+                1018,
+                1019
+              ],
+              "reply_face": 348,
+              "received": 21,
+              "reply_sign": 1,
+              "returned": 50,
+              "return_sign": -1
+            },
+            {
+              "seam": 1377,
+              "owners": [
+                1018,
+                1021
+              ],
+              "reply_face": 342,
+              "received": 21,
+              "reply_sign": -1,
+              "returned": 54,
+              "return_sign": 1
+            },
+            {
+              "seam": 1391,
+              "owners": [
+                1032,
+                1035
+              ],
+              "reply_face": 181,
+              "received": 26,
+              "reply_sign": 1,
+              "returned": 50,
+              "return_sign": 1
+            },
+            {
+              "seam": 1394,
+              "owners": [
+                1034,
+                1081
+              ],
+              "reply_face": 354,
+              "received": 25,
+              "reply_sign": 1,
+              "returned": 51,
+              "return_sign": 1
+            },
+            {
+              "seam": 1395,
+              "owners": [
+                1034,
+                1035
+              ],
+              "reply_face": 355,
+              "received": 26,
+              "reply_sign": -1,
+              "returned": 50,
+              "return_sign": -1
+            },
+            {
+              "seam": 1405,
+              "owners": [
+                1044,
+                1076
+              ],
+              "reply_face": 146,
+              "received": 23,
+              "reply_sign": -1,
+              "returned": 51,
+              "return_sign": 1
+            },
+            {
+              "seam": 1406,
+              "owners": [
+                1044,
+                1047
+              ],
+              "reply_face": 356,
+              "received": 36,
+              "reply_sign": 1,
+              "returned": 61,
+              "return_sign": 1
+            },
+            {
+              "seam": 1409,
+              "owners": [
+                1046,
+                1047
+              ],
+              "reply_face": 158,
+              "received": 36,
+              "reply_sign": -1,
+              "returned": 67,
+              "return_sign": 1
+            },
+            {
+              "seam": 1441,
+              "owners": [
+                1076,
+                1079
+              ],
+              "reply_face": 359,
+              "received": 23,
+              "reply_sign": -1,
+              "returned": 45,
+              "return_sign": -1
+            },
+            {
+              "seam": 1444,
+              "owners": [
+                1078,
+                1079
+              ],
+              "reply_face": 356,
+              "received": 26,
+              "reply_sign": 1,
+              "returned": 51,
+              "return_sign": 1
+            },
+            {
+              "seam": 1445,
+              "owners": [
+                1078,
+                1084
+              ],
+              "reply_face": 362,
+              "received": 25,
+              "reply_sign": -1,
+              "returned": 55,
+              "return_sign": 1
+            },
+            {
+              "seam": 1447,
+              "owners": [
+                1081,
+                1086
+              ],
+              "reply_face": 354,
+              "received": 25,
+              "reply_sign": 1,
+              "returned": 51,
+              "return_sign": 1
+            },
+            {
+              "seam": 1451,
+              "owners": [
+                1084,
+                1087
+              ],
+              "reply_face": 362,
+              "received": 25,
+              "reply_sign": -1,
+              "returned": 55,
+              "return_sign": 1
+            },
+            {
+              "seam": 1453,
+              "owners": [
+                1086,
+                1087
+              ],
+              "reply_face": 361,
+              "received": 25,
+              "reply_sign": 1,
+              "returned": 52,
+              "return_sign": 1
+            },
+            {
+              "seam": 1463,
+              "owners": [
+                1096,
+                1144
+              ],
+              "reply_face": 199,
+              "received": 25,
+              "reply_sign": 1,
+              "returned": 41,
+              "return_sign": -1
+            },
+            {
+              "seam": 1493,
+              "owners": [
+                1124,
+                1144
+              ],
+              "reply_face": 188,
+              "received": 25,
+              "reply_sign": -1,
+              "returned": 52,
+              "return_sign": 1
+            },
+            {
+              "seam": 1494,
+              "owners": [
+                1124,
+                1127
+              ],
+              "reply_face": 199,
+              "received": 18,
+              "reply_sign": -1,
+              "returned": 34,
+              "return_sign": 1
+            },
+            {
+              "seam": 1497,
+              "owners": [
+                1126,
+                1127
+              ],
+              "reply_face": 186,
+              "received": 18,
+              "reply_sign": 1,
+              "returned": 36,
+              "return_sign": 1
+            },
+            {
+              "seam": 1498,
+              "owners": [
+                1126,
+                1132
+              ],
+              "reply_face": 199,
+              "received": 18,
+              "reply_sign": -1,
+              "returned": 34,
+              "return_sign": 1
+            },
+            {
+              "seam": 1499,
+              "owners": [
+                1128,
+                1131
+              ],
+              "reply_face": 172,
+              "received": 25,
+              "reply_sign": -1,
+              "returned": 48,
+              "return_sign": -1
+            },
+            {
+              "seam": 1500,
+              "owners": [
+                1129,
+                1134
+              ],
+              "reply_face": 169,
+              "received": 18,
+              "reply_sign": 1,
+              "returned": 39,
+              "return_sign": 1
+            },
+            {
+              "seam": 1501,
+              "owners": [
+                1129,
+                1131
+              ],
+              "reply_face": 199,
+              "received": 25,
+              "reply_sign": 1,
+              "returned": 41,
+              "return_sign": -1
+            },
+            {
+              "seam": 1505,
+              "owners": [
+                1132,
+                1135
+              ],
+              "reply_face": 199,
+              "received": 18,
+              "reply_sign": -1,
+              "returned": 34,
+              "return_sign": 1
+            },
+            {
+              "seam": 1506,
+              "owners": [
+                1134,
+                1135
+              ],
+              "reply_face": 186,
+              "received": 18,
+              "reply_sign": 1,
+              "returned": 36,
+              "return_sign": 1
+            },
+            {
+              "seam": 1534,
+              "owners": [
+                1160,
+                1208
+              ],
+              "reply_face": 373,
+              "received": 25,
+              "reply_sign": 1,
+              "returned": 52,
+              "return_sign": -1
+            },
+            {
+              "seam": 1548,
+              "owners": [
+                1172,
+                1204
+              ],
+              "reply_face": 192,
+              "received": 24,
+              "reply_sign": -1,
+              "returned": 60,
+              "return_sign": 1
+            },
+            {
+              "seam": 1567,
+              "owners": [
+                1188,
+                1208
+              ],
+              "reply_face": 210,
+              "received": 26,
+              "reply_sign": -1,
+              "returned": 51,
+              "return_sign": 1
+            },
+            {
+              "seam": 1568,
+              "owners": [
+                1188,
+                1191
+              ],
+              "reply_face": 379,
+              "received": 23,
+              "reply_sign": 1,
+              "returned": 59,
+              "return_sign": -1
+            },
+            {
+              "seam": 1569,
+              "owners": [
+                1189,
+                1197
+              ],
+              "reply_face": 380,
+              "received": 31,
+              "reply_sign": -1,
+              "returned": 64,
+              "return_sign": -1
+            },
+            {
+              "seam": 1570,
+              "owners": [
+                1189,
+                1191
+              ],
+              "reply_face": 381,
+              "received": 21,
+              "reply_sign": -1,
+              "returned": 55,
+              "return_sign": 1
+            },
+            {
+              "seam": 1577,
+              "owners": [
+                1194,
+                1205
+              ],
+              "reply_face": 380,
+              "received": 48,
+              "reply_sign": 1,
+              "returned": 81,
+              "return_sign": 1
+            },
+            {
+              "seam": 1579,
+              "owners": [
+                1194,
+                1197
+              ],
+              "reply_face": 194,
+              "received": 27,
+              "reply_sign": -1,
+              "returned": 46,
+              "return_sign": 1
+            },
+            {
+              "seam": 1587,
+              "owners": [
+                1204,
+                1207
+              ],
+              "reply_face": 382,
+              "received": 22,
+              "reply_sign": -1,
+              "returned": 55,
+              "return_sign": -1
+            },
+            {
+              "seam": 1589,
+              "owners": [
+                1205,
+                1207
+              ],
+              "reply_face": 377,
+              "received": 23,
+              "reply_sign": 1,
+              "returned": 53,
+              "return_sign": -1
+            },
+            {
+              "seam": 1621,
+              "owners": [
+                1236,
+                1268
+              ],
+              "reply_face": 214,
+              "received": 42,
+              "reply_sign": 1,
+              "returned": 56,
+              "return_sign": 1
+            },
+            {
+              "seam": 1622,
+              "owners": [
+                1236,
+                1239
+              ],
+              "reply_face": 388,
+              "received": 42,
+              "reply_sign": -1,
+              "returned": 73,
+              "return_sign": -1
+            },
+            {
+              "seam": 1626,
+              "owners": [
+                1238,
+                1239
+              ],
+              "reply_face": 214,
+              "received": 35,
+              "reply_sign": 1,
+              "returned": 49,
+              "return_sign": 1
+            },
+            {
+              "seam": 1641,
+              "owners": [
+                1253,
+                1261
+              ],
+              "reply_face": 391,
+              "received": 22,
+              "reply_sign": 1,
+              "returned": 47,
+              "return_sign": -1
+            },
+            {
+              "seam": 1642,
+              "owners": [
+                1253,
+                1255
+              ],
+              "reply_face": 112,
+              "received": 22,
+              "reply_sign": -1,
+              "returned": 39,
+              "return_sign": -1
+            },
+            {
+              "seam": 1644,
+              "owners": [
+                1254,
+                1255
+              ],
+              "reply_face": 117,
+              "received": 22,
+              "reply_sign": 1,
+              "returned": 46,
+              "return_sign": -1
+            },
+            {
+              "seam": 1645,
+              "owners": [
+                1256,
+                1259
+              ],
+              "reply_face": 214,
+              "received": 41,
+              "reply_sign": 1,
+              "returned": 55,
+              "return_sign": 1
+            },
+            {
+              "seam": 1646,
+              "owners": [
+                1256,
+                1268
+              ],
+              "reply_face": 392,
+              "received": 41,
+              "reply_sign": -1,
+              "returned": 66,
+              "return_sign": 1
+            },
+            {
+              "seam": 1649,
+              "owners": [
+                1258,
+                1259
+              ],
+              "reply_face": 392,
+              "received": 41,
+              "reply_sign": -1,
+              "returned": 66,
+              "return_sign": 1
+            },
+            {
+              "seam": 1650,
+              "owners": [
+                1258,
+                1261
+              ],
+              "reply_face": 214,
+              "received": 43,
+              "reply_sign": 1,
+              "returned": 57,
+              "return_sign": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

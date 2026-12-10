@@ -1,5 +1,7 @@
 # Row 29 · Electromagnetic waves (Maxwell)
 
+Four flux readings at each of two ports distinguish eight hidden sampling intervals on a commissioned one-face clock comparison. The source and field step are calibrated. The receiver can test the scheduling convention if it acquires this line at ordinary record commits. [Measurements and finite implication](../row_29/cadence_meter/README.md)
+
 **Well-posed on observer records.** Official requirement ([OW-29](../../../../evaluation/openwave_criteria.json)):
 "Recover Maxwell dynamics and measure transverse electromagnetic disturbances travelling at the limiting speed."
 [All rows](README.md)

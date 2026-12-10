@@ -1,0 +1,375 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r3000",
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "camera_sha256": "b2d6d94ff0977a06fd3d8d98edcb7b556595cbf7df7ab94b8fb0419928173de4",
+  "collider_field_sha256": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+  "face": [
+    1597173416,
+    1597173419,
+    1597173417,
+    1597173462,
+    1597173463,
+    1597173460
+  ],
+  "receiver_ports_oriented": [
+    [
+      1597173416,
+      1597173419
+    ],
+    [
+      1597173463,
+      1597173462
+    ]
+  ],
+  "trials": [
+    {
+      "label": "constant",
+      "source_amplitude_thirds": 1,
+      "retained_readings_thirds": [
+        [
+          "547/729",
+          "2395/2187",
+          "4657/6561",
+          "-2927/19683"
+        ],
+        [
+          "-547/729",
+          "-2395/2187",
+          "-4657/6561",
+          "2927/19683"
+        ]
+      ],
+      "decoded": [
+        {
+          "stride": 1,
+          "marker": "2/3"
+        },
+        {
+          "stride": 1,
+          "marker": "2/3"
+        }
+      ],
+      "acquisition_control": {
+        "start": 6,
+        "intervals": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "label": "constant",
+      "source_amplitude_thirds": 1,
+      "retained_readings_thirds": [
+        [
+          "-71/81",
+          "547/729",
+          "4657/6561",
+          "-53621/59049"
+        ],
+        [
+          "71/81",
+          "-547/729",
+          "-4657/6561",
+          "53621/59049"
+        ]
+      ],
+      "decoded": [
+        {
+          "stride": 2,
+          "marker": "-1/9"
+        },
+        {
+          "stride": 2,
+          "marker": "-1/9"
+        }
+      ],
+      "acquisition_control": {
+        "start": 4,
+        "intervals": [
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "label": "constant",
+      "source_amplitude_thirds": 1,
+      "retained_readings_thirds": [
+        [
+          "-5/9",
+          "-23/243",
+          "4657/6561",
+          "-188141/177147"
+        ],
+        [
+          "5/9",
+          "23/243",
+          "-4657/6561",
+          "188141/177147"
+        ]
+      ],
+      "decoded": [
+        {
+          "stride": 3,
+          "marker": "-22/27"
+        },
+        {
+          "stride": 3,
+          "marker": "-22/27"
+        }
+      ],
+      "acquisition_control": {
+        "start": 2,
+        "intervals": [
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "label": "constant",
+      "source_amplitude_thirds": 1,
+      "retained_readings_thirds": [
+        [
+          "1",
+          "-71/81",
+          "4657/6561",
+          "-269975/531441"
+        ],
+        [
+          "-1",
+          "71/81",
+          "-4657/6561",
+          "269975/531441"
+        ]
+      ],
+      "decoded": [
+        {
+          "stride": 4,
+          "marker": "-79/81"
+        },
+        {
+          "stride": 4,
+          "marker": "-79/81"
+        }
+      ],
+      "acquisition_control": {
+        "start": 0,
+        "intervals": [
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "label": "constant",
+      "source_amplitude_thirds": 1,
+      "retained_readings_thirds": [
+        [
+          "-23/243",
+          "-53621/59049",
+          "14012683/14348907",
+          "-140726759/3486784401"
+        ],
+        [
+          "23/243",
+          "53621/59049",
+          "-14012683/14348907",
+          "140726759/3486784401"
+        ]
+      ],
+      "decoded": [
+        {
+          "stride": 5,
+          "marker": "-118/243"
+        },
+        {
+          "stride": 5,
+          "marker": "-118/243"
+        }
+      ],
+      "acquisition_control": {
+        "start": 5,
+        "intervals": [
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "label": "constant",
+      "source_amplitude_thirds": 1,
+      "retained_readings_thirds": [
+        [
+          "-29/27",
+          "-2927/19683",
+          "14012683/14348907",
+          "8253590281/10460353203"
+        ],
+        [
+          "29/27",
+          "2927/19683",
+          "-14012683/14348907",
+          "-8253590281/10460353203"
+        ]
+      ],
+      "decoded": [
+        {
+          "stride": 6,
+          "marker": "239/729"
+        },
+        {
+          "stride": 6,
+          "marker": "239/729"
+        }
+      ],
+      "acquisition_control": {
+        "start": 3,
+        "intervals": [
+          6,
+          6,
+          6
+        ]
+      }
+    },
+    {
+      "label": "constant",
+      "source_amplitude_thirds": 1,
+      "retained_readings_thirds": [
+        [
+          "1/3",
+          "4657/6561",
+          "14012683/14348907",
+          "34280901955/31381059609"
+        ],
+        [
+          "-1/3",
+          "-4657/6561",
+          "-14012683/14348907",
+          "-34280901955/31381059609"
+        ]
+      ],
+      "decoded": [
+        {
+          "stride": 7,
+          "marker": "2018/2187"
+        },
+        {
+          "stride": 7,
+          "marker": "2018/2187"
+        }
+      ],
+      "acquisition_control": {
+        "start": 1,
+        "intervals": [
+          7,
+          7,
+          7
+        ]
+      }
+    },
+    {
+      "label": "constant",
+      "source_amplitude_thirds": 1,
+      "retained_readings_thirds": [
+        [
+          "547/729",
+          "4883251/4782969",
+          "34280901955/31381059609",
+          "195746497581139/205891132094649"
+        ],
+        [
+          "-547/729",
+          "-4883251/4782969",
+          "-34280901955/31381059609",
+          "-195746497581139/205891132094649"
+        ]
+      ],
+      "decoded": [
+        {
+          "stride": 8,
+          "marker": "5921/6561"
+        },
+        {
+          "stride": 8,
+          "marker": "5921/6561"
+        }
+      ],
+      "acquisition_control": {
+        "start": 6,
+        "intervals": [
+          8,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "label": "different intervals",
+      "source_amplitude_thirds": 1,
+      "retained_readings_thirds": [
+        [
+          "-5/9",
+          "-29/27",
+          "-23/243",
+          "547/729"
+        ],
+        [
+          "5/9",
+          "29/27",
+          "23/243",
+          "-547/729"
+        ]
+      ],
+      "decoded": [
+        null,
+        null
+      ],
+      "acquisition_control": {
+        "start": 2,
+        "intervals": [
+          1,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "label": "blank",
+      "source_amplitude_thirds": 0,
+      "retained_readings_thirds": [
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "decoded": [
+        null,
+        null
+      ],
+      "acquisition_control": {
+        "start": 1,
+        "intervals": [
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  ]
+}

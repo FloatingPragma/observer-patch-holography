@@ -2,6 +2,12 @@
 
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
+## Identifying matter and measuring its mass
+
+Identify candidate matter from repeatable correlations that named observers can follow after preparation. Test both persistent stocks and travelling collective disturbances. State what triggers each subsequent operation and how the detector distinguishes the same excitation from a relay, a stored field or a booked displacement. Establish rest relative to specified stations at the resolution of their range and clock readings. An operational definition of free matter is a research result to establish on the existing law.
+
+Distinguish energy stored on a link, interaction work, guide inertia and rest energy by describing how each is measured. To infer rest mass from recoil, identify the same body on a calibrated momentum and kinetic-energy comparison, justify the mass shell and its signal speed, and predict a held reading. A calibrated preparation from the vacuum offers another energy reference when the reservoir and its exchanged work are accounted for. [Mass comparisons and their units](row_26/mass_gravity/README.md)
+
 ## Emergent universe and observer clocks
 
 In OPH the starting facts are each observer’s own records and the comparisons those observers can agree on. Spacetime and gravity are effective descriptions of those records. Write a gravity theorem’s conclusion as a prediction for named observers, such as how their ranges to a released probe change, which bearing they record or how many ticks separate two identified signals. A finite implication from a measured source to those comparisons establishes the conclusion on its proved domain.

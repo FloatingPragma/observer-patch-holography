@@ -1,5 +1,7 @@
 # Row 30 · Quantum wave equation (Klein–Gordon)
 
+A cap-field boost calibration also responds to charge-free circulation. On a Level 2 birth an independently calibrated material reader can resolve the static part of the transfer’s link energy under the stated echo assumptions. Identifying the same freely moving excitation and its momentum and energy remains necessary for a mass shell. [Birth, boost reader and echo control](../row_30/cap_reading/README.md)
+
 **Well-posed on observer records.** Official requirement ([OW-30](../../../../evaluation/openwave_criteria.json)):
 "Recover the Klein–Gordon energy–momentum relation for propagating matter using independently identifiable spatial and
 temporal observables." [All rows](README.md)

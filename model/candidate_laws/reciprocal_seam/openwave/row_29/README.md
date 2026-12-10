@@ -1,5 +1,7 @@
 # Row 29 · A released electric pulse in Reciprocal Seam
 
+A receiver can count an unknown number of updates from four readings of a calibrated electric line. Two taps on the radius-3,000 face recovered each count from one through eight after rounding to 0.001 charge thirds. A blank leaves all eight possible. Obtaining the same four readings at independently triggered record commits would test the one-update calendar. [Field-update counter and controls](cadence_meter/README.md)
+
 The [Layer 2 receiver test](layer2_receiver/README.md) recovers the same cadence line with opposite sign after a calibrated launch and a held launch. A scalar observer misses that distinction. The experiment predicts 144 held seam increments but does not identify a physical sky direction or proper-clock wavelength.
 
 The [separate receiver and cadence test](two_clock_line/README.md) predicts 16 held measurements of one line at an undriven far tap. Reading every second kick changes its phase marker from +2/3 to −1/9 without changing the field. The physical comparison needs independent clocks on the same tagged phase advance.

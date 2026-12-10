@@ -1,0 +1,82 @@
+{
+  "input_sha256": {
+    "desi_gaussian_bao_ALL_GCcomb_mean.txt": "9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585",
+    "desi_gaussian_bao_ALL_GCcomb_cov.txt": "252a143274c8a07c78694c119617d36594f6d7965d00319ca611c6ffb886e509"
+  },
+  "sources": {
+    "DR2_distance_release": "https://arxiv.org/html/2503.14738v3",
+    "DR2_likelihood_files": "https://github.com/CobayaSampler/bao_data/tree/b7b8a36e9bccb063081f811f323cada21ab5fbdd/desi_bao_dr2",
+    "DR2_full_shape_Lyman_alpha": "https://arxiv.org/html/2607.27410#S5.SS3",
+    "Planck_flat_LCDM": "https://arxiv.org/abs/1807.06209",
+    "DESI_nearby_velocity_and_density_growth": "https://arxiv.org/abs/2512.03230"
+  },
+  "confidence_per_likelihood": 0.95,
+  "number_of_distance_readings": 13,
+  "supplied_fiducial_ruler_Mpc": 147.05,
+  "original_DR2": {
+    "Level_202": {
+      "vacuum_rate_km_s_Mpc": 55.26744968982199,
+      "sound_ruler_Mpc": 147.05,
+      "best_fit_matter_fraction": 0.3275096404092788,
+      "best_fit_chi_squared": 21.593158346599992,
+      "chi_squared_at_fit_enclosure": [
+        21.45986183460626,
+        21.727259465392613
+      ],
+      "ellipsoid_threshold": 22.362032494826938,
+      "intersects_95_percent_ellipsoid": true
+    },
+    "Planck_vacuum_reference": {
+      "vacuum_rate_km_s_Mpc": 55.771209167454856,
+      "sound_ruler_Mpc": 147.05,
+      "best_fit_matter_fraction": 0.321536502657457,
+      "best_fit_chi_squared": 17.70488389558101,
+      "chi_squared_at_fit_enclosure": [
+        17.586249395935585,
+        17.82430654413107
+      ],
+      "ellipsoid_threshold": 22.362032494826938,
+      "intersects_95_percent_ellipsoid": true
+    }
+  },
+  "alternative_forest": {
+    "Level_202": {
+      "vacuum_rate_km_s_Mpc": 55.26744968982199,
+      "sound_ruler_Mpc": 147.05,
+      "best_fit_matter_fraction": 0.3269911100605836,
+      "best_fit_chi_squared": 22.96510096639578,
+      "chi_squared_at_fit_enclosure": [
+        22.81662378546106,
+        23.114790671150068
+      ],
+      "ellipsoid_threshold": 22.362032494826938,
+      "intersects_95_percent_ellipsoid": false,
+      "entire_domain_lower_chi_squared": 22.377167949618716,
+      "dyadic_intervals_covering_unit_domain": 37
+    },
+    "Planck_vacuum_reference": {
+      "vacuum_rate_km_s_Mpc": 55.771209167454856,
+      "sound_ruler_Mpc": 147.05,
+      "best_fit_matter_fraction": 0.32111574338199156,
+      "best_fit_chi_squared": 18.88804478570904,
+      "chi_squared_at_fit_enclosure": [
+        18.747121774251816,
+        19.03015666655899
+      ],
+      "ellipsoid_threshold": 22.362032494826938,
+      "intersects_95_percent_ellipsoid": true
+    }
+  },
+  "planted_matter_and_scale_control": {
+    "vacuum_rate_km_s_Mpc": 27.633724844910994,
+    "sound_ruler_Mpc": 294.1,
+    "best_fit_matter_fraction": 0.2599999993782156,
+    "best_fit_chi_squared": 1.5418096512093485e-13,
+    "chi_squared_at_fit_enclosure": [
+      2.1168999363042324e-14,
+      0.00038069110174885305
+    ],
+    "ellipsoid_threshold": 22.362032494826938,
+    "intersects_95_percent_ellipsoid": true
+  }
+}
