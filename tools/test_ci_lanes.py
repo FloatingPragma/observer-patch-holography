@@ -51,6 +51,10 @@ def test_model_tests_and_replay_suites_run_once_and_gate_ci():
     bound_packages = (
         "model.candidate_laws.reciprocal_seam.openwave.row_02.pair_inertia",
         "model.candidate_laws.reciprocal_seam.openwave.row_13",
+        "model.candidate_laws.reciprocal_seam.openwave.row_02.field_impulse",
+        "model.candidate_laws.reciprocal_seam.openwave.row_12.flux_period",
+        "model.candidate_laws.reciprocal_seam.openwave.row_14.neutral_singlet_profile",
+        "model.candidate_laws.reciprocal_seam.openwave.row_26.charged_area_survey",
     )
     occurrences = Counter()
     for step in job["steps"]:

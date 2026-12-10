@@ -22,6 +22,32 @@ LOG = log(2 * 256 / 0.01)
 SEED = 2026121102
 
 
+class DetectorSampler:
+    """Check each calculated categorical law before reproducing its seeded draw."""
+
+    def __init__(self, generator, reference=None, record=None):
+        self.generator = generator
+        self.reference = reference
+        self.record = record
+        self.used = 0
+
+    def multinomial(self, trials, probabilities):
+        key = f"bank_{self.used}"
+        self.used += 1
+        probabilities = np.asarray(probabilities, dtype=np.float64)
+        if self.reference is not None:
+            original = self.reference[key]
+            if original.shape != probabilities.shape:
+                raise ValueError(f"{key}: detector outcome alphabets differ")
+            variation = np.abs(original - probabilities).sum() / 2
+            if not variation <= 3e-13:
+                raise ValueError(f"{key}: detector probability variation {variation}")
+            probabilities = original
+        if self.record is not None:
+            self.record[key] = probabilities.copy()
+        return self.generator.multinomial(trials, probabilities)
+
+
 def radius(width):
     return width * sqrt(LOG / (2 * SHOTS))
 
@@ -238,7 +264,7 @@ def phase_impulse(rng, n, clock, biases):
     return records
 
 
-def run(archive=None):
+def run(archive=None, *, reference=None, record=None):
     enrollment = json.loads((rims.HERE / "closed-enrollment.json").read_bytes())
     assert enrollment["manifest_sha256"] == rims.MANIFEST
     if archive:
@@ -253,6 +279,7 @@ def run(archive=None):
 
     rng = np.random.Generator(np.random.PCG64(SEED))
     tick = int(rng.binomial(SHOTS, np.sin(0.5) ** 2))
+    rng = DetectorSampler(rng, reference, record)
     clock = [2 * asin(sqrt(x)) for x in interval(tick / SHOTS, radius(1))]
     assert clock[0] < 1 < clock[1] < 1.01
     n = np.arange(-38, 39)
@@ -324,6 +351,9 @@ def run(archive=None):
                     "held_displacement": held_n,
                 }
             )
+    phase_records = phase_impulse(rng, n, clock, biases)
+    if reference is not None and rng.used != len(reference):
+        raise ValueError("Detector bank count differs")
     return {
         "release": "20261203-electric-seams-v1",
         "level": 202,
@@ -341,7 +371,7 @@ def run(archive=None):
         "seed": SEED,
         "panels": series,
         "signed_bias_work_meters": biases,
-        "principal_angle_probe": phase_impulse(rng, n, clock, biases),
+        "principal_angle_probe": phase_records,
     }
 
 
@@ -350,11 +380,16 @@ if __name__ == "__main__":
     parser.add_argument("--archive", type=Path)
     parser.add_argument("--write", action="store_true")
     args = parser.parse_args()
-    out = run(args.archive)
     saved = HERE / "readings.json"
+    probabilities = HERE / "detector-probabilities.npz"
     if args.write:
+        record = {}
+        out = run(args.archive, record=record)
+        np.savez_compressed(probabilities, **record)
         saved.write_text(json.dumps(out, indent=2, allow_nan=False) + "\n")
     else:
+        with np.load(probabilities, allow_pickle=False) as banks:
+            out = run(args.archive, reference=banks)
         compare(out, json.loads(saved.read_bytes()))
     for p in out["panels"]:
         print(
