@@ -8,7 +8,7 @@ Use the registered Level 2 fixture of release `20261203-electric-seams-v1`, mani
 
 Call vacancies at 69 and 71 **A**, and vacancies at 71 and 68 **B**. The nine receivers read their local stocks and share the two empty addresses. Both vacancies must arrive together at the two nominated sites. The reference contact 3–1 has transfer probability \(\sin^2(t/2)\). Its first rising half transfer calibrates \(t=\pi/2\) and its first full transfer calibrates \(t=\pi\). Distances here count translations by one ring site. The original experiment established at least 15/16 probability of adjacency throughout release from A. Its relative separation cannot distinguish where around the ring the adjacent pair arrived.
 
-| Comparison | Local readout |
+| Step | Local readout |
 |---|---|
 | Calibrate the motion | Start at A. At the first half transfer, B gives 1,062 coincidences on 2,000,000 copies. |
 | Hold the phase comparison | Prepare \((A+iB)/\sqrt2\) or \((A-iB)/\sqrt2\). At the first full transfer, A gives 90,219 and 108,552 coincidences on 200,000 copies per preparation. |
