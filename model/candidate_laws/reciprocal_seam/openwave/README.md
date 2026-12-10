@@ -1,5 +1,11 @@
 # Reciprocal Seam OpenWave research
 
+Observers 5 and 7 recorded three beat rates on the same transported neutral stock with equally shaped receiver openings. The first receiver predicted all three held returns at the second. Observer 4 used openings of a different shape and resolved only two rates. [Do three particle lines travel with the particle?](row_10/family_clock/README.md)
+
+Four loop launches and 27 electric readings determined the relative optical weights of all 27 faces on the Level 1 sphere. Those weights predicted 2,415 readings on different launches. Observer 0 then timed a six-tick round trip to observer 33. [Can four electric loops measure an area and predict a distance?](row_28/optical_area/README.md)
+
+For a stock independently found at rest, two moving observers with equal and opposite calibrated rapidities can infer its rest energy from the difference of their mechanical momentum readings, conditional on the material boost law. A shared zero cancels. Swapping the two detectors between matched runs also cancels unequal fixed zeros. [Which two momentum readings would weigh the same stock?](row_02/opposite_boosts/README.md)
+
 Observer 10 sent its negatively charged stock to 13 and received it back. The two exchanges restored the stock and its longitudinal field. Waiting four field records deposited 0.24305–0.24932 work units, and waiting seven deposited 0.10297–0.10924. The field calorimeter agreed with both local work readings. [Where does the energy go when the charge returns?](row_02/closed_field_work/README.md)
 
 Two separately identified negative stocks reached a nominated pair of receivers in 994,829 of 4,194,304 simulated trials. Two alternative exchange laws with a minus sign predicted zero at every exposure on this filled junction. [What carries the minus sign when two charges exchange?](row_07/filled_junction/README.md)

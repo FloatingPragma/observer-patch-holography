@@ -1,7 +1,7 @@
 {
   "schema": "oph.active_surface_inventory.v1",
   "generator": "tools/check_axiom_consistency.py --inventory",
-  "surface_count": 4923,
+  "surface_count": 4926,
   "entry_surfaces": [
     "README.md",
     "README_FR.md",
@@ -16061,6 +16061,11 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/opposite_boosts/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/pair_inertia/CAPTURE.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -16417,6 +16422,11 @@
     },
     {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_09/released_neutral/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_10/family_clock/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -17787,6 +17797,11 @@
     },
     {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_28/mechanism_record/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_28/optical_area/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },

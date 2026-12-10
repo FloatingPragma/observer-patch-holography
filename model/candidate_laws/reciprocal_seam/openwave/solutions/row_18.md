@@ -1,5 +1,7 @@
 # Row 18 · Mesons (π, K) and strange decay
 
+Observers 5 and 7 recorded three beat rates on the same transported neutral stock with equally shaped receiver openings. The first receiver predicted all three held returns at the second. Observer 4 used openings of a different shape and resolved only two rates. [Do three particle lines travel with the particle?](../row_10/family_clock/README.md)
+
 Four observers prepared two electrically neutral colour singlets with opposite phases between three possible positions of a weak constituent. The same two-site detector predicted probabilities of 0.378 and 0.955. On 256 simulated copies of each preparation it clicked 102 and 236 times. Reversing the field dial reversed the readings. [Can three possible positions identify three quark flavours?](../row_18/placement_flavour/README.md)
 
 **Well-posed on observer records.** Official requirement ([OW-18](../../../../evaluation/openwave_criteria.json)):

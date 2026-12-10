@@ -1,5 +1,7 @@
 # Row 28 · Cosmological constant and expansion
 
+Four loop launches and 27 electric readings determined the relative optical weights of all 27 faces on the Level 1 sphere. Those weights predicted 2,415 readings on different launches. Observer 0 then timed a six-tick round trip to observer 33. [Can four electric loops measure an area and predict a distance?](optical_area/README.md)
+
 On the complete Level 1 sphere, observers 0 and 3 calibrated a clock for a two-face cap using one standing pulse. It predicted the fourth seam reading on that pulse. A different pulse with identical initial cap data gave a disjoint reading. [What must two neighbours compare to predict their next reading?](cap_modular_clock/README.md)
 
 Observer 0 timed a reply from every tested seam on three cap rims of the complete Level 3 sphere. Looking at the same rim from its other side gives the same replies. The two area assignments predict different radial delays. This rules out identifying radial depth from those boundary stations alone. [Cap and complement experiment](cap_rim_echo/README.md) · [Independent astronomical comparison with variable matter density](../../../../../code/cosmology/level202_screen/BAO_LCDM.md#can-changing-the-matter-fraction-rescue-a-fixed-vacuum-rate)

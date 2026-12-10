@@ -1,5 +1,7 @@
 # Row 24 · Muon decay
 
+Observers 5 and 7 recorded three beat rates on the same transported neutral stock with equally shaped receiver openings. The first receiver predicted all three held returns at the second. Observer 4 used openings of a different shape and resolved only two rates. [Do three particle lines travel with the particle?](../row_10/family_clock/README.md)
+
 **Well-posed on observer records.** Official requirement ([OW-24](../../../../evaluation/openwave_criteria.json)):
 "Observe an identified muon decay into an electron with neutral products." [All rows](README.md)
 

@@ -1,5 +1,7 @@
 # Reciprocal Seam OpenWave row programme
 
+**Optical area, particle-family clocks and mechanical energy.** [Do three particle lines travel with the particle?](row_10/family_clock/README.md) · [Can four electric loops measure an area and predict a distance?](row_28/optical_area/README.md) · [Which two momentum readings would weigh the same stock?](row_02/opposite_boosts/README.md)
+
 **Binding, exchange signs and closed field work.** [Where does the energy go when the charge returns?](row_02/closed_field_work/README.md) · [What carries the minus sign when two charges exchange?](row_07/filled_junction/README.md) · [What keeps three colour changes together?](row_13/colour_trimer/README.md)
 
 The [Standard Model roster](../particles/standard_model/README.md) tracks the charged recoil, radiation, colour and flavour comparisons. [Can the two ends of a collision agree on the kick?](row_02/charged_recoil_grating/README.md) · [Can a remote charged receiver recognize quantum radiation?](../observer_tests/photon/charge_loop_quantum/README.md) · [Can one receiver distinguish all eight colour directions?](row_12/colour_transmission/README.md) · [Can three possible positions identify three quark flavours?](row_18/placement_flavour/README.md)

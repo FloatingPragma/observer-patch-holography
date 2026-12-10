@@ -1,5 +1,7 @@
 # Row 28 · Cosmological constant
 
+Four loop launches and 27 electric readings determined the relative optical weights of all 27 faces on the Level 1 sphere. Those weights predicted 2,415 readings on different launches. Observer 0 then timed a six-tick round trip to observer 33. [Can four electric loops measure an area and predict a distance?](../row_28/optical_area/README.md)
+
 On the complete Level 1 sphere, observers 0 and 3 calibrated a clock for a two-face cap using one standing pulse. It predicted the fourth seam reading on that pulse. A different pulse with identical initial cap data gave a disjoint reading. [What must two neighbours compare to predict their next reading?](../row_28/cap_modular_clock/README.md)
 
 An observer who listens only to a cap’s rim receives identical round trips from the complementary cap on the complete Level 3 sphere. Distinguishing their proposed areal radii requires an independently tagged radial endpoint. In the separate sky comparison, changing the matter fraction admits the conditional Level 202 rate on original DESI DR2. Replacing the forest pair excludes it across the full matter range at the same supplied ruler in a per-likelihood 95% test. [Rim experiment](../row_28/cap_rim_echo/README.md) · [Survey assumptions and controls](../../../../../code/cosmology/level202_screen/BAO_LCDM.md#can-changing-the-matter-fraction-rescue-a-fixed-vacuum-rate)

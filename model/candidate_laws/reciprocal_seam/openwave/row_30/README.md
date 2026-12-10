@@ -1,5 +1,7 @@
 # Row 30 · Which matter waves obey a Klein–Gordon relation?
 
+For a stock independently found at rest, two moving observers with equal and opposite calibrated rapidities can infer its rest energy from the difference of their mechanical momentum readings, conditional on the material boost law. A shared zero cancels. Swapping the two detectors between matched runs also cancels unequal fixed zeros. [Which two momentum readings would weigh the same stock?](../row_02/opposite_boosts/README.md)
+
 Above the same polarized material ground, the lowest three-colour-change line at the alternating translation phase carried 0.65559–0.67760 exchange units and had zero current within resolution. Both neighbouring phase bins had lower energies, 0.5893–0.6115, and opposite currents. [What energy does a bound, stationary colour pattern have?](../row_13/colour_trimer/README.md)
 
 On a periodic guide, two measurements of moving neutral matter predicted a stationary transition of 0.000159802–0.000160591 exchange-energy units. The independent stationary clock gave 0.000159884–0.000160424. [Can moving matter predict a rest energy?](inferred_rest_gap/README.md)
