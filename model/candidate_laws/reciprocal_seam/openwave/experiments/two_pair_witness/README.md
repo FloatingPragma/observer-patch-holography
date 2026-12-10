@@ -66,7 +66,7 @@ The receipt gives nine expected setting tables from the conditional pointer repl
 
 ## Replay
 
-The freeze is `251058e969fefa2ed82d38c910b3c899a4755b3c` with protocol SHA-256 `18b464c5cbc6c7536a933043149ac550501e67bf098ab8f1547bbd5ccc07c887`. The held export SHA-256 is `095a774cad58881f577169e94685bc6b39b7e20d994523992e2a60de219f1180`. The protocol binds both development exports, the Wasm and the registered manifest digests. The replay used Node 22.22.3, Python 3.14.4, NumPy 2.4.4 and SciPy 1.17.1. Use a clean OPH clone with the study branch and freeze in its history. For a local-only branch, `git clone --branch agent/oph-two-pair-witness-0 /path/to/arithmon-checkout /path/to/replay-checkout` suffices.
+The freeze is `251058e969fefa2ed82d38c910b3c899a4755b3c` with protocol SHA-256 `18b464c5cbc6c7536a933043149ac550501e67bf098ab8f1547bbd5ccc07c887`. The held export SHA-256 is `095a774cad58881f577169e94685bc6b39b7e20d994523992e2a60de219f1180`. The protocol binds both development exports, the Wasm and the registered manifest digests. The replay used Node 22.22.3, Python 3.14.4, NumPy 2.4.4 and SciPy 1.17.1. A second replay on macOS with Node 25.8.1, Python 3.13.7, NumPy 2.3.5 and SciPy 1.16.3 returns every deposited number within $1.6\times10^{-14}$ and the same synthetic counts. Use an OPH clone with its full history. The verifier reads the freeze commit from it.
 
 ```sh
 P=model/candidate_laws/reciprocal_seam/openwave/experiments/two_pair_witness
@@ -83,17 +83,9 @@ node "$LDC_ROOT/science/pair_field/export_pairs.mjs" "$PAIR_WORK/held" 4 --seed 
 python3 -B "$P/study.py" confirm --ldc-root "$LDC_ROOT" --data "$PAIR_WORK/held" --protocol "$P/protocol.json" --output "$PAIR_WORK/level4-result.json"
 python3 -B "$P/verify_held.py" --ldc-root "$LDC_ROOT" --receipt "$P/receipt.json"
 python3 -B -m pytest -q -W error "$P"
-python3 -B -m model evaluate --check
-python3 -B tools/check_observables.py
-python3 -B tools/check_public_surface_claims.py
-python3 -B tools/check_axiom_consistency.py --check-inventory
-python3 -B tools/check_docs_policy.py --check
-python3 -B tools/check_private_links.py
-OPH_BASE=e001d5aa867d6a8c5fb39e68f5dd3a8e2e823def
-git diff --check "$OPH_BASE"...HEAD
 ```
 
-The held verifier makes temporary exports, independently selects the held pair from enrolled darts, rebuilds joint pointer probabilities and inverts the table to check the B-transpose diagnostic. It replays the pilot, the synthetic draw and all numerical decisions. For each of the held prediction and the mutual-phase-off control, it also recomputes the maximum absolute difference between the Gaussian and pointer tables. The deposited difference must be nonnegative and agree with the replay to absolute tolerance $10^{-12}$. The deposited receipt and the computation committed at the protocol freeze retain their original bytes. Preserve the freeze commit in the history when integrating the branch.
+The held verifier makes temporary exports, independently selects the held pair from enrolled darts, rebuilds joint pointer probabilities and inverts the table to check the B-transpose diagnostic. It replays the pilot, the synthetic draw and all numerical decisions. For each of the held prediction and the mutual-phase-off control, it also recomputes the maximum absolute difference between the Gaussian and pointer tables. The deposited difference must be nonnegative and agree with the replay to absolute tolerance $10^{-12}$. The deposited receipt and the computation committed at the protocol freeze retain their original bytes.
 
 To score two held trial logs, add `--score-trials logs.json` to the held-verification command above. The scorer takes the required $D=94$ from the verified Level 4 receipt. It rejects a submitted count of 48 before joining or scoring any of those trials. The JSON supplies `protocol_sha256`, `D` and arrays `A`, `B` of entries with integer `id`, `axis`, integer local `count` and `sign` equal to 1, −1, `"refused"` or `"invalid"`. Trial IDs start at zero and follow the frozen bank order. Both owners' local counts must equal the verified $D$ on every attempt. The arithmetic result is an ideal bound for the submitted logs. Source acquisition and native calibration are independent qualifications.
 
