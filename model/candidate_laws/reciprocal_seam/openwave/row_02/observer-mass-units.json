@@ -1,4 +1,141 @@
 {
+  "candidate_energies": {
+    "assumption": "Assign the electron benchmark to the 43-unit compact line and transfer its exchange scale to each listed preparation.",
+    "eV_per_exchange_unit": 11883.69652767442,
+    "intervals": {
+      "bound_negative_clock": {
+        "exchange_units": [
+          0.6626303965493392,
+          0.7189868664013133
+        ],
+        "conditional_eV": [
+          7874.498542604906,
+          8544.221727696799
+        ]
+      },
+      "bound_negative_work": {
+        "exchange_units": [
+          0.6424551542210891,
+          0.735610908706157
+        ],
+        "conditional_eV": [
+          7634.74208540369,
+          8741.776801510781
+        ]
+      },
+      "neutral_stationary_mode_gap": {
+        "exchange_units": [
+          0.000159884,
+          0.000160424
+        ],
+        "conditional_eV": [
+          1.900012935630697,
+          1.906430131755641
+        ]
+      },
+      "neutral_gap_from_motion": {
+        "exchange_units": [
+          0.000159802,
+          0.000160591
+        ],
+        "conditional_eV": [
+          1.8990384725154277,
+          1.9084147090757626
+        ]
+      },
+      "stationary_colour_line": {
+        "exchange_units": [
+          0.655596,
+          0.677597
+        ],
+        "conditional_eV": [
+          7790.903908757238,
+          8052.357116062603
+        ]
+      },
+      "prepared_three_colour_mean": {
+        "exchange_units": [
+          0.715412,
+          0.737413
+        ],
+        "conditional_eV": [
+          8501.739100256613,
+          8763.192307561976
+        ]
+      },
+      "intact_vacant_chamber_one_stock_band_enclosure": {
+        "exchange_units": [
+          40,
+          54
+        ],
+        "conditional_eV": [
+          475347.86110697675,
+          641719.6124944186
+        ]
+      },
+      "whole_assembly_with_spectator_up_singlet": {
+        "exchange_units": [
+          18.95156702,
+          18.988347179999998
+        ],
+        "conditional_eV": [
+          225214.67118956303,
+          225651.75544924234
+        ]
+      },
+      "whole_assembly_with_spectator_down_singlet": {
+        "exchange_units": [
+          18.02522832,
+          18.06200848
+        ],
+        "conditional_eV": [
+          214206.34319692262,
+          214643.4274566019
+        ]
+      },
+      "whole_assembly_with_spectator_up_doublet": {
+        "exchange_units": [
+          18.242626220000002,
+          18.27940638
+        ],
+        "conditional_eV": [
+          216789.83386627634,
+          217226.91812595565
+        ]
+      },
+      "whole_assembly_with_spectator_down_doublet": {
+        "exchange_units": [
+          18.23954552,
+          18.27632568
+        ],
+        "conditional_eV": [
+          216753.2237623835,
+          217190.30802206282
+        ]
+      },
+      "loaded_guide_positive_three_colours_and_upper": {
+        "exchange_units": [
+          18.989474824288997,
+          19.011982389711
+        ],
+        "conditional_eV": [
+          225665.15603176397,
+          225932.62910881583
+        ]
+      },
+      "loaded_guide_negative_one_lower": {
+        "exchange_units": [
+          16.988879731289,
+          17.011387296711003
+        ],
+        "conditional_eV": [
+          201890.69107179742,
+          202158.1641488493
+        ]
+      }
+    },
+    "scope": "Each interval retains its source's preparation, reference and uncertainty. The 40 to 54 enclosure is structural. No entry assigns a free Standard Model particle mass."
+  },
   "illustrative_inertia_calibration": {
     "seconds_per_exchange": 1.0296523313752218e-43,
     "metres_per_guide_port_assumed": 1.6162551898151262e-35,

@@ -45,6 +45,71 @@ def matching_hand(rng):
     }
 
 
+def candidate_energy_intervals():
+    """Express compatible simulated readings on the specified 43-unit convention."""
+    law = HERE.parents[1]
+    charged = json.loads((HERE / "stationary_recoil_lines/readings.json").read_bytes())
+    neutral = json.loads(
+        (law / "openwave/row_30/inferred_rest_gap/readings.json").read_bytes()
+    )
+    trimer = json.loads(
+        (law / "openwave/row_13/colour_trimer/readings.json").read_bytes()
+    )
+    quarks = json.loads(
+        (law / "particles/standard_model/quark-spectroscopy.json").read_bytes()
+    )
+    rest = neutral["records"]["eta2_k0"]
+    intervals = {
+        "bound_negative_clock": charged["inferred_beat_frequency"],
+        "bound_negative_work": charged["work_meter_first_gap"],
+        "neutral_stationary_mode_gap": [
+            v / 1e9 for v in rest["observed_transition_nano_exchange_units"]
+        ],
+        "neutral_gap_from_motion": [
+            v / 1e9 for v in rest["forecast_transition_nano_exchange_units"]
+        ],
+        "stationary_colour_line": [
+            v / 1e6
+            for v in trimer["line_against_polarized_ground"]["5"]["work_millionths"]
+        ],
+        "prepared_three_colour_mean": [
+            v / 1e6
+            for v in trimer["work_and_position"]["compact_plus"]["work_millionths"]
+        ],
+        "intact_vacant_chamber_one_stock_band_enclosure": [40, 54],
+    }
+    radius = quarks["simultaneous_99_energy_radius"]
+    for panel in ("up_singlet", "down_singlet", "up_doublet", "down_doublet"):
+        center = quarks["panels"][panel]["energy_estimate"]
+        intervals["whole_assembly_with_spectator_" + panel] = [
+            center - radius,
+            center + radius,
+        ]
+    guarded = json.loads(
+        (law / "particles/standard_model/conjugate-release.json").read_bytes()
+    )["guides"]["guarded"]
+    for preparation in ("positive_three_colours_and_upper", "negative_one_lower"):
+        meter = guarded[preparation]["source_calorimeter"]
+        energy, uncertainty = meter["energy_estimate"], meter["joint_99_radius"]
+        intervals["loaded_guide_" + preparation] = [
+            energy - uncertainty,
+            energy + uncertainty,
+        ]
+    ev_per_unit = ELECTRON_MEV * 1e6 / 43
+    return {
+        "assumption": "Assign the electron benchmark to the 43-unit compact line and transfer its exchange scale to each listed preparation.",
+        "eV_per_exchange_unit": ev_per_unit,
+        "intervals": {
+            name: {
+                "exchange_units": band,
+                "conditional_eV": [v * ev_per_unit for v in band],
+            }
+            for name, band in intervals.items()
+        },
+        "scope": "Each interval retains its source's preparation, reference and uncertainty. The 40 to 54 enclosure is structural. No entry assigns a free Standard Model particle mass.",
+    }
+
+
 def measure():
     sources = json.loads((HERE / "charged-stock-guide.json").read_bytes())[
         "two_booked_guides"
@@ -127,6 +192,7 @@ def measure():
         for g in guides
     ]
     return {
+        "candidate_energies": candidate_energy_intervals(),
         "illustrative_inertia_calibration": {
             "seconds_per_exchange": tau,
             "metres_per_guide_port_assumed": pitch,
@@ -155,7 +221,7 @@ if __name__ == "__main__":
         if results != json.loads(OUT.read_bytes()):
             raise ValueError("Observer balances changed")
         print(
-            "Verified two observer balances, two guide readouts and both conditional conversions."
+            "Verified two observer balances, the guide readouts and the conditional candidate energy intervals."
         )
     else:
         print(json.dumps(results, indent=2))
