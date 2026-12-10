@@ -1,0 +1,476 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "observer_ring": [
+    1557806850,
+    1557806145,
+    1557806147,
+    1557806144,
+    1557804672,
+    1557804864,
+    1557804352,
+    1557806464,
+    1557806848,
+    1557806851
+  ],
+  "external_reference_tree_integer_flux": [
+    [
+      1557806851,
+      1557806848,
+      1
+    ],
+    [
+      1557806848,
+      1557806464,
+      2
+    ],
+    [
+      1557806464,
+      1557804352,
+      3
+    ],
+    [
+      1557804352,
+      1557804864,
+      4
+    ],
+    [
+      1557804864,
+      1557804672,
+      5
+    ],
+    [
+      1557804672,
+      1557806144,
+      6
+    ],
+    [
+      1557806144,
+      1557806147,
+      7
+    ],
+    [
+      1557806147,
+      1557806145,
+      8
+    ],
+    [
+      1557806145,
+      1557806850,
+      9
+    ],
+    [
+      1557806857,
+      1557806859,
+      0
+    ],
+    [
+      1557806859,
+      1557806858,
+      0
+    ],
+    [
+      1557806858,
+      1557806905,
+      0
+    ],
+    [
+      1557806905,
+      1557806910,
+      -3
+    ],
+    [
+      1557806910,
+      1557806898,
+      -6
+    ],
+    [
+      1557806898,
+      1557806853,
+      -9
+    ],
+    [
+      1557806853,
+      1557806861,
+      -12
+    ],
+    [
+      1557806861,
+      1557806863,
+      -11
+    ],
+    [
+      1557806863,
+      1557806862,
+      -10
+    ],
+    [
+      1557806850,
+      1557806862,
+      10
+    ]
+  ],
+  "copies_per_independent_bank": 4194304,
+  "duration_half_transfer_counts": 2097255,
+  "half_transfer_action_millionths": [
+    1568645,
+    1573046
+  ],
+  "two_plus_one": {
+    "dimension": 90,
+    "below_one": 0,
+    "at_one": 1
+  },
+  "three_free": {
+    "dimension": 100,
+    "below_one": 0,
+    "at_one": 0
+  },
+  "trimer_in_symmetric_colour_sector": {
+    "lowest_energy_millionths": [
+      667000,
+      667500
+    ],
+    "next_energy": 1,
+    "compact_probability_percent_bounds": [
+      79,
+      80
+    ],
+    "twice_energy_polynomial": [
+      1,
+      -58,
+      1499,
+      -22834,
+      228345,
+      -1579104,
+      7740856,
+      -27087896,
+      67105744,
+      -114658784,
+      128085120,
+      -83845632,
+      24266752
+    ]
+  },
+  "work_and_position": {
+    "compact_plus": {
+      "accepted_at_translation_bin_five": 4194304,
+      "odd_exchange_counts": [
+        304577,
+        304337,
+        304918,
+        304104,
+        304638,
+        304257,
+        304681,
+        305110,
+        305497,
+        304675
+      ],
+      "work_millionths": [
+        715412,
+        737413
+      ],
+      "certified_min_weight_millionths": 788551,
+      "all_waits_contiguous_min_millionths": 334722,
+      "contiguous_at_0_pulses": {
+        "hits": 3774862,
+        "interval_millionths": [
+          898897,
+          901098
+        ]
+      },
+      "contiguous_at_1_pulses": {
+        "hits": 2951013,
+        "interval_millionths": [
+          702476,
+          704677
+        ]
+      },
+      "contiguous_at_3_pulses": {
+        "hits": 3459381,
+        "interval_millionths": [
+          823680,
+          825881
+        ]
+      },
+      "forecast_three_pulses_millionths": [
+        792824,
+        856303
+      ]
+    },
+    "phase_reversed": {
+      "accepted_at_translation_bin_five": 4194304,
+      "odd_exchange_counts": [
+        660667,
+        660971,
+        660901,
+        660741,
+        659903,
+        660415,
+        660589,
+        660637,
+        660086,
+        660004
+      ],
+      "work_millionths": [
+        1563734,
+        1585735
+      ],
+      "contiguous_at_0_pulses": {
+        "hits": 3775840,
+        "interval_millionths": [
+          899130,
+          901331
+        ]
+      },
+      "contiguous_at_1_pulses": {
+        "hits": 1015747,
+        "interval_millionths": [
+          241072,
+          243273
+        ]
+      },
+      "contiguous_at_3_pulses": {
+        "hits": 2122411,
+        "interval_millionths": [
+          504922,
+          507123
+        ]
+      },
+      "forecast_three_pulses_millionths": [
+        474333,
+        537812
+      ]
+    }
+  },
+  "constituent_readers": {
+    "colour_centre_red_blue": {
+      "returns": 4194304,
+      "interval_millionths": [
+        998899,
+        1000000
+      ]
+    },
+    "colour_centre_green_blue": {
+      "returns": 4194304,
+      "interval_millionths": [
+        998899,
+        1000000
+      ]
+    },
+    "noncentral_turn_red_blue": {
+      "returns": 1048441,
+      "interval_millionths": [
+        248867,
+        251068
+      ]
+    },
+    "noncentral_turn_green_blue": {
+      "returns": 1046055,
+      "interval_millionths": [
+        248298,
+        250499
+      ]
+    },
+    "occupied_vs_empty_arm": {
+      "returns": 1048103,
+      "interval_millionths": [
+        248787,
+        250988
+      ]
+    },
+    "colour_replacement_excess_thirds": [
+      0,
+      0
+    ],
+    "swap_to_upper_endpoint_flux_thirds": -1
+  },
+  "pinned_separation_work": {
+    "separation_1_parity_-1": {
+      "odd_counts": 840318,
+      "work_millionths": [
+        1992474,
+        2014475
+      ]
+    },
+    "separation_1_parity_1": {
+      "odd_counts": 419473,
+      "work_millionths": [
+        989101,
+        1011102
+      ]
+    },
+    "separation_2_parity_-1": {
+      "odd_counts": 839141,
+      "work_millionths": [
+        1989667,
+        2011669
+      ]
+    },
+    "separation_2_parity_1": {
+      "odd_counts": 838264,
+      "work_millionths": [
+        1987577,
+        2009578
+      ]
+    },
+    "separation_3_parity_-1": {
+      "odd_counts": 838800,
+      "work_millionths": [
+        1988854,
+        2010856
+      ]
+    },
+    "separation_3_parity_1": {
+      "odd_counts": 839022,
+      "work_millionths": [
+        1989384,
+        2011385
+      ]
+    },
+    "separation_4_parity_-1": {
+      "odd_counts": 839355,
+      "work_millionths": [
+        1990178,
+        2012179
+      ]
+    },
+    "separation_4_parity_1": {
+      "odd_counts": 838210,
+      "work_millionths": [
+        1987448,
+        2009449
+      ]
+    }
+  },
+  "sharp_three_neighbours_translation_bin_five": 418754,
+  "line_against_polarized_ground": {
+    "0": {
+      "odd_work_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "work_millionths": [
+        0,
+        11001
+      ],
+      "current_plus_minus_banks": [
+        978478,
+        978238
+      ],
+      "current_millionths": [
+        -1072,
+        1129
+      ]
+    },
+    "4": {
+      "odd_work_counts": [
+        251486,
+        252192,
+        252920,
+        251328,
+        250851,
+        252447,
+        251987,
+        251796,
+        251567,
+        251426
+      ],
+      "work_millionths": [
+        589337,
+        611339
+      ],
+      "current_plus_minus_banks": [
+        328055,
+        856736
+      ],
+      "current_millionths": [
+        -64124,
+        -61923
+      ]
+    },
+    "5": {
+      "odd_work_counts": [
+        279693,
+        279445,
+        278513,
+        279674,
+        280651,
+        279468,
+        279289,
+        279272,
+        280560,
+        279344
+      ],
+      "work_millionths": [
+        655596,
+        677597
+      ],
+      "current_plus_minus_banks": [
+        511309,
+        512302
+      ],
+      "current_millionths": [
+        -1219,
+        982
+      ]
+    },
+    "6": {
+      "odd_work_counts": [
+        251324,
+        252302,
+        251572,
+        251428,
+        251919,
+        251715,
+        252182,
+        252076,
+        251653,
+        252404
+      ],
+      "work_millionths": [
+        589474,
+        611476
+      ],
+      "current_plus_minus_banks": [
+        856539,
+        328009
+      ],
+      "current_millionths": [
+        61905,
+        64106
+      ]
+    },
+    "polarized_blank_odd_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "internal_exchange_controls": {
+    "symmetric": [
+      0,
+      0
+    ],
+    "rephased": [
+      2096082,
+      2096323
+    ]
+  }
+}

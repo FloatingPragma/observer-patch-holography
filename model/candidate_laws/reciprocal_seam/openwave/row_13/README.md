@@ -1,5 +1,7 @@
 # Row 13 · Can three quark-like constituents bind?
 
+On ten enrolled owners, observers measured 0.7154–0.7375 exchange units for three colour changes. Every breakup into a separate pair and single, or into three singles, costs at least one unit at the selected translation phase. The finite calculation and the measured energy give at least a 33.47% chance of finding all three consecutive at every wait. [What keeps three colour changes together?](colour_trimer/README.md)
+
 On the enrolled path 2–5–7, two contacts acting together return the middle stock to its original state while the endpoints undergo a coherent partial exchange. The probability of exchanging two different endpoint colours is three quarters. [Can two separated colour stocks interact through a neighbour?](../row_22/endpoint_exchange/README.md)
 
 Two receivers can identify the three pairs in a repeatable hidden singlet preparation with probability 99.318% from eleven independent copies. Colour-specific binding and spontaneous formation are open. [Observer comparison](../row_13/grouping_records/README.md)

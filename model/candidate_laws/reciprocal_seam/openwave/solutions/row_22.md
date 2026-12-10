@@ -1,5 +1,7 @@
 # Row 22 · Strong force: confinement
 
+Two colour changes at adjacent sites cost one exchange unit in the symmetric ordering and two in the antisymmetric ordering. At separations of two, three and four ring steps, both preparations cost two units. Every site had the same electric charge in both settings. [How does the work to separate two colour changes depend on distance?](../row_13/colour_trimer/README.md)
+
 On the enrolled path 2–5–7, two contacts acting together return the middle stock to its original state while the endpoints undergo a coherent partial exchange. The probability of exchanging two different endpoint colours is three quarters. [Can two separated colour stocks interact through a neighbour?](../row_22/endpoint_exchange/README.md)
 
 Observers 2, 5 and 7 prepared one colour singlet on three occupied sites. Observer 2 turned its stock, and 7 measured its own stock after two controlled exchanges. Its readings separated eight colour directions while every site kept the same electric charge. Reversing two source commands gave a predicted difference of 0.36416 in detector probability. The independent simulated counts gave 0.36087. [Can one receiver distinguish all eight colour directions?](../row_12/colour_transmission/README.md)

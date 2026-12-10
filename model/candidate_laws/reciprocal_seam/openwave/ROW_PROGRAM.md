@@ -1,5 +1,7 @@
 # Reciprocal Seam OpenWave row programme
 
+**Binding, exchange signs and closed field work.** [Where does the energy go when the charge returns?](row_02/closed_field_work/README.md) · [What carries the minus sign when two charges exchange?](row_07/filled_junction/README.md) · [What keeps three colour changes together?](row_13/colour_trimer/README.md)
+
 The [Standard Model roster](../particles/standard_model/README.md) tracks the charged recoil, radiation, colour and flavour comparisons. [Can the two ends of a collision agree on the kick?](row_02/charged_recoil_grating/README.md) · [Can a remote charged receiver recognize quantum radiation?](../observer_tests/photon/charge_loop_quantum/README.md) · [Can one receiver distinguish all eight colour directions?](row_12/colour_transmission/README.md) · [Can three possible positions identify three quark flavours?](row_18/placement_flavour/README.md)
 
 | Shared problem | What the observers can establish | Deciding measurement |

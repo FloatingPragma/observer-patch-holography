@@ -1,5 +1,9 @@
 # Charged leptons and neutrinos
 
+Observer 10 sent its negatively charged stock to 13 and received it back. The two exchanges restored the stock and its longitudinal field. Waiting four field records deposited 0.24305–0.24932 work units, and waiting seven deposited 0.10297–0.10924. The field calorimeter agreed with both local work readings. [Where does the energy go when the charge returns?](../../openwave/row_02/closed_field_work/README.md)
+
+Two separately identified negative stocks reached a nominated pair of receivers in 994,829 of 4,194,304 simulated trials. Two alternative exchange laws with a minus sign predicted zero at every exposure on this filled junction. [What carries the minus sign when two charges exchange?](../../openwave/row_07/filled_junction/README.md)
+
 [Which energy does a stationary charge register?](../../openwave/row_02/stationary_recoil_lines/README.md) · [Can moving matter predict a rest energy?](../../openwave/row_30/inferred_rest_gap/README.md)
 
 [Can the two ends of a collision agree on the kick?](../../openwave/row_02/charged_recoil_grating/README.md)

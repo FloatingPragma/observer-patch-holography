@@ -1,5 +1,9 @@
 # Row 02 · Electron rest energy
 
+Observer 10 sent its negatively charged stock to 13 and received it back. The two exchanges restored the stock and its longitudinal field. Waiting four field records deposited 0.24305–0.24932 work units, and waiting seven deposited 0.10297–0.10924. The field calorimeter agreed with both local work readings. [Where does the energy go when the charge returns?](../row_02/closed_field_work/README.md)
+
+Above the same polarized material ground, the lowest three-colour-change line at the alternating translation phase carried 0.65559–0.67760 exchange units and had zero current within resolution. Both neighbouring phase bins had lower energies, 0.5893–0.6115, and opposite currents. [What energy does a bound, stationary colour pattern have?](../row_13/colour_trimer/README.md)
+
 On a closed ten-site circuit, the same localized negative charge gave a bound excitation frequency of 0.6626–0.7190 radians per unit of exchange action. An independent measurement of the electric and exchange energy difference gave 0.6424–0.7357 exchange-energy units. [Which energy does a stationary charge register?](../row_02/stationary_recoil_lines/README.md)
 
 On a periodic guide, two measurements of moving neutral matter predicted a stationary transition of 0.000159802–0.000160591 exchange-energy units. The independent stationary clock gave 0.000159884–0.000160424. [Can moving matter predict a rest energy?](../row_30/inferred_rest_gap/README.md)

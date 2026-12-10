@@ -1,5 +1,7 @@
 # Row 12 · Fractional winding on the Level 202 slice
 
+On ten enrolled owners, observers measured 0.7154–0.7375 exchange units for three colour changes. Every breakup into a separate pair and single, or into three singles, costs at least one unit at the selected translation phase. The finite calculation and the measured energy give at least a 33.47% chance of finding all three consecutive at every wait. [What keeps three colour changes together?](../row_13/colour_trimer/README.md)
+
 On the enrolled path 2–5–7, two contacts acting together return the middle stock to its original state while the endpoints undergo a coherent partial exchange. The probability of exchanging two different endpoint colours is three quarters. [Can two separated colour stocks interact through a neighbour?](../row_22/endpoint_exchange/README.md)
 
 Observers 2, 5 and 7 prepared one colour singlet on three occupied sites. Observer 2 turned its stock, and 7 measured its own stock after two controlled exchanges. Its readings separated eight colour directions while every site kept the same electric charge. Reversing two source commands gave a predicted difference of 0.36416 in detector probability. The independent simulated counts gave 0.36087. [Can one receiver distinguish all eight colour directions?](colour_transmission/README.md)

@@ -1,5 +1,7 @@
 # Row 08 · Antimatter and annihilation
 
+Observer 10 sent its negatively charged stock to 13 and received it back. The two exchanges restored the stock and its longitudinal field. Waiting four field records deposited 0.24305–0.24932 work units, and waiting seven deposited 0.10297–0.10924. The field calorimeter agreed with both local work readings. [Where does the energy go when the charge returns?](../row_02/closed_field_work/README.md)
+
 **Well-posed on observer records.** Official requirement ([OW-08](../../../../evaluation/openwave_criteria.json)):
 "Observe a particle and its conjugate convert into radiation. Resolve the two- and three-photon positronium channels as
 follow-up measurements." [All rows](README.md)

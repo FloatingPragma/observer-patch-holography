@@ -1,5 +1,7 @@
 # Row 06 · Spin ħ/2
 
+Two separately identified negative stocks reached a nominated pair of receivers in 994,829 of 4,194,304 simulated trials. Two alternative exchange laws with a minus sign predicted zero at every exposure on this filled junction. [What carries the minus sign when two charges exchange?](../row_07/filled_junction/README.md)
+
 **Well-posed observation with a mechanism clause.** The requirement names the field of the electron state as the
 carrier of the angular momentum. Official requirement ([OW-06](../../../../evaluation/openwave_criteria.json)):
 "Measure angular momentum of magnitude ℏ/2 carried by the field of the same electron state." [All rows](README.md)

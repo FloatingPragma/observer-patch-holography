@@ -1,5 +1,7 @@
 # Row 07 · Spin statistics
 
+Two separately identified negative stocks reached a nominated pair of receivers in 994,829 of 4,194,304 simulated trials. Two alternative exchange laws with a minus sign predicted zero at every exposure on this filled junction. [What carries the minus sign when two charges exchange?](../row_07/filled_junction/README.md)
+
 **Well-posed on observer records.** Official requirement ([OW-07](../../../../evaluation/openwave_criteria.json)):
 "Interfere a full rotation, or a two-core exchange, with a reference and recover a minus sign. A dynamically selected
 half-turn discriminated from a polar control provides intermediate evidence." [All rows](README.md)

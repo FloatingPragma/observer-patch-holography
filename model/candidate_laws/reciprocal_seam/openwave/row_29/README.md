@@ -1,5 +1,7 @@
 # Row 29 · A released electric pulse in Reciprocal Seam
 
+Observer 10 sent its negatively charged stock to 13 and received it back. The two exchanges restored the stock and its longitudinal field. Waiting four field records deposited 0.24305–0.24932 work units, and waiting seven deposited 0.10297–0.10924. The field calorimeter agreed with both local work readings. [Where does the energy go when the charge returns?](../row_02/closed_field_work/README.md)
+
 On the complete Level 1 sphere, observers 0 and 3 calibrated a clock for a two-face cap using one standing pulse. It predicted the fourth seam reading on that pulse. A different pulse with identical initial cap data gave a disjoint reading. [What must two neighbours compare to predict their next reading?](../row_28/cap_modular_clock/README.md)
 
 A source sent a charge along two routes, brought it home and recorded which interference outcome it got. On 105,166 launches selected by one source outcome, the distant charge counted 33,803 positive readings. Its mean sign lay between −0.36632 and −0.34793. The calibrated upper bound on the magnitude for a mixture of coherent pulses was 0.28222. [Can a remote charged receiver recognize quantum radiation?](../../observer_tests/photon/charge_loop_quantum/README.md)

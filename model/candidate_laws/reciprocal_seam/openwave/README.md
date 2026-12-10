@@ -1,5 +1,11 @@
 # Reciprocal Seam OpenWave research
 
+Observer 10 sent its negatively charged stock to 13 and received it back. The two exchanges restored the stock and its longitudinal field. Waiting four field records deposited 0.24305–0.24932 work units, and waiting seven deposited 0.10297–0.10924. The field calorimeter agreed with both local work readings. [Where does the energy go when the charge returns?](row_02/closed_field_work/README.md)
+
+Two separately identified negative stocks reached a nominated pair of receivers in 994,829 of 4,194,304 simulated trials. Two alternative exchange laws with a minus sign predicted zero at every exposure on this filled junction. [What carries the minus sign when two charges exchange?](row_07/filled_junction/README.md)
+
+On ten enrolled owners, observers measured 0.7154–0.7375 exchange units for three colour changes. Every breakup into a separate pair and single, or into three singles, costs at least one unit at the selected translation phase. The finite calculation and the measured energy give at least a 33.47% chance of finding all three consecutive at every wait. [What keeps three colour changes together?](row_13/colour_trimer/README.md)
+
 [Can moving matter predict a rest energy?](row_30/inferred_rest_gap/README.md) · [Which energy does a stationary charge register?](row_02/stationary_recoil_lines/README.md) · [Can two separated colour stocks interact through a neighbour?](row_22/endpoint_exchange/README.md) · [What must two neighbours compare to predict their next reading?](row_28/cap_modular_clock/README.md)
 
 [Can the two ends of a collision agree on the kick?](row_02/charged_recoil_grating/README.md) · [Can a remote charged receiver recognize quantum radiation?](../observer_tests/photon/charge_loop_quantum/README.md) · [Can one receiver distinguish all eight colour directions?](row_12/colour_transmission/README.md) · [Can three possible positions identify three quark flavours?](row_18/placement_flavour/README.md)

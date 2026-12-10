@@ -1,5 +1,9 @@
 # What matches a quark in the observer records?
 
+On ten enrolled owners, observers measured 0.7154–0.7375 exchange units for three colour changes. Every breakup into a separate pair and single, or into three singles, costs at least one unit at the selected translation phase. The finite calculation and the measured energy give at least a 33.47% chance of finding all three consecutive at every wait. [What keeps three colour changes together?](../../openwave/row_13/colour_trimer/README.md)
+
+Two colour changes at adjacent sites cost one exchange unit in the symmetric ordering and two in the antisymmetric ordering. At separations of two, three and four ring steps, both preparations cost two units. Every site had the same electric charge in both settings. [How does the work to separate two colour changes depend on distance?](../../openwave/row_13/colour_trimer/README.md)
+
 [Can two separated colour stocks interact through a neighbour?](../../openwave/row_22/endpoint_exchange/README.md)
 
 [Can three possible positions identify three quark flavours?](../../openwave/row_18/placement_flavour/README.md) · [Can one receiver distinguish all eight colour directions?](../../openwave/row_12/colour_transmission/README.md)
