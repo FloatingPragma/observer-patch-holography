@@ -1,5 +1,7 @@
 # Row 30 · Which matter waves obey a Klein–Gordon relation?
 
+The first shift of an adjacent neutral vacancy pair on a commissioned nine-owner ring predicts a separate, phase-sensitive two-site return after a longer release. The measured inverse coefficient on the narrow cosine band lies between 27.16 and 45.61 in ring units. The two preparations use the same finite generator and independent simulated terminal samples. An invariant mass needs a common physical energy and momentum calibration. [One-site shift and held pair return](../row_02/neutral_pair_motion/README.md)
+
 On the complete Level 1 and Level 2 charts a single-face launch predicts a signed oscillation at a held receiver. Exact arithmetic shows that every stationary magnetic harmonic is visible at every face of the tested component. This resolves a collective field signal. Identifying the same moving excitation at multiple momenta is a separate premise. [Field-mode census and held reading](collective_field_modes/README.md)
 
 Two cap observers of one Level 2 charged birth receive exactly the same face history from a charge-free circulation control. A separate material echo is sensitive to the static part of that transfer’s link energy on the declared calibration. Neither observable gives a kinetic energy or momentum of the charged single. [Two cap observers and the material echo](cap_reading/README.md)

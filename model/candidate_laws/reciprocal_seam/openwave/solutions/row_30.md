@@ -1,5 +1,7 @@
 # Row 30 · Quantum wave equation (Klein–Gordon)
 
+The first shift of an adjacent neutral vacancy pair on a commissioned nine-owner ring predicts a separate, phase-sensitive two-site return after a longer release. The measured inverse coefficient on the narrow cosine band lies between 27.16 and 45.61 in ring units. The two preparations use the same finite generator and independent simulated terminal samples. An invariant mass needs a common physical energy and momentum calibration. [One-site shift and held pair return](../row_02/neutral_pair_motion/README.md)
+
 A stationary field harmonic on either tested small complete sphere reaches every face. Observers recover a held signed oscillation on a second face. The zero-momentum rest energy of a localized body cannot be inferred from that one frequency. [Finite rank test and two-receiver experiment](../row_30/collective_field_modes/README.md)
 
 

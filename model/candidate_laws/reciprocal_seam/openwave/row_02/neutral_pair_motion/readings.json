@@ -1,0 +1,70 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+  "owners": [
+    69,
+    71,
+    68,
+    56,
+    128,
+    280,
+    116,
+    119,
+    118
+  ],
+  "local_reference": [
+    3,
+    1
+  ],
+  "calibration_action": 1.5707963267948966,
+  "held_action": 3.141592653589793,
+  "seed": 202612101,
+  "calibration": {
+    "exact_probability": 0.0005258037378632065,
+    "hits": 1062,
+    "copies": 2000000,
+    "probability_interval": [
+      0.00048445157091176784,
+      0.0005806058464022334
+    ]
+  },
+  "inferred_cosine_coefficient": [
+    0.021925793112570875,
+    0.036810575265385545
+  ],
+  "inferred_inverse_coefficient": [
+    27.166106283058824,
+    45.60838437477834
+  ],
+  "held_phase_contrast_forecast": [
+    0.04749201073994842,
+    0.13703373265478327
+  ],
+  "held": {
+    "exact_plus_minus": [
+      0.45139928372896343,
+      0.5432161858830514
+    ],
+    "hits_plus_minus": [
+      90219,
+      108552
+    ],
+    "copies_per_phase": 200000,
+    "difference_minus_plus_interval": [
+      0.08512174230996944,
+      0.09820268131595433
+    ],
+    "parked_probability_both_phases": 0.5
+  },
+  "band_diagnostic": {
+    "energies_at_nonnegative_phases": [
+      16.941176429445257,
+      16.94805754301977,
+      16.96548092956365,
+      16.985294117970167,
+      16.99822625355233
+    ],
+    "inverse_first_lattice_secant": 33.99966507565026,
+    "inverse_first_parabolic_secant": 35.41489806706782
+  }
+}
