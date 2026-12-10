@@ -116,7 +116,8 @@ tour plus tôt et le ferme quand un tour n’apporte rien de nouveau.
   porte au-dessus du vide, que les observateurs pèsent par une poussée et son
   recul. [Expérience de stabilité des particules](model/candidate_laws/reciprocal_seam/openwave/row_04/README.md)
 - **La gravitation par l’entropie.** Les registres vivent sur un écran à deux
-  dimensions : une région de la description à trois dimensions qui gagne de
+  dimensions. Quand l’entropie d’une région et l’aire que les observateurs
+  mesurent autour d’elle remplissent un même budget, une région qui gagne de
   l’entropie doit envelopper le même volume dans moins d’aire. Moins d’aire
   autour du même volume, c’est de la courbure, et dix observateurs en tirent
   l’équation d’Einstein. Étendez la loi simulée par une masse, et deux lecteurs

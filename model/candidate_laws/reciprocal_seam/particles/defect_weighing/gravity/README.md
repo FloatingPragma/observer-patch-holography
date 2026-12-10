@@ -1,6 +1,6 @@
 # Weighing an enclosed source from its observers’ geometry
 
-The dust observers can weigh the extra shared-record source at the ordinary material coupling. We withheld the extra source count, calibrated on the ordinary preparation and separately inverted three sets of records. The geometric answer is \(\gamma M=19/132\) in the construction’s units. Each detector independently recovers a source mass enclosing the counted \(19/33\). [Executable](weigh.py) · [Raw-input hashes, intervals and control results](result.json) · [CQG finite construction and clock assumptions](https://github.com/muellerberndt/cqg-paper/blob/c991b65db4608fe297580c739d51c190c8d02fee/research/hostile_response/source_geometry/proof.tex)
+The dust observers can weigh the extra shared-record source at the ordinary material coupling. We withheld the extra source count, calibrated on the ordinary preparation and separately inverted three sets of records. The geometric answer is \(\gamma M=19/132\) in the construction’s units. Each detector independently recovers a source mass enclosing the counted \(19/33\). [Executable](weigh.py) · [Raw-input hashes, intervals and control results](result.json) · [Finite construction and clock assumptions in the manuscript supplement](https://floatingpragma.ai/experiments/downloads/cqg/2026-12-09/supplement.pdf#supp-source-curvature)
 
 | Detector and records supplied | Held mass in registered source units |
 | --- | --- |

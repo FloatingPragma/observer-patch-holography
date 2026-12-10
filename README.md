@@ -103,9 +103,10 @@ a round brings nothing new.
   meaning here: the energy an excitation holds above empty space, which
   observers can weigh by a push and its recoil.
   [Particle stability experiment](model/candidate_laws/reciprocal_seam/openwave/row_04/README.md)
-- **Gravity from entropy.** The records live on a two-dimensional screen, so a
-  region of the three-dimensional description that gains entropy has to wrap
-  the same volume in less area. Less area around the same volume is curvature,
+- **Gravity from entropy.** The records live on a two-dimensional screen. When
+  the entropy of a region and the area that observers survey around it fill
+  one budget, a region that gains entropy has to wrap the same volume in less
+  area. Less area around the same volume is curvature,
   and ten observers turn it into Einstein's equation. Extend the simulated law
   by a mass, and two readers at different depths count the same number of
   ticks yet gather different phases, so gravity shows up as a phase per tick.
