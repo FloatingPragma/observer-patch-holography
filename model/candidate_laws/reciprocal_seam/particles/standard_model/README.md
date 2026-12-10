@@ -1,5 +1,11 @@
 # Best-supported Standard Model candidates in Reciprocal Seam
 
+On an enrolled Level 202 ring observers sent the same negative charge around a loop to set an electric bias. With the tag released, local work and neighbouring phase readings predicted its later current and displacement. Reversing the phase while keeping the starting position and flux readings fixed reversed its acceleration. [Can an electric work reading predict where the charge goes?](../../openwave/row_02/field_impulse/README.md)
+
+A colour stock made a full circuit on Level 202 and returned to its starting owner. The forward and backward work of a separate negative tag gave a positive writer charge of about 0.3314–0.3354 times the magnitude of the negative tag’s charge. The negative tag’s bound transition shifted after one trip and returned to its original frequency after three. [Can one charged stock read the charge carried by another?](../../openwave/row_12/flux_period/README.md)
+
+On an eight-owner Level 202 path, the two central owners of a prepared neutral singlet registered about +0.392 elementary charges, and the outermost pair about +0.523. Negative charge lay between them. Even after choosing partners from the weak-stock reading, the best probability of three antisymmetric pairs lay between 0.497760 and 0.497781. [Where does the charge sit in a neutral colour singlet?](../../openwave/row_14/neutral_singlet_profile/README.md)
+
 Observers 5 and 7 recorded three beat rates on the same transported neutral stock with equally shaped receiver openings. The first receiver predicted all three held returns at the second. Observer 4 used openings of a different shape and resolved only two rates. [Do three particle lines travel with the particle?](../../openwave/row_10/family_clock/README.md)
 
 For a stock independently found at rest, two moving observers with equal and opposite calibrated rapidities can infer its rest energy from the difference of their mechanical momentum readings, conditional on the material boost law. A shared zero cancels. Swapping the two detectors between matched runs also cancels unequal fixed zeros. [Which two momentum readings would weigh the same stock?](../../openwave/row_02/opposite_boosts/README.md)

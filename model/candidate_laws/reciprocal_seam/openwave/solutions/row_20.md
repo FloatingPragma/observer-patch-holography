@@ -1,5 +1,7 @@
 # Row 20 · Electric force: the Coulomb potential
 
+A colour stock made a full circuit on Level 202 and returned to its starting owner. The forward and backward work of a separate negative tag gave a positive writer charge of about 0.3314–0.3354 times the magnitude of the negative tag’s charge. The negative tag’s bound transition shifted after one trip and returned to its original frequency after three. [Can one charged stock read the charge carried by another?](../row_12/flux_period/README.md)
+
 **Well-posed on observer records.** Official requirement ([OW-20](../../../../evaluation/openwave_criteria.json)):
 "Measure an inverse-distance far-field potential sourced by one elementary electric charge. A strength claim also needs
 α derived from the mechanism." [All rows](README.md)

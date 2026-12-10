@@ -1,5 +1,7 @@
 # Row 02 · Electron rest energy
 
+On an enrolled Level 202 ring observers sent the same negative charge around a loop to set an electric bias. With the tag released, local work and neighbouring phase readings predicted its later current and displacement. Reversing the phase while keeping the starting position and flux readings fixed reversed its acceleration. [Can an electric work reading predict where the charge goes?](../row_02/field_impulse/README.md)
+
 For a stock independently found at rest, two moving observers with equal and opposite calibrated rapidities can infer its rest energy from the difference of their mechanical momentum readings, conditional on the material boost law. A shared zero cancels. Swapping the two detectors between matched runs also cancels unequal fixed zeros. [Which two momentum readings would weigh the same stock?](../row_02/opposite_boosts/README.md)
 
 Observer 10 sent its negatively charged stock to 13 and received it back. The two exchanges restored the stock and its longitudinal field. Waiting four field records deposited 0.24305–0.24932 work units, and waiting seven deposited 0.10297–0.10924. The field calorimeter agreed with both local work readings. [Where does the energy go when the charge returns?](../row_02/closed_field_work/README.md)

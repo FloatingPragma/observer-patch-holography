@@ -1,5 +1,7 @@
 # Charged leptons and neutrinos
 
+On an enrolled Level 202 ring observers sent the same negative charge around a loop to set an electric bias. With the tag released, local work and neighbouring phase readings predicted its later current and displacement. Reversing the phase while keeping the starting position and flux readings fixed reversed its acceleration. [Can an electric work reading predict where the charge goes?](../../openwave/row_02/field_impulse/README.md)
+
 Observers 5 and 7 recorded three beat rates on the same transported neutral stock with equally shaped receiver openings. The first receiver predicted all three held returns at the second. Observer 4 used openings of a different shape and resolved only two rates. [Do three particle lines travel with the particle?](../../openwave/row_10/family_clock/README.md)
 
 For a stock independently found at rest, two moving observers with equal and opposite calibrated rapidities can infer its rest energy from the difference of their mechanical momentum readings, conditional on the material boost law. A shared zero cancels. Swapping the two detectors between matched runs also cancels unequal fixed zeros. [Which two momentum readings would weigh the same stock?](../../openwave/row_02/opposite_boosts/README.md)

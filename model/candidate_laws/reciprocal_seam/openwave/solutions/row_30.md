@@ -1,5 +1,7 @@
 # Row 30 · Quantum wave equation (Klein–Gordon)
 
+On an enrolled Level 202 ring observers sent the same negative charge around a loop to set an electric bias. With the tag released, local work and neighbouring phase readings predicted its later current and displacement. Reversing the phase while keeping the starting position and flux readings fixed reversed its acceleration. [Can an electric work reading predict where the charge goes?](../row_02/field_impulse/README.md)
+
 For a stock independently found at rest, two moving observers with equal and opposite calibrated rapidities can infer its rest energy from the difference of their mechanical momentum readings, conditional on the material boost law. A shared zero cancels. Swapping the two detectors between matched runs also cancels unequal fixed zeros. [Which two momentum readings would weigh the same stock?](../row_02/opposite_boosts/README.md)
 
 Above the same polarized material ground, the lowest three-colour-change line at the alternating translation phase carried 0.65559–0.67760 exchange units and had zero current within resolution. Both neighbouring phase bins had lower energies, 0.5893–0.6115, and opposite currents. [What energy does a bound, stationary colour pattern have?](../row_13/colour_trimer/README.md)

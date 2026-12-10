@@ -1,12 +1,14 @@
 # Row 14 · Baryons: mass ordering and charge profile
 
+On an eight-owner Level 202 path, the two central owners of a prepared neutral singlet registered about +0.392 elementary charges, and the outermost pair about +0.523. Negative charge lay between them. Even after choosing partners from the weak-stock reading, the best probability of three antisymmetric pairs lay between 0.497760 and 0.497781. [Where does the charge sit in a neutral colour singlet?](../row_14/neutral_singlet_profile/README.md)
+
 Holding the constituent inventory fixed, the parked lower stock plus the charged group reads 50 units higher on the mean contact-energy meter than the attached neutral preparation. Measuring the proton and neutron rest energies requires an independent weighing. [Observer comparison](../row_13/grouping_records/README.md)
 
 **Well-posed on observer records.** Official requirement ([OW-14](../../../../evaluation/openwave_criteria.json)):
 "Distinguish neutron and proton, obtain a heavier neutron and resolve the positive-core and negative-shell charge
 distribution." [All rows](README.md)
 
-Law: Reciprocal Seam ([specification](../../SPEC.md)). The current local grade is Partial for the signed charge profile on a tagged neutral candidate.
+Law: Reciprocal Seam ([specification](../../SPEC.md)). The local grade is **Open**. The [December 10 adjudication](../AUDIT_20261210.md) and the [December 11 detector audit](../AUDIT_20261211.md) distinguish a profile of the prepared neutral candidate from the required neutron profile and intrinsic mass ordering.
 The row waits for [row 13](row_13.md) (identified constituents).
 
 Two owners measure the same signed charge profile on the previously specified neutral three-tag colour singlet, before and after 58 booked transfers. Both the load and contact-energy centre prescriptions give a positive mean inner charge at all geometric aperture sensitivities and a signed second moment of −1/3 e in squared port ranges. The load rule averages its two equally minimizing centres. Independent physical neutron identification, a proper range scale and the neutron–proton rest-energy ordering are open. [Measured comparisons and controls](../experiments/tagged_profiles/README.md)

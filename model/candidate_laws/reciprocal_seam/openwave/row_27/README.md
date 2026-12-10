@@ -1,5 +1,7 @@
 # Can a switched source delay or deflect another observer’s signal?
 
+On the complete Level 1 sphere, a light survey pulse also moved a negative stock between observers 10 and 13. Counting the transfer independently let the observers recover all 27 optical face weights. The survey bounded the difference between source placements at 0.108% on each corrected optical area. [Does a pulse that moves a charge also change the optical area?](../row_26/charged_area_survey/README.md)
+
 On a prepared travelling beam, the Collider gives the three source intensities 0, 1 and 4. A finite theorem identifies the single pair of equal-mean lotteries whose raw response bounds every other such pair on this three-preparation family. A second theorem gives the conditions under which one ordinary beam calibration predicts other normal tidal readings from the measured energy. A normal free-ranging readout, independently calibrated on that source, remains open. [Beam measurements and proof domains](null_beam_response/README.md)
 
 Observer 249 records source-dependent apparent group delays of +0.066392 and −0.020155 local sampling intervals at two frequencies. A second tap at 248 distinguishes a delayed launch from charged scattering. The earliest marked response stays fixed and the two original taps have zero relative group delay. A common proper-time delay and bending prediction for the same native mark remains open. [Two-frequency test and independent reconstruction](scattering_and_delay/README.md)

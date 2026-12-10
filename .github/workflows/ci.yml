@@ -144,6 +144,37 @@ jobs:
           for experiment in capture spectrum release primary; do
             python -B -O -W error -m "$pkg.$experiment" --verify
           done
+      - name: Reproduce the signed charge and bound transition on the Level 202 ring
+        if: matrix.suite == 'bound-matter'
+        run: python -B -W error -m model.candidate_laws.reciprocal_seam.openwave.row_12.flux_period.measure
+      - name: Reproduce the tagged impulse and neutral singlet profile on Level 202
+        if: matrix.suite == 'bound-matter'
+        run: |
+          rows=model.candidate_laws.reciprocal_seam.openwave
+          python -B -W error -m "$rows.row_02.field_impulse.measure"
+          python -B -W error -m "$rows.row_14.neutral_singlet_profile.measure" --verify
+      - name: Fetch the two Collider modules used by the charged-area survey
+        if: matrix.suite == 'bound-matter'
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: muellerberndt/large-defect-collider
+          ref: 1a06d089ea593c5766fc8b0a6a825542faca4f7b
+          path: .ci/charged-area
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /science/sphere_light/chart.py
+            /science/sphere_light/light.py
+      - name: Reproduce the charged-area survey from the deposited Level 1 journal
+        if: matrix.suite == 'bound-matter'
+        run: |
+          archive="$RUNNER_TEMP/charged-area-release"
+          mkdir -p "$archive/level1"
+          curl --fail --silent --show-error --location --retry 3 --max-time 30 \
+            https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/level1/manifest.json \
+            --output "$archive/level1/manifest.json"
+          python -B -W error -m model.candidate_laws.reciprocal_seam.openwave.row_26.charged_area_survey.measure \
+            --ldc .ci/charged-area --archive "$archive"
       - name: Reproduce three-tag binding, breakup, transport and source readouts
         if: matrix.suite == 'bound-matter'
         run: |

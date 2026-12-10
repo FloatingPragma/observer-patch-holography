@@ -1,5 +1,7 @@
 # Row 2 · Weighing a localized charged component
 
+On an enrolled Level 202 ring observers sent the same negative charge around a loop to set an electric bias. With the tag released, local work and neighbouring phase readings predicted its later current and displacement. Reversing the phase while keeping the starting position and flux readings fixed reversed its acceleration. [Can an electric work reading predict where the charge goes?](field_impulse/README.md)
+
 Assigning the 43-unit compact line the known electron rest energy gives 11.88370 keV per exchange unit. Transferring that scale to the ring puts the charged transition at 7.634–8.742 keV by its work meter. The neutral guide transition falls at 1.9000–1.9065 eV. Both intervals refer to changes of preparation. [Conditional energy intervals by candidate and detector](OBSERVER_MASS_UNITS.md#conditional-energy-intervals-for-particle-candidates)
 
 For a stock independently found at rest, two moving observers with equal and opposite calibrated rapidities can infer its rest energy from the difference of their mechanical momentum readings, conditional on the material boost law. A shared zero cancels. Swapping the two detectors between matched runs also cancels unequal fixed zeros. [Which two momentum readings would weigh the same stock?](opposite_boosts/README.md)

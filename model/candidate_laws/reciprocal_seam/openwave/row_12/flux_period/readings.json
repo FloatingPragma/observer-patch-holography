@@ -1,0 +1,680 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "target_ring": [
+    1557806850,
+    1557806145,
+    1557806147,
+    1557806144,
+    1557804672,
+    1557804864,
+    1557804352,
+    1557806464,
+    1557806848,
+    1557806851
+  ],
+  "colour_source_route": [
+    1557806904,
+    1557806856,
+    1557806859,
+    1557806857,
+    1557806862,
+    1557806850
+  ],
+  "colour_access_gates_slots_rank_receipts_flux": [
+    [
+      1557806904,
+      1557806856,
+      0,
+      2,
+      1,
+      5,
+      5,
+      0
+    ],
+    [
+      1557806856,
+      1557806859,
+      1,
+      2,
+      2,
+      9,
+      6,
+      0
+    ],
+    [
+      1557806859,
+      1557806857,
+      0,
+      1,
+      16,
+      6,
+      9,
+      0
+    ],
+    [
+      1557806857,
+      1557806862,
+      0,
+      2,
+      7,
+      5,
+      5,
+      0
+    ],
+    [
+      1557806862,
+      1557806850,
+      0,
+      2,
+      43,
+      9,
+      6,
+      0
+    ]
+  ],
+  "ring_source_rank": 49,
+  "shots_per_bank": 33554432,
+  "dimer_bright": 23761572,
+  "dwell_nanounits": [
+    1999323665,
+    2001013686
+  ],
+  "bond_pointers": [
+    {
+      "writer": "colour",
+      "turns": 1,
+      "oriented_rim_field": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "forward_and_backward_pointer_banks": [
+        [
+          {
+            "dwell": 0.3,
+            "odd_counts": 15937091,
+            "signed_angle_nanounits": [
+              49327047,
+              50865590
+            ]
+          },
+          {
+            "dwell": 0.6,
+            "odd_counts": 15101700,
+            "signed_angle_nanounits": [
+              99263159,
+              100807492
+            ]
+          }
+        ],
+        [
+          {
+            "dwell": 0.3,
+            "odd_counts": 12623793,
+            "signed_angle_nanounits": [
+              249371549,
+              250957530
+            ]
+          },
+          {
+            "dwell": 0.6,
+            "odd_counts": 8734472,
+            "signed_angle_nanounits": [
+              499078443,
+              500829360
+            ]
+          }
+        ]
+      ],
+      "angle_contrast_nanounits": [
+        -401566201,
+        -398270951
+      ]
+    },
+    {
+      "writer": "colour",
+      "turns": -1,
+      "oriented_rim_field": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "forward_and_backward_pointer_banks": [
+        [
+          {
+            "dwell": 0.3,
+            "odd_counts": 12625711,
+            "signed_angle_nanounits": [
+              249253580,
+              250839514
+            ]
+          },
+          {
+            "dwell": 0.6,
+            "odd_counts": 8735284,
+            "signed_angle_nanounits": [
+              499023321,
+              500774185
+            ]
+          }
+        ],
+        [
+          {
+            "dwell": 0.3,
+            "odd_counts": 15938734,
+            "signed_angle_nanounits": [
+              49228997,
+              50767533
+            ]
+          },
+          {
+            "dwell": 0.6,
+            "odd_counts": 15104753,
+            "signed_angle_nanounits": [
+              99080287,
+              100624593
+            ]
+          }
+        ]
+      ],
+      "angle_contrast_nanounits": [
+        398398729,
+        401693898
+      ]
+    },
+    {
+      "writer": "negative",
+      "turns": 1,
+      "oriented_rim_field": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "forward_and_backward_pointer_banks": [
+        [
+          {
+            "dwell": 0.3,
+            "odd_counts": 9481922,
+            "signed_angle_nanounits": [
+              449000257,
+              450706636
+            ]
+          },
+          {
+            "dwell": 0.6,
+            "odd_counts": 3637116,
+            "signed_angle_nanounits": [
+              898578800,
+              901050211
+            ]
+          }
+        ],
+        [
+          {
+            "dwell": 0.3,
+            "odd_counts": 19280638,
+            "signed_angle_nanounits": [
+              -150551974,
+              -148997963
+            ]
+          },
+          {
+            "dwell": 0.6,
+            "odd_counts": 21732700,
+            "signed_angle_nanounits": [
+              -300646919,
+              -299038545
+            ]
+          }
+        ]
+      ],
+      "angle_contrast_nanounits": [
+        1197617345,
+        1201697129
+      ]
+    },
+    {
+      "writer": "neutral",
+      "turns": 1,
+      "oriented_rim_field": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "forward_and_backward_pointer_banks": [
+        [
+          {
+            "dwell": 0.3,
+            "odd_counts": 14271917,
+            "signed_angle_nanounits": [
+              149111096,
+              150665133
+            ]
+          },
+          {
+            "dwell": 0.6,
+            "odd_counts": 11821583,
+            "signed_angle_nanounits": [
+              299047839,
+              300656217
+            ]
+          }
+        ],
+        [
+          {
+            "dwell": 0.3,
+            "odd_counts": 14268675,
+            "signed_angle_nanounits": [
+              149306505,
+              150860588
+            ]
+          },
+          {
+            "dwell": 0.6,
+            "odd_counts": 11823312,
+            "signed_angle_nanounits": [
+              298939998,
+              300548322
+            ]
+          }
+        ]
+      ],
+      "angle_contrast_nanounits": [
+        -1500483,
+        1716219
+      ]
+    }
+  ],
+  "charge_in_negative_reference_units_nanounits": {
+    "colour": [
+      -335304262,
+      -331423735
+    ],
+    "opposite": [
+      331530067,
+      335410888
+    ],
+    "neutral": [
+      -1252890,
+      1433028
+    ]
+  },
+  "sturm_brackets_in_reference_sectors": {
+    "0": [
+      [
+        "-0.562721",
+        "-0.562720"
+      ],
+      [
+        "0.126902",
+        "0.126904"
+      ]
+    ],
+    "-1": [
+      [
+        "-0.673780",
+        "-0.673778"
+      ],
+      [
+        "-0.276375",
+        "-0.276372"
+      ]
+    ]
+  },
+  "clock_records": [
+    {
+      "writer_turns": 0,
+      "seam_readings": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "launch_winding_address": 2,
+      "line_gap_nanounits_model": 689623670,
+      "banks": [
+        {
+          "dwell_multiple": 0,
+          "two_line_pass": 6391362,
+          "same_tag_and_winding": 1217403,
+          "return_nanounits": [
+            189596100,
+            191356505
+          ]
+        },
+        {
+          "dwell_multiple": 1,
+          "two_line_pass": 6390149,
+          "same_tag_and_winding": 1013568,
+          "return_nanounits": [
+            157733856,
+            159494428
+          ]
+        },
+        {
+          "dwell_multiple": 2,
+          "two_line_pass": 6392764,
+          "same_tag_and_winding": 731489,
+          "return_nanounits": [
+            113544421,
+            115304634
+          ]
+        },
+        {
+          "dwell_multiple": 3,
+          "two_line_pass": 6388683,
+          "same_tag_and_winding": 827023,
+          "return_nanounits": [
+            128570863,
+            130331637
+          ]
+        }
+      ]
+    },
+    {
+      "writer_turns": 1,
+      "seam_readings": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "launch_winding_address": 2,
+      "line_gap_nanounits_model": 397405717,
+      "banks": [
+        {
+          "dwell_multiple": 0,
+          "two_line_pass": 11846465,
+          "same_tag_and_winding": 4181966,
+          "return_nanounits": [
+            352367307,
+            353660356
+          ]
+        },
+        {
+          "dwell_multiple": 1,
+          "two_line_pass": 11850749,
+          "same_tag_and_winding": 3559969,
+          "return_nanounits": [
+            299753930,
+            301046745
+          ]
+        },
+        {
+          "dwell_multiple": 2,
+          "two_line_pass": 11842211,
+          "same_tag_and_winding": 2064697,
+          "return_nanounits": [
+            173703994,
+            174997275
+          ]
+        },
+        {
+          "dwell_multiple": 3,
+          "two_line_pass": 11851121,
+          "same_tag_and_winding": 592006,
+          "return_nanounits": [
+            49307189,
+            50599984
+          ]
+        }
+      ]
+    },
+    {
+      "writer_turns": 2,
+      "seam_readings": [
+        -2,
+        -2,
+        -2,
+        -2,
+        -2,
+        -2,
+        -2,
+        -2,
+        -2,
+        -2
+      ],
+      "launch_winding_address": 8,
+      "line_gap_nanounits_model": 397405717,
+      "banks": [
+        {
+          "dwell_multiple": 0,
+          "two_line_pass": 11844583,
+          "same_tag_and_winding": 4182095,
+          "return_nanounits": [
+            352434237,
+            353727389
+          ]
+        },
+        {
+          "dwell_multiple": 1,
+          "two_line_pass": 11848143,
+          "same_tag_and_winding": 3562605,
+          "return_nanounits": [
+            300042414,
+            301335372
+          ]
+        },
+        {
+          "dwell_multiple": 2,
+          "two_line_pass": 11846786,
+          "same_tag_and_winding": 2066553,
+          "return_nanounits": [
+            173793455,
+            175086486
+          ]
+        },
+        {
+          "dwell_multiple": 3,
+          "two_line_pass": 11852601,
+          "same_tag_and_winding": 593335,
+          "return_nanounits": [
+            49413119,
+            50705834
+          ]
+        }
+      ]
+    },
+    {
+      "writer_turns": 3,
+      "seam_readings": [
+        -3,
+        -3,
+        -3,
+        -3,
+        -3,
+        -3,
+        -3,
+        -3,
+        -3,
+        -3
+      ],
+      "launch_winding_address": 12,
+      "line_gap_nanounits_model": 689623670,
+      "banks": [
+        {
+          "dwell_multiple": 0,
+          "two_line_pass": 6392464,
+          "same_tag_and_winding": 1215022,
+          "return_nanounits": [
+            189190869,
+            190951123
+          ]
+        },
+        {
+          "dwell_multiple": 1,
+          "two_line_pass": 6390334,
+          "same_tag_and_winding": 1013526,
+          "return_nanounits": [
+            157722704,
+            159483251
+          ]
+        },
+        {
+          "dwell_multiple": 2,
+          "two_line_pass": 6389525,
+          "same_tag_and_winding": 729335,
+          "return_nanounits": [
+            113265089,
+            115025747
+          ]
+        },
+        {
+          "dwell_multiple": 3,
+          "two_line_pass": 6392420,
+          "same_tag_and_winding": 828310,
+          "return_nanounits": [
+            128696775,
+            130457035
+          ]
+        }
+      ]
+    },
+    {
+      "writer_turns": 4,
+      "seam_readings": [
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4
+      ],
+      "launch_winding_address": 12,
+      "line_gap_nanounits_model": 397405717,
+      "banks": [
+        {
+          "dwell_multiple": 0,
+          "two_line_pass": 11848407,
+          "same_tag_and_winding": 4184391,
+          "return_nanounits": [
+            352514168,
+            353807112
+          ]
+        },
+        {
+          "dwell_multiple": 1,
+          "two_line_pass": 11847569,
+          "same_tag_and_winding": 3560415,
+          "return_nanounits": [
+            299872118,
+            301165107
+          ]
+        },
+        {
+          "dwell_multiple": 2,
+          "two_line_pass": 11853061,
+          "same_tag_and_winding": 2067231,
+          "return_nanounits": [
+            173758478,
+            175051167
+          ]
+        },
+        {
+          "dwell_multiple": 3,
+          "two_line_pass": 11851251,
+          "same_tag_and_winding": 594556,
+          "return_nanounits": [
+            49521812,
+            50814600
+          ]
+        }
+      ]
+    }
+  ],
+  "transported_clock_predictions": [
+    {
+      "calibration_turns": 0,
+      "held_turns": 3,
+      "clock_gap_nanounits": [
+        636661850,
+        733158191
+      ],
+      "held_three_dwell_forecast_nanounits": [
+        105131069,
+        147316240
+      ],
+      "held_three_dwell_reading_nanounits": [
+        128696775,
+        130457035
+      ]
+    },
+    {
+      "calibration_turns": 1,
+      "held_turns": 2,
+      "clock_gap_nanounits": [
+        358715663,
+        434924996
+      ],
+      "held_three_dwell_forecast_nanounits": [
+        13693656,
+        84452165
+      ],
+      "held_three_dwell_reading_nanounits": [
+        49413119,
+        50705834
+      ]
+    },
+    {
+      "calibration_turns": 1,
+      "held_turns": 4,
+      "clock_gap_nanounits": [
+        358715663,
+        434924996
+      ],
+      "held_three_dwell_forecast_nanounits": [
+        13693656,
+        84452165
+      ],
+      "held_three_dwell_reading_nanounits": [
+        49521812,
+        50814600
+      ]
+    }
+  ]
+}

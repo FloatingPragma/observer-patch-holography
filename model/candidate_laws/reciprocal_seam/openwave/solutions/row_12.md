@@ -1,5 +1,7 @@
 # Row 12 · Quarks: fractional charge
 
+A colour stock made a full circuit on Level 202 and returned to its starting owner. The forward and backward work of a separate negative tag gave a positive writer charge of about 0.3314–0.3354 times the magnitude of the negative tag’s charge. The negative tag’s bound transition shifted after one trip and returned to its original frequency after three. [Can one charged stock read the charge carried by another?](../row_12/flux_period/README.md)
+
 On ten enrolled owners, observers measured 0.7154–0.7375 exchange units for three colour changes. Every breakup into a separate pair and single, or into three singles, costs at least one unit at the selected translation phase. The finite calculation and the measured energy give at least a 33.47% chance of finding all three consecutive at every wait. [What keeps three colour changes together?](../row_13/colour_trimer/README.md)
 
 On the enrolled path 2–5–7, two contacts acting together return the middle stock to its original state while the endpoints undergo a coherent partial exchange. The probability of exchanging two different endpoint colours is three quarters. [Can two separated colour stocks interact through a neighbour?](../row_22/endpoint_exchange/README.md)

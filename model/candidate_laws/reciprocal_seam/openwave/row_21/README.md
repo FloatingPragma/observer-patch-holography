@@ -1,5 +1,7 @@
 # Row 21 · Lorentz covariance
 
+On the complete Level 1 sphere, a light survey pulse also moved a negative stock between observers 10 and 13. Counting the transfer independently let the observers recover all 27 optical face weights. The survey bounded the difference between source placements at 0.108% on each corrected optical area. [Does a pulse that moves a charge also change the optical area?](../row_26/charged_area_survey/README.md)
+
 Four loop launches and 27 electric readings determined the relative optical weights of all 27 faces on the Level 1 sphere. Those weights predicted 2,415 readings on different launches. Observer 0 then timed a six-tick round trip to observer 33. [Can four electric loops measure an area and predict a distance?](../row_28/optical_area/README.md)
 
 On the complete Level 1 sphere, observers 0 and 3 calibrated a clock for a two-face cap using one standing pulse. It predicted the fourth seam reading on that pulse. A different pulse with identical initial cap data gave a disjoint reading. [What must two neighbours compare to predict their next reading?](../row_28/cap_modular_clock/README.md)

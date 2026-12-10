@@ -1,5 +1,9 @@
 # What matches a quark in the observer records?
 
+A colour stock made a full circuit on Level 202 and returned to its starting owner. The forward and backward work of a separate negative tag gave a positive writer charge of about 0.3314–0.3354 times the magnitude of the negative tag’s charge. The negative tag’s bound transition shifted after one trip and returned to its original frequency after three. [Can one charged stock read the charge carried by another?](../../openwave/row_12/flux_period/README.md)
+
+On an eight-owner Level 202 path, the two central owners of a prepared neutral singlet registered about +0.392 elementary charges, and the outermost pair about +0.523. Negative charge lay between them. Even after choosing partners from the weak-stock reading, the best probability of three antisymmetric pairs lay between 0.497760 and 0.497781. [Where does the charge sit in a neutral colour singlet?](../../openwave/row_14/neutral_singlet_profile/README.md)
+
 On ten enrolled owners, observers measured 0.7154–0.7375 exchange units for three colour changes. Every breakup into a separate pair and single, or into three singles, costs at least one unit at the selected translation phase. The finite calculation and the measured energy give at least a 33.47% chance of finding all three consecutive at every wait. [What keeps three colour changes together?](../../openwave/row_13/colour_trimer/README.md)
 
 Two colour changes at adjacent sites cost one exchange unit in the symmetric ordering and two in the antisymmetric ordering. At separations of two, three and four ring steps, both preparations cost two units. Every site had the same electric charge in both settings. [How does the work to separate two colour changes depend on distance?](../../openwave/row_13/colour_trimer/README.md)

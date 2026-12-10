@@ -1,5 +1,9 @@
 # Reciprocal Seam OpenWave row programme
 
+[December 11 audit of charged recoil, fractional charge, neutral candidates and optical area](AUDIT_20261211.md)
+
+**Electric acceleration, charge and source-dependent geometry.** [Can an electric work reading predict where the charge goes?](row_02/field_impulse/README.md) · [Can one charged stock read the charge carried by another?](row_12/flux_period/README.md) · [Where does the charge sit in a neutral colour singlet?](row_14/neutral_singlet_profile/README.md) · [Does a pulse that moves a charge also change the optical area?](row_26/charged_area_survey/README.md)
+
 **Optical area, particle-family clocks and mechanical energy.** [Do three particle lines travel with the particle?](row_10/family_clock/README.md) · [Can four electric loops measure an area and predict a distance?](row_28/optical_area/README.md) · [Which two momentum readings would weigh the same stock?](row_02/opposite_boosts/README.md)
 
 **Binding, exchange signs and closed field work.** [Where does the energy go when the charge returns?](row_02/closed_field_work/README.md) · [What carries the minus sign when two charges exchange?](row_07/filled_junction/README.md) · [What keeps three colour changes together?](row_13/colour_trimer/README.md)

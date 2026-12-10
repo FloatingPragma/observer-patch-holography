@@ -1,5 +1,15 @@
 # Reciprocal Seam OpenWave research
 
+[December 11 audit of charged recoil, fractional charge, neutral candidates and optical area](AUDIT_20261211.md)
+
+On an enrolled Level 202 ring observers sent the same negative charge around a loop to set an electric bias. With the tag released, local work and neighbouring phase readings predicted its later current and displacement. Reversing the phase while keeping the starting position and flux readings fixed reversed its acceleration. [Can an electric work reading predict where the charge goes?](row_02/field_impulse/README.md)
+
+A colour stock made a full circuit on Level 202 and returned to its starting owner. The forward and backward work of a separate negative tag gave a positive writer charge of about 0.3314–0.3354 times the magnitude of the negative tag’s charge. The negative tag’s bound transition shifted after one trip and returned to its original frequency after three. [Can one charged stock read the charge carried by another?](row_12/flux_period/README.md)
+
+On an eight-owner Level 202 path, the two central owners of a prepared neutral singlet registered about +0.392 elementary charges, and the outermost pair about +0.523. Negative charge lay between them. Even after choosing partners from the weak-stock reading, the best probability of three antisymmetric pairs lay between 0.497760 and 0.497781. [Where does the charge sit in a neutral colour singlet?](row_14/neutral_singlet_profile/README.md)
+
+On the complete Level 1 sphere, a light survey pulse also moved a negative stock between observers 10 and 13. Counting the transfer independently let the observers recover all 27 optical face weights. The survey bounded the difference between source placements at 0.108% on each corrected optical area. [Does a pulse that moves a charge also change the optical area?](row_26/charged_area_survey/README.md)
+
 Observers 5 and 7 recorded three beat rates on the same transported neutral stock with equally shaped receiver openings. The first receiver predicted all three held returns at the second. Observer 4 used openings of a different shape and resolved only two rates. [Do three particle lines travel with the particle?](row_10/family_clock/README.md)
 
 Four loop launches and 27 electric readings determined the relative optical weights of all 27 faces on the Level 1 sphere. Those weights predicted 2,415 readings on different launches. Observer 0 then timed a six-tick round trip to observer 33. [Can four electric loops measure an area and predict a distance?](row_28/optical_area/README.md)

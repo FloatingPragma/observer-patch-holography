@@ -1,5 +1,7 @@
 # Electric potential in Reciprocal Seam
 
+A colour stock made a full circuit on Level 202 and returned to its starting owner. The forward and backward work of a separate negative tag gave a positive writer charge of about 0.3314–0.3354 times the magnitude of the negative tag’s charge. The negative tag’s bound transition shifted after one trip and returned to its original frequency after three. [Can one charged stock read the charge carried by another?](../row_12/flux_period/README.md)
+
 On the Level 202 camera a booked charge can leave a permanent electric circulation after returning to its starting station. A calibrated pair of stations separates that reading from voltage. On six catalogue-selected preparations the held outward voltage agrees with a separate random-path measurement, and the immediate inverse restores the prebooking voltage. At a sharp unit charge on the 894-station source component, three measured shells rule out every offset and amplitude of the inverse-hop profile. The internal row-20 assessment is **Partial** on the finite electrostatic measurement. The physical far-field test requires an independent distance survey. A strength claim requires a coupling derived from the mechanism. [Camera experiments, derivation and controls](CAMERA_VOLTAGE.md)
 
 ## Voltage on a twelve-port cell

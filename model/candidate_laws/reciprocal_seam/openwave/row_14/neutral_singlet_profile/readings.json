@@ -1,0 +1,841 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "level": 202,
+  "core_radius": 7904,
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "archive_geometry": "open segment in one actual enrolled circuit; both end contacts and unused links parked",
+  "observers": [
+    1557806850,
+    1557806145,
+    1557806147,
+    1557806144,
+    1557804672,
+    1557804864,
+    1557804352,
+    1557806464
+  ],
+  "dimer_owners": [
+    1557806862,
+    1557806863
+  ],
+  "dimer_neutral_transfer": {
+    "values": [
+      0.0,
+      1.0
+    ],
+    "counts": [
+      3229151,
+      965153
+    ],
+    "interval_millionths": [
+      229026,
+      231195
+    ]
+  },
+  "exchange_action_per_dimer_booking_millionths": [
+    998043,
+    1003197
+  ],
+  "archived_surveyed_gate_rows": [
+    [
+      1557806850,
+      1557806145,
+      0,
+      2,
+      46,
+      6,
+      9,
+      0
+    ],
+    [
+      1557806145,
+      1557806147,
+      1,
+      0,
+      45,
+      5,
+      5,
+      0
+    ],
+    [
+      1557806147,
+      1557806144,
+      2,
+      1,
+      47,
+      5,
+      5,
+      0
+    ],
+    [
+      1557806144,
+      1557804672,
+      2,
+      0,
+      23,
+      5,
+      5,
+      0
+    ],
+    [
+      1557804672,
+      1557804864,
+      2,
+      0,
+      21,
+      5,
+      5,
+      0
+    ],
+    [
+      1557804864,
+      1557804352,
+      2,
+      0,
+      29,
+      5,
+      5,
+      0
+    ],
+    [
+      1557804352,
+      1557806464,
+      2,
+      0,
+      27,
+      5,
+      5,
+      0
+    ],
+    [
+      1557806464,
+      1557806848,
+      2,
+      0,
+      25,
+      5,
+      5,
+      0
+    ],
+    [
+      1557806848,
+      1557806851,
+      1,
+      2,
+      4,
+      5,
+      5,
+      0
+    ]
+  ],
+  "shots_per_meter": 4194304,
+  "electric_singlet": {
+    "cutoff_native": "2/1",
+    "exact_lines_below_cutoff": 1,
+    "lowest_two_millionths": [
+      1703437,
+      2304090
+    ],
+    "filter_acceptance": {
+      "values": [
+        0.0,
+        1.0
+      ],
+      "counts": [
+        3826002,
+        368302
+      ],
+      "interval_millionths": [
+        86725,
+        88895
+      ]
+    },
+    "seam_cuts": {
+      "6": {
+        "values": [
+          -0.666666667,
+          0.666666667,
+          2.0
+        ],
+        "counts": [
+          3753495,
+          428281,
+          12528
+        ],
+        "interval_millionths": [
+          -525447,
+          -519663
+        ]
+      },
+      "4": {
+        "values": [
+          -1.333333333,
+          0.0,
+          1.333333333
+        ],
+        "counts": [
+          2085320,
+          1736491,
+          372493
+        ],
+        "interval_millionths": [
+          -547385,
+          -541601
+        ]
+      },
+      "2": {
+        "values": [
+          -2.0,
+          -0.666666667,
+          0.666666667
+        ],
+        "counts": [
+          56880,
+          751053,
+          3386371
+        ],
+        "interval_millionths": [
+          388858,
+          394642
+        ]
+      }
+    },
+    "predicted_weighted_lower_probability_millionths": [
+      290651,
+      291317
+    ],
+    "forecast_held_fraction_millionths": [
+      289567,
+      292401
+    ],
+    "held_weighted_lower_probability": {
+      "values": [
+        0.0,
+        1.0
+      ],
+      "counts": [
+        2971838,
+        1222466
+      ],
+      "interval_millionths": [
+        290374,
+        292543
+      ]
+    },
+    "signed_cosine_response_millionths": [
+      -282374,
+      -277829
+    ],
+    "optimal_three_pair_probability_millionths": 497770,
+    "optimized_three_odd_pointer": {
+      "values": [
+        0.0,
+        1.0
+      ],
+      "counts": [
+        2105279,
+        2089025
+      ],
+      "interval_millionths": [
+        496978,
+        499147
+      ]
+    },
+    "certified_optimal_probability_millionths": [
+      497760,
+      497781
+    ],
+    "unfiltered_central_pair_by_wait": [
+      {
+        "dimer_bookings": 0,
+        "mean_charge_error_from_hand": 0.0,
+        "central_pair": {
+          "values": [
+            -2.0,
+            -0.666666667,
+            0.666666667
+          ],
+          "counts": [
+            149310,
+            1798395,
+            2246599
+          ],
+          "interval_millionths": [
+            -2848,
+            2936
+          ]
+        }
+      },
+      {
+        "dimer_bookings": 2,
+        "mean_charge_error_from_hand": 0.00852333,
+        "central_pair": {
+          "values": [
+            -2.0,
+            -0.666666667,
+            0.666666667
+          ],
+          "counts": [
+            44037,
+            1331701,
+            2818566
+          ],
+          "interval_millionths": [
+            212440,
+            218224
+          ]
+        }
+      },
+      {
+        "dimer_bookings": 4,
+        "mean_charge_error_from_hand": 0.01704666,
+        "central_pair": {
+          "values": [
+            -2.0,
+            -0.666666667,
+            0.666666667
+          ],
+          "counts": [
+            274780,
+            1777174,
+            2142350
+          ],
+          "interval_millionths": [
+            -75874,
+            -70090
+          ]
+        }
+      }
+    ]
+  },
+  "electric_work_parked": {
+    "cutoff_native": "9/10",
+    "exact_lines_below_cutoff": 1,
+    "lowest_two_millionths": [
+      749811,
+      971334
+    ],
+    "filter_acceptance": {
+      "values": [
+        0.0,
+        1.0
+      ],
+      "counts": [
+        3563997,
+        630307
+      ],
+      "interval_millionths": [
+        149192,
+        151362
+      ]
+    },
+    "seam_cuts": {
+      "6": {
+        "values": [
+          -0.666666667,
+          0.666666667,
+          2.0
+        ],
+        "counts": [
+          3502466,
+          672427,
+          19411
+        ],
+        "interval_millionths": [
+          -443459,
+          -437675
+        ]
+      },
+      "4": {
+        "values": [
+          -1.333333333,
+          0.0,
+          1.333333333
+        ],
+        "counts": [
+          2225060,
+          1753352,
+          215892
+        ],
+        "interval_millionths": [
+          -641589,
+          -635805
+        ]
+      },
+      "2": {
+        "values": [
+          -2.0,
+          -0.666666667,
+          0.666666667
+        ],
+        "counts": [
+          202836,
+          2179541,
+          1811927
+        ],
+        "interval_millionths": [
+          -158042,
+          -152258
+        ]
+      }
+    },
+    "predicted_weighted_lower_probability_millionths": [
+      302078,
+      302744
+    ],
+    "forecast_held_fraction_millionths": [
+      300993,
+      303828
+    ],
+    "held_weighted_lower_probability": {
+      "values": [
+        0.0,
+        1.0
+      ],
+      "counts": [
+        2926749,
+        1267555
+      ],
+      "interval_millionths": [
+        301124,
+        303293
+      ]
+    },
+    "signed_cosine_response_millionths": [
+      -360471,
+      -355925
+    ],
+    "optimal_three_pair_probability_millionths": 535704,
+    "optimized_three_odd_pointer": {
+      "values": [
+        0.0,
+        1.0
+      ],
+      "counts": [
+        1945237,
+        2249067
+      ],
+      "interval_millionths": [
+        535135,
+        537304
+      ]
+    },
+    "certified_optimal_probability_millionths": [
+      535693,
+      535714
+    ],
+    "unfiltered_central_pair_by_wait": [
+      {
+        "dimer_bookings": 0,
+        "mean_charge_error_from_hand": 0.0,
+        "central_pair": {
+          "values": [
+            -2.0,
+            -0.666666667,
+            0.666666667
+          ],
+          "counts": [
+            149654,
+            1797888,
+            2246762
+          ],
+          "interval_millionths": [
+            -2906,
+            2878
+          ]
+        }
+      },
+      {
+        "dimer_bookings": 2,
+        "mean_charge_error_from_hand": 0.00852333,
+        "central_pair": {
+          "values": [
+            -2.0,
+            -0.666666667,
+            0.666666667
+          ],
+          "counts": [
+            74918,
+            1946364,
+            2173022
+          ],
+          "interval_millionths": [
+            -2589,
+            3195
+          ]
+        }
+      },
+      {
+        "dimer_bookings": 4,
+        "mean_charge_error_from_hand": 0.01704666,
+        "central_pair": {
+          "values": [
+            -2.0,
+            -0.666666667,
+            0.666666667
+          ],
+          "counts": [
+            310171,
+            2073129,
+            1811004
+          ],
+          "interval_millionths": [
+            -192457,
+            -186673
+          ]
+        }
+      }
+    ]
+  },
+  "dephased_input_central_pair_at_four": {
+    "values": [
+      -2.0,
+      -0.666666667,
+      0.666666667
+    ],
+    "counts": [
+      150472,
+      1796897,
+      2246935
+    ],
+    "interval_millionths": [
+      -3111,
+      2673
+    ]
+  },
+  "prepared_matching_parity_positive_control": {
+    "values": [
+      0.0,
+      1.0
+    ],
+    "counts": [
+      0,
+      4194304
+    ],
+    "interval_millionths": [
+      998915,
+      1000000
+    ]
+  },
+  "matched_stock_work": {
+    "source_stock_counts_each_colour_weak_upper_weak_lower": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "companion_sites": [
+      1557806848,
+      1557806851
+    ],
+    "branches": {
+      "neutral": {
+        "net_target_thirds": 0,
+        "internal_cutoff": "2/1",
+        "filter_acceptance": {
+          "values": [
+            0.0,
+            1.0
+          ],
+          "counts": [
+            3827426,
+            366878
+          ],
+          "interval_millionths": [
+            86386,
+            88555
+          ]
+        },
+        "work_banks": {
+          "1": {
+            "uniform_bond_odd": {
+              "values": [
+                0.0,
+                1.0
+              ],
+              "counts": [
+                3664860,
+                529444
+              ],
+              "interval_millionths": [
+                125144,
+                127314
+              ]
+            },
+            "electric_work_including_companion": {
+              "values": [
+                0.666666667,
+                1.111111111,
+                1.555555556,
+                2.0,
+                2.444444444,
+                3.333333333,
+                3.777777778,
+                5.555555556
+              ],
+              "counts": [
+                2990661,
+                1032966,
+                112026,
+                55231,
+                3091,
+                281,
+                48,
+                0
+              ],
+              "interval_millionths": [
+                813645,
+                824249
+              ]
+            },
+            "whole_energy_millionths": [
+              1689653,
+              1715447
+            ]
+          },
+          "2": {
+            "uniform_bond_odd": {
+              "values": [
+                0.0,
+                1.0
+              ],
+              "counts": [
+                3663931,
+                530373
+              ],
+              "interval_millionths": [
+                125366,
+                127536
+              ]
+            },
+            "electric_work_including_companion": {
+              "values": [
+                0.666666667,
+                1.111111111,
+                1.555555556,
+                2.0,
+                2.444444444,
+                3.333333333,
+                3.777777778,
+                5.555555556
+              ],
+              "counts": [
+                2991019,
+                1031751,
+                112900,
+                55346,
+                2944,
+                280,
+                63,
+                1
+              ],
+              "interval_millionths": [
+                813688,
+                824291
+              ]
+            },
+            "whole_energy_millionths": [
+              1691250,
+              1717043
+            ]
+          }
+        }
+      },
+      "charged": {
+        "net_target_thirds": 3,
+        "internal_cutoff": "17/10",
+        "filter_acceptance": {
+          "values": [
+            0.0,
+            1.0
+          ],
+          "counts": [
+            3905807,
+            288497
+          ],
+          "interval_millionths": [
+            67698,
+            69868
+          ]
+        },
+        "work_banks": {
+          "1": {
+            "uniform_bond_odd": {
+              "values": [
+                0.0,
+                1.0
+              ],
+              "counts": [
+                3683622,
+                510682
+              ],
+              "interval_millionths": [
+                120671,
+                122841
+              ]
+            },
+            "electric_work_including_companion": {
+              "values": [
+                1.111111111,
+                1.166666667,
+                1.333333333,
+                1.555555556,
+                1.611111111,
+                1.777777778,
+                2.055555556,
+                2.444444444,
+                2.5,
+                2.666666667,
+                2.944444444,
+                3.333333333,
+                3.777777778,
+                3.833333333,
+                4.0,
+                4.277777778,
+                4.666666667,
+                5.166666667,
+                5.555555556,
+                5.611111111,
+                5.777777778,
+                6.055555556,
+                6.444444444,
+                6.944444444,
+                7.555555556
+              ],
+              "counts": [
+                968802,
+                2143177,
+                459438,
+                168882,
+                348316,
+                76574,
+                17729,
+                320,
+                7171,
+                2807,
+                752,
+                263,
+                2,
+                11,
+                44,
+                11,
+                4,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              "interval_millionths": [
+                1236470,
+                1250447
+              ]
+            },
+            "whole_energy_millionths": [
+              2081167,
+              2110334
+            ]
+          },
+          "2": {
+            "uniform_bond_odd": {
+              "values": [
+                0.0,
+                1.0
+              ],
+              "counts": [
+                3682728,
+                511576
+              ],
+              "interval_millionths": [
+                120884,
+                123054
+              ]
+            },
+            "electric_work_including_companion": {
+              "values": [
+                1.611111111,
+                1.666666667,
+                1.833333333,
+                2.055555556,
+                2.111111111,
+                2.277777778,
+                2.555555556,
+                2.944444444,
+                3.0,
+                3.166666667,
+                3.444444444,
+                3.833333333,
+                4.277777778,
+                4.333333333,
+                4.5,
+                4.777777778,
+                5.166666667,
+                5.666666667,
+                6.055555556,
+                6.111111111,
+                6.277777778,
+                6.555555556,
+                6.944444444,
+                7.444444444,
+                8.055555556
+              ],
+              "counts": [
+                969610,
+                2142247,
+                458637,
+                169318,
+                349178,
+                76513,
+                17575,
+                305,
+                7100,
+                2802,
+                727,
+                220,
+                5,
+                11,
+                37,
+                14,
+                4,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "interval_millionths": [
+                1736455,
+                1750432
+              ]
+            },
+            "whole_energy_millionths": [
+              2582643,
+              2611810
+            ]
+          }
+        }
+      }
+    },
+    "neutral_minus_charged_with_companion_at_one_two_millionths": [
+      [
+        -420681,
+        -365720
+      ],
+      [
+        -920560,
+        -865600
+      ]
+    ],
+    "forecast_second_from_first_millionths": [
+      -920681,
+      -865720
+    ]
+  }
+}

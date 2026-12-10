@@ -65,7 +65,7 @@ def enrolled_edges():
     ]
 
 
-def enroll(folder):
+def enroll(folder, edges=None):
     assert sha256((folder / "manifest.json").read_bytes()).hexdigest() == MANIFEST
     data = folder / "material"
     keys = np.memmap(data / "keys.u64", dtype="<u8", mode="r")
@@ -75,7 +75,9 @@ def enroll(folder):
     electric = np.memmap(data / "electric.i8", dtype="i1", mode="r").reshape(-1, 8)
     core = np.memmap(data / "core-mask.u8", dtype="u1", mode="r")
     receipt = []
-    for a, b in enrolled_edges():
+    if edges is None:
+        edges = enrolled_edges()
+    for a, b in edges:
         i, j = (int(keys.searchsorted(np.uint64(k))) for k in (a, b))
         assert keys[i] == a and keys[j] == b and core[i] and core[j]
         (s,) = np.flatnonzero(seams[i] == j)
