@@ -1,0 +1,202 @@
+{
+  "schema": "oph.reciprocal-seam.two-pair-witness.v1",
+  "pins": {
+    "oph_base": "e001d5aa867d6a8c5fb39e68f5dd3a8e2e823def",
+    "oph_composite_observer": "82ad79350fb6fead4a4cf1af45a6452ac6893b3b",
+    "arithmon_runbook": "55af4cc17fe6a8cf30c3aaaf099eae1d8c67cafc",
+    "collider": "1d5fe72ac6401e4d49f2d2e230ff6b69b5324b87",
+    "collider_pilot": "f83aeb4904beaea38672b5a3d8ba7ace2b48e734",
+    "openwave_context": "a592cc61258c1f786aa7d8ceec5b17746bc5de3f"
+  },
+  "release": "20261203-electric-seams-v1",
+  "source_sha256": {
+    "docs/LSS/engine/lss.wasm": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916",
+    "docs/LSS/work-bay.js": "abfa5923c5220871ef23eeda3f6d88d944118a27357dccba313391328d6d8f9f",
+    "docs/LSS/work-bay-runtime.js": "c9155b8d08f04e12f94aed70554b66ece2add516bc779e19444f8a28ba5c248a",
+    "docs/LSS/bay-census.js": "20c05df190b4242c80c231ce1c6efe9770b3cd69973cfa74908f7c5b6306a9e7",
+    "docs/LSS/native-settlement.js": "7bd692b9b90cf0adfe6db1a13e312921e8e8742a1aa9a33de92792a05780b56c",
+    "docs/LSS/native-preparation.js": "f9237f597def927d38e59119106f3dc833ffd17a07743161613564a35e65fed6",
+    "docs/LSS/causal-set.js": "0634517d1292858762860dd4e4392dddc95a2f5d69a20031c44846055a949532",
+    "docs/LSS/electric-field.js": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+    "science/pair_field/export_pairs.mjs": "c87583ee168ab8c54d6f8996cbbb27ce6e4492641f985b698b89bc4786365f77",
+    "science/pair_field/chart.py": "c9d29a79b8f72e98c0471fe4d70459402e157861496299f0f155211a69ef701a",
+    "science/pair_field/model.py": "4a99627d31b24ca568d602318a5ffd61cc7034011e5b878380b67c370d728a0c",
+    "science/pair_field/validate.py": "84b3fca3048138ea33713892ad1a6b875af96b998b79134274fb0066d025ac39",
+    "science/pair_field/NOTES.md": "557cf8789a0581f0bbe142ca91b072c542f0300d08d2931c1fe5bbbc19b29e3a",
+    "docs/data/evidence/checks/registered_manifest_level1.json": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+    "docs/data/evidence/checks/registered_manifest_level3.json": "3d219cfc680b34b9ac5a66d3b6e870b5d0a23f1e7370322791dee0dac3801135",
+    "docs/data/evidence/checks/registered_manifest_level4.json": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6"
+  },
+  "export_sha256": {
+    "1": "0f2ab364c4ad68730455bc5da6ac470d1ac20a0b20337694ee79342971e5c644",
+    "3": "3d80b6cb5ac415c6032300734baa94d57397f025698e2ec6b7e73248b1de860a",
+    "4": null
+  },
+  "seed": 2026120113,
+  "field": {
+    "h": "1/3",
+    "kappa": 18,
+    "vacuum": "ground state of the area-weighted step invariant with staggered momentum correction, zero background",
+    "relative_charge_phase": "seam-local quadratic electric factor",
+    "calibration_ancestry": "Collider NOTES \u00a7\u00a75.3, 5.6 use Level 4 principal visibility and phase and full-cohort visibility floor"
+  },
+  "schedule": "All strict births before field step 1 on one vacuum, no intervening booked exchange. One field step per committed record per owner. Read each end 0 once at equal counts D=min(end-0 journal tips). Terminal setting acts after preparation.",
+  "held": {
+    "level": 4,
+    "cohort": "all strict births; field and all other words unread",
+    "eligible": "both births in owner-0 enrolled component, four distinct endpoints, neither seam a bridge",
+    "selector": "Sort each endpoint tuple ascending, then sort the pair lexicographically as A,B. Minimize nearest enrolled endpoint hop distance, then lexicographic A,B.",
+    "primary_comparisons": 1,
+    "empty_eligible": "report no eligible combination"
+  },
+  "basis": {
+    "order": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "first_bit": "A",
+    "convention": "After dressing inverse, absorb native minus of word 1 in each basis",
+    "X": "phase hit +1, complement -1",
+    "Q": "adjoint quarter-turn echo hit +1 (-Y_standard), complement -1",
+    "Z": "unchanged word 0 +1, moved word 1 -1",
+    "pointer_bit": "1 hit, 0 complement"
+  },
+  "witness": {
+    "vector": [
+      [
+        428,
+        0
+      ],
+      [
+        -106,
+        -553
+      ],
+      [
+        317,
+        465
+      ],
+      [
+        -399,
+        154
+      ]
+    ],
+    "norm_squared": 999860,
+    "transpose": "B",
+    "coefficients": {
+      "II": "1/4",
+      "IX": "-100241/1999720",
+      "IQ": "-2331/1999720",
+      "IZ": "-4/249965",
+      "XI": "11601/249965",
+      "XX": "-461519/1999720",
+      "XQ": "-60099/1999720",
+      "XZ": "22318/249965",
+      "QI": "37951/1999720",
+      "QX": "-191923/1999720",
+      "QQ": "23995/399944",
+      "QZ": "-435991/1999720",
+      "ZI": "299/1999720",
+      "ZX": "1901/399944",
+      "ZQ": "-471037/1999720",
+      "ZZ": "-133829/1999720"
+    }
+  },
+  "counts": {
+    "settings": [
+      "XX",
+      "XQ",
+      "XZ",
+      "QX",
+      "QQ",
+      "QZ",
+      "ZX",
+      "ZQ",
+      "ZZ"
+    ],
+    "outcome_order": [
+      "++",
+      "+-",
+      "-+",
+      "--"
+    ],
+    "A_marginal": "iZ",
+    "B_marginal": "Zj",
+    "attempted_per_setting": 65536,
+    "attempted_total": 589824,
+    "alpha": "0.01",
+    "control_generator": "NumPy PCG64, one sequential stream in declared setting order, float64 inverse CDF, seed fixed",
+    "control_seed": 2026120804,
+    "trial_join": "One row per trial ID per owner, shared setting and both local record counts equal D. Preserve refusals and invalid outcomes.",
+    "native_acquisition_status": "unavailable at freeze; statistical control samples expected joint probabilities and is not acquisition"
+  },
+  "decision": {
+    "primary": "Negative upper bound plus qualified local instrument and all controls; reaching zero is inconclusive",
+    "upper": "Exact rational count score plus 15 two-sided union-Hoeffding allowances, worst-case signed loss, deterministic delta_cal and delta_num",
+    "actual_calibration": "Unresolved pending an implemented local controlled birth-dressing inverse and two-bank calibration. The supplied tensor reader has exact ideal delta_cal=0.",
+    "numeric_scoring": "Exact rational score and outward-rounded Hoeffding epsilon. delta_num=0 for the exact decision on signed counts.",
+    "leakage": "Requires an independently qualified local flag or an extended witness. Loss allowance only on a qualified code ensemble.",
+    "prediction_replay_tolerance": 1e-10,
+    "native_fallback": "Deposit nine expected pointer tables, conditional witness and prospective count bound; preserve unresolved instrument verdict."
+  },
+  "controls": [
+    "count zero",
+    "all row sums and reciprocal marginals",
+    "explicit one-spectator word trace on L1",
+    "selective mutual phase zero preserving local phases, covariance and all spectator interactions",
+    "L3 bridge and exact pre-contact separable mixtures",
+    "supplied product, W-sensitive entangled and Bell PPT fixtures",
+    "isolated bay sign, detector order, explicit truncated oscillator and both readouts",
+    "reverse A quadrature outcome only, omit spectator product, drop complement, change protocol digest"
+  ],
+  "pilot_training": {
+    "levels": [
+      1,
+      3
+    ],
+    "ppt_threshold": -1e-08,
+    "known_census": [
+      [
+        1,
+        1
+      ],
+      [
+        79,
+        49
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "known_level1": {
+      "A": [
+        1,
+        3
+      ],
+      "B": [
+        10,
+        11
+      ],
+      "D": 11,
+      "unread_ppt": -0.00830169
+    },
+    "known_level3": {
+      "A": [
+        0,
+        256
+      ],
+      "B": [
+        1,
+        3
+      ],
+      "D": 48,
+      "alone_ppt": -0.09898184,
+      "unread_ppt": -0.05934296,
+      "W": -0.05934274769,
+      "mutual_phase_off_W": 0.05007294852
+    },
+    "design": "Selector selects the development reference. W was rounded from the least partial-transpose eigenvector of its unread-spectator matrix. The held prediction is the L4 comparison with W. The geometry and visibility calibration are inherited."
+  }
+}

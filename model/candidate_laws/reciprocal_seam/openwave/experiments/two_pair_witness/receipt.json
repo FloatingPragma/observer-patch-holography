@@ -1,0 +1,1325 @@
+{
+  "protocol_sha256": "18b464c5cbc6c7536a933043149ac550501e67bf098ab8f1547bbd5ccc07c887",
+  "pilot": {
+    "1": {
+      "total": 3,
+      "alone": 1,
+      "unread": 1,
+      "mutual_off_alone": 0,
+      "mutual_off_unread": 0,
+      "A": {
+        "index": 0,
+        "owners": [
+          1,
+          3
+        ],
+        "slots": [
+          1,
+          0
+        ],
+        "loads": [
+          2,
+          0
+        ],
+        "rank": 36,
+        "orientation": "double_to_vacancy",
+        "seam": 4,
+        "displacement": 3,
+        "double_owner": 1,
+        "tips": [
+          11,
+          11
+        ],
+        "reading_owner": 1,
+        "stored_dart_sign": 1,
+        "bridge": false,
+        "terms": [
+          {
+            "coin": 0,
+            "collar": 2,
+            "left": "upper weak",
+            "right": "lower weak",
+            "amplitudeHalves": 1,
+            "changeThirds": 3,
+            "chargeThirds": [
+              0,
+              -3
+            ]
+          },
+          {
+            "coin": 0,
+            "collar": 2,
+            "left": "lower weak",
+            "right": "upper weak",
+            "amplitudeHalves": -1,
+            "changeThirds": 0,
+            "chargeThirds": [
+              -3,
+              0
+            ]
+          },
+          {
+            "coin": 1,
+            "collar": 2,
+            "left": "upper weak",
+            "right": "lower weak",
+            "amplitudeHalves": 1,
+            "changeThirds": 3,
+            "chargeThirds": [
+              0,
+              -3
+            ]
+          },
+          {
+            "coin": 1,
+            "collar": 2,
+            "left": "lower weak",
+            "right": "upper weak",
+            "amplitudeHalves": -1,
+            "changeThirds": 0,
+            "chargeThirds": [
+              -3,
+              0
+            ]
+          }
+        ]
+      },
+      "B": {
+        "index": 1,
+        "owners": [
+          10,
+          11
+        ],
+        "slots": [
+          1,
+          1
+        ],
+        "loads": [
+          2,
+          0
+        ],
+        "rank": 32,
+        "orientation": "double_to_vacancy",
+        "seam": 19,
+        "displacement": 3,
+        "double_owner": 10,
+        "tips": [
+          11,
+          11
+        ],
+        "reading_owner": 10,
+        "stored_dart_sign": 1,
+        "bridge": false,
+        "terms": [
+          {
+            "coin": 0,
+            "collar": 2,
+            "left": "upper weak",
+            "right": "lower weak",
+            "amplitudeHalves": 1,
+            "changeThirds": 3,
+            "chargeThirds": [
+              0,
+              -3
+            ]
+          },
+          {
+            "coin": 0,
+            "collar": 2,
+            "left": "lower weak",
+            "right": "upper weak",
+            "amplitudeHalves": -1,
+            "changeThirds": 0,
+            "chargeThirds": [
+              -3,
+              0
+            ]
+          },
+          {
+            "coin": 1,
+            "collar": 2,
+            "left": "upper weak",
+            "right": "lower weak",
+            "amplitudeHalves": 1,
+            "changeThirds": 3,
+            "chargeThirds": [
+              0,
+              -3
+            ]
+          },
+          {
+            "coin": 1,
+            "collar": 2,
+            "left": "lower weak",
+            "right": "upper weak",
+            "amplitudeHalves": -1,
+            "changeThirds": 0,
+            "chargeThirds": [
+              -3,
+              0
+            ]
+          }
+        ]
+      },
+      "D": 11,
+      "reference": {
+        "expected_settings": {
+          "XX": [
+            0.718561825483803,
+            0.10380688693714811,
+            0.15817458587198224,
+            0.019456701707066704
+          ],
+          "XQ": [
+            0.6605408422677728,
+            0.16182787015317834,
+            0.1381115609391642,
+            0.039519726639884734
+          ],
+          "XZ": [
+            0.42004765493168655,
+            0.4023210574892645,
+            0.07995234506831345,
+            0.0976789425107355
+          ],
+          "QX": [
+            0.7590123947349091,
+            0.10348082305857845,
+            0.11772401662087609,
+            0.019782765585636353
+          ],
+          "QQ": [
+            0.686020396039744,
+            0.17647282175374357,
+            0.1126320071671929,
+            0.02487477503931952
+          ],
+          "QZ": [
+            0.42336439191637854,
+            0.439128825877109,
+            0.07663560808362144,
+            0.060871174122891
+          ],
+          "ZX": [
+            0.4456705366829893,
+            0.054329463317010745,
+            0.43106587467279595,
+            0.06893412532720405
+          ],
+          "ZQ": [
+            0.3901146434581084,
+            0.10988535654189155,
+            0.40853775974882844,
+            0.09146224025117153
+          ],
+          "ZZ": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "w": 0.12397348599229026,
+        "ppt_min": -0.008301686632895254,
+        "rho_min": 0.00030640450092776273,
+        "pointer_max_difference": 5.551115123125783e-16
+      },
+      "alone_reference": {
+        "expected_settings": {
+          "XX": [
+            0.7190409270431652,
+            0.11594107956778497,
+            0.14490205598127115,
+            0.020115937407778655
+          ],
+          "XQ": [
+            0.6836967483419661,
+            0.1512852582689841,
+            0.13109398232102065,
+            0.03392401106802913
+          ],
+          "XZ": [
+            0.42608003283553286,
+            0.4089019737754173,
+            0.07391996716446711,
+            0.09109802622458268
+          ],
+          "QX": [
+            0.738335913670453,
+            0.11294018002849993,
+            0.1256070693539833,
+            0.023116836947063707
+          ],
+          "QQ": [
+            0.6909725977604868,
+            0.16030349593846616,
+            0.12381813290249996,
+            0.024905773398547076
+          ],
+          "QZ": [
+            0.4174474230113362,
+            0.4338286706876168,
+            0.08255257698866383,
+            0.06617132931238318
+          ],
+          "ZX": [
+            0.43966841974033155,
+            0.06033158025966848,
+            0.42427456328410484,
+            0.07572543671589516
+          ],
+          "ZQ": [
+            0.39849661849239554,
+            0.10150338150760446,
+            0.41629411217059126,
+            0.08370588782940874
+          ],
+          "ZZ": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "w": 0.12819314733411108,
+        "ppt_min": -0.008579668286872044,
+        "rho_min": 0.00029055614205105454,
+        "pointer_max_difference": 5.551115123125783e-16
+      },
+      "mutual_off": {
+        "expected_settings": {
+          "XX": [
+            0.7463756396380126,
+            0.09371967022536051,
+            0.14496543372796591,
+            0.014939256408661002
+          ],
+          "XQ": [
+            0.6589597733401813,
+            0.18113553652319178,
+            0.12126951357603558,
+            0.03863517656059132
+          ],
+          "XZ": [
+            0.42004765493168655,
+            0.42004765493168655,
+            0.07995234506831345,
+            0.07995234506831345
+          ],
+          "QX": [
+            0.7571996992561982,
+            0.08952908457655898,
+            0.1341413741097804,
+            0.019129842057462515
+          ],
+          "QQ": [
+            0.6572784364861167,
+            0.18945034734664035,
+            0.12295085043010011,
+            0.03032036573714275
+          ],
+          "QZ": [
+            0.42336439191637854,
+            0.42336439191637854,
+            0.07663560808362144,
+            0.07663560808362144
+          ],
+          "ZX": [
+            0.4456705366829893,
+            0.054329463317010745,
+            0.4456705366829893,
+            0.054329463317010745
+          ],
+          "ZQ": [
+            0.3901146434581084,
+            0.10988535654189155,
+            0.3901146434581084,
+            0.10988535654189155
+          ],
+          "ZZ": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "w": 0.09181461197217483,
+        "ppt_min": 0.00030640450092768163,
+        "rho_min": 0.00030640450092764477,
+        "pointer_max_difference": 4.440892098500626e-16
+      },
+      "explicit_spectator_max_difference": 5.551115123125783e-16
+    },
+    "3": {
+      "total": 1830,
+      "alone": 79,
+      "unread": 49,
+      "mutual_off_alone": 0,
+      "mutual_off_unread": 0,
+      "A": {
+        "index": 0,
+        "owners": [
+          0,
+          256
+        ],
+        "slots": [
+          0,
+          2
+        ],
+        "loads": [
+          0,
+          2
+        ],
+        "rank": 35,
+        "orientation": "vacancy_to_double",
+        "seam": 0,
+        "displacement": -3,
+        "double_owner": 256,
+        "tips": [
+          48,
+          49
+        ],
+        "reading_owner": 0,
+        "stored_dart_sign": 1,
+        "bridge": false,
+        "terms": [
+          {
+            "coin": 0,
+            "collar": -2,
+            "left": "upper weak",
+            "right": "lower weak",
+            "amplitudeHalves": 1,
+            "changeThirds": 0,
+            "chargeThirds": [
+              0,
+              -3
+            ]
+          },
+          {
+            "coin": 0,
+            "collar": -2,
+            "left": "lower weak",
+            "right": "upper weak",
+            "amplitudeHalves": -1,
+            "changeThirds": -3,
+            "chargeThirds": [
+              -3,
+              0
+            ]
+          },
+          {
+            "coin": 1,
+            "collar": -2,
+            "left": "upper weak",
+            "right": "lower weak",
+            "amplitudeHalves": 1,
+            "changeThirds": 0,
+            "chargeThirds": [
+              0,
+              -3
+            ]
+          },
+          {
+            "coin": 1,
+            "collar": -2,
+            "left": "lower weak",
+            "right": "upper weak",
+            "amplitudeHalves": -1,
+            "changeThirds": -3,
+            "chargeThirds": [
+              -3,
+              0
+            ]
+          }
+        ]
+      },
+      "B": {
+        "index": 1,
+        "owners": [
+          1,
+          3
+        ],
+        "slots": [
+          1,
+          0
+        ],
+        "loads": [
+          2,
+          0
+        ],
+        "rank": 44,
+        "orientation": "double_to_vacancy",
+        "seam": 4,
+        "displacement": 3,
+        "double_owner": 1,
+        "tips": [
+          49,
+          49
+        ],
+        "reading_owner": 1,
+        "stored_dart_sign": 1,
+        "bridge": false,
+        "terms": [
+          {
+            "coin": 0,
+            "collar": 2,
+            "left": "upper weak",
+            "right": "lower weak",
+            "amplitudeHalves": 1,
+            "changeThirds": 3,
+            "chargeThirds": [
+              0,
+              -3
+            ]
+          },
+          {
+            "coin": 0,
+            "collar": 2,
+            "left": "lower weak",
+            "right": "upper weak",
+            "amplitudeHalves": -1,
+            "changeThirds": 0,
+            "chargeThirds": [
+              -3,
+              0
+            ]
+          },
+          {
+            "coin": 1,
+            "collar": 2,
+            "left": "upper weak",
+            "right": "lower weak",
+            "amplitudeHalves": 1,
+            "changeThirds": 3,
+            "chargeThirds": [
+              0,
+              -3
+            ]
+          },
+          {
+            "coin": 1,
+            "collar": 2,
+            "left": "lower weak",
+            "right": "upper weak",
+            "amplitudeHalves": -1,
+            "changeThirds": 0,
+            "chargeThirds": [
+              -3,
+              0
+            ]
+          }
+        ]
+      },
+      "D": 48,
+      "reference": {
+        "expected_settings": {
+          "XX": [
+            0.01551085110374216,
+            0.05836173439218051,
+            0.06705397626042564,
+            0.8590734382436517
+          ],
+          "XQ": [
+            0.0472971578507511,
+            0.02657542764517158,
+            0.4439836843589071,
+            0.4821437301451702
+          ],
+          "XZ": [
+            0.016987710950832097,
+            0.056884874545090586,
+            0.48301228904916793,
+            0.4431151254549094
+          ],
+          "QX": [
+            0.031398247196700355,
+            0.2945115924795417,
+            0.05116658016746743,
+            0.6229235801562905
+          ],
+          "QQ": [
+            0.13375091439565395,
+            0.19215892528058814,
+            0.3575299278140043,
+            0.3165602325097536
+          ],
+          "QZ": [
+            0.21178385748988166,
+            0.11412598218636041,
+            0.28821614251011834,
+            0.3858740178136396
+          ],
+          "ZX": [
+            0.04028330590908144,
+            0.45971669409091853,
+            0.042281521455086346,
+            0.45771847854491365
+          ],
+          "ZQ": [
+            0.29347333521576097,
+            0.20652666478423903,
+            0.1978075069938973,
+            0.30219249300610274
+          ],
+          "ZZ": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "w": -0.059342747686635854,
+        "ppt_min": -0.059342958449668484,
+        "rho_min": 0.0014010630501037039,
+        "pointer_max_difference": 7.216449660063518e-16
+      },
+      "alone_reference": {
+        "expected_settings": {
+          "XX": [
+            0.01258226286585877,
+            0.015310113861301343,
+            0.08287119133363934,
+            0.8892364319392005
+          ],
+          "XQ": [
+            0.013344413892009417,
+            0.01454796283515069,
+            0.22792702002479315,
+            0.7441806032480467
+          ],
+          "XZ": [
+            0.009138794072611367,
+            0.01875358265454874,
+            0.49086120592738863,
+            0.48124641734545126
+          ],
+          "QX": [
+            0.045996295826669316,
+            0.4120498424218804,
+            0.04945715837282879,
+            0.49249670337862145
+          ],
+          "QQ": [
+            0.10892368008540938,
+            0.34912245816314036,
+            0.13234775383139322,
+            0.409606107920057
+          ],
+          "QZ": [
+            0.2831207706967932,
+            0.17492536755175656,
+            0.2168792293032068,
+            0.3250746324482434
+          ],
+          "ZX": [
+            0.018079629560369792,
+            0.4819203704396302,
+            0.07737382463912831,
+            0.42262617536087166
+          ],
+          "ZQ": [
+            0.16699175365018945,
+            0.3330082463498105,
+            0.07427968026661314,
+            0.42572031973338686
+          ],
+          "ZZ": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "w": -0.05350663149445813,
+        "ppt_min": -0.09898183521750245,
+        "rho_min": 0.00010800660425412071,
+        "pointer_max_difference": 7.771561172376096e-16
+      },
+      "mutual_off": {
+        "expected_settings": {
+          "XX": [
+            0.003983631463309142,
+            0.029991790438355037,
+            0.07658298035485375,
+            0.8894415977434821
+          ],
+          "XQ": [
+            0.024406090223453775,
+            0.009569331678210419,
+            0.5625405802080682,
+            0.4034839978902677
+          ],
+          "XZ": [
+            0.016987710950832097,
+            0.016987710950832097,
+            0.48301228904916793,
+            0.48301228904916793
+          ],
+          "QX": [
+            0.028452677134358614,
+            0.3951150378454047,
+            0.052113934683804264,
+            0.5243183503364324
+          ],
+          "QQ": [
+            0.22099229622864772,
+            0.20257541875111562,
+            0.36595437420287424,
+            0.21047791081736245
+          ],
+          "QZ": [
+            0.21178385748988166,
+            0.21178385748988166,
+            0.28821614251011834,
+            0.28821614251011834
+          ],
+          "ZX": [
+            0.04028330590908144,
+            0.45971669409091853,
+            0.04028330590908144,
+            0.45971669409091853
+          ],
+          "ZQ": [
+            0.29347333521576097,
+            0.20652666478423903,
+            0.29347333521576097,
+            0.20652666478423903
+          ],
+          "ZZ": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "w": 0.05007294851703152,
+        "ppt_min": 0.0014010630501038685,
+        "rho_min": 0.001401063050103767,
+        "pointer_max_difference": 9.992007221626409e-16
+      },
+      "eligible": 1596,
+      "quadrature_mutation_max_difference": 0.32841198767675017,
+      "spectators_mutation_max_difference": 0.26203687310287627,
+      "geometry": {
+        "pre_contact": {
+          "A": [
+            0,
+            256
+          ],
+          "B": [
+            1,
+            3
+          ],
+          "count": 1,
+          "cross_covariance": -0.005477391286964142,
+          "mixture_max_difference": 3.3306690738754696e-16,
+          "isolated_w": 0.011359949960975398,
+          "full_cohort_w": 0.011359949960975318,
+          "full_cohort_ppt_min": 1.295758851883969e-05
+        },
+        "bridge": {
+          "A": [
+            0,
+            256
+          ],
+          "B": [
+            100,
+            103
+          ],
+          "count": 47,
+          "cross_covariance": 0.0,
+          "mixture_max_difference": 3.3306690738754696e-16,
+          "isolated_w": 0.07249248142621989,
+          "full_cohort_w": 0.06800739468406676,
+          "full_cohort_ppt_min": -8.30792552280568e-17
+        },
+        "count_zero": {
+          "A": [
+            0,
+            256
+          ],
+          "B": [
+            1,
+            3
+          ],
+          "count": 0,
+          "cross_covariance": 0.0,
+          "mixture_max_difference": 8.326672684688674e-17,
+          "isolated_w": 0.015491168763626932,
+          "full_cohort_w": 0.015491168763626908,
+          "full_cohort_ppt_min": -1.4150003977845598e-16
+        },
+        "first_mutual_phase_count": 2,
+        "first_exact_kick_inner_product": "1/2"
+      }
+    },
+    "oscillator": {
+      "chart": "tetra_cut",
+      "count": 4,
+      "cutoffs": [
+        18,
+        26
+      ],
+      "low": {
+        "pointer_max_difference": 4.632583205932406e-11,
+        "order_max_amplitude_difference": 3.433175098891678e-16,
+        "normalization_max_difference": 6.217248937900877e-15,
+        "single_X_Q_max_difference": 2.2615409545068133e-10,
+        "vacuum_step_residual": 2.5544936484259615e-06
+      },
+      "high": {
+        "pointer_max_difference": 2.0761170560490427e-14,
+        "order_max_amplitude_difference": 5.613217783960923e-16,
+        "normalization_max_difference": 1.5987211554602254e-14,
+        "single_X_Q_max_difference": 2.275957200481571e-14,
+        "vacuum_step_residual": 1.2739507283951436e-08
+      },
+      "truncation_max_difference": 4.6305070888763566e-11
+    },
+    "isolated_bay": {
+      "double_to_vacancy": {
+        "identities": 49,
+        "instrument": {
+          "loggedReads": 2,
+          "grantOrRefusal": 2,
+          "selectiveUnits": 16,
+          "spectatorUnits": 64,
+          "eigeninputs": [
+            {
+              "reader": "flux",
+              "outcome": "hit",
+              "survives": true,
+              "collarRestored": true
+            },
+            {
+              "reader": "flux",
+              "outcome": "complement",
+              "survives": true,
+              "collarRestored": true
+            },
+            {
+              "reader": "phase",
+              "outcome": "hit",
+              "survives": true,
+              "collarRestored": true
+            },
+            {
+              "reader": "phase",
+              "outcome": "complement",
+              "survives": true,
+              "collarRestored": true
+            }
+          ],
+          "preferredPhaseQuery": "native absolute load contrast",
+          "stagingCollarReturnsBlank": true,
+          "blankAndContrastAgreeOnlyOnCode": false
+        }
+      },
+      "vacancy_to_double": {
+        "identities": 49,
+        "instrument": {
+          "loggedReads": 2,
+          "grantOrRefusal": 2,
+          "selectiveUnits": 16,
+          "spectatorUnits": 64,
+          "eigeninputs": [
+            {
+              "reader": "flux",
+              "outcome": "hit",
+              "survives": true,
+              "collarRestored": true
+            },
+            {
+              "reader": "flux",
+              "outcome": "complement",
+              "survives": true,
+              "collarRestored": true
+            },
+            {
+              "reader": "phase",
+              "outcome": "hit",
+              "survives": true,
+              "collarRestored": true
+            },
+            {
+              "reader": "phase",
+              "outcome": "complement",
+              "survives": true,
+              "collarRestored": true
+            }
+          ],
+          "preferredPhaseQuery": "native absolute load contrast",
+          "stagingCollarReturnsBlank": true,
+          "blankAndContrastAgreeOnlyOnCode": false
+        }
+      }
+    },
+    "fixtures": {
+      "product": {
+        "w": 0.18320964935090914,
+        "ppt_min": 0.0,
+        "rho_min": 0.0
+      },
+      "W_sensitive": {
+        "w": -0.4898402716281973,
+        "ppt_min": -0.5000000000000002,
+        "rho_min": -9.601587753214358e-17
+      },
+      "Bell": {
+        "w": -0.10771157962114696,
+        "ppt_min": -0.4999999999999999,
+        "rho_min": 0.0
+      }
+    }
+  },
+  "coefficients": {
+    "II": "1/4",
+    "IX": "-100241/1999720",
+    "IQ": "-2331/1999720",
+    "IZ": "-4/249965",
+    "XI": "11601/249965",
+    "XX": "-461519/1999720",
+    "XQ": "-60099/1999720",
+    "XZ": "22318/249965",
+    "QI": "37951/1999720",
+    "QX": "-191923/1999720",
+    "QQ": "23995/399944",
+    "QZ": "-435991/1999720",
+    "ZI": "299/1999720",
+    "ZX": "1901/399944",
+    "ZQ": "-471037/1999720",
+    "ZZ": "-133829/1999720"
+  },
+  "held": {
+    "protocol_sha256": "18b464c5cbc6c7536a933043149ac550501e67bf098ab8f1547bbd5ccc07c887",
+    "freeze_commit": "251058e969fefa2ed82d38c910b3c899a4755b3c",
+    "level": 4,
+    "export_sha256": "095a774cad58881f577169e94685bc6b39b7e20d994523992e2a60de219f1180",
+    "versions": {
+      "node": "v22.22.3",
+      "python": "3.14.4",
+      "numpy": "2.4.4",
+      "scipy": "1.17.1"
+    },
+    "cohort": {
+      "births": 218,
+      "total": 23653,
+      "eligible": 21945,
+      "A": {
+        "index": 0,
+        "owners": [
+          0,
+          256
+        ],
+        "slots": [
+          2,
+          0
+        ],
+        "loads": [
+          0,
+          2
+        ],
+        "rank": 22,
+        "orientation": "vacancy_to_double",
+        "seam": 2,
+        "displacement": -3,
+        "double_owner": 256,
+        "tips": [
+          95,
+          95
+        ],
+        "reading_owner": 0,
+        "stored_dart_sign": 1,
+        "bridge": false,
+        "terms": [
+          {
+            "coin": 0,
+            "collar": -2,
+            "left": "upper weak",
+            "right": "lower weak",
+            "amplitudeHalves": 1,
+            "changeThirds": 0,
+            "chargeThirds": [
+              0,
+              -3
+            ]
+          },
+          {
+            "coin": 0,
+            "collar": -2,
+            "left": "lower weak",
+            "right": "upper weak",
+            "amplitudeHalves": -1,
+            "changeThirds": -3,
+            "chargeThirds": [
+              -3,
+              0
+            ]
+          },
+          {
+            "coin": 1,
+            "collar": -2,
+            "left": "upper weak",
+            "right": "lower weak",
+            "amplitudeHalves": 1,
+            "changeThirds": 0,
+            "chargeThirds": [
+              0,
+              -3
+            ]
+          },
+          {
+            "coin": 1,
+            "collar": -2,
+            "left": "lower weak",
+            "right": "upper weak",
+            "amplitudeHalves": -1,
+            "changeThirds": -3,
+            "chargeThirds": [
+              -3,
+              0
+            ]
+          }
+        ]
+      },
+      "B": {
+        "index": 1,
+        "owners": [
+          1,
+          3
+        ],
+        "slots": [
+          1,
+          0
+        ],
+        "loads": [
+          2,
+          0
+        ],
+        "rank": 43,
+        "orientation": "double_to_vacancy",
+        "seam": 4,
+        "displacement": 3,
+        "double_owner": 1,
+        "tips": [
+          94,
+          95
+        ],
+        "reading_owner": 1,
+        "stored_dart_sign": 1,
+        "bridge": false,
+        "terms": [
+          {
+            "coin": 0,
+            "collar": 2,
+            "left": "upper weak",
+            "right": "lower weak",
+            "amplitudeHalves": 1,
+            "changeThirds": 3,
+            "chargeThirds": [
+              0,
+              -3
+            ]
+          },
+          {
+            "coin": 0,
+            "collar": 2,
+            "left": "lower weak",
+            "right": "upper weak",
+            "amplitudeHalves": -1,
+            "changeThirds": 0,
+            "chargeThirds": [
+              -3,
+              0
+            ]
+          },
+          {
+            "coin": 1,
+            "collar": 2,
+            "left": "upper weak",
+            "right": "lower weak",
+            "amplitudeHalves": 1,
+            "changeThirds": 3,
+            "chargeThirds": [
+              0,
+              -3
+            ]
+          },
+          {
+            "coin": 1,
+            "collar": 2,
+            "left": "lower weak",
+            "right": "upper weak",
+            "amplitudeHalves": -1,
+            "changeThirds": 0,
+            "chargeThirds": [
+              -3,
+              0
+            ]
+          }
+        ]
+      },
+      "hops": 1,
+      "D": 94,
+      "spectators": 216
+    },
+    "native_records": null,
+    "prediction": {
+      "expected_settings": {
+        "XX": [
+          0.8158396380816008,
+          0.08044606758475478,
+          0.04845520363996881,
+          0.055259090693675204
+        ],
+        "XQ": [
+          0.6669461834613857,
+          0.2293395222049699,
+          0.04557430442753455,
+          0.058139989906109454
+        ],
+        "XZ": [
+          0.4695373302852581,
+          0.42674837538109767,
+          0.03046266971474182,
+          0.0732516246189022
+        ],
+        "QX": [
+          0.5182253316050608,
+          0.06057679534285792,
+          0.34606951011650866,
+          0.07512836293557207
+        ],
+        "QQ": [
+          0.4012761478937108,
+          0.1775259790542081,
+          0.3112443399952094,
+          0.10995353305687128
+        ],
+        "QZ": [
+          0.1818110031185589,
+          0.3969911238293601,
+          0.318188996881441,
+          0.10300887617063986
+        ],
+        "ZX": [
+          0.48984592421780204,
+          0.010154075782197902,
+          0.37444891750376774,
+          0.12555108249623212
+        ],
+        "ZQ": [
+          0.25735558135493,
+          0.2426444186450699,
+          0.45516490653399033,
+          0.04483509346600956
+        ],
+        "ZZ": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ]
+      },
+      "w": 0.24711869396445016,
+      "ppt_min": -0.19641108232069496,
+      "rho_min": 0.0010017244347627428,
+      "pointer_max_difference": 3.7192471324942744e-15
+    },
+    "mutual_phase_off": {
+      "expected_settings": {
+        "XX": [
+          0.9207297570605344,
+          0.018344903509983232,
+          0.05896209137506939,
+          0.001963248054412961
+        ],
+        "XQ": [
+          0.47772527233033224,
+          0.46134938824018545,
+          0.036985890379531206,
+          0.023939449049951128
+        ],
+        "XZ": [
+          0.4695373302852588,
+          0.4695373302852589,
+          0.03046266971474121,
+          0.030462669714741125
+        ],
+        "QX": [
+          0.3566230486130729,
+          0.00699895762404789,
+          0.6230687998225309,
+          0.013309193940348303
+        ],
+        "QQ": [
+          0.1689842867789476,
+          0.1946377194581732,
+          0.3457268759309159,
+          0.2906511178319634
+        ],
+        "QZ": [
+          0.1818110031185603,
+          0.18181100311856052,
+          0.3181889968814397,
+          0.3181889968814395
+        ],
+        "ZX": [
+          0.48984592421780193,
+          0.010154075782198096,
+          0.48984592421780193,
+          0.010154075782198096
+        ],
+        "ZQ": [
+          0.2573555813549316,
+          0.2426444186450684,
+          0.2573555813549318,
+          0.24264441864506817
+        ],
+        "ZZ": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ]
+      },
+      "w": 0.06236795983473525,
+      "ppt_min": 0.0010017244347626433,
+      "rho_min": 0.0010017244347626322,
+      "pointer_max_difference": 4.218847493575595e-15
+    },
+    "prospective": {
+      "epsilon_rounded_up": 0.015631217091,
+      "coefficient_l1": 1.1482027483847739,
+      "statistical_allowance": 0.01794780642448525,
+      "expected_w": 0.24711869396444933,
+      "expected_w_plus_allowance": 0.2650665003889346,
+      "required_record_estimate_below_ideal": -0.01794780642448525,
+      "actual_delta_cal": null,
+      "ideal_delta_cal": 0,
+      "count_score_delta_num": 0
+    },
+    "statistical_control": {
+      "producer": "PCG64 inverse-CDF control from the expected tables",
+      "protocol_sha256": "18b464c5cbc6c7536a933043149ac550501e67bf098ab8f1547bbd5ccc07c887",
+      "rows": {
+        "XX": {
+          "attempted": 65536,
+          "counts": [
+            53335,
+            5420,
+            3188,
+            3593
+          ],
+          "refused": 0,
+          "invalid": 0
+        },
+        "XQ": {
+          "attempted": 65536,
+          "counts": [
+            43585,
+            15060,
+            2974,
+            3917
+          ],
+          "refused": 0,
+          "invalid": 0
+        },
+        "XZ": {
+          "attempted": 65536,
+          "counts": [
+            30701,
+            27957,
+            2054,
+            4824
+          ],
+          "refused": 0,
+          "invalid": 0
+        },
+        "QX": {
+          "attempted": 65536,
+          "counts": [
+            33906,
+            4012,
+            22726,
+            4892
+          ],
+          "refused": 0,
+          "invalid": 0
+        },
+        "QQ": {
+          "attempted": 65536,
+          "counts": [
+            26528,
+            11517,
+            20380,
+            7111
+          ],
+          "refused": 0,
+          "invalid": 0
+        },
+        "QZ": {
+          "attempted": 65536,
+          "counts": [
+            11928,
+            26026,
+            20839,
+            6743
+          ],
+          "refused": 0,
+          "invalid": 0
+        },
+        "ZX": {
+          "attempted": 65536,
+          "counts": [
+            32061,
+            704,
+            24581,
+            8190
+          ],
+          "refused": 0,
+          "invalid": 0
+        },
+        "ZQ": {
+          "attempted": 65536,
+          "counts": [
+            16860,
+            16109,
+            29706,
+            2861
+          ],
+          "refused": 0,
+          "invalid": 0
+        },
+        "ZZ": {
+          "attempted": 65536,
+          "counts": [
+            16388,
+            16486,
+            16384,
+            16278
+          ],
+          "refused": 0,
+          "invalid": 0
+        }
+      }
+    },
+    "statistical_control_score": {
+      "signed_estimate_with_missing_zero": 0.2493062349041366,
+      "worst_case_loss": 0.0,
+      "statistical_allowance": 0.01794780642448525,
+      "ideal_upper": 0.26725404132862185,
+      "ideal_margin_below_zero": -0.26725404132862185,
+      "ideal_upper_exact": "133608312881417911/499930000000000000",
+      "statistical_decision_if_ideal_qualified_code": "inconclusive"
+    },
+    "native_verdict": "unresolved: no calibrated two-bay dressed reader on the registered field"
+  },
+  "execution_commands": [
+    "node /tmp/oph-two-pair-ldc/science/pair_field/export_pairs.mjs /tmp/oph-two-pair-data/dev 1 3 --seed 2026120113",
+    "OPENBLAS_NUM_THREADS=1 python3 -B study.py pilot --ldc-root /tmp/oph-two-pair-ldc --data /tmp/oph-two-pair-data/dev --output /tmp/oph-two-pair-data/frozen-pilot.json",
+    "git commit -m \"Freeze the Reciprocal Seam two-pair witness comparison\"",
+    "node /tmp/oph-two-pair-ldc/science/pair_field/export_pairs.mjs /tmp/oph-two-pair-data/held 4 --seed 2026120113",
+    "OPENBLAS_NUM_THREADS=1 python3 -B study.py confirm --ldc-root /tmp/oph-two-pair-ldc --data /tmp/oph-two-pair-data/held --protocol protocol.json --output /tmp/oph-two-pair-data/level4-result.json"
+  ]
+}
