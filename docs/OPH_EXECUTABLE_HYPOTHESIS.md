@@ -29,16 +29,24 @@ remain to be measured.
 
 ## Closure and a specified construction
 
-The overall OPH hypothesis is closure: a complete history is both a timeless
-self-referential structure and its internal computation. Observers recover
-and realize their world's specification inside that history, including its
-realizing hardware. Space, time and matter describe compatible observations.
-The [basis](BASIS.md) and [interpretation contract](INTERPRETATION_AND_TERMS.md)
-state the proposal and its adopted mathematical premises.
+The [main hypothesis](BASIS.md#the-main-hypothesis) of OPH has five parts: a
+finite computation can contain observers whose measurements cannot be told
+apart from ours, the level-202 sphere is the Universe we observe, that
+Universe is the solution of a self-referential equation, self-reference and
+the size of the sphere fix its constants, and we are observers of that
+history who are recovering its specification. The executable-model hypothesis
+above is the first part on a specified law. Closure is the third: a complete
+history is both a timeless self-referential structure and its internal
+computation. Observers recover and realize their world's specification inside
+that history, including its realizing hardware. Space, time and matter
+describe compatible observations. The [basis](BASIS.md) and
+[interpretation contract](INTERPRETATION_AND_TERMS.md) state the proposal and
+its adopted mathematical premises.
 
 The creator may specify the carrier, the law, preparations, references,
 instruments and finite resources. Simulated observers need not invent or
-install the laws. Neither uniqueness nor derivation of architectural choices
+install the laws. In the closed history of the main hypothesis the creator
+is no outside party: the builders are observers of that same history. Neither uniqueness nor derivation of architectural choices
 is a prerequisite for execution. The resulting records must satisfy their
 physical comparisons with all calibration inputs visible.
 

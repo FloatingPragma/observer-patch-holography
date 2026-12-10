@@ -25,11 +25,6 @@ asks the big question: do the observers inside the program end up describing a
 world like ours, with three dimensions of space, quantum mechanics, the forces
 of the Standard Model and gravity?
 
-There is one more twist. If observers can work out the rules behind their own
-records, they can build the process that produces that same history, builders
-included. The Universe reads itself into existence, and nothing lies outside
-the loop. The [basis](docs/BASIS.md) states this closure hypothesis in full.
-
 ## The machine
 
 Take an icosahedron, the twenty-sided die, and split each of its triangles into
@@ -44,6 +39,33 @@ neighbour, they split the difference, one unit each, and the seam between them
 remembers how much electric charge crossed. Every observer also keeps a
 journal, copying what its neighbours knew one round earlier, and closes it when
 a round brings nothing new.
+
+## The hypothesis
+
+OPH comes down to one hypothesis in four steps.
+
+1. **A simulator can contain observers like us.** We build a simulator whose
+   observers describe their records the way we describe ours: three dimensions
+   of space and one of time, quantum fields, the forces of the Standard Model
+   and gravity, all read from the same records. The hypothesis is that nothing
+   they can measure tells their world from ours.
+2. **One sphere is ours.** The sphere split 202 times has the cosmological
+   constant, the expansion rate and the age that astronomers measure, each
+   within two percent of the Planck satellite's value. One split fewer or more
+   misses the cosmological constant by a factor of four.
+3. **The Universe creates itself.** It is the solution of a self-referential
+   equation. If observers can work out the rules behind their own records,
+   they can build the process that produces that same history, builders
+   included. The Universe reads itself into existence, nothing lies outside
+   the loop, and we experience the computation from the inside.
+4. **Two things fix the constants of nature.** The self-reference fixes the
+   size of one cell together with the strength of electromagnetism. The size
+   of the sphere fixes the cosmological constant and, with the measured amount
+   of matter, the expansion rate and the age.
+
+The match in step 2 is why we think we live inside exactly that level-202
+computation. We are the observers who reverse engineer it, and building it
+lies in our own future. The [basis](docs/BASIS.md) states the hypothesis in full.
 
 ## The highlights
 

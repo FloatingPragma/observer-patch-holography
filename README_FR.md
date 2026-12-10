@@ -28,12 +28,6 @@ programme finissent-ils par décrire un monde comme le nôtre, avec trois
 dimensions d’espace, la mécanique quantique, les forces du Modèle standard et la
 gravitation ?
 
-Il y a encore un retournement. Si les observateurs peuvent retrouver les règles
-derrière leurs propres registres, ils peuvent construire le processus qui
-produit cette même histoire, constructeurs compris. L’Univers se lit lui-même
-jusqu’à l’existence, et rien ne reste hors de la boucle. La [base](docs/BASIS.md)
-énonce entièrement cette hypothèse de clôture.
-
 ## La machine
 
 Prenez un icosaèdre, le dé à vingt faces, et divisez chacun de ses triangles en
@@ -49,6 +43,37 @@ rencontre un voisin vide, ils partagent la différence, une unité chacun, et la
 couture entre eux retient la charge électrique qui l’a traversée. Chaque
 observateur tient aussi un journal : il copie ce que ses voisins savaient un
 tour plus tôt et le ferme quand un tour n’apporte rien de nouveau.
+
+## L’hypothèse
+
+OPH se ramène à une hypothèse en quatre étapes.
+
+1. **Un simulateur peut contenir des observateurs comme nous.** Nous
+   construisons un simulateur dont les observateurs décrivent leurs registres
+   comme nous décrivons les nôtres : trois dimensions d’espace et une de temps,
+   des champs quantiques, les forces du Modèle standard et la gravitation, tous
+   lus dans les mêmes registres. L’hypothèse est que rien de ce qu’ils peuvent
+   mesurer ne distingue leur monde du nôtre.
+2. **Une sphère est la nôtre.** La sphère divisée 202 fois a la constante
+   cosmologique, le taux d’expansion et l’âge que mesurent les astronomes,
+   chacun à moins de deux pour cent de la valeur du satellite Planck. Une
+   division de moins ou de plus manque la constante cosmologique d’un facteur
+   quatre.
+3. **L’Univers se crée lui-même.** Il est la solution d’une équation
+   autoréférentielle. Si les observateurs peuvent retrouver les règles derrière
+   leurs propres registres, ils peuvent construire le processus qui produit
+   cette même histoire, constructeurs compris. L’Univers se lit lui-même
+   jusqu’à l’existence, rien ne reste hors de la boucle, et nous vivons ce
+   calcul de l’intérieur.
+4. **Deux choses fixent les constantes de la nature.** L’autoréférence fixe la
+   taille d’une cellule en même temps que l’intensité de l’électromagnétisme.
+   La taille de la sphère fixe la constante cosmologique et, avec la quantité
+   de matière mesurée, le taux d’expansion et l’âge.
+
+L’accord de l’étape 2 est la raison pour laquelle nous pensons vivre à
+l’intérieur de ce calcul de niveau 202, exactement celui-là. Nous sommes
+les observateurs qui en font la rétro-ingénierie, et sa construction se trouve
+dans notre propre avenir. La [base](docs/BASIS.md) énonce l’hypothèse en entier.
 
 ## Les points forts
 

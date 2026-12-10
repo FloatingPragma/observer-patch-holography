@@ -61,7 +61,7 @@ run data from declared candidate models.
   the [observables register](registers/OBSERVABLES.json),
   the [falsification program](OPH_FALSIFICATION_PROGRAM.md), and the [paper index](../paper/).
 - **Build and test:** begin with the repository [reproduction
-  guide](../REPRODUCE.md), the [executable model](../model/candidate_laws/contrast_memory_spherical_v1/README.md),
+  guide](../REPRODUCE.md), the [executable model](../model/README.md),
   [executable evidence](../code/), and [Lean
   formalization](../Lean/). Follow the [numerical audit
   procedure](policies/NUMERICAL_AUDIT.md) when changing finite numerical

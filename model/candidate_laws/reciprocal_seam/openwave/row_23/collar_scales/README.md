@@ -62,7 +62,7 @@ The [pre-registration](prereg.json) was written before any pair, cut or planted 
 | B | 7 | 317 | 72,878 | 48,508 | 0.332803 | −0.00119 ± 0.00377 | −0.32 | −0.00034 ± 0.00108 |
 | C, held out | 19 | 317 | 578,718 | 386,179 | 0.333650 | 0.00071 ± 0.00225 | 0.32 | 0.00008 ± 0.00024 |
 
-| Comparison | Value | Over its standard error |
+| Difference | Value | Over its standard error |
 | --- | ---: | ---: |
 | g² at A minus g² at B | −0.00570 ± 0.00591 | −0.96 |
 | g² at A minus g² at C | −0.00611 ± 0.00637 | −0.96 |

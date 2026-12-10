@@ -172,4 +172,12 @@ On a complete sphere of 80 observers, switch one station from empty to double, e
 
 So on those spheres the native records show no pull from a switched source: what the source changes stays at the stations it touches. In the chain's terms, the stress has to be read by a meter that sees a resting stress at the ordinary coupling, and the area by a survey around the region, since chapter twenty-four's radial ruler leaves it free. A resting correlation moves no weight on any meter tried. Those two meters are the next instruments to build on the simulated spheres, and the theorem states what they must find.
 
+## Extra gravity without a new particle
+
+Astronomers weigh a galaxy twice, once by the light of its stars and gas and once by how fast things orbit it and how much it bends passing light. The second weight comes out larger, and the difference usually goes by the name dark matter. The ball's budget says where to look for it. Records that two observers hold together, and that neither can read alone, enter the same balance, like the pair of seam readings above whose joint entropy drops while every single reading stays put. Such a shared record is in the budget and on no inventory of glowing matter. Weighed as a resting stress, it pulls at the ordinary coupling, Newton's constant times its mass over the square of the distance, and no new particle is needed.
+
+Two more rules set how that extra mass spreads around a galaxy. Scale every distance by a common factor and the extra enclosed mass scales by the same factor, and independent sources add like the sides of a right triangle. Together they give flat rotation curves and a fourth power of the orbital speed that grows in proportion to the visible mass. With one acceleration scale fitted, the profile predicts the rotation curves of 115 galaxies at 960 radii it was not fitted to, as well as the best empirical relation does, where visible matter alone misses badly. With that scale frozen it overshoots six small, slowly turning gas-rich dwarfs and falls short of the bending of light in six of seven bins of one lensing survey. Weighing a shared record as a resting stress on the simulated spheres is work in progress.
+
+## An effective description
+
 The geometric description is an effective one, a summary observers fit to settled records. Its field equation relates curvature to energy and momentum and selects no internal gauge algebra or matter sector. The port-current constraints of the next chapters, and the knots of chapter twenty-eight, answer those questions.

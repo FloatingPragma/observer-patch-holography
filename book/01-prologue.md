@@ -46,6 +46,8 @@ And a third habit. Never assume a component you have not found on the board. If 
 
 This book runs that discipline under one condition, which Galileo's cabin introduced and which never goes away: the engineer is a part. There is no bench to put the machine on.
 
+The book's answer to what the machine is fits in a paragraph. It is a finite computation: a sphere of tiny observers, each comparing notes with its neighbors and repairing disagreements by one local rule. Run at the right size, the sphere split into triangles 202 times, its observers describe their shared records as we describe ours, with space, time, quantum fields and gravity, and the size of the sphere gives the cosmological constant astronomers measure. Nothing outside runs it. Its observers work out the rule behind their own records and eventually build the machine that computes the same history, themselves included, so the universe creates itself. We are those observers. Reverse engineering is the stage we are at, and the building lies ahead of us.
+
 Every theory anyone has written down begins by assuming a great deal: a space for things to be in, a time for them to happen along, a list of fields, a symmetry group, and a page of numbers measured in laboratories and entered by hand. Those assumptions are not idle. They are what makes the equations work. But a component you assumed is a component you will never find. The six symptoms above are all complaints about the arena rather than about the things moving around in it.
 
 The everyday picture of the world is that there is a three-dimensional container, time runs inside it at one rate for everybody, objects occupy positions in it, and physics describes how the objects move.

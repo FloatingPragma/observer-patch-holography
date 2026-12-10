@@ -1,30 +1,45 @@
 # Empirical status
 
-The [executable model](../model/README.md) reproduces particle
-stability, an observable of nature. Bound objects persist in free
-evolution, read on the observers' agreed records. A pair of loads written on
-one seam by a local emitter can be read on a different seam. For any
-chosen duration of uninterrupted free evolution, the binding theorem bounds
-the probability of finding no pair on the first read, including the emitter's
-preparation error. Each sampled wait uses a fresh preparation. At coupling
-8, the largest sampled probability of finding no pair ranges from 0.009568 to
-0.009644 across one cell and the 20-, 80- and 320-cell federations. Removing
-the agreement energy gives about 0.80 on 20 cells.
-[Binding theorem](../model/candidate_laws/contrast_memory_spherical_v1/PROOF.md) Three loads on a face are read as an agreed face object in
-the same way. The coupling is supplied.
+The [main hypothesis](BASIS.md#the-main-hypothesis) has two empirical
+parts. The records of the executable model have to match what observers in
+our world record, and the level-202 sphere has to match the measured cosmos.
+This page summarizes both and the comparisons of the theory's conditional
+maps with public data.
 
-Under a second candidate law on the same carrier, the
-[scalar channel](../model/candidate_laws/scalar_channel/README.md), an object on a ring of
-four seams is kept for every interval, and a local detector reads its
-excitation from counts at five waits. After a pulse its seam record swings
-with no drive at one line, which an observer reads at `4.8990` of its own
-reference and finds equal to the level difference of the object read
-separately. A changed law with the same alphabet, routing and symmetry loses
-both ([cage](../model/experiments/cage/README.md)). The
-[observables register](registers/OBSERVABLES.json) records these as
-particle persistence and an internal clock on this construction.
+## What observers of the executable model record
 
-In the written-field extension a material load carries one signed unit, and an added ring exchange transmits a disturbance from a confined source. A hard-core scalar load gives these charge records. The change in boundary flux follows each signed material transfer. A separately prepared probe detects the source at a distance of 22 cells on a 320-cell board. The source stays confined during that field measurement. At a different junction, two orbital preparations both transfer with a charge and give different crossing probabilities. Eight addressed contacts exchange two material loads while leaving different orbital states at their original gateways. Identifying the common charge as an electron requires a spin-resolved branch with fermionic exchange, a physical rest energy, and the electron’s colour and weak responses on the same excitation. The laboratory reconstruction of 510.999 keV uses measured inputs independent of the simulation. [Experimental evidence and replay](../model/candidate_laws/interval_echo/openwave/electron_field/README.md)
+The [executable model](../model/README.md) runs the
+[reciprocal seam law](../model/candidate_laws/reciprocal_seam/README.md) on
+complete spheres through level 13, with 1,342,177,280 observers, and on
+regions of the level-202 sphere of up to 93,721,681 observers.
+
+- **One public history.** Every order of service gives each observer the
+  same journal. Observer 0 of the level-13 sphere seals its journal at the
+  version registered before the run.
+- **A shared spacetime.** The central receiver of the level-202 slice and
+  three neighbours piece together 379 events, and one smooth, curved
+  3+1-dimensional vacuum spacetime reproduces every pair comparison and all
+  32 elapsed intervals on their calibrated clocks.
+- **Clocks.** A cell clock calibrated on level 10 predicts the held-out clock
+  counts of the level-202 region, and a rate off by 0.1 percent fails.
+- **Forces and charge.** The twelve port currents close on
+  su(3) ⊕ su(2) ⊕ u(1). Charge moves in whole units, and observers around a
+  closed loop read −1 while a charged unit is inside and 0 once it has left.
+- **Quantum readings.** A declared reader of a freshly formed pair obeys the
+  Born and Lüders rules exactly, and detectors that read the two units alone
+  find opposite signs in all 784 comparisons on one axis.
+- **Gravity.** With a saturated entropy and area budget, ten observers
+  determine the Einstein equation; a declared material of clock pairs
+  supplies the inputs, and an independent light beam measures the focusing
+  they predict.
+
+The [flagship synthesis](../flagship/from_observer_consensus_to_standard_physics.pdf)
+states each result with its premises, and the
+[experiment atlas](https://floatingpragma.ai/experiments/reciprocal-seam.html)
+publishes the runs with checksums. Results on the reference and experimental
+laws, among them the binding theorem of the contrast-memory seam and the cage
+clock of the scalar channel, stand in the
+[candidate table](../model/candidate_laws/CANDIDATE.md) with their scorecards.
 
 The target is agreement between observers' measurement statistics and their
 effective interpretations. Every test of the model compares distributions of
@@ -40,14 +55,13 @@ the experiment before comparing their probabilities.
 
 ## What the model has to supply next
 
-The other observables of the theory on this model are work in progress: a
-selection of the couplings, a record of currents that later events read, the
-class of an object as a record, the twelve port currents from the law's own
-services on the bound object, one limiting speed for all objects, one law
-that carries the objects of both candidate laws, a clock that starts with no
-supplied phase, a refinement map that preserves seams, an observer clock
-normalized to proper time, and the regional response that the Einstein
-theorem consumes.
+The remaining links are experiments on the law's own records: a weighed
+stress on one source of its matter with a measured proper-area or tidal
+response to weighed energy, a regional observable map of sufficient rank for
+the 3+1-dimensional field, a two-valued spatial record at fixed charge, and
+the identification of the screen with the observers' horizon. The
+identification of each Standard Model particle is work in progress
+([Standard Model table](https://ldc.floatingpragma.ai/standard-model.html)).
 No laboratory dataset is compared with the model's records.
 
 ## Comparisons of the theory with public data
@@ -83,8 +97,9 @@ From the repository root:
 
 ```sh
 python -m model
-python -B -O -m model.experiments.cage
-python -m pytest -q -W error model/candidate_laws/contrast_memory_spherical_v1 model/candidate_laws/scalar_channel
+python -m model --full
+python -m model evaluate
+python -m model cosmology
 python code/cosmology/tilt_posterior/audit.py --check
 python code/cosmology/tilt_posterior/likelihood_slice.py --check
 ```

@@ -157,6 +157,23 @@ the closure hypothesis of Section~\ref{sec:strange-loop}.}
 \label{fig:desktop}
 \end{figure}
 
+\paragraph{The main hypothesis.} OPH rests on one hypothesis in five
+parts. A finite computation can contain observers whose measurements
+cannot be told apart from ours, with quantum fields and gravity as two
+descriptions of one recorded history. At one size, the sphere refined
+202 times, what its observers agree on is the Universe we observe. This
+Universe solves a self-referential equation: its observers recover the
+rule of their history and build hardware whose execution is that
+history, builders included, so no external computer runs it and its
+observers record the computation from within. Self-reference fixes the
+area of one cell
+together with the electromagnetic coupling, and the size of the sphere
+fixes the cosmological constant and, with the measured matter
+fraction, the expansion rate and the age. We are observers of the
+level-202 history who are recovering its rule, and building the
+hardware lies in our own future. The sections below state how far the
+first two parts are shown.
+
 Finite theorems, many checked in Lean, link measured premises to what
 observers must record. We test the reciprocal seam law on complete spheres
 through level 13, with 1,342,177,280 observers, and on nested regions of
@@ -254,13 +271,9 @@ these conditions: on the complete sphere of 1,342,177,280 observers,
 observer 0 seals its journal at the version registered before the run,
 and observer 0 of the level-202 slice holds 91,149,110 readings at
 version 7,904, the edge of the simulated slice.
-An observer can also ask whether its
-records reveal the machinery that made them. The closure hypothesis asks
-this of an entire history. Its observers must recover a specification and
-build a realization whose records and responses agree with the history
-containing those observers, their discovery and their construction.
-This is the physical meaning of self-creation proposed here
-(Section~\ref{sec:strange-loop}).
+The closure hypothesis asks whether the records of an entire history
+reveal the machinery that made them, and gives self-creation its
+physical meaning (Section~\ref{sec:strange-loop}).
 
 \subsection{A short dictionary}
 \label{sec:dictionary}
@@ -367,12 +380,7 @@ number of spatial directions, quantum statistics, forces, particles,
 gravity and cosmology; this range specifies what the account must
 explain, and Table~\ref{tab:mission-coverage} separates it from what the
 finite results derive. OPH does not claim to be the only theory with
-these properties. Consistency is tested through closure, the executable
-model and the machine-checked results (Sections~\ref{sec:strange-loop}
-and~\ref{sec:verification}), explicitness through the pinned level-202
-design (Section~\ref{sec:closure-principle}), completeness through the
-ledger of Section~\ref{sec:scoreboard}, and correctness through the
-frozen predictions and tests of Section~\ref{sec:empirical}.
+these properties.
 
 \subsection{Plan of the paper}
 \label{sec:place}
@@ -388,12 +396,9 @@ particle classes (Section~\ref{sec:gauge}) and gravity
 (Section~\ref{sec:einstein}). Cosmology, the ledger of realized results,
 the tests and the verification follow.
 
-The program has four levels: closure proposes that an inhabited history
-contains a recoverable account of its own operations, a source
-specification states the carrier, observer access, repair, record and
-state laws, finite theorems and executable certificates determine what it
-does, and physical realization asks whether it has the observed fields,
-particles, clocks and responsive geometry (Table~\ref{tab:program-status}).
+Table~\ref{tab:program-status} gives the levels of the program, from
+closure to physical realization, with the status of their main
+implications.
 
 \begin{table}[htbp]
 \centering\small
@@ -467,9 +472,9 @@ proofs, source executions and implementation contracts
 \section{Closure: a universe that reads itself into existence}
 \label{sec:strange-loop}
 
-This section states the interpretation and acceptance criterion: closure, the internal-realization policy, the additional
-state-selection and response-endogeneity principles, and the agreement
-condition, then explains why closure is tested through an executable model.
+This section states closure, the principles adopted with it and the
+agreement condition, and explains why closure is tested through an
+executable model.
 
 \subsection{The closure hypothesis}
 
@@ -512,9 +517,9 @@ To prove that closure singles out our observable Universe, every admitted fixed 
 including those withheld from the reconstruction.
 Two microscopically different realizations could agree on all of those laws.
 
-The cosmological realization pins the subdivision level at 202 by design.
-A universe-level existence claim requires a specified history domain, an internal realization and a witness
-of Eq.~\eqref{eq:closure-condition} on that domain.
+A universe-level existence claim requires a specified history domain, an
+internal realization and a witness of Eq.~\eqref{eq:closure-condition} on
+that domain.
 
 \subsection{No outside}
 \label{sec:no-outside}
@@ -2739,8 +2744,8 @@ and the same enclosed proper volume with boundary areas of $93.75\%$,
 $100\%$ and $106.25\%$ of the flat value; a survey along a great circle
 separates them.
 
-The exterior of a source is blind to it. On the complete 80-observer
-sphere, switching each station in turn from vacancy to double changes
+A switched load is invisible to the material exterior. On the complete
+80-observer sphere, switching each station in turn from vacancy to double changes
 its own report at every observer and 12 material transfers between other
 stations, all within two gateways of the source, while all 658 shells
 three or more gateways out keep their net outward transfer and all 1,093
@@ -2753,27 +2758,14 @@ cuts those laws are identical.\footnote{\nolinkurl{decision_error} in
 the Lean module \nolinkurl{Geometry.ReciprocalSeamBoundaryFlux}.} A
 separately prepared probe does respond: a double placed near the source
 changes its split in 205 of 6,320 placements.\footnote{Lean module
-\nolinkurl{Geometry.ReciprocalSeamFreeProbe}.} Stored electric energy is
-invisible from outside as well. In 56 exact matrix comparisons on the
-complete level-2 sphere and the level-202 slices the source switch
-leaves every retained interference entry unchanged, so every probe that
-acts only on retained records gives the same outcome weights with and
-without the source.\footnote{Lean files
-\nolinkurl{CoherentExterior} and \nolinkurl{StationarySource} of the law
-folder \cite{ophRS}.}
+\nolinkurl{Geometry.ReciprocalSeamFreeProbe}.}
 
 Entropy, area and work are separate readings. On the complete 80- and
 320-observer spheres, mixtures with chosen weights that make two seam
 readings agree more often lower their joint entropy by $0.130812$ nats
 while every origin, arrival
 version and arrival gateway stays the same, so an area assigned from
-arrival records cannot register an entropy change of this kind. On a cut
-of the complete level-1 sphere the complete two-ended record of the rim
-has 16, 1 and 4 words at three interior words while four counts of the
-rim's wiring and the enclosed volume stay fixed, so no wiring count can
-give the area for that record, and which record of the rim is the
-edge term is a declared convention.\footnote{\nolinkurl{area_contrast} in
-the Lean file \nolinkurl{EdgeRecord} of the law folder \cite{ophRS}.} At
+arrival records cannot register an entropy change of this kind. At
 agreement $1/4$ and $3/4$ the joint entropy is the same, $1.255482$ nats,
 while an added work meter supplies $1/32$ and $3/32$ of a step, and a
 finite theorem shows that no single conversion factor from entropy to work
@@ -2781,13 +2773,29 @@ fits both preparations.\footnote{\nolinkurl{common_target_error} in the
 Lean file \nolinkurl{EntropyResponse} of the law folder.} A resting
 correlation moves no weight on the tested meters, and three meters that
 pass the same calibration give a positive, a zero and a negative reading
-under one supplied squeeze \cite{ophRS,ophatlas}. In the vacuum of the
-field, cap readings of stock differences and centred fluxes compare a
-region with the vacuum through $D(\rho\|\sigma)=\Delta\langle
-K\rangle-\Delta S$; a Gaussian displacement keeps the cap's covariance
-and entropy, so such a test reads modular energy alone, and the cap's
-boundary on the screen is a length where the Einstein comparison needs a
-proper area \cite{ophspine}.
+under one supplied squeeze \cite{ophRS,ophatlas}.
+
+The electric flux does carry a source's energy outward. In the level-202
+slice the chamber at the seam joining stations 52 and 40 has an
+independently weighed energy difference of $0.01440476$ contact units,
+and observer 203 outside it recovers $0.01427391$ from its fifth local flux reading, with the
+simultaneous 99\% interval $[0.01400812,0.01453969]$ over simulated
+count banks. On two prepared thermal references the chamber's entropy
+slopes are $0.00180059$ and $0.00360119$ nats per unit change of the
+mixture, doubling with the inverse temperature, with preparation errors
+below $0.00006$ nats; stationarity at fixed volume requires the area term
+of a matching region to cancel them. A neutral probe beside the same
+chamber reads no pull: after release from station 254, observers 249
+and 242 compare which end of a neutral guide is empty and find identical
+directional probabilities with and without the source at every exposure,
+while opposite imposed endpoint energies read $\mp0.99558$ at exposure
+$1/64$ \cite{ophRS,ldc}. On a declared homogeneous spherical-dust
+construction an ordinary clock and a count of shell matter forecast the
+normalized area deficit of a ball at fixed volume, $-0.060802$ to
+$-0.057597$ at size $1/8$ against $-0.05787708$ from a separate rod
+calculation, retrospectively at that size and prospectively for fifteen
+rod readings at three smaller sizes, and halving the collar's radial
+response breaks the forecast \cite{ophEinstein}.
 
 The chain therefore names what a gravitational reading of the law
 contains, and the tower turns it into the Einstein equation at
@@ -2805,9 +2813,7 @@ area misses by at least $|s_1-s_0|/2$.\footnote{\nolinkurl{common_reading_residu
 in the Lean module \nolinkurl{EinsteinBranch.CommonReadingResidual}.}
 Other record comparisons can depend on the source, and
 Section~\ref{sec:source-phase} declares one. A proper-area measurement at fixed proper volume would test how
-the source changes its geometry. A separate design makes enrollment
-respond to local energy and uses the measured conductivity slope
-$d\sigma/dp=-3.110\pm0.022$.
+the source changes its geometry.
 
 A regular patch supplies a radiation example~\cite{rsNullBeam,ophEinstein}.
 A beam read on the fully enrolled level-4 chart has two curved
@@ -2972,7 +2978,12 @@ $\Omega_m=0.3153\pm0.0073$ the present rate is
 $66.79\pm0.36$~km\,s$^{-1}$\,Mpc$^{-1}$. With nothing fitted the
 thirteen DESI DR2 BAO distances give $\chi^2=66.01$ against $29.23$ for
 Planck flat $\Lambda$CDM, and one fitted $H_0r_d$ gives both $14.28$, so
-the tension lies in the absolute scale \cite{ophvacuum}.
+the tension lies in the absolute scale. Quasar time delays check the
+level outside the data that chose it: the central 95\% range of the
+published lens-only posterior for $H_\Lambda$ admits level 202 alone on
+the fixed grid, while the Local Distance Network with the Pantheon+
+matter fraction encloses $56.70$--$63.30$~km\,s$^{-1}$\,Mpc$^{-1}$ at
+95\%, above $H_{\Lambda,202}=55.27$ \cite{ophvacuum}.
 
 \subsection{What observers in the level-202 slices read}
 \label{sec:region-cosmology}
@@ -3439,9 +3450,7 @@ own pairs needs the late private settings of Section~\ref{sec:quantum}.
 \subsection{Diagnostics and what fails together}
 
 The other quantitative comparisons carry their own decision shapes and do not
-count as predictions. The pixel closure root of
-Section~\ref{sec:closure-principle} is a diagnostic of a declared map, and
-the screen is the level-202 sphere of premise A1. The
+count as predictions. The
 registered conditional primordial branch $n_s=1-P/48=0.96602$, at the
 calibrated grain $P$, lies at the lower $0.612$ percent position of the
 official ACT DR6, Planck and DESI joint posterior chains, whose mean is
@@ -3519,9 +3528,6 @@ Relational quantum mechanics treats physical facts as relational
 \cite{rovelli1996} and the thermal-time programme reads time from modular
 structure \cite{connesrovelli1994}; OPH attaches public facts to protected
 overlap records and treats modular flow as state- and event-relative.
-The local-diamond theorem sits beside asynchronous agreement \cite{lamport1982,flp1985}, and
-Dijkstra's self-stabilization separates recovery from continued legitimate
-operation \cite{dijkstra1974}.
 
 The gravitational branch belongs to the thermodynamic and
 entanglement-based routes to geometry \cite{jacobson95,jacobson16,vanraamsdonk2010},
@@ -3975,21 +3981,6 @@ Lamport, L. (1978). ``Time, clocks, and the ordering of events in a
 distributed system.'' \emph{Communications of the ACM} \textbf{21}(7),
 558--565.
 \url{https://doi.org/10.1145/359545.359563}
-
-\bibitem{lamport1982}
-Lamport, L., Shostak, R., and Pease, M. (1982). ``The Byzantine generals
-problem.'' \emph{ACM Transactions on Programming Languages and Systems}
-\textbf{4}(3), 382--401.
-\url{https://doi.org/10.1145/357172.357176}
-
-\bibitem{flp1985}
-Fischer, M.\,J., Lynch, N.\,A., and Paterson, M.\,S. (1985).
-``Impossibility of distributed consensus with one faulty process.''
-\emph{Journal of the ACM} \textbf{32}(2), 374--382.
-\url{https://doi.org/10.1145/3149.214121}
-
-\bibitem{dijkstra1974}
-Dijkstra, E.\,W. (1974). ``Self-stabilizing systems in spite of distributed control.'' \emph{Communications of the ACM} \textbf{17}(11), 643--644. \url{https://doi.org/10.1145/361179.361202}
 
 \bibitem{newman42}
 Newman, M.\,H.\,A. (1942). ``On theories with a combinatorial definition of

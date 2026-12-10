@@ -100,7 +100,7 @@ The second is an observer's record order, which reads depend on which writes. Ac
 
 The third is a solver's repair sequence, the order in which a computer running the network happens to make its moves. A solver step is not a second. Repairs with no dependency path between them have no order in the causal record, even when an executor lists them one after another.
 
-Set the three side by side. First they work out the architecture, later they build it, is a statement about the record order inside the history. The closure equation adds no earlier builder outside it. Recovered specification, intrinsic realization and inhabited world are one complete structure, its internal precedence and its responses to interventions included, and replaying one observed trajectory is a smaller thing.
+Set the three side by side. First they work out the architecture, later they build it, is a statement about the record order inside the history. The closure equation adds no earlier builder outside it. The builders are observers inside the history, and by chapter twenty-nine's count that means us: we live on the level-202 sphere, we are at the stage of reading its rule off our records, and the machine that computes it lies in our own future, inside the same history it computes. Recovered specification, intrinsic realization and inhabited world are one complete structure, its internal precedence and its responses to interventions included, and replaying one observed trajectory is a smaller thing.
 
 ## A thousand machines and one machine
 

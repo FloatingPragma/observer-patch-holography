@@ -1,5 +1,73 @@
 # The OPH basis
 
+## The main hypothesis
+
+Observer Patch Holography rests on one hypothesis in five parts.
+
+1. **Construction.** A finite computation can contain observers whose
+   measurements cannot be told apart from ours. Quantum fields and a curved
+   spacetime with gravity are two descriptions of the records those observers
+   agree on, so one process accounts for both.
+2. **Identification.** At one size, what the observers of that computation
+   agree on is the Universe we observe: the sphere refined 202 times, with
+   20 × 4²⁰² cells and one observer per cell.
+3. **Self-creation.** The Universe is the solution of a self-referential
+   equation. Its observers recover the specification of their own history and
+   build hardware whose execution is that same history, builders and hardware
+   included. No external computer runs it, and what its observers record is
+   that computation seen from the inside.
+4. **Constants.** Two things fix the constants observers measure.
+   Self-reference fixes the area of one cell in Planck units together with
+   the electromagnetic coupling, through the pixel equation
+   `P = φ + √π/A(P)`. The size of the sphere fixes the cosmological constant
+   and, with the measured matter fraction, the expansion rate and the age.
+5. **Position.** We are observers of the level-202 history at the stage of
+   recovering its specification. The construction of the hardware lies in our
+   own future and belongs to the same history.
+
+Each part has its own evidence.
+
+- **Part 1** is a construction. The executable model runs the
+  [reciprocal seam law](../model/candidate_laws/reciprocal_seam/README.md) on
+  the fixed sphere. Finite theorems carry its observers' records to one
+  public history per observer, the quantum rules for completed records, a
+  smooth 3+1-dimensional spacetime description, the Standard Model gauge
+  algebra and, with a saturated entropy and area budget, the Einstein
+  equation. The claim covers every measurement; the
+  [flagship synthesis](../flagship/from_observer_consensus_to_standard_physics.tex)
+  lists the measurements that are established and the links that remain.
+- **Part 2** is a comparison. Distance and age data selected the integer:
+  levels 201, 202 and 203 give vacuum rates of 110.53, 55.27 and 27.63
+  km/s/Mpc, and only 202 lies in the admitted band. The choice of the
+  integer is a calibration and no test. The test is where the chosen level
+  lands on a grid whose neighbouring values of the cosmological constant
+  differ by a factor of four. With the calibrated cell area read as the
+  observers' horizon, level 202 gives a cosmological constant 1.7 percent
+  below the Planck value and, with the Planck matter fraction, an expansion
+  rate of 66.79 km/s/Mpc and an age of 13.92 billion years. The vacuum
+  amplitude lies 4.28 standard deviations below the joint DESI fit and the
+  rate 6.0 below the distance ladder. Quasar time delays, which played no
+  part in the choice, admit level 202 alone on the grid, while the Local
+  Distance Network encloses 56.70–63.30 km/s/Mpc at 95 percent, above the
+  level-202 vacuum rate of 55.27. This landing is the reason to identify our
+  Universe with the level-202 sphere and no other member of the family.
+  [Level-202 values](../model/README.md#cosmological-carrier-and-calibrated-postdictions)
+- **Parts 3 and 5** are the closure hypothesis of the section below. The
+  builders of part 5 are composite observers, patches of many cells that act
+  as one. That such observers form under the law and describe their shared
+  records as a 3+1-dimensional spacetime with gravity is the
+  composite-observer conjecture of the flagship; its theorems establish that
+  the description is valid.
+- **Part 4.** The pixel equation fixes the coupling once the inside reading
+  of a cell is shown to be the response of the same physical system. On a
+  supplied charged spectrum with a declared screening model its fixed points
+  lie at inverse couplings 136.9948 and 137.03566, against the measured
+  137.035999. The working cell area of 1.6309682414 Planck areas is located
+  with the measured coupling and is an input of the level-202 values.
+  [Fine-structure paper](../extra/fine_structure_constant_derivation.pdf)
+
+## The parts of the basis
+
 Observer Patch Holography proposes a closure hypothesis, an operational
 agreement condition and an executable specification. It also adopts
 state-selection and response-endogeneity principles, motivated by the
@@ -75,17 +143,22 @@ states what inter-observer agreement must preserve.
 
 ## The executable specification
 
-The official specification is [A-contrast-memory-spherical-v1](../model/candidate_laws/contrast_memory_spherical_v1/SPEC.md).
-Its carrier is a federation of twelve-port icosahedral cells joined by
-external seams. Every port holds a load of 0, 1 or 2, and every seam keeps a
-private memory that its two port observers write, phase and unwrite. On the
-loads this memory acts exactly as an exchange plus an agreement energy with
-one supplied coupling: the contrast-memory law, a candidate native repair
-law of the theory. A local emitter writes objects and a two-observer reader
-admits agreed records. The creator may supply this architecture; observers
-need not invent its laws. The model reproduces particle stability on its
-observers' agreed records ([binding theorem](../model/candidate_laws/contrast_memory_spherical_v1/PROOF.md)).
-A second candidate law on the same carrier, the [scalar channel](../model/candidate_laws/scalar_channel/README.md), holds an object on four seams: its excitation is kept for every interval, and after a pulse its seam record swings at one line that an observer reads from counts in units of its own reference ([cage](../model/experiments/cage/README.md)).
+The main candidate law of the [executable model](../model/README.md) is the
+[reciprocal seam law](../model/candidate_laws/reciprocal_seam/README.md), with
+its [specification](../model/candidate_laws/reciprocal_seam/SPEC.md). The
+carrier is a sphere of triangular cells, 20 × 4^L at level L. Each cell is one
+observer with twelve ports and three gateways to its neighbours, and it holds
+a load of 0, 1 or 2. Where an enrolled gateway joins a double and a vacancy,
+a strict repair leaves two single loads and writes the charge that crossed
+into the electric seam the two observers share. Every other comparison
+restores the loads it staged. Each observer renews a journal from its
+neighbours' previous versions and seals it at the first comparison that adds
+nothing, so every accepted order of service gives the same public history.
+Whoever builds the model supplies this architecture, and its simulated
+observers need not invent the law. In the closed history of the main
+hypothesis the builders are observers of that same history.
+The [candidate table](../model/candidate_laws/CANDIDATE.md) lists the
+reference and experimental laws on the same carrier, each with its scorecard.
 
 The carrier is hardware of the computation and no physical space. Physical
 space, time, fields and particles are effective descriptions that the
@@ -126,9 +199,9 @@ record the connections to the executable specification.
 ## The paper set
 
 - The [flagship synthesis](../flagship/from_observer_consensus_to_standard_physics.tex)
-  gives the account, states the closure and executable-model hypotheses and
-  walks through the tower of results layer by layer.
+  gives the account, states the main hypothesis with its closure and
+  executable-model parts and walks through the tower of results layer by
+  layer.
 - The [executable observer paper](../paper/executable_observer_construction.tex)
-  specifies A-contrast-memory-spherical-v1, proves the binding theorem and reports what its
-  observers read.
+  specifies the reciprocal seam law and reports what its observers measure.
 - The theorem library holds the long proofs: consensus, observers and records, gauge structure, matter, screen microphysics, and spacetime with Einstein dynamics.

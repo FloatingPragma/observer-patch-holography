@@ -40,11 +40,11 @@ See the [flagship's closure hypothesis](../flagship/from_observer_consensus_to_s
 
 ## Internal construction and execution
 
-The [executable model](../model/candidate_laws/contrast_memory_spherical_v1/README.md) constructs its
-observers. The two port observers of every seam share a private memory that
-they write, phase and unwrite; to read, each copies a predicate of the loads
-into a private pointer, and a record is admitted only when both copies are
-valid and agree. Apparatus and protocol are legitimate design choices in this
+The [executable model](../model/README.md) constructs its observers. Each
+cell is one observer that compares loads with its neighbours across enrolled
+gateways, repairs a double beside a vacancy and renews a journal of the
+readings that reach it. A record is public when every accepted order of
+service gives the same journal. Apparatus and protocol are legitimate design choices in this
 construction; self-consistency need not select one unique device.
 Executable finite observer functions are therefore an achieved component,
 while a physical realization containing the builders has the broader contract
@@ -94,16 +94,19 @@ physical interpretation are supplied.
 
 ## Observer measurements and operational objectivity
 
-The [executable-model hypothesis](OPH_EXECUTABLE_HYPOTHESIS.md) tests
-[A-contrast-memory-spherical-v1](../model/candidate_laws/contrast_memory_spherical_v1/README.md) within the closure
-proposal. Its contrast-memory law, a candidate native repair law, must
-supply the observations used to identify particles, clocks, geometry and
-gravity. Its creator supplies the architecture before execution. The model
-reproduces particle stability on its observers' agreed records, and under its
-second candidate law, the scalar channel, an object that carries a prepared
-clock; the other observations are work in progress. Every test compares distributions of
-admissible observer records with what observers in our world record: the
-state of the simulation is no physical space, and its field theorem approximates admissible readouts on a supplied radial interval with a supplied hyperbolic evolution.
+The [executable-model hypothesis](OPH_EXECUTABLE_HYPOTHESIS.md) is the first
+part of the [main hypothesis](BASIS.md#the-main-hypothesis) on a specified
+law. It tests the
+[reciprocal seam law](../model/candidate_laws/reciprocal_seam/README.md), the
+main candidate native repair law, which must supply the observations used to
+identify particles, clocks, geometry and gravity. Its creator supplies the
+architecture before execution. The
+[flagship synthesis](../flagship/from_observer_consensus_to_standard_physics.pdf)
+lists what its observers record and the links that remain. Every test compares
+distributions of admissible observer records with what observers in our world
+record: the state of the simulation is no physical space, and its field
+theorem approximates admissible readouts on a supplied radial interval with a
+supplied hyperbolic evolution.
 
 **The construction target is an executable realization of OPH's observer
 algebra whose shared measurement statistics reproduce the observable

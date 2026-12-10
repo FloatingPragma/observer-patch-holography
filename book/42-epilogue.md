@@ -74,14 +74,14 @@ Observers capable of running a repair law act within the history. Working out an
 26. Why exactly these forces? The complete reversible response of twelve ports splits into one plus three plus eight, which is hypercharge, the weak force and the strong force.
 27. Why this exact list of matter, and why three times over? The fifteen states are the twists that come home under six invisible moves, and the three families are the three directions of the cheapest band that can carry a threefold turn.
 28. What is a particle, what is a wave, and why does it look like both? A particle is a knot in the transport between carriers that no local repair can untie, its charge is the twist, its spin is the sign a full turn leaves on it, its mass is the upkeep of its core, light is a ripple with nothing to keep, and the Higgs field is the settled reference every knot is held against.
-29. Why 1/137, and why a capacity limit? One local return map gives the fine-structure coordinate 137.035660. Our Universe runs on the level-202 screen, the one level that distances and stellar ages admit, and its fixed size and calibrated area fix the vacuum term.
+29. Why 1/137, and why a capacity limit? One local return map gives the fine-structure coordinate 137.035660. Our Universe runs on the level-202 screen, the one level that distances and stellar ages admit, and its fixed size and calibrated area put the vacuum term within two percent of the measured one.
 30. What is a Lagrangian, and why is it the last thing? It is the shortest description of everything the earlier chapters derived, written down last, with every symbol on it accounted for.
 31. Why does anything move? The inverse-square exponent is a subtraction, three directions less one.
 32. Why was every open problem the same problem? Each one asked about a container, and with observers put first each one has a short answer.
 33. Why was Newton right for two hundred years? Redundancy is what makes anything definite, and the layer he wrote down has no motion of its own.
 34. What is anything made of? Ten entries, each a rate, a count, a rank, a cost or a commitment, and no substances.
 35. Why these laws and not others? The average score climbs at the rate the survivors disagree with each other, the rule that takes the whole share is the static rule of the primitive observer, and the laws of physics are what that rule cannot erase.
-36. Why does the loop have no beginning? The complete history is its own intrinsic realization, and its closure equation carries no step counter and no outside start.
+36. Why does the loop have no beginning? The complete history is its own intrinsic realization, and its closure equation carries no step counter and no outside start. Its builders are us, working out the rule now and building the machine in our own future.
 37. Why does anything try to persist? No amount of private repair reaches a state that one network update reaches with certainty.
 38. Why is a bacterium freer than an atom? Room to be otherwise increases the further down the tree you go.
 39. Does it feel like anything, and what is left to decide? The endpoint is fixed relative to the boundary data, and what you admit, emit, repair, ignore, confess, protect and amplify is the boundary data.
