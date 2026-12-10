@@ -1,5 +1,7 @@
 # Reciprocal Seam OpenWave research
 
+[Can the two ends of a collision agree on the kick?](row_02/charged_recoil_grating/README.md) · [Can a remote charged receiver recognize quantum radiation?](../observer_tests/photon/charge_loop_quantum/README.md) · [Can one receiver distinguish all eight colour directions?](row_12/colour_transmission/README.md) · [Can three possible positions identify three quark flavours?](row_18/placement_flavour/README.md)
+
 A clocked signal now gives a finite optical distance on the 27 marked ports of a complete sphere. Two separately prepared signals agree at all 729 directed first arrivals. A Level 202 charge sees an incident pulse, while the remote calorimeter attributes the apparent excess to interference. A laboratory electron scattering comparison shows which energy and momentum measurements can determine a rest mass. [Optical distance](row_21/optical_distance/README.md) · [Native calorimetry](row_02/radiation_balance/README.md) · [Laboratory reference](row_02/compton_reference/README.md)
 
 The [row programme](ROW_PROGRAM.md) and [independent assessment](AUDIT_20261210.md#which-of-the-mass-clock-and-colour-premises-do-these-comparisons-close) track the matter, clock and colour comparisons. The Level 1 radar calibration measures how well an active transponder can be located, the historical guide has a held velocity measurement, and repeated colour measurements recover a hidden pairing on a supplied source.

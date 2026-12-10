@@ -1,5 +1,7 @@
 # Row 29 · A released electric pulse in Reciprocal Seam
 
+A source sent a charge along two routes, brought it home and recorded which interference outcome it got. On 105,166 launches selected by one source outcome, the distant charge counted 33,803 positive readings. Its mean sign lay between −0.36632 and −0.34793. The calibrated upper bound on the magnitude for a mixture of coherent pulses was 0.28222. [Can a remote charged receiver recognize quantum radiation?](../../observer_tests/photon/charge_loop_quantum/README.md)
+
 A receiver can count an unknown number of updates from four readings of a calibrated electric line. Two taps on the radius-3,000 face recovered each count from one through eight after rounding to 0.001 charge thirds. A blank leaves all eight possible. Obtaining the same four readings at independently triggered record commits would test the one-update calendar. [Field-update counter and controls](cadence_meter/README.md)
 
 The [Layer 2 receiver test](layer2_receiver/README.md) recovers the same cadence line with opposite sign after a calibrated launch and a held launch. A scalar observer misses that distinction. The experiment predicts 144 held seam increments but does not identify a physical sky direction or proper-clock wavelength.

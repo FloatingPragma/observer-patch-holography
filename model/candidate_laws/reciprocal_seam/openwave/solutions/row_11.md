@@ -1,5 +1,7 @@
 # Row 11 · Charged-lepton families
 
+Four observers prepared two electrically neutral colour singlets with opposite phases between three possible positions of a weak constituent. The same two-site detector predicted probabilities of 0.378 and 0.955. On 256 simulated copies of each preparation it clicked 102 and 236 times. Reversing the field dial reversed the readings. [Can three possible positions identify three quark flavours?](../row_18/placement_flavour/README.md)
+
 **Well-posed on observer records.** Official requirement ([OW-11](../../../../evaluation/openwave_criteria.json)):
 "Resolve precisely three charged-lepton minima and compare their relative masses with 1, 207 and 3477."
 [All rows](README.md)

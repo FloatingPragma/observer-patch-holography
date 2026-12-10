@@ -1,5 +1,7 @@
 # Row 22 · Strong force: confinement
 
+Observers 2, 5 and 7 prepared one colour singlet on three occupied sites. Observer 2 turned its stock, and 7 measured its own stock after two controlled exchanges. Its readings separated eight colour directions while every site kept the same electric charge. Reversing two source commands gave a predicted difference of 0.36416 in detector probability. The independent simulated counts gave 0.36087. [Can one receiver distinguish all eight colour directions?](../row_12/colour_transmission/README.md)
+
 **Well-posed on observer records.** Official requirement ([OW-22](../../../../evaluation/openwave_criteria.json)):
 "Measure a linear confining potential between identified colour charges and recover a string tension near 1 GeV/fm."
 [All rows](README.md)

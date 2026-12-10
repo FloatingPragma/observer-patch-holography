@@ -1,5 +1,7 @@
 # What matches a quark in the observer records?
 
+[Can three possible positions identify three quark flavours?](../../openwave/row_18/placement_flavour/README.md) · [Can one receiver distinguish all eight colour directions?](../../openwave/row_12/colour_transmission/README.md)
+
 Receivers distinguished **four fractional charges and two conjugate colour responses** on preparations supported by the registered Level 13 and Level 202 port charts. Together these match the internal charge and colour pattern of quarks and antiquarks, up to one global choice of colour convention. The test gives the same ranking to up, charm and top, and the same ranking to down, strange and bottom. The archives pin the source stations and their wiring. The colour preparations and measurements were issued on fresh collider replicas. [Detector program](quark_channels.py) · [Complete quadrature and exchange counts](quark-channels.json) · [PDG quark quantum numbers](https://pdg.lbl.gov/2025/reviews/rpp2025-rev-quark-model.pdf)
 
 | Best compatible flavours | Representative preparation | Measured $Q/e$ on Level 13 | Measured imaginary colour-centre response | Colour Casimir |

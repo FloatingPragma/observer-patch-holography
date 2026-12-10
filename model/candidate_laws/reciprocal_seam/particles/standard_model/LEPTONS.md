@@ -1,5 +1,7 @@
 # Charged leptons and neutrinos
 
+[Can the two ends of a collision agree on the kick?](../../openwave/row_02/charged_recoil_grating/README.md)
+
 The collider figures on this page use the commissioned source at the archived revision. Reproducing them requires the original LDC fixtures, pulse settings and detectors. The electric release requires new receiver records on its flux-carrying seams. [Current preparation and readout](../../coupled/ELECTRIC_READERS.md)
 
 The current electric catalogues at radii 2,582 and 3,000 contain 219 and 299 hexagons with three alternating strict repairs. A corrected lower weak-Z third reading occurs on seven and eleven of these faces respectively. On the named preparations, two positive three-position responses share every sharp electric electrode histogram yet differ in the number of distinct rates. The three-mark geometry is visible. The predeclared radius-7,904 extension found 2,129 such hexagons and 62 lower-tagged examples. Assigning the charged lepton families requires a phase-sensitive response on the same transported stock. [Addressed examples, finite theorem and independent reverse census](../../openwave/flux_settling_20261203/small_slice_leptons/README.md)

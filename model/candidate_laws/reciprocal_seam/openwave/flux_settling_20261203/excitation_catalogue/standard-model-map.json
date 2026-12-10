@@ -4,6 +4,7 @@
   "target_groups": [
     {
       "targets": ["electron", "muon", "tau"],
+      "observer_comparison": {"scope": "Separately prepared test on the registered fixture", "reading": "Observers followed the same negative charge and its neutral birth partner on two ten-site circuits. All ten links of each circuit were checked against the Level 202 record. The first kick predicted the charged contact work and current at three other kick sizes. An independent pre-kick interference measurement gave an inverse hopping coefficient of 0.94041–1.06477 in apparatus units at simultaneous 99% coverage. From the third to the fourth setting, the measured work rose from 1.166–1.188 to 1.617–1.639 exchange units, while the signed current fell from 0.847–0.865 to 0.519–0.537 sites per unit of exchange action.", "source": "https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/openwave/row_02/charged_recoil_grating/README.md"},
       "live_readout": "weak_branches.lower_z",
       "relation": "A labelled lower weak-Z terminal is compatible with the negative charged weak code component on the booked replica. All three charged-lepton flavours have the same reading.",
       "alternatives": ["a different charged lepton generation", "a charged scalar weak preparation", "a driven internal code stock"],
@@ -20,6 +21,7 @@
     },
     {
       "targets": ["up quark", "charm quark", "top quark"],
+      "observer_comparison": {"scope": "Separately prepared test on the registered fixture", "reading": "A selected two-colour and one-weak preparation admits three choices of weak position. A phased exchange detects relative phases and a far exchange interchanges their signatures. The neutral four-owner control uses the lower weak constituent and a third colour stock.", "source": "https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/openwave/row_18/placement_flavour/README.md"},
       "live_readout": "native_stocks: prepared_five_code_single, settled_charge_thirds=1",
       "relation": "The settled archive contains positive one-third single-stock charge measurements. These are constituents for a separate prepared two-colour test; no particular two-thirds flavour is measured on a baseline footprint.",
       "separate_preparation": "OpenWave Row 12 places an antisymmetric two-colour pair on an enclosed endpoint, with opposite partner flux, odd exchange, measured two-thirds charge, colour-centre phase and Casimir 4/3.",
@@ -29,6 +31,7 @@
     },
     {
       "targets": ["down quark", "strange quark", "bottom quark"],
+      "observer_comparison": {"scope": "Separately prepared test on the registered fixture", "reading": "Four observers prepared two electrically neutral colour singlets with opposite phases between three possible positions of a weak constituent. The same two-site detector predicted probabilities of 0.378 and 0.955. On 256 simulated copies of each preparation it clicked 102 and 236 times. Reversing the field dial reversed the readings.", "source": "https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/openwave/row_18/placement_flavour/README.md"},
       "live_readout": "native_stocks: prepared_five_code_single, settled_charge_thirds=1",
       "relation": "A retained positive one-third single has the electric sign of a conjugate down-type charge in the stated particle convention. The baseline single-charge sector has no sharp minus-one-third eigenvalue. A prepared antisymmetric two-colour filling plus a weak-lower stock supplies an external minus-one-third code comparison.",
       "alternatives": ["down, strange and bottom conjugate assignments", "a prepared colour-code component without established physical spin or flavour", "a composite with the same total charge"],
@@ -36,6 +39,7 @@
     },
     {
       "targets": ["photon"],
+      "observer_comparison": {"scope": "Separately prepared test on the registered fixture", "reading": "A source sent a charge along two routes, brought it home and recorded which interference outcome it got. On 105,166 launches selected by one source outcome, the distant charge counted 33,803 positive readings. Its mean sign lay between −0.36632 and −0.34793. The calibrated upper bound on the magnitude for a mixture of coherent pulses was 0.28222.", "source": "https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/observer_tests/photon/charge_loop_quantum/README.md"},
       "live_readout": "primary_flux",
       "relation": "The three archives supply reciprocal electric transfers and quiet controls. A separate deployed field experiment reconstructed 3,000 circulating-field ticks on a calibrated radius-3,000 aperture.",
       "alternatives": ["charge carried with matter", "a supplied face circulation", "a gauge-invariant field readout without a free vector particle"],
@@ -57,6 +61,7 @@
     },
     {
       "targets": ["gluons"],
+      "observer_comparison": {"scope": "Separately prepared test on the registered fixture", "reading": "Observers 2, 5 and 7 prepared one colour singlet on three occupied sites. Observer 2 turned its stock, and 7 measured its own stock after two controlled exchanges. Its readings separated eight colour directions while every site kept the same electric charge. Reversing two source commands gave a predicted difference of 0.36416 in detector probability. The independent simulated counts gave 0.36087.", "source": "https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/openwave/row_12/colour_transmission/README.md"},
       "live_readout": "native_stocks: prepared_five_code_single, settled_charge_thirds=1",
       "relation": "The single-stock charge basis distinguishes a positive-one-third electric code sector by charge. A gluon carries no electric charge. A coloured constituent or an imposed colour-current pulse cannot identify the eight adjoint particle components in the settled catalogue.",
       "alternatives": ["a colour-charged matter stock", "an imposed generator on a colour background", "a neutral bound-state response"],

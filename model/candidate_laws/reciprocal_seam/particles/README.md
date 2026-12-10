@@ -1,5 +1,7 @@
 # Particle measurements in Reciprocal Seam
 
+[Can the two ends of a collision agree on the kick?](../openwave/row_02/charged_recoil_grating/README.md) · [Can a remote charged receiver recognize quantum radiation?](../observer_tests/photon/charge_loop_quantum/README.md) · [Can one receiver distinguish all eight colour directions?](../openwave/row_12/colour_transmission/README.md) · [Can three possible positions identify three quark flavours?](../openwave/row_18/placement_flavour/README.md)
+
 [Particle weighing and Standard Model comparisons](WEIGHING.md) covers photon release, charged-stock energy and exchange, neutral flavour, Higgs and vector responses, and three-colour binding on registered Level 13 and Level 202 geometries.
 
 The level-10 experiment recovers two finite signatures on the native preparation used for observer 0’s sealed v3 history. Source and partner observers measured a transported, correlated weak degree of freedom. Held-reference observers measured the calibrated electromagnetic direction on the five-level code. We checked which of those observations a distant observer can recover from its own successive journal entries. [Level 10 results](level10-observer0.json) · [Native detector protocol](../coupled/row_schema.json) · [Complete observer 0 journal](../runs/level10-observer0.json)

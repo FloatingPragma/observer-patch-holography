@@ -1,5 +1,7 @@
 # Row 18 · Mesons (π, K) and strange decay
 
+Four observers prepared two electrically neutral colour singlets with opposite phases between three possible positions of a weak constituent. The same two-site detector predicted probabilities of 0.378 and 0.955. On 256 simulated copies of each preparation it clicked 102 and 236 times. Reversing the field dial reversed the readings. [Can three possible positions identify three quark flavours?](../row_18/placement_flavour/README.md)
+
 **Well-posed on observer records.** Official requirement ([OW-18](../../../../evaluation/openwave_criteria.json)):
 "Identify pion and kaon states and a strange decay such as Λ⁰ → p + π⁻." [All rows](README.md)
 
