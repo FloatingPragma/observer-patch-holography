@@ -216,6 +216,17 @@ openwave-labs/openwave. Read them in full before such work.
   the alphabet, routing and symmetry of the candidate.
 - State claims on observers' records. Simulator state, its evolution parameter
   and its schedule serve derivation and audit, never a reader.
+- The maintainers score a row by its reading. A mechanism or a route that a
+  test names is not required, observers' records with a checked implication
+  count as the model's own process, and the time evolution of a row may be told
+  on a named observer's own clock. The clauses that make a reading an outcome
+  stay binding ("impossible", "self-starting", "never fitted", a number to
+  match), and a reading that the law declares earns no mark. For a theorem-led
+  claim, classify every hypothesis as a record of the process, a supplied
+  piece, a declaration or open, and check that none contains the conclusion.
+  Row 19 is answered on its second clause, the excess gravity of galaxies from
+  the model's own source.
+  [Readings, routes and theorem-led rows](docs/OPENWAVE_SUBMISSION_GUIDELINES.md#readings-routes-and-theorem-led-rows)
 - When a row names a conventional quantity such as Λ, explain how observers
   could infer it from their own clock, signal or detector records. Give the
   physical assumptions, units and independent measurements that fix its value.

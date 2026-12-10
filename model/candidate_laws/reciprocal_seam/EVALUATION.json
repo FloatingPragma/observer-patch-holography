@@ -2638,7 +2638,7 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L101"
      ],
      "status": "partial",
-     "note": "Disjoint receivers retain one whole charge on the balanced Level 202 release and resolve sharp halves on the control. The measured contour periods follow the supplied charge-to-seam rule on this preparation. The Gauss test fixes the seam gain but leaves absolute charge normalization and its native topological attachment open. The literal criterion is partial. Filing remains on hold.",
+     "note": "Disjoint receivers retain one whole charge on the balanced Level 202 release and resolve sharp halves on the control. The measured contour periods follow the supplied charge-to-seam rule on this preparation. The Gauss test fixes the seam gain and leaves the absolute charge normalization open. OpenWave requires no topological mechanism for this row, and the word “impossible” in its test stays binding. Whole units and the exclusion of halves follow here from the declared charge table, the gain-one seam rule and the calibrated preparation: with the table Q = Y the same history reads (−½, −½) with identical collar records, and a deposited half pattern persists through four face steps. The expected OpenWave mark is 🚧. A reading of the zero of charge on a field reader calibrated without the stock table would make the unit an outcome. Filing is on hold.",
      "demonstrated_measurement": {
       "label": "Disjoint receivers locate one whole unit on the balanced release and resolve two half-units in the control",
       "kind": "record",
@@ -2678,7 +2678,8 @@
       "model/candidate_laws/reciprocal_seam/openwave/row_01/topology_closeout/result.json",
       "model/candidate_laws/reciprocal_seam/openwave/row_01/topology_closeout/ChargeAttachment.lean",
       "model/candidate_laws/reciprocal_seam/openwave/premises/choice_ledgers/README.md",
-      "model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261206.md"
+      "model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261206.md",
+      "model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md"
      ],
      "show_evidence_on_scorecard": true
     },
@@ -2763,7 +2764,7 @@
       "https://github.com/openwave-labs/openwave/blob/a592cc61258c1f786aa7d8ceec5b17746bc5de3f/MODELS.md"
      ],
      "status": "demonstrated",
-     "note": "Demonstrated locally for the heralded load-one, charge −e single under the registered completed primary service and the source-free field step. The primary service returns every stock pair that contains a load-one stock unchanged, and the field step writes no stock. The strict-descent rule of 28 October and the no-write rule of 26 November, applied to the addressed load and charge readings, fix the sharp readings. The joint load and charge event has rank one, so positivity, coherent-column linearity and induction over the service prefix fix the complete local stock state with arbitrary retained references, with no detector between services. The Collider acquisition reproduces 147 native columns, four heralds of weight one half and 98 peer matrix units. Withheld formation gives acceptance zero, an inserted full exchange with a distinct peer gives zero at the original owner and an inserted half exchange gives one half. The 414 complete-birth matches of the Level 202 camera share one producer branch. Outside this domain: the whole-stock exchange generator and the continuous contrast and exchange generator used for row 13, under which a single beside a vacancy is at home with probability cos²(t/2); an elapsed lifetime; the coherent pair. Filing is on HOLD. A platform review can read the persistence as carried by the declared quiet branch, and the addressed charge reading entered the law on 3 December in a commit that also carries row 4 material, so its choice record is open. The official pin is unchanged.",
+     "note": "Demonstrated locally for the heralded load-one, charge −e single under the registered completed primary service and the source-free field step. The primary service returns every stock pair that contains a load-one stock unchanged, and the field step writes no stock. The strict-descent rule of 28 October and the no-write rule of 26 November, applied to the addressed load and charge readings, fix the sharp readings. The joint load and charge event has rank one, so positivity, coherent-column linearity and induction over the service prefix fix the complete local stock state with arbitrary retained references, with no detector between services. The Collider acquisition reproduces 147 native columns, four heralds of weight one half and 98 peer matrix units. Withheld formation gives acceptance zero, an inserted full exchange with a distinct peer gives zero at the original owner and an inserted half exchange gives one half. The 414 complete-birth matches of the Level 202 camera share one producer branch. Outside this domain: the whole-stock exchange generator and the continuous contrast and exchange generator used for row 13, under which a single beside a vacancy is at home with probability cos²(t/2); an elapsed lifetime; the coherent pair. Filing is on HOLD. A platform review can read the persistence as carried by the declared quiet branch, and the addressed charge reading entered the law on 3 December in a commit that also carries row 4 material, so its choice record is open. The official pin is unchanged. Under the published bar the expected OpenWave mark is 🚧, with ⚠️ as the best case: the persistence of the single is the quiet branch of the specification, which restores the staged stock, and repair equals withholding on 47 of the 49 inputs, so no state of the single lacks the reading. The official ⚠️ on Interval Echo rests on an outcome that a blank-memory preparation lacks.",
      "full_credit": {
       "kind": "record",
       "scope": "Heralded load-one, charge −e single after every finite sequence of completed Reciprocal Seam primary services and source-free field steps. The registered primary service returns every stock pair that contains a load-one stock unchanged. The sharp-selector certificate and its rank-one extension fix the complete local stock state at the address with arbitrary retained references. The whole-stock exchange generator and the continuous contrast and exchange generator lie outside this scope. This is a local grade and no OpenWave award.",
@@ -2829,7 +2830,8 @@
       "model/candidate_laws/reciprocal_seam/openwave/row_04/full_local_state/RankOnePersistence.lean",
       "openwave/4/PR.md",
       "openwave/4/charged_single/REVIEW.md",
-      "openwave/4/charged_single/AUDIT.md"
+      "openwave/4/charged_single/AUDIT.md",
+      "model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md"
      ],
      "filing": {
       "official_status": "⚠️ Partial on the Interval Echo pin",
@@ -2916,7 +2918,7 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L110"
      ],
      "status": "partial",
-     "note": "The finite primary event is demonstrated for conjugate weak-stock charge excesses. At a native strict contact both readings return to their reference with probability 1/2. With a curl-free input the clearing branch launches a field pulse. Seven flux readings at one remote seam recover its energy. Equal input field energies with opposite circulation give different radiated energies on the same healed matter, so the two disappearing charges alone do not set a conversion energy. Physical particle and antiparticle rest energies and the positronium photon counts require independent measurements.",
+     "note": "The finite primary event is demonstrated for conjugate weak-stock charge excesses. At a native strict contact both readings return to their reference with probability 1/2. With a curl-free input the clearing branch launches a field pulse. Seven flux readings at one remote seam recover its energy. Equal input field energies with opposite circulation give different radiated energies on the same healed matter, so the two disappearing charges alone do not set a conversion energy. Physical particle and antiparticle rest energies and the positronium photon counts require independent measurements. Under the published bar the expected OpenWave mark is 🚧 on the stricter reading: the charges −e and +e are differences from a reference chosen by a criterion that contains restoration, the radiated energy is read on a supplied field over a declared chart, where the supplied circulation decides which branch is bright, and no energy ledger is computed. ⚠️ needs a rule that fixes the reference without restoration.",
      "demonstrated_measurement": {
       "kind": "record",
       "label": "Strict removal of two conjugate charge excesses and calorimetry of the outgoing field",
@@ -2931,7 +2933,8 @@
       "model/candidate_laws/reciprocal_seam/openwave/row_08/contact-survey.json",
       "model/candidate_laws/reciprocal_seam/openwave/row_08/radiative-readout.json",
       "model/candidate_laws/reciprocal_seam/openwave/row_08/incoming-collision.json",
-      "model/candidate_laws/reciprocal_seam/openwave/row_08/balanced-collision.json"
+      "model/candidate_laws/reciprocal_seam/openwave/row_08/balanced-collision.json",
+      "model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md"
      ]
     },
     {
@@ -3012,7 +3015,7 @@
       "https://github.com/openwave-labs/openwave/blob/a592cc61258c1f786aa7d8ceec5b17746bc5de3f/MODELS.md"
      ],
      "status": "partial",
-     "note": "Partial. On a prepared balanced one-cell colour stock with commissioned coherent control and a retained field reference, native exchange columns and the unified pointer return a closed-loop electric character at one third of the lower weak frequency. At the calibrated whole-charge cycle the normalized colour return is (−1/2, √3/2), with visibility 7/8 on an eight-term reference and 15/16 on sixteen terms. Reversal conjugates it, the inverse removes it and dephasing removes the interference. The third follows from the declared response of the law: every port generator P − Q is trace-free on the three-plus-two stock, the colour-invariant electric direction lies in the span of the twelve generators, and the weak calibration (0, −e) then gives colour charge e/3. A response P − 2Q gives e/6 and a code of n colours gives e/n. The two-bank programme of 1 December realizes that trace balance on all 252 equal-exposure sign menus. The earlier closed-cut, transported-colour and corridor readings stand: a one-third winding change on 21 native neutral-home bookings, a two-thirds winding on a prepared pair, and the recovered original colour on the four-gateway corridor with its copy and replacement controls. Not yet shown: the trace-free equal-rank response derived from a requirement written independently of the charge pattern, a localized string distinguished from ordinary electric dressing, and the absolute opening record on the release. No confinement or species claim follows.",
+     "note": "Partial. On a prepared balanced one-cell colour stock with commissioned coherent control and a retained field reference, native exchange columns and the unified pointer return a closed-loop electric character at one third of the lower weak frequency. At the calibrated whole-charge cycle the normalized colour return is (−1/2, √3/2), with visibility 7/8 on an eight-term reference and 15/16 on sixteen terms. Reversal conjugates it, the inverse removes it and dephasing removes the interference. The third follows from the declared response of the law: every port generator P − Q is trace-free on the three-plus-two stock, the colour-invariant electric direction lies in the span of the twelve generators, and the weak calibration (0, −e) then gives colour charge e/3. A response P − 2Q gives e/6 and a code of n colours gives e/n. The two-bank programme of 1 December realizes that trace balance on all 252 equal-exposure sign menus. The earlier closed-cut, transported-colour and corridor readings stand: a one-third winding change on 21 native neutral-home bookings, a two-thirds winding on a prepared pair, and the recovered original colour on the four-gateway corridor with its copy and replacement controls. Not yet shown: the trace-free equal-rank response derived from a requirement written independently of the charge pattern, a localized string distinguished from ordinary electric dressing, and the absolute opening record on the release. No confinement or species claim follows. Every record on file reads the declared table back through the flux rule: no state of the law lacks the third, and only a changed declaration changes it. The expected OpenWave mark is 🚧.",
      "evidence": [
       "model/candidate_laws/reciprocal_seam/openwave/row_12/INTERIOR_REFERENCE.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_12/interior-reference.json",
@@ -3038,7 +3041,8 @@
       "model/candidate_laws/reciprocal_seam/openwave/row_12/unified_character_check/independent_review/REVIEW.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_12/unified_character_check/independent_review/row12_two_bank_review.json",
       "openwave/12/PR.md",
-      "openwave/12/AUDIT.md"
+      "openwave/12/AUDIT.md",
+      "model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md"
      ],
      "demonstrated_measurement": {
       "label": "Closed-loop electric character of a prepared colour stock at one third of the weak reference",
@@ -3106,13 +3110,14 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L116"
      ],
-     "status": "partial",
-     "note": "Two owners measure the same signed charge profile on the previously specified neutral three-tag colour singlet, before and after 58 booked transfers. Both the load and contact-energy centre prescriptions give a positive mean inner charge at all geometric aperture sensitivities and a signed second moment of −1/3 e in squared port ranges. The load rule averages its two equally minimizing centres. Independent physical neutron identification, a proper range scale and the neutron–proton rest-energy ordering are open.",
+     "status": "open",
+     "note": "Two owners read the same signed charge profile on a supplied neutral three-tag colour singlet, before and after 58 booked transfers that deliver every tag charge to the receiver. The profile is the supplied placement of the tags read through the declared charge table, and no step of the law selects it: of the 28 placements, 14 give a negative and 14 a positive signed second moment, and across the twelve centres of the filed layout seven read positive and five negative. On the filed layout both centre rules give a positive mean inner charge and a signed second moment of −1/3 e in squared port ranges, where the load rule averages its two equally minimizing centres. No part of the row's observable is shown: the neutron is not identified from records, no placement is selected by an energy, the ordering of the two rest energies is not computed, and a proper range scale is open. The expected OpenWave mark is 🚧. The row moves when the law selects the placement, for example by the contact-meter energy of all 28 placements with the centre rule fixed beforehand.",
      "evidence": [
       "model/candidate_laws/reciprocal_seam/openwave/experiments/tagged_profiles/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/experiments/tagged_profiles/result.json",
       "model/candidate_laws/reciprocal_seam/openwave/experiments/tagged_profiles/check.py",
-      "model/candidate_laws/reciprocal_seam/openwave/experiments/tagged_profiles/Profile.lean"
+      "model/candidate_laws/reciprocal_seam/openwave/experiments/tagged_profiles/Profile.lean",
+      "model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md"
      ],
      "demonstrated_measurement": {
       "kind": "record",
@@ -3190,11 +3195,12 @@
     {
      "id": "OW-19",
      "title": "Dark matter candidate",
-     "requires": "Demonstrate a stable massive excitation with measured neutrality as a dark-matter candidate.",
+     "requires": "Demonstrate a stable neutral massive state, or predict the excess gravity of galaxies from the model's own source with amount and profile never fitted.",
      "domain": "PARTICLE - FULL SPECTRUM",
      "regime": "static",
      "upstream_number": 19,
      "sources": [
+      "https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L121",
       "https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L121",
       "https://github.com/openwave-labs/openwave/blob/f8fd02b2e0d96cfa0d868259daec2c9822375d34/MODELS.md#L121",
       "https://github.com/openwave-labs/openwave/blob/f8fd02b2e0d96cfa0d868259daec2c9822375d34/MODELS.md#L121",
@@ -3205,7 +3211,7 @@
       "https://github.com/openwave-labs/openwave/blob/3b8e70c20af310738568c9a94ff2d75aff651dab/MODELS.md#L454"
      ],
      "status": "partial",
-     "note": "Particle-free account of the excess gravity, tracked apart from the literal clause and earning no credit on it. Observers infer extra gravity when Doppler, shear and clock readings exceed the response of the luminous inventory at the coupling fixed on ordinary matter. A finite theorem proves that where the regional balance of entropy and area holds for the whole record of a proper ball, the Einstein residual that the luminous inventory leaves equals the modular contrast of the records it omits divided by ηC_ℓ. Those records then gravitate at the ordinary coupling with no separate weighing as a stress and no universal-coupling hypothesis, five readers in relative motion fix the sign and pressure of the static source, and a cold contrast above four times the allowances forces extra attraction (Lean SharedRecordGravity). On the law two guards of the Level 202 slice hold a connected modular charge of ln(2)/66 nats at fixed single, electric and collar records, two independent preparations on the complete Level 2 sphere add to ln(2)/33, and a formed pair is told from its randomized copy by one joint reading alone. On the counting form of the ceiling the boundary term falls by exactly the modular charge, so the stationarity of the whole record holds exactly on the count. The premise that remains is that this boundary count is η times a proper area read by an observer's ruler at fixed proper volume, which ordinary matter needs as well (rows 26 and 27). Light of the declared construction reads the same lengths for every preparation of the law's matter, so light supplies no such area on this law. The amount and radial distribution of such records in a galaxy are open. With a fitted acceleration scale the deep profile predicts held-out SPARC curves to 0.151 dex, overshoots six dwarfs and falls below six of seven KiDS lensing bins. The local grade rests on the literal clause alone. Under the law's primary repair the neutral partner of a strict birth keeps load one and the declared charge entry zero at its birth address, by a finite proof over the 39 native columns that hold it, and a changed law with a full exchange gives another answer. The zero is a declared table entry, and a rest energy against a matched vacuum, a persistence on a calibrated clock, an abundance and a cosmological identity are open. On this evidence the expected OpenWave mark is 🚧, with ⚠️ as the ceiling.",
+     "note": "The published test has two clauses: a stable neutral massive state, or the excess gravity of galaxies from the model's own source with amount and profile never fitted. OPH answers the second clause and offers no particle. Observers infer extra gravity when Doppler, shear and clock readings exceed the response of the luminous inventory at the coupling fixed on ordinary matter. A finite theorem proves that where the regional balance of entropy and area holds for the whole record of a proper ball, the Einstein residual that the luminous inventory leaves equals the modular contrast of the records it omits divided by ηC_ℓ, so those records gravitate at the ordinary coupling with no separate weighing as a stress (Lean SharedRecordGravity). The balance for the whole record is a hypothesis of that theorem, and it carries the coupling. On the law two guards of the Level 202 slice hold a joint record over the 132 openings that the primary repair leaves, with a connected modular charge of ln(2)/66 nats at fixed single, electric and collar records. Two independent preparations on the complete Level 2 sphere add to ln(2)/33, and a formed pair is told from its randomized copy by one joint reading alone. The reference and the preparation are supplied: over the sharp preparations the charge ranges from −ln(2)/22 to ln(2)/66, and with the birth orientations held it is 0. That the boundary term of the counting ceiling falls by the modular charge is an identity of the counting form at fixed single-guard distributions and no measurement. Open on the second clause: that the boundary count is η times a proper area read by an observer's ruler at fixed proper volume, the premise ordinary matter needs as well (rows 26 and 27), and the amount and radial distribution of such records in a galaxy. Light of the declared construction reads the same lengths for every preparation of the law's matter, so it supplies no such area on this law. With a fitted acceleration scale the deep profile predicts held-out SPARC curves to 0.151 dex, the accuracy of the empirical relation, overshoots six dwarfs and falls below six of seven KiDS lensing bins. Its scale covariance and quadrature composition are declared. On the second clause the standing is open and the expected OpenWave mark is 🚧, with ⚠️ as the ceiling while the acceleration scale is fitted. The local grade rests on one statement under the first clause, which OPH does not offer as dark matter. Under the law's primary repair the neutral partner of a strict birth keeps load one and the declared charge entry zero at its birth address, by a finite proof over the 39 native columns that hold it, and a changed law with a full exchange gives another answer. The zero is a declared table entry, and a rest energy against a matched vacuum, a persistence beyond the primary pass on a calibrated clock, an abundance and a cosmological identity are open.",
      "demonstrated_measurement": {
       "label": "Neutral partner of a strict birth keeps load one and the declared charge entry zero under primary repair",
       "kind": "state",
@@ -3246,7 +3252,8 @@
       "model/candidate_laws/reciprocal_seam/openwave/row_26/source_force/SourceTransfer.lean",
       "model/candidate_laws/reciprocal_seam/openwave/experiments/joint_record_payment/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/experiments/agreement_energy/README.md",
-      "Lean/ObserverPatchHolography/EinsteinBranch/AgreementEnergy.lean"
+      "Lean/ObserverPatchHolography/EinsteinBranch/AgreementEnergy.lean",
+      "model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md"
      ],
      "show_evidence_on_scorecard": true,
      "filing": {
@@ -3268,7 +3275,7 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L124"
      ],
      "status": "partial",
-     "note": "On the Level 202 camera 34 of 37 birth contrasts retain a stationary circulation. A calibrated voltage reader cancels this contribution. On six catalogue-selected preparations the held outward voltage agrees with independent path sums, and an immediate inverse restores the prebooking reading. On one cell an averaged reference gives an inverse-hop profile on three shells. On the 894-station component every offset and amplitude of that profile misses at least one of the held 9-, 13- and 17-hop means by more than 0.01578186 whole-charge potential units. A physical far-field test requires independently surveyed distances. A strength claim requires a derived coupling. The registered terminal voltages stand. Neither the field phase nor an inverse-distance law on calibrated ranges is established by the new controls.",
+     "note": "On the Level 202 camera 34 of 37 birth contrasts retain a stationary circulation. A calibrated voltage reader cancels this contribution. On six catalogue-selected preparations the held outward voltage agrees with independent path sums, and an immediate inverse restores the prebooking reading. On one cell an averaged reference gives an inverse-hop profile on three shells. On the 894-station component every offset and amplitude of that profile misses at least one of the held 9-, 13- and 17-hop means by more than 0.01578186 whole-charge potential units. A physical far-field test requires independently surveyed distances. A strength claim requires a derived coupling. The registered terminal voltages stand. Neither the field phase nor an inverse-distance law on calibrated ranges is established by the new controls. Under the published bar the expected OpenWave mark is 🚧: the voltage equals its charge-placement forecast by the seam rule and the definition of the meter on every state, no range is surveyed independently of the potential, and the measured profile is logarithmic in enrolled hops, the potential of a surface.",
      "demonstrated_measurement": {
       "label": "Charge-sourced voltage on the outward and return legs",
       "kind": "record",
@@ -3286,7 +3293,8 @@
       "model/candidate_laws/reciprocal_seam/openwave/row_20/camera-shells.json",
       "model/candidate_laws/reciprocal_seam/openwave/row_20/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_20/electrostatic.py",
-      "model/candidate_laws/reciprocal_seam/openwave/premises/seam_field_on_matter/README.md"
+      "model/candidate_laws/reciprocal_seam/openwave/premises/seam_field_on_matter/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md"
      ]
     },
     {
@@ -3300,7 +3308,7 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L125"
      ],
      "status": "partial",
-     "note": "The 379-event four-observer union has smooth 2+1 and 3+1 order embeddings. A spacelike antichain excludes an ultrastatic complete spatial line or circle even after positive conformal rescaling. This bounds dimension within those constructions. Two future-oriented frame descriptions of a supplied nonplanar Level 202 interval preserve all 81 causal comparisons and reverse the coordinate-time order of two spacelike first updates. This tests the coordinate representation of the 19 events. Native boost and matter-clock calibration require independent measurements. A planar optical clock and ruler converge to Lorentz boosts with a bounded finite error. Seven receivers distinguish the predicted held waveform from common slicing. At ideal resolution a sharp circulation on the finite screen arrives before the long-wave cone. The existing one-cell action is stationary for fixed measured sources, and the 932 contacts per arm preserve ordinary material custody across the three incoming flux preparations. On both Level 202 cuts the rank-43 repair transfers an electric unit at a gateway omitted by the productive journal order. Neither endpoint has a terminal hand at that contact. The transported material clock on scheduled copies reads its active exposure. A common bulk cone, free material contraction and reciprocal field–matter dynamics require additional physical records. A fully enrolled reference gives an approximately round long-wave envelope. On the registered enrollment the results depend on the declared chart and calendar. No common proper speed is established.",
+     "note": "The 379-event four-observer union has smooth 2+1 and 3+1 order embeddings. A spacelike antichain excludes an ultrastatic complete spatial line or circle even after positive conformal rescaling. This bounds dimension within those constructions. Two future-oriented frame descriptions of a supplied nonplanar Level 202 interval preserve all 81 causal comparisons and reverse the coordinate-time order of two spacelike first updates. This tests the coordinate representation of the 19 events. Native boost and matter-clock calibration require independent measurements. A planar optical clock and ruler converge to Lorentz boosts with a bounded finite error. Seven receivers distinguish the predicted held waveform from common slicing. At ideal resolution a sharp circulation on the finite screen arrives before the long-wave cone. The existing one-cell action is stationary for fixed measured sources, and the 932 contacts per arm preserve ordinary material custody across the three incoming flux preparations. On both Level 202 cuts the rank-43 repair transfers an electric unit at a gateway omitted by the productive journal order. Neither endpoint has a terminal hand at that contact. The transported material clock on scheduled copies reads its active exposure. A common bulk cone, free material contraction and reciprocal field–matter dynamics require additional physical records. A fully enrolled reference gives an approximately round long-wave envelope. On the registered enrollment the results depend on the declared chart and calendar. No common proper speed is established. Under the published bar the expected OpenWave mark is 🚧: the Lorentz form of the optical comparison follows from the declared face step, its chart and its calendar, the held waveform is bounded by the dispersion of the same recurrence, and no body moves under a native operation. OpenWave does not require the Lorentz-invariant action that the test names.",
      "demonstrated_measurement": {
       "kind": "record",
       "label": "Held optical waveforms in a moving planar phase frame",
@@ -3324,7 +3332,8 @@
       "model/candidate_laws/reciprocal_seam/openwave/row_21/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_21/reciprocity.py",
       "model/candidate_laws/reciprocal_seam/openwave/row_21/action_replay.py",
-      "model/candidate_laws/reciprocal_seam/openwave/experiments/signal_race/README.md"
+      "model/candidate_laws/reciprocal_seam/openwave/experiments/signal_race/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md"
      ]
     },
     {
@@ -3338,8 +3347,8 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L126",
       "https://github.com/openwave-labs/openwave/blob/4daf45964667ed6e8e0ebf7dd6001c7aa7581166/MODELS.md#simplest-test-per-criterion"
      ],
-     "status": "partial",
-     "note": "The Level 202 camera supplies 28 one-contact colour-third transfers between retained singles. Eight sharp field-budget infima equal one half in squared-third units and twenty lie below it under closed bookings and forward waits. With full spectator return, a commissioned sequence reduces the original one-hop contrast from one half to 284/729. Two equal journal separations also give disjoint charge-only cost bounds under exterior extension. A separate colour-sector instrument resolves a contact and identical accessible spectra at fixed noncontact separation. A physical colour-specific tension and a common proper-length and energy calibration are open. The tested electric work is unchanged by colour relabeling. This does not establish colour-dependent confinement at calibrated separations.",
+     "status": "open",
+     "note": "The measured separation work does not depend on colour. Every program of registered seam comparisons writes the same flux record for equal charge classes (Lean ColourBlind, `run_class`), 1,764 relabelling checks return no difference, and nine colour words give identical work at 1 to 8 hops on five Level 2 paths. The records read the electric cost of a charge of one third and no colour force, so no part of the row's observable, a linear potential between identified colour charges, is shown. The Level 202 camera supplies 28 one-contact transfers between a colour single and a neutral single. Eight sharp field-budget infima equal one half in squared-third units, the value the charge table fixes, and twenty lie below it under closed bookings and forward waits. With full spectator return a commissioned sequence of 197 bookings lowers the one-hop contrast from one half to 284/729. A colour-sector meter commissioned beside the law separates pair sectors at contact and reads identical spectra at 2 to 8 hops. Open: colour links that act on the code, a colour-dependent work at three or more surveyed separations, a common proper-length and energy calibration, and a tension. The expected OpenWave mark is 🚧.",
      "demonstrated_measurement": {
       "kind": "record",
       "label": "Seam payments and terminal fields after restoring the archived colour booking",
@@ -3359,7 +3368,8 @@
       "model/candidate_laws/reciprocal_seam/openwave/row_22/winding-sectors.json",
       "model/candidate_laws/reciprocal_seam/openwave/row_22/relaxed-potential.json",
       "model/candidate_laws/reciprocal_seam/openwave/row_22/colour-channel.json",
-      "model/candidate_laws/reciprocal_seam/openwave/premises/fractional_endpoints/README.md"
+      "model/candidate_laws/reciprocal_seam/openwave/premises/fractional_endpoints/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md"
      ]
     },
     {
@@ -3691,7 +3701,7 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L135"
      ],
      "status": "partial",
-     "note": "After a compensated charge returns, its source-free electric and magnetic pulse reaches 103 of 188 camera faces. Three fixed seams recover a general active history in 70 updates from increments, or 69 with calibrated initial readings. At threshold 1/9, 140 updates distinguish 206 signed circuits and the parked control with contrast errors up to 1/1000 and eight wrong reports. All 46 tested tripods exclude a Euclidean ruler proportional to first-arrival delay, including the 28 with missing arrivals at the coarsest threshold. Neutral two-contact records predict all 3,504 held magnetic readings on the enrolled and rebooked cameras. The regular screen has one gapless transverse channel per primitive momentum, with limiting group speed squared 1/2 in the neutral range. Two directed tag speeds squared, 3/4 and 9/16, exceed it on the one-exchange calendar. The second transverse response at the same physical momentum and an independently calibrated limiting signal speed remain open. The fully enrolled control has a nearly round pulse envelope. On the registered enrollment the ring-chart pulse is trapped, and a different declared cycle chart misses the range-only fit. No common limiting speed is measured.",
+     "note": "After a compensated charge returns, its source-free electric and magnetic pulse reaches 103 of 188 camera faces. Three fixed seams recover a general active history in 70 updates from increments, or 69 with calibrated initial readings. At threshold 1/9, 140 updates distinguish 206 signed circuits and the parked control with contrast errors up to 1/1000 and eight wrong reports. All 46 tested tripods exclude a Euclidean ruler proportional to first-arrival delay, including the 28 with missing arrivals at the coarsest threshold. Neutral two-contact records predict all 3,504 held magnetic readings on the enrolled and rebooked cameras. The regular screen has one gapless transverse channel per primitive momentum, with limiting group speed squared 1/2 in the neutral range. Two directed tag speeds squared, 3/4 and 9/16, exceed it on the one-exchange calendar. The second transverse response at the same physical momentum and an independently calibrated limiting signal speed remain open. The fully enrolled control has a nearly round pulse envelope. On the registered enrollment the ring-chart pulse is trapped, and a different declared cycle chart misses the range-only fit. No common limiting speed is measured. Under the published bar the expected OpenWave mark is 🚧: the Maxwell recurrence is the face step as the specification writes it, and the agreement of the held magnetic readings with the neutral bookings follows from an identity that the reader requires before the comparison. A proof that Gauss at gain one, reversibility and face locality force the step, with one alternative update that the receivers separate, would make the recurrence a consequence.",
      "evidence": [
       "model/candidate_laws/reciprocal_seam/openwave/row_29/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_29/finite_pulse.py",
@@ -3706,7 +3716,8 @@
       "model/candidate_laws/reciprocal_seam/openwave/row_29/screen-field.json",
       "model/candidate_laws/reciprocal_seam/openwave/row_29/polarization-channels.json",
       "model/candidate_laws/reciprocal_seam/openwave/row_29/paired-wavefront.json",
-      "model/candidate_laws/reciprocal_seam/openwave/experiments/signal_race/README.md"
+      "model/candidate_laws/reciprocal_seam/openwave/experiments/signal_race/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md"
      ],
      "demonstrated_measurement": {
       "label": "Neutral bookings predict 3,504 held magnetic readings on two Level 202 camera openings",
@@ -3732,7 +3743,7 @@
       "https://github.com/openwave-labs/openwave/blob/c9b5707ac03285eb4c885115245ac2cd5e90273d/MODELS.md#L467"
      ],
      "status": "partial",
-     "note": "One neutral stock disperses on a periodic screen of twelve-port cells with all physical bonds open during flight. The complete spectrum has seven conical doublets and ten flat bands. The lowest doublet gives a massive longitudinal Klein–Gordon limit referenced to its valley, with mass set by the selected transverse phase and a uniform finite error bound. Archived mouth assignments and missing enrollments change the observed signal. The periodic wiring and continuous exposure are specified preparations. Ordinary settled repair gives zero free temporal advance at all three tested spatial settings. A field pulse can reach a vacant receiver. The chosen phase plates select a winding on the supplied array. Held frequencies alone do not distinguish a massive one-direction branch from a massless higher-dimensional comparison.",
+     "note": "One neutral stock disperses on a periodic screen of twelve-port cells with all physical bonds open during flight. The complete spectrum has seven conical doublets and ten flat bands. The lowest doublet gives a massive longitudinal Klein–Gordon limit referenced to its valley, with mass set by the selected transverse phase and a uniform finite error bound. Archived mouth assignments and missing enrollments change the observed signal. The periodic wiring and continuous exposure are specified preparations. Ordinary settled repair gives zero free temporal advance at all three tested spatial settings. A field pulse can reach a vacant receiver. The chosen phase plates select a winding on the supplied array. Held frequencies alone do not distinguish a massive one-direction branch from a massless higher-dimensional comparison. Under the published bar the expected OpenWave mark is 🚧: the relation is read on a supplied periodic array under a continuous exposure that the specification does not register, the phase plates select the gap, and under the registered primary service the packet stays home.",
      "evidence": [
       "model/candidate_laws/reciprocal_seam/openwave/row_30/cell-spectrum.json",
       "model/candidate_laws/reciprocal_seam/openwave/row_30/cell-readings.json",
@@ -3754,7 +3765,8 @@
       "model/candidate_laws/reciprocal_seam/openwave/row_30/MaterialRoutes.lean",
       "model/candidate_laws/reciprocal_seam/openwave/row_30/arrival-reader.json",
       "model/candidate_laws/reciprocal_seam/openwave/row_30/reconstruction/results.json",
-      "model/candidate_laws/reciprocal_seam/openwave/premises/choice_ledgers/README.md"
+      "model/candidate_laws/reciprocal_seam/openwave/premises/choice_ledgers/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md"
      ],
      "demonstrated_measurement": {
       "label": "Signed neutral-matter frequencies about a conical crossing on a passive twelve-port screen",

@@ -119,7 +119,7 @@ The chain runs from one observer's records to a two-valued reading. Its first op
    51 preparations the observer protocol reads phase 1 at birth, link 1/2 and a third read of 3/4 on all 4,683 strict
    pairs ([E17](https://ldc.floatingpragma.ai/evidence.html#E17)). That code is the internal weak pair of this link,
    whose full-turn sign marks weak doublets and no spin, so these readers hold no spatial-spin record.
-7. **standard, conditional on link 5** *The clause on the carrier.* The literal clause needs a derived field whose
+7. **standard, conditional on link 5** *The clause on the carrier.* The named mechanism needs a derived field whose
    contribution supplies the ½. One candidate is the effective spin-½ field itself: the excitation is a quantum of
    it, J generates its sky rotations, and at rest ħ/2 is the circulating momentum density of the wave field
    (Belinfante 1939; Ohanian, "What is spin?", 1986). The other is the seam field: a charge whose transport around
@@ -189,7 +189,7 @@ rotations identified on R's own directions, independent of the internal currents
   ([L622-627](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L622)),
   and it does not depend on the lift of a turn. Reading (b) does: a turn of 72° has two lifts, with fifth powers −1
   and +1, so a record of type 2 reads 0 or 1 at k = 5. By link 4, (a) with (c) gives the sign and the magnitude only
-  for a record that all sixty turns map into itself. Reading (e) belongs to the literal clause alone: 2π if a seam
+  for a record that all sixty turns map into itself. Reading (e) belongs to the named mechanism alone: 2π if a seam
   field carries the half unit, 0 if the two-valued record travels with the excitation.
 - **Controls that can fail.** A planted record of type 2 at fixed charge has to pass (a) to (d) (the exact test of
   the premise: ratio 2.618, full turn −1). The declared weak lift has to give 0.382 in (a) and to break (c): its code
@@ -214,7 +214,7 @@ rotations identified on R's own directions, independent of the internal currents
   address register with the field held, no two-level record is mapped into itself by all sixty turns. The sampled
   rank-one address filters give even multiples of 2π in (d). From the registered arrival the series (b) reads 1 at
   every k because the arrival port lies on the turn axis, and it decides nothing. Not yet shown: the order comparison
-  dark with (c) at −e. For the literal clause alone, reading (e) sums to 0 with the field held, where a planted unit
+  dark with (c) at −e. For the named mechanism alone, reading (e) sums to 0 with the field held, where a planted unit
   of face flux reads 2π through the same reader.
 - **Where and size.** The exact part, on one cell and on the 43-unit chamber of the electron decision record, ran in
   seconds. The part on the [Large Defect Collider](https://github.com/muellerberndt/large-defect-collider), with
@@ -228,10 +228,11 @@ rotations identified on R's own directions, independent of the internal currents
 The wording names the field of the electron state as the carrier of the angular momentum. The reading behind it is
 natural: a classical wave with circulating energy carries angular momentum. In ordinary quantum field theory the
 electron is a quantum of its field, only the total angular momentum exchanged with an apparatus is read, and its
-division into field and matter parts depends on the description. The clause and the OPH account of the same readings
-are tracked apart.
+division into field and matter parts depends on the description. OpenWave requires no named mechanism and scores the
+reading; a reading earns a mark only where it comes out of the law's process
+([readings, routes and theorem-led rows](../../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#readings-routes-and-theorem-led-rows)).
 
-**Literal clause.** Angular momentum ħ/2 carried by a field of the same excitation is not yet shown. It needs a
+**The named mechanism.** Angular momentum ħ/2 carried by a field of the same excitation is not yet shown. It needs a
 derived field whose contribution supplies the ½: the effective spin-½ field, or a seam field through which the charge
 carries its half unit as a flux. Neither is on record on the tested law. Beyond one cell the declared field is a
 free wave sector with two spatial directions, where its angular momentum has one axis.
@@ -239,7 +240,8 @@ free wave sector with two spatial directions, where its angular momentum has one
 **Alternate explanation.** Angular momentum is the generator of the rotations of an observer's own sky acting on its
 records, and ħ/2 is the eigenvalue ½ of a two-valued record at fixed charge. This account assigns the ½ to no
 carrier. It needs turns about three axes; one cell supplies them, and beyond one cell the declared field has two
-spatial directions. It is a distinct claim, conditional on the open link 5, and it is no result on the literal clause.
+spatial directions. It is a distinct claim, conditional on the open link 5. It is the OPH route to the row's reading
+and claims no angular momentum carried by a field.
 
 The two give the same two outcomes on every axis, the same half-angle law and the same sign after a full turn. They
 differ in reading (e) of the experiment: 2π over the closed sky when a seam field carries the half unit, 0 when the
@@ -256,8 +258,8 @@ frame and 2.618 for spin ½), and its address patterns read +1 after a full turn
 sign on one cell is the weak one: every record with full turn −1 has a mean charge that is an odd multiple of e/6,
 the identity weak centre = e^{iπ·6Y}, which marks weak doublets and no spin.
 
-**Literal clause.** Angular momentum carried by a field of the same excitation is not yet shown. It needs a derived
-field that supplies the ½, and none is on record. The loop phases of the charge around the twenty faces of the
+**The named mechanism.** Angular momentum carried by a field of the same excitation is not yet shown. It needs a
+derived field that supplies the ½, and none is on record. The loop phases of the charge around the twenty faces of the
 receiver's cell sum to 0 with the registered exchange and the field held, where a planted unit of face flux reads 2π
 through the same reader. Beyond one cell the declared field construction is a free wave sector with two spatial
 directions on a closed sphere, where a field's angular momentum has one axis.
@@ -269,4 +271,5 @@ cell and on the 43-unit chamber: a turn booked as a transport of the cell's stoc
 the two orders of two perpendicular half-turns, the declared amplitude of the booked exchange. The turns about three
 axes that it needs are those of one cell: beyond one cell no pair of spatial turns fails to commute in the
 two-direction field description, and the exact readers of a strict pair read the internal weak pair, no spatial spin.
-This account is tracked apart and counts as no result on the literal clause.
+OpenWave requires no named mechanism and scores the reading. This account is the OPH route to that reading and claims
+no angular momentum carried by a field.

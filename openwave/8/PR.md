@@ -10,8 +10,12 @@ units from seven readings of its own seam, on a supplied curl-free field over a 
   M10 column scores Interval Echo at commit `09f062f77f7f540f2783f128ae6314c5d8b818ea`, with row 8 untested.
   The criterion text is that of the [simplest-test table](https://github.com/openwave-labs/openwave/blob/a592cc61258c1f786aa7d8ceec5b17746bc5de3f/MODELS.md#simplest-test-per-criterion):
   "pair annihilation to radiation; follow-on: positronium 2γ/3γ".
-- Requested decision: none while the row is on HOLD. The evidence supports a partial mark (⚠️) at the stated scope
-  ([CELL.md](CELL.md)). Full credit needs, on this candidate: one energy ledger in which the material meter of the two
+- Requested decision: none while the row is on HOLD. The
+  [independent audit of 10 December 2026](../../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md)
+  reads the expected OpenWave mark as 🚧, and ⚠️ is possible if the review accepts a conjugate pair defined against
+  the chosen reference ([CELL.md](CELL.md)). The charges −e and +e are differences from a reference chosen by a
+  criterion that contains restoration, the radiated energy is read on a supplied field, and no ledger is computed.
+  Full credit needs, on this candidate: one energy ledger in which the material meter of the two
   owners and the field energy weighed by the remote owner are read on one scale for the same event, with the
   incoming-circulation controls; a reference for the conjugate excesses fixed without the restoration criterion; an
   independent species readout for the particle and antiparticle; quantized field modes with two helicities, a
@@ -42,8 +46,10 @@ units from seven readings of its own seam, on a supplied curl-free field over a 
 - Method and replay: [METHOD_NOTE.md](METHOD_NOTE.md). From the repository root run
   `python3 -I -B openwave/8/headline.py`; it prints every headline number, rejects five integrity mutations, ends
   with `PASS` and exits 0 in under one second with the standard library only.
-- Review and scoped findings: no independent audit of this package is recorded yet. The completed checklist is
-  [CHECKLIST.md](CHECKLIST.md); its row verdict is HOLD.
+- Review and scoped findings: the
+  [independent audit of 10 December 2026](../../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md)
+  read this package; the audit of the exact outgoing version (G6) and the owner authorization (F4) stay open. The
+  completed checklist is [CHECKLIST.md](CHECKLIST.md); its row verdict is HOLD.
 - Theorem-led result, if applicable: the chain is partly theorem-led. The Gauss law of the seams
   ([`prop:rs-gauss`](../../paper/tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex#L334);
   [`ReciprocalSeam.SeamField.preserves_budget`](../../model/candidate_laws/reciprocal_seam/openwave/row_01/seam_field/SeamField.lean#L8))

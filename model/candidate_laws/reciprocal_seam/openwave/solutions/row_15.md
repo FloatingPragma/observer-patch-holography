@@ -56,24 +56,28 @@ difference of the wrong sign. Shares its bench with [row 14](row_14.md).
 
 ## The challenge
 
-**Literal clause.** The rest energies are to be predicted from the field. A reading of the row takes a rest energy as
+**The named route.** The rest energies are to be predicted from the field. A reading of the row takes a rest energy as
 the energy integral of a static lump. In QCD too the nucleon rest energy is mostly interaction energy, and a computation
 from the field needs one dimensionful anchor before it yields MeV. On Reciprocal Seam a derivation of the two rest
 energies from the energy of a field is not yet shown.
 
 **Alternate explanation.** OPH reads a rest energy as a named observer's clock or recoil record, and the MeV value as a
-held-out comparison after one independent calibration. A prediction by this route addresses the same two readings. It
-does not count towards the literal clause.
+held-out comparison after one independent calibration. A prediction by this route addresses the same two readings.
+OpenWave requires no named route and scores the reading; a reading earns a mark only where it comes out of the law's
+process ([readings, routes and theorem-led rows](../../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#readings-routes-and-theorem-led-rows)).
+This account is the OPH route to those readings and claims no derivation of the rest energies from the energy of a
+field.
 
 ## Answer to OpenWave
 
 The row asks for the proton and neutron rest energies predicted from the field.
 
-**Literal clause.** The rest energies are to be predicted from the field. On Reciprocal Seam a derivation of the two
+**The named route.** The rest energies are to be predicted from the field. On Reciprocal Seam a derivation of the two
 rest energies from the energy of a field is not yet shown.
 
 **Alternate explanation.** In an OPH universe a rest energy is what a weighing observer reads for each identified
 composite on its calibrated clock or from recoil, converted with one anchor fixed without either nucleon. Proved: native
 records alone fix no energy per unit of load, so a recoil or a vacuum-referenced cost is required; the mass-shell
 relation. Not yet shown on Reciprocal Seam: identified nucleons, their rest energies above vacancy and the energy
-calibration. This explanation does not count towards the literal clause.
+calibration. OpenWave requires no named route and scores the reading. This explanation is the OPH route to those
+readings and claims no derivation of the rest energies from the energy of a field.

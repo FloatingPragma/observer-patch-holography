@@ -1,10 +1,10 @@
 # Row 19 · Dark matter
 
-**The particle-free route to the excess gravity.** Observers infer extra gravity when Doppler lines, shear and clock comparisons exceed the response of the luminous inventory at the coupling fixed on ordinary matter. OPH derives that excess from records that two observers share and neither reads alone. Where the regional balance of entropy and area holds for the whole record of a proper ball, the Einstein residual that the luminous inventory leaves equals the modular contrast of the records it omits divided by `ηC_ℓ`. Those records gravitate at the ordinary coupling with no separate weighing as a stress and no universal-coupling hypothesis, five readers in relative motion fix the sign and pressure of the static source, and a cold contrast above four times the allowances gives a positive static source; a uniform one inside radius `R` gives a released probe at exterior radius `r` the extra inward acceleration `5 j₀ R³/(8π η ℓ⁴ r²)` ([dark-sector paper `prop:omitted-entropy-source`](../../../../../cosmology/oph_dark_matter_paper.tex#L226); Lean [`luminous_residual_bound`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/SharedRecordGravity.lean#L116), [`shared_record_tensor_bound`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/SharedRecordGravity.lean#L205), [`shared_record_scalar_bound`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/SharedRecordGravity.lean#L274), [`shared_record_cold_pos`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/SharedRecordGravity.lean#L345), [`uniform_cold_acceleration`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/SharedRecordGravity.lean#L377)). The law writes such records: two guards of the Level 202 slice hold a connected modular charge of `ln(2)/66` nats at fixed single, electric and collar records ([record](../experiments/modular_shell_response/README.md#ow-19-the-modular-charge-two-guards-can-read)), and on the counting form of the ceiling their boundary term falls by exactly that amount, so the stationarity of the whole record holds exactly on the count ([dark-sector paper](../../../../../cosmology/oph_dark_matter_paper.tex#L795)). The premise that remains is the one ordinary gravity needs as well ([row 26](row_26.md), [row 27](row_27.md)): that the boundary count is `η` times a proper area read by an observer's ruler at fixed proper volume. Light of the declared construction reads the same lengths for every preparation of the law's matter, so on this law light supplies no such area. The amount and distribution of such records through a galaxy are open. [Complete route, premises and replay](../../../../../openwave/19/README.md)
+**The particle-free route to the excess gravity, the row's answer.** OpenWave's test accepts the excess gravity of galaxies from the model's own source, amount and profile never fitted, as its second clause, and this route is the answer to the row. Standing on it: open, with the area premise and the galactic amount open. Observers infer extra gravity when Doppler lines, shear and clock comparisons exceed the response of the luminous inventory at the coupling fixed on ordinary matter. OPH derives that excess from records that two observers share and neither reads alone. Where the regional balance of entropy and area holds for the whole record of a proper ball, the Einstein residual that the luminous inventory leaves equals the modular contrast of the records it omits divided by `ηC_ℓ`. Those records gravitate at the ordinary coupling with no separate weighing as a stress and no separate universal-coupling hypothesis, because the hypotheses that the area bound and the stationarity bound hold for the whole record of the ball carry the coupling; five readers in relative motion fix the sign and pressure of the static source, and a cold contrast above four times the allowances gives a positive static source; a uniform one inside radius `R` gives a released probe at exterior radius `r` the extra inward acceleration `5 j₀ R³/(8π η ℓ⁴ r²)` ([dark-sector paper `prop:omitted-entropy-source`](../../../../../cosmology/oph_dark_matter_paper.tex#L226); Lean [`luminous_residual_bound`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/SharedRecordGravity.lean#L116), [`shared_record_tensor_bound`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/SharedRecordGravity.lean#L205), [`shared_record_scalar_bound`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/SharedRecordGravity.lean#L274), [`shared_record_cold_pos`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/SharedRecordGravity.lean#L345), [`uniform_cold_acceleration`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/SharedRecordGravity.lean#L377)). The law writes such records: two guards of the Level 202 slice hold a connected modular charge of `ln(2)/66` nats at fixed single, electric and collar records ([record](../experiments/modular_shell_response/README.md#ow-19-the-modular-charge-two-guards-can-read)). The preparation weights are supplied, and the charge depends on them and on the reference: over the sharp preparations it ranges from `−ln(2)/22` to `ln(2)/66`, and with the birth orientations held it is 0. On the counting form of the ceiling their boundary term falls by exactly that amount, so the stationarity of the whole record holds exactly on the count ([dark-sector paper](../../../../../cosmology/oph_dark_matter_paper.tex#L795)); this is an identity of the counting form at fixed single-guard distributions, which holds for every table with those marginals and does not test the area premise. The premise that remains is the one ordinary gravity needs as well ([row 26](row_26.md), [row 27](row_27.md)): that the boundary count is `η` times a proper area read by an observer's ruler at fixed proper volume. Light of the declared construction reads the same lengths for every preparation of the law's matter, so on this law light supplies no such area. The amount and distribution of such records through a galaxy are open. [Complete route, premises and replay](../../../../../openwave/19/README.md)
 
-**The literal clause, tracked apart.** Under the law's primary repair the neutral partner of a strict birth keeps load one and the declared charge entry zero at its birth address ([record](../row_19/NEUTRAL_PARTNER.md), [independent review](../row_19/submission_preparation/REVIEW.md)). The zero is a declared table entry, and a rest energy against a matched vacuum, a lifetime on a calibrated clock, an abundance and a cosmological identity are open. The scorecard's Partial rests on this clause alone, and the particle-free route earns no credit on it.
+**The first clause.** The first clause of the test names a stable neutral massive state. OPH offers none as dark matter. Under the law's primary repair the neutral partner of a strict birth keeps load one and the declared charge entry zero at its birth address ([record](../row_19/NEUTRAL_PARTNER.md), [independent review](../row_19/submission_preparation/REVIEW.md)). The zero is a declared table entry, and a rest energy against a matched vacuum, a lifetime on a calibrated clock, an abundance and a cosmological identity are open. The partner is recorded in this research directory and is no part of the answer to the row. The local grade Partial rests on that one statement under the first clause; on the second clause the standing is open.
 
-**Light and the joint record on the complete small spheres.** Under the [declared construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres) light of a commissioned field gives the observers of the complete small spheres one light speed, ranges and bearings on their own seams, and a strict birth acts on that field as a displacement controlled by the pair. The law draws every enrollment before any load is compared and the field step is linear, so every length, range and bearing that light gives, and every tick comparison on the declared clocks, is the same for every preparation of loads, pairs and field. A formed pair, its randomized copy and its reversed copy give the same light-read geometry. On this law no observer's light or clock record weighs a joint record, as for every other source, and the particle-free account of excess gravity is stopped there for light-read geometry. The literal particle test is a separate question, and these instruments have no bearing on it. [Light](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light) · [Strict pairs in the field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field)
+**Light and the joint record on the complete small spheres.** Under the [declared construction](../experiments/README.md#five-instruments-on-the-complete-small-spheres) light of a commissioned field gives the observers of the complete small spheres one light speed, ranges and bearings on their own seams, and a strict birth acts on that field as a displacement controlled by the pair. The law draws every enrollment before any load is compared and the field step is linear, so every length, range and bearing that light gives, and every tick comparison on the declared clocks, is the same for every preparation of loads, pairs and field. A formed pair, its randomized copy and its reversed copy give the same light-read geometry. On this law no observer's light or clock record weighs a joint record, as for every other source, and the particle-free account of excess gravity is stopped there for light-read geometry. These instruments have no bearing on the neutral partner of the first clause. [Light](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light) · [Strict pairs in the field](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field)
 
 For the ordinary calibration, opening two contacts changes the stationary guard-to-even energy by eight exchange units at the same measured range. The original source’s gravitational weight also depends on the offset response and supports. [Complete material energy and ranging](../row_26/mass_gravity/stress/strain/README.md)
 
@@ -16,17 +16,21 @@ The two energy-balanced mixtures now give an independent test of gravitational w
 
 **Can a correlation be weighed independently?** On the complete 80-owner sphere, a held change in the joint placement of two charges changes field energy by 0.02643748 at fixed individual stock distributions, neighbouring stock-pair distributions and mean flux. A separate ordinary voltage calibration accounts for the entire difference. The particle-free target requires a positive residual at the ordinary gravitational coupling. The two-clock dust comparison supplies a held motion and lensing control for that implication. [Measurements, proof and controls](../experiments/gravity_records/README.md)
 
-**Well-posed observation with a mechanism clause.** The requirement names a stable massive excitation as the
-dark-matter candidate. Official requirement ([OW-19](../../../../evaluation/openwave_criteria.json)): "Demonstrate a
-stable massive excitation with measured neutrality as a dark-matter candidate." [All rows](README.md)
+**Well-posed on its second clause.** The first clause names a stable neutral massive state, and the second accepts
+the excess gravity of galaxies from the model's own source. Official requirement
+([OW-19](../../../../evaluation/openwave_criteria.json)): "Demonstrate a stable neutral massive state, or predict the
+excess gravity of galaxies from the model's own source with amount and profile never fitted." Published test
+([`43a8491`](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L121)):
+"a stable neutral massive state; or the excess gravity of galaxies from the model's own source, amount and profile
+never fitted". [All rows](README.md)
 
 Law: Reciprocal Seam ([specification](../../SPEC.md)), release `20261203-electric-seams-v1`. Level 202 radius-3,000
 run manifest SHA-256 `4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47` ([two-collar source
 record](../row_19/two-collar-source.json)); complete spheres of Levels 1 to 4, [run
 manifest](../../runs/manifest.json) SHA-256 `dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a`. Every
-cited record keeps its own input digest. Row record: [row 19](../row_19/README.md). The literal particle test and the
-particle-free account of the excess gravity are tracked apart on this page, and the second earns no credit on the
-first.
+cited record keeps its own input digest. Row record: [row 19](../row_19/README.md). The particle-free account of the
+excess gravity answers the second clause of the test on this page, and the neutral partner under the first clause is no
+part of that answer.
 
 ## The observation
 
@@ -73,9 +77,15 @@ L82](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4ae1c65
 2. **proved**, on the balance of link 3. The records that the luminous inventory omits are a source at the ordinary
    coupling: where the regional balance holds for the whole record, the luminous Einstein residual equals their modular
    contrast over `ηC_ℓ`, and five readers in relative motion fix the sign and pressure of the static source ([dark-sector
-   paper `prop:omitted-entropy-source`](../../../../../cosmology/oph_dark_matter_paper.tex#L226); Lean [`SharedRecordGravity`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/SharedRecordGravity.lean#L116)). Measured: two guards of the
-   Level 202 slice hold `ln(2)/66` nats at fixed single, electric and collar records, and the boundary term of the counting
-   ceiling falls by exactly that amount ([record](../experiments/modular_shell_response/README.md#ow-19-the-modular-charge-two-guards-can-read)). The separate route, weighing the record as a resting stress with
+   paper `prop:omitted-entropy-source`](../../../../../cosmology/oph_dark_matter_paper.tex#L226); Lean [`SharedRecordGravity`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/SharedRecordGravity.lean#L116)). The
+   hypotheses that the area bound and the stationarity bound hold for the whole record of the ball carry the coupling:
+   that omitted records gravitate at the ordinary coupling is the content of those two hypotheses together, and on the law
+   they are the open premise, the boundary count as `η` times a ruler-read proper area at fixed proper volume. Measured,
+   with supplied preparation weights: two guards of the Level 202 slice hold `ln(2)/66` nats at fixed single, electric
+   and collar records; over the sharp preparations the charge ranges from `−ln(2)/22` to `ln(2)/66`, and with the birth
+   orientations held it is 0. That the boundary term of the counting ceiling falls by exactly that amount is an identity
+   of the counting form at fixed single-guard distributions, which holds for every table with those marginals and does
+   not test the area premise ([record](../experiments/modular_shell_response/README.md#ow-19-the-modular-charge-two-guards-can-read)). The separate route, weighing the record as a resting stress with
    its sign, its pressures and the ordinary normalization, is open (gates G2 and G6 of the [spacetime paper premises,
    L183-196](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4ae1c65e726722e3f6758072dfb65732f04d4/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L183);
    [dark-sector paper, L429-454](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4ae1c65e726722e3f6758072dfb65732f04d4/cosmology/oph_dark_matter_paper.tex#L429); [flagship,
@@ -177,7 +187,7 @@ E](../experiments/joint_record_payment/README.md) found on the same births.
 | G1, G4, G5: common geometry, proper area, frames | PR-26, PR-27, PR-28 Partial, PR-16 Open | As [row 26](row_26.md) and [row 27](row_27.md) | As row 26. The [edge record](../experiments/edge_record/README.md) of one Level 1 cut bears on G4 alone and reads no stress. Light of the declared construction reads every region's area, range and bearing the same for every interior word and every pair preparation on this law |
 | Collar localization, recovery envelope, fourth-order scaling | PR-135, PR-136, Open | Hypotheses | The recovery remainder of the paper and the material energy stored in a seam have separate definitions ([dark-sector paper, L253-254](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4ae1c65e726722e3f6758072dfb65732f04d4/cosmology/oph_dark_matter_paper.tex#L253)), and the test makes no statement about the first. The modular reading on the randomized preparation is equal in the three arms |
 | Distribution and abundance: deep profile, pressure, early population | PR-137, PR-138, `cosmo-dm-abundance`, Open | No record of the law. Astronomical fits with `a_0` fitted: 0.151 dex on 115 held-out SPARC galaxies, as the empirical relation. Six dwarfs overshot by a median factor 2.27. Six of seven KiDS-bright lensing bins underpredicted ([gravity chain, L17-23](../row_19/GRAVITY_CHAIN.md)) | Not addressed |
-| Literal clause: one freely persistent neutral excitation with a vacuum-referenced rest energy | `ow-19-dark-matter-candidate`, Partial | Under primary repair the neutral partner of a strict birth keeps load one and the declared charge entry zero at its birth address ([neutral partner](../row_19/NEUTRAL_PARTNER.md)). Other neutral preparations stand on supplied apparatus. An energy offset per unit of load leaves every rest energy unidentified ([connected work and neutrality](../row_19/CONNECTED_WORK_AND_NEUTRALITY.md)) | Untouched by the test and by the light, vacuum and pair instruments |
+| First clause, no part of the answer: one freely persistent neutral excitation with a vacuum-referenced rest energy | `ow-19-dark-matter-candidate`, Partial | Under primary repair the neutral partner of a strict birth keeps load one and the declared charge entry zero at its birth address ([neutral partner](../row_19/NEUTRAL_PARTNER.md)). Other neutral preparations stand on supplied apparatus. An energy offset per unit of load leaves every rest energy unidentified ([connected work and neutrality](../row_19/CONNECTED_WORK_AND_NEUTRALITY.md)) | Untouched by the test and by the light, vacuum and pair instruments |
 
 ## The experiment
 
@@ -236,18 +246,19 @@ theorem gives the extra pull, and a direct detection of that pull is no further 
 
 **Links 6 and 7** wait for F: the collar coefficient is the reading of F at several radii, and the profile needs a
 measured cut density per unit proper length and a variance per unit source mass ([dark-sector paper,
-L2467-2470](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4ae1c65e726722e3f6758072dfb65732f04d4/cosmology/oph_dark_matter_paper.tex#L2467)). **The literal clause** has its own
-experiment, shared with rows 2 and 9: weigh the neutral partner of a strict birth against a matched vacuum on the same
+L2467-2470](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4ae1c65e726722e3f6758072dfb65732f04d4/cosmology/oph_dark_matter_paper.tex#L2467)). **The neutral partner of the first clause**, no
+part of the answer, has its own experiment, shared with rows 2 and 9: weigh the neutral partner of a strict birth against a matched vacuum on the same
 object ([record](../row_19/NEUTRAL_PARTNER.md)).
 
 ## The challenge
 
-The wording names a stable massive excitation with measured neutrality as the dark-matter candidate. The observation
-behind it is excess gravity: rotation curves, lensing and the acoustic peaks measure a gravitating stress with a
-dilution law and a distribution, and in general relativity any conserved cold stress produces them, whatever carries
-it. The clause and the OPH account of the same readings are tracked apart.
+The first clause of the test names a stable neutral massive state, and the second accepts the excess gravity of
+galaxies from the model's own source, amount and profile never fitted. The observation behind both is excess gravity:
+rotation curves, lensing and the acoustic peaks measure a gravitating stress with a dilution law and a distribution, and
+in general relativity any conserved cold stress produces them, whatever carries it. OPH answers on the second clause and
+offers no particle as dark matter.
 
-**Literal clause.** Shown in part. Under the law's primary repair the neutral partner of a strict birth, the neutral
+**First clause.** OPH offers no stable neutral massive state as dark matter. Under the law's primary repair the neutral partner of a strict birth, the neutral
 daughter of the [row 9 record](../row_09/FLUX_DAUGHTER.md), keeps load one and the declared charge entry zero at its
 birth address ([neutral partner](../row_19/NEUTRAL_PARTNER.md)). Its zero is a table entry, a booked exchange moves
 it, and its rest energy against a matched vacuum on the same object is not yet shown. Two further neutral
@@ -255,51 +266,57 @@ preparations stand on supplied apparatus: a five-stock group that keeps its join
 service ([connected work and neutrality](../row_19/CONNECTED_WORK_AND_NEUTRALITY.md)) and an eight-stock neutral
 singlet in a commissioned chamber ([filtered neutral](../row_19/FILTERED_NEUTRAL.md)). A named excitation would also
 be no completed explanation of the observation: its abundance, its distribution and its gravity would have to follow.
-The light, vacuum and pair instruments of the complete small spheres have no bearing on this clause.
+The partner is recorded in this research directory and is no part of the answer to the row; the local grade Partial
+rests on that one statement under the first clause. The light, vacuum and pair instruments of the complete small
+spheres have no bearing on this clause.
 
-**Alternate explanation.** OPH derives the excess from records that two observers share and neither reads alone, at the
-coupling fixed on ordinary matter. The implication is proved and its source is measured on the law: where the regional
-balance holds for the whole record, the records that the luminous inventory omits gravitate at the ordinary coupling, and
-two guards hold `ln(2)/66` nats of such a contrast with their boundary count lowered by exactly that amount. The open
-premise is the ruler-read area of that balance, which ordinary gravity shares. On the registered law light of the declared construction gives the same lengths, ranges and bearings for
+**Second clause: the answer.** OPH derives the excess from records that two observers share and neither reads alone, at
+the coupling fixed on ordinary matter. The implication is proved: where the area and stationarity bounds hold for the
+whole record, the records that the luminous inventory omits gravitate at the ordinary coupling, and those two hypotheses
+carry the coupling. Its source is measured on the law with supplied preparation weights: two guards hold `ln(2)/66`
+nats of such a contrast. That their boundary count falls by exactly that amount is an identity of the counting form and
+does not test the area premise. The open premise is the ruler-read area of that balance, which ordinary gravity shares. On the registered law light of the declared construction gives the same lengths, ranges and bearings for
 every preparation of pairs and loads, so neither this record nor any other source changes a light reading there, and
-the account needs a law whose light-read geometry responds to stress. It earns no credit on the literal particle test
-and excludes no particle.
+the account needs a law whose light-read geometry responds to stress. It excludes no particle. Standing on the second
+clause: open, with the area premise and the galactic amount open; the deep profile is declared and `a₀` fitted.
 
 The two accounts give the same dilution of a conserved cold source ([dark-sector paper,
 L2347-2350](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4ae1c65e726722e3f6758072dfb65732f04d4/cosmology/oph_dark_matter_paper.tex#L2347)). They differ elsewhere: a particle gives
 constituent records, a halo of its own for each galaxy and lensing peaks that leave the gas, while the overlap account
 gives an excess tied to ordinary matter and no constituent records, and owes a transport rule for mergers
 ([dark-sector paper, L2272-2285](https://github.com/FloatingPragma/observer-patch-holography/blob/60f4ae1c65e726722e3f6758072dfb65732f04d4/cosmology/oph_dark_matter_paper.tex#L2272)) and a population before
-light release. A criterion that covers both: with ordinary matter and its gravitational calibration fixed, derive the
-excess response from an independently identified source and predict one held clock, orbit or light reading without a
-fitted coupling or profile.
+light release. The second clause of the published test covers both: the excess gravity of galaxies from the model's
+own source, amount and profile never fitted.
 
 ## Answer to OpenWave
 
-The row asks for a stable neutral massive excitation as a dark-matter candidate. The observation behind it is that
-clocks, ranges and light record more gravity than luminous matter accounts for. In an OPH universe observers record
+The row's test reads "a stable neutral massive state; or the excess gravity of galaxies from the model's own source,
+amount and profile never fitted". OPH answers the second clause. The observation behind it is that clocks, ranges and
+light record more gravity than luminous matter accounts for. In an OPH universe observers record
 that excess as Doppler, shear and tick comparisons against the response of the luminous inventory at the coupling
 fixed on ordinary matter.
 
-**Literal clause.** Under the law's primary repair the neutral partner of a strict birth keeps load one and the
-declared charge entry zero at its birth address, by a finite proof on the law's kernel. The zero is the declared
-table entry and no measured charge. A rest energy against a matched vacuum, a persistence on a calibrated clock beyond
-the primary pass, an abundance and a cosmological identity are open, and nothing in the next paragraph counts toward
-this clause. The light, vacuum and pair instruments have no bearing on it.
+**First clause.** OPH offers no particle as dark matter. Under the law's primary repair the neutral partner of a strict
+birth keeps load one and the declared charge entry zero at its birth address, by a finite proof on the law's kernel.
+The zero is the declared table entry and no measured charge. A rest energy against a matched vacuum, a persistence on a
+calibrated clock beyond the primary pass, an abundance and a cosmological identity are open. The partner is no part of
+this answer. The light, vacuum and pair instruments have no bearing on it.
 
-**Alternate explanation.** In OPH gravity is the response of a region's boundary area to its entropy records, and the
+**Second clause.** In OPH gravity is the response of a region's boundary area to its entropy records, and the
 proposed source of the excess is the stress of records that two observers share and neither reads alone, which the
 luminous inventory omits. Proved as implications, with Lean checks, are the Einstein relation from that balance, that
 the records the luminous inventory omits gravitate at the coupling of ordinary matter wherever the balance holds for the
-whole record, with no separate weighing, and extra attraction for a positive cold source. Measured on the model is the record: a correlation that lowers a third observer's joint entropy by 0.130812
+whole record, with no separate weighing, and extra attraction for a positive cold source. The hypotheses that the area
+and stationarity bounds hold for the whole record carry that coupling. Measured on the model is the record: a correlation that lowers a third observer's joint entropy by 0.130812
 nats at fixed single readings, a formed pair that only a joint reading tells from a randomized copy, and two guards
-with a connected modular charge of `ln(2)/66` nats whose boundary count falls by exactly that amount. Open are the
+with a connected modular charge of `ln(2)/66` nats with supplied preparation weights, which ranges from `−ln(2)/22` to
+`ln(2)/66` over the sharp preparations and is 0 with the birth orientations held. That their boundary count falls by
+exactly that amount is an identity of the counting form and does not test the area premise. Open are the
 ruler-read area of the balance on the law, which ordinary gravity needs as well, the amount and distribution of such
 records through a galaxy and an early population. The separate weighing of the record as a resting stress is open. The registered work meter reads no difference, and the records of experiment E do not tell an
 energy of one exchange unit on the formed pair from none. In general the complete records of an instrument that keeps
 the recorded sign word are the same at every energy of the agreement, and two reversible work strokes or a comparison
 that is coherent between a like and an unlike word fix that energy. On the registered law light of the declared construction
 reads the same lengths, ranges and bearings for every preparation of pairs, loads and field, so no light record weighs
-the joint record there, and the account needs a law whose light-read geometry responds to stress. This account earns
-no credit on the literal particle test.
+the joint record there, and the account needs a law whose light-read geometry responds to stress. Standing on the
+second clause: open, with the area premise and the galactic amount open; ⚠️ is the ceiling while `a₀` is fitted.

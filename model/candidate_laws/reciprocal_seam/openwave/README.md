@@ -14,7 +14,7 @@ The [row programme](ROW_PROGRAM.md) maps each of the 31 criteria to the measured
 
 [OW-04 stability](row_04/QUIET_SELECTOR.md) is demonstrated locally for the charged single on the native primary-service window. The independently specified strict-descent selector fixes the decisive choice on the addressed sharp readings. A blind comparison of columns in a separate existing Level 202 camera matches all 414 complete birth histories, including 250 with a later contact. It is an archive consistency check, not an independent acquisition. [OW-01 charge](row_01/topology_closeout/README.md) remains partial. The whole-unit release holds, but Gauss and the same contour topology alone permit a half-split alternative. [OW-28 Λ](row_28/CLOSEOUT_20261206.md) remains open. The new two-receiver field continuation test decides a native readout, not the proper horizon area of observer 0.
 
-The [earlier 31-row audit](AUDIT_20261206.md) records the prior grades. The [current local scorecard](../SCORECARD.md) records the new scoped result. No upstream award, filing or pin changed. The local stability result does not meet the owner's two-row repin threshold on its own.
+The [earlier 31-row audit](AUDIT_20261206.md) records the prior grades, and the [independent audit of 10 December](AUDIT_20261210.md) gives the grades and the expected OpenWave marks after the maintainers' answer on mechanisms, routes and declared readings. The [current local scorecard](../SCORECARD.md) records the new scoped result. No upstream award, filing or pin changed. The local stability result does not meet the owner's two-row repin threshold on its own.
 
 ## Rows 04, 12 and 13 · 8 December 2026
 
@@ -26,7 +26,7 @@ The [law design study](law_design/README.md) gives the local form of a charge-pr
 
 ## Parallel experiments on mass and gravity
 
-The [submission-readiness review](gravity_submissions/README.md) keeps separate drafts for OW-19, OW-26, OW-27 and the related OW-28 cosmology criterion. It binds their research receipts and names the missing observer comparison in each row. Rows 26 and 27 remain research drafts. The [numbered row 19 packet](../../../../openwave/19/README.md) records its HOLD on the literal particle criterion.
+The [submission-readiness review](gravity_submissions/README.md) keeps separate drafts for OW-19, OW-26, OW-27 and the related OW-28 cosmology criterion. It binds their research receipts and names the missing observer comparison in each row. Rows 26 and 27 remain research drafts. The [numbered row 19 packet](../../../../openwave/19/README.md) answers the second clause of the published test, the excess gravity of galaxies from the model's own source, and stays on HOLD with the area premise open.
 
 The causal conversion now guides the stationarity test. Two births give four boundary completions per overlap word. A separate probe responds to a launch but stays unchanged under the overlap intervention. The original 19-event order requires its own independently calibrated volume scale even after its marked local clocks agree. [Level 202 causal and boundary comparisons](row_26/causal_stationarity/README.md)
 

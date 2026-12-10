@@ -16,23 +16,27 @@ The owner will open the [Reciprocal Seam repin](PR_Repin_Reciprocal_Seam/PR.md) 
 
 Every package below is on HOLD. The grades are this repository's assessment of the Reciprocal Seam law and no
 OpenWave marks. The official M10 pin is Interval Echo. The audits of rows 4, 12 and 13 reran their packages and
-state what holds, what is not yet shown and the record that would show it. The other eight packages assemble the
-audited research record of their rows, and their own independent audits are pending. Each package's `README.md`
-gives its bounded headline check and the checksum list that verifies its files.
+state what holds, what is not yet shown and the record that would show it. The [independent audit of 10 December
+2026](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) read every package below except row 13 against the published bar and the
+[maintainers' answer](../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#readings-routes-and-theorem-led-rows), and its
+verdicts are the grades and expected marks of this table. Where the text of a package states a higher expected
+mark, the audit decides. Each package's `README.md` gives its bounded headline check and the checksum list that
+verifies its files.
 
-| Row | Criterion | Local grade | Expected mark at the stated scope | Package | Independent audit |
+| Row | Criterion | Local grade | Expected mark | Package | Independent audit |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | Charge quantization | Partial | ⚠️ | [PR](1/PR.md) · [contents](1/README.md) | pending |
-| 4 | Particle stability | Demonstrated on the registered primary service | open, see the audit | [PR](4/PR.md) · [contents](4/README.md) | [audit](4/charged_single/AUDIT.md) |
-| 8 | Antimatter and annihilation | Partial | ⚠️ | [PR](8/PR.md) · [contents](8/README.md) | pending |
-| 12 | Quarks | Partial | ⚠️ | [PR](12/PR.md) · [contents](12/README.md) | [audit](12/AUDIT.md) |
-| 13 | Proton and neutron | Partial | ⚠️ | [PR](13/PR.md) · [contents](13/README.md) | [audit](13/AUDIT.md) |
-| 14 | Baryons: ordering and charge profile | Partial | ⚠️ | [PR](14/PR.md) · [contents](14/README.md) | pending |
-| 20 | Electric force | Partial | ⚠️ | [PR](20/PR.md) · [contents](20/README.md) | pending |
-| 21 | Lorentz covariance | Partial | ⚠️ | [PR](21/PR.md) · [contents](21/README.md) | pending |
-| 22 | Strong force: confinement | Partial | ⚠️ | [PR](22/PR.md) · [contents](22/README.md) | pending |
-| 29 | EM waves | Partial | ⚠️ | [PR](29/PR.md) · [contents](29/README.md) | pending |
-| 30 | Quantum wave equation | Partial | ⚠️ | [PR](30/PR.md) · [contents](30/README.md) | pending |
+| 1 | Charge quantization | Partial | 🚧 | [PR](1/PR.md) · [contents](1/README.md) | [10 December](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) |
+| 4 | Particle stability | Demonstrated on the registered primary service | 🚧, ⚠️ at best | [PR](4/PR.md) · [contents](4/README.md) | [8 December](4/charged_single/AUDIT.md) · [10 December](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) |
+| 8 | Antimatter and annihilation | Partial | 🚧, ⚠️ if the chosen reference is accepted | [PR](8/PR.md) · [contents](8/README.md) | [10 December](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) |
+| 12 | Quarks | Partial | 🚧 | [PR](12/PR.md) · [contents](12/README.md) | [8 December](12/AUDIT.md) · [10 December](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) |
+| 13 | Proton and neutron | Partial | ⚠️ | [PR](13/PR.md) · [contents](13/README.md) | [8 December](13/AUDIT.md) |
+| 14 | Baryons: ordering and charge profile | Open | 🚧 | [PR](14/PR.md) · [contents](14/README.md) | [10 December](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) |
+| 19 | Dark matter candidate | Partial on the first clause, open on the second | 🚧 | [PR](19/PR.md) · [contents](19/README.md) | [10 December](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) |
+| 20 | Electric force | Partial | 🚧 | [PR](20/PR.md) · [contents](20/README.md) | [10 December](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) |
+| 21 | Lorentz covariance | Partial | 🚧 | [PR](21/PR.md) · [contents](21/README.md) | [10 December](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) |
+| 22 | Strong force: confinement | Open | 🚧 | [PR](22/PR.md) · [contents](22/README.md) | [10 December](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) |
+| 29 | EM waves | Partial | 🚧 | [PR](29/PR.md) · [contents](29/README.md) | [10 December](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) |
+| 30 | Quantum wave equation | Partial | 🚧 | [PR](30/PR.md) · [contents](30/README.md) | [10 December](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) |
 
 The [acceptance review of all 31 rows](../model/candidate_laws/reciprocal_seam/openwave/acceptance_review/README.md)
 records what a platform review would hold against each row. Research records, experiments and replays stay with
@@ -52,4 +56,4 @@ On the current Reciprocal Seam law the two gravity rows remain Open. For OW-26, 
 
 Observer 203’s weighed source now fixes a [full-chamber entropy slope at a specified thermal reference](../model/candidate_laws/reciprocal_seam/openwave/gravity_submissions/chamber_reference/README.md). A [neutral vacancy release](../model/candidate_laws/reciprocal_seam/openwave/row_26/neutral_gradient/README.md) tests a possible endpoint energy difference, and the [six-station echo comparison](../model/candidate_laws/reciprocal_seam/openwave/row_27/tagged_clock_survey/OPTICAL_RANGE_BOUND.md) quantifies which optical distances the timing apparatus can resolve.
 
-The [row 19 preparation packet](19/README.md) gives the particle-free account of the inferred extra gravity and the open source-to-geometry premise. It remains on HOLD under the published wording. [Native row 19 evidence](../model/candidate_laws/reciprocal_seam/openwave/row_19/submission_preparation/PR_DRAFT.md) · [Reciprocal Seam repin draft](PR_Repin_Reciprocal_Seam/PR.md)
+The [row 19 preparation packet](19/README.md) gives the particle-free account of the inferred extra gravity and the open source-to-geometry premise. The published test has two clauses, and the second asks for the excess gravity of galaxies from the model's own source with amount and profile never fitted, which is the account of this packet ([the maintainers' answer](../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#readings-routes-and-theorem-led-rows)). The packet is on HOLD while the area premise is open and the acceleration scale is fitted. [Native row 19 evidence](../model/candidate_laws/reciprocal_seam/openwave/row_19/submission_preparation/PR_DRAFT.md) · [Reciprocal Seam repin draft](PR_Repin_Reciprocal_Seam/PR.md)

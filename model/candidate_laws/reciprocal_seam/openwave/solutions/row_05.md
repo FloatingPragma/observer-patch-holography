@@ -112,7 +112,7 @@ The first open link is link 5.
 9. **standard, conditional on links 5 to 7** *The clause on the source.* In an effective description with a spin-½
    field the current splits into a convection part and a magnetization part ∇×M (Gordon 1928). At rest the second
    part is a steady circulating current that sources a static dipole; on the chart it is the seam current CM of
-   link 4. A derived circulation of this kind is what the literal clause needs. It is not yet shown.
+   link 4. A derived circulation of this kind is what the named mechanism needs. It is not yet shown.
 
 With links 5 and 6 and PR-203 discharged, R records two outcomes in a gradient, a precession at the Larmor rate and
 g = 2 at tree level, and the second reader records the dipole.
@@ -186,18 +186,19 @@ vanish), a planted S·B term (the ratio moves). One chamber, exact, minutes.
 The wording names internal circulation in the stationary electron as the source of the dipole. The reading behind it
 is natural: every laboratory magnet is equivalent to a current loop. Ordinary quantum theory holds no current of that
 kind inside the electron: scattering finds no structure down to 10⁻¹⁸ m, a rotating charge of the classical radius
-would need a rim speed many times that of light, and the moment comes with a two-valued record. The clause and the
-OPH account of the same readings are tracked apart.
+would need a rim speed many times that of light, and the moment comes with a two-valued record. OpenWave requires no
+named mechanism and scores the reading; a reading earns a mark only where it comes out of the law's process
+([readings, routes and theorem-led rows](../../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#readings-routes-and-theorem-led-rows)).
 
-**Literal clause.** A static dipole sourced by internal circulation in the stationary excitation is not yet shown. On
-source-free waits a resting charge leaves no steady magnetic record (Lean), and a resting point charge carries zero
-hopping current (Lean). The clause needs a derived steady circulation of the same excitation in the effective
-description, the magnetization current of link 9, which waits for links 5 to 7.
+**The named mechanism.** A static dipole sourced by internal circulation in the stationary excitation is not yet
+shown. On source-free waits a resting charge leaves no steady magnetic record (Lean), and a resting point charge
+carries zero hopping current (Lean). The named mechanism needs a derived steady circulation of the same excitation in
+the effective description, the magnetization current of link 9, which waits for links 5 to 7.
 
 **Alternate explanation.** The moment is the coupling of a two-valued record that turns with the observer's three
 directions. With the loop phase of link 5 the Pauli square gives two outcomes in a gradient, the Larmor rate and
 g = 2 at tree level, with no current of the charge circulating in space. This account is conditional on the same
-open links, and it is no result on the literal clause.
+open links. It is the OPH route to the row's reading and claims no internal circulation.
 
 The two give the same static dipole reading at a distance. They differ in the ratio and in the count of outcomes: a
 circulating charge whose mass moves with it gives 2ω_s/ω_c = 1 and a continuous range of deflections, and the
@@ -214,8 +215,8 @@ at tree level (Lean); a resting charge gives no steady magnetic record on source
 Reciprocal Seam law: the excitation reads charge −0.99647 and sources a reversible, changing magnetic record on a
 remote seam.
 
-**Literal clause.** A dipole sourced by internal circulation in the stationary excitation is not yet shown. It needs
-a derived circulation of the same excitation, which waits for the open links.
+**The named mechanism.** A dipole sourced by internal circulation in the stationary excitation is not yet shown. It
+needs a derived circulation of the same excitation, which waits for the open links.
 
 **Alternate explanation.** The moment as the coupling of a two-valued record is not yet shown either. With the field
 step at unit weight, a commissioned choice, the loop phase reads the same at three face values. The declared
@@ -224,5 +225,6 @@ the phase record of a static strict pair; the loop of a carried charge was not r
 record has no deciding record: a turn booked as a transport of one cell's stocks, with the code held, supplies none,
 and beyond one cell the declared field is a free wave sector with two spatial directions, in which turns have one
 axis; a field in three directions needs an additional localization map
-([E16](https://ldc.floatingpragma.ai/evidence.html#E16)). This account is tracked
-apart and counts as no result on the literal clause.
+([E16](https://ldc.floatingpragma.ai/evidence.html#E16)). OpenWave requires no
+named mechanism and scores the reading. This account is the OPH route to that reading and claims no internal
+circulation.

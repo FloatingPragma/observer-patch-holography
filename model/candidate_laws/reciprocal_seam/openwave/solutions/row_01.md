@@ -159,18 +159,21 @@ takes the absolute charge table as its programmed phase is not that comparison. 
 
 ## The challenge
 
-**Literal clause.** The charge is to be topological. A reading of the row takes that as the winding of a field
+**The named mechanism.** The charge is to be topological. A reading of the row takes that as the winding of a field
 configuration in space. Proved on a balanced preparation (link 8): the reading on a closed cut of seams does not change
 when the cut is deformed across neutral owners or when the field circulates, and every owner's own Gauss comparison
 stays balanced. Not yet shown: that this invariance alone makes the reading whole. The quantized field of the
 declared construction has real seam and face variables and so carries no winding class; a compact seam character
-would be a separate construction.
+would be a separate construction. The clause that makes the reading an outcome stays binding ("impossible" in the
+maintainers' answer): the process has to exclude the division of one unit between two half-charged excitations.
 
 **Alternate explanation.** The integer comes from the gauge group of the matter code (its Z6 quotient makes every
 colour singlet whole, given Q = T3 + Y) and from the owners' Gauss comparison, which fixes the gain. With the zero of
 charge per unit of load supplied as an input (link 6, open), it accounts for the same whole-unit readings without a
-winding. On the complete spheres of Levels 1 to 4 the field step keeps every owner's Gauss comparison exactly. This
-account does not count towards the literal clause.
+winding. On the complete spheres of Levels 1 to 4 the field step keeps every owner's Gauss comparison exactly.
+OpenWave requires no named mechanism and scores the reading; a reading earns a mark only where it comes out of the
+law's process ([readings, routes and theorem-led rows](../../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#readings-routes-and-theorem-led-rows)).
+This account is the OPH route to that reading and claims no winding.
 
 A reading of the row takes "excitation" as a lump that owns a charge. Read it as: a region whose closed cut reads
 nonzero; "two half-charged excitations" means two disjoint cuts that each read −½ on the same run.
@@ -182,9 +185,9 @@ observers on two disjoint closed rims around a Level 202 release read (−1, 0) 
 route, with probability ½ each and zero cross moment, and every owner's comparison of its own seam sum with its own
 charge balances.
 
-**Literal clause.** The charge is to be topological. Proved on a balanced preparation: every closed cut reads its
-enclosed charge and keeps it under deformation across neutral owners. Not yet shown: that this invariance alone makes
-the reading whole. The quantized field of the declared construction is non-compact, with real seam and face
+**The named mechanism.** The charge is to be topological. Proved on a balanced preparation: every closed cut reads
+its enclosed charge and keeps it under deformation across neutral owners. Not yet shown: that this invariance alone
+makes the reading whole. The quantized field of the declared construction is non-compact, with real seam and face
 variables, and carries no winding class.
 
 **Alternate explanation.** The whole unit comes from the gauge group of the matter code and from the owners' Gauss
@@ -196,4 +199,5 @@ changes, and each repaired gateway moves one whole unit or none ([E22](https://l
 Measured: the same readers resolve two sharp halves when half the current is deposited, and the colour levels read one
 third of the weak unit, which fixes the isospin weight and excludes Q = Y. Not yet shown: the zero of charge per unit of
 load as a record of the law; the gauge paper's electroweak branch and the meter calibration supply it, and a response
-of the code to a seam-link phase would read it. This explanation does not count towards the literal clause.
+of the code to a seam-link phase would read it. OpenWave requires no named mechanism and scores the reading. This
+explanation is the OPH route to that reading and claims no winding.

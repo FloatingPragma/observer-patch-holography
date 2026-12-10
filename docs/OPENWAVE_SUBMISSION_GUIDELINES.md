@@ -8,8 +8,9 @@ These guidelines bind every contributor and agent who works toward a row of the 
 repository: research aimed at a row, a row packet, an audit, and any pull request to [OpenWave][ow], where OPH is
 admitted as column M10. Read the whole page before such work; the repository [agent guidance](../AGENTS.md) makes it
 binding. Where this page asks for more than the platform, it holds for our filings. Where the platform's published
-rules ask for more, the platform holds. Upstream links point at one revision so that every quotation stays
-checkable; the upstream default branch decides.
+rules ask for more, the platform holds. Upstream links are pinned to a commit so that every quotation stays
+checkable, and the two sentences of the #783 decision are quoted at the commit that added them. The upstream
+default branch decides.
 
 The central failure these rules guard against is treating reproducible measurements through the native process as
 evidence that the process produced the claimed physical property. Arithmetic and execution can be verified while
@@ -68,8 +69,9 @@ Before work on a row:
 
 1. Record the default-branch heads of [OpenWave][ow] and of this repository, and read the open M10 threads at that
    head. A verdict standard is written from the head of the day, never from notes taken at an older one.
-2. Read the row's literal clause in the [simplest-test table][simplest], its regime, the M10 cell, and every
-   maintainer decision that applies to it. The local copy in
+2. Read the row's literal clause in the [simplest-test table][simplest784], its regime, the M10 cell, and every
+   maintainer decision that applies to it. Split the clause into its reading, any named mechanism or route and
+   its outcome clauses ([section 3](#readings-routes-and-theorem-led-rows)). The local copy in
    [openwave_criteria.json](../model/evaluation/openwave_criteria.json) names the upstream revision it was taken
    from; the upstream text at the recorded head decides.
 3. Read the candidate's folder under [model/candidate_laws](../model/candidate_laws/CANDIDATE.md): its
@@ -195,6 +197,85 @@ If the row's conclusion holds across the admitted choices, cite the domain and e
 turns on a choice selected for the target, record `FAIL` on A6 and expect ⚠️ for a property otherwise demonstrated
 on the process. If the origin of a deciding choice cannot be established, record `OPEN` and name the missing
 evidence. Both findings put the full-credit request on **HOLD**. Research can proceed on either finding.
+
+### Readings, routes and theorem-led rows
+
+The maintainers' [reply on issue #783][r783] answers three questions of the M10 authors: whether row 19 accepts
+extra gravity with no neutral particle, whether observers' records with a machine-checked derivation count as
+computed on the model's own process, and whether a row scores its readings or the mechanism its test names.
+[MODELS.md][models784] carries the two text edits of that reply ([commit `43a8491`][edit784]). Every answer is read against the
+bar above. The reply changes no status and decides no cell: "No mark is given ahead of an artifact: each cell is
+decided at review, one at a time."
+
+| Question | The maintainers' answer | What a packet does with it |
+| --- | --- | --- |
+| Does a row score the readings or the mechanism its test names? | "Where a test names a mechanism or a route, neither is required: another route to the row's reading is read by the same bar, and a result on the named one keeps the credit it has." ([simplest-test table][simplest784]) | Show the row's reading on the candidate's own process and state the candidate's own account in the cell text. |
+| Do observers' records with a machine-checked implication count as "computed on the model's own process in-platform"? | They count in kind. The bar "does not ask that the process run in the space the row is stated in." | File the measured premises and the implication together. The premises are read as the result and the statement is read against the row's test. |
+| May the time evolution of a `dynamic` row be told on an observer's own clock? | "a sequence of records on a named observer's own clock is time evolution for these rows" | Name the observer whose records form the sequence and the calibration of its clock (section 5). |
+| Does row 19 accept the excess gravity from a source that is no particle? | Accepted in kind. The test reads "a stable neutral massive state; or the excess gravity of galaxies from the model's own source, amount and profile never fitted". | Answer the second clause, with the amount and the profile reported as fitted, declared or derived. |
+
+**A simplest test is a sufficient test.** The table introduces itself as "The cheapest concrete experiment that
+would earn each row". The reply names rows 1, 3, 5, 6, 12 and 23 for a mechanism and rows 21 and 26 for a route,
+and the sentence in MODELS.md covers every row. "Which words of a test are route and which are reading is settled
+at review, row by row." Nothing in the answer takes credit from a cell earned on the named route.
+
+**The clauses that stay binding** are those that make a reading an outcome of the process: "'self-starting' and
+'frequency-rigid' in row 3, 'impossible' in row 1, 'never fitted' in the strength clauses, and the bar itself."
+The reply continues: "A reading the model declares is recorded in the cell and earns no icon, whichever picture
+comes with it". An account such as "no inside, as in standard quantum theory" is open to the column as cell text,
+"and a reading written into the law is a declared source all the same." Setting a route word aside removes no
+reading and no outcome clause (cautions 7.13 and 7.29).
+
+**A theorem-led packet is read in two steps.**
+
+1. **The premises are the result.** "Each premise is a record computed on the pinned candidate and reproduced
+   in-platform". A premise that is declared or supplied is the declared source of the 🚧 line or the supplied
+   piece of the ⚠️ line, "and the cell names it." With a premise of the chain open, the row's property does not
+   come out.
+2. **The statement is read against the row's test.** "A proof checker certifies the proof." Whether the statement
+   is the row's, and whether a hypothesis holds the conclusion, "is a reading the review does." The
+   maintainers build a Lean module only under the [safety gate][safety], so the statement, its hypotheses and the
+   map from the measured records to those hypotheses have to stand as readable text in the method note.
+
+"Whether a row is met by the implied reading alone, or also needs that reading taken once where an instrument
+resolves it, is decided at review, row by row." The precedent beside that decision is the [#482 answer][r482],
+which set the bar for ✅ at exponents "measured rather than encoded". M8 holds ⚠️ on row 28 with no field evolved
+on a grid: its cell rests on an eigensolve, with the scale and the physical identification named as gaps.
+
+The standing of the premises on the pinned candidate gives the mark a packet expects:
+
+| Premises of the chain | Expected mark |
+| --- | --- |
+| Every premise is a record of the process, the statement equals the row's test, nothing is supplied and every number the row names agrees | ✅, subject to the forced-or-chosen test |
+| The row's property comes out of measured premises with a piece supplied beside the chain (a calibration, a clock, a coupling, a preparation, a declared size), or one part of the row comes out while another is open | ⚠️, with the supplied piece or the open part named in the cell |
+| A premise of the row's property is open | 🚧. The measured premises are results for the cell text |
+| The row's reading follows from a declared premise, or a hypothesis contains the conclusion | 🚧 with a declared source |
+
+**Row 19.** The second clause is the criterion for a model whose source of the excess gravity is no particle.
+The reply fixes its ceiling: "⚠️ is the ceiling while `a₀` is fitted", and it is reached "only by what the process
+returns with `a₀` set". A rotation-curve comparison on a profile whose premises "are not derived from the model's
+own process" is "a result on a declared profile", and the review reads the lines measured on the law. A model that
+predicts no particle and files nothing "stays at 🚧 with its account in the cell text", and "A ❌ records a
+negative result, and having no particle is not one." The first clause is unchanged, and by the maintainers'
+statement the two clauses are uneven: the first asks for no abundance.
+
+For the filings of this repository the answer adds five rules:
+
+- **Split every test in `DESIGN.md`** into the reading that observers record, the words that name a mechanism or a
+  route, and the clauses that make the reading an outcome. Quote the test, the reply and the cells of the columns
+  that hold a mark on the row. Where the expected mark depends on the split, the packet expects the lower mark,
+  since the split is the reviewers' to settle and no filing hands them its deciding question (caution 7.37).
+- **State the candidate's own account in the cell text and claim no named mechanism that is underived.** A
+  topological charge, a string, an internal circulation or a field-carried angular momentum is claimed only where
+  the effective description derives it.
+- **Classify every hypothesis of the theorem in `PREMISES.md`**: a record of the process with its receipt, a
+  calibration, a supplied piece, a declaration or open. The independent audit checks that no hypothesis contains
+  the conclusion and that the statement, written beside the row's test, asks no less than the test.
+- **Take the implied reading once where an instrument of the same candidate resolves it.** Where none does, state
+  the predicted size beside the resolution of the instrument, so that the review can decide whether the implied
+  reading suffices.
+- **On row 19 request no more than ⚠️ while the acceleration scale is fitted.** Report the galactic comparison as
+  a result on a declared profile until the premises of the profile are records of the process.
 
 ## 4. What may be filed
 
@@ -473,6 +554,11 @@ Distinguish the units stabilized by the source law from the number of units a co
 input labels can also enter through random seeds, lookup tables, file names or run order. Do not call a reader blind
 while one of those channels encodes the quantity it is meant to infer.
 
+Do not let a hypothesis carry the conclusion. A machine-checked implication certifies the step from its hypotheses
+to its statement and nothing about the hypotheses. The maintainers read whether the statement is the row's and
+whether a hypothesis holds the conclusion ([section 3](#readings-routes-and-theorem-led-rows)). A hypothesis that
+no record of the candidate discharges is a declared or open premise of the row, whatever the checker reports.
+
 ### 7.9 Do not conceal unfavorable or inconclusive outcomes
 
 Do not drop failed trials, timeouts, invalid or complement outcomes, lower modes, background ambiguities or
@@ -532,6 +618,10 @@ supplies the very property being claimed.
 Do not turn an unresolved objection into a harmless caveat by renaming it a physical-dictionary question. Equally,
 do not invent obligations beyond the claimed criterion or require every physical property for a narrower claim. The
 problem is a claim exceeding its evidence. Limited results that are useful are welcome at their scope.
+
+A mechanism or route named in a test is not required ([section 3](#readings-routes-and-theorem-led-rows)). That
+answer waives a picture and no reading. Before a word of a test is set aside as route, name the reading it leaves
+and the outcome clause that keeps that reading from being a declaration.
 
 ### 7.14 Do not let polished packaging override a scientific blocker
 
@@ -659,9 +749,10 @@ same allowed records leaves the assignment open.
 
 The form of test in section 6 and the criteria files of the scorecard are ours, and our own lines can ask more than
 the platform does: an energy conserved in committed records, a count of cells for the dimension of space, an object
-that keeps its place. The simplest tests of the platform are one model's vocabulary, and the maintainers have set
-mechanism words aside on record. Before a row reads fail, quote the platform's wording, the precedent of another
-column and the maintainers' text to this column, and say which words are a fact of nature.
+that keeps its place. The simplest tests of the platform are one model's vocabulary, and MODELS.md states that a
+named mechanism or route is not required ([section 3](#readings-routes-and-theorem-led-rows)). Before a row reads
+fail, quote the platform's wording, the precedent of another column and the maintainers' text to this column, and
+say which words are a reading, which are a route and which make the reading an outcome.
 
 ### 7.30 Do not quote the platform's bar from a stale reading
 
@@ -887,7 +978,7 @@ clause of the official criterion and a Codex finding that full credit is expecte
 | G5 method note and cell | A method note in the platform's [form][methodnote]: equations first, a map from every term to code, a scope line, what was not computed. Cell text of at most 65 words of prose as the platform's [cell format][results] counts them, with the expected mark and every supplied piece. | `METHOD_NOTE.md`, `CELL.md` | reviewer checks word by word |
 | G6 independent scientific review | Codex independently challenges every claim in the full packet, binds the verdicts to the manifest and final wording, and verifies the resolution of each blocking finding. Component checks are recorded at their tested scope. The audit writes the case for ⚠️ from the published sentences, applies it to every line of the choice ledger and sets the row beside the marked cells of the other columns (caution 7.46). | `REVIEW.md`, `REVIEW.json` | Codex auditor |
 | G7 one candidate | The packet runs on the pinned candidate, or the pin-move statement (the change in law, memory, state or decoder) is written and the owner has decided. No clause is borrowed from another candidate. | `PIN.md` | integrator and owner |
-| G8 full criterion | Every clause of the simplest test is carried in the full sense on that candidate. Nothing that the criterion asks to follow from the model is supplied or fitted (rows 20, 26 and 28: the strength). No piece on which the outcome turns answers to the row (section 3). The evidence for each clause is recorded, and an open clause keeps the row on HOLD. | `CLAUSES.md` | independent reviewer |
+| G8 full criterion | Every reading and every outcome clause of the simplest test is carried in the full sense on that candidate. A named mechanism or route is replaced only by another route to the same reading, with the split recorded (section 3). Nothing that the criterion asks to follow from the model is supplied or fitted (rows 19, 20, 26 and 28: the amount, the profile and the strength). For a theorem-led row every hypothesis is a record of the process and none contains the conclusion. No piece on which the outcome turns answers to the row (section 3). The evidence for each clause is recorded, and an open clause keeps the row on HOLD. | `CLAUSES.md`, `PREMISES.md` | independent reviewer |
 | G9 filed | The pin move, the registered task with its gates, the in-platform run, the method note and the script are upstream, and the maintainers have decided. | the maintainers' decision, recorded with the packet | the owner only |
 
 Prospective designs, negative results and component measurements belong in the research record. Codex marks a row
@@ -973,6 +1064,15 @@ For a theorem-backed claim, trace each published clause to the conclusion it req
 - [ ] **A7. The object and the property are named.** For a composite or prepared object, each part and each piece of
   the preparation was removed in turn, and the record says which the result needs. The claim names the smallest
   object and the exact property. No question whose answer decides the mark is left to the reviewers.
+- [ ] **A8. Reading, route and outcome clauses are split.** The design quotes the test and marks which words are the
+  reading, which name a mechanism or a route and which make the reading an outcome. Every reading and every outcome
+  clause has evidence under A2. The cell text states the candidate's own account and claims no named mechanism that
+  the effective description does not derive. Where the mark depends on the split, the lower mark is expected.
+- [ ] **A9. A theorem-led claim is read as the maintainers read it.** `PREMISES.md` lists every hypothesis of the
+  cited theorem with its class: a record of the process with its receipt, a calibration, a supplied piece, a
+  declaration or open. No hypothesis contains the conclusion. The statement stands beside the row's test as text
+  and asks no less. The implied reading is taken once where an instrument of the same candidate resolves it, or its
+  predicted size is stated beside that instrument's resolution.
 
 ### B. The headline can fail for the right reason
 
@@ -1159,7 +1259,11 @@ premise to an observer measurement or an earlier proved implication on the same 
 each formal implication to its named Lean declaration and proof at an immutable revision, with the command that
 checks the proof. Identify how the measured quantities instantiate the formal hypotheses. Carry calibrations,
 uncertainties and refinement bounds to the row's conclusion. A reader should be able to follow the argument
-in `PR.md` and use the linked formal derivation to verify every theorem step.
+in `PR.md` and use the linked formal derivation to verify every theorem step. The maintainers read such a packet
+in two steps: the premises as the result, and the statement against the row's test
+([section 3](#readings-routes-and-theorem-led-rows)). `PREMISES.md` therefore carries one line per hypothesis with
+its class and its receipt, and `PR.md` sets the statement beside the test and says which hypothesis each record
+discharges. A build of the Lean module is no part of what the review needs to follow the argument.
 
 **Atlas explanation and filing.** Give each completed row its own illustrated HTML page in `experiment-atlas/`.
 Link it from the OpenWave tab at the row and from `PR.md`. Use the overview page's beginner style. Start with
@@ -1321,7 +1425,7 @@ What the maintainers do with a filing shapes it:
 
 | Upstream record | What it shows |
 | --- | --- |
-| [T11][t11] | After the M10.2 review, every ✅ cell in every column was re-read under one written bar. Cells whose runs lacked the property on the model's own dynamics moved, among them M5's Klein–Gordon cell from ⚠️ to 🚧. A cell that moved keeps its result in its text. |
+| [T11][t11] | After the M10.2 review, every ✅ cell in every column was re-read under one written bar. Cells whose runs lacked the property on the model's own dynamics moved, among them M5's Klein–Gordon cell from ✅ to 🚧. A time evolution of the model's action brought that cell to ⚠️. A cell that moved keeps its result in its text. |
 | [M5 particle stability][results] and [M5.21][m5_21] | The ✅ stability cell rests on audited free evolution and names its box, its time window, the energy it absorbs and its non-compact core. A ✅ cell states its limits. |
 | Charge and electron cells of [M4 and M8][results] | The M10.2 review cited them as the bar applied elsewhere: M4's charge row is ❌ with its sign "imposed", M8's charge row is 🚧 on an assignment, and M8's electron row is 🚧 with the mass as a "calibration anchor (benchmark input, not a prediction)". |
 | [M10.1][m10_1] | A clean-room recomputation confirmed seven frozen coefficients on the declared twelve-direction operator. Arithmetic on a declared object closed the task with no cell moved. |
@@ -1329,6 +1433,9 @@ What the maintainers do with a filing shapes it:
 | [M10.3][m10_3] and its [maintainer review][review3] | The author filed a freely evolving pair of unit loads on blank memories and asked for ✅ on row 4. The maintainers independently reproduced the pair probabilities and adopted the pin. The row earned ⚠️ because the observed persistence depended on a coupling selected with that target in view. |
 | [M10.4][m10_4] and its [maintainer review][review4] | The all-coupling proof removed the dependence on coupling strength. The pin moved and the mark stayed at ⚠️ because persistence depended on the selection of eleven written seams. The review tested the same reasoning on M5's ✅ cell using its [task plan][m5_21_10]. |
 | [Lessons log][lessons], the rows on the M10.3 and M10.4 reviews | The maintainers' drafts first grounded the ⚠️ in reasons that hold for every column, and an independent audit caught it before posting. A reason for a mark has to leave the other columns' marked cells where they are, and a way forward has to avoid the defect the review names. |
+| [Reply on #783][r783] and the [MODELS.md edit][edit784] | Three questions of the M10 authors answered against the published bar, with no status changed. The row 19 test gained the clause for excess gravity from the model's own source. A named mechanism or route is not required. Records with a checked implication count in kind, with the premises read as the result. Time evolution may be told on a named observer's own clock. |
+| [The #482 answer][r482] | M4's local-metric row stayed at ⚠️ because the bending, the delay and the redshift came from two exponents taken from the manuscript. The route to ✅ is to obtain them in-platform, so that "the exponents are measured rather than encoded". The #783 reply cites this answer for the question whether an implied reading suffices. |
+| The Λ cell of [M8][results784] | ⚠️ on an eigensolve with no field evolved on a grid. The cell credits the spectral seed, names the scale and the physical identification as gaps and states its test. A row stated in space and time can move on a computation that runs elsewhere. |
 
 [ow]: https://github.com/openwave-labs/openwave
 [models]: https://github.com/openwave-labs/openwave/blob/bab6818b4a278ffef083c1e86c12134e5ff14ab5/MODELS.md
@@ -1364,3 +1471,9 @@ What the maintainers do with a filing shapes it:
 [roadmapstd]: https://github.com/openwave-labs/openwave/blob/bab6818b4a278ffef083c1e86c12134e5ff14ab5/dev_docs/ROADMAP_STANDARDS.md
 [reproduce]: https://github.com/openwave-labs/openwave/blob/bab6818b4a278ffef083c1e86c12134e5ff14ab5/REPRODUCE.md
 [contributing]: https://github.com/openwave-labs/openwave/blob/bab6818b4a278ffef083c1e86c12134e5ff14ab5/CONTRIBUTING.md
+[r783]: https://github.com/openwave-labs/openwave/issues/783#issuecomment-7554634690
+[edit784]: https://github.com/openwave-labs/openwave/commit/43a8491195102d0313f08cfff7d0ba50e6bbec13
+[models784]: https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md
+[simplest784]: https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#simplest-test-per-criterion
+[results784]: https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#results-by-model
+[r482]: https://github.com/openwave-labs/openwave/issues/482#issuecomment-5428725010
