@@ -411,19 +411,33 @@ def result():
 
 # ---------- Receipt ----------
 
-def same(recomputed, stored, relative=1e-7, absolute=1e-11):
-    """Equal structure, equal exact values, floats within the tolerance."""
+def differences(recomputed, stored, relative=1e-6, absolute=1e-7, path=""):
+    """Paths at which the recomputed record leaves the stored one: structure, exact values, floats beyond the tolerance.
+
+    The eigensolver and the compiled sparse products round differently on different machines, so a distance of a
+    thousandth of a bin or a weight of a millionth agrees across machines to fewer digits than a radius does."""
     if isinstance(stored, dict):
-        return isinstance(recomputed, dict) and recomputed.keys() == stored.keys() and all(
-            same(recomputed[key], stored[key], relative, absolute) for key in stored)
+        if not isinstance(recomputed, dict) or recomputed.keys() != stored.keys():
+            return [path or "/"]
+        return [found for key in stored
+                for found in differences(recomputed[key], stored[key], relative, absolute, f"{path}/{key}")]
     if isinstance(stored, list):
-        return isinstance(recomputed, list) and len(recomputed) == len(stored) and all(
-            same(a, b, relative, absolute) for a, b in zip(recomputed, stored))
+        if not isinstance(recomputed, list) or len(recomputed) != len(stored):
+            return [path or "/"]
+        return [found for index, (a, b) in enumerate(zip(recomputed, stored))
+                for found in differences(a, b, relative, absolute, f"{path}[{index}]")]
     if isinstance(stored, bool) or isinstance(recomputed, bool) or not isinstance(stored, (int, float)):
-        return type(recomputed) is type(stored) and recomputed == stored
+        return [] if type(recomputed) is type(stored) and recomputed == stored else [f"{path}: {recomputed!r} against {stored!r}"]
     if isinstance(stored, int) and isinstance(recomputed, int):
-        return recomputed == stored
-    return abs(recomputed - stored) <= absolute + relative * abs(stored)
+        return [] if recomputed == stored else [f"{path}: {recomputed!r} against {stored!r}"]
+    if abs(recomputed - stored) <= absolute + relative * abs(stored):
+        return []
+    return [f"{path}: {recomputed!r} against {stored!r}"]
+
+
+def same(recomputed, stored, relative=1e-6, absolute=1e-7):
+    """Equal structure, equal exact values, floats within the tolerance."""
+    return not differences(recomputed, stored, relative, absolute)
 
 
 def main():
@@ -435,8 +449,9 @@ def main():
     record = result()
     if args.verify:
         stored = json.loads(OUT.read_text())
-        if not same(record, stored):
-            print("The recomputed record differs from screen-radius.json", file=sys.stderr)
+        found = differences(record, stored)
+        if found:
+            print("The recomputed record differs from screen-radius.json:\n" + "\n".join(found), file=sys.stderr)
             return 1
         print(f"screen-radius.json verified: criteria pass {record['all_criteria_pass']}, "
               f"controls pass {record['all_controls_pass']}")

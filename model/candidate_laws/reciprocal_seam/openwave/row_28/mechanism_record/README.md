@@ -148,7 +148,7 @@ python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_28.audit --verif
 python3 -B model/candidate_laws/reciprocal_seam/openwave/row_28/three_level_frontier.py --verify
 ```
 
-`screen_radius.py --write` rewrites the receipt. The verify mode compares every number of the receipt within a relative 1e-7.
+`screen_radius.py --write` rewrites the receipt. The verify mode compares every number of the receipt within a relative 1e-6 and an absolute 1e-7, and prints each entry that differs.
 
 | Input | SHA-256 |
 | --- | --- |

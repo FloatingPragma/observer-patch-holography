@@ -22,7 +22,7 @@ class ScreenRadiusTest(unittest.TestCase):
     # ----- the receipt -----
 
     def test_recomputation_equals_the_receipt(self):
-        self.assertTrue(study.same(self.record, self.stored))
+        self.assertEqual(study.differences(self.record, self.stored), [])
 
     def test_receipt_names_the_pre_registration(self):
         self.assertEqual(self.stored["prereg_sha256"], study.digest(study.PREREG))
