@@ -1,0 +1,2384 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "seed": 2026120113,
+ "inputs_sha256": {
+  "model/candidate_laws/reciprocal_seam/runs/manifest.json": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "model/candidate_laws/reciprocal_seam/runs/level1-seed2026120113.npz": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "model/candidate_laws/reciprocal_seam/runs/level2-seed2026120113.npz": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb",
+  "model/candidate_laws/reciprocal_seam/runs/level3-seed2026120113.npz": "61bfc1810eefd91ab2fdd49aaba7e90a5ba15c5ad3598ba4e42c86052848d130",
+  "model/candidate_laws/reciprocal_seam/runs/level4-seed2026120113.npz": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+  "model/candidate_laws/reciprocal_seam/openwave/row_04/phase-aperture.json": "de1d0a637387f348154a8cbeba6578b70a9e062789adac0b318fba2596782020",
+  "model/candidate_laws/reciprocal_seam/openwave/row_29/forced_step/level1-cohort.json": "b544bf64f1dc5a5f7c16ffc9f92e1cb5230a70002cbf4b818b434d4face5a8b8"
+ },
+ "step": "1/3",
+ "other_step": "1/4",
+ "charts": [
+  {
+   "chart": "level1-full",
+   "kind": "declared chart, every gateway enrolled",
+   "owners": 80,
+   "seams": 120,
+   "faces": 42,
+   "bridges": 0,
+   "seams_on_no_face": 0,
+   "gauss_and_locality": {
+    "unknowns": 240,
+    "equations": 240,
+    "rank": 198,
+    "dimension": 42
+   },
+   "rest_and_locality": {
+    "unknowns": 240,
+    "equations": 240,
+    "rank": 198,
+    "dimension": 42
+   },
+   "boundary_cycles": 42,
+   "dimension_minus_faces": 0,
+   "faces_by_boundary": {
+    "one_simple_cycle": 42,
+    "one_cycle_with_bridges": 0,
+    "several_cycles": 0,
+    "no_cycle": 0
+   },
+   "bridge_entries_forced_to_zero": 0,
+   "faces_with_another_dimension": [],
+   "nonzero_entries_of_D_C": 0,
+   "registered_step_failures": {
+    "G": 0,
+    "L": 0,
+    "S": 0
+   },
+   "euler_characteristic": 2,
+   "equals_the_collider_chart_in_owners_seams_faces_bridges": true
+  },
+  {
+   "chart": "level1-seed2026120113",
+   "kind": "declared chart, registered seed",
+   "owners": 80,
+   "seams": 105,
+   "faces": 27,
+   "bridges": 4,
+   "seams_on_no_face": 0,
+   "gauss_and_locality": {
+    "unknowns": 206,
+    "equations": 206,
+    "rank": 179,
+    "dimension": 27
+   },
+   "rest_and_locality": {
+    "unknowns": 206,
+    "equations": 206,
+    "rank": 179,
+    "dimension": 27
+   },
+   "boundary_cycles": 27,
+   "dimension_minus_faces": 0,
+   "faces_by_boundary": {
+    "one_simple_cycle": 25,
+    "one_cycle_with_bridges": 2,
+    "several_cycles": 0,
+    "no_cycle": 0
+   },
+   "bridge_entries_forced_to_zero": 4,
+   "faces_with_another_dimension": [],
+   "nonzero_entries_of_D_C": 0,
+   "registered_step_failures": {
+    "G": 0,
+    "L": 0,
+    "S": 0
+   },
+   "euler_characteristic": 2,
+   "equals_the_collider_chart_in_owners_seams_faces_bridges": true
+  },
+  {
+   "chart": "level2-full",
+   "kind": "declared chart, every gateway enrolled",
+   "owners": 320,
+   "seams": 480,
+   "faces": 162,
+   "bridges": 0,
+   "seams_on_no_face": 0,
+   "gauss_and_locality": {
+    "unknowns": 960,
+    "equations": 960,
+    "rank": 798,
+    "dimension": 162
+   },
+   "rest_and_locality": {
+    "unknowns": 960,
+    "equations": 960,
+    "rank": 798,
+    "dimension": 162
+   },
+   "boundary_cycles": 162,
+   "dimension_minus_faces": 0,
+   "faces_by_boundary": {
+    "one_simple_cycle": 162,
+    "one_cycle_with_bridges": 0,
+    "several_cycles": 0,
+    "no_cycle": 0
+   },
+   "bridge_entries_forced_to_zero": 0,
+   "faces_with_another_dimension": [],
+   "nonzero_entries_of_D_C": 0,
+   "registered_step_failures": {
+    "G": 0,
+    "L": 0,
+    "S": 0
+   },
+   "euler_characteristic": 2,
+   "equals_the_collider_chart_in_owners_seams_faces_bridges": true
+  },
+  {
+   "chart": "level2-seed2026120113",
+   "kind": "declared chart, registered seed",
+   "owners": 317,
+   "seams": 409,
+   "faces": 94,
+   "bridges": 26,
+   "seams_on_no_face": 0,
+   "gauss_and_locality": {
+    "unknowns": 792,
+    "equations": 792,
+    "rank": 698,
+    "dimension": 94
+   },
+   "rest_and_locality": {
+    "unknowns": 792,
+    "equations": 792,
+    "rank": 698,
+    "dimension": 94
+   },
+   "boundary_cycles": 94,
+   "dimension_minus_faces": 0,
+   "faces_by_boundary": {
+    "one_simple_cycle": 81,
+    "one_cycle_with_bridges": 13,
+    "several_cycles": 0,
+    "no_cycle": 0
+   },
+   "bridge_entries_forced_to_zero": 26,
+   "faces_with_another_dimension": [],
+   "nonzero_entries_of_D_C": 0,
+   "registered_step_failures": {
+    "G": 0,
+    "L": 0,
+    "S": 0
+   },
+   "euler_characteristic": 2,
+   "equals_the_collider_chart_in_owners_seams_faces_bridges": true
+  },
+  {
+   "chart": "level3-full",
+   "kind": "declared chart, every gateway enrolled",
+   "owners": 1280,
+   "seams": 1920,
+   "faces": 642,
+   "bridges": 0,
+   "seams_on_no_face": 0,
+   "gauss_and_locality": {
+    "unknowns": 3840,
+    "equations": 3840,
+    "rank": 3198,
+    "dimension": 642
+   },
+   "rest_and_locality": {
+    "unknowns": 3840,
+    "equations": 3840,
+    "rank": 3198,
+    "dimension": 642
+   },
+   "boundary_cycles": 642,
+   "dimension_minus_faces": 0,
+   "faces_by_boundary": {
+    "one_simple_cycle": 642,
+    "one_cycle_with_bridges": 0,
+    "several_cycles": 0,
+    "no_cycle": 0
+   },
+   "bridge_entries_forced_to_zero": 0,
+   "faces_with_another_dimension": [],
+   "nonzero_entries_of_D_C": 0,
+   "registered_step_failures": {
+    "G": 0,
+    "L": 0,
+    "S": 0
+   },
+   "euler_characteristic": 2,
+   "equals_the_collider_chart_in_owners_seams_faces_bridges": true
+  },
+  {
+   "chart": "level3-seed2026120113",
+   "kind": "declared chart, registered seed",
+   "owners": 1278,
+   "seams": 1671,
+   "faces": 395,
+   "bridges": 76,
+   "seams_on_no_face": 0,
+   "gauss_and_locality": {
+    "unknowns": 3266,
+    "equations": 3266,
+    "rank": 2871,
+    "dimension": 395
+   },
+   "rest_and_locality": {
+    "unknowns": 3266,
+    "equations": 3266,
+    "rank": 2871,
+    "dimension": 395
+   },
+   "boundary_cycles": 395,
+   "dimension_minus_faces": 0,
+   "faces_by_boundary": {
+    "one_simple_cycle": 356,
+    "one_cycle_with_bridges": 39,
+    "several_cycles": 0,
+    "no_cycle": 0
+   },
+   "bridge_entries_forced_to_zero": 76,
+   "faces_with_another_dimension": [],
+   "nonzero_entries_of_D_C": 0,
+   "registered_step_failures": {
+    "G": 0,
+    "L": 0,
+    "S": 0
+   },
+   "euler_characteristic": 2,
+   "equals_the_collider_chart_in_owners_seams_faces_bridges": true
+  },
+  {
+   "chart": "level4-full",
+   "kind": "declared chart, every gateway enrolled",
+   "owners": 5120,
+   "seams": 7680,
+   "faces": 2562,
+   "bridges": 0,
+   "seams_on_no_face": 0,
+   "gauss_and_locality": {
+    "unknowns": 15360,
+    "equations": 15360,
+    "rank": 12798,
+    "dimension": 2562
+   },
+   "rest_and_locality": {
+    "unknowns": 15360,
+    "equations": 15360,
+    "rank": 12798,
+    "dimension": 2562
+   },
+   "boundary_cycles": 2562,
+   "dimension_minus_faces": 0,
+   "faces_by_boundary": {
+    "one_simple_cycle": 2562,
+    "one_cycle_with_bridges": 0,
+    "several_cycles": 0,
+    "no_cycle": 0
+   },
+   "bridge_entries_forced_to_zero": 0,
+   "faces_with_another_dimension": [],
+   "nonzero_entries_of_D_C": 0,
+   "registered_step_failures": {
+    "G": 0,
+    "L": 0,
+    "S": 0
+   },
+   "euler_characteristic": 2,
+   "equals_the_collider_chart_in_owners_seams_faces_bridges": true
+  },
+  {
+   "chart": "level4-seed2026120113",
+   "kind": "declared chart, registered seed",
+   "owners": 5113,
+   "seams": 6789,
+   "faces": 1678,
+   "bridges": 263,
+   "seams_on_no_face": 0,
+   "gauss_and_locality": {
+    "unknowns": 13315,
+    "equations": 13315,
+    "rank": 11637,
+    "dimension": 1678
+   },
+   "rest_and_locality": {
+    "unknowns": 13315,
+    "equations": 13315,
+    "rank": 11637,
+    "dimension": 1678
+   },
+   "boundary_cycles": 1678,
+   "dimension_minus_faces": 0,
+   "faces_by_boundary": {
+    "one_simple_cycle": 1540,
+    "one_cycle_with_bridges": 138,
+    "several_cycles": 0,
+    "no_cycle": 0
+   },
+   "bridge_entries_forced_to_zero": 263,
+   "faces_with_another_dimension": [],
+   "nonzero_entries_of_D_C": 0,
+   "registered_step_failures": {
+    "G": 0,
+    "L": 0,
+    "S": 0
+   },
+   "euler_characteristic": 2,
+   "equals_the_collider_chart_in_owners_seams_faces_bridges": true
+  },
+  {
+   "chart": "level1-seed2026120800",
+   "kind": "declared chart, cohort seed",
+   "owners": 80,
+   "seams": 105,
+   "faces": 27,
+   "bridges": 2,
+   "seams_on_no_face": 0,
+   "gauss_and_locality": {
+    "unknowns": 208,
+    "equations": 208,
+    "rank": 181,
+    "dimension": 27
+   },
+   "rest_and_locality": {
+    "unknowns": 208,
+    "equations": 208,
+    "rank": 181,
+    "dimension": 27
+   },
+   "boundary_cycles": 27,
+   "dimension_minus_faces": 0,
+   "faces_by_boundary": {
+    "one_simple_cycle": 25,
+    "one_cycle_with_bridges": 2,
+    "several_cycles": 0,
+    "no_cycle": 0
+   },
+   "bridge_entries_forced_to_zero": 2,
+   "faces_with_another_dimension": [],
+   "nonzero_entries_of_D_C": 0,
+   "registered_step_failures": {
+    "G": 0,
+    "L": 0,
+    "S": 0
+   },
+   "euler_characteristic": 2
+  },
+  {
+   "chart": "level1-seed2026120801",
+   "kind": "declared chart, cohort seed",
+   "owners": 78,
+   "seams": 106,
+   "faces": 30,
+   "bridges": 0,
+   "seams_on_no_face": 0,
+   "gauss_and_locality": {
+    "unknowns": 212,
+    "equations": 212,
+    "rank": 182,
+    "dimension": 30
+   },
+   "rest_and_locality": {
+    "unknowns": 212,
+    "equations": 212,
+    "rank": 182,
+    "dimension": 30
+   },
+   "boundary_cycles": 30,
+   "dimension_minus_faces": 0,
+   "faces_by_boundary": {
+    "one_simple_cycle": 30,
+    "one_cycle_with_bridges": 0,
+    "several_cycles": 0,
+    "no_cycle": 0
+   },
+   "bridge_entries_forced_to_zero": 0,
+   "faces_with_another_dimension": [],
+   "nonzero_entries_of_D_C": 0,
+   "registered_step_failures": {
+    "G": 0,
+    "L": 0,
+    "S": 0
+   },
+   "euler_characteristic": 2
+  },
+  {
+   "chart": "level1-seed2026120802",
+   "kind": "declared chart, cohort seed",
+   "owners": 80,
+   "seams": 107,
+   "faces": 29,
+   "bridges": 3,
+   "seams_on_no_face": 0,
+   "gauss_and_locality": {
+    "unknowns": 211,
+    "equations": 211,
+    "rank": 182,
+    "dimension": 29
+   },
+   "rest_and_locality": {
+    "unknowns": 211,
+    "equations": 211,
+    "rank": 182,
+    "dimension": 29
+   },
+   "boundary_cycles": 29,
+   "dimension_minus_faces": 0,
+   "faces_by_boundary": {
+    "one_simple_cycle": 27,
+    "one_cycle_with_bridges": 2,
+    "several_cycles": 0,
+    "no_cycle": 0
+   },
+   "bridge_entries_forced_to_zero": 3,
+   "faces_with_another_dimension": [],
+   "nonzero_entries_of_D_C": 0,
+   "registered_step_failures": {
+    "G": 0,
+    "L": 0,
+    "S": 0
+   },
+   "euler_characteristic": 2
+  },
+  {
+   "chart": "level1-seed2026120803",
+   "kind": "declared chart, cohort seed",
+   "owners": 80,
+   "seams": 107,
+   "faces": 29,
+   "bridges": 4,
+   "seams_on_no_face": 0,
+   "gauss_and_locality": {
+    "unknowns": 210,
+    "equations": 210,
+    "rank": 181,
+    "dimension": 29
+   },
+   "rest_and_locality": {
+    "unknowns": 210,
+    "equations": 210,
+    "rank": 181,
+    "dimension": 29
+   },
+   "boundary_cycles": 29,
+   "dimension_minus_faces": 0,
+   "faces_by_boundary": {
+    "one_simple_cycle": 27,
+    "one_cycle_with_bridges": 2,
+    "several_cycles": 0,
+    "no_cycle": 0
+   },
+   "bridge_entries_forced_to_zero": 4,
+   "faces_with_another_dimension": [],
+   "nonzero_entries_of_D_C": 0,
+   "registered_step_failures": {
+    "G": 0,
+    "L": 0,
+    "S": 0
+   },
+   "euler_characteristic": 2
+  },
+  {
+   "chart": "level1-seed2026120804",
+   "kind": "declared chart, cohort seed",
+   "owners": 80,
+   "seams": 109,
+   "faces": 31,
+   "bridges": 2,
+   "seams_on_no_face": 0,
+   "gauss_and_locality": {
+    "unknowns": 216,
+    "equations": 216,
+    "rank": 185,
+    "dimension": 31
+   },
+   "rest_and_locality": {
+    "unknowns": 216,
+    "equations": 216,
+    "rank": 185,
+    "dimension": 31
+   },
+   "boundary_cycles": 31,
+   "dimension_minus_faces": 0,
+   "faces_by_boundary": {
+    "one_simple_cycle": 29,
+    "one_cycle_with_bridges": 2,
+    "several_cycles": 0,
+    "no_cycle": 0
+   },
+   "bridge_entries_forced_to_zero": 2,
+   "faces_with_another_dimension": [],
+   "nonzero_entries_of_D_C": 0,
+   "registered_step_failures": {
+    "G": 0,
+    "L": 0,
+    "S": 0
+   },
+   "euler_characteristic": 2
+  },
+  {
+   "chart": "level1-seed2026120805",
+   "kind": "declared chart, cohort seed",
+   "owners": 80,
+   "seams": 104,
+   "faces": 26,
+   "bridges": 5,
+   "seams_on_no_face": 0,
+   "gauss_and_locality": {
+    "unknowns": 203,
+    "equations": 203,
+    "rank": 177,
+    "dimension": 26
+   },
+   "rest_and_locality": {
+    "unknowns": 203,
+    "equations": 203,
+    "rank": 177,
+    "dimension": 26
+   },
+   "boundary_cycles": 26,
+   "dimension_minus_faces": 0,
+   "faces_by_boundary": {
+    "one_simple_cycle": 22,
+    "one_cycle_with_bridges": 4,
+    "several_cycles": 0,
+    "no_cycle": 0
+   },
+   "bridge_entries_forced_to_zero": 5,
+   "faces_with_another_dimension": [],
+   "nonzero_entries_of_D_C": 0,
+   "registered_step_failures": {
+    "G": 0,
+    "L": 0,
+    "S": 0
+   },
+   "euler_characteristic": 2
+  },
+  {
+   "chart": "level1-seed2026120806",
+   "kind": "declared chart, cohort seed",
+   "owners": 80,
+   "seams": 107,
+   "faces": 29,
+   "bridges": 2,
+   "seams_on_no_face": 0,
+   "gauss_and_locality": {
+    "unknowns": 212,
+    "equations": 212,
+    "rank": 183,
+    "dimension": 29
+   },
+   "rest_and_locality": {
+    "unknowns": 212,
+    "equations": 212,
+    "rank": 183,
+    "dimension": 29
+   },
+   "boundary_cycles": 29,
+   "dimension_minus_faces": 0,
+   "faces_by_boundary": {
+    "one_simple_cycle": 28,
+    "one_cycle_with_bridges": 1,
+    "several_cycles": 0,
+    "no_cycle": 0
+   },
+   "bridge_entries_forced_to_zero": 2,
+   "faces_with_another_dimension": [],
+   "nonzero_entries_of_D_C": 0,
+   "registered_step_failures": {
+    "G": 0,
+    "L": 0,
+    "S": 0
+   },
+   "euler_characteristic": 2
+  },
+  {
+   "chart": "level1-seed2026120807",
+   "kind": "declared chart, cohort seed",
+   "owners": 80,
+   "seams": 108,
+   "faces": 30,
+   "bridges": 3,
+   "seams_on_no_face": 0,
+   "gauss_and_locality": {
+    "unknowns": 213,
+    "equations": 213,
+    "rank": 183,
+    "dimension": 30
+   },
+   "rest_and_locality": {
+    "unknowns": 213,
+    "equations": 213,
+    "rank": 183,
+    "dimension": 30
+   },
+   "boundary_cycles": 30,
+   "dimension_minus_faces": 0,
+   "faces_by_boundary": {
+    "one_simple_cycle": 28,
+    "one_cycle_with_bridges": 2,
+    "several_cycles": 0,
+    "no_cycle": 0
+   },
+   "bridge_entries_forced_to_zero": 3,
+   "faces_with_another_dimension": [],
+   "nonzero_entries_of_D_C": 0,
+   "registered_step_failures": {
+    "G": 0,
+    "L": 0,
+    "S": 0
+   },
+   "euler_characteristic": 2
+  },
+  {
+   "chart": "level1-seed2026120808",
+   "kind": "declared chart, cohort seed",
+   "owners": 80,
+   "seams": 104,
+   "faces": 26,
+   "bridges": 6,
+   "seams_on_no_face": 0,
+   "gauss_and_locality": {
+    "unknowns": 202,
+    "equations": 202,
+    "rank": 176,
+    "dimension": 26
+   },
+   "rest_and_locality": {
+    "unknowns": 202,
+    "equations": 202,
+    "rank": 176,
+    "dimension": 26
+   },
+   "boundary_cycles": 26,
+   "dimension_minus_faces": 0,
+   "faces_by_boundary": {
+    "one_simple_cycle": 22,
+    "one_cycle_with_bridges": 4,
+    "several_cycles": 0,
+    "no_cycle": 0
+   },
+   "bridge_entries_forced_to_zero": 6,
+   "faces_with_another_dimension": [],
+   "nonzero_entries_of_D_C": 0,
+   "registered_step_failures": {
+    "G": 0,
+    "L": 0,
+    "S": 0
+   },
+   "euler_characteristic": 2
+  },
+  {
+   "chart": "level1-seed2026120809",
+   "kind": "declared chart, cohort seed",
+   "owners": 79,
+   "seams": 107,
+   "faces": 30,
+   "bridges": 4,
+   "seams_on_no_face": 0,
+   "gauss_and_locality": {
+    "unknowns": 210,
+    "equations": 210,
+    "rank": 180,
+    "dimension": 30
+   },
+   "rest_and_locality": {
+    "unknowns": 210,
+    "equations": 210,
+    "rank": 180,
+    "dimension": 30
+   },
+   "boundary_cycles": 30,
+   "dimension_minus_faces": 0,
+   "faces_by_boundary": {
+    "one_simple_cycle": 29,
+    "one_cycle_with_bridges": 1,
+    "several_cycles": 0,
+    "no_cycle": 0
+   },
+   "bridge_entries_forced_to_zero": 4,
+   "faces_with_another_dimension": [],
+   "nonzero_entries_of_D_C": 0,
+   "registered_step_failures": {
+    "G": 0,
+    "L": 0,
+    "S": 0
+   },
+   "euler_characteristic": 2
+  },
+  {
+   "chart": "level1-seed2026120810",
+   "kind": "declared chart, cohort seed",
+   "owners": 80,
+   "seams": 105,
+   "faces": 27,
+   "bridges": 4,
+   "seams_on_no_face": 0,
+   "gauss_and_locality": {
+    "unknowns": 206,
+    "equations": 206,
+    "rank": 179,
+    "dimension": 27
+   },
+   "rest_and_locality": {
+    "unknowns": 206,
+    "equations": 206,
+    "rank": 179,
+    "dimension": 27
+   },
+   "boundary_cycles": 27,
+   "dimension_minus_faces": 0,
+   "faces_by_boundary": {
+    "one_simple_cycle": 24,
+    "one_cycle_with_bridges": 3,
+    "several_cycles": 0,
+    "no_cycle": 0
+   },
+   "bridge_entries_forced_to_zero": 4,
+   "faces_with_another_dimension": [],
+   "nonzero_entries_of_D_C": 0,
+   "registered_step_failures": {
+    "G": 0,
+    "L": 0,
+    "S": 0
+   },
+   "euler_characteristic": 2
+  },
+  {
+   "chart": "level1-seed2026120811",
+   "kind": "declared chart, cohort seed",
+   "owners": 80,
+   "seams": 101,
+   "faces": 23,
+   "bridges": 5,
+   "seams_on_no_face": 0,
+   "gauss_and_locality": {
+    "unknowns": 197,
+    "equations": 197,
+    "rank": 174,
+    "dimension": 23
+   },
+   "rest_and_locality": {
+    "unknowns": 197,
+    "equations": 197,
+    "rank": 174,
+    "dimension": 23
+   },
+   "boundary_cycles": 23,
+   "dimension_minus_faces": 0,
+   "faces_by_boundary": {
+    "one_simple_cycle": 20,
+    "one_cycle_with_bridges": 3,
+    "several_cycles": 0,
+    "no_cycle": 0
+   },
+   "bridge_entries_forced_to_zero": 5,
+   "faces_with_another_dimension": [],
+   "nonzero_entries_of_D_C": 0,
+   "registered_step_failures": {
+    "G": 0,
+    "L": 0,
+    "S": 0
+   },
+   "euler_characteristic": 2
+  },
+  {
+   "chart": "level1-seed2026120812",
+   "kind": "declared chart, cohort seed",
+   "owners": 79,
+   "seams": 111,
+   "faces": 34,
+   "bridges": 4,
+   "seams_on_no_face": 0,
+   "gauss_and_locality": {
+    "unknowns": 218,
+    "equations": 218,
+    "rank": 184,
+    "dimension": 34
+   },
+   "rest_and_locality": {
+    "unknowns": 218,
+    "equations": 218,
+    "rank": 184,
+    "dimension": 34
+   },
+   "boundary_cycles": 34,
+   "dimension_minus_faces": 0,
+   "faces_by_boundary": {
+    "one_simple_cycle": 32,
+    "one_cycle_with_bridges": 2,
+    "several_cycles": 0,
+    "no_cycle": 0
+   },
+   "bridge_entries_forced_to_zero": 4,
+   "faces_with_another_dimension": [],
+   "nonzero_entries_of_D_C": 0,
+   "registered_step_failures": {
+    "G": 0,
+    "L": 0,
+    "S": 0
+   },
+   "euler_characteristic": 2
+  },
+  {
+   "chart": "level1-seed2026120813",
+   "kind": "declared chart, cohort seed",
+   "owners": 80,
+   "seams": 107,
+   "faces": 29,
+   "bridges": 3,
+   "seams_on_no_face": 0,
+   "gauss_and_locality": {
+    "unknowns": 211,
+    "equations": 211,
+    "rank": 182,
+    "dimension": 29
+   },
+   "rest_and_locality": {
+    "unknowns": 211,
+    "equations": 211,
+    "rank": 182,
+    "dimension": 29
+   },
+   "boundary_cycles": 29,
+   "dimension_minus_faces": 0,
+   "faces_by_boundary": {
+    "one_simple_cycle": 27,
+    "one_cycle_with_bridges": 2,
+    "several_cycles": 0,
+    "no_cycle": 0
+   },
+   "bridge_entries_forced_to_zero": 3,
+   "faces_with_another_dimension": [],
+   "nonzero_entries_of_D_C": 0,
+   "registered_step_failures": {
+    "G": 0,
+    "L": 0,
+    "S": 0
+   },
+   "euler_characteristic": 2
+  },
+  {
+   "chart": "level1-seed2026120814",
+   "kind": "declared chart, cohort seed",
+   "owners": 79,
+   "seams": 104,
+   "faces": 27,
+   "bridges": 6,
+   "seams_on_no_face": 0,
+   "gauss_and_locality": {
+    "unknowns": 202,
+    "equations": 202,
+    "rank": 175,
+    "dimension": 27
+   },
+   "rest_and_locality": {
+    "unknowns": 202,
+    "equations": 202,
+    "rank": 175,
+    "dimension": 27
+   },
+   "boundary_cycles": 27,
+   "dimension_minus_faces": 0,
+   "faces_by_boundary": {
+    "one_simple_cycle": 24,
+    "one_cycle_with_bridges": 3,
+    "several_cycles": 0,
+    "no_cycle": 0
+   },
+   "bridge_entries_forced_to_zero": 6,
+   "faces_with_another_dimension": [],
+   "nonzero_entries_of_D_C": 0,
+   "registered_step_failures": {
+    "G": 0,
+    "L": 0,
+    "S": 0
+   },
+   "euler_characteristic": 2
+  },
+  {
+   "chart": "level1-seed2026120815",
+   "kind": "declared chart, cohort seed",
+   "owners": 80,
+   "seams": 106,
+   "faces": 28,
+   "bridges": 1,
+   "seams_on_no_face": 0,
+   "gauss_and_locality": {
+    "unknowns": 211,
+    "equations": 211,
+    "rank": 183,
+    "dimension": 28
+   },
+   "rest_and_locality": {
+    "unknowns": 211,
+    "equations": 211,
+    "rank": 183,
+    "dimension": 28
+   },
+   "boundary_cycles": 28,
+   "dimension_minus_faces": 0,
+   "faces_by_boundary": {
+    "one_simple_cycle": 27,
+    "one_cycle_with_bridges": 1,
+    "several_cycles": 0,
+    "no_cycle": 0
+   },
+   "bridge_entries_forced_to_zero": 1,
+   "faces_with_another_dimension": [],
+   "nonzero_entries_of_D_C": 0,
+   "registered_step_failures": {
+    "G": 0,
+    "L": 0,
+    "S": 0
+   },
+   "euler_characteristic": 2
+  },
+  {
+   "chart": "level202-camera",
+   "kind": "row 29 camera, enrolled six-seam faces, unit areas",
+   "owners": 896,
+   "seams": 1148,
+   "faces": 188,
+   "bridges": 0,
+   "seams_on_no_face": 296,
+   "gauss_and_locality": {
+    "unknowns": 1128,
+    "equations": 1128,
+    "rank": 940,
+    "dimension": 188
+   },
+   "rest_and_locality": {
+    "unknowns": 1128,
+    "equations": 1128,
+    "rank": 940,
+    "dimension": 188
+   },
+   "boundary_cycles": 188,
+   "dimension_minus_faces": 0,
+   "faces_by_boundary": {
+    "one_simple_cycle": 188,
+    "one_cycle_with_bridges": 0,
+    "several_cycles": 0,
+    "no_cycle": 0
+   },
+   "bridge_entries_forced_to_zero": 0,
+   "faces_with_another_dimension": [],
+   "nonzero_entries_of_D_C": 0,
+   "registered_step_failures": {
+    "G": 0,
+    "L": 0,
+    "S": 0
+   }
+  },
+  {
+   "chart": "level1-island",
+   "kind": "declared chart, supplied enrollment with one hexagon ring on a bridge",
+   "owners": 80,
+   "seams": 115,
+   "faces": 37,
+   "bridges": 1,
+   "seams_on_no_face": 0,
+   "gauss_and_locality": {
+    "unknowns": 229,
+    "equations": 228,
+    "rank": 191,
+    "dimension": 38
+   },
+   "rest_and_locality": {
+    "unknowns": 229,
+    "equations": 228,
+    "rank": 191,
+    "dimension": 38
+   },
+   "boundary_cycles": 38,
+   "dimension_minus_faces": 1,
+   "faces_by_boundary": {
+    "one_simple_cycle": 36,
+    "one_cycle_with_bridges": 0,
+    "several_cycles": 1,
+    "no_cycle": 0
+   },
+   "bridge_entries_forced_to_zero": 1,
+   "faces_with_another_dimension": [
+    {
+     "face": 2,
+     "area": "17/3",
+     "boundary_seams": 23,
+     "bridges": 1,
+     "cycles": [16, 6],
+     "dimension": 2
+    }
+   ],
+   "nonzero_entries_of_D_C": 0,
+   "registered_step_failures": {
+    "G": 0,
+    "L": 0,
+    "S": 0
+   },
+   "euler_characteristic": 2
+  },
+  {
+   "chart": "figure-eight",
+   "kind": "two triangles sharing one owner, unit areas",
+   "owners": 5,
+   "seams": 6,
+   "faces": 3,
+   "bridges": 0,
+   "seams_on_no_face": 0,
+   "gauss_and_locality": {
+    "unknowns": 12,
+    "equations": 11,
+    "rank": 8,
+    "dimension": 4
+   },
+   "rest_and_locality": {
+    "unknowns": 12,
+    "equations": 11,
+    "rank": 8,
+    "dimension": 4
+   },
+   "boundary_cycles": 4,
+   "dimension_minus_faces": 1,
+   "faces_by_boundary": {
+    "one_simple_cycle": 2,
+    "one_cycle_with_bridges": 0,
+    "several_cycles": 1,
+    "no_cycle": 0
+   },
+   "bridge_entries_forced_to_zero": 0,
+   "faces_with_another_dimension": [
+    {
+     "face": 2,
+     "area": "1",
+     "boundary_seams": 6,
+     "bridges": 0,
+     "cycles": [3, 3],
+     "dimension": 2
+    }
+   ],
+   "nonzero_entries_of_D_C": 0,
+   "registered_step_failures": {
+    "G": 0,
+    "L": 0,
+    "S": 0
+   },
+   "euler_characteristic": 2
+  }
+ ],
+ "lobe_freedom": [
+  {
+   "chart": "level1-island",
+   "face": 2,
+   "cycles": [16, 6],
+   "bridges": 1,
+   "weight_on_the_first_cycle": 2,
+   "weight_on_the_other_cycles": 1,
+   "failures": {
+    "G": 0,
+    "L": 0,
+    "S": 0
+   },
+   "a_multiple_of_the_curl": false
+  },
+  {
+   "chart": "figure-eight",
+   "face": 2,
+   "cycles": [3, 3],
+   "bridges": 0,
+   "weight_on_the_first_cycle": 2,
+   "weight_on_the_other_cycles": 1,
+   "failures": {
+    "G": 0,
+    "L": 0,
+    "S": 0
+   },
+   "a_multiple_of_the_curl": false
+  }
+ ],
+ "controls": [
+  {
+   "chart": "level202-camera",
+   "ticks": 16,
+   "reading_unit": "e/3",
+   "receivers": [
+    {
+     "face": 19,
+     "seam": [1557804578, 1557804590]
+    },
+    {
+     "face": 30,
+     "seam": [1557804868, 1557804680]
+    },
+    {
+     "face": 86,
+     "seam": [1557806267, 1557806264]
+    }
+   ],
+   "laws": {
+    "registered": {
+     "breaks": "",
+     "failures": {
+      "G": 0,
+      "L": 0,
+      "S": 0
+     },
+     "a_multiple_of_the_curl": true
+    },
+    "unsigned_face_read": {
+     "breaks": "S",
+     "failures": {
+      "G": 0,
+      "L": 0,
+      "S": 752
+     },
+     "a_multiple_of_the_curl": false
+    },
+    "weighted_face_read": {
+     "breaks": "S",
+     "failures": {
+      "G": 0,
+      "L": 0,
+      "S": 498
+     },
+     "a_multiple_of_the_curl": false
+    },
+    "unsigned_seam_write": {
+     "breaks": "G",
+     "failures": {
+      "G": 752,
+      "L": 0,
+      "S": 0
+     },
+     "a_multiple_of_the_curl": false
+    },
+    "weighted_seam_write": {
+     "breaks": "G",
+     "failures": {
+      "G": 498,
+      "L": 0,
+      "S": 0
+     },
+     "a_multiple_of_the_curl": false
+    },
+    "wider_seam_write": {
+     "breaks": "L",
+     "failures": {
+      "G": 0,
+      "L": 2154,
+      "S": 0
+     },
+     "a_multiple_of_the_curl": false
+    },
+    "other_time_unit": {
+     "breaks": "",
+     "failures": {
+      "G": 0,
+      "L": 0,
+      "S": 0
+     },
+     "a_multiple_of_the_curl": true
+    }
+   },
+   "preparations": {
+    "rest": {
+     "resting_units_at": [1557804578, 1557804680, 1557806267],
+     "charges_in_thirds": [
+      [1557804578, "-3"], [1557804579, "1"], [1557804590, "1"], [1557804680, "-3"], [1557804683, "1"], [1557804728, "1"],
+      [1557804769, "1"], [1557804868, "1"], [1557806264, "1"], [1557806265, "1"], [1557806266, "1"], [1557806267, "-3"]
+     ],
+     "laws": {
+      "registered": {
+       "faces_with_a_nonzero_reading_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "seams_changed_since_release_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "seams_that_differ_from_the_registered_step_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "owners_with_a_changed_gauss_comparison_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "largest_face_reading_at_tick_1": "0",
+       "largest_gauss_comparison_at_tick_1": "0",
+       "receivers": [
+        {
+         "seam": [1557804578, 1557804590],
+         "released_reading": "-1",
+         "face": 19,
+         "first_tick_the_reading_differs_from_the_registered_step": null,
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [1557804868, 1557804680],
+         "released_reading": "1",
+         "face": 30,
+         "first_tick_the_reading_differs_from_the_registered_step": null,
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [1557806267, 1557806264],
+         "released_reading": "-1",
+         "face": 86,
+         "first_tick_the_reading_differs_from_the_registered_step": null,
+         "first_tick_a_gauss_comparison_changes": null
+        }
+       ]
+      },
+      "unsigned_face_read": {
+       "faces_with_a_nonzero_reading_by_tick": [5, 15, 27, 42, 56, 65, 77, 87, 96, 101, 103, 103, 103, 103, 103, 103],
+       "seams_changed_since_release_by_tick": [26, 69, 120, 180, 233, 273, 323, 368, 410, 433, 443, 443, 443, 443, 443, 443],
+       "seams_that_differ_from_the_registered_step_by_tick": [26, 69, 120, 180, 233, 273, 323, 368, 410, 433, 443, 443, 443, 443, 443, 443],
+       "owners_with_a_changed_gauss_comparison_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "largest_face_reading_at_tick_1": "2/3",
+       "largest_gauss_comparison_at_tick_1": "0",
+       "receivers": [
+        {
+         "seam": [1557804578, 1557804590],
+         "released_reading": "-1",
+         "face": 19,
+         "first_tick_the_reading_differs_from_the_registered_step": 1,
+         "reading": "-7/9",
+         "registered_reading": "-1",
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [1557804868, 1557804680],
+         "released_reading": "1",
+         "face": 30,
+         "first_tick_the_reading_differs_from_the_registered_step": 1,
+         "reading": "11/9",
+         "registered_reading": "1",
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [1557806267, 1557806264],
+         "released_reading": "-1",
+         "face": 86,
+         "first_tick_the_reading_differs_from_the_registered_step": 1,
+         "reading": "-11/9",
+         "registered_reading": "-1",
+         "first_tick_a_gauss_comparison_changes": null
+        }
+       ]
+      },
+      "weighted_face_read": {
+       "faces_with_a_nonzero_reading_by_tick": [4, 11, 24, 36, 48, 60, 74, 84, 95, 100, 103, 103, 103, 103, 103, 103],
+       "seams_changed_since_release_by_tick": [22, 49, 98, 144, 195, 242, 306, 353, 404, 429, 443, 443, 443, 443, 443, 443],
+       "seams_that_differ_from_the_registered_step_by_tick": [22, 49, 98, 144, 195, 242, 306, 353, 404, 429, 443, 443, 443, 443, 443, 443],
+       "owners_with_a_changed_gauss_comparison_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "largest_face_reading_at_tick_1": "1/6",
+       "largest_gauss_comparison_at_tick_1": "0",
+       "receivers": [
+        {
+         "seam": [1557804578, 1557804590],
+         "released_reading": "-1",
+         "face": 19,
+         "first_tick_the_reading_differs_from_the_registered_step": 9,
+         "reading": "-774840979/774840978",
+         "registered_reading": "-1",
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [1557804868, 1557804680],
+         "released_reading": "1",
+         "face": 30,
+         "first_tick_the_reading_differs_from_the_registered_step": 1,
+         "reading": "19/18",
+         "registered_reading": "1",
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [1557806267, 1557806264],
+         "released_reading": "-1",
+         "face": 86,
+         "first_tick_the_reading_differs_from_the_registered_step": 1,
+         "reading": "-19/18",
+         "registered_reading": "-1",
+         "first_tick_a_gauss_comparison_changes": null
+        }
+       ]
+      },
+      "unsigned_seam_write": {
+       "faces_with_a_nonzero_reading_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "seams_changed_since_release_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "seams_that_differ_from_the_registered_step_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "owners_with_a_changed_gauss_comparison_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "largest_face_reading_at_tick_1": "0",
+       "largest_gauss_comparison_at_tick_1": "0",
+       "receivers": [
+        {
+         "seam": [1557804578, 1557804590],
+         "released_reading": "-1",
+         "face": 19,
+         "first_tick_the_reading_differs_from_the_registered_step": null,
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [1557804868, 1557804680],
+         "released_reading": "1",
+         "face": 30,
+         "first_tick_the_reading_differs_from_the_registered_step": null,
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [1557806267, 1557806264],
+         "released_reading": "-1",
+         "face": 86,
+         "first_tick_the_reading_differs_from_the_registered_step": null,
+         "first_tick_a_gauss_comparison_changes": null
+        }
+       ]
+      },
+      "weighted_seam_write": {
+       "faces_with_a_nonzero_reading_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "seams_changed_since_release_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "seams_that_differ_from_the_registered_step_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "owners_with_a_changed_gauss_comparison_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "largest_face_reading_at_tick_1": "0",
+       "largest_gauss_comparison_at_tick_1": "0",
+       "receivers": [
+        {
+         "seam": [1557804578, 1557804590],
+         "released_reading": "-1",
+         "face": 19,
+         "first_tick_the_reading_differs_from_the_registered_step": null,
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [1557804868, 1557804680],
+         "released_reading": "1",
+         "face": 30,
+         "first_tick_the_reading_differs_from_the_registered_step": null,
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [1557806267, 1557806264],
+         "released_reading": "-1",
+         "face": 86,
+         "first_tick_the_reading_differs_from_the_registered_step": null,
+         "first_tick_a_gauss_comparison_changes": null
+        }
+       ]
+      },
+      "wider_seam_write": {
+       "faces_with_a_nonzero_reading_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "seams_changed_since_release_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "seams_that_differ_from_the_registered_step_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "owners_with_a_changed_gauss_comparison_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "largest_face_reading_at_tick_1": "0",
+       "largest_gauss_comparison_at_tick_1": "0",
+       "receivers": [
+        {
+         "seam": [1557804578, 1557804590],
+         "released_reading": "-1",
+         "face": 19,
+         "first_tick_the_reading_differs_from_the_registered_step": null,
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [1557804868, 1557804680],
+         "released_reading": "1",
+         "face": 30,
+         "first_tick_the_reading_differs_from_the_registered_step": null,
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [1557806267, 1557806264],
+         "released_reading": "-1",
+         "face": 86,
+         "first_tick_the_reading_differs_from_the_registered_step": null,
+         "first_tick_a_gauss_comparison_changes": null
+        }
+       ]
+      },
+      "other_time_unit": {
+       "faces_with_a_nonzero_reading_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "seams_changed_since_release_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "seams_that_differ_from_the_registered_step_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "owners_with_a_changed_gauss_comparison_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "largest_face_reading_at_tick_1": "0",
+       "largest_gauss_comparison_at_tick_1": "0",
+       "receivers": [
+        {
+         "seam": [1557804578, 1557804590],
+         "released_reading": "-1",
+         "face": 19,
+         "first_tick_the_reading_differs_from_the_registered_step": null,
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [1557804868, 1557804680],
+         "released_reading": "1",
+         "face": 30,
+         "first_tick_the_reading_differs_from_the_registered_step": null,
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [1557806267, 1557806264],
+         "released_reading": "-1",
+         "face": 86,
+         "first_tick_the_reading_differs_from_the_registered_step": null,
+         "first_tick_a_gauss_comparison_changes": null
+        }
+       ]
+      }
+     }
+    },
+    "receiver_circuits": {
+     "faces": [19, 30, 86],
+     "laws": {
+      "registered": {
+       "faces_with_a_nonzero_reading_by_tick": [11, 22, 35, 50, 62, 73, 81, 90, 98, 102, 103, 103, 103, 103, 103, 103],
+       "seams_changed_since_release_by_tick": [48, 95, 146, 208, 256, 306, 341, 383, 418, 437, 443, 443, 443, 443, 443, 443],
+       "seams_that_differ_from_the_registered_step_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "owners_with_a_changed_gauss_comparison_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "largest_face_reading_at_tick_1": "6",
+       "largest_gauss_comparison_at_tick_1": "0",
+       "receivers": [
+        {
+         "seam": [1557804578, 1557804590],
+         "released_reading": "3",
+         "face": 19,
+         "first_tick_the_reading_differs_from_the_registered_step": null,
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [1557804868, 1557804680],
+         "released_reading": "3",
+         "face": 30,
+         "first_tick_the_reading_differs_from_the_registered_step": null,
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [1557806267, 1557806264],
+         "released_reading": "3",
+         "face": 86,
+         "first_tick_the_reading_differs_from_the_registered_step": null,
+         "first_tick_a_gauss_comparison_changes": null
+        }
+       ]
+      },
+      "unsigned_face_read": {
+       "faces_with_a_nonzero_reading_by_tick": [8, 20, 33, 49, 60, 69, 80, 89, 98, 102, 103, 103, 103, 103, 103, 103],
+       "seams_changed_since_release_by_tick": [40, 90, 143, 208, 252, 294, 337, 378, 417, 436, 443, 443, 443, 443, 443, 443],
+       "seams_that_differ_from_the_registered_step_by_tick": [39, 73, 126, 202, 244, 288, 331, 372, 401, 428, 438, 443, 443, 443, 443, 443],
+       "owners_with_a_changed_gauss_comparison_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "largest_face_reading_at_tick_1": "1",
+       "largest_gauss_comparison_at_tick_1": "0",
+       "receivers": [
+        {
+         "seam": [1557804578, 1557804590],
+         "released_reading": "3",
+         "face": 19,
+         "first_tick_the_reading_differs_from_the_registered_step": 1,
+         "reading": "3",
+         "registered_reading": "1",
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [1557804868, 1557804680],
+         "released_reading": "3",
+         "face": 30,
+         "first_tick_the_reading_differs_from_the_registered_step": 1,
+         "reading": "3",
+         "registered_reading": "1",
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [1557806267, 1557806264],
+         "released_reading": "3",
+         "face": 86,
+         "first_tick_the_reading_differs_from_the_registered_step": 1,
+         "reading": "3",
+         "registered_reading": "1",
+         "first_tick_a_gauss_comparison_changes": null
+        }
+       ]
+      },
+      "weighted_face_read": {
+       "faces_with_a_nonzero_reading_by_tick": [11, 22, 35, 50, 62, 73, 81, 90, 98, 102, 103, 103, 103, 103, 103, 103],
+       "seams_changed_since_release_by_tick": [48, 97, 147, 208, 257, 306, 342, 383, 418, 438, 443, 443, 443, 443, 443, 443],
+       "seams_that_differ_from_the_registered_step_by_tick": [18, 53, 98, 151, 211, 258, 307, 342, 383, 419, 438, 443, 443, 443, 443, 443],
+       "owners_with_a_changed_gauss_comparison_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "largest_face_reading_at_tick_1": "11/2",
+       "largest_gauss_comparison_at_tick_1": "0",
+       "receivers": [
+        {
+         "seam": [1557804578, 1557804590],
+         "released_reading": "3",
+         "face": 19,
+         "first_tick_the_reading_differs_from_the_registered_step": 1,
+         "reading": "11/6",
+         "registered_reading": "1",
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [1557804868, 1557804680],
+         "released_reading": "3",
+         "face": 30,
+         "first_tick_the_reading_differs_from_the_registered_step": 1,
+         "reading": "5/3",
+         "registered_reading": "1",
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [1557806267, 1557806264],
+         "released_reading": "3",
+         "face": 86,
+         "first_tick_the_reading_differs_from_the_registered_step": 1,
+         "reading": "7/6",
+         "registered_reading": "1",
+         "first_tick_a_gauss_comparison_changes": null
+        }
+       ]
+      },
+      "unsigned_seam_write": {
+       "faces_with_a_nonzero_reading_by_tick": [11, 21, 34, 47, 60, 69, 79, 89, 98, 102, 103, 103, 103, 103, 103, 103],
+       "seams_changed_since_release_by_tick": [51, 96, 147, 199, 250, 293, 335, 378, 418, 438, 443, 443, 443, 443, 443, 443],
+       "seams_that_differ_from_the_registered_step_by_tick": [27, 76, 127, 190, 243, 295, 335, 372, 407, 430, 441, 443, 443, 443, 443, 443],
+       "owners_with_a_changed_gauss_comparison_by_tick": [31, 59, 91, 121, 156, 179, 205, 227, 250, 262, 265, 265, 265, 265, 265, 265],
+       "largest_face_reading_at_tick_1": "6",
+       "largest_gauss_comparison_at_tick_1": "16/3",
+       "receivers": [
+        {
+         "seam": [1557804578, 1557804590],
+         "released_reading": "3",
+         "face": 19,
+         "first_tick_the_reading_differs_from_the_registered_step": 2,
+         "reading": "-80/27",
+         "registered_reading": "-44/27",
+         "first_tick_a_gauss_comparison_changes": 1,
+         "gauss_comparisons": [[1557804578, "-4"], [1557804590, "4"]]
+        },
+        {
+         "seam": [1557804868, 1557804680],
+         "released_reading": "3",
+         "face": 30,
+         "first_tick_the_reading_differs_from_the_registered_step": 1,
+         "reading": "5",
+         "registered_reading": "1",
+         "first_tick_a_gauss_comparison_changes": 1,
+         "gauss_comparisons": [[1557804868, "0"], [1557804680, "-10/3"]]
+        },
+        {
+         "seam": [1557806267, 1557806264],
+         "released_reading": "3",
+         "face": 86,
+         "first_tick_the_reading_differs_from_the_registered_step": 1,
+         "reading": "5",
+         "registered_reading": "1",
+         "first_tick_a_gauss_comparison_changes": 1,
+         "gauss_comparisons": [[1557806267, "10/3"], [1557806264, "2/3"]]
+        }
+       ]
+      },
+      "weighted_seam_write": {
+       "faces_with_a_nonzero_reading_by_tick": [11, 22, 35, 50, 62, 73, 81, 90, 98, 102, 103, 103, 103, 103, 103, 103],
+       "seams_changed_since_release_by_tick": [48, 97, 147, 208, 257, 306, 342, 383, 418, 438, 443, 443, 443, 443, 443, 443],
+       "seams_that_differ_from_the_registered_step_by_tick": [26, 72, 124, 183, 238, 290, 329, 371, 412, 437, 443, 443, 443, 443, 443, 443],
+       "owners_with_a_changed_gauss_comparison_by_tick": [16, 31, 44, 60, 77, 90, 105, 122, 132, 134, 134, 134, 134, 134, 134, 134],
+       "largest_face_reading_at_tick_1": "6",
+       "largest_gauss_comparison_at_tick_1": "7/6",
+       "receivers": [
+        {
+         "seam": [1557804578, 1557804590],
+         "released_reading": "3",
+         "face": 19,
+         "first_tick_the_reading_differs_from_the_registered_step": 1,
+         "reading": "2",
+         "registered_reading": "1",
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [1557804868, 1557804680],
+         "released_reading": "3",
+         "face": 30,
+         "first_tick_the_reading_differs_from_the_registered_step": 1,
+         "reading": "2",
+         "registered_reading": "1",
+         "first_tick_a_gauss_comparison_changes": 1,
+         "gauss_comparisons": [[1557804868, "0"], [1557804680, "-7/6"]]
+        },
+        {
+         "seam": [1557806267, 1557806264],
+         "released_reading": "3",
+         "face": 86,
+         "first_tick_the_reading_differs_from_the_registered_step": 1,
+         "reading": "2",
+         "registered_reading": "1",
+         "first_tick_a_gauss_comparison_changes": 1,
+         "gauss_comparisons": [[1557806267, "7/6"], [1557806264, "-7/6"]]
+        }
+       ]
+      },
+      "wider_seam_write": {
+       "faces_with_a_nonzero_reading_by_tick": [11, 35, 62, 81, 98, 103, 103, 103, 103, 103, 103, 103, 103, 103, 103, 103],
+       "seams_changed_since_release_by_tick": [95, 208, 306, 383, 437, 443, 443, 443, 443, 443, 443, 443, 443, 443, 443, 443],
+       "seams_that_differ_from_the_registered_step_by_tick": [95, 208, 306, 383, 437, 443, 443, 443, 443, 443, 443, 443, 443, 443, 443, 443],
+       "owners_with_a_changed_gauss_comparison_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "largest_face_reading_at_tick_1": "6",
+       "largest_gauss_comparison_at_tick_1": "0",
+       "receivers": [
+        {
+         "seam": [1557804578, 1557804590],
+         "released_reading": "3",
+         "face": 19,
+         "first_tick_the_reading_differs_from_the_registered_step": 1,
+         "reading": "44/27",
+         "registered_reading": "1",
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [1557804868, 1557804680],
+         "released_reading": "3",
+         "face": 30,
+         "first_tick_the_reading_differs_from_the_registered_step": 1,
+         "reading": "43/27",
+         "registered_reading": "1",
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [1557806267, 1557806264],
+         "released_reading": "3",
+         "face": 86,
+         "first_tick_the_reading_differs_from_the_registered_step": 1,
+         "reading": "40/27",
+         "registered_reading": "1",
+         "first_tick_a_gauss_comparison_changes": null
+        }
+       ]
+      },
+      "other_time_unit": {
+       "faces_with_a_nonzero_reading_by_tick": [11, 22, 35, 50, 62, 73, 81, 90, 98, 102, 103, 103, 103, 103, 103, 103],
+       "seams_changed_since_release_by_tick": [48, 95, 146, 208, 256, 306, 341, 383, 418, 437, 443, 443, 443, 443, 443, 443],
+       "seams_that_differ_from_the_registered_step_by_tick": [48, 95, 146, 208, 256, 306, 341, 383, 418, 437, 443, 443, 443, 443, 443, 443],
+       "owners_with_a_changed_gauss_comparison_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "largest_face_reading_at_tick_1": "9/2",
+       "largest_gauss_comparison_at_tick_1": "0",
+       "receivers": [
+        {
+         "seam": [1557804578, 1557804590],
+         "released_reading": "3",
+         "face": 19,
+         "first_tick_the_reading_differs_from_the_registered_step": 1,
+         "reading": "15/8",
+         "registered_reading": "1",
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [1557804868, 1557804680],
+         "released_reading": "3",
+         "face": 30,
+         "first_tick_the_reading_differs_from_the_registered_step": 1,
+         "reading": "15/8",
+         "registered_reading": "1",
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [1557806267, 1557806264],
+         "released_reading": "3",
+         "face": 86,
+         "first_tick_the_reading_differs_from_the_registered_step": 1,
+         "reading": "15/8",
+         "registered_reading": "1",
+         "first_tick_a_gauss_comparison_changes": null
+        }
+       ]
+      }
+     }
+    },
+    "birth_circuit": {
+     "faces": [67],
+     "laws": {
+      "registered": {
+       "faces_with_a_nonzero_reading_by_tick": [3, 6, 12, 20, 30, 41, 52, 62, 70, 80, 89, 97, 99, 101, 102, 103],
+       "seams_changed_since_release_by_tick": [16, 31, 57, 93, 128, 176, 224, 264, 297, 339, 378, 412, 422, 432, 437, 442],
+       "seams_that_differ_from_the_registered_step_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "owners_with_a_changed_gauss_comparison_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "largest_face_reading_at_tick_1": "6",
+       "largest_gauss_comparison_at_tick_1": "0",
+       "receivers": [
+        {
+         "seam": [1557804578, 1557804590],
+         "released_reading": "0",
+         "face": 19,
+         "first_tick_the_reading_differs_from_the_registered_step": null,
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [1557804868, 1557804680],
+         "released_reading": "0",
+         "face": 30,
+         "first_tick_the_reading_differs_from_the_registered_step": null,
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [1557806267, 1557806264],
+         "released_reading": "0",
+         "face": 86,
+         "first_tick_the_reading_differs_from_the_registered_step": null,
+         "first_tick_a_gauss_comparison_changes": null
+        }
+       ]
+      },
+      "unsigned_face_read": {
+       "faces_with_a_nonzero_reading_by_tick": [2, 6, 12, 19, 30, 36, 47, 57, 65, 72, 82, 92, 98, 101, 102, 103],
+       "seams_changed_since_release_by_tick": [12, 31, 58, 91, 130, 162, 202, 246, 280, 311, 351, 394, 419, 433, 438, 443],
+       "seams_that_differ_from_the_registered_step_by_tick": [11, 21, 41, 77, 117, 156, 222, 253, 290, 335, 380, 413, 423, 433, 438, 443],
+       "owners_with_a_changed_gauss_comparison_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "largest_face_reading_at_tick_1": "1",
+       "largest_gauss_comparison_at_tick_1": "0",
+       "receivers": [
+        {
+         "seam": [1557804578, 1557804590],
+         "released_reading": "0",
+         "face": 19,
+         "first_tick_the_reading_differs_from_the_registered_step": 14,
+         "reading": "1/7625597484987",
+         "registered_reading": "7/7625597484987",
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [1557804868, 1557804680],
+         "released_reading": "0",
+         "face": 30,
+         "first_tick_the_reading_differs_from_the_registered_step": 8,
+         "reading": "-1/14348907",
+         "registered_reading": "1/14348907",
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [1557806267, 1557806264],
+         "released_reading": "0",
+         "face": 86,
+         "first_tick_the_reading_differs_from_the_registered_step": 10,
+         "reading": "0",
+         "registered_reading": "-2/1162261467",
+         "first_tick_a_gauss_comparison_changes": null
+        }
+       ]
+      },
+      "weighted_face_read": {
+       "faces_with_a_nonzero_reading_by_tick": [3, 6, 12, 20, 30, 41, 52, 62, 70, 80, 89, 97, 99, 101, 102, 103],
+       "seams_changed_since_release_by_tick": [16, 31, 57, 91, 128, 176, 224, 264, 299, 339, 378, 412, 422, 432, 437, 442],
+       "seams_that_differ_from_the_registered_step_by_tick": [6, 16, 31, 59, 93, 130, 176, 225, 267, 300, 341, 379, 413, 422, 432, 437],
+       "owners_with_a_changed_gauss_comparison_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "largest_face_reading_at_tick_1": "4",
+       "largest_gauss_comparison_at_tick_1": "0",
+       "receivers": [
+        {
+         "seam": [1557804578, 1557804590],
+         "released_reading": "0",
+         "face": 19,
+         "first_tick_the_reading_differs_from_the_registered_step": 15,
+         "reading": "2801/137260754729766",
+         "registered_reading": "1271/68630377364883",
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [1557804868, 1557804680],
+         "released_reading": "0",
+         "face": 30,
+         "first_tick_the_reading_differs_from_the_registered_step": 9,
+         "reading": "251/258280326",
+         "registered_reading": "116/129140163",
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [1557806267, 1557806264],
+         "released_reading": "0",
+         "face": 86,
+         "first_tick_the_reading_differs_from_the_registered_step": 11,
+         "reading": "-32/1162261467",
+         "registered_reading": "-259/10460353203",
+         "first_tick_a_gauss_comparison_changes": null
+        }
+       ]
+      },
+      "unsigned_seam_write": {
+       "faces_with_a_nonzero_reading_by_tick": [3, 6, 12, 19, 30, 36, 46, 57, 65, 72, 82, 92, 98, 101, 102, 103],
+       "seams_changed_since_release_by_tick": [16, 31, 58, 91, 126, 160, 199, 244, 279, 309, 349, 392, 417, 432, 437, 442],
+       "seams_that_differ_from_the_registered_step_by_tick": [8, 22, 43, 77, 115, 161, 215, 258, 295, 335, 378, 412, 422, 432, 437, 442],
+       "owners_with_a_changed_gauss_comparison_by_tick": [10, 19, 37, 57, 81, 98, 122, 148, 170, 187, 209, 235, 248, 258, 261, 264],
+       "largest_face_reading_at_tick_1": "6",
+       "largest_gauss_comparison_at_tick_1": "14/3",
+       "receivers": [
+        {
+         "seam": [1557804578, 1557804590],
+         "released_reading": "0",
+         "face": 19,
+         "first_tick_the_reading_differs_from_the_registered_step": 14,
+         "reading": "1/7625597484987",
+         "registered_reading": "7/7625597484987",
+         "first_tick_a_gauss_comparison_changes": 14,
+         "gauss_comparisons": [[1557804578, "2/7625597484987"], [1557804590, "-2/7625597484987"]]
+        },
+        {
+         "seam": [1557804868, 1557804680],
+         "released_reading": "0",
+         "face": 30,
+         "first_tick_the_reading_differs_from_the_registered_step": 9,
+         "reading": "146/129140163",
+         "registered_reading": "116/129140163",
+         "first_tick_a_gauss_comparison_changes": 7,
+         "gauss_comparisons": [[1557804868, "0"], [1557804680, "2/1594323"]]
+        },
+        {
+         "seam": [1557806267, 1557806264],
+         "released_reading": "0",
+         "face": 86,
+         "first_tick_the_reading_differs_from_the_registered_step": 10,
+         "reading": "0",
+         "registered_reading": "-2/1162261467",
+         "first_tick_a_gauss_comparison_changes": 11,
+         "gauss_comparisons": [[1557806267, "2/10460353203"], [1557806264, "0"]]
+        }
+       ]
+      },
+      "weighted_seam_write": {
+       "faces_with_a_nonzero_reading_by_tick": [3, 6, 12, 20, 30, 41, 52, 62, 70, 80, 89, 97, 99, 101, 102, 103],
+       "seams_changed_since_release_by_tick": [16, 31, 57, 91, 128, 176, 224, 264, 299, 339, 378, 412, 422, 432, 437, 442],
+       "seams_that_differ_from_the_registered_step_by_tick": [11, 25, 47, 75, 109, 156, 208, 251, 284, 324, 365, 405, 420, 431, 436, 442],
+       "owners_with_a_changed_gauss_comparison_by_tick": [10, 18, 26, 32, 46, 65, 77, 87, 95, 109, 117, 125, 129, 131, 133, 133],
+       "largest_face_reading_at_tick_1": "6",
+       "largest_gauss_comparison_at_tick_1": "7/6",
+       "receivers": [
+        {
+         "seam": [1557804578, 1557804590],
+         "released_reading": "0",
+         "face": 19,
+         "first_tick_the_reading_differs_from_the_registered_step": 14,
+         "reading": "7/15251194969974",
+         "registered_reading": "7/7625597484987",
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [1557804868, 1557804680],
+         "released_reading": "0",
+         "face": 30,
+         "first_tick_the_reading_differs_from_the_registered_step": 8,
+         "reading": "1/28697814",
+         "registered_reading": "1/14348907",
+         "first_tick_a_gauss_comparison_changes": 7,
+         "gauss_comparisons": [[1557804868, "0"], [1557804680, "-1/3188646"]]
+        },
+        {
+         "seam": [1557806267, 1557806264],
+         "released_reading": "0",
+         "face": 86,
+         "first_tick_the_reading_differs_from_the_registered_step": 10,
+         "reading": "-1/1162261467",
+         "registered_reading": "-2/1162261467",
+         "first_tick_a_gauss_comparison_changes": 10,
+         "gauss_comparisons": [[1557806267, "1/1162261467"], [1557806264, "1/1162261467"]]
+        }
+       ]
+      },
+      "wider_seam_write": {
+       "faces_with_a_nonzero_reading_by_tick": [3, 12, 30, 52, 70, 89, 99, 102, 103, 103, 103, 103, 103, 103, 103, 103],
+       "seams_changed_since_release_by_tick": [31, 93, 176, 264, 339, 412, 432, 442, 442, 442, 442, 442, 442, 442, 442, 442],
+       "seams_that_differ_from_the_registered_step_by_tick": [31, 93, 176, 264, 339, 412, 432, 442, 442, 442, 442, 442, 442, 442, 442, 442],
+       "owners_with_a_changed_gauss_comparison_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "largest_face_reading_at_tick_1": "6",
+       "largest_gauss_comparison_at_tick_1": "0",
+       "receivers": [
+        {
+         "seam": [1557804578, 1557804590],
+         "released_reading": "0",
+         "face": 19,
+         "first_tick_the_reading_differs_from_the_registered_step": 7,
+         "reading": "-7/7625597484987",
+         "registered_reading": "0",
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [1557804868, 1557804680],
+         "released_reading": "0",
+         "face": 30,
+         "first_tick_the_reading_differs_from_the_registered_step": 4,
+         "reading": "1/14348907",
+         "registered_reading": "0",
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [1557806267, 1557806264],
+         "released_reading": "0",
+         "face": 86,
+         "first_tick_the_reading_differs_from_the_registered_step": 5,
+         "reading": "2/1162261467",
+         "registered_reading": "0",
+         "first_tick_a_gauss_comparison_changes": null
+        }
+       ]
+      },
+      "other_time_unit": {
+       "faces_with_a_nonzero_reading_by_tick": [3, 6, 12, 20, 30, 41, 52, 62, 70, 80, 89, 97, 99, 101, 102, 103],
+       "seams_changed_since_release_by_tick": [16, 31, 57, 93, 128, 176, 224, 264, 297, 339, 378, 412, 422, 432, 437, 442],
+       "seams_that_differ_from_the_registered_step_by_tick": [16, 31, 57, 93, 128, 176, 224, 264, 297, 339, 378, 412, 422, 432, 437, 442],
+       "owners_with_a_changed_gauss_comparison_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "largest_face_reading_at_tick_1": "9/2",
+       "largest_gauss_comparison_at_tick_1": "0",
+       "receivers": [
+        {
+         "seam": [1557804578, 1557804590],
+         "released_reading": "0",
+         "face": 19,
+         "first_tick_the_reading_differs_from_the_registered_step": 14,
+         "reading": "21/72057594037927936",
+         "registered_reading": "7/7625597484987",
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [1557804868, 1557804680],
+         "released_reading": "0",
+         "face": 30,
+         "first_tick_the_reading_differs_from_the_registered_step": 8,
+         "reading": "3/4294967296",
+         "registered_reading": "1/14348907",
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [1557806267, 1557806264],
+         "released_reading": "0",
+         "face": 86,
+         "first_tick_the_reading_differs_from_the_registered_step": 10,
+         "reading": "-3/549755813888",
+         "registered_reading": "-2/1162261467",
+         "first_tick_a_gauss_comparison_changes": null
+        }
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "chart": "level1-seed2026120113",
+   "ticks": 16,
+   "reading_unit": "e/3",
+   "receivers": [
+    {
+     "seam": [5, 21]
+    },
+    {
+     "seam": [2, 5]
+    }
+   ],
+   "laws": {
+    "registered": {
+     "breaks": "",
+     "failures": {
+      "G": 0,
+      "L": 0,
+      "S": 0
+     },
+     "a_multiple_of_the_curl": true
+    },
+    "unsigned_face_read": {
+     "breaks": "S",
+     "failures": {
+      "G": 0,
+      "L": 0,
+      "S": 128
+     },
+     "a_multiple_of_the_curl": false
+    },
+    "weighted_face_read": {
+     "breaks": "S",
+     "failures": {
+      "G": 0,
+      "L": 0,
+      "S": 132
+     },
+     "a_multiple_of_the_curl": false
+    },
+    "unsigned_seam_write": {
+     "breaks": "G",
+     "failures": {
+      "G": 128,
+      "L": 0,
+      "S": 0
+     },
+     "a_multiple_of_the_curl": false
+    },
+    "weighted_seam_write": {
+     "breaks": "G",
+     "failures": {
+      "G": 132,
+      "L": 0,
+      "S": 0
+     },
+     "a_multiple_of_the_curl": false
+    },
+    "wider_seam_write": {
+     "breaks": "L",
+     "failures": {
+      "G": 0,
+      "L": 729,
+      "S": 0
+     },
+     "a_multiple_of_the_curl": false
+    },
+    "other_time_unit": {
+     "breaks": "",
+     "failures": {
+      "G": 0,
+      "L": 0,
+      "S": 0
+     },
+     "a_multiple_of_the_curl": true
+    }
+   },
+   "preparations": {
+    "rest": {
+     "charges_in_thirds": [[11, "-3"], [13, "1"], [15, "1"], [36, "1"]],
+     "laws": {
+      "registered": {
+       "faces_with_a_nonzero_reading_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "seams_changed_since_release_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "seams_that_differ_from_the_registered_step_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "owners_with_a_changed_gauss_comparison_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "largest_face_reading_at_tick_1": "0",
+       "largest_gauss_comparison_at_tick_1": "0",
+       "receivers": [
+        {
+         "seam": [5, 21],
+         "released_reading": "-121311597531066112/1963796597440173183",
+         "first_tick_the_reading_differs_from_the_registered_step": null,
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [2, 5],
+         "released_reading": "3206034951486887/34452571884915319",
+         "first_tick_the_reading_differs_from_the_registered_step": null,
+         "first_tick_a_gauss_comparison_changes": null
+        }
+       ]
+      },
+      "unsigned_face_read": {
+       "faces_with_a_nonzero_reading_by_tick": [27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27],
+       "seams_changed_since_release_by_tick": [101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101],
+       "seams_that_differ_from_the_registered_step_by_tick": [101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101],
+       "owners_with_a_changed_gauss_comparison_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "largest_face_reading_at_tick_1": "5458258858275405068/9818982987200865915",
+       "largest_gauss_comparison_at_tick_1": "0",
+       "receivers": [
+        {
+         "seam": [5, 21],
+         "released_reading": "-121311597531066112/1963796597440173183",
+         "first_tick_the_reading_differs_from_the_registered_step": 1,
+         "reading": "-650099442808752982/9818982987200865915",
+         "registered_reading": "-121311597531066112/1963796597440173183",
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [2, 5],
+         "released_reading": "3206034951486887/34452571884915319",
+         "first_tick_the_reading_differs_from_the_registered_step": 1,
+         "reading": "9893288282555839117/88370846884807793235",
+         "registered_reading": "3206034951486887/34452571884915319",
+         "first_tick_a_gauss_comparison_changes": null
+        }
+       ]
+      },
+      "weighted_face_read": {
+       "faces_with_a_nonzero_reading_by_tick": [27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27],
+       "seams_changed_since_release_by_tick": [101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101],
+       "seams_that_differ_from_the_registered_step_by_tick": [101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101],
+       "owners_with_a_changed_gauss_comparison_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "largest_face_reading_at_tick_1": "38279334301572018451/35348338753923117294",
+       "largest_gauss_comparison_at_tick_1": "0",
+       "receivers": [
+        {
+         "seam": [5, 21],
+         "released_reading": "-121311597531066112/1963796597440173183",
+         "first_tick_the_reading_differs_from_the_registered_step": 1,
+         "reading": "-103316522399883771/2618395463253564244",
+         "registered_reading": "-121311597531066112/1963796597440173183",
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [2, 5],
+         "released_reading": "3206034951486887/34452571884915319",
+         "first_tick_the_reading_differs_from_the_registered_step": 1,
+         "reading": "17036672867608533499/106045016261769351882",
+         "registered_reading": "3206034951486887/34452571884915319",
+         "first_tick_a_gauss_comparison_changes": null
+        }
+       ]
+      },
+      "unsigned_seam_write": {
+       "faces_with_a_nonzero_reading_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "seams_changed_since_release_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "seams_that_differ_from_the_registered_step_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "owners_with_a_changed_gauss_comparison_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "largest_face_reading_at_tick_1": "0",
+       "largest_gauss_comparison_at_tick_1": "0",
+       "receivers": [
+        {
+         "seam": [5, 21],
+         "released_reading": "-121311597531066112/1963796597440173183",
+         "first_tick_the_reading_differs_from_the_registered_step": null,
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [2, 5],
+         "released_reading": "3206034951486887/34452571884915319",
+         "first_tick_the_reading_differs_from_the_registered_step": null,
+         "first_tick_a_gauss_comparison_changes": null
+        }
+       ]
+      },
+      "weighted_seam_write": {
+       "faces_with_a_nonzero_reading_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "seams_changed_since_release_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "seams_that_differ_from_the_registered_step_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "owners_with_a_changed_gauss_comparison_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "largest_face_reading_at_tick_1": "0",
+       "largest_gauss_comparison_at_tick_1": "0",
+       "receivers": [
+        {
+         "seam": [5, 21],
+         "released_reading": "-121311597531066112/1963796597440173183",
+         "first_tick_the_reading_differs_from_the_registered_step": null,
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [2, 5],
+         "released_reading": "3206034951486887/34452571884915319",
+         "first_tick_the_reading_differs_from_the_registered_step": null,
+         "first_tick_a_gauss_comparison_changes": null
+        }
+       ]
+      },
+      "wider_seam_write": {
+       "faces_with_a_nonzero_reading_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "seams_changed_since_release_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "seams_that_differ_from_the_registered_step_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "owners_with_a_changed_gauss_comparison_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "largest_face_reading_at_tick_1": "0",
+       "largest_gauss_comparison_at_tick_1": "0",
+       "receivers": [
+        {
+         "seam": [5, 21],
+         "released_reading": "-121311597531066112/1963796597440173183",
+         "first_tick_the_reading_differs_from_the_registered_step": null,
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [2, 5],
+         "released_reading": "3206034951486887/34452571884915319",
+         "first_tick_the_reading_differs_from_the_registered_step": null,
+         "first_tick_a_gauss_comparison_changes": null
+        }
+       ]
+      },
+      "other_time_unit": {
+       "faces_with_a_nonzero_reading_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "seams_changed_since_release_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "seams_that_differ_from_the_registered_step_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "owners_with_a_changed_gauss_comparison_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "largest_face_reading_at_tick_1": "0",
+       "largest_gauss_comparison_at_tick_1": "0",
+       "receivers": [
+        {
+         "seam": [5, 21],
+         "released_reading": "-121311597531066112/1963796597440173183",
+         "first_tick_the_reading_differs_from_the_registered_step": null,
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [2, 5],
+         "released_reading": "3206034951486887/34452571884915319",
+         "first_tick_the_reading_differs_from_the_registered_step": null,
+         "first_tick_a_gauss_comparison_changes": null
+        }
+       ]
+      }
+     }
+    },
+    "birth_circuit": {
+     "faces": [4],
+     "laws": {
+      "registered": {
+       "faces_with_a_nonzero_reading_by_tick": [6, 16, 25, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27],
+       "seams_changed_since_release_by_tick": [35, 75, 100, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101],
+       "seams_that_differ_from_the_registered_step_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "owners_with_a_changed_gauss_comparison_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "largest_face_reading_at_tick_1": "6",
+       "largest_gauss_comparison_at_tick_1": "0",
+       "receivers": [
+        {
+         "seam": [5, 21],
+         "released_reading": "0",
+         "first_tick_the_reading_differs_from_the_registered_step": null,
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [2, 5],
+         "released_reading": "0",
+         "first_tick_the_reading_differs_from_the_registered_step": null,
+         "first_tick_a_gauss_comparison_changes": null
+        }
+       ]
+      },
+      "unsigned_face_read": {
+       "faces_with_a_nonzero_reading_by_tick": [5, 15, 23, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27],
+       "seams_changed_since_release_by_tick": [35, 74, 99, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101],
+       "seams_that_differ_from_the_registered_step_by_tick": [24, 70, 97, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101],
+       "owners_with_a_changed_gauss_comparison_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "largest_face_reading_at_tick_1": "6/5",
+       "largest_gauss_comparison_at_tick_1": "0",
+       "receivers": [
+        {
+         "seam": [5, 21],
+         "released_reading": "0",
+         "first_tick_the_reading_differs_from_the_registered_step": 1,
+         "reading": "1/3",
+         "registered_reading": "-1/3",
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [2, 5],
+         "released_reading": "0",
+         "first_tick_the_reading_differs_from_the_registered_step": 2,
+         "reading": "-2174/3915",
+         "registered_reading": "-1949/7830",
+         "first_tick_a_gauss_comparison_changes": null
+        }
+       ]
+      },
+      "weighted_face_read": {
+       "faces_with_a_nonzero_reading_by_tick": [6, 16, 25, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27],
+       "seams_changed_since_release_by_tick": [35, 75, 100, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101],
+       "seams_that_differ_from_the_registered_step_by_tick": [29, 75, 100, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101],
+       "owners_with_a_changed_gauss_comparison_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "largest_face_reading_at_tick_1": "41/4",
+       "largest_gauss_comparison_at_tick_1": "0",
+       "receivers": [
+        {
+         "seam": [5, 21],
+         "released_reading": "0",
+         "first_tick_the_reading_differs_from_the_registered_step": 2,
+         "reading": "-59/270",
+         "registered_reading": "-143/270",
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [2, 5],
+         "released_reading": "0",
+         "first_tick_the_reading_differs_from_the_registered_step": 1,
+         "reading": "-1/4",
+         "registered_reading": "-1/6",
+         "first_tick_a_gauss_comparison_changes": null
+        }
+       ]
+      },
+      "unsigned_seam_write": {
+       "faces_with_a_nonzero_reading_by_tick": [6, 15, 23, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27],
+       "seams_changed_since_release_by_tick": [35, 74, 99, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101],
+       "seams_that_differ_from_the_registered_step_by_tick": [25, 67, 96, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101],
+       "owners_with_a_changed_gauss_comparison_by_tick": [18, 46, 66, 69, 69, 69, 69, 69, 69, 69, 69, 69, 69, 69, 69, 69],
+       "largest_face_reading_at_tick_1": "6",
+       "largest_gauss_comparison_at_tick_1": "4",
+       "receivers": [
+        {
+         "seam": [5, 21],
+         "released_reading": "0",
+         "first_tick_the_reading_differs_from_the_registered_step": 1,
+         "reading": "1/3",
+         "registered_reading": "-1/3",
+         "first_tick_a_gauss_comparison_changes": 1,
+         "gauss_comparisons": [[5, "2/3"], [21, "0"]]
+        },
+        {
+         "seam": [2, 5],
+         "released_reading": "0",
+         "first_tick_the_reading_differs_from_the_registered_step": 1,
+         "reading": "1/6",
+         "registered_reading": "-1/6",
+         "first_tick_a_gauss_comparison_changes": 1,
+         "gauss_comparisons": [[2, "1/3"], [5, "2/3"]]
+        }
+       ]
+      },
+      "weighted_seam_write": {
+       "faces_with_a_nonzero_reading_by_tick": [6, 16, 25, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27],
+       "seams_changed_since_release_by_tick": [35, 75, 100, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101],
+       "seams_that_differ_from_the_registered_step_by_tick": [32, 75, 100, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101],
+       "owners_with_a_changed_gauss_comparison_by_tick": [21, 38, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50],
+       "largest_face_reading_at_tick_1": "6",
+       "largest_gauss_comparison_at_tick_1": "161/36",
+       "receivers": [
+        {
+         "seam": [5, 21],
+         "released_reading": "0",
+         "first_tick_the_reading_differs_from_the_registered_step": 1,
+         "reading": "-11/36",
+         "registered_reading": "-1/3",
+         "first_tick_a_gauss_comparison_changes": 1,
+         "gauss_comparisons": [[5, "13/72"], [21, "-19/36"]]
+        },
+        {
+         "seam": [2, 5],
+         "released_reading": "0",
+         "first_tick_the_reading_differs_from_the_registered_step": 1,
+         "reading": "-17/72",
+         "registered_reading": "-1/6",
+         "first_tick_a_gauss_comparison_changes": 1,
+         "gauss_comparisons": [[2, "0"], [5, "13/72"]]
+        }
+       ]
+      },
+      "wider_seam_write": {
+       "faces_with_a_nonzero_reading_by_tick": [6, 25, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27],
+       "seams_changed_since_release_by_tick": [72, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101],
+       "seams_that_differ_from_the_registered_step_by_tick": [72, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101],
+       "owners_with_a_changed_gauss_comparison_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "largest_face_reading_at_tick_1": "6",
+       "largest_gauss_comparison_at_tick_1": "0",
+       "receivers": [
+        {
+         "seam": [5, 21],
+         "released_reading": "0",
+         "first_tick_the_reading_differs_from_the_registered_step": 1,
+         "reading": "-41/90",
+         "registered_reading": "-1/3",
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [2, 5],
+         "released_reading": "0",
+         "first_tick_the_reading_differs_from_the_registered_step": 1,
+         "reading": "-104/261",
+         "registered_reading": "-1/6",
+         "first_tick_a_gauss_comparison_changes": null
+        }
+       ]
+      },
+      "other_time_unit": {
+       "faces_with_a_nonzero_reading_by_tick": [6, 16, 25, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27, 27],
+       "seams_changed_since_release_by_tick": [35, 75, 100, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101],
+       "seams_that_differ_from_the_registered_step_by_tick": [35, 75, 100, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101, 101],
+       "owners_with_a_changed_gauss_comparison_by_tick": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+       "largest_face_reading_at_tick_1": "9/2",
+       "largest_gauss_comparison_at_tick_1": "0",
+       "receivers": [
+        {
+         "seam": [5, 21],
+         "released_reading": "0",
+         "first_tick_the_reading_differs_from_the_registered_step": 1,
+         "reading": "-3/16",
+         "registered_reading": "-1/3",
+         "first_tick_a_gauss_comparison_changes": null
+        },
+        {
+         "seam": [2, 5],
+         "released_reading": "0",
+         "first_tick_the_reading_differs_from_the_registered_step": 1,
+         "reading": "-3/32",
+         "registered_reading": "-1/6",
+         "first_tick_a_gauss_comparison_changes": null
+        }
+       ]
+      }
+     }
+    }
+   }
+  }
+ ]
+}
