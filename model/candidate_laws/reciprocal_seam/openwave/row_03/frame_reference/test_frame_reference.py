@@ -83,6 +83,18 @@ def test_receipt_matches_the_recomputation(result, receipt):
     assert fr.same(result, receipt) == []
 
 
+def test_receipt_comparison_leaves_the_place_of_a_rounding_difference_aside(receipt):
+    # the float64 second method differs most at a place that follows the platform's rounding; its size is compared
+    moved = json.loads(json.dumps(receipt))
+    moved["second_method"]["where_the_largest_difference_occurs"] = "another word"
+    assert fr.same(moved, receipt) == []
+    moved["second_method"]["largest_difference_of_a_judged_population"] = 1e-6
+    assert fr.same(moved, receipt) == ["/second_method/largest_difference_of_a_judged_population"]
+    moved = json.loads(json.dumps(receipt))
+    moved["second_method"]["passes"] = False
+    assert fr.same(moved, receipt) == ["/second_method/passes"]
+
+
 def test_receipt_names_the_registered_prereg(receipt):
     assert receipt["prereg_sha256"] == fr.digest(HERE / "prereg.json")
     prereg = json.loads((HERE / "prereg.json").read_text())

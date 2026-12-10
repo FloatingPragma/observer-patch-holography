@@ -668,8 +668,17 @@ def run(progress=False):
     return out
 
 
+#: The place where the float64 second method differs most from the exact one. It follows the last bits of the platform's
+#: eigendecomposition, so the receipt comparison reads the size of that difference and leaves the place aside.
+ROUNDING_LABELS = frozenset({"/second_method/where_the_largest_difference_occurs"})
+
+
 def same(a, b, path=""):
-    """Receipt comparison: numbers within 1e-9 (relative above 1), values below 1e-30 as zero."""
+    """Receipt comparison: numbers within 1e-9 (relative above 1), values below 1e-30 as zero.
+
+    Returns the paths that differ. The entries of ROUNDING_LABELS are not compared."""
+    if path in ROUNDING_LABELS:
+        return []
     if isinstance(a, bool) or isinstance(b, bool) or a is None or b is None or isinstance(a, str):
         return [] if a == b else [path]
     if isinstance(a, (int, float)):
