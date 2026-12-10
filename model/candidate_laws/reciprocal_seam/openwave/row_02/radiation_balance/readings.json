@@ -1,0 +1,167 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "wiring_sha256": "9ad23f0c879985a8aa91f055557dd4c89b409ddb6d7d7e64e92da3f6095367d0",
+  "birth_owners": [
+    1557806150,
+    1557806151
+  ],
+  "far_receivers": [
+    1557806886,
+    1557806887
+  ],
+  "launch_face": [
+    1557806168,
+    1557806884,
+    1557806887,
+    1557806886,
+    1557806169,
+    1557806171
+  ],
+  "birth_to_launch_field_updates": 4,
+  "time_unit": "one common booked field update per continuing observer appointment",
+  "arms": {
+    "vacancy": {
+      "initial_endpoint_labels": [
+        0,
+        0
+      ],
+      "idle_radiative_energy": "0",
+      "first_incident_tick": 2,
+      "first_target_increment_e": "-1/81",
+      "probes": {
+        "1": {
+          "positive_minus_idle": "3",
+          "negative_minus_idle": "3",
+          "even_energy_increment": "3",
+          "interference_odd_in_pulse": "0"
+        },
+        "2": {
+          "positive_minus_idle": "12",
+          "negative_minus_idle": "12",
+          "even_energy_increment": "12",
+          "interference_odd_in_pulse": "0"
+        }
+      },
+      "far_idle_last_seven": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "far_positive_last_seven": [
+        "5452/6561",
+        "1820/19683",
+        "-351139/531441",
+        "-1484731/1594323",
+        "-24911945/43046721",
+        "4776509/43046721",
+        "2280383588/3486784401"
+      ]
+    },
+    "neutral": {
+      "initial_endpoint_labels": [
+        4,
+        5
+      ],
+      "idle_radiative_energy": "0",
+      "first_incident_tick": 2,
+      "first_target_increment_e": "-1/81",
+      "probes": {
+        "1": {
+          "positive_minus_idle": "3",
+          "negative_minus_idle": "3",
+          "even_energy_increment": "3",
+          "interference_odd_in_pulse": "0"
+        },
+        "2": {
+          "positive_minus_idle": "12",
+          "negative_minus_idle": "12",
+          "even_energy_increment": "12",
+          "interference_odd_in_pulse": "0"
+        }
+      },
+      "far_idle_last_seven": [
+        "13/51",
+        "13/51",
+        "13/51",
+        "13/51",
+        "13/51",
+        "13/51",
+        "13/51"
+      ],
+      "far_positive_last_seven": [
+        "121115/111537",
+        "116233/334611",
+        "-3666452/9034497",
+        "-18331694/27103491",
+        "-236967274/731794257",
+        "267736444/731794257",
+        "53875920067/59275334817"
+      ]
+    },
+    "charged": {
+      "initial_endpoint_labels": [
+        5,
+        4
+      ],
+      "idle_radiative_energy": "35/408",
+      "first_incident_tick": 2,
+      "first_target_increment_e": "-1/81",
+      "probes": {
+        "1": {
+          "positive_minus_idle": "19954/6561",
+          "negative_minus_idle": "19412/6561",
+          "even_energy_increment": "3",
+          "interference_odd_in_pulse": "271/6561"
+        },
+        "2": {
+          "positive_minus_idle": "79274/6561",
+          "negative_minus_idle": "78190/6561",
+          "even_energy_increment": "12",
+          "interference_odd_in_pulse": "542/6561"
+        }
+      },
+      "far_idle_last_seven": [
+        "65025281/243931419",
+        "1545364027/6586148313",
+        "1362667747/6586148313",
+        "110637697124/533478013353",
+        "394636905616/1600434040059",
+        "13288918989199/43211719081593",
+        "45486243339421/129635157244779"
+      ],
+      "far_positive_last_seven": [
+        "267725189/243931419",
+        "2154356047/6586148313",
+        "-2988997880/6586148313",
+        "-386169627517/533478013353",
+        "-531564297539/1600434040059",
+        "18083736348196/43211719081593",
+        "130268624757673/129635157244779"
+      ]
+    }
+  },
+  "booked_displacement_control": {
+    "booking_tick": 4,
+    "additional_far_flux_after_booking_e": [
+      "0",
+      "0",
+      "0",
+      "-1/729",
+      "-5/729",
+      "-1028/59049",
+      "-4996/177147"
+    ],
+    "first_additional_far_read_after_booking": 3,
+    "energy_of_change_in_return_wave": "35/408",
+    "terminal_labels": [
+      4,
+      5
+    ]
+  }
+}

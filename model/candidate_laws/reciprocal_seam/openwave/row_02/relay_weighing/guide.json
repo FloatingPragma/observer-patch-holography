@@ -1,0 +1,44 @@
+{
+  "scope": "commissioned 18-port exchange guide in historical archive; simulated detector counts",
+  "fixture": 4293383343,
+  "pointer_sha256": "74352476f9d209e36d6f85d17c48de61ccb9ae6f9b9a071bcf09ee641e8b8e9c",
+  "clock_modes": [
+    3,
+    5
+  ],
+  "kinetic_frequency_intervals": [
+    [
+      0.49310736455704607,
+      0.5080283115610105
+    ],
+    [
+      1.1668302020346442,
+      1.1817648367596885
+    ]
+  ],
+  "translation_radians_per_port": [
+    1.0471975511965976,
+    1.7453292519943295,
+    2.0943951023931953
+  ],
+  "held_mode": 6,
+  "mode_6_clock_used_in_prediction": false,
+  "lower_bound_on_held_speed_for_all_positive_energy_mass_shells": 0.943664196484478,
+  "observed_held_current_interval": [
+    0.7960092233748433,
+    0.9227102590470317
+  ],
+  "cosine_amplitude_interval_from_two_clocks": [
+    0.9779613636828731,
+    1.0222806132834712
+  ],
+  "guide_inverse_curvature_interval": [
+    0.9782049928425152,
+    1.0225352832285033
+  ],
+  "cosine_held_current_interval": [
+    0.8469393848690405,
+    0.8853209808998218
+  ],
+  "counts_already_examined_in_prior_experiments": true
+}

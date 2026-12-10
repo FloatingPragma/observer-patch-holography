@@ -1,0 +1,891 @@
+{
+  "scope": "Localization of supplied fixed transponder inputs on the surveyed chart.",
+  "source_receipt": "readings.json",
+  "calibrations": 5776,
+  "undetected_pairs": 0,
+  "tolerance_ticks_in_difference": {
+    "0": {
+      "base_aliases": [
+        11,
+        13,
+        25,
+        36,
+        70
+      ],
+      "whole_array_aliases": [
+        25
+      ],
+      "minimal_additions_to_match_whole_array": [
+        1
+      ]
+    },
+    "1": {
+      "base_aliases": [
+        1,
+        2,
+        6,
+        7,
+        9,
+        10,
+        11,
+        13,
+        20,
+        21,
+        24,
+        25,
+        31,
+        33,
+        35,
+        36,
+        69,
+        70,
+        71
+      ],
+      "whole_array_aliases": [
+        25
+      ],
+      "minimal_additions_to_match_whole_array": [
+        1,
+        11
+      ]
+    },
+    "2": {
+      "base_aliases": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        15,
+        18,
+        20,
+        21,
+        23,
+        24,
+        25,
+        27,
+        28,
+        29,
+        30,
+        31,
+        33,
+        34,
+        35,
+        36,
+        37,
+        39,
+        49,
+        53,
+        61,
+        62,
+        63,
+        66,
+        68,
+        69,
+        70,
+        71,
+        73,
+        75,
+        78
+      ],
+      "whole_array_aliases": [
+        25
+      ],
+      "minimal_additions_to_match_whole_array": [
+        36,
+        52,
+        74
+      ]
+    }
+  },
+  "positive_two_legs_to_both_sites": {
+    "0": {
+      "base_aliases": [
+        11,
+        13,
+        25,
+        36,
+        70
+      ],
+      "whole_array_aliases": [
+        25
+      ],
+      "minimal_additions_to_match_whole_array": [
+        2
+      ]
+    },
+    "1": {
+      "base_aliases": [
+        1,
+        2,
+        6,
+        7,
+        9,
+        10,
+        11,
+        13,
+        20,
+        21,
+        24,
+        25,
+        31,
+        33,
+        35,
+        36,
+        69,
+        70,
+        71
+      ],
+      "whole_array_aliases": [
+        25
+      ],
+      "minimal_additions_to_match_whole_array": [
+        2,
+        11
+      ]
+    },
+    "2": {
+      "base_aliases": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        15,
+        18,
+        20,
+        21,
+        23,
+        24,
+        25,
+        27,
+        28,
+        29,
+        30,
+        31,
+        33,
+        34,
+        35,
+        36,
+        37,
+        39,
+        49,
+        53,
+        61,
+        62,
+        63,
+        66,
+        68,
+        69,
+        70,
+        71,
+        73,
+        75,
+        78
+      ],
+      "whole_array_aliases": [
+        25
+      ],
+      "minimal_additions_to_match_whole_array": [
+        36,
+        52,
+        74
+      ]
+    }
+  },
+  "number_of_eligible_remote_additions": 56,
+  "additional_station_replays": {
+    "1": {
+      "retained": [
+        {
+          "launch": 0,
+          "launch_sign": 1,
+          "accepted_at": {
+            "owner": 25,
+            "clock": 0,
+            "sign": 1
+          },
+          "received_at_home": 0,
+          "elapsed": 0,
+          "signed_echo": 1.0,
+          "predicted_elapsed": 0
+        },
+        {
+          "launch": 64,
+          "launch_sign": -1,
+          "accepted_at": {
+            "owner": 25,
+            "clock": 64,
+            "sign": -1
+          },
+          "received_at_home": 64,
+          "elapsed": 0,
+          "signed_echo": -1.0,
+          "predicted_elapsed": 0
+        },
+        {
+          "launch": 128,
+          "launch_sign": 1,
+          "accepted_at": {
+            "owner": 25,
+            "clock": 128,
+            "sign": 1
+          },
+          "received_at_home": 128,
+          "elapsed": 0,
+          "signed_echo": 1.0,
+          "predicted_elapsed": 0
+        }
+      ],
+      "displaced": [
+        {
+          "launch": 0,
+          "launch_sign": 1,
+          "accepted_at": {
+            "owner": 25,
+            "clock": 0,
+            "sign": 1
+          },
+          "received_at_home": 0,
+          "elapsed": 0,
+          "signed_echo": 1.0,
+          "predicted_elapsed": 0
+        },
+        {
+          "launch": 64,
+          "launch_sign": -1,
+          "accepted_at": {
+            "owner": 66,
+            "clock": 64,
+            "sign": 1
+          },
+          "received_at_home": 65,
+          "elapsed": 1,
+          "signed_echo": 0.133333333,
+          "predicted_elapsed": 1
+        },
+        {
+          "launch": 128,
+          "launch_sign": 1,
+          "accepted_at": {
+            "owner": 66,
+            "clock": 128,
+            "sign": -1
+          },
+          "received_at_home": 129,
+          "elapsed": 1,
+          "signed_echo": -0.133333333,
+          "predicted_elapsed": 1
+        }
+      ],
+      "withheld_birth": [
+        {
+          "launch": 0,
+          "launch_sign": 1,
+          "accepted_at": null,
+          "received_at_home": null,
+          "elapsed": null,
+          "signed_echo": null,
+          "predicted_elapsed": null
+        },
+        {
+          "launch": 64,
+          "launch_sign": -1,
+          "accepted_at": null,
+          "received_at_home": null,
+          "elapsed": null,
+          "signed_echo": null,
+          "predicted_elapsed": null
+        },
+        {
+          "launch": 128,
+          "launch_sign": 1,
+          "accepted_at": null,
+          "received_at_home": null,
+          "elapsed": null,
+          "signed_echo": null,
+          "predicted_elapsed": null
+        }
+      ]
+    },
+    "2": {
+      "retained": [
+        {
+          "launch": 0,
+          "launch_sign": 1,
+          "accepted_at": {
+            "owner": 25,
+            "clock": 1,
+            "sign": -1
+          },
+          "received_at_home": 2,
+          "elapsed": 2,
+          "signed_echo": 0.055555556,
+          "predicted_elapsed": 2
+        },
+        {
+          "launch": 64,
+          "launch_sign": -1,
+          "accepted_at": {
+            "owner": 25,
+            "clock": 65,
+            "sign": 1
+          },
+          "received_at_home": 66,
+          "elapsed": 2,
+          "signed_echo": -0.055555556,
+          "predicted_elapsed": 2
+        },
+        {
+          "launch": 128,
+          "launch_sign": 1,
+          "accepted_at": {
+            "owner": 25,
+            "clock": 129,
+            "sign": -1
+          },
+          "received_at_home": 130,
+          "elapsed": 2,
+          "signed_echo": 0.055555556,
+          "predicted_elapsed": 2
+        }
+      ],
+      "displaced": [
+        {
+          "launch": 0,
+          "launch_sign": 1,
+          "accepted_at": {
+            "owner": 25,
+            "clock": 1,
+            "sign": -1
+          },
+          "received_at_home": 2,
+          "elapsed": 2,
+          "signed_echo": 0.055555556,
+          "predicted_elapsed": 2
+        },
+        {
+          "launch": 64,
+          "launch_sign": -1,
+          "accepted_at": {
+            "owner": 66,
+            "clock": 66,
+            "sign": 1
+          },
+          "received_at_home": 68,
+          "elapsed": 4,
+          "signed_echo": -0.006917837,
+          "predicted_elapsed": 4
+        },
+        {
+          "launch": 128,
+          "launch_sign": 1,
+          "accepted_at": {
+            "owner": 66,
+            "clock": 130,
+            "sign": -1
+          },
+          "received_at_home": 132,
+          "elapsed": 4,
+          "signed_echo": 0.006917837,
+          "predicted_elapsed": 4
+        }
+      ],
+      "withheld_birth": [
+        {
+          "launch": 0,
+          "launch_sign": 1,
+          "accepted_at": null,
+          "received_at_home": null,
+          "elapsed": null,
+          "signed_echo": null,
+          "predicted_elapsed": null
+        },
+        {
+          "launch": 64,
+          "launch_sign": -1,
+          "accepted_at": null,
+          "received_at_home": null,
+          "elapsed": null,
+          "signed_echo": null,
+          "predicted_elapsed": null
+        },
+        {
+          "launch": 128,
+          "launch_sign": 1,
+          "accepted_at": null,
+          "received_at_home": null,
+          "elapsed": null,
+          "signed_echo": null,
+          "predicted_elapsed": null
+        }
+      ]
+    },
+    "11": {
+      "retained": [
+        {
+          "launch": 0,
+          "launch_sign": 1,
+          "accepted_at": {
+            "owner": 25,
+            "clock": 4,
+            "sign": 1
+          },
+          "received_at_home": 6,
+          "elapsed": 6,
+          "signed_echo": -0.011281396,
+          "predicted_elapsed": 6
+        },
+        {
+          "launch": 64,
+          "launch_sign": -1,
+          "accepted_at": {
+            "owner": 25,
+            "clock": 68,
+            "sign": -1
+          },
+          "received_at_home": 70,
+          "elapsed": 6,
+          "signed_echo": 0.011281396,
+          "predicted_elapsed": 6
+        },
+        {
+          "launch": 128,
+          "launch_sign": 1,
+          "accepted_at": {
+            "owner": 25,
+            "clock": 132,
+            "sign": 1
+          },
+          "received_at_home": 134,
+          "elapsed": 6,
+          "signed_echo": -0.011281396,
+          "predicted_elapsed": 6
+        }
+      ],
+      "displaced": [
+        {
+          "launch": 0,
+          "launch_sign": 1,
+          "accepted_at": {
+            "owner": 25,
+            "clock": 4,
+            "sign": 1
+          },
+          "received_at_home": 6,
+          "elapsed": 6,
+          "signed_echo": -0.011281396,
+          "predicted_elapsed": 6
+        },
+        {
+          "launch": 64,
+          "launch_sign": -1,
+          "accepted_at": {
+            "owner": 66,
+            "clock": 66,
+            "sign": 1
+          },
+          "received_at_home": 68,
+          "elapsed": 4,
+          "signed_echo": -0.002554278,
+          "predicted_elapsed": 4
+        },
+        {
+          "launch": 128,
+          "launch_sign": 1,
+          "accepted_at": {
+            "owner": 66,
+            "clock": 130,
+            "sign": -1
+          },
+          "received_at_home": 132,
+          "elapsed": 4,
+          "signed_echo": 0.002554278,
+          "predicted_elapsed": 4
+        }
+      ],
+      "withheld_birth": [
+        {
+          "launch": 0,
+          "launch_sign": 1,
+          "accepted_at": null,
+          "received_at_home": null,
+          "elapsed": null,
+          "signed_echo": null,
+          "predicted_elapsed": null
+        },
+        {
+          "launch": 64,
+          "launch_sign": -1,
+          "accepted_at": null,
+          "received_at_home": null,
+          "elapsed": null,
+          "signed_echo": null,
+          "predicted_elapsed": null
+        },
+        {
+          "launch": 128,
+          "launch_sign": 1,
+          "accepted_at": null,
+          "received_at_home": null,
+          "elapsed": null,
+          "signed_echo": null,
+          "predicted_elapsed": null
+        }
+      ]
+    },
+    "36": {
+      "retained": [
+        {
+          "launch": 0,
+          "launch_sign": 1,
+          "accepted_at": {
+            "owner": 25,
+            "clock": 4,
+            "sign": 1
+          },
+          "received_at_home": 6,
+          "elapsed": 6,
+          "signed_echo": -0.001021711,
+          "predicted_elapsed": 6
+        },
+        {
+          "launch": 64,
+          "launch_sign": -1,
+          "accepted_at": {
+            "owner": 25,
+            "clock": 68,
+            "sign": -1
+          },
+          "received_at_home": 70,
+          "elapsed": 6,
+          "signed_echo": 0.001021711,
+          "predicted_elapsed": 6
+        },
+        {
+          "launch": 128,
+          "launch_sign": 1,
+          "accepted_at": {
+            "owner": 25,
+            "clock": 132,
+            "sign": 1
+          },
+          "received_at_home": 134,
+          "elapsed": 6,
+          "signed_echo": -0.001021711,
+          "predicted_elapsed": 6
+        }
+      ],
+      "displaced": [
+        {
+          "launch": 0,
+          "launch_sign": 1,
+          "accepted_at": {
+            "owner": 25,
+            "clock": 4,
+            "sign": 1
+          },
+          "received_at_home": 6,
+          "elapsed": 6,
+          "signed_echo": -0.001021711,
+          "predicted_elapsed": 6
+        },
+        {
+          "launch": 64,
+          "launch_sign": -1,
+          "accepted_at": {
+            "owner": 66,
+            "clock": 66,
+            "sign": 1
+          },
+          "received_at_home": 69,
+          "elapsed": 5,
+          "signed_echo": -0.005501006,
+          "predicted_elapsed": 5
+        },
+        {
+          "launch": 128,
+          "launch_sign": 1,
+          "accepted_at": {
+            "owner": 66,
+            "clock": 130,
+            "sign": -1
+          },
+          "received_at_home": 133,
+          "elapsed": 5,
+          "signed_echo": 0.005501006,
+          "predicted_elapsed": 5
+        }
+      ],
+      "withheld_birth": [
+        {
+          "launch": 0,
+          "launch_sign": 1,
+          "accepted_at": null,
+          "received_at_home": null,
+          "elapsed": null,
+          "signed_echo": null,
+          "predicted_elapsed": null
+        },
+        {
+          "launch": 64,
+          "launch_sign": -1,
+          "accepted_at": null,
+          "received_at_home": null,
+          "elapsed": null,
+          "signed_echo": null,
+          "predicted_elapsed": null
+        },
+        {
+          "launch": 128,
+          "launch_sign": 1,
+          "accepted_at": null,
+          "received_at_home": null,
+          "elapsed": null,
+          "signed_echo": null,
+          "predicted_elapsed": null
+        }
+      ]
+    },
+    "52": {
+      "retained": [
+        {
+          "launch": 0,
+          "launch_sign": 1,
+          "accepted_at": {
+            "owner": 25,
+            "clock": 4,
+            "sign": -1
+          },
+          "received_at_home": 8,
+          "elapsed": 8,
+          "signed_echo": 0.0019421,
+          "predicted_elapsed": 8
+        },
+        {
+          "launch": 64,
+          "launch_sign": -1,
+          "accepted_at": {
+            "owner": 25,
+            "clock": 68,
+            "sign": 1
+          },
+          "received_at_home": 72,
+          "elapsed": 8,
+          "signed_echo": -0.0019421,
+          "predicted_elapsed": 8
+        },
+        {
+          "launch": 128,
+          "launch_sign": 1,
+          "accepted_at": {
+            "owner": 25,
+            "clock": 132,
+            "sign": -1
+          },
+          "received_at_home": 136,
+          "elapsed": 8,
+          "signed_echo": 0.0019421,
+          "predicted_elapsed": 8
+        }
+      ],
+      "displaced": [
+        {
+          "launch": 0,
+          "launch_sign": 1,
+          "accepted_at": {
+            "owner": 25,
+            "clock": 4,
+            "sign": -1
+          },
+          "received_at_home": 8,
+          "elapsed": 8,
+          "signed_echo": 0.0019421,
+          "predicted_elapsed": 8
+        },
+        {
+          "launch": 64,
+          "launch_sign": -1,
+          "accepted_at": {
+            "owner": 66,
+            "clock": 66,
+            "sign": -1
+          },
+          "received_at_home": 69,
+          "elapsed": 5,
+          "signed_echo": -0.004149378,
+          "predicted_elapsed": 5
+        },
+        {
+          "launch": 128,
+          "launch_sign": 1,
+          "accepted_at": {
+            "owner": 66,
+            "clock": 130,
+            "sign": 1
+          },
+          "received_at_home": 133,
+          "elapsed": 5,
+          "signed_echo": 0.004149378,
+          "predicted_elapsed": 5
+        }
+      ],
+      "withheld_birth": [
+        {
+          "launch": 0,
+          "launch_sign": 1,
+          "accepted_at": null,
+          "received_at_home": null,
+          "elapsed": null,
+          "signed_echo": null,
+          "predicted_elapsed": null
+        },
+        {
+          "launch": 64,
+          "launch_sign": -1,
+          "accepted_at": null,
+          "received_at_home": null,
+          "elapsed": null,
+          "signed_echo": null,
+          "predicted_elapsed": null
+        },
+        {
+          "launch": 128,
+          "launch_sign": 1,
+          "accepted_at": null,
+          "received_at_home": null,
+          "elapsed": null,
+          "signed_echo": null,
+          "predicted_elapsed": null
+        }
+      ]
+    },
+    "74": {
+      "retained": [
+        {
+          "launch": 0,
+          "launch_sign": 1,
+          "accepted_at": {
+            "owner": 25,
+            "clock": 2,
+            "sign": -1
+          },
+          "received_at_home": 4,
+          "elapsed": 4,
+          "signed_echo": 0.006130268,
+          "predicted_elapsed": 4
+        },
+        {
+          "launch": 64,
+          "launch_sign": -1,
+          "accepted_at": {
+            "owner": 25,
+            "clock": 66,
+            "sign": 1
+          },
+          "received_at_home": 68,
+          "elapsed": 4,
+          "signed_echo": -0.006130268,
+          "predicted_elapsed": 4
+        },
+        {
+          "launch": 128,
+          "launch_sign": 1,
+          "accepted_at": {
+            "owner": 25,
+            "clock": 130,
+            "sign": -1
+          },
+          "received_at_home": 132,
+          "elapsed": 4,
+          "signed_echo": 0.006130268,
+          "predicted_elapsed": 4
+        }
+      ],
+      "displaced": [
+        {
+          "launch": 0,
+          "launch_sign": 1,
+          "accepted_at": {
+            "owner": 25,
+            "clock": 2,
+            "sign": -1
+          },
+          "received_at_home": 4,
+          "elapsed": 4,
+          "signed_echo": 0.006130268,
+          "predicted_elapsed": 4
+        },
+        {
+          "launch": 64,
+          "launch_sign": -1,
+          "accepted_at": {
+            "owner": 66,
+            "clock": 68,
+            "sign": -1
+          },
+          "received_at_home": 70,
+          "elapsed": 6,
+          "signed_echo": 0.003065134,
+          "predicted_elapsed": 6
+        },
+        {
+          "launch": 128,
+          "launch_sign": 1,
+          "accepted_at": {
+            "owner": 66,
+            "clock": 132,
+            "sign": 1
+          },
+          "received_at_home": 134,
+          "elapsed": 6,
+          "signed_echo": -0.003065134,
+          "predicted_elapsed": 6
+        }
+      ],
+      "withheld_birth": [
+        {
+          "launch": 0,
+          "launch_sign": 1,
+          "accepted_at": null,
+          "received_at_home": null,
+          "elapsed": null,
+          "signed_echo": null,
+          "predicted_elapsed": null
+        },
+        {
+          "launch": 64,
+          "launch_sign": -1,
+          "accepted_at": null,
+          "received_at_home": null,
+          "elapsed": null,
+          "signed_echo": null,
+          "predicted_elapsed": null
+        },
+        {
+          "launch": 128,
+          "launch_sign": 1,
+          "accepted_at": null,
+          "received_at_home": null,
+          "elapsed": null,
+          "signed_echo": null,
+          "predicted_elapsed": null
+        }
+      ]
+    }
+  }
+}

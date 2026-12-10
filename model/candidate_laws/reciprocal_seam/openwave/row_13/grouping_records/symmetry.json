@@ -1,0 +1,164 @@
+{
+  "local_calibration": "row_12/transported-colour-control.json, common bases 0 and 1",
+  "colour_owners": [
+    2,
+    5,
+    7
+  ],
+  "colour_word_order": [
+    [
+      1,
+      2,
+      3
+    ],
+    [
+      1,
+      3,
+      2
+    ],
+    [
+      2,
+      1,
+      3
+    ],
+    [
+      2,
+      3,
+      1
+    ],
+    [
+      3,
+      1,
+      2
+    ],
+    [
+      3,
+      2,
+      1
+    ]
+  ],
+  "fourier_distinct_effect_on_native_distinct_sector": [
+    [
+      "2/9",
+      "-1/9",
+      "-1/9",
+      "2/9",
+      "2/9",
+      "-1/9"
+    ],
+    [
+      "-1/9",
+      "2/9",
+      "2/9",
+      "-1/9",
+      "-1/9",
+      "2/9"
+    ],
+    [
+      "-1/9",
+      "2/9",
+      "2/9",
+      "-1/9",
+      "-1/9",
+      "2/9"
+    ],
+    [
+      "2/9",
+      "-1/9",
+      "-1/9",
+      "2/9",
+      "2/9",
+      "-1/9"
+    ],
+    [
+      "2/9",
+      "-1/9",
+      "-1/9",
+      "2/9",
+      "2/9",
+      "-1/9"
+    ],
+    [
+      "-1/9",
+      "2/9",
+      "2/9",
+      "-1/9",
+      "-1/9",
+      "2/9"
+    ]
+  ],
+  "eigenvalues_with_multiplicity": [
+    "1",
+    "1/3",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "exact_probabilities": {
+    "alternating": {
+      "distinct_native": "1",
+      "distinct_fourier": "1"
+    },
+    "symmetric": {
+      "distinct_native": "1",
+      "distinct_fourier": "1/3"
+    },
+    "incoherent_six_distinct_words": {
+      "distinct_native": "1",
+      "distinct_fourier": "2/9"
+    },
+    "independent_colour_singles": {
+      "distinct_native": "2/9",
+      "distinct_fourier": "2/9"
+    }
+  },
+  "mixed_controls": [
+    {
+      "word": [
+        1,
+        2,
+        4
+      ],
+      "joint_stock_link_branches": 6,
+      "two_adjacent_odd_readings": {
+        "alternating_source": [
+          "1",
+          "1"
+        ],
+        "rephased_source": [
+          "1/2",
+          "1/2"
+        ]
+      },
+      "matrix_units_preserved_inside_the_three_type_blocks": 12,
+      "joint_alternating_reading": {
+        "alternating_source": "1",
+        "rephased_source": "0"
+      }
+    },
+    {
+      "word": [
+        1,
+        4,
+        5
+      ],
+      "joint_stock_link_branches": 6,
+      "two_adjacent_odd_readings": {
+        "alternating_source": [
+          "1",
+          "1"
+        ],
+        "rephased_source": [
+          "1/2",
+          "1/2"
+        ]
+      },
+      "matrix_units_preserved_inside_the_three_type_blocks": 12,
+      "joint_alternating_reading": {
+        "alternating_source": "1",
+        "rephased_source": "0"
+      }
+    }
+  ]
+}

@@ -29,18 +29,24 @@ for (const [a, b] of edges) {
   for (const [u, v] of [[a,b], [b,a]]) {
     const row = nodes.get(u);
     const slot = row[4].indexOf(v);
-    assert.ok(slot >= 0 && row[7][slot] >= 0, 'Unenrolled seam');
+    const rank = row[7][slot];
+    assert.ok(slot >= 0 && Number.isInteger(rank) && rank > 0 && rank < 255, 'Unenrolled seam');
   }
 }
 const add = (a,b) => Q(a.n*b.d + b.n*a.d, a.d*b.d);
 const twice = a => Q(2n*a.n, a.d);
 function decoder(word) {
   const [a,b,c,d] = word;
-  if (b.n === 0n) return null;
-  const sum = add(a,c);
-  const cosine = Q(sum.n*b.d, sum.d*2n*b.n);
-  const held = twice(Q(cosine.n*c.n, cosine.d*c.d));
-  if (showFraction(add(b,d)) !== showFraction(held)) return null;
+  const triples = [[a,b,c], [b,c,d]];
+  const visible = triples.find(([, middle]) => middle.n !== 0n);
+  if (!visible) return null;
+  const [left, middle, right] = visible;
+  const sum = add(left, right);
+  const cosine = Q(sum.n * middle.d, sum.d * 2n * middle.n);
+  for (const [before, centre, after] of triples) {
+    const predicted = twice(Q(cosine.n*centre.n, cosine.d*centre.d));
+    if (showFraction(add(before,after)) !== showFraction(predicted)) return null;
+  }
   let denominator = cosine.d;
   let stride = 0;
   while (denominator % 3n === 0n) { denominator /= 3n; stride++; }
@@ -52,8 +58,9 @@ function decoder(word) {
   return {stride, marker: showFraction(cosine)};
 }
 
-function acquire(intervals, amplitude, hiddenStart) {
+function acquire(intervals, amplitude, hiddenStart, magnetic) {
   const field = new ElectricField(edges, [face], edges.map(([a,b]) => [a,b,Q(amplitude)]));
+  field.faces.values().next().value.magnetic = Q(magnetic);
   for (const owner of face) assert.equal(field.enclosed([owner]).n, 0n);
   for (let i = 0; i < hiddenStart; i++) field.step();
   const records = [[], []];
@@ -70,15 +77,17 @@ function acquire(intervals, amplitude, hiddenStart) {
 }
 
 const trials = [];
-for (const [label, intervals, amplitude, start, expected] of [
+for (const [label, intervals, amplitude, start, expected, magnetic = 0] of [
   ...[1,2,3,4,5,6,7,8].map(k => ['constant', [k,k,k], 1, (5*k+1)%7, k]),
   ['different intervals', [1,2,1], 1, 2, null],
   ['blank', [1,1,1], 0, 1, null],
+  ['zero second sample', [1,1,1], 1, 0, 1, -1],
 ]) {
-  const records = acquire(intervals, amplitude, start);
+  const records = acquire(intervals, amplitude, start, magnetic);
+  if (magnetic === -1) assert.equal(records[0][1].n, 0n);
   const estimates = records.map(decoder);
   for (const result of estimates) assert.equal(result?.stride ?? null, expected);
-  trials.push({label, source_amplitude_thirds: amplitude, retained_readings_thirds: records.map(xs=>xs.map(showFraction)),
+  trials.push({label, source_amplitude_thirds: amplitude, initial_magnetic: magnetic, retained_readings_thirds: records.map(xs=>xs.map(showFraction)),
                decoded: estimates, acquisition_control: {start, intervals}});
 }
 console.log(JSON.stringify({release: manifest.release, run: manifest.run, manifest_sha256: manifestDigest,

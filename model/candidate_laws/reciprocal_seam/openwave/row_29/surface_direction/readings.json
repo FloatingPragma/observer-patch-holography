@@ -1,0 +1,579 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "seed": 2026120113,
+  "level": 4,
+  "observer": 0,
+  "release_manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "archive_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+  "owners_of_component": 5113,
+  "source_count": 32,
+  "window_last": 106,
+  "launch_centre": 24,
+  "radius_over_c_ticks": 25.908438,
+  "seams": [
+    0,
+    1,
+    2
+  ],
+  "corners": [
+    0,
+    1,
+    2
+  ],
+  "frame_singular_values": [
+    0.05577,
+    0.008271
+  ],
+  "absolute_raw_error": 1e-06,
+  "median_abs_bearing_error_deg": 11.038666,
+  "median_rel_range_error": 0.144815,
+  "largest_detector_half_angle_deg": 3.247227,
+  "largest_arrival_enclosure_width": 1,
+  "wrong_label_median_abs_bearing_error_deg": 53.133621,
+  "sources": [
+    {
+      "owner": 16,
+      "face": 12,
+      "chart_angle_rad": 0.535974,
+      "range_angle_rad": 0.270182,
+      "arrival_tick": 31,
+      "arrival_enclosure": [
+        31,
+        31
+      ],
+      "peak_tick": 45,
+      "possible_peak_count_bound": 1,
+      "bearing_deg": 141.801485,
+      "chart_bearing_deg": 136.231657,
+      "bearing_error_deg": 5.569828,
+      "detector_half_angle_bound_deg": 0.216551
+    },
+    {
+      "owner": 136,
+      "face": 66,
+      "chart_angle_rad": 1.059003,
+      "range_angle_rad": 0.771949,
+      "arrival_tick": 44,
+      "arrival_enclosure": [
+        44,
+        44
+      ],
+      "peak_tick": 48,
+      "possible_peak_count_bound": 1,
+      "bearing_deg": -145.481102,
+      "chart_bearing_deg": -164.737104,
+      "bearing_error_deg": 19.256002,
+      "detector_half_angle_bound_deg": 0.937543
+    },
+    {
+      "owner": 324,
+      "face": 118,
+      "chart_angle_rad": 1.041264,
+      "range_angle_rad": 0.810547,
+      "arrival_tick": 45,
+      "arrival_enclosure": [
+        45,
+        45
+      ],
+      "peak_tick": 49,
+      "possible_peak_count_bound": 1,
+      "bearing_deg": -115.941817,
+      "chart_bearing_deg": -134.543507,
+      "bearing_error_deg": 18.60169,
+      "detector_half_angle_bound_deg": 0.738853
+    },
+    {
+      "owner": 431,
+      "face": 168,
+      "chart_angle_rad": 0.924553,
+      "range_angle_rad": 0.656157,
+      "arrival_tick": 41,
+      "arrival_enclosure": [
+        41,
+        41
+      ],
+      "peak_tick": 45,
+      "possible_peak_count_bound": 1,
+      "bearing_deg": -95.608428,
+      "chart_bearing_deg": -100.431923,
+      "bearing_error_deg": 4.823495,
+      "detector_half_angle_bound_deg": 0.698813
+    },
+    {
+      "owner": 603,
+      "face": 220,
+      "chart_angle_rad": 0.931866,
+      "range_angle_rad": 0.617559,
+      "arrival_tick": 40,
+      "arrival_enclosure": [
+        40,
+        40
+      ],
+      "peak_tick": 54,
+      "possible_peak_count_bound": 1,
+      "bearing_deg": -65.346235,
+      "chart_bearing_deg": -64.281116,
+      "bearing_error_deg": 1.065119,
+      "detector_half_angle_bound_deg": 0.22576
+    },
+    {
+      "owner": 743,
+      "face": 266,
+      "chart_angle_rad": 0.527148,
+      "range_angle_rad": 0.617559,
+      "arrival_tick": 40,
+      "arrival_enclosure": [
+        40,
+        41
+      ],
+      "peak_tick": 44,
+      "possible_peak_count_bound": 1,
+      "bearing_deg": -47.270021,
+      "chart_bearing_deg": -47.166877,
+      "bearing_error_deg": 0.103145,
+      "detector_half_angle_bound_deg": 0.452392
+    },
+    {
+      "owner": 904,
+      "face": 323,
+      "chart_angle_rad": 1.044814,
+      "range_angle_rad": 0.887742,
+      "arrival_tick": 47,
+      "arrival_enclosure": [
+        47,
+        47
+      ],
+      "peak_tick": 52,
+      "possible_peak_count_bound": 1,
+      "bearing_deg": 23.721817,
+      "chart_bearing_deg": 45.763387,
+      "bearing_error_deg": 22.041569,
+      "detector_half_angle_bound_deg": 0.175983
+    },
+    {
+      "owner": 1104,
+      "face": 380,
+      "chart_angle_rad": 0.974643,
+      "range_angle_rad": 0.926339,
+      "arrival_tick": 48,
+      "arrival_enclosure": [
+        48,
+        48
+      ],
+      "peak_tick": 51,
+      "possible_peak_count_bound": 1,
+      "bearing_deg": 104.093062,
+      "chart_bearing_deg": 89.443099,
+      "bearing_error_deg": 14.649963,
+      "detector_half_angle_bound_deg": 0.107556
+    },
+    {
+      "owner": 1251,
+      "face": 370,
+      "chart_angle_rad": 0.477338,
+      "range_angle_rad": 0.270182,
+      "arrival_tick": 31,
+      "arrival_enclosure": [
+        31,
+        31
+      ],
+      "peak_tick": 43,
+      "possible_peak_count_bound": 1,
+      "bearing_deg": 138.103459,
+      "chart_bearing_deg": 129.714843,
+      "bearing_error_deg": 8.388616,
+      "detector_half_angle_bound_deg": 0.191712
+    },
+    {
+      "owner": 1364,
+      "face": 469,
+      "chart_angle_rad": 1.167058,
+      "range_angle_rad": 1.003534,
+      "arrival_tick": 50,
+      "arrival_enclosure": [
+        50,
+        50
+      ],
+      "peak_tick": 54,
+      "possible_peak_count_bound": 1,
+      "bearing_deg": -112.900493,
+      "chart_bearing_deg": -129.565337,
+      "bearing_error_deg": 16.664844,
+      "detector_half_angle_bound_deg": 0.129811
+    },
+    {
+      "owner": 1509,
+      "face": 518,
+      "chart_angle_rad": 1.351116,
+      "range_angle_rad": 1.157924,
+      "arrival_tick": 54,
+      "arrival_enclosure": [
+        54,
+        54
+      ],
+      "peak_tick": 58,
+      "possible_peak_count_bound": 1,
+      "bearing_deg": -99.159968,
+      "chart_bearing_deg": -110.156644,
+      "bearing_error_deg": 10.996676,
+      "detector_half_angle_bound_deg": 0.312744
+    },
+    {
+      "owner": 1655,
+      "face": 564,
+      "chart_angle_rad": 1.17398,
+      "range_angle_rad": 0.771949,
+      "arrival_tick": 44,
+      "arrival_enclosure": [
+        44,
+        44
+      ],
+      "peak_tick": 48,
+      "possible_peak_count_bound": 1,
+      "bearing_deg": -159.016292,
+      "chart_bearing_deg": 166.780221,
+      "bearing_error_deg": 34.203487,
+      "detector_half_angle_bound_deg": 0.616132
+    },
+    {
+      "owner": 1794,
+      "face": 615,
+      "chart_angle_rad": 1.276973,
+      "range_angle_rad": 1.466704,
+      "arrival_tick": 62,
+      "arrival_enclosure": [
+        62,
+        62
+      ],
+      "peak_tick": 64,
+      "possible_peak_count_bound": 1,
+      "bearing_deg": 138.090422,
+      "chart_bearing_deg": 134.824929,
+      "bearing_error_deg": 3.265492,
+      "detector_half_angle_bound_deg": 0.13593
+    },
+    {
+      "owner": 1919,
+      "face": 662,
+      "chart_angle_rad": 1.197257,
+      "range_angle_rad": 1.080729,
+      "arrival_tick": 52,
+      "arrival_enclosure": [
+        52,
+        52
+      ],
+      "peak_tick": 57,
+      "possible_peak_count_bound": 2,
+      "bearing_deg": 98.152804,
+      "chart_bearing_deg": 85.284591,
+      "bearing_error_deg": 12.868213,
+      "detector_half_angle_bound_deg": 0.866456
+    },
+    {
+      "owner": 2047,
+      "face": 708,
+      "chart_angle_rad": 1.41245,
+      "range_angle_rad": 1.350911,
+      "arrival_tick": 59,
+      "arrival_enclosure": [
+        59,
+        59
+      ],
+      "peak_tick": 63,
+      "possible_peak_count_bound": 1,
+      "bearing_deg": 108.38116,
+      "chart_bearing_deg": 96.01767,
+      "bearing_error_deg": 12.36349,
+      "detector_half_angle_bound_deg": 0.704462
+    },
+    {
+      "owner": 2171,
+      "face": 737,
+      "chart_angle_rad": 1.062889,
+      "range_angle_rad": 0.887742,
+      "arrival_tick": 47,
+      "arrival_enclosure": [
+        47,
+        47
+      ],
+      "peak_tick": 52,
+      "possible_peak_count_bound": 1,
+      "bearing_deg": -10.019616,
+      "chart_bearing_deg": 9.517954,
+      "bearing_error_deg": 19.53757,
+      "detector_half_angle_bound_deg": 0.692303
+    },
+    {
+      "owner": 2336,
+      "face": 806,
+      "chart_angle_rad": 1.587785,
+      "range_angle_rad": 1.582496,
+      "arrival_tick": 65,
+      "arrival_enclosure": [
+        65,
+        65
+      ],
+      "peak_tick": 69,
+      "possible_peak_count_bound": 1,
+      "bearing_deg": -31.433743,
+      "chart_bearing_deg": -27.077709,
+      "bearing_error_deg": 4.356035,
+      "detector_half_angle_bound_deg": 0.834793
+    },
+    {
+      "owner": 2465,
+      "face": 857,
+      "chart_angle_rad": 1.777585,
+      "range_angle_rad": 1.389509,
+      "arrival_tick": 60,
+      "arrival_enclosure": [
+        60,
+        60
+      ],
+      "peak_tick": 75,
+      "possible_peak_count_bound": 1,
+      "bearing_deg": -60.201555,
+      "chart_bearing_deg": -57.263765,
+      "bearing_error_deg": 2.93779,
+      "detector_half_angle_bound_deg": 0.459233
+    },
+    {
+      "owner": 2687,
+      "face": 944,
+      "chart_angle_rad": 2.323361,
+      "range_angle_rad": 2.084263,
+      "arrival_tick": 78,
+      "arrival_enclosure": [
+        78,
+        78
+      ],
+      "peak_tick": 82,
+      "possible_peak_count_bound": 1,
+      "bearing_deg": -120.042824,
+      "chart_bearing_deg": -131.123481,
+      "bearing_error_deg": 11.080656,
+      "detector_half_angle_bound_deg": 0.740531
+    },
+    {
+      "owner": 2949,
+      "face": 1029,
+      "chart_angle_rad": 2.15695,
+      "range_angle_rad": 2.27725,
+      "arrival_tick": 83,
+      "arrival_enclosure": [
+        83,
+        83
+      ],
+      "peak_tick": 86,
+      "possible_peak_count_bound": 1,
+      "bearing_deg": 114.963563,
+      "chart_bearing_deg": 105.80225,
+      "bearing_error_deg": 9.161313,
+      "detector_half_angle_bound_deg": 0.738529
+    },
+    {
+      "owner": 3199,
+      "face": 1116,
+      "chart_angle_rad": 2.255729,
+      "range_angle_rad": 2.27725,
+      "arrival_tick": 83,
+      "arrival_enclosure": [
+        83,
+        83
+      ],
+      "peak_tick": 101,
+      "possible_peak_count_bound": 1,
+      "bearing_deg": 90.724276,
+      "chart_bearing_deg": 86.800516,
+      "bearing_error_deg": 3.923759,
+      "detector_half_angle_bound_deg": 0.929939
+    },
+    {
+      "owner": 3429,
+      "face": 1189,
+      "chart_angle_rad": 2.259043,
+      "range_angle_rad": 2.200055,
+      "arrival_tick": 81,
+      "arrival_enclosure": [
+        81,
+        81
+      ],
+      "peak_tick": 99,
+      "possible_peak_count_bound": 1,
+      "bearing_deg": 14.319708,
+      "chart_bearing_deg": 20.568568,
+      "bearing_error_deg": 6.248861,
+      "detector_half_angle_bound_deg": 0.276133
+    },
+    {
+      "owner": 3668,
+      "face": 1274,
+      "chart_angle_rad": 2.3972,
+      "range_angle_rad": 2.045666,
+      "arrival_tick": 77,
+      "arrival_enclosure": [
+        77,
+        77
+      ],
+      "peak_tick": 94,
+      "possible_peak_count_bound": 1,
+      "bearing_deg": -56.551328,
+      "chart_bearing_deg": -58.404676,
+      "bearing_error_deg": 1.853347,
+      "detector_half_angle_bound_deg": 0.465994
+    },
+    {
+      "owner": 3891,
+      "face": 1330,
+      "chart_angle_rad": 2.095969,
+      "range_angle_rad": 1.736886,
+      "arrival_tick": 69,
+      "arrival_enclosure": [
+        69,
+        69
+      ],
+      "peak_tick": 73,
+      "possible_peak_count_bound": 2,
+      "bearing_deg": -147.184858,
+      "chart_bearing_deg": -170.696875,
+      "bearing_error_deg": 23.512018,
+      "detector_half_angle_bound_deg": 3.247227
+    },
+    {
+      "owner": 4035,
+      "face": 1348,
+      "chart_angle_rad": 2.068769,
+      "range_angle_rad": 1.775483,
+      "arrival_tick": 70,
+      "arrival_enclosure": [
+        70,
+        70
+      ],
+      "peak_tick": 74,
+      "possible_peak_count_bound": 1,
+      "bearing_deg": -130.946678,
+      "chart_bearing_deg": -146.369716,
+      "bearing_error_deg": 15.423038,
+      "detector_half_angle_bound_deg": 0.466022
+    },
+    {
+      "owner": 4194,
+      "face": 1419,
+      "chart_angle_rad": 1.947333,
+      "range_angle_rad": 2.084263,
+      "arrival_tick": 78,
+      "arrival_enclosure": [
+        78,
+        78
+      ],
+      "peak_tick": 81,
+      "possible_peak_count_bound": 1,
+      "bearing_deg": 140.605959,
+      "chart_bearing_deg": 141.545348,
+      "bearing_error_deg": 0.939388,
+      "detector_half_angle_bound_deg": 0.409764
+    },
+    {
+      "owner": 4372,
+      "face": 1466,
+      "chart_angle_rad": 1.784424,
+      "range_angle_rad": 1.621093,
+      "arrival_tick": 66,
+      "arrival_enclosure": [
+        66,
+        66
+      ],
+      "peak_tick": 70,
+      "possible_peak_count_bound": 1,
+      "bearing_deg": 41.130346,
+      "chart_bearing_deg": 54.472004,
+      "bearing_error_deg": 13.341658,
+      "detector_half_angle_bound_deg": 1.015258
+    },
+    {
+      "owner": 4517,
+      "face": 1507,
+      "chart_angle_rad": 1.378962,
+      "range_angle_rad": 1.235119,
+      "arrival_tick": 56,
+      "arrival_enclosure": [
+        56,
+        56
+      ],
+      "peak_tick": 61,
+      "possible_peak_count_bound": 1,
+      "bearing_deg": 76.579201,
+      "chart_bearing_deg": 70.873668,
+      "bearing_error_deg": 5.705533,
+      "detector_half_angle_bound_deg": 1.018616
+    },
+    {
+      "owner": 4692,
+      "face": 1552,
+      "chart_angle_rad": 1.869529,
+      "range_angle_rad": 1.775483,
+      "arrival_tick": 70,
+      "arrival_enclosure": [
+        70,
+        70
+      ],
+      "peak_tick": 89,
+      "possible_peak_count_bound": 1,
+      "bearing_deg": -9.768619,
+      "chart_bearing_deg": 2.113032,
+      "bearing_error_deg": 11.881651,
+      "detector_half_angle_bound_deg": 0.739502
+    },
+    {
+      "owner": 4827,
+      "face": 1554,
+      "chart_angle_rad": 1.774625,
+      "range_angle_rad": 1.621093,
+      "arrival_tick": 66,
+      "arrival_enclosure": [
+        66,
+        66
+      ],
+      "peak_tick": 71,
+      "possible_peak_count_bound": 1,
+      "bearing_deg": -17.980965,
+      "chart_bearing_deg": 6.077286,
+      "bearing_error_deg": 24.058251,
+      "detector_half_angle_bound_deg": 0.682419
+    },
+    {
+      "owner": 4959,
+      "face": 1635,
+      "chart_angle_rad": 1.819052,
+      "range_angle_rad": 1.389509,
+      "arrival_tick": 60,
+      "arrival_enclosure": [
+        60,
+        60
+      ],
+      "peak_tick": 64,
+      "possible_peak_count_bound": 1,
+      "bearing_deg": -76.914245,
+      "chart_bearing_deg": -64.685621,
+      "bearing_error_deg": 12.228624,
+      "detector_half_angle_bound_deg": 0.461557
+    },
+    {
+      "owner": 5119,
+      "face": 1676,
+      "chart_angle_rad": 1.723665,
+      "range_angle_rad": 1.389509,
+      "arrival_tick": 60,
+      "arrival_enclosure": [
+        60,
+        60
+      ],
+      "peak_tick": 64,
+      "possible_peak_count_bound": 1,
+      "bearing_deg": -81.994665,
+      "chart_bearing_deg": -77.198023,
+      "bearing_error_deg": 4.796643,
+      "detector_half_angle_bound_deg": 0.748219
+    }
+  ]
+}

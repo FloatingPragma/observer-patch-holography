@@ -1,6 +1,9 @@
 # Row 30 · Quantum wave equation (Klein–Gordon)
 
-A cap-field boost calibration also responds to charge-free circulation. On a Level 2 birth an independently calibrated material reader can resolve the static part of the transfer’s link energy under the stated echo assumptions. Identifying the same freely moving excitation and its momentum and energy remains necessary for a mass shell. [Birth, boost reader and echo control](../row_30/cap_reading/README.md)
+A stationary field harmonic on either tested small complete sphere reaches every face. Observers recover a held signed oscillation on a second face. The zero-momentum rest energy of a localized body cannot be inferred from that one frequency. [Finite rank test and two-receiver experiment](../row_30/collective_field_modes/README.md)
+
+
+A cap-field boost calibration also responds to charge-free circulation. On a Level 2 birth an independently calibrated material reader can resolve the static part of the transfer’s link energy under the stated echo assumptions. A missing load crosses four unbooked handoffs while its charge spreads over the route. A historical commissioned guide passes a held velocity test for inertia and fails the corresponding relativistic mass-shell test. [Same-body and held-speed controls](../row_02/relay_weighing/README.md) [Birth, boost reader and echo control](../row_30/cap_reading/README.md)
 
 **Well-posed on observer records.** Official requirement ([OW-30](../../../../evaluation/openwave_criteria.json)):
 "Recover the Klein–Gordon energy–momentum relation for propagating matter using independently identifiable spatial and

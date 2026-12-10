@@ -1,0 +1,471 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "seed": 2026120113,
+  "electric_shot": 0,
+  "release_manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "gate_units": [
+    "stock load",
+    "charge in thirds of e"
+  ],
+  "scope": "Native material stages in each owner's contact order. Each stage separately drives the same fixed-mount optical calibration on a fresh zero-difference probe preparation.",
+  "spheres": [
+    {
+      "level": 1,
+      "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+      "all_owner_strips_checked": 80,
+      "charged_birth_ends": 3,
+      "charged_ends_with_two_later_contacts": 0,
+      "target": 25,
+      "target_complete_local_order": [
+        {
+          "kind": "home",
+          "pointer": [
+            2,
+            -3
+          ]
+        },
+        {
+          "kind": "quiet",
+          "peer": 27,
+          "rank": 7,
+          "word_pair": [
+            6,
+            9
+          ],
+          "outward_change_thirds": [
+            0,
+            0
+          ],
+          "incoming_pointer": [
+            2,
+            -3
+          ],
+          "pointer": [
+            2,
+            -3
+          ]
+        },
+        {
+          "kind": "strict",
+          "peer": 66,
+          "rank": 8,
+          "word_pair": [
+            18,
+            24
+          ],
+          "outward_change_thirds": [
+            0,
+            0
+          ],
+          "incoming_pointer": [
+            2,
+            -3
+          ],
+          "pointer": [
+            1,
+            -3
+          ]
+        },
+        {
+          "kind": "quiet",
+          "peer": 1,
+          "rank": 9,
+          "word_pair": [
+            9,
+            6
+          ],
+          "outward_change_thirds": [
+            0,
+            0
+          ],
+          "incoming_pointer": [
+            1,
+            -3
+          ],
+          "pointer": [
+            1,
+            -3
+          ]
+        }
+      ],
+      "birth_partner": 66,
+      "partner_complete_local_order": [
+        {
+          "kind": "home",
+          "pointer": [
+            0,
+            0
+          ]
+        },
+        {
+          "kind": "quiet",
+          "peer": 67,
+          "rank": 1,
+          "word_pair": [
+            4,
+            1
+          ],
+          "outward_change_thirds": [
+            0,
+            0
+          ],
+          "incoming_pointer": [
+            0,
+            0
+          ],
+          "pointer": [
+            0,
+            0
+          ]
+        },
+        {
+          "kind": "quiet",
+          "peer": 28,
+          "rank": 4,
+          "word_pair": [
+            0,
+            0
+          ],
+          "outward_change_thirds": [
+            0,
+            0
+          ],
+          "incoming_pointer": [
+            0,
+            0
+          ],
+          "pointer": [
+            0,
+            0
+          ]
+        },
+        {
+          "kind": "strict",
+          "peer": 25,
+          "rank": 8,
+          "word_pair": [
+            24,
+            18
+          ],
+          "outward_change_thirds": [
+            0,
+            0
+          ],
+          "incoming_pointer": [
+            0,
+            0
+          ],
+          "pointer": [
+            1,
+            0
+          ]
+        }
+      ],
+      "fresh_optical_comparisons": [
+        {
+          "material_cut": "home",
+          "fresh_gate_input": [
+            2,
+            -3
+          ],
+          "receiver": 40,
+          "calibration": {
+            "launch": 0,
+            "launch_sign": 1,
+            "accepted_at": null,
+            "received_at_home": null,
+            "elapsed": null,
+            "signed_echo": null
+          }
+        },
+        {
+          "material_cut": 7,
+          "fresh_gate_input": [
+            2,
+            -3
+          ],
+          "receiver": 40,
+          "calibration": {
+            "launch": 0,
+            "launch_sign": 1,
+            "accepted_at": null,
+            "received_at_home": null,
+            "elapsed": null,
+            "signed_echo": null
+          }
+        },
+        {
+          "material_cut": 8,
+          "fresh_gate_input": [
+            1,
+            -3
+          ],
+          "receiver": 40,
+          "calibration": {
+            "launch": 0,
+            "launch_sign": 1,
+            "accepted_at": {
+              "owner": 25,
+              "clock": 2,
+              "sign": -1
+            },
+            "received_at_home": 6,
+            "elapsed": 6,
+            "signed_echo": -0.002026838
+          }
+        },
+        {
+          "material_cut": 9,
+          "fresh_gate_input": [
+            1,
+            -3
+          ],
+          "receiver": 40,
+          "calibration": {
+            "launch": 0,
+            "launch_sign": 1,
+            "accepted_at": {
+              "owner": 25,
+              "clock": 2,
+              "sign": -1
+            },
+            "received_at_home": 6,
+            "elapsed": 6,
+            "signed_echo": -0.002026838
+          }
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "archive_sha256": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb",
+      "all_owner_strips_checked": 320,
+      "charged_birth_ends": 20,
+      "charged_ends_with_two_later_contacts": 6,
+      "target": 167,
+      "target_complete_local_order": [
+        {
+          "kind": "home",
+          "pointer": [
+            0,
+            0
+          ]
+        },
+        {
+          "kind": "strict",
+          "peer": 166,
+          "rank": 1,
+          "word_pair": [
+            24,
+            18
+          ],
+          "outward_change_thirds": [
+            -3,
+            3
+          ],
+          "incoming_pointer": [
+            0,
+            0
+          ],
+          "pointer": [
+            1,
+            -3
+          ]
+        },
+        {
+          "kind": "quiet",
+          "peer": 164,
+          "rank": 22,
+          "word_pair": [
+            5,
+            5
+          ],
+          "outward_change_thirds": [
+            0,
+            0
+          ],
+          "incoming_pointer": [
+            1,
+            -3
+          ],
+          "pointer": [
+            1,
+            -3
+          ]
+        },
+        {
+          "kind": "quiet",
+          "peer": 165,
+          "rank": 27,
+          "word_pair": [
+            5,
+            5
+          ],
+          "outward_change_thirds": [
+            0,
+            0
+          ],
+          "incoming_pointer": [
+            1,
+            -3
+          ],
+          "pointer": [
+            1,
+            -3
+          ]
+        }
+      ],
+      "birth_partner": 166,
+      "partner_complete_local_order": [
+        {
+          "kind": "home",
+          "pointer": [
+            2,
+            -3
+          ]
+        },
+        {
+          "kind": "strict",
+          "peer": 167,
+          "rank": 1,
+          "word_pair": [
+            18,
+            24
+          ],
+          "outward_change_thirds": [
+            3,
+            -3
+          ],
+          "incoming_pointer": [
+            2,
+            -3
+          ],
+          "pointer": [
+            1,
+            0
+          ]
+        },
+        {
+          "kind": "quiet",
+          "peer": 233,
+          "rank": 2,
+          "word_pair": [
+            1,
+            4
+          ],
+          "outward_change_thirds": [
+            0,
+            0
+          ],
+          "incoming_pointer": [
+            1,
+            0
+          ],
+          "pointer": [
+            1,
+            0
+          ]
+        },
+        {
+          "kind": "quiet",
+          "peer": 172,
+          "rank": 3,
+          "word_pair": [
+            9,
+            6
+          ],
+          "outward_change_thirds": [
+            0,
+            0
+          ],
+          "incoming_pointer": [
+            1,
+            0
+          ],
+          "pointer": [
+            1,
+            0
+          ]
+        }
+      ],
+      "fresh_optical_comparisons": [
+        {
+          "material_cut": "home",
+          "fresh_gate_input": [
+            0,
+            0
+          ],
+          "receiver": 40,
+          "calibration": {
+            "launch": 0,
+            "launch_sign": 1,
+            "accepted_at": null,
+            "received_at_home": null,
+            "elapsed": null,
+            "signed_echo": null
+          }
+        },
+        {
+          "material_cut": 1,
+          "fresh_gate_input": [
+            1,
+            -3
+          ],
+          "receiver": 40,
+          "calibration": {
+            "launch": 0,
+            "launch_sign": 1,
+            "accepted_at": {
+              "owner": 167,
+              "clock": 5,
+              "sign": 1
+            },
+            "received_at_home": 10,
+            "elapsed": 10,
+            "signed_echo": 0.001463184
+          }
+        },
+        {
+          "material_cut": 22,
+          "fresh_gate_input": [
+            1,
+            -3
+          ],
+          "receiver": 40,
+          "calibration": {
+            "launch": 0,
+            "launch_sign": 1,
+            "accepted_at": {
+              "owner": 167,
+              "clock": 5,
+              "sign": 1
+            },
+            "received_at_home": 10,
+            "elapsed": 10,
+            "signed_echo": 0.001463184
+          }
+        },
+        {
+          "material_cut": 27,
+          "fresh_gate_input": [
+            1,
+            -3
+          ],
+          "receiver": 40,
+          "calibration": {
+            "launch": 0,
+            "launch_sign": 1,
+            "accepted_at": {
+              "owner": 167,
+              "clock": 5,
+              "sign": 1
+            },
+            "received_at_home": 10,
+            "elapsed": 10,
+            "signed_echo": 0.001463184
+          }
+        }
+      ]
+    }
+  ]
+}

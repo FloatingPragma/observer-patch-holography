@@ -6,7 +6,7 @@ The Collider camera records the six enrolled gateways of the rank-10 face on the
 
 ## Why the count is identifiable
 
-The common signed rim flux is E. One update gives B′ = B − 6hE and E′ = E + hB′. The two-dimensional update has determinant 1 and trace 2 − 6h² = 4/3. At unit spacing its electric samples obey E₀ + E₂ = 2c₁E₁ with c₁ = 2/3. For m equally spaced updates the marker is cₘ = cos(m arccos(2/3)). For a visible middle sample the first three records give cₘ. The fourth tests the predicted next value without fitting anything else.
+The common signed rim flux is E. One update gives B′ = B − 6hE and E′ = E + hB′. The two-dimensional update has determinant 1 and trace 2 − 6h² = 4/3. At unit spacing its electric samples obey E₀ + E₂ = 2c₁E₁ with c₁ = 2/3. For m equally spaced updates the marker is cₘ = cos(m arccos(2/3)). For a visible middle sample the first three records give cₘ. The fourth tests the predicted next value without fitting anything else. If the second sample is zero, the adjacent triple with a visible third sample supplies the marker. A separately prepared field with zero at the second appointment exercises that case at both ports.
 
 Put Aₘ = 3ᵐcₘ. The cosine recurrence gives A₀ = 1, A₁ = 2 and Aₘ₊₂ = 4Aₘ₊₁ − 9Aₘ. Thus every Aₘ for m ≥ 1 is 2 modulo 3. The reduced denominator of cₘ is exactly 3ᵐ, so even arbitrarily large constant positive integer counts are distinguishable in exact arithmetic on a visible trace. The finite-precision check has the stated eight-count domain. For error at most ε on each sample, a compatible marker must satisfy |E₀+E₂−2cₘE₁| ≤ (2+2|cₘ|)ε on both triples. [Exact records](readings.json) · [Independent rounded-data calculation](check.py)
 

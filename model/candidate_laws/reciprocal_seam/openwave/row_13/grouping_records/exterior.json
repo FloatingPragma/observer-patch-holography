@@ -1,0 +1,135 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "level1": {
+    "level1_release_manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+    "rer_runs_index_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+    "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+    "observer_path": [
+      2,
+      5,
+      7
+    ],
+    "eligible_paths": 66,
+    "archived_home_prefixes": [
+      [
+        1,
+        1,
+        1,
+        255,
+        5,
+        49,
+        5
+      ],
+      [
+        1,
+        1,
+        1,
+        255,
+        5,
+        5,
+        5
+      ],
+      [
+        1,
+        1,
+        1,
+        255,
+        5,
+        5,
+        5
+      ]
+    ]
+  },
+  "exterior_herald": {
+    "2": {
+      "input_words": 25,
+      "mixed_input_herald": "2/5",
+      "sum_of_herald_probabilities_over_sharp_inputs_by_colour_count": {
+        "0": 1,
+        "1": 6,
+        "2": 3
+      }
+    },
+    "3": {
+      "input_words": 125,
+      "mixed_input_herald": "2/25",
+      "sum_of_herald_probabilities_over_sharp_inputs_by_colour_count": {
+        "1": 3,
+        "2": 6,
+        "3": 1
+      }
+    }
+  },
+  "component_capacity_scan": {
+    "2": {
+      "component_sets_with_weak_single_tested": 64,
+      "all_six_traces_pass": 0,
+      "also_contain_colour_single_and_registered_weak_double": 0,
+      "accepted_sets": []
+    },
+    "3": {
+      "component_sets_with_weak_single_tested": 512,
+      "all_six_traces_pass": 2,
+      "also_contain_colour_single_and_registered_weak_double": 0,
+      "accepted_sets": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      ]
+    }
+  },
+  "herald_return_after_seam_phase_at_pi_over_three": {
+    "1 2 3": "1",
+    "1 2 4": "7/9",
+    "1 2 5": "1/3",
+    "1 4 5": "1/9",
+    "1 0": "3/4"
+  },
+  "all_25_single_single_exchange_currents_are_offset_invariant": true,
+  "one_third_upward_charge_per_load_offset_colour_vacancy_control": "1/4"
+}

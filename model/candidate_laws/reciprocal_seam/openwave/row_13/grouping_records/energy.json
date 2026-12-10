@@ -1,0 +1,82 @@
+{
+  "uud": {
+    "occupied_vacant_edges": 20,
+    "occupied_occupied_edges": 8,
+    "adjacent_weak_pairs": 0,
+    "held_contact_means_in_matching_order": [
+      "175",
+      "175",
+      "175",
+      "175",
+      "175",
+      "175",
+      "175",
+      "174",
+      "174",
+      "175",
+      "174",
+      "174",
+      "175",
+      "174",
+      "174"
+    ],
+    "counts_at_each_mean": {
+      "174": 6,
+      "175": 9
+    },
+    "span_in_exchange_units": "1",
+    "uniquely_decoded_batches_checked": 15
+  },
+  "udd": {
+    "occupied_vacant_edges": 21,
+    "occupied_occupied_edges": 10,
+    "adjacent_weak_pairs": 1,
+    "held_contact_means_in_matching_order": [
+      "367/2",
+      "367/2",
+      "367/2",
+      "367/2",
+      "367/2",
+      "367/2",
+      "184",
+      "183",
+      "183",
+      "184",
+      "183",
+      "183",
+      "184",
+      "183",
+      "183"
+    ],
+    "counts_at_each_mean": {
+      "183": 6,
+      "184": 3,
+      "367/2": 6
+    },
+    "span_in_exchange_units": "1",
+    "uniquely_decoded_batches_checked": 15
+  },
+  "equal_inventory_home_comparison": {
+    "home_extra_weak_port": 4,
+    "isolated_weak_observer": 48006007,
+    "isolated_weak_port": 0,
+    "extra_weak_cost_at_separated_port": "85/2",
+    "attached_minus_charged_contact_mean": "-15/2",
+    "separated_minus_attached_contact_mean": "50",
+    "fixed_hidden_matchings_checked": 15,
+    "attached_port_neighbors_global": [
+      14,
+      15,
+      17,
+      21,
+      23
+    ],
+    "isolated_port_neighbors_global": [
+      1,
+      5,
+      7,
+      10,
+      11
+    ]
+  }
+}

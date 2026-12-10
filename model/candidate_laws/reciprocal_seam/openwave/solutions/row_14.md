@@ -1,5 +1,7 @@
 # Row 14 · Baryons: mass ordering and charge profile
 
+Holding the constituent inventory fixed, the parked lower stock plus the charged group reads 50 units higher on the mean contact-energy meter than the attached neutral preparation. Measuring the proton and neutron rest energies requires an independent weighing. [Observer comparison](../row_13/grouping_records/README.md)
+
 **Well-posed on observer records.** Official requirement ([OW-14](../../../../evaluation/openwave_criteria.json)):
 "Distinguish neutron and proton, obtain a heavier neutron and resolve the positive-core and negative-shell charge
 distribution." [All rows](README.md)

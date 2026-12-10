@@ -1,5 +1,7 @@
 # Row 02 · Electron rest energy
 
+A five-station Level 1 calibration distinguishes the transponder at 25 from 75 alternative fixed mountings with one tick of error on each duration. Three optical challenges sample the same settled pointer. The charged and displaced-stock acquisitions enable only 25 or 66. On Level 2, owner 167 records the charged single after the birth at service rank 1. Its subsequent contacts with 164 and 165 independently report load one and zero transfer at ranks 22 and 27. These service ranks order events. The radar clock and its fixed-mount calibration belong to a separate replay. In a separate Level 202 intervention a one-load disturbance travels four unbooked handoffs while its conserved charge is distributed along the route. A commissioned 18-port guide passes a held speed prediction from its kinetic curvature and fails the positive-energy relativistic shell on that calibration. Free rest energy needs a same-body work or recoil reading. [Observer comparison](../row_02/tagged_radar/README.md) · [Held speed and charge controls](../row_02/relay_weighing/README.md)
+
 [Mass comparisons and their units](../row_26/mass_gravity/README.md) distinguish the guide curvature that measures inertia, the independently referenced rest energy, and the exterior clock signal a complete source must predict. The dust fixture recovers two probes’ supplied masses from recoil and a timed return.
 
 **Well-posed on observer records.** Official requirement ([OW-02](../../../../evaluation/openwave_criteria.json)):
@@ -32,6 +34,8 @@ The same observation in an OPH universe, radius-3,000 core of the release (manif
   (iii) a second reading predicted from the anchor before it is taken: a kinetic increment at a second momentum, or
   the tremble frequency of [row 03](row_03.md).
 
+In a published laboratory scattering test, a resting electron’s reconstructed energy of 506.99 keV predicts the measured photon peak at a second angle to within 2 keV. A different angle misses by 23 keV. The finite implication names the energy and momentum bookkeeping required on Reciprocal Seam. [All held angles and proof](../row_02/compton_reference/README.md)
+
 ## The chain
 
 1. **proved.** Consensus normal form, `thm:confluence`
@@ -60,21 +64,24 @@ The same observation in an OPH universe, radius-3,000 core of the release (manif
    [`NativeMassIdentifiability.lean`](../row_02/native_mass_identifiability/NativeMassIdentifiability.lean#L11):
    `outcome_phase_invisible`, `history_phase_invisible`, `work_difference_invariant`,
    `two_copy_anchor_preserves_additivity` (join "Native mass identifiability",
-   [flagship line 2976](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L3184)). Consumes writes
-   that conserve total load. Gives: a common energy per unit of load changes no native record. Measured: all 904,320
-   held-reference probabilities and 339,120 weak-sign correlations agree within 10⁻¹². Every operation in the census
-   of [the exact test of the free-body premise](../premises/free_body/README.md) keeps the colour and weak totals on
-   Levels 1 and 2.
+   [flagship line 2976](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L3184)).
+   Count the reference within the total load \(N\). For each recorded outcome whose interfering alternatives have
+   equal accumulated total-load exposure, \(E\mapsto E+\lambda N\) adds a common phase. Equal-total work differences
+   also cancel the shift. All 904,320 booked held-reference probabilities and 339,120 weak-sign correlations agree
+   under the common rephasing within 10⁻¹². The same detector distinguishes a weak-only quarter turn (3/10 positive)
+   from idle and a turn common to the five one-load levels (1/2 for both).
+   [Checked coherent controls and load counts](../row_02/native_mass_identifiability/result.json)
 6. **measured, on supplied apparatus.** On an added exchange apparatus two independently formed Level 202 charges read
    1.9993 times one (99% interval 1.952 to 2.046), so the weighed quantity adds. The apparatus weighs a compact mode of
    the cell; a native gateway launch has zero projection on it, and an inward swap and projector select it with
    probability 1/6 per converted end ([flagship lines 1918 to 1933](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2022)).
    This object is not the one selected in link 3.
-7. **open (first open link).** A reading on the selected excitation that a common energy per unit of load would
-   change: a recoil at two momenta on one shell (`mass_shell_increment`, with `shell_selects_offset` in the Lean module
-   of [the exact test](../premises/free_body/README.md): the shell holds for one offset only), or a preparation cost
-   from a vacuum reference whose supplier is calibrated independently. Its precondition is a translation branch of the
-   same excitation. One mechanism is stopped for it on the complete Level 1 sphere, the law's own primary pass as the
+7. **open (first open link).** Identify the rest energy of the selected excitation. A positive kinetic gain and an
+   independent momentum measurement fix a unique rest energy when an independently justified shell relates those
+   readings. The kinetic gain itself is a work difference at fixed load. A held momentum tests the inferred value.
+   A separate route is a preparation cost from a vacuum reference whose supplier is calibrated independently.
+   [Uniqueness on the shell](../premises/free_body/FreeBodyCensus.lean#L121)
+   The recoil route requires a translation branch of the same excitation. One mechanism is stopped for it on the complete Level 1 sphere, the law's own primary pass as the
    translation of a code stock with a held reference: where a one-load difference ends at another owner, the reunion
    detector accepts that owner's stock with probability at most 1/25, the value of an independent stock, and the launch
    owner's with probability 1 ([one body or a relay](../experiments/one_body_or_relay/README.md)).
@@ -121,7 +128,7 @@ The same observation in an OPH universe, radius-3,000 core of the release (manif
   strict pair is the two-word record of one birth, not the selected −e single. The static field energy of one charge,
   priced by the same form together with its compensating charge, is proportional to the resistance between their
   owners and so depends on where the compensating charge sits. The field assigns the single no rest energy independent
-  of that placement. The free-body result stands: no native operation moves a settled single.
+  of that placement. Ordinary guarded primary services keep a settled single at its owner. A booked full exchange can move it.
 - **Writes conserve total load** (link 5). Confirmed on every operation in the census; on the further booked and
   declared operations of the record (the Level 13 circuit, joined-seam dwells, weighing instruments) not yet shown.
 - **Commissioned weighings** assign an energy to one charged stock ([weighings](../../particles/WEIGHING.md)); their
@@ -178,17 +185,20 @@ selected excitation that the law itself selects, its exposure on its own events 
 A reading of the row takes "localized state" as a lump at a place. Read it as: the same owners keep reading the charge
 at the same address through later contacts. A reading of the row takes "its energy" as a property the lump owns. Read
 it as: a work or recoil reading against a named reference. No laboratory weighs a lone electron against empty
-space: Penning traps read inertia, and annihilation reads energy that leaves into a final state with no electrons. On
-this law a common energy per unit of load is invisible to every native record, like the chemical potential of a
-conserved number, so the anchor has to sit on a reading that such a shift would change: recoil on a mass shell.
+space: Penning traps read inertia, and annihilation reads energy that leaves into a final state with no electrons.
+The equal-exposure comparisons in link 5 leave the single's energy relative to vacancy undetermined. A calibrated
+recoil on an independently established mass shell can determine it even when the experiment conserves total load.
+For a stationary sharp target in the three-face radiation test the remote waveform, after subtraction of the
+target's idle reading, agrees for charged, neutral and empty preparations. The same receiver detects a booked
+displacement of charge. [Radiation and transfer controls](../row_02/radiation_balance/README.md)
 
 ## Answer to OpenWave
 
 The row asks for a state that the dynamics selects, anchored at 511 keV, and a second quantity fixed by that anchor.
 In the Reciprocal Seam universe a native strict repair forms a charged weak stock, and every later ordinary contact
 keeps its charge reading at the same address: 577,724 births in the Level 202 core, with 546,053 later contacts
-reading zero current. Proved: later contacts restore the stock, and for writes that conserve total load a common
-energy per unit of load changes no native record. Measured: weighing on added apparatus adds, two charges reading
+reading zero current. Later ordinary contacts restore the stock. The registered equal-exposure phase comparisons
+and fixed-total work measurements leave its energy above vacancy undetermined. On added weighing apparatus two charges read
 1.9993 times one, on a compact mode that native births do not reach. Stopped on the complete Level 1 and Level 2
 spheres: the law's own primary pass as the translation branch of a code stock with a held reference. Where a load
 difference ends at another owner, a reunion detector accepts that owner's stock with probability at most 1/25, the

@@ -1,0 +1,1013 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "level202_r7904_manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "transfer_sha256": "3149d1188ff7a0e646fa63fa3a9afa63149b092cd3856b55c2827a4a7bc07661",
+  "routes": {
+    "uud": {
+      "stop_after_booked_exchanges": 22,
+      "ordered_observer_and_port": [
+        [
+          48006002,
+          1
+        ],
+        [
+          48006002,
+          5
+        ],
+        [
+          48006002,
+          9
+        ],
+        [
+          48006004,
+          0
+        ],
+        [
+          48006004,
+          7
+        ],
+        [
+          48006004,
+          10
+        ]
+      ],
+      "source_index_at_each_reader": [
+        0,
+        2,
+        3,
+        5,
+        1,
+        4
+      ],
+      "basis_columns_checked": 729,
+      "nonzero_outward_seam_changes_in_global_port_order": [
+        [
+          12,
+          23,
+          -4
+        ],
+        [
+          14,
+          18,
+          -1
+        ],
+        [
+          14,
+          23,
+          1
+        ],
+        [
+          18,
+          20,
+          -1
+        ],
+        [
+          19,
+          20,
+          -2
+        ],
+        [
+          19,
+          22,
+          1
+        ],
+        [
+          20,
+          34,
+          -3
+        ],
+        [
+          24,
+          34,
+          1
+        ],
+        [
+          31,
+          34,
+          1
+        ]
+      ]
+    },
+    "udd": {
+      "stop_after_booked_exchanges": 22,
+      "ordered_observer_and_port": [
+        [
+          48006002,
+          5
+        ],
+        [
+          48006002,
+          7
+        ],
+        [
+          48006002,
+          10
+        ],
+        [
+          48006004,
+          2
+        ],
+        [
+          48006004,
+          10
+        ],
+        [
+          48006004,
+          11
+        ]
+      ],
+      "source_index_at_each_reader": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        0
+      ],
+      "basis_columns_checked": 729,
+      "nonzero_outward_seam_changes_in_global_port_order": [
+        [
+          12,
+          13,
+          4
+        ],
+        [
+          12,
+          17,
+          -4
+        ],
+        [
+          12,
+          23,
+          -4
+        ],
+        [
+          14,
+          18,
+          -1
+        ],
+        [
+          14,
+          23,
+          1
+        ],
+        [
+          15,
+          16,
+          1
+        ],
+        [
+          15,
+          20,
+          -1
+        ],
+        [
+          16,
+          17,
+          4
+        ],
+        [
+          18,
+          20,
+          -1
+        ],
+        [
+          20,
+          21,
+          1
+        ],
+        [
+          20,
+          34,
+          -3
+        ],
+        [
+          26,
+          34,
+          1
+        ],
+        [
+          34,
+          35,
+          -1
+        ]
+      ]
+    }
+  },
+  "matching_order": [
+    [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        5
+      ]
+    ],
+    [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    [
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    [
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        5
+      ]
+    ],
+    [
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    [
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    [
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    [
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ]
+    ]
+  ],
+  "fixed_grouping_unique_probability_by_copy_count": [
+    "0",
+    "0",
+    "0",
+    "21/64",
+    "315/512",
+    "3255/4096",
+    "29295/32768",
+    "248031/262144",
+    "2040255/2097152",
+    "16548735/16777216",
+    "133302015/134217728"
+  ],
+  "first_length_above_99_percent": 11,
+  "redrawn_each_copy_at_that_length": {
+    "no_consistent_pairing": "568089773174/576650390625",
+    "one_spurious_pairing": "189585088/12814453125"
+  },
+  "blank_independent_uniform_common_basis_accepts_given_matching": "16/243",
+  "held_fourier_probability_of_matching_support": {
+    "coherent": "1",
+    "fully_colour_dephased": "16/243",
+    "compiled_max_single_code_operator_error": 7.703872e-06
+  },
+  "shot_seed": 2026121013,
+  "simulated_source_batches": [
+    {
+      "arm": "uud",
+      "true_matching_at_reader_index": 9,
+      "surviving_matching_indices": [
+        9
+      ],
+      "local_six_click_histogram": {
+        "113322": 1,
+        "212331": 1,
+        "221133": 1,
+        "231213": 1,
+        "312123": 1,
+        "312312": 1,
+        "312321": 1,
+        "313122": 1,
+        "321123": 1,
+        "321213": 1,
+        "323211": 1
+      }
+    },
+    {
+      "arm": "uud",
+      "true_matching_at_reader_index": 11,
+      "surviving_matching_indices": [
+        11
+      ],
+      "local_six_click_histogram": {
+        "113223": 1,
+        "132132": 1,
+        "211332": 1,
+        "213213": 1,
+        "221313": 1,
+        "231312": 1,
+        "232311": 1,
+        "321321": 1,
+        "322113": 1,
+        "323121": 1,
+        "323211": 1
+      }
+    },
+    {
+      "arm": "uud",
+      "true_matching_at_reader_index": 10,
+      "surviving_matching_indices": [
+        10
+      ],
+      "local_six_click_histogram": {
+        "123321": 1,
+        "133122": 1,
+        "211332": 1,
+        "212313": 1,
+        "212331": 1,
+        "221133": 2,
+        "231132": 1,
+        "232113": 2,
+        "313221": 1
+      }
+    },
+    {
+      "arm": "uud",
+      "true_matching_at_reader_index": 1,
+      "surviving_matching_indices": [
+        1
+      ],
+      "local_six_click_histogram": {
+        "121233": 1,
+        "122133": 1,
+        "123312": 1,
+        "131322": 1,
+        "132312": 1,
+        "211332": 2,
+        "213123": 1,
+        "232311": 1,
+        "312231": 1,
+        "323211": 1
+      }
+    },
+    {
+      "arm": "uud",
+      "true_matching_at_reader_index": 0,
+      "surviving_matching_indices": [
+        0
+      ],
+      "local_six_click_histogram": {
+        "123132": 1,
+        "123213": 1,
+        "131232": 1,
+        "211332": 1,
+        "213132": 1,
+        "231321": 1,
+        "311223": 1,
+        "312123": 1,
+        "321321": 1,
+        "322113": 1,
+        "322131": 1
+      }
+    },
+    {
+      "arm": "uud",
+      "true_matching_at_reader_index": 2,
+      "surviving_matching_indices": [
+        2
+      ],
+      "local_six_click_histogram": {
+        "123231": 1,
+        "123321": 1,
+        "131322": 1,
+        "132321": 1,
+        "133122": 1,
+        "212313": 1,
+        "213231": 1,
+        "231213": 1,
+        "231312": 1,
+        "232311": 1,
+        "322131": 1
+      }
+    },
+    {
+      "arm": "uud",
+      "true_matching_at_reader_index": 4,
+      "surviving_matching_indices": [
+        4
+      ],
+      "local_six_click_histogram": {
+        "113223": 1,
+        "122133": 1,
+        "122331": 1,
+        "123231": 1,
+        "132312": 1,
+        "133122": 1,
+        "213132": 1,
+        "223113": 2,
+        "231321": 1,
+        "321213": 1
+      }
+    },
+    {
+      "arm": "uud",
+      "true_matching_at_reader_index": 3,
+      "surviving_matching_indices": [
+        3
+      ],
+      "local_six_click_histogram": {
+        "113232": 1,
+        "123123": 1,
+        "132132": 1,
+        "132213": 1,
+        "213312": 1,
+        "223131": 1,
+        "231123": 2,
+        "233112": 1,
+        "233121": 1,
+        "332112": 1
+      }
+    },
+    {
+      "arm": "uud",
+      "true_matching_at_reader_index": 5,
+      "surviving_matching_indices": [
+        5
+      ],
+      "local_six_click_histogram": {
+        "112323": 1,
+        "122313": 1,
+        "123213": 1,
+        "123231": 1,
+        "132312": 1,
+        "213123": 2,
+        "231231": 1,
+        "231312": 1,
+        "233211": 1,
+        "312132": 1
+      }
+    },
+    {
+      "arm": "uud",
+      "true_matching_at_reader_index": 14,
+      "surviving_matching_indices": [
+        14
+      ],
+      "local_six_click_histogram": {
+        "123132": 2,
+        "123213": 1,
+        "132123": 1,
+        "133122": 1,
+        "211323": 1,
+        "213123": 1,
+        "231213": 1,
+        "233121": 1,
+        "322311": 1,
+        "331212": 1
+      }
+    },
+    {
+      "arm": "uud",
+      "true_matching_at_reader_index": 13,
+      "surviving_matching_indices": [
+        13
+      ],
+      "local_six_click_histogram": {
+        "121323": 1,
+        "122313": 2,
+        "131223": 1,
+        "212331": 1,
+        "213321": 1,
+        "232113": 1,
+        "321132": 1,
+        "321321": 1,
+        "331122": 1,
+        "332112": 1
+      }
+    },
+    {
+      "arm": "uud",
+      "true_matching_at_reader_index": 12,
+      "surviving_matching_indices": [
+        12
+      ],
+      "local_six_click_histogram": {
+        "123312": 1,
+        "212133": 1,
+        "231123": 1,
+        "231321": 1,
+        "312132": 1,
+        "312231": 1,
+        "321132": 1,
+        "321312": 1,
+        "323121": 1,
+        "323211": 1,
+        "332121": 1
+      }
+    },
+    {
+      "arm": "uud",
+      "true_matching_at_reader_index": 7,
+      "surviving_matching_indices": [
+        7
+      ],
+      "local_six_click_histogram": {
+        "113322": 1,
+        "131223": 1,
+        "131322": 1,
+        "132213": 1,
+        "211332": 2,
+        "221133": 2,
+        "311232": 1,
+        "312123": 1,
+        "332211": 1
+      }
+    },
+    {
+      "arm": "uud",
+      "true_matching_at_reader_index": 8,
+      "surviving_matching_indices": [
+        8
+      ],
+      "local_six_click_histogram": {
+        "113223": 1,
+        "132312": 1,
+        "221133": 1,
+        "231321": 1,
+        "232131": 1,
+        "233112": 1,
+        "312132": 1,
+        "323211": 1,
+        "331221": 1,
+        "332112": 2
+      }
+    },
+    {
+      "arm": "uud",
+      "true_matching_at_reader_index": 6,
+      "surviving_matching_indices": [
+        6
+      ],
+      "local_six_click_histogram": {
+        "121323": 1,
+        "121332": 1,
+        "213312": 1,
+        "221331": 1,
+        "223113": 1,
+        "312231": 1,
+        "313212": 1,
+        "321132": 1,
+        "321213": 1,
+        "332112": 1,
+        "332121": 1
+      }
+    },
+    {
+      "arm": "udd",
+      "true_matching_at_reader_index": 12,
+      "surviving_matching_indices": [
+        12
+      ],
+      "local_six_click_histogram": {
+        "113232": 1,
+        "123123": 1,
+        "131322": 1,
+        "213231": 1,
+        "232311": 2,
+        "312312": 1,
+        "313212": 2,
+        "323211": 1,
+        "331122": 1
+      }
+    },
+    {
+      "arm": "udd",
+      "true_matching_at_reader_index": 13,
+      "surviving_matching_indices": [
+        13
+      ],
+      "local_six_click_histogram": {
+        "122133": 1,
+        "123312": 1,
+        "131223": 1,
+        "213213": 3,
+        "312312": 2,
+        "321132": 1,
+        "322131": 1,
+        "323121": 1
+      }
+    },
+    {
+      "arm": "udd",
+      "true_matching_at_reader_index": 14,
+      "surviving_matching_indices": [
+        14
+      ],
+      "local_six_click_histogram": {
+        "113232": 1,
+        "123132": 1,
+        "132123": 1,
+        "221331": 1,
+        "223113": 1,
+        "223131": 1,
+        "231321": 1,
+        "233121": 1,
+        "313221": 1,
+        "322131": 1,
+        "331221": 1
+      }
+    },
+    {
+      "arm": "udd",
+      "true_matching_at_reader_index": 5,
+      "surviving_matching_indices": [
+        5
+      ],
+      "local_six_click_histogram": {
+        "112323": 1,
+        "113322": 1,
+        "213132": 1,
+        "223131": 1,
+        "231132": 1,
+        "312132": 1,
+        "312312": 1,
+        "321321": 1,
+        "331122": 1,
+        "331212": 1,
+        "332121": 1
+      }
+    },
+    {
+      "arm": "udd",
+      "true_matching_at_reader_index": 8,
+      "surviving_matching_indices": [
+        8
+      ],
+      "local_six_click_histogram": {
+        "112332": 1,
+        "113322": 1,
+        "121323": 1,
+        "123321": 1,
+        "131232": 1,
+        "132231": 1,
+        "132312": 1,
+        "212133": 1,
+        "231132": 1,
+        "331122": 1,
+        "332112": 1
+      }
+    },
+    {
+      "arm": "udd",
+      "true_matching_at_reader_index": 11,
+      "surviving_matching_indices": [
+        11
+      ],
+      "local_six_click_histogram": {
+        "112323": 1,
+        "112332": 1,
+        "122133": 1,
+        "221313": 1,
+        "231231": 1,
+        "232311": 1,
+        "311322": 2,
+        "312312": 1,
+        "313122": 1,
+        "332121": 1
+      }
+    },
+    {
+      "arm": "udd",
+      "true_matching_at_reader_index": 2,
+      "surviving_matching_indices": [
+        2
+      ],
+      "local_six_click_histogram": {
+        "123132": 1,
+        "132213": 1,
+        "132231": 1,
+        "132321": 1,
+        "212133": 2,
+        "311232": 1,
+        "312123": 1,
+        "313212": 1,
+        "321312": 1,
+        "322311": 1
+      }
+    },
+    {
+      "arm": "udd",
+      "true_matching_at_reader_index": 7,
+      "surviving_matching_indices": [
+        7
+      ],
+      "local_six_click_histogram": {
+        "112323": 1,
+        "121233": 1,
+        "122331": 1,
+        "123312": 1,
+        "212331": 1,
+        "213132": 1,
+        "213321": 1,
+        "221313": 1,
+        "231312": 1,
+        "311223": 1,
+        "322113": 1
+      }
+    },
+    {
+      "arm": "udd",
+      "true_matching_at_reader_index": 10,
+      "surviving_matching_indices": [
+        10
+      ],
+      "local_six_click_histogram": {
+        "112323": 1,
+        "121332": 2,
+        "122133": 1,
+        "123321": 1,
+        "213312": 1,
+        "231132": 1,
+        "311223": 1,
+        "312213": 1,
+        "322113": 1,
+        "332211": 1
+      }
+    },
+    {
+      "arm": "udd",
+      "true_matching_at_reader_index": 1,
+      "surviving_matching_indices": [
+        1
+      ],
+      "local_six_click_histogram": {
+        "131223": 1,
+        "131322": 1,
+        "132312": 1,
+        "133221": 1,
+        "311322": 1,
+        "321123": 2,
+        "321231": 1,
+        "323112": 2,
+        "323211": 1
+      }
+    },
+    {
+      "arm": "udd",
+      "true_matching_at_reader_index": 4,
+      "surviving_matching_indices": [
+        4
+      ],
+      "local_six_click_histogram": {
+        "112233": 1,
+        "113223": 1,
+        "122331": 1,
+        "132123": 1,
+        "213123": 1,
+        "213231": 1,
+        "213321": 1,
+        "231123": 1,
+        "321231": 1,
+        "322311": 1,
+        "332112": 1
+      }
+    },
+    {
+      "arm": "udd",
+      "true_matching_at_reader_index": 9,
+      "surviving_matching_indices": [
+        9
+      ],
+      "local_six_click_histogram": {
+        "112233": 1,
+        "123132": 1,
+        "132321": 1,
+        "212133": 1,
+        "213132": 1,
+        "221133": 1,
+        "223113": 1,
+        "231132": 1,
+        "312312": 1,
+        "313122": 1,
+        "313221": 1
+      }
+    },
+    {
+      "arm": "udd",
+      "true_matching_at_reader_index": 0,
+      "surviving_matching_indices": [
+        0
+      ],
+      "local_six_click_histogram": {
+        "121323": 1,
+        "121332": 1,
+        "132312": 1,
+        "211332": 1,
+        "212313": 1,
+        "213123": 1,
+        "213231": 1,
+        "233121": 1,
+        "312132": 1,
+        "312312": 1,
+        "322131": 1
+      }
+    },
+    {
+      "arm": "udd",
+      "true_matching_at_reader_index": 3,
+      "surviving_matching_indices": [
+        3
+      ],
+      "local_six_click_histogram": {
+        "123312": 1,
+        "123321": 1,
+        "132231": 1,
+        "211332": 1,
+        "213231": 1,
+        "223113": 1,
+        "233112": 1,
+        "311223": 1,
+        "312312": 1,
+        "312321": 1,
+        "332112": 1
+      }
+    },
+    {
+      "arm": "udd",
+      "true_matching_at_reader_index": 6,
+      "surviving_matching_indices": [
+        6
+      ],
+      "local_six_click_histogram": {
+        "123321": 1,
+        "132231": 1,
+        "213312": 2,
+        "221313": 1,
+        "221331": 1,
+        "232113": 2,
+        "312123": 1,
+        "313212": 1,
+        "332121": 1
+      }
+    }
+  ]
+}

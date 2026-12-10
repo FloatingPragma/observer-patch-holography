@@ -1,5 +1,9 @@
 # Reciprocal Seam OpenWave research
 
+A clocked signal now gives a finite optical distance on the 27 marked ports of a complete sphere. Two separately prepared signals agree at all 729 directed first arrivals. A Level 202 charge sees an incident pulse, while the remote calorimeter attributes the apparent excess to interference. A laboratory electron scattering comparison shows which energy and momentum measurements can determine a rest mass. [Optical distance](row_21/optical_distance/README.md) · [Native calorimetry](row_02/radiation_balance/README.md) · [Laboratory reference](row_02/compton_reference/README.md)
+
+The [row programme](ROW_PROGRAM.md) and [independent assessment](AUDIT_20261210.md#which-of-the-mass-clock-and-colour-premises-do-these-comparisons-close) track the matter, clock and colour comparisons. The Level 1 radar calibration measures how well an active transponder can be located, the historical guide has a held velocity measurement, and repeated colour measurements recover a hidden pairing on a supplied source.
+
 Two freely moving neutral vacancies bind through adjacent load disagreements, and their material gradient vanishes at the two tested exterior separations. A charged scattering contact on the weighed chamber produces apparent delays of opposite signs at two frequencies. In the separate spherical-dust construction an ordinary clock and a shell count predict a held proper area at fixed volume. The research grades for native OW-26 and OW-27 stay Open. [Measurements, controls and filing assessment](gravity_submissions/ELIGIBILITY_2026-12-09.md)
 
 The December 9 gravity experiments weigh a tagged source from charge counts and predict held clock readings from a signed electric shift. The released-probe and light comparisons specify which same-source geometry hypotheses remain open. [Read the row 26 and 27 audit](gravity_submissions/README.md)

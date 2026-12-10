@@ -19,7 +19,7 @@ for trial in trials:
             bound = (2 + 2 * abs(cosine)) / 2000
             if all(abs(a + c - 2 * cosine * b) <= bound for a, b, c in zip(y, y[1:], y[2:])):
                 possible.append(m)
-        if trial["label"] == "constant":
+        if trial["label"] in ("constant", "zero second sample"):
             assert possible == [trial["acquisition_control"]["intervals"][0]]
         elif trial["label"] == "blank":
             assert possible == list(range(1, 9))

@@ -1,5 +1,7 @@
 # Row 12 · Fractional winding on the Level 202 slice
 
+Two- and three-owner antisymmetric comparisons can realize the exterior components of a trace-balanced set on a supplied selector. Two common local colour settings can certify the fully alternating three-colour preparation. The separated measurements on mixed weak and colour stocks also admit an orthogonal preparation, distinguished by two exchange-parity readings. A law-selected chiral species census and the population of those components are open. [Observer comparison](../row_13/grouping_records/EXTERIOR.md)
+
 [Archived draft](submission_preparation/PR_DRAFT.md) · [Filing audit and HOLD](submission_preparation/CHECKLIST.md) · [Current scientific audit](FULL_CREDIT_AUDIT.md) · [Unified character check](unified_character_check/README.md) · [Independent audit of that check](../../../../../openwave/12/AUDIT.md)
 
 **In the radius-7,904 native slice, 21 initially neutral homes received a stock carrying $+e/3$ across gateways chosen by the local booking rule.** Enclosing observers measured a gain of one-third turn at every one of those homes in the registered exchange cohort. On a separate balanced preparation, two owners retained opposite fractional turns and a traceable connection as the flux spread. [Neutral-reference contours](neutral-reference-cuts.json) · [Observer path certificates](observer-path-certificates.json)

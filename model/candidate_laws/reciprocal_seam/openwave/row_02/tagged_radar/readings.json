@@ -1,0 +1,640 @@
+{
+  "scope": "Fixed-mount optical calibration. Gate pointers are supplied from each preparation and remain fixed between interventions; only the field evolves during the three challenges.",
+  "release": "20261203-electric-seams-v1",
+  "level": 1,
+  "seed": 2026120113,
+  "electric_shot": 0,
+  "release_manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "source": {
+    "birth": {
+      "owners": [
+        25,
+        66
+      ],
+      "slots": [
+        0,
+        2
+      ],
+      "rank": 8,
+      "joint_words": [
+        18,
+        24
+      ],
+      "outward_changes": [
+        0,
+        0
+      ]
+    },
+    "later_quiet_contact": {
+      "owners": [
+        25,
+        1
+      ],
+      "slots": [
+        2,
+        0
+      ],
+      "rank": 9,
+      "joint_words": [
+        9,
+        6
+      ],
+      "outward_changes": [
+        0,
+        0
+      ]
+    },
+    "prebirth": [
+      [
+        2,
+        -3
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "heralded": [
+      [
+        1,
+        -3
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "settled": [
+      [
+        1,
+        -3
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  "displaced_gate_pointers": [
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      -3
+    ]
+  ],
+  "control_transfer_thirds": 3,
+  "threshold": 0.001,
+  "max_leg": 30,
+  "challenge_separation": 64,
+  "stations": {
+    "0": {
+      "retained": [
+        {
+          "launch": 0,
+          "launch_sign": 1,
+          "accepted_at": {
+            "owner": 25,
+            "clock": 1,
+            "sign": 1
+          },
+          "received_at_home": 2,
+          "elapsed": 2,
+          "signed_echo": -0.009578544
+        },
+        {
+          "launch": 64,
+          "launch_sign": -1,
+          "accepted_at": {
+            "owner": 25,
+            "clock": 65,
+            "sign": -1
+          },
+          "received_at_home": 66,
+          "elapsed": 2,
+          "signed_echo": 0.009578544
+        },
+        {
+          "launch": 128,
+          "launch_sign": 1,
+          "accepted_at": {
+            "owner": 25,
+            "clock": 129,
+            "sign": 1
+          },
+          "received_at_home": 130,
+          "elapsed": 2,
+          "signed_echo": -0.009578544
+        }
+      ],
+      "displaced": [
+        {
+          "launch": 0,
+          "launch_sign": 1,
+          "accepted_at": {
+            "owner": 25,
+            "clock": 1,
+            "sign": 1
+          },
+          "received_at_home": 2,
+          "elapsed": 2,
+          "signed_echo": -0.009578544
+        },
+        {
+          "launch": 64,
+          "launch_sign": -1,
+          "accepted_at": {
+            "owner": 66,
+            "clock": 65,
+            "sign": 1
+          },
+          "received_at_home": 66,
+          "elapsed": 2,
+          "signed_echo": 0.022988506
+        },
+        {
+          "launch": 128,
+          "launch_sign": 1,
+          "accepted_at": {
+            "owner": 66,
+            "clock": 129,
+            "sign": -1
+          },
+          "received_at_home": 130,
+          "elapsed": 2,
+          "signed_echo": -0.022988506
+        }
+      ],
+      "withheld_birth": [
+        {
+          "launch": 0,
+          "launch_sign": 1,
+          "accepted_at": null,
+          "received_at_home": null,
+          "elapsed": null,
+          "signed_echo": null
+        },
+        {
+          "launch": 64,
+          "launch_sign": -1,
+          "accepted_at": null,
+          "received_at_home": null,
+          "elapsed": null,
+          "signed_echo": null
+        },
+        {
+          "launch": 128,
+          "launch_sign": 1,
+          "accepted_at": null,
+          "received_at_home": null,
+          "elapsed": null,
+          "signed_echo": null
+        }
+      ]
+    },
+    "40": {
+      "retained": [
+        {
+          "launch": 0,
+          "launch_sign": 1,
+          "accepted_at": {
+            "owner": 25,
+            "clock": 2,
+            "sign": -1
+          },
+          "received_at_home": 6,
+          "elapsed": 6,
+          "signed_echo": -0.002026838
+        },
+        {
+          "launch": 64,
+          "launch_sign": -1,
+          "accepted_at": {
+            "owner": 25,
+            "clock": 66,
+            "sign": 1
+          },
+          "received_at_home": 70,
+          "elapsed": 6,
+          "signed_echo": 0.002026838
+        },
+        {
+          "launch": 128,
+          "launch_sign": 1,
+          "accepted_at": {
+            "owner": 25,
+            "clock": 130,
+            "sign": -1
+          },
+          "received_at_home": 134,
+          "elapsed": 6,
+          "signed_echo": -0.002026838
+        }
+      ],
+      "displaced": [
+        {
+          "launch": 0,
+          "launch_sign": 1,
+          "accepted_at": {
+            "owner": 25,
+            "clock": 2,
+            "sign": -1
+          },
+          "received_at_home": 6,
+          "elapsed": 6,
+          "signed_echo": -0.002026838
+        },
+        {
+          "launch": 64,
+          "launch_sign": -1,
+          "accepted_at": {
+            "owner": 66,
+            "clock": 66,
+            "sign": -1
+          },
+          "received_at_home": 68,
+          "elapsed": 4,
+          "signed_echo": -0.020915033
+        },
+        {
+          "launch": 128,
+          "launch_sign": 1,
+          "accepted_at": {
+            "owner": 66,
+            "clock": 130,
+            "sign": 1
+          },
+          "received_at_home": 132,
+          "elapsed": 4,
+          "signed_echo": 0.020915033
+        }
+      ],
+      "withheld_birth": [
+        {
+          "launch": 0,
+          "launch_sign": 1,
+          "accepted_at": null,
+          "received_at_home": null,
+          "elapsed": null,
+          "signed_echo": null
+        },
+        {
+          "launch": 64,
+          "launch_sign": -1,
+          "accepted_at": null,
+          "received_at_home": null,
+          "elapsed": null,
+          "signed_echo": null
+        },
+        {
+          "launch": 128,
+          "launch_sign": 1,
+          "accepted_at": null,
+          "received_at_home": null,
+          "elapsed": null,
+          "signed_echo": null
+        }
+      ]
+    }
+  },
+  "survey": {
+    "addresses_with_a_nonbridge_port": 76,
+    "exact_aliases_of_25": [
+      11,
+      13,
+      25,
+      36,
+      70
+    ],
+    "aliases_within_one_tick_each": [
+      1,
+      2,
+      6,
+      7,
+      9,
+      10,
+      11,
+      13,
+      20,
+      21,
+      24,
+      25,
+      31,
+      33,
+      35,
+      36,
+      69,
+      70,
+      71
+    ],
+    "receiver_0_and_40_ticks": {
+      "0": [
+        0,
+        9
+      ],
+      "1": [
+        2,
+        7
+      ],
+      "2": [
+        2,
+        7
+      ],
+      "3": [
+        0,
+        8
+      ],
+      "4": [
+        0,
+        8
+      ],
+      "5": [
+        3,
+        8
+      ],
+      "6": [
+        3,
+        7
+      ],
+      "7": [
+        2,
+        7
+      ],
+      "8": [
+        1,
+        8
+      ],
+      "9": [
+        3,
+        7
+      ],
+      "10": [
+        1,
+        6
+      ],
+      "11": [
+        2,
+        6
+      ],
+      "13": [
+        2,
+        6
+      ],
+      "14": [
+        1,
+        10
+      ],
+      "15": [
+        1,
+        8
+      ],
+      "17": [
+        1,
+        10
+      ],
+      "18": [
+        0,
+        7
+      ],
+      "20": [
+        3,
+        7
+      ],
+      "21": [
+        3,
+        5
+      ],
+      "22": [
+        4,
+        3
+      ],
+      "23": [
+        3,
+        4
+      ],
+      "24": [
+        1,
+        7
+      ],
+      "25": [
+        2,
+        6
+      ],
+      "26": [
+        4,
+        2
+      ],
+      "27": [
+        2,
+        4
+      ],
+      "28": [
+        0,
+        7
+      ],
+      "29": [
+        2,
+        8
+      ],
+      "30": [
+        2,
+        4
+      ],
+      "31": [
+        1,
+        6
+      ],
+      "32": [
+        2,
+        10
+      ],
+      "33": [
+        2,
+        5
+      ],
+      "34": [
+        3,
+        4
+      ],
+      "35": [
+        3,
+        5
+      ],
+      "36": [
+        2,
+        6
+      ],
+      "37": [
+        4,
+        6
+      ],
+      "38": [
+        4,
+        3
+      ],
+      "39": [
+        4,
+        5
+      ],
+      "40": [
+        9,
+        0
+      ],
+      "41": [
+        6,
+        3
+      ],
+      "42": [
+        4,
+        2
+      ],
+      "43": [
+        5,
+        2
+      ],
+      "44": [
+        4,
+        1
+      ],
+      "46": [
+        2,
+        3
+      ],
+      "47": [
+        4,
+        2
+      ],
+      "48": [
+        4,
+        1
+      ],
+      "49": [
+        2,
+        4
+      ],
+      "50": [
+        4,
+        3
+      ],
+      "51": [
+        4,
+        3
+      ],
+      "52": [
+        7,
+        1
+      ],
+      "53": [
+        4,
+        4
+      ],
+      "54": [
+        4,
+        2
+      ],
+      "55": [
+        6,
+        2
+      ],
+      "56": [
+        7,
+        0
+      ],
+      "57": [
+        4,
+        3
+      ],
+      "58": [
+        6,
+        1
+      ],
+      "59": [
+        5,
+        2
+      ],
+      "60": [
+        4,
+        2
+      ],
+      "61": [
+        3,
+        4
+      ],
+      "62": [
+        3,
+        4
+      ],
+      "63": [
+        3,
+        4
+      ],
+      "64": [
+        3,
+        2
+      ],
+      "65": [
+        3,
+        3
+      ],
+      "66": [
+        2,
+        4
+      ],
+      "67": [
+        3,
+        3
+      ],
+      "68": [
+        3,
+        4
+      ],
+      "69": [
+        2,
+        5
+      ],
+      "70": [
+        2,
+        6
+      ],
+      "71": [
+        2,
+        5
+      ],
+      "72": [
+        5,
+        3
+      ],
+      "73": [
+        4,
+        4
+      ],
+      "74": [
+        3,
+        3
+      ],
+      "75": [
+        4,
+        4
+      ],
+      "76": [
+        7,
+        3
+      ],
+      "77": [
+        5,
+        4
+      ],
+      "78": [
+        3,
+        4
+      ],
+      "79": [
+        5,
+        4
+      ]
+    }
+  }
+}

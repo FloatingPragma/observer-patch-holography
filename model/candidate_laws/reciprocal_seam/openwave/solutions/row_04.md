@@ -1,5 +1,7 @@
 # Row 04 · Particle stability (Derrick escape)
 
+A native Level 1 birth and subsequent quiet service supply the stationary input for a tag-conditioned radar. With the pointers held fixed, the radar distinguishes its active transponder from a booked displacement. This calibrates localization on a specified set of fixed placements. [Observer comparison](../row_02/tagged_radar/README.md)
+
 **Well-posed on observer records.** Official requirement ([OW-04](../../../../evaluation/openwave_criteria.json)):
 "Release the prepared excitation and measure its persistence in free evolution at a stated scope, with the decisive
 preparation or law choice fixed independently of the persistence target." [All rows](README.md)

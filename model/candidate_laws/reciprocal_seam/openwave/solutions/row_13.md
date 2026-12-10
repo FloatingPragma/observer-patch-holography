@@ -1,5 +1,7 @@
 # Row 13 · Baryons: bound state (p, n)
 
+Two receivers can identify the three pairs in a repeatable hidden singlet preparation with probability 99.318% from eleven independent copies. Colour-specific binding and spontaneous formation are open. [Observer comparison](../row_13/grouping_records/README.md)
+
 **Well-posed on observer records.** Official requirement ([OW-13](../../../../evaluation/openwave_criteria.json)):
 "Recover a persistent bound composite whose three constituents are identified as quarks." [All rows](README.md)
 
