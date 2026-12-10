@@ -1,0 +1,90 @@
+{
+  "title": "Frame populations of one cell after the registered feedback processes (row 03, link 10)",
+  "written": "2026-12-10, before any population of this test was computed. No time-stamped log confirms the order; it rests on this note.",
+  "repository_head_when_written": "caa608df9db5a285596139cf9a6db2893d3e6157",
+  "law": "Reciprocal Seam, model/candidate_laws/reciprocal_seam/SPEC.md (sha256 2ad70fc0230d88d299fde295ea3cdc0b0e8025b3179d5d76ab1ac978c8ab0551)",
+  "question": "Does a feedback process that the specification registers leave, on the port positions of one load in one twelve-port cell (the degrees of freedom whose level differences are the owner's click lines), a stationary or post-process population of the four port-zero frames that is non-uniform, and do its log ratios read the level differences with one positive constant on three independent gaps?",
+  "observers": {
+    "O": "The cell owner. Clock: its own hand, booked exposure in pulses of pi/6 (SPEC item 4 and item 5). Reads the sharp port-zero click. Runs each process word as an ordered sequence of completed receipts (read, instruction, pulse). No global time enters: a word has an order and a booked dwell of O, nothing else.",
+    "W": "The count observer. Reads the population of each port-zero frame as the exact probability of the outcome 'frame k' of a four-outcome frame detector on the reference that the word leaves. W books no exposure and takes no clock input. The settings of W's detector are the frames, the normalized components of the port-zero load in the levels of the registered one-cell generator (the reader (c) of cell_resonance)."
+  },
+  "cell": {
+    "generator": "chamber(CELL_SEAMS) of openwave/row_02/energy_exchange/tag_phase.py on model/executable_model/carrier.py, kappa = 8 from model/experiments/joined_seam/replay.py: the registered one-load generator of cell_resonance",
+    "frames": "f_k = P_k e_0 / sqrt(w_k), k = 0..3, with P_k the projector of level k computed exactly by Lagrange projectors in Q(sqrt 5)",
+    "lines": "exact level differences E_l - E_k, the six click lines of O (cell_resonance: O's fitted lines lie within 8e-15 of them)",
+    "independent_gaps": ["E_1 - E_0 = (5 - sqrt 5)/2, the registered clock line", "E_2 - E_1 = (1 + sqrt 5)/2", "E_3 - E_2 = (sqrt 5 - 1)/2"]
+  },
+  "registered_feedback_processes_found": [
+    {"id": "F1", "name": "renewal of an observer record", "source": "SPEC 'Renewal of an observer record'; engine.py",
+     "reads": "home catalogue and the neighbours' catalogues at version r - 1", "writes_conditionally": "appends each novel origin; seals at the first empty comparison",
+     "acts_on": "the classical origin catalogue of each owner (commutative labels)",
+     "on_the_hand": "nothing by the law (CLOCKS.md: the exposure of the journal readout is unspecified). The three supplied hand programs of clocks/audit.py couple 0, 1 pulse per commit or 1 pulse per new remote reading to it."},
+    {"id": "F2", "name": "primary repair, strict write and quiet branch", "source": "SPEC item 2; Run::process of coupled/coupled_run.cpp",
+     "reads": "mutual enrollment and the coarse guard 'absolute contrast is two' on the sharp home loads of two owners", "writes_conditionally": "strict: (2,0) or (0,2) to (1,1) with collar and flux; quiet: restores the staged stock; abstention: no material measurement",
+     "acts_on": "sharp home loads, the weak stocks of a formed pair, the collar of the work seam and the seam flux",
+     "on_the_hand": "an owner with one load meets the guard with contrast 1, 0 or -1 for peer loads 0, 1, 2: quiet for every peer. To be checked exactly, together with the 30 internal seams on the 12 one-load words."},
+    {"id": "F3", "name": "booked terminal measurement", "source": "SPEC item 3; Run::probe, terminal_grant and acquire of coupled/coupled_run.cpp",
+     "reads": "enrollment bits, ballots, formed status and custody", "writes_conditionally": "a grant or a refusal code; on a grant the chart, trial and analyzer, the return over the same gateway and the pointers",
+     "acts_on": "the five-level code of the admitted stock, its gateway and held reference; link sectors stay unread",
+     "on_the_hand": "books the exposure 12 length(chart) + ticks(trial) + 12 pulses (outbound), a function of records that do not depend on the hand. Kernel comment: 'No detector reads feed into another source's grant or pointer.'"},
+    {"id": "F4", "name": "clock service", "source": "SPEC item 5; hand block of Run::probe",
+     "reads": "the sharp port-zero click of a fresh cosine or sine preparation after the booked exposure", "writes_conditionally": "nothing: the click is stored and no instruction depends on it",
+     "acts_on": "the two port-zero modes of the hand, on a matched held preparation",
+     "on_the_hand": "booked exposure, then a sharp read without feedback"},
+    {"id": "F5", "name": "electric seam write and face step", "source": "SPEC 'Electric seams'",
+     "reads": "none of its own: the flux shift rides in the strict write of F2; the face step is reversible", "writes_conditionally": "as F2", "acts_on": "seam flux and face values", "on_the_hand": "nothing"},
+    {"id": "F6", "name": "reader apparatus of a strict pair and its continuing record program", "source": "SPEC declared construction c1 and c6; CLOCKS.md 'One tick per committed record'",
+     "reads": "the X read of the pair reader", "writes_conditionally": "X = +1 selects HOLD, X = -1 selects one further ADVANCE; pointer copy and reset",
+     "acts_on": "the two-state code of a strict pair, its program memory and record register, with the fixed faithful reference (3/4) P + (1/4)(I - P)",
+     "on_the_hand": "nothing. Its reference is fixed by declaration, so it is a supplied reference for the pair and not a population that a process leaves."}
+  ],
+  "preparations": {
+    "A": "one load at port zero (cell_resonance)",
+    "B": "fresh cosine clock preparation (uniform + bright slow mode)/sqrt 2 (SPEC item 5)",
+    "C": "fresh sine clock preparation (uniform + i bright slow mode)/sqrt 2 (SPEC item 5)",
+    "D": "one load at a uniformly drawn port, the native unital preparation of cell_resonance"
+  },
+  "process_words": {
+    "tier_1_registered_processes_as_registered": {
+      "T1a_primary_repair": "F2 on every enrolled gateway of a one-load owner against peer loads 0, 1, 2 and on the 30 internal seams for the 12 one-load words. The guard is evaluated exactly on integers. Populations judged: post-process from A, B, C, D.",
+      "T1b_journal_with_hand_program": "F1 with each supplied hand program: n pulses of unread exposure, n in {0, 1, 3, 12, 79, 182} (first repair of observer 5: 0, 1, 3; its whole journal with seal: 0, 12, 79; its terminal exposure: 182). Populations judged: post-process from A, B, C, D.",
+      "T1c_booked_clock_service": "F3 and F4: booked exposure of n pulses, then the sharp port-zero read that no instruction uses, for each of the 33 outbound exposures of release 20261201-versioned-v3 (clocks/results.json). Populations judged: post-process after one pass from A, B, C, D, and the stationary population of the repeated word from A, B, C."
+    },
+    "tier_2_composition_declared_by_this_test": {
+      "T2_read_conditioned_hand_programs": "One round: the sharp port-zero read of F4; after a click O books a pulses, after no click b pulses (park for 0), for all 16 pairs (a, b) with a, b in {0, 1, 2, 3}. The operations are registered (read, park, booked pulse of pi/6) and the instruction rule is that of F6 (a read selects HOLD or ADVANCE). The composition on the hand is declared by this test: the released kernel runs no instruction that depends on the click. Programs with a = b are the unread service again. Populations judged: the stationary population (Cesaro limit of the repeated round) from A, B, C.",
+      "why": "The solution of row 03 and cell_resonance name 'a process with feedback on the modes of the hand' as the source that a reference needs. Tier 2 is the least composition of registered operations that feeds a read of the hand back to the hand. No eigenvector, level or population enters a program."
+    }
+  },
+  "reader": {
+    "populations": "p_k = <f_k| rho |f_k> for the four frames, exact probabilities, no counts drawn, no clock input",
+    "log_ratios": "ln(p_k / p_l) for the six pairs k < l",
+    "constants": "beta_kl = ln(p_k / p_l) / (E_l - E_k)"
+  },
+  "criteria": {
+    "numerical_zero": "1e-40 at 80 significant digits (mpmath); a singular value below 1e-50 counts as zero when the stationary space is found",
+    "N_no_reference": "all six |ln(p_k / p_l)| are at most 1e-40",
+    "P_one_positive_constant": "every p_k exceeds 1e-40; beta fixed on the clock line E_1 - E_0 is positive; each of the two held-out gaps, E_2 - E_1 and E_3 - E_2, gives a beta within 1 percent of the fixed one (relative). Then the three sum lines follow and are reported.",
+    "X_reference_without_one_constant": "any other case: a frame is empty, the fixed beta is not positive, or a held-out beta deviates by more than 1 percent. A common negative constant within 1 percent is reported under X as 'one negative constant'.",
+    "tolerance_justification": "Every population is an exact probability, so no counting allowance enters and a reference of Gibbs form agrees to the numerical zero. One percent is the scale of the line comparison of cell_resonance (held-out criterion 0.01 on lines of 0.618 to 3.618, 0.3 to 1.6 percent) and admits a reference that is Gibbs up to corrections of that size. The planted curved reference of control 3 deviates by 5.8 and 10.2 percent on the two held-out gaps by arithmetic on its declared form, so the tolerance resolves it.",
+    "second_method": "float64 in the full twelve-port basis (SciPy expm, 144-dimensional superoperator), sharing no reduction with the first method; every judged population has to agree within 1e-9"
+  },
+  "verdict_rules": {
+    "positive_for_link_10": "a tier 1 word with class P from a registered preparation, with control 4 passed. Only this outcome is a record of the law's own registered process.",
+    "positive_on_tier_2_only": "reported as a result on a composition that this test declares; it would need the program registered in the specification and is no record of the registered processes.",
+    "counts_against_the_energy_reading": "class X on a stationary population with four occupied frames that a feedback word leaves: W then holds a count reading of the gaps, and it is not one constant times O's lines. Class N on every tier 1 word means the registered processes leave W no count reading of the gaps at all, and the energy reading of link 10 stays without a record.",
+    "not_counted": "a population declared as exp(-beta H), a bath with declared levels, or a process that takes an eigenvector or the spectrum as input. Such a piece appears below as a control only."
+  },
+  "inferences_made_before_the_run": [
+    "Not computed, stated so that the run can contradict them: unread exposures and unread sharp reads are unital, so tier 1 and the programs a = b should leave the uniform population on the four frames as their stationary population (class N).",
+    "A program with a = 0 and b > 0 should stop at the port-zero load, whose frame populations are the frame weights 1/12, 1/4, 5/12, 1/4 that cell_resonance read as -0.795 to +0.827 (class X).",
+    "No inference was made for the programs with a > 0 and a != b."
+  ],
+  "controls": {
+    "1_native_unital_preparation": "D read directly, and D after every tier 1 word: log ratio zero on all six lines (class N). Fails if any |ln ratio| exceeds 1e-40.",
+    "2_planted_gibbs": "rho = exp(-H/2)/Z on the registered generator: beta = 1/2 on all six lines within 1e-40 (class P). A supplied reference, used only to show that the reader resolves a constant.",
+    "3_planted_non_gibbs": "(i) p_k proportional to exp(-(E_k/2)(1 + 0.02 E_k)), the curvature of the planted battery of cell_resonance: has to be class X. (ii) the frame weights 1/12, 1/4, 5/12, 1/4: has to be class X with the six values of cell_resonance.",
+    "4_changed_cell": "Ports 1 and 2 disconnected (the rule of cell_resonance). If a main reading is class P, the same word on the changed cell has to be class P with the same constant on the changed lines within 1 percent, else the main reading is withdrawn. In every case the reader is checked on the changed cell: the planted Gibbs reference of the changed generator reads 1/2 on its four independent gaps, and the tier 2 programs are classified there by the same criteria, the constant fixed on the first gap and the other three held out."
+  },
+  "exactness": "Levels, weights and frames: exact in Q(sqrt 5) (SymPy). Propagators and stationary populations: mpmath at 80 significant digits on the exact invariant subspace spanned by e_0, H e_0, H^2 e_0, H^3 e_0, whose invariance is checked exactly. No sampling and no seed.",
+  "files": ["prereg.json", "frame_reference.py", "frame-reference.json", "test_frame_reference.py", "README.md"]
+}

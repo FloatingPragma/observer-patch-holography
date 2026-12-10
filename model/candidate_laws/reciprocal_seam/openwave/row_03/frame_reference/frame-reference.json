@@ -1,0 +1,4140 @@
+{
+ "prereg": "prereg.json",
+ "prereg_sha256": "271dbd2dbe6adb84a00c3a08d85a1829cb7c9e11757278e8e1f3325c715d2749",
+ "inputs_sha256": {
+  "model/candidate_laws/reciprocal_seam/SPEC.md": "2ad70fc0230d88d299fde295ea3cdc0b0e8025b3179d5d76ab1ac978c8ab0551",
+  "model/candidate_laws/reciprocal_seam/CLOCKS.md": "756349eb0479da0a64df4abc6a228ec37ad2fdc8fb49a42962047e3add9f7f45",
+  "model/candidate_laws/reciprocal_seam/coupled/coupled_run.cpp": "18e3153e4cdb4ee1e436a6807e6e43aa17cc34e5f7e7bee6fe30abab2518ebc1",
+  "model/candidate_laws/reciprocal_seam/clocks/audit.py": "b8a579d5aa700ad7c7639fb02c45898bdef16b7713953f7488fe3752258bdfc4",
+  "model/candidate_laws/reciprocal_seam/clocks/results.json": "dfe422b19d7584295da5d702a5efe0cbe1c1aadc467ef5222c4751c16f75af33",
+  "model/candidate_laws/reciprocal_seam/openwave/row_02/energy_exchange/tag_phase.py": "89b5e6b62b910e416339b78f8205fe696299017194cc5cd99f42adda83fbde46",
+  "model/executable_model/carrier.py": "327fc33189ff6242f7367f625a3f70d97167e79bd4f8a740266d7eb09e237bbd",
+  "model/experiments/joined_seam/replay.py": "d777cf61d5647650e452575ffcd6a68ab5aa636987ebf69145db801bc0566806"
+ },
+ "release_of_the_booked_exposures": "20261201-versioned-v3",
+ "current_reciprocal_seam_release": "20261203-electric-seams-v1 (no run file is read: one cell, exact)",
+ "seed": "none: every reading is an exact probability",
+ "precision": {
+  "significant_digits": 80,
+  "numerical_zero": 1e-40,
+  "zero_singular_value": 1e-50,
+  "held_out_tolerance_relative": 0.01
+ },
+ "units": "booked exposure of O in pulses of pi/6; levels in native units above the common contrast energy",
+ "cells": {
+  "complete_cell": {
+   "common_contrast_energy_per_load": 40,
+   "levels_above_the_common_energy": ["0", "5/2 - sqrt(5)/2", "3", "sqrt(5)/2 + 5/2"],
+   "port_zero_frame_weights": ["1/12", "1/4", "5/12", "1/4"],
+   "independent_gaps": ["5/2 - sqrt(5)/2", "1/2 + sqrt(5)/2", "-1/2 + sqrt(5)/2"],
+   "lines": [
+    {"frames": [0, 1], "line": "5/2 - sqrt(5)/2", "value": 1.381966011250105},
+    {"frames": [0, 2], "line": "3", "value": 3.0},
+    {"frames": [0, 3], "line": "sqrt(5)/2 + 5/2", "value": 3.618033988749895},
+    {"frames": [1, 2], "line": "1/2 + sqrt(5)/2", "value": 1.618033988749895},
+    {"frames": [1, 3], "line": "sqrt(5)", "value": 2.23606797749979},
+    {"frames": [2, 3], "line": "-1/2 + sqrt(5)/2", "value": 0.6180339887498949}
+   ]
+  },
+  "ports_1_and_2_disconnected": {
+   "common_contrast_energy_per_load": 32,
+   "levels_above_the_common_energy": ["0", "2 - sqrt(5)/2", "2", "5/2", "sqrt(5)/2 + 2"],
+   "port_zero_frame_weights": ["1/10", "1/5", "1/10", "2/5", "1/5"],
+   "independent_gaps": ["2 - sqrt(5)/2", "sqrt(5)/2", "1/2", "-1/2 + sqrt(5)/2"],
+   "lines": [
+    {"frames": [0, 1], "line": "2 - sqrt(5)/2", "value": 0.8819660112501051},
+    {"frames": [0, 2], "line": "2", "value": 2.0},
+    {"frames": [0, 3], "line": "5/2", "value": 2.5},
+    {"frames": [0, 4], "line": "sqrt(5)/2 + 2", "value": 3.118033988749895},
+    {"frames": [1, 2], "line": "sqrt(5)/2", "value": 1.118033988749895},
+    {"frames": [1, 3], "line": "1/2 + sqrt(5)/2", "value": 1.618033988749895},
+    {"frames": [1, 4], "line": "sqrt(5)", "value": 2.23606797749979},
+    {"frames": [2, 3], "line": "1/2", "value": 0.5},
+    {"frames": [2, 4], "line": "sqrt(5)/2", "value": 1.118033988749895},
+    {"frames": [3, 4], "line": "-1/2 + sqrt(5)/2", "value": 0.6180339887498949}
+   ]
+  }
+ },
+ "checks": {
+  "invariance_of_the_span_exact": true,
+  "invariance_residual_at_80_digits": {"complete_cell": 1.7394626606330363e-79, "ports_1_and_2_disconnected": 1.9397644215544163e-79},
+  "frame_norm_defect": {"complete_cell": 0.0, "ports_1_and_2_disconnected": 2.1084395886461046e-81},
+  "pulse_against_its_spectral_form_and_unitarity": {"complete_cell": 8.43955219503008e-80, "ports_1_and_2_disconnected": 5.47029266397459e-80},
+  "largest_difference_from_the_registered_click_law_at_the_33_exposures": 1.9984014443252818e-15
+ },
+ "tier_1": {
+  "T1a_primary_repair": {
+   "guard_in_the_registered_kernel": "if((before==2&&other==0)||(other==2&&before==0)){",
+   "one_load_owner_against_peer_load": {"0": "quiet", "1": "quiet", "2": "quiet"},
+   "internal_seam_evaluations_on_the_12_one_load_words": 360,
+   "internal_evaluations_with_contrast_one": 60,
+   "internal_evaluations_with_contrast_two": 0,
+   "load_pairs_on_which_the_guard_fires": [[0, 2], [2, 0]],
+   "strict_writes_on_the_hand": 0,
+   "effect_on_the_hand": "identity: the quiet branch in every state",
+   "post_process": {
+    "A": {
+     "populations": [0.08333333333333333, 0.25, 0.4166666666666667, 0.25],
+     "largest_abs_log_ratio": 1.6094379124341003,
+     "beta_on_each_line": [
+      {"frames": [0, 1], "line": 1.381966011250105, "beta": -0.7949633201719064},
+      {"frames": [0, 2], "line": 3.0, "beta": -0.5364793041447001},
+      {"frames": [0, 3], "line": 3.618033988749895, "beta": -0.3036489684962033},
+      {"frames": [1, 2], "line": 1.618033988749895, "beta": -0.3157075978117483},
+      {"frames": [1, 3], "line": 2.23606797749979, "beta": 0.0},
+      {"frames": [2, 3], "line": 0.6180339887498949, "beta": 0.826533221577739}
+     ],
+     "beta_fixed_on_the_first_gap": -0.7949633201719064,
+     "beta_on_the_held_out_gaps": [-0.3157075978117483, 0.826533221577739],
+     "largest_relative_deviation_of_a_held_out_gap": 2.039712400062692,
+     "class": "X",
+     "reason": "a held-out gap deviates by more than 1 percent"
+    },
+    "B": {
+     "populations": [0.5, 0.5, -2.5613463787493045e-83, -4.5298506787318654e-83],
+     "largest_abs_log_ratio": 1.0542197943230523e-81,
+     "beta_on_each_line": [
+      {"frames": [0, 1], "line": 1.381966011250105, "beta": -7.628406094947453e-82},
+      {"frames": [0, 2], "line": 3.0, "beta": null},
+      {"frames": [0, 3], "line": 3.618033988749895, "beta": null},
+      {"frames": [1, 2], "line": 1.618033988749895, "beta": null},
+      {"frames": [1, 3], "line": 2.23606797749979, "beta": null},
+      {"frames": [2, 3], "line": 0.6180339887498949, "beta": null}
+     ],
+     "class": "X",
+     "reason": "a frame is empty",
+     "empty_frames": [2, 3]
+    },
+    "C": {
+     "populations": [0.5, 0.5, -1.0747715395925521e-83, 6.588873714519077e-83],
+     "largest_abs_log_ratio": 0.0,
+     "beta_on_each_line": [
+      {"frames": [0, 1], "line": 1.381966011250105, "beta": 0.0},
+      {"frames": [0, 2], "line": 3.0, "beta": null},
+      {"frames": [0, 3], "line": 3.618033988749895, "beta": null},
+      {"frames": [1, 2], "line": 1.618033988749895, "beta": null},
+      {"frames": [1, 3], "line": 2.23606797749979, "beta": null},
+      {"frames": [2, 3], "line": 0.6180339887498949, "beta": null}
+     ],
+     "class": "X",
+     "reason": "a frame is empty",
+     "empty_frames": [2, 3]
+    },
+    "D": {
+     "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+     "largest_abs_log_ratio": 0.0,
+     "beta_on_each_line": [
+      {"frames": [0, 1], "line": 1.381966011250105, "beta": 0.0},
+      {"frames": [0, 2], "line": 3.0, "beta": 0.0},
+      {"frames": [0, 3], "line": 3.618033988749895, "beta": 0.0},
+      {"frames": [1, 2], "line": 1.618033988749895, "beta": 0.0},
+      {"frames": [1, 3], "line": 2.23606797749979, "beta": 0.0},
+      {"frames": [2, 3], "line": 0.6180339887498949, "beta": 0.0}
+     ],
+     "class": "N",
+     "reason": "every log ratio is zero"
+    }
+   }
+  },
+  "T1b_journal_with_hand_program": {
+   "pulses": [0, 1, 3, 12, 79, 182],
+   "largest_change_of_a_frame_population": 1.0331353984365913e-79,
+   "classes": {"N": 6, "P": 0, "X": 18},
+   "rows": [
+    {
+     "pulses": 0,
+     "preparation": "A",
+     "populations": [0.08333333333333333, 0.25, 0.4166666666666667, 0.25],
+     "largest_abs_log_ratio": 1.6094379124341003,
+     "beta_fixed_on_the_first_gap": -0.7949633201719064,
+     "beta_on_the_held_out_gaps": [-0.3157075978117483, 0.826533221577739],
+     "largest_relative_deviation_of_a_held_out_gap": 2.039712400062692,
+     "class": "X",
+     "reason": "a held-out gap deviates by more than 1 percent"
+    },
+    {
+     "pulses": 0,
+     "preparation": "B",
+     "populations": [0.5, 0.5, -2.5613463787493045e-83, -4.5298506787318654e-83],
+     "largest_abs_log_ratio": 1.0542197943230523e-81,
+     "class": "X",
+     "reason": "a frame is empty",
+     "empty_frames": [2, 3]
+    },
+    {
+     "pulses": 0,
+     "preparation": "C",
+     "populations": [0.5, 0.5, -1.0747715395925521e-83, 6.588873714519077e-83],
+     "largest_abs_log_ratio": 0.0,
+     "class": "X",
+     "reason": "a frame is empty",
+     "empty_frames": [2, 3]
+    },
+    {
+     "pulses": 0,
+     "preparation": "D",
+     "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+     "largest_abs_log_ratio": 0.0,
+     "class": "N",
+     "reason": "every log ratio is zero"
+    },
+    {
+     "pulses": 1,
+     "preparation": "A",
+     "populations": [0.08333333333333333, 0.25, 0.4166666666666667, 0.25],
+     "largest_abs_log_ratio": 1.6094379124341003,
+     "beta_fixed_on_the_first_gap": -0.7949633201719064,
+     "beta_on_the_held_out_gaps": [-0.3157075978117483, 0.826533221577739],
+     "largest_relative_deviation_of_a_held_out_gap": 2.039712400062692,
+     "class": "X",
+     "reason": "a held-out gap deviates by more than 1 percent"
+    },
+    {
+     "pulses": 1,
+     "preparation": "B",
+     "populations": [0.5, 0.5, -1.9302346844399093e-83, -1.6472184286297693e-82],
+     "largest_abs_log_ratio": 0.0,
+     "class": "X",
+     "reason": "a frame is empty",
+     "empty_frames": [2, 3]
+    },
+    {
+     "pulses": 1,
+     "preparation": "C",
+     "populations": [0.5, 0.5, 1.947485457240146e-83, -1.8943011929242346e-82],
+     "largest_abs_log_ratio": 0.0,
+     "class": "X",
+     "reason": "a frame is empty",
+     "empty_frames": [2, 3]
+    },
+    {
+     "pulses": 1,
+     "preparation": "D",
+     "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+     "largest_abs_log_ratio": 2.1084395886461046e-81,
+     "class": "N",
+     "reason": "every log ratio is zero"
+    },
+    {
+     "pulses": 3,
+     "preparation": "A",
+     "populations": [0.08333333333333333, 0.25, 0.4166666666666667, 0.25],
+     "largest_abs_log_ratio": 1.6094379124341003,
+     "beta_fixed_on_the_first_gap": -0.7949633201719064,
+     "beta_on_the_held_out_gaps": [-0.3157075978117483, 0.826533221577739],
+     "largest_relative_deviation_of_a_held_out_gap": 2.039712400062692,
+     "class": "X",
+     "reason": "a held-out gap deviates by more than 1 percent"
+    },
+    {
+     "pulses": 3,
+     "preparation": "B",
+     "populations": [0.5, 0.5, -9.68928666373004e-83, -1.5648575071982808e-82],
+     "largest_abs_log_ratio": 1.0542197943230523e-81,
+     "class": "X",
+     "reason": "a frame is empty",
+     "empty_frames": [2, 3]
+    },
+    {
+     "pulses": 3,
+     "preparation": "C",
+     "populations": [0.5, 0.5, -2.3225290836767963e-82, -1.07069197860935e-82],
+     "largest_abs_log_ratio": 0.0,
+     "class": "X",
+     "reason": "a frame is empty",
+     "empty_frames": [2, 3]
+    },
+    {
+     "pulses": 3,
+     "preparation": "D",
+     "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+     "largest_abs_log_ratio": 0.0,
+     "class": "N",
+     "reason": "every log ratio is zero"
+    },
+    {
+     "pulses": 12,
+     "preparation": "A",
+     "populations": [0.08333333333333333, 0.25, 0.4166666666666667, 0.25],
+     "largest_abs_log_ratio": 1.6094379124341003,
+     "beta_fixed_on_the_first_gap": -0.7949633201719064,
+     "beta_on_the_held_out_gaps": [-0.3157075978117483, 0.826533221577739],
+     "largest_relative_deviation_of_a_held_out_gap": 2.039712400062692,
+     "class": "X",
+     "reason": "a held-out gap deviates by more than 1 percent"
+    },
+    {
+     "pulses": 12,
+     "preparation": "B",
+     "populations": [0.5, 0.5, 3.1393338975913143e-83, 1.1530529000408385e-82],
+     "largest_abs_log_ratio": 6.325318765938314e-81,
+     "class": "X",
+     "reason": "a frame is empty",
+     "empty_frames": [2, 3]
+    },
+    {
+     "pulses": 12,
+     "preparation": "C",
+     "populations": [0.5, 0.5, -2.0497783995785933e-82, 5.7652645002041924e-83],
+     "largest_abs_log_ratio": 8.433758354584419e-81,
+     "class": "X",
+     "reason": "a frame is empty",
+     "empty_frames": [2, 3]
+    },
+    {
+     "pulses": 12,
+     "preparation": "D",
+     "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+     "largest_abs_log_ratio": 1.2650637531876628e-80,
+     "class": "N",
+     "reason": "every log ratio is zero"
+    },
+    {
+     "pulses": 79,
+     "preparation": "A",
+     "populations": [0.08333333333333333, 0.25, 0.4166666666666667, 0.25],
+     "largest_abs_log_ratio": 1.6094379124341003,
+     "beta_fixed_on_the_first_gap": -0.7949633201719064,
+     "beta_on_the_held_out_gaps": [-0.3157075978117483, 0.826533221577739],
+     "largest_relative_deviation_of_a_held_out_gap": 2.039712400062692,
+     "class": "X",
+     "reason": "a held-out gap deviates by more than 1 percent"
+    },
+    {
+     "pulses": 79,
+     "preparation": "B",
+     "populations": [0.5, 0.5, -1.4832957255164098e-83, -1.07069197860935e-82],
+     "largest_abs_log_ratio": 4.849411053886041e-80,
+     "class": "X",
+     "reason": "a frame is empty",
+     "empty_frames": [2, 3]
+    },
+    {
+     "pulses": 79,
+     "preparation": "C",
+     "populations": [0.5, 0.5, 1.3573920064432298e-82, 1.1530529000408385e-82],
+     "largest_abs_log_ratio": 4.849411053886041e-80,
+     "class": "X",
+     "reason": "a frame is empty",
+     "empty_frames": [2, 3]
+    },
+    {
+     "pulses": 79,
+     "preparation": "D",
+     "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+     "largest_abs_log_ratio": 7.801226477990587e-80,
+     "class": "N",
+     "reason": "every log ratio is zero"
+    },
+    {
+     "pulses": 182,
+     "preparation": "A",
+     "populations": [0.08333333333333333, 0.25, 0.4166666666666667, 0.25],
+     "largest_abs_log_ratio": 1.6094379124341003,
+     "beta_fixed_on_the_first_gap": -0.7949633201719064,
+     "beta_on_the_held_out_gaps": [-0.3157075978117483, 0.826533221577739],
+     "largest_relative_deviation_of_a_held_out_gap": 2.039712400062692,
+     "class": "X",
+     "reason": "a held-out gap deviates by more than 1 percent"
+    },
+    {
+     "pulses": 182,
+     "preparation": "B",
+     "populations": [0.5, 0.5, 7.370183932194707e-83, -9.883310571778616e-83],
+     "largest_abs_log_ratio": 1.2018105655282796e-79,
+     "class": "X",
+     "reason": "a frame is empty",
+     "empty_frames": [2, 3]
+    },
+    {
+     "pulses": 182,
+     "preparation": "C",
+     "populations": [0.5, 0.5, -1.1206495255434287e-82, 8.236092143148846e-83],
+     "largest_abs_log_ratio": 1.1807261696418186e-79,
+     "class": "X",
+     "reason": "a frame is empty",
+     "empty_frames": [2, 3]
+    },
+    {
+     "pulses": 182,
+     "preparation": "D",
+     "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+     "largest_abs_log_ratio": 1.9186800256679552e-79,
+     "class": "N",
+     "reason": "every log ratio is zero"
+    }
+   ]
+  },
+  "T1c_booked_clock_service": {
+   "exposures_in_pulses": [13, 14, 23, 24, 25, 26, 35, 37, 38, 47, 49, 50, 59, 60, 61, 62, 71, 72, 73, 74, 83, 84, 85, 86, 95, 96, 97, 98, 107, 108, 109, 110, 119],
+   "one_pass": {
+    "classes": {"N": 33, "P": 0, "X": 99},
+    "classes_by_preparation": {
+     "A": {"N": 0, "P": 0, "X": 33},
+     "B": {"N": 0, "P": 0, "X": 33},
+     "C": {"N": 0, "P": 0, "X": 33},
+     "D": {"N": 33, "P": 0, "X": 0}
+    },
+    "relative_deviation_of_a_held_out_gap_smallest_and_largest": {
+     "A": [1.000962472526214, 22.81463791507451],
+     "B": [2.782675731058724, 6.943764788376366],
+     "C": [2.7350365747132255, 6.924933214231739]
+    },
+    "rows": [
+     {
+      "pulses": 13,
+      "preparation": "A",
+      "populations": [0.09011245716423291, 0.3197265517964935, 0.24389548988843646, 0.3462655011508371],
+      "largest_abs_log_ratio": 1.3461474107943243,
+      "beta_fixed_on_the_first_gap": -0.9163812135475508,
+      "beta_on_the_held_out_gaps": [0.1673180497544704, -0.5670659189253586],
+      "largest_relative_deviation_of_a_held_out_gap": 1.1825856393397007,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 13,
+      "preparation": "B",
+      "populations": [0.5647061924261371, 0.4054903821223489, 0.018627140907196315, 0.011176284544317789],
+      "largest_abs_log_ratio": 3.9225115005565128,
+      "beta_fixed_on_the_first_gap": 0.23966466981167084,
+      "beta_on_the_held_out_gaps": [1.9038397650677992, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 6.943764788376366,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 13,
+      "preparation": "C",
+      "populations": [0.4422754435268664, 0.3320319327827865, 0.14105788980646694, 0.08463473388388017],
+      "largest_abs_log_ratio": 1.653588115028361,
+      "beta_fixed_on_the_first_gap": 0.2074593106334574,
+      "beta_on_the_held_out_gaps": [0.5290746555398095, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 2.9840738844354484,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 13,
+      "preparation": "D",
+      "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+      "largest_abs_log_ratio": 4.2168791772922093e-81,
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     {
+      "pulses": 14,
+      "preparation": "A",
+      "populations": [0.2023819206486099, 0.2130077069513712, 0.2145680039049304, 0.3700423684950885],
+      "largest_abs_log_ratio": 0.6034608999637879,
+      "beta_fixed_on_the_first_gap": -0.037028218453707074,
+      "beta_on_the_held_out_gaps": [-0.004510643639555141, -0.8818136151153141],
+      "largest_relative_deviation_of_a_held_out_gap": 22.81463791507451,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 14,
+      "preparation": "B",
+      "populations": [0.5360082563819633, 0.3882716204958446, 0.0473250769513701, 0.02839504617082206],
+      "largest_abs_log_ratio": 2.937934865302343,
+      "beta_fixed_on_the_first_gap": 0.23332297212812392,
+      "beta_on_the_held_out_gaps": [1.3007543964125927, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 4.5749092536774025,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 14,
+      "preparation": "C",
+      "populations": [0.5224422709273875, 0.38013202922309913, 0.06089106240594589, 0.03653463744356753],
+      "largest_abs_log_ratio": 2.660253709814817,
+      "beta_fixed_on_the_first_gap": 0.2301039614459508,
+      "beta_on_the_held_out_gaps": [1.1318873676389802, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 3.9190259938434377,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 14,
+      "preparation": "D",
+      "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+      "largest_abs_log_ratio": 8.433758354584419e-81,
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     {
+      "pulses": 23,
+      "preparation": "A",
+      "populations": [0.1463302366012746, 0.28102422268025784, 0.27023579300156825, 0.3024097477168993],
+      "largest_abs_log_ratio": 0.7259169162943514,
+      "beta_fixed_on_the_first_gap": -0.47220763753250616,
+      "beta_on_the_held_out_gaps": [0.024193547415773915, -0.1820093959984365],
+      "largest_relative_deviation_of_a_held_out_gap": 1.051234976931326,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 23,
+      "preparation": "B",
+      "populations": [0.5158950446480101, 0.3762036934554727, 0.06743828868532327, 0.040462973211193964],
+      "largest_abs_log_ratio": 2.5455160287079175,
+      "beta_fixed_on_the_first_gap": 0.22849520593175807,
+      "beta_on_the_held_out_gaps": [1.0623496221724564, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 3.6493300279119896,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 23,
+      "preparation": "C",
+      "populations": [0.5412039624421217, 0.39138904413193965, 0.042129370891211666, 0.025277622534727002],
+      "largest_abs_log_ratio": 3.063876698302822,
+      "beta_fixed_on_the_first_gap": 0.23451673350429764,
+      "beta_on_the_held_out_gaps": [1.3775711358737288, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 4.874084613448209,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 23,
+      "preparation": "D",
+      "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+      "largest_abs_log_ratio": 1.0542197943230523e-80,
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     {
+      "pulses": 24,
+      "preparation": "A",
+      "populations": [0.04198513572259524, 0.3740445928322143, 0.2099256786129762, 0.3740445928322143],
+      "largest_abs_log_ratio": 2.187059378203457,
+      "beta_fixed_on_the_first_gap": -1.5825710331508638,
+      "beta_on_the_held_out_gaps": [0.35698969847699635, -0.934611164246353],
+      "largest_relative_deviation_of_a_held_out_gap": 1.2255757820653634,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 24,
+      "preparation": "B",
+      "populations": [0.43392876409039544, 0.32702392512090395, 0.14940456924293788, 0.08964274154576274],
+      "largest_abs_log_ratio": 1.5770481501672649,
+      "beta_fixed_on_the_first_gap": 0.204670047278312,
+      "beta_on_the_held_out_gaps": [0.4841526710739473, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 3.0383692316922777,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 24,
+      "preparation": "C",
+      "populations": [0.5642651983199065, 0.40522578565861056, 0.01906813501342681, 0.011440881008056087],
+      "largest_abs_log_ratio": 3.898331356590991,
+      "beta_fixed_on_the_first_gap": 0.23957169775443052,
+      "beta_on_the_held_out_gaps": [1.8889750218611363, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 6.884800414936336,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 24,
+      "preparation": "D",
+      "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+      "largest_abs_log_ratio": 1.2650637531876628e-80,
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     {
+      "pulses": 25,
+      "preparation": "A",
+      "populations": [0.08558937017229105, 0.3237848616661915, 0.2908685054214346, 0.29975726274008274],
+      "largest_abs_log_ratio": 1.3305181928323486,
+      "beta_fixed_on_the_first_gap": -0.9627720088635048,
+      "beta_on_the_held_out_gaps": [0.06625818440241044, -0.04870562112103188],
+      "largest_relative_deviation_of_a_held_out_gap": 1.0688202230563644,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 25,
+      "preparation": "B",
+      "populations": [0.3572323133275145, 0.28100605466317535, 0.2261010200058189, 0.13566061200349133],
+      "largest_abs_log_ratio": 0.9682300409421244,
+      "beta_fixed_on_the_first_gap": 0.17367293396097905,
+      "beta_on_the_held_out_gaps": [0.13435708203876304, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 3.759136629565117,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 25,
+      "preparation": "C",
+      "populations": [0.5272794417501485, 0.38303433171675577, 0.056053891583184794, 0.03363233494991088],
+      "largest_abs_log_ratio": 2.752242704101506,
+      "beta_fixed_on_the_first_gap": 0.231269098730742,
+      "beta_on_the_held_out_gaps": [1.1877445466531826, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 4.135768475649354,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 25,
+      "preparation": "D",
+      "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+      "largest_abs_log_ratio": 1.4759077120522733e-80,
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     {
+      "pulses": 26,
+      "preparation": "A",
+      "populations": [0.08366309146134228, 0.24702298640076273, 0.5003653167261632, 0.1689486054117317],
+      "largest_abs_log_ratio": 1.788540547078922,
+      "beta_fixed_on_the_first_gap": -0.783437123505605,
+      "beta_on_the_held_out_gaps": [-0.4362436607329711, 1.756770543648391],
+      "largest_relative_deviation_of_a_held_out_gap": 3.242388688178908,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 26,
+      "preparation": "B",
+      "populations": [0.3242413644007795, 0.2612114853071344, 0.2590919689325538, 0.1554551813595323],
+      "largest_abs_log_ratio": 0.7351307230008393,
+      "beta_fixed_on_the_first_gap": 0.15641326979011483,
+      "beta_on_the_held_out_gaps": [0.0050352939017750085, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 4.284290921651554,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 26,
+      "preparation": "C",
+      "populations": [0.4487817409075507, 0.3359357112111971, 0.13455159242578266, 0.0807309554554696],
+      "largest_abs_log_ratio": 1.7154145805944376,
+      "beta_fixed_on_the_first_gap": 0.20956873092074269,
+      "beta_on_the_held_out_gaps": [0.5654838526489026, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 2.943972070386434,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 26,
+      "preparation": "D",
+      "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+      "largest_abs_log_ratio": 1.4759077120522733e-80,
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     {
+      "pulses": 35,
+      "preparation": "A",
+      "populations": [0.10310370946467397, 0.35333038150687945, 0.21751848451761802, 0.3260474245108285],
+      "largest_abs_log_ratio": 1.231668174512831,
+      "beta_fixed_on_the_first_gap": -0.891243463649792,
+      "beta_on_the_held_out_gaps": [0.29982046999308887, -0.6549138379253177],
+      "largest_relative_deviation_of_a_held_out_gap": 1.3364069215893866,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 35,
+      "preparation": "B",
+      "populations": [0.3263988802494645, 0.2625059948163454, 0.2569344530838688, 0.15416067185032128],
+      "largest_abs_log_ratio": 0.7501248102427049,
+      "beta_fixed_on_the_first_gap": 0.1576350442311083,
+      "beta_on_the_held_out_gaps": [0.013258629495162984, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 4.243334219299364,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 35,
+      "preparation": "C",
+      "populations": [0.4213611741717672, 0.31948337116972697, 0.16197215916156613, 0.09718329549693967],
+      "largest_abs_log_ratio": 1.4668915221250503,
+      "beta_fixed_on_the_first_gap": 0.20028360574410198,
+      "beta_on_the_held_out_gaps": [0.4198185991969871, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 3.1268141668758576,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 35,
+      "preparation": "D",
+      "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+      "largest_abs_log_ratio": 1.897595629781494e-80,
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     {
+      "pulses": 37,
+      "preparation": "A",
+      "populations": [0.18322948608195944, 0.22405557514879498, 0.35976390564867283, 0.23295103312057272],
+      "largest_abs_log_ratio": 0.6747086091471545,
+      "beta_fixed_on_the_first_gap": -0.14555693357856234,
+      "beta_on_the_held_out_gaps": [-0.2926723897843848, 0.7032294879860607],
+      "largest_relative_deviation_of_a_held_out_gap": 5.831301887838289,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 37,
+      "preparation": "B",
+      "populations": [0.45279771901577187, 0.3383452980761298, 0.13053561431756147, 0.07832136859053689],
+      "largest_abs_log_ratio": 1.7546250169544546,
+      "beta_fixed_on_the_first_gap": 0.21084348025973798,
+      "beta_on_the_held_out_gaps": [0.5886284691161964, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 2.9201270087153426,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 37,
+      "preparation": "C",
+      "populations": [0.32445354730416714, 0.26133879504916696, 0.25887978602916617, 0.15532787161749972],
+      "largest_abs_log_ratio": 0.7366041907133107,
+      "beta_fixed_on_the_first_gap": 0.1565340548495247,
+      "beta_on_the_held_out_gaps": [0.005842784272672352, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 4.280213448583318,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 37,
+      "preparation": "D",
+      "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+      "largest_abs_log_ratio": 2.1084395886461046e-80,
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     {
+      "pulses": 38,
+      "preparation": "A",
+      "populations": [0.3128603567671261, 0.209401787137218, 0.31023149306907294, 0.16750636302658295],
+      "largest_abs_log_ratio": 0.6247356077121119,
+      "beta_fixed_on_the_first_gap": 0.2905296586485539,
+      "beta_on_the_held_out_gaps": [-0.24292687323364787, 0.997190191948969],
+      "largest_relative_deviation_of_a_held_out_gap": 2.4323180517526564,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 38,
+      "preparation": "B",
+      "populations": [0.530148653053637, 0.3847558584988489, 0.053184680279696285, 0.03191080816781777],
+      "largest_abs_log_ratio": 2.810212678234952,
+      "beta_fixed_on_the_first_gap": 0.23195103403356965,
+      "beta_on_the_held_out_gaps": [1.2229895187116044, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 4.27261938627359,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 38,
+      "preparation": "C",
+      "populations": [0.36005024310771405, 0.2826968125312951, 0.2232830902256193, 0.13396985413537157],
+      "largest_abs_log_ratio": 0.9886287803975344,
+      "beta_fixed_on_the_first_gap": 0.1750177604860189,
+      "beta_on_the_held_out_gaps": [0.14581557737055864, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 3.722567694172762,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 38,
+      "preparation": "D",
+      "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+      "largest_abs_log_ratio": 2.319283547510715e-80,
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     {
+      "pulses": 47,
+      "preparation": "A",
+      "populations": [0.08583165960413419, 0.26523897946719927, 0.3648406997164345, 0.28408866121223203],
+      "largest_abs_log_ratio": 1.4470728876942585,
+      "beta_fixed_on_the_first_gap": -0.8164045195309871,
+      "beta_on_the_held_out_gaps": [-0.1970475234069661, 0.40479075087812594],
+      "largest_relative_deviation_of_a_held_out_gap": 1.4958213008309562,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 47,
+      "preparation": "B",
+      "populations": [0.5470800947060281, 0.39491472349028356, 0.03625323862730522, 0.021751943176383133],
+      "largest_abs_log_ratio": 3.224892122138294,
+      "beta_fixed_on_the_first_gap": 0.23584180998404322,
+      "beta_on_the_held_out_gaps": [1.4759523900902385, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 5.258230422290686,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 47,
+      "preparation": "C",
+      "populations": [0.3817266966534525, 0.29570268465873817, 0.20160663667988082, 0.12096398200792849],
+      "largest_abs_log_ratio": 1.14921206683214,
+      "beta_fixed_on_the_first_gap": 0.18477328014578273,
+      "beta_on_the_held_out_gaps": [0.23672929788911304, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 3.4732291429021527,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 47,
+      "preparation": "D",
+      "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+      "largest_abs_log_ratio": 2.740971465239936e-80,
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     {
+      "pulses": 49,
+      "preparation": "A",
+      "populations": [0.08954487258755167, 0.22971421461741812, 0.4401175669807885, 0.2406233458142417],
+      "largest_abs_log_ratio": 1.5923020195746398,
+      "beta_fixed_on_the_first_gap": -0.681707157905947,
+      "beta_on_the_held_out_gaps": [-0.4018493444782742, 0.9769835792463506],
+      "largest_relative_deviation_of_a_held_out_gap": 2.4331426154412505,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 49,
+      "preparation": "B",
+      "populations": [0.5193376861634947, 0.3782692783647635, 0.06399564716983862, 0.038397388301903174],
+      "largest_abs_log_ratio": 2.6045648749908756,
+      "beta_fixed_on_the_first_gap": 0.2293457278210724,
+      "beta_on_the_held_out_gaps": [1.098117383753791, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 3.788043772110306,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 49,
+      "preparation": "C",
+      "populations": [0.538564553546615, 0.3898053987946357, 0.04476877978671827, 0.026861267872030963],
+      "largest_abs_log_ratio": 2.9982219730465784,
+      "beta_fixed_on_the_first_gap": 0.23391293724468856,
+      "beta_on_the_held_out_gaps": [1.337509987715881, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 4.717982098257164,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 49,
+      "preparation": "D",
+      "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+      "largest_abs_log_ratio": 3.162659382969157e-80,
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     {
+      "pulses": 50,
+      "preparation": "A",
+      "populations": [0.1043130971462543, 0.1986485948352175, 0.3585305684481309, 0.33850773957039726],
+      "largest_abs_log_ratio": 1.2346169980470556,
+      "beta_fixed_on_the_first_gap": -0.4661044319658143,
+      "beta_on_the_held_out_gaps": [-0.3649345560617486, 0.09298350686717728],
+      "largest_relative_deviation_of_a_held_out_gap": 1.1994907160076027,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 50,
+      "preparation": "B",
+      "populations": [0.43825629219060813, 0.3296204419810315, 0.14507704114272524, 0.08704622468563514],
+      "largest_abs_log_ratio": 1.6163645854545927,
+      "beta_fixed_on_the_first_gap": 0.20612812632924016,
+      "beta_on_the_held_out_gaps": [0.5072062162136565, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 3.009803204913194,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 50,
+      "preparation": "C",
+      "populations": [0.5645664630932997, 0.4054065445226465, 0.01876687024003362, 0.011260122144020172],
+      "largest_abs_log_ratio": 3.9147906443888707,
+      "beta_fixed_on_the_first_gap": 0.2396352259685683,
+      "beta_on_the_held_out_gaps": [1.899093161578235, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 6.924933214231739,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 50,
+      "preparation": "D",
+      "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+      "largest_abs_log_ratio": 2.9518154241045465e-80,
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     {
+      "pulses": 59,
+      "preparation": "A",
+      "populations": [0.19028482228417434, 0.21557986275762359, 0.379070832565464, 0.21506448239273812],
+      "largest_abs_log_ratio": 0.6892010665943634,
+      "beta_fixed_on_the_first_gap": -0.09031294429801695,
+      "beta_on_the_held_out_gaps": [-0.3488132209352618, 0.9170776850187209],
+      "largest_relative_deviation_of_a_held_out_gap": 11.154443442708773,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 59,
+      "preparation": "B",
+      "populations": [0.41112934007097884, 0.31334427070925397, 0.1722039932623545, 0.1033223959574127],
+      "largest_abs_log_ratio": 1.3810537033906491,
+      "beta_fixed_on_the_first_gap": 0.19653549096693096,
+      "beta_on_the_held_out_gaps": [0.36996918189988587, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 3.205516354889873,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 59,
+      "preparation": "C",
+      "populations": [0.5600199453656072, 0.402678633886031, 0.023313387967726168, 0.0139880327806357],
+      "largest_abs_log_ratio": 3.6897702371381715,
+      "beta_fixed_on_the_first_gap": 0.23866982822552063,
+      "beta_on_the_held_out_gaps": [1.7608474498455096, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 6.377754712177836,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 59,
+      "preparation": "D",
+      "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+      "largest_abs_log_ratio": 3.584347300698378e-80,
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     {
+      "pulses": 60,
+      "preparation": "A",
+      "populations": [0.0713301248968315, 0.28600962530950547, 0.3566506244841575, 0.28600962530950547],
+      "largest_abs_log_ratio": 1.6094379124341003,
+      "beta_fixed_on_the_first_gap": -1.0048776211690476,
+      "beta_on_the_held_out_gaps": [-0.13641938058616193, 0.3571505750987795],
+      "largest_relative_deviation_of_a_held_out_gap": 1.3554169856855605,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 60,
+      "preparation": "B",
+      "populations": [0.3429564555715049, 0.2724405400095696, 0.24037687776182845, 0.14422612665709705],
+      "largest_abs_log_ratio": 0.8662210955061983,
+      "beta_fixed_on_the_first_gap": 0.16656205511018307,
+      "beta_on_the_held_out_gaps": [0.07738550221105533, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 3.9623140218279365,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 60,
+      "preparation": "C",
+      "populations": [0.5090027956247425, 0.3720683440415122, 0.07433053770859084, 0.04459832262515451],
+      "largest_abs_log_ratio": 2.4347572599046647,
+      "beta_fixed_on_the_first_gap": 0.2267609683817029,
+      "beta_on_the_held_out_gaps": [0.9953781542014011, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 3.389547995428816,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 60,
+      "preparation": "D",
+      "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+      "largest_abs_log_ratio": 3.3735033418337674e-80,
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     {
+      "pulses": 61,
+      "preparation": "A",
+      "populations": [0.12639989423783474, 0.33209378925553856, 0.23439609288568783, 0.30711022362093887],
+      "largest_abs_log_ratio": 0.9659667817927406,
+      "beta_fixed_on_the_first_gap": -0.6989801297058977,
+      "beta_on_the_held_out_gaps": [0.2153261552069242, -0.4371836074980261],
+      "largest_relative_deviation_of_a_held_out_gap": 1.3080576200320955,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 61,
+      "preparation": "B",
+      "populations": [0.325643278629068, 0.26205263384410743, 0.25769005470426537, 0.1546140328225592],
+      "largest_abs_log_ratio": 0.7448706443031063,
+      "beta_fixed_on_the_first_gap": 0.15720876420225205,
+      "beta_on_the_held_out_gaps": [0.010375462972778166, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 4.257551802356186,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 61,
+      "preparation": "C",
+      "populations": [0.4256328630781685, 0.32204638451356776, 0.15770047025516482, 0.0946202821530989],
+      "largest_abs_log_ratio": 1.5037052987665798,
+      "beta_fixed_on_the_first_gap": 0.2018005958185145,
+      "beta_on_the_held_out_gaps": [0.4412751002103622, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 3.095791780124702,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 61,
+      "preparation": "D",
+      "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+      "largest_abs_log_ratio": 3.3735033418337674e-80,
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     {
+      "pulses": 62,
+      "preparation": "A",
+      "populations": [0.13861107038957393, 0.384299770256127, 0.2571495262722827, 0.21993963308201636],
+      "largest_abs_log_ratio": 1.0197509432395557,
+      "beta_fixed_on_the_first_gap": -0.7378987145400955,
+      "beta_on_the_held_out_gaps": [0.24830453040161146, 0.25290618189900055],
+      "largest_relative_deviation_of_a_held_out_gap": 1.3427383418829066,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 62,
+      "preparation": "B",
+      "populations": [0.3678661376048301, 0.28738634922956474, 0.21546719572850323, 0.12928031743710194],
+      "largest_abs_log_ratio": 1.0457360652919716,
+      "beta_fixed_on_the_first_gap": 0.17865246932241974,
+      "beta_on_the_held_out_gaps": [0.17800540847662924, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 3.626486410809517,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 62,
+      "preparation": "C",
+      "populations": [0.351690169533956, 0.27768076838704026, 0.23164316379937733, 0.1389858982796264],
+      "largest_abs_log_ratio": 0.9283781110483657,
+      "beta_fixed_on_the_first_gap": 0.17097269192315406,
+      "beta_on_the_held_out_gaps": [0.1120335168809985, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 3.8342996315998543,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 62,
+      "preparation": "D",
+      "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+      "largest_abs_log_ratio": 3.795191259562988e-80,
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     {
+      "pulses": 71,
+      "preparation": "A",
+      "populations": [0.08614562992193185, 0.27901609755197027, 0.3739118058362819, 0.26092646668981595],
+      "largest_abs_log_ratio": 1.4679807210319296,
+      "beta_fixed_on_the_first_gap": -0.8504045921581145,
+      "beta_on_the_held_out_gaps": [-0.18092974615730353, 0.5821384132208982],
+      "largest_relative_deviation_of_a_held_out_gap": 1.6845428853383497,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 71,
+      "preparation": "B",
+      "populations": [0.3909398364527097, 0.3012305685382925, 0.19239349688062363, 0.11543609812837417],
+      "largest_abs_log_ratio": 1.2198365632834536,
+      "beta_fixed_on_the_first_gap": 0.18862815374037578,
+      "beta_on_the_held_out_gaps": [0.2770851820175853, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 3.381812604259297,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 71,
+      "preparation": "C",
+      "populations": [0.3367186373402812, 0.2686978490708354, 0.24661469599305214, 0.14796881759583128],
+      "largest_abs_log_ratio": 0.8222461179457031,
+      "beta_fixed_on_the_first_gap": 0.16328923078521532,
+      "beta_on_the_held_out_gaps": [0.053002797115300176, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 4.061774237058723,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 71,
+      "preparation": "D",
+      "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+      "largest_abs_log_ratio": 4.216879177292209e-80,
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     {
+      "pulses": 72,
+      "preparation": "A",
+      "populations": [0.04447476646347443, 0.3665757006095767, 0.22237383231737215, 0.3665757006095767],
+      "largest_abs_log_ratio": 2.1092830675161918,
+      "beta_fixed_on_the_first_gap": -1.5262915660336445,
+      "beta_on_the_held_out_gaps": [0.3089212949526949, -0.8087664500347864],
+      "largest_relative_deviation_of_a_held_out_gap": 1.2023999226802287,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 72,
+      "preparation": "B",
+      "populations": [0.4756699893022906, 0.352068660248041, 0.10766334403104275, 0.06459800641862565],
+      "largest_abs_log_ratio": 1.9965407640833082,
+      "beta_fixed_on_the_first_gap": 0.21773191051999702,
+      "beta_on_the_held_out_gaps": [0.7322572014259916, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 2.7961051258117178,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 72,
+      "preparation": "C",
+      "populations": [0.32828697399624973, 0.2636388510644165, 0.25504635933708364, 0.15302781560225018],
+      "largest_abs_log_ratio": 0.7632684403939097,
+      "beta_fixed_on_the_first_gap": 0.15869273672106596,
+      "beta_on_the_held_out_gaps": [0.020478462428805154, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 4.208387218316964,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 72,
+      "preparation": "D",
+      "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+      "largest_abs_log_ratio": 4.006035218427599e-80,
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     {
+      "pulses": 73,
+      "preparation": "A",
+      "populations": [0.11930630294404253, 0.31473226417849387, 0.2252940923710315, 0.34066734050643205],
+      "largest_abs_log_ratio": 1.0492122996639568,
+      "beta_fixed_on_the_first_gap": -0.7019189720229457,
+      "beta_on_the_held_out_gaps": [0.20661846340523807, -0.6690567860288317],
+      "largest_relative_deviation_of_a_held_out_gap": 1.294362272057926,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 73,
+      "preparation": "B",
+      "populations": [0.5447517674287553, 0.39351772712391986, 0.03858156590457797, 0.023148939542746785],
+      "largest_abs_log_ratio": 3.158381246901971,
+      "beta_fixed_on_the_first_gap": 0.23531989856189886,
+      "beta_on_the_held_out_gaps": [1.4352921741445492, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 5.099323444026592,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 73,
+      "preparation": "C",
+      "populations": [0.3780664846361336, 0.29350655744834686, 0.2052668486971997, 0.12316010921831981],
+      "largest_abs_log_ratio": 1.1215848555781973,
+      "beta_fixed_on_the_first_gap": 0.1831955938943039,
+      "beta_on_the_held_out_gaps": [0.22100224724931605, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 3.511752733827287,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 73,
+      "preparation": "D",
+      "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+      "largest_abs_log_ratio": 4.42772313615682e-80,
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     {
+      "pulses": 74,
+      "preparation": "A",
+      "populations": [0.2781345628440409, 0.17659591788454604, 0.26614464622430123, 0.27912487304711175],
+      "largest_abs_log_ratio": 0.45779508246956224,
+      "beta_fixed_on_the_first_gap": 0.32869177608198213,
+      "beta_on_the_held_out_gaps": [-0.2535025677886301, -0.07704966461230497],
+      "largest_relative_deviation_of_a_held_out_gap": 1.7712470655955859,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 74,
+      "preparation": "B",
+      "populations": [0.5635655170972083, 0.40480597692499165, 0.019767816236125023, 0.011860689741675014],
+      "largest_abs_log_ratio": 3.8610540460123395,
+      "beta_fixed_on_the_first_gap": 0.23942391431704885,
+      "beta_on_the_held_out_gaps": [1.8660625990387905, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 6.793969137801838,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 74,
+      "preparation": "C",
+      "populations": [0.461110657051019, 0.3433330608972781, 0.12222267628231431, 0.07333360576938859],
+      "largest_abs_log_ratio": 1.838619078464938,
+      "beta_fixed_on_the_first_gap": 0.2134184558275984,
+      "beta_on_the_held_out_gaps": [0.6383403622872701, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 2.8728291720254076,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 74,
+      "preparation": "D",
+      "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+      "largest_abs_log_ratio": 4.63856709502143e-80,
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     {
+      "pulses": 83,
+      "preparation": "A",
+      "populations": [0.1052209390469022, 0.32527198490364834, 0.21704224915356018, 0.35246482689588926],
+      "largest_abs_log_ratio": 1.2088885145506536,
+      "beta_fixed_on_the_first_gap": -0.8166621891676945,
+      "beta_on_the_held_out_gaps": [0.2500378117107403, -0.7845180250509367],
+      "largest_relative_deviation_of_a_held_out_gap": 1.3061704276594066,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 83,
+      "preparation": "B",
+      "populations": [0.5566648143516816, 0.4006655552776756, 0.026668518981651772, 0.016001111388991063],
+      "largest_abs_log_ratio": 3.549305107585843,
+      "beta_fixed_on_the_first_gap": 0.23794813618747737,
+      "beta_on_the_held_out_gaps": [1.6746516241367326, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 6.0378850238914605,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 83,
+      "preparation": "C",
+      "populations": [0.48773625857223846, 0.3593084218100097, 0.0955970747610949, 0.05735824485665694],
+      "largest_abs_log_ratio": 2.14045820892007,
+      "beta_fixed_on_the_first_gap": 0.22112965889462982,
+      "beta_on_the_held_out_gaps": [0.8183010503415528, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 2.7377764055231917,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 83,
+      "preparation": "D",
+      "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+      "largest_abs_log_ratio": 4.63856709502143e-80,
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     {
+      "pulses": 84,
+      "preparation": "A",
+      "populations": [0.05051813689292208, 0.34844558932123376, 0.2525906844646104, 0.34844558932123376],
+      "largest_abs_log_ratio": 1.9311496716100605,
+      "beta_fixed_on_the_first_gap": -1.3973930298496793,
+      "beta_on_the_held_out_gaps": [0.19882880175126424, -0.5205405609272243],
+      "largest_relative_deviation_of_a_held_out_gap": 1.1422855256209863,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 84,
+      "preparation": "B",
+      "populations": [0.4998829433589555, 0.36659643268203995, 0.08345038997437786, 0.05007023398462672],
+      "largest_abs_log_ratio": 2.300947258250252,
+      "beta_fixed_on_the_first_gap": 0.22439940683544685,
+      "beta_on_the_held_out_gaps": [0.9146960395043713, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 3.076196334044333,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 84,
+      "preparation": "C",
+      "populations": [0.5511879005937483, 0.39737940702291563, 0.03214543273958505, 0.01928725964375103],
+      "largest_abs_log_ratio": 3.35263101258233,
+      "beta_fixed_on_the_first_gap": 0.2367527538742789,
+      "beta_on_the_held_out_gaps": [1.5541213271020586, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 5.564322068782915,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 84,
+      "preparation": "D",
+      "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+      "largest_abs_log_ratio": 5.060255012750651e-80,
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     {
+      "pulses": 85,
+      "preparation": "A",
+      "populations": [0.08845978929723092, 0.25131442278863536, 0.4221752357605134, 0.23805055215362034],
+      "largest_abs_log_ratio": 1.5628723879221347,
+      "beta_fixed_on_the_first_gap": -0.7555589186538867,
+      "beta_on_the_held_out_gaps": [-0.3205838977748198, 0.9270322243859225],
+      "largest_relative_deviation_of_a_held_out_gap": 2.226948953282869,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 85,
+      "preparation": "B",
+      "populations": [0.4153186138358589, 0.315857834968182, 0.16801471949747446, 0.10080883169848467],
+      "largest_abs_log_ratio": 1.4158200019930818,
+      "beta_fixed_on_the_first_gap": 0.19809007211827603,
+      "beta_on_the_held_out_gaps": [0.3901281652811587, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 3.1725120938127116,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 85,
+      "preparation": "C",
+      "populations": [0.5611461093166843, 0.4033543322566772, 0.02218722401664907, 0.013312334409989442],
+      "largest_abs_log_ratio": 3.7412903113216607,
+      "beta_fixed_on_the_first_gap": 0.23891029252977883,
+      "beta_on_the_held_out_gaps": [1.792483225758742, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 6.502745933540386,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 85,
+      "preparation": "D",
+      "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+      "largest_abs_log_ratio": 5.2710989716152616e-80,
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     {
+      "pulses": 86,
+      "preparation": "A",
+      "populations": [0.07890847738312058, 0.17475610572767836, 0.5584224952649389, 0.18791292162426212],
+      "largest_abs_log_ratio": 1.9568271691202652,
+      "beta_fixed_on_the_first_gap": -0.5753416850228316,
+      "beta_on_the_held_out_gaps": [-0.7179852361821555, 1.762260948428353],
+      "largest_relative_deviation_of_a_held_out_gap": 4.062981519161818,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 86,
+      "preparation": "B",
+      "populations": [0.3453504078891497, 0.2738769114001565, 0.2379829254441836, 0.14278975526651017],
+      "largest_abs_log_ratio": 0.8831862711227142,
+      "beta_fixed_on_the_first_gap": 0.16779052288381638,
+      "beta_on_the_held_out_gaps": [0.08682132062623855, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 3.9259827514218872,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 86,
+      "preparation": "C",
+      "populations": [0.5126204263718835, 0.37423892248979684, 0.07071290696144975, 0.04242774417686984],
+      "largest_abs_log_ratio": 2.4917331696536364,
+      "beta_fixed_on_the_first_gap": 0.227676538712743,
+      "beta_on_the_held_out_gaps": [1.029809212546231, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 3.5231239826846195,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 86,
+      "preparation": "D",
+      "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+      "largest_abs_log_ratio": 5.2710989716152616e-80,
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     {
+      "pulses": 95,
+      "preparation": "A",
+      "populations": [0.14334506893823493, 0.3072723982691237, 0.2641228144445226, 0.2852597183481187],
+      "largest_abs_log_ratio": 0.762479851975251,
+      "beta_fixed_on_the_first_gap": -0.5517356040366894,
+      "beta_on_the_held_out_gaps": [0.09352117743369961, -0.12456573253897762],
+      "largest_relative_deviation_of_a_held_out_gap": 1.16950361142088,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 95,
+      "preparation": "B",
+      "populations": [0.3324534359241122, 0.266138728221134, 0.2508798974092211, 0.15052793844553267],
+      "largest_abs_log_ratio": 0.792351103483304,
+      "beta_fixed_on_the_first_gap": 0.16098956027046943,
+      "beta_on_the_held_out_gaps": [0.03649081519173867, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 4.134079627207674,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 95,
+      "preparation": "C",
+      "populations": [0.4883261787218345, 0.35966237389976735, 0.09500715461149886, 0.05700429276689932],
+      "largest_abs_log_ratio": 2.1478570048954078,
+      "beta_fixed_on_the_first_gap": 0.2212918682439408,
+      "beta_on_the_held_out_gaps": [0.822735214405947, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 2.7350365747132255,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 95,
+      "preparation": "D",
+      "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+      "largest_abs_log_ratio": 5.2710989716152616e-80,
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     {
+      "pulses": 96,
+      "preparation": "A",
+      "populations": [0.07843018740533418, 0.26470943778399747, 0.39215093702667086, 0.26470943778399747],
+      "largest_abs_log_ratio": 1.6094379124341003,
+      "beta_fixed_on_the_first_gap": -0.8802125787873187,
+      "beta_on_the_held_out_gaps": [-0.24289603840699672, 0.6359100842822173],
+      "largest_relative_deviation_of_a_held_out_gap": 1.7224505756987927,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 96,
+      "preparation": "B",
+      "populations": [0.33146165209272, 0.26554365792229867, 0.2518716812406133, 0.15112300874436801],
+      "largest_abs_log_ratio": 0.785417990340623,
+      "beta_fixed_on_the_first_gap": 0.16044740419459905,
+      "beta_on_the_held_out_gaps": [0.03266897219212835, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 4.1514278197687515,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 96,
+      "preparation": "C",
+      "populations": [0.40318330988661016, 0.30857665259863276, 0.18015002344672318, 0.10809001406803391],
+      "largest_abs_log_ratio": 1.31642697819075,
+      "beta_fixed_on_the_first_gap": 0.19350768281969496,
+      "beta_on_the_held_out_gaps": [0.33261372603672995, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 3.271319926598881,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 96,
+      "preparation": "D",
+      "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+      "largest_abs_log_ratio": 5.903630848209093e-80,
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     {
+      "pulses": 97,
+      "preparation": "A",
+      "populations": [0.1866920544080663, 0.22525616648839056, 0.3691699581248568, 0.21888182097868633],
+      "largest_abs_log_ratio": 0.681796637554629,
+      "beta_fixed_on_the_first_gap": -0.1358772786099846,
+      "beta_on_the_held_out_gaps": [-0.3053204445947097, 0.845787100242165],
+      "largest_relative_deviation_of_a_held_out_gap": 7.224639681442769,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 97,
+      "preparation": "B",
+      "populations": [0.38709008353803737, 0.2989207167894891, 0.19624324979529595, 0.11774594987717757],
+      "largest_abs_log_ratio": 1.190128103584778,
+      "beta_fixed_on_the_first_gap": 0.18703720702822188,
+      "beta_on_the_held_out_gaps": [0.26008317488544636, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 3.419084495059981,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 97,
+      "preparation": "C",
+      "populations": [0.33871805285932416, 0.2698974983822611, 0.24461528047400918, 0.1467691682844055],
+      "largest_abs_log_ratio": 0.8363069900327604,
+      "beta_fixed_on_the_first_gap": 0.16434977828539635,
+      "beta_on_the_held_out_gaps": [0.06078707827136044, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 4.0291106577731375,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 97,
+      "preparation": "D",
+      "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+      "largest_abs_log_ratio": 5.903630848209093e-80,
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     {
+      "pulses": 98,
+      "preparation": "A",
+      "populations": [0.25877407929620666, 0.3084246061700948, 0.2463085166796634, 0.18649279785403516],
+      "largest_abs_log_ratio": 0.5030848041165932,
+      "beta_fixed_on_the_first_gap": -0.1270089302411022,
+      "beta_on_the_held_out_gaps": [0.13899123479790335, 0.4501245354450027],
+      "largest_relative_deviation_of_a_held_out_gap": 4.544038475015317,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 98,
+      "preparation": "B",
+      "populations": [0.4714610889097399, 0.34954332001251065, 0.1118722444235934, 0.06712334665415604],
+      "largest_abs_log_ratio": 1.949304650820574,
+      "beta_fixed_on_the_first_gap": 0.216509716978138,
+      "beta_on_the_held_out_gaps": [0.7041075558404216, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 2.817534072437026,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 98,
+      "preparation": "C",
+      "populations": [0.32723653722642265, 0.2630085890025202, 0.2560967961069107, 0.15365807766414644],
+      "largest_abs_log_ratio": 0.7559534057935947,
+      "beta_fixed_on_the_first_gap": 0.15810560723405537,
+      "beta_on_the_held_out_gaps": [0.01645899086622788, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 4.227728706383962,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 98,
+      "preparation": "D",
+      "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+      "largest_abs_log_ratio": 5.903630848209093e-80,
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     {
+      "pulses": 107,
+      "preparation": "A",
+      "populations": [0.0914721236149543, 0.21728480820341745, 0.46868817177675437, 0.22255489640487386],
+      "largest_abs_log_ratio": 1.6339034024580807,
+      "beta_fixed_on_the_first_gap": -0.6260462994247694,
+      "beta_on_the_held_out_gaps": [-0.47510046175115805, 1.2050532581422053],
+      "largest_relative_deviation_of_a_held_out_gap": 2.92486284041523,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 107,
+      "preparation": "B",
+      "populations": [0.49738144315220123, 0.3650955325579874, 0.08595189018113213, 0.05157113410867927],
+      "largest_abs_log_ratio": 2.2663951235204767,
+      "beta_fixed_on_the_first_gap": 0.22373789810220177,
+      "beta_on_the_held_out_gaps": [0.8939066417672603, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 2.9953295769272428,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 107,
+      "preparation": "C",
+      "populations": [0.3364385799721504, 0.2685298146499569, 0.24689475336118294, 0.14813685201670976],
+      "largest_abs_log_ratio": 0.8202790840357396,
+      "beta_fixed_on_the_first_gap": 0.1631397988030735,
+      "beta_on_the_held_out_gaps": [0.051914733451687, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 4.0664106958685755,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 107,
+      "preparation": "D",
+      "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+      "largest_abs_log_ratio": 6.5361627248029244e-80,
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     {
+      "pulses": 108,
+      "preparation": "A",
+      "populations": [0.07726727946465459, 0.2681981616060362, 0.38633639732327296, 0.2681981616060362],
+      "largest_abs_log_ratio": 1.6094379124341003,
+      "beta_fixed_on_the_first_gap": -0.900496490488733,
+      "beta_on_the_held_out_gaps": [-0.22557150953958383, 0.5905538788682516],
+      "largest_relative_deviation_of_a_held_out_gap": 1.6558091953781364,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 108,
+      "preparation": "B",
+      "populations": [0.5556259352070271, 0.40004222779088294, 0.027707398126306237, 0.016624438875783742],
+      "largest_abs_log_ratio": 3.509221455289251,
+      "beta_fixed_on_the_first_gap": 0.23772305233375673,
+      "beta_on_the_held_out_gaps": [1.65007080918624, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 5.941147663162195,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 108,
+      "preparation": "C",
+      "populations": [0.39855034128943834, 0.3057968714403297, 0.18478299204389498, 0.110869795226337],
+      "largest_abs_log_ratio": 1.279477320389689,
+      "beta_fixed_on_the_first_gap": 0.19169266996447556,
+      "beta_on_the_held_out_gaps": [0.3113277876914079, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 3.311762268901111,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 108,
+      "preparation": "D",
+      "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+      "largest_abs_log_ratio": 6.5361627248029244e-80,
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     {
+      "pulses": 109,
+      "preparation": "A",
+      "populations": [0.08510606287987944, 0.28980012713360953, 0.3126293242239382, 0.31246448576257285],
+      "largest_abs_log_ratio": 1.3011199438624514,
+      "beta_fixed_on_the_first_gap": -0.8866304825029161,
+      "beta_on_the_held_out_gaps": [-0.04686351030470296, 0.000853357480313013],
+      "largest_relative_deviation_of_a_held_out_gap": 1.000962472526214,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 109,
+      "preparation": "B",
+      "populations": [0.5581529165619429, 0.4015584166038324, 0.025180416771390466, 0.01510825006283428],
+      "largest_abs_log_ratio": 3.6093920124591965,
+      "beta_fixed_on_the_first_gap": 0.23826921029323617,
+      "beta_on_the_held_out_gaps": [1.7115131436022064, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 6.183106627565768,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 109,
+      "preparation": "C",
+      "populations": [0.4836614810649832, 0.35686355530565655, 0.09967185226835015, 0.05980311136101009],
+      "largest_abs_log_ratio": 2.090327553670198,
+      "beta_fixed_on_the_first_gap": 0.21999942802255862,
+      "beta_on_the_held_out_gaps": [0.7882839339289807, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 2.7569789567497724,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 109,
+      "preparation": "D",
+      "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+      "largest_abs_log_ratio": 6.5361627248029244e-80,
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     {
+      "pulses": 110,
+      "preparation": "A",
+      "populations": [0.156386321479506, 0.22221618122334957, 0.23252069057023125, 0.38887680672691316],
+      "largest_abs_log_ratio": 0.91093323552659,
+      "beta_fixed_on_the_first_gap": -0.2542185037590597,
+      "beta_on_the_held_out_gaps": [-0.028014563193072467, -0.8321280024009471],
+      "largest_relative_deviation_of_a_held_out_gap": 2.273278656338926,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 110,
+      "preparation": "B",
+      "populations": [0.5036960153621076, 0.3688842758839312, 0.07963731797122575, 0.047782390782735454],
+      "largest_abs_log_ratio": 2.3553157640268076,
+      "beta_fixed_on_the_first_gap": 0.22539625438400343,
+      "beta_on_the_held_out_gaps": [0.9474462145405543, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 3.2034692063977595,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 110,
+      "preparation": "C",
+      "populations": [0.5491193886115264, 0.3961382998335825, 0.034213944721806916, 0.02052836683308415],
+      "largest_abs_log_ratio": 3.2865082058593313,
+      "beta_fixed_on_the_first_gap": 0.23629560243598446,
+      "beta_on_the_held_out_gaps": [1.5136456390580266, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 5.405729194507938,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 110,
+      "preparation": "D",
+      "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+      "largest_abs_log_ratio": 6.747006683667535e-80,
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     {
+      "pulses": 119,
+      "preparation": "A",
+      "populations": [0.1718269438191712, 0.24205261418060917, 0.3298271459475688, 0.25629329605265083],
+      "largest_abs_log_ratio": 0.6520808873423855,
+      "beta_fixed_on_the_first_gap": -0.24795637807123108,
+      "beta_on_the_held_out_gaps": [-0.19122812173699671, 0.40814299096190815],
+      "largest_relative_deviation_of_a_held_out_gap": 2.646027394563167,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 119,
+      "preparation": "B",
+      "populations": [0.4783672622728325, 0.35368702403036617, 0.10496607106050082, 0.06297964263630049],
+      "largest_abs_log_ratio": 2.0275672271751617,
+      "beta_fixed_on_the_first_gap": 0.21850491037105169,
+      "beta_on_the_held_out_gaps": [0.7507723894747548, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 2.782675731058724,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 119,
+      "preparation": "C",
+      "populations": [0.5598430363906834, 0.40257248850107674, 0.023490296942649837, 0.014094178165589902],
+      "largest_abs_log_ratio": 3.6818946362188916,
+      "beta_fixed_on_the_first_gap": 0.23863197307146897,
+      "beta_on_the_held_out_gaps": [1.7560123929570728, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 6.358663511662609,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     {
+      "pulses": 119,
+      "preparation": "D",
+      "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+      "largest_abs_log_ratio": 7.168694601396756e-80,
+      "class": "N",
+      "reason": "every log ratio is zero"
+     }
+    ]
+   },
+   "repeated_word": {
+    "classes": {"N": 81, "P": 0, "X": 18},
+    "every_word_unital": true,
+    "every_stationary_state_unique": false,
+    "exposures_with_a_unique_stationary_state": 27,
+    "exposures_with_two_stationary_dimensions": [24, 60, 72, 84, 96, 108],
+    "largest_abs_log_ratio_where_unique": 2.2650966500825102e-77,
+    "relative_deviation_of_a_held_out_gap_where_two_dimensions": {
+     "A": [1.0869096565815888, 1.0869096565815888],
+     "B": [1.22257776453666, 1.22257776453666],
+     "C": [1.22257776453666, 1.22257776453666]
+    },
+    "slowest_word": {
+     "pulses": 97,
+     "smallest_nonzero_singular_value": 0.0003333987010967282,
+     "largest_modulus_of_another_eigenvalue": 0.9996664330696265
+    },
+    "largest_abs_log_ratio": 1.791759469228055,
+    "rows": [
+     {
+      "pulses": 13,
+      "unital": true,
+      "null_dimension": 1,
+      "smallest_nonzero_singular_value": 0.14255408446382006,
+      "eigenvalues_of_modulus_one_other_than_one": 0,
+      "largest_modulus_of_another_eigenvalue": 0.785615313784918,
+      "from": {
+       "A": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 2.9518154241045465e-80,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "B": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 2.9518154241045465e-80,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "C": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 2.5301275063753256e-80,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       }
+      }
+     },
+     {
+      "pulses": 14,
+      "unital": true,
+      "null_dimension": 1,
+      "smallest_nonzero_singular_value": 0.15544225371518663,
+      "eigenvalues_of_modulus_one_other_than_one": 0,
+      "largest_modulus_of_another_eigenvalue": 0.8100256292293924,
+      "from": {
+       "A": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 2.319283547510715e-80,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "B": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 2.319283547510715e-80,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "C": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 2.319283547510715e-80,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       }
+      }
+     },
+     {
+      "pulses": 23,
+      "unital": true,
+      "null_dimension": 1,
+      "smallest_nonzero_singular_value": 0.06312446944590577,
+      "eigenvalues_of_modulus_one_other_than_one": 0,
+      "largest_modulus_of_another_eigenvalue": 0.9297079294849807,
+      "from": {
+       "A": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 1.4548233161658122e-79,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "B": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 1.4548233161658122e-79,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "C": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 1.4548233161658122e-79,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       }
+      }
+     },
+     {
+      "pulses": 24,
+      "unital": true,
+      "null_dimension": 2,
+      "smallest_nonzero_singular_value": 0.34040891097222414,
+      "eigenvalues_of_modulus_one_other_than_one": 0,
+      "largest_modulus_of_another_eigenvalue": 0.7373688780783201,
+      "from": {
+       "A": {
+        "populations": [0.05555555555555555, 0.3333333333333333, 0.2777777777777778, 0.3333333333333333],
+        "largest_abs_log_ratio": 1.791759469228055,
+        "beta_fixed_on_the_first_gap": -1.296529331866315,
+        "beta_on_the_held_out_gaps": [0.11268091898045826, -0.2950024757744129],
+        "largest_relative_deviation_of_a_held_out_gap": 1.0869096565815888,
+        "class": "X",
+        "reason": "a held-out gap deviates by more than 1 percent"
+       },
+       "B": {
+        "populations": [0.37962962962962965, 0.19444444444444445, 0.23148148148148148, 0.19444444444444445],
+        "largest_abs_log_ratio": 0.6690496289808848,
+        "beta_fixed_on_the_first_gap": 0.4841288595626696,
+        "beta_on_the_held_out_gaps": [-0.10775631930914163, 0.28210970645391936],
+        "largest_relative_deviation_of_a_held_out_gap": 1.22257776453666,
+        "class": "X",
+        "reason": "a held-out gap deviates by more than 1 percent"
+       },
+       "C": {
+        "populations": [0.37962962962962965, 0.19444444444444445, 0.23148148148148148, 0.19444444444444445],
+        "largest_abs_log_ratio": 0.6690496289808848,
+        "beta_fixed_on_the_first_gap": 0.4841288595626696,
+        "beta_on_the_held_out_gaps": [-0.10775631930914163, 0.28210970645391936],
+        "largest_relative_deviation_of_a_held_out_gap": 1.22257776453666,
+        "class": "X",
+        "reason": "a held-out gap deviates by more than 1 percent"
+       }
+      }
+     },
+     {
+      "pulses": 25,
+      "unital": true,
+      "null_dimension": 1,
+      "smallest_nonzero_singular_value": 0.22018975536276758,
+      "eigenvalues_of_modulus_one_other_than_one": 0,
+      "largest_modulus_of_another_eigenvalue": 0.861326317740063,
+      "from": {
+       "A": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 4.006035218427599e-80,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "B": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 4.006035218427599e-80,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "C": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 4.006035218427599e-80,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       }
+      }
+     },
+     {
+      "pulses": 26,
+      "unital": true,
+      "null_dimension": 1,
+      "smallest_nonzero_singular_value": 0.0009482544787954245,
+      "eigenvalues_of_modulus_one_other_than_one": 0,
+      "largest_modulus_of_another_eigenvalue": 0.9990491144460895,
+      "from": {
+       "A": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 9.279242629631507e-78,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "B": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 9.27713419004286e-78,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "C": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 9.279242629631507e-78,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       }
+      }
+     },
+     {
+      "pulses": 35,
+      "unital": true,
+      "null_dimension": 1,
+      "smallest_nonzero_singular_value": 0.028418964373333914,
+      "eigenvalues_of_modulus_one_other_than_one": 0,
+      "largest_modulus_of_another_eigenvalue": 0.968774681981349,
+      "from": {
+       "A": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 3.8584444472223715e-79,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "B": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 3.8584444472223715e-79,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "C": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 3.8584444472223715e-79,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       }
+      }
+     },
+     {
+      "pulses": 37,
+      "unital": true,
+      "null_dimension": 1,
+      "smallest_nonzero_singular_value": 0.0021944812308600016,
+      "eigenvalues_of_modulus_one_other_than_one": 0,
+      "largest_modulus_of_another_eigenvalue": 0.9977985045959661,
+      "from": {
+       "A": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 4.2969998816607613e-78,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "B": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 4.2991083212494074e-78,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "C": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 4.2969998816607613e-78,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       }
+      }
+     },
+     {
+      "pulses": 38,
+      "unital": true,
+      "null_dimension": 1,
+      "smallest_nonzero_singular_value": 0.032165248998829776,
+      "eigenvalues_of_modulus_one_other_than_one": 0,
+      "largest_modulus_of_another_eigenvalue": 0.96637822055584,
+      "from": {
+       "A": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 1.834342442122111e-79,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "B": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 1.834342442122111e-79,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "C": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 1.834342442122111e-79,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       }
+      }
+     },
+     {
+      "pulses": 47,
+      "unital": true,
+      "null_dimension": 1,
+      "smallest_nonzero_singular_value": 0.2557272786061621,
+      "eigenvalues_of_modulus_one_other_than_one": 0,
+      "largest_modulus_of_another_eigenvalue": 0.6228670630025758,
+      "from": {
+       "A": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 4.849411053886041e-80,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "B": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 4.849411053886041e-80,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "C": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 4.849411053886041e-80,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       }
+      }
+     },
+     {
+      "pulses": 49,
+      "unital": true,
+      "null_dimension": 1,
+      "smallest_nonzero_singular_value": 0.21969814961834527,
+      "eigenvalues_of_modulus_one_other_than_one": 0,
+      "largest_modulus_of_another_eigenvalue": 0.6756381332846838,
+      "from": {
+       "A": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 6.325318765938314e-80,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "B": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 6.1144748070737035e-80,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "C": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 6.325318765938314e-80,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       }
+      }
+     },
+     {
+      "pulses": 50,
+      "unital": true,
+      "null_dimension": 1,
+      "smallest_nonzero_singular_value": 0.12237748546440644,
+      "eigenvalues_of_modulus_one_other_than_one": 0,
+      "largest_modulus_of_another_eigenvalue": 0.8147806601080662,
+      "from": {
+       "A": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 2.0241020051002605e-79,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "B": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 2.0241020051002605e-79,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "C": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 2.0241020051002605e-79,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       }
+      }
+     },
+     {
+      "pulses": 59,
+      "unital": true,
+      "null_dimension": 1,
+      "smallest_nonzero_singular_value": 0.0009276981745897185,
+      "eigenvalues_of_modulus_one_other_than_one": 0,
+      "largest_modulus_of_another_eigenvalue": 0.9990706444601186,
+      "from": {
+       "A": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 3.731938071903605e-78,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "B": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 3.7340465114922513e-78,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "C": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 3.7340465114922513e-78,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       }
+      }
+     },
+     {
+      "pulses": 60,
+      "unital": true,
+      "null_dimension": 2,
+      "smallest_nonzero_singular_value": 0.0728196510192376,
+      "eigenvalues_of_modulus_one_other_than_one": 0,
+      "largest_modulus_of_another_eigenvalue": 0.9601445971343069,
+      "from": {
+       "A": {
+        "populations": [0.05555555555555555, 0.3333333333333333, 0.2777777777777778, 0.3333333333333333],
+        "largest_abs_log_ratio": 1.791759469228055,
+        "beta_fixed_on_the_first_gap": -1.296529331866315,
+        "beta_on_the_held_out_gaps": [0.11268091898045826, -0.2950024757744129],
+        "largest_relative_deviation_of_a_held_out_gap": 1.0869096565815888,
+        "class": "X",
+        "reason": "a held-out gap deviates by more than 1 percent"
+       },
+       "B": {
+        "populations": [0.37962962962962965, 0.19444444444444445, 0.23148148148148148, 0.19444444444444445],
+        "largest_abs_log_ratio": 0.6690496289808848,
+        "beta_fixed_on_the_first_gap": 0.4841288595626696,
+        "beta_on_the_held_out_gaps": [-0.10775631930914163, 0.28210970645391936],
+        "largest_relative_deviation_of_a_held_out_gap": 1.22257776453666,
+        "class": "X",
+        "reason": "a held-out gap deviates by more than 1 percent"
+       },
+       "C": {
+        "populations": [0.37962962962962965, 0.19444444444444445, 0.23148148148148148, 0.19444444444444445],
+        "largest_abs_log_ratio": 0.6690496289808848,
+        "beta_fixed_on_the_first_gap": 0.4841288595626696,
+        "beta_on_the_held_out_gaps": [-0.10775631930914163, 0.28210970645391936],
+        "largest_relative_deviation_of_a_held_out_gap": 1.22257776453666,
+        "class": "X",
+        "reason": "a held-out gap deviates by more than 1 percent"
+       }
+      }
+     },
+     {
+      "pulses": 61,
+      "unital": true,
+      "null_dimension": 1,
+      "smallest_nonzero_singular_value": 0.015346822738875148,
+      "eigenvalues_of_modulus_one_other_than_one": 0,
+      "largest_modulus_of_another_eigenvalue": 0.9840361365145037,
+      "from": {
+       "A": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 1.4168714035701823e-78,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "B": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 1.4168714035701823e-78,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "C": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 1.4168714035701823e-78,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       }
+      }
+     },
+     {
+      "pulses": 62,
+      "unital": true,
+      "null_dimension": 1,
+      "smallest_nonzero_singular_value": 0.2165279754288879,
+      "eigenvalues_of_modulus_one_other_than_one": 0,
+      "largest_modulus_of_another_eigenvalue": 0.7089568782086348,
+      "from": {
+       "A": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 1.1385573778688965e-79,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "B": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 1.1385573778688965e-79,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "C": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 1.1385573778688965e-79,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       }
+      }
+     },
+     {
+      "pulses": 71,
+      "unital": true,
+      "null_dimension": 1,
+      "smallest_nonzero_singular_value": 0.256591268865349,
+      "eigenvalues_of_modulus_one_other_than_one": 0,
+      "largest_modulus_of_another_eigenvalue": 0.656693699018484,
+      "from": {
+       "A": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 9.27713419004286e-80,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "B": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 9.27713419004286e-80,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "C": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 9.27713419004286e-80,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       }
+      }
+     },
+     {
+      "pulses": 72,
+      "unital": true,
+      "null_dimension": 2,
+      "smallest_nonzero_singular_value": 0.43797769293877425,
+      "eigenvalues_of_modulus_one_other_than_one": 0,
+      "largest_modulus_of_another_eigenvalue": 0.8470467861267398,
+      "from": {
+       "A": {
+        "populations": [0.05555555555555555, 0.3333333333333333, 0.2777777777777778, 0.3333333333333333],
+        "largest_abs_log_ratio": 1.791759469228055,
+        "beta_fixed_on_the_first_gap": -1.296529331866315,
+        "beta_on_the_held_out_gaps": [0.11268091898045826, -0.2950024757744129],
+        "largest_relative_deviation_of_a_held_out_gap": 1.0869096565815888,
+        "class": "X",
+        "reason": "a held-out gap deviates by more than 1 percent"
+       },
+       "B": {
+        "populations": [0.37962962962962965, 0.19444444444444445, 0.23148148148148148, 0.19444444444444445],
+        "largest_abs_log_ratio": 0.6690496289808848,
+        "beta_fixed_on_the_first_gap": 0.4841288595626696,
+        "beta_on_the_held_out_gaps": [-0.10775631930914163, 0.28210970645391936],
+        "largest_relative_deviation_of_a_held_out_gap": 1.22257776453666,
+        "class": "X",
+        "reason": "a held-out gap deviates by more than 1 percent"
+       },
+       "C": {
+        "populations": [0.37962962962962965, 0.19444444444444445, 0.23148148148148148, 0.19444444444444445],
+        "largest_abs_log_ratio": 0.6690496289808848,
+        "beta_fixed_on_the_first_gap": 0.4841288595626696,
+        "beta_on_the_held_out_gaps": [-0.10775631930914163, 0.28210970645391936],
+        "largest_relative_deviation_of_a_held_out_gap": 1.22257776453666,
+        "class": "X",
+        "reason": "a held-out gap deviates by more than 1 percent"
+       }
+      }
+     },
+     {
+      "pulses": 73,
+      "unital": true,
+      "null_dimension": 1,
+      "smallest_nonzero_singular_value": 0.0026372929282815305,
+      "eigenvalues_of_modulus_one_other_than_one": 0,
+      "largest_modulus_of_another_eigenvalue": 0.9973427865752083,
+      "from": {
+       "A": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 1.2256359328799806e-77,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "B": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 1.225425088921116e-77,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "C": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 1.2256359328799806e-77,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       }
+      }
+     },
+     {
+      "pulses": 74,
+      "unital": true,
+      "null_dimension": 1,
+      "smallest_nonzero_singular_value": 0.00871799922166604,
+      "eigenvalues_of_modulus_one_other_than_one": 0,
+      "largest_modulus_of_another_eigenvalue": 0.9911705358404581,
+      "from": {
+       "A": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 2.192777172191949e-78,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "B": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 2.194885611780595e-78,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "C": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 2.194885611780595e-78,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       }
+      }
+     },
+     {
+      "pulses": 83,
+      "unital": true,
+      "null_dimension": 1,
+      "smallest_nonzero_singular_value": 0.018687269684215833,
+      "eigenvalues_of_modulus_one_other_than_one": 0,
+      "largest_modulus_of_another_eigenvalue": 0.9801375592493381,
+      "from": {
+       "A": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 1.6635588354417766e-78,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "B": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 1.6635588354417766e-78,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "C": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 1.6635588354417766e-78,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       }
+      }
+     },
+     {
+      "pulses": 84,
+      "unital": true,
+      "null_dimension": 2,
+      "smallest_nonzero_singular_value": 0.49017852549764196,
+      "eigenvalues_of_modulus_one_other_than_one": 0,
+      "largest_modulus_of_another_eigenvalue": 0.9013425497599801,
+      "from": {
+       "A": {
+        "populations": [0.05555555555555555, 0.3333333333333333, 0.2777777777777778, 0.3333333333333333],
+        "largest_abs_log_ratio": 1.791759469228055,
+        "beta_fixed_on_the_first_gap": -1.296529331866315,
+        "beta_on_the_held_out_gaps": [0.11268091898045826, -0.2950024757744129],
+        "largest_relative_deviation_of_a_held_out_gap": 1.0869096565815888,
+        "class": "X",
+        "reason": "a held-out gap deviates by more than 1 percent"
+       },
+       "B": {
+        "populations": [0.37962962962962965, 0.19444444444444445, 0.23148148148148148, 0.19444444444444445],
+        "largest_abs_log_ratio": 0.6690496289808848,
+        "beta_fixed_on_the_first_gap": 0.4841288595626696,
+        "beta_on_the_held_out_gaps": [-0.10775631930914163, 0.28210970645391936],
+        "largest_relative_deviation_of_a_held_out_gap": 1.22257776453666,
+        "class": "X",
+        "reason": "a held-out gap deviates by more than 1 percent"
+       },
+       "C": {
+        "populations": [0.37962962962962965, 0.19444444444444445, 0.23148148148148148, 0.19444444444444445],
+        "largest_abs_log_ratio": 0.6690496289808848,
+        "beta_fixed_on_the_first_gap": 0.4841288595626696,
+        "beta_on_the_held_out_gaps": [-0.10775631930914163, 0.28210970645391936],
+        "largest_relative_deviation_of_a_held_out_gap": 1.22257776453666,
+        "class": "X",
+        "reason": "a held-out gap deviates by more than 1 percent"
+       }
+      }
+     },
+     {
+      "pulses": 85,
+      "unital": true,
+      "null_dimension": 1,
+      "smallest_nonzero_singular_value": 0.24511777672739257,
+      "eigenvalues_of_modulus_one_other_than_one": 0,
+      "largest_modulus_of_another_eigenvalue": 0.6514386903505182,
+      "from": {
+       "A": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 1.0542197943230523e-79,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "B": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 1.0542197943230523e-79,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "C": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 1.0542197943230523e-79,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       }
+      }
+     },
+     {
+      "pulses": 86,
+      "unital": true,
+      "null_dimension": 1,
+      "smallest_nonzero_singular_value": 0.01552888729804916,
+      "eigenvalues_of_modulus_one_other_than_one": 0,
+      "largest_modulus_of_another_eigenvalue": 0.9840034355691204,
+      "from": {
+       "A": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 7.084357017850912e-79,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "B": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 7.084357017850912e-79,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "C": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 7.084357017850912e-79,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       }
+      }
+     },
+     {
+      "pulses": 95,
+      "unital": true,
+      "null_dimension": 1,
+      "smallest_nonzero_singular_value": 0.05699830559155779,
+      "eigenvalues_of_modulus_one_other_than_one": 0,
+      "largest_modulus_of_another_eigenvalue": 0.9367636102912816,
+      "from": {
+       "A": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 6.072306015300781e-79,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "B": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 6.05122161941432e-79,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "C": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 6.072306015300781e-79,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       }
+      }
+     },
+     {
+      "pulses": 96,
+      "unital": true,
+      "null_dimension": 2,
+      "smallest_nonzero_singular_value": 0.02947082246139054,
+      "eigenvalues_of_modulus_one_other_than_one": 0,
+      "largest_modulus_of_another_eigenvalue": 0.9847134853154291,
+      "from": {
+       "A": {
+        "populations": [0.05555555555555555, 0.3333333333333333, 0.2777777777777778, 0.3333333333333333],
+        "largest_abs_log_ratio": 1.791759469228055,
+        "beta_fixed_on_the_first_gap": -1.296529331866315,
+        "beta_on_the_held_out_gaps": [0.11268091898045826, -0.2950024757744129],
+        "largest_relative_deviation_of_a_held_out_gap": 1.0869096565815888,
+        "class": "X",
+        "reason": "a held-out gap deviates by more than 1 percent"
+       },
+       "B": {
+        "populations": [0.37962962962962965, 0.19444444444444445, 0.23148148148148148, 0.19444444444444445],
+        "largest_abs_log_ratio": 0.6690496289808848,
+        "beta_fixed_on_the_first_gap": 0.4841288595626696,
+        "beta_on_the_held_out_gaps": [-0.10775631930914163, 0.28210970645391936],
+        "largest_relative_deviation_of_a_held_out_gap": 1.22257776453666,
+        "class": "X",
+        "reason": "a held-out gap deviates by more than 1 percent"
+       },
+       "C": {
+        "populations": [0.37962962962962965, 0.19444444444444445, 0.23148148148148148, 0.19444444444444445],
+        "largest_abs_log_ratio": 0.6690496289808848,
+        "beta_fixed_on_the_first_gap": 0.4841288595626696,
+        "beta_on_the_held_out_gaps": [-0.10775631930914163, 0.28210970645391936],
+        "largest_relative_deviation_of_a_held_out_gap": 1.22257776453666,
+        "class": "X",
+        "reason": "a held-out gap deviates by more than 1 percent"
+       }
+      }
+     },
+     {
+      "pulses": 97,
+      "unital": true,
+      "null_dimension": 1,
+      "smallest_nonzero_singular_value": 0.0003333987010967282,
+      "eigenvalues_of_modulus_one_other_than_one": 0,
+      "largest_modulus_of_another_eigenvalue": 0.9996664330696265,
+      "from": {
+       "A": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 2.2650966500825102e-77,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "B": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 2.2650966500825102e-77,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "C": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 2.2650966500825102e-77,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       }
+      }
+     },
+     {
+      "pulses": 98,
+      "unital": true,
+      "null_dimension": 1,
+      "smallest_nonzero_singular_value": 0.03696879258637383,
+      "eigenvalues_of_modulus_one_other_than_one": 0,
+      "largest_modulus_of_another_eigenvalue": 0.9610660575519848,
+      "from": {
+       "A": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 2.256030359851332e-79,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "B": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 2.256030359851332e-79,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "C": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 2.256030359851332e-79,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       }
+      }
+     },
+     {
+      "pulses": 107,
+      "unital": true,
+      "null_dimension": 1,
+      "smallest_nonzero_singular_value": 0.08245508020797712,
+      "eigenvalues_of_modulus_one_other_than_one": 0,
+      "largest_modulus_of_another_eigenvalue": 0.903392587290688,
+      "from": {
+       "A": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 1.6445828791439616e-79,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "B": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 1.6445828791439616e-79,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "C": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 1.6656672750304227e-79,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       }
+      }
+     },
+     {
+      "pulses": 108,
+      "unital": true,
+      "null_dimension": 2,
+      "smallest_nonzero_singular_value": 0.2785035620550089,
+      "eigenvalues_of_modulus_one_other_than_one": 0,
+      "largest_modulus_of_another_eigenvalue": 0.8415699343317379,
+      "from": {
+       "A": {
+        "populations": [0.05555555555555555, 0.3333333333333333, 0.2777777777777778, 0.3333333333333333],
+        "largest_abs_log_ratio": 1.791759469228055,
+        "beta_fixed_on_the_first_gap": -1.296529331866315,
+        "beta_on_the_held_out_gaps": [0.11268091898045826, -0.2950024757744129],
+        "largest_relative_deviation_of_a_held_out_gap": 1.0869096565815888,
+        "class": "X",
+        "reason": "a held-out gap deviates by more than 1 percent"
+       },
+       "B": {
+        "populations": [0.37962962962962965, 0.19444444444444445, 0.23148148148148148, 0.19444444444444445],
+        "largest_abs_log_ratio": 0.6690496289808848,
+        "beta_fixed_on_the_first_gap": 0.4841288595626696,
+        "beta_on_the_held_out_gaps": [-0.10775631930914163, 0.28210970645391936],
+        "largest_relative_deviation_of_a_held_out_gap": 1.22257776453666,
+        "class": "X",
+        "reason": "a held-out gap deviates by more than 1 percent"
+       },
+       "C": {
+        "populations": [0.37962962962962965, 0.19444444444444445, 0.23148148148148148, 0.19444444444444445],
+        "largest_abs_log_ratio": 0.6690496289808848,
+        "beta_fixed_on_the_first_gap": 0.4841288595626696,
+        "beta_on_the_held_out_gaps": [-0.10775631930914163, 0.28210970645391936],
+        "largest_relative_deviation_of_a_held_out_gap": 1.22257776453666,
+        "class": "X",
+        "reason": "a held-out gap deviates by more than 1 percent"
+       }
+      }
+     },
+     {
+      "pulses": 109,
+      "unital": true,
+      "null_dimension": 1,
+      "smallest_nonzero_singular_value": 0.23751532976755244,
+      "eigenvalues_of_modulus_one_other_than_one": 0,
+      "largest_modulus_of_another_eigenvalue": 0.826877731868552,
+      "from": {
+       "A": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 1.9608488174408773e-79,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "B": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 1.9608488174408773e-79,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "C": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 1.9819332133273384e-79,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       }
+      }
+     },
+     {
+      "pulses": 110,
+      "unital": true,
+      "null_dimension": 1,
+      "smallest_nonzero_singular_value": 0.2210235275268542,
+      "eigenvalues_of_modulus_one_other_than_one": 0,
+      "largest_modulus_of_another_eigenvalue": 0.710305999804659,
+      "from": {
+       "A": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 2.319283547510715e-79,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "B": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 2.3403679433971762e-79,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "C": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 2.319283547510715e-79,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       }
+      }
+     },
+     {
+      "pulses": 119,
+      "unital": true,
+      "null_dimension": 1,
+      "smallest_nonzero_singular_value": 0.03225622258845873,
+      "eigenvalues_of_modulus_one_other_than_one": 0,
+      "largest_modulus_of_another_eigenvalue": 0.9663353074223728,
+      "from": {
+       "A": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 1.271389071953601e-78,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "B": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 1.271389071953601e-78,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       },
+       "C": {
+        "populations": [0.25, 0.25, 0.25, 0.25],
+        "largest_abs_log_ratio": 1.271389071953601e-78,
+        "class": "N",
+        "reason": "every log ratio is zero"
+       }
+      }
+     }
+    ]
+   }
+  }
+ },
+ "tier_2": {
+  "classes_of_all_48_stationary_populations": {"N": 9, "P": 0, "X": 39},
+  "programs_unital": [[0, 0], [1, 1], [2, 2], [3, 3]],
+  "classes_of_the_unital_programs": {"N": 9, "P": 0, "X": 3},
+  "classes_of_the_feedback_programs": {"N": 0, "P": 0, "X": 36},
+  "feedback_programs_with_four_occupied_frames": 12,
+  "smallest_relative_deviation_of_a_held_out_gap_on_a_feedback_program": 0.6877216661257051,
+  "closest_feedback_reading": {"program": [1, 0], "preparation": "B", "relative_deviation_of_a_held_out_gap": 0.6877216661257051},
+  "rows": [
+   {
+    "pulses_after_click": 0,
+    "pulses_after_no_click": 0,
+    "unital": true,
+    "null_dimension": 10,
+    "smallest_nonzero_singular_value": 1.0,
+    "eigenvalues_of_modulus_one_other_than_one": 0,
+    "largest_modulus_of_another_eigenvalue": 0.0,
+    "from": {
+     "A": {
+      "populations": [0.08333333333333333, 0.25, 0.4166666666666667, 0.25],
+      "largest_abs_log_ratio": 1.6094379124341003,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": -0.7949633201719064},
+       {"frames": [0, 2], "line": 3.0, "beta": -0.5364793041447001},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": -0.3036489684962033},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": -0.3157075978117483},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": 0.0},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": 0.826533221577739}
+      ],
+      "beta_fixed_on_the_first_gap": -0.7949633201719064,
+      "beta_on_the_held_out_gaps": [-0.3157075978117483, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 2.039712400062692,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     "B": {
+      "populations": [0.32416313836327243, 0.2611645496846301, 0.25917019497006094, 0.15550211698203656],
+      "largest_abs_log_ratio": 0.7345875569798409,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": 0.15636870483839505},
+       {"frames": [0, 2], "line": 3.0, "beta": 0.0745873110712834},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": 0.203035007206678},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": 0.00473766185215364},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": 0.2318763681995566},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": 0.826533221577739}
+      ],
+      "beta_fixed_on_the_first_gap": 0.15636870483839505,
+      "beta_on_the_held_out_gaps": [0.00473766185215364, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 4.285796940199447,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     "C": {
+      "populations": [0.4444444444444444, 0.3333333333333333, 0.1388888888888889, 0.08333333333333333],
+      "largest_abs_log_ratio": 1.6739764335716716,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": 0.20816870321691064},
+       {"frames": [0, 2], "line": 3.0, "beta": 0.3877169366018936},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": 0.4626757069659439},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": 0.5410694357726649},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": 0.6199696856577434},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": 0.826533221577739}
+      ],
+      "beta_fixed_on_the_first_gap": 0.20816870321691064,
+      "beta_on_the_held_out_gaps": [0.5410694357726649, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 2.970497047851117,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     }
+    },
+    "same_population_from_every_preparation": false,
+    "class": "X"
+   },
+   {
+    "pulses_after_click": 0,
+    "pulses_after_no_click": 1,
+    "unital": false,
+    "null_dimension": 1,
+    "smallest_nonzero_singular_value": 0.03686824635039883,
+    "eigenvalues_of_modulus_one_other_than_one": 0,
+    "largest_modulus_of_another_eigenvalue": 0.9663477569920236,
+    "from": {
+     "A": {
+      "populations": [0.08333333333333333, 0.25, 0.4166666666666667, 0.25],
+      "largest_abs_log_ratio": 1.6094379124341003,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": -0.7949633201719064},
+       {"frames": [0, 2], "line": 3.0, "beta": -0.5364793041447001},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": -0.3036489684962033},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": -0.3157075978117483},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": 0.0},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": 0.826533221577739}
+      ],
+      "beta_fixed_on_the_first_gap": -0.7949633201719064,
+      "beta_on_the_held_out_gaps": [-0.3157075978117483, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 2.039712400062692,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     "B": {
+      "populations": [0.08333333333333333, 0.25, 0.4166666666666667, 0.25],
+      "largest_abs_log_ratio": 1.6094379124341003,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": -0.7949633201719064},
+       {"frames": [0, 2], "line": 3.0, "beta": -0.5364793041447001},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": -0.3036489684962033},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": -0.3157075978117483},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": 0.0},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": 0.826533221577739}
+      ],
+      "beta_fixed_on_the_first_gap": -0.7949633201719064,
+      "beta_on_the_held_out_gaps": [-0.3157075978117483, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 2.039712400062692,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     "C": {
+      "populations": [0.08333333333333333, 0.25, 0.4166666666666667, 0.25],
+      "largest_abs_log_ratio": 1.6094379124341003,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": -0.7949633201719064},
+       {"frames": [0, 2], "line": 3.0, "beta": -0.5364793041447001},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": -0.3036489684962033},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": -0.3157075978117483},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": 0.0},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": 0.826533221577739}
+      ],
+      "beta_fixed_on_the_first_gap": -0.7949633201719064,
+      "beta_on_the_held_out_gaps": [-0.3157075978117483, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 2.039712400062692,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     }
+    },
+    "same_population_from_every_preparation": true,
+    "class": "X"
+   },
+   {
+    "pulses_after_click": 0,
+    "pulses_after_no_click": 2,
+    "unital": false,
+    "null_dimension": 1,
+    "smallest_nonzero_singular_value": 0.13067132127608785,
+    "eigenvalues_of_modulus_one_other_than_one": 0,
+    "largest_modulus_of_another_eigenvalue": 0.8654434408307005,
+    "from": {
+     "A": {
+      "populations": [0.08333333333333333, 0.25, 0.4166666666666667, 0.25],
+      "largest_abs_log_ratio": 1.6094379124341003,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": -0.7949633201719064},
+       {"frames": [0, 2], "line": 3.0, "beta": -0.5364793041447001},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": -0.3036489684962033},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": -0.3157075978117483},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": 0.0},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": 0.826533221577739}
+      ],
+      "beta_fixed_on_the_first_gap": -0.7949633201719064,
+      "beta_on_the_held_out_gaps": [-0.3157075978117483, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 2.039712400062692,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     "B": {
+      "populations": [0.08333333333333333, 0.25, 0.4166666666666667, 0.25],
+      "largest_abs_log_ratio": 1.6094379124341003,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": -0.7949633201719064},
+       {"frames": [0, 2], "line": 3.0, "beta": -0.5364793041447001},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": -0.3036489684962033},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": -0.3157075978117483},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": 0.0},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": 0.826533221577739}
+      ],
+      "beta_fixed_on_the_first_gap": -0.7949633201719064,
+      "beta_on_the_held_out_gaps": [-0.3157075978117483, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 2.039712400062692,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     "C": {
+      "populations": [0.08333333333333333, 0.25, 0.4166666666666667, 0.25],
+      "largest_abs_log_ratio": 1.6094379124341003,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": -0.7949633201719064},
+       {"frames": [0, 2], "line": 3.0, "beta": -0.5364793041447001},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": -0.3036489684962033},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": -0.3157075978117483},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": 0.0},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": 0.826533221577739}
+      ],
+      "beta_fixed_on_the_first_gap": -0.7949633201719064,
+      "beta_on_the_held_out_gaps": [-0.3157075978117483, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 2.039712400062692,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     }
+    },
+    "same_population_from_every_preparation": true,
+    "class": "X"
+   },
+   {
+    "pulses_after_click": 0,
+    "pulses_after_no_click": 3,
+    "unital": false,
+    "null_dimension": 1,
+    "smallest_nonzero_singular_value": 0.10898661907622259,
+    "eigenvalues_of_modulus_one_other_than_one": 0,
+    "largest_modulus_of_another_eigenvalue": 0.8876818945705981,
+    "from": {
+     "A": {
+      "populations": [0.08333333333333333, 0.25, 0.4166666666666667, 0.25],
+      "largest_abs_log_ratio": 1.6094379124341003,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": -0.7949633201719064},
+       {"frames": [0, 2], "line": 3.0, "beta": -0.5364793041447001},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": -0.3036489684962033},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": -0.3157075978117483},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": 0.0},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": 0.826533221577739}
+      ],
+      "beta_fixed_on_the_first_gap": -0.7949633201719064,
+      "beta_on_the_held_out_gaps": [-0.3157075978117483, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 2.039712400062692,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     "B": {
+      "populations": [0.08333333333333333, 0.25, 0.4166666666666667, 0.25],
+      "largest_abs_log_ratio": 1.6094379124341003,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": -0.7949633201719064},
+       {"frames": [0, 2], "line": 3.0, "beta": -0.5364793041447001},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": -0.3036489684962033},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": -0.3157075978117483},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": 0.0},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": 0.826533221577739}
+      ],
+      "beta_fixed_on_the_first_gap": -0.7949633201719064,
+      "beta_on_the_held_out_gaps": [-0.3157075978117483, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 2.039712400062692,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     "C": {
+      "populations": [0.08333333333333333, 0.25, 0.4166666666666667, 0.25],
+      "largest_abs_log_ratio": 1.6094379124341003,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": -0.7949633201719064},
+       {"frames": [0, 2], "line": 3.0, "beta": -0.5364793041447001},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": -0.3036489684962033},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": -0.3157075978117483},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": 0.0},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": 0.826533221577739}
+      ],
+      "beta_fixed_on_the_first_gap": -0.7949633201719064,
+      "beta_on_the_held_out_gaps": [-0.3157075978117483, 0.826533221577739],
+      "largest_relative_deviation_of_a_held_out_gap": 2.039712400062692,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     }
+    },
+    "same_population_from_every_preparation": true,
+    "class": "X"
+   },
+   {
+    "pulses_after_click": 1,
+    "pulses_after_no_click": 0,
+    "unital": false,
+    "null_dimension": 9,
+    "smallest_nonzero_singular_value": 0.34119020046578974,
+    "eigenvalues_of_modulus_one_other_than_one": 0,
+    "largest_modulus_of_another_eigenvalue": 0.7076632275387409,
+    "from": {
+     "A": {
+      "populations": [0.37778157489809017, 0.2876096374303694, 0.09868745331796948, 0.23592133435357096],
+      "largest_abs_log_ratio": 1.3423583654314066,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": 0.19733629269569855},
+       {"frames": [0, 2], "line": 3.0, "beta": 0.44745278847713554},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": 0.13013082945972262},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": 0.6610777793155418},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": 0.08859556895020798},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": -1.4101823157409032}
+      ],
+      "beta_fixed_on_the_first_gap": 0.19733629269569855,
+      "beta_on_the_held_out_gaps": [0.6610777793155418, -1.4101823157409032],
+      "largest_relative_deviation_of_a_held_out_gap": 8.146086999391784,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     "B": {
+      "populations": [0.41573778817318796, 0.27286130616332865, 0.16027731330605077, 0.15112359235743258],
+      "largest_abs_log_ratio": 1.0119567501706956,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": 0.30470439298040514},
+       {"frames": [0, 2], "line": 3.0, "beta": 0.3177164071706778},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": 0.27969796671820313},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": 0.32882999407545843},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": 0.26424314535099425},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": 0.09515258016409933}
+      ],
+      "beta_fixed_on_the_first_gap": 0.30470439298040514,
+      "beta_on_the_held_out_gaps": [0.32882999407545843, 0.09515258016409933],
+      "largest_relative_deviation_of_a_held_out_gap": 0.6877216661257051,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     "C": {
+      "populations": [0.49351915137190394, 0.3396016062383949, 0.08589235333077269, 0.0809868890589285],
+      "largest_abs_log_ratio": 1.8072743872573405,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": 0.27047588587167015},
+       {"frames": [0, 2], "line": 3.0, "beta": 0.5828222861995593},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": 0.4995183552385009},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": 0.8495979608706207},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": 0.6410743861744089},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": 0.09515258016409933}
+      ],
+      "beta_fixed_on_the_first_gap": 0.27047588587167015,
+      "beta_on_the_held_out_gaps": [0.8495979608706207, 0.09515258016409933],
+      "largest_relative_deviation_of_a_held_out_gap": 2.1411227589941992,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     }
+    },
+    "same_population_from_every_preparation": false,
+    "class": "X"
+   },
+   {
+    "pulses_after_click": 1,
+    "pulses_after_no_click": 1,
+    "unital": true,
+    "null_dimension": 1,
+    "smallest_nonzero_singular_value": 0.03999268269794706,
+    "eigenvalues_of_modulus_one_other_than_one": 0,
+    "largest_modulus_of_another_eigenvalue": 0.9578556372472898,
+    "from": {
+     "A": {
+      "populations": [0.25, 0.25, 0.25, 0.25],
+      "largest_abs_log_ratio": 2.319283547510715e-80,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": 1.6782493408884398e-80},
+       {"frames": [0, 2], "line": 3.0, "beta": 6.325318765938314e-81},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": 1.7482751089698418e-81},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": -2.6061746580182793e-81},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": -7.071921369996576e-81},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": -1.8763398047103842e-80}
+      ],
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     "B": {
+      "populations": [0.25, 0.25, 0.25, 0.25],
+      "largest_abs_log_ratio": 2.319283547510715e-80,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": 1.6782493408884398e-80},
+       {"frames": [0, 2], "line": 3.0, "beta": 6.325318765938314e-81},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": 1.7482751089698418e-81},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": -1.9546309935137093e-81},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": -7.071921369996576e-81},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": -2.0469161505931466e-80}
+      ],
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     "C": {
+      "populations": [0.25, 0.25, 0.25, 0.25],
+      "largest_abs_log_ratio": 2.1084395886461046e-80,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": 1.5256812189894907e-80},
+       {"frames": [0, 2], "line": 3.0, "beta": 5.622505569722945e-81},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": 1.7482751089698418e-81},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": -2.6061746580182793e-81},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": -7.071921369996576e-81},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": -1.8763398047103842e-80}
+      ],
+      "class": "N",
+      "reason": "every log ratio is zero"
+     }
+    },
+    "same_population_from_every_preparation": true,
+    "class": "N"
+   },
+   {
+    "pulses_after_click": 1,
+    "pulses_after_no_click": 2,
+    "unital": false,
+    "null_dimension": 1,
+    "smallest_nonzero_singular_value": 0.131179962990722,
+    "eigenvalues_of_modulus_one_other_than_one": 0,
+    "largest_modulus_of_another_eigenvalue": 0.8489550538465896,
+    "from": {
+     "A": {
+      "populations": [0.2504773327825834, 0.23105356016760512, 0.2828853836818439, 0.23558372336796762],
+      "largest_abs_log_ratio": 0.2023922651055716,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": 0.05840873222374986},
+       {"frames": [0, 2], "line": 3.0, "beta": -0.04055779413738018},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": 0.01694347405551974},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": -0.12508529889532258},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": -0.008683464844735676},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": 0.2960604930525257}
+      ],
+      "beta_fixed_on_the_first_gap": 0.05840873222374986,
+      "beta_on_the_held_out_gaps": [-0.12508529889532258, 0.2960604930525257],
+      "largest_relative_deviation_of_a_held_out_gap": 4.068771085775135,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     "B": {
+      "populations": [0.2504773327825834, 0.23105356016760512, 0.2828853836818439, 0.23558372336796762],
+      "largest_abs_log_ratio": 0.2023922651055716,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": 0.05840873222374986},
+       {"frames": [0, 2], "line": 3.0, "beta": -0.04055779413738018},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": 0.01694347405551974},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": -0.12508529889532258},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": -0.008683464844735676},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": 0.2960604930525257}
+      ],
+      "beta_fixed_on_the_first_gap": 0.05840873222374986,
+      "beta_on_the_held_out_gaps": [-0.12508529889532258, 0.2960604930525257],
+      "largest_relative_deviation_of_a_held_out_gap": 4.068771085775135,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     "C": {
+      "populations": [0.2504773327825834, 0.23105356016760512, 0.2828853836818439, 0.23558372336796762],
+      "largest_abs_log_ratio": 0.2023922651055716,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": 0.05840873222374986},
+       {"frames": [0, 2], "line": 3.0, "beta": -0.04055779413738018},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": 0.01694347405551974},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": -0.12508529889532258},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": -0.008683464844735676},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": 0.2960604930525257}
+      ],
+      "beta_fixed_on_the_first_gap": 0.05840873222374986,
+      "beta_on_the_held_out_gaps": [-0.12508529889532258, 0.2960604930525257],
+      "largest_relative_deviation_of_a_held_out_gap": 4.068771085775135,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     }
+    },
+    "same_population_from_every_preparation": true,
+    "class": "X"
+   },
+   {
+    "pulses_after_click": 1,
+    "pulses_after_no_click": 3,
+    "unital": false,
+    "null_dimension": 1,
+    "smallest_nonzero_singular_value": 0.19498851773513304,
+    "eigenvalues_of_modulus_one_other_than_one": 0,
+    "largest_modulus_of_another_eigenvalue": 0.8047236707330772,
+    "from": {
+     "A": {
+      "populations": [0.5100711003103999, 0.12555019131775272, 0.16898359769615556, 0.1953951106756918],
+      "largest_abs_log_ratio": 1.4018445189351316,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": 1.0143842232900104},
+       {"frames": [0, 2], "line": 3.0, "beta": 0.36824949107136984},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": 0.2652065774376981},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": -0.18361545417878436},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": -0.19781067131066254},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": -0.23497423223960448}
+      ],
+      "beta_fixed_on_the_first_gap": 1.0143842232900104,
+      "beta_on_the_held_out_gaps": [-0.18361545417878436, -0.23497423223960448],
+      "largest_relative_deviation_of_a_held_out_gap": 1.2316422385568055,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     "B": {
+      "populations": [0.5100711003103999, 0.12555019131775272, 0.16898359769615556, 0.1953951106756918],
+      "largest_abs_log_ratio": 1.4018445189351316,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": 1.0143842232900104},
+       {"frames": [0, 2], "line": 3.0, "beta": 0.36824949107136984},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": 0.2652065774376981},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": -0.18361545417878436},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": -0.19781067131066254},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": -0.23497423223960448}
+      ],
+      "beta_fixed_on_the_first_gap": 1.0143842232900104,
+      "beta_on_the_held_out_gaps": [-0.18361545417878436, -0.23497423223960448],
+      "largest_relative_deviation_of_a_held_out_gap": 1.2316422385568055,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     "C": {
+      "populations": [0.5100711003103999, 0.12555019131775272, 0.16898359769615556, 0.1953951106756918],
+      "largest_abs_log_ratio": 1.4018445189351316,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": 1.0143842232900104},
+       {"frames": [0, 2], "line": 3.0, "beta": 0.36824949107136984},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": 0.2652065774376981},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": -0.18361545417878436},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": -0.19781067131066254},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": -0.23497423223960448}
+      ],
+      "beta_fixed_on_the_first_gap": 1.0143842232900104,
+      "beta_on_the_held_out_gaps": [-0.18361545417878436, -0.23497423223960448],
+      "largest_relative_deviation_of_a_held_out_gap": 1.2316422385568055,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     }
+    },
+    "same_population_from_every_preparation": true,
+    "class": "X"
+   },
+   {
+    "pulses_after_click": 2,
+    "pulses_after_no_click": 0,
+    "unital": false,
+    "null_dimension": 9,
+    "smallest_nonzero_singular_value": 0.7569126747917889,
+    "eigenvalues_of_modulus_one_other_than_one": 0,
+    "largest_modulus_of_another_eigenvalue": 0.26143543631068294,
+    "from": {
+     "A": {
+      "populations": [0.2556020492437754, 0.40348090295090466, 0.14528603498175072, 0.19563101282356923],
+      "largest_abs_log_ratio": 1.0214247037534367,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": -0.33033187105791717},
+       {"frames": [0, 2], "line": 3.0, "beta": 0.18830576183958095},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": 0.07390517706245256},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": 0.6312751838684162},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": 0.32373741231276787},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": -0.48140692644432004}
+      ],
+      "beta_fixed_on_the_first_gap": -0.33033187105791717,
+      "beta_on_the_held_out_gaps": [0.6312751838684162, -0.48140692644432004],
+      "largest_relative_deviation_of_a_held_out_gap": 2.9110332340827463,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     "B": {
+      "populations": [0.37773943839097396, 0.30889776033499045, 0.17476966950020736, 0.13859313177382818],
+      "largest_abs_log_ratio": 1.002662110279227,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": 0.14558555740368342},
+       {"frames": [0, 2], "line": 3.0, "beta": 0.2569119029283134},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": 0.27712899143483927},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": 0.35199595353629165},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": 0.3584273046629732},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": 0.3752648005062104}
+      ],
+      "beta_fixed_on_the_first_gap": 0.14558555740368342,
+      "beta_on_the_held_out_gaps": [0.35199595353629165, 0.3752648005062104],
+      "largest_relative_deviation_of_a_held_out_gap": 1.5776238192753307,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     "C": {
+      "populations": [0.4731558970961848, 0.35891348382515076, 0.09365878360806956, 0.07427183547059488],
+      "largest_abs_log_ratio": 1.8516931114961968,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": 0.19996407783821207},
+       {"frames": [0, 2], "line": 3.0, "beta": 0.5399222366673033},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": 0.511795388670739},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": 0.8302811685658528},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": 0.704517737521674},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": 0.3752648005062104}
+      ],
+      "beta_fixed_on_the_first_gap": 0.19996407783821207,
+      "beta_on_the_held_out_gaps": [0.8302811685658528, 0.3752648005062104],
+      "largest_relative_deviation_of_a_held_out_gap": 3.1521516141395196,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     }
+    },
+    "same_population_from_every_preparation": false,
+    "class": "X"
+   },
+   {
+    "pulses_after_click": 2,
+    "pulses_after_no_click": 1,
+    "unital": false,
+    "null_dimension": 1,
+    "smallest_nonzero_singular_value": 0.04309757989067718,
+    "eigenvalues_of_modulus_one_other_than_one": 0,
+    "largest_modulus_of_another_eigenvalue": 0.9540752547827455,
+    "from": {
+     "A": {
+      "populations": [0.21374551452977783, 0.2690875184722162, 0.24317309310891583, 0.27399387388909013],
+      "largest_abs_log_ratio": 0.24831962512843228,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": -0.16661086405390124},
+       {"frames": [0, 2], "line": 3.0, "beta": -0.0429957947143133},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": -0.06863385637077218},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": 0.06258407906671987},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": -0.008080735506588842},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": -0.19308362186821995}
+      ],
+      "beta_fixed_on_the_first_gap": -0.16661086405390124,
+      "beta_on_the_held_out_gaps": [0.06258407906671987, -0.19308362186821995],
+      "largest_relative_deviation_of_a_held_out_gap": 1.3756302412937065,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     "B": {
+      "populations": [0.21374551452977783, 0.2690875184722162, 0.24317309310891583, 0.27399387388909013],
+      "largest_abs_log_ratio": 0.24831962512843228,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": -0.16661086405390124},
+       {"frames": [0, 2], "line": 3.0, "beta": -0.0429957947143133},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": -0.06863385637077218},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": 0.06258407906671987},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": -0.008080735506588842},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": -0.19308362186821995}
+      ],
+      "beta_fixed_on_the_first_gap": -0.16661086405390124,
+      "beta_on_the_held_out_gaps": [0.06258407906671987, -0.19308362186821995],
+      "largest_relative_deviation_of_a_held_out_gap": 1.3756302412937065,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     "C": {
+      "populations": [0.21374551452977783, 0.2690875184722162, 0.24317309310891583, 0.27399387388909013],
+      "largest_abs_log_ratio": 0.24831962512843228,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": -0.16661086405390124},
+       {"frames": [0, 2], "line": 3.0, "beta": -0.0429957947143133},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": -0.06863385637077218},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": 0.06258407906671987},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": -0.008080735506588842},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": -0.19308362186821995}
+      ],
+      "beta_fixed_on_the_first_gap": -0.16661086405390124,
+      "beta_on_the_held_out_gaps": [0.06258407906671987, -0.19308362186821995],
+      "largest_relative_deviation_of_a_held_out_gap": 1.3756302412937065,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     }
+    },
+    "same_population_from_every_preparation": true,
+    "class": "X"
+   },
+   {
+    "pulses_after_click": 2,
+    "pulses_after_no_click": 2,
+    "unital": true,
+    "null_dimension": 1,
+    "smallest_nonzero_singular_value": 0.13767367793651533,
+    "eigenvalues_of_modulus_one_other_than_one": 0,
+    "largest_modulus_of_another_eigenvalue": 0.8353853020614721,
+    "from": {
+     "A": {
+      "populations": [0.25, 0.25, 0.25, 0.25],
+      "largest_abs_log_ratio": 1.2650637531876628e-80,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": 6.1027248759579625e-81},
+       {"frames": [0, 2], "line": 3.0, "beta": 4.2168791772922093e-81},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": 3.4965502179396836e-81},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": 2.6061746580182793e-81},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": 1.8858456986657535e-81},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": 3.4115269176552443e-81}
+      ],
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     "B": {
+      "populations": [0.25, 0.25, 0.25, 0.25],
+      "largest_abs_log_ratio": 1.2650637531876628e-80,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": 7.628406094947454e-81},
+       {"frames": [0, 2], "line": 3.0, "beta": 4.2168791772922093e-81},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": 3.4965502179396836e-81},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": 2.6061746580182793e-81},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": 1.8858456986657535e-81},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": 0.0}
+      ],
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     "C": {
+      "populations": [0.25, 0.25, 0.25, 0.25],
+      "largest_abs_log_ratio": 1.4759077120522733e-80,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": 7.628406094947454e-81},
+       {"frames": [0, 2], "line": 3.0, "beta": 4.919692373507578e-81},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": 4.0793085875962976e-81},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": 2.6061746580182793e-81},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": 1.8858456986657535e-81},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": -1.7057634588276222e-81}
+      ],
+      "class": "N",
+      "reason": "every log ratio is zero"
+     }
+    },
+    "same_population_from_every_preparation": true,
+    "class": "N"
+   },
+   {
+    "pulses_after_click": 2,
+    "pulses_after_no_click": 3,
+    "unital": false,
+    "null_dimension": 1,
+    "smallest_nonzero_singular_value": 0.20179234823226552,
+    "eigenvalues_of_modulus_one_other_than_one": 0,
+    "largest_modulus_of_another_eigenvalue": 0.8269101188832914,
+    "from": {
+     "A": {
+      "populations": [0.5112145193412172, 0.13627054740401404, 0.1470921353267213, 0.20542279792804743],
+      "largest_abs_log_ratio": 1.322147076319011,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": 0.9567146120496967},
+       {"frames": [0, 2], "line": 3.0, "beta": 0.4152433812524011},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": 0.25199293975489556},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": -0.047228261639205724},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": -0.1835490063319566},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": -0.5404413493092752}
+      ],
+      "beta_fixed_on_the_first_gap": 0.9567146120496967,
+      "beta_on_the_held_out_gaps": [-0.047228261639205724, -0.5404413493092752],
+      "largest_relative_deviation_of_a_held_out_gap": 1.5648929602438244,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     "B": {
+      "populations": [0.5112145193412172, 0.13627054740401404, 0.1470921353267213, 0.20542279792804743],
+      "largest_abs_log_ratio": 1.322147076319011,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": 0.9567146120496967},
+       {"frames": [0, 2], "line": 3.0, "beta": 0.4152433812524011},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": 0.25199293975489556},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": -0.047228261639205724},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": -0.1835490063319566},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": -0.5404413493092752}
+      ],
+      "beta_fixed_on_the_first_gap": 0.9567146120496967,
+      "beta_on_the_held_out_gaps": [-0.047228261639205724, -0.5404413493092752],
+      "largest_relative_deviation_of_a_held_out_gap": 1.5648929602438244,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     "C": {
+      "populations": [0.5112145193412172, 0.13627054740401404, 0.1470921353267213, 0.20542279792804743],
+      "largest_abs_log_ratio": 1.322147076319011,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": 0.9567146120496967},
+       {"frames": [0, 2], "line": 3.0, "beta": 0.4152433812524011},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": 0.25199293975489556},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": -0.047228261639205724},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": -0.1835490063319566},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": -0.5404413493092752}
+      ],
+      "beta_fixed_on_the_first_gap": 0.9567146120496967,
+      "beta_on_the_held_out_gaps": [-0.047228261639205724, -0.5404413493092752],
+      "largest_relative_deviation_of_a_held_out_gap": 1.5648929602438244,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     }
+    },
+    "same_population_from_every_preparation": true,
+    "class": "X"
+   },
+   {
+    "pulses_after_click": 3,
+    "pulses_after_no_click": 0,
+    "unital": false,
+    "null_dimension": 9,
+    "smallest_nonzero_singular_value": 0.8616938669828574,
+    "eigenvalues_of_modulus_one_other_than_one": 0,
+    "largest_modulus_of_another_eigenvalue": 0.14560051608365274,
+    "from": {
+     "A": {
+      "populations": [0.08276582031252734, 0.5540460237068254, 0.21585343008363153, 0.1473347258970157],
+      "largest_abs_log_ratio": 1.9012325805710844,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": -1.3757448194049713},
+       {"frames": [0, 2], "line": 3.0, "beta": -0.31952814497292437},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": -0.15939371187199966},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": 0.5825885934451898},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": 0.592352614836955},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": 0.6179151547074776}
+      ],
+      "beta_fixed_on_the_first_gap": -1.3757448194049713,
+      "beta_on_the_held_out_gaps": [0.5825885934451898, 0.6179151547074776],
+      "largest_relative_deviation_of_a_held_out_gap": 1.449149541391502,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     "B": {
+      "populations": [0.323986639410972, 0.35572415037739374, 0.1967164281567079, 0.12357278205492633],
+      "largest_abs_log_ratio": 1.0573252611413282,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": -0.06762343841063277},
+       {"frames": [0, 2], "line": 3.0, "beta": 0.16631301260140507},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": 0.2664076597099649},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": 0.3661185953882596},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": 0.4728502316479454},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": 0.7522772830506934}
+      ],
+      "beta_fixed_on_the_first_gap": -0.06762343841063277,
+      "beta_on_the_held_out_gaps": [0.3661185953882596, 0.7522772830506934],
+      "largest_relative_deviation_of_a_held_out_gap": 12.124505064096372,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     "C": {
+      "populations": [0.4443498589409768, 0.3840076706178042, 0.1054200161250497, 0.06622245431616929],
+      "largest_abs_log_ratio": 1.9035926282368163,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": 0.10561019127144318},
+       {"frames": [0, 2], "line": 3.0, "beta": 0.4795532327823542},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": 0.5261400622979074},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": 0.7989387198022108},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": 0.786041815876872},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": 0.7522772830506934}
+      ],
+      "beta_fixed_on_the_first_gap": 0.10561019127144318,
+      "beta_on_the_held_out_gaps": [0.7989387198022108, 0.7522772830506934],
+      "largest_relative_deviation_of_a_held_out_gap": 6.564977491128192,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     }
+    },
+    "same_population_from_every_preparation": false,
+    "class": "X"
+   },
+   {
+    "pulses_after_click": 3,
+    "pulses_after_no_click": 1,
+    "unital": false,
+    "null_dimension": 1,
+    "smallest_nonzero_singular_value": 0.04856440860397348,
+    "eigenvalues_of_modulus_one_other_than_one": 0,
+    "largest_modulus_of_another_eigenvalue": 0.9478164765363645,
+    "from": {
+     "A": {
+      "populations": [0.11474312337501281, 0.2750034414878694, 0.27869362182151164, 0.33155981331560613],
+      "largest_abs_log_ratio": 1.0611123055447464,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": -0.6324957957316926},
+       {"frames": [0, 2], "line": 3.0, "beta": -0.29580570954446145},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": -0.2932842280764152},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": -0.00823804491517158},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": -0.08363994988831927},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": -0.28104469992450964}
+      ],
+      "beta_fixed_on_the_first_gap": -0.6324957957316926,
+      "beta_on_the_held_out_gaps": [-0.00823804491517158, -0.28104469992450964],
+      "largest_relative_deviation_of_a_held_out_gap": 0.9869753364832385,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     "B": {
+      "populations": [0.11474312337501281, 0.2750034414878694, 0.27869362182151164, 0.33155981331560613],
+      "largest_abs_log_ratio": 1.0611123055447464,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": -0.6324957957316926},
+       {"frames": [0, 2], "line": 3.0, "beta": -0.29580570954446145},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": -0.2932842280764152},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": -0.00823804491517158},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": -0.08363994988831927},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": -0.28104469992450964}
+      ],
+      "beta_fixed_on_the_first_gap": -0.6324957957316926,
+      "beta_on_the_held_out_gaps": [-0.00823804491517158, -0.28104469992450964],
+      "largest_relative_deviation_of_a_held_out_gap": 0.9869753364832385,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     "C": {
+      "populations": [0.11474312337501281, 0.2750034414878694, 0.27869362182151164, 0.33155981331560613],
+      "largest_abs_log_ratio": 1.0611123055447464,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": -0.6324957957316926},
+       {"frames": [0, 2], "line": 3.0, "beta": -0.29580570954446145},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": -0.2932842280764152},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": -0.00823804491517158},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": -0.08363994988831927},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": -0.28104469992450964}
+      ],
+      "beta_fixed_on_the_first_gap": -0.6324957957316926,
+      "beta_on_the_held_out_gaps": [-0.00823804491517158, -0.28104469992450964],
+      "largest_relative_deviation_of_a_held_out_gap": 0.9869753364832385,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     }
+    },
+    "same_population_from_every_preparation": true,
+    "class": "X"
+   },
+   {
+    "pulses_after_click": 3,
+    "pulses_after_no_click": 2,
+    "unital": false,
+    "null_dimension": 1,
+    "smallest_nonzero_singular_value": 0.15038688906235403,
+    "eigenvalues_of_modulus_one_other_than_one": 0,
+    "largest_modulus_of_another_eigenvalue": 0.8169830703607613,
+    "from": {
+     "A": {
+      "populations": [0.13454143338444363, 0.28368135510490355, 0.29051015454247525, 0.29126705696817756],
+      "largest_abs_log_ratio": 0.7723683613570195,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": -0.5397957740021214},
+       {"frames": [0, 2], "line": 3.0, "beta": -0.2565887748570577},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": -0.21347736471206802},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": -0.014701120031586133},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": -0.011801496616015612},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": -0.004210183959476926}
+      ],
+      "beta_fixed_on_the_first_gap": -0.5397957740021214,
+      "beta_on_the_held_out_gaps": [-0.014701120031586133, -0.004210183959476926],
+      "largest_relative_deviation_of_a_held_out_gap": 0.9922004132632198,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     "B": {
+      "populations": [0.13454143338444363, 0.28368135510490355, 0.29051015454247525, 0.29126705696817756],
+      "largest_abs_log_ratio": 0.7723683613570195,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": -0.5397957740021214},
+       {"frames": [0, 2], "line": 3.0, "beta": -0.2565887748570577},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": -0.21347736471206802},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": -0.014701120031586133},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": -0.011801496616015612},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": -0.004210183959476926}
+      ],
+      "beta_fixed_on_the_first_gap": -0.5397957740021214,
+      "beta_on_the_held_out_gaps": [-0.014701120031586133, -0.004210183959476926],
+      "largest_relative_deviation_of_a_held_out_gap": 0.9922004132632198,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     },
+     "C": {
+      "populations": [0.13454143338444363, 0.28368135510490355, 0.29051015454247525, 0.29126705696817756],
+      "largest_abs_log_ratio": 0.7723683613570195,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": -0.5397957740021214},
+       {"frames": [0, 2], "line": 3.0, "beta": -0.2565887748570577},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": -0.21347736471206802},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": -0.014701120031586133},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": -0.011801496616015612},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": -0.004210183959476926}
+      ],
+      "beta_fixed_on_the_first_gap": -0.5397957740021214,
+      "beta_on_the_held_out_gaps": [-0.014701120031586133, -0.004210183959476926],
+      "largest_relative_deviation_of_a_held_out_gap": 0.9922004132632198,
+      "class": "X",
+      "reason": "a held-out gap deviates by more than 1 percent"
+     }
+    },
+    "same_population_from_every_preparation": true,
+    "class": "X"
+   },
+   {
+    "pulses_after_click": 3,
+    "pulses_after_no_click": 3,
+    "unital": true,
+    "null_dimension": 1,
+    "smallest_nonzero_singular_value": 0.11744219936879402,
+    "eigenvalues_of_modulus_one_other_than_one": 0,
+    "largest_modulus_of_another_eigenvalue": 0.8575757402567266,
+    "from": {
+     "A": {
+      "populations": [0.25, 0.25, 0.25, 0.25],
+      "largest_abs_log_ratio": 6.325318765938314e-81,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": 0.0},
+       {"frames": [0, 2], "line": 3.0, "beta": -7.028131962153682e-82},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": -1.7482751089698418e-81},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": -1.3030873290091397e-81},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": -2.8287685479986303e-81},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": -6.823053835310489e-81}
+      ],
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     "B": {
+      "populations": [0.25, 0.25, 0.25, 0.25],
+      "largest_abs_log_ratio": 7.379538560261366e-81,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": 0.0},
+       {"frames": [0, 2], "line": 3.0, "beta": -1.0542197943230523e-81},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": -2.0396542937981488e-81},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": -1.9546309935137093e-81},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": -3.3002299726650686e-81},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": -6.823053835310489e-81}
+      ],
+      "class": "N",
+      "reason": "every log ratio is zero"
+     },
+     "C": {
+      "populations": [0.25, 0.25, 0.25, 0.25],
+      "largest_abs_log_ratio": 6.325318765938314e-81,
+      "beta_on_each_line": [
+       {"frames": [0, 1], "line": 1.381966011250105, "beta": 0.0},
+       {"frames": [0, 2], "line": 3.0, "beta": -7.028131962153682e-82},
+       {"frames": [0, 3], "line": 3.618033988749895, "beta": -1.7482751089698418e-81},
+       {"frames": [1, 2], "line": 1.618033988749895, "beta": -1.3030873290091397e-81},
+       {"frames": [1, 3], "line": 2.23606797749979, "beta": -2.8287685479986303e-81},
+       {"frames": [2, 3], "line": 0.6180339887498949, "beta": -6.823053835310489e-81}
+      ],
+      "class": "N",
+      "reason": "every log ratio is zero"
+     }
+    },
+    "same_population_from_every_preparation": true,
+    "class": "N"
+   }
+  ]
+ },
+ "controls": {
+  "1_native_unital_preparation": {
+   "read_directly": {
+    "populations": [0.08333333333333333, 0.08333333333333333, 0.08333333333333333, 0.08333333333333333],
+    "largest_abs_log_ratio": 0.0,
+    "beta_on_each_line": [
+     {"frames": [0, 1], "line": 1.381966011250105, "beta": 0.0},
+     {"frames": [0, 2], "line": 3.0, "beta": 0.0},
+     {"frames": [0, 3], "line": 3.618033988749895, "beta": 0.0},
+     {"frames": [1, 2], "line": 1.618033988749895, "beta": 0.0},
+     {"frames": [1, 3], "line": 2.23606797749979, "beta": 0.0},
+     {"frames": [2, 3], "line": 0.6180339887498949, "beta": 0.0}
+    ],
+    "class": "N",
+    "reason": "every log ratio is zero"
+   },
+   "after_tier_1_words": {"N": 39, "P": 0, "X": 0},
+   "largest_abs_log_ratio_after_tier_1_words": 1.9186800256679552e-79,
+   "passes": true
+  },
+  "2_planted_gibbs_beta_one_half": {
+   "populations": [1.0, 0.5010832592258778, 0.22313016014842982, 0.16381508883516022],
+   "largest_abs_log_ratio": 1.8090169943749475,
+   "beta_on_each_line": [
+    {"frames": [0, 1], "line": 1.381966011250105, "beta": 0.5},
+    {"frames": [0, 2], "line": 3.0, "beta": 0.5},
+    {"frames": [0, 3], "line": 3.618033988749895, "beta": 0.5},
+    {"frames": [1, 2], "line": 1.618033988749895, "beta": 0.5},
+    {"frames": [1, 3], "line": 2.23606797749979, "beta": 0.5},
+    {"frames": [2, 3], "line": 0.6180339887498949, "beta": 0.5}
+   ],
+   "beta_fixed_on_the_first_gap": 0.5,
+   "beta_on_the_held_out_gaps": [0.5, 0.5],
+   "largest_relative_deviation_of_a_held_out_gap": 6.009052827641398e-80,
+   "class": "P",
+   "reason": "one positive constant",
+   "largest_distance_of_a_beta_from_one_half": 0.0,
+   "exact_distance_at_80_digits": 2.319283547510715e-80,
+   "passes": true
+  },
+  "3_planted_non_gibbs": {
+   "curved_exponent_E_over_2_times_1_plus_0p02_E": {
+    "populations": [1.0, 0.4916042253706458, 0.20392561173421345, 0.1437156342730008],
+    "largest_abs_log_ratio": 1.9399186938124422,
+    "beta_on_each_line": [
+     {"frames": [0, 1], "line": 1.381966011250105, "beta": 0.513819660112501},
+     {"frames": [0, 2], "line": 3.0, "beta": 0.53},
+     {"frames": [0, 3], "line": 3.618033988749895, "beta": 0.5361803398874989},
+     {"frames": [1, 2], "line": 1.618033988749895, "beta": 0.543819660112501},
+     {"frames": [1, 3], "line": 2.23606797749979, "beta": 0.55},
+     {"frames": [2, 3], "line": 0.6180339887498949, "beta": 0.5661803398874989}
+    ],
+    "beta_fixed_on_the_first_gap": 0.513819660112501,
+    "beta_on_the_held_out_gaps": [0.543819660112501, 0.5661803398874989],
+    "largest_relative_deviation_of_a_held_out_gap": 0.1019047806842064,
+    "class": "X",
+    "reason": "a held-out gap deviates by more than 1 percent"
+   },
+   "frame_weights": {
+    "populations": [0.08333333333333333, 0.25, 0.4166666666666667, 0.25],
+    "largest_abs_log_ratio": 1.6094379124341003,
+    "beta_on_each_line": [
+     {"frames": [0, 1], "line": 1.381966011250105, "beta": -0.7949633201719064},
+     {"frames": [0, 2], "line": 3.0, "beta": -0.5364793041447001},
+     {"frames": [0, 3], "line": 3.618033988749895, "beta": -0.3036489684962033},
+     {"frames": [1, 2], "line": 1.618033988749895, "beta": -0.3157075978117483},
+     {"frames": [1, 3], "line": 2.23606797749979, "beta": 0.0},
+     {"frames": [2, 3], "line": 0.6180339887498949, "beta": 0.826533221577739}
+    ],
+    "beta_fixed_on_the_first_gap": -0.7949633201719064,
+    "beta_on_the_held_out_gaps": [-0.3157075978117483, 0.826533221577739],
+    "largest_relative_deviation_of_a_held_out_gap": 2.039712400062692,
+    "class": "X",
+    "reason": "a held-out gap deviates by more than 1 percent"
+   },
+   "frame_weights_against_cell_resonance": 0.00047930414470009897,
+   "passes": true
+  },
+  "4_changed_cell": {
+   "main_reading_positive": false,
+   "condition": "no main reading is class P, so the condition is not met; the reader is checked on the changed cell",
+   "planted_gibbs_of_the_changed_generator": {
+    "populations": [1.0, 0.6434036407227594, 0.36787944117144233, 0.2865047968601901, 0.210342737701306],
+    "largest_abs_log_ratio": 1.5590169943749475,
+    "beta_on_each_line": [
+     {"frames": [0, 1], "line": 0.8819660112501051, "beta": 0.5},
+     {"frames": [0, 2], "line": 2.0, "beta": 0.5},
+     {"frames": [0, 3], "line": 2.5, "beta": 0.5},
+     {"frames": [0, 4], "line": 3.118033988749895, "beta": 0.5},
+     {"frames": [1, 2], "line": 1.118033988749895, "beta": 0.5},
+     {"frames": [1, 3], "line": 1.618033988749895, "beta": 0.5},
+     {"frames": [1, 4], "line": 2.23606797749979, "beta": 0.5},
+     {"frames": [2, 3], "line": 0.5, "beta": 0.5},
+     {"frames": [2, 4], "line": 1.118033988749895, "beta": 0.5},
+     {"frames": [3, 4], "line": 0.6180339887498949, "beta": 0.5}
+    ],
+    "beta_fixed_on_the_first_gap": 0.5,
+    "beta_on_the_held_out_gaps": [0.5, 0.5, 0.5],
+    "largest_relative_deviation_of_a_held_out_gap": 1.1596417737553576e-80,
+    "class": "P",
+    "reason": "one positive constant"
+   },
+   "classes_of_the_programs": {"N": 3, "P": 0, "X": 13},
+   "classes_of_the_feedback_programs": {"N": 0, "P": 0, "X": 12},
+   "stationary_population_of_program_0_1": [0.1, 0.2, 0.1, 0.4, 0.2],
+   "frame_weights_of_the_changed_cell": [0.1, 0.2, 0.1, 0.4, 0.2],
+   "rows": [
+    {
+     "pulses_after_click": 0,
+     "pulses_after_no_click": 0,
+     "unital": true,
+     "null_dimension": 17,
+     "smallest_nonzero_singular_value": 1.0,
+     "eigenvalues_of_modulus_one_other_than_one": 0,
+     "largest_modulus_of_another_eigenvalue": 0.0,
+     "same_population_from_every_preparation": true,
+     "class": "X",
+     "populations": [0.1, 0.2, 0.1, 0.4, 0.2],
+     "largest_abs_log_ratio": 1.3862943611198906,
+     "beta_fixed_on_the_first_gap": -0.7859114429789344,
+     "beta_on_the_held_out_gaps": [0.6199696856577434, -2.772588722239781, 1.121535697352152],
+     "largest_relative_deviation_of_a_held_out_gap": 2.5278640450004204,
+     "reason": "a held-out gap deviates by more than 1 percent"
+    },
+    {
+     "pulses_after_click": 0,
+     "pulses_after_no_click": 1,
+     "unital": false,
+     "null_dimension": 1,
+     "smallest_nonzero_singular_value": 0.022156412088918227,
+     "eigenvalues_of_modulus_one_other_than_one": 0,
+     "largest_modulus_of_another_eigenvalue": 0.978862752199862,
+     "same_population_from_every_preparation": true,
+     "class": "X",
+     "populations": [0.1, 0.2, 0.1, 0.4, 0.2],
+     "largest_abs_log_ratio": 1.3862943611198906,
+     "beta_fixed_on_the_first_gap": -0.7859114429789344,
+     "beta_on_the_held_out_gaps": [0.6199696856577434, -2.772588722239781, 1.121535697352152],
+     "largest_relative_deviation_of_a_held_out_gap": 2.5278640450004204,
+     "reason": "a held-out gap deviates by more than 1 percent"
+    },
+    {
+     "pulses_after_click": 0,
+     "pulses_after_no_click": 2,
+     "unital": false,
+     "null_dimension": 1,
+     "smallest_nonzero_singular_value": 0.07491142846946759,
+     "eigenvalues_of_modulus_one_other_than_one": 0,
+     "largest_modulus_of_another_eigenvalue": 0.9225333233690095,
+     "same_population_from_every_preparation": true,
+     "class": "X",
+     "populations": [0.1, 0.2, 0.1, 0.4, 0.2],
+     "largest_abs_log_ratio": 1.3862943611198906,
+     "beta_fixed_on_the_first_gap": -0.7859114429789344,
+     "beta_on_the_held_out_gaps": [0.6199696856577434, -2.772588722239781, 1.121535697352152],
+     "largest_relative_deviation_of_a_held_out_gap": 2.5278640450004204,
+     "reason": "a held-out gap deviates by more than 1 percent"
+    },
+    {
+     "pulses_after_click": 0,
+     "pulses_after_no_click": 3,
+     "unital": false,
+     "null_dimension": 1,
+     "smallest_nonzero_singular_value": 0.13303164253788197,
+     "eigenvalues_of_modulus_one_other_than_one": 0,
+     "largest_modulus_of_another_eigenvalue": 0.8524275139651738,
+     "same_population_from_every_preparation": true,
+     "class": "X",
+     "populations": [0.1, 0.2, 0.1, 0.4, 0.2],
+     "largest_abs_log_ratio": 1.3862943611198906,
+     "beta_fixed_on_the_first_gap": -0.7859114429789344,
+     "beta_on_the_held_out_gaps": [0.6199696856577434, -2.772588722239781, 1.121535697352152],
+     "largest_relative_deviation_of_a_held_out_gap": 2.5278640450004204,
+     "reason": "a held-out gap deviates by more than 1 percent"
+    },
+    {
+     "pulses_after_click": 1,
+     "pulses_after_no_click": 0,
+     "unital": false,
+     "null_dimension": 16,
+     "smallest_nonzero_singular_value": 0.29049008268497567,
+     "eigenvalues_of_modulus_one_other_than_one": 0,
+     "largest_modulus_of_another_eigenvalue": 0.7567802488339975,
+     "same_population_from_every_preparation": true,
+     "class": "X",
+     "populations": [0.37674934864249193, 0.267740935054151, 0.007091208173557362, 0.11143717450655152, 0.23698133362324816],
+     "largest_abs_log_ratio": 3.9727243772959535,
+     "beta_fixed_on_the_first_gap": 0.3872714498237088,
+     "beta_on_the_held_out_gaps": [3.247811925184849, -5.509210486868307, -1.2208396559517136],
+     "largest_relative_deviation_of_a_held_out_gap": 15.22570780618136,
+     "reason": "a held-out gap deviates by more than 1 percent"
+    },
+    {
+     "pulses_after_click": 1,
+     "pulses_after_no_click": 1,
+     "unital": true,
+     "null_dimension": 1,
+     "smallest_nonzero_singular_value": 0.022908946079822166,
+     "eigenvalues_of_modulus_one_other_than_one": 0,
+     "largest_modulus_of_another_eigenvalue": 0.976138112211325,
+     "same_population_from_every_preparation": true,
+     "class": "N",
+     "populations": [0.2, 0.2, 0.2, 0.2, 0.2],
+     "largest_abs_log_ratio": 4.42772313615682e-80,
+     "reason": "every log ratio is zero"
+    },
+    {
+     "pulses_after_click": 1,
+     "pulses_after_no_click": 2,
+     "unital": false,
+     "null_dimension": 1,
+     "smallest_nonzero_singular_value": 0.07534350552511626,
+     "eigenvalues_of_modulus_one_other_than_one": 0,
+     "largest_modulus_of_another_eigenvalue": 0.9149790952665748,
+     "same_population_from_every_preparation": true,
+     "class": "X",
+     "populations": [0.1976220828708709, 0.19743321467797953, 0.1484743836845628, 0.25709709985797174, 0.199373218908615],
+     "largest_abs_log_ratio": 0.5490413910758892,
+     "beta_fixed_on_the_first_gap": 0.0010841243898566746,
+     "beta_on_the_held_out_gaps": [0.2549009543275402, -1.0980827821517785, 0.41142606798521597],
+     "largest_relative_deviation_of_a_held_out_gap": 1013.8752682124874,
+     "reason": "a held-out gap deviates by more than 1 percent"
+    },
+    {
+     "pulses_after_click": 1,
+     "pulses_after_no_click": 3,
+     "unital": false,
+     "null_dimension": 1,
+     "smallest_nonzero_singular_value": 0.13308754387065871,
+     "eigenvalues_of_modulus_one_other_than_one": 0,
+     "largest_modulus_of_another_eigenvalue": 0.8452124128171273,
+     "same_population_from_every_preparation": true,
+     "class": "X",
+     "populations": [0.25667462613491415, 0.1807877065317332, 0.10282627145864116, 0.26172528196738354, 0.19798611390732793],
+     "largest_abs_log_ratio": 0.9342545322393836,
+     "beta_fixed_on_the_first_gap": 0.39739148827010545,
+     "beta_on_the_held_out_gaps": [0.5047096753498641, -1.8685090644787672, 0.4515908836301144],
+     "largest_relative_deviation_of_a_held_out_gap": 5.701935294619972,
+     "reason": "a held-out gap deviates by more than 1 percent"
+    },
+    {
+     "pulses_after_click": 2,
+     "pulses_after_no_click": 0,
+     "unital": false,
+     "null_dimension": 16,
+     "smallest_nonzero_singular_value": 0.7064171432613782,
+     "eigenvalues_of_modulus_one_other_than_one": 0,
+     "largest_modulus_of_another_eigenvalue": 0.3177564801693928,
+     "same_population_from_every_preparation": true,
+     "class": "X",
+     "populations": [0.30287453412329196, 0.32146904828490747, 0.03128003312396644, 0.14538119715712386, 0.19899518731071028],
+     "largest_abs_log_ratio": 2.3299212915854945,
+     "beta_fixed_on_the_first_gap": -0.06755660025251163,
+     "beta_on_the_held_out_gaps": [2.0839449560837098, -3.072758528142398, -0.5079354972056573],
+     "largest_relative_deviation_of_a_held_out_gap": 44.48420904333709,
+     "reason": "a held-out gap deviates by more than 1 percent"
+    },
+    {
+     "pulses_after_click": 2,
+     "pulses_after_no_click": 1,
+     "unital": false,
+     "null_dimension": 1,
+     "smallest_nonzero_singular_value": 0.023342553008415992,
+     "eigenvalues_of_modulus_one_other_than_one": 0,
+     "largest_modulus_of_another_eigenvalue": 0.9769656467691852,
+     "same_population_from_every_preparation": true,
+     "class": "X",
+     "populations": [0.17956439946033517, 0.20103444392130307, 0.2397747241446705, 0.17636525178423568, 0.2032611806894556],
+     "largest_abs_log_ratio": 0.30714269431918506,
+     "beta_fixed_on_the_first_gap": -0.1280574758868215,
+     "beta_on_the_held_out_gaps": [-0.1576191589344382, 0.6142853886383701, -0.22965503551976135],
+     "largest_relative_deviation_of_a_held_out_gap": 5.796950622244668,
+     "reason": "a held-out gap deviates by more than 1 percent"
+    },
+    {
+     "pulses_after_click": 2,
+     "pulses_after_no_click": 2,
+     "unital": true,
+     "null_dimension": 1,
+     "smallest_nonzero_singular_value": 0.0777494704600269,
+     "eigenvalues_of_modulus_one_other_than_one": 0,
+     "largest_modulus_of_another_eigenvalue": 0.9111593890108456,
+     "same_population_from_every_preparation": true,
+     "class": "N",
+     "populations": [0.2, 0.2, 0.2, 0.2, 0.2],
+     "largest_abs_log_ratio": 8.328336375152113e-80,
+     "reason": "every log ratio is zero"
+    },
+    {
+     "pulses_after_click": 2,
+     "pulses_after_no_click": 3,
+     "unital": false,
+     "null_dimension": 1,
+     "smallest_nonzero_singular_value": 0.13333552155305156,
+     "eigenvalues_of_modulus_one_other_than_one": 0,
+     "largest_modulus_of_another_eigenvalue": 0.8379536599647718,
+     "same_population_from_every_preparation": true,
+     "class": "X",
+     "populations": [0.28511887783113926, 0.1814736041569283, 0.13786673407358754, 0.19413800064362557, 0.20140278329471933],
+     "largest_abs_log_ratio": 0.7266186850429367,
+     "beta_fixed_on_the_first_gap": 0.5122600998767065,
+     "beta_on_the_held_out_gaps": [0.24580888487959499, -0.6845634524959041, -0.05944260492281847],
+     "largest_relative_deviation_of_a_held_out_gap": 2.3363591126083576,
+     "reason": "a held-out gap deviates by more than 1 percent"
+    },
+    {
+     "pulses_after_click": 3,
+     "pulses_after_no_click": 0,
+     "unital": false,
+     "null_dimension": 16,
+     "smallest_nonzero_singular_value": 0.8818142645041578,
+     "eigenvalues_of_modulus_one_other_than_one": 0,
+     "largest_modulus_of_another_eigenvalue": 0.12372445905950238,
+     "same_population_from_every_preparation": true,
+     "class": "X",
+     "populations": [0.17596432553550767, 0.4009720666196992, 0.08051309658982528, 0.19537545288036937, 0.14717505837459852],
+     "largest_abs_log_ratio": 1.6054719038290715,
+     "beta_fixed_on_the_first_gap": -0.9338347242415403,
+     "beta_on_the_held_out_gaps": [1.4359777251711234, -1.7730064899920066, 0.4583896037328675],
+     "largest_relative_deviation_of_a_held_out_gap": 2.537721491709813,
+     "reason": "a held-out gap deviates by more than 1 percent"
+    },
+    {
+     "pulses_after_click": 3,
+     "pulses_after_no_click": 1,
+     "unital": false,
+     "null_dimension": 1,
+     "smallest_nonzero_singular_value": 0.023761207085554712,
+     "eigenvalues_of_modulus_one_other_than_one": 0,
+     "largest_modulus_of_another_eigenvalue": 0.9778864363730436,
+     "same_population_from_every_preparation": true,
+     "class": "X",
+     "populations": [0.12471707745514671, 0.19330611632153258, 0.2794945871139095, 0.18391541402056946, 0.21856680508884177],
+     "largest_abs_log_ratio": 0.8069351344623138,
+     "beta_fixed_on_the_first_gap": -0.4968754238809039,
+     "beta_on_the_held_out_gaps": [-0.32978237019979184, 0.8370139611744475, -0.2792981770575944],
+     "largest_relative_deviation_of_a_held_out_gap": 2.6845549627648144,
+     "reason": "a held-out gap deviates by more than 1 percent"
+    },
+    {
+     "pulses_after_click": 3,
+     "pulses_after_no_click": 2,
+     "unital": false,
+     "null_dimension": 1,
+     "smallest_nonzero_singular_value": 0.08035824074425171,
+     "eigenvalues_of_modulus_one_other_than_one": 0,
+     "largest_modulus_of_another_eigenvalue": 0.9158348028460814,
+     "same_population_from_every_preparation": true,
+     "class": "X",
+     "populations": [0.14221148739791414, 0.2010430619932041, 0.25262158229847986, 0.2000295645350255, 0.20409430377537643],
+     "largest_abs_log_ratio": 0.5745773493827823,
+     "beta_fixed_on_the_first_gap": -0.39253647189799123,
+     "beta_on_the_held_out_gaps": [-0.20426348866913496, 0.46685493715927956, -0.03254996085200972],
+     "largest_relative_deviation_of_a_held_out_gap": 2.1893288154905552,
+     "reason": "a held-out gap deviates by more than 1 percent"
+    },
+    {
+     "pulses_after_click": 3,
+     "pulses_after_no_click": 3,
+     "unital": true,
+     "null_dimension": 1,
+     "smallest_nonzero_singular_value": 0.13766608461837135,
+     "eigenvalues_of_modulus_one_other_than_one": 0,
+     "largest_modulus_of_another_eigenvalue": 0.8566060730197826,
+     "same_population_from_every_preparation": true,
+     "class": "N",
+     "populations": [0.2, 0.2, 0.2, 0.2, 0.2],
+     "largest_abs_log_ratio": 3.3735033418337674e-80,
+     "reason": "every log ratio is zero"
+    }
+   ],
+   "passes": true
+  }
+ },
+ "second_method": {
+  "what": "float64 on every connected port: pulse words and frames from eigh of the generator with its common diagonal removed, repeated rounds applied in blocks of 64",
+  "largest_difference_of_a_judged_population": 6.11629358271415e-11,
+  "where_the_largest_difference_occurs": "repeated service at 97 pulses from A",
+  "criterion": 1e-09,
+  "passes": true
+ },
+ "revisions_after_the_first_run": ["Second method only. Its first form took the n-th matrix power of a SciPy expm pulse and squared the channel until one further round changed the state by less than 1e-12. On the slowest word (repeated service at 97 pulses, second eigenvalue modulus 0.99967, smallest nonzero singular value 3.3e-4) it differed from the first method by 1.53e-9, above the criterion of 1e-9; with the rounds applied one by one it differed by 5.9e-9. The cause is float64 rounding of the 97th matrix power of the pulse (unitarity defect 3.2e-13), amplified by the slow decay of that word. The second method takes each pulse word from an eigendecomposition of the generator with its common diagonal removed and applies the rounds in blocks of 64. The criterion, the first method and every class are unchanged."],
+ "verdict": {
+  "tier_1_classes": {"N": 121, "P": 0, "X": 138},
+  "tier_1_stationary_classes": {"N": 81, "P": 0, "X": 18},
+  "tier_1_class_P": 0,
+  "tier_2_class_P": 0,
+  "positive_for_link_10": false,
+  "positive_on_tier_2_only": false,
+  "feedback_programs_that_count_against_the_energy_reading": [[0, 1], [0, 2], [0, 3], [1, 0], [1, 2], [1, 3], [2, 0], [2, 1], [2, 3], [3, 0], [3, 1], [3, 2]],
+  "all_controls_pass": true
+ }
+}

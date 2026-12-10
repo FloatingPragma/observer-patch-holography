@@ -354,7 +354,7 @@
           "results": {
             "reciprocal_seam": {
               "status": "open",
-              "note": "Across nine later ordinary services on Level 1, 2 and 202 material histories, the two stocks retain a fixed relative weak phase. A mixed-load staged write halves the signal at the home address and the completed return restores it. One-end quarter-turns demonstrate phase sensitivity on the same meter. Establishing a self-starting, frequency-rigid internal cycle at an independently calibrated rest energy remains open. Six commissioned battery lines track the booked clock, but the supplied battery rate is not an independent energy reading.",
+              "note": "Across nine later ordinary services on Level 1, 2 and 202 material histories, the two stocks retain a fixed relative weak phase. A mixed-load staged write halves the signal at the home address and the completed return restores it. One-end quarter-turns demonstrate phase sensitivity on the same meter. Establishing a self-starting, frequency-rigid internal cycle at an independently calibrated rest energy remains open. Six commissioned battery lines track the booked clock, but the supplied battery rate is not an independent energy reading. A test of 10 December with its criteria written beforehand asks whether a registered feedback process leaves frame populations that read the gaps of the cell as energies, independent of the owner's clock, with one constant on three gaps. None of the six registered processes writes to the hand of a cell on a record of that hand. Of 259 judged populations 121 read no reference and 138 read a reference without one constant, and twelve declared feedback programs miss the held-out gaps by 69 percent or more. A planted Gibbs reference reads its constant on every gap, so the reader resolves one. The energy reading of the clock line stays the first open link.",
               "demonstrated_measurement": {
                 "label": "Weak quadratures distinguish attenuation from a driven phase turn",
                 "kind": "record",
@@ -370,7 +370,9 @@
                 "model/candidate_laws/reciprocal_seam/openwave/row_03/level202-contacts.json",
                 "model/candidate_laws/reciprocal_seam/openwave/row_03/release_clock.py",
                 "model/candidate_laws/reciprocal_seam/openwave/row_04/WeakRelease.lean",
-                "model/candidate_laws/reciprocal_seam/openwave/experiments/cell_resonance/README.md"
+                "model/candidate_laws/reciprocal_seam/openwave/experiments/cell_resonance/README.md",
+                "model/candidate_laws/reciprocal_seam/openwave/row_03/frame_reference/README.md",
+                "model/candidate_laws/reciprocal_seam/openwave/row_03/frame_reference/frame-reference.json"
               ]
             },
             "interval_echo": {
