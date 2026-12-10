@@ -1,0 +1,568 @@
+{
+  "alternatives": [
+    {
+      "anomaly_free_sets_with_weak_single": 68,
+      "colour_reading_in_e": "1/3",
+      "direction": "2:-3",
+      "response": "P - Q",
+      "trace": "0"
+    },
+    {
+      "anomaly_free_sets_with_weak_single": 0,
+      "colour_reading_in_e": "1/6",
+      "direction": "1:-3",
+      "response": "P - 2Q",
+      "trace": "-1"
+    },
+    {
+      "anomaly_free_sets_with_weak_single": 0,
+      "colour_reading_in_e": "2/3",
+      "direction": "4:-3",
+      "response": "P - Q + (1/7)I",
+      "trace": "5/7"
+    },
+    {
+      "anomaly_free_sets_with_weak_single": 0,
+      "colour_reading_in_e": "2/21",
+      "direction": "4:-21",
+      "response": "P - Q + (-1/5)I",
+      "trace": "-1"
+    },
+    {
+      "anomaly_free_sets_with_weak_single": 0,
+      "colour_reading_in_e": "None",
+      "direction": "1:0",
+      "response": "P - Q + (1/2)I",
+      "trace": "5/2"
+    },
+    {
+      "anomaly_free_sets_with_weak_single": 0,
+      "colour_reading_in_e": "-4/3",
+      "direction": "8:3",
+      "response": "P - Q + (1)I",
+      "trace": "5"
+    },
+    {
+      "anomaly_free_sets_with_weak_single": 0,
+      "colour_reading_in_e": "-1/3",
+      "direction": "2:3",
+      "response": "P - Q + (-2)I",
+      "trace": "-10"
+    }
+  ],
+  "colour_reading_on_the_balanced_direction": {
+    "2": "1/2",
+    "3": "1/3",
+    "4": "1/4",
+    "5": "1/5"
+  },
+  "controls": {
+    "2": {
+      "balanced_direction": "1:-1",
+      "balanced_sets_with_weak_single": 32,
+      "by_direction": {
+        "0:1": {
+          "example": [
+            [
+              2,
+              0
+            ]
+          ],
+          "sets": 2,
+          "with_charged_doublet": 0,
+          "with_weak_single": 0
+        },
+        "1:-1": {
+          "example": [
+            [
+              2,
+              2
+            ]
+          ],
+          "sets": 62,
+          "with_charged_doublet": 32,
+          "with_weak_single": 32
+        },
+        "1:-2": {
+          "example": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "sets": 2,
+          "with_charged_doublet": 0,
+          "with_weak_single": 0
+        },
+        "1:0": {
+          "example": [
+            [
+              0,
+              2
+            ]
+          ],
+          "sets": 2,
+          "with_charged_doublet": 0,
+          "with_weak_single": 0
+        },
+        "2:-1": {
+          "example": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "sets": 2,
+          "with_charged_doublet": 0,
+          "with_weak_single": 0
+        },
+        "every direction": {
+          "example": [
+            [
+              0,
+              0
+            ]
+          ],
+          "sets": 1,
+          "with_charged_doublet": 0,
+          "with_weak_single": 0
+        }
+      },
+      "levels": [
+        2,
+        2
+      ],
+      "sets_passing_charge_free_traces": 127,
+      "traces": "all six",
+      "unbalanced_sets_with_charged_doublet": 0,
+      "unbalanced_sets_with_weak_single": 0
+    },
+    "4": {
+      "balanced_direction": "1:-2",
+      "balanced_sets_with_weak_single": 288,
+      "by_direction": {
+        "0:1": {
+          "example": [
+            [
+              4,
+              0
+            ]
+          ],
+          "sets": 14,
+          "with_charged_doublet": 0,
+          "with_weak_single": 0
+        },
+        "1:-1": {
+          "example": [
+            [
+              2,
+              2
+            ]
+          ],
+          "sets": 14,
+          "with_charged_doublet": 0,
+          "with_weak_single": 0
+        },
+        "1:-2": {
+          "example": [
+            [
+              4,
+              2
+            ]
+          ],
+          "sets": 574,
+          "with_charged_doublet": 432,
+          "with_weak_single": 288
+        },
+        "1:-4": {
+          "example": [
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "sets": 2,
+          "with_charged_doublet": 0,
+          "with_weak_single": 0
+        },
+        "1:0": {
+          "example": [
+            [
+              0,
+              2
+            ]
+          ],
+          "sets": 2,
+          "with_charged_doublet": 0,
+          "with_weak_single": 0
+        },
+        "every direction": {
+          "example": [
+            [
+              0,
+              0
+            ]
+          ],
+          "sets": 1,
+          "with_charged_doublet": 0,
+          "with_weak_single": 0
+        }
+      },
+      "levels": [
+        4,
+        2
+      ],
+      "sets_passing_charge_free_traces": 3583,
+      "traces": "all six",
+      "unbalanced_sets_with_charged_doublet": 0,
+      "unbalanced_sets_with_weak_single": 0
+    },
+    "5": {
+      "balanced_direction": "2:-5",
+      "balanced_sets_with_weak_single": 680,
+      "by_direction": {
+        "0:1": {
+          "example": [
+            [
+              5,
+              0
+            ]
+          ],
+          "sets": 22,
+          "with_charged_doublet": 0,
+          "with_weak_single": 0
+        },
+        "1:-5": {
+          "example": [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          "sets": 2,
+          "with_charged_doublet": 0,
+          "with_weak_single": 0
+        },
+        "1:0": {
+          "example": [
+            [
+              0,
+              2
+            ]
+          ],
+          "sets": 2,
+          "with_charged_doublet": 0,
+          "with_weak_single": 0
+        },
+        "2:-5": {
+          "example": [
+            [
+              5,
+              2
+            ]
+          ],
+          "sets": 1358,
+          "with_charged_doublet": 1224,
+          "with_weak_single": 680
+        },
+        "4:-5": {
+          "example": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "sets": 18,
+          "with_charged_doublet": 0,
+          "with_weak_single": 0
+        },
+        "every direction": {
+          "example": [
+            [
+              0,
+              0
+            ]
+          ],
+          "sets": 1,
+          "with_charged_doublet": 0,
+          "with_weak_single": 0
+        }
+      },
+      "levels": [
+        5,
+        2
+      ],
+      "sets_passing_charge_free_traces": 20671,
+      "traces": "all six",
+      "unbalanced_sets_with_charged_doublet": 0,
+      "unbalanced_sets_with_weak_single": 0
+    }
+  },
+  "copies": {
+    "copies_of_each_component_at_most": 2,
+    "four traces": {
+      "1:-1": {
+        "sets": 81,
+        "with_charged_weak_single": 81
+      },
+      "1:-2": {
+        "sets": 81,
+        "with_charged_weak_single": 81
+      },
+      "1:0": {
+        "sets": 81,
+        "with_charged_weak_single": 0
+      },
+      "2:-3": {
+        "sets": 6399,
+        "with_charged_weak_single": 6399
+      },
+      "4:-5": {
+        "sets": 81,
+        "with_charged_weak_single": 81
+      },
+      "5:-6": {
+        "sets": 81,
+        "with_charged_weak_single": 81
+      },
+      "7:-9": {
+        "sets": 162,
+        "with_charged_weak_single": 162
+      },
+      "8:-9": {
+        "sets": 81,
+        "with_charged_weak_single": 81
+      }
+    },
+    "sets_passing_charge_free_traces": 24057,
+    "six traces": {
+      "1:0": {
+        "sets": 9,
+        "with_charged_weak_single": 0
+      },
+      "2:-3": {
+        "sets": 1899,
+        "with_charged_weak_single": 1899
+      }
+    }
+  },
+  "low_loads": {
+    "passing_the_charge_free_traces": 0,
+    "registered_cubic_colour_trace": 1,
+    "registered_doublet_count": 1,
+    "registered_states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "sets_of_load_at_most_two_with_weak_single": 32
+  },
+  "registered_terms": {
+    "changed_quiet_equal_load_swap": {
+      "inputs": 49,
+      "outcomes": 51,
+      "outcomes_that_change_the_colour_load_of_the_pair": 0,
+      "outcomes_that_change_the_weak_load_of_the_pair": 0,
+      "outcomes_that_change_upper_minus_lower_of_the_pair": 0
+    },
+    "native_primary": {
+      "inputs": 49,
+      "outcomes": 51,
+      "outcomes_that_change_the_colour_load_of_the_pair": 0,
+      "outcomes_that_change_the_weak_load_of_the_pair": 0,
+      "outcomes_that_change_upper_minus_lower_of_the_pair": 0
+    }
+  },
+  "statement": "A set of exterior components of the n-plus-two code that contains the weak single has vanishing anomaly traces only on the direction n*A + 2*B = 0.",
+  "three_plus_two": {
+    "balanced_direction": "2:-3",
+    "balanced_sets_with_weak_single": 68,
+    "by_direction": {
+      "0:1": {
+        "example": [
+          [
+            3,
+            0
+          ]
+        ],
+        "sets": 6,
+        "with_charged_doublet": 0,
+        "with_weak_single": 0
+      },
+      "1:-3": {
+        "example": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "sets": 2,
+        "with_charged_doublet": 0,
+        "with_weak_single": 0
+      },
+      "1:0": {
+        "example": [
+          [
+            0,
+            2
+          ]
+        ],
+        "sets": 2,
+        "with_charged_doublet": 0,
+        "with_weak_single": 0
+      },
+      "2:-3": {
+        "example": [
+          [
+            3,
+            2
+          ]
+        ],
+        "sets": 134,
+        "with_charged_doublet": 104,
+        "with_weak_single": 68
+      },
+      "4:-3": {
+        "example": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "sets": 6,
+        "with_charged_doublet": 0,
+        "with_weak_single": 0
+      },
+      "every direction": {
+        "example": [
+          [
+            0,
+            0
+          ]
+        ],
+        "sets": 1,
+        "with_charged_doublet": 0,
+        "with_weak_single": 0
+      }
+    },
+    "levels": [
+      3,
+      2
+    ],
+    "sets_passing_charge_free_traces": 447,
+    "traces": "all six",
+    "unbalanced_sets_with_charged_doublet": 0,
+    "unbalanced_sets_with_weak_single": 0
+  },
+  "three_plus_two_four_traces": {
+    "balanced_direction": "2:-3",
+    "balanced_sets_with_weak_single": 144,
+    "by_direction": {
+      "0:1": {
+        "example": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "sets": 16,
+        "with_charged_doublet": 0,
+        "with_weak_single": 0
+      },
+      "2:-3": {
+        "example": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "sets": 272,
+        "with_charged_doublet": 224,
+        "with_weak_single": 144
+      },
+      "4:-3": {
+        "example": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "sets": 16,
+        "with_charged_doublet": 0,
+        "with_weak_single": 0
+      },
+      "every direction": {
+        "example": [
+          [
+            3,
+            2
+          ]
+        ],
+        "sets": 15,
+        "with_charged_doublet": 0,
+        "with_weak_single": 0
+      }
+    },
+    "levels": [
+      3,
+      2
+    ],
+    "sets_passing_charge_free_traces": 447,
+    "traces": "four of the Lean statement",
+    "unbalanced_sets_with_charged_doublet": 0,
+    "unbalanced_sets_with_weak_single": 0
+  }
+}
