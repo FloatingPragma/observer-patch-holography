@@ -5,6 +5,8 @@ weak charge excesses −e and +e that both return to their reference with probab
 an owner that shares neither endpoint weighs the outgoing field pulse of the clearing branch at 35/408 squared-field
 units from seven readings of its own seam, on a supplied curl-free field over a declared chart of three faces. Filing is on HOLD.
 
+**Local grade Open.** The [adjudication of 10 December 2026](../../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md#adjudication-of-rows-08-09-19-and-24) grades the row Open on this candidate. The conjugate excesses exist against the chosen reference alone: against the other weak ordering the same service reads a pair creation, on the declared charge table one charge of −e stays or crosses the seam, and the law selects no reference. The outgoing field is the same for the three readings. This package requests nothing.
+
 - M10 mark at the recorded head, with its source: 🚧. At OpenWave
   [`a592cc6`](https://github.com/openwave-labs/openwave/blob/a592cc61258c1f786aa7d8ceec5b17746bc5de3f/MODELS.md) the
   M10 column scores Interval Echo at commit `09f062f77f7f540f2783f128ae6314c5d8b818ea`, with row 8 untested.

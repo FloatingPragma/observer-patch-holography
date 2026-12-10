@@ -27,11 +27,12 @@ verifies its files.
 | ---: | --- | --- | --- | --- | --- |
 | 1 | Charge quantization | Partial | 🚧 | [PR](1/PR.md) · [contents](1/README.md) | [10 December](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) |
 | 4 | Particle stability | Demonstrated on the registered primary service | 🚧, ⚠️ at best | [PR](4/PR.md) · [contents](4/README.md) | [8 December](4/charged_single/AUDIT.md) · [10 December](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) |
-| 8 | Antimatter and annihilation | Partial | 🚧, ⚠️ if the chosen reference is accepted | [PR](8/PR.md) · [contents](8/README.md) | [10 December](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) |
+| 8 | Antimatter and annihilation | Open | 🚧 | [PR](8/PR.md) · [contents](8/README.md) | [10 December, adjudication](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md#adjudication-of-rows-08-09-19-and-24) |
+| 9 | Neutrinos (neutral states) | Partial on one clause | 🚧 | [PR](9/PR.md) · [contents](9/README.md) | [10 December, adjudication](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md#adjudication-of-rows-08-09-19-and-24) |
 | 12 | Quarks | Partial | 🚧 | [PR](12/PR.md) · [contents](12/README.md) | [8 December](12/AUDIT.md) · [10 December](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) |
 | 13 | Proton and neutron | Partial | ⚠️ | [PR](13/PR.md) · [contents](13/README.md) | [8 December](13/AUDIT.md) |
 | 14 | Baryons: ordering and charge profile | Open | 🚧 | [PR](14/PR.md) · [contents](14/README.md) | [10 December](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) |
-| 19 | Dark matter candidate | Partial on the first clause, open on the second | 🚧 | [PR](19/PR.md) · [contents](19/README.md) | [10 December](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) |
+| 19 | Dark matter candidate | Open | 🚧 | [PR](19/PR.md) · [contents](19/README.md) | [10 December, adjudication](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md#adjudication-of-rows-08-09-19-and-24) |
 | 20 | Electric force | Partial | 🚧 | [PR](20/PR.md) · [contents](20/README.md) | [10 December](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) |
 | 21 | Lorentz covariance | Partial | 🚧 | [PR](21/PR.md) · [contents](21/README.md) | [10 December](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) |
 | 22 | Strong force: confinement | Open | 🚧 | [PR](22/PR.md) · [contents](22/README.md) | [10 December](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) |
