@@ -127,20 +127,43 @@ tour plus tôt et le ferme quand un tour n’apporte rien de nouveau.
   [Gravitation par les registres](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) ·
   [Phase par top](https://ldc.floatingpragma.ai/evidence.html#E21)
 
-## Où en est la recherche
+## Axes de recherche
 
-La loi réussit exactement ses tests d’accord et de jauge. Les mesures ouvertes
-sont celles qui refermeraient la boucle vers notre monde : le spin, la
-propagation libre et la pesée sur les mêmes candidats particules, un écho
-chronométré sur la propre horloge d’un observateur depuis un réflecteur de
-taille connue, qui met l’horizon à l’épreuve, et des lectures dans chaque petite
-région qui fixent l’espace-temps partagé comme un champ.
-Chaque exécution est publique,
-avec ses sommes de contrôle, dans l’[atlas des expériences](https://floatingpragma.ai/experiments/reciprocal-seam.html),
-le [Large Defect Collider](https://ldc.floatingpragma.ai/) est le simulateur
-principal, où la région de niveau 202 et les expériences enregistrées se rejouent,
-et la loi est testée face aux 31 critères d’[OpenWave](https://github.com/openwave-labs/openwave),
-une plateforme ouverte qui fait tourner des modèles candidats côte à côte.
+La recherche poursuit trois objectifs.
+
+1. **Trouver la bonne loi de réparation unificatrice.** Une seule règle
+   locale, suivie par chaque observateur, doit produire tout ce que les
+   observateurs enregistrent : une histoire partagée, les règles de la mesure
+   quantique, les forces du Modèle standard et la gravitation. La
+   [loi de la couture réciproque](model/candidate_laws/reciprocal_seam/README.md)
+   est la candidate en tête, et chaque loi candidate est testée face aux mêmes
+   exigences dans les
+   [fiches d’évaluation des candidates](model/candidate_laws/CANDIDATE.md)
+   (en anglais).
+2. **Identifier les particules du Modèle standard.** Les observateurs à
+   l’intérieur du programme reconstruisent des champs quantiques effectifs à
+   partir de leurs registres partagés. Il s’agit de trouver l’électron, les
+   quarks, le photon et le reste du Modèle standard parmi les excitations de
+   ces champs, d’après ce que les observateurs mesurent sur elles, comme la
+   charge, la couleur et le spin. Le
+   [tableau du Modèle standard](https://ldc.floatingpragma.ai/standard-model.html)
+   (en anglais) donne l’état de chaque particule.
+3. **Évaluer les 31 critères d’OpenWave.**
+   [OpenWave](https://github.com/openwave-labs/openwave) est un simulateur de
+   physique open source qui fait tourner côte à côte des modèles candidats de
+   la physique fondamentale. Il soumet chaque modèle aux mêmes 31 critères,
+   chacun avec un test concret, de la quantification de la charge et de la
+   stabilité des particules au confinement des quarks, à la lumière, à la
+   gravitation et à l’accélération cosmique. OPH a une colonne dans son
+   tableau comparatif, notée par les mainteneurs d’OpenWave. Notre
+   [auto-évaluation](https://floatingpragma.ai/experiments/reciprocal-seam-openwave.html)
+   (en anglais) note chaque critère sur la loi de la couture réciproque et
+   renvoie à l’expérience derrière chaque note.
+
+Chaque exécution est publique, avec ses sommes de contrôle, dans
+l’[atlas des expériences](https://floatingpragma.ai/experiments/reciprocal-seam.html),
+et le [Large Defect Collider](https://ldc.floatingpragma.ai/), le simulateur
+principal, rejoue la région de niveau 202 et les expériences enregistrées.
 
 ## Essayer
 

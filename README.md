@@ -113,20 +113,39 @@ a round brings nothing new.
   [Gravity from records](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) ·
   [Phase per tick](https://ldc.floatingpragma.ai/evidence.html#E21)
 
-## Where it stands
+## Research focus
 
-The law passes its agreement and gauge tests exactly. The open measurements are
-the ones that would close the loop to our world: spin, free travel and weighing
-on the same particle candidates, an echo timed on one observer's own clock
-from a reflector of known size, which tests the horizon, and readings in every
-small region that pin the shared spacetime down as a field.
+The research has three goals.
+
+1. **Finding the correct unifying repair law.** One local rule, followed by
+   every observer, has to produce everything the observers record: a shared
+   history, the rules of quantum measurement, the forces of the Standard Model
+   and gravity. The
+   [reciprocal seam law](model/candidate_laws/reciprocal_seam/README.md) is the
+   leading candidate, and every candidate law is tested against the same
+   requirements in the [candidate scorecards](model/candidate_laws/CANDIDATE.md).
+2. **Identifying the Standard Model particles.** Observers inside the program
+   reconstruct effective quantum fields from their shared records. The task is
+   to find the electron, the quarks, the photon and the rest of the Standard
+   Model among the excitations of those fields, by what observers measure on
+   them, such as charge, colour and spin. The
+   [Standard Model table](https://ldc.floatingpragma.ai/standard-model.html)
+   gives the status of each particle.
+3. **Assessing the 31 OpenWave criteria.**
+   [OpenWave](https://github.com/openwave-labs/openwave) is an open-source
+   physics simulator that runs candidate models of fundamental physics side by
+   side. It holds every model to the same 31 criteria, each with a concrete
+   test, from charge quantization and particle stability to quark confinement,
+   light, gravity and cosmic acceleration. OPH has a column in its comparison
+   table, scored by the OpenWave maintainers. Our
+   [self-assessment](https://floatingpragma.ai/experiments/reciprocal-seam-openwave.html)
+   grades every criterion on the reciprocal seam law and links the experiment
+   behind each grade.
+
 Every run is public with checksums in the
 [experiment atlas](https://floatingpragma.ai/experiments/reciprocal-seam.html),
-the [Large Defect Collider](https://ldc.floatingpragma.ai/) is the main
-simulator, where the level-202 region and the recorded experiments can be replayed,
-and the law is tested against the 31 criteria of
-[OpenWave](https://github.com/openwave-labs/openwave), an open platform that
-runs candidate models side by side.
+and the [Large Defect Collider](https://ldc.floatingpragma.ai/), the main
+simulator, replays the level-202 region and the recorded experiments.
 
 ## Try it
 
