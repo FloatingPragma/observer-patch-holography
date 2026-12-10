@@ -1,0 +1,135 @@
+{
+ "record": "Row 28, mechanism record: the radius of the closed screen that observer 0 reads with light, against the number of owners its journal holds, on the complete registered spheres of Levels 1 to 4",
+ "written": "2026-12-10, before any reading of this experiment was computed. The script, the receipt and the README were written afterwards. No criterion below was changed after a reading.",
+ "row": {
+  "id": "OW-28",
+  "test": "Λ from the model's own mechanism, never fitted; every remaining gap and a falsification named",
+  "chain_links_addressed": "Links 1 and 2 of solutions/row_28.md (the carrier count and one area per cell) and the level law of row_28/LevelScaling.lean (normalized_rate_sq), as readings in units of the declared light. Link 3 (the screen is the horizon) and link 4 (the de Sitter branch) are not addressed by any outcome."
+ },
+ "question": "Does the light of the declared construction, read by observer 0 on its own record clock, give a closed screen whose squared radius is proportional to the number of owners in observer 0's journal, with one area per owner on every level, so that the radius of Level 4 follows from Levels 1 to 3?",
+ "object": {
+  "law": "Reciprocal Seam, model/candidate_laws/reciprocal_seam/SPEC.md",
+  "release": "20261203-electric-seams-v1",
+  "seed": 2026120113,
+  "levels": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "archives": "model/candidate_laws/reciprocal_seam/runs/level{1,2,3,4}-seed2026120113.npz, each checked against runs/manifest.json",
+  "declared_pieces_used": {
+   "A1": "the carrier is the refined icosahedral sphere of 20·4^L owners",
+   "c2": "face chart of the enrolled component of observer 0, faces joined across every gateway that is no seam, area of a face its native corners over six (every owner carries area 1/2), step h = 1/3",
+   "c3": "one field step per comparison round, with a continuing record programme after the journal has sealed",
+   "c6": "one tick of an observer is one committed record of that observer"
+  },
+  "chart_builder": "sphere_chart and archive of openwave/row_29/forced_step/forced_step.py (commit cb2763142), whose charts equal the Collider's in owners, seams, faces and bridges"
+ },
+ "observers_and_readings": {
+  "observer_0": "Owner 0 of each sphere. At its tick 0 it adds one unit to its first nonbridge seam: the seam towards graph[0, slot] with the lowest slot that is a seam of the chart and no bridge. It records the reading E(t) of that same seam at each of its ticks t = 0, 1, 2, ... under the registered step b' = b − (h/A) Cᵀ E, E' = E + h C b'.",
+  "catalogue_count": "N_L is the number of origins in observer 0's archived journal row (first_receipts[0], sentinel 65535 excluded). It has to equal the number of owners of the chart."
+ },
+ "reader": {
+  "lines": "With M = A^(−1/2) Cᵀ C A^(−1/2), eigenpairs (λ_k, v_k) in ascending order and λ_0 = 0, the step angle of mode k is φ_k = 2 arcsin(h √λ_k / 2) and its weight in observer 0's record is w_k = ((C A^(−1/2) v_k)[s])² / λ_k. The record is E(t) = w_0 + Σ_k w_k cos(φ_k (t + 1/2)) / cos(φ_k / 2) with w_0 = 1 − Σ_k w_k. The lines of the record are the angles φ_k with w_k > 0. Numpy eigh in double precision.",
+  "radius": "φ̄² is the mean of φ_k² over the three lowest modes k = 1, 2, 3, counted with multiplicity. R/c = √2 / φ̄ in ticks: on a round sphere of radius R the lowest waves turn by √2 c/R per unit of time.",
+  "owner_area": "a_L = 4π (R_L/c)² / N_L in (c·tick)²",
+  "lift_not_tested": "Λ_L = 3 / R_L² = 12π / (N_L a_L) is the curvature that the chain assigns once the screen is read as the horizon. The lift is link 3 and 4 of the chain. It is imported and no criterion tests it."
+ },
+ "criteria": {
+  "K1_reader_calibration": "Control on a supplied enrollment (every gateway enrolled). The reader has to return the analytic owner area 3√3/2 (c·tick)² that follows from the local speed c·tick = h√(3/2)Δ and a round closed screen: a_L / (3√3/2) in [0.98, 1.02] at Level 3 and in [0.99, 1.01] at Level 4. If K1 fails the reader is not qualified and no other criterion is read.",
+  "K2_held_out_level": "Registered spheres. ā = 4π (R_1² + R_2² + R_3²)/c² / (N_1 + N_2 + N_3). Forecast (R_4/c)² = ā N_4 / (4π). Pass if read/forecast lies in [0.92, 1.08].",
+  "K3_exponent": "Registered spheres. p = ln(R_4² / R_2²) / ln(N_4 / N_2). Pass if p lies in [0.93, 1.07]. Level 1 has 27 faces and enters K2 and the recorded values only.",
+  "K4_round_closed_screen": "Registered Level 4. ρ = mean(φ_k², k = 4..8) / mean(φ_k², k = 1..3). Pass if ρ lies in [2.7, 3.3] (a round sphere gives 3) and φ_4² / φ_3² ≥ 1.5.",
+  "K5_record_holds_the_lines": "On each of the eight sphere charts the record stepped for 2,048 ticks equals the line sum within 1e-9 at every tick. On each registered chart each of the three lowest lines has weight above 1e-12. On each fully enrolled chart the three lowest modes together have weight above 1e-12.",
+  "K6_read_from_the_record_alone": "Registered Level 4. Observer 0's record of T = 2^20 ticks, mean removed, four-term Blackman–Harris window, real FFT. Band: bins 1 to the bin of the angle (φ_3 + φ_4)/2. Peaks: local maxima of the amplitude in the band at or above 1e-3 of the largest amplitude in the band. Pass if at least one peak is found, every peak lies within one bin of one of the three lowest lines, and, when three peaks are found, R from the three peak angles (parabola through the logarithm of the amplitude at the peak bin and its two neighbours) agrees with R from the lines within a relative 1e-4."
+ },
+ "controls": {
+  "Q1_full_enrollment": "K1 above.",
+  "Q2_flat_closed_carrier": "A regular torus of n × n faces with n = 32 (2,048 owners, unit face areas, the same step). Analytic: a / (3√3/2) tends to √3/π = 0.5513 and ρ = 1.8. The control passes if the reader returns a / (3√3/2) in [0.54, 0.56] and ρ outside [2.7, 3.3]: the reader returns the owner area of K1 and the ρ of K4 on a round closed screen only.",
+  "Q3_changed_step": "Registered Level 4 with h = 1/4. The control passes if (R/c at h = 1/4) / (R/c at h = 1/3) lies within 0.5 percent of 4/3: the radius in ticks and the owner area in (c·tick)² follow the declared step.",
+  "Q4_step_that_doubles_with_the_level": "Registered Levels 2, 3 and 4 with h = 1/12, 1/6 and 1/3. The control passes if the exponent of K3 computed on this family lies outside [0.93, 1.07]: K3 fails when the owner area in (c·tick)² is quartered with every level.",
+  "Q5_registered_step": "The float step of the script equals the exact rational registered step (face_step and advance of forced_step.py) on the registered Level 1 chart for 16 ticks within 1e-12 at every seam."
+ },
+ "thresholds": {
+  "note": "Machine form of the criteria and controls above. The script reads its thresholds from this block.",
+  "step": "1/3",
+  "K1": {
+   "3": [
+    0.98,
+    1.02
+   ],
+   "4": [
+    0.99,
+    1.01
+   ]
+  },
+  "K2": [
+   0.92,
+   1.08
+  ],
+  "K3": [
+   0.93,
+   1.07
+  ],
+  "K4": {
+   "rho": [
+    2.7,
+    3.3
+   ],
+   "gap_at_least": 1.5
+  },
+  "K5": {
+   "ticks": 2048,
+   "record_tolerance": 1e-09,
+   "weight_floor": 1e-12
+  },
+  "K6": {
+   "ticks": 1048576,
+   "peak_floor": 0.001,
+   "bins": 1,
+   "radius_tolerance": 0.0001
+  },
+  "Q2": {
+   "n": 32,
+   "area_ratio": [
+    0.54,
+    0.56
+   ]
+  },
+  "Q3": {
+   "step": "1/4",
+   "relative": 0.005
+  },
+  "Q4": {
+   "steps": {
+    "2": "1/12",
+    "3": "1/6",
+    "4": "1/3"
+   }
+  },
+  "Q5": {
+   "ticks": 16,
+   "tolerance": 1e-12
+  }
+ },
+ "recorded_without_criterion": [
+  "R_L/c, N_L, a_L, Λ_L = 3 c²/R_L² and the level-law number 4^L a / (R_L/c)² beside π/5 for every chart",
+  "a_L with the carrier count 20·4^L in place of the catalogue count",
+  "a_L with λ in place of the step angle (2 sin(φ/2)/h), the reading without the time discretization",
+  "the forecast of Level 4 from Level 3 alone",
+  "the exponent from Level 1 to Level 4",
+  "ρ on every chart, and the split of modes 9 to 15 on the fully enrolled Level 4 chart",
+  "a_1 on the sixteen Level 1 cohort seeds of row_29/forced_step/level1-cohort.json: mean, standard deviation, least and largest",
+  "a_L beside the declared cell factor P* = 1.6309682414 of the papers"
+ ],
+ "known_before_the_run": [
+  "Collider notes (science/sphere_light/NOTES.md at a8956f0), a family of acquisitions that the audited paper excludes and that this record does not cite as evidence: R/c = 25.91 ticks on registered Level 4, an owner area that tends to 1.634 (c·tick)² on registered spheres, 0.99902 round units for the lowest modes of the regular screen and a 3 + 4 split of 13.1 percent of the next but one cluster. The Level 4 value is therefore not blind. The values of Levels 1 to 3 were not known to the author.",
+  "The analytic statements of the solution sheet: c·tick = h√(3/2)Δ and the owner triangle 3√3/2 (c·tick)² at h = 1/3 on a fully enrolled chart.",
+  "Tolerances: the seed scatter of a was taken as about 1.5 percent at Level 4, 3 percent at Level 3 and 6 percent at Level 2 (scaled as N^(−1/2) from the Level 8 scatter in the Collider notes)."
+ ],
+ "outcome_against_the_row": "K1, K5 and the controls pass and K2, K3 or K4 fails: the light of the registered enrollment then does not read a round closed screen whose squared radius is proportional to the owner count at these levels, and links 1 and 2 of the chain have no support in light records on the registered law.",
+ "what_a_pass_shows": "Links 1 and 2 of the chain and the level law as readings of observer 0, in units of the declared light, through the declared pieces A1, c2, c3 and c6. Every owner carries area 1/2 on the declared chart and the step is the same on every level, so the level law follows from the declarations wherever the enrolled medium is homogeneous. A pass is a reading of declared pieces.",
+ "what_no_outcome_shows": "The identification of the screen with the horizon of its observers (link 3, register PR-207). By the Lean theorem fixed_screen_allows_larger_horizon a screen of fixed area is an interior shell of every larger static horizon, and a flat description fits the same records. No lapse, no acceleration and no horizon is read. The value Λ = 1.0708e-52 m^-2 rests on the level, which was pinned with two radial BAO distances and stellar differential ages, and on the declared cell area.",
+ "grade_rule_fixed_before_the_run": "The record's proposal follows the stricter split of the workspace rule: a link of the mechanism read through declared pieces, with the identification open, is recorded as a premise-level reading. The record names the clause and receipt that would carry a Partial if an audit counts that link as a part of the row's observable, and proposes no higher grade on its own account."
+}

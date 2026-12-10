@@ -1,0 +1,399 @@
+{
+ "record": "row 28 mechanism record: the radius of the closed screen read by light against the owner count",
+ "release": "20261203-electric-seams-v1",
+ "seed": 2026120113,
+ "prereg_sha256": "a865a84e8395a819b0e9df4aab1bcd3606b55a2046fce832c80b5f3cb8ab1996",
+ "inputs_sha256": {
+  "model/candidate_laws/reciprocal_seam/runs/manifest.json": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "model/candidate_laws/reciprocal_seam/runs/level1-seed2026120113.npz": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "model/candidate_laws/reciprocal_seam/runs/level2-seed2026120113.npz": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb",
+  "model/candidate_laws/reciprocal_seam/runs/level3-seed2026120113.npz": "61bfc1810eefd91ab2fdd49aaba7e90a5ba15c5ad3598ba4e42c86052848d130",
+  "model/candidate_laws/reciprocal_seam/runs/level4-seed2026120113.npz": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+  "model/candidate_laws/reciprocal_seam/openwave/row_29/forced_step/forced_step.py": "0b7c77e914b2f7131112ff38d90973c2be859f16b0a6cf7e4854d07982dc9bb1",
+  "model/candidate_laws/reciprocal_seam/openwave/row_29/forced_step/level1-cohort.json": "b544bf64f1dc5a5f7c16ffc9f92e1cb5230a70002cbf4b818b434d4face5a8b8"
+ },
+ "step": "1/3",
+ "units": "radius over c in ticks of observer 0, areas in (c tick)^2, curvature in (c tick)^-2",
+ "analytic_owner_triangle": 2.598076211353316,
+ "declared_cell_factor_P_star": 1.6309682414,
+ "spheres": [
+  {
+   "chart": "level1-seed2026120113",
+   "owners": 80,
+   "faces": 27,
+   "step_angles_of_the_three_lowest_lines": [
+    0.36600659270424246,
+    0.3949444722725906,
+    0.4633197299432083
+   ],
+   "radius_over_c_in_ticks": 3.448251485776912,
+   "owner_area": 1.8677456820014062,
+   "owner_area_without_time_discretization": 1.8952329917674657,
+   "curvature_of_the_lift": 0.25230356711814594,
+   "rho": 2.5507604726036273,
+   "gap": 1.6514290421747633,
+   "weight_of_the_three_lowest_lines_together": 0.038203442783152394,
+   "weights_of_the_three_lowest_lines": [
+    0.007128806867131569,
+    0.03095828881768355,
+    0.00011634709833727263
+   ],
+   "largest_difference_of_stepped_record_and_line_sum": 5.362377208939506e-14,
+   "stepped_record_equals_line_sum": true,
+   "level": 1,
+   "enrollment": "registered",
+   "owners_of_the_carrier": 80,
+   "owner_area_with_the_carrier_count": 1.8677456820014062,
+   "owner_area_over_P_star": 1.1451759970495563
+  },
+  {
+   "chart": "level1-full",
+   "owners": 80,
+   "faces": 42,
+   "step_angles_of_the_three_lowest_lines": [
+    0.33829786315431853,
+    0.3382978631543186,
+    0.3382978631543193
+   ],
+   "radius_over_c_in_ticks": 4.180379826188804,
+   "owner_area": 2.745056979021383,
+   "owner_area_without_time_discretization": 2.7713874096271,
+   "curvature_of_the_lift": 0.17166816632216733,
+   "rho": 2.783039467023826,
+   "gap": 2.7830394670238143,
+   "weight_of_the_three_lowest_lines_together": 0.022270312913082766,
+   "largest_difference_of_stepped_record_and_line_sum": 7.327471962526033e-14,
+   "stepped_record_equals_line_sum": true,
+   "level": 1,
+   "enrollment": "full",
+   "owners_of_the_carrier": 80,
+   "owner_area_with_the_carrier_count": 2.745056979021383,
+   "owner_area_over_P_star": 1.6830842620608388
+  },
+  {
+   "chart": "level2-seed2026120113",
+   "owners": 317,
+   "faces": 94,
+   "step_angles_of_the_three_lowest_lines": [
+    0.214764728334997,
+    0.22819813210513823,
+    0.23651158242305925
+   ],
+   "radius_over_c_in_ticks": 6.239123415455535,
+   "owner_area": 1.5431130877638641,
+   "owner_area_without_time_discretization": 1.5497779433270367,
+   "curvature_of_the_lift": 0.07706800232666937,
+   "rho": 2.7558126490495076,
+   "gap": 2.2981841825351657,
+   "weight_of_the_three_lowest_lines_together": 0.00015221046177527753,
+   "weights_of_the_three_lowest_lines": [
+    3.7472310773260224e-05,
+    1.5404338127632668e-05,
+    9.933381287438463e-05
+   ],
+   "largest_difference_of_stepped_record_and_line_sum": 3.952393967665557e-14,
+   "stepped_record_equals_line_sum": true,
+   "level": 2,
+   "enrollment": "registered",
+   "owners_of_the_carrier": 320,
+   "owner_area_with_the_carrier_count": 1.528646402566078,
+   "owner_area_over_P_star": 0.9461331303663386
+  },
+  {
+   "chart": "level2-full",
+   "owners": 320,
+   "faces": 162,
+   "step_angles_of_the_three_lowest_lines": [
+    0.17271320154221564,
+    0.17271320154221573,
+    0.17271320154221637
+   ],
+   "radius_over_c_in_ticks": 8.188219254492957,
+   "owner_area": 2.632926963228869,
+   "owner_area_without_time_discretization": 2.639481721286778,
+   "curvature_of_the_lift": 0.04474477498044315,
+   "rho": 2.9386607377565883,
+   "gap": 2.938660737756563,
+   "weight_of_the_three_lowest_lines_together": 0.004317323697158743,
+   "largest_difference_of_stepped_record_and_line_sum": 2.8976820942716586e-14,
+   "stepped_record_equals_line_sum": true,
+   "level": 2,
+   "enrollment": "full",
+   "owners_of_the_carrier": 320,
+   "owner_area_with_the_carrier_count": 2.632926963228869,
+   "owner_area_over_P_star": 1.6143336800775483
+  },
+  {
+   "chart": "level3-seed2026120113",
+   "owners": 1278,
+   "faces": 395,
+   "step_angles_of_the_three_lowest_lines": [
+    0.10859159625688339,
+    0.10994700808373035,
+    0.11547927712292275
+   ],
+   "radius_over_c_in_ticks": 12.697292151369837,
+   "owner_area": 1.5852626773584235,
+   "owner_area_without_time_discretization": 1.5869072674534086,
+   "curvature_of_the_lift": 0.018607971404507314,
+   "rho": 2.89555355787951,
+   "gap": 2.4454224005800285,
+   "weight_of_the_three_lowest_lines_together": 0.0001660067794691308,
+   "weights_of_the_three_lowest_lines": [
+    6.152163033867439e-05,
+    9.52432125508564e-05,
+    9.241936579600018e-06
+   ],
+   "largest_difference_of_stepped_record_and_line_sum": 2.120525977034049e-14,
+   "stepped_record_equals_line_sum": true,
+   "level": 3,
+   "enrollment": "registered",
+   "owners_of_the_carrier": 1280,
+   "owner_area_with_the_carrier_count": 1.5827857044250508,
+   "owner_area_over_P_star": 0.9719764230342441
+  },
+  {
+   "chart": "level3-full",
+   "owners": 1280,
+   "faces": 642,
+   "step_angles_of_the_three_lowest_lines": [
+    0.08676687301963548,
+    0.08676687301963587,
+    0.08676687301963641
+   ],
+   "radius_over_c_in_ticks": 16.299003446315844,
+   "owner_area": 2.608086538404221,
+   "owner_area_without_time_discretization": 2.609723400685189,
+   "curvature_of_the_lift": 0.011292735380408436,
+   "rho": 2.977805937580327,
+   "gap": 2.977805937580282,
+   "weight_of_the_three_lowest_lines_together": 0.0008170693871423124,
+   "largest_difference_of_stepped_record_and_line_sum": 2.1649348980190553e-14,
+   "stepped_record_equals_line_sum": true,
+   "level": 3,
+   "enrollment": "full",
+   "owners_of_the_carrier": 1280,
+   "owner_area_with_the_carrier_count": 2.608086538404221,
+   "owner_area_over_P_star": 1.5991032027487404
+  },
+  {
+   "chart": "level4-seed2026120113",
+   "owners": 5113,
+   "faces": 1678,
+   "step_angles_of_the_three_lowest_lines": [
+    0.05383833247994897,
+    0.0546415514465123,
+    0.05527528375172938
+   ],
+   "radius_over_c_in_ticks": 25.906935445798492,
+   "owner_area": 1.6495525565163158,
+   "owner_area_without_time_discretization": 1.6499624289548527,
+   "curvature_of_the_lift": 0.004469811091268788,
+   "rho": 2.9598098906739705,
+   "gap": 2.73302772330089,
+   "weight_of_the_three_lowest_lines_together": 4.752884654063696e-06,
+   "weights_of_the_three_lowest_lines": [
+    3.3966332581057866e-07,
+    1.9323272808446142e-06,
+    2.4808940474085036e-06
+   ],
+   "largest_difference_of_stepped_record_and_line_sum": 1.1324274851176597e-14,
+   "stepped_record_equals_line_sum": true,
+   "level": 4,
+   "enrollment": "registered",
+   "owners_of_the_carrier": 5120,
+   "owner_area_with_the_carrier_count": 1.6472973088804537,
+   "owner_area_over_P_star": 1.0113946517440238
+  },
+  {
+   "chart": "level4-full",
+   "owners": 5120,
+   "faces": 2562,
+   "step_angles_of_the_three_lowest_lines": [
+    0.043431033199743764,
+    0.04343103319974521,
+    0.043431033199748774
+   ],
+   "radius_over_c_in_ticks": 32.562282271041354,
+   "owner_area": 2.6023731921737476,
+   "owner_area_without_time_discretization": 2.6027822922997843,
+   "curvature_of_the_lift": 0.0028293819671961484,
+   "rho": 2.987595583654784,
+   "gap": 2.987595583654225,
+   "weight_of_the_three_lowest_lines_together": 0.00015444372472026775,
+   "largest_difference_of_stepped_record_and_line_sum": 1.432187701766452e-14,
+   "stepped_record_equals_line_sum": true,
+   "level": 4,
+   "enrollment": "full",
+   "owners_of_the_carrier": 5120,
+   "owner_area_with_the_carrier_count": 2.6023731921737476,
+   "owner_area_over_P_star": 1.5956001632134218
+  }
+ ],
+ "criteria": {
+  "K1_reader_calibration": {
+   "levels": {
+    "3": {
+     "owner_area_over_analytic": 1.0038529766783442,
+     "interval": [
+      0.98,
+      1.02
+     ],
+     "passes": true
+    },
+    "4": {
+     "owner_area_over_analytic": 1.0016539086889191,
+     "interval": [
+      0.99,
+      1.01
+     ],
+     "passes": true
+    }
+   },
+   "passes": true
+  },
+  "K2_held_out_level": {
+   "pooled_owner_area_of_levels_1_to_3": 1.5907774358479536,
+   "forecast_radius_over_c_in_ticks": 25.441204883006737,
+   "read_radius_over_c_in_ticks": 25.906935445798492,
+   "read_over_forecast_of_the_squared_radius": 1.0369474191322259,
+   "interval": [
+    0.92,
+    1.08
+   ],
+   "passes": true,
+   "from_level_3_alone_read_over_forecast": 1.040554716941309
+  },
+  "K3_exponent": {
+   "exponent_levels_2_to_4": 1.0239880804502945,
+   "interval": [
+    0.93,
+    1.07
+   ],
+   "passes": true,
+   "exponent_levels_1_to_4": 0.9701196234014461
+  },
+  "K4_round_closed_screen": {
+   "rho": 2.9598098906739705,
+   "interval": [
+    2.7,
+    3.3
+   ],
+   "gap": 2.73302772330089,
+   "gap_at_least": 1.5,
+   "passes": true
+  },
+  "K5_record_holds_the_lines": {
+   "ticks": 2048,
+   "record_tolerance": 1e-09,
+   "weight_floor": 1e-12,
+   "largest_difference_on_any_chart": 7.327471962526033e-14,
+   "least_weight_of_a_registered_line": 3.3966332581057866e-07,
+   "passes": true
+  },
+  "K6_read_from_the_record_alone": {
+   "ticks": 1048576,
+   "bin_width": 5.992112452678286e-06,
+   "last_bin_of_the_band": 12237,
+   "peak_angles": [
+    0.05383832004140498,
+    0.05464154303039255,
+    0.055275265059059074
+   ],
+   "distance_to_the_nearest_line_in_bins": [
+    0.0020758195196837036,
+    0.0014045330121825476,
+    0.0031195459789991067
+   ],
+   "every_peak_within_the_registered_bins": true,
+   "radius_over_c_from_the_peaks": 25.906941713523274,
+   "relative_difference_from_the_lines": 2.419323117397454e-07,
+   "passes": true
+  }
+ },
+ "controls": {
+  "Q1_full_enrollment": {
+   "passes": true
+  },
+  "Q2_flat_closed_carrier": {
+   "faces": 1024,
+   "owners": 2048,
+   "owner_area_over_analytic": 0.5527098156273088,
+   "analytic_limit": 0.5513288954217921,
+   "interval": [
+    0.54,
+    0.56
+   ],
+   "rho": 1.7940012939605112,
+   "rho_interval_of_K4": [
+    2.7,
+    3.3
+   ],
+   "passes": true
+  },
+  "Q3_changed_step": {
+   "step": "1/4",
+   "radius_over_c_in_ticks": 34.544458224592674,
+   "owner_area": 2.932856694693039,
+   "radius_ratio": 1.3334058093001884,
+   "expected_ratio": 1.3333333333333333,
+   "relative": 0.005,
+   "passes": true
+  },
+  "Q4_step_that_doubles_with_the_level": {
+   "steps": {
+    "2": "1/12",
+    "3": "1/6",
+    "4": "1/3"
+   },
+   "exponent_levels_2_to_4": 0.025430000145099843,
+   "interval_of_K3": [
+    0.93,
+    1.07
+   ],
+   "passes": true
+  },
+  "Q5_registered_step": {
+   "ticks": 16,
+   "largest_difference_at_any_seam": 1.1102230246251565e-16,
+   "passes": true
+  }
+ },
+ "all_criteria_pass": true,
+ "all_controls_pass": true,
+ "recorded_without_criterion": {
+  "level_law_number_beside_pi_over_5": {
+   "pi_over_5": 0.6283185307179586,
+   "1-registered": 0.5351450954073284,
+   "1-full": 0.5946759722243565,
+   "2-registered": 0.6538562086780971,
+   "2-full": 0.620001789114914,
+   "3-registered": 0.631491008793476,
+   "3-full": 0.625906925929538,
+   "4-registered": 0.6067605014607621,
+   "4-full": 0.6272810651139722
+  },
+  "modes_9_to_15_of_the_fully_enrolled_level_4_chart": {
+   "group_sizes": [
+    3,
+    4
+   ],
+   "relative_split": 0.1302895791981284
+  },
+  "modes_9_to_15_of_the_registered_level_4_chart": {
+   "group_sizes": [
+    3,
+    4
+   ],
+   "relative_split": 0.16282005810043526
+  },
+  "level_1_cohort_owner_area": {
+   "seeds": 16,
+   "mean": 1.961162733708553,
+   "standard_deviation": 0.16094212357383786,
+   "least": 1.5975338873135718,
+   "largest": 2.3000241032712343,
+   "registered_seed": 1.8677456820014062
+  }
+ }
+}
