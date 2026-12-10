@@ -1,5 +1,7 @@
 # Row 01 · Charge quantization
 
+On the enrolled path 2–5–7, two contacts acting together return the middle stock to its original state while the endpoints undergo a coherent partial exchange. The probability of exchanging two different endpoint colours is three quarters. [Can two separated colour stocks interact through a neighbour?](../row_22/endpoint_exchange/README.md)
+
 **Well-posed observation with a mechanism clause.** The requirement names the charge as topological. Official
 requirement ([OW-01](../../../../evaluation/openwave_criteria.json)): "Exhibit an integer topological electric charge
 and exclude division of one unit between two half-charged excitations." [All rows](README.md)

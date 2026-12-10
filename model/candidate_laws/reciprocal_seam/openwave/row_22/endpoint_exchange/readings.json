@@ -1,0 +1,364 @@
+{
+  "source": {
+    "level1_release_manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+    "rer_runs_index_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+    "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+    "observer_path": [
+      2,
+      5,
+      7
+    ],
+    "eligible_paths": 66,
+    "archived_home_prefixes": [
+      [
+        1,
+        1,
+        1,
+        255,
+        5,
+        49,
+        5
+      ],
+      [
+        1,
+        1,
+        1,
+        255,
+        5,
+        5,
+        5
+      ],
+      [
+        1,
+        1,
+        1,
+        255,
+        5,
+        5,
+        5
+      ]
+    ]
+  },
+  "shots_per_independent_bank": 1048576,
+  "reconstruction": [
+    {
+      "labels": [
+        1,
+        3,
+        2
+      ],
+      "joint_words": 6,
+      "transfer_coefficient": "80/81"
+    },
+    {
+      "labels": [
+        1,
+        4,
+        2
+      ],
+      "joint_words": 6,
+      "transfer_coefficient": "80/81"
+    },
+    {
+      "labels": [
+        1,
+        5,
+        2
+      ],
+      "joint_words": 6,
+      "transfer_coefficient": "80/81"
+    },
+    {
+      "labels": [
+        4,
+        5,
+        4
+      ],
+      "joint_words": 3,
+      "transfer_coefficient": "80/81"
+    }
+  ],
+  "endpoint_readings": {
+    "0": {
+      "exchange_probability": 0.0,
+      "joint_X_Yplus_and_X_Yminus_probabilities": [
+        0.25,
+        0.25
+      ],
+      "simulated_clicks_in_separate_banks": [
+        0,
+        262470,
+        262043
+      ]
+    },
+    "1": {
+      "exchange_probability": 0.75,
+      "joint_X_Yplus_and_X_Yminus_probabilities": [
+        0.033493649,
+        0.466506351
+      ],
+      "simulated_clicks_in_separate_banks": [
+        786050,
+        34934,
+        489491
+      ]
+    },
+    "2": {
+      "exchange_probability": 0.75,
+      "joint_X_Yplus_and_X_Yminus_probabilities": [
+        0.466506351,
+        0.033493649
+      ],
+      "simulated_clicks_in_separate_banks": [
+        786277,
+        489252,
+        35285
+      ]
+    },
+    "3": {
+      "exchange_probability": 0.0,
+      "joint_X_Yplus_and_X_Yminus_probabilities": [
+        0.25,
+        0.25
+      ],
+      "simulated_clicks_in_separate_banks": [
+        0,
+        262358,
+        262364
+      ]
+    }
+  },
+  "seam_phase": {
+    "banks": {
+      "idle": {
+        "colour_centre": {
+          "probability": 0.0,
+          "wrong_middle_clicks": 0
+        },
+        "weak_scale": {
+          "probability": 0.0,
+          "wrong_middle_clicks": 0
+        },
+        "upper": {
+          "probability": 0.0,
+          "wrong_middle_clicks": 0
+        },
+        "lower": {
+          "probability": 0.0,
+          "wrong_middle_clicks": 0
+        }
+      },
+      "train": {
+        "colour_centre": {
+          "probability": 0.0,
+          "wrong_middle_clicks": 0
+        },
+        "weak_scale": {
+          "probability": 0.4938271605,
+          "wrong_middle_clicks": 517950
+        },
+        "upper": {
+          "probability": 0.0661602944,
+          "wrong_middle_clicks": 68906
+        },
+        "lower": {
+          "probability": 0.7407407407,
+          "wrong_middle_clicks": 776306
+        }
+      },
+      "double": {
+        "colour_centre": {
+          "probability": 0.0,
+          "wrong_middle_clicks": 0
+        },
+        "weak_scale": {
+          "probability": 0.987654321,
+          "wrong_middle_clicks": 1035565
+        },
+        "upper": {
+          "probability": 0.2469135802,
+          "wrong_middle_clicks": 258786
+        },
+        "lower": {
+          "probability": 0.7407407407,
+          "wrong_middle_clicks": 777210
+        }
+      },
+      "one_third": {
+        "colour_centre": {
+          "probability": 0.0,
+          "wrong_middle_clicks": 0
+        },
+        "weak_scale": {
+          "probability": 0.0661602944,
+          "wrong_middle_clicks": 69215
+        },
+        "upper": {
+          "probability": 0.0075023442,
+          "wrong_middle_clicks": 7930
+        },
+        "lower": {
+          "probability": 0.1155336083,
+          "wrong_middle_clicks": 121268
+        }
+      }
+    },
+    "joint_99_error_radius": 0.001974524685177416,
+    "first_lobe_weak_angle": [
+      1.5670580202701194,
+      1.575054866823722
+    ],
+    "global_charge_interval_from_threshold_weak_and_lower_alone": [
+      0.3262123099142944,
+      0.33886951247785224
+    ],
+    "all_upper_curves_predicted_without_an_upper_phase_count": {
+      "train": {
+        "forecast": [
+          0.06376196857064935,
+          0.06800650293744764
+        ],
+        "observed": [
+          0.06373935776111164,
+          0.06768840713146648
+        ]
+      },
+      "double": {
+        "forecast": [
+          0.23858224030677924,
+          0.2532952297605772
+        ],
+        "observed": [
+          0.2448230369603304,
+          0.24877208633068523
+        ]
+      },
+      "one_third": {
+        "forecast": [
+          0.007224914183402061,
+          0.007716198033477269
+        ],
+        "observed": [
+          0.005588112643924146,
+          0.009537162014278979
+        ]
+      }
+    },
+    "signed_colour_in_weak_units_principal_99": [
+      0.326153158554926,
+      0.33805694759842614
+    ],
+    "lower_with_plus_solution": [
+      0.7348897649601556,
+      0.7451812556624657,
+      true
+    ],
+    "lower_with_minus_solution": [
+      0.2426942361338315,
+      0.25298880510529864,
+      false
+    ],
+    "held_forecasts_from_training_only": {
+      "upper": {
+        "forecast": [
+          0.2385034728468607,
+          0.2521976606628855
+        ],
+        "observed": [
+          0.2448230369603304,
+          0.24877208633068523
+        ]
+      },
+      "lower": {
+        "forecast": [
+          0.7375769146059513,
+          0.7454622936970188
+        ],
+        "observed": [
+          0.7392306907689241,
+          0.743179740139279
+        ]
+      }
+    },
+    "alternative_colour_charges_in_thirds": {
+      "-2": {
+        "train": [
+          0.2469135802,
+          0.0661602944
+        ],
+        "double": [
+          0.7407407407,
+          0.2469135802
+        ],
+        "one_third": [
+          0.0297814218,
+          0.0075023442
+        ]
+      },
+      "4": {
+        "train": [
+          0.7407407407,
+          0.9214940266
+        ],
+        "double": [
+          0.7407407407,
+          0.2469135802
+        ],
+        "one_third": [
+          0.1155336083,
+          0.3249283243
+        ]
+      },
+      "13": {
+        "train": [
+          0.0661602944,
+          0.7407407407
+        ],
+        "double": [
+          0.2469135802,
+          0.7407407407
+        ],
+        "one_third": [
+          0.8112531406,
+          0.9578728992
+        ]
+      },
+      "37": {
+        "train": [
+          0.0661602944,
+          0.7407407407
+        ],
+        "double": [
+          0.2469135802,
+          0.7407407407
+        ],
+        "one_third": [
+          0.0075023442,
+          0.1155336083
+        ]
+      }
+    }
+  },
+  "weak_threshold": {
+    "shots_per_setting": 12,
+    "readings": {
+      "weak_gap": {
+        "probability": 0.4444444444444444,
+        "clicks": 2
+      },
+      "colour_upper": {
+        "probability": 0.0,
+        "clicks": 0
+      },
+      "colour_lower": {
+        "probability": 0.4444444444444444,
+        "clicks": 6
+      },
+      "largest_phase_alias_colour_upper": {
+        "probability": 0.4444444444444444,
+        "clicks": 3
+      }
+    },
+    "null_probability_if_above_threshold": 0.0008644302152031621
+  }
+}

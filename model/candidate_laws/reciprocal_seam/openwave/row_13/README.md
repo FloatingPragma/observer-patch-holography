@@ -1,5 +1,7 @@
 # Row 13 · Can three quark-like constituents bind?
 
+On the enrolled path 2–5–7, two contacts acting together return the middle stock to its original state while the endpoints undergo a coherent partial exchange. The probability of exchanging two different endpoint colours is three quarters. [Can two separated colour stocks interact through a neighbour?](../row_22/endpoint_exchange/README.md)
+
 Two receivers can identify the three pairs in a repeatable hidden singlet preparation with probability 99.318% from eleven independent copies. Colour-specific binding and spontaneous formation are open. [Observer comparison](../row_13/grouping_records/README.md)
 
 **Partial on Reciprocal Seam.** The charged and neutral preparations each contain three separately readable quark charge and colour tags. Both preparations have mean energies below every independent breakup threshold on the same material instrument. At the receiver, their energy moments bound the probability of passing the tag test and an ideal below-threshold energy filter on one copy. OpenWave asks for a stable three-quark composite identified with the proton or neutron. These data identify the up-type and down-type charge and colour classes. They leave the physical light flavours and the origin of their binding unresolved. [OpenWave criterion](https://github.com/openwave-labs/openwave/blob/4daf45964667ed6e8e0ebf7dd6001c7aa7581166/MODELS.md#simplest-test-per-criterion) · [Quark charge and symmetry calibration](../../particles/standard_model/QUARKS.md)

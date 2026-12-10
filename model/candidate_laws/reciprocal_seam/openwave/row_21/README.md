@@ -1,5 +1,7 @@
 # Row 21 · Lorentz covariance
 
+On the complete Level 1 sphere, observers 0 and 3 calibrated a clock for a two-face cap using one standing pulse. It predicted the fourth seam reading on that pulse. A different pulse with identical initial cap data gave a disjoint reading. [What must two neighbours compare to predict their next reading?](../row_28/cap_modular_clock/README.md)
+
 On the complete Level 1 sphere, a signed circulation test identified 75 reciprocal neighbor relations among 27 face ports. Their shortest path counts predicted all 729 directed first arrivals. Observer 1 then launched at tick 3. Observer 48 collected six signed seam reports and replied at 11. Observer 1 collected ten seam reports and recognized the echo at 21. After the two calibrated reporting delays and the loopback latency, the round trip gives the predicted distance of four. Withholding a required report suppressed the reply. This yields a finite optical distance for these ports with commissioned reporting and clock alignment. The earlier seam-threshold instrument fails 16,741 triangle comparisons on 76 addresses. Boosted material observers and agreement across signal channels remain open. [Clock distance from signed boundary reports](optical_distance/README.md)
 
 A surface-light receiver on the complete Level 4 sphere resolves bearings from 32 source faces with a bounded response to signed sample error. Its surveyed chart and field calendar are supplied. [Observer comparison](../row_29/surface_direction/README.md)

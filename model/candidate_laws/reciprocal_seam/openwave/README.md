@@ -1,5 +1,7 @@
 # Reciprocal Seam OpenWave research
 
+[Can moving matter predict a rest energy?](row_30/inferred_rest_gap/README.md) · [Which energy does a stationary charge register?](row_02/stationary_recoil_lines/README.md) · [Can two separated colour stocks interact through a neighbour?](row_22/endpoint_exchange/README.md) · [What must two neighbours compare to predict their next reading?](row_28/cap_modular_clock/README.md)
+
 [Can the two ends of a collision agree on the kick?](row_02/charged_recoil_grating/README.md) · [Can a remote charged receiver recognize quantum radiation?](../observer_tests/photon/charge_loop_quantum/README.md) · [Can one receiver distinguish all eight colour directions?](row_12/colour_transmission/README.md) · [Can three possible positions identify three quark flavours?](row_18/placement_flavour/README.md)
 
 A clocked signal now gives a finite optical distance on the 27 marked ports of a complete sphere. Two separately prepared signals agree at all 729 directed first arrivals. A Level 202 charge sees an incident pulse, while the remote calorimeter attributes the apparent excess to interference. A laboratory electron scattering comparison shows which energy and momentum measurements can determine a rest mass. [Optical distance](row_21/optical_distance/README.md) · [Native calorimetry](row_02/radiation_balance/README.md) · [Laboratory reference](row_02/compton_reference/README.md)

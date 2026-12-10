@@ -1,5 +1,7 @@
 # Row 29 · A released electric pulse in Reciprocal Seam
 
+On the complete Level 1 sphere, observers 0 and 3 calibrated a clock for a two-face cap using one standing pulse. It predicted the fourth seam reading on that pulse. A different pulse with identical initial cap data gave a disjoint reading. [What must two neighbours compare to predict their next reading?](../row_28/cap_modular_clock/README.md)
+
 A source sent a charge along two routes, brought it home and recorded which interference outcome it got. On 105,166 launches selected by one source outcome, the distant charge counted 33,803 positive readings. Its mean sign lay between −0.36632 and −0.34793. The calibrated upper bound on the magnitude for a mixture of coherent pulses was 0.28222. [Can a remote charged receiver recognize quantum radiation?](../../observer_tests/photon/charge_loop_quantum/README.md)
 
 A receiver can count an unknown number of updates from four readings of a calibrated electric line. Two taps on the radius-3,000 face recovered each count from one through eight after rounding to 0.001 charge thirds. A blank leaves all eight possible. Obtaining the same four readings at independently triggered record commits would test the one-update calendar. [Field-update counter and controls](cadence_meter/README.md)

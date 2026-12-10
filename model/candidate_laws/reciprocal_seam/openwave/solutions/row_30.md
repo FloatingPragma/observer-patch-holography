@@ -1,5 +1,9 @@
 # Row 30 · Quantum wave equation (Klein–Gordon)
 
+On a periodic guide, two measurements of moving neutral matter predicted a stationary transition of 0.000159802–0.000160591 exchange-energy units. The independent stationary clock gave 0.000159884–0.000160424. [Can moving matter predict a rest energy?](../row_30/inferred_rest_gap/README.md)
+
+On a closed ten-site circuit, the same localized negative charge gave a bound excitation frequency of 0.6626–0.7190 radians per unit of exchange action. An independent measurement of the electric and exchange energy difference gave 0.6424–0.7357 exchange-energy units. [Which energy does a stationary charge register?](../row_02/stationary_recoil_lines/README.md)
+
 Observers followed the same negative charge and its neutral birth partner on two ten-site circuits. All ten links of each circuit were checked against the Level 202 record. The first kick predicted the charged contact work and current at three other kick sizes. An independent pre-kick interference measurement gave an inverse hopping coefficient of 0.94041–1.06477 in apparatus units at simultaneous 99% coverage. From the third to the fourth setting, the measured work rose from 1.166–1.188 to 1.617–1.639 exchange units, while the signed current fell from 0.847–0.865 to 0.519–0.537 sites per unit of exchange action. [Can the two ends of a collision agree on the kick?](../row_02/charged_recoil_grating/README.md)
 
 The first shift of an adjacent neutral vacancy pair on a commissioned nine-owner ring predicts a separate, phase-sensitive two-site return after a longer release. The measured inverse coefficient on the narrow cosine band lies between 27.16 and 45.61 in ring units. The two preparations use the same finite generator and independent simulated terminal samples. An invariant mass needs a common physical energy and momentum calibration. [One-site shift and held pair return](../row_02/neutral_pair_motion/README.md)

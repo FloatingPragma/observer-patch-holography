@@ -1,0 +1,422 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "cap_faces": [
+    0,
+    1
+  ],
+  "sender": 0,
+  "first_complete_report": 6,
+  "held_record": 10,
+  "ports": [
+    {
+      "exterior_face": 2,
+      "cap_face": 1,
+      "seam": 3,
+      "reporter": 1,
+      "outward_to_exterior_difference": 1,
+      "route_to_observer_0": [
+        1,
+        3,
+        0
+      ],
+      "circulation_coefficient": "5/58"
+    },
+    {
+      "exterior_face": 3,
+      "cap_face": 1,
+      "seam": 6,
+      "reporter": 5,
+      "outward_to_exterior_difference": -1,
+      "route_to_observer_0": [
+        5,
+        7,
+        4,
+        0
+      ],
+      "circulation_coefficient": "1"
+    },
+    {
+      "exterior_face": 4,
+      "cap_face": 1,
+      "seam": 8,
+      "reporter": 4,
+      "outward_to_exterior_difference": -1,
+      "route_to_observer_0": [
+        4,
+        0
+      ],
+      "circulation_coefficient": "5/58"
+    },
+    {
+      "exterior_face": 5,
+      "cap_face": 1,
+      "seam": 11,
+      "reporter": 7,
+      "outward_to_exterior_difference": -1,
+      "route_to_observer_0": [
+        7,
+        4,
+        0
+      ],
+      "circulation_coefficient": "1/2"
+    },
+    {
+      "exterior_face": 7,
+      "cap_face": 0,
+      "seam": 19,
+      "reporter": 11,
+      "outward_to_exterior_difference": 1,
+      "route_to_observer_0": [
+        11,
+        8,
+        4,
+        0
+      ],
+      "circulation_coefficient": "-6/29"
+    },
+    {
+      "exterior_face": 8,
+      "cap_face": 0,
+      "seam": 18,
+      "reporter": 10,
+      "outward_to_exterior_difference": 1,
+      "route_to_observer_0": [
+        10,
+        11,
+        8,
+        4,
+        0
+      ],
+      "circulation_coefficient": "-6/29"
+    },
+    {
+      "exterior_face": 9,
+      "cap_face": 0,
+      "seam": 23,
+      "reporter": 13,
+      "outward_to_exterior_difference": 1,
+      "route_to_observer_0": [
+        13,
+        10,
+        11,
+        8,
+        4,
+        0
+      ],
+      "circulation_coefficient": "-12/29"
+    },
+    {
+      "exterior_face": 10,
+      "cap_face": 0,
+      "seam": 27,
+      "reporter": 29,
+      "outward_to_exterior_difference": -1,
+      "route_to_observer_0": [
+        29,
+        31,
+        28,
+        18,
+        1,
+        3,
+        0
+      ],
+      "circulation_coefficient": "-12/29"
+    },
+    {
+      "exterior_face": 11,
+      "cap_face": 1,
+      "seam": 39,
+      "reporter": 25,
+      "outward_to_exterior_difference": 1,
+      "route_to_observer_0": [
+        25,
+        1,
+        3,
+        0
+      ],
+      "circulation_coefficient": "1"
+    },
+    {
+      "exterior_face": 14,
+      "cap_face": 0,
+      "seam": 42,
+      "reporter": 28,
+      "outward_to_exterior_difference": -1,
+      "route_to_observer_0": [
+        28,
+        18,
+        1,
+        3,
+        0
+      ],
+      "circulation_coefficient": "-6/29"
+    },
+    {
+      "exterior_face": 15,
+      "cap_face": 0,
+      "seam": 45,
+      "reporter": 31,
+      "outward_to_exterior_difference": -1,
+      "route_to_observer_0": [
+        31,
+        28,
+        18,
+        1,
+        3,
+        0
+      ],
+      "circulation_coefficient": "-6/29"
+    }
+  ],
+  "calibrated_input": "two surveyed standing modes, zero initial flux; calibration angles and the held-mixture seam means only",
+  "calibrated_angle_intervals": [
+    [
+      0.3658271749943814,
+      0.3662469892998499
+    ],
+    [
+      1.0084332372521505,
+      1.0092202890356643
+    ]
+  ],
+  "shots_per_seam": 1048576,
+  "mask_controls": [
+    {
+      "masked_face": 2,
+      "next_midpoint_for_unit_circulation": "-5/1044"
+    },
+    {
+      "masked_face": 3,
+      "next_midpoint_for_unit_circulation": "-1/18"
+    },
+    {
+      "masked_face": 4,
+      "next_midpoint_for_unit_circulation": "-5/1044"
+    },
+    {
+      "masked_face": 5,
+      "next_midpoint_for_unit_circulation": "-1/36"
+    },
+    {
+      "masked_face": 7,
+      "next_midpoint_for_unit_circulation": "1/87"
+    },
+    {
+      "masked_face": 8,
+      "next_midpoint_for_unit_circulation": "1/87"
+    },
+    {
+      "masked_face": 9,
+      "next_midpoint_for_unit_circulation": "2/87"
+    },
+    {
+      "masked_face": 10,
+      "next_midpoint_for_unit_circulation": "2/87"
+    },
+    {
+      "masked_face": 11,
+      "next_midpoint_for_unit_circulation": "-1/18"
+    },
+    {
+      "masked_face": 14,
+      "next_midpoint_for_unit_circulation": "1/87"
+    },
+    {
+      "masked_face": 15,
+      "next_midpoint_for_unit_circulation": "1/87"
+    }
+  ],
+  "held_trials": [
+    {
+      "undisclosed_launch_amplitudes": [
+        2.25,
+        0.75
+      ],
+      "home_initial_mean": 3.0002004313874413,
+      "boundary_means_and_radii_in_port_order": [
+        [
+          1.8520338873550672,
+          0.0027675775056994947
+        ],
+        [
+          -0.05670826784302838,
+          0.0027070224820469366
+        ],
+        [
+          -6.1985302664733215,
+          0.0026231917263749194
+        ],
+        [
+          1.1480629578808939,
+          0.0026086079958018574
+        ],
+        [
+          -7.988156905037542,
+          0.0024387927152962553
+        ],
+        [
+          3.657087546691256,
+          0.002602857667791078
+        ],
+        [
+          -2.860322674230978,
+          0.0023712158160265544
+        ],
+        [
+          -0.08160779493114197,
+          0.002548875019663899
+        ],
+        [
+          -4.069748685626988,
+          0.0019324528108471772
+        ],
+        [
+          6.912690199115909,
+          0.002025432173547293
+        ],
+        [
+          2.713715819918103,
+          0.0019697297632518427
+        ]
+      ],
+      "initial_circulation": 8.989927347554108,
+      "initial_circulation_radius": 0.015908579997769692,
+      "predicted": [
+        -2.5659335860329366,
+        -2.5241538264799823
+      ],
+      "held": [
+        -2.5477864823212215,
+        -2.543991386801351
+      ]
+    },
+    {
+      "undisclosed_launch_amplitudes": [
+        -0.5,
+        3.5
+      ],
+      "home_initial_mean": 2.999513571588182,
+      "boundary_means_and_radii_in_port_order": [
+        [
+          9.89609494053524,
+          0.0027675775056994947
+        ],
+        [
+          -10.386901093412114,
+          0.0027070224820469366
+        ],
+        [
+          -24.85833224976494,
+          0.0026231917263749194
+        ],
+        [
+          -3.7455545751012256,
+          0.0026086079958018574
+        ],
+        [
+          -21.279225363467702,
+          0.0024387927152962553
+        ],
+        [
+          30.55080929445364,
+          0.002602857667791078
+        ],
+        [
+          -8.140051976227097,
+          0.0023712158160265544
+        ],
+        [
+          -3.558821856535414,
+          0.002548875019663899
+        ],
+        [
+          5.684021538572121,
+          0.0019324528108471772
+        ],
+        [
+          1.008586729258859,
+          0.002025432173547293
+        ],
+        [
+          -5.513897878365941,
+          0.0019697297632518427
+        ]
+      ],
+      "initial_circulation": 28.828454033406643,
+      "initial_circulation_radius": 0.015908579997769692,
+      "predicted": [
+        -2.345660515178613,
+        -2.3001024744610965
+      ],
+      "held": [
+        -2.327081000180632,
+        -2.3232859046607617
+      ]
+    },
+    {
+      "undisclosed_launch_amplitudes": [
+        0.0,
+        0.0
+      ],
+      "home_initial_mean": -0.0003341288251182239,
+      "boundary_means_and_radii_in_port_order": [
+        [
+          -1.0110050855574592e-05,
+          0.0027675775056994947
+        ],
+        [
+          0.0005319945716315282,
+          0.0027070224820469366
+        ],
+        [
+          0.0007261523149179026,
+          0.0026231917263749194
+        ],
+        [
+          0.00048013308034891843,
+          0.0026086079958018574
+        ],
+        [
+          0.00046152595128883575,
+          0.0024387927152962553
+        ],
+        [
+          -0.0002245101569703064,
+          0.002602857667791078
+        ],
+        [
+          8.097083963047062e-05,
+          0.0023712158160265544
+        ],
+        [
+          -0.00021959342425141335,
+          0.002548875019663899
+        ],
+        [
+          -0.0001258661651240195,
+          0.0019324528108471772
+        ],
+        [
+          -0.0005000837605772371,
+          0.002025432173547293
+        ],
+        [
+          -0.0004133183484298439,
+          0.0019697297632518427
+        ]
+      ],
+      "initial_circulation": -0.0023088910372258036,
+      "initial_circulation_radius": 0.015908579997769692,
+      "predicted": [
+        -0.008568914508937419,
+        0.009108060602705664
+      ],
+      "held": [
+        -0.0017772254856371803,
+        0.0020178700342335693
+      ]
+    }
+  ]
+}

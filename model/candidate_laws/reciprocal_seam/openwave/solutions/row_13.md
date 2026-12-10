@@ -1,5 +1,7 @@
 # Row 13 · Baryons: bound state (p, n)
 
+On the enrolled path 2–5–7, two contacts acting together return the middle stock to its original state while the endpoints undergo a coherent partial exchange. The probability of exchanging two different endpoint colours is three quarters. [Can two separated colour stocks interact through a neighbour?](../row_22/endpoint_exchange/README.md)
+
 Two receivers can identify the three pairs in a repeatable hidden singlet preparation with probability 99.318% from eleven independent copies. Colour-specific binding and spontaneous formation are open. [Observer comparison](../row_13/grouping_records/README.md)
 
 **Well-posed on observer records.** Official requirement ([OW-13](../../../../evaluation/openwave_criteria.json)):

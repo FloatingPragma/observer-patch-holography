@@ -1,5 +1,7 @@
 # Charged leptons and neutrinos
 
+[Which energy does a stationary charge register?](../../openwave/row_02/stationary_recoil_lines/README.md) · [Can moving matter predict a rest energy?](../../openwave/row_30/inferred_rest_gap/README.md)
+
 [Can the two ends of a collision agree on the kick?](../../openwave/row_02/charged_recoil_grating/README.md)
 
 The collider figures on this page use the commissioned source at the archived revision. Reproducing them requires the original LDC fixtures, pulse settings and detectors. The electric release requires new receiver records on its flux-carrying seams. [Current preparation and readout](../../coupled/ELECTRIC_READERS.md)

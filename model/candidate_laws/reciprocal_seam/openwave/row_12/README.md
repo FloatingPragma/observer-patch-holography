@@ -1,5 +1,7 @@
 # Row 12 · Fractional winding on the Level 202 slice
 
+On the enrolled path 2–5–7, two contacts acting together return the middle stock to its original state while the endpoints undergo a coherent partial exchange. The probability of exchanging two different endpoint colours is three quarters. [Can two separated colour stocks interact through a neighbour?](../row_22/endpoint_exchange/README.md)
+
 Observers 2, 5 and 7 prepared one colour singlet on three occupied sites. Observer 2 turned its stock, and 7 measured its own stock after two controlled exchanges. Its readings separated eight colour directions while every site kept the same electric charge. Reversing two source commands gave a predicted difference of 0.36416 in detector probability. The independent simulated counts gave 0.36087. [Can one receiver distinguish all eight colour directions?](colour_transmission/README.md)
 
 Two- and three-owner antisymmetric comparisons can realize the exterior components of a trace-balanced set on a supplied selector. Two common local colour settings can certify the fully alternating three-colour preparation. The separated measurements on mixed weak and colour stocks also admit an orthogonal preparation, distinguished by two exchange-parity readings. A law-selected chiral species census and the population of those components are open. [Observer comparison](../row_13/grouping_records/EXTERIOR.md)

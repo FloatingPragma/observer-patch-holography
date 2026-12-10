@@ -1,5 +1,7 @@
 # Row 29 · Electromagnetic waves (Maxwell)
 
+On the complete Level 1 sphere, observers 0 and 3 calibrated a clock for a two-face cap using one standing pulse. It predicted the fourth seam reading on that pulse. A different pulse with identical initial cap data gave a disjoint reading. [What must two neighbours compare to predict their next reading?](../row_28/cap_modular_clock/README.md)
+
 A source sent a charge along two routes, brought it home and recorded which interference outcome it got. On 105,166 launches selected by one source outcome, the distant charge counted 33,803 positive readings. Its mean sign lay between −0.36632 and −0.34793. The calibrated upper bound on the magnitude for a mixture of coherent pulses was 0.28222. [Can a remote charged receiver recognize quantum radiation?](../../observer_tests/photon/charge_loop_quantum/README.md)
 
 Four flux readings at each of two ports distinguish eight hidden sampling intervals on a commissioned one-face clock comparison. The source and field step are calibrated. The receiver can test the scheduling convention if it acquires this line at ordinary record commits. [Measurements and finite implication](../row_29/cadence_meter/README.md)
