@@ -1,5 +1,7 @@
 # Row 04 · Particle stability (Derrick escape)
 
+In observer 0’s first 13 local versions on Level 202, all 194 first load reports carried the origin’s initial reading. At 19 origins, repair changed the reading on the material cut. The version orders first arrivals for observer 0. [What does the first load report date?](../experiments/native_record_provenance/README.md)
+
 A native Level 1 birth and subsequent quiet service supply the stationary input for a tag-conditioned radar. With the pointers held fixed, the radar distinguishes its active transponder from a booked displacement. This calibrates localization on a specified set of fixed placements. [Observer comparison](../row_02/tagged_radar/README.md)
 
 **Well-posed on observer records.** Official requirement ([OW-04](../../../../evaluation/openwave_criteria.json)):

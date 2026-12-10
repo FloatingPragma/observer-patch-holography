@@ -1,0 +1,1088 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "level": 202,
+  "radius": 7904,
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "target_and_companion_owners": [
+    1557806850,
+    1557806145,
+    1557806147,
+    1557806144,
+    1557804672,
+    1557804864,
+    1557804352,
+    1557806464,
+    1557806848,
+    1557806851
+  ],
+  "archived_oriented_gate_rows": [
+    [
+      1557806850,
+      1557806145,
+      0,
+      2,
+      46,
+      6,
+      9,
+      0
+    ],
+    [
+      1557806145,
+      1557806147,
+      1,
+      0,
+      45,
+      5,
+      5,
+      0
+    ],
+    [
+      1557806147,
+      1557806144,
+      2,
+      1,
+      47,
+      5,
+      5,
+      0
+    ],
+    [
+      1557806144,
+      1557804672,
+      2,
+      0,
+      23,
+      5,
+      5,
+      0
+    ],
+    [
+      1557804672,
+      1557804864,
+      2,
+      0,
+      21,
+      5,
+      5,
+      0
+    ],
+    [
+      1557804864,
+      1557804352,
+      2,
+      0,
+      29,
+      5,
+      5,
+      0
+    ],
+    [
+      1557804352,
+      1557806464,
+      2,
+      0,
+      27,
+      5,
+      5,
+      0
+    ],
+    [
+      1557806464,
+      1557806848,
+      2,
+      0,
+      25,
+      5,
+      5,
+      0
+    ],
+    [
+      1557806848,
+      1557806851,
+      1,
+      2,
+      4,
+      5,
+      5,
+      0
+    ],
+    [
+      1557806851,
+      1557806850,
+      1,
+      1,
+      5,
+      9,
+      6,
+      0
+    ]
+  ],
+  "dimer_owners": [
+    1557806862,
+    1557806863
+  ],
+  "shots_per_sign": 536870912,
+  "simultaneous_count_budget": 512,
+  "winding_thirds": {
+    "0": {
+      "initial_and_final_internal_cutoffs": [
+        [
+          2,
+          1
+        ],
+        [
+          17,
+          10
+        ]
+      ],
+      "neutral_and_charged_calibration_pass_banks": [
+        {
+          "hits": 46958384,
+          "probability_billionths": [
+            87414748,
+            87518884
+          ]
+        },
+        {
+          "hits": 37071049,
+          "probability_billionths": [
+            69003492,
+            69096947
+          ]
+        }
+      ],
+      "spectator_field_counter_banks": {
+        "neutral": {
+          "field_thirds": 0,
+          "copies": 536870912
+        },
+        "charged": {
+          "field_thirds": 3,
+          "copies": 536870912
+        }
+      },
+      "boundary_and_routed_single_swap_transition_banks": {
+        "outermost": {
+          "hits": 428239,
+          "probability_billionths": [
+            792465,
+            802873
+          ]
+        },
+        "third_from_boundary": {
+          "hits": 124983405,
+          "probability_billionths": [
+            232721852,
+            232877626
+          ]
+        }
+      },
+      "added_seam_work_charged_minus_neutral": "9/18",
+      "one_booking_dimer": {
+        "hits": 123392656,
+        "probability_billionths": [
+          229759199,
+          229914278
+        ]
+      },
+      "plate_subdivisions": 4,
+      "one_plate_subdivision_dimer": {
+        "hits": 78631308,
+        "probability_billionths": [
+          146397071,
+          146527395
+        ]
+      },
+      "spectroscopy": {
+        "1": {
+          "0": {
+            "0": {
+              "both_pulse_signs": {
+                "-1,-1": {
+                  "hits": 124970918,
+                  "probability_billionths": [
+                    232698596,
+                    232854365
+                  ]
+                },
+                "-1,1": {
+                  "hits": 0,
+                  "probability_billionths": [
+                    0,
+                    22
+                  ]
+                },
+                "1,-1": {
+                  "hits": 0,
+                  "probability_billionths": [
+                    0,
+                    22
+                  ]
+                },
+                "1,1": {
+                  "hits": 124974693,
+                  "probability_billionths": [
+                    232705627,
+                    232861397
+                  ]
+                }
+              },
+              "signed_probability_billionths": [
+                116351044,
+                116428941
+              ]
+            },
+            "1": {
+              "both_pulse_signs": {
+                "-1,-1": {
+                  "hits": 62491719,
+                  "probability_billionths": [
+                    116340801,
+                    116459011
+                  ]
+                },
+                "-1,1": {
+                  "hits": 62486852,
+                  "probability_billionths": [
+                    116331737,
+                    116449944
+                  ]
+                },
+                "1,-1": {
+                  "hits": 62492174,
+                  "probability_billionths": [
+                    116341648,
+                    116459859
+                  ]
+                },
+                "1,1": {
+                  "hits": 62494945,
+                  "probability_billionths": [
+                    116346808,
+                    116465022
+                  ]
+                }
+              },
+              "signed_probability_billionths": [
+                -55549,
+                62662
+              ]
+            }
+          },
+          "1": {
+            "0": {
+              "both_pulse_signs": {
+                "-1,-1": {
+                  "hits": 140103058,
+                  "probability_billionths": [
+                    260881351,
+                    261043223
+                  ]
+                },
+                "-1,1": {
+                  "hits": 1795808,
+                  "probability_billionths": [
+                    3334322,
+                    3355607
+                  ]
+                },
+                "1,-1": {
+                  "hits": 11507941,
+                  "probability_billionths": [
+                    21408529,
+                    21461914
+                  ]
+                },
+                "1,1": {
+                  "hits": 104218142,
+                  "probability_billionths": [
+                    194048530,
+                    194194318
+                  ]
+                }
+              },
+              "signed_probability_billionths": [
+                107528090,
+                107623673
+              ]
+            },
+            "1": {
+              "both_pulse_signs": {
+                "-1,-1": {
+                  "hits": 56789225,
+                  "probability_billionths": [
+                    105721502,
+                    105834865
+                  ]
+                },
+                "-1,1": {
+                  "hits": 80037215,
+                  "probability_billionths": [
+                    149015297,
+                    149146580
+                  ]
+                },
+                "1,-1": {
+                  "hits": 96497765,
+                  "probability_billionths": [
+                    179670336,
+                    179811867
+                  ]
+                },
+                "1,1": {
+                  "hits": 24266283,
+                  "probability_billionths": [
+                    45161198,
+                    45237772
+                  ]
+                }
+              },
+              "signed_probability_billionths": [
+                -44518937,
+                -44403249
+              ]
+            },
+            "whole_charged_minus_neutral_gap_billionths": [
+              390819341,
+              393041480
+            ]
+          },
+          "2": {
+            "0": {
+              "both_pulse_signs": {
+                "-1,-1": {
+                  "hits": 105448940,
+                  "probability_billionths": [
+                    196340745,
+                    196487182
+                  ]
+                },
+                "-1,1": {
+                  "hits": 8242303,
+                  "probability_billionths": [
+                    15329837,
+                    15375157
+                  ]
+                },
+                "1,-1": {
+                  "hits": 32233514,
+                  "probability_billionths": [
+                    59995826,
+                    60083391
+                  ]
+                },
+                "1,1": {
+                  "hits": 112050873,
+                  "probability_billionths": [
+                    208636126,
+                    208785918
+                  ]
+                }
+              },
+              "signed_probability_billionths": [
+                82379580,
+                82486860
+              ]
+            },
+            "1": {
+              "both_pulse_signs": {
+                "-1,-1": {
+                  "hits": 26163592,
+                  "probability_billionths": [
+                    48693816,
+                    48773180
+                  ]
+                },
+                "-1,1": {
+                  "hits": 82970511,
+                  "probability_billionths": [
+                    154478010,
+                    154611246
+                  ]
+                },
+                "1,-1": {
+                  "hits": 134285428,
+                  "probability_billionths": [
+                    250046290,
+                    250205923
+                  ]
+                },
+                "1,1": {
+                  "hits": 14586080,
+                  "probability_billionths": [
+                    27138739,
+                    27198665
+                  ]
+                }
+              },
+              "signed_probability_billionths": [
+                -82246154,
+                -82138113
+              ]
+            }
+          }
+        },
+        "2": {
+          "1": {
+            "0": {
+              "both_pulse_signs": {
+                "-1,-1": {
+                  "hits": 124181023,
+                  "probability_billionths": [
+                    231227474,
+                    231382899
+                  ]
+                },
+                "-1,1": {
+                  "hits": 16139002,
+                  "probability_billionths": [
+                    30029774,
+                    30092715
+                  ]
+                },
+                "1,-1": {
+                  "hits": 34186559,
+                  "probability_billionths": [
+                    63632437,
+                    63722440
+                  ]
+                },
+                "1,1": {
+                  "hits": 83099928,
+                  "probability_billionths": [
+                    154719025,
+                    154852346
+                  ]
+                }
+              },
+              "signed_probability_billionths": [
+                73032836,
+                73143259
+              ]
+            },
+            "which_spectator": {
+              "both_pulse_signs": {
+                "-1,-1": {
+                  "hits": 63131549,
+                  "probability_billionths": [
+                    117532315,
+                    117651049
+                  ]
+                },
+                "-1,1": {
+                  "hits": 63130009,
+                  "probability_billionths": [
+                    117529448,
+                    117648180
+                  ]
+                },
+                "1,-1": {
+                  "hits": 63120639,
+                  "probability_billionths": [
+                    117511998,
+                    117630724
+                  ]
+                },
+                "1,1": {
+                  "hits": 63134725,
+                  "probability_billionths": [
+                    117538230,
+                    117656966
+                  ]
+                }
+              },
+              "signed_probability_billionths": [
+                -52090,
+                66643
+              ]
+            },
+            "1": {
+              "both_pulse_signs": {
+                "-1,-1": {
+                  "hits": 25959719,
+                  "probability_billionths": [
+                    48314220,
+                    48393290
+                  ]
+                },
+                "-1,1": {
+                  "hits": 109211462,
+                  "probability_billionths": [
+                    203348019,
+                    203496395
+                  ]
+                },
+                "1,-1": {
+                  "hits": 116861671,
+                  "probability_billionths": [
+                    217595778,
+                    217747884
+                  ]
+                },
+                "1,1": {
+                  "hits": 5569610,
+                  "probability_billionths": [
+                    10355544,
+                    10392893
+                  ]
+                }
+              },
+              "signed_probability_billionths": [
+                -90643629,
+                -90539403
+              ]
+            },
+            "whole_charged_minus_neutral_gap_billionths": [
+              890854284,
+              893058155
+            ]
+          }
+        }
+      },
+      "prospective_signed_contrasts": {
+        "1/2": {
+          "0": {
+            "mean_contrast_billionths": [
+              82206188,
+              82650280
+            ],
+            "fresh_contrast_billionths": [
+              82154361,
+              82702108
+            ],
+            "observed_contrast_billionths": 82433222
+          },
+          "1": {
+            "mean_contrast_billionths": [
+              -82431688,
+              -81925823
+            ],
+            "fresh_contrast_billionths": [
+              -82483516,
+              -81873995
+            ],
+            "observed_contrast_billionths": -82192136
+          }
+        },
+        "2/1": {
+          "0": {
+            "mean_contrast_billionths": [
+              72944831,
+              73224807
+            ],
+            "fresh_contrast_billionths": [
+              72893003,
+              73276634
+            ],
+            "observed_contrast_billionths": 73088049
+          },
+          "1": {
+            "mean_contrast_billionths": [
+              -90739589,
+              -90438681
+            ],
+            "fresh_contrast_billionths": [
+              -90791417,
+              -90386854
+            ],
+            "observed_contrast_billionths": -90591518
+          }
+        }
+      },
+      "forecast_held_gap_billionths": [
+        890819341,
+        893041480
+      ],
+      "target_charged_minus_neutral_from_one_two_billionths": [
+        [
+          -109180659,
+          -106958520
+        ],
+        [
+          -109145716,
+          -106941845
+        ]
+      ]
+    },
+    "1": {
+      "initial_and_final_internal_cutoffs": [
+        [
+          2,
+          1
+        ],
+        [
+          12,
+          5
+        ]
+      ],
+      "neutral_and_charged_calibration_pass_banks": [
+        {
+          "hits": 45398843,
+          "probability_billionths": [
+            84510667,
+            84613222
+          ]
+        },
+        {
+          "hits": 30355019,
+          "probability_billionths": [
+            56498073,
+            56583206
+          ]
+        }
+      ],
+      "spectator_field_counter_banks": {
+        "neutral": {
+          "field_thirds": 1,
+          "copies": 536870912
+        },
+        "charged": {
+          "field_thirds": 4,
+          "copies": 536870912
+        }
+      },
+      "boundary_and_routed_single_swap_transition_banks": {
+        "outermost": {
+          "hits": 4371,
+          "probability_billionths": [
+            7626,
+            8681
+          ]
+        },
+        "third_from_boundary": {
+          "hits": 42226471,
+          "probability_billionths": [
+            78603328,
+            78702554
+          ]
+        }
+      },
+      "added_seam_work_charged_minus_neutral": "15/18",
+      "one_booking_dimer": {
+        "hits": 123386919,
+        "probability_billionths": [
+          229748515,
+          229903590
+        ]
+      },
+      "plate_subdivisions": 2,
+      "one_plate_subdivision_dimer": {
+        "hits": 110651009,
+        "probability_billionths": [
+          206029023,
+          206178121
+        ]
+      },
+      "spectroscopy": {
+        "1": {
+          "0": {
+            "0": {
+              "both_pulse_signs": {
+                "-1,-1": {
+                  "hits": 42224079,
+                  "probability_billionths": [
+                    78598874,
+                    78698097
+                  ]
+                },
+                "-1,1": {
+                  "hits": 0,
+                  "probability_billionths": [
+                    0,
+                    22
+                  ]
+                },
+                "1,-1": {
+                  "hits": 0,
+                  "probability_billionths": [
+                    0,
+                    22
+                  ]
+                },
+                "1,1": {
+                  "hits": 42212528,
+                  "probability_billionths": [
+                    78577365,
+                    78676576
+                  ]
+                }
+              },
+              "signed_probability_billionths": [
+                39294048,
+                39343669
+              ]
+            },
+            "1": {
+              "both_pulse_signs": {
+                "-1,-1": {
+                  "hits": 21113036,
+                  "probability_billionths": [
+                    39290282,
+                    39361927
+                  ]
+                },
+                "-1,1": {
+                  "hits": 21106387,
+                  "probability_billionths": [
+                    39277903,
+                    39349537
+                  ]
+                },
+                "1,-1": {
+                  "hits": 21106042,
+                  "probability_billionths": [
+                    39277261,
+                    39348894
+                  ]
+                },
+                "1,1": {
+                  "hits": 21104327,
+                  "probability_billionths": [
+                    39274067,
+                    39345699
+                  ]
+                }
+              },
+              "signed_probability_billionths": [
+                -33521,
+                38116
+              ]
+            }
+          },
+          "1": {
+            "0": {
+              "both_pulse_signs": {
+                "-1,-1": {
+                  "hits": 45400921,
+                  "probability_billionths": [
+                    84514537,
+                    84617093
+                  ]
+                },
+                "-1,1": {
+                  "hits": 16810377,
+                  "probability_billionths": [
+                    31279680,
+                    31343876
+                  ]
+                },
+                "1,-1": {
+                  "hits": 16679807,
+                  "probability_billionths": [
+                    31036595,
+                    31100550
+                  ]
+                },
+                "1,1": {
+                  "hits": 14287133,
+                  "probability_billionths": [
+                    26582207,
+                    26641533
+                  ]
+                }
+              },
+              "signed_probability_billionths": [
+                12163079,
+                12235588
+              ]
+            },
+            "1": {
+              "both_pulse_signs": {
+                "-1,-1": {
+                  "hits": 5111483,
+                  "probability_billionths": [
+                    9502992,
+                    9538789
+                  ]
+                },
+                "-1,1": {
+                  "hits": 58165692,
+                  "probability_billionths": [
+                    108284771,
+                    108399335
+                  ]
+                },
+                "1,-1": {
+                  "hits": 28556846,
+                  "probability_billionths": [
+                    53149921,
+                    53232641
+                  ]
+                },
+                "1,1": {
+                  "hits": 1342477,
+                  "probability_billionths": [
+                    2491364,
+                    2509775
+                  ]
+                }
+              },
+              "signed_probability_billionths": [
+                -37409405,
+                -37346532
+              ]
+            },
+            "whole_charged_minus_neutral_gap_billionths": [
+              1253929851,
+              1256842616
+            ]
+          },
+          "2": {
+            "0": {
+              "both_pulse_signs": {
+                "-1,-1": {
+                  "hits": 12719353,
+                  "probability_billionths": [
+                    23663622,
+                    23719682
+                  ]
+                },
+                "-1,1": {
+                  "hits": 46169562,
+                  "probability_billionths": [
+                    85945850,
+                    86049191
+                  ]
+                },
+                "1,-1": {
+                  "hits": 35190647,
+                  "probability_billionths": [
+                    65502086,
+                    65593310
+                  ]
+                },
+                "1,1": {
+                  "hits": 437694,
+                  "probability_billionths": [
+                    810019,
+                    820542
+                  ]
+                }
+              },
+              "signed_probability_billionths": [
+                -31792215,
+                -31726928
+              ]
+            },
+            "1": {
+              "both_pulse_signs": {
+                "-1,-1": {
+                  "hits": 7571682,
+                  "probability_billionths": [
+                    14081635,
+                    14125101
+                  ]
+                },
+                "-1,1": {
+                  "hits": 53022859,
+                  "probability_billionths": [
+                    98707796,
+                    98817765
+                  ]
+                },
+                "1,-1": {
+                  "hits": 19106048,
+                  "probability_billionths": [
+                    35553655,
+                    35621942
+                  ]
+                },
+                "1,1": {
+                  "hits": 14796843,
+                  "probability_billionths": [
+                    27531106,
+                    27591451
+                  ]
+                }
+              },
+              "signed_probability_billionths": [
+                -23206742,
+                -23136224
+              ]
+            }
+          }
+        },
+        "2": {
+          "1": {
+            "0": {
+              "both_pulse_signs": {
+                "-1,-1": {
+                  "hits": 21412910,
+                  "probability_billionths": [
+                    39848598,
+                    39920729
+                  ]
+                },
+                "-1,1": {
+                  "hits": 41394281,
+                  "probability_billionths": [
+                    77053704,
+                    77152029
+                  ]
+                },
+                "1,-1": {
+                  "hits": 26118484,
+                  "probability_billionths": [
+                    48609829,
+                    48689127
+                  ]
+                },
+                "1,1": {
+                  "hits": 4269801,
+                  "probability_billionths": [
+                    7936764,
+                    7969507
+                  ]
+                }
+              },
+              "signed_probability_billionths": [
+                -19513949,
+                -19443324
+              ]
+            },
+            "which_spectator": {
+              "both_pulse_signs": {
+                "-1,-1": {
+                  "hits": 21840310,
+                  "probability_billionths": [
+                    40644350,
+                    40717167
+                  ]
+                },
+                "-1,1": {
+                  "hits": 21833533,
+                  "probability_billionths": [
+                    40631732,
+                    40704538
+                  ]
+                },
+                "1,-1": {
+                  "hits": 21837473,
+                  "probability_billionths": [
+                    40639067,
+                    40711880
+                  ]
+                },
+                "1,1": {
+                  "hits": 21838841,
+                  "probability_billionths": [
+                    40641614,
+                    40714429
+                  ]
+                }
+              },
+              "signed_probability_billionths": [
+                -32614,
+                40200
+              ]
+            },
+            "1": {
+              "both_pulse_signs": {
+                "-1,-1": {
+                  "hits": 3962787,
+                  "probability_billionths": [
+                    7365501,
+                    7397054
+                  ]
+                },
+                "-1,1": {
+                  "hits": 59814919,
+                  "probability_billionths": [
+                    111355989,
+                    111471966
+                  ]
+                },
+                "1,-1": {
+                  "hits": 23445046,
+                  "probability_billionths": [
+                    43632148,
+                    43707475
+                  ]
+                },
+                "1,1": {
+                  "hits": 5949037,
+                  "probability_billionths": [
+                    11061663,
+                    11100250
+                  ]
+                }
+              },
+              "signed_probability_billionths": [
+                -34188070,
+                -34122708
+              ]
+            },
+            "whole_charged_minus_neutral_gap_billionths": [
+              2087464337,
+              2090938721
+            ]
+          }
+        }
+      },
+      "prospective_signed_contrasts": {
+        "1/2": {
+          "0": {
+            "mean_contrast_billionths": [
+              -31846758,
+              -31650111
+            ],
+            "fresh_contrast_billionths": [
+              -31898586,
+              -31598284
+            ],
+            "observed_contrast_billionths": -31759572
+          },
+          "1": {
+            "mean_contrast_billionths": [
+              -23326816,
+              -23063718
+            ],
+            "fresh_contrast_billionths": [
+              -23378643,
+              -23011891
+            ],
+            "observed_contrast_billionths": -23171484
+          }
+        },
+        "2/1": {
+          "0": {
+            "mean_contrast_billionths": [
+              -19537190,
+              -19386819
+            ],
+            "fresh_contrast_billionths": [
+              -19589017,
+              -19334991
+            ],
+            "observed_contrast_billionths": -19478637
+          },
+          "1": {
+            "mean_contrast_billionths": [
+              -34227979,
+              -34101241
+            ],
+            "fresh_contrast_billionths": [
+              -34279806,
+              -34049413
+            ],
+            "observed_contrast_billionths": -34155390
+          }
+        }
+      },
+      "forecast_held_gap_billionths": [
+        2087263184,
+        2090175949
+      ],
+      "target_charged_minus_neutral_from_one_two_billionths": [
+        [
+          420596518,
+          423509282
+        ],
+        [
+          420797670,
+          424272054
+        ]
+      ]
+    }
+  }
+}

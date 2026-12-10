@@ -1,5 +1,7 @@
 # Row 09 · Neutrinos: neutral light products of a decay
 
+In observer 0’s first 13 local versions on Level 202, all 194 first load reports carried the origin’s initial reading. At 19 origins, repair changed the reading on the material cut. The version orders first arrivals for observer 0. [What does the first load report date?](../experiments/native_record_provenance/README.md)
+
 **Well-posed on observer records.** Official requirement ([OW-09](../../../../evaluation/openwave_criteria.json)):
 "Identify electrically neutral, light excitations among the products of a decay." [All rows](README.md)
 

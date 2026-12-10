@@ -1,0 +1,414 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "level": 202,
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "wiring_sha256": "9ad23f0c879985a8aa91f055557dd4c89b409ddb6d7d7e64e92da3f6095367d0",
+  "sender": 1557806886,
+  "diagnostic_station": 1557806150,
+  "random_seed": 2026121109,
+  "appointment_factor_waits": [
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    8,
+    1,
+    4,
+    1,
+    9
+  ],
+  "last_comparison": 62,
+  "arms": [
+    {
+      "source": "odd",
+      "receiver_efficiency": 1.0,
+      "records": [
+        {
+          "indices": [
+            0
+          ],
+          "launches": 68719476736,
+          "accepted": 1789945671,
+          "yes": 10604564
+        },
+        {
+          "indices": [
+            1
+          ],
+          "launches": 68719476736,
+          "accepted": 1789963139,
+          "yes": 17049877
+        },
+        {
+          "indices": [
+            2
+          ],
+          "launches": 68719476736,
+          "accepted": 1789871232,
+          "yes": 17089707
+        },
+        {
+          "indices": [
+            0,
+            0
+          ],
+          "launches": 68719476736,
+          "accepted": 1789946033,
+          "yes": 184346
+        },
+        {
+          "indices": [
+            1,
+            1
+          ],
+          "launches": 68719476736,
+          "accepted": 1789858666,
+          "yes": 376706
+        },
+        {
+          "indices": [
+            2,
+            2
+          ],
+          "launches": 68719476736,
+          "accepted": 1789929265,
+          "yes": 377988
+        },
+        {
+          "indices": [
+            0,
+            1
+          ],
+          "launches": 68719476736,
+          "accepted": 1789960428,
+          "yes": 93312
+        },
+        {
+          "indices": [
+            0,
+            2
+          ],
+          "launches": 68719476736,
+          "accepted": 1789963244,
+          "yes": 93790
+        },
+        {
+          "indices": [
+            1,
+            2
+          ],
+          "launches": 68719476736,
+          "accepted": 1789971470,
+          "yes": 126562
+        }
+      ],
+      "inferred": {
+        "mean_quanta_millionths": [
+          997450,
+          1002111
+        ],
+        "factorial_second_millionths": [
+          -67764,
+          74527
+        ],
+        "single_probability_lower_millionths": 922924,
+        "two_or_more_probability_upper_millionths": 37264
+      }
+    },
+    {
+      "source": "matched_coherent",
+      "receiver_efficiency": 1.0,
+      "records": [
+        {
+          "indices": [
+            0
+          ],
+          "launches": 2147483648,
+          "accepted": 2147483648,
+          "yes": 12732872
+        },
+        {
+          "indices": [
+            1
+          ],
+          "launches": 2147483648,
+          "accepted": 2147483648,
+          "yes": 20455695
+        },
+        {
+          "indices": [
+            2
+          ],
+          "launches": 2147483648,
+          "accepted": 2147483648,
+          "yes": 20507059
+        },
+        {
+          "indices": [
+            0,
+            0
+          ],
+          "launches": 2147483648,
+          "accepted": 2147483648,
+          "yes": 223669
+        },
+        {
+          "indices": [
+            1,
+            1
+          ],
+          "launches": 2147483648,
+          "accepted": 2147483648,
+          "yes": 518900
+        },
+        {
+          "indices": [
+            2,
+            2
+          ],
+          "launches": 2147483648,
+          "accepted": 2147483648,
+          "yes": 519101
+        },
+        {
+          "indices": [
+            0,
+            1
+          ],
+          "launches": 2147483648,
+          "accepted": 2147483648,
+          "yes": 120970
+        },
+        {
+          "indices": [
+            0,
+            2
+          ],
+          "launches": 2147483648,
+          "accepted": 2147483648,
+          "yes": 121946
+        },
+        {
+          "indices": [
+            1,
+            2
+          ],
+          "launches": 2147483648,
+          "accepted": 2147483648,
+          "yes": 195331
+        }
+      ],
+      "inferred": {
+        "mean_quanta_millionths": [
+          998270,
+          1002526
+        ],
+        "factorial_second_millionths": [
+          928127,
+          1065617
+        ],
+        "single_probability_lower_millionths": 0,
+        "two_or_more_probability_upper_millionths": 532809
+      }
+    },
+    {
+      "source": "vacuum",
+      "receiver_efficiency": 1.0,
+      "records": [
+        {
+          "indices": [
+            0
+          ],
+          "launches": 2147483648,
+          "accepted": 2147483648,
+          "yes": 10743853
+        },
+        {
+          "indices": [
+            1
+          ],
+          "launches": 2147483648,
+          "accepted": 2147483648,
+          "yes": 10740306
+        },
+        {
+          "indices": [
+            2
+          ],
+          "launches": 2147483648,
+          "accepted": 2147483648,
+          "yes": 10732998
+        },
+        {
+          "indices": [
+            0,
+            0
+          ],
+          "launches": 2147483648,
+          "accepted": 2147483648,
+          "yes": 160792
+        },
+        {
+          "indices": [
+            1,
+            1
+          ],
+          "launches": 2147483648,
+          "accepted": 2147483648,
+          "yes": 161931
+        },
+        {
+          "indices": [
+            2,
+            2
+          ],
+          "launches": 2147483648,
+          "accepted": 2147483648,
+          "yes": 160713
+        },
+        {
+          "indices": [
+            0,
+            1
+          ],
+          "launches": 2147483648,
+          "accepted": 2147483648,
+          "yes": 54034
+        },
+        {
+          "indices": [
+            0,
+            2
+          ],
+          "launches": 2147483648,
+          "accepted": 2147483648,
+          "yes": 53540
+        },
+        {
+          "indices": [
+            1,
+            2
+          ],
+          "launches": 2147483648,
+          "accepted": 2147483648,
+          "yes": 53564
+        }
+      ],
+      "inferred": {
+        "mean_quanta_millionths": [
+          -1432,
+          1890
+        ],
+        "factorial_second_millionths": [
+          -43037,
+          44665
+        ],
+        "single_probability_lower_millionths": 0,
+        "two_or_more_probability_upper_millionths": 22333
+      }
+    },
+    {
+      "source": "odd",
+      "receiver_efficiency": 0.5,
+      "records": [
+        {
+          "indices": [
+            0
+          ],
+          "launches": 68719476736,
+          "accepted": 1789890185,
+          "yes": 9778488
+        },
+        {
+          "indices": [
+            1
+          ],
+          "launches": 68719476736,
+          "accepted": 1789958466,
+          "yes": 12998031
+        },
+        {
+          "indices": [
+            2
+          ],
+          "launches": 68719476736,
+          "accepted": 1789817113,
+          "yes": 13023634
+        },
+        {
+          "indices": [
+            0,
+            0
+          ],
+          "launches": 68719476736,
+          "accepted": 1789914569,
+          "yes": 159108
+        },
+        {
+          "indices": [
+            1,
+            1
+          ],
+          "launches": 68719476736,
+          "accepted": 1789849612,
+          "yes": 255499
+        },
+        {
+          "indices": [
+            2,
+            2
+          ],
+          "launches": 68719476736,
+          "accepted": 1789963226,
+          "yes": 255980
+        },
+        {
+          "indices": [
+            0,
+            1
+          ],
+          "launches": 68719476736,
+          "accepted": 1789982829,
+          "yes": 69200
+        },
+        {
+          "indices": [
+            0,
+            2
+          ],
+          "launches": 68719476736,
+          "accepted": 1789986336,
+          "yes": 69607
+        },
+        {
+          "indices": [
+            1,
+            2
+          ],
+          "launches": 68719476736,
+          "accepted": 1789918493,
+          "yes": 85403
+        }
+      ],
+      "inferred": {
+        "mean_quanta_millionths": [
+          498040,
+          502228
+        ],
+        "factorial_second_millionths": [
+          -58238,
+          63408
+        ],
+        "single_probability_lower_millionths": 434633,
+        "two_or_more_probability_upper_millionths": 31704
+      }
+    }
+  ],
+  "half_efficiency_held_mean_forecast_millionths": [
+    498725,
+    501056
+  ]
+}

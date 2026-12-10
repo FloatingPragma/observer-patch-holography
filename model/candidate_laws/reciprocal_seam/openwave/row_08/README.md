@@ -1,5 +1,7 @@
 # Row 8 · Can a pair of conjugate charge defects disappear into an outgoing field?
 
+In observer 0’s first 13 local versions on Level 202, all 194 first load reports carried the origin’s initial reading. At 19 origins, repair changed the reading on the material cut. The version orders first arrivals for observer 0. [What does the first load report date?](../experiments/native_record_provenance/README.md)
+
 Observer 10 sent its negatively charged stock to 13 and received it back. The two exchanges restored the stock and its longitudinal field. Waiting four field records deposited 0.24305–0.24932 work units, and waiting seven deposited 0.10297–0.10924. The field calorimeter agreed with both local work readings. [Where does the energy go when the charge returns?](../row_02/closed_field_work/README.md)
 
 The material contact drops by 32 exchange units on both sharp outcomes. Reversing the incoming circulation on the rank-10 face changes the clearing-branch field budget by −2/3, 1/3 or 4/3 field units. At two larger, equally energetic inputs, observers who retain every branch measure mean field changes of −7/3 and +8/3. Any single store that balances both experiments from the same initial reading must span at least five field units. Closing the joint balance requires an independent reading of the work that supplies this difference. [Same-contact measurements and derivation](../experiments/charge_turn_collision/README.md#row-8--what-supplies-the-field-work-at-contact) · [Finite capacity proof](../experiments/charge_turn_collision/MeterBounds.lean)

@@ -1,5 +1,9 @@
 # Row 2 · Weighing a localized charged component
 
+Independent electric readings measured the work in the link to a charged companion. Subtracting that work from a material transition gave about −0.108 exchange units at two separations. Adding one measured third of winding flux reversed the internal energy difference to about +0.422. [Which energy belongs to the transition?](../row_14/companion_spectroscopy/README.md)
+
+In observer 0’s first 13 local versions on Level 202, all 194 first load reports carried the origin’s initial reading. At 19 origins, repair changed the reading on the material cut. The version orders first arrivals for observer 0. [What does the first load report date?](../experiments/native_record_provenance/README.md)
+
 On an enrolled Level 202 ring observers sent the same negative charge around a loop to set an electric bias. With the tag released, local work and neighbouring phase readings predicted its later current and displacement. Reversing the phase while keeping the starting position and flux readings fixed reversed its acceleration. [Can an electric work reading predict where the charge goes?](field_impulse/README.md)
 
 Assigning the 43-unit compact line the known electron rest energy gives 11.88370 keV per exchange unit. Transferring that scale to the ring puts the charged transition at 7.634–8.742 keV by its work meter. The neutral guide transition falls at 1.9000–1.9065 eV. Both intervals refer to changes of preparation. [Conditional energy intervals by candidate and detector](OBSERVER_MASS_UNITS.md#conditional-energy-intervals-for-particle-candidates)

@@ -1,5 +1,9 @@
 # Row 29 · Electromagnetic waves (Maxwell)
 
+On three enrolled Level 202 faces, electric-field measurements bounded the probability of exactly one quantum in the three selected modes at 92.29% or higher after the source herald. A classical coherent pulse with the same mean energy gave a different coincidence reading. [Can receivers count one quantum of radiation?](../row_29/occupation_counters/README.md)
+
+In observer 0’s first 13 local versions on Level 202, all 194 first load reports carried the origin’s initial reading. At 19 origins, repair changed the reading on the material cut. The version orders first arrivals for observer 0. [What does the first load report date?](../experiments/native_record_provenance/README.md)
+
 Observer 10 sent its negatively charged stock to 13 and received it back. The two exchanges restored the stock and its longitudinal field. Waiting four field records deposited 0.24305–0.24932 work units, and waiting seven deposited 0.10297–0.10924. The field calorimeter agreed with both local work readings. [Where does the energy go when the charge returns?](../row_02/closed_field_work/README.md)
 
 On the complete Level 1 sphere, observers 0 and 3 calibrated a clock for a two-face cap using one standing pulse. It predicted the fourth seam reading on that pulse. A different pulse with identical initial cap data gave a disjoint reading. [What must two neighbours compare to predict their next reading?](../row_28/cap_modular_clock/README.md)

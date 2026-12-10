@@ -1,5 +1,7 @@
 # What can observers recognize about the neutral weak component?
 
+In observer 0’s first 13 local versions on Level 202, all 194 first load reports carried the origin’s initial reading. At 19 origins, repair changed the reading on the material cut. The version orders first arrivals for observer 0. [What does the first load report date?](../experiments/native_record_provenance/README.md)
+
 The three-station observer comparison resolves the neutral at 9.63–9.69% of the parent drop on a chamber polarized with two upper neighbors. The held-out all-vacant chamber reads 35.38–35.45% with the same arriving label. The light fraction belongs to the prepared detector background. [Same-daughter calorimetry](DAUGHTER_CHAMBER.md) · [OpenWave criterion as observer records](../OBSERVER_CRITERIA_09_30.md)
 
 The radius-7,904 slice now supplies additional receiver records outside the smaller reporting core. A direct field-energy test also distinguishes the neutral from a blank but measures the probe's current rather than a neutral creation threshold. [Larger slice receiver audit](R7904_RECEIVERS.md) · [Independent field-energy controls](FIELD_SOURCE_THRESHOLD.md)

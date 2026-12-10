@@ -1,0 +1,495 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "level": 202,
+  "seed": 2026120202,
+  "slice_manifest_sha256": {
+    "3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "field_manifest_sha256": "7bbcf703f38dd5a5d26556cb51a6966464fdfc934407ff25dc902d7dd3281bca",
+  "chart": {
+    "core_owners": 166,
+    "native_ports_consent_and_primary_sha256": "bba99f4b77946966570074dfdf4839d72acea3a64cc12e9c474627fb325fae55"
+  },
+  "enrolled_seams": 193,
+  "enrolled_faces": 27,
+  "journal": {
+    "observer_0_version_0_origin": [
+      0,
+      1597151118,
+      3,
+      2,
+      2,
+      2,
+      0
+    ],
+    "origin_reports_versions_0_through_12": 194,
+    "reported_by_settled_load_0_1_2": [
+      [
+        13,
+        10,
+        0
+      ],
+      [
+        0,
+        140,
+        0
+      ],
+      [
+        0,
+        9,
+        22
+      ]
+    ],
+    "postrepair_changes_hidden_by_origin_payload": 19,
+    "first_changed_origin_and_its_partner": [
+      [
+        2,
+        1597151117,
+        1,
+        2,
+        2,
+        1,
+        2
+      ],
+      [
+        3,
+        1597151114,
+        1,
+        0,
+        0,
+        1,
+        2
+      ]
+    ],
+    "outward_primary_flux_e_over_three": [
+      3,
+      -3
+    ],
+    "local_slots_of_this_formation": [
+      0,
+      2
+    ]
+  },
+  "field_station_arrivals": [
+    [
+      50,
+      1597173328,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      52,
+      1597173330,
+      0,
+      2,
+      2,
+      1,
+      2
+    ],
+    [
+      40,
+      1597173381,
+      0,
+      2,
+      2,
+      1,
+      2
+    ],
+    [
+      48,
+      1597173408,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      47,
+      1597173411,
+      0,
+      2,
+      2,
+      2,
+      0
+    ],
+    [
+      44,
+      1597173417,
+      0,
+      0,
+      0,
+      1,
+      2
+    ],
+    [
+      45,
+      1597173422,
+      0,
+      2,
+      2,
+      1,
+      2
+    ],
+    [
+      39,
+      1597173426,
+      0,
+      0,
+      0,
+      1,
+      2
+    ],
+    [
+      49,
+      1597173456,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      45,
+      1597173462,
+      0,
+      0,
+      0,
+      1,
+      2
+    ],
+    [
+      44,
+      1597173463,
+      0,
+      2,
+      2,
+      1,
+      2
+    ],
+    [
+      37,
+      1597173474,
+      0,
+      0,
+      0,
+      1,
+      2
+    ],
+    [
+      38,
+      1597173486,
+      0,
+      2,
+      2,
+      1,
+      2
+    ],
+    [
+      49,
+      1597173584,
+      0,
+      2,
+      2,
+      1,
+      2
+    ],
+    [
+      50,
+      1597173587,
+      0,
+      0,
+      0,
+      1,
+      2
+    ],
+    [
+      53,
+      1597173665,
+      0,
+      0,
+      0,
+      1,
+      2
+    ]
+  ],
+  "strict_primary_transfers": [
+    {
+      "endpoints": [
+        1597173330,
+        1597173665
+      ],
+      "nonzero_alternative_in_thirds": 3,
+      "archived_branch": 0,
+      "active_incident_faces": 0
+    },
+    {
+      "endpoints": [
+        1597173381,
+        1597173426
+      ],
+      "nonzero_alternative_in_thirds": 3,
+      "archived_branch": 1,
+      "active_incident_faces": 0
+    },
+    {
+      "endpoints": [
+        1597173417,
+        1597173422
+      ],
+      "nonzero_alternative_in_thirds": -3,
+      "archived_branch": 1,
+      "active_incident_faces": 2
+    },
+    {
+      "endpoints": [
+        1597173462,
+        1597173463
+      ],
+      "nonzero_alternative_in_thirds": -3,
+      "archived_branch": 1,
+      "active_incident_faces": 2
+    },
+    {
+      "endpoints": [
+        1597173474,
+        1597173486
+      ],
+      "nonzero_alternative_in_thirds": -3,
+      "archived_branch": 1,
+      "active_incident_faces": 2
+    },
+    {
+      "endpoints": [
+        1597173584,
+        1597173587
+      ],
+      "nonzero_alternative_in_thirds": 3,
+      "archived_branch": 0,
+      "active_incident_faces": 1
+    }
+  ],
+  "field_receivers": [
+    [
+      1597173408,
+      1597173411
+    ],
+    [
+      1597173328,
+      1597173456
+    ]
+  ],
+  "inference": [
+    {
+      "field_tick": 0,
+      "compatible_assignments": 64,
+      "resolved_source_indices": [],
+      "possible_readings_before_opening": 1
+    },
+    {
+      "field_tick": 1,
+      "compatible_assignments": 64,
+      "resolved_source_indices": [],
+      "possible_readings_before_opening": 1
+    },
+    {
+      "field_tick": 2,
+      "compatible_assignments": 16,
+      "resolved_source_indices": [
+        2,
+        5
+      ],
+      "possible_readings_before_opening": 4
+    },
+    {
+      "field_tick": 4,
+      "compatible_assignments": 8,
+      "resolved_source_indices": [
+        2,
+        3,
+        5
+      ],
+      "possible_readings_before_opening": 2
+    },
+    {
+      "field_tick": 8,
+      "compatible_assignments": 4,
+      "resolved_source_indices": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "possible_readings_before_opening": 2
+    }
+  ],
+  "held_field_ticks": [
+    {
+      "field_tick": 3,
+      "possible_outward_numerators": [
+        [
+          -96,
+          3
+        ]
+      ],
+      "observed": [
+        -96,
+        3
+      ]
+    },
+    {
+      "field_tick": 5,
+      "possible_outward_numerators": [
+        [
+          -16311,
+          2928
+        ]
+      ],
+      "observed": [
+        -16311,
+        2928
+      ]
+    },
+    {
+      "field_tick": 6,
+      "possible_outward_numerators": [
+        [
+          -96066,
+          41097
+        ]
+      ],
+      "observed": [
+        -96066,
+        41097
+      ]
+    },
+    {
+      "field_tick": 7,
+      "possible_outward_numerators": [
+        [
+          14697,
+          361881
+        ]
+      ],
+      "observed": [
+        14697,
+        361881
+      ]
+    },
+    {
+      "field_tick": 8,
+      "possible_outward_numerators": [
+        [
+          6377631,
+          1181364
+        ],
+        [
+          6377649,
+          1181364
+        ]
+      ],
+      "observed": [
+        6377631,
+        1181364
+      ]
+    },
+    {
+      "field_tick": 9,
+      "possible_outward_numerators": [
+        [
+          53770095,
+          -19207551
+        ]
+      ],
+      "observed": [
+        53770095,
+        -19207551
+      ]
+    },
+    {
+      "field_tick": 10,
+      "possible_outward_numerators": [
+        [
+          -101419344,
+          -362219190
+        ]
+      ],
+      "observed": [
+        -101419344,
+        -362219190
+      ]
+    },
+    {
+      "field_tick": 11,
+      "possible_outward_numerators": [
+        [
+          -7343730927,
+          -2681587608
+        ]
+      ],
+      "observed": [
+        -7343730927,
+        -2681587608
+      ]
+    },
+    {
+      "field_tick": 12,
+      "possible_outward_numerators": [
+        [
+          -90735033276,
+          2471288634
+        ]
+      ],
+      "observed": [
+        -90735033276,
+        2471288634
+      ]
+    }
+  ],
+  "separation_of_two_tick_eight_predictions_in_numerators": [
+    18,
+    0
+  ],
+  "unobservable_source_indices_at_all_ticks": [
+    0,
+    1
+  ],
+  "remaining_assignments": [
+    [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ]
+  ]
+}

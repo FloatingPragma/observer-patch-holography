@@ -1,5 +1,7 @@
 # Photon search in completed Reciprocal Seam observer histories
 
+A separate electric detector at the prepared three-face Level 202 aperture bounds the conditional probability of exactly one centered field quantum at **92.2924% or higher**. It uses the calibrated quantum vacuum, repeatable source herald and electric quadrature scale. The half-efficiency control recovered the predicted mean. Identification with a physical photon still requires its propagation and polarization comparisons. [Occupation measurement and controls](../../openwave/row_29/occupation_counters/README.md)
+
 We searched three observables available to named observers. A station can read the result of a material comparison, learn a distant station's original sharp load through the versioned journal, or infer the presence or absence of a stock from its own receiving record. Each supplied a different response to intervention on the same prepared sphere. [Executable experiment](search.py) · [Results by sphere and named witnesses](photon-search.json)
 
 **A booked pulse changed the immediate receiving record in 121,090 settings. None changed any material record two or more enrolled seams away.** On Level 2, source 69's positive port-zero turn at analyzer zero changed observer 71's raw booked bit from one to zero. Its matched chart-corrected bit stayed one. Observer 217 acquired source 69's original sharp load at local version 23. Its entire material row stayed identical when the source switched from idle to the active pulse. [Exact source and receiver records](photon-search.json)

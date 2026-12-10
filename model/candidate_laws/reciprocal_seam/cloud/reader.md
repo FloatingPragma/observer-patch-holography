@@ -1,5 +1,7 @@
 # Public Reciprocal Seam observer API
 
+The journal field `observed_sharp_load` carries the origin’s initial sharp load. The version dates its first arrival on the receiving observer’s own journal. For example, observer 0 receives an origin’s initial double while the corresponding completed material cut records a single. Use a material row at a specified cut to compare the outcomes of repair. [Two-observer replay and held controls](../openwave/experiments/native_record_provenance/README.md)
+
 Each GET response identifies an observer, the measured instrument and the extent of the deposited history. The material endpoints return a decoded row at a chosen native cut. The journal endpoints return the actual first sharp readings added at one version, with the native origin, receiving slot, immediate supplying observer and supplying version. [API run directory](https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3) · [Download catalogue](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/catalogue.json)
 
 | Run ID | Material available through API | Journals available through API |

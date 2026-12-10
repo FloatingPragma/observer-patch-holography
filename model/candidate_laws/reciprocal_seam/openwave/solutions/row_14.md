@@ -1,5 +1,9 @@
 # Row 14 · Baryons: mass ordering and charge profile
 
+Independent electric readings measured the work in the link to a charged companion. Subtracting that work from a material transition gave about −0.108 exchange units at two separations. Adding one measured third of winding flux reversed the internal energy difference to about +0.422. [Which energy belongs to the transition?](../row_14/companion_spectroscopy/README.md)
+
+Three neighbouring regions of a neutral Level 202 preparation read −⅓, +⅔ and −⅓ of the reference charge on about 81% of trials. About 19% gave patterns outside every placement of three point charges with those values. A grouped reference passed on every trial. [Can three charge readings identify a neutron?](../row_12/resolved_charge_apertures/README.md)
+
 On an eight-owner Level 202 path, the two central owners of a prepared neutral singlet registered about +0.392 elementary charges, and the outermost pair about +0.523. Negative charge lay between them. Even after choosing partners from the weak-stock reading, the best probability of three antisymmetric pairs lay between 0.497760 and 0.497781. [Where does the charge sit in a neutral colour singlet?](../row_14/neutral_singlet_profile/README.md)
 
 Holding the constituent inventory fixed, the parked lower stock plus the charged group reads 50 units higher on the mean contact-energy meter than the attached neutral preparation. Measuring the proton and neutron rest energies requires an independent weighing. [Observer comparison](../row_13/grouping_records/README.md)

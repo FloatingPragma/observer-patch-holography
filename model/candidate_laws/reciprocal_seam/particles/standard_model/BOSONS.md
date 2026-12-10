@@ -1,5 +1,7 @@
 # Which recorded excitations best resemble the Standard Model bosons?
 
+On three enrolled Level 202 faces, electric-field measurements bounded the probability of exactly one quantum in the three selected modes at 92.29% or higher after the source herald. A classical coherent pulse with the same mean energy gave a different coincidence reading. [Can receivers count one quantum of radiation?](../../openwave/row_29/occupation_counters/README.md)
+
 [Can a remote charged receiver recognize quantum radiation?](../../observer_tests/photon/charge_loop_quantum/README.md) · [Can one receiver distinguish all eight colour directions?](../../openwave/row_12/colour_transmission/README.md)
 
 The closest leads are a local electromagnetic response, a neutral colour disturbance that reaches another observer, opposite signed weak flips, a neutral weak response and a scalar pair comparison. None yet has a measured physical spin or pole mass. A prepared port instrument can resolve the empirical W/Z ratio when deliberately calibrated to do so. Two independently specified native-port normalizations give different ratios. [Replay](boson_candidates.py) · [Source settings, detector counts and six candidate assignments](boson_candidates.json)

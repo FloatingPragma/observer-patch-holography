@@ -1,5 +1,7 @@
 # Would an observer identify a photon in Reciprocal Seam?
 
+A separate electric detector at the prepared three-face Level 202 aperture bounds the conditional probability of exactly one centered field quantum at **92.2924% or higher**. It uses the calibrated quantum vacuum, repeatable source herald and electric quadrature scale. The half-efficiency control recovered the predicted mean. Identification with a physical photon still requires its propagation and polarization comparisons. [Occupation measurement and controls](../../openwave/row_29/occupation_counters/README.md)
+
 In an observer's effective field description, a photon is a massless spin-one quantum of the unbroken electromagnetic field. Light can carry information about a distant charged particle when it reaches a detector. A photon assignment needs a record sensitive to that field, or a theorem that connects the recorded comparison to that field on the same construction. OPH gives separate implications for identifying the electromagnetic direction, its classical wave modes and its quantum excitations. [Gauge paper, structural electroweak package and action-level modes](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex)
 
 ## What the two receivers measured

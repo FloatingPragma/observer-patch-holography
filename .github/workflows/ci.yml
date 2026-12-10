@@ -152,6 +152,13 @@ jobs:
         run: |
           python -B -W error -m model.candidate_laws.reciprocal_seam.openwave.row_02.field_impulse.measure
           python -B -W error -m model.candidate_laws.reciprocal_seam.openwave.row_14.neutral_singlet_profile.measure --verify
+      - name: Reproduce aperture, spectroscopy, radiation and origin measurements
+        if: matrix.suite == 'bound-matter'
+        run: |
+          python -B -W error -m model.candidate_laws.reciprocal_seam.openwave.row_12.resolved_charge_apertures.measure
+          python -B -W error -m model.candidate_laws.reciprocal_seam.openwave.row_14.companion_spectroscopy.measure --verify
+          python -B -W error -m model.candidate_laws.reciprocal_seam.openwave.row_29.occupation_counters.measure
+          python -B -W error -m model.candidate_laws.reciprocal_seam.openwave.experiments.native_record_provenance.measure
       - name: Fetch the two Collider modules used by the charged-area survey
         if: matrix.suite == 'bound-matter'
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1

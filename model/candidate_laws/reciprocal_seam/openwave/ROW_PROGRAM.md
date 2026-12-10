@@ -1,5 +1,7 @@
 # Reciprocal Seam OpenWave row programme
 
+**One quantum of radiation, charge profiles and source identification.** [Can receivers count one quantum of radiation?](row_29/occupation_counters/README.md) · [What does the first load report date?](experiments/native_record_provenance/README.md) · [Can three charge readings identify a neutron?](row_12/resolved_charge_apertures/README.md) · [Which energy belongs to the transition?](row_14/companion_spectroscopy/README.md)
+
 [December 11 audit of charged recoil, fractional charge, neutral candidates and optical area](AUDIT_20261211.md)
 
 **Electric acceleration, charge and source-dependent geometry.** [Can an electric work reading predict where the charge goes?](row_02/field_impulse/README.md) · [Can one charged stock read the charge carried by another?](row_12/flux_period/README.md) · [Where does the charge sit in a neutral colour singlet?](row_14/neutral_singlet_profile/README.md) · [Does a pulse that moves a charge also change the optical area?](row_26/charged_area_survey/README.md)
