@@ -126,6 +126,49 @@ function calibrateSlope(prepared) {
   });
 }
 
+function circulations(field) {
+  return chart.faces.map(face => {
+    let sum = rational(0);
+    for (const [i, x] of face.entries()) {
+      const y = face[(i + 1) % face.length];
+      const value = field.read(x, y);
+      assert.deepEqual(field.read(y, x), rational(-value.n, value.d));
+      sum = rational(sum.n * value.d + value.n * sum.d, sum.d * value.d);
+    }
+    return showFraction(sum);
+  });
+}
+
+function circuitWithLiveField(prepared, ticksAfter, retrace = false) {
+  const moving = restored(prepared), parked = restored(prepared);
+  const ring = chart.faces[1];
+  const route = [...ring, home];
+  if (retrace) route.push(...ring.slice().reverse());
+  assert.equal(ticksAfter.length, route.length - 1);
+  const hand = [clock(moving)];
+  for (const [i, ticks] of ticksAfter.entries()) {
+    const crossing = book(moving, "exchange", route[i], route[i + 1]);
+    assert.deepEqual(crossing.before, [5, 0]);
+    assert.equal(crossing.term.changeThirds, 3);
+    book(parked, "withhold", route[i], route[i + 1]);
+    for (const copy of [moving, parked]) {
+      book(copy, "exchange", a, clockPeer);
+      for (let k = 0; k < ticks; k++) copy.field.step();
+    }
+    hand.push(clock(moving));
+    assert.equal(hand.at(-1), clock(parked));
+  }
+  const terminal = detector(moving);
+  assert.deepEqual(terminal, detector(parked));
+  assert.deepEqual(terminal[path.indexOf(home)], [1, -3]);
+  const movingCirculations = circulations(moving.field);
+  const heldCirculations = circulations(parked.field);
+  if (retrace) assert.deepEqual(word(moving), word(parked));
+  else assert.notDeepEqual(movingCirculations, heldCirculations);
+  return {ticks_after_each_exchange: ticksAfter, retrace, clock: hand, home_load_and_charge: terminal[path.indexOf(home)],
+    moving_circulations: movingCirculations, held_circulations: heldCirculations};
+}
+
 function fly(prepared, order, flightOp, clockOp) {
   const state = restored(prepared);
   const hand = [clock(state)];
@@ -152,6 +195,11 @@ function* orders(edgesLeft, prefix = []) {
 
 const prepared = launch(0);
 for (let branch = 1; branch < 4; branch++) assert.deepEqual(launch(branch), prepared);
+const circuitFields = [[0,0,0,0,0,0], [1,1,1,1,1,1], [0,2,0,3,1,0],
+  [0,0,0,0,0,9], [4,0,1,0,0,2]].map(ticks => circuitWithLiveField(prepared, ticks));
+// Reverse every stock crossing before advancing the field. The positive erasure
+// control restores the same material and electric records at equal hand counts.
+circuitFields.push(circuitWithLiveField(prepared, [...Array(11).fill(0), 3], true));
 const all = Array.from(orders([0, 1, 2, 3, 4]));
 const hits = [], counts = Array(path.length).fill(0);
 const changingHand = [1, 0, 1, 0, 1, 0];
@@ -191,6 +239,7 @@ const output = {run: source.run, release: JSON.parse(manifestText).release, mani
   birth_owners: [a, b], birth_service_address: source.replica_birth_rank_address, path, launch: home,
   clock_owners: [a, clockPeer], services_per_edge: 1, orders: all.length,
   hits_lexicographic_edge_order: hits, endpoint_totals: counts, winding_comparisons: workPanels,
+  circuit_field_readings: circuitFields,
   left_to_right: leftFirst, right_to_left: rightFirst, transport_held: parked, clock_held: stoppedClock};
 if (mode === "--write") writeFileSync(local("flight.json"), JSON.stringify(output, null, 2) + "\n");
 else assert.deepEqual(output, JSON.parse(normalized(local("flight.json"))));

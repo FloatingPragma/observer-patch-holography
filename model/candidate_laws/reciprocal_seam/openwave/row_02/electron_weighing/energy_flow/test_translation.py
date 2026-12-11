@@ -1,12 +1,15 @@
 """Independent coercivity, reciprocity, path spectrum and winding control checks."""
 
 from fractions import Fraction as Q
+from hashlib import sha256
 import json
 
 import pytest
 import sympy as sp
 
 from model.candidate_laws.reciprocal_seam.openwave.row_02.electron_weighing.energy_flow import translation
+from model.candidate_laws.reciprocal_seam.openwave.row_02.electron_weighing.energy_flow import field_turns
+from model.candidate_laws.reciprocal_seam.electric import ElectricField
 
 
 def test_six_residues_and_exact_coercivity():
@@ -56,3 +59,41 @@ def test_fundamental_gap_and_detector_reflection():
     f0 = Q(words["balanced"]["words"][1]["field"][at])
     f1 = Q(words["wound"]["words"][1]["field"][at])
     assert (f0, f1) == (Q(3, 2), Q(-3, 2))
+
+
+def test_field_surveys_recover_winding_after_unequal_free_appointments():
+    words = json.loads(translation.WORDS.read_bytes())
+    edges, faces, curl = field_turns.chart(words)
+    assert curl*curl.T == sp.Matrix([[6, -1, 0], [-1, 6, -1], [0, -1, 6]])
+    gains = field_turns.turn_calibrations(words, curl)
+    assert {ratio for ratio, _, _ in gains} == {sp.Rational(19, 3)}
+    assert [gain for _, _, gain in gains] == [Q(4,3), Q(7,6), 1] * 2
+    replay = []
+    for j, calibration in enumerate(gains):
+        base = list(map(Q, words["balanced"]["words"][j]["field"]))
+        wound = list(map(Q, words["wound"]["words"][j]["field"]))
+        shift = [q-p for p, q in zip(base, wound, strict=True)]
+        for k, elapsed in ((-3, 4), (-1, 3), (0, 0), (1, 2), (2, -3)):
+            e = [p+k*d for p, d in zip(base, shift, strict=True)]
+            field = ElectricField(edges, dict(zip(edges, e, strict=True)), faces=faces)
+            for _ in range(abs(elapsed)):
+                field.step(inverse=elapsed < 0)
+            before = sp.Matrix([field.read(*edge) for edge in edges])
+            field.step()
+            after = sp.Matrix([field.read(*edge) for edge in edges])
+            assert field_turns.read_turn(curl, calibration, before, after) == k
+            magnetic = sp.Matrix([field._magnetic[face] for face in faces])
+            replay.append([j, k, elapsed, list(map(str, after)), list(map(str, magnetic))])
+            assert field_turns.invariants(curl, after, magnetic) == field_turns.invariants(
+                curl, sp.Matrix(e), sp.zeros(3, 1)
+            )
+    # At the last address the negative turn hides completely on the first invariant.
+    e = sp.Matrix(base)
+    zero = sp.zeros(3, 1)
+    before = field_turns.invariants(curl, e, zero)
+    after = field_turns.invariants(curl, e - sp.Matrix(shift), zero)
+    assert (after[0]-before[0], after[1]-before[1]) == (0, -1)
+    # Exact complete outputs from the pinned Collider field reader on the same
+    # 30 bookings, in the registered edge and face order.
+    raw = json.dumps(replay, separators=(",", ":")).encode()
+    assert sha256(raw).hexdigest() == "b059b925f656415552bc8d2a3057cfb3a4b2200e9a8b8f74cc2ba42d5d38c960"

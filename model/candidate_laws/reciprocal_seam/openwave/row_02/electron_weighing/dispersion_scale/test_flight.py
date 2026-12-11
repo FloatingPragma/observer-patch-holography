@@ -7,6 +7,8 @@ from collections import Counter
 from fractions import Fraction
 from pathlib import Path
 
+import sympy as sp
+
 
 HERE = Path(__file__).parent
 
@@ -96,6 +98,63 @@ class ServiceFlight(unittest.TestCase):
             # cos(pi*x) for the phase residues used here, exactly.
             cosine = {third: Fraction(1, 2), 1: -1}[phase(gain, third)]
             self.assertEqual((1 - cosine) / 2, transfer)
+
+    def test_interleaved_field_and_exact_circuit_witness(self):
+        source = json.loads((HERE.parent / "free_scale/words.json").read_bytes())
+        chart = json.loads((HERE.parents[2] / "row_30/collective-wiring.json").read_bytes())
+        faces = chart["faces"]
+        edges = [tuple(edge) for edge in source["edges"]]
+        incidence = sp.zeros(len(faces), len(edges))
+        for i, face in enumerate(faces):
+            for a, b in itertools.pairwise([*face, face[0]]):
+                incidence[i, edges.index(tuple(sorted((a, b))))] = 1 if a < b else -1
+        gram = incidence * incidence.T
+        self.assertEqual(gram, sp.Matrix([[6, -1, 0], [-1, 6, -1], [0, -1, 6]]))
+        root = sp.sqrt(2)
+        mode = sp.Matrix([1, root, 1])
+        self.assertEqual(gram * mode, ((6 - root) * mode).applyfunc(sp.expand))
+        self.assertEqual(math.gcd(9, 6**2 - 2), 1)
+
+        rim = [*faces[1], faces[1][0]]
+        weights = []
+        for a, b in itertools.pairwise(rim):
+            column = incidence[:, edges.index(tuple(sorted((a, b))))]
+            weights.append(mode.dot(column) * (1 if a < b else -1))
+        self.assertEqual(Counter(weights), {root: 4, root - 1: 2})
+        for count in range(1, 7):
+            for earliest in itertools.combinations(weights, count):
+                coefficient = sp.expand(sum(earliest))
+                self.assertEqual(coefficient.coeff(root), count)
+                self.assertNotEqual(count % 9, 0)
+
+        # Direct evolution of three circulations and three face readings.
+        # C C^T couples the turns, independently of the edge-wise Collider update.
+        initial = sp.Matrix(list(map(sp.Rational, source["balanced"]["words"][2]["field"])))
+        panels = self.receipt["circuit_field_readings"]
+        self.assertEqual(len(panels), 6)
+        for panel in panels:
+            route = rim + list(reversed(faces[1])) if panel["retrace"] else rim
+            ticks = panel["ticks_after_each_exchange"]
+            self.assertEqual(panel["clock"], [int(i % 2 == 0) for i in range(len(route))])
+            self.assertEqual(panel["home_load_and_charge"], [1, -3])
+            for moving, key in [(True, "moving_circulations"), (False, "held_circulations")]:
+                circulation, magnetic = incidence * initial, sp.zeros(3, 1)
+                for (a, b), steps in zip(itertools.pairwise(route), ticks, strict=True):
+                    if moving:
+                        column = incidence[:, edges.index(tuple(sorted((a, b))))]
+                        circulation += (3 if a < b else -3) * column
+                    for _ in range(steps):
+                        magnetic -= circulation / 3
+                        circulation += gram * magnetic / 3
+                self.assertEqual(list(map(str, circulation)), panel[key])
+            self.assertEqual(panel["moving_circulations"] == panel["held_circulations"],
+                             panel["retrace"])
+            if not panel["retrace"]:
+                denominator = 9 ** sum(ticks)
+                differences = [(Fraction(a) - Fraction(b)) / 3 for a, b in zip(
+                    panel["moving_circulations"], panel["held_circulations"], strict=True)]
+                self.assertTrue(all(denominator % d.denominator == 0 for d in differences))
+                self.assertGreaterEqual(denominator * max(map(abs, differences)), 1)
 
 
 if __name__ == "__main__":

@@ -37,6 +37,22 @@ Keep the neutral hand fixed at \(g=1\). Products of complete charged services on
 
 For these two gains a calibrated one-third contact on a sharp charged-vacancy bond would give transfer probabilities \(\sin^2(\pi/6)=1/4\) and \(\sin^2(\pi/2)=1\). These are predictions for an independently calibrated fractional contact. A controller that supplies its own rotation angle fixes the corresponding comparison by construction. Even exact readings on a grid of fractions with denominator \(d\) leave \(g\) and \(g+2d\) tied, because the two odd-mode phases then differ by integer multiples of \(2\pi\). A proved gain range or an additional clock/exposure protocol can change that identifiability. The printed law's kinetic coefficient and the physical rest mass enter through distinct premises. [Continuous timer and its scope](../free_scale/README.md)
 
+## Can the field forget one trip while the charge moves?
+
+The six receivers run one complete clockwise circuit on one copy and withhold each charged exchange on another. Both run the same neutral hand and let the three enrolled faces advance at the same appointments. With one field advance after each exchange, both copies return a single of charge −3 thirds to **1557806148**, and observer 1557806150 records **1,0,1,0,1,0,1**. Summing the outward seam readings in order round the middle face gives **−233893/177147** thirds on the traveling copy and **44830/19683** on the held copy. Five time schedules retain their full circulation readings. The control that retraces all six exchanges before three field advances restores the parked seam readings exactly. [Native readings](flight.json) · [Independent replay of all three circulations](test_flight.py)
+
+There is an exact distinction for **any finite number of forward field advances between or after these six directed exchanges**. Let \(C\) sum canonically signed seams around each face. On this three-face aperture \(CC^\mathsf{T}\) has diagonal 6 and nearest-neighbor entries −1. Its eigenvector \(v=(1,\sqrt2,1)\) has eigenvalue \(\lambda=6-\sqrt2\). Put \(x=v^\mathsf{T}C\Delta E/3\), \(y=v^\mathsf{T}\Delta B/3\), using moving minus parked electric and magnetic readings. A directed transfer on the middle face adds \(\sqrt2\) to \(x\) on an unshared edge and \(\sqrt2-1\) on an edge shared with either neighbor. Both copies start from the same fields. The printed field advance first changes the face reading by \(-CE/3\), then the seam reading by \(C^\mathsf{T}B'/3\). On the differences this gives
+
+$$
+\binom{x'}{y'}=\frac1{9}
+\begin{pmatrix}9-\lambda&3\lambda\\-3&9\end{pmatrix}
+\binom{x}{y}.
+$$
+
+Let \(N\) count the advances from the first transfer through the terminal comparison. Multiply the final \(x\) by \(9^N\) and reduce both coefficients in \(\mathbb Z[\sqrt2]\) modulo 9. Every transfer with fewer than \(N\) remaining advances drops out. In each power of the displayed integer-coefficient-ring matrix acting on \((1,0)\), the lower component is a multiple of 3, so its contribution to the next upper component vanishes modulo 9. The surviving upper component is \((-\lambda)^N(m\sqrt2-s)\), where \(m\) counts the first group of transfers made without an intervening advance and \(s\) counts its shared edges. The norm of \(\lambda\) is 34, coprime to 9, so \(\lambda\) has an inverse modulo 9. Since \(1\le m\le6\), the coefficient of \(\sqrt2\) in the group weight is nonzero modulo 9. Thus \(x\ne0\), and at least one of the three exact electric circulations distinguishes the trip at the comparison.
+
+There is a resolution bound for each schedule. All three raw circulation differences divided by 3 have denominator dividing \(9^N\), since the full field step multiplied by 9 has integer entries. At least one face therefore differs by at least \(3/9^N\) thirds. An error below half that bound on each copy resolves the difference. The bound decreases with the number of advances. This argument uses a single directed circuit, identical initial fields, the same appointments and the three enrolled faces. The scale reads a record of the trip. A mass for a freely released excitation remains open. [Parked-field orbit and timed return spectrum](../energy_flow/README.md#what-if-the-observers-open-the-sixth-exchange)
+
 From the OPH root, use Collider commit `137ed066329209f82bab318f26ec8f11eb942359`. The replay checks the binary, field reader, manifest, wiring and input word digests. The terminal and clock panels come from complete native comparisons on these prepared replicas.
 
 ```sh
