@@ -102,6 +102,10 @@ We checked all **3,391 rings in all 175 SPARC galaxies**. After the catalogue qu
 
 **The acoustic-scale comparison.** The Level 202 horizon branch predicts \(\Lambda=12\pi/A_H\) when the counted whole screen is the calibrated horizon area. Its vacuum rate is \(55.27\ \mathrm{km\,s^{-1}\,Mpc^{-1}}\) under the specified calibration. With the same flat expansion shape and matter fraction, changing this overall rate cancels exactly in the transverse-to-radial ratio \(D_M/D_H\). At redshift 0.934, DESI gives \(1.223\pm0.019\) while both fixed shapes give 1.252. On the 13 DR2 distances with the shared sound ruler, the OPH rate substitution yields \(\chi^2=66.01\) and the Planck benchmark 29.23. Fitting a common scale gives 14.28 for each. These identify the observational consequence a different source history must explain. From the signed recovery source it would require independently calibrated matter abundance, pressure, clock evolution and light propagation through the survey epochs. A local source measurement alone cannot supply those four quantities. [Observer comparison and replay](../../row_28/BAO_OBSERVER_CHECK.md) · [DESI DR2 measurements](https://arxiv.org/abs/2503.14738)
 
+![UGC 5764 measured circular speeds and the forecast calibrated at 1.45 kpc](ugc05764-forecast.png)
+
+At 2.90 kpc the inner ring predicts 66.78–73.12 km/s after propagating five times its quoted speed error. The measured upper limit at the same multiplier is 58.10 km/s. The band connects predictions at the measured radii with the fixed baryon inputs. [Plot from the catalogue](plot_curve.py)
+
 ## Reproduce
 
 From the repository root, the first command verifies the committed measurements, reruns both clock journeys and the galaxy forecasts, and builds the finite proofs. The second repeats the native acquisition against both release manifests. Set _OBSERVATIONS_ to the electric release’s mounted observations directory. [Run guide](../../../RUNS.md#local-data-and-collider)
