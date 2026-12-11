@@ -1,0 +1,281 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "census": [
+    {
+      "level": 1,
+      "manifest": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+      "owners": 80,
+      "negative_births": 3,
+      "strict_leaves": []
+    },
+    {
+      "level": 2,
+      "manifest": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+      "owners": 320,
+      "negative_births": 20,
+      "strict_leaves": []
+    },
+    {
+      "level": 3,
+      "manifest": "3d219cfc680b34b9ac5a66d3b6e870b5d0a23f1e7370322791dee0dac3801135",
+      "owners": 1280,
+      "negative_births": 61,
+      "strict_leaves": [
+        {
+          "leaf": 234,
+          "peer": 235,
+          "initial": 2,
+          "charge": 0
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "manifest": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6",
+      "owners": 5120,
+      "negative_births": 218,
+      "strict_leaves": [
+        {
+          "leaf": 217,
+          "peer": 86,
+          "initial": 0,
+          "charge": -3
+        },
+        {
+          "leaf": 234,
+          "peer": 235,
+          "initial": 2,
+          "charge": 0
+        },
+        {
+          "leaf": 732,
+          "peer": 726,
+          "initial": 2,
+          "charge": -3
+        },
+        {
+          "leaf": 1979,
+          "peer": 1978,
+          "initial": 0,
+          "charge": 0
+        },
+        {
+          "leaf": 2775,
+          "peer": 2773,
+          "initial": 0,
+          "charge": -3
+        },
+        {
+          "leaf": 3184,
+          "peer": 3187,
+          "initial": 0,
+          "charge": 0
+        },
+        {
+          "leaf": 3741,
+          "peer": 3738,
+          "initial": 0,
+          "charge": -3
+        }
+      ]
+    }
+  ],
+  "joint_holdouts": [
+    {
+      "leaves": [
+        217,
+        2775
+      ],
+      "dwell": 7,
+      "measured_xy": [
+        0.393218679776,
+        -0.919444979254
+      ],
+      "one_copy_rate": -0.083333333333,
+      "predicted_phase": -1.166666666667
+    },
+    {
+      "leaves": [
+        217,
+        2775
+      ],
+      "dwell": 11,
+      "measured_xy": [
+        -0.259531459619,
+        -0.965734653757
+      ],
+      "one_copy_rate": -0.083333333333,
+      "predicted_phase": -1.833333333333
+    },
+    {
+      "leaves": [
+        217,
+        3741
+      ],
+      "dwell": 7,
+      "measured_xy": [
+        0.393218679776,
+        -0.919444979254
+      ],
+      "one_copy_rate": -0.083333333333,
+      "predicted_phase": -1.166666666667
+    },
+    {
+      "leaves": [
+        217,
+        3741
+      ],
+      "dwell": 11,
+      "measured_xy": [
+        -0.259531459619,
+        -0.965734653757
+      ],
+      "one_copy_rate": -0.083333333333,
+      "predicted_phase": -1.833333333333
+    },
+    {
+      "leaves": [
+        2775,
+        3741
+      ],
+      "dwell": 7,
+      "measured_xy": [
+        0.393218679776,
+        -0.919444979254
+      ],
+      "one_copy_rate": -0.083333333333,
+      "predicted_phase": -1.166666666667
+    },
+    {
+      "leaves": [
+        2775,
+        3741
+      ],
+      "dwell": 11,
+      "measured_xy": [
+        -0.259531459619,
+        -0.965734653757
+      ],
+      "one_copy_rate": -0.083333333333,
+      "predicted_phase": -1.833333333333
+    }
+  ],
+  "tagged_leaf_peer_flux": [
+    [
+      5,
+      4,
+      -3
+    ],
+    [
+      4,
+      5,
+      0
+    ],
+    [
+      5,
+      4,
+      -3
+    ]
+  ],
+  "half_squared_flux_units": [
+    4.5,
+    0,
+    4.5
+  ],
+  "same_cut": {
+    "enclosed": [
+      80,
+      1632
+    ],
+    "oriented_seam": [
+      1632,
+      1728
+    ],
+    "routes": [
+      [
+        217,
+        86,
+        92,
+        81,
+        83,
+        82,
+        1633,
+        1635,
+        1634,
+        1729,
+        1731,
+        1728,
+        1632,
+        80
+      ],
+      [
+        2775,
+        2773,
+        2781,
+        2783,
+        2780,
+        2769,
+        2722,
+        2723,
+        2721,
+        3858,
+        3870,
+        3865,
+        3867,
+        3866,
+        3889,
+        3900,
+        3903,
+        3901,
+        3893,
+        3882,
+        3885,
+        3887,
+        3884,
+        3873,
+        1682,
+        1683,
+        1681,
+        1762,
+        1774,
+        1775,
+        1773,
+        1765,
+        1786,
+        1787,
+        1785,
+        1738,
+        1741,
+        1743,
+        1740,
+        1729,
+        1731,
+        1728,
+        1632
+      ]
+    ],
+    "compensators": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "flux": [
+      0,
+      -3,
+      -6
+    ],
+    "twice_electric_energy": [
+      0,
+      9,
+      36
+    ]
+  },
+  "bridge_gain_controls": {
+    "0": -0.0,
+    "1": -0.583333333333,
+    "2": -1.166666666667
+  }
+}

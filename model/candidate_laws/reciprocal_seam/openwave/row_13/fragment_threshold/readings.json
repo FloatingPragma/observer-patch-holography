@@ -1,0 +1,1700 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "protocol_sha256": "1aeb38be3b755f223c2a93e8d659d4347c2cf5134261726ff15fbccee3fbbc1c",
+  "enrolled_gates": [
+    [
+      1557806850,
+      1557806145,
+      0,
+      2,
+      46,
+      6,
+      9,
+      0
+    ],
+    [
+      1557806145,
+      1557806147,
+      1,
+      0,
+      45,
+      5,
+      5,
+      0
+    ],
+    [
+      1557806147,
+      1557806144,
+      2,
+      1,
+      47,
+      5,
+      5,
+      0
+    ],
+    [
+      1557806144,
+      1557804672,
+      2,
+      0,
+      23,
+      5,
+      5,
+      0
+    ],
+    [
+      1557804672,
+      1557804864,
+      2,
+      0,
+      21,
+      5,
+      5,
+      0
+    ],
+    [
+      1557804864,
+      1557804352,
+      2,
+      0,
+      29,
+      5,
+      5,
+      0
+    ],
+    [
+      1557804352,
+      1557806464,
+      2,
+      0,
+      27,
+      5,
+      5,
+      0
+    ],
+    [
+      1557806464,
+      1557806848,
+      2,
+      0,
+      25,
+      5,
+      5,
+      0
+    ],
+    [
+      1557806848,
+      1557806851,
+      1,
+      2,
+      4,
+      5,
+      5,
+      0
+    ]
+  ],
+  "primary_ordered_inputs": 49,
+  "primary_output_terms": 55,
+  "classical_two_triple_pair_cap": "1/3",
+  "uniform_two_triple_reading": "1/5",
+  "six_by_ten_overlap_counts_per_matching": {
+    "0": 4,
+    "1/3": 6
+  },
+  "neutral": {
+    "joined_line_energy_1e4": [
+      17033,
+      17036
+    ],
+    "colour": {
+      "ordered_pairs_of_colour_ranks": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      ],
+      "fixed_matching_probabilities_millionths": [
+        [
+          3267,
+          3288
+        ],
+        [
+          31467,
+          31488
+        ],
+        [
+          12375,
+          12396
+        ],
+        [
+          31467,
+          31488
+        ],
+        [
+          497760,
+          497781
+        ],
+        [
+          339848,
+          339869
+        ],
+        [
+          12375,
+          12396
+        ],
+        [
+          203297,
+          203318
+        ],
+        [
+          386493,
+          386514
+        ],
+        [
+          339849,
+          339870
+        ],
+        [
+          386493,
+          386514
+        ],
+        [
+          67358,
+          67379
+        ],
+        [
+          231830,
+          231851
+        ],
+        [
+          442131,
+          442152
+        ],
+        [
+          13834,
+          13855
+        ]
+      ],
+      "best_fixed_index": 4,
+      "transferred_index": 4,
+      "transferred_probability_millionths": [
+        497760,
+        497781
+      ],
+      "weak_conditioned_best_millionths": [
+        497760,
+        497781
+      ],
+      "fixed_regional_joint_millionths": [
+        2307,
+        2328
+      ],
+      "weak_conditioned_best_two_triple_millionths": [
+        681963,
+        681984
+      ]
+    },
+    "lowest_one_link_relaxed_1e4": [
+      13432,
+      13436
+    ],
+    "lowest_zero_flux_relaxed_1e4": [
+      14698,
+      14701
+    ],
+    "lowest_two_colour_neutral_triples_at_zero_flux_1e4": [
+      33541,
+      33544
+    ],
+    "cuts": [
+      {
+        "cut_after": 1,
+        "pinned_gap_matched_work_millionths": [
+          1034814,
+          1034875
+        ],
+        "pinned_gap_fixed_exterior_work_millionths": [
+          1034814,
+          1034875
+        ],
+        "sectors": [
+          {
+            "left_lower": 0,
+            "left_upper": 0,
+            "left_colours": 1,
+            "left_flux_thirds": 1,
+            "dimension": 105,
+            "touch_removed_floor_1e4": [
+              15839,
+              15842
+            ],
+            "one_extra_link_floor_1e4": [
+              16394,
+              16398
+            ]
+          },
+          {
+            "left_lower": 1,
+            "left_upper": 0,
+            "left_colours": 0,
+            "left_flux_thirds": -3,
+            "dimension": 35,
+            "touch_removed_floor_1e4": [
+              22590,
+              22593
+            ],
+            "one_extra_link_floor_1e4": [
+              27590,
+              27593
+            ]
+          }
+        ],
+        "lowest_one_link_1e4": [
+          16394,
+          16398
+        ],
+        "lowest_zero_flux_1e4": null
+      },
+      {
+        "cut_after": 2,
+        "pinned_gap_matched_work_millionths": [
+          1110371,
+          1110432
+        ],
+        "pinned_gap_fixed_exterior_work_millionths": [
+          1110371,
+          1110432
+        ],
+        "sectors": [
+          {
+            "left_lower": 0,
+            "left_upper": 0,
+            "left_colours": 2,
+            "left_flux_thirds": 2,
+            "dimension": 75,
+            "touch_removed_floor_1e4": [
+              14204,
+              14207
+            ],
+            "one_extra_link_floor_1e4": [
+              16426,
+              16430
+            ]
+          },
+          {
+            "left_lower": 1,
+            "left_upper": 0,
+            "left_colours": 1,
+            "left_flux_thirds": -2,
+            "dimension": 60,
+            "touch_removed_floor_1e4": [
+              17933,
+              17936
+            ],
+            "one_extra_link_floor_1e4": [
+              20155,
+              20159
+            ]
+          },
+          {
+            "left_lower": 2,
+            "left_upper": 0,
+            "left_colours": 0,
+            "left_flux_thirds": -6,
+            "dimension": 5,
+            "touch_removed_floor_1e4": [
+              68118,
+              68121
+            ],
+            "one_extra_link_floor_1e4": [
+              88118,
+              88121
+            ]
+          }
+        ],
+        "lowest_one_link_1e4": [
+          16426,
+          16430
+        ],
+        "lowest_zero_flux_1e4": null
+      },
+      {
+        "cut_after": 3,
+        "pinned_gap_matched_work_millionths": [
+          866088,
+          866149
+        ],
+        "pinned_gap_fixed_exterior_work_millionths": [
+          866088,
+          866149
+        ],
+        "sectors": [
+          {
+            "left_lower": 0,
+            "left_upper": 0,
+            "left_colours": 3,
+            "left_flux_thirds": 3,
+            "dimension": 50,
+            "touch_removed_floor_1e4": [
+              22500,
+              22503
+            ],
+            "one_extra_link_floor_1e4": [
+              27500,
+              27503
+            ],
+            "two_colour_singlets_floor_1e4": [
+              46110,
+              46113
+            ]
+          },
+          {
+            "left_lower": 1,
+            "left_upper": 0,
+            "left_colours": 2,
+            "left_flux_thirds": -1,
+            "dimension": 75,
+            "touch_removed_floor_1e4": [
+              12877,
+              12880
+            ],
+            "one_extra_link_floor_1e4": [
+              13432,
+              13436
+            ]
+          },
+          {
+            "left_lower": 2,
+            "left_upper": 0,
+            "left_colours": 1,
+            "left_flux_thirds": -5,
+            "dimension": 15,
+            "touch_removed_floor_1e4": [
+              46728,
+              46731
+            ],
+            "one_extra_link_floor_1e4": [
+              60616,
+              60620
+            ]
+          }
+        ],
+        "lowest_one_link_1e4": [
+          13432,
+          13436
+        ],
+        "lowest_zero_flux_1e4": null
+      },
+      {
+        "cut_after": 4,
+        "pinned_gap_matched_work_millionths": [
+          911787,
+          911848
+        ],
+        "pinned_gap_fixed_exterior_work_millionths": [
+          911787,
+          911848
+        ],
+        "sectors": [
+          {
+            "left_lower": 0,
+            "left_upper": 0,
+            "left_colours": 4,
+            "left_flux_thirds": 4,
+            "dimension": 30,
+            "touch_removed_floor_1e4": [
+              28595,
+              28598
+            ],
+            "one_extra_link_floor_1e4": [
+              37483,
+              37487
+            ]
+          },
+          {
+            "left_lower": 1,
+            "left_upper": 0,
+            "left_colours": 3,
+            "left_flux_thirds": 0,
+            "dimension": 80,
+            "touch_removed_floor_1e4": [
+              14698,
+              14701
+            ],
+            "one_extra_link_floor_1e4": [
+              14698,
+              14701
+            ],
+            "two_colour_singlets_floor_1e4": [
+              33541,
+              33544
+            ]
+          },
+          {
+            "left_lower": 2,
+            "left_upper": 0,
+            "left_colours": 2,
+            "left_flux_thirds": -4,
+            "dimension": 30,
+            "touch_removed_floor_1e4": [
+              28595,
+              28598
+            ],
+            "one_extra_link_floor_1e4": [
+              37483,
+              37487
+            ]
+          }
+        ],
+        "lowest_one_link_1e4": [
+          14698,
+          14701
+        ],
+        "lowest_zero_flux_1e4": [
+          14698,
+          14701
+        ]
+      },
+      {
+        "cut_after": 5,
+        "pinned_gap_matched_work_millionths": [
+          866088,
+          866149
+        ],
+        "pinned_gap_fixed_exterior_work_millionths": [
+          866088,
+          866149
+        ],
+        "sectors": [
+          {
+            "left_lower": 0,
+            "left_upper": 0,
+            "left_colours": 5,
+            "left_flux_thirds": 5,
+            "dimension": 15,
+            "touch_removed_floor_1e4": [
+              46728,
+              46731
+            ],
+            "one_extra_link_floor_1e4": [
+              60616,
+              60620
+            ]
+          },
+          {
+            "left_lower": 1,
+            "left_upper": 0,
+            "left_colours": 4,
+            "left_flux_thirds": 1,
+            "dimension": 75,
+            "touch_removed_floor_1e4": [
+              12877,
+              12880
+            ],
+            "one_extra_link_floor_1e4": [
+              13432,
+              13436
+            ]
+          },
+          {
+            "left_lower": 2,
+            "left_upper": 0,
+            "left_colours": 3,
+            "left_flux_thirds": -3,
+            "dimension": 50,
+            "touch_removed_floor_1e4": [
+              22500,
+              22503
+            ],
+            "one_extra_link_floor_1e4": [
+              27500,
+              27503
+            ],
+            "two_colour_singlets_floor_1e4": [
+              46110,
+              46113
+            ]
+          }
+        ],
+        "lowest_one_link_1e4": [
+          13432,
+          13436
+        ],
+        "lowest_zero_flux_1e4": null
+      },
+      {
+        "cut_after": 6,
+        "pinned_gap_matched_work_millionths": [
+          1110371,
+          1110432
+        ],
+        "pinned_gap_fixed_exterior_work_millionths": [
+          1110371,
+          1110432
+        ],
+        "sectors": [
+          {
+            "left_lower": 0,
+            "left_upper": 0,
+            "left_colours": 6,
+            "left_flux_thirds": 6,
+            "dimension": 5,
+            "touch_removed_floor_1e4": [
+              68118,
+              68121
+            ],
+            "one_extra_link_floor_1e4": [
+              88118,
+              88121
+            ]
+          },
+          {
+            "left_lower": 1,
+            "left_upper": 0,
+            "left_colours": 5,
+            "left_flux_thirds": 2,
+            "dimension": 60,
+            "touch_removed_floor_1e4": [
+              17933,
+              17936
+            ],
+            "one_extra_link_floor_1e4": [
+              20155,
+              20159
+            ]
+          },
+          {
+            "left_lower": 2,
+            "left_upper": 0,
+            "left_colours": 4,
+            "left_flux_thirds": -2,
+            "dimension": 75,
+            "touch_removed_floor_1e4": [
+              14204,
+              14207
+            ],
+            "one_extra_link_floor_1e4": [
+              16426,
+              16430
+            ]
+          }
+        ],
+        "lowest_one_link_1e4": [
+          16426,
+          16430
+        ],
+        "lowest_zero_flux_1e4": null
+      },
+      {
+        "cut_after": 7,
+        "pinned_gap_matched_work_millionths": [
+          1034814,
+          1034875
+        ],
+        "pinned_gap_fixed_exterior_work_millionths": [
+          1034814,
+          1034875
+        ],
+        "sectors": [
+          {
+            "left_lower": 1,
+            "left_upper": 0,
+            "left_colours": 6,
+            "left_flux_thirds": 3,
+            "dimension": 35,
+            "touch_removed_floor_1e4": [
+              22590,
+              22593
+            ],
+            "one_extra_link_floor_1e4": [
+              27590,
+              27593
+            ]
+          },
+          {
+            "left_lower": 2,
+            "left_upper": 0,
+            "left_colours": 5,
+            "left_flux_thirds": -1,
+            "dimension": 105,
+            "touch_removed_floor_1e4": [
+              15839,
+              15842
+            ],
+            "one_extra_link_floor_1e4": [
+              16394,
+              16398
+            ]
+          }
+        ],
+        "lowest_one_link_1e4": [
+          16394,
+          16398
+        ],
+        "lowest_zero_flux_1e4": null
+      }
+    ]
+  },
+  "charged": {
+    "joined_line_energy_1e4": [
+      15952,
+      15955
+    ],
+    "colour": {
+      "ordered_pairs_of_colour_ranks": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      ],
+      "fixed_matching_probabilities_millionths": [
+        [
+          3691,
+          3712
+        ],
+        [
+          33194,
+          33215
+        ],
+        [
+          13014,
+          13035
+        ],
+        [
+          39874,
+          39895
+        ],
+        [
+          518843,
+          518864
+        ],
+        [
+          308804,
+          308825
+        ],
+        [
+          19920,
+          19941
+        ],
+        [
+          180271,
+          180292
+        ],
+        [
+          403108,
+          403129
+        ],
+        [
+          351653,
+          351674
+        ],
+        [
+          360538,
+          360559
+        ],
+        [
+          84969,
+          84990
+        ],
+        [
+          211068,
+          211089
+        ],
+        [
+          455344,
+          455365
+        ],
+        [
+          15552,
+          15573
+        ]
+      ],
+      "best_fixed_index": 4,
+      "transferred_index": 4,
+      "transferred_probability_millionths": [
+        518843,
+        518864
+      ],
+      "weak_conditioned_best_millionths": [
+        518843,
+        518864
+      ],
+      "fixed_regional_joint_millionths": [
+        786,
+        807
+      ],
+      "weak_conditioned_best_two_triple_millionths": [
+        704270,
+        704291
+      ]
+    },
+    "lowest_one_link_relaxed_1e4": [
+      11309,
+      11313
+    ],
+    "lowest_zero_flux_relaxed_1e4": [
+      14282,
+      14285
+    ],
+    "lowest_two_colour_neutral_triples_at_zero_flux_1e4": [
+      33832,
+      33835
+    ],
+    "cuts": [
+      {
+        "cut_after": 1,
+        "pinned_gap_matched_work_millionths": [
+          1041147,
+          1041208
+        ],
+        "pinned_gap_fixed_exterior_work_millionths": [
+          541147,
+          541208
+        ],
+        "sectors": [
+          {
+            "left_lower": 0,
+            "left_upper": 0,
+            "left_colours": 1,
+            "left_flux_thirds": 1,
+            "dimension": 210,
+            "touch_removed_floor_1e4": [
+              14723,
+              14726
+            ],
+            "one_extra_link_floor_1e4": [
+              15278,
+              15282
+            ]
+          },
+          {
+            "left_lower": 0,
+            "left_upper": 1,
+            "left_colours": 0,
+            "left_flux_thirds": 0,
+            "dimension": 35,
+            "touch_removed_floor_1e4": [
+              17590,
+              17593
+            ],
+            "one_extra_link_floor_1e4": [
+              17590,
+              17593
+            ]
+          },
+          {
+            "left_lower": 1,
+            "left_upper": 0,
+            "left_colours": 0,
+            "left_flux_thirds": -3,
+            "dimension": 35,
+            "touch_removed_floor_1e4": [
+              20954,
+              20957
+            ],
+            "one_extra_link_floor_1e4": [
+              25954,
+              25957
+            ]
+          }
+        ],
+        "lowest_one_link_1e4": [
+          15278,
+          15282
+        ],
+        "lowest_zero_flux_1e4": [
+          17590,
+          17593
+        ]
+      },
+      {
+        "cut_after": 2,
+        "pinned_gap_matched_work_millionths": [
+          1133064,
+          1133125
+        ],
+        "pinned_gap_fixed_exterior_work_millionths": [
+          633064,
+          633125
+        ],
+        "sectors": [
+          {
+            "left_lower": 0,
+            "left_upper": 0,
+            "left_colours": 2,
+            "left_flux_thirds": 2,
+            "dimension": 150,
+            "touch_removed_floor_1e4": [
+              13529,
+              13532
+            ],
+            "one_extra_link_floor_1e4": [
+              15751,
+              15755
+            ]
+          },
+          {
+            "left_lower": 0,
+            "left_upper": 1,
+            "left_colours": 1,
+            "left_flux_thirds": 1,
+            "dimension": 60,
+            "touch_removed_floor_1e4": [
+              16717,
+              16720
+            ],
+            "one_extra_link_floor_1e4": [
+              17272,
+              17276
+            ]
+          },
+          {
+            "left_lower": 1,
+            "left_upper": 0,
+            "left_colours": 1,
+            "left_flux_thirds": -2,
+            "dimension": 60,
+            "touch_removed_floor_1e4": [
+              16295,
+              16298
+            ],
+            "one_extra_link_floor_1e4": [
+              18517,
+              18521
+            ]
+          },
+          {
+            "left_lower": 1,
+            "left_upper": 1,
+            "left_colours": 0,
+            "left_flux_thirds": -3,
+            "dimension": 10,
+            "touch_removed_floor_1e4": [
+              25028,
+              25031
+            ],
+            "one_extra_link_floor_1e4": [
+              30028,
+              30031
+            ]
+          }
+        ],
+        "lowest_one_link_1e4": [
+          15751,
+          15755
+        ],
+        "lowest_zero_flux_1e4": null
+      },
+      {
+        "cut_after": 3,
+        "pinned_gap_matched_work_millionths": [
+          888961,
+          889022
+        ],
+        "pinned_gap_fixed_exterior_work_millionths": [
+          388961,
+          389022
+        ],
+        "sectors": [
+          {
+            "left_lower": 0,
+            "left_upper": 0,
+            "left_colours": 3,
+            "left_flux_thirds": 3,
+            "dimension": 100,
+            "touch_removed_floor_1e4": [
+              22733,
+              22736
+            ],
+            "one_extra_link_floor_1e4": [
+              27733,
+              27736
+            ],
+            "two_colour_singlets_floor_1e4": [
+              47208,
+              47211
+            ]
+          },
+          {
+            "left_lower": 0,
+            "left_upper": 1,
+            "left_colours": 2,
+            "left_flux_thirds": 2,
+            "dimension": 75,
+            "touch_removed_floor_1e4": [
+              15567,
+              15570
+            ],
+            "one_extra_link_floor_1e4": [
+              17789,
+              17793
+            ]
+          },
+          {
+            "left_lower": 1,
+            "left_upper": 0,
+            "left_colours": 2,
+            "left_flux_thirds": -1,
+            "dimension": 75,
+            "touch_removed_floor_1e4": [
+              12008,
+              12011
+            ],
+            "one_extra_link_floor_1e4": [
+              12563,
+              12567
+            ]
+          },
+          {
+            "left_lower": 1,
+            "left_upper": 1,
+            "left_colours": 1,
+            "left_flux_thirds": -2,
+            "dimension": 30,
+            "touch_removed_floor_1e4": [
+              19162,
+              19165
+            ],
+            "one_extra_link_floor_1e4": [
+              21384,
+              21388
+            ]
+          }
+        ],
+        "lowest_one_link_1e4": [
+          12563,
+          12567
+        ],
+        "lowest_zero_flux_1e4": null
+      },
+      {
+        "cut_after": 4,
+        "pinned_gap_matched_work_millionths": [
+          949683,
+          949744
+        ],
+        "pinned_gap_fixed_exterior_work_millionths": [
+          449683,
+          449744
+        ],
+        "sectors": [
+          {
+            "left_lower": 0,
+            "left_upper": 0,
+            "left_colours": 4,
+            "left_flux_thirds": 4,
+            "dimension": 60,
+            "touch_removed_floor_1e4": [
+              31124,
+              31127
+            ],
+            "one_extra_link_floor_1e4": [
+              40012,
+              40016
+            ]
+          },
+          {
+            "left_lower": 0,
+            "left_upper": 1,
+            "left_colours": 3,
+            "left_flux_thirds": 3,
+            "dimension": 80,
+            "touch_removed_floor_1e4": [
+              22531,
+              22534
+            ],
+            "one_extra_link_floor_1e4": [
+              27531,
+              27534
+            ],
+            "two_colour_singlets_floor_1e4": [
+              45998,
+              46001
+            ]
+          },
+          {
+            "left_lower": 1,
+            "left_upper": 0,
+            "left_colours": 3,
+            "left_flux_thirds": 0,
+            "dimension": 80,
+            "touch_removed_floor_1e4": [
+              14282,
+              14285
+            ],
+            "one_extra_link_floor_1e4": [
+              14282,
+              14285
+            ],
+            "two_colour_singlets_floor_1e4": [
+              33832,
+              33835
+            ]
+          },
+          {
+            "left_lower": 1,
+            "left_upper": 1,
+            "left_colours": 2,
+            "left_flux_thirds": -1,
+            "dimension": 60,
+            "touch_removed_floor_1e4": [
+              13961,
+              13964
+            ],
+            "one_extra_link_floor_1e4": [
+              14516,
+              14520
+            ]
+          }
+        ],
+        "lowest_one_link_1e4": [
+          14282,
+          14285
+        ],
+        "lowest_zero_flux_1e4": [
+          14282,
+          14285
+        ]
+      },
+      {
+        "cut_after": 5,
+        "pinned_gap_matched_work_millionths": [
+          942063,
+          942124
+        ],
+        "pinned_gap_fixed_exterior_work_millionths": [
+          442063,
+          442124
+        ],
+        "sectors": [
+          {
+            "left_lower": 0,
+            "left_upper": 0,
+            "left_colours": 5,
+            "left_flux_thirds": 5,
+            "dimension": 30,
+            "touch_removed_floor_1e4": [
+              50558,
+              50561
+            ],
+            "one_extra_link_floor_1e4": [
+              64446,
+              64450
+            ]
+          },
+          {
+            "left_lower": 0,
+            "left_upper": 1,
+            "left_colours": 4,
+            "left_flux_thirds": 4,
+            "dimension": 75,
+            "touch_removed_floor_1e4": [
+              29123,
+              29126
+            ],
+            "one_extra_link_floor_1e4": [
+              38011,
+              38015
+            ]
+          },
+          {
+            "left_lower": 1,
+            "left_upper": 0,
+            "left_colours": 4,
+            "left_flux_thirds": 1,
+            "dimension": 75,
+            "touch_removed_floor_1e4": [
+              13414,
+              13417
+            ],
+            "one_extra_link_floor_1e4": [
+              13969,
+              13973
+            ]
+          },
+          {
+            "left_lower": 1,
+            "left_upper": 1,
+            "left_colours": 3,
+            "left_flux_thirds": 0,
+            "dimension": 100,
+            "touch_removed_floor_1e4": [
+              14779,
+              14782
+            ],
+            "one_extra_link_floor_1e4": [
+              14779,
+              14782
+            ],
+            "two_colour_singlets_floor_1e4": [
+              36245,
+              36248
+            ]
+          }
+        ],
+        "lowest_one_link_1e4": [
+          13969,
+          13973
+        ],
+        "lowest_zero_flux_1e4": [
+          14779,
+          14782
+        ]
+      },
+      {
+        "cut_after": 6,
+        "pinned_gap_matched_work_millionths": [
+          776973,
+          777034
+        ],
+        "pinned_gap_fixed_exterior_work_millionths": [
+          276973,
+          277034
+        ],
+        "sectors": [
+          {
+            "left_lower": 0,
+            "left_upper": 0,
+            "left_colours": 6,
+            "left_flux_thirds": 6,
+            "dimension": 10,
+            "touch_removed_floor_1e4": [
+              71604,
+              71607
+            ],
+            "one_extra_link_floor_1e4": [
+              91604,
+              91607
+            ]
+          },
+          {
+            "left_lower": 0,
+            "left_upper": 1,
+            "left_colours": 5,
+            "left_flux_thirds": 5,
+            "dimension": 60,
+            "touch_removed_floor_1e4": [
+              46426,
+              46429
+            ],
+            "one_extra_link_floor_1e4": [
+              60314,
+              60318
+            ]
+          },
+          {
+            "left_lower": 1,
+            "left_upper": 0,
+            "left_colours": 5,
+            "left_flux_thirds": 2,
+            "dimension": 60,
+            "touch_removed_floor_1e4": [
+              19049,
+              19052
+            ],
+            "one_extra_link_floor_1e4": [
+              21271,
+              21275
+            ]
+          },
+          {
+            "left_lower": 1,
+            "left_upper": 1,
+            "left_colours": 4,
+            "left_flux_thirds": 1,
+            "dimension": 150,
+            "touch_removed_floor_1e4": [
+              10754,
+              10757
+            ],
+            "one_extra_link_floor_1e4": [
+              11309,
+              11313
+            ]
+          }
+        ],
+        "lowest_one_link_1e4": [
+          11309,
+          11313
+        ],
+        "lowest_zero_flux_1e4": null
+      },
+      {
+        "cut_after": 7,
+        "pinned_gap_matched_work_millionths": [
+          1159279,
+          1159340
+        ],
+        "pinned_gap_fixed_exterior_work_millionths": [
+          659279,
+          659340
+        ],
+        "sectors": [
+          {
+            "left_lower": 0,
+            "left_upper": 1,
+            "left_colours": 6,
+            "left_flux_thirds": 6,
+            "dimension": 35,
+            "touch_removed_floor_1e4": [
+              62715,
+              62718
+            ],
+            "one_extra_link_floor_1e4": [
+              82715,
+              82718
+            ]
+          },
+          {
+            "left_lower": 1,
+            "left_upper": 0,
+            "left_colours": 6,
+            "left_flux_thirds": 3,
+            "dimension": 35,
+            "touch_removed_floor_1e4": [
+              22590,
+              22593
+            ],
+            "one_extra_link_floor_1e4": [
+              27590,
+              27593
+            ]
+          },
+          {
+            "left_lower": 1,
+            "left_upper": 1,
+            "left_colours": 5,
+            "left_flux_thirds": 2,
+            "dimension": 210,
+            "touch_removed_floor_1e4": [
+              14020,
+              14023
+            ],
+            "one_extra_link_floor_1e4": [
+              16242,
+              16246
+            ]
+          }
+        ],
+        "lowest_one_link_1e4": [
+          16242,
+          16246
+        ],
+        "lowest_zero_flux_1e4": null
+      }
+    ]
+  }
+}

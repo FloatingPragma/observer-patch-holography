@@ -1,5 +1,7 @@
 # Row 13 · Baryons: bound state (p, n)
 
+On twelve enrolled sites, the neutral and charged minimal cores beat every zero-flux breakup on matched guides by at least 0.0284 and 0.0383 exchange units. Their three charge and colour tags coincided in 104,740 and 310,648 of 1,048,576 simulated trials per core. Conditional colour rates of 47.86% and 47.67% exceed the one-third ceiling for mixtures of two colour singlets. The comparison uses commissioned coherent exchange exposures. With the exchange drive parked, the intact and separated electric-energy minima coincide exactly in both cases, at 2/3 unit neutral and 11/18 charged. Free material dynamics and light-flavour identity remain open. [Experiment and finite inference](../row_13/fragment_threshold/README.md)
+
 **OW-13 asks for a stable three-quark composite.** On the same neutral and charged candidate lines, the three regional charges and all three quark-like colour tags passed together on 2,477 and 855 of 1,048,576 simulated copies, respectively. All fifteen pairings at each weak placement were checked. In a separate grouped neutral preparation, opening an internal gap allowed two electrically neutral colour singlets at zero added electric work. On that grouped source the measured exchange contribution also has zero mean change. A squared-load-contrast term contributes twice its supplied coefficient. The earlier subthreshold energy bounds hold on the commissioned contact generator. Local grade **Partial**, expected mark ⚠️. [Same-line measurements and alternative breakup](../row_13/joint_constituents/README.md)
 
 Three neighbouring regions of a neutral Level 202 preparation read −⅓, +⅔ and −⅓ of the reference charge on about 81% of trials. About 19% gave patterns outside every placement of three point charges with those values. A grouped reference passed on every trial. [Can three charge readings identify a neutron?](../row_12/resolved_charge_apertures/README.md)
@@ -54,8 +56,7 @@ their own journals, under the law's own process, find the same composite.
    three single-unit energies on any weighted graph
    ([flagship `sec:bound-pairs`, L1890-1895](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1890);
    [gauge paper L1170-1173](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1170);
-   162 held spectral comparisons agree). Colour binding of three units needs an interaction beyond seam exchange. No Lean
-   module.
+   162 held spectral comparisons agree). That tested seam-exchange comparison left colour binding open. The new matched twelve-site exchange-and-electric meter gives finite subthreshold readings for both minimal cores. [Finite inequalities](../row_13/fragment_threshold/FragmentReadings.lean).
 4. **proved, exact** On the commissioned meter H = Σ[8(n_i − n_j)² + ½(I − S_ij)], a supplied comparison generator
    ([tagged composites, L15-17](../row_13/TAGGED_COMPOSITES.md)), the charged and neutral three-tag singlets have means
    101 and 93.5 exchange units, below their breakup floors 120 and 128; weight below the floor at least 1444/1461 and

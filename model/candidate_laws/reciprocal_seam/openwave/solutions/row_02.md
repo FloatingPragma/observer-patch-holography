@@ -1,5 +1,7 @@
 # Row 02 · Electron rest energy
 
+On two globally compensated references for each of three Level 4 leaf pairs, a single charged-bridge calibration predicts the joint phases at two withheld dwells. Moving the same negative stock off the leaf removes that bridge energy. Two charges behind one common cut give four times the single-charge field energy. The test identifies electric dressing and leaves the localized candidate's rest energy open. [Same-source measurements and controls](../experiments/shared_source_closure/LOCAL_READERS.md)
+
 **11 December · Open.** OpenWave accepts one 511 keV anchor and an independently tested second use on a localized excitation held by the dynamics. The six-receiver flight fixes kinetic inertia. The birth-work balances allow the same independent gap to have energies of 511 or 255.5 keV after anchoring. Weighing two separated copies of the same native excitation would test additivity. [Source, alternative assignments and compact-pair control](../experiments/shared_source_closure/README.md)
 
 For ten c4 ring owners the predicted stationary insertion, corrected for connector work, is 16.29445654 exchange units. Two occupied-to-vacant contacts contribute 16 units. A dipole calculation gives the impulse mass on the selected stationary packet. The sharp source and field words come from the Collider, and seeded recoil draws test the scale decoder. [What does the scale weigh?](../row_02/electron_weighing/README.md)

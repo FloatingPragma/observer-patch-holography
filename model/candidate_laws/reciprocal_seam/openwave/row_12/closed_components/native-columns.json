@@ -1,0 +1,44 @@
+{
+  "wasm_sha256": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916",
+  "reader_sha256": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+  "operations": [
+    {
+      "operation": "repair",
+      "ordered_inputs": 49,
+      "outputs": 55,
+      "quiet_vacancy_single_repair_columns": 36
+    },
+    {
+      "operation": "exchange",
+      "ordered_inputs": 49,
+      "outputs": 49,
+      "quiet_vacancy_single_repair_columns": 0
+    },
+    {
+      "operation": "withhold",
+      "ordered_inputs": 49,
+      "outputs": 49,
+      "quiet_vacancy_single_repair_columns": 0
+    }
+  ],
+  "nonzero_net_stock_counts": [
+    [
+      -1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      -1
+    ]
+  ],
+  "basis": [
+    "vacant",
+    "colour 1",
+    "colour 2",
+    "colour 3",
+    "upper weak",
+    "lower weak",
+    "double"
+  ]
+}

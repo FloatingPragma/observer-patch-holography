@@ -1,0 +1,55 @@
+# Three fractional charge tags and breakup work on the same preparation
+
+**On two twelve-owner paths, both minimal candidate cores lie below every zero-flux breakup threshold in the stated comparison.** The same neutral and charged preparations give three quark-like charge and colour readings together. The colour correlations exceed the maximum for any classical mixture of two independent colour-singlet triples. The meter sums material exchange parity and electric field energy. It uses the registered charge unit and a commissioned coherent exchange schedule with equal bond exposures. The local grade is Partial, with an expected ⚠️. Free evolution with this binding response on the released law remains an open premise. [OpenWave test](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#simplest-test-per-criterion) · [Registered comparisons](../../../SPEC.md#material-repair-and-booked-measurements) · [Previous binding result with a supplied load interaction](../BINDING_BRIDGE.md)
+
+## What the observers can jointly record
+
+The target path starts at owner 1557806850 and the disjoint reference path at 1557806862 on the Level 202 radius-7,904 cut. Reciprocal port, receipt, rank and field surveys establish all 22 links. The registered release is `20261203-electric-seams-v1`, manifest SHA-256 `c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac`. The charged guide has a fixed right compensator. Each core uses six colour stocks. Two lower weak stocks make the neutral preparation and one makes the charged preparation. In the third-charge dictionary a region with an up- or down-type charge contains at least two colours, so three disjoint such regions need at least six.
+
+The observers order the colours along the path. On eight sites the neutral line selected the three colour pairs at ranks (1,3), (2,5) and (4,6). The same comparison transferred to the charged line. Its three-odd pass probability was 49.7760–49.7781% neutral and 51.8843–51.8864% charged. Exact recoupling of all fifteen pairings with all ten partitions into two separate colour-singlet triples gives a sharp ceiling of one third for any classical mixture of these channels. Four partitions give zero and six give exactly one third for each matching. Their ten projectors sum to twice the identity on the five-dimensional singlet. Coherent superpositions across different partitions therefore remain an alternative. [Prespecified test](PROTOCOL.md) · [Eight-site bounds and all partitions](readings.json) · [Earlier adjacent-region detector](../joint_constituents/README.md)
+
+On twelve sites, before reading colour parity, associate each lower weak stock with the pair having a uniquely nearest colour site in gate distance. Ties between pairs and two lowers assigned to the same pair count as failures. The three disjoint sets of observers then add their calibrated charges. They test the multisets {−1/3, −1/3, +2/3} or {−1/3, +2/3, +2/3}, in weak charge units. On the very same preparation the pair swaps preserve every assigned electric reading. The apertures may span separated owners. The simulated bank retains all four outcomes, including failures.
+
+| Twelve-site core | Exact probability of the three charges and three odd pairs, rounded outward | Simulated joint passes / 1,048,576 | Three odd pairs conditional on the charge tag | Work needed to reach the lowest matched-width threshold |
+| --- | ---: | ---: | ---: | ---: |
+| Neutral | 9.9610–9.9611% | 104,740 | 47.8552–47.8553% | 0.0284–0.0296 |
+| Charged | 29.5954–29.5955% | 310,648 | 47.6660–47.6661% | 0.0383–0.0395 |
+
+The charge selection depends only on positions. Even a different classical mixture at each position has three-odd probability at most one third on the charge-selected sample. The binding upper bound and the joint probabilities use the **same rational trial preparation** in each arm. The intervals for work compare the bottom of the full singlet line with the fragment floors. The lower work endpoints also hold for the rational trials. An independent cut reader added only boundary electrodes on each disjoint set. It agreed on all 41,580 neutral and 16,632 charged cuts across the respective material placements. The outer electrode read exactly zero or one weak unit on every corresponding preparation. [Independent signed-cut and raw energy receipt](native-rays.json) The calibrated charges and the named grouping procedure remain premises. Flavour and unique local quark positions are unresolved. [Test fixed before acquisition](JOINT.md) · [Survey, exact rational-ray readings, simulated trials and energy certificates](wide-paths.json) · [Finite inference](FragmentReadings.lean)
+
+## What counts as a breakup
+
+The material meter is one exchange unit for each odd contact. The electric meter adds the squared signed prefix flux in raw thirds divided by 18. All internal contacts act and closing contacts are parked. Each separated daughter gets its own path and may rearrange throughout it with mobile vacancies. At zero flux on the separator, the left fragment's colour count is three times its lower weak count. For the minimal inventories the only proper division splits six colours into two threes. Each three-colour fragment may be a singlet or an octet paired to a total singlet. Two fundamental decuplets cannot combine into a singlet. For charged matter the left daughter must be electrically neutral. A nonzero separator flux costs its square divided by 18 per empty link. The comparison concerns these finite paths with specified ends and the asymptotically zero-flux channels. A decay time or continuum breakup energy would require a further implication.
+
+| Sites per core and per daughter | Neutral threshold minus core | Charged threshold minus core |
+| ---: | ---: | ---: |
+| 8 | −0.2586 to −0.2574 | −0.1678 to −0.1666 |
+| 9 | −0.1284 to −0.1272 | −0.0592 to −0.0580 |
+| 10 | −0.0438 to −0.0426 | +0.0008 to +0.0020 |
+| 11 | +0.0050 to +0.0062 | +0.0294 to +0.0306 |
+| 12 | +0.0284 to +0.0296 | +0.0383 to +0.0395 |
+
+Both twelve-site cores also beat every daughter aperture at widths ten and eleven. The eleven-site neutral core loses to daughters at width ten. The numerical probability that *all* occupied sites on the twelve-site path are contiguous is about 0.012% neutral and 0.0001% charged. The spectral margin therefore gives no identification by spatial compactness. The coherence test uses the actual charged and neutral sources, including those sparse configurations. [Width protocol](WIDTH.md) · [Minimal-inventory control](CORE.md) · [Eight through ten](minimal-cores.json)
+
+Two earlier apparent routes to binding can be checked directly. Opening a gap at fixed positions and removing a contact give different work comparisons. Keeping all nine contacts on ten sites gives explicit separated, locally octet trial energies at most 2.0332 and 1.9946, below the respective eight-stock *launch* energies of at least 2.2033 and 3.0952. Those launches are not the relaxed ground lines. Leaving a neutral upper weak tag in the charged source introduces an exactly zero-cost spectator on two separate ten-site paths. Erasing that tag commutes with all nine swaps and leaves every electric reading fixed. Each untagged placement has three tagged preimages. Lifting its strictly positive ground vector therefore gives the tagged ground vector at the same energy, and a free neutral spectator has zero ground energy. The seven-stock charged core removes only this redundant tag. [Separated integer trials](mobile.json) · [Full charged line and spectator identity](free-fragments.json)
+
+## What evolves after release?
+
+With the exchange drive parked, the intact and separated electric-energy minima coincide exactly in both cases, at 2/3 unit neutral and 11/18 charged. This exhausts all 13,860 neutral and 5,544 charged material placements on the twelve-site ordered electric meter. For the same frozen rays, separated preparations can save 0.3240 and 0.3325 electric energy units, respectively. The finite positive margins in the joint experiment depend on material exchange. [Parked-drive protocol](FIELD.md) · [Exact electric work, minimizing placements and facing flux](parked-field.json)
+
+
+All 36 ordered primary comparisons of a vacancy or a single with a vacancy or a single act as identity on the material and produce no collar. This applies by linearity on both complete cores and on completely separated controls. Across all 49 ordered inputs, every primary branch retains the colour at each owner. The booked full exchange transports it exactly where booked. A finite sequence of these selected swaps permutes the stocks along the recorded route. The field can evolve. It supplies no material hop on this sector. Thus passive persistence of these tags under primary service cannot tell a bound body from separated controls. The measured energy comparison supplies a finite subthreshold preparation on the exchange-and-electric meter. Relating its coherent exposures to free matter evolution or deriving a different law-selected persistence comparison remains the OW-13 premise. [Independent Collider columns](../../row_12/closed_components/native-columns.json) · [Earlier appearance sheet and theorem chain](../../solutions/row_13.md)
+
+## Replay
+
+Use the research repository's NumPy/SciPy environment. With no archive argument the scripts reuse the deposited Level 202 gate surveys. To check the physical enrollment again, pass the release's `observations/level202-r7904` directory with `--archive` to `measure`, `free_fragments` and `wide_paths`. The first spectral reader uses an integer positive-definiteness certificate and a rational variational upper bound. The second constructs the five-dimensional singlet independently using Young tableaux, checks the characters of all 720 native colour permutations, and bounds its ground using an integer positive supersolution and a rational variational ray. The joint meter contracts that same ray with exact rational projectors. A separate calculation expanded the two frozen rays back into literal six-colour words, applied each of the eleven physical swaps, summed every squared electric reading and constructed the three-pair colour detector from alternating tensors. It returned mean energies 1.4909539601 and 1.4386609135, joint pass probabilities 0.0996105801 and 0.2959542637, and charge-conditioned pass probabilities 0.4785526588 and 0.4766607525. [Independent word calculation](check_native_rays.py) · [Neutral trial](neutral-ray.i64.gz) · [Charged trial](charged-ray.i64.gz)
+
+```sh
+export OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
+m=model.candidate_laws.reciprocal_seam.openwave.row_13.fragment_threshold
+for test in measure mobile free_fragments minimal_cores wide_paths check_native_rays parked_field; do
+  .venv/bin/python -B -W error -m "$m.$test" || exit 1
+done
+p=model/candidate_laws/reciprocal_seam/openwave/row_13/fragment_threshold
+(cd Lean && lean -DwarningAsError=true "../$p/FragmentReadings.lean")
+```

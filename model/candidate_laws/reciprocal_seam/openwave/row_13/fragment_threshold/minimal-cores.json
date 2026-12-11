@@ -1,0 +1,130 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "protocol_sha256": "01daa23549f30b040029d02adc7a74a27e53255c35214d32c97e4bf24136c71f",
+  "unit": "1/10000 exchange energy",
+  "sources": {
+    "neutral_8": {
+      "complete": [
+        17032,
+        17036
+      ],
+      "free_fragments": {
+        "singlets": [
+          20402,
+          20410
+        ],
+        "octets": [
+          14450,
+          14458
+        ]
+      },
+      "lowest_fragment_minus_complete_1e4": [
+        -2586,
+        -2574
+      ]
+    },
+    "charged_8": {
+      "complete": [
+        15951,
+        15955
+      ],
+      "free_fragments": {
+        "singlets": [
+          22904,
+          22912
+        ],
+        "octets": [
+          14277,
+          14285
+        ]
+      },
+      "lowest_fragment_minus_complete_1e4": [
+        -1678,
+        -1666
+      ]
+    },
+    "neutral_9": {
+      "complete": [
+        16028,
+        16032
+      ],
+      "free_fragments": {
+        "singlets": [
+          19880,
+          19888
+        ],
+        "octets": [
+          14748,
+          14756
+        ]
+      },
+      "lowest_fragment_minus_complete_1e4": [
+        -1284,
+        -1272
+      ]
+    },
+    "charged_9": {
+      "complete": [
+        15090,
+        15094
+      ],
+      "free_fragments": {
+        "singlets": [
+          22734,
+          22742
+        ],
+        "octets": [
+          14502,
+          14510
+        ]
+      },
+      "lowest_fragment_minus_complete_1e4": [
+        -592,
+        -580
+      ]
+    },
+    "neutral_10": {
+      "complete": [
+        15418,
+        15422
+      ],
+      "free_fragments": {
+        "singlets": [
+          19672,
+          19680
+        ],
+        "octets": [
+          14984,
+          14992
+        ]
+      },
+      "lowest_fragment_minus_complete_1e4": [
+        -438,
+        -426
+      ]
+    },
+    "charged_10": {
+      "complete": [
+        14640,
+        14644
+      ],
+      "free_fragments": {
+        "singlets": [
+          22751,
+          22759
+        ],
+        "octets": [
+          14652,
+          14660
+        ]
+      },
+      "lowest_fragment_minus_complete_1e4": [
+        8,
+        20
+      ]
+    }
+  },
+  "tag_homes_per_charged_core": 3,
+  "ten_site_charged_core_pair_probability_millionths": 494420
+}
