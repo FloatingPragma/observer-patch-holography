@@ -19,6 +19,17 @@ def test_angle_requires_two_independent_counter_channels():
         bearing.direction([[10000, 0], [0, 10000]], [0, 1])
 
 
+@pytest.mark.parametrize("scale", [1, -3, 5])
+def test_gain_or_polarity_preserves_original_port_line(scale):
+    first = [-33555, -13814]
+    changed = [scale * v for v in first]
+    # Opposite boundary errors from independent quantized differences.
+    lower, upper = bearing.determinant_interval(
+        [first[0] + 1, first[1] - 1], [changed[0] - 1, changed[1] + 1]
+    )
+    assert lower <= 0 <= upper
+
+
 def test_second_port_is_a_held_forecast():
     data, wave, clocks = stored()
     trial = next(arm for arm in data["marked_trials"]

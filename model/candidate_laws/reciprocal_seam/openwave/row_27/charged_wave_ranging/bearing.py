@@ -87,6 +87,16 @@ def differences(pairs):
     return [marked - blank for blank, marked in pairs]
 
 
+def determinant_interval(first, second):
+    """Signed area of two port responses, each measured to one counter division."""
+    a, b = first
+    c, d = second
+    determinant = a*d - b*c
+    # Four linear terms and the two products of rounding errors.
+    error = abs(a) + abs(b) + abs(c) + abs(d) + 2
+    return [determinant - error, determinant + error]
+
+
 def acquire(ldc, archive):
     records = json.loads(wave.RECEIPT.read_bytes())
     wave.verify(records)
@@ -169,7 +179,7 @@ def analyze(data, waves, clocks):
                and not r["delayed"] and r["reply_enabled"] and r["law"] == "native" and r["polarity"] == 1)
     forecast = differences(ref)
     max_error, present, absent = 0, 0, 0
-    source_13_return = []
+    source_13_return = {}
     native_events = []
     for row, reading in arms:
         reverse = row["orientation"] == "reverse"
@@ -188,11 +198,15 @@ def analyze(data, waves, clocks):
         assert discrepancy <= 2
         max_error = max(max_error, discrepancy)
         present += 1
-        if reverse and row["source"] == 13 and row["polarity"] == 1 and not row["delayed"] and row["wait"] == 0:
-            source_13_return.append(direction(cols, measured)["instrument_degrees"])
+        if (reverse and row["source"] == 13 and row["law"] == "native" and row["reply_enabled"]
+            and row["polarity"] == 1 and not row["delayed"] and row["wait"] == 0):
+            crossed = row["crossed"]
+            assert crossed not in source_13_return
+            source_13_return[crossed] = measured
             native_events.append(row["events"])
-    assert len(source_13_return) == 2  # both projected stock outcomes
-    return_interval = [min(i[0] for i in source_13_return), max(i[1] for i in source_13_return)]
+    assert set(source_13_return) == {False, True}
+    angles = [direction(cols, response)["instrument_degrees"] for response in source_13_return.values()]
+    return_interval = [min(i[0] for i in angles), max(i[1] for i in angles)]
     changed = data["recommissioned_unit_area_control"]
     original = waves["trials"][changed["wave_trial"]]
     assert (original["law"], original["source"], original["orientation"], original["events"][3]) == (
@@ -204,7 +218,15 @@ def analyze(data, waves, clocks):
     assert all(events == changed["events_on_recommissioned_receiver"] for events in native_events)
     assert changed_return == changed["events_on_recommissioned_receiver"][3]
     assert changed["local_counter_pairs"][0] == changed["primary_return_counter_pairs"][changed_return]
-    altered = direction(cols, differences(changed["local_counter_pairs"]))
+    altered_response = differences(changed["local_counter_pairs"])
+    altered = direction(cols, altered_response)
+    # A scalar change of source amplitude, including reversal of polarity,
+    # preserves collinearity in the original two-port records at fixed phase.
+    det_intervals = {
+        "crossed" if crossed else "parked": determinant_interval(response, altered_response)
+        for crossed, response in source_13_return.items()
+    }
+    assert all(lo > 0 or hi < 0 for lo, hi in det_intervals.values())
     a, b = altered["instrument_degrees"]
     assert a > return_interval[1] or b < return_interval[0]
     joined_clock = clocks["comparison"]["panels"]["source_13"]["reverse_trials"]["reverse_prompt"]
@@ -218,6 +240,7 @@ def analyze(data, waves, clocks):
             "instrument_degrees": return_interval, "observer_33_elapsed_phase": joined_clock["held_B_phase"],
         },
         "recommissioned_unit_area_return": altered,
+        "native_vs_unit_area_determinant_intervals_in_squared_divisions": det_intervals,
     }
 
 

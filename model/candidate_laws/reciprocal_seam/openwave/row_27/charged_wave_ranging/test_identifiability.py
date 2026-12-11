@@ -42,3 +42,14 @@ def test_reversed_reference_and_pickup_check_each_other(arm, channel):
     record[channel] = round(0.8 * record[channel])
     with pytest.raises(AssertionError):
         magnetic.analyze(data)
+
+
+def test_three_step_readers_must_admit_the_same_value():
+    data = json.loads(magnetic.RECEIPT.read_text())
+    arms = data["banks"]["source_10"]["arms"]
+    # Each changed estimate overlaps the forward reader. The reverse reader
+    # ends below 0.33333251 and the pickup starts above 0.33333310.
+    arms["reverse"]["electric_counter_at_33_toward_74"] += 196_608
+    arms["loop"]["face_pickup_after"] += 20_000_000
+    with pytest.raises(AssertionError, match="no common value"):
+        magnetic.analyze(data)

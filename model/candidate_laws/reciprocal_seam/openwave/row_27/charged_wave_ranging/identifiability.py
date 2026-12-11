@@ -156,7 +156,6 @@ def decode(bank, stock, loop, endpoints):
         signed_mark = BOOKINGS[key][1] * loop[RECEIVER]
         corrected = delta(key, "electric_counter_at_33_toward_74") - transfer(key) * kernel
         h[key] = around(corrected / signed_mark, (1 + abs(transfer(key))) * unit / abs(signed_mark))
-    assert max(h["magnet"][0], h["reverse"][0]) <= min(h["magnet"][1], h["reverse"][1])
 
     # The pickup is calibrated with the positive face mark before the first step.
     # The electric loop gives an independent reading of h/A_face in those units.
@@ -171,7 +170,10 @@ def decode(bank, stock, loop, endpoints):
         for w in stock["optical_weights_h2_over_area"]
     ]
     h_from_loop = quotient(weights[FACE], faraday)
-    assert max(h_from_loop[0], h["magnet"][0]) <= min(h_from_loop[1], h["magnet"][1])
+    intervals = (h["magnet"], h["reverse"], h_from_loop)
+    assert max(lo for lo, _ in intervals) <= min(hi for _, hi in intervals), (
+        "The three field-step estimates have no common value"
+    )
     return h["magnet"], weights, {
         "cut_transport_counts": counts,
         "h_from_face_pulse": bounds(h["magnet"]),
