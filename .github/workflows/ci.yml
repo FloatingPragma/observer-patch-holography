@@ -181,6 +181,15 @@ jobs:
             --output "$archive/level1/manifest.json"
           python -B -W error -m model.candidate_laws.reciprocal_seam.openwave.row_26.charged_area_survey.measure \
             --ldc .ci/charged-area --archive "$archive"
+      - name: Time the charged returns and reproduce both remote field tests
+        if: matrix.suite == 'bound-matter'
+        run: |
+          reader=model.candidate_laws.reciprocal_seam.openwave.row_27.charged_wave_ranging
+          for experiment in acquire live_current identifiability; do
+            python -B -W error -m "$reader.$experiment" \
+              --ldc .ci/charged-area --archive "$RUNNER_TEMP/charged-area-release"
+          done
+          python -B -W error -m "$reader.clock_reader"
       - name: Reproduce three-tag binding, breakup, transport and source readouts
         if: matrix.suite == 'bound-matter'
         run: |

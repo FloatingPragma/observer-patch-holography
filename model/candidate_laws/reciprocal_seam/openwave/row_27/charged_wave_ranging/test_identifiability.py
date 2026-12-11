@@ -1,0 +1,44 @@
+import json
+
+import pytest
+
+from model.candidate_laws.reciprocal_seam.openwave.row_27.charged_wave_ranging import (
+    identifiability as magnetic,
+)
+
+
+def test_source_and_instrument_changes():
+    data = json.loads(magnetic.RECEIPT.read_text())
+    report = magnetic.analyze(data)
+    assert data["inference"] == report
+    for name, h, area, gain in (
+        ("source_13", 1, 1, 1),
+        ("source_13_rescaled_field", 2, 4, 1),
+        ("source_13_changed_pickup", 1, 1, 1.25),
+    ):
+        readings = report[name]
+        assert readings["faces_consistent_with_unit_area_ratio"] == (27 if area == 1 else 0)
+        assert readings["faces_consistent_with_quadrupled_area"] == (27 if area == 4 else 0)
+        for key, expected, tolerance in (
+            ("field_step_ratio_to_source_10", h, 0.00002),
+            ("envelope_of_all_27_area_ratios_to_source_10", area, 0.005),
+            ("pickup_gain", gain, 0.000002),
+        ):
+            low, high = readings[key]
+            assert expected - tolerance < low <= expected <= high < expected + tolerance
+
+
+@pytest.mark.parametrize(
+    ("arm", "channel"),
+    [
+        ("reverse", "electric_counter_at_33_toward_74"),
+        ("loop", "face_pickup_after"),
+        ("magnet", "face_pickup_before_divisions"),
+    ],
+)
+def test_reversed_reference_and_pickup_check_each_other(arm, channel):
+    data = json.loads(magnetic.RECEIPT.read_text())
+    record = data["banks"]["source_13_changed_pickup"]["arms"][arm]
+    record[channel] = round(0.8 * record[channel])
+    with pytest.raises(AssertionError):
+        magnetic.analyze(data)

@@ -1,0 +1,345 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "level_1_manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "charged_survey_lf_sha256": "b80d97bfa0ebc5a20017c9c612df20a7f25641317950a75f0d5cf2260ed33644",
+  "optical_chart_lf_sha256": "15c5673aabad089f6fb9a123dee63554f8dbc42b41b55cc5a4a04f54d4b8ac34",
+  "shots": 131072,
+  "divisions_per_unit": 1000000,
+  "face": 8,
+  "source_seam": 18,
+  "receiver": [
+    33,
+    74
+  ],
+  "banks": {
+    "source_10": {
+      "owner": 10,
+      "electric_history_sha256": "badd3c6321dbf6e59d4b94dc9b40e8b8757f3d549c4437fcee00f6431abbdbe4",
+      "arms": {
+        "blank": {
+          "three_electric_counters_at_10": [
+            201197341687,
+            -121065941687,
+            -169156400000
+          ],
+          "electric_counter_at_33_toward_74": -78424059008,
+          "face_pickup_after": -278962800000,
+          "face_pickup_before_divisions": 0
+        },
+        "loop": {
+          "three_electric_counters_at_10": [
+            140390502167,
+            -135381620183,
+            -214321881984
+          ],
+          "electric_counter_at_33_toward_74": -33258577024,
+          "face_pickup_after": -492991600000,
+          "face_pickup_before_divisions": 0
+        },
+        "magnet": {
+          "three_electric_counters_at_10": [
+            244589332326,
+            -121074079557,
+            -212894222976
+          ],
+          "electric_counter_at_33_toward_74": -34686236032,
+          "face_pickup_after": -147749200000,
+          "face_pickup_before_divisions": 1000000
+        },
+        "reverse": {
+          "three_electric_counters_at_10": [
+            157580118726,
+            -121063941702,
+            -125454177024
+          ],
+          "electric_counter_at_33_toward_74": -122126281984,
+          "face_pickup_after": -410069600000,
+          "face_pickup_before_divisions": -1000000
+        }
+      }
+    },
+    "source_13": {
+      "owner": 13,
+      "electric_history_sha256": "fba0c43fd48dd7074ef196541494ad700e227e5b0ac4dc7b08342cd3af2f4f48",
+      "arms": {
+        "blank": {
+          "three_electric_counters_at_10": [
+            19949925337,
+            -126004525337,
+            -197800400000
+          ],
+          "electric_counter_at_33_toward_74": -49780059008,
+          "face_pickup_after": -193030800000,
+          "face_pickup_before_divisions": 0
+        },
+        "loop": {
+          "three_electric_counters_at_10": [
+            162091596257,
+            -134790314273,
+            -210892281984
+          ],
+          "electric_counter_at_33_toward_74": -36688177024,
+          "face_pickup_after": -503280400000,
+          "face_pickup_before_divisions": 0
+        },
+        "magnet": {
+          "three_electric_counters_at_10": [
+            63602684088,
+            -126005559812,
+            -241497022976
+          ],
+          "electric_counter_at_33_toward_74": -6083436032,
+          "face_pickup_after": -61940800000,
+          "face_pickup_before_divisions": 1000000
+        },
+        "reverse": {
+          "three_electric_counters_at_10": [
+            -23538214839,
+            -125999008137,
+            -154077777024
+          ],
+          "electric_counter_at_33_toward_74": -93502681984,
+          "face_pickup_after": -324198800000,
+          "face_pickup_before_divisions": -1000000
+        }
+      }
+    },
+    "source_13_rescaled_field": {
+      "owner": 13,
+      "electric_history_sha256": "fba0c43fd48dd7074ef196541494ad700e227e5b0ac4dc7b08342cd3af2f4f48",
+      "arms": {
+        "blank": {
+          "three_electric_counters_at_10": [
+            19949925337,
+            -126004525337,
+            -197800400000
+          ],
+          "electric_counter_at_33_toward_74": -49780059008,
+          "face_pickup_after": -96515400000,
+          "face_pickup_before_divisions": 0
+        },
+        "loop": {
+          "three_electric_counters_at_10": [
+            162091596257,
+            -134790314273,
+            -210892281984
+          ],
+          "electric_counter_at_33_toward_74": -36688177024,
+          "face_pickup_after": -251640200000,
+          "face_pickup_before_divisions": 0
+        },
+        "magnet": {
+          "three_electric_counters_at_10": [
+            107293336836,
+            -126005559812,
+            -285187777024
+          ],
+          "electric_counter_at_33_toward_74": 37607318016,
+          "face_pickup_after": 34565600000,
+          "face_pickup_before_divisions": 1000000
+        },
+        "reverse": {
+          "three_electric_counters_at_10": [
+            -67228867682,
+            -125999008137,
+            -110387022976
+          ],
+          "electric_counter_at_33_toward_74": -137193436032,
+          "face_pickup_after": -227635400000,
+          "face_pickup_before_divisions": -1000000
+        }
+      }
+    },
+    "source_13_changed_pickup": {
+      "owner": 13,
+      "electric_history_sha256": "fba0c43fd48dd7074ef196541494ad700e227e5b0ac4dc7b08342cd3af2f4f48",
+      "arms": {
+        "blank": {
+          "three_electric_counters_at_10": [
+            19949925337,
+            -126004525337,
+            -197800400000
+          ],
+          "electric_counter_at_33_toward_74": -49780059008,
+          "face_pickup_after": -241288500000,
+          "face_pickup_before_divisions": 0
+        },
+        "loop": {
+          "three_electric_counters_at_10": [
+            162091596257,
+            -134790314273,
+            -210892281984
+          ],
+          "electric_counter_at_33_toward_74": -36688177024,
+          "face_pickup_after": -629100500000,
+          "face_pickup_before_divisions": 0
+        },
+        "magnet": {
+          "three_electric_counters_at_10": [
+            63602684088,
+            -126005559812,
+            -241497022976
+          ],
+          "electric_counter_at_33_toward_74": -6083436032,
+          "face_pickup_after": -77426000000,
+          "face_pickup_before_divisions": 1250000
+        },
+        "reverse": {
+          "three_electric_counters_at_10": [
+            -23538214839,
+            -125999008137,
+            -154077777024
+          ],
+          "electric_counter_at_33_toward_74": -93502681984,
+          "face_pickup_after": -405248500000,
+          "face_pickup_before_divisions": -1250000
+        }
+      }
+    }
+  },
+  "inference": {
+    "source_10": {
+      "cut_transport_counts": {
+        "blank": 101397,
+        "loop": 61301,
+        "magnet": 101279,
+        "reverse": 101426
+      },
+      "h_from_face_pulse": [
+        0.333331999,
+        0.333334001
+      ],
+      "h_from_reversed_face_pulse": [
+        0.3333319997,
+        0.3333340003
+      ],
+      "pickup_gain": [
+        0.999999,
+        1.000001
+      ],
+      "h_over_A_from_electric_loop": [
+        0.399999355,
+        0.400000645
+      ],
+      "h_from_pickup_and_electric_weight": [
+        0.3333019625,
+        0.3333647043
+      ]
+    },
+    "source_13": {
+      "cut_transport_counts": {
+        "blank": 101285,
+        "loop": 61197,
+        "magnet": 101300,
+        "reverse": 101205
+      },
+      "h_from_face_pulse": [
+        0.3333319998,
+        0.3333340002
+      ],
+      "h_from_reversed_face_pulse": [
+        0.3333319993,
+        0.3333340007
+      ],
+      "pickup_gain": [
+        0.999999,
+        1.000001
+      ],
+      "h_over_A_from_electric_loop": [
+        0.399999431,
+        0.400000569
+      ],
+      "h_from_pickup_and_electric_weight": [
+        0.3333020258,
+        0.3333646409
+      ],
+      "field_step_ratio_to_source_10": [
+        0.9999939969,
+        1.0000060031
+      ],
+      "envelope_of_all_27_area_ratios_to_source_10": [
+        0.9989155817,
+        1.0010855955
+      ],
+      "faces_consistent_with_unit_area_ratio": 27,
+      "faces_consistent_with_quadrupled_area": 0
+    },
+    "source_13_rescaled_field": {
+      "cut_transport_counts": {
+        "blank": 101285,
+        "loop": 61197,
+        "magnet": 101300,
+        "reverse": 101205
+      },
+      "h_from_face_pulse": [
+        0.6666659998,
+        0.6666680002
+      ],
+      "h_from_reversed_face_pulse": [
+        0.6666659993,
+        0.6666680007
+      ],
+      "pickup_gain": [
+        0.999999,
+        1.000001
+      ],
+      "h_over_A_from_electric_loop": [
+        0.199999631,
+        0.200000369
+      ],
+      "h_from_pickup_and_electric_weight": [
+        0.6666037701,
+        0.6667295635
+      ],
+      "field_step_ratio_to_source_10": [
+        1.9999939942,
+        2.0000120058
+      ],
+      "envelope_of_all_27_area_ratios_to_source_10": [
+        3.9956863026,
+        4.0043423805
+      ],
+      "faces_consistent_with_unit_area_ratio": 0,
+      "faces_consistent_with_quadrupled_area": 27
+    },
+    "source_13_changed_pickup": {
+      "cut_transport_counts": {
+        "blank": 101285,
+        "loop": 61197,
+        "magnet": 101300,
+        "reverse": 101205
+      },
+      "h_from_face_pulse": [
+        0.3333319998,
+        0.3333340002
+      ],
+      "h_from_reversed_face_pulse": [
+        0.3333319993,
+        0.3333340007
+      ],
+      "pickup_gain": [
+        1.249999,
+        1.250001
+      ],
+      "h_over_A_from_electric_loop": [
+        0.3999995448,
+        0.4000004552
+      ],
+      "h_from_pickup_and_electric_weight": [
+        0.3333021206,
+        0.3333645461
+      ],
+      "field_step_ratio_to_source_10": [
+        0.9999939969,
+        1.0000060031
+      ],
+      "envelope_of_all_27_area_ratios_to_source_10": [
+        0.9989155817,
+        1.0010855955
+      ],
+      "faces_consistent_with_unit_area_ratio": 27,
+      "faces_consistent_with_quadrupled_area": 0
+    }
+  }
+}
