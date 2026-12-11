@@ -40,6 +40,20 @@
     1557806145,
     1557806851
   ],
+  "beat_gates_owner_forward_peer_delta_thirds_score": [
+    [
+      1557806145,
+      1557806147,
+      0,
+      1
+    ],
+    [
+      1557806851,
+      1557806850,
+      -3,
+      -1
+    ]
+  ],
   "field_energy_coefficient_in_thirds": "1/18",
   "seed": 26021203,
   "standard_copies": 268435456,
@@ -93,6 +107,7 @@
       270813085
     ]
   ],
+  "calibrated_gap_ceiling": 1.50062675,
   "measured_dipole_frequency": [
     0.6870762,
     0.69188762
@@ -121,6 +136,7 @@
     1.24119867,
     1.27115176
   ],
+  "inference_status": "positive finite response",
   "exact_law_inverse_mass": 0.7967343067,
   "exact_law_mass": 1.2551235608,
   "measured_first_line_fraction_lower": 0.97643626,
@@ -134,19 +150,29 @@
       "sign": 1,
       "plus": 3259248,
       "minus": 449844,
+      "signed_velocity": [
+        0.75504875,
+        0.76002797
+      ],
       "signed_velocity_magnitude": [
         0.75504875,
         0.76002797
-      ]
+      ],
+      "work_prediction_comparison": "overlap"
     },
     {
       "sign": -1,
       "plus": 449241,
       "minus": 3264103,
+      "signed_velocity": [
+        -0.76062966,
+        -0.75565227
+      ],
       "signed_velocity_magnitude": [
         0.75565227,
         0.76062966
-      ]
+      ],
+      "work_prediction_comparison": "overlap"
     }
   ],
   "predicted_held_velocity_magnitude": [
@@ -172,7 +198,8 @@
     "inferred_second_difference": [
       -0.09509678,
       -0.09285593
-    ]
+    ],
+    "excludes_nonnegative_second_difference": true
   },
   "controls": {
     "static_twist_over_pi": "1/7",
@@ -233,6 +260,7 @@
         658023669
       ]
     ],
+    "calibrated_gap_ceiling": 1.25033017,
     "measured_dipole_frequency": [
       0.42296838,
       0.42517302
@@ -261,6 +289,7 @@
       1.11463058,
       1.15040703
     ],
+    "inference_status": "positive finite response",
     "exact_law_inverse_mass": 0.881705766,
     "exact_law_mass": 1.134165204,
     "measured_first_line_fraction_lower": 0.96890106,
@@ -274,19 +303,29 @@
         "sign": 1,
         "plus": 8930620,
         "minus": 783281,
+        "signed_velocity": [
+          0.83709594,
+          0.84031403
+        ],
         "signed_velocity_magnitude": [
           0.83709594,
           0.84031403
-        ]
+        ],
+        "work_prediction_comparison": "overlap"
       },
       {
         "sign": -1,
         "plus": 782330,
         "minus": 8927307,
+        "signed_velocity": [
+          -0.84043942,
+          -0.83722067
+        ],
         "signed_velocity_magnitude": [
           0.83722067,
           0.84043942
-        ]
+        ],
+        "work_prediction_comparison": "overlap"
       }
     ],
     "predicted_held_velocity_magnitude": [
@@ -312,7 +351,8 @@
       "inferred_second_difference": [
         -0.10589517,
         -0.10260193
-      ]
+      ],
+      "excludes_nonnegative_second_difference": true
     },
     "controls": {
       "static_twist_over_pi": "1/7",
@@ -374,6 +414,7 @@
         251351680
       ]
     ],
+    "calibrated_gap_ceiling": 1.25034124,
     "measured_dipole_frequency": [
       0.42237297,
       0.42583817
@@ -402,6 +443,7 @@
       1.11328306,
       1.15191607
     ],
+    "inference_status": "positive finite response",
     "exact_law_inverse_mass": 0.881705766,
     "exact_law_mass": 1.134165204,
     "measured_first_line_fraction_lower": 0.96646196,
@@ -415,19 +457,29 @@
         "sign": 1,
         "plus": 3412775,
         "minus": 298494,
+        "signed_velocity": [
+          0.83672409,
+          0.84154306
+        ],
         "signed_velocity_magnitude": [
           0.83672409,
           0.84154306
-        ]
+        ],
+        "work_prediction_comparison": "overlap"
       },
       {
         "sign": -1,
         "plus": 299443,
         "minus": 3413620,
+        "signed_velocity": [
+          -0.84110896,
+          -0.83629131
+        ],
         "signed_velocity_magnitude": [
           0.83629131,
           0.84110896
-        ]
+        ],
+        "work_prediction_comparison": "overlap"
       }
     ],
     "predicted_held_velocity_magnitude": [
@@ -453,7 +505,8 @@
       "inferred_second_difference": [
         -0.10602334,
         -0.10246752
-      ]
+      ],
+      "excludes_nonnegative_second_difference": true
     },
     "controls": {
       "static_twist_over_pi": "1/7",

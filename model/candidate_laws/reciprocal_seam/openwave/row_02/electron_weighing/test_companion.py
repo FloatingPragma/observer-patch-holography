@@ -217,3 +217,94 @@ def test_counterfeit_held_field_signs_are_rejected():
     wrong = [original[0], dict(original[1], y=[original[1]["y"][1],original[1]["y"][0],0])]
     with pytest.raises(ValueError):
         companion.field_band(wrong,source["confidence"]["signed_total_error_upper"])
+
+
+def test_recoil_phase_plates_and_dressed_port_counts_on_both_partners():
+    record = read("companion.json")
+    recoil = record["recoil"]
+    tickets = recoil["probability_ticket_denominator"]
+    # Rebuild the charged winding words out to 42 steps in either direction
+    # directly from the signed field increment at each physical contact.
+    radius = 42
+    potential = np.zeros(2*radius+1)
+    for sign in (-1,1):
+        field = [0]*10
+        for distance in range(radius):
+            n = sign*distance
+            r = (n if sign == 1 else n-1)%10
+            field[r] += 3*sign
+            potential[radius+n+sign] = sum(v*v for v in field)/36
+    h = np.diag(potential)-.5*(np.eye(2*radius+1,k=1)+np.eye(2*radius+1,k=-1))
+    vals, vecs = eigh(h)
+    g = vecs[:,0]
+    for tag in ("charged","neutral"):
+        if tag == "charged":
+            index = np.arange(-radius,radius+1)
+            ground = g
+            bonds = [(j,j+1) for j in range(len(g)-1)]
+        else:
+            index = np.arange(10)
+            ground = np.ones(10)/sqrt(10)
+            bonds = [(j,(j+1)%10) for j in range(10)]
+        for row in recoil["counters"][tag]:
+            k = row["signed_bin"]
+            q = 2*pi*k/10
+            kicked = np.exp(1j*q*(index%10))*ground
+            np.testing.assert_allclose(kicked,np.exp(1j*q*index)*ground,atol=2e-15)
+            law = np.zeros((10,2))
+            current = np.zeros((len(index),len(index)),dtype=complex)
+            for a,b in bonds:
+                j = index[a]%10
+                current[a,b],current[b,a] = -0.5j,0.5j
+                pop = abs(kicked[a])**2 + abs(kicked[b])**2
+                cross = 2*(kicked[a].conjugate()*kicked[b]).imag
+                law[j] += np.array([pop+cross,pop-cross])/4
+            assert np.isclose(law.sum(),1)
+            assert np.isclose(law[::2].sum(),.5) and np.isclose(law[1::2].sum(),.5)
+            exact = np.vdot(kicked,current @ kicked).real
+            coherence = 1 if tag == "neutral" else g[:-1]@g[1:]
+            assert abs(exact - sin(q)*coherence) < 1e-13
+            assert abs(exact - sum(law[:,0]-law[:,1])) < 1e-13
+            np.testing.assert_allclose(companion.bond_tickets(tag,index,ground,k).reshape(10,2)/tickets,
+                                       law,atol=1.1e-11,rtol=0)
+            if tag == "neutral":
+                # On a cycle this is a stationary mode with nonzero oriented
+                # current. The derivative of the wrapped site label is zero.
+                neutral_h = np.eye(10)-(np.roll(np.eye(10),1,0)+np.roll(np.eye(10),-1,0))/2
+                np.testing.assert_allclose(neutral_h @ kicked,(1-cos(q))*kicked,atol=2e-15)
+                x = np.diag(index)
+                assert abs(np.vdot(kicked,1j*(neutral_h@x-x@neutral_h) @ kicked)) < 1e-14
+                changed = np.exp(1j*pi*index)*kicked
+                assert abs(np.vdot(changed,current@changed)+exact) < 1e-13
+            else:
+                x = np.diag(index)
+                np.testing.assert_allclose(current,1j*(h@x-x@h),atol=1e-14)
+                # A position or sharp-field read before the bond comparison
+                # removes every charged winding coherence and the signed current.
+                assert np.sum(abs(kicked)**2*current.diagonal()) == 0
+
+
+def test_recoil_confidence_uses_signed_all_bond_scores_and_held_kicks():
+    recoil = read("companion.json")["recoil"]
+    n = recoil["copies_per_setting"]
+    error = sqrt(2*log(2*8/.01)/n)+1e-8
+    for tag in ("charged","neutral"):
+        rows = recoil["counters"][tag]
+        assert [r["signed_bin"] for r in rows] == [1,-1,2,-2]
+        means = {}
+        for r in rows:
+            counts = np.asarray(r["bond_plus_minus"])
+            assert counts.shape == (10,2) and (counts >= 0).all() and counts.sum() == n
+            s = (counts[:,0].sum()-counts[:,1].sum())/n
+            np.testing.assert_allclose(r["signed_current"],[s-error,s+error],rtol=0,atol=1.1e-7)
+            means[r["signed_bin"]] = s
+        for k in (1,2):
+            signed = (means[k]-means[-k])/2
+            np.testing.assert_allclose(recoil["antisymmetric_current"][tag][str(k)],
+                                       [signed-error,signed+error],rtol=0,atol=1.1e-7)
+        forecast = (sin(2*pi/5)/sin(pi/5))*np.array(recoil["antisymmetric_current"][tag]["1"])
+        np.testing.assert_allclose(recoil["held_speed_magnitude_forecasts"][tag],forecast,rtol=0,atol=1.1e-7)
+    a,b = recoil["antisymmetric_current"]["charged"]["1"]
+    c,d = recoil["antisymmetric_current"]["neutral"]["1"]
+    np.testing.assert_allclose(recoil["charged_over_neutral"],[a/d,b/c],rtol=0,atol=1.1e-7)
+    np.testing.assert_allclose(recoil["neutral_over_charged"],[c/b,d/a],rtol=0,atol=1.1e-7)

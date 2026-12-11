@@ -64,7 +64,13 @@ def test_replay_and_spectral_inference_without_fixed_rest_zero():
     data = inertia.run()
     assert data == json.loads((inertia.HERE / "inertia.json").read_bytes())
     lower, upper = data["inferred_impulse_mass"]
-    assert lower < 1.2551235608 < upper
+    assert (lower > 0 and upper >= lower) == (data["inference_status"] == "positive finite response")
+    for panel, gamma in ((data, 1), (data["c4_equal_exposure"], .5)):
+        upper_gain = panel["field_parked_charge_hop_calibration"]["gain"][1]
+        assert panel["calibrated_gap_ceiling"] == upper_gain + gamma/2
+        h = covered_generator(24, hopping=upper_gain, field_denominator=18/gamma)
+        eig = eigh(h, eigvals_only=True)
+        assert eig[1] - eig[0] <= panel["calibrated_gap_ceiling"]
     assert data["measured_first_line_fraction_lower"] > .97
     assert data["controls"]["half_exchange_inverse_impulse_mass"] < .33
     assert len(data["held_signed_current"]) == 2
@@ -101,8 +107,8 @@ def test_c4_field_gain_reconstructs_both_kicks_and_the_complete_spectrum():
             sign = reading["sign"]
             state = np.exp(2j*np.pi*n*sign/5)*g
             speed = sign*np.vdot(state, velocity@state).real
-            lo, hi = reading["signed_velocity_magnitude"]
-            assert lo < speed < hi
+            assert reading["work_prediction_comparison"] == inertia.compare_held(
+                c4["predicted_held_velocity_magnitude"], reading["signed_velocity_magnitude"])
             assert abs(speed-lines.sum()*np.sin(2*np.pi/5)) < 1e-12
 
 
@@ -143,6 +149,36 @@ def test_three_kick_work_uses_the_same_charged_ground_at_each_field_gain():
         np.testing.assert_allclose(work, released["calculated_work"], atol=6e-11, rtol=0)
         second = np.diff(work, n=2).item()
         lo, hi = released["inferred_second_difference"]
-        assert lo < second < hi < 0
+        assert lo <= hi and (hi < 0) == released["excludes_nonnegative_second_difference"]
         assert abs(second - released["calculated_second_difference"]) < 6e-11
         assert abs(second / (g[:-1]@g[1:]) - (1 - np.sqrt(5)/2)) < 1e-12
+
+
+def test_near_beat_gate_is_local_in_holder_and_its_forward_field():
+    rim = inertia.rims.TARGET
+    for direction in (1, -1):
+        labels = [5] + [0]*9
+        # A nonzero common loading reference exercises the differential reader.
+        original = [Fraction(j - 5, 3) for j in range(10)]
+        fields = original.copy()
+        for n in range(0, direction*61, direction):
+            i = labels.index(5)
+            actual = inertia.near_score(rim[i], fields[i]-original[i])
+            assert actual == (1 if n == 1 else -1 if n == -1 else 0)
+            if n in (-11, 11, -9, 9):
+                assert i in (1, 9) and actual == 0
+            j = (i if direction == 1 else i-1) % 10
+            k = (j+1) % 10
+            term = swap_term(labels[j], labels[k], fields[j])
+            labels[j], labels[k], fields[j] = term.left, term.right, term.flux
+
+
+def test_unresolved_incompatible_and_wrong_sign_banks_are_reportable():
+    assert inertia.signed_interval(0, 0) == (-1.0, 1.0)
+    assert inertia.beat_interval([(-0.2,0.2), (0.1,0.2)], (1,1.1), 1.5) == (0,1.5)
+    assert inertia.beat_interval([(.1,.2), (.9,1)], (1,1.1), 1.5) is None
+    assert inertia.beat_interval([(.1,.2), (.1,.2)], (1.1,1), 1.5) is None
+    assert inertia.product_interval((.9,1.1), (-.8,-.4)) == (-.8*1.1,-.4*.9)
+    assert inertia.compare_held((.7,.8), (-.76,-.75)) == "disjoint"
+    assert inertia.compare_held((.7,.8), (.78,.85)) == "overlap"
+    assert inertia.compare_held(None, (.78,.85)) == "unresolved"

@@ -207,6 +207,81 @@ def measurement(source, gain):
                 held_signed_mean_forecasts=held, charged_minus_neutral=calibrated(residual, clock))
 
 
+RECOIL_SHOTS = 2**24
+RECOIL_TICKETS = 10**12
+RECOIL_SEED = 490216
+
+
+def bond_tickets(tag, n, ground, signed_bin):
+    """Joint address and sign when a fair choice activates one of two matchings."""
+    sites = n % 10
+    state = ground * np.exp(2j*np.pi*signed_bin*sites/10)
+    if tag == "neutral":
+        left, right, starts = state, np.roll(state, -1), sites
+    else:
+        # Keep the physical crossing between r=9 and r=0 on the next winding.
+        left, right = np.r_[0., state], np.r_[state, 0.]
+        starts = np.arange(n[0]-1, n[-1]+1) % 10
+    joint = []
+    for r in range(10):
+        a, b = left[starts==r], right[starts==r]
+        # An imaginary dressed-bond bra makes the forward plane wave positive.
+        # Each squared amplitude has 1/2 for the matching and 1/2 for the bra.
+        joint.extend(float(np.vdot(a-1j*sign*b, a-1j*sign*b).real)/4 for sign in (1, -1))
+    tickets = np.rint(np.array(joint)*RECOIL_TICKETS).astype(np.int64)
+    tickets[tickets.argmax()] += RECOIL_TICKETS-int(tickets.sum())
+    assert min(tickets) >= 0
+    return tickets
+
+
+def recoil_comparison():
+    from . import inertia
+
+    n, energies, g, odd = inertia.modes(field_gain=.5)
+    inertia.certify_modes(n, energies, g, odd, F(1,2))
+    sources = {"charged": (n, g), "neutral": (np.arange(10), np.ones(10)/sqrt(10))}
+    streams = iter(np.random.SeedSequence(RECOIL_SEED).spawn(8))
+    # Eight independently measured signs, with score -1 or +1. This bound
+    # covers the rounded port tickets and the certified ground-vector error.
+    error = sqrt(2*log(2*8/.01)/RECOIL_SHOTS) + 1e-8
+    counts, speed, forecasts = {}, {}, {}
+    for tag, (positions, ground) in sources.items():
+        counts[tag] = []
+        speed[tag] = {}
+        for k in (1, 2):
+            signed_means = []
+            for sign in (1, -1):
+                tickets = bond_tickets(tag, positions, ground, sign*k)
+                rng = np.random.Generator(np.random.PCG64(next(streams)))
+                pairs = rng.multinomial(RECOIL_SHOTS, tickets/RECOIL_TICKETS).reshape(10, 2)
+                mean = int(pairs[:,0].sum()-pairs[:,1].sum())/RECOIL_SHOTS
+                signed_means.append(sign*mean)
+                counts[tag].append(dict(signed_bin=sign*k, bond_plus_minus=pairs.tolist(),
+                                        signed_current=parking.endpoints(mean-error, mean+error)))
+            response = sum(signed_means)/2
+            speed[tag][str(k)] = parking.endpoints(response-error, response+error)
+        ratio = sin(2*np.pi/5)/sin(np.pi/5)
+        forecasts[tag] = parking.endpoints(*(v*ratio for v in speed[tag]["1"]))
+    c, u = speed["charged"]["1"], speed["neutral"]["1"]
+    assert c[0] > 0 and u[0] > 0
+    return dict(c4_field_energy_coefficient_in_thirds="1/36", joint_coverage_lower=.99,
+                source="Independent simulated copies conditioned on each partner's ground preparation",
+                charged_preparation="Ideal lowest-line filter on same c4 winding release",
+                neutral_preparation="Nine uniform-launch rotations on the ten-site cycle",
+                plates="Multiply occupied load-one target site r by exp(2 pi i k r/10); outside held",
+                gain_premise="Same dressed exchange gain on both target releases and bond meters",
+                source_seed=RECOIL_SEED, sampling="PCG64 SeedSequence.spawn(8), charged then neutral, k=1,-1,2,-2",
+                copies_per_setting=RECOIL_SHOTS, probability_ticket_denominator=RECOIL_TICKETS,
+                signed_means=8, per_mean_total_error_upper=parking.endpoints(0.,error)[1],
+                signed_numeric_allowance=1e-8, bin_one_training=True, held_bin=2,
+                bond_orientation="Row r compares target_ring[r] to target_ring[(r+1) mod 10]",
+                counters=counts, antisymmetric_current=speed, held_speed_magnitude_forecasts=forecasts,
+                charged_over_neutral=parking.endpoints(c[0]/u[1], c[1]/u[0]),
+                neutral_over_charged=parking.endpoints(u[0]/c[1], u[1]/c[0]),
+                calculated_charged_over_neutral=round(float(g[:-1]@g[1:]),10),
+                calculated_neutral_over_charged=round(1/float(g[:-1]@g[1:]),10))
+
+
 def run(collider=None):
     raw = json.loads((HERE / "native.json").read_bytes())
     park = json.loads((HERE / "parking.json").read_bytes())
@@ -231,7 +306,8 @@ def run(collider=None):
                 sites=raw["sites"], edges=raw["edges"],
                 birth_owners=raw["birth"]["owners"], birth_rank=raw["birth"]["service_rank"],
                 neutral_exact_raw_line=2*gain, alternate_phase_line=2*gain+2,
-                alternating_control=neutral_row(F(1), gain, True), observed=measurement(park, gain))
+                alternating_control=neutral_row(F(1), gain, True), observed=measurement(park, gain),
+                recoil=recoil_comparison())
 
 
 if __name__ == "__main__":

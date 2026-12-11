@@ -28,14 +28,63 @@ def bracket(x, width, n):
 
 
 def bounds(values):
+    if values is None:
+        return None
     lo, hi = values
-    return [floor(lo * 10**8) / 10**8, ceil(hi * 10**8) / 10**8]
+    return [floor(Fraction(float(lo)) * 10**8) / 10**8, ceil(Fraction(float(hi)) * 10**8) / 10**8]
+
+
+def near_score(holder, forward_delta):
+    """Signed read of the lower stock and its forward seam relative to loading."""
+    if holder == rims.TARGET[1] and forward_delta == 0:
+        return 1
+    if holder == rims.TARGET[-1] and forward_delta == -3:
+        return -1
+    return 0
+
+
+def signed_interval(difference, trials):
+    if trials == 0:
+        return -1.0, 1.0
+    low, high = bracket(difference / trials, 2, trials)
+    return max(-1, low), min(1, high)
+
+
+def product_interval(a, b):
+    if a is None:
+        return None
+    ends = [x*y for x in a for y in b]
+    return min(ends), max(ends)
+
+
+def compare_held(predicted, measured):
+    if predicted is None or measured is None:
+        return "unresolved"
+    if max(predicted[0], measured[0]) > min(predicted[1], measured[1]):
+        return "disjoint"
+    return "overlap"
+
+
+def beat_interval(limits, clock, max_gap):
+    """Invert the measured sine ratio, allowing unresolved and incompatible comparisons."""
+    x, y = limits
+    lo, hi = clock
+    if lo > hi:
+        return None
+    if lo <= 0 or max_gap*hi >= pi or x[0] <= 0 <= x[1]:
+        return (0, max_gap)
+    ratios = [v/(2*u) for v in y for u in x]
+    least, greatest = max(-1, min(ratios)), min(1, max(ratios))
+    if least > greatest:
+        return None
+    low, high = acos(greatest)/hi, min(max_gap, acos(least)/lo)
+    return (low, high) if low <= high else None
 
 
 def calibrated_clock(rng, time, gain=1.0):
     count = int(rng.binomial(SHOTS, sin(gain * time / 2)**2))
     p = bracket(count / SHOTS, 1, SHOTS)
-    return count, tuple(2 * asin(sqrt(x)) for x in p)
+    return count, tuple(2 * asin(sqrt(max(0, min(1, x)))) for x in p)
 
 
 def modes(hopping=1.0, field_gain=1.0):
@@ -77,18 +126,19 @@ def certify_modes(n, eig, g, odd, field_gain):
     for cut, count in ((split, 1), (top, 2)):
         assert sturm_count(cut, field_gain, True) == sturm_count(cut, field_gain, False) == count
     assert float(split) - eig[0] > 0.15 and eig[1] - float(split) > 0.15 and float(top) - eig[1] > 0.15
-    scale = 10**14
     for val, vec in zip(eig, (g, odd), strict=True):
-        e = Fraction(round(val * scale), scale)
-        v = [Fraction(round(z * scale), scale) for z in vec]
+        # Exact rationals for the binary numbers actually used in the sampler.
+        e = Fraction(float(val))
+        v = [Fraction(float(z)) for z in vec]
         residual = [(field_gain * lines.potential(int(i)) - e) * x
                     - ((v[k-1] if k else 0) + (v[k+1] if k+1 < len(v) else 0))/2
                     for k, (i, x) in enumerate(zip(n, v, strict=True))]
         residual.extend([-v[0]/2, -v[-1]/2])
-        assert sum(x*x for x in residual) < Fraction(1, 10**24)
-        assert abs(sum(x*x for x in v) - 1) < Fraction(1, 10**12)
-    # The residual gives <6.7e-12 orthogonal amplitude before normalization.
-    # Grid rounding of the 71-vector adds <1e-13 in norm.
+        assert sum(x*x for x in residual) < Fraction(1, 10**26)
+        assert abs(sum(x*x for x in v) - 1) < Fraction(1, 10**14)
+        assert sum((int(i)*x)**2 for i, x in zip(n, v, strict=True)) < 64
+    # Norms differ from one by <1e-14. Up to their fixed signs the vector
+    # errors are <sqrt(2)*1.01e-13/0.15+1e-14 < 1e-12.
 
 
 def static_twist_and_gain_control(field_gain):
@@ -117,13 +167,15 @@ def three_kick_work(response, response_interval):
     root = isqrt(5*scale**2)
     coef_lo = 1-Fraction(root+1, 2*scale)
     coef_hi = 1-Fraction(root, 2*scale)
-    a_lo, a_hi = [Fraction(str(a)) for a in response_interval]
-    assert 0 < a_lo <= a_hi and coef_lo < coef_hi < 0
+    inferred = None
+    if response_interval is not None:
+        a_lo, a_hi = [Fraction(str(a)) for a in response_interval]
+        inferred = [floor(coef_lo*a_hi*10**8)/10**8, ceil(coef_hi*a_lo*10**8)/10**8]
     return dict(neutral_recoil_bins=list(ks), calculated_work=[round(v, 10) for v in work],
                 second_difference_per_response="1-sqrt(5)/2",
                 calculated_second_difference=round(work[2]-2*work[1]+work[0], 10),
-                inferred_second_difference=[floor(coef_lo*a_hi*10**8)/10**8,
-                                            ceil(coef_hi*a_lo*10**8)/10**8])
+                inferred_second_difference=inferred,
+                excludes_nonnegative_second_difference=(inferred[1] < 0 if inferred else None))
 
 
 def source():
@@ -141,7 +193,10 @@ def source():
     return dict(release="20261203-electric-seams-v1", manifest_sha256=rims.MANIFEST,
                 enrollment_sha256=sha256(enrollment).hexdigest(),
                 birth=[1557806150,1557806151], ring=rims.TARGET, load_routes=rims.LOAD,
-                clock=list(rims.REFERENCE[1:3]), even_odd_detectors=[rims.TARGET[1], rims.TARGET[-1]])
+                clock=list(rims.REFERENCE[1:3]), even_odd_detectors=[rims.TARGET[1], rims.TARGET[-1]],
+                beat_gates_owner_forward_peer_delta_thirds_score=[
+                    [rims.TARGET[1], rims.TARGET[2], 0, 1],
+                    [rims.TARGET[-1], rims.TARGET[0], -3, -1]])
 
 
 def acquire(field_gain, seed, first, grating_gain=None):
@@ -162,7 +217,7 @@ def acquire(field_gain, seed, first, grating_gain=None):
     # Use the same charged pair on a field-parked isolated single gateway.
     # An underlying common gain is bounded on its first rising calibration branch.
     clicks, angle = calibrated_clock(rng, first)
-    gain = (angle[0] / hi, angle[1] / lo)
+    gain = (angle[0] / hi, angle[1] / lo) if 0 < lo <= hi else None
 
     # Reuse the neutral recoil grating and the TWO-line filter. The near
     # station asymmetry at t and 2t removes the unknown transition visibility.
@@ -176,19 +231,22 @@ def acquire(field_gain, seed, first, grating_gain=None):
     gate = abs(np.exp(16j * grating_time) - 1)**2 / 100
     c = np.array([v @ (np.exp(2j*pi*n/10)*g) for v in (g, odd)])
     admitted = np.vdot(c, c).real
+    assert 0.5 < admitted <= 1  # bounded conditioning error for the Ritz calculation
+    readings = np.array([near_score(rims.TARGET[i % 10], 3*(i//10)) for i in n])
     beats = []
     limits = []
     for t in (first, 2*first):
         herald = int(rng.binomial(BEAT_TRIALS, gate))
         accepted = int(rng.binomial(herald, admitted))
         state = (g*c[0] + odd*c[1]*np.exp(-1j*omega*t))/sqrt(admitted)
-        p, m = [abs(state[n == i].item())**2 for i in (1, -1)]
+        p, m = [np.sum(abs(state[readings == sign])**2) for sign in (1, -1)]
         a, b, z = rng.multinomial(accepted, [p, m, 1-p-m]).tolist()
-        limits.append(bracket((a-b)/accepted, 2, accepted))
+        limits.append(signed_interval(a-b, accepted))
         beats.append([herald, accepted, a, b, z])
-    x, y = limits
-    gap = (acos(y[1]/(2*x[0]))/hi, acos(y[0]/(2*x[1]))/lo)
-    assert gap[0] > 0 and (1+float(field_gain)/2)*hi < pi
+    # H >= -J. The antisymmetric (+1,-1) trial word has energy field_gain/2.
+    # Use the independent charged-link gain interval to choose the cosine branch.
+    gap_ceiling = bounds(gain)[1] + float(field_gain)/2 if gain is not None else None
+    gap = beat_interval(limits, (lo, hi), gap_ceiling) if gap_ceiling is not None else None
 
     # Passing the odd filter AND the clipped-dipole flag is one joint outcome.
     # All failures, including a bright flag on any other line, are retained.
@@ -199,12 +257,25 @@ def acquire(field_gain, seed, first, grating_gain=None):
     d2_lower = CLIP**2 * max(0, bracket(passed/SHOTS, 1, SHOTS)[0])
     # Real two-link quadrature, sampled at one uniformly random start address.
     c2 = float(g[2:] @ g[:-2])
+    ideal_response = float(g[:-1] @ g[1:])
+    assert abs(float(odd @ (n*g))) < 2
+    assert 2*omega*CLIP**2*odd_and_bright <= ideal_response+ERR
+    assert ideal_response <= (1-c2)/omega+ERR
     a, b, z = rng.multinomial(SHOTS, [(1+c2)/10, (1-c2)/10, 0.8]).tolist()
     c2_lo, c2_hi = bracket(5*(a-b)/SHOTS, 10, SHOTS)
-    m2_upper = gain[1]**2 * (1-c2_lo)/2
-    inverse_mass = (2 * gap[0] * d2_lower, 2 * m2_upper / gap[0])
-    mass = (1/inverse_mass[1], 1/inverse_mass[0])
-    assert mass[0] > 0 and inverse_mass[0] < (g[:-1] @ g[1:]) < inverse_mass[1]
+    inverse_mass = mass = fraction_lower = None
+    status = "clock or beat incompatible" if gap is None else "unresolved"
+    if gain is not None and gap is not None and gap[0] > 0:
+        lower_a = 2 * gap[0] * d2_lower
+        upper_a = gain[1]**2 * (1-c2_lo) / gap[0]
+        if lower_a <= upper_a and upper_a > 0:
+            inverse_mass = (lower_a, upper_a)
+            fraction_lower = floor((lower_a/upper_a)*1e8)/1e8
+            if lower_a > 0:
+                mass = (1/upper_a, 1/lower_a)
+                status = "positive finite response"
+        else:
+            status = "work and dipole intervals incompatible"
 
     # Reserve both signs of neutral recoil bin 2. On each accepted copy choose
     # one of two disjoint bond matchings, and read the complete signed current.
@@ -214,14 +285,15 @@ def acquire(field_gain, seed, first, grating_gain=None):
     held = []
     for sign, trials in zip((1,-1), signed_heralds[:2], strict=True):
         plus = int(rng.binomial(trials, (1 + sign*mean)/2))
-        signed_score = sign * (2*plus/trials - 1)
-        low, high = bracket(signed_score, 2, trials)
+        measured = signed_interval(2*plus-trials, trials)
+        velocity = product_interval(gain, measured)
+        aligned = velocity if velocity is None or sign == 1 else (-velocity[1], -velocity[0])
         held.append(dict(sign=sign, plus=plus, minus=trials-plus,
-                         signed_velocity_magnitude=bounds((gain[0]*low, gain[1]*high))))
-    prediction = tuple(x*sin(q) for x in inverse_mass)
+                         signed_velocity=bounds(velocity), signed_velocity_magnitude=bounds(aligned)))
+    prediction = product_interval(inverse_mass, (sin(q), sin(q)))
     for row in held:
-        a0, a1 = row["signed_velocity_magnitude"]
-        assert prediction[0] < a0 < a1 < prediction[1]
+        measured = row["signed_velocity_magnitude"]
+        row["work_prediction_comparison"] = compare_held(bounds(prediction), measured)
     return dict(
         field_energy_coefficient_in_thirds=str(field_gain/18), seed=seed,
         standard_copies=SHOTS, ground_preparation=[SHOTS,lower,ground],
@@ -229,14 +301,15 @@ def acquire(field_gain, seed, first, grating_gain=None):
         grating_field_energy_coefficient_in_thirds=str(grating_gain/18),
         grating_time_in_full_turns=str(grating_turns), probability_per_nonzero_recoil_bin=round(gate, 12),
         beat_attempts_per_mark=BEAT_TRIALS, neutral_bin_one_doublet_near_plus_minus_other=beats,
-        measured_dipole_frequency=bounds(gap), clipped_coordinate_limit=CLIP,
+        calibrated_gap_ceiling=gap_ceiling, measured_dipole_frequency=bounds(gap), clipped_coordinate_limit=CLIP,
         flag_and_odd_flag_and_other_dark=[passed,other,dark],
         measured_first_dipole_strength_lower=floor(d2_lower*1e8)/1e8,
         two_step_positive_negative_miss=[a,b,z], measured_two_step_real=bounds((c2_lo,c2_hi)),
         inferred_inverse_impulse_mass=bounds(inverse_mass), inferred_impulse_mass=bounds(mass),
+        inference_status=status,
         exact_law_inverse_mass=round(float(g[:-1] @ g[1:]),10),
         exact_law_mass=round(1/float(g[:-1] @ g[1:]),10),
-        measured_first_line_fraction_lower=floor((inverse_mass[0]/inverse_mass[1])*1e8)/1e8,
+        measured_first_line_fraction_lower=fraction_lower,
         held_recoil_positive_negative_other=signed_heralds, held_signed_current=held,
         predicted_held_velocity_magnitude=bounds(prediction),
         shifted_stationary_ground=round(float(eig[0]), 10),

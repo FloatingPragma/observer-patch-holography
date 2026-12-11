@@ -36,6 +36,23 @@ The count model assigns failure probability 0.008 to the 72 signed comparisons c
 
 The energy reference for each partner is the same partner in the reserve. Its intrinsic rest energy can take any value in this comparison. Both partners incur the same two load-contact costs of 8 inside the target, so their difference cancels that contribution. Adding a constant energy per weak constituent multiplies all arms by the same phase. The measured excess distinguishes their stationary insertions in this ring. A physical electron rest energy also requires a mapping from these confined modes, the clock and the energy scale to laboratory observables. [Energy-origin control](NATIVE.md)
 
+## Current after equal phase kicks
+
+The ten target owners can also compare the partners without an energy or length conversion. They prepare the neutral upper in its uniform mode and select the charged lower with the supplied lowest-line filter on the c4 winding release. Its partner stays parked outside the target on each copy. An added bank of local phase plates multiplies the target's occupied load-one stock at site \(r\) by \(\exp(iqr)\), with \(q=2\pi k/10\). Each plate fixes vacancy and acts identically on the upper and lower. The plates preserve the stock and electric words. On a charged word \(n=10w+r\), integer \(k\) gives \(\exp(iqr)=\exp(iqn)\) even across the closing bond. The common phases, their orientation and their transfer to both stocks are apparatus settings. The native birth replay authenticates the substrates. [Phase protocol and counters](companion.py) · [Charged ground preparation](INERTIA.md)
+
+Immediately after the plates, a fair choice activates one of the two matchings of disjoint target bonds. The occupied bond records its address and its signed imaginary exchange quadrature. Its two outcomes coherently compare the full alternatives related by a dressed swap, including the electric write on a charged hop. A sharp field read before this comparison destroys that coherence. If \(a,b\) are amplitudes on an oriented pair, the joint address and sign probabilities contributed by that pair are \(|a\mp ib|^2/4\). The divisor includes the random matching. The receivers sum over the orthogonal electric words for each bond. Every admitted single gives exactly one signed reading. Both species use the same matching, sign and hopping gain \(J\). [Independent full-bond projectors](test_companion.py)
+
+The mean multiplied by \(J\) is the oriented current. For the charged ground with real amplitudes \(g_n\) it is \(J\sin(q)\sum_n g_ng_{n+1}\). For the uniform neutral input it is \(J\sin(q)\). The neutral mode has a constant site distribution after the kick and carries circulation around the ring. Its finite signed bond current is the quantity compared here. Alternating the neutral launch phases reverses that current at the same kick and preserves all ten initial site probabilities. [Current and phase controls](test_companion.py)
+
+For each partner the owners take half the difference between the currents at kicks \(+1\) and \(-1\). With 16,777,216 fresh simulated copies per setting, the **charged-to-neutral current ratio is 0.8784086–0.8844106**. Its reciprocal, **1.1306965–1.1384223**, measures the neutral-to-charged current ratio directly. The calculated values are 0.8817057660 and 1.1341652040. The hop and action units cancel under the common-gain premise. The reciprocal is also the numerical impulse mass of this charged ground in hopping units. The finite neutral comparison alone determines neither a continuous neutral response at zero momentum nor either partner's rest mass. [Signed address counts](companion.json)
+
+| Partner | Predicted magnitude at the held kick pair ±2 | Measured antisymmetric magnitude |
+| --- | ---: | ---: |
+| Charged lower | [0.8370376, 0.8400728] | [0.8375224, 0.8393981] |
+| Neutral upper | [0.9498673, 0.9529023] | [0.9501547, 0.9520304] |
+
+The forecasts multiply the measured bin-one magnitudes by \(\sin(2\pi/5)/\sin(\pi/5)\). They use no held counts. Eight independent sign settings share a two-sided Hoeffding budget of 0.01 for this recoil comparison. The error allowance includes the rounded multinomial laws and the charged ground certificate. Every simulated trial begins on an admitted ground copy. The separate 99% stationary-line panel has its own counters and confidence budget. [Detector laws and sampling seed](companion.json) · [Independent count reduction](test_companion.py)
+
 Run from the repository root with the pinned Collider checkout.
 
 ```sh
