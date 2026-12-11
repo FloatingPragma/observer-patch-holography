@@ -82,3 +82,52 @@ theorem tripod_tolerance {I : Type*} [Fintype I] (a b c : I → ℝ) (e : ℝ)
   linarith [ranges a b c]
 
 end TripodRanges
+
+namespace ExteriorCapacity
+
+open scoped BigOperators
+
+/-- The ordinary probability of an interior history is its number of exterior
+completions divided by their total. Every normalized first variation of its
+entropy plus mean log completion count then vanishes. -/
+theorem stationary {I : Type*} [Fintype I] (v d : I → ℝ) (Z : ℝ)
+    (hd : ∀ i, 0 < d i) (hZ : 0 < Z) (hv : ∑ i, v i = 0) :
+    ∑ i, v i * (-Real.log (d i / Z) + Real.log (d i)) = 0 := by
+  simp_rw [fun i => Real.log_div (hd i).ne' hZ.ne']
+  simp [← Finset.sum_mul, hv]
+
+/-- Finite displacements lose precisely the relative entropy of the new
+interior readings with respect to the measured ordinary distribution. -/
+theorem displacement {I : Type*} [Fintype I] (p d : I → ℝ) (Z : ℝ)
+    (hd : ∀ i, 0 < d i) (hZ : 0 < Z) (hm : ∑ i, p i = 1) :
+    ∑ i, (-p i * Real.log (p i) + p i * Real.log (d i) +
+      p i * Real.log (p i / (d i / Z))) = Real.log Z := by
+  calc
+    _ = ∑ i, p i * Real.log Z := by
+      apply Finset.sum_congr rfl
+      intro i _
+      by_cases hp : p i = 0
+      · simp [hp]
+      · rw [Real.log_div hp (div_pos (hd i) hZ).ne', Real.log_div (hd i).ne' hZ.ne']
+        ring
+    _ = _ := by rw [← Finset.sum_mul, hm, one_mul]
+
+/-- Gibbs' inequality includes histories with zero weight in the changed
+preparation. Thus the ordinary reading attains the finite maximum. -/
+theorem divergence_nonneg {I : Type*} [Fintype I] (p q : I → ℝ)
+    (hp : ∀ i, 0 ≤ p i) (hq : ∀ i, 0 < q i)
+    (hpm : ∑ i, p i = 1) (hqm : ∑ i, q i = 1) :
+    0 ≤ ∑ i, p i * Real.log (p i / q i) := by
+  have term (i : I) : p i - q i ≤ p i * Real.log (p i / q i) := by
+    rcases eq_or_lt_of_le (hp i) with hz | hpos
+    · rw [← hz]
+      simpa using (hq i).le
+    · calc
+        p i - q i = p i * (1 - (p i / q i)⁻¹) := by
+          field_simp
+        _ ≤ _ := mul_le_mul_of_nonneg_left
+          (Real.one_sub_inv_le_log_of_pos (div_pos hpos (hq i))) (hp i)
+  have bound := Finset.sum_le_sum (s := Finset.univ) (fun i _ => term i)
+  simpa [Finset.sum_sub_distrib, hpm, hqm] using bound
+
+end ExteriorCapacity

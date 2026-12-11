@@ -15,27 +15,113 @@
     "-2": 66,
     "2": 66
   },
+  "rim_port": [
+    1597173349,
+    1597173357
+  ],
+  "exterior_charge_observer": 1597173349,
+  "ordinary_openings_by_charge_and_first_sign": [
+    {
+      "charge_thirds": -3,
+      "collar_sign": 2,
+      "openings": 66
+    },
+    {
+      "charge_thirds": 0,
+      "collar_sign": -2,
+      "openings": 66
+    }
+  ],
+  "rim_completion_probabilities": {
+    "positive": {
+      "1": "1"
+    },
+    "negative": {
+      "1": "1/2",
+      "2": "1/2"
+    }
+  },
   "calibrated_messages": {
     "first_collar": {
       "interior_histories": 656,
       "joint_histories": 1056,
+      "histories_by_completion_count": {
+        "1": 256,
+        "2": 400
+      },
+      "ordinary_joint_probabilities": {
+        "1/1056": 1056
+      },
+      "reference_is_proportional_to_completions": true,
       "arm_difference_by_log_prime": {
         "2": "-1/2"
       }
     },
+    "rim_charge": {
+      "interior_histories": 656,
+      "joint_histories": 1056,
+      "histories_by_completion_count": {
+        "1": 256,
+        "2": 400
+      },
+      "ordinary_joint_probabilities": {
+        "1/1056": 1056
+      },
+      "reference_is_proportional_to_completions": true,
+      "arm_difference_by_log_prime": {
+        "2": "-1/2"
+      }
+    },
+    "rim_flux": {
+      "interior_histories": 656,
+      "joint_histories": 656,
+      "histories_by_completion_count": {
+        "1": 656
+      },
+      "ordinary_joint_probabilities": {
+        "1/1056": 256,
+        "1/528": 400
+      },
+      "reference_is_proportional_to_completions": false,
+      "arm_difference_by_log_prime": {}
+    },
     "second_collar": {
       "interior_histories": 656,
       "joint_histories": 656,
+      "histories_by_completion_count": {
+        "1": 656
+      },
+      "ordinary_joint_probabilities": {
+        "1/1056": 256,
+        "1/528": 400
+      },
+      "reference_is_proportional_to_completions": false,
       "arm_difference_by_log_prime": {}
     },
     "blank": {
       "interior_histories": 656,
       "joint_histories": 656,
+      "histories_by_completion_count": {
+        "1": 656
+      },
+      "ordinary_joint_probabilities": {
+        "1/1056": 256,
+        "1/528": 400
+      },
+      "reference_is_proportional_to_completions": false,
       "arm_difference_by_log_prime": {}
     },
     "shuffled": {
       "interior_histories": 656,
       "joint_histories": 1312,
+      "histories_by_completion_count": {
+        "2": 656
+      },
+      "ordinary_joint_probabilities": {
+        "1/2112": 512,
+        "1/1056": 800
+      },
+      "reference_is_proportional_to_completions": false,
       "arm_difference_by_log_prime": {}
     }
   }

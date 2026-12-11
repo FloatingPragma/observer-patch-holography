@@ -13,6 +13,7 @@ from ...row_26.four_routes.guards import census, coarse_rule
 from ...row_26.guard_reconstruction import sphere_transfer as sphere
 from ...row_26.guard_reconstruction.work import REFINEMENTS
 from ..modular_shell_response.guards import compensation_tree
+from .boundary_readers import read_ports
 from .native_aperture import depths, initial_field, local_history
 
 HERE = Path(__file__).resolve().parent
@@ -47,6 +48,8 @@ def price(reference, arms):
     home = Counter()
     for (h, b), n in reference.items():
         home[h] += n
+    completions = Counter(h for h, _ in reference)
+    total = sum(home.values())
     coefficients = Counter()
     for (h, b), delta in arms.items():
         if not delta:
@@ -58,6 +61,18 @@ def price(reference, arms):
     return dict(
         interior_histories=len(home),
         joint_histories=len(reference),
+        histories_by_completion_count=dict(
+            sorted(Counter(completions.values()).items())
+        ),
+        ordinary_joint_probabilities={
+            str(mass): n for mass, n in sorted(
+                Counter(Q(k, total) for k in reference.values()).items()
+            )
+        },
+        reference_is_proportional_to_completions=all(
+            Q(weight, total) == Q(completions[h], len(reference))
+            for h, weight in home.items()
+        ),
         arm_difference_by_log_prime={
             str(k): str(v) for k, v in sorted(coefficients.items()) if v
         },
@@ -78,6 +93,10 @@ def evaluate(archive, cut, small, source):
     if any(v in ball for v in schedule[2]) or book["owners"] != owners:
         raise ValueError("The first emitter must be outside the source ball")
     edges = sorted({tuple(sorted((a, b))) for a in ball for b in at(a)})
+    rim = tuple(sorted(schedule[1]))
+    if list(rim) not in small["exterior_electric_ports"]:
+        raise ValueError("The source survey must cross the named rim port")
+    (exterior_slot,) = [k for k, station in enumerate(rim) if station not in ball]
     tree, donors = compensation_tree(
         at, owners, {tuple(sorted((a, b))) for a in owners for b in at(a)}
     )
@@ -85,23 +104,33 @@ def evaluate(archive, cut, small, source):
     inside = [i for i, a in enumerate(owners) if a in ball]
     banks = {
         name: (Counter(), Counter())
-        for name in ("first_collar", "second_collar", "blank", "shuffled")
+        for name in ("first_collar", "rim_charge", "rim_flux", "second_collar", "blank", "shuffled")
     }
     bank = []
     base_sign = Counter()
+    cross_calibration = Counter()
     for coarse in openings:
         for word in product(*(REFINEMENTS[v] for v in coarse)):
             first, second = collars(word, slots)
             base_sign[first] += 1
+            ports = read_ports(word, owners, donors, tree, ball, [rim], schedule)
+            # Both instruments run on the same opening. The initial endpoint
+            # reading is sharp before either birth collar is written.
+            initial_visits = {h[0][0] for h, weight in ports if weight}
+            (visit,) = initial_visits
+            charge, flux = CHARGE_THIRDS[visit[exterior_slot]], visit[2]
+            cross_calibration[charge, first] += 1
             gauss = initial_field(
                 [CHARGE_THIRDS[x] for x in word], owners, donors, tree, ball, edges
             )
             for history, p in local_history(word, slots, inside).items():
-                bank.append(((gauss, history), first, second, marked.get(word, 0), p))
+                bank.append(((gauss, history), first, second, charge, flux, marked.get(word, 0), p))
     n = sum(base_sign.values())
-    for h, first, second, sign, p in bank:
+    for h, first, second, charge, flux, sign, p in bank:
         menus = dict(
             first_collar=[(first, 1)],
+            rim_charge=[(charge, 1)],
+            rim_flux=[(flux, 1)],
             second_collar=[(second, 1)],
             blank=[(0, 1)],
             shuffled=[(b, Q(k, n)) for b, k in base_sign.items()],
@@ -116,10 +145,26 @@ def evaluate(archive, cut, small, source):
         for base, change in banks.values()
     ):
         raise ValueError("Incomplete calibration or concentrated arms")
+    completions = Counter(h for h, _ in banks["rim_charge"][0])
+    by_arm = {"positive": Counter(), "negative": Counter()}
+    for h, _, _, _, _, sign, p in bank:
+        if sign:
+            by_arm["positive" if sign > 0 else "negative"][completions[h]] += p / 4
+    if any(sum(arm.values()) != 1 for arm in by_arm.values()):
+        raise ValueError("Incomplete source arms in the rim comparison")
     return dict(
         first_emitters=schedule[2],
         second_emitters=schedule[4],
         first_ordinary_marginal=dict(sorted(base_sign.items())),
+        rim_port=rim,
+        exterior_charge_observer=rim[exterior_slot],
+        ordinary_openings_by_charge_and_first_sign=[
+            dict(charge_thirds=charge, collar_sign=sign, openings=k)
+            for (charge, sign), k in sorted(cross_calibration.items())
+        ],
+        rim_completion_probabilities={
+            arm: {str(d): str(p) for d, p in sorted(counts.items())} for arm, counts in by_arm.items()
+        },
         calibrated_messages={name: price(*pair) for name, pair in banks.items()},
     )
 
@@ -145,7 +190,7 @@ if __name__ == "__main__":
         if result != (HERE / "outside-bit.json").read_text():
             raise SystemExit("The ordinary code or its held collar messages changed")
         print(
-            "Verified the conditional code-length difference for four collar controls at both cuts."
+            "Verified exterior completions, ordinary weights and controls at both cuts."
         )
     else:
         print(result, end="")
