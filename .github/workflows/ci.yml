@@ -235,6 +235,9 @@ jobs:
           python -B -W error -m "$pkg.medium_open"
           python -B -W error -m "$pkg.medium_source"
           python -B -W error -m "$pkg.terminals"
+          python -B -W error -m "$pkg.orbital"
+          python -B -W error -m "$pkg.signed_fork"
+          python -B -W error -m "$pkg.charge_travel"
           python -B -W error -m "$pkg.weigh" --verify \
             --archive "$RUNNER_TEMP/charged-area-release" --collider .ci/dressed-charge
       - name: Time the charged returns and reproduce both remote field tests

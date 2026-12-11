@@ -6,6 +6,8 @@
 
 ## Which records distinguish the possibilities?
 
+**Charge, turning and exchange.** On [three spokes](ORBITAL.md), two stationary orientations of a single charge keep their energy under controlled turns. The measured gap shifts from 5/12 to 1/4 with the supplier. [Two copies on another junction](SIGNED_FORK.md) exchange with a minus sign when the mobile neutral background is odd. Changing only that background reverses the sign. On a [sixteen-site arm](TRAVEL.md) the far-end recovery score stays below the near-end score at every delay.
+
 **Two independent switches on one reference.** At [twelve mobile sites](MEDIUM.md), adding or removing a lower costs 0.25253719. The outside link alone costs 0.25. Throwing both switches costs 0.50660209. The interaction changes sign with the length. When the central contact between [two prepared arms](MEDIUM_SOURCE.md) reopens, the lowest excitation is invisible to the central charge reader.
 
 **A stationary charge.** The [two-leaf comparison](FORK.md) proves the holding, treats lower modes and compares three simultaneous clocks with the direct contact readings. A [charged-to-neutral probe](FORK_PROBE.md) transfers and recovers the charge on the same mode. The [mobile comparison](MOBILE.md) releases the other stocks too.
@@ -42,6 +44,9 @@ python -B -W error -m "$pkg.medium_bounds"
 python -B -W error -m "$pkg.medium_open"
 python -B -W error -m "$pkg.medium_source"
 python -B -W error -m "$pkg.terminals"
+python -B -W error -m "$pkg.orbital"
+python -B -W error -m "$pkg.signed_fork"
+python -B -W error -m "$pkg.charge_travel"
 python -B -W error -m "$pkg.weigh" --archive "$ARCHIVE" --collider "$COLLIDER" --verify
 python -B -W error -m "$pkg.echo" --verify
 python -B -W error -m "$pkg.path_clock" --verify
