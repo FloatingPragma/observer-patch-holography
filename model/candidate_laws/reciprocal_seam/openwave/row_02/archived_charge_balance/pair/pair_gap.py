@@ -80,6 +80,8 @@ def audit(receipt, field_gain):
         raise ValueError("Incomplete charged-pair word basis.")
     if receipt["ranks"] != [49, 50] or receipt["owners"] != [1557806150, 1557806151, 1557806148]:
         raise ValueError("Wrong addressed source or side contact.")
+    if field_gain not in (0, 1):
+        raise ValueError("The two bookings use full or zero electric gain.")
     h = sp.zeros(size)
     electric = {}
     for row in receipt["words"]:
@@ -97,7 +99,12 @@ def audit(receipt, field_gain):
             swapped = list(w)
             swapped[k:k+2] = w[k:k+2][::-1]
             hop, quiet = service["swap"], service["quiet"]
-            if (service["next"] != swapped or hop["signed_halves"] != 2
+            charges = {0: 0, 4: 0, 5: -3}
+            after_flux = flux[k] + charges[swapped[k]] - charges[w[k]]
+            if (service["next"] != swapped or hop["after"] != swapped[k:k+2] or hop["signed_halves"] != 2
+                    or (sp.Rational(hop["flux_before"]), sp.Rational(hop["flux_after"])) != (flux[k], after_flux)
+                    or (sp.Rational(quiet["flux_before"]), sp.Rational(quiet["flux_after"])) != (flux[k], flux[k])
+                    or any(s[flag] is not None for s in (hop, quiet) for flag in ("collar", "coin"))
                     or quiet["after"] != list(w[k:k+2]) or quiet["signed_halves"] != 2):
                 raise ValueError("Changed native exchange or ordinary service.")
             h[i,i] += 8*int((w[k] == 0) != (w[k+1] == 0)) + sp.Rational(1,2)
@@ -112,10 +119,13 @@ def audit(receipt, field_gain):
         raise ValueError("Independent closed-form detector determinant differs.")
     never_separate = sp.Matrix.vstack(*[p*h**k for k in range(size)]).nullspace()
     birth = sp.zeros(size)
+    if len(receipt["birth"]) != 4:
+        raise ValueError("Incomplete strict birth.")
     for coin in (0, 1):
         beam = sp.zeros(size,1)
         rows = [r for r in receipt["birth"] if r["coin"] == coin]
-        if len(rows) != 2:
+        if sorted((r["after"], r["signed_halves"], r["collar"], r["flux_before"], r["flux_after"])
+                  for r in rows) != [([4, 5], 1, -2, "13/17", "13/17"), ([5, 4], -1, -2, "13/17", "-38/17")]:
             raise ValueError("Missing or repeated source term.")
         for term in rows:
             beam[states.index((*term["after"],0))] = sp.Rational(term["signed_halves"], 2)

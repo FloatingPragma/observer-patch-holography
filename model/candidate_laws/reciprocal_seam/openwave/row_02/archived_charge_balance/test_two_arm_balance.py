@@ -52,6 +52,7 @@ def test_native_two_arm_charge_and_work():
             assert tip["received"][track.index(tip["tip"])] == [1, "-3"]
         before = fields.copy()
         for run in level["releases"]:
+            assert len(run["advanced"]) == 3
             fields = before.copy()
             route = run["route"]
             cyclic = track if run["clockwise"] else track[::-1]
