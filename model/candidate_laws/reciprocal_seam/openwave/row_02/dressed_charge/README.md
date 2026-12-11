@@ -6,18 +6,11 @@
 
 ## Which records distinguish the possibilities?
 
-| Comparison | Reading and scope |
-|---|---|
-| [Strict write and local energy](CONJUGATE.md) | Two output alternatives carry the same collar. A remote field meter distinguishes their radiation. A symmetry of the compensated three faces fails on the enlarged chart. |
-| [Stationary energy and counting test](TRANSFER.md) | At half exchange gain the highest peak gives the wrong energy. A spectral bound separates the charge line. Erasing phase removes it. |
-| [Separate negative and positive preparations](RESERVOIR.md) | The same weak reference admits neither defect, either one or both. The third contact records the balancing charge. |
-| [Delayed charge return](ECHO.md) | Counts on the 10 to 13 contact predict two withheld sets of mode readings. The conserved field energy and the phase turn have different calibrations. |
-| [Release on the whole enrolled graph](RELEASE.md) | All 76 available seats and 26 radiative modes contribute to the spectral and signed current bounds. The measured bank is a set of addresses. |
-| [Two-seat clock test](DIMER.md) | Two continuous generators with identical isolated field steps predict opposite terminal charge patterns. |
-| [Field memory in flight](PATH_CLOCK.md) | On a six-receiver path the third reading distinguishes a retained field from a reset after the first two readings agree. |
-| [Conserved momentum](MOMENTUM.md) | Opposed impulses on the filtered line change the current distribution more than any conserved momentum can change. |
-| [Equal-charge internal sign](IDENTITY.md) | A single weak lower has no second internal state of the same charge. The order test also bounds a nondegenerate dressed ground line. |
-| [Moving packet](BAND.md) and [translated charge with compensators](CLOUD.md) | Two momentum calibrations have a common small-kick limit. Three finite kicks exclude an exact common mass shell in the tested bands. The translating assembly carries zero total charge. |
+**Charging energy.** Start with the [strict write and local energy](CONJUGATE.md). The two output alternatives carry the same collar. A remote field meter distinguishes their radiation. The [stationary counter](TRANSFER.md) separates the charge line from the highest peak, which gives the wrong energy at half gain. The [independent switches](RESERVOIR.md) put the balancing charge on a third contact. The [screening test](SCREENING.md) moves the balancing colours outside successive cuts and checks the motion of the neutral four-stock preparation.
+
+**Motion with the field attached.** The [return at 10](ECHO.md) uses two withheld sets of mode readings to check the clock. The [two-seat test](DIMER.md) distinguishes two continuous generators with identical isolated field steps. The [complete Level 1 release](RELEASE.md) includes all 76 mobile positions and 26 radiative modes. Its [conserved momentum test](MOMENTUM.md) limits what a bank current can measure. On a [six-receiver path](PATH_CLOCK.md), a third reading distinguishes a retained field from a reset after the first two readings agree.
+
+**Identification.** The [equal-charge order test](IDENTITY.md) checks both a bare lower and a nondegenerate dressed ground line. A [moving packet](BAND.md) and a [translated charge with compensators](CLOUD.md) test two momentum calibrations at finite kicks. The translating assembly carries zero total charge.
 
 The journal identifies the contacts and the sharp source. A replica supplies the stocks, the additional coherent operations and the neutral exchange clock. The Collider supplies the sharp writes and free field step. The field-active Hamiltonians below are calculations with that apparatus. The ordinary repair kernel does not execute the simultaneous Hamiltonian or the coherent counters. The deposited samples test the readers. The archive has no independently acquired joint temperature, recoil or rest-phase record for these releases.
 
@@ -44,5 +37,6 @@ python -B -W error -m "$pkg.pair"
 python -B -W error -m "$pkg.counter"
 python -B -W error -m "$pkg.band"
 python -B -W error -m "$pkg.cloud"
+python -B -W error -m "$pkg.screening"
 python -B -m pytest -q -W error model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge
 ```

@@ -216,6 +216,7 @@ jobs:
           python -B -W error -m "$pkg.counter"
           python -B -W error -m "$pkg.band"
           python -B -W error -m "$pkg.cloud"
+          python -B -W error -m "$pkg.screening"
           python -B -W error -m "$pkg.weigh" --verify \
             --archive "$RUNNER_TEMP/charged-area-release" --collider .ci/dressed-charge
       - name: Time the charged returns and reproduce both remote field tests
