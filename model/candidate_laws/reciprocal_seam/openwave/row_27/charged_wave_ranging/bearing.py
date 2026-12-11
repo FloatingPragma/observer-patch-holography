@@ -223,10 +223,25 @@ def analyze(data, waves, clocks):
     assert (original["law"], original["source"], original["orientation"], original["events"][3]) == (
         "unit_area", 13, "reverse", None
     )
+    # The forward unit-area call from the other source placement records the
+    # same emitter and primary pickup independently of this reverse echo.
+    pilot_trial = next(r for r in waves["trials"]
+                       if r["law"] == "unit_area" and r["orientation"] == "forward"
+                       and r["source"] == 10 and r["source_tag"] == 1 and not r["crossed"])
+    pilot = differences(waves["paired_counter_traces"][pilot_trial["target_trace"]])
+    onset = next(t for t, value in enumerate(pilot) if abs(value) >= 10)
+    signature = pilot[onset:onset + wave.WINDOW]
+    if (len(changed["receiver_calibration"]) != wave.WINDOW
+            or not wave.recognizes(changed["receiver_calibration"], signature, 1)):
+        raise ValueError("The changed-law signature disagrees with the independent forward pilot")
     readings = differences(changed["primary_return_counter_pairs"])
-    changed_return = next(t for t in range(len(readings))
-                          if wave.recognizes(readings[:t + 1], changed["receiver_calibration"], -1))
     assert all(events == changed["events_on_recommissioned_receiver"] for events in native_events)
+    reply = changed["events_on_recommissioned_receiver"][2]
+    expected = [0] * reply + [-x for x in pilot[:len(pilot) - reply]]
+    if len(readings) != len(expected) or any(abs(x - y) > wave.MARGIN for x, y in zip(readings, expected)):
+        raise ValueError("The changed-law return disagrees with the independent forward pilot")
+    changed_return = next((t for t in range(len(readings))
+                           if wave.recognizes(readings[:t + 1], signature, -1)), None)
     assert changed_return == changed["events_on_recommissioned_receiver"][3]
     assert changed["local_counter_pairs"][0] == changed["primary_return_counter_pairs"][changed_return]
     altered_response = differences(changed["local_counter_pairs"])

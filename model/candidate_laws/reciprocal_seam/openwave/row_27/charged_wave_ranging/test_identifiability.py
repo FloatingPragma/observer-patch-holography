@@ -53,3 +53,11 @@ def test_three_step_readers_must_admit_the_same_value():
     arms["loop"]["face_pickup_after"] += 20_000_000
     with pytest.raises(AssertionError, match="no common value"):
         magnetic.analyze(data)
+
+
+@pytest.mark.parametrize(("arm", "pickup"), [("reverse", 0), ("loop", 4_000_000), ("blank", 1)])
+def test_pre_step_pickup_checks_every_magnetic_preparation(arm, pickup):
+    data = json.loads(magnetic.RECEIPT.read_bytes())
+    data["banks"]["source_13_changed_pickup"]["arms"][arm]["face_pickup_before_divisions"] = pickup
+    with pytest.raises(AssertionError, match="pickup"):
+        magnetic.analyze(data)

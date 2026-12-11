@@ -57,3 +57,17 @@ def test_receiver_and_calibration_identity(field, other):
     data[field] = other
     with pytest.raises(ValueError, match="aperture or recognition age"):
         bearing.analyze(data, wave, clocks)
+
+
+@pytest.mark.parametrize("relabel", [True, False])
+def test_single_sample_cannot_identify_the_changed_law_return(relabel):
+    data, wave, clocks = stored()
+    control = data["recommissioned_unit_area_control"]
+    arrival = control["events_on_recommissioned_receiver"][3]
+    for t, pair in enumerate(control["primary_return_counter_pairs"]):
+        if t != arrival:
+            pair[1] = pair[0]
+    if relabel:
+        control["receiver_calibration"][:2] = [0, 0]
+    with pytest.raises(ValueError, match="independent forward pilot"):
+        bearing.analyze(data, wave, clocks)

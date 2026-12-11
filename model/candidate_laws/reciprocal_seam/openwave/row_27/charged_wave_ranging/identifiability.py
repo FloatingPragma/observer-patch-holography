@@ -67,12 +67,14 @@ def acquire(ldc, archive):
             p = survey.exchange_probability(int(initial[seam]), jump)
             crossed = rng.binomial(SHOTS, p)
             total = np.zeros(len(incident) + 2, dtype=np.int64)
+            # Read the face after the drive and before either material outcome evolves.
+            prepared_face = np.zeros(chart.F)
+            prepared_face[face] += magnetic_mark
+            pickup_before = round(DIVISIONS * gain * prepared_face[face])
             for transported, count in ((False, SHOTS - crossed), (True, crossed)):
                 E = initial.astype(float)
                 E[seam] += jump * int(transported)
-                b = np.zeros(chart.F)
-                # The pulse is the same additive face drive used by Collider light.drive.
-                b[face] += magnetic_mark
+                b = prepared_face.copy()
                 step.step(E, b)
                 readings = [*E[incident], E[remote], gain * b[face]]
                 total += count * np.rint(DIVISIONS * np.array(readings)).astype(np.int64)
@@ -85,7 +87,7 @@ def acquire(ldc, archive):
                 "three_electric_counters_at_10": total[:-2].tolist(),
                 "electric_counter_at_33_toward_74": int(total[-2]),
                 "face_pickup_after": int(total[-1]),
-                "face_pickup_before_divisions": round(DIVISIONS * gain * magnetic_mark),
+                "face_pickup_before_divisions": pickup_before,
             }
         results[name] = {
             "owner": owner,
@@ -159,8 +161,14 @@ def decode(bank, stock, loop, endpoints):
 
     # The pickup is calibrated with the positive face mark before the first step.
     # The electric loop gives an independent reading of h/A_face in those units.
-    reference = arms["magnet"]["face_pickup_before_divisions"]
-    gain = around((reference - arms["blank"]["face_pickup_before_divisions"]) * unit, unit)
+    before = {key: arm["face_pickup_before_divisions"] for key, arm in arms.items()}
+    # A zero input must round to zero. The two signed unit readings each
+    # locate the same positive pickup gain to half a counter division.
+    assert before["blank"] == before["loop"] == 0, "Unexpected pickup before a zero magnetic drive"
+    assert before["magnet"] > 0 and abs(before["magnet"] + before["reverse"]) <= 1, (
+        "The signed preparations have no common pickup calibration"
+    )
+    gain = around((before["magnet"] - before["blank"]) * unit, unit)
     curl = sum(sign**2 for sign in loop.values()) + jump * loop[SOURCE_SEAM] * transfer("loop")
     assert curl > 0
     pickup_over_curl = around(-delta("loop", "face_pickup_after") / curl, unit / curl)

@@ -240,6 +240,9 @@ def verify(records):
         )
         reply = heard + row["wait"] if heard is not None and row["reply_enabled"] else None
         assert row["events"] == [0, heard, reply, returned]
+        # The two home copies receive identical inputs until the first reply write.
+        if np.any(inward[:reply]) or (reply is None and returned is not None):
+            raise ValueError("Home copies disagree before a reply was written")
         for label, t0, side, s in (("call", 0, i, sign), ("reply", reply, 1 - i, -sign)):
             writes = row["emission_local_counters"][label]
             weight = s * records["hosts"][side]["unit_loop_outward_thirds"] * UNIT
