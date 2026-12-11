@@ -46,3 +46,14 @@ def test_all_marks_and_both_beacons_are_required():
     data["marked_trials"].pop()
     with pytest.raises(ValueError):
         bearing.analyze(data, wave, clocks)
+
+
+@pytest.mark.parametrize(("field", "other"), [
+    ("receiver", 0), ("outward_peers", [3, 16]),
+    ("receiver_0_closed_launch_rank", 2), ("beacon_comparison_age", 7),
+])
+def test_receiver_and_calibration_identity(field, other):
+    data, wave, clocks = stored()
+    data[field] = other
+    with pytest.raises(ValueError, match="aperture or recognition age"):
+        bearing.analyze(data, wave, clocks)

@@ -6,6 +6,7 @@ from hashlib import sha256
 import json
 import math
 from pathlib import Path
+import sys
 
 import numpy as np
 
@@ -113,12 +114,35 @@ def trial(step, C, seam, start, cal, i, wait, polarity, delayed, reply_enabled):
     return [0, heard, reply, returned], target_pairs, home_pairs, emission
 
 
-def run(ldc, archive):
+def registered_cases(tag, crossed):
+    """Orientation, wait, polarity, delayed step, reply permission and field law."""
+    for direction, waits in (("forward", (0, 3, 1)), ("reverse", (0, 2))):
+        for wait in waits:
+            yield direction, wait, 1, False, True, "native"
+        if tag and direction == "reverse":
+            for wait in waits:
+                yield direction, wait, 1, True, True, "native"
+        if tag and not crossed:
+            yield direction, 0, -1, False, True, "native"
+            yield direction, 0, 1, False, False, "native"
+            yield direction, 0, 1, False, True, "unit_area"
+
+
+def pinned_geometry(ldc, archive):
+    """Load the registered sphere using the two field modules named in the receipt."""
+    ldc = ldc.resolve()
     for name, digest in PIN.items():
-        data = (ldc / "science/sphere_light" / name).read_bytes().replace(b"\r\n", b"\n")
-        if sha256(data).hexdigest() != digest:
+        path = ldc / "science/sphere_light" / name
+        if sha256(path.read_bytes().replace(b"\r\n", b"\n")).hexdigest() != digest:
             raise ValueError(f"Unrecognized Collider {name}")
-    chart, C, D, s, face, _, event, stepper = survey.geometry(ldc, archive)
+        cached = sys.modules.get(path.stem)
+        if cached is not None and Path(getattr(cached, "__file__", "") or "").resolve() != path:
+            raise ValueError(f"Another {name} is loaded; replay the pinned checkout in a fresh process")
+    return survey.geometry(ldc, archive)
+
+
+def run(ldc, archive):
+    chart, C, D, s, face, _, event, stepper = pinned_geometry(ldc, archive)
     seam = outward_readers(chart)
     standard = stepper(chart)
     changed = stepper(chart, area_rule="unit")
@@ -161,26 +185,18 @@ def run(ldc, archive):
                     "outward_at_10_before": (before[ports] * D[10, ports]).tolist(),
                     "outward_at_10_after": (initial[ports] * D[10, ports]).tolist(),
                 })
-                for i, waits in enumerate(((0, 3, 1), (0, 2))):
-                    cases = [(w, 1, False, True, False) for w in waits]
-                    if tag:
-                        cases.extend((w, 1, True, True, False) for w in waits if i == 1)
-                    if tag and not crossed:
-                        cases += [(0, -1, False, True, False), (0, 1, False, False, False),
-                                  (0, 1, False, True, True)]
-                    for wait, sign, delayed, enabled, mutant in cases:
-                        events, outward, inward, emission = trial(
-                            changed if mutant else standard, C, seam, initial, cal,
-                            i, wait, sign, delayed, enabled,
-                        )
-                        trials.append({
-                            "source": source, "source_tag": tag, "crossed": crossed,
-                            "orientation": ("forward", "reverse")[i], "wait": wait,
-                            "polarity": sign, "delayed": delayed, "reply_enabled": enabled,
-                            "law": "unit_area" if mutant else "native", "events": events,
-                            "emission_local_counters": emission,
-                            "target_trace": trace_number(outward), "home_trace": trace_number(inward),
-                        })
+                for direction, wait, sign, delayed, enabled, law in registered_cases(tag, crossed):
+                    events, outward, inward, emission = trial(
+                        changed if law == "unit_area" else standard, C, seam, initial, cal,
+                        int(direction == "reverse"), wait, sign, delayed, enabled,
+                    )
+                    trials.append({
+                        "source": source, "source_tag": tag, "crossed": crossed,
+                        "orientation": direction, "wait": wait,
+                        "polarity": sign, "delayed": delayed, "reply_enabled": enabled,
+                        "law": law, "events": events, "emission_local_counters": emission,
+                        "target_trace": trace_number(outward), "home_trace": trace_number(inward),
+                    })
     return {
         "release": event["release"], "level": 1, "birth": event["birth"],
         "level_manifest_sha256": event["manifest_sha256"], "archive_sha256": event["archive_sha256"],
@@ -197,10 +213,19 @@ def run(ldc, archive):
 
 def verify(records):
     """Reconstruct every mark from paired counters; test the rest of the signed waveform."""
+    fields = ("source", "source_tag", "crossed", "orientation", "wait", "polarity",
+              "delayed", "reply_enabled", "law")
+    booked = {(source, tag, crossed, *case)
+              for source in (10, 13) for tag in (0, 1) for crossed in (False, True)
+              for case in registered_cases(tag, crossed)}
+    delivered = [tuple(row[key] for key in fields) for row in records["trials"]]
+    if len(delivered) != len(booked) or set(delivered) != booked:
+        raise ValueError("The ranging receipt must contain each registered trial exactly once")
     cal = records["directional_calibrations"]
-    verify_quiet_pilots(records)
+    optical = json.loads((optical_area.HERE / "readings.json").read_bytes())
+    verify_preparations(records, optical)
+    verify_quiet_pilots(records, optical["electric_readings"])
     traces = np.array(records["paired_counter_traces"])
-    coverage = set()
     normal, paused = {}, {}
     for row in records["trials"]:
         i = int(row["orientation"] == "reverse")
@@ -242,15 +267,6 @@ def verify(records):
         key = (row["source"], row["source_tag"], row["crossed"], i, row["wait"])
         if sign == 1 and row["reply_enabled"]:
             (paused if row["delayed"] else normal)[key] = row
-            if not row["delayed"]:
-                coverage.add(key)
-    assert coverage == {
-        (s, t, c, i, w) for s in (10, 13) for t in (0, 1) for c in (False, True)
-        for i, waits in enumerate(((0, 1, 3), (0, 2))) for w in waits
-    }
-    assert set(paused) == {
-        (s, 1, c, 1, w) for s in (10, 13) for c in (False, True) for w in (0, 2)
-    }
     for key, delayed in paused.items():
         ordinary = normal[key]
         assert ordinary["emission_local_counters"] == delayed["emission_local_counters"]
@@ -258,9 +274,50 @@ def verify(records):
         assert ordinary["events"][3] + 1 == delayed["events"][3]
 
 
-def verify_quiet_pilots(records):
+def verify_preparations(records, optical):
+    """Bind the source tags, measured transfers and port calibrations to the surveys."""
+    earlier = json.loads((survey.HERE / "readings.json").read_bytes())
+    source_seam, face = earlier["source_seam"], earlier["changed_face_in_control"]
+    for key in ("release", "level", "archive_sha256"):
+        assert records[key] == earlier[key] == optical[key]
+    assert records["level_manifest_sha256"] == earlier["level_manifest_sha256"] == optical["level_release_manifest_sha256"]
+    assert records["birth"] == earlier["owners_and_birth"]
+    assert (records["source_seam"], records["source_face"]) == (source_seam, face)
+    assert records["collider_lf_sha256"] == PIN
+    assert (records["counter_divisions_per_third"], records["signature_tolerance_divisions"],
+            records["appointments_after_emission"]) == (UNIT, MARGIN, APPOINTMENTS)
+    assert [(h["owner"], h["outward_peer"], h["face"]) for h in records["hosts"]] == list(HOSTS)
+    loop = dict(optical["electric_readings"]["signed_loops_by_face"][face])
+    expected_preparations, expected_counts = [], []
+    for arm in earlier["records"]:
+        if arm["area_gain_control"]:
+            continue
+        owner = arm["source_owner"]
+        jump = 3 if owner == 10 else -3
+        base = arm["initial_source_counter_thirds"]
+        ports = arm["three_incident_edges_at_10"]
+        signs = arm["outward_orientation_at_10"]
+        for tag in (0, 1):
+            crossed_count = arm["cutsummed_transport_counts_blank_faces_reverse_double"][face + 1 if tag else 0]
+            expected_counts.append((owner, tag, earlier["shots_per_bank"], crossed_count))
+            p = survey.exchange_probability(base[source_seam] + tag * loop[source_seam], jump)
+            before = [(base[j] + tag * loop.get(j, 0)) * sign for j, sign in zip(ports, signs, strict=True)]
+            crossing_port = ports.index(source_seam)
+            for crossed in (False, True):
+                after = before.copy()
+                if crossed:
+                    after[crossing_port] += signs[crossing_port] * jump
+                expected_preparations.append((owner, tag, crossed, round(p if crossed else 1 - p, 12), before, after))
+    assert sorted(expected_counts) == sorted(
+        (r["source"], r["source_tag"], r["shots"], r["source_survey_crossed_count"])
+        for r in records["source_survey_custody"])
+    assert sorted(expected_preparations) == sorted(
+        (r["source"], r["source_tag"], r["crossed"], r["probability"], r["outward_at_10_before"], r["outward_at_10_after"])
+        for r in records["source_preparations"])
+
+
+def verify_quiet_pilots(records, earlier):
     """Predict both complete transfers from the independent one-step electric survey."""
-    earlier = json.loads((optical_area.HERE / "readings.json").read_bytes())["electric_readings"]
     loops = earlier["signed_loops_by_face"]
     seams = earlier["seam_endpoints"]
     err = Fraction(str(earlier["absolute_weight_error_upper"]))

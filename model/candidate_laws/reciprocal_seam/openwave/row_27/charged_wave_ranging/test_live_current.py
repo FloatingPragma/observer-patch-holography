@@ -1,10 +1,29 @@
 import json
+from hashlib import sha256
+import sys
+from types import SimpleNamespace
 
 import numpy as np
+import pytest
 
 from model.candidate_laws.reciprocal_seam.openwave.row_27.charged_wave_ranging import (
-    live_current,
+    acquire, live_current,
 )
+
+
+def test_current_replay_checks_the_collider_before_opening_the_archive(tmp_path, monkeypatch):
+    source = tmp_path / "science/sphere_light"
+    source.mkdir(parents=True)
+    chart = source / "chart.py"
+    chart.write_bytes(b"# different chart\n")
+    with pytest.raises(ValueError, match="Unrecognized Collider chart"):
+        live_current.run(tmp_path, tmp_path)
+
+    # Even a valid checkout can be shadowed by a previous import in this process.
+    monkeypatch.setitem(acquire.PIN, "chart.py", sha256(chart.read_bytes()).hexdigest())
+    monkeypatch.setitem(sys.modules, "chart", SimpleNamespace(__file__=str(tmp_path / "other/chart.py")))
+    with pytest.raises(ValueError, match="Another chart.py is loaded"):
+        live_current.run(tmp_path, tmp_path)
 
 
 def test_remote_integer_history_and_changed_field():

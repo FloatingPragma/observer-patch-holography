@@ -9,6 +9,16 @@ from model.candidate_laws.reciprocal_seam.openwave.row_27.charged_wave_ranging i
 
 
 class ClockTransfer(unittest.TestCase):
+    def test_confidence_budget_requires_every_held_bank(self):
+        panels = json.loads((clock.HERE / "clocks.json").read_bytes())["clock_records"]
+        self.assertEqual(clock.read_all(panels)[0], 756)
+        for role in ("reverse_wait", "reverse_prompt_delayed", "reverse_wait_delayed"):
+            with self.subTest(role=role):
+                incomplete = {name: {k: v for k, v in trials.items() if k != role}
+                              for name, trials in panels.items()}
+                with self.assertRaisesRegex(ValueError, "held and delayed echoes"):
+                    clock.assess(incomplete)
+
     def test_reverse_prediction_with_distinct_clock_rates_and_unequal_legs(self):
         # A ticks twice as fast as B. The two legs take three and five B units.
         def pair(x, y):

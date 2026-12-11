@@ -40,7 +40,7 @@ The field-law control also tests whether a different continuous input history co
 
 For the native staggered field let $q=hb$, where $h$ is the field step and $b$ the magnetic face amplitude. Then $q'=q-\operatorname{diag}(h^2/A)C^TE$ and $E'=E+Cq'$. For fixed initial $E,q$ a common rescaling $h\mapsto sh$, $A\mapsto s^2 A$, $b\mapsto b/s$ preserves the entire electric history by induction. This holds for electric interventions conditioned on matching past records. A rival that doubles $h$ and quadruples every area reproduces all 105 electric seam histories for 32 appointments on both projected material outcomes of the blank and electric-loop preparations.
 
-A commissioned magnetic unit added on face 8 changes $q$ by $h$ times that unit. The 33–74 electric reader, corrected for the realized transfer using observer 10's cut, distinguishes the rival. The inferred step ratio for placement 13 versus 10 lies in [0.9999939969, 1.0000060031]. Combining these intervals with the 27 measured $h^2/A$ coefficients bounds every optical area ratio between 0.9989155817 and 1.0010855955. The rescaling identity preserves every forced electric impulse and every native fitted weight, so both calibrations transfer to the rival on this construction. The same reader recovers the rival's area ratios inside [3.9956863026, 4.0043423805]. The reverse magnetic launch and a separately calibrated face pickup test the sign and unit. The step and optical area ratios use a common electric counter and equal magnetic drive units across placements. A source allowed to rescale its own drive can preserve the ambiguity. [Calibrated face pulse and exact rational audit](identifiability.py) · [Magnetic and electric counts](magnetic-readings.json)
+A commissioned magnetic unit added on face 8 changes $q$ by $h$ times that unit. The 33–74 electric reader, corrected for the realized transfer using observer 10's cut, distinguishes the rival. The inferred step ratio for placement 13 versus 10 lies in [0.9999939969, 1.0000060031]. Combining these intervals with the 27 measured $h^2/A$ coefficients bounds every optical area ratio between 0.9989155817 and 1.0010855955. The rescaling identity preserves every forced electric impulse and every native fitted weight, so both calibrations transfer to the rival on this construction. The same reader recovers the rival's area ratios inside [3.9956863026, 4.0043423805]. The reverse magnetic launch and a separately calibrated face pickup test the sign and unit. The step and optical area ratios use a common electric counter and equal magnetic drive units across placements. Allowing the magnetic drive to scale by the reciprocal factor preserves the electric records. The magnetic pickup then reads a different amplitude unless its gain is also allowed to scale by the original factor. [Calibrated face pulse and exact rational audit](identifiability.py) · [Magnetic and electric counts](magnetic-readings.json)
 
 ## Scope for the local metric row
 
@@ -50,9 +50,10 @@ The same native field can carry a recognized echo and reradiation from moving ch
 
 ## Replay
 
-Use the Collider revision linked above and a directory containing `level1/manifest.json` from the public release. The native journal is deposited in OPH. Run these commands from the OPH root on a POSIX shell. [Level 1 manifest](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/level1/manifest.json)
+Set `COLLIDER` to the checkout of the linked Collider revision and `ARCHIVE` to the directory containing `level1/manifest.json` from the public release. The native journal is deposited in OPH. Run this script from the OPH root with a POSIX shell. [Level 1 manifest](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/level1/manifest.json)
 
 ```sh
+set -eu
 row=model.candidate_laws.reciprocal_seam.openwave.row_27.charged_wave_ranging
 for exp in acquire live_current identifiability bearing; do
   python -B -W error -m "$row.$exp" --ldc "$COLLIDER" --archive "$ARCHIVE"

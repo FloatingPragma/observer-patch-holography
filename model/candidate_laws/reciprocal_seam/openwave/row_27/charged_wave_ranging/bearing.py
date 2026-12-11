@@ -100,10 +100,7 @@ def determinant_interval(first, second):
 def acquire(ldc, archive):
     records = json.loads(wave.RECEIPT.read_bytes())
     wave.verify(records)
-    for name, digest in wave.PIN.items():
-        src = ldc / "science/sphere_light" / name
-        assert sha256(src.read_bytes().replace(b"\r\n", b"\n")).hexdigest() == digest
-    chart, C, D, seam, face, _, event, stepper = wave.survey.geometry(ldc, archive)
+    chart, C, D, seam, face, _, event, stepper = wave.pinned_geometry(ldc, archive)
     assert event["manifest_sha256"] == records["level_manifest_sha256"]
     assert event["archive_sha256"] == records["archive_sha256"]
     optical = wave.outward_readers(chart)
@@ -164,6 +161,20 @@ def analyze(data, waves, clocks):
         raise ValueError("The orientations and material clocks refer to different marks")
     if data["level_manifest_sha256"] != waves["level_manifest_sha256"] or data["archive_sha256"] != waves["archive_sha256"]:
         raise ValueError("The native sphere does not match the optical calibration")
+    emitter, receiver = waves["hosts"]
+    # The second port looks back toward the alternate charged stock at 13.
+    chart = json.loads((wave.optical_area.HERE / "readings.json").read_bytes())["electric_readings"]
+    endpoints = chart["seam_endpoints"]
+    second_peer = endpoints[waves["source_seam"]][1]
+    emitter_seams = [e for e, ends in enumerate(endpoints) if emitter["owner"] in ends]
+    at_emitter = [[dict(loop).get(e, 0) for e in emitter_seams] for loop in chart["signed_loops_by_face"]]
+    calibration_ages = {r["events"][1] - r["events"][0] for r in waves["trials"]
+                        if r["orientation"] == "forward" and r["law"] == "native"}
+    if (data["receiver"] != receiver["owner"] or data["outward_peers"] != [receiver["outward_peer"], second_peer]
+        or sorted([receiver["owner"], second_peer]) not in endpoints
+        or data["receiver_0_closed_launch_rank"] != np.linalg.matrix_rank(at_emitter)
+        or {data["beacon_comparison_age"]} != calibration_ages):
+        raise ValueError("The bearing receipt has a different receiver, aperture or recognition age")
     eligible = [n for n, r in enumerate(waves["trials"]) if r["source_tag"] == 1]
     if [r["wave_trial"] for r in data["marked_trials"]] != eligible:
         raise ValueError("Every eligible signed wave trial must be retained")

@@ -19,6 +19,15 @@ TAIL = 0.01
 # Commissioned maximum phase advance between successive comparisons on one hand.
 APERTURE = 2.5
 CHECKPOINTS = 9
+CLOCK_PANELS = (
+    ("source_10", 10, 1), ("source_13", 13, 1), ("source_13_fast_B", 13, 1.25)
+)
+ECHO_ROLES = {
+    ("forward", 0): "forward_short", ("forward", 3): "forward_long",
+    ("forward", 1): "forward_held", ("reverse", 0): "reverse_prompt",
+    ("reverse", 2): "reverse_wait",
+}
+CLOCK_ROLES = set(ECHO_ROLES.values()) | {"reverse_prompt_delayed", "reverse_wait_delayed"}
 
 
 def subtract(left, right):
@@ -243,12 +252,17 @@ def acquire_panel(bookings, gain_B, rng):
 
 
 def read_all(panels):
-    bank_total = 2 * sum(
-        len(book["moved_and_quarter_turned"])
-        for panel in panels.values()
-        for trial in panel.values()
-        for book in trial.values()
-    )
+    if set(panels) != {name for name, _, _ in CLOCK_PANELS}:
+        raise ValueError("Both source placements and the faster clock control are required")
+    for panel in panels.values():
+        if set(panel) != CLOCK_ROLES:
+            raise ValueError("Each clock panel requires all training, held and delayed echoes")
+        for trial in panel.values():
+            if set(trial) != {"round_trip", "turn"}:
+                raise ValueError("Each echo requires a round-trip clock and a turnaround clock")
+    # Two local intervals, each with two quadratures at every checkpoint.
+    # elapsed() validates the checkpoint count and both binary observations.
+    bank_total = len(CLOCK_PANELS) * len(CLOCK_ROLES) * 2 * CHECKPOINTS * 2
     readings = {name: compare(panel, bank_total) for name, panel in panels.items()}
     return bank_total, readings
 
@@ -283,11 +297,6 @@ def assess(panels):
 
 def optical_bookings(wave, source):
     """Join on local detector tags and require the complete projected source bank."""
-    names = {
-        ("forward", 0): "forward_short", ("forward", 3): "forward_long",
-        ("forward", 1): "forward_held", ("reverse", 0): "reverse_prompt",
-        ("reverse", 2): "reverse_wait",
-    }
     branches = {}
     for row in wave["trials"]:
         if (row["source"], row["law"], row["reply_enabled"], row["polarity"], row["source_tag"]) != (
@@ -295,17 +304,16 @@ def optical_bookings(wave, source):
         ):
             continue
         key = (row["orientation"], row["wait"])
-        if key not in names or (row["delayed"] and key[0] != "reverse"):
+        if key not in ECHO_ROLES or (row["delayed"] and key[0] != "reverse"):
             continue
-        name = names[key] + ("_delayed" if row["delayed"] else "")
+        name = ECHO_ROLES[key] + ("_delayed" if row["delayed"] else "")
         cohort = branches.setdefault(name, {})
         if row["crossed"] in cohort:
             raise ValueError(f"Duplicate optical witness in {name}")
         if len(row["events"]) != 4 or any(type(t) is not int for t in row["events"]):
             raise ValueError(f"No complete optical time comparison in {name}")
         cohort[row["crossed"]] = row["events"]
-    expected = set(names.values()).union({"reverse_prompt_delayed", "reverse_wait_delayed"})
-    if set(branches) != expected:
+    if set(branches) != CLOCK_ROLES:
         raise ValueError("Missing optical training, holdout or delay trials")
     bookings = {}
     for role, cohort in branches.items():
@@ -337,9 +345,7 @@ def run():
     inputs["optical_records_canonical_json_sha256"] = sha256(encoded).hexdigest()
     bookings = {source: optical_bookings(wave, source) for source in (10, 13)}
     panels = {}
-    for i, (name, source, gain) in enumerate((
-        ("source_10", 10, 1), ("source_13", 13, 1), ("source_13_fast_B", 13, 1.25)
-    )):
+    for i, (name, source, gain) in enumerate(CLOCK_PANELS):
         # Stable local ordering; no selection on clock counts.
         ordered = dict(sorted(bookings[source].items()))
         panels[name] = acquire_panel(ordered, gain, np.random.default_rng(SEED + i))

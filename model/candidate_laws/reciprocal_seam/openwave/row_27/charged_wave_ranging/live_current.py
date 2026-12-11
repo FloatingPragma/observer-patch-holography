@@ -10,6 +10,7 @@ import numpy as np
 import sympy as sp
 
 from ...row_26.charged_area_survey import measure as survey
+from .acquire import pinned_geometry
 
 HERE = Path(__file__).resolve().parent
 UNIT = survey.DIVISIONS
@@ -227,7 +228,7 @@ def audit_bank(references, direction, parked, data):
 
 
 def run(ldc, archive):
-    chart, C, D, seam, face, _, event, stepper = survey.geometry(ldc, archive)
+    chart, C, D, seam, face, _, event, stepper = pinned_geometry(ldc, archive)
     signs = D[list(OWNERS), list(PORTS)]
     assert np.all(abs(signs) == 1) and (seam, face) == (18, 8)
     records = []

@@ -35,11 +35,11 @@ def acquire(ldc, archive):
     import numpy as np
 
     from ...row_26.charged_area_survey import measure as survey
+    from .acquire import PIN, pinned_geometry
 
     optical = json.loads(CHART.read_text())
-    for name in ("chart.py", "light.py"):
-        assert digest(ldc / "science/sphere_light" / name) == optical["source_sha256"][name]
-    chart, C, D, seam, face, remote, event, Stepper = survey.geometry(ldc, archive)
+    assert all(optical["source_sha256"][name] == digest for name, digest in PIN.items())
+    chart, C, D, seam, face, remote, event, Stepper = pinned_geometry(ldc, archive)
     assert (face, seam, remote) == (FACE, SOURCE_SEAM, RECEIVER)
     incident = np.flatnonzero(D[10])
     results = {}
