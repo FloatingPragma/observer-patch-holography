@@ -35,6 +35,9 @@ Two earlier apparent routes to binding can be checked directly. Opening a gap at
 
 ## What evolves after release?
 
+With the exchange drive parked, the intact and separated electric-energy minima coincide exactly in both cases, at 2/3 unit neutral and 11/18 charged. This exhausts all 13,860 neutral and 5,544 charged material placements on the twelve-site ordered electric meter. For the same frozen rays, separated preparations can save 0.3240 and 0.3325 electric energy units, respectively. The finite positive margins in the joint experiment depend on material exchange. [Parked-drive protocol](FIELD.md) · [Exact electric work, minimizing placements and facing flux](parked-field.json)
+
+
 All 36 ordered primary comparisons of a vacancy or a single with a vacancy or a single act as identity on the material and produce no collar. This applies by linearity on both complete cores and on completely separated controls. Across all 49 ordered inputs, every primary branch retains the colour at each owner. The booked full exchange transports it exactly where booked. A finite sequence of these selected swaps permutes the stocks along the recorded route. The field can evolve. It supplies no material hop on this sector. Thus passive persistence of these tags under primary service cannot tell a bound body from separated controls. The measured energy comparison supplies a finite subthreshold preparation on the exchange-and-electric meter. Relating its coherent exposures to free matter evolution or deriving a different law-selected persistence comparison remains the OW-13 premise. [Independent Collider columns](../../row_12/closed_components/native-columns.json) · [Earlier appearance sheet and theorem chain](../../solutions/row_13.md)
 
 ## Replay
@@ -44,7 +47,7 @@ Use the research repository's NumPy/SciPy environment. With no archive argument 
 ```sh
 export OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
 m=model.candidate_laws.reciprocal_seam.openwave.row_13.fragment_threshold
-for test in measure mobile free_fragments minimal_cores wide_paths check_native_rays; do
+for test in measure mobile free_fragments minimal_cores wide_paths check_native_rays parked_field; do
   .venv/bin/python -B -W error -m "$m.$test" || exit 1
 done
 p=model/candidate_laws/reciprocal_seam/openwave/row_13/fragment_threshold

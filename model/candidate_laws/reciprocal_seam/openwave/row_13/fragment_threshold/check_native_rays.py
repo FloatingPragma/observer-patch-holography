@@ -170,6 +170,7 @@ def test(name, lowers, B, saved):
         "cuts_checked": 3 * len(placements),
         "outer_flux_thirds": 6 - 3 * lowers,
         "expected_energy": str(energy),
+        "electric_energy": str(Fraction(field, 18 * norm)),
         "joint_probability": str(joint),
         "conditional_colour_probability": str(conditional),
     }
