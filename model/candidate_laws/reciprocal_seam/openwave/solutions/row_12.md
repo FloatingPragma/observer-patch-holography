@@ -1,5 +1,7 @@
 # Row 12 · Quarks: fractional charge
 
+**OW-12 measures fractional charge.** In a Level 202 archive window, 37 of 67 vacant receivers read +e/3 from an incoming single. A separate set of 531 exchanges occupied only the seven signed steps predicted from that calibration, including 126 transfers of magnitude 4e/3. The analysis used facing electrodes and a weak reference. The registered law supplies the colour normalization. Local grade **Partial**, expected mark 🚧. [Vacant receivers and the charge unit](../row_12/vacant_receiver/README.md) · [Colour-neutral test on the named rim](../row_12/rim_singlet/README.md)
+
 Three neighbouring regions of a neutral Level 202 preparation read −⅓, +⅔ and −⅓ of the reference charge on about 81% of trials. About 19% gave patterns outside every placement of three point charges with those values. A grouped reference passed on every trial. [Can three charge readings identify a neutron?](../row_12/resolved_charge_apertures/README.md)
 
 A colour stock made a full circuit on Level 202 and returned to its starting owner. The forward and backward work of a separate negative tag gave a positive writer charge of about 0.3314–0.3354 times the magnitude of the negative tag’s charge. The negative tag’s bound transition shifted after one trip and returned to its original frequency after three. [Can one charged stock read the charge carried by another?](../row_12/flux_period/README.md)
@@ -220,41 +222,8 @@ third of link 3 is an outcome of the law.
 
 ## The challenge
 
-**Literal clause.** Fractional charge is to come from a partial winding of a quark string. A reading of the row takes
-that winding as a classical texture that turns by a fraction of π along a tube. OPH keeps one exact reading of "partial
-winding": the perimeter turn exp(2πiQ/e) around a closed cut equals the colour-centre phase of what it encloses
-([`charge_class`](../row_12/ColourTurn.lean#L11)), so a cut turns by a third exactly when it encloses odd triality. On
-commissioned coherent copies the source's own closed loop returns the character e^{2πi/3} at the whole-charge cycle,
-read on supplied apparatus (link 13). Not yet shown: a localized string that carries the turn. The flux spreads, and a
-tube and ordinary dressing give the same enclosing turns (link 11).
-
-**Alternate explanation.** The third is the hypercharge content that anomaly cancellation fixes, and the ℤ₆ quotient
-ties every third to colour, so colour-neutral states carry whole charges. On the law the third is one unit of weak
-charge shared by three colours under a trace-free response (link 12). In the Standard Model too, fractional charge
-is no winding. The QCD "string" is the flux tube of the confining phase; it accounts for the cost of separation
-(row 22), not for the third. The observation pair then says that cuts with a fractional turn occur only at short range.
-This explanation does not count towards the literal clause.
+OpenWave accepts the model’s own route to fractional charge. On balanced cuts the signed sum of facing electrodes establishes enclosed charge. The source loop also gives a fractional phase on the registered apparatus. Ordinary electric dressing produces the same enclosing turn. A claim about a localized string would require a further distinguishing observation. Confinement at long range has its own test in OW-22. [Maintainer ruling](https://github.com/openwave-labs/openwave/issues/783#issuecomment-7554634690) · [Finite enclosure and controls](../row_12/README.md)
 
 ## Answer to OpenWave
 
-The row asks for fractional charge as a partial winding of a quark string. In an OPH universe the observation behind it
-is a pair of records: observers with readers that resolve single constituents record thirds, and observers on long-range
-closed cuts record whole units. That pair is what deep inelastic scattering and the null fractional-charge searches
-report.
-
-**Literal clause.** Fractional charge is to come from a partial winding of a quark string. OPH keeps one exact reading
-of "partial winding": a closed cut turns by a third exactly when it encloses odd triality. Not yet shown: a localized
-string rather than spreading flux.
-
-**Alternate explanation.** The thirds are hypercharge content tied to colour. On the law the third is one unit of weak
-charge shared by three colours under a trace-free response: the arithmetic is proved and the response is declared
-(link 12). Proved: the matter image, the hypercharges, integer charge for every colour singlet given the declared
-Q = T₃ + Y, and whole-unit transport between regions under the law's primary services (0 of 3,229 cuts change class on
-complete spheres). Measured: thirds on prepared fillings with Casimir 4/3, a one-third perimeter turn at 21 homes
-selected by the native booking ballot ([row 12 record](../row_12/README.md)), and on commissioned coherent copies a
-closed-loop electric character at one third of the lower weak frequency (link 13).
-Not yet shown: the absolute balanced record of the release, that is the balance of the registered preparation and the
-class of a held reference, and the cost of separating colour to long range. The registered calibration of the terminal
-comparison excludes a shared balanced opening with uncharged references and fixes neither of the two
-([record](../experiments/held_reference_class/README.md)). A theorem on the registered law that forces the trace-free
-response is not yet shown either. This explanation does not count towards the literal clause.
+**Partial, expected 🚧.** The observer reading is established on the tested transfers, including sharp thirds at initially vacant receivers and the two-thirds turn of an antisymmetric pair on its prepared route. Delivery, inversion and refusal depend on the process. The numerical spacing follows from the specified trace-free three-plus-two response and the electric write. All 147 native material columns also conserve colour count, so ordinary conservation and weak calibration admit a different colour normalization. The raw held electrodes distinguish the two predictions. An independently identified neutral packet containing three equivalent colours and one unit of negative weak charge, or an independently forced trace balance on the physical matter sector, would fix the ratio. The current preparation supplies that correspondence. [Receiver records and charge-family theorem](../row_12/vacant_receiver/README.md) · [Trace-balance audit](../row_12/forced_response/README.md)

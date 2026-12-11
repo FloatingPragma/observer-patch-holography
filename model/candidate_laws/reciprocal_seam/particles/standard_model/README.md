@@ -1,5 +1,7 @@
 # Best-supported Standard Model candidates in Reciprocal Seam
 
+On the Level 202 quark-candidate rim, a colour-neutral detector separates the prepared antisymmetric pair from independent neighbours carrying the same fractional charges. The native detector fixes the charge class. A flavour-sensitive colour-neutral event and physical spin on the same excitation are still required for an individual species. [Quark candidates, controls and remaining identification](QUARKS.md)
+
 On three enrolled Level 202 faces, electric-field measurements bounded the probability of exactly one quantum in the three selected modes at 92.29% or higher after the source herald. A classical coherent pulse with the same mean energy gave a different coincidence reading. [Can receivers count one quantum of radiation?](../../openwave/row_29/occupation_counters/README.md)
 
 In observer 0’s first 13 local versions on Level 202, all 194 first load reports carried the origin’s initial reading. At 19 origins, repair changed the reading on the material cut. The version orders first arrivals for observer 0. [What does the first load report date?](../../openwave/experiments/native_record_provenance/README.md)

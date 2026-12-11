@@ -1,0 +1,299 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "protocol_sha256": "ae8ca101a37b04dd4a32b700c7cd9bfcb2ad0788d6127ef3dea80eba63537bc2",
+  "matching_protocol_sha256": "d8b2b789d94dfc49c62a9578c5ac891c36d25719818f1ace833681dccc6924c9",
+  "profile_sha256": "62cedcd3e451681005323a2ee1601b9fae12727c2feb9f132942c268efe2f29f",
+  "apertures": [
+    [
+      1557806850,
+      1557806145,
+      1557806147
+    ],
+    [
+      1557806144,
+      1557804672
+    ],
+    [
+      1557804864,
+      1557804352,
+      1557806464
+    ]
+  ],
+  "enrolled_internal_gates": [
+    [
+      1557806850,
+      1557806145,
+      0,
+      2,
+      46,
+      6,
+      9,
+      0
+    ],
+    [
+      1557806145,
+      1557806147,
+      1,
+      0,
+      45,
+      5,
+      5,
+      0
+    ],
+    [
+      1557806147,
+      1557806144,
+      2,
+      1,
+      47,
+      5,
+      5,
+      0
+    ],
+    [
+      1557806144,
+      1557804672,
+      2,
+      0,
+      23,
+      5,
+      5,
+      0
+    ],
+    [
+      1557804672,
+      1557804864,
+      2,
+      0,
+      21,
+      5,
+      5,
+      0
+    ],
+    [
+      1557804864,
+      1557804352,
+      2,
+      0,
+      29,
+      5,
+      5,
+      0
+    ],
+    [
+      1557804352,
+      1557806464,
+      2,
+      0,
+      27,
+      5,
+      5,
+      0
+    ],
+    [
+      1557806464,
+      1557806848,
+      2,
+      0,
+      25,
+      5,
+      5,
+      0
+    ],
+    [
+      1557806848,
+      1557806851,
+      1,
+      2,
+      4,
+      5,
+      5,
+      0
+    ]
+  ],
+  "trials_per_starting_bank": 1048576,
+  "interval_family": 12,
+  "arms": {
+    "neutral": {
+      "line_filter_cutoff": 2.0,
+      "first_two_energies_millionths": [
+        1703437,
+        2304090
+      ],
+      "source_filter_counts_from_original_run": [
+        3827426,
+        366878
+      ],
+      "accepted_charge_patterns_thirds": [
+        [
+          -1,
+          2,
+          -1
+        ]
+      ],
+      "qualifying_weak_placements": 9,
+      "all_weak_placements": 28,
+      "matching_choices_per_placement": 15,
+      "best_weak_conditioned_matching_millionths": [
+        497760,
+        497781
+      ],
+      "charge_only": {
+        "offered": 1048576,
+        "accepted": 846715,
+        "refused": 201861,
+        "probability_millionths": 807190,
+        "simultaneous_99_millionths": [
+          806201,
+          808776
+        ]
+      },
+      "charge_and_three_odd_pairs": {
+        "offered": 1048576,
+        "accepted": 2477,
+        "refused": 1046099,
+        "probability_millionths": 2318,
+        "simultaneous_99_millionths": [
+          2207,
+          2525
+        ]
+      },
+      "same_line_after_combined_flag": {
+        "offered": 2477,
+        "accepted": 7,
+        "refused": 2470,
+        "probability_millionths": 2318,
+        "simultaneous_99_millionths": [
+          528,
+          8423
+        ]
+      },
+      "controls": {
+        "grouped_determinant": {
+          "offered": 1048576,
+          "accepted": 1048576,
+          "refused": 0,
+          "probability_millionths": 1000000,
+          "simultaneous_99_millionths": [
+            999992,
+            1000000
+          ]
+        },
+        "all_red": {
+          "offered": 1048576,
+          "accepted": 0,
+          "refused": 1048576,
+          "probability_millionths": 0,
+          "simultaneous_99_millionths": [
+            0,
+            8
+          ]
+        },
+        "line_without_intermediate_read": {
+          "offered": 1048576,
+          "accepted": 1048576,
+          "refused": 0,
+          "probability_millionths": 1000000,
+          "simultaneous_99_millionths": [
+            999992,
+            1000000
+          ]
+        }
+      }
+    },
+    "charged": {
+      "line_filter_cutoff": 1.7,
+      "first_two_energies_millionths": [
+        1595348,
+        1817185
+      ],
+      "source_filter_counts_from_original_run": [
+        3905807,
+        288497
+      ],
+      "accepted_charge_patterns_thirds": [
+        [
+          2,
+          2,
+          -1
+        ],
+        [
+          -1,
+          2,
+          2
+        ]
+      ],
+      "qualifying_weak_placements": 18,
+      "all_weak_placements": 56,
+      "matching_choices_per_placement": 15,
+      "best_weak_conditioned_matching_millionths": [
+        518843,
+        518864
+      ],
+      "charge_only": {
+        "offered": 1048576,
+        "accepted": 463303,
+        "refused": 585273,
+        "probability_millionths": 442463,
+        "simultaneous_99_millionths": [
+          440219,
+          443462
+        ]
+      },
+      "charge_and_three_odd_pairs": {
+        "offered": 1048576,
+        "accepted": 855,
+        "refused": 1047721,
+        "probability_millionths": 797,
+        "simultaneous_99_millionths": [
+          725,
+          913
+        ]
+      },
+      "same_line_after_combined_flag": {
+        "offered": 855,
+        "accepted": 0,
+        "refused": 855,
+        "probability_millionths": 797,
+        "simultaneous_99_millionths": [
+          0,
+          9062
+        ]
+      },
+      "controls": {
+        "grouped_determinant": {
+          "offered": 1048576,
+          "accepted": 1048576,
+          "refused": 0,
+          "probability_millionths": 1000000,
+          "simultaneous_99_millionths": [
+            999992,
+            1000000
+          ]
+        },
+        "all_red": {
+          "offered": 1048576,
+          "accepted": 0,
+          "refused": 1048576,
+          "probability_millionths": 0,
+          "simultaneous_99_millionths": [
+            0,
+            8
+          ]
+        },
+        "line_without_intermediate_read": {
+          "offered": 1048576,
+          "accepted": 1048576,
+          "refused": 0,
+          "probability_millionths": 1000000,
+          "simultaneous_99_millionths": [
+            999992,
+            1000000
+          ]
+        }
+      }
+    }
+  }
+}
