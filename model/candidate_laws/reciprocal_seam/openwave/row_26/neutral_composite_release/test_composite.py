@@ -5,6 +5,7 @@ from fractions import Fraction
 from itertools import permutations
 
 import numpy as np
+import pytest
 
 from model.candidate_laws.reciprocal_seam.electric import CHARGE_THIRDS
 from model.candidate_laws.reciprocal_seam.openwave.row_26.neutral_composite_release import composite as body
@@ -22,6 +23,54 @@ def test_equal_mean_source_work_on_the_disjoint_circuit():
                 for f in (1, -1)]
         intervals[circuit] = np.mean([a["mean_interval_trillionths"] for a in arms], axis=0)
     assert intervals["rim"][1] < intervals["reference"][0]
+
+    # The disjoint writer brackets each target writer in bare work. Both
+    # disjoint recoveries exceed both target recoveries, excluding a single
+    # monotone function of bare work at these three measured energies.
+    for f in (1, -1):
+        target_work = panels[f"rim/{f}"]["work_interval_billionths"]
+        assert panels["reference/-1"]["work_interval_billionths"][1] < target_work[0]
+        assert target_work[1] < panels["reference/1"]["work_interval_billionths"][0]
+        target = release[f"t8/rim/g1/f{f:+d}"]["coherent_reread"]["translated_line"]
+        for g in (1, -1):
+            reference = release[f"t8/reference/g1/f{g:+d}"]["coherent_reread"]["translated_line"]
+            assert target["mean_interval_trillionths"][1] < reference["mean_interval_trillionths"][0]
+
+
+def test_archived_acquisitions_require_integer_counts():
+    for invalid in ([0.9, body.SHOTS], [False, body.SHOTS], ["0", body.SHOTS], [-1, body.SHOTS + 1]):
+        with pytest.raises(ValueError, match="stock-count inventory"):
+            body.stock_counts(invalid, 2)
+    with pytest.raises(ValueError):
+        body.check_record([1], [True], "receipt")
+    assert body.stock_counts([0, body.SHOTS], 2).tolist() == [0, body.SHOTS]
+
+
+def test_continuous_contiguity_monitor_prevents_translation():
+    labels, prefix, base, launch = body.release_basis()
+    width = len(body.filter_meter.SOURCE)
+    dim = len(launch) // len(labels)
+    blocks = [np.repeat((labels[:, j:j + width] != 0).all(axis=1), dim) for j in range(3)]
+    # A nonuniform diagonal source exercises the shared open-path topology.
+    h = body.release_hamiltonian(prefix, base, np.arange(body.WIDTH - 1), 1)
+    for j in range(len(blocks)):
+        for k in range(j):
+            assert h[blocks[j]][:, blocks[k]].count_nonzero() == 0
+
+    lines = body.translated_lines(labels, launch)
+    occupied_sum = np.repeat((labels != 0) @ np.arange(body.WIDTH), dim)
+    row, col = h.nonzero()
+    assert np.abs(occupied_sum[row] - occupied_sum[col]).max() == 1
+    home, = np.unique(occupied_sum[blocks[1]])
+    for direction in (-1, 1):
+        v = launch.copy()
+        for step in range(1, width + 1):
+            # Only paths displacing one stock index at every exchange can
+            # reach the neighbouring block in exactly eight exchanges.
+            v = h @ v
+            v[occupied_sum != home + direction * step] = 0
+        expected = (-0.5)**width * lines[1 + direction].ravel()
+        np.testing.assert_allclose(v, expected, rtol=0, atol=1e-14)
 
 
 def test_singlet_generator_against_all_113400_dressed_words():

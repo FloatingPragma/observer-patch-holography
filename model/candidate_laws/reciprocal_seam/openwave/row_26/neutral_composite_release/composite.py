@@ -194,7 +194,7 @@ def check_record(expected, actual, path):
     elif isinstance(expected, list) and isinstance(actual, list) and len(expected) == len(actual):
         for index, (left, right) in enumerate(zip(expected, actual)):
             check_record(left, right, f"{path}/{index}")
-    elif expected != actual:
+    elif type(expected) is not type(actual) or expected != actual:
         if isinstance(expected, (dict, list)) or isinstance(actual, (dict, list)):
             raise ValueError(f"{path}: different record shape or keys")
         raise ValueError(f"{path}: deposited {expected!r}, regenerated {actual!r}")
@@ -236,6 +236,15 @@ def stock_record(counts, pd, readers, vacancy_bin):
     }
 
 
+def stock_counts(values, categories):
+    """Validate a deposited integer count before conversion to machine integers."""
+    if (not isinstance(values, list) or len(values) != categories
+            or any(type(n) is not int or not 0 <= n <= SHOTS for n in values)
+            or sum(values) != SHOTS):
+        raise ValueError("Invalid stock-count inventory")
+    return np.array(values, dtype=np.int64)
+
+
 def sampled_stock_record(pd, tag, readers, vacancy_bin):
     counts = draw(pd, "body/" + tag, SHOTS)
     if tag != "t2/one_edge/g1/f-1":
@@ -254,11 +263,8 @@ def sampled_stock_record(pd, tag, readers, vacancy_bin):
     ticket = np.rint(scaled).astype("<i8")
     check_record(archive["probabilities_rounded_to_units_of_2^-36_sha256"],
                  sha256(ticket.tobytes()).hexdigest(), tag + "/Born law")
-    original = np.array(archive["numpy_2.5.1_counts"], dtype=np.int64)
-    pinned = np.array(archive["numpy_2.3.5_counts"], dtype=np.int64)
-    for bank in (original, pinned):
-        if bank.shape != pd.shape or bank.sum() != SHOTS or np.any(bank < 0):
-            raise ValueError(f"{tag}: invalid stock-count inventory")
+    original = stock_counts(archive["numpy_2.5.1_counts"], len(pd))
+    pinned = stock_counts(archive["numpy_2.3.5_counts"], len(pd))
     raw = np.array([original, pinned], dtype="<i8").tobytes()
     check_record("8154fc122fe21f26d3235bef6f57dffa007f794021330b3ceb285510488854fc",
                  sha256(raw).hexdigest(), tag + "/complete acquisitions")

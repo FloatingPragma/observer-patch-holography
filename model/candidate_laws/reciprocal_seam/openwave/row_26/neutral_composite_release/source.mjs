@@ -47,9 +47,10 @@ for (const [name, path] of Object.entries(request.walks)) {
 // Each isolated full exchange is the signed native unitary S, with amplitude +1
 // on every input. An electric dwell during the routing would add phases.
 for (let l = 0; l < 7; l++) for (let r = 0; r < 7; r++) {
-  const [term] = materialTerms(kernel, "exchange", l, r);
-  assert.deepEqual([term.left, term.right, term.amplitudeHalves, term.changeThirds],
-    [r, l, 2, kernel.electric_charge_thirds(r) - kernel.electric_charge_thirds(l)]);
+  assert.deepEqual(materialTerms(kernel, "exchange", l, r), [{
+    left: r, right: l, amplitudeHalves: 2, coin: null, collar: null,
+    changeThirds: kernel.electric_charge_thirds(r) - kernel.electric_charge_thirds(l),
+  }]);
 }
 const edgeKey = (a, b) => [Math.min(a, b), Math.max(a, b)].join("/");
 const restoration = {};
