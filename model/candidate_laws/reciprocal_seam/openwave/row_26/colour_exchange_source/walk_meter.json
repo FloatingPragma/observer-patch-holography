@@ -60,6 +60,19 @@
   "nonconstant_weight_l1": 1.029841354581,
   "copies_per_bank": 262144,
   "seed": 26031103,
+  "sampling_provenance": {
+    "kind": "seeded simulated pointer counts",
+    "generator": "Python random.Random, integer randrange",
+    "programmed_walk_law": "exact rational Ramsey bright probabilities at eight randomized depths",
+    "held_law": "ten terminal blue probabilities rounded to one trillion integer tickets",
+    "copies_per_source_sign": {
+      "walk": 262144,
+      "held_blue": 262144
+    },
+    "coverage": "four simultaneous two-sided Hoeffding intervals, at least 99 percent",
+    "single_forecast_design": "99 percent for one predicted population mean and half-width 0.01 hop",
+    "acceptance": "deterministic population comparisons and uniform operator error"
+  },
   "copies_for_99_percent_and_0_01_hop": 112386,
   "source_comparisons": [
     {
@@ -69,7 +82,11 @@
       ],
       "relative_sign": 1,
       "initial_mean_exchange": "2",
-      "ideal_range": 2.39861973696,
+      "predicted_mean_hops": 2.39861973696037,
+      "ideal_range": 2.39861973695958,
+      "walk_seed": 26031104,
+      "held_seed": 26031108,
+      "signed_meter_count": -15634,
       "dark_bright_counts_at_each_nonzero_depth": [
         [
           42614,
@@ -134,7 +151,11 @@
       ],
       "relative_sign": -1,
       "initial_mean_exchange": "2",
-      "ideal_range": 2.24145699277,
+      "predicted_mean_hops": 2.24145699277042,
+      "ideal_range": 2.24145699277009,
+      "walk_seed": 26031102,
+      "held_seed": 26031106,
+      "signed_meter_count": -55698,
       "dark_bright_counts_at_each_nonzero_depth": [
         [
           46463,

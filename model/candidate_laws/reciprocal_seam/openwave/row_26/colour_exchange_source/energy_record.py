@@ -78,7 +78,7 @@ def energy_predictor(moments, effects):
     assert abs(determinant) == 4200
     near, _ = score(effects, [min(b, probe.N-b) for b in range(probe.N)])
     # Work at fixed integer precision. The resulting operator error is bounded
-    # by its largest absolute row sum for every normalized preparation.
+    # by its largest absolute row sum for every normalized real preparation.
     rounded = near.applyfunc(lambda v: sp.Rational(picounits(v), SCALE))
     target = sp.Matrix(reflection_coordinates(rounded))
     coeff = list(A.inv() * target)

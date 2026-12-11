@@ -60,6 +60,15 @@ class TestEnergyBins(unittest.TestCase):
         self.assertGreater(error, 1)
         self.assertLess(gap, 0)
 
+    def test_correct_eigenvalues_with_distorted_frame(self):
+        energies, modes = eigh(self.twice/2)
+        # A nonunit column scale leaves HQ-QD effectively zero. The Gram
+        # estimate has to reject the resulting falsely normalized frame.
+        modes[:, 0] *= 1.0001
+        error, gap = binned.certify(self.twice, energies, modes, self.weights, self.target)
+        self.assertGreater(error, 1e-4)
+        self.assertGreater(gap, binned.SEPARATION)
+
     def test_full_certificate_replays(self):
         self.assertEqual(self.record, binned.result())
 

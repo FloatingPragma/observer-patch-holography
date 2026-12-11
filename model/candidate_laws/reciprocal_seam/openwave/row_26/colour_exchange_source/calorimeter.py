@@ -11,7 +11,8 @@ import numpy as np
 import sympy as sp
 
 from ....electric import CHARGE_THIRDS, swap_term
-from .native import ENROLL_SHA, MANIFEST, ring_addresses
+from .native import ring_addresses
+from .probe import input_record
 
 
 HERE = Path(__file__).resolve().parent
@@ -78,7 +79,7 @@ def local_weighing(swaps, placements):
         banks[label] = dict(
             odd_probability_by_bond=list(map(str, odds)), raised_counts=counts,
             total_exchange=mean, exact_exchange=str(sum(odds)),
-            interval=interval(mean, sqrt(10 * LOG_TAIL / (2 * SHOTS))),
+            interval=interval(mean, sampling_half_width(10)),
         )
     return banks
 
@@ -161,7 +162,13 @@ def interval(value, half):
     return [floor((value - half) * 10**7) / 10**7, ceil((value + half) * 10**7) / 10**7]
 
 
+def sampling_half_width(squared_weight_sum):
+    """Two-sided Hoeffding allowance for independent equal-sized binary banks."""
+    return sqrt(float(squared_weight_sum) * LOG_TAIL / (2 * SHOTS))
+
+
 def run():
+    binding = input_record()
     placements, swaps = contact_sector()
     weigh = local_weighing(swaps, placements)
     initial = np.zeros((len(placements), len(SOURCE)), int)
@@ -178,6 +185,9 @@ def run():
     fixed_row = grid[MARKS.index(4)]
     matched = held_control(fixed_row)
     limits = compatible_blue_range(fixed_row, (Fraction(1, 2), 0, Fraction(1, 2)), 0, 0)
+    # Each arm uses the mean of two diagonal entries and one real coherence.
+    # Test the deterministic contrast even allowing 2/GRID error in each arm.
+    assert matched[0] - matched[1] + 4/GRID < 0
     rng = np.random.default_rng(SEED + 1)
     control_counts = [int(rng.binomial(SHOTS, p)) for p in matched]
 
@@ -197,7 +207,7 @@ def run():
         weights = inverse.T * target
         estimate = float(offset + weights.dot(rates))
         # Independent bounded-score sums across the nine exposure banks.
-        width = sqrt(float(weights.dot(weights)) * LOG_TAIL / (2 * SHOTS))
+        width = sampling_half_width(weights.dot(weights))
         systematic = weight_error * (1 + sum(map(abs, map(float, weights))))
         checks[label] = dict(
             offset=offset,
@@ -208,20 +218,23 @@ def run():
         )
     held_count = int(rng.binomial(SHOTS, float((sp.Matrix(held) / GRID).dot(features))))
     measured = held_count / SHOTS
-    half = sqrt(LOG_TAIL / (2 * SHOTS)) + weight_error
+    half = sampling_half_width(1) + weight_error
     feature_intervals = []
     for i in range(9):
         weights = inverse.row(i)
         fitted = float(weights.dot(rates))
-        width = sqrt(float(weights.dot(weights)) * LOG_TAIL / (2 * SHOTS))
+        width = sampling_half_width(weights.dot(weights))
         feature_intervals.append(interval(fitted, width + weight_error * float(sum(map(abs, weights)))))
     contrast = (control_counts[0] - control_counts[1]) / SHOTS
-    direct_half = sqrt(LOG_TAIL / SHOTS) + 4 / GRID
-    assert contrast + direct_half < 0
+    direct_half = sampling_half_width(2) + 4 / GRID
     return dict(
-        release="20261203-electric-seams-v1",
-        enrollment_manifest_sha256=MANIFEST, enrollment_sha256=ENROLL_SHA,
-        ring=list(ring_addresses()), single_colour_labels=[1, 2, 3],
+        provenance="Numerical outcome laws and seeded binomial sampling illustrations.",
+        release=binding["release"], run=binding["run"],
+        enrollment_manifest_sha256=binding["manifest_sha256"],
+        enrollment_sha256=binding["enrollment_sha256"],
+        joint_collider_preparation_sha256=binding["joint_collider_preparation_sha256"],
+        collider_commit=binding["collider_commit"], wasm_sha256=binding["wasm_sha256"],
+        ring=binding["ordered_observers"], single_colour_labels=[1, 2, 3],
         blue_booking=BLUE_LAUNCH, blue_receiver=RECEIVER, source_sites=list(SOURCE),
         shots_per_bank=SHOTS, seed_local_work=SEED, seed_receiver=SEED + 1,
         local_work=weigh,
@@ -238,7 +251,9 @@ def run():
             exact_polynomial_order=ORDER, inverse_infinity_norm_upper=int(ceil(inverse_inf)),
             true_effects_rank=9,
         ),
-        held_source=dict(amplitudes_over_sqrt3=["1", "1", "i"], tomography_counts=counts,
+        held_source=dict(amplitudes_over_sqrt3=["1", "1", "i"],
+                         computed_bank_probabilities_rounded_to_10_places=[round(float(p), 10) for p in odds],
+                         tomography_counts=counts,
                          feature_intervals=feature_intervals,
                          reconstructions=checks, held_dwell=5, held_effect=held,
                          held_count=held_count, held_interval=interval(measured, half)),

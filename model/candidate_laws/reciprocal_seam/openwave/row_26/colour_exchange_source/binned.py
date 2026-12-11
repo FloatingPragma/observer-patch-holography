@@ -106,8 +106,7 @@ def result():
     complete = json.loads((probe.HERE / "energy_record.json").read_bytes())["complete_energy"]
     old_span = complete["polynomial_max_ceil"] - complete["polynomial_min_floor"]
     return {
-        "manifest_sha256": binding["manifest_sha256"],
-        "ordered_observers": binding["ordered_observers"],
+        **binding,
         "blue_launch_and_range_origin": energy.BLUE_HOME, "real_green_homes": list(energy.HOMES),
         "exchange_dwell": energy.DWELL, "internal_energy_bin_edges": [str(v) for v in EDGES],
         "weights_denominator": WEIGHT_SCALE, "range_weight_numerators": weights.tolist(),

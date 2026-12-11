@@ -1,7 +1,12 @@
 {
+  "provenance": "Numerical outcome laws and seeded binomial sampling illustrations.",
   "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
   "enrollment_manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
   "enrollment_sha256": "ceadc65ccf5ecddb10b0c4d74b8270d875116f25f8c075df2a576d2b36b5467e",
+  "joint_collider_preparation_sha256": "c0b06edd390a4f13201fbd8bb08ca1d298f60ffe7859b3af9f1bce44e0098ced",
+  "collider_commit": "1fe8ebffd533269d62452c7ec92f0a6fc13eb150",
+  "wasm_sha256": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0",
   "ring": [
     1557806850,
     1557806145,
@@ -350,6 +355,17 @@
       "1",
       "1",
       "i"
+    ],
+    "computed_bank_probabilities_rounded_to_10_places": [
+      0.3349812209,
+      0.0455767935,
+      0.0607446897,
+      0.1100013025,
+      0.0877375938,
+      0.0885110603,
+      0.0617320644,
+      0.0507544703,
+      0.0183180251
     ],
     "tomography_counts": [
       702074,

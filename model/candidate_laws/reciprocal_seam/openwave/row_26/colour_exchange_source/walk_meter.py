@@ -96,28 +96,39 @@ def draw_blue_histogram(prob, rng):
     return hist
 
 
-def sample(moments, effects, sign, error):
-    """Consume only depth and binary Ramsey records. Reserve other copies for the blue count."""
+def source_comparison(moments, effects, sign, error):
+    """Compare the population meter statistic with independent terminal blue probabilities."""
     # The green source is supported at homes 4 and 6. Blue is sharp at 0.
     v = sp.Matrix([0, 1, 0, sign, 0])
     def mean(matrix):
         return Fraction((v.T * matrix * v)[0] / 2)
 
-    rng_walk, rng_hold = Random(SEED + sign), Random(SEED + sign + 4)
+    bright = [(1 + mean(moments[n])) / 2 for n in DEPTHS[1:]]
+    blue = [mean(re) for re, im in effects]
+    range_mean = sum(p * min(b, probe.N-b) for b, p in enumerate(blue))
+    meter_mean = (WEIGHTS[0] + sum(c*(2*p-1) for c, p in zip(WEIGHTS[1:], bright, strict=True))) / SCALE
+    assert 5 * (1 - mean(moments[1])) == 2
+    assert all(0 <= p <= 1 for p in bright)
+    assert abs(meter_mean-range_mean) + Fraction(1, 10**65) <= Fraction(error, SCALE)
+    return bright, blue, meter_mean, range_mean
+
+
+def sample(bright_prob, blue_prob, sign, error):
+    """Seeded counts illustrate the sampling uncertainty of the two separate banks."""
+    walk_seed, held_seed = SEED + sign, SEED + sign + 4
+    rng_walk, rng_hold = Random(walk_seed), Random(held_seed)
     span = sum(abs(c) for c in WEIGHTS[1:])
     cumulative = list(accumulate(abs(c) for c in WEIGHTS[1:]))
-    plus = [(1 + mean(moments[n])) / 2 for n in DEPTHS[1:]]
-    counts = [[0, 0] for _ in plus]
+    counts = [[0, 0] for _ in bright_prob]
     signed = 0
     for _ in range(SHOTS):
         i = bisect_right(cumulative, rng_walk.randrange(span))
-        p = plus[i]
+        p = bright_prob[i]
         bright = rng_walk.randrange(p.denominator) < p.numerator
         counts[i][int(bright)] += 1
         signed += (1 if WEIGHTS[1 + i] > 0 else -1) * (1 if bright else -1)
     estimate = Fraction(WEIGHTS[0], SCALE) + Fraction(span * signed, SCALE * SHOTS)
     radius = span / SCALE * sqrt(2 * log(800) / SHOTS) + error / SCALE
-    blue_prob = [mean(re) for re, im in effects]
     hist = draw_blue_histogram(blue_prob, rng_hold)
     hops = [min(b, probe.N - b) for b in range(probe.N)]
     held = sum(r * n for r, n in zip(hops, hist, strict=True)) / SHOTS
@@ -126,8 +137,7 @@ def sample(moments, effects, sign, error):
     def interval(x, half):
         return [floor((float(x) - half) * 10**8) / 10**8, ceil((float(x) + half) * 10**8) / 10**8]
 
-    return dict(green_homes=[4, 6], relative_sign=sign, initial_mean_exchange="2",
-                ideal_range=round(float(sum(p * r for p, r in zip(blue_prob, hops, strict=True))), 11),
+    return dict(walk_seed=walk_seed, held_seed=held_seed, signed_meter_count=signed,
                 dark_bright_counts_at_each_nonzero_depth=counts,
                 inferred_hops=float(estimate), inferred_interval=interval(estimate, radius),
                 held_blue_histogram=hist, held_hops=held, held_interval=interval(held, held_radius))
@@ -140,22 +150,37 @@ def report():
     hops = [min(b, probe.N-b) for b in range(probe.N)]
     target, _ = energy.score(effects, hops)
     _, error = fixed_meter(moments, target)
-    for sign in (-1, 1):
-        state = sp.Matrix([0, 1, 0, sign, 0])
-        assert (state.T * (sp.eye(5) - moments[1]) * state)[0] * 5 / 2 == 2
+    assert error <= 2
     single_range = sum(abs(c) for c in WEIGHTS[1:]) / SCALE
     n99 = ceil(2 * single_range**2 * log(200) / (0.01 - error / SCALE)**2)
-    arms = [sample(moments, effects, sign, error) for sign in (1, -1)]
-    for arm in arms:
-        for interval in ("inferred_interval", "held_interval"):
-            lo, hi = arm[interval]
-            assert lo < arm["ideal_range"] < hi
-    assert arms[0]["inferred_interval"][0] > arms[1]["inferred_interval"][1]
+    arms = []
+    contrasts = []
+    for sign in (1, -1):
+        bright, blue, predicted, released = source_comparison(moments, effects, sign, error)
+        contrasts.append((predicted, released))
+        arms.append(dict(green_homes=[4, 6], relative_sign=sign, initial_mean_exchange="2",
+                         predicted_mean_hops=round(float(predicted), 14),
+                         ideal_range=round(float(released), 14),
+                         **sample(bright, blue, sign, error)))
+    # Opposite source signs at equal initial energy have distinct population
+    # means. Both calculated contrasts exceed the certified operator uncertainty.
+    for plus, minus in zip(*contrasts, strict=True):
+        assert plus-minus > Fraction(2*error, SCALE)
     return dict(source=probe.input_record(), blue_launch=energy.BLUE_HOME, green_homes=list(energy.HOMES),
                 target="mean blue hop distance from its launch owner after action four; real source density",
                 path_count=10, allowed_depths=[0, MAX_DEPTH], used_depths=list(DEPTHS),
                 weights_in_trillionths=list(WEIGHTS), uniform_error_picohops=error,
                 nonconstant_weight_l1=single_range, copies_per_bank=SHOTS, seed=SEED,
+                sampling_provenance={
+                    "kind": "seeded simulated pointer counts",
+                    "generator": "Python random.Random, integer randrange",
+                    "programmed_walk_law": "exact rational Ramsey bright probabilities at eight randomized depths",
+                    "held_law": "ten terminal blue probabilities rounded to one trillion integer tickets",
+                    "copies_per_source_sign": {"walk": SHOTS, "held_blue": SHOTS},
+                    "coverage": "four simultaneous two-sided Hoeffding intervals, at least 99 percent",
+                    "single_forecast_design": "99 percent for one predicted population mean and half-width 0.01 hop",
+                    "acceptance": "deterministic population comparisons and uniform operator error",
+                },
                 copies_for_99_percent_and_0_01_hop=n99, source_comparisons=arms)
 
 
