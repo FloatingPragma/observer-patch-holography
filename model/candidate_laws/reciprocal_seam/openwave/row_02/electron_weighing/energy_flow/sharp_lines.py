@@ -32,6 +32,12 @@ def spectral_vectors(hamiltonian):
 
 def observe(modes, position, bond_moment):
     """Terminal strengths of three calibrated success filters and their refused weights."""
+    for probe in (position, bond_moment, position + bond_moment):
+        # A Hermitian matrix's spectral norm is bounded by the maximum absolute
+        # row sum. This makes I - K†K positive for K = probe / PROBE_SCALE on
+        # every input, including superpositions outside the four filtered lines.
+        assert probe.is_hermitian
+        assert max(sum(abs(entry) for entry in row) for row in probe.tolist()) <= PROBE_SCALE
     out = {}
     norms = [sp.expand(v.dot(v)) for v in modes]
     for k in INPUTS:

@@ -49,6 +49,19 @@ class SharpLines(unittest.TestCase):
             lo, hi = map(Q, fit["rest_interval"])
             self.assertTrue(left < lo <= hi < right)
 
+    def test_invalid_probe_on_an_unprepared_line(self):
+        h, _ = guide_energy()
+        modes = sharp_lines.spectral_vectors(h)
+        # This probe gives zero success on every prepared line and success
+        # weight four on omitted line 1. The filter must exist on both.
+        u = modes[1]
+        self.assertNotIn(1, sharp_lines.INPUTS)
+        bad_probe = (2 * sharp_lines.PROBE_SCALE / u.dot(u) * u * u.T).applyfunc(sp.simplify)
+        for k in sharp_lines.INPUTS:
+            self.assertEqual(sp.expand(u.dot(modes[k])), 0)
+        with self.assertRaises(AssertionError):
+            sharp_lines.observe(modes, sp.zeros(6), bad_probe)
+
     def test_ground_line_aperture(self):
         # Every exchange and its local energy moment annihilate the uniform
         # line. The gradient of the bounded position has two endpoint terms.

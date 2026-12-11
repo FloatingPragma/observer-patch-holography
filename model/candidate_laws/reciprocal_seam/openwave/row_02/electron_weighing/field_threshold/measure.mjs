@@ -59,9 +59,13 @@ function prepare(loaded, pulse) {
     colours.forEach((a,i) => stocks.set(BigInt(a), i+1));
   }
   const field = new ElectricField(edges, chart.faces, loaded ? chargedPreparation : []);
+  let circulation = rational(0);
   for (const [a,b] of pairs([...pulseFace, pulseFace[0]])) {
     const prior = field.read(a,b);
     field.write(a,b,rational(prior.n + BigInt(pulse)*prior.d, prior.d));
+    const flux = field.read(a,b);
+    assert.deepEqual(field.read(b,a), rational(-flux.n,flux.d));
+    circulation = rational(circulation.n*flux.d + flux.n*circulation.d, circulation.d*flux.d);
   }
   const history = [readLocal(field, stocks).outward_thirds];
   for (let mark=0; mark<5; mark++) {
@@ -70,17 +74,18 @@ function prepare(loaded, pulse) {
   }
   for (const [address,label] of stocks)
     assert.deepEqual(field.enclosed([address]), rational(kernel.electric_charge_thirds(label)));
-  return {field, stocks, history};
+  return {field, stocks, history, circulation: showFraction(circulation)};
 }
 
 function assay(loaded, pulse, operation) {
   const terms = materialTerms(kernel, operation, 0, loaded ? 6 : 0);
   let chargeAtHome = 0, chargeAtEither = 0;
-  let before, history;
+  let before, history, circulation;
   const outcomes = terms.map((term,index) => {
     const trial = prepare(loaded, pulse);
     const {field, stocks} = trial;
     history = trial.history;
+    circulation = trial.circulation;
     before = readLocal(field, stocks);
     const record = field.compare(kernel,operation,stocks,home,peer,index);
     assert.deepEqual(record.term,term);
@@ -96,7 +101,8 @@ function assay(loaded, pulse, operation) {
             transfer_thirds: term.changeThirds, after};
   });
   assert.equal(terms.reduce((s,t) => s+t.amplitudeHalves**2, 0), 4);
-  return {home_outward_thirds_by_field_mark: history, before, outcomes,
+  return {initial_driven_face_circulation_thirds: circulation,
+          home_outward_thirds_by_field_mark: history, before, outcomes,
           lower_at_home: chargeAtHome/4, lower_at_either_endpoint: chargeAtEither/4};
 }
 
@@ -118,7 +124,7 @@ function checkConservation() {
 }
 
 const panels = [-10000,0,10000].map(pulse => ({
-  pulse_thirds: pulse, empty: assay(false,pulse,'repair'),
+  added_flux_per_seam_thirds: pulse, empty: assay(false,pulse,'repair'),
   supplied_double: assay(true,pulse,'repair'), repair_withheld: assay(true,pulse,'withhold'),
 }));
 const receipt = {
@@ -130,5 +136,5 @@ const receipt = {
 const out = new URL('readings.json', import.meta.url);
 if (mode === '--write') writeFileSync(out, JSON.stringify(receipt, null, 2)+'\n');
 else assert.deepEqual(JSON.parse(readText(out)), receipt);
-console.log(JSON.stringify(panels.map(({pulse_thirds,empty,supplied_double}) =>
-  [pulse_thirds,empty.before.outward_thirds,empty.lower_at_either_endpoint,supplied_double.lower_at_either_endpoint])));
+console.log(JSON.stringify(panels.map(({added_flux_per_seam_thirds,empty,supplied_double}) =>
+  [added_flux_per_seam_thirds,empty.before.outward_thirds,empty.lower_at_either_endpoint,supplied_double.lower_at_either_endpoint])));

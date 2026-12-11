@@ -45,13 +45,21 @@ class FieldThresholdTest(unittest.TestCase):
         impulse = impulse_at_birth(self.wiring)
         self.assertEqual(impulse[:3], [0, 0, Fraction(-1, 81)])
         self.assertEqual(impulse[-1], Fraction(-43, 19683))
-        self.assertEqual([p["pulse_thirds"] for p in self.data["panels"]], [-10000, 0, 10000])
+        self.assertEqual([p["added_flux_per_seam_thirds"] for p in self.data["panels"]], [-10000, 0, 10000])
         baseline = self.data["panels"][1]
+        self.assertEqual(len(self.data["driven_face"]), 6)
+        self.assertEqual([baseline[name]["initial_driven_face_circulation_thirds"]
+                          for name in ("empty", "supplied_double", "repair_withheld")],
+                         ["0", "-9", "-9"])
         for panel in self.data["panels"]:
+            per_seam = panel["added_flux_per_seam_thirds"]
             for name in ("empty", "supplied_double", "repair_withheld"):
+                circulation = Fraction(panel[name]["initial_driven_face_circulation_thirds"])
+                silent = Fraction(baseline[name]["initial_driven_face_circulation_thirds"])
+                self.assertEqual(circulation - silent, len(self.data["driven_face"]) * per_seam)
                 path = list(map(Fraction, panel[name]["home_outward_thirds_by_field_mark"]))
                 reference = list(map(Fraction, baseline[name]["home_outward_thirds_by_field_mark"]))
-                self.assertEqual(path, [base + panel["pulse_thirds"]*gain for base, gain in zip(reference, impulse)])
+                self.assertEqual(path, [base + per_seam*gain for base, gain in zip(reference, impulse)])
             self.assertEqual(panel["supplied_double"]["before"], panel["repair_withheld"]["before"])
             self.assertEqual([Fraction(v) for v in panel["empty"]["before"]["charges_thirds"]], [0, 0])
 
@@ -60,7 +68,7 @@ class FieldThresholdTest(unittest.TestCase):
             for name, initial, expected in (("empty", [0, 0], [([0, 0], 2, 0)]),
                                            ("repair_withheld", [0, 2], [([0, 2], 2, 0)]),
                                            ("supplied_double", [0, 2], [([1, 1], 1, 0), ([1, 1], -1, -3)]*2)):
-                with self.subTest(pulse=panel["pulse_thirds"], preparation=name):
+                with self.subTest(pulse=panel["added_flux_per_seam_thirds"], preparation=name):
                     trial = panel[name]
                     self.assertEqual(trial["before"]["sharp_loads"], initial)
                     self.assertEqual([int(q) for q in trial["before"]["charges_thirds"]],

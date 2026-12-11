@@ -169,6 +169,43 @@ function circuitWithLiveField(prepared, ticksAfter, retrace = false) {
     moving_circulations: movingCirculations, held_circulations: heldCirculations};
 }
 
+function surveyTurns(prepared) {
+  const cases = [[-3, 4], [-1, 3], [0, 0], [1, 2], [2, -3]];
+  const pairedSurveys = [], terminalFields = [];
+  for (const [j, owner] of path.entries()) {
+    const staged = restored(prepared);
+    const start = path.indexOf(home), towardOwner = Math.sign(j - start);
+    for (let i = start; i !== j; i += towardOwner) {
+      book(staged, "exchange", path[i], path[i + towardOwner]);
+    }
+    const balanced = word(staged);
+    assert.deepEqual(balanced, source.balanced.words[j]);
+    for (const [turns, fieldSteps] of cases) {
+      const state = restored(balanced);
+      let location = j;
+      for (let hop = 0; hop < Math.abs(turns) * path.length; hop++) {
+        const next = (location + Math.sign(turns) + path.length) % path.length;
+        const crossing = book(state, "exchange", path[location], path[next]);
+        assert.deepEqual(crossing.before, [5, 0]);
+        assert.equal(crossing.term.changeThirds, 3);
+        location = next;
+      }
+      assert.equal(path[location], owner);
+      assert.deepEqual(word(state).stocks, balanced.stocks);
+      for (let i = 0; i < Math.abs(fieldSteps); i++) state.field.step(rational(1, 3), fieldSteps < 0);
+      const before = word(state).field;
+      state.field.step();
+      const after = word(state).field;
+      const magnetic = chart.faces.map(face => showFraction(state.field.faces.get(face.join(",")).magnetic));
+      pairedSurveys.push([j, turns, fieldSteps, before, after]);
+      terminalFields.push([j, turns, fieldSteps, after, magnetic]);
+    }
+  }
+  return {turns_and_subsequent_field_steps: cases, preparations: pairedSurveys.length,
+    paired_electric_surveys_sha256: hash(JSON.stringify(pairedSurveys)),
+    terminal_electric_and_face_sha256: hash(JSON.stringify(terminalFields))};
+}
+
 function fly(prepared, order, flightOp, clockOp) {
   const state = restored(prepared);
   const hand = [clock(state)];
@@ -239,7 +276,7 @@ const output = {run: source.run, release: JSON.parse(manifestText).release, mani
   birth_owners: [a, b], birth_service_address: source.replica_birth_rank_address, path, launch: home,
   clock_owners: [a, clockPeer], services_per_edge: 1, orders: all.length,
   hits_lexicographic_edge_order: hits, endpoint_totals: counts, winding_comparisons: workPanels,
-  circuit_field_readings: circuitFields,
+  circuit_field_readings: circuitFields, completed_turn_surveys: surveyTurns(prepared),
   left_to_right: leftFirst, right_to_left: rightFirst, transport_held: parked, clock_held: stoppedClock};
 if (mode === "--write") writeFileSync(local("flight.json"), JSON.stringify(output, null, 2) + "\n");
 else assert.deepEqual(output, JSON.parse(normalized(local("flight.json"))));

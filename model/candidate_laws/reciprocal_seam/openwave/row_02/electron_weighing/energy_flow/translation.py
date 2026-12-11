@@ -78,8 +78,8 @@ def finite_controls():
     return opened, periodic, momentum
 
 
-def trap_gap(coefficients):
-    """Enclose the first angular frequency on the infinite lift in neutral-clock units."""
+def return_lines(coefficients):
+    """Enclose two angular frequencies visible in the sharp return on the infinite lift."""
     positions = range(-16, 21)
 
     def potential(n):
@@ -103,20 +103,28 @@ def trap_gap(coefficients):
             last = pivot
         return negatives
 
-    levels = (
-        (Fraction("0.8221384973"), Fraction("0.8221384974")),
-        (Fraction("0.9889167115"), Fraction("0.9889167116")),
-    )
+    levels = {
+        0: (Fraction("0.8221384973"), Fraction("0.8221384974")),
+        1: (Fraction("0.9889167115"), Fraction("0.9889167116")),
+        9: (Fraction("2.7843979411"), Fraction("2.7843979412")),
+        10: (Fraction("2.8032542753"), Fraction("2.8032542754")),
+    }
     # All omitted words have |k| >= 3. Complete the square in
     # V - 3 k²/4 - 1/72 and use positivity of the exterior graph Laplacian.
     for a, b, c in coefficients:
         excess = c - Fraction(3, 4)
         assert excess > 0 and a - Fraction(1, 72) - b*b / (4*excess) >= 0
-    assert Fraction(3*9, 4) + Fraction(1, 72) > levels[-1][1]
-    for i, (low, high) in enumerate(levels):
+    exterior_lower = Fraction(3*9, 4) + Fraction(1, 72)
+    centre_diagonal = potential(2) + 1
+    for i, (low, high) in levels.items():
+        assert high < exterior_lower
         assert count_below(low, cut=True) == i
         assert count_below(high, cut=False) == i + 1
-    return levels, (levels[1][0] - levels[0][1], levels[1][1] - levels[0][0])
+        # An even mode with a node at site 1 would have this exact eigenvalue.
+        # An odd mode vanishes at site 2, so it cannot also vanish at site 1.
+        assert not low <= centre_diagonal <= high
+    return {(i, j): (levels[j][0] - levels[i][1], levels[j][1] - levels[i][0])
+            for i, j in ((0, 1), (9, 10))}
 
 
 if __name__ == "__main__":
@@ -124,5 +132,5 @@ if __name__ == "__main__":
     for residue, triple in enumerate(coefficients):
         print(residue, *(str(x) for x in triple))
     finite_controls()
-    _, bounds = trap_gap(coefficients)
-    print("fundamental angular frequency bounds", *(str(x) for x in bounds))
+    for (i, j), bounds in return_lines(coefficients).items():
+        print(f"E{j} - E{i} angular frequency bounds", *(str(x) for x in bounds))

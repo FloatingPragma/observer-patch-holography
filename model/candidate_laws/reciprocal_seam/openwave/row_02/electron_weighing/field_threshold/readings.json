@@ -33,8 +33,9 @@
   },
   "panels": [
     {
-      "pulse_thirds": -10000,
+      "added_flux_per_seam_thirds": -10000,
       "empty": {
+        "initial_driven_face_circulation_thirds": "-60000",
         "home_outward_thirds_by_field_mark": [
           "0",
           "0",
@@ -83,6 +84,7 @@
         "lower_at_either_endpoint": 0
       },
       "supplied_double": {
+        "initial_driven_face_circulation_thirds": "-60009",
         "home_outward_thirds_by_field_mark": [
           "3/2",
           "5/6",
@@ -197,6 +199,7 @@
         "lower_at_either_endpoint": 1
       },
       "repair_withheld": {
+        "initial_driven_face_circulation_thirds": "-60009",
         "home_outward_thirds_by_field_mark": [
           "3/2",
           "5/6",
@@ -246,8 +249,9 @@
       }
     },
     {
-      "pulse_thirds": 0,
+      "added_flux_per_seam_thirds": 0,
       "empty": {
+        "initial_driven_face_circulation_thirds": "0",
         "home_outward_thirds_by_field_mark": [
           "0",
           "0",
@@ -296,6 +300,7 @@
         "lower_at_either_endpoint": 0
       },
       "supplied_double": {
+        "initial_driven_face_circulation_thirds": "-9",
         "home_outward_thirds_by_field_mark": [
           "3/2",
           "5/6",
@@ -410,6 +415,7 @@
         "lower_at_either_endpoint": 1
       },
       "repair_withheld": {
+        "initial_driven_face_circulation_thirds": "-9",
         "home_outward_thirds_by_field_mark": [
           "3/2",
           "5/6",
@@ -459,8 +465,9 @@
       }
     },
     {
-      "pulse_thirds": 10000,
+      "added_flux_per_seam_thirds": 10000,
       "empty": {
+        "initial_driven_face_circulation_thirds": "60000",
         "home_outward_thirds_by_field_mark": [
           "0",
           "0",
@@ -509,6 +516,7 @@
         "lower_at_either_endpoint": 0
       },
       "supplied_double": {
+        "initial_driven_face_circulation_thirds": "59991",
         "home_outward_thirds_by_field_mark": [
           "3/2",
           "5/6",
@@ -623,6 +631,7 @@
         "lower_at_either_endpoint": 1
       },
       "repair_withheld": {
+        "initial_driven_face_circulation_thirds": "59991",
         "home_outward_thirds_by_field_mark": [
           "3/2",
           "5/6",

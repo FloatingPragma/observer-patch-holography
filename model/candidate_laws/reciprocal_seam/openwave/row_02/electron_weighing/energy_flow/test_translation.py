@@ -39,12 +39,13 @@ def test_open_and_periodic_directions():
     assert momentum.eigenvals() == {0: 2, sp.sqrt(3)/2: 2, -sp.sqrt(3)/2: 2}
 
 
-def test_fundamental_gap_and_detector_reflection():
+def test_two_sharp_return_lines_and_detector_reflection():
     words = json.loads(translation.WORDS.read_bytes())
     coefficients = translation.winding_potentials(words)
-    levels, gap = translation.trap_gap(coefficients)
-    assert levels[0][1] < levels[1][0]
-    assert gap == (Q("0.1667782141"), Q("0.1667782143"))
+    lines = translation.return_lines(coefficients)
+    assert lines[(0, 1)] == (Q("0.1667782141"), Q("0.1667782143"))
+    assert lines[(9, 10)] == (Q("0.0188563341"), Q("0.0188563343"))
+    assert 0 < lines[(9, 10)][1] < lines[(0, 1)][0]
     # n -> 4-n exchanges the two half-lines about site 2. Verify each residue
     # symbolically, including j=5 for which the quotient changes by another turn.
     k = sp.Symbol("k", integer=True)
@@ -68,7 +69,7 @@ def test_field_surveys_recover_winding_after_unequal_free_appointments():
     gains = field_turns.turn_calibrations(words, curl)
     assert {ratio for ratio, _, _ in gains} == {sp.Rational(19, 3)}
     assert [gain for _, _, gain in gains] == [Q(4,3), Q(7,6), 1] * 2
-    replay = []
+    replay, paired_surveys = [], []
     for j, calibration in enumerate(gains):
         base = list(map(Q, words["balanced"]["words"][j]["field"]))
         wound = list(map(Q, words["wound"]["words"][j]["field"]))
@@ -82,6 +83,7 @@ def test_field_surveys_recover_winding_after_unequal_free_appointments():
             field.step()
             after = sp.Matrix([field.read(*edge) for edge in edges])
             assert field_turns.read_turn(curl, calibration, before, after) == k
+            paired_surveys.append([j, k, elapsed, list(map(str, before)), list(map(str, after))])
             magnetic = sp.Matrix([field._magnetic[face] for face in faces])
             replay.append([j, k, elapsed, list(map(str, after)), list(map(str, magnetic))])
             assert field_turns.invariants(curl, after, magnetic) == field_turns.invariants(
@@ -93,7 +95,13 @@ def test_field_surveys_recover_winding_after_unequal_free_appointments():
     before = field_turns.invariants(curl, e, zero)
     after = field_turns.invariants(curl, e - sp.Matrix(shift), zero)
     assert (after[0]-before[0], after[1]-before[1]) == (0, -1)
-    # Exact complete outputs from the pinned Collider field reader on the same
-    # 30 bookings, in the registered edge and face order.
-    raw = json.dumps(replay, separators=(",", ":")).encode()
-    assert sha256(raw).hexdigest() == "b059b925f656415552bc8d2a3057cfb3a4b2200e9a8b8f74cc2ba42d5d38c960"
+    # flight.mjs obtains these pairs by walking the stock through each signed
+    # turn in the pinned Collider. The calculation above constructs its initial
+    # fields independently from the difference between the two deposited words.
+    flight = json.loads((translation.WORDS.parent.parent / "dispersion_scale/flight.json").read_bytes())
+    native = flight["completed_turn_surveys"]
+    assert native["preparations"] == len(paired_surveys) == 30
+    assert native["turns_and_subsequent_field_steps"] == [row[1:3] for row in paired_surveys[:5]]
+    for records, key in [(paired_surveys, "paired_electric_surveys_sha256"),
+                         (replay, "terminal_electric_and_face_sha256")]:
+        assert sha256(json.dumps(records, separators=(",", ":")).encode()).hexdigest() == native[key]
