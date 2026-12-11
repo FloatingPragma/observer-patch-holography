@@ -1,0 +1,5 @@
+# Do the colour and charge witnesses survive an actual subthreshold filter?
+
+The finite twelve-site energy, thresholds and joint readings of both frozen rational trial rays are known. A low mean energy alone allows the tag to come from a small high-energy tail. On each unchanged ray, apply the complete native exchange-and-electric operator as literal dressed swaps and electric prefix readings. Compute the exact energy variance. Use the certified lower fragment floor and the spectral theorem to bound the probability of any energy at or above that floor. Transfer both the joint and charge-only event probabilities to the normalized subthreshold preparation with trace distance. Retain every spatial-association failure.
+
+On the same metered generator, carry the normalized filtered preparation over a total exposure of up to 1,000 inverse exchange-energy units. Bound the change of each detector event by the energy spread times exposure plus the error of the filter. Test whether the three-odd rate on charge-selected trials still beats one third throughout. Exposure here is set by this meter. The primary material release and the parked drive remain the controls.
