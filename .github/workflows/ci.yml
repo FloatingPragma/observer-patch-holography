@@ -159,6 +159,13 @@ jobs:
           python -B -W error -m model.candidate_laws.reciprocal_seam.openwave.row_14.companion_spectroscopy.measure --verify
           python -B -W error -m model.candidate_laws.reciprocal_seam.openwave.row_29.occupation_counters.measure
           python -B -W error -m model.candidate_laws.reciprocal_seam.openwave.experiments.native_record_provenance.measure
+      - name: Release the filtered neutral singlet and check its translation work
+        if: matrix.suite == 'bound-matter'
+        run: |
+          pkg=model.candidate_laws.reciprocal_seam.openwave.row_26.neutral_composite_release
+          python -B -W error -m "$pkg.translation" --verify
+          python -B -W error -m "$pkg.early_release" --verify
+          python -B -W error -m "$pkg.composite" --verify
       - name: Fetch the two Collider modules used by the charged-area survey
         if: matrix.suite == 'bound-matter'
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -246,6 +253,8 @@ jobs:
             /docs/LSS/data/player-electric/face.json
       - name: Check the signed native columns for the material release
         run: python -B -O -W error -m model.candidate_laws.reciprocal_seam.openwave.row_26.material_equivalence.kernel --collider .ci/row26-material
+      - name: Wind and unwind the neutral probe's sources in the Collider
+        run: python -B -W error -m model.candidate_laws.reciprocal_seam.openwave.row_26.neutral_composite_release.source --collider .ci/row26-material
       - name: Reproduce passive source weighing and the exterior probe comparison
         run: |
           pkg=model.candidate_laws.reciprocal_seam.openwave.row_26.passive_weighing
