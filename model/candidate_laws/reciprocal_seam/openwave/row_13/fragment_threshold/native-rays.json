@@ -9,7 +9,24 @@
       "expected_energy": "64958111515673786060906658149/43568153848268995159115580024",
       "electric_energy": "5395038297596289702607008445/5446019231033624394889447503",
       "joint_probability": "964410906733949549550043267/9681811966281998924247906672",
-      "conditional_colour_probability": "964410906733949549550043267/2015266009044407660574788896"
+      "conditional_colour_probability": "964410906733949549550043267/2015266009044407660574788896",
+      "subthreshold_persistence": {
+        "filter_below_energy": "3799/2500",
+        "exact_variance": "1352761703929516208187559241465305163/1898184029746436452057502018594402680918879566373947840576",
+        "above_filter_probability_at_most": "528422540597467268823265328697384829296875/608453696536627610713460800060682652971780691706991385439561",
+        "sigma_upper": "3337/125000000000000",
+        "own_meter_exposure": {
+          "0": {
+            "uniform_event_error_at_most": "931917/1000000000000000",
+            "three_odd_given_charge_lower_millionths": 478552
+          },
+          "1000": {
+            "uniform_event_error_at_most": "27627917/1000000000000000",
+            "three_odd_given_charge_lower_millionths": 478552
+          }
+        },
+        "protocol_sha256": "be3901e1249ad22f286d0720e900b51631143fff67191761b832e833be234747"
+      }
     },
     "charged": {
       "trial_sha256": "5b0a7985caa80b302db7da04e5b99834f17fa676ea93c4f7a898857ffd7c776b",
@@ -19,7 +36,24 @@
       "expected_energy": "32972357248616514476216416111/22918782973940800811978528106",
       "electric_energy": "10813156133688023486642097239/11459391486970400405989264053",
       "joint_probability": "2260970513452801174179789749/7639594324646933603992842702",
-      "conditional_colour_probability": "2260970513452801174179789749/4743353636328386210076592236"
+      "conditional_colour_probability": "2260970513452801174179789749/4743353636328386210076592236",
+      "subthreshold_persistence": {
+        "filter_below_energy": "3693/2500",
+        "exact_variance": "163556692992022624241943951367812871/262635306503299368995500617481304468034689852593115973618",
+        "above_filter_probability_at_most": "511114665600070700756074848024415221875000/1219006338379734038373127652290159873236500857714967136622441",
+        "sigma_upper": "6239/250000000000000",
+        "own_meter_exposure": {
+          "0": {
+            "uniform_event_error_at_most": "25901/40000000000000",
+            "three_odd_given_charge_lower_millionths": 476660
+          },
+          "1000": {
+            "uniform_event_error_at_most": "1024141/40000000000000",
+            "three_odd_given_charge_lower_millionths": 476660
+          }
+        },
+        "protocol_sha256": "be3901e1249ad22f286d0720e900b51631143fff67191761b832e833be234747"
+      }
     }
   }
 }
