@@ -1,0 +1,675 @@
+{
+  "run": "level202-r7904",
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "collider_commit": "137ed066329209f82bab318f26ec8f11eb942359",
+  "sha256": {
+    "wasm": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916",
+    "electric_reader": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+    "wiring": "9ad23f0c879985a8aa91f055557dd4c89b409ddb6d7d7e64e92da3f6095367d0"
+  },
+  "birth_offsets": [
+    1557806150,
+    1557806151
+  ],
+  "booking_rank": 49,
+  "compensation_offsets": [
+    1557806887,
+    1557806886,
+    1557806169
+  ],
+  "driven_face": [
+    1557806168,
+    1557806884,
+    1557806887,
+    1557806886,
+    1557806169,
+    1557806171
+  ],
+  "nonzero_native_terms": {
+    "repair": 55,
+    "exchange": 49,
+    "withhold": 49
+  },
+  "panels": [
+    {
+      "pulse_thirds": -10000,
+      "empty": {
+        "home_outward_thirds_by_field_mark": [
+          "0",
+          "0",
+          "10000/81",
+          "10000/27",
+          "2990000/6561",
+          "430000/19683"
+        ],
+        "before": {
+          "outward_thirds": "430000/19683",
+          "peer_outward_thirds": "-430000/19683",
+          "sharp_loads": [
+            0,
+            0
+          ],
+          "charges_thirds": [
+            "0",
+            "0"
+          ]
+        },
+        "outcomes": [
+          {
+            "output": [
+              0,
+              0
+            ],
+            "coin": null,
+            "collar": null,
+            "amplitude_halves": 2,
+            "transfer_thirds": 0,
+            "after": {
+              "outward_thirds": "430000/19683",
+              "peer_outward_thirds": "-430000/19683",
+              "sharp_loads": [
+                0,
+                0
+              ],
+              "charges_thirds": [
+                "0",
+                "0"
+              ]
+            }
+          }
+        ],
+        "lower_at_home": 0,
+        "lower_at_either_endpoint": 0
+      },
+      "supplied_double": {
+        "home_outward_thirds_by_field_mark": [
+          "3/2",
+          "5/6",
+          "10006/81",
+          "89971/243",
+          "2992829/6561",
+          "50542/2187"
+        ],
+        "before": {
+          "outward_thirds": "50542/2187",
+          "peer_outward_thirds": "-50542/2187",
+          "sharp_loads": [
+            0,
+            2
+          ],
+          "charges_thirds": [
+            "0",
+            "-3"
+          ]
+        },
+        "outcomes": [
+          {
+            "output": [
+              4,
+              5
+            ],
+            "coin": 0,
+            "collar": -2,
+            "amplitude_halves": 1,
+            "transfer_thirds": 0,
+            "after": {
+              "outward_thirds": "50542/2187",
+              "peer_outward_thirds": "-50542/2187",
+              "sharp_loads": [
+                1,
+                1
+              ],
+              "charges_thirds": [
+                "0",
+                "-3"
+              ]
+            }
+          },
+          {
+            "output": [
+              5,
+              4
+            ],
+            "coin": 0,
+            "collar": -2,
+            "amplitude_halves": -1,
+            "transfer_thirds": -3,
+            "after": {
+              "outward_thirds": "43981/2187",
+              "peer_outward_thirds": "-43981/2187",
+              "sharp_loads": [
+                1,
+                1
+              ],
+              "charges_thirds": [
+                "-3",
+                "0"
+              ]
+            }
+          },
+          {
+            "output": [
+              4,
+              5
+            ],
+            "coin": 1,
+            "collar": -2,
+            "amplitude_halves": 1,
+            "transfer_thirds": 0,
+            "after": {
+              "outward_thirds": "50542/2187",
+              "peer_outward_thirds": "-50542/2187",
+              "sharp_loads": [
+                1,
+                1
+              ],
+              "charges_thirds": [
+                "0",
+                "-3"
+              ]
+            }
+          },
+          {
+            "output": [
+              5,
+              4
+            ],
+            "coin": 1,
+            "collar": -2,
+            "amplitude_halves": -1,
+            "transfer_thirds": -3,
+            "after": {
+              "outward_thirds": "43981/2187",
+              "peer_outward_thirds": "-43981/2187",
+              "sharp_loads": [
+                1,
+                1
+              ],
+              "charges_thirds": [
+                "-3",
+                "0"
+              ]
+            }
+          }
+        ],
+        "lower_at_home": 0.5,
+        "lower_at_either_endpoint": 1
+      },
+      "repair_withheld": {
+        "home_outward_thirds_by_field_mark": [
+          "3/2",
+          "5/6",
+          "10006/81",
+          "89971/243",
+          "2992829/6561",
+          "50542/2187"
+        ],
+        "before": {
+          "outward_thirds": "50542/2187",
+          "peer_outward_thirds": "-50542/2187",
+          "sharp_loads": [
+            0,
+            2
+          ],
+          "charges_thirds": [
+            "0",
+            "-3"
+          ]
+        },
+        "outcomes": [
+          {
+            "output": [
+              0,
+              6
+            ],
+            "coin": null,
+            "collar": null,
+            "amplitude_halves": 2,
+            "transfer_thirds": 0,
+            "after": {
+              "outward_thirds": "50542/2187",
+              "peer_outward_thirds": "-50542/2187",
+              "sharp_loads": [
+                0,
+                2
+              ],
+              "charges_thirds": [
+                "0",
+                "-3"
+              ]
+            }
+          }
+        ],
+        "lower_at_home": 0,
+        "lower_at_either_endpoint": 0
+      }
+    },
+    {
+      "pulse_thirds": 0,
+      "empty": {
+        "home_outward_thirds_by_field_mark": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "before": {
+          "outward_thirds": "0",
+          "peer_outward_thirds": "0",
+          "sharp_loads": [
+            0,
+            0
+          ],
+          "charges_thirds": [
+            "0",
+            "0"
+          ]
+        },
+        "outcomes": [
+          {
+            "output": [
+              0,
+              0
+            ],
+            "coin": null,
+            "collar": null,
+            "amplitude_halves": 2,
+            "transfer_thirds": 0,
+            "after": {
+              "outward_thirds": "0",
+              "peer_outward_thirds": "0",
+              "sharp_loads": [
+                0,
+                0
+              ],
+              "charges_thirds": [
+                "0",
+                "0"
+              ]
+            }
+          }
+        ],
+        "lower_at_home": 0,
+        "lower_at_either_endpoint": 0
+      },
+      "supplied_double": {
+        "home_outward_thirds_by_field_mark": [
+          "3/2",
+          "5/6",
+          "2/27",
+          "-29/243",
+          "943/2187",
+          "24878/19683"
+        ],
+        "before": {
+          "outward_thirds": "24878/19683",
+          "peer_outward_thirds": "-24878/19683",
+          "sharp_loads": [
+            0,
+            2
+          ],
+          "charges_thirds": [
+            "0",
+            "-3"
+          ]
+        },
+        "outcomes": [
+          {
+            "output": [
+              4,
+              5
+            ],
+            "coin": 0,
+            "collar": -2,
+            "amplitude_halves": 1,
+            "transfer_thirds": 0,
+            "after": {
+              "outward_thirds": "24878/19683",
+              "peer_outward_thirds": "-24878/19683",
+              "sharp_loads": [
+                1,
+                1
+              ],
+              "charges_thirds": [
+                "0",
+                "-3"
+              ]
+            }
+          },
+          {
+            "output": [
+              5,
+              4
+            ],
+            "coin": 0,
+            "collar": -2,
+            "amplitude_halves": -1,
+            "transfer_thirds": -3,
+            "after": {
+              "outward_thirds": "-34171/19683",
+              "peer_outward_thirds": "34171/19683",
+              "sharp_loads": [
+                1,
+                1
+              ],
+              "charges_thirds": [
+                "-3",
+                "0"
+              ]
+            }
+          },
+          {
+            "output": [
+              4,
+              5
+            ],
+            "coin": 1,
+            "collar": -2,
+            "amplitude_halves": 1,
+            "transfer_thirds": 0,
+            "after": {
+              "outward_thirds": "24878/19683",
+              "peer_outward_thirds": "-24878/19683",
+              "sharp_loads": [
+                1,
+                1
+              ],
+              "charges_thirds": [
+                "0",
+                "-3"
+              ]
+            }
+          },
+          {
+            "output": [
+              5,
+              4
+            ],
+            "coin": 1,
+            "collar": -2,
+            "amplitude_halves": -1,
+            "transfer_thirds": -3,
+            "after": {
+              "outward_thirds": "-34171/19683",
+              "peer_outward_thirds": "34171/19683",
+              "sharp_loads": [
+                1,
+                1
+              ],
+              "charges_thirds": [
+                "-3",
+                "0"
+              ]
+            }
+          }
+        ],
+        "lower_at_home": 0.5,
+        "lower_at_either_endpoint": 1
+      },
+      "repair_withheld": {
+        "home_outward_thirds_by_field_mark": [
+          "3/2",
+          "5/6",
+          "2/27",
+          "-29/243",
+          "943/2187",
+          "24878/19683"
+        ],
+        "before": {
+          "outward_thirds": "24878/19683",
+          "peer_outward_thirds": "-24878/19683",
+          "sharp_loads": [
+            0,
+            2
+          ],
+          "charges_thirds": [
+            "0",
+            "-3"
+          ]
+        },
+        "outcomes": [
+          {
+            "output": [
+              0,
+              6
+            ],
+            "coin": null,
+            "collar": null,
+            "amplitude_halves": 2,
+            "transfer_thirds": 0,
+            "after": {
+              "outward_thirds": "24878/19683",
+              "peer_outward_thirds": "-24878/19683",
+              "sharp_loads": [
+                0,
+                2
+              ],
+              "charges_thirds": [
+                "0",
+                "-3"
+              ]
+            }
+          }
+        ],
+        "lower_at_home": 0,
+        "lower_at_either_endpoint": 0
+      }
+    },
+    {
+      "pulse_thirds": 10000,
+      "empty": {
+        "home_outward_thirds_by_field_mark": [
+          "0",
+          "0",
+          "-10000/81",
+          "-10000/27",
+          "-2990000/6561",
+          "-430000/19683"
+        ],
+        "before": {
+          "outward_thirds": "-430000/19683",
+          "peer_outward_thirds": "430000/19683",
+          "sharp_loads": [
+            0,
+            0
+          ],
+          "charges_thirds": [
+            "0",
+            "0"
+          ]
+        },
+        "outcomes": [
+          {
+            "output": [
+              0,
+              0
+            ],
+            "coin": null,
+            "collar": null,
+            "amplitude_halves": 2,
+            "transfer_thirds": 0,
+            "after": {
+              "outward_thirds": "-430000/19683",
+              "peer_outward_thirds": "430000/19683",
+              "sharp_loads": [
+                0,
+                0
+              ],
+              "charges_thirds": [
+                "0",
+                "0"
+              ]
+            }
+          }
+        ],
+        "lower_at_home": 0,
+        "lower_at_either_endpoint": 0
+      },
+      "supplied_double": {
+        "home_outward_thirds_by_field_mark": [
+          "3/2",
+          "5/6",
+          "-9994/81",
+          "-90029/243",
+          "-2987171/6561",
+          "-405122/19683"
+        ],
+        "before": {
+          "outward_thirds": "-405122/19683",
+          "peer_outward_thirds": "405122/19683",
+          "sharp_loads": [
+            0,
+            2
+          ],
+          "charges_thirds": [
+            "0",
+            "-3"
+          ]
+        },
+        "outcomes": [
+          {
+            "output": [
+              4,
+              5
+            ],
+            "coin": 0,
+            "collar": -2,
+            "amplitude_halves": 1,
+            "transfer_thirds": 0,
+            "after": {
+              "outward_thirds": "-405122/19683",
+              "peer_outward_thirds": "405122/19683",
+              "sharp_loads": [
+                1,
+                1
+              ],
+              "charges_thirds": [
+                "0",
+                "-3"
+              ]
+            }
+          },
+          {
+            "output": [
+              5,
+              4
+            ],
+            "coin": 0,
+            "collar": -2,
+            "amplitude_halves": -1,
+            "transfer_thirds": -3,
+            "after": {
+              "outward_thirds": "-464171/19683",
+              "peer_outward_thirds": "464171/19683",
+              "sharp_loads": [
+                1,
+                1
+              ],
+              "charges_thirds": [
+                "-3",
+                "0"
+              ]
+            }
+          },
+          {
+            "output": [
+              4,
+              5
+            ],
+            "coin": 1,
+            "collar": -2,
+            "amplitude_halves": 1,
+            "transfer_thirds": 0,
+            "after": {
+              "outward_thirds": "-405122/19683",
+              "peer_outward_thirds": "405122/19683",
+              "sharp_loads": [
+                1,
+                1
+              ],
+              "charges_thirds": [
+                "0",
+                "-3"
+              ]
+            }
+          },
+          {
+            "output": [
+              5,
+              4
+            ],
+            "coin": 1,
+            "collar": -2,
+            "amplitude_halves": -1,
+            "transfer_thirds": -3,
+            "after": {
+              "outward_thirds": "-464171/19683",
+              "peer_outward_thirds": "464171/19683",
+              "sharp_loads": [
+                1,
+                1
+              ],
+              "charges_thirds": [
+                "-3",
+                "0"
+              ]
+            }
+          }
+        ],
+        "lower_at_home": 0.5,
+        "lower_at_either_endpoint": 1
+      },
+      "repair_withheld": {
+        "home_outward_thirds_by_field_mark": [
+          "3/2",
+          "5/6",
+          "-9994/81",
+          "-90029/243",
+          "-2987171/6561",
+          "-405122/19683"
+        ],
+        "before": {
+          "outward_thirds": "-405122/19683",
+          "peer_outward_thirds": "405122/19683",
+          "sharp_loads": [
+            0,
+            2
+          ],
+          "charges_thirds": [
+            "0",
+            "-3"
+          ]
+        },
+        "outcomes": [
+          {
+            "output": [
+              0,
+              6
+            ],
+            "coin": null,
+            "collar": null,
+            "amplitude_halves": 2,
+            "transfer_thirds": 0,
+            "after": {
+              "outward_thirds": "-405122/19683",
+              "peer_outward_thirds": "405122/19683",
+              "sharp_loads": [
+                0,
+                2
+              ],
+              "charges_thirds": [
+                "0",
+                "-3"
+              ]
+            }
+          }
+        ],
+        "lower_at_home": 0,
+        "lower_at_either_endpoint": 0
+      }
+    }
+  ]
+}

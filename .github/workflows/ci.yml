@@ -281,6 +281,28 @@ jobs:
           done
           python -B -W error -m "$pkg.companion" --collider .ci/row26-material --verify
           python -B -W error -m "$pkg.boost_balance.measure" --collider .ci/row26-material --verify
+      - name: Fetch the Collider for the same-source electron scale comparisons
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: muellerberndt/large-defect-collider
+          ref: 137ed066329209f82bab318f26ec8f11eb942359
+          path: .ci/observer-scale
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /package.json
+            /docs/LSS/electric-field.js
+            /docs/LSS/engine/lss.wasm
+      - name: Replay the charge, clock, field and work comparisons
+        run: |
+          dir=model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing
+          pkg=model.candidate_laws.reciprocal_seam.openwave.row_02.electron_weighing
+          node "$dir/dispersion_scale/flight.mjs" --collider .ci/observer-scale --verify
+          node "$dir/field_threshold/measure.mjs" .ci/observer-scale --verify
+          node "$dir/sector_scale/collider.mjs" .ci/observer-scale
+          python -B -W error -m "$pkg.energy_flow.measure" --verify
+          python -B -W error -m "$pkg.energy_flow.sharp_lines" --verify
+          python -B -W error -m "$pkg.sector_scale.measure" --verify
       - name: Reproduce passive source weighing and the exterior probe comparison
         run: |
           pkg=model.candidate_laws.reciprocal_seam.openwave.row_26.passive_weighing

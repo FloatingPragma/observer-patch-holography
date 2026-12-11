@@ -1,0 +1,442 @@
+{
+  "run": "level202-r7904",
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "wiring_sha256": "9ad23f0c879985a8aa91f055557dd4c89b409ddb6d7d7e64e92da3f6095367d0",
+  "preparation_sha256": "90b8d9bbff8dae99c60afd1bddc31b5eb91e4126d5193d27a011cf6ed4e61ea4",
+  "collider_commit": "137ed066329209f82bab318f26ec8f11eb942359",
+  "wasm_sha256": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916",
+  "reader_sha256": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+  "birth_owners": [
+    1557806150,
+    1557806151
+  ],
+  "birth_service_address": 49,
+  "path": [
+    1557806168,
+    1557806192,
+    1557806148,
+    1557806856,
+    1557806904,
+    1557806884
+  ],
+  "launch": 1557806148,
+  "clock_owners": [
+    1557806150,
+    1557806857
+  ],
+  "services_per_edge": 1,
+  "orders": 120,
+  "hits_lexicographic_edge_order": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    5,
+    4,
+    5,
+    5,
+    4,
+    4,
+    1,
+    1,
+    3,
+    3,
+    1,
+    3,
+    1,
+    1,
+    4,
+    4,
+    1,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    4,
+    5,
+    5,
+    4,
+    4,
+    5,
+    4,
+    5,
+    5,
+    4,
+    4,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    1,
+    1,
+    3,
+    3,
+    1,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    1,
+    3,
+    0,
+    0,
+    3,
+    3,
+    1,
+    1,
+    4,
+    4,
+    1,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    1,
+    3,
+    0,
+    0,
+    3,
+    3
+  ],
+  "endpoint_totals": [
+    40,
+    20,
+    0,
+    20,
+    25,
+    15
+  ],
+  "winding_comparisons": [
+    {
+      "orientation": 0,
+      "calibration": [
+        {
+          "orientation": -1,
+          "from": 1557806148,
+          "to": 1557806192,
+          "flux_before_after": [
+            "-3/2",
+            "3/2"
+          ],
+          "work": "0"
+        },
+        {
+          "orientation": 1,
+          "from": 1557806148,
+          "to": 1557806856,
+          "flux_before_after": [
+            "-3/2",
+            "3/2"
+          ],
+          "work": "0"
+        }
+      ],
+      "orders_compared": 120,
+      "hit_sequence_sha256": "237d1631946f63106451153db625559e473f36ffb7fa036c10fcb7be11859e95",
+      "work_totals": {
+        "0": 120
+      },
+      "ascending_descending": [
+        {
+          "hit": 1,
+          "electric_work": "0"
+        },
+        {
+          "hit": 3,
+          "electric_work": "0"
+        }
+      ]
+    },
+    {
+      "orientation": -1,
+      "calibration": [
+        {
+          "orientation": -1,
+          "from": 1557806148,
+          "to": 1557806192,
+          "flux_before_after": [
+            "3/2",
+            "9/2"
+          ],
+          "work": "1/2"
+        },
+        {
+          "orientation": 1,
+          "from": 1557806148,
+          "to": 1557806856,
+          "flux_before_after": [
+            "-9/2",
+            "-3/2"
+          ],
+          "work": "-1/2"
+        }
+      ],
+      "orders_compared": 120,
+      "hit_sequence_sha256": "237d1631946f63106451153db625559e473f36ffb7fa036c10fcb7be11859e95",
+      "work_totals": {
+        "1": 40,
+        "1/2": 20,
+        "-3/2": 15,
+        "-1": 25,
+        "-1/2": 20
+      },
+      "ascending_descending": [
+        {
+          "hit": 1,
+          "electric_work": "1/2"
+        },
+        {
+          "hit": 3,
+          "electric_work": "-1/2"
+        }
+      ]
+    },
+    {
+      "orientation": 1,
+      "calibration": [
+        {
+          "orientation": -1,
+          "from": 1557806148,
+          "to": 1557806192,
+          "flux_before_after": [
+            "-9/2",
+            "-3/2"
+          ],
+          "work": "-1/2"
+        },
+        {
+          "orientation": 1,
+          "from": 1557806148,
+          "to": 1557806856,
+          "flux_before_after": [
+            "3/2",
+            "9/2"
+          ],
+          "work": "1/2"
+        }
+      ],
+      "orders_compared": 120,
+      "hit_sequence_sha256": "237d1631946f63106451153db625559e473f36ffb7fa036c10fcb7be11859e95",
+      "work_totals": {
+        "1": 25,
+        "-1/2": 20,
+        "3/2": 15,
+        "1/2": 20,
+        "-1": 40
+      },
+      "ascending_descending": [
+        {
+          "hit": 1,
+          "electric_work": "-1/2"
+        },
+        {
+          "hit": 3,
+          "electric_work": "1/2"
+        }
+      ]
+    }
+  ],
+  "left_to_right": {
+    "clock": [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "terminal_by_receiver": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        -3
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "hit": 1,
+    "electric_work": "0"
+  },
+  "right_to_left": {
+    "clock": [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "terminal_by_receiver": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        -3
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "hit": 3,
+    "electric_work": "0"
+  },
+  "transport_held": {
+    "clock": [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "terminal_by_receiver": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        -3
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "hit": 2,
+    "electric_work": "0"
+  },
+  "clock_held": {
+    "clock": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "terminal_by_receiver": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        -3
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "hit": 1,
+    "electric_work": "0"
+  }
+}

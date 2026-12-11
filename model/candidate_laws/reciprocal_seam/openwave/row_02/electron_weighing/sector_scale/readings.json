@@ -1,0 +1,310 @@
+{
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "camera_sha256": "de1d0a637387f348154a8cbeba6578b70a9e062789adac0b318fba2596782020",
+  "rank49_dressing_sha256": "1f91014c99e519a78909d19615e88222c003867ac5dbacd30b8c8c380db70b2f",
+  "owners_hub_target_spectator_other": [
+    1557806857,
+    1557806150,
+    1557806859,
+    1557806862
+  ],
+  "sources": [
+    [
+      1557806150,
+      1557806151
+    ],
+    [
+      1557806872,
+      1557806875
+    ]
+  ],
+  "spectator_route": [
+    1557806872,
+    1557806896,
+    1557806852,
+    1557806855,
+    1557806853,
+    1557806861,
+    1557806858,
+    1557806859
+  ],
+  "common_exposure": "1/16",
+  "trials_per_conditional_bank": 8388608,
+  "seed": 493602,
+  "neutral_clock": {
+    "born_plus_minus": [
+      0.531229658921,
+      0.468770341079
+    ],
+    "counts_plus_minus_other": [
+      4456668,
+      3931940,
+      0
+    ],
+    "spectral_width_bound": "1",
+    "slope_interval": [
+      0.97998,
+      1.02169
+    ]
+  },
+  "panels": {
+    "one_lower": {
+      "births_rank_left_right_current": [
+        [
+          49,
+          5,
+          4,
+          "-3"
+        ],
+        [
+          36,
+          4,
+          5,
+          "0"
+        ]
+      ],
+      "birth_electric_work_in_guide_units": [
+        "25/102",
+        "0"
+      ],
+      "additional_colour_references": [
+        1557806874,
+        1557806500,
+        1557806877
+      ],
+      "hub_flux_thirds_before": [
+        "13/17",
+        "-13/17",
+        "0"
+      ],
+      "hub_flux_thirds_after": [
+        "-38/17",
+        "-13/17",
+        "0"
+      ],
+      "hop_energy": "127/102",
+      "electric_part": "25/102",
+      "contact_part": "1",
+      "born_plus_minus": [
+        0.538310367933,
+        0.460714506447
+      ],
+      "counts_plus_minus_other": [
+        4517949,
+        3862437,
+        8222
+      ],
+      "spectral_width_bound": "331/102",
+      "slope_interval": [
+        1.20784,
+        1.29274
+      ]
+    },
+    "two_lowers": {
+      "births_rank_left_right_current": [
+        [
+          49,
+          5,
+          4,
+          "-3"
+        ],
+        [
+          36,
+          5,
+          4,
+          "-3"
+        ]
+      ],
+      "birth_electric_work_in_guide_units": [
+        "25/102",
+        "1/6"
+      ],
+      "additional_colour_references": [
+        1557806874,
+        1557806500,
+        1557806877
+      ],
+      "hub_flux_thirds_before": [
+        "13/17",
+        "-13/17",
+        "0"
+      ],
+      "hub_flux_thirds_after": [
+        "-38/17",
+        "-13/17",
+        "0"
+      ],
+      "hop_energy": "25/102",
+      "electric_part": "25/102",
+      "contact_part": "0",
+      "born_plus_minus": [
+        0.507159973229,
+        0.491864270536
+      ],
+      "counts_plus_minus_other": [
+        4255195,
+        4125173,
+        8240
+      ],
+      "spectral_width_bound": "7/2",
+      "slope_interval": [
+        0.19988,
+        0.29611
+      ]
+    },
+    "two_lowers_contact_control": {
+      "births_rank_left_right_current": [
+        [
+          49,
+          5,
+          4,
+          "-3"
+        ],
+        [
+          36,
+          5,
+          4,
+          "-3"
+        ]
+      ],
+      "birth_electric_work_in_guide_units": [
+        "25/102",
+        "1/6"
+      ],
+      "additional_colour_references": [
+        1557806874,
+        1557806500,
+        1557806877
+      ],
+      "hub_flux_thirds_before": [
+        "13/17",
+        "-13/17",
+        "0"
+      ],
+      "hub_flux_thirds_after": [
+        "-38/17",
+        "-13/17",
+        "0"
+      ],
+      "hop_energy": "127/102",
+      "electric_part": "25/102",
+      "contact_part": "1",
+      "born_plus_minus": [
+        0.538330571929,
+        0.460694070413
+      ],
+      "counts_plus_minus_other": [
+        4516641,
+        3863689,
+        8278
+      ],
+      "spectral_width_bound": "9/2",
+      "slope_interval": [
+        1.16588,
+        1.32494
+      ]
+    }
+  },
+  "spectator_hop_shift_per_neutral_gap_99pct": [
+    -1.116,
+    -0.892
+  ],
+  "chemical_reference": {
+    "columns": [
+      "vacancy",
+      "upper",
+      "lower",
+      "double",
+      "exchange_gap"
+    ],
+    "constraints": {
+      "vacancy_origin_granted": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower_minus_upper_granted": [
+        0,
+        -1,
+        1,
+        0,
+        0
+      ],
+      "one_lower_rank_49_birth": [
+        -1,
+        1,
+        1,
+        -1,
+        0
+      ],
+      "one_lower_rank_36_birth": [
+        -1,
+        1,
+        1,
+        -1,
+        0
+      ],
+      "one_lower_staging": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "one_lower_hop": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "two_lowers_rank_49_birth": [
+        -1,
+        1,
+        1,
+        -1,
+        0
+      ],
+      "two_lowers_rank_36_birth": [
+        -1,
+        1,
+        1,
+        -1,
+        0
+      ],
+      "two_lowers_staging": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "two_lowers_hop": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "neutral_dimer_gap": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "rank_with_grants": 4,
+    "undetected_shift": [
+      0,
+      1,
+      1,
+      2,
+      0
+    ],
+    "rank_if_absolute_upper_is_also_granted": 5
+  }
+}
