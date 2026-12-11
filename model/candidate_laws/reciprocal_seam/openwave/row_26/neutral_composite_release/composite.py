@@ -1,0 +1,353 @@
+"""Release the eight-owner filtered singlet into two vacant material ports."""
+
+import argparse
+import json
+from functools import cache
+from hashlib import sha256
+from itertools import combinations, permutations
+from math import asin, ceil, floor, sin, sqrt
+from pathlib import Path
+
+import numpy as np
+from scipy.linalg import eigh
+from scipy.sparse import coo_matrix, diags, eye, kron
+from scipy.sparse.linalg import expm_multiply
+from scipy.stats import beta
+
+from ....electric import CHARGE_THIRDS
+from ...row_14.neutral_singlet_profile import measure as filter_meter
+
+
+HERE = Path(__file__).resolve().parent
+RIM = filter_meter.rings.TARGET
+PATH = (RIM[-1], *RIM[:-1])
+WIDTH = len(PATH)
+INPUT = (1, 1, 2, 2, 3, 3)
+SHOTS = 2**29
+HAND_SHOTS = 2**32
+# Enough for both tails of every occupied bin in every reported meter.
+TAIL = 0.01 / (2 * 65536)
+
+
+@cache
+def release_basis():
+    """Keep all five correlated colour amplitudes on every material placement."""
+    _, flux, _, _, weak_pairs, lift, _, exchange = filter_meter.make_registers()
+    filtered_h = exchange / 2 + diags((flux**2).sum(axis=1) / 18)
+    eig, v = eigh((lift.T @ filtered_h @ lift).toarray())
+    assert eig[0] < 2 < eig[1]
+    target = v[:, 0].reshape(len(weak_pairs), 5)
+    colour_basis = lift[:90, :5].toarray()
+    colours = np.array(sorted(set(permutations(INPUT))))
+    colour_index = {tuple(c): i for i, c in enumerate(colours)}
+    differences = []
+    for j in range(5):
+        swapped = colours.copy()
+        swapped[:, [j, j + 1]] = swapped[:, [j + 1, j]]
+        indices = [colour_index[tuple(c)] for c in swapped]
+        restricted = colour_basis.T @ colour_basis[indices]
+        assert np.allclose(colour_basis @ restricted, colour_basis[indices])
+        differences.append((np.eye(5) - restricted) / 2)
+
+    # 1 stands for a colour at this position. The five amplitudes retain the
+    # actual colour ordering. Zeros are empty ports, fives are weak lowers.
+    words = []
+    for empty in combinations(range(WIDTH), 2):
+        full = sorted(set(range(WIDTH)) - set(empty))
+        for lower in combinations(full, 2):
+            words.append(tuple(0 if i in empty else 5 if i in lower else 1 for i in range(WIDTH)))
+    index = {word: i for i, word in enumerate(words)}
+    initial = np.zeros((len(words), 5))
+    for weak, amplitude in zip(weak_pairs, target):
+        prepared = (0, *(5 if j in weak else 1 for j in range(8)), 0)
+        initial[index[prepared]] = amplitude
+    assert abs(np.linalg.norm(initial) - 1) < 1e-12
+
+    labels = np.array(words)
+    charge = np.array(CHARGE_THIRDS)[labels]
+    assert not np.any(charge.sum(axis=1))
+    prefix = charge.cumsum(axis=1)[:, :-1]
+    occupied = (labels != 0).astype(int)
+    load_work = 8 * np.square(np.diff(occupied, axis=1)).sum(axis=1)
+    count = len(words)
+    base = kron(diags(load_work, dtype=float), eye(5), format="csr")
+    for j in range(WIDTH - 1):
+        moved = labels.copy()
+        moved[:, [j, j + 1]] = moved[:, [j + 1, j]]
+        dest = np.array([index[tuple(w)] for w in moved])
+        assert np.array_equal(prefix[dest, j], prefix[:, j] - charge[:, j] + charge[:, j + 1])
+        assert np.array_equal(np.delete(prefix[dest], j, axis=1), np.delete(prefix, j, axis=1))
+        swap = coo_matrix((np.ones(count), (dest, np.arange(count))), shape=(count, count))
+        base += kron((eye(count) - swap) / 2, eye(5), format="csr")
+        # Two colours exchange their positions within the six-stock singlet.
+        pair = (labels[:, j] == 1) & (labels[:, j + 1] == 1)
+        ranks = (labels[:, :j] == 1).sum(axis=1)
+        for k, action in enumerate(differences):
+            base += kron(diags((pair & (ranks == k)).astype(float)), action, format="csr")
+    return labels, prefix, base, initial.ravel()
+
+
+def release_hamiltonian(prefix, base, winding, electric_gain):
+    """The parked exterior fixes the offset from each word's prefix charges."""
+    electric = electric_gain * np.sum((prefix + winding) ** 2, axis=1) / 18
+    internal = base.shape[0] // len(prefix)
+    return base + diags(np.repeat(electric, internal))
+
+
+def evolved_amplitudes(prefix, base, initial, winding, electric_gain, dwell):
+    h = release_hamiltonian(prefix, base, winding, electric_gain)
+    internal = len(initial) // len(prefix)
+    return expm_multiply((-1j * dwell) * h, initial).reshape(len(prefix), internal)
+
+
+def probabilities(amplitudes):
+    p = (np.abs(amplitudes) ** 2).sum(axis=1)
+    if abs(p.sum() - 1) > 2e-12:
+        raise ArithmeticError("Released material probabilities do not sum to one")
+    return p / p.sum()
+
+
+def translated_lines(labels, initial):
+    """Give each translated support its own copy of the input internal line.
+
+    After the support projection the inverse source circuit clears the blank
+    field b without reading the internal word, making the filter see F-b.
+    Dressed exchange on each block acts on its five colour columns exactly as
+    on the input. The unique row-14 line below two is therefore this vector.
+    """
+    index = {tuple(w): i for i, w in enumerate(labels)}
+    original = initial.reshape(len(labels), 5)
+    translated = []
+    for offset in (-1, 0, 1):
+        order = [index[tuple(w)] for w in np.roll(labels, offset, axis=1)]
+        line = np.zeros_like(original)
+        line[order] = original
+        translated.append(line)
+    flat = np.array(translated).reshape(3, -1)
+    assert np.allclose(flat @ flat.T, np.eye(3))
+    return translated
+
+
+def filter_readout(amplitudes, pd, labels, lines, tag):
+    # First distinguish the support with vacancy projectors only. A complete
+    # stock read before the internal filter would destroy its colour coherence.
+    outcomes = []
+    for start, line in enumerate(lines):
+        block = (labels[:, start:start + 8] != 0).all(axis=1)
+        accepted = abs(np.vdot(line, amplitudes)) ** 2
+        rejected = pd[block].sum() - accepted
+        if rejected < -2e-13:
+            raise ArithmeticError("Internal-line projector exceeds its support")
+        outcomes.extend((float(accepted), max(float(rejected), 0)))
+    outcomes.append(1 - sum(outcomes))
+    weights = np.array(outcomes)
+    counts = draw(weights, "internal-line/" + tag, SHOTS)
+    return {
+        "counts": counts.tolist(),
+        "translated_line": meter(np.array([1, 0, 0, 0, 1, 0, 0]), counts, weights),
+        "signed_translated_line": meter(np.array([-1, 0, 0, 0, 1, 0, 0]), counts, weights),
+        "same_home_line": meter(np.array([0, 0, 1, 0, 0, 0, 0]), counts, weights),
+    }
+
+
+def material_readers(labels):
+    occupied = (labels != 0).astype(int)
+    address = np.arange(WIDTH)
+    span = np.array([np.ptp(np.nonzero(w)[0]) for w in occupied])
+    total = occupied @ address - 36
+    return {
+        "occupied_sum_minus_launch": total,
+        "left_pickup": occupied[:, 0],
+        "right_pickup": occupied[:, -1],
+        "right_minus_left_occupancy": occupied[:, -1] - occupied[:, 0],
+        "lower_right_minus_left": (labels[:, -1] == 5).astype(int) - (labels[:, 0] == 5),
+        "charge_dipole_thirds": np.array(CHARGE_THIRDS)[labels] @ address,
+        "eight_owners_contiguous": (span == 7).astype(int),
+        "contiguous_translated": ((span == 7) & (total != 0)).astype(int),
+        "contiguous_signed_translation": (span == 7) * np.sign(total),
+    }
+
+
+def point_basis():
+    # One upper stock on an otherwise empty open path. It starts as an equal
+    # classical mixture of the two central addresses; partners exchange results.
+    labels = 4 * np.eye(WIDTH, dtype=int)
+    gradient = np.diff(np.eye(WIDTH), axis=0)
+    base = diags(8 * abs(gradient).sum(axis=0)) + coo_matrix(gradient.T @ gradient / 2)
+    return labels, np.zeros((WIDTH, WIDTH - 1), dtype=int), base
+
+
+def draw(pd, label, shots):
+    seed = int.from_bytes(sha256(label.encode("ascii")).digest()[:16], "big")
+    return np.random.default_rng(seed).multinomial(shots, pd / pd.sum())
+
+
+def bin_bounds(hits, n):
+    a = beta.ppf(TAIL, hits, n - hits + 1)
+    b = beta.isf(TAIL, hits + 1, n - hits)
+    return np.where(hits == 0, 0, a), np.where(hits == n, 1, b)
+
+
+def meter(values, counts, pd):
+    bins, index = np.unique(values, return_inverse=True)
+    sums = np.zeros(len(bins), dtype=np.int64)
+    np.add.at(sums, index, counts)
+    # Subtract the modal bin before interval arithmetic. The exact probabilities
+    # sum to one, so this avoids counting the modal bin's error twice.
+    anchor = bins[np.argmax(sums)]
+    delta = bins - anchor
+    a, b = bin_bounds(sums, int(counts.sum()))
+    lo = anchor + np.minimum(delta * a, delta * b).sum()
+    hi = anchor + np.maximum(delta * a, delta * b).sum()
+    mean = float(values @ pd)
+    if min(values) < 0 and abs(mean) < 1e-13:
+        mean = 0.0
+    return {
+        "forecast_mean": float(f"{mean:.9g}"),
+        "count_sum": int(values @ counts),
+        "mean_interval_trillionths": [floor(1e12 * lo), ceil(1e12 * hi)],
+    }
+
+
+def hand():
+    p = sin(0.5) ** 2
+    hits = int(draw(np.array([1 - p, p]), "width-release/unit-hand", HAND_SHOTS)[1])
+    lo, hi = bin_bounds(hits, HAND_SHOTS)
+    return {
+        "owners": filter_meter.rings.REFERENCE[:2],
+        "incident": HAND_SHOTS,
+        "transferred": hits,
+        "first_branch_action_billionths": [
+            floor(2e9 * asin(sqrt(lo))), ceil(2e9 * asin(sqrt(hi)))
+        ],
+    }
+
+
+def source_settings():
+    source = json.loads((HERE / "source.json").read_bytes())
+    assert tuple(source["target_path"]) == PATH
+    assert source["manifest_sha256"] == filter_meter.rings.MANIFEST
+    for template, circuit, gains, strengths in (
+        ("rim", "rim", (1,), (0, 1, -1, 2, -2)),
+        ("rim", "rim", (0.5,), (0, 1, -1)),
+        ("rim", "rim", (0,), (0, 2, -2)),
+        ("one_edge", "hexagon", (1, 0), (1, -1)),
+        ("reference", "reference", (1,), (1, -1)),
+    ):
+        for gain in gains:
+            for f in strengths:
+                readings = source["panels"][f"{circuit}/{f}"]["target_oriented_thirds"]
+                yield f"{template}/g{gain}/f{f:+d}", gain, np.array(readings[:-1])
+
+
+def timing_envelopes(h, psi, dt, centre, lines):
+    """Transport a measured first-branch hand interval to the two held pointers.
+
+    On |s| <= 1 expand exp(-i H dt s) at the nominal release. The integral
+    Taylor remainder has norm at most ||H dt||^6/6!, since H is self-adjoint.
+    The probability polynomial is evaluated in powers of s, whose nonconstant
+    coefficient moduli bound its variation throughout the clock interval.
+    """
+    vector = psi.ravel()
+    terms = [vector]
+    for k in range(1, 6):
+        terms.append((-1j * dt / k) * (h @ terms[-1]))
+    norm_bound = float(np.asarray(abs(h).sum(axis=1)).max())
+    remainder = (norm_bound * dt) ** 6 / 720
+    coefficients = np.array(terms)
+    line_coordinates = coefficients @ np.array([lines[0].ravel(), lines[2].ravel()]).T
+    results = {}
+    for name, basis, values in (
+        ("occupied_sum_minus_launch", coefficients, np.repeat(centre, 5)),
+        ("translated_line", line_coordinates, np.ones(2)),
+    ):
+        gram = (basis.conj() * values) @ basis.T
+        const = float(gram[0, 0].real)
+        errors = [
+            abs(sum(gram[k, j - k] for k in range(max(0, j - 5), min(5, j) + 1)).real)
+            for j in range(1, 11)
+        ]
+        radius = sum(errors) + max(abs(values)) * remainder * (2 + remainder) + 2e-12
+        results[name] = [
+            floor(1e12 * max(min(values) if name != "translated_line" else 0, const - radius)),
+            ceil(1e12 * min(max(values), const + radius)),
+        ]
+    return results
+
+
+def acquire():
+    filter_meter.enrol(None)
+    labels, prefix, base, initial = release_basis()
+    readers = material_readers(labels)
+    lines = translated_lines(labels, initial)
+    pairs = list(combinations(range(WIDTH), 2))
+    vacancy_bin = np.array([pairs.index(tuple(np.flatnonzero(w == 0))) for w in labels])
+    results = {}
+    point, fields, h = point_basis()
+    point_results = {}
+    subset = filter_meter.HERE / "readings.json"
+    prior = json.loads(subset.read_bytes())
+    clock = hand()
+    unit_dt = max(abs(x / 1e9 - 1) for x in clock["first_branch_action_billionths"])
+    for dwell in (1, 2, len(filter_meter.SOURCE)):
+        for setting, gain, field in source_settings():
+            tag = f"t{dwell}/{setting}"
+            amplitudes = evolved_amplitudes(prefix, base, initial, field, gain, dwell)
+            pd = probabilities(amplitudes)
+            counts = draw(pd, "body/" + tag, SHOTS)
+            empty_counts = np.zeros(len(pairs), dtype=np.int64)
+            np.add.at(empty_counts, vacancy_bin, counts)
+            results[tag] = {
+                "vacancy_pair_counts": empty_counts.tolist(),
+                "meters": {k: meter(x, counts, pd) for k, x in readers.items()},
+                "coherent_reread": filter_readout(amplitudes, pd, labels, lines, tag),
+                "forecast_over_hand_interval_trillionths": timing_envelopes(
+                    release_hamiltonian(prefix, base, field, gain), amplitudes, unit_dt * dwell,
+                    readers["occupied_sum_minus_launch"], lines,
+                ),
+            }
+            if gain:
+                pp = sum(probabilities(evolved_amplitudes(fields, h, v, field, gain, dwell))
+                         for v in np.eye(WIDTH)[4:6]) / 2
+                upper = draw(pp, "upper/" + tag, SHOTS)
+                point_results[tag] = {
+                    "address_counts": upper.tolist(),
+                    "occupied_address": meter(np.arange(WIDTH), upper, pp),
+                }
+    return {
+        "run_manifest_sha256": filter_meter.rings.MANIFEST,
+        "blank_source_receipt_lf_sha256": sha256((HERE / "source.json").read_text(
+            encoding="utf-8").encode("utf-8")).hexdigest(),
+        "material_path_owners_left_to_right": PATH,
+        "one_booking_hand": clock,
+        "original_filter_receipt_sha256": sha256(subset.read_bytes()).hexdigest(),
+        "original_filter_incident": prior["shots_per_meter"],
+        "original_filter_rejected_accepted": prior["electric_singlet"]["filter_acceptance"]["counts"],
+        "colour_words_per_placement": 90,
+        "singlet_dimension_per_placement": 5,
+        "number_of_material_placements": len(labels),
+        "shots_per_histogram": SHOTS,
+        "coherent_reread_order": ["left_line", "left_other", "home_line", "home_other",
+                                  "right_line", "right_other", "noncontiguous"],
+        "vacancy_pair_order": pairs,
+        "filtered_composite": results,
+        "neutral_upper": point_results,
+    }
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    group = parser.add_mutually_exclusive_group(required=True)
+    group.add_argument("--write", action="store_true")
+    group.add_argument("--verify", action="store_true")
+    args = parser.parse_args()
+    encoded = json.dumps(acquire(), indent=2) + "\n"
+    receipt = HERE / "composite.json"
+    if args.write:
+        receipt.write_text(encoded, encoding="utf-8", newline="\n")
+    elif json.loads(encoded) != json.loads(receipt.read_bytes()):
+        raise SystemExit("Composite detector receipt differs")
+
+
+if __name__ == "__main__":
+    main()

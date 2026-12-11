@@ -1,0 +1,359 @@
+{
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "singlet_meter_sha256": "62cedcd3e451681005323a2ee1601b9fae12727c2feb9f132942c268efe2f29f",
+  "aperture_sha256": "de1d0a637387f348154a8cbeba6578b70a9e062789adac0b318fba2596782020",
+  "source_receipt_lf_sha256": "54f5b4fe4819fd62c618d18ebfeef3800438160f0cb5609ec302b70d55fe978b",
+  "positive_circulation_loop": [
+    1557804672,
+    1557804864,
+    1557804867,
+    1557804865,
+    1557804674,
+    1557804675
+  ],
+  "occupied_before": [
+    1557806850,
+    1557806145,
+    1557806147,
+    1557806144,
+    1557804672,
+    1557804864,
+    1557804352,
+    1557806464
+  ],
+  "occupied_after": [
+    1557806145,
+    1557806147,
+    1557806144,
+    1557804672,
+    1557804864,
+    1557804352,
+    1557806464,
+    1557806848
+  ],
+  "shots_per_arm": 4194304,
+  "arms": {
+    "vacuum_source": {
+      "source_panel": "rim/0",
+      "rim_flux_thirds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "electric_gain": 1,
+      "forecast_millionths": [
+        0,
+        0
+      ],
+      "electric_work_numerators_over_18": [
+        0
+      ],
+      "counts": [
+        4194304
+      ],
+      "mean_millionths": 0,
+      "interval_millionths": [
+        0,
+        0
+      ]
+    },
+    "uniform_positive": {
+      "source_panel": "rim/1",
+      "rim_flux_thirds": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "electric_gain": 1,
+      "forecast_millionths": [
+        0,
+        0
+      ],
+      "electric_work_numerators_over_18": [
+        0
+      ],
+      "counts": [
+        4194304
+      ],
+      "mean_millionths": 0,
+      "interval_millionths": [
+        0,
+        0
+      ]
+    },
+    "uniform_negative": {
+      "source_panel": "rim/-1",
+      "rim_flux_thirds": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "electric_gain": 1,
+      "forecast_millionths": [
+        0,
+        0
+      ],
+      "electric_work_numerators_over_18": [
+        0
+      ],
+      "counts": [
+        4194304
+      ],
+      "mean_millionths": 0,
+      "interval_millionths": [
+        0,
+        0
+      ]
+    },
+    "disjoint_source": {
+      "source_panel": "reference/1",
+      "rim_flux_thirds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "electric_gain": 1,
+      "forecast_millionths": [
+        0,
+        0
+      ],
+      "electric_work_numerators_over_18": [
+        0
+      ],
+      "counts": [
+        4194304
+      ],
+      "mean_millionths": 0,
+      "interval_millionths": [
+        0,
+        0
+      ]
+    },
+    "local_positive": {
+      "source_panel": "hexagon/1",
+      "rim_flux_thirds": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "electric_gain": 1,
+      "forecast_millionths": [
+        -65774,
+        -64809
+      ],
+      "electric_work_numerators_over_18": [
+        -2,
+        6
+      ],
+      "counts": [
+        3762145,
+        432159
+      ],
+      "mean_millionths": -65318,
+      "interval_millionths": [
+        -65735,
+        -64901
+      ]
+    },
+    "local_negative": {
+      "source_panel": "hexagon/-1",
+      "rim_flux_thirds": [
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "electric_gain": 1,
+      "forecast_millionths": [
+        64809,
+        65774
+      ],
+      "electric_work_numerators_over_18": [
+        -6,
+        2
+      ],
+      "counts": [
+        432494,
+        3761810
+      ],
+      "mean_millionths": 65282,
+      "interval_millionths": [
+        64865,
+        65700
+      ]
+    },
+    "local_double": {
+      "source_panel": "hexagon/2",
+      "rim_flux_thirds": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "electric_gain": 1,
+      "forecast_millionths": [
+        -131548,
+        -129619
+      ],
+      "electric_work_numerators_over_18": [
+        -4,
+        12
+      ],
+      "counts": [
+        3761982,
+        432322
+      ],
+      "mean_millionths": -130601,
+      "interval_millionths": [
+        -131435,
+        -129767
+      ]
+    },
+    "electric_work_parked": {
+      "source_panel": "hexagon/1",
+      "rim_flux_thirds": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "electric_gain": 0,
+      "forecast_millionths": [
+        0,
+        0
+      ],
+      "electric_work_numerators_over_18": [
+        0
+      ],
+      "counts": [
+        4194304
+      ],
+      "mean_millionths": 0,
+      "interval_millionths": [
+        0,
+        0
+      ]
+    }
+  },
+  "source_work_on_loaded_probe": {
+    "local_positive": {
+      "bare_work": "1/3",
+      "forecast_millionths": [
+        398142,
+        399108
+      ],
+      "electric_work_numerators_over_18": [
+        0,
+        8,
+        16
+      ],
+      "counts": [
+        433043,
+        3761085,
+        176
+      ],
+      "mean_millionths": 398576,
+      "interval_millionths": [
+        397799,
+        399353
+      ]
+    },
+    "local_negative": {
+      "bare_work": "1/3",
+      "forecast_millionths": [
+        267559,
+        268525
+      ],
+      "electric_work_numerators_over_18": [
+        -4,
+        4,
+        12
+      ],
+      "counts": [
+        162,
+        3761672,
+        432470
+      ],
+      "mean_millionths": 268031,
+      "interval_millionths": [
+        267255,
+        268808
+      ]
+    },
+    "local_double": {
+      "bare_work": "4/3",
+      "forecast_millionths": [
+        1462952,
+        1464882
+      ],
+      "electric_work_numerators_over_18": [
+        12,
+        28,
+        44
+      ],
+      "counts": [
+        433636,
+        3760492,
+        176
+      ],
+      "mean_millionths": 1463693,
+      "interval_millionths": [
+        1462140,
+        1465246
+      ]
+    }
+  }
+}
