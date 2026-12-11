@@ -1,5 +1,7 @@
 # Row 13 · Baryons: bound state (p, n)
 
+**OW-13 asks for a stable three-quark composite.** On the same neutral and charged candidate lines, the three regional charges and all three quark-like colour tags passed together on 2,477 and 855 of 1,048,576 simulated copies, respectively. All fifteen pairings at each weak placement were checked. In a separate grouped neutral preparation, opening an internal gap allowed two electrically neutral colour singlets at zero added electric work. The earlier subthreshold energy bounds hold on the commissioned contact generator. Local grade **Partial**, expected mark ⚠️. [Same-line measurements and alternative breakup](../row_13/joint_constituents/README.md)
+
 Three neighbouring regions of a neutral Level 202 preparation read −⅓, +⅔ and −⅓ of the reference charge on about 81% of trials. About 19% gave patterns outside every placement of three point charges with those values. A grouped reference passed on every trial. [Can three charge readings identify a neutron?](../row_12/resolved_charge_apertures/README.md)
 
 Independent electric readings measured the work in the link to a charged companion. Subtracting that work from a material transition gave about −0.108 exchange units at two separations. Adding one measured third of winding flux reversed the internal energy difference to about +0.422. [Which energy belongs to the transition?](../row_14/companion_spectroscopy/README.md)
@@ -172,15 +174,4 @@ equal-inventory energy comparison on one reference, and "persistent" as later re
 
 ## Answer to OpenWave
 
-The row asks for a persistent bound composite of three identified quarks. In an OPH universe the requirement reads: a
-closed-cut observer reads +1 or 0 on the composite, resolving readers read three constituents in thirds with a
-colour-singlet total, and a weighing observer finds it below every breakup at equal inventory. Proved: the constituent
-charges and integer singlet charge, and that plain seam exchange adds no three-colour binding. On the continuous
-contrast and exchange generator, commissioned beside the registered services, with supplied tags: both three-tag
-singlets lie below every breakup floor (101 against 120, 93.5 against 128), and a uniform source followed by an energy
-filter gives 5,985 of 83,160 charged and 32,760 of 207,900 neutral classes below every floor, each with a positive
-one-owner bound at every exposure. The lowest level of this generator is colour-symmetric, and an all-red control binds
-as well. Not yet shown: the three-way grouping from records of the composite (a random pairing passes with exactly 1/5
-for every singlet), fermionic exchange of the constituents, colour-specific binding, and persistence under the law's
-own registered process. What would show it: the registration of the continuous exposure, an origin of the coupling that
-is independent of binding and persistence, and E13 on that construction.
+**Partial, expected ⚠️.** Two charged and neutral three-tag singlets have mean energies below every partition threshold on the commissioned material generator, with positive connected-occupation bounds throughout its exposure. The all-red source also binds. The specified source and coupling therefore matter to that inference. On the separate eight-owner energy lines a joint observer actually resolves three regional charges and their colour parities. The best weak-position-dependent matching succeeds at most 49.7781% on the neutral line and 51.8864% on the charged line. An electric-only breakup comparison on a prepared neutral group admits two neutral singlet fragments at zero added field work. Together these results leave open a common preparation where the law’s own dynamics sustain a three-quark bound composite and a resolving measurement identifies its three constituents. A colour-singlet scattering or other inclusive response which resolves three net valence constituents could decide the identification without selecting a fixed microscopic pairing. This row can be addressed independently of spectroscopy for all six flavours. [Same-source tests and exact gap identity](../row_13/joint_constituents/README.md) · [Binding result](../row_13/BINDING_BRIDGE.md) · [Independent audit](../../../../../openwave/13/AUDIT.md)

@@ -1,0 +1,246 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "inputs_sha256": {
+    "witness": "117c48aaac7bbd20854e5a93f128ac964b126b829e46bb2798e496226f366311",
+    "wasm": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916",
+    "electric_reader": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6"
+  },
+  "protocol_sha256": "fa581d46dcb7e6ec21e76164a4f3d5861031a3e063a93abb42f0f4cdfb1d2854",
+  "component": 79044077650042,
+  "face": 4077649980,
+  "homes": [
+    {
+      "station": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357310689508",
+      "offset": 1359216868,
+      "row": 228,
+      "initial_load": 1,
+      "settled_load": 1,
+      "payload": 1,
+      "initial_charge_thirds": 1,
+      "settled_charge_thirds": 1
+    },
+    {
+      "station": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357310689528",
+      "offset": 1359216888,
+      "row": 248,
+      "initial_load": 1,
+      "settled_load": 1,
+      "payload": 1,
+      "initial_charge_thirds": 1,
+      "settled_charge_thirds": 1
+    },
+    {
+      "station": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357310689480",
+      "offset": 1359216840,
+      "row": 200,
+      "initial_load": 1,
+      "settled_load": 1,
+      "payload": 1,
+      "initial_charge_thirds": 1,
+      "settled_charge_thirds": 1
+    },
+    {
+      "station": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357310689300",
+      "offset": 1359216660,
+      "row": 20,
+      "initial_load": 1,
+      "settled_load": 1,
+      "payload": 1,
+      "initial_charge_thirds": 1,
+      "settled_charge_thirds": 1
+    }
+  ],
+  "gateways": [
+    {
+      "first_row": 228,
+      "slot": 0,
+      "first_material_port": 1,
+      "second_row": 248,
+      "reverse_slot": 2,
+      "second_material_port": 2,
+      "first_receipt": 5,
+      "second_receipt": 5,
+      "first_primary_thirds": 0,
+      "second_primary_thirds": 0
+    },
+    {
+      "first_row": 248,
+      "slot": 0,
+      "first_material_port": 8,
+      "second_row": 200,
+      "reverse_slot": 2,
+      "second_material_port": 10,
+      "first_receipt": 5,
+      "second_receipt": 5,
+      "first_primary_thirds": 0,
+      "second_primary_thirds": 0
+    },
+    {
+      "first_row": 200,
+      "slot": 0,
+      "first_material_port": 3,
+      "second_row": 20,
+      "reverse_slot": 2,
+      "second_material_port": 0,
+      "first_receipt": 5,
+      "second_receipt": 5,
+      "first_primary_thirds": 0,
+      "second_primary_thirds": 0
+    }
+  ],
+  "lower": {
+    "rows": [
+      40,
+      228,
+      248
+    ],
+    "charges_thirds": [
+      -3,
+      1,
+      1
+    ],
+    "retained_pair_sum_thirds": 2,
+    "three_station_sum_thirds": -1
+  },
+  "upper": {
+    "rows": [
+      52,
+      20,
+      200
+    ],
+    "charges_thirds": [
+      0,
+      1,
+      1
+    ],
+    "retained_pair_sum_thirds": 2,
+    "three_station_sum_thirds": 2
+  },
+  "trials_per_bank": 262144,
+  "simultaneous_stages": 7,
+  "preparation": "Fresh copies of the four retained +e/3 singles, conditional on charge with independent private references unread. Control pairs are prepared coherently. All flag readings are simulated.",
+  "readings": {
+    "left_then_neighbour": [
+      {
+        "flag_owner_row": 248,
+        "triple": [
+          228,
+          248,
+          200
+        ],
+        "offered": 262144,
+        "accepted": 9776,
+        "refused": 252368,
+        "forecast": "1/27",
+        "simultaneous_99": [
+          0.03357532171795584,
+          0.04100963921954416
+        ]
+      },
+      {
+        "flag_owner_row": 248,
+        "triple": [
+          228,
+          248,
+          200
+        ],
+        "offered": 9776,
+        "accepted": 9776,
+        "refused": 0,
+        "forecast": "1/1",
+        "simultaneous_99": [
+          0.9807513422008419,
+          1
+        ]
+      },
+      {
+        "flag_owner_row": 200,
+        "triple": [
+          248,
+          200,
+          20
+        ],
+        "offered": 9776,
+        "accepted": 1091,
+        "refused": 8685,
+        "forecast": "1/9",
+        "simultaneous_99": [
+          0.09235117853472077,
+          0.130848494133037
+        ]
+      },
+      {
+        "flag_owner_row": 248,
+        "triple": [
+          228,
+          248,
+          200
+        ],
+        "offered": 1091,
+        "accepted": 124,
+        "refused": 967,
+        "forecast": "1/9",
+        "simultaneous_99": [
+          0.05603780348674326,
+          0.1712765869807178
+        ]
+      }
+    ],
+    "right_fresh": [
+      {
+        "flag_owner_row": 200,
+        "triple": [
+          248,
+          200,
+          20
+        ],
+        "offered": 262144,
+        "accepted": 9934,
+        "refused": 252210,
+        "forecast": "1/27",
+        "simultaneous_99": [
+          0.03417804388592459,
+          0.04161236138751291
+        ]
+      }
+    ],
+    "left_antisymmetric_pair": [
+      {
+        "flag_owner_row": 248,
+        "triple": [
+          228,
+          248,
+          200
+        ],
+        "offered": 262144,
+        "accepted": 28930,
+        "refused": 233214,
+        "forecast": "1/9",
+        "simultaneous_99": [
+          0.10664203314373709,
+          0.11407635064532541
+        ]
+      }
+    ],
+    "left_symmetric_pair": [
+      {
+        "flag_owner_row": 248,
+        "triple": [
+          228,
+          248,
+          200
+        ],
+        "offered": 262144,
+        "accepted": 0,
+        "refused": 262144,
+        "forecast": "0/1",
+        "simultaneous_99": [
+          0,
+          0.0037171587507941624
+        ]
+      }
+    ]
+  }
+}
