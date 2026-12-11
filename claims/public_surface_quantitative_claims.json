@@ -7162,6 +7162,88 @@
           }
         }
       ]
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/boost_balance/README.md",
+      "heading": "## Generated port and holdout checks",
+      "scope": "The finite ring law predicts an impulse response for the stationary charged packet. Seed 490227 draws the work and current tapes in boost_balance/balance.json to test the decoder against its local dimer reference.",
+      "label_column": "Generated tape bank",
+      "comparison_column": "Squared normalized speed decoded from held Y",
+      "rows": [
+        {
+          "label": "Training",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-QUANTUM-INSTRUMENT-SELECTION-BY-CERTAIN-STATES"
+          }
+        },
+        {
+          "label": "First holdout",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-QUANTUM-INSTRUMENT-SELECTION-BY-CERTAIN-STATES"
+          }
+        },
+        {
+          "label": "Second holdout",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-QUANTUM-INSTRUMENT-SELECTION-BY-CERTAIN-STATES"
+          }
+        }
+      ]
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/free_scale/README.md",
+      "heading": "## What the dial measures",
+      "scope": "The native six-address words fix the possible charged hops and their electric work. The probabilities in free_scale/flight.json are calculated for the booked gain and timer, and seed 490263 draws the terminal counts used to check the scale decoder.",
+      "label_column": "Comparison",
+      "comparison_column": "Reading",
+      "rows": [
+        {
+          "label": "Printed charged exchange",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-QUANTUM-INSTRUMENT-SELECTION-BY-CERTAIN-STATES"
+          }
+        },
+        {
+          "label": "Exchange gain halved on a charged-lower/vacancy pair, both orientations",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-QUANTUM-INSTRUMENT-SELECTION-BY-CERTAIN-STATES"
+          }
+        },
+        {
+          "label": "Fixed exposure, six owners",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-QUANTUM-INSTRUMENT-SELECTION-BY-CERTAIN-STATES"
+          }
+        },
+        {
+          "label": "Fixed exposure, four owners",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-QUANTUM-INSTRUMENT-SELECTION-BY-CERTAIN-STATES"
+          }
+        },
+        {
+          "label": "Full six-owner circuit before release",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-QUANTUM-INSTRUMENT-SELECTION-BY-CERTAIN-STATES"
+          }
+        }
+      ]
     }
   ]
 }

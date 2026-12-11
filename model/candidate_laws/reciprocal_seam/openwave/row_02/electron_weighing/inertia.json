@@ -1,0 +1,517 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "enrollment_sha256": "ceadc65ccf5ecddb10b0c4d74b8270d875116f25f8c075df2a576d2b36b5467e",
+  "birth": [
+    1557806150,
+    1557806151
+  ],
+  "ring": [
+    1557806850,
+    1557806145,
+    1557806147,
+    1557806144,
+    1557804672,
+    1557804864,
+    1557804352,
+    1557806464,
+    1557806848,
+    1557806851
+  ],
+  "load_routes": [
+    [
+      1557806150,
+      1557806857,
+      1557806862,
+      1557806850
+    ],
+    [
+      1557806151,
+      1557806150,
+      1557806857,
+      1557806862
+    ]
+  ],
+  "clock": [
+    1557806863,
+    1557806861
+  ],
+  "even_odd_detectors": [
+    1557806145,
+    1557806851
+  ],
+  "beat_gates_owner_forward_peer_delta_thirds_score": [
+    [
+      1557806145,
+      1557806147,
+      0,
+      1
+    ],
+    [
+      1557806851,
+      1557806850,
+      -3,
+      -1
+    ]
+  ],
+  "field_energy_coefficient_in_thirds": "1/18",
+  "seed": 26021203,
+  "standard_copies": 268435456,
+  "ground_preparation": [
+    268435456,
+    134217662,
+    78228339
+  ],
+  "clock_calibrations": [
+    {
+      "clicks": 50779674,
+      "copies": 268435456,
+      "exposure": [
+        0.89961621,
+        0.900251
+      ]
+    },
+    {
+      "clicks": 164705001,
+      "copies": 268435456,
+      "exposure": [
+        1.79968906,
+        1.80019963
+      ]
+    }
+  ],
+  "field_parked_charge_hop_calibration": {
+    "clicks": 50796238,
+    "gain": [
+      0.9996378,
+      1.00062675
+    ]
+  },
+  "grating_field_energy_coefficient_in_thirds": "1/18",
+  "grating_time_in_full_turns": "1/5",
+  "probability_per_nonzero_recoil_bin": 0.013819660113,
+  "beat_attempts_per_mark": 34359738368,
+  "neutral_bin_one_doublet_near_plus_minus_other": [
+    [
+      474820959,
+      458473407,
+      141263329,
+      46402509,
+      270807569
+    ],
+    [
+      474862095,
+      458511804,
+      171032376,
+      16666343,
+      270813085
+    ]
+  ],
+  "calibrated_gap_ceiling": 1.50062675,
+  "measured_dipole_frequency": [
+    0.6870762,
+    0.69188762
+  ],
+  "clipped_coordinate_limit": 5,
+  "flag_and_odd_flag_and_other_dark": [
+    6180429,
+    10033,
+    262244994
+  ],
+  "measured_first_dipole_strength_lower": 0.57248971,
+  "two_step_positive_negative_miss": [
+    38877932,
+    14805840,
+    214751684
+  ],
+  "measured_two_step_real": [
+    0.44713461,
+    0.44962069
+  ],
+  "inferred_inverse_impulse_mass": [
+    0.78668812,
+    0.80567279
+  ],
+  "inferred_impulse_mass": [
+    1.24119867,
+    1.27115176
+  ],
+  "inference_status": "positive finite response",
+  "exact_law_inverse_mass": 0.7967343067,
+  "exact_law_mass": 1.2551235608,
+  "measured_first_line_fraction_lower": 0.97643626,
+  "held_recoil_positive_negative_other": [
+    3709092,
+    3713344,
+    261013020
+  ],
+  "held_signed_current": [
+    {
+      "sign": 1,
+      "plus": 3259248,
+      "minus": 449844,
+      "signed_velocity": [
+        0.75504875,
+        0.76002797
+      ],
+      "signed_velocity_magnitude": [
+        0.75504875,
+        0.76002797
+      ],
+      "work_prediction_comparison": "overlap"
+    },
+    {
+      "sign": -1,
+      "plus": 449241,
+      "minus": 3264103,
+      "signed_velocity": [
+        -0.76062966,
+        -0.75565227
+      ],
+      "signed_velocity_magnitude": [
+        0.75565227,
+        0.76062966
+      ],
+      "work_prediction_comparison": "overlap"
+    }
+  ],
+  "predicted_held_velocity_magnitude": [
+    0.74818487,
+    0.76624036
+  ],
+  "shifted_stationary_ground": -0.5627207611,
+  "first_odd_gap": 0.6896236696,
+  "first_odd_fraction": 0.9965168974,
+  "three_kick_work": {
+    "neutral_recoil_bins": [
+      2,
+      3,
+      4
+    ],
+    "calculated_work": [
+      0.5505298659,
+      1.0429387474,
+      1.4413059008
+    ],
+    "second_difference_per_response": "1-sqrt(5)/2",
+    "calculated_second_difference": -0.0940417282,
+    "inferred_second_difference": [
+      -0.09509678,
+      -0.09285593
+    ],
+    "excludes_nonnegative_second_difference": true
+  },
+  "controls": {
+    "static_twist_over_pi": "1/7",
+    "stationary_energy_change": 0,
+    "half_exchange_inverse_impulse_mass": 0.321480389
+  },
+  "c4_equal_exposure": {
+    "field_energy_coefficient_in_thirds": "1/36",
+    "seed": 26021205,
+    "standard_copies": 268435456,
+    "ground_preparation": [
+      268435456,
+      134224500,
+      58906765
+    ],
+    "clock_calibrations": [
+      {
+        "clicks": 111402207,
+        "copies": 268435456,
+        "exposure": [
+          1.39972565,
+          1.40023022
+        ]
+      },
+      {
+        "clicks": 260677223,
+        "copies": 268435456,
+        "exposure": [
+          2.79918214,
+          2.8006661
+        ]
+      }
+    ],
+    "field_parked_charge_hop_calibration": {
+      "clicks": 111396595,
+      "gain": [
+        0.99960935,
+        1.00033017
+      ]
+    },
+    "grating_field_energy_coefficient_in_thirds": "1/36",
+    "grating_time_in_full_turns": "2/5",
+    "probability_per_nonzero_recoil_bin": 0.036180339887,
+    "beat_attempts_per_mark": 34359738368,
+    "neutral_bin_one_doublet_near_plus_minus_other": [
+      [
+        1243113447,
+        1135374440,
+        352174548,
+        125156626,
+        658043266
+      ],
+      [
+        1243134848,
+        1135387466,
+        426854918,
+        50508879,
+        658023669
+      ]
+    ],
+    "calibrated_gap_ceiling": 1.25033017,
+    "measured_dipole_frequency": [
+      0.42296838,
+      0.42517302
+    ],
+    "clipped_coordinate_limit": 5,
+    "flag_and_odd_flag_and_other_dark": [
+      11066795,
+      39223,
+      257329438
+    ],
+    "measured_first_dipole_strength_lower": 1.02756801,
+    "two_step_positive_negative_miss": [
+      43539550,
+      10144895,
+      214751011
+    ],
+    "measured_two_step_real": [
+      0.62078088,
+      0.62326696
+    ],
+    "inferred_inverse_impulse_mass": [
+      0.86925756,
+      0.89715823
+    ],
+    "inferred_impulse_mass": [
+      1.11463058,
+      1.15040703
+    ],
+    "inference_status": "positive finite response",
+    "exact_law_inverse_mass": 0.881705766,
+    "exact_law_mass": 1.134165204,
+    "measured_first_line_fraction_lower": 0.96890106,
+    "held_recoil_positive_negative_other": [
+      9713901,
+      9709637,
+      249011918
+    ],
+    "held_signed_current": [
+      {
+        "sign": 1,
+        "plus": 8930620,
+        "minus": 783281,
+        "signed_velocity": [
+          0.83709594,
+          0.84031403
+        ],
+        "signed_velocity_magnitude": [
+          0.83709594,
+          0.84031403
+        ],
+        "work_prediction_comparison": "overlap"
+      },
+      {
+        "sign": -1,
+        "plus": 782330,
+        "minus": 8927307,
+        "signed_velocity": [
+          -0.84043942,
+          -0.83722067
+        ],
+        "signed_velocity_magnitude": [
+          0.83722067,
+          0.84043942
+        ],
+        "work_prediction_comparison": "overlap"
+      }
+    ],
+    "predicted_held_velocity_magnitude": [
+      0.82671306,
+      0.85324818
+    ],
+    "shifted_stationary_ground": -0.7055434608,
+    "first_odd_gap": 0.4241720114,
+    "first_odd_fraction": 0.9920940644,
+    "three_kick_work": {
+      "neutral_recoil_bins": [
+        2,
+        3,
+        4
+      ],
+      "calculated_work": [
+        0.6092437003,
+        1.1541678317,
+        1.5950207147
+      ],
+      "second_difference_per_response": "1-sqrt(5)/2",
+      "calculated_second_difference": -0.1040712485,
+      "inferred_second_difference": [
+        -0.10589517,
+        -0.10260193
+      ],
+      "excludes_nonnegative_second_difference": true
+    },
+    "controls": {
+      "static_twist_over_pi": "1/7",
+      "stationary_energy_change": 0,
+      "half_exchange_inverse_impulse_mass": 0.398367153
+    }
+  },
+  "c4_release_with_higher_gain_grating": {
+    "field_energy_coefficient_in_thirds": "1/36",
+    "seed": 26021204,
+    "standard_copies": 268435456,
+    "ground_preparation": [
+      268435456,
+      134220659,
+      58913718
+    ],
+    "clock_calibrations": [
+      {
+        "clicks": 111398127,
+        "copies": 268435456,
+        "exposure": [
+          1.39969481,
+          1.40019938
+        ]
+      },
+      {
+        "clicks": 260688707,
+        "copies": 268435456,
+        "exposure": [
+          2.79943706,
+          2.80092209
+        ]
+      }
+    ],
+    "field_parked_charge_hop_calibration": {
+      "clicks": 111397703,
+      "gain": [
+        0.99963735,
+        1.00034124
+      ]
+    },
+    "grating_field_energy_coefficient_in_thirds": "1/18",
+    "grating_time_in_full_turns": "1/5",
+    "probability_per_nonzero_recoil_bin": 0.013819660113,
+    "beat_attempts_per_mark": 34359738368,
+    "neutral_bin_one_doublet_near_plus_minus_other": [
+      [
+        474857563,
+        433696760,
+        134521027,
+        47806852,
+        251368881
+      ],
+      [
+        474833312,
+        433683478,
+        163037278,
+        19294520,
+        251351680
+      ]
+    ],
+    "calibrated_gap_ceiling": 1.25034124,
+    "measured_dipole_frequency": [
+      0.42237297,
+      0.42583817
+    ],
+    "clipped_coordinate_limit": 5,
+    "flag_and_odd_flag_and_other_dark": [
+      11067874,
+      39164,
+      257328418
+    ],
+    "measured_first_dipole_strength_lower": 1.0276685,
+    "two_step_positive_negative_miss": [
+      43544108,
+      10144951,
+      214746397
+    ],
+    "measured_two_step_real": [
+      0.62086474,
+      0.62335082
+    ],
+    "inferred_inverse_impulse_mass": [
+      0.8681188,
+      0.89824415
+    ],
+    "inferred_impulse_mass": [
+      1.11328306,
+      1.15191607
+    ],
+    "inference_status": "positive finite response",
+    "exact_law_inverse_mass": 0.881705766,
+    "exact_law_mass": 1.134165204,
+    "measured_first_line_fraction_lower": 0.96646196,
+    "held_recoil_positive_negative_other": [
+      3711269,
+      3713063,
+      261011124
+    ],
+    "held_signed_current": [
+      {
+        "sign": 1,
+        "plus": 3412775,
+        "minus": 298494,
+        "signed_velocity": [
+          0.83672409,
+          0.84154306
+        ],
+        "signed_velocity_magnitude": [
+          0.83672409,
+          0.84154306
+        ],
+        "work_prediction_comparison": "overlap"
+      },
+      {
+        "sign": -1,
+        "plus": 299443,
+        "minus": 3413620,
+        "signed_velocity": [
+          -0.84110896,
+          -0.83629131
+        ],
+        "signed_velocity_magnitude": [
+          0.83629131,
+          0.84110896
+        ],
+        "work_prediction_comparison": "overlap"
+      }
+    ],
+    "predicted_held_velocity_magnitude": [
+      0.82563004,
+      0.85428095
+    ],
+    "shifted_stationary_ground": -0.7055434608,
+    "first_odd_gap": 0.4241720114,
+    "first_odd_fraction": 0.9920940644,
+    "three_kick_work": {
+      "neutral_recoil_bins": [
+        2,
+        3,
+        4
+      ],
+      "calculated_work": [
+        0.6092437003,
+        1.1541678317,
+        1.5950207147
+      ],
+      "second_difference_per_response": "1-sqrt(5)/2",
+      "calculated_second_difference": -0.1040712485,
+      "inferred_second_difference": [
+        -0.10602334,
+        -0.10246752
+      ],
+      "excludes_nonnegative_second_difference": true
+    },
+    "controls": {
+      "static_twist_over_pi": "1/7",
+      "stationary_energy_change": 0,
+      "half_exchange_inverse_impulse_mass": 0.398367153
+    }
+  }
+}

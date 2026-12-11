@@ -1,5 +1,9 @@
 # Row 2 · Weighing a localized charged component
 
+For a launch at 1557806148, the five native swaps on a balanced six-receiver track give kinetic coefficient **1** in local units, or **2** at half the charged exchange gain. Each charged hop has zero electric work. Winding the track changes the calculated arrival probability at owner 1557806192 from 0.29456039697 to 0.36175334632 at the same local exposure. The timed counts in the scale test are seeded draws from these calculated laws. The six-address flight has no independently acquired timing record. A physical electron rest energy also requires a lepton identification and a comparison sensitive to its rest energy. [Six-receiver calculation and scale test](electron_weighing/free_scale/README.md)
+
+For the named stock on a ten-gateway ring, the predicted stationary insertion costs **16.29445654 exchange units**. Two occupied-to-empty contacts account for 16 units. The corresponding calculated impulse mass is **1.1341652040** in ring units. Seeded pointer and recoil draws test the two decoders. [What does the scale weigh?](electron_weighing/README.md)
+
 Independent electric readings measured the work in the link to a charged companion. Subtracting that work from a material transition gave about −0.108 exchange units at two separations. Adding one measured third of winding flux reversed the internal energy difference to about +0.422. [Which energy belongs to the transition?](../row_14/companion_spectroscopy/README.md)
 
 In observer 0’s first 13 local versions on Level 202, all 194 first load reports carried the origin’s initial reading. At 19 origins, repair changed the reading on the material cut. The version orders first arrivals for observer 0. [What does the first load report date?](../experiments/native_record_provenance/README.md)
