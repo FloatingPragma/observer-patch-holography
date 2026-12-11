@@ -1,10 +1,14 @@
 # What the observer's scale reads with the electric field attached
 
-**A weak charge transfer costs 0.55127013 in the specified Level 202 device.** A simulated detector recovers 0.55099 to 0.55160 from binary returns and a bound on the other lines. This is the cost of moving one unit of charge between two contacts, with the same four occupied stocks and the same total charge. Preparing only the negative excess and measuring its supplier separately changes the result. Even after subtracting that supplier, moving its connection by one edge changes the calculated excess from 0.410742 to 0.572501.
+**At Level 4, observer 726 can hold one negative charge on two leaves by interference while the exit remains open.** Measured against that charge parked at the junction, the released line is 0.75 in neutral exchange units. Two and three simultaneous releases at distinct junctions give exactly 1.50 and 2.25. The raw electric energy with the supports included fails this test. The complete graph and a strict birth are in the archive. The phase experiments use replicas.
 
-**OW-02 and SM-e are open. HOLD for submission.** These numbers identify a charge-transfer energy on a declared apparatus. They do not identify an electron rest energy. In particular, halving the transfer reading assigns the apparatus interaction equally to both ends. The independent single-switch comparisons exclude that assignment as the work measured at either end. No laboratory mass or 511 keV conversion enters these experiments.
+**OW-02 and SM-e are open. HOLD for submission.** The parked reference already contains the charged stock. The weighing measures its extra contact and electric energy on release. The common single-stock contribution cancels. No laboratory mass or 511 keV conversion enters these experiments.
 
 ## Which records distinguish the possibilities?
+
+**A stationary charge.** The [two-leaf comparison](FORK.md) proves the holding, treats lower modes and compares three simultaneous clocks with the direct contact readings. A [charged-to-neutral probe](FORK_PROBE.md) transfers and recovers the charge on the same mode. The [mobile comparison](MOBILE.md) releases the other stocks too.
+
+**Equal and unequal thresholds.** With [two balanced contacts](BALANCED_ARM.md) each sign costs 0.14038820 against a common weak stock. Their sum gives the joint reading. At Level 202 a different two-contact transfer costs 0.55127013. A simulated detector recovers 0.55099 to 0.55160 from binary returns and a bound on the other lines. Moving a separately measured supplier by one edge changes the negative excess from 0.410742 to 0.572501. Halving the joint reading fails there.
 
 **Charging energy.** Start with the [strict write and local energy](CONJUGATE.md). The two output alternatives carry the same collar. A remote field meter distinguishes their radiation. The [stationary counter](TRANSFER.md) separates the charge line from the highest peak, which gives the wrong energy at half gain. The [independent switches](RESERVOIR.md) put the balancing charge on a third contact. The [screening test](SCREENING.md) moves the balancing colours outside successive cuts and checks the motion of the neutral four-stock preparation.
 
@@ -22,11 +26,15 @@ A comparison that can supply this missing information is joint work and mechanic
 
 ## Reproduction
 
-Run from the OPH root with the [model dependencies](../../../../../requirements.txt) and Node 22. Set `COLLIDER` to [the Collider checkout](https://github.com/muellerberndt/large-defect-collider/tree/9d8143583b5748c2acca5dfbf967dfc91ce5c706) and `ARCHIVE` to the [electric release observations directory](../../../RUNS.md). Only the Level 1 manifest is required outside the two repositories. The replay verifies all three Collider modules, the WASM kernel and its reader.
+Run from the OPH root with the [model dependencies](../../../../../requirements.txt) and Node 22. Set `COLLIDER` to [the Collider checkout](https://github.com/muellerberndt/large-defect-collider/tree/9d8143583b5748c2acca5dfbf967dfc91ce5c706) and `ARCHIVE` to the [electric release observations directory](../../../RUNS.md). Only the Level 1 and Level 4 manifests are required outside the two repositories. The replay verifies all three Collider modules, the WASM kernel and its reader.
 
 ```sh
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 pkg=model.candidate_laws.reciprocal_seam.openwave.row_02.dressed_charge
+python -B -W error -m "$pkg.fork" --archive "$ARCHIVE" --collider "$COLLIDER"
+python -B -W error -m "$pkg.fork_probe"
+python -B -W error -m "$pkg.mobile"
+python -B -W error -m "$pkg.balanced_arm"
 python -B -W error -m "$pkg.weigh" --archive "$ARCHIVE" --collider "$COLLIDER" --verify
 python -B -W error -m "$pkg.echo" --verify
 python -B -W error -m "$pkg.path_clock" --verify

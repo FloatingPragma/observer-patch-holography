@@ -221,6 +221,15 @@ jobs:
           python -B -W error -m "$pkg.six_charge"
           python -B -W error -m "$pkg.six_charge_field"
           python -B -W error -m "$pkg.circuit"
+          archive="$RUNNER_TEMP/charged-area-release"
+          mkdir -p "$archive/level4"
+          curl --fail --silent --show-error --location --retry 3 --max-time 30 \
+            https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/level4/manifest.json \
+            --output "$archive/level4/manifest.json"
+          python -B -W error -m "$pkg.fork" --archive "$archive" --collider .ci/dressed-charge
+          python -B -W error -m "$pkg.fork_probe"
+          python -B -W error -m "$pkg.mobile"
+          python -B -W error -m "$pkg.balanced_arm"
           python -B -W error -m "$pkg.weigh" --verify \
             --archive "$RUNNER_TEMP/charged-area-release" --collider .ci/dressed-charge
       - name: Time the charged returns and reproduce both remote field tests
