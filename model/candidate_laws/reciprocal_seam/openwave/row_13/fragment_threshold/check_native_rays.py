@@ -6,7 +6,7 @@ import gzip
 from hashlib import sha256
 from itertools import combinations, permutations
 import json
-from math import gcd, lcm
+from math import floor, gcd, isqrt, lcm
 
 import numpy as np
 import sympy as sp
@@ -72,6 +72,46 @@ def square(vector):
     )
 
 
+def upper_root(value, precision=10**15):
+    require(value >= 0, "Negative squared error")
+    numerator = value.numerator * precision**2
+    lower = isqrt(numerator // value.denominator)
+    return Fraction(lower + int(lower**2 * value.denominator < numerator), precision)
+
+
+def filter_reading(variance, mean, threshold, joint, charge):
+    gap = threshold - mean
+    require(gap > 0, "Filter intersects the mean")
+    high = variance / gap**2
+    delta = upper_root(high)
+    sigma = upper_root(variance)
+    readings = {}
+    for time in (0, 1000):
+        error = delta + time * sigma
+        lower = (joint - error) / (charge + error)
+        require(
+            joint > error and charge > error and 3 * lower > 1,
+            "Filtered witness failed the colour test",
+        )
+        readings[str(time)] = {
+            "uniform_event_error_at_most": str(error),
+            "three_odd_given_charge_lower_millionths": floor(10**6 * lower),
+        }
+        # Verify the rounded bound by an integer inequality.
+        require(
+            Fraction(readings[str(time)]["three_odd_given_charge_lower_millionths"], 10**6) <= lower,
+            "Conditional rate rounded inward",
+        )
+    return {
+        "filter_below_energy": str(threshold),
+        "exact_variance": str(variance),
+        "above_filter_probability_at_most": str(high),
+        "sigma_upper": str(sigma),
+        "own_meter_exposure": readings,
+        "protocol_sha256": sha256((HERE / "ENERGY_FILTER.md").read_bytes()).hexdigest(),
+    }
+
+
 def test(name, lowers, B, saved):
     received = gzip.decompress((HERE / f"{name}-ray.i64.gz").read_bytes())
     record = saved["sources"][name]["whole"]["12"]
@@ -116,6 +156,9 @@ def test(name, lowers, B, saved):
     require(len(placements) == len(amps), "Unknown placement ordering")
     loc = {w: i for i, w in enumerate(placements)}
     material = field = 0
+    h18 = np.zeros_like(amps)
+    # The largest reachable |prefix| is six in either inventory.
+    require(11 * (18 + 36) * int(np.max(abs(amps))) < 2**62, "Native Hamiltonian may overflow")
     for k in range(11):
         peers = []
         perms = []
@@ -134,9 +177,18 @@ def test(name, lowers, B, saved):
             flux.append(sum({0: 0, 1: 1, 5: -3}[a] for a in w[: k + 1]))
         moved = amps[np.array(peers)[:, None], np.array(maps)[perms]]
         material += square(amps - moved)
-        field += square(amps * np.array(flux)[:, None])
+        flux_array = np.array(flux)[:, None]
+        require(int(np.max(abs(flux_array))) <= 6, "Flux bound exceeded")
+        field += square(amps * flux_array)
+        h18 += 9 * (amps - moved) + (flux_array**2) * amps
     norm = square(amps)
     energy = Fraction(material, 4 * norm) + Fraction(field, 18 * norm)
+    # Polarization checks the first moment against the independent work sums.
+    require(
+        Fraction(square(amps + h18) - square(amps - h18), 4 * 18 * norm) == energy,
+        "First moment differs",
+    )
+    variance = Fraction(square(h18), 18**2 * norm) - energy**2
     bound = record["certified_energy_1e4"]
     require(bound[0] <= 10000 * energy <= bound[1], "Native energy outside bounds")
     paired = np.array(
@@ -173,6 +225,13 @@ def test(name, lowers, B, saved):
         "electric_energy": str(Fraction(field, 18 * norm)),
         "joint_probability": str(joint),
         "conditional_colour_probability": str(conditional),
+        "subthreshold_persistence": filter_reading(
+            variance,
+            energy,
+            Fraction(min(v[0] for v in saved["sources"][name]["fragments"]["12"].values()), 10000),
+            joint,
+            joint / conditional,
+        ),
     }
 
 

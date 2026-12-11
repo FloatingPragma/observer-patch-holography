@@ -110,6 +110,40 @@ def test_boundary_code_from_joint_first_variations():
     )
 
 
+def test_exterior_completion_ceiling():
+    result = read("outside-bit.json")
+    messages = result["calibrated_messages"]
+    assert messages["rim_charge"] == messages["first_collar"]
+    assert result["ordinary_openings_by_charge_and_first_sign"] == [
+        {"charge_thirds": -3, "collar_sign": 2, "openings": 66},
+        {"charge_thirds": 0, "collar_sign": -2, "openings": 66},
+    ]
+    rim = messages["rim_charge"]
+    assert rim["histories_by_completion_count"] == {"1": 256, "2": 400}
+    assert rim["ordinary_joint_probabilities"] == {"1/1056": 1056}
+    assert rim["reference_is_proportional_to_completions"]
+    for control in ("rim_flux", "second_collar", "blank", "shuffled"):
+        assert not messages[control]["reference_is_proportional_to_completions"]
+    assert result["rim_completion_probabilities"] == {
+        "positive": {"1": "1"}, "negative": {"1": "1/2", "2": "1/2"}
+    }
+    completions = np.repeat([1., 2.], [256, 400])
+    assert completions.sum() == 1056
+    ordinary = completions / completions.sum()
+    assert ordinary.sum() == pytest.approx(1)
+    # Include a concentrated preparation on one of each kind of history, a
+    # uniform interior preparation and an asymmetric positive preparation.
+    for weights in (np.eye(1, 656, 0)[0], np.eye(1, 656, 256)[0],
+                    np.ones(656), np.arange(1, 657)):
+        p = weights / weights.sum()
+        active = p > 0
+        entropy = -np.dot(p[active], np.log(p[active]))
+        exterior = np.dot(p, np.log(completions))
+        divergence = np.dot(p[active], np.log(p[active] / ordinary[active]))
+        assert divergence >= 0
+        assert entropy + exterior + divergence == pytest.approx(log(1056), abs=1e-12)
+
+
 def test_source_composition_against_exchange_spectrum():
     receipt = read("source-composition.json")
     p = Q(receipt["one_negative_sign_probability"])

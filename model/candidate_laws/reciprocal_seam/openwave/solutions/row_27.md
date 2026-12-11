@@ -1,6 +1,6 @@
 # Row 27 · Local metric effects
 
-One two-ended boundary seam detects the source perfectly by its clock's visibility. The dark arm supplies no clock frequency. On two guard transitions the modular gap changes by a factor 0.464974, while another resolved gap keeps its frequency. A source-dependent common geometry for a bend and clock shift or delay remains open. [Same-source measurements and controls](../experiments/shared_source_closure/LOCAL_READERS.md)
+On the seven-owner aperture the rim charge establishes the ordinary entropy balance for every reweighting. A separate two-ended seam detects the source perfectly by its clock's visibility. The dark arm supplies no clock frequency. On two guard transitions the modular gap changes by a factor 0.464974, while another resolved gap keeps its frequency. A source-dependent common geometry for a bend and clock shift or delay remains open. [Same-source measurements and controls](../experiments/shared_source_closure/LOCAL_READERS.md)
 
 **11 December · Open.** Observers 4 and 33 now resolve two directions at each end of one recognized echo. Both detect the turned-propagation control. Moving the parked source leaves the native port readings unchanged. A sourced common geometry must still predict the bending and either a clock-rate change or a travel delay. [New acquisition, timed controls and cancellation theorem](../experiments/shared_source_closure/README.md)
 
