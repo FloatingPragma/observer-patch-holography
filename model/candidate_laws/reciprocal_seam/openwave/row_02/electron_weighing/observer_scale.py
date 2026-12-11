@@ -11,13 +11,12 @@ from pathlib import Path
 
 import numpy as np
 
-from .dial import measured, public_readout, reduce_dial
+from .dial import MAX_BALANCE_STEPS, MIN_NUMERIC_ALLOWANCE, measured, public_readout, reduce_dial
 
 
 HERE = Path(__file__).resolve().parent
 SCALE = 10**12
 SHOTS = 2**25
-TRIALS = 9
 H = Fraction(1, 3)
 
 
@@ -116,7 +115,7 @@ def run_panel(n, state, turns, seed, error, marked=False):
     readings = []
     # Sign bisection. The first pointer compatible with zero is the null.
     low, high = -1., 1.
-    for _ in range(TRIALS):
+    for _ in range(MAX_BALANCE_STEPS):
         dial = (low+high)/2
         counter = balance_counts(rng,target,hand,dial)
         readings.append(dict(dial=dial,counts=counter))
@@ -137,16 +136,16 @@ def build():
     recipes = [("standard",192,0,6,False),("held_smaller_force",192,0,3,False),
                ("held_ramp_length",384,0,6,False),("held_wait",192,12,6,False),
                ("sudden",1,0,6,False),("which_holder",192,0,6,True)]
-    maximum = (TRIALS+1)*len(recipes)
-    error = sqrt(2*log(2*maximum/.01)/SHOTS)+1e-7
+    maximum = (MAX_BALANCE_STEPS+1)*len(recipes)
+    error = sqrt(2*log(2*maximum/.01)/SHOTS)+MIN_NUMERIC_ALLOWANCE
     panels = {}
     for i,(label,steps,waits,turns,mark) in enumerate(recipes):
         n, state = ramp(steps,waits)
         panel = run_panel(n,state,turns,6120340+i,error,mark)
         panels[label] = dict(ramp_bookings=steps,extra_waits=waits,which_holder=mark,**panel)
-    out = dict(source=source,shots=SHOTS,max_settings=maximum,numeric_allowance=1e-7,
+    out = dict(source=source,shots=SHOTS,max_settings=maximum,numeric_allowance=MIN_NUMERIC_ALLOWANCE,
                field_exposure=str(H),load_contrast=8,outcomes=["up","down","quiet"],
-               comparisons="Independent simulated copies with all four native opening branches",
+               comparisons="Seeded pointer draws from calculated packet and hand probabilities, pooled over all four native opening branches",
                panels=panels)
     if public_readout(out) != {k:p["dial"] for k,p in panels.items()}:
         raise ValueError("The patch readout and recorded dial disagree")

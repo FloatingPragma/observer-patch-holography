@@ -40,7 +40,7 @@
   "preparation": "Commissioned odd-projector rotation angles and local plates on both laws",
   "contact_calendar": "Six load-contrast contacts on throughout (two unequal loads at every address), flat c4 retained; unbooked odd exchanges parked",
   "pulse_areas": "Signed fractional powers of each dressed swap, positive angles up to pi, with supplied site phase plates; the same angular setting can require different actuation times",
-  "calibration_protocol": "Separate sharp incident vacancy/stock transfers on each pulse setting and its reverse; neither pulse times nor calibration gain enter the mass reduction",
+  "calibration_protocol": "Separate sharp incident vacancy/stock transfers check the rotation magnitudes in both directions. The positive branch and relative phases of the site plates are supplied settings. Neither pulse times nor calibration gain enter the mass reduction.",
   "angular_gain_premise": "Five charged-empty odd projectors have a common released gain, with the same gain on each timed matching",
   "pulse_calibration_seed": 490276,
   "neutral_timer": {
@@ -792,7 +792,51 @@
             0.81044454,
             0.82013268
           ],
-          "velocity_comparison": "overlap"
+          "velocity_comparison": "overlap",
+          "by_sign": [
+            {
+              "sign": 1,
+              "work": [
+                0.65487439,
+                0.66355578
+              ],
+              "work_forecast": [
+                0.6553752,
+                0.66320962
+              ],
+              "work_comparison": "overlap",
+              "velocity": [
+                0.8106354,
+                0.81978388
+              ],
+              "velocity_forecast": [
+                0.81044454,
+                0.82013268
+              ],
+              "velocity_comparison": "overlap"
+            },
+            {
+              "sign": -1,
+              "work": [
+                0.65464279,
+                0.66332187
+              ],
+              "work_forecast": [
+                0.6553752,
+                0.66320962
+              ],
+              "work_comparison": "overlap",
+              "velocity": [
+                -0.81977575,
+                -0.81062734
+              ],
+              "velocity_forecast": [
+                -0.82013268,
+                -0.81044454
+              ],
+              "velocity_comparison": "overlap"
+            }
+          ]
         }
       },
       "pulse_calibrations": [
@@ -1514,7 +1558,51 @@
             0.40487071,
             0.40950613
           ],
-          "velocity_comparison": "overlap"
+          "velocity_comparison": "overlap",
+          "by_sign": [
+            {
+              "sign": 1,
+              "work": [
+                0.32731979,
+                0.33149298
+              ],
+              "work_forecast": [
+                0.32740331,
+                0.33115179
+              ],
+              "work_comparison": "overlap",
+              "velocity": [
+                0.40506015,
+                0.40942689
+              ],
+              "velocity_forecast": [
+                0.40487071,
+                0.40950613
+              ],
+              "velocity_comparison": "overlap"
+            },
+            {
+              "sign": -1,
+              "work": [
+                0.32723512,
+                0.3314075
+              ],
+              "work_forecast": [
+                0.32740331,
+                0.33115179
+              ],
+              "work_comparison": "overlap",
+              "velocity": [
+                -0.40944992,
+                -0.40508297
+              ],
+              "velocity_forecast": [
+                -0.40950613,
+                -0.40487071
+              ],
+              "velocity_comparison": "overlap"
+            }
+          ]
         }
       },
       "pulse_calibrations": [

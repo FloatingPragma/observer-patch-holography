@@ -218,9 +218,11 @@ def plate(w,slopes,j,clock,rng,random_time,random_rng):
         shots = detect(rng,p)
         counts = np.sum(shots,axis=0)
         observations[name] = dict(path=w["path"][start:end],source=w["path"][start+launch],
-            area=sector,clock_event=time,counts_by_birth_branch=shots,counts=counts.tolist())
+            area=sector,clock_event=time,calculated_address_probabilities=np.round(p, 11).tolist(),
+            counts_by_birth_branch=shots,counts=counts.tolist())
     train = observations["weigh"]
-    randomized = timed_shots(random_rng,randomized_laws(slopes["balanced"],j,2),True)
+    timed = randomized_laws(slopes["balanced"],j,2)
+    randomized = timed_shots(random_rng,timed,True)
     booking = {key:train[key] for key in ("area","path","source")}
     rate = global_scale(randomized,random_time)
     if rate is None or rate[0] <= 0:
@@ -235,6 +237,9 @@ def plate(w,slopes,j,clock,rng,random_time,random_rng):
     short_rate = (rate_from_return(train["counts"][2],6,2,clock[0]["elapsed"])
                   if rate[1]*clock[0]["elapsed"][1] < BRANCH[1] else None)
     return dict(observations=observations,random_timer_booking=booking,random_timer_counts=randomized,rate=rate,
+                booked_exchange_gain=j, finite_track_inertia=1/j,
+                calculated_uncapped_return=round(averaged_return(6,2,j),11),
+                calculated_capped_return=round(float((1-TAIL)*timed[0][2]+TAIL*timed[1][2]),11),
                 fixed_clock_rate=short_rate,inertia=bounds(1/rate[1],1/rate[0]))
 
 
@@ -250,6 +255,7 @@ def report():
               zip(RATES.items(),samples[1:3],samples[4:],strict=True)}
     return dict(manifest_sha256=w["manifest_sha256"],words_sha256=sha256(raw).hexdigest(),
         source_owners=w["source_owners"],run=w["run"],clock=clock,seed=SEED,shots_per_panel=SHOTS,
+        acquisition="Seeded draws from the calculated six-word arrival law and neutral dimer law. The native Collider replay records sharp material and field comparisons.",
         timer=dict(cap_in_mean_durations=CAP,tail_probability_upper=bounds(0,TAIL)[1],**random_time),
         family_coverage_at_least=.99,
         uniform_probability_radius_upper=bounds(0,BOX)[1],

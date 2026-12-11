@@ -1,6 +1,6 @@
 # Charged leptons and neutrinos
 
-The neutral partner on a Level 202 birth identifies its negatively charged sibling for a ring experiment. The ring owners measure its stationary insertion energy against parking the same stock and infer its directional inertia from the charged dipole response. On this apparatus the two readings vary with the field exposure. An absolute energy offset per weak constituent leaves both measurements invariant, including the neutral reference. [Weighing the charged sibling](../../openwave/row_02/electron_weighing/README.md)
+The neutral partner at a Level 202 birth identifies its negatively charged sibling for a ring experiment. The ring calculation gives the stationary insertion relative to parking the same stock and its directional inertia under a dipole impulse. Both predicted readings depend on the electric exposure. An additive energy per weak constituent leaves both comparisons invariant, including the neutral reference. [Weighing the charged sibling](../../openwave/row_02/electron_weighing/README.md)
 
 In observer 0’s first 13 local versions on Level 202, all 194 first load reports carried the origin’s initial reading. At 19 origins, repair changed the reading on the material cut. The version orders first arrivals for observer 0. [What does the first load report date?](../../openwave/experiments/native_record_provenance/README.md)
 

@@ -64,6 +64,7 @@ def test_blinded_reduction_boundaries_and_discriminating_holdout():
     assert .999 < scale["exchange_gain"][0] < 1 < scale["exchange_gain"][1] < 1.001
     assert 1.12 < scale["impulse_mass"][0] < 1.135 < scale["impulse_mass"][1] < 1.15
     assert all(row["comparison"] == "overlap" for row in scale["held"])
+    assert all(row["compatible_held_orientations"]==["forward positive"] for row in scale["held"])
     assert scale["held"][1]["work_above_training"][0] > 1.42
     pushed = measure.probe_changes(receipt["probe_current_counters"],clocks)
     assert pushed == receipt["probe_half_current_difference"]
@@ -71,6 +72,21 @@ def test_blinded_reduction_boundaries_and_discriminating_holdout():
     changed = copy.deepcopy(panel)
     changed["held"][0][1]["y"] = changed["held"][0][0]["y"]
     assert measure.reduce_banks(changed,clocks)["held"][0]["comparison"] == "disjoint"
+    # A common offset can hide in a squared, antisymmetric current. It cannot
+    # fit either orientation assignment to the two separately retained banks.
+    offset = copy.deepcopy(panel)
+    for row in offset["held"][0]:
+        pairs = np.asarray(row["y"]["bond_plus_minus"])
+        needed = round(int(pairs.sum())*.045)
+        for pair in pairs:
+            take = min(needed,int(pair[1]))
+            pair[0] += take
+            pair[1] -= take
+            needed -= take
+        assert needed==0
+        row["y"]["bond_plus_minus"] = pairs.tolist()
+    held_offset = measure.reduce_banks(offset,clocks)["held"][0]
+    assert held_offset["comparison"]=="overlap" and held_offset["compatible_held_orientations"]==[]
     changed["train"] = [panel["idle"],panel["idle"]]
     assert measure.reduce_banks(changed,clocks)["impulse_mass"] is None
     changed = copy.deepcopy(panel)

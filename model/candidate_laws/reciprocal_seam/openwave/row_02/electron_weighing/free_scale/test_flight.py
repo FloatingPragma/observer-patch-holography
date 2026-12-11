@@ -11,6 +11,30 @@ from model.candidate_laws.reciprocal_seam.electric import CHARGE_THIRDS, swap_te
 from . import flight
 
 
+def exponential_clock_diagonal(hamiltonian, launch):
+    """Integrate the real density at unit mean by rational elimination on all matrix units."""
+    h = np.array(hamiltonian, dtype=object)
+    n = len(h)
+    identity = np.diag([F(1)]*n)
+    commutator = np.kron(h, identity) - np.kron(identity, h.T)
+    # Re (I + i[H,.])^-1 rho = (I + [H,.]^2)^-1 rho for real H and launch.
+    system = np.diag([F(1)]*(n*n)) + commutator @ commutator
+    prepared = launch*n + launch
+    rows = [[*map(F,row), F(i==prepared)] for i,row in enumerate(system)]
+    for k,row in enumerate(rows):
+        pivot = row[k]  # I + ad(H)^2 is positive definite for real symmetric H.
+        if pivot <= 0:
+            raise ValueError("Invalid real-density resolvent pivot")
+        row[k:] = [x/pivot for x in row[k:]]
+        for i,other in enumerate(rows):
+            multiplier = other[k]
+            if i != k and multiplier:
+                other[k:] = [x-multiplier*y for x,y in zip(other[k:],row[k:],strict=True)]
+    answer = np.array([row[-1] for row in rows],dtype=object)
+    assert list(system @ answer) == [F(i==prepared) for i in range(n*n)]
+    return list(answer.reshape(n,n).diagonal())
+
+
 class FreeFlightTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -50,6 +74,33 @@ class FreeFlightTests(unittest.TestCase):
             H[j][j] -= offset
         return H
 
+    def test_exact_random_clock_resolvent(self):
+        # Layout, diagonal c4, off-diagonal amplitudes and boundaries are rebuilt
+        # from complete material and electric words, independent of flight.generator.
+        expected = {F(1):F(683913,1062880), F(1,2):F(2201212827,2637286925)}
+        for rate, stay in expected.items():
+            h = self.from_swaps("balanced",0,6,rate)
+            p = exponential_clock_diagonal(h,2)
+            self.assertEqual(sum(p),1)
+            self.assertTrue(all(x>=0 for x in p))
+            self.assertEqual(p[2],stay)
+            self.assertAlmostEqual(float(stay),flight.averaged_return(6,2,float(rate)),places=13)
+            event,capped = flight.randomized_laws([0]*6,float(rate),2)
+            capped_probability = (1-flight.TAIL)*event[2] + flight.TAIL*capped[2]
+            self.assertLess(abs(float(stay)-capped_probability),flight.TAIL)
+
+        for echo in self.words["neutral_echo"]:
+            out,back = echo["out"],echo["back"]
+            self.assertEqual(out["owners"],back["owners"][::-1])
+            for move in (out,back):
+                self.assertEqual((move["before"],move["after"]),([4,0],[0,4]))
+                self.assertEqual(move["outward_thirds"],["0","0"])
+            # Fixed orientation of the pair makes the return the other column of S.
+            h = [[F(1,2),-F(back["amplitude_halves"],4)],
+                 [-F(out["amplitude_halves"],4),F(1,2)]]
+            self.assertEqual(exponential_clock_diagonal(h,0),[F(3,4),F(1,4)])
+            self.assertEqual(exponential_clock_diagonal(h,1),[F(1,4),F(3,4)])
+
     def test_exact_flight_probabilities(self):
         for sector,start,end,launch,time in flight.SETTINGS.values():
             slopes = self.result["relative_electric_energies"][sector][start:end]
@@ -76,6 +127,9 @@ class FreeFlightTests(unittest.TestCase):
 
     def test_detector_and_controls(self):
         w,r = self.words,self.result
+        ring = json.loads((Path(__file__).parent.parent/"native.json").read_bytes())
+        self.assertTrue(all(F(f).denominator % 2 for f in ring["connector"]["home"]["field"]))
+        self.assertTrue(any(F(f).denominator == 2 for f in w["initial"]["field"]))
         self.assertEqual([x["write"]["amplitude_halves"]**2 for x in w["branches"]],[1]*4)
         self.assertEqual(r["relative_electric_energies"]["balanced"],["0"]*6)
         self.assertEqual(list(map(F,r["relative_electric_energies"]["wound"])),[F(j,2) for j in range(6)])

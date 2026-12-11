@@ -1,6 +1,6 @@
 # Weighing the stationary negative stock by its dipole response
 
-Two neighbouring receivers and the owners of ten ring gateways can infer how much impulse changes the velocity of their selected charge. With the printed c4 field factor and one field action per exchange action, the **impulse mass is 1.11463–1.15041 in ring units**, with calculated value **1.1341652040**. At the higher field gain of the charged-recoil work comparison the same procedure gives **1.24119–1.27116**, with calculated value **1.2551235608**. Each trial uses the lowest stationary level for its own release. An independent kick in either direction tests the inferred response. The tagged charge is the lower weak stock of one Reciprocal Seam birth. [Readings](inertia.json) · [Executable](inertia.py)
+For the selected stationary negative stock, two neighbouring receivers and the ten ring owners have a predicted impulse mass of **1.1341652040** in ring units at printed c4. At the higher field gain the prediction is **1.2551235608**. Each belongs to the lowest stationary level of its own release. The decoder returns 1.11463–1.15041 and 1.24119–1.27116 on signed draws from the calculated detector laws. Each panel records its seed and the held kicks in both directions. [Calculated dipole and sampled counters](inertia.json) · [Executable](inertia.py)
 
 ## What the c4 field factor changes
 

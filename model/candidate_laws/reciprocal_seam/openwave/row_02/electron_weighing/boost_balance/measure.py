@@ -55,10 +55,14 @@ def acquire(n, ground, turn, axis, stagger, rng):
 
 
 def mean_interval(observation):
-    pairs = np.asarray(observation["bond_plus_minus"], dtype=np.int64)
-    if pairs.shape != (10, 2) or np.any(pairs < 0):
+    pairs = np.asarray(observation["bond_plus_minus"])
+    if pairs.shape != (10, 2) or pairs.dtype.kind not in "iu" or np.any(pairs < 0):
         raise ValueError("Expected ten nonnegative address-sign count pairs")
     count = int(pairs.sum())
+    if "other_birth" in observation or "filter_refused" in observation:
+        losses = [observation.get(k) for k in ("other_birth","filter_refused")]
+        if any(type(n) is not int or n<0 for n in losses) or count+sum(losses)!=ATTEMPTS:
+            raise ValueError("Incomplete commissioned birth or filter records")
     if not count:
         return (-1., 1.)
     mean = float(pairs[:,0].sum()-pairs[:,1].sum())/count
@@ -149,9 +153,21 @@ def reduce_banks(panel, clocks):
         held_work, held_speed, held_cosine = read_pair(idle, pair)
         forecast = forecast_squared(band, held_work)
         observed = square(held_speed)
+        # Blinding the pulse leaves its sine sign undetermined. Test both
+        # possible orientations against BOTH uncombined held terminal banks.
+        directions = []
+        raw_signs = [mean_interval(row["y"]) for row in pair]
+        if forecast is not None and forecast[1] >= 0:
+            magnitude = (sqrt(max(0.,forecast[0])),sqrt(forecast[1]))
+            inverse = (-magnitude[1],-magnitude[0])
+            for label,signs in (("forward positive",(magnitude,inverse)),("forward negative",(inverse,magnitude))):
+                if all(inertia.compare_held(s,t)=="overlap" for s,t in zip(signs,raw_signs,strict=True)):
+                    directions.append(label)
         held.append(dict(**results(held_work, held_speed), predicted_normalized_speed_squared=inertia.bounds(forecast),
                          measured_normalized_speed_squared=inertia.bounds(observed),
                          comparison=inertia.compare_held(forecast, observed),
+                         separate_forward_inverse_current=[inertia.bounds(s) for s in raw_signs],
+                         compatible_held_orientations=directions if forecast is not None else None,
                          work_above_training=inertia.bounds(multiply(gain, difference(cosine,held_cosine)))
                          if gain else None))
     return dict(idle_velocity=inertia.bounds(mean_interval(idle["y"])),

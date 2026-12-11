@@ -4,6 +4,10 @@ import json
 from math import ceil, floor, isfinite, log, sqrt
 from pathlib import Path
 
+MAX_BALANCE_STEPS = 9
+BOOKED_PANELS = 6
+MIN_NUMERIC_ALLOWANCE = 1e-7
+
 
 def bounds(low, high):
     return [floor(low * 1e7) / 1e7, ceil(high * 1e7) / 1e7]
@@ -53,9 +57,12 @@ def public_readout(receipt):
     maximum, shots, allowance = (receipt[k] for k in ("max_settings", "shots", "numeric_allowance"))
     if type(shots) is not int or shots <= 0 or type(maximum) is not int or not panels:
         raise ValueError("Invalid count design")
-    if maximum < sum(1 + len(panel["readings"]) for panel in panels.values()):
+    # Stopping early depends on the observed signs. The confidence allocation
+    # is fixed before sampling, including when a receiver displays a subset.
+    budget = (1 + MAX_BALANCE_STEPS) * max(BOOKED_PANELS, len(panels))
+    if maximum < budget or any(len(p["readings"]) > MAX_BALANCE_STEPS for p in panels.values()):
         raise ValueError("Insufficient simultaneous count budget")
-    if type(allowance) not in (float, int) or not isfinite(allowance) or allowance < 0:
+    if type(allowance) not in (float, int) or not isfinite(allowance) or allowance < MIN_NUMERIC_ALLOWANCE:
         raise ValueError("Invalid numerical allowance")
     error = sqrt(2 * log(2 * maximum / .01) / shots) + allowance
     return {key: reduce_dial(row["reference"], row["readings"], error, shots)

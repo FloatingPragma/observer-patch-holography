@@ -68,6 +68,7 @@
   ],
   "seed": 490263,
   "shots_per_panel": 67108864,
+  "acquisition": "Seeded draws from the calculated six-word arrival law and neutral dimer law. The native Collider replay records sharp material and field comparisons.",
   "timer": {
     "cap_in_mean_durations": 12,
     "tail_probability_upper": 6.15e-06,
@@ -255,6 +256,14 @@
           "source": 1557806148,
           "area": "balanced",
           "clock_event": 0,
+          "calculated_address_probabilities": [
+            0.01358553552,
+            0.19365065221,
+            0.58552756115,
+            0.19364451976,
+            0.01320287254,
+            0.00038885882
+          ],
           "counts_by_birth_branch": [
             [
               228244,
@@ -363,6 +372,14 @@
           "source": 1557806148,
           "area": "balanced",
           "clock_event": 1,
+          "calculated_address_probabilities": [
+            0.20371546814,
+            0.29456039697,
+            0.0032523885,
+            0.29149040244,
+            0.17149382577,
+            0.03548751818
+          ],
           "counts_by_birth_branch": [
             [
               3414577,
@@ -469,6 +486,12 @@
           "source": 1557806192,
           "area": "balanced",
           "clock_event": 1,
+          "calculated_address_probabilities": [
+            0.29408863858,
+            0.46451915443,
+            0.20127921368,
+            0.0401129933
+          ],
           "counts_by_birth_branch": [
             [
               4936232,
@@ -551,6 +574,14 @@
           "source": 1557806148,
           "area": "wound",
           "clock_event": 1,
+          "calculated_address_probabilities": [
+            0.13637778903,
+            0.36175334632,
+            0.01249904845,
+            0.31276112638,
+            0.14449732687,
+            0.03211136296
+          ],
           "counts_by_birth_branch": [
             [
               2289967,
@@ -734,6 +765,10 @@
         0.99812767,
         1.00188163
       ],
+      "booked_exchange_gain": 1.0,
+      "finite_track_inertia": 1.0,
+      "calculated_uncapped_return": 0.64345269457,
+      "calculated_capped_return": 0.64345099421,
       "fixed_clock_rate": [
         0.99924814,
         1.001091
@@ -757,6 +792,14 @@
           "source": 1557806148,
           "area": "balanced",
           "clock_event": 0,
+          "calculated_address_probabilities": [
+            0.00094317896,
+            0.05869403142,
+            0.88072557917,
+            0.05869400558,
+            0.00093660632,
+            6.59855e-06
+          ],
           "counts_by_birth_branch": [
             [
               15871,
@@ -865,6 +908,14 @@
           "source": 1557806148,
           "area": "balanced",
           "clock_event": 1,
+          "calculated_address_probabilities": [
+            0.02270356475,
+            0.23528319428,
+            0.48402623105,
+            0.23526503899,
+            0.02185402915,
+            0.00086794177
+          ],
           "counts_by_birth_branch": [
             [
               380640,
@@ -971,6 +1022,12 @@
           "source": 1557806192,
           "area": "balanced",
           "clock_event": 1,
+          "calculated_address_probabilities": [
+            0.7192879943,
+            0.25712915425,
+            0.02268907379,
+            0.00089377767
+          ],
           "counts_by_birth_branch": [
             [
               12070179,
@@ -1053,6 +1110,14 @@
           "source": 1557806148,
           "area": "wound",
           "clock_event": 1,
+          "calculated_address_probabilities": [
+            0.01639364179,
+            0.2211694454,
+            0.5255804683,
+            0.21835100881,
+            0.01781278495,
+            0.00069265075
+          ],
           "counts_by_birth_branch": [
             [
               274700,
@@ -1236,6 +1301,10 @@
         0.49892777,
         0.50111751
       ],
+      "booked_exchange_gain": 0.5,
+      "finite_track_inertia": 2.0,
+      "calculated_uncapped_return": 0.83465049105,
+      "calculated_capped_return": 0.8346503842,
       "fixed_clock_rate": [
         0.49920349,
         0.50091626

@@ -62,7 +62,8 @@ def calibrated_pulses(rows):
         if (row["kind"] != kind or row["owners"] != [source,target]
                 or row["target_transfer"] != probability or len(row["transfers"]) != 2):
             return False
-        if any(abs(count/SHOTS-probability)>radius for count in row["transfers"]):
+        if any(type(count) is not int or not 0<=count<=SHOTS or abs(count/SHOTS-probability)>radius
+               for count in row["transfers"]):
             return False
     return True
 
@@ -129,10 +130,10 @@ def subtract(a,b):
     return a[0]-b[1],a[1]-b[0]
 
 
-def sign_interval(bank, shots):
+def sign_interval(bank, shots, timed=False):
     total = observed = censored = 0
-    if set(bank) not in ({"immediate"},{"before_cap","at_cap"}):
-        raise ValueError("Incomplete timer outcomes")
+    if set(bank) != ({"before_cap","at_cap"} if timed else {"immediate"}):
+        raise ValueError("Unexpected dwell setting or incomplete timer outcomes")
     for stage,counts in bank.items():
         bins = np.asarray(counts)
         if bins.shape != (4,2,6) or bins.dtype.kind not in "iu" or np.any(bins<0):
@@ -151,12 +152,12 @@ def sign_interval(bank, shots):
 
 
 def signed_pair(rows,key,shots):
-    positive,negative = [sign_interval(r[key],shots) for r in rows]
+    positive,negative = [sign_interval(r[key],shots,timed=key.startswith("timed_")) for r in rows]
     return tuple(x/2 for x in subtract(positive,negative))
 
 
 def measure(plate,clock,shots):
-    if clock is None:
+    if clock is None or not 0 < clock[0] <= clock[1]:
         return dict(status="unresolved neutral clock")
     idle = sign_interval(plate["idle_x"],shots)
     data = plate["pairs"]
@@ -183,14 +184,16 @@ def measure(plate,clock,shots):
         held_z = signed_pair(rows,"timed_z",shots)
         expected_z = multiply(multiply(gain,clock),held_y)
         comparison = "overlap" if max(expected_z[0],held_z[0])<=min(expected_z[1],held_z[1]) else "disjoint"
-        if slope[0] <= 0 or slope[0] > slope[1]:
+        supported = 0 < slope[0] <= slope[1]
+        if training_slope is None and not supported:
             return dict(status="incompatible work and current response",matched_rate=band(gain))
         if training_slope is None:
             training_slope = slope
         readings.append(dict(kick_radians=q, work=band(multiply(gain,work)),velocity=band(multiply(gain,current)),
                              slope_from_work=band(from_work),slope_from_current=band(from_current),
-                             susceptibility=band(slope), inverse_susceptibility=band((1/slope[1],1/slope[0])),
-                             inferred_hopping_rate=band(multiply(slope,(6/5,6/5))),
+                             susceptibility=band(slope) if supported else None,
+                             inverse_susceptibility=band((1/slope[1],1/slope[0])) if supported else None,
+                             inferred_hopping_rate=band(multiply(slope,(6/5,6/5))) if supported else None,
                              timed_z=band(held_z),timed_z_forecast=band(expected_z),comparison=comparison))
     # Reserve both new immediate ports at the second, non-eigenmode angle.
     # Positive sine fixes orientation. No held terminal enters these forecasts.
@@ -201,7 +204,33 @@ def measure(plate,clock,shots):
         readings[1][key+"_forecast"] = band(prediction)
         readings[1][key+"_comparison"] = ("overlap" if max(prediction[0],observed[0])
                                          <= min(prediction[1],observed[1]) else "disjoint")
-    return dict(status="positive finite response",matched_rate=band(gain),training=readings[0],held=readings[1])
+    # A common offset can cancel in the folded Y and the inverse fold can
+    # hide unequal works. Test the actual four signed targets on fresh banks.
+    by_sign = []
+    for sign,row in zip((1,-1),data[1],strict=True):
+        work = multiply(gain,subtract(idle,sign_interval(row["x"],shots)))
+        velocity = multiply(gain,sign_interval(row["y"],shots))
+        signed = dict(sign=sign)
+        for key,factor,observed in (("work",1-cos(q),work),("velocity",sign*sin(q),velocity)):
+            forecast = multiply(training_slope,(factor,factor))
+            signed[key] = band(observed)
+            signed[key+"_forecast"] = band(forecast)
+            signed[key+"_comparison"] = ("overlap" if max(forecast[0],observed[0])
+                                         <= min(forecast[1],observed[1]) else "disjoint")
+        by_sign.append(signed)
+    held = readings[1]
+    held["by_sign"] = by_sign
+    passed = (held["susceptibility"] is not None and held["comparison"] == "overlap"
+              and all(record[key+"_comparison"] == "overlap"
+                      for record in [held,*by_sign] for key in ("work","velocity")))
+    return dict(status="positive finite response" if passed else "held forecast rejected",
+                matched_rate=band(gain),training=readings[0],held=held)
+
+
+def screened_measure(plate,markers,clock,shots):
+    if not calibrated_pulses(markers):
+        return dict(status="incompatible commissioned pulse areas")
+    return measure(plate,clock,shots)
 
 
 def report():
@@ -230,14 +259,14 @@ def report():
                                  timed_y=bank(rng,kicked,"y",j,True),timed_z=bank(rng,kicked,"z",j,True)))
             plate["pairs"].append(rows)
         markers = pulse_calibrations(calibration_rng)
-        plates[name] = dict(counters=plate,scale=measure(plate,clock,SHOTS),
+        plates[name] = dict(counters=plate,scale=screened_measure(plate,markers,clock,SHOTS),
                             pulse_calibrations=markers,pulses_agree=calibrated_pulses(markers))
     return dict(manifest_sha256=words["manifest_sha256"],words_sha256=sha256(raw).hexdigest(),
                 path=words["path"],launch=display.PATH[display.LAUNCH],seed=SEED,shots_per_bank=SHOTS,
                 preparation_splits=SPLITS,preparation="Commissioned odd-projector rotation angles and local plates on both laws",
                 contact_calendar="Six load-contrast contacts on throughout (two unequal loads at every address), flat c4 retained; unbooked odd exchanges parked",
                 pulse_areas="Signed fractional powers of each dressed swap, positive angles up to pi, with supplied site phase plates; the same angular setting can require different actuation times",
-                calibration_protocol="Separate sharp incident vacancy/stock transfers on each pulse setting and its reverse; neither pulse times nor calibration gain enter the mass reduction",
+                calibration_protocol="Separate sharp incident vacancy/stock transfers check the rotation magnitudes in both directions. The positive branch and relative phases of the site plates are supplied settings. Neither pulse times nor calibration gain enter the mass reduction.",
                 angular_gain_premise="Five charged-empty odd projectors have a common released gain, with the same gain on each timed matching",
                 pulse_calibration_seed=SEED+1,
                 neutral_timer=timer,neutral_shots_per_bank=clock_n,

@@ -1,6 +1,6 @@
 # A reversible force and a signed mass pointer
 
-The ten rim owners can weigh the negative single from every outcome of the same strict birth. A sender supplies an electric impulse of either sign. A receiving observer adjusts the fraction of trials on which a reference fires until a three-position pointer balances. For the 192-booking preparation the dial reads **1.0939583–1.1024708** in units of inverse relative current response. Halving the impulse gives **1.0877142–1.1068656**. Both intervals apply to the packet immediately after the common field exposure. [Public counters](observer_scale.json) · [Standalone display](dial.py)
+The ten rim owners' instrument balances a negative single from any outcome of the same strict birth. A sender supplies an electric impulse of either sign. A receiver adjusts how often a reference fires until the signed pointer balances. For 192 preparation bookings, the calculated ratio of target to reference is 0.91028520, giving inverse response 1.09856. Six PCG64 test banks (seeds 6120340 through 6120345) draw signed pointers from calculated probabilities. The primary display returns **1.0939583–1.1024708**. Halving the impulse gives **1.0877142–1.1068656**. Both refer to the packet after the common field exposure. The pulse is replayed on the Collider. The pointer banks test its proposed reader. [Counter tape](observer_scale.json) · [Standalone display](dial.py)
 
 ## What is put on the scale?
 
@@ -33,6 +33,6 @@ Each setting uses 33,554,432 independently simulated copies with all four source
 | One ramp booking | 31.2239877–41.5275281 |
 | A retained which-holder record before the analyzer | No finite mass resolved |
 
-Changing the release time separates the response of two packets carrying the same charge. This excludes a single preparation-independent ring reading at this precision. The free track gives an independent kinetic comparison using terminal arrival addresses and local clock counts. [Free-track scale](free_scale/README.md)
+The calculated response changes with the release time even though the charge is fixed. The disjoint intervals illustrate the reader's resolving power under the assumed count law. A separate six-address track supplies a free-flight prediction for the same charge class on a different field preparation. [Free-track scale](free_scale/README.md)
 
 From the repository root, run `python model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/dial.py model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/observer_scale.json`. This display runs with the Python standard library alone.

@@ -1,6 +1,6 @@
 # Row 02 · Electron rest energy
 
-Ten c4 ring owners separate the stationary insertion of the same born negative stock from the work of its connector. The result is 16.29445654 exchange units, of which 16 come from two occupied-to-vacant contacts. A separately calibrated kick measures inertia on the selected ground and predicts its signed current in both directions. [What does the scale weigh?](../row_02/electron_weighing/README.md)
+For ten c4 ring owners the predicted stationary insertion, corrected for connector work, is 16.29445654 exchange units. Two occupied-to-vacant contacts contribute 16 units. A dipole calculation gives the impulse mass on the selected stationary packet. The sharp source and field words come from the Collider, and seeded recoil draws test the scale decoder. [What does the scale weigh?](../row_02/electron_weighing/README.md)
 
 Independent electric readings measured the work in the link to a charged companion. Subtracting that work from a material transition gave about −0.108 exchange units at two separations. Adding one measured third of winding flux reversed the internal energy difference to about +0.422. [Which energy belongs to the transition?](../row_14/companion_spectroscopy/README.md)
 

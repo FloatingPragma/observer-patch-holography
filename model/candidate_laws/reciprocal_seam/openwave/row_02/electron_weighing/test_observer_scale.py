@@ -58,6 +58,12 @@ def test_public_pointer_and_retained_nulls():
     assert max(std[0], held[0]) < min(std[1], held[1])
     assert std[1] < display["held_ramp_length"]["mass"][0] < display["held_wait"]["mass"][0]
     assert display["which_holder"]["status"] == "no finite mass resolved"
+    previous_budget = sum(1 + len(p["readings"]) for p in receipt["panels"].values())
+    assert previous_budget < receipt["max_settings"]
+    with pytest.raises(ValueError, match="count budget"):
+        dial.public_readout(dict(receipt, max_settings=previous_budget))
+    with pytest.raises(ValueError, match="numerical allowance"):
+        dial.public_readout(dict(receipt, numeric_allowance=0))
     counter = [[3,1,1]]*4
     neutral = [[1,1,3]]*4
     reversed_read = [{"dial": 0, "counts": [[1,2,2]]*4}]

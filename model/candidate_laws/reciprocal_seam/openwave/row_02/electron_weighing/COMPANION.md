@@ -1,6 +1,6 @@
 # Weighing both partners from the same birth
 
-Observers **1557806850 and 1557806862** compare the stationary lines of the two singles produced at the rank-49 birth. On matched copies they place each partner on the same target ring and compare it with parking that partner on the other side of their connector. With the printed c4 electric action, the **charged line exceeds the neutral line by 0.2907544 to 0.2982457 exchange-action units** after subtraction of the separately measured connector works. The interval has joint 99% coverage under the independent simulated-copy model. The exact neutral line is 16. The charged spectral calculation gives an excess between 0.29445653 and 0.29445654. [Detector counts and field words](companion.json) · [Charged spectral and clock calibrations](parking.py)
+For the two singles from the rank-49 birth, observers **1557806850 and 1557806862** can compare each stationary ring line to the same stock parked across the connector. After accounting for both connector works, the charged line exceeds the neutral line by **0.29445653–0.29445654 exchange units** in the spectral calculation. The neutral line is exactly 16. The decoder gives 0.2907544–0.2982457 at joint 99% coverage on seeded draws from the calculated pointer laws (seed 490215). [Simulated counters and native field words](companion.json) · [Spectral and clock calibration](parking.py)
 
 ## Bringing the neutral partner to the same reader
 

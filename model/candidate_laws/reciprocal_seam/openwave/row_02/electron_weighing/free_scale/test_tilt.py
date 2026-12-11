@@ -81,6 +81,8 @@ def test_full_tape_calibrations_and_discriminating_tilt_controls():
         wrong_area = deepcopy(plate["pulse_calibrations"])
         wrong_area[0]["transfers"][0] = 0
         assert not tilt.calibrated_pulses(wrong_area)
+        assert tilt.screened_measure(plate["counters"],wrong_area,clock,tilt.SHOTS) == {
+            "status":"incompatible commissioned pulse areas"}
         # Re-reading the counts uses only the reciprocal clock and port tapes.
         scale = tilt.measure(plate["counters"],clock,tilt.SHOTS)
         for key in ("training","held"):
@@ -88,6 +90,7 @@ def test_full_tape_calibrations_and_discriminating_tilt_controls():
             assert scale[key]["inverse_susceptibility"][0] < 1/exact_slope < scale[key]["inverse_susceptibility"][1]
             assert scale[key]["comparison"] == "overlap"
         assert scale["held"]["work_comparison"] == scale["held"]["velocity_comparison"] == "overlap"
+        assert all(r["velocity_comparison"]==r["work_comparison"]=="overlap" for r in scale["held"]["by_sign"])
         for rows in plate["counters"]["pairs"]:
             for row in rows:
                 for bank in row.values():
@@ -99,3 +102,42 @@ def test_full_tape_calibrations_and_discriminating_tilt_controls():
         null = deepcopy(plate["counters"])
         null["pairs"][0][1] = null["pairs"][0][0]
         assert tilt.measure(null,clock,tilt.SHOTS)["status"]=="unresolved bond rotation"
+
+
+def test_common_mode_held_current_cannot_hide_behind_the_fold():
+    tape = json.loads((tilt.HERE/"tilt.json").read_text())
+    panel = tape["plates"]["printed"]["counters"]
+    # Move the SAME number of outcomes from left to right on both orientations.
+    # Their half-difference stays exactly fixed; each individual current is wrong.
+    for row in panel["pairs"][1]:
+        owners = np.asarray(row["y"]["immediate"])
+        needed = tilt.SHOTS//150
+        for birth in range(4):
+            for parity in (0,1):
+                for i in range(parity,5,2):
+                    take = min(needed, int(owners[birth,parity,i]))
+                    owners[birth,parity,i] -= take
+                    owners[birth,parity,i+1] += take
+                    needed -= take
+        assert needed==0
+        row["y"]["immediate"] = owners.tolist()
+    result = tilt.measure(panel,tape["neutral_duration"],tilt.SHOTS)
+    assert result["held"]["velocity_comparison"]=="overlap"
+    assert all(r["velocity_comparison"]=="disjoint" for r in result["held"]["by_sign"])
+    assert result["status"]=="held forecast rejected"
+
+
+def test_tape_family_budget_and_independent_signed_velocity_counts():
+    tape = json.loads((tilt.HERE/"tilt.json").read_text())
+    banks = len(tape["neutral_timer"]["counts_by_arm_direction"])
+    for plate in tape["plates"].values():
+        pairs = plate["counters"]["pairs"]
+        banks += 1+sum(len(row) for pair in pairs for row in pair)
+        banks += sum(len(r["transfers"]) for r in plate["pulse_calibrations"])
+        for row,reading in zip(pairs[1],plate["scale"]["held"]["by_sign"],strict=True):
+            signs = ((-1,1,-1,1,-1,1),(0,-1,1,-1,1,0))
+            counts = np.asarray(row["y"]["immediate"]).sum(axis=0)
+            mean = np.sum(counts*signs)/tilt.SHOTS
+            gain = sum(plate["scale"]["matched_rate"])/2
+            assert reading["velocity"][0]<=mean*gain<=reading["velocity"][1]
+    assert 2*banks == tape["confidence_tails"] == tilt.TAILS
