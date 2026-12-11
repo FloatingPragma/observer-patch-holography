@@ -86,6 +86,9 @@ function run(pulse, operation) {
     const born = compare(field, stocks, "repair", source, partner,
                          x => x.left === 5 && x.right === 4 && x.coin === 0);
     assert.equal(born.changeThirds, -3);
+    // Custody is identifiable on this preparation because only one owner holds a lower.
+    const lowerOwners = () => Object.keys(stocks).filter(owner => stocks[owner] === 5).map(Number);
+    assert.deepEqual(lowerOwners(), [source]);
     gauss(field, stocks);
     field.kickFace(activeFace, rational(pulse));
     field.step();
@@ -94,6 +97,7 @@ function run(pulse, operation) {
     const initialField = field.digest();
     const before = field.read(source, receiver);
     compare(field, stocks, operation, source, receiver);
+    assert.deepEqual(lowerOwners(), [operation === "exchange" ? receiver : source]);
     gauss(field, stocks);
     const after = field.read(source, receiver);
     const peer = field.read(receiver, source);
