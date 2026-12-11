@@ -1,0 +1,81 @@
+{
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "run": "level202-r7904",
+  "release": "20261203-electric-seams-v1",
+  "collider_commit": "1fe8ebffd533269d62452c7ec92f0a6fc13eb150",
+  "wasm_sha256": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0",
+  "reader_sha256": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+  "opening": [
+    {
+      "lower_originally_at": 1557806151,
+      "coin": 0,
+      "collar": -2,
+      "amplitude_halves": 1,
+      "corrective_exchange": true
+    },
+    {
+      "lower_originally_at": 1557806150,
+      "coin": 0,
+      "collar": -2,
+      "amplitude_halves": -1,
+      "corrective_exchange": false
+    },
+    {
+      "lower_originally_at": 1557806151,
+      "coin": 1,
+      "collar": -2,
+      "amplitude_halves": 1,
+      "corrective_exchange": true
+    },
+    {
+      "lower_originally_at": 1557806150,
+      "coin": 1,
+      "collar": -2,
+      "amplitude_halves": -1,
+      "corrective_exchange": false
+    }
+  ],
+  "source": [
+    1557806150,
+    1557806151
+  ],
+  "home": 1557806850,
+  "target": [
+    1557806850,
+    1557806145,
+    1557806147,
+    1557806144,
+    1557804672,
+    1557804864,
+    1557804352,
+    1557806464,
+    1557806848,
+    1557806851
+  ],
+  "colour": 1557806171,
+  "vacancy": 1557806862,
+  "dock_paths": [
+    [
+      1557806171,
+      1557806168,
+      1557806192,
+      1557806148,
+      1557806151,
+      1557806150,
+      1557806857,
+      1557806862,
+      1557806850
+    ],
+    [
+      1557806862,
+      1557806850,
+      1557806145
+    ]
+  ],
+  "full_exchanges_per_pulse": 54,
+  "forward_coil_flux_thirds": -1,
+  "checked_winding_positions": [
+    -12,
+    12
+  ]
+}

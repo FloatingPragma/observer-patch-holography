@@ -272,11 +272,15 @@ jobs:
       - name: Weigh the charged lower against its parked and neutral references
         run: |
           pkg=model.candidate_laws.reciprocal_seam.openwave.row_02.electron_weighing
-          node model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/native.mjs --collider .ci/row26-material --verify
-          for reader in parking inertia threshold; do
+          dir=model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing
+          for script in native coil identity_scale/reader free_scale/words; do
+            node "$dir/$script.mjs" --collider .ci/row26-material --verify
+          done
+          for reader in parking inertia threshold observer_scale free_scale.flight free_scale.tilt; do
             python -B -W error -m "$pkg.$reader" --verify
           done
           python -B -W error -m "$pkg.companion" --collider .ci/row26-material --verify
+          python -B -W error -m "$pkg.boost_balance.measure" --collider .ci/row26-material --verify
       - name: Reproduce passive source weighing and the exterior probe comparison
         run: |
           pkg=model.candidate_laws.reciprocal_seam.openwave.row_26.passive_weighing

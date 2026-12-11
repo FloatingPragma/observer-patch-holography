@@ -3981,13 +3981,14 @@
    "category": "Particle Masses",
    "status": "Partial",
    "what": "The electron mass is the rest energy of the lightest charged lepton; it sets the size of atoms and the energy scale of chemistry.",
-   "why": "The tagged negative stock has a measured ring impulse mass, while assigning its physical electron rest energy requires an independent mechanical or rest-phase identification and a calibrated scale.",
+   "why": "Six observers measure the free-flight inertia of a tagged negative single in local units, while its lepton family and its absolute rest energy remain unresolved.",
    "premises": [
     "PR-15",
     "PR-47"
    ],
    "lean": [
     "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/Weighing.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/identity_scale/Family.lean",
     "Lean/SourceLaw/ChargedRegisterPole.lean",
     "model/candidate_laws/interval_echo/openwave/row_11_spectrum/mobile_bound/BoundCore.lean",
     "model/experiments/interval_echo_angular/charged_orientation/three_arm_spin/flavor_search/ThreeArmFlavor.lean",
@@ -4001,6 +4002,9 @@
    "model": [
     "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/companion.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/free_scale/flight.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/observer_scale.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/boost_balance/balance.json",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/inertia.json",
     "model/evaluation/SCORECARD.md",
     "model/candidate_laws/interval_echo/openwave/row_03_clock/moving_pair/recoil/README.md",
@@ -6074,6 +6078,7 @@
    "premises": [],
    "lean": [
     "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/Weighing.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/identity_scale/Family.lean",
     "Lean/SourceLaw/ChargedRegisterPole.lean",
     "model/candidate_laws/interval_echo/openwave/row_11_spectrum/mobile_bound/BoundCore.lean",
     "Lean/Dynamics/CyclicEnergy.lean",
@@ -6108,6 +6113,9 @@
    "model": [
     "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/companion.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/free_scale/flight.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/observer_scale.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/boost_balance/balance.json",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/inertia.json",
     "model/candidate_laws/mamenas_visser/openwave/row_02/common_recoil/README.md",
     "model/evaluation/SCORECARD.md",
