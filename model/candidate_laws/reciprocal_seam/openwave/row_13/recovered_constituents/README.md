@@ -16,6 +16,8 @@ Every two-tip choice in the 12-star and 14-star preparations has just one common
 
 The pair is the conjugate fundamental representation of the native three-colour frame. Acting on both occupied holders with the twelve registered port gates agrees with the two-index antisymmetric action to within 10⁻¹². The compiled centre comparison agrees with exp(4πi/3) within 3.58 × 10⁻⁵ in operator norm. In the common Standard Model convention these are the quark-like colour and charge branches. Distinct light, strange or heavy flavours with the same charge need an additional resolving reading. A weak stock present at the centre gives an occupancy tag. A physical weak transition and a spin comparison of the dressed excitation still require their own evidence. [Colour and angular dictionary](../../../particles/standard_model/QUARK_IDENTITY.md)
 
+There is a second up-charge preparation with exactly the same signed fields and colour. Place a neutral upper weak stock at the reconstructed vacant centre. On an isolated calibrated port pulse the vacancy always retains its label. An upper or lower weak stock retains its initial label with probabilities between 0.933013 and 0.981485 across the twelve settings. As a closed, charge-conserving comparison, book a full exchange between the added upper and one of the lower centres. Each cut changes by one whole unit in the opposite direction, the intermediate owners recover their stocks, and the inverse restores every affected seam. These comparisons distinguish weak occupancy even when the charge and colour records agree. Weak-family selection and spontaneous conversion remain open. [Upper/vacancy control, twelve settings and native transfer paths](native-detector.json)
+
 ## What a recovered shared record measures
 
 In a common colour basis the two other colour records predict the missing colour with certainty. One other record gives probability ½, and zero records give ⅓. Preserving phase supplies a stricter test. If one member of the three-colour singlet is erased and only one other member can operate locally to reconstruct it, **every quantum channel has singlet return at most ⅓**. An explicit channel attains ⅓. The minimum trace distance from the intact record is **⅔**. A completely dephased source still lets two basis readings predict the third exactly and passes the phase-sensitive singlet test with probability only ⅙. The bounds apply both to one native colour star and to the three isometric surviving pair records. [Finite channel proof and relation to the collar theorem](RECOVERY.md)
@@ -38,6 +40,14 @@ A further control tests a genuine material breakup. Hold all unrelated stars fix
 
 Compared with the **lowest joined four-owner envelopes**, this trial is cheaper by **0.07845623 and 0.07438333** on the neutral sources and by **0.01440921 to 0.57066558** across the 56 charged spectators. Both daughters can each be internally connected at lower work in 54 charged cases and both neutral cases. In the other two charged comparisons, one daughter is a connected neutral star and the second neutral colour singlet has dispersed stocks. For charged trials the exterior lower is allowed to become screened while its location is held fixed. These are static trials with the same absolute stocks. A spontaneous decay rate, an isolated infinite-volume charged threshold and other material interactions require separate measurements. [Witness locations, full absolute work and exact differences](reconstruction.json)
 
+The neutral daughters actually reach the **global electric floor**, allowing every other placement and dressing of the same complete inventory. For k negative whole stocks, take the boundary of all negative owners. Its b facing seams carry a total of 3k raw units inward and b ≤ 3k by trivalence. Counting every seam just once gives the exact identity
+
+```text
+18 × work − 3k = Σ off-boundary flux² + Σ boundary (inward flux − 1)² + (3k − b).
+```
+
+All three terms on the right are nonnegative. Disjoint complete singlet stars attain work k/6. The two neutral daughter controls cost exactly 11/6 and 13/6 for k = 11 and 13. The theorem is proved for every finite rational flux record in one common denominator. The same completing-the-square identity holds over the reals. The result bounds the released longitudinal electric contribution. [Compiled proof for arbitrary k](ScreenedStars.lean) · [Measured boundary sums and excess terms](native-detector.json)
+
 For example, among 17,820 neutral placements on the 12-star source the lowest joined envelope has centres 5, 9 and 13. Restoring two separated stars at 5 and 13 leaves the nine other full stars intact. The entire daughter preparation then costs exactly 11/6. The difference is −19413080806868630425/247438371277461821058 on the same meter. A permitted lower-energy breakup suffices to exclude a claim of subthreshold binding in this domain. [Neutral witness](reconstruction.json)
 
 ## Reproduction
@@ -49,4 +59,5 @@ row=model.candidate_laws.reciprocal_seam.openwave.row_13.recovered_constituents
 for experiment in measure reconstruct detector; do
   .venv/bin/python -B -W error -m "$row.$experiment" --archive "$ARCHIVE"
 done
+(cd Lean && lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam/openwave/row_13/recovered_constituents/ScreenedStars.lean)
 ```

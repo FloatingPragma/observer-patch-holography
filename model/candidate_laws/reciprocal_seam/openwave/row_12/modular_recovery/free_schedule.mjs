@@ -49,6 +49,10 @@ const idx=ring.map((u,i)=>edge(u,ring[(i+1)%6]));
 const sub=(x,y)=>rational(x.n*y.d-y.n*x.d,x.d*y.d);
 const mul=(x,y)=>rational(x.n*y.n,x.d*y.d);
 const neg=x=>rational(-x.n,x.d);
+const minimum=(previous,value)=>{
+  const magnitude=value.n<0n?neg(value):value;
+  return !previous || magnitude.n*previous.d<previous.n*magnitude.d ? magnitude : previous;
+};
 function run(word,direction,interleave) {
   const stock=[...word,0], replay=new SphereField(chart), events=[];
   let hole=5;
@@ -89,7 +93,7 @@ for(const [name,word] of [['all_upper',[4,4,4,4,4]],['canonical_complete',regist
 assert.deepEqual([controls.all_upper.nonzero_seams,controls.all_upper.nonzero_faces],[0,0]);
 let summaries=[];
 for(const direction of [1,-1]) {
-  let visible=0,cross=0,checked=0;
+  let visible=0,cross=0,checked=0,minFace=null,minDet=null;
   for(let u=0;u<5;u++)for(let l=0;l<5;l++){
     if(u===l) continue;
     const word=Array(5);
@@ -99,16 +103,29 @@ for(const direction of [1,-1]) {
     const applied=run(word,direction,true), base=run(weak,direction,true);
     // Two readings have no common zero for any colour coefficient if det[b,applied-b] is nonzero.
     const det=sub(mul(base.face,sub(applied.seam,base.seam)),mul(base.seam,sub(applied.face,base.face)));
+    minFace=minimum(minFace,applied.face);
+    minDet=minimum(minDet,det);
     visible+=Number(applied.face.n!==0n);
     cross+=Number(det.n!==0n);
     checked++;
   }
   summaries.push({direction,distinct_weak_placements:checked,
-    nonzero_selected_face:visible,no_common_zero_of_face_and_seam:cross,
+    nonzero_selected_face:visible,minimum_absolute_face:showFraction(minFace),
+    no_common_zero_of_face_and_seam:cross,minimum_absolute_determinant:showFraction(minDet),
     material_permutations_accounted_for:6*checked});
 }
-const sameColour=Array.from({length:3},(_,i)=>materialTerms(kernel,'exchange',i+1,0)[0].changeThirds);
-assert.equal(new Set(sameColour).size,1);
+for(const reversed of [false,true]) {
+  const counts=[];
+  for(let letter=1;letter<=5;letter++) {
+    const pair=reversed?[0,letter]:[letter,0];
+    const terms=materialTerms(kernel,'exchange',...pair);
+    assert.equal(terms.length,1);
+    const t=terms[0];
+    assert.deepEqual([t.left,t.right,t.amplitudeHalves,t.collar],[pair[1],pair[0],2,null]);
+    if(letter<=3) counts.push(t.changeThirds);
+  }
+  assert.equal(new Set(counts).size,1);
+}
 const out={manifest_sha256:sha(manifestRaw),released_field_reader_sha256:sha(readFileSync(full)),
   material_reader_sha256:sha(readFileSync(reader)),wasm_sha256:sha(raw),observer:0,sphere_owners:80,
   component_owners:chart.owners.length,enrolled_seams:chart.left.length,chart_faces:chart.faces,

@@ -156,6 +156,11 @@ def daughter_trial(graph, m, centres, original, spectator, small_shapes):
             continue
         val, c, tips, weak = min(entries)
         total = val + Fraction(len(fixed) + 1, 6)
+        if spectator is None:
+            require(
+                total == Fraction(len(centres) - 1, 6),
+                "Neutral daughter saturates global floor",
+            )
         colour_sites = tuple(
             sorted([*(a for i in fixed for a in graph[i]), *graph[c], *tips])
         )
