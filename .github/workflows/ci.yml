@@ -65,7 +65,7 @@ jobs:
   model:
     name: Executable model and candidate laws (${{ matrix.suite }})
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: ${{ matrix.suite == 'tests' && 45 || 30 }}
     strategy:
       fail-fast: false
       matrix:
@@ -253,6 +253,13 @@ jobs:
             /docs/LSS/data/player-electric/face.json
       - name: Check the signed native columns for the material release
         run: python -B -O -W error -m model.candidate_laws.reciprocal_seam.openwave.row_26.material_equivalence.kernel --collider .ci/row26-material
+      - name: Reproduce the two-station optical and material-clock comparisons
+        run: |
+          pkg=model.candidate_laws.reciprocal_seam.openwave.row_27.quantum_transfer
+          python -B -W error -m "$pkg.native" --collider .ci/row26-material
+          for experiment in transfer spectroscopy scattering; do
+            python -B -W error -m "$pkg.$experiment" --verify
+          done
       - name: Wind and unwind the neutral probe's sources in the Collider
         run: python -B -W error -m model.candidate_laws.reciprocal_seam.openwave.row_26.neutral_composite_release.source --collider .ci/row26-material
       - name: Reproduce passive source weighing and the exterior probe comparison
