@@ -1,0 +1,2298 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "level1_manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "level202_manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "protocol_sha256": "3b7d7362bbc7b25c144e430837f390a2744d0ac8c2f1caed03278f51724456fd",
+  "direct_star": {
+    "first_centre": 0,
+    "tip_observers": [
+      3,
+      4,
+      16
+    ],
+    "connected_star_work": "1/6",
+    "all_disconnected_placements": 6324848,
+    "least_disconnected_work": "50209874471195419825/247438371277461821058",
+    "least_disconnected_tips_and_centre": [
+      [
+        6,
+        11,
+        78
+      ],
+      9
+    ],
+    "exact_breakup_gap": "4485072962475891491/123719185638730910529",
+    "gap_decimal": 0.0362520408,
+    "universal_gap_lower": "1/54",
+    "cut_assignments_raw_thirds": [
+      [
+        -2,
+        1,
+        1
+      ],
+      [
+        1,
+        -2,
+        1
+      ],
+      [
+        1,
+        1,
+        -2
+      ]
+    ]
+  },
+  "level202_three_arm_witnesses": {
+    "target": {
+      "centre": 1557806850,
+      "three_facing_tips": [
+        1557806145,
+        1557806851,
+        1557806862
+      ],
+      "static_work": "1/6",
+      "all_disconnections_work_at_least": "5/27"
+    },
+    "reference": {
+      "centre": 1557806862,
+      "three_facing_tips": [
+        1557806850,
+        1557806857,
+        1557806863
+      ],
+      "static_work": "1/6",
+      "all_disconnections_work_at_least": "5/27"
+    }
+  },
+  "fixed_material_references": {
+    "increasing": {
+      "centres": [
+        0,
+        5,
+        9,
+        13,
+        17,
+        25,
+        34,
+        40,
+        46,
+        54,
+        58,
+        60
+      ],
+      "occupied_colour_tips": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        10,
+        11,
+        14,
+        15,
+        16,
+        19,
+        21,
+        26,
+        27,
+        29,
+        33,
+        35,
+        37,
+        41,
+        42,
+        43,
+        44,
+        47,
+        49,
+        55,
+        56,
+        57,
+        59,
+        63,
+        64,
+        66,
+        68,
+        72,
+        73,
+        76
+      ],
+      "common_initial_work": "2",
+      "spectator_leaves": [
+        12,
+        45
+      ],
+      "three_arm_spectator": 20,
+      "all_vacant_spectators": [
+        8,
+        12,
+        18,
+        20,
+        22,
+        23,
+        24,
+        28,
+        30,
+        31,
+        32,
+        36,
+        38,
+        39,
+        45,
+        48,
+        50,
+        51,
+        52,
+        53,
+        61,
+        62,
+        65,
+        67,
+        69,
+        70,
+        71,
+        74,
+        75,
+        77,
+        78,
+        79
+      ],
+      "arms": {
+        "neutral": {
+          "connected": {
+            "placements": 58,
+            "missing_colours": [
+              1,
+              27,
+              66
+            ],
+            "missing_lowers": [
+              25
+            ],
+            "difference_field_work": "1/6",
+            "actual_field_work": "11/6",
+            "change_from_fixed_reference": "-1/6"
+          },
+          "disconnected": {
+            "placements": 85622,
+            "missing_colours": [
+              10,
+              15,
+              35
+            ],
+            "missing_lowers": [
+              13
+            ],
+            "difference_field_work": "1873675885205350325/9164384121387474854",
+            "actual_field_work": "51442948262553425245/27493152364162424562",
+            "change_from_fixed_reference": "-3543356465771423879/27493152364162424562"
+          },
+          "breakup_margin": "519417797461156774/13746576182081212281",
+          "margin_decimal": 0.0377852485
+        },
+        "charged at spectator 8": {
+          "connected": {
+            "placements": 46,
+            "missing_colours": [
+              2,
+              6,
+              7
+            ],
+            "missing_lowers": [
+              5,
+              9
+            ],
+            "difference_field_work": "190604772369101084809/247438371277461821058",
+            "actual_field_work": "520522600739050179553/247438371277461821058",
+            "change_from_fixed_reference": "25645858184126537437/247438371277461821058"
+          },
+          "disconnected": {
+            "placements": 471194,
+            "missing_colours": [
+              3,
+              16,
+              37
+            ],
+            "missing_lowers": [
+              0,
+              9
+            ],
+            "difference_field_work": "51760744869750897065/82479457092487273686",
+            "actual_field_work": "161733354326400595313/82479457092487273686",
+            "change_from_fixed_reference": "-3225559858573952059/82479457092487273686"
+          },
+          "breakup_margin": "-2523038411417742401/17674169376961558647",
+          "margin_decimal": -0.1427528705
+        },
+        "charged at spectator 12": {
+          "connected": {
+            "placements": 46,
+            "missing_colours": [
+              2,
+              4,
+              7
+            ],
+            "missing_lowers": [
+              0,
+              5
+            ],
+            "difference_field_work": "154844416643326177358/123719185638730910529",
+            "actual_field_work": "319803330828300724730/123719185638730910529",
+            "change_from_fixed_reference": "72364959550838903672/123719185638730910529"
+          },
+          "disconnected": {
+            "placements": 471194,
+            "missing_colours": [
+              1,
+              27,
+              66
+            ],
+            "missing_lowers": [
+              0,
+              25
+            ],
+            "difference_field_work": "7/6",
+            "actual_field_work": "5/2",
+            "change_from_fixed_reference": "1/2"
+          },
+          "breakup_margin": "-21010733462946896815/247438371277461821058",
+          "margin_decimal": -0.0849129961
+        },
+        "charged at spectator 18": {
+          "connected": {
+            "placements": 46,
+            "missing_colours": [
+              1,
+              3,
+              16
+            ],
+            "missing_lowers": [
+              0,
+              25
+            ],
+            "difference_field_work": "3895643318296579014/4582192060693737427",
+            "actual_field_work": "30015698197664686750/13746576182081212281",
+            "change_from_fixed_reference": "2522545833502262188/13746576182081212281"
+          },
+          "disconnected": {
+            "placements": 471194,
+            "missing_colours": [
+              4,
+              16,
+              27
+            ],
+            "missing_lowers": [
+              0,
+              25
+            ],
+            "difference_field_work": "24585550841169778351/35348338753923117294",
+            "actual_field_work": "71716669179733934743/35348338753923117294",
+            "change_from_fixed_reference": "1019991671887700155/35348338753923117294"
+          },
+          "breakup_margin": "-38265883299826818299/247438371277461821058",
+          "margin_decimal": -0.1546481376
+        },
+        "charged at spectator 20": {
+          "connected": {
+            "placements": 46,
+            "missing_colours": [
+              2,
+              6,
+              7
+            ],
+            "missing_lowers": [
+              5,
+              9
+            ],
+            "difference_field_work": "81323981159323157513/123719185638730910529",
+            "actual_field_work": "246282895344297704885/123719185638730910529",
+            "change_from_fixed_reference": "-1155475933164116173/123719185638730910529"
+          },
+          "disconnected": {
+            "placements": 471194,
+            "missing_colours": [
+              2,
+              7,
+              11
+            ],
+            "missing_lowers": [
+              5,
+              9
+            ],
+            "difference_field_work": "144592742548817393605/247438371277461821058",
+            "actual_field_work": "474510570918766488349/247438371277461821058",
+            "change_from_fixed_reference": "-20366171636157153767/247438371277461821058"
+          },
+          "breakup_margin": "-286590789997284467/3927593194880346366",
+          "margin_decimal": -0.0729685524
+        },
+        "charged at spectator 22": {
+          "connected": {
+            "placements": 46,
+            "missing_colours": [
+              57,
+              59,
+              72
+            ],
+            "missing_lowers": [
+              54,
+              58
+            ],
+            "difference_field_work": "90756976970080218815/123719185638730910529",
+            "actual_field_work": "255715891155054766187/123719185638730910529",
+            "change_from_fixed_reference": "8277519877592945129/123719185638730910529"
+          },
+          "disconnected": {
+            "placements": 471194,
+            "missing_colours": [
+              26,
+              42,
+              59
+            ],
+            "missing_lowers": [
+              58,
+              60
+            ],
+            "difference_field_work": "165199984551682737373/247438371277461821058",
+            "actual_field_work": "495117812921631832117/247438371277461821058",
+            "change_from_fixed_reference": "241070366708190001/247438371277461821058"
+          },
+          "breakup_margin": "-286209989271538601/4341024057499330194",
+          "margin_decimal": -0.0659314451
+        },
+        "charged at spectator 23": {
+          "connected": {
+            "placements": 46,
+            "missing_colours": [
+              6,
+              7,
+              11
+            ],
+            "missing_lowers": [
+              5,
+              9
+            ],
+            "difference_field_work": "89462758164187091150/123719185638730910529",
+            "actual_field_work": "254421672349161638522/123719185638730910529",
+            "change_from_fixed_reference": "6983301071699817464/123719185638730910529"
+          },
+          "disconnected": {
+            "placements": 471194,
+            "missing_colours": [
+              2,
+              7,
+              11
+            ],
+            "missing_lowers": [
+              5,
+              9
+            ],
+            "difference_field_work": "173474943003009681235/247438371277461821058",
+            "actual_field_work": "503392771372958775979/247438371277461821058",
+            "change_from_fixed_reference": "8516028818035133863/247438371277461821058"
+          },
+          "breakup_margin": "-1816857775121500355/82479457092487273686",
+          "margin_decimal": -0.0220280036
+        },
+        "charged at spectator 24": {
+          "connected": {
+            "placements": 46,
+            "missing_colours": [
+              4,
+              7,
+              16
+            ],
+            "missing_lowers": [
+              0,
+              5
+            ],
+            "difference_field_work": "27286540879848081728/41239728546243636843",
+            "actual_field_work": "82272845608172930852/41239728546243636843",
+            "change_from_fixed_reference": "-206611484314342834/41239728546243636843"
+          },
+          "disconnected": {
+            "placements": 471194,
+            "missing_colours": [
+              1,
+              7,
+              66
+            ],
+            "missing_lowers": [
+              5,
+              25
+            ],
+            "difference_field_work": "67044270886960702100/123719185638730910529",
+            "actual_field_work": "232003185071935249472/123719185638730910529",
+            "change_from_fixed_reference": "-15435186205526571586/123719185638730910529"
+          },
+          "breakup_margin": "-2116478821797649012/17674169376961558647",
+          "margin_decimal": -0.1197498325
+        },
+        "charged at spectator 28": {
+          "connected": {
+            "placements": 46,
+            "missing_colours": [
+              1,
+              3,
+              16
+            ],
+            "missing_lowers": [
+              0,
+              25
+            ],
+            "difference_field_work": "10257920186073827350/13746576182081212281",
+            "actual_field_work": "28586688428848777058/13746576182081212281",
+            "change_from_fixed_reference": "1093536064686352496/13746576182081212281"
+          },
+          "disconnected": {
+            "placements": 471194,
+            "missing_colours": [
+              14,
+              19,
+              27
+            ],
+            "missing_lowers": [
+              17,
+              25
+            ],
+            "difference_field_work": "73128389133350718179/123719185638730910529",
+            "actual_field_work": "238087303318325265551/123719185638730910529",
+            "change_from_fixed_reference": "-9351067959136555507/123719185638730910529"
+          },
+          "breakup_margin": "-2741841791616246853/17674169376961558647",
+          "margin_decimal": -0.15513271
+        },
+        "charged at spectator 30": {
+          "connected": {
+            "placements": 46,
+            "missing_colours": [
+              14,
+              15,
+              19
+            ],
+            "missing_lowers": [
+              13,
+              17
+            ],
+            "difference_field_work": "239020536286161212953/247438371277461821058",
+            "actual_field_work": "568938364656110307697/247438371277461821058",
+            "change_from_fixed_reference": "74061622101186665581/247438371277461821058"
+          },
+          "disconnected": {
+            "placements": 471194,
+            "missing_colours": [
+              14,
+              19,
+              47
+            ],
+            "missing_lowers": [
+              17,
+              46
+            ],
+            "difference_field_work": "33709367325546261595/41239728546243636843",
+            "actual_field_work": "88695672053871110719/41239728546243636843",
+            "change_from_fixed_reference": "6216214961383837033/41239728546243636843"
+          },
+          "breakup_margin": "-5252047476126234769/35348338753923117294",
+          "margin_decimal": -0.148579754
+        },
+        "charged at spectator 31": {
+          "connected": {
+            "placements": 46,
+            "missing_colours": [
+              14,
+              15,
+              19
+            ],
+            "missing_lowers": [
+              13,
+              17
+            ],
+            "difference_field_work": "96034430353945058939/123719185638730910529",
+            "actual_field_work": "260993344538919606311/123719185638730910529",
+            "change_from_fixed_reference": "13554973261457785253/123719185638730910529"
+          },
+          "disconnected": {
+            "placements": 471194,
+            "missing_colours": [
+              1,
+              19,
+              27
+            ],
+            "missing_lowers": [
+              17,
+              25
+            ],
+            "difference_field_work": "1199532612479212345/1860438881785427226",
+            "actual_field_work": "3680117788193115313/1860438881785427226",
+            "change_from_fixed_reference": "-40759975377739139/1860438881785427226"
+          },
+          "breakup_margin": "-10843674416051625331/82479457092487273686",
+          "margin_decimal": -0.1314712148
+        },
+        "charged at spectator 32": {
+          "connected": {
+            "placements": 46,
+            "missing_colours": [
+              14,
+              15,
+              19
+            ],
+            "missing_lowers": [
+              13,
+              17
+            ],
+            "difference_field_work": "171416579543881815037/247438371277461821058",
+            "actual_field_work": "501334407913830909781/247438371277461821058",
+            "change_from_fixed_reference": "6457665358907267665/247438371277461821058"
+          },
+          "disconnected": {
+            "placements": 471194,
+            "missing_colours": [
+              19,
+              68,
+              73
+            ],
+            "missing_lowers": [
+              17,
+              34
+            ],
+            "difference_field_work": "66933670500772782089/123719185638730910529",
+            "actual_field_work": "231892584685747329461/123719185638730910529",
+            "change_from_fixed_reference": "-15545786591714491597/123719185638730910529"
+          },
+          "breakup_margin": "-12516412847445416953/82479457092487273686",
+          "margin_decimal": -0.1517518821
+        },
+        "charged at spectator 36": {
+          "connected": {
+            "placements": 46,
+            "missing_colours": [
+              33,
+              35,
+              68
+            ],
+            "missing_lowers": [
+              13,
+              34
+            ],
+            "difference_field_work": "165053055621567768871/247438371277461821058",
+            "actual_field_work": "494970883991516863615/247438371277461821058",
+            "change_from_fixed_reference": "94141436593221499/247438371277461821058"
+          },
+          "disconnected": {
+            "placements": 471194,
+            "missing_colours": [
+              6,
+              11,
+              15
+            ],
+            "missing_lowers": [
+              9,
+              13
+            ],
+            "difference_field_work": "143184155833030674829/247438371277461821058",
+            "actual_field_work": "473101984202979769573/247438371277461821058",
+            "change_from_fixed_reference": "-21774758351943872543/247438371277461821058"
+          },
+          "breakup_margin": "-1214938877140949669/13746576182081212281",
+          "margin_decimal": -0.0883811984
+        },
+        "charged at spectator 38": {
+          "connected": {
+            "placements": 46,
+            "missing_colours": [
+              10,
+              11,
+              15
+            ],
+            "missing_lowers": [
+              9,
+              13
+            ],
+            "difference_field_work": "106860566032736282618/123719185638730910529",
+            "actual_field_work": "271819480217710829990/123719185638730910529",
+            "change_from_fixed_reference": "24381108940249008932/123719185638730910529"
+          },
+          "disconnected": {
+            "placements": 471194,
+            "missing_colours": [
+              6,
+              55,
+              72
+            ],
+            "missing_lowers": [
+              9,
+              54
+            ],
+            "difference_field_work": "5059676737056284219/6511536086248995291",
+            "actual_field_work": "13741724852054944607/6511536086248995291",
+            "change_from_fixed_reference": "718652679556954025/6511536086248995291"
+          },
+          "breakup_margin": "-3575569342888960819/41239728546243636843",
+          "margin_decimal": -0.0867020582
+        },
+        "charged at spectator 39": {
+          "connected": {
+            "placements": 46,
+            "missing_colours": [
+              10,
+              11,
+              15
+            ],
+            "missing_lowers": [
+              9,
+              13
+            ],
+            "difference_field_work": "162473048383694579761/247438371277461821058",
+            "actual_field_work": "492390876753643674505/247438371277461821058",
+            "change_from_fixed_reference": "-2485865801279967611/247438371277461821058"
+          },
+          "disconnected": {
+            "placements": 471194,
+            "missing_colours": [
+              6,
+              55,
+              72
+            ],
+            "missing_lowers": [
+              9,
+              54
+            ],
+            "difference_field_work": "157140281537671890463/247438371277461821058",
+            "actual_field_work": "487058109907620985207/247438371277461821058",
+            "change_from_fixed_reference": "-7818632647302656909/247438371277461821058"
+          },
+          "breakup_margin": "-888794474337114883/41239728546243636843",
+          "margin_decimal": -0.0215518992
+        },
+        "charged at spectator 45": {
+          "connected": {
+            "placements": 46,
+            "missing_colours": [
+              42,
+              43,
+              56
+            ],
+            "missing_lowers": [
+              40,
+              60
+            ],
+            "difference_field_work": "54254091702094205882/41239728546243636843",
+            "actual_field_work": "109240396430419055006/41239728546243636843",
+            "change_from_fixed_reference": "26760939337931781320/41239728546243636843"
+          },
+          "disconnected": {
+            "placements": 471194,
+            "missing_colours": [
+              1,
+              27,
+              63
+            ],
+            "missing_lowers": [
+              25,
+              60
+            ],
+            "difference_field_work": "302571549434370124207/247438371277461821058",
+            "actual_field_work": "632489377804319218951/247438371277461821058",
+            "change_from_fixed_reference": "137612635249395576835/247438371277461821058"
+          },
+          "breakup_margin": "-3279000111170730155/35348338753923117294",
+          "margin_decimal": -0.0927624954
+        },
+        "charged at spectator 48": {
+          "connected": {
+            "placements": 46,
+            "missing_colours": [
+              41,
+              43,
+              59
+            ],
+            "missing_lowers": [
+              40,
+              58
+            ],
+            "difference_field_work": "162724205196360094573/247438371277461821058",
+            "actual_field_work": "492642033566309189317/247438371277461821058",
+            "change_from_fixed_reference": "-2234708988614452799/247438371277461821058"
+          },
+          "disconnected": {
+            "placements": 471194,
+            "missing_colours": [
+              43,
+              47,
+              64
+            ],
+            "missing_lowers": [
+              40,
+              46
+            ],
+            "difference_field_work": "24096474817515927584/41239728546243636843",
+            "actual_field_work": "79082779545840776708/41239728546243636843",
+            "change_from_fixed_reference": "-3396677546646496978/41239728546243636843"
+          },
+          "breakup_margin": "-18145356291264529069/247438371277461821058",
+          "margin_decimal": -0.0733328311
+        },
+        "charged at spectator 50": {
+          "connected": {
+            "placements": 46,
+            "missing_colours": [
+              43,
+              44,
+              47
+            ],
+            "missing_lowers": [
+              40,
+              46
+            ],
+            "difference_field_work": "12138705434328036973/13746576182081212281",
+            "actual_field_work": "30467473677102986681/13746576182081212281",
+            "change_from_fixed_reference": "2974321312940562119/13746576182081212281"
+          },
+          "disconnected": {
+            "placements": 471194,
+            "missing_colours": [
+              47,
+              57,
+              64
+            ],
+            "missing_lowers": [
+              46,
+              54
+            ],
+            "difference_field_work": "194205744351495882535/247438371277461821058",
+            "actual_field_work": "524123572721444977279/247438371277461821058",
+            "change_from_fixed_reference": "29246830166521335163/247438371277461821058"
+          },
+          "breakup_margin": "-3470136209486968997/35348338753923117294",
+          "margin_decimal": -0.0981697113
+        },
+        "charged at spectator 51": {
+          "connected": {
+            "placements": 46,
+            "missing_colours": [
+              43,
+              44,
+              47
+            ],
+            "missing_lowers": [
+              40,
+              46
+            ],
+            "difference_field_work": "9329507740117087976/13746576182081212281",
+            "actual_field_work": "9219425327630679228/4582192060693737427",
+            "change_from_fixed_reference": "55041206243204374/4582192060693737427"
+          },
+          "disconnected": {
+            "placements": 471194,
+            "missing_colours": [
+              57,
+              64,
+              72
+            ],
+            "missing_lowers": [
+              46,
+              54
+            ],
+            "difference_field_work": "155256815115549444211/247438371277461821058",
+            "actual_field_work": "485174643485498538955/247438371277461821058",
+            "change_from_fixed_reference": "-9702099069425103161/247438371277461821058"
+          },
+          "breakup_margin": "-12674324206558139357/247438371277461821058",
+          "margin_decimal": -0.0512221453
+        },
+        "charged at spectator 52": {
+          "connected": {
+            "placements": 46,
+            "missing_colours": [
+              41,
+              43,
+              76
+            ],
+            "missing_lowers": [
+              40,
+              58
+            ],
+            "difference_field_work": "52662667871903209093/82479457092487273686",
+            "actual_field_work": "162635277328552907341/82479457092487273686",
+            "change_from_fixed_reference": "-2323636856421640031/82479457092487273686"
+          },
+          "disconnected": {
+            "placements": 471194,
+            "missing_colours": [
+              43,
+              57,
+              72
+            ],
+            "missing_lowers": [
+              40,
+              54
+            ],
+            "difference_field_work": "132873722113288714801/247438371277461821058",
+            "actual_field_work": "462791550483237809545/247438371277461821058",
+            "change_from_fixed_reference": "-32085192071685832571/247438371277461821058"
+          },
+          "breakup_margin": "-12557140751210456239/123719185638730910529",
+          "margin_decimal": -0.1014971177
+        },
+        "charged at spectator 53": {
+          "connected": {
+            "placements": 46,
+            "missing_colours": [
+              57,
+              59,
+              76
+            ],
+            "missing_lowers": [
+              54,
+              58
+            ],
+            "difference_field_work": "2746760339351915723/3927593194880346366",
+            "actual_field_work": "7983551265859044211/3927593194880346366",
+            "change_from_fixed_reference": "128364876098351479/3927593194880346366"
+          },
+          "disconnected": {
+            "placements": 471194,
+            "missing_colours": [
+              35,
+              57,
+              68
+            ],
+            "missing_lowers": [
+              34,
+              54
+            ],
+            "difference_field_work": "147960928823675236813/247438371277461821058",
+            "actual_field_work": "477878757193624331557/247438371277461821058",
+            "change_from_fixed_reference": "-16997985361299310559/247438371277461821058"
+          },
+          "breakup_margin": "-660130856723564572/6511536086248995291",
+          "margin_decimal": -0.1013786683
+        },
+        "charged at spectator 61": {
+          "connected": {
+            "placements": 46,
+            "missing_colours": [
+              57,
+              59,
+              72
+            ],
+            "missing_lowers": [
+              54,
+              58
+            ],
+            "difference_field_work": "169495261217651970877/247438371277461821058",
+            "actual_field_work": "499413089587601065621/247438371277461821058",
+            "change_from_fixed_reference": "4536347032677423505/247438371277461821058"
+          },
+          "disconnected": {
+            "placements": 471194,
+            "missing_colours": [
+              26,
+              42,
+              59
+            ],
+            "missing_lowers": [
+              58,
+              60
+            ],
+            "difference_field_work": "67044692683484433620/123719185638730910529",
+            "actual_field_work": "232003606868458980992/123719185638730910529",
+            "change_from_fixed_reference": "-15434764409002840066/123719185638730910529"
+          },
+          "breakup_margin": "-621155716678650941/4341024057499330194",
+          "margin_decimal": -0.1430896739
+        },
+        "charged at spectator 62": {
+          "connected": {
+            "placements": 46,
+            "missing_colours": [
+              6,
+              7,
+              11
+            ],
+            "missing_lowers": [
+              5,
+              9
+            ],
+            "difference_field_work": "9478416207436665883/13023072172497990582",
+            "actual_field_work": "26842512437433986659/13023072172497990582",
+            "change_from_fixed_reference": "796368092438005495/13023072172497990582"
+          },
+          "disconnected": {
+            "placements": 471194,
+            "missing_colours": [
+              1,
+              7,
+              66
+            ],
+            "missing_lowers": [
+              5,
+              25
+            ],
+            "difference_field_work": "165196610179492885213/247438371277461821058",
+            "actual_field_work": "495114438549441979957/247438371277461821058",
+            "change_from_fixed_reference": "237695994518337841/247438371277461821058"
+          },
+          "breakup_margin": "-354602327661994442/5891389792320519549",
+          "margin_decimal": -0.060189928
+        },
+        "charged at spectator 65": {
+          "connected": {
+            "placements": 46,
+            "missing_colours": [
+              42,
+              43,
+              56
+            ],
+            "missing_lowers": [
+              40,
+              60
+            ],
+            "difference_field_work": "67268454857944774921/82479457092487273686",
+            "actual_field_work": "177241064314594473169/82479457092487273686",
+            "change_from_fixed_reference": "12282150129619925797/82479457092487273686"
+          },
+          "disconnected": {
+            "placements": 471194,
+            "missing_colours": [
+              1,
+              27,
+              63
+            ],
+            "missing_lowers": [
+              25,
+              60
+            ],
+            "difference_field_work": "89426181897819606839/123719185638730910529",
+            "actual_field_work": "254385096082794154211/123719185638730910529",
+            "change_from_fixed_reference": "6946724805332333153/123719185638730910529"
+          },
+          "breakup_margin": "-3279000111170730155/35348338753923117294",
+          "margin_decimal": -0.0927624954
+        },
+        "charged at spectator 67": {
+          "connected": {
+            "placements": 46,
+            "missing_colours": [
+              44,
+              47,
+              56
+            ],
+            "missing_lowers": [
+              40,
+              46
+            ],
+            "difference_field_work": "10001626118546520125/13746576182081212281",
+            "actual_field_work": "9443464787107156611/4582192060693737427",
+            "change_from_fixed_reference": "279080665719681757/4582192060693737427"
+          },
+          "disconnected": {
+            "placements": 471194,
+            "missing_colours": [
+              1,
+              27,
+              47
+            ],
+            "missing_lowers": [
+              25,
+              46
+            ],
+            "difference_field_work": "75167287427351594849/123719185638730910529",
+            "actual_field_work": "240126201612326142221/123719185638730910529",
+            "change_from_fixed_reference": "-7312169665135678837/123719185638730910529"
+          },
+          "breakup_margin": "-14847347639567086276/123719185638730910529",
+          "margin_decimal": -0.1200084495
+        },
+        "charged at spectator 69": {
+          "connected": {
+            "placements": 46,
+            "missing_colours": [
+              43,
+              44,
+              47
+            ],
+            "missing_lowers": [
+              40,
+              46
+            ],
+            "difference_field_work": "10872488760608752877/13746576182081212281",
+            "actual_field_work": "9733752334461234195/4582192060693737427",
+            "change_from_fixed_reference": "569368213073759341/4582192060693737427"
+          },
+          "disconnected": {
+            "placements": 471194,
+            "missing_colours": [
+              35,
+              47,
+              73
+            ],
+            "missing_lowers": [
+              34,
+              46
+            ],
+            "difference_field_work": "27301102872659045494/41239728546243636843",
+            "actual_field_work": "82287407600983894618/41239728546243636843",
+            "change_from_fixed_reference": "-192049491503379068/41239728546243636843"
+          },
+          "breakup_margin": "-759480487023887591/5891389792320519549",
+          "margin_decimal": -0.1289136373
+        },
+        "charged at spectator 70": {
+          "connected": {
+            "placements": 46,
+            "missing_colours": [
+              10,
+              14,
+              15
+            ],
+            "missing_lowers": [
+              13,
+              17
+            ],
+            "difference_field_work": "186224473216865763721/247438371277461821058",
+            "actual_field_work": "516142301586814858465/247438371277461821058",
+            "change_from_fixed_reference": "21265559031891216349/247438371277461821058"
+          },
+          "disconnected": {
+            "placements": 471194,
+            "missing_colours": [
+              19,
+              68,
+              73
+            ],
+            "missing_lowers": [
+              17,
+              34
+            ],
+            "difference_field_work": "164311807089989525125/247438371277461821058",
+            "actual_field_work": "494229635459938619869/247438371277461821058",
+            "change_from_fixed_reference": "-647107094985022247/247438371277461821058"
+          },
+          "breakup_margin": "-3652111021146039766/41239728546243636843",
+          "margin_decimal": -0.0885580762
+        },
+        "charged at spectator 71": {
+          "connected": {
+            "placements": 46,
+            "missing_colours": [
+              15,
+              33,
+              35
+            ],
+            "missing_lowers": [
+              13,
+              34
+            ],
+            "difference_field_work": "100949250668167096877/123719185638730910529",
+            "actual_field_work": "265908164853141644249/123719185638730910529",
+            "change_from_fixed_reference": "18469793575679823191/123719185638730910529"
+          },
+          "disconnected": {
+            "placements": 471194,
+            "missing_colours": [
+              47,
+              64,
+              73
+            ],
+            "missing_lowers": [
+              34,
+              46
+            ],
+            "difference_field_work": "176624110980499385173/247438371277461821058",
+            "actual_field_work": "506541939350448479917/247438371277461821058",
+            "change_from_fixed_reference": "11665196795524837801/247438371277461821058"
+          },
+          "breakup_margin": "-936088531697585503/9164384121387474854",
+          "margin_decimal": -0.1021441833
+        },
+        "charged at spectator 74": {
+          "connected": {
+            "placements": 46,
+            "missing_colours": [
+              14,
+              15,
+              19
+            ],
+            "missing_lowers": [
+              13,
+              17
+            ],
+            "difference_field_work": "80312552330201009255/123719185638730910529",
+            "actual_field_work": "245271466515175556627/123719185638730910529",
+            "change_from_fixed_reference": "-2166904762286264431/123719185638730910529"
+          },
+          "disconnected": {
+            "placements": 471194,
+            "missing_colours": [
+              15,
+              35,
+              68
+            ],
+            "missing_lowers": [
+              13,
+              34
+            ],
+            "difference_field_work": "6813691180223828011/11782779584641039098",
+            "actual_field_work": "22524063959745213475/11782779584641039098",
+            "change_from_fixed_reference": "-1041495209536864721/11782779584641039098"
+          },
+          "breakup_margin": "-17537589875701630279/247438371277461821058",
+          "margin_decimal": -0.0708765976
+        },
+        "charged at spectator 75": {
+          "connected": {
+            "placements": 46,
+            "missing_colours": [
+              15,
+              33,
+              35
+            ],
+            "missing_lowers": [
+              13,
+              34
+            ],
+            "difference_field_work": "83749246571867533817/123719185638730910529",
+            "actual_field_work": "248708160756842081189/123719185638730910529",
+            "change_from_fixed_reference": "1269789479380260131/123719185638730910529"
+          },
+          "disconnected": {
+            "placements": 471194,
+            "missing_colours": [
+              55,
+              57,
+              68
+            ],
+            "missing_lowers": [
+              34,
+              54
+            ],
+            "difference_field_work": "22971494562150459665/41239728546243636843",
+            "actual_field_work": "77957799290475308789/41239728546243636843",
+            "change_from_fixed_reference": "-4521657802011964897/41239728546243636843"
+          },
+          "breakup_margin": "-14834762885416154822/123719185638730910529",
+          "margin_decimal": -0.1199067292
+        },
+        "charged at spectator 77": {
+          "connected": {
+            "placements": 46,
+            "missing_colours": [
+              41,
+              43,
+              56
+            ],
+            "missing_lowers": [
+              40,
+              58
+            ],
+            "difference_field_work": "186604430979433254619/247438371277461821058",
+            "actual_field_work": "516522259349382349363/247438371277461821058",
+            "change_from_fixed_reference": "21645516794458707247/247438371277461821058"
+          },
+          "disconnected": {
+            "placements": 471194,
+            "missing_colours": [
+              6,
+              11,
+              72
+            ],
+            "missing_lowers": [
+              9,
+              54
+            ],
+            "difference_field_work": "53649290339439749287/82479457092487273686",
+            "actual_field_work": "163621899796089447535/82479457092487273686",
+            "change_from_fixed_reference": "-1337014388885099837/82479457092487273686"
+          },
+          "breakup_margin": "-12828279980557003379/123719185638730910529",
+          "margin_decimal": -0.1036886875
+        },
+        "charged at spectator 78": {
+          "connected": {
+            "placements": 46,
+            "missing_colours": [
+              10,
+              11,
+              15
+            ],
+            "missing_lowers": [
+              9,
+              13
+            ],
+            "difference_field_work": "79395271241306430227/123719185638730910529",
+            "actual_field_work": "244354185426280977599/123719185638730910529",
+            "change_from_fixed_reference": "-3084185851180843459/123719185638730910529"
+          },
+          "disconnected": {
+            "placements": 471194,
+            "missing_colours": [
+              11,
+              41,
+              59
+            ],
+            "missing_lowers": [
+              9,
+              58
+            ],
+            "difference_field_work": "143763833510017493869/247438371277461821058",
+            "actual_field_work": "473681661879966588613/247438371277461821058",
+            "change_from_fixed_reference": "-21195080674957053503/247438371277461821058"
+          },
+          "breakup_margin": "-79506396680398765/1309197731626782122",
+          "margin_decimal": -0.0607290975
+        },
+        "charged at spectator 79": {
+          "connected": {
+            "placements": 46,
+            "missing_colours": [
+              55,
+              57,
+              59
+            ],
+            "missing_lowers": [
+              54,
+              58
+            ],
+            "difference_field_work": "9602028628816951253/13746576182081212281",
+            "actual_field_work": "9310265623863966987/4582192060693737427",
+            "change_from_fixed_reference": "145881502476492133/4582192060693737427"
+          },
+          "disconnected": {
+            "placements": 471194,
+            "missing_colours": [
+              6,
+              11,
+              41
+            ],
+            "missing_lowers": [
+              9,
+              58
+            ],
+            "difference_field_work": "74460541726961526230/123719185638730910529",
+            "actual_field_work": "239419455911936073602/123719185638730910529",
+            "change_from_fixed_reference": "-8018915365525747456/123719185638730910529"
+          },
+          "breakup_margin": "-11957715932391035047/123719185638730910529",
+          "margin_decimal": -0.0966520744
+        }
+      },
+      "uniform_draw_after_material_selection": {
+        "connected": {
+          "placements": 46,
+          "missing_colours": [
+            10,
+            11,
+            15
+          ],
+          "missing_lowers": [
+            9,
+            13
+          ],
+          "difference_field_work": "2065157555233393857809/1979506970219694568464",
+          "actual_field_work": "4704500182192986615761/1979506970219694568464",
+          "change_from_fixed_reference": "745486241753597478833/1979506970219694568464"
+        },
+        "disconnected": {
+          "placements": 471194,
+          "missing_colours": [
+            6,
+            47,
+            64
+          ],
+          "missing_lowers": [
+            9,
+            46
+          ],
+          "difference_field_work": "656232588219161994377/659835656739898189488",
+          "actual_field_work": "1536013463872359580361/659835656739898189488",
+          "change_from_fixed_reference": "216342150392563201385/659835656739898189488"
+        },
+        "breakup_margin": "-48229895287953937339/989753485109847284232",
+        "margin_decimal": -0.0487291998
+      }
+    },
+    "decreasing": {
+      "centres": [
+        1,
+        7,
+        11,
+        24,
+        29,
+        35,
+        39,
+        44,
+        55,
+        61,
+        67,
+        69,
+        75,
+        79
+      ],
+      "occupied_colour_tips": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        17,
+        18,
+        22,
+        25,
+        27,
+        30,
+        31,
+        32,
+        33,
+        34,
+        36,
+        37,
+        38,
+        40,
+        41,
+        47,
+        48,
+        49,
+        52,
+        53,
+        54,
+        62,
+        63,
+        64,
+        65,
+        66,
+        70,
+        71,
+        72,
+        73,
+        74,
+        76,
+        77,
+        78
+      ],
+      "common_initial_work": "7/3",
+      "spectator_leaves": [
+        12,
+        19,
+        45
+      ],
+      "three_arm_spectator": 20,
+      "all_vacant_spectators": [
+        0,
+        12,
+        13,
+        14,
+        15,
+        16,
+        19,
+        20,
+        21,
+        23,
+        26,
+        28,
+        42,
+        43,
+        45,
+        46,
+        50,
+        51,
+        56,
+        57,
+        58,
+        59,
+        60,
+        68
+      ],
+      "arms": {
+        "neutral": {
+          "connected": {
+            "placements": 104,
+            "missing_colours": [
+              2,
+              27,
+              62
+            ],
+            "missing_lowers": [
+              24
+            ],
+            "difference_field_work": "1/6",
+            "actual_field_work": "13/6",
+            "change_from_fixed_reference": "-1/6"
+          },
+          "disconnected": {
+            "placements": 160616,
+            "missing_colours": [
+              36,
+              38,
+              78
+            ],
+            "missing_lowers": [
+              39
+            ],
+            "difference_field_work": "50209874471195419825/247438371277461821058",
+            "actual_field_work": "545086617026119061941/247438371277461821058",
+            "change_from_fixed_reference": "-32269582621291853861/247438371277461821058"
+          },
+          "breakup_margin": "4485072962475891491/123719185638730910529",
+          "margin_decimal": 0.0362520408
+        },
+        "charged at spectator 0": {
+          "connected": {
+            "placements": 90,
+            "missing_colours": [
+              25,
+              27,
+              62
+            ],
+            "missing_lowers": [
+              1,
+              24
+            ],
+            "difference_field_work": "99389943290517942341/123719185638730910529",
+            "actual_field_work": "305588586021736126556/123719185638730910529",
+            "change_from_fixed_reference": "16910486198030668655/123719185638730910529"
+          },
+          "disconnected": {
+            "placements": 1044590,
+            "missing_colours": [
+              5,
+              6,
+              18
+            ],
+            "missing_lowers": [
+              1,
+              7
+            ],
+            "difference_field_work": "159982890026002435549/247438371277461821058",
+            "actual_field_work": "572380175488438803979/247438371277461821058",
+            "change_from_fixed_reference": "-4976024158972111823/247438371277461821058"
+          },
+          "breakup_margin": "-12932332185011149711/82479457092487273686",
+          "margin_decimal": -0.1567945843
+        },
+        "charged at spectator 12": {
+          "connected": {
+            "placements": 90,
+            "missing_colours": [
+              25,
+              27,
+              62
+            ],
+            "missing_lowers": [
+              1,
+              24
+            ],
+            "difference_field_work": "223109128929248852870/123719185638730910529",
+            "actual_field_work": "429307771660467037085/123719185638730910529",
+            "change_from_fixed_reference": "140629671836761579184/123719185638730910529"
+          },
+          "disconnected": {
+            "placements": 1044590,
+            "missing_colours": [
+              5,
+              6,
+              18
+            ],
+            "missing_lowers": [
+              1,
+              7
+            ],
+            "difference_field_work": "407421261303464256607/247438371277461821058",
+            "actual_field_work": "819818546765900625037/247438371277461821058",
+            "change_from_fixed_reference": "242462347118489709235/247438371277461821058"
+          },
+          "breakup_margin": "-12932332185011149711/82479457092487273686",
+          "margin_decimal": -0.1567945843
+        },
+        "charged at spectator 13": {
+          "connected": {
+            "placements": 90,
+            "missing_colours": [
+              34,
+              72,
+              73
+            ],
+            "missing_lowers": [
+              35,
+              75
+            ],
+            "difference_field_work": "7435047619077319603/11782779584641039098",
+            "actual_field_work": "27073013593479051433/11782779584641039098",
+            "change_from_fixed_reference": "-420138770683373129/11782779584641039098"
+          },
+          "disconnected": {
+            "placements": 1044590,
+            "missing_colours": [
+              8,
+              9,
+              34
+            ],
+            "missing_lowers": [
+              11,
+              35
+            ],
+            "difference_field_work": "139647014923200561325/247438371277461821058",
+            "actual_field_work": "552044300385636929755/247438371277461821058",
+            "change_from_fixed_reference": "-25311899261773986047/247438371277461821058"
+          },
+          "breakup_margin": "-8244492538711575169/123719185638730910529",
+          "margin_decimal": -0.0666387553
+        },
+        "charged at spectator 14": {
+          "connected": {
+            "placements": 90,
+            "missing_colours": [
+              32,
+              34,
+              70
+            ],
+            "missing_lowers": [
+              29,
+              35
+            ],
+            "difference_field_work": "79887027473722571219/123719185638730910529",
+            "actual_field_work": "286085670204940755434/123719185638730910529",
+            "change_from_fixed_reference": "-2592429618764702467/123719185638730910529"
+          },
+          "disconnected": {
+            "placements": 1044590,
+            "missing_colours": [
+              31,
+              34,
+              70
+            ],
+            "missing_lowers": [
+              29,
+              35
+            ],
+            "difference_field_work": "139736738817213584941/247438371277461821058",
+            "actual_field_work": "552134024279649953371/247438371277461821058",
+            "change_from_fixed_reference": "-25222175367760962431/247438371277461821058"
+          },
+          "breakup_margin": "-6679105376743852499/82479457092487273686",
+          "margin_decimal": -0.0809790172
+        },
+        "charged at spectator 15": {
+          "connected": {
+            "placements": 90,
+            "missing_colours": [
+              31,
+              32,
+              70
+            ],
+            "missing_lowers": [
+              29,
+              35
+            ],
+            "difference_field_work": "96741961395662503289/123719185638730910529",
+            "actual_field_work": "302940604126880687504/123719185638730910529",
+            "change_from_fixed_reference": "14262504303175229603/123719185638730910529"
+          },
+          "disconnected": {
+            "placements": 1044590,
+            "missing_colours": [
+              31,
+              34,
+              70
+            ],
+            "missing_lowers": [
+              29,
+              35
+            ],
+            "difference_field_work": "26163368906645469103/35348338753923117294",
+            "actual_field_work": "85077266829850664593/35348338753923117294",
+            "change_from_fixed_reference": "2597809737363390907/35348338753923117294"
+          },
+          "breakup_margin": "-1148926716089635873/27493152364162424562",
+          "margin_decimal": -0.0417895591
+        },
+        "charged at spectator 16": {
+          "connected": {
+            "placements": 90,
+            "missing_colours": [
+              25,
+              27,
+              62
+            ],
+            "missing_lowers": [
+              1,
+              24
+            ],
+            "difference_field_work": "322499072219766795211/247438371277461821058",
+            "actual_field_work": "734896357682203163641/247438371277461821058",
+            "change_from_fixed_reference": "157540158034792247839/247438371277461821058"
+          },
+          "disconnected": {
+            "placements": 1044590,
+            "missing_colours": [
+              5,
+              6,
+              18
+            ],
+            "missing_lowers": [
+              1,
+              7
+            ],
+            "difference_field_work": "141851037832366673039/123719185638730910529",
+            "actual_field_work": "348049680563584857254/123719185638730910529",
+            "change_from_fixed_reference": "59371580739879399353/123719185638730910529"
+          },
+          "breakup_margin": "-12932332185011149711/82479457092487273686",
+          "margin_decimal": -0.1567945843
+        },
+        "charged at spectator 19": {
+          "connected": {
+            "placements": 90,
+            "missing_colours": [
+              32,
+              34,
+              70
+            ],
+            "missing_lowers": [
+              29,
+              35
+            ],
+            "difference_field_work": "133089422882819385275/123719185638730910529",
+            "actual_field_work": "339288065614037569490/123719185638730910529",
+            "change_from_fixed_reference": "50609965790332111589/123719185638730910529"
+          },
+          "disconnected": {
+            "placements": 1044590,
+            "missing_colours": [
+              33,
+              34,
+              70
+            ],
+            "missing_lowers": [
+              29,
+              35
+            ],
+            "difference_field_work": "127235599572470562284/123719185638730910529",
+            "actual_field_work": "333434242303688746499/123719185638730910529",
+            "change_from_fixed_reference": "44756142479983288598/123719185638730910529"
+          },
+          "breakup_margin": "-278753490968991571/5891389792320519549",
+          "margin_decimal": -0.0473154045
+        },
+        "charged at spectator 20": {
+          "connected": {
+            "placements": 90,
+            "missing_colours": [
+              4,
+              8,
+              10
+            ],
+            "missing_lowers": [
+              7,
+              11
+            ],
+            "difference_field_work": "51971896661602494067/82479457092487273686",
+            "actual_field_work": "189437658482414616877/82479457092487273686",
+            "change_from_fixed_reference": "-3014408066722355057/82479457092487273686"
+          },
+          "disconnected": {
+            "placements": 1044590,
+            "missing_colours": [
+              4,
+              76,
+              77
+            ],
+            "missing_lowers": [
+              7,
+              79
+            ],
+            "difference_field_work": "139711291877764735105/247438371277461821058",
+            "actual_field_work": "552108577340201103535/247438371277461821058",
+            "change_from_fixed_reference": "-25247622307209812267/247438371277461821058"
+          },
+          "breakup_margin": "-8102199053521373548/123719185638730910529",
+          "margin_decimal": -0.0654886226
+        },
+        "charged at spectator 21": {
+          "connected": {
+            "placements": 90,
+            "missing_colours": [
+              2,
+              4,
+              5
+            ],
+            "missing_lowers": [
+              7,
+              24
+            ],
+            "difference_field_work": "26806409075807621822/41239728546243636843",
+            "actual_field_work": "95539289986213683227/41239728546243636843",
+            "change_from_fixed_reference": "-686743288354802740/41239728546243636843"
+          },
+          "disconnected": {
+            "placements": 1044590,
+            "missing_colours": [
+              2,
+              4,
+              27
+            ],
+            "missing_lowers": [
+              7,
+              24
+            ],
+            "difference_field_work": "139818922179221782999/247438371277461821058",
+            "actual_field_work": "552216207641658151429/247438371277461821058",
+            "change_from_fixed_reference": "-25139992005752764373/247438371277461821058"
+          },
+          "breakup_margin": "-3002790325089135419/35348338753923117294",
+          "margin_decimal": -0.0849485557
+        },
+        "charged at spectator 23": {
+          "connected": {
+            "placements": 90,
+            "missing_colours": [
+              2,
+              5,
+              27
+            ],
+            "missing_lowers": [
+              7,
+              24
+            ],
+            "difference_field_work": "96852235633194591374/123719185638730910529",
+            "actual_field_work": "303050878364412775589/123719185638730910529",
+            "change_from_fixed_reference": "14372778540707317688/123719185638730910529"
+          },
+          "disconnected": {
+            "placements": 1044590,
+            "missing_colours": [
+              2,
+              4,
+              27
+            ],
+            "missing_lowers": [
+              7,
+              24
+            ],
+            "difference_field_work": "26199723601503515695/35348338753923117294",
+            "actual_field_work": "85113621524708711185/35348338753923117294",
+            "change_from_fixed_reference": "2634164432221437499/35348338753923117294"
+          },
+          "breakup_margin": "-60271380443652473/1447008019166443398",
+          "margin_decimal": -0.0416524163
+        },
+        "charged at spectator 26": {
+          "connected": {
+            "placements": 90,
+            "missing_colours": [
+              3,
+              25,
+              66
+            ],
+            "missing_lowers": [
+              1,
+              67
+            ],
+            "difference_field_work": "73645821906552583543/82479457092487273686",
+            "actual_field_work": "211111583727364706353/82479457092487273686",
+            "change_from_fixed_reference": "18659517178227734419/82479457092487273686"
+          },
+          "disconnected": {
+            "placements": 1044590,
+            "missing_colours": [
+              22,
+              41,
+              66
+            ],
+            "missing_lowers": [
+              61,
+              67
+            ],
+            "difference_field_work": "89426181897819606839/123719185638730910529",
+            "actual_field_work": "295624824629037791054/123719185638730910529",
+            "change_from_fixed_reference": "6946724805332333153/123719185638730910529"
+          },
+          "breakup_margin": "-42085101924018536951/247438371277461821058",
+          "margin_decimal": -0.1700831674
+        },
+        "charged at spectator 28": {
+          "connected": {
+            "placements": 90,
+            "missing_colours": [
+              25,
+              65,
+              66
+            ],
+            "missing_lowers": [
+              1,
+              67
+            ],
+            "difference_field_work": "83181394196343670631/123719185638730910529",
+            "actual_field_work": "289380036927561854846/123719185638730910529",
+            "change_from_fixed_reference": "701937103856396945/123719185638730910529"
+          },
+          "disconnected": {
+            "placements": 1044590,
+            "missing_colours": [
+              3,
+              17,
+              70
+            ],
+            "missing_lowers": [
+              1,
+              29
+            ],
+            "difference_field_work": "4950540062917714603/9164384121387474854",
+            "actual_field_work": "60673540795690518079/27493152364162424562",
+            "change_from_fixed_reference": "-3477148054021805899/27493152364162424562"
+          },
+          "breakup_margin": "-32698206693909046981/247438371277461821058",
+          "margin_decimal": -0.1321468717
+        },
+        "charged at spectator 42": {
+          "connected": {
+            "placements": 90,
+            "missing_colours": [
+              22,
+              76,
+              78
+            ],
+            "missing_lowers": [
+              61,
+              79
+            ],
+            "difference_field_work": "9775103334063205033/11782779584641039098",
+            "actual_field_work": "29413069308464936863/11782779584641039098",
+            "change_from_fixed_reference": "1919916944302512301/11782779584641039098"
+          },
+          "disconnected": {
+            "placements": 1044590,
+            "missing_colours": [
+              22,
+              47,
+              48
+            ],
+            "missing_lowers": [
+              44,
+              61
+            ],
+            "difference_field_work": "92481335646193073156/123719185638730910529",
+            "actual_field_work": "298679978377411257371/123719185638730910529",
+            "change_from_fixed_reference": "10001878553705799470/123719185638730910529"
+          },
+          "breakup_margin": "-1069184143312692599/13023072172497990582",
+          "margin_decimal": -0.0820992258
+        },
+        "charged at spectator 43": {
+          "connected": {
+            "placements": 90,
+            "missing_colours": [
+              22,
+              76,
+              78
+            ],
+            "missing_lowers": [
+              61,
+              79
+            ],
+            "difference_field_work": "2997865921946950879/4341024057499330194",
+            "actual_field_work": "10232906017779167869/4341024057499330194",
+            "change_from_fixed_reference": "103849883614064083/4341024057499330194"
+          },
+          "disconnected": {
+            "placements": 1044590,
+            "missing_colours": [
+              22,
+              47,
+              48
+            ],
+            "missing_lowers": [
+              44,
+              61
+            ],
+            "difference_field_work": "10087468929829242011/17674169376961558647",
+            "actual_field_work": "39544417891431839756/17674169376961558647",
+            "change_from_fixed_reference": "-1695310654811797087/17674169376961558647"
+          },
+          "breakup_margin": "-29653792533366811949/247438371277461821058",
+          "margin_decimal": -0.1198431447
+        },
+        "charged at spectator 45": {
+          "connected": {
+            "placements": 90,
+            "missing_colours": [
+              3,
+              25,
+              66
+            ],
+            "missing_lowers": [
+              1,
+              67
+            ],
+            "difference_field_work": "46888315896008588030/41239728546243636843",
+            "actual_field_work": "115621196806414649435/41239728546243636843",
+            "change_from_fixed_reference": "19395163531846163468/41239728546243636843"
+          },
+          "disconnected": {
+            "placements": 1044590,
+            "missing_colours": [
+              22,
+              41,
+              66
+            ],
+            "missing_lowers": [
+              61,
+              67
+            ],
+            "difference_field_work": "268104685598608217719/247438371277461821058",
+            "actual_field_work": "680501971061044586149/247438371277461821058",
+            "change_from_fixed_reference": "103145771413633670347/247438371277461821058"
+          },
+          "breakup_margin": "-13225209777443310461/247438371277461821058",
+          "margin_decimal": -0.0534485
+        },
+        "charged at spectator 46": {
+          "connected": {
+            "placements": 90,
+            "missing_colours": [
+              48,
+              52,
+              54
+            ],
+            "missing_lowers": [
+              44,
+              55
+            ],
+            "difference_field_work": "86293892111227302641/123719185638730910529",
+            "actual_field_work": "292492534842445486856/123719185638730910529",
+            "change_from_fixed_reference": "3814435018740028955/123719185638730910529"
+          },
+          "disconnected": {
+            "placements": 1044590,
+            "missing_colours": [
+              40,
+              65,
+              66
+            ],
+            "missing_lowers": [
+              44,
+              67
+            ],
+            "difference_field_work": "3635691703721281709/6511536086248995291",
+            "actual_field_work": "14488251847469607194/6511536086248995291",
+            "change_from_fixed_reference": "-705332353778048485/6511536086248995291"
+          },
+          "breakup_margin": "-5738583246840983390/41239728546243636843",
+          "margin_decimal": -0.1391518191
+        },
+        "charged at spectator 50": {
+          "connected": {
+            "placements": 90,
+            "missing_colours": [
+              54,
+              72,
+              74
+            ],
+            "missing_lowers": [
+              55,
+              75
+            ],
+            "difference_field_work": "175718873506590050629/247438371277461821058",
+            "actual_field_work": "588116158969026419059/247438371277461821058",
+            "change_from_fixed_reference": "10759959321615503257/247438371277461821058"
+          },
+          "disconnected": {
+            "placements": 1044590,
+            "missing_colours": [
+              30,
+              54,
+              71
+            ],
+            "missing_lowers": [
+              55,
+              69
+            ],
+            "difference_field_work": "56138443922834093461/82479457092487273686",
+            "actual_field_work": "193604205743646216271/82479457092487273686",
+            "change_from_fixed_reference": "1152139194509244337/82479457092487273686"
+          },
+          "breakup_margin": "-3651770869043885123/123719185638730910529",
+          "margin_decimal": -0.0295166093
+        },
+        "charged at spectator 51": {
+          "connected": {
+            "placements": 90,
+            "missing_colours": [
+              48,
+              52,
+              54
+            ],
+            "missing_lowers": [
+              44,
+              55
+            ],
+            "difference_field_work": "170134246704369612985/247438371277461821058",
+            "actual_field_work": "582531532166805981415/247438371277461821058",
+            "change_from_fixed_reference": "5175332519395065613/247438371277461821058"
+          },
+          "disconnected": {
+            "placements": 1044590,
+            "missing_colours": [
+              30,
+              47,
+              71
+            ],
+            "missing_lowers": [
+              44,
+              69
+            ],
+            "difference_field_work": "24327951313768848761/41239728546243636843",
+            "actual_field_work": "93060832224174910166/41239728546243636843",
+            "change_from_fixed_reference": "-3165201050393575801/41239728546243636843"
+          },
+          "breakup_margin": "-24166538821756520419/247438371277461821058",
+          "margin_decimal": -0.0976669006
+        },
+        "charged at spectator 56": {
+          "connected": {
+            "placements": 90,
+            "missing_colours": [
+              48,
+              52,
+              54
+            ],
+            "missing_lowers": [
+              44,
+              55
+            ],
+            "difference_field_work": "181755580151327513455/247438371277461821058",
+            "actual_field_work": "594152865613763881885/247438371277461821058",
+            "change_from_fixed_reference": "16796665966352966083/247438371277461821058"
+          },
+          "disconnected": {
+            "placements": 1044590,
+            "missing_colours": [
+              47,
+              53,
+              54
+            ],
+            "missing_lowers": [
+              44,
+              55
+            ],
+            "difference_field_work": "152304601741960659295/247438371277461821058",
+            "actual_field_work": "564701887204397027725/247438371277461821058",
+            "change_from_fixed_reference": "-12654312443013888077/247438371277461821058"
+          },
+          "breakup_margin": "-4908496401561142360/41239728546243636843",
+          "margin_decimal": -0.1190234896
+        },
+        "charged at spectator 57": {
+          "connected": {
+            "placements": 90,
+            "missing_colours": [
+              37,
+              38,
+              78
+            ],
+            "missing_lowers": [
+              39,
+              79
+            ],
+            "difference_field_work": "163909462073243615497/247438371277461821058",
+            "actual_field_work": "576306747535679983927/247438371277461821058",
+            "change_from_fixed_reference": "-1049452111730931875/247438371277461821058"
+          },
+          "disconnected": {
+            "placements": 1044590,
+            "missing_colours": [
+              52,
+              53,
+              78
+            ],
+            "missing_lowers": [
+              55,
+              79
+            ],
+            "difference_field_work": "19951327791999378775/35348338753923117294",
+            "actual_field_work": "78865225715204574265/35348338753923117294",
+            "change_from_fixed_reference": "-3614231377282699421/35348338753923117294"
+          },
+          "breakup_margin": "-4041694588207994012/41239728546243636843",
+          "margin_decimal": -0.0980048786
+        },
+        "charged at spectator 58": {
+          "connected": {
+            "placements": 90,
+            "missing_colours": [
+              22,
+              76,
+              78
+            ],
+            "missing_lowers": [
+              61,
+              79
+            ],
+            "difference_field_work": "53354101478928714997/82479457092487273686",
+            "actual_field_work": "190819863299740837807/82479457092487273686",
+            "change_from_fixed_reference": "-1632203249396134127/82479457092487273686"
+          },
+          "disconnected": {
+            "placements": 1044590,
+            "missing_colours": [
+              22,
+              63,
+              78
+            ],
+            "missing_lowers": [
+              61,
+              79
+            ],
+            "difference_field_work": "7793046993934386610/13746576182081212281",
+            "actual_field_work": "10234669099134357915/4582192060693737427",
+            "change_from_fixed_reference": "-1371337127453088244/13746576182081212281"
+          },
+          "breakup_margin": "-942259930760342191/11782779584641039098",
+          "margin_decimal": -0.0799692402
+        },
+        "charged at spectator 59": {
+          "connected": {
+            "placements": 90,
+            "missing_colours": [
+              22,
+              63,
+              76
+            ],
+            "missing_lowers": [
+              61,
+              79
+            ],
+            "difference_field_work": "97461477889650958964/123719185638730910529",
+            "actual_field_work": "303660120620869143179/123719185638730910529",
+            "change_from_fixed_reference": "14982020797163685278/123719185638730910529"
+          },
+          "disconnected": {
+            "placements": 1044590,
+            "missing_colours": [
+              52,
+              53,
+              78
+            ],
+            "missing_lowers": [
+              55,
+              79
+            ],
+            "difference_field_work": "182360076037217653879/247438371277461821058",
+            "actual_field_work": "594757361499654022309/247438371277461821058",
+            "change_from_fixed_reference": "17401161852243106507/247438371277461821058"
+          },
+          "breakup_margin": "-24489044331548273/482336006388814466",
+          "margin_decimal": -0.0507717525
+        },
+        "charged at spectator 60": {
+          "connected": {
+            "placements": 90,
+            "missing_colours": [
+              22,
+              76,
+              78
+            ],
+            "missing_lowers": [
+              61,
+              79
+            ],
+            "difference_field_work": "61220350738381331779/82479457092487273686",
+            "actual_field_work": "198686112559193454589/82479457092487273686",
+            "change_from_fixed_reference": "6234046010056482655/82479457092487273686"
+          },
+          "disconnected": {
+            "placements": 1044590,
+            "missing_colours": [
+              22,
+              64,
+              66
+            ],
+            "missing_lowers": [
+              61,
+              67
+            ],
+            "difference_field_work": "77186714926141162394/123719185638730910529",
+            "actual_field_work": "283385357657359346609/123719185638730910529",
+            "change_from_fixed_reference": "-5292742166346111292/123719185638730910529"
+          },
+          "breakup_margin": "-220207686938809553/1860438881785427226",
+          "margin_decimal": -0.1183633008
+        },
+        "charged at spectator 68": {
+          "connected": {
+            "placements": 90,
+            "missing_colours": [
+              17,
+              30,
+              31
+            ],
+            "missing_lowers": [
+              29,
+              69
+            ],
+            "difference_field_work": "95810728417065007127/123719185638730910529",
+            "actual_field_work": "302009371148283191342/123719185638730910529",
+            "change_from_fixed_reference": "13331271324577733441/123719185638730910529"
+          },
+          "disconnected": {
+            "placements": 1044590,
+            "missing_colours": [
+              30,
+              32,
+              33
+            ],
+            "missing_lowers": [
+              35,
+              69
+            ],
+            "difference_field_work": "26557752713044557890/41239728546243636843",
+            "actual_field_work": "95290633623450619295/41239728546243636843",
+            "change_from_fixed_reference": "-935399651117866672/41239728546243636843"
+          },
+          "breakup_margin": "-2305352896847333351/17674169376961558647",
+          "margin_decimal": -0.1304362795
+        }
+      },
+      "uniform_draw_after_material_selection": {
+        "connected": {
+          "placements": 90,
+          "missing_colours": [
+            22,
+            63,
+            76
+          ],
+          "missing_lowers": [
+            61,
+            79
+          ],
+          "difference_field_work": "328930561291890574529/282786710031384938352",
+          "actual_field_work": "800241744677532138449/282786710031384938352",
+          "change_from_fixed_reference": "140406087937633948961/282786710031384938352"
+        },
+        "disconnected": {
+          "placements": 1044590,
+          "missing_colours": [
+            17,
+            70,
+            77
+          ],
+          "missing_lowers": [
+            29,
+            79
+          ],
+          "difference_field_work": "2201713792078935882695/1979506970219694568464",
+          "actual_field_work": "5500892075778426830135/1979506970219694568464",
+          "change_from_fixed_reference": "882042478599139503719/1979506970219694568464"
+        },
+        "breakup_margin": "-2100002853422877896/41239728546243636843",
+        "margin_decimal": -0.0509218399
+      }
+    }
+  }
+}

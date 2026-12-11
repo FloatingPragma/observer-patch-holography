@@ -1,0 +1,1303 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "protocol_sha256": "0f2513f48d2a296d232604fe1c2d60deb1d51b4a59c53cf98d44ce0c9e9bb621",
+  "trial_potential_denominator": 1000000,
+  "measurements": {
+    "target with reference 1557806467": {
+      "path": [
+        1557806850,
+        1557806145,
+        1557806147,
+        1557806144,
+        1557804672,
+        1557804864,
+        1557804352,
+        1557806464,
+        1557806848,
+        1557806851,
+        1557806849,
+        1557806466
+      ],
+      "reference": 1557806467,
+      "apertures": {
+        "2": {
+          "geometry": {
+            "owners": 36,
+            "seams": 45,
+            "exits": 14,
+            "closed_cycle_for_unit_kick": [
+              1557806860,
+              1557806849,
+              1557806851,
+              1557806850,
+              1557806862,
+              1557806863
+            ],
+            "circulation_of_unit_cycle_kick": 6
+          },
+          "readings": {
+            "neutral": {
+              "adjacent_negative_probability": "54328860352576401386832170/605113247892624932765494167",
+              "independent_local_lower_work": "632277678068913133458910252/1815339743677874798296482501",
+              "frozen_ray_sha256": "880307a1bc19dd2023303db8003bf44503fc7a3f9f6fa5d21c3f073344f3bc2a",
+              "lower": "1994812980388852208248060884629892192199/3630679487355749596592965002000000000000",
+              "upper": "6778136517304874517347676107277537520337/10892038462067248789778895006000000000000",
+              "work_interval": [
+                0.5494324099,
+                0.6223019264
+              ],
+              "independent_daughter_trial_uppers_on_path": [
+                {
+                  "colour_slots": [
+                    3,
+                    7,
+                    9
+                  ],
+                  "lower_slot": 8,
+                  "trial_upper": "10416666667/62500000000",
+                  "placements": 1980
+                },
+                {
+                  "colour_slots": [
+                    3,
+                    7,
+                    9
+                  ],
+                  "lower_slot": 8,
+                  "trial_upper": "10416666667/62500000000",
+                  "placements": 1980
+                }
+              ],
+              "frozen_minus_two_path_daughters_lower": 0.2160990766,
+              "separated_stars_on_same_graph": {
+                "lower_owners": [
+                  1557806145,
+                  1557804867
+                ],
+                "colour_owners": [
+                  1557804864,
+                  1557804865,
+                  1557804866,
+                  1557806147,
+                  1557806156,
+                  1557806850
+                ],
+                "work": "1/3",
+                "closest_separation_lower_bound_hops": 2
+              },
+              "frozen_minus_separated_stars_lower": 0.2160990766
+            },
+            "charged": {
+              "adjacent_negative_probability": "334992500175595398226409/1273265720774488933998807117",
+              "independent_local_lower_work": "2546866434049153463395840643/7639594324646933603992842702",
+              "frozen_ray_sha256": "5b0a7985caa80b302db7da04e5b99834f17fa676ea93c4f7a898857ffd7c776b",
+              "lower": "12432449462875043940099097348585308918023/22918782973940800811978528106000000000000",
+              "upper": "1748492229488830372160525567647241009677/2864847871742600101497316013250000000000",
+              "work_interval": [
+                0.5424567909,
+                0.6103263795
+              ],
+              "independent_daughter_trial_uppers_on_path": [
+                {
+                  "colour_slots": [
+                    3,
+                    7,
+                    9
+                  ],
+                  "lower_slot": 8,
+                  "trial_upper": "10416666667/62500000000",
+                  "placements": 1980
+                },
+                {
+                  "colour_slots": [
+                    6,
+                    7,
+                    11
+                  ],
+                  "lower_slot": 12,
+                  "trial_upper": "2130204705107/9000000000000",
+                  "placements": 220
+                }
+              ],
+              "frozen_minus_two_path_daughters_lower": 0.1391007125,
+              "separated_stars_on_same_graph": {
+                "lower_owners": [
+                  1557804672,
+                  1557806467
+                ],
+                "colour_owners": [
+                  1557804675,
+                  1557804864,
+                  1557806144,
+                  1557806464,
+                  1557806465,
+                  1557806466
+                ],
+                "work": "1/3",
+                "closest_separation_lower_bound_hops": 2
+              },
+              "frozen_minus_separated_stars_lower": 0.2091234575
+            }
+          }
+        },
+        "5": {
+          "geometry": {
+            "owners": 87,
+            "seams": 106,
+            "exits": 31,
+            "closed_cycle_for_unit_kick": [
+              1557806859,
+              1557806857,
+              1557806862,
+              1557806863,
+              1557806861,
+              1557806858
+            ],
+            "circulation_of_unit_cycle_kick": 6
+          },
+          "readings": {
+            "neutral": {
+              "adjacent_negative_probability": "54328860352576401386832170/605113247892624932765494167",
+              "independent_local_lower_work": "632277678068913133458910252/1815339743677874798296482501",
+              "frozen_ray_sha256": "880307a1bc19dd2023303db8003bf44503fc7a3f9f6fa5d21c3f073344f3bc2a",
+              "lower": "6232277622539372589702879156483341295241/10892038462067248789778895006000000000000",
+              "upper": "4441761513242092583809755300133040293253/7261358974711499193185930004000000000000",
+              "work_interval": [
+                0.5721865236,
+                0.6116983789
+              ],
+              "independent_daughter_trial_uppers_on_path": [
+                {
+                  "colour_slots": [
+                    0,
+                    8,
+                    10
+                  ],
+                  "lower_slot": 9,
+                  "trial_upper": "187500000011/1125000000000",
+                  "placements": 1980
+                },
+                {
+                  "colour_slots": [
+                    0,
+                    8,
+                    10
+                  ],
+                  "lower_slot": 9,
+                  "trial_upper": "187500000011/1125000000000",
+                  "placements": 1980
+                }
+              ],
+              "frozen_minus_two_path_daughters_lower": 0.2388531902,
+              "separated_stars_on_same_graph": {
+                "lower_owners": [
+                  1557804352,
+                  1557804870
+                ],
+                "colour_owners": [
+                  1557804355,
+                  1557804681,
+                  1557804864,
+                  1557804871,
+                  1557804876,
+                  1557806464
+                ],
+                "work": "1/3",
+                "closest_separation_lower_bound_hops": 2
+              },
+              "frozen_minus_separated_stars_lower": 0.2388531903
+            },
+            "charged": {
+              "adjacent_negative_probability": "334992500175595398226409/1273265720774488933998807117",
+              "independent_local_lower_work": "2546866434049153463395840643/7639594324646933603992842702",
+              "frozen_ray_sha256": "5b0a7985caa80b302db7da04e5b99834f17fa676ea93c4f7a898857ffd7c776b",
+              "lower": "537298338532590382610728229016934169351/954949290580866700499105337750000000000",
+              "upper": "2293785451888499076598626048923641427587/3819797162323466801996421351000000000000",
+              "work_interval": [
+                0.5626459372,
+                0.6004992816
+              ],
+              "independent_daughter_trial_uppers_on_path": [
+                {
+                  "colour_slots": [
+                    0,
+                    8,
+                    10
+                  ],
+                  "lower_slot": 9,
+                  "trial_upper": "187500000011/1125000000000",
+                  "placements": 1980
+                },
+                {
+                  "colour_slots": [
+                    6,
+                    7,
+                    11
+                  ],
+                  "lower_slot": 12,
+                  "trial_upper": "261094234867/1125000000000",
+                  "placements": 220
+                }
+              ],
+              "frozen_minus_two_path_daughters_lower": 0.1638955062,
+              "separated_stars_on_same_graph": {
+                "lower_owners": [
+                  1557804672,
+                  1557806467
+                ],
+                "colour_owners": [
+                  1557804675,
+                  1557804864,
+                  1557806144,
+                  1557806464,
+                  1557806465,
+                  1557806466
+                ],
+                "work": "1/3",
+                "closest_separation_lower_bound_hops": 2
+              },
+              "frozen_minus_separated_stars_lower": 0.2293126038
+            }
+          }
+        }
+      }
+    },
+    "target with reference 1557806478": {
+      "path": [
+        1557806850,
+        1557806145,
+        1557806147,
+        1557806144,
+        1557804672,
+        1557804864,
+        1557804352,
+        1557806464,
+        1557806848,
+        1557806851,
+        1557806849,
+        1557806466
+      ],
+      "reference": 1557806478,
+      "apertures": {
+        "2": {
+          "geometry": {
+            "owners": 38,
+            "seams": 47,
+            "exits": 16,
+            "closed_cycle_for_unit_kick": [
+              1557806860,
+              1557806849,
+              1557806851,
+              1557806850,
+              1557806862,
+              1557806863
+            ],
+            "circulation_of_unit_cycle_kick": 6
+          },
+          "readings": {
+            "neutral": {
+              "adjacent_negative_probability": "54328860352576401386832170/605113247892624932765494167",
+              "independent_local_lower_work": "632277678068913133458910252/1815339743677874798296482501",
+              "frozen_ray_sha256": "880307a1bc19dd2023303db8003bf44503fc7a3f9f6fa5d21c3f073344f3bc2a",
+              "lower": "7991079487469047862528054041713187256459/14522717949422998386371860008000000000000",
+              "upper": "3389068258670081840095395659089065410761/5446019231033624394889447503000000000000",
+              "work_interval": [
+                0.5502468281,
+                0.6223019264
+              ],
+              "independent_daughter_trial_uppers_on_path": [
+                {
+                  "colour_slots": [
+                    2,
+                    4,
+                    8
+                  ],
+                  "lower_slot": 3,
+                  "trial_upper": "500000000009/3000000000000",
+                  "placements": 1980
+                },
+                {
+                  "colour_slots": [
+                    2,
+                    4,
+                    8
+                  ],
+                  "lower_slot": 3,
+                  "trial_upper": "500000000009/3000000000000",
+                  "placements": 1980
+                }
+              ],
+              "frozen_minus_two_path_daughters_lower": 0.2169134948,
+              "separated_stars_on_same_graph": {
+                "lower_owners": [
+                  1557806145,
+                  1557804867
+                ],
+                "colour_owners": [
+                  1557804864,
+                  1557804865,
+                  1557804866,
+                  1557806147,
+                  1557806156,
+                  1557806850
+                ],
+                "work": "1/3",
+                "closest_separation_lower_bound_hops": 2
+              },
+              "frozen_minus_separated_stars_lower": 0.2169134948
+            },
+            "charged": {
+              "adjacent_negative_probability": "46766464178379203/1273265720774488933998807117",
+              "independent_local_lower_work": "2546531441595744332175993437/7639594324646933603992842702",
+              "frozen_ray_sha256": "5b0a7985caa80b302db7da04e5b99834f17fa676ea93c4f7a898857ffd7c776b",
+              "lower": "507457656680189529249072193079480286529/848843813849659289332538078000000000000",
+              "upper": "8206909909948639836681664521083757754157/11459391486970400405989264053000000000000",
+              "work_interval": [
+                0.5978221769,
+                0.7161732732
+              ],
+              "independent_daughter_trial_uppers_on_path": [
+                {
+                  "colour_slots": [
+                    2,
+                    4,
+                    8
+                  ],
+                  "lower_slot": 3,
+                  "trial_upper": "500000000009/3000000000000",
+                  "placements": 1980
+                },
+                {
+                  "colour_slots": [
+                    7,
+                    10,
+                    11
+                  ],
+                  "lower_slot": 12,
+                  "trial_upper": "94466529259/250000000000",
+                  "placements": 220
+                }
+              ],
+              "frozen_minus_two_path_daughters_lower": 0.0532893932,
+              "separated_stars_on_same_graph": {
+                "lower_owners": [
+                  1557804352,
+                  1557806478
+                ],
+                "colour_owners": [
+                  1557804355,
+                  1557804864,
+                  1557806464,
+                  1557806466,
+                  1557806473,
+                  1557806479
+                ],
+                "work": "1/3",
+                "closest_separation_lower_bound_hops": 2
+              },
+              "frozen_minus_separated_stars_lower": 0.2644888436
+            }
+          }
+        },
+        "5": {
+          "geometry": {
+            "owners": 90,
+            "seams": 109,
+            "exits": 34,
+            "closed_cycle_for_unit_kick": [
+              1557806859,
+              1557806857,
+              1557806862,
+              1557806863,
+              1557806861,
+              1557806858
+            ],
+            "circulation_of_unit_cycle_kick": 6
+          },
+          "readings": {
+            "neutral": {
+              "adjacent_negative_probability": "54328860352576401386832170/605113247892624932765494167",
+              "independent_local_lower_work": "632277678068913133458910252/1815339743677874798296482501",
+              "frozen_ray_sha256": "880307a1bc19dd2023303db8003bf44503fc7a3f9f6fa5d21c3f073344f3bc2a",
+              "lower": "1385339763577830068863649553356064690947/2420452991570499731061976668000000000000",
+              "upper": "1332528453969223454288900070883189516783/2178407692413449757955779001200000000000",
+              "work_interval": [
+                0.572347312,
+                0.6116983789
+              ],
+              "independent_daughter_trial_uppers_on_path": [
+                {
+                  "colour_slots": [
+                    3,
+                    7,
+                    9
+                  ],
+                  "lower_slot": 8,
+                  "trial_upper": "18750000001/112500000000",
+                  "placements": 1980
+                },
+                {
+                  "colour_slots": [
+                    3,
+                    7,
+                    9
+                  ],
+                  "lower_slot": 8,
+                  "trial_upper": "18750000001/112500000000",
+                  "placements": 1980
+                }
+              ],
+              "frozen_minus_two_path_daughters_lower": 0.2390139787,
+              "separated_stars_on_same_graph": {
+                "lower_owners": [
+                  1557804352,
+                  1557804870
+                ],
+                "colour_owners": [
+                  1557804355,
+                  1557804681,
+                  1557804864,
+                  1557804871,
+                  1557804876,
+                  1557806464
+                ],
+                "work": "1/3",
+                "closest_separation_lower_bound_hops": 2
+              },
+              "frozen_minus_separated_stars_lower": 0.2390139787
+            },
+            "charged": {
+              "adjacent_negative_probability": "46766464178379203/1273265720774488933998807117",
+              "independent_local_lower_work": "2546531441595744332175993437/7639594324646933603992842702",
+              "frozen_ray_sha256": "5b0a7985caa80b302db7da04e5b99834f17fa676ea93c4f7a898857ffd7c776b",
+              "lower": "1458316817685943188118812894989785986331/2291878297394080081197852810600000000000",
+              "upper": "882011803650413661200001981181656968927/1273265720774488933998807117000000000000",
+              "work_interval": [
+                0.6362976687,
+                0.6927162094
+              ],
+              "independent_daughter_trial_uppers_on_path": [
+                {
+                  "colour_slots": [
+                    3,
+                    7,
+                    9
+                  ],
+                  "lower_slot": 8,
+                  "trial_upper": "18750000001/112500000000",
+                  "placements": 1980
+                },
+                {
+                  "colour_slots": [
+                    7,
+                    10,
+                    11
+                  ],
+                  "lower_slot": 12,
+                  "trial_upper": "406462515091/1125000000000",
+                  "placements": 220
+                }
+              ],
+              "frozen_minus_two_path_daughters_lower": 0.1083309887,
+              "separated_stars_on_same_graph": {
+                "lower_owners": [
+                  1557804352,
+                  1557806478
+                ],
+                "colour_owners": [
+                  1557804355,
+                  1557804864,
+                  1557806464,
+                  1557806466,
+                  1557806473,
+                  1557806479
+                ],
+                "work": "1/3",
+                "closest_separation_lower_bound_hops": 2
+              },
+              "frozen_minus_separated_stars_lower": 0.3029643354
+            }
+          }
+        }
+      }
+    },
+    "target with reference 1557806862": {
+      "path": [
+        1557806850,
+        1557806145,
+        1557806147,
+        1557806144,
+        1557804672,
+        1557804864,
+        1557804352,
+        1557806464,
+        1557806848,
+        1557806851,
+        1557806849,
+        1557806466
+      ],
+      "reference": 1557806862,
+      "apertures": {
+        "2": {
+          "geometry": {
+            "owners": 38,
+            "seams": 46,
+            "exits": 17,
+            "closed_cycle_for_unit_kick": [
+              1557806860,
+              1557806849,
+              1557806851,
+              1557806850,
+              1557806862,
+              1557806863
+            ],
+            "circulation_of_unit_cycle_kick": 6
+          },
+          "readings": {
+            "neutral": {
+              "adjacent_negative_probability": "54328860352576401386832170/605113247892624932765494167",
+              "independent_local_lower_work": "632277678068913133458910252/1815339743677874798296482501",
+              "frozen_ray_sha256": "880307a1bc19dd2023303db8003bf44503fc7a3f9f6fa5d21c3f073344f3bc2a",
+              "lower": "2994882080772818262039235546786954303951/5446019231033624394889447503000000000000",
+              "upper": "13669384327995091211525893861288284949283/21784076924134497579557790012000000000000",
+              "work_interval": [
+                0.5499213194,
+                0.6274943104
+              ],
+              "independent_daughter_trial_uppers_on_path": [
+                {
+                  "colour_slots": [
+                    2,
+                    4,
+                    8
+                  ],
+                  "lower_slot": 3,
+                  "trial_upper": "375000000019/2250000000000",
+                  "placements": 1980
+                },
+                {
+                  "colour_slots": [
+                    2,
+                    4,
+                    8
+                  ],
+                  "lower_slot": 3,
+                  "trial_upper": "375000000019/2250000000000",
+                  "placements": 1980
+                }
+              ],
+              "frozen_minus_two_path_daughters_lower": 0.216587986,
+              "separated_stars_on_same_graph": {
+                "lower_owners": [
+                  1557806145,
+                  1557804867
+                ],
+                "colour_owners": [
+                  1557804864,
+                  1557804865,
+                  1557804866,
+                  1557806147,
+                  1557806156,
+                  1557806850
+                ],
+                "work": "1/3",
+                "closest_separation_lower_bound_hops": 2
+              },
+              "frozen_minus_separated_stars_lower": 0.216587986
+            },
+            "charged": {
+              "adjacent_negative_probability": "63736704763430556686351633/1273265720774488933998807117",
+              "independent_local_lower_work": "2610268146312408424683965867/7639594324646933603992842702",
+              "frozen_ray_sha256": "5b0a7985caa80b302db7da04e5b99834f17fa676ea93c4f7a898857ffd7c776b",
+              "lower": "7463589042530861091485786721834182667907/11459391486970400405989264053000000000000",
+              "upper": "10297030381898732670643338355442631432263/11459391486970400405989264053000000000000",
+              "work_interval": [
+                0.6513076241,
+                0.8985669434
+              ],
+              "independent_daughter_trial_uppers_on_path": [
+                {
+                  "colour_slots": [
+                    2,
+                    4,
+                    8
+                  ],
+                  "lower_slot": 3,
+                  "trial_upper": "375000000019/2250000000000",
+                  "placements": 1980
+                },
+                {
+                  "colour_slots": [
+                    0,
+                    1,
+                    10
+                  ],
+                  "lower_slot": 12,
+                  "trial_upper": "378281239061/900000000000",
+                  "placements": 220
+                }
+              ],
+              "frozen_minus_two_path_daughters_lower": 0.0643284695,
+              "separated_stars_on_same_graph": {
+                "lower_owners": [
+                  1557804352,
+                  1557806862
+                ],
+                "colour_owners": [
+                  1557804355,
+                  1557804864,
+                  1557806464,
+                  1557806850,
+                  1557806857,
+                  1557806863
+                ],
+                "work": "1/3",
+                "closest_separation_lower_bound_hops": 2
+              },
+              "frozen_minus_separated_stars_lower": 0.3179742907
+            }
+          }
+        },
+        "5": {
+          "geometry": {
+            "owners": 93,
+            "seams": 113,
+            "exits": 32,
+            "closed_cycle_for_unit_kick": [
+              1557806859,
+              1557806857,
+              1557806862,
+              1557806863,
+              1557806861,
+              1557806858
+            ],
+            "circulation_of_unit_cycle_kick": 6
+          },
+          "readings": {
+            "neutral": {
+              "adjacent_negative_probability": "54328860352576401386832170/605113247892624932765494167",
+              "independent_local_lower_work": "632277678068913133458910252/1815339743677874798296482501",
+              "frozen_ray_sha256": "880307a1bc19dd2023303db8003bf44503fc7a3f9f6fa5d21c3f073344f3bc2a",
+              "lower": "2494477007968605174680330126671588319771/4356815384826899515911558002400000000000",
+              "upper": "6662436911257716122705901006165555705539/10892038462067248789778895006000000000000",
+              "work_interval": [
+                0.572545951,
+                0.6116795249
+              ],
+              "independent_daughter_trial_uppers_on_path": [
+                {
+                  "colour_slots": [
+                    0,
+                    8,
+                    10
+                  ],
+                  "lower_slot": 9,
+                  "trial_upper": "750000000067/4500000000000",
+                  "placements": 1980
+                },
+                {
+                  "colour_slots": [
+                    0,
+                    8,
+                    10
+                  ],
+                  "lower_slot": 9,
+                  "trial_upper": "750000000067/4500000000000",
+                  "placements": 1980
+                }
+              ],
+              "frozen_minus_two_path_daughters_lower": 0.2392126177,
+              "separated_stars_on_same_graph": {
+                "lower_owners": [
+                  1557804352,
+                  1557804870
+                ],
+                "colour_owners": [
+                  1557804355,
+                  1557804681,
+                  1557804864,
+                  1557804871,
+                  1557804876,
+                  1557806464
+                ],
+                "work": "1/3",
+                "closest_separation_lower_bound_hops": 2
+              },
+              "frozen_minus_separated_stars_lower": 0.2392126177
+            },
+            "charged": {
+              "adjacent_negative_probability": "63736704763430556686351633/1273265720774488933998807117",
+              "independent_local_lower_work": "2610268146312408424683965867/7639594324646933603992842702",
+              "frozen_ray_sha256": "5b0a7985caa80b302db7da04e5b99834f17fa676ea93c4f7a898857ffd7c776b",
+              "lower": "2718066701647210208289983119307339747563/3819797162323466801996421351000000000000",
+              "upper": "1106868124333408202280209289924106757471/1273265720774488933998807117000000000000",
+              "work_interval": [
+                0.7115735695,
+                0.8693143201
+              ],
+              "independent_daughter_trial_uppers_on_path": [
+                {
+                  "colour_slots": [
+                    0,
+                    8,
+                    10
+                  ],
+                  "lower_slot": 9,
+                  "trial_upper": "750000000067/4500000000000",
+                  "placements": 1980
+                },
+                {
+                  "colour_slots": [
+                    0,
+                    1,
+                    10
+                  ],
+                  "lower_slot": 12,
+                  "trial_upper": "1847378467661/4500000000000",
+                  "placements": 220
+                }
+              ],
+              "frozen_minus_two_path_daughters_lower": 0.1343783545,
+              "separated_stars_on_same_graph": {
+                "lower_owners": [
+                  1557804352,
+                  1557806862
+                ],
+                "colour_owners": [
+                  1557804355,
+                  1557804864,
+                  1557806464,
+                  1557806850,
+                  1557806857,
+                  1557806863
+                ],
+                "work": "1/3",
+                "closest_separation_lower_bound_hops": 2
+              },
+              "frozen_minus_separated_stars_lower": 0.3782402362
+            }
+          }
+        }
+      }
+    },
+    "reference with reference 1557806148": {
+      "path": [
+        1557806862,
+        1557806863,
+        1557806861,
+        1557806853,
+        1557806898,
+        1557806910,
+        1557806905,
+        1557806858,
+        1557806859,
+        1557806857,
+        1557806150,
+        1557806151
+      ],
+      "reference": 1557806148,
+      "apertures": {
+        "2": {
+          "geometry": {
+            "owners": 35,
+            "seams": 40,
+            "exits": 15,
+            "closed_cycle_for_unit_kick": [
+              1557806909,
+              1557806906,
+              1557806907,
+              1557806905,
+              1557806910,
+              1557806911
+            ],
+            "circulation_of_unit_cycle_kick": 6
+          },
+          "readings": {
+            "neutral": {
+              "adjacent_negative_probability": "44616601740975638187960227/806817663856833243687325556",
+              "independent_local_lower_work": "552750643151547375187537113/1613635327713666487374651112",
+              "frozen_ray_sha256": "880307a1bc19dd2023303db8003bf44503fc7a3f9f6fa5d21c3f073344f3bc2a",
+              "lower": "24921965354998985176708809321931114164827/43568153848268995159115580024000000000000",
+              "upper": "7482098499735460380633045144044106914899/10892038462067248789778895006000000000000",
+              "work_interval": [
+                0.5720225246,
+                0.686932802
+              ],
+              "independent_daughter_trial_uppers_on_path": [
+                {
+                  "colour_slots": [
+                    1,
+                    3,
+                    7
+                  ],
+                  "lower_slot": 2,
+                  "trial_upper": "60000000001/360000000000",
+                  "placements": 1980
+                },
+                {
+                  "colour_slots": [
+                    1,
+                    3,
+                    7
+                  ],
+                  "lower_slot": 2,
+                  "trial_upper": "60000000001/360000000000",
+                  "placements": 1980
+                }
+              ],
+              "frozen_minus_two_path_daughters_lower": 0.2386891912,
+              "separated_stars_on_same_graph": {
+                "lower_owners": [
+                  1557806151,
+                  1557806911
+                ],
+                "colour_owners": [
+                  1557806148,
+                  1557806149,
+                  1557806150,
+                  1557806908,
+                  1557806909,
+                  1557806910
+                ],
+                "work": "1/3",
+                "closest_separation_lower_bound_hops": 2
+              },
+              "frozen_minus_separated_stars_lower": 0.2386891912
+            },
+            "charged": {
+              "adjacent_negative_probability": "46766464178379203/1273265720774488933998807117",
+              "independent_local_lower_work": "2546531441595744332175993437/7639594324646933603992842702",
+              "frozen_ray_sha256": "5b0a7985caa80b302db7da04e5b99834f17fa676ea93c4f7a898857ffd7c776b",
+              "lower": "7105303777186377875088395305462098009959/11459391486970400405989264053000000000000",
+              "upper": "1829224673915957514758239297155124983161/2291878297394080081197852810600000000000",
+              "work_interval": [
+                0.6200419791,
+                0.7981334244
+              ],
+              "independent_daughter_trial_uppers_on_path": [
+                {
+                  "colour_slots": [
+                    1,
+                    3,
+                    7
+                  ],
+                  "lower_slot": 2,
+                  "trial_upper": "60000000001/360000000000",
+                  "placements": 1980
+                },
+                {
+                  "colour_slots": [
+                    8,
+                    10,
+                    11
+                  ],
+                  "lower_slot": 12,
+                  "trial_upper": "1138045634921/3000000000000",
+                  "placements": 220
+                }
+              ],
+              "frozen_minus_two_path_daughters_lower": 0.0740267675,
+              "separated_stars_on_same_graph": {
+                "lower_owners": [
+                  1557806853,
+                  1557806148
+                ],
+                "colour_owners": [
+                  1557806151,
+                  1557806192,
+                  1557806855,
+                  1557806856,
+                  1557806861,
+                  1557806898
+                ],
+                "work": "1/3",
+                "closest_separation_lower_bound_hops": 2
+              },
+              "frozen_minus_separated_stars_lower": 0.2867086458
+            }
+          }
+        },
+        "5": {
+          "geometry": {
+            "owners": 89,
+            "seams": 104,
+            "exits": 30,
+            "closed_cycle_for_unit_kick": [
+              1557806909,
+              1557806906,
+              1557806907,
+              1557806905,
+              1557806910,
+              1557806911
+            ],
+            "circulation_of_unit_cycle_kick": 6
+          },
+          "readings": {
+            "neutral": {
+              "adjacent_negative_probability": "44616601740975638187960227/806817663856833243687325556",
+              "independent_local_lower_work": "552750643151547375187537113/1613635327713666487374651112",
+              "frozen_ray_sha256": "880307a1bc19dd2023303db8003bf44503fc7a3f9f6fa5d21c3f073344f3bc2a",
+              "lower": "866271417649210073678965857092659449379/1452271794942299838637186000800000000000",
+              "upper": "1585411757208672297932572667331294379571/2420452991570499731061976668000000000000",
+              "work_interval": [
+                0.5964940039,
+                0.6550062169
+              ],
+              "independent_daughter_trial_uppers_on_path": [
+                {
+                  "colour_slots": [
+                    0,
+                    8,
+                    10
+                  ],
+                  "lower_slot": 9,
+                  "trial_upper": "150000000007/900000000000",
+                  "placements": 1980
+                },
+                {
+                  "colour_slots": [
+                    0,
+                    8,
+                    10
+                  ],
+                  "lower_slot": 9,
+                  "trial_upper": "150000000007/900000000000",
+                  "placements": 1980
+                }
+              ],
+              "frozen_minus_two_path_daughters_lower": 0.2631606705,
+              "separated_stars_on_same_graph": {
+                "lower_owners": [
+                  1557806151,
+                  1557806903
+                ],
+                "colour_owners": [
+                  1557806148,
+                  1557806149,
+                  1557806150,
+                  1557806900,
+                  1557806901,
+                  1557806902
+                ],
+                "work": "1/3",
+                "closest_separation_lower_bound_hops": 2
+              },
+              "frozen_minus_separated_stars_lower": 0.2631606705
+            },
+            "charged": {
+              "adjacent_negative_probability": "46766464178379203/1273265720774488933998807117",
+              "independent_local_lower_work": "2546531441595744332175993437/7639594324646933603992842702",
+              "frozen_ray_sha256": "5b0a7985caa80b302db7da04e5b99834f17fa676ea93c4f7a898857ffd7c776b",
+              "lower": "15080945190876383384096291907764928131617/22918782973940800811978528106000000000000",
+              "upper": "8359488936663470853992457825127102803511/11459391486970400405989264053000000000000",
+              "work_interval": [
+                0.6580168418,
+                0.7294880314
+              ],
+              "independent_daughter_trial_uppers_on_path": [
+                {
+                  "colour_slots": [
+                    0,
+                    8,
+                    10
+                  ],
+                  "lower_slot": 9,
+                  "trial_upper": "150000000007/900000000000",
+                  "placements": 1980
+                },
+                {
+                  "colour_slots": [
+                    8,
+                    10,
+                    11
+                  ],
+                  "lower_slot": 12,
+                  "trial_upper": "3090220458007/9000000000000",
+                  "placements": 220
+                }
+              ],
+              "frozen_minus_two_path_daughters_lower": 0.1479923465,
+              "separated_stars_on_same_graph": {
+                "lower_owners": [
+                  1557806853,
+                  1557806148
+                ],
+                "colour_owners": [
+                  1557806151,
+                  1557806192,
+                  1557806855,
+                  1557806856,
+                  1557806861,
+                  1557806898
+                ],
+                "work": "1/3",
+                "closest_separation_lower_bound_hops": 2
+              },
+              "frozen_minus_separated_stars_lower": 0.3246835085
+            }
+          }
+        }
+      }
+    },
+    "reference with reference 1557806850": {
+      "path": [
+        1557806862,
+        1557806863,
+        1557806861,
+        1557806853,
+        1557806898,
+        1557806910,
+        1557806905,
+        1557806858,
+        1557806859,
+        1557806857,
+        1557806150,
+        1557806151
+      ],
+      "reference": 1557806850,
+      "apertures": {
+        "2": {
+          "geometry": {
+            "owners": 37,
+            "seams": 42,
+            "exits": 16,
+            "closed_cycle_for_unit_kick": [
+              1557806909,
+              1557806906,
+              1557806907,
+              1557806905,
+              1557806910,
+              1557806911
+            ],
+            "circulation_of_unit_cycle_kick": 6
+          },
+          "readings": {
+            "neutral": {
+              "adjacent_negative_probability": "44616601740975638187960227/806817663856833243687325556",
+              "independent_local_lower_work": "552750643151547375187537113/1613635327713666487374651112",
+              "frozen_ray_sha256": "880307a1bc19dd2023303db8003bf44503fc7a3f9f6fa5d21c3f073344f3bc2a",
+              "lower": "997820442255552553943922511514836128197/1742726153930759806364623200960000000000",
+              "upper": "374104924985044436461861462390182792889/544601923103362439488944750300000000000",
+              "work_interval": [
+                0.5725629583,
+                0.686932802
+              ],
+              "independent_daughter_trial_uppers_on_path": [
+                {
+                  "colour_slots": [
+                    1,
+                    3,
+                    7
+                  ],
+                  "lower_slot": 2,
+                  "trial_upper": "166666666667/1000000000000",
+                  "placements": 1980
+                },
+                {
+                  "colour_slots": [
+                    1,
+                    3,
+                    7
+                  ],
+                  "lower_slot": 2,
+                  "trial_upper": "166666666667/1000000000000",
+                  "placements": 1980
+                }
+              ],
+              "frozen_minus_two_path_daughters_lower": 0.239229625,
+              "separated_stars_on_same_graph": {
+                "lower_owners": [
+                  1557806151,
+                  1557806911
+                ],
+                "colour_owners": [
+                  1557806148,
+                  1557806149,
+                  1557806150,
+                  1557806908,
+                  1557806909,
+                  1557806910
+                ],
+                "work": "1/3",
+                "closest_separation_lower_bound_hops": 2
+              },
+              "frozen_minus_separated_stars_lower": 0.239229625
+            },
+            "charged": {
+              "adjacent_negative_probability": "63736704763430556686351633/1273265720774488933998807117",
+              "independent_local_lower_work": "2610268146312408424683965867/7639594324646933603992842702",
+              "frozen_ray_sha256": "5b0a7985caa80b302db7da04e5b99834f17fa676ea93c4f7a898857ffd7c776b",
+              "lower": "5585145286905553266379585946156840035093/7639594324646933603992842702000000000000",
+              "upper": "3514178056346232077619076221428143954151/2864847871742600101497316013250000000000",
+              "work_interval": [
+                0.7310787785,
+                1.2266543334
+              ],
+              "independent_daughter_trial_uppers_on_path": [
+                {
+                  "colour_slots": [
+                    1,
+                    3,
+                    7
+                  ],
+                  "lower_slot": 2,
+                  "trial_upper": "166666666667/1000000000000",
+                  "placements": 1980
+                },
+                {
+                  "colour_slots": [
+                    0,
+                    1,
+                    9
+                  ],
+                  "lower_slot": 12,
+                  "trial_upper": "4126190476199/9000000000000",
+                  "placements": 220
+                }
+              ],
+              "frozen_minus_two_path_daughters_lower": 0.1059465033,
+              "separated_stars_on_same_graph": {
+                "lower_owners": [
+                  1557806151,
+                  1557806850
+                ],
+                "colour_owners": [
+                  1557806145,
+                  1557806148,
+                  1557806149,
+                  1557806150,
+                  1557806851,
+                  1557806862
+                ],
+                "work": "1/3",
+                "closest_separation_lower_bound_hops": 2
+              },
+              "frozen_minus_separated_stars_lower": 0.3977454451
+            }
+          }
+        },
+        "5": {
+          "geometry": {
+            "owners": 92,
+            "seams": 109,
+            "exits": 29,
+            "closed_cycle_for_unit_kick": [
+              1557806909,
+              1557806906,
+              1557806907,
+              1557806905,
+              1557806910,
+              1557806911
+            ],
+            "circulation_of_unit_cycle_kick": 6
+          },
+          "readings": {
+            "neutral": {
+              "adjacent_negative_probability": "44616601740975638187960227/806817663856833243687325556",
+              "independent_local_lower_work": "552750643151547375187537113/1613635327713666487374651112",
+              "frozen_ray_sha256": "880307a1bc19dd2023303db8003bf44503fc7a3f9f6fa5d21c3f073344f3bc2a",
+              "lower": "13000292492742498156041432786025211196689/21784076924134497579557790012000000000000",
+              "upper": "30746119997137182226961221115473375517/46948441646841589611115926750000000000",
+              "work_interval": [
+                0.5967795899,
+                0.6548911725
+              ],
+              "independent_daughter_trial_uppers_on_path": [
+                {
+                  "colour_slots": [
+                    2,
+                    6,
+                    8
+                  ],
+                  "lower_slot": 7,
+                  "trial_upper": "83333333339/500000000000",
+                  "placements": 1980
+                },
+                {
+                  "colour_slots": [
+                    2,
+                    6,
+                    8
+                  ],
+                  "lower_slot": 7,
+                  "trial_upper": "83333333339/500000000000",
+                  "placements": 1980
+                }
+              ],
+              "frozen_minus_two_path_daughters_lower": 0.2634462565,
+              "separated_stars_on_same_graph": {
+                "lower_owners": [
+                  1557806151,
+                  1557806903
+                ],
+                "colour_owners": [
+                  1557806148,
+                  1557806149,
+                  1557806150,
+                  1557806900,
+                  1557806901,
+                  1557806902
+                ],
+                "work": "1/3",
+                "closest_separation_lower_bound_hops": 2
+              },
+              "frozen_minus_separated_stars_lower": 0.2634462565
+            },
+            "charged": {
+              "adjacent_negative_probability": "63736704763430556686351633/1273265720774488933998807117",
+              "independent_local_lower_work": "2610268146312408424683965867/7639594324646933603992842702",
+              "frozen_ray_sha256": "5b0a7985caa80b302db7da04e5b99834f17fa676ea93c4f7a898857ffd7c776b",
+              "lower": "4735439814457592578482640635890839387033/5729695743485200202994632026500000000000",
+              "upper": "5958823390770959515634321690331829571741/5729695743485200202994632026500000000000",
+              "work_interval": [
+                0.8264731718,
+                1.0399894964
+              ],
+              "independent_daughter_trial_uppers_on_path": [
+                {
+                  "colour_slots": [
+                    2,
+                    6,
+                    8
+                  ],
+                  "lower_slot": 7,
+                  "trial_upper": "83333333339/500000000000",
+                  "placements": 1980
+                },
+                {
+                  "colour_slots": [
+                    0,
+                    1,
+                    9
+                  ],
+                  "lower_slot": 12,
+                  "trial_upper": "1803093084787/4500000000000",
+                  "placements": 220
+                }
+              ],
+              "frozen_minus_two_path_daughters_lower": 0.2591191529,
+              "separated_stars_on_same_graph": {
+                "lower_owners": [
+                  1557806151,
+                  1557806850
+                ],
+                "colour_owners": [
+                  1557806145,
+                  1557806148,
+                  1557806149,
+                  1557806150,
+                  1557806851,
+                  1557806862
+                ],
+                "work": "1/3",
+                "closest_separation_lower_bound_hops": 2
+              },
+              "frozen_minus_separated_stars_lower": 0.4931398384
+            }
+          }
+        }
+      }
+    }
+  }
+}

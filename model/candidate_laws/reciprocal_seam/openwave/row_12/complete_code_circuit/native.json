@@ -1,0 +1,176 @@
+{
+  "wasm_sha256": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916",
+  "reader_sha256": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+  "circuits": [
+    {
+      "first_observer": 1557806850,
+      "checked_word_orientation_marker_combinations": 1200,
+      "directed_gates": 10
+    },
+    {
+      "first_observer": 1557806862,
+      "checked_word_orientation_marker_combinations": 1200,
+      "directed_gates": 10
+    }
+  ],
+  "weak_only_star_observers": [
+    0,
+    16,
+    3,
+    4
+  ],
+  "star_controls": {
+    "2": [
+      {
+        "word": [
+          0,
+          0
+        ],
+        "commutator_residue": 0,
+        "final_flux_thirds": [
+          0,
+          0
+        ]
+      },
+      {
+        "word": [
+          0,
+          5
+        ],
+        "commutator_residue": 1,
+        "final_flux_thirds": [
+          3,
+          -3
+        ]
+      },
+      {
+        "word": [
+          5,
+          0
+        ],
+        "commutator_residue": 1,
+        "final_flux_thirds": [
+          -3,
+          3
+        ]
+      },
+      {
+        "word": [
+          5,
+          5
+        ],
+        "commutator_residue": 0,
+        "final_flux_thirds": [
+          0,
+          0
+        ]
+      }
+    ],
+    "3": [
+      {
+        "word": [
+          0,
+          0,
+          0
+        ],
+        "commutator_residue": 0,
+        "final_flux_thirds": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "word": [
+          0,
+          0,
+          5
+        ],
+        "commutator_residue": 1,
+        "final_flux_thirds": [
+          3,
+          0,
+          -3
+        ]
+      },
+      {
+        "word": [
+          0,
+          5,
+          0
+        ],
+        "commutator_residue": 1,
+        "final_flux_thirds": [
+          0,
+          -3,
+          3
+        ]
+      },
+      {
+        "word": [
+          0,
+          5,
+          5
+        ],
+        "commutator_residue": 2,
+        "final_flux_thirds": [
+          3,
+          -3,
+          0
+        ]
+      },
+      {
+        "word": [
+          5,
+          0,
+          0
+        ],
+        "commutator_residue": 1,
+        "final_flux_thirds": [
+          -3,
+          3,
+          0
+        ]
+      },
+      {
+        "word": [
+          5,
+          0,
+          5
+        ],
+        "commutator_residue": 2,
+        "final_flux_thirds": [
+          0,
+          3,
+          -3
+        ]
+      },
+      {
+        "word": [
+          5,
+          5,
+          0
+        ],
+        "commutator_residue": 2,
+        "final_flux_thirds": [
+          -3,
+          0,
+          3
+        ]
+      },
+      {
+        "word": [
+          5,
+          5,
+          5
+        ],
+        "commutator_residue": 0,
+        "final_flux_thirds": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  }
+}

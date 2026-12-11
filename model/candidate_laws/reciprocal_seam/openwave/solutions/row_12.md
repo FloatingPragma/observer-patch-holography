@@ -1,5 +1,7 @@
 # Row 12 · Quarks: fractional charge
 
+A charge-blind five-stock source left zero circulation on two Level 202 circuits. The signed reading is 1 − 3q in weak units and varies with the electric colour coupling q, even when all material records return. A phase of one third produced with whole weak stocks gives integer charges on complete cuts. [Experiment and controls](../row_12/complete_code_circuit/README.md)
+
 Across four complete spheres, 581 of 1,197 booked transfers were fractional. Coupling colour to zero or one whole weak unit removed all 581 fractions while preserving the primary electrodes, enrollment and inverse checks. All 147 native operation inputs leave the colour coefficient free under additive conservation. [Experiment and finite inference](../row_12/closed_components/README.md)
 
 **OW-12 measures fractional charge.** In a Level 202 archive window, 37 of 67 vacant receivers read +e/3 from an incoming single. A separate set of 531 exchanges occupied only the seven signed steps predicted from that calibration, including 126 transfers of magnitude 4e/3. The analysis used facing electrodes and a weak reference. The registered law supplies the colour normalization. Local grade **Partial**, expected mark 🚧. [Vacant receivers and the charge unit](../row_12/vacant_receiver/README.md) · [Colour-neutral test on the named rim](../row_12/rim_singlet/README.md)

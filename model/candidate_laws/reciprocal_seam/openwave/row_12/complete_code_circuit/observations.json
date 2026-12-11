@@ -1,0 +1,277 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "level1_manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "protocol_sha256": "bd432f4e6d2ebe93228e26f3ce55906ba08d63fda61a2152666b0ebdce6d5e91",
+  "rings": [
+    [
+      1557806850,
+      1557806145,
+      1557806147,
+      1557806144,
+      1557804672,
+      1557804864,
+      1557804352,
+      1557806464,
+      1557806848,
+      1557806851
+    ],
+    [
+      1557806862,
+      1557806863,
+      1557806861,
+      1557806853,
+      1557806898,
+      1557806910,
+      1557806905,
+      1557806858,
+      1557806859,
+      1557806857
+    ]
+  ],
+  "booked_swaps_per_turn": 90,
+  "signed_determinant_words": 120,
+  "registered_word_turns": {
+    "0": 120
+  },
+  "sharp_source_controls": [
+    {
+      "preparation": "lower weak only",
+      "closed_turn_raw_thirds": 3,
+      "matched_pointer_bright_sharp": "1/2",
+      "visibility_seven_equal_adjacent_cycle_words": "4/7"
+    },
+    {
+      "preparation": "one colour",
+      "closed_turn_raw_thirds": -1,
+      "matched_pointer_bright_sharp": "1/2",
+      "visibility_seven_equal_adjacent_cycle_words": "6/7"
+    },
+    {
+      "preparation": "all five",
+      "closed_turn_raw_thirds": 0,
+      "matched_pointer_bright_sharp": "1",
+      "visibility_seven_equal_adjacent_cycle_words": "1"
+    },
+    {
+      "preparation": "missing lower",
+      "closed_turn_raw_thirds": -3,
+      "matched_pointer_bright_sharp": "1/2",
+      "visibility_seven_equal_adjacent_cycle_words": "4/7"
+    },
+    {
+      "preparation": "missing colour",
+      "closed_turn_raw_thirds": 1,
+      "matched_pointer_bright_sharp": "1/2",
+      "visibility_seven_equal_adjacent_cycle_words": "6/7"
+    },
+    {
+      "preparation": "duplicate colour",
+      "closed_turn_raw_thirds": -4,
+      "matched_pointer_bright_sharp": "1/2",
+      "visibility_seven_equal_adjacent_cycle_words": "3/7"
+    },
+    {
+      "preparation": "incoherent permutation mixture",
+      "closed_turn_raw_thirds": 0,
+      "matched_pointer_bright_sharp": "1",
+      "visibility_seven_equal_adjacent_cycle_words": "1"
+    }
+  ],
+  "changed_colour_couplings": {
+    "0": {
+      "facing_turn_in_weak_units": "1",
+      "ideal_sharp_fringe_visibility": 0
+    },
+    "1/6": {
+      "facing_turn_in_weak_units": "1/2",
+      "ideal_sharp_fringe_visibility": 0
+    },
+    "1/3": {
+      "facing_turn_in_weak_units": "0",
+      "ideal_sharp_fringe_visibility": 1
+    },
+    "2/3": {
+      "facing_turn_in_weak_units": "-1",
+      "ideal_sharp_fringe_visibility": 0
+    },
+    "1": {
+      "facing_turn_in_weak_units": "-2",
+      "ideal_sharp_fringe_visibility": 0
+    }
+  },
+  "weak_only": {
+    "star": [
+      0,
+      16,
+      3,
+      4
+    ],
+    "arms": {
+      "2": [
+        {
+          "positions": [
+            0,
+            0
+          ],
+          "commutator_turn": "0",
+          "local_charges_in_weak_units": [
+            0,
+            0
+          ],
+          "full_electric_turn_phase": 1
+        },
+        {
+          "positions": [
+            0,
+            1
+          ],
+          "commutator_turn": "1/2",
+          "local_charges_in_weak_units": [
+            0,
+            -1
+          ],
+          "full_electric_turn_phase": 1
+        },
+        {
+          "positions": [
+            1,
+            0
+          ],
+          "commutator_turn": "1/2",
+          "local_charges_in_weak_units": [
+            -1,
+            0
+          ],
+          "full_electric_turn_phase": 1
+        },
+        {
+          "positions": [
+            1,
+            1
+          ],
+          "commutator_turn": "0",
+          "local_charges_in_weak_units": [
+            -1,
+            -1
+          ],
+          "full_electric_turn_phase": 1
+        }
+      ],
+      "3": [
+        {
+          "positions": [
+            0,
+            0,
+            0
+          ],
+          "commutator_turn": "0",
+          "local_charges_in_weak_units": [
+            0,
+            0,
+            0
+          ],
+          "full_electric_turn_phase": 1
+        },
+        {
+          "positions": [
+            0,
+            0,
+            1
+          ],
+          "commutator_turn": "1/3",
+          "local_charges_in_weak_units": [
+            0,
+            0,
+            -1
+          ],
+          "full_electric_turn_phase": 1
+        },
+        {
+          "positions": [
+            0,
+            1,
+            0
+          ],
+          "commutator_turn": "1/3",
+          "local_charges_in_weak_units": [
+            0,
+            -1,
+            0
+          ],
+          "full_electric_turn_phase": 1
+        },
+        {
+          "positions": [
+            0,
+            1,
+            1
+          ],
+          "commutator_turn": "2/3",
+          "local_charges_in_weak_units": [
+            0,
+            -1,
+            -1
+          ],
+          "full_electric_turn_phase": 1
+        },
+        {
+          "positions": [
+            1,
+            0,
+            0
+          ],
+          "commutator_turn": "1/3",
+          "local_charges_in_weak_units": [
+            -1,
+            0,
+            0
+          ],
+          "full_electric_turn_phase": 1
+        },
+        {
+          "positions": [
+            1,
+            0,
+            1
+          ],
+          "commutator_turn": "2/3",
+          "local_charges_in_weak_units": [
+            -1,
+            0,
+            -1
+          ],
+          "full_electric_turn_phase": 1
+        },
+        {
+          "positions": [
+            1,
+            1,
+            0
+          ],
+          "commutator_turn": "2/3",
+          "local_charges_in_weak_units": [
+            -1,
+            -1,
+            0
+          ],
+          "full_electric_turn_phase": 1
+        },
+        {
+          "positions": [
+            1,
+            1,
+            1
+          ],
+          "commutator_turn": "0",
+          "local_charges_in_weak_units": [
+            -1,
+            -1,
+            -1
+          ],
+          "full_electric_turn_phase": 1
+        }
+      ]
+    }
+  }
+}

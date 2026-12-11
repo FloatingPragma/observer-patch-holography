@@ -1,5 +1,7 @@
 # Row 12 full-credit audit
 
+A charge-blind five-stock source left zero circulation on two Level 202 circuits. The signed reading is 1 − 3q in weak units and varies with the electric colour coupling q, even when all material records return. A phase of one third produced with whole weak stocks gives integer charges on complete cuts. [Complete-source circuit and weak-only alternative](complete_code_circuit/README.md)
+
 Across four complete spheres, 581 of 1,197 booked transfers were fractional. Coupling colour to zero or one whole weak unit removed all 581 fractions while preserving the primary electrodes, enrollment and inverse checks. All 147 native operation inputs leave the colour coefficient free under additive conservation. [Complete-sphere and native-column controls](closed_components/README.md)
 
 **Reading under the December 9 ruling.** OpenWave scores the fractional charge measured by observers. The localized-string comparisons below test a proposed mechanism. The remaining grading issue is the origin of the one-third strength. The vacant-receiver acquisition isolates it from the weak and whole-charge calibrations. [Maintainer ruling](https://github.com/openwave-labs/openwave/issues/783#issuecomment-7554634690) · [Held exchanges and normalization](vacant_receiver/README.md)

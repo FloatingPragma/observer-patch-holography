@@ -1,0 +1,1121 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "protocol_sha256": "0f2513f48d2a296d232604fe1c2d60deb1d51b4a59c53cf98d44ce0c9e9bb621",
+  "owners": 80,
+  "enrolled_seams": 105,
+  "leaves": [
+    12,
+    19,
+    45
+  ],
+  "connected_support_counts": {
+    "1": 80,
+    "2": 105,
+    "3": 183,
+    "4": 368,
+    "5": 783,
+    "6": 1699,
+    "7": 3766,
+    "8": 8456
+  },
+  "weak_unit_raw": 3,
+  "energy_unit": "squared electric weak units divided by two",
+  "rounding_denominator": 100000000,
+  "independent_neutral_daughter": {
+    "placements_compared": 6326320,
+    "work": "1/6",
+    "decimal": 0.1666666667,
+    "colour": [
+      0,
+      7,
+      8
+    ],
+    "lower_including_reference": [
+      4
+    ]
+  },
+  "independent_charged_daughter_by_reference": {
+    "12": {
+      "placements_compared": 79079,
+      "work": "190173443960922364603/247438371277461821058",
+      "decimal": 0.7685689288,
+      "colour": [
+        0,
+        3,
+        16
+      ],
+      "lower_including_reference": [
+        12
+      ]
+    },
+    "19": {
+      "placements_compared": 79079,
+      "work": "11/18",
+      "decimal": 0.6111111111,
+      "colour": [
+        14,
+        17,
+        29
+      ],
+      "lower_including_reference": [
+        19
+      ]
+    },
+    "45": {
+      "placements_compared": 79079,
+      "work": "11/18",
+      "decimal": 0.6111111111,
+      "colour": [
+        26,
+        65,
+        67
+      ],
+      "lower_including_reference": [
+        45
+      ]
+    }
+  },
+  "arms": {
+    "neutral": {
+      "connected": {
+        "placements_compared": 236768,
+        "work": "1/3",
+        "decimal": 0.3333333333,
+        "colour": [
+          0,
+          3,
+          7,
+          8,
+          18,
+          25
+        ],
+        "lower_including_reference": [
+          1,
+          4
+        ]
+      },
+      "independent_copies_minus_connected": "0",
+      "copies_margin_decimal": 0.0,
+      "separated_minus_connected": "0",
+      "same_sphere_margin_decimal": 0.0,
+      "fragment_minimum_by_hops": {
+        "1": {
+          "placements_compared": 205376,
+          "work": "1/3",
+          "decimal": 0.3333333333,
+          "colour": [
+            0,
+            3,
+            7,
+            8,
+            18,
+            25
+          ],
+          "lower_including_reference": [
+            1,
+            4
+          ]
+        },
+        "2": {
+          "placements_compared": 240032,
+          "work": "1/3",
+          "decimal": 0.3333333333,
+          "colour": [
+            0,
+            1,
+            7,
+            8,
+            27,
+            66
+          ],
+          "lower_including_reference": [
+            4,
+            25
+          ]
+        },
+        "3": {
+          "placements_compared": 280576,
+          "work": "1/3",
+          "decimal": 0.3333333333,
+          "colour": [
+            0,
+            7,
+            8,
+            13,
+            35,
+            74
+          ],
+          "lower_including_reference": [
+            4,
+            33
+          ]
+        },
+        "4": {
+          "placements_compared": 284160,
+          "work": "1/3",
+          "decimal": 0.3333333333,
+          "colour": [
+            0,
+            7,
+            8,
+            15,
+            17,
+            32
+          ],
+          "lower_including_reference": [
+            4,
+            14
+          ]
+        },
+        "5": {
+          "placements_compared": 287072,
+          "work": "1/3",
+          "decimal": 0.3333333333,
+          "colour": [
+            0,
+            7,
+            8,
+            14,
+            19,
+            29
+          ],
+          "lower_including_reference": [
+            4,
+            17
+          ]
+        },
+        "6": {
+          "placements_compared": 258912,
+          "work": "1/3",
+          "decimal": 0.3333333333,
+          "colour": [
+            0,
+            7,
+            8,
+            22,
+            41,
+            63
+          ],
+          "lower_including_reference": [
+            4,
+            61
+          ]
+        },
+        "7": {
+          "placements_compared": 201792,
+          "work": "1/3",
+          "decimal": 0.3333333333,
+          "colour": [
+            0,
+            7,
+            8,
+            26,
+            42,
+            63
+          ],
+          "lower_including_reference": [
+            4,
+            60
+          ]
+        },
+        "8": {
+          "placements_compared": 110944,
+          "work": "1/3",
+          "decimal": 0.3333333333,
+          "colour": [
+            0,
+            7,
+            8,
+            40,
+            47,
+            48
+          ],
+          "lower_including_reference": [
+            4,
+            44
+          ]
+        },
+        "9": {
+          "placements_compared": 18112,
+          "work": "1/3",
+          "decimal": 0.3333333333,
+          "colour": [
+            0,
+            7,
+            8,
+            44,
+            51,
+            52
+          ],
+          "lower_including_reference": [
+            4,
+            48
+          ]
+        },
+        "10": {
+          "placements_compared": 64,
+          "work": "58164853765516066166/123719185638730910529",
+          "decimal": 0.4701360865,
+          "colour": [
+            19,
+            22,
+            29,
+            41,
+            58,
+            70
+          ],
+          "lower_including_reference": [
+            17,
+            76
+          ]
+        }
+      },
+      "independent_flow_checks": [
+        {
+          "colour": [
+            0,
+            3,
+            7,
+            8,
+            18,
+            25
+          ],
+          "lower_including_reference": [
+            1,
+            4
+          ],
+          "work": "1/3",
+          "work_decimal": 0.3333333333,
+          "verified_facing_seams": 105,
+          "independent_closed_turns_zero": 26
+        },
+        {
+          "colour": [
+            0,
+            1,
+            7,
+            8,
+            27,
+            66
+          ],
+          "lower_including_reference": [
+            4,
+            25
+          ],
+          "work": "1/3",
+          "work_decimal": 0.3333333333,
+          "verified_facing_seams": 105,
+          "independent_closed_turns_zero": 26
+        }
+      ],
+      "one_stock_displacements": {
+        "any single displacement": {
+          "initial": 7,
+          "destination": 6,
+          "relaxed_work": "45948845464533006176/123719185638730910529",
+          "relaxed_change": "4709116918289369333/123719185638730910529",
+          "relaxed_change_decimal": 0.0380629479
+        },
+        "split material support": {
+          "initial": 7,
+          "destination": 6,
+          "relaxed_work": "45948845464533006176/123719185638730910529",
+          "relaxed_change": "4709116918289369333/123719185638730910529",
+          "relaxed_change_decimal": 0.0380629479
+        },
+        "one booked neighbouring swap": {
+          "initial": 7,
+          "destination": 6,
+          "relaxed_work": "45948845464533006176/123719185638730910529",
+          "relaxed_change": "4709116918289369333/123719185638730910529",
+          "relaxed_change_decimal": 0.0380629479,
+          "facing_flux_before_raw": "0",
+          "facing_flux_after_raw": "-1",
+          "actual_booked_work_change": "1/18",
+          "actual_booked_change_decimal": 0.0555555556
+        }
+      }
+    },
+    "charged with reference 12": {
+      "connected": {
+        "placements_compared": 26208,
+        "work": "115706586253583000723/123719185638730910529",
+        "decimal": 0.9352355955,
+        "colour": [
+          0,
+          1,
+          3,
+          16,
+          27,
+          66
+        ],
+        "lower_including_reference": [
+          12,
+          25
+        ]
+      },
+      "independent_copies_minus_connected": "0",
+      "copies_margin_decimal": 0.0,
+      "separated_minus_connected": "0",
+      "same_sphere_margin_decimal": 0.0,
+      "fragment_minimum_by_hops": {
+        "1": {
+          "placements_compared": 23336,
+          "work": "115706586253583000723/123719185638730910529",
+          "decimal": 0.9352355955,
+          "colour": [
+            0,
+            1,
+            3,
+            16,
+            27,
+            66
+          ],
+          "lower_including_reference": [
+            12,
+            25
+          ]
+        },
+        "2": {
+          "placements_compared": 27656,
+          "work": "115706586253583000723/123719185638730910529",
+          "decimal": 0.9352355955,
+          "colour": [
+            0,
+            1,
+            4,
+            16,
+            27,
+            66
+          ],
+          "lower_including_reference": [
+            12,
+            25
+          ]
+        },
+        "3": {
+          "placements_compared": 33504,
+          "work": "115706586253583000723/123719185638730910529",
+          "decimal": 0.9352355955,
+          "colour": [
+            0,
+            2,
+            3,
+            16,
+            27,
+            62
+          ],
+          "lower_including_reference": [
+            12,
+            24
+          ]
+        },
+        "4": {
+          "placements_compared": 34492,
+          "work": "115706586253583000723/123719185638730910529",
+          "decimal": 0.9352355955,
+          "colour": [
+            0,
+            3,
+            9,
+            16,
+            39,
+            78
+          ],
+          "lower_including_reference": [
+            12,
+            37
+          ]
+        },
+        "5": {
+          "placements_compared": 35624,
+          "work": "115706586253583000723/123719185638730910529",
+          "decimal": 0.9352355955,
+          "colour": [
+            0,
+            3,
+            13,
+            16,
+            35,
+            74
+          ],
+          "lower_including_reference": [
+            12,
+            33
+          ]
+        },
+        "6": {
+          "placements_compared": 33236,
+          "work": "115706586253583000723/123719185638730910529",
+          "decimal": 0.9352355955,
+          "colour": [
+            0,
+            3,
+            14,
+            16,
+            35,
+            70
+          ],
+          "lower_including_reference": [
+            12,
+            32
+          ]
+        },
+        "7": {
+          "placements_compared": 27884,
+          "work": "115706586253583000723/123719185638730910529",
+          "decimal": 0.9352355955,
+          "colour": [
+            0,
+            3,
+            16,
+            34,
+            53,
+            75
+          ],
+          "lower_including_reference": [
+            12,
+            73
+          ]
+        },
+        "8": {
+          "placements_compared": 17796,
+          "work": "115706586253583000723/123719185638730910529",
+          "decimal": 0.9352355955,
+          "colour": [
+            0,
+            3,
+            16,
+            22,
+            41,
+            63
+          ],
+          "lower_including_reference": [
+            12,
+            61
+          ]
+        },
+        "9": {
+          "placements_compared": 5012,
+          "work": "115706586253583000723/123719185638730910529",
+          "decimal": 0.9352355955,
+          "colour": [
+            0,
+            3,
+            16,
+            48,
+            55,
+            56
+          ],
+          "lower_including_reference": [
+            12,
+            52
+          ]
+        },
+        "10": {
+          "placements_compared": 68,
+          "work": "124226962712765130434/123719185638730910529",
+          "decimal": 1.0041042711,
+          "colour": [
+            0,
+            4,
+            16,
+            40,
+            48,
+            56
+          ],
+          "lower_including_reference": [
+            12,
+            52
+          ]
+        }
+      },
+      "independent_flow_checks": [
+        {
+          "colour": [
+            0,
+            1,
+            3,
+            16,
+            27,
+            66
+          ],
+          "lower_including_reference": [
+            12,
+            25
+          ],
+          "work": "115706586253583000723/123719185638730910529",
+          "work_decimal": 0.9352355955,
+          "verified_facing_seams": 105,
+          "independent_closed_turns_zero": 26
+        },
+        {
+          "colour": [
+            0,
+            1,
+            4,
+            16,
+            27,
+            66
+          ],
+          "lower_including_reference": [
+            12,
+            25
+          ],
+          "work": "115706586253583000723/123719185638730910529",
+          "work_decimal": 0.9352355955,
+          "verified_facing_seams": 105,
+          "independent_closed_turns_zero": 26
+        }
+      ],
+      "one_stock_displacements": {
+        "any single displacement": {
+          "initial": 3,
+          "destination": 4,
+          "relaxed_work": "115706586253583000723/123719185638730910529",
+          "relaxed_change": "0",
+          "relaxed_change_decimal": 0.0
+        },
+        "split material support": {
+          "initial": 3,
+          "destination": 4,
+          "relaxed_work": "115706586253583000723/123719185638730910529",
+          "relaxed_change": "0",
+          "relaxed_change_decimal": 0.0
+        },
+        "one booked neighbouring swap": {
+          "initial": 1,
+          "destination": 18,
+          "relaxed_work": "4446978805796870827/4582192060693737427",
+          "relaxed_change": "4361841502932511606/123719185638730910529",
+          "relaxed_change_decimal": 0.035255983,
+          "facing_flux_before_raw": "850987016136791368/13746576182081212281",
+          "facing_flux_after_raw": "-12895589165944420913/13746576182081212281",
+          "actual_booked_work_change": "12044602149807629545/247438371277461821058",
+          "actual_booked_change_decimal": 0.04867718
+        }
+      }
+    },
+    "charged with reference 19": {
+      "connected": {
+        "placements_compared": 25935,
+        "work": "7/9",
+        "decimal": 0.7777777778,
+        "colour": [
+          10,
+          14,
+          15,
+          17,
+          29,
+          33
+        ],
+        "lower_including_reference": [
+          13,
+          19
+        ]
+      },
+      "independent_copies_minus_connected": "0",
+      "copies_margin_decimal": 0.0,
+      "separated_minus_connected": "0",
+      "same_sphere_margin_decimal": 0.0,
+      "fragment_minimum_by_hops": {
+        "1": {
+          "placements_compared": 23100,
+          "work": "7/9",
+          "decimal": 0.7777777778,
+          "colour": [
+            10,
+            14,
+            15,
+            17,
+            29,
+            33
+          ],
+          "lower_including_reference": [
+            13,
+            19
+          ]
+        },
+        "2": {
+          "placements_compared": 27376,
+          "work": "7/9",
+          "decimal": 0.7777777778,
+          "colour": [
+            11,
+            13,
+            14,
+            17,
+            29,
+            36
+          ],
+          "lower_including_reference": [
+            10,
+            19
+          ]
+        },
+        "3": {
+          "placements_compared": 33080,
+          "work": "7/9",
+          "decimal": 0.7777777778,
+          "colour": [
+            1,
+            14,
+            17,
+            27,
+            29,
+            66
+          ],
+          "lower_including_reference": [
+            19,
+            25
+          ]
+        },
+        "4": {
+          "placements_compared": 33940,
+          "work": "7/9",
+          "decimal": 0.7777777778,
+          "colour": [
+            6,
+            11,
+            14,
+            17,
+            29,
+            37
+          ],
+          "lower_including_reference": [
+            9,
+            19
+          ]
+        },
+        "5": {
+          "placements_compared": 34992,
+          "work": "7/9",
+          "decimal": 0.7777777778,
+          "colour": [
+            0,
+            7,
+            8,
+            14,
+            17,
+            29
+          ],
+          "lower_including_reference": [
+            4,
+            19
+          ]
+        },
+        "6": {
+          "placements_compared": 32652,
+          "work": "7/9",
+          "decimal": 0.7777777778,
+          "colour": [
+            4,
+            5,
+            6,
+            14,
+            17,
+            29
+          ],
+          "lower_including_reference": [
+            7,
+            19
+          ]
+        },
+        "7": {
+          "placements_compared": 27516,
+          "work": "7/9",
+          "decimal": 0.7777777778,
+          "colour": [
+            2,
+            7,
+            14,
+            17,
+            21,
+            29
+          ],
+          "lower_including_reference": [
+            5,
+            19
+          ]
+        },
+        "8": {
+          "placements_compared": 17664,
+          "work": "7/9",
+          "decimal": 0.7777777778,
+          "colour": [
+            14,
+            17,
+            22,
+            29,
+            41,
+            63
+          ],
+          "lower_including_reference": [
+            19,
+            61
+          ]
+        },
+        "9": {
+          "placements_compared": 4920,
+          "work": "7/9",
+          "decimal": 0.7777777778,
+          "colour": [
+            14,
+            17,
+            29,
+            41,
+            59,
+            76
+          ],
+          "lower_including_reference": [
+            19,
+            58
+          ]
+        },
+        "10": {
+          "placements_compared": 52,
+          "work": "113151158493840915290/123719185638730910529",
+          "decimal": 0.914580531,
+          "colour": [
+            17,
+            22,
+            29,
+            41,
+            58,
+            70
+          ],
+          "lower_including_reference": [
+            19,
+            76
+          ]
+        }
+      },
+      "independent_flow_checks": [
+        {
+          "colour": [
+            10,
+            14,
+            15,
+            17,
+            29,
+            33
+          ],
+          "lower_including_reference": [
+            13,
+            19
+          ],
+          "work": "7/9",
+          "work_decimal": 0.7777777778,
+          "verified_facing_seams": 105,
+          "independent_closed_turns_zero": 26
+        },
+        {
+          "colour": [
+            11,
+            13,
+            14,
+            17,
+            29,
+            36
+          ],
+          "lower_including_reference": [
+            10,
+            19
+          ],
+          "work": "7/9",
+          "work_decimal": 0.7777777778,
+          "verified_facing_seams": 105,
+          "independent_closed_turns_zero": 26
+        }
+      ],
+      "one_stock_displacements": {
+        "any single displacement": {
+          "initial": 10,
+          "destination": 36,
+          "relaxed_work": "201452747630406606589/247438371277461821058",
+          "relaxed_change": "9000681081269634655/247438371277461821058",
+          "relaxed_change_decimal": 0.0363754459
+        },
+        "split material support": {
+          "initial": 10,
+          "destination": 36,
+          "relaxed_work": "201452747630406606589/247438371277461821058",
+          "relaxed_change": "9000681081269634655/247438371277461821058",
+          "relaxed_change_decimal": 0.0363754459
+        },
+        "one booked neighbouring swap": {
+          "initial": 10,
+          "destination": 36,
+          "relaxed_work": "201452747630406606589/247438371277461821058",
+          "relaxed_change": "9000681081269634655/247438371277461821058",
+          "relaxed_change_decimal": 0.0363754459,
+          "facing_flux_before_raw": "0",
+          "facing_flux_after_raw": "-1",
+          "actual_booked_work_change": "1/18",
+          "actual_booked_change_decimal": 0.0555555556
+        }
+      }
+    },
+    "charged with reference 45": {
+      "connected": {
+        "placements_compared": 25998,
+        "work": "7/9",
+        "decimal": 0.7777777778,
+        "colour": [
+          1,
+          26,
+          27,
+          65,
+          66,
+          67
+        ],
+        "lower_including_reference": [
+          25,
+          45
+        ]
+      },
+      "independent_copies_minus_connected": "0",
+      "copies_margin_decimal": 0.0,
+      "separated_minus_connected": "0",
+      "same_sphere_margin_decimal": 0.0,
+      "fragment_minimum_by_hops": {
+        "1": {
+          "placements_compared": 23156,
+          "work": "7/9",
+          "decimal": 0.7777777778,
+          "colour": [
+            1,
+            26,
+            27,
+            65,
+            66,
+            67
+          ],
+          "lower_including_reference": [
+            25,
+            45
+          ]
+        },
+        "2": {
+          "placements_compared": 27400,
+          "work": "7/9",
+          "decimal": 0.7777777778,
+          "colour": [
+            3,
+            18,
+            25,
+            26,
+            65,
+            67
+          ],
+          "lower_including_reference": [
+            1,
+            45
+          ]
+        },
+        "3": {
+          "placements_compared": 33172,
+          "work": "7/9",
+          "decimal": 0.7777777778,
+          "colour": [
+            2,
+            26,
+            27,
+            62,
+            65,
+            67
+          ],
+          "lower_including_reference": [
+            24,
+            45
+          ]
+        },
+        "4": {
+          "placements_compared": 34072,
+          "work": "7/9",
+          "decimal": 0.7777777778,
+          "colour": [
+            3,
+            4,
+            16,
+            26,
+            65,
+            67
+          ],
+          "lower_including_reference": [
+            0,
+            45
+          ]
+        },
+        "5": {
+          "placements_compared": 35252,
+          "work": "7/9",
+          "decimal": 0.7777777778,
+          "colour": [
+            0,
+            7,
+            8,
+            26,
+            65,
+            67
+          ],
+          "lower_including_reference": [
+            4,
+            45
+          ]
+        },
+        "6": {
+          "placements_compared": 32780,
+          "work": "7/9",
+          "decimal": 0.7777777778,
+          "colour": [
+            4,
+            5,
+            6,
+            26,
+            65,
+            67
+          ],
+          "lower_including_reference": [
+            7,
+            45
+          ]
+        },
+        "7": {
+          "placements_compared": 27428,
+          "work": "7/9",
+          "decimal": 0.7777777778,
+          "colour": [
+            6,
+            23,
+            26,
+            65,
+            67,
+            78
+          ],
+          "lower_including_reference": [
+            20,
+            45
+          ]
+        },
+        "8": {
+          "placements_compared": 17512,
+          "work": "7/9",
+          "decimal": 0.7777777778,
+          "colour": [
+            6,
+            11,
+            26,
+            37,
+            65,
+            67
+          ],
+          "lower_including_reference": [
+            9,
+            45
+          ]
+        },
+        "9": {
+          "placements_compared": 5020,
+          "work": "7/9",
+          "decimal": 0.7777777778,
+          "colour": [
+            10,
+            26,
+            39,
+            65,
+            67,
+            74
+          ],
+          "lower_including_reference": [
+            36,
+            45
+          ]
+        },
+        "10": {
+          "placements_compared": 96,
+          "work": "393078477514308199351/247438371277461821058",
+          "decimal": 1.5885914359,
+          "colour": [
+            15,
+            17,
+            19,
+            41,
+            43,
+            61
+          ],
+          "lower_including_reference": [
+            14,
+            45
+          ]
+        }
+      },
+      "independent_flow_checks": [
+        {
+          "colour": [
+            1,
+            26,
+            27,
+            65,
+            66,
+            67
+          ],
+          "lower_including_reference": [
+            25,
+            45
+          ],
+          "work": "7/9",
+          "work_decimal": 0.7777777778,
+          "verified_facing_seams": 105,
+          "independent_closed_turns_zero": 26
+        },
+        {
+          "colour": [
+            3,
+            18,
+            25,
+            26,
+            65,
+            67
+          ],
+          "lower_including_reference": [
+            1,
+            45
+          ],
+          "work": "7/9",
+          "work_decimal": 0.7777777778,
+          "verified_facing_seams": 105,
+          "independent_closed_turns_zero": 26
+        }
+      ],
+      "one_stock_displacements": {
+        "any single displacement": {
+          "initial": 66,
+          "destination": 28,
+          "relaxed_work": "100984909273917182618/123719185638730910529",
+          "relaxed_change": "4758875999348696651/123719185638730910529",
+          "relaxed_change_decimal": 0.0384651416
+        },
+        "split material support": {
+          "initial": 66,
+          "destination": 28,
+          "relaxed_work": "100984909273917182618/123719185638730910529",
+          "relaxed_change": "4758875999348696651/123719185638730910529",
+          "relaxed_change_decimal": 0.0384651416
+        },
+        "one booked neighbouring swap": {
+          "initial": 66,
+          "destination": 28,
+          "relaxed_work": "100984909273917182618/123719185638730910529",
+          "relaxed_change": "4758875999348696651/123719185638730910529",
+          "relaxed_change_decimal": 0.0384651416,
+          "facing_flux_before_raw": "0",
+          "facing_flux_after_raw": "-1",
+          "actual_booked_work_change": "1/18",
+          "actual_booked_change_decimal": 0.0555555556
+        }
+      }
+    }
+  }
+}

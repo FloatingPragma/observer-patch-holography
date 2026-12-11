@@ -1,0 +1,691 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "measured_charge_colour_source_sha256": "b0a5192906a2dada6defbed3bbe17258632b7418158cff99ed804975135d2836",
+  "port_words_sha256": "5a2c60a59c2ee4142c04240a2e927866aea42b4ca4a4d26ba7269ae73d427fd5",
+  "vertex_bloch_rotation_trace_slow_spatial": 1.618033989,
+  "vertex_bloch_rotation_trace_internal_weak": -0.618033989,
+  "charged_carrier_preparations": [
+    {
+      "board": "l13",
+      "observer": 1002002,
+      "fractional_fillings_by_charge_thirds": {
+        "1": [
+          {
+            "labels": [
+              0
+            ],
+            "weak_count": 0,
+            "registered_full_turn": 1,
+            "charge_preserving_lifts": 120,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 3,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              1
+            ],
+            "weak_count": 0,
+            "registered_full_turn": 1,
+            "charge_preserving_lifts": 120,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 3,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              2
+            ],
+            "weak_count": 0,
+            "registered_full_turn": 1,
+            "charge_preserving_lifts": 120,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 3,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              0,
+              3
+            ],
+            "weak_count": 1,
+            "registered_full_turn": -1,
+            "charge_preserving_lifts": 4,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 6,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              1,
+              3
+            ],
+            "weak_count": 1,
+            "registered_full_turn": -1,
+            "charge_preserving_lifts": 4,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 6,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              2,
+              3
+            ],
+            "weak_count": 1,
+            "registered_full_turn": -1,
+            "charge_preserving_lifts": 4,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 6,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          }
+        ],
+        "2": [
+          {
+            "labels": [
+              0,
+              1
+            ],
+            "weak_count": 0,
+            "registered_full_turn": 1,
+            "charge_preserving_lifts": 120,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 3,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              0,
+              2
+            ],
+            "weak_count": 0,
+            "registered_full_turn": 1,
+            "charge_preserving_lifts": 120,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 3,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              1,
+              2
+            ],
+            "weak_count": 0,
+            "registered_full_turn": 1,
+            "charge_preserving_lifts": 120,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 3,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              0,
+              1,
+              3
+            ],
+            "weak_count": 1,
+            "registered_full_turn": -1,
+            "charge_preserving_lifts": 4,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 6,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              0,
+              2,
+              3
+            ],
+            "weak_count": 1,
+            "registered_full_turn": -1,
+            "charge_preserving_lifts": 4,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 6,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              1,
+              2,
+              3
+            ],
+            "weak_count": 1,
+            "registered_full_turn": -1,
+            "charge_preserving_lifts": 4,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 6,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          }
+        ],
+        "-2": [
+          {
+            "labels": [
+              0,
+              4
+            ],
+            "weak_count": 1,
+            "registered_full_turn": -1,
+            "charge_preserving_lifts": 4,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 6,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              1,
+              4
+            ],
+            "weak_count": 1,
+            "registered_full_turn": -1,
+            "charge_preserving_lifts": 4,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 6,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              2,
+              4
+            ],
+            "weak_count": 1,
+            "registered_full_turn": -1,
+            "charge_preserving_lifts": 4,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 6,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              0,
+              3,
+              4
+            ],
+            "weak_count": 2,
+            "registered_full_turn": 1,
+            "charge_preserving_lifts": 120,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 3,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              1,
+              3,
+              4
+            ],
+            "weak_count": 2,
+            "registered_full_turn": 1,
+            "charge_preserving_lifts": 120,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 3,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              2,
+              3,
+              4
+            ],
+            "weak_count": 2,
+            "registered_full_turn": 1,
+            "charge_preserving_lifts": 120,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 3,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          }
+        ],
+        "-1": [
+          {
+            "labels": [
+              0,
+              1,
+              4
+            ],
+            "weak_count": 1,
+            "registered_full_turn": -1,
+            "charge_preserving_lifts": 4,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 6,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              0,
+              2,
+              4
+            ],
+            "weak_count": 1,
+            "registered_full_turn": -1,
+            "charge_preserving_lifts": 4,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 6,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              1,
+              2,
+              4
+            ],
+            "weak_count": 1,
+            "registered_full_turn": -1,
+            "charge_preserving_lifts": 4,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 6,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              0,
+              1,
+              3,
+              4
+            ],
+            "weak_count": 2,
+            "registered_full_turn": 1,
+            "charge_preserving_lifts": 120,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 3,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              0,
+              2,
+              3,
+              4
+            ],
+            "weak_count": 2,
+            "registered_full_turn": 1,
+            "charge_preserving_lifts": 120,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 3,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "weak_count": 2,
+            "registered_full_turn": 1,
+            "charge_preserving_lifts": 120,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 3,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          }
+        ]
+      }
+    },
+    {
+      "board": "l202",
+      "observer": 1431127786,
+      "fractional_fillings_by_charge_thirds": {
+        "1": [
+          {
+            "labels": [
+              0
+            ],
+            "weak_count": 0,
+            "registered_full_turn": 1,
+            "charge_preserving_lifts": 120,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 3,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              1
+            ],
+            "weak_count": 0,
+            "registered_full_turn": 1,
+            "charge_preserving_lifts": 120,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 3,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              2
+            ],
+            "weak_count": 0,
+            "registered_full_turn": 1,
+            "charge_preserving_lifts": 120,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 3,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              0,
+              3
+            ],
+            "weak_count": 1,
+            "registered_full_turn": -1,
+            "charge_preserving_lifts": 4,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 6,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              1,
+              3
+            ],
+            "weak_count": 1,
+            "registered_full_turn": -1,
+            "charge_preserving_lifts": 4,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 6,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              2,
+              3
+            ],
+            "weak_count": 1,
+            "registered_full_turn": -1,
+            "charge_preserving_lifts": 4,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 6,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          }
+        ],
+        "2": [
+          {
+            "labels": [
+              0,
+              1
+            ],
+            "weak_count": 0,
+            "registered_full_turn": 1,
+            "charge_preserving_lifts": 120,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 3,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              0,
+              2
+            ],
+            "weak_count": 0,
+            "registered_full_turn": 1,
+            "charge_preserving_lifts": 120,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 3,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              1,
+              2
+            ],
+            "weak_count": 0,
+            "registered_full_turn": 1,
+            "charge_preserving_lifts": 120,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 3,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              0,
+              1,
+              3
+            ],
+            "weak_count": 1,
+            "registered_full_turn": -1,
+            "charge_preserving_lifts": 4,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 6,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              0,
+              2,
+              3
+            ],
+            "weak_count": 1,
+            "registered_full_turn": -1,
+            "charge_preserving_lifts": 4,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 6,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              1,
+              2,
+              3
+            ],
+            "weak_count": 1,
+            "registered_full_turn": -1,
+            "charge_preserving_lifts": 4,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 6,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          }
+        ],
+        "-2": [
+          {
+            "labels": [
+              0,
+              4
+            ],
+            "weak_count": 1,
+            "registered_full_turn": -1,
+            "charge_preserving_lifts": 4,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 6,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              1,
+              4
+            ],
+            "weak_count": 1,
+            "registered_full_turn": -1,
+            "charge_preserving_lifts": 4,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 6,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              2,
+              4
+            ],
+            "weak_count": 1,
+            "registered_full_turn": -1,
+            "charge_preserving_lifts": 4,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 6,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              0,
+              3,
+              4
+            ],
+            "weak_count": 2,
+            "registered_full_turn": 1,
+            "charge_preserving_lifts": 120,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 3,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              1,
+              3,
+              4
+            ],
+            "weak_count": 2,
+            "registered_full_turn": 1,
+            "charge_preserving_lifts": 120,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 3,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              2,
+              3,
+              4
+            ],
+            "weak_count": 2,
+            "registered_full_turn": 1,
+            "charge_preserving_lifts": 120,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 3,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          }
+        ],
+        "-1": [
+          {
+            "labels": [
+              0,
+              1,
+              4
+            ],
+            "weak_count": 1,
+            "registered_full_turn": -1,
+            "charge_preserving_lifts": 4,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 6,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              0,
+              2,
+              4
+            ],
+            "weak_count": 1,
+            "registered_full_turn": -1,
+            "charge_preserving_lifts": 4,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 6,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              1,
+              2,
+              4
+            ],
+            "weak_count": 1,
+            "registered_full_turn": -1,
+            "charge_preserving_lifts": 4,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 6,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              0,
+              1,
+              3,
+              4
+            ],
+            "weak_count": 2,
+            "registered_full_turn": 1,
+            "charge_preserving_lifts": 120,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 3,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              0,
+              2,
+              3,
+              4
+            ],
+            "weak_count": 2,
+            "registered_full_turn": 1,
+            "charge_preserving_lifts": 120,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 3,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          },
+          {
+            "labels": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "weak_count": 2,
+            "registered_full_turn": 1,
+            "charge_preserving_lifts": 120,
+            "charge_preserving_with_coturned_reference": 120,
+            "signed_port_lifts": 120,
+            "whole_colour_times_weak_branch_dimension": 3,
+            "proper_spatial_spinor_multiplicity_on_full_internal_branch": 0
+          }
+        ]
+      }
+    }
+  ],
+  "supplied_spatial_spin_control": {
+    "compiled_axis_rotations": 12,
+    "charge_preserving_lifts": 120,
+    "full_turn": -1,
+    "proper_spinor_copies_per_colour": 1
+  }
+}
