@@ -24,6 +24,111 @@
         "evidence": [
           "model/candidate_laws/reciprocal_seam/particles/standard_model/BOSONS.md"
         ]
+      },
+      "u": {
+        "note": "The prepared +2e/3 charge and colour channel ties up, charm and top. A light up-type production or scattering tag on the same spin-half carrier would distinguish this assignment.",
+        "evidence": [
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/QUARKS.md",
+          "model/candidate_laws/reciprocal_seam/openwave/row_12/rim_singlet/readings.json"
+        ],
+        "additional_comparisons": [
+          {
+            "law": "Reciprocal Seam",
+            "label": "Up-type charge and colour on the quark-candidate rim",
+            "finding": "The prepared +2e/3 charge and colour channel ties up, charm and top. A light up-type production or scattering tag on the same spin-half carrier would distinguish this assignment.",
+            "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/rim_singlet/README.md"
+          }
+        ]
+      },
+      "c": {
+        "note": "The prepared +2e/3 charge and colour channel ties up, charm and top. A charm-tagged production or weak daughter on the same spin-half carrier would distinguish this assignment.",
+        "evidence": [
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/QUARKS.md",
+          "model/candidate_laws/reciprocal_seam/openwave/row_12/rim_singlet/readings.json"
+        ],
+        "additional_comparisons": [
+          {
+            "law": "Reciprocal Seam",
+            "label": "Up-type charge and colour on the quark-candidate rim",
+            "finding": "The prepared +2e/3 charge and colour channel ties up, charm and top. A charm-tagged production or weak daughter on the same spin-half carrier would distinguish this assignment.",
+            "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/rim_singlet/README.md"
+          }
+        ]
+      },
+      "t": {
+        "note": "The prepared +2e/3 charge and colour channel ties up, charm and top. A heavy up-type resonance with its tagged weak decay on the same spin-half carrier would distinguish this assignment.",
+        "evidence": [
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/QUARKS.md",
+          "model/candidate_laws/reciprocal_seam/openwave/row_12/rim_singlet/readings.json"
+        ],
+        "additional_comparisons": [
+          {
+            "law": "Reciprocal Seam",
+            "label": "Up-type charge and colour on the quark-candidate rim",
+            "finding": "The prepared +2e/3 charge and colour channel ties up, charm and top. A heavy up-type resonance with its tagged weak decay on the same spin-half carrier would distinguish this assignment.",
+            "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/rim_singlet/README.md"
+          }
+        ]
+      },
+      "d": {
+        "note": "The prepared −e/3 charge and colour channel ties down, strange and bottom. A light down-type production or scattering tag on the same spin-half carrier would distinguish this assignment.",
+        "evidence": [
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/QUARKS.md",
+          "model/candidate_laws/reciprocal_seam/openwave/row_12/rim_singlet/readings.json"
+        ],
+        "additional_comparisons": [
+          {
+            "law": "Reciprocal Seam",
+            "label": "Down-type charge and colour on the quark-candidate rim",
+            "finding": "The prepared −e/3 charge and colour channel ties down, strange and bottom. A light down-type production or scattering tag on the same spin-half carrier would distinguish this assignment.",
+            "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/rim_singlet/README.md"
+          }
+        ]
+      },
+      "s": {
+        "note": "The prepared −e/3 charge and colour channel ties down, strange and bottom. A strangeness-sensitive production or weak daughter on the same spin-half carrier would distinguish this assignment.",
+        "evidence": [
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/QUARKS.md",
+          "model/candidate_laws/reciprocal_seam/openwave/row_12/rim_singlet/readings.json"
+        ],
+        "additional_comparisons": [
+          {
+            "law": "Reciprocal Seam",
+            "label": "Down-type charge and colour on the quark-candidate rim",
+            "finding": "The prepared −e/3 charge and colour channel ties down, strange and bottom. A strangeness-sensitive production or weak daughter on the same spin-half carrier would distinguish this assignment.",
+            "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/rim_singlet/README.md"
+          }
+        ]
+      },
+      "b": {
+        "note": "The prepared −e/3 charge and colour channel ties down, strange and bottom. A bottom-tagged production or weak daughter on the same spin-half carrier would distinguish this assignment.",
+        "evidence": [
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/QUARKS.md",
+          "model/candidate_laws/reciprocal_seam/openwave/row_12/rim_singlet/readings.json"
+        ],
+        "additional_comparisons": [
+          {
+            "law": "Reciprocal Seam",
+            "label": "Down-type charge and colour on the quark-candidate rim",
+            "finding": "The prepared −e/3 charge and colour channel ties down, strange and bottom. A bottom-tagged production or weak daughter on the same spin-half carrier would distinguish this assignment.",
+            "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/rim_singlet/README.md"
+          }
+        ]
+      },
+      "e": {
+        "note": "The negative lower has a six-receiver kinetic response. Halving its exchange gain doubles the predicted inertia in the same receiver and neutral-clock units. Two compatible energy assignments give different rest calibrations. The local readings also admit muon and tau labels.",
+        "evidence": [
+          "model/candidate_laws/reciprocal_seam/openwave/experiments/shared_source_closure/README.md",
+          "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/free_scale/README.md"
+        ],
+        "additional_comparisons": [
+          {
+            "law": "Reciprocal Seam",
+            "label": "Kinetic weighing and electron energy anchor",
+            "finding": "The native source and five crossings fix a finite kinetic prediction. One- and two-birth work records leave the gap for a separated pair of the localized excitation undetermined.",
+            "source": "model/candidate_laws/reciprocal_seam/openwave/experiments/shared_source_closure/README.md"
+          }
+        ]
       }
     },
     "n4_register": {

@@ -1,5 +1,7 @@
 # Best-supported Standard Model candidates in Reciprocal Seam
 
+On the Level 202 quark-candidate rim, a colour-neutral detector separates the prepared antisymmetric pair from independent neighbours carrying the same fractional charges. The native detector fixes the charge class. A flavour-sensitive colour-neutral event and physical spin on the same excitation are still required for an individual species. [Quark candidates, controls and remaining identification](QUARKS.md)
+
 On three enrolled Level 202 faces, electric-field measurements bounded the probability of exactly one quantum in the three selected modes at 92.29% or higher after the source herald. A classical coherent pulse with the same mean energy gave a different coincidence reading. [Can receivers count one quantum of radiation?](../../openwave/row_29/occupation_counters/README.md)
 
 In observer 0’s first 13 local versions on Level 202, all 194 first load reports carried the origin’s initial reading. At 19 origins, repair changed the reading on the material cut. The version orders first arrivals for observer 0. [What does the first load report date?](../../openwave/experiments/native_record_provenance/README.md)
@@ -43,7 +45,7 @@ The most specific observed signatures are a transported negatively charged weak 
 
 | Particle | Best-supported candidate or tie | Decisive observation or unresolved discriminator |
 |---|---|---|
-| Electron | On two ten-site circuits near the Level 202 birth at 1557806150, its −e daughter and neutral partner give a calibrated first kick and three further charged work and current comparisons. | The larger selected bin gives the smaller initial release current. The candidate lacks an independently validated free rest energy and physical spin assignment. [Charge and counter](../../openwave/row_02/charged_recoil_grating/README.md) |
+| Electron | The Level 202 rank-49 birth tags a negative lower. Five crossings on a six-receiver track give kinetic inertia 1 at the registered gain and 2 at half gain. | Two energy assignments reproduce the native work and arrivals but give 511 or 255.5 keV for the same independent gap after one electron anchor. An independently weighed pair of the dynamically held excitation could settle the OpenWave energy test. Spin and generation labels remain open. [Weighing and separated copies](../../openwave/experiments/shared_source_closure/README.md) |
 | Muon | Same charge-−1 weak channel as the electron. | No marked generation separates the muon. The two-stock weak singlet is a separate charged candidate with internal right-lepton quantum numbers and roughly 32 times the guided inertia, well short of the observed muon/electron ratio. |
 | Tau | Same charge-−1 weak channel. | One favourably selected nonlinear rank model fitted to electron and muon gives 1,643.50 MeV on the held-out tau. Cross-receiver success matches the shuffle control. The symmetric three-stock cluster gives 590 MeV on the electron-only inertia scale and has incompatible weak isospin. |
 | Electron neutrino | Neutral upper weak component. A Level 202 example links source 1,608,756,904 to third receiver 1,608,756,907. | The charge meter gave −0.00023 and the source and receiving contour sums both gave −1. The charge is compatible with zero. Electron-flavour production, physical helicity and a correlated charged-lepton vertex remain open. |

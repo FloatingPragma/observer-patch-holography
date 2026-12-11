@@ -1,5 +1,7 @@
 # Row 12 · Fractional winding on the Level 202 slice
 
+**OW-12 measures fractional charge.** In a Level 202 archive window, 37 of 67 vacant receivers read +e/3 from an incoming single. A separate set of 531 exchanges occupied only the seven signed steps predicted from that calibration, including 126 transfers of magnitude 4e/3. The analysis used facing electrodes and a weak reference. The registered law supplies the colour normalization. Local grade **Partial**, expected mark 🚧. [Vacant receivers and the charge unit](vacant_receiver/README.md) · [Colour-neutral test on the named rim](rim_singlet/README.md)
+
 Three neighbouring regions of a neutral Level 202 preparation read −⅓, +⅔ and −⅓ of the reference charge on about 81% of trials. About 19% gave patterns outside every placement of three point charges with those values. A grouped reference passed on every trial. [Can three charge readings identify a neutron?](resolved_charge_apertures/README.md)
 
 A colour stock made a full circuit on Level 202 and returned to its starting owner. The forward and backward work of a separate negative tag gave a positive writer charge of about 0.3314–0.3354 times the magnitude of the negative tag’s charge. The negative tag’s bound transition shifted after one trip and returned to its original frequency after three. [Can one charged stock read the charge carried by another?](flux_period/README.md)

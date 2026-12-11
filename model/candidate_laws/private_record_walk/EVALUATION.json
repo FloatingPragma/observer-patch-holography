@@ -2525,22 +2525,23 @@
   {
    "id": "openwave",
    "title": "OpenWave empirical criteria",
-   "purpose": "Assess the 31 OpenWave physical targets locally on every registered RER law. The public M10 column at the cited revision pins Interval Echo. OpenWave partially validated Row 4 and marked the other 30 rows as not yet tested. Each RER grade describes the measurement and scope named in its entry.",
-   "source_revision": "753232cac4976ab2ca208eb99d73fe7ac88ef333",
-   "source_sha256": "6ac023816ad83e294f7d1e2b901f4f73314beb4cf268b353b539d4b900acff4e",
+   "purpose": "Assess the 31 OpenWave physical targets locally on every registered RER law. The public M10 column at the cited revision pins Interval Echo. OpenWave partially validated Row 4 and marked the other 30 rows as not yet tested. Each RER grade describes the measurement and scope named in its entry. OpenWave credits an alternative route to the same observer reading. Every specified outcome and unfitted-strength clause still applies.",
+   "source_revision": "43a8491195102d0313f08cfff7d0ba50e6bbec13",
+   "source_sha256": "af8259d6b9e5e1ead367cbaf31793b237953dcd6bcf55a1d12fec909fe20ef00",
    "sources": [
-    "https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L94-L137",
-    "https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L426-L438"
+    "https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L94-L137",
+    "https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L426-L468"
    ],
    "criteria": [
     {
      "id": "OW-01",
      "title": "Charge quantization",
-     "requires": "Exhibit an integer topological electric charge and exclude division of one unit between two half-charged excitations.",
+     "requires": "Exhibit integer electric charge and exclude a split into two half-charged excitations. The benchmark names a topological charge as one mechanism.",
      "domain": "PARTICLE - ELECTRON",
      "regime": "static",
      "upstream_number": 1,
      "sources": [
+      "https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L101",
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L101"
      ],
      "status": "open",
@@ -2607,11 +2608,12 @@
     {
      "id": "OW-05",
      "title": "Magnetic moment μ (g ≈ 2, magnetostatics)",
-     "requires": "Measure a static magnetic dipole sourced by internal circulation in the stationary electron, its gyromagnetic factor near two and its Larmor response.",
+     "requires": "Measure the stationary electron’s intrinsic static dipole, gyromagnetic factor near two and Larmor response. The benchmark names internal circulation as one mechanism.",
      "domain": "PARTICLE - ELECTRON",
      "regime": "dynamic",
      "upstream_number": 5,
      "sources": [
+      "https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L105",
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L105"
      ],
      "status": "open",
@@ -2621,11 +2623,12 @@
     {
      "id": "OW-06",
      "title": "Angular momentum J (spin ℏ/2)",
-     "requires": "Measure angular momentum of magnitude ℏ/2 carried by the field of the same electron state.",
+     "requires": "Measure angular momentum ℏ/2 on the same identified electron. The benchmark names angular momentum carried by the field as one mechanism.",
      "domain": "PARTICLE - ELECTRON",
      "regime": "dynamic",
      "upstream_number": 6,
      "sources": [
+      "https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L106",
       "https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L106"
      ],
      "status": "open",
@@ -2709,11 +2712,12 @@
     {
      "id": "OW-12",
      "title": "Quarks",
-     "requires": "Recover fractional electric charge from a partial winding of a quark string.",
+     "requires": "Recover fractional electric charge on the identified constituent. The benchmark names partial winding on a quark string as one mechanism.",
      "domain": "PARTICLE - FULL SPECTRUM",
      "regime": "static",
      "upstream_number": 12,
      "sources": [
+      "https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L114",
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L114",
       "https://github.com/openwave-labs/openwave/blob/a592cc61258c1f786aa7d8ceec5b17746bc5de3f/MODELS.md"
      ],
@@ -2753,11 +2757,12 @@
     {
      "id": "OW-15",
      "title": "Baryons: exact masses",
-     "requires": "Predict the proton and neutron rest energies from the field and compare with 938.3 and 939.6 MeV, respectively.",
+     "requires": "Predict the proton and neutron rest energies of 938.3 and 939.6 MeV, respectively. The benchmark names a field calculation as one route.",
      "domain": "PARTICLE - FULL SPECTRUM",
      "regime": "static",
      "upstream_number": 15,
      "sources": [
+      "https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L117",
       "https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L117"
      ],
      "status": "open",
@@ -2833,11 +2838,12 @@
     {
      "id": "OW-20",
      "title": "Electric force (Coulomb 1/r, electrostatics)",
-     "requires": "Measure an inverse-distance far-field potential sourced by one elementary electric charge. A strength claim also needs α derived from the mechanism.",
+     "requires": "Measure an inverse-distance far-field potential sourced by one elementary charge. Credit for its strength requires an unfitted α from the model.",
      "domain": "FORCES",
      "regime": "static",
      "upstream_number": 20,
      "sources": [
+      "https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L124",
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L124"
      ],
      "status": "open",
@@ -2919,11 +2925,12 @@
     {
      "id": "OW-26",
      "title": "Gravity: Newton limit (GEM)",
-     "requires": "Recover an attractive inverse-square force between masses from the gravitoelectromagnetic limit. Credit for the strength requires G to follow from the mechanism.",
+     "requires": "Recover an attractive inverse-square force between masses. The benchmark names the gravitoelectromagnetic limit as one route. Credit for its strength requires an unfitted G from the model.",
      "domain": "FORCES",
      "regime": "both",
      "upstream_number": 26,
      "sources": [
+      "https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L130",
       "https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L130"
      ],
      "status": "open",
@@ -2933,11 +2940,12 @@
     {
      "id": "OW-27",
      "title": "Gravity: local metric phenomena",
-     "requires": "Measure local curved-metric phenomena with material clocks and light, such as bending, gravitational redshift or Shapiro delay.",
+     "requires": "Recover light bending and gravitational time dilation or Shapiro delay from a common local geometry reconstructed from the source, material clocks and light.",
      "domain": "FORCES",
      "regime": "both",
      "upstream_number": 27,
      "sources": [
+      "https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L131",
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L131"
      ],
      "status": "open",
@@ -2947,11 +2955,12 @@
     {
      "id": "OW-28",
      "title": "Cosmology: Λ / cosmic acceleration",
-     "requires": "Obtain a cosmological constant that explains acceleration from the model dynamics, identify outstanding gaps and give a falsification test.",
+     "requires": "Obtain an unfitted cosmological constant from the model dynamics, identify every remaining gap and give a falsification test.",
      "domain": "FORCES",
      "regime": "static",
      "upstream_number": 28,
      "sources": [
+      "https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L132",
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L132"
      ],
      "status": "open",

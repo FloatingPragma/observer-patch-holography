@@ -55,3 +55,22 @@ python -B -m "$m.held_phase"
 python -B -m "$m.native_readout" --verify --archive "/Volumes/My Passport/OPH Universes/Reciprocal Seam/20261203-electric-seams-v1/observations"
 (cd Lean && lake env lean -DwarningAsError=true "../$p/ExchangeParity.lean")
 ~~~
+
+## Exchange parity on other preparations
+
+Two Level 8 observers can each predict a second parity reading from their own signed-flux or occupancy record. After they exchange the first records they can condition on both. Pairing the records from different trials fails that comparison. Winding the enrolled loop changes which central flux represents each sign while preserving the local Gauss readings. The retained clock and energy reference determine whether the second parity can interfere. These are correlations between identified records. An elapsed interval on a material clock requires a separate calibration. [Conditioning on delivered records](observer_conditioning.py) · [Signed flux reference](flux-reference.json) · [Parked clock](parked_pointer.py) · [Port and energy controls](port_reference.py)
+
+On a supplied five-word charged preparation, the booked pulses and a selective first reading resolve the relative phase at two ports of one observer. On a separate strict birth, the daughter pair gives odd exchange parity with probability one, zero after a sign reversal, and one half after an unread charge measurement. Following a neighbouring swap, the odd probability is one quarter at the original bond and one on the transported pair. The first experiment requires a prepared phase reference. The second checks which pair the observer followed. An intrinsic clock, freely evolving matter, and the physical species of the daughters remain open. [Five-word receipt](five-word-clock.json) · [Birth, interventions and transport](row18-daughter.json)
+
+Run the additional comparisons from the repository root with the variables below pointing to the matching inputs. The five-word and daughter runs use separately supplied Row 3 and Row 18 packets. Each program checks its input digest. The optional parking receipt checks the reference used for the parked clock. `LEVEL_OBSERVATIONS` is the release's observations directory and `COLLIDER` is the checkout containing the hashed electric kernel.
+
+~~~sh
+p=model/candidate_laws/reciprocal_seam/openwave/row_04/sequential_exchange
+m=model.candidate_laws.reciprocal_seam.openwave.row_04.sequential_exchange
+python -B -m "$m.observer_conditioning"
+python -B -m "$m.flux_reference" --verify --archive "$LEVEL_OBSERVATIONS"
+python -B -m "$m.parked_pointer" --reference "$PARKING_RECEIPT"
+python -B -m "$m.port_reference"
+python -B -m "$m.five_word_clock" --packet "$ROW3_PACKET"
+node "$p/row18_daughter.mjs" --packet "$ROW18_PACKET" --ldc-root "$COLLIDER" --verify
+~~~

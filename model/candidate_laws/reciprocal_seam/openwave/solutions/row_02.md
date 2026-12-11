@@ -1,5 +1,7 @@
 # Row 02 · Electron rest energy
 
+**11 December · Open.** OpenWave accepts one 511 keV anchor and an independently tested second use on a localized excitation held by the dynamics. The six-receiver flight fixes kinetic inertia. The birth-work balances allow the same independent gap to have energies of 511 or 255.5 keV after anchoring. Weighing two separated copies of the same native excitation would test additivity. [Source, alternative assignments and compact-pair control](../experiments/shared_source_closure/README.md)
+
 For ten c4 ring owners the predicted stationary insertion, corrected for connector work, is 16.29445654 exchange units. Two occupied-to-vacant contacts contribute 16 units. A dipole calculation gives the impulse mass on the selected stationary packet. The sharp source and field words come from the Collider, and seeded recoil draws test the scale decoder. [What does the scale weigh?](../row_02/electron_weighing/README.md)
 
 Independent electric readings measured the work in the link to a charged companion. Subtracting that work from a material transition gave about −0.108 exchange units at two separations. Adding one measured third of winding flux reversed the internal energy difference to about +0.422. [Which energy belongs to the transition?](../row_14/companion_spectroscopy/README.md)
