@@ -268,6 +268,7 @@ def run():
     bench = Bench()
     herald = -np.expm1(-2 * np.vdot(bench.odd, bench.odd).real) / 2
     records = {}
+    born = {}
     summary = {}
     for prep in PREPARATIONS:
         for n in WAITS:
@@ -277,6 +278,12 @@ def run():
                     for mark in MARKS:
                         key = panel_key(prep, n, repeats, source, mark)
                         p, z = bench.experiment(prep, mark, n, source, repeats, keep_copy=True)
+                        # Marginalize the intermediate copy, retaining both final words.
+                        # The complementary signs follow from each word's probability.
+                        words, signs = p.sum(axis=0), z.sum(axis=0)
+                        born[key] = [round(SCALE * value) for value in (
+                            words[0], *((words + signs.real) / 2), *((words + signs.imag) / 2)
+                        )]
                         records[key] = acquire_bank(prep, herald, p, z, key, source == "which_word")
                         laws[mark] = z.sum()
                         if mark == "idle":
@@ -303,6 +310,9 @@ def run():
         "probability_grid_denominator": PROBABILITY_GRID,
         "contact_colour_then_vacancy": list(CONTACT), "receiver": sender.METER, "sender": sender.SOURCE,
         "receiver_quadrature_order": ["real", "imaginary"],
+        "computed_probability_columns": ["home", "home_and_X_plus", "away_and_X_plus",
+                                         "home_and_Y_plus", "away_and_Y_plus"],
+        "computed_joint_probabilities_billionths": born,
         "banks": records, "marked_over_idle": summary,
         "held_backward": backward_forecasts(bench, records),
     }

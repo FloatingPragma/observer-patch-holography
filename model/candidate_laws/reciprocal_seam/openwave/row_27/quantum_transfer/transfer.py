@@ -93,6 +93,11 @@ def displaced_fringe(d, mark, beta, preparation):
     return answer
 
 
+def positive_probabilities(score):
+    """Conditional X and Y positive-sign probabilities, to the nearest billionth."""
+    return [round(10**9 * (1 + value) / 2) for value in (score.real, score.imag)]
+
+
 def count(label, mean, herald):
     # Separate seeded simulated replicas at each setting, including herald rejection.
     rng = np.random.default_rng(int.from_bytes(sha256(label.encode("ascii")).digest()[:16], "big"))
@@ -155,16 +160,19 @@ def acquire_panel(rate, preparation, route, wait, scrambled=False):
     mark = tag[route] * room.phase ** (wait + receiver_duration)
     herald = -np.expm1(-2 * np.vdot(d, d).real) / 2 if preparation == "odd" else 1
     banks = []
+    probabilities = {}
     for setting, offset in (("blank", 0 * mark), ("marked", mark)):
         # A fixed local analyser offset cancels across matched appointments.
         score = displaced_fringe(d, offset, beta, preparation) * np.exp(1j * pi / 6)
         if scrambled:
             # A calibrated, unrecorded fair half-turn joins opposite analyser signs.
             score = (score - score) / 2
+        probabilities[setting] = positive_probabilities(score)
         label = f"retarded/{rate}/{preparation}/{route}/{wait}/{scrambled}/{setting}"
         banks.append([count(label + suffix, m, herald) for suffix, m in
                       (("/X", float(score.real)), ("/Y", float(score.imag)))])
     return {"launches_per_bank": N_HERALD if preparation == "odd" else N_DIRECT,
+            "computed_XY_positive_billionths": probabilities,
             "blank_XY": banks[0], "marked_XY": banks[1], "phase_arc": read_arc(*banks)}
 
 
@@ -207,15 +215,19 @@ def mixed_source(conditions):
     herald = -np.expm1(-2 * np.vdot(half_difference, half_difference).real) / 2
     # Account for the rejected odd preparations when booking the incident selector.
     choose = round(float(desired / (desired + (1 - desired) * herald)) * SCORE_ROUNDING)
+    fraction = choose * herald / (SCORE_ROUNDING - choose + choose * herald)
     outcomes = {}
     for instrument, beta, steps in (("original_three", triple, duration), ("one_winding", single, 70)):
         d = half_difference * room.phase ** (launch + 13 + steps)
         mark = tag["forward"] * room.phase ** (13 + steps)
         records = []
         inputs = []
+        probabilities = {}
         for marked, value in (("blank", 0 * mark), ("marked", mark)):
             scores = [displaced_fringe(d, value, beta, name) * np.exp(1j * pi / 6)
                       for name in ("route_marked", "odd")]
+            mean_score = (1 - fraction) * scores[0] + fraction * scores[1]
+            probabilities[marked] = positive_probabilities(mean_score)
             pair = []
             for quad in ("real", "imag"):
                 label = f"retarded/mixture/{instrument}/{marked}/{quad}"
@@ -234,6 +246,7 @@ def mixed_source(conditions):
         arc = read_arc(*records)
         mean, error = fringe_disk(records[0])
         outcomes[instrument] = {"source_counts_in_bank_order": inputs, "blank_XY": records[0],
+                                "computed_XY_positive_billionths": probabilities,
                                 "marked_XY": records[1], "phase_arc": arc,
                                 "blank_visibility_trillionths": [
                                     floor(max(0, abs(mean)-error)*PICO),
@@ -304,9 +317,10 @@ if __name__ == "__main__":
     mode = cli.add_mutually_exclusive_group(required=True)
     mode.add_argument("--write", action="store_true")
     mode.add_argument("--verify", action="store_true")
+    args = cli.parse_args()
     output = HERE / "transfer.json"
     acquired = run()
-    if cli.parse_args().write:
+    if args.write:
         output.write_text(json.dumps(acquired, indent=1) + "\n", encoding="utf-8", newline="\n")
     elif acquired != json.loads(output.read_bytes()):
         raise SystemExit("Retarded Ramsey counts or inferred phase arcs differ")

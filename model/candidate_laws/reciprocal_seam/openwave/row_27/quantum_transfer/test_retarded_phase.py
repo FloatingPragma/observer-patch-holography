@@ -80,6 +80,11 @@ def test_observed_transfers_include_the_independent_collider_predictions():
             for setting, panel in observations.items():
                 route, wait = setting.split("/")
                 estimate = predictions[route][wait] / meter.PICO
+                probabilities = panel["computed_XY_positive_billionths"]
+                blank, marked = (complex(*(2 * p / 10**9 - 1 for p in probabilities[key]))
+                                 for key in ("blank", "marked"))
+                # Each Cartesian sign is rounded to within 1e-9 in the receipt.
+                assert abs(marked - blank * np.exp(1j * estimate)) < 3e-9
                 assert panel["phase_arc"] == meter.read_arc(panel["blank_XY"], panel["marked_XY"])
                 arc = meter.phase_arc(panel)
                 if arc is not None:

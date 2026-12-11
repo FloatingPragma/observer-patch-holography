@@ -57,9 +57,11 @@ def acquisition(room, pilot, route, tag, held):
         marked = alpha * room.phase**(wait + len(route))
         angle = 2 * np.vdot(marked, beta).imag
         samples.append(count(f"{tag}/Y/{wait}", (1 + visibility * math.sin(angle)) / 2))
-    return {"parked_X_yes": blank, "parked_Y_yes": blank_y,
-            "marked_Y_yes": samples[:WAITS], "held_Y_yes": samples[WAITS:],
-            "phase_absolute_ceiling_nanorad": math.ceil(cap * SCALE)}
+    record = {"parked_X_yes": blank, "parked_Y_yes": blank_y,
+              "marked_Y_yes": samples[:WAITS], "held_Y_yes": samples[WAITS:],
+              "phase_absolute_ceiling_nanorad": math.ceil(cap * SCALE)}
+    amplitudes = 2 * np.abs(alpha) * np.abs(beta)
+    return record, amplitudes
 
 
 def phase_intervals(record, key="marked_Y_yes"):
@@ -237,7 +239,7 @@ def measure():
         for site, tours in (("sender", forward), ("receiver", remote)):
             tag = f"{name}/{site}"
             route = sender.spaced(tours, 7)
-            record = acquisition(optical, pilot, route, tag, HELD if site == "receiver" else ())
+            record, amplitudes = acquisition(optical, pilot, route, tag, HELD if site == "receiver" else ())
             bands = fit(record)
             local_bands[site] = bands
             per_booking = [outward(band) for band in bands]
@@ -250,6 +252,11 @@ def measure():
                            "signed_minor_trillionths_rad_cubed": minor,
                            "per_material_action_billionths": material}
             actual = 2 * np.arcsin(h * np.sqrt(room.k) / 2)
+            # Each mode contributes a sinusoid with this maximum absolute phase.
+            # Record the prediction after count-only fitting so neither the
+            # frequencies nor the individual amplitudes can enter the decoder.
+            panels[tag]["computed_angles_nanorad_per_booking"] = [round(SCALE * x) for x in actual]
+            panels[tag]["computed_modal_amplitudes_nanorad"] = [round(SCALE * a) for a in amplitudes]
             assert all(lo <= w <= hi for (lo, hi), w in zip(bands, actual, strict=True))
         forecasts[name] = forecast_receiver(local_bands["sender"], panels[f"{name}/receiver"])
     # These ratios use only receiver readouts. Clock calibration is identical
