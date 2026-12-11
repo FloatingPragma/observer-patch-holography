@@ -1,5 +1,7 @@
 # Reciprocal Seam
 
+For the gravity source, two guards pool their records and a third observer checks their prediction against the charge at its boundary contact. The reconstruction-error change gives an exact signed modular charge. The finite gravity theorem, proper-area controls, independent releases and comparisons with galaxy curves are collected in the [observer gravity experiment](openwave/experiments/shared_source_closure/GRAVITY_CHAIN.md).
+
 Reciprocal Seam is the main candidate of the executable model. `python -m model` runs it on the registered 320-observer sphere and checks the result against the stored run. On a completed material preparation, each observer repeatedly compares the previous agreed versions available at its enrolled gateways, records the readings it gains and makes that version available to its neighbours. A final empty comparison seals the observer's journal. [Exact law](SPEC.md) · [Simulations and records](RUNS.md) · [Scorecard](SCORECARD.md)
 
 Material repair and electric current share the same local write. Two endpoints read opposite signs on the common seam. On a charge-balanced Level 202 preparation, the two chosen enclosing cuts agree on the unit charge and a third cut records its exit. A connected measurement on a formed weak pair and its seam recovers the opposite signs on all three weak axes. [Electric seams](SPEC.md#electric-seams) · [Boundary replay](openwave/row_01/closed_cut/NATIVE_READOUT.md) · [Joint phase replay](openwave/row_04/flux_phase.py)

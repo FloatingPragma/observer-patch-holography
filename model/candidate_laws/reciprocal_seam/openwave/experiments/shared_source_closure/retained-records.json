@@ -1,0 +1,250 @@
+{
+  "manifests": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "exterior_owner": 1597173349,
+  "port": [
+    1597173349,
+    1597173357
+  ],
+  "signed_recovery": {
+    "tested_openings": 132,
+    "ordinary_frozen_error": "25/66",
+    "directions_by_charge_in_ln2": {
+      "-8/33": 100,
+      "25/33": 32
+    },
+    "positive_tangent_error_derivative": "-1/132",
+    "positive_tangent_charge_in_ln2": "1/66",
+    "reweighted_bank_errors": {
+      "-1": "17/44",
+      "-1/2": "101/264",
+      "0": "25/66",
+      "1/2": "3/8",
+      "1": "49/132"
+    }
+  },
+  "native_messages": {
+    "interior": {
+      "histories": 656,
+      "ordinary_optimal_charge_error": "25/66",
+      "entropy_derivative_log_coefficients": {
+        "2": "1/66"
+      }
+    },
+    "exterior_charge": {
+      "histories": 1056,
+      "ordinary_optimal_charge_error": "0",
+      "entropy_derivative_log_coefficients": {}
+    },
+    "first_birth_sign": {
+      "histories": 1056,
+      "ordinary_optimal_charge_error": "0",
+      "entropy_derivative_log_coefficients": {}
+    },
+    "second_birth_sign": {
+      "histories": 656,
+      "ordinary_optimal_charge_error": "25/66",
+      "entropy_derivative_log_coefficients": {
+        "2": "1/66"
+      }
+    },
+    "rim_flux": {
+      "histories": 656,
+      "ordinary_optimal_charge_error": "25/66",
+      "entropy_derivative_log_coefficients": {
+        "2": "1/66"
+      }
+    },
+    "unrelated_fair_bit": {
+      "histories": 1312,
+      "ordinary_optimal_charge_error": "25/66",
+      "entropy_derivative_log_coefficients": {
+        "2": "1/66"
+      }
+    }
+  },
+  "interior_history": [
+    {
+      "recorded_visits": 1,
+      "histories": 82,
+      "ordinary_optimal_charge_error": "25/66",
+      "entropy_derivative_log_coefficients": {
+        "2": "1/66"
+      }
+    },
+    {
+      "recorded_visits": 2,
+      "histories": 82,
+      "ordinary_optimal_charge_error": "25/66",
+      "entropy_derivative_log_coefficients": {
+        "2": "1/66"
+      }
+    },
+    {
+      "recorded_visits": 3,
+      "histories": 82,
+      "ordinary_optimal_charge_error": "25/66",
+      "entropy_derivative_log_coefficients": {
+        "2": "1/66"
+      }
+    },
+    {
+      "recorded_visits": 4,
+      "histories": 82,
+      "ordinary_optimal_charge_error": "25/66",
+      "entropy_derivative_log_coefficients": {
+        "2": "1/66"
+      }
+    },
+    {
+      "recorded_visits": 5,
+      "histories": 82,
+      "ordinary_optimal_charge_error": "25/66",
+      "entropy_derivative_log_coefficients": {
+        "2": "1/66"
+      }
+    },
+    {
+      "recorded_visits": 6,
+      "histories": 328,
+      "ordinary_optimal_charge_error": "25/66",
+      "entropy_derivative_log_coefficients": {
+        "2": "1/66"
+      }
+    },
+    {
+      "recorded_visits": 7,
+      "histories": 656,
+      "ordinary_optimal_charge_error": "25/66",
+      "entropy_derivative_log_coefficients": {
+        "2": "1/66"
+      }
+    },
+    {
+      "recorded_visits": 8,
+      "histories": 656,
+      "ordinary_optimal_charge_error": "25/66",
+      "entropy_derivative_log_coefficients": {
+        "2": "1/66"
+      }
+    }
+  ],
+  "retention": [
+    {
+      "retention": "0",
+      "one": {
+        "histories": 656,
+        "ordinary_optimal_charge_error": "25/66",
+        "entropy_derivative_log_coefficients": {
+          "2": "1/66"
+        }
+      },
+      "duplicate": {
+        "histories": 656,
+        "ordinary_optimal_charge_error": "25/66",
+        "entropy_derivative_log_coefficients": {
+          "2": "1/66"
+        }
+      },
+      "independent": {
+        "histories": 656,
+        "ordinary_optimal_charge_error": "25/66",
+        "entropy_derivative_log_coefficients": {
+          "2": "1/66"
+        }
+      }
+    },
+    {
+      "retention": "1/4",
+      "one": {
+        "histories": 1712,
+        "ordinary_optimal_charge_error": "25/88",
+        "entropy_derivative_log_coefficients": {
+          "2": "1/88"
+        }
+      },
+      "duplicate": {
+        "histories": 1712,
+        "ordinary_optimal_charge_error": "25/88",
+        "entropy_derivative_log_coefficients": {
+          "2": "1/88"
+        }
+      },
+      "independent": {
+        "histories": 3824,
+        "ordinary_optimal_charge_error": "75/352",
+        "entropy_derivative_log_coefficients": {
+          "2": "3/352"
+        }
+      }
+    },
+    {
+      "retention": "1/2",
+      "one": {
+        "histories": 1712,
+        "ordinary_optimal_charge_error": "25/132",
+        "entropy_derivative_log_coefficients": {
+          "2": "1/132"
+        }
+      },
+      "duplicate": {
+        "histories": 1712,
+        "ordinary_optimal_charge_error": "25/132",
+        "entropy_derivative_log_coefficients": {
+          "2": "1/132"
+        }
+      },
+      "independent": {
+        "histories": 3824,
+        "ordinary_optimal_charge_error": "25/264",
+        "entropy_derivative_log_coefficients": {
+          "2": "1/264"
+        }
+      }
+    },
+    {
+      "retention": "3/4",
+      "one": {
+        "histories": 1712,
+        "ordinary_optimal_charge_error": "25/264",
+        "entropy_derivative_log_coefficients": {
+          "2": "1/264"
+        }
+      },
+      "duplicate": {
+        "histories": 1712,
+        "ordinary_optimal_charge_error": "25/264",
+        "entropy_derivative_log_coefficients": {
+          "2": "1/264"
+        }
+      },
+      "independent": {
+        "histories": 3824,
+        "ordinary_optimal_charge_error": "25/1056",
+        "entropy_derivative_log_coefficients": {
+          "2": "1/1056"
+        }
+      }
+    },
+    {
+      "retention": "1",
+      "one": {
+        "histories": 1056,
+        "ordinary_optimal_charge_error": "0",
+        "entropy_derivative_log_coefficients": {}
+      },
+      "duplicate": {
+        "histories": 1056,
+        "ordinary_optimal_charge_error": "0",
+        "entropy_derivative_log_coefficients": {}
+      },
+      "independent": {
+        "histories": 1056,
+        "ordinary_optimal_charge_error": "0",
+        "entropy_derivative_log_coefficients": {}
+      }
+    }
+  ]
+}

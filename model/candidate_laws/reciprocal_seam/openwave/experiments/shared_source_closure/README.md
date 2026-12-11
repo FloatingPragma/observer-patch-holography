@@ -1,5 +1,7 @@
 # Which observer readings would close the four OpenWave tests?
 
+On the seven-owner guard the change in a frozen receiver’s reconstruction errors predicts its signed modular source exactly. Two independent clock journeys on the spherical-dust control predict added fall at three surveyed radii. The same comparison now checks every eligible deep ring in the SPARC catalogue. [Observer equation, same-source experiment and whole-curve test](GRAVITY_CHAIN.md)
+
 Observers 1597173357 and 1597173370 can distinguish two preparations by pooling their load readings. Every individual stock reading and the complete distribution of electric and collar histories agree between the preparations. The published finite gravity theorem predicts what exterior observers infer **if this contrast survives in the whole record of a proper ball and its independently calibrated rim has the required response**. We tested both the choice of record and the ability of existing instruments to distinguish that response. The four Reciprocal Seam rows remain Open. [Exact source and galaxy results](comparisons.json) · [OpenWave's ruling](https://github.com/openwave-labs/openwave/issues/783#issuecomment-7554634690)
 
 ## OW-19 and OW-26. Isolate the source that would gravitate

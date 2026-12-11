@@ -2,6 +2,7 @@
 
 import argparse
 from collections import Counter
+from dataclasses import dataclass
 from fractions import Fraction as Q
 from itertools import product
 import json
@@ -79,7 +80,17 @@ def price(reference, arms):
     )
 
 
-def evaluate(archive, cut, small, source):
+@dataclass
+class RimSample:
+    schedule: list
+    rim: tuple
+    exterior_owner: int
+    records: list
+    first_sign: Counter
+    cross_calibration: Counter
+
+
+def acquire(archive, cut, small, source):
     at = sphere.services(sphere.mounted_rows(archive, cut))
     owners = source["owners"]
     schedule = sphere.booking(sphere.TARGET)
@@ -102,10 +113,6 @@ def evaluate(archive, cut, small, source):
     )
     slots = [(owners.index(a), owners.index(b)) for a, b in schedule]
     inside = [i for i, a in enumerate(owners) if a in ball]
-    banks = {
-        name: (Counter(), Counter())
-        for name in ("first_collar", "rim_charge", "rim_flux", "second_collar", "blank", "shuffled")
-    }
     bank = []
     base_sign = Counter()
     cross_calibration = Counter()
@@ -124,9 +131,19 @@ def evaluate(archive, cut, small, source):
                 [CHARGE_THIRDS[x] for x in word], owners, donors, tree, ball, edges
             )
             for history, p in local_history(word, slots, inside).items():
-                bank.append(((gauss, history), first, second, charge, flux, marked.get(word, 0), p))
+                bank.append(((gauss, history), first, second, charge, flux, marked.get(word, 0), p, word))
+    return RimSample(schedule, rim, rim[exterior_slot], bank, base_sign, cross_calibration)
+
+
+def evaluate(archive, cut, small, source):
+    sample = acquire(archive, cut, small, source)
+    bank, base_sign = sample.records, sample.first_sign
+    banks = {
+        name: (Counter(), Counter())
+        for name in ("first_collar", "rim_charge", "rim_flux", "second_collar", "blank", "shuffled")
+    }
     n = sum(base_sign.values())
-    for h, first, second, charge, flux, sign, p in bank:
+    for h, first, second, charge, flux, sign, p, _ in bank:
         menus = dict(
             first_collar=[(first, 1)],
             rim_charge=[(charge, 1)],
@@ -147,20 +164,20 @@ def evaluate(archive, cut, small, source):
         raise ValueError("Incomplete calibration or concentrated arms")
     completions = Counter(h for h, _ in banks["rim_charge"][0])
     by_arm = {"positive": Counter(), "negative": Counter()}
-    for h, _, _, _, _, sign, p in bank:
+    for h, _, _, _, _, sign, p, _ in bank:
         if sign:
             by_arm["positive" if sign > 0 else "negative"][completions[h]] += p / 4
     if any(sum(arm.values()) != 1 for arm in by_arm.values()):
         raise ValueError("Incomplete source arms in the rim comparison")
     return dict(
-        first_emitters=schedule[2],
-        second_emitters=schedule[4],
+        first_emitters=sample.schedule[2],
+        second_emitters=sample.schedule[4],
         first_ordinary_marginal=dict(sorted(base_sign.items())),
-        rim_port=rim,
-        exterior_charge_observer=rim[exterior_slot],
+        rim_port=sample.rim,
+        exterior_charge_observer=sample.exterior_owner,
         ordinary_openings_by_charge_and_first_sign=[
             dict(charge_thirds=charge, collar_sign=sign, openings=k)
-            for (charge, sign), k in sorted(cross_calibration.items())
+            for (charge, sign), k in sorted(sample.cross_calibration.items())
         ],
         rim_completion_probabilities={
             arm: {str(d): str(p) for d, p in sorted(counts.items())} for arm, counts in by_arm.items()

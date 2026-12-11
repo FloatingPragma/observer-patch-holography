@@ -10,6 +10,8 @@ Distinguish energy stored on a link, interaction work, guide inertia and rest en
 
 ## Emergent universe and observer clocks
 
+For a gravity source, distinguish the local records that allow a receiver to recover a shared comparison from the count of settled cuts per reconstructed proper radius. Freeze the decoder on an ordinary preparation, measure the signed response, and carry its uncertainty through the same law’s proper-volume geometry. [Finite recovery experiment and curvature test](experiments/shared_source_closure/GRAVITY_CHAIN.md)
+
 In OPH the starting facts are each observer’s own records and the comparisons those observers can agree on. Spacetime and gravity are effective descriptions of those records. Write a gravity theorem’s conclusion as a prediction for named observers, such as how their ranges to a released probe change, which bearing they record or how many ticks separate two identified signals. A finite implication from a measured source to those comparisons establishes the conclusion on its proved domain.
 
 **For a specified set of observers, the emergent universe is the causal history they agree on.** Each observer can describe that history effectively from their own perspective. Their descriptions must agree wherever they can compare records, using the stated correspondence between them. Name the exact observer set and the domain of agreement. Smooth 3+1D spacetime is an effective description to establish from those records.

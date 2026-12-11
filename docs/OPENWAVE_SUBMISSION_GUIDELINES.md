@@ -226,6 +226,8 @@ comes with it". An account such as "no inside, as in standard quantum theory" is
 "and a reading written into the law is a declared source all the same." Setting a route word aside removes no
 reading and no outcome clause (cautions 7.13 and 7.29).
 
+For a gravity example, a receiver’s signed change in reconstruction error can supply the finite source premise. The proper-area calibration, frame comparisons and the radial source still carry their own evidence grades. [Signed recovery, executable releases and galaxy controls](../model/candidate_laws/reciprocal_seam/openwave/experiments/shared_source_closure/GRAVITY_CHAIN.md)
+
 **A theorem-led packet is read in two steps.**
 
 1. **The premises are the result.** "Each premise is a record computed on the pinned candidate and reproduced

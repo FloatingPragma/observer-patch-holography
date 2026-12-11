@@ -1,5 +1,7 @@
 # Fixed-volume gravity test at observer 13
 
+A frozen receiver predicts the signed source from its errors on all 132 openings. On the separate spherical-dust control this type of test forecasts differential inward fall on two journeys at radii 3, 6 and 12. Reciprocal Seam still needs the source on proper-volume geometry with the required moving-frame and exterior response. [Finite equation, replay and holds](../experiments/shared_source_closure/GRAVITY_CHAIN.md)
+
 On the complete Level 1 sphere, a light survey pulse also moved a negative stock between observers 10 and 13. Counting the transfer independently let the observers recover all 27 optical face weights. The survey bounded the difference between source placements at 0.108% on each corrected optical area. [Does a pulse that moves a charge also change the optical area?](charged_area_survey/README.md)
 
 A free neutral pair stays adjacent with probability at least 15/16 for every exposure on the nine-owner material ring. Opposite exchange-parity launches read interaction increments 17, 0 and 0 over successive ring separations. An added attractive potential produces the two exterior increments 1/6 and 1/12, also in the presence of the native contact. A material binding energy is established; a proper radial range acceleration and a mechanism fixing its universal strength remain open. [Free pair, energy balance and gradient controls](free_pair_binding/README.md) · [Separate fixed-volume dust test](../gravity_submissions/rest_ball_area/README.md)

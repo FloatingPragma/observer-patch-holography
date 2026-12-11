@@ -8,13 +8,13 @@ from pathlib import Path
 from statistics import median
 
 
-def read():
+def catalogue(*, all_galaxies=False):
     folder = Path(__file__).resolve().parents[6] / "code/cosmology/rar_deep_regime/data"
     meta = (folder / "table1.dat").read_text().splitlines()
     galaxies = {
         row[:11].strip()
         for row in meta
-        if int(row[112:115]) <= 2 and float(row[30:34]) >= 30
+        if all_galaxies or (int(row[112:115]) <= 2 and float(row[30:34]) >= 30)
     }
     data = defaultdict(list)
     for line in (folder / "table2.dat").read_text().splitlines():
@@ -26,6 +26,11 @@ def read():
             gas * abs(gas) + Q("0.5") * disk * abs(disk) + Q("0.7") * bulge * abs(bulge)
         )
         data[name].append((r, v, dv, baryons))
+    return folder, data
+
+
+def read():
+    folder, data = catalogue()
     panel = []
     for name, rows in sorted(data.items()):
         rows.sort()

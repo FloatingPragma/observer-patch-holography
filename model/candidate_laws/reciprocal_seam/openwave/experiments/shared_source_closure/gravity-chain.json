@@ -1,0 +1,3161 @@
+{
+  "reciprocal_seam": {
+    "release": "20261203-electric-seams-v1",
+    "manifests": {
+      "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+    },
+    "guard_observers": [
+      1597173357,
+      1597173370
+    ],
+    "rim_station": 1597173349,
+    "ordinary_rim": {
+      "interior_histories": 656,
+      "joint_histories": 1056,
+      "histories_by_completion_count": {
+        "1": 256,
+        "2": 400
+      },
+      "ordinary_joint_probabilities": {
+        "1/1056": 1056
+      },
+      "reference_is_proportional_to_completions": true,
+      "arm_difference_by_log_prime": {
+        "2": "-1/2"
+      }
+    },
+    "native_retention_comparison": {
+      "interior": {
+        "histories": 656,
+        "ordinary_optimal_charge_error": "25/66",
+        "entropy_derivative_log_coefficients": {
+          "2": "1/66"
+        }
+      },
+      "exterior_charge": {
+        "histories": 1056,
+        "ordinary_optimal_charge_error": "0",
+        "entropy_derivative_log_coefficients": {}
+      },
+      "first_birth_sign": {
+        "histories": 1056,
+        "ordinary_optimal_charge_error": "0",
+        "entropy_derivative_log_coefficients": {}
+      },
+      "second_birth_sign": {
+        "histories": 656,
+        "ordinary_optimal_charge_error": "25/66",
+        "entropy_derivative_log_coefficients": {
+          "2": "1/66"
+        }
+      },
+      "rim_flux": {
+        "histories": 656,
+        "ordinary_optimal_charge_error": "25/66",
+        "entropy_derivative_log_coefficients": {
+          "2": "1/66"
+        }
+      },
+      "unrelated_fair_bit": {
+        "histories": 1312,
+        "ordinary_optimal_charge_error": "25/66",
+        "entropy_derivative_log_coefficients": {
+          "2": "1/66"
+        }
+      }
+    },
+    "signed_recovery": {
+      "tested_openings": 132,
+      "ordinary_frozen_error": "25/66",
+      "directions_by_charge_in_ln2": {
+        "-8/33": 100,
+        "25/33": 32
+      },
+      "positive_tangent_error_derivative": "-1/132",
+      "positive_tangent_charge_in_ln2": "1/66",
+      "reweighted_bank_errors": {
+        "-1": "17/44",
+        "-1/2": "101/264",
+        "0": "25/66",
+        "1/2": "3/8",
+        "1": "49/132"
+      }
+    },
+    "half_retention": {
+      "retention": "1/2",
+      "one": {
+        "histories": 1712,
+        "ordinary_optimal_charge_error": "25/132",
+        "entropy_derivative_log_coefficients": {
+          "2": "1/132"
+        }
+      },
+      "duplicate": {
+        "histories": 1712,
+        "ordinary_optimal_charge_error": "25/132",
+        "entropy_derivative_log_coefficients": {
+          "2": "1/132"
+        }
+      },
+      "independent": {
+        "histories": 3824,
+        "ordinary_optimal_charge_error": "25/264",
+        "entropy_derivative_log_coefficients": {
+          "2": "1/264"
+        }
+      }
+    },
+    "source_in_ln2": "1/66",
+    "cold_error_limit_in_ln2": "1/264",
+    "hop_ruler": {
+      "centre": 1597173357,
+      "radii_in_hops": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "measured_drop_ratios": [
+        "36/29",
+        "19555496311/13808627614"
+      ],
+      "inverse_square_drop_ratio": "1/2"
+    },
+    "independent_exchange_variances": [
+      "30/121",
+      "60/121",
+      "90/121",
+      "120/121",
+      "150/121"
+    ],
+    "two_independent_signed_sources_in_ln2": "1/33"
+  },
+  "continuum_ruler_control": {
+    "-1/4": 0.9995891588,
+    "0": 1.0,
+    "1/4": 1.0004004213
+  },
+  "spherical_dust_control": {
+    "clock_and_release_mass_lengths": {
+      "blank": [
+        0.0,
+        -0.0
+      ],
+      "ordinary": [
+        0.08333333,
+        0.08333333
+      ],
+      "held": [
+        0.14393939,
+        0.14393939
+      ],
+      "both_collar_blind": [
+        0.08333333,
+        0.08333333
+      ],
+      "light_alone_collar_blind": [
+        0.08333333,
+        0.14393939
+      ]
+    },
+    "source_counts": {
+      "blank": [
+        "0",
+        "0"
+      ],
+      "ordinary": [
+        "1/3",
+        "0"
+      ],
+      "held": [
+        "1/3",
+        "8/33"
+      ]
+    },
+    "ordinary_clock_gain_bounds": [
+      "84405002678267084344186362/337620010714135947878265343",
+      "9378333631013444264409474/37513334523816690793991183"
+    ],
+    "supplied_gain": "1/4",
+    "radius_tick": "1/274877906944",
+    "panels": {
+      "blank": [
+        {
+          "radius": 3,
+          "records": [
+            {
+              "proper_time": "1/8",
+              "radius_ticks": 824633720832,
+              "acceleration": "0",
+              "error_bound": "1/4294967296"
+            },
+            {
+              "proper_time": "1/16",
+              "radius_ticks": 824633720832,
+              "acceleration": "0",
+              "error_bound": "1/1073741824"
+            }
+          ],
+          "extrapolated_acceleration": "0"
+        },
+        {
+          "radius": 6,
+          "records": [
+            {
+              "proper_time": "1/8",
+              "radius_ticks": 1649267441664,
+              "acceleration": "0",
+              "error_bound": "1/4294967296"
+            },
+            {
+              "proper_time": "1/16",
+              "radius_ticks": 1649267441664,
+              "acceleration": "0",
+              "error_bound": "1/1073741824"
+            }
+          ],
+          "extrapolated_acceleration": "0"
+        },
+        {
+          "radius": 12,
+          "records": [
+            {
+              "proper_time": "1/8",
+              "radius_ticks": 3298534883328,
+              "acceleration": "0",
+              "error_bound": "1/4294967296"
+            },
+            {
+              "proper_time": "1/16",
+              "radius_ticks": 3298534883328,
+              "acceleration": "0",
+              "error_bound": "1/1073741824"
+            }
+          ],
+          "extrapolated_acceleration": "0"
+        }
+      ],
+      "ordinary": [
+        {
+          "radius": 3,
+          "records": [
+            {
+              "proper_time": "1/8",
+              "radius_ticks": 824613836564,
+              "acceleration": "-4971067/536870912",
+              "error_bound": "1814213627/760840571584512"
+            },
+            {
+              "proper_time": "1/16",
+              "radius_ticks": 824628749795,
+              "acceleration": "-4971037/536870912",
+              "error_bound": "113456123/190210142896128"
+            }
+          ],
+          "extrapolated_acceleration": "-4971027/536870912"
+        },
+        {
+          "radius": 6,
+          "records": [
+            {
+              "proper_time": "1/8",
+              "radius_ticks": 1649262470632,
+              "acceleration": "-621379/268435456",
+              "error_bound": "56808443/760840571584512"
+            },
+            {
+              "proper_time": "1/16",
+              "radius_ticks": 1649266198907,
+              "acceleration": "-1242757/536870912",
+              "error_bound": "3716219/190210142896128"
+            }
+          ],
+          "extrapolated_acceleration": "-1864135/805306368"
+        },
+        {
+          "radius": 12,
+          "records": [
+            {
+              "proper_time": "1/8",
+              "radius_ticks": 3298533640571,
+              "acceleration": "-1242757/2147483648",
+              "error_bound": "1946651/760840571584512"
+            },
+            {
+              "proper_time": "1/16",
+              "radius_ticks": 3298534572639,
+              "acceleration": "-310689/536870912",
+              "error_bound": "575479/380420285792256"
+            }
+          ],
+          "extrapolated_acceleration": "-3728267/6442450944"
+        }
+      ],
+      "held": [
+        {
+          "radius": 3,
+          "records": [
+            {
+              "proper_time": "1/8",
+              "radius_ticks": 824599375078,
+              "acceleration": "-17172877/1073741824",
+              "error_bound": "7209831219713/1012678800778985472"
+            },
+            {
+              "proper_time": "1/16",
+              "radius_ticks": 824625134483,
+              "acceleration": "-8586349/536870912",
+              "error_bound": "450161230337/253169700194746368"
+            }
+          ],
+          "extrapolated_acceleration": "-51517915/3221225472"
+        },
+        {
+          "radius": 6,
+          "records": [
+            {
+              "proper_time": "1/8",
+              "radius_ticks": 1649258855330,
+              "acceleration": "-4293167/1073741824",
+              "error_bound": "225142317569/1012678800778985472"
+            },
+            {
+              "proper_time": "1/16",
+              "radius_ticks": 1649265295083,
+              "acceleration": "-2146581/536870912",
+              "error_bound": "14289807233/253169700194746368"
+            }
+          ],
+          "extrapolated_acceleration": "-12879481/3221225472"
+        },
+        {
+          "radius": 12,
+          "records": [
+            {
+              "proper_time": "1/8",
+              "radius_ticks": 3298532736748,
+              "acceleration": "-536645/536870912",
+              "error_bound": "7262575457/1012678800778985472"
+            },
+            {
+              "proper_time": "1/16",
+              "radius_ticks": 3298534346683,
+              "acceleration": "-536645/536870912",
+              "error_bound": "1349893837/506339400389492736"
+            }
+          ],
+          "extrapolated_acceleration": "-536645/536870912"
+        }
+      ]
+    },
+    "measured_held_to_ordinary_at_three": "51517915/29826162",
+    "recovery_to_release": {
+      "31": {
+        "posted_counts": [
+          12,
+          10,
+          3,
+          8
+        ],
+        "single_rates": [
+          "1/3",
+          "6/11"
+        ],
+        "ordinary_error": "4/33",
+        "held_error": "20/33",
+        "predicted_extra_mass": "8/33",
+        "releases": [
+          {
+            "radius": 3,
+            "predicted_acceleration_bounds": [
+              "-25008889682702518038425264/3713820117857852388605127117",
+              "-75026669047348519417054544/11141460353566486279982756319"
+            ],
+            "extrapolated_difference": "-21691753/3221225472"
+          },
+          {
+            "radius": 6,
+            "predicted_acceleration_bounds": [
+              "-6252222420675629509606316/3713820117857852388605127117",
+              "-18756667261837129854263636/11141460353566486279982756319"
+            ],
+            "extrapolated_difference": "-1807647/1073741824"
+          },
+          {
+            "radius": 12,
+            "predicted_acceleration_bounds": [
+              "-1563055605168907377401579/3713820117857852388605127117",
+              "-4689166815459282463565909/11141460353566486279982756319"
+            ],
+            "extrapolated_difference": "-2711473/6442450944"
+          }
+        ]
+      },
+      "2026112607": {
+        "posted_counts": [
+          9,
+          11,
+          7,
+          6
+        ],
+        "single_rates": [
+          "13/33",
+          "17/33"
+        ],
+        "ordinary_error": "1/11",
+        "held_error": "5/11",
+        "predicted_extra_mass": "2/11",
+        "releases": [
+          {
+            "radius": 3,
+            "predicted_acceleration_bounds": [
+              "-6252222420675629509606316/1237940039285950796201709039",
+              "-18756667261837129854263636/3713820117855495426660918773"
+            ],
+            "extrapolated_difference": "-32537629/6442450944"
+          },
+          {
+            "radius": 6,
+            "predicted_acceleration_bounds": [
+              "-1563055605168907377401579/1237940039285950796201709039",
+              "-4689166815459282463565909/3713820117855495426660918773"
+            ],
+            "extrapolated_difference": "-8134411/6442450944"
+          },
+          {
+            "radius": 12,
+            "predicted_acceleration_bounds": [
+              "-1563055605168907377401579/4951760157143803184806836156",
+              "-4689166815459282463565909/14855280471421981706643675092"
+            ],
+            "extrapolated_difference": "-2033605/6442450944"
+          }
+        ]
+      }
+    },
+    "held_to_ordinary_source": "19/11"
+  },
+  "local_observer": {
+    "separation_m": 149597870700,
+    "local_density_source": "Eilers et al. 2019, externally fitted halo",
+    "solar_acceleration_at_au_m_s2": 0.0059300835181528,
+    "isotropic_density_contribution": [
+      {
+        "density_GeV_c2_per_cm3": 0.27,
+        "gradient_per_s2": 1.345634412496518e-31,
+        "inward_difference_m_s2": 2.0130404285012458e-20,
+        "fraction_of_solar_acceleration_at_au": 3.394624076269841e-18
+      },
+      {
+        "density_GeV_c2_per_cm3": 0.3,
+        "gradient_per_s2": 1.4951493472183536e-31,
+        "inward_difference_m_s2": 2.2367115872236067e-20,
+        "fraction_of_solar_acceleration_at_au": 3.771804529188713e-18
+      },
+      {
+        "density_GeV_c2_per_cm3": 0.33,
+        "gradient_per_s2": 1.644664281940189e-31,
+        "inward_difference_m_s2": 2.4603827459459673e-20,
+        "fraction_of_solar_acceleration_at_au": 4.1489849821075835e-18
+      }
+    ],
+    "ordinary_exterior_benchmarks": [
+      {
+        "reading": "Cassini gamma minus one",
+        "ordinary": 0,
+        "observed": 2.1e-05,
+        "uncertainty": 2.3e-05,
+        "absolute_residual_in_quoted_errors": 0.913043
+      },
+      {
+        "reading": "S2 Schwarzschild precession factor",
+        "ordinary": 1,
+        "observed": 1.1,
+        "uncertainty": 0.19,
+        "absolute_residual_in_quoted_errors": 0.526316
+      }
+    ]
+  },
+  "sparc": {
+    "table_sha256": "7d027e515441c6b4ebbf6aadee0327e6ad81156c4e8b151af2f6d62cb44c3962",
+    "galaxies": 37,
+    "oph_closer_than_isothermal": 24,
+    "summary": {
+      "oph_inner": {
+        "overlapping_intervals": 22,
+        "centers_inside_outer_error": 15,
+        "median_absolute_error_km_s": 5.116234,
+        "mean_absolute_error_km_s": 7.408591
+      },
+      "isothermal_inner": {
+        "overlapping_intervals": 14,
+        "centers_inside_outer_error": 11,
+        "median_absolute_error_km_s": 7.386551,
+        "mean_absolute_error_km_s": 9.009645
+      },
+      "oph_other_galaxies": {
+        "overlapping_intervals": 13,
+        "centers_inside_outer_error": 9,
+        "median_absolute_error_km_s": 7.554959,
+        "mean_absolute_error_km_s": 8.556802
+      }
+    },
+    "comparisons": [
+      {
+        "galaxy": "D564-8",
+        "outer_speed_km_s": 25.0,
+        "outer_speed_error_km_s": 2.05,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 22.6138356,
+            "absolute_error_km_s": 2.3861644,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": false
+          },
+          "isothermal_inner": {
+            "speed_km_s": 19.73203487,
+            "absolute_error_km_s": 5.26796513,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 28.92416329,
+            "absolute_error_km_s": 3.92416329,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          }
+        }
+      },
+      {
+        "galaxy": "D631-7",
+        "outer_speed_km_s": 57.3,
+        "outer_speed_error_km_s": 3.94,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 44.66697702,
+            "absolute_error_km_s": 12.63302298,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "isothermal_inner": {
+            "speed_km_s": 43.0588063,
+            "absolute_error_km_s": 14.2411937,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 52.1055622,
+            "absolute_error_km_s": 5.1944378,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": false
+          }
+        }
+      },
+      {
+        "galaxy": "DDO154",
+        "outer_speed_km_s": 45.5,
+        "outer_speed_error_km_s": 1.3,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 46.76866953,
+            "absolute_error_km_s": 1.26866953,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": true
+          },
+          "isothermal_inner": {
+            "speed_km_s": 41.51879815,
+            "absolute_error_km_s": 3.98120185,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 46.80549229,
+            "absolute_error_km_s": 1.30549229,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": false
+          }
+        }
+      },
+      {
+        "galaxy": "DDO161",
+        "outer_speed_km_s": 66.1,
+        "outer_speed_error_km_s": 1.31,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 60.78029696,
+            "absolute_error_km_s": 5.31970304,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "isothermal_inner": {
+            "speed_km_s": 55.73965554,
+            "absolute_error_km_s": 10.36034446,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 78.14530325,
+            "absolute_error_km_s": 12.04530325,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          }
+        }
+      },
+      {
+        "galaxy": "DDO168",
+        "outer_speed_km_s": 52.0,
+        "outer_speed_error_km_s": 2.7,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 50.38462281,
+            "absolute_error_km_s": 1.61537719,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": true
+          },
+          "isothermal_inner": {
+            "speed_km_s": 44.27708211,
+            "absolute_error_km_s": 7.72291789,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 56.33933707,
+            "absolute_error_km_s": 4.33933707,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          }
+        }
+      },
+      {
+        "galaxy": "DDO170",
+        "outer_speed_km_s": 62.2,
+        "outer_speed_error_km_s": 1.0,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 61.82986582,
+            "absolute_error_km_s": 0.37013418,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": true
+          },
+          "isothermal_inner": {
+            "speed_km_s": 55.08741689,
+            "absolute_error_km_s": 7.11258311,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 73.230345,
+            "absolute_error_km_s": 11.030345,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          }
+        }
+      },
+      {
+        "galaxy": "F574-1",
+        "outer_speed_km_s": 99.7,
+        "outer_speed_error_km_s": 5.14,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 120.56731891,
+            "absolute_error_km_s": 20.86731891,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "isothermal_inner": {
+            "speed_km_s": 94.07934736,
+            "absolute_error_km_s": 5.62065264,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": false
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 100.94667123,
+            "absolute_error_km_s": 1.24667123,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": true
+          }
+        }
+      },
+      {
+        "galaxy": "KK98-251",
+        "outer_speed_km_s": 34.2,
+        "outer_speed_error_km_s": 2.0,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 30.69082555,
+            "absolute_error_km_s": 3.50917445,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": false
+          },
+          "isothermal_inner": {
+            "speed_km_s": 26.67966454,
+            "absolute_error_km_s": 7.52033546,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 45.40897977,
+            "absolute_error_km_s": 11.20897977,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          }
+        }
+      },
+      {
+        "galaxy": "NGC0055",
+        "outer_speed_km_s": 86.5,
+        "outer_speed_error_km_s": 5.5,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 88.58179757,
+            "absolute_error_km_s": 2.08179757,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": true
+          },
+          "isothermal_inner": {
+            "speed_km_s": 78.87121433,
+            "absolute_error_km_s": 7.62878567,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": false
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 104.07266516,
+            "absolute_error_km_s": 17.57266516,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          }
+        }
+      },
+      {
+        "galaxy": "NGC0247",
+        "outer_speed_km_s": 107.0,
+        "outer_speed_error_km_s": 9.2,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 103.67760985,
+            "absolute_error_km_s": 3.32239015,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": true
+          },
+          "isothermal_inner": {
+            "speed_km_s": 89.03066129,
+            "absolute_error_km_s": 17.96933871,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 106.21549629,
+            "absolute_error_km_s": 0.78450371,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": true
+          }
+        }
+      },
+      {
+        "galaxy": "NGC0289",
+        "outer_speed_km_s": 165.0,
+        "outer_speed_error_km_s": 8.75,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 172.68612401,
+            "absolute_error_km_s": 7.68612401,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": true
+          },
+          "isothermal_inner": {
+            "speed_km_s": 167.72698933,
+            "absolute_error_km_s": 2.72698933,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": true
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 184.89316272,
+            "absolute_error_km_s": 19.89316272,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          }
+        }
+      },
+      {
+        "galaxy": "NGC1003",
+        "outer_speed_km_s": 115.0,
+        "outer_speed_error_km_s": 1.6,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 111.25198762,
+            "absolute_error_km_s": 3.74801238,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": false
+          },
+          "isothermal_inner": {
+            "speed_km_s": 98.90653214,
+            "absolute_error_km_s": 16.09346786,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 116.40140042,
+            "absolute_error_km_s": 1.40140042,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": true
+          }
+        }
+      },
+      {
+        "galaxy": "NGC2915",
+        "outer_speed_km_s": 86.5,
+        "outer_speed_error_km_s": 6.45,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 94.11829135,
+            "absolute_error_km_s": 7.61829135,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": false
+          },
+          "isothermal_inner": {
+            "speed_km_s": 80.27352272,
+            "absolute_error_km_s": 6.22647728,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": true
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 64.0531018,
+            "absolute_error_km_s": 22.4468982,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          }
+        }
+      },
+      {
+        "galaxy": "NGC3109",
+        "outer_speed_km_s": 67.3,
+        "outer_speed_error_km_s": 3.0,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 62.9155963,
+            "absolute_error_km_s": 4.3844037,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": false
+          },
+          "isothermal_inner": {
+            "speed_km_s": 50.47873017,
+            "absolute_error_km_s": 16.82126983,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 55.64754058,
+            "absolute_error_km_s": 11.65245942,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          }
+        }
+      },
+      {
+        "galaxy": "NGC3198",
+        "outer_speed_km_s": 149.0,
+        "outer_speed_error_km_s": 3.0,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 158.467789,
+            "absolute_error_km_s": 9.467789,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "isothermal_inner": {
+            "speed_km_s": 147.41346903,
+            "absolute_error_km_s": 1.58653097,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": true
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 158.43473415,
+            "absolute_error_km_s": 9.43473415,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          }
+        }
+      },
+      {
+        "galaxy": "NGC5585",
+        "outer_speed_km_s": 89.4,
+        "outer_speed_error_km_s": 2.7,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 89.67053154,
+            "absolute_error_km_s": 0.27053154,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": true
+          },
+          "isothermal_inner": {
+            "speed_km_s": 81.15724737,
+            "absolute_error_km_s": 8.24275263,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 90.77649721,
+            "absolute_error_km_s": 1.37649721,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": true
+          }
+        }
+      },
+      {
+        "galaxy": "NGC6503",
+        "outer_speed_km_s": 115.0,
+        "outer_speed_error_km_s": 10.0,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 114.52172626,
+            "absolute_error_km_s": 0.47827374,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": true
+          },
+          "isothermal_inner": {
+            "speed_km_s": 110.7944685,
+            "absolute_error_km_s": 4.2055315,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": true
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 109.33159156,
+            "absolute_error_km_s": 5.66840844,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": true
+          }
+        }
+      },
+      {
+        "galaxy": "UGC00128",
+        "outer_speed_km_s": 125.0,
+        "outer_speed_error_km_s": 5.95,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 129.78044719,
+            "absolute_error_km_s": 4.78044719,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": true
+          },
+          "isothermal_inner": {
+            "speed_km_s": 124.3288066,
+            "absolute_error_km_s": 0.6711934,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": true
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 128.53052931,
+            "absolute_error_km_s": 3.53052931,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": true
+          }
+        }
+      },
+      {
+        "galaxy": "UGC00191",
+        "outer_speed_km_s": 83.85,
+        "outer_speed_error_km_s": 1.04,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 91.52742864,
+            "absolute_error_km_s": 7.67742864,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "isothermal_inner": {
+            "speed_km_s": 78.00331083,
+            "absolute_error_km_s": 5.84668917,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 88.80526314,
+            "absolute_error_km_s": 4.95526314,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          }
+        }
+      },
+      {
+        "galaxy": "UGC00634",
+        "outer_speed_km_s": 107.5,
+        "outer_speed_error_km_s": 2.32,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 108.77580606,
+            "absolute_error_km_s": 1.27580606,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": true
+          },
+          "isothermal_inner": {
+            "speed_km_s": 96.5513801,
+            "absolute_error_km_s": 10.9486199,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 101.33549232,
+            "absolute_error_km_s": 6.16450768,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          }
+        }
+      },
+      {
+        "galaxy": "UGC00731",
+        "outer_speed_km_s": 73.9,
+        "outer_speed_error_km_s": 3.42,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 103.07822693,
+            "absolute_error_km_s": 29.17822693,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "isothermal_inner": {
+            "speed_km_s": 71.4299685,
+            "absolute_error_km_s": 2.4700315,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": true
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 85.37489133,
+            "absolute_error_km_s": 11.47489133,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          }
+        }
+      },
+      {
+        "galaxy": "UGC02259",
+        "outer_speed_km_s": 90.0,
+        "outer_speed_error_km_s": 3.0,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 95.11623389,
+            "absolute_error_km_s": 5.11623389,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "isothermal_inner": {
+            "speed_km_s": 82.61344866,
+            "absolute_error_km_s": 7.38655134,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 77.97688681,
+            "absolute_error_km_s": 12.02311319,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          }
+        }
+      },
+      {
+        "galaxy": "UGC03580",
+        "outer_speed_km_s": 124.0,
+        "outer_speed_error_km_s": 1.92,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 111.26153989,
+            "absolute_error_km_s": 12.73846011,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "isothermal_inner": {
+            "speed_km_s": 107.03530002,
+            "absolute_error_km_s": 16.96469998,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 121.72684251,
+            "absolute_error_km_s": 2.27315749,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": false
+          }
+        }
+      },
+      {
+        "galaxy": "UGC04278",
+        "outer_speed_km_s": 92.8,
+        "outer_speed_error_km_s": 8.75,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 94.04810973,
+            "absolute_error_km_s": 1.24810973,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": true
+          },
+          "isothermal_inner": {
+            "speed_km_s": 66.76948779,
+            "absolute_error_km_s": 26.03051221,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 88.32215703,
+            "absolute_error_km_s": 4.47784297,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": true
+          }
+        }
+      },
+      {
+        "galaxy": "UGC05716",
+        "outer_speed_km_s": 74.7,
+        "outer_speed_error_km_s": 2.09,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 84.07318116,
+            "absolute_error_km_s": 9.37318116,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "isothermal_inner": {
+            "speed_km_s": 69.42552845,
+            "absolute_error_km_s": 5.27447155,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 77.21079952,
+            "absolute_error_km_s": 2.51079952,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": false
+          }
+        }
+      },
+      {
+        "galaxy": "UGC05764",
+        "outer_speed_km_s": 49.9,
+        "outer_speed_error_km_s": 2.77,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 64.60273026,
+            "absolute_error_km_s": 14.70273026,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "isothermal_inner": {
+            "speed_km_s": 51.81849477,
+            "absolute_error_km_s": 1.91849477,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": true
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 49.05965847,
+            "absolute_error_km_s": 0.84034153,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": true
+          }
+        }
+      },
+      {
+        "galaxy": "UGC06818",
+        "outer_speed_km_s": 74.4,
+        "outer_speed_error_km_s": 6.0,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 54.20628837,
+            "absolute_error_km_s": 20.19371163,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "isothermal_inner": {
+            "speed_km_s": 48.34715659,
+            "absolute_error_km_s": 26.05284341,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 72.06572664,
+            "absolute_error_km_s": 2.33427336,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": true
+          }
+        }
+      },
+      {
+        "galaxy": "UGC06930",
+        "outer_speed_km_s": 108.0,
+        "outer_speed_error_km_s": 7.4,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 113.6477225,
+            "absolute_error_km_s": 5.6477225,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": true
+          },
+          "isothermal_inner": {
+            "speed_km_s": 102.02447182,
+            "absolute_error_km_s": 5.97552818,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": true
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 117.0054548,
+            "absolute_error_km_s": 9.0054548,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          }
+        }
+      },
+      {
+        "galaxy": "UGC07089",
+        "outer_speed_km_s": 79.1,
+        "outer_speed_error_km_s": 7.3,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 71.02867918,
+            "absolute_error_km_s": 8.07132082,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": false
+          },
+          "isothermal_inner": {
+            "speed_km_s": 61.9218673,
+            "absolute_error_km_s": 17.1781327,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 88.70201762,
+            "absolute_error_km_s": 9.60201762,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          }
+        }
+      },
+      {
+        "galaxy": "UGC07399",
+        "outer_speed_km_s": 106.0,
+        "outer_speed_error_km_s": 4.97,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 108.92820166,
+            "absolute_error_km_s": 2.92820166,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": true
+          },
+          "isothermal_inner": {
+            "speed_km_s": 92.09530471,
+            "absolute_error_km_s": 13.90469529,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 72.06748351,
+            "absolute_error_km_s": 33.93251649,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          }
+        }
+      },
+      {
+        "galaxy": "UGC07524",
+        "outer_speed_km_s": 79.0,
+        "outer_speed_error_km_s": 2.78,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 98.41410705,
+            "absolute_error_km_s": 19.41410705,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "isothermal_inner": {
+            "speed_km_s": 76.70589189,
+            "absolute_error_km_s": 2.29410811,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": true
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 94.42456923,
+            "absolute_error_km_s": 15.42456923,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          }
+        }
+      },
+      {
+        "galaxy": "UGC07603",
+        "outer_speed_km_s": 64.0,
+        "outer_speed_error_km_s": 2.89,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 62.38645612,
+            "absolute_error_km_s": 1.61354388,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": true
+          },
+          "isothermal_inner": {
+            "speed_km_s": 58.4353382,
+            "absolute_error_km_s": 5.5646618,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": false
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 52.42700838,
+            "absolute_error_km_s": 11.57299162,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          }
+        }
+      },
+      {
+        "galaxy": "UGC08490",
+        "outer_speed_km_s": 77.6,
+        "outer_speed_error_km_s": 3.69,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 82.38150655,
+            "absolute_error_km_s": 4.78150655,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": false
+          },
+          "isothermal_inner": {
+            "speed_km_s": 76.70959425,
+            "absolute_error_km_s": 0.89040575,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": true
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 70.04504079,
+            "absolute_error_km_s": 7.55495921,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          }
+        }
+      },
+      {
+        "galaxy": "UGC08837",
+        "outer_speed_km_s": 48.0,
+        "outer_speed_error_km_s": 3.0,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 39.316576,
+            "absolute_error_km_s": 8.683424,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "isothermal_inner": {
+            "speed_km_s": 34.74096069,
+            "absolute_error_km_s": 13.25903931,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 61.53934844,
+            "absolute_error_km_s": 13.53934844,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          }
+        }
+      },
+      {
+        "galaxy": "UGC09133",
+        "outer_speed_km_s": 229.0,
+        "outer_speed_error_km_s": 4.12,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 238.71611125,
+            "absolute_error_km_s": 9.71611125,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "isothermal_inner": {
+            "speed_km_s": 231.83999741,
+            "absolute_error_km_s": 2.83999741,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": true
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 238.58656457,
+            "absolute_error_km_s": 9.58656457,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          }
+        }
+      },
+      {
+        "galaxy": "UGC11820",
+        "outer_speed_km_s": 84.45,
+        "outer_speed_error_km_s": 1.31,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 85.01006226,
+            "absolute_error_km_s": 0.56006226,
+            "speed_intervals_overlap": true,
+            "center_in_outer_interval": true
+          },
+          "isothermal_inner": {
+            "speed_km_s": 71.20012816,
+            "absolute_error_km_s": 13.24987184,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 92.92391781,
+            "absolute_error_km_s": 8.47391781,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          }
+        }
+      },
+      {
+        "galaxy": "UGC12732",
+        "outer_speed_km_s": 98.0,
+        "outer_speed_error_km_s": 3.18,
+        "forecasts": {
+          "oph_inner": {
+            "speed_km_s": 117.39034291,
+            "absolute_error_km_s": 19.39034291,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "isothermal_inner": {
+            "speed_km_s": 86.69200223,
+            "absolute_error_km_s": 11.30799777,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          },
+          "oph_other_galaxies": {
+            "speed_km_s": 104.79916261,
+            "absolute_error_km_s": 6.79916261,
+            "speed_intervals_overlap": false,
+            "center_in_outer_interval": false
+          }
+        }
+      }
+    ],
+    "full_curve_test": {
+      "catalogue_galaxies": 175,
+      "catalogue_rings": 3391,
+      "eligible_rings": 1240,
+      "baryonic_acceleration_max_m_s2": 1.2e-11,
+      "selection_counts": {
+        "multiple_deep_rings": 115,
+        "no_deep_rings": 32,
+        "one_deep_ring": 6,
+        "quality_or_inclination": 22
+      },
+      "sigma_checks": {
+        "1": {
+          "multiring_galaxies": {
+            "baryons_above_speed": 2,
+            "compatible": 42,
+            "disjoint_intervals": 71
+          },
+          "strongest_disjoint_pair": {
+            "galaxy": "UGC06667",
+            "lower_radius_kpc": "87/50",
+            "upper_radius_kpc": "157/20",
+            "high_required_minimum_scaled": "19057354513729/653161200",
+            "low_allowed_maximum_scaled": "310862598639616/43483681625",
+            "high_required_minimum_m_s2": 9.455656554567545e-10,
+            "low_allowed_maximum_m_s2": 2.3168164099401362e-10
+          },
+          "rings_with_baryons_above_upper_speed": 5,
+          "common_a0_possible": false,
+          "catalogue_maximum_lower_m_s2": 9.455656554567545e-10,
+          "catalogue_minimum_upper_m_s2": 5.509429750700408e-14
+        },
+        "3": {
+          "multiring_galaxies": {
+            "compatible": 86,
+            "disjoint_intervals": 29
+          },
+          "strongest_disjoint_pair": {
+            "galaxy": "UGC00731",
+            "lower_radius_kpc": "181/100",
+            "upper_radius_kpc": "1091/100",
+            "high_required_minimum_scaled": "3855195168539/396326650",
+            "low_allowed_maximum_scaled": "13098979440297529/5936641369800",
+            "high_required_minimum_m_s2": 3.15240891798903e-10,
+            "low_allowed_maximum_m_s2": 7.150659546140633e-11
+          },
+          "rings_with_baryons_above_upper_speed": 0,
+          "common_a0_possible": false,
+          "catalogue_maximum_lower_m_s2": 5.373426608143619e-10,
+          "catalogue_minimum_upper_m_s2": 4.0715050325908124e-13
+        },
+        "5": {
+          "multiring_galaxies": {
+            "compatible": 105,
+            "disjoint_intervals": 10
+          },
+          "strongest_disjoint_pair": {
+            "galaxy": "UGC05764",
+            "lower_radius_kpc": "29/20",
+            "upper_radius_kpc": "29/10",
+            "high_required_minimum_scaled": "90493135532944/8238352625",
+            "low_allowed_maximum_scaled": "830565712894369/143160327000",
+            "high_required_minimum_m_s2": 3.559792750095434e-10,
+            "low_allowed_maximum_m_s2": 1.8801858149364703e-10
+          },
+          "rings_with_baryons_above_upper_speed": 0,
+          "common_a0_possible": false,
+          "catalogue_maximum_lower_m_s2": 3.559792750095434e-10,
+          "catalogue_minimum_upper_m_s2": 5.19918639198386e-12
+        }
+      },
+      "galaxies": [
+        {
+          "name": "CamB",
+          "catalogue_rings": 9,
+          "deep_rings": 9,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "baryons_above_speed",
+            "3": "disjoint_intervals",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "D512-2",
+          "catalogue_rings": 4,
+          "deep_rings": 4,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "D564-8",
+          "catalogue_rings": 6,
+          "deep_rings": 6,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "D631-7",
+          "catalogue_rings": 16,
+          "deep_rings": 16,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "baryons_above_speed",
+            "3": "disjoint_intervals",
+            "5": "disjoint_intervals"
+          }
+        },
+        {
+          "name": "DDO064",
+          "catalogue_rings": 14,
+          "deep_rings": 14,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "DDO154",
+          "catalogue_rings": 12,
+          "deep_rings": 12,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "disjoint_intervals",
+            "5": "disjoint_intervals"
+          }
+        },
+        {
+          "name": "DDO161",
+          "catalogue_rings": 31,
+          "deep_rings": 31,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "disjoint_intervals",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "DDO168",
+          "catalogue_rings": 10,
+          "deep_rings": 8,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "disjoint_intervals",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "DDO170",
+          "catalogue_rings": 8,
+          "deep_rings": 8,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "disjoint_intervals",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "ESO079-G014",
+          "catalogue_rings": 15,
+          "deep_rings": 0,
+          "selection": "no_deep_rings"
+        },
+        {
+          "name": "ESO116-G012",
+          "catalogue_rings": 15,
+          "deep_rings": 5,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "ESO444-G084",
+          "catalogue_rings": 7,
+          "deep_rings": 7,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "ESO563-G021",
+          "catalogue_rings": 30,
+          "deep_rings": 0,
+          "selection": "no_deep_rings"
+        },
+        {
+          "name": "F561-1",
+          "catalogue_rings": 6,
+          "deep_rings": 6,
+          "selection": "quality_or_inclination"
+        },
+        {
+          "name": "F563-1",
+          "catalogue_rings": 17,
+          "deep_rings": 17,
+          "selection": "quality_or_inclination"
+        },
+        {
+          "name": "F563-V1",
+          "catalogue_rings": 6,
+          "deep_rings": 6,
+          "selection": "quality_or_inclination"
+        },
+        {
+          "name": "F563-V2",
+          "catalogue_rings": 10,
+          "deep_rings": 10,
+          "selection": "quality_or_inclination"
+        },
+        {
+          "name": "F565-V2",
+          "catalogue_rings": 7,
+          "deep_rings": 7,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "F567-2",
+          "catalogue_rings": 5,
+          "deep_rings": 5,
+          "selection": "quality_or_inclination"
+        },
+        {
+          "name": "F568-1",
+          "catalogue_rings": 12,
+          "deep_rings": 12,
+          "selection": "quality_or_inclination"
+        },
+        {
+          "name": "F568-3",
+          "catalogue_rings": 18,
+          "deep_rings": 18,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "disjoint_intervals",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "F568-V1",
+          "catalogue_rings": 15,
+          "deep_rings": 15,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "F571-8",
+          "catalogue_rings": 13,
+          "deep_rings": 3,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "F571-V1",
+          "catalogue_rings": 7,
+          "deep_rings": 7,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "F574-1",
+          "catalogue_rings": 14,
+          "deep_rings": 13,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "F574-2",
+          "catalogue_rings": 5,
+          "deep_rings": 5,
+          "selection": "quality_or_inclination"
+        },
+        {
+          "name": "F579-V1",
+          "catalogue_rings": 14,
+          "deep_rings": 5,
+          "selection": "quality_or_inclination"
+        },
+        {
+          "name": "F583-1",
+          "catalogue_rings": 25,
+          "deep_rings": 25,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "disjoint_intervals",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "F583-4",
+          "catalogue_rings": 12,
+          "deep_rings": 12,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "IC2574",
+          "catalogue_rings": 34,
+          "deep_rings": 34,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "disjoint_intervals",
+            "5": "disjoint_intervals"
+          }
+        },
+        {
+          "name": "IC4202",
+          "catalogue_rings": 32,
+          "deep_rings": 0,
+          "selection": "no_deep_rings"
+        },
+        {
+          "name": "KK98-251",
+          "catalogue_rings": 15,
+          "deep_rings": 15,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC0024",
+          "catalogue_rings": 29,
+          "deep_rings": 4,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC0055",
+          "catalogue_rings": 21,
+          "deep_rings": 13,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC0100",
+          "catalogue_rings": 21,
+          "deep_rings": 12,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC0247",
+          "catalogue_rings": 26,
+          "deep_rings": 26,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "disjoint_intervals",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC0289",
+          "catalogue_rings": 28,
+          "deep_rings": 16,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC0300",
+          "catalogue_rings": 25,
+          "deep_rings": 18,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC0801",
+          "catalogue_rings": 13,
+          "deep_rings": 2,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC0891",
+          "catalogue_rings": 18,
+          "deep_rings": 0,
+          "selection": "no_deep_rings"
+        },
+        {
+          "name": "NGC1003",
+          "catalogue_rings": 36,
+          "deep_rings": 28,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "disjoint_intervals",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC1090",
+          "catalogue_rings": 24,
+          "deep_rings": 5,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC1705",
+          "catalogue_rings": 14,
+          "deep_rings": 9,
+          "selection": "quality_or_inclination"
+        },
+        {
+          "name": "NGC2366",
+          "catalogue_rings": 26,
+          "deep_rings": 26,
+          "selection": "quality_or_inclination"
+        },
+        {
+          "name": "NGC2403",
+          "catalogue_rings": 73,
+          "deep_rings": 20,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC2683",
+          "catalogue_rings": 11,
+          "deep_rings": 4,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC2841",
+          "catalogue_rings": 50,
+          "deep_rings": 11,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "disjoint_intervals",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC2903",
+          "catalogue_rings": 34,
+          "deep_rings": 2,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC2915",
+          "catalogue_rings": 30,
+          "deep_rings": 24,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC2955",
+          "catalogue_rings": 24,
+          "deep_rings": 0,
+          "selection": "no_deep_rings"
+        },
+        {
+          "name": "NGC2976",
+          "catalogue_rings": 27,
+          "deep_rings": 0,
+          "selection": "no_deep_rings"
+        },
+        {
+          "name": "NGC2998",
+          "catalogue_rings": 13,
+          "deep_rings": 1,
+          "selection": "one_deep_ring",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC3109",
+          "catalogue_rings": 25,
+          "deep_rings": 25,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "disjoint_intervals",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC3198",
+          "catalogue_rings": 43,
+          "deep_rings": 14,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC3521",
+          "catalogue_rings": 41,
+          "deep_rings": 0,
+          "selection": "no_deep_rings"
+        },
+        {
+          "name": "NGC3726",
+          "catalogue_rings": 12,
+          "deep_rings": 3,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC3741",
+          "catalogue_rings": 21,
+          "deep_rings": 21,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC3769",
+          "catalogue_rings": 12,
+          "deep_rings": 5,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC3877",
+          "catalogue_rings": 13,
+          "deep_rings": 0,
+          "selection": "no_deep_rings"
+        },
+        {
+          "name": "NGC3893",
+          "catalogue_rings": 10,
+          "deep_rings": 0,
+          "selection": "no_deep_rings"
+        },
+        {
+          "name": "NGC3917",
+          "catalogue_rings": 17,
+          "deep_rings": 1,
+          "selection": "one_deep_ring",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC3949",
+          "catalogue_rings": 7,
+          "deep_rings": 0,
+          "selection": "no_deep_rings"
+        },
+        {
+          "name": "NGC3953",
+          "catalogue_rings": 8,
+          "deep_rings": 0,
+          "selection": "no_deep_rings"
+        },
+        {
+          "name": "NGC3972",
+          "catalogue_rings": 10,
+          "deep_rings": 0,
+          "selection": "no_deep_rings"
+        },
+        {
+          "name": "NGC3992",
+          "catalogue_rings": 9,
+          "deep_rings": 2,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC4010",
+          "catalogue_rings": 12,
+          "deep_rings": 0,
+          "selection": "no_deep_rings"
+        },
+        {
+          "name": "NGC4013",
+          "catalogue_rings": 36,
+          "deep_rings": 11,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC4051",
+          "catalogue_rings": 7,
+          "deep_rings": 0,
+          "selection": "no_deep_rings"
+        },
+        {
+          "name": "NGC4068",
+          "catalogue_rings": 6,
+          "deep_rings": 6,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC4085",
+          "catalogue_rings": 7,
+          "deep_rings": 0,
+          "selection": "no_deep_rings"
+        },
+        {
+          "name": "NGC4088",
+          "catalogue_rings": 12,
+          "deep_rings": 0,
+          "selection": "no_deep_rings"
+        },
+        {
+          "name": "NGC4100",
+          "catalogue_rings": 24,
+          "deep_rings": 2,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC4138",
+          "catalogue_rings": 7,
+          "deep_rings": 1,
+          "selection": "one_deep_ring",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC4157",
+          "catalogue_rings": 17,
+          "deep_rings": 1,
+          "selection": "one_deep_ring",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC4183",
+          "catalogue_rings": 23,
+          "deep_rings": 10,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC4214",
+          "catalogue_rings": 14,
+          "deep_rings": 7,
+          "selection": "quality_or_inclination"
+        },
+        {
+          "name": "NGC4217",
+          "catalogue_rings": 19,
+          "deep_rings": 0,
+          "selection": "no_deep_rings"
+        },
+        {
+          "name": "NGC4389",
+          "catalogue_rings": 6,
+          "deep_rings": 0,
+          "selection": "quality_or_inclination"
+        },
+        {
+          "name": "NGC4559",
+          "catalogue_rings": 32,
+          "deep_rings": 11,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC5005",
+          "catalogue_rings": 18,
+          "deep_rings": 0,
+          "selection": "no_deep_rings"
+        },
+        {
+          "name": "NGC5033",
+          "catalogue_rings": 22,
+          "deep_rings": 6,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC5055",
+          "catalogue_rings": 28,
+          "deep_rings": 8,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC5371",
+          "catalogue_rings": 19,
+          "deep_rings": 0,
+          "selection": "no_deep_rings"
+        },
+        {
+          "name": "NGC5585",
+          "catalogue_rings": 24,
+          "deep_rings": 9,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC5907",
+          "catalogue_rings": 19,
+          "deep_rings": 5,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC5985",
+          "catalogue_rings": 33,
+          "deep_rings": 0,
+          "selection": "no_deep_rings"
+        },
+        {
+          "name": "NGC6015",
+          "catalogue_rings": 44,
+          "deep_rings": 14,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC6195",
+          "catalogue_rings": 23,
+          "deep_rings": 0,
+          "selection": "no_deep_rings"
+        },
+        {
+          "name": "NGC6503",
+          "catalogue_rings": 31,
+          "deep_rings": 19,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC6674",
+          "catalogue_rings": 15,
+          "deep_rings": 7,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "disjoint_intervals",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC6789",
+          "catalogue_rings": 4,
+          "deep_rings": 1,
+          "selection": "one_deep_ring",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "NGC6946",
+          "catalogue_rings": 58,
+          "deep_rings": 0,
+          "selection": "no_deep_rings"
+        },
+        {
+          "name": "NGC7331",
+          "catalogue_rings": 36,
+          "deep_rings": 0,
+          "selection": "no_deep_rings"
+        },
+        {
+          "name": "NGC7793",
+          "catalogue_rings": 46,
+          "deep_rings": 0,
+          "selection": "no_deep_rings"
+        },
+        {
+          "name": "NGC7814",
+          "catalogue_rings": 18,
+          "deep_rings": 0,
+          "selection": "no_deep_rings"
+        },
+        {
+          "name": "PGC51017",
+          "catalogue_rings": 6,
+          "deep_rings": 6,
+          "selection": "quality_or_inclination"
+        },
+        {
+          "name": "UGC00128",
+          "catalogue_rings": 22,
+          "deep_rings": 22,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "disjoint_intervals",
+            "5": "disjoint_intervals"
+          }
+        },
+        {
+          "name": "UGC00191",
+          "catalogue_rings": 9,
+          "deep_rings": 3,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "disjoint_intervals",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC00634",
+          "catalogue_rings": 4,
+          "deep_rings": 4,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC00731",
+          "catalogue_rings": 12,
+          "deep_rings": 12,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "disjoint_intervals",
+            "5": "disjoint_intervals"
+          }
+        },
+        {
+          "name": "UGC00891",
+          "catalogue_rings": 5,
+          "deep_rings": 5,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "disjoint_intervals",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC01230",
+          "catalogue_rings": 11,
+          "deep_rings": 10,
+          "selection": "quality_or_inclination"
+        },
+        {
+          "name": "UGC01281",
+          "catalogue_rings": 25,
+          "deep_rings": 23,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC02023",
+          "catalogue_rings": 5,
+          "deep_rings": 4,
+          "selection": "quality_or_inclination"
+        },
+        {
+          "name": "UGC02259",
+          "catalogue_rings": 8,
+          "deep_rings": 8,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "disjoint_intervals",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC02455",
+          "catalogue_rings": 8,
+          "deep_rings": 0,
+          "selection": "quality_or_inclination"
+        },
+        {
+          "name": "UGC02487",
+          "catalogue_rings": 17,
+          "deep_rings": 4,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC02885",
+          "catalogue_rings": 19,
+          "deep_rings": 3,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC02916",
+          "catalogue_rings": 43,
+          "deep_rings": 0,
+          "selection": "no_deep_rings"
+        },
+        {
+          "name": "UGC02953",
+          "catalogue_rings": 115,
+          "deep_rings": 14,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC03205",
+          "catalogue_rings": 48,
+          "deep_rings": 3,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC03546",
+          "catalogue_rings": 30,
+          "deep_rings": 1,
+          "selection": "one_deep_ring",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC03580",
+          "catalogue_rings": 47,
+          "deep_rings": 9,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "disjoint_intervals",
+            "5": "disjoint_intervals"
+          }
+        },
+        {
+          "name": "UGC04278",
+          "catalogue_rings": 25,
+          "deep_rings": 25,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC04305",
+          "catalogue_rings": 22,
+          "deep_rings": 21,
+          "selection": "quality_or_inclination"
+        },
+        {
+          "name": "UGC04325",
+          "catalogue_rings": 8,
+          "deep_rings": 2,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC04483",
+          "catalogue_rings": 8,
+          "deep_rings": 8,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC04499",
+          "catalogue_rings": 9,
+          "deep_rings": 8,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC05005",
+          "catalogue_rings": 11,
+          "deep_rings": 11,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC05253",
+          "catalogue_rings": 73,
+          "deep_rings": 5,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC05414",
+          "catalogue_rings": 6,
+          "deep_rings": 4,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC05716",
+          "catalogue_rings": 12,
+          "deep_rings": 12,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "disjoint_intervals",
+            "5": "disjoint_intervals"
+          }
+        },
+        {
+          "name": "UGC05721",
+          "catalogue_rings": 23,
+          "deep_rings": 10,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC05750",
+          "catalogue_rings": 11,
+          "deep_rings": 11,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC05764",
+          "catalogue_rings": 10,
+          "deep_rings": 10,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "disjoint_intervals",
+            "5": "disjoint_intervals"
+          }
+        },
+        {
+          "name": "UGC05829",
+          "catalogue_rings": 11,
+          "deep_rings": 11,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC05918",
+          "catalogue_rings": 8,
+          "deep_rings": 8,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC05986",
+          "catalogue_rings": 15,
+          "deep_rings": 5,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC05999",
+          "catalogue_rings": 5,
+          "deep_rings": 5,
+          "selection": "quality_or_inclination"
+        },
+        {
+          "name": "UGC06399",
+          "catalogue_rings": 9,
+          "deep_rings": 9,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC06446",
+          "catalogue_rings": 17,
+          "deep_rings": 15,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC06614",
+          "catalogue_rings": 13,
+          "deep_rings": 4,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC06628",
+          "catalogue_rings": 7,
+          "deep_rings": 6,
+          "selection": "quality_or_inclination"
+        },
+        {
+          "name": "UGC06667",
+          "catalogue_rings": 9,
+          "deep_rings": 9,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "disjoint_intervals",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC06786",
+          "catalogue_rings": 45,
+          "deep_rings": 5,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC06787",
+          "catalogue_rings": 71,
+          "deep_rings": 5,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC06818",
+          "catalogue_rings": 8,
+          "deep_rings": 6,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC06917",
+          "catalogue_rings": 11,
+          "deep_rings": 4,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC06923",
+          "catalogue_rings": 6,
+          "deep_rings": 0,
+          "selection": "no_deep_rings"
+        },
+        {
+          "name": "UGC06930",
+          "catalogue_rings": 10,
+          "deep_rings": 6,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC06973",
+          "catalogue_rings": 9,
+          "deep_rings": 0,
+          "selection": "quality_or_inclination"
+        },
+        {
+          "name": "UGC06983",
+          "catalogue_rings": 17,
+          "deep_rings": 13,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC07089",
+          "catalogue_rings": 12,
+          "deep_rings": 11,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC07125",
+          "catalogue_rings": 13,
+          "deep_rings": 13,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC07151",
+          "catalogue_rings": 11,
+          "deep_rings": 2,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC07232",
+          "catalogue_rings": 4,
+          "deep_rings": 0,
+          "selection": "no_deep_rings"
+        },
+        {
+          "name": "UGC07261",
+          "catalogue_rings": 7,
+          "deep_rings": 4,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC07323",
+          "catalogue_rings": 10,
+          "deep_rings": 0,
+          "selection": "no_deep_rings"
+        },
+        {
+          "name": "UGC07399",
+          "catalogue_rings": 10,
+          "deep_rings": 6,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC07524",
+          "catalogue_rings": 31,
+          "deep_rings": 31,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "disjoint_intervals",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC07559",
+          "catalogue_rings": 7,
+          "deep_rings": 7,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC07577",
+          "catalogue_rings": 9,
+          "deep_rings": 9,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC07603",
+          "catalogue_rings": 12,
+          "deep_rings": 7,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC07608",
+          "catalogue_rings": 8,
+          "deep_rings": 8,
+          "selection": "quality_or_inclination"
+        },
+        {
+          "name": "UGC07690",
+          "catalogue_rings": 7,
+          "deep_rings": 2,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC07866",
+          "catalogue_rings": 7,
+          "deep_rings": 7,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC08286",
+          "catalogue_rings": 17,
+          "deep_rings": 17,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "disjoint_intervals",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC08490",
+          "catalogue_rings": 30,
+          "deep_rings": 21,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC08550",
+          "catalogue_rings": 11,
+          "deep_rings": 10,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC08699",
+          "catalogue_rings": 41,
+          "deep_rings": 3,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC08837",
+          "catalogue_rings": 8,
+          "deep_rings": 8,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC09037",
+          "catalogue_rings": 22,
+          "deep_rings": 3,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC09133",
+          "catalogue_rings": 68,
+          "deep_rings": 19,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "disjoint_intervals",
+            "5": "disjoint_intervals"
+          }
+        },
+        {
+          "name": "UGC09992",
+          "catalogue_rings": 5,
+          "deep_rings": 5,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC10310",
+          "catalogue_rings": 7,
+          "deep_rings": 7,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC11455",
+          "catalogue_rings": 36,
+          "deep_rings": 0,
+          "selection": "no_deep_rings"
+        },
+        {
+          "name": "UGC11557",
+          "catalogue_rings": 12,
+          "deep_rings": 0,
+          "selection": "no_deep_rings"
+        },
+        {
+          "name": "UGC11820",
+          "catalogue_rings": 10,
+          "deep_rings": 10,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "disjoint_intervals",
+            "5": "disjoint_intervals"
+          }
+        },
+        {
+          "name": "UGC11914",
+          "catalogue_rings": 65,
+          "deep_rings": 0,
+          "selection": "no_deep_rings"
+        },
+        {
+          "name": "UGC12506",
+          "catalogue_rings": 31,
+          "deep_rings": 9,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "compatible",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC12632",
+          "catalogue_rings": 15,
+          "deep_rings": 15,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "disjoint_intervals",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGC12732",
+          "catalogue_rings": 16,
+          "deep_rings": 16,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGCA281",
+          "catalogue_rings": 7,
+          "deep_rings": 5,
+          "selection": "quality_or_inclination"
+        },
+        {
+          "name": "UGCA442",
+          "catalogue_rings": 8,
+          "deep_rings": 8,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "disjoint_intervals",
+            "5": "compatible"
+          }
+        },
+        {
+          "name": "UGCA444",
+          "catalogue_rings": 36,
+          "deep_rings": 36,
+          "selection": "multiple_deep_rings",
+          "one_normalization_for_all_deep_rings": {
+            "1": "disjoint_intervals",
+            "3": "compatible",
+            "5": "compatible"
+          }
+        }
+      ]
+    }
+  }
+}

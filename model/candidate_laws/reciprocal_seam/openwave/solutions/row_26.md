@@ -1,5 +1,7 @@
 # Row 26 · Newton limit
 
+A frozen receiver predicts the signed source from its errors on all 132 openings. On the separate spherical-dust control this type of test forecasts differential inward fall on two journeys at radii 3, 6 and 12. Reciprocal Seam still needs the source on proper-volume geometry with the required moving-frame and exterior response. [Finite equation, replay and holds](../experiments/shared_source_closure/GRAVITY_CHAIN.md)
+
 One boundary charge fixes the ordinary probabilities of all 656 interior histories through the number of possible exterior completions. This closes information stationarity on the seven-owner aperture for every allowed reweighting. The full exchange orbit at the rim changes in the opposite direction to the required proper area. One native tripod needs at least 0.098076 hop of absolute tolerance for a Euclidean range interpretation. The source-to-proper-range implication remains open. [Same-source measurements and controls](../experiments/shared_source_closure/LOCAL_READERS.md)
 
 **11 December · Open.** OpenWave credits attractive inverse-square acceleration through any route, and an unfitted model coupling for credit on the strength. Observer 1597173365 can localize a shared source signal in seven owners. At the neighbouring guard the measured unit-link shell response misses the inverse-square dilation. A calibrated proper radial response would connect the source to released probes. [Native aperture, shell comparison and exterior theorem](../experiments/shared_source_closure/README.md)

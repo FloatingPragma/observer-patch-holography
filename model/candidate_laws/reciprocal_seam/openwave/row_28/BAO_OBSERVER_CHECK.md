@@ -1,5 +1,7 @@
 # What does the BAO disagreement actually test?
 
+The seven-owner source experiment gives a signed modular charge from a measured change in reconstruction errors. Predicting an acoustic-scale discrepancy with that source requires its effective mean energy, pressure and evolution on the survey observers’ past. The existing rate substitution and ruler-free comparison below use a common expansion history. [Receiver experiment and cosmological premise](../experiments/shared_source_closure/GRAVITY_CHAIN.md)
+
 **Changing the vacuum-rate number alone cannot explain a directional BAO discrepancy.** On the fixed Level 202 OPH branch, the mechanism relates the recoverable horizon capacity to its proper area. The larger this area, the smaller the vacuum curvature. If the measured whole screen is this horizon and the area calibration holds, the theorem fixes \(\Lambda=12\pi/A_H\) and the vacuum rate \(H_\Lambda=55.27\) km/s/Mpc, rather than fitting either to BAO. In flat ΛCDM the vacuum term is a parameter inferred from measurements, not a microphysical prediction. Those are different mechanisms. It does not follow that the OPH formula already matches each astronomical reading. [Horizon calculation](README.md) · [Finite theorem](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean#L32)
 
 ## A check without the size of the early sound ruler

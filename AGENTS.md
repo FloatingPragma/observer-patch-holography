@@ -20,6 +20,8 @@ Double-check an exclusion with an independent derivation, implementation or dete
 
 ## Closing a physical premise
 
+In a gravity comparison, freeze the reconstruction rule on ordinary records. Measure which shared report another observer can recover, how its signed modular contribution changes, and the independent proper geometry to which the theorem applies. Distinguish information retained within an overlap from the number of settled boundaries through a surveyed region. [A measured recovery source and its finite curvature bound](model/candidate_laws/reciprocal_seam/openwave/experiments/shared_source_closure/GRAVITY_CHAIN.md)
+
 Ports, seams and cells are computing hardware. Observers reconstruct distance, time, fields and particles from their shared records. Compare those records with laboratory or astronomical observations through calibrated readers. An internal amplitude, coordinate, scheduler tick or cell count enters a physical inference through its demonstrated relation to what observers can read.
 
 When a benchmark describes an observer-independent state, start with the readings that would establish the physical effect. Specify who prepares, reads and compares the records. Keep the held-out prediction and any other measurable criterion. If legacy wording and the OPH interpretation imply different readings, explain the difference and identify the comparison that would decide it.

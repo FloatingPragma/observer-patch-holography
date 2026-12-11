@@ -59,15 +59,15 @@ def light(mu, start, end, momentum, steps, launch_time=0.0):
     return rk4(derivative, start, end - start, steps, (launch_time, momentum))
 
 
-def released(mu, mass, duration, steps):
+def released(mu, mass, duration, steps, *, radius=INNER):
     """Advance r,p,t by the massive clock's own elapsed proper time."""
-    p0, _ = stationary(INNER, mu, mass)
+    p0, _ = stationary(radius, mu, mass)
     def derivative(_, state):
         r, p, _ = state
         v = velocity(mu, r)
         gamma = hypot(mass, p) / mass
         return v * gamma + p / mass, gamma * v * p / (2 * r), gamma
-    return rk4(derivative, 0.0, duration, steps, (float(INNER), p0, 0.0))
+    return rk4(derivative, 0.0, duration, steps, (float(radius), p0, 0.0))
 
 
 def number(iv, q):

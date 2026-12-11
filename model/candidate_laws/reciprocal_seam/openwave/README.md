@@ -1,5 +1,7 @@
 # Reciprocal Seam OpenWave research
 
+The signed change in a receiver’s reconstruction error predicts the shared modular charge inside a seven-owner region. The finite curvature theorem identifies the proper-area and frame tests for OW-19 and OW-26. The deep-profile comparison checks every eligible ring in the SPARC catalogue, including galaxies whose radii require incompatible normalizations. [Observer equation, experiments and measured limits](experiments/shared_source_closure/GRAVITY_CHAIN.md)
+
 **[All 31 OpenWave decisions, 11 December 2026](ASSESSMENT_20261211.md).** The local assessment is 1 Demonstrated, 8 Partial and 22 Open. The latest studies distinguish charged kinetic inertia from a rest-energy offset, and a change in scattering or source energy from a gravitational response. Each row names the reading that would settle its open premise.
 
 On three enrolled Level 202 faces, electric-field measurements bounded the probability of exactly one quantum in the three selected modes at 92.29% or higher after the source herald. A classical coherent pulse with the same mean energy gave a different coincidence reading. [Can receivers count one quantum of radiation?](row_29/occupation_counters/README.md)
