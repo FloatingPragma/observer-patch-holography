@@ -2,6 +2,7 @@
 
 from collections import Counter
 from fractions import Fraction as Q
+from itertools import combinations
 
 from ..modular_shell_response import rings
 
@@ -20,11 +21,29 @@ def a0_bounds(row, sigma):
     return low**2 / (r*b), high**2 / (r*b)
 
 
+def shape_witness(rows, sigma):
+    """Find two speed intervals outside every nonnegative mixture of b and sqrt(r*b)."""
+    intervals = []
+    for radius, speed, error, baryons in rows:
+        low = max(0, speed - sigma*error)**2
+        high = (speed + sigma*error)**2
+        intervals.append((radius, baryons, low, high))
+    for (r1, b1, low1, high1), (r2, b2, low2, high2) in combinations(intervals, 2):
+        # Compare to both endpoints of the allowed squared-speed ratio.
+        # All factors are nonnegative, so squaring the second comparison is exact.
+        if high2*b1 < low1*b2 and high2**2*r1*b1 < low1**2*r2*b2:
+            return dict(radii_kpc=[str(r1), str(r2)], outer_speed="below_both_profiles")
+        if low2*b1 > high1*b2 and low2**2*r1*b1 > high1**2*r2*b2:
+            return dict(radii_kpc=[str(r1), str(r2)], outer_speed="above_both_profiles")
+    return None
+
+
 def all_curves():
     _, data = rings.catalogue(all_galaxies=True)
     _, quality = rings.catalogue()
     categories = Counter()
     tests = {k: Counter() for k in (1, 3, 5)}
+    shape_exclusions = {k: {} for k in tests}
     most_separated = {k: (Q(0), None) for k in tests}
     common = {k: [None, None, 0] for k in tests}
     galaxies = []
@@ -61,6 +80,9 @@ def all_curves():
                 common[k][1] = hi[1][1] if old_high is None else min(old_high, hi[1][1])
             if category == "multiple_deep_rings":
                 tally[verdict] += 1
+                witness = shape_witness(eligible, k)
+                if witness is not None:
+                    shape_exclusions[k][name] = witness
             verdicts[str(k)] = verdict
             if verdict == "disjoint_intervals":
                 gap = lo[1][0]-hi[1][1]
@@ -76,6 +98,7 @@ def all_curves():
         low, high, empty = common[k]
         survey[str(k)] = dict(multiring_galaxies=dict(sorted(tally.items())),
                               strongest_disjoint_pair=most_separated[k][1],
+                              pairs_excluding_all_common_scales=shape_exclusions[k],
                               rings_with_baryons_above_upper_speed=empty,
                               common_a0_possible=empty == 0 and low <= high,
                               catalogue_maximum_lower_m_s2=float(low*ACCELERATION),

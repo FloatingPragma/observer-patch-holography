@@ -180,4 +180,35 @@ theorem ugc05764_two_rings (A v₁ v₂ : ℝ)
   norm_num at lower upper
   linarith
 
+/-- A common nonnegative mixture inherits a lower bound on the two radial responses. -/
+theorem two_profile_ratio {a b c x₁ x₂ s₁ s₂ v₁ v₂ : ℝ}
+    (ha : 0 ≤ a) (hb : 0 ≤ b) (hx : c*x₁ ≤ x₂) (hs : c*s₁ ≤ s₂)
+    (inner : v₁^2 = a*x₁ + b*s₁) (outer : v₂^2 = a*x₂ + b*s₂) :
+    c*v₁^2 ≤ v₂^2 := by
+  calc
+    c*v₁^2 = a*(c*x₁) + b*(c*s₁) := by rw [inner]; ring
+    _ ≤ a*x₂ + b*s₂ := add_le_add (mul_le_mul_of_nonneg_left hx ha)
+      (mul_le_mul_of_nonneg_left hs hb)
+    _ = v₂^2 := outer.symm
+
+/-- UGC05764's two radial shapes already conflict when the disk/gas weight
+is anywhere in [0,2]. The common baryon and deep-source coefficients are free. -/
+theorem ugc05764_shape (y a b v₁ v₂ : ℝ) (hy : 0 ≤ y) (hy' : y ≤ 2)
+    (ha : 0 ≤ a) (hb : 0 ≤ b) (h₁ : 46.15 ≤ v₁) (h₂ : 0 ≤ v₂) (h₂' : v₂ ≤ 58.10)
+    (inner : v₁^2 = a*(12.81^2 + y*11.24^2) + b*Real.sqrt (1.45*(12.81^2 + y*11.24^2)))
+    (outer : v₂^2 = a*(20.71^2 + y*11.38^2) + b*Real.sqrt (2.90*(20.71^2 + y*11.38^2))) :
+    False := by
+  let x₁ := 12.81^2 + y*11.24^2
+  let x₂ := 20.71^2 + y*11.38^2
+  have pos : 0 ≤ x₁ := by dsimp [x₁]; linarith
+  have baryon : (33/20)*x₁ ≤ x₂ := by dsimp [x₁, x₂]; linarith
+  have radicands : (33/20)^2 * (1.45*x₁) ≤ 2.90*x₂ := by linarith
+  have excess : (33/20)*Real.sqrt (1.45*x₁) ≤ Real.sqrt (2.90*x₂) := by
+    have bound := Real.sqrt_le_sqrt radicands
+    rwa [Real.sqrt_mul (sq_nonneg _), Real.sqrt_sq (by norm_num : (0:ℝ) ≤ 33/20)] at bound
+  have shape := two_profile_ratio ha hb baryon excess inner outer
+  have lower := pow_le_pow_left₀ (by norm_num : (0:ℝ) ≤ 46.15) h₁ 2
+  have upper := pow_le_pow_left₀ h₂ h₂' 2
+  linarith
+
 end GravitySourceChain

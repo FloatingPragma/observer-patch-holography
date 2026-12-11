@@ -8,6 +8,7 @@ from pathlib import Path
 import pytest
 
 from model.candidate_laws.reciprocal_seam.openwave.experiments.modular_shell_response import rings
+from model.candidate_laws.reciprocal_seam.openwave.experiments.shared_source_closure.deep_curves import shape_witness
 
 
 HERE = Path(__file__).resolve().parent
@@ -94,3 +95,17 @@ def test_disjoint_rotation_curve_with_catalogue_decimals():
     assert minimum == Q(witness["high_required_minimum_scaled"])
     assert maximum == Q(witness["low_allowed_maximum_scaled"])
     assert minimum > maximum
+
+
+def test_common_scale_exclusions_and_exact_endpoints():
+    full = json.loads((HERE / "gravity-chain.json").read_bytes())["sparc"]["full_curve_test"]
+    exclusions = [full["sigma_checks"][k]["pairs_excluding_all_common_scales"] for k in ("1", "3", "5")]
+    assert [len(items) for items in exclusions] == [55, 18, 8]
+    assert set(exclusions[2]) <= set(exclusions[1]) <= set(exclusions[0])
+    assert "UGC05764" in exclusions[2]
+    inner = (Q(1), Q(2), Q(0), Q(4))
+    # At r=4 and b=1 the two pure terms give outer speeds 1 and 2.
+    for speed in (Q(1), Q(3, 2), Q(2)):
+        assert shape_witness([inner, (Q(4), speed, Q(0), Q(1))], 5) is None
+    for speed, side in ((Q(1, 2), "below_both_profiles"), (Q(3), "above_both_profiles")):
+        assert shape_witness([inner, (Q(4), speed, Q(0), Q(1))], 5)["outer_speed"] == side
