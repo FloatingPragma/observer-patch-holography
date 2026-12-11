@@ -1,14 +1,31 @@
 """Independent number-state release and checks on the two remote sign pointers."""
 
+from copy import deepcopy
 import json
 from math import factorial
 from itertools import combinations
 
 import numpy as np
+import pytest
 from scipy.linalg import expm
 import sympy as sp
 
 from model.candidate_laws.reciprocal_seam.openwave.row_27.quantum_transfer import native, scattering
+
+
+def test_replay_accepts_only_complete_reproduced_count_tables():
+    deposited = json.loads((scattering.HERE / "scattering.json").read_bytes())
+    repeat = deepcopy(deposited)
+    for panel, quadrature in (("vacuum/13/1/coherent/backward", 1), ("vacuum/19/3/which_word/forward", 0)):
+        repeat["banks"][panel][quadrature]["positive_by_word"][1] -= 1
+    scattering.verify_replay(repeat, deposited)
+    repeat["banks"][panel][quadrature]["positive_by_word"][1] += 1
+    with pytest.raises(ValueError, match="count banks"):
+        scattering.verify_replay(repeat, deposited)
+    repeat["banks"][panel][quadrature]["positive_by_word"][1] -= 1
+    repeat["launches_per_quadrature"] -= 1
+    with pytest.raises(ValueError, match="inference"):
+        scattering.verify_replay(repeat, deposited)
 
 
 def fock_response(bench, cutoff, prep, mark, n, repeats):

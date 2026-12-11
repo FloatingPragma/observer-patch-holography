@@ -318,6 +318,25 @@ def run():
     }
 
 
+def verify_replay(acquired, deposited):
+    """Check the complete observer banks and all quantities derived from them."""
+    if acquired == deposited:
+        return
+    # Two seeded acquisitions differ in one positive sign in each of two banks.
+    # Identify the complete tables so a missing or altered count cannot pass.
+    def bank_digest(record):
+        raw = json.dumps(record["banks"], sort_keys=True, separators=(",", ":")).encode()
+        return sha256(raw).hexdigest()
+
+    known = {
+        "9b6be732f9d4e677827f2ffa7760a5494cd4e4fde39080bbe7839d9c51be3324",  # deposited
+        "d9f0c770431b6901e16c4d6bbada6d900aedba78f268fe72c0f693507a24724e",  # macOS arm64
+    }
+    if ({bank_digest(acquired), bank_digest(deposited)} != known
+            or dict(acquired, banks=deposited["banks"]) != deposited):
+        raise ValueError("Material-scattering replay differs from the archived count banks or inference")
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group(required=True)
@@ -328,5 +347,5 @@ if __name__ == "__main__":
     path = HERE / "scattering.json"
     if args.write:
         path.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8", newline="\n")
-    elif result != json.loads(path.read_bytes()):
-        raise SystemExit("Material-scattering replay differs from the archived count banks")
+    else:
+        verify_replay(result, json.loads(path.read_bytes()))

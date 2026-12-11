@@ -41,6 +41,20 @@ def test_a_phase_needs_visibility_and_a_calibrated_branch():
         spec.phase_intervals({**record, "parked_X_yes": spec.SHOTS // 2})
 
 
+@pytest.mark.parametrize("bank", ["marked_Y_yes", "held_Y_yes"])
+def test_gain_ceiling_must_admit_the_recorded_phases(bank):
+    data = json.loads((spec.HERE / "spectroscopy.json").read_bytes())
+    receiver = data["panels"]["native/receiver"]
+    with pytest.raises(ValueError, match="exceeds the calibrated gain ceiling"):
+        spec.phase_intervals({**receiver, "phase_absolute_ceiling_nanorad": 0}, bank)
+
+
+def test_boolean_is_not_a_detector_count():
+    record = independent_trace([0.516, 0.763, 0.961])
+    with pytest.raises(ValueError, match="binary count"):
+        spec.phase_intervals({**record, "parked_Y_yes": False})
+
+
 def test_clock_replacement_and_field_intervention_have_different_signatures():
     result = json.loads((spec.HERE / "spectroscopy.json").read_bytes())
     slow = result["common_scale_from_slow_receiver_hand_billionths"]

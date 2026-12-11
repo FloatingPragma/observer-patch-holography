@@ -65,10 +65,11 @@ def acquisition(room, pilot, route, tag, held):
 
 
 def phase_intervals(record, key="marked_Y_yes"):
-    if not 0 <= record["phase_absolute_ceiling_nanorad"] / SCALE < math.pi / 2:
+    ceiling = record["phase_absolute_ceiling_nanorad"] / SCALE
+    if not 0 <= ceiling < math.pi / 2:
         raise ValueError("The gain calibration does not select a single sine branch")
     readings = [record["parked_X_yes"], record["parked_Y_yes"], *record[key]]
-    if any(not isinstance(n, int) or not 0 <= n <= SHOTS for n in readings):
+    if any(type(n) is not int or not 0 <= n <= SHOTS for n in readings):
         raise ValueError("A binary count is outside its incident bank")
     vis = 2 * record["parked_X_yes"] / SHOTS - 1
     sine = 2 * np.array(record[key]) / SHOTS - 1
@@ -81,7 +82,12 @@ def phase_intervals(record, key="marked_Y_yes"):
                        for s in (-1, 1) for t in (-1, 1)])
     if np.max(abs(bounds)) >= 1:
         raise ValueError("The sine reading does not resolve a single phase interval")
-    return np.arcsin(np.stack([bounds.min(axis=0), bounds.max(axis=0)], axis=1))
+    intervals = np.arcsin(np.stack([bounds.min(axis=0), bounds.max(axis=0)], axis=1))
+    intervals[:, 0] = np.maximum(intervals[:, 0], -ceiling)
+    intervals[:, 1] = np.minimum(intervals[:, 1], ceiling)
+    if np.any(intervals[:, 0] > intervals[:, 1]):
+        raise ValueError("The observed phase exceeds the calibrated gain ceiling")
+    return intervals
 
 
 def signed_minor(record):
