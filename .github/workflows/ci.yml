@@ -302,6 +302,7 @@ jobs:
           node "$dir/sector_scale/collider.mjs" .ci/observer-scale
           python -B -W error -m "$pkg.energy_flow.measure" --verify
           python -B -W error -m "$pkg.energy_flow.sharp_lines" --verify
+          python -B -W error -m "$pkg.energy_flow.translation"
           python -B -W error -m "$pkg.sector_scale.measure" --verify
       - name: Reproduce passive source weighing and the exterior probe comparison
         run: |
