@@ -1,0 +1,142 @@
+{
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "hub": 1557806857,
+  "arms": [
+    [
+      1557806150,
+      1557806151,
+      1557806148,
+      1557806192
+    ],
+    [
+      1557806862,
+      1557806863,
+      1557806861,
+      1557806853
+    ],
+    [
+      1557806859,
+      1557806858,
+      1557806905,
+      1557806910
+    ]
+  ],
+  "phase_denominator": 108,
+  "panels": [
+    {
+      "enclosed_thirds": 0,
+      "outer_compensators": false,
+      "field_energy": "1/4",
+      "colour": {
+        "records": 7,
+        "sign_herald": "1/6",
+        "even_herald": "1/6",
+        "sign_control_inner_product": 0
+      },
+      "loading": {
+        "raw": [
+          72,
+          114,
+          72,
+          114
+        ],
+        "uncorrected_odd_probability": 0.9626654602056463,
+        "records": 21,
+        "common_phase_numerator": 207
+      },
+      "comparison_phase_numerator": 93,
+      "readings": {
+        "pair_odd_probabilities": [
+          0.9999999999999998,
+          0.24999999999999994,
+          0.24999999999999994
+        ],
+        "doublet_energy_in_gain_units": 1.4999999999999998,
+        "symmetric_energy_in_gain_units": 0.0,
+        "ordered_odd_projection_amplitude": -0.12499999999999997,
+        "ordered_odd_survival": 0.015624999999999997,
+        "three_cycles_return": 0.9999999999999998,
+        "bare_order_minus": 0.7499999999999999,
+        "supplied_tilt": 1.2309594173407747,
+        "tilted_order_minus": 0.9999999999999998
+      }
+    },
+    {
+      "enclosed_thirds": -3,
+      "outer_compensators": false,
+      "field_energy": "7/12",
+      "colour": {
+        "records": 7,
+        "sign_herald": "1/6",
+        "even_herald": "1/6",
+        "sign_control_inner_product": 0
+      },
+      "loading": {
+        "raw": [
+          132,
+          150,
+          132,
+          150
+        ],
+        "uncorrected_odd_probability": 0.9930716157814625,
+        "records": 13,
+        "common_phase_numerator": 297
+      },
+      "comparison_phase_numerator": 243,
+      "readings": {
+        "pair_odd_probabilities": [
+          0.9999999999999998,
+          0.24999999999999994,
+          0.24999999999999994
+        ],
+        "doublet_energy_in_gain_units": 1.4999999999999998,
+        "symmetric_energy_in_gain_units": 0.0,
+        "ordered_odd_projection_amplitude": -0.12499999999999997,
+        "ordered_odd_survival": 0.015624999999999997,
+        "three_cycles_return": 0.9999999999999998,
+        "bare_order_minus": 0.7499999999999999,
+        "supplied_tilt": 1.2309594173407747,
+        "tilted_order_minus": 0.9999999999999998
+      }
+    },
+    {
+      "enclosed_thirds": -3,
+      "outer_compensators": true,
+      "field_energy": "2/3",
+      "colour": {
+        "records": 7,
+        "sign_herald": "1/6",
+        "even_herald": "1/6",
+        "sign_control_inner_product": 0
+      },
+      "loading": {
+        "raw": [
+          150,
+          168,
+          150,
+          168
+        ],
+        "uncorrected_odd_probability": 0.9930716157814625,
+        "records": 13,
+        "common_phase_numerator": 336
+      },
+      "comparison_phase_numerator": 276,
+      "readings": {
+        "pair_odd_probabilities": [
+          0.9999999999999998,
+          0.24999999999999994,
+          0.24999999999999994
+        ],
+        "doublet_energy_in_gain_units": 1.4999999999999998,
+        "symmetric_energy_in_gain_units": 0.0,
+        "ordered_odd_projection_amplitude": -0.12499999999999997,
+        "ordered_odd_survival": 0.015624999999999997,
+        "three_cycles_return": 0.9999999999999998,
+        "bare_order_minus": 0.7499999999999999,
+        "supplied_tilt": 1.2309594173407747,
+        "tilted_order_minus": 0.9999999999999998
+      }
+    }
+  ]
+}

@@ -8,9 +8,9 @@
 
 **Charging energy.** Start with the [strict write and local energy](CONJUGATE.md). The two output alternatives carry the same collar. A remote field meter distinguishes their radiation. The [stationary counter](TRANSFER.md) separates the charge line from the highest peak, which gives the wrong energy at half gain. The [independent switches](RESERVOIR.md) put the balancing charge on a third contact. The [screening test](SCREENING.md) moves the balancing colours outside successive cuts and checks the motion of the neutral four-stock preparation.
 
-**Motion with the field attached.** The [return at 10](ECHO.md) uses two withheld sets of mode readings to check the clock. The [two-seat test](DIMER.md) distinguishes two continuous generators with identical isolated field steps. The [complete Level 1 release](RELEASE.md) includes all 76 mobile positions and 26 radiative modes. Its [conserved momentum test](MOMENTUM.md) limits what a bank current can measure. On a [six-receiver path](PATH_CLOCK.md), a third reading distinguishes a retained field from a reset after the first two readings agree.
+**Motion with the field attached.** The [return at 10](ECHO.md) uses two withheld sets of mode readings to check the clock. The [two-seat test](DIMER.md) distinguishes two continuous generators with identical isolated field steps. The [complete Level 1 release](RELEASE.md) includes all 76 mobile positions and 26 radiative modes. Its [conserved momentum test](MOMENTUM.md) limits what a bank current can measure. On a [six-receiver path](PATH_CLOCK.md), a third reading distinguishes a retained field from a reset after the first two readings agree. [Closing that circuit](CIRCUIT.md) gives inverse response 1.19711. The three timed biases exclude a single mass shell with momentum proportional to bias.
 
-**Identification.** The [equal-charge order test](IDENTITY.md) checks both a bare lower and a nondegenerate dressed ground line. A [moving packet](BAND.md) and a [translated charge with compensators](CLOUD.md) test two momentum calibrations at finite kicks. The translating assembly carries zero total charge.
+**Identification.** The [equal-charge order test](IDENTITY.md) checks both a bare lower and a nondegenerate dressed ground line. A [six-stock enclosure](SIX_CHARGE.md) selects the colour singlet and compares charged and neutral weak words. A [remote field reader](SIX_FIELD.md) distinguishes two histories even when all labels and net electric writes agree. The [four-stock release](ARRIVAL.md) compares the arrivals of symmetric and antisymmetric colours. A [moving packet](BAND.md) and a [translated charge with compensators](CLOUD.md) test two momentum calibrations at finite kicks. The translating assembly carries zero total charge.
 
 The journal identifies the contacts and the sharp source. A replica supplies the stocks, the additional coherent operations and the neutral exchange clock. The Collider supplies the sharp writes and free field step. The field-active Hamiltonians below are calculations with that apparatus. The ordinary repair kernel does not execute the simultaneous Hamiltonian or the coherent counters. The deposited samples test the readers. The archive has no independently acquired joint temperature, recoil or rest-phase record for these releases.
 
@@ -38,5 +38,9 @@ python -B -W error -m "$pkg.counter"
 python -B -W error -m "$pkg.band"
 python -B -W error -m "$pkg.cloud"
 python -B -W error -m "$pkg.screening"
+python -B -W error -m "$pkg.arrival"
+python -B -W error -m "$pkg.six_charge"
+python -B -W error -m "$pkg.six_charge_field"
+python -B -W error -m "$pkg.circuit"
 python -B -m pytest -q -W error model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge
 ```

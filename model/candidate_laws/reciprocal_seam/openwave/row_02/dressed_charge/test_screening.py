@@ -1,7 +1,7 @@
 """Witnesses for static screening and the five-bond release."""
 
 from fractions import Fraction as F
-from itertools import permutations
+from itertools import combinations, permutations
 
 import numpy as np
 import pytest
@@ -53,6 +53,54 @@ def test_minima_on_all_six_site_orderings():
     assert {word for word in stars if word[1] == 5} == outgoing
     lo, hi = screening.resistance_interval(edges, [10, 13, 11, 36])
     assert lo <= screening.STAR <= hi
+
+
+def test_two_negative_cut_projections_and_misplaced_returns():
+    _, gradient, _ = loop_phase.level1_chart().matrices()
+    common = np.linalg.pinv(gradient.T)
+    pairs = list(combinations(range(gradient.shape[1]), 2))
+    negative = np.zeros((len(pairs), gradient.shape[1]))
+    negative[np.arange(len(pairs))[:, None], np.array(pairs)] = 1
+    boundary = negative @ gradient.T
+    size = (boundary**2).sum(axis=1)
+    neighbours = (boundary @ gradient < 0)
+    # Fill all distinct external neighbours first, then the lowest available sites.
+    order = np.argsort(negative - neighbours, axis=1, kind="stable")
+    charges = -3*negative
+    charges[np.arange(len(pairs))[:, None], order[:, :6]] = 1
+    field = charges @ common.T
+    np.testing.assert_allclose(field @ gradient, charges, atol=1e-12)
+    parallel = -6*boundary/size[:, None]
+    np.testing.assert_allclose((parallel*(field-parallel)).sum(axis=1), 0, atol=1e-12)
+    norm = (field**2).sum(axis=1)
+    np.testing.assert_allclose(norm, 6 + (6-size) + ((field+boundary)**2).sum(axis=1))
+    compact = neighbours.sum(axis=1) == 6
+    assert compact.any() and ((~compact) & (size == 6)).any() and (size < 6).any()
+    np.testing.assert_allclose(norm[compact], 6)
+    assert min(norm[~compact]) >= 6 + 36*float(screening.GAP) - 1e-12
+    # Move one compensator away from every compact pair.
+    rows = np.flatnonzero(compact)
+    charges[rows, order[rows, 0]] = 0
+    charges[rows, order[rows, 6]] = 1
+    moved = charges[rows] @ common.T
+    assert min((moved**2).sum(axis=1)) >= 6.5 - 1e-12
+
+
+def test_radial_floor_is_unchanged_in_both_strict_branches():
+    mesh = loop_phase.level1_chart()
+    c, gradient, _ = mesh.matrices()
+    link = mesh.seams.index((10, 11))
+    x = -gradient[:, 10] + c @ np.arange(c.shape[1])/7
+    x[mesh.seams.index((8, 11))] += 1
+    np.testing.assert_allclose(x @ gradient[:, [10, 11]], [-3, 0], atol=1e-12)
+    for branch in screening.repair_terms(6, 0):
+        y = x.copy()
+        y[link] += branch.flux
+        negative = 10 if branch.left == 5 else 11
+        direction = gradient[:, negative]
+        radial = direction*(direction @ y)/(direction @ direction)
+        np.testing.assert_allclose(radial @ radial / 36, float(screening.STAR))
+        np.testing.assert_allclose(radial @ (y - radial), 0, atol=1e-12)
 
 
 def test_preparation_readers_and_sequential_work():

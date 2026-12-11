@@ -217,6 +217,10 @@ jobs:
           python -B -W error -m "$pkg.band"
           python -B -W error -m "$pkg.cloud"
           python -B -W error -m "$pkg.screening"
+          python -B -W error -m "$pkg.arrival"
+          python -B -W error -m "$pkg.six_charge"
+          python -B -W error -m "$pkg.six_charge_field"
+          python -B -W error -m "$pkg.circuit"
           python -B -W error -m "$pkg.weigh" --verify \
             --archive "$RUNNER_TEMP/charged-area-release" --collider .ci/dressed-charge
       - name: Time the charged returns and reproduce both remote field tests

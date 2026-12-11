@@ -38,9 +38,26 @@ For unit resistance $\mathcal R$ between pairs of terminals, polarization gives 
 
 For comparison, in a flat [honeycomb](BAND.md) disk the shell sizes are $s_0=1$, $s_n=3n$ for $n>0$. Indeed the A sites within $2r$ steps have $\max(|m|,|n|,|m+n|)\le r$ since the two-step moves are the six hexagonal directions. They number $1+3r(r+1)$. The B sites within $2r+1$ steps are this hexagon and its two unit translates taken together, $m,n,m+n\in[-r,r+1]$, numbering $3(r+1)^2$. Subtract successive counts on each sublattice. Bipartiteness gives $c_{n-1}+c_n=3s_n$ with $c_{-1}=0$, hence $c_{2r}=9r+3$, $c_{2r+1}=9r+6$. The cut bound grows as $(\log R)/18+O(1)$ as long as those complete disks persist. This counts hardware cuts. It supplies neither a physical length nor an extrapolation from four different enrollments.
 
+## A support-independent port reading
+
+At a trivalent observer with charge $-3$ the projection of the three outward ports on their common direction is $(-1,-1,-1)$. This follows from the measured sum. It holds for both $X=E$ and $X=E-hCB/2$ since $DC=0$. The radial part has squared norm 3 and the remaining ports are orthogonal to it. Its contribution **1/12** is independent of the compensator addresses and of circulation. A determinant double before the strict repair has this same radial contribution. After repair it occurs at whichever trivalent observer receives the lower single. The radial reading cannot distinguish the two stocks or identify a birth energy.
+
+### Several negative observers
+
+Take $n\ge1$ stocks of charge $-3$ on a set $N$, $3n$ distinct stocks of charge $+1$ and otherwise neutral ports on a simple graph of degree at most three. Assume the measured sums $DX=q$ are feasible. Let $v=D^T\mathbf 1_N$ and $c=\|v\|^2$, the size of the cut around all negatives. Adjacent negative observers share an edge. Their individual port projections overlap and must not be added as independent energies. Instead $0<c\le3n$, $\langle X,v\rangle=-3n$ and
+$$
+\|X\|^2=\frac{9n^2}{c}+\|X+(3n/c)v\|^2
+=3n+(3n-c)+\|X+v\|^2 .
+$$
+The first equality is orthogonal projection. The second completes the square. For $c<3n$ the excess over $3n$ is at least one.
+
+If $c=3n$ all negative observers are trivalent and pairwise nonadjacent. The residual $Y=X+v$ has integral, balanced divergence $r=q+Dv$. This vanishes exactly when the negative observers and their neighbours form disjoint stars, each neighbour carrying one positive stock. Then $X=-v$ realizes the minimum. Otherwise $\|r\|^2$ is a positive even integer. For $\|r\|^2\ge4$, summing the squared vertex divergences gives $\|r\|^2\le6\|Y\|^2$ by the degree bound. For $\|r\|^2=2$ there is a single unit source and sink. Then $\|D^Tr\|^2\le3+3+2=8$, while $\langle D^Tr,Y\rangle=2$. Thus $\|Y\|^2\ge1/2$.
+
+Consequently $U_G\ge n/12$ and any placement other than disjoint stars costs at least **$\Delta=1/72$** above this floor. This is a placement gap. Extra radiation over a permitted placement has its own spectrum. The normally ordered principal generator also has the floor by positivity of all $\nu_j N_j$. The [tests](test_screening.py) compare both strict outputs with a circulation present, all 3,160 pairs of negative addresses on Level 1 with a fixed return selection and one displaced compensator for each compact pair.
+
 ## Close screening and its reader
 
-On a trivalent centre $s$ put one colour at each neighbour. The star $E_*=-D^T\mathbf 1_s$ realizes the source and saturates the first cut at $U_*=3/36$. Disjoint such stars add exactly. Any off-star return forces an additional unit through that return's incident cut, disjoint from the centre cut. This costs at least $1/108$ extra. Degree two or less at the centre already costs at least $9/72$. Thus $\Delta=1/108$ separates the stars from all other placements of this inventory.
+On a trivalent centre $s$ put one colour at each neighbour. The star $E_*=-D^T\mathbf 1_s$ realizes the source and saturates the first cut at $U_*=3/36$.
 
 On a Level 1 replica supply colours 1, 2, 3 at 13, 8, 36. Start with $E_*$ at 10 plus one on 8 toward 11 and $B=h A^{-1} C^T E$. After the [strict write](../../../electric.py) run one c4 turn, exchange 8 and 11 and run one further turn. The no-current branch leaves the lower at 10, neutral upper at 8 and colour 2 at 11 with $E=E_*$ and $B=0$. These are coherent means with vacuum fluctuations. The initial magnetic mean undoes the first free turn on that branch. Keep both collar outcomes of this herald, together of probability $1/2$. The other half has the lower at 8 and fails.
 
@@ -59,7 +76,7 @@ Use the [continuous release](RELEASE.md) on these five contacts simultaneously,
 $$
 H=\sum_a\nu_a N_a+U_G(\sigma)+\frac J2\sum_e(I-S_e),\qquad \tau=nh .
 $$
-Each involution $S_e$ performs the labelled swap with its matching electric translation. The positive frequencies $\nu_a=\theta_a/h$ use the supplied principal interpolation. All photon occupations enter. Only the two centres can host a star in these 360 words. Positivity and the initial mean $U_*+5J/2$ bound the probability outside either star at any time by $\min(1,270J)$. At $J=1/4096$ at least 0.93408 remains in the two patterns. At unit gain this bound says nothing.
+Each involution $S_e$ performs the labelled swap with its matching electric translation. The positive frequencies $\nu_a=\theta_a/h$ use the supplied principal interpolation. All photon occupations enter. Only the two centres can host a star in these 360 words. Positivity and the initial mean $U_*+5J/2$ bound the probability outside either star at any time by $\min(1,180J)$. At $J=1/4096$ at least 0.95605 remains in the two patterns. At unit gain this bound says nothing.
 
 **Intact transfer.** Subtract $U_*+5J/2$ and expand in the bounded swaps around $H_0=\sum\nu_a N_a+U_G-U_*$. Count every ordered exchange word including vacancy repeats. For one final labelling let $N_k'$ be the number reaching it at order $k$. Four labellings first occur at $r=7$ with 9 words each and two at $r=9$ with 48 each. With free intervals set to zero all shortest words have the same phase $i^r$. Equal-time electric translations commute and their sum is the difference of the two gradients, leaving the radiative vacuum. With $z=J\tau/2$ the leading modulus and a norm bound on longer terms are
 $$
@@ -83,7 +100,7 @@ since $\Omega_a=\sin\theta_a/h$, $\nu_a/\Omega_a<5/4$ and $\nu_a\le\pi$. Replace
 | 1/2 | $4.98\,10^{-21}$ to $1.20\,10^{-20}$ | $2.59\,10^{-17}$ to $2.38\,10^{-16}$ |
 | 1/4096 | $2.81\,10^{-67}$ to $4.36\,10^{-67}$ | $2.63\,10^{-63}$ to $7.13\,10^{-63}$ |
 
-The intervals condition on the herald. Multiply by $1/2$ per attempted preparation. Halving the exchange gain preserves the tags, contacts and reference clock and gives disjoint forecasts. At the third record the unit-gain lower bound falls to zero. These tiny probabilities establish allowed motion, with no claim of finite detection.
+The intervals condition on the herald. Multiply by $1/2$ per attempted preparation. Halving the exchange gain preserves the tags, contacts and reference clock and gives disjoint forecasts. At the third record the unit-gain lower bound falls to zero. The [18-record comparison](ARRIVAL.md) instead supplies coherent colour preparations and a terminal vacuum check. It resolves the gain with a finite trial budget.
 
 As a control, require both centres to exchange each record and select $(1,L,0,0,2,3)$. Four shortest booked schedules take six records. Their net writes give the same gradient difference, yet intervening c4 turns add 0.69631 to 0.84884 of quadratic energy. Summing local work against $E-hCB/2$ agrees with the full quadratic. Even an intact arrival need not carry the static energy alone. The fixed-inventory readings preserve a common energy shift, leaving the individual lower's rest energy undetermined.
 

@@ -23,7 +23,7 @@ TREE = ((0, 1), (0, 2), (0, 3), (1, 4), (1, 5))
 START = (5, 1, 2, 3, 0, 0)
 TARGETS = [(i, 5, 0, 0, j, k) for i, j, k in permutations((1, 2, 3))]
 STAR = F(1, 12)
-GAP = F(1, 108)
+GAP = F(1, 72)
 
 
 def _check(test, reason):
