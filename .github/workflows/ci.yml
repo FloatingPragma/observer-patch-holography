@@ -159,6 +159,13 @@ jobs:
           python -B -W error -m model.candidate_laws.reciprocal_seam.openwave.row_14.companion_spectroscopy.measure --verify
           python -B -W error -m model.candidate_laws.reciprocal_seam.openwave.row_29.occupation_counters.measure
           python -B -W error -m model.candidate_laws.reciprocal_seam.openwave.experiments.native_record_provenance.measure
+      - name: Release the filtered neutral singlet and check its translation work
+        if: matrix.suite == 'bound-matter'
+        run: |
+          pkg=model.candidate_laws.reciprocal_seam.openwave.row_26.neutral_composite_release
+          python -B -W error -m "$pkg.translation" --verify
+          python -B -W error -m "$pkg.early_release" --verify
+          python -B -W error -m "$pkg.composite" --verify
       - name: Fetch the two Collider modules used by the charged-area survey
         if: matrix.suite == 'bound-matter'
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -181,6 +188,15 @@ jobs:
             --output "$archive/level1/manifest.json"
           python -B -W error -m model.candidate_laws.reciprocal_seam.openwave.row_26.charged_area_survey.measure \
             --ldc .ci/charged-area --archive "$archive"
+      - name: Time the charged returns and reproduce both remote field tests
+        if: matrix.suite == 'bound-matter'
+        run: |
+          reader=model.candidate_laws.reciprocal_seam.openwave.row_27.charged_wave_ranging
+          for experiment in acquire live_current identifiability bearing; do
+            python -B -W error -m "$reader.$experiment" \
+              --ldc .ci/charged-area --archive "$RUNNER_TEMP/charged-area-release"
+          done
+          python -B -W error -m "$reader.clock_reader"
       - name: Reproduce three-tag binding, breakup, transport and source readouts
         if: matrix.suite == 'bound-matter'
         run: |
@@ -244,6 +260,8 @@ jobs:
           for experiment in transfer spectroscopy scattering; do
             python -B -W error -m "$pkg.$experiment" --verify
           done
+      - name: Wind and unwind the neutral probe's sources in the Collider
+        run: python -B -W error -m model.candidate_laws.reciprocal_seam.openwave.row_26.neutral_composite_release.source --collider .ci/row26-material
       - name: Reproduce passive source weighing and the exterior probe comparison
         run: |
           pkg=model.candidate_laws.reciprocal_seam.openwave.row_26.passive_weighing

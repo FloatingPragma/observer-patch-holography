@@ -8070,7 +8070,11 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_26/material_balance/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/material_balance/work.json",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_current/readings.json",
-    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_current/README.md"
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_current/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/neutral_composite_release/source.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/neutral_composite_release/composite.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/neutral_composite_release/early-release.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/neutral_composite_release/translation.json"
    ],
    "papers": [
     "paper/executable_observer_construction.tex"
@@ -8083,7 +8087,7 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "Gravity bends light, slows clocks and delays signals, observed as light deflection, gravitational redshift and Shapiro delay.",
-   "why": "A prescribed spherical exterior predicts held rays and clocks, while complete native timing records predict two material images without establishing a proper metric or physical Newton coupling.",
+   "why": "A prescribed spherical exterior predicts held rays and clocks, and native records predict two material images and a charged echo’s measured bearing and duration, with the source-dependent proper metric and physical Newton coupling open.",
    "premises": [],
    "lean": [
     "code/matched_einstein_limit/source_implication/full_geometry/station_balls/reciprocal_screen/range_contraction/RangeContraction.lean",
@@ -8107,6 +8111,11 @@
     "Lean/ObserverPatchHolography/EinsteinBranch/ReferenceClockInvariant.lean"
    ],
    "model": [
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/charged_wave_ranging/wave-records.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/charged_wave_ranging/bearings.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/charged_wave_ranging/clocks.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/charged_wave_ranging/live-current.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/charged_wave_ranging/magnetic-readings.json",
     "model/evaluation/SCORECARD.md",
     "model/evaluation/openwave_criteria.json",
     "model/candidate_laws/interval_echo/SPEC.md",

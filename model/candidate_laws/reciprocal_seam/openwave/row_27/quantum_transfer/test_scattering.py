@@ -27,6 +27,12 @@ def test_replay_accepts_only_complete_reproduced_count_tables():
     with pytest.raises(ValueError, match="inference"):
         scattering.verify_replay(repeat, deposited)
 
+    malformed = deepcopy(deposited)
+    counts = malformed["banks"][panel][quadrature]["positive_by_word"]
+    counts[1] = float(counts[1])
+    with pytest.raises(ValueError, match="count banks"):
+        scattering.verify_replay(malformed, deposited)
+
 
 def fock_response(bench, cutoff, prep, mark, n, repeats):
     """Keep the contact qubit and three oscillator number indices, without paths."""

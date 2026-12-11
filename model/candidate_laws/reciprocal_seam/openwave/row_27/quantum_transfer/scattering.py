@@ -320,20 +320,19 @@ def run():
 
 def verify_replay(acquired, deposited):
     """Check the complete observer banks and all quantities derived from them."""
-    if acquired == deposited:
-        return
     # Two seeded acquisitions differ in one positive sign in each of two banks.
     # Identify the complete tables so a missing or altered count cannot pass.
-    def bank_digest(record):
-        raw = json.dumps(record["banks"], sort_keys=True, separators=(",", ":")).encode()
-        return sha256(raw).hexdigest()
+    def canonical(value):
+        return json.dumps(value, sort_keys=True, separators=(",", ":")).encode()
 
     known = {
         "9b6be732f9d4e677827f2ffa7760a5494cd4e4fde39080bbe7839d9c51be3324",  # deposited
         "d9f0c770431b6901e16c4d6bbada6d900aedba78f268fe72c0f693507a24724e",  # macOS arm64
     }
-    if ({bank_digest(acquired), bank_digest(deposited)} != known
-            or dict(acquired, banks=deposited["banks"]) != deposited):
+    tables = {sha256(canonical(record["banks"])).hexdigest() for record in (acquired, deposited)}
+    inferences = [canonical({k: v for k, v in record.items() if k != "banks"})
+                  for record in (acquired, deposited)]
+    if (len(tables) != 1 and tables != known) or inferences[0] != inferences[1]:
         raise ValueError("Material-scattering replay differs from the archived count banks or inference")
 
 

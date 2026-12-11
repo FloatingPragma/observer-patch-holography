@@ -55,8 +55,10 @@ def test_model_tests_and_replay_suites_run_once_and_gate_ci():
         "model.candidate_laws.reciprocal_seam.openwave.row_12.flux_period",
         "model.candidate_laws.reciprocal_seam.openwave.row_14.neutral_singlet_profile",
         "model.candidate_laws.reciprocal_seam.openwave.row_26.charged_area_survey",
+        "model.candidate_laws.reciprocal_seam.openwave.row_27.charged_wave_ranging",
         "model.candidate_laws.reciprocal_seam.openwave.row_12.resolved_charge_apertures",
         "model.candidate_laws.reciprocal_seam.openwave.row_14.companion_spectroscopy",
+        "model.candidate_laws.reciprocal_seam.openwave.row_26.neutral_composite_release",
         "model.candidate_laws.reciprocal_seam.openwave.row_29.occupation_counters",
         "model.candidate_laws.reciprocal_seam.openwave.experiments.native_record_provenance",
     )
@@ -73,7 +75,10 @@ def test_model_tests_and_replay_suites_run_once_and_gate_ci():
     assert sum(s.get("if") == "matrix.suite == 'tests'" for s in job["steps"]) == 1
     assert occurrences == Counter(bound_packages)
     remaining = "\n".join(step.get("run", "") for step in _job("reciprocal-measurements")["steps"])
-    assert all(package not in remaining for package in bound_packages)
+    release = "model.candidate_laws.reciprocal_seam.openwave.row_26.neutral_composite_release"
+    assert remaining.count(release) == 1
+    assert release + ".source --collider .ci/row26-material" in remaining
+    assert all(package not in remaining for package in bound_packages if package != release)
 
 
 def test_every_referenced_repository_path_exists():
