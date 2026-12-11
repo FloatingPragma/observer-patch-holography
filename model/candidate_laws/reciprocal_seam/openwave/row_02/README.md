@@ -1,5 +1,7 @@
 # Row 2 · Weighing a localized charged component
 
+The owners of ten ring gateways weigh the negatively charged lower from a named birth against the same stock parked across one seam. With the printed c4 field coefficient the stationary insertion costs **16.29445654 exchange units**. Two occupied-to-empty contacts account for 16 units. A separate dipole measurement gives a directional impulse mass of **1.1341652040** in ring units and predicts two signed recoil currents. Both measurements use the observers' own comparisons without a 511 keV input. [What does the scale weigh?](electron_weighing/README.md)
+
 Independent electric readings measured the work in the link to a charged companion. Subtracting that work from a material transition gave about −0.108 exchange units at two separations. Adding one measured third of winding flux reversed the internal energy difference to about +0.422. [Which energy belongs to the transition?](../row_14/companion_spectroscopy/README.md)
 
 In observer 0’s first 13 local versions on Level 202, all 194 first load reports carried the origin’s initial reading. At 19 origins, repair changed the reading on the material cut. The version orders first arrivals for observer 0. [What does the first load report date?](../experiments/native_record_provenance/README.md)
