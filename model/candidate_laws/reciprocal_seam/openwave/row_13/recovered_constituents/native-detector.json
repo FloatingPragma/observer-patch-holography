@@ -1,0 +1,1398 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "level1_manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "flux_control_vacancy_colour_booked_raw": 1,
+  "strict_vacancy_double_changes_material": true,
+  "sources": {
+    "increasing": {
+      "neutral": {
+        "mother_observers": [
+          5,
+          9,
+          13
+        ],
+        "retained_colour_pairs": [
+          [
+            2,
+            21
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            15,
+            33
+          ]
+        ],
+        "raw_facing_cut_sums": [
+          -1,
+          2,
+          -1
+        ],
+        "signed_weak_units": "0",
+        "word_arms": 48,
+        "absolute_free_electric_work": "236525047407774317849/123719185638730910529",
+        "odd_port_comparisons": [
+          {
+            "stock_positions": [
+              0,
+              1
+            ],
+            "owners": [
+              2,
+              21
+            ],
+            "return_path": [
+              2,
+              5,
+              21
+            ],
+            "odd_probability": "1",
+            "simulated_odd_returns": 131072,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              0,
+              2
+            ],
+            "owners": [
+              2,
+              6
+            ],
+            "return_path": [
+              2,
+              5,
+              7,
+              6
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65804,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              0,
+              3
+            ],
+            "owners": [
+              2,
+              11
+            ],
+            "return_path": [
+              2,
+              5,
+              7,
+              4,
+              8,
+              11
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65645,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              0,
+              4
+            ],
+            "owners": [
+              2,
+              15
+            ],
+            "return_path": [
+              2,
+              5,
+              7,
+              4,
+              8,
+              11,
+              10,
+              13,
+              15
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65415,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              0,
+              5
+            ],
+            "owners": [
+              2,
+              33
+            ],
+            "return_path": [
+              2,
+              5,
+              7,
+              4,
+              8,
+              11,
+              10,
+              13,
+              33
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65450,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              1,
+              2
+            ],
+            "owners": [
+              21,
+              6
+            ],
+            "return_path": [
+              21,
+              5,
+              7,
+              6
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65501,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              1,
+              3
+            ],
+            "owners": [
+              21,
+              11
+            ],
+            "return_path": [
+              21,
+              5,
+              7,
+              4,
+              8,
+              11
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 66012,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              1,
+              4
+            ],
+            "owners": [
+              21,
+              15
+            ],
+            "return_path": [
+              21,
+              5,
+              7,
+              4,
+              8,
+              11,
+              10,
+              13,
+              15
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65783,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              1,
+              5
+            ],
+            "owners": [
+              21,
+              33
+            ],
+            "return_path": [
+              21,
+              5,
+              7,
+              4,
+              8,
+              11,
+              10,
+              13,
+              33
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65855,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              2,
+              3
+            ],
+            "owners": [
+              6,
+              11
+            ],
+            "return_path": [
+              6,
+              9,
+              11
+            ],
+            "odd_probability": "1",
+            "simulated_odd_returns": 131072,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              2,
+              4
+            ],
+            "owners": [
+              6,
+              15
+            ],
+            "return_path": [
+              6,
+              9,
+              11,
+              10,
+              13,
+              15
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65611,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              2,
+              5
+            ],
+            "owners": [
+              6,
+              33
+            ],
+            "return_path": [
+              6,
+              9,
+              11,
+              10,
+              13,
+              33
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65424,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              3,
+              4
+            ],
+            "owners": [
+              11,
+              15
+            ],
+            "return_path": [
+              11,
+              10,
+              13,
+              15
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65654,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              3,
+              5
+            ],
+            "owners": [
+              11,
+              33
+            ],
+            "return_path": [
+              11,
+              10,
+              13,
+              33
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65528,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              4,
+              5
+            ],
+            "owners": [
+              15,
+              33
+            ],
+            "return_path": [
+              15,
+              13,
+              33
+            ],
+            "odd_probability": "1",
+            "simulated_odd_returns": 131072,
+            "simulated_copies": 131072
+          }
+        ],
+        "charge_matched_weak_centre_control": {
+          "initial_up_centre": 9,
+          "initial_down_centre": 5,
+          "path": [
+            9,
+            6,
+            7,
+            5
+          ],
+          "absolute_site_charges_identical_with_neutral_upper_added": true,
+          "cut_raw_thirds_after_booked_exchange": [
+            2,
+            -1,
+            -1
+          ],
+          "net_facing_pulse_along_path_from_initial_upper_raw": -3
+        }
+      },
+      "charged_by_external_lower": {
+        "mother_observers": [
+          0,
+          5,
+          9
+        ],
+        "retained_colour_pairs": [
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            21
+          ],
+          [
+            6,
+            11
+          ]
+        ],
+        "raw_facing_cut_sums": [
+          2,
+          -1,
+          2
+        ],
+        "signed_weak_units": "1",
+        "word_arms": 48,
+        "absolute_free_electric_work": "27821269444090676000/13746576182081212281",
+        "odd_port_comparisons": [
+          {
+            "stock_positions": [
+              0,
+              1
+            ],
+            "owners": [
+              3,
+              4
+            ],
+            "return_path": [
+              3,
+              0,
+              4
+            ],
+            "odd_probability": "1",
+            "simulated_odd_returns": 131072,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              0,
+              2
+            ],
+            "owners": [
+              3,
+              2
+            ],
+            "return_path": [
+              3,
+              0,
+              4,
+              7,
+              5,
+              2
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65566,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              0,
+              3
+            ],
+            "owners": [
+              3,
+              21
+            ],
+            "return_path": [
+              3,
+              0,
+              4,
+              7,
+              5,
+              21
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65383,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              0,
+              4
+            ],
+            "owners": [
+              3,
+              6
+            ],
+            "return_path": [
+              3,
+              0,
+              4,
+              7,
+              6
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65306,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              0,
+              5
+            ],
+            "owners": [
+              3,
+              11
+            ],
+            "return_path": [
+              3,
+              0,
+              4,
+              8,
+              11
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65353,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              1,
+              2
+            ],
+            "owners": [
+              4,
+              2
+            ],
+            "return_path": [
+              4,
+              7,
+              5,
+              2
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65816,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              1,
+              3
+            ],
+            "owners": [
+              4,
+              21
+            ],
+            "return_path": [
+              4,
+              7,
+              5,
+              21
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65247,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              1,
+              4
+            ],
+            "owners": [
+              4,
+              6
+            ],
+            "return_path": [
+              4,
+              7,
+              6
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65388,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              1,
+              5
+            ],
+            "owners": [
+              4,
+              11
+            ],
+            "return_path": [
+              4,
+              8,
+              11
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65404,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              2,
+              3
+            ],
+            "owners": [
+              2,
+              21
+            ],
+            "return_path": [
+              2,
+              5,
+              21
+            ],
+            "odd_probability": "1",
+            "simulated_odd_returns": 131072,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              2,
+              4
+            ],
+            "owners": [
+              2,
+              6
+            ],
+            "return_path": [
+              2,
+              5,
+              7,
+              6
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65311,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              2,
+              5
+            ],
+            "owners": [
+              2,
+              11
+            ],
+            "return_path": [
+              2,
+              5,
+              7,
+              4,
+              8,
+              11
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65885,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              3,
+              4
+            ],
+            "owners": [
+              21,
+              6
+            ],
+            "return_path": [
+              21,
+              5,
+              7,
+              6
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65498,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              3,
+              5
+            ],
+            "owners": [
+              21,
+              11
+            ],
+            "return_path": [
+              21,
+              5,
+              7,
+              4,
+              8,
+              11
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65633,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              4,
+              5
+            ],
+            "owners": [
+              6,
+              11
+            ],
+            "return_path": [
+              6,
+              9,
+              11
+            ],
+            "odd_probability": "1",
+            "simulated_odd_returns": 131072,
+            "simulated_copies": 131072
+          }
+        ],
+        "charge_matched_weak_centre_control": {
+          "initial_up_centre": 0,
+          "initial_down_centre": 5,
+          "path": [
+            0,
+            4,
+            7,
+            5
+          ],
+          "absolute_site_charges_identical_with_neutral_upper_added": true,
+          "cut_raw_thirds_after_booked_exchange": [
+            -1,
+            2,
+            2
+          ],
+          "net_facing_pulse_along_path_from_initial_upper_raw": -3
+        }
+      }
+    },
+    "decreasing": {
+      "neutral": {
+        "mother_observers": [
+          11,
+          39,
+          79
+        ],
+        "retained_colour_pairs": [
+          [
+            8,
+            9
+          ],
+          [
+            36,
+            37
+          ],
+          [
+            76,
+            77
+          ]
+        ],
+        "raw_facing_cut_sums": [
+          -1,
+          2,
+          -1
+        ],
+        "signed_weak_units": "0",
+        "word_arms": 48,
+        "absolute_free_electric_work": "554521761748244625397/247438371277461821058",
+        "odd_port_comparisons": [
+          {
+            "stock_positions": [
+              0,
+              1
+            ],
+            "owners": [
+              8,
+              9
+            ],
+            "return_path": [
+              8,
+              11,
+              9
+            ],
+            "odd_probability": "1",
+            "simulated_odd_returns": 131072,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              0,
+              2
+            ],
+            "owners": [
+              8,
+              36
+            ],
+            "return_path": [
+              8,
+              11,
+              10,
+              36
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65453,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              0,
+              3
+            ],
+            "owners": [
+              8,
+              37
+            ],
+            "return_path": [
+              8,
+              11,
+              9,
+              37
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65527,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              0,
+              4
+            ],
+            "owners": [
+              8,
+              76
+            ],
+            "return_path": [
+              8,
+              11,
+              9,
+              37,
+              78,
+              79,
+              76
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65383,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              0,
+              5
+            ],
+            "owners": [
+              8,
+              77
+            ],
+            "return_path": [
+              8,
+              11,
+              10,
+              36,
+              39,
+              38,
+              77
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65540,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              1,
+              2
+            ],
+            "owners": [
+              9,
+              36
+            ],
+            "return_path": [
+              9,
+              37,
+              39,
+              36
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65274,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              1,
+              3
+            ],
+            "owners": [
+              9,
+              37
+            ],
+            "return_path": [
+              9,
+              37
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65387,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              1,
+              4
+            ],
+            "owners": [
+              9,
+              76
+            ],
+            "return_path": [
+              9,
+              37,
+              78,
+              79,
+              76
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65423,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              1,
+              5
+            ],
+            "owners": [
+              9,
+              77
+            ],
+            "return_path": [
+              9,
+              37,
+              39,
+              38,
+              77
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65648,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              2,
+              3
+            ],
+            "owners": [
+              36,
+              37
+            ],
+            "return_path": [
+              36,
+              39,
+              37
+            ],
+            "odd_probability": "1",
+            "simulated_odd_returns": 131072,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              2,
+              4
+            ],
+            "owners": [
+              36,
+              76
+            ],
+            "return_path": [
+              36,
+              39,
+              38,
+              77,
+              79,
+              76
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65418,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              2,
+              5
+            ],
+            "owners": [
+              36,
+              77
+            ],
+            "return_path": [
+              36,
+              39,
+              38,
+              77
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65767,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              3,
+              4
+            ],
+            "owners": [
+              37,
+              76
+            ],
+            "return_path": [
+              37,
+              78,
+              79,
+              76
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65492,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              3,
+              5
+            ],
+            "owners": [
+              37,
+              77
+            ],
+            "return_path": [
+              37,
+              78,
+              79,
+              77
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65926,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              4,
+              5
+            ],
+            "owners": [
+              76,
+              77
+            ],
+            "return_path": [
+              76,
+              79,
+              77
+            ],
+            "odd_probability": "1",
+            "simulated_odd_returns": 131072,
+            "simulated_copies": 131072
+          }
+        ],
+        "charge_matched_weak_centre_control": {
+          "initial_up_centre": 39,
+          "initial_down_centre": 11,
+          "path": [
+            39,
+            36,
+            10,
+            11
+          ],
+          "absolute_site_charges_identical_with_neutral_upper_added": true,
+          "cut_raw_thirds_after_booked_exchange": [
+            2,
+            -1,
+            -1
+          ],
+          "net_facing_pulse_along_path_from_initial_upper_raw": -3
+        }
+      },
+      "charged_by_external_lower": {
+        "mother_observers": [
+          1,
+          7,
+          24
+        ],
+        "retained_colour_pairs": [
+          [
+            3,
+            25
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            2,
+            62
+          ]
+        ],
+        "raw_facing_cut_sums": [
+          2,
+          2,
+          -1
+        ],
+        "signed_weak_units": "1",
+        "word_arms": 48,
+        "absolute_free_electric_work": "64312930712658225365/27493152364162424562",
+        "odd_port_comparisons": [
+          {
+            "stock_positions": [
+              0,
+              1
+            ],
+            "owners": [
+              3,
+              25
+            ],
+            "return_path": [
+              3,
+              1,
+              25
+            ],
+            "odd_probability": "1",
+            "simulated_odd_returns": 131072,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              0,
+              2
+            ],
+            "owners": [
+              3,
+              4
+            ],
+            "return_path": [
+              3,
+              0,
+              4
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65438,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              0,
+              3
+            ],
+            "owners": [
+              3,
+              5
+            ],
+            "return_path": [
+              3,
+              0,
+              4,
+              7,
+              5
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65692,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              0,
+              4
+            ],
+            "owners": [
+              3,
+              2
+            ],
+            "return_path": [
+              3,
+              0,
+              4,
+              7,
+              5,
+              2
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65620,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              0,
+              5
+            ],
+            "owners": [
+              3,
+              62
+            ],
+            "return_path": [
+              3,
+              1,
+              25,
+              27,
+              24,
+              62
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65710,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              1,
+              2
+            ],
+            "owners": [
+              25,
+              4
+            ],
+            "return_path": [
+              25,
+              1,
+              3,
+              0,
+              4
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65510,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              1,
+              3
+            ],
+            "owners": [
+              25,
+              5
+            ],
+            "return_path": [
+              25,
+              27,
+              24,
+              2,
+              5
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65692,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              1,
+              4
+            ],
+            "owners": [
+              25,
+              2
+            ],
+            "return_path": [
+              25,
+              27,
+              24,
+              2
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65697,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              1,
+              5
+            ],
+            "owners": [
+              25,
+              62
+            ],
+            "return_path": [
+              25,
+              27,
+              24,
+              62
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65453,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              2,
+              3
+            ],
+            "owners": [
+              4,
+              5
+            ],
+            "return_path": [
+              4,
+              7,
+              5
+            ],
+            "odd_probability": "1",
+            "simulated_odd_returns": 131072,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              2,
+              4
+            ],
+            "owners": [
+              4,
+              2
+            ],
+            "return_path": [
+              4,
+              7,
+              5,
+              2
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65426,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              2,
+              5
+            ],
+            "owners": [
+              4,
+              62
+            ],
+            "return_path": [
+              4,
+              7,
+              5,
+              21,
+              62
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65461,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              3,
+              4
+            ],
+            "owners": [
+              5,
+              2
+            ],
+            "return_path": [
+              5,
+              2
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65439,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              3,
+              5
+            ],
+            "owners": [
+              5,
+              62
+            ],
+            "return_path": [
+              5,
+              21,
+              62
+            ],
+            "odd_probability": "1/2",
+            "simulated_odd_returns": 65550,
+            "simulated_copies": 131072
+          },
+          {
+            "stock_positions": [
+              4,
+              5
+            ],
+            "owners": [
+              2,
+              62
+            ],
+            "return_path": [
+              2,
+              24,
+              62
+            ],
+            "odd_probability": "1",
+            "simulated_odd_returns": 131072,
+            "simulated_copies": 131072
+          }
+        ],
+        "charge_matched_weak_centre_control": {
+          "initial_up_centre": 1,
+          "initial_down_centre": 24,
+          "path": [
+            1,
+            25,
+            27,
+            24
+          ],
+          "absolute_site_charges_identical_with_neutral_upper_added": true,
+          "cut_raw_thirds_after_booked_exchange": [
+            -1,
+            2,
+            2
+          ],
+          "net_facing_pulse_along_path_from_initial_upper_raw": -3
+        }
+      }
+    }
+  },
+  "weak_port_calibration": {
+    "vacant_centre_elastic_probability": 1,
+    "one_weak_centre_elastic_probability_by_port": [
+      0.951527535726,
+      0.933012701892,
+      0.933012701892,
+      0.951527535726,
+      0.933012701892,
+      0.981485166166,
+      0.981485166166,
+      0.933012701892,
+      0.951527535726,
+      0.981485166166,
+      0.981485166166,
+      0.951527535726
+    ],
+    "monitor": "Return to the original weak label under each isolated registered port pulse."
+  }
+}

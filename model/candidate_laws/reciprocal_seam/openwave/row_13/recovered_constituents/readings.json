@@ -1,0 +1,4893 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "level1_manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "protocol_sha256": "ff1ac6a9e8f12a7ff7147b00917b6076523c61ef2ef0f1a82eda83e29ccf1760",
+  "owners": 80,
+  "enrolled_seams": 105,
+  "colour_and_recovery": {
+    "tagged_star_cut_raw_thirds": {
+      "weak_retained": -1,
+      "weak_removed": 2
+    },
+    "local_odd_dimension": 3,
+    "colour_generators_verified": 8,
+    "pair_centre_phase_in_native_fundamental_orientation": "exp(4*pi*i/3)",
+    "surviving_three_pair_singlet_conditional": "1",
+    "herald_on_three_extracted_tips": "1/27",
+    "odd_filter_all_three_from_six_mixed_tips": "1/27",
+    "in_place_singlet_conditional_on_odd_filters": "1/27",
+    "in_place_both_filters_from_six_mixed_tips": "1/729",
+    "pointer": {
+      "unheralded_pass": "1/27",
+      "heralded_pass": "1",
+      "after_optimal_one_neighbour_recovery": "1/3",
+      "trace_distance": "2/3",
+      "dephased_pass": "1/6",
+      "identical_colour_control": "0",
+      "classical_erased_colour_guess_by_number_of_other_records": {
+        "0": "1/3",
+        "1": "1/2",
+        "2": "1"
+      },
+      "binary_reference_log_odds_nats": 3.258096538021,
+      "binary_modular_contrast_after_erasure_nats": 2.172064358681,
+      "full_unheralded_log_generator_contrast": 0
+    }
+  },
+  "packings": {
+    "increasing": {
+      "centres": [
+        0,
+        5,
+        9,
+        13,
+        17,
+        25,
+        34,
+        40,
+        46,
+        54,
+        58,
+        60
+      ],
+      "vacant_spectators": [
+        8,
+        12,
+        18,
+        20,
+        22,
+        23,
+        24,
+        28,
+        30,
+        31,
+        32,
+        36,
+        38,
+        39,
+        45,
+        48,
+        50,
+        51,
+        52,
+        53,
+        61,
+        62,
+        65,
+        67,
+        69,
+        70,
+        71,
+        74,
+        75,
+        77,
+        78,
+        79
+      ],
+      "comparisons": {
+        "neutral": {
+          "neutral": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 810,
+                "mothers": [
+                  5,
+                  9,
+                  13
+                ],
+                "missing_colours": [
+                  7,
+                  37,
+                  10
+                ],
+                "missing_weaks": [
+                  9
+                ],
+                "absolute_work": "236525047407774317849/123719185638730910529"
+              },
+              "separated": {
+                "placements": 17010,
+                "mothers": [
+                  0,
+                  9,
+                  13
+                ],
+                "missing_colours": [
+                  4,
+                  37,
+                  10
+                ],
+                "missing_weaks": [
+                  9
+                ],
+                "absolute_work": "53079077242694678629/27493152364162424562"
+              },
+              "separation_margin": "665942909814781709/35348338753923117294",
+              "decimal": 0.0188394401
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 144,
+                "mothers": [
+                  9,
+                  13,
+                  34
+                ],
+                "missing_colours": [
+                  37,
+                  15,
+                  73
+                ],
+                "missing_weaks": [
+                  13
+                ],
+                "absolute_work": "34975061764935140552/17674169376961558647"
+              },
+              "separated": {
+                "placements": 17676,
+                "mothers": [
+                  5,
+                  9,
+                  13
+                ],
+                "missing_colours": [
+                  7,
+                  37,
+                  10
+                ],
+                "missing_weaks": [
+                  9
+                ],
+                "absolute_work": "236525047407774317849/123719185638730910529"
+              },
+              "separation_margin": "-2766794982257222005/41239728546243636843",
+              "decimal": -0.0670905236
+            }
+          }
+        },
+        "charged_by_external_lower": {
+          "8": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 810,
+                "mothers": [
+                  0,
+                  5,
+                  9
+                ],
+                "missing_colours": [
+                  16,
+                  7,
+                  37
+                ],
+                "missing_weaks": [
+                  0,
+                  9
+                ],
+                "absolute_work": "27821269444090676000/13746576182081212281"
+              },
+              "separated": {
+                "placements": 17010,
+                "mothers": [
+                  0,
+                  9,
+                  25
+                ],
+                "missing_colours": [
+                  16,
+                  37,
+                  1
+                ],
+                "missing_weaks": [
+                  0,
+                  9
+                ],
+                "absolute_work": "494694163224770689171/247438371277461821058"
+              },
+              "separation_margin": "-6088686768861478829/247438371277461821058",
+              "decimal": -0.0246068819
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 144,
+                "mothers": [
+                  0,
+                  5,
+                  9
+                ],
+                "missing_colours": [
+                  16,
+                  21,
+                  37
+                ],
+                "missing_weaks": [
+                  0,
+                  9
+                ],
+                "absolute_work": "252825218983802635715/123719185638730910529"
+              },
+              "separated": {
+                "placements": 17676,
+                "mothers": [
+                  0,
+                  9,
+                  25
+                ],
+                "missing_colours": [
+                  16,
+                  37,
+                  1
+                ],
+                "missing_weaks": [
+                  0,
+                  9
+                ],
+                "absolute_work": "494694163224770689171/247438371277461821058"
+              },
+              "separation_margin": "-27459335195074141/620146293928475742",
+              "decimal": -0.0442788024
+            }
+          },
+          "12": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 810,
+                "mothers": [
+                  0,
+                  5,
+                  9
+                ],
+                "missing_colours": [
+                  4,
+                  2,
+                  6
+                ],
+                "missing_weaks": [
+                  0,
+                  5
+                ],
+                "absolute_work": "107689981868618694232/41239728546243636843"
+              },
+              "separated": {
+                "placements": 17010,
+                "mothers": [
+                  0,
+                  9,
+                  13
+                ],
+                "missing_colours": [
+                  4,
+                  37,
+                  10
+                ],
+                "missing_weaks": [
+                  0,
+                  9
+                ],
+                "absolute_work": "71407845485469628337/27493152364162424562"
+              },
+              "separation_margin": "-165203897261214779/11782779584641039098",
+              "decimal": -0.0140207916
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 144,
+                "mothers": [
+                  0,
+                  5,
+                  9
+                ],
+                "missing_colours": [
+                  3,
+                  2,
+                  37
+                ],
+                "missing_weaks": [
+                  0,
+                  5
+                ],
+                "absolute_work": "667236070763910183847/247438371277461821058"
+              },
+              "separated": {
+                "placements": 17676,
+                "mothers": [
+                  0,
+                  9,
+                  13
+                ],
+                "missing_colours": [
+                  4,
+                  37,
+                  10
+                ],
+                "missing_weaks": [
+                  0,
+                  9
+                ],
+                "absolute_work": "71407845485469628337/27493152364162424562"
+              },
+              "separation_margin": "-646459510386408653/6511536086248995291",
+              "decimal": -0.0992791105
+            }
+          },
+          "18": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 810,
+                "mothers": [
+                  0,
+                  5,
+                  25
+                ],
+                "missing_colours": [
+                  16,
+                  7,
+                  27
+                ],
+                "missing_weaks": [
+                  0,
+                  25
+                ],
+                "absolute_work": "36801219854456177051/17674169376961558647"
+              },
+              "separated": {
+                "placements": 17010,
+                "mothers": [
+                  13,
+                  17,
+                  25
+                ],
+                "missing_colours": [
+                  15,
+                  19,
+                  27
+                ],
+                "missing_weaks": [
+                  17,
+                  25
+                ],
+                "absolute_work": "37012309551038673218/17674169376961558647"
+              },
+              "separation_margin": "411480890024359/34452571884915319",
+              "decimal": 0.0119434012
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 144,
+                "mothers": [
+                  0,
+                  5,
+                  25
+                ],
+                "missing_colours": [
+                  16,
+                  21,
+                  27
+                ],
+                "missing_weaks": [
+                  0,
+                  25
+                ],
+                "absolute_work": "87996152729451257243/41239728546243636843"
+              },
+              "separated": {
+                "placements": 17676,
+                "mothers": [
+                  0,
+                  5,
+                  25
+                ],
+                "missing_colours": [
+                  16,
+                  7,
+                  27
+                ],
+                "missing_weaks": [
+                  0,
+                  25
+                ],
+                "absolute_work": "36801219854456177051/17674169376961558647"
+              },
+              "separation_margin": "-6379919207160532372/123719185638730910529",
+              "decimal": -0.0515677433
+            }
+          },
+          "20": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 810,
+                "mothers": [
+                  0,
+                  5,
+                  9
+                ],
+                "missing_colours": [
+                  4,
+                  2,
+                  11
+                ],
+                "missing_weaks": [
+                  5,
+                  9
+                ],
+                "absolute_work": "80751116874884346172/41239728546243636843"
+              },
+              "separated": {
+                "placements": 17010,
+                "mothers": [
+                  5,
+                  9,
+                  25
+                ],
+                "missing_colours": [
+                  2,
+                  11,
+                  27
+                ],
+                "missing_weaks": [
+                  5,
+                  9
+                ],
+                "absolute_work": "247469252714979673304/123719185638730910529"
+              },
+              "separation_margin": "274521162648770252/6511536086248995291",
+              "decimal": 0.0421592016
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 144,
+                "mothers": [
+                  0,
+                  5,
+                  9
+                ],
+                "missing_colours": [
+                  3,
+                  2,
+                  11
+                ],
+                "missing_weaks": [
+                  5,
+                  9
+                ],
+                "absolute_work": "248617717111297231967/123719185638730910529"
+              },
+              "separated": {
+                "placements": 17676,
+                "mothers": [
+                  0,
+                  5,
+                  9
+                ],
+                "missing_colours": [
+                  4,
+                  2,
+                  11
+                ],
+                "missing_weaks": [
+                  5,
+                  9
+                ],
+                "absolute_work": "80751116874884346172/41239728546243636843"
+              },
+              "separation_margin": "-6364366486644193451/123719185638730910529",
+              "decimal": -0.0514420335
+            }
+          },
+          "22": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 810,
+                "mothers": [
+                  40,
+                  58,
+                  60
+                ],
+                "missing_colours": [
+                  43,
+                  59,
+                  26
+                ],
+                "missing_weaks": [
+                  58,
+                  60
+                ],
+                "absolute_work": "72475329082766314231/35348338753923117294"
+              },
+              "separated": {
+                "placements": 17010,
+                "mothers": [
+                  54,
+                  58,
+                  60
+                ],
+                "missing_colours": [
+                  57,
+                  41,
+                  26
+                ],
+                "missing_weaks": [
+                  58,
+                  60
+                ],
+                "absolute_work": "86870152552426952738/41239728546243636843"
+              },
+              "separation_margin": "13893611735197516811/247438371277461821058",
+              "decimal": 0.0561497866
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 144,
+                "mothers": [
+                  40,
+                  58,
+                  60
+                ],
+                "missing_colours": [
+                  44,
+                  59,
+                  26
+                ],
+                "missing_weaks": [
+                  58,
+                  60
+                ],
+                "absolute_work": "524186082382142020795/247438371277461821058"
+              },
+              "separated": {
+                "placements": 17676,
+                "mothers": [
+                  40,
+                  58,
+                  60
+                ],
+                "missing_colours": [
+                  43,
+                  59,
+                  26
+                ],
+                "missing_weaks": [
+                  58,
+                  60
+                ],
+                "absolute_work": "72475329082766314231/35348338753923117294"
+              },
+              "separation_margin": "-936598822376545621/13746576182081212281",
+              "decimal": -0.0681332435
+            }
+          },
+          "23": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 810,
+                "mothers": [
+                  0,
+                  5,
+                  9
+                ],
+                "missing_colours": [
+                  4,
+                  2,
+                  11
+                ],
+                "missing_weaks": [
+                  5,
+                  9
+                ],
+                "absolute_work": "85245166294223345509/41239728546243636843"
+              },
+              "separated": {
+                "placements": 17010,
+                "mothers": [
+                  5,
+                  9,
+                  25
+                ],
+                "missing_colours": [
+                  7,
+                  11,
+                  27
+                ],
+                "missing_weaks": [
+                  5,
+                  9
+                ],
+                "absolute_work": "19226935399961507667/9164384121387474854"
+              },
+              "separation_margin": "364583715886696855/11782779584641039098",
+              "decimal": 0.0309420806
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 144,
+                "mothers": [
+                  0,
+                  5,
+                  9
+                ],
+                "missing_colours": [
+                  3,
+                  2,
+                  11
+                ],
+                "missing_weaks": [
+                  5,
+                  9
+                ],
+                "absolute_work": "262985053957249361897/123719185638730910529"
+              },
+              "separated": {
+                "placements": 17676,
+                "mothers": [
+                  0,
+                  5,
+                  9
+                ],
+                "missing_colours": [
+                  4,
+                  2,
+                  11
+                ],
+                "missing_weaks": [
+                  5,
+                  9
+                ],
+                "absolute_work": "85245166294223345509/41239728546243636843"
+              },
+              "separation_margin": "-7249555074579325370/123719185638730910529",
+              "decimal": -0.0585968541
+            }
+          },
+          "24": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 810,
+                "mothers": [
+                  0,
+                  5,
+                  25
+                ],
+                "missing_colours": [
+                  3,
+                  7,
+                  66
+                ],
+                "missing_weaks": [
+                  5,
+                  25
+                ],
+                "absolute_work": "158198224648861671325/82479457092487273686"
+              },
+              "separated": {
+                "placements": 17010,
+                "mothers": [
+                  5,
+                  25,
+                  46
+                ],
+                "missing_colours": [
+                  7,
+                  1,
+                  64
+                ],
+                "missing_weaks": [
+                  5,
+                  25
+                ],
+                "absolute_work": "481630959842235067399/247438371277461821058"
+              },
+              "separation_margin": "3518142947825026712/123719185638730910529",
+              "decimal": 0.0284365188
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 144,
+                "mothers": [
+                  0,
+                  5,
+                  25
+                ],
+                "missing_colours": [
+                  16,
+                  21,
+                  66
+                ],
+                "missing_weaks": [
+                  5,
+                  25
+                ],
+                "absolute_work": "499595614367800214521/247438371277461821058"
+              },
+              "separated": {
+                "placements": 17676,
+                "mothers": [
+                  0,
+                  5,
+                  25
+                ],
+                "missing_colours": [
+                  3,
+                  7,
+                  66
+                ],
+                "missing_weaks": [
+                  5,
+                  25
+                ],
+                "absolute_work": "158198224648861671325/82479457092487273686"
+              },
+              "separation_margin": "-657919484768821067/6511536086248995291",
+              "decimal": -0.1010390599
+            }
+          },
+          "28": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 810,
+                "mothers": [
+                  0,
+                  5,
+                  25
+                ],
+                "missing_colours": [
+                  4,
+                  2,
+                  27
+                ],
+                "missing_weaks": [
+                  5,
+                  25
+                ],
+                "absolute_work": "516977370652788171055/247438371277461821058"
+              },
+              "separated": {
+                "placements": 17010,
+                "mothers": [
+                  13,
+                  17,
+                  25
+                ],
+                "missing_colours": [
+                  15,
+                  19,
+                  27
+                ],
+                "missing_weaks": [
+                  17,
+                  25
+                ],
+                "absolute_work": "244200132416330974169/123719185638730910529"
+              },
+              "separation_margin": "-9525701940042074239/82479457092487273686",
+              "decimal": -0.1154918119
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 144,
+                "mothers": [
+                  0,
+                  5,
+                  25
+                ],
+                "missing_colours": [
+                  16,
+                  21,
+                  27
+                ],
+                "missing_weaks": [
+                  0,
+                  25
+                ],
+                "absolute_work": "88516568626060701305/41239728546243636843"
+              },
+              "separated": {
+                "placements": 17676,
+                "mothers": [
+                  13,
+                  17,
+                  25
+                ],
+                "missing_colours": [
+                  15,
+                  19,
+                  27
+                ],
+                "missing_weaks": [
+                  17,
+                  25
+                ],
+                "absolute_work": "244200132416330974169/123719185638730910529"
+              },
+              "separation_margin": "-21349573461851129746/123719185638730910529",
+              "decimal": -0.1725647752
+            }
+          },
+          "30": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 810,
+                "mothers": [
+                  13,
+                  17,
+                  34
+                ],
+                "missing_colours": [
+                  15,
+                  19,
+                  35
+                ],
+                "missing_weaks": [
+                  17,
+                  34
+                ],
+                "absolute_work": "92412512293740827402/41239728546243636843"
+              },
+              "separated": {
+                "placements": 17010,
+                "mothers": [
+                  13,
+                  17,
+                  46
+                ],
+                "missing_colours": [
+                  15,
+                  19,
+                  47
+                ],
+                "missing_weaks": [
+                  17,
+                  46
+                ],
+                "absolute_work": "14286069693899512889/6511536086248995291"
+              },
+              "separation_margin": "-5802212697131737315/123719185638730910529",
+              "decimal": -0.0468982451
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 144,
+                "mothers": [
+                  13,
+                  17,
+                  34
+                ],
+                "missing_colours": [
+                  10,
+                  19,
+                  73
+                ],
+                "missing_weaks": [
+                  17,
+                  34
+                ],
+                "absolute_work": "287039817426128110118/123719185638730910529"
+              },
+              "separated": {
+                "placements": 17676,
+                "mothers": [
+                  13,
+                  17,
+                  46
+                ],
+                "missing_colours": [
+                  15,
+                  19,
+                  47
+                ],
+                "missing_weaks": [
+                  17,
+                  46
+                ],
+                "absolute_work": "14286069693899512889/6511536086248995291"
+              },
+              "separation_margin": "-5201497747345788409/41239728546243636843",
+              "decimal": -0.1261283217
+            }
+          },
+          "31": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 810,
+                "mothers": [
+                  13,
+                  17,
+                  34
+                ],
+                "missing_colours": [
+                  33,
+                  19,
+                  68
+                ],
+                "missing_weaks": [
+                  17,
+                  34
+                ],
+                "absolute_work": "260261937843869673584/123719185638730910529"
+              },
+              "separated": {
+                "placements": 17010,
+                "mothers": [
+                  0,
+                  17,
+                  25
+                ],
+                "missing_colours": [
+                  3,
+                  19,
+                  27
+                ],
+                "missing_weaks": [
+                  17,
+                  25
+                ],
+                "absolute_work": "166407873885033946201/82479457092487273686"
+              },
+              "separation_margin": "-3042893433233929795/35348338753923117294",
+              "decimal": -0.0860830676
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 144,
+                "mothers": [
+                  13,
+                  17,
+                  34
+                ],
+                "missing_colours": [
+                  10,
+                  19,
+                  68
+                ],
+                "missing_weaks": [
+                  17,
+                  34
+                ],
+                "absolute_work": "177903594633219604949/82479457092487273686"
+              },
+              "separated": {
+                "placements": 17676,
+                "mothers": [
+                  0,
+                  17,
+                  25
+                ],
+                "missing_colours": [
+                  3,
+                  19,
+                  27
+                ],
+                "missing_weaks": [
+                  17,
+                  25
+                ],
+                "absolute_work": "166407873885033946201/82479457092487273686"
+              },
+              "separation_margin": "-5747860374092829374/41239728546243636843",
+              "decimal": -0.1393767752
+            }
+          },
+          "32": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 810,
+                "mothers": [
+                  13,
+                  17,
+                  34
+                ],
+                "missing_colours": [
+                  33,
+                  19,
+                  68
+                ],
+                "missing_weaks": [
+                  17,
+                  34
+                ],
+                "absolute_work": "480881515797725459857/247438371277461821058"
+              },
+              "separated": {
+                "placements": 17010,
+                "mothers": [
+                  17,
+                  34,
+                  54
+                ],
+                "missing_colours": [
+                  19,
+                  68,
+                  55
+                ],
+                "missing_weaks": [
+                  17,
+                  34
+                ],
+                "absolute_work": "34087286921452877171/17674169376961558647"
+              },
+              "separation_margin": "-1219832965795059821/82479457092487273686",
+              "decimal": -0.0147895368
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 144,
+                "mothers": [
+                  13,
+                  17,
+                  34
+                ],
+                "missing_colours": [
+                  10,
+                  19,
+                  68
+                ],
+                "missing_weaks": [
+                  17,
+                  34
+                ],
+                "absolute_work": "4242039440050572256/2170512028749665097"
+              },
+              "separated": {
+                "placements": 17676,
+                "mothers": [
+                  17,
+                  34,
+                  54
+                ],
+                "missing_colours": [
+                  19,
+                  68,
+                  55
+                ],
+                "missing_weaks": [
+                  17,
+                  34
+                ],
+                "absolute_work": "34087286921452877171/17674169376961558647"
+              },
+              "separation_margin": "-3185239632712478395/123719185638730910529",
+              "decimal": -0.025745721
+            }
+          },
+          "36": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 810,
+                "mothers": [
+                  5,
+                  9,
+                  13
+                ],
+                "missing_colours": [
+                  7,
+                  11,
+                  15
+                ],
+                "missing_weaks": [
+                  9,
+                  13
+                ],
+                "absolute_work": "17896212585872621127/9164384121387474854"
+              },
+              "separated": {
+                "placements": 17010,
+                "mothers": [
+                  0,
+                  9,
+                  13
+                ],
+                "missing_colours": [
+                  4,
+                  6,
+                  15
+                ],
+                "missing_weaks": [
+                  9,
+                  13
+                ],
+                "absolute_work": "487502405012072215639/247438371277461821058"
+              },
+              "separation_margin": "16182951855306185/930219440892713613",
+              "decimal": 0.0173969186
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 144,
+                "mothers": [
+                  5,
+                  9,
+                  13
+                ],
+                "missing_colours": [
+                  21,
+                  37,
+                  15
+                ],
+                "missing_weaks": [
+                  9,
+                  13
+                ],
+                "absolute_work": "499004477767358735269/247438371277461821058"
+              },
+              "separated": {
+                "placements": 17676,
+                "mothers": [
+                  5,
+                  9,
+                  13
+                ],
+                "missing_colours": [
+                  7,
+                  11,
+                  15
+                ],
+                "missing_weaks": [
+                  9,
+                  13
+                ],
+                "absolute_work": "17896212585872621127/9164384121387474854"
+              },
+              "separation_margin": "-1129052710628426060/17674169376961558647",
+              "decimal": -0.0638815147
+            }
+          },
+          "38": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 810,
+                "mothers": [
+                  5,
+                  9,
+                  13
+                ],
+                "missing_colours": [
+                  7,
+                  11,
+                  15
+                ],
+                "missing_weaks": [
+                  9,
+                  13
+                ],
+                "absolute_work": "61450734256988901949/27493152364162424562"
+              },
+              "separated": {
+                "placements": 17010,
+                "mothers": [
+                  5,
+                  9,
+                  54
+                ],
+                "missing_colours": [
+                  7,
+                  11,
+                  72
+                ],
+                "missing_weaks": [
+                  9,
+                  54
+                ],
+                "absolute_work": "267972267570230679896/123719185638730910529"
+              },
+              "separation_margin": "-900635430128355671/13023072172497990582",
+              "decimal": -0.06915691
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 144,
+                "mothers": [
+                  9,
+                  13,
+                  34
+                ],
+                "missing_colours": [
+                  6,
+                  15,
+                  68
+                ],
+                "missing_weaks": [
+                  9,
+                  34
+                ],
+                "absolute_work": "280560521921156284055/123719185638730910529"
+              },
+              "separated": {
+                "placements": 17676,
+                "mothers": [
+                  5,
+                  9,
+                  54
+                ],
+                "missing_colours": [
+                  7,
+                  11,
+                  72
+                ],
+                "missing_weaks": [
+                  9,
+                  54
+                ],
+                "absolute_work": "267972267570230679896/123719185638730910529"
+              },
+              "separation_margin": "-4196084783641868053/41239728546243636843",
+              "decimal": -0.1017486034
+            }
+          },
+          "39": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 810,
+                "mothers": [
+                  5,
+                  9,
+                  13
+                ],
+                "missing_colours": [
+                  7,
+                  11,
+                  15
+                ],
+                "missing_weaks": [
+                  9,
+                  13
+                ],
+                "absolute_work": "27659095956527686727/13746576182081212281"
+              },
+              "separated": {
+                "placements": 17010,
+                "mothers": [
+                  0,
+                  9,
+                  13
+                ],
+                "missing_colours": [
+                  4,
+                  11,
+                  15
+                ],
+                "missing_weaks": [
+                  9,
+                  13
+                ],
+                "absolute_work": "501463936717648738081/247438371277461821058"
+              },
+              "separation_margin": "514315642878625285/35348338753923117294",
+              "decimal": 0.014549924
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 144,
+                "mothers": [
+                  9,
+                  13,
+                  34
+                ],
+                "missing_colours": [
+                  6,
+                  15,
+                  73
+                ],
+                "missing_weaks": [
+                  9,
+                  13
+                ],
+                "absolute_work": "513962007659374559011/247438371277461821058"
+              },
+              "separated": {
+                "placements": 17676,
+                "mothers": [
+                  5,
+                  9,
+                  13
+                ],
+                "missing_colours": [
+                  7,
+                  11,
+                  15
+                ],
+                "missing_weaks": [
+                  9,
+                  13
+                ],
+                "absolute_work": "27659095956527686727/13746576182081212281"
+              },
+              "separation_margin": "-16098280441876197925/247438371277461821058",
+              "decimal": -0.0650597575
+            }
+          },
+          "45": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 810,
+                "mothers": [
+                  40,
+                  46,
+                  60
+                ],
+                "missing_colours": [
+                  44,
+                  49,
+                  63
+                ],
+                "missing_weaks": [
+                  46,
+                  60
+                ],
+                "absolute_work": "641895885940358646481/247438371277461821058"
+              },
+              "separated": {
+                "placements": 17010,
+                "mothers": [
+                  0,
+                  25,
+                  60
+                ],
+                "missing_colours": [
+                  3,
+                  27,
+                  63
+                ],
+                "missing_weaks": [
+                  25,
+                  60
+                ],
+                "absolute_work": "643757114838509986411/247438371277461821058"
+              },
+              "separation_margin": "310204816358556655/41239728546243636843",
+              "decimal": 0.0075219898
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 144,
+                "mothers": [
+                  40,
+                  46,
+                  60
+                ],
+                "missing_colours": [
+                  56,
+                  49,
+                  63
+                ],
+                "missing_weaks": [
+                  46,
+                  60
+                ],
+                "absolute_work": "326327213017349052239/123719185638730910529"
+              },
+              "separated": {
+                "placements": 17676,
+                "mothers": [
+                  40,
+                  46,
+                  60
+                ],
+                "missing_colours": [
+                  44,
+                  49,
+                  63
+                ],
+                "missing_weaks": [
+                  46,
+                  60
+                ],
+                "absolute_work": "641895885940358646481/247438371277461821058"
+              },
+              "separation_margin": "-1195393343815495333/27493152364162424562",
+              "decimal": -0.0434796755
+            }
+          },
+          "48": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 810,
+                "mothers": [
+                  40,
+                  54,
+                  58
+                ],
+                "missing_colours": [
+                  43,
+                  72,
+                  59
+                ],
+                "missing_weaks": [
+                  40,
+                  54
+                ],
+                "absolute_work": "162682635895422892097/82479457092487273686"
+              },
+              "separated": {
+                "placements": 17010,
+                "mothers": [
+                  13,
+                  34,
+                  40
+                ],
+                "missing_colours": [
+                  33,
+                  68,
+                  43
+                ],
+                "missing_weaks": [
+                  34,
+                  40
+                ],
+                "absolute_work": "491224980800120199751/247438371277461821058"
+              },
+              "separation_margin": "226933793846537390/17674169376961558647",
+              "decimal": 0.0128398562
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 144,
+                "mothers": [
+                  40,
+                  54,
+                  58
+                ],
+                "missing_colours": [
+                  56,
+                  72,
+                  76
+                ],
+                "missing_weaks": [
+                  40,
+                  54
+                ],
+                "absolute_work": "248858247811434909443/123719185638730910529"
+              },
+              "separated": {
+                "placements": 17676,
+                "mothers": [
+                  40,
+                  54,
+                  58
+                ],
+                "missing_colours": [
+                  43,
+                  72,
+                  59
+                ],
+                "missing_weaks": [
+                  40,
+                  54
+                ],
+                "absolute_work": "162682635895422892097/82479457092487273686"
+              },
+              "separation_margin": "-9668587936601142595/247438371277461821058",
+              "decimal": -0.0390747316
+            }
+          },
+          "50": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 810,
+                "mothers": [
+                  40,
+                  54,
+                  58
+                ],
+                "missing_colours": [
+                  56,
+                  57,
+                  41
+                ],
+                "missing_weaks": [
+                  40,
+                  54
+                ],
+                "absolute_work": "543376799783532740203/247438371277461821058"
+              },
+              "separated": {
+                "placements": 17010,
+                "mothers": [
+                  46,
+                  54,
+                  58
+                ],
+                "missing_colours": [
+                  64,
+                  72,
+                  59
+                ],
+                "missing_weaks": [
+                  46,
+                  54
+                ],
+                "absolute_work": "59491508941607026367/27493152364162424562"
+              },
+              "separation_margin": "-3976609654534751450/123719185638730910529",
+              "decimal": -0.032142223
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 144,
+                "mothers": [
+                  40,
+                  54,
+                  58
+                ],
+                "missing_colours": [
+                  56,
+                  72,
+                  76
+                ],
+                "missing_weaks": [
+                  40,
+                  54
+                ],
+                "absolute_work": "551760246588012436369/247438371277461821058"
+              },
+              "separated": {
+                "placements": 17676,
+                "mothers": [
+                  46,
+                  54,
+                  58
+                ],
+                "missing_colours": [
+                  64,
+                  72,
+                  59
+                ],
+                "missing_weaks": [
+                  46,
+                  54
+                ],
+                "absolute_work": "59491508941607026367/27493152364162424562"
+              },
+              "separation_margin": "-8168333056774599533/123719185638730910529",
+              "decimal": -0.0660231719
+            }
+          },
+          "51": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 810,
+                "mothers": [
+                  40,
+                  46,
+                  60
+                ],
+                "missing_colours": [
+                  56,
+                  47,
+                  42
+                ],
+                "missing_weaks": [
+                  40,
+                  46
+                ],
+                "absolute_work": "24006147822626053085/11782779584641039098"
+              },
+              "separated": {
+                "placements": 17010,
+                "mothers": [
+                  46,
+                  54,
+                  58
+                ],
+                "missing_colours": [
+                  64,
+                  72,
+                  59
+                ],
+                "missing_weaks": [
+                  46,
+                  54
+                ],
+                "absolute_work": "7874655577507783877/3927593194880346366"
+              },
+              "separation_margin": "-191090545051350727/5891389792320519549",
+              "decimal": -0.032435563
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 144,
+                "mothers": [
+                  40,
+                  46,
+                  60
+                ],
+                "missing_colours": [
+                  56,
+                  64,
+                  63
+                ],
+                "missing_weaks": [
+                  40,
+                  46
+                ],
+                "absolute_work": "36876179059123870289/17674169376961558647"
+              },
+              "separated": {
+                "placements": 17676,
+                "mothers": [
+                  46,
+                  54,
+                  58
+                ],
+                "missing_colours": [
+                  64,
+                  72,
+                  59
+                ],
+                "missing_weaks": [
+                  46,
+                  54
+                ],
+                "absolute_work": "7874655577507783877/3927593194880346366"
+              },
+              "separation_margin": "-2880457920677685685/35348338753923117294",
+              "decimal": -0.0814877876
+            }
+          },
+          "52": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 810,
+                "mothers": [
+                  40,
+                  54,
+                  58
+                ],
+                "missing_colours": [
+                  43,
+                  72,
+                  59
+                ],
+                "missing_weaks": [
+                  40,
+                  54
+                ],
+                "absolute_work": "22504110020912355095/11782779584641039098"
+              },
+              "separated": {
+                "placements": 17010,
+                "mothers": [
+                  34,
+                  40,
+                  54
+                ],
+                "missing_colours": [
+                  73,
+                  43,
+                  57
+                ],
+                "missing_weaks": [
+                  40,
+                  54
+                ],
+                "absolute_work": "17741653890022326895/9164384121387474854"
+              },
+              "separation_margin": "1073057431907228195/41239728546243636843",
+              "decimal": 0.0260199926
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 144,
+                "mothers": [
+                  40,
+                  54,
+                  58
+                ],
+                "missing_colours": [
+                  44,
+                  72,
+                  76
+                ],
+                "missing_weaks": [
+                  40,
+                  54
+                ],
+                "absolute_work": "483573095808665465011/247438371277461821058"
+              },
+              "separated": {
+                "placements": 17676,
+                "mothers": [
+                  40,
+                  54,
+                  58
+                ],
+                "missing_colours": [
+                  43,
+                  72,
+                  59
+                ],
+                "missing_weaks": [
+                  40,
+                  54
+                ],
+                "absolute_work": "22504110020912355095/11782779584641039098"
+              },
+              "separation_margin": "-5493392684753004008/123719185638730910529",
+              "decimal": -0.0444021083
+            }
+          },
+          "53": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 810,
+                "mothers": [
+                  40,
+                  54,
+                  58
+                ],
+                "missing_colours": [
+                  56,
+                  57,
+                  41
+                ],
+                "missing_weaks": [
+                  40,
+                  54
+                ],
+                "absolute_work": "504369269232267582961/247438371277461821058"
+              },
+              "separated": {
+                "placements": 17010,
+                "mothers": [
+                  13,
+                  34,
+                  54
+                ],
+                "missing_colours": [
+                  33,
+                  68,
+                  57
+                ],
+                "missing_weaks": [
+                  34,
+                  54
+                ],
+                "absolute_work": "242633155450896212309/123719185638730910529"
+              },
+              "separation_margin": "-2122550925608350927/27493152364162424562",
+              "decimal": -0.0772028939
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 144,
+                "mothers": [
+                  40,
+                  54,
+                  58
+                ],
+                "missing_colours": [
+                  56,
+                  72,
+                  76
+                ],
+                "missing_weaks": [
+                  40,
+                  54
+                ],
+                "absolute_work": "517853812504989999727/247438371277461821058"
+              },
+              "separated": {
+                "placements": 17676,
+                "mothers": [
+                  13,
+                  34,
+                  54
+                ],
+                "missing_colours": [
+                  33,
+                  68,
+                  57
+                ],
+                "missing_weaks": [
+                  34,
+                  54
+                ],
+                "absolute_work": "242633155450896212309/123719185638730910529"
+              },
+              "separation_margin": "-10862500534399191703/82479457092487273686",
+              "decimal": -0.131699467
+            }
+          },
+          "61": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 810,
+                "mothers": [
+                  40,
+                  58,
+                  60
+                ],
+                "missing_colours": [
+                  43,
+                  59,
+                  26
+                ],
+                "missing_weaks": [
+                  58,
+                  60
+                ],
+                "absolute_work": "236927210912897864330/123719185638730910529"
+              },
+              "separated": {
+                "placements": 17010,
+                "mothers": [
+                  54,
+                  58,
+                  60
+                ],
+                "missing_colours": [
+                  57,
+                  59,
+                  26
+                ],
+                "missing_weaks": [
+                  58,
+                  60
+                ],
+                "absolute_work": "242803508816417218445/123719185638730910529"
+              },
+              "separation_margin": "93274569897132605/1963796597440173183",
+              "decimal": 0.0474970626
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 144,
+                "mothers": [
+                  40,
+                  58,
+                  60
+                ],
+                "missing_colours": [
+                  44,
+                  59,
+                  26
+                ],
+                "missing_weaks": [
+                  58,
+                  60
+                ],
+                "absolute_work": "242836266854494693334/123719185638730910529"
+              },
+              "separated": {
+                "placements": 17676,
+                "mothers": [
+                  40,
+                  58,
+                  60
+                ],
+                "missing_colours": [
+                  43,
+                  59,
+                  26
+                ],
+                "missing_weaks": [
+                  58,
+                  60
+                ],
+                "absolute_work": "236927210912897864330/123719185638730910529"
+              },
+              "separation_margin": "-656561771288536556/13746576182081212281",
+              "decimal": -0.0477618399
+            }
+          },
+          "62": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 810,
+                "mothers": [
+                  0,
+                  5,
+                  25
+                ],
+                "missing_colours": [
+                  3,
+                  7,
+                  66
+                ],
+                "missing_weaks": [
+                  5,
+                  25
+                ],
+                "absolute_work": "169447230575204254915/82479457092487273686"
+              },
+              "separated": {
+                "placements": 17010,
+                "mothers": [
+                  5,
+                  25,
+                  46
+                ],
+                "missing_colours": [
+                  7,
+                  1,
+                  64
+                ],
+                "missing_weaks": [
+                  5,
+                  25
+                ],
+                "absolute_work": "257910725396742858725/123719185638730910529"
+              },
+              "separation_margin": "7479759067872952705/247438371277461821058",
+              "decimal": 0.0302287759
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 144,
+                "mothers": [
+                  0,
+                  5,
+                  25
+                ],
+                "missing_colours": [
+                  16,
+                  2,
+                  66
+                ],
+                "missing_weaks": [
+                  5,
+                  25
+                ],
+                "absolute_work": "25444044548079287797/11782779584641039098"
+              },
+              "separated": {
+                "placements": 17676,
+                "mothers": [
+                  0,
+                  5,
+                  25
+                ],
+                "missing_colours": [
+                  3,
+                  7,
+                  66
+                ],
+                "missing_weaks": [
+                  5,
+                  25
+                ],
+                "absolute_work": "169447230575204254915/82479457092487273686"
+              },
+              "separation_margin": "-1443513543558459944/13746576182081212281",
+              "decimal": -0.1050089509
+            }
+          },
+          "65": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 810,
+                "mothers": [
+                  40,
+                  46,
+                  60
+                ],
+                "missing_colours": [
+                  44,
+                  49,
+                  63
+                ],
+                "missing_weaks": [
+                  46,
+                  60
+                ],
+                "absolute_work": "259088350150813867976/123719185638730910529"
+              },
+              "separated": {
+                "placements": 17010,
+                "mothers": [
+                  0,
+                  25,
+                  60
+                ],
+                "missing_colours": [
+                  3,
+                  27,
+                  63
+                ],
+                "missing_weaks": [
+                  25,
+                  60
+                ],
+                "absolute_work": "260018964599889537941/123719185638730910529"
+              },
+              "separation_margin": "310204816358556655/41239728546243636843",
+              "decimal": 0.0075219898
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 144,
+                "mothers": [
+                  40,
+                  46,
+                  60
+                ],
+                "missing_colours": [
+                  56,
+                  49,
+                  63
+                ],
+                "missing_weaks": [
+                  46,
+                  60
+                ],
+                "absolute_work": "528935240395967193949/247438371277461821058"
+              },
+              "separated": {
+                "placements": 17676,
+                "mothers": [
+                  40,
+                  46,
+                  60
+                ],
+                "missing_colours": [
+                  44,
+                  49,
+                  63
+                ],
+                "missing_weaks": [
+                  46,
+                  60
+                ],
+                "absolute_work": "259088350150813867976/123719185638730910529"
+              },
+              "separation_margin": "-1195393343815495333/27493152364162424562",
+              "decimal": -0.0434796755
+            }
+          },
+          "67": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 810,
+                "mothers": [
+                  40,
+                  46,
+                  60
+                ],
+                "missing_colours": [
+                  43,
+                  47,
+                  63
+                ],
+                "missing_weaks": [
+                  46,
+                  60
+                ],
+                "absolute_work": "35765049455999701154/17674169376961558647"
+              },
+              "separated": {
+                "placements": 17010,
+                "mothers": [
+                  0,
+                  25,
+                  46
+                ],
+                "missing_colours": [
+                  3,
+                  27,
+                  47
+                ],
+                "missing_weaks": [
+                  25,
+                  46
+                ],
+                "absolute_work": "81829802267637821615/41239728546243636843"
+              },
+              "separation_margin": "-4865939389084443233/123719185638730910529",
+              "decimal": -0.0393305158
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 144,
+                "mothers": [
+                  40,
+                  46,
+                  60
+                ],
+                "missing_colours": [
+                  56,
+                  49,
+                  63
+                ],
+                "missing_weaks": [
+                  46,
+                  60
+                ],
+                "absolute_work": "519083887095676591765/247438371277461821058"
+              },
+              "separated": {
+                "placements": 17676,
+                "mothers": [
+                  0,
+                  25,
+                  46
+                ],
+                "missing_colours": [
+                  3,
+                  27,
+                  47
+                ],
+                "missing_weaks": [
+                  25,
+                  46
+                ],
+                "absolute_work": "81829802267637821615/41239728546243636843"
+              },
+              "separation_margin": "-4015010498549951725/35348338753923117294",
+              "decimal": -0.1135841355
+            }
+          },
+          "69": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 810,
+                "mothers": [
+                  13,
+                  17,
+                  34
+                ],
+                "missing_colours": [
+                  15,
+                  19,
+                  35
+                ],
+                "missing_weaks": [
+                  17,
+                  34
+                ],
+                "absolute_work": "177612845553314507401/82479457092487273686"
+              },
+              "separated": {
+                "placements": 17010,
+                "mothers": [
+                  13,
+                  34,
+                  46
+                ],
+                "missing_colours": [
+                  33,
+                  73,
+                  47
+                ],
+                "missing_weaks": [
+                  34,
+                  46
+                ],
+                "absolute_work": "83778650323908626573/41239728546243636843"
+              },
+              "separation_margin": "-1117282767277472695/9164384121387474854",
+              "decimal": -0.1219157504
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 144,
+                "mothers": [
+                  40,
+                  46,
+                  60
+                ],
+                "missing_colours": [
+                  56,
+                  64,
+                  63
+                ],
+                "missing_weaks": [
+                  40,
+                  46
+                ],
+                "absolute_work": "39971846793274790126/17674169376961558647"
+              },
+              "separated": {
+                "placements": 17676,
+                "mothers": [
+                  13,
+                  34,
+                  46
+                ],
+                "missing_colours": [
+                  33,
+                  73,
+                  47
+                ],
+                "missing_weaks": [
+                  34,
+                  46
+                ],
+                "absolute_work": "83778650323908626573/41239728546243636843"
+              },
+              "separation_margin": "-28466976581197651163/123719185638730910529",
+              "decimal": -0.2300934688
+            }
+          },
+          "70": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 810,
+                "mothers": [
+                  13,
+                  17,
+                  34
+                ],
+                "missing_colours": [
+                  33,
+                  19,
+                  68
+                ],
+                "missing_weaks": [
+                  17,
+                  34
+                ],
+                "absolute_work": "254192834434842859043/123719185638730910529"
+              },
+              "separated": {
+                "placements": 17010,
+                "mothers": [
+                  17,
+                  34,
+                  54
+                ],
+                "missing_colours": [
+                  19,
+                  68,
+                  55
+                ],
+                "missing_weaks": [
+                  17,
+                  34
+                ],
+                "absolute_work": "254991677107483807382/123719185638730910529"
+              },
+              "separation_margin": "29586765653368457/4582192060693737427",
+              "decimal": 0.0064569021
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 144,
+                "mothers": [
+                  13,
+                  17,
+                  34
+                ],
+                "missing_colours": [
+                  10,
+                  19,
+                  68
+                ],
+                "missing_weaks": [
+                  17,
+                  34
+                ],
+                "absolute_work": "171449247124628534681/82479457092487273686"
+              },
+              "separated": {
+                "placements": 17676,
+                "mothers": [
+                  13,
+                  17,
+                  34
+                ],
+                "missing_colours": [
+                  33,
+                  19,
+                  68
+                ],
+                "missing_weaks": [
+                  17,
+                  34
+                ],
+                "absolute_work": "254192834434842859043/123719185638730910529"
+              },
+              "separation_margin": "-5962072504199885957/247438371277461821058",
+              "decimal": -0.0240951817
+            }
+          },
+          "71": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 810,
+                "mothers": [
+                  13,
+                  17,
+                  34
+                ],
+                "missing_colours": [
+                  15,
+                  19,
+                  35
+                ],
+                "missing_weaks": [
+                  17,
+                  34
+                ],
+                "absolute_work": "178656261497310361801/82479457092487273686"
+              },
+              "separated": {
+                "placements": 17010,
+                "mothers": [
+                  34,
+                  40,
+                  46
+                ],
+                "missing_colours": [
+                  73,
+                  44,
+                  64
+                ],
+                "missing_weaks": [
+                  34,
+                  46
+                ],
+                "absolute_work": "258401557813190826443/123719185638730910529"
+              },
+              "separation_margin": "-19165668865549432517/247438371277461821058",
+              "decimal": -0.0774563329
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 144,
+                "mothers": [
+                  9,
+                  13,
+                  34
+                ],
+                "missing_colours": [
+                  37,
+                  15,
+                  73
+                ],
+                "missing_weaks": [
+                  13,
+                  34
+                ],
+                "absolute_work": "280725375747472848524/123719185638730910529"
+              },
+              "separated": {
+                "placements": 17676,
+                "mothers": [
+                  34,
+                  40,
+                  46
+                ],
+                "missing_colours": [
+                  73,
+                  44,
+                  64
+                ],
+                "missing_weaks": [
+                  34,
+                  46
+                ],
+                "absolute_work": "258401557813190826443/123719185638730910529"
+              },
+              "separation_margin": "-1063038949251524861/5891389792320519549",
+              "decimal": -0.1804394187
+            }
+          },
+          "74": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 810,
+                "mothers": [
+                  13,
+                  17,
+                  34
+                ],
+                "missing_colours": [
+                  15,
+                  14,
+                  68
+                ],
+                "missing_weaks": [
+                  13,
+                  34
+                ],
+                "absolute_work": "487412598987351296269/247438371277461821058"
+              },
+              "separated": {
+                "placements": 17010,
+                "mothers": [
+                  13,
+                  54,
+                  58
+                ],
+                "missing_colours": [
+                  15,
+                  55,
+                  59
+                ],
+                "missing_weaks": [
+                  13,
+                  54
+                ],
+                "absolute_work": "69202109445780434011/35348338753923117294"
+              },
+              "separation_margin": "-26296779534107528/2170512028749665097",
+              "decimal": -0.0121154728
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 144,
+                "mothers": [
+                  13,
+                  17,
+                  34
+                ],
+                "missing_colours": [
+                  10,
+                  29,
+                  68
+                ],
+                "missing_weaks": [
+                  13,
+                  34
+                ],
+                "absolute_work": "83407653260965683616/41239728546243636843"
+              },
+              "separated": {
+                "placements": 17676,
+                "mothers": [
+                  13,
+                  54,
+                  58
+                ],
+                "missing_colours": [
+                  15,
+                  55,
+                  59
+                ],
+                "missing_weaks": [
+                  13,
+                  54
+                ],
+                "absolute_work": "69202109445780434011/35348338753923117294"
+              },
+              "separation_margin": "-16031153445331063619/247438371277461821058",
+              "decimal": -0.0647884698
+            }
+          },
+          "75": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 810,
+                "mothers": [
+                  13,
+                  17,
+                  34
+                ],
+                "missing_colours": [
+                  15,
+                  14,
+                  68
+                ],
+                "missing_weaks": [
+                  13,
+                  34
+                ],
+                "absolute_work": "502429315724159118151/247438371277461821058"
+              },
+              "separated": {
+                "placements": 17010,
+                "mothers": [
+                  34,
+                  54,
+                  58
+                ],
+                "missing_colours": [
+                  68,
+                  55,
+                  59
+                ],
+                "missing_weaks": [
+                  34,
+                  54
+                ],
+                "absolute_work": "12575842657126962992/6511536086248995291"
+              },
+              "separation_margin": "-8182431584444841485/82479457092487273686",
+              "decimal": -0.0992056916
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 144,
+                "mothers": [
+                  13,
+                  17,
+                  34
+                ],
+                "missing_colours": [
+                  10,
+                  29,
+                  68
+                ],
+                "missing_weaks": [
+                  13,
+                  34
+                ],
+                "absolute_work": "85889642345212788916/41239728546243636843"
+              },
+              "separated": {
+                "placements": 17676,
+                "mothers": [
+                  34,
+                  54,
+                  58
+                ],
+                "missing_colours": [
+                  68,
+                  55,
+                  59
+                ],
+                "missing_weaks": [
+                  34,
+                  54
+                ],
+                "absolute_work": "12575842657126962992/6511536086248995291"
+              },
+              "separation_margin": "-2675416650032295700/17674169376961558647",
+              "decimal": -0.1513743924
+            }
+          },
+          "77": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 810,
+                "mothers": [
+                  40,
+                  54,
+                  58
+                ],
+                "missing_colours": [
+                  43,
+                  72,
+                  59
+                ],
+                "missing_weaks": [
+                  54,
+                  58
+                ],
+                "absolute_work": "83587195678511081299/41239728546243636843"
+              },
+              "separated": {
+                "placements": 17010,
+                "mothers": [
+                  5,
+                  9,
+                  54
+                ],
+                "missing_colours": [
+                  7,
+                  11,
+                  72
+                ],
+                "missing_weaks": [
+                  9,
+                  54
+                ],
+                "absolute_work": "71414044035198717565/35348338753923117294"
+              },
+              "separation_margin": "-1624865824675464839/247438371277461821058",
+              "decimal": -0.0065667496
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 144,
+                "mothers": [
+                  40,
+                  54,
+                  58
+                ],
+                "missing_colours": [
+                  56,
+                  72,
+                  76
+                ],
+                "missing_weaks": [
+                  54,
+                  58
+                ],
+                "absolute_work": "73883234609109007747/35348338753923117294"
+              },
+              "separated": {
+                "placements": 17676,
+                "mothers": [
+                  5,
+                  9,
+                  54
+                ],
+                "missing_colours": [
+                  7,
+                  11,
+                  72
+                ],
+                "missing_weaks": [
+                  9,
+                  54
+                ],
+                "absolute_work": "71414044035198717565/35348338753923117294"
+              },
+              "separation_margin": "-21659566437809563/310073146964237871",
+              "decimal": -0.0698530868
+            }
+          },
+          "78": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 810,
+                "mothers": [
+                  9,
+                  13,
+                  34
+                ],
+                "missing_colours": [
+                  11,
+                  15,
+                  35
+                ],
+                "missing_weaks": [
+                  9,
+                  13
+                ],
+                "absolute_work": "83119682009505148828/41239728546243636843"
+              },
+              "separated": {
+                "placements": 17010,
+                "mothers": [
+                  9,
+                  40,
+                  58
+                ],
+                "missing_colours": [
+                  11,
+                  43,
+                  59
+                ],
+                "missing_weaks": [
+                  9,
+                  58
+                ],
+                "absolute_work": "80850423334580970022/41239728546243636843"
+              },
+              "separation_margin": "-756419558308059602/13746576182081212281",
+              "decimal": -0.0550260333
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 144,
+                "mothers": [
+                  0,
+                  5,
+                  9
+                ],
+                "missing_colours": [
+                  3,
+                  2,
+                  11
+                ],
+                "missing_weaks": [
+                  5,
+                  9
+                ],
+                "absolute_work": "519751214603523247327/247438371277461821058"
+              },
+              "separated": {
+                "placements": 17676,
+                "mothers": [
+                  9,
+                  40,
+                  58
+                ],
+                "missing_colours": [
+                  11,
+                  43,
+                  59
+                ],
+                "missing_weaks": [
+                  9,
+                  58
+                ],
+                "absolute_work": "80850423334580970022/41239728546243636843"
+              },
+              "separation_margin": "-34648674596037427195/247438371277461821058",
+              "decimal": -0.1400295129
+            }
+          },
+          "79": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 810,
+                "mothers": [
+                  40,
+                  54,
+                  58
+                ],
+                "missing_colours": [
+                  43,
+                  72,
+                  59
+                ],
+                "missing_weaks": [
+                  54,
+                  58
+                ],
+                "absolute_work": "167137727475704293037/82479457092487273686"
+              },
+              "separated": {
+                "placements": 17010,
+                "mothers": [
+                  5,
+                  9,
+                  58
+                ],
+                "missing_colours": [
+                  7,
+                  11,
+                  41
+                ],
+                "missing_weaks": [
+                  9,
+                  58
+                ],
+                "absolute_work": "243896123460896708954/123719185638730910529"
+              },
+              "separation_margin": "-13620935505319461203/247438371277461821058",
+              "decimal": -0.05504779
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 144,
+                "mothers": [
+                  40,
+                  54,
+                  58
+                ],
+                "missing_colours": [
+                  56,
+                  72,
+                  76
+                ],
+                "missing_weaks": [
+                  54,
+                  58
+                ],
+                "absolute_work": "37981077805880729636/17674169376961558647"
+              },
+              "separated": {
+                "placements": 17676,
+                "mothers": [
+                  5,
+                  9,
+                  58
+                ],
+                "missing_colours": [
+                  7,
+                  11,
+                  41
+                ],
+                "missing_weaks": [
+                  9,
+                  58
+                ],
+                "absolute_work": "243896123460896708954/123719185638730910529"
+              },
+              "separation_margin": "-7323807060089466166/41239728546243636843",
+              "decimal": -0.1775910589
+            }
+          }
+        }
+      }
+    },
+    "decreasing": {
+      "centres": [
+        1,
+        7,
+        11,
+        24,
+        29,
+        35,
+        39,
+        44,
+        55,
+        61,
+        67,
+        69,
+        75,
+        79
+      ],
+      "vacant_spectators": [
+        0,
+        12,
+        13,
+        14,
+        15,
+        16,
+        19,
+        20,
+        21,
+        23,
+        26,
+        28,
+        42,
+        43,
+        45,
+        46,
+        50,
+        51,
+        56,
+        57,
+        58,
+        59,
+        60,
+        68
+      ],
+      "comparisons": {
+        "neutral": {
+          "neutral": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 1134,
+                "mothers": [
+                  11,
+                  39,
+                  79
+                ],
+                "missing_colours": [
+                  10,
+                  38,
+                  78
+                ],
+                "missing_weaks": [
+                  39
+                ],
+                "absolute_work": "554521761748244625397/247438371277461821058"
+              },
+              "separated": {
+                "placements": 28350,
+                "mothers": [
+                  7,
+                  11,
+                  75
+                ],
+                "missing_colours": [
+                  6,
+                  8,
+                  74
+                ],
+                "missing_weaks": [
+                  11
+                ],
+                "absolute_work": "39964290524258984669/17674169376961558647"
+              },
+              "separation_margin": "1659435197127053323/82479457092487273686",
+              "decimal": 0.0201193758
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 396,
+                "mothers": [
+                  35,
+                  55,
+                  75
+                ],
+                "missing_colours": [
+                  33,
+                  54,
+                  72
+                ],
+                "missing_weaks": [
+                  75
+                ],
+                "absolute_work": "14734048087230434078/6511536086248995291"
+              },
+              "separated": {
+                "placements": 29088,
+                "mothers": [
+                  11,
+                  39,
+                  79
+                ],
+                "missing_colours": [
+                  10,
+                  38,
+                  78
+                ],
+                "missing_weaks": [
+                  39
+                ],
+                "absolute_work": "554521761748244625397/247438371277461821058"
+              },
+              "separation_margin": "-1790688522170623189/82479457092487273686",
+              "decimal": -0.0217107215
+            }
+          }
+        },
+        "charged_by_external_lower": {
+          "0": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 1134,
+                "mothers": [
+                  1,
+                  7,
+                  24
+                ],
+                "missing_colours": [
+                  18,
+                  6,
+                  27
+                ],
+                "missing_weaks": [
+                  1,
+                  7
+                ],
+                "absolute_work": "64312930712658225365/27493152364162424562"
+              },
+              "separated": {
+                "placements": 28350,
+                "mothers": [
+                  1,
+                  7,
+                  67
+                ],
+                "missing_colours": [
+                  18,
+                  5,
+                  66
+                ],
+                "missing_weaks": [
+                  1,
+                  7
+                ],
+                "absolute_work": "290486149867467122981/123719185638730910529"
+              },
+              "separation_margin": "113469648474221983/13023072172497990582",
+              "decimal": 0.0087129709
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 396,
+                "mothers": [
+                  1,
+                  7,
+                  24
+                ],
+                "missing_colours": [
+                  18,
+                  6,
+                  62
+                ],
+                "missing_weaks": [
+                  1,
+                  7
+                ],
+                "absolute_work": "582743906565296411659/247438371277461821058"
+              },
+              "separated": {
+                "placements": 29088,
+                "mothers": [
+                  1,
+                  7,
+                  24
+                ],
+                "missing_colours": [
+                  18,
+                  6,
+                  27
+                ],
+                "missing_weaks": [
+                  1,
+                  7
+                ],
+                "absolute_work": "64312930712658225365/27493152364162424562"
+              },
+              "separation_margin": "-280537867955170241/17674169376961558647",
+              "decimal": -0.0158727611
+            }
+          },
+          "12": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 1134,
+                "mothers": [
+                  1,
+                  7,
+                  24
+                ],
+                "missing_colours": [
+                  18,
+                  6,
+                  27
+                ],
+                "missing_weaks": [
+                  1,
+                  7
+                ],
+                "absolute_work": "91806083076820649927/27493152364162424562"
+              },
+              "separated": {
+                "placements": 28350,
+                "mothers": [
+                  1,
+                  7,
+                  67
+                ],
+                "missing_colours": [
+                  18,
+                  5,
+                  66
+                ],
+                "missing_weaks": [
+                  1,
+                  7
+                ],
+                "absolute_work": "414205335506198033510/123719185638730910529"
+              },
+              "separation_margin": "113469648474221983/13023072172497990582",
+              "decimal": 0.0087129709
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 396,
+                "mothers": [
+                  1,
+                  7,
+                  24
+                ],
+                "missing_colours": [
+                  18,
+                  6,
+                  62
+                ],
+                "missing_weaks": [
+                  1,
+                  7
+                ],
+                "absolute_work": "830182277842758232717/247438371277461821058"
+              },
+              "separated": {
+                "placements": 29088,
+                "mothers": [
+                  1,
+                  7,
+                  24
+                ],
+                "missing_colours": [
+                  18,
+                  6,
+                  27
+                ],
+                "missing_weaks": [
+                  1,
+                  7
+                ],
+                "absolute_work": "91806083076820649927/27493152364162424562"
+              },
+              "separation_margin": "-280537867955170241/17674169376961558647",
+              "decimal": -0.0158727611
+            }
+          },
+          "13": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 1134,
+                "mothers": [
+                  35,
+                  39,
+                  75
+                ],
+                "missing_colours": [
+                  34,
+                  38,
+                  74
+                ],
+                "missing_weaks": [
+                  35,
+                  39
+                ],
+                "absolute_work": "27557123030417201057/11782779584641039098"
+              },
+              "separated": {
+                "placements": 28350,
+                "mothers": [
+                  7,
+                  11,
+                  35
+                ],
+                "missing_colours": [
+                  6,
+                  8,
+                  34
+                ],
+                "missing_weaks": [
+                  11,
+                  35
+                ],
+                "absolute_work": "40051548084025080863/17674169376961558647"
+              },
+              "separation_margin": "-2568272923201441445/35348338753923117294",
+              "decimal": -0.0726561138
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 396,
+                "mothers": [
+                  35,
+                  39,
+                  75
+                ],
+                "missing_colours": [
+                  32,
+                  38,
+                  73
+                ],
+                "missing_weaks": [
+                  35,
+                  39
+                ],
+                "absolute_work": "41586793764217222772/17674169376961558647"
+              },
+              "separated": {
+                "placements": 29088,
+                "mothers": [
+                  7,
+                  11,
+                  35
+                ],
+                "missing_colours": [
+                  6,
+                  8,
+                  34
+                ],
+                "missing_weaks": [
+                  11,
+                  35
+                ],
+                "absolute_work": "40051548084025080863/17674169376961558647"
+              },
+              "separation_margin": "-511748560064047303/5891389792320519549",
+              "decimal": -0.0868638094
+            }
+          },
+          "14": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 1134,
+                "mothers": [
+                  29,
+                  35,
+                  69
+                ],
+                "missing_colours": [
+                  70,
+                  34,
+                  30
+                ],
+                "missing_weaks": [
+                  29,
+                  35
+                ],
+                "absolute_work": "280829093488365307070/123719185638730910529"
+              },
+              "separated": {
+                "placements": 28350,
+                "mothers": [
+                  29,
+                  35,
+                  67
+                ],
+                "missing_colours": [
+                  70,
+                  34,
+                  66
+                ],
+                "missing_weaks": [
+                  29,
+                  35
+                ],
+                "absolute_work": "283398805525049270132/123719185638730910529"
+              },
+              "separation_margin": "45082667310244966/2170512028749665097",
+              "decimal": 0.0207705218
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 396,
+                "mothers": [
+                  29,
+                  35,
+                  75
+                ],
+                "missing_colours": [
+                  31,
+                  34,
+                  73
+                ],
+                "missing_weaks": [
+                  29,
+                  35
+                ],
+                "absolute_work": "569994872861103015763/247438371277461821058"
+              },
+              "separated": {
+                "placements": 29088,
+                "mothers": [
+                  29,
+                  35,
+                  69
+                ],
+                "missing_colours": [
+                  70,
+                  34,
+                  30
+                ],
+                "missing_weaks": [
+                  29,
+                  35
+                ],
+                "absolute_work": "280829093488365307070/123719185638730910529"
+              },
+              "separation_margin": "-2778895294790800541/82479457092487273686",
+              "decimal": -0.0336919688
+            }
+          },
+          "15": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 1134,
+                "mothers": [
+                  29,
+                  35,
+                  69
+                ],
+                "missing_colours": [
+                  70,
+                  34,
+                  30
+                ],
+                "missing_weaks": [
+                  29,
+                  35
+                ],
+                "absolute_work": "303743943858601868039/123719185638730910529"
+              },
+              "separated": {
+                "placements": 28350,
+                "mothers": [
+                  11,
+                  35,
+                  39
+                ],
+                "missing_colours": [
+                  8,
+                  34,
+                  37
+                ],
+                "missing_weaks": [
+                  11,
+                  35
+                ],
+                "absolute_work": "86504874101407992163/35348338753923117294"
+              },
+              "separation_margin": "-651256335782596979/82479457092487273686",
+              "decimal": -0.0078959823
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 396,
+                "mothers": [
+                  29,
+                  35,
+                  75
+                ],
+                "missing_colours": [
+                  31,
+                  34,
+                  72
+                ],
+                "missing_weaks": [
+                  29,
+                  75
+                ],
+                "absolute_work": "622321881386695970539/247438371277461821058"
+              },
+              "separated": {
+                "placements": 29088,
+                "mothers": [
+                  11,
+                  35,
+                  39
+                ],
+                "missing_colours": [
+                  8,
+                  34,
+                  37
+                ],
+                "missing_weaks": [
+                  11,
+                  35
+                ],
+                "absolute_work": "86504874101407992163/35348338753923117294"
+              },
+              "separation_margin": "-2797960446140004233/41239728546243636843",
+              "decimal": -0.0678462382
+            }
+          },
+          "16": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 1134,
+                "mothers": [
+                  1,
+                  7,
+                  24
+                ],
+                "missing_colours": [
+                  18,
+                  6,
+                  27
+                ],
+                "missing_weaks": [
+                  1,
+                  7
+                ],
+                "absolute_work": "39029753447369718823/13746576182081212281"
+              },
+              "separated": {
+                "placements": 28350,
+                "mothers": [
+                  1,
+                  7,
+                  67
+                ],
+                "missing_colours": [
+                  18,
+                  5,
+                  66
+                ],
+                "missing_weaks": [
+                  1,
+                  7
+                ],
+                "absolute_work": "704691485373665156491/247438371277461821058"
+              },
+              "separation_margin": "113469648474221983/13023072172497990582",
+              "decimal": 0.0087129709
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 396,
+                "mothers": [
+                  1,
+                  7,
+                  24
+                ],
+                "missing_colours": [
+                  18,
+                  6,
+                  62
+                ],
+                "missing_weaks": [
+                  1,
+                  7
+                ],
+                "absolute_work": "353231546102013661094/123719185638730910529"
+              },
+              "separated": {
+                "placements": 29088,
+                "mothers": [
+                  1,
+                  7,
+                  24
+                ],
+                "missing_colours": [
+                  18,
+                  6,
+                  27
+                ],
+                "missing_weaks": [
+                  1,
+                  7
+                ],
+                "absolute_work": "39029753447369718823/13746576182081212281"
+              },
+              "separation_margin": "-280537867955170241/17674169376961558647",
+              "decimal": -0.0158727611
+            }
+          },
+          "19": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 1134,
+                "mothers": [
+                  29,
+                  35,
+                  75
+                ],
+                "missing_colours": [
+                  70,
+                  34,
+                  74
+                ],
+                "missing_weaks": [
+                  29,
+                  35
+                ],
+                "absolute_work": "5074954749961596037/1860438881785427226"
+              },
+              "separated": {
+                "placements": 28350,
+                "mothers": [
+                  29,
+                  35,
+                  39
+                ],
+                "missing_colours": [
+                  70,
+                  34,
+                  36
+                ],
+                "missing_weaks": [
+                  29,
+                  35
+                ],
+                "absolute_work": "679569650527095223327/247438371277461821058"
+              },
+              "separation_margin": "766778130367158401/41239728546243636843",
+              "decimal": 0.0185931905
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 396,
+                "mothers": [
+                  29,
+                  35,
+                  75
+                ],
+                "missing_colours": [
+                  31,
+                  34,
+                  73
+                ],
+                "missing_weaks": [
+                  29,
+                  35
+                ],
+                "absolute_work": "686263403463730631713/247438371277461821058"
+              },
+              "separated": {
+                "placements": 29088,
+                "mothers": [
+                  29,
+                  35,
+                  75
+                ],
+                "missing_colours": [
+                  70,
+                  34,
+                  74
+                ],
+                "missing_weaks": [
+                  29,
+                  35
+                ],
+                "absolute_work": "5074954749961596037/1860438881785427226"
+              },
+              "separation_margin": "-1882403619806393132/41239728546243636843",
+              "decimal": -0.0456453931
+            }
+          },
+          "20": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 1134,
+                "mothers": [
+                  7,
+                  11,
+                  39
+                ],
+                "missing_colours": [
+                  4,
+                  10,
+                  38
+                ],
+                "missing_weaks": [
+                  7,
+                  39
+                ],
+                "absolute_work": "285933806011727445431/123719185638730910529"
+              },
+              "separated": {
+                "placements": 28350,
+                "mothers": [
+                  7,
+                  61,
+                  79
+                ],
+                "missing_colours": [
+                  4,
+                  22,
+                  77
+                ],
+                "missing_weaks": [
+                  7,
+                  79
+                ],
+                "absolute_work": "93683122139580208351/41239728546243636843"
+              },
+              "separation_margin": "-4884439592986820378/123719185638730910529",
+              "decimal": -0.0394800497
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 396,
+                "mothers": [
+                  7,
+                  11,
+                  39
+                ],
+                "missing_colours": [
+                  4,
+                  10,
+                  38
+                ],
+                "missing_weaks": [
+                  7,
+                  39
+                ],
+                "absolute_work": "285933806011727445431/123719185638730910529"
+              },
+              "separated": {
+                "placements": 29088,
+                "mothers": [
+                  7,
+                  61,
+                  79
+                ],
+                "missing_colours": [
+                  4,
+                  22,
+                  77
+                ],
+                "missing_weaks": [
+                  7,
+                  79
+                ],
+                "absolute_work": "93683122139580208351/41239728546243636843"
+              },
+              "separation_margin": "-4884439592986820378/123719185638730910529",
+              "decimal": -0.0394800497
+            }
+          },
+          "21": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 1134,
+                "mothers": [
+                  1,
+                  7,
+                  24
+                ],
+                "missing_colours": [
+                  25,
+                  4,
+                  2
+                ],
+                "missing_weaks": [
+                  7,
+                  24
+                ],
+                "absolute_work": "40109784213095047172/17674169376961558647"
+              },
+              "separated": {
+                "placements": 28350,
+                "mothers": [
+                  7,
+                  24,
+                  67
+                ],
+                "missing_colours": [
+                  4,
+                  2,
+                  66
+                ],
+                "missing_weaks": [
+                  7,
+                  24
+                ],
+                "absolute_work": "284162883616659132455/123719185638730910529"
+              },
+              "separation_margin": "377154902777089139/13746576182081212281",
+              "decimal": 0.0274362792
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 396,
+                "mothers": [
+                  7,
+                  11,
+                  24
+                ],
+                "missing_colours": [
+                  4,
+                  8,
+                  27
+                ],
+                "missing_weaks": [
+                  7,
+                  24
+                ],
+                "absolute_work": "286199746861348014260/123719185638730910529"
+              },
+              "separated": {
+                "placements": 29088,
+                "mothers": [
+                  1,
+                  7,
+                  24
+                ],
+                "missing_colours": [
+                  25,
+                  4,
+                  2
+                ],
+                "missing_weaks": [
+                  7,
+                  24
+                ],
+                "absolute_work": "40109784213095047172/17674169376961558647"
+              },
+              "separation_margin": "-201157680358617928/4582192060693737427",
+              "decimal": -0.0438998797
+            }
+          },
+          "23": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 1134,
+                "mothers": [
+                  1,
+                  7,
+                  24
+                ],
+                "missing_colours": [
+                  25,
+                  4,
+                  2
+                ],
+                "missing_weaks": [
+                  7,
+                  24
+                ],
+                "absolute_work": "16063837410184821149/6511536086248995291"
+              },
+              "separated": {
+                "placements": 28350,
+                "mothers": [
+                  7,
+                  39,
+                  79
+                ],
+                "missing_colours": [
+                  4,
+                  38,
+                  76
+                ],
+                "missing_weaks": [
+                  7,
+                  79
+                ],
+                "absolute_work": "101163774896384755010/41239728546243636843"
+              },
+              "separation_margin": "-1721586104357336801/123719185638730910529",
+              "decimal": -0.0139152719
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 396,
+                "mothers": [
+                  7,
+                  11,
+                  39
+                ],
+                "missing_colours": [
+                  4,
+                  10,
+                  38
+                ],
+                "missing_weaks": [
+                  7,
+                  39
+                ],
+                "absolute_work": "613816009943569262941/247438371277461821058"
+              },
+              "separated": {
+                "placements": 29088,
+                "mothers": [
+                  7,
+                  39,
+                  79
+                ],
+                "missing_colours": [
+                  4,
+                  38,
+                  76
+                ],
+                "missing_weaks": [
+                  7,
+                  79
+                ],
+                "absolute_work": "101163774896384755010/41239728546243636843"
+              },
+              "separation_margin": "-976194366465818983/35348338753923117294",
+              "decimal": -0.0276164143
+            }
+          },
+          "26": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 1134,
+                "mothers": [
+                  1,
+                  24,
+                  67
+                ],
+                "missing_colours": [
+                  3,
+                  27,
+                  66
+                ],
+                "missing_weaks": [
+                  1,
+                  67
+                ],
+                "absolute_work": "324115658725494417395/123719185638730910529"
+              },
+              "separated": {
+                "placements": 28350,
+                "mothers": [
+                  61,
+                  67,
+                  79
+                ],
+                "missing_colours": [
+                  22,
+                  64,
+                  76
+                ],
+                "missing_weaks": [
+                  61,
+                  67
+                ],
+                "absolute_work": "300373067237832758711/123719185638730910529"
+              },
+              "separation_margin": "-416536692765994012/2170512028749665097",
+              "decimal": -0.191907111
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 396,
+                "mothers": [
+                  39,
+                  61,
+                  79
+                ],
+                "missing_colours": [
+                  36,
+                  41,
+                  77
+                ],
+                "missing_weaks": [
+                  39,
+                  61
+                ],
+                "absolute_work": "75488656144426766429/27493152364162424562"
+              },
+              "separated": {
+                "placements": 29088,
+                "mothers": [
+                  61,
+                  67,
+                  79
+                ],
+                "missing_colours": [
+                  22,
+                  64,
+                  76
+                ],
+                "missing_weaks": [
+                  61,
+                  67
+                ],
+                "absolute_work": "300373067237832758711/123719185638730910529"
+              },
+              "separation_margin": "-78651770824175380439/247438371277461821058",
+              "decimal": -0.3178640823
+            }
+          },
+          "28": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 1134,
+                "mothers": [
+                  1,
+                  24,
+                  67
+                ],
+                "missing_colours": [
+                  3,
+                  27,
+                  65
+                ],
+                "missing_weaks": [
+                  1,
+                  67
+                ],
+                "absolute_work": "286177691867202695516/123719185638730910529"
+              },
+              "separated": {
+                "placements": 28350,
+                "mothers": [
+                  1,
+                  29,
+                  35
+                ],
+                "missing_colours": [
+                  3,
+                  17,
+                  32
+                ],
+                "missing_weaks": [
+                  1,
+                  29
+                ],
+                "absolute_work": "555906361898482283251/247438371277461821058"
+              },
+              "separation_margin": "-87031861565730729/1309197731626782122",
+              "decimal": -0.0664772474
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 396,
+                "mothers": [
+                  1,
+                  24,
+                  67
+                ],
+                "missing_colours": [
+                  3,
+                  2,
+                  65
+                ],
+                "missing_weaks": [
+                  1,
+                  67
+                ],
+                "absolute_work": "97476645302902993150/41239728546243636843"
+              },
+              "separated": {
+                "placements": 29088,
+                "mothers": [
+                  1,
+                  29,
+                  35
+                ],
+                "missing_colours": [
+                  3,
+                  17,
+                  32
+                ],
+                "missing_weaks": [
+                  1,
+                  29
+                ],
+                "absolute_work": "555906361898482283251/247438371277461821058"
+              },
+              "separation_margin": "-28953509918935675649/247438371277461821058",
+              "decimal": -0.1170130153
+            }
+          },
+          "42": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 1134,
+                "mothers": [
+                  39,
+                  61,
+                  79
+                ],
+                "missing_colours": [
+                  37,
+                  22,
+                  76
+                ],
+                "missing_weaks": [
+                  61,
+                  79
+                ],
+                "absolute_work": "627436072500257197483/247438371277461821058"
+              },
+              "separated": {
+                "placements": 28350,
+                "mothers": [
+                  44,
+                  55,
+                  61
+                ],
+                "missing_colours": [
+                  47,
+                  52,
+                  22
+                ],
+                "missing_weaks": [
+                  44,
+                  61
+                ],
+                "absolute_work": "302910628741462846100/123719185638730910529"
+              },
+              "separation_margin": "-7204938339110501761/82479457092487273686",
+              "decimal": -0.0873543376
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 396,
+                "mothers": [
+                  39,
+                  61,
+                  79
+                ],
+                "missing_colours": [
+                  36,
+                  41,
+                  78
+                ],
+                "missing_weaks": [
+                  39,
+                  61
+                ],
+                "absolute_work": "17108633390996997452/6511536086248995291"
+              },
+              "separated": {
+                "placements": 29088,
+                "mothers": [
+                  44,
+                  55,
+                  61
+                ],
+                "missing_colours": [
+                  47,
+                  52,
+                  22
+                ],
+                "missing_weaks": [
+                  44,
+                  61
+                ],
+                "absolute_work": "302910628741462846100/123719185638730910529"
+              },
+              "separation_margin": "-2461489520831122832/13746576182081212281",
+              "decimal": -0.179062007
+            }
+          },
+          "43": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 1134,
+                "mothers": [
+                  39,
+                  61,
+                  79
+                ],
+                "missing_colours": [
+                  37,
+                  22,
+                  76
+                ],
+                "missing_weaks": [
+                  61,
+                  79
+                ],
+                "absolute_work": "593088817430111797105/247438371277461821058"
+              },
+              "separated": {
+                "placements": 28350,
+                "mothers": [
+                  44,
+                  55,
+                  61
+                ],
+                "missing_colours": [
+                  47,
+                  52,
+                  22
+                ],
+                "missing_weaks": [
+                  44,
+                  61
+                ],
+                "absolute_work": "281332619165082011735/123719185638730910529"
+              },
+              "separation_margin": "-1448741861902274935/11782779584641039098",
+              "decimal": -0.1229541681
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 396,
+                "mothers": [
+                  39,
+                  61,
+                  79
+                ],
+                "missing_colours": [
+                  36,
+                  63,
+                  78
+                ],
+                "missing_weaks": [
+                  39,
+                  61
+                ],
+                "absolute_work": "305317162342222633322/123719185638730910529"
+              },
+              "separated": {
+                "placements": 29088,
+                "mothers": [
+                  44,
+                  55,
+                  61
+                ],
+                "missing_colours": [
+                  47,
+                  52,
+                  22
+                ],
+                "missing_weaks": [
+                  44,
+                  61
+                ],
+                "absolute_work": "281332619165082011735/123719185638730910529"
+              },
+              "separation_margin": "-7994847725713540529/41239728546243636843",
+              "decimal": -0.1938627631
+            }
+          },
+          "45": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 1134,
+                "mothers": [
+                  1,
+                  24,
+                  67
+                ],
+                "missing_colours": [
+                  3,
+                  27,
+                  66
+                ],
+                "missing_weaks": [
+                  1,
+                  67
+                ],
+                "absolute_work": "706635804737199938767/247438371277461821058"
+              },
+              "separated": {
+                "placements": 28350,
+                "mothers": [
+                  61,
+                  67,
+                  79
+                ],
+                "missing_colours": [
+                  41,
+                  64,
+                  76
+                ],
+                "missing_weaks": [
+                  61,
+                  67
+                ],
+                "absolute_work": "33014948687508287243/11782779584641039098"
+              },
+              "separation_margin": "-6660941149762953332/123719185638730910529",
+              "decimal": -0.0538391933
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 396,
+                "mothers": [
+                  1,
+                  24,
+                  67
+                ],
+                "missing_colours": [
+                  18,
+                  2,
+                  64
+                ],
+                "missing_weaks": [
+                  1,
+                  67
+                ],
+                "absolute_work": "738075215769463613527/247438371277461821058"
+              },
+              "separated": {
+                "placements": 29088,
+                "mothers": [
+                  61,
+                  67,
+                  79
+                ],
+                "missing_colours": [
+                  41,
+                  64,
+                  76
+                ],
+                "missing_weaks": [
+                  61,
+                  67
+                ],
+                "absolute_work": "33014948687508287243/11782779584641039098"
+              },
+              "separation_margin": "-22380646665894790712/123719185638730910529",
+              "decimal": -0.1808987551
+            }
+          },
+          "46": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 1134,
+                "mothers": [
+                  44,
+                  55,
+                  75
+                ],
+                "missing_colours": [
+                  40,
+                  52,
+                  72
+                ],
+                "missing_weaks": [
+                  44,
+                  55
+                ],
+                "absolute_work": "28291983225327635321/11782779584641039098"
+              },
+              "separated": {
+                "placements": 28350,
+                "mothers": [
+                  1,
+                  44,
+                  67
+                ],
+                "missing_colours": [
+                  25,
+                  40,
+                  65
+                ],
+                "missing_weaks": [
+                  44,
+                  67
+                ],
+                "absolute_work": "560018822548353547777/247438371277461821058"
+              },
+              "separation_margin": "-17056412591763396982/123719185638730910529",
+              "decimal": -0.1378639255
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 396,
+                "mothers": [
+                  44,
+                  55,
+                  75
+                ],
+                "missing_colours": [
+                  40,
+                  54,
+                  74
+                ],
+                "missing_weaks": [
+                  44,
+                  75
+                ],
+                "absolute_work": "198183740734956051707/82479457092487273686"
+              },
+              "separated": {
+                "placements": 29088,
+                "mothers": [
+                  1,
+                  44,
+                  67
+                ],
+                "missing_colours": [
+                  25,
+                  40,
+                  65
+                ],
+                "missing_weaks": [
+                  44,
+                  67
+                ],
+                "absolute_work": "560018822548353547777/247438371277461821058"
+              },
+              "separation_margin": "-2466599975465329096/17674169376961558647",
+              "decimal": -0.1395595981
+            }
+          },
+          "50": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 1134,
+                "mothers": [
+                  35,
+                  55,
+                  75
+                ],
+                "missing_colours": [
+                  33,
+                  54,
+                  72
+                ],
+                "missing_weaks": [
+                  55,
+                  75
+                ],
+                "absolute_work": "299097922020098943614/123719185638730910529"
+              },
+              "separated": {
+                "placements": 28350,
+                "mothers": [
+                  29,
+                  55,
+                  69
+                ],
+                "missing_colours": [
+                  31,
+                  54,
+                  71
+                ],
+                "missing_weaks": [
+                  55,
+                  69
+                ],
+                "absolute_work": "32923372500966210254/13746576182081212281"
+              },
+              "separation_margin": "-146714184810686912/6511536086248995291",
+              "decimal": -0.0225314247
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 396,
+                "mothers": [
+                  35,
+                  55,
+                  75
+                ],
+                "missing_colours": [
+                  33,
+                  54,
+                  72
+                ],
+                "missing_weaks": [
+                  55,
+                  75
+                ],
+                "absolute_work": "299097922020098943614/123719185638730910529"
+              },
+              "separated": {
+                "placements": 29088,
+                "mothers": [
+                  29,
+                  55,
+                  69
+                ],
+                "missing_colours": [
+                  31,
+                  54,
+                  71
+                ],
+                "missing_weaks": [
+                  55,
+                  69
+                ],
+                "absolute_work": "32923372500966210254/13746576182081212281"
+              },
+              "separation_margin": "-146714184810686912/6511536086248995291",
+              "decimal": -0.0225314247
+            }
+          },
+          "51": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 1134,
+                "mothers": [
+                  44,
+                  55,
+                  75
+                ],
+                "missing_colours": [
+                  40,
+                  52,
+                  72
+                ],
+                "missing_weaks": [
+                  44,
+                  55
+                ],
+                "absolute_work": "95789077474016998702/41239728546243636843"
+              },
+              "separated": {
+                "placements": 28350,
+                "mothers": [
+                  29,
+                  55,
+                  69
+                ],
+                "missing_colours": [
+                  31,
+                  54,
+                  71
+                ],
+                "missing_weaks": [
+                  55,
+                  69
+                ],
+                "absolute_work": "10520596469061088222/4582192060693737427"
+              },
+              "separation_margin": "-1103709252467204704/41239728546243636843",
+              "decimal": -0.0267632521
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 396,
+                "mothers": [
+                  44,
+                  55,
+                  75
+                ],
+                "missing_colours": [
+                  40,
+                  54,
+                  74
+                ],
+                "missing_weaks": [
+                  44,
+                  75
+                ],
+                "absolute_work": "97237730086487372764/41239728546243636843"
+              },
+              "separated": {
+                "placements": 29088,
+                "mothers": [
+                  29,
+                  55,
+                  69
+                ],
+                "missing_colours": [
+                  31,
+                  54,
+                  71
+                ],
+                "missing_weaks": [
+                  55,
+                  69
+                ],
+                "absolute_work": "10520596469061088222/4582192060693737427"
+              },
+              "separation_margin": "-2552361864937578766/41239728546243636843",
+              "decimal": -0.0618908503
+            }
+          },
+          "56": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 1134,
+                "mothers": [
+                  44,
+                  55,
+                  75
+                ],
+                "missing_colours": [
+                  47,
+                  53,
+                  72
+                ],
+                "missing_weaks": [
+                  44,
+                  55
+                ],
+                "absolute_work": "287265840837372202091/123719185638730910529"
+              },
+              "separated": {
+                "placements": 28350,
+                "mothers": [
+                  44,
+                  55,
+                  69
+                ],
+                "missing_colours": [
+                  47,
+                  54,
+                  49
+                ],
+                "missing_weaks": [
+                  44,
+                  55
+                ],
+                "absolute_work": "9202156637913818527/3927593194880346366"
+              },
+              "separation_margin": "5204186513826163019/247438371277461821058",
+              "decimal": 0.0210322534
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 396,
+                "mothers": [
+                  44,
+                  55,
+                  75
+                ],
+                "missing_colours": [
+                  47,
+                  53,
+                  73
+                ],
+                "missing_weaks": [
+                  44,
+                  55
+                ],
+                "absolute_work": "289373505899148729194/123719185638730910529"
+              },
+              "separated": {
+                "placements": 29088,
+                "mothers": [
+                  44,
+                  55,
+                  75
+                ],
+                "missing_colours": [
+                  47,
+                  53,
+                  72
+                ],
+                "missing_weaks": [
+                  44,
+                  55
+                ],
+                "absolute_work": "287265840837372202091/123719185638730910529"
+              },
+              "separation_margin": "-78061668954686189/4582192060693737427",
+              "decimal": -0.0170358789
+            }
+          },
+          "57": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 1134,
+                "mothers": [
+                  39,
+                  75,
+                  79
+                ],
+                "missing_colours": [
+                  36,
+                  73,
+                  78
+                ],
+                "missing_weaks": [
+                  75,
+                  79
+                ],
+                "absolute_work": "287137822921672508882/123719185638730910529"
+              },
+              "separated": {
+                "placements": 28350,
+                "mothers": [
+                  44,
+                  55,
+                  79
+                ],
+                "missing_colours": [
+                  48,
+                  53,
+                  78
+                ],
+                "missing_weaks": [
+                  55,
+                  79
+                ],
+                "absolute_work": "560658565500608279953/247438371277461821058"
+              },
+              "separation_margin": "-648432397273177991/11782779584641039098",
+              "decimal": -0.0550322097
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 396,
+                "mothers": [
+                  39,
+                  75,
+                  79
+                ],
+                "missing_colours": [
+                  37,
+                  73,
+                  78
+                ],
+                "missing_weaks": [
+                  75,
+                  79
+                ],
+                "absolute_work": "10809698723238759061/4582192060693737427"
+              },
+              "separated": {
+                "placements": 29088,
+                "mothers": [
+                  44,
+                  55,
+                  79
+                ],
+                "missing_colours": [
+                  48,
+                  53,
+                  78
+                ],
+                "missing_weaks": [
+                  55,
+                  79
+                ],
+                "absolute_work": "560658565500608279953/247438371277461821058"
+              },
+              "separation_margin": "-23065165554284709341/247438371277461821058",
+              "decimal": -0.0932157993
+            }
+          },
+          "58": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 1134,
+                "mothers": [
+                  39,
+                  61,
+                  79
+                ],
+                "missing_colours": [
+                  38,
+                  63,
+                  78
+                ],
+                "missing_weaks": [
+                  61,
+                  79
+                ],
+                "absolute_work": "567433111394788735435/247438371277461821058"
+              },
+              "separated": {
+                "placements": 28350,
+                "mothers": [
+                  11,
+                  61,
+                  79
+                ],
+                "missing_colours": [
+                  9,
+                  63,
+                  77
+                ],
+                "missing_weaks": [
+                  61,
+                  79
+                ],
+                "absolute_work": "285930955924210766762/123719185638730910529"
+              },
+              "separation_margin": "70298419898933303/3927593194880346366",
+              "decimal": 0.0178986001
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 396,
+                "mothers": [
+                  39,
+                  61,
+                  79
+                ],
+                "missing_colours": [
+                  37,
+                  63,
+                  78
+                ],
+                "missing_weaks": [
+                  61,
+                  79
+                ],
+                "absolute_work": "63465723618395245489/27493152364162424562"
+              },
+              "separated": {
+                "placements": 29088,
+                "mothers": [
+                  39,
+                  61,
+                  79
+                ],
+                "missing_colours": [
+                  38,
+                  63,
+                  78
+                ],
+                "missing_weaks": [
+                  61,
+                  79
+                ],
+                "absolute_work": "567433111394788735435/247438371277461821058"
+              },
+              "separation_margin": "-1879200585384236983/123719185638730910529",
+              "decimal": -0.0151892415
+            }
+          },
+          "59": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 1134,
+                "mothers": [
+                  39,
+                  75,
+                  79
+                ],
+                "missing_colours": [
+                  36,
+                  73,
+                  78
+                ],
+                "missing_weaks": [
+                  75,
+                  79
+                ],
+                "absolute_work": "307481700423707180993/123719185638730910529"
+              },
+              "separated": {
+                "placements": 28350,
+                "mothers": [
+                  55,
+                  75,
+                  79
+                ],
+                "missing_colours": [
+                  52,
+                  73,
+                  78
+                ],
+                "missing_weaks": [
+                  55,
+                  79
+                ],
+                "absolute_work": "604064049064231337965/247438371277461821058"
+              },
+              "separation_margin": "-519016751580144001/11782779584641039098",
+              "decimal": -0.0440487533
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 396,
+                "mothers": [
+                  11,
+                  39,
+                  79
+                ],
+                "missing_colours": [
+                  8,
+                  37,
+                  78
+                ],
+                "missing_weaks": [
+                  11,
+                  79
+                ],
+                "absolute_work": "625062120234923366869/247438371277461821058"
+              },
+              "separated": {
+                "placements": 29088,
+                "mothers": [
+                  55,
+                  75,
+                  79
+                ],
+                "missing_colours": [
+                  52,
+                  73,
+                  78
+                ],
+                "missing_weaks": [
+                  55,
+                  79
+                ],
+                "absolute_work": "604064049064231337965/247438371277461821058"
+              },
+              "separation_margin": "-3499678528448671484/41239728546243636843",
+              "decimal": -0.0848618226
+            }
+          },
+          "60": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 1134,
+                "mothers": [
+                  39,
+                  61,
+                  79
+                ],
+                "missing_colours": [
+                  37,
+                  22,
+                  76
+                ],
+                "missing_weaks": [
+                  61,
+                  79
+                ],
+                "absolute_work": "605768397305868181915/247438371277461821058"
+              },
+              "separated": {
+                "placements": 28350,
+                "mothers": [
+                  1,
+                  61,
+                  67
+                ],
+                "missing_colours": [
+                  25,
+                  22,
+                  64
+                ],
+                "missing_weaks": [
+                  61,
+                  67
+                ],
+                "absolute_work": "288413624201490972176/123719185638730910529"
+              },
+              "separation_margin": "-72534207776657237/620146293928475742",
+              "decimal": -0.1169630593
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 396,
+                "mothers": [
+                  39,
+                  61,
+                  79
+                ],
+                "missing_colours": [
+                  36,
+                  41,
+                  78
+                ],
+                "missing_weaks": [
+                  39,
+                  61
+                ],
+                "absolute_work": "310574442819740817773/123719185638730910529"
+              },
+              "separated": {
+                "placements": 29088,
+                "mothers": [
+                  1,
+                  61,
+                  67
+                ],
+                "missing_colours": [
+                  25,
+                  22,
+                  64
+                ],
+                "missing_weaks": [
+                  61,
+                  67
+                ],
+                "absolute_work": "288413624201490972176/123719185638730910529"
+              },
+              "separation_margin": "-1055277077059516457/5891389792320519549",
+              "decimal": -0.1791219244
+            }
+          },
+          "68": {
+            "star_envelopes": {
+              "joined": {
+                "placements": 1134,
+                "mothers": [
+                  29,
+                  35,
+                  69
+                ],
+                "missing_colours": [
+                  31,
+                  33,
+                  49
+                ],
+                "missing_weaks": [
+                  35,
+                  69
+                ],
+                "absolute_work": "289487079406618558748/123719185638730910529"
+              },
+              "separated": {
+                "placements": 28350,
+                "mothers": [
+                  35,
+                  69,
+                  75
+                ],
+                "missing_colours": [
+                  32,
+                  30,
+                  74
+                ],
+                "missing_weaks": [
+                  35,
+                  69
+                ],
+                "absolute_work": "64379214808537011491/27493152364162424562"
+              },
+              "separation_margin": "62682066227997989/35348338753923117294",
+              "decimal": 0.0017732677
+            },
+            "remaining_material": {
+              "joined": {
+                "placements": 396,
+                "mothers": [
+                  29,
+                  35,
+                  69
+                ],
+                "missing_colours": [
+                  17,
+                  33,
+                  49
+                ],
+                "missing_weaks": [
+                  35,
+                  69
+                ],
+                "absolute_work": "292033400043273601424/123719185638730910529"
+              },
+              "separated": {
+                "placements": 29088,
+                "mothers": [
+                  29,
+                  35,
+                  69
+                ],
+                "missing_colours": [
+                  31,
+                  33,
+                  49
+                ],
+                "missing_weaks": [
+                  35,
+                  69
+                ],
+                "absolute_work": "289487079406618558748/123719185638730910529"
+              },
+              "separation_margin": "-848773545551680892/41239728546243636843",
+              "decimal": -0.0205814533
+            }
+          }
+        }
+      }
+    }
+  }
+}

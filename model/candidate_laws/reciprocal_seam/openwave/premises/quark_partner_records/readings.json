@@ -1,0 +1,613 @@
+{
+  "protocol_sha256": "522b96c4985b316a6f65f39d7c725288f2f2d57df62788ba57d02557d6fa6aeb",
+  "port_polarization_and_transition": [
+    [
+      0.76286555606,
+      0.048472464274
+    ],
+    [
+      0.5,
+      0.066987298108
+    ],
+    [
+      0.5,
+      0.066987298108
+    ],
+    [
+      0.23713444394,
+      0.048472464274
+    ],
+    [
+      0.5,
+      0.066987298108
+    ],
+    [
+      0.074674595824,
+      0.018514833834
+    ],
+    [
+      0.925325404176,
+      0.018514833834
+    ],
+    [
+      0.5,
+      0.066987298108
+    ],
+    [
+      0.23713444394,
+      0.048472464274
+    ],
+    [
+      0.925325404176,
+      0.018514833834
+    ],
+    [
+      0.074674595824,
+      0.018514833834
+    ],
+    [
+      0.76286555606,
+      0.048472464274
+    ]
+  ],
+  "spheres": {
+    "level1": {
+      "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+      "seed": 2026120113,
+      "shot": 0,
+      "settled": {
+        "counts": {
+          "three_facing_gates": 53,
+          "birth_control_facing_agrees_with_held_receipt": 5
+        },
+        "ancestry": {},
+        "polarization_max_tie": {},
+        "weak_transition_max_tie": {},
+        "legal_tip_exit_work": {},
+        "examples": []
+      },
+      "booked": {
+        "counts": {
+          "three_facing_gates": 53,
+          "birth_control_facing_agrees_with_held_receipt": 4,
+          "lower_weak_and_three_colours": 2,
+          "repeated_sharp_seed_colours": 2
+        },
+        "ancestry": {
+          "no_strict_birth_for_central_stock": 2
+        },
+        "polarization_max_tie": {
+          "1": 2
+        },
+        "weak_transition_max_tie": {
+          "1": 2
+        },
+        "legal_tip_exit_work": {
+          "1/18": 1
+        },
+        "examples": [
+          {
+            "centre": 58,
+            "tips": [
+              41,
+              59,
+              76
+            ],
+            "colours": [
+              1,
+              1,
+              1
+            ],
+            "ports": [
+              0,
+              2,
+              8
+            ]
+          },
+          {
+            "centre": 78,
+            "tips": [
+              20,
+              79,
+              37
+            ],
+            "colours": [
+              1,
+              1,
+              3
+            ],
+            "ports": [
+              1,
+              10,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    "level2": {
+      "manifest_sha256": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+      "seed": 2026120113,
+      "shot": 0,
+      "settled": {
+        "counts": {
+          "three_facing_gates": 205,
+          "birth_control_facing_agrees_with_held_receipt": 31,
+          "lower_weak_and_three_colours": 2,
+          "repeated_sharp_seed_colours": 1,
+          "three_distinct_sharp_seed_colours": 1
+        },
+        "ancestry": {
+          "no_strict_birth_for_central_stock": 2
+        },
+        "polarization_max_tie": {
+          "1": 2
+        },
+        "weak_transition_max_tie": {
+          "1": 2
+        },
+        "legal_tip_exit_work": {
+          "1/18": 1
+        },
+        "examples": [
+          {
+            "centre": 138,
+            "tips": [
+              293,
+              139,
+              141
+            ],
+            "colours": [
+              3,
+              2,
+              2
+            ],
+            "ports": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "centre": 315,
+            "tips": [
+              313,
+              314,
+              312
+            ],
+            "colours": [
+              3,
+              1,
+              2
+            ],
+            "ports": [
+              0,
+              2,
+              8
+            ]
+          }
+        ]
+      },
+      "booked": {
+        "counts": {
+          "three_facing_gates": 205,
+          "birth_control_facing_agrees_with_held_receipt": 29,
+          "lower_weak_and_three_colours": 1,
+          "three_distinct_sharp_seed_colours": 1
+        },
+        "ancestry": {
+          "no_strict_birth_for_central_stock": 1
+        },
+        "polarization_max_tie": {
+          "1": 1
+        },
+        "weak_transition_max_tie": {
+          "1": 1
+        },
+        "legal_tip_exit_work": {
+          "1/18": 1
+        },
+        "examples": [
+          {
+            "centre": 138,
+            "tips": [
+              293,
+              139,
+              141
+            ],
+            "colours": [
+              3,
+              2,
+              1
+            ],
+            "ports": [
+              0,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    "level3": {
+      "manifest_sha256": "3d219cfc680b34b9ac5a66d3b6e870b5d0a23f1e7370322791dee0dac3801135",
+      "seed": 2026120113,
+      "shot": 0,
+      "settled": {
+        "counts": {
+          "three_facing_gates": 845,
+          "birth_control_facing_agrees_with_held_receipt": 89,
+          "lower_weak_and_three_colours": 11,
+          "repeated_sharp_seed_colours": 7,
+          "three_distinct_sharp_seed_colours": 4
+        },
+        "ancestry": {
+          "no_strict_birth_for_central_stock": 11
+        },
+        "polarization_max_tie": {
+          "1": 11
+        },
+        "weak_transition_max_tie": {
+          "1": 10,
+          "2": 1
+        },
+        "legal_tip_exit_work": {
+          "1/18": 15
+        },
+        "examples": [
+          {
+            "centre": 24,
+            "tips": [
+              292,
+              27,
+              48
+            ],
+            "colours": [
+              2,
+              3,
+              2
+            ],
+            "ports": [
+              3,
+              1,
+              10
+            ]
+          },
+          {
+            "centre": 315,
+            "tips": [
+              313,
+              314,
+              312
+            ],
+            "colours": [
+              3,
+              1,
+              2
+            ],
+            "ports": [
+              2,
+              8,
+              0
+            ]
+          },
+          {
+            "centre": 328,
+            "tips": [
+              1252,
+              331,
+              376
+            ],
+            "colours": [
+              2,
+              2,
+              3
+            ],
+            "ports": [
+              2,
+              8,
+              0
+            ]
+          }
+        ]
+      },
+      "booked": {
+        "counts": {
+          "three_facing_gates": 845,
+          "birth_control_facing_agrees_with_held_receipt": 86,
+          "lower_weak_and_three_colours": 9,
+          "three_distinct_sharp_seed_colours": 4,
+          "repeated_sharp_seed_colours": 5
+        },
+        "ancestry": {
+          "no_strict_birth_for_central_stock": 9
+        },
+        "polarization_max_tie": {
+          "1": 9
+        },
+        "weak_transition_max_tie": {
+          "1": 8,
+          "2": 1
+        },
+        "legal_tip_exit_work": {
+          "1/18": 6
+        },
+        "examples": [
+          {
+            "centre": 24,
+            "tips": [
+              292,
+              27,
+              48
+            ],
+            "colours": [
+              1,
+              3,
+              2
+            ],
+            "ports": [
+              3,
+              1,
+              10
+            ]
+          },
+          {
+            "centre": 432,
+            "tips": [
+              408,
+              435,
+              388
+            ],
+            "colours": [
+              2,
+              3,
+              1
+            ],
+            "ports": [
+              3,
+              1,
+              10
+            ]
+          },
+          {
+            "centre": 516,
+            "tips": [
+              560,
+              519,
+              232
+            ],
+            "colours": [
+              3,
+              3,
+              2
+            ],
+            "ports": [
+              2,
+              8,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    "level4": {
+      "manifest_sha256": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6",
+      "seed": 2026120113,
+      "shot": 0,
+      "settled": {
+        "counts": {
+          "three_facing_gates": 3557,
+          "birth_control_facing_agrees_with_held_receipt": 345,
+          "lower_weak_and_three_colours": 36,
+          "repeated_sharp_seed_colours": 26,
+          "three_distinct_sharp_seed_colours": 10
+        },
+        "ancestry": {
+          "no_strict_birth_for_central_stock": 36
+        },
+        "polarization_max_tie": {
+          "1": 34,
+          "2": 2
+        },
+        "weak_transition_max_tie": {
+          "1": 31,
+          "2": 5
+        },
+        "legal_tip_exit_work": {
+          "1/18": 22
+        },
+        "examples": [
+          {
+            "centre": 225,
+            "tips": [
+              236,
+              227,
+              34
+            ],
+            "colours": [
+              1,
+              1,
+              3
+            ],
+            "ports": [
+              8,
+              0,
+              2
+            ]
+          },
+          {
+            "centre": 315,
+            "tips": [
+              313,
+              314,
+              312
+            ],
+            "colours": [
+              3,
+              1,
+              2
+            ],
+            "ports": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "centre": 475,
+            "tips": [
+              473,
+              474,
+              472
+            ],
+            "colours": [
+              1,
+              3,
+              3
+            ],
+            "ports": [
+              0,
+              3,
+              1
+            ]
+          }
+        ]
+      },
+      "booked": {
+        "counts": {
+          "three_facing_gates": 3557,
+          "birth_control_facing_agrees_with_held_receipt": 338,
+          "lower_weak_and_three_colours": 31,
+          "three_distinct_sharp_seed_colours": 11,
+          "repeated_sharp_seed_colours": 20
+        },
+        "ancestry": {
+          "no_strict_birth_for_central_stock": 30,
+          "former_mate_address_now_holds_colour": 1
+        },
+        "polarization_max_tie": {
+          "1": 29,
+          "2": 2
+        },
+        "weak_transition_max_tie": {
+          "1": 23,
+          "2": 8
+        },
+        "legal_tip_exit_work": {
+          "1/18": 24
+        },
+        "examples": [
+          {
+            "centre": 432,
+            "tips": [
+              408,
+              435,
+              388
+            ],
+            "colours": [
+              2,
+              3,
+              1
+            ],
+            "ports": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "centre": 606,
+            "tips": [
+              594,
+              607,
+              601
+            ],
+            "colours": [
+              1,
+              3,
+              3
+            ],
+            "ports": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "centre": 701,
+            "tips": [
+              698,
+              703,
+              693
+            ],
+            "colours": [
+              2,
+              2,
+              1
+            ],
+            "ports": [
+              2,
+              3,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "level202-r7904": {
+      "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+      "seed": 2026120202,
+      "shot": 0,
+      "settled": {
+        "counts": {
+          "three_facing_gates": 2
+        },
+        "ancestry": {},
+        "polarization_max_tie": {},
+        "weak_transition_max_tie": {},
+        "legal_tip_exit_work": {},
+        "examples": []
+      },
+      "booked": {
+        "counts": {
+          "three_facing_gates": 2
+        },
+        "ancestry": {},
+        "polarization_max_tie": {},
+        "weak_transition_max_tie": {},
+        "legal_tip_exit_work": {},
+        "examples": []
+      },
+      "named_controls": [
+        {
+          "centre": 1557806850,
+          "settled_stocks": [
+            6,
+            3,
+            2,
+            5
+          ],
+          "ports": [
+            10,
+            3,
+            1
+          ]
+        },
+        {
+          "centre": 1557806862,
+          "settled_stocks": [
+            5,
+            6,
+            2,
+            4
+          ],
+          "ports": [
+            2,
+            8,
+            0
+          ]
+        }
+      ]
+    }
+  }
+}
