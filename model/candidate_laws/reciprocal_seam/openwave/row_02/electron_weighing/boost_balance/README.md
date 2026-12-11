@@ -33,6 +33,8 @@ Eliminating $q$ yields $u^2+W^2=2AW$. With the normalized even work $w=C_{\rm id
 
 For each holdout the decoder predicts $s_h^2=2C_0w_h-w_h^2$ using the training interval and the held X counters. It then checks the two opposite sign assignments against the separate held Y banks. Only positive forward current and negative inverse current survive on this tape. Shifting both current banks equally can preserve the squared half-difference while causing the separate sign checks to fail. The squared-speed check compares draws generated from the same stationary law. [Tape decoder](measure.py) · [Altered-tape tests](test_measure.py)
 
+The stationary-mass readout requires the idle current interval to contain zero. The printed coherent preparation also commissions both holdout pairs. Each pair must admit the squared-speed prediction and one assignment of opposite currents to its two signed banks. A failed comparison withholds the mass while retaining the training and holdout readings. The changed-law and randomized-stagger panels commission only the training pair.
+
 ## What the two branches exclude
 
 For $q=\pi/5$ and $\pi-q=4\pi/5$, set $P|n\rangle=(-1)^n|n\rangle$ and let $K$ take complex conjugates in the joint stock and seam-word basis. Then $PK\,D_qg=D_{\pi-q}g$. The bounded material velocity connects only opposite parities and is purely imaginary. Both $K$ and $P$ reverse its sign. Their product fixes $v$ and its real spectral projections. The two preparations therefore have the same probabilities for every spectral interval of material velocity. Their position, flux and address-resolved Y probabilities also coincide. Their X interference terms have opposite signs. [Independent matrix and port calculations](test_measure.py)

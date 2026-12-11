@@ -2,6 +2,7 @@ import copy
 import json
 
 import numpy as np
+import pytest
 from scipy.linalg import eigh
 
 from model.candidate_laws.reciprocal_seam.openwave.row_02.electron_weighing import companion
@@ -71,7 +72,10 @@ def test_blinded_reduction_boundaries_and_discriminating_holdout():
     assert pushed[0][0] > .41 and pushed[1][1] < -.41
     changed = copy.deepcopy(panel)
     changed["held"][0][1]["y"] = changed["held"][0][0]["y"]
-    assert measure.reduce_banks(changed,clocks)["held"][0]["comparison"] == "disjoint"
+    rejected = measure.reduce_banks(changed,clocks)
+    assert rejected["held"][0]["comparison"] == "disjoint"
+    assert rejected["status"] == "held forecast rejected"
+    assert rejected["impulse_mass"] is None and rejected["inverse_impulse_mass"] is None
     # A common offset can hide in a squared, antisymmetric current. It cannot
     # fit either orientation assignment to the two separately retained banks.
     offset = copy.deepcopy(panel)
@@ -85,8 +89,17 @@ def test_blinded_reduction_boundaries_and_discriminating_holdout():
             needed -= take
         assert needed==0
         row["y"]["bond_plus_minus"] = pairs.tolist()
-    held_offset = measure.reduce_banks(offset,clocks)["held"][0]
+    rejected = measure.reduce_banks(offset,clocks)
+    held_offset = rejected["held"][0]
     assert held_offset["comparison"]=="overlap" and held_offset["compatible_held_orientations"]==[]
+    assert rejected["status"] == "held forecast rejected" and rejected["impulse_mass"] is None
+    incomplete = dict(panel, held=panel["held"][:1])
+    with pytest.raises(ValueError, match="commissioned count"):
+        measure.reduce_banks(incomplete,clocks)
+    moving = dict(panel, idle=dict(panel["idle"], y=panel["train"][0]["y"]))
+    rejected = measure.reduce_banks(moving,clocks)
+    assert rejected["status"] == "idle current incompatible with a stationary preparation"
+    assert rejected["impulse_mass"] is None and rejected["inverse_impulse_mass"] is None
     changed["train"] = [panel["idle"],panel["idle"]]
     assert measure.reduce_banks(changed,clocks)["impulse_mass"] is None
     changed = copy.deepcopy(panel)
@@ -101,7 +114,9 @@ def test_blinded_reduction_boundaries_and_discriminating_holdout():
     assert measure.reduce_banks(panel,doubled_time)["impulse_mass"][0] > 2.25
     assert receipt["panels"]["random_stagger"]["scale"]["status"] == "unresolved"
     changed_law = receipt["changed_law"]
-    mass = measure.reduce_banks(changed_law["counters"],changed_law["matched_dimer_clocks"])["impulse_mass"]
+    mass = measure.reduce_banks(
+        changed_law["counters"], changed_law["matched_dimer_clocks"], expected_holdouts=0
+    )["impulse_mass"]
     assert 2.25 < mass[0] < 2*1.134165204 < mass[1] < 2.29
     half_release = covered_generator(24, hopping=.5, field_denominator=72)
     np.testing.assert_array_equal(half_release, covered_generator(24,field_denominator=36)/2)

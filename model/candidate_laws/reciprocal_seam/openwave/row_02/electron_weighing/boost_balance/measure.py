@@ -128,8 +128,10 @@ def forecast_squared(response, work):
     return difference(cross, square(work))
 
 
-def reduce_banks(panel, clocks):
+def reduce_banks(panel, clocks, *, expected_holdouts=2):
     """Use only the comparisons, independent clock counters and role of each pair."""
+    if len(panel["held"]) != expected_holdouts:
+        raise ValueError("Held-out pairs do not match the commissioned count")
     gain = exchange_gain(clocks)
     idle = panel["idle"]
     work, speed, cosine = read_pair(idle, panel["train"])
@@ -142,8 +144,6 @@ def reduce_banks(panel, clocks):
         status = "positive finite response" if gain else "unresolved"
     else:
         status = "unresolved"
-    a = multiply(gain, band) if gain and band else None
-    mass = (1/a[1], 1/a[0]) if a and a[0] > 0 else None
     def results(w, s):
         return dict(normalized_work=inertia.bounds(w), normalized_velocity=inertia.bounds(s),
                     work=inertia.bounds(multiply(gain,w)) if gain else None,
@@ -170,7 +170,17 @@ def reduce_banks(panel, clocks):
                          compatible_held_orientations=directions if forecast is not None else None,
                          work_above_training=inertia.bounds(multiply(gain, difference(cosine,held_cosine)))
                          if gain else None))
-    return dict(idle_velocity=inertia.bounds(mean_interval(idle["y"])),
+    idle_velocity = mean_interval(idle["y"])
+    if not idle_velocity[0] <= 0 <= idle_velocity[1]:
+        status = "idle current incompatible with a stationary preparation"
+    elif band and any(
+        check["comparison"] != "overlap" or not check["compatible_held_orientations"]
+        for check in held
+    ):
+        status = "held forecast rejected"
+    a = multiply(gain, band) if status == "positive finite response" else None
+    mass = (1/a[1], 1/a[0]) if a and a[0] > 0 else None
+    return dict(idle_velocity=inertia.bounds(idle_velocity),
                 exchange_gain=inertia.bounds(gain), training=results(work, speed),
                 inverse_impulse_mass=inertia.bounds(a), impulse_mass=inertia.bounds(mass),
                 status=status, held=held)
@@ -225,7 +235,8 @@ def run(collider=None):
     for key, stagger in (("coherent",False), ("random_stagger",True)):
         panel = dict(idle=setting(0,stagger), train=pair(1,stagger),
                      held=[pair(k,stagger) for k in (2,4)] if not stagger else [])
-        panels[key] = dict(counters=panel, scale=reduce_banks(panel,clocks))
+        scale = reduce_banks(panel, clocks, expected_holdouts=0 if stagger else 2)
+        panels[key] = dict(counters=panel, scale=scale)
     # On fresh copies of the indistinguishable velocity preparations apply a
     # single, common forward/inverse increment. The site phases compose exactly.
     probes = [[acquire(n,ground,k+step,"y",False,rng) for step in (1,-1)] for k in (1,4)]
@@ -243,7 +254,7 @@ def run(collider=None):
                 probe_half_current_difference=probe_changes(probes,clocks),
                 changed_law=dict(charged_empty_odd_projector_gain="1/2", field_energy_coefficient="1/72",
                                  matched_dimer_clocks=alternate_clocks, counters=alternate,
-                                 scale=reduce_banks(alternate,alternate_clocks)))
+                                 scale=reduce_banks(alternate,alternate_clocks,expected_holdouts=0)))
 
 
 if __name__ == "__main__":

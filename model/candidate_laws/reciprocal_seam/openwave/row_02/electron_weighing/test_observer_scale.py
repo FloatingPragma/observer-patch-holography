@@ -1,3 +1,4 @@
+from copy import deepcopy
 import json
 from math import sin
 import numpy as np
@@ -72,3 +73,23 @@ def test_public_pointer_and_retained_nulls():
     for bad in ([[3,1,1]]*3, [[1.5,2.5,1]]*4, [[True,3,1]]*4, [[2,2,2]]*4, [[-1,4,2]]*4):
         with pytest.raises(ValueError):
             dial.measured(bad,.001,20)
+
+
+def test_complete_pointer_replays_and_mixed_counts():
+    deposited = json.loads((scale.HERE/"observer_scale.json").read_bytes())
+    arm64 = deepcopy(deposited)
+    for setting in (0, 2):
+        counts = arm64["panels"]["sudden"]["readings"][setting]["counts"]
+        counts[0][2] += 1
+        counts[3][0] -= 1
+    assert dial.public_readout(arm64) == dial.public_readout(deposited)
+    assert scale.matches_receipt(deposited, arm64)
+    assert scale.matches_receipt(scale.build(), deposited)
+    mixed = deepcopy(deposited)
+    mixed["panels"]["sudden"]["readings"][0] = arm64["panels"]["sudden"]["readings"][0]
+    assert not scale.matches_receipt(mixed, deposited)
+    assert not scale.matches_receipt(mixed, arm64)
+    assert not scale.matches_receipt(dict(arm64, shots=float(arm64["shots"])), deposited)
+    altered = deepcopy(arm64)
+    altered["panels"]["standard"]["dial"]["mass"][0] = 0
+    assert not scale.matches_receipt(altered, deposited)
