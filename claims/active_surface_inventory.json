@@ -1,7 +1,7 @@
 {
   "schema": "oph.active_surface_inventory.v1",
   "generator": "tools/check_axiom_consistency.py --inventory",
-  "surface_count": 4984,
+  "surface_count": 4985,
   "entry_surfaces": [
     "README.md",
     "README_FR.md",
@@ -16802,6 +16802,11 @@
     },
     {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_13/joint_constituents/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_13/released_field/HOLES.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
