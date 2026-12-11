@@ -58,3 +58,24 @@ def test_detector_and_booking_controls():
         mutate(damaged)
         with pytest.raises(ValueError):
             read(damaged)
+
+
+def test_rest_energy_offset_and_exact_digital_alias():
+    # Both counterexamples hold for arbitrary coherent detector inputs, even
+    # before the output is reduced to the measured two binary marginals.
+    h = 1/256
+    x = np.array([[0, 1], [1, 0]])
+    electric = np.diag([1, np.exp(-1j*1.5*h)])
+    def gate(j):
+        half = expm(1j*j*h*x/4)
+        return half @ electric @ half
+
+    np.testing.assert_allclose(gate(1), gate(1+4*np.pi/h), atol=1e-14)
+    state = np.array([[.4, .2+.1j], [.2-.1j, .6]])
+    for bias in (-1.5, .5):
+        generator = -.5*x + np.diag([0, bias])
+        evolved = []
+        for offset in (0, 7.25):
+            u = expm(-1j*2.5*(generator + offset*np.eye(2)))
+            evolved.append(u @ state @ u.conj().T)
+        np.testing.assert_allclose(*evolved, atol=1e-13)

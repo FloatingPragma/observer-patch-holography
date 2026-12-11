@@ -164,11 +164,12 @@ for (const transfer of [0,1,-1]) {
   const masks = [];
   for (const owners of [left,right]) {
     const tableReading = group => {
+      const launch = group.reduce((word,x,i) => word + (state.stocks.get(BigInt(x)) === 5 ? 2**i : 0),0);
       const table = explore(state,group);
       const n = group.filter(x => state.stocks.get(BigInt(x)) === 5).length;
       const enclosed = twice(state.field.enclosed(group));
       assert.equal(enclosed + 6*n,0);
-      return {lowers:n,cut_thirds:enclosed/2,words:table.length,table_sha256:digest(JSON.stringify(table))};
+      return {lowers:n,launch_mask:launch,cut_thirds:enclosed/2,words:table.length,table_sha256:digest(JSON.stringify(table))};
     };
     const full = tableReading(owners);
     assert.equal(full.words,full.lowers===4 ? 70 : 56);

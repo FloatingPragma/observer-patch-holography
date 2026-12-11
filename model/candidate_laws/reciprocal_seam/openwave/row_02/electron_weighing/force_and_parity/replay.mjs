@@ -42,6 +42,10 @@ function contact(turns) {
   assert.deepEqual(neutral.before, [4,0]);
   assert.deepEqual([neutral.term.amplitudeHalves, neutral.term.changeThirds], [2,0]);
   verifyGauss();
+  const returnedNeutral = field.compare(kernel, 'exchange', stocks, 13, 10, 0);
+  assert.deepEqual([returnedNeutral.term.left, returnedNeutral.term.right,
+                    returnedNeutral.term.amplitudeHalves, returnedNeutral.term.changeThirds], [0,4,2,0]);
+  verifyGauss();
   const before = Number(receipt.prior.n), after = Number(receipt.outward.n);
   // Two electric actions of f²/36 per exchange action, as in the Level 1 survey.
   return {before, after, detuning: (after**2 - before**2) / 18};

@@ -40,3 +40,19 @@ python measure.py --verify
 ```
 
 From the OPH root, run `python -m pytest model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/conjugate_reference`.
+
+## Counted work on finite filtered preparations
+
+Owners 1557806150 and 1557806151 start from the selected rank-49 repair, exchange once in either direction or leave the middle parked. On each matched replica they prepare the resulting sharp placements recorded in the native receipt. For either chamber set $B=128I-16H$. The commissioned filter has success operator $K=B^{384}/\max_i(B^{384}{\bf1})_i$ and a complementary failure outcome. The denominator bounds the operator norm because $B$ is symmetric and entrywise nonnegative. Integer propagation of the sharp start gives the finite success vector and its exact probability. The component-ratio bound above puts each accepted chamber's mean energy within $8\times10^{-9}$ exchange units of its stationary minimum. The filter uses the accessible flux and swap menu. Its construction and the detector use no supplied eigenvalue.
+
+At each local setting the simulation issues $2^{35}$ fresh attempts in a batch and retains the other births and filter failures. On accepted pairs one bank reads the binary odd projector on one dressed internal bond. A separate bank reads the signed field on that bond, with an opposite pointer at its peer. A third bank reads the central seam independently. The counter decoder sums odd fractions and mean $F^2/36$ and subtracts the matching balanced preparation. It never sees the prepared vectors or energy spectrum. These are simulated detector counts from the commissioned finite instrument. The original archive contributes the bookings, and the fresh Collider replay contributes the sharp dressed comparisons. [Finite counters](finite-counts.json) · [Instrument and counter decoder](finite_meter.py)
+
+| Active sites per side | Transfer | Work inside both chambers | Work including the middle seam |
+|---|---|---:|---:|
+| 8 | Left to right | 0.039582–0.071514 | 0.289573–0.321524 |
+| 8 | Right to left | 0.041944–0.069076 | 0.291935–0.319084 |
+| 2 | Either direction | −0.000068–0.000068 | 0.249931–0.250069 |
+
+The separate middle-seam counts give 0.249438–0.250562 and 0.249522–0.250478 for the two eight-site transfers. The intervals cover all twelve contrasts simultaneously at 99% under the simulated independent trial law. Conditional on the accepted counts, a bounded independent score of range $r$ from $n$ copies contributes $r^2/n$ to the sum in Hoeffding's bound. The decoder uses the full calibrated ranges and a union bound over the four comparisons and three quantities. The interval quantifies sampling in this simulated instrument. The two-site control preserves the same signed transfer and resolves the contribution of the middle seam alone.
+
+From the OPH root, run `python -m model.candidate_laws.reciprocal_seam.openwave.row_02.electron_weighing.conjugate_reference.finite_meter --verify`. The `--decode` switch reads only the stored counters.
