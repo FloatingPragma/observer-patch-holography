@@ -253,6 +253,13 @@ jobs:
             /docs/LSS/data/player-electric/face.json
       - name: Check the signed native columns for the material release
         run: python -B -O -W error -m model.candidate_laws.reciprocal_seam.openwave.row_26.material_equivalence.kernel --collider .ci/row26-material
+      - name: Reproduce released colour, energy meters and electric pilot on the ten-owner ring
+        run: |
+          pkg=model.candidate_laws.reciprocal_seam.openwave.row_26.colour_exchange_source
+          python -B -W error -m "$pkg.native" --collider .ci/row26-material --verify
+          for meter in probe calorimeter energy_record binned walk_meter; do
+            python -B -W error -m "$pkg.$meter" --verify
+          done
       - name: Reproduce the two-station optical and material-clock comparisons
         run: |
           pkg=model.candidate_laws.reciprocal_seam.openwave.row_27.quantum_transfer
