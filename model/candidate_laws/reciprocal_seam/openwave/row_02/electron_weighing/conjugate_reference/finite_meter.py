@@ -38,8 +38,9 @@ def instrument(length, sharp, native):
         raise ValueError("Launch disagrees with native source and transfer bookings")
     words, table, h16 = chamber(length, sharp.bit_count())
     assert sha256(json.dumps(table, separators=(",", ":")).encode()).hexdigest() == native["table_sha256"]
-    # B is nonnegative, symmetric, and built without diagonalising any
-    # generator. The largest row sum of B^p bounds its operator norm.
+    # h16 is the fixed sum of the odd and field pointer operators. A
+    # proposed shift of the regional stock energy never reprograms these
+    # controls. B is nonnegative and symmetric. The largest row sum of B^p bounds its operator norm.
     b = 128 * np.eye(len(words), dtype=np.int64) - h16
     assert (b >= 0).all() and np.array_equal(b, b.T)
     entries = [[(j, int(row[j])) for j in np.flatnonzero(row)] for row in b]

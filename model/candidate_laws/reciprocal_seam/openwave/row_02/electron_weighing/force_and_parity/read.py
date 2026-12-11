@@ -1,7 +1,7 @@
 """Read a signed inertial response from two observers' counts."""
 
 import json
-from math import asin, atan2, log, pi, sqrt, tan
+from math import asin, atan2, hypot, log, pi, sqrt, tan
 from pathlib import Path
 
 
@@ -15,6 +15,8 @@ def hand_angle(hand, shots, radius):
         if any(not isinstance(n, int) or not 0 <= n <= shots for n in values):
             raise ValueError("Invalid clock count.")
         x, y = [2*n/shots-1 for n in values]
+        if abs(hypot(x, y)-1) > 2*sqrt(2)*radius:
+            raise ValueError("The quadratures do not resolve a unit-visibility clock hand.")
         center = atan2(y, x)
         err = asin(2*sqrt(2)*radius)
         if previous is None:

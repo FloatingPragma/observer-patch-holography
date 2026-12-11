@@ -49,6 +49,9 @@ def test_detector_and_booking_controls():
         lambda r: r["panels"].pop(),
         lambda r: r["panels"].append(r["panels"][0]),
         lambda r: r["hands"]["neutral"].pop(3),
+        lambda r: r["hands"]["field"][2].update(
+            cosine=data["shots_per_detector"]//2, sine=data["shots_per_detector"]//2
+        ),
         lambda r: r["panels"][0]["readings"].reverse(),
         lambda r: r["panels"][0]["readings"][0].update(arrivals=data["shots_per_detector"]),
         lambda r: r["panels"][0]["readings"][0].update(odd=-1),
