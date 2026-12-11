@@ -1,0 +1,565 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "wiring_sha256": "9ad23f0c879985a8aa91f055557dd4c89b409ddb6d7d7e64e92da3f6095367d0",
+  "dressing_sha256": "1f91014c99e519a78909d19615e88222c003867ac5dbacd30b8c8c380db70b2f",
+  "wasm_sha256": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0",
+  "birth_owners": [
+    1557806150,
+    1557806151
+  ],
+  "service_rank": 49,
+  "native_inventory_comparisons": {
+    "repair": 55,
+    "exchange": 49
+  },
+  "sharp_records_site_field_left_lowers_probability": {
+    "one": [
+      [
+        "1",
+        "0",
+        0,
+        "1/2"
+      ],
+      [
+        "1",
+        "25/204",
+        1,
+        "1/2"
+      ]
+    ],
+    "two_independent_replicas": [
+      [
+        "2",
+        "0",
+        0,
+        "1/4"
+      ],
+      [
+        "2",
+        "25/204",
+        1,
+        "1/2"
+      ],
+      [
+        "2",
+        "25/102",
+        2,
+        "1/4"
+      ]
+    ]
+  },
+  "settings_site_field_both_quarter_turns_timing_copied": {
+    "zero": [
+      0,
+      0,
+      0,
+      false
+    ],
+    "site_quarter": [
+      1,
+      0,
+      0,
+      false
+    ],
+    "field_quarter": [
+      0,
+      1,
+      0,
+      false
+    ],
+    "field_half": [
+      0,
+      2,
+      0,
+      false
+    ],
+    "timing_copied": [
+      0,
+      0,
+      0,
+      true
+    ]
+  },
+  "single_reunion": {
+    "zero": {
+      "material_overlap_before_timing_trace": [
+        "1",
+        "0"
+      ],
+      "observed_path_coherence": [
+        "1",
+        "0"
+      ],
+      "path_ports_blank_or_nonblank": {
+        "x": {
+          "plus": [
+            "1",
+            "0"
+          ],
+          "minus": [
+            "0",
+            "0"
+          ]
+        },
+        "y": {
+          "plus": [
+            "1/2",
+            "0"
+          ],
+          "minus": [
+            "1/2",
+            "0"
+          ]
+        }
+      }
+    },
+    "site_quarter": {
+      "material_overlap_before_timing_trace": [
+        "0",
+        "1"
+      ],
+      "observed_path_coherence": [
+        "0",
+        "1"
+      ],
+      "path_ports_blank_or_nonblank": {
+        "x": {
+          "plus": [
+            "1/2",
+            "0"
+          ],
+          "minus": [
+            "1/2",
+            "0"
+          ]
+        },
+        "y": {
+          "plus": [
+            "1",
+            "0"
+          ],
+          "minus": [
+            "0",
+            "0"
+          ]
+        }
+      }
+    },
+    "field_quarter": {
+      "material_overlap_before_timing_trace": [
+        "1/2",
+        "1/2"
+      ],
+      "observed_path_coherence": [
+        "1/2",
+        "1/2"
+      ],
+      "path_ports_blank_or_nonblank": {
+        "x": {
+          "plus": [
+            "5/8",
+            "1/8"
+          ],
+          "minus": [
+            "1/8",
+            "1/8"
+          ]
+        },
+        "y": {
+          "plus": [
+            "5/8",
+            "1/8"
+          ],
+          "minus": [
+            "1/8",
+            "1/8"
+          ]
+        }
+      }
+    },
+    "field_half": {
+      "material_overlap_before_timing_trace": [
+        "0",
+        "0"
+      ],
+      "observed_path_coherence": [
+        "0",
+        "0"
+      ],
+      "path_ports_blank_or_nonblank": {
+        "x": {
+          "plus": [
+            "1/4",
+            "1/4"
+          ],
+          "minus": [
+            "1/4",
+            "1/4"
+          ]
+        },
+        "y": {
+          "plus": [
+            "1/4",
+            "1/4"
+          ],
+          "minus": [
+            "1/4",
+            "1/4"
+          ]
+        }
+      }
+    },
+    "timing_copied": {
+      "material_overlap_before_timing_trace": [
+        "1",
+        "0"
+      ],
+      "observed_path_coherence": [
+        "0",
+        "0"
+      ],
+      "path_ports_blank_or_nonblank": {
+        "x": {
+          "plus": [
+            "1/2",
+            "0"
+          ],
+          "minus": [
+            "1/2",
+            "0"
+          ]
+        },
+        "y": {
+          "plus": [
+            "1/2",
+            "0"
+          ],
+          "minus": [
+            "1/2",
+            "0"
+          ]
+        }
+      }
+    }
+  },
+  "two_copy_reunion": {
+    "zero": {
+      "material_overlap_before_timing_trace": [
+        "1",
+        "0"
+      ],
+      "observed_path_coherence": [
+        "1",
+        "0"
+      ],
+      "path_ports_blank_or_nonblank": {
+        "x": {
+          "plus": [
+            "1",
+            "0"
+          ],
+          "minus": [
+            "0",
+            "0"
+          ]
+        },
+        "y": {
+          "plus": [
+            "1/2",
+            "0"
+          ],
+          "minus": [
+            "1/2",
+            "0"
+          ]
+        }
+      }
+    },
+    "site_quarter": {
+      "material_overlap_before_timing_trace": [
+        "-1",
+        "0"
+      ],
+      "observed_path_coherence": [
+        "-1",
+        "0"
+      ],
+      "path_ports_blank_or_nonblank": {
+        "x": {
+          "plus": [
+            "0",
+            "0"
+          ],
+          "minus": [
+            "1",
+            "0"
+          ]
+        },
+        "y": {
+          "plus": [
+            "1/2",
+            "0"
+          ],
+          "minus": [
+            "1/2",
+            "0"
+          ]
+        }
+      }
+    },
+    "field_quarter": {
+      "material_overlap_before_timing_trace": [
+        "0",
+        "1/2"
+      ],
+      "observed_path_coherence": [
+        "0",
+        "1/2"
+      ],
+      "path_ports_blank_or_nonblank": {
+        "x": {
+          "plus": [
+            "5/16",
+            "3/16"
+          ],
+          "minus": [
+            "5/16",
+            "3/16"
+          ]
+        },
+        "y": {
+          "plus": [
+            "9/16",
+            "3/16"
+          ],
+          "minus": [
+            "1/16",
+            "3/16"
+          ]
+        }
+      }
+    },
+    "field_half": {
+      "material_overlap_before_timing_trace": [
+        "0",
+        "0"
+      ],
+      "observed_path_coherence": [
+        "0",
+        "0"
+      ],
+      "path_ports_blank_or_nonblank": {
+        "x": {
+          "plus": [
+            "1/4",
+            "1/4"
+          ],
+          "minus": [
+            "1/4",
+            "1/4"
+          ]
+        },
+        "y": {
+          "plus": [
+            "1/4",
+            "1/4"
+          ],
+          "minus": [
+            "1/4",
+            "1/4"
+          ]
+        }
+      }
+    },
+    "timing_copied": {
+      "material_overlap_before_timing_trace": [
+        "1",
+        "0"
+      ],
+      "observed_path_coherence": [
+        "0",
+        "0"
+      ],
+      "path_ports_blank_or_nonblank": {
+        "x": {
+          "plus": [
+            "1/2",
+            "0"
+          ],
+          "minus": [
+            "1/2",
+            "0"
+          ]
+        },
+        "y": {
+          "plus": [
+            "1/2",
+            "0"
+          ],
+          "minus": [
+            "1/2",
+            "0"
+          ]
+        }
+      }
+    },
+    "conditional_half_turn": {
+      "material_overlap_before_timing_trace": [
+        "-1/2",
+        "0"
+      ],
+      "observed_path_coherence": [
+        "-1/2",
+        "0"
+      ],
+      "path_ports_blank_or_nonblank": {
+        "x": {
+          "plus": [
+            "1/16",
+            "3/16"
+          ],
+          "minus": [
+            "9/16",
+            "3/16"
+          ]
+        },
+        "y": {
+          "plus": [
+            "5/16",
+            "3/16"
+          ],
+          "minus": [
+            "5/16",
+            "3/16"
+          ]
+        }
+      }
+    },
+    "conditional_quarter_turn": {
+      "material_overlap_before_timing_trace": [
+        "-1/4",
+        "1/4"
+      ],
+      "observed_path_coherence": [
+        "-1/4",
+        "1/4"
+      ],
+      "path_ports_blank_or_nonblank": {
+        "x": {
+          "plus": [
+            "5/32",
+            "7/32"
+          ],
+          "minus": [
+            "13/32",
+            "7/32"
+          ]
+        },
+        "y": {
+          "plus": [
+            "13/32",
+            "7/32"
+          ],
+          "minus": [
+            "5/32",
+            "7/32"
+          ]
+        }
+      }
+    }
+  },
+  "joint_phase_factor_recovered_real_imag": {
+    "field_half": [
+      "1",
+      "0"
+    ],
+    "conditional_half_turn": [
+      "-1",
+      "0"
+    ],
+    "conditional_quarter_turn": [
+      "0",
+      "1"
+    ]
+  },
+  "allocation": {
+    "energy_columns": [
+      "double",
+      "charged_lower",
+      "neutral_upper",
+      "birth_interaction",
+      "joint_interaction"
+    ],
+    "material_work_rows": [
+      [
+        1,
+        -1,
+        -1,
+        -1,
+        0
+      ],
+      [
+        2,
+        -2,
+        -2,
+        -2,
+        -1
+      ]
+    ],
+    "row_rank": 2,
+    "one_and_two_copy_site_work": [
+      1,
+      2
+    ],
+    "separately_identifiable_columns": [
+      4
+    ],
+    "compatible_energy_assignments": [
+      [
+        3,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        5,
+        2,
+        2,
+        0,
+        0
+      ],
+      [
+        3,
+        2,
+        1,
+        -1,
+        0
+      ]
+    ],
+    "sufficient_independent_reference_work_row": [
+      1,
+      0,
+      -1,
+      -1,
+      0
+    ],
+    "charged_lower_if_reference_measured": "reference_minus_single_work",
+    "weak_sector_offset_examples_at_N_0_1_2_4": {
+      "additive_N": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "pair_only_N_choose_2": [
+        0,
+        0,
+        1,
+        6
+      ]
+    }
+  }
+}

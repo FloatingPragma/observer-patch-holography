@@ -1,0 +1,188 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "collider_commit": "1fe8ebffd533269d62452c7ec92f0a6fc13eb150",
+  "wasm_sha256": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0",
+  "reader_sha256": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+  "source_owners": [
+    1557806150,
+    1557806151
+  ],
+  "source_service_rank": 49,
+  "ring_owners": [
+    1557806850,
+    1557806145,
+    1557806147,
+    1557806144,
+    1557804672,
+    1557804864,
+    1557804352,
+    1557806464,
+    1557806848,
+    1557806851
+  ],
+  "one_load_pair_words": {
+    "minus_three_thirds": [
+      [
+        0,
+        5
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "zero_thirds": [
+      [
+        0,
+        4
+      ],
+      [
+        4,
+        0
+      ]
+    ]
+  },
+  "native_walk_displacements": [
+    -21,
+    21
+  ],
+  "distinct_holder_outgoing_flux": {
+    "lower": 43,
+    "upper": 10
+  },
+  "pointer_order": [
+    "positive",
+    "negative"
+  ],
+  "probability_denominator": 324,
+  "signed_bond_numerators": {
+    "forward": [
+      [
+        121,
+        9
+      ],
+      [
+        16,
+        16
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        16,
+        16
+      ],
+      [
+        121,
+        9
+      ]
+    ],
+    "backward": [
+      [
+        9,
+        121
+      ],
+      [
+        16,
+        16
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        16,
+        16
+      ],
+      [
+        9,
+        121
+      ]
+    ],
+    "end_marked": [
+      [
+        65,
+        65
+      ],
+      [
+        16,
+        16
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        16,
+        16
+      ],
+      [
+        65,
+        65
+      ]
+    ]
+  }
+}

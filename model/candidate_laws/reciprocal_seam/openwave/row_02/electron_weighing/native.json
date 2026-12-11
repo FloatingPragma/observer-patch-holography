@@ -1,0 +1,860 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "collider_commit": "1fe8ebffd533269d62452c7ec92f0a6fc13eb150",
+  "wasm_sha256": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0",
+  "reader_sha256": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+  "wiring_sha256": "9ad23f0c879985a8aa91f055557dd4c89b409ddb6d7d7e64e92da3f6095367d0",
+  "closed_enrollment_sha256": "ceadc65ccf5ecddb10b0c4d74b8270d875116f25f8c075df2a576d2b36b5467e",
+  "dressing_sha256": "1f91014c99e519a78909d19615e88222c003867ac5dbacd30b8c8c380db70b2f",
+  "charge_thirds": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    -3,
+    -3
+  ],
+  "load": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2
+  ],
+  "weak_constituents": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    2
+  ],
+  "native_menus": {
+    "repair": {
+      "columns": 49,
+      "nonzero_branches": 55,
+      "branches_changing_lower_single_count": 8
+    },
+    "exchange": {
+      "columns": 49,
+      "nonzero_branches": 49,
+      "branches_changing_lower_single_count": 0
+    },
+    "withhold": {
+      "columns": 49,
+      "nonzero_branches": 49,
+      "branches_changing_lower_single_count": 0
+    }
+  },
+  "birth": {
+    "owners": [
+      1557806150,
+      1557806151
+    ],
+    "service_rank": 49,
+    "original_outward_thirds": -3,
+    "initial_flux_thirds": "13/17",
+    "branches": [
+      {
+        "owners": [
+          1557806150,
+          1557806151
+        ],
+        "input": [
+          0,
+          6
+        ],
+        "left": 4,
+        "right": 5,
+        "amplitude_halves": 1,
+        "coin": 0,
+        "collar": -2,
+        "prior_thirds": "13/17",
+        "delta_thirds": 0,
+        "flux_thirds": "13/17",
+        "field_work_c4": "0",
+        "far_thirds": [
+          "13/17",
+          "13/17",
+          "13/17",
+          "13/17",
+          "13/17",
+          "13/17",
+          "13/17"
+        ]
+      },
+      {
+        "owners": [
+          1557806150,
+          1557806151
+        ],
+        "input": [
+          0,
+          6
+        ],
+        "left": 5,
+        "right": 4,
+        "amplitude_halves": -1,
+        "coin": 0,
+        "collar": -2,
+        "prior_thirds": "13/17",
+        "delta_thirds": -3,
+        "flux_thirds": "-38/17",
+        "field_work_c4": "25/204",
+        "far_thirds": [
+          "13/17",
+          "13/17",
+          "13/17",
+          "3176/4131",
+          "3244/4131",
+          "273355/334611",
+          "852569/1003833"
+        ]
+      },
+      {
+        "owners": [
+          1557806150,
+          1557806151
+        ],
+        "input": [
+          0,
+          6
+        ],
+        "left": 4,
+        "right": 5,
+        "amplitude_halves": 1,
+        "coin": 1,
+        "collar": -2,
+        "prior_thirds": "13/17",
+        "delta_thirds": 0,
+        "flux_thirds": "13/17",
+        "field_work_c4": "0",
+        "far_thirds": [
+          "13/17",
+          "13/17",
+          "13/17",
+          "13/17",
+          "13/17",
+          "13/17",
+          "13/17"
+        ]
+      },
+      {
+        "owners": [
+          1557806150,
+          1557806151
+        ],
+        "input": [
+          0,
+          6
+        ],
+        "left": 5,
+        "right": 4,
+        "amplitude_halves": -1,
+        "coin": 1,
+        "collar": -2,
+        "prior_thirds": "13/17",
+        "delta_thirds": -3,
+        "flux_thirds": "-38/17",
+        "field_work_c4": "25/204",
+        "far_thirds": [
+          "13/17",
+          "13/17",
+          "13/17",
+          "3176/4131",
+          "3244/4131",
+          "273355/334611",
+          "852569/1003833"
+        ]
+      }
+    ],
+    "withheld": {
+      "owners": [
+        1557806150,
+        1557806151
+      ],
+      "input": [
+        0,
+        6
+      ],
+      "left": 0,
+      "right": 6,
+      "amplitude_halves": 2,
+      "coin": null,
+      "collar": null,
+      "prior_thirds": "13/17",
+      "delta_thirds": 0,
+      "flux_thirds": "13/17",
+      "field_work_c4": "0"
+    },
+    "far_observers": [
+      1557806886,
+      1557806887
+    ],
+    "withheld_far_thirds": [
+      "13/17",
+      "13/17",
+      "13/17",
+      "13/17",
+      "13/17",
+      "13/17",
+      "13/17"
+    ]
+  },
+  "target_ring": [
+    1557806850,
+    1557806145,
+    1557806147,
+    1557806144,
+    1557804672,
+    1557804864,
+    1557804352,
+    1557806464,
+    1557806848,
+    1557806851
+  ],
+  "reference_ring": [
+    1557806862,
+    1557806863,
+    1557806861,
+    1557806853,
+    1557806898,
+    1557806910,
+    1557806905,
+    1557806858,
+    1557806859,
+    1557806857
+  ],
+  "sites": [
+    1557804352,
+    1557804672,
+    1557804864,
+    1557806144,
+    1557806145,
+    1557806147,
+    1557806148,
+    1557806150,
+    1557806151,
+    1557806168,
+    1557806169,
+    1557806171,
+    1557806192,
+    1557806464,
+    1557806848,
+    1557806850,
+    1557806851,
+    1557806853,
+    1557806856,
+    1557806857,
+    1557806858,
+    1557806859,
+    1557806861,
+    1557806862,
+    1557806863,
+    1557806884,
+    1557806886,
+    1557806887,
+    1557806898,
+    1557806904,
+    1557806905,
+    1557806910
+  ],
+  "edges": [
+    [
+      1557804352,
+      1557804864
+    ],
+    [
+      1557804352,
+      1557806464
+    ],
+    [
+      1557804672,
+      1557804864
+    ],
+    [
+      1557804672,
+      1557806144
+    ],
+    [
+      1557806144,
+      1557806147
+    ],
+    [
+      1557806145,
+      1557806147
+    ],
+    [
+      1557806145,
+      1557806850
+    ],
+    [
+      1557806148,
+      1557806151
+    ],
+    [
+      1557806148,
+      1557806192
+    ],
+    [
+      1557806148,
+      1557806856
+    ],
+    [
+      1557806150,
+      1557806151
+    ],
+    [
+      1557806150,
+      1557806857
+    ],
+    [
+      1557806168,
+      1557806171
+    ],
+    [
+      1557806168,
+      1557806192
+    ],
+    [
+      1557806168,
+      1557806884
+    ],
+    [
+      1557806169,
+      1557806171
+    ],
+    [
+      1557806169,
+      1557806886
+    ],
+    [
+      1557806464,
+      1557806848
+    ],
+    [
+      1557806848,
+      1557806851
+    ],
+    [
+      1557806850,
+      1557806851
+    ],
+    [
+      1557806850,
+      1557806862
+    ],
+    [
+      1557806853,
+      1557806861
+    ],
+    [
+      1557806853,
+      1557806898
+    ],
+    [
+      1557806856,
+      1557806859
+    ],
+    [
+      1557806856,
+      1557806904
+    ],
+    [
+      1557806857,
+      1557806859
+    ],
+    [
+      1557806857,
+      1557806862
+    ],
+    [
+      1557806858,
+      1557806859
+    ],
+    [
+      1557806858,
+      1557806905
+    ],
+    [
+      1557806861,
+      1557806863
+    ],
+    [
+      1557806862,
+      1557806863
+    ],
+    [
+      1557806884,
+      1557806887
+    ],
+    [
+      1557806884,
+      1557806904
+    ],
+    [
+      1557806886,
+      1557806887
+    ],
+    [
+      1557806898,
+      1557806910
+    ],
+    [
+      1557806905,
+      1557806910
+    ]
+  ],
+  "loader": [
+    {
+      "owners": [
+        1557806150,
+        1557806857
+      ],
+      "input": [
+        5,
+        0
+      ],
+      "left": 0,
+      "right": 5,
+      "amplitude_halves": 2,
+      "coin": null,
+      "collar": null,
+      "prior_thirds": "-13/17",
+      "delta_thirds": 3,
+      "flux_thirds": "38/17",
+      "field_work_c4": "25/204"
+    },
+    {
+      "owners": [
+        1557806857,
+        1557806862
+      ],
+      "input": [
+        5,
+        0
+      ],
+      "left": 0,
+      "right": 5,
+      "amplitude_halves": 2,
+      "coin": null,
+      "collar": null,
+      "prior_thirds": "0",
+      "delta_thirds": 3,
+      "flux_thirds": "3",
+      "field_work_c4": "1/4"
+    },
+    {
+      "owners": [
+        1557806862,
+        1557806850
+      ],
+      "input": [
+        5,
+        0
+      ],
+      "left": 0,
+      "right": 5,
+      "amplitude_halves": 2,
+      "coin": null,
+      "collar": null,
+      "prior_thirds": "0",
+      "delta_thirds": 3,
+      "flux_thirds": "3",
+      "field_work_c4": "1/4"
+    },
+    {
+      "owners": [
+        1557806857,
+        1557806862
+      ],
+      "input": [
+        0,
+        0
+      ],
+      "left": 0,
+      "right": 0,
+      "amplitude_halves": 2,
+      "coin": null,
+      "collar": null,
+      "prior_thirds": "3",
+      "delta_thirds": 0,
+      "flux_thirds": "3",
+      "field_work_c4": "0"
+    },
+    {
+      "owners": [
+        1557806150,
+        1557806857
+      ],
+      "input": [
+        0,
+        0
+      ],
+      "left": 0,
+      "right": 0,
+      "amplitude_halves": 2,
+      "coin": null,
+      "collar": null,
+      "prior_thirds": "38/17",
+      "delta_thirds": 0,
+      "flux_thirds": "38/17",
+      "field_work_c4": "0"
+    },
+    {
+      "owners": [
+        1557806151,
+        1557806150
+      ],
+      "input": [
+        4,
+        0
+      ],
+      "left": 0,
+      "right": 4,
+      "amplitude_halves": 2,
+      "coin": null,
+      "collar": null,
+      "prior_thirds": "38/17",
+      "delta_thirds": 0,
+      "flux_thirds": "38/17",
+      "field_work_c4": "0"
+    },
+    {
+      "owners": [
+        1557806150,
+        1557806857
+      ],
+      "input": [
+        4,
+        0
+      ],
+      "left": 0,
+      "right": 4,
+      "amplitude_halves": 2,
+      "coin": null,
+      "collar": null,
+      "prior_thirds": "38/17",
+      "delta_thirds": 0,
+      "flux_thirds": "38/17",
+      "field_work_c4": "0"
+    },
+    {
+      "owners": [
+        1557806857,
+        1557806862
+      ],
+      "input": [
+        4,
+        0
+      ],
+      "left": 0,
+      "right": 4,
+      "amplitude_halves": 2,
+      "coin": null,
+      "collar": null,
+      "prior_thirds": "3",
+      "delta_thirds": 0,
+      "flux_thirds": "3",
+      "field_work_c4": "0"
+    },
+    {
+      "owners": [
+        1557806150,
+        1557806857
+      ],
+      "input": [
+        0,
+        0
+      ],
+      "left": 0,
+      "right": 0,
+      "amplitude_halves": 2,
+      "coin": null,
+      "collar": null,
+      "prior_thirds": "38/17",
+      "delta_thirds": 0,
+      "flux_thirds": "38/17",
+      "field_work_c4": "0"
+    },
+    {
+      "owners": [
+        1557806151,
+        1557806150
+      ],
+      "input": [
+        0,
+        0
+      ],
+      "left": 0,
+      "right": 0,
+      "amplitude_halves": 2,
+      "coin": null,
+      "collar": null,
+      "prior_thirds": "38/17",
+      "delta_thirds": 0,
+      "flux_thirds": "38/17",
+      "field_work_c4": "0"
+    }
+  ],
+  "upper_to_reference_1": {
+    "owners": [
+      1557806862,
+      1557806863
+    ],
+    "input": [
+      4,
+      0
+    ],
+    "left": 0,
+    "right": 4,
+    "amplitude_halves": 2,
+    "coin": null,
+    "collar": null,
+    "prior_thirds": "0",
+    "delta_thirds": 0,
+    "flux_thirds": "0",
+    "field_work_c4": "0"
+  },
+  "connector": {
+    "owners": [
+      1557806850,
+      1557806862
+    ],
+    "parked": {
+      "owners": [
+        1557806850,
+        1557806862
+      ],
+      "input": [
+        5,
+        0
+      ],
+      "left": 5,
+      "right": 0,
+      "amplitude_halves": 2,
+      "coin": null,
+      "collar": null,
+      "prior_thirds": "-3",
+      "delta_thirds": 0,
+      "flux_thirds": "-3",
+      "field_work_c4": "0"
+    },
+    "outward": {
+      "owners": [
+        1557806850,
+        1557806862
+      ],
+      "input": [
+        5,
+        0
+      ],
+      "left": 0,
+      "right": 5,
+      "amplitude_halves": 2,
+      "coin": null,
+      "collar": null,
+      "prior_thirds": "-3",
+      "delta_thirds": 3,
+      "flux_thirds": "0",
+      "field_work_c4": "-1/4"
+    },
+    "inverse": {
+      "owners": [
+        1557806850,
+        1557806862
+      ],
+      "input": [
+        0,
+        5
+      ],
+      "left": 5,
+      "right": 0,
+      "amplitude_halves": 2,
+      "coin": null,
+      "collar": null,
+      "prior_thirds": "0",
+      "delta_thirds": -3,
+      "flux_thirds": "-3",
+      "field_work_c4": "1/4"
+    },
+    "home": {
+      "stocks": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "field": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "38/17",
+        "-24/17",
+        "-14/17",
+        "-38/17",
+        "38/17",
+        "-21/17",
+        "24/17",
+        "-3/17",
+        "4/17",
+        "-4/17",
+        "0",
+        "0",
+        "0",
+        "-3",
+        "0",
+        "0",
+        "13/17",
+        "-27/17",
+        "-13/17",
+        "3",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-13/17",
+        "10/17",
+        "13/17",
+        "0",
+        "0"
+      ]
+    },
+    "reserve": {
+      "stocks": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        4,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "field": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "38/17",
+        "-24/17",
+        "-14/17",
+        "-38/17",
+        "38/17",
+        "-21/17",
+        "24/17",
+        "-3/17",
+        "4/17",
+        "-4/17",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "13/17",
+        "-27/17",
+        "-13/17",
+        "3",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-13/17",
+        "10/17",
+        "13/17",
+        "0",
+        "0"
+      ]
+    },
+    "home_rim_outward_thirds": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "reserve_rim_outward_thirds": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  }
+}
