@@ -1,0 +1,264 @@
+{
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "release": "20261203-electric-seams-v1",
+  "protocol_sha256": "0b915041f6e400ba8a0d0c7e034feffe02659d997e204f26c8fd71bf84ba0937",
+  "target": [
+    1557806850,
+    1557806145,
+    1557806147,
+    1557806144,
+    1557804672,
+    1557804864,
+    1557804352,
+    1557806464,
+    1557806848,
+    1557806851
+  ],
+  "reference": [
+    1557806862,
+    1557806863,
+    1557806861,
+    1557806853,
+    1557806898,
+    1557806910,
+    1557806905,
+    1557806858,
+    1557806859,
+    1557806857
+  ],
+  "native_permutation_characters": 720,
+  "spectator_identity": {
+    "charged_placements": 2520,
+    "daughter_placements": 840,
+    "tag_homes_per_daughter": 3,
+    "intertwined_contacts": 9,
+    "standalone_neutral_spectator_floor": 0,
+    "charged_minus_daughter_threshold_exact": 0
+  },
+  "sources": {
+    "neutral": {
+      "complete": {
+        "basis_dimension": 6300,
+        "certified_energy_1e4": [
+          15418,
+          15422
+        ],
+        "computed_connected_probability_millionths": 5364,
+        "computed_fixed_pair_probability_millionths": 487953,
+        "uniform_placement_connected": "1/15"
+      },
+      "electric_parked": {
+        "basis_dimension": 6300,
+        "certified_energy_1e4": [
+          4901,
+          4905
+        ],
+        "computed_connected_probability_millionths": 10846,
+        "computed_fixed_pair_probability_millionths": 510714,
+        "uniform_placement_connected": "1/15"
+      },
+      "eight_site_calibration_1e4": [
+        17032,
+        17036
+      ],
+      "channels": [
+        {
+          "left_colours": 3,
+          "left_lower": 1,
+          "left_upper": 0,
+          "sector": "two singlets",
+          "left": {
+            "basis_dimension": 840,
+            "certified_energy_1e4": [
+              9836,
+              9840
+            ]
+          },
+          "right": {
+            "basis_dimension": 840,
+            "certified_energy_1e4": [
+              9836,
+              9840
+            ]
+          },
+          "sum_1e4": [
+            19672,
+            19680
+          ]
+        },
+        {
+          "left_colours": 3,
+          "left_lower": 1,
+          "left_upper": 0,
+          "sector": "two octets",
+          "left": {
+            "basis_dimension": 1680,
+            "certified_energy_1e4": [
+              7492,
+              7496
+            ]
+          },
+          "right": {
+            "basis_dimension": 1680,
+            "certified_energy_1e4": [
+              7492,
+              7496
+            ]
+          },
+          "sum_1e4": [
+            14984,
+            14992
+          ]
+        }
+      ]
+    },
+    "charged": {
+      "complete": {
+        "basis_dimension": 12600,
+        "certified_energy_1e4": [
+          14640,
+          14644
+        ],
+        "computed_connected_probability_millionths": 2077,
+        "computed_fixed_pair_probability_millionths": 494420,
+        "uniform_placement_connected": "1/15"
+      },
+      "electric_parked": {
+        "basis_dimension": 12600,
+        "certified_energy_1e4": [
+          4901,
+          4905
+        ],
+        "computed_connected_probability_millionths": 10846,
+        "computed_fixed_pair_probability_millionths": 510714,
+        "uniform_placement_connected": "1/15"
+      },
+      "eight_site_calibration_1e4": [
+        15951,
+        15955
+      ],
+      "channels": [
+        {
+          "left_colours": 0,
+          "left_lower": 0,
+          "left_upper": 1,
+          "sector": "weak spectator",
+          "left": {
+            "basis_dimension": 10,
+            "certified_energy_1e4": [
+              -2,
+              2
+            ]
+          },
+          "right": {
+            "basis_dimension": 4200,
+            "certified_energy_1e4": [
+              14640,
+              14644
+            ]
+          },
+          "sum_1e4": [
+            14638,
+            14646
+          ]
+        },
+        {
+          "left_colours": 3,
+          "left_lower": 1,
+          "left_upper": 0,
+          "sector": "two singlets",
+          "left": {
+            "basis_dimension": 840,
+            "certified_energy_1e4": [
+              9836,
+              9840
+            ]
+          },
+          "right": {
+            "basis_dimension": 840,
+            "certified_energy_1e4": [
+              12915,
+              12919
+            ]
+          },
+          "sum_1e4": [
+            22751,
+            22759
+          ]
+        },
+        {
+          "left_colours": 3,
+          "left_lower": 1,
+          "left_upper": 0,
+          "sector": "two octets",
+          "left": {
+            "basis_dimension": 1680,
+            "certified_energy_1e4": [
+              7492,
+              7496
+            ]
+          },
+          "right": {
+            "basis_dimension": 1680,
+            "certified_energy_1e4": [
+              7160,
+              7164
+            ]
+          },
+          "sum_1e4": [
+            14652,
+            14660
+          ]
+        },
+        {
+          "left_colours": 3,
+          "left_lower": 1,
+          "left_upper": 1,
+          "sector": "two singlets",
+          "left": {
+            "basis_dimension": 5040,
+            "certified_energy_1e4": [
+              9836,
+              9840
+            ]
+          },
+          "right": {
+            "basis_dimension": 120,
+            "certified_energy_1e4": [
+              12915,
+              12919
+            ]
+          },
+          "sum_1e4": [
+            22751,
+            22759
+          ]
+        },
+        {
+          "left_colours": 3,
+          "left_lower": 1,
+          "left_upper": 1,
+          "sector": "two octets",
+          "left": {
+            "basis_dimension": 10080,
+            "certified_energy_1e4": [
+              7492,
+              7496
+            ]
+          },
+          "right": {
+            "basis_dimension": 240,
+            "certified_energy_1e4": [
+              7160,
+              7164
+            ]
+          },
+          "sum_1e4": [
+            14652,
+            14660
+          ]
+        }
+      ]
+    }
+  }
+}

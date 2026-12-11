@@ -1,0 +1,567 @@
+{
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "release": "20261203-electric-seams-v1",
+  "protocol_sha256": "ba5da571274f6a2f1e5233772d5c56b18198001625f5bebd856a31284140d521",
+  "enrollment": {
+    "target": [
+      1557806850,
+      1557806145,
+      1557806147,
+      1557806144,
+      1557804672,
+      1557804864,
+      1557804352,
+      1557806464,
+      1557806848,
+      1557806851,
+      1557806849,
+      1557806466
+    ],
+    "reference": [
+      1557806862,
+      1557806863,
+      1557806861,
+      1557806853,
+      1557806898,
+      1557806910,
+      1557806905,
+      1557806858,
+      1557806859,
+      1557806857,
+      1557806150,
+      1557806151
+    ],
+    "gates": [
+      [
+        1557806850,
+        1557806145,
+        0,
+        2,
+        46,
+        6,
+        9,
+        0
+      ],
+      [
+        1557806145,
+        1557806147,
+        1,
+        0,
+        45,
+        5,
+        5,
+        0
+      ],
+      [
+        1557806147,
+        1557806144,
+        2,
+        1,
+        47,
+        5,
+        5,
+        0
+      ],
+      [
+        1557806144,
+        1557804672,
+        2,
+        0,
+        23,
+        5,
+        5,
+        0
+      ],
+      [
+        1557804672,
+        1557804864,
+        2,
+        0,
+        21,
+        5,
+        5,
+        0
+      ],
+      [
+        1557804864,
+        1557804352,
+        2,
+        0,
+        29,
+        5,
+        5,
+        0
+      ],
+      [
+        1557804352,
+        1557806464,
+        2,
+        0,
+        27,
+        5,
+        5,
+        0
+      ],
+      [
+        1557806464,
+        1557806848,
+        2,
+        0,
+        25,
+        5,
+        5,
+        0
+      ],
+      [
+        1557806848,
+        1557806851,
+        1,
+        2,
+        4,
+        5,
+        5,
+        0
+      ],
+      [
+        1557806851,
+        1557806849,
+        0,
+        1,
+        6,
+        9,
+        6,
+        0
+      ],
+      [
+        1557806849,
+        1557806466,
+        2,
+        0,
+        16,
+        6,
+        9,
+        0
+      ],
+      [
+        1557806862,
+        1557806863,
+        1,
+        1,
+        42,
+        5,
+        5,
+        0
+      ],
+      [
+        1557806863,
+        1557806861,
+        0,
+        1,
+        44,
+        5,
+        5,
+        0
+      ],
+      [
+        1557806861,
+        1557806853,
+        2,
+        0,
+        45,
+        9,
+        6,
+        0
+      ],
+      [
+        1557806853,
+        1557806898,
+        2,
+        0,
+        41,
+        6,
+        9,
+        0
+      ],
+      [
+        1557806898,
+        1557806910,
+        2,
+        0,
+        40,
+        5,
+        5,
+        0
+      ],
+      [
+        1557806910,
+        1557806905,
+        2,
+        0,
+        5,
+        9,
+        6,
+        0
+      ],
+      [
+        1557806905,
+        1557806858,
+        2,
+        0,
+        6,
+        6,
+        9,
+        0
+      ],
+      [
+        1557806858,
+        1557806859,
+        1,
+        1,
+        47,
+        9,
+        6,
+        0
+      ],
+      [
+        1557806859,
+        1557806857,
+        0,
+        1,
+        16,
+        6,
+        9,
+        0
+      ],
+      [
+        1557806857,
+        1557806150,
+        2,
+        0,
+        17,
+        1,
+        4,
+        0
+      ],
+      [
+        1557806150,
+        1557806151,
+        1,
+        1,
+        49,
+        24,
+        18,
+        -3
+      ]
+    ]
+  },
+  "sources": {
+    "neutral": {
+      "whole": {
+        "11": {
+          "basis_dimension": 23100,
+          "certified_energy_1e4": [
+            15074,
+            15078
+          ],
+          "computed_connected_probability_millionths": 684,
+          "computed_fixed_pair_probability_millionths": 485838,
+          "uniform_placement_connected": "4/165",
+          "variational_ray_pair_probability_millionths": [
+            485838,
+            485839
+          ]
+        },
+        "12": {
+          "basis_dimension": 69300,
+          "certified_energy_1e4": [
+            14908,
+            14912
+          ],
+          "computed_connected_probability_millionths": 120,
+          "computed_fixed_pair_probability_millionths": 486190,
+          "uniform_placement_connected": "1/99",
+          "variational_ray_pair_probability_millionths": [
+            486189,
+            486190
+          ],
+          "trial_i64_sha256": "880307a1bc19dd2023303db8003bf44503fc7a3f9f6fa5d21c3f073344f3bc2a",
+          "joint_charge_colour": {
+            "protocol_sha256": "1345897872e70399da914ac1e143b32d0ae0b9388c04cefdd3c27b071be885aa",
+            "outcomes": [
+              "charge and three odd",
+              "charge only",
+              "three odd only",
+              "neither"
+            ],
+            "incident_probability_millionths": [
+              [
+                99610,
+                99611
+              ],
+              [
+                108539,
+                108540
+              ],
+              [
+                386578,
+                386579
+              ],
+              [
+                405271,
+                405272
+              ]
+            ],
+            "given_charge_three_odd_millionths": [
+              478552,
+              478553
+            ],
+            "simulated_shots": 1048576,
+            "simulated_counts": [
+              104740,
+              113477,
+              405596,
+              424763
+            ],
+            "seed": 12895287293172833816
+          }
+        }
+      },
+      "fragments": {
+        "10": {
+          "singlets": [
+            19672,
+            19680
+          ],
+          "octets": [
+            14984,
+            14992
+          ]
+        },
+        "11": {
+          "singlets": [
+            19652,
+            19660
+          ],
+          "octets": [
+            15128,
+            15136
+          ]
+        },
+        "12": {
+          "singlets": [
+            19732,
+            19740
+          ],
+          "octets": [
+            15196,
+            15204
+          ]
+        }
+      },
+      "comparisons": [
+        {
+          "core": 11,
+          "daughter": 10,
+          "threshold_minus_core_1e4": [
+            -94,
+            -82
+          ]
+        },
+        {
+          "core": 11,
+          "daughter": 11,
+          "threshold_minus_core_1e4": [
+            50,
+            62
+          ]
+        },
+        {
+          "core": 11,
+          "daughter": 12,
+          "threshold_minus_core_1e4": [
+            118,
+            130
+          ]
+        },
+        {
+          "core": 12,
+          "daughter": 10,
+          "threshold_minus_core_1e4": [
+            72,
+            84
+          ]
+        },
+        {
+          "core": 12,
+          "daughter": 11,
+          "threshold_minus_core_1e4": [
+            216,
+            228
+          ]
+        },
+        {
+          "core": 12,
+          "daughter": 12,
+          "threshold_minus_core_1e4": [
+            284,
+            296
+          ]
+        }
+      ]
+    },
+    "charged": {
+      "whole": {
+        "11": {
+          "basis_dimension": 11550,
+          "certified_energy_1e4": [
+            14437,
+            14441
+          ],
+          "computed_connected_probability_millionths": 8,
+          "computed_fixed_pair_probability_millionths": 487707,
+          "uniform_placement_connected": "1/66",
+          "variational_ray_pair_probability_millionths": [
+            487707,
+            487708
+          ]
+        },
+        "12": {
+          "basis_dimension": 27720,
+          "certified_energy_1e4": [
+            14385,
+            14389
+          ],
+          "computed_connected_probability_millionths": 1,
+          "computed_fixed_pair_probability_millionths": 484585,
+          "uniform_placement_connected": "1/132",
+          "variational_ray_pair_probability_millionths": [
+            484584,
+            484585
+          ],
+          "trial_i64_sha256": "5b0a7985caa80b302db7da04e5b99834f17fa676ea93c4f7a898857ffd7c776b",
+          "joint_charge_colour": {
+            "protocol_sha256": "1345897872e70399da914ac1e143b32d0ae0b9388c04cefdd3c27b071be885aa",
+            "outcomes": [
+              "charge and three odd",
+              "charge only",
+              "three odd only",
+              "neither"
+            ],
+            "incident_probability_millionths": [
+              [
+                295954,
+                295955
+              ],
+              [
+                324936,
+                324937
+              ],
+              [
+                188630,
+                188631
+              ],
+              [
+                190478,
+                190479
+              ]
+            ],
+            "given_charge_three_odd_millionths": [
+              476660,
+              476661
+            ],
+            "simulated_shots": 1048576,
+            "simulated_counts": [
+              310648,
+              340436,
+              197738,
+              199754
+            ],
+            "seed": 7348357363188284166
+          }
+        }
+      },
+      "fragments": {
+        "10": {
+          "singlets": [
+            22751,
+            22759
+          ],
+          "octets": [
+            14652,
+            14660
+          ]
+        },
+        "11": {
+          "singlets": [
+            22829,
+            22837
+          ],
+          "octets": [
+            14735,
+            14743
+          ]
+        },
+        "12": {
+          "singlets": [
+            22911,
+            22919
+          ],
+          "octets": [
+            14772,
+            14780
+          ]
+        }
+      },
+      "comparisons": [
+        {
+          "core": 11,
+          "daughter": 10,
+          "threshold_minus_core_1e4": [
+            211,
+            223
+          ]
+        },
+        {
+          "core": 11,
+          "daughter": 11,
+          "threshold_minus_core_1e4": [
+            294,
+            306
+          ]
+        },
+        {
+          "core": 11,
+          "daughter": 12,
+          "threshold_minus_core_1e4": [
+            331,
+            343
+          ]
+        },
+        {
+          "core": 12,
+          "daughter": 10,
+          "threshold_minus_core_1e4": [
+            263,
+            275
+          ]
+        },
+        {
+          "core": 12,
+          "daughter": 11,
+          "threshold_minus_core_1e4": [
+            346,
+            358
+          ]
+        },
+        {
+          "core": 12,
+          "daughter": 12,
+          "threshold_minus_core_1e4": [
+            383,
+            395
+          ]
+        }
+      ]
+    }
+  }
+}

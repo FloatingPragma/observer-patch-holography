@@ -1,0 +1,310 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "protocol_sha256": "fa745eb74534128073a84efa1646675ce4dd22f3322f32479ca7da25ddbbd751",
+  "electric_kernel_sha256": "de9c49ec42ac42407e5ae7b99769b1100e94c415451c8d6a29e5190f2e3c27e5",
+  "weak_unit_raw": 3,
+  "spheres": {
+    "level1": {
+      "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+      "owners": 80,
+      "shot": 0,
+      "seed": 2026120113,
+      "components": [
+        {
+          "first_owner": 0,
+          "owners": 80,
+          "colour": 32,
+          "lower_including_double": 26,
+          "required_q_over_e": "13/16"
+        }
+      ],
+      "absolute_residual_thirds": -46,
+      "booked_gates": 14,
+      "arms": {
+        "registered": {
+          "output_sha256": "800c8dcfd295d4d563499861cc39a1fa1d01b77475a44a7733d1ef97a9299b9a",
+          "strict_seams": 3,
+          "booked_step_histogram_raw": {
+            "-4": 3,
+            "-3": 1,
+            "-1": 1,
+            "0": 3,
+            "1": 3,
+            "3": 2,
+            "4": 1
+          },
+          "fractional_bookings": 8,
+          "changed_bookings": 0
+        },
+        "neutral_colour": {
+          "output_sha256": "9cb54a8e1d59bc38d4854d9c70d94bbc259a74d705b1f6f9e89e5216f93c7cd2",
+          "strict_seams": 3,
+          "booked_step_histogram_raw": {
+            "-3": 4,
+            "0": 7,
+            "3": 3
+          },
+          "fractional_bookings": 0,
+          "changed_bookings": 8
+        },
+        "whole_colour": {
+          "output_sha256": "b1666f18b9e3a615b57c7791381e53720a3ae49a8d1c4b008fc0490906322db4",
+          "strict_seams": 3,
+          "booked_step_histogram_raw": {
+            "-6": 3,
+            "-3": 2,
+            "0": 3,
+            "3": 5,
+            "6": 1
+          },
+          "fractional_bookings": 0,
+          "changed_bookings": 8
+        }
+      }
+    },
+    "level2": {
+      "manifest_sha256": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+      "owners": 320,
+      "shot": 0,
+      "seed": 2026120113,
+      "components": [
+        {
+          "first_owner": 0,
+          "owners": 317,
+          "colour": 124,
+          "lower_including_double": 102,
+          "required_q_over_e": "51/62"
+        },
+        {
+          "first_owner": 112,
+          "owners": 3,
+          "colour": 1,
+          "lower_including_double": 0,
+          "required_q_over_e": "0"
+        }
+      ],
+      "absolute_residual_thirds": -181,
+      "booked_gates": 55,
+      "arms": {
+        "registered": {
+          "output_sha256": "9280cfcdaaa5ab654f365e88a8881784b8e8275cfcd64974fa893d3a3b7e419c",
+          "strict_seams": 20,
+          "booked_step_histogram_raw": {
+            "-4": 9,
+            "-3": 9,
+            "-1": 4,
+            "0": 17,
+            "1": 10,
+            "3": 4,
+            "4": 2
+          },
+          "fractional_bookings": 25,
+          "changed_bookings": 0
+        },
+        "neutral_colour": {
+          "output_sha256": "6adc3e4aa8e8b8c52c7a6f7edbd3d89e3a6009c489b32b497c8a8066b3619d92",
+          "strict_seams": 20,
+          "booked_step_histogram_raw": {
+            "-3": 18,
+            "0": 31,
+            "3": 6
+          },
+          "fractional_bookings": 0,
+          "changed_bookings": 25
+        },
+        "whole_colour": {
+          "output_sha256": "d3431179e4d197d9545158f69af1c15930d73209de1d176e5ae536c50eb3a62d",
+          "strict_seams": 20,
+          "booked_step_histogram_raw": {
+            "-6": 9,
+            "-3": 13,
+            "0": 17,
+            "3": 14,
+            "6": 2
+          },
+          "fractional_bookings": 0,
+          "changed_bookings": 25
+        }
+      }
+    },
+    "level3": {
+      "manifest_sha256": "3d219cfc680b34b9ac5a66d3b6e870b5d0a23f1e7370322791dee0dac3801135",
+      "owners": 1280,
+      "shot": 0,
+      "seed": 2026120113,
+      "components": [
+        {
+          "first_owner": 0,
+          "owners": 1278,
+          "colour": 533,
+          "lower_including_double": 390,
+          "required_q_over_e": "30/41"
+        },
+        {
+          "first_owner": 161,
+          "owners": 1,
+          "colour": 1,
+          "lower_including_double": 0,
+          "required_q_over_e": "0"
+        },
+        {
+          "first_owner": 619,
+          "owners": 1,
+          "colour": 1,
+          "lower_including_double": 0,
+          "required_q_over_e": "0"
+        }
+      ],
+      "absolute_residual_thirds": -635,
+      "booked_gates": 223,
+      "arms": {
+        "registered": {
+          "output_sha256": "232b8adbd9b1aac8d497e4462799ffc944527d787fea9af06c4c81ad02ed8dcb",
+          "strict_seams": 61,
+          "booked_step_histogram_raw": {
+            "-4": 35,
+            "-3": 20,
+            "-1": 31,
+            "0": 70,
+            "1": 24,
+            "3": 20,
+            "4": 23
+          },
+          "fractional_bookings": 113,
+          "changed_bookings": 0
+        },
+        "neutral_colour": {
+          "output_sha256": "5e0bac0847d48988283f380684e737accd0b35080f77982c21f7b1f7c8eec9ad",
+          "strict_seams": 61,
+          "booked_step_histogram_raw": {
+            "-3": 55,
+            "0": 125,
+            "3": 43
+          },
+          "fractional_bookings": 0,
+          "changed_bookings": 113
+        },
+        "whole_colour": {
+          "output_sha256": "730903173c85dfeb0f361d3b2818b83f8658beffdaf443c9347f4433c2c8d0ca",
+          "strict_seams": 61,
+          "booked_step_histogram_raw": {
+            "-6": 35,
+            "-3": 51,
+            "0": 70,
+            "3": 44,
+            "6": 23
+          },
+          "fractional_bookings": 0,
+          "changed_bookings": 113
+        }
+      }
+    },
+    "level4": {
+      "manifest_sha256": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6",
+      "owners": 5120,
+      "shot": 0,
+      "seed": 2026120113,
+      "components": [
+        {
+          "first_owner": 0,
+          "owners": 5113,
+          "colour": 2182,
+          "lower_including_double": 1505,
+          "required_q_over_e": "1505/2182"
+        },
+        {
+          "first_owner": 619,
+          "owners": 1,
+          "colour": 1,
+          "lower_including_double": 0,
+          "required_q_over_e": "0"
+        },
+        {
+          "first_owner": 1737,
+          "owners": 1,
+          "colour": 1,
+          "lower_including_double": 0,
+          "required_q_over_e": "0"
+        },
+        {
+          "first_owner": 2212,
+          "owners": 1,
+          "colour": 1,
+          "lower_including_double": 0,
+          "required_q_over_e": "0"
+        },
+        {
+          "first_owner": 2793,
+          "owners": 1,
+          "colour": 1,
+          "lower_including_double": 0,
+          "required_q_over_e": "0"
+        },
+        {
+          "first_owner": 3356,
+          "owners": 1,
+          "colour": 0,
+          "lower_including_double": 1,
+          "required_q_over_e": "impossible"
+        },
+        {
+          "first_owner": 3414,
+          "owners": 1,
+          "colour": 0,
+          "lower_including_double": 1,
+          "required_q_over_e": "impossible"
+        },
+        {
+          "first_owner": 4497,
+          "owners": 1,
+          "colour": 0,
+          "lower_including_double": 1,
+          "required_q_over_e": "impossible"
+        }
+      ],
+      "absolute_residual_thirds": -2338,
+      "booked_gates": 905,
+      "arms": {
+        "registered": {
+          "output_sha256": "2d55906f1594dd4fc08ac02e08fb1a8194c0259b51f8a9398fc57689a4868e07",
+          "strict_seams": 218,
+          "booked_step_histogram_raw": {
+            "-4": 147,
+            "-3": 72,
+            "-1": 128,
+            "0": 329,
+            "1": 87,
+            "3": 69,
+            "4": 73
+          },
+          "fractional_bookings": 435,
+          "changed_bookings": 0
+        },
+        "neutral_colour": {
+          "output_sha256": "e866564a9e5d936627e3a2971f3b70947e4afa6ce0ddca7171f3eda379593170",
+          "strict_seams": 218,
+          "booked_step_histogram_raw": {
+            "-3": 219,
+            "0": 544,
+            "3": 142
+          },
+          "fractional_bookings": 0,
+          "changed_bookings": 435
+        },
+        "whole_colour": {
+          "output_sha256": "9811c24da4883cc2d2117d543cfcc0bd927fa0f5bb2c5a1a7d95b94e6a5d7f7d",
+          "strict_seams": 218,
+          "booked_step_histogram_raw": {
+            "-6": 147,
+            "-3": 200,
+            "0": 329,
+            "3": 156,
+            "6": 73
+          },
+          "fractional_bookings": 0,
+          "changed_bookings": 435
+        }
+      }
+    }
+  }
+}

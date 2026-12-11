@@ -1807,7 +1807,8 @@
                 "model/candidate_laws/reciprocal_seam/openwave/row_12/resolved_charge_apertures/README.md",
                 "model/candidate_laws/reciprocal_seam/openwave/row_12/vacant_receiver/README.md",
                 "model/candidate_laws/reciprocal_seam/openwave/row_12/vacant_receiver/readings.json",
-                "model/candidate_laws/reciprocal_seam/openwave/row_12/rim_singlet/readings.json"
+                "model/candidate_laws/reciprocal_seam/openwave/row_12/rim_singlet/readings.json",
+                "model/candidate_laws/reciprocal_seam/openwave/row_12/closed_components/README.md"
               ],
               "demonstrated_measurement": {
                 "label": "Closed-loop electric character of a prepared colour stock at one third of the weak reference",
@@ -1824,6 +1825,12 @@
                   "label": "Vacant-receiver charge calibration and 531 held exchanges",
                   "finding": "A weak-calibrated vacant receiver read +e/3 on 37 of 67 archived arrivals. All 531 held exchange steps matched the seven predicted signed differences, including 126 of magnitude 4e/3. The native port response sets the fraction. The charge reading is the OW-12 target under issue 783. Expected mark 🚧.",
                   "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/vacant_receiver/README.md"
+                },
+                {
+                  "law": "Reciprocal Seam",
+                  "label": "Charge conservation on four closed spheres",
+                  "finding": "Across four complete spheres, 581 of 1,197 booked transfers were fractional. Coupling colour to zero or one whole weak unit removed all 581 fractions while preserving the primary electrodes, enrollment and inverse checks. All 147 native operation inputs leave the colour coefficient free under additive conservation.",
+                  "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/closed_components/README.md"
                 }
               ]
             },
@@ -1946,7 +1953,8 @@
                 "model/candidate_laws/reciprocal_seam/openwave/row_14/companion_spectroscopy/README.md",
                 "model/candidate_laws/reciprocal_seam/openwave/row_13/joint_constituents/README.md",
                 "model/candidate_laws/reciprocal_seam/openwave/row_13/joint_constituents/readings.json",
-                "model/candidate_laws/reciprocal_seam/openwave/row_13/joint_constituents/breakup.json"
+                "model/candidate_laws/reciprocal_seam/openwave/row_13/joint_constituents/breakup.json",
+                "model/candidate_laws/reciprocal_seam/openwave/row_13/fragment_threshold/README.md"
               ],
               "additional_comparisons": [
                 {
@@ -1954,6 +1962,12 @@
                   "label": "Three simultaneous constituent tags and neutral breakup work",
                   "finding": "On the two eight-owner candidate lines a single charge-and-colour flag accepted 2,477 neutral and 855 charged copies of 1,048,576 each. On the grouped neutral source a cut through its middle pair admits two neutral colour singlets at zero added mean electric and exchange work. A squared-load-contrast term contributes twice its coefficient. The three-quark identification and native binding on a common preparation are open. Expected mark ⚠️.",
                   "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/joint_constituents/README.md"
+                },
+                {
+                  "law": "Reciprocal Seam",
+                  "label": "Three constituent tags and finite free-fragment thresholds",
+                  "finding": "On twelve enrolled sites, the neutral and charged minimal cores beat every zero-flux breakup on matched guides by at least 0.0284 and 0.0383 exchange units. Their three charge and colour tags coincided in 104,740 and 310,648 of 1,048,576 simulated trials per core. Conditional colour rates of 47.86% and 47.67% exceed the one-third ceiling for mixtures of two colour singlets. The comparison uses commissioned coherent exchange exposures. Free material dynamics and light-flavour identity remain open.",
+                  "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/fragment_threshold/README.md"
                 }
               ]
             },
