@@ -1,0 +1,231 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "inputs": {
+    "row_02/electron_weighing/native.json": "e7e138811385dd91e69127a1445d51694f5d4429a7cd6f0890d2605137b337c0",
+    "row_02/electron_weighing/threshold.json": "4e6a8a1f169390b7b4ea4868072582913e423e76c8649b288d5517b6d81d2bf7",
+    "experiments/modular_shell_response/result.json": "15b2b64c45327e2e7caf82b7c312ad02229dd94aa039cb8a5bffe8b761f487ae",
+    "row_26/rim_capacity/receipt.json": "beb6c37592b5415bc0687dc60079a8c80e4dd9734bb059f1d7fe7e261754c628"
+  },
+  "electron": {
+    "birth": [
+      1557806150,
+      1557806151
+    ],
+    "native_branches": {
+      "repair": 55,
+      "exchange": 49,
+      "withhold": 49
+    },
+    "rank": 2,
+    "extra_independent_channels_for_this_balance": 1,
+    "pair_interaction_from_work": "0",
+    "anchored_assignments": [
+      {
+        "assignment": [
+          3,
+          1,
+          1,
+          0,
+          0
+        ],
+        "keV_per_work_gap": "511",
+        "one_candidate_keV": "511",
+        "separated_candidates_keV": "1022",
+        "held_apparatus_gap_keV": "511"
+      },
+      {
+        "assignment": [
+          5,
+          2,
+          2,
+          0,
+          0
+        ],
+        "keV_per_work_gap": "511/2",
+        "one_candidate_keV": "511",
+        "separated_candidates_keV": "1022",
+        "held_apparatus_gap_keV": "511/2"
+      }
+    ]
+  },
+  "proper_rim": {
+    "guard_owners": [
+      1597173357,
+      1597173370
+    ],
+    "source_change_over_132": [
+      [
+        -1,
+        1,
+        0
+      ],
+      [
+        1,
+        -2,
+        1
+      ],
+      [
+        0,
+        1,
+        -1
+      ]
+    ],
+    "modular_derivative_in_log_two": "1/66",
+    "maximum_binary_probability_contrast": "1/33",
+    "optimal_joint_clicks": {
+      "negative": "13/66",
+      "reference": "5/22",
+      "positive": "17/66"
+    },
+    "minimum_reader_span_in_eta_times_area_over_log_two": "1/2",
+    "sufficient_combined_cold_error_in_log_two_strictly_below": "1/264",
+    "joined_exchange_units": "17/66",
+    "enclosed_work_store_contrast": "0"
+  },
+  "paired_guard_preparation": {
+    "owners": [
+      1597173349,
+      1597173351,
+      1597173354,
+      1597173357,
+      1597173365,
+      1597173370
+    ],
+    "all_openings": 117649,
+    "both_formed": 132,
+    "order": "signed arms have four equally weighted sharp openings each",
+    "off_diagonal": [
+      [
+        0,
+        6,
+        0,
+        0,
+        6,
+        4
+      ],
+      [
+        0,
+        6,
+        0,
+        4,
+        6,
+        0
+      ],
+      [
+        6,
+        0,
+        6,
+        5,
+        0,
+        6
+      ],
+      [
+        6,
+        0,
+        6,
+        6,
+        0,
+        5
+      ]
+    ],
+    "diagonal": [
+      [
+        0,
+        6,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        4,
+        6,
+        4
+      ],
+      [
+        6,
+        0,
+        6,
+        5,
+        0,
+        5
+      ],
+      [
+        6,
+        0,
+        6,
+        6,
+        0,
+        6
+      ]
+    ],
+    "electric_history_classes_per_arm": 32,
+    "joint_odd_probabilities": [
+      "1",
+      "0"
+    ],
+    "arm_contrast_over_source_derivative": "33",
+    "required_eta_times_rim_difference_in_log_two_at_zero_error": "-1/2",
+    "joined_exchange_contrast_between_arms": "17/2",
+    "retained_record_audit": {
+      "exponential": "exp(132 times the entropy derivative in nats)",
+      "all_coarse_observer_subsets": 64,
+      "subset_ratio_counts": {
+        "1": 60,
+        "4": 4
+      },
+      "maximal_positive_load_menus": [
+        [
+          1597173354,
+          1597173357,
+          1597173365,
+          1597173370
+        ]
+      ],
+      "both_guard_loads": "4",
+      "both_guard_loads_and_birth_signs": "1",
+      "all_six_loads": "1",
+      "full_sharp_opening": "1",
+      "supplied_chart_apertures": 225,
+      "positive_source_marginal_in_chart_apertures": 0,
+      "positive_apertures_with_no_extra_station": 0,
+      "smallest_radius_after_minimizing_extra_stations": null
+    }
+  },
+  "radial_transfer": {
+    "centre": 1597173357,
+    "radii_in_hops": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "measured_drop_ratios": [
+      "36/29",
+      "19555496311/13808627614"
+    ],
+    "inverse_square_drop_ratio": "1/2"
+  },
+  "galactic_shape": {
+    "galaxies": 37,
+    "compatible": 22,
+    "outside": 15,
+    "largest_squared_factor_needed": "139655491228302922067756409/41303988130113874020074995",
+    "largest_gap_galaxy": "UGC00731",
+    "required_ratio_interval": [
+      "78706124479/44322114645",
+      "100765097119/37382651445"
+    ],
+    "profile_ratio_squared": "35331357131434569/1438183286324875",
+    "baryon_convention": "gas plus 0.5 stellar disk and 0.7 bulge, signed squared speeds",
+    "uncertainty": "quoted speed errors only, fixed catalogue distance, inclination and baryons",
+    "table2_sha256": "7d027e515441c6b4ebbf6aadee0327e6ad81156c4e8b151af2f6d62cb44c3962"
+  }
+}

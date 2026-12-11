@@ -29,6 +29,8 @@ An isolated internal exchange from the forming mouth to an adjacent interior por
 
 From RER, pass the collider data directory and the Level 202 material directory with the five authenticated arrays:
 
+The 11 December replay used the electric release at radius 3,000. The native material byte hash in the receipt now matches those authenticated rows. All formation counts, gateway projectors and terminal readings agree with the [historical receipt](https://github.com/FloatingPragma/observer-patch-holography/blob/4c4c32036e6e25b85fb481e4239fa9c6c02055d7/model/candidate_laws/reciprocal_seam/openwave/row_02/compact_selection/result.json). The compact detector and layout tables come from [Collider revision 6522773](https://github.com/muellerberndt/large-defect-collider/tree/65227738cf94125d9d795f996941efe260d80925/docs/LSS/data).
+
 ```sh
 python -B -m model.candidate_laws.reciprocal_seam.openwave.row_02.compact_selection.measure \
   --data /path/to/large-defect-collider/docs/LSS/data \
