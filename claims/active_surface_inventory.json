@@ -1,7 +1,7 @@
 {
   "schema": "oph.active_surface_inventory.v1",
   "generator": "tools/check_axiom_consistency.py --inventory",
-  "surface_count": 4999,
+  "surface_count": 5008,
   "entry_surfaces": [
     "README.md",
     "README_FR.md",
@@ -16541,6 +16541,11 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_11/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_12/FULL_CREDIT_AUDIT.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -18887,6 +18892,46 @@
     },
     {
       "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/WEAK_PARTNERS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/composite_doublets/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/material_return/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/phase_test/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/three_measurements/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/three_measurements/clock/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/three_measurements/recoil/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/three_measurements/threshold/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },

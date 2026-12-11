@@ -1,5 +1,7 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+The negative weak response at receiver 1431127787 and eight six-site cuts around centre 1557806144 are charged-lepton leads. The cuts share the same weak sites. Two supplied internal preparations survive delivery with different neutral-arrival probabilities, while independent copies give positive exchange on the tested tree. [Which records identify charged leptons?](particles/standard_model/charged_lepton_comparison/composite_doublets/README.md)
+
 The LDC catalogues identify strict native formations under the electric law, with separate indices for the three measured Level 202 radii. This page retains the comparison history of explicitly named earlier preparations. A current catalogue entry can be traced to its own formation, signed electric copies and booked receiver. The run-scoped formation, enclosing seams and receiver identify its measured preparation. [Current catalogue](https://ldc.floatingpragma.ai/catalogue.html) · [Smaller-cut survey](openwave/flux_settling_20261203/small_slice_leptons/README.md) · [Radius-7,904 census](runs/level202-r7904/catalogue-census.json)
 
 This catalogue uses the named preparations in the dated experiments. A joint electric birth meter measures the three-axis phase in the current law. The ordinary material-only reader retains the idle Z correlation and traces over the electric field. The archived transverse and Bell counts require their original pre-electric reader. [Current detector and evidence scope](coupled/ELECTRIC_READERS.md)

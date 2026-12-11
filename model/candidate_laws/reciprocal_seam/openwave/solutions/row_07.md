@@ -1,5 +1,7 @@
 # Row 07 · Spin statistics
 
+The phase-sensitive tree exchange interchanged two whole six-stock packets in all 324 sharp joint words. Two independent copies of either weak doublet gave +1 and an explicitly antisymmetric two-preparation control gave −1. [Observer tests and identification theorem](../../particles/standard_model/charged_lepton_comparison/composite_doublets/README.md) · [Formation, recoil and clock](../../particles/standard_model/charged_lepton_comparison/three_measurements/README.md)
+
 Two separately identified negative stocks reached a nominated pair of receivers in 994,829 of 4,194,304 simulated trials. Two alternative exchange laws with a minus sign predicted zero at every exposure on this filled junction. [What carries the minus sign when two charges exchange?](../row_07/filled_junction/README.md)
 
 **Well-posed on observer records.** Official requirement ([OW-07](../../../../evaluation/openwave_criteria.json)):

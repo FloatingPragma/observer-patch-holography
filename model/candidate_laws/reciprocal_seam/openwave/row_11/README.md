@@ -1,0 +1,7 @@
+# Identifying charged-lepton families from observer records
+
+**OpenWave 11 is Open on Reciprocal Seam.** The published target is precisely three charged-lepton minima with independently predicted relative masses. At the fixed Level 202 aperture, the single negative daughter and two internal composite channels give three distinguishable preparations. A booked exchange mixes the composite channels. Their binding, physical spin and family-specific rest energies remain open.
+
+The eight catalogue matches share one central observer. The archive contributes settled charge and occupancy. A separate colour measurement, weak-pair comparison and two-copy exchange predict distinct outcomes on fresh balanced copies. Two-step weak decay could identify a family ordering without mass inputs. The finite uniqueness proof requires a closed sector of at most three eligible carrier classes. The catalogue supplies no such decay chain. [Catalogue and experiments](../../particles/standard_model/charged_lepton_comparison/composite_doublets/README.md) · [Checked identification theorem](../../particles/standard_model/charged_lepton_comparison/composite_doublets/Identification.lean)
+
+Three chamber lines track the receiving bond under transport. A two-input interference fit reproduces the ratios. Independent work and recoil also disagree on a common rest scale. [Formation, recoil and field-clock controls](../../particles/standard_model/charged_lepton_comparison/three_measurements/README.md) · [Full criterion and theorem chain](../solutions/row_11.md)

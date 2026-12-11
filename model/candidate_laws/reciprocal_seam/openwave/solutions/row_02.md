@@ -1,5 +1,7 @@
 # Row 02 · Electron rest energy
 
+The three charged-pair formation lines followed the receiving bond when the same filtered pair moved. The work and recoil readings on three other preparations failed a common rest-scale test. [Observer tests and identification theorem](../../particles/standard_model/charged_lepton_comparison/composite_doublets/README.md) · [Formation, recoil and clock](../../particles/standard_model/charged_lepton_comparison/three_measurements/README.md)
+
 On two globally compensated references for each of three Level 4 leaf pairs, a single charged-bridge calibration predicts the joint phases at two withheld dwells. Moving the same negative stock off the leaf removes that bridge energy. Two charges behind one common cut give four times the single-charge field energy. The test identifies electric dressing and leaves the localized candidate's rest energy open. [Same-source measurements and controls](../experiments/shared_source_closure/LOCAL_READERS.md)
 
 **11 December · Open.** OpenWave accepts one 511 keV anchor and an independently tested second use on a localized excitation held by the dynamics. The six-receiver flight fixes kinetic inertia. The birth-work balances allow the same independent gap to have energies of 511 or 255.5 keV after anchoring. Weighing two separated copies of the same native excitation would test additivity. [Source, alternative assignments and compact-pair control](../experiments/shared_source_closure/README.md)

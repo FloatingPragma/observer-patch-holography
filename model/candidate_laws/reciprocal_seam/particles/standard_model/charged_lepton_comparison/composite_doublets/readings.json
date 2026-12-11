@@ -1,0 +1,275 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "wasm_sha256": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916",
+  "electric_reader_sha256": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+  "wiring_sha256": "9ad23f0c879985a8aa91f055557dd4c89b409ddb6d7d7e64e92da3f6095367d0",
+  "source": {
+    "owners": [
+      1557806150,
+      1557806151
+    ],
+    "slots": [
+      1,
+      1
+    ],
+    "rank": 49,
+    "receipts": [
+      24,
+      18
+    ],
+    "outward": -3
+  },
+  "observed_chart": {
+    "owners": 32,
+    "reciprocally_enrolled_seams": 36
+  },
+  "archived_cuts_before_new_preparations": [
+    {
+      "owners": [
+        1557806150,
+        1557806151,
+        1557806148,
+        1557806145,
+        1557806850,
+        1557806862
+      ],
+      "settled_load_and_shot_zero_charge_thirds": [
+        [
+          1,
+          -3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          -3
+        ],
+        [
+          1,
+          -3
+        ]
+      ],
+      "matches_sharp_inventory": false
+    },
+    {
+      "owners": [
+        1557806856,
+        1557806904,
+        1557806884,
+        1557806857,
+        1557806859,
+        1557806858
+      ],
+      "settled_load_and_shot_zero_charge_thirds": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          -3
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "matches_sharp_inventory": false
+    }
+  ],
+  "weak_delivery_path": [
+    1557806150,
+    1557806151,
+    1557806148,
+    1557806856,
+    1557806904,
+    1557806884
+  ],
+  "colour_delivery_path": [
+    1557806145,
+    1557806850,
+    1557806862,
+    1557806857,
+    1557806859,
+    1557806858
+  ],
+  "held_reference_owners": [
+    1557806887,
+    1557806886,
+    1557806169
+  ],
+  "preparation": "Three alternating colours and three weak stocks on six distinct sites. Sharp terms use one neutral and two lower weak stocks. Both paths and all sources are booked on fresh balanced copies.",
+  "transported_joint_basis_columns": 18,
+  "whole_stock_swaps_per_delivery": 18,
+  "cut_charge_thirds": {
+    "before_delivery": [
+      -3,
+      0
+    ],
+    "after_delivery": [
+      0,
+      -3
+    ]
+  },
+  "empty_receivers_if_withheld": 6,
+  "all_primary_contacts_quiet_per_joint_column": 36,
+  "preparations": {
+    "native_pair_12": {
+      "amplitudes_before_normalization": [
+        1,
+        -1,
+        0
+      ],
+      "probabilities_receiver_1_2_3_finds_one_neutral": [
+        "1/2",
+        "1/2",
+        "0"
+      ],
+      "pair_12_odd_exchange_probability": "1",
+      "pair_23_odd_exchange_probability": "1/4",
+      "pair_12_odd_if_neutral_location_was_copied": "1/2"
+    },
+    "native_pair_23": {
+      "amplitudes_before_normalization": [
+        0,
+        1,
+        -1
+      ],
+      "probabilities_receiver_1_2_3_finds_one_neutral": [
+        "0",
+        "1/2",
+        "1/2"
+      ],
+      "pair_12_odd_exchange_probability": "1/4",
+      "pair_23_odd_exchange_probability": "1",
+      "pair_12_odd_if_neutral_location_was_copied": "1/4"
+    },
+    "orthogonal_pair_even_doublet": {
+      "amplitudes_before_normalization": [
+        1,
+        1,
+        -2
+      ],
+      "probabilities_receiver_1_2_3_finds_one_neutral": [
+        "1/6",
+        "1/6",
+        "2/3"
+      ],
+      "pair_12_odd_exchange_probability": "0",
+      "pair_23_odd_exchange_probability": "3/4",
+      "pair_12_odd_if_neutral_location_was_copied": "1/6"
+    },
+    "symmetric_quartet_control": {
+      "amplitudes_before_normalization": [
+        1,
+        1,
+        1
+      ],
+      "probabilities_receiver_1_2_3_finds_one_neutral": [
+        "1/3",
+        "1/3",
+        "1/3"
+      ],
+      "pair_12_odd_exchange_probability": "0",
+      "pair_23_odd_exchange_probability": "0",
+      "pair_12_odd_if_neutral_location_was_copied": "1/3"
+    }
+  },
+  "pair_23_birth_then_even_outcome_on_12": "3/4",
+  "exchange_of_weak_receivers_2_and_3": {
+    "neutral_site_permutation_zero_based": [
+      0,
+      2,
+      1
+    ],
+    "original_pair_echo": "1/4",
+    "other_orthogonal_doublet_weight": "3/4"
+  },
+  "whole_two_copy_exchange": {
+    "independent_joint_columns": 324,
+    "swaps": 30,
+    "extra_held_reference_owners": [
+      1557804352,
+      1557804672,
+      1557804864
+    ],
+    "independent_pair_odd_copies": {
+      "exchange_overlap": "1",
+      "dark_port_probability": "0"
+    },
+    "independent_pair_even_copies": {
+      "exchange_overlap": "1",
+      "dark_port_probability": "0"
+    },
+    "antisymmetric_two_preparation_control": {
+      "exchange_overlap": "-1",
+      "dark_port_probability": "1"
+    }
+  },
+  "held_electric_comparison": {
+    "oriented_loop": [
+      1557806148,
+      1557806856,
+      1557806904,
+      1557806884,
+      1557806168,
+      1557806192
+    ],
+    "applied_loop_thirds": [
+      0,
+      3,
+      -3
+    ],
+    "thirty_six_times_work_rows_by_neutral_site": [
+      [
+        104,
+        254,
+        62
+      ],
+      [
+        83,
+        215,
+        59
+      ],
+      [
+        80,
+        194,
+        74
+      ]
+    ],
+    "signed_energy_gap_neutral_at_1_minus_at_2": [
+      "7/12",
+      "13/12",
+      "1/12"
+    ],
+    "phase_per_c4_booking_at_h_one_third": [
+      "7/36",
+      "13/36",
+      "1/36"
+    ]
+  }
+}
