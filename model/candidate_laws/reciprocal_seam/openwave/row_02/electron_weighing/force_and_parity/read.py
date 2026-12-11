@@ -8,26 +8,33 @@ from pathlib import Path
 def hand_angle(hand, shots, radius):
     """Unwrap by doubling. Only a single primitive control angle in (-π,π) is assumed."""
     previous = None
+    quadrature_error = 2*sqrt(2)*radius
+    if quadrature_error >= 1:
+        raise ValueError("Too few clock shots to resolve a phase.")
+    err = asin(quadrature_error)
     for i, reading in enumerate(hand):
         if reading["bookings"] != 2**i:
             raise ValueError("Missing clock calibration booking.")
         values = [reading[k] for k in ("cosine", "sine")]
-        if any(not isinstance(n, int) or not 0 <= n <= shots for n in values):
+        if any(type(n) is not int or not 0 <= n <= shots for n in values):
             raise ValueError("Invalid clock count.")
         x, y = [2*n/shots-1 for n in values]
-        if abs(hypot(x, y)-1) > 2*sqrt(2)*radius:
+        if abs(hypot(x, y)-1) > quadrature_error:
             raise ValueError("The quadratures do not resolve a unit-visibility clock hand.")
         center = atan2(y, x)
-        err = asin(2*sqrt(2)*radius)
         if previous is None:
             if abs(center) + err >= pi:
                 raise ValueError("First hand interval reaches the primitive phase cut.")
+            previous = (center-err, center+err)
         else:
             prediction = previous[0]+previous[1]
+            if previous[1]-previous[0]+err >= pi:
+                raise ValueError("Clock resolution cannot distinguish adjacent phase turns.")
             center += 2*pi*round((prediction-center)/(2*pi))
-            if abs(center-prediction) > previous[1]-previous[0]+err:
-                raise ValueError("Inconsistent phase advance on doubled exposure.")
-        previous = (center-err, center+err)
+            # Keep only phases reachable from *all* earlier clock readings.
+            previous = (max(2*previous[0], center-err), min(2*previous[1], center+err))
+            if previous[0] > previous[1]:
+                raise ValueError("No common clock rate fits every doubled exposure.")
     if previous is None or previous[0] <= 0:
         raise ValueError("Unresolved positive calibration.")
     return [v/(2*hand[-1]["bookings"]) for v in previous]
@@ -38,7 +45,7 @@ def read(record):
     panels = record["panels"]
     settings = {"ordinary", "larger_force", "half_exchange", "upper", "scrambled"}
     expected = {(name, b) for name in settings for b in (384, 640)}
-    if (shots <= 0 or len(panels) != len(expected)
+    if (type(shots) is not int or shots <= 0 or len(panels) != len(expected)
             or {(p["name"], p["bookings"]) for p in panels} != expected
             or set(record["hands"]) != {"neutral", "field", "strong_field"}
             or any(len(hand) != 9 for hand in record["hands"].values())):
@@ -56,7 +63,7 @@ def read(record):
         work = [(r["flux"][1]**2 - r["flux"][0]**2)/18 for r in (positive, negative)]
         if work[0] <= 0 or work[0] != -work[1]:
             raise ValueError("The facing flux meters must resolve opposite work increments.")
-        if any(not isinstance(r[k], int) or not 0 <= r[k] <= shots
+        if any(type(r[k]) is not int or not 0 <= r[k] <= shots
                for r in (positive, negative) for k in ("arrivals", "odd")):
             raise ValueError("Invalid detector count.")
         displacement = (negative["arrivals"] - positive["arrivals"]) / shots

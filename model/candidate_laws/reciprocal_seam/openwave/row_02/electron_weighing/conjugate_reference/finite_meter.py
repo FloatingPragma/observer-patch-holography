@@ -117,6 +117,7 @@ def decode(tape):
     if type(issued) is not int or issued < 1:
         raise ValueError("Invalid issued count")
     meters = {}
+    bridge_readings = {}
     for bank in tape["banks"]:
         length, transfer = bank["length"], bank["transfer"]
         if (type(length) is not int or length not in (2,8)
@@ -156,6 +157,8 @@ def decode(tape):
                 if is_bridge:
                     possible = {-6,0,6}
                     maximum = 6
+                    # Preserve the direction that disappears in the work score F²/36.
+                    bridge_readings[length,transfer] = sorted(x//2 for x, count in bins if count > 0)
                 else:
                     n_lower = length//2 + transfer * (1 if side == 1 else -1)
                     possible = {3*j - 6*k for k in range(max(0,n_lower-length+j), min(j,n_lower)+1)}
@@ -176,7 +179,9 @@ def decode(tape):
     rows = []
     for length in (2,8):
         for transfer in (1,-1):
-            row = {"length":length,"transfer":transfer}
+            row = {"length": length, "transfer": transfer,
+                   "balanced_bridge_thirds_seen": bridge_readings[length,0],
+                   "transferred_bridge_thirds_seen": bridge_readings[length,transfer]}
             for name, pieces in [("interior",["inside"]), ("middle",["bridge"]), ("total",["inside","bridge"])]:
                 mean = sum(meters[length,transfer][k][0] - meters[length,0][k][0] for k in pieces)
                 variance_bound = sum(meters[length,arm][k][1] for arm in (0,transfer) for k in pieces)

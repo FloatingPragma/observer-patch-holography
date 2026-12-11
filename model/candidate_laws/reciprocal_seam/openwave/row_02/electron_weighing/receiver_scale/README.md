@@ -23,7 +23,7 @@ On distinct coherent copies apply phase plates \(U_{\pm q}=\exp(\pm iqP)\) immed
 \frac{v_+-v_-}{2}=\frac{a E_*}{\hbar_*}\Delta b\sin q.
 \]
 
-The scale assigns impulse \(\hbar_* q/a\) to the plate setting. Dividing this by the odd velocity response as \(q\to0\) gives \(\hbar_*^2/(a^2 E_* \Delta b)\) when \(\Delta b\ne0\). Both quarter-turn comparisons have finite predicted signal. Using one common oriented coordinate reverses both the impulse and the velocity at the second end, preserving the opposite signs of their ratios. An independent mechanical momentum transfer to the plate would require a recoil reading. Adding any scalar to \(H\) preserves every displayed reading. The contact gives the signed inertia of the preparation. An electron rest energy requires a reading sensitive to that scalar, or an independent physical identification of a positive rest mass from dynamics. [Independent matrix checks](test_response.py)
+The scale assigns impulse \(\hbar_* q/a\) to the plate setting. Dividing this by the odd velocity response as \(q\to0\) gives \(\hbar_*^2/(a^2 E_* \Delta b)\) when \(\Delta b\ne0\). Both quarter-turn comparisons have finite predicted signal. Using one common oriented coordinate reverses both the impulse and the velocity at the second end, preserving the opposite signs of their ratios. An independent mechanical momentum transfer to the plate would require a recoil reading. Adding any scalar to \(H\) preserves every displayed reading. The contact gives the signed inertia of the preparation. An electron rest energy requires a reading sensitive to that scalar, or an independent physical identification of a positive rest mass from dynamics. [Independent matrix checks](test_signed_contact_impulse.py)
 
 ## Counter tapes and controls
 

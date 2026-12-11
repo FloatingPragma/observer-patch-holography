@@ -114,13 +114,18 @@ function explore(state, owners) {
   const rows = new Map();
   function visit() {
     const mask = owners.reduce((n,x,i) => n + (state.stocks.get(BigInt(x))===5 ? 2**i : 0),0);
-    if (rows.has(mask)) return;
     const flux = owners.slice(1).map((y,i) => {
       const x = owners[i];
       const f = twice(state.field.read(x,y));
       assert.equal(f+twice(state.field.read(y,x)),0);
       return f;
     });
+    // A second path to the same placement must reproduce the whole dressing.
+    // The projected chamber would omit a state if the seam counters differed.
+    if (rows.has(mask)) {
+      assert.deepEqual(flux, rows.get(mask)[1]);
+      return;
+    }
     const moves = [];
     rows.set(mask,[mask,flux,moves]);
     for (let j=0;j<owners.length-1;j++) {

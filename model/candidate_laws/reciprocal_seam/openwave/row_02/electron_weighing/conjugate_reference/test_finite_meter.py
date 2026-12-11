@@ -42,6 +42,19 @@ def test_blinded_decode_and_fault_controls():
         else:
             assert 0 < r["interior"][0] < .05530575 < r["interior"][1]
         assert r["middle"][0] <= .25 <= r["middle"][1]
+        assert r["balanced_bridge_thirds_seen"] == [0]
+        assert r["transferred_bridge_thirds_seen"] == [3*r["transfer"]]
+
+    reversed_pointers = deepcopy(tape)
+    for bank in reversed_pointers["banks"]:
+        for side, _, _, _, _, bins in bank["settings"]:
+            if side == 2:
+                for bin_ in bins:
+                    bin_[0] *= -1
+    for row, original in zip(finite_meter.decode(reversed_pointers), result, strict=True):
+        assert row["transferred_bridge_thirds_seen"] == [-3*original["transfer"]]
+        assert row["middle"] == original["middle"]
+        assert row["total"] == original["total"]
 
     damaged = deepcopy(tape)
     probes = damaged["banks"][4]["settings"]

@@ -4,8 +4,8 @@ import argparse
 from hashlib import sha256
 import json
 from pathlib import Path
+from runpy import run_path
 import subprocess
-import sys
 
 import numpy as np
 
@@ -19,9 +19,8 @@ HERE = Path(__file__).resolve().parent
 def acquire(collider, archive):
     if not __debug__:
         raise RuntimeError("The archived source verifier requires Python assertions.")
-    sys.path.insert(0, str(collider / "science/sphere_light"))
-    from chart import build
-
+    chart_path = collider / "science/sphere_light/chart.py"
+    build = run_path(str(chart_path))["build"]
     wiring, event = work.source(archive)
     chart = build(wiring)
     edges = np.column_stack((chart.seam_a, chart.seam_b)).astype(int)
@@ -46,8 +45,7 @@ def acquire(collider, archive):
     record = json.loads(replay.stdout)
     record.update(release=event["release"], run="level1", birth=event["birth"],
                   manifest_sha256=event["manifest_sha256"], journal_sha256=event["archive_sha256"])
-    record["chart_sha256"] = sha256((collider / "science/sphere_light/chart.py")
-                                     .read_text(encoding="utf-8").encode()).hexdigest()
+    record["chart_sha256"] = sha256(chart_path.read_text(encoding="utf-8").encode()).hexdigest()
     return record
 
 

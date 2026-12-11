@@ -1,13 +1,13 @@
 import copy
 import json
-from math import cos, log, sin, sqrt
+from math import asin, cos, log, sin, sqrt
 from pathlib import Path
 
 import numpy as np
 import pytest
 from scipy.linalg import expm
 
-from model.candidate_laws.reciprocal_seam.openwave.row_02.electron_weighing.force_and_parity.read import read
+from model.candidate_laws.reciprocal_seam.openwave.row_02.electron_weighing.force_and_parity.read import hand_angle, read
 
 
 def record():
@@ -63,6 +63,29 @@ def test_detector_and_booking_controls():
             read(damaged)
 
 
+def test_clock_requires_one_rate_across_the_whole_doubling_sequence():
+    n = 2**19
+    radius = sqrt(log(2*94/.01)/(2*n)) + 2**-32
+    err = asin(2*sqrt(2)*radius)
+
+    def clock(drift):
+        readings = []
+        phase = .1
+        for i in range(9):
+            readings.append({"bookings": 2**i, "cosine": round(n*(1+cos(phase))/2),
+                             "sine": round(n*(1+sin(phase))/2)})
+            phase = 2*phase + drift
+        return readings
+
+    # This consistent hand wraps several times; the half-angle per pulse is .05.
+    lo, hi = hand_angle(clock(0), n, radius)
+    assert lo < .05 < hi
+    # Each new interval overlaps the double of the immediately previous one
+    # (2.6 errors < 3 errors), but their joint intersection is empty.
+    with pytest.raises(ValueError, match="No common clock rate"):
+        hand_angle(clock(2.6*err), n, radius)
+
+
 def test_rest_energy_offset_and_exact_digital_alias():
     # Both counterexamples hold for arbitrary coherent detector inputs, even
     # before the output is reduced to the measured two binary marginals.
@@ -82,3 +105,26 @@ def test_rest_energy_offset_and_exact_digital_alias():
             u = expm(-1j*2.5*(generator + offset*np.eye(2)))
             evolved.append(u @ state @ u.conj().T)
         np.testing.assert_allclose(*evolved, atol=1e-13)
+
+
+def test_finite_step_axis_ratio_from_both_detector_projectors():
+    # A coarse pulse separates the exact split-gate relation from the
+    # continuous approximation D/L = J/|delta| used in the fine-step limit.
+    h, gain, bias = .8, 1.3, .9
+    swap = np.array([[0, 1], [1, 0]])
+    receive = np.diag([0, 1])
+    half = expm(1j*gain*h*swap/4)
+    for parity in (-1, 1):
+        state = (np.eye(2) + parity*swap)/2
+        opposite = np.eye(2)-state
+        for bookings in (1, 4, 9):
+            arrivals, flips = [], []
+            for sign in (-1, 1):
+                step = half @ expm(-1j*sign*bias*h*receive) @ half
+                u = np.linalg.matrix_power(step, bookings)
+                out = u @ state @ u.conj().T
+                arrivals.append(np.trace(receive @ out).real)
+                flips.append(np.trace(opposite @ out).real)
+            ratio = parity*(arrivals[0]-arrivals[1])/sum(flips)
+            assert abs(2*asin(ratio*np.tan(bias*h/2))/h - gain) < 1e-12
+            assert abs(ratio - gain/bias) > .05
