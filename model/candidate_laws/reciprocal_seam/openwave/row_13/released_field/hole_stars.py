@@ -5,6 +5,7 @@ from copy import copy
 from fractions import Fraction
 from hashlib import sha256
 from itertools import combinations
+from math import comb
 import json
 from pathlib import Path
 
@@ -168,6 +169,10 @@ def direct_star(graph, m, daughters):
                 if best is None or (value, t, centre) < best:
                     best = value, t, centre
                     minimum = value
+    require(
+        count == len(graph) * comb(len(graph) - 1, 3) - 4 * len(daughters),
+        "Disconnected count",
+    )
     c = next(i for i in graph if graph.degree(i) == 3)
     require(m.work((tuple(sorted(graph[c])), (c,))) == Fraction(1, 6), "Star energy")
     require(minimum - Fraction(1, 6) >= Fraction(1, 54), "Outside-tip theorem")
@@ -179,6 +184,10 @@ def direct_star(graph, m, daughters):
         "least_disconnected_work": str(minimum),
         "least_disconnected_tips_and_centre": [best[1], best[2]],
         "exact_breakup_gap": str(minimum - Fraction(1, 6)),
+        "independent_fields": [
+            m.certificate((tuple(sorted(graph[c])), (c,))),
+            m.certificate((best[1], (best[2],))),
+        ],
         "gap_decimal": round(float(minimum - Fraction(1, 6)), 10),
         "universal_gap_lower": "1/54",
         "cut_assignments_raw_thirds": [
