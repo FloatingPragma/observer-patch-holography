@@ -230,6 +230,11 @@ jobs:
           python -B -W error -m "$pkg.fork_probe"
           python -B -W error -m "$pkg.mobile"
           python -B -W error -m "$pkg.balanced_arm"
+          python -B -W error -m "$pkg.medium"
+          python -B -W error -m "$pkg.medium_bounds"
+          python -B -W error -m "$pkg.medium_open"
+          python -B -W error -m "$pkg.medium_source"
+          python -B -W error -m "$pkg.terminals"
           python -B -W error -m "$pkg.weigh" --verify \
             --archive "$RUNNER_TEMP/charged-area-release" --collider .ci/dressed-charge
       - name: Time the charged returns and reproduce both remote field tests

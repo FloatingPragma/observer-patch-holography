@@ -6,6 +6,8 @@
 
 ## Which records distinguish the possibilities?
 
+**Two independent switches on one reference.** At [twelve mobile sites](MEDIUM.md), adding or removing a lower costs 0.25253719. The outside link alone costs 0.25. Throwing both switches costs 0.50660209. The interaction changes sign with the length. When the central contact between [two prepared arms](MEDIUM_SOURCE.md) reopens, the lowest excitation is invisible to the central charge reader.
+
 **A stationary charge.** The [two-leaf comparison](FORK.md) proves the holding, treats lower modes and compares three simultaneous clocks with the direct contact readings. A [charged-to-neutral probe](FORK_PROBE.md) transfers and recovers the charge on the same mode. The [mobile comparison](MOBILE.md) releases the other stocks too.
 
 **Equal and unequal thresholds.** With [two balanced contacts](BALANCED_ARM.md) each sign costs 0.14038820 against a common weak stock. Their sum gives the joint reading. At Level 202 a different two-contact transfer costs 0.55127013. A simulated detector recovers 0.55099 to 0.55160 from binary returns and a bound on the other lines. Moving a separately measured supplier by one edge changes the negative excess from 0.410742 to 0.572501. Halving the joint reading fails there.
@@ -35,6 +37,11 @@ python -B -W error -m "$pkg.fork" --archive "$ARCHIVE" --collider "$COLLIDER"
 python -B -W error -m "$pkg.fork_probe"
 python -B -W error -m "$pkg.mobile"
 python -B -W error -m "$pkg.balanced_arm"
+python -B -W error -m "$pkg.medium"
+python -B -W error -m "$pkg.medium_bounds"
+python -B -W error -m "$pkg.medium_open"
+python -B -W error -m "$pkg.medium_source"
+python -B -W error -m "$pkg.terminals"
 python -B -W error -m "$pkg.weigh" --archive "$ARCHIVE" --collider "$COLLIDER" --verify
 python -B -W error -m "$pkg.echo" --verify
 python -B -W error -m "$pkg.path_clock" --verify
