@@ -17,6 +17,13 @@ At 0–3 and 33–74 a vacancy and a neutral stock form a material exchange hand
 Write $X_i$ for the emission-to-recognition interval at 0 and $Y_i$ for the receive-to-reply interval at 33. A repeatable two-way response and steady clock gains imply $X_i=T+rY_i$. Two distinguishable waits fix $r=(X_1-X_0)/(Y_1-Y_0)$ and $T=X_0-rY_0$. With the roles reversed, a measured turnaround $Z$ at 0 predicts $(T+Z)/r$ at 33. This uses the same sum of outward and return intervals in both directions. Each interval includes its receiver’s recognition latency. Shifting the origin at 33 can trade one directional transit against the other while preserving all four timestamps.
 
 On the source at 13 the two forward training echoes predict about 6.314 to 6.466 radians at 33 for a prompt reverse echo. The withheld counts give 6.393 to 6.406. With a longer measured turnaround, the forecast is about 7.889 to 8.080 and the withheld counts give 7.993 to 8.007. The bounds cover both placements and the faster-clock control simultaneously at 99% by a union bound over 756 binary queries of $2^{22}$ independent copies each. The 25% increase in the rate at 33 is resolved between factors 1.2280 and 1.2755. In a separate control both signed reply symbols are deposited at their original appointments. Pausing an update after the first symbol has propagated shifts the return by one appointment. The prompt-clock forecast rejects this intervention on both placements. [Clock counts, predictions and delay controls](clocks.json)
+
+## What direction does the same timed return have?
+
+Observer 33 reads toward 74 and 13 on the same reverse echo it times. Independent bipolar launches by 0 on face 0 and 18 on face 2 supply two reference directions. Their port-response matrix at the recognition booking has determinant −1,646,239,613 in squared counter divisions. A withheld mixture of twice the first beacon minus the second gives coefficients consistent with $(2,-1)$. At observer 0 the closed-launch response has rank one, so this construction supplies a two-coordinate readout only at 33.
+
+The clocked return from 0 on face 1, with the charge initially at 13, gives 76.842° to 76.955° in the two-beacon coordinates and 6.39270 to 6.40620 radians on 33's own exchange hand. Both material outcomes give that joint result within the bounds. Reversing the independently recorded call polarity at placement 10 predicts both ports of the return. Of 34 recognized records, one supplies the reference and the other 33 agree with the signed forecast to one counter division. Six trials have no recognized mark at 33. With the changed area law the original signature rejects the call. After the receiver learns that law’s own signature, the reverse echo returns at the same eighth booking, but reads 59.438° to 59.625° against the original beacons. The angle is the argument of the two measured beacon coefficients. A physical ray angle requires an independently surveyed angular standard. [Local ports, beacons and the original counter pairs](bearings.json) · [Return reconstruction](bearing.py)
+
 ## Two local ports distinguish the wave from repeated charge crossings
 
 In a separate preparation, the contact at 10–13 is measured and reopened at **every** one of twelve field bookings. On each copy the incident field determines its exchange probability, and each actual crossing changes the field for the next booking. Each of 1,024 copies may also receive a positive, negative or omitted circulation on face 8. At the first booking every pilot is silent, yet the 74–33 port moves by +0.315 or −0.310 electric thirds on the two native source placements.
@@ -37,6 +44,8 @@ A commissioned magnetic unit added on face 8 changes $q$ by $h$ times that unit.
 
 ## Scope for the local metric row
 
+There is an exact restriction on the parked experiment. Write $L$ for one native field update and $J_n$ for the deposited call or reply at booking $n$. After the measured dwell, the call and silence copies have identical initial fields on each projected stock outcome. Their difference starts at zero and obeys $d_{n+1}=L(d_n+J_n)$. Induction makes the difference identical on both source placements for any prescribed call. A reply triggered by the same matched reading and wait occurs on the same booking, so the argument applies to the return. Every bearing or recognition time computed from those ideal difference traces therefore agrees at fixed detector settings. Per-copy rounding accounts for the two-division tolerance in the waveform comparison. For a live contact the call can change subsequent charge transfers. The twelve-booking experiment treats those transfers as additional inputs.
+
 The same native field can carry a recognized echo and reradiation from moving charge. The calibrated experiments distinguish those signals, transfer a clock scale, and bound a change in optical coefficients. The independently marked propagation and material clock comparisons admit equal values on both charged preparations. A gravitational interpretation requires an independently weighed source to predict a light bearing and a proper-clock shift or travel delay on the same reconstructed geometry. The magnetic unit fixes a field normalization. A common proper-area standard and a relation between the local material clocks and that geometry require separate evidence. [Row 27 criteria and alternative geometries](../README.md)
 
 ## Replay
@@ -45,7 +54,7 @@ Use the Collider revision linked above and a directory containing `level1/manife
 
 ```sh
 row=model.candidate_laws.reciprocal_seam.openwave.row_27.charged_wave_ranging
-for exp in acquire live_current identifiability; do
+for exp in acquire live_current identifiability bearing; do
   python -B -W error -m "$row.$exp" --ldc "$COLLIDER" --archive "$ARCHIVE"
 done
 python -B -W error -m "$row.clock_reader"

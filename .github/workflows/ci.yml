@@ -185,7 +185,7 @@ jobs:
         if: matrix.suite == 'bound-matter'
         run: |
           reader=model.candidate_laws.reciprocal_seam.openwave.row_27.charged_wave_ranging
-          for experiment in acquire live_current identifiability; do
+          for experiment in acquire live_current identifiability bearing; do
             python -B -W error -m "$reader.$experiment" \
               --ldc .ci/charged-area --archive "$RUNNER_TEMP/charged-area-release"
           done

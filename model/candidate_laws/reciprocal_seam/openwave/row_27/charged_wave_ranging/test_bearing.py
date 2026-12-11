@@ -1,0 +1,37 @@
+import json
+
+import pytest
+
+from model.candidate_laws.reciprocal_seam.openwave.row_27.charged_wave_ranging import bearing
+
+
+def stored():
+    return (
+        json.loads(bearing.RECEIPT.read_bytes()), json.loads(bearing.wave.RECEIPT.read_bytes()),
+        json.loads((bearing.HERE / "clocks.json").read_bytes()),
+    )
+
+
+def test_angle_requires_two_independent_counter_channels():
+    with pytest.raises(ValueError):
+        bearing.direction([[1, 2], [2, 4]], [50, 100])
+    with pytest.raises(ValueError):
+        bearing.direction([[10000, 0], [0, 10000]], [0, 1])
+
+
+def test_second_port_is_a_held_forecast():
+    data, wave, clocks = stored()
+    trial = next(arm for arm in data["marked_trials"]
+                 if wave["trials"][arm["wave_trial"]]["orientation"] == "reverse"
+                 and arm["local_counter_pairs"] is not None)
+    trial["local_counter_pairs"][1][1] += 13
+    with pytest.raises(AssertionError):
+        bearing.analyze(data, wave, clocks)
+
+
+def test_all_marks_and_both_beacons_are_required():
+    data, wave, clocks = stored()
+    assert bearing.analyze(data, wave, clocks) == data["comparison"]
+    data["marked_trials"].pop()
+    with pytest.raises(ValueError):
+        bearing.analyze(data, wave, clocks)
