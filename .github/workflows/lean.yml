@@ -10,6 +10,8 @@ on:
     branches: [main]
     paths:
       - "Lean/**"
+      - "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/Weighing.lean"
+      - "model/candidate_laws/reciprocal_seam/openwave/row_26/colour_exchange_source/ReleaseCurvature.lean"
       - "claims/frozen_prediction_register.json"
       - "code/a5_fingerprint/spin_six_primitive_port_prediction.py"
       - "code/a5_fingerprint/runtime/spin_six_primitive_port_prediction_receipt.json"
@@ -24,6 +26,8 @@ on:
   pull_request:
     paths:
       - "Lean/**"
+      - "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/Weighing.lean"
+      - "model/candidate_laws/reciprocal_seam/openwave/row_26/colour_exchange_source/ReleaseCurvature.lean"
       - "claims/frozen_prediction_register.json"
       - "code/a5_fingerprint/spin_six_primitive_port_prediction.py"
       - "code/a5_fingerprint/runtime/spin_six_primitive_port_prediction_receipt.json"
@@ -81,6 +85,14 @@ jobs:
         run: |
           lean --version
           lake --version
+
+      - name: Check the finite release-curvature proof
+        working-directory: Lean
+        run: lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam/openwave/row_26/colour_exchange_source/ReleaseCurvature.lean
+
+      - name: Check the charged-stock weighing and equal-exposure proof
+        working-directory: Lean
+        run: lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/Weighing.lean
 
       - name: Restore Lake build cache
         uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
