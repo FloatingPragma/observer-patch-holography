@@ -188,7 +188,15 @@ def draw(pd, label, shots):
 
 def check_record(expected, actual, path):
     """Report the first differing field, including the case and array index."""
-    if isinstance(expected, dict) and isinstance(actual, dict) and expected.keys() == actual.keys():
+    if path.endswith("/mean_interval_trillionths"):
+        # Inverse-beta bounds can straddle the last printed division across builds.
+        for endpoints in (expected, actual):
+            if (not isinstance(endpoints, list) or len(endpoints) != 2
+                    or any(type(n) is not int for n in endpoints) or endpoints[0] > endpoints[1]):
+                raise ValueError(f"{path}: invalid interval endpoints")
+        if any(abs(a - b) > 1 for a, b in zip(expected, actual, strict=True)):
+            raise ValueError(f"{path}: interval differs by more than one trillionth")
+    elif isinstance(expected, dict) and isinstance(actual, dict) and expected.keys() == actual.keys():
         for key in expected:
             check_record(expected[key], actual[key], f"{path}/{key}")
     elif isinstance(expected, list) and isinstance(actual, list) and len(expected) == len(actual):
@@ -264,15 +272,15 @@ def sampled_stock_record(pd, tag, readers, vacancy_bin):
     check_record(archive["probabilities_rounded_to_units_of_2^-36_sha256"],
                  sha256(ticket.tobytes()).hexdigest(), tag + "/Born law")
     original = stock_counts(archive["numpy_2.5.1_counts"], len(pd))
-    pinned = stock_counts(archive["numpy_2.3.5_counts"], len(pd))
-    raw = np.array([original, pinned], dtype="<i8").tobytes()
+    older = stock_counts(archive["numpy_2.3.5_counts"], len(pd))
+    raw = np.array([original, older], dtype="<i8").tobytes()
     check_record("8154fc122fe21f26d3235bef6f57dffa007f794021330b3ceb285510488854fc",
                  sha256(raw).hexdigest(), tag + "/complete acquisitions")
-    check_record(archive["numpy_2.3.5_readouts"], stock_record(pinned, pd, readers, vacancy_bin),
+    check_record(archive["numpy_2.3.5_readouts"], stock_record(older, pd, readers, vacancy_bin),
                  tag + "/NumPy 2.3.5 readouts")
     if np.__version__ == "2.3.5":
-        check_record(pinned.tolist(), counts.tolist(), tag + "/NumPy 2.3.5 draw")
-    elif np.__version__ == "2.5.1" or not np.array_equal(counts, pinned):
+        check_record(older.tolist(), counts.tolist(), tag + "/NumPy 2.3.5 draw")
+    elif np.__version__ in ("2.5.1", "2.5.3") or not np.array_equal(counts, older):
         check_record(original.tolist(), counts.tolist(), tag + "/original draw")
     return stock_record(original, pd, readers, vacancy_bin)
 

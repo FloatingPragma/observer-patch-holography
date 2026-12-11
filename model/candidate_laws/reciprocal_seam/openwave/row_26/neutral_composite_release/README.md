@@ -51,7 +51,7 @@ Opposite windings with equal bare source energy shift the mean occupied address 
 
 Run from the OPH root with the Collider checkout at commit `1fe8ebffd533269d62452c7ec92f0a6fc13eb150`.
 
-The original virtual count banks used NumPy 2.5.1. The repository pins NumPy 2.3.5. The same seed gives a different multinomial draw for one two-booking, negative single-edge source. The replay verifies the common outcome probabilities, both complete count vectors and the readouts calculated from each. The eight-booking transport counts above are identical on both builds. [Both acquisitions of the affected bank](sampler-acquisitions.json)
+The original virtual count banks used NumPy 2.5.1. The model CI pins NumPy 2.3.5 and SciPy 1.18.1. Its sampler gives a different multinomial draw from the same probabilities and seed for one two-booking, negative single-edge source. The replay checks both archived count vectors, their readouts and the draw for the installed sampler. On macOS arm64 with SciPy 1.18.1, rounded interval endpoints can differ from the deposit by one trillionth of a meter unit. The replay allows that last division on inverse-beta interval endpoints and requires exact agreement on every detector count. The eight-booking transport counts above agree across the samplers. [Model requirements](../../../../../requirements.txt) · [Both acquisitions of the affected bank](sampler-acquisitions.json)
 
 ```sh
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1

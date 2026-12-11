@@ -46,6 +46,16 @@ def test_archived_acquisitions_require_integer_counts():
     assert body.stock_counts([0, body.SHOTS], 2).tolist() == [0, body.SHOTS]
 
 
+def test_only_rounded_interval_endpoints_admit_one_last_place():
+    path = "receipt/dipole/mean_interval_trillionths"
+    body.check_record([-101, 205], [-100, 204], path)
+    for invalid in ([-99, 205], [-101.0, 205], [205, -101], [-101]):
+        with pytest.raises(ValueError):
+            body.check_record([-101, 205], invalid, path)
+    with pytest.raises(ValueError):
+        body.check_record([101, 205], [100, 206], "receipt/counts")
+
+
 def test_continuous_contiguity_monitor_prevents_translation():
     labels, prefix, base, launch = body.release_basis()
     width = len(body.filter_meter.SOURCE)
