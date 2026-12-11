@@ -188,6 +188,29 @@ jobs:
             --output "$archive/level1/manifest.json"
           python -B -W error -m model.candidate_laws.reciprocal_seam.openwave.row_26.charged_area_survey.measure \
             --ldc .ci/charged-area --archive "$archive"
+      - name: Fetch the Collider field, chart and coherent pair kernel for charge weighing
+        if: matrix.suite == 'bound-matter'
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: muellerberndt/large-defect-collider
+          ref: 9d8143583b5748c2acca5dfbf967dfc91ce5c706
+          path: .ci/charge-weighing
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /docs/LSS/electric-field.js
+            /docs/LSS/engine/lss.wasm
+            /science/sphere_light/chart.py
+      - name: Weigh the charged contact and verify the compensated pair threshold
+        if: matrix.suite == 'bound-matter'
+        run: |
+          pkg=model.candidate_laws.reciprocal_seam.openwave.row_02.electron_weighing
+          dir=model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing
+          python -B -W error -m "$pkg.force_and_parity.acquire" --collider .ci/charge-weighing --archive "$RUNNER_TEMP/charged-area-release"
+          python -B -W error -m "$pkg.receiver_scale.measure" --verify
+          node "$dir/conjugate_reference/acquire.mjs" .ci/charge-weighing --verify
+          python -B -W error -m "$pkg.conjugate_reference.measure" --verify
+          python -m pytest -q "$dir/force_and_parity" "$dir/receiver_scale" "$dir/conjugate_reference"
       - name: Time the charged returns and reproduce both remote field tests
         if: matrix.suite == 'bound-matter'
         run: |

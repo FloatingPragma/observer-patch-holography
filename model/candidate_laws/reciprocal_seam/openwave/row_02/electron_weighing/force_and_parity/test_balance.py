@@ -1,0 +1,60 @@
+import copy
+import json
+from math import cos, log, sin, sqrt
+from pathlib import Path
+
+import numpy as np
+import pytest
+from scipy.linalg import expm
+
+from model.candidate_laws.reciprocal_seam.openwave.row_02.electron_weighing.force_and_parity.read import read
+
+
+def record():
+    return json.loads(Path(__file__).with_name("counts.json").read_bytes())
+
+
+def test_independent_continuous_dwell_and_clock():
+    data = record()
+    shots = data["shots_per_detector"]
+    radius = sqrt(log(2*94/.01)/(2*shots)) + 2**-32
+    for name, gain in (("neutral", 1), ("field", .5), ("strong_field", 1.5)):
+        for row in data["hands"][name]:
+            t = row["bookings"]/256
+            for key, f in (("cosine", cos), ("sine", sin)):
+                assert abs(row[key]/shots - (1+f(gain*t))/2) < radius
+    for panel in data["panels"]:
+        gain = .5 if panel["name"] == "half_exchange" else 1
+        parity = {"upper": -1, "scrambled": 0}.get(panel["name"], 1)
+        initial = np.array([[1, parity], [parity, 1]])/2
+        for bank in panel["readings"]:
+            f, g = bank["flux"]
+            bias = (g*g-f*f)/18
+            hamiltonian = np.array([[0, -gain/2], [-gain/2, bias]])
+            u = expm(-1j*panel["bookings"]*hamiltonian/256)
+            final = u @ initial @ u.conj().T
+            for key, p in (("arrivals", final[1, 1].real), ("odd", .5-final[0, 1].real)):
+                assert abs(bank[key]/shots-p) < radius
+    result = read(data)
+    for name, expected in (("ordinary", 2), ("larger_force", 2), ("half_exchange", 4), ("upper", -2)):
+        for result_at_dwell in result[name].values():
+            lo, hi = result_at_dwell["mass"]
+            assert lo < expected < hi
+    assert result["half_exchange"][640]["mass"][0] > result["ordinary"][640]["mass"][1]
+
+
+def test_detector_and_booking_controls():
+    data = record()
+    for mutate in (
+        lambda r: r["panels"].pop(),
+        lambda r: r["panels"].append(r["panels"][0]),
+        lambda r: r["hands"]["neutral"].pop(3),
+        lambda r: r["panels"][0]["readings"].reverse(),
+        lambda r: r["panels"][0]["readings"][0].update(arrivals=data["shots_per_detector"]),
+        lambda r: r["panels"][0]["readings"][0].update(odd=-1),
+        lambda r: r["panels"][-1]["readings"][0].update(odd=0),
+    ):
+        damaged = copy.deepcopy(data)
+        mutate(damaged)
+        with pytest.raises(ValueError):
+            read(damaged)

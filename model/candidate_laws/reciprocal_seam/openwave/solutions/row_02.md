@@ -1,5 +1,7 @@
 # Row 02 · Electron rest energy
 
+On a Level 1 replica, observers 10 and 13 can resolve the signed inertia of the two prepared exchange modes by reversing an electric bias. On the separate Level 202 compensated reference, changing the chamber length changes the predicted energy of a pair of opposite charge transfers, down to exactly zero after subtracting the seam work. The free electron rest energy remains unresolved on both preparations. [Force and parity readings](../row_02/electron_weighing/force_and_parity/README.md) · [Compensated pair threshold](../row_02/electron_weighing/conjugate_reference/README.md)
+
 The three charged-pair formation lines followed the receiving bond when the same filtered pair moved. The work and recoil readings on three other preparations failed a common rest-scale test. [Observer tests and identification theorem](../../particles/standard_model/charged_lepton_comparison/composite_doublets/README.md) · [Formation, recoil and clock](../../particles/standard_model/charged_lepton_comparison/three_measurements/README.md)
 
 On two globally compensated references for each of three Level 4 leaf pairs, a single charged-bridge calibration predicts the joint phases at two withheld dwells. Moving the same negative stock off the leaf removes that bridge energy. Two charges behind one common cut give four times the single-charge field energy. The test identifies electric dressing and leaves the localized candidate's rest energy open. [Same-source measurements and controls](../experiments/shared_source_closure/LOCAL_READERS.md)
