@@ -7162,6 +7162,88 @@
           }
         }
       ]
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/boost_balance/README.md",
+      "heading": "## A dial with no kick angle input",
+      "scope": "Stationary charged packet on a commissioned c4 ring. The training and two held pairs are simulated work and current instrument readings in boost_balance/balance.json. The reference is the local dimer clock. The registry lane identifies the projective readout.",
+      "label_column": "Pair",
+      "comparison_column": "Squared normalized speed read on held copies",
+      "rows": [
+        {
+          "label": "Training",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-QUANTUM-INSTRUMENT-SELECTION-BY-CERTAIN-STATES"
+          }
+        },
+        {
+          "label": "First held",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-QUANTUM-INSTRUMENT-SELECTION-BY-CERTAIN-STATES"
+          }
+        },
+        {
+          "label": "Second held",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-QUANTUM-INSTRUMENT-SELECTION-BY-CERTAIN-STATES"
+          }
+        }
+      ]
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/free_scale/README.md",
+      "heading": "## What the dial measures",
+      "scope": "The retained four-branch free-track source, wound control and changed exchange use the receivers and local neutral-clock exposures in free_scale/flight.json. These comparisons concern flight inertia on the commissioned finite track. The registry lane identifies the terminal address readout.",
+      "label_column": "Comparison",
+      "comparison_column": "Reading",
+      "rows": [
+        {
+          "label": "Printed charged exchange",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-QUANTUM-INSTRUMENT-SELECTION-BY-CERTAIN-STATES"
+          }
+        },
+        {
+          "label": "Exchange gain halved on a charged-lower/vacancy pair, both orientations",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-QUANTUM-INSTRUMENT-SELECTION-BY-CERTAIN-STATES"
+          }
+        },
+        {
+          "label": "Fixed exposure, six owners",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-QUANTUM-INSTRUMENT-SELECTION-BY-CERTAIN-STATES"
+          }
+        },
+        {
+          "label": "Fixed exposure, four owners",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-QUANTUM-INSTRUMENT-SELECTION-BY-CERTAIN-STATES"
+          }
+        },
+        {
+          "label": "Full six-owner circuit before release",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-QUANTUM-INSTRUMENT-SELECTION-BY-CERTAIN-STATES"
+          }
+        }
+      ]
     }
   ]
 }
