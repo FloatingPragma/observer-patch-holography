@@ -49,6 +49,7 @@ def test_model_tests_and_replay_suites_run_once_and_gate_ci():
     assert sorted(suites) == ["bound-matter", "replays", "tests"] and job["strategy"]["fail-fast"] is False
     assert "model" in _job("ci-ok")["needs"]
     bound_packages = (
+        "model.candidate_laws.reciprocal_seam.openwave.row_02.dressed_charge",
         "model.candidate_laws.reciprocal_seam.openwave.row_02.pair_inertia",
         "model.candidate_laws.reciprocal_seam.openwave.row_13",
         "model.candidate_laws.reciprocal_seam.openwave.row_02.field_impulse",

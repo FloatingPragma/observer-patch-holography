@@ -1,0 +1,262 @@
+{
+  "unit_gain": {
+    "run": "level202-r7904",
+    "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+    "active": [
+      1557806150,
+      1557806151,
+      1557806169,
+      1557806171
+    ],
+    "exchange_gain": 1.0,
+    "trial_degree": 9,
+    "pair_energy": 17.022875816993462,
+    "reference": 0.4716056831077828,
+    "residual": 4.4192082855149614e-13,
+    "second_lower": 1.4393142283436635,
+    "sine_error": 4.566672793447093e-13,
+    "pair_minus_reference": 16.55127013388568,
+    "even_part": 8.27563506694284,
+    "all_single_pair": 1.0228758169934629,
+    "all_single_gap": 0.55127013388568,
+    "all_single_even_part": 0.27563506694284,
+    "reservoir_subtracted": [
+      {
+        "root": 6857,
+        "negative": {
+          "active_contact": [
+            6169,
+            6171
+          ],
+          "static_costs": [
+            0.8770424836601318,
+            0.8807189542483671
+          ],
+          "ground": 0.8823477011665729,
+          "residual": 1.9581077013009467e-14,
+          "excess": 0.4107420180587901,
+          "ground_weight_on_first": 0.5016504067067623
+        },
+        "positive": {
+          "active_contact": [
+            6150,
+            6151
+          ],
+          "static_costs": [
+            1.0277777777777775,
+            0.8182189542483662
+          ],
+          "ground": 0.9155122686356837,
+          "residual": 2.1721691608077074e-14,
+          "excess": 0.4439065855279009,
+          "ground_weight_on_first": 0.3963207221847668
+        },
+        "interaction": -0.303378469701011
+      },
+      {
+        "root": 6859,
+        "negative": {
+          "active_contact": [
+            6169,
+            6171
+          ],
+          "static_costs": [
+            1.0375816993464062,
+            1.043709150326798
+          ],
+          "ground": 1.044106345635162,
+          "residual": 1.9669201304288123e-14,
+          "excess": 0.5725006625273792,
+          "ground_weight_on_first": 0.5028874127959182
+        },
+        "positive": {
+          "active_contact": [
+            6150,
+            6151
+          ],
+          "static_costs": [
+            0.8182189542483661,
+            0.6944444444444452
+          ],
+          "ground": 0.7559524812634715,
+          "residual": 2.2183160103303083e-14,
+          "excess": 0.2843467981556887,
+          "ground_weight_on_first": 0.4378069353772408
+        },
+        "interaction": -0.30557732679738786
+      }
+    ],
+    "retained_mode_occupations": [
+      0.04300701572738665,
+      0.09227486738425063,
+      0.09217845159444918
+    ],
+    "uncleared_mode_occupations": [
+      0.0021802485010781903,
+      0.02070433312499807,
+      0.012673880944093954
+    ],
+    "comparison": {
+      "periods": 65536,
+      "pairs_per_tune": 16384,
+      "simultaneous_counting_radius": 0.029419175634136974,
+      "stationary_product": 0.19207408713637833,
+      "other_weight_bound": 0.052808177735319504,
+      "predictions": [
+        {
+          "tune": 0.55127,
+          "interval": [
+            0.19207394990847373,
+            0.2448822649721545
+          ]
+        },
+        {
+          "tune": 0.554156,
+          "interval": [
+            0.0,
+            0.053001489873188215
+          ]
+        },
+        {
+          "tune": 0.5588235294117647,
+          "interval": [
+            0.0,
+            0.052836395798735634
+          ]
+        }
+      ]
+    },
+    "conditional_ground_probability": 0.19902682819162346,
+    "joint_ground_probability_from_even_pair": 0.024878353523952932
+  },
+  "half_gain": {
+    "run": "level202-r7904",
+    "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+    "active": [
+      1557806150,
+      1557806151,
+      1557806169,
+      1557806171
+    ],
+    "exchange_gain": 0.5,
+    "trial_degree": 9,
+    "pair_energy": 17.022875816993462,
+    "reference": 0.46871964856470477,
+    "residual": 7.07534727911161e-13,
+    "second_lower": 0.9393142283436636,
+    "sine_error": 1.5034910266996581e-12,
+    "pair_minus_reference": 16.554156168428758,
+    "even_part": 8.277078084214379,
+    "all_single_pair": 1.0228758169934629,
+    "all_single_gap": 0.5541561684287579,
+    "all_single_even_part": 0.27707808421437896,
+    "reservoir_subtracted": [
+      {
+        "root": 6857,
+        "negative": {
+          "active_contact": [
+            6169,
+            6171
+          ],
+          "static_costs": [
+            0.8770424836601318,
+            0.8807189542483671
+          ],
+          "ground": 0.8809013692701787,
+          "residual": 2.6844332972206472e-14,
+          "excess": 0.41218172070547393,
+          "ground_weight_on_first": 0.5036418510209087
+        },
+        "positive": {
+          "active_contact": [
+            6150,
+            6151
+          ],
+          "static_costs": [
+            1.0277777777777775,
+            0.8182189542483662
+          ],
+          "ground": 0.9037709428131919,
+          "residual": 3.0179865154924844e-14,
+          "excess": 0.43505129424848715,
+          "ground_weight_on_first": 0.30507243912855714
+        },
+        "interaction": -0.29307684652520294
+      },
+      {
+        "root": 6859,
+        "negative": {
+          "active_contact": [
+            6169,
+            6171
+          ],
+          "static_costs": [
+            1.0375816993464062,
+            1.043709150326798
+          ],
+          "ground": 1.0426539462401476,
+          "residual": 2.716916054112602e-14,
+          "excess": 0.5739342976754429,
+          "ground_weight_on_first": 0.5061162548518627
+        },
+        "positive": {
+          "active_contact": [
+            6150,
+            6151
+          ],
+          "static_costs": [
+            0.8182189542483661,
+            0.6944444444444452
+          ],
+          "ground": 0.7507430061272173,
+          "residual": 3.684150799705511e-14,
+          "excess": 0.28202335756251257,
+          "ground_weight_on_first": 0.37868536765300226
+        },
+        "interaction": -0.30180148680919733
+      }
+    ],
+    "retained_mode_occupations": [
+      0.04300701572738665,
+      0.09227486738425063,
+      0.09217845159444918
+    ],
+    "uncleared_mode_occupations": [
+      0.0021802485010781903,
+      0.02070433312499807,
+      0.012673880944093954
+    ],
+    "comparison": {
+      "periods": 65536,
+      "pairs_per_tune": 16384,
+      "simultaneous_counting_radius": 0.029419175634136974,
+      "stationary_product": 0.19229304380180642,
+      "other_weight_bound": 0.04596998171882029,
+      "predictions": [
+        {
+          "tune": 0.55127,
+          "interval": [
+            0.0,
+            0.04616347368335343
+          ]
+        },
+        {
+          "tune": 0.554156,
+          "interval": [
+            0.19229282650462884,
+            0.2382630256221302
+          ]
+        },
+        {
+          "tune": 0.5588235294117647,
+          "interval": [
+            0.0,
+            0.04604397010203005
+          ]
+        }
+      ]
+    },
+    "conditional_ground_probability": 0.19925371069972891,
+    "joint_ground_probability_from_even_pair": 0.024906713837466114
+  }
+}

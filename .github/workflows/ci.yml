@@ -188,6 +188,36 @@ jobs:
             --output "$archive/level1/manifest.json"
           python -B -W error -m model.candidate_laws.reciprocal_seam.openwave.row_26.charged_area_survey.measure \
             --ldc .ci/charged-area --archive "$archive"
+      - name: Fetch the Collider field and material readers for the charged release
+        if: matrix.suite == 'bound-matter'
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: muellerberndt/large-defect-collider
+          ref: 9d8143583b5748c2acca5dfbf967dfc91ce5c706
+          path: .ci/dressed-charge
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /science/sphere_light/chart.py
+            /science/sphere_light/light.py
+            /science/sphere_vacuum/vacuum.py
+            /docs/LSS/electric-field.js
+            /docs/LSS/engine/lss.wasm
+      - name: Check charged release, field memory and the momentum control
+        if: matrix.suite == 'bound-matter'
+        run: |
+          pkg=model.candidate_laws.reciprocal_seam.openwave.row_02.dressed_charge
+          python -B -W error -m "$pkg.echo" --verify
+          python -B -W error -m "$pkg.identity"
+          python -B -W error -m "$pkg.path_clock" --verify
+          python -B -W error -m "$pkg.conjugate" --verify
+          python -B -W error -m "$pkg.reservoir" --verify
+          python -B -W error -m "$pkg.pair"
+          python -B -W error -m "$pkg.counter"
+          python -B -W error -m "$pkg.band"
+          python -B -W error -m "$pkg.cloud"
+          python -B -W error -m "$pkg.weigh" --verify \
+            --archive "$RUNNER_TEMP/charged-area-release" --collider .ci/dressed-charge
       - name: Time the charged returns and reproduce both remote field tests
         if: matrix.suite == 'bound-matter'
         run: |
