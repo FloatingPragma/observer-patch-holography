@@ -20,4 +20,16 @@ theorem threeGaps (left right : List Int) (q : Int) :
   have zeroCut : -q + q = 0 := by omega
   simp only [gapWork, zeroCut, Int.neg_mul_neg, Int.zero_mul, Int.zero_add, and_self]
 
+/-- The two new half-odd contacts exactly replace one certain odd contact.
+The integer readings use a common denominator for all observer meters. -/
+theorem exchangeReplacement (rest original left right unit : Int)
+    (old : original = unit) (hl : 2*left = unit) (hr : 2*right = unit) :
+    (rest + left + right) - (rest + original) = 0 := by omega
+
+/-- The total of the fifteen swaps on the six-colour singlet is -3 units.
+Three within-pair swaps give -1 each, so twelve equivalent cross-pair
+swaps have zero mean. The arguments are scaled by the same denominator. -/
+theorem groupedCrossSwap (cross unit : Int)
+    (total : 3*(-unit) + 12*cross = -3*unit) : cross = 0 := by omega
+
 end ReciprocalSeam.ConstituentBreakup
