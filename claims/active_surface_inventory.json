@@ -1,7 +1,7 @@
 {
   "schema": "oph.active_surface_inventory.v1",
   "generator": "tools/check_axiom_consistency.py --inventory",
-  "surface_count": 4957,
+  "surface_count": 4969,
   "entry_surfaces": [
     "README.md",
     "README_FR.md",
@@ -15451,6 +15451,11 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/ASSESSMENT_20261211.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261206.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -15557,6 +15562,16 @@
     },
     {
       "path": "model/candidate_laws/reciprocal_seam/openwave/experiments/reference_clock/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/experiments/shared_source_closure/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/experiments/shared_source_closure/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -16546,6 +16561,16 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_12/rim_singlet/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_12/rim_singlet/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_12/submission_preparation/CHECKLIST.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -16597,6 +16622,16 @@
     },
     {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_12/unified_character_check/source_task/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_12/vacant_receiver/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_12/vacant_receiver/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -16672,6 +16707,31 @@
     },
     {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_13/independent_review/REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_13/joint_constituents/BREAKUP_PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_13/joint_constituents/CONTACT_PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_13/joint_constituents/MATCHING.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_13/joint_constituents/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_13/joint_constituents/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },

@@ -114,6 +114,21 @@
             "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/rim_singlet/README.md"
           }
         ]
+      },
+      "e": {
+        "note": "The negative lower has a six-receiver kinetic response. Halving its exchange gain doubles the predicted inertia in the same receiver and neutral-clock units. Two compatible energy assignments give different rest calibrations. The local readings also admit muon and tau labels.",
+        "evidence": [
+          "model/candidate_laws/reciprocal_seam/openwave/experiments/shared_source_closure/README.md",
+          "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/free_scale/README.md"
+        ],
+        "additional_comparisons": [
+          {
+            "law": "Reciprocal Seam",
+            "label": "Kinetic weighing and electron energy anchor",
+            "finding": "The native source and five crossings fix a finite kinetic prediction. One- and two-birth work records leave the gap for a separated pair of the localized excitation undetermined.",
+            "source": "model/candidate_laws/reciprocal_seam/openwave/experiments/shared_source_closure/README.md"
+          }
+        ]
       }
     },
     "n4_register": {

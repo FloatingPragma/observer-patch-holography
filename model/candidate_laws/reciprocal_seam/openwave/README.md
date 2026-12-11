@@ -1,5 +1,7 @@
 # Reciprocal Seam OpenWave research
 
+**[All 31 OpenWave decisions, 11 December 2026](ASSESSMENT_20261211.md).** The local assessment is 1 Demonstrated, 8 Partial and 22 Open. The latest studies distinguish charged kinetic inertia from a rest-energy offset, and a change in scattering or source energy from a gravitational response. Each row names the reading that would settle its open premise.
+
 On three enrolled Level 202 faces, electric-field measurements bounded the probability of exactly one quantum in the three selected modes at 92.29% or higher after the source herald. A classical coherent pulse with the same mean energy gave a different coincidence reading. [Can receivers count one quantum of radiation?](row_29/occupation_counters/README.md)
 
 In observer 0’s first 13 local versions on Level 202, all 194 first load reports carried the origin’s initial reading. At 19 origins, repair changed the reading on the material cut. The version orders first arrivals for observer 0. [What does the first load report date?](experiments/native_record_provenance/README.md)
