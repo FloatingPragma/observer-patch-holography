@@ -1,0 +1,196 @@
+{
+  "source": {
+    "release": "20261203-electric-seams-v1",
+    "run": "level202-r7904",
+    "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+    "enrollment_sha256": "ceadc65ccf5ecddb10b0c4d74b8270d875116f25f8c075df2a576d2b36b5467e",
+    "joint_collider_preparation_sha256": "c0b06edd390a4f13201fbd8bb08ca1d298f60ffe7859b3af9f1bce44e0098ced",
+    "collider_commit": "1fe8ebffd533269d62452c7ec92f0a6fc13eb150",
+    "wasm_sha256": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0",
+    "ordered_observers": [
+      1557806850,
+      1557806145,
+      1557806147,
+      1557806144,
+      1557804672,
+      1557804864,
+      1557804352,
+      1557806464,
+      1557806848,
+      1557806851
+    ]
+  },
+  "blue_launch": 0,
+  "green_homes": [
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "target": "mean blue hop distance from its launch owner after action four; real source density",
+  "path_count": 10,
+  "allowed_depths": [
+    0,
+    48
+  ],
+  "used_depths": [
+    0,
+    3,
+    11,
+    19,
+    20,
+    28,
+    38,
+    42,
+    46
+  ],
+  "weights_in_trillionths": [
+    2459177699964,
+    211713273394,
+    -107815557464,
+    29397179808,
+    50332369624,
+    75130611552,
+    171204539292,
+    -6095789863,
+    378152033584
+  ],
+  "uniform_error_picohops": 2,
+  "nonconstant_weight_l1": 1.029841354581,
+  "copies_per_bank": 262144,
+  "seed": 26031103,
+  "copies_for_99_percent_and_0_01_hop": 112386,
+  "source_comparisons": [
+    {
+      "green_homes": [
+        4,
+        6
+      ],
+      "relative_sign": 1,
+      "initial_mean_exchange": "2",
+      "ideal_range": 2.39861973696,
+      "dark_bright_counts_at_each_nonzero_depth": [
+        [
+          42614,
+          11206
+        ],
+        [
+          14995,
+          12142
+        ],
+        [
+          2994,
+          4407
+        ],
+        [
+          5146,
+          7738
+        ],
+        [
+          8907,
+          10124
+        ],
+        [
+          22111,
+          21647
+        ],
+        [
+          660,
+          897
+        ],
+        [
+          44078,
+          52478
+        ]
+      ],
+      "inferred_hops": 2.3977590150521984,
+      "inferred_interval": [
+        2.3904045,
+        2.40511353
+      ],
+      "held_blue_histogram": [
+        42383,
+        4154,
+        35234,
+        48477,
+        16949,
+        11047,
+        16760,
+        47967,
+        34928,
+        4245
+      ],
+      "held_hops": 2.3961105346679688,
+      "held_interval": [
+        2.37825704,
+        2.41396403
+      ]
+    },
+    {
+      "green_homes": [
+        4,
+        6
+      ],
+      "relative_sign": -1,
+      "initial_mean_exchange": "2",
+      "ideal_range": 2.24145699277,
+      "dark_bright_counts_at_each_nonzero_depth": [
+        [
+          46463,
+          7441
+        ],
+        [
+          12681,
+          14810
+        ],
+        [
+          3276,
+          4266
+        ],
+        [
+          6306,
+          6628
+        ],
+        [
+          11821,
+          7172
+        ],
+        [
+          25754,
+          17856
+        ],
+        [
+          758,
+          825
+        ],
+        [
+          49666,
+          46421
+        ]
+      ],
+      "inferred_hops": 2.2403662689663326,
+      "inferred_interval": [
+        2.23301176,
+        2.24772078
+      ],
+      "held_blue_histogram": [
+        47612,
+        11449,
+        32881,
+        41502,
+        15526,
+        12335,
+        15274,
+        41318,
+        32752,
+        11495
+      ],
+      "held_hops": 2.2413063049316406,
+      "held_interval": [
+        2.22345281,
+        2.2591598
+      ]
+    }
+  ]
+}

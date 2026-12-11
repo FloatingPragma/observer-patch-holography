@@ -1,0 +1,56 @@
+{
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "ordered_observers": [
+    1557806850,
+    1557806145,
+    1557806147,
+    1557806144,
+    1557804672,
+    1557804864,
+    1557804352,
+    1557806464,
+    1557806848,
+    1557806851
+  ],
+  "blue_launch_and_range_origin": 0,
+  "real_green_homes": [
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "exchange_dwell": 4,
+  "internal_energy_bin_edges": [
+    "41/100",
+    "81/100",
+    "121/100",
+    "161/100",
+    "201/100",
+    "241/100",
+    "281/100",
+    "321/100",
+    "361/100"
+  ],
+  "weights_denominator": 10000000000,
+  "range_weight_numerators": [
+    21906359190,
+    14618599907,
+    23239290767,
+    30604394906,
+    28735870171,
+    29080302076,
+    8162392600,
+    21901439884,
+    14839069379,
+    32101432764
+  ],
+  "score_span": "5984760041/2500000000",
+  "operator_error_strictly_below_ring_hops": "1/1000000000",
+  "true_spectral_distance_from_internal_edges_above": "1/125",
+  "independent_preparations_for_99_percent_sampling_half_width_0.01": {
+    "ten_bin_bound": 151866,
+    "polynomial_span_bound": 68,
+    "polynomial_preparations_bound": 122536000
+  }
+}

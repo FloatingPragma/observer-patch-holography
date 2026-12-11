@@ -1,0 +1,96 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "enrollment_sha256": "ceadc65ccf5ecddb10b0c4d74b8270d875116f25f8c075df2a576d2b36b5467e",
+  "joint_collider_preparation_sha256": "c0b06edd390a4f13201fbd8bb08ca1d298f60ffe7859b3af9f1bce44e0098ced",
+  "collider_commit": "1fe8ebffd533269d62452c7ec92f0a6fc13eb150",
+  "wasm_sha256": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0",
+  "ordered_observers": [
+    1557806850,
+    1557806145,
+    1557806147,
+    1557806144,
+    1557804672,
+    1557804864,
+    1557804352,
+    1557806464,
+    1557806848,
+    1557806851
+  ],
+  "blue_launch": 0,
+  "green_source": [
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "exposure": 4,
+  "complete_energy": {
+    "moment_degrees": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "coordinate_determinant": 4200,
+    "polynomial_in_twice_energy": [
+      "693456793136189/105000000000000",
+      "-28547323981460597/210000000000000",
+      "2650161186891821/7500000000000",
+      "-4110434843037953/14000000000000",
+      "1789296450338051/15000000000000",
+      "-5742039733108097/210000000000000",
+      "18139517338447/5000000000000",
+      "-2273717266231/8750000000000",
+      "54282066561/7000000000000"
+    ],
+    "prediction_error_picosteps": 3,
+    "polynomial_min_floor": -27,
+    "polynomial_max_ceil": 41
+  },
+  "preparations": {
+    "reflection_left_minus_right_blue_prob_trillionths": [
+      0,
+      -5002185124,
+      44664513484,
+      -5005134673,
+      -7153725313,
+      0,
+      7153725313,
+      5005134673,
+      -44664513484,
+      5002185124
+    ],
+    "conjugate_plus_minus_blue_prob_trillionths": [
+      6838310324,
+      8263615956,
+      18532701573,
+      -24430300520,
+      -10319145618,
+      2145668737,
+      3296554176,
+      -2239481273,
+      6241079207,
+      -8329002563
+    ],
+    "matched_two_site_energy_mean": "2",
+    "matched_two_site_second_moment": "5",
+    "range_to_home_4_plus_i_picosteps": 2614092002542,
+    "range_to_home_4_minus_i_picosteps": 2563973173467,
+    "sharp_width_picosteps": 50118829075,
+    "source_pointer_probabilities": [
+      "1/3",
+      "1/3",
+      "1/4"
+    ],
+    "predicted_mixed_range_picosteps": 2567703324195,
+    "local_probability_error_gain_ceiling_thousandths": 254
+  }
+}
