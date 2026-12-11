@@ -1,5 +1,7 @@
 # Reciprocal Seam material records on the sphere and slice
 
+The negative weak response at receiver 1431127787 and eight six-site cuts around centre 1557806144 are charged-lepton leads. The cuts share the same weak sites. Two supplied internal preparations survive delivery with different neutral-arrival probabilities, while independent copies give positive exchange on the tested tree. [Which records identify charged leptons?](particles/standard_model/charged_lepton_comparison/composite_doublets/README.md)
+
 The material counts and detector comparisons after the electric-release results below come from the three-cut campaign of the private release `20261201-coupled-v2`. Its primary guard and preparation carry over to the electric release. Its signed detector ranks, spin scores and confidence bands belong to the material reader of that release, and the electric release records its own terminal outcomes. [Electric readers](coupled/ELECTRIC_READERS.md) Completed journals separately record arrival versions, supplying records and closure. [Runs and evidence](RUNS.md)
 
 In the archived photon, Higgs and electron searches, named observers measured a one-seam pulse response, a remotely readable signature of pair preparation and an electron-charge-compatible weak component at third receivers. The report gives the controls and the remaining tests for species identification. [Archived searches](interpretation/particle-search.html)

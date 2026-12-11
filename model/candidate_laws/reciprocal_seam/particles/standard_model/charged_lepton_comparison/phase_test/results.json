@@ -1,0 +1,1748 @@
+{
+  "benchmarks": {
+    "balanced_phase_box": [
+      0.22222204668051615,
+      0.2222220474671191
+    ],
+    "balanced_phase_from_mu": 0.22222204707381743,
+    "balanced_ratios_from_empirical_gaps": [
+      1,
+      206.81757182421285,
+      3478.1979799886126
+    ],
+    "balanced_tau_holdout_MeV": 1776.9690272931653,
+    "fixed_phase_tau_holdout_MeV": 1776.9665093810784,
+    "historical": [
+      1.0,
+      206.77031597272799,
+      3477.4728371045817
+    ],
+    "modulus_at_fixed_phase_from_mu": 0.7071066304181424,
+    "mu_over_e_box": [
+      206.76827814273778,
+      206.76828727419658
+    ],
+    "tau_over_e_box": [
+      3477.1891352113134,
+      3477.5413886014894
+    ]
+  },
+  "catalogue_sha256": "288263d7ac90aeccaa828def34a8ed7deef9c4886a909f983947e0ce71854f86",
+  "census_sha256": "48f20897940a57ce7dce73db9480c217eb872149cdf44ea726fe4dd52425fbec",
+  "field": {
+    "all_by_update": [
+      {
+        "distinct_magnitudes": 4,
+        "exact_two_ninths": 0,
+        "example": 4096469572,
+        "faces": 1345,
+        "max_phase": "1/6",
+        "min_phase": "0",
+        "mu_compatible": 0,
+        "nearest_fraction": "1/6",
+        "nearest_ratio": [
+          1.0,
+          25.842761318874377,
+          579.0686110347123
+        ]
+      },
+      {
+        "distinct_magnitudes": 183,
+        "exact_two_ninths": 0,
+        "example": 4798368973,
+        "faces": 1343,
+        "max_phase": "209/972",
+        "min_phase": "0",
+        "mu_compatible": 0,
+        "nearest_fraction": "209/972",
+        "nearest_ratio": [
+          1.0,
+          142.11506122515766,
+          2476.7820225192254
+        ]
+      },
+      {
+        "distinct_magnitudes": 952,
+        "exact_two_ninths": 0,
+        "example": 4798368973,
+        "faces": 1343,
+        "max_phase": "1027/8748",
+        "min_phase": "0",
+        "mu_compatible": 0,
+        "nearest_fraction": "1027/8748",
+        "nearest_ratio": [
+          1.0,
+          8.175659740725786,
+          242.81061395973472
+        ]
+      }
+    ],
+    "complete_three_updates": 1343,
+    "crest_updates": {
+      "2": 894
+    },
+    "crests": {
+      "distinct_magnitudes": 137,
+      "exact_two_ninths": 0,
+      "example": 4798368973,
+      "faces": 894,
+      "max_phase": "209/972",
+      "min_phase": "1/3888",
+      "mu_compatible": 0,
+      "nearest_fraction": "209/972",
+      "nearest_ratio": [
+        1.0,
+        142.11506122515766,
+        2476.7820225192254
+      ]
+    },
+    "extrema_by_update": [
+      {
+        "distinct_magnitudes": 1,
+        "exact_two_ninths": 0,
+        "example": 4096469572,
+        "faces": 16,
+        "max_phase": "1/6",
+        "min_phase": "1/6",
+        "mu_compatible": 0,
+        "nearest_fraction": "1/6",
+        "nearest_ratio": [
+          1.0,
+          25.842761318874377,
+          579.0686110347123
+        ]
+      },
+      {
+        "distinct_magnitudes": 11,
+        "exact_two_ninths": 0,
+        "example": 4798368973,
+        "faces": 16,
+        "max_phase": "209/972",
+        "min_phase": "31/162",
+        "mu_compatible": 0,
+        "nearest_fraction": "209/972",
+        "nearest_ratio": [
+          1.0,
+          142.11506122515766,
+          2476.7820225192254
+        ]
+      },
+      {
+        "distinct_magnitudes": 16,
+        "exact_two_ninths": 0,
+        "example": 4798368973,
+        "faces": 16,
+        "max_phase": "1027/8748",
+        "min_phase": "157/2916",
+        "mu_compatible": 0,
+        "nearest_fraction": "1027/8748",
+        "nearest_ratio": [
+          1.0,
+          8.175659740725786,
+          242.81061395973472
+        ]
+      }
+    ],
+    "extreme_records": [
+      {
+        "face_id": 4096469572,
+        "flux": [
+          "0",
+          "3",
+          "229/60",
+          "6269/3240"
+        ],
+        "lower_z": false,
+        "neighbours": [
+          [
+            1,
+            6,
+            0
+          ],
+          [
+            1,
+            6,
+            3
+          ],
+          [
+            1,
+            12,
+            3
+          ],
+          [
+            1,
+            24,
+            -3
+          ],
+          [
+            2,
+            30,
+            3
+          ]
+        ],
+        "primary_circulation_thirds": -9,
+        "sources": [
+          [
+            1365489859,
+            1365489858,
+            "no_booked_terminal",
+            null
+          ],
+          [
+            1365489870,
+            1365489871,
+            "no_booked_terminal",
+            null
+          ],
+          [
+            1365489868,
+            1365489857,
+            "no_booked_terminal",
+            null
+          ]
+        ]
+      },
+      {
+        "face_id": 4373174596,
+        "flux": [
+          "0",
+          "-3",
+          "-34/9",
+          "-5315/2916"
+        ],
+        "lower_z": false,
+        "neighbours": [
+          [
+            1,
+            6,
+            -3
+          ],
+          [
+            1,
+            6,
+            0
+          ],
+          [
+            1,
+            6,
+            0
+          ],
+          [
+            1,
+            12,
+            -3
+          ],
+          [
+            1,
+            18,
+            -3
+          ],
+          [
+            1,
+            36,
+            -3
+          ]
+        ],
+        "primary_circulation_thirds": 9,
+        "sources": [
+          [
+            1457724867,
+            1457724866,
+            "no_booked_terminal",
+            null
+          ],
+          [
+            1457724878,
+            1457724879,
+            "original_partner",
+            null
+          ],
+          [
+            1457724876,
+            1457724865,
+            "no_booked_terminal",
+            null
+          ]
+        ]
+      },
+      {
+        "face_id": 4373280460,
+        "flux": [
+          "0",
+          "3",
+          "101/27",
+          "145/81"
+        ],
+        "lower_z": false,
+        "neighbours": [
+          [
+            1,
+            6,
+            0
+          ],
+          [
+            1,
+            6,
+            0
+          ],
+          [
+            1,
+            6,
+            0
+          ],
+          [
+            1,
+            6,
+            3
+          ],
+          [
+            1,
+            6,
+            3
+          ],
+          [
+            1,
+            18,
+            3
+          ]
+        ],
+        "primary_circulation_thirds": -9,
+        "sources": [
+          [
+            1457760155,
+            1457760154,
+            "original_partner",
+            null
+          ],
+          [
+            1457760157,
+            1457760159,
+            "original_partner",
+            null
+          ],
+          [
+            1457760158,
+            1457760153,
+            "no_booked_terminal",
+            null
+          ]
+        ]
+      },
+      {
+        "face_id": 4410695616,
+        "flux": [
+          "0",
+          "-3",
+          "-203/54",
+          "-3479/1944"
+        ],
+        "lower_z": false,
+        "neighbours": [
+          [
+            1,
+            6,
+            -3
+          ],
+          [
+            1,
+            6,
+            -3
+          ],
+          [
+            1,
+            6,
+            0
+          ],
+          [
+            1,
+            6,
+            0
+          ],
+          [
+            1,
+            18,
+            0
+          ],
+          [
+            1,
+            36,
+            -3
+          ]
+        ],
+        "primary_circulation_thirds": 9,
+        "sources": [
+          [
+            1470232384,
+            1470232192,
+            "no_booked_terminal",
+            null
+          ],
+          [
+            1470233664,
+            1470234368,
+            "no_booked_terminal",
+            null
+          ],
+          [
+            1470233984,
+            1470231872,
+            "transverse",
+            1470231875
+          ]
+        ]
+      },
+      {
+        "face_id": 4555669731,
+        "flux": [
+          "0",
+          "-3",
+          "-11/3",
+          "-1421/891"
+        ],
+        "lower_z": false,
+        "neighbours": [
+          [
+            1,
+            6,
+            -3
+          ],
+          [
+            1,
+            6,
+            -3
+          ],
+          [
+            1,
+            6,
+            -3
+          ],
+          [
+            1,
+            6,
+            0
+          ],
+          [
+            1,
+            6,
+            0
+          ],
+          [
+            1,
+            6,
+            0
+          ]
+        ],
+        "primary_circulation_thirds": 9,
+        "sources": [
+          [
+            1518556588,
+            1518556582,
+            "no_booked_terminal",
+            null
+          ],
+          [
+            1518556953,
+            1518556958,
+            "upper_z",
+            1518556955
+          ],
+          [
+            1518556946,
+            1518556577,
+            "no_booked_terminal",
+            null
+          ]
+        ]
+      },
+      {
+        "face_id": 4666018047,
+        "flux": [
+          "0",
+          "-3",
+          "-11/3",
+          "-467/297"
+        ],
+        "lower_z": false,
+        "neighbours": [
+          [
+            1,
+            6,
+            -3
+          ],
+          [
+            1,
+            6,
+            -3
+          ],
+          [
+            1,
+            6,
+            0
+          ],
+          [
+            1,
+            66,
+            0
+          ],
+          [
+            2,
+            12,
+            -3
+          ]
+        ],
+        "primary_circulation_thirds": 9,
+        "sources": [
+          [
+            1555339357,
+            1555339354,
+            "no_booked_terminal",
+            null
+          ],
+          [
+            1555339377,
+            1555339388,
+            "no_booked_terminal",
+            null
+          ],
+          [
+            1555339382,
+            1555339349,
+            "no_booked_terminal",
+            null
+          ]
+        ]
+      },
+      {
+        "disconnected_owner_offsets": [
+          1558131260,
+          1558131262,
+          1558131263
+        ],
+        "face_id": 4674393709,
+        "flux": [
+          "0",
+          "3",
+          "11/3",
+          "511/324"
+        ],
+        "lower_z": false,
+        "neighbours": [
+          [
+            1,
+            6,
+            0
+          ],
+          [
+            1,
+            6,
+            0
+          ],
+          [
+            1,
+            6,
+            3
+          ],
+          [
+            1,
+            6,
+            3
+          ],
+          [
+            1,
+            6,
+            3
+          ],
+          [
+            1,
+            48,
+            0
+          ]
+        ],
+        "primary_circulation_thirds": -9,
+        "sources": [
+          [
+            1558131236,
+            1558131239,
+            "original_partner",
+            null
+          ],
+          [
+            1558131237,
+            1558131258,
+            "no_booked_terminal",
+            null
+          ],
+          [
+            1558131259,
+            1558131256,
+            "no_booked_terminal",
+            null
+          ]
+        ]
+      },
+      {
+        "face_id": 4677086668,
+        "flux": [
+          "0",
+          "3",
+          "11/3",
+          "167/108"
+        ],
+        "lower_z": false,
+        "neighbours": [
+          [
+            1,
+            6,
+            0
+          ],
+          [
+            1,
+            6,
+            3
+          ],
+          [
+            2,
+            18,
+            3
+          ],
+          [
+            2,
+            18,
+            6
+          ]
+        ],
+        "primary_circulation_thirds": -9,
+        "sources": [
+          [
+            1559028889,
+            1559028891,
+            "original_partner",
+            null
+          ],
+          [
+            1559028890,
+            1559028893,
+            "no_booked_terminal",
+            null
+          ],
+          [
+            1559028895,
+            1559028894,
+            "original_partner",
+            null
+          ]
+        ]
+      },
+      {
+        "face_id": 4688662384,
+        "flux": [
+          "0",
+          "3",
+          "103/27",
+          "472/243"
+        ],
+        "lower_z": false,
+        "neighbours": [
+          [
+            1,
+            6,
+            0
+          ],
+          [
+            1,
+            6,
+            0
+          ],
+          [
+            1,
+            6,
+            3
+          ],
+          [
+            1,
+            18,
+            0
+          ],
+          [
+            2,
+            18,
+            3
+          ]
+        ],
+        "primary_circulation_thirds": -9,
+        "sources": [
+          [
+            1562887461,
+            1562887463,
+            "original_partner",
+            null
+          ],
+          [
+            1562887462,
+            1562887468,
+            "no_booked_terminal",
+            null
+          ],
+          [
+            1562887471,
+            1562887469,
+            "original_partner",
+            null
+          ]
+        ]
+      },
+      {
+        "face_id": 4689025900,
+        "flux": [
+          "0",
+          "-3",
+          "-197/54",
+          "-1115/729"
+        ],
+        "lower_z": false,
+        "neighbours": [
+          [
+            1,
+            6,
+            -3
+          ],
+          [
+            1,
+            6,
+            -3
+          ],
+          [
+            1,
+            6,
+            -3
+          ],
+          [
+            1,
+            6,
+            0
+          ],
+          [
+            1,
+            6,
+            0
+          ],
+          [
+            1,
+            36,
+            -3
+          ]
+        ],
+        "primary_circulation_thirds": 9,
+        "sources": [
+          [
+            1563008633,
+            1563008635,
+            "no_booked_terminal",
+            null
+          ],
+          [
+            1563008634,
+            1563008637,
+            "no_booked_terminal",
+            null
+          ],
+          [
+            1563008639,
+            1563008638,
+            "original_partner",
+            null
+          ]
+        ]
+      },
+      {
+        "face_id": 4699078009,
+        "flux": [
+          "0",
+          "-3",
+          "-341/90",
+          "-29621/16200"
+        ],
+        "lower_z": false,
+        "neighbours": [
+          [
+            1,
+            6,
+            -3
+          ],
+          [
+            1,
+            12,
+            0
+          ],
+          [
+            2,
+            24,
+            -3
+          ],
+          [
+            2,
+            30,
+            -3
+          ]
+        ],
+        "primary_circulation_thirds": 9,
+        "sources": [
+          [
+            1566359336,
+            1566359339,
+            "no_booked_terminal",
+            null
+          ],
+          [
+            1566359337,
+            1566359526,
+            "no_booked_terminal",
+            null
+          ],
+          [
+            1566359527,
+            1566359524,
+            "no_booked_terminal",
+            null
+          ]
+        ]
+      },
+      {
+        "face_id": 4715882031,
+        "flux": [
+          "0",
+          "3",
+          "169/45",
+          "29317/16200"
+        ],
+        "lower_z": false,
+        "neighbours": [
+          [
+            1,
+            6,
+            0
+          ],
+          [
+            1,
+            6,
+            0
+          ],
+          [
+            1,
+            6,
+            3
+          ],
+          [
+            1,
+            6,
+            3
+          ],
+          [
+            2,
+            60,
+            3
+          ]
+        ],
+        "primary_circulation_thirds": -9,
+        "sources": [
+          [
+            1571960677,
+            1571960685,
+            "transverse",
+            1571960679
+          ],
+          [
+            1571960682,
+            1571960693,
+            "no_booked_terminal",
+            null
+          ],
+          [
+            1571960701,
+            1571960698,
+            "transverse",
+            1571960699
+          ]
+        ]
+      },
+      {
+        "face_id": 4796369280,
+        "flux": [
+          "0",
+          "-3",
+          "-31/9",
+          "-157/162"
+        ],
+        "lower_z": false,
+        "neighbours": [
+          [
+            1,
+            6,
+            -6
+          ],
+          [
+            1,
+            6,
+            -3
+          ],
+          [
+            1,
+            6,
+            -3
+          ],
+          [
+            1,
+            12,
+            0
+          ],
+          [
+            2,
+            12,
+            -3
+          ]
+        ],
+        "primary_circulation_thirds": 9,
+        "sources": [
+          [
+            1598795840,
+            1598796544,
+            "no_booked_terminal",
+            null
+          ],
+          [
+            1598796160,
+            1598790208,
+            "no_booked_terminal",
+            null
+          ],
+          [
+            1598790528,
+            1598789760,
+            "no_booked_terminal",
+            null
+          ]
+        ]
+      },
+      {
+        "face_id": 4798065290,
+        "flux": [
+          "0",
+          "-3",
+          "-11/3",
+          "-127/81"
+        ],
+        "lower_z": false,
+        "neighbours": [
+          [
+            1,
+            6,
+            -3
+          ],
+          [
+            1,
+            6,
+            -3
+          ],
+          [
+            1,
+            6,
+            -3
+          ],
+          [
+            1,
+            6,
+            0
+          ],
+          [
+            1,
+            12,
+            0
+          ],
+          [
+            1,
+            12,
+            0
+          ]
+        ],
+        "primary_circulation_thirds": 9,
+        "sources": [
+          [
+            1599355096,
+            1599355120,
+            "no_booked_terminal",
+            null
+          ],
+          [
+            1599355123,
+            1599355121,
+            "no_booked_terminal",
+            null
+          ],
+          [
+            1599355098,
+            1599355099,
+            "original_partner",
+            null
+          ]
+        ]
+      },
+      {
+        "face_id": 4798368973,
+        "flux": [
+          "0",
+          "-3",
+          "-209/54",
+          "-1027/486"
+        ],
+        "lower_z": false,
+        "neighbours": [
+          [
+            1,
+            6,
+            -3
+          ],
+          [
+            1,
+            6,
+            -3
+          ],
+          [
+            1,
+            6,
+            0
+          ],
+          [
+            1,
+            6,
+            3
+          ],
+          [
+            1,
+            12,
+            0
+          ],
+          [
+            1,
+            36,
+            -3
+          ]
+        ],
+        "primary_circulation_thirds": 9,
+        "sources": [
+          [
+            1599456324,
+            1599456327,
+            "no_booked_terminal",
+            null
+          ],
+          [
+            1599456325,
+            1599456370,
+            "no_booked_terminal",
+            null
+          ],
+          [
+            1599456371,
+            1599456368,
+            "no_booked_terminal",
+            null
+          ]
+        ]
+      },
+      {
+        "face_id": 4809990700,
+        "flux": [
+          "0",
+          "3",
+          "34/9",
+          "131/72"
+        ],
+        "lower_z": false,
+        "neighbours": [
+          [
+            1,
+            6,
+            0
+          ],
+          [
+            1,
+            6,
+            3
+          ],
+          [
+            1,
+            12,
+            3
+          ],
+          [
+            1,
+            12,
+            3
+          ],
+          [
+            1,
+            18,
+            0
+          ],
+          [
+            1,
+            24,
+            0
+          ]
+        ],
+        "primary_circulation_thirds": -9,
+        "sources": [
+          [
+            1603330235,
+            1603330234,
+            "no_booked_terminal",
+            null
+          ],
+          [
+            1603330237,
+            1603330239,
+            "no_booked_terminal",
+            null
+          ],
+          [
+            1603330238,
+            1603330233,
+            "no_booked_terminal",
+            null
+          ]
+        ]
+      }
+    ],
+    "incomplete_neighbourhoods": [
+      4332531904,
+      4493452333
+    ],
+    "lower_z_second": {
+      "distinct_magnitudes": 19,
+      "exact_two_ninths": 0,
+      "example": 4360436835,
+      "faces": 41,
+      "max_phase": "47/324",
+      "min_phase": "0",
+      "mu_compatible": 0,
+      "nearest_fraction": "47/324",
+      "nearest_ratio": [
+        1.0,
+        14.993993449046979,
+        378.80354766288684
+      ]
+    },
+    "named_example": {
+      "face_id": 4096602096,
+      "flux": [
+        "0",
+        "-1",
+        "-35/27",
+        "-1051/1458"
+      ],
+      "lower_z": true,
+      "neighbours": [
+        [
+          1,
+          6,
+          0
+        ],
+        [
+          1,
+          6,
+          0
+        ],
+        [
+          1,
+          6,
+          0
+        ],
+        [
+          1,
+          6,
+          0
+        ],
+        [
+          1,
+          6,
+          0
+        ],
+        [
+          1,
+          18,
+          -3
+        ]
+      ],
+      "primary_circulation_thirds": 3,
+      "sources": [
+        [
+          1365534032,
+          1365534160,
+          "no_booked_terminal",
+          null
+        ],
+        [
+          1365534112,
+          1365534480,
+          "lower_z",
+          1365534115
+        ],
+        [
+          1365534656,
+          1365534560,
+          "no_booked_terminal",
+          null
+        ]
+      ]
+    },
+    "original_counts": {
+      "-3": 327,
+      "-6": 118,
+      "-9": 7,
+      "0": 450,
+      "3": 316,
+      "6": 118,
+      "9": 9,
+      "unread": 784
+    },
+    "second_interval_only": [
+      {
+        "angle_upper_bound": "1/9",
+        "below_benchmark": true,
+        "face_id": 4332531904
+      },
+      {
+        "angle_upper_bound": "5/27",
+        "below_benchmark": true,
+        "face_id": 4493452333
+      }
+    ]
+  },
+  "full_face_record_sha256": "f2d2530b03930a91beca8cf1e052449196352e04341ca72901b13c9fb7801838",
+  "gaussian": {
+    "balanced_mu_tau_ratio_ceiling": [
+      1.0,
+      74.97549414511651,
+      1408.797384701748
+    ],
+    "balanced_phase_bound": 0.6002830669264718,
+    "empirical_cycle_phase_box": [
+      0.6666554958073034,
+      0.666693077077218
+    ],
+    "empirical_link_modulus_box": [
+      0.7070706469250672,
+      0.7071382428605905
+    ],
+    "least_additional_cycle_angle_if_factorized": 0.06628391611638301,
+    "max_gaussian_phase_at_empirical_modulus": [
+      0.6002060035930097,
+      0.6003715796909204
+    ],
+    "saturating_control_cycle_phase": 0.6002830669264716
+  },
+  "intact_birth": {
+    "isolated_extreme_example_overlaps": [
+      0.8116615698729898,
+      0.5457399658724401
+    ],
+    "maximum_second_overlap_at_exact_balance": 0.5303300858899106,
+    "maximum_second_overlap_over_lab_moduli": 0.5304264425524797,
+    "sharp_levels": [
+      0.5,
+      0.5,
+      2.0
+    ],
+    "sharp_overlaps": [
+      0.5,
+      0.5
+    ]
+  },
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "return_comparison": {
+    "equal_odd_exchange": {
+      "levels": [
+        -0.0,
+        1.5,
+        1.5
+      ],
+      "moments": [
+        1.0,
+        1.5,
+        2.25
+      ],
+      "u": 0.25,
+      "v": -0.125
+    },
+    "planted_control": {
+      "levels": [
+        0.3535898384862,
+        1.0464101615138,
+        1.6
+      ],
+      "moments": [
+        1.0,
+        1.2600000000000002,
+        1.7620000000000005
+      ],
+      "u": 0.13000000000000012,
+      "v": -0.009000000000000119
+    },
+    "quiet_comparison": {
+      "levels": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "moments": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "u": 0.0,
+      "v": 0.0
+    }
+  },
+  "same_stock": {
+    "archived_lower_receiver": 1365534115,
+    "area_weighted_crosschecks": [
+      {
+        "face_id": 4096469572,
+        "second_flux": "229/60"
+      },
+      {
+        "face_id": 4096602096,
+        "second_flux": "-35/27"
+      },
+      {
+        "face_id": 4373174596,
+        "second_flux": "-34/9"
+      },
+      {
+        "face_id": 4373280460,
+        "second_flux": "101/27"
+      },
+      {
+        "face_id": 4410695616,
+        "second_flux": "-203/54"
+      },
+      {
+        "face_id": 4555669731,
+        "second_flux": "-11/3"
+      },
+      {
+        "face_id": 4666018047,
+        "second_flux": "-11/3"
+      },
+      {
+        "face_id": 4674393709,
+        "second_flux": "11/3"
+      },
+      {
+        "face_id": 4677086668,
+        "second_flux": "11/3"
+      },
+      {
+        "face_id": 4688662384,
+        "second_flux": "103/27"
+      },
+      {
+        "face_id": 4689025900,
+        "second_flux": "-197/54"
+      },
+      {
+        "face_id": 4699078009,
+        "second_flux": "-341/90"
+      },
+      {
+        "face_id": 4715882031,
+        "second_flux": "169/45"
+      },
+      {
+        "face_id": 4796369280,
+        "second_flux": "-31/9"
+      },
+      {
+        "face_id": 4798065290,
+        "second_flux": "-11/3"
+      },
+      {
+        "face_id": 4798368973,
+        "second_flux": "-209/54"
+      },
+      {
+        "face_id": 4809990700,
+        "second_flux": "34/9"
+      }
+    ],
+    "face": 4096602096,
+    "holder_offsets": [
+      1365534112,
+      1365534480,
+      1365534656,
+      1365534560,
+      1365534032,
+      1365534160
+    ],
+    "intact_pair": [
+      {
+        "amplitude_halves": 1,
+        "coin": 0,
+        "electric_winding": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "moving_charge": 0,
+        "parked_charge": -3
+      },
+      {
+        "amplitude_halves": -1,
+        "coin": 0,
+        "electric_winding": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "moving_charge": -3,
+        "parked_charge": 0
+      },
+      {
+        "amplitude_halves": 1,
+        "coin": 1,
+        "electric_winding": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "moving_charge": 0,
+        "parked_charge": -3
+      },
+      {
+        "amplitude_halves": -1,
+        "coin": 1,
+        "electric_winding": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "moving_charge": -3,
+        "parked_charge": 0
+      }
+    ],
+    "isolated": {
+      "blank": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "named": [
+        "0",
+        "-1",
+        "-4/3",
+        "-7/9"
+      ],
+      "negative_extreme": [
+        "0",
+        "3",
+        "4",
+        "7/3"
+      ],
+      "positive_extreme": [
+        "0",
+        "-3",
+        "-4",
+        "-7/3"
+      ]
+    },
+    "kernel_sha256": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916",
+    "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+    "parked_sibling": 1365534483,
+    "replay": {
+      "charged": [
+        {
+          "arrivals": [
+            2,
+            4,
+            0
+          ],
+          "geometric_winding": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "launch": 0,
+          "received": 3,
+          "translated_cycle_agrees": true,
+          "transposition_outputs": [
+            1,
+            0,
+            2
+          ],
+          "turn_restored": true,
+          "unchanged_quiet": true
+        },
+        {
+          "arrivals": [
+            4,
+            0,
+            2
+          ],
+          "geometric_winding": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "launch": 2,
+          "received": 5,
+          "translated_cycle_agrees": true,
+          "transposition_outputs": [
+            0,
+            2,
+            1
+          ],
+          "turn_restored": true,
+          "unchanged_quiet": true
+        },
+        {
+          "arrivals": [
+            0,
+            2,
+            4
+          ],
+          "geometric_winding": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "launch": 4,
+          "received": 1,
+          "translated_cycle_agrees": true,
+          "transposition_outputs": [
+            2,
+            1,
+            0
+          ],
+          "turn_restored": true,
+          "unchanged_quiet": true
+        }
+      ],
+      "neutral": [
+        {
+          "arrivals": [
+            2,
+            4,
+            0
+          ],
+          "geometric_winding": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "launch": 0,
+          "received": 3,
+          "translated_cycle_agrees": true,
+          "transposition_outputs": [
+            1,
+            0,
+            2
+          ],
+          "turn_restored": true,
+          "unchanged_quiet": true
+        },
+        {
+          "arrivals": [
+            4,
+            0,
+            2
+          ],
+          "geometric_winding": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "launch": 2,
+          "received": 5,
+          "translated_cycle_agrees": true,
+          "transposition_outputs": [
+            0,
+            2,
+            1
+          ],
+          "turn_restored": true,
+          "unchanged_quiet": true
+        },
+        {
+          "arrivals": [
+            0,
+            2,
+            4
+          ],
+          "geometric_winding": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "launch": 4,
+          "received": 1,
+          "translated_cycle_agrees": true,
+          "transposition_outputs": [
+            2,
+            1,
+            0
+          ],
+          "turn_restored": true,
+          "unchanged_quiet": true
+        }
+      ]
+    }
+  },
+  "unequal_intact_birth": {
+    "all_phase_exclusion": {
+      "c5_hexagon_visibility_ceiling": 0.7492555730849976,
+      "cosine": [
+        -1,
+        1
+      ],
+      "level1_hexagons": 11,
+      "level1_visibility_range": [
+        0.7196732462283644,
+        0.7206998437332224
+      ],
+      "rational_rectangles_excluded": 59,
+      "visibility": [
+        0,
+        "3/4"
+      ]
+    },
+    "excluded_abs_phase_radians_up_to": 0.8410686705679303,
+    "excluded_cosine": [
+      "2/3",
+      "1"
+    ],
+    "excluded_visibility": [
+      0,
+      1
+    ],
+    "fitted_phase": 0.9244074969982733,
+    "fitted_ratios": [
+      1.0,
+      206.7682827084675,
+      3477.3652619063478
+    ],
+    "fitted_visibility": 0.7749026208985462,
+    "rational_rectangles_excluded": 34
+  },
+  "weak_single": {
+    "conditioned_loop_principal_phase": -7.184234312244522e-18,
+    "conditioned_rank": 1,
+    "negative_herald_probabilities": [
+      1.0,
+      0.9330127018922192,
+      0.9515275357263053
+    ],
+    "ports": [
+      2,
+      8
+    ],
+    "raw_eigenvalues": [
+      -0.0,
+      0.052858681822,
+      2.947141318178
+    ],
+    "source": 1365534112,
+    "weak_cycle_phase": 0.04474574192771965
+  },
+  "winding": {
+    "all_visibility_lab_witness_box": [
+      0.07319008296191735,
+      0.07328894846474464
+    ],
+    "fit_mu_conditional_ratios": [
+      1.0,
+      206.7682827084671,
+      5032.175393309605
+    ],
+    "fit_mu_visibility": 0.8409953507911638,
+    "individual_directional_phases": [
+      "2/3",
+      "2/3",
+      "-4/3"
+    ],
+    "overlap_magnitudes": [
+      0.7150447172574464,
+      0.7150447172574464,
+      0.2614163880174532
+    ],
+    "quadrature_probabilities": [
+      [
+        0.780972267089241,
+        0.27891896950172856
+      ],
+      [
+        0.780972267089241,
+        0.27891896950172856
+      ],
+      [
+        0.5307474783694291,
+        0.6270402477758305
+      ]
+    ],
+    "staggered_loops": {
+      "cyclic_phase": "1/3",
+      "overlaps": [
+        0.7996294886770353,
+        0.7996294886770353,
+        0.4745653281678004
+      ],
+      "phases": [
+        "1",
+        "2/3",
+        "-4/3"
+      ],
+      "supplied_square_energy_ratios": [
+        1.0,
+        118.78090115427743,
+        2128.8472067430625
+      ]
+    },
+    "supplied_square_energy_ratios": [
+      1.0,
+      44.2188693452451,
+      374.8221454696682
+    ],
+    "three_path_product_phase": "0",
+    "visibility": 0.7150447172574464
+  }
+}

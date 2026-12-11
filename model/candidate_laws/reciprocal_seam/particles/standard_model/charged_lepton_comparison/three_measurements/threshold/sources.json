@@ -1,0 +1,234 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "native_input_sha256": {
+    "keys.u64": "7a376925a8e98be2a0040f5eb4d72857b5b9478c79c51f7ceb95f17163bb26ea",
+    "core-mask.u8": "8c8eef54ff1cb05009fd460ea4a89a3ebe7f5e86e9ac52df57de6445eaf708b6",
+    "neighbors.u32": "51b24258b51baea9f8a2e44f865edda062a5afcb1b9248e3c4a25ef59f705d32",
+    "reverse.u8": "23a6996aad953b8dfdef24a78135a4992f1c01639afe548077f387c0acaa1432",
+    "rows.u8": "d37f8f258e8775300e87bc6a7cb09c6c1f760f27b807781aa3e7bf3e1c6ee270",
+    "electric.i8": "9e51a4802697cf7e60c8750663a84fcc2a8c2ae604e489609bfa94d2c5ec4278",
+    "ports.u8": "875401eb7e66e01c1860f7ddba03a4fee3e9e6e16572db42f4bab590355d3afd",
+    "geometry.json": "255cfe0949d7e4f33e6dcfe34f56e9f131d78d9edd5c96df4d3cac7c7792fa63"
+  },
+  "address_base": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529355951472640",
+  "face": 4096602096,
+  "rim": [
+    1365534112,
+    1365534480,
+    1365534656,
+    1365534560,
+    1365534032,
+    1365534160
+  ],
+  "gateways": [
+    {
+      "owners": [
+        1365534112,
+        1365534480
+      ],
+      "slots": [
+        0,
+        2
+      ],
+      "ports": [
+        8,
+        10
+      ],
+      "primary_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "owners": [
+        1365534480,
+        1365534656
+      ],
+      "slots": [
+        0,
+        2
+      ],
+      "ports": [
+        3,
+        0
+      ],
+      "primary_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "owners": [
+        1365534656,
+        1365534560
+      ],
+      "slots": [
+        0,
+        2
+      ],
+      "ports": [
+        2,
+        1
+      ],
+      "primary_thirds": [
+        3,
+        -3
+      ]
+    },
+    {
+      "owners": [
+        1365534560,
+        1365534032
+      ],
+      "slots": [
+        0,
+        2
+      ],
+      "ports": [
+        10,
+        8
+      ],
+      "primary_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "owners": [
+        1365534032,
+        1365534160
+      ],
+      "slots": [
+        0,
+        2
+      ],
+      "ports": [
+        0,
+        3
+      ],
+      "primary_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "owners": [
+        1365534160,
+        1365534112
+      ],
+      "slots": [
+        0,
+        2
+      ],
+      "ports": [
+        1,
+        2
+      ],
+      "primary_thirds": [
+        0,
+        0
+      ]
+    }
+  ],
+  "external_supports": [
+    {
+      "owners": [
+        1365534112,
+        1365534115
+      ],
+      "slots": [
+        1,
+        2
+      ],
+      "ports": [
+        0,
+        3
+      ],
+      "primary_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "owners": [
+        1365534656,
+        1365534659
+      ],
+      "slots": [
+        1,
+        2
+      ],
+      "ports": [
+        8,
+        10
+      ],
+      "primary_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "owners": [
+        1365534032,
+        1365534035
+      ],
+      "slots": [
+        1,
+        2
+      ],
+      "ports": [
+        2,
+        1
+      ],
+      "primary_thirds": [
+        0,
+        0
+      ]
+    }
+  ],
+  "births": [
+    {
+      "index": 0,
+      "precursor_loads": [
+        0,
+        2
+      ],
+      "rank": 17,
+      "original_terminal": "lower_z",
+      "terminal_receipt": {
+        "source": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357317006752",
+        "partner": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357317007120",
+        "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357317006755",
+        "source_row": 1686946,
+        "partner_row": 1687314,
+        "receiver_row": 1686949,
+        "active_axis": "Z",
+        "corrected_active": 0,
+        "booked_outward_thirds": 1,
+        "booked_returned_thirds": 0
+      }
+    },
+    {
+      "index": 2,
+      "precursor_loads": [
+        2,
+        0
+      ],
+      "rank": 28,
+      "original_terminal": "no_booked_terminal",
+      "terminal_receipt": null
+    },
+    {
+      "index": 4,
+      "precursor_loads": [
+        2,
+        0
+      ],
+      "rank": 26,
+      "original_terminal": "no_booked_terminal",
+      "terminal_receipt": null
+    }
+  ]
+}

@@ -1,0 +1,944 @@
+{
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "face": 4096602096,
+  "stations": [
+    1365534112,
+    1365534480,
+    1365534656
+  ],
+  "ports": [
+    [
+      8,
+      10
+    ],
+    [
+      3,
+      0
+    ]
+  ],
+  "native": {
+    "kernel_sha256": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916",
+    "field_reader_sha256": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+    "branches_checked": 4,
+    "all_inverses_restored": true,
+    "readings": [
+      {
+        "owner": 1365534112,
+        "charge_thirds": -3,
+        "twice_fluxes": [
+          -3,
+          -3,
+          -3,
+          -1,
+          1,
+          3,
+          0
+        ],
+        "four_times_sum_flux_squared": 38
+      },
+      {
+        "owner": 1365534480,
+        "charge_thirds": -3,
+        "twice_fluxes": [
+          3,
+          -3,
+          -3,
+          -1,
+          1,
+          3,
+          0
+        ],
+        "four_times_sum_flux_squared": 38
+      },
+      {
+        "owner": 1365534656,
+        "charge_thirds": -3,
+        "twice_fluxes": [
+          3,
+          3,
+          -3,
+          -1,
+          1,
+          3,
+          0
+        ],
+        "four_times_sum_flux_squared": 38
+      }
+    ]
+  },
+  "calibration": {
+    "charged_dimer_phase_plates": [
+      {
+        "angle": 0.0,
+        "odd": 0.0,
+        "left_after_half": 0.5,
+        "decoded": -0.0
+      },
+      {
+        "angle": 0.5235987756,
+        "odd": 0.06698729811,
+        "left_after_half": 0.25,
+        "decoded": 0.5235987756
+      },
+      {
+        "angle": 1.0471975512,
+        "odd": 0.25,
+        "left_after_half": 0.06698729811,
+        "decoded": 1.0471975512
+      },
+      {
+        "angle": 1.57079632679,
+        "odd": 0.5,
+        "left_after_half": 0.0,
+        "decoded": 1.57079632679
+      },
+      {
+        "angle": 2.35619449019,
+        "odd": 0.85355339059,
+        "left_after_half": 0.14644660941,
+        "decoded": 2.35619449019
+      },
+      {
+        "angle": -1.57079632679,
+        "odd": 0.5,
+        "left_after_half": 1.0,
+        "decoded": -1.57079632679
+      }
+    ],
+    "neutral_clock_at_pi_over_eight": 0.03806023374
+  },
+  "current_sampler": {
+    "generator": "PCG64",
+    "seed": 4096602096,
+    "draws_per_band": 1048576
+  },
+  "inlets_alignment_phase_to_remove": [
+    2.60917341342,
+    -2.88861373036,
+    -1.31781740357
+  ],
+  "earlier_three_cyclic_modes_curvatures": [
+    0.11111111111,
+    0.11111111111,
+    0.11111111111
+  ],
+  "band_records": {
+    "5": {
+      "gateway_occupancy": "1/12",
+      "overlap_between_middle_ports": "1/12",
+      "curvature": "1/18",
+      "inverse_curvature": "18",
+      "inverse_curvature_numeric": 18.0,
+      "opposite_terminal_phase_curvature": "0",
+      "zero_gradient_energy_above_40": 0.88888888889,
+      "zero_gradient_energy_variance": 6.32098765432,
+      "duration": 0.39269908169872414,
+      "neutral_dimer_transfer_probability": 0.03806023374,
+      "graduated_readings": [
+        {
+          "gradient": "0",
+          "work": 0.0,
+          "signed_current": 0.0,
+          "signed_position_slope": 0.0,
+          "odd_and_load_contrast": [
+            [
+              0.0,
+              5.0
+            ],
+            [
+              0.0,
+              0.05555555556
+            ],
+            [
+              0.0,
+              0.05555555556
+            ]
+          ],
+          "after_quarter_of_neutral_half_transfer": {
+            "owner": [
+              0.33333213235,
+              0.3333357353,
+              0.33333213235
+            ],
+            "same_local_band": 0.81014058114,
+            "overlap_with_launch": 0.80862737038
+          }
+        },
+        {
+          "gradient": "pi/6",
+          "work": 0.00744303312,
+          "signed_current": 0.02777777778,
+          "signed_position_slope": 0.02777777777,
+          "odd_and_load_contrast": [
+            [
+              0.0,
+              5.0
+            ],
+            [
+              0.00372151656,
+              0.05555555556
+            ],
+            [
+              0.00372151656,
+              0.05555555556
+            ]
+          ],
+          "after_quarter_of_neutral_half_transfer": {
+            "owner": [
+              0.33040476677,
+              0.33333924695,
+              0.33625598628
+            ],
+            "same_local_band": 0.81217959008,
+            "overlap_with_launch": 0.81069325776
+          }
+        },
+        {
+          "gradient": "pi/3",
+          "work": 0.02777777778,
+          "signed_current": 0.04811252243,
+          "signed_position_slope": 0.04811252242,
+          "odd_and_load_contrast": [
+            [
+              0.0,
+              5.0
+            ],
+            [
+              0.01388888889,
+              0.05555555556
+            ],
+            [
+              0.01388888889,
+              0.05555555556
+            ]
+          ],
+          "after_quarter_of_neutral_half_transfer": {
+            "owner": [
+              0.32826017695,
+              0.33334788122,
+              0.33839194183
+            ],
+            "same_local_band": 0.8177610683,
+            "overlap_with_launch": 0.81635292319
+          }
+        },
+        {
+          "gradient": "pi/2",
+          "work": 0.05555555556,
+          "signed_current": 0.05555555556,
+          "signed_position_slope": 0.05555555555,
+          "odd_and_load_contrast": [
+            [
+              0.0,
+              5.0
+            ],
+            [
+              0.02777777778,
+              0.05555555556
+            ],
+            [
+              0.02777777778,
+              0.05555555556
+            ]
+          ],
+          "after_quarter_of_neutral_half_transfer": {
+            "owner": [
+              0.32747396374,
+              0.33335740509,
+              0.33916863118
+            ],
+            "same_local_band": 0.82541106763,
+            "overlap_with_launch": 0.82412091091
+          }
+        },
+        {
+          "gradient": "3pi/4",
+          "work": 0.09483926562,
+          "signed_current": 0.03928371007,
+          "signed_position_slope": 0.03928371006,
+          "odd_and_load_contrast": [
+            [
+              0.0,
+              5.0
+            ],
+            [
+              0.04741963281,
+              0.05555555556
+            ],
+            [
+              0.04741963281,
+              0.05555555556
+            ]
+          ],
+          "after_quarter_of_neutral_half_transfer": {
+            "owner": [
+              0.32918435526,
+              0.33336639776,
+              0.33744924698
+            ],
+            "same_local_band": 0.83628018085,
+            "overlap_with_launch": 0.83517872588
+          }
+        },
+        {
+          "gradient": "-pi/2",
+          "work": 0.05555555556,
+          "signed_current": -0.05555555556,
+          "signed_position_slope": -0.05555555555,
+          "odd_and_load_contrast": [
+            [
+              0.0,
+              5.0
+            ],
+            [
+              0.02777777778,
+              0.05555555556
+            ],
+            [
+              0.02777777778,
+              0.05555555556
+            ]
+          ],
+          "after_quarter_of_neutral_half_transfer": {
+            "owner": [
+              0.33916863118,
+              0.33335740509,
+              0.32747396374
+            ],
+            "same_local_band": 0.82541106763,
+            "overlap_with_launch": 0.82412091091
+          }
+        }
+      ],
+      "rank": 1,
+      "closed_local_excitation_energy": "0",
+      "signed_pi_over_two_draws": {
+        "minus": 0,
+        "miss": 931977,
+        "plus": 116599,
+        "mean": 0.05559873581,
+        "simultaneous_99_interval": [
+          0.05381338675,
+          0.05738408487
+        ]
+      }
+    },
+    "sqrt(5)": {
+      "gateway_occupancy": "1/4",
+      "overlap_between_middle_ports": "-sqrt(5)/20",
+      "curvature": "1/12 - sqrt(5)/60",
+      "inverse_curvature": "3*sqrt(5) + 15",
+      "inverse_curvature_numeric": 21.7082039325,
+      "opposite_terminal_phase_curvature": "sqrt(5)/60 + 1/12",
+      "zero_gradient_energy_above_40": 3.60256714421,
+      "zero_gradient_energy_variance": 13.6191498686,
+      "duration": 0.39269908169872414,
+      "neutral_dimer_transfer_probability": 0.03806023374,
+      "graduated_readings": [
+        {
+          "gradient": "0",
+          "work": 0.0,
+          "signed_current": 0.0,
+          "signed_position_slope": 0.0,
+          "odd_and_load_contrast": [
+            [
+              1.38196601125,
+              5.0
+            ],
+            [
+              0.0,
+              0.16666666667
+            ],
+            [
+              0.08726779962,
+              0.1
+            ]
+          ],
+          "after_quarter_of_neutral_half_transfer": {
+            "owner": [
+              0.33336551772,
+              0.33508972603,
+              0.33154475625
+            ],
+            "same_local_band": 0.39504459708,
+            "overlap_with_launch": 0.38779395669
+          }
+        },
+        {
+          "gradient": "pi/6",
+          "work": 0.00617161128,
+          "signed_current": 0.02303276685,
+          "signed_position_slope": 0.02303276685,
+          "odd_and_load_contrast": [
+            [
+              1.38196601125,
+              5.0
+            ],
+            [
+              0.01116454968,
+              0.16666666667
+            ],
+            [
+              0.08227486122,
+              0.1
+            ]
+          ],
+          "after_quarter_of_neutral_half_transfer": {
+            "owner": [
+              0.32163262442,
+              0.35213005376,
+              0.32623732182
+            ],
+            "same_local_band": 0.39879686379,
+            "overlap_with_launch": 0.38879451571
+          }
+        },
+        {
+          "gradient": "pi/3",
+          "work": 0.02303276685,
+          "signed_current": 0.03989392243,
+          "signed_position_slope": 0.03989392243,
+          "odd_and_load_contrast": [
+            [
+              1.38196601125,
+              5.0
+            ],
+            [
+              0.04166666667,
+              0.16666666667
+            ],
+            [
+              0.06863389981,
+              0.1
+            ]
+          ],
+          "after_quarter_of_neutral_half_transfer": {
+            "owner": [
+              0.31304221007,
+              0.36461302186,
+              0.32234476808
+            ],
+            "same_local_band": 0.40415886534,
+            "overlap_with_launch": 0.39155041958
+          }
+        },
+        {
+          "gradient": "pi/2",
+          "work": 0.04606553371,
+          "signed_current": 0.04606553371,
+          "signed_position_slope": 0.04606553371,
+          "odd_and_load_contrast": [
+            [
+              1.38196601125,
+              5.0
+            ],
+            [
+              0.08333333333,
+              0.16666666667
+            ],
+            [
+              0.05,
+              0.1
+            ]
+          ],
+          "after_quarter_of_neutral_half_transfer": {
+            "owner": [
+              0.30990167826,
+              0.36918261107,
+              0.32091571067
+            ],
+            "same_local_band": 0.40941045541,
+            "overlap_with_launch": 0.39536764362
+          }
+        },
+        {
+          "gradient": "3pi/4",
+          "work": 0.07863878497,
+          "signed_current": 0.03257325126,
+          "signed_position_slope": 0.03257325126,
+          "odd_and_load_contrast": [
+            [
+              1.38196601125,
+              5.0
+            ],
+            [
+              0.14225889843,
+              0.16666666667
+            ],
+            [
+              0.02364768617,
+              0.1
+            ]
+          ],
+          "after_quarter_of_neutral_half_transfer": {
+            "owner": [
+              0.31677912613,
+              0.35918646155,
+              0.32403441232
+            ],
+            "same_local_band": 0.41388634459,
+            "overlap_with_launch": 0.40086895382
+          }
+        },
+        {
+          "gradient": "-pi/2",
+          "work": 0.04606553371,
+          "signed_current": -0.04606553371,
+          "signed_position_slope": -0.04606553371,
+          "odd_and_load_contrast": [
+            [
+              1.38196601125,
+              5.0
+            ],
+            [
+              0.08333333333,
+              0.16666666667
+            ],
+            [
+              0.05,
+              0.1
+            ]
+          ],
+          "after_quarter_of_neutral_half_transfer": {
+            "owner": [
+              0.3567859846,
+              0.30104968303,
+              0.34216433237
+            ],
+            "same_local_band": 0.39991509426,
+            "overlap_with_launch": 0.39536764362
+          }
+        }
+      ],
+      "rank": 3,
+      "closed_local_excitation_energy": "5/2 - sqrt(5)/2",
+      "signed_pi_over_two_draws": {
+        "minus": 91763,
+        "miss": 768525,
+        "plus": 188288,
+        "mean": 0.0460267067,
+        "simultaneous_99_interval": [
+          0.04424135764,
+          0.04781205575
+        ]
+      }
+    },
+    "-1": {
+      "gateway_occupancy": "5/12",
+      "overlap_between_middle_ports": "-1/12",
+      "curvature": "1/9",
+      "inverse_curvature": "9",
+      "inverse_curvature_numeric": 9.0,
+      "opposite_terminal_phase_curvature": "1/6",
+      "zero_gradient_energy_above_40": 6.47777777778,
+      "zero_gradient_energy_variance": 16.62728395062,
+      "duration": 0.39269908169872414,
+      "neutral_dimer_transfer_probability": 0.03806023374,
+      "graduated_readings": [
+        {
+          "gradient": "0",
+          "work": 0.0,
+          "signed_current": 0.0,
+          "signed_position_slope": 0.0,
+          "odd_and_load_contrast": [
+            [
+              3.0,
+              5.0
+            ],
+            [
+              0.0,
+              0.27777777778
+            ],
+            [
+              0.1,
+              0.14444444444
+            ]
+          ],
+          "after_quarter_of_neutral_half_transfer": {
+            "owner": [
+              0.33338701862,
+              0.33876163385,
+              0.32785134753
+            ],
+            "same_local_band": 0.02141866621,
+            "overlap_with_launch": 0.0043285431
+          }
+        },
+        {
+          "gradient": "pi/6",
+          "work": 0.01488606625,
+          "signed_current": 0.05555555556,
+          "signed_position_slope": 0.05555555556,
+          "odd_and_load_contrast": [
+            [
+              3.0,
+              5.0
+            ],
+            [
+              0.01860758281,
+              0.27777777778
+            ],
+            [
+              0.09627848344,
+              0.14444444444
+            ]
+          ],
+          "after_quarter_of_neutral_half_transfer": {
+            "owner": [
+              0.30436814919,
+              0.37378135714,
+              0.32185049367
+            ],
+            "same_local_band": 0.02958772691,
+            "overlap_with_launch": 0.00461465595
+          }
+        },
+        {
+          "gradient": "pi/3",
+          "work": 0.05555555556,
+          "signed_current": 0.09622504486,
+          "signed_position_slope": 0.09622504487,
+          "odd_and_load_contrast": [
+            [
+              3.0,
+              5.0
+            ],
+            [
+              0.06944444444,
+              0.27777777778
+            ],
+            [
+              0.08611111111,
+              0.14444444444
+            ]
+          ],
+          "after_quarter_of_neutral_half_transfer": {
+            "owner": [
+              0.28312007535,
+              0.39943336699,
+              0.31744655766
+            ],
+            "same_local_band": 0.03782360186,
+            "overlap_with_launch": 0.00579660808
+          }
+        },
+        {
+          "gradient": "pi/2",
+          "work": 0.11111111111,
+          "signed_current": 0.11111111111,
+          "signed_position_slope": 0.11111111112,
+          "odd_and_load_contrast": [
+            [
+              3.0,
+              5.0
+            ],
+            [
+              0.13888888889,
+              0.27777777778
+            ],
+            [
+              0.07222222222,
+              0.14444444444
+            ]
+          ],
+          "after_quarter_of_neutral_half_transfer": {
+            "owner": [
+              0.27535150717,
+              0.40881361638,
+              0.31583487645
+            ],
+            "same_local_band": 0.04309636545,
+            "overlap_with_launch": 0.00835667149
+          }
+        },
+        {
+          "gradient": "3pi/4",
+          "work": 0.18967853124,
+          "signed_current": 0.07856742013,
+          "signed_position_slope": 0.07856742013,
+          "odd_and_load_contrast": [
+            [
+              3.0,
+              5.0
+            ],
+            [
+              0.23709816405,
+              0.27777777778
+            ],
+            [
+              0.05258036719,
+              0.14444444444
+            ]
+          ],
+          "after_quarter_of_neutral_half_transfer": {
+            "owner": [
+              0.29236286161,
+              0.38823854706,
+              0.31939859133
+            ],
+            "same_local_band": 0.04203938434,
+            "overlap_with_launch": 0.01383599791
+          }
+        },
+        {
+          "gradient": "-pi/2",
+          "work": 0.11111111111,
+          "signed_current": -0.11111111111,
+          "signed_position_slope": -0.11111111112,
+          "odd_and_load_contrast": [
+            [
+              3.0,
+              5.0
+            ],
+            [
+              0.13888888889,
+              0.27777777778
+            ],
+            [
+              0.07222222222,
+              0.14444444444
+            ]
+          ],
+          "after_quarter_of_neutral_half_transfer": {
+            "owner": [
+              0.39130816695,
+              0.26879692123,
+              0.33989491182
+            ],
+            "same_local_band": 0.01575466717,
+            "overlap_with_launch": 0.00835667149
+          }
+        }
+      ],
+      "rank": 5,
+      "closed_local_excitation_energy": "3",
+      "signed_pi_over_two_draws": {
+        "minus": 105088,
+        "miss": 605748,
+        "plus": 337740,
+        "mean": 0.11093711853,
+        "simultaneous_99_interval": [
+          0.10915176947,
+          0.11272246759
+        ]
+      }
+    },
+    "-sqrt(5)": {
+      "gateway_occupancy": "1/4",
+      "overlap_between_middle_ports": "sqrt(5)/20",
+      "curvature": "sqrt(5)/60 + 1/12",
+      "inverse_curvature": "15 - 3*sqrt(5)",
+      "inverse_curvature_numeric": 8.2917960675,
+      "opposite_terminal_phase_curvature": "1/12 - sqrt(5)/60",
+      "zero_gradient_energy_above_40": 5.76409952246,
+      "zero_gradient_energy_variance": 12.67751679807,
+      "duration": 0.39269908169872414,
+      "neutral_dimer_transfer_probability": 0.03806023374,
+      "graduated_readings": [
+        {
+          "gradient": "0",
+          "work": 0.0,
+          "signed_current": 0.0,
+          "signed_position_slope": 0.0,
+          "odd_and_load_contrast": [
+            [
+              3.61803398875,
+              5.0
+            ],
+            [
+              0.0,
+              0.16666666667
+            ],
+            [
+              0.01273220038,
+              0.1
+            ]
+          ],
+          "after_quarter_of_neutral_half_transfer": {
+            "owner": [
+              0.33330974976,
+              0.33657102215,
+              0.33011922809
+            ],
+            "same_local_band": 0.13122543736,
+            "overlap_with_launch": 0.10625722311
+          }
+        },
+        {
+          "gradient": "pi/6",
+          "work": 0.01615748809,
+          "signed_current": 0.06030056648,
+          "signed_position_slope": 0.06030056648,
+          "odd_and_load_contrast": [
+            [
+              3.61803398875,
+              5.0
+            ],
+            [
+              0.01116454968,
+              0.16666666667
+            ],
+            [
+              0.01772513878,
+              0.1
+            ]
+          ],
+          "after_quarter_of_neutral_half_transfer": {
+            "owner": [
+              0.31310482924,
+              0.34786399271,
+              0.33903117805
+            ],
+            "same_local_band": 0.12780862938,
+            "overlap_with_launch": 0.10556414154
+          }
+        },
+        {
+          "gradient": "pi/3",
+          "work": 0.06030056648,
+          "signed_current": 0.10444364487,
+          "signed_position_slope": 0.10444364487,
+          "odd_and_load_contrast": [
+            [
+              3.61803398875,
+              5.0
+            ],
+            [
+              0.04166666667,
+              0.16666666667
+            ],
+            [
+              0.03136610019,
+              0.1
+            ]
+          ],
+          "after_quarter_of_neutral_half_transfer": {
+            "owner": [
+              0.2983168535,
+              0.35613699975,
+              0.34554614676
+            ],
+            "same_local_band": 0.12525204538,
+            "overlap_with_launch": 0.10429756834
+          }
+        },
+        {
+          "gradient": "pi/2",
+          "work": 0.12060113296,
+          "signed_current": 0.12060113296,
+          "signed_position_slope": 0.12060113297,
+          "odd_and_load_contrast": [
+            [
+              3.61803398875,
+              5.0
+            ],
+            [
+              0.08333333333,
+              0.16666666667
+            ],
+            [
+              0.05,
+              0.1
+            ]
+          ],
+          "after_quarter_of_neutral_half_transfer": {
+            "owner": [
+              0.29291876342,
+              0.35915226822,
+              0.34792896836
+            ],
+            "same_local_band": 0.1250260959,
+            "overlap_with_launch": 0.10404954804
+          }
+        },
+        {
+          "gradient": "3pi/4",
+          "work": 0.20587901189,
+          "signed_current": 0.08527787893,
+          "signed_position_slope": 0.08527787894,
+          "odd_and_load_contrast": [
+            [
+              3.61803398875,
+              5.0
+            ],
+            [
+              0.14225889843,
+              0.16666666667
+            ],
+            [
+              0.07635231383,
+              0.1
+            ]
+          ],
+          "after_quarter_of_neutral_half_transfer": {
+            "owner": [
+              0.30478132996,
+              0.35248082023,
+              0.34273784982
+            ],
+            "same_local_band": 0.12961819383,
+            "overlap_with_launch": 0.10661651845
+          }
+        },
+        {
+          "gradient": "-pi/2",
+          "work": 0.12060113296,
+          "signed_current": -0.12060113296,
+          "signed_position_slope": -0.12060113297,
+          "odd_and_load_contrast": [
+            [
+              3.61803398875,
+              5.0
+            ],
+            [
+              0.08333333333,
+              0.16666666667
+            ],
+            [
+              0.05,
+              0.1
+            ]
+          ],
+          "after_quarter_of_neutral_half_transfer": {
+            "owner": [
+              0.37366819813,
+              0.31401337316,
+              0.31231842871
+            ],
+            "same_local_band": 0.13779733795,
+            "overlap_with_launch": 0.10404954804
+          }
+        }
+      ],
+      "rank": 3,
+      "closed_local_excitation_energy": "sqrt(5)/2 + 5/2",
+      "signed_pi_over_two_draws": {
+        "minus": 13341,
+        "miss": 768666,
+        "plus": 266569,
+        "mean": 0.1207485199,
+        "simultaneous_99_interval": [
+          0.11896317084,
+          0.12253386896
+        ]
+      }
+    }
+  },
+  "three_nonuniform_inertia_ratios": [
+    1.0,
+    1.08541019663,
+    2.61803398875
+  ],
+  "positive_mass_shell": {
+    "fitted_at": [
+      "pi/6",
+      "pi/3"
+    ],
+    "rest_over_D": "3/4 + sqrt(3)",
+    "squared_cp_at_pi_over_six_over_D_squared": "1/4 + sqrt(3)/4",
+    "held_gradient": "pi/2",
+    "predicted_work_over_D": 1.02618101607,
+    "observed_work_over_D": 1,
+    "held_squared_shell_residual": "-1/4 + sqrt(3)/4"
+  }
+}

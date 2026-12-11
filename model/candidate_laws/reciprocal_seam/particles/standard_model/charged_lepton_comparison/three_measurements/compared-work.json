@@ -1,0 +1,340 @@
+{
+  "archive": {
+    "run": "level202-r7904",
+    "release": "20261203-electric-seams-v1",
+    "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+    "file_hashes": {
+      "keys.u64": "7a376925a8e98be2a0040f5eb4d72857b5b9478c79c51f7ceb95f17163bb26ea",
+      "neighbors.u32": "51b24258b51baea9f8a2e44f865edda062a5afcb1b9248e3c4a25ef59f705d32",
+      "reverse.u8": "23a6996aad953b8dfdef24a78135a4992f1c01639afe548077f387c0acaa1432",
+      "ports.u8": "875401eb7e66e01c1860f7ddba03a4fee3e9e6e16572db42f4bab590355d3afd",
+      "core-mask.u8": "8c8eef54ff1cb05009fd460ea4a89a3ebe7f5e86e9ac52df57de6445eaf708b6",
+      "rows.u8": "d37f8f258e8775300e87bc6a7cb09c6c1f760f27b807781aa3e7bf3e1c6ee270",
+      "electric.i8": "9e51a4802697cf7e60c8750663a84fcc2a8c2ae604e489609bfa94d2c5ec4278"
+    },
+    "owners": [
+      1365534112,
+      1365534480,
+      1365534656
+    ],
+    "rows": [
+      1686946,
+      1687314,
+      1687490
+    ],
+    "mouth_pairs": [
+      [
+        8,
+        10
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "source_lower_Z_copy": 1365534115
+  },
+  "odd_pair_ports": [
+    1,
+    5
+  ],
+  "bands": [
+    {
+      "adjacency_level": "sqrt(5)",
+      "rank": 3,
+      "measurements": {
+        "zero_impulse_energy_variance": {
+          "exact": "379*sqrt(5)/1800 + 7889/600",
+          "value": 13.61914986859579
+        },
+        "equal_current_control": {
+          "angles": [
+            "pi/3",
+            "2*pi/3"
+          ],
+          "currents": [
+            {
+              "exact": "(-sqrt(15) + 5*sqrt(3))/120",
+              "value": 0.03989392243030808
+            },
+            {
+              "exact": "(-sqrt(15) + 5*sqrt(3))/120",
+              "value": 0.03989392243030808
+            }
+          ],
+          "work_increases": [
+            {
+              "exact": "1/24 - sqrt(5)/120",
+              "value": 0.02303276685416842
+            },
+            {
+              "exact": "1/8 - sqrt(5)/40",
+              "value": 0.06909830056250525
+            }
+          ]
+        },
+        "inlet": {
+          "band_acceptance_at_middle": {
+            "exact": "1/4",
+            "value": 0.25
+          },
+          "zero_impulse_work": {
+            "exact": "281/60 - 29*sqrt(5)/60",
+            "value": 3.602567144208435
+          },
+          "work_curvature": {
+            "exact": "1/12 - sqrt(5)/60",
+            "value": 0.04606553370833684
+          }
+        },
+        "odd_pair": {
+          "band_acceptance_at_middle": {
+            "exact": "1/4 - sqrt(5)/20",
+            "value": 0.1381966011250105
+          },
+          "zero_impulse_work": {
+            "exact": "47/12 - sqrt(5)/2",
+            "value": 2.7986326779167716
+          },
+          "work_curvature": {
+            "exact": "0",
+            "value": 0.0
+          }
+        },
+        "even_pair": {
+          "band_acceptance_at_middle": {
+            "exact": "sqrt(5)/20 + 1/4",
+            "value": 0.36180339887498947
+          },
+          "zero_impulse_work": {
+            "exact": "(2*sqrt(10) + 10*sqrt(2) + 17*sqrt(5)*sqrt(sqrt(5) + 5) + 239*sqrt(sqrt(5) + 5))/(12*(sqrt(5) + 5)**(3/2))",
+            "value": 3.2778115664574905
+          },
+          "work_curvature": {
+            "exact": "(-5*sqrt(2) + sqrt(10))*sqrt(sqrt(5) + 5)/120",
+            "value": -0.0876218520198556
+          }
+        }
+      }
+    },
+    {
+      "adjacency_level": "-1",
+      "rank": 5,
+      "measurements": {
+        "zero_impulse_energy_variance": {
+          "exact": "134681/8100",
+          "value": 16.627283950617283
+        },
+        "equal_current_control": {
+          "angles": [
+            "pi/3",
+            "2*pi/3"
+          ],
+          "currents": [
+            {
+              "exact": "sqrt(3)/18",
+              "value": 0.09622504486493763
+            },
+            {
+              "exact": "sqrt(3)/18",
+              "value": 0.09622504486493763
+            }
+          ],
+          "work_increases": [
+            {
+              "exact": "1/18",
+              "value": 0.05555555555555555
+            },
+            {
+              "exact": "1/6",
+              "value": 0.16666666666666666
+            }
+          ]
+        },
+        "inlet": {
+          "band_acceptance_at_middle": {
+            "exact": "5/12",
+            "value": 0.4166666666666667
+          },
+          "zero_impulse_work": {
+            "exact": "583/90",
+            "value": 6.477777777777778
+          },
+          "work_curvature": {
+            "exact": "1/9",
+            "value": 0.1111111111111111
+          }
+        },
+        "odd_pair": {
+          "band_acceptance_at_middle": {
+            "exact": "1/2",
+            "value": 0.5
+          },
+          "zero_impulse_work": {
+            "exact": "193/36",
+            "value": 5.361111111111111
+          },
+          "work_curvature": {
+            "exact": "0",
+            "value": 0.0
+          }
+        },
+        "even_pair": {
+          "band_acceptance_at_middle": {
+            "exact": "1/3",
+            "value": 0.3333333333333333
+          },
+          "zero_impulse_work": {
+            "exact": "sqrt(10)/36 + 403/72",
+            "value": 5.685063268338011
+          },
+          "work_curvature": {
+            "exact": "-sqrt(10)/36",
+            "value": -0.08784104611578832
+          }
+        }
+      }
+    },
+    {
+      "adjacency_level": "-sqrt(5)",
+      "rank": 3,
+      "measurements": {
+        "zero_impulse_energy_variance": {
+          "exact": "7889/600 - 379*sqrt(5)/1800",
+          "value": 12.677516798070878
+        },
+        "equal_current_control": {
+          "angles": [
+            "pi/3",
+            "2*pi/3"
+          ],
+          "currents": [
+            {
+              "exact": "(sqrt(15) + 5*sqrt(3))/120",
+              "value": 0.10444364486709837
+            },
+            {
+              "exact": "(sqrt(15) + 5*sqrt(3))/120",
+              "value": 0.10444364486709837
+            }
+          ],
+          "work_increases": [
+            {
+              "exact": "sqrt(5)/120 + 1/24",
+              "value": 0.060300566479164916
+            },
+            {
+              "exact": "sqrt(5)/40 + 1/8",
+              "value": 0.18090169943749473
+            }
+          ]
+        },
+        "inlet": {
+          "band_acceptance_at_middle": {
+            "exact": "1/4",
+            "value": 0.25
+          },
+          "zero_impulse_work": {
+            "exact": "29*sqrt(5)/60 + 281/60",
+            "value": 5.764099522458232
+          },
+          "work_curvature": {
+            "exact": "sqrt(5)/60 + 1/12",
+            "value": 0.12060113295832983
+          }
+        },
+        "odd_pair": {
+          "band_acceptance_at_middle": {
+            "exact": "sqrt(5)/20 + 1/4",
+            "value": 0.36180339887498947
+          },
+          "zero_impulse_work": {
+            "exact": "sqrt(5)/2 + 47/12",
+            "value": 5.034700655416562
+          },
+          "work_curvature": {
+            "exact": "0",
+            "value": 0.0
+          }
+        },
+        "even_pair": {
+          "band_acceptance_at_middle": {
+            "exact": "1/4 - sqrt(5)/20",
+            "value": 0.1381966011250105
+          },
+          "zero_impulse_work": {
+            "exact": "(-17*sqrt(5)*sqrt(5 - sqrt(5)) - 10*sqrt(2) + 2*sqrt(10) + 239*sqrt(5 - sqrt(5)))/(12*(5 - sqrt(5))**(3/2))",
+            "value": 5.918035150837025
+          },
+          "work_curvature": {
+            "exact": "sqrt(5 - sqrt(5))*(sqrt(10) + 5*sqrt(2))/120",
+            "value": 0.14177513472533998
+          }
+        }
+      }
+    }
+  ],
+  "inverse_curvatures": [
+    {
+      "exact": "3*sqrt(5) + 15",
+      "value": 21.70820393249937
+    },
+    {
+      "exact": "9",
+      "value": 9.0
+    },
+    {
+      "exact": "15 - 3*sqrt(5)",
+      "value": 8.29179606750063
+    }
+  ],
+  "fit": {
+    "scale": {
+      "exact": "211/540 - 149*sqrt(5)/540",
+      "value": -0.22624838638420122
+    },
+    "offset": {
+      "exact": "533/180 + 149*sqrt(5)/60",
+      "value": 8.51401325523559
+    },
+    "held_work_prediction": {
+      "exact": "2333/180 - 509*sqrt(5)/180",
+      "value": 6.638007774736706
+    },
+    "held_work_observed": {
+      "exact": "29*sqrt(5)/60 + 281/60",
+      "value": 5.764099522458232
+    },
+    "residual": {
+      "exact": "-149/18 + 149*sqrt(5)/45",
+      "value": -0.8739082522784741
+    }
+  },
+  "calibration_control": {
+    "common_offset": 3,
+    "common_scale": 2,
+    "held_error": 0
+  },
+  "equal_current_phase_calibrations": [
+    {
+      "odd_probability": {
+        "exact": "1/4",
+        "value": 0.25
+      },
+      "left_after_half": {
+        "exact": "1/2 - sqrt(3)/4",
+        "value": 0.06698729810778067
+      }
+    },
+    {
+      "odd_probability": {
+        "exact": "3/4",
+        "value": 0.75
+      },
+      "left_after_half": {
+        "exact": "1/2 - sqrt(3)/4",
+        "value": 0.06698729810778067
+      }
+    }
+  ]
+}

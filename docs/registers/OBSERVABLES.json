@@ -3913,7 +3913,8 @@
     "Lean/ObserverPatchHolography/KoideCirculant.lean",
     "Lean/ObserverPatchHolography/LeptonRegisterCharacterisation.lean",
     "Lean/SourceLaw/ChargedRegisterPole.lean",
-    "model/experiments/interval_echo_lepton_register/phase_feedback/MeasuredDwell.lean"
+    "model/experiments/interval_echo_lepton_register/phase_feedback/MeasuredDwell.lean",
+    "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/composite_doublets/Identification.lean"
    ],
    "model": [
     "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/README.md",
@@ -3925,10 +3926,13 @@
     "model/experiments/interval_echo_lepton_register/pole_meter/README.md",
     "model/candidate_laws/interval_echo/openwave/row_11_spectrum/phase_ratios/README.md",
     "model/experiments/interval_echo_lepton_register/phase_feedback/README.md",
-    "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/face_frame/README.md"
+    "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/face_frame/README.md",
+    "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/composite_doublets/README.md",
+    "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/three_measurements/README.md"
    ],
    "papers": [
-    "extra/koide_identity_from_positive_c3_face_circulants.pdf"
+    "extra/koide_identity_from_positive_c3_face_circulants.pdf",
+    "paper/deriving_the_particle_zoo_from_observer_consistency.tex"
    ]
   },
   {
@@ -3946,7 +3950,8 @@
     "Lean/ObserverPatchHolography/LeptonRegisterCharacterisation.lean",
     "Lean/SourceLaw/ChargedRegisterPole.lean",
     "model/candidate_laws/interval_echo/openwave/row_11_spectrum/compact_parents/CompactEnergySum.lean",
-    "model/candidate_laws/interval_echo/openwave/row_11_spectrum/mobile_bound/BoundCore.lean"
+    "model/candidate_laws/interval_echo/openwave/row_11_spectrum/mobile_bound/BoundCore.lean",
+    "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/composite_doublets/Identification.lean"
    ],
    "model": [
     "code/particles/leptons/koide_balance_comparison_certificate.py",
@@ -3964,14 +3969,17 @@
     "model/candidate_laws/interval_echo/openwave/row_11_spectrum/light_charge_gap/meter.json",
     "model/experiments/interval_echo_angular/charged_orientation/winding_memory/MIXED_MASSES.md",
     "model/candidate_laws/interval_echo/openwave/row_11_spectrum/light_charge_gap/periodic_marks/README.md",
-    "model/candidate_laws/interval_echo/openwave/row_11_spectrum/light_charge_gap/ACTIVE_BACKBONE.md"
+    "model/candidate_laws/interval_echo/openwave/row_11_spectrum/light_charge_gap/ACTIVE_BACKBONE.md",
+    "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/composite_doublets/README.md",
+    "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/three_measurements/README.md"
    ],
    "papers": [
     "docs/FROZEN_PREDICTION_LADDER.md",
     "claims/frozen_prediction_register.json",
     "extra/koide_identity_from_positive_c3_face_circulants.pdf",
     "evidence/custody/falsification/frozen_targets/fz10_2026-07-28/frozen_target_koide_conditional_tau_2026-07-28.md",
-    "evidence/custody/falsification/frozen_targets/fz10_2026-07-28/koide_balance_comparison_frozen_2026-07-28.json"
+    "evidence/custody/falsification/frozen_targets/fz10_2026-07-28/koide_balance_comparison_frozen_2026-07-28.json",
+    "paper/deriving_the_particle_zoo_from_observer_consistency.tex"
    ]
   },
   {
@@ -3997,7 +4005,8 @@
     "model/candidate_laws/mamenas_visser/openwave/row_02/one_anchor/PhysicalScale.lean",
     "model/candidate_laws/mamenas_visser/openwave/observer_metrology/electron_inertia/MotionReadout.lean",
     "model/candidate_laws/mamenas_visser/openwave/row_02/charged_localization/window_transfer/WindowEscape.lean",
-    "model/candidate_laws/mamenas_visser/openwave/row_02/retained_stock/LocalReturn.lean"
+    "model/candidate_laws/mamenas_visser/openwave/row_02/retained_stock/LocalReturn.lean",
+    "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/composite_doublets/Identification.lean"
    ],
    "model": [
     "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/README.md",
@@ -4051,10 +4060,13 @@
     "model/candidate_laws/mamenas_visser/openwave/row_02/charged_localization/window_transfer/README.md",
     "model/candidate_laws/mamenas_visser/openwave/row_02/charged_localization/window_transfer/results.json",
     "model/candidate_laws/mamenas_visser/openwave/row_02/retained_stock/README.md",
-    "model/candidate_laws/mamenas_visser/openwave/row_02/retained_stock/results.json"
+    "model/candidate_laws/mamenas_visser/openwave/row_02/retained_stock/results.json",
+    "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/composite_doublets/README.md",
+    "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/three_measurements/README.md"
    ],
    "papers": [
-    "docs/EMPIRICAL_STATUS.md"
+    "docs/EMPIRICAL_STATUS.md",
+    "paper/deriving_the_particle_zoo_from_observer_consistency.tex"
    ]
   },
   {
@@ -4075,7 +4087,8 @@
     "Lean/SourceLaw/ChargedRegisterPole.lean",
     "model/candidate_laws/interval_echo/openwave/row_11_spectrum/compact_parents/CompactEnergySum.lean",
     "model/candidate_laws/interval_echo/openwave/row_11_spectrum/daughter_shell/EnergyShell.lean",
-    "model/candidate_laws/interval_echo/openwave/row_11_spectrum/mobile_bound/BoundCore.lean"
+    "model/candidate_laws/interval_echo/openwave/row_11_spectrum/mobile_bound/BoundCore.lean",
+    "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/composite_doublets/Identification.lean"
    ],
    "model": [
     "model/candidate_laws/interval_echo/openwave/row_11_spectrum/README.md",
@@ -4099,9 +4112,13 @@
     "model/candidate_laws/interval_echo/openwave/row_11_spectrum/light_charge_gap/meter.json",
     "model/experiments/interval_echo_angular/charged_orientation/winding_memory/MIXED_MASSES.md",
     "model/candidate_laws/interval_echo/openwave/row_11_spectrum/light_charge_gap/periodic_marks/README.md",
-    "model/candidate_laws/interval_echo/openwave/row_11_spectrum/light_charge_gap/ACTIVE_BACKBONE.md"
+    "model/candidate_laws/interval_echo/openwave/row_11_spectrum/light_charge_gap/ACTIVE_BACKBONE.md",
+    "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/composite_doublets/README.md",
+    "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/three_measurements/README.md"
    ],
-   "papers": []
+   "papers": [
+    "paper/deriving_the_particle_zoo_from_observer_consistency.tex"
+   ]
   },
   {
    "id": "quark-masses",
@@ -6980,7 +6997,8 @@
     "model/experiments/interval_echo_angular/charged_orientation/three_arm_spin/flavor_search/ThreeArmFlavor.lean",
     "model/experiments/interval_echo_angular/charged_orientation/three_arm_spin/cyclic_charge/CharacterRead.lean",
     "model/experiments/interval_echo_lepton_register/phase_feedback/MeasuredDwell.lean",
-    "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/face_frame/ClockLines.lean"
+    "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/face_frame/ClockLines.lean",
+    "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/composite_doublets/Identification.lean"
    ],
    "model": [
     "model/candidate_laws/mamenas_visser/openwave/row_11/mass_blind/README.md",
@@ -7029,7 +7047,9 @@
     "model/experiments/interval_echo_lepton_register/phase_feedback/README.md",
     "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/face_frame/README.md",
     "model/experiments/interval_echo_angular/charged_orientation/three_arm_spin/cyclic_charge/neutral_ladder/results.json",
-    "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/face_frame/shared_report.json"
+    "model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/face_frame/shared_report.json",
+    "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/composite_doublets/README.md",
+    "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/three_measurements/README.md"
    ],
    "papers": [
     "paper/deriving_the_particle_zoo_from_observer_consistency.tex"
@@ -7866,7 +7886,8 @@
     "model/candidate_laws/mamenas_visser/openwave/row_24/individual_outlet_aperture/IndividualOutlet.lean",
     "model/candidate_laws/mamenas_visser/openwave/row_24/two_socket_cascade/SocketBudget.lean",
     "model/candidate_laws/mamenas_visser/openwave/row_24/independent_native_gap_pairs/IndependentGapPairs.lean",
-    "model/candidate_laws/mamenas_visser/openwave/row_24/collective_block_clocks/CollectiveBlockClocks.lean"
+    "model/candidate_laws/mamenas_visser/openwave/row_24/collective_block_clocks/CollectiveBlockClocks.lean",
+    "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/composite_doublets/Identification.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -7932,9 +7953,13 @@
     "model/candidate_laws/mamenas_visser/openwave/row_24/product_time_transfer/coverage.py",
     "model/candidate_laws/mamenas_visser/openwave/row_24/product_time_transfer/global_bound.py",
     "model/candidate_laws/mamenas_visser/openwave/row_24/product_time_transfer/__main__.py",
-    "model/candidate_laws/mamenas_visser/openwave/row_24/product_time_transfer/test_transfer.py"
+    "model/candidate_laws/mamenas_visser/openwave/row_24/product_time_transfer/test_transfer.py",
+    "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/composite_doublets/README.md",
+    "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/three_measurements/README.md"
    ],
-   "papers": []
+   "papers": [
+    "paper/deriving_the_particle_zoo_from_observer_consistency.tex"
+   ]
   },
   {
    "id": "ow-25-beta-decay",

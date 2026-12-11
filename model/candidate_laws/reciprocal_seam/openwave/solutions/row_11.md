@@ -1,5 +1,7 @@
 # Row 11 · Charged-lepton families
 
+Eight overlapping charge-compatible supports in the 32-owner aperture share one weak centre. Ordered delivery preserves two distinguishable weak responses. The six-stock copy-exchange gives +1. Binding, fermionic exchange and three stationary carrier energies are open. [Observer tests and identification theorem](../../particles/standard_model/charged_lepton_comparison/composite_doublets/README.md) · [Formation, recoil and clock](../../particles/standard_model/charged_lepton_comparison/three_measurements/README.md)
+
 Observers 5 and 7 recorded three beat rates on the same transported neutral stock with equally shaped receiver openings. The first receiver predicted all three held returns at the second. Observer 4 used openings of a different shape and resolved only two rates. [Do three particle lines travel with the particle?](../row_10/family_clock/README.md)
 
 Four observers prepared two electrically neutral colour singlets with opposite phases between three possible positions of a weak constituent. The same two-site detector predicted probabilities of 0.378 and 0.955. On 256 simulated copies of each preparation it clicked 102 and 236 times. Reversing the field dial reversed the readings. [Can three possible positions identify three quark flavours?](../row_18/placement_flavour/README.md)

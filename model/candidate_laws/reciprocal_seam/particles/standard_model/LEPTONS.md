@@ -1,5 +1,7 @@
 # Charged leptons and neutrinos
 
+Receiver 1431127787 supplies a single negative weak candidate. Observer 1557806144 is common to eight connected six-site selections with the required charge counts. Two internal doublet preparations can be distinguished after delivery. Exchanging independent copies gives +1 on the calibrated tree. Physical spin, family-specific decay and three rest energies remain open. [Charged-lepton identification and exact source addresses](charged_lepton_comparison/composite_doublets/README.md)
+
 The neutral partner at a Level 202 birth identifies its negatively charged sibling for a ring experiment. The ring calculation gives the stationary insertion relative to parking the same stock and its directional inertia under a dipole impulse. Both predicted readings depend on the electric exposure. An additive energy per weak constituent leaves both comparisons invariant, including the neutral reference. [Weighing the charged sibling](../../openwave/row_02/electron_weighing/README.md)
 
 In observer 0’s first 13 local versions on Level 202, all 194 first load reports carried the origin’s initial reading. At 19 origins, repair changed the reading on the material cut. The version orders first arrivals for observer 0. [What does the first load report date?](../../openwave/experiments/native_record_provenance/README.md)

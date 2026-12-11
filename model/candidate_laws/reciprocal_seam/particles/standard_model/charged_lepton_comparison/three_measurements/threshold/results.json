@@ -1,0 +1,1496 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "native_kernel_sha256": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916",
+  "source_receipt_sha256": "6d3c0a5421bdb1e251ded27a957ebb9f486a7ae3b1303d135f988260ca86346c",
+  "laboratory_gap_fraction": [
+    0.059187639458653615,
+    0.059193639684623774
+  ],
+  "native_words_per_sector": {
+    "daughters": 30,
+    "parents": 6
+  },
+  "native_swaps_per_sector": {
+    "daughters": 150,
+    "parents": 30
+  },
+  "comparison": [
+    {
+      "winding": 0,
+      "source_bonds": [
+        {
+          "marked_bond": 0,
+          "distinct_formation_poles": 30,
+          "dominant_index": 6,
+          "dominant_energy": [
+            17.719982345999995,
+            17.719982346400002
+          ],
+          "dominant_fusion_weight": 0.9979210328,
+          "parent_ground_herald_at_double": 0.3236414054,
+          "energy_from_parent_ground": [
+            46.572387662699995,
+            46.57238766350001
+          ],
+          "cost_to_independent_daughters": [
+            14.572387662893831,
+            14.57238766329483
+          ],
+          "adjacent_probability_at_peak": 0.998959486,
+          "work_means_phase_copied_even": [
+            "1277/72",
+            "1241/72",
+            "1205/72"
+          ],
+          "sub_separation_weight": 0.9990264369,
+          "resonant_pulse_acceptance": 0.9979210328,
+          "filtered_dominant_fraction": 1.0
+        },
+        {
+          "marked_bond": 2,
+          "distinct_formation_poles": 30,
+          "dominant_index": 10,
+          "dominant_energy": [
+            18.296400443199996,
+            18.296400443600003
+          ],
+          "dominant_fusion_weight": 0.9549414539,
+          "parent_ground_herald_at_double": 0.1872793189,
+          "energy_from_parent_ground": [
+            45.99596956549999,
+            45.995969566300005
+          ],
+          "cost_to_independent_daughters": [
+            13.99596956569383,
+            13.99596956609483
+          ],
+          "adjacent_probability_at_peak": 0.9982093949,
+          "work_means_phase_copied_even": [
+            "1319/72",
+            "1283/72",
+            "1247/72"
+          ],
+          "sub_separation_weight": 0.9980567292,
+          "resonant_pulse_acceptance": 0.954941454,
+          "filtered_dominant_fraction": 0.9999999999
+        },
+        {
+          "marked_bond": 4,
+          "distinct_formation_poles": 30,
+          "dominant_index": 9,
+          "dominant_energy": [
+            18.246340486799998,
+            18.246340487200005
+          ],
+          "dominant_fusion_weight": 0.9673097326,
+          "parent_ground_herald_at_double": 0.0138872117,
+          "energy_from_parent_ground": [
+            46.046029521899996,
+            46.04602952270001
+          ],
+          "cost_to_independent_daughters": [
+            14.04602952209383,
+            14.04602952249483
+          ],
+          "adjacent_probability_at_peak": 0.9988658648,
+          "work_means_phase_copied_even": [
+            "1313/72",
+            "1277/72",
+            "1241/72"
+          ],
+          "sub_separation_weight": 0.9990160128,
+          "resonant_pulse_acceptance": 0.9673097327,
+          "filtered_dominant_fraction": 0.9999999999
+        }
+      ],
+      "field_energies_by_lower": [
+        "17/72",
+        "17/72",
+        "17/72",
+        "29/72",
+        "41/72",
+        "65/72"
+      ],
+      "joint_energy_enclosures": [
+        [
+          16.720959791099997,
+          16.720959791500004
+        ],
+        [
+          17.193375591599995,
+          17.193375592000002
+        ],
+        [
+          17.204065317899996,
+          17.204065318300003
+        ],
+        [
+          17.205783144399998,
+          17.205783144800005
+        ],
+        [
+          17.284628402099997,
+          17.284628402500005
+        ],
+        [
+          17.451547881599996,
+          17.451547882000003
+        ],
+        [
+          17.719982345999995,
+          17.719982346400002
+        ],
+        [
+          17.872134562499998,
+          17.872134562900005
+        ],
+        [
+          18.202352727899996,
+          18.202352728300003
+        ],
+        [
+          18.246340486799998,
+          18.246340487200005
+        ],
+        [
+          18.296400443199996,
+          18.296400443600003
+        ],
+        [
+          18.464003479499997,
+          18.464003479900004
+        ],
+        [
+          32.709060475799994,
+          32.70906047620001
+        ],
+        [
+          32.952149716799994,
+          32.95214971720001
+        ],
+        [
+          32.98655912209999,
+          32.986559122500005
+        ],
+        [
+          33.39191722089999,
+          33.391917221300005
+        ],
+        [
+          33.50103021889999,
+          33.501030219300006
+        ],
+        [
+          33.766001609099995,
+          33.76600160950001
+        ],
+        [
+          33.79299107909999,
+          33.792991079500005
+        ],
+        [
+          34.033869875899995,
+          34.03386987630001
+        ],
+        [
+          34.067083499199995,
+          34.06708349960001
+        ],
+        [
+          34.19806585759999,
+          34.19806585800001
+        ],
+        [
+          34.263216599399996,
+          34.26321659980001
+        ],
+        [
+          34.29114980959999,
+          34.29114981000001
+        ],
+        [
+          34.50793418029999,
+          34.507934180700005
+        ],
+        [
+          34.64689941959999,
+          34.646899420000004
+        ],
+        [
+          34.76193588369999,
+          34.761935884100005
+        ],
+        [
+          35.14226938689999,
+          35.142269387300004
+        ],
+        [
+          35.335249336699995,
+          35.33524933710001
+        ],
+        [
+          35.70770919459999,
+          35.70770919500001
+        ]
+      ],
+      "mode_count": 30,
+      "minimum_zero_adjacent_energy": [
+        32.68722552729151,
+        32.687225527298246
+      ],
+      "below_separation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "independent_free_daughters": [
+        32.292370009293826,
+        32.292370009294835
+      ],
+      "below_free_daughters": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "parked_material_electric_only": {
+        "lowest_joint": "17/72",
+        "lowest_zero_adjacent": "17/72",
+        "separation_margin": 0
+      },
+      "parent_energies": [
+        [
+          64.29237000909998,
+          64.29237000950002
+        ],
+        [
+          64.64013490849999,
+          64.64013490890001
+        ],
+        [
+          64.99440604389999,
+          64.99440604430002
+        ],
+        [
+          65.45891247549999,
+          65.45891247590001
+        ],
+        [
+          65.90580262129998,
+          65.90580262170002
+        ],
+        [
+          66.29170727379999,
+          66.29170727420001
+        ]
+      ],
+      "all_parent_to_daughter_transfers": [
+        28.584660814099998,
+        49.57074748310001
+      ],
+      "largest_over_smallest_release_upper": 1.7341730169716818,
+      "dominant_triplet_fraction": [
+        0.9131533915344252,
+        0.9131533929223069
+      ],
+      "all_below_separation_triplets": {
+        "tested": 220,
+        "overlaps": [],
+        "closest_zero_based_indices": [
+          3,
+          4,
+          11
+        ],
+        "closest_gap_fraction": [
+          0.06266410985460155,
+          0.06266411049042027
+        ],
+        "separation_at_least": 0.003470470169977803
+      },
+      "all_formation_triplets": {
+        "tested": 4060,
+        "overlaps": [],
+        "closest_zero_based_indices": [
+          2,
+          8,
+          20
+        ],
+        "closest_gap_fraction": [
+          0.05919980627827563,
+          0.05919980632571674
+        ],
+        "separation_at_least": 6.166593651872985e-06
+      },
+      "all_positive_free_breakup_cost_triplets": {
+        "tested": 220,
+        "overlaps": [],
+        "closest_zero_based_indices": [
+          5,
+          9,
+          10
+        ],
+        "closest_gap_fraction": [
+          0.05925289011989899,
+          0.05925289106680979
+        ],
+        "separation_at_least": 5.925043527523173e-05
+      },
+      "reversed_axis_all_lines": {
+        "tested": 4060,
+        "overlaps": [],
+        "closest_zero_based_indices": [
+          3,
+          22,
+          28
+        ],
+        "closest_gap_fraction": [
+          0.05913206299230789,
+          0.059132063036434965
+        ],
+        "separation_at_least": 5.5576422218667375e-05
+      },
+      "arbitrary_upper_reference": [],
+      "clock_controls": [
+        {
+          "neutral_clock_return": 0.5,
+          "reformation_same_bond": [
+            0.9988808258,
+            0.9824389351,
+            0.9445353041
+          ]
+        },
+        {
+          "neutral_clock_return": 0.0,
+          "reformation_same_bond": [
+            0.996545452,
+            0.9650660543,
+            0.8969623889
+          ]
+        }
+      ],
+      "relocated_filtered_pair": [
+        {
+          "from_mark": 0,
+          "to_mark": 2,
+          "exchanges": [
+            0,
+            1,
+            0,
+            1,
+            2,
+            1
+          ],
+          "refilter_source_line": 3.6659e-07,
+          "refilter_destination_line": 0.95354626316,
+          "inverse_refilter_source_line": 0.999999999999,
+          "mean_meter_change": 0.6314874601
+        },
+        {
+          "from_mark": 0,
+          "to_mark": 4,
+          "exchanges": [
+            0,
+            1,
+            2,
+            3,
+            2,
+            1,
+            0,
+            1,
+            2,
+            3,
+            4,
+            3,
+            2,
+            1
+          ],
+          "refilter_source_line": 3.7e-10,
+          "refilter_destination_line": 0.96485764857,
+          "inverse_refilter_source_line": 0.999999999999,
+          "mean_meter_change": 0.5493115098
+        },
+        {
+          "from_mark": 2,
+          "to_mark": 0,
+          "exchanges": [
+            0,
+            1,
+            0,
+            1,
+            2,
+            1
+          ],
+          "refilter_source_line": 9.706005e-05,
+          "refilter_destination_line": 0.95354480025,
+          "inverse_refilter_source_line": 0.9999999998547,
+          "mean_meter_change": 0.0362595308
+        },
+        {
+          "from_mark": 2,
+          "to_mark": 4,
+          "exchanges": [
+            2,
+            3,
+            2,
+            3,
+            4,
+            3
+          ],
+          "refilter_source_line": 0.00343556568,
+          "refilter_destination_line": 0.94684214716,
+          "inverse_refilter_source_line": 0.9999999998547,
+          "mean_meter_change": 0.5627352259
+        },
+        {
+          "from_mark": 4,
+          "to_mark": 0,
+          "exchanges": [
+            0,
+            1,
+            2,
+            3,
+            2,
+            1,
+            0,
+            1,
+            2,
+            3,
+            4,
+            3,
+            2,
+            1
+          ],
+          "refilter_source_line": 8.5043e-07,
+          "refilter_destination_line": 0.964857421,
+          "inverse_refilter_source_line": 0.9999999999223,
+          "mean_meter_change": -0.4271680536
+        },
+        {
+          "from_mark": 4,
+          "to_mark": 2,
+          "exchanges": [
+            2,
+            3,
+            2,
+            3,
+            4,
+            3
+          ],
+          "refilter_source_line": 0.00166954824,
+          "refilter_destination_line": 0.94684384174,
+          "inverse_refilter_source_line": 0.9999999999223,
+          "mean_meter_change": 0.1791536187
+        }
+      ]
+    },
+    {
+      "winding": 1,
+      "source_bonds": [
+        {
+          "marked_bond": 0,
+          "distinct_formation_poles": 30,
+          "dominant_index": 3,
+          "dominant_energy": [
+            19.029652227699998,
+            19.029652228100005
+          ],
+          "dominant_fusion_weight": 0.9459160353,
+          "parent_ground_herald_at_double": 0.1739910367,
+          "energy_from_parent_ground": [
+            46.47454141079999,
+            46.47454141160001
+          ],
+          "cost_to_independent_daughters": [
+            14.474541410982818,
+            14.474541411387294
+          ],
+          "adjacent_probability_at_peak": 0.9990414772,
+          "work_means_phase_copied_even": [
+            "1367/72",
+            "1331/72",
+            "1295/72"
+          ],
+          "sub_separation_weight": 0.9990554219,
+          "resonant_pulse_acceptance": 0.9459160354,
+          "filtered_dominant_fraction": 1.0
+        },
+        {
+          "marked_bond": 2,
+          "distinct_formation_poles": 30,
+          "dominant_index": 8,
+          "dominant_energy": [
+            20.639650321099996,
+            20.639650321500003
+          ],
+          "dominant_fusion_weight": 0.912795313,
+          "parent_ground_herald_at_double": 0.0164942993,
+          "energy_from_parent_ground": [
+            44.86454331739999,
+            44.864543318200006
+          ],
+          "cost_to_independent_daughters": [
+            12.864543317582818,
+            12.864543317987295
+          ],
+          "adjacent_probability_at_peak": 0.9981099192,
+          "work_means_phase_copied_even": [
+            "1481/72",
+            "1445/72",
+            "1409/72"
+          ],
+          "sub_separation_weight": 0.9980523911,
+          "resonant_pulse_acceptance": 0.912795313,
+          "filtered_dominant_fraction": 1.0
+        },
+        {
+          "marked_bond": 4,
+          "distinct_formation_poles": 30,
+          "dominant_index": 11,
+          "dominant_energy": [
+            21.622090327099997,
+            21.622090327500004
+          ],
+          "dominant_fusion_weight": 0.880905893,
+          "parent_ground_herald_at_double": 2.14917e-05,
+          "energy_from_parent_ground": [
+            43.882103311399995,
+            43.88210331220001
+          ],
+          "cost_to_independent_daughters": [
+            11.882103311582817,
+            11.882103311987295
+          ],
+          "adjacent_probability_at_peak": 0.9991136571,
+          "work_means_phase_copied_even": [
+            "1547/72",
+            "1511/72",
+            "1475/72"
+          ],
+          "sub_separation_weight": 0.9989825637,
+          "resonant_pulse_acceptance": 0.880905893,
+          "filtered_dominant_fraction": 1.0
+        }
+      ],
+      "field_energies_by_lower": [
+        "89/72",
+        "125/72",
+        "161/72",
+        "209/72",
+        "257/72",
+        "317/72"
+      ],
+      "joint_energy_enclosures": [
+        [
+          17.912234318099998,
+          17.912234318500005
+        ],
+        [
+          18.206229685299995,
+          18.206229685700002
+        ],
+        [
+          18.896769787499995,
+          18.896769787900002
+        ],
+        [
+          19.029652227699998,
+          19.029652228100005
+        ],
+        [
+          19.438779815299995,
+          19.438779815700002
+        ],
+        [
+          20.013655316799998,
+          20.013655317200005
+        ],
+        [
+          20.104124743899998,
+          20.104124744300005
+        ],
+        [
+          20.321013625799996,
+          20.321013626200003
+        ],
+        [
+          20.639650321099996,
+          20.639650321500003
+        ],
+        [
+          21.305514312999996,
+          21.305514313400003
+        ],
+        [
+          21.371638272799995,
+          21.371638273200002
+        ],
+        [
+          21.622090327099997,
+          21.622090327500004
+        ],
+        [
+          33.883549277499995,
+          33.88354927790001
+        ],
+        [
+          34.49874126289999,
+          34.498741263300005
+        ],
+        [
+          34.77737498759999,
+          34.777374988000005
+        ],
+        [
+          35.247250406899994,
+          35.24725040730001
+        ],
+        [
+          35.389806073399996,
+          35.38980607380001
+        ],
+        [
+          35.48986376989999,
+          35.489863770300005
+        ],
+        [
+          35.683053155699994,
+          35.68305315610001
+        ],
+        [
+          36.086649433299996,
+          36.08664943370001
+        ],
+        [
+          36.198577657099996,
+          36.19857765750001
+        ],
+        [
+          36.614794850299994,
+          36.61479485070001
+        ],
+        [
+          36.683503643099996,
+          36.68350364350001
+        ],
+        [
+          37.00439970779999,
+          37.004399708200005
+        ],
+        [
+          37.052827178899996,
+          37.05282717930001
+        ],
+        [
+          37.22023017029999,
+          37.220230170700006
+        ],
+        [
+          37.68264864369999,
+          37.682648644100006
+        ],
+        [
+          37.82482306679999,
+          37.82482306720001
+        ],
+        [
+          38.29642450749999,
+          38.29642450790001
+        ],
+        [
+          38.92079611329999,
+          38.92079611370001
+        ]
+      ],
+      "mode_count": 30,
+      "minimum_zero_adjacent_energy": [
+        33.86662569317607,
+        33.86662569318157
+      ],
+      "below_separation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "independent_free_daughters": [
+        33.504193639082814,
+        33.5041936390873
+      ],
+      "below_free_daughters": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "parked_material_electric_only": {
+        "lowest_joint": "89/72",
+        "lowest_zero_adjacent": "89/72",
+        "separation_margin": 0
+      },
+      "parent_energies": [
+        [
+          65.50419363889999,
+          65.50419363930001
+        ],
+        [
+          66.54012803039998,
+          66.54012803080002
+        ],
+        [
+          67.27782652269998,
+          67.27782652310002
+        ],
+        [
+          67.89897062219998,
+          67.89897062260002
+        ],
+        [
+          68.52556895599999,
+          68.52556895640001
+        ],
+        [
+          69.33664556199999,
+          69.33664556240001
+        ]
+      ],
+      "all_parent_to_daughter_transfers": [
+        26.583397525199995,
+        51.42441124430001
+      ],
+      "largest_over_smallest_release_upper": 1.9344559398606487,
+      "dominant_triplet_fraction": [
+        0.6210362721380392,
+        0.6210362724466293
+      ],
+      "all_below_separation_triplets": {
+        "tested": 220,
+        "overlaps": [],
+        "closest_zero_based_indices": [
+          5,
+          6,
+          11
+        ],
+        "closest_gap_fraction": [
+          0.05624686488459731,
+          0.05624686538197521
+        ],
+        "separation_at_least": 0.0029407740766784186
+      },
+      "all_formation_triplets": {
+        "tested": 4060,
+        "overlaps": [],
+        "closest_zero_based_indices": [
+          8,
+          11,
+          25
+        ],
+        "closest_gap_fraction": [
+          0.05925245163530284,
+          0.059252451683552074
+        ],
+        "separation_at_least": 5.8811950679081915e-05
+      },
+      "all_positive_free_breakup_cost_triplets": {
+        "tested": 220,
+        "overlaps": [],
+        "closest_zero_based_indices": [
+          7,
+          9,
+          10
+        ],
+        "closest_gap_fraction": [
+          0.06293775763667192,
+          0.06293775839812371
+        ],
+        "separation_at_least": 0.003744117952048162
+      },
+      "reversed_axis_all_lines": {
+        "tested": 4060,
+        "overlaps": [],
+        "closest_zero_based_indices": [
+          6,
+          25,
+          28
+        ],
+        "closest_gap_fraction": [
+          0.05915658552160072,
+          0.059156585565575376
+        ],
+        "separation_at_least": 3.1053893078251064e-05
+      },
+      "arbitrary_upper_reference": [],
+      "clock_controls": [
+        {
+          "neutral_clock_return": 0.5,
+          "reformation_same_bond": [
+            0.8801250732,
+            0.7942631248,
+            0.6996645535
+          ]
+        },
+        {
+          "neutral_clock_return": 0.0,
+          "reformation_same_bond": [
+            0.8039536019,
+            0.7152869027,
+            0.6717111153
+          ]
+        }
+      ],
+      "relocated_filtered_pair": [
+        {
+          "from_mark": 0,
+          "to_mark": 2,
+          "exchanges": [
+            0,
+            1,
+            0,
+            1,
+            2,
+            1
+          ],
+          "refilter_source_line": 3.8195e-07,
+          "refilter_destination_line": 0.99190661146,
+          "inverse_refilter_source_line": 0.9999999999969,
+          "mean_meter_change": 1.6532953237
+        },
+        {
+          "from_mark": 0,
+          "to_mark": 4,
+          "exchanges": [
+            0,
+            1,
+            2,
+            3,
+            2,
+            1,
+            0,
+            1,
+            2,
+            3,
+            4,
+            3,
+            2,
+            1
+          ],
+          "refilter_source_line": 1e-11,
+          "refilter_destination_line": 0.98234155809,
+          "inverse_refilter_source_line": 0.9999999999969,
+          "mean_meter_change": 2.6079518805
+        },
+        {
+          "from_mark": 2,
+          "to_mark": 0,
+          "exchanges": [
+            0,
+            1,
+            0,
+            1,
+            2,
+            1
+          ],
+          "refilter_source_line": 2.928e-08,
+          "refilter_destination_line": 0.99190689736,
+          "inverse_refilter_source_line": 0.9999999999988,
+          "mean_meter_change": -1.5479298558
+        },
+        {
+          "from_mark": 2,
+          "to_mark": 4,
+          "exchanges": [
+            2,
+            3,
+            2,
+            3,
+            4,
+            3
+          ],
+          "refilter_source_line": 6.325e-08,
+          "refilter_destination_line": 0.99096886088,
+          "inverse_refilter_source_line": 0.9999999999988,
+          "mean_meter_change": 1.0400374561
+        },
+        {
+          "from_mark": 4,
+          "to_mark": 0,
+          "exchanges": [
+            0,
+            1,
+            2,
+            3,
+            2,
+            1,
+            0,
+            1,
+            2,
+            3,
+            4,
+            3,
+            2,
+            1
+          ],
+          "refilter_source_line": 1e-11,
+          "refilter_destination_line": 0.98234215845,
+          "inverse_refilter_source_line": 0.9999999999825,
+          "mean_meter_change": -2.5375011819
+        },
+        {
+          "from_mark": 4,
+          "to_mark": 2,
+          "exchanges": [
+            2,
+            3,
+            2,
+            3,
+            4,
+            3
+          ],
+          "refilter_source_line": 8.6759e-07,
+          "refilter_destination_line": 0.99096907211,
+          "inverse_refilter_source_line": 0.9999999999825,
+          "mean_meter_change": -0.9028797443
+        }
+      ]
+    },
+    {
+      "winding": -1,
+      "source_bonds": [
+        {
+          "marked_bond": 0,
+          "distinct_formation_poles": 30,
+          "dominant_index": 11,
+          "dominant_energy": [
+            19.539279099799998,
+            19.539279100200005
+          ],
+          "dominant_fusion_weight": 0.6790545439,
+          "parent_ground_herald_at_double": 0.0003290485,
+          "energy_from_parent_ground": [
+            45.040542224099994,
+            45.04054222490001
+          ],
+          "cost_to_independent_daughters": [
+            13.040542224339779,
+            13.040542224740243
+          ],
+          "adjacent_probability_at_peak": 0.9996412105,
+          "work_means_phase_copied_even": [
+            "1403/72",
+            "1367/72",
+            "1331/72"
+          ],
+          "sub_separation_weight": 0.9989942497,
+          "resonant_pulse_acceptance": 0.6790545467,
+          "filtered_dominant_fraction": 0.9999999958
+        },
+        {
+          "marked_bond": 2,
+          "distinct_formation_poles": 30,
+          "dominant_index": 8,
+          "dominant_energy": [
+            19.065672677899997,
+            19.065672678300004
+          ],
+          "dominant_fusion_weight": 0.9690271756,
+          "parent_ground_herald_at_double": 0.0054793527,
+          "energy_from_parent_ground": [
+            45.514148645999995,
+            45.51414864680001
+          ],
+          "cost_to_independent_daughters": [
+            13.51414864623978,
+            13.514148646640244
+          ],
+          "adjacent_probability_at_peak": 0.9980994276,
+          "work_means_phase_copied_even": [
+            "1373/72",
+            "1337/72",
+            "1301/72"
+          ],
+          "sub_separation_weight": 0.9980546807,
+          "resonant_pulse_acceptance": 0.9690271756,
+          "filtered_dominant_fraction": 1.0
+        },
+        {
+          "marked_bond": 4,
+          "distinct_formation_poles": 30,
+          "dominant_index": 3,
+          "dominant_energy": [
+            17.977267372699995,
+            17.977267373100002
+          ],
+          "dominant_fusion_weight": 0.9917525946,
+          "parent_ground_herald_at_double": 0.2774916922,
+          "energy_from_parent_ground": [
+            46.602553951199994,
+            46.60255395200001
+          ],
+          "cost_to_independent_daughters": [
+            14.60255395143978,
+            14.602553951840243
+          ],
+          "adjacent_probability_at_peak": 0.9990088773,
+          "work_means_phase_copied_even": [
+            "1295/72",
+            "1259/72",
+            "1223/72"
+          ],
+          "sub_separation_weight": 0.9990460916,
+          "resonant_pulse_acceptance": 0.9917525946,
+          "filtered_dominant_fraction": 1.0
+        }
+      ],
+      "field_energies_by_lower": [
+        "161/72",
+        "125/72",
+        "89/72",
+        "65/72",
+        "41/72",
+        "29/72"
+      ],
+      "joint_energy_enclosures": [
+        [
+          16.964321945799995,
+          16.964321946200002
+        ],
+        [
+          17.372600902499997,
+          17.372600902900004
+        ],
+        [
+          17.678811323199998,
+          17.678811323600005
+        ],
+        [
+          17.977267372699995,
+          17.977267373100002
+        ],
+        [
+          18.012969556499996,
+          18.012969556900003
+        ],
+        [
+          18.388122514199996,
+          18.388122514600003
+        ],
+        [
+          18.421513394599998,
+          18.421513395000005
+        ],
+        [
+          18.731217383899995,
+          18.731217384300002
+        ],
+        [
+          19.065672677899997,
+          19.065672678300004
+        ],
+        [
+          19.205305796599998,
+          19.205305797000005
+        ],
+        [
+          19.504425320399996,
+          19.504425320800003
+        ],
+        [
+          19.539279099799998,
+          19.539279100200005
+        ],
+        [
+          32.981408420899996,
+          32.98140842130001
+        ],
+        [
+          33.37528266419999,
+          33.37528266460001
+        ],
+        [
+          33.81367507499999,
+          33.813675075400006
+        ],
+        [
+          33.857341130799995,
+          33.85734113120001
+        ],
+        [
+          34.23468164399999,
+          34.234681644400005
+        ],
+        [
+          34.31803338409999,
+          34.318033384500005
+        ],
+        [
+          34.46299609489999,
+          34.46299609530001
+        ],
+        [
+          34.496393595499995,
+          34.49639359590001
+        ],
+        [
+          34.79807349559999,
+          34.79807349600001
+        ],
+        [
+          34.87253215159999,
+          34.872532152000005
+        ],
+        [
+          35.24698415569999,
+          35.246984156100005
+        ],
+        [
+          35.25810772269999,
+          35.258107723100004
+        ],
+        [
+          35.315518752399996,
+          35.31551875280001
+        ],
+        [
+          35.758044319099994,
+          35.75804431950001
+        ],
+        [
+          35.77208406519999,
+          35.772084065600005
+        ],
+        [
+          35.773141438299994,
+          35.77314143870001
+        ],
+        [
+          36.31106579349999,
+          36.311065793900006
+        ],
+        [
+          36.90979546879999,
+          36.909795469200006
+        ]
+      ],
+      "mode_count": 30,
+      "minimum_zero_adjacent_energy": [
+        32.9619167818541,
+        32.961916781857894
+      ],
+      "below_separation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "independent_free_daughters": [
+        32.57982132453977,
+        32.57982132454025
+      ],
+      "below_free_daughters": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "parked_material_electric_only": {
+        "lowest_joint": "29/72",
+        "lowest_zero_adjacent": "29/72",
+        "separation_margin": 0
+      },
+      "parent_energies": [
+        [
+          64.57982132429999,
+          64.57982132470002
+        ],
+        [
+          65.29393717799998,
+          65.29393717840001
+        ],
+        [
+          65.83592121779999,
+          65.83592121820001
+        ],
+        [
+          66.28042315629999,
+          66.28042315670001
+        ],
+        [
+          66.71016582519998,
+          66.71016582560001
+        ],
+        [
+          67.38306463049999,
+          67.38306463090001
+        ]
+      ],
+      "all_parent_to_daughter_transfers": [
+        27.670025855099997,
+        50.41874268510001
+      ],
+      "largest_over_smallest_release_upper": 1.822142955309421,
+      "dominant_triplet_fraction": [
+        0.6967971404547081,
+        0.6967971409668683
+      ],
+      "all_below_separation_triplets": {
+        "tested": 220,
+        "overlaps": [],
+        "closest_zero_based_indices": [
+          5,
+          6,
+          8
+        ],
+        "closest_gap_fraction": [
+          0.04928178279473419,
+          0.04928178397545859
+        ],
+        "separation_at_least": 0.009905855483195038
+      },
+      "all_formation_triplets": {
+        "tested": 4060,
+        "overlaps": [],
+        "closest_zero_based_indices": [
+          4,
+          8,
+          27
+        ],
+        "closest_gap_fraction": [
+          0.059273250732374556,
+          0.059273250777419184
+        ],
+        "separation_at_least": 7.961104775079788e-05
+      },
+      "all_positive_free_breakup_cost_triplets": {
+        "tested": 220,
+        "overlaps": [],
+        "closest_zero_based_indices": [
+          0,
+          8,
+          9
+        ],
+        "closest_gap_fraction": [
+          0.062308846290950695,
+          0.06230884664793677
+        ],
+        "separation_at_least": 0.003115206606326934
+      },
+      "reversed_axis_all_lines": {
+        "tested": 4060,
+        "overlaps": [
+          [
+            11,
+            20,
+            25
+          ]
+        ],
+        "closest_zero_based_indices": [
+          11,
+          20,
+          25
+        ],
+        "closest_gap_fraction": [
+          0.05918889694251534,
+          0.059188896991840934
+        ],
+        "separation_at_least": -5e-324
+      },
+      "arbitrary_upper_reference": [
+        {
+          "indices": [
+            11,
+            20,
+            25
+          ],
+          "above_both_separation_thresholds": [
+            20,
+            25
+          ],
+          "fitted_upper_zero": 35.7627096195,
+          "upper_zero_below_all_parents": true,
+          "implied_tau_MeV": 1776.98229577
+        }
+      ],
+      "clock_controls": [
+        {
+          "neutral_clock_return": 0.5,
+          "reformation_same_bond": [
+            0.8799280055,
+            0.9418104679,
+            0.9849633122
+          ]
+        },
+        {
+          "neutral_clock_return": 0.0,
+          "reformation_same_bond": [
+            0.802657953,
+            0.8923822554,
+            0.9698977673
+          ]
+        }
+      ],
+      "relocated_filtered_pair": [
+        {
+          "from_mark": 0,
+          "to_mark": 2,
+          "exchanges": [
+            0,
+            1,
+            0,
+            1,
+            2,
+            1
+          ],
+          "refilter_source_line": 0.00085256305,
+          "refilter_destination_line": 0.71141778285,
+          "inverse_refilter_source_line": 0.999999995751,
+          "mean_meter_change": 3.9689657971
+        },
+        {
+          "from_mark": 0,
+          "to_mark": 4,
+          "exchanges": [
+            0,
+            1,
+            2,
+            3,
+            2,
+            1,
+            0,
+            1,
+            2,
+            3,
+            4,
+            3,
+            2,
+            1
+          ],
+          "refilter_source_line": 1.0347e-07,
+          "refilter_destination_line": 0.70180335623,
+          "inverse_refilter_source_line": 0.999999995751,
+          "mean_meter_change": 2.9850863571
+        },
+        {
+          "from_mark": 2,
+          "to_mark": 0,
+          "exchanges": [
+            0,
+            1,
+            0,
+            1,
+            2,
+            1
+          ],
+          "refilter_source_line": 1.19432e-06,
+          "refilter_destination_line": 0.71136134911,
+          "inverse_refilter_source_line": 0.9999999999975,
+          "mean_meter_change": 0.5566281275
+        },
+        {
+          "from_mark": 2,
+          "to_mark": 4,
+          "exchanges": [
+            2,
+            3,
+            2,
+            3,
+            4,
+            3
+          ],
+          "refilter_source_line": 5.5552e-07,
+          "refilter_destination_line": 0.98728292671,
+          "inverse_refilter_source_line": 0.9999999999975,
+          "mean_meter_change": -0.9928806117
+        },
+        {
+          "from_mark": 4,
+          "to_mark": 0,
+          "exchanges": [
+            0,
+            1,
+            2,
+            3,
+            2,
+            1,
+            0,
+            1,
+            2,
+            3,
+            4,
+            3,
+            2,
+            1
+          ],
+          "refilter_source_line": 8e-11,
+          "refilter_destination_line": 0.701747837,
+          "inverse_refilter_source_line": 0.9999999999993,
+          "mean_meter_change": 1.5652421142
+        },
+        {
+          "from_mark": 4,
+          "to_mark": 2,
+          "exchanges": [
+            2,
+            3,
+            2,
+            3,
+            4,
+            3
+          ],
+          "refilter_source_line": 5.3209e-07,
+          "refilter_destination_line": 0.98728287795,
+          "inverse_refilter_source_line": 0.9999999999993,
+          "mean_meter_change": 1.1340525181
+        }
+      ]
+    }
+  ]
+}

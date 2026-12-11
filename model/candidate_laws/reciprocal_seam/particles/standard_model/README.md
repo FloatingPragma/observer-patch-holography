@@ -1,5 +1,7 @@
 # Best-supported Standard Model candidates in Reciprocal Seam
 
+Receiver 1431127787 supplies a single negative weak candidate. Observer 1557806144 is common to eight connected six-site selections with the required charge counts. Two internal doublet preparations can be distinguished after delivery. Exchanging independent copies gives +1 on the calibrated tree. Physical spin, family-specific decay and three rest energies remain open. [Charged-lepton identification and exact source addresses](charged_lepton_comparison/composite_doublets/README.md)
+
 On the Level 202 quark-candidate rim, a colour-neutral detector separates the prepared antisymmetric pair from independent neighbours carrying the same fractional charges. The native detector fixes the charge class. A flavour-sensitive colour-neutral event and physical spin on the same excitation are still required for an individual species. [Quark candidates, controls and remaining identification](QUARKS.md)
 
 On three enrolled Level 202 faces, electric-field measurements bounded the probability of exactly one quantum in the three selected modes at 92.29% or higher after the source herald. A classical coherent pulse with the same mean energy gave a different coincidence reading. [Can receivers count one quantum of radiation?](../../openwave/row_29/occupation_counters/README.md)

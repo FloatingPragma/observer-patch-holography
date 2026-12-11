@@ -1,0 +1,1955 @@
+{
+  "archive": {
+    "address_base": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529355951472640",
+    "alternating_faces": 2129,
+    "bond_work_half_gap_triples": {
+      "1,1,1": 8,
+      "1,1,2": 35,
+      "1,1,3": 3,
+      "1,2,2": 10,
+      "1,2,3": 4,
+      "2,2,2": 2
+    },
+    "catalogue_sha256": "288263d7ac90aeccaa828def34a8ed7deef9c4886a909f983947e0ce71854f86",
+    "census_sha256": "48f20897940a57ce7dce73db9480c217eb872149cdf44ea726fe4dd52425fbec",
+    "complete_hexagons": 46843056,
+    "component": 79044370293256,
+    "face_id": 4370293254,
+    "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+    "marked_turn": {
+      "archived_lower_receiver": 1365534115,
+      "birth_edge": 2,
+      "face_id": 4096602096,
+      "marked_edge_indices": [
+        0,
+        2,
+        4
+      ],
+      "parking_gateway": {
+        "owners": [
+          1365534480,
+          1365534483
+        ],
+        "ports": [
+          1,
+          2
+        ],
+        "primary_thirds": [
+          0,
+          0
+        ],
+        "slots": [
+          1,
+          2
+        ]
+      },
+      "precursor_loads": [
+        0,
+        2
+      ],
+      "rim": [
+        {
+          "owners": [
+            1365534032,
+            1365534160
+          ],
+          "ports": [
+            0,
+            3
+          ],
+          "primary_thirds": [
+            0,
+            0
+          ],
+          "slots": [
+            0,
+            2
+          ]
+        },
+        {
+          "owners": [
+            1365534160,
+            1365534112
+          ],
+          "ports": [
+            1,
+            2
+          ],
+          "primary_thirds": [
+            0,
+            0
+          ],
+          "slots": [
+            0,
+            2
+          ]
+        },
+        {
+          "owners": [
+            1365534112,
+            1365534480
+          ],
+          "ports": [
+            8,
+            10
+          ],
+          "primary_thirds": [
+            0,
+            0
+          ],
+          "slots": [
+            0,
+            2
+          ]
+        },
+        {
+          "owners": [
+            1365534480,
+            1365534656
+          ],
+          "ports": [
+            3,
+            0
+          ],
+          "primary_thirds": [
+            0,
+            0
+          ],
+          "slots": [
+            0,
+            2
+          ]
+        },
+        {
+          "owners": [
+            1365534656,
+            1365534560
+          ],
+          "ports": [
+            2,
+            1
+          ],
+          "primary_thirds": [
+            3,
+            -3
+          ],
+          "slots": [
+            0,
+            2
+          ]
+        },
+        {
+          "owners": [
+            1365534560,
+            1365534032
+          ],
+          "ports": [
+            10,
+            8
+          ],
+          "primary_thirds": [
+            0,
+            0
+          ],
+          "slots": [
+            0,
+            2
+          ]
+        }
+      ]
+    },
+    "original_rim": [
+      {
+        "owners": [
+          1456764418,
+          1456765953
+        ],
+        "ports": [
+          0,
+          3
+        ],
+        "primary_thirds": [
+          null,
+          null
+        ],
+        "slots": [
+          0,
+          2
+        ]
+      },
+      {
+        "owners": [
+          1456765953,
+          1456765964
+        ],
+        "ports": [
+          1,
+          2
+        ],
+        "primary_thirds": [
+          0,
+          0
+        ],
+        "slots": [
+          0,
+          2
+        ]
+      },
+      {
+        "owners": [
+          1456765964,
+          1456765958
+        ],
+        "ports": [
+          8,
+          10
+        ],
+        "primary_thirds": [
+          0,
+          0
+        ],
+        "slots": [
+          0,
+          2
+        ]
+      },
+      {
+        "owners": [
+          1456765958,
+          1456764425
+        ],
+        "ports": [
+          3,
+          0
+        ],
+        "primary_thirds": [
+          -3,
+          3
+        ],
+        "slots": [
+          0,
+          2
+        ]
+      },
+      {
+        "owners": [
+          1456764425,
+          1456764430
+        ],
+        "ports": [
+          2,
+          1
+        ],
+        "primary_thirds": [
+          null,
+          null
+        ],
+        "slots": [
+          0,
+          2
+        ]
+      },
+      {
+        "owners": [
+          1456764430,
+          1456764418
+        ],
+        "ports": [
+          10,
+          8
+        ],
+        "primary_thirds": [
+          3,
+          -3
+        ],
+        "slots": [
+          0,
+          2
+        ]
+      }
+    ],
+    "pairs": [
+      {
+        "archived_receiver": 1456764419,
+        "archived_terminal": "lower_z",
+        "birth": {
+          "owners": [
+            1456764418,
+            1456764430
+          ],
+          "ports": [
+            8,
+            10
+          ],
+          "primary_thirds": [
+            -3,
+            3
+          ],
+          "slots": [
+            2,
+            0
+          ]
+        },
+        "bond_work_half_gaps": 2,
+        "outlet": {
+          "owners": [
+            1456764418,
+            1456764419
+          ],
+          "ports": [
+            2,
+            1
+          ],
+          "primary_thirds": [
+            0,
+            0
+          ],
+          "slots": [
+            1,
+            1
+          ]
+        },
+        "precursor_loads": [
+          0,
+          2
+        ],
+        "rank": 9,
+        "settled_charge_thirds": [
+          -3,
+          0
+        ]
+      },
+      {
+        "archived_receiver": 1456764427,
+        "archived_terminal": "lower_z",
+        "birth": {
+          "owners": [
+            1456764425,
+            1456765958
+          ],
+          "ports": [
+            0,
+            3
+          ],
+          "primary_thirds": [
+            3,
+            -3
+          ],
+          "slots": [
+            2,
+            0
+          ]
+        },
+        "bond_work_half_gaps": 1,
+        "outlet": {
+          "owners": [
+            1456764425,
+            1456764427
+          ],
+          "ports": [
+            8,
+            10
+          ],
+          "primary_thirds": [
+            0,
+            0
+          ],
+          "slots": [
+            1,
+            0
+          ]
+        },
+        "precursor_loads": [
+          2,
+          0
+        ],
+        "rank": 12,
+        "settled_charge_thirds": [
+          0,
+          -3
+        ]
+      },
+      {
+        "archived_receiver": null,
+        "archived_terminal": "no_booked_terminal",
+        "birth": {
+          "owners": [
+            1456765953,
+            1456765964
+          ],
+          "ports": [
+            1,
+            2
+          ],
+          "primary_thirds": [
+            0,
+            0
+          ],
+          "slots": [
+            0,
+            2
+          ]
+        },
+        "bond_work_half_gaps": 1,
+        "outlet": {
+          "owners": [
+            1456765953,
+            1456765955
+          ],
+          "ports": [
+            10,
+            8
+          ],
+          "primary_thirds": [
+            0,
+            0
+          ],
+          "slots": [
+            1,
+            0
+          ]
+        },
+        "precursor_loads": [
+          2,
+          0
+        ],
+        "rank": 15,
+        "settled_charge_thirds": [
+          -3,
+          0
+        ]
+      }
+    ],
+    "release": "20261203-electric-seams-v1",
+    "run": "level202-r7904",
+    "tagged_faces_by_lower_receipts": {
+      "1": 61,
+      "2": 1
+    }
+  },
+  "collider_revision": "1fe8ebffd533269d62452c7ec92f0a6fc13eb150",
+  "confined_ring_first_three": {
+    "double_electric_gain": {
+      "ratio_bounds": [
+        1.5029761158150452,
+        1.502976246579946
+      ],
+      "three_lowest_line_intervals": [
+        [
+          -0.56272078,
+          -0.56272075
+        ],
+        [
+          0.12690289,
+          0.12690292
+        ],
+        [
+          0.47376717,
+          0.4737672
+        ]
+      ]
+    },
+    "printed_c4": {
+      "ratio_bounds": [
+        1.601081495115013,
+        1.6010817215912818
+      ],
+      "three_lowest_line_intervals": [
+        [
+          -0.70554348,
+          -0.70554345
+        ],
+        [
+          -0.28137146,
+          -0.28137143
+        ],
+        [
+          -0.02640946,
+          -0.02640943
+        ]
+      ]
+    }
+  },
+  "flight": {
+    "balanced": {
+      "compatible": 0,
+      "largest_upper_bound": 13.92820600207935,
+      "line_intervals": [
+        [
+          -2e-08,
+          1e-08
+        ],
+        [
+          0.13397458,
+          0.13397461
+        ],
+        [
+          0.49999999,
+          0.50000002
+        ],
+        [
+          0.99999999,
+          1.00000002
+        ],
+        [
+          1.49999999,
+          1.50000002
+        ],
+        [
+          1.86602539,
+          1.86602542
+        ]
+      ],
+      "path_offsets": [
+        1557806168,
+        1557806192,
+        1557806148,
+        1557806856,
+        1557806904,
+        1557806884
+      ],
+      "relative_electric_work": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "triples": [
+        {
+          "modes": [
+            0,
+            1,
+            2
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            3.732049941097057,
+            3.7320516124813836
+          ]
+        },
+        {
+          "modes": [
+            0,
+            1,
+            3
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            7.464099807553117,
+            7.464103150321736
+          ]
+        },
+        {
+          "modes": [
+            0,
+            1,
+            4
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            11.196149674009176,
+            11.196154688162089
+          ]
+        },
+        {
+          "modes": [
+            0,
+            1,
+            5
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            13.928199764388228,
+            13.92820600207935
+          ]
+        },
+        {
+          "modes": [
+            0,
+            2,
+            3
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            1.9999998600000113,
+            2.000000100000004
+          ]
+        },
+        {
+          "modes": [
+            0,
+            2,
+            4
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            2.9999997800000178,
+            3.000000140000006
+          ]
+        },
+        {
+          "modes": [
+            0,
+            2,
+            5
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            3.7320505214359585,
+            3.7320509692820387
+          ]
+        },
+        {
+          "modes": [
+            0,
+            3,
+            4
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            1.499999950000002,
+            1.5000000400000009
+          ]
+        },
+        {
+          "modes": [
+            0,
+            3,
+            5
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            1.8660253353589866,
+            1.866025447320509
+          ]
+        },
+        {
+          "modes": [
+            0,
+            4,
+            5
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            1.244016906826216,
+            1.2440169565868928
+          ]
+        },
+        {
+          "modes": [
+            1,
+            2,
+            3
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            2.3660251866646207,
+            2.3660255745107075
+          ]
+        },
+        {
+          "modes": [
+            1,
+            2,
+            4
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            3.732050455290758,
+            3.7320510670598854
+          ]
+        },
+        {
+          "modes": [
+            1,
+            2,
+            5
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            4.732050346008736,
+            4.732051121700905
+          ]
+        },
+        {
+          "modes": [
+            1,
+            3,
+            4
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            1.5773502104049044,
+            1.5773503196869358
+          ]
+        },
+        {
+          "modes": [
+            1,
+            3,
+            5
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            1.9999999191709656,
+            2.0000000577350283
+          ]
+        },
+        {
+          "modes": [
+            1,
+            4,
+            5
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            1.2679491605954278,
+            1.2679492162876211
+          ]
+        },
+        {
+          "modes": [
+            2,
+            3,
+            4
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            1.9999998800000072,
+            2.0000001200000073
+          ]
+        },
+        {
+          "modes": [
+            2,
+            3,
+            5
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            2.732050636076962,
+            2.732050963923058
+          ]
+        },
+        {
+          "modes": [
+            2,
+            4,
+            5
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            1.3660253590192393,
+            1.3660254409807633
+          ]
+        },
+        {
+          "modes": [
+            3,
+            4,
+            5
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            1.7320506960769582,
+            1.7320509039230543
+          ]
+        }
+      ]
+    },
+    "wound": {
+      "compatible": 0,
+      "largest_upper_bound": 3.6034159310631053,
+      "line_intervals": [
+        [
+          0.26793349,
+          0.26793352
+        ],
+        [
+          1.28882983,
+          1.28882986
+        ],
+        [
+          1.94232724,
+          1.94232727
+        ],
+        [
+          2.43553428,
+          2.43553431
+        ],
+        [
+          2.92172237,
+          2.9217224
+        ],
+        [
+          3.6436527,
+          3.64365273
+        ]
+      ],
+      "path_offsets": [
+        1557806168,
+        1557806192,
+        1557806148,
+        1557806856,
+        1557806904,
+        1557806884
+      ],
+      "relative_electric_work": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.5
+      ],
+      "triples": [
+        {
+          "modes": [
+            0,
+            1,
+            2
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            1.6401211711625538,
+            1.6401212675555659
+          ]
+        },
+        {
+          "modes": [
+            0,
+            1,
+            3
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            2.1232329291169876,
+            2.123233053903388
+          ]
+        },
+        {
+          "modes": [
+            0,
+            1,
+            4
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            2.5994694054990126,
+            2.5994695582747283
+          ]
+        },
+        {
+          "modes": [
+            0,
+            1,
+            5
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            3.3066227965919794,
+            3.306622990928432
+          ]
+        },
+        {
+          "modes": [
+            0,
+            2,
+            3
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            1.2945585536038005,
+            1.294558599992838
+          ]
+        },
+        {
+          "modes": [
+            0,
+            2,
+            4
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            1.5849251900589358,
+            1.5849252468529325
+          ]
+        },
+        {
+          "modes": [
+            0,
+            2,
+            5
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            2.0160844183260163,
+            2.016084490570115
+          ]
+        },
+        {
+          "modes": [
+            0,
+            3,
+            4
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            1.2242977837589117,
+            1.2242978176479324
+          ]
+        },
+        {
+          "modes": [
+            0,
+            3,
+            5
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            1.5573528017026677,
+            1.5573528448107758
+          ]
+        },
+        {
+          "modes": [
+            0,
+            4,
+            5
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            1.2720375751362982,
+            1.2720376038960297
+          ]
+        },
+        {
+          "modes": [
+            1,
+            2,
+            3
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            1.7547191156556023,
+            1.7547192767628235
+          ]
+        },
+        {
+          "modes": [
+            1,
+            2,
+            4
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            2.4986976842633077,
+            2.49869791367794
+          ]
+        },
+        {
+          "modes": [
+            1,
+            2,
+            5
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            3.603415600220255,
+            3.6034159310631053
+          ]
+        },
+        {
+          "modes": [
+            1,
+            3,
+            4
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            1.4239872333977452,
+            1.423987307906252
+          ]
+        },
+        {
+          "modes": [
+            1,
+            3,
+            5
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            2.053556876310451,
+            2.053556983760471
+          ]
+        },
+        {
+          "modes": [
+            1,
+            4,
+            5
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            1.4421174505068635,
+            1.442117503496908
+          ]
+        },
+        {
+          "modes": [
+            2,
+            3,
+            4
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            1.9857686346629215,
+            1.9857688762371808
+          ]
+        },
+        {
+          "modes": [
+            2,
+            3,
+            5
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            3.4495155554035346,
+            3.4495159750466646
+          ]
+        },
+        {
+          "modes": [
+            2,
+            4,
+            5
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            1.7371185089377,
+            1.7371186153575815
+          ]
+        },
+        {
+          "modes": [
+            3,
+            4,
+            5
+          ],
+          "overlaps": false,
+          "ratio_bounds": [
+            2.4848785280890864,
+            2.484878834745551
+          ]
+        }
+      ]
+    }
+  },
+  "flight_words_sha256": "90b8d9bbff8dae99c60afd1bddc31b5eb91e4126d5193d27a011cf6ed4e61ea4",
+  "fresh_three_receiver_replay": {
+    "collider_revision": "1fe8ebffd533269d62452c7ec92f0a6fc13eb150",
+    "electric_reader_sha256": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+    "panels": [
+      {
+        "equally_weighted_birth_columns": 64,
+        "inverse_restored": true,
+        "setting": "three_lowers",
+        "terminal_records": [
+          {
+            "outward_change_thirds": 3,
+            "peer_change_thirds": -3,
+            "receiver": {
+              "charge_thirds": -3,
+              "load": 1
+            },
+            "sender": {
+              "charge_thirds": 0,
+              "load": 0
+            }
+          },
+          {
+            "outward_change_thirds": 3,
+            "peer_change_thirds": -3,
+            "receiver": {
+              "charge_thirds": -3,
+              "load": 1
+            },
+            "sender": {
+              "charge_thirds": 0,
+              "load": 0
+            }
+          },
+          {
+            "outward_change_thirds": 3,
+            "peer_change_thirds": -3,
+            "receiver": {
+              "charge_thirds": -3,
+              "load": 1
+            },
+            "sender": {
+              "charge_thirds": 0,
+              "load": 0
+            }
+          }
+        ]
+      },
+      {
+        "equally_weighted_birth_columns": 64,
+        "inverse_restored": true,
+        "setting": "three_neutral_siblings",
+        "terminal_records": [
+          {
+            "outward_change_thirds": 0,
+            "peer_change_thirds": 0,
+            "receiver": {
+              "charge_thirds": 0,
+              "load": 1
+            },
+            "sender": {
+              "charge_thirds": 0,
+              "load": 0
+            }
+          },
+          {
+            "outward_change_thirds": 0,
+            "peer_change_thirds": 0,
+            "receiver": {
+              "charge_thirds": 0,
+              "load": 1
+            },
+            "sender": {
+              "charge_thirds": 0,
+              "load": 0
+            }
+          },
+          {
+            "outward_change_thirds": 0,
+            "peer_change_thirds": 0,
+            "receiver": {
+              "charge_thirds": 0,
+              "load": 1
+            },
+            "sender": {
+              "charge_thirds": 0,
+              "load": 0
+            }
+          }
+        ]
+      },
+      {
+        "equally_weighted_birth_columns": 64,
+        "inverse_restored": true,
+        "setting": "all_withheld",
+        "terminal_records": [
+          {
+            "outward_change_thirds": 0,
+            "peer_change_thirds": 0,
+            "receiver": {
+              "charge_thirds": 0,
+              "load": 0
+            },
+            "sender": {
+              "charge_thirds": -3,
+              "load": 1
+            }
+          },
+          {
+            "outward_change_thirds": 0,
+            "peer_change_thirds": 0,
+            "receiver": {
+              "charge_thirds": 0,
+              "load": 0
+            },
+            "sender": {
+              "charge_thirds": -3,
+              "load": 1
+            }
+          },
+          {
+            "outward_change_thirds": 0,
+            "peer_change_thirds": 0,
+            "receiver": {
+              "charge_thirds": 0,
+              "load": 0
+            },
+            "sender": {
+              "charge_thirds": -3,
+              "load": 1
+            }
+          }
+        ]
+      },
+      {
+        "equally_weighted_birth_columns": 64,
+        "inverse_restored": true,
+        "setting": "neutral_at_0",
+        "terminal_records": [
+          {
+            "outward_change_thirds": 0,
+            "peer_change_thirds": 0,
+            "receiver": {
+              "charge_thirds": 0,
+              "load": 1
+            },
+            "sender": {
+              "charge_thirds": 0,
+              "load": 0
+            }
+          },
+          {
+            "outward_change_thirds": 3,
+            "peer_change_thirds": -3,
+            "receiver": {
+              "charge_thirds": -3,
+              "load": 1
+            },
+            "sender": {
+              "charge_thirds": 0,
+              "load": 0
+            }
+          },
+          {
+            "outward_change_thirds": 3,
+            "peer_change_thirds": -3,
+            "receiver": {
+              "charge_thirds": -3,
+              "load": 1
+            },
+            "sender": {
+              "charge_thirds": 0,
+              "load": 0
+            }
+          }
+        ]
+      },
+      {
+        "equally_weighted_birth_columns": 64,
+        "inverse_restored": true,
+        "setting": "neutral_at_1",
+        "terminal_records": [
+          {
+            "outward_change_thirds": 3,
+            "peer_change_thirds": -3,
+            "receiver": {
+              "charge_thirds": -3,
+              "load": 1
+            },
+            "sender": {
+              "charge_thirds": 0,
+              "load": 0
+            }
+          },
+          {
+            "outward_change_thirds": 0,
+            "peer_change_thirds": 0,
+            "receiver": {
+              "charge_thirds": 0,
+              "load": 1
+            },
+            "sender": {
+              "charge_thirds": 0,
+              "load": 0
+            }
+          },
+          {
+            "outward_change_thirds": 3,
+            "peer_change_thirds": -3,
+            "receiver": {
+              "charge_thirds": -3,
+              "load": 1
+            },
+            "sender": {
+              "charge_thirds": 0,
+              "load": 0
+            }
+          }
+        ]
+      },
+      {
+        "equally_weighted_birth_columns": 64,
+        "inverse_restored": true,
+        "setting": "neutral_at_2",
+        "terminal_records": [
+          {
+            "outward_change_thirds": 3,
+            "peer_change_thirds": -3,
+            "receiver": {
+              "charge_thirds": -3,
+              "load": 1
+            },
+            "sender": {
+              "charge_thirds": 0,
+              "load": 0
+            }
+          },
+          {
+            "outward_change_thirds": 3,
+            "peer_change_thirds": -3,
+            "receiver": {
+              "charge_thirds": -3,
+              "load": 1
+            },
+            "sender": {
+              "charge_thirds": 0,
+              "load": 0
+            }
+          },
+          {
+            "outward_change_thirds": 0,
+            "peer_change_thirds": 0,
+            "receiver": {
+              "charge_thirds": 0,
+              "load": 1
+            },
+            "sender": {
+              "charge_thirds": 0,
+              "load": 0
+            }
+          }
+        ]
+      }
+    ],
+    "turn_panels": [
+      {
+        "backward_four_hops": {
+          "holder": {
+            "charge_thirds": -3,
+            "load": 1
+          },
+          "oriented_rim_changes_thirds": [
+            0,
+            0,
+            -3,
+            -3,
+            -3,
+            -3
+          ],
+          "receiving_owner": 1365534656
+        },
+        "forward_two_hops": {
+          "holder": {
+            "charge_thirds": -3,
+            "load": 1
+          },
+          "oriented_rim_changes_thirds": [
+            3,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiving_owner": 1365534656
+        },
+        "full_turn": {
+          "holder": {
+            "charge_thirds": -3,
+            "load": 1
+          },
+          "oriented_rim_changes_thirds": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "receiving_owner": 1365534112
+        },
+        "inverses_restored": true,
+        "same_arrival_route_difference_thirds": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      {
+        "backward_four_hops": {
+          "holder": {
+            "charge_thirds": 0,
+            "load": 1
+          },
+          "oriented_rim_changes_thirds": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiving_owner": 1365534656
+        },
+        "forward_two_hops": {
+          "holder": {
+            "charge_thirds": 0,
+            "load": 1
+          },
+          "oriented_rim_changes_thirds": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiving_owner": 1365534656
+        },
+        "full_turn": {
+          "holder": {
+            "charge_thirds": 0,
+            "load": 1
+          },
+          "oriented_rim_changes_thirds": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "receiving_owner": 1365534112
+        },
+        "inverses_restored": true,
+        "same_arrival_route_difference_thirds": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "unselected_receiver_charge_thirds_branch_counts": {
+      "-3,-3,-3": 8,
+      "-3,-3,0": 8,
+      "-3,0,-3": 8,
+      "-3,0,0": 8,
+      "0,-3,-3": 8,
+      "0,-3,0": 8,
+      "0,0,-3": 8,
+      "0,0,0": 8
+    },
+    "wasm_sha256": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0"
+  },
+  "historical_collider_revision": "65227738cf94125d9d795f996941efe260d80925",
+  "historical_ratios": [
+    1.0,
+    206.77031597272938,
+    3477.4728371045985
+  ],
+  "historical_supplied_phase": "2/9",
+  "intact_pair": {
+    "archived_detectors": {
+      "birth": [
+        1557806150,
+        1557806151
+      ],
+      "birth_initial_final_outward_thirds": [
+        [
+          0,
+          -3,
+          -3
+        ],
+        [
+          -3,
+          0,
+          3
+        ]
+      ],
+      "controls": [
+        {
+          "charges_thirds": [
+            1,
+            -3
+          ],
+          "compared_sign_bits": [
+            1,
+            0
+          ],
+          "exposure_pi_over_six": [
+            97,
+            181
+          ],
+          "forward_and_return_thirds": [
+            [
+              -4,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          "loads": [
+            1,
+            2
+          ],
+          "receiver": 1557806859,
+          "sender": 1557806856
+        },
+        {
+          "charges_thirds": [
+            1,
+            1
+          ],
+          "compared_sign_bits": [
+            0,
+            0
+          ],
+          "exposure_pi_over_six": [
+            98,
+            182
+          ],
+          "forward_and_return_thirds": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "loads": [
+            1,
+            1
+          ],
+          "receiver": 1557806884,
+          "sender": 1557806887
+        }
+      ],
+      "path": [
+        1557806168,
+        1557806192,
+        1557806148,
+        1557806856,
+        1557806904,
+        1557806884
+      ],
+      "path_final_loads": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "path_initial_charge_thirds": [
+        0,
+        -3,
+        0,
+        1,
+        1,
+        1
+      ],
+      "path_primary_charge_thirds": [
+        0,
+        -3,
+        0,
+        1,
+        1,
+        1
+      ],
+      "terminal_statuses": {
+        "1557806148": "lost_exclusive_sibling_reservation",
+        "1557806150": "lost_exclusive_sibling_reservation",
+        "1557806151": "passive_formed_partner",
+        "1557806168": "no_single_stock",
+        "1557806192": "endpoint_declined",
+        "1557806856": "acquired",
+        "1557806884": "lost_exclusive_sibling_reservation",
+        "1557806904": "endpoint_declined"
+      }
+    },
+    "compatible": 0,
+    "line_intervals": [
+      [
+        8.55432822592436,
+        8.554328225925186
+      ],
+      [
+        8.689750483415656,
+        8.689750483415885
+      ],
+      [
+        9.556411037160279,
+        9.556411037160307
+      ],
+      [
+        9.69513522790731,
+        9.695135227908242
+      ],
+      [
+        17.095164672229803,
+        17.095164672230514
+      ],
+      [
+        17.339429499843067,
+        17.339429499843963
+      ]
+    ],
+    "pair_owners": [
+      1557806150,
+      1557806151,
+      1557806148
+    ],
+    "pair_words_sha256": "d9c91c3264ead732f72f76009eac410ed882b9d36a2e9776ec9d823ec1ea148c",
+    "research_revision": "d877413d171e32a0db8a9ab177a2a04e4fffa24e",
+    "triples": [
+      {
+        "modes": [
+          0,
+          1,
+          2
+        ],
+        "overlaps": false,
+        "ratio_bounds": [
+          7.399690640208298,
+          7.399690640260113
+        ]
+      },
+      {
+        "modes": [
+          0,
+          1,
+          3
+        ],
+        "overlaps": false,
+        "ratio_bounds": [
+          8.424073140667739,
+          8.424073140734219
+        ]
+      },
+      {
+        "modes": [
+          0,
+          1,
+          4
+        ],
+        "overlaps": false,
+        "ratio_bounds": [
+          63.06818837988959,
+          63.06818838038062
+        ]
+      },
+      {
+        "modes": [
+          0,
+          1,
+          5
+        ],
+        "overlaps": false,
+        "ratio_bounds": [
+          64.87191571495156,
+          64.87191571545803
+        ]
+      },
+      {
+        "modes": [
+          0,
+          2,
+          3
+        ],
+        "overlaps": false,
+        "ratio_bounds": [
+          1.138435854992767,
+          1.1384358549938418
+        ]
+      },
+      {
+        "modes": [
+          0,
+          2,
+          4
+        ],
+        "overlaps": false,
+        "ratio_bounds": [
+          8.523084470205974,
+          8.52308447021312
+        ]
+      },
+      {
+        "modes": [
+          0,
+          2,
+          5
+        ],
+        "overlaps": false,
+        "ratio_bounds": [
+          8.76684159773518,
+          8.766841597742719
+        ]
+      },
+      {
+        "modes": [
+          0,
+          3,
+          4
+        ],
+        "overlaps": false,
+        "ratio_bounds": [
+          7.486662013340372,
+          7.486662013351806
+        ]
+      },
+      {
+        "modes": [
+          0,
+          3,
+          5
+        ],
+        "overlaps": false,
+        "ratio_bounds": [
+          7.700777834148348,
+          7.700777834160274
+        ]
+      },
+      {
+        "modes": [
+          0,
+          4,
+          5
+        ],
+        "overlaps": false,
+        "ratio_bounds": [
+          1.028599637652375,
+          1.0285996376525683
+        ]
+      },
+      {
+        "modes": [
+          1,
+          2,
+          3
+        ],
+        "overlaps": false,
+        "ratio_bounds": [
+          1.1600675029544227,
+          1.160067502955577
+        ]
+      },
+      {
+        "modes": [
+          1,
+          2,
+          4
+        ],
+        "overlaps": false,
+        "ratio_bounds": [
+          9.698623241240398,
+          9.698623241243835
+        ]
+      },
+      {
+        "modes": [
+          1,
+          2,
+          5
+        ],
+        "overlaps": false,
+        "ratio_bounds": [
+          9.980469261066556,
+          9.980469261070292
+        ]
+      },
+      {
+        "modes": [
+          1,
+          3,
+          4
+        ],
+        "overlaps": false,
+        "ratio_bounds": [
+          8.36039559467985,
+          8.360395594689988
+        ]
+      },
+      {
+        "modes": [
+          1,
+          3,
+          5
+        ],
+        "overlaps": false,
+        "ratio_bounds": [
+          8.603352163248578,
+          8.603352163259181
+        ]
+      },
+      {
+        "modes": [
+          1,
+          4,
+          5
+        ],
+        "overlaps": false,
+        "ratio_bounds": [
+          1.0290604153615177,
+          1.0290604153617122
+        ]
+      },
+      {
+        "modes": [
+          2,
+          3,
+          4
+        ],
+        "overlaps": false,
+        "ratio_bounds": [
+          54.343468103310876,
+          54.34346810369149
+        ]
+      },
+      {
+        "modes": [
+          2,
+          3,
+          5
+        ],
+        "overlaps": false,
+        "ratio_bounds": [
+          56.10426285941113,
+          56.10426285980526
+        ]
+      },
+      {
+        "modes": [
+          2,
+          4,
+          5
+        ],
+        "overlaps": false,
+        "ratio_bounds": [
+          1.032401221665639,
+          1.0324012216658556
+        ]
+      },
+      {
+        "modes": [
+          3,
+          4,
+          5
+        ],
+        "overlaps": false,
+        "ratio_bounds": [
+          1.0330086291480822,
+          1.0330086291483067
+        ]
+      }
+    ],
+    "two_arm_field_and_charge_replay": [
+      {
+        "changed": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "live": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "remote": [
+          "-1",
+          "1/6",
+          "263/486"
+        ],
+        "winding": -1,
+        "work": [
+          "1/2",
+          "-1/2"
+        ]
+      },
+      {
+        "changed": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "live": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "remote": [
+          "-1",
+          "11/54",
+          "317/486"
+        ],
+        "winding": 0,
+        "work": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "changed": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "live": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "remote": [
+          "-1",
+          "13/54",
+          "371/486"
+        ],
+        "winding": 1,
+        "work": [
+          "-1/2",
+          "1/2"
+        ]
+      }
+    ]
+  },
+  "laboratory_beat_ratio": 16.894563224943983,
+  "laboratory_quoted_box": [
+    16.89370691391632,
+    16.895419536009108
+  ],
+  "laboratory_ratios": [
+    1.0,
+    206.76828270846718,
+    3477.3652619063464
+  ],
+  "pdg_2026_quoted_errors_MeV": [
+    1.6e-10,
+    2.3e-06,
+    0.09
+  ],
+  "pdg_2026_rest_energies_MeV": [
+    0.51099895069,
+    105.6583755,
+    1776.93
+  ],
+  "positive_control_shifted_units": 16.894563224943983,
+  "public_collider_crosscheck": {
+    "revision": "dd5ee41355634869899bac67bb2fef242e67c3cf",
+    "same_readings": true,
+    "wasm_sha256": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916"
+  },
+  "research_revision": "943558474fb0192427ef546e48f0a3e9fa771ee3"
+}
