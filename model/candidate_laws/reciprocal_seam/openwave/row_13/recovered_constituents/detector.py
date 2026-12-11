@@ -125,6 +125,25 @@ def antenna(graph, m, pack, source, spectator, label):
         sum(f * f for f in flow.values()) / 36 == Fraction(source["absolute_work"]),
         "Measured work",
     )
+    negative = set(np.flatnonzero(q == -3))
+    inward = [
+        flow[a, b]
+        for a in graph
+        if a not in negative
+        for b in graph[a]
+        if b in negative
+    ]
+    off_cut = [flow[a, b] for a, b in graph.edges if (a in negative) == (b in negative)]
+    k = len(negative)
+    other_work = sum(v * v for v in off_cut)
+    defect_work = sum((v - 1) ** 2 for v in inward)
+    missing_pins = 3 * k - len(inward)
+    require(sum(inward) == 3 * k and missing_pins >= 0, "Trivalent negative cut")
+    require(
+        18 * Fraction(source["absolute_work"]) - 3 * k
+        == other_work + defect_work + missing_pins,
+        "Exact arbitrary-inventory screening decomposition",
+    )
     cuts = []
     for c, pair in zip(mothers, pairs, strict=True):
         region = {c, *pair}
@@ -188,6 +207,15 @@ def antenna(graph, m, pack, source, spectator, label):
         "signed_weak_units": str(Fraction(sum(cuts), 3)),
         "word_arms": len(words),
         "absolute_free_electric_work": source["absolute_work"],
+        "screening_floor": {
+            "lower_weak_stocks": k,
+            "inward_boundary_size": len(inward),
+            "inward_sum_raw": int(sum(inward)),
+            "global_floor": str(Fraction(k, 6)),
+            "off_cut_squared": str(other_work),
+            "inward_deviation_squared": str(defect_work),
+            "unused_boundary_capacity": missing_pins,
+        },
         "odd_port_comparisons": results,
         "charge_matched_weak_centre_control": weak_control(
             graph, input_stock, mothers, cuts

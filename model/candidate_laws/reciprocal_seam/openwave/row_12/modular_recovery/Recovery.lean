@@ -97,4 +97,14 @@ theorem initialAgreement {α : Type} (step undo : α → α) (restore : ∀ x, u
     have back := congrArg undo h
     simpa only [appointments, restore] using back
 
+/-- For two calibrated detector responses both to vanish at a common rational
+colour coefficient k/n, the weak/colour response determinant must vanish. -/
+theorem simultaneousNull (a b c d n k : Int) (nz : n ≠ 0)
+    (first : n*a+k*b=0) (second : n*c+k*d=0) : a*d-b*c=0 := by
+  have h : n*(a*d-b*c)=0 := by
+    calc
+      n*(a*d-b*c) = (n*a+k*b)*d - (n*c+k*d)*b := by grind
+      _ = 0 := by rw [first,second]; simp
+  exact (Int.mul_eq_zero.mp h).resolve_left nz
+
 end ReciprocalSeam.ModularRecovery
