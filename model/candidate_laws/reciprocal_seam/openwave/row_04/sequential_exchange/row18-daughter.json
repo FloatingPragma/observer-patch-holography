@@ -1,0 +1,30 @@
+{
+  "row18_native_witness_sha256": "045dbe5a750bacc9c195aaa9700f2aea43dfa9822c6a3358cd257919d1ab75d0",
+  "wasm_sha256": "a97684394bbe65fb823c06918fdea557d027bb166f1c154e94cc59d5195fd1a0",
+  "owners": [
+    1597173463,
+    1597173460,
+    1597173416
+  ],
+  "birth_local_ports": [
+    0,
+    7
+  ],
+  "source_words": 24,
+  "output_words": 96,
+  "fields_per_word": 92,
+  "old_and_fresh_collars_retained": true,
+  "odd_probabilities": {
+    "birth": 1,
+    "sign_reversed": 0,
+    "first_charge_unread": 0.5,
+    "after_swap_A0_A1_at_original_bond": 0.25,
+    "after_inverse_swap": 1
+  },
+  "immediate_odd_by_fresh_coin": [
+    1,
+    1
+  ],
+  "odd_after_swap_if_reader_follows_the_transported_pair": 1,
+  "scope": "Dressed pair effect on the raw strict daughter of this Row 18 preparation. The other ports, all fields and every old and fresh collar stay in the comparison. A selective four-owner apparatus on the Row 18 geometry and the identity of the late physical particles remain untested."
+}

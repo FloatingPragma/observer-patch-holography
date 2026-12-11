@@ -1,0 +1,115 @@
+{
+  "packet_manifest_sha256": "fe71146af170e88e5cfe2ea0a838c857d59dfcd7afe41da93207f00809432978",
+  "oph_pin": "621e1fb8039d70c733aa10775974cbe92b5c1225",
+  "source": "Five-word charged source at ports 0 and 1 within one twelve-port observer.",
+  "field_flag_edges_receiver_then_source": [
+    [
+      3,
+      8
+    ],
+    [
+      1,
+      8
+    ]
+  ],
+  "formation_without_launch_read": {
+    "columns": [
+      "source-only generator exposure",
+      "P(X-)",
+      "P(Y-)"
+    ],
+    "observations": [
+      [
+        0,
+        1.0,
+        0.5
+      ],
+      [
+        0.5,
+        0.8686423187,
+        0.8262422763
+      ],
+      [
+        1,
+        0.5742639085,
+        0.9048811854
+      ],
+      [
+        2,
+        0.3442849028,
+        0.3138321779
+      ],
+      [
+        3,
+        0.8757673025,
+        0.1807203669
+      ]
+    ],
+    "gap_per_exposure": "sqrt(13)/2",
+    "forecast_odd": "1 - (9/13) sin(Omega*t/2)^2",
+    "forecast_minus_y": "(1 + (3/sqrt(13)) sin(Omega*t))/2"
+  },
+  "selective_echo": {
+    "probability_each_collar": 0.5,
+    "probability_each_initial_order_given_collar": 0.5,
+    "probability_each_first_X_given_order": 0.5,
+    "branch_law": "Given any birth collar, either initial order and the listed first X reading. Add the two failed-flag probabilities and both terminal signs for each setting.",
+    "equal_positive_flight_exposures": [
+      32,
+      32
+    ],
+    "both_flags": 0.1156718708,
+    "held_field_gap_per_exposure": "3/2",
+    "held_exposures_plus_minus": [
+      "2*pi/9",
+      "10*pi/9"
+    ],
+    "readings": {
+      "even": {
+        "first_leg_fail": 0.4753428209,
+        "second_leg_fail": 0.4089853082,
+        "two_flags_and_terminal_plus_minus": {
+          "plus_pi_3/X": [
+            0.0867539031,
+            0.0289179677
+          ],
+          "plus_pi_3/Y": [
+            0.1079233247,
+            0.0077485461
+          ],
+          "minus_pi_3/X": [
+            0.0867539031,
+            0.0289179677
+          ],
+          "minus_pi_3/Y": [
+            0.0077485461,
+            0.1079233247
+          ]
+        }
+      },
+      "odd": {
+        "first_leg_fail": 0.7596737925,
+        "second_leg_fail": 0.1246543366,
+        "two_flags_and_terminal_plus_minus": {
+          "plus_pi_3/X": [
+            0.0289179677,
+            0.0867539031
+          ],
+          "plus_pi_3/Y": [
+            0.0077485461,
+            0.1079233247
+          ],
+          "minus_pi_3/X": [
+            0.0289179677,
+            0.0867539031
+          ],
+          "minus_pi_3/Y": [
+            0.1079233247,
+            0.0077485461
+          ]
+        }
+      }
+    }
+  },
+  "scope": "Finite model probabilities on the supplied isolated aperture. Positive on/held bookings and the coherent sharp-field recording operation are apparatus inputs. Each sharp source order identifies one complete word on the two-word code. The two echo flags coarsen the five-word space. Proper time and the physical vacuum-relative rest energy require further identifications."
+}
