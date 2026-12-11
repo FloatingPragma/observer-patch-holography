@@ -1,0 +1,42 @@
+{
+  "manifests": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "first_emitters": [
+    1597173349,
+    1597173351
+  ],
+  "second_emitters": [
+    1597173354,
+    1597173365
+  ],
+  "first_ordinary_marginal": {
+    "-2": 66,
+    "2": 66
+  },
+  "calibrated_messages": {
+    "first_collar": {
+      "interior_histories": 656,
+      "joint_histories": 1056,
+      "arm_difference_by_log_prime": {
+        "2": "-1/2"
+      }
+    },
+    "second_collar": {
+      "interior_histories": 656,
+      "joint_histories": 656,
+      "arm_difference_by_log_prime": {}
+    },
+    "blank": {
+      "interior_histories": 656,
+      "joint_histories": 656,
+      "arm_difference_by_log_prime": {}
+    },
+    "shuffled": {
+      "interior_histories": 656,
+      "joint_histories": 1312,
+      "arm_difference_by_log_prime": {}
+    }
+  }
+}

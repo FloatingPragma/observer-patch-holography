@@ -1,0 +1,340 @@
+{
+  "manifests": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "guard_route": [
+    1597173357,
+    1597173349,
+    1597173370
+  ],
+  "returned_sharp_openings": 132,
+  "support": 47,
+  "tilts": [
+    "-1/2",
+    "0",
+    "1/2"
+  ],
+  "clock_comparisons": [
+    {
+      "stocks": [
+        0,
+        1
+      ],
+      "end_charges": [
+        0,
+        1
+      ],
+      "reversed_to_forward_odds": [
+        "2",
+        "2",
+        "2"
+      ],
+      "positive_to_negative_gap_ratio": 1.0
+    },
+    {
+      "stocks": [
+        0,
+        2
+      ],
+      "end_charges": [
+        0,
+        1
+      ],
+      "reversed_to_forward_odds": [
+        "2",
+        "2",
+        "2"
+      ],
+      "positive_to_negative_gap_ratio": 1.0
+    },
+    {
+      "stocks": [
+        0,
+        3
+      ],
+      "end_charges": [
+        0,
+        1
+      ],
+      "reversed_to_forward_odds": [
+        "2",
+        "2",
+        "2"
+      ],
+      "positive_to_negative_gap_ratio": 1.0
+    },
+    {
+      "stocks": [
+        0,
+        4
+      ],
+      "end_charges": [
+        0,
+        0
+      ],
+      "reversed_to_forward_odds": [
+        "3",
+        "2",
+        "5/3"
+      ],
+      "positive_to_negative_gap_ratio": 0.464973520718
+    },
+    {
+      "stocks": [
+        0,
+        5
+      ],
+      "end_charges": [
+        0,
+        -3
+      ],
+      "reversed_to_forward_odds": [
+        "2",
+        "2",
+        "2"
+      ],
+      "positive_to_negative_gap_ratio": 1.0
+    },
+    {
+      "stocks": [
+        1,
+        2
+      ],
+      "end_charges": [
+        1,
+        1
+      ],
+      "reversed_to_forward_odds": [
+        "1",
+        "1",
+        "1"
+      ],
+      "positive_to_negative_gap_ratio": null
+    },
+    {
+      "stocks": [
+        1,
+        3
+      ],
+      "end_charges": [
+        1,
+        1
+      ],
+      "reversed_to_forward_odds": [
+        "1",
+        "1",
+        "1"
+      ],
+      "positive_to_negative_gap_ratio": null
+    },
+    {
+      "stocks": [
+        1,
+        4
+      ],
+      "end_charges": [
+        1,
+        0
+      ],
+      "reversed_to_forward_odds": [
+        "1",
+        "1",
+        "1"
+      ],
+      "positive_to_negative_gap_ratio": null
+    },
+    {
+      "stocks": [
+        1,
+        5
+      ],
+      "end_charges": [
+        1,
+        -3
+      ],
+      "reversed_to_forward_odds": [
+        "1",
+        "1",
+        "1"
+      ],
+      "positive_to_negative_gap_ratio": null
+    },
+    {
+      "stocks": [
+        1,
+        6
+      ],
+      "end_charges": [
+        1,
+        -3
+      ],
+      "reversed_to_forward_odds": [
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "positive_to_negative_gap_ratio": 1.0
+    },
+    {
+      "stocks": [
+        2,
+        3
+      ],
+      "end_charges": [
+        1,
+        1
+      ],
+      "reversed_to_forward_odds": [
+        "1",
+        "1",
+        "1"
+      ],
+      "positive_to_negative_gap_ratio": null
+    },
+    {
+      "stocks": [
+        2,
+        4
+      ],
+      "end_charges": [
+        1,
+        0
+      ],
+      "reversed_to_forward_odds": [
+        "1",
+        "1",
+        "1"
+      ],
+      "positive_to_negative_gap_ratio": null
+    },
+    {
+      "stocks": [
+        2,
+        5
+      ],
+      "end_charges": [
+        1,
+        -3
+      ],
+      "reversed_to_forward_odds": [
+        "1",
+        "1",
+        "1"
+      ],
+      "positive_to_negative_gap_ratio": null
+    },
+    {
+      "stocks": [
+        2,
+        6
+      ],
+      "end_charges": [
+        1,
+        -3
+      ],
+      "reversed_to_forward_odds": [
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "positive_to_negative_gap_ratio": 1.0
+    },
+    {
+      "stocks": [
+        3,
+        4
+      ],
+      "end_charges": [
+        1,
+        0
+      ],
+      "reversed_to_forward_odds": [
+        "1",
+        "1",
+        "1"
+      ],
+      "positive_to_negative_gap_ratio": null
+    },
+    {
+      "stocks": [
+        3,
+        5
+      ],
+      "end_charges": [
+        1,
+        -3
+      ],
+      "reversed_to_forward_odds": [
+        "1",
+        "1",
+        "1"
+      ],
+      "positive_to_negative_gap_ratio": null
+    },
+    {
+      "stocks": [
+        3,
+        6
+      ],
+      "end_charges": [
+        1,
+        -3
+      ],
+      "reversed_to_forward_odds": [
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "positive_to_negative_gap_ratio": 1.0
+    },
+    {
+      "stocks": [
+        4,
+        5
+      ],
+      "end_charges": [
+        0,
+        -3
+      ],
+      "reversed_to_forward_odds": [
+        "1",
+        "1",
+        "1"
+      ],
+      "positive_to_negative_gap_ratio": null
+    },
+    {
+      "stocks": [
+        4,
+        6
+      ],
+      "end_charges": [
+        0,
+        -3
+      ],
+      "reversed_to_forward_odds": [
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "positive_to_negative_gap_ratio": 1.0
+    },
+    {
+      "stocks": [
+        5,
+        6
+      ],
+      "end_charges": [
+        -3,
+        -3
+      ],
+      "reversed_to_forward_odds": [
+        "1/3",
+        "1/2",
+        "3/5"
+      ],
+      "positive_to_negative_gap_ratio": 0.464973520718
+    }
+  ]
+}
