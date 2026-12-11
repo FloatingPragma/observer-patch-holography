@@ -7,7 +7,9 @@ from pathlib import Path
 
 import numpy as np
 
-from model.candidate_laws.reciprocal_seam.coupled.spin_test.archive import check_spin_clocks
+from model.candidate_laws.reciprocal_seam.coupled.spin_test.archive import (
+    check_copy_origins, check_grants, check_spin_clocks,
+)
 from model.candidate_laws.reciprocal_seam.runs.replay import DEFAULT_SEED, digest
 
 
@@ -21,8 +23,45 @@ def require(condition, message):
         raise ValueError(message)
 
 
+def check_births(rows, electric, neighbors, reverse):
+    """Verify formation at both ends, including pairs without a terminal acquisition."""
+    owners = np.arange(len(rows), dtype=np.uint32)
+    keys = np.column_stack((owners, neighbors))
+    require(np.all(rows[:, 47] == 1), "Missing dependency certificate on a complete sphere")
+    words = rows[:, 4:7]
+    enabled = (words >> 4) != 3
+    complementary = np.isin(words & 15, [2, 8])
+    require(np.array_equal((words >> 4) == 1, enabled & complementary),
+            "Strict service disagrees with incident loads")
+    check_grants(keys, rows, mouths=None)
+
+    formed = np.flatnonzero(rows[:, 2] == 2)
+    slots = rows[formed, 3]
+    partners = neighbors[formed, slots]
+    back = reverse[formed, slots]
+    require(np.all(partners < len(rows)) and np.all(back < 3)
+            and np.array_equal(neighbors[partners, back], formed)
+            and np.array_equal(reverse[partners, back], slots)
+            and np.array_equal(rows[partners, 3], back),
+            "Unmatched formed pair")
+    require(np.array_equal(words[partners, back], np.where(words[formed, slots] == 18, 24, 18)),
+            "Reciprocal strict service words disagree")
+    ranks = np.ascontiguousarray(rows[:, 8:14]).view("<u2")
+    require(np.all(ranks[formed, slots] > 0) and np.array_equal(ranks[formed, slots], ranks[partners, back]),
+            "Strict service dependency ranks disagree")
+    initial = np.where(rows[formed, 0] == 2, -3, 0)
+    charge = electric[formed, 6]
+    require(np.array_equal(electric[formed, 5], initial)
+            and np.array_equal(electric[formed, slots], charge - initial)
+            and np.all(np.isin(charge, [-3, 0]))
+            and np.all(electric[partners, 6] + charge == -3),
+            "Strict service charge readings disagree")
+    return keys
+
+
 def bookings(rows, electric, neighbors, reverse, seed):
     """Compare independent material, charge and clock cohorts at identical bookings."""
+    keys = check_births(rows, electric, neighbors, reverse)
     senders = np.flatnonzero(rows[:, 22] == 1)
     check_spin_clocks(senders, rows[senders], seed)
 
@@ -54,11 +93,14 @@ def bookings(rows, electric, neighbors, reverse, seed):
         require(electric[source, slot] == -int(electric[receiver, back]), "Primary seam mismatch")
         formed = row[2] == 2
         if formed:
-            partner, return_slot = opposite(source, int(row[3]))
-            require(rows[partner, 3] == return_slot and rows[partner, 2] == 2
-                    and rows[partner, 1] == row[1] == 1
-                    and sorted([q, int(electric[partner, 6])]) == [-3, 0],
-                    "Unmatched formed pair")
+            partner = int(neighbors[source, row[3]])
+            own_axis, held_axis = int(row[34]) & 3, int(row[34]) >> 2
+            outcomes = row[35:37]
+            require(own_axis < 3 and held_axis < 3 and np.all(outcomes < 4),
+                    "Invalid formed detector settings or outcomes")
+            held_copy = (int(outcomes[0]) >> 1) | ((int(outcomes[1]) >> 1) << 1)
+            require(rows[partner, 45] == held_axis and rows[partner, 46] == held_copy,
+                    "Original partner detector copy disagrees with sender")
             raw, corrected = int(row[35]) & 1, int(row[36]) & 1
             expected_copy = 16 + 2 * raw + corrected
         else:
@@ -76,14 +118,16 @@ def bookings(rows, electric, neighbors, reverse, seed):
                             exposure=[int.from_bytes(row[i:i+2], "little") for i in (40, 42)],
                             clock_bits=int(row[33]), receiver_copy=expected_copy, clean=clean))
 
-    def dial(record):
-        return (record["chart"], record["trial"], record["exposure"], record["clock_bits"])
+    check_copy_origins(keys, rows)
+
+    def clock_settings(record):
+        return record["chart"], record["trial"], record["exposure"]
 
     witnesses = []
     for arrival in (record for record in records if record["clean"]):
-        controls = [record for record in records if dial(record) == dial(arrival)
-                    and record["outward_increment_thirds"] == 0]
-        witnesses.append(dict(arrival=arrival, equal_clock_zero_net_current=controls))
+        controls = [record for record in records if record["source"] != arrival["source"]
+                    and clock_settings(record) == clock_settings(arrival)]
+        witnesses.append(dict(arrival=arrival, other_bookings_at_same_settings=controls))
     return {"counts": dict(counts), "vacant_receiver_bookings": witnesses}
 
 

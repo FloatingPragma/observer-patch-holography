@@ -63,7 +63,7 @@ def fock_response(size, mode, polarity):
         np.dot(n, density.sum(axis=tuple(j for j in range(3) if j != i)))
         for i in range(3)
     ]
-    return total, np.vdot(away, away).real
+    return total, (home, away), (self_before, self_after)
 
 
 def test_fock_propagator_resolves_charge_response():
@@ -72,10 +72,38 @@ def test_fock_propagator_resolves_charge_response():
         for trial in bank:
             written = trial["modal_counts"] + [trial["away"]]
             for size, tolerance in [(12, 1.0e-5), (18, 4.0e-10)]:
-                modes, away = fock_response(size, mode, trial["polarity"])
+                modes, (_, away), _ = fock_response(size, mode, trial["polarity"])
                 np.testing.assert_allclose(
-                    modes + [away], written, atol=tolerance, rtol=0
+                    modes + [np.vdot(away, away).real], written, atol=tolerance, rtol=0
                 )
+
+
+def test_joint_electric_readings_at_each_endpoint():
+    # Apply the electric operator itself in the number basis, including its
+    # longitudinal offset. A wrong electrode sign cancels from mode occupations.
+    size = 20
+    trial = DATA["trials"]["live/0"]["signed_drives"][1]
+    assert trial["polarity"] == 1
+    _, endpoints, static = fock_response(size, 0, 1)
+    room, chart = scattering.calibrated_room(), scattering.sender.load_chart()
+    lower = np.diag(np.sqrt(np.arange(1, size)), 1)
+    quadrature = lower + lower.T
+    for (u, v), tap in zip(scattering.TAPS, trial["endpoint_records"], strict=True):
+        assert tap["edge"] == [u, v]
+        seam = chart.edges.index(tuple(sorted((u, v))))
+        orientation = 1 if u < v else -1
+        gains = orientation * (room.C[seam] @ room.V) * np.sqrt(scattering.sender.KAPPA / (2 * room.nu))
+        for word, (state, offset, reading) in enumerate(
+            zip(endpoints, static, tap["raw_joint_at_release"], strict=True)
+        ):
+            assert reading["word"] == word
+            electric_state = orientation * offset[seam] * state
+            for axis, gain in enumerate(gains):
+                component = np.tensordot(quadrature, state, axes=([1], [axis]))
+                electric_state += gain * np.moveaxis(component, 0, axis)
+            actual = [np.vdot(state, electric_state).real, np.vdot(electric_state, electric_state).real]
+            expected = [reading["raw_flux_joint_at_release"], reading["raw_flux_squared_joint_at_release"]]
+            np.testing.assert_allclose(actual, expected, rtol=0, atol=1e-10)
 
 
 def test_ports_and_reference():

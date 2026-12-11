@@ -4,8 +4,10 @@ import {createHash} from "node:crypto";
 import {readFileSync} from "node:fs";
 import {resolve} from "node:path";
 import {pathToFileURL} from "node:url";
+import {colliderRevision} from "../collider-revision.mjs";
 
 const [oph, collider] = process.argv.slice(2);
+const revision = colliderRevision(collider);
 const digest = value => createHash("sha256").update(value).digest("hex");
 const normalized = file => readFileSync(file, "utf8").replaceAll("\r\n", "\n");
 const law = resolve(oph, "model/candidate_laws/reciprocal_seam");
@@ -95,6 +97,6 @@ for (const route of walks) {
 }
 assert.equal(seen.size, 6);
 console.log(JSON.stringify({release:manifest.release, run:manifest.run, manifest_sha256:manifestSHA,
-  collider_commit:"dd5ee41355634869899bac67bb2fef242e67c3cf", wasm_sha256:wasmSHA,
+  collider_commit:revision, wasm_sha256:wasmSHA,
   owners, ranks:gates.map(g => g.rank), bonds, birth, side_controls:sideControls,
   words:[...seen.values()]}, null, 2));

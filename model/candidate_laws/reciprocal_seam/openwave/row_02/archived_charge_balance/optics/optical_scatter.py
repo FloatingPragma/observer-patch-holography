@@ -94,7 +94,7 @@ def moments(room, start, kick, detuning, booking):
         * gram
         * (word[:, None] == word[None, :])
     )
-    np.testing.assert_allclose(kernel.sum(), 1, atol=2e-13)
+    np.testing.assert_allclose(kernel.sum(), 1, atol=2e-13, rtol=0)
     conditional = []
     for selected in [0, 1]:
         partial = kernel * (word[None, :] == selected)
@@ -156,9 +156,11 @@ def read_spectra(room, chart, conditional, longitudinal):
             )
         p1 = np.linalg.lstsq(t1[:512], mean[:512], rcond=None)[0]
         p2 = np.linalg.lstsq(t2[:512], second[:512], rcond=None)[0]
-        np.testing.assert_allclose(t1[512:] @ p1, mean[512:], atol=3e-13)
-        np.testing.assert_allclose(t2[512:] @ p2, second[512:], atol=2e-12)
-        # Only the two outside electrodes have nonzero response in all three modes.
+        np.testing.assert_allclose(t1[512:] @ p1, mean[512:], atol=3e-13, rtol=0)
+        # The longest-wait squared-field reconstruction accumulates phase rounding.
+        # Its absolute regression tolerance is about 1/100,000 of one display step.
+        np.testing.assert_allclose(t2[512:] @ p2, second[512:], atol=1e-11, rtol=0)
+        # A tap can recover all first moments only when it couples to every mode.
         if np.min(np.abs(c)) > 1.0e-7:
             firsts.append((p1[1:4] - 1j * p1[4:7]) / (2 * c))
         offsets.append(p2[0] - c @ c)
@@ -180,13 +182,13 @@ def read_spectra(room, chart, conditional, longitudinal):
         )
     assert len(firsts) >= 2
     for recovered in firsts:
-        np.testing.assert_allclose(recovered, first, atol=2e-13)
+        np.testing.assert_allclose(recovered, first, atol=2e-13, rtol=0)
     rows, offsets = np.array(rows), np.array(offsets)
     n = np.linalg.solve(rows[[0, 2, 3]], offsets[[0, 2, 3]])
     np.testing.assert_allclose(
-        n, np.linalg.solve(rows[[1, 2, 3]], offsets[[1, 2, 3]]), atol=3e-13
+        n, np.linalg.solve(rows[[1, 2, 3]], offsets[[1, 2, 3]]), atol=3e-13, rtol=0
     )
-    np.testing.assert_allclose(n, np.diag(occupation).real, atol=3e-13)
+    np.testing.assert_allclose(n, np.diag(occupation).real, atol=3e-13, rtol=0)
     widths = []
     rounded = []
     for selected in ([0, 2, 3], [1, 2, 3]):
@@ -238,15 +240,15 @@ def acquire(checkout):
                         endpoint_records=records,
                     )
                 )
-            # Signed-drive mean cancels the prepared field's interference. Each
-            # field acquisition is unconditional across the retained two material words.
+            # Averaging opposite drives subtracts every response odd in drive
+            # amplitude. Each reading includes both endpoint words.
             n0, nplus, nminus = [np.array(v["modal_counts"]) for v in bank]
             modes = (nplus + nminus) / 2 - n0
             r0, rplus, rminus = [np.array(v["rounded_display"]) for v in bank]
             measured = (rplus + rminus) / 2 - r0
             if key != "live":
                 np.testing.assert_allclose(
-                    modes, np.eye(3)[mode] * DRIVE**2, atol=3e-13
+                    modes, np.eye(3)[mode] * DRIVE**2, atol=3e-13, rtol=0
                 )
             trials[f"{key}/{mode}"] = dict(
                 optical_excess=modes.tolist(),

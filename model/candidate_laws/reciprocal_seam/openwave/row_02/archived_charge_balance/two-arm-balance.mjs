@@ -4,9 +4,11 @@ import {createHash} from 'node:crypto';
 import {readFileSync,writeFileSync} from 'node:fs';
 import {resolve} from 'node:path';
 import {pathToFileURL} from 'node:url';
+import {colliderRevision} from './collider-revision.mjs';
 
 const [checkout,wiringFile,mode,out]=process.argv.slice(2);
 assert.ok(checkout && wiringFile && ['--write','--verify'].includes(mode) && out);
+const revision=colliderRevision(checkout);
 const digest=b=>createHash('sha256').update(b).digest('hex');
 const normalized=file=>readFileSync(file,'utf8').replaceAll('\r\n','\n');
 const root=pathToFileURL(resolve(checkout,'docs/LSS')+'/');
@@ -121,7 +123,7 @@ for(const winding of [-1,0,1]){
 assert.deepEqual(panel.map(r=>r.tipControls.map(t=>t.forced_work_c4)),[['1/2','-1/2'],['0','0'],['-1/2','1/2']]);
 assert.notDeepEqual(panel[0].releases[0].advanced.map(r=>r.remote),panel[2].releases[0].advanced.map(r=>r.remote));
 const receipt={release:'20261203-electric-seams-v1',run:chart.run,manifest_sha256:chart.manifestSHA256,
-  collider_commit:'dd5ee41355634869899bac67bb2fef242e67c3cf',wasm_sha256:digest(wasm),reader_sha256:readerDigest,
+  collider_commit:revision,wasm_sha256:digest(wasm),reader_sha256:readerDigest,
   wiring_sha256:wiringDigest,source:[home,peer],rank:49,track,colours,neutral_park:bridge[5],
   work_rule:'Change in squared edge reading in thirds divided by 36, on the separately booked sharp swap.',
   field_reader:rim.slice(2,4),field_marks:[1,2,3],panel};

@@ -1,10 +1,10 @@
 // Pulse one registered face and compare the ordinary repair with a booked stock exchange.
 import assert from "node:assert/strict";
 import {createHash} from "node:crypto";
-import {execFileSync} from "node:child_process";
 import {readFileSync, writeFileSync} from "node:fs";
 import {resolve} from "node:path";
 import {pathToFileURL} from "node:url";
+import {colliderRevision} from "../collider-revision.mjs";
 
 const [option, checkout, mode] = process.argv.slice(2);
 assert.ok(option === "--collider" && checkout && ["--verify", "--write"].includes(mode),
@@ -13,8 +13,7 @@ const root = resolve(checkout, "docs/LSS");
 const file = name => new URL(name, import.meta.url);
 const normalized = path => readFileSync(path, "utf8").replaceAll("\r\n", "\n");
 const sha = value => createHash("sha256").update(value).digest("hex");
-const revision = execFileSync("git", ["-C", checkout, "rev-parse", "HEAD"], {encoding:"utf8"}).trim();
-assert.equal(revision, "dd5ee41355634869899bac67bb2fef242e67c3cf");
+const revision = colliderRevision(checkout);
 const binary = readFileSync(resolve(root, "engine/lss.wasm"));
 const readers = Object.fromEntries(["sphere-field.js", "electric-field.js"].map(name =>
     [name, sha(normalized(resolve(root, name)))]));
