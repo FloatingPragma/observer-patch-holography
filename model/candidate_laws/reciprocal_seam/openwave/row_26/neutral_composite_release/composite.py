@@ -132,15 +132,19 @@ def filter_readout(amplitudes, pd, labels, lines, tag):
     # First distinguish the support with vacancy projectors only. A complete
     # stock read before the internal filter would destroy its colour coherence.
     outcomes = []
+    contiguous = np.zeros(len(labels), dtype=bool)
     for start, line in enumerate(lines):
         block = (labels[:, start:start + 8] != 0).all(axis=1)
+        contiguous |= block
         accepted = abs(np.vdot(line, amplitudes)) ** 2
         rejected = pd[block].sum() - accepted
         if rejected < -2e-13:
             raise ArithmeticError("Internal-line projector exceeds its support")
         outcomes.extend((float(accepted), max(float(rejected), 0)))
-    outcomes.append(1 - sum(outcomes))
+    outcomes.append(float(pd[~contiguous].sum()))
     weights = np.array(outcomes)
+    if abs(weights.sum() - 1) > 2e-12:
+        raise ArithmeticError("The support and its three internal-line filters do not exhaust the release")
     counts = draw(weights, "internal-line/" + tag, SHOTS)
     return {
         "counts": counts.tolist(),
@@ -182,6 +186,20 @@ def draw(pd, label, shots):
     return np.random.default_rng(seed).multinomial(shots, pd / pd.sum())
 
 
+def check_record(expected, actual, path):
+    """Report the first differing field, including the case and array index."""
+    if isinstance(expected, dict) and isinstance(actual, dict) and expected.keys() == actual.keys():
+        for key in expected:
+            check_record(expected[key], actual[key], f"{path}/{key}")
+    elif isinstance(expected, list) and isinstance(actual, list) and len(expected) == len(actual):
+        for index, (left, right) in enumerate(zip(expected, actual)):
+            check_record(left, right, f"{path}/{index}")
+    elif expected != actual:
+        if isinstance(expected, (dict, list)) or isinstance(actual, (dict, list)):
+            raise ValueError(f"{path}: different record shape or keys")
+        raise ValueError(f"{path}: deposited {expected!r}, regenerated {actual!r}")
+
+
 def bin_bounds(hits, n):
     a = beta.ppf(TAIL, hits, n - hits + 1)
     b = beta.isf(TAIL, hits + 1, n - hits)
@@ -207,6 +225,50 @@ def meter(values, counts, pd):
         "count_sum": int(values @ counts),
         "mean_interval_trillionths": [floor(1e12 * lo), ceil(1e12 * hi)],
     }
+
+
+def stock_record(counts, pd, readers, vacancy_bin):
+    pairs = np.zeros(WIDTH * (WIDTH - 1) // 2, dtype=np.int64)
+    np.add.at(pairs, vacancy_bin, counts)
+    return {
+        "vacancy_pair_counts": pairs.tolist(),
+        "meters": {name: meter(x, counts, pd) for name, x in readers.items()},
+    }
+
+
+def sampled_stock_record(pd, tag, readers, vacancy_bin):
+    counts = draw(pd, "body/" + tag, SHOTS)
+    if tag != "t2/one_edge/g1/f-1":
+        return stock_record(counts, pd, readers, vacancy_bin)
+
+    # This bank encounters the binomial rejection rule corrected since NumPy
+    # 2.3.5. Both complete acquisitions are retained, conditional on the same
+    # dressed-word probabilities and PCG64 seed. All integer outputs stay exact.
+    archive = json.loads((HERE / "sampler-acquisitions.json").read_bytes())
+    check_record(archive["label"], "body/" + tag, tag + "/label")
+    # One grid step is under 0.008 expected counts at this exposure. The
+    # grid identifies the input; the sampler still receives the full Born law.
+    scaled = pd * 2**36
+    if np.min(abs(scaled % 1 - 0.5)) / 2**36 < 1e-15:
+        raise ValueError(f"{tag}: insufficient margin to identify the rounded Born law")
+    ticket = np.rint(scaled).astype("<i8")
+    check_record(archive["probabilities_rounded_to_units_of_2^-36_sha256"],
+                 sha256(ticket.tobytes()).hexdigest(), tag + "/Born law")
+    original = np.array(archive["numpy_2.5.1_counts"], dtype=np.int64)
+    pinned = np.array(archive["numpy_2.3.5_counts"], dtype=np.int64)
+    for bank in (original, pinned):
+        if bank.shape != pd.shape or bank.sum() != SHOTS or np.any(bank < 0):
+            raise ValueError(f"{tag}: invalid stock-count inventory")
+    raw = np.array([original, pinned], dtype="<i8").tobytes()
+    check_record("8154fc122fe21f26d3235bef6f57dffa007f794021330b3ceb285510488854fc",
+                 sha256(raw).hexdigest(), tag + "/complete acquisitions")
+    check_record(archive["numpy_2.3.5_readouts"], stock_record(pinned, pd, readers, vacancy_bin),
+                 tag + "/NumPy 2.3.5 readouts")
+    if np.__version__ == "2.3.5":
+        check_record(pinned.tolist(), counts.tolist(), tag + "/NumPy 2.3.5 draw")
+    elif np.__version__ == "2.5.1" or not np.array_equal(counts, pinned):
+        check_record(original.tolist(), counts.tolist(), tag + "/original draw")
+    return stock_record(original, pd, readers, vacancy_bin)
 
 
 def hand():
@@ -294,12 +356,8 @@ def acquire():
             tag = f"t{dwell}/{setting}"
             amplitudes = evolved_amplitudes(prefix, base, initial, field, gain, dwell)
             pd = probabilities(amplitudes)
-            counts = draw(pd, "body/" + tag, SHOTS)
-            empty_counts = np.zeros(len(pairs), dtype=np.int64)
-            np.add.at(empty_counts, vacancy_bin, counts)
             results[tag] = {
-                "vacancy_pair_counts": empty_counts.tolist(),
-                "meters": {k: meter(x, counts, pd) for k, x in readers.items()},
+                **sampled_stock_record(pd, tag, readers, vacancy_bin),
                 "coherent_reread": filter_readout(amplitudes, pd, labels, lines, tag),
                 "forecast_over_hand_interval_trillionths": timing_envelopes(
                     release_hamiltonian(prefix, base, field, gain), amplitudes, unit_dt * dwell,
@@ -345,8 +403,8 @@ def main():
     receipt = HERE / "composite.json"
     if args.write:
         receipt.write_text(encoded, encoding="utf-8", newline="\n")
-    elif json.loads(encoded) != json.loads(receipt.read_bytes()):
-        raise SystemExit("Composite detector receipt differs")
+    else:
+        check_record(json.loads(receipt.read_bytes()), json.loads(encoded), "composite")
 
 
 if __name__ == "__main__":
