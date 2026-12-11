@@ -24,6 +24,25 @@ def read(name):
     return json.loads((HERE / name).read_bytes())
 
 
+def test_whole_sphere_bridge_references():
+    result = read("absolute-bridge.json")
+    assert result["archive_component_charge_thirds_before_after"] == [-2333, -2333]
+    assert result["owners"] == 5120 and result["source_component_owners"] == 5113
+    total = 0
+    for row in result["balanced_panels"]:
+        left, right = row["dressings"]
+        assert set(left["donors"]).isdisjoint(right["donors"])
+        assert left["initial_squared_flux"] != right["initial_squared_flux"]
+        assert left["whole_field"] == right["whole_field"]
+        for arm in (left, right):
+            total += arm["branches"]
+            assert sum(Q(r["probability"]) for r in arm["whole_field"]) == 1
+            assert all(
+                r["twice_gap"] == 9 * r["charged_leaves"] for r in arm["whole_field"]
+            )
+    assert total == 120
+
+
 def test_two_guard_modular_gaps():
     rows = {
         tuple(x["stocks"]): x for x in read("modular-clocks.json")["clock_comparisons"]

@@ -34,13 +34,15 @@ The four complete spheres contain 3, 20, 61 and 218 strict-born negative singles
 
 When the same negative single moves to the neutral neighbour, the measured energy on the original bridge goes **4.5 → 0 → 4.5** on its outward and return swaps. An initially charged double already has that bridge energy before birth. A common-cut control transports two distinct negative singles through the same boundary into two different sites. The local field energies with zero, one and two charges there are **0, 4.5 and 18**. The measurement resolves a genuine failure of additivity when the charges share the field. It thus identifies electrical dressing energy on the chosen cut. The rest-energy row still needs a second prediction from the candidate's own rest energy. The existing kinetic and compact-state controls are independent tests of that identification. [Exact inward routes and charge receipts](leaf-phase.json) · [One-anchor criterion](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/openwave/xperiments/m10_oph/research/findings/m10_2_maintainer_review.md)
 
+**Absolute energy calibration.** The archive identifies the birth sites and records changes in electric flux. Their 5,113-owner connected component has total recorded charge −2,333 thirds before and after repair. An absolute field whose divergence equals those archived charges everywhere would violate the zero total divergence of a closed component. The energy experiment therefore uses explicitly compensated preparations of the same enrolled graph. Three positive colour spectators balance each charged precursor. Placing the spectators at opposite ends and changing the spanning-tree field changes the total baseline energy. For every one of 120 complete output branches, Gauss's law holds at all 5,120 owners and the whole field's energy rises by exactly 4.5 per charged leaf. This check separates the observed natural births from the commissioned energy comparison and removes any freedom in its gap from the two external dressings tested. [Whole-sphere charges and energies](absolute-bridge.json) · [Archive calibration and changed-charge controls](../../row_12/closed_components/README.md)
+
 ## Reproduction
 
 Use the mounted electric release in the [run guide](../../../RUNS.md). Each receipt includes its manifest SHA-256. The phased experiments are exact model probabilities and use commissioned controls. The leaf census comes directly from the released material. From the research root run the following commands.
 
 ~~~sh
 pkg=model.candidate_laws.reciprocal_seam.openwave.experiments.shared_source_closure
-for reader in leaf_phase boundary_readers source_composition outside_bit modular_clocks
+for reader in leaf_phase absolute_bridge boundary_readers source_composition outside_bit modular_clocks
 do
     python -m "$pkg.$reader" --verify --archive "$OBSERVATIONS"
 done
