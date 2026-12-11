@@ -1,0 +1,97 @@
+{
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "run": "level202-r7904",
+  "file_sha256_from_manifest": {
+    "rows.u8": "d37f8f258e8775300e87bc6a7cb09c6c1f760f27b807781aa3e7bf3e1c6ee270",
+    "keys.u64": "7a376925a8e98be2a0040f5eb4d72857b5b9478c79c51f7ceb95f17163bb26ea",
+    "neighbors.u32": "51b24258b51baea9f8a2e44f865edda062a5afcb1b9248e3c4a25ef59f705d32",
+    "reverse.u8": "23a6996aad953b8dfdef24a78135a4992f1c01639afe548077f387c0acaa1432",
+    "electric.i8": "9e51a4802697cf7e60c8750663a84fcc2a8c2ae604e489609bfa94d2c5ec4278",
+    "core-mask.u8": "8c8eef54ff1cb05009fd460ea4a89a3ebe7f5e86e9ac52df57de6445eaf708b6"
+  },
+  "bounded_reread_paths": [
+    {
+      "cut": [
+        1557804672,
+        1557804864
+      ],
+      "verified_oriented_path_edges": 18
+    },
+    {
+      "cut": [
+        1557806898,
+        1557806910
+      ],
+      "verified_oriented_path_edges": 18
+    }
+  ],
+  "archive_gate_reconstruction": {
+    "vacant_receiver": {
+      "full_facing_minimum_error": {
+        "distinct_records": 3,
+        "minimum_wrong": 0,
+        "trials": 67,
+        "empirical_error": "0"
+      },
+      "material_openings_minimum_error": {
+        "distinct_records": 1,
+        "minimum_wrong": 30,
+        "trials": 67,
+        "empirical_error": "30/67"
+      },
+      "blank_minimum_error": {
+        "distinct_records": 1,
+        "minimum_wrong": 30,
+        "trials": 67,
+        "empirical_error": "30/67"
+      },
+      "rotated_facing_errors": 35,
+      "raw_pulse_counts": {
+        "-3": 17,
+        "0": 13,
+        "1": 37
+      },
+      "material_opening_counts": {
+        "4 1": 67
+      },
+      "independent_sharp_preparation_and_raw_electrode_counts": {
+        "colour, 1": 37,
+        "lower, -3": 17,
+        "upper, 0": 13
+      }
+    },
+    "held_singles": {
+      "full_facing_minimum_error": {
+        "distinct_records": 7,
+        "minimum_wrong": 0,
+        "trials": 531,
+        "empirical_error": "0"
+      },
+      "material_openings_minimum_error": {
+        "distinct_records": 1,
+        "minimum_wrong": 291,
+        "trials": 531,
+        "empirical_error": "97/177"
+      },
+      "blank_minimum_error": {
+        "distinct_records": 1,
+        "minimum_wrong": 291,
+        "trials": 531,
+        "empirical_error": "97/177"
+      },
+      "rotated_facing_errors": 396,
+      "raw_pulse_counts": {
+        "-4": 67,
+        "-3": 17,
+        "-1": 71,
+        "0": 240,
+        "1": 55,
+        "3": 22,
+        "4": 59
+      },
+      "material_opening_counts": {
+        "5 5": 531
+      }
+    }
+  }
+}

@@ -6,6 +6,8 @@ On three enrolled Level 202 faces, electric-field measurements bounded the proba
 
 In observer 0’s first 13 local versions on Level 202, all 194 first load reports carried the origin’s initial reading. At 19 origins, repair changed the reading on the material cut. The version orders first arrivals for observer 0. [What does the first load report date?](experiments/native_record_provenance/README.md)
 
+On two complete-sphere backgrounds the same preparation resolves three regional charge and colour pairs and gives a lower electric work when their occupied groups separate. Two Level 202 electrodes reconstruct 598 facing pulses at several different charges. [OW-12 calibration](row_12/modular_recovery/README.md) · [OW-13 paired sources](row_13/recovered_constituents/README.md) · [Independent audit](premises/reconstruction_quark_review/README.md)
+
 Three neighbouring regions of a neutral Level 202 preparation read −⅓, +⅔ and −⅓ of the reference charge on about 81% of trials. About 19% gave patterns outside every placement of three point charges with those values. A grouped reference passed on every trial. [Can three charge readings identify a neutron?](row_12/resolved_charge_apertures/README.md)
 
 Independent electric readings measured the work in the link to a charged companion. Subtracting that work from a material transition gave about −0.108 exchange units at two separations. Adding one measured third of winding flux reversed the internal energy difference to about +0.422. [Which energy belongs to the transition?](row_14/companion_spectroscopy/README.md)

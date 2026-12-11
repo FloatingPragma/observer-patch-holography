@@ -1,5 +1,7 @@
 # Row 12 full-credit audit
 
+**Current reading.** In 598 archived Level 202 transfers, a facing electrode reconstructed its partner’s pulse without error. The 67 arrivals into vacancies included 37 at +e/3, 13 at zero and 17 at −e. Exact agreement therefore holds at three charges. The signed electric calibration supplies the colour fraction. Four independently weak-calibrated material references predicted different values. Full credit requires an independently fixed electric response and whole charge on the exterior of the identified confined sector. OpenWave accepts a derivation from the observer readings. [Modular comparison](modular_recovery/README.md) · [Joint audit](../premises/reconstruction_quark_review/README.md)
+
 A charge-blind five-stock source left zero circulation on two Level 202 circuits. The signed reading is 1 − 3q in weak units and varies with the electric colour coupling q, even when all material records return. A phase of one third produced with whole weak stocks gives integer charges on complete cuts. [Complete-source circuit and weak-only alternative](complete_code_circuit/README.md)
 
 Across four complete spheres, 581 of 1,197 booked transfers were fractional. Coupling colour to zero or one whole weak unit removed all 581 fractions while preserving the primary electrodes, enrollment and inverse checks. All 147 native operation inputs leave the colour coefficient free under additive conservation. [Complete-sphere and native-column controls](closed_components/README.md)

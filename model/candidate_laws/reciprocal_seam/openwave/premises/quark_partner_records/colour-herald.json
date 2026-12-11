@@ -1,0 +1,34 @@
+{
+  "wasm_sha256": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916",
+  "reader_sha256": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+  "inputs": 27,
+  "routes_per_input": 6,
+  "zero_final_field_on_every_route": true,
+  "sharp_distinct_inputs": 6,
+  "sharp_repeated_inputs": 21,
+  "herald": {
+    "distinct": "1/6",
+    "repeated": "0",
+    "three_independent_mixed_colours": "1/27",
+    "true_singlet": "1",
+    "dephased_six_orders": "1/6"
+  },
+  "independent_reference_recovery": [
+    {
+      "retained_neighbours": 0,
+      "correct_of_six": 2
+    },
+    {
+      "retained_neighbours": 1,
+      "correct_of_six": 3
+    },
+    {
+      "retained_neighbours": 2,
+      "correct_of_six": 6
+    }
+  ],
+  "exchange_expectation": {
+    "singlet": -1,
+    "dephased_order_mixture": 0
+  }
+}
