@@ -1,5 +1,7 @@
 # Row 2 · Weighing a localized charged component
 
+[Fixing the endpoints instead](dressed_charge/WEAK_SCALE.md) leaves a single negative at H. Both signs of every work and speed probe retain the spin correlation on arrival. The pooled response gives 3.5541 to 3.6057 exchange exposures per squared slot, while the two reference outcomes give opposite signs at the same adjustment.
+
 [Weighing the relay charge on spin deliveries](dressed_charge/WEAK_MIDPOINT.md) leaves the spin signal intact even when the relay records the exact slot and doubles the measured inertia by changing its contacts. The endpoints can carry the correlation.
 
 [A single negative at the relay](dressed_charge/WEAK_RELAY.md) has orbital correlations with the launch reference. Its response to a local push distinguishes two impulse calibrations with identical small-phase slope.

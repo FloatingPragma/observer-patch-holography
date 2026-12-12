@@ -45,11 +45,11 @@ def axes(directions, basis):
     return [np.tensordot(v/np.linalg.norm(v), basis, axes=1) for v in directions]
 
 
-def distribution(rho, spin):
+def distribution(rho, spin, reference=REFERENCE, target=TARGET):
     """Joint sign probabilities. Random settings follow both heralds."""
     probs = []
-    for a in axes(REFERENCE, u.PAULI):
-        for b in axes(TARGET, spin):
+    for a in axes(reference, u.PAULI):
+        for b in axes(target, spin):
             row = []
             for s in (1, -1):
                 for v in (1, -1):
