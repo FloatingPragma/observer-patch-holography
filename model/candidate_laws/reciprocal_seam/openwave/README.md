@@ -1,5 +1,7 @@
 # Reciprocal Seam OpenWave research
 
+[04 · Can one contact recognize the whole opening?](row_04/whole_opening/README.md) · [13 and 14 · Can two local readers locate six unseen charges?](row_13/collective_charge/README.md) · [14 · Can one upper be weighed against a vacancy?](row_14/upper_cost/README.md) · [23 · When does a moving colour first change the other charge’s phase?](row_23/source_scale/README.md)
+
 [04 · Can one final reading test for one quantum?](row_04/terminal_line/README.md) · [13 and 14 · What changes when the three groups are left alone?](row_13/free_groups/README.md) · [14 · Can the nine be priced without choosing where the companion waits?](row_14/recoil_account/README.md) · [23 · Can a charged opening hide a phase on two incoming quanta?](row_23/phase_response/README.md)
 
 [04 · Can one contact count a trapped quantum?](row_04/local_current/README.md) · [13 and 14 · Can two nines stay together without a referee?](row_13/passive_groups/README.md) · [14 · Can moving all nine together measure their inertia?](row_14/group_inertia/README.md) · [23 · Does the charge clock change a visitor’s bill?](row_23/intrinsic_work/README.md)

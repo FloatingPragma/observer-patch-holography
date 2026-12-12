@@ -1,5 +1,7 @@
 # Can the nine be priced without choosing where the companion waits?
 
+**[Can one upper be weighed against a vacancy?](../upper_cost/README.md)** At 12–16 one extra neutral upper can cross and return five times. With a complete work meter accurate to 1/36 on 95% of each direction, a plus rate above 0.717945 would bound its price by 1/180. That would leave at least 0.000529 neutral excess on the new nine. The electric meter passes charged controls even when an unseen stock price reverses the order. Completeness remains open.
+
 **Two readings per route separate a positive contribution to the neutral excess.** One opening supplies both alternatives. Each route moves whole stocks and reverses the movement. A fixed positive average cancels every electric circulation and every change of the exterior field that preserves the nine outward readings. On the [new three groups](../../row_13/free_groups/README.md) the neutral excess is **.310237 or .173368** depending on the first opening. Even allowing a common price per unit charge, both signs survive if the projected field accounts alone must be nonnegative on all regions.
 
 The measured contribution is the work of the electric response fixed by the nine outward sums. A further price for the material can reverse the ordering. The last section gives a sharp test of how much unaccounted work would suffice.

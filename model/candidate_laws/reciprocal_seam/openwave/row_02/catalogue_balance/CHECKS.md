@@ -12,6 +12,10 @@ The common electric release is `20261203-electric-seams-v1`. Each link gives the
 
 | Measurement | Result | Scope |
 |---|---|---|
+| [Quiet delivery](../enclosure/transport/transfer/quiet/README.md) | Two setup exchanges enable a signed 664 to 691 delivery with zero field work. Two spectators change it to −1/9 | Without setup no such compact change survives the test with at most three colour relocations. An intermediate wait launches a wave. |
+| [Local return](../enclosure/transport/transfer/relay/README.md) | The owner at 664 reads 0.770151 and 0.920735 at 27 counts with an upper or a vacancy replacing the lower | A path mark gives two halves. A local gain change is visible. A common price cancels. |
+| [Two bridges](../enclosure/transport/transfer/bridge/README.md) | The two lower transfers cancel the field work exactly | The two opening echoes change an energy variance by 1/128 even when their means agree. |
+| [Mechanical calibration](../enclosure/transport/transfer/boost/README.md) | After calibration to 1/6 at one count, a single contact gives 25/216 at two | Every nonconstant weighting of the six switched contacts falls short by more than 20 percent. |
 | [Opposite turns](../enclosure/transport/transfer/twins/README.md) | The probability of receiving the neutral stays at 1/16. The two changes for the lower differ by exactly one | Copying the blank flag drops the two target probabilities to 17/32 and 25/32. Equal momentum advances would give zero on the balanced local assignment. |
 | [Opposite pulses](../enclosure/transport/transfer/advance/README.md) | Equal incoming work gives mean field changes of ±1/12 | An independent support preserving pure outputs cannot pay the difference. A separate sign bit evades the test. |
 | [Two contacts](../enclosure/transport/transfer/bonds/README.md) | Two swaps and two calibrations reconstruct an insertion with arbitrary single-bond interactions | One independent price per load is missing even with the lower versus upper calibration. A coupling of the ends breaks the reconstruction. |

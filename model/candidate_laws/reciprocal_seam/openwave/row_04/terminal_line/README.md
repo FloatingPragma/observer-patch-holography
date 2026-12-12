@@ -1,5 +1,7 @@
 # Can one final reading test for one quantum?
 
+**[Can one contact recognize the whole opening?](../whole_opening/README.md)** At 26 Level 202 openings two holders compare the final voltage, location and exchange sign on fresh copies. Keeping every trial gives at least 98.80% joint agreement with the predicted charge and wave in simulated counts. With no other local writes, no fixed choice of line coordinates for each address makes both readings separable at successive counts. All 156 adjacent pairs tested pass. The two addresses stay fixed. Free matter travel remains open.
+
 **The two holders need just one final electric comparison per copy.** Randomly choose one of eleven stopping times. Score how often their shared reading falls in a range favoured by one quantum. On fresh simulated copies the lower bound is **91.03%** for exactly one quantum on this line given a corrected release. No extra oscillator, number counter, energy ceiling or assumption about an occupation tail enters the receiver.
 
 The release succeeds on about **0.22% to 0.29%** of attempts. With a permanent early copy of the address the conditional probability is at most **68.50%** by this instrument. The stronger 2.42% prediction in the [five-pulse comparison](../local_current/README.md) uses the specified preparation. The bounds here use the terminal scores and calibrated propagation, permitting arbitrary incoming signals. Both experiments concern the same single line.

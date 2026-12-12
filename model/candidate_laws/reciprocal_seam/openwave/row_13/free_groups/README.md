@@ -1,5 +1,7 @@
 # What changes when the three signed groups are left alone?
 
+**[Can two local readers locate six unseen charges?](../collective_charge/README.md)** Four sign comparisons at two contacts identify one placement among 218,618,940 possible six-holder sets. At count 131 at least 90.8% of each charge pattern is intact. The colour names can be random. This needs exact total work conservation with an independent store initially diagonal in energy. A driven colour move can fool the readers. The test leaves physical flavour and unrestricted binding open.
+
 **A joint sign switches on and off while the three groups keep their addresses.** No swap, read or feedback intervenes. A two-reader score goes from zero at count one to **1.955057** at 131, back to **.012104** at 262 and up to **1.951845** at 394. Independent quantum memories, even with shared randomness, score at most one. There is a count above 1.70 in **every 263 consecutive counts** for a repeatable coherent incident wave of any displacement.
 
 The first reader distinguishes which of two groups takes the negative weak reading. The second distinguishes whether the third group makes the nine neutral or positive. The changing signal concerns those two alternatives, including the exterior companion. No transfer of an already formed colour or weak reading occurs. A separate isolation calculation gives a sharp price for losing a group under the contact operations specified below.

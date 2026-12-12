@@ -1,5 +1,17 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+## Which records separate the alternatives?
+
+[Simulations and controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
+
+* [04 · Can one contact recognize the whole opening?](openwave/row_04/whole_opening/README.md) At 26 Level 202 openings two holders compare the final voltage, location and exchange sign on fresh copies. Keeping every trial gives at least 98.80% joint agreement with the predicted charge and wave in simulated counts. With no other local writes, no fixed choice of line coordinates for each address makes both readings separable at successive counts. All 156 adjacent pairs tested pass. The two addresses stay fixed. Free matter travel remains open.
+
+* [13 and 14 · Can two local readers locate six unseen charges?](openwave/row_13/collective_charge/README.md) Four sign comparisons at two contacts identify one placement among 218,618,940 possible six-holder sets. At count 131 at least 90.8% of each charge pattern is intact. The colour names can be random. This needs exact total work conservation with an independent store initially diagonal in energy. A driven colour move can fool the readers. The test leaves physical flavour and unrestricted binding open.
+
+* [14 · Can one upper be weighed against a vacancy?](openwave/row_14/upper_cost/README.md) At 12–16 one extra neutral upper can cross and return five times. With a complete work meter accurate to 1/36 on 95% of each direction, a plus rate above 0.717945 would bound its price by 1/180. That would leave at least 0.000529 neutral excess on the new nine. The electric meter passes charged controls even when an unseen stock price reverses the order. Completeness remains open.
+
+* [23 · When does a moving colour first change the other charge’s phase?](openwave/row_23/source_scale/README.md) Move a colour from 78 to 20 before the opening at 9–37. The steady change and the emitted pulse cancel in the first reading. After two records the predicted angle changes by −1/135 radian in either direction. The delay follows from propagation. A changed rule passes the first step and changes a second reading from 0.5 to 0.483111. Finite counts leave rare inputs open. No intrinsic change in coupling was resolved.
+
 ## What can the terminal signs distinguish?
 
 [Simulated readings and controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
@@ -411,6 +423,10 @@ At footprint 79044661257994 the original partner selects a lower input and obser
 [Four disjoint pairs](openwave/row_02/catalogue_balance/LISTENERS.md) reconstruct three charge transfers and check one further reading on the Level 202 charged lead. The same field changes accompany different numbers of negative singles. On [eleven other preparations](openwave/row_02/catalogue_balance/CROSSCHECK.md) the inferred source predicts the later booked receiver’s sign in all eleven cases.
 
 [Four ordinary openings](openwave/row_02/ring_reference/walls/README.md) produce local charges of both signs where neighbouring outcomes differ. Moving a negative boundary through three positions costs the same 27/704 above the uniform pattern. Four boundaries can cost the same as two. The price follows the response between openings.
+
+[On the 224 recorded stations](openwave/row_02/enclosure/transport/transfer/quiet/README.md), two preparation exchanges enable a simulated transfer of the lower at 1553752664 to 1553752691. Three positive stocks also change places. The transfer adds no radiation. Two spectator choices move its field cost from zero to −1/9. [A local return](openwave/row_02/enclosure/transport/transfer/relay/README.md) at the sender gives the predicted one-radian phase after 27 free counts, even when the sender is empty on delivery. A common price of the lower cancels.
+
+[On two bridges](openwave/row_02/enclosure/transport/transfer/bridge/README.md) the field changes of −1/4 and +1/4 cancel exactly for full exchanges. The isolated opening interpretation fails a separate conservation test. [A calibrated impulse test](openwave/row_02/enclosure/transport/transfer/boost/README.md) gives 25/216 on the second reading where an inertial response would give 1/6. This excludes the tested field contribution as a complete mechanical account.
 
 [Two opposite turns](openwave/row_02/enclosure/transport/transfer/twins/README.md) at 1553752664 and 1553752688 cancel the neutral partner exactly. The charged arrival probability rises by ½ on one turn and falls by ½ on the other. Two calibrated return tests would also cancel a common independent support payment. The difference of momentum integrals remains unmeasured. [Opposite pulses](openwave/row_02/enclosure/transport/transfer/advance/README.md) change the mean field bill by 1/6. [Two contacts](openwave/row_02/enclosure/transport/transfer/bonds/README.md) leave one price per load free even granting every local transfer cost and a lower versus upper calibration.
 

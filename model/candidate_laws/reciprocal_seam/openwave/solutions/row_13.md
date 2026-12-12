@@ -1,5 +1,7 @@
 # Row 13 · Baryons: bound state (p, n)
 
+**[Can two local readers locate six unseen charges?](../row_13/collective_charge/README.md)** Four sign comparisons at two contacts identify one placement among 218,618,940 possible six-holder sets. At count 131 at least 90.8% of each charge pattern is intact. The colour names can be random. This needs exact total work conservation with an independent store initially diagonal in energy. A driven colour move can fool the readers. The test leaves physical flavour and unrestricted binding open.
+
 **[What changes when the three groups are left alone?](../row_13/free_groups/README.md)** Two ordinary openings leave three identifiable signed groups. With no exchange during the wait the joint score reaches 1.955 at count 131. Separate quantum memories with shared randomness cannot exceed one. The signal includes the outside companion. The colour preparation needs a prior exchange and the singles stay at their addresses. Unrestricted binding remains open.
 
 **[Can two nines stay together without a referee?](../row_13/passive_groups/README.md)** Isolate two prepared copies and let both rearrange by disjoint contact exchanges. Exact combined work conservation protects all three signed groups in each nine without a check at holder 13. Opposite charges can trade places at zero combined cost. A different preparation splits at zero. Overlapping exchanges can evade the protection. Free binding remains open.

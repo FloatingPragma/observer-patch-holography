@@ -1,5 +1,12 @@
 # What the 31 OpenWave grades measure
 
+## What changes when the other charges are hidden?
+
+* **04 · Demonstrated on radiation, expected ⚠️.** [All attempts of a strict opening](row_04/whole_opening/README.md) give at least 98.80% joint agreement in simulation. Independent quadrature and propagation checked all 410 signs. The direct inequality excludes separability in all 369 positive-age comparisons using the full exchange convention. The readout needs the calibrated voltage and rotation. The addresses remain fixed.
+* **13 · Partial, expected ⚠️.** [Joint signs](row_13/collective_charge/README.md) locate the six charges without choosing the colour names. A second enumeration confirmed uniqueness under exact work conservation and an initially independent stationary account. A driven move can defeat the test. Unrestricted binding remains open.
+* **14 · Partial, expected 🚧.** [Five counted strokes](row_14/upper_cost/README.md) would restrict a portable stock price if the meter records all transferred work. The independent check recovers the .717945 threshold. A signed stock shift invisible on the charged controls can still reverse the isolated order.
+* **23 · Partial, expected 🚧.** [A visitor from 78](row_23/source_scale/README.md) has a delayed reciprocal response. The steady and wave readings cancel at the first comparison. The second gives −1/135 radian. A changed response can escape the first comparison. A single repeated channel without memory is an extra condition for extending exact readings to all inputs. There is no demonstrated intrinsic running.
+
 ## What do the latest electric and exchange comparisons establish?
 
 * **04 · Demonstrated on radiation, expected ⚠️.** [One terminal reading per copy](row_04/terminal_line/README.md) bounds one-quantum probability without an upper occupation cutoff. The independent audit checked the integrated oscillator entries and the bound using the largest delay weight. Relative to the original ground the simulated lower limit exceeds 91.03% given a corrected release, with simultaneous 99% coverage. The calibrated rotation, blank and rare source flag still matter. Free material motion remains open.
