@@ -10,14 +10,33 @@ The current Reciprocal Seam catalogues refer to release `20261203-electric-seams
 
 These are nested acquisitions. The largest catalogue has 93,721,681 reporting owners and 4,007,686 strict links in its complete formations. Its explicitly missing measurements are whole-footprint rest energy, guide inertia, binding energy and particle identity. Historical data that weigh a newly prepared lower stock or a composite on a commissioned guide require their original instrument and source identity. An address match across runs alone cannot transfer such a measurement to an electric formation. [Current census](../../../openwave/flux_settling_20261203/excitation_catalogue/README.md) · [Historical catalogue balances and scope](../../CATALOGUE_WEIGHING.md)
 
-## A component of energy that observers can infer at formation
+## Which records persist across the cuts?
+
+Use the [signed graph comparisons and journal checks](cut_scope.json) to decide what a larger cut contains. All three cuts use seed 2026120202, shot 0, the same native address base and observer 0 at offset 1597151118. The release compares the full 48-byte material and 8-byte electric records for each smaller reporting owner, plus the addresses, material ports, reciprocal slots and every present peer for the buffered region. The check authenticates those comparisons and their input digests. It independently decodes each journal and compares the native origin, first arrival version on observer 0’s record, port and load. The version orders that observer’s records.
+
+| Smaller → larger radius | Unchanged reporting rows | Retained origins on observer 0’s prefix | Additional formed owners entering complete footprints |
+| --- | ---: | ---: | ---: |
+| 2,582 → 3,000 | 10,003,960 | 9,710,871 | 1,595 of 1,595 |
+| 3,000 → 7,904 | 13,504,501 | 13,113,716 | 1,864 of 1,864 |
+
+The boundary conclusion follows from the owner accounting. Each reporting formed owner occurs exactly once among complete endpoints and additional stations. The smaller reporting rows persist, and the two successive lists of additional stations have empty intersection. Owners are counted individually. A truncated component can acquire more seams as the boundary moves.
+
+The halos include unread slots. For instance, at radius 3,000 the observer at offset 1610588237 lacks a peer at slot 1. On the larger cut that observer and 1610588239 report a strict repair and zero electric transfer at slots 1 and 0. [Larger-cut record](https://ldc.floatingpragma.ai/catalogue.html?run=level202-r7904&id=79044831764712). A missing reading and a recorded zero make different claims.
+
+Use radius 7,904 once for a census of complete footprints. Match smaller footprints by the minimum native directed gateway, obtained by subtracting the radius times 10¹⁰ from the component ID. Compare signed face signatures across cuts. Class numbers and frequencies are local to each cut. The separate 3,000-step face-field measurement belongs to radius 3,000. No journal here certifies closure of observer 0’s history.
+
+Run `python3 -B cut_scope.py --verify` with the mounted archive and adjacent Collider checkout. [Reader](cut_scope.py) · [Native graph comparison](../../../cloud/verify_slice_graph.py) · [Collider catalogue](https://ldc.floatingpragma.ai/catalogue.html#about)
+
+## Electric energy relative to a specified reference
 
 Two neighbours at each strict contact can compare opposite signed electric readings. On this released primary preparation, let Δq be one endpoint's change of sharp charge from its initial to its settled reading, expressed in thirds of e. The native contact book and the opposite endpoint supply independent checks of which contact carried the transfer. On a contact referenced to zero incoming electric field, charge balance gives a signed primary flux F = Δq with the catalogue's orientation. The opposite convention reverses both signs. On this law the electric-energy contribution of that link in field units is F²/18. In this preparation F is −3, 0 or +3. For a single defect or a group D whose participating contacts are counted once, its measured strict-link contribution therefore satisfies
 
 $$U_{\mathrm{strict}}(D) = \frac1{18}\sum_{e\in D}(\Delta q_e)^2
 = \frac12\,\#\{e\in D : \Delta q_e\ne0\}.$$
 
-This sum measures the electric energy recorded on the listed links at primary settlement. Physical rest energy also requires an operationally fixed vacuum and measurements of field energy outside the strict links, material, binding and any reversible support work for the same excitation. A nonzero pre-existing flux changes the energy increment of a transfer through the cross term with that flux. [Electric energy meter and independent potential calculation](../../../openwave/experiments/charge_turn_collision/check.py)
+The release records **changes from the prepared seam value**. It supplies no absolute balanced initialization. The sum gives the energy of the change field, with zero as the reference for that field. For an opening flux $F_0$ and increment $d$ in thirds of e, the change in the quadratic energy of the full field is $(2 F_0 d + d^2)/18$. An observed $d=3$ gives ½ on this meter. The full change would be ½ at $F_0=0$ and −½ at $F_0=-3$. The same observed transfer allows both calculations. [Archive convention](../../../electric_archive.py)
+
+Physical rest energy also requires an operationally fixed vacuum and measurements of field energy outside the strict links, material, binding and any reversible support work for the same excitation. [Electric energy meter and independent potential calculation](../../../openwave/experiments/charge_turn_collision/check.py)
 
 I checked the first and last radius-7,904 detail shards, chosen by ordinal before deciding success. The first part had 8,939 links in 8,192 footprints, 685 containing multiple links. The held last part had 7,014 links in 6,440 footprints, 525 containing multiple links. All 15,953 pairs of signed endpoint flux readings agreed with the endpoint charge changes. The numbers of responding links were 4,480 and 3,533 respectively. The check uses different recorded columns from the same simulation. The two witness pairs below were also verified directly against their eight-byte electric rows and source-offset files. [Bounded replay receipt](receipt.json)
 
@@ -46,7 +65,7 @@ We ran the released native Collider on **all four** top-ranked lower weak-Z sour
 
 The historical lower weak-Z outcome selects an independent cohort from the sharp electric preparation. Three of the four tied issuers actually carry −e in the sharp preparation. In the other case the partner carries it. Every footprint's endpoint load-entropy change is −ln 2, and its ordered seam-load and empirical sign entropies are zero. One comparison distinguishes which of the recorded electric energies accompanies **making** the source, and another distinguishes what happens when it is **moved**. All entries below use the law's field energy units. The booked-link entry refers to a fresh gate initially reading zero.
 
-| Component ID | Settled issuer charge | Site gaps, bond half-gaps, whole footprint | Strict electric energy at issuer's birth link | Strict electric energy on all footprint links | Booked-link energy after sending, withhold/ordinary |
+| Component ID | Settled issuer charge | Site gaps, bond half-gaps, whole footprint | Zero-reference U at issuer's birth link | Zero-reference U on all footprint links | Booked-link energy after sending, withhold/ordinary |
 |---|---:|---:|---:|---:|---:|
 | 79044312035368 | 0 | 1, 3 | ½ | ½ | 0, 0/0 |
 | 79044382025234 | −e | 2, 3 | 0 | ½ | ½, 0/0 |
@@ -63,7 +82,7 @@ To rerun the candidate-specific comparison with the mounted archive and the rele
 
 ## Whole-catalogue weighing register
 
-For any complete component in the three current cuts, the lookup returns the observed primary electric energy of its strict links, its run and shard hashes, and separate entries for whole rest mass and active gravitational mass. Both mass entries are null where these formation records do not determine a value. The lookup checks the content hashes against the signed discovery and matches the charge changes to the stored electric readings at both ends of every included link. It rejects unknown IDs in the selected acquisition. The primary field reference and inclusion of each strict link once are specified above. [Lookup and full verification](register.py) · [Histograms for every structural class](register.json)
+For any complete component in the three current cuts, the lookup returns the zero-reference electric energy calculated from its strict-link changes, its run and shard hashes, and separate entries for whole rest mass and active gravitational mass. Both mass entries are null where these formation records do not determine a value. The lookup checks the content hashes against the signed discovery and matches the charge changes to the stored electric readings at both ends of every included link. It rejects unknown IDs in the selected acquisition. The primary field reference and inclusion of each strict link once are specified above. [Lookup and full verification](register.py) · [Histograms for every structural class](register.json)
 
 | Radius | Complete formations | Reciprocal links checked | Formations at zero primary strict-link energy | At ½ field unit | Classes spanning several energies |
 | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -71,7 +90,7 @@ For any complete component in the three current cuts, the lookup returns the obs
 | 3,000 | 528,330 | 576,998 | 252,569 | 263,520 | 26 of 38 |
 | 7,904 | 3,668,264 | 4,007,686 | 1,755,213 | 1,828,611 | 50 of 68 |
 
-On the largest cut two formations reach the largest observed strict-link contribution of 3 field units. Each zero above is a measured absence of primary energy on the selected links. The observations leave open the material, surrounding field, binding and support contributions of those formations. Assigning a known particle mass to every component of a given class would ignore variations these same observers can resolve.
+On the largest cut two formations reach the largest observed strict-link contribution of 3 field units. Each zero above means that every strict link recorded zero primary transfer. The observations leave open the material, surrounding field, binding and support contributions of those formations. Assigning a known particle mass to every component of a given class would ignore variations these same observers can resolve.
 
 From this directory, run the following with the current LDC checkout next to RER and the archive mounted.
 
@@ -82,7 +101,7 @@ python3 -B register.py --verify
 
 ### Does one shape fix the electric energy?
 
-In the first 8,192 complete footprints of the radius-7,904 catalogue, seven two-seam paths with a marked interior face have one third-receiver delivery with complete contour coverage and a lower Z reading. All seven fall in signed class 2. Their site and bond meters assign two gaps and three half-gaps respectively. Two footprints carry zero primary electric energy, four carry ½ and one carries 1 field unit.
+In the first 8,192 complete footprints of the radius-7,904 catalogue, seven two-seam paths with a marked interior face have one third-receiver delivery with complete contour coverage and a lower Z reading. All seven fall in signed class 2. Their site and bond meters assign two gaps and three half-gaps respectively. The zero-reference meter gives 0 for two footprints, ½ for four and 1 for one.
 
 Three of these paths also agree on the contour comparison (`shared_only`) and the settled issuer charge (−e on the separate sharp preparation). Here are the first-facing readings in order of increasing native endpoint offset. Each reciprocal peer recorded the opposite change. The three paths exhaust the energies possible on two strict seams in this release.
 

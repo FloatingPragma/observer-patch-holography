@@ -113,6 +113,7 @@ def lookup(run, cid):
         compared_strict_links=bonds,
         primary_link_electric_energy=str(Fraction(squares, 18)),
         field_unit="sum of squared signed charge-thirds divided by 18, counted once per strict link",
+        reference="energy of the change field relative to zero, absolute incoming flux unspecified",
         manifest_sha256=source["manifest_sha256"],
         detail_sha256=part["sha256"],
         **STATUS,

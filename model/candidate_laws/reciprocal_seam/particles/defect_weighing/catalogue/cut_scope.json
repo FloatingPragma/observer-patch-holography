@@ -1,0 +1,80 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "signed_audits_sha256": "819ccb00cf5b8a9ce39e99eafef7a1eff0ddf6f882c88b5547a84f2961abd71e",
+  "graph_reader_sha256": "65a55dc26568355ce0cd81d56976c9025a07dbba6cf0b3f639c0151d0afa97c5",
+  "runs": {
+    "level202-r2582": {
+      "catalogue_sha256": "a1d774e48009f0b482e68a0f41ce484739d2eea4f1112053b057f60875ae34c9",
+      "coverage_sha256": "467d7a3a0c61e6825596d228966227f8d1e34ff2d2fd26a27ee1325a1ad98735",
+      "boundary_owners": 1595,
+      "manifest_sha256": "51ae4864b4f0fc8c6ad85a5cbd39d03dea83904c1167f4027500914d001621f1",
+      "journal_sha256": "17f9af9e78aa88b39f36c959d5cb8cc9c03ea14948d8ddb1e407eda6ee744350",
+      "origins": 9710871,
+      "certified_version": 2582,
+      "closure_certified": false,
+      "face_field_ticks": null,
+      "reporting_owners": 10003960,
+      "buffered_owners": 10761544,
+      "exterior_stubs": 12054
+    },
+    "level202-r3000": {
+      "catalogue_sha256": "9e8a82ece3dbd36c3c78ba804bfacc3c19dec5c527f6d13ea27c84a27d78a676",
+      "coverage_sha256": "a614dc39772e6ed9c4334555ad0daabd46ded360b675fb79727fa17da3b711af",
+      "boundary_owners": 1864,
+      "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "journal_sha256": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+      "origins": 13113716,
+      "certified_version": 3000,
+      "closure_certified": false,
+      "face_field_ticks": 3000,
+      "reporting_owners": 13504501,
+      "buffered_owners": 14382469,
+      "exterior_stubs": 13935
+    },
+    "level202-r7904": {
+      "catalogue_sha256": "288263d7ac90aeccaa828def34a8ed7deef9c4886a909f983947e0ce71854f86",
+      "coverage_sha256": "59b35f95441f932273d1421ed281df41310e7367b02510b4da70def8025adf98",
+      "boundary_owners": 4569,
+      "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+      "journal_sha256": "b6fc5d6a7d95bf1db0cae060f200861668378cdd8589829c50295981531f5bee",
+      "origins": 91149110,
+      "certified_version": 7904,
+      "closure_certified": false,
+      "face_field_ticks": null,
+      "reporting_owners": 93721681,
+      "buffered_owners": 96012001,
+      "exterior_stubs": 36003
+    }
+  },
+  "pairs": {
+    "level202-r2582-to-level202-r3000": {
+      "signed_graph_comparison": {
+        "matched_addresses_and_slot_triples": 10761544,
+        "matched_reporting_material_and_electric_rows": 10003960,
+        "matched_present_slot_peer_addresses": 32272578,
+        "earlier_outer_stubs_resolved": 12054
+      },
+      "compared_journal_origins": 9710871,
+      "boundary_owners_in_complete_footprints": 1595,
+      "boundary_owners_remaining_additional": 0
+    },
+    "level202-r3000-to-level202-r7904": {
+      "signed_graph_comparison": {
+        "matched_addresses_and_slot_triples": 14382469,
+        "matched_reporting_material_and_electric_rows": 13504501,
+        "matched_present_slot_peer_addresses": 43133472,
+        "earlier_outer_stubs_resolved": 13935
+      },
+      "compared_journal_origins": 13113716,
+      "boundary_owners_in_complete_footprints": 1864,
+      "boundary_owners_remaining_additional": 0
+    }
+  },
+  "scope": {
+    "seed": 2026120202,
+    "shot": 0,
+    "address_base": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529355951472640",
+    "observer_0": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+    "electric_reference": "change from the prepared seam value; no absolute balanced initialization"
+  }
+}
