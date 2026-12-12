@@ -1,5 +1,9 @@
 # What the observer's scale reads with the electric field attached
 
+The [two cells sharing the birth port](GATEWAY_PAIR.md) can retain the lower without a preparatory inward swap. After compensating the measured field price the retained energy is 2.99984 to 3.00019 neutral exchange units. Two separated preparations give 5.99982 to 6.00019. Equal exchange gains leave zero indefinitely confined weight from the same gateway.
+
+Two [independent proper waits](SUPPLIER_ECHO.md) could separate a charge from the work of its donor. The receiver clocks have no such archived readings. A [three-axis measurement](MOMENT_BALANCE.md) recovers rest energy on the free control using only histograms. Both guide settings fail its first-axis tests.
+
 The [lower and double](CHARGE_SPECTRUM.md) give the same inertia at all four single lines. Their measurements predict every joint energy and signed current in the six-dimensional antisymmetric sector. A terminal load guard distinguishes the two stocks even though their charge motion agrees with that of two identical fermions on the junction.
 
 When A, B and C [retain all three lines](PACKET_METER.md), the scale reads 3.0992 to 3.1007 in route units without using the pulse dial. The work and current exclude a rigid free recoil even for a mixture with unknown impulse at each setting and a common velocity offset.
