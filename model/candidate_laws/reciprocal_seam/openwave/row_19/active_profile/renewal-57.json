@@ -1,0 +1,413 @@
+{
+  "observer": 57,
+  "source_manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "source_journal_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "new_receiver_sha256": "a95f81e885bbacc322cf01c50f87ce9da9aa97d816763aff827138ffbb9c3a72",
+  "sharp_atoms": [
+    [
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      1,
+      5
+    ],
+    [
+      0,
+      0,
+      2,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      5
+    ],
+    [
+      1,
+      0,
+      2,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      5
+    ],
+    [
+      1,
+      1,
+      1,
+      25
+    ],
+    [
+      1,
+      1,
+      2,
+      5
+    ],
+    [
+      1,
+      2,
+      0,
+      1
+    ],
+    [
+      1,
+      2,
+      1,
+      5
+    ],
+    [
+      1,
+      2,
+      2,
+      1
+    ],
+    [
+      2,
+      0,
+      0,
+      1
+    ],
+    [
+      2,
+      0,
+      1,
+      5
+    ],
+    [
+      2,
+      0,
+      2,
+      1
+    ],
+    [
+      2,
+      1,
+      0,
+      5
+    ],
+    [
+      2,
+      1,
+      1,
+      25
+    ],
+    [
+      2,
+      1,
+      2,
+      5
+    ],
+    [
+      2,
+      2,
+      0,
+      1
+    ],
+    [
+      2,
+      2,
+      1,
+      5
+    ],
+    [
+      2,
+      2,
+      2,
+      1
+    ]
+  ],
+  "seals": [
+    {
+      "closed": 57,
+      "seal": 12,
+      "inserted": 79,
+      "repeated_offers_including_seal": 910
+    },
+    {
+      "closed": 58,
+      "seal": 12,
+      "inserted": 79,
+      "repeated_offers_including_seal": 1399
+    },
+    {
+      "closed": 56,
+      "seal": 12,
+      "inserted": 79,
+      "repeated_offers_including_seal": 1375
+    }
+  ],
+  "readings_at_first_changed_version": {
+    "0": {
+      "routes": {
+        "symbols": 1,
+        "entropy_nats": 0.0,
+        "log_coefficients": {
+          "calibrated": {},
+          "compensated": {},
+          "vacancy": {},
+          "mask": {}
+        }
+      },
+      "sharp_journal": {
+        "symbols": 1,
+        "entropy_nats": 0.0,
+        "log_coefficients": {
+          "calibrated": {},
+          "compensated": {},
+          "vacancy": {},
+          "mask": {}
+        }
+      }
+    },
+    "1": {
+      "routes": {
+        "symbols": 2,
+        "entropy_nats": 0.244930026795,
+        "log_coefficients": {
+          "calibrated": {
+            "2": "1",
+            "7": "1"
+          },
+          "compensated": {
+            "2": "1",
+            "7": "1"
+          },
+          "vacancy": {
+            "2": "1",
+            "7": "1"
+          },
+          "mask": {
+            "2": "1",
+            "7": "1"
+          }
+        }
+      },
+      "sharp_journal": {
+        "symbols": 2,
+        "entropy_nats": 0.244930026795,
+        "log_coefficients": {
+          "calibrated": {
+            "2": "1",
+            "7": "1"
+          },
+          "compensated": {
+            "2": "1",
+            "7": "1"
+          },
+          "vacancy": {
+            "2": "1",
+            "7": "1"
+          },
+          "mask": {
+            "2": "1",
+            "7": "1"
+          }
+        }
+      }
+    },
+    "2": {
+      "routes": {
+        "symbols": 3,
+        "entropy_nats": 0.891867395317,
+        "log_coefficients": {
+          "calibrated": {
+            "7": "1"
+          },
+          "compensated": {
+            "7": "1"
+          },
+          "vacancy": {
+            "7": "1"
+          },
+          "mask": {
+            "7": "1"
+          }
+        }
+      },
+      "sharp_journal": {
+        "symbols": 7,
+        "entropy_nats": 1.635091592813,
+        "log_coefficients": {
+          "calibrated": {
+            "5": "65/112"
+          },
+          "compensated": {},
+          "vacancy": {
+            "5": "45/28"
+          },
+          "mask": {
+            "5": "5/7"
+          }
+        }
+      }
+    },
+    "4": {
+      "routes": {
+        "symbols": 3,
+        "entropy_nats": 0.891867395317,
+        "log_coefficients": {
+          "calibrated": {
+            "7": "1"
+          },
+          "compensated": {
+            "7": "1"
+          },
+          "vacancy": {
+            "7": "1"
+          },
+          "mask": {
+            "7": "1"
+          }
+        }
+      },
+      "sharp_journal": {
+        "symbols": 21,
+        "entropy_nats": 2.431403232987,
+        "log_coefficients": {
+          "calibrated": {
+            "5": "685/1568"
+          },
+          "compensated": {},
+          "vacancy": {
+            "5": "5/2"
+          },
+          "mask": {
+            "5": "5/7"
+          }
+        }
+      }
+    }
+  },
+  "channels": {
+    "vacancy_flag_when_B_reported_by_version_2": {
+      "symbols": 4,
+      "entropy_nats": 1.083255010519,
+      "log_coefficients": {
+        "calibrated": {
+          "2": "3/2",
+          "3": "3/2",
+          "7": "1/2"
+        },
+        "compensated": {
+          "2": "3/2",
+          "3": "3/2",
+          "7": "1/2"
+        },
+        "vacancy": {
+          "2": "3/2",
+          "3": "3/2",
+          "7": "1/2"
+        },
+        "mask": {
+          "2": "3/7",
+          "3": "3/7",
+          "7": "1/2"
+        }
+      }
+    },
+    "vacancy_flag_by_seal": {
+      "symbols": 5,
+      "entropy_nats": 1.27464262572,
+      "log_coefficients": {
+        "calibrated": {
+          "2": "3",
+          "3": "3"
+        },
+        "compensated": {
+          "2": "3",
+          "3": "3"
+        },
+        "vacancy": {
+          "2": "3",
+          "3": "3"
+        },
+        "mask": {
+          "2": "6/7",
+          "3": "6/7"
+        }
+      }
+    },
+    "terminal_loads_only": {
+      "symbols": 9,
+      "entropy_nats": 1.657163030805,
+      "log_coefficients": {
+        "calibrated": {
+          "2": "3",
+          "3": "-3",
+          "5": "685/1568"
+        },
+        "compensated": {
+          "2": "3",
+          "3": "-3"
+        },
+        "vacancy": {
+          "2": "3",
+          "3": "-3",
+          "5": "5/2"
+        },
+        "mask": {
+          "2": "6/7",
+          "3": "-6/7",
+          "5": "5/7"
+        }
+      }
+    },
+    "journal_with_external_B_C_charges": {
+      "symbols": 55,
+      "entropy_nats": 3.74368159669,
+      "log_coefficients": {
+        "calibrated": {
+          "3": "3/7"
+        },
+        "compensated": {},
+        "vacancy": {
+          "3": "3/2"
+        },
+        "mask": {
+          "3": "3/7"
+        }
+      }
+    },
+    "all_microletters": {
+      "symbols": 105,
+      "entropy_nats": 4.653960350158,
+      "log_coefficients": {
+        "calibrated": {},
+        "compensated": {},
+        "vacancy": {},
+        "mask": {}
+      }
+    },
+    "reread": {
+      "symbols": 21,
+      "entropy_nats": 2.431403232987,
+      "log_coefficients": {
+        "calibrated": {
+          "5": "685/1568"
+        },
+        "compensated": {},
+        "vacancy": {
+          "5": "5/2"
+        },
+        "mask": {
+          "5": "5/7"
+        }
+      }
+    }
+  }
+}
