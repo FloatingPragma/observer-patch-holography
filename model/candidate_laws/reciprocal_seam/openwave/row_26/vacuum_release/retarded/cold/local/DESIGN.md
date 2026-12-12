@@ -1,0 +1,3 @@
+# How far must the observers pool their magnetic records?
+
+On the [original survey](../dual/DESIGN.md), replace the inverse face Laplacian by 1, 8 and 16 neighbour iterations starting at zero. Use a separate blank variance for each depth. Keep all receiver orientations from 42 through 55 and both covariance regulators. Compare the same weak variance response at 16, 334 and 392. Test for an exact pre-contact zero. The expected late signal at fixed depth has two additional powers of wave number per cross covariance and therefore scales as $R^{-5}$ in the smooth band limit. Compare the coefficient as well as the loss of the $R^{-1}$ term. Check the finite filter on the direct 12 by 12 magnetic data.

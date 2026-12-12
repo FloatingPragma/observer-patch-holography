@@ -1,5 +1,17 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+## Single-copy readings, closed supplies and recoil
+
+[Four simulated comparisons with controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/receiver-controls.json)
+
+* [04 · Can the listeners guess one hidden sign?](openwave/row_04/charge_release/electric_count/single/README.md) On each successful release, 26 pairs share one electric reading each. A reference owner names a direction and withholds the sign until they guess. The detector is the same for every direction. At waits 150 and 1,024 the specified source predicts over 73.16% correct for every direction. Even the earlier count alone gives over 57.4% with the calibrated detector. The reference bias alone gives at most 53.13%. Recording the launch position brings the predicted score below 50.26% at 150. Only 0.07337% of preparations pass both checks.
+
+* [13 · Can the meter power the split by itself?](openwave/row_13/work_record/energy_reference/README.md) A two-level meter can balance average work with an outside drive. Make it the only power supply and conserve the full energy distribution. At the same split rate, 4.5126% of signalled trials, the score can reach at most 5.021078. For the 63 selected routes even a supply with up to 1.762 available above its floor limits the score to 6.975078. Both ceilings lie below seven. A stronger supply might still reproduce the score. The calculation assumes a fixed inventory, the same detector and no other energy source.
+
+* [14 · Which group moves farther after a kick?](openwave/row_14/invariant_recoil/README.md) On the monitored Level 202 ring, compare the response to opposite kicks. At 2³² actions of a separate hand, all nine positions move farther for the positive preparation. At 2³³ they move farther for neutral. At full exposure the immediate work for a small kick has about 3.70% greater curvature for the positive group. This comparison cancels a fixed energy offset per charge. Selecting slower responses reverses the order. These guide readings do not establish a free mass ordering.
+
+* [23 · Can one visit calibrate the phase?](openwave/row_23/pulse_scale/README.md) Observers 52 and 56 exchange two charges for one record and then exchange them back. At 919 records, 1 and 3 compare the turn of their interference pattern with and without that visit. They subtract the offset at the first record. The reverse comparison supplies a price at record 918. The ratio gives a step per action of 0.018518518519 within 3.6 billionths under the stated tolerances. The comparison needs a visible signal and matched inputs. It keeps the one-quantum bound above 97.23% at release without using a bridge phase or assuming a known ground. The strength still shows no intrinsic onset.
+
 ## Electric counts, work records and moving groups
 
 The [catalogue](https://ldc.floatingpragma.ai/catalogue.html#memory) distinguishes these simulated follow-ups from the archived preparations.

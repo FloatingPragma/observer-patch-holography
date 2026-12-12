@@ -1,0 +1,99 @@
+{
+  "source_sha256": [
+    "a8274caaa5447f50e094007bed77bd1e8e7b586953a891297b6da63a8586a2bd",
+    "2793829c75ecd0820c890a5cfc40a6f33b79c1c81065deef7eb9cc6fa4aecff0",
+    "5664ef21fbea3d835b7459a2a2992412e13b7b06f6a381f63c0aee3fa1d45f0e"
+  ],
+  "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "price_age": 918,
+  "fringe_wait": 919,
+  "relative_price": -0.42132510443,
+  "appointments": 67,
+  "lines": 26,
+  "banks": {
+    "registered": {
+      "phase": -0.00780231675,
+      "interval": [
+        0.0185126,
+        0.0189049
+      ],
+      "scale": 0.018518518519,
+      "error": 3.6e-09,
+      "packet_lower": 0.972346,
+      "probes": [
+        {
+          "q": -3,
+          "visibility_floor": 0.963027,
+          "first_phase": -0.0,
+          "max_phase_error": 2.3e-12,
+          "max_complex_line_error": 1.4e-10,
+          "wrong_appointment_error": 0.0050877
+        },
+        {
+          "q": 1,
+          "visibility_floor": 0.963027,
+          "first_phase": -0.0,
+          "max_phase_error": 2e-12,
+          "max_complex_line_error": 9.7e-10,
+          "wrong_appointment_error": 0.0016959
+        }
+      ]
+    },
+    "mixed": {
+      "phase": -0.00780231675,
+      "interval": [
+        0.0185126,
+        0.0189049
+      ],
+      "scale": 0.018518518517,
+      "error": 3.6e-09,
+      "packet_lower": 0.972346,
+      "probes": [
+        {
+          "q": -3,
+          "visibility_floor": 0.866924,
+          "first_phase": 0.37,
+          "max_phase_error": 2.4e-12,
+          "max_complex_line_error": 2.4e-10,
+          "wrong_appointment_error": 0.0050877
+        },
+        {
+          "q": 1,
+          "visibility_floor": 0.866924,
+          "first_phase": 0.37,
+          "max_phase_error": 2.6e-12,
+          "max_complex_line_error": 4.9e-10,
+          "wrong_appointment_error": 0.0016959
+        }
+      ]
+    },
+    "changed": {
+      "phase": -0.0052015445,
+      "interval": [
+        0.012343,
+        0.0125331
+      ],
+      "scale": 0.012345679014,
+      "error": 3.6e-09,
+      "packet_lower": 0.980139,
+      "probes": [
+        {
+          "q": -3,
+          "visibility_floor": 0.975197,
+          "first_phase": 0.0,
+          "max_phase_error": 1.9e-12,
+          "max_complex_line_error": 2.4e-10,
+          "wrong_appointment_error": 0.0033918
+        },
+        {
+          "q": 1,
+          "visibility_floor": 0.975197,
+          "first_phase": 0.0,
+          "max_phase_error": 2.1e-12,
+          "max_complex_line_error": 6.4e-10,
+          "wrong_appointment_error": 0.0011306
+        }
+      ]
+    }
+  }
+}
