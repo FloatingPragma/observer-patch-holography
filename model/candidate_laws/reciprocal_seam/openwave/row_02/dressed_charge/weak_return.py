@@ -155,10 +155,11 @@ def pointer(rng, gain, calibration):
                 price=[delta[0]/width[1], delta[1]/width[0]])
 
 
-def currents():
-    """Charge probes on the receiving inventory. No D remains inside B."""
+def currents(*, minority=False):
+    """Charge probes for U,L,L or its L,U,U partner. Neither word contains D."""
     words = np.array(f.w.WORDS)
-    neg = (words[:, 1:, None] == np.arange(12)).any(axis=1).astype(int)
+    lower = words[:, :1] if minority else words[:, 1:]
+    neg = (lower[:, :, None] == np.arange(12)).any(axis=1).astype(int)
     index = {x: j for j, x in enumerate(f.w.WORDS)}
     line = f.star.basis()
     output = np.zeros((4, len(words), 4))

@@ -1,5 +1,7 @@
 # Row 2 · Weighing a localized charged component
 
+[Separate readings at the two ends](dressed_charge/WEAK_SPLIT.md) give 3.4171 to 3.4206 exchange units each after the charge has already arrived. The measured increments predict the entire pair price. The charge-probe probabilities differ by a factor of 36.
+
 [Three charge deliveries at identical static field cost](dressed_charge/WEAK_GRADIENT.md) give a measured joint energy of 6.8332 to 6.8428 on both the product and supplier clocks. The three radiation probabilities differ. A single colour displacement removes all exact matches.
 
 [Pushing the three measured lines through one seam](dressed_charge/WEAK_MOUTH.md) gives incompatible free mass estimates even after allowing a common energy offset and arbitrary conversion factor. Work and current agree on the response, which changes sign when the mouth turns.
