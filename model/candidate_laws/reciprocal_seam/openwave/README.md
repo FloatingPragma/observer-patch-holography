@@ -1,5 +1,7 @@
 # Reciprocal Seam OpenWave research
 
+[04 · What survives at a birth address?](row_04/released_memory/README.md) · [13 · Can the three groups still signal?](row_13/local_response/README.md) · [14 · Does the reference follow the group?](row_14/transfer_clock/README.md) · [23 · What changes an interaction price?](row_23/two_cut/README.md)
+
 [Three groups and the price of a split](row_14/camera_release/README.md) · [Two rounds of overlapping exchanges](row_13/coherent_exit/overlap/README.md) · [Distant phase detection](experiments/same_load_signal/receiver/README.md) · [Comparing two clocks](experiments/two_line_delay/README.md)
 
 [Submission packages for 04 and 13](../../../../openwave/README.md) · [Research drafts, sealed packages and replay paths](submission_preparation/README.md)

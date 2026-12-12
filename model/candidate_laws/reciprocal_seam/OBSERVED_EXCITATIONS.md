@@ -1,5 +1,17 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+## Four comparisons after release
+
+These are controlled follow-ups on copies of archived geometries. The catalogue separates the [Level 1 phase comparison](https://ldc.floatingpragma.ai/catalogue.html#memory), [three-group tests](https://ldc.floatingpragma.ai/catalogue.html#groups) and [Level 4 probe response](https://ldc.floatingpragma.ai/catalogue.html#modes).
+
+* [04 · What survives at a birth address?](openwave/row_04/released_memory/README.md) For three released pairs on Level 1 the first visibility and two chart moments bound the reconstructed phase overlap above 0.94198 at every free wait. This requires both other charge reports and a calibrated frame for each wait. A tag-independent replacement scores 0.5. The joint matter and field record can persist at fixed sites.
+
+* [13 · Can the three groups still signal?](openwave/row_13/local_response/README.md) With three intact groups only five of 786,225 placements fall silent across a split at sensitivity 1/200. The field work excess exceeds 0.00789130 neutral and 0.00265260 positive. Both gaps disappear at coarser resolution. A common field can connect distant groups.
+
+* [14 · Does the reference follow the group?](openwave/row_14/transfer_clock/README.md) On two Level 202 layouts moving the same outside probe changes the positive minus neutral transition by −1/6 and zero. Any additive account with one exit price shared across layouts misses at least one reading by 1/24. The reference-subtracted ordering reverses with the track.
+
+* [23 · What changes an interaction price?](openwave/row_23/two_cut/README.md) On two Level 4 cuts at rise 0.1 per cycle the broad interaction falls by 3.785% and the fine one rises by 0.0333%. The spatial half point of the signed correction moves from 1.40804 to 0.85754 with unchanged charge profile. Marking the charge erases the response.
+
 On a [prepared Level 1 split](openwave/row_13/coherent_exit/overlap/common/attainable/README.md), station 79 is isolated from the other eight holders. Observers who keep only this placement can still establish a joint signal with a calibrated detector. Keeping a route record erases the signal. The placement occurs on 4.5126% of heralded attempts. This result belongs to the small sphere, separate from the Level 202 catalogue layouts.
 
 At the [two catalogue encounters](openwave/row_14/camera_release/README.md), two overlapping groups have the neutral charge total. New preparations on their enrolments give a positive centre and a joint signal after two free field comparisons. Both can coexist with a separation that lowers the average field work. [Try the comparison](https://ldc.floatingpragma.ai/catalogue.html#groups).

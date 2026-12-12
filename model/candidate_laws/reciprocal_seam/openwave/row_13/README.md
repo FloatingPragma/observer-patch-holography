@@ -1,5 +1,7 @@
 # Row 13 · Can three quark-like constituents bind?
 
+**[Can the three groups still signal?](local_response/README.md)** With three intact groups only five of 786,225 placements fall silent across a split at sensitivity 1/200. The field work excess exceeds 0.00789130 neutral and 0.00265260 positive. Both gaps disappear at coarser resolution. A common field can connect distant groups.
+
 [Selecting a positive split](coherent_exit/overlap/common/attainable/README.md) gives an exchange score above 7.01159 on 4.5126% of heralds. On all heralded attempts this placement contributes at most 0.316405. The controller, erased path records and detector are supplied.
 
 [New comparison](unconditional_breakup/README.md) · With the probe fixed, 11 of 81 neutral records resist separation within the field budget. All 81 positive records have an escape route once the charges are disclosed. The earlier barrier requires retained exchange contrast. Test coherent breakup with all work counted and identify the same quarks on both releases.
