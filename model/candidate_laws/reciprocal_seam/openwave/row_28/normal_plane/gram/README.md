@@ -1,5 +1,7 @@
 # Two free-fall range surveys can determine Λ
 
+A [single spherical release](../../dynamic_trace/contrast/README.md) gives a different test of these same records. All matched combinations of the three centred returns fall below the minimum change ratio for radius or its five-thirds power on the nonnegative branch.
+
 [Three independent responses outside the launch span](MOMENTS.md) explain the excess. The measured obstruction survives an error of 0.00025 per return under reciprocity. A structural bound covers matched linear returns on any complete registered chart under the same hypotheses.
 
 Three nearby freely falling probes leave the same event as one central
