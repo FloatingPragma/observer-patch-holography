@@ -1,0 +1,209 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+ "table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+ "signed_receipt_sha256": "ade21816781305d10a43fb2dd8923f74f88b32b55ff60aedea5e41bfb796bf6e",
+ "station_sha256": "ac9275062d535835e14f86cf85b26fc93ea90c4ca035c8775fe708e403c55eaf",
+ "survey_sha256": "c6885bfb936ea290ad8a3b0f13f19015014ee8327c5ed54c595cdef1105c9b02",
+ "faces": [
+  [
+   1597150784,
+   1597150787,
+   1597150785,
+   1597151106,
+   1597151107,
+   1597151104
+  ],
+  [
+   1597150785,
+   1597150796,
+   1597150790,
+   1597151113,
+   1597151118,
+   1597151106
+  ],
+  [
+   1597151113,
+   1597151115,
+   1597151114,
+   1597151117,
+   1597151119,
+   1597151118
+  ]
+ ],
+ "booking": {
+  "source": 1597151106,
+  "peer": 1597151107,
+  "mouths": [
+   2,
+   1
+  ],
+  "trial_blade_raw_corrected": [
+   1,
+   17,
+   1,
+   0
+  ],
+  "port_map": [
+   3,
+   2,
+   1,
+   0,
+   5,
+   4,
+   7,
+   6,
+   10,
+   11,
+   8,
+   9
+  ]
+ },
+ "chart_check": [
+  {
+   "panel": 30,
+   "counts": 1838235,
+   "raw": {
+    "selected": 30,
+    "retained": [
+     30
+    ],
+    "minimum_excluded_exponent": 190
+   },
+   "corrected": {
+    "selected": 30,
+    "retained": [
+     30,
+     31
+    ],
+    "minimum_excluded_exponent": 2848
+   },
+   "erased_retained": 120,
+   "separate": [
+    {
+     "ports": [
+      0,
+      2,
+      8
+     ],
+     "minimum_effective_copies": 6226,
+     "sigma_min_bin": [
+      0.077126,
+      0.077127
+     ],
+     "lower_n_sigma_squared": 37
+    },
+    {
+     "ports": [
+      1,
+      3,
+      10
+     ],
+     "minimum_effective_copies": 6234,
+     "sigma_min_bin": [
+      0.047931,
+      0.047932
+     ],
+     "lower_n_sigma_squared": 14
+    }
+   ]
+  },
+  {
+   "panel": 31,
+   "counts": 574180,
+   "raw": {
+    "selected": 31,
+    "retained": [
+     31
+    ],
+    "minimum_excluded_exponent": 79
+   },
+   "corrected": {
+    "selected": 30,
+    "retained": [
+     30,
+     31
+    ],
+    "minimum_excluded_exponent": 890
+   },
+   "erased_retained": 120,
+   "separate": [
+    {
+     "ports": [
+      0,
+      2,
+      8
+     ],
+     "minimum_effective_copies": 1955,
+     "sigma_min_bin": [
+      0.102644,
+      0.102645
+     ],
+     "lower_n_sigma_squared": 20
+    },
+    {
+     "ports": [
+      1,
+      3,
+      10
+     ],
+     "minimum_effective_copies": 1933,
+     "sigma_min_bin": [
+      0.089693,
+      0.089694
+     ],
+     "lower_n_sigma_squared": 15
+    }
+   ]
+  }
+ ],
+ "planted_identity": {
+  "selected": 0,
+  "retained": [
+   0,
+   1
+  ],
+  "minimum_excluded_exponent": 2880
+ },
+ "pooled_contrasts": [
+  {
+   "ports": [
+    0,
+    2,
+    8
+   ],
+   "minimum_effective_copies": 8200,
+   "sigma_min_bin": [
+    0.083553,
+    0.083554
+   ],
+   "lower_n_sigma_squared": 57
+  },
+  {
+   "ports": [
+    1,
+    3,
+    10
+   ],
+   "minimum_effective_copies": 8224,
+   "sigma_min_bin": [
+    0.058185,
+    0.058186
+   ],
+   "lower_n_sigma_squared": 27
+  }
+ ],
+ "antipodal_control": {
+  "ports": [
+   0,
+   3,
+   4
+  ],
+  "minimum_effective_copies": 8225,
+  "sigma_min_bin": [
+   0.003517,
+   0.003518
+  ],
+  "lower_n_sigma_squared": 0
+ }
+}

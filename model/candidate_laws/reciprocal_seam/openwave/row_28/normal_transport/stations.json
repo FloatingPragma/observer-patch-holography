@@ -1,0 +1,212 @@
+[
+ {
+  "owner": 1597150784,
+  "index": 82550049,
+  "ports": [
+   3,
+   1,
+   10
+  ],
+  "neighbors": [
+   1597151104,
+   1597150787,
+   1597172096
+  ],
+  "row": "020200ff0606060706000500040050e180a887b151ea0201ffffffffffffffffffffffffffffffffffffffffffffff01"
+ },
+ {
+  "owner": 1597150785,
+  "index": 82550050,
+  "ports": [
+   1,
+   10,
+   3
+  ],
+  "neighbors": [
+   1597150796,
+   1597150787,
+   1597151106
+  ],
+  "row": "020200ff0a06060709000e000800c32c4afdc9daa2c30201ffffffffffffffffffffffffffffffffffffffffffffff01"
+ },
+ {
+  "owner": 1597150787,
+  "index": 82550052,
+  "ports": [
+   8,
+   0,
+   2
+  ],
+  "neighbors": [
+   1597150785,
+   1597150786,
+   1597150784
+  ],
+  "row": "010101ff093509070e0000000500097853ec5d2363490702ffffffffffffffffffffffffffffffffffffffffffffff01"
+ },
+ {
+  "owner": 1597150790,
+  "index": 82550055,
+  "ports": [
+   3,
+   1,
+   10
+  ],
+  "neighbors": [
+   1597151113,
+   1597150791,
+   1597150796
+  ],
+  "row": "020200ff06360a05070000001400c837de3cee070e9f0201ffffffffffffffffffffffffffffffffffffffffffffff01"
+ },
+ {
+  "owner": 1597150796,
+  "index": 82550061,
+  "ports": [
+   8,
+   0,
+   2
+  ],
+  "neighbors": [
+   1597150790,
+   1597150799,
+   1597150785
+  ],
+  "row": "020200ff0a060a071400230009007d68fba6f957465b0201ffffffffffffffffffffffffffffffffffffffffffffff01"
+ },
+ {
+  "owner": 1597151104,
+  "index": 82550369,
+  "ports": [
+   2,
+   8,
+   0
+  ],
+  "neighbors": [
+   1597150336,
+   1597151107,
+   1597150784
+  ],
+  "row": "010101ff3505090700001e000600093faf8260717e0c0701ffffffffffffffffffffffffffffffffffffffffffffff01"
+ },
+ {
+  "owner": 1597151106,
+  "index": 82550371,
+  "ports": [
+   0,
+   2,
+   8
+  ],
+  "neighbors": [
+   1597150785,
+   1597151107,
+   1597151118
+  ],
+  "row": "010101ff09050907080010000f0022ae687f992f9ec201011e020102010111010004ffffffffffff6100b50004ffff01"
+ },
+ {
+  "owner": 1597151107,
+  "index": 82550372,
+  "ports": [
+   3,
+   1,
+   10
+  ],
+  "neighbors": [
+   1597151105,
+   1597151106,
+   1597151104
+  ],
+  "row": "010101ff050505071d0010001e00f148593bdae229850702ffffffffffffffffffffffffffff0affffffffffffffff01"
+ },
+ {
+  "owner": 1597151113,
+  "index": 82550378,
+  "ports": [
+   2,
+   8,
+   0
+  ],
+  "neighbors": [
+   1597151118,
+   1597151115,
+   1597150790
+  ],
+  "row": "010101ff090509070600030007000df9647a8cde7adb0701ffffffffffffffffffffffffffffffffffffffffffffff01"
+ },
+ {
+  "owner": 1597151114,
+  "index": 82550379,
+  "ports": [
+   8,
+   0,
+   2
+  ],
+  "neighbors": [
+   1597151161,
+   1597151115,
+   1597151117
+  ],
+  "row": "0001020204041807290005002b00c46feb116c9bdd130701ffffffffffffffffffffffffffffffffffffffffffffff01"
+ },
+ {
+  "owner": 1597151115,
+  "index": 82550380,
+  "ports": [
+   10,
+   3,
+   1
+  ],
+  "neighbors": [
+   1597151113,
+   1597151114,
+   1597151112
+  ],
+  "row": "010101ff0501050703000500040054bb8ac126986fe501021f01020102390101000effffffffffff6200b60003ffff01"
+ },
+ {
+  "owner": 1597151117,
+  "index": 82550382,
+  "ports": [
+   1,
+   10,
+   3
+  ],
+  "neighbors": [
+   1597151114,
+   1597151119,
+   1597151109
+  ],
+  "row": "02010200120632072b0014000000725f5966d799c0180301ffffffffffffffffffffffffffffffffffffffffffffff01"
+ },
+ {
+  "owner": 1597151118,
+  "index": 82550383,
+  "ports": [
+   10,
+   3,
+   1
+  ],
+  "neighbors": [
+   1597151106,
+   1597151119,
+   1597151113
+  ],
+  "row": "020200ff060606070f00130006006a582ebbadc0adbb0201ffffffffffffffffffffffffffffffffffffffffffffff01"
+ },
+ {
+  "owner": 1597151119,
+  "index": 82550384,
+  "ports": [
+   8,
+   0,
+   2
+  ],
+  "neighbors": [
+   1597151117,
+   1597151118,
+   1597151116
+  ],
+  "row": "010101ff09093503140013000000d093aa7a03bff7ac0402ffffffffffffffffffffffffffffffffffffffffffffff01"
+ }
+]
