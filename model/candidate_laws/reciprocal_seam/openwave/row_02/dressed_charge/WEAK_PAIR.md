@@ -81,6 +81,8 @@ Changing the reference changes the cost. Extend the five adjacent values of $u$ 
 
 ## A charged outcome with no internal cost
 
+The [angular minimum](WEAK_ANGULAR.md) holds even for arbitrary spectator amplitudes with the stated inventory. The [crossing measurement](WEAK_CROSSING.md) compares its two copies through the same contact.
+
 On the original reference keep the normalized triple amplitude $(2u_i-u_j-u_k)/\sqrt{360}$ with the same uniform fillings, where $i$ holds the minority single. The three minority positions sum to zero. This weak doublet transforms as the port vector and has price $r$. It reaches the lowest energy for its fixed inventory and weak weight by the same interchange bound, since the doublet is orthogonal to the constant quartet. Its overlap with the issued column has magnitude $33/\sqrt{48\cdot360}$ by summing the differences at $x$. The charged pair occurs with probability $(121/1920)^2/2$. It fails the four-dimensional rotation test. The field-corrected interval is $-0.00008$ to $0.00010$.
 
 The [four-setting identities](WeakPair.lean) determine both switched contributions and their sum. Adding an unknown energy per material load shifts the two individual parked prices in opposite directions and leaves **every** setting unchanged. Equality of the exchange meters follows from the complement on this apparatus. The pair excess is independent of that energy convention. Neither the absolute energy of an added load nor the choice of a physical vacuum follows. The neutral outcome, the lower doublet and the dependence on the reference preclude assigning this number to the electron from these records alone.

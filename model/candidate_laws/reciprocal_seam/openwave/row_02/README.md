@@ -1,5 +1,7 @@
 # Row 2 · Weighing a localized charged component
 
+There are [two weak doublets at the minimum angular price](dressed_charge/WEAK_ANGULAR.md). [Charge transfer with recovery of the original reference](dressed_charge/WEAK_CROSSING.md) selects the copy created by the service. Two independent pushes on that copy require incompatible rest energies under a sharp free interpretation.
+
 [Five settings of one contact](dressed_charge/WEAK_EXCHANGE.md) preserve both angular signs of either even line on a successful return. An unread copy of the setting destroys the entanglement. [Averaging all bearings](dressed_charge/WEAK_SPEED.md) leaves incompatible rest energies at two pulse strengths under the sharp free velocity interpretation of the odd lines.
 
 [A and H compare the same service before and after a wait](dressed_charge/WEAK_PAIR.md) on two matched weak singlets. Each measures 2.03680 to 2.03699 neutral exchange units on the selected angular line. The same charge changes reach another weak doublet at zero internal cost. The pair balance leaves the electron assignment open.
