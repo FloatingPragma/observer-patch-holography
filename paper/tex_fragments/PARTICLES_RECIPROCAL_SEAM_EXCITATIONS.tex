@@ -952,6 +952,85 @@ Transferring the count to the circuit would require a common
 identification preserving the measured energies.
 \href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/openwave/row_11/echo}{Circuit records and finite comparisons}.
 
+\paragraph{Comparing the same tag across two instruments.}
+The \href{https://ldc.floatingpragma.ai/catalogue.html?run=level202-r7904&id=79044096602096}{signed record of footprint 79044096602096}
+fixes the order of the cycle. Only one of the three alternating
+strict seams records a transfer. Observer 1365534656 reads $+3$
+and 1365534560 reads $-3$ in charge thirds. This picks a direction
+given the charge convention. The strict formation reading is half
+a field unit for the recorded change from zero. It gives no absolute
+field reference. The coherent tests use fresh preparations.
+
+Keep both field circuits active and bypass the cycle calls.
+The three output frequencies of this calibration are distinct.
+Put the brightest, dimmest and intermediate outputs in that order
+for the signed phases $-2/9$ at the source and $-1/6$ at delivery.
+On cycle tag $k$ the powered analyser shifts its calibration row by
+$k$ positions. Let $P,Q$ be the two resulting response matrices.
+For a row $(a,b,c)$ of probabilities the circulant determinant is
+$\tfrac12[(a-b)^2+(b-c)^2+(c-a)^2]$. Thus both matrices are invertible.
+
+Launch the negative charge at a uniformly random one of the three
+positions. Each first output leaves a mixture diagonal in the
+cycle tags. For a common intervening channel on these three words,
+independent of the first output, let $D_{kl}$ denote the joint
+weight of entering with tag $k$ and leaving with tag $l$.
+The two recorded outputs have joint distribution $J=P^T D Q$.
+Observers recover $3D$, the table of conditional frequencies.
+The \href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/openwave/row_11/echo/registration}{comparison}
+returns the identity for all 36 pairs of cable orders. Exchanging
+the last two receiving positions switches the conjugate tags.
+Copying the occupied position makes each row uniform.
+This comparison tests tag populations. It cannot certify
+coherence between tags.
+
+An independent test uses only the first circulation and the field
+comparison $U$. The switch $U^\dagger X^\dagger U X$ adds a phase
+difference $-1/3$ between successive positions in the printed
+order on both registers, since $a\cdot E$ increases by 18 per
+position. On the first pair the probability of an odd exchange
+is $[1-\cos(1/3+2\pi k/3)]/3$. These three readings are distinct.
+Summing over the pairs splits the two higher constrained costs.
+Reversing just the circulation interchanges them while the cycle
+labels stay fixed. Positive changes of unit preserve the reversal.
+
+\paragraph{A test without the analyser.}
+On each register prepare a localized input $j$ and measure the
+probability of finding the negative charge at another position.
+Call the mean over the three inputs $P_{\rm move}$. On matched
+copies write $W_{ij}$ for the return amplitudes between the three
+complete words, including the field, and $a_k$ for the diagonal
+amplitudes in the cycle basis. Then
+\[
+ P_{\rm move}\ \geq\ \frac13\sum_{i\ne j}|W_{ij}|^2
+ \ \geq\ \frac19\sum_{k<l}|a_k-a_l|^2 .
+\]
+Indeed $a_k$ is the three-point Fourier transform of the three
+cyclic diagonal means of $W$. The sum on the right equals the
+sum of squared moduli of the two off-diagonal means. Each is
+bounded by the corresponding mean square. For three persistent
+phase lines the bound is attained. Two opposite phases would
+give $8/9$ transfer whatever the third phase.
+
+On the six localized launches the field records change but the
+enclosed charge at every position is conserved. The face
+increments have zero divergence, and no matter exchange is booked.
+Hence all three matched amplitudes coincide on this release.
+Even whole clock turns cannot give the exact port rates as three
+persistent energies with one nonzero linear phase scale.
+Indeed, with $z=\exp(-2i/9)$ and $\omega=\exp(2\pi i/3)$,
+six times the port rates are
+$[1+(z\omega^k+z^{-1}\omega^{-k})/\sqrt2]^2$.
+A common phase would make the two energy gaps integer multiples
+of one turn and their ratio rational. This gives a nonzero integer
+relation on the rates with coefficients $c_k$ summing to zero.
+The coefficient of $z$ in the relation on the squares is
+$\sqrt2\sum_k c_k\omega^k\ne0$. Clearing negative powers
+contradicts \href{https://encyclopediaofmath.org/wiki/Lindemann_theorem}{Lindemann's theorem}
+on the exponential of a nonzero algebraic number.
+The argument concerns the exact rates, a common field clock and
+these matched tags. Rounded counts alone cannot decide aliasing.
+
 \subsection{What the charged and neutral energy measurements share}
 \label{sec:rs-partner-gaps}
 
