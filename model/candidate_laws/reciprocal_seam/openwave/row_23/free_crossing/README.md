@@ -1,0 +1,55 @@
+# Does one ordinary opening change the cost of a disjoint crossing?
+
+**Yes, with no apparatus acting during the wait.** On all 13 eligible Level 202 contacts a neighbouring strict opening changes what a second charged pair pays to exchange places. The response crosses half its long-wait average between continuation probabilities **0.4250 and 0.4251**. A separate comparison of charge phases resolves the interaction with a stationary signal and the interaction with an oscillating signal. Both give the same strength. Starting one record later removes the half point for this electric price.
+
+**[What if the meter counts the complete field work?](WORK.md)** Including the magnetic cross term moves the half point to **0.53137303** on those same contacts. With the first reading one record later the full work crosses half at **0.11808290**. This gives a second control on attributing a turnover to the interaction.
+
+[Design](DESIGN.md) · [Readings and bounds](result.json) · [Finite argument](PROOF.md) · [Lean identities](Lines.lean) · [Reader](compare.py) · [Independent tests](test_crossing.py)
+
+## Two openings and one terminal comparison
+
+Take the [Level 202 openings](../../row_04/confined_birth/README.md) on release `20261203-electric-seams-v1`, run `level202-r7904`, seed 2026120202, manifest SHA-256 `c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac`. In the register of 1,189 face pairs, 26 have a strict repair on their common seam. Thirteen of those also have at least one strict opening on a rim. There are 14 rim writers. All have endpoints distinct from the shared contact. When two writers are available, use each in turn with both outcomes of the other. This gives 16 comparisons. Other contacts do not enter this instrument.
+
+For example, observer 1365652374 and its peer 1365652375 compare zero with a transfer of +3 thirds. The receiving pair 1365652459 and 1365652457 compares the effects on its own contact. The archive's shot 0 gave +3 and −3 respectively. The other outcomes and subsequent measurements are simulations on matched copies. Keep all possible outcomes, including zeros. Match participants' local counts since the simultaneous openings under [c2, c3 and c6](../../../SPEC.md#declared-construction). The field runs freely. No other primary service, exchange, marker or phase operation is inserted before the terminal reading.
+
+* **Price copies.** Exchange the negative and neutral stocks once at the receiving contact. Read the change of the electric square in thirds divided by 18. Reverse the price sign for the reverse crossing. Subtract the bill on the writer's zero outcome from that on its transfer outcome. Each direction gives the same difference. The simulation uses the two allowed [strict columns and exchange](../../../electric.py) on the [single-contact readings](../../row_04/confined_birth/single/traces.json). Only this final crossing is priced. On the example contact the difference is 0 at launch, +1/9 after one record, with a long-time mean of +1/7.
+* **Phase copies.** Keep the receiving pair coherent. On two settings undo its opening at detection and count blank against both nonblank results. Use the [two signed contrasts](../../row_04/confined_birth/records.json) jointly with the writer's sharp result. Compare the phase on the writer's two outcomes, subtracting the relative offset at launch. This cancels a reproducible common background phase. The registered calculation uses the supplied c1 apparatus and c4/c5 vacuum convention. A zero fringe would leave the phase undetermined. Every resolved component pair has length above 0.235 even before dividing out the probability of the accompanying reports.
+
+The [disjoint probes on the Level 4 tree](../mediated_price/README.md) needed a controlled operation on a third charge to interact. Here two disjoint openings couple through their common face. The upper limit on the range is exact for a change on the **shared** contact. A rim opening also changes exterior readings.
+
+## Predicting the price scale
+
+Before the experiment, choose a number q between zero and one. At launch allow an immediate reading. At each chance continue for another local record with probability q, independently of all charges. All settings test the same released preparation and the same price. The changing scale is a calibrated distribution of receiver ages. A second protocol waits one record before the first chance to stop.
+
+The first four price differences determine the stationary component and the frequency, 0.913333 radian per record. This gives a prediction for every later reading. All 208 later comparisons through count 16 agree exactly, counting the 16 writer and background combinations separately. The table divides the price by its signed stationary component. It uses the finite weighted sums of the observed prices. The unseen tail is bounded separately. The other columns are predictions from the line.
+
+| q | Counts 0–16 | Tail below | Full prediction | Start one later |
+|---:|---:|---:|---:|---:|
+| 0.2500 | 0.256881 | 0.00000000013 | 0.256881 | 1.027523 |
+| 0.4250 | 0.4999467 | 0.00000103 | 0.4999475 | 1.176347 |
+| 0.4251 | 0.5000925 | 0.00000103 | 0.5000933 | 1.176413 |
+| 0.5000 | 0.608684 | 0.0000162 | 0.608696 | 1.217391 |
+
+The predicted half point is q = 0.42503602, or inverse rise −log q = 0.85558135 per record. The one-record shift retains all calibrated pulses and leaves the response above half at **every** q. This is a timing effect of propagation on the aperture. The [same oscillation](../../row_04/confined_birth/single/README.md) occurs on some zero transfers.
+
+## Can the two parts have different strengths?
+
+The phase comparison tests this separately. The stationary and circulating contributions cancel at the first appointment because the disjoint transfers have no common seam. At the second they no longer cancel. These two measurements determine both coefficients, given the independently read electric transfer, the two-component response model and the small-angle branch. For each the central estimates span 0.01851851831 to 0.01851851878. They predict 96 further angles within 4.2 × 10⁻⁸ radian. The [Level 1 pulse calibration](../pulse_scale/README.md) instead predicts all 128 nonzero-age angles within 4.2 × 10⁻¹⁰ radian on the stored central values. The larger propagated uncertainties are in the [proof](PROOF.md).
+
+A second line carrying 1% of the two-record phase can be arranged to pass both the two- and three-record tests exactly. It misses the nine-record phase by at least **0.003614 radian**. Three of the measured appointments bound the fraction at other frequencies without choosing how many extra lines to test. For line cosines at least 0.1 from 11/18 the bound is below **0.000313**, conditional on common-sign delayed contributions in the tested branch. A signed construction can evade every measured appointment. This sign condition is an extra hypothesis on alternatives.
+
+At 1562455092 there are two writers. At fixed writer, switching the other changes the inferred angle by at most 6.4 × 10⁻¹⁰ radian across all appointments. Pooling the other reports before taking the phase can reduce a component to length 0.000239. The observed angular discrepancy then reaches 4.28 × 10⁻⁷, within the weaker precision. A faint return alone is a poor coupling meter.
+
+## What it settles
+
+The [published reading](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#simplest-test-per-criterion) allows a different mechanism under the [maintainers' answer](https://github.com/openwave-labs/openwave/issues/783#issuecomment-7554634690). These contacts give a free response and a predicted turnover of an electric price. The stationary and oscillating parts exhaust that response on this construction. The charged locations are fixed during release. Nothing identifies the line as the lightest charged excitation or the turnover as an intrinsic change of coupling. Other source dynamics and other scales remain open. No grade change.
+
+Run in the research repository with the model environment. The optional replay uses Node and the sibling Collider. Without `--replay` the reader uses only the pinned inputs listed by digest in the receipt. The parent acquisition gives the bounded mounted checks.
+
+~~~sh
+m=model.candidate_laws.reciprocal_seam.openwave.row_23.free_crossing
+d=model/candidate_laws/reciprocal_seam/openwave/row_23/free_crossing
+python3 -B -m "$m.compare" --replay | diff -q - "$d/result.json"
+python3 -B -m unittest "$m.test_crossing"
+(cd Lean && lake env lean -j1 -DwarningAsError=true "../$d/Lines.lean")
+~~~

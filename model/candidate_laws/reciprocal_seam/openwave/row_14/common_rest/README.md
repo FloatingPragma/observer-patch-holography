@@ -1,0 +1,61 @@
+# How much would a separated product cost?
+
+**No energy-conserving motion of this closed preparation can yield three connected positive-product triples with the compensating lower four contacts away.** This statement allows every placement on the complete 80-owner sphere. It uses the ordinary charge signatures and the full energy distribution. Even the one surviving charge pattern at that clearance has a colour too far from any second colour to belong to a connected triple.
+
+The sign of the **whole** threshold is also resolved. Allow the product to rebuild its nine from scratch on any connected footprint or any ten-site path with one gap. Four contacts from the companion, the least field price exceeds the full neutral launch mean by more than .02190067. At three contacts the cheapest such product costs less. This comparison retains the field of the outside charge.
+
+[Exploratory design](DESIGN.md) · [Enumerations](compare.py) · [Integer scan](floor.cpp) · [Receipt](result.json) · [Independent checks and control](test_compare.py)
+
+## One energy reference
+
+Use the [same neutral opening](../separated_clock/README.md#one-reference-for-the-whole-transition) as the [translation experiment](../rest_response/README.md), in path order 7,6,9,11,10,36,39,38,77,57 with one gap and the upper companion at 78. Keep all 810 charge patterns at each duty with their original probabilities. There are 585 distinct charged configurations once the positions of the two electrically silent uppers are omitted. The [joint comparisons](../released_ranks/README.md#two-terminal-tests) and signed neutral profile concern the incoming preparation on separate copies.
+
+The Level 1 graph and chart come from release `20261203-electric-seams-v1`, seed 2026120113, manifest SHA-256 `af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3`. The opening and reaction tests are commissioned calculations. Use the [c4/c5 spectrum](../../row_13/work_record/energy_reference/README.md#the-field-price-has-a-spectrum) with zero central magnetic component and the common transverse vacuum subtracted. For outward sums q in raw thirds and grounded Laplacian inverse G,
+
+    H = qᵀGq / 18 + Σ 2ωₘ nₘ .
+
+All incoming words have the exact stationary gradient and no radiation. The first quantum costs over two on this chart. At a terminal appointment, each holder compares occupancy and outward sum against its peers. A positive product has six colours (+1), one lower (−3) and two uppers (0) on its nine occupied sites. A second lower outside balances them. Clearance is the least number of enrolled contacts from this lower to any of the nine. Allow either lower to serve, including one formerly inside. The full inventory is identical in both classes, so any additive charge or stock price cancels. No reference for a lone charged body is chosen.
+
+## Least price even after complete rearrangement
+
+First allow any connected nine or any nine obtained by deleting one holder from a simple path of ten. There are 19,177 and 46,340 distinct supports respectively, with overlap. Every placement of the three weak labels is allowed, including assignments that fail the three-group test. For each support test all 252 assignments of the lower and two uppers and all 71 outside destinations. Discard only those below the required clearance. Any outgoing radiation adds to the minimum.
+
+| Minimum clearance | Least product price | Difference from full neutral mean |
+| ---: | ---: | ---: |
+| 1 | .333333 | −.278087 |
+| 2 | .461263 | −.150157 |
+| 3 | .571570 | −.039850 |
+| 4 | .633321 | +.021901 |
+| 5 | .708182 | +.096762 |
+
+Full and half neutral means are .611420175 and .615187818. At four contacts the lower bound exceeds both. On either input at least 57.95% of the weight lies below that threshold. At three contacts the mean comparison alone cannot guarantee a transition.
+
+The calculator grows all connected sets by adjoining one neighbouring site, and enumerates both gap endpoints as well as internal gaps. The scan rounds each G entry to the nearest 10⁻¹¹. The absolute charge sum is twelve. Thus the raw quadratic error is at most 72 units of the last place, including cross terms. Subtract that error from the best rounded value and reprice its witness exactly for an upper bound. The receipt lists both bounds and all winning assignments. An independent check sums the electric squares directly.
+
+## What if all of the energy distribution must survive?
+
+Assume an isolated operation commuting with H, on this fixed inventory, with no changing external energies, no work supply and no other internal prices. This is a condition on competing processes. It does not follow for arbitrary booked manoeuvres. All launch energies are below 1.173. An output with nonzero overlap must have an identical gradient price and no transverse quantum. The terminal charge comparisons commute with H. Hence the probability of any reported class is bounded by the incoming weight of the energy spaces admitting it, even with coherent mixing inside each space. No energy observation is needed in flight.
+
+Drop **both** footprint restrictions. Use the [exact modular search](../../row_13/free_threshold/search.py) on every possible placement of six colours and two lowers. For the integer numerator A of G, the checker verifies that modulo the chosen prime, A times A₁₁ equals its column 1 times its transpose, with A₁₁ nonzero. Equal quadratic prices therefore require equal or opposite column sums against the two charge vectors. The search combines four ordered colours with the last two colours and both lowers, discards overlaps and reprices every survivor exactly. The 1,170 required residues leave 6,203 candidates.
+
+For an upper bound on clearance omit both upper labels and try each lower as the external one. Of the 810 launch patterns, 727 reach at most one contact, 82 reach two and just one reaches four. None reaches five. At four contacts the only match is
+
+* input 461, colours at 6,9,10,38,39,77 and lowers at 7,11
+* output colours at 1,4,5,7,11,16, internal lower at 0 and external lower at 38
+* identical price 1857934653997177358 / 1963796597440173183.
+
+Even ignoring group structure this allows probability below 7.7 × 10⁻¹⁴ full and 3.46 × 10⁻¹³ half. The colour at 1 has distances 3,5,4,5,3 to the other colours in the listed order. A connected triple of two colours and one weak requires distance at most two between its colours. Thus the three-triple probability is **zero**, regardless of upper positions or connectivity between triples. The result does not cover a definition of the effective groups allowing disconnected members.
+
+**Moving control.** At two contacts input 108 permits a product with connected triples (9,11,8), (36,39,37), (57,77,38) and external lower 7. Move upper 78 to 37 and upper 10 to 8 through vacancies. Both routes exist using only zero-charge exchanges. Every electric reading and H stay fixed. This changes who is grouped with whom. It tests a sharp assignment rather than preserving every original coherence.
+
+## Scope
+
+The result extends the [fixed-path shell comparison](../balanced_shell/README.md) to whole stationary products across the sphere. It limits an isolated reaction on these preparations, including arbitrary competing material motion satisfying the stated conservation assumptions. It does not establish that both particles exist freely or assign the external field price between them. A calibrated independent rest reference is still needed. OW-14 remains Partial locally, expected 🚧.
+
+From the research root with a C++17 compiler and the model environment, add `--archive` and the mounted release's `observations` directory to recheck the enrolments.
+
+~~~sh
+m=model.candidate_laws.reciprocal_seam.openwave.row_14.common_rest
+python3 -B -m "$m.compare"
+python3 -B -m unittest -v "$m.test_compare"
+~~~
