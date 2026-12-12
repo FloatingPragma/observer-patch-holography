@@ -1,4 +1,4 @@
-import Mathlib.Tactic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 import Mathlib.Util.AssertNoSorry
 
 /-! Persistent projected comparison and two work readings. -/
