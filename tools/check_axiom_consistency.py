@@ -258,9 +258,8 @@ def path_allowed(path: Path) -> bool:
 
 def _sort_key(path: Path) -> tuple[str, ...]:
     # Sorting Path objects is platform dependent: Windows compares parts
-    # case-folded, so mixed-case names order differently there and the
-    # generated inventory never matches the committed bytes. Comparing the
-    # parts case-sensitively reproduces the POSIX order on every platform.
+    # case-folded. Comparing the parts case-sensitively scans in the POSIX
+    # order on every platform.
     return path.relative_to(ROOT).parts
 
 
@@ -376,78 +375,17 @@ def pdf_checks(errors: list[str]) -> None:
                 errors.append(f"{rel}: extracted text carries stale token ({label})")
 
 
-def inventory_payload() -> dict:
-    rows = [
-        {
-            "path": path.relative_to(ROOT).as_posix(),
-            "glob": glob,
-            "allowlisted": path_allowed(path),
-        }
-        for glob, path in active_surface_paths()
-    ]
-    return {
-        "schema": "oph.active_surface_inventory.v1",
-        "generator": "tools/check_axiom_consistency.py --inventory",
-        "surface_count": len(rows),
-        "entry_surfaces": sorted(ENTRY_SURFACES),
-        "pdf_surfaces": PDF_SURFACES,
-        "surfaces": rows,
-    }
-
-
-def write_inventory() -> None:
-    payload = inventory_payload()
-    out = ROOT / "claims" / "active_surface_inventory.json"
-    out.write_text(
-        json.dumps(payload, indent=2) + "\n",
-        encoding="utf-8",
-        newline="\n",
-    )
-    print(
-        f"wrote {out.relative_to(ROOT)} "
-        f"({payload['surface_count']} surfaces)"
-    )
-
-
-def inventory_check(errors: list[str]) -> None:
-    path = ROOT / "claims" / "active_surface_inventory.json"
-    expected = json.dumps(inventory_payload(), indent=2) + "\n"
-    if not path.is_file():
-        errors.append(
-            "claims/active_surface_inventory.json: missing; regenerate with "
-            "python3 tools/check_axiom_consistency.py --inventory"
-        )
-        return
-    if path.read_text(encoding="utf-8") != expected:
-        errors.append(
-            "claims/active_surface_inventory.json: stale; regenerate with "
-            "python3 tools/check_axiom_consistency.py --inventory"
-        )
-
-
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--pdf", action="store_true", help="also scan designated release PDFs")
     parser.add_argument("--list-only", action="store_true", help="print violations without failing")
-    parser.add_argument("--inventory", action="store_true", help="write claims/active_surface_inventory.json")
-    parser.add_argument(
-        "--check-inventory",
-        action="store_true",
-        help="fail if claims/active_surface_inventory.json differs from a live scan",
-    )
     args = parser.parse_args(argv)
-
-    if args.inventory:
-        write_inventory()
-        return 0
 
     errors: list[str] = []
     registry_checks(errors)
     scan_surfaces(errors)
     entry_surface_checks(errors)
     poster_axiom_card_checks(errors)
-    if args.check_inventory:
-        inventory_check(errors)
     if args.pdf:
         pdf_checks(errors)
 

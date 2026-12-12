@@ -41,13 +41,13 @@ jobs:
         env:
           LEDGER_BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
         run: python tools/report_grade_changes.py --base "$LEDGER_BASE"
-      - name: Registers, inventory, prose style and receipt paths
+      - name: Registers, axiom consistency, prose style and receipt paths
         run: |
           python tools/check_claim_registry.py
           python -W error code/audit/test_basis_principle_boundaries.py
           python tools/check_observables.py
           python tools/build_claim_views.py --check
-          python tools/check_axiom_consistency.py --check-inventory
+          python tools/check_axiom_consistency.py
           python tools/check_reader_style.py
           python tools/check_receipt_portability.py
           python tools/check_lean_native_decide_inventory.py

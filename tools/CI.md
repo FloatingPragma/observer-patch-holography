@@ -4,7 +4,7 @@ The repository runs three workflows. Push CI stays short: it checks consistency 
 replays run nightly.
 
 * `.github/workflows/ci.yml` runs on pushes to `main`, pull requests and release tags, in about 15 minutes.
-  * `checks` validates the claim and observable registers, the claim views, the active-surface inventory, reader
+  * `checks` validates the claim and observable registers, the claim views, axiom consistency, reader
     prose style, receipt paths and the Lean trust inventory, and tests the register and CI tools.
   * `model` runs the model test suite in three parallel parts.
   * `papers` rebuilds every review PDF and the book and requires the committed PDFs to match.
@@ -34,6 +34,8 @@ A fast consistency check (seconds) goes into the `checks` job of `ci.yml`. A rep
 as a lane with its commands, environment, install profile and measured minutes; it runs nightly.
 `tools/test_ci_lanes.py` checks that every lane runs exactly once and that the paths it names exist. Experiment
 replays are covered by the tests in their own folder: do not add per-experiment steps to the workflows.
+A test that reads the Large Defect Collider checkout beside this repository carries `@pytest.mark.collider`; CI
+has no such checkout and skips it.
 
 ## Custody pins
 

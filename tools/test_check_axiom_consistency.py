@@ -16,7 +16,7 @@ import check_axiom_consistency as guard  # noqa: E402
 
 
 class AxiomConsistencyGuardTests(unittest.TestCase):
-    def test_ignored_local_notes_stay_out_of_public_inventory(self) -> None:
+    def test_ignored_local_notes_stay_out_of_the_scan(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             subprocess.run(["git", "init", "-q"], cwd=root, check=True)
@@ -143,24 +143,6 @@ class AxiomConsistencyGuardTests(unittest.TestCase):
             "The sixty rotations of $A_5$ act on the twelve ports.\n",
             errors,
         )
-        self.assertEqual(errors, [], "\n".join(errors))
-
-    def test_inventory_writer_reports_surfaces(self) -> None:
-        guard.write_inventory()
-        inventory = guard.ROOT / "claims" / "active_surface_inventory.json"
-        raw = inventory.read_bytes()
-        payload = raw.decode("utf-8")
-        self.assertNotIn(b"\r\n", raw)
-        self.assertIn('"oph.active_surface_inventory.v1"', payload)
-        self.assertIn('"path": "extra/observable_normal_forms.tex"', payload)
-        self.assertIn(
-            "extra/observable_normal_forms.pdf",
-            guard.PDF_SURFACES,
-        )
-
-    def test_committed_inventory_matches_live_scan_without_writing(self) -> None:
-        errors: list[str] = []
-        guard.inventory_check(errors)
         self.assertEqual(errors, [], "\n".join(errors))
 
 
