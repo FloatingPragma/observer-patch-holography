@@ -2,6 +2,10 @@ import Mathlib.Data.Real.Basic
 import Mathlib.Logic.Relation
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
+import SourceLaw.ColourSingletGateway.FixedReaders
+import SourceLaw.ColourSingletGateway.PolynomialIntegral
+import SourceLaw.ColourSingletGateway.ReaderIntegral
+import SourceLaw.ColourSingletGateway.SourceContraction
 
 /-!
 # Currents at colour-singlet gateways
@@ -10,6 +14,11 @@ The cell projector and the gateway incidences are evaluated by the single-load
 experiment. These lemmas give the algebraic steps from its gateway Gram matrices
 to vanishing probability current. Spatial real and imaginary amplitudes obey
 the same real Gram equations.
+
+The imported modules bound the source and the readers on 240 ports and
+give integral identities for continuous and polynomial readers. Applying
+the bounds to a run requires identifying its projector, selected columns
+and measured source with those in the proofs.
 -/
 
 namespace SourceLaw.ColourSingletGateway

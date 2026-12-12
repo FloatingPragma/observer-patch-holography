@@ -1,0 +1,133 @@
+# What the observer's scale reads with the electric field attached
+
+**The lowest charge reading changes with the scale.** On [two Level 202 camera replicas](EDGE_CAMERA.md), observers 1569296118 and 1597173462 use the recorded negative singles and a prepared electric guide. The [45-site device](CHARGED_EDGE.md) gives a positive first line at 3.92685 × 10⁻²³ radians per comparison. The [joint counter](EDGE_PAIR.md) reads 1.905 to 2.082 times the single reading. Changing one length by four sites moves that ratio to about 1 or 82. The sharp counts are simulations. None of the sixteen tested lengths gives the electron benchmark under the [stated clock conversion](FRAME_REFERENCE.md).
+
+**Which choices matter?** The [other 44 lines](EDGE_GAIN.md) predict the first frequency if the held electric terms transfer to the open guide. A [separate field step](EDGE_SPLIT.md) removes the tiny scale. A [different storage arm](FRAME_REFERENCE.md) changes the nine-site reading, and [sequential releases](FRAME_SPLIT.md) test confinement under different timing. [Replaying the aperture](FRAME_CAMERA.md) distinguishes the recorded field from the prepared field. The [barrier test](CLOCK_BARRIER.md) measures a splitting with the same charge on both sides.
+
+**One localized negative activation costs 0.24999877 to 0.25000132 above storage.** On Level 4 replicas, [observers 10 and 154](FRAME_SCALE.md) measure two together at 0.49999838 to 0.50000179. An [independent loading experiment](FRAME_SHARP.md) starts at one address without preparing the stationary wave. The [open detector](FRAME_ESCAPE.md) admits exactly one persistent line per arm at unit gain. All five lower lines reach the exit. These results use a neutral clock and a supplied charged store.
+
+**At three strict services the [pair scale](PAIR_SCALE.md) measures the joint excess against the apparatus before birth.** The receivers obtain 3.06199146, 3.12746217 and 3.16916640 in neutral exchange units with zero free photons. After accounting for the field between the junctions, all three give 1.50. The [local field meter](PAIR_RADIATION.md) also works while the emitted light is present. It needs two earlier readings on each seam used to separate the pair.
+
+**Three moving readings predict the frequency of a stationary charge relative to its band centre.** On a 66-site arm, the predicted interval at unit gain is 0.041428 to 0.041908. A separate nine-site clock reads 0.04166644 to 0.04166684. The [full comparison](BAND_EDGE.md) accounts for every line, including the two end modes. [Preparing the measured cuts from zero field](NATIVE_ARM.md) preserves the frequency differences. [Signed displacement](CURRENT.md) independently measures the inertia. [Two charges and a filled arm](FILLING.md) test whether the same spectrum describes the medium.
+
+**At Level 4, observer 726 can hold one negative charge on two leaves by interference while the exit remains open.** Measured against that charge parked at the junction, the released line is 0.75 in neutral exchange units. Two and three simultaneous releases at distinct junctions give exactly 1.50 and 2.25. The raw electric energy with the supports included fails this test. The complete graph and a strict birth are in the archive. The phase experiments use replicas.
+
+**OW-02 and SM-e are open. HOLD for submission.** The parked reference contains the charged stock. The pair comparison uses a vacant domain next to a filled domain. Their opposite load changes cancel any common single-stock contribution. The frequency decoder uses no laboratory mass. The [comparison with the electron benchmark](FRAME_REFERENCE.md#a-physical-clock-test) assumes one Planck time per comparison. The benchmark was known during the study.
+
+## Which records distinguish the possibilities?
+
+**Turning the charged line.** An [orientation test on thirty positions](FRAME_TURNS.md) retains charge and measures the slow spin-half angle ratio 2.618. The positions are supplied as a direction reference. [Thirty stationary lines](FRAME_ARMS.md) preserve this response at a common energy. [Thirty pairs on the open path](FRAME_DIMERS.md) lose at least 1.49% of it in one comparison when the contacts between pairs reopen.
+
+**Inserting a second charge.** On the same [stationary lines with a neutral register](FRAME_EXCHANGE.md), two receivers see an exclusion zero and an exchange minus. Changing only the [neutral word preparation](FRAME_NEUTRAL.md) switches both tests while leaving the energy unchanged.
+
+**Pushing the selected charge.** With the exit closed, an [electric increment](FRAME_INERTIA.md) gives zero mean work on the original standing wave. Its signed work distribution independently detects 1/24. The moving preparation gives a small-gradient inertia of 5/96 in clock and pitch units. The outgoing energy spread exceeds the mean increment by more than a factor of fifty at the three weak settings.
+
+**A direct recoil test.** On the vacancy guide, [an electric push and its double](RECOIL_CLOCK.md) compare energy gains of both members of the same strict pair. All three settings recover 1/24 using the neutral energy as a momentum reference. The reference fails a separate test of whether two pushes add.
+
+**Can either clock supply a rest energy?** A [moving phase comparison](MOVING_CLOCK.md) uses the current crossing 5017–5019 and two propagation modes. Three settings give incompatible rest frequencies on the tested relativistic interpretation. On a [balanced pair of arms](LOAD_BALANCE.md), adding one stock and removing four give the same weak and electric changes. Matching the average load still leaves a fifth-turn ambiguity in the phase of either arm on its own.
+
+**Tests on the same charged line.** An [electric force](FORCE.md) recovers the band parameter from nine position counts after 21 comparisons. [Two identical copies](LINE_IDENTITY.md) give the positive exchange sign. The [first field pulse](OPTICAL_RETURN.md) costs exactly 1/24 of quadratic field energy, including for a different load of equal charge. The [full oscillator test](LIT_GUIDE.md) rejects the original common band centre after one field link reopens.
+
+**Which zero and which speed?** The [empty chamber](EMPTY_ARM.md) gives transfer work of +1/4, zero and −1/4 when the supplier moves. The stationary energy relative to the band centre remains 1/24. None of the 320 [single switches on an interacting reference](INTERACTING.md) gives that energy. A [neutral comparison](NEUTRAL_CLOCK.md) on the same path recovers the band result. Reopening one light path changes the calibrated electric work.
+
+**Charge, turning and exchange.** On [three spokes](ORBITAL.md), two stationary orientations of a single charge keep their energy under controlled turns. The measured gap shifts from 5/12 to 1/4 with the supplier. [Two copies on another junction](SIGNED_FORK.md) exchange with a minus sign when the mobile neutral background is odd. Changing only that background reverses the sign. On a [sixteen-site arm](TRAVEL.md) the far-end recovery score stays below the near-end score at every delay.
+
+**Two independent switches on one reference.** At [twelve mobile sites](MEDIUM.md), adding or removing a lower costs 0.25253719. The outside link alone costs 0.25. Throwing both switches costs 0.50660209. The interaction changes sign with the length. When the central contact between [two prepared arms](MEDIUM_SOURCE.md) reopens, the lowest excitation is invisible to the central charge reader.
+
+**A stationary charge.** The [two-leaf comparison](FORK.md) proves the holding, treats lower modes and compares three simultaneous clocks with the direct contact readings. A [charged-to-neutral probe](FORK_PROBE.md) transfers and recovers the charge on the same mode. The [mobile comparison](MOBILE.md) releases the other stocks too.
+
+**Equal and unequal thresholds.** With [two balanced contacts](BALANCED_ARM.md) each sign costs 0.14038820 against a common weak stock. Their sum gives the joint reading. At Level 202 a different two-contact transfer costs 0.55127013. A simulated detector recovers 0.55099 to 0.55160 from binary returns and a bound on the other lines. Moving a separately measured supplier by one edge changes the negative excess from 0.410742 to 0.572501. Halving the joint reading fails there.
+
+**Charging energy.** Start with the [strict write and local energy](CONJUGATE.md). The two output alternatives carry the same collar. A remote field meter distinguishes their radiation. The [stationary counter](TRANSFER.md) separates the charge line from the highest peak, which gives the wrong energy at half gain. The [independent switches](RESERVOIR.md) put the balancing charge on a third contact. The [screening test](SCREENING.md) moves the balancing colours outside successive cuts and checks the motion of the neutral four-stock preparation.
+
+**Motion with the field attached.** The [return at 10](ECHO.md) uses two withheld sets of mode readings to check the clock. The [two-seat test](DIMER.md) distinguishes two continuous generators with identical isolated field steps. The [complete Level 1 release](RELEASE.md) includes all 76 mobile positions and 26 radiative modes. Its [conserved momentum test](MOMENTUM.md) limits what a bank current can measure. On a [six-receiver path](PATH_CLOCK.md), a third reading distinguishes a retained field from a reset after the first two readings agree. [Closing that circuit](CIRCUIT.md) gives inverse response 1.19711. The three timed biases exclude a single mass shell with momentum proportional to bias.
+
+**Identification.** The [equal-charge order test](IDENTITY.md) checks both a bare lower and a nondegenerate dressed ground line. A [six-stock enclosure](SIX_CHARGE.md) selects the colour singlet and compares charged and neutral weak words. A [remote field reader](SIX_FIELD.md) distinguishes two histories even when all labels and net electric writes agree. The [four-stock release](ARRIVAL.md) compares the arrivals of symmetric and antisymmetric colours. A [moving packet](BAND.md) and a [translated charge with compensators](CLOUD.md) test two momentum calibrations at finite kicks. The translating assembly carries zero total charge.
+
+The journal identifies the contacts and the sharp source. A replica supplies the stocks, the additional coherent operations and the neutral exchange clock. The Collider supplies the sharp writes and free field step. The field-active Hamiltonians below are calculations with that apparatus. The ordinary repair kernel does not execute the simultaneous Hamiltonian or the coherent counters. The deposited samples test the readers. The archive has no independently acquired joint temperature, recoil or rest-phase record for these releases.
+
+## What would identify a mass?
+
+On the [observer record criterion](../../../../../../Lean/ObserverPatchHolography/EinsteinBranch/RecordMass.lean), an assignment must agree for every presentation with the same readings. For the two contacts all four sites remain weak singles on both arms of the phase test. Any scalar mass term on the weak doublet cancels site by site. The same cancellation holds for every gain and delay. The transfer reading is therefore insensitive to the additive single-stock energy whose value a weighing above vacancy would require. The [native offset theorem](../native_mass_identifiability/README.md) applies to the loading experiment as well.
+
+A comparison that can supply this missing information is joint work and mechanical recoil on a freely reidentified negative excitation. On a calibrated common mass shell, nonzero kinetic gain $K$ and momentum $p$ give $E_0=((pc)^2-K^2)/(2K)$. A second momentum tests the same inferred $E_0$. The bank current fails the momentum test on this preparation. The translating four-stock test keeps its compensators. A charged lepton name also requires independent spin and family readings on the weighed excitation. [Particle identification](../../../particles/standard_model/charged_lepton_comparison/composite_doublets/README.md)
+
+## Can one rate explain the whole clock record?
+
+For a sequence of doubled delays, the phase at the next delay must be twice the previous phase, up to whole turns. Two adjacent comparisons can each pass while requiring incompatible values of the first phase. The [clock check](phase_consistency.py) keeps the interval of phase errors allowed by all readings so far. If the next unwrapped angle exceeds twice the preceding angle by $r$, the new error is $2e-r$ for each surviving error $e$. Intersect this range with the new measurement allowance. An empty intersection rejects the record.
+
+The [ring test](test_circuit.py) and [gain test](test_edge_gain.py) introduce drift that passes every adjacent comparison. Both decoders reject those records. For a consistent sequence, the reported uncertainty keeps the full allowance of the final reading.
+
+## Reproduction
+
+Run from the OPH root with the [model dependencies](../../../../../requirements.txt) and Node 22. Set `COLLIDER` to [the Collider checkout](https://github.com/muellerberndt/large-defect-collider/tree/9d8143583b5748c2acca5dfbf967dfc91ce5c706) and `ARCHIVE` to the [electric release observations directory](../../../RUNS.md). Only the Level 1 and Level 4 manifests are required outside the two repositories. The replay verifies all three Collider modules, the WASM kernel and its reader.
+
+```sh
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+pkg=model.candidate_laws.reciprocal_seam.openwave.row_02.dressed_charge
+python -B -W error -m "$pkg.fork" --archive "$ARCHIVE" --collider "$COLLIDER"
+python -B -W error -m "$pkg.pair_scale" --collider "$COLLIDER"
+python -B -W error -m "$pkg.fork_probe"
+python -B -W error -m "$pkg.mobile"
+python -B -W error -m "$pkg.balanced_arm"
+python -B -W error -m "$pkg.medium"
+python -B -W error -m "$pkg.medium_bounds"
+python -B -W error -m "$pkg.medium_open"
+python -B -W error -m "$pkg.medium_source"
+python -B -W error -m "$pkg.terminals"
+python -B -W error -m "$pkg.orbital"
+python -B -W error -m "$pkg.signed_fork"
+python -B -W error -m "$pkg.charge_travel"
+python -B -W error -m "$pkg.alternating_source"
+python -B -W error -m "$pkg.band_edge"
+python -B -W error -m "$pkg.band_current"
+python -B -W error -m "$pkg.band_filling"
+python -B -W error -m "$pkg.native_arm"
+python -B -W error -m "$pkg.neutral_clock"
+python -B -W error -m "$pkg.empty_arm"
+python -B -W error -m "$pkg.interacting_arm"
+python -B -W error -m "$pkg.force"
+python -B -W error -m "$pkg.line_identity"
+python -B -W error -m "$pkg.optical_return"
+python -B -W error -m "$pkg.lit_guide"
+python -B -W error -m "$pkg.load_balance"
+python -B -W error -m "$pkg.moving_clock"
+python -B -W error -m "$pkg.recoil_clock"
+python -B -W error -m "$pkg.frame_turns"
+python -B -W error -m "$pkg.frame_dimers"
+python -B -W error -m "$pkg.frame_arms"
+python -B -W error -m "$pkg.frame_neutral"
+python -B -W error -m "$pkg.frame_exchange"
+python -B -W error -m "$pkg.frame_inertia"
+python -B -W error -m "$pkg.frame_escape"
+python -B -W error -m "$pkg.frame_sharp"
+python -B -W error -m "$pkg.frame_scale"
+python -B -W error -m "$pkg.frame_split"
+python -B -W error -m "$pkg.frame_reference"
+python -B -W error -m "$pkg.frame_camera" "$COLLIDER/docs/LSS/data/player-electric"
+python -B -W error -m "$pkg.clock_barrier"
+python -B -W error -m "$pkg.charged_edge"
+python -B -W error -m "$pkg.edge_clock"
+python -B -W error -m "$pkg.edge_split"
+python -B -W error -m "$pkg.edge_camera" "$COLLIDER/docs/LSS/data/player-electric"
+python -B -W error -m "$pkg.edge_pair" "$COLLIDER/docs/LSS/data/player-electric"
+python -B -W error -m "$pkg.edge_gain"
+python -B -W error -m "$pkg.weigh" --archive "$ARCHIVE" --collider "$COLLIDER" --verify
+python -B -W error -m "$pkg.echo" --verify
+python -B -W error -m "$pkg.path_clock" --verify
+python -B -W error -m "$pkg.conjugate" --verify
+python -B -W error -m "$pkg.reservoir" --verify
+python -B -W error -m "$pkg.identity"
+python -B -W error -m "$pkg.pair"
+python -B -W error -m "$pkg.counter"
+python -B -W error -m "$pkg.band"
+python -B -W error -m "$pkg.cloud"
+python -B -W error -m "$pkg.screening"
+python -B -W error -m "$pkg.arrival"
+python -B -W error -m "$pkg.six_charge"
+python -B -W error -m "$pkg.six_charge_field"
+python -B -W error -m "$pkg.circuit"
+python -B -m pytest -q -W error model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge
+(cd Lean && lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/ChargedBand.lean)
+(cd Lean && lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/LoadBalance.lean)
+```

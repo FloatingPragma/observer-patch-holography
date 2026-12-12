@@ -1,0 +1,212 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level4",
+  "manifest_sha256": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6",
+  "revision": "dd5ee41355634869899bac67bb2fef242e67c3cf",
+  "wasm_sha256": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916",
+  "reader_sha256": {
+    "sphere-field.js": "f03c0a550c047cdd0fa3a1f424bd6e8b16a0f52a26886147bb3692eb9a023f6e",
+    "electric-field.js": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6"
+  },
+  "archived_rows_sha256": "e24e5adfbcc5351198d181c9ca0bbbf5c3fe7ebbc8b3f3b91059a0b9b8f6eca1",
+  "seed": "2026120113",
+  "chart_owners": 5113,
+  "source": 3361,
+  "receiver": 3363,
+  "partner": 3372,
+  "active_face": 1177,
+  "pulse_rim": [
+    3360,
+    3363,
+    3361,
+    3602,
+    3603,
+    3600
+  ],
+  "prepared_nonzero_flux_thirds": [
+    [
+      3372,
+      3361,
+      -3
+    ],
+    [
+      3361,
+      3602,
+      -3
+    ],
+    [
+      3602,
+      3603,
+      -2
+    ],
+    [
+      3603,
+      3600,
+      -1
+    ]
+  ],
+  "panels": [
+    {
+      "pulse": -3,
+      "operation": "repair",
+      "incoming_thirds": "1/3",
+      "delivered_stocks": [
+        5,
+        0
+      ],
+      "outgoing_thirds": [
+        "1/3",
+        "-1/3"
+      ],
+      "link_work_forward_and_inverse": [
+        "0",
+        "0"
+      ],
+      "third_owner_one_field_step_later_thirds": "5/27"
+    },
+    {
+      "pulse": -3,
+      "operation": "withhold",
+      "incoming_thirds": "1/3",
+      "delivered_stocks": [
+        5,
+        0
+      ],
+      "outgoing_thirds": [
+        "1/3",
+        "-1/3"
+      ],
+      "link_work_forward_and_inverse": [
+        "0",
+        "0"
+      ],
+      "third_owner_one_field_step_later_thirds": "5/27"
+    },
+    {
+      "pulse": -3,
+      "operation": "exchange",
+      "incoming_thirds": "1/3",
+      "delivered_stocks": [
+        0,
+        5
+      ],
+      "outgoing_thirds": [
+        "10/3",
+        "-10/3"
+      ],
+      "link_work_forward_and_inverse": [
+        "11/36",
+        "-11/36"
+      ],
+      "third_owner_one_field_step_later_thirds": "14/27"
+    },
+    {
+      "pulse": 0,
+      "operation": "repair",
+      "incoming_thirds": "-2/3",
+      "delivered_stocks": [
+        5,
+        0
+      ],
+      "outgoing_thirds": [
+        "-2/3",
+        "2/3"
+      ],
+      "link_work_forward_and_inverse": [
+        "0",
+        "0"
+      ],
+      "third_owner_one_field_step_later_thirds": "38/27"
+    },
+    {
+      "pulse": 0,
+      "operation": "withhold",
+      "incoming_thirds": "-2/3",
+      "delivered_stocks": [
+        5,
+        0
+      ],
+      "outgoing_thirds": [
+        "-2/3",
+        "2/3"
+      ],
+      "link_work_forward_and_inverse": [
+        "0",
+        "0"
+      ],
+      "third_owner_one_field_step_later_thirds": "38/27"
+    },
+    {
+      "pulse": 0,
+      "operation": "exchange",
+      "incoming_thirds": "-2/3",
+      "delivered_stocks": [
+        0,
+        5
+      ],
+      "outgoing_thirds": [
+        "7/3",
+        "-7/3"
+      ],
+      "link_work_forward_and_inverse": [
+        "5/36",
+        "-5/36"
+      ],
+      "third_owner_one_field_step_later_thirds": "47/27"
+    },
+    {
+      "pulse": 3,
+      "operation": "repair",
+      "incoming_thirds": "-5/3",
+      "delivered_stocks": [
+        5,
+        0
+      ],
+      "outgoing_thirds": [
+        "-5/3",
+        "5/3"
+      ],
+      "link_work_forward_and_inverse": [
+        "0",
+        "0"
+      ],
+      "third_owner_one_field_step_later_thirds": "71/27"
+    },
+    {
+      "pulse": 3,
+      "operation": "withhold",
+      "incoming_thirds": "-5/3",
+      "delivered_stocks": [
+        5,
+        0
+      ],
+      "outgoing_thirds": [
+        "-5/3",
+        "5/3"
+      ],
+      "link_work_forward_and_inverse": [
+        "0",
+        "0"
+      ],
+      "third_owner_one_field_step_later_thirds": "71/27"
+    },
+    {
+      "pulse": 3,
+      "operation": "exchange",
+      "incoming_thirds": "-5/3",
+      "delivered_stocks": [
+        0,
+        5
+      ],
+      "outgoing_thirds": [
+        "4/3",
+        "-4/3"
+      ],
+      "link_work_forward_and_inverse": [
+        "-1/36",
+        "1/36"
+      ],
+      "third_owner_one_field_step_later_thirds": "80/27"
+    }
+  ]
+}

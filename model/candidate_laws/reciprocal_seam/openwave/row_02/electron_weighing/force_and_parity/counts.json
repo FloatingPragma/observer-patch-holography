@@ -1,0 +1,389 @@
+{
+  "wasm_sha256": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916",
+  "field_reader_sha256": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+  "owners": [
+    10,
+    13
+  ],
+  "face": 8,
+  "shots_per_detector": 524288,
+  "hands": {
+    "neutral": [
+      {
+        "bookings": 1,
+        "cosine": 524286,
+        "sine": 263318
+      },
+      {
+        "bookings": 2,
+        "cosine": 524283,
+        "sine": 264403
+      },
+      {
+        "bookings": 4,
+        "cosine": 524255,
+        "sine": 266733
+      },
+      {
+        "bookings": 8,
+        "cosine": 524152,
+        "sine": 270741
+      },
+      {
+        "bookings": 16,
+        "cosine": 523773,
+        "sine": 277990
+      },
+      {
+        "bookings": 32,
+        "cosine": 522262,
+        "sine": 295038
+      },
+      {
+        "bookings": 64,
+        "cosine": 516074,
+        "sine": 327428
+      },
+      {
+        "bookings": 128,
+        "cosine": 492163,
+        "sine": 387582
+      },
+      {
+        "bookings": 256,
+        "cosine": 404003,
+        "sine": 482825
+      }
+    ],
+    "field": [
+      {
+        "bookings": 1,
+        "cosine": 524288,
+        "sine": 261947
+      },
+      {
+        "bookings": 2,
+        "cosine": 524287,
+        "sine": 263332
+      },
+      {
+        "bookings": 4,
+        "cosine": 524279,
+        "sine": 264027
+      },
+      {
+        "bookings": 8,
+        "cosine": 524256,
+        "sine": 266199
+      },
+      {
+        "bookings": 16,
+        "cosine": 524170,
+        "sine": 270576
+      },
+      {
+        "bookings": 32,
+        "cosine": 523764,
+        "sine": 278182
+      },
+      {
+        "bookings": 64,
+        "cosine": 522264,
+        "sine": 294839
+      },
+      {
+        "bookings": 128,
+        "cosine": 516071,
+        "sine": 326661
+      },
+      {
+        "bookings": 256,
+        "cosine": 492579,
+        "sine": 388469
+      }
+    ],
+    "strong_field": [
+      {
+        "bookings": 1,
+        "cosine": 524287,
+        "sine": 263710
+      },
+      {
+        "bookings": 2,
+        "cosine": 524272,
+        "sine": 264220
+      },
+      {
+        "bookings": 4,
+        "cosine": 524213,
+        "sine": 268325
+      },
+      {
+        "bookings": 8,
+        "cosine": 524005,
+        "sine": 273865
+      },
+      {
+        "bookings": 16,
+        "cosine": 523132,
+        "sine": 286838
+      },
+      {
+        "bookings": 32,
+        "cosine": 519723,
+        "sine": 310842
+      },
+      {
+        "bookings": 64,
+        "cosine": 506099,
+        "sine": 358415
+      },
+      {
+        "bookings": 128,
+        "cosine": 454429,
+        "sine": 440742
+      },
+      {
+        "bookings": 256,
+        "cosine": 280373,
+        "sine": 523658
+      }
+    ]
+  },
+  "panels": [
+    {
+      "name": "ordinary",
+      "bookings": 384,
+      "readings": [
+        {
+          "flux": [
+            0,
+            3
+          ],
+          "arrivals": 146129,
+          "odd": 58091
+        },
+        {
+          "flux": [
+            -3,
+            0
+          ],
+          "arrivals": 378267,
+          "odd": 58154
+        }
+      ]
+    },
+    {
+      "name": "ordinary",
+      "bookings": 640,
+      "readings": [
+        {
+          "flux": [
+            0,
+            3
+          ],
+          "arrivals": 58507,
+          "odd": 101068
+        },
+        {
+          "flux": [
+            -3,
+            0
+          ],
+          "arrivals": 465616,
+          "odd": 101809
+        }
+      ]
+    },
+    {
+      "name": "larger_force",
+      "bookings": 384,
+      "readings": [
+        {
+          "flux": [
+            3,
+            6
+          ],
+          "arrivals": 31719,
+          "odd": 344909
+        },
+        {
+          "flux": [
+            -6,
+            -3
+          ],
+          "arrivals": 492603,
+          "odd": 346091
+        }
+      ]
+    },
+    {
+      "name": "larger_force",
+      "bookings": 640,
+      "readings": [
+        {
+          "flux": [
+            3,
+            6
+          ],
+          "arrivals": 116349,
+          "odd": 217973
+        },
+        {
+          "flux": [
+            -6,
+            -3
+          ],
+          "arrivals": 407997,
+          "odd": 218744
+        }
+      ]
+    },
+    {
+      "name": "half_exchange",
+      "bookings": 384,
+      "readings": [
+        {
+          "flux": [
+            0,
+            3
+          ],
+          "arrivals": 195315,
+          "odd": 67465
+        },
+        {
+          "flux": [
+            -3,
+            0
+          ],
+          "arrivals": 329521,
+          "odd": 67211
+        }
+      ]
+    },
+    {
+      "name": "half_exchange",
+      "bookings": 640,
+      "readings": [
+        {
+          "flux": [
+            0,
+            3
+          ],
+          "arrivals": 105573,
+          "odd": 156605
+        },
+        {
+          "flux": [
+            -3,
+            0
+          ],
+          "arrivals": 418507,
+          "odd": 156618
+        }
+      ]
+    },
+    {
+      "name": "upper",
+      "bookings": 384,
+      "readings": [
+        {
+          "flux": [
+            0,
+            3
+          ],
+          "arrivals": 378109,
+          "odd": 466398
+        },
+        {
+          "flux": [
+            -3,
+            0
+          ],
+          "arrivals": 146424,
+          "odd": 467059
+        }
+      ]
+    },
+    {
+      "name": "upper",
+      "bookings": 640,
+      "readings": [
+        {
+          "flux": [
+            0,
+            3
+          ],
+          "arrivals": 465829,
+          "odd": 422266
+        },
+        {
+          "flux": [
+            -3,
+            0
+          ],
+          "arrivals": 58626,
+          "odd": 422533
+        }
+      ]
+    },
+    {
+      "name": "scrambled",
+      "bookings": 384,
+      "readings": [
+        {
+          "flux": [
+            0,
+            3
+          ],
+          "arrivals": 262319,
+          "odd": 262327
+        },
+        {
+          "flux": [
+            -3,
+            0
+          ],
+          "arrivals": 261741,
+          "odd": 262201
+        }
+      ]
+    },
+    {
+      "name": "scrambled",
+      "bookings": 640,
+      "readings": [
+        {
+          "flux": [
+            0,
+            3
+          ],
+          "arrivals": 261546,
+          "odd": 262292
+        },
+        {
+          "flux": [
+            -3,
+            0
+          ],
+          "arrivals": 262197,
+          "odd": 262315
+        }
+      ]
+    }
+  ],
+  "release": "20261203-electric-seams-v1",
+  "run": "level1",
+  "birth": {
+    "owners": [
+      10,
+      11
+    ],
+    "slot": 1,
+    "outward_thirds": 0,
+    "charged_receiver": 10
+  },
+  "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "journal_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "chart_sha256": "e7618db6212496e389b8352f61e2d0efadc8f529148687348c99cf1047787b7f"
+}

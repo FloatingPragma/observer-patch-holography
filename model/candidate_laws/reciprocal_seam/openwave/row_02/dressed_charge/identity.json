@@ -1,0 +1,134 @@
+{
+  "preparation": {
+    "source": {
+      "birth": {
+        "owners": [
+          10,
+          11
+        ],
+        "slot": 1,
+        "outward_thirds": 0,
+        "charged_receiver": 10
+      },
+      "other": 11,
+      "receiver": 13,
+      "measured_shifts_in_thirds": [
+        3,
+        0
+      ],
+      "release": "20261203-electric-seams-v1",
+      "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+      "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e"
+    },
+    "supplied_holders": [
+      10,
+      11,
+      75,
+      76,
+      77
+    ],
+    "charge_thirds": [
+      -3,
+      0,
+      1,
+      1,
+      1
+    ]
+  },
+  "menu": {
+    "table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+    "certificate_sha256": "5a2c60a59c2ee4142c04240a2e927866aea42b4ca4a4d26ba7269ae73d427fd5",
+    "settings_per_arm": 18840,
+    "preserving_raw": 52,
+    "preserving_corrected": 1560,
+    "raw_chart_slots": [
+      0,
+      1,
+      112,
+      113
+    ],
+    "scalar_trials": [
+      0,
+      27,
+      37,
+      48,
+      58,
+      75,
+      85,
+      96,
+      106,
+      123,
+      133,
+      144,
+      154
+    ],
+    "minimum_nonzero_leak_approx": [
+      0.000321276859,
+      0.003589838486
+    ]
+  },
+  "computed_order_probabilities": {
+    "fixed_charge": {
+      "plus_neutral": 0.0,
+      "plus_charged": 1.0,
+      "minus_neutral": 0.0,
+      "minus_charged": 0.0,
+      "leak_a": 0.0,
+      "leak_b": 0.0
+    },
+    "both_flip": {
+      "plus_neutral": 0.0,
+      "plus_charged": 0.0,
+      "minus_neutral": 0.0,
+      "minus_charged": 1.0,
+      "leak_a": 1.0,
+      "leak_b": 1.0
+    },
+    "one_flip": {
+      "plus_neutral": 0.0,
+      "plus_charged": 0.0,
+      "minus_neutral": 1.0,
+      "minus_charged": 0.0,
+      "leak_a": 1.0,
+      "leak_b": 0.0
+    },
+    "ports_1_4": {
+      "plus_neutral": 0.180901699437,
+      "plus_charged": 0.815508462076,
+      "minus_neutral": 0.0,
+      "minus_charged": 0.003589838486,
+      "leak_a": 0.066987298108,
+      "leak_b": 0.066987298108
+    },
+    "sixfold_response": {
+      "plus_neutral": 0.0,
+      "plus_charged": 0.2,
+      "minus_neutral": 0.0,
+      "minus_charged": 0.8,
+      "leak_a": 1.0,
+      "leak_b": 1.0
+    },
+    "planted_second_charged_level": {
+      "plus_neutral": 0.0,
+      "plus_charged": 0.0,
+      "minus_neutral": 0.0,
+      "minus_charged": 1.0,
+      "leak_a": 0.0,
+      "leak_b": 0.0
+    }
+  },
+  "two_site_ground_loop": {
+    "positive_rates": {
+      "contrast": 0.621859216769,
+      "plus": 0.657606829755,
+      "minus": 0.035747612986,
+      "rejected": 0.30664555726
+    },
+    "reversed_hops_on_second_half": {
+      "contrast": -0.530790042945,
+      "plus": 0.05503949595,
+      "minus": 0.585829538895,
+      "rejected": 0.359130965155
+    }
+  }
+}
