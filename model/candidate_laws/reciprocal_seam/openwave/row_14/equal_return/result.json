@@ -1,0 +1,199 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "level1_manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "source13_sha256": "1c67c57f39b674a50b31d582c60963d7085cdfa6ceb5604110f71f4a735fc6a8",
+  "source14_index": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "exterior": {
+    "pairs": 11,
+    "different_drops": [
+      [
+        -4,
+        3,
+        4
+      ],
+      [
+        -4,
+        4,
+        3
+      ],
+      [
+        -3,
+        3,
+        3
+      ],
+      [
+        0,
+        -1,
+        4
+      ],
+      [
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        4,
+        -1
+      ]
+    ]
+  },
+  "bank": {
+    "max_three_contrast": "-209569141685472910/13746576182081212281",
+    "pair_queries": 2049300
+  },
+  "ports": [
+    17,
+    65
+  ],
+  "pilot_shift_x1e9": 121306043,
+  "records_x1e9": [
+    {
+      "preparation": "13",
+      "neutral": 580543194,
+      "positive_with_return": [
+        1249588963,
+        1341376959
+      ],
+      "positive_minimum": [
+        1052636291,
+        1187451427
+      ],
+      "single_card_gaps": [
+        [
+          -374670286,
+          -963421251
+        ],
+        [
+          -420134575,
+          -1101532954
+        ]
+      ],
+      "mean_gaps": [
+        -669045769,
+        -760833764
+      ],
+      "positive_port_shift": 91787996,
+      "assigned_neutral_minus_positive": [
+        -569045769,
+        230954231
+      ]
+    },
+    {
+      "preparation": "14 duty 2/2",
+      "neutral": 611420175,
+      "positive_with_return": [
+        1302917676,
+        1283987294
+      ],
+      "positive_minimum": [
+        1025410507,
+        1112883531
+      ],
+      "single_card_gaps": [
+        [
+          -363280052,
+          -1019714949
+        ],
+        [
+          -298025964,
+          -1047108274
+        ]
+      ],
+      "mean_gaps": [
+        -691497501,
+        -672567119
+      ],
+      "positive_port_shift": -18930382,
+      "assigned_neutral_minus_positive": [
+        -591497501,
+        208502499
+      ]
+    },
+    {
+      "preparation": "14 duty 1/2",
+      "neutral": 615187818,
+      "positive_with_return": [
+        1296879231,
+        1291824162
+      ],
+      "positive_minimum": [
+        1025410507,
+        1112883531
+      ],
+      "single_card_gaps": [
+        [
+          -365418485,
+          -997964342
+        ],
+        [
+          -314039709,
+          -1039232978
+        ]
+      ],
+      "mean_gaps": [
+        -681691413,
+        -676636343
+      ],
+      "positive_port_shift": -5055070,
+      "assigned_neutral_minus_positive": [
+        -581691413,
+        218308587
+      ]
+    }
+  ],
+  "placements": {
+    "ports": [
+      0,
+      17,
+      65
+    ],
+    "paths": 5009,
+    "profile_preserving": 1549,
+    "largest_at_0": [
+      3,
+      1,
+      25,
+      27,
+      24,
+      2,
+      5,
+      7,
+      4,
+      8
+    ],
+    "surveys": [
+      {
+        "duty_x2": 2,
+        "positive_per_port": [
+          1,
+          0,
+          0
+        ],
+        "max_gap_x1e16": [
+          181573911322944,
+          -374836888870723,
+          -482410370452328
+        ]
+      },
+      {
+        "duty_x2": 1,
+        "positive_per_port": [
+          0,
+          0,
+          0
+        ],
+        "max_gap_x1e16": [
+          -124732854804619,
+          -640346914583744,
+          -749544321742425
+        ]
+      }
+    ]
+  }
+}
