@@ -4,6 +4,7 @@ import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 import SourceLaw.ColourSingletGateway.PolynomialIntegral
 import SourceLaw.ColourSingletGateway.ReaderIntegral
+import SourceLaw.ColourSingletGateway.SourceContraction
 
 /-!
 # Currents at colour-singlet gateways
