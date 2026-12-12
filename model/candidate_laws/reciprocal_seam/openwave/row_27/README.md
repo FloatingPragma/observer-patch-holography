@@ -1,6 +1,12 @@
 # Can a switched source delay or deflect another observer’s signal?
 
-**Partial on Reciprocal Seam · Expected 🚧.** Local clocks predict later arrival and inward bending in sixteen trials in standing radiation. With a marked sender and independent timing the flash can arrive later by paired counts and earlier on the receiving hand. The gravitational interpretation remains open. Separate material timing and scattering from a gravitational delay or clock shift and light bending on one measured geometry.
+**Partial on Reciprocal Seam · Expected 🚧.** Two local detector counts predict a change in arrival and direction at a separate Level 202 receiver. Reversing the detector reverses both readings. A common gravitational clock or delay and bending remain open. Separate material timing and scattering from a gravitational delay or clock shift and light bending on one measured geometry.
+
+The [tagged Level 202 pilot](../row_27/catalogue_link/NOTE.md) changes its first contact at the detector and its centroid shifts by 0.001079 calibrated intervals. On separate patches [a zero-charge neighbour](../row_26/catalogue_source/broadcast/NOTE.md) lets a confined oscillation change the outside squared reading. The different preparations cannot be combined into one gravity result.
+
+### A colour clock and a beam
+
+Local clocks predict later arrival and inward bending in sixteen trials in standing radiation. With a marked sender and independent timing the flash can arrive later by paired counts and earlier on the receiving hand. The gravitational interpretation remains open.
 
 The [plane flash](../row_27/phase_source/stationary/radiation/optical_mass/beam/NOTE.md) gives four ranges and four ordinary filters for the [clock survey](../row_27/phase_source/stationary/radiation/optical_mass/gateway/NOTE.md). At 64 pitches, changing the clock exposure reverses the delay without changing the transmitted signal. [Independent encounters](../row_27/phase_source/stationary/radiation/optical_mass/gateway/active/mixed/INDEPENDENT.md) measure the clock and motion with the same marked sender. The [transfer theorem](../row_27/phase_source/stationary/radiation/optical_mass/gateway/active/mixed/TRANSFER.md) restricts an exact constant ratio between optical response and clock loss for these pulses.
 

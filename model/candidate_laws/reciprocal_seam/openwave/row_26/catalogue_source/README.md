@@ -4,6 +4,8 @@
 
 [Catalogue and pair certificate](../../../particles/observer_census/free_field/README.md) · [Independent spatial and temporal calibrations](../../../particles/observer_census/free_field/rest_term/README.md) · [Inputs, readings and bookings](readings.json) · [Finite identities](PairWeight.lean) · [Gravity chain](../NEWTON_GEM_AUDIT.md)
 
+**Can the energy be communicated?** [A local helper](broadcast/NOTE.md) makes the transmitted work depend on that reading. The exterior observers stay outside every operation. A separate [Level 1 test](weights/NOTE.md) recovers radiation work from the receiving pair alone.
+
 ## Which readings are available?
 
 The archived datum is the signed opening at shot 0. Each owner reads the opposite sign from its peer. The face sums require their collaboration. There is no evidence that observer 0 collected all of them. The comparison starts with matched incoming fields and zero initial magnetic difference. One continuing record of each participating reader counts one free step, with equal local counts matched by [c2, c3 and c6](../../../SPEC.md#declared-construction). All subsequent readings are simulations on that chart. A booking is a separate operation with the field parked.
