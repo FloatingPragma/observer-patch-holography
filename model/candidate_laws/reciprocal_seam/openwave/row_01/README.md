@@ -1,5 +1,7 @@
 # Row 1 · Quantized electric charge
 
+**A Level 202 opening with no weak stock in the preparation.** At 1360241572–1360241575, seven interior placements leave just one available repair and put the intact parent at zero exchange cost. The mean signal one comparison later cannot distinguish any split. The [mean square at a disjoint pair](catalogue_voltage/README.md) can. The deployed writer supplies the result. [Why even arbitrary free waits leave ordinary material comparisons tied](common_shift/ORDINARY.md)
+
 **One distant pair can test all three ordinary openings.** At Level 1, observers 52 and 56 get two signals together at their third field comparison. With independent copies of a fixed fair split the first two moments distinguish halves, quarters and wholes. Using [16 appointments](distant_moments/README.md) also tests correlated and varying currents. This is a simulated follow-up on the archived preparation. The archive contains one draw. [Exact endpoint implication](distant_moments/Moments.lean)
 
 [What the material comparison misses](common_shift/README.md) · [How an isolated move could settle it](short_exits/README.md) · [Why balanced turns leave the split free](substrate_geometry/SUPPLIERS.md)

@@ -1,5 +1,7 @@
 # Which material readings survive a quarter split?
 
+[Allowing arbitrary free field waits](ORDINARY.md) · With a sharp starting divergence the ordinary material and collar comparisons agree across all unequal splits. A bridge control explains why the preparation and route matter.
+
 **All of the grouping signs survive.** In the [two-opening experiment](../../row_13/field_tags/README.md)
 the observers recover (32,33,35), (17,14,15), (70,29,31) and companion
 19 by occupancy and exchanges. Replace zero and whole by quarters while

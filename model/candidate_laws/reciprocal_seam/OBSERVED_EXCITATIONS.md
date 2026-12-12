@@ -1,5 +1,7 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+**Which reading distinguishes whole transfers from halves at Level 202?** At [1360241572–1360241575](openwave/row_01/catalogue_voltage/README.md) seven local layouts permit one opening with no weak singles present beforehand and no field cost to exchanging the intact parent. A comparison later, the mean displacement toward 1360241240 at 1360241243 is −1/6 for any split. The predicted mean square is 1/18 for whole, 5/144 for quarters and 1/36 for halves. This uses simulated follow-ups on the catalogue geometry.
+
 **[Can two contacts at a time verify the joint colour signal?](openwave/row_13/colour_selection/collisions/README.md)** After the three odd reports, ask each of two contacts which colour is missing. The joint signal predicts they always name different colours. Four questions in two calibrated settings suffice at exact precision. Every three-question choice leaves alternatives. All 192 lookalikes from the reference test sometimes name the same colour. Repeating one setting under different names can hide these matches. Ordinary repairs alone preserve every independent colour input. This test checks the supplied preparation.
 
 ## Can one station identify a charge split?
