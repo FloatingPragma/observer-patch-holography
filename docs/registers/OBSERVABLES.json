@@ -8245,7 +8245,7 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "Masses attract with an inverse-square force of strength G, the Newtonian limit of general relativity.",
-   "why": "A neutral source retains a 0.962086 exchange-energy gap for an unknown wait. Three probes respond inward at first contact. The sign later reverses and the long-wait mean vanishes. The charged inverse-square effect depends on charge.",
+   "why": "Two local kicks and two echoes recover the same internal energy. Five exchange records balance its entropy response against the neighbours’ conditional entropy. Weak light can miss a change of 0.00835 exchange units.",
    "premises": [],
    "lean": [
     "Lean/ObserverPatchHolography/EinsteinBranch/NestedVolumes.lean",
@@ -8312,7 +8312,9 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/kinetic_shell/Shell.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/tagged_mass_response/boost_weighing/BoostWeighing.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/operational_coarea/rotating_rim/local_calibration/Calibration.lean",
-    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/resonant/Ring.lean"
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/resonant/Ring.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/resonant/modular/Records.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/resonant/modular/balance/Balance.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -8503,7 +8505,19 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/resonant/motion/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/resonant/motion/certificate.py",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/resonant/motion/readings.json",
-    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/resonant/motion/release.py"
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/resonant/motion/release.py",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/resonant/modular/DESIGN.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/resonant/modular/LIGHT.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/resonant/modular/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/resonant/modular/measure.py",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/resonant/modular/readings.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/resonant/modular/balance/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/resonant/modular/balance/measure.py",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/resonant/modular/balance/readings.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/resonant/modular/aperture/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/resonant/modular/aperture/lift.py",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/resonant/modular/aperture/measure.py",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/resonant/modular/aperture/readings.json"
    ],
    "papers": [
     "paper/executable_observer_construction.tex"
@@ -8516,7 +8530,7 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "Gravity bends light, slows clocks and delays signals, observed as light deflection, gravitational redshift and Shapiro delay.",
-   "why": "A measured neutral source gap predicts a later pulse feature and an inward turn in both directions. Pulse width also grows. Equal work in a colour exchange has zero first-order effect. The direct pulse on a second route is unchanged.",
+   "why": "One optical pattern shifts by about −3.39 parts in ten billion. An equally fast pattern stays fixed. Two material hands also stay fixed during active source exchanges. The pulse turns inward and broadens.",
    "premises": [],
    "lean": [
     "code/matched_einstein_limit/source_implication/full_geometry/station_balls/reciprocal_screen/range_contraction/RangeContraction.lean",
@@ -8739,7 +8753,14 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_27/phase_source/metric/measure.py",
     "model/candidate_laws/reciprocal_seam/openwave/row_27/phase_source/metric/readings.json",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/resonant/README.md",
-    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/resonant/readings.json"
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/resonant/readings.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/phase_source/stationary/clock/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/phase_source/stationary/clock/line.py",
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/phase_source/stationary/clock/readings.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/phase_source/stationary/clock/transfer.py",
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/phase_source/stationary/clock/material/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/phase_source/stationary/clock/material/measure.py",
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/phase_source/stationary/clock/material/readings.json"
    ],
    "papers": [
     "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf",
