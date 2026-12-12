@@ -54,18 +54,18 @@ def generator():
     return h
 
 
-def launch():
+def launch(initial_flux=3):
     """Three sharp services on A with the B blank undisturbed."""
     live.launch(2)  # Check the contacts, return path and signs.
     prob = 1/12
-    e = 3
+    e = initial_flux
     for a, b, x in [(6, 0, 5), (0, 6, 4), (0, 6, 5)]:
         terms = [t for t in live.repair_terms(a, b, e) if t.left == x]
         if len(terms) != 2 or terms[0].flux != terms[1].flux:
             raise ValueError("Check sharp service")
         e = terms[0].flux
         prob *= sum(float(t.amplitude)**2 for t in terms)
-    if e != 0:
+    if e != initial_flux-3:
         raise ValueError("Unbalanced donor")
     v = np.zeros(len(WORDS))
     v[SRC] = f.threshold.z.three_sharp()[:, None]/sqrt(12)
@@ -87,15 +87,12 @@ def witness():
     return int(lower[:, 1]@v[DST].sum(axis=1) % p)
 
 
-@cache
-def flight():
+def evolve(h, v, duration):
     """Chebyshev propagation of the real input, with no intermediate registration."""
-    _, v = launch()
-    h = generator()
-    if abs(h).sum(axis=1).max() > 28:
+    if not 0 <= duration <= TIME or abs(h).sum(axis=1).max() > 28:
         raise ArithmeticError("Recheck spectral interval")
     scaled = h/14-eye(len(v))
-    x = 14*TIME
+    x = 14*duration
     orders = np.arange(1601)
     weights = 2*(-1j)**(orders % 4)*jv(orders, x)
     a, b = v, scaled@v
@@ -107,6 +104,11 @@ def flight():
         else:
             out.real[:] += weights[j].real*b
     return np.exp(-1j*x)*out
+
+
+@cache
+def flight():
+    return evolve(generator(), launch()[1], TIME)
 
 
 @cache

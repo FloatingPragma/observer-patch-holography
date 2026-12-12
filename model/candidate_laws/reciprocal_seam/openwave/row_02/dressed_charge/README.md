@@ -1,5 +1,7 @@
 # What the observer's scale reads with the electric field attached
 
+[Weighing the donor and receiver in one scan](WEAK_SETTLEMENT.md) gives 6.8278 to 6.8474 exchange units for the complete pair after the sender recovers its blank. Every endpoint field has the same squared price as at the start.
+
 [The minimum across all one-chamber inventories](WEAK_MINIMUM.md) follows from 77 permutation classes. At B’s charge and load a calibrated current also distinguishes the two doublet copies at this price.
 
 [An exchange of one negative charge](WEAK_RETURN.md) returns the original double blank to A. B finds the angular line in a blind frequency scan and two neighbours weigh the same frequency window by electric changes.
