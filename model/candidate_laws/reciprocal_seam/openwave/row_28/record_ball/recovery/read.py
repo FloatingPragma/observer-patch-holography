@@ -98,6 +98,17 @@ def continuation(g, target):
     return dict(angles=ball.vector(angles), **interval(g, end, lost))
 
 
+def fixed_fraction(g, weight, axes):
+    """Equal filters leave the first detector frame free. Specify it physically."""
+    angle = 2 * acos(sqrt(weight))
+    mid, first = visit(g, angle, axes)
+    end, last = visit(mid, angle, ball.X)
+    np.testing.assert_allclose(
+        ball.marginal(end), weight * ball.marginal(g), atol=1e-12, rtol=0
+    )
+    return dict(angles=ball.vector([angle, angle]), **interval(g, end, [first, last]))
+
+
 def balance(split):
     g = START
     losses = []
@@ -206,15 +217,15 @@ def record(root=None):
     for name, h in [("2pi/3", 2 * pi / 3), ("pi/3", pi / 3)]:
         pair = visit(START, h)
         kept, lost = pair
-        a, b = map(ball.marginal, pair)
+        b = ball.marginal(lost)
         w = b.trace().real
         records.append(
             dict(
                 angle=name,
                 first=interval(START, kept, [lost]),
                 terminal_half=continuation(lost, b / 2),
-                same_weight=continuation(START, w * UNIT / 2),
-                stationary_half=continuation(kept, a / 2),
+                same_weight=fixed_fraction(START, w, UNIT),
+                stationary_half=fixed_fraction(kept, 1 / 2, UNIT),
                 transverse=continuation(kept, (UNIT + (ball.X + ball.Y) / 3) / 16),
                 omitted=message(pair, signals, False, False),
                 inserted=message(pair, signals, False, True),

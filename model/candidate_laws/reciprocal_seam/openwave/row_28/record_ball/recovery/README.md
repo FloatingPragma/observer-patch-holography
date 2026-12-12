@@ -56,6 +56,16 @@ for the second eigenvalue, interchange colours and choose a second h
 for the first eigenvalue. The phases drop out of the resulting table.
 This realizes B in two visits, including the singular cases. With
 a single occupied ray every nonzero continuation stays on it.
+
+For `same_weight` and `stationary_half` the target is a fixed fraction
+of a full-rank starting table. Both survival factors equal that fraction.
+Every partner frame realizes the same end table, but the two rejected
+words carry frame-dependent signs. At b use the original colour basis
+on the first visit and interchange the colours for the second. This
+supplied choice fixes the individual readings even when the eigenvalues
+coincide. Reversing the initial colour order exchanges the two loss
+reports while preserving their sum and the two-copy odd probability.
+
 The [tests](test_recovery.py) check noncommuting targets, a forbidden
 transverse change and both halves of finite paths.
 
