@@ -12,6 +12,10 @@ The common electric release is `20261203-electric-seams-v1`. Each link gives the
 
 | Measurement | Result | Scope |
 |---|---|---|
+| [Opposite turns](../enclosure/transport/transfer/twins/README.md) | The probability of receiving the neutral stays at 1/16. The two changes for the lower differ by exactly one | Copying the blank flag drops the two target probabilities to 17/32 and 25/32. Equal momentum advances would give zero on the balanced local assignment. |
+| [Opposite pulses](../enclosure/transport/transfer/advance/README.md) | Equal incoming work gives mean field changes of ±1/12 | An independent support preserving pure outputs cannot pay the difference. A separate sign bit evades the test. |
+| [Two contacts](../enclosure/transport/transfer/bonds/README.md) | Two swaps and two calibrations reconstruct an insertion with arbitrary single-bond interactions | One independent price per load is missing even with the lower versus upper calibration. A coupling of the ends breaks the reconstruction. |
+| [Leave the wave behind](../enclosure/transport/transfer/trapped/README.md) | At 1596276374 the same arrival permits trapped work 1/24, 971/5832 or zero | Two waits suffice to preserve the wave on the selected transfer. The modulo test forbids such a move on 24 of 26 patches. |
 | [Added inertia](../enclosure/transport/transfer/inertia/README.md) | Two current responses predict 0.941351 for a third under one inertia conversion. It gives 0.940865 | The discrepancy survives a second exchange rate. Each of the three work terms bends the wrong way. |
 | [At the opening](../enclosure/transport/transfer/birth/README.md) | The neutral partner drops out of a spatial energy balance when the charge arrives | A reversible payment can leave the same return probability. A fresh support changes the control from 1 to ½. |
 | [Addition and removal](../enclosure/transport/transfer/holes/README.md) | Each ring gains 1/24 in electric work. Equalizing contact prices requires 16 per load in one preparation and −½ in another | Parking a neutral spectator away from the hub changes the result. |

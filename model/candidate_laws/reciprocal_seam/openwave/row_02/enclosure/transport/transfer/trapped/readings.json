@@ -1,0 +1,759 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "pairs_sha256": "125d56dee6c3216d0021f3caac308724f509a2ec427c44f0d078a1df7d0c994b",
+  "patches_uncompressed_sha256": "079f45a17cfd0c87268a3910966795e9ed900675f3d52d75651a37bf6ddcd03b",
+  "field_sha256": "f03c0a550c047cdd0fa3a1f424bd6e8b16a0f52a26886147bb3692eb9a023f6e",
+  "sharp_rows": [
+    [
+      1596276448,
+      81675713,
+      1,
+      1
+    ],
+    [
+      1596276368,
+      81675633,
+      1,
+      1
+    ],
+    [
+      1596276370,
+      81675635,
+      1,
+      -3
+    ],
+    [
+      1596276371,
+      81675636,
+      2,
+      -3
+    ],
+    [
+      1596276369,
+      81675634,
+      0,
+      0
+    ],
+    [
+      1596276380,
+      81675645,
+      1,
+      1
+    ],
+    [
+      1596276374,
+      81675639,
+      1,
+      0
+    ]
+  ],
+  "contacts": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      5,
+      6
+    ]
+  ],
+  "exchange_batches": [
+    [
+      3,
+      1,
+      0,
+      2,
+      4
+    ],
+    [
+      2,
+      4,
+      3,
+      5
+    ],
+    [
+      0,
+      3,
+      1,
+      4,
+      3,
+      5
+    ]
+  ],
+  "trials": {
+    "idle": {
+      "launch": [
+        "-7",
+        "-3"
+      ],
+      "kicks": [
+        0,
+        0,
+        0
+      ],
+      "final_thirds": [
+        1,
+        1,
+        -3,
+        -3,
+        0,
+        1,
+        0
+      ],
+      "contact": [
+        "-20/81",
+        "451/1458",
+        "8201/13122"
+      ],
+      "projected": [
+        "-280/81",
+        "3157/729",
+        "57407/6561"
+      ],
+      "line_work": "1/24"
+    },
+    "transfer": {
+      "launch": [
+        "-7",
+        "-3"
+      ],
+      "kicks": [
+        27,
+        -33,
+        27
+      ],
+      "final_thirds": [
+        1,
+        1,
+        -3,
+        0,
+        0,
+        1,
+        -3
+      ],
+      "contact": [
+        "203/162",
+        "1319/729",
+        "13942/6561"
+      ],
+      "projected": [
+        "-280/81",
+        "3157/729",
+        "57407/6561"
+      ],
+      "line_work": "1/24"
+    },
+    "late": {
+      "launch": [
+        "-7",
+        "-3"
+      ],
+      "kicks": [
+        0,
+        0,
+        21
+      ],
+      "final_thirds": [
+        1,
+        1,
+        -3,
+        0,
+        0,
+        1,
+        -3
+      ],
+      "contact": [
+        "223/81",
+        "1562/729",
+        "13547/13122"
+      ],
+      "projected": [
+        "1421/81",
+        "6559/729",
+        "-42952/6561"
+      ],
+      "line_work": "971/5832"
+    },
+    "quiet": {
+      "launch": [
+        "0",
+        "0"
+      ],
+      "kicks": [
+        27,
+        -33,
+        27
+      ],
+      "final_thirds": [
+        1,
+        1,
+        -3,
+        0,
+        0,
+        1,
+        -3
+      ],
+      "contact": [
+        "3/2",
+        "3/2",
+        "3/2"
+      ],
+      "projected": [
+        "0",
+        "0",
+        "0"
+      ],
+      "line_work": "0"
+    }
+  },
+  "register": [
+    {
+      "double": 1365652457,
+      "vacancy": 1365652459,
+      "sharp_lower": 1365652459,
+      "corners": [
+        6,
+        6
+      ],
+      "class_sizes": [
+        1,
+        157,
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      "from_double": [],
+      "from_vacancy": []
+    },
+    {
+      "double": 1429266627,
+      "vacancy": 1429266624,
+      "sharp_lower": 1429266627,
+      "corners": [
+        6,
+        6
+      ],
+      "class_sizes": [
+        1,
+        0,
+        1,
+        2,
+        2,
+        2,
+        116
+      ],
+      "from_double": [],
+      "from_vacancy": []
+    },
+    {
+      "double": 1440574173,
+      "vacancy": 1440574165,
+      "sharp_lower": 1440574165,
+      "corners": [
+        6,
+        6
+      ],
+      "class_sizes": [
+        1,
+        2,
+        2,
+        2,
+        148,
+        1,
+        0
+      ],
+      "from_double": [],
+      "from_vacancy": []
+    },
+    {
+      "double": 1475597620,
+      "vacancy": 1475597588,
+      "sharp_lower": 1475597588,
+      "corners": [
+        6,
+        6
+      ],
+      "class_sizes": [
+        1,
+        2,
+        121,
+        2,
+        2,
+        1,
+        0
+      ],
+      "from_double": [],
+      "from_vacancy": []
+    },
+    {
+      "double": 1497493725,
+      "vacancy": 1497493727,
+      "sharp_lower": 1497493727,
+      "corners": [
+        6,
+        6
+      ],
+      "class_sizes": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      "from_double": [],
+      "from_vacancy": []
+    },
+    {
+      "double": 1510584595,
+      "vacancy": 1510584592,
+      "sharp_lower": 1510584595,
+      "corners": [
+        6,
+        6
+      ],
+      "class_sizes": [
+        1,
+        2,
+        2,
+        114,
+        2,
+        1,
+        0
+      ],
+      "from_double": [],
+      "from_vacancy": []
+    },
+    {
+      "double": 1519029446,
+      "vacancy": 1519029452,
+      "sharp_lower": 1519029452,
+      "corners": [
+        6,
+        6
+      ],
+      "class_sizes": [
+        1,
+        119,
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      "from_double": [],
+      "from_vacancy": []
+    },
+    {
+      "double": 1519445901,
+      "vacancy": 1519445893,
+      "sharp_lower": 1519445901,
+      "corners": [
+        6,
+        6
+      ],
+      "class_sizes": [
+        1,
+        5,
+        2,
+        101,
+        2,
+        1,
+        0
+      ],
+      "from_double": [],
+      "from_vacancy": []
+    },
+    {
+      "double": 1519496099,
+      "vacancy": 1519496097,
+      "sharp_lower": 1519496097,
+      "corners": [
+        6,
+        6
+      ],
+      "class_sizes": [
+        1,
+        0,
+        1,
+        2,
+        2,
+        86,
+        5
+      ],
+      "from_double": [],
+      "from_vacancy": []
+    },
+    {
+      "double": 1545780169,
+      "vacancy": 1545780171,
+      "sharp_lower": 1545780169,
+      "corners": [
+        6,
+        6
+      ],
+      "class_sizes": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      "from_double": [],
+      "from_vacancy": []
+    },
+    {
+      "double": 1550970491,
+      "vacancy": 1550970490,
+      "sharp_lower": 1550970490,
+      "corners": [
+        6,
+        6
+      ],
+      "class_sizes": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      "from_double": [],
+      "from_vacancy": []
+    },
+    {
+      "double": 1552052985,
+      "vacancy": 1552052938,
+      "sharp_lower": 1552052938,
+      "corners": [
+        6,
+        6
+      ],
+      "class_sizes": [
+        1,
+        2,
+        2,
+        81,
+        2,
+        1,
+        0
+      ],
+      "from_double": [],
+      "from_vacancy": []
+    },
+    {
+      "double": 1552810205,
+      "vacancy": 1552810197,
+      "sharp_lower": 1552810197,
+      "corners": [
+        6,
+        6
+      ],
+      "class_sizes": [
+        1,
+        2,
+        2,
+        88,
+        2,
+        1,
+        0
+      ],
+      "from_double": [],
+      "from_vacancy": []
+    },
+    {
+      "double": 1556307895,
+      "vacancy": 1556307892,
+      "sharp_lower": 1556307895,
+      "corners": [
+        6,
+        6
+      ],
+      "class_sizes": [
+        1,
+        0,
+        1,
+        2,
+        148,
+        2,
+        2
+      ],
+      "from_double": [],
+      "from_vacancy": []
+    },
+    {
+      "double": 1558281392,
+      "vacancy": 1558281395,
+      "sharp_lower": 1558281395,
+      "corners": [
+        6,
+        6
+      ],
+      "class_sizes": [
+        1,
+        2,
+        2,
+        102,
+        2,
+        1,
+        0
+      ],
+      "from_double": [],
+      "from_vacancy": []
+    },
+    {
+      "double": 1562455080,
+      "vacancy": 1562455092,
+      "sharp_lower": 1562455080,
+      "corners": [
+        6,
+        6
+      ],
+      "class_sizes": [
+        1,
+        2,
+        2,
+        106,
+        5,
+        1,
+        0
+      ],
+      "from_double": [],
+      "from_vacancy": []
+    },
+    {
+      "double": 1568458516,
+      "vacancy": 1568458696,
+      "sharp_lower": 1568458516,
+      "corners": [
+        6,
+        6
+      ],
+      "class_sizes": [
+        1,
+        2,
+        2,
+        89,
+        2,
+        1,
+        0
+      ],
+      "from_double": [],
+      "from_vacancy": []
+    },
+    {
+      "double": 1572543531,
+      "vacancy": 1572543529,
+      "sharp_lower": 1572543529,
+      "corners": [
+        6,
+        6
+      ],
+      "class_sizes": [
+        1,
+        0,
+        1,
+        2,
+        2,
+        2,
+        84
+      ],
+      "from_double": [],
+      "from_vacancy": []
+    },
+    {
+      "double": 1594944128,
+      "vacancy": 1594944320,
+      "sharp_lower": 1594944128,
+      "corners": [
+        6,
+        6
+      ],
+      "class_sizes": [
+        1,
+        84,
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      "from_double": [],
+      "from_vacancy": []
+    },
+    {
+      "double": 1596276371,
+      "vacancy": 1596276369,
+      "sharp_lower": 1596276371,
+      "corners": [
+        12,
+        6
+      ],
+      "class_sizes": [
+        2,
+        2,
+        1,
+        3,
+        1,
+        152,
+        2
+      ],
+      "from_double": [
+        1596276374
+      ],
+      "from_vacancy": [
+        1596276382,
+        1596276450
+      ]
+    },
+    {
+      "double": 1601020832,
+      "vacancy": 1601020835,
+      "sharp_lower": 1601020835,
+      "corners": [
+        6,
+        6
+      ],
+      "class_sizes": [
+        1,
+        0,
+        1,
+        2,
+        2,
+        2,
+        124
+      ],
+      "from_double": [],
+      "from_vacancy": []
+    },
+    {
+      "double": 1602565203,
+      "vacancy": 1602565202,
+      "sharp_lower": 1602565203,
+      "corners": [
+        6,
+        6
+      ],
+      "class_sizes": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      "from_double": [],
+      "from_vacancy": []
+    },
+    {
+      "double": 1603193554,
+      "vacancy": 1603193566,
+      "sharp_lower": 1603193566,
+      "corners": [
+        6,
+        6
+      ],
+      "class_sizes": [
+        1,
+        113,
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      "from_double": [],
+      "from_vacancy": []
+    },
+    {
+      "double": 1604072109,
+      "vacancy": 1604072106,
+      "sharp_lower": 1604072106,
+      "corners": [
+        12,
+        6
+      ],
+      "class_sizes": [
+        2,
+        2,
+        1,
+        3,
+        1,
+        2,
+        2
+      ],
+      "from_double": [
+        1604072104
+      ],
+      "from_vacancy": [
+        1604072110,
+        1604072117
+      ]
+    },
+    {
+      "double": 1605737172,
+      "vacancy": 1605737128,
+      "sharp_lower": 1605737172,
+      "corners": [
+        6,
+        6
+      ],
+      "class_sizes": [
+        1,
+        2,
+        2,
+        2,
+        114,
+        1,
+        0
+      ],
+      "from_double": [],
+      "from_vacancy": []
+    },
+    {
+      "double": 1608265791,
+      "vacancy": 1608265788,
+      "sharp_lower": 1608265791,
+      "corners": [
+        6,
+        6
+      ],
+      "class_sizes": [
+        1,
+        0,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "from_double": [],
+      "from_vacancy": []
+    }
+  ]
+}
