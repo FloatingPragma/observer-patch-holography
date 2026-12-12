@@ -304,3 +304,7 @@ For a theorem-backed claim, trace each published clause to the conclusion it req
 ### Completion record
 
 **Codex row and exact package verdict: HOLD.** The retrospective construction warrants the scoped evidence recorded above. E2, E4 and the final release checks remain open. No released OpenWave diff, filed PR or new maintainer decision exists for this package. The owner retains the filing step. [Audit](AUDIT.md) · [Replay](README.md)
+
+## Later optical result on a separate candidate
+
+**HOLD.** The 12 December [image test](https://github.com/FloatingPragma/observer-patch-holography/blob/c0a15d7b1e0f872d296787d1c13f349dec2b6fc8/model/candidate_laws/reciprocal_seam/openwave/row_27/pentagon_light/free_images/AUDIT.md) changes only the local Reciprocal Seam assessment to Partial. Reproduce the bounded result with `python3 -B optical_check.py` and verify the included counters against SHA256SUMS. This result shares no source calibration with the dust experiment. The earlier checklist applies to the dust packet. The Reciprocal Seam outgoing diff, complete timing clause, repin and filing remain pending.

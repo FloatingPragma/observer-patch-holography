@@ -1,6 +1,6 @@
 # OW-27 scientific and filing audit
 
-**HOLD. Expected official M10 mark 🚧.** The construction grade is Demonstrated for Interval Echo with published records on the spherical-dust exterior. Reciprocal Seam is Open. This independent check was made on 9 December 2026 (Asia/Bangkok), with the scoped claims in [PR.md](PR.md), the original candidate at `231328679688bf44245ea33c9bbb2c4f2a4cca82` and the retained inputs bound by [the manifest](SHA256SUMS).
+**HOLD. Expected official M10 mark 🚧.** The construction grade is Demonstrated for Interval Echo with published records on the spherical-dust exterior. Reciprocal Seam was Open at the time of this dust audit. This independent check was made on 9 December 2026 (Asia/Bangkok), with the scoped claims in [PR.md](PR.md), the original candidate at `231328679688bf44245ea33c9bbb2c4f2a4cca82` and the retained inputs bound by [the manifest](SHA256SUMS).
 
 The packet auditor integrated the null-orbit equation in inverse radius and angle and recovered the gain from the ordinary release radius. It bypasses the historical ray integrator and its prediction tables. All six bearings and time excesses agree to a maximum absolute difference of 6.45 × 10⁻¹¹ in their stated units. The independent orbit calculation and the authors’ reduction share the raw tickets and physical assumptions. The returned endpoint, the blank mirror and calculation of the observable have their own integrity tests.
 
@@ -15,3 +15,7 @@ Both original producers ran successfully. The first reproduced six rays, clock t
 ### Repository checks
 
 From the RER root, `python -B -m model evaluate --check` returned “evaluation files are current”, `python tools/check_private_links.py` returned 0 files, and `python tools/check_docs_policy.py` returned 0 violations. A joint run of `python -B -m pytest -q model/candidate_laws/interval_echo/openwave/row_26_newton model/candidate_laws/interval_echo/openwave/row_27_metric model/candidate_laws/interval_echo_published_records/spherical_dust` passed all 78 focused acquisition and candidate tests. Neither proposed package changes the producer.
+
+## Reciprocal Seam · 12 December 2026
+
+The [independent image review](https://github.com/FloatingPragma/observer-patch-holography/blob/c0a15d7b1e0f872d296787d1c13f349dec2b6fc8/model/candidate_laws/reciprocal_seam/openwave/row_27/pentagon_light/free_images/AUDIT.md) credits only conical lensing, locally Partial, with expected external mark 🚧. A regular image and a delayed copy retain reflection symmetry. In the two fresh 180-ring banks an angular moment that changes sign on reflection is nonzero. [The independent decoder](optical_check.py) uses seven local records, checks the polygon and reciprocal impulse, and reproduces the signed directions within 3° with four silent ordinary controls. The apparatus calibration and the declared field update remain supplied. The gravitational timing comparison and material source remain open. The submission verdict remains HOLD.

@@ -17,7 +17,7 @@ The owner will open the [Reciprocal Seam repin](PR_Repin_Reciprocal_Seam/PR.md) 
 Every package below is on HOLD. The grades are this repository's assessment of the Reciprocal Seam law and no
 OpenWave marks. The official M10 pin is Interval Echo. The audits of rows 4, 12 and 13 reran their packages and
 state what holds, what is not yet shown and the record that would show it. The [independent audit of 10 December
-2026](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) read every package below except row 13 against the published bar and the
+2026](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) read the then-current packages except row 13 against the published bar and the
 [maintainers' answer](../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#readings-routes-and-theorem-led-rows), and its
 verdicts are the grades and expected marks of this table. Where the text of a package states a higher expected
 mark, the audit decides. Each package's `README.md` gives its bounded headline check and the checksum list that
@@ -37,6 +37,7 @@ verifies its files.
 | 21 | Lorentz covariance | Partial | 🚧 | [PR](21/PR.md) · [contents](21/README.md) | [10 December](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) |
 | 22 | Strong force: confinement | Open | 🚧 | [PR](22/PR.md) · [contents](22/README.md) | [10 December](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) |
 | 23 | Running coupling | Partial for the finite pair form factor | 🚧, ⚠️ at best | [Internal HOLD note](23/PR.md) · [replay](23/README.md) | [Scope and open checks](23/REVIEW.md) · [Scientific audit](../model/candidate_laws/reciprocal_seam/openwave/REVIEW_14_23_28.md#recoil-balanced-returns-and-the-horizon) |
+| 27 | Clocks and light | Partial for conical lensing | 🚧 | [PR](27/PR.md#separate-optical-test-on-reciprocal-seam) · [contents](27/README.md) | [12 December](../model/candidate_laws/reciprocal_seam/openwave/row_27/pentagon_light/free_images/AUDIT.md) |
 | 29 | EM waves | Partial | 🚧 | [PR](29/PR.md) · [contents](29/README.md) | [10 December](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) |
 | 30 | Quantum wave equation | Partial | 🚧 | [PR](30/PR.md) · [contents](30/README.md) | [10 December](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) |
 
@@ -54,7 +55,7 @@ These two numbered packages assess the **spherical-dust construction**. Both are
 
 ## Reciprocal Seam gravity and dark matter
 
-On the current Reciprocal Seam law the two gravity rows remain Open. For OW-26, a weighed source changes a remote material crossing, and an equal-energy control also produces a directional change. For OW-27, the sender and receiver time the same echo, discriminate a wait at the receiver from a hold in transit, and recover the electrical work deposited at the scattering contact. The source-dependent change in gravitational geometry remains open. [OW-26 working evidence](../model/candidate_laws/reciprocal_seam/openwave/row_26/submission_preparation/PR_DRAFT.md) · [OW-27 working evidence](../model/candidate_laws/reciprocal_seam/openwave/row_27/submission_preparation/PR_DRAFT.md) · [Independent grading and Partial precedents](../model/candidate_laws/reciprocal_seam/openwave/gravity_submissions/ELIGIBILITY_2026-12-09.md#what-already-qualifies-as-partial-scientific-evidence)
+On Reciprocal Seam OW-26 is Open. OW-27 is Partial for conical light bending on the fully enrolled chart. The held time gap is geometric. For OW-26, a weighed source changes a remote material crossing, and an equal-energy control also produces a directional change. For OW-27, the sender and receiver time the same echo, discriminate a wait at the receiver from a hold in transit, and recover the electrical work deposited at the scattering contact. The source-dependent change in gravitational geometry remains open. [OW-26 working evidence](../model/candidate_laws/reciprocal_seam/openwave/row_26/submission_preparation/PR_DRAFT.md) · [OW-27 working evidence](../model/candidate_laws/reciprocal_seam/openwave/row_27/submission_preparation/PR_DRAFT.md) · [Independent grading and Partial precedents](../model/candidate_laws/reciprocal_seam/openwave/gravity_submissions/ELIGIBILITY_2026-12-09.md#what-already-qualifies-as-partial-scientific-evidence)
 
 Observer 203’s weighed source now fixes a [full-chamber entropy slope at a specified thermal reference](../model/candidate_laws/reciprocal_seam/openwave/gravity_submissions/chamber_reference/README.md). A [neutral vacancy release](../model/candidate_laws/reciprocal_seam/openwave/row_26/neutral_gradient/README.md) tests a possible endpoint energy difference, and the [six-station echo comparison](../model/candidate_laws/reciprocal_seam/openwave/row_27/tagged_clock_survey/OPTICAL_RANGE_BOUND.md) quantifies which optical distances the timing apparatus can resolve.
 
