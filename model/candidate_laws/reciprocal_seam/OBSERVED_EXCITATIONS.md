@@ -1,5 +1,17 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+## Equal visits, separation thresholds and free response
+
+[Four simulated comparisons with controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
+
+* [04 · Can equal visits launch a single quantum?](openwave/row_04/equal_visit/README.md) Two neighbours exchange charges once between equal waits. That cancels the unknown stationary phase. On four simulated spheres 8,605 of 8,974 contacts can launch a radiative quantum. Counting every attempt, including the bridges, the mean launch rate is 0.15117%. After a successful launch the chance of exactly one quantum in the predicted packet exceeds 95.8% at every free comparison. Freezing the signal leaves the particle count unchanged. By record 13 every frozen packet fails the 94% match. The source and detectors are supplied.
+
+* [13 · Can separation cost nothing at the end but require work on the way?](openwave/row_13/free_barrier/README.md) A group of three can finish apart with the same field energy it started with. On this seven-site patch every order of the exchanges needs more than 0.0122797 units of extra energy along the way, even allowing free waits. In three assignments of the positive preparation, a different split can separate three triples by exchanging neutral members alone. The measured barrier belongs to a particular route. A general breakup energy remains open.
+
+* [14 · What does the whole separated product cost?](openwave/row_14/common_rest/README.md) On the 80-owner sphere, put the compensating charge at least four contacts away. No placement of three connected product triples matches an available energy of the isolated neutral preparation. With two contacts of clearance a control succeeds. For the connected and one-gap layouts the cheapest product at four contacts costs over 0.02190067 more than the full neutral mean. At three contacts the sign reverses. The whole price includes the companion, leaving the isolated rest masses unresolved.
+
+* [23 · Can a nearby opening change the price of a crossing?](openwave/row_23/free_crossing/README.md) At 13 shared contacts a nearby opening changes what a second pair pays, with no intervention during the wait. When holders decide at each record whether to wait again, the electric response reaches half at a 42.50% chance of continuing. Including magnetic work moves it to 53.14%. An independent comparison of one- and two-quantum counts gives the same strength across 26 frequencies on three contacts. The timing, the measured work and the frequency of the signal must be distinguished before inferring a change in coupling.
+
 **[Can two holders recognize the transfer on their own?](openwave/row_04/confined_birth/single/README.md)** Two holders compare three successive electric readings on their shared contact. In all 1,230 simulated windows they recover whether charge crossed at the opening, even without knowing how long they waited. Of the 12 archived zeros, three later oscillate because of nearby transfers. The first five readings predict 660 later values. The same rhythm occurs with and without a transfer. A supplied quantum detector can identify the charge with worst predicted error below 0.51%. The rhythm alone cannot identify a particle clock.
 
 ## Local persistence and the work of moving a group

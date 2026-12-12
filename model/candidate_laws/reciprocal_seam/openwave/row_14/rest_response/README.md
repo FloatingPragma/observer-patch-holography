@@ -1,5 +1,7 @@
 # What work remains after moving the nine out and back?
 
+**[What does the whole separated product cost?](../common_rest/README.md)** On the 80-owner sphere, put the compensating charge at least four contacts away. No placement of three connected product triples matches an available energy of the isolated neutral preparation. With two contacts of clearance a control succeeds. For the connected and one-gap layouts the cheapest product at four contacts costs over 0.02190067 more than the full neutral mean. At three contacts the sign reverses. The whole price includes the companion, leaving the isolated rest masses unresolved.
+
 **On every simple path tested, the neutral preparation leaves more energy in the free field when the clocks average away interference between successive moves.** On the original holders the gap is +.266693, independent of where the companion sits. Both preparations still pass two tests of joint support. With just one record between the moves on each leg, 24 paths reverse the sign at full preparation duty.
 
 This is a response to moving the group. The [opposite whole stationary ordering at four contacts of clearance](../balanced_shell/README.md) still holds. A free rest-mass ordering remains open.

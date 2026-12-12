@@ -1,0 +1,5 @@
+# Checking which packet the receivers identify
+
+After the first release calculation the matched lower bounds were above 0.958 and a missed first free comparison still let every case exceed 0.94 on the exact one-packet probability. A small delay control therefore cannot certify motion by itself at that threshold. Keep it. Add a stopped-field control at **all** previously fixed waits. Use the same detector including the test for no photons outside the predicted direction. Preserve total counts, the entire initial field packet and all charges. Report the cases whose exact match still exceeds 0.94 and the fraction of launch addresses that could pass this control. A clock mismatch and a stopped update are indistinguishable in this comparison.
+
+Independently use the face Laplacian, its spectral weights at the selected edge, and the generating series truncated at twelve quanta. Check both splitter outputs and the sorter without the original complex field histories. Compare all sharp source assignments with the current-predicted packet. This check uses the same chart and law. It is no additional sample.

@@ -1,0 +1,343 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests": [
+    "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+    "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+    "3d219cfc680b34b9ac5a66d3b6e870b5d0a23f1e7370322791dee0dac3801135",
+    "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6"
+  ],
+  "control_sha256": "03d38b9d52332e115965ab7b820153d65c41bc723e633231b70528f5ba616541",
+  "source_sha256": "133df854f69d7a57ed1515aac13a301026465650d7039acc130e3542e2c1e026",
+  "levels": [
+    {
+      "contacts": 105,
+      "launching": 101,
+      "mean_success": 0.00156346222,
+      "min_success": 0.00055682284,
+      "max_success": 0.00255616073,
+      "detector_lower": 0.95804284807,
+      "one_min": 0.95909032763,
+      "one_max": 0.98551683892,
+      "witness": [
+        37,
+        78
+      ],
+      "marked_max": 0.02500643952,
+      "no_swap_min": 0.70444565779,
+      "no_swap_max": 0.97587219397,
+      "frozen": [
+        {
+          "wait": 0,
+          "minimum": 0.95909032763,
+          "maximum": 0.98551683892,
+          "over_94": 101
+        },
+        {
+          "wait": 1,
+          "minimum": 0.94764086981,
+          "maximum": 0.96880368882,
+          "over_94": 101
+        },
+        {
+          "wait": 13,
+          "minimum": 0.02394553498,
+          "maximum": 0.64836557017,
+          "over_94": 0
+        },
+        {
+          "wait": 150,
+          "minimum": 0.00139320746,
+          "maximum": 0.55987276428,
+          "over_94": 0
+        },
+        {
+          "wait": 151,
+          "minimum": 0.00415992071,
+          "maximum": 0.55674781286,
+          "over_94": 0
+        },
+        {
+          "wait": 1024,
+          "minimum": 0.00095821046,
+          "maximum": 0.48630377064,
+          "over_94": 0
+        }
+      ]
+    },
+    {
+      "contacts": 409,
+      "launching": 383,
+      "mean_success": 0.00138416261,
+      "min_success": 0.00020005297,
+      "max_success": 0.00255764844,
+      "detector_lower": 0.95828830905,
+      "one_min": 0.95922313854,
+      "one_max": 0.99198396362,
+      "witness": [
+        104,
+        260
+      ],
+      "marked_max": 0.02499966785,
+      "no_swap_min": 0.65636220565,
+      "no_swap_max": 0.98592932896,
+      "frozen": [
+        {
+          "wait": 0,
+          "minimum": 0.95922313854,
+          "maximum": 0.99198396362,
+          "over_94": 383
+        },
+        {
+          "wait": 1,
+          "minimum": 0.9458189569,
+          "maximum": 0.97193491387,
+          "over_94": 383
+        },
+        {
+          "wait": 13,
+          "minimum": 3.133191e-05,
+          "maximum": 0.732255018,
+          "over_94": 0
+        },
+        {
+          "wait": 150,
+          "minimum": 2.79172e-05,
+          "maximum": 0.33031351085,
+          "over_94": 0
+        },
+        {
+          "wait": 151,
+          "minimum": 9.434692e-05,
+          "maximum": 0.3380478265,
+          "over_94": 0
+        },
+        {
+          "wait": 1024,
+          "minimum": 0.00053362422,
+          "maximum": 0.28026671479,
+          "over_94": 0
+        }
+      ]
+    },
+    {
+      "contacts": 1671,
+      "launching": 1595,
+      "mean_success": 0.00144508604,
+      "min_success": 0.00019637856,
+      "max_success": 0.00255517928,
+      "detector_lower": 0.95819427178,
+      "one_min": 0.95916987226,
+      "one_max": 0.99278831364,
+      "witness": [
+        544,
+        1168
+      ],
+      "marked_max": 0.02500361821,
+      "no_swap_min": 0.64025828729,
+      "no_swap_max": 0.98831984991,
+      "frozen": [
+        {
+          "wait": 0,
+          "minimum": 0.95916987226,
+          "maximum": 0.99278831364,
+          "over_94": 1595
+        },
+        {
+          "wait": 1,
+          "minimum": 0.94577188925,
+          "maximum": 0.97474901874,
+          "over_94": 1595
+        },
+        {
+          "wait": 13,
+          "minimum": 0.00025120126,
+          "maximum": 0.81851921216,
+          "over_94": 0
+        },
+        {
+          "wait": 150,
+          "minimum": 6.42947e-06,
+          "maximum": 0.36091850044,
+          "over_94": 0
+        },
+        {
+          "wait": 151,
+          "minimum": 6.26353e-06,
+          "maximum": 0.36239693785,
+          "over_94": 0
+        },
+        {
+          "wait": 1024,
+          "minimum": 2.52684e-06,
+          "maximum": 0.21461966493,
+          "over_94": 0
+        }
+      ]
+    },
+    {
+      "contacts": 6789,
+      "launching": 6526,
+      "mean_success": 0.00153499105,
+      "min_success": 0.00013132161,
+      "max_success": 0.00255932566,
+      "detector_lower": 0.95806276584,
+      "one_min": 0.95910215468,
+      "one_max": 0.99327653897,
+      "witness": [
+        2432,
+        4928
+      ],
+      "marked_max": 0.02500501724,
+      "no_swap_min": 0.58513408891,
+      "no_swap_max": 0.98750214794,
+      "frozen": [
+        {
+          "wait": 0,
+          "minimum": 0.95910215468,
+          "maximum": 0.99327653897,
+          "over_94": 6526
+        },
+        {
+          "wait": 1,
+          "minimum": 0.94408317308,
+          "maximum": 0.97710564857,
+          "over_94": 6526
+        },
+        {
+          "wait": 13,
+          "minimum": 0.0008405933,
+          "maximum": 0.76936649405,
+          "over_94": 0
+        },
+        {
+          "wait": 150,
+          "minimum": 9.1477e-06,
+          "maximum": 0.33248389118,
+          "over_94": 0
+        },
+        {
+          "wait": 151,
+          "minimum": 6.6095e-07,
+          "maximum": 0.33324520562,
+          "over_94": 0
+        },
+        {
+          "wait": 1024,
+          "minimum": 2.19972e-06,
+          "maximum": 0.17513710584,
+          "over_94": 0
+        }
+      ]
+    }
+  ],
+  "native": {
+    "contacts": 302,
+    "launching": 290,
+    "mean_success": 0.0014910266,
+    "min_success": 0.00022346784,
+    "max_success": 0.00255397838,
+    "detector_lower": 0.95861390847,
+    "one_min": 0.95939687428,
+    "one_max": 0.99208015877,
+    "witness": [
+      800,
+      1088
+    ],
+    "marked_max": 0.02499075926,
+    "no_swap_min": 0.67617174095,
+    "no_swap_max": 0.98147818958,
+    "frozen": [
+      {
+        "wait": 0,
+        "minimum": 0.95939687428,
+        "maximum": 0.99208015877,
+        "over_94": 290
+      },
+      {
+        "wait": 1,
+        "minimum": 0.94988491415,
+        "maximum": 0.97710564857,
+        "over_94": 290
+      },
+      {
+        "wait": 13,
+        "minimum": 0.00906262409,
+        "maximum": 0.68190568076,
+        "over_94": 0
+      },
+      {
+        "wait": 150,
+        "minimum": 0.00017031019,
+        "maximum": 0.23051314147,
+        "over_94": 0
+      },
+      {
+        "wait": 151,
+        "minimum": 0.00013459304,
+        "maximum": 0.22841659013,
+        "over_94": 0
+      },
+      {
+        "wait": 1024,
+        "minimum": 4.220335e-05,
+        "maximum": 0.17010071066,
+        "over_94": 0
+      }
+    ]
+  },
+  "all": {
+    "contacts": 8974,
+    "launching": 8605,
+    "mean_success": 0.00151170928,
+    "min_success": 0.00013132161,
+    "max_success": 0.00255932566,
+    "detector_lower": 0.95804284807,
+    "one_min": 0.95909032763,
+    "one_max": 0.99327653897,
+    "witness": [
+      37,
+      78
+    ],
+    "marked_max": 0.02500643952,
+    "no_swap_min": 0.58513408891,
+    "no_swap_max": 0.98831984991,
+    "frozen": [
+      {
+        "wait": 0,
+        "minimum": 0.95909032763,
+        "maximum": 0.99327653897,
+        "over_94": 8605
+      },
+      {
+        "wait": 1,
+        "minimum": 0.94408317308,
+        "maximum": 0.97710564857,
+        "over_94": 8605
+      },
+      {
+        "wait": 13,
+        "minimum": 3.133191e-05,
+        "maximum": 0.81851921216,
+        "over_94": 0
+      },
+      {
+        "wait": 150,
+        "minimum": 6.42947e-06,
+        "maximum": 0.55987276428,
+        "over_94": 0
+      },
+      {
+        "wait": 151,
+        "minimum": 6.6095e-07,
+        "maximum": 0.55674781286,
+        "over_94": 0
+      },
+      {
+        "wait": 1024,
+        "minimum": 2.19972e-06,
+        "maximum": 0.48630377064,
+        "over_94": 0
+      }
+    ]
+  }
+}

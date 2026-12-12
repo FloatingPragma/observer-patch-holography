@@ -1,5 +1,7 @@
 # Can a third charge mediate an interaction between two disjoint crossings?
 
+**[Can a nearby opening change the price of a crossing?](../free_crossing/README.md)** At 13 shared contacts a nearby opening changes what a second pair pays, with no intervention during the wait. When holders decide at each record whether to wait again, the electric response reaches half at a 42.50% chance of continuing. Including magnetic work moves it to 53.14%. An independent comparison of one- and two-quantum counts gives the same strength across 26 frequencies on three contacts. The timing, the measured work and the frequency of the signal must be distinguished before inferring a change in coupling.
+
 **Left alone, the charge produces no change in either crossing price. After one coherent intervention on that charge, moving the first probe changes what the second pays.** At the same 38-record duration, the measured two-quadrature change reaches 0.999921 in a single direction of exchange. Combining the two directions at this setting gives just 0.012536. A separate comparison on the two probes exceeds the upper bound for any mixture of independent preparations, with **2.932817 against 1**. The third charge is never selected for a particular outcome.
 
 The induced interaction is real on this instrument. Its timing follows a measured one-record phase and the choice of which prices to compare. Changing the charge radius from 1.5 to 2 bonds leaves both onset times unchanged.

@@ -1,0 +1,372 @@
+{
+  "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "index_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "path": [
+    7,
+    6,
+    9,
+    11,
+    10,
+    36,
+    39,
+    38,
+    77,
+    57
+  ],
+  "units": "work and probabilities floored in billionths, upper endpoints rounded outward",
+  "floors": {
+    "connected": {
+      "supports": 19177,
+      "records": [
+        {
+          "clearance": 1,
+          "tests": 343114884,
+          "minimum_lo": 333333333,
+          "minimum_hi": 333333334,
+          "colours": [
+            13,
+            34,
+            35,
+            53,
+            74,
+            75
+          ],
+          "lower": [
+            73,
+            33
+          ],
+          "upper": [
+            10,
+            36
+          ]
+        },
+        {
+          "clearance": 2,
+          "tests": 303192792,
+          "minimum_lo": 461263376,
+          "minimum_hi": 461263377,
+          "colours": [
+            10,
+            15,
+            17,
+            32,
+            35,
+            73
+          ],
+          "lower": [
+            14,
+            74
+          ],
+          "upper": [
+            13,
+            34
+          ]
+        },
+        {
+          "clearance": 3,
+          "tests": 257051340,
+          "minimum_lo": 571569941,
+          "minimum_hi": 571569942,
+          "colours": [
+            35,
+            55,
+            57,
+            72,
+            73,
+            77
+          ],
+          "lower": [
+            54,
+            36
+          ],
+          "upper": [
+            34,
+            53
+          ]
+        },
+        {
+          "clearance": 4,
+          "tests": 206862012,
+          "minimum_lo": 633320854,
+          "minimum_hi": 633320855,
+          "colours": [
+            55,
+            57,
+            72,
+            73,
+            77,
+            78
+          ],
+          "lower": [
+            54,
+            10
+          ],
+          "upper": [
+            53,
+            79
+          ]
+        },
+        {
+          "clearance": 5,
+          "tests": 154010304,
+          "minimum_lo": 708181810,
+          "minimum_hi": 708181811,
+          "colours": [
+            31,
+            44,
+            51,
+            52,
+            55,
+            69
+          ],
+          "lower": [
+            48,
+            33
+          ],
+          "upper": [
+            30,
+            49
+          ]
+        }
+      ]
+    },
+    "one_gap": {
+      "supports": 46340,
+      "records": [
+        {
+          "clearance": 1,
+          "tests": 829115280,
+          "minimum_lo": 333333333,
+          "minimum_hi": 333333334,
+          "colours": [
+            13,
+            34,
+            35,
+            53,
+            74,
+            75
+          ],
+          "lower": [
+            33,
+            73
+          ],
+          "upper": [
+            10,
+            36
+          ]
+        },
+        {
+          "clearance": 2,
+          "tests": 719805996,
+          "minimum_lo": 464459351,
+          "minimum_hi": 464459352,
+          "colours": [
+            9,
+            20,
+            33,
+            37,
+            39,
+            79
+          ],
+          "lower": [
+            78,
+            10
+          ],
+          "upper": [
+            6,
+            74
+          ]
+        },
+        {
+          "clearance": 3,
+          "tests": 596748852,
+          "minimum_lo": 572025219,
+          "minimum_hi": 572025220,
+          "colours": [
+            55,
+            57,
+            72,
+            73,
+            77,
+            78
+          ],
+          "lower": [
+            54,
+            36
+          ],
+          "upper": [
+            53,
+            79
+          ]
+        },
+        {
+          "clearance": 4,
+          "tests": 469860804,
+          "minimum_lo": 633320854,
+          "minimum_hi": 633320855,
+          "colours": [
+            55,
+            57,
+            72,
+            73,
+            77,
+            78
+          ],
+          "lower": [
+            54,
+            10
+          ],
+          "upper": [
+            53,
+            79
+          ]
+        },
+        {
+          "clearance": 5,
+          "tests": 338062284,
+          "minimum_lo": 708181810,
+          "minimum_hi": 708181811,
+          "colours": [
+            31,
+            48,
+            49,
+            50,
+            55,
+            69
+          ],
+          "lower": [
+            51,
+            33
+          ],
+          "upper": [
+            30,
+            52
+          ]
+        }
+      ]
+    }
+  },
+  "spectrum": {
+    "far": [
+      {
+        "input_indices": [
+          461
+        ],
+        "colours": [
+          1,
+          4,
+          5,
+          7,
+          11,
+          16
+        ],
+        "lower": 0,
+        "external": 38,
+        "work": "1857934653997177358/1963796597440173183",
+        "upper_placements": 1,
+        "example": [
+          [
+            3,
+            8
+          ]
+        ]
+      }
+    ],
+    "tags": 1170,
+    "repriced": 6203,
+    "distinct": 585,
+    "matches": 2847,
+    "by_clearance": [
+      [
+        1,
+        727
+      ],
+      [
+        2,
+        82
+      ],
+      [
+        4,
+        1
+      ]
+    ]
+  },
+  "N_range": [
+    452644881,
+    1172582757
+  ],
+  "launches": [
+    {
+      "duty_x2": 2,
+      "N_mean": 611420174,
+      "thresholds": [
+        {
+          "clearance": 1,
+          "min_gap": -278086842,
+          "denied_probability": 0,
+          "equal_allowed_probability_upper": 1000000000
+        },
+        {
+          "clearance": 2,
+          "min_gap": -150156799,
+          "denied_probability": 339876,
+          "equal_allowed_probability_upper": 37893194
+        },
+        {
+          "clearance": 3,
+          "min_gap": -39850234,
+          "denied_probability": 367715538,
+          "equal_allowed_probability_upper": 1
+        },
+        {
+          "clearance": 4,
+          "min_gap": 21900679,
+          "denied_probability": 588785520,
+          "equal_allowed_probability_upper": 1
+        },
+        {
+          "clearance": 5,
+          "min_gap": 96761635,
+          "denied_probability": 846613297,
+          "equal_allowed_probability_upper": 0
+        }
+      ]
+    },
+    {
+      "duty_x2": 1,
+      "N_mean": 615187818,
+      "thresholds": [
+        {
+          "clearance": 1,
+          "min_gap": -281854486,
+          "denied_probability": 0,
+          "equal_allowed_probability_upper": 1000000000
+        },
+        {
+          "clearance": 2,
+          "min_gap": -153924443,
+          "denied_probability": 1098182,
+          "equal_allowed_probability_upper": 36360784
+        },
+        {
+          "clearance": 3,
+          "min_gap": -43617878,
+          "denied_probability": 361625378,
+          "equal_allowed_probability_upper": 1
+        },
+        {
+          "clearance": 4,
+          "min_gap": 18133035,
+          "denied_probability": 579590631,
+          "equal_allowed_probability_upper": 1
+        },
+        {
+          "clearance": 5,
+          "min_gap": 92993991,
+          "denied_probability": 834393898,
+          "equal_allowed_probability_upper": 0
+        }
+      ]
+    }
+  ]
+}
