@@ -1,0 +1,147 @@
+{
+  "scope": "Exploratory instrument, no cell request or frozen likelihood. The apparatus, mixing targets and algebraic expectations are known.",
+  "upstream": "97a9d53da034414ddb7b8cc43d15f5793e7b7114",
+  "models_sha256": "af8259d6b9e5e1ead367cbaf31793b237953dcd6bcf55a1d12fec909fe20ef00",
+  "law": "6cbac4ec96481978d4280f0043efd7cc02ec7308",
+  "collider": "448c868c023a350223f9ad0497a12c732ba67ae2",
+  "release": "20261203-electric-seams-v1",
+  "tracks": {
+    "level1": {
+      "seed": 2026120113,
+      "rim": [
+        4,
+        8,
+        11,
+        9,
+        6,
+        7
+      ],
+      "left": [
+        0,
+        3,
+        1,
+        18
+      ],
+      "right": [
+        5,
+        2,
+        24,
+        27
+      ],
+      "sibling": 21,
+      "parking": 20,
+      "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3"
+    },
+    "level202-r3000": {
+      "seed": 2026120202,
+      "rim": [
+        1569405423,
+        1569405421,
+        1569405413,
+        1569405415,
+        1569405414,
+        1569405420
+      ],
+      "left": [
+        1569405422,
+        1569405410,
+        1569405329,
+        1569405340
+      ],
+      "right": [
+        1569405409,
+        1569405411,
+        1569405408,
+        1569405216
+      ],
+      "sibling": 1569405218,
+      "parking": 1569405225,
+      "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47"
+    }
+  },
+  "opening": {
+    "colour_thirds": [
+      1,
+      1,
+      1
+    ],
+    "exchange": 1,
+    "contrast": 8,
+    "kappa": 18,
+    "faces": "parked",
+    "field_per_exchange": 1,
+    "windings": [
+      0,
+      1,
+      -1
+    ]
+  },
+  "clock": {
+    "code": "cos(t/2) from twice the half-wait dimer return minus one",
+    "survival_only": [
+      0.75,
+      0.5,
+      0.25
+    ],
+    "reserved": [
+      0,
+      -0.25,
+      -0.5,
+      -0.75
+    ],
+    "extra_times_pi": [
+      0,
+      2,
+      2.5,
+      3,
+      4
+    ]
+  },
+  "controls": [
+    "both probe signs, vacancy, probe withheld",
+    "no delivery",
+    "copy the launch arm",
+    "permuted charged readout",
+    "middle crossing omitted",
+    "zero electric gain, frozen and recalibrated charged filters",
+    "all signal exchanges at gain 1/2 with fixed reference clock",
+    "receiver-only change of dressing calibration",
+    "integer winding of the charged lower before loading, both signs",
+    "static occupied doublet obstruction and leakage check"
+  ],
+  "gates": {
+    "precision": 1e-10,
+    "counting": "Born probabilities, every herald and terminal complement. No random seed or samples.",
+    "archive": "check reciprocal slot, port, service and charge, both native births on Level 202, field balance on all replays",
+    "uniform": "arrival effect proportional to identity at every wait to precision, in particular on phase superpositions",
+    "labels": "three resolved charged lines with nonzero launch weights, changed probe with no vacant false positives",
+    "inference": "unique positive products and row and column normalized weights, unistochastic with real frame, predict every held joint return to precision",
+    "signal": "at least one change larger than 0.001 with the same launch and detector after correcting for arrival, challenged by moving controls",
+    "pdg_table_14_7_degrees_envelope": {
+      "12": [
+        30.46,
+        36.57
+      ],
+      "13": [
+        8.18,
+        8.93
+      ],
+      "23": [
+        41.0,
+        50.6
+      ]
+    },
+    "external_scope": "check every permutation, diagnostic only, no identification from matching a number. No prospective ordering test."
+  },
+  "files": {
+    "DESIGN.md": "6008bf1f54dac6f40706e8e734e58cabc6a0ecc93ff61f74e826d2d2aea75517",
+    "L/docs/LSS/engine/lss.wasm": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916",
+    "L/docs/LSS/electric-field.js": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+    "L/docs/LSS/player-camera.js": "a8060c8d769c77347ae970beb831fd705f8123bbfc2c7b6fb6a66c50ce64cc9a",
+    "L/docs/LSS/data/player-electric/row9.json": "c0860409023144b2658b6594d4cee3328e08152ef3b2e1e2a25bf0213066e9be",
+    "S/SPEC.md": "2ad70fc0230d88d299fde295ea3cdc0b0e8025b3179d5d76ab1ac978c8ab0551",
+    "S/candidate.py": "1625823a92cdf2fa4dfbceec7696f6932c3791303340c79467a0ba6d0d8fbdf6",
+    "S/electric.py": "990a421bad592d30eed5459e770b384b2e7720faafda13c3e87ad98f4c3de76d",
+    "S/runs/level1-seed2026120113.npz": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e"
+  }
+}
