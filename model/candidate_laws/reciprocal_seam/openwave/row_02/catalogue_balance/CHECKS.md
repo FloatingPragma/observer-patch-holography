@@ -12,6 +12,7 @@ The common electric release is `20261203-electric-seams-v1`. Each link gives the
 
 | Measurement | Result | Scope |
 |---|---|---|
+| [Light on three routes](../light_balance/README.md) | Two frequency comparisons predict 1/28 of a field energy unit for delivery on a third route. A second readout agrees. | The double gives the same result. Light can gain energy during uphill delivery. The pulses supply work and a common rest energy cancels. |
 | [Coherent order and the partner](../coherent_reference/README.md) | Reversing a local word moves a conditional probability from ¾ to ¼. Giving the partner the same word cancels the difference. | Even coherent inputs cannot reveal a common energy per load on this menu at matched exposures. |
 | [Two neighbours of the negative single](../coherent_reference/README.md#could-equal-opposite-masses-fix-half-the-pair-energy) | The two changes +3 and +4 thirds have no simultaneous mirror from one starting stock. | The weak complement alone cannot force a division of the energy on the full local alphabet. |
 | [All five negative sources in the two-hop catalogue](../field_anchor/README.md) | Three give a conserved squared field difference of 9, two give zero. An unsplit double can reproduce 9 and the separate witness reading. | The field identifies a crossing. |
