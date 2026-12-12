@@ -17,7 +17,7 @@ function compare(a,b,scale) {
 assert.throws(()=>compare(rational(1),rational(1),1n),assert.AssertionError);
 const readings={};
 for(const [name,offset] of Object.entries(tests)) {
-  const initial=edges.map(([a,b],i)=>[a,b,rational(opening[i]+offset[i])]);
+  const initial=edges.map(([a,b],i)=>[a,b,rational(BigInt(opening[i])+BigInt(offset[i]))]);
   const field=new ElectricField(edges,faces,initial);
   const records=[];
   for(let k=0;k<=steps;k++) {

@@ -1,5 +1,7 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+Two listening pairs predict all 193 changing seam readings after 26 comparisons on the closed radius-3,000 chart. A classical wave gives the same readings. The photon assignment remains open. [What the listeners can distinguish](particles/observer_census/free_modes/photon/README.md#can-two-listening-pairs-recover-every-changing-signal)
+
 [Start from the measured change](https://ldc.floatingpragma.ai/catalogue.html#primary) and look up the [compatible inputs and unresolved information](particles/observer_census/information/README.md). Joint electric and receiver readings constrain [shape and signed class](particles/observer_census/shape_information/README.md). The [two-face tests at radius 7,904](particles/observer_census/free_field/README.md), [closed-chart lines at 3,000](particles/observer_census/free_modes/README.md) and [moving load differences](particles/observer_census/free_material/README.md) give separate tests of free evolution.
 
 [Level 202 observer census](particles/observer_census/README.md) · [Read any reporting address](https://ldc.floatingpragma.ai/observer-records.html). The strict catalogue covers formation footprints. Neighbours also recorded 9,750,294 reversible transfers between owners outside its index. On the separate field chart, three opening transfers explain all 116 changing seam readings.

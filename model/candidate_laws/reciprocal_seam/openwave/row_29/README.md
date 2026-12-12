@@ -1,5 +1,7 @@
 # Row 29 · A released electric pulse in Reciprocal Seam
 
+Two listening pairs predict all 193 changing seam readings after 26 comparisons on the closed radius-3,000 chart. A classical wave gives the same readings. The photon assignment remains open. [What the listeners can distinguish](../../particles/observer_census/free_modes/photon/README.md#can-two-listening-pairs-recover-every-changing-signal)
+
 On a Level 202 camera, the signed electric readings around seven circuits separated spatial variation from a local mass term. The latter was zero. Widening a three-face guide showed why a pulse can ring at zero longitudinal phase. On the separate radius-3,000 archive, the near receiver predicted all 2,994 later changes at the far receiver after calibration. [Interior pulse, guide and archive comparison](../row_02/field_mass/README.md)
 
 On three enrolled Level 202 faces, electric-field measurements bounded the probability of exactly one quantum in the three selected modes at 92.29% or higher after the source herald. A classical coherent pulse with the same mean energy gave a different coincidence reading. [Can receivers count one quantum of radiation?](occupation_counters/README.md)
