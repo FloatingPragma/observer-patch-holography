@@ -1,0 +1,7 @@
+# Does the energy survive when all contacts are active?
+
+Keep the same four stocks on the pentagonal rim at face 0. Move the negative charge to either of the two owners opposite the hole. Compare equal and opposite signs on those two alternatives. A reflection fixes the hole and swaps the two arrangements. Test whether the electric energies actually agree and whether an independently measured odd exchange distinguishes the signs. Use the c5 ground preparation for each minimum, and test what a local electric write changes.
+
+For the all-contact release retain all five possible holes and both opposite placements. On every contact of each word certify which material transfers keep the field phase. Check that the exchanges which keep it form a closed ring. Calibrate a single unit-charge crossing on one of its contacts. Predict the four-unit contrast, the two collective levels and the time dependence of the counts of receivers finding the negative charge two or three places after the hole. Compare with the full matrix of allowed transitions and give a finite error bound against all charged moves and radiation in the unprojected experiment.
+
+Keep kinematic tests separate. This is an energy splitting of the same body. Evidence about the free fall of an external body, its proper clock or a deflected ray must come from independent comparisons. Use stock conservation, a resolved different splitting and a changed source position as controls.
