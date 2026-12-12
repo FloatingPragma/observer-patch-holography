@@ -137,6 +137,8 @@ The same observation in an OPH universe:
 
 ## The experiment
 
+**A measurement without an assigned neutral label.** In the [order test](../experiments/return_balance/README.md), two pairs of observers report only which order their stocks returned in. One compares a double with a vacancy, the other compares both strict products. The measured equality of the parent magnitude and the product difference, with a nonzero parent, forces one whole and one zero by [ParentGap.lean](../experiments/return_balance/ParentGap.lean) on the additive response. Two other pairings check that inference without using additivity. The [proof for arbitrary sharp signed counts](../experiments/return_balance/ClosedCuts.lean) bounds the distance to either half by at least 1/6 of the parent. A whole reading requires net colour count divisible by three. [The 153 material terms](../experiments/return_balance/SELECTION.md) leave a real family of splits even after trace balance and normalization. The deployed electric assignment selects the measured member. The experiment uses coherent splitters, a common field preparation and a shared response across placements.
+
 **Completed exact census and circuit comparison.** Collider and Python agree on all 459 exact branch records across
 the 147 ordered input-and-operation columns for repair, full exchange and withholding at three sharp incident words.
 None changes its matter amplitude or collar when the incoming word changes. The registered sharp face step acts on

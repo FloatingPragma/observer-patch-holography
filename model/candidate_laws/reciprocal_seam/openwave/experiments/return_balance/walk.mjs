@@ -12,7 +12,22 @@ const wasm = digest(engine), js = digest(readFileSync(reader));
 assert.equal(wasm, '2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916');
 assert.equal(js, '6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6');
 const kernel = (await WebAssembly.instantiate(engine)).instance.exports;
-const {ElectricField} = await import(pathToFileURL(reader));
+const {ElectricField, materialTerms} = await import(pathToFileURL(reader));
+// Selection check. Keep only material words and the signed amplitude.
+if (process.argv[3] === '--material') {
+  const columns=[];
+  for (const op of ['repair','exchange','withhold']) {
+    for (let a=0;a<7;a++) for (let b=0;b<7;b++) {
+      const terms=materialTerms(kernel,op,a,b);
+      assert.equal(terms.reduce((v,t)=>v+t.amplitudeHalves**2,0),4);
+      for (const t of terms) {
+        assert.notEqual(t.amplitudeHalves,0);
+        columns.push([op,a,b,t.left,t.right,t.amplitudeHalves]);
+      }
+    }
+  }
+  process.stdout.write(JSON.stringify({wasm,js,columns}));
+} else {
 let calls = 0;
 
 function walk({ring, start, steps, mask, turn}) {
@@ -42,5 +57,25 @@ function walk({ring, start, steps, mask, turn}) {
   return {end: [...stocks.values()], flux};
 }
 
-const cases = JSON.parse(readFileSync(0, 'utf8')).cases.map(walk);
-console.log(JSON.stringify({wasm, js, calls, cases}));
+const input = JSON.parse(readFileSync(0, 'utf8'));
+const cases = input.cases.map(walk);
+const births=[];
+for (const ring of input.rings) {
+  const [a,b]=ring.slice(2,4);
+  for (const opening of [[0,6],[6,0]]) {
+    for (let k=0;k<4;k++) {
+      const stocks = new Map([[BigInt(a),opening[0]],[BigInt(b),opening[1]]]);
+      const link = new ElectricField([[a,b]]);
+      const {term,outward,peer}=link.compare(kernel,'repair',stocks,a,b,k);
+      assert.equal(outward.n,-peer.n);
+      assert.equal(outward.d,1n);
+      const order=[...stocks.values()];
+      assert.deepEqual([...order].sort(),[4,5]);
+      assert.equal(Math.abs(term.amplitudeHalves),1);
+      births.push({a,b,opening,order,coin:term.coin,amp2:term.amplitudeHalves,
+                   delta:Number(outward.n)});
+    }
+  }
+}
+console.log(JSON.stringify({wasm, js, calls, cases, births}));
+}

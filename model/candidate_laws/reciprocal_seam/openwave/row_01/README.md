@@ -1,5 +1,7 @@
 # Row 1 · Quantized electric charge
 
+Two pairs of observers can establish a whole unit without naming a neutral product in advance. Each pair records only whether its stocks came back in order. Their answers agree with probability ¾ on sharp links. Comparing the other pairings checks which product matches the parent. A separate proof bounds the distance from a half unit on every sharp additive cut. [Order experiment and finite proofs](../experiments/return_balance/README.md) · [Which electrical rule does the material repair select?](../experiments/return_balance/SELECTION.md)
+
 Two Level 202 listeners can reconstruct two different deliveries from one record each. One empty station received the parent charge, the other received zero. The calculation allows arbitrary real amounts. Two equal halves would have given the same signal. [Two distant listeners](remote_charge/README.md) · [Five occupied receivers](../experiments/occupied_receivers/README.md)
 
 **OW-01 is Partial.** The [OpenWave ruling](https://github.com/openwave-labs/openwave/issues/783#issuecomment-7554634690) accepts any mechanism that produces the whole charge and rules out a split. The registered electric rule specifies the coupling that selects one whole unit at birth. Explaining that selection independently is open. [Choice ledger and audit](../AUDIT_20261210.md) · [Electric rule](../../SPEC.md#electric-seams)

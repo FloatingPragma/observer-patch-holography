@@ -1,0 +1,2277 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "level1": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "level202": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "collider": {
+    "wasm": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916",
+    "js": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+    "calls": 19200,
+    "births": [
+      {
+        "a": 32,
+        "b": 70,
+        "opening": [
+          0,
+          6
+        ],
+        "order": [
+          4,
+          5
+        ],
+        "coin": 0,
+        "amp2": 1,
+        "delta": 0
+      },
+      {
+        "a": 32,
+        "b": 70,
+        "opening": [
+          0,
+          6
+        ],
+        "order": [
+          5,
+          4
+        ],
+        "coin": 0,
+        "amp2": -1,
+        "delta": -3
+      },
+      {
+        "a": 32,
+        "b": 70,
+        "opening": [
+          0,
+          6
+        ],
+        "order": [
+          4,
+          5
+        ],
+        "coin": 1,
+        "amp2": 1,
+        "delta": 0
+      },
+      {
+        "a": 32,
+        "b": 70,
+        "opening": [
+          0,
+          6
+        ],
+        "order": [
+          5,
+          4
+        ],
+        "coin": 1,
+        "amp2": -1,
+        "delta": -3
+      },
+      {
+        "a": 32,
+        "b": 70,
+        "opening": [
+          6,
+          0
+        ],
+        "order": [
+          4,
+          5
+        ],
+        "coin": 0,
+        "amp2": 1,
+        "delta": 3
+      },
+      {
+        "a": 32,
+        "b": 70,
+        "opening": [
+          6,
+          0
+        ],
+        "order": [
+          5,
+          4
+        ],
+        "coin": 0,
+        "amp2": -1,
+        "delta": 0
+      },
+      {
+        "a": 32,
+        "b": 70,
+        "opening": [
+          6,
+          0
+        ],
+        "order": [
+          4,
+          5
+        ],
+        "coin": 1,
+        "amp2": 1,
+        "delta": 3
+      },
+      {
+        "a": 32,
+        "b": 70,
+        "opening": [
+          6,
+          0
+        ],
+        "order": [
+          5,
+          4
+        ],
+        "coin": 1,
+        "amp2": -1,
+        "delta": 0
+      },
+      {
+        "a": 1557806147,
+        "b": 1557806144,
+        "opening": [
+          0,
+          6
+        ],
+        "order": [
+          4,
+          5
+        ],
+        "coin": 0,
+        "amp2": 1,
+        "delta": 0
+      },
+      {
+        "a": 1557806147,
+        "b": 1557806144,
+        "opening": [
+          0,
+          6
+        ],
+        "order": [
+          5,
+          4
+        ],
+        "coin": 0,
+        "amp2": -1,
+        "delta": -3
+      },
+      {
+        "a": 1557806147,
+        "b": 1557806144,
+        "opening": [
+          0,
+          6
+        ],
+        "order": [
+          4,
+          5
+        ],
+        "coin": 1,
+        "amp2": 1,
+        "delta": 0
+      },
+      {
+        "a": 1557806147,
+        "b": 1557806144,
+        "opening": [
+          0,
+          6
+        ],
+        "order": [
+          5,
+          4
+        ],
+        "coin": 1,
+        "amp2": -1,
+        "delta": -3
+      },
+      {
+        "a": 1557806147,
+        "b": 1557806144,
+        "opening": [
+          6,
+          0
+        ],
+        "order": [
+          4,
+          5
+        ],
+        "coin": 0,
+        "amp2": 1,
+        "delta": 3
+      },
+      {
+        "a": 1557806147,
+        "b": 1557806144,
+        "opening": [
+          6,
+          0
+        ],
+        "order": [
+          5,
+          4
+        ],
+        "coin": 0,
+        "amp2": -1,
+        "delta": 0
+      },
+      {
+        "a": 1557806147,
+        "b": 1557806144,
+        "opening": [
+          6,
+          0
+        ],
+        "order": [
+          4,
+          5
+        ],
+        "coin": 1,
+        "amp2": 1,
+        "delta": 3
+      },
+      {
+        "a": 1557806147,
+        "b": 1557806144,
+        "opening": [
+          6,
+          0
+        ],
+        "order": [
+          5,
+          4
+        ],
+        "coin": 1,
+        "amp2": -1,
+        "delta": 0
+      },
+      {
+        "a": 1557806861,
+        "b": 1557806853,
+        "opening": [
+          0,
+          6
+        ],
+        "order": [
+          4,
+          5
+        ],
+        "coin": 0,
+        "amp2": 1,
+        "delta": 0
+      },
+      {
+        "a": 1557806861,
+        "b": 1557806853,
+        "opening": [
+          0,
+          6
+        ],
+        "order": [
+          5,
+          4
+        ],
+        "coin": 0,
+        "amp2": -1,
+        "delta": -3
+      },
+      {
+        "a": 1557806861,
+        "b": 1557806853,
+        "opening": [
+          0,
+          6
+        ],
+        "order": [
+          4,
+          5
+        ],
+        "coin": 1,
+        "amp2": 1,
+        "delta": 0
+      },
+      {
+        "a": 1557806861,
+        "b": 1557806853,
+        "opening": [
+          0,
+          6
+        ],
+        "order": [
+          5,
+          4
+        ],
+        "coin": 1,
+        "amp2": -1,
+        "delta": -3
+      },
+      {
+        "a": 1557806861,
+        "b": 1557806853,
+        "opening": [
+          6,
+          0
+        ],
+        "order": [
+          4,
+          5
+        ],
+        "coin": 0,
+        "amp2": 1,
+        "delta": 3
+      },
+      {
+        "a": 1557806861,
+        "b": 1557806853,
+        "opening": [
+          6,
+          0
+        ],
+        "order": [
+          5,
+          4
+        ],
+        "coin": 0,
+        "amp2": -1,
+        "delta": 0
+      },
+      {
+        "a": 1557806861,
+        "b": 1557806853,
+        "opening": [
+          6,
+          0
+        ],
+        "order": [
+          4,
+          5
+        ],
+        "coin": 1,
+        "amp2": 1,
+        "delta": 3
+      },
+      {
+        "a": 1557806861,
+        "b": 1557806853,
+        "opening": [
+          6,
+          0
+        ],
+        "order": [
+          5,
+          4
+        ],
+        "coin": 1,
+        "amp2": -1,
+        "delta": 0
+      }
+    ]
+  },
+  "rings": [
+    [
+      17,
+      14,
+      32,
+      70,
+      29
+    ],
+    [
+      1557806850,
+      1557806145,
+      1557806147,
+      1557806144,
+      1557804672,
+      1557804864,
+      1557804352,
+      1557806464,
+      1557806848,
+      1557806851
+    ],
+    [
+      1557806862,
+      1557806863,
+      1557806861,
+      1557806853,
+      1557806898,
+      1557806910,
+      1557806905,
+      1557806858,
+      1557806859,
+      1557806857
+    ]
+  ],
+  "settings": [
+    [
+      [
+        4,
+        0,
+        1,
+        2
+      ],
+      1,
+      1
+    ],
+    [
+      [
+        2,
+        3,
+        5,
+        0
+      ],
+      1,
+      1
+    ],
+    [
+      [
+        1,
+        0,
+        5,
+        0
+      ],
+      3,
+      1
+    ],
+    [
+      [
+        1,
+        0,
+        5,
+        0
+      ],
+      6,
+      2
+    ],
+    [
+      [
+        1,
+        0,
+        1,
+        5
+      ],
+      4,
+      1
+    ],
+    [
+      [
+        1,
+        0,
+        1,
+        5
+      ],
+      8,
+      2
+    ],
+    [
+      [
+        1,
+        0,
+        5,
+        0
+      ],
+      0,
+      0
+    ],
+    [
+      [
+        6,
+        4,
+        5,
+        0
+      ],
+      1,
+      1
+    ],
+    [
+      [
+        6,
+        5,
+        4,
+        0
+      ],
+      1,
+      1
+    ],
+    [
+      [
+        6,
+        0,
+        4,
+        5
+      ],
+      1,
+      1
+    ],
+    [
+      [
+        6,
+        0,
+        4,
+        5
+      ],
+      2,
+      2
+    ]
+  ],
+  "steps": {
+    "5": [
+      [
+        0,
+        1,
+        2,
+        1,
+        0,
+        3,
+        4,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        1,
+        0,
+        3,
+        4,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        1,
+        3,
+        4,
+        0,
+        1,
+        2,
+        3,
+        2,
+        1,
+        4,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        1,
+        3,
+        2,
+        4,
+        0,
+        1,
+        2,
+        3,
+        2,
+        1,
+        0,
+        4,
+        0,
+        1,
+        3,
+        2,
+        1,
+        0,
+        4,
+        0,
+        3,
+        2,
+        1,
+        4,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        1,
+        3,
+        4,
+        0,
+        1,
+        3,
+        2,
+        1,
+        0,
+        4,
+        0,
+        1,
+        3,
+        2,
+        1,
+        4,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        1,
+        3,
+        2,
+        4,
+        0,
+        1,
+        2,
+        3,
+        2,
+        1,
+        0,
+        4,
+        0,
+        1,
+        2,
+        3,
+        2,
+        1,
+        0,
+        4,
+        0,
+        1,
+        3,
+        2,
+        1,
+        0,
+        4,
+        0,
+        3,
+        2,
+        1,
+        4,
+        3
+      ],
+      [],
+      [
+        0,
+        1,
+        2,
+        1,
+        0,
+        3,
+        4,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        1,
+        0,
+        3,
+        4,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        1,
+        0,
+        3,
+        4,
+        3
+      ],
+      [
+        0,
+        2,
+        1,
+        3,
+        2,
+        4,
+        0,
+        3,
+        2,
+        1,
+        4,
+        3
+      ]
+    ],
+    "10": [
+      [
+        0,
+        1,
+        2,
+        1,
+        0,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        1,
+        0,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        1,
+        3,
+        2,
+        4,
+        3,
+        5,
+        4,
+        6,
+        5,
+        7,
+        6,
+        8,
+        7,
+        9,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0,
+        9,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0,
+        9,
+        0,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0,
+        9,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        1,
+        3,
+        2,
+        4,
+        3,
+        5,
+        4,
+        6,
+        5,
+        7,
+        6,
+        8,
+        7,
+        9,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0,
+        9,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0,
+        9,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0,
+        9,
+        0,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3
+      ],
+      [],
+      [
+        0,
+        1,
+        2,
+        1,
+        0,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        1,
+        0,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        1,
+        0,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3
+      ],
+      [
+        0,
+        2,
+        1,
+        3,
+        2,
+        4,
+        3,
+        5,
+        4,
+        6,
+        5,
+        7,
+        6,
+        8,
+        7,
+        9,
+        0,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3
+      ]
+    ]
+  },
+  "order": "++ -+ +- --",
+  "widths": {
+    "1": {
+      "order": [
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "1/2",
+          "0",
+          "1/2",
+          "0"
+        ],
+        [
+          "3/8",
+          "1/8",
+          "1/8",
+          "3/8"
+        ],
+        [
+          "3/8",
+          "1/8",
+          "1/8",
+          "3/8"
+        ],
+        [
+          "3/8",
+          "1/8",
+          "1/8",
+          "3/8"
+        ],
+        [
+          "3/8",
+          "1/8",
+          "1/8",
+          "3/8"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "3/8",
+          "1/8",
+          "1/8",
+          "3/8"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "3/8",
+          "1/8",
+          "1/8",
+          "3/8"
+        ],
+        [
+          "3/8",
+          "1/8",
+          "1/8",
+          "3/8"
+        ]
+      ],
+      "decoded": {
+        "weak": {
+          "witness": "0",
+          "parent": "0",
+          "difference": "0",
+          "whole": true
+        },
+        "direct": {
+          "perfect": [
+            false,
+            true
+          ],
+          "whole": true
+        },
+        "equalities": [
+          "1",
+          "1",
+          "1"
+        ],
+        "lower": "0",
+        "costs": [
+          "0",
+          "0"
+        ],
+        "idle": [
+          "1",
+          "1",
+          "1"
+        ],
+        "matches": true
+      },
+      "controls": {
+        "same_halves": {
+          "weak": {
+            "witness": "3/2",
+            "parent": "0",
+            "difference": "1",
+            "whole": false
+          },
+          "direct": {
+            "perfect": [
+              false,
+              false
+            ],
+            "whole": false
+          },
+          "equalities": [
+            "0",
+            "1",
+            "1"
+          ],
+          "lower": "0",
+          "costs": [
+            "1",
+            "1"
+          ],
+          "idle": [
+            "1",
+            "1",
+            "1"
+          ],
+          "matches": false
+        },
+        "per_load_shift": {
+          "weak": {
+            "witness": "3/2",
+            "parent": "1",
+            "difference": "0",
+            "whole": false
+          },
+          "direct": {
+            "perfect": [
+              false,
+              false
+            ],
+            "whole": false
+          },
+          "equalities": [
+            "0",
+            "1",
+            "1"
+          ],
+          "lower": "0",
+          "costs": [
+            "1",
+            "1"
+          ],
+          "idle": [
+            "1",
+            "1",
+            "1"
+          ],
+          "matches": false
+        },
+        "whole_colour": {
+          "weak": {
+            "witness": "0",
+            "parent": "0",
+            "difference": "0",
+            "whole": true
+          },
+          "direct": {
+            "perfect": [
+              false,
+              true
+            ],
+            "whole": true
+          },
+          "equalities": [
+            "1",
+            "1",
+            "1"
+          ],
+          "lower": "0",
+          "costs": [
+            "1",
+            "1"
+          ],
+          "idle": [
+            "1",
+            "1",
+            "1"
+          ],
+          "matches": false
+        },
+        "opposite_colour": {
+          "weak": {
+            "witness": "0",
+            "parent": "0",
+            "difference": "0",
+            "whole": true
+          },
+          "direct": {
+            "perfect": [
+              false,
+              true
+            ],
+            "whole": true
+          },
+          "equalities": [
+            "1",
+            "1",
+            "1"
+          ],
+          "lower": "0",
+          "costs": [
+            "0",
+            "1"
+          ],
+          "idle": [
+            "1",
+            "1",
+            "1"
+          ],
+          "matches": false
+        },
+        "unequal_colours": {
+          "weak": {
+            "witness": "0",
+            "parent": "0",
+            "difference": "0",
+            "whole": true
+          },
+          "direct": {
+            "perfect": [
+              false,
+              true
+            ],
+            "whole": true
+          },
+          "equalities": [
+            "1",
+            "1",
+            "0"
+          ],
+          "lower": "0",
+          "costs": [
+            "0",
+            "0"
+          ],
+          "idle": [
+            "1",
+            "1",
+            "1"
+          ],
+          "matches": false
+        },
+        "half_colour": {
+          "weak": {
+            "witness": "0",
+            "parent": "0",
+            "difference": "0",
+            "whole": true
+          },
+          "direct": {
+            "perfect": [
+              false,
+              true
+            ],
+            "whole": true
+          },
+          "equalities": [
+            "1",
+            "1",
+            "1"
+          ],
+          "lower": "0",
+          "costs": [
+            "1",
+            "1"
+          ],
+          "idle": [
+            "1",
+            "1",
+            "1"
+          ],
+          "matches": false
+        },
+        "twice_gain": {
+          "weak": {
+            "witness": "0",
+            "parent": "0",
+            "difference": "0",
+            "whole": true
+          },
+          "direct": {
+            "perfect": [
+              false,
+              true
+            ],
+            "whole": true
+          },
+          "equalities": [
+            "1",
+            "1",
+            "1"
+          ],
+          "lower": "0",
+          "costs": [
+            "0",
+            "0"
+          ],
+          "idle": [
+            "1",
+            "1",
+            "1"
+          ],
+          "matches": true
+        },
+        "zero": {
+          "weak": {
+            "witness": "0",
+            "parent": "1",
+            "difference": "1",
+            "whole": false
+          },
+          "direct": {
+            "perfect": [
+              true,
+              true
+            ],
+            "whole": false
+          },
+          "equalities": [
+            "1",
+            "1",
+            "1"
+          ],
+          "lower": "1",
+          "costs": [
+            "0",
+            "0"
+          ],
+          "idle": [
+            "1",
+            "1",
+            "1"
+          ],
+          "matches": false
+        },
+        "quarters": {
+          "weak": {
+            "witness": "1",
+            "parent": "0",
+            "difference": "0",
+            "whole": false
+          },
+          "direct": {
+            "perfect": [
+              false,
+              false
+            ],
+            "whole": false
+          },
+          "equalities": [
+            "0",
+            "1",
+            "1"
+          ],
+          "lower": "0",
+          "costs": [
+            "1",
+            "1"
+          ],
+          "idle": [
+            "1",
+            "1",
+            "1"
+          ],
+          "matches": false
+        },
+        "relabelled": {
+          "weak": {
+            "witness": "0",
+            "parent": "0",
+            "difference": "0",
+            "whole": true
+          },
+          "direct": {
+            "perfect": [
+              true,
+              false
+            ],
+            "whole": true
+          },
+          "equalities": [
+            "0",
+            "1",
+            "1"
+          ],
+          "lower": "1",
+          "costs": [
+            "3/2",
+            "1"
+          ],
+          "idle": [
+            "1",
+            "1",
+            "1"
+          ],
+          "matches": false
+        },
+        "integer_halves": {
+          "weak": {
+            "witness": "3/2",
+            "parent": "0",
+            "difference": "1",
+            "whole": false
+          },
+          "direct": {
+            "perfect": [
+              false,
+              false
+            ],
+            "whole": false
+          },
+          "equalities": [
+            "0",
+            "1",
+            "1"
+          ],
+          "lower": "0",
+          "costs": [
+            "1",
+            "1"
+          ],
+          "idle": [
+            "1",
+            "1",
+            "1"
+          ],
+          "matches": false
+        },
+        "matched_quarters": {
+          "weak": {
+            "witness": "1",
+            "parent": "0",
+            "difference": "0",
+            "whole": false
+          },
+          "direct": {
+            "perfect": [
+              false,
+              false
+            ],
+            "whole": false
+          },
+          "equalities": [
+            "0",
+            "1",
+            "1"
+          ],
+          "lower": "0",
+          "costs": [
+            "1",
+            "1"
+          ],
+          "idle": [
+            "1",
+            "1",
+            "1"
+          ],
+          "matches": false
+        },
+        "reversed_double": {
+          "weak": {
+            "witness": "0",
+            "parent": "0",
+            "difference": "0",
+            "whole": true
+          },
+          "direct": {
+            "perfect": [
+              false,
+              false
+            ],
+            "whole": false
+          },
+          "equalities": [
+            "1",
+            "1",
+            "1"
+          ],
+          "lower": "0",
+          "costs": [
+            "0",
+            "0"
+          ],
+          "idle": [
+            "1",
+            "1",
+            "1"
+          ],
+          "matches": false
+        },
+        "fourfold": {
+          "weak": {
+            "witness": "0",
+            "parent": "0",
+            "difference": "0",
+            "whole": true
+          },
+          "direct": {
+            "perfect": [
+              false,
+              true
+            ],
+            "whole": true
+          },
+          "equalities": [
+            "1",
+            "1",
+            "1"
+          ],
+          "lower": "0",
+          "costs": [
+            "0",
+            "0"
+          ],
+          "idle": [
+            "1",
+            "1",
+            "1"
+          ],
+          "matches": true
+        },
+        "integer_quarters": {
+          "weak": {
+            "witness": "1",
+            "parent": "0",
+            "difference": "0",
+            "whole": false
+          },
+          "direct": {
+            "perfect": [
+              false,
+              false
+            ],
+            "whole": false
+          },
+          "equalities": [
+            "0",
+            "1",
+            "1"
+          ],
+          "lower": "0",
+          "costs": [
+            "1",
+            "1"
+          ],
+          "idle": [
+            "1",
+            "1",
+            "1"
+          ],
+          "matches": false
+        },
+        "record_path": {
+          "weak": {
+            "witness": "1",
+            "parent": "0",
+            "difference": "0",
+            "whole": false
+          },
+          "direct": {
+            "perfect": [
+              false,
+              false
+            ],
+            "whole": false
+          },
+          "equalities": [
+            "0",
+            "0",
+            "0"
+          ],
+          "lower": "0",
+          "costs": [
+            "1",
+            "1"
+          ],
+          "idle": [
+            "0",
+            "0",
+            "0"
+          ],
+          "matches": false
+        }
+      }
+    },
+    "13": {
+      "order": [
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "23/26",
+          "0",
+          "3/26",
+          "0"
+        ],
+        [
+          "43/52",
+          "3/52",
+          "3/52",
+          "3/52"
+        ],
+        [
+          "17/26",
+          "3/26",
+          "3/26",
+          "3/26"
+        ],
+        [
+          "10/13",
+          "1/13",
+          "1/13",
+          "1/13"
+        ],
+        [
+          "59/104",
+          "1/8",
+          "1/8",
+          "19/104"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "43/52",
+          "3/52",
+          "3/52",
+          "3/52"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "43/52",
+          "3/52",
+          "3/52",
+          "3/52"
+        ],
+        [
+          "17/26",
+          "3/26",
+          "3/26",
+          "3/26"
+        ]
+      ],
+      "decoded": {
+        "weak": {
+          "witness": "0",
+          "parent": "10/13",
+          "difference": "10/13",
+          "whole": true
+        },
+        "direct": {
+          "perfect": [
+            false,
+            true
+          ],
+          "whole": true
+        },
+        "equalities": [
+          "1",
+          "1",
+          "1"
+        ],
+        "lower": "10/13",
+        "costs": [
+          "0",
+          "0"
+        ],
+        "idle": [
+          "1",
+          "1",
+          "1"
+        ],
+        "matches": true
+      },
+      "controls": {
+        "same_halves": {
+          "weak": {
+            "witness": "3/13",
+            "parent": "10/13",
+            "difference": "1",
+            "whole": false
+          },
+          "direct": {
+            "perfect": [
+              false,
+              false
+            ],
+            "whole": false
+          },
+          "equalities": [
+            "0",
+            "1",
+            "1"
+          ],
+          "lower": "0",
+          "costs": [
+            "43/26",
+            "3/2"
+          ],
+          "idle": [
+            "1",
+            "1",
+            "1"
+          ],
+          "matches": false
+        },
+        "per_load_shift": {
+          "weak": {
+            "witness": "3/13",
+            "parent": "1",
+            "difference": "10/13",
+            "whole": false
+          },
+          "direct": {
+            "perfect": [
+              false,
+              false
+            ],
+            "whole": false
+          },
+          "equalities": [
+            "0",
+            "1",
+            "1"
+          ],
+          "lower": "0",
+          "costs": [
+            "7/13",
+            "17/26"
+          ],
+          "idle": [
+            "1",
+            "1",
+            "1"
+          ],
+          "matches": false
+        },
+        "whole_colour": {
+          "weak": {
+            "witness": "0",
+            "parent": "10/13",
+            "difference": "10/13",
+            "whole": true
+          },
+          "direct": {
+            "perfect": [
+              false,
+              true
+            ],
+            "whole": true
+          },
+          "equalities": [
+            "1",
+            "1",
+            "1"
+          ],
+          "lower": "10/13",
+          "costs": [
+            "17/26",
+            "1/2"
+          ],
+          "idle": [
+            "1",
+            "1",
+            "1"
+          ],
+          "matches": false
+        },
+        "opposite_colour": {
+          "weak": {
+            "witness": "0",
+            "parent": "10/13",
+            "difference": "10/13",
+            "whole": true
+          },
+          "direct": {
+            "perfect": [
+              false,
+              true
+            ],
+            "whole": true
+          },
+          "equalities": [
+            "1",
+            "1",
+            "1"
+          ],
+          "lower": "10/13",
+          "costs": [
+            "0",
+            "2/13"
+          ],
+          "idle": [
+            "1",
+            "1",
+            "1"
+          ],
+          "matches": false
+        },
+        "unequal_colours": {
+          "weak": {
+            "witness": "0",
+            "parent": "10/13",
+            "difference": "10/13",
+            "whole": true
+          },
+          "direct": {
+            "perfect": [
+              false,
+              true
+            ],
+            "whole": true
+          },
+          "equalities": [
+            "1",
+            "1",
+            "0"
+          ],
+          "lower": "10/13",
+          "costs": [
+            "0",
+            "0"
+          ],
+          "idle": [
+            "1",
+            "1",
+            "1"
+          ],
+          "matches": false
+        },
+        "half_colour": {
+          "weak": {
+            "witness": "0",
+            "parent": "10/13",
+            "difference": "10/13",
+            "whole": true
+          },
+          "direct": {
+            "perfect": [
+              false,
+              true
+            ],
+            "whole": true
+          },
+          "equalities": [
+            "1",
+            "1",
+            "1"
+          ],
+          "lower": "10/13",
+          "costs": [
+            "37/26",
+            "31/26"
+          ],
+          "idle": [
+            "1",
+            "1",
+            "1"
+          ],
+          "matches": false
+        },
+        "twice_gain": {
+          "weak": {
+            "witness": "0",
+            "parent": "7/13",
+            "difference": "7/13",
+            "whole": true
+          },
+          "direct": {
+            "perfect": [
+              false,
+              true
+            ],
+            "whole": true
+          },
+          "equalities": [
+            "1",
+            "1",
+            "1"
+          ],
+          "lower": "7/13",
+          "costs": [
+            "0",
+            "0"
+          ],
+          "idle": [
+            "1",
+            "1",
+            "1"
+          ],
+          "matches": true
+        },
+        "zero": {
+          "weak": {
+            "witness": "0",
+            "parent": "1",
+            "difference": "1",
+            "whole": false
+          },
+          "direct": {
+            "perfect": [
+              true,
+              true
+            ],
+            "whole": false
+          },
+          "equalities": [
+            "1",
+            "1",
+            "1"
+          ],
+          "lower": "1",
+          "costs": [
+            "0",
+            "0"
+          ],
+          "idle": [
+            "1",
+            "1",
+            "1"
+          ],
+          "matches": false
+        },
+        "quarters": {
+          "weak": {
+            "witness": "3/13",
+            "parent": "7/13",
+            "difference": "10/13",
+            "whole": false
+          },
+          "direct": {
+            "perfect": [
+              false,
+              false
+            ],
+            "whole": false
+          },
+          "equalities": [
+            "0",
+            "1",
+            "1"
+          ],
+          "lower": "0",
+          "costs": [
+            "3/13",
+            "2/13"
+          ],
+          "idle": [
+            "1",
+            "1",
+            "1"
+          ],
+          "matches": false
+        },
+        "relabelled": {
+          "weak": {
+            "witness": "0",
+            "parent": "10/13",
+            "difference": "10/13",
+            "whole": true
+          },
+          "direct": {
+            "perfect": [
+              true,
+              false
+            ],
+            "whole": true
+          },
+          "equalities": [
+            "10/13",
+            "1",
+            "1"
+          ],
+          "lower": "1",
+          "costs": [
+            "3/13",
+            "3/13"
+          ],
+          "idle": [
+            "1",
+            "1",
+            "1"
+          ],
+          "matches": false
+        },
+        "integer_halves": {
+          "weak": {
+            "witness": "6/13",
+            "parent": "7/13",
+            "difference": "1",
+            "whole": false
+          },
+          "direct": {
+            "perfect": [
+              false,
+              false
+            ],
+            "whole": false
+          },
+          "equalities": [
+            "10/13",
+            "1",
+            "1"
+          ],
+          "lower": "10/13",
+          "costs": [
+            "3/13",
+            "9/26"
+          ],
+          "idle": [
+            "1",
+            "1",
+            "1"
+          ],
+          "matches": false
+        },
+        "matched_quarters": {
+          "weak": {
+            "witness": "3/13",
+            "parent": "7/13",
+            "difference": "10/13",
+            "whole": false
+          },
+          "direct": {
+            "perfect": [
+              false,
+              false
+            ],
+            "whole": false
+          },
+          "equalities": [
+            "0",
+            "1",
+            "1"
+          ],
+          "lower": "0",
+          "costs": [
+            "31/26",
+            "1"
+          ],
+          "idle": [
+            "1",
+            "1",
+            "1"
+          ],
+          "matches": false
+        },
+        "reversed_double": {
+          "weak": {
+            "witness": "0",
+            "parent": "10/13",
+            "difference": "10/13",
+            "whole": true
+          },
+          "direct": {
+            "perfect": [
+              false,
+              false
+            ],
+            "whole": false
+          },
+          "equalities": [
+            "1",
+            "1",
+            "1"
+          ],
+          "lower": "10/13",
+          "costs": [
+            "0",
+            "0"
+          ],
+          "idle": [
+            "1",
+            "1",
+            "1"
+          ],
+          "matches": false
+        },
+        "fourfold": {
+          "weak": {
+            "witness": "0",
+            "parent": "1/13",
+            "difference": "1/13",
+            "whole": true
+          },
+          "direct": {
+            "perfect": [
+              false,
+              true
+            ],
+            "whole": true
+          },
+          "equalities": [
+            "1",
+            "1",
+            "1"
+          ],
+          "lower": "1/13",
+          "costs": [
+            "0",
+            "0"
+          ],
+          "idle": [
+            "1",
+            "1",
+            "1"
+          ],
+          "matches": true
+        },
+        "integer_quarters": {
+          "weak": {
+            "witness": "1/2",
+            "parent": "1/13",
+            "difference": "7/13",
+            "whole": false
+          },
+          "direct": {
+            "perfect": [
+              false,
+              false
+            ],
+            "whole": false
+          },
+          "equalities": [
+            "10/13",
+            "1",
+            "1"
+          ],
+          "lower": "4/13",
+          "costs": [
+            "3/13",
+            "3/13"
+          ],
+          "idle": [
+            "1",
+            "1",
+            "1"
+          ],
+          "matches": false
+        },
+        "record_path": {
+          "weak": {
+            "witness": "1",
+            "parent": "0",
+            "difference": "0",
+            "whole": false
+          },
+          "direct": {
+            "perfect": [
+              false,
+              false
+            ],
+            "whole": false
+          },
+          "equalities": [
+            "0",
+            "0",
+            "0"
+          ],
+          "lower": "0",
+          "costs": [
+            "1",
+            "1"
+          ],
+          "idle": [
+            "0",
+            "0",
+            "0"
+          ],
+          "matches": false
+        }
+      }
+    }
+  }
+}

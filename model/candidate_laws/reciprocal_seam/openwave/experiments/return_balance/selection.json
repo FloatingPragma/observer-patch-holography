@@ -1,0 +1,116 @@
+{
+  "manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "wasm": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916",
+  "material_sha256": "ca03354f793fbb2cacd88150eb2b68b4325d9f1f3f96fbabdbd77da40369d70b",
+  "terms": 153,
+  "rank": {
+    "material": 1,
+    "plus_equal_colour_and_trace": 4,
+    "plus_scale": 5
+  },
+  "reduced": [
+    [
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "4"
+    ],
+    [
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "4"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "4"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "1",
+      "1",
+      "0",
+      "-12"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1",
+      "-12"
+    ]
+  ],
+  "entries": [
+    169,
+    16,
+    16
+  ],
+  "alternatives": {
+    "fourfold": {
+      "q": [
+        0,
+        4,
+        4,
+        4,
+        0,
+        -12,
+        -12
+      ],
+      "unequal_entries": [
+        0,
+        0,
+        0
+      ],
+      "witness": "0"
+    },
+    "integer_quarters": {
+      "q": [
+        0,
+        4,
+        4,
+        4,
+        -3,
+        -9,
+        -12
+      ],
+      "unequal_entries": [
+        0,
+        0,
+        0
+      ],
+      "witness": "1"
+    },
+    "equal_halves": {
+      "q": [
+        0,
+        4,
+        4,
+        4,
+        -6,
+        -6,
+        -12
+      ],
+      "unequal_entries": [
+        46,
+        8,
+        12
+      ],
+      "witness": "3/2"
+    }
+  }
+}
