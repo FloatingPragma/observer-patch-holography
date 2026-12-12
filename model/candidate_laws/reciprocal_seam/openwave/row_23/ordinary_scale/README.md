@@ -1,5 +1,7 @@
 # One ordinary launch tests 26 frequency strengths
 
+**[Can a charge move with no change in total field work?](../dressed_scale/README.md)** Combine two ordinary openings. Either transfer alone changes the total field work. Both can occur together for zero field work in about 23% of all trials. Fluctuations in the full work readings predict all 27 rates on a held preparation. Reversing one opening moves the deepest dip from frequency line 7 to 24. All 26 calibrated strengths are equal. The measured interaction explains the dip without establishing intrinsic running.
+
 **Two transfers look positively associated in one frequency band and negatively associated in another.** This happens for 25 of 28 pairs when the observers ask about trials with no radiation in the band. Before sorting the trials, the locations are independent. The sign change comes from adding two waves before testing for radiation.
 
 One full-band radiation bit per trial and eight location reports fix all 26 power gains in the comparison below. **Every gain is one.** An independent work comparison gives the same answer. No return, phase mask, booked transfer or intervention during propagation enters the calculation.

@@ -1,5 +1,12 @@
 # What the 31 OpenWave grades measure
 
+## Which answers survive exact isolation?
+
+* **04 · Demonstrated for the radiative packet, expected ⚠️.** A [private preparation](row_04/private_signal/README.md) removes the timed replacement ambiguity for measurement followed by fresh preparation. The smallest excess for the relay exceeds the calibrated allowance by more than 90,000 times. Disclosure before release or control of the detector defeats the test. Single-quantum transfer on the ordinary pair has a lower bound of 85.95% with the stated errors.
+* **13 · Partial, expected ⚠️.** The [whole-sphere comparison](row_13/isolated_groups/README.md) excludes separation into three intact groups on A and B at the exact released energies even with arbitrarily many occupied modes. C has an equal-price split. A change of neutral occupancy can destroy a group. [Eight clock comparisons](row_13/isolated_groups/CLOCKS.md) resolve both more and less expensive splits under the stated calibrations.
+* **14 · Partial, expected 🚧.** The [local comparison](row_14/isolated_response/README.md) detects the contribution of the neighbouring colours on six configurations and distinguishes a fitted two-contact alternative on a broken group. A and B above have opposite stationary orders. The common charge offset remains undetermined on balanced copies.
+* **23 · Partial, expected 🚧.** The [joint transfer](row_23/dressed_scale/README.md) shows a signed interaction using the complete work distribution. It predicts all 27 held rates, including the dip near line seven. The measured strength remains constant. A changed gain can pass a single opening and fail the joint comparison.
+
 ## Which colour preparation has the joint signal?
 
 **13 · Partial, expected ⚠️ and 14 · Partial, expected 🚧.** The [missing-colour comparison](row_13/colour_selection/collisions/README.md) detects all 192 false alternatives among the retained reference choices. On the same odd support the summed pair agreement probabilities across the first two settings must reach at least 2/3 if one contact is independent of the others, even allowing mixtures over the split. All three independent require at least one. The [native audit](row_13/colour_selection/collisions/NATIVE.md) establishes when those restrictions apply. A [six-pulse programme](row_13/colour_selection/collisions/CALIBRATION.md) realizes each additional setting with adjustable angles. Physical calibration and source preparation remain supplied. Separation and opposite stationary orderings remain possible.

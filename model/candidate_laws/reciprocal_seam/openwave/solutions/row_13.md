@@ -1,5 +1,7 @@
 # Row 13 · Baryons: bound state (p, n)
 
+**[Can three intact groups separate at the same energy?](../row_13/isolated_groups/README.md)** After two ordinary openings, exact field energy and ten loads keep the six colour holders connected on two preparations. No collective move can separate three intact groups there. A third preparation allows a split at exactly the same energy. A neutral member can leave at zero field cost and destroy a group. A split can also cost less. The nearest difference on the first preparation is about 0.000000000529. Protection under exact isolation alone cannot establish full binding.
+
 **[Can two contacts at a time verify the joint colour signal?](../row_13/colour_selection/collisions/README.md)** After the three odd reports, ask each of two contacts which colour is missing. The joint signal predicts they always name different colours. Four questions in two calibrated settings suffice at exact precision. Every three-question choice leaves alternatives. All 192 lookalikes from the reference test sometimes name the same colour. Repeating one setting under different names can hide these matches. Ordinary repairs alone preserve every independent colour input. This test checks the supplied preparation.
 
 **[Can three local comparisons select the joint colour signal?](../row_13/colour_selection/README.md)** Shuffle three identical coherent pairs among six holders. Three local exchange tests select the joint colour signal on 2/135 of attempts. The same rule works on both preparations used to compare stationary costs. On all eight successful layouts a phase change can leave every exchange frequency unchanged. A second colour setting catches it every time. Independent single colours alone cannot supply the signal. Free binding remains open.
@@ -120,7 +122,7 @@ their own journals, under the law's own process, find the same composite.
    ([row 13](../row_13/README.md)). The all-red control at the same occupations reads 95 and 175/2, six units lower and
    also bound ([tagged composites, L32](../row_13/TAGGED_COMPOSITES.md)): binding on this meter is not
    colour-specific. Tags, chamber, pairing, herald and generator are supplied.
-5. **open (first open link)** The three constituents identified from records of the composite. For every state in the
+5. **Measured on the sharp launches, open for the earlier uniform comparison.** On [A, B and C](../row_13/isolated_groups/README.md) the joint colour readings and unique assignment of weak reports identify three connected triples on every opening outcome. The following limitation concerns the earlier pairing test alone. For every state in the
    six-colour singlet space a uniformly chosen pairing passes the three odd-pair tests with probability exactly 1/5,
    and the best observer identifies a hidden pairing with probability at most 1/3 ([pairing](../row_13/PAIRING.md)).
    A two-triple singlet ε_abc ε_def passes with the same 1/5 (per-matching values 0 and 1/3), so the reading
@@ -134,7 +136,7 @@ their own journals, under the law's own process, find the same composite.
    equal inventory (link 12), and coloured controls are accepted in the same classes as the singlet (link 11). A
    colour-specific binding needs an ingredient this generator lacks, for example the exchange sign of identical stocks
    that [row 07](row_07.md) asks for. No registered part of the law supplies it (E13 below).
-8. **open** Persistence under the law's own process. Ordinary service keeps the stocks quiet, and isolated stock
+8. **Partial** under exact isolation. The [all-sector comparison](../row_13/isolated_groups/README.md) protects the connected colour holders on A and B, with no restriction on operation width. An upper can still leave without changing any electric reading. Full persistence and binding under the law’s own process remain open. Ordinary service keeps the stocks quiet, and isolated stock
    controls persist too ([transfer, L21](../row_13/TRANSFER.md)), so native persistence does not test binding.
    Complete booked transfer passes a disconnected occupancy (least peak means 182 and 191). The registered primary
    service is the identity on every vacancy and single stock (36 of 36 columns) and keeps bound and fragmented layouts

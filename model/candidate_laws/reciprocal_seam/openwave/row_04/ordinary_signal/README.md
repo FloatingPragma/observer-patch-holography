@@ -1,5 +1,7 @@
 # Can a distant pair tell a continuing pulse from a replacement?
 
+**[Can a relay replace a pulse when the appointment is public?](../private_signal/README.md)** Keep the starting side of a transfer private until 52 and 56 commit their readings. A relay that measures the released radiation and makes a replacement can match every average. Even with the arrival time it adds detectable noise. The relay must leave at least 0.007371 excess occupation, against an allowance of 0.00000008. A copy of the initial gradient can reveal the choice. The calibrated receiver and a private source remain essential.
+
 **A single final electric read per trial suffices under the calibrated field law.** 52–56 keeps every outcome of two ordinary openings. It recovers **0.01477598** as the probability per attempt for one quantum in the travelling direction and none elsewhere. A blind relay that measures the incoming radiation and makes a fresh pulse cannot reproduce both adjacent ages. A relay told the age can. The inference uses repeated preparations, a calibrated clock comparison and many detector settings. No owner sends its opening outcome.
 
 [Choices](DESIGN.md) · [Calculation](measure.py) · [Receipt](result.json) · [Checks](test_measure.py)

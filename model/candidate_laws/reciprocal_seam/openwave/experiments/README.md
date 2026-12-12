@@ -1,5 +1,17 @@
 # Minimal experiments named by the row solutions
 
+## What can observers infer when no work changes hands?
+
+[Four comparisons and the finite clocks](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
+
+* [04 · Can a relay replace a pulse when the appointment is public?](../row_04/private_signal/README.md) Keep the starting side of a transfer private until 52 and 56 commit their readings. A relay that measures the released radiation and makes a replacement can match every average. Even with the arrival time it adds detectable noise. The relay must leave at least 0.007371 excess occupation, against an allowance of 0.00000008. A copy of the initial gradient can reveal the choice. The calibrated receiver and a private source remain essential.
+
+* [13 and 14 · Can three intact groups separate at the same energy?](../row_13/isolated_groups/README.md) After two ordinary openings, exact field energy and ten loads keep the six colour holders connected on two preparations. No collective move can separate three intact groups there. A third preparation allows a split at exactly the same energy. A neutral member can leave at zero field cost and destroy a group. A split can also cost less. The nearest difference on the first preparation is about 0.000000000529. Protection under exact isolation alone cannot establish full binding.
+
+* [14 · Can one pair isolate the part of the price that changes with the nine?](../row_14/isolated_response/README.md) Observers 48 and 44 distinguish six ways to prepare the nine without reading the other opening. Moving a colour from 46 to 69 lowers the extra stationary cost of the neutral pattern by 0.038099 on three backgrounds. A rule reaching two contacts can mimic all six readings. A separate move from 53 to 73 exposes the difference. The comparison leaves a common price per charge undetermined, so the isolated mass order remains open.
+
+* [23 · Can a charge move with no change in total field work?](../row_23/dressed_scale/README.md) Combine two ordinary openings. Either transfer alone changes the total field work. Both can occur together for zero field work in about 23% of all trials. Fluctuations in the full work readings predict all 27 rates on a held preparation. Reversing one opening moves the deepest dip from frequency line 7 to 24. All 26 calibrated strengths are equal. The measured interaction explains the dip without establishing intrinsic running.
+
 **[Can two contacts at a time verify the joint colour signal?](../row_13/colour_selection/collisions/README.md)** After the three odd reports, ask each of two contacts which colour is missing. The joint signal predicts they always name different colours. Four questions in two calibrated settings suffice at exact precision. Every three-question choice leaves alternatives. All 192 lookalikes from the reference test sometimes name the same colour. Repeating one setting under different names can hide these matches. Ordinary repairs alone preserve every independent colour input. This test checks the supplied preparation.
 
 ## Which signals can observers check without reversing the opening?

@@ -1,5 +1,7 @@
 # Row 4 · Particle stability in free evolution
 
+**[Can a relay replace a pulse when the appointment is public?](private_signal/README.md)** Keep the starting side of a transfer private until 52 and 56 commit their readings. A relay that measures the released radiation and makes a replacement can match every average. Even with the arrival time it adds detectable noise. The relay must leave at least 0.007371 excess occupation, against an allowance of 0.00000008. A copy of the initial gradient can reveal the choice. The calibrated receiver and a private source remain essential.
+
 **[Can one pair follow a signal without choosing the launch?](ordinary_signal/README.md)** After two ordinary openings, holders 52 and 56 compare electric readings from fresh copies. Keeping even the silent trials gives a predicted 1.4776% chance of exactly one travelling quantum. No reversal or launch announcement is needed. A relay that measures and replaces the pulse without knowing its age fails the comparison. A relay told the age can pass. Clock, ground and receiver calibration remain supplied.
 
 **[Can one local kick test how a charge signal travels?](local_input/README.md)** At 52–56 one electric kick per illuminated trial tests whether radiation travels differently for two charge locations. A change invisible on empty input is detected even when all frequencies stay fixed. A delayed check reveals when a change disappears after thirteen records. The test needs calibrated contacts and a trusted reversal. The ordinary response shows no relative rotation.

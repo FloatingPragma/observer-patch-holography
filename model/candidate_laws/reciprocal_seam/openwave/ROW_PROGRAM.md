@@ -1,5 +1,10 @@
 # Reciprocal Seam OpenWave row programme
 
+## What is left after the exact energy comparison?
+
+1. **13 and 14.** On [A and B](row_13/isolated_groups/README.md) test whether a measured material contribution charges for loss of an upper even when the electric field is unchanged. Use the same comparison on intact translation and on the equal-energy split C. A common price per load or charge cannot do this. An identified [external work account](row_14/isolated_response/README.md) or calibrated recoil would distinguish rest energy from stationary field work.
+2. **04 and 23.** The [private source](row_04/private_signal/README.md) checks a timed replacement using noise and the [joint transfer](row_23/dressed_scale/README.md) uses fluctuations across two contacts. Test both on the same preparations. A matched linear response can still miss a change visible only in joint quantum comparisons. Require private settings, a held signal and a calibration independent of its score.
+
 ## Which colour records to keep on the next motion test?
 
 On 13 and 14 use the [two-setting comparison](row_13/colour_selection/collisions/README.md) after selection and again on fresh copies at the destination. Preserve every failed opening and require chart pilots before interpreting a zero. Ordinary repairs with classically chosen whole exchanges preserve independent colour inputs. A source claim needs to identify where a coherent resource first enters. Retain the same charge and recoil comparisons on the selected and split controls.

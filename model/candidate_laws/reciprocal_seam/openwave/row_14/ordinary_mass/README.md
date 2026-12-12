@@ -1,5 +1,7 @@
 # Can two ordinary openings give the neutral nine a higher stationary price?
 
+**[Can one pair isolate the part of the price that changes with the nine?](../isolated_response/README.md)** Observers 48 and 44 distinguish six ways to prepare the nine without reading the other opening. Moving a colour from 46 to 69 lowers the extra stationary cost of the neutral pattern by 0.038099 on three backgrounds. A rule reaching two contacts can mimic all six readings. A separate move from 53 to 73 exposes the difference. The comparison leaves a common price per charge undetermined, so the isolated mass order remains open.
+
 **Yes, on one common preparation.** Two local clocks resolve the stationary differences without stopping the radiation or selecting a preferred outcome. Even the cheaper neutral record exceeds the dearer positive record by **0.018216** on the complete chart. The sign survives every fixed fraction of each exterior contact's stationary work. It also survives the addition of a material exchange reading **in the mean**. Moving one prepared colour reverses that mean while preserving all four signed shell profiles. No isolated mass follows.
 
 [Calculation](study.py) · [Readings](result.json) · [Independent real-space replay](test_study.py) · [Prior bridge opening](../../row_13/field_tags/README.md)

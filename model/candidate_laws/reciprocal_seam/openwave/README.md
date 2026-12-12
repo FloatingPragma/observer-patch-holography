@@ -1,5 +1,7 @@
 # Reciprocal Seam OpenWave research
 
+[04 · Can a relay replace a pulse when the appointment is public?](row_04/private_signal/README.md) · [13 and 14 · Can three intact groups separate at the same energy?](row_13/isolated_groups/README.md) · [14 · Can one pair isolate the part of the price that changes with the nine?](row_14/isolated_response/README.md) · [23 · Can a charge move with no change in total field work?](row_23/dressed_scale/README.md)
+
 [04 · Can one pair follow a signal without choosing the launch?](row_04/ordinary_signal/README.md) · [13 and 14 · Can three local comparisons select the joint colour signal?](row_13/colour_selection/README.md) · [14 · Can two ordinary openings give the neutral nine a higher stationary price?](row_14/ordinary_mass/README.md) · [23 · Do different frequency bands need different charge strengths?](row_23/ordinary_scale/README.md)
 
 [04 · Can one local kick test how a charge signal travels?](row_04/local_input/README.md) · [13 and 14 · Can ordinary repairs form both charge patterns on the same nine holders?](row_13/field_tags/README.md) · [14 · Which energy orders survive a distant return?](row_14/sharp_reference/README.md) · [23 · Does the cheapest active charge change another pair’s price?](row_23/dynamic_scale/README.md)
