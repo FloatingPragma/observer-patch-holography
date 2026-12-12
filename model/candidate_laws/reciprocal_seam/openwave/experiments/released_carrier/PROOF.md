@@ -1,0 +1,41 @@
+# What can pass through the primary services?
+
+[Completed material repair](../../../SPEC.md#material-repair-and-booked-measurements) uses a blank work seam per service. [The registered columns](../../../electric.py) return the original two stocks on a quiet contact. Strict repair requires one double and one vacancy and writes two weak singles. The signed collar records the ordered contrast and an independent coin. Electric changes are retained in the same terms. [Material flight](../../row_04/material_flight/README.md) addresses a single launch and [the sharp response](../../row_26/free_probe/sharp_response.md) gives the greedy matching. Here the launch set may be any finite set of owners and the comparison may be joint over all remote receivers.
+
+## An upper bound for arbitrary compact stock preparations
+
+Fix the contact list, any prefix and a finite source set S. Prepare the exterior independently with sharp loads, fixed auxiliary records and a fixed incoming link reference. Keep the stocks in S and all work collars incident on S out of the receivers' hands. No exchange, collar erasure, conditional exposure, source-dependent ballot or later report from S is allowed. The launch can use a reference held for later comparison. The usual home draws are sharp. We also bound their linear extension by the registered completed columns on a coherent input. This extension grants no preparation capability.
+
+**Hidden record lemma.** For a basis preparation of the source, each output term has an unambiguous original source word readable from that hidden subsystem. At an owner without an incident strict collar, take its final stock. At one with an incident strict collar, take the ordered sign, which identifies its original vacancy or double. A strict event turns its two endpoints into singles forever under these services, so each owner has at most one such event. All previous contacts there were identities. The reconstruction holds at every prefix and in each coin, weak and flux branch. This is a support statement. The detector never has to measure those hidden labels.
+
+Distinct original words have orthogonal hidden supports. Thus all cross terms between different source basis words vanish on tracing those records out, even with a held reference R. Among words of the same load pattern, different single codes only ever encounter identity. They leave the same exterior readings. Write P(l) for the projector on source load word l. For any input with reference the remote channel therefore gives
+
+```
+sum over l of  Tr_S[(I_R ⊗ P(l)) ρ_RS]  ⊗  σ(l).
+```
+
+Here σ(l) includes the receiver equipment and every permitted exterior record conditional on l. In particular, two phases of the same load alternatives with the same probabilities give identical receiver statistics. This also holds for source codes with several charged or neutral constituents. It does not cover information already encoded outside S, including in a changed absolute background field.
+
+**Reference test.** Each term is a product across the reference and the remote output. After any remote decoder the overlap with a d-level maximally entangled comparison is at most 1/d. Indeed on a normalized product it is Tr(AᵀB)/d ≤ 1/d, and a mixture obeys the same bound. If the input code has a fixed load word then the remote result is constant and the overlap for a maximally entangled input is exactly 1/d². These statements concern the remote output. Two receivers can encounter a fresh entangled pair locally. Nor do they require quantum transmission to count a classical reading as real.
+
+**Sharper cut bound.** Also hide the input reports on the crossing services. The only crossing information needed to reproduce the exterior is the matching of strict edges across the cut. On the exterior replay every internal contact in order. A quiet crossing is the identity. At a strict crossing the sharp exterior endpoint fixes the opposite input and the registered column gives its fresh output, with the hidden source partner traced out. The partner never encounters another active service. Repeat in order. Thus at most
+
+```
+min(3^|S|, number of matchings of the enrolled cut)
+```
+
+different conditional outputs can be required. Perfectly distinguishable classical labels cannot exceed this count, even using mixtures. Distinct labels need disjoint conditional supports. If an observer reads the peer load on a quiet crossing, the matching alone need not suffice. The broader load-word bound still holds. A later field evolution using internal source seams can also defeat the matching reduction. This argument only treats completed primary comparisons.
+
+**No further steps from a second sweep.** Every remaining vacancy and double survived all contacts unchanged. If two such opposing survivors shared an enrolled link they would have reacted. Repeating the same contacts in any order therefore creates no new strict event. This is a test of the surviving loads with fresh blank work seams, not a claim that a second material sweep is part of the registered release.
+
+## Lower bound and independent authentication
+
+An arm has a source s, an intermediate a and a terminal b. Put the opposed extremes 0,2 on a,b for the positive arm and 2,0 for the negative arm. A matched source reacts with a. When b subsequently compares with a it finds a single, keeps its own extreme and records a quiet contact. If the source does not react, b and a instead make two fresh singles. For a pair of arms the terminal quiet bits are 10, 00 and 01 for a source double, single and vacancy. The first successful reaction leaves the source single. With both arms first in the source's local order, every extreme reacts exactly once. The witness arrangement enforces this condition.
+
+The terminal signature alone is compatible with a single already present at a. On the second geometry, a has exactly three contacts, with z, s and b in that order. Observer z records a quiet comparison as a single with a still extreme. The extreme is certified by a's sharp home report since this is a's first enrolled contact. The terminal b later compares the same a. With b's own incoming extreme opposite to a's certified one, a strict decision means a retained its extreme. A quiet decision implies a became a single at the sole intervening hidden source contact. This inference uses no reconstructed peer load at b. Both arms together determine the original source load. Preceding contacts at z and b can contribute arbitrary loads to their readings. Each order at s is checked on all 3⁷ choices of the incoming loads of s and its two a, b and z observers. The proof uses the local order at a and s, with no equality of reading times across observers. The same reasoning applies to the support of sharp readouts of mixtures.
+
+The geometry realizes all 27 three-site labels. Seven are possible at fixed total load three. They are the idle triple and the permutations of (0,1,2). All seven also have a common total electric charge with the preparations in the receipt. A matched signature therefore reaches the full classical count even with that constraint. Two source sites at fixed total load admit at most three load words, so three sites are minimal for two signed origins and an idle control in this class. We make no minimality claim for the number of other observers.
+
+## Operational boundary
+
+An equivalent terminal experiment keeps only the local load on each link, runs the comparison and prepares a fresh strict product at each successful edge. Indeed for a given sharp word the strict edges are disjoint. Their complete outputs are the product of the registered fresh pair columns with the untouched spectator factors. Such a relay reproduces the authenticated records. Even an arbitrary sharp code at fixed load cannot improve its identification at the far end. A passing sign is positive evidence for transport of a collective **classical disturbance**, with its repeatable origin independently certified on the guarded geometry. At a quiet selected terminal its eventual extreme was present initially and its contact receives zero charge transfer. Stock identity, freely sustained motion, recoil and rest energy each require a further discriminator.
