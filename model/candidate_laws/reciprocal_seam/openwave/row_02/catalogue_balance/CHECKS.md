@@ -12,6 +12,9 @@ The common electric release is `20261203-electric-seams-v1`. Each link gives the
 
 | Measurement | Result | Scope |
 |---|---|---|
+| [Empty receiver](../enclosure/transport/transfer/README.md) | A pulse-free arrival resolves stationary differences 0 and ±1/6 at full contrast | A trial 1/12 at the receiver shifts the nine-wait probability by 0.124. Counting the donor cancels it. |
+| [Passive recoil](../enclosure/pair/recoil/README.md) | On the ten-site pair losing the lower at 7120 costs at least 17/216 in absolute energy mismatch | Assumes fixed material work, an additive mode and no other supply. |
+| [Boost composition](../opposite_boosts/guide/README.md) | Opposite Level 13 guide settings give three where a repeated boost requires more than four | Excludes these sector assignments. No sequential physical boost was recorded. |
 | [Charged circuit](../enclosure/transport/README.md) | Ten exchanges and four waits carry −e and return the field. The moving arm has phase −73/324 | The field predicts the phase. A price per intact pattern would change it, a price per lower cancels. |
 | [Interaction](../enclosure/coupling/README.md) | Five measured drops recover 1/9 before the booking and 1/12 after | A centre-only test would miss the difference. |
 | [Weak turn](../enclosure/turns/README.md) and [local residence](../enclosure/residence/README.md) | A supplied phase standard separates two prices. Programmed pulse counts 97 and 98 are distinguishable | Including the charge reference removes the split. The terminal hands cannot establish an unmatched wait on reunion. |

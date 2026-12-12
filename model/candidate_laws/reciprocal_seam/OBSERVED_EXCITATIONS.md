@@ -352,6 +352,10 @@ At footprint 79044661257994 the original partner selects a lower input and obser
 
 [Four ordinary openings](openwave/row_02/ring_reference/walls/README.md) produce local charges of both signs where neighbouring outcomes differ. Moving a negative boundary through three positions costs the same 27/704 above the uniform pattern. Four boundaries can cost the same as two. The price follows the response between openings.
 
+[An empty receiver](openwave/row_02/enclosure/transport/transfer/README.md) gains the negative single while the balancing charges stay put. Ten booked exchanges and two waits cancel the pulse. Moving the fixed suppliers between trials gives stationary differences of 0, +1/6 and −1/6. The charge's common energy cancels against the donor.
+
+[Passive recoil](openwave/row_02/enclosure/pair/recoil/README.md) on the separated pair would require another store of work under the tested additive balance. [Opposite guide settings](openwave/row_02/opposite_boosts/guide/README.md) give a factor of three where repeated boosts require more than four.
+
 [A complete turn](openwave/row_02/enclosure/transport/README.md) carries −e past each of six contacts and restores every signed field reading on a Level 202 replica. The shortest such circuit uses ten booked exchanges. The [least peak field work](openwave/row_02/enclosure/transport/short/README.md) is 7/36, including the initial 1/12. The loop phase responds to an extra cost of keeping the screening pattern together. Any additional price that the single carries throughout the comparison cancels.
 
 [Five interaction readings](openwave/row_02/enclosure/coupling/README.md) recover the same 1/12 after the partner exchange and 1/9 before it. A [turn of the weak code](openwave/row_02/enclosure/turns/README.md) separates two proposed material prices only with an independently calibrated drive. [Unequal terminal counts](openwave/row_02/enclosure/residence/README.md) do not supply a difference in elapsed time on the reunited arms.

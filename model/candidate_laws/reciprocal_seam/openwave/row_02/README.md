@@ -2,6 +2,10 @@
 
 **Open · expected 🚧.** At [Level 202 footprint 79044661257994](catalogue_balance/README.md), observer 1553752664 and its original partner identify a lower weak return. On a replica the final receiver distinguishes the negative single from a double with the same charge. One charge crossing two links gives the same electric reading as two charges crossing one each, even though the receiver tests distinguish the two preparations. A rest-energy test needs an independent energy balance or calibrated recoil for that same excitation. [Terminal comparison](catalogue_balance/TERMINAL.md) · [Route readings](catalogue_balance/route.json) · [Finite implication](catalogue_balance/Reading.lean)
 
+[An empty receiver](enclosure/transport/transfer/README.md) gains the negative single while the balancing charges stay put. Ten booked exchanges and two waits cancel the pulse. Moving the fixed suppliers between trials gives stationary differences of 0, +1/6 and −1/6. The charge's common energy cancels against the donor.
+
+[Passive recoil](enclosure/pair/recoil/README.md) on the separated pair would require another store of work under the tested additive balance. [Opposite guide settings](opposite_boosts/guide/README.md) give a factor of three where repeated boosts require more than four.
+
 [A complete turn](enclosure/transport/README.md) carries −e past each of six contacts and restores every signed field reading on a Level 202 replica. The shortest such circuit uses ten booked exchanges. The [least peak field work](enclosure/transport/short/README.md) is 7/36, including the initial 1/12. The loop phase responds to an extra cost of keeping the screening pattern together. Any additional price that the single carries throughout the comparison cancels.
 
 [Five interaction readings](enclosure/coupling/README.md) recover the same 1/12 after the partner exchange and 1/9 before it. A [turn of the weak code](enclosure/turns/README.md) separates two proposed material prices only with an independently calibrated drive. [Unequal terminal counts](enclosure/residence/README.md) do not supply a difference in elapsed time on the reunited arms.
