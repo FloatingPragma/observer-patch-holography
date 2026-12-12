@@ -1,5 +1,7 @@
 # What the observer's scale reads with the electric field attached
 
+[Two ways to stop the charge](WEAK_REST.md) give zero initial current within 0.0000005 contacts per neutral exposure for every spin direction. The same electric force distinguishes the two inertias even at fixed gains. The complete range for this family of preparations has endpoints near 2.0443 and 2.0972 exposures per squared contact.
+
 [Acceleration across two open links](WEAK_TRANSIT.md) is positive on every selected spin input. The inverse inertia ranges from .40510 to .41053 in squared contacts per neutral exchange exposure for the pooled preparation. Halving the two gains halves the response.
 
 [The magnetic energy of a circulating negative](WEAK_FLOW.md) gives a coefficient of 1/72 on six contacts across three schedules. It changes to 1/100 around two faces and vanishes with opposite current.

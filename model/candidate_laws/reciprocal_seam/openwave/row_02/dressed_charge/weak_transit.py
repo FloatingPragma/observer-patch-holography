@@ -228,12 +228,12 @@ def unequal(rng, x, chance):
     return dict(counts=records, bounds=bounds)
 
 
-def report(b, incoming, back, spin):
-    rng = np.random.default_rng(SEED)
+def report(b, incoming, back, spin, *, seed=SEED):
+    rng = np.random.default_rng(seed)
     prob = float(np.linalg.norm(incoming)**2)
     x = incoming/sqrt(prob)
     app = apparatus(b)
-    result = dict(seed=SEED, trials=TRIALS, mid=prob, tomography=tomography(rng, x, prob))
+    result = dict(seed=seed, trials=TRIALS, mid=prob, tomography=tomography(rng, x, prob))
     for label, rate in (("unit", 1.), ("half", .5)):
         clock = tally(rng, 1., np.cos(rate))
         z, e = decode(clock)
