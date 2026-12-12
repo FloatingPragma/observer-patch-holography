@@ -1,5 +1,7 @@
 # Can an ordinary charged opening absorb a passing quantum?
 
+**[Can two charge records detect a change in the travelling modes?](../charge_probe/README.md)** A return test compares empty inputs and random one-quantum inputs. With calibrated lossless propagation it can detect a charge-dependent rotation of any of 26 travelling modes. The calculation finds none. Moving one balancing colour reverses the signs of three stationary beats while the calibrated strength stays fixed. These beats do not locate an intrinsic change of strength.
+
 **At 10–11 an incoming quantum can leave no radiation on 1.7728% of attempts. Change only its phases, keeping the power on every frequency unchanged, and the probability becomes zero.** Nevertheless the incident energy still comes through in full on average after subtracting what the opening emits on vacuum. A detector counting disappearances alone could infer a spurious sensitivity to the incident packet.
 
 Two binary measurements distinguish this effect from **any passive loss before the impulse** in the class below. The second test even detects a loss confined to the one direction the zero-probability control misses. The calculation uses an ordinary charge-producing service, with neither a controlled return nor a booked swap. It does not yield intrinsic running or an onset from a charged mass.

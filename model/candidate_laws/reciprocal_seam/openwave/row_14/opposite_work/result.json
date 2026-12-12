@@ -1,0 +1,304 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "input_sha256": "1c67c57f39b674a50b31d582c60963d7085cdfa6ceb5604110f71f4a735fc6a8",
+  "unit": 1000000000000,
+  "exposures": 80,
+  "pairs_per_layout": 13122,
+  "active": [
+    2,
+    12,
+    19,
+    22,
+    45,
+    56,
+    62,
+    63,
+    68,
+    71
+  ],
+  "peak_weights": [
+    12416494507,
+    319008858008,
+    253114673494,
+    39136881725,
+    237846791306,
+    30508026526,
+    56145837720,
+    31688581291,
+    5692425673,
+    14441429750
+  ],
+  "anchors": {
+    "mean": {
+      "average": 532072245208,
+      "maximum": 1586743934531,
+      "penalty": 0,
+      "layouts": {
+        "9": {
+          "neutral": {
+            "rectangle": 119706967684,
+            "body": 601603517173,
+            "opposite": 1148451477271,
+            "interaction": -54547981645,
+            "corrected": 1695507012798,
+            "raw": 2528840346132
+          },
+          "positive": {
+            "rectangle": -683189746468,
+            "body": 534711821906,
+            "opposite": 722360761321,
+            "interaction": 56809568799,
+            "corrected": 1313882152026,
+            "raw": 2480548818693
+          },
+          "fluctuation": 379552760458,
+          "exchange": [
+            {
+              "partner": 24,
+              "whole": -171011674844,
+              "from_body": 92018897878,
+              "from_partner": -263030572722
+            },
+            {
+              "partner": 31,
+              "whole": 256983530915,
+              "from_body": 92018897878,
+              "from_partner": 164964633037
+            }
+          ],
+          "inserted": {
+            "rectangle": -563189746468,
+            "exchange": [
+              -171011674844,
+              136983530915
+            ]
+          },
+          "gap": 66891695266,
+          "critical_penalty": 5978423985
+        },
+        "7": {
+          "neutral": {
+            "rectangle": 119706967684,
+            "body": 580543194411,
+            "opposite": 1148451477271,
+            "interaction": -52714966134,
+            "corrected": 1676279705548,
+            "raw": 2509613038882
+          },
+          "positive": {
+            "rectangle": -683189746468,
+            "body": 526924239770,
+            "opposite": 722360761321,
+            "interaction": 58995489877,
+            "corrected": 1308280490967,
+            "raw": 2474947157634
+          },
+          "fluctuation": 360701060558,
+          "exchange": [
+            {
+              "partner": 24,
+              "whole": -186939667225,
+              "from_body": 76090905497,
+              "from_partner": -263030572722
+            },
+            {
+              "partner": 31,
+              "whole": 241055538534,
+              "from_body": 76090905497,
+              "from_partner": 164964633037
+            }
+          ],
+          "inserted": {
+            "rectangle": -563189746468,
+            "exchange": [
+              -186939667225,
+              121055538534
+            ]
+          },
+          "gap": 53618954642,
+          "critical_penalty": 3741584197
+        }
+      }
+    },
+    "peak": {
+      "average": 776874233801,
+      "maximum": 931350703420,
+      "penalty": 244801988593,
+      "layouts": {
+        "9": {
+          "neutral": {
+            "rectangle": 119706967684,
+            "body": 601603517173,
+            "opposite": 1148451477271,
+            "interaction": -54547981645,
+            "corrected": 1695507012798,
+            "raw": 2528840346132
+          },
+          "positive": {
+            "rectangle": -683189746468,
+            "body": 836053173099,
+            "opposite": 1007568360533,
+            "interaction": -529739381606,
+            "corrected": 1313882152026,
+            "raw": 2480548818693
+          },
+          "fluctuation": 379552760458,
+          "exchange": [
+            {
+              "partner": 24,
+              "whole": -171011674844,
+              "from_body": 134821140367,
+              "from_partner": -305832815210
+            },
+            {
+              "partner": 31,
+              "whole": 256983530915,
+              "from_body": 134821140367,
+              "from_partner": 122162390549
+            }
+          ],
+          "inserted": {
+            "rectangle": -563189746468,
+            "exchange": [
+              -171011674844,
+              136983530915
+            ]
+          },
+          "gap": -234449655926
+        },
+        "7": {
+          "neutral": {
+            "rectangle": 119706967684,
+            "body": 580543194411,
+            "opposite": 1148451477271,
+            "interaction": -52714966134,
+            "corrected": 1676279705548,
+            "raw": 2509613038882
+          },
+          "positive": {
+            "rectangle": -683189746468,
+            "body": 837441708410,
+            "opposite": 1007568360533,
+            "interaction": -536729577975,
+            "corrected": 1308280490967,
+            "raw": 2474947157634
+          },
+          "fluctuation": 360701060558,
+          "exchange": [
+            {
+              "partner": 24,
+              "whole": -186939667225,
+              "from_body": 118893147985,
+              "from_partner": -305832815210
+            },
+            {
+              "partner": 31,
+              "whole": 241055538534,
+              "from_body": 118893147985,
+              "from_partner": 122162390549
+            }
+          ],
+          "inserted": {
+            "rectangle": -563189746468,
+            "exchange": [
+              -186939667225,
+              121055538534
+            ]
+          },
+          "gap": -256898513998
+        }
+      }
+    },
+    "template": {
+      "average": 574605214383,
+      "maximum": 1798781397816,
+      "penalty": 42532969175,
+      "layouts": {
+        "9": {
+          "neutral": {
+            "rectangle": 119706967684,
+            "body": 601603517173,
+            "opposite": 1148451477271,
+            "interaction": -54547981645,
+            "corrected": 1695507012798,
+            "raw": 2528840346132
+          },
+          "positive": {
+            "rectangle": -683189746468,
+            "body": 677421711538,
+            "opposite": 679827792146,
+            "interaction": -43367351658,
+            "corrected": 1313882152026,
+            "raw": 2480548818693
+          },
+          "fluctuation": 379552760458,
+          "exchange": [
+            {
+              "partner": 24,
+              "whole": -171011674844,
+              "from_body": 39058123047,
+              "from_partner": -210069797891
+            },
+            {
+              "partner": 31,
+              "whole": 256983530915,
+              "from_body": 39058123047,
+              "from_partner": 217925407868
+            }
+          ],
+          "inserted": {
+            "rectangle": -563189746468,
+            "exchange": [
+              -171011674844,
+              136983530915
+            ]
+          },
+          "gap": -75818194365
+        },
+        "7": {
+          "neutral": {
+            "rectangle": 119706967684,
+            "body": 580543194411,
+            "opposite": 1148451477271,
+            "interaction": -52714966134,
+            "corrected": 1676279705548,
+            "raw": 2509613038882
+          },
+          "positive": {
+            "rectangle": -683189746468,
+            "body": 666841298234,
+            "opposite": 679827792146,
+            "interaction": -38388599413,
+            "corrected": 1308280490967,
+            "raw": 2474947157634
+          },
+          "fluctuation": 360701060558,
+          "exchange": [
+            {
+              "partner": 24,
+              "whole": -186939667225,
+              "from_body": 23130130666,
+              "from_partner": -210069797891
+            },
+            {
+              "partner": 31,
+              "whole": 241055538534,
+              "from_body": 23130130666,
+              "from_partner": 217925407868
+            }
+          ],
+          "inserted": {
+            "rectangle": -563189746468,
+            "exchange": [
+              -186939667225,
+              121055538534
+            ]
+          },
+          "gap": -86298103823
+        }
+      }
+    }
+  }
+}

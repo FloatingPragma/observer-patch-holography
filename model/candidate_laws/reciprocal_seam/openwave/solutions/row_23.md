@@ -1,5 +1,7 @@
 # Row 23 · Running coupling
 
+**[Can two charge records detect a change in the travelling modes?](../row_23/charge_probe/README.md)** A return test compares empty inputs and random one-quantum inputs. With calibrated lossless propagation it can detect a charge-dependent rotation of any of 26 travelling modes. The calculation finds none. Moving one balancing colour reverses the signs of three stationary beats while the calibrated strength stays fixed. These beats do not locate an intrinsic change of strength.
+
 **[Can a charged opening absorb a passing quantum?](../row_23/free_response/README.md)** At 10–11 the detector can find no radiation on 1.7728% of attempts. Changing only the phases makes that probability zero even though every frequency has the same power as before. Subtract what the opening emits on an empty input and the mean incident energy comes through in full. A second test with randomized inputs detects hidden loss. A change in intrinsic coupling remains open.
 
 **[Can observers measure the price of one charged source?](../row_23/charge_origin/README.md)** At holder 10, three exchanges costing 1/18 each recover a field price of 1/6 if the cost is a sum over contacts. A similar calibration works at 44 of 53 centres without changing the inventory. A separate price for each colour can mimic the remaining strength change. The comparisons still leave the rest mass and the onset of a change in strength open.

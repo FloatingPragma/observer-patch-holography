@@ -1,5 +1,7 @@
 # Does the one-quantum signal survive without selecting a source outcome?
 
+**[Can one distant pair check the two-copy result?](../local_copies/README.md)** At 52–56 two ordinary meters compare repeated launches with the three source reports. The one-quantum signal occurs on about 2.054% of attempts. Comparing unequal ages exposes a stopped signal. An extra quantum leaves every mean unchanged but changes how readings vary together. The reconstruction needs calibrated moments to within one part in a trillion in absolute units.
+
 Two teams repeat all three [catalogued strict openings](https://ldc.floatingpragma.ai/catalogue.html#memory) on the complete Level 1 chart. They keep every source outcome. They find a one-quantum component on **2.05384% of attempts**. It keeps its weight and its quantum correlation with the three private records at every free wait. A stopped signal would pass those tests too. Comparing a fresh copy with an older one rejects that alternative after one count.
 
 [Choice record](DESIGN.md) · [Calculation](compare.py) · [Predicted reports](result.json) · [Independent tests](test_compare.py)

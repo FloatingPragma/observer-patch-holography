@@ -1,5 +1,17 @@
 # Minimal experiments named by the row solutions
 
+## Which readings distinguish separation, rest cost and a change in the field?
+
+[Observer comparisons on fresh copies](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
+
+* [04 · Can one distant pair check the two-copy result?](../row_04/local_copies/README.md) At 52–56 two ordinary meters compare repeated launches with the three source reports. The one-quantum signal occurs on about 2.054% of attempts. Comparing unequal ages exposes a stopped signal. An extra quantum leaves every mean unchanged but changes how readings vary together. The reconstruction needs calibrated moments to within one part in a trillion in absolute units.
+
+* [13 and 14 · How much work does it take to separate three identified groups?](../row_13/sharp_floor/README.md) Two prepared groups of nine need a peak increase in field work of 1/18 and 0.008225 to come apart by individual exchanges. If the three charge tags survive, the least neutral split costs 0.036252 more than the connected minimum. An occupancy change invisible to electric readings lets a neutral control come apart for free. The positive minima tie. The peak cost depends on the preparation and leaves free binding open.
+
+* [14 · Can the nine be weighed after subtracting their opposite partner?](../row_14/opposite_work/README.md) Independent calibration predicts the work of a further exchange at 10–11. Two ways to share the measured price between opposite partners agree on all 26,244 complete bills. In layout 9, minimizing the average station price gives a neutral excess of 0.066892. Minimizing the highest gives a deficit of 0.234450. An independent rest reference is still needed.
+
+* [23 · Can two charge records detect a change in the travelling modes?](../row_23/charge_probe/README.md) A return test compares empty inputs and random one-quantum inputs. With calibrated lossless propagation it can detect a charge-dependent rotation of any of 26 travelling modes. The calculation finds none. Moving one balancing colour reverses the signs of three stationary beats while the calibrated strength stays fixed. These beats do not locate an intrinsic change of strength.
+
 ## Do the released records distinguish persistence, binding and absorption?
 
 [Observer comparisons on fresh copies](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
