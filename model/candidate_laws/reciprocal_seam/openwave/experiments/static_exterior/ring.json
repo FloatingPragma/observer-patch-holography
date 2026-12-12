@@ -1,0 +1,104 @@
+{
+  "banks": 114,
+  "display": [
+    {
+      "packet": [
+        14,
+        15,
+        12,
+        1,
+        3,
+        2
+      ],
+      "q": 0,
+      "readings": {
+        "cold": {
+          "inward": 0,
+          "mobility": 0.16666667,
+          "work_amplitude": 1.0
+        },
+        "same": {
+          "inward": 0,
+          "mobility": 0.083333333,
+          "work_amplitude": 0.5
+        },
+        "reverse": {
+          "inward": 0,
+          "mobility": 0.083333333,
+          "work_amplitude": 0.5
+        },
+        "zero": {
+          "inward": 0,
+          "mobility": 0.083333333,
+          "work_amplitude": 0.5
+        }
+      }
+    },
+    {
+      "packet": [
+        14,
+        15,
+        12,
+        1,
+        3,
+        2
+      ],
+      "q": 1,
+      "readings": {
+        "cold": {
+          "inward": 6.5546976e-06,
+          "mobility": 0.16625918,
+          "work_amplitude": 0.99754742
+        },
+        "same": {
+          "inward": 6.5546976e-06,
+          "mobility": 0.083129592,
+          "work_amplitude": 0.49877371
+        },
+        "reverse": {
+          "inward": -3.2773488e-06,
+          "mobility": 0.083129592,
+          "work_amplitude": 0.49877371
+        },
+        "zero": {
+          "inward": 0,
+          "mobility": 0.083129592,
+          "work_amplitude": 0.49877371
+        }
+      }
+    },
+    {
+      "packet": [
+        14,
+        15,
+        12,
+        1,
+        3,
+        2
+      ],
+      "q": -3,
+      "readings": {
+        "cold": {
+          "inward": 5.5611704e-05,
+          "mobility": 0.16303498,
+          "work_amplitude": 0.97814208
+        },
+        "same": {
+          "inward": 5.5611704e-05,
+          "mobility": 0.08151749,
+          "work_amplitude": 0.48907104
+        },
+        "reverse": {
+          "inward": -2.7805852e-05,
+          "mobility": 0.08151749,
+          "work_amplitude": 0.48907104
+        },
+        "zero": {
+          "inward": 0,
+          "mobility": 0.08151749,
+          "work_amplitude": 0.48907104
+        }
+      }
+    }
+  ]
+}

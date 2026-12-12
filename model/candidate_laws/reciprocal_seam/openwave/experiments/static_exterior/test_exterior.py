@@ -1,12 +1,13 @@
 """Cross-checks with fixed hardware. Read new detector records on every run."""
 
-from itertools import product
 import json
+from itertools import product
 
 from model.candidate_laws.reciprocal_seam.openwave.experiments.static_exterior import (
     ball,
     order,
     ports,
+    ring,
 )
 
 
@@ -64,3 +65,16 @@ def test_ball():
         )
         < 1e-12
     )
+
+
+def test_phase_mixtures():
+    result = ring.run()
+    assert result == json.loads((ring.HERE / "ring.json").read_text())
+    assert result["banks"] == 114
+    charged = next(v["readings"] for v in result["display"] if v["q"] == -3)
+    assert (
+        charged["same"]["inward"]
+        > charged["zero"]["inward"]
+        > charged["reverse"]["inward"]
+    )
+    assert len({charged[k]["mobility"] for k in ("same", "zero", "reverse")}) == 1

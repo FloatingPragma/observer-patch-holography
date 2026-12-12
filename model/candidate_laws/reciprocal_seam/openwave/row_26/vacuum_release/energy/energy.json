@@ -1,0 +1,279 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "run_manifests": {
+    "3": "3d219cfc680b34b9ac5a66d3b6e870b5d0a23f1e7370322791dee0dac3801135",
+    "4": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6"
+  },
+  "seed": 2026120113,
+  "trials": 281474976710656,
+  "key": 2026121210,
+  "relative_error": 4.50939564e-07,
+  "spheres": [
+    {
+      "level": 3,
+      "archive_sha256": "61bfc1810eefd91ab2fdd49aaba7e90a5ba15c5ad3598ba4e42c86052848d130",
+      "poles": [
+        0,
+        15,
+        29
+      ],
+      "core_owners": [
+        0,
+        64,
+        128,
+        192,
+        256
+      ],
+      "faces": 642,
+      "total_energy": 686.690667,
+      "per_tip": {
+        "area": 640.0,
+        "flux_second": 843.640083,
+        "curl_second": 5650.17916,
+        "excess": 0.158773379,
+        "local_interval": [
+          0.1587288,
+          0.1588106
+        ]
+      },
+      "finite_torus_per_tip": 0.162962692,
+      "through_shell": [
+        {
+          "area": 0.833333333,
+          "flux_second": 1.31432649,
+          "curl_second": 8.79841084,
+          "excess": 0.178278556,
+          "local_interval": [
+            0.1782777,
+            0.1782793
+          ]
+        },
+        {
+          "area": 5.83333333,
+          "flux_second": 7.8778007,
+          "curl_second": 52.9202612,
+          "excess": 0.166260101,
+          "local_interval": [
+            0.166255,
+            0.1662642
+          ]
+        },
+        {
+          "area": 15.8333333,
+          "flux_second": 21.0185316,
+          "curl_second": 140.907184,
+          "excess": 0.163138321,
+          "local_interval": [
+            0.1631248,
+            0.1631493
+          ]
+        },
+        {
+          "area": 30.8333333,
+          "flux_second": 40.7321362,
+          "curl_second": 272.883817,
+          "excess": 0.161068078,
+          "local_interval": [
+            0.161042,
+            0.1610894
+          ]
+        },
+        {
+          "area": 50.8333333,
+          "flux_second": 67.0176193,
+          "curl_second": 448.852223,
+          "excess": 0.158997237,
+          "local_interval": [
+            0.158954,
+            0.159032
+          ]
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "archive_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+      "poles": [
+        0,
+        45,
+        89
+      ],
+      "core_owners": [
+        0,
+        256,
+        512,
+        768,
+        1024
+      ],
+      "faces": 2562,
+      "total_energy": 2741.05665,
+      "per_tip": {
+        "area": 2560.0,
+        "flux_second": 3367.25459,
+        "curl_second": 22543.126,
+        "excess": 0.159591792,
+        "local_interval": [
+          0.1594155,
+          0.1597419
+        ]
+      },
+      "finite_torus_per_tip": 0.161684742,
+      "through_shell": [
+        {
+          "area": 0.833333333,
+          "flux_second": 1.31437115,
+          "curl_second": 8.79840989,
+          "excess": 0.178323165,
+          "local_interval": [
+            0.1783224,
+            0.178324
+          ]
+        },
+        {
+          "area": 5.83333333,
+          "flux_second": 7.87811607,
+          "curl_second": 52.9202563,
+          "excess": 0.166575154,
+          "local_interval": [
+            0.1665705,
+            0.1665797
+          ]
+        },
+        {
+          "area": 15.8333333,
+          "flux_second": 21.0194044,
+          "curl_second": 140.907164,
+          "excess": 0.164010902,
+          "local_interval": [
+            0.1639981,
+            0.1640227
+          ]
+        },
+        {
+          "area": 30.8333333,
+          "flux_second": 40.7338971,
+          "curl_second": 272.88377,
+          "excess": 0.162829219,
+          "local_interval": [
+            0.1628041,
+            0.1628516
+          ]
+        },
+        {
+          "area": 50.8333333,
+          "flux_second": 67.0207009,
+          "curl_second": 448.852101,
+          "excess": 0.162080375,
+          "local_interval": [
+            0.1620389,
+            0.162117
+          ]
+        },
+        {
+          "area": 75.8333333,
+          "flux_second": 99.8795607,
+          "curl_second": 668.812404,
+          "excess": 0.161502476,
+          "local_interval": [
+            0.1614405,
+            0.1615567
+          ]
+        },
+        {
+          "area": 105.833333,
+          "flux_second": 139.310375,
+          "curl_second": 932.764734,
+          "excess": 0.160992197,
+          "local_interval": [
+            0.160906,
+            0.161068
+          ]
+        },
+        {
+          "area": 140.833333,
+          "flux_second": 185.313091,
+          "curl_second": 1240.70909,
+          "excess": 0.160497321,
+          "local_interval": [
+            0.1603824,
+            0.160598
+          ]
+        },
+        {
+          "area": 180.833333,
+          "flux_second": 237.887675,
+          "curl_second": 1592.6455,
+          "excess": 0.159984226,
+          "local_interval": [
+            0.1598358,
+            0.1601125
+          ]
+        }
+      ]
+    }
+  ],
+  "cones": [
+    {
+      "wall": 20,
+      "energies": [
+        816.008569,
+        1019.77151,
+        1223.53215
+      ],
+      "excesses": [
+        0.320465733,
+        0.161382349
+      ],
+      "ratio": 1.98575454,
+      "depth": 6,
+      "material": {
+        "1": {
+          "radial_coefficients": [
+            3.11967865e-05,
+            1.08216053e-05,
+            1.4658992e-07
+          ],
+          "ratio": 2.90867933
+        },
+        "-3": {
+          "radial_coefficients": [
+            0.000264736347,
+            9.18330597e-05,
+            1.24408119e-06
+          ],
+          "ratio": 2.90865699
+        }
+      }
+    },
+    {
+      "wall": 32,
+      "energies": [
+        2126.7805,
+        2658.23712,
+        3189.69133
+      ],
+      "excesses": [
+        0.319621187,
+        0.161017301
+      ],
+      "ratio": 1.98501145
+    },
+    {
+      "wall": 48,
+      "energies": [
+        4833.17682,
+        6041.2329,
+        7249.28651
+      ],
+      "excesses": [
+        0.319152156,
+        0.160814638
+      ],
+      "ratio": 1.98459642
+    }
+  ],
+  "ideal_angular_ratio": 2.22852689,
+  "reference": 1.0699771660028,
+  "reference_upper_error": 1.22467e-07
+}
