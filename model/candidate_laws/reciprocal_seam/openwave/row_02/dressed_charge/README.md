@@ -1,5 +1,7 @@
 # What the observer's scale reads with the electric field attached
 
+[A search below the measured price](WEAK_EMISSION.md) finds two lower exits. No lower, rotation-invariant stationary selection with this inventory passes the complete spin response test.
+
 [Pushing the released line](WEAK_DRIFT.md) gives an immediate response that reverses after one calibrated wait. Pushing every stock gives more work in the blank.
 
 [A controlled three-chamber transfer](WEAK_MOBILITY.md) delivers all four angular components with probability above .99934 conditional on loading. Removing the intermediate checks gives zero at the far end.

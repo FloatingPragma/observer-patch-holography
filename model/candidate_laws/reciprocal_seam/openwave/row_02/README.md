@@ -1,5 +1,7 @@
 # Row 2 · Weighing a localized charged component
 
+[A search below the measured price](dressed_charge/WEAK_EMISSION.md) finds two lower exits. No lower, rotation-invariant stationary selection with this inventory passes the complete spin response test.
+
 [Pushing the released line](dressed_charge/WEAK_DRIFT.md) gives an immediate response that reverses after one calibrated wait. Pushing every stock gives more work in the blank.
 
 [A controlled three-chamber transfer](dressed_charge/WEAK_MOBILITY.md) delivers all four angular components with probability above .99934 conditional on loading. Removing the intermediate checks gives zero at the far end.
