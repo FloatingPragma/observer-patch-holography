@@ -12,6 +12,8 @@ The [Geometry, clock and first-light readout checks](geometry_clock_light.md) re
 
 The [Surface uniformity and scale transfer](surface_uniformity.md) study distinguishes the first home record of the central observer from the simulator’s repair order, compares formed-half rates by sphere size and Level 202 chart direction, and closes the local candidate components to audit exactly what extrapolates.
 
+The [public pair comparison](public_pairs/README.md) joins observer 0’s first arrivals to sharp electric comparisons. Each of 3,908,152 complete strict pairs has two reports one version apart. Opposite measured changes give normalized pair power 1−cos(ω) with phase ω per journal version. The [public sky analysis](../../../../code/cosmology/public_sky/README.md) tests the signed Planck cross-power under supplied radiation transfer and compares the conditional tilt and vacuum density with CMB and distance data.
+
 The [Late observer comparisons](late_observer_comparison.md) separate Planck temperature and polarization records, native late electric measurements, cooling and heat-death tests, and typed abundance benchmarks.
 
 The [Ordinary matter and extra gravity](modular_source_comparison.md) comparison keeps the measured baryon inventory separate from the proposed modular source, and compares the Planck data with a controlled removal of the cold response.

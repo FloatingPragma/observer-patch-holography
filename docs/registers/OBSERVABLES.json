@@ -4818,7 +4818,8 @@
     "Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean",
     "model/experiments/interval_echo_consensus/publication_tree/mounted_capacity/Frame.lean",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks/SurveyClocks.lean",
-    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/level202_gateway/Level202.lean"
+    "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/level202_gateway/Level202.lean",
+    "Lean/Screen/FiniteCmbBandpower.lean"
    ],
    "model": [
     "model/cosmology.py",
@@ -4849,7 +4850,10 @@
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/survey_clocks/quiet-gates.json",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row28_level/level202_gateway/results.json",
     "https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_vacuum",
-    "https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light"
+    "https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/sphere_light",
+    "code/cosmology/public_sky/posteriors.py",
+    "code/cosmology/public_sky/distances.py",
+    "code/cosmology/public_sky/results.json"
    ],
    "papers": [
     "cosmology/oph_cosmological_vacuum_and_structure_formation.pdf",
@@ -4900,7 +4904,8 @@
    ],
    "lean": [
     "Lean/ObserverPatchHolography/EinsteinBranch/EdgeCenterTiltCocycle.lean",
-    "Lean/ObserverPatchHolography/EinsteinBranch/EdgeCenterTiltFreedom.lean"
+    "Lean/ObserverPatchHolography/EinsteinBranch/EdgeCenterTiltFreedom.lean",
+    "Lean/Screen/FiniteCmbBandpower.lean"
    ],
    "model": [
     "code/cosmology/tilt_posterior/README.md",
@@ -4910,7 +4915,9 @@
     "code/cosmology/postdiction_ledger/runtime/cosmology_postdiction_ledger.json",
     "code/cosmology/postdiction_ledger/COSMOLOGY_POSTDICTION_LEDGER.md",
     "code/cosmology/primordial_freeze/PRIMORDIAL_REGISTRATION_PROPOSAL.md",
-    "code/cosmology/tilt_posterior/audit.py"
+    "code/cosmology/tilt_posterior/audit.py",
+    "code/cosmology/public_sky/posteriors.py",
+    "code/cosmology/public_sky/results.json"
    ],
    "papers": [
     "docs/FROZEN_PREDICTION_LADDER.md",
@@ -5246,7 +5253,7 @@
    "category": "Cosmology",
    "status": "Partial",
    "what": "The CMB has nearly the same temperature across regions that expansion without an inflationary phase would never have brought into causal contact.",
-   "why": "Earlier common release correlates finite thermal records across causally separate regions, while the physical CMB temperature and its small anisotropy remain unestablished.",
+   "why": "A common release can correlate finite thermal records, while the measured Level 202 pairs establish a local charge correlation with no calibrated horizon-scale temperature or polarization response.",
    "premises": [
     "PR-113",
     "PR-112",
@@ -5257,7 +5264,8 @@
    ],
    "lean": [
     "Lean/ObserverPatchHolography/Provenance/ReleaseRelay.lean",
-    "Lean/Geometry/RefinedTriangleEcho.lean"
+    "Lean/Geometry/RefinedTriangleEcho.lean",
+    "Lean/Screen/FiniteCmbBandpower.lean"
    ],
    "model": [
     "code/cosmology/postdiction_ledger/COSMOLOGY_POSTDICTION_LEDGER.md",
@@ -5276,7 +5284,10 @@
     "code/cosmology/release_horizon/energy_cone/README.md",
     "code/cosmology/release_horizon/energy_cone/records.json",
     "code/cosmology/screen_coherence/settled_load.json",
-    "code/cosmology/screen_coherence/level202_echo_reach.json"
+    "code/cosmology/screen_coherence/level202_echo_reach.json",
+    "model/candidate_laws/reciprocal_seam/cosmology/public_pairs/receipt.json",
+    "model/candidate_laws/reciprocal_seam/cosmology/public_pairs/ldc.json",
+    "code/cosmology/public_sky/results.json"
    ],
    "papers": [
     "cosmology/oph_inflation_without_inflaton_observer_screen_synchronization.pdf",
@@ -5291,7 +5302,7 @@
    "category": "Cosmology",
    "status": "Conditional",
    "what": "Photons and baryons oscillate as one fluid before recombination, producing the acoustic peaks in the CMB temperature and polarization spectra.",
-   "why": "Tight coupling and an independently specified background, driver and visibility yield acoustic oscillations and their projected peaks once the physical source is supplied.",
+   "why": "The signed Planck cross-power agrees with the conditional tilt under supplied standard transport, leaving the physical source, release and transfer calibration to establish on the observer law.",
    "premises": [
     "PR-52",
     "PR-53",
@@ -5299,13 +5310,17 @@
     "PR-106",
     "PR-202"
    ],
-   "lean": [],
+   "lean": [
+    "Lean/Screen/FiniteCmbBandpower.lean"
+   ],
    "model": [
     "code/cosmology/tilt_posterior/README.md",
     "code/cosmology/tilt_posterior/likelihood_slice.py",
     "code/cosmology/tilt_posterior/likelihood_slice.json",
     "code/cosmology/tilt_posterior/planck_peaks.py",
-    "code/cosmology/tilt_posterior/planck_peaks.json"
+    "code/cosmology/tilt_posterior/planck_peaks.json",
+    "code/cosmology/public_sky/polarization.py",
+    "code/cosmology/public_sky/results.json"
    ],
    "papers": [
     "cosmology/oph_boltzmann_transport_derivation.pdf",
@@ -12172,7 +12187,8 @@
    "why": "Every OPH prediction for the cosmic microwave background spectrum depends on this map from screen covariance to primordial curvature modes.",
    "premises": [],
    "lean": [
-    "Lean/ObserverPatchHolography/Provenance/ReleaseRelay.lean"
+    "Lean/ObserverPatchHolography/Provenance/ReleaseRelay.lean",
+    "Lean/Screen/FiniteCmbBandpower.lean"
    ],
    "model": [
     "code/cosmology/oph_radial_lift_330.py",
@@ -12187,7 +12203,11 @@
     "code/cosmology/release_horizon/contrast.py",
     "code/cosmology/release_horizon/results.json",
     "code/cosmology/screen_coherence/observer_comparison.py",
-    "code/cosmology/screen_coherence/settled_load.json"
+    "code/cosmology/screen_coherence/settled_load.json",
+    "model/candidate_laws/reciprocal_seam/cosmology/public_pairs/compare.py",
+    "model/candidate_laws/reciprocal_seam/cosmology/public_pairs/receipt.json",
+    "model/candidate_laws/reciprocal_seam/cosmology/public_pairs/ldc.json",
+    "code/cosmology/public_sky/polarization.py"
    ],
    "papers": [
     "cosmology/oph_cosmology_finite_source_cmb_program.pdf",
@@ -12204,14 +12224,18 @@
    "category": "Physical premises",
    "status": "Open",
    "what": "The collar's reserve generator has density P/24, and its source-facing half, P/48, is the survival tilt, equal to 1 - n_s.",
-   "why": "This value fixes the tilt of the survival cocycle, which OPH reads as the scalar spectral tilt of primordial fluctuations.",
+   "why": "The density fixes the proposed tilt and gives a joint test with the vacuum scale, but measuring a shared electric pair does not determine the generator density.",
    "premises": [],
    "lean": [
     "Lean/ObserverPatchHolography/EinsteinBranch/EdgeCenterTiltFreedom.lean",
     "Lean/ObserverPatchHolography/EinsteinBranch/EdgeCenterTiltCocycle.lean",
-    "Lean/ObserverPatchHolography/EinsteinBranch/CosmologyLedgerBrackets.lean"
+    "Lean/ObserverPatchHolography/EinsteinBranch/CosmologyLedgerBrackets.lean",
+    "Lean/Screen/FiniteCmbBandpower.lean"
    ],
-   "model": [],
+   "model": [
+    "code/cosmology/public_sky/posteriors.py",
+    "code/cosmology/public_sky/results.json"
+   ],
    "papers": [
     "cosmology/oph_cosmology_finite_source_cmb_program.pdf",
     "evidence/custody/falsification/frozen_targets/fz15_2026-10-04/target.md"

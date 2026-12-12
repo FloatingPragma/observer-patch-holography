@@ -8,6 +8,12 @@ On the same family the spatially flat expanding background has an exact finite f
 
 On the golden source population, a positive source-metric scalar action has a finite-time continuum limit with an explicit detector bound, a canonical quantization with a unique ground state, and a certified joint spatial and temporal refinement of one compact detector. For a massless scalar the limiting characteristics are the null cone, and the high-frequency limit is the null-geodesic Liouville flow, which supplies the free-flow generator of the transport paper on the flat family for a scalar record field. These constructions use declared geometry, action parameters and energy; cosmological source selection, expanding geometry and physical calibration require the conditions below.
 
+## Measurements on the public releases
+
+The [Level 202 comparison](../model/candidate_laws/reciprocal_seam/cosmology/public_pairs/README.md) verifies the mixed stock and signed seam identity throughout observer 0’s radius-7,904 prefix and checks both ends of two examples through the Large Defect Collider. For all 3,908,152 fully heard strict pairs, opposite electric changes and a one-version arrival gap imply the exact summed pair power at every journal phase. This result is in charge units and indexed by first arrivals. The same records do not identify photon directions or a last-scattering surface.
+
+The [Planck comparison](../code/cosmology/public_sky/README.md) reserves signed temperature–polarization power from a gain fitted only to the two auto-powers. It measures the sign sensitivity of a specified transfer with known covariance. The [finite bandpower proof](../Lean/Screen/FiniteCmbBandpower.lean) identifies the missing calibration for such a prediction on the observer law. A second comparison tests the shared-area product and the particular calibrated point on the released joint cosmological distributions. Neither external likelihood supplies a microscopic source calibration.
+
 ## Supplied constructions
 
 - **Flat causal order and count law** on the declared golden-record family, with the retrospective count clock and its finite enclosure.
@@ -53,8 +59,7 @@ source-causal continuum family with the required physical order and volume
 approximation, manifoldlikeness, topology, and tensor-curvature or
 small-ball/null-balance certificate. The
 relativistic repair stress, dark abundance, Boltzmann bridge, and joint
-likelihood remain unsupplied. CMB outputs are diagnostics and do not establish or falsify a
-cosmological OPH claim.
+likelihood require additional physical input. A comparison with standard transfer tests the stated conditional branch. Its score cannot be assigned to the microscopic law alone.
 
 Full radial uniqueness is not necessary for a particular calibrated detector comparison. On a declared finite independent-bin source model, one TT, TE or EE bandpower is determined by the observers' covariance readouts exactly when its detector response row is a linear combination of their measured response rows. A Lean proof gives the positive-source obstruction and propagates readout and response errors. On the reciprocal-seam electric release, a Level 4 journal joined to matched sharp charge records passes the exact mixed-projection comparison between local stock and signed seam readings. Its measured covariance is accounted for by the counted repairs. That closes a native charge-record premise only, not an ensemble curvature covariance or the physical band response. [Finite bandpower theorem, record receipt and positive countermodels](../model/candidate_laws/reciprocal_seam/cosmology/cmb_record_bridge/README.md)
 
