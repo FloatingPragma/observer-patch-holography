@@ -40,3 +40,20 @@ for size in (32, 48):
         ):
             raise ValueError(name)
         print(size, name, p, score, one)
+
+    # A second spatial response would give nonzero Gram determinant.
+    # Compare the one-count electric amplitudes in two orthogonal modes.
+    forward, reverse = arm(1), arm(-1)
+    pair = np.array([[q[1, 0], q[0, 1]] for q in [forward, reverse]])
+    if np.linalg.norm(pair[0]) == 0 or not np.allclose(pair[0], -pair[1], atol=1e-14):
+        raise ValueError("Route reversal")
+    reference = pair.copy()
+    reference[1] = [-pair[0, 1].conjugate(), pair[0, 0].conjugate()]
+    for label, probe, expected_rank in [
+        ("routes", pair, 1),
+        ("orthogonal input", reference, 2),
+    ]:
+        gram = probe @ probe.conj().T
+        if np.linalg.matrix_rank(gram, tol=1e-12) != expected_rank:
+            raise ValueError(label)
+        print(label, expected_rank, "determinant", np.linalg.det(gram).real)
