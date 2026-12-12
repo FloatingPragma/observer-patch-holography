@@ -1,5 +1,7 @@
 # What the observer's scale reads with the electric field attached
 
+[A and B open all five contacts](ORBITAL_PASSAGE.md). The full eight-dimensional signal can cross. At the selected wait A accepts about 0.44% of launches. The stationary label changes on about 4.94% of arrivals. A single bridge blocks the passage at every wait.
+
 [Thirty local current readings](ORBITAL_CURRENT.md) recover both angular signs of the joint excitation. They give opposite initial responses on the two lines. A hemisphere kick puts one quarter of the probability outside the selected space. This part takes all the work.
 
 [One stored upper and one delivered lower](ORBITAL_BALANCE.md) give two spin readings and two resolved prices under ordinary exchange. An optimal reader given only the lower loses part of the orientation information. Sending both stocks preserves it. A double can replace the lower in this comparison.
