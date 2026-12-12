@@ -1,0 +1,538 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "collider_commit": "dd5ee41355634869899bac67bb2fef242e67c3cf",
+  "wasm_sha256": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916",
+  "owners": [
+    1557806150,
+    1557806151,
+    1557806148
+  ],
+  "ranks": [
+    49,
+    50
+  ],
+  "bonds": [
+    [
+      1557806150,
+      1557806151
+    ],
+    [
+      1557806151,
+      1557806148
+    ]
+  ],
+  "birth": [
+    {
+      "after": [
+        4,
+        5
+      ],
+      "signed_halves": 1,
+      "flux_before": "13/17",
+      "flux_after": "13/17",
+      "collar": -2,
+      "coin": 0
+    },
+    {
+      "after": [
+        5,
+        4
+      ],
+      "signed_halves": -1,
+      "flux_before": "13/17",
+      "flux_after": "-38/17",
+      "collar": -2,
+      "coin": 0
+    },
+    {
+      "after": [
+        4,
+        5
+      ],
+      "signed_halves": 1,
+      "flux_before": "13/17",
+      "flux_after": "13/17",
+      "collar": -2,
+      "coin": 1
+    },
+    {
+      "after": [
+        5,
+        4
+      ],
+      "signed_halves": -1,
+      "flux_before": "13/17",
+      "flux_after": "-38/17",
+      "collar": -2,
+      "coin": 1
+    }
+  ],
+  "side_controls": [
+    {
+      "birth_branch": 0,
+      "ordinary": false,
+      "transferred": true,
+      "returned": false
+    },
+    {
+      "birth_branch": 1,
+      "ordinary": false,
+      "transferred": true,
+      "returned": false
+    },
+    {
+      "birth_branch": 2,
+      "ordinary": false,
+      "transferred": true,
+      "returned": false
+    },
+    {
+      "birth_branch": 3,
+      "ordinary": false,
+      "transferred": true,
+      "returned": false
+    }
+  ],
+  "words": [
+    {
+      "word": {
+        "stocks": [
+          4,
+          5,
+          0
+        ],
+        "field": [
+          "13/17",
+          "-38/17"
+        ]
+      },
+      "services": [
+        {
+          "quiet": {
+            "after": [
+              4,
+              5
+            ],
+            "signed_halves": 2,
+            "flux_before": "13/17",
+            "flux_after": "13/17",
+            "collar": null,
+            "coin": null
+          },
+          "swap": {
+            "after": [
+              5,
+              4
+            ],
+            "signed_halves": 2,
+            "flux_before": "13/17",
+            "flux_after": "-38/17",
+            "collar": null,
+            "coin": null
+          },
+          "next": [
+            5,
+            4,
+            0
+          ]
+        },
+        {
+          "quiet": {
+            "after": [
+              5,
+              0
+            ],
+            "signed_halves": 2,
+            "flux_before": "-38/17",
+            "flux_after": "-38/17",
+            "collar": null,
+            "coin": null
+          },
+          "swap": {
+            "after": [
+              0,
+              5
+            ],
+            "signed_halves": 2,
+            "flux_before": "-38/17",
+            "flux_after": "13/17",
+            "collar": null,
+            "coin": null
+          },
+          "next": [
+            4,
+            0,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "word": {
+        "stocks": [
+          5,
+          4,
+          0
+        ],
+        "field": [
+          "-38/17",
+          "-38/17"
+        ]
+      },
+      "services": [
+        {
+          "quiet": {
+            "after": [
+              5,
+              4
+            ],
+            "signed_halves": 2,
+            "flux_before": "-38/17",
+            "flux_after": "-38/17",
+            "collar": null,
+            "coin": null
+          },
+          "swap": {
+            "after": [
+              4,
+              5
+            ],
+            "signed_halves": 2,
+            "flux_before": "-38/17",
+            "flux_after": "13/17",
+            "collar": null,
+            "coin": null
+          },
+          "next": [
+            4,
+            5,
+            0
+          ]
+        },
+        {
+          "quiet": {
+            "after": [
+              4,
+              0
+            ],
+            "signed_halves": 2,
+            "flux_before": "-38/17",
+            "flux_after": "-38/17",
+            "collar": null,
+            "coin": null
+          },
+          "swap": {
+            "after": [
+              0,
+              4
+            ],
+            "signed_halves": 2,
+            "flux_before": "-38/17",
+            "flux_after": "-38/17",
+            "collar": null,
+            "coin": null
+          },
+          "next": [
+            5,
+            0,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "word": {
+        "stocks": [
+          4,
+          0,
+          5
+        ],
+        "field": [
+          "13/17",
+          "13/17"
+        ]
+      },
+      "services": [
+        {
+          "quiet": {
+            "after": [
+              4,
+              0
+            ],
+            "signed_halves": 2,
+            "flux_before": "13/17",
+            "flux_after": "13/17",
+            "collar": null,
+            "coin": null
+          },
+          "swap": {
+            "after": [
+              0,
+              4
+            ],
+            "signed_halves": 2,
+            "flux_before": "13/17",
+            "flux_after": "13/17",
+            "collar": null,
+            "coin": null
+          },
+          "next": [
+            0,
+            4,
+            5
+          ]
+        },
+        {
+          "quiet": {
+            "after": [
+              0,
+              5
+            ],
+            "signed_halves": 2,
+            "flux_before": "13/17",
+            "flux_after": "13/17",
+            "collar": null,
+            "coin": null
+          },
+          "swap": {
+            "after": [
+              5,
+              0
+            ],
+            "signed_halves": 2,
+            "flux_before": "13/17",
+            "flux_after": "-38/17",
+            "collar": null,
+            "coin": null
+          },
+          "next": [
+            4,
+            5,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "word": {
+        "stocks": [
+          5,
+          0,
+          4
+        ],
+        "field": [
+          "-38/17",
+          "-38/17"
+        ]
+      },
+      "services": [
+        {
+          "quiet": {
+            "after": [
+              5,
+              0
+            ],
+            "signed_halves": 2,
+            "flux_before": "-38/17",
+            "flux_after": "-38/17",
+            "collar": null,
+            "coin": null
+          },
+          "swap": {
+            "after": [
+              0,
+              5
+            ],
+            "signed_halves": 2,
+            "flux_before": "-38/17",
+            "flux_after": "13/17",
+            "collar": null,
+            "coin": null
+          },
+          "next": [
+            0,
+            5,
+            4
+          ]
+        },
+        {
+          "quiet": {
+            "after": [
+              0,
+              4
+            ],
+            "signed_halves": 2,
+            "flux_before": "-38/17",
+            "flux_after": "-38/17",
+            "collar": null,
+            "coin": null
+          },
+          "swap": {
+            "after": [
+              4,
+              0
+            ],
+            "signed_halves": 2,
+            "flux_before": "-38/17",
+            "flux_after": "-38/17",
+            "collar": null,
+            "coin": null
+          },
+          "next": [
+            5,
+            4,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "word": {
+        "stocks": [
+          0,
+          4,
+          5
+        ],
+        "field": [
+          "13/17",
+          "13/17"
+        ]
+      },
+      "services": [
+        {
+          "quiet": {
+            "after": [
+              0,
+              4
+            ],
+            "signed_halves": 2,
+            "flux_before": "13/17",
+            "flux_after": "13/17",
+            "collar": null,
+            "coin": null
+          },
+          "swap": {
+            "after": [
+              4,
+              0
+            ],
+            "signed_halves": 2,
+            "flux_before": "13/17",
+            "flux_after": "13/17",
+            "collar": null,
+            "coin": null
+          },
+          "next": [
+            4,
+            0,
+            5
+          ]
+        },
+        {
+          "quiet": {
+            "after": [
+              4,
+              5
+            ],
+            "signed_halves": 2,
+            "flux_before": "13/17",
+            "flux_after": "13/17",
+            "collar": null,
+            "coin": null
+          },
+          "swap": {
+            "after": [
+              5,
+              4
+            ],
+            "signed_halves": 2,
+            "flux_before": "13/17",
+            "flux_after": "-38/17",
+            "collar": null,
+            "coin": null
+          },
+          "next": [
+            0,
+            5,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "word": {
+        "stocks": [
+          0,
+          5,
+          4
+        ],
+        "field": [
+          "13/17",
+          "-38/17"
+        ]
+      },
+      "services": [
+        {
+          "quiet": {
+            "after": [
+              0,
+              5
+            ],
+            "signed_halves": 2,
+            "flux_before": "13/17",
+            "flux_after": "13/17",
+            "collar": null,
+            "coin": null
+          },
+          "swap": {
+            "after": [
+              5,
+              0
+            ],
+            "signed_halves": 2,
+            "flux_before": "13/17",
+            "flux_after": "-38/17",
+            "collar": null,
+            "coin": null
+          },
+          "next": [
+            5,
+            0,
+            4
+          ]
+        },
+        {
+          "quiet": {
+            "after": [
+              5,
+              4
+            ],
+            "signed_halves": 2,
+            "flux_before": "-38/17",
+            "flux_after": "-38/17",
+            "collar": null,
+            "coin": null
+          },
+          "swap": {
+            "after": [
+              4,
+              5
+            ],
+            "signed_halves": 2,
+            "flux_before": "-38/17",
+            "flux_after": "13/17",
+            "collar": null,
+            "coin": null
+          },
+          "next": [
+            0,
+            4,
+            5
+          ]
+        }
+      ]
+    }
+  ]
+}

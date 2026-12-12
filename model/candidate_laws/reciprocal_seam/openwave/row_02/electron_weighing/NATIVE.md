@@ -35,3 +35,42 @@ From the repository root, supply a Collider checkout containing the bytes of com
 node model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/native.mjs --collider /path/to/large-defect-collider --verify
 python -B -m pytest -q model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/test_native.py
 ```
+
+## What did the original Level 202 receivers record?
+
+The two owners of the strict birth end with one stock each. On the matched electric preparation, owner 1557806150 changes from zero to −3 charge thirds and owner 1557806151 from −3 to zero. Their outward changes on the shared seam are −3 and +3. Neither source row has a terminal clock acquisition. These numbers are native address **offsets**. The public API takes the sum of an offset and the run's full decimal address base. [Run and address base](../../../runs/level202-r7904/level202-central.json)
+
+The six booked receivers in flight order have settled charges of 0, −3, 0, +1, +1 and +1 thirds. These are also their initial charges. Each recorded zero primary transfer on its two rim links. Five receivers finish with one stock and one with a vacancy. The negative stock at 1557806192 belongs to that owner's preparation. Its terminal request was declined. A detector at 1557806192 that sees only the settled load and charge cannot distinguish this stock from a later delivery of a lower. [Original cut-2 records](../archived_charge_balance/archive_pan/receipts.jsonl)
+
+Two acquired senders have independent receiving copies. The table gives sender-first readings. Charge and flux are in thirds of the elementary charge. The local exposures are the two booked pulse counts in units of π/6. The electric experiment is a matched sharp preparation. The sign bits compare the sender's raw and corrected joint reading with its copy at the receiver.
+
+| Sender → receiver | Local exposures | Settled charges | Settled loads | Outward changes on exchange | After return | Sign bits at both ends |
+|---|---|---|---|---|---|---|
+| 1557806856 → 1557806859 | 97, 181 | +1, −3 | 1, 2 | −4, +4 | 0, 0 | 1, 0 |
+| 1557806887 → 1557806884 | 98, 182 | +1, +1 | 1, 1 | 0, 0 | 0, 0 | 0, 0 |
+
+At each sender the settled charge of the peer minus its own predicts the exchange increment above the primary reading. The return restores that reading at both ends. The load detector distinguishes the negative double of the first comparison from the negative single produced at the birth. Their electric charges alone agree. Only 1557806856 among the six track receivers recorded a terminal clock, and its registered route goes to the double outside the track. Neither comparison times the flight of the source-born stock. [Original cut-2 records](../archived_charge_balance/archive_pan/receipts.jsonl)
+
+The reader verifies the `20261203-electric-seams-v1/level202-r7904` manifest (SHA-256 `c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac`), its address-base receipt and the ten API responses. The raw response bodies in query order, each followed by one LF, have SHA-256 `c80d9ec92c4e657ee8752350096a06a4112456f6d8b08d70f6d9ca743ff4d298`. The birth offsets come from the enrolled source, the six flight offsets from its second face, and the two comparison peers from the booked terminal routes. The reader pairs them by full native address and reciprocal slot. It reads no elapsed time from a dependency rank. [Manifest](../../../runs/level202-r7904/manifest.json) · [API and electric-cohort definitions](../../../cloud/reader.md)
+
+From the OPH root, run `python -m model.candidate_laws.reciprocal_seam.openwave.row_02.archived_charge_balance.archive_pan.read`. Append `--live` to reacquire the frozen responses from the public service. The offline checks exercise a wrong formation, wrong receiving slot, mismatched sign copy, corrupted reciprocal flux, failed return, duplicated owner and missing clock.
+
+## Does a pulse move the tagged stock on Level 4?
+
+The public cut-2 records give the three local views of the booking. [Sender 3361](https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level4/observers/3361?round=2) · [Receiver 3363](https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level4/observers/3363?round=2) · [Birth partner 3372](https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3/level4/observers/3372?round=2)
+
+On the Level 4 sphere, owner 3361 and its birth partner 3372 record a strict vacancy–double repair at dependency rank 17. On the matched sharp electric preparation, 3361 reads −3 charge thirds and 3372 reads zero after repair. Receiver 3363 is vacant. The booked exchange from 3361 to 3363 gives reciprocal flux changes +3 and −3, and both return to zero. The source's terminal display records two local exposures, 98 and 182 in units of π/6. The receiver has a copy of the active sign and the original partner has a copy of the held sign. The exposed hand and the sharp electric exchange are matched preparations. [Three original observer records](../archived_charge_balance/level4_drive/source.jsonl)
+
+On a fresh run we prepared the same vacancy, double and empty receiver on the registered Level 4 geometry at seed 2026120113. Three colour stocks at 3602, 3603 and 3600 compensate the weak charge. The four initially occupied flux links, their signs and the face rim are in the [replay](../archived_charge_balance/level4_drive/drive.json). A native strict write selects the lower at 3361, the upper at 3372 and collar coin zero. The field readers at all 5,113 owners on observer 0's connected chart satisfy Gauss's law before and after the write. A magnetic pulse on face 1177, bounded by 3360–3363–3361–3602–3603–3600, changes the field on the sender–receiver seam at the next field update. One update of this field instrument is the stated exposure.
+
+| Magnetic pulse | Flux at 3361 toward 3363 after one field update, in thirds | Ordinary repair or withheld operation, owner of the lower | Booked full exchange, owner of the lower | Electric link work on that exchange |
+|---:|---:|---:|---:|---:|
+| −3 | +1/3 | 3361 | 3363 | +11/36 |
+| 0 | −2/3 | 3361 | 3363 | +5/36 |
+| +3 | −5/3 | 3361 | 3363 | −1/36 |
+
+The work is the change of the c4 electric link term, in units where it is F²/36 for F in charge thirds. The charged transfer adds three thirds, so the two ends predict work (6F+9)/36 at each setting. Its sign reverses with unchanged delivery. An immediate second full exchange restores the complete stock and field words and reverses the link work. On separate copies, keeping the delivered stock at the receiver for one more field update increases the reading from 3360 toward 3363 by **1/3 third** compared with ordinary repair, for each incident pulse. The comparison resolves the booked movement at a third owner.
+
+All fourteen oriented ordinary repair columns of a lower against the seven local stocks preserve both stock readings and give zero current. Two identical lowers have no individual identity in this comparison. The pulse experiment contains just one lower. The field step leaves all stock readings intact, so induction keeps this unique lower at 3361 under ordinary incident repairs and passive field updates. The booked gate sends it at every tested pulse. The comparison supplies no force-dependent flight time or kinetic mass. The acquired source clock computes its return from the trial and port chart. Both tested weak axes are 0, and the receiving seam differs from the birth seam, so the deposited terminal instrument assigns zero matter correlation to either arm on these settings. The clock and copies do not determine the rest energy of the lower. [Original terminal instrument](https://github.com/FloatingPragma/observer-patch-holography/blob/ac49b3872/model/candidate_laws/reciprocal_seam/coupled/coupled_run.cpp#L226-L270)
+
+Use the [Collider checkout at dd5ee41](https://github.com/muellerberndt/large-defect-collider/tree/dd5ee41355634869899bac67bb2fef242e67c3cf) and the [Level 4 release manifest](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/level4/manifest.json), SHA-256 `c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6`. From `model/candidate_laws/reciprocal_seam/openwave/row_02/archived_charge_balance/level4_drive/` run `node drive.mjs --collider PATH --verify` and `python -m unittest test_drive`. The latter independently checks the signed flux, link work, third-owner difference, clock and reciprocal sign copies.

@@ -32,3 +32,82 @@ On the three-face optical aperture, independently read neutral hands support a c
 In a different four-word chamber, a bystander's nine arrival probabilities determine the mean of a calibrated material-energy matrix on the full declared preparation space. An added energy common to all four words changes only the coefficient of the identity in that calibration. The arrival probabilities do not determine that coefficient relative to an empty chamber. [Passive charge and energy comparison](../../row_26/passive_weighing/README.md)
 
 OpenWave publishes row 2 for M10 as 🚧. It permits an electron energy anchor and asks for a second measurement. An independent physical rest mass is a stronger requirement. The stationary energy and the predicted held recoil currents are internal results on Reciprocal Seam. The archive identifies the booking. The commissioned release, filtering and detector records here come from fresh replicas. [Published criterion and result](https://github.com/openwave-labs/openwave/blob/0a805d98e746916d803f5ae0307f3ee17218dcbd/MODELS.md#simplest-test-per-criterion) · [Reciprocal Seam row 2 assessment](../README.md)
+
+## Can a charged transfer serve as a weighing?
+
+Observer 3361 on Level 4 booked a newly formed single into a vacant receiver at 3363. The birth partner was 3372. On the matched sharp electric preparation the endpoints recorded +3 and −3 thirds of outward flux above the primary reading. Both returned to their primary readings on the inverse exchange. The terminal material preparation gave a raw sender bit of 1 and a corrected bit of 0, copied at receiver 3363. These are measurements in the electric-release simulation. The electric and terminal readers act on separate copies. [Sphere archives and seed](../../../runs/README.md) · [Reader](../archived_charge_balance/sphere_bookings.py)
+
+| Complete sphere | Owners | Acquired senders | Negative singles from a strict birth | Of these, acquired senders | Of these, receiver vacant |
+|---|---:|---:|---:|---:|---:|
+| Level 1 | 80 | 14 | 3 | 1 | 0 |
+| Level 2 | 320 | 55 | 20 | 2 | 0 |
+| Level 3 | 1,280 | 223 | 61 | 11 | 0 |
+| Level 4 | 5,120 | 905 | 218 | 23 | 1 |
+
+The census uses every owner at cut 2 of release `20261203-electric-seams-v1`, seed 2026120113. It checks the archive digests, both gateway directions, formed partners, electric returns, sender copies and every acquired clock byte. Five Level 4 bookings have the source's settings of chart 30, trial 111 and exposure marks 98 and 182 in units of π/6. The table retains all five.
+
+| Sender → receiver | Outward charge increment, in thirds | Four clock bits, packed as an integer |
+|---|---:|---:|
+| 3361 → 3363 | +3 | 4 |
+| 394 → 395 | 0 | 4 |
+| 490 → 491 | 0 | 12 |
+| 754 → 755 | +1 | 0 |
+| 3364 → 3367 | −1 | 0 |
+
+Two zero-current bookings give different clock words. In the clock producer the four click probabilities depend only on the two exposures, which the chart and trial determine. Repeating this clock at fixed settings cannot distinguish two rest energies. Subtracting the exposure marks gives the programmed return-word length. [Clock producer](../../../coupled/coupled_run.cpp) · [Clock and reciprocal-copy controls](../archived_charge_balance/test_sphere_bookings.py)
+
+The charge and load calibration also limits identification at 3363. Within the seven local stock labels, load one and −3 thirds select a single basis vector. Any reversible operation on that local label alone which preserves both readings acts there by a scalar phase. Two such operations commute, so they cannot implement the noncommuting perpendicular half-turns of a spin doublet. Spin in spatial or field degrees of freedom would need an observer comparison that acts on those degrees of freedom too. [Native charge calibration](../../../electric.py) · [Rotation and exchange controls](../../../particles/standard_model/LEPTONS.md)
+
+### An independent pulse at the Level 4 receiver
+
+On a fresh Level 4 replica, a magnetic pulse on face 1177 changes the incident flux across 3361–3363. The sender and receiver record a transfer of three thirds on a booked exchange for all three pulses. The electric work of that exchange changes from +11/36 to +5/36 to −1/36 in c4 units. A third observer at 3360 resolves the transfer one field update later. With ordinary repair or the gate withheld, 3361 keeps the negative single at all three settings. The native repair leaves a sharp lower at its owner for every possible neighbouring stock in either orientation, so repeating these repairs cannot produce a flight time. All 5,113 owners on observer 0's connected field chart pass the charge-balance check. [Preparation, pulse settings and observer readings](NATIVE.md#does-a-pulse-move-the-tagged-stock-on-level-4)
+
+### What the Level 202 balance responds to
+
+The rank-49 source has native address offsets 1557806150 and 1557806151 in the radius-7,904 slice. Its archive manifest SHA-256 is `c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac`. The deposited charge readings confirm the negative birth. The ten lookups include the second hexagon of the deposited wiring. Its negative single was present from its own preparation. The clocked stock on that track carries +1 third. The ten original rows compare both with independently addressed electric returns. [Original records and controls](NATIVE.md#what-did-the-original-level-202-receivers-record)
+
+The two-arm balance uses the first hexagon of that wiring. On a fresh replica, the two owners prepare the strict birth, park the neutral partner off this hexagon, and bring the negative stock back to its starting owner after zero or one full turn in either sense. All four signed birth branches reach the same material and electric preparation at each winding. A booked exchange and its inverse calibrate two neighbouring receivers. In c4 energy units the two electric work readings are (+½, −½), (0, 0), and (−½, +½) for the three windings. They are changes in the squared local flux divided by 36. A separate seam at offsets 1557806887 and 1557806886 resolves the incident preparation after three field updates. It reads 263/486, 317/486 and 371/486 thirds, respectively. Field updates label the sampled comparisons. [Native Collider commands](../archived_charge_balance/two-arm-balance.mjs) · [Replay](../archived_charge_balance/two-arm-balance.json)
+
+On ordinary release every contacted pair on the track is vacant/vacant or lower/vacant in either orientation. Each native repair returns its incident stocks with unit amplitude and zero current. Advancing the faces leaves the stocks fixed. Induction therefore keeps the lower at its original owner for any sequence of these ordinary track repairs and field advances. With the changed rule that exchanges singles and vacancies at the same opportunities, all five traversed contacts register +3 outward thirds in the moving orientation, and the last owner registers load one and −3 thirds. The native apparatus detects changed field and imposed motion. Neither signed work on a booked hop nor a vanishing displacement under ordinary repair supplies the mechanical impulse on a freely accelerated particle. [Independent rational reconstruction](../archived_charge_balance/test_two_arm_balance.py)
+
+### Could the intact birth pair carry the charge?
+
+The same strict source also permits a different preparation. Keep the two singles coherent, leave the third site vacant and open the two neighbouring exchange generators on offsets 1557806150, 1557806151 and 1557806148. Prepare the registered electric gradient and park other contacts and face updates. The central owner reads vacancy to detect a separated pair. Native sharp service, booked exchange on the second link, and its inverse give the three separation readings 0, 1 and 0 on each birth branch. [Signed native columns and detector controls](../archived_charge_balance/pair/words.json)
+
+For continuous release the commissioned Hamiltonian sums the two odd exchange projectors, the load-contrast energy of eight per unequal occupied/vacant bond, and the two squared electric readings divided by 36. On the six permutations of the lower, upper and vacancy, let P select the two configurations with a central vacancy. If a pair stays adjacent at every exposure, its input lies in the kernels of P, PH and PH² by differentiating its two separation amplitudes at zero. Stacking those matrices gives a six-by-six matrix of determinant −625/665856. Thus every nonzero preparation can separate at some exposure. Switching off the electric-energy term gives two independent modes that stay adjacent. This test excludes exact confinement on this three-site aperture. A spatially extended bound state can have finite separated weight. [Exact calculation](../archived_charge_balance/pair/pair_gap.py)
+
+After one supplied exchange exposure the predicted separation probabilities are 0.006283238273–0.006283238274 for the intact birth and 0.008741105337–0.008741105338 if a charge record distinguishes its two branches. The intervals enclose the matrix exponential. They describe a prospective detector comparison. [Independent controls and numerical enclosures](../archived_charge_balance/pair/test_pair_gap.py)
+
+### Does light exchange energy with the same charge?
+
+On a fresh copy of the Level 202 source, route the born negative single to the contact between offsets 1557806904 and 1557806884. The native Collider reads both ends of a full exchange. A separate coherent chamber calculation uses this signed flux change to specify the displacement on the exchange arm. Drive one chamber mode with opposite polarities on matched copies, interleave six partial exchanges with six field advances, and then close the contact. Four electrodes compare the subsequent electric reading and its square, paired with the terminal stock reading. The charge word fixes the longitudinal reference for each comparison. Each reconstruction uses three electrodes. They share two electrodes and exchange the third for one with the same squared mode gains. The first 512 calculated comparison marks set the amplitudes at the calibrated chamber frequencies. The next 512 unrounded marks test the fit. [Native preparation and full-exchange control](../archived_charge_balance/optics/optical-contact.mjs) · [Instrument and calculation](../archived_charge_balance/optics/optical_scatter.py)
+
+For an input excess of 9/16 in the lowest mode, the predicted excess occupation of the highest mode lies between 0.00007117 and 0.00007162 across both electrode reconstructions. The closed-contact and empty-contact controls include zero. After exact subtraction of the longitudinal reference for each terminal stock outcome, these intervals propagate the rounding of the resulting second moments to a step of 2⁻²⁰ squared charge thirds. They do not include detector sampling error. An independent calculation in an oscillator number basis reproduces the signal. The chamber frequencies are common to all these trials. This fixed contact exchanges excitation under a programmed drive. A free-scattering mass measurement would also require a calibrated mechanical recoil or incoming and outgoing light records with a resolved angular and energy change. [Computed readings](../archived_charge_balance/optics/charged-scattering.json) · [Independent reconstruction](../archived_charge_balance/optics/test_optical_scatter.py)
+
+### What the records determine about mass
+
+The balanced six-address guide predicts a kinetic coefficient of 1 in units of $\hbar_* T_{\rm ref}/a^2$ for this source-born single. Halving the exchange gain doubles the coefficient. The ten-owner stationary preparation predicts an impulse mass of 1.1341652040 in its ring units. A timed free flight on the six-address guide remains to be acquired independently. [Six-address release](free_scale/README.md) · [Ten-owner scale](boost_balance/README.md)
+
+The independent one- and two-copy birth-work comparison admits isolated lower energies of both 1 and 2 work units on the same observer records. Setting each assignment to 511 keV gives different values for a separate apparatus gap, 511 and 255.5 keV. The measurements of the pulse and the driven light preserve this ambiguity. [Birth work, calibration and tested alternatives](../../experiments/shared_source_closure/README.md#ow-02-what-can-one-electron-anchor-predict)
+
+The Level 4 leaf experiment supplies an independent control for interpreting a scale reading. Moving the same single off its leaf and back makes the bridge field energy read 4.5, 0 and 4.5 in the field reader's units. With two negative singles behind one cut, it reads 18. The two compensated whole-sphere references reproduce the single-leaf gap across all 120 output branches. This establishes which part of the reading belongs to the field at the cut. [Leaf phases, global energy and return control](../../experiments/shared_source_closure/LOCAL_READERS.md)
+
+A different Level 202 source permits a direct check of a numerical mass inferred from moving modes. Three guide lines for a partner-heralded negative single give a provisional rest energy of 1.643 native units. They predict a fourth frequency difference of 1.43205–1.44447. The fourth-line bank gives 1.36550–1.36649, while the same procedure recovers the held line for a relativistic control. That rejects this mass interpretation on the registered guide. [Four-line comparison and exact obstruction](../defect_comparison/electron_decision/rest_readout/README.md)
+
+The sharp work and separation comparisons also permit adding an energy λ per weak constituent, including a shift 2λ for the precursor. Each compared history has the same total constituent count and exposure as its reference. The shift cancels from the electric work, copied signs and separation probabilities but changes the single's energy above vacancy by λ. Thus these measurements put no finite upper bound on that energy even in local units. A mechanical recoil or clock comparison that responds to the charge's rest energy can break this ambiguity. The spin and family of the moving stock also require a discriminator. [Energy-offset proof](../native_mass_identifiability/README.md) · [Recoil and field controls](../radiation_balance/README.md) · [Lepton identification](../../../particles/standard_model/LEPTONS.md)
+
+### Reproduction
+
+Run from the OPH root with the usual model dependencies. Set `COLLIDER` to a checkout of Collider commit `dd5ee41355634869899bac67bb2fef242e67c3cf`.
+
+```sh
+pan=model/candidate_laws/reciprocal_seam/openwave/row_02/archived_charge_balance
+python -m model.candidate_laws.reciprocal_seam.openwave.row_02.archived_charge_balance.sphere_bookings
+python -m pytest -q "$pan"
+node "$pan/two-arm-balance.mjs" "$COLLIDER" "$pan/../../row_30/collective-wiring.json" --verify "$pan/two-arm-balance.json"
+node "$pan/pair/pair_words.mjs" . "$COLLIDER" > /tmp/oph-pair-words.json
+diff -u "$pan/pair/words.json" /tmp/oph-pair-words.json
+python "$pan/pair/pair_gap.py" "$pan/pair/words.json"
+node "$pan/level4_drive/drive.mjs" --collider "$COLLIDER" --verify
+python -m model.candidate_laws.reciprocal_seam.openwave.row_02.archived_charge_balance.optics.optical_scatter "$COLLIDER" --verify
+```
