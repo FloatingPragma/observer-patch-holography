@@ -4,6 +4,8 @@
 
 [Can light weigh the single?](light_balance/README.md) On a three-face apparatus, two changes in light frequency predict a delivery cost of 1/28 of a field energy unit. A separate calculation agrees. The original double gives the same readings. The light can gain energy even as the charge goes uphill, so a recoil balance must include the work of the pulses.
 
+The [local current meter](dressed_charge/ORBITAL_CURRENT.md) on the same two lines separates their angular responses. In the hemisphere test all the push work goes to other lines. The retained charged signal has no change of motion.
+
 With [one upper already at B](dressed_charge/ORBITAL_BALANCE.md), ordinary internal exchange gives two stationary prices with the slow spin probabilities. The entire two-stock transfer preserves the orientation. The lower alone loses part of it.
 
 With [all 15 light contacts open](dressed_charge/OPEN_RECOIL.md), B's charge counts resolve a change of exchange sign at fixed total load. A neutral neighbour can mimic a change of cargo. Moving a separately identified reference removes that ambiguity. The initial inertia agrees for a lower and a double.

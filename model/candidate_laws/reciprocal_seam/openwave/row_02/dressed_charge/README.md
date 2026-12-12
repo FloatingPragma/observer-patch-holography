@@ -1,5 +1,7 @@
 # What the observer's scale reads with the electric field attached
 
+[Thirty local current readings](ORBITAL_CURRENT.md) recover both angular signs of the joint excitation. They give opposite initial responses on the two lines. A hemisphere kick puts one quarter of the probability outside the selected space. This part takes all the work.
+
 [One stored upper and one delivered lower](ORBITAL_BALANCE.md) give two spin readings and two resolved prices under ordinary exchange. An optimal reader given only the lower loses part of the orientation information. Sending both stocks preserves it. A double can replace the lower in this comparison.
 
 On the [15 contacts of the light apparatus](OPEN_RECOIL.md), B compares a negative arrival with a second negative by counting charge outcomes. The comparison resolves a change of exchange sign. The measured initial inertia stays between 1.996 and 2.016 route units across all preparations. Halving the exchange rate doubles it.
