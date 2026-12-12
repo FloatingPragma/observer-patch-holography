@@ -1,5 +1,7 @@
 # Can a single observer group use the same two loops to calibrate area?
 
+[Separate legs and turns](../turn/README.md) put the harmonic mean on loops 15 and 16 above 2.25 with a centred source and a local linear response. Uniform fields through the two shared homes force their triangle shapes and raise the floor to 2.59807 squared light ticks. The hypotheses differ from the bound below.
+
 **Three short transfers are enough to decide this comparison.** At Level 202 the group around 1597150344 uses loops 15 and 16. The phases of the transfers and two remote readings require at least **1.67942** square light ticks per owner under the local Maxwell assumptions below. The widest paired wave filter on those same loops gives at most **1.61991**. The two procedures cannot both give that local proper area. In particular the wave filter samples the neighbourhood, and its value changes with the time window.
 
 [Three transfers and four wave records](filter.json) · [Wave bounds](FILTER.md) · [Longer test](record.json) · [Design](DESIGN.md) · [Lean inequalities](Patch.lean) · [Earlier comparison](../FIVE.md)

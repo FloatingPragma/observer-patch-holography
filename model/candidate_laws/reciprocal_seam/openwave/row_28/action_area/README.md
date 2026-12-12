@@ -1,5 +1,7 @@
 # Can observers calibrate an area by comparing two actions?
 
+[Separate legs and turns](turn/README.md) put the harmonic mean on loops 15 and 16 above 2.25 with a centred source and a local linear response. Uniform fields through the two shared homes force their triangle shapes and raise the floor to 2.59807 squared light ticks. The hypotheses differ from the bound below.
+
 [Three transfers on loops 15 and 16](patch/README.md) now decide the widest wave comparison on that pair. [Ten paths](patch/record.json) strengthen the conditional area floor there to 2.12622 squared light ticks per owner.
 
 **Five Level 202 transfers recover the magnetic action on five faces.**
