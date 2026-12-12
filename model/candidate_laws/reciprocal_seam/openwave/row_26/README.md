@@ -1,6 +1,12 @@
 # Fixed-volume gravity test at observer 13
 
-**Partial on Reciprocal Seam · Expected 🚧.** Two disks recover phase work within 3.425% for all nonzero real combinations of 122 launch directions at three ages. At first order the interior may move. A released shell still needs calibrated spatial surveys and the normal stress at its rim. Establish a common inverse-square acceleration of freely moving masses independent of the marker controls. Derive G without fitting.
+**Partial on Reciprocal Seam · Expected 🚧.** Light and an independent spatial survey predict a static shell’s release. Three disk groups rule out an exact empty exterior from fixed gains on their raw entropy readings. Proper calibration and unfitted attraction between masses remain open. Establish a common inverse-square acceleration of freely moving masses independent of the marker controls. Derive G without fitting.
+
+The [three-cut experiment](../row_26/vacuum_release/retarded/cold/region/disk/causal/shell/optical/NOTE.md) tests the spatial premise independently of light. For a moving source the [phase stress](../row_26/vacuum_release/retarded/cold/region/disk/causal/shell/stress/NOTE.md) at cut 16 has absolute first moment below 7.4 × 10⁻⁹ of phase work in the tested family. A [weighted inward sign](../row_26/vacuum_release/retarded/cold/region/disk/causal/shell/stress/pooled/NOTE.md) needs proper surveys and calibrated moving comparisons. A [bound neutral pair](../row_26/inertial_transfer/NOTE.md) accelerates at less than 2/19 of the single’s rate in a supplied material gradient. The contact rate alone cannot supply a universal lapse.
+
+### A moving source
+
+Two disks recover phase work within 3.425% for all nonzero real combinations of 122 launch directions at three ages. At first order the interior may move. A released shell still needs calibrated spatial surveys and the normal stress at its rim.
 
 The [dynamic shell identity](../row_26/vacuum_release/retarded/cold/region/disk/causal/shell/NOTE.md) cancels the interior pressure against the time dependence of the volume and area. A [control with identical spatial surveys](../row_26/vacuum_release/retarded/cold/region/disk/causal/shell/METRIC.md) gives either sign of acceleration when the boundary stress changes. The 3.425% comparison concerns total phase work. The next test concerns its spatial spread.
 
