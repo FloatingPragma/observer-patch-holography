@@ -1,5 +1,7 @@
 # Reciprocal Seam OpenWave research
 
+[04 · Can a yes or no detector recognise the moving packet?](row_04/equal_visit/BINARY.md) · [13 and 14 · How small a change can move charge?](row_13/first_change/README.md) · [23 · Do slower and faster signals give different strengths?](row_23/port_delay/README.md)
+
 [04 · Can equal visits launch a single quantum?](row_04/equal_visit/README.md) · [13 · Can separation cost nothing at the end but require work on the way?](row_13/free_barrier/README.md) · [14 · What does the whole separated product cost?](row_14/common_rest/README.md) · [23 · Can a nearby opening change the price of a crossing?](row_23/free_crossing/README.md)
 
 [04 · Can a birth stay on just two faces?](row_04/confined_birth/README.md) · [13 · How many seams must change for a breakup?](row_13/local_exit/README.md) · [14 · What remains after moving the nine out and back?](row_14/rest_response/README.md) · [23 · Can a third charge link disjoint crossings?](row_23/mediated_price/README.md)

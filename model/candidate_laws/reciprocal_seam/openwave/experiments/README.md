@@ -1,5 +1,15 @@
 # Minimal experiments named by the row solutions
 
+## A single click, a joint charge transfer and two clocked outputs
+
+[Calibrated observer comparisons](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
+
+* [04 · Can a yes or no detector recognise the moving packet?](../row_04/equal_visit/BINARY.md) After a successful launch the receiver mixes the signal with a calibrated copy of its predicted shape. It records just whether anything clicks. One reference power and twelve phase choices put the chance of exactly one quantum in the right packet above 95.19% on all 8,605 launching contacts. When the field stops, most controls still pass the original three-power test after one record. At 13 records the one-power upper bound is below 88.59% everywhere. This needs a complete detector, a matched reference and many copies. The numbers are calculated probabilities.
+
+* [13 and 14 · How small a change can move charge?](../row_13/first_change/README.md) In the prepared groups, swapping just two different charges would change the steady part of at least 101 of 105 seam readings. Acting together, several holders can change the pattern with four. Any smaller operation fails under exact energy conservation, even with an external supply. The four-seam move costs 1/18 of a work unit in the binding test. In the whole-product test it can also return 1/18. No free trigger has been identified. Neutral members can still move without changing these charge readings.
+
+* [23 · Do slower and faster signals give different strengths?](../row_23/port_delay/README.md) Split one sharp pulse, delay one copy by three records and combine them again. One output favours slower oscillations and the other favours faster ones. After calibration the strength ratio is one at all three openings. The same click test finds ratios from 1.102 to 1.121 when a rising strength is deliberately inserted. A second test separates two frequency bands and again finds equal strength on the original law. More complicated changes can cancel within a band.
+
 ## Equal visits, separation thresholds and free response
 
 [Four simulated comparisons with controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)

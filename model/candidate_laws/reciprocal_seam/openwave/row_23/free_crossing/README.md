@@ -1,5 +1,7 @@
 # Does one ordinary opening change the cost of a disjoint crossing?
 
+**[Do slower and faster signals give different strengths?](../../row_23/port_delay/README.md)** Split one sharp pulse, delay one copy by three records and combine them again. One output favours slower oscillations and the other favours faster ones. After calibration the strength ratio is one at all three openings. The same click test finds ratios from 1.102 to 1.121 when a rising strength is deliberately inserted. A second test separates two frequency bands and again finds equal strength on the original law. More complicated changes can cancel within a band.
+
 **Yes, with no apparatus acting during the wait.** On all 13 eligible Level 202 contacts a neighbouring strict opening changes what a second charged pair pays to exchange places. The response crosses half its long-wait average between continuation probabilities **0.4250 and 0.4251**. A separate comparison of charge phases resolves the interaction with a stationary signal and the interaction with an oscillating signal. Both give the same strength. Starting one record later removes the half point for this electric price.
 
 **[What if the meter counts the complete field work?](WORK.md)** Including the magnetic cross term moves the half point to **0.53137303** on those same contacts. With the first reading one record later the full work crosses half at **0.11808290**. This gives a second control on attributing a turnover to the interaction.

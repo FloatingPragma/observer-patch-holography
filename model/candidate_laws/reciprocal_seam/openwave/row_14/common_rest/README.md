@@ -1,5 +1,7 @@
 # How much would a separated product cost?
 
+**[How small a change can move charge?](../../row_13/first_change/README.md)** In the prepared groups, swapping just two different charges would change the steady part of at least 101 of 105 seam readings. Acting together, several holders can change the pattern with four. Any smaller operation fails under exact energy conservation, even with an external supply. The four-seam move costs 1/18 of a work unit in the binding test. In the whole-product test it can also return 1/18. No free trigger has been identified. Neutral members can still move without changing these charge readings.
+
 **No energy-conserving motion of this closed preparation can yield three connected positive-product triples with the compensating lower four contacts away.** This statement allows every placement on the complete 80-owner sphere. It uses the ordinary charge signatures and the full energy distribution. Even the one surviving charge pattern at that clearance has a colour too far from any second colour to belong to a connected triple.
 
 The sign of the **whole** threshold is also resolved. Allow the product to rebuild its nine from scratch on any connected footprint or any ten-site path with one gap. Four contacts from the companion, the least field price exceeds the full neutral launch mean by more than .02190067. At three contacts the cheapest such product costs less. This comparison retains the field of the outside charge.
