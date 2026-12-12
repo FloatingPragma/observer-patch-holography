@@ -1,7 +1,7 @@
 {
   "schema": "oph.active_surface_inventory.v1",
   "generator": "tools/check_axiom_consistency.py --inventory",
-  "surface_count": 5591,
+  "surface_count": 5773,
   "entry_surfaces": [
     "README.md",
     "README_FR.md",
@@ -6312,6 +6312,66 @@
     },
     {
       "path": "model/candidate_laws/interval_echo_published_records/SCORECARD.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo_published_records/openwave/row_26/submission_preparation/archived_packet/AUDIT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo_published_records/openwave/row_26/submission_preparation/archived_packet/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo_published_records/openwave/row_26/submission_preparation/archived_packet/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo_published_records/openwave/row_26/submission_preparation/archived_packet/PR.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo_published_records/openwave/row_26/submission_preparation/archived_packet/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo_published_records/openwave/row_26/submission_preparation/archived_packet/SOURCE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo_published_records/openwave/row_27/submission_preparation/archived_packet/AUDIT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo_published_records/openwave/row_27/submission_preparation/archived_packet/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo_published_records/openwave/row_27/submission_preparation/archived_packet/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo_published_records/openwave/row_27/submission_preparation/archived_packet/PR.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo_published_records/openwave/row_27/submission_preparation/archived_packet/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/interval_echo_published_records/openwave/row_27/submission_preparation/archived_packet/SOURCE.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -15781,6 +15841,26 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/experiments/same_load_signal/AUDIT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/experiments/same_load_signal/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/experiments/same_load_signal/PROOF.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/experiments/same_load_signal/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/reciprocal_seam/openwave/experiments/screen_population/DESIGN.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -16341,6 +16421,61 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_01/submission_preparation/archived_packet/CELL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_01/submission_preparation/archived_packet/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_01/submission_preparation/archived_packet/CLAUSES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_01/submission_preparation/archived_packet/CONTROLS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_01/submission_preparation/archived_packet/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_01/submission_preparation/archived_packet/METHOD_NOTE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_01/submission_preparation/archived_packet/PIN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_01/submission_preparation/archived_packet/PR.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_01/submission_preparation/archived_packet/PREMISES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_01/submission_preparation/archived_packet/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_01/submission_preparation/archived_packet/TASK_DRAFT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_01/topology_closeout/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -16407,6 +16542,21 @@
     },
     {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/VACUUM_THRESHOLD_SCAN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/catalogue_balance/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/catalogue_balance/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/catalogue_balance/TERMINAL.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -16717,6 +16867,11 @@
     },
     {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/FRAME_TURNS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/GUARDED_SCALE.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -17341,6 +17496,86 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_04/submission_preparation/charged_stock/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_04/submission_preparation/charged_stock/METHOD_NOTE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_04/submission_preparation/charged_stock/PIN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_04/submission_preparation/charged_stock/PR.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_04/submission_preparation/charged_stock/PR_DRAFT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_04/submission_preparation/charged_stock/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_04/submission_preparation/charged_stock/REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_04/submission_preparation/charged_stock/TASK_DRAFT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_04/submission_preparation/charged_stock/charged_single/AUDIT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_04/submission_preparation/charged_stock/charged_single/CELL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_04/submission_preparation/charged_stock/charged_single/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_04/submission_preparation/charged_stock/charged_single/METHOD_NOTE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_04/submission_preparation/charged_stock/charged_single/PIN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_04/submission_preparation/charged_stock/charged_single/PREMISES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_04/submission_preparation/charged_stock/charged_single/REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_04/submission_preparation/charged_stock/charged_single/TASK_DRAFT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_04/transport/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -17396,6 +17631,61 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_08/submission_preparation/archived_packet/CELL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_08/submission_preparation/archived_packet/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_08/submission_preparation/archived_packet/CLAUSES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_08/submission_preparation/archived_packet/CONTROLS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_08/submission_preparation/archived_packet/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_08/submission_preparation/archived_packet/METHOD_NOTE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_08/submission_preparation/archived_packet/PIN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_08/submission_preparation/archived_packet/PR.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_08/submission_preparation/archived_packet/PREMISES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_08/submission_preparation/archived_packet/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_08/submission_preparation/archived_packet/TASK_DRAFT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_09/COMPENSATED_REFERENCE.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -17431,6 +17721,21 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_09/quiet_witness/AUDIT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_09/quiet_witness/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_09/quiet_witness/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_09/released_neutral/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -17442,6 +17747,16 @@
     },
     {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_09/sibling_flight/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_09/submission_preparation/archived_packet/PR.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_09/submission_preparation/archived_packet/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -17731,6 +18046,76 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_12/submission_preparation/archived_packet/AUDIT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_12/submission_preparation/archived_packet/CELL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_12/submission_preparation/archived_packet/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_12/submission_preparation/archived_packet/METHOD_NOTE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_12/submission_preparation/archived_packet/PIN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_12/submission_preparation/archived_packet/PR.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_12/submission_preparation/archived_packet/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_12/submission_preparation/archived_packet/REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_12/submission_preparation/archived_packet/TASK_DRAFT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_12/submission_preparation/archived_packet/evidence/PROTOCOL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_12/submission_preparation/archived_packet/evidence/TASK_DRAFT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_12/submission_preparation/archived_packet/evidence/independent_review/REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_12/submission_preparation/archived_packet/evidence/source_task/PROGRAM_TURN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_12/submission_preparation/archived_packet/evidence/source_task/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_12/three_regions/DESIGN.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -17847,6 +18232,21 @@
     },
     {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_13/charged_floor/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_13/coherent_exit/AUDIT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_13/coherent_exit/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_13/coherent_exit/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -18102,6 +18502,81 @@
     },
     {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_13/submission_preparation/TASK_DRAFT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_13/submission_preparation/contrast_exchange/AUDIT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_13/submission_preparation/contrast_exchange/CELL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_13/submission_preparation/contrast_exchange/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_13/submission_preparation/contrast_exchange/CLAUSES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_13/submission_preparation/contrast_exchange/CONTROLS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_13/submission_preparation/contrast_exchange/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_13/submission_preparation/contrast_exchange/METHOD_NOTE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_13/submission_preparation/contrast_exchange/PIN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_13/submission_preparation/contrast_exchange/PR.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_13/submission_preparation/contrast_exchange/PREMISES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_13/submission_preparation/contrast_exchange/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_13/submission_preparation/contrast_exchange/REVIEW.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_13/submission_preparation/contrast_exchange/TASK_DRAFT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_13/submission_preparation/contrast_exchange/review/COPY_NOTE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_13/submission_preparation/contrast_exchange/review/independent-review.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -18391,6 +18866,61 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_14/submission_preparation/archived_packet/CELL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_14/submission_preparation/archived_packet/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_14/submission_preparation/archived_packet/CLAUSES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_14/submission_preparation/archived_packet/CONTROLS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_14/submission_preparation/archived_packet/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_14/submission_preparation/archived_packet/METHOD_NOTE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_14/submission_preparation/archived_packet/PIN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_14/submission_preparation/archived_packet/PR.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_14/submission_preparation/archived_packet/PREMISES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_14/submission_preparation/archived_packet/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_14/submission_preparation/archived_packet/TASK_DRAFT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_14/triple_balance/DESIGN.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -18551,12 +19081,87 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_19/submission_preparation/archived_packet/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_19/submission_preparation/archived_packet/PIN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_19/submission_preparation/archived_packet/PR.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_19/submission_preparation/archived_packet/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_20/CAMERA_VOLTAGE.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
     {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_20/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_20/submission_preparation/archived_packet/CELL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_20/submission_preparation/archived_packet/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_20/submission_preparation/archived_packet/CLAUSES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_20/submission_preparation/archived_packet/CONTROLS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_20/submission_preparation/archived_packet/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_20/submission_preparation/archived_packet/METHOD_NOTE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_20/submission_preparation/archived_packet/PIN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_20/submission_preparation/archived_packet/PR.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_20/submission_preparation/archived_packet/PREMISES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_20/submission_preparation/archived_packet/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_20/submission_preparation/archived_packet/TASK_DRAFT.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -18601,6 +19206,61 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_21/submission_preparation/archived_packet/CELL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_21/submission_preparation/archived_packet/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_21/submission_preparation/archived_packet/CLAUSES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_21/submission_preparation/archived_packet/CONTROLS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_21/submission_preparation/archived_packet/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_21/submission_preparation/archived_packet/METHOD_NOTE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_21/submission_preparation/archived_packet/PIN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_21/submission_preparation/archived_packet/PR.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_21/submission_preparation/archived_packet/PREMISES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_21/submission_preparation/archived_packet/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_21/submission_preparation/archived_packet/TASK_DRAFT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_22/COLOUR_CHANNEL.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -18622,6 +19282,61 @@
     },
     {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_22/endpoint_exchange/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_22/submission_preparation/archived_packet/CELL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_22/submission_preparation/archived_packet/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_22/submission_preparation/archived_packet/CLAUSES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_22/submission_preparation/archived_packet/CONTROLS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_22/submission_preparation/archived_packet/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_22/submission_preparation/archived_packet/METHOD_NOTE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_22/submission_preparation/archived_packet/PIN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_22/submission_preparation/archived_packet/PR.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_22/submission_preparation/archived_packet/PREMISES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_22/submission_preparation/archived_packet/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_22/submission_preparation/archived_packet/TASK_DRAFT.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -18786,6 +19501,26 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_23/noise_control/AUDIT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_23/noise_control/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_23/noise_control/PROOF.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_23/noise_control/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_23/pair_response/DESIGN.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -18892,6 +19627,61 @@
     },
     {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_23/spatial_screening/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_23/submission_preparation/archived_packet/CELL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_23/submission_preparation/archived_packet/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_23/submission_preparation/archived_packet/CLAUSES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_23/submission_preparation/archived_packet/CONTROLS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_23/submission_preparation/archived_packet/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_23/submission_preparation/archived_packet/METHOD_NOTE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_23/submission_preparation/archived_packet/PIN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_23/submission_preparation/archived_packet/PR.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_23/submission_preparation/archived_packet/PREMISES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_23/submission_preparation/archived_packet/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_23/submission_preparation/archived_packet/REVIEW.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -20881,6 +21671,61 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_29/submission_preparation/archived_packet/CELL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_29/submission_preparation/archived_packet/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_29/submission_preparation/archived_packet/CLAUSES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_29/submission_preparation/archived_packet/CONTROLS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_29/submission_preparation/archived_packet/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_29/submission_preparation/archived_packet/METHOD_NOTE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_29/submission_preparation/archived_packet/PIN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_29/submission_preparation/archived_packet/PR.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_29/submission_preparation/archived_packet/PREMISES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_29/submission_preparation/archived_packet/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_29/submission_preparation/archived_packet/TASK_DRAFT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_29/surface_direction/DESIGN.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -21017,6 +21862,61 @@
     },
     {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_30/reconstruction/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_30/submission_preparation/archived_packet/CELL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_30/submission_preparation/archived_packet/CHECKLIST.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_30/submission_preparation/archived_packet/CLAUSES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_30/submission_preparation/archived_packet/CONTROLS.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_30/submission_preparation/archived_packet/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_30/submission_preparation/archived_packet/METHOD_NOTE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_30/submission_preparation/archived_packet/PIN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_30/submission_preparation/archived_packet/PR.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_30/submission_preparation/archived_packet/PREMISES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_30/submission_preparation/archived_packet/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_30/submission_preparation/archived_packet/TASK_DRAFT.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -21182,6 +22082,16 @@
     },
     {
       "path": "model/candidate_laws/reciprocal_seam/openwave/solutions/row_31.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/submission_preparation/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/submission_preparation/repin/PR.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },

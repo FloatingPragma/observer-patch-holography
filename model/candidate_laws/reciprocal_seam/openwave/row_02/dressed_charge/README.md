@@ -1,5 +1,7 @@
 # What the observer's scale reads with the electric field attached
 
+On the [guarded Level 202 receiver route](GUARDED_SCALE.md), a clock and two position flags recover inertia between 1.74318 and 1.74344 in route units. The reading doubles for two separated preparations and quadruples for two identical singles sharing one vacancy. The same three recoil readings exclude a common free relativistic mass for the guided single.
+
 Opening [all six links](LOOP_SCALE.md) gives a lowest circulating line with inertia 1.20270 to 1.20357 in loop units. A change of backing moves it to 1.20070 to 1.20156. Each registered source label can reach this same line.
 
 On the three [Level 202 delivery links](REGISTERED_INERTIA.md) the negative lower gives 1.01154 to 1.01167 times the neutral upper's impulse mass in the c5 preparation. The original translations give equal responses. Two [mode readings and phase correction](TAG_RECOVERY.md) restore the signed labels with probability above 0.9998 after 36 comparisons. The labels show no relative clock shift.

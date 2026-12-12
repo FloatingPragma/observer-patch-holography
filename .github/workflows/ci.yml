@@ -290,6 +290,7 @@ jobs:
           python -B -W error -m "$pkg.registered_inertia"
           python -B -W error -m "$pkg.tag_recovery"
           python -B -W error -m "$pkg.loop_scale"
+          python -B -W error -m "$pkg.guarded_scale"
           python -B -W error -m "$pkg.weigh" --verify \
             --archive "$RUNNER_TEMP/charged-area-release" --collider .ci/dressed-charge
       - name: Weigh the charged contact and verify the compensated pair threshold
