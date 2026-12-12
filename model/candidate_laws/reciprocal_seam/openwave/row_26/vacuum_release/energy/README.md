@@ -20,7 +20,7 @@ Write $M=A^{-1/2}C^T C A^{-1/2}$ on the oriented incidence $C$. At eigenvalue $\
 
 Use the regular triangular wave energy density $\rho$ per unit hexagon and sum $e_f-\rho A_f$. For the whole sphere divide by twelve. Around face 0 take all faces through half the nearest pentagon separation in the face graph, including that shell. The table gives predictions for this subtraction.
 
-| Sphere | Core alone | Through outer shell | Whole sphere per tip | Whole sphere with equal-area periodic reference |
+| Sphere | Core alone | Through outer shell | Whole sphere per tip | Whole sphere minus equal-area torus, per tip |
 |---|---:|---:|---:|---:|
 | Level 3 | 0.178279 | 0.158997 at 4 | 0.158773 | 0.162963 |
 | Level 4 | 0.178323 | 0.159984 at 8 | 0.159592 | 0.161685 |

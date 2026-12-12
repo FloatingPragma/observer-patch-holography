@@ -25,7 +25,7 @@ Use the chart and schedule c2 and c3 of [the specification](../../SPEC.md). The 
 
 Five aligned preparations distinguish silence, the first mark, the two marks, the addition of a reply and the complete two-mark reply. The first leg is recognized only after the opposite successor. The reply starts then, or after a separately recorded wait. A magnetic pickup on the receiving face reads the mark. At the preceding electric comparison each side of the face records its signed incident signal. The side order at 33 runs through 33, 35, 34, 73, 75, 74 and back to 33. The side weights are direct comparisons. For a directional summary assign these six sides equal angular sectors starting at zero and take the argument of their weighted circular mean. An independent reference loop through 57, face 18, enters through 75–74 alone at −120° for every pattern.
 
-| Closed at 59 | $Y$ | First magnetic mark | Sides carrying the first signal | Bearing relative to the reference, absolute separation | Confirmed echo at 61, radians |
+| Closed at 59 | $Y$ | First magnetic mark | Sides carrying the first signal | Absolute bearing separation from loop 18 | Confirmed echo at 61, radians |
 |---|---:|---:|---|---:|---:|
 | 57 | 1 | 4 | 35–34, 34–73, 73–75, 75–74 | 57.249° | 9.9921–10.0073 |
 | 58 | 0 | 3 | 75–74 | 0° | 7.9922–8.0074 |
