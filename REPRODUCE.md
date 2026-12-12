@@ -162,13 +162,12 @@ python tools/run_mandatory_suite.py
 `requirements.txt` pins the core dependencies. The default command runs the
 complete standard suite. Its FZ-11 Lean replay test runs only when `lake` is
 on `PATH` and Mathlib's oleans exist under `Lean/.lake`; on a clone without a
-built Mathlib it is skipped, and the dedicated Lean CI lane replays it. On every push and PR, CI
-(`.github/workflows/ci.yml`) runs the same ordered steps in ten
-isolated partitions. Each partition has its own clean checkout and a hard
-job timeout. All ten partitions must
-succeed; a failed, cancelled or skipped partition cannot produce a passing
-aggregate check. The runner also supports other partition counts; a complete
-two-part local replay uses:
+built Mathlib it is skipped, and the dedicated Lean CI lane replays it. The nightly
+workflow (`.github/workflows/nightly.yml`) runs the same ordered steps in six
+isolated partitions, each with its own clean checkout and a hard job timeout.
+Push CI (`.github/workflows/ci.yml`) runs the registers, the model tests and the
+paper build ([CI guide](tools/CI.md)). The runner also supports other partition
+counts; a complete two-part local replay uses:
 
 ```bash
 python tools/run_mandatory_suite.py --shard-index 0 --shard-count 2
@@ -178,7 +177,7 @@ python tools/run_mandatory_suite.py --shard-index 1 --shard-count 2
 The indices are zero-based. Their ordered union is exactly the default suite;
 running only one partition does not verify the complete suite. Partition flags
 apply only to standard mode; full and certificate runs use their unpartitioned
-commands. CI runs the whole standard list in six shards. The suite
+commands. The suite
 both collects and executes: claim-registry validation, generated scientific
 register validation, external-data provenance/hash/license-boundary validation,
 release-manifest validation and its regression tests, a clean `--collect-only`
@@ -190,7 +189,7 @@ non-identifiability receipts (the suite's step titles call them Phase-0). One fi
 runs in the Lean CI workflow instead, where the toolchain is provisioned.
 
 The exact certificate suites (port-current and matter-lift, about 26 minutes) run on demand through the same
-runner; the canonical smoke receipts run on every push in `.github/workflows/ci.yml`:
+runner; the canonical smoke receipts run nightly in `.github/workflows/nightly.yml`:
 
 ```bash
 python tools/run_mandatory_suite.py --certificates    # mandatory + certificates

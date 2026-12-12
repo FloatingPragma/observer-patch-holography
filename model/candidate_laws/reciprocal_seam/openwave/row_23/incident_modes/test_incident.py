@@ -1,9 +1,12 @@
 from contextlib import redirect_stdout
 from io import StringIO
 import json
+import sys
 import unittest
+from pathlib import Path
 
-import incident
+sys.path.insert(0, str(Path(__file__).resolve().parent))  # sibling modules are imported by bare name
+import incident  # noqa: E402
 
 
 class TestProbe(unittest.TestCase):
