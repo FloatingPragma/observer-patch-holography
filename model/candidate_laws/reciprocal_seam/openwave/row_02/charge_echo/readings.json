@@ -1,0 +1,73 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "lead": 79044661257994,
+  "medium_sha256": "9f032496e47c20f943dc589d750cbc0c56d510fc91ab895da5523f0dd5fcf008",
+  "fringe_sha256": "50187020294800389c9f5aec79d8840a743231c9dd68d9f740632756ed59d659",
+  "E17_sha256": "73aff93e8e72a1a28f3b4535d3d333341e3da02fa76bd6edcd0c950e9ca4ff22",
+  "contact": {
+    "source": [
+      1553752664,
+      2,
+      0
+    ],
+    "peer": [
+      1553752688,
+      0,
+      3
+    ],
+    "rank": 4,
+    "guard": 1,
+    "transfer": 0
+  },
+  "quiet_column_checks": 28,
+  "scope": "Simulated coherent neutral pointer on matched copies. Swaps parked around second read in control.",
+  "pointer_0th_and_2nd_fourier_settings": true,
+  "waits": [
+    1,
+    2,
+    3
+  ],
+  "cases": [
+    {
+      "exchange_pair": false,
+      "pointer_XY_by_opening_thirds": {
+        "3": [
+          "1",
+          "1/2"
+        ],
+        "0": [
+          "1",
+          "1/2"
+        ]
+      },
+      "moved_over_held_phase": "1",
+      "c1_return": [
+        0.99418133172761,
+        0.98133597195624,
+        0.97072682004812
+      ]
+    },
+    {
+      "exchange_pair": true,
+      "pointer_XY_by_opening_thirds": {
+        "3": [
+          "1/2",
+          "0"
+        ],
+        "0": [
+          "1/2",
+          "1"
+        ]
+      },
+      "moved_over_held_phase": "-1",
+      "c1_return": [
+        0.00581866827239,
+        0.01866402804376,
+        0.02927317995188
+      ]
+    }
+  ],
+  "rest_energy": null
+}

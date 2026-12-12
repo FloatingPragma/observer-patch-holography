@@ -495,6 +495,15 @@
                 "model/candidate_laws/reciprocal_seam/openwave/row_02/catalogue_balance/SUPPLIER.md",
                 "model/candidate_laws/reciprocal_seam/openwave/row_02/catalogue_balance/supplier.json",
                 "model/candidate_laws/reciprocal_seam/openwave/row_02/catalogue_balance/Supplier.lean",
+                "model/candidate_laws/reciprocal_seam/openwave/row_02/ring_reference/copies/README.md",
+                "model/candidate_laws/reciprocal_seam/openwave/row_02/ring_reference/copies/readings.json",
+                "model/candidate_laws/reciprocal_seam/openwave/row_02/ring_reference/README.md",
+                "model/candidate_laws/reciprocal_seam/openwave/row_02/ring_reference/readings.json",
+                "model/candidate_laws/reciprocal_seam/openwave/row_02/charge_echo/README.md",
+                "model/candidate_laws/reciprocal_seam/openwave/row_02/charge_echo/readings.json",
+                "model/candidate_laws/reciprocal_seam/openwave/row_02/coherent_reference/split/README.md",
+                "model/candidate_laws/reciprocal_seam/openwave/row_02/coherent_reference/split/readings.json",
+                "model/candidate_laws/reciprocal_seam/openwave/row_02/charge_echo/Echo.lean",
                 "model/candidate_laws/reciprocal_seam/openwave/row_02/light_balance/support/fringe/WORK.md",
                 "model/candidate_laws/reciprocal_seam/openwave/row_02/light_balance/support/fringe/work.json",
                 "model/candidate_laws/reciprocal_seam/openwave/row_02/light_balance/support/fringe/Work.lean",
@@ -573,10 +582,10 @@
               ],
               "show_evidence_on_scorecard": true,
               "row_review": {
-                "reading": "Receiver 1553752667 distinguishes a negative single from its source double. On a simulated Level 202 opening four reversal rates give zero mean field change on transfer and a standard deviation of 0.412918. Both outcomes contain the same material.",
+                "reading": "On Level 202 replicas a move releases 1/24 of a field unit and two independent moves release 1/12. Opening two paths gives the predicted 7/52 for both moves. Each ring already holds the negative charge before the move.",
                 "limit": "Measure the same localized charge against an independent energy reference or by calibrated recoil. Use the 511 keV scale once and test a second prediction.",
                 "expected_mark": "🚧",
-                "source": "model/candidate_laws/reciprocal_seam/openwave/row_02/light_balance/support/fringe/work.json"
+                "source": "model/candidate_laws/reciprocal_seam/openwave/row_02/ring_reference/copies/readings.json"
               }
             }
           }

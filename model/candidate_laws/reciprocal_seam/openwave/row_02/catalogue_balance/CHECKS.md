@@ -12,6 +12,10 @@ The common electric release is `20261203-electric-seams-v1`. Each link gives the
 
 | Measurement | Result | Scope |
 |---|---|---|
+| [Two moves](../ring_reference/copies/README.md) | Mean release 1/24 and 1/12 independently, 7/52 together with two extra paths | Both sides already hold the lower. An intact double gives the same electric change. |
+| [Opposite ring charges](../ring_reference/README.md) | Both interiors gain 1/24 on the restricted placement | A lower at the entrance erases one gain. |
+| [Charge phase and recoil](../charge_echo/README.md) | The pointer returns exactly for all ordinary waits | Deliberately moving the charge changes the answer. A collective mode could carry other readings. |
+| [Double versus products](../coherent_reference/split/README.md) | A planted 1/36 radian phase is resolved | Recorder phase is indistinguishable. A common energy per load cancels. |
 | [Mean and spread of the supplied work](../light_balance/support/fringe/WORK.md) | On a four-loop preparation the mean field change is zero. The standard deviation on transfer is 0.412918. | A sharp initial total and per-outcome balance would require an equal spread elsewhere. No supplier payment is measured. |
 | [Undo an ordinary split](../light_balance/support/fringe/README.md) | Two settings at each of two waits recover a stationary difference of −1/12 and predict both readings at a third wait. Moving the other negative changes the gap to +5/84. | The field accounts for the whole difference. A local added price of 1/20 registers. A common price per load cancels. |
 | [Radiation at the opening](../light_balance/support/ringdown/README.md) | Three electric readings recover 1/14 on each of [two transfers](../light_balance/support/branches/README.md), even when the total field changes have opposite signs. | One extra loop defeats the single-frequency check. |
