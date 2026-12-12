@@ -8,6 +8,8 @@
 
 ## Which records distinguish the possibilities?
 
+**Tests on the same charged line.** An [electric force](FORCE.md) recovers the band parameter from nine position counts after 21 comparisons. [Two identical copies](LINE_IDENTITY.md) give the positive exchange sign. The [first field pulse](OPTICAL_RETURN.md) costs exactly 1/24 of quadratic field energy, including for a different load of equal charge. The [full oscillator test](LIT_GUIDE.md) rejects the original common band centre after one field link reopens.
+
 **Which zero and which speed?** The [empty chamber](EMPTY_ARM.md) gives transfer work of +1/4, zero and −1/4 when the supplier moves. The stationary energy relative to the band centre remains 1/24. None of the 320 [single switches on an interacting reference](INTERACTING.md) gives that energy. A [neutral comparison](NEUTRAL_CLOCK.md) on the same path recovers the band result. Reopening one light path changes the calibrated electric work.
 
 **Charge, turning and exchange.** On [three spokes](ORBITAL.md), two stationary orientations of a single charge keep their energy under controlled turns. The measured gap shifts from 5/12 to 1/4 with the supplier. [Two copies on another junction](SIGNED_FORK.md) exchange with a minus sign when the mobile neutral background is odd. Changing only that background reverses the sign. On a [sixteen-site arm](TRAVEL.md) the far-end recovery score stays below the near-end score at every delay.
@@ -59,6 +61,10 @@ python -B -W error -m "$pkg.native_arm"
 python -B -W error -m "$pkg.neutral_clock"
 python -B -W error -m "$pkg.empty_arm"
 python -B -W error -m "$pkg.interacting_arm"
+python -B -W error -m "$pkg.force"
+python -B -W error -m "$pkg.line_identity"
+python -B -W error -m "$pkg.optical_return"
+python -B -W error -m "$pkg.lit_guide"
 python -B -W error -m "$pkg.weigh" --archive "$ARCHIVE" --collider "$COLLIDER" --verify
 python -B -W error -m "$pkg.echo" --verify
 python -B -W error -m "$pkg.path_clock" --verify

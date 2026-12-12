@@ -246,6 +246,10 @@ jobs:
           python -B -W error -m "$pkg.neutral_clock"
           python -B -W error -m "$pkg.empty_arm"
           python -B -W error -m "$pkg.interacting_arm"
+          python -B -W error -m "$pkg.force"
+          python -B -W error -m "$pkg.line_identity"
+          python -B -W error -m "$pkg.optical_return"
+          python -B -W error -m "$pkg.lit_guide"
           python -B -W error -m "$pkg.weigh" --verify \
             --archive "$RUNNER_TEMP/charged-area-release" --collider .ci/dressed-charge
       - name: Time the charged returns and reproduce both remote field tests
