@@ -1,0 +1,1665 @@
+{
+ "source": {
+  "level": 4,
+  "seed": 2026120113,
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "archive_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+  "packet_overlap": {
+   "4": {
+    "packet": [
+     1,
+     3,
+     2,
+     14,
+     15,
+     12
+    ],
+    "reported_inward": {
+     "-3": 5.56e-05,
+     "1": 6.6e-06,
+     "0": 0.0
+    }
+   },
+   "9": {
+    "packet": [
+     5,
+     13,
+     10,
+     57,
+     62,
+     50
+    ],
+    "reported_inward": {
+     "-3": 1.27e-05,
+     "1": 1.5e-06,
+     "0": 0.0
+    }
+   },
+   "43": {
+    "packet": [
+     53,
+     55,
+     54,
+     60,
+     63,
+     61
+    ],
+    "reported_inward": {
+     "-3": 4.7e-06,
+     "1": 6e-07,
+     "0": 0.0
+    }
+   },
+   "21": {
+    "packet": [
+     20,
+     52,
+     40,
+     228,
+     248,
+     200
+    ],
+    "reported_inward": {
+     "-3": 1.7e-06,
+     "1": 2e-07,
+     "0": 0.0
+    }
+   }
+  }
+ },
+ "chart_sha256": {
+  "chart.py": "e7618db6212496e389b8352f61e2d0efadc8f529148687348c99cf1047787b7f",
+  "light.py": "83de7597c8430b83ea5b318255454fcf602e94d2fa5b7fe1d8b3213a2d7644df"
+ },
+ "divisions": 1000000000000,
+ "last": 768,
+ "clock": {
+  "seed": 207459,
+  "queries": 72,
+  "limit": 8192,
+  "shots": 4194304,
+  "tail": 0.01
+ },
+ "late": {
+  "side_order": [
+   [
+    3,
+    7
+   ],
+   [
+    3,
+    8
+   ],
+   [
+    4,
+    9
+   ],
+   [
+    4,
+    11
+   ],
+   [
+    5,
+    12
+   ],
+   [
+    5,
+    13
+   ]
+  ],
+  "first_unmatched": 8,
+  "common_six": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "common_seven": [
+   30,
+   6,
+   6,
+   0,
+   0,
+   0
+  ],
+  "common_eight": [
+   283,
+   94,
+   112,
+   7,
+   7,
+   1
+  ],
+  "other_way": [
+   4,
+   13,
+   0,
+   0,
+   0,
+   0
+  ],
+  "through_centres": [
+   18,
+   18,
+   0,
+   0,
+   0,
+   0
+  ],
+  "extra_area_factor": "1/5",
+  "predicted_side_units": [
+   "38/5",
+   "83/5",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "observed_side_counts": [
+   1588971,
+   3470648,
+   0,
+   0,
+   0,
+   0
+  ],
+  "observed_opening": -12.118386,
+  "predicted_magnetic": "121/71744535",
+  "observed_magnetic_counts": 1686540
+ },
+ "gains": {
+  "native": {
+   "faces": 2562,
+   "first": 2,
+   "last": 96,
+   "history_sha256": "5cecac687527652ed9c7aa93e3b3d375a7a92b1c906b2cc16602e2e956f2c953",
+   "unresolved_at_64": 11,
+   "rejected_other_rule": [
+    0,
+    45,
+    89,
+    225,
+    361,
+    497,
+    753,
+    889,
+    1025,
+    1161,
+    1297,
+    1361
+   ],
+   "worst_normalized_ppb": 17,
+   "weakest": {
+    "face": 1786,
+    "n": 95,
+    "numerator": 1677885372,
+    "denominator": 1677885368,
+    "degree": 6
+   },
+   "examples": [
+    {
+     "face": 0,
+     "n": 94,
+     "numerator": 2125879214238,
+     "denominator": 1771566011861,
+     "degree": 5
+    },
+    {
+     "face": 4,
+     "n": 22,
+     "numerator": 3191395426353,
+     "denominator": 3191395426350,
+     "degree": 6
+    },
+    {
+     "face": 9,
+     "n": 4,
+     "numerator": 14650205761314,
+     "denominator": 14650205761320,
+     "degree": 6
+    },
+    {
+     "face": 43,
+     "n": 22,
+     "numerator": 3234221351163,
+     "denominator": 3234221351166,
+     "degree": 6
+    },
+    {
+     "face": 21,
+     "n": 94,
+     "numerator": 1789761494538,
+     "denominator": 1789761494536,
+     "degree": 6
+    },
+    {
+     "face": 429,
+     "n": 74,
+     "numerator": 1276921962504,
+     "denominator": 1276921962508,
+     "degree": 6
+    },
+    {
+     "face": 152,
+     "n": 93,
+     "numerator": 1294216372269,
+     "denominator": 1294216372272,
+     "degree": 6
+    }
+   ]
+  },
+  "unit": {
+   "faces": 2562,
+   "first": 2,
+   "last": 96,
+   "history_sha256": "d34b865f766ca3829f424a6bdb91435987494824ee7af24dddeab27bb0268e83",
+   "unresolved_at_64": 11,
+   "rejected_other_rule": [
+    0,
+    45,
+    89,
+    225,
+    361,
+    497,
+    753,
+    889,
+    1025,
+    1161,
+    1297,
+    1361
+   ],
+   "worst_normalized_ppb": 15,
+   "weakest": {
+    "face": 1786,
+    "n": 95,
+    "numerator": 1669567455,
+    "denominator": 1669567456,
+    "degree": 6
+   },
+   "examples": [
+    {
+     "face": 0,
+     "n": 18,
+     "numerator": 1210740888033,
+     "denominator": 1210740888035,
+     "degree": 5
+    },
+    {
+     "face": 4,
+     "n": 25,
+     "numerator": 3318973748793,
+     "denominator": 3318973748798,
+     "degree": 6
+    },
+    {
+     "face": 9,
+     "n": 4,
+     "numerator": 14650205761314,
+     "denominator": 14650205761320,
+     "degree": 6
+    },
+    {
+     "face": 43,
+     "n": 22,
+     "numerator": 3239473228848,
+     "denominator": 3239473228844,
+     "degree": 6
+    },
+    {
+     "face": 21,
+     "n": 94,
+     "numerator": 1759173893658,
+     "denominator": 1759173893666,
+     "degree": 6
+    },
+    {
+     "face": 429,
+     "n": 71,
+     "numerator": 1285167285432,
+     "denominator": 1285167285441,
+     "degree": 6
+    },
+    {
+     "face": 152,
+     "n": 93,
+     "numerator": 1287878144463,
+     "denominator": 1287878144460,
+     "degree": 6
+    }
+   ]
+  },
+  "altered_eighth": 341140966,
+  "altered_sides": [
+   86348040,
+   731763053,
+   83630063,
+   -21116591,
+   -22371042,
+   -21116591
+  ],
+  "altered_excess": 1184759
+ },
+ "differences": [
+  {
+   "decay": 12,
+   "period": 16,
+   "delay": 0.7777465,
+   "bearing": -4.622311,
+   "hand_radians": [
+    0.7589057,
+    0.7965443
+   ]
+  },
+  {
+   "decay": 12,
+   "period": 8,
+   "delay": -0.3366745,
+   "bearing": 1.8892324,
+   "hand_radians": [
+    -0.3642294,
+    -0.3092286
+   ]
+  },
+  {
+   "decay": 12,
+   "period": 24,
+   "delay": 0.2149037,
+   "bearing": -6.7430115,
+   "hand_radians": [
+    0.1976815,
+    0.2320711
+   ]
+  },
+  {
+   "decay": 24,
+   "period": 16,
+   "delay": 1.7746427,
+   "bearing": -5.3527224,
+   "hand_radians": [
+    1.7557493,
+    1.793524
+   ]
+  },
+  {
+   "decay": 24,
+   "period": 8,
+   "delay": -0.1057486,
+   "bearing": 2.6010293,
+   "hand_radians": [
+    -0.1335425,
+    -0.0780574
+   ]
+  },
+  {
+   "decay": 24,
+   "period": 24,
+   "delay": -0.4618455,
+   "bearing": -9.2567078,
+   "hand_radians": [
+    -0.4803721,
+    -0.4433994
+   ]
+  }
+ ],
+ "stations": [
+  {
+   "source": 9,
+   "receiver": 429,
+   "pickups": [
+    429,
+    430,
+    434,
+    433,
+    460,
+    458,
+    428
+   ],
+   "surround": [
+    0,
+    2,
+    5,
+    11,
+    12,
+    29,
+    30,
+    32,
+    36,
+    74,
+    75,
+    104,
+    132,
+    136,
+    137,
+    144,
+    145,
+    147,
+    289,
+    291,
+    295,
+    296,
+    309,
+    310,
+    312,
+    316,
+    485,
+    512,
+    513,
+    540,
+    544,
+    545,
+    552,
+    553,
+    555,
+    613,
+    635,
+    660,
+    664,
+    665,
+    672,
+    673,
+    675
+   ],
+   "sector_ids": [
+    [
+     3,
+     8
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     5,
+     12
+    ],
+    [
+     5,
+     13
+    ],
+    [
+     4,
+     11
+    ]
+   ],
+   "central_marker": {
+    "at": 4,
+    "magnetic": [
+     0,
+     27434842250
+    ],
+    "delta": 27434842250,
+    "sides": [
+     41152263374,
+     41152263374,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "side_samples": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     16935088,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     9408382,
+     156179143,
+     9408382,
+     -1881676,
+     -1881676,
+     -1881676
+    ],
+    [
+     87100711,
+     732515724,
+     83630063,
+     -21116591,
+     -22371042,
+     -21116591
+    ]
+   ],
+   "history_sha256": "caf0a9a82ddafbbec80fcfde36d3fd5e7863775511155917ae98689a538be623",
+   "reverse_sha256": "186a6681cabda0ff4c6461808e4518b95a77e0b276f27d22bd33fcb92be226a7",
+   "sample": {
+    "5": [
+     0,
+     0,
+     50805263,
+     0,
+     0,
+     0,
+     0
+    ],
+    "6": [
+     5645029,
+     33870176,
+     423377195,
+     33870176,
+     0,
+     0,
+     0
+    ],
+    "7": [
+     62095322,
+     295172308,
+     1791105065,
+     284760365,
+     4390578,
+     627225,
+     4390578
+    ],
+    "8": [
+     341642747,
+     1312197507,
+     4977215338,
+     1219382076,
+     45926843,
+     8711465,
+     48212731
+    ],
+    "9": [
+     1239166780,
+     3877467616,
+     9819832735,
+     3465473402,
+     245361313,
+     59539959,
+     269279511
+    ],
+    "12": [
+     10019984999,
+     13597244331,
+     -3405711942,
+     10268177011,
+     4810993292,
+     2264020978,
+     5886066049
+    ],
+    "14": [
+     3925034474,
+     -17721517976,
+     -51240868201,
+     -15935411651,
+     8808316107,
+     7451124125,
+     11430229816
+    ],
+    "16": [
+     -32171438908,
+     -62779453571,
+     -24179077849,
+     -46477913279,
+     -5089885856,
+     6465225662,
+     -6534414684
+    ],
+    "24": [
+     -38903927730,
+     -145368314675,
+     -23852300443,
+     -95767854145,
+     44934659307,
+     77254561179,
+     70410510290
+    ],
+    "32": [
+     -93588830034,
+     -123187465872,
+     99713157595,
+     -56110840780,
+     15352727354,
+     101647762443,
+     54386574706
+    ],
+    "48": [
+     79620704151,
+     127733615483,
+     -106412030897,
+     113107230136,
+     -78549544179,
+     -63435311740,
+     -135254090504
+    ],
+    "64": [
+     -110915326168,
+     -87961554068,
+     138578653114,
+     -107046478067,
+     102179222971,
+     70803324155,
+     121083905599
+    ]
+   },
+   "hand": {
+    "edge": [
+     5,
+     13
+    ],
+    "banks": [
+     [
+      3450596,
+      3697906
+     ],
+     [
+      3790934,
+      861547
+     ],
+     [
+      982901,
+      320452
+     ],
+     [
+      247146,
+      3083595
+     ],
+     [
+      2950387,
+      4013785
+     ],
+     [
+      4068944,
+      1383019
+     ],
+     [
+      1523856,
+      79788
+     ],
+     [
+      44509,
+      2524931
+     ],
+     [
+      2380111,
+      4175213
+     ]
+    ],
+    "radians": [
+     11.9924369,
+     12.0072133
+    ]
+   },
+   "remote_hand": {
+    "edge": [
+     773,
+     781
+    ],
+    "banks": [
+     [
+      3921555,
+      1061128
+     ],
+     [
+      1191869,
+      205030
+     ],
+     [
+      145986,
+      2865897
+     ],
+     [
+      2724978,
+      4097693
+     ],
+     [
+      4137261,
+      1613503
+     ],
+     [
+      1757544,
+      27588
+     ],
+     [
+      8817,
+      2289868
+     ],
+     [
+      2142221,
+      4193831
+     ],
+     [
+      4191690,
+      2200680
+     ]
+    ],
+    "radians": [
+     11.9931355,
+     12.0079119
+    ]
+   },
+   "readings": [
+    {
+     "decay": 12,
+     "period": 16,
+     "full": {
+      "amplitude": 0.0724336,
+      "delay": 15.6558983,
+      "bearing": 25.0353894,
+      "direction_fraction": 0.7420685
+     },
+     "reverse_delay": 15.6558983,
+     "added_wait": 2.0,
+     "within_eight": {
+      "amplitude": 0.0786611,
+      "delay": 19.0382308,
+      "bearing": 22.0021899,
+      "direction_fraction": 0.7486875
+     },
+     "avoiding_centre": {
+      "amplitude": 0.0659422,
+      "delay": 19.2797573,
+      "bearing": 32.4276053,
+      "direction_fraction": 0.7475549
+     },
+     "even_crossings": {
+      "amplitude": 0.0596441,
+      "delay": 19.8314839,
+      "bearing": 33.705406,
+      "direction_fraction": 0.7664705
+     },
+     "without_returns": {
+      "amplitude": 0.0669778,
+      "delay": 26.0428715,
+      "bearing": 19.7036977,
+      "direction_fraction": 0.799345
+     },
+     "shared_prediction": {
+      "amplitude": 0.0669778,
+      "delay": 26.0428715,
+      "bearing": 19.7036977,
+      "direction_fraction": 0.799345
+     }
+    },
+    {
+     "decay": 12,
+     "period": 8,
+     "full": {
+      "amplitude": 0.1472191,
+      "delay": 22.1486442,
+      "bearing": 31.9202512,
+      "direction_fraction": 0.6480646
+     },
+     "reverse_delay": 22.1486442,
+     "added_wait": 2.0,
+     "within_eight": {
+      "amplitude": 0.1556931,
+      "delay": 23.2666516,
+      "bearing": 31.8178301,
+      "direction_fraction": 0.6511239
+     },
+     "avoiding_centre": {
+      "amplitude": 0.1544795,
+      "delay": 23.399063,
+      "bearing": 33.5784086,
+      "direction_fraction": 0.662045
+     },
+     "even_crossings": {
+      "amplitude": 0.1654153,
+      "delay": 21.8146261,
+      "bearing": 28.8934109,
+      "direction_fraction": 0.6903128
+     },
+     "without_returns": {
+      "amplitude": 0.1953677,
+      "delay": 20.7791424,
+      "bearing": 21.4490426,
+      "direction_fraction": 0.7249665
+     },
+     "shared_prediction": {
+      "amplitude": 0.1953677,
+      "delay": 20.7791424,
+      "bearing": 21.4490426,
+      "direction_fraction": 0.7249665
+     }
+    },
+    {
+     "decay": 12,
+     "period": 24,
+     "full": {
+      "amplitude": 0.0412915,
+      "delay": 14.0551887,
+      "bearing": 23.811947,
+      "direction_fraction": 0.7538062
+     },
+     "reverse_delay": 14.0551887,
+     "added_wait": 2.0,
+     "within_eight": {
+      "amplitude": 0.034741,
+      "delay": 10.4898498,
+      "bearing": 29.5399049,
+      "direction_fraction": 0.7466522
+     },
+     "avoiding_centre": {
+      "amplitude": 0.0250804,
+      "delay": 9.8146959,
+      "bearing": 37.5585407,
+      "direction_fraction": 0.7531583
+     },
+     "even_crossings": {
+      "amplitude": 0.0243458,
+      "delay": 14.6735525,
+      "bearing": 34.1239129,
+      "direction_fraction": 0.7548182
+     },
+     "without_returns": {
+      "amplitude": 0.0250026,
+      "delay": 25.3727598,
+      "bearing": 29.2418831,
+      "direction_fraction": 0.7577935
+     },
+     "shared_prediction": {
+      "amplitude": 0.0250026,
+      "delay": 25.3727598,
+      "bearing": 29.2418831,
+      "direction_fraction": 0.7577935
+     }
+    },
+    {
+     "decay": 24,
+     "period": 16,
+     "full": {
+      "amplitude": 0.1405472,
+      "delay": 16.2095782,
+      "bearing": 23.9456286,
+      "direction_fraction": 0.7412218
+     },
+     "reverse_delay": 16.2095782,
+     "added_wait": 2.0,
+     "within_eight": {
+      "amplitude": 0.20236,
+      "delay": 27.1339244,
+      "bearing": 16.0290687,
+      "direction_fraction": 0.7626492
+     },
+     "avoiding_centre": {
+      "amplitude": 0.1649107,
+      "delay": 24.3452432,
+      "bearing": 45.6158689,
+      "direction_fraction": 0.7743142
+     },
+     "even_crossings": {
+      "amplitude": 0.1611255,
+      "delay": 28.0999953,
+      "bearing": 59.229164,
+      "direction_fraction": 0.8214858
+     },
+     "without_returns": {
+      "amplitude": 0.233806,
+      "delay": 31.4822536,
+      "bearing": 31.6154892,
+      "direction_fraction": 0.7742946
+     },
+     "shared_prediction": {
+      "amplitude": 0.233806,
+      "delay": 31.4822536,
+      "bearing": 31.6154892,
+      "direction_fraction": 0.7742946
+     }
+    },
+    {
+     "decay": 24,
+     "period": 8,
+     "full": {
+      "amplitude": 0.3733621,
+      "delay": 22.4607244,
+      "bearing": 32.6670535,
+      "direction_fraction": 0.6417348
+     },
+     "reverse_delay": 22.4607244,
+     "added_wait": 2.0,
+     "within_eight": {
+      "amplitude": 0.4545989,
+      "delay": 30.5140998,
+      "bearing": 27.1162947,
+      "direction_fraction": 0.6545423
+     },
+     "avoiding_centre": {
+      "amplitude": 0.4756314,
+      "delay": 34.5895314,
+      "bearing": 30.3046029,
+      "direction_fraction": 0.6560548
+     },
+     "even_crossings": {
+      "amplitude": 0.3991441,
+      "delay": 21.484263,
+      "bearing": 34.9988309,
+      "direction_fraction": 0.6903543
+     },
+     "without_returns": {
+      "amplitude": 0.3802316,
+      "delay": 6.6816888,
+      "bearing": 18.4155398,
+      "direction_fraction": 0.7409152
+     },
+     "shared_prediction": {
+      "amplitude": 0.3802316,
+      "delay": 6.6816888,
+      "bearing": 18.4155398,
+      "direction_fraction": 0.7409152
+     }
+    },
+    {
+     "decay": 24,
+     "period": 24,
+     "full": {
+      "amplitude": 0.0752819,
+      "delay": 14.7657009,
+      "bearing": 22.2918308,
+      "direction_fraction": 0.7537875
+     },
+     "reverse_delay": 14.7657009,
+     "added_wait": 2.0,
+     "within_eight": {
+      "amplitude": 0.0556879,
+      "delay": 15.5189674,
+      "bearing": 57.9005397,
+      "direction_fraction": 0.8306835
+     },
+     "avoiding_centre": {
+      "amplitude": 0.0451518,
+      "delay": 23.8109342,
+      "bearing": 76.8360903,
+      "direction_fraction": 0.778624
+     },
+     "even_crossings": {
+      "amplitude": 0.0569133,
+      "delay": 27.9328759,
+      "bearing": 67.9353465,
+      "direction_fraction": 0.8163156
+     },
+     "without_returns": {
+      "amplitude": 0.1004836,
+      "delay": 41.0377867,
+      "bearing": 42.562016,
+      "direction_fraction": 0.766712
+     },
+     "shared_prediction": {
+      "amplitude": 0.1004836,
+      "delay": 41.0377867,
+      "bearing": 42.562016,
+      "direction_fraction": 0.766712
+     }
+    }
+   ]
+  },
+  {
+   "source": 16,
+   "receiver": 31,
+   "pickups": [
+    31,
+    29,
+    104,
+    144,
+    34,
+    33,
+    30
+   ],
+   "surround": [
+    1,
+    2,
+    76,
+    77,
+    78,
+    106,
+    107,
+    108,
+    134,
+    135,
+    146,
+    149,
+    152,
+    154,
+    161,
+    162,
+    166,
+    179,
+    181,
+    184,
+    205,
+    206,
+    217,
+    218,
+    223,
+    269,
+    270,
+    272,
+    561,
+    562,
+    564,
+    570,
+    571,
+    573,
+    575,
+    638,
+    641,
+    644,
+    655,
+    658,
+    673,
+    674,
+    676
+   ],
+   "sector_ids": [
+    [
+     5,
+     13
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     5,
+     12
+    ]
+   ],
+   "central_marker": {
+    "at": 4,
+    "magnetic": [
+     0,
+     27434842250
+    ],
+    "delta": 27434842250,
+    "sides": [
+     0,
+     0,
+     41152263374,
+     41152263374,
+     0,
+     0
+    ]
+   },
+   "side_samples": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     16935088,
+     0,
+     0
+    ],
+    [
+     -1881676,
+     -1881676,
+     9408382,
+     156179143,
+     9408382,
+     -1881676
+    ],
+    [
+     -22371042,
+     -21116591,
+     83630063,
+     730926753,
+     83630063,
+     -21116591
+    ]
+   ],
+   "history_sha256": "958e2d6667e6a25056d5c00a2b1f43cf7be2e2f7921885cd41d8ec42bf60fbdd",
+   "reverse_sha256": "51bb3f470e3b12724941f21c6500c5b64c3ecd2d34d2320a307d02fcf135c9e4",
+   "sample": {
+    "5": [
+     0,
+     0,
+     0,
+     0,
+     50805263,
+     0,
+     0
+    ],
+    "6": [
+     5645029,
+     0,
+     0,
+     33870176,
+     423377195,
+     33870176,
+     0
+    ],
+    "7": [
+     62095322,
+     627225,
+     4390578,
+     284760365,
+     1786338151,
+     284760365,
+     4390578
+    ],
+    "8": [
+     339956207,
+     8711465,
+     45926843,
+     1218768788,
+     4933198048,
+     1218768788,
+     45926843
+    ],
+    "9": [
+     1221324151,
+     59098578,
+     245105777,
+     3458660649,
+     9615227139,
+     3458660649,
+     245105777
+    ],
+    "12": [
+     9161453721,
+     2132817911,
+     4730536567,
+     9865797741,
+     -5668116444,
+     9865797741,
+     4730536567
+    ],
+    "14": [
+     1485977856,
+     6543276303,
+     8216303406,
+     -17399470283,
+     -52397341421,
+     -17399470283,
+     8216303406
+    ],
+    "16": [
+     -32631254624,
+     4172197078,
+     -6768095343,
+     -47877790455,
+     -16725430398,
+     -47877790451,
+     -6768095343
+    ],
+    "24": [
+     -60455080266,
+     67451588868,
+     41338235714,
+     -112212350478,
+     -14348229906,
+     -112210134974,
+     41339038138
+    ],
+    "32": [
+     -119961351722,
+     95690581368,
+     18877282851,
+     -79740453252,
+     121854563119,
+     -79553198543,
+     19052039635
+    ],
+    "48": [
+     97404855994,
+     -90072495434,
+     -100946085556,
+     118921167739,
+     -99693808458,
+     115118866146,
+     -103838872527
+    ],
+    "64": [
+     -104898154189,
+     85289788222,
+     112839978558,
+     -98967380363,
+     122446877868,
+     -101482738933,
+     112063209533
+    ]
+   },
+   "hand": {
+    "edge": [
+     16,
+     19
+    ],
+    "banks": [
+     [
+      128461,
+      1372298
+     ],
+     [
+      1234066,
+      4009722
+     ],
+     [
+      3944022,
+      3091618
+     ],
+     [
+      3220711,
+      325999
+     ],
+     [
+      409628,
+      852498
+     ],
+     [
+      735620,
+      3692768
+     ],
+     [
+      3592027,
+      3568514
+     ],
+     [
+      3670712,
+      708927
+     ],
+     [
+      824535,
+      429679
+     ]
+    ],
+    "radians": [
+     11.9928701,
+     12.0076465
+    ]
+   },
+   "remote_hand": {
+    "edge": [
+     32,
+     224
+    ],
+    "banks": [
+     [
+      50733,
+      2555588
+     ],
+     [
+      2408813,
+      4171165
+     ],
+     [
+      4187855,
+      1932572
+     ],
+     [
+      2079606,
+      54
+     ],
+     [
+      4224,
+      1965078
+     ],
+     [
+      1815874,
+      4175406
+     ],
+     [
+      4150365,
+      2523857
+     ],
+     [
+      2666935,
+      79118
+     ],
+     [
+      123890,
+      1386128
+     ]
+    ],
+    "radians": [
+     11.9927552,
+     12.0075316
+    ]
+   },
+   "readings": [
+    {
+     "decay": 12,
+     "period": 16,
+     "full": {
+      "amplitude": 0.059705,
+      "delay": 14.8781518,
+      "bearing": 29.6577005,
+      "direction_fraction": 0.744954
+     },
+     "reverse_delay": 14.8781518,
+     "added_wait": 2.0,
+     "within_eight": {
+      "amplitude": 0.0581525,
+      "delay": 15.6018484,
+      "bearing": 35.8756998,
+      "direction_fraction": 0.7563205
+     },
+     "avoiding_centre": {
+      "amplitude": 0.0537319,
+      "delay": 17.6251886,
+      "bearing": 39.7631661,
+      "direction_fraction": 0.7757927
+     },
+     "even_crossings": {
+      "amplitude": 0.0596454,
+      "delay": 19.8617749,
+      "bearing": 33.7081196,
+      "direction_fraction": 0.7664609
+     },
+     "without_returns": {
+      "amplitude": 0.0669778,
+      "delay": 26.0428715,
+      "bearing": 19.7036977,
+      "direction_fraction": 0.799345
+     },
+     "shared_prediction": {
+      "amplitude": 0.0669778,
+      "delay": 26.0428715,
+      "bearing": 19.7036977,
+      "direction_fraction": 0.799345
+     }
+    },
+    {
+     "decay": 12,
+     "period": 8,
+     "full": {
+      "amplitude": 0.1541909,
+      "delay": 22.4853187,
+      "bearing": 30.0310189,
+      "direction_fraction": 0.6752058
+     },
+     "reverse_delay": 22.4853187,
+     "added_wait": 2.0,
+     "within_eight": {
+      "amplitude": 0.1511089,
+      "delay": 20.7439091,
+      "bearing": 32.870329,
+      "direction_fraction": 0.6766775
+     },
+     "avoiding_centre": {
+      "amplitude": 0.1581639,
+      "delay": 21.2875671,
+      "bearing": 30.4999115,
+      "direction_fraction": 0.6899238
+     },
+     "even_crossings": {
+      "amplitude": 0.1655221,
+      "delay": 21.8294957,
+      "bearing": 28.8682077,
+      "direction_fraction": 0.6903444
+     },
+     "without_returns": {
+      "amplitude": 0.1953677,
+      "delay": 20.7791424,
+      "bearing": 21.4490426,
+      "direction_fraction": 0.7249665
+     },
+     "shared_prediction": {
+      "amplitude": 0.1953677,
+      "delay": 20.7791424,
+      "bearing": 21.4490426,
+      "direction_fraction": 0.7249665
+     }
+    },
+    {
+     "decay": 12,
+     "period": 24,
+     "full": {
+      "amplitude": 0.0342071,
+      "delay": 13.840285,
+      "bearing": 30.5549586,
+      "direction_fraction": 0.7537972
+     },
+     "reverse_delay": 13.840285,
+     "added_wait": 2.0,
+     "within_eight": {
+      "amplitude": 0.0324743,
+      "delay": 13.9317746,
+      "bearing": 28.8152162,
+      "direction_fraction": 0.7503811
+     },
+     "avoiding_centre": {
+      "amplitude": 0.0248579,
+      "delay": 14.4893115,
+      "bearing": 33.4351801,
+      "direction_fraction": 0.7533907
+     },
+     "even_crossings": {
+      "amplitude": 0.0243552,
+      "delay": 14.6509351,
+      "bearing": 34.0855604,
+      "direction_fraction": 0.7547744
+     },
+     "without_returns": {
+      "amplitude": 0.0250026,
+      "delay": 25.3727598,
+      "bearing": 29.2418831,
+      "direction_fraction": 0.7577935
+     },
+     "shared_prediction": {
+      "amplitude": 0.0250026,
+      "delay": 25.3727598,
+      "bearing": 29.2418831,
+      "direction_fraction": 0.7577935
+     }
+    },
+    {
+     "decay": 24,
+     "period": 16,
+     "full": {
+      "amplitude": 0.1104043,
+      "delay": 14.4349355,
+      "bearing": 29.298351,
+      "direction_fraction": 0.7406757
+     },
+     "reverse_delay": 14.4349355,
+     "added_wait": 2.0,
+     "within_eight": {
+      "amplitude": 0.122608,
+      "delay": 20.9572439,
+      "bearing": 58.8053872,
+      "direction_fraction": 0.8100884
+     },
+     "avoiding_centre": {
+      "amplitude": 0.1228935,
+      "delay": 20.8583732,
+      "bearing": 68.9824501,
+      "direction_fraction": 0.7839681
+     },
+     "even_crossings": {
+      "amplitude": 0.1621886,
+      "delay": 28.4412247,
+      "bearing": 58.9504227,
+      "direction_fraction": 0.8231937
+     },
+     "without_returns": {
+      "amplitude": 0.233806,
+      "delay": 31.4822536,
+      "bearing": 31.6154892,
+      "direction_fraction": 0.7742946
+     },
+     "shared_prediction": {
+      "amplitude": 0.233806,
+      "delay": 31.4822536,
+      "bearing": 31.6154892,
+      "direction_fraction": 0.7742946
+     }
+    },
+    {
+     "decay": 24,
+     "period": 8,
+     "full": {
+      "amplitude": 0.3953838,
+      "delay": 22.566473,
+      "bearing": 30.0660242,
+      "direction_fraction": 0.6679044
+     },
+     "reverse_delay": 22.566473,
+     "added_wait": 2.0,
+     "within_eight": {
+      "amplitude": 0.3352101,
+      "delay": 19.4709647,
+      "bearing": 44.588155,
+      "direction_fraction": 0.6909329
+     },
+     "avoiding_centre": {
+      "amplitude": 0.3739043,
+      "delay": 23.2380417,
+      "bearing": 40.3361009,
+      "direction_fraction": 0.6911211
+     },
+     "even_crossings": {
+      "amplitude": 0.4003753,
+      "delay": 21.7049295,
+      "bearing": 34.8474054,
+      "direction_fraction": 0.6903147
+     },
+     "without_returns": {
+      "amplitude": 0.3802316,
+      "delay": 6.6816888,
+      "bearing": 18.4155398,
+      "direction_fraction": 0.7409152
+     },
+     "shared_prediction": {
+      "amplitude": 0.3802316,
+      "delay": 6.6816888,
+      "bearing": 18.4155398,
+      "direction_fraction": 0.7409152
+     }
+    },
+    {
+     "decay": 24,
+     "period": 24,
+     "full": {
+      "amplitude": 0.0623381,
+      "delay": 15.2275463,
+      "bearing": 31.5485386,
+      "direction_fraction": 0.7502325
+     },
+     "reverse_delay": 15.2275463,
+     "added_wait": 2.0,
+     "within_eight": {
+      "amplitude": 0.0652576,
+      "delay": 21.6626045,
+      "bearing": 43.1995855,
+      "direction_fraction": 0.7663443
+     },
+     "avoiding_centre": {
+      "amplitude": 0.0554146,
+      "delay": 26.2726932,
+      "bearing": 59.8062722,
+      "direction_fraction": 0.8480167
+     },
+     "even_crossings": {
+      "amplitude": 0.0563594,
+      "delay": 27.0124294,
+      "bearing": 68.0616701,
+      "direction_fraction": 0.8155164
+     },
+     "without_returns": {
+      "amplitude": 0.1004836,
+      "delay": 41.0377867,
+      "bearing": 42.562016,
+      "direction_fraction": 0.766712
+     },
+     "shared_prediction": {
+      "amplitude": 0.1004836,
+      "delay": 41.0377867,
+      "bearing": 42.562016,
+      "direction_fraction": 0.766712
+     }
+    }
+   ]
+  }
+ ]
+}
