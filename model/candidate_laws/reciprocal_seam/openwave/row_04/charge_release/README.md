@@ -4,6 +4,8 @@
 
 [Source plan](DESIGN.md) · [Receiver after pilot](RECEIVER.md) · [Derivation](PROOF.md) · [Measurements](electric.json) · [Independent reader](listen.py) · [Verdict](verdict.json) · [Scalar bounds in Lean](Calibration.lean)
 
+**[How many quanta does the receiver require?](coverage/README.md)** The same electric readings, together with the calibrated line sensitivities, force a probability above 19.24% for exactly one quantum in two specified modes on the successful phase-corrected opening. All other modes are unrestricted. A proposed additional collector would deliver a qubit with squared Bell overlap above 0.9452 on more than 16.58% of those releases. The original electric receiver did not implement that filter.
+
 ## Whose records?
 
 This is a **simulated follow-up** on the complete Level 1 sphere, release `20261203-electric-seams-v1`, seed 2026120113, manifest SHA-256 `af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3`. The archive supplies the contacts 1–3, 10–11 and 25–66 at ranks 36, 32 and 8. We prepare fresh copies with compensating charges on 0, 2, 4, 5, 6, 7, 8, 9 and 12, and the transverse ground. We supply coherent total counting, relative phases, a reference qubit, the three inverse comparisons and their timing. Which charge moved must stay private even from a discarded path register.

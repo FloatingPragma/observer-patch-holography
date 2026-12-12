@@ -1,0 +1,73 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "electric_sha256": "51e299602c480acfa15326444e2b8c3bb5eda1a517088ad8f37460961f5fde08",
+  "owners": [
+    52,
+    56
+  ],
+  "level": 1,
+  "weights_floor": [
+    855424675,
+    3957852330,
+    27808702023,
+    1054837992,
+    15776777476,
+    62123173279,
+    2863330134,
+    15367705955,
+    11078442837,
+    8505028353,
+    94593512596,
+    12827025084,
+    12038231604,
+    1021208077,
+    22926845932,
+    169027688241,
+    6249551197,
+    19153141877,
+    4599923575,
+    150164718,
+    130663912622,
+    6426647938,
+    24553848917,
+    206459301,
+    286091790546,
+    60078772708
+  ],
+  "unit": 1000000000000,
+  "allowed_intensity_error": "1/10000000",
+  "witness_lower": 0.0136545,
+  "trace_upper": 0.0190958,
+  "matrix": {
+    "gamma": "58/625",
+    "beta": "151/2500",
+    "a_bounds": [
+      "1071/12500",
+      "8569/100000"
+    ],
+    "b_bounds": [
+      "643/10000",
+      "6431/100000"
+    ],
+    "minor_scale": 1000000000000000,
+    "minors_floor": [
+      46257994202601,
+      1132672025019,
+      453052,
+      61
+    ],
+    "coefficients_min": [
+      "6215349/6250000000000",
+      "1845829/62500000",
+      "509579/62500000"
+    ]
+  },
+  "multi_cap": "66581/156250",
+  "nonempty_floor": 0.226,
+  "single_cap": "1433/50000",
+  "one_in_pair_floor": 0.1924,
+  "filter_success_floor": 0.1658,
+  "bell_overlap_floor": 0.9452,
+  "condition": "Per compensated source success. The additional coherent mode filter is a predicted operation. Occupations outside the two modes are unrestricted."
+}
