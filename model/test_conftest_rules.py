@@ -18,3 +18,9 @@ def test_other_differences_are_not():
     assert not rules._close("1dd96bc8", "b32189fd")
     assert not rules._close([1, 2], [1, 2, 3])
     assert not rules._close({"a": 1}, {"b": 1})
+    assert not rules._close(10**400, 10**400 + 10**395)
+
+
+def test_recording_never_raises():
+    rules._record(10**400, 1.5)
+    assert rules._last_comparison["rounding_only"] is False
