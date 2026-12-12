@@ -2,7 +2,7 @@
 
 On a fully enrolled sphere, **both charged probes accelerate toward the same pentagon at every tested hexagon**, six on Level 3 and 32 on Level 4. This uses a symmetric release with no alignment choice for the tag. On the Level 4 bisector the signed shift of a weak lower at face 9 is \(6.206\times10^{-9}\) face spacings in \(1/32\) of an exchange exposure. The uncharged vacancy is mobile and has zero initial response.
 
-A calculation on an isolated smooth cone predicts an inward inverse-square term for the same interference measurement. The angular deficit sets its size without a fit. It is a result for a geometric defect of the optical screen. The pentagon is fixed by the wiring. This gives no rule by which a change of independently measured ordinary mass produces such a defect. **OW-26 stays open** on the link to mass, shared response of bodies and strength in physical units.
+The [mesh limit](../mesh_limit/README.md) gives an inward inverse-square term for the same interference measurement on a sequence of fully enrolled spheres. The angular deficit sets its size without a fit. It is a result for a geometric defect of the optical screen. The pentagon is fixed by the wiring. This gives no rule by which a change of independently measured ordinary mass produces such a defect. **OW-26 stays open** on the link to mass, shared response of bodies and strength in physical units.
 
 [Preparation and field account](../README.md) · [Measurements](measurements.json) · [Whole-sphere and angular replay](measure.py) · [Direct count predictions](histogram.py) · [Regulated cones](lattice.py) · [Finite identities](Cone.lean) · [Independent checks](test_cone.py)
 
@@ -76,7 +76,7 @@ The intact sphere gives a significant radial change in the scaled signal. Moving
 
 ## Analytic long-wave prediction
 
-Use a flat cone of total angle \(2\pi/p\) with the regular heat flow at its tip and \(1<p<2\). Five equal sectors give \(p=6/5\). Keep the finite flat lattice cost \(K_2=0.543868239\) of the two-hop path from the [flat calibration](../boundary.py). Add to it the **difference** of the cone and flat long-wave covariances on the stencil. This is the hypothesis that the smooth angular correction controls the leading large-distance response, with the local flat normalization fixed independently. A uniform discrete-to-continuum estimate for the signed stencil is open.
+Use a flat cone of total angle \(2\pi/p\) with the regular heat flow at its tip and \(1<p<2\). Five equal sectors give \(p=6/5\). Keep the finite flat lattice cost \(K_2=0.543868239\) of the two-hop path from the [flat calibration](../boundary.py). Add to it the **difference** of the cone and flat long-wave covariances on the stencil. This is the hypothesis that the smooth angular correction controls the leading large-distance response, with the local flat normalization fixed independently. The [mesh theorem](../mesh_limit/LIMIT.md) proves that transfer on closed, fully enrolled subdivisions for a bisector launch with $R\to\infty$ and $R/K\to0$. A finite-level rate of convergence is still open.
 
 ### The smooth correction
 

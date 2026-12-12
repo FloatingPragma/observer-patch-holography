@@ -1,0 +1,730 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "seed": 2026120113,
+  "level": 4,
+  "poles": [
+    0,
+    45,
+    89
+  ],
+  "manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "archive_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+  "ordinary": {
+    "prime": 15485863,
+    "parked": [
+      3583,
+      3582,
+      3579
+    ],
+    "links": 7672,
+    "phases_mod_p_sha256": "caa48160ae135f43bf6f018a2d8e6b76494780e74c3938dda971a17f3178908a",
+    "unresolved": {
+      "1": [],
+      "-3": []
+    }
+  },
+  "contact": {
+    "launch": 57,
+    "receiver": 10,
+    "charge": -3,
+    "phase_delta": 0.000450315118,
+    "total_gain": 0.005,
+    "omitted_amplitude": 7.084182624e-08,
+    "readings": [
+      {
+        "records": 1,
+        "ordinary": [
+          6.249645796e-06,
+          6.250354214e-06
+        ],
+        "remove_static_phase": [
+          6.249645796e-06,
+          6.250354214e-06
+        ]
+      },
+      {
+        "records": 256,
+        "ordinary": [
+          5.971318821e-06,
+          5.972011285e-06
+        ],
+        "remove_static_phase": [
+          5.977943978e-06,
+          5.978636826e-06
+        ]
+      },
+      {
+        "records": 6976,
+        "ordinary": [
+          2.422943417e-06,
+          2.423384521e-06
+        ],
+        "remove_static_phase": [
+          5.977830819e-06,
+          5.978523661e-06
+        ]
+      },
+      {
+        "records": 13953,
+        "ordinary": [
+          3.773345941e-14,
+          1.128521053e-13
+        ],
+        "remove_static_phase": [
+          5.977830715e-06,
+          5.978523557e-06
+        ]
+      }
+    ]
+  },
+  "projection": {
+    "connected_faces": 2562,
+    "cost_min": 0.1711702821,
+    "cost_max": 0.1798649217,
+    "omega_min": 0.1302521425,
+    "omega_max": 2.597417766,
+    "maximal_squared_coupling": 1.668167201e-13,
+    "max_shift_bias_2": 1.810659552e-11
+  },
+  "times": [
+    0.25,
+    1.0,
+    2.0
+  ],
+  "packets": [
+    {
+      "face": 9,
+      "observer": 57,
+      "radius": 3.464101615,
+      "width": 2.25,
+      "parked_distance": 72,
+      "signals": {
+        "1": {
+          "count": 36,
+          "gain": 1.303250427,
+          "side_means": [
+            1.303260579,
+            1.30324421
+          ],
+          "radial_mobility": 0.217209659,
+          "energy_slope": 9.450511426e-06,
+          "predicted": 2.052742364e-06,
+          "inward": 2.152673237e-06,
+          "shifts": [
+            6.721897543e-08,
+            1.066236319e-06,
+            3.414731131e-06
+          ]
+        },
+        "-3": {
+          "count": 36,
+          "gain": 1.277636795,
+          "side_means": [
+            1.277726375,
+            1.277581943
+          ],
+          "radial_mobility": 0.2129505345,
+          "energy_slope": 8.338769743e-05,
+          "predicted": 1.775745474e-05,
+          "inward": 1.862305576e-05,
+          "shifts": [
+            5.815362092e-07,
+            9.236559512e-06,
+            3.636894842e-05
+          ]
+        },
+        "0": {
+          "count": 36,
+          "gain": 1.306488027,
+          "side_means": [
+            1.306488027,
+            1.306488027
+          ],
+          "radial_mobility": 0.2177480046,
+          "energy_slope": 0.0,
+          "predicted": 0.0,
+          "inward": 0.0,
+          "shifts": [
+            -2.525757381e-15,
+            -1.445043189e-09,
+            -8.968179988e-07
+          ]
+        }
+      },
+      "clocks": {
+        "colour": {
+          "phase": 0.196749573,
+          "log_phase_gradient": 4.803319917e-05,
+          "log_gap_gradient": -7.251493059e-06,
+          "recoil_phase_product": 0.04273590765
+        },
+        "lower": {
+          "phase": 0.2223632049,
+          "log_phase_gradient": 0.000375006726,
+          "log_gap_gradient": -6.526713832e-05,
+          "recoil_phase_product": 0.04735236333
+        },
+        "double": {
+          "phase": 24.2223632,
+          "log_phase_gradient": 3.442591325e-06,
+          "log_gap_gradient": -6.526713832e-05,
+          "recoil_phase_product": 5.158165191
+        },
+        "vacancy": {
+          "phase": 24.19351197,
+          "log_phase_gradient": 0.0,
+          "log_gap_gradient": 0.0,
+          "recoil_phase_product": 5.268088955
+        }
+      }
+    },
+    {
+      "face": 43,
+      "observer": 53,
+      "radius": 5.196152423,
+      "width": 2.25,
+      "parked_distance": 74,
+      "signals": {
+        "1": {
+          "count": 36,
+          "gain": 1.30324072,
+          "side_means": [
+            1.30324421,
+            1.303238441
+          ],
+          "radial_mobility": 0.2172075856,
+          "energy_slope": 3.331127934e-06,
+          "predicted": 7.235462559e-07,
+          "inward": 7.70089183e-07,
+          "shifts": [
+            2.404920852e-08,
+            3.823601007e-07,
+            1.536116963e-06
+          ]
+        },
+        "-3": {
+          "count": 36,
+          "gain": 1.277551147,
+          "side_means": [
+            1.277581943,
+            1.277531038
+          ],
+          "radial_mobility": 0.2129322407,
+          "energy_slope": 2.939014894e-05,
+          "predicted": 6.258110266e-06,
+          "inward": 6.661042332e-06,
+          "shifts": [
+            2.080234157e-07,
+            3.307708285e-06,
+            1.327837439e-05
+          ]
+        },
+        "0": {
+          "count": 36,
+          "gain": 1.306488027,
+          "side_means": [
+            1.306488027,
+            1.306488027
+          ],
+          "radial_mobility": 0.2177480046,
+          "energy_slope": 0.0,
+          "predicted": 0.0,
+          "inward": 0.0,
+          "shifts": [
+            0.0,
+            0.0,
+            -1.518970713e-12
+          ]
+        }
+      },
+      "clocks": {
+        "colour": {
+          "phase": 0.1967592803,
+          "log_phase_gradient": 1.692996604e-05,
+          "log_gap_gradient": -2.556034264e-06,
+          "recoil_phase_product": 0.04273760822
+        },
+        "lower": {
+          "phase": 0.2224488534,
+          "log_phase_gradient": 0.0001321209279,
+          "log_gap_gradient": -2.300506638e-05,
+          "recoil_phase_product": 0.04736653279
+        },
+        "double": {
+          "phase": 24.22244885,
+          "log_phase_gradient": 1.21334342e-06,
+          "log_gap_gradient": -2.300506638e-05,
+          "recoil_phase_product": 5.157740309
+        },
+        "vacancy": {
+          "phase": 24.19351197,
+          "log_phase_gradient": 0.0,
+          "log_gap_gradient": 0.0,
+          "recoil_phase_product": 5.268088955
+        }
+      }
+    },
+    {
+      "face": 21,
+      "observer": 228,
+      "radius": 6.92820323,
+      "width": 2.25,
+      "parked_distance": 75,
+      "signals": {
+        "1": {
+          "count": 36,
+          "gain": 1.303237117,
+          "side_means": [
+            1.303238441,
+            1.303236368
+          ],
+          "radial_mobility": 0.2172066474,
+          "energy_slope": 1.196461665e-06,
+          "predicted": 2.59879427e-07,
+          "inward": 2.774280516e-07,
+          "shifts": [
+            8.663910533e-09,
+            1.377590099e-07,
+            5.533528293e-07
+          ]
+        },
+        "-3": {
+          "count": 36,
+          "gain": 1.277519358,
+          "side_means": [
+            1.277531038,
+            1.277512754
+          ],
+          "radial_mobility": 0.2129239631,
+          "energy_slope": 1.055604416e-05,
+          "predicted": 2.247634756e-06,
+          "inward": 2.39956852e-06,
+          "shifts": [
+            7.493877804e-08,
+            1.191659427e-06,
+            4.783036582e-06
+          ]
+        },
+        "0": {
+          "count": 36,
+          "gain": 1.306488027,
+          "side_means": [
+            1.306488027,
+            1.306488027
+          ],
+          "radial_mobility": 0.2177480046,
+          "energy_slope": 0.0,
+          "predicted": 0.0,
+          "inward": 0.0,
+          "shifts": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "clocks": {
+        "colour": {
+          "phase": 0.1967628833,
+          "log_phase_gradient": 6.080728461e-06,
+          "log_gap_gradient": -9.180690523e-07,
+          "recoil_phase_product": 0.04273820623
+        },
+        "lower": {
+          "phase": 0.2224806424,
+          "log_phase_gradient": 4.744702301e-05,
+          "log_gap_gradient": -8.262923059e-06,
+          "recoil_phase_product": 0.04737146008
+        },
+        "double": {
+          "phase": 24.22248064,
+          "log_phase_gradient": 4.357953388e-07,
+          "log_gap_gradient": -8.262923059e-06,
+          "recoil_phase_product": 5.157546573
+        },
+        "vacancy": {
+          "phase": 24.19351197,
+          "log_phase_gradient": 0.0,
+          "log_gap_gradient": 0.0,
+          "recoil_phase_product": 5.268088955
+        }
+      }
+    },
+    {
+      "face": 43,
+      "observer": 53,
+      "radius": 5.196152423,
+      "width": 3.75,
+      "parked_distance": 71,
+      "signals": {
+        "1": {
+          "count": 96,
+          "gain": 1.423507836,
+          "side_means": [
+            1.423511866,
+            1.423505237
+          ],
+          "radial_mobility": 0.2372521449,
+          "energy_slope": 3.827010448e-06,
+          "predicted": 9.079664373e-07,
+          "inward": 9.170476027e-07,
+          "shifts": [
+            2.866025324e-08,
+            4.59193456e-07,
+            1.838594811e-06
+          ]
+        },
+        "-3": {
+          "count": 96,
+          "gain": 1.39545057,
+          "side_means": [
+            1.395486121,
+            1.395427638
+          ],
+          "radial_mobility": 0.2325824961,
+          "energy_slope": 3.37656906e-05,
+          "predicted": 7.853308603e-06,
+          "inward": 7.932166754e-06,
+          "shifts": [
+            2.47900867e-07,
+            3.971660857e-06,
+            1.59405567e-05
+          ]
+        },
+        "0": {
+          "count": 96,
+          "gain": 1.427054429,
+          "side_means": [
+            1.427054429,
+            1.427054429
+          ],
+          "radial_mobility": 0.2378424049,
+          "energy_slope": 0.0,
+          "predicted": 0.0,
+          "inward": 0.0,
+          "shifts": [
+            0.0,
+            -8.562046905e-12,
+            -5.215810339e-09
+          ]
+        }
+      },
+      "clocks": {
+        "colour": {
+          "phase": 0.07649216387,
+          "log_phase_gradient": 5.003140523e-05,
+          "log_gap_gradient": -2.688436516e-06,
+          "recoil_phase_product": 0.01814792995
+        },
+        "lower": {
+          "phase": 0.1045494303,
+          "log_phase_gradient": 0.000322963889,
+          "log_gap_gradient": -2.419698077e-05,
+          "recoil_phase_product": 0.02431636747
+        },
+        "double": {
+          "phase": 24.10454943,
+          "log_phase_gradient": 1.400801566e-06,
+          "log_gap_gradient": -2.419698077e-05,
+          "recoil_phase_product": 5.606296275
+        },
+        "vacancy": {
+          "phase": 24.07294557,
+          "log_phase_gradient": 0.0,
+          "log_gap_gradient": 0.0,
+          "recoil_phase_product": 5.725567267
+        }
+      }
+    },
+    {
+      "face": 21,
+      "observer": 228,
+      "radius": 6.92820323,
+      "width": 3.75,
+      "parked_distance": 72,
+      "signals": {
+        "1": {
+          "count": 96,
+          "gain": 1.423503738,
+          "side_means": [
+            1.423505237,
+            1.423502894
+          ],
+          "radial_mobility": 0.2372511145,
+          "energy_slope": 1.352646824e-06,
+          "predicted": 3.209169665e-07,
+          "inward": 3.262536142e-07,
+          "shifts": [
+            1.01961365e-08,
+            1.633263288e-07,
+            6.554345695e-07
+          ]
+        },
+        "-3": {
+          "count": 96,
+          "gain": 1.395414414,
+          "side_means": [
+            1.395427638,
+            1.395406967
+          ],
+          "radial_mobility": 0.232573405,
+          "energy_slope": 1.193406612e-05,
+          "predicted": 2.775546392e-06,
+          "inward": 2.821832931e-06,
+          "shifts": [
+            8.818804381e-08,
+            1.412543737e-06,
+            5.668094752e-06
+          ]
+        },
+        "0": {
+          "count": 96,
+          "gain": 1.427054429,
+          "side_means": [
+            1.427054429,
+            1.427054429
+          ],
+          "radial_mobility": 0.2378424049,
+          "energy_slope": 0.0,
+          "predicted": 0.0,
+          "inward": 0.0,
+          "shifts": [
+            0.0,
+            0.0,
+            1.496858193e-13
+          ]
+        }
+      },
+      "clocks": {
+        "colour": {
+          "phase": 0.07649626182,
+          "log_phase_gradient": 1.768252189e-05,
+          "log_gap_gradient": -9.50223584e-07,
+          "recoil_phase_product": 0.01814882337
+        },
+        "lower": {
+          "phase": 0.1045855857,
+          "log_phase_gradient": 0.0001141081348,
+          "log_gap_gradient": -8.552345449e-06,
+          "recoil_phase_product": 0.02432382578
+        },
+        "double": {
+          "phase": 24.10458559,
+          "log_phase_gradient": 4.95095262e-07,
+          "log_gap_gradient": -8.552345449e-06,
+          "recoil_phase_product": 5.606085545
+        },
+        "vacancy": {
+          "phase": 24.07294557,
+          "log_phase_gradient": 0.0,
+          "log_gap_gradient": 0.0,
+          "recoil_phase_product": 5.725567267
+        }
+      }
+    },
+    {
+      "face": 21,
+      "observer": 228,
+      "radius": 6.92820323,
+      "width": 5.25,
+      "parked_distance": 68,
+      "signals": {
+        "1": {
+          "count": 204,
+          "gain": 1.45872279,
+          "side_means": [
+            1.458724419,
+            1.45872188
+          ],
+          "radial_mobility": 0.2431209494,
+          "energy_slope": 1.466093817e-06,
+          "predicted": 3.564381206e-07,
+          "inward": 3.56924953e-07,
+          "shifts": [
+            1.115388804e-08,
+            1.784894915e-07,
+            7.158471509e-07
+          ]
+        },
+        "-3": {
+          "count": 204,
+          "gain": 1.429941304,
+          "side_means": [
+            1.429955675,
+            1.42993327
+          ],
+          "radial_mobility": 0.2383278236,
+          "energy_slope": 1.293508396e-05,
+          "predicted": 3.08279041e-06,
+          "inward": 3.087136498e-06,
+          "shifts": [
+            9.647276873e-08,
+            1.543760025e-06,
+            6.182272267e-06
+          ]
+        },
+        "0": {
+          "count": 204,
+          "gain": 1.462360972,
+          "side_means": [
+            1.462360972,
+            1.462360972
+          ],
+          "radial_mobility": 0.2437268286,
+          "energy_slope": 0.0,
+          "predicted": 0.0,
+          "inward": 0.0,
+          "shifts": [
+            0.0,
+            6.56245891e-13,
+            1.158645858e-09
+          ]
+        }
+      },
+      "clocks": {
+        "colour": {
+          "phase": 0.04127720982,
+          "log_phase_gradient": 3.551823932e-05,
+          "log_gap_gradient": -1.005053069e-06,
+          "recoil_phase_product": 0.01003535444
+        },
+        "lower": {
+          "phase": 0.0700586958,
+          "log_phase_gradient": 0.0001846320977,
+          "log_gap_gradient": -9.045884559e-06,
+          "recoil_phase_product": 0.0166969365
+        },
+        "double": {
+          "phase": 24.0700587,
+          "log_phase_gradient": 5.37393121e-07,
+          "log_gap_gradient": -9.045884559e-06,
+          "recoil_phase_product": 5.736564704
+        },
+        "vacancy": {
+          "phase": 24.03763903,
+          "log_phase_gradient": 0.0,
+          "log_gap_gradient": 0.0,
+          "recoil_phase_product": 5.858617527
+        }
+      }
+    }
+  ],
+  "control": [
+    {
+      "wall": 20,
+      "depth": 6,
+      "width": 2.25,
+      "mass": [
+        0.3204657331,
+        0.1613823494
+      ],
+      "energy_ratio": 1.98575454,
+      "motion": {
+        "1": {
+          "inward": [
+            3.212517302e-07,
+            -3.171924917e-07,
+            -5.970426955e-07
+          ],
+          "ratio": 3.281378441
+        },
+        "-3": {
+          "inward": [
+            2.783477162e-06,
+            -2.744608322e-06,
+            -5.166903994e-06
+          ],
+          "ratio": 3.282167923
+        }
+      }
+    },
+    {
+      "wall": 32,
+      "depth": 6,
+      "width": 2.25,
+      "mass": [
+        0.3196211871,
+        0.1610173013
+      ],
+      "energy_ratio": 1.985011452,
+      "motion": {
+        "1": {
+          "inward": [
+            1.404783868e-06,
+            4.785740993e-07,
+            -1.316064185e-07
+          ],
+          "ratio": 2.517927469
+        },
+        "-3": {
+          "inward": [
+            1.215760247e-05,
+            4.140548706e-06,
+            -1.138438864e-06
+          ],
+          "ratio": 2.518672598
+        }
+      }
+    }
+  ],
+  "smooth": {
+    "flat_cost": 0.1812894131,
+    "A": 0.1670895851,
+    "D": 0.3688087998,
+    "angular_ratio": 1.2,
+    "limits": {
+      "colour": {
+        "flat_hop": 0.9974852588,
+        "h": 0.0002605081933,
+        "rest": 0.003772111864,
+        "radial_mobility": 0.2493713147,
+        "phase_slope": 0.0001437541553,
+        "acceleration": 3.58481627e-05,
+        "log_phase_slope": 0.03810972751,
+        "log_gap_slope": -9.607771412e-05,
+        "log_radial_mobility_slope": -0.0001178418171,
+        "log_transverse_mobility_slope": -7.431361115e-05,
+        "speed_squared": 0.0009406564947
+      },
+      "lower": {
+        "flat_hop": 0.9775936592,
+        "h": 0.00234457374,
+        "rest": 0.03360951115,
+        "radial_mobility": 0.2443984148,
+        "phase_slope": 0.001267987016,
+        "acceleration": 0.0003098940166,
+        "log_phase_slope": 0.03772702941,
+        "log_gap_slope": -0.0008646994271,
+        "log_radial_mobility_slope": -0.001060576354,
+        "log_transverse_mobility_slope": -0.0006688225004,
+        "speed_squared": 0.008214111248
+      },
+      "double": {
+        "flat_hop": 0.9775936592,
+        "h": 0.00234457374,
+        "rest": 24.03360951,
+        "radial_mobility": 0.2443984148,
+        "phase_slope": 0.001267987016,
+        "acceleration": 0.0003098940166,
+        "log_phase_slope": 5.275890893e-05,
+        "log_gap_slope": -0.0008646994271,
+        "log_radial_mobility_slope": -0.001060576354,
+        "log_transverse_mobility_slope": -0.0006688225004,
+        "speed_squared": 5.873776067
+      },
+      "vacancy": {
+        "flat_hop": 1.0,
+        "h": 0.0,
+        "rest": 24.0,
+        "radial_mobility": 0.25,
+        "phase_slope": 0.0,
+        "acceleration": 0.0,
+        "log_phase_slope": 0.0,
+        "log_gap_slope": 0.0,
+        "log_radial_mobility_slope": 0.0,
+        "log_transverse_mobility_slope": 0.0,
+        "speed_squared": 6.0
+      }
+    }
+  }
+}
