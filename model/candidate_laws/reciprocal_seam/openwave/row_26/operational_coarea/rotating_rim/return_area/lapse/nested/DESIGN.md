@@ -1,0 +1,9 @@
+# Does the last measured annulus have the sign of a positive mass?
+
+Use the four [common-flash](../../LISTEN.md) masks on both surrounding enrollments at 59 and 22. Use the original low, uniform and high spare preparations. Keep the active group of faces touching X as the source aperture. Use the registered magnetic comparisons with a separate signed circulation at each face. For each outside face keep the first launch from the group it can hear, ordered first by earliest response and then by launch address. Check the reverse transfer to that same face of the source group. Time each direction at the receiving station and check a two-comparison reply dwell. Compare all face sets by the corners they contain, even when faces merge. No distance fit.
+
+After a pilot with the chart matrices, test the following on the signed pulse records.
+
+1. Keep every initial segment of the first-arrival order with equal times tied. Group the same 448-comparison trace by these nested sets. Give the stationary zero mode no weight. Check the whole sum against the earlier filters, and the whole-loop identity from the Level 202 endpoint work on each aperture.
+2. Use the last two measured apertures and also the last two that do not exhaust the chart. Keep every other neighbouring pair as a control. If the records are areas of round shells at common optical ranges, compare the changes of their square roots. In a positive-mass exterior the decrease of the square root must grow with range under the assumptions stated in the note. Test the sign for each of 0.7, 0.8 and 0.9. Retain the volume term when converting to a fixed-optical-volume comparison.
+3. Check the no-change control without the strict-birth trigger. Use positive and reversed exterior metrics as sensitivity controls. A pulse width here is an analysis setting. No filter width, graph layer or clock appointment is a proper radius by definition.
