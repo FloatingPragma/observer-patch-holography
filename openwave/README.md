@@ -36,6 +36,7 @@ verifies its files.
 | 20 | Electric force | Partial | 🚧 | [PR](20/PR.md) · [contents](20/README.md) | [10 December](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) |
 | 21 | Lorentz covariance | Partial | 🚧 | [PR](21/PR.md) · [contents](21/README.md) | [10 December](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) |
 | 22 | Strong force: confinement | Open | 🚧 | [PR](22/PR.md) · [contents](22/README.md) | [10 December](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) |
+| 23 | Running coupling | Partial for the finite pair form factor | 🚧, ⚠️ at best | [Internal HOLD note](23/PR.md) · [replay](23/README.md) | [Scope and open checks](23/REVIEW.md) · [Scientific audit](../model/candidate_laws/reciprocal_seam/openwave/REVIEW_14_23_28.md#recoil-balanced-returns-and-the-horizon) |
 | 29 | EM waves | Partial | 🚧 | [PR](29/PR.md) · [contents](29/README.md) | [10 December](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) |
 | 30 | Quantum wave equation | Partial | 🚧 | [PR](30/PR.md) · [contents](30/README.md) | [10 December](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) |
 

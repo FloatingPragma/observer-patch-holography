@@ -2492,7 +2492,8 @@
                 "model/candidate_laws/reciprocal_seam/openwave/REVIEW_14_23_28.md",
                 "model/candidate_laws/reciprocal_seam/openwave/row_14/neutral_landmark/README.md",
                 "model/candidate_laws/reciprocal_seam/openwave/row_14/sealed_transfer/README.md",
-                "model/candidate_laws/reciprocal_seam/openwave/row_14/packet_recoil/README.md"
+                "model/candidate_laws/reciprocal_seam/openwave/row_14/packet_recoil/README.md",
+                "model/candidate_laws/reciprocal_seam/openwave/row_14/moving_tip/README.md"
               ],
               "demonstrated_measurement": {
                 "kind": "record",
@@ -2528,6 +2529,11 @@
                   "law": "Reciprocal Seam",
                   "finding": "The same guide measures recoil and enclosed charge. Both signs depend on the route.",
                   "source": "model/candidate_laws/reciprocal_seam/openwave/row_14/packet_recoil/README.md"
+                },
+                {
+                  "law": "Reciprocal Seam",
+                  "finding": "A moving tip carries +e/2 in the mean while the balancing negative mean stays at launch. The moving correlation is shared by both charge settings.",
+                  "source": "model/candidate_laws/reciprocal_seam/openwave/row_14/moving_tip/README.md"
                 }
               ]
             }
@@ -3639,7 +3645,8 @@
                 "model/candidate_laws/reciprocal_seam/openwave/row_23/pair_response/README.md",
                 "model/candidate_laws/reciprocal_seam/openwave/row_23/delayed_contact/README.md",
                 "model/candidate_laws/reciprocal_seam/openwave/row_23/balanced_power/README.md",
-                "model/candidate_laws/reciprocal_seam/openwave/row_23/spatial_pair/README.md"
+                "model/candidate_laws/reciprocal_seam/openwave/row_23/spatial_pair/README.md",
+                "model/candidate_laws/reciprocal_seam/openwave/row_23/incident_modes/README.md"
               ],
               "demonstrated_measurement": {
                 "label": "Balanced electric form factor and coherent return on all three strict pairs of the complete Level 1 sphere",
@@ -3670,6 +3677,11 @@
                   "law": "Reciprocal Seam",
                   "finding": "On three strict pairs the isolated electric profile falls from 0.900 to 0.101 with a measured extent of half a bond.",
                   "source": "model/candidate_laws/reciprocal_seam/openwave/row_23/spatial_pair/README.md"
+                },
+                {
+                  "law": "Reciprocal Seam",
+                  "finding": "Independent incident calibration on Level 202 predicts the contrast on four contacts across 25 active frequencies. Local electric power accounts for the entire increase.",
+                  "source": "model/candidate_laws/reciprocal_seam/openwave/row_23/incident_modes/README.md"
                 }
               ]
             }
@@ -4466,7 +4478,8 @@
                 "model/candidate_laws/reciprocal_seam/openwave/row_28/charge_routes/README.md",
                 "model/candidate_laws/reciprocal_seam/openwave/row_28/lapse_line/README.md",
                 "model/candidate_laws/reciprocal_seam/openwave/row_28/charge_routes/LIFETIME.md",
-                "model/candidate_laws/reciprocal_seam/openwave/row_28/sealed_loads/README.md"
+                "model/candidate_laws/reciprocal_seam/openwave/row_28/sealed_loads/README.md",
+                "model/candidate_laws/reciprocal_seam/openwave/row_28/late_query/README.md"
               ],
               "demonstrated_measurement": {
                 "label": "Level 10 clock calibration predicts 32 Level 202 detector counts",
@@ -4515,6 +4528,11 @@
                   "law": "Reciprocal Seam",
                   "finding": "Sealed observers recover many loads per update. At sampled totals on the independent branch placement uncertainty exceeds 0.7405 nats per sphere owner with high probability.",
                   "source": "model/candidate_laws/reciprocal_seam/openwave/row_28/sealed_loads/README.md"
+                },
+                {
+                  "law": "Reciprocal Seam",
+                  "finding": "23,696 time and inlet classes contain different loads. Under the independent full-sphere preparation a quarter-area limit on all retained information beyond the stated public counts would force over 8.76% random query error.",
+                  "source": "model/candidate_laws/reciprocal_seam/openwave/row_28/late_query/README.md"
                 }
               ]
             },

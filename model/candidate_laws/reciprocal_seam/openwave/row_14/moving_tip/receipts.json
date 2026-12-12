@@ -1,0 +1,282 @@
+{
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "source_sha256": "7eaa6c5ad696cc7e859b08733de0d48a421afe6a94a589b8560ca8e4074a34fd",
+  "design_sha256": "2fcbb348822ff8ad3ddd14a1ed6538dc317b6616b11c8eae25a8ce75fb8f57d8",
+  "input": {
+    "path": [
+      1427772578,
+      1427772579,
+      1427772577,
+      1427773330,
+      1427773331,
+      1427773328,
+      1427772576
+    ],
+    "distances": [
+      [
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        1,
+        0
+      ],
+      [
+        3,
+        2,
+        1,
+        0
+      ],
+      [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      [
+        3,
+        2,
+        3,
+        2,
+        1,
+        0
+      ],
+      [
+        2,
+        1,
+        2,
+        3,
+        2,
+        1,
+        0
+      ]
+    ],
+    "original_rank_and_both_changes_thirds": [
+      [
+        18,
+        0,
+        0
+      ],
+      [
+        19,
+        0,
+        0
+      ],
+      [
+        34,
+        0,
+        0
+      ],
+      [
+        36,
+        0,
+        0
+      ],
+      [
+        40,
+        3,
+        -3
+      ],
+      [
+        41,
+        0,
+        0
+      ]
+    ],
+    "paired_shot": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "collider_sha256": {
+      "benches.py": "c70aad927e9851c05962502f1c89363070ebdb283b3048bb850dd31ae7bc858a",
+      "build.py": "0ffd7010e3b817090fce1e6db87fa9c6f528251588873c02c2cbf3328e47a41d",
+      "verify.py": "78e8cbc9e56b62f95641087c0ad1c61fa94db80fe854e59f81083bf3cb211f78"
+    }
+  },
+  "output": {
+    "comparisons": [
+      {
+        "hop": 1,
+        "distance_to_source": 1,
+        "shell_sums_over_64": [
+          [
+            32,
+            -32
+          ],
+          [
+            32,
+            32
+          ]
+        ]
+      },
+      {
+        "hop": 2,
+        "distance_to_source": 2,
+        "shell_sums_over_64": [
+          [
+            32,
+            0,
+            -32
+          ],
+          [
+            32,
+            0,
+            32
+          ]
+        ]
+      },
+      {
+        "hop": 3,
+        "distance_to_source": 3,
+        "shell_sums_over_64": [
+          [
+            32,
+            0,
+            0,
+            -32
+          ],
+          [
+            32,
+            0,
+            0,
+            32
+          ]
+        ]
+      },
+      {
+        "hop": 4,
+        "distance_to_source": 4,
+        "shell_sums_over_64": [
+          [
+            32,
+            0,
+            0,
+            0,
+            -32
+          ],
+          [
+            32,
+            0,
+            0,
+            0,
+            32
+          ]
+        ]
+      },
+      {
+        "hop": 5,
+        "distance_to_source": 3,
+        "shell_sums_over_64": [
+          [
+            32,
+            0,
+            0,
+            -32
+          ],
+          [
+            32,
+            0,
+            0,
+            32
+          ]
+        ]
+      },
+      {
+        "hop": 6,
+        "distance_to_source": 2,
+        "shell_sums_over_64": [
+          [
+            32,
+            0,
+            -32,
+            0
+          ],
+          [
+            32,
+            0,
+            32,
+            0
+          ]
+        ]
+      }
+    ],
+    "terminal_shot": [
+      {
+        "sham": [
+          -3,
+          0,
+          -3,
+          0,
+          0,
+          -3,
+          -3
+        ],
+        "trial": [
+          -3,
+          -3,
+          0,
+          0,
+          -3,
+          -3,
+          0
+        ],
+        "current_thirds": [
+          0,
+          -3
+        ],
+        "difference": [
+          0,
+          -1,
+          1,
+          0,
+          -1,
+          0,
+          1
+        ]
+      },
+      {
+        "sham": [
+          -3,
+          0,
+          -3,
+          0,
+          0,
+          -3,
+          -3
+        ],
+        "trial": [
+          0,
+          -3,
+          0,
+          0,
+          -3,
+          -3,
+          0
+        ],
+        "current_thirds": [
+          0,
+          -3
+        ],
+        "difference": [
+          1,
+          -1,
+          1,
+          0,
+          -1,
+          0,
+          1
+        ]
+      }
+    ],
+    "non_source_traces_per_charge": 64
+  }
+}

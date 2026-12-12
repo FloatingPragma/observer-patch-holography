@@ -1,0 +1,40 @@
+{
+  "scientific_evidence": "9a5e764c81ccdfe78a813607617a2146da9e7aea",
+  "release": "20261203-electric-seams-v1",
+  "level": 1,
+  "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "sources_sha256": {
+    "model/candidate_laws/reciprocal_seam/SPEC.md": "2ad70fc0230d88d299fde295ea3cdc0b0e8025b3179d5d76ab1ac978c8ab0551",
+    "model/candidate_laws/reciprocal_seam/openwave/row_23/balanced_power/DESIGN.md": "b37b56be1b64fd8798d1f0aebc5d92e387ae23f4fe74befc8ba5eb39d0364791",
+    "model/candidate_laws/reciprocal_seam/openwave/row_23/balanced_power/README.md": "6397e011f1c50047f0e23c2fe3ca7881389f063cb4fed87f4574e3dd6a0ab87d",
+    "model/candidate_laws/reciprocal_seam/openwave/row_23/balanced_power/check.json": "e55eea2816b2cdd4e5dc37ded3522d4b0e48c5815bfa4e8bf9ecdaa127b26bde",
+    "model/candidate_laws/reciprocal_seam/openwave/row_23/balanced_power/check.py": "12ec8215109a953f7af0162d13ce53f104d763471bbc725d0c4efe793b5852f1",
+    "model/candidate_laws/reciprocal_seam/openwave/row_23/balanced_power/replay.py": "417aa79f5ab222ea16f95ca985dd98ad425a9833586d2f775a68e21e40a60fdd",
+    "model/candidate_laws/reciprocal_seam/openwave/row_23/balanced_power/returns.json": "56958ee5d26d373380f2f4b2a5c3f8f705abaa69c1d1201eedb9429302cccdec",
+    "model/candidate_laws/reciprocal_seam/openwave/row_23/balanced_power/test_balanced.py": "7e06946bd98b3c5c880ec01b362cc78fdbc06fc6ecd3009354f02fc2e6f25f09",
+    "model/candidate_laws/reciprocal_seam/openwave/row_23/spatial_pair/DESIGN.md": "2dcdc2ef3779a0b438ce18580ad37cc7ba169df449358da1466a3b7d9f82d4c5",
+    "model/candidate_laws/reciprocal_seam/openwave/row_23/spatial_pair/ELASTIC_DESIGN.md": "ff96f6a35b787c87eb095407b3958f04fc6c0f96fab5a5a731dd3747bc3c9fec",
+    "model/candidate_laws/reciprocal_seam/openwave/row_23/spatial_pair/Profile.lean": "b4264b42e41094cb51b28870ed56e82a1f08a7a9b2c57dbf55d303a10087f585",
+    "model/candidate_laws/reciprocal_seam/openwave/row_23/spatial_pair/README.md": "c792d5833260ff8bfbd8f70e342779d7bd2866da56af9fae02af76e901f99bec",
+    "model/candidate_laws/reciprocal_seam/openwave/row_23/spatial_pair/acquire.py": "fd95afa7b03df24e0613dd7b67ae6d3b98f3e3f9d058118795a75bd37657b10d",
+    "model/candidate_laws/reciprocal_seam/openwave/row_23/spatial_pair/calibrated.py": "f40a1d69d6e3f3f861298e4cbcbde99006139a370b57df584493e00aaba5bf9c",
+    "model/candidate_laws/reciprocal_seam/openwave/row_23/spatial_pair/elastic.json": "a90d8503b6f9507455c4407e17d72a5961398f2dde4b870d67104c36079bdc45",
+    "model/candidate_laws/reciprocal_seam/openwave/row_23/spatial_pair/elastic.py": "243a7ec3ce133990b48f3b708df97b6a10a9185dd64cd65c327a893e7c1b5063",
+    "model/candidate_laws/reciprocal_seam/openwave/row_23/spatial_pair/records.json": "4c1a8465c4300e3bd435c470fa4589f96ffadbd0556f77583f6a2f334e9d25fd",
+    "model/candidate_laws/reciprocal_seam/openwave/row_23/spatial_pair/spatial.py": "4cf5c9c0109d4b1370e907b7b41b104b5b2a9a9ed3075717f8a3083c7bc56c89",
+    "model/candidate_laws/reciprocal_seam/openwave/row_23/spatial_pair/test_spatial.py": "f68535415e449ad22dac17abd3ace36c247b1aef4eac156a32cbeac85dcb3f15"
+  },
+  "relocated": {
+    "openwave/23/data/elastic.json": "model/candidate_laws/reciprocal_seam/openwave/row_23/spatial_pair/elastic.json",
+    "openwave/23/data/records.json": "model/candidate_laws/reciprocal_seam/openwave/row_23/spatial_pair/records.json",
+    "openwave/23/data/returns.json": "model/candidate_laws/reciprocal_seam/openwave/row_23/balanced_power/returns.json"
+  },
+  "upstream_reference": "97a9d53da034414ddb7b8cc43d15f5793e7b7114",
+  "upstream_sha256": {
+    "MODELS.md": "af8259d6b9e5e1ead367cbaf31793b237953dcd6bcf55a1d12fec909fe20ef00",
+    "openwave/xperiments/m10_oph/research/m10_theory_canonical.md": "7465aa203e9492a14766b91f791e51ef863c5cedd8bc43d5cca51f717a3ee89d",
+    "openwave/xperiments/m10_oph/research/findings/m10_2_maintainer_review.md": "54cf2e31971b5050576bb7f1978d78add1d9c091defad4242e27515d7b55cddb",
+    "openwave/xperiments/m10_oph/research/findings/m10_3_maintainer_review.md": "88ac00e0fd5be7ecebf3a6ca4b6238c0f9186eb0ab4c857fd7669cbba8180ef4",
+    "openwave/xperiments/m10_oph/research/findings/m10_4_maintainer_review.md": "5332d6a56520cc5b172928dfba31d839427cd43a530fc473f28769d900aecaad"
+  }
+}

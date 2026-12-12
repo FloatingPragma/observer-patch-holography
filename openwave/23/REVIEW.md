@@ -1,0 +1,14 @@
+# Internal preparation review · HOLD
+
+Codex, 12 December 2026, Asia/Bangkok. This is a producer-side check of the archive. A separate scientific review of the [balanced form factor](https://github.com/FloatingPragma/observer-patch-holography/blob/9a5e764c81ccdfe78a813607617a2146da9e7aea/model/candidate_laws/reciprocal_seam/openwave/row_23/balanced_power/README.md#audit-and-limits) supports the local Partial at the scope of that study. No outgoing version or full-criterion G6 audit exists. [Structured record](REVIEW.json) · [Replay receipt](RECEIPT.json) · [Item dispositions](CHECKLIST.md)
+
+The replay imports no producer routines. It uses the producer's signed moments and detector probabilities. Solving the normalized adjacency problem and projecting both measured quadratures recovers the displayed strengths. Each private mark gives an unresolved quadrature vector. The strongest competing explanation, a constant microscopic interaction on the measured pair profile, passes throughout. The archive cannot distinguish that explanation from a theory with the same joint readings.
+
+The [M10.2 decision](https://github.com/openwave-labs/openwave/blob/97a9d53da034414ddb7b8cc43d15f5793e7b7114/openwave/xperiments/m10_oph/research/findings/m10_2_maintainer_review.md#5-the-three-rows) treats readings supplied by declaration separately. The [M10.3](https://github.com/openwave-labs/openwave/blob/97a9d53da034414ddb7b8cc43d15f5793e7b7114/openwave/xperiments/m10_oph/research/findings/m10_3_maintainer_review.md#5-the-two-decisions) and [M10.4](https://github.com/openwave-labs/openwave/blob/97a9d53da034414ddb7b8cc43d15f5793e7b7114/openwave/xperiments/m10_oph/research/findings/m10_4_maintainer_review.md#5-the-two-decisions) decisions examine what fixed the outcome-deciding choices. [The ledger](DESIGN.md) applies this question to the object and detector here. [The comparison with M5 and M4](CLAUSES.md) sets out the best case for ⚠️ and why 🚧 is the conservative expectation.
+
+| Finding | Disposition and evidence required |
+| --- | --- |
+| 23-1 · Physical response | OPEN. Predict a held change of independently calibrated interaction strength that distinguishes a fixed-strength source profile under matched returns. Prove the correspondence between the measured source scale and the onset. |
+| 23-2 · Choice dependence | OPEN. The unheralded pair was selected with its two outcomes known. Show what fixes the relevant physical object, resolution and returns independently. A measured response sensitive to a different microscopic law would address the control gap. |
+| 23-3 · Candidate and timing | OPEN. No pin proposal, registered upstream task, pushed prospective test or in-platform result. The historical receipts cannot establish prospective timing. |
+| 23-4 · Exact release | OPEN. No audited outgoing version, independent G6 sign-off, public replay, checked demonstration or owner authorization. No filing action. |

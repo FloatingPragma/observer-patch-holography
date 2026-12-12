@@ -1,0 +1,17 @@
+# Retrospective choice ledger
+
+See the [test and route split](CLAUSES.md), [source pin](PIN.md), [input mapping](SOURCE_INPUTS.json), [initial design](https://github.com/FloatingPragma/observer-patch-holography/blob/9a5e764c81ccdfe78a813607617a2146da9e7aea/model/candidate_laws/reciprocal_seam/openwave/row_23/spatial_pair/DESIGN.md), [elastic follow-up](https://github.com/FloatingPragma/observer-patch-holography/blob/9a5e764c81ccdfe78a813607617a2146da9e7aea/model/candidate_laws/reciprocal_seam/openwave/row_23/spatial_pair/ELASTIC_DESIGN.md) and [balanced follow-up](https://github.com/FloatingPragma/observer-patch-holography/blob/9a5e764c81ccdfe78a813607617a2146da9e7aea/model/candidate_laws/reciprocal_seam/openwave/row_23/balanced_power/DESIGN.md). These records disclose prior knowledge. No prospective registration is asserted.
+
+On complete Level 1 choose all three strict sites (1,3), (10,11), (25,66), ranks 36, 32, 8 and seams 4, 19, 38. Each endpoint counts eleven of its own records. The service rank supplies no elapsed time. Prepare the three strict columns and three +1 singles per double in third-charge units, with vacancies elsewhere. Compare fresh, matched controls with the target group withheld. Read all 105 signed seams and the two other receivers. At the target read the restored blank and each surviving word on both analyser axes. Each spectator pair contributes its two possibilities. No arm is filtered by survival.
+
+| Choice | What fixed it and what changes | A6 for full credit |
+| --- | --- | --- |
+| Strict pair versus a sharp single | Target and two equal charge alternatives known at selection. A localized charge has I/G = 1. The finite profile requires the prepared two-site object. | FAIL, object selected for this test |
+| Charge dictionary and equal weights | [Specification](https://github.com/FloatingPragma/observer-patch-holography/blob/9a5e764c81ccdfe78a813607617a2146da9e7aea/model/candidate_laws/reciprocal_seam/SPEC.md#L29-L33) fixes both. The variance vanishes at p = 0 or 1. No independent physical forcing is shown. | OPEN |
+| Sites and release | All strict sites on one specified release used. The third site reverses slope. No claim over other releases. | PASS for completeness within this release only |
+| Two return banks | First nine unused addresses in ascending or descending order grouped by threes. The crossing moves. Balanced follow-up known to be sensitive to this choice. | FAIL for a unique onset |
+| 11 records, c2 to c6, c1 adjoint and joint work | All endpoints have this reach. The calibrated field and detector settings are declarations. Marking removes the return contrast. No full variation of the microscopic parameters. | OPEN |
+| Voltage basis, four equal intervals and geometric denominator | Chosen for resolution with the criterion known. Upper bands omitted from calibration. No prospective blindness shown. Isolated and balanced analyses differ. | OPEN |
+| Two quadratures | Follow-up after seeing measured returns. The ordinary phase alone can mislead. The second phase removes a common rotation ambiguity. | OPEN for an independently selected physical detector |
+
+The upper bands test a calculation with no fitted parameters in these profiles. The source design cites the relevant literature and the distinct outcomes of prior constructions. No alternative construction contributes evidence. The [controls](CONTROLS.md) give the actual falsifiers and measured failures.

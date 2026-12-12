@@ -1,0 +1,19 @@
+{
+  "scope": "Internal historical replay of signed and joint records, no acquisition",
+  "day": "2026-12-12",
+  "zone": "Asia/Bangkok",
+  "environment": {
+    "python": "3.13.7",
+    "numpy": "2.3.5",
+    "os": "macOS-15.3-arm64-arm-64bit-Mach-O"
+  },
+  "command": "OPENBLAS_NUM_THREADS=1 python3 -B headline.py",
+  "seconds": 0.47,
+  "exit_status": 0,
+  "stdout_sha256": "ea585de4e36c99b6fa83c0f042d54c2a6706f80bc3d65d74206282e4e9b4e926",
+  "repeat_byte_identical": true,
+  "display_allowance": 1e-06,
+  "unit": 1e-12,
+  "source_inputs_sha256": "6a5d4855a1141f600a70720867715644b918c1ca21c32be06e88f48d304f0e9a",
+  "tests": "OPENBLAS_NUM_THREADS=1 python3 -B test_headline.py -v"
+}

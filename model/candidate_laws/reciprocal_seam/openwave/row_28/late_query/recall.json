@@ -1,0 +1,51 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "inputs_sha256": {
+    "DESIGN.md": "51ba465281b8431f6beb06ae83a2455372e9b7d381dc07f712af80e3a4ba6ef4",
+    "arrival.npz": "9ad7968b5b89c8ba586c23dd66ede090ef3478318af9189a696458bea21e4494",
+    "addresses.json": "b074943ec8aadd95d3be7095e8caacb4a6554caa10dca245279e318d9e125b2b",
+    "readings.json": "99787abcea76c61a9b52232e9caf5b6b675cd9f2d11db83a750800a3c7da419b"
+  },
+  "home_excluded": true,
+  "remote": {
+    "addresses": 91149109,
+    "classes": 23712,
+    "mixed": 23696,
+    "correct_from_class": 65111339,
+    "max_disagreements": 52075532,
+    "permutation_log_nats": 72375748.38829,
+    "log_nats_per_address": 0.7940368171
+  },
+  "through_3000": {
+    "addresses": 13113715,
+    "classes": 9000,
+    "mixed": 8984,
+    "correct_from_class": 9368014,
+    "max_disagreements": 7491394,
+    "permutation_log_nats": 10373875.63973,
+    "log_nats_per_address": 0.791070695
+  },
+  "after_3000": {
+    "addresses": 78035394,
+    "classes": 14712,
+    "mixed": 14712,
+    "correct_from_class": 55743325,
+    "max_disagreements": 44584138,
+    "permutation_log_nats": 62001872.74856,
+    "log_nats_per_address": 0.7945352688
+  },
+  "early_majorities": [
+    1,
+    1,
+    1
+  ],
+  "held_correct": 55743325,
+  "full_conditional": {
+    "per_unrevealed_address_log_placements_over": "0.79628",
+    "conditional_nats_missing_per_address_over": "0.35784",
+    "average_query_error_over": "0.0876",
+    "carrier_nats_per_sphere_owner": "0.40774206035",
+    "self_check_margin_over": "0.00017"
+  }
+}
