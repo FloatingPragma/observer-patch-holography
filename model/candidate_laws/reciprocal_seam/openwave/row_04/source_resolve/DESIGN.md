@@ -1,0 +1,3 @@
+# Separate the three equal packet readings at 52–56
+
+Exploratory. The alias set, stationary voltages, two-step filter positivity, and an unknown-background collision were seen on pilots. Test all six directed preparations in the chain 4–0–3–1. Keep the same three compensating colours on the nonradiating leaves 12,19,45. Include both a discriminator using fresh copies in both nonblank classes and a same-trial test with one terminal exchange after the local packet test. Compare knowing the flags alone, no final exchange, and an unknown choice of compensators. Also scan all other nonbridge contacts for static ties. Check exact cancellation, a finite error budget and a control that could fail. No bulk detector, address announcement or selection on arrival.

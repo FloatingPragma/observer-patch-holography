@@ -1,6 +1,12 @@
 # Row 27 · Local metric effects
 
-**Partial on Reciprocal Seam · Expected 🚧.** A charged screen gives a stationary delay and inward turn. Changing angular correlations at equal total work and identical central histories changes the delay by a factor of 203 at 128 pitches. Separate material timing and scattering from a gravitational delay or clock shift and light bending on one measured geometry.
+**Partial on Reciprocal Seam · Expected 🚧.** On the same smooth pulse a charged encounter delays a flash and turns it inward. Moving the encounter four counts along the flash reverses both changes at the same source age. Separate material timing and scattering from a gravitational delay or clock shift and light bending on one measured geometry.
+
+In the [same pulse comparison](../row_27/phase_source/stationary/radiation/history/NOTE.md) a delay of 0.000143 paired counts becomes an advance of 0.000096. Without the encounter the free pilot is unchanged. The [charged hands and local currents](../row_27/phase_source/stationary/radiation/history/current/NOTE.md) reconstruct the pulse spread on matched copies. [Opposite probes](../row_26/vacuum_release/retarded/cold/region/disk/causal/pooled/NOTE.md) cancel the change of pooled modular cost, which excludes a purely local clock interpretation of that change.
+
+### Standing radiation
+
+A charged screen gives a stationary delay and inward turn. Changing angular correlations at equal total work and identical central histories changes the delay by a factor of 203 at 128 pitches.
 
 The [same signed pilot](../row_27/phase_source/stationary/radiation/standing/NOTE.md) gives the delay and bearing through one charged encounter. Reflecting an angular preparation keeps both optical readings fixed but [reverses a material response](../row_26/vacuum_release/retarded/dispersion/translate/mobile/balanced/NOTE.md). The radiation extends through the receiver. The [early interior comparison](../row_26/vacuum_release/retarded/cold/region/disk/causal/NOTE.md) excludes fixing the geometry of two enclosing cuts solely from the still unchanged annulus while using the full disk entropy.
 

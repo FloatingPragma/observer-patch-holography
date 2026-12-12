@@ -1,0 +1,556 @@
+[
+  {
+    "period": 192,
+    "profiles": {
+      "one": {
+        "work": 0.05555555555555558,
+        "roughness": 6.999999999999997,
+        "fractional_loss": 0.805651870710391,
+        "initial": 0.027777777777777776,
+        "rate": 0.001799519715644528,
+        "phase_rate": 0.0019968696289174833,
+        "records": [
+          {
+            "age": 0,
+            "bare_change": 0.0,
+            "centred_change": 0.0,
+            "next_flow": -0.01646090534979424,
+            "flux_term": 0.0,
+            "seam_only_bounds": [
+              0.0,
+              0.0
+            ],
+            "corrected_change": 0.0,
+            "phase_weighted_change": 0.0,
+            "largest_visibility_slope": 0.006166491461108078
+          },
+          {
+            "age": 1,
+            "bare_change": -0.016460905349794237,
+            "centred_change": -0.008230452674897117,
+            "next_flow": 0.01646090534979424,
+            "flux_term": 0.01002997239054165,
+            "seam_only_bounds": [
+              0.0004501028806584359,
+              0.0027924750146972356
+            ],
+            "corrected_change": 0.0017995197156445292,
+            "phase_weighted_change": 0.0019968696289174833,
+            "largest_visibility_slope": 0.0003048160938177212,
+            "estimated_from_disks": [
+              0.0023934046373201632,
+              0.0024919914292198843
+            ],
+            "fraction_of_current": [
+              1.3300241261668666,
+              1.384809184114626
+            ],
+            "cross_cut_fraction": 0.0547850579477594,
+            "eta_volume_required": [
+              -0.009208982133310778,
+              -0.009588309552932349
+            ],
+            "eta_rate_lower": 1.4090794465604537e-06
+          },
+          {
+            "age": 2,
+            "bare_change": 0.0,
+            "centred_change": -0.008230452674897117,
+            "next_flow": 0.021153179123678208,
+            "flux_term": 0.015428531537475233,
+            "seam_only_bounds": [
+              0.00505829903978052,
+              0.008644152677074485
+            ],
+            "corrected_change": 0.007198078862578113,
+            "phase_weighted_change": 0.007987478515669933,
+            "largest_visibility_slope": 0.0029490180393434355,
+            "estimated_from_disks": [
+              0.009566569251996206,
+              0.009965122136677529
+            ],
+            "fraction_of_current": [
+              1.3290447957901057,
+              1.3844141370116014
+            ],
+            "cross_cut_fraction": 0.05536934122149566,
+            "eta_volume_required": [
+              -0.03680880530813833,
+              -0.03834229711181398
+            ],
+            "eta_rate_lower": 5.634709903337277e-06
+          },
+          {
+            "age": 3,
+            "bare_change": 0.0211531791236782,
+            "centred_change": 0.0105765895618391,
+            "next_flow": 0.0006976838026756967,
+            "flux_term": 0.0056190878789616405,
+            "seam_only_bounds": [
+              0.01539118210362643,
+              0.01669035786887063
+            ],
+            "corrected_change": 0.016195677440800745,
+            "phase_weighted_change": 0.01797182666025735,
+            "largest_visibility_slope": 0.0062172961426451645,
+            "estimated_from_disks": [
+              0.02149850511920345,
+              0.02241089052284427
+            ],
+            "fraction_of_current": [
+              1.3274224062430156,
+              1.3837575244852638
+            ],
+            "cross_cut_fraction": 0.056335118242248114,
+            "eta_volume_required": [
+              -0.08271871226810504,
+              -0.08622925150155013
+            ],
+            "eta_rate_lower": 1.2672084199239005e-05
+          },
+          {
+            "age": 4,
+            "bare_change": 0.021850862926353902,
+            "centred_change": 0.021502021025016055,
+            "next_flow": 0.019650332833985852,
+            "flux_term": 0.007290294425296384,
+            "seam_only_bounds": [
+              0.027913833436930085,
+              0.02964400504014498
+            ],
+            "corrected_change": 0.028792315450312442,
+            "phase_weighted_change": 0.03194991406267973,
+            "largest_visibility_slope": 0.0015612043532754326,
+            "estimated_from_disks": [
+              0.038154752926542614,
+              0.03981522393096233
+            ],
+            "fraction_of_current": [
+              1.3251713983332511,
+              1.3828420294877768
+            ],
+            "cross_cut_fraction": 0.05767063115452562,
+            "eta_volume_required": [
+              -0.14680611565741533,
+              -0.15319502607153695
+            ],
+            "eta_rate_lower": 2.251324504710832e-05
+          },
+          {
+            "age": 5,
+            "bare_change": 0.041501195760339754,
+            "centred_change": 0.03167602934334683,
+            "next_flow": 0.03168608674398344,
+            "flux_term": 0.013311963547766358,
+            "seam_only_bounds": [
+              0.04322885248436817,
+              0.04634628095099298
+            ],
+            "corrected_change": 0.04498799289111319,
+            "phase_weighted_change": 0.049921740722937084,
+            "largest_visibility_slope": 0.0007324772920490315,
+            "estimated_from_disks": [
+              0.05948813604665287,
+              0.06215862203172079
+            ],
+            "fraction_of_current": [
+              1.3223114040814212,
+              1.3816713757861254
+            ],
+            "cross_cut_fraction": 0.059359971704704285,
+            "eta_volume_required": [
+              -0.2288894963498415,
+              -0.23916459038963697
+            ],
+            "eta_rate_lower": 3.5147166119602755e-05
+          },
+          {
+            "age": 6,
+            "bare_change": 0.0731872825043232,
+            "centred_change": 0.057344239132331484,
+            "next_flow": 0.016047885040605264,
+            "flux_term": 0.007438470630871498,
+            "seam_only_bounds": [
+              0.06368355922034552,
+              0.06539416940282551
+            ],
+            "corrected_change": 0.06478270976320297,
+            "phase_weighted_change": 0.0718873066410294,
+            "largest_visibility_slope": 0.0041046845686509145,
+            "estimated_from_disks": [
+              0.0854397591470252,
+              0.08941635425553056
+            ],
+            "fraction_of_current": [
+              1.318866707788682,
+              1.380250294906924
+            ],
+            "cross_cut_fraction": 0.06138358711824202,
+            "eta_volume_required": [
+              -0.3287422457492632,
+              -0.3440427898923713
+            ],
+            "eta_rate_lower": 5.055986368591926e-05
+          }
+        ]
+      },
+      "smooth": {
+        "work": 1.0130968170615713,
+        "roughness": 0.9643908093120457,
+        "fractional_loss": 0.09686685124303518,
+        "initial": 6.645958759741893,
+        "rate": 0.15249355306474593,
+        "phase_rate": 0.15517451837351698,
+        "records": [
+          {
+            "age": 0,
+            "bare_change": 0.0,
+            "centred_change": 0.0,
+            "next_flow": -0.0448637965891816,
+            "flux_term": 0.0,
+            "seam_only_bounds": [
+              0.0,
+              0.0
+            ],
+            "corrected_change": 0.0,
+            "phase_weighted_change": 0.0,
+            "largest_visibility_slope": 0.0019689171604584427
+          },
+          {
+            "age": 1,
+            "bare_change": -0.044863796589181604,
+            "centred_change": -0.022431898294590802,
+            "next_flow": 0.05626180573429886,
+            "flux_term": 0.17492545135933674,
+            "seam_only_bounds": [
+              0.13586447937127966,
+              0.1785793749319114
+            ],
+            "corrected_change": 0.15249355306474593,
+            "phase_weighted_change": 0.15517451837351698,
+            "largest_visibility_slope": 0.0014978426113156898,
+            "estimated_from_disks": [
+              0.1575657929955767,
+              0.16196917970711727
+            ],
+            "fraction_of_current": [
+              1.0332619958607507,
+              1.0621378835493993
+            ],
+            "cross_cut_fraction": 0.02887588768864864,
+            "eta_volume_required": [
+              -0.6062579431373889,
+              -0.6232006317744591
+            ],
+            "eta_rate_lower": 9.158436077486908e-05
+          },
+          {
+            "age": 2,
+            "bare_change": 0.011398009145116461,
+            "centred_change": -0.01673289372203257,
+            "next_flow": 0.36661222861227116,
+            "flux_term": 0.6267071059810161,
+            "seam_only_bounds": [
+              0.5511356935378217,
+              0.7043700742269886
+            ],
+            "corrected_change": 0.6099742122589838,
+            "phase_weighted_change": 0.6206980734940679,
+            "largest_visibility_slope": 0.0007873151023442068,
+            "estimated_from_disks": [
+              0.6301768611460358,
+              0.647818780114891
+            ],
+            "fraction_of_current": [
+              1.033120496704661,
+              1.062042898036219
+            ],
+            "cross_cut_fraction": 0.028922401331557962,
+            "eta_volume_required": [
+              -2.424699678704354,
+              -2.4925795992360578
+            ],
+            "eta_rate_lower": 0.00036630468205162283
+          }
+        ]
+      }
+    }
+  },
+  {
+    "period": 384,
+    "profiles": {
+      "one": {
+        "work": 0.05555555555555558,
+        "roughness": 6.999999999999997,
+        "fractional_loss": 0.805651870710391,
+        "initial": 0.027777777777777776,
+        "rate": 0.001799519715644528,
+        "phase_rate": 0.0019968696289174833,
+        "records": [
+          {
+            "age": 0,
+            "bare_change": 0.0,
+            "centred_change": 0.0,
+            "next_flow": -0.01646090534979424,
+            "flux_term": 0.0,
+            "seam_only_bounds": [
+              0.0,
+              0.0
+            ],
+            "corrected_change": 0.0,
+            "phase_weighted_change": 0.0,
+            "largest_visibility_slope": 0.006166491461108078
+          },
+          {
+            "age": 1,
+            "bare_change": -0.016460905349794237,
+            "centred_change": -0.008230452674897117,
+            "next_flow": 0.01646090534979424,
+            "flux_term": 0.01002997239054165,
+            "seam_only_bounds": [
+              0.0004501028806584359,
+              0.0027924750146972356
+            ],
+            "corrected_change": 0.0017995197156445292,
+            "phase_weighted_change": 0.0019968696289174833,
+            "largest_visibility_slope": 0.0003048160938177212,
+            "estimated_from_disks": [
+              0.0023861164867537924,
+              0.0024615976771612366
+            ],
+            "fraction_of_current": [
+              1.3259740729760014,
+              1.3679192596562204
+            ],
+            "cross_cut_fraction": 0.04194518668021891,
+            "eta_volume_required": [
+              -0.009180939884497499,
+              -0.009471365048309949
+            ],
+            "eta_rate_lower": 1.3918935081067644e-06
+          },
+          {
+            "age": 2,
+            "bare_change": 0.0,
+            "centred_change": -0.008230452674897117,
+            "next_flow": 0.021153179123678208,
+            "flux_term": 0.015428531537475233,
+            "seam_only_bounds": [
+              0.00505829903978052,
+              0.008644152677074485
+            ],
+            "corrected_change": 0.007198078862578113,
+            "phase_weighted_change": 0.007987478515669933,
+            "largest_visibility_slope": 0.0029490180393434355,
+            "estimated_from_disks": [
+              0.00953752873627791,
+              0.009843559788216324
+            ],
+            "fraction_of_current": [
+              1.3250103143301606,
+              1.3675259713243384
+            ],
+            "cross_cut_fraction": 0.042515656994177954,
+            "eta_volume_required": [
+              -0.036697067582631394,
+              -0.037874567803695
+            ],
+            "eta_rate_lower": 5.565973307904473e-06
+          },
+          {
+            "age": 3,
+            "bare_change": 0.0211531791236782,
+            "centred_change": 0.0105765895618391,
+            "next_flow": 0.0006976838026756967,
+            "flux_term": 0.0056190878789616405,
+            "seam_only_bounds": [
+              0.01539118210362643,
+              0.01669035786887063
+            ],
+            "corrected_change": 0.016195677440800745,
+            "phase_weighted_change": 0.01797182666025735,
+            "largest_visibility_slope": 0.0062172961426451645,
+            "estimated_from_disks": [
+              0.02143357910415569,
+              0.022137426386144746
+            ],
+            "fraction_of_current": [
+              1.3234135578768338,
+              1.3668725168837537
+            ],
+            "cross_cut_fraction": 0.043458959006919935,
+            "eta_volume_required": [
+              -0.08246889971938726,
+              -0.08517705735531213
+            ],
+            "eta_rate_lower": 1.2517455780426456e-05
+          },
+          {
+            "age": 4,
+            "bare_change": 0.021850862926353902,
+            "centred_change": 0.021502021025016055,
+            "next_flow": 0.019650332833985852,
+            "flux_term": 0.007290294425296388,
+            "seam_only_bounds": [
+              0.027913833436930085,
+              0.02964400504014498
+            ],
+            "corrected_change": 0.028792315450312446,
+            "phase_weighted_change": 0.03194991406267973,
+            "largest_visibility_slope": 0.0015612043532754326,
+            "estimated_from_disks": [
+              0.03804034322008925,
+              0.03932920606516434
+            ],
+            "fraction_of_current": [
+              1.3211977788217948,
+              1.365961905114427
+            ],
+            "cross_cut_fraction": 0.04476412629263207,
+            "eta_volume_required": [
+              -0.14636590720867343,
+              -0.15132499967783242
+            ],
+            "eta_rate_lower": 2.2238429581321778e-05
+          },
+          {
+            "age": 5,
+            "bare_change": 0.041501195760339754,
+            "centred_change": 0.03167602934334683,
+            "next_flow": 0.03168608674398344,
+            "flux_term": 0.013311963547766358,
+            "seam_only_bounds": [
+              0.04322885248436817,
+              0.04634628095099298
+            ],
+            "corrected_change": 0.04498799289111319,
+            "phase_weighted_change": 0.049921740722937084,
+            "largest_visibility_slope": 0.0007324772920490315,
+            "estimated_from_disks": [
+              0.059311359499571004,
+              0.06139953569777215
+            ],
+            "fraction_of_current": [
+              1.318381987903426,
+              1.3647982884317753
+            ],
+            "cross_cut_fraction": 0.0464163005283492,
+            "eta_volume_required": [
+              -0.2282093221585321,
+              -0.2362438922435849
+            ],
+            "eta_rate_lower": 3.471794596306843e-05
+          },
+          {
+            "age": 6,
+            "bare_change": 0.0731872825043232,
+            "centred_change": 0.057344239132331484,
+            "next_flow": 0.016047885040605264,
+            "flux_term": 0.007438470630871498,
+            "seam_only_bounds": [
+              0.06368355922034552,
+              0.06539416940282551
+            ],
+            "corrected_change": 0.06478270976320297,
+            "phase_weighted_change": 0.0718873066410294,
+            "largest_visibility_slope": 0.0041046845686509145,
+            "estimated_from_disks": [
+              0.08518859780700075,
+              0.08832389816647962
+            ],
+            "fraction_of_current": [
+              1.314989726709278,
+              1.3633869050758387
+            ],
+            "cross_cut_fraction": 0.04839717836656075,
+            "eta_volume_required": [
+              -0.3277758649472884,
+              -0.3398394017779566
+            ],
+            "eta_rate_lower": 4.994214188988829e-05
+          }
+        ]
+      },
+      "smooth": {
+        "work": 1.0130968170615715,
+        "roughness": 0.9643908093120455,
+        "fractional_loss": 0.09686685124303551,
+        "initial": 6.645958759741893,
+        "rate": 0.1524935530647459,
+        "phase_rate": 0.15517451837351703,
+        "records": [
+          {
+            "age": 0,
+            "bare_change": 0.0,
+            "centred_change": 0.0,
+            "next_flow": -0.0448637965891816,
+            "flux_term": 0.0,
+            "seam_only_bounds": [
+              0.0,
+              0.0
+            ],
+            "corrected_change": 0.0,
+            "phase_weighted_change": 0.0,
+            "largest_visibility_slope": 0.0019689171604584427
+          },
+          {
+            "age": 1,
+            "bare_change": -0.044863796589181604,
+            "centred_change": -0.022431898294590802,
+            "next_flow": 0.05626180573429886,
+            "flux_term": 0.17492545135933676,
+            "seam_only_bounds": [
+              0.13586447937127966,
+              0.1785793749319114
+            ],
+            "corrected_change": 0.15249355306474596,
+            "phase_weighted_change": 0.15517451837351703,
+            "largest_visibility_slope": 0.0014978426113156898,
+            "estimated_from_disks": [
+              0.1572722977877019,
+              0.1585469284357795
+            ],
+            "fraction_of_current": [
+              1.031337355756456,
+              1.039695942873489
+            ],
+            "cross_cut_fraction": 0.00835858711703311,
+            "eta_volume_required": [
+              -0.6051286764503495,
+              -0.6100330084139826
+            ],
+            "eta_rate_lower": 8.964927228665665e-05
+          },
+          {
+            "age": 2,
+            "bare_change": 0.011398009145116461,
+            "centred_change": -0.01673289372203257,
+            "next_flow": 0.36661222861227116,
+            "flux_term": 0.6267071059810161,
+            "seam_only_bounds": [
+              0.5511356935378217,
+              0.7043700742269886
+            ],
+            "corrected_change": 0.6099742122589838,
+            "phase_weighted_change": 0.6206980734940681,
+            "largest_visibility_slope": 0.0007873151023442068,
+            "estimated_from_disks": [
+              0.6290106483740776,
+              0.6341479933325463
+            ],
+            "fraction_of_current": [
+              1.0312085916625788,
+              1.0396308246934525
+            ],
+            "cross_cut_fraction": 0.008422233030873631,
+            "eta_volume_required": [
+              -2.420212500726531,
+              -2.439979203438432
+            ],
+            "eta_rate_lower": 0.0003585746295131426
+          }
+        ]
+      }
+    }
+  }
+]

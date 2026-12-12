@@ -428,13 +428,14 @@ def test_reciprocal_seam_scorecard_retains_evidence_and_submission_hold():
         assert ev.report.local_link(review['source'], directory) in line
     gravity = ev.criterion(result, 'OW-26')['row_review']
     prior_gravity = ev.criterion(result, 'OW-26')['note']
-    assert 'four-stock' in gravity['reading'] and 'injected force' in gravity['reading']
+    assert 'four-stock' in prior_gravity and 'injected force' in prior_gravity
+    assert '3.1%' in gravity['reading'] and 'proper volume' in gravity['reading']
     assert '15 settings' in prior_gravity and '0.0014%' in prior_gravity
     assert '15-pair' in prior_gravity and 'order 39' in prior_gravity
     assert '2.62%' in ev.criterion(result, 'OW-26')['note']
     assert '61 faces' in ev.criterion(result, 'OW-26')['note']
     assert 'derive g without fitting' in gravity['limit'].lower()
-    assert gravity['source'].endswith('translate/mobile/balanced/NOTE.md')
+    assert gravity['source'].endswith('stationary/radiation/history/current/NOTE.md')
     assert '33 placements' in prior_gravity and 'matched mean' in prior_gravity
     historical = ev.criterion(result, 'OW-26')
     assert all(key in historical['note'] for key in ('inverse distance squared', '8.47', 'charge kick', 'neutral packet'))
@@ -452,9 +453,10 @@ def test_reciprocal_seam_scorecard_retains_evidence_and_submission_hold():
     assert '1,232' in clock['note']
     assert 'fresh pairs' in clock['note']
     assert '60°' in clock['note'] and 'marked pulse' in clock['note']
-    assert clock['row_review']['source'].endswith('stationary/radiation/standing/NOTE.md')
+    assert clock['row_review']['source'].endswith('stationary/radiation/history/NOTE.md')
     assert 'launch age' in clock['note']
-    assert '203' in clock['row_review']['reading'] and 'stationary delay' in clock['row_review']['reading']
+    assert '203' in clock['note'] and 'stationary delay' in clock['note']
+    assert 'four counts' in clock['row_review']['reading']
     assert '180°' in clock['note'] and 'exterior observations' in clock['note'].lower()
     assert '88 and 56' in clock['note']
     assert any(str(path).endswith('dispersion/hands.json') for path in clock['evidence'])

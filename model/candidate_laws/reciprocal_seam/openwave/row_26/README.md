@@ -1,6 +1,12 @@
 # Fixed-volume gravity test at observer 13
 
-**Partial on Reciprocal Seam · Expected 🚧.** In stationary radiation a four-stock group responds inward with an inverse-square leading term. Switching two routes cancels the response at matched work and recoil. Both settings detect a separate injected force. Establish a common inverse-square acceleration of freely moving masses independent of the marker controls. Derive G without fitting.
+**Partial on Reciprocal Seam · Expected 🚧.** Clocks and local currents recover the spreading of two free pulses without the launch sign. For the smooth pulse at two counts the two entropy estimates exceed that prediction by 3.1% and 4.0%. The conversion to proper volume remains open. Establish a common inverse-square acceleration of freely moving masses independent of the marker controls. Derive G without fitting.
+
+The [clock comparison](../row_27/phase_source/stationary/radiation/history/current/NOTE.md) recovers the [transport moment](../row_26/vacuum_release/retarded/cold/region/disk/causal/moment/NOTE.md) from local differences and one flux square where needed. It gives 0.609974 against 0.629011 and 0.634148 from entropy. This measures a change with age at fixed energy. A [continuous alternative](../row_26/vacuum_release/retarded/dispersion/recoil/pair/field/secular/NOTE.md) for two neutral groups gives an attractive fourth-order energy proportional to inverse distance to the fifth power. [Opposite probes](../row_26/vacuum_release/retarded/cold/region/disk/causal/pooled/NOTE.md) cancel the change of pooled modular cost, which excludes a purely local clock interpretation of that change.
+
+### Standing radiation
+
+In stationary radiation a four-stock group responds inward with an inverse-square leading term. Switching two routes cancels the response at matched work and recoil. Both settings detect a separate injected force.
 
 The [balanced receiver](../row_26/vacuum_release/retarded/dispersion/translate/mobile/balanced/NOTE.md) measures a common linear potential independently of the two face signals. Its reading is zero in this release. With the field running, [two neutral stars](../row_26/vacuum_release/retarded/dispersion/recoil/pair/field/NOTE.md) give opposite changes of motion at two first arrivals. The [early interior comparison](../row_26/vacuum_release/retarded/cold/region/disk/causal/NOTE.md) excludes fixing the geometry of two enclosing cuts solely from the still unchanged annulus while using the full disk entropy.
 
