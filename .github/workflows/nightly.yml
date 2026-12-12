@@ -18,6 +18,8 @@ concurrency:
 
 env:
   PYTHONUTF8: '1'
+  # python-flint is installed for the disk tests; keep SymPy on its own number types.
+  SYMPY_GROUND_TYPES: python
 
 jobs:
   lean-full:
