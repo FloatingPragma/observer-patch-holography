@@ -1,6 +1,8 @@
 # Row 27 · Local metric effects
 
-**Open on Reciprocal Seam.** At face 429 a second signal component arrives from −12.12° after the direct +30° arrival. Both the phase delay and the bearing contrast change sign with frequency. Measured routes and face gains explain the transfers. Changing the sign correlation of a material source leaves the separately marked light waveform unchanged. [Same energy, different correlations](../experiments/loop_caps/README.md) · [The later signal and its direction](../row_27/pentagon_light/optics/README.md)
+**Open on Reciprocal Seam.** The two Level 202 receivers match 2,199 further sightings at equal rates after two common sightings. In a replay one stationary observer can read both channels and their one-step separation. This calibrates a field clock. A change of proper rate or light travel from the same gravity source remains open. [Two observers and one clock signal](../row_27/catalogue_clocks/README.md)
+
+At face 429 a second signal component arrives from −12.12° after the direct +30° arrival. Both the phase delay and the bearing contrast change sign with frequency. Measured routes and face gains explain the transfers. Changing the sign correlation of a material source leaves the separately marked light waveform unchanged. [Same energy, different correlations](../experiments/loop_caps/README.md) · [The later signal and its direction](../row_27/pentagon_light/optics/README.md)
 
 Six electric pulses at face 9 predict the initial acceleration of the charge −3 packet as 0.00001271133 face spacings per squared exchange exposure. Omitting the next seam misses 26–27% of the charged response. [Read the six pulses and the held prediction](../row_27/pentagon_light/local_response/README.md)
 
