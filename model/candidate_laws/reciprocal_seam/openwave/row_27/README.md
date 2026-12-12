@@ -1,6 +1,8 @@
 # Can a switched source delay or deflect another observer’s signal?
 
-**Partial on Reciprocal Seam · Expected 🚧.** The relay predicts the Level 202 receivers’ apparent turn and delay. Four rays test a supplied weak metric. Gravitational bending and clock shift or delay on the law remain open. Separate material timing and scattering from a gravitational delay or clock shift and light bending on one measured geometry.
+**Partial on Reciprocal Seam · Expected 🚧.** Two Level 202 receivers see the same returned change as the displayed turn and lag reverse. Gravitational bending and a clock shift or delay on one calibrated signal remain open. Separate material timing and scattering from a gravitational delay or clock shift and light bending on one measured geometry.
+
+**What changes at the receivers?** A [running exchange clock](../row_27/catalogue_link/geometry/rates/NOTE.md) resolves a charge-dependent beat. On the 722-unit source, [three encounters](../row_27/catalogue_link/geometry/rates/contact/NOTE.md) change the returned signal. [Two ways of encoding the same mark](../row_27/catalogue_link/geometry/rates/contact/paired/NOTE.md) reverse both indicators without changing that reply or the first arrival. The observers can test the [shared face](../row_27/catalogue_link/geometry/rates/contact/port/NOTE.md) using the received histories alone.
 
 **Would three independent signals fix the geometry?** [The same three signals](../row_27/catalogue_link/geometry/survey/inputs/NOTE.md) calibrate two different volume readings. A local charge transfer distinguishes them. In the [four-path prediction](../row_27/catalogue_link/geometry/contour/NOTE.md) a supplied metric gives inward bending and a longer inner return. An independent survey of the stations is essential. Moving the endpoints in flat space can give both apparent signals.
 
