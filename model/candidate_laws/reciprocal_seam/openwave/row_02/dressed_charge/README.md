@@ -1,5 +1,7 @@
 # What the observer's scale reads with the electric field attached
 
+The [vacant receiver](STOCK_BALANCE.md) measures one addition relative to the average price of taking a stock from the donor. Twelve source settings give 39.986 to 40.014 exchange units with the stronger load contact. The neutral control gives the same interval. Two separated deliveries give 79.80 to 80.20 and two additions in the same receiver give 65.738 to 65.791.
+
 The [two charge patterns on the weighed line](GATEWAY_TURNS.md) reproduce all 120 signed turns when the observers pulse internal exchanges. A separate position reading resolves sixteen ports after starting from eight. The measured sign can come from controlled motion alone.
 
 The [two cells sharing the birth port](GATEWAY_PAIR.md) can retain the lower without a preparatory inward swap. After compensating the measured field price the retained energy is 2.99984 to 3.00019 neutral exchange units. Two separated preparations give 5.99982 to 6.00019. Equal exchange gains leave zero indefinitely confined weight from the same gateway.

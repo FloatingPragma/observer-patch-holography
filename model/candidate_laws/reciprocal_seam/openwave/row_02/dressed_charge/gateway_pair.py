@@ -20,6 +20,14 @@ GATES = (
     (79044831427069, (0, 2, 8), (10, 3, 1), 2, 0),
     (79044831447604, (8, 0, 2), (1, 10, 3), 2, 0),
 )
+# Source route slot, receiver slot and B's port row in the same order.
+RECEIVERS = {
+    79044080123329: (1, 0, (3, 1, 10)),
+    79044661207247: (1, 0, (1, 10, 3)),
+    79044661257994: (1, 2, (3, 1, 10)),
+    79044831427069: (1, 0, (1, 10, 3)),
+    79044831447604: (1, 1, (10, 3, 1)),
+}
 DATA = "https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/level202-r7904/"
 LDC = "https://ldc.floatingpragma.ai/LSS/data/"
 STEPS = 2**20
@@ -50,11 +58,17 @@ def verify_source(fetch):
         k = left//block
         buf = src.checked(fetch(DATA+"material/ports.u8", k*3*block, 3*block),
                           index["blocks"]["ports.u8"][k])
-        for number, ports in [(left, a), (right, h)]:
+        receiver = rows[key]["rows"][2]
+        send, receive, dest = RECEIVERS[key]
+        for number, ports in [(left, a), (right, h), (receiver, dest)]:
             p = 3*(number % block)
             src.require(number//block == k and tuple(buf[p:p+3]) == ports, "Wrong three mouths")
         item, = (r for r in raw["sources"] if r["component_id"] == key)
         b = item["original_birth_and_booking"]
+        src.require((send, receive, receiver, 3) ==
+                    tuple(b[name] for name in ("source_route_slot", "receiver_slot",
+                                               "receiver_row", "booked_outward_thirds")),
+                    "Mismatched first delivery")
         src.require((left, right, i, j, a[i], h[j]) ==
                     tuple(b[name] for name in ("source_row", "partner_row", "source_seam_slot",
                                                "second_slot", "source_birth_mouth", "partner_mouth")),
