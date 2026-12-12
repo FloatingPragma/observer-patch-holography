@@ -37,6 +37,8 @@ Sum these errors, retain the simple absolute bound from index 49 onwards and int
 
 **Precision matters.** The [receipt](paired.json) includes the absolute gain of the last electric sum in the simple polynomial truncation. Since the leading coefficient of T₂₄(4R−3) is 2²³4²⁴, that gain at pair 64,128 is about 8.95 × 10¹². The projected intervals also use exact moments. The earlier millionth-precision certificate applies only to the other filter. These bounds leave physical resolution, the large-scale limit, proper-clock calibration and horizon identity open.
 
+[One loop with five rounded readings](../action_area/FIVE.md) suffices for a one-sided upper bound on the middle pair even with an absolute error of 0.001.
+
 From RER run
 
 ~~~sh
