@@ -1,5 +1,7 @@
 # What the observer's scale reads with the electric field attached
 
+[Three services starting from zero internal energy](WEAK_ZERO.md) prepare the reference and the weighed angular excitation in the same chamber. A measures 3.41848 to 3.41943 neutral exchange units above the initial blank. One service gives the same electric change at zero internal cost on its uniform line.
+
 [The full angular minimum](WEAK_ANGULAR.md) occurs twice among the weak doublets. [A signed crossing](WEAK_CROSSING.md) separates the two copies. The prepared copy gives an inverse current slope of 35.0806 to 35.0899 in contact units. Two finite pushes reject a common sharp free mass for that same copy.
 
 [Five settings of one contact](WEAK_EXCHANGE.md) preserve both angular signs of either even line on a successful return. An unread copy of the setting destroys the entanglement. [Averaging all bearings](WEAK_SPEED.md) leaves incompatible rest energies at two pulse strengths under the sharp free velocity interpretation of the odd lines.

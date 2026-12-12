@@ -1,5 +1,7 @@
 # Row 2 · Weighing a localized charged component
 
+[A starts at zero internal exchange energy](dressed_charge/WEAK_ZERO.md) and prepares the weighed excitation with three strict comparisons on a replica. The internal reading is 3.41848 to 3.41943 neutral exchange units including preparation of the reference. The three sharp electric changes alone also admit a zero internal reading on a different protocol.
+
 There are [two weak doublets at the minimum angular price](dressed_charge/WEAK_ANGULAR.md). [Charge transfer with recovery of the original reference](dressed_charge/WEAK_CROSSING.md) selects the copy created by the service. Two independent pushes on that copy require incompatible rest energies under a sharp free interpretation.
 
 [Five settings of one contact](dressed_charge/WEAK_EXCHANGE.md) preserve both angular signs of either even line on a successful return. An unread copy of the setting destroys the entanglement. [Averaging all bearings](dressed_charge/WEAK_SPEED.md) leaves incompatible rest energies at two pulse strengths under the sharp free velocity interpretation of the odd lines.
