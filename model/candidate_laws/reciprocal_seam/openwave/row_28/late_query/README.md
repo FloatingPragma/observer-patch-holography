@@ -1,5 +1,7 @@
 # Can a late reader answer one unannounced question?
 
+A [clock test](../record_ball/recovery/vacuum/origins/README.md) uses these first receipts to bound any fixed contribution from each inlet and load.
+
 At observer 0's second update, two reports arrive through inlet 0. Offset 1597150785 reports a double and 1597151107 a single. Interchanging the answers preserves every arrival time, inlet and count of loads per time and inlet. An observer retaining the addressed reports can tell them apart.
 
 There is a conditional, quantitative test of one horizon interpretation. **Even if all arrival times, inlets and their load histograms are public, a memory of the proposed size must miss more than 8.76% of random load questions** under the full-sphere assumptions below. The question can be chosen after storage. The receiver never needs to produce a list of the entire past. This bound puts a condition on a proposed late memory. The archived prefix shows no such loss.

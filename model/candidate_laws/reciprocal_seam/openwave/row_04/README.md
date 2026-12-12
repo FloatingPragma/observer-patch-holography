@@ -1,5 +1,7 @@
 # Row 4 · Particle stability in free evolution
 
+**[Can two source signs cover the silent address?](both_parities/ADDRESSES.md)** Reverse the second opening privately and compare one sign at each source. A location silent in one preparation emits in the other. With the same flight process, exact work and fixed charge locations, two perfect signs fix the radiation and relative phases on all four outcomes. Revealing the starting side lets a controller evade both tests.
+
 **[Can one ordinary opening test every radiation line?](both_parities/README.md)** Owners 52 and 56 choose when to stop. In 98,304 simulated trials the ordinary return missed zero times. A phase change preserved every line count but caused 3,415 misses. Under exact work and address preservation, a perfect return on a blank launch fixes the radiation response on each active movement pattern. Finite precision limits the inference. A phase common to a whole pattern can escape it.
 
 **[Can eighteen delays test an entire flight?](clocked_impulses/README.md)** Compare an early and a late pulse. The simulation gave two unexpected clicks in 525,769,130 successful preparations. Only 0.680% of attempts prepare the test pulse. Combining eighteen delays covers every wait through 262,145 counts. For one calibrated quantum the simultaneous 99% lower confidence bound on retention exceeds 99.12%. The test requires a repeatable process and unchanged blank reference. It can miss a device that converts two quanta into one.

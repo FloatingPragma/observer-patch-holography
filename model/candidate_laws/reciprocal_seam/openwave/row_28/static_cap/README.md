@@ -1,5 +1,7 @@
 # OW-28 · What does the existing finite proof need?
 
+The [catalogue signal](../record_ball/recovery/vacuum/ray/README.md) supplies a finite source comparison. A [test of the recorded clock](../record_ball/recovery/vacuum/origins/README.md) separates first receipts from equal gains of the central statistical clock.
+
 A [local clock route](../record_ball/recovery/vacuum/README.md) can bypass the horizon on a stationary physical cone. The [two-copy proof](../record_ball/recovery/vacuum/detector/README.md) fixes a statistical interval. The link to measured proper durations is open.
 
 The [one-cover test](../record_ball/recovery/ports/README.md) distinguishes the two port comparisons. The [address test](../record_ball/recovery/screen/README.md) separates two assignments of directions. Both leave the proper area of one independently marked region open.

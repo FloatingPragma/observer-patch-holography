@@ -1,5 +1,7 @@
 # A round geometry from three comparisons of colour records
 
+[Archived counts](recovery/ports/cover/README.md) give one angular cover. [Two flagged arrivals](recovery/vacuum/ray/README.md) give a zero interval on a binary tag. The [journal comparison](recovery/vacuum/origins/README.md) and [thermal test](recovery/vacuum/temperature/README.md) check two proposed clocks.
+
 A [fixed detector](recovery/vacuum/detector/README.md) determines the whole local statistical interval up to scale. A [clock comparison](recovery/vacuum/README.md) gives an independent route if the same observers measure physical light and duration on this chart. [Two pulse readings](recovery/ports/turn/README.md) test the sky assignment.
 
 [A third colour](recovery/reference/README.md) recovers a fraction from transition counts. [Twelve settings](recovery/ports/README.md) give one angular cover. A [proper area](recovery/screen/README.md) and a [running clock](recovery/clock/README.md) need separate tests.

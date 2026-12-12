@@ -1,5 +1,7 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+**[28 · When can the receiver tell?](openwave/row_28/record_ball/recovery/vacuum/ray/README.md)** At 1597173456 two free field readings at count two identify the source transfer in the 64-opening test. The Far contact alone needs count three. A different source tag loses both possible answers under the same flags.
+
 ## Which changes escape the final counts?
 
 [Simulated detector readings and controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
@@ -349,6 +351,10 @@ At footprint 79044661257994 the original partner selects a lower input and obser
 [Four disjoint pairs](openwave/row_02/catalogue_balance/LISTENERS.md) reconstruct three charge transfers and check one further reading on the Level 202 charged lead. The same field changes accompany different numbers of negative singles. On [eleven other preparations](openwave/row_02/catalogue_balance/CROSSCHECK.md) the inferred source predicts the later booked receiver’s sign in all eleven cases.
 
 [Four ordinary openings](openwave/row_02/ring_reference/walls/README.md) produce local charges of both signs where neighbouring outcomes differ. Moving a negative boundary through three positions costs the same 27/704 above the uniform pattern. Four boundaries can cost the same as two. The price follows the response between openings.
+
+[A complete turn](openwave/row_02/enclosure/transport/README.md) carries −e past each of six contacts and restores every signed field reading on a Level 202 replica. The shortest such circuit uses ten booked exchanges. The [least peak field work](openwave/row_02/enclosure/transport/short/README.md) is 7/36, including the initial 1/12. The loop phase responds to an extra cost of keeping the screening pattern together. Any additional price that the single carries throughout the comparison cancels.
+
+[Five interaction readings](openwave/row_02/enclosure/coupling/README.md) recover the same 1/12 after the partner exchange and 1/9 before it. A [turn of the weak code](openwave/row_02/enclosure/turns/README.md) separates two proposed material prices only with an independently calibrated drive. [Unequal terminal counts](openwave/row_02/enclosure/residence/README.md) do not supply a difference in elapsed time on the reunited arms.
 
 [Four positions of the other negative single](openwave/row_02/enclosure/pair/RADIAL.md) isolate the central field contribution without an isolated trial. Six measured voltage differences reduce the mean 67/216 to 1/12. Two possible material prices agree on every total for these ten stocks and differ by 1/3 on the lower alone.
 

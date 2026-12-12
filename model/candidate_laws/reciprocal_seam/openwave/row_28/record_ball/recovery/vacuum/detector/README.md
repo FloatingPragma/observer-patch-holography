@@ -1,5 +1,7 @@
 # Four comparisons determine the whole two-copy detector
 
+[A free electric signal](../ray/README.md) gives a zero determinant for the specified charge tag. The same decisions against a different tag give a positive determinant.
+
 **Three zero clicks and one rate of 9/64 force every later response**
 of a fixed two-copy colour reader with the inputs below. Even at equal
 total rejection, the predicted rates on three further comparisons are

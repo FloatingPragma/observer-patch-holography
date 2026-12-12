@@ -2,6 +2,10 @@
 
 **Open · expected 🚧.** The [catalogue experiment](../row_02/catalogue_balance/README.md) identifies a negative weak single after a booked transfer. Local probes distinguish one arrival from two even when the two final route readings agree exactly. The energy of the route alone gives no rest energy. The electron, muon and tau labels predict the same records here.
 
+[A complete turn](../row_02/enclosure/transport/README.md) carries −e past each of six contacts and restores every signed field reading on a Level 202 replica. The shortest such circuit uses ten booked exchanges. The [least peak field work](../row_02/enclosure/transport/short/README.md) is 7/36, including the initial 1/12. The loop phase responds to an extra cost of keeping the screening pattern together. Any additional price that the single carries throughout the comparison cancels.
+
+[Five interaction readings](../row_02/enclosure/coupling/README.md) recover the same 1/12 after the partner exchange and 1/9 before it. A [turn of the weak code](../row_02/enclosure/turns/README.md) separates two proposed material prices only with an independently calibrated drive. [Unequal terminal counts](../row_02/enclosure/residence/README.md) do not supply a difference in elapsed time on the reunited arms.
+
 [Four positions of the other negative single](../row_02/enclosure/pair/RADIAL.md) isolate the central field contribution without an isolated trial. Six measured voltage differences reduce the mean 67/216 to 1/12. Two possible material prices agree on every total for these ten stocks and differ by 1/3 on the lower alone.
 
 [Two screened centres](../row_02/enclosure/pair/README.md) give stationary electrical work of 5/24 when sharing a neighbour and 1/6 after separation. One [screened negative](../row_02/enclosure/star/README.md) contributes 1/12. The ten-owner apparatus admits exactly one minimum among 1,260 two-centre placements. The first exchange follows a recorded booking at 1553776928. The remaining exchanges are supplied. The same field history with a double leaves the negative single’s rest energy unresolved.

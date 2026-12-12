@@ -12,6 +12,9 @@ The common electric release is `20261203-electric-seams-v1`. Each link gives the
 
 | Measurement | Result | Scope |
 |---|---|---|
+| [Charged circuit](../enclosure/transport/README.md) | Ten exchanges and four waits carry −e and return the field. The moving arm has phase −73/324 | The field predicts the phase. A price per intact pattern would change it, a price per lower cancels. |
+| [Interaction](../enclosure/coupling/README.md) | Five measured drops recover 1/9 before the booking and 1/12 after | A centre-only test would miss the difference. |
+| [Weak turn](../enclosure/turns/README.md) and [local residence](../enclosure/residence/README.md) | A supplied phase standard separates two prices. Programmed pulse counts 97 and 98 are distinguishable | Including the charge reference removes the split. The terminal hands cannot establish an unmatched wait on reunion. |
 | [Four companion placements](../enclosure/pair/RADIAL.md) | The electrical lower and upper bounds coincide at 1/12 | Two nonnegative accounting rules tie on total material and give different single prices. |
 | [Screened charge](../enclosure/star/README.md) and [pair](../enclosure/pair/README.md) | Stationary field work 1/12, separated 1/6, close 5/24 | Three compensating neighbours enter each separated reading. Replacing a single with a double is invisible electrically. |
 | [Known field increment](../enclosure/README.md) and [two outside clocks](../enclosure/clocks/README.md) | Both clocks resolve a pilot. Neither changes with an increment of 1/9 | The unaltered records rule out the required nonzero gain on these probes. |

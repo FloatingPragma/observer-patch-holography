@@ -1,5 +1,7 @@
 # Where did the electric signal reach the receiver?
 
+Keeping both contacts at [one of the pulse receivers](../../vacuum/ray/README.md) brings the source decision forward one count. A single marker hit is ambiguous.
+
 The [map comparison](../turn/README.md) predicts the seven unused bins from the signed changes on the three links and two proposed sky drawings.
 
 **Five local occupation readings pick out the two contacts with opposite
