@@ -8,6 +8,8 @@
 
 [Split before delivery or after return](catalogue_balance/SUPPLIER.md). The receiver distinguishes the negative single from the original double while the entire measured field history agrees. This cancels the electric part of the comparison. The source still needs an independent energy reading against an empty receiver with the same neutral partner.
 
+The [turn test on the retained lower](dressed_charge/GATEWAY_TURNS.md) gives the slow spin probabilities under controlled exchanges. Its position record rules out a passive permutation of ports for the same operation. The link to the observers’ own rotations remains open.
+
 The [two forming cells](dressed_charge/GATEWAY_PAIR.md) retain a stationary lower at all five negative gateways when their independently read electric prices are compensated. Separated clocks measure twice the single energy. Close pairs give less. The line moves when the apparatus gain changes. The [order comparison](dressed_charge/SUPPLIER_ECHO.md) identifies which other clock readings would price a lower above vacancy. [Recoil moments](dressed_charge/MOMENT_BALANCE.md) offer an independent test and exclude the measured three-site pulse interpretation.
 
 On a [four-site comparison](dressed_charge/CHARGE_SPECTRUM.md) the two stocks have identical motion too. Their single readings predict all six antisymmetric pair lines and currents at both contact strengths. Returning to the three-site lead, [recoil with all lines retained](dressed_charge/PACKET_METER.md) excludes a common translation of a free mixture even if each pulse has an unknown momentum response.

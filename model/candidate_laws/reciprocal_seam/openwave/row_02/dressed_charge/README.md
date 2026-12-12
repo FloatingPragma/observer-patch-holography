@@ -1,5 +1,7 @@
 # What the observer's scale reads with the electric field attached
 
+The [two charge patterns on the weighed line](GATEWAY_TURNS.md) reproduce all 120 signed turns when the observers pulse internal exchanges. A separate position reading resolves sixteen ports after starting from eight. The measured sign can come from controlled motion alone.
+
 The [two cells sharing the birth port](GATEWAY_PAIR.md) can retain the lower without a preparatory inward swap. After compensating the measured field price the retained energy is 2.99984 to 3.00019 neutral exchange units. Two separated preparations give 5.99982 to 6.00019. Equal exchange gains leave zero indefinitely confined weight from the same gateway.
 
 Two [independent proper waits](SUPPLIER_ECHO.md) could separate a charge from the work of its donor. The receiver clocks have no such archived readings. A [three-axis measurement](MOMENT_BALANCE.md) recovers rest energy on the free control using only histograms. Both guide settings fail its first-axis tests.

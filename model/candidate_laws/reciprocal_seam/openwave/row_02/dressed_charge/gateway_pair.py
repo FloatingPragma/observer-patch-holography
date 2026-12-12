@@ -162,15 +162,17 @@ def close_pair(gate, opening, left, right, rng):
     return dict(counts=counts, field=field, energy=[price-radius, price+radius])
 
 
-def exchange_route(gate):
+def exchange_route(gate, labels=None):
     """Compile a whole-chamber interchange into signed full swaps on the two cells."""
     _, a, h, i, j = gate
     start, peer = a[i], 12+h[j]
-    word = compact_word(gate)
+    word = compact_word(gate) if labels is None else labels
     # Pair ports with identical coefficients. Use one shared physical seam.
     edges = [(x+k, y+k) for k in (0, 12) for x, y in CELL_SEAMS]+[(start, peer)]
     order = [*np.argsort(word[:12], kind="stable")]
     targets = np.argsort(word[12:], kind="stable")+12
+    if not np.array_equal(word[order], word[targets]):
+        raise ValueError("Chamber coefficients do not match")
     route_edges = []
     for u, v in zip(order, targets, strict=True):
         paths = {int(u): []}
