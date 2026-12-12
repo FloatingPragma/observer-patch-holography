@@ -2,6 +2,8 @@
 
 **Yes, on the complete Level 1 construction, after a single ordinary opening.** Owners 1 and 3 compare where the charge went or whether their opening can be undone. Other pairs compare electric readings. Shuffling which trial belongs together leaves both sides' individual reports unchanged. It destroys a joint signal that no mixture of separate preparations can supply on the calibrated detector.
 
+**[Two appointments close the sensitivity gap](paired/README.md).** Repeat the full array test on matched copies one record apart. Under the same calibration at least one lower bound exceeds 0.00060, however late the comparison. This uses four consecutive outside appointments across separate copies.
+
 The charge stays at its original pair. The observers need to compare their records to see the signal. The result establishes a persistent correlation between a dressed material address and a field, with no extra launch filter or retained external qubit. Radiation emitted by stationary matter accounts for this result. No material flight follows.
 
 [Derivation](PROOF.md) · [Distant measurements](readings.json) · [Distant test](comparison.json) · [Array measurements](array.json) · [Array test](outside.json) · [Finite mixture inequality](Bound.lean)

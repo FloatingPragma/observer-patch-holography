@@ -91,16 +91,27 @@ def assess(r, cal, reference):
     sigma = cal["scale"]
     ds = cal["scale_error"]
     p = r["p1"]
-    cov = np.zeros((D, D))
-    cov[m.TRI] = np.array(r["stay_products"]) / r["unit"]
-    cov[(m.TRI[1], m.TRI[0])] = cov[m.TRI]
-    diagonal = np.diag(W @ cov @ W.T)
+
+    def diagonal(values):
+        cov = np.zeros((D, D))
+        cov[m.TRI] = np.array(values) / r["unit"]
+        cov[(m.TRI[1], m.TRI[0])] = cov[m.TRI]
+        return np.diag(W @ cov @ W.T)
+
+    # For independent banks supply the three upper triangles in time order.
+    # The simulated expectations for the stay arm coincide at all three settings.
+    earlier, centre, later = map(
+        diagonal, r.get("three_products", [r["stay_products"]] * 3)
+    )
     weights = np.sum(abs(W), axis=1)
-    raw = diagonal.sum() / 2
+    raw = ((1 - c * c / s**2) * centre + (earlier + later) / (2 * s**2)).sum() / 4
     eps = 1e-9
     delta = eps * np.sum(weights**2 * (abs(1 - c * c / s**2) + 1 / s**2)) / 4
     upper = (raw + delta) * (sigma + ds) - D * (1 - p - eps) / 2 + 1e-7
-    if not 0 <= upper < 0.0001 or np.max(abs(diagonal * sigma - (1 - p))) > 1e-5:
+    if (
+        not 0 <= upper < 0.0001
+        or np.max(abs(np.array([earlier, centre, later]) * sigma - (1 - p))) > 1e-5
+    ):
         raise ValueError("stay calibration")
     out = {}
     for n, pairs in r["signs"].items():
