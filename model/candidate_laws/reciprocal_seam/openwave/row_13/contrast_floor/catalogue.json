@@ -1,0 +1,131 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "stocks": {
+    "level202-r2582": {
+      "manifest": "51ae4864b4f0fc8c6ad85a5cbd39d03dea83904c1167f4027500914d001621f1",
+      "index": "926ecf61d208aa5a712e8ddd6b269668f2158bccc6054adec3be5f6c1f035467",
+      "upper": 1429457,
+      "lower": 1430433,
+      "colour": 4286417,
+      "residual": -4882,
+      "balancing_ratio": "1430433/4286417"
+    },
+    "level202-r3000": {
+      "manifest": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "index": "eb8826f65cdddb4ba9e4ab87fb5546a6d6f382f58b66cd689ca2db0407d3873c",
+      "upper": 1930234,
+      "lower": 1931082,
+      "colour": 5785970,
+      "residual": -7276,
+      "balancing_ratio": "965541/2892985"
+    },
+    "level202-r7904": {
+      "manifest": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+      "index": "f317b1025e33b4aaa0108a3c5a7ee094f1495b5dd83f7bbf5b4c032225f8863e",
+      "upper": 13388371,
+      "lower": 13388705,
+      "colour": 40172245,
+      "residual": 6130,
+      "balancing_ratio": "2677741/8034449"
+    }
+  },
+  "inputs": {
+    "quark-rims-census": "eedb274f3aa986b883557b14e1624b1ead577c3ebacc021f31a1ceebc5d497dc",
+    "identity-audit": "3e11f3d5b5a18586b61a5c7c857e8f9c4a103a9a0a60483acf33ed35f8663e56",
+    "triple-phase": "b87e3b13ec4d2e465b7b23073ba68e69a670756c35538f86ae244f87b69ba07b",
+    "quark-rims": "117c48aaac7bbd20854e5a93f128ac964b126b829e46bb2798e496226f366311",
+    "rim-transfer": "0abde1f0105b666ac84129a22cdb63b3670795d8cbe5b63c1dca825b03175889"
+  },
+  "rim_counts": {
+    "footprints": 3668264,
+    "isolated_dipoles": 3359689,
+    "incident_faces": 6719378,
+    "fully_read_faces": 3432011,
+    "faces_passing_at_both_ends": 278144,
+    "fully_read_faces_passing_at_both_ends": 145781
+  },
+  "distinct_dipoles": 272561,
+  "strict": [
+    {
+      "first_charge_thirds": -3,
+      "second_charge_thirds": 0,
+      "seams": 2002180
+    },
+    {
+      "first_charge_thirds": 0,
+      "second_charge_thirds": -3,
+      "seams": 2005506
+    }
+  ],
+  "three_contacts_component": 79044096602096,
+  "witness": {
+    "component": 79044077650042,
+    "face": 4077649980,
+    "paths": {
+      "lower": {
+        "rows": [
+          40,
+          228,
+          248
+        ],
+        "charges_thirds": [
+          -3,
+          1,
+          1
+        ],
+        "retained_pair_sum_thirds": 2,
+        "three_station_sum_thirds": -1
+      },
+      "upper": {
+        "rows": [
+          52,
+          20,
+          200
+        ],
+        "charges_thirds": [
+          0,
+          1,
+          1
+        ],
+        "retained_pair_sum_thirds": 2,
+        "three_station_sum_thirds": 2
+      }
+    },
+    "exit": [
+      248,
+      251
+    ]
+  },
+  "bounds_by_charge": [
+    {
+      "arbitrary_regrouping": 4,
+      "actual_triples": {
+        "words": 6,
+        "maximum_neighbours": 3
+      },
+      "read_both_signs": {
+        "words": 3,
+        "maximum_neighbours": 2
+      },
+      "free_positive_control": {
+        "words": 81,
+        "maximum_neighbours": 8
+      }
+    },
+    {
+      "arbitrary_regrouping": 4,
+      "actual_triples": {
+        "words": 6,
+        "maximum_neighbours": 3
+      },
+      "read_both_signs": {
+        "words": 3,
+        "maximum_neighbours": 2
+      },
+      "free_positive_control": {
+        "words": 81,
+        "maximum_neighbours": 8
+      }
+    }
+  ]
+}
