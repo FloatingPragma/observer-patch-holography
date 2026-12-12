@@ -1,5 +1,12 @@
 # What the 31 OpenWave grades measure
 
+## Which conclusions survive a change of reference?
+
+* **04 · Demonstrated on radiation, expected ⚠️.** [Eighteen delays](row_04/clocked_impulses/README.md) cover every wait through 262145. On the stated calibrations and the same repeatable process with a stationary blank, the simulation gives a simultaneous 99% lower confidence bound above 99.12% for one quantum. Lean checks the composition of errors for an isometry. Preparing the pulses and interpreting them as single quanta require calibrated instruments and the ground convention.
+* **13 · Partial, expected ⚠️.** [A moving companion](row_13/mobile_partner/README.md) leaves the two-price exclusion intact on layout A. UL and UU keep the exclusion even with all ten holders moving provided the three groups and their net charge survive. The silent loss of a neutral member remains possible.
+* **14 · Partial, expected 🚧.** [The measured response](row_14/partner_reference/README.md) to moving only the balancing stock gives a positive lower bound on the neutral excess stationary work under the stated decomposition. Seven positions identify a unique stationary contribution. An extra cost per stock leaves all these tests unchanged.
+* **23 · Partial, expected 🚧.** [Exactly balanced charge transfers](row_23/closed_price/README.md) use only bridges in the minimum inventory. The price is a preparation requirement. The ordinary line changes occur at release. A controlled phase can reverse a sign while conserving work, so the unchanged counts by themselves cannot exclude such a change.
+
 ## Which inferences survive a change of apparatus?
 
 * **04 · Demonstrated on radiation, expected ⚠️.** [Measure first](row_04/receiver_first/README.md) at 52–56. The two signed products recover the incoming comparison without holding a restored source. With a supplied oscillator the predicted all-pass requirement gives a simultaneous 99% lower bound above 94.40% for the four addressed words even with the specified residual correction of 0.0001. This remains conditional on calibration, sample outcomes and the selected law.

@@ -1,5 +1,7 @@
 # Can a whole constituent move below the price of detaching it?
 
+**[What changes when the companion can move?](../mobile_partner/README.md)** Let the companion move. With two groups fixed, none of 29,181 detached placements on layout A fits either price of the second chart. On two outcomes the exclusion survives moving all ten holders while retaining the charge of the nine. Giving the work store intermediate prices permits 23 detached placements on one positive branch with two groups fixed. A neutral member can leave with no change in the field. General binding remains open.
+
 **Yes on two sharp outcomes of A, for one precisely limited account.** Move the two colour holders and the weak holder of the first constituent, leaving the other six and the companion in place at readout. On UL and UU an identical second chart can take up the stationary work change of moving the three to 34, 73, 75 together. No detached triple can exchange so little in either direction. B and C admit a detached result on exactly the same account as a connected one.
 
 **Changing the account changes the answer.** With ordinary exchanges booked on the first chart, a split on UL or UU can finish in five appointments keeping the mean field work below its release value at every appointment. No connected disjoint relocation can do this in five. With one extra appointment we can even book the same contacts and get identical field histories on both endings. These tests distinguish a limit on sharp exchanges from a limit on mean expenditure. They do not establish general binding.

@@ -1,5 +1,7 @@
 # Can work crossing the boundary weigh the nine?
 
+**[What can moving the companion tell us about the nine?](../partner_reference/README.md)** Move the balancing stock while keeping all nine charge cuts fixed. If the remaining field pays for that entire change and the nine pay for their cuts, the neutral nine cost at least 0.008880 more in stationary field units. Seven placements fix that contribution under the stated response rule. An unmeasured cost carried by the stocks can still reverse the mass order.
+
 **A common local comparison orders all four pairs.** After removing radiation, the stationary field work on the neutral nine exceeds that on the positive nine by **at least 0.02255**. This holds even if each shared contact divides its work differently and nonlinearly. The conditions are below. Including the entire exterior reverses the order on B.
 
 **A six-record check separates this price from recoil.** A current of work changes direction on a strip crossing the formation. Keeping just the two ends can even predict the wrong sign. Including the sides explains the full change on every ordinary branch. An extra charge exchange is detectable on a control copy. This closes a local field comparison. Identifying the measured regional work with the isolated mass of the nine remains open.

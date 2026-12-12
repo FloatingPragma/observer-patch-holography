@@ -1,5 +1,17 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+## What can a delay or a moved companion establish?
+
+[New simulated readings and controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
+
+* [04 · Can eighteen delays test an entire flight?](openwave/row_04/clocked_impulses/README.md) Compare an early and a late pulse. The simulation gave two unexpected clicks in 525,769,130 successful preparations. Only 0.680% of attempts prepare the test pulse. Combining eighteen delays covers every wait through 262,145 counts. For one calibrated quantum the simultaneous 99% lower confidence bound on retention exceeds 99.12%. The test requires a repeatable process and unchanged blank reference. It can miss a device that converts two quanta into one.
+
+* [13 and 14 · What changes when the companion can move?](openwave/row_13/mobile_partner/README.md) Let the companion move. With two groups fixed, none of 29,181 detached placements on layout A fits either price of the second chart. On two outcomes the exclusion survives moving all ten holders while retaining the charge of the nine. Giving the work store intermediate prices permits 23 detached placements on one positive branch with two groups fixed. A neutral member can leave with no change in the field. General binding remains open.
+
+* [14 · What can moving the companion tell us about the nine?](openwave/row_14/partner_reference/README.md) Move the balancing stock while keeping all nine charge cuts fixed. If the remaining field pays for that entire change and the nine pay for their cuts, the neutral nine cost at least 0.008880 more in stationary field units. Seven placements fix that contribution under the stated response rule. An unmeasured cost carried by the stocks can still reverse the mass order.
+
+* [23 · Which charge can move without a work payment?](openwave/row_23/closed_price/README.md) The cheapest preparation for a charge change in one round of exactly balanced exchanges costs 0.324124 field units. All 56,554 allowed moves at the tested inventory use bridges. A local charge reading changes without a travelling signal. The rare changes of radiation line in a separate test already occur at launch. A control preserves work and every line count while reversing a phase comparison. No intrinsic change of coupling has been established.
+
 **[28 · Which signs cover a sky?](openwave/row_28/record_ball/recovery/ports/README.md)** Observer 0 can compare twelve colour directions with a second stock. The twenty faces cover once. Weak returns give seven covers on shorter arcs. A [separate colour reference](openwave/row_28/record_ball/recovery/reference/README.md) recovers the retained fraction 5/8 from two transition rates.
 
 ## What can one receiver check before the source restarts?
