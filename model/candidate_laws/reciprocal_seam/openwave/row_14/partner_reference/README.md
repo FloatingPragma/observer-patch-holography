@@ -1,5 +1,7 @@
 # What can moving the companion tell us about the nine?
 
+**[Can a receiver set the price of the stock itself?](../stock_price/README.md)** After carriage, moving the companion with a temporary colour exchange puts the neutral excess in stationary field work at 0.177254 or more under the stated response rule. A receiver can compensate a charge price. Opposite price orderings reproduce all 904,320 held probabilities. A separately priced reference is needed to tell them apart.
+
 **A single extra placement suffices to order the stationary contributions under a measured response test.** Keep all nine charges fixed. Move the balancing stock outside them. On A the squared change of the stationary field costs **0.352088** in work units, on B **0.751093**. The neutral companion moves without a detectable field change.
 
 Suppose the nine pay at least the work their own outward sums require, and swapping the companion changes only the remaining response. The remaining work must then be large enough to support that measured change. The **neutral exceeds the positive by at least 0.008880** across both layouts and both first outcomes. Seven exterior positions fix the contribution exactly in this class. Counting just nonnegative prices at every one of the 71 positions would permit the opposite sign.

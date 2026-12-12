@@ -1,5 +1,7 @@
 # What changes when the companion can move?
 
+**[Can the owners detect a neutral replacement?](../neutral_identity/README.md)** Keep the routing fixed across four opening outcomes. Only one of 209 routing patterns passes all four charge checks. Two early occupancy reports distinguish idle, loss and replacement in the tested example. A route chosen after seeing the opening can hide a swap of identical neutral members. The 19 exchanges that carry the group require a drive. Unrestricted binding remains open.
+
 **With two groups fixed, a second chart with two sharp prices blocks every detached triple even if the companion is free to move.** On two outcomes of A the exclusion persists when every material holder may move and observers allow every regrouping with the original net charge. It still allows an intact displacement of all three members of one constituent.
 
 A store with the same maximum exchange but a free choice of rational prices gives another result. On the positive UU outcome it can fund **23** detached assignments. Ten pass even an adjacent-colour and unique positive grouping test. An upper can also leave at **zero** field cost. Three to six occupancy reports suffice to detect this failure of the original signed groups when only the two sharp prices are accessible.

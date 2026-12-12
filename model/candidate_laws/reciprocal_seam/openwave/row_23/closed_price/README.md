@@ -1,5 +1,7 @@
 # Which charge can move without a work payment?
 
+**[Can a charge hide an interaction in phase alone?](../phase_scale/README.md)** After 13 records the forward signed change is 0.079761. Two controls give 0.106491 and 0.068185 while keeping every line count unchanged. On this chart 27 exact signed readings per charge pattern on a mixed probe fix the radiation response if work and the material reports are preserved. This free process shows no added change of coupling.
+
 **A transfer at 0–16 changes the measured electric reading from −2 to +2 thirds at unchanged work.** The cheapest balanced preparation allowing a charge change by a disjoint round of full exchanges costs **0.324124484372** in the chart’s field units. Moving one compensating colour makes the same booking cost an extra 4/9. The successful transfer is silent on the travelling field. The cheaper [0.202919 standard](../local_threshold/README.md) prices readiness to open, with no requirement to balance the work of opening.
 
 **The opening and the later flight have different bills.** Across 0.324124 the rare line changes already occur at launch. There is no further conversion in flight. A second comparison distinguishes a conditional phase change that conserves work and passes *all* those line counts. The free propagation returns the unmodified phases. The tested scale belongs to preparation and supplies no onset of intrinsic running.

@@ -1,5 +1,17 @@
 # Minimal experiments named by the row solutions
 
+## Which changes escape the final counts?
+
+[Simulated detector readings and controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
+
+* [04 · Can one ordinary opening test every radiation line?](../row_04/both_parities/README.md) Owners 52 and 56 choose when to stop. In 98,304 simulated trials the ordinary return missed zero times. A phase change preserved every line count but caused 3,415 misses. Under exact work and address preservation, a perfect return on a blank launch fixes the radiation response on each active movement pattern. Finite precision limits the inference. A phase common to a whole pattern can escape it.
+
+* [13 and 14 · Can the owners detect a neutral replacement?](../row_13/neutral_identity/README.md) Keep the routing fixed across four opening outcomes. Only one of 209 routing patterns passes all four charge checks. Two early occupancy reports distinguish idle, loss and replacement in the tested example. A route chosen after seeing the opening can hide a swap of identical neutral members. The 19 exchanges that carry the group require a drive. Unrestricted binding remains open.
+
+* [14 · Can a receiver set the price of the stock itself?](../row_14/stock_price/README.md) After carriage, moving the companion with a temporary colour exchange puts the neutral excess in stationary field work at 0.177254 or more under the stated response rule. A receiver can compensate a charge price. Opposite price orderings reproduce all 904,320 held probabilities. A separately priced reference is needed to tell them apart.
+
+* [23 · Can a charge hide an interaction in phase alone?](../row_23/phase_scale/README.md) After 13 records the forward signed change is 0.079761. Two controls give 0.106491 and 0.068185 while keeping every line count unchanged. On this chart 27 exact signed readings per charge pattern on a mixed probe fix the radiation response if work and the material reports are preserved. This free process shows no added change of coupling.
+
 ## What can a delay or a moved companion establish?
 
 [New simulated readings and controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)

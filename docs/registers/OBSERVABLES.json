@@ -6506,13 +6506,15 @@
    "category": "OpenWave Recovery",
    "status": "Demonstrated",
    "what": "Particles persist under free evolution, while localized configurations in many classical field theories collapse or disperse, as Derrick's theorem shows.",
-   "why": "Interval Echo retains signed history with weight at least 0.9999994989. For Reciprocal Seam eighteen simulated delays bound one-quantum retention above 99.12% with a stationary blank and calibrated pulses. Free material motion remains open.",
+   "why": "Interval Echo retains signed history with weight at least 0.9999994989. In 98,304 simulated Reciprocal Seam trials there were zero free misses and 3,415 with a phase change. Exact transfer to all occupations requires an ideal return and work conservation.",
    "premises": [],
    "lean": [
     "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/SectorHistory.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_04/full_local_state/RankOnePersistence.lean"
    ],
    "model": [
+    "model/candidate_laws/reciprocal_seam/openwave/row_04/both_parities/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_23/phase_scale/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_04/clocked_impulses/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_23/closed_price/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_04/receiver_first/README.md",
@@ -7340,12 +7342,13 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "Protons and neutrons are stable bound states of three quarks held together by the strong force.",
-   "why": "On a two-price reference, even moving every holder excludes disconnected same-charge groupings on two outcomes of A. A neutral member can still leave with unchanged field.",
+   "why": "One of 209 common routing patterns passes all four opening tests. A conditional change can hide a swap of identical uppers. Exact isolation can prevent the carry itself.",
    "premises": [],
    "lean": [
     "model/candidate_laws/reciprocal_seam/openwave/row_13/BindingBridge.lean"
    ],
    "model": [
+    "model/candidate_laws/reciprocal_seam/openwave/row_13/neutral_identity/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_13/mobile_partner/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_13/carried_groups/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_13/relocation_work/README.md",
@@ -7403,13 +7406,15 @@
    "category": "OpenWave Recovery",
    "status": "Open",
    "what": "The neutron is slightly heavier than the proton and has a positive core with a negative outer charge distribution.",
-   "why": "Moving the companion gives a positive lower bound on neutral excess stationary work if the remaining response carries the entire change. An unmeasured stock price still defeats an isolated mass comparison.",
+   "why": "On carried groups the stationary work comparison gives at least 0.177254 neutral excess under the response rule. A compensating receiver hides a price offset that reverses the total order.",
    "premises": [],
    "lean": [
     "Lean/Screen/NeutralClusterEnergy.lean",
     "model/candidate_laws/interval_echo/openwave/row_14_profile/recoil_radius/RecoilRadius.lean"
    ],
    "model": [
+    "model/candidate_laws/reciprocal_seam/openwave/row_14/stock_price/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_13/neutral_identity/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_14/partner_reference/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_13/mobile_partner/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_14/boundary_recoil/README.md",
@@ -8096,13 +8101,14 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "Measured couplings change with the energy scale of the probe, with structure that sets in at the size of the scatterer.",
-   "why": "Exactly balanced charge transfers in the minimum inventory use bridges. A phase test distinguishes equal-count alternatives. The ordinary flight shows no extra coupling.",
+   "why": "Two phase changes evade line counts but alter the signed signal at 52–56. On isolated work sectors the mixed probe fixes the ordinary rotation. It shows no added change of coupling.",
    "premises": [],
    "lean": [
     "model/candidate_laws/interval_echo/openwave/row_23_coupling/free_bath/SignedMoments.lean",
     "model/candidate_laws/interval_echo/openwave/row_23_coupling/relaxed_charge/StaticWork.lean"
    ],
    "model": [
+    "model/candidate_laws/reciprocal_seam/openwave/row_23/phase_scale/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_23/closed_price/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_23/local_threshold/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_23/delayed_work/README.md",

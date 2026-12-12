@@ -1,5 +1,10 @@
 # Reciprocal Seam OpenWave row programme
 
+## What could break the remaining ambiguities?
+
+1. **13 and 14.** Check [the first occupancy report](row_13/neutral_identity/README.md) without disclosing which opening occurred. Seek a common counter record that follows the same nine through release and prices the carrier. A [compensating register](row_14/stock_price/README.md) makes identical terminal readings compatible with opposite assigned mass orders. A comparison must fix its charge-dependent price independently or measure recoil of the same group.
+2. **04 and 23.** [Ordinary launches](row_04/both_parities/README.md) test all occupations at exact precision on an active movement record. The [mixed probe](row_23/phase_scale/README.md) also tests an inactive address. Compare phases between addresses on the same preparations and require a measured energy budget for material exchanges. In any driven scale comparison hold the charged source fixed, vary the controller cadence independently and identify which sets the onset.
+
 ## Which signal can distinguish the remaining alternatives?
 
 1. **13 and 14.** [Allow all ten holders to move](row_13/mobile_partner/README.md) but follow the charge, load and colour tag of each group. Test whether a neutral loss can be distinguished from a change of partners by a direct local report at fixed total work. Apply the [companion test](row_14/partner_reference/README.md) to shared records of that same event. A price of the stocks independent of the field would distinguish rest work from the identified stationary contribution.
