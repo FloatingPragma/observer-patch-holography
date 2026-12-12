@@ -1,6 +1,12 @@
 # Row 27 · Local metric effects
 
-**Partial on Reciprocal Seam · Expected 🚧.** One positive exterior coefficient predicts both delay and inward bending even while it changes. Direct ray tracing checks this on a supplied metric. The exterior and clock calibration on the law remain open. Separate material timing and scattering from a gravitational delay or clock shift and light bending on one measured geometry.
+**Partial on Reciprocal Seam · Expected 🚧.** The cold optical response would give the delay and bend of one weak spherical mass under a static continuation. Light alone leaves the clock rate undetermined. A common source, proper clocks and spatial survey remain open. Separate material timing and scattering from a gravitational delay or clock shift and light bending on one measured geometry.
+
+The [packet comparison](../row_27/phase_source/stationary/medium/autonomous/flight/recoil/NOTE.md) gives a common first-order optical coefficient but opposite drift signs on rotating a pair of separating waves. In the separate [standing bath](../row_27/phase_source/stationary/radiation/optical_mass/NOTE.md), all 15 delays are positive. Changing the filter can reverse the turn, and marks sent eight counts apart remain eight apart. [One independent spatial interval](../row_26/vacuum_release/retarded/cold/region/disk/causal/shell/optical/NOTE.md) would separate the optical and release coefficients in a static spherical reconstruction.
+
+### A moving source
+
+One positive exterior coefficient predicts both delay and inward bending even while it changes. Direct ray tracing checks this on a supplied metric. The exterior and clock calibration on the law remain open.
 
 The [two endpoint bearings](../row_26/vacuum_release/retarded/cold/region/disk/causal/shell/LIGHT.md) and the proper round trip have positive response kernels on a spherical exterior with vanishing rest and normal Einstein components. The [same coefficient](../row_26/vacuum_release/retarded/cold/region/disk/causal/shell/NOTE.md) sets the inverse-square release. The charged detector below tests a different, material response on the law.
 

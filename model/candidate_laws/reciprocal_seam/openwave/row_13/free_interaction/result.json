@@ -1,0 +1,494 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "drive_sha256": "6a1f9ad301ed7441802489a885012b197c5fb647d4bc480dfe17dafaf08e4cb8",
+  "waits": [
+    1,
+    16,
+    256,
+    4096,
+    65536
+  ],
+  "slots": [
+    [
+      0,
+      1,
+      3,
+      4
+    ],
+    [
+      3,
+      5,
+      6,
+      7
+    ],
+    [
+      6,
+      8,
+      0,
+      2
+    ],
+    [
+      1,
+      2,
+      4,
+      5
+    ]
+  ],
+  "unit": 1000000000000,
+  "error_pp12": 100000,
+  "single_inputs": 45,
+  "strict_changes": [
+    [
+      -3,
+      0
+    ],
+    [
+      0,
+      3
+    ]
+  ],
+  "neutral": {
+    "launch": {
+      "input_radius_pp12": 290908263,
+      "detector_pp12": 581816525,
+      "visibility_pp12": 999417591081,
+      "phase_error_pp12": 423385,
+      "records": [
+        {
+          "words": [
+            2,
+            11,
+            29,
+            38
+          ],
+          "scale": 16,
+          "mixed_pp12": -47199628526,
+          "phase_pp12": 13985075119
+        },
+        {
+          "words": [
+            0,
+            3,
+            18,
+            21
+          ],
+          "scale": 16,
+          "mixed_pp12": 117444426597,
+          "phase_pp12": -34798348621
+        },
+        {
+          "words": [
+            1,
+            55,
+            7,
+            61
+          ],
+          "scale": 16,
+          "mixed_pp12": -142715821928,
+          "phase_pp12": 42286169460
+        },
+        {
+          "words": [
+            38,
+            47,
+            65,
+            74
+          ],
+          "scale": 16,
+          "mixed_pp12": -133890037245,
+          "phase_pp12": 39671122147
+        }
+      ],
+      "decoded": [
+        6,
+        20,
+        9,
+        10,
+        11,
+        36,
+        37,
+        39,
+        78
+      ],
+      "connected": true,
+      "possible_quartets": [
+        40,
+        16,
+        12
+      ],
+      "coarse": 9,
+      "coarse_connected": 1,
+      "coarse_intact": 1,
+      "prediction_pp12": -133890037245
+    },
+    "together": {
+      "input_radius_pp12": 413629786,
+      "detector_pp12": 82177400,
+      "visibility_pp12": 999172497981,
+      "phase_error_pp12": 239270,
+      "records": [
+        {
+          "words": [
+            2,
+            11,
+            29,
+            38
+          ],
+          "scale": 16,
+          "mixed_pp12": -8411562762,
+          "phase_pp12": 2492314893
+        },
+        {
+          "words": [
+            0,
+            3,
+            18,
+            21
+          ],
+          "scale": 16,
+          "mixed_pp12": 141511788100,
+          "phase_pp12": -41929418696
+        },
+        {
+          "words": [
+            1,
+            55,
+            7,
+            61
+          ],
+          "scale": 16,
+          "mixed_pp12": 53366370549,
+          "phase_pp12": -15812257940
+        },
+        {
+          "words": [
+            38,
+            47,
+            65,
+            74
+          ],
+          "scale": 16,
+          "mixed_pp12": 106790989795,
+          "phase_pp12": -31641774754
+        }
+      ],
+      "decoded": [
+        34,
+        75,
+        73,
+        13,
+        33,
+        35,
+        10,
+        36,
+        74
+      ],
+      "connected": true,
+      "possible_quartets": [
+        24,
+        8,
+        20
+      ],
+      "coarse": 10,
+      "coarse_connected": 1,
+      "coarse_intact": 1,
+      "prediction_pp12": 106790989795
+    },
+    "apart": {
+      "input_radius_pp12": 363572502,
+      "detector_pp12": 87002695,
+      "visibility_pp12": 999272655763,
+      "phase_error_pp12": 195591,
+      "records": [
+        {
+          "words": [
+            2,
+            11,
+            29,
+            38
+          ],
+          "scale": 16,
+          "mixed_pp12": -85839201041,
+          "phase_pp12": 25433837346
+        },
+        {
+          "words": [
+            0,
+            3,
+            18,
+            21
+          ],
+          "scale": 16,
+          "mixed_pp12": 14258757309,
+          "phase_pp12": -4224816980
+        },
+        {
+          "words": [
+            1,
+            55,
+            7,
+            61
+          ],
+          "scale": 16,
+          "mixed_pp12": 140422651247,
+          "phase_pp12": -41606711481
+        },
+        {
+          "words": [
+            38,
+            47,
+            65,
+            74
+          ],
+          "scale": 16,
+          "mixed_pp12": -24574823537,
+          "phase_pp12": 7281429196
+        }
+      ],
+      "decoded": [
+        9,
+        78,
+        37,
+        36,
+        10,
+        74,
+        6,
+        7,
+        20
+      ],
+      "connected": false,
+      "possible_quartets": [
+        12,
+        20,
+        12
+      ],
+      "coarse": 4,
+      "coarse_connected": 0,
+      "coarse_intact": 1,
+      "prediction_pp12": -24574823537
+    }
+  },
+  "positive": {
+    "launch": {
+      "input_radius_pp12": 279652391,
+      "detector_pp12": 559304781,
+      "visibility_pp12": 999440147781,
+      "phase_error_pp12": 391247,
+      "records": [
+        {
+          "words": [
+            0,
+            9,
+            27,
+            36
+          ],
+          "scale": 4,
+          "mixed_pp12": -47199628526,
+          "phase_pp12": 3496268780
+        },
+        {
+          "words": [
+            1,
+            4,
+            19,
+            22
+          ],
+          "scale": 4,
+          "mixed_pp12": 117444426597,
+          "phase_pp12": -8699587155
+        },
+        {
+          "words": [
+            2,
+            56,
+            8,
+            62
+          ],
+          "scale": 4,
+          "mixed_pp12": 1182633932,
+          "phase_pp12": -87602513
+        },
+        {
+          "words": [
+            36,
+            45,
+            63,
+            72
+          ],
+          "scale": 4,
+          "mixed_pp12": -97687000862,
+          "phase_pp12": 7236074138
+        }
+      ],
+      "decoded": [
+        6,
+        20,
+        7,
+        10,
+        11,
+        36,
+        37,
+        39,
+        78
+      ],
+      "connected": true,
+      "possible_quartets": [
+        40,
+        16,
+        16
+      ],
+      "coarse": 18,
+      "coarse_connected": 1,
+      "coarse_intact": 1,
+      "prediction_pp12": -97687000862
+    },
+    "together": {
+      "input_radius_pp12": 355873432,
+      "detector_pp12": 87002695,
+      "visibility_pp12": 999288060781,
+      "phase_error_pp12": 188705,
+      "records": [
+        {
+          "words": [
+            0,
+            9,
+            27,
+            36
+          ],
+          "scale": 4,
+          "mixed_pp12": -40667598015,
+          "phase_pp12": 3012414668
+        },
+        {
+          "words": [
+            1,
+            4,
+            19,
+            22
+          ],
+          "scale": 4,
+          "mixed_pp12": -116352202315,
+          "phase_pp12": 8618681653
+        },
+        {
+          "words": [
+            2,
+            56,
+            8,
+            62
+          ],
+          "scale": 4,
+          "mixed_pp12": -198413375660,
+          "phase_pp12": 14697287086
+        },
+        {
+          "words": [
+            36,
+            45,
+            63,
+            72
+          ],
+          "scale": 4,
+          "mixed_pp12": 13747403365,
+          "phase_pp12": -1018326175
+        }
+      ],
+      "decoded": [
+        20,
+        78,
+        79,
+        36,
+        10,
+        39,
+        9,
+        11,
+        6
+      ],
+      "connected": true,
+      "possible_quartets": [
+        20,
+        12,
+        44
+      ],
+      "coarse": 3,
+      "coarse_connected": 1,
+      "coarse_intact": 1,
+      "prediction_pp12": 13747403365
+    },
+    "apart": {
+      "input_radius_pp12": 350547799,
+      "detector_pp12": 87002695,
+      "visibility_pp12": 999298716737,
+      "phase_error_pp12": 184011,
+      "records": [
+        {
+          "words": [
+            0,
+            9,
+            27,
+            36
+          ],
+          "scale": 4,
+          "mixed_pp12": -1182633932,
+          "phase_pp12": 87602513
+        },
+        {
+          "words": [
+            1,
+            4,
+            19,
+            22
+          ],
+          "scale": 4,
+          "mixed_pp12": 127299241440,
+          "phase_pp12": -9429573440
+        },
+        {
+          "words": [
+            2,
+            56,
+            8,
+            62
+          ],
+          "scale": 4,
+          "mixed_pp12": -134395608704,
+          "phase_pp12": 9955230274
+        },
+        {
+          "words": [
+            36,
+            45,
+            63,
+            72
+          ],
+          "scale": 4,
+          "mixed_pp12": -142643724745,
+          "phase_pp12": 10566201833
+        }
+      ],
+      "decoded": [
+        7,
+        6,
+        20,
+        37,
+        78,
+        39,
+        11,
+        10,
+        8
+      ],
+      "connected": false,
+      "possible_quartets": [
+        16,
+        16,
+        24
+      ],
+      "coarse": 11,
+      "coarse_connected": 0,
+      "coarse_intact": 1,
+      "prediction_pp12": -142643724745
+    }
+  }
+}

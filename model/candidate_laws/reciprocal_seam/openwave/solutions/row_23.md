@@ -1,5 +1,7 @@
 # Row 23 · Running coupling
 
+**[Can observers measure the price of one charged source?](../row_23/charge_origin/README.md)** At holder 10, three exchanges costing 1/18 each recover a field price of 1/6 if the cost is a sum over contacts. A similar calibration works at 44 of 53 centres without changing the inventory. A separate price for each colour can mimic the remaining strength change. The comparisons still leave the rest mass and the onset of a change in strength open.
+
 **[When does the cheapest local charge become visible outside?](../row_23/charged_standard/README.md)** The lowest balanced charge pattern costs 1/6 in field work. An outside visitor sees no change in the exchange bill. At the next price, 0.202919, moving one charge exposes a response. The 267 comparisons constrain 78 of 79 possible variations in strength. The last one looks like a cost for each charge. The measured contrasts agree with a constant strength. Neither price establishes a charged rest mass.
 
 **[What changes when one pair reads a record later?](../row_23/scale_response/README.md)** Stagger two readings by one record. At six records the measured phase in the simulation changes from −0.017861 radians to +0.017861 when the order reverses. Reading together hides the effect. Both pair comparisons recover one relative strength across 26 frequencies. The detector catches a deliberately increasing strength. A change confined to stationary prices could escape this test.

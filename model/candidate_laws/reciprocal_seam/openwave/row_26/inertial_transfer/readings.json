@@ -1,0 +1,126 @@
+{
+  "charts": [
+    {
+      "relative_cut": null,
+      "dimension": 2,
+      "work": 24.0,
+      "contrast": 24.0,
+      "odd": 0.0,
+      "curvature": 0.25,
+      "inertia": 4.0,
+      "adjacent_probability": null,
+      "predicted_slope": -6.0,
+      "odd_only_384_192": 0.0,
+      "pooled_velocity_slopes": [
+        {
+          "period": 96,
+          "exposure": 8,
+          "slope": -5.995424
+        },
+        {
+          "period": 192,
+          "exposure": 48,
+          "slope": -5.998269
+        },
+        {
+          "period": 384,
+          "exposure": 192,
+          "slope": -5.999072
+        }
+      ]
+    },
+    {
+      "relative_cut": 2,
+      "dimension": 18,
+      "work": 33.881955692,
+      "contrast": 32.11182983,
+      "odd": 1.77012586,
+      "curvature": 0.007501992,
+      "inertia": 133.297938,
+      "adjacent_probability": 0.993010636,
+      "predicted_slope": -0.25418215,
+      "odd_only_384_192": -0.013274,
+      "pooled_velocity_slopes": [
+        {
+          "period": 96,
+          "exposure": 8,
+          "slope": -0.252922
+        },
+        {
+          "period": 192,
+          "exposure": 48,
+          "slope": -0.253984
+        },
+        {
+          "period": 384,
+          "exposure": 192,
+          "slope": -0.254147
+        }
+      ]
+    },
+    {
+      "relative_cut": 4,
+      "dimension": 45,
+      "work": 33.881948685,
+      "contrast": 32.11186273,
+      "odd": 1.77008595,
+      "curvature": 0.007503749,
+      "inertia": 133.266723,
+      "adjacent_probability": 0.993008579,
+      "predicted_slope": -0.25424163,
+      "odd_only_384_192": -0.01328,
+      "pooled_velocity_slopes": [
+        {
+          "period": 96,
+          "exposure": 8,
+          "slope": -0.252967
+        },
+        {
+          "period": 192,
+          "exposure": 48,
+          "slope": -0.254025
+        },
+        {
+          "period": 384,
+          "exposure": 192,
+          "slope": -0.254214
+        }
+      ]
+    },
+    {
+      "relative_cut": 8,
+      "dimension": 135,
+      "work": 33.881948685,
+      "contrast": 32.11186274,
+      "odd": 1.77008595,
+      "curvature": 0.007503749,
+      "inertia": 133.266721,
+      "adjacent_probability": 0.993008579,
+      "predicted_slope": -0.25424163,
+      "odd_only_384_192": -0.013287,
+      "pooled_velocity_slopes": [
+        {
+          "period": 96,
+          "exposure": 8,
+          "slope": -0.252963
+        },
+        {
+          "period": 192,
+          "exposure": 48,
+          "slope": -0.254018
+        },
+        {
+          "period": 384,
+          "exposure": 192,
+          "slope": -0.254217
+        }
+      ]
+    }
+  ],
+  "uncut_5x5": {
+    "work": 33.881948679,
+    "k": "8 pi/5",
+    "exposure": 1.25,
+    "slope": -0.00940589
+  }
+}

@@ -1,5 +1,7 @@
 # Does a pulse that reaches the nine make them recoil?
 
+**[Can nine clocks put both preparations on one scale?](../common_origin/README.md)** With the companion at 9, changing one clock reverses the apparent work difference. Nine local comparisons recover the original +0.008588. With the companion at 7 the corrected result is −0.168886. The price includes the companion. A cost proportional to signed charge cancels from every complete comparison and can reverse the order for the nine alone.
+
 **A remote source excites every moving field mode. One contact inside the nine can read them all.** Across the two releases the same material detector records different mean squared phase responses in the ratio 11 to 6. The charges exchanged by the detector explain the entire difference. After the source stops, the field retains all the mean work added by the two pulse signs together. Neither core changes holders. This gives a calibrated check for a false recoil inference.
 
 **A separate prediction.** At contact 10–36 a pair of phase readings at counts 3 and 5 predicts a change of +0.020437 in the work of a single exchange at count 4. Using the uncorrected electric reading instead predicts +0.086785. These are predictions on fresh copies. The controller pays or receives the exchange work.

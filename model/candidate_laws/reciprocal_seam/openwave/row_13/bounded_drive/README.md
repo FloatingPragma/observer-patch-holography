@@ -1,5 +1,7 @@
 # Can one finite supply pay for every exchange?
 
+**[Can three phase comparisons locate all nine holders?](../free_interaction/README.md)** Hide the addresses from the analyst. Three changes in the timing of interference identify all nine holders in six simulated cases, including both splits. The detector still needs to know where to act. Even separated groups affect one another. Regrouping the same nine holders reveals an interaction missed by the nine clocks. The records distinguish the controlled moves, while free movement and binding remain open.
+
 **Yes for these four controlled routes.** Repeat the [intact transfers and split controls](../common_motion/README.md) on the same nine and outside companion. A symmetric schedule reduces the largest mean field work on the two intact routes to below 8,874 and 8,956. The previous first correction alone exceeded 680,651 and 572,174 respectively. One finite external reference design can cover all four routes, preserve combined energy exactly and keep the joint signal above 7.999999 on each. Use a fresh identical reference for each trial. The experiment establishes no source of these operations on free release.
 
 [Integer pulses](pulses.json) · [Replay](drive.py) · [Results](result.json) · [Independent histories](test_drive.py) · [Store tests](test_store.py) · [Scalar proofs](Store.lean)
