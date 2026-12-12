@@ -1,5 +1,7 @@
 # Row 29 · Electromagnetic waves (Maxwell)
 
+Coherent control across 103 charged routes gives a second orthogonal packet with identical frequency weights. Its spatial preparation and return gains differ. [What can the charge send?](../../particles/observer_census/free_modes/photon/SOURCE.md)
+
 Combining the calibrated count with 102 tests for other wave patterns gives at least 91.05% probability of one quantum in the predicted packet on selected simulated trials. [Which waves could the receiver miss?](../../particles/observer_census/free_modes/photon/ACCEPTANCE.md)
 
 Even allowing the receiver axes to rotate at each delay, equal gains for a fixed pair on the Level 202 camera would give fewer than 137 coincidences per million selected trials. The simulated lower bound exceeds 593. [What a rotating frame can explain](../../particles/observer_census/free_modes/photon/ROTATING.md)
