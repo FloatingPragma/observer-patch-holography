@@ -36,6 +36,11 @@
 
 **[27 · Which way did the signal travel?](openwave/row_27/catalogue_link/geometry/six/optical/NOTE.md)** After removing station filters, six exchange contacts resolve two independent later responses. The first arrivals and the comparison with stored work give no change in a direct bearing.
 
+## What stays after the exchanges stop?
+
+* **26 · Partial, expected 🚧.** [Six reversible exchanges](openwave/row_26/catalogue_source/transfer/support/static/NOTE.md) store an extra 1/6 of stationary field work with the neighbouring faces open. [Two three-contact probes](openwave/row_26/catalogue_source/transfer/support/static/pilot/NOTE.md) independently calibrate all six gains. [An order clock](openwave/row_26/catalogue_source/transfer/support/static/beat/NOTE.md) predicts a phase of −1/18 radian per count. This fixes the electric contribution in the declared action units. Proper strain, full stress and the response of free probes remain open.
+* **27 · Partial, expected 🚧.** [Two stations on the same static source](openwave/row_27/catalogue_link/geometry/transfer/gain/NOTE.md) resolve an injected 1/1024 change at one contact. Both return 1/108 electric phase gain per record when the field price doubles. This measures the product of elapsed time and the electric energy scale. A separate proper time calibration and a bearing remain open.
+
 ## Can clocks and message budgets identify the gravitational response?
 
 * **26 · Partial, expected 🚧.** A [restored sender](openwave/row_26/catalogue_source/transfer/joint/NOTE.md) balances entropy and capacity on two nested records. Their slope difference stays below 0.00060 for stationary pulse mixtures, below the required 0.00083 at one count of separation. A [timing control](openwave/row_26/catalogue_source/transfer/joint/phase/NOTE.md) preserves the sign of the field price. [Opening the neighbours](openwave/row_26/catalogue_source/transfer/support/NOTE.md) preserves the prepared agreement for just two readings. [Eight steps](openwave/row_26/catalogue_source/transfer/support/leak/NOTE.md) test confinement. Proper area and stress, free attraction and unfitted strength remain open.

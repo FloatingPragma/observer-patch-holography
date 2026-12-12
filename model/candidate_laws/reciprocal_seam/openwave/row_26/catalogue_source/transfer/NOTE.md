@@ -10,6 +10,8 @@ A [comparison of two nested receivers](region/NOTE.md) measures entropy and the 
 
 Three follow-ups test different assumptions. A [second independent signal](joint/NOTE.md) gives two exact message balances and a test of their physical interpretation. [Opening the adjacent faces](support/NOTE.md) permits a preparation by exchanges alone. A [running clock comparison](../../../row_27/catalogue_link/geometry/transfer/clock/NOTE.md) reveals a local electrical shift between two received marks.
 
+A [stationary charge rearrangement](support/static/NOTE.md) survives with the neighbours open. It avoids the confinement obstruction because only the static gradient changes. Separate [gain probes](support/static/pilot/NOTE.md) and a [phase measurement](support/static/beat/NOTE.md) test its electric price.
+
 ## A different source on the catalogue lead
 
 Use the [two-lower catalogue preparation](../../../row_02/enclosure/transport/transfer/reciprocal/README.md) on the [three closed hexagons](../../../row_02/light_balance/support/medium/README.md) at **1553752664**. The receiver and its neighbours can compare stocks and charge readings from release **20261203-electric-seams-v1**, run **level202-r7904**, footprint **79044661257994**, block **1486**, manifest SHA-256 **c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac**. Add 1553752000 to short addresses. The archived service left the negative lower at 664. The replay checks the earlier work comparison on that footprint against its receipt, including the held delivery to 667, with the full switch.
