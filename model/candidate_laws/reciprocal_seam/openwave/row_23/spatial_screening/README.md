@@ -70,7 +70,7 @@ At either rate the predicted screening decreases with spatial frequency.
 The shift from bin 3 to bin 2 with one stored turn depends on the exposure
 ratio. In all four cases the static and timed first half bins agree with
 the inverse-width test. These are [numerical predictions](exposure.json).
-The second timing has no separate driven bank here. At the original rate
+A [separate driven comparison](../../experiments/screening_timing/README.md) tests both timings, with a one-contact calibration and two held routes. At the original rate
 the maximum difference from the [recorded](records.json) extrapolated
 prefix responses is below 0.0000036, including both held exits. Each
 prefix can sum several columns. Changing the cutoff from 32 to 56 and

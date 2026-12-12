@@ -1,5 +1,7 @@
 # Row 20 · Electric force: the Coulomb potential
 
+[A reply on the same camera](../experiments/ranged_voltage/return_pair/README.md) reaches 1557806151 at appointments 35 and 83. Subtracting the prescribed reporting and access delays leaves 19 and 25. In this selected preparation the earlier responder reads 2.1040 and the later 0.7299. A three-appointment wait cancels. Raising the detector floor can delay or remove both reports. The clock and relay assumptions limit this comparison to the commissioned camera.
+
 [Compare a pulse with the voltage at its receiver](../experiments/ranged_voltage/README.md) In a commissioned Level 202 comparison 85 of 141 selected receivers detect a signal. Two report first responses at appointments 9 and 12 with voltages 1.228 and 0.896 against the same terminal. A common clock factor preserves this reversed order. A physical distance requires calibrated return and detector delays. A missed arrival supplies no range.
 
 A colour stock made a full circuit on Level 202 and returned to its starting owner. The forward and backward work of a separate negative tag gave a positive writer charge of about 0.3314–0.3354 times the magnitude of the negative tag’s charge. The negative tag’s bound transition shifted after one trip and returned to its original frequency after three. [Can one charged stock read the charge carried by another?](../row_12/flux_period/README.md)
