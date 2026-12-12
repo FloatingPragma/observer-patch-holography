@@ -1,5 +1,7 @@
 # What can a sealed receiver recover without another appointment?
 
+[Conditioning on observer 0’s first 7,904 updates](frontier/README.md) gives a reach above 99.7% except on a set of probability below 10⁻¹⁰⁰ under independent preparation. One isolated memory at the proposed quarter area then misses more than 9.75% of uniform late questions on the stated classes. The comparison gives no probability for a fixed seed.
+
 On both complete small releases, owner 0 and its first enrolled neighbour agree on **every addressed home load in their component**. The first empty update seals each journal. No later exchange, external input code or continuing clock is needed. At fixed inventory the uncertainty in these readings can exceed the proposed horizon count even when a receiver is given all the load totals.
 
 This addresses a limitation of the [serial charge reader](../charge_routes/README.md) and extends the [fully enrolled selectable-input calculation](../fixed_capacity/README.md). It tests **one premise** of [OW-28](https://github.com/openwave-labs/openwave/blob/97a9d53da034414ddb7b8cc43d15f5793e7b7114/MODELS.md#L132). It gives no identification of these native records with a physical horizon and no new value of Λ.

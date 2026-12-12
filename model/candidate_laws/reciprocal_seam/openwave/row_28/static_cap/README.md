@@ -1,5 +1,7 @@
 # OW-28 · What does the existing finite proof need?
 
+[Two relative clock responses and one horizon loss](../horizon_response/README.md) would fix the scale on the stated exterior. The [journal test](../sealed_loads/frontier/README.md) bounds how much a single isolated observer could retain at the proposed area. The physical horizon identification is open.
+
 The [catalogue signal](../record_ball/recovery/vacuum/ray/README.md) supplies a finite source comparison. A [test of the recorded clock](../record_ball/recovery/vacuum/origins/README.md) separates first receipts from equal gains of the central statistical clock.
 
 A [local clock route](../record_ball/recovery/vacuum/README.md) can bypass the horizon on a stationary physical cone. The [two-copy proof](../record_ball/recovery/vacuum/detector/README.md) fixes a statistical interval. The link to measured proper durations is open.

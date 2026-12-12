@@ -1,5 +1,7 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+**[28 · Can a pulse select one colour?](openwave/row_28/record_ball/recovery/vacuum/ray/transfer/README.md)** In a simulated follow-up to 30004791520251, one weak arrival selects a single lost home colour. Mixing partners preserves the arrival rate and changes the joint loss. The [exterior test](openwave/row_28/record_ball/capacitor/exterior/README.md) also identifies a stored mode invisible at the specified outside contacts.
+
 ## What does one more observer report settle?
 
 [Simulated detector readings and controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)

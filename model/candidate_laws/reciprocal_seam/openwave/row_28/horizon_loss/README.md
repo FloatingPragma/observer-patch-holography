@@ -1,5 +1,7 @@
 # Can two losses reveal the absolute horizon area?
 
+[One measured horizon loss](../horizon_response/README.md) and two clock responses can eliminate the source mass. A third response rules out the tested Level 202 assignment.
+
 **Yes, if observers can calibrate what the same cosmological horizon loses when a spherical source is increased.** A reference and two equal mass increments suffice when the reference is empty. The comparison needs the changes in area or in horizon entropy. Neither the total number of recoverable messages nor the absolute source mass unit enters. There is a second inversion if the starting mass is unknown.
 
 The [five-owner exchange comparison](../../row_26/vacuum_release/resonant/modular/README.md) supplies a way to test one proposed identification. Those observers have measured an exact first-order balance of two information readings with material work. **The conditional information they lose has the wrong dependence on work for a direct measurement of horizon loss.** A fourth setting on that instrument rules out the identification even allowing for a pre-existing mass, an unknown initial area and arbitrary positive constant gains. This is a Level 4 test. It leaves the Level 202 horizon and OW-28 open.
