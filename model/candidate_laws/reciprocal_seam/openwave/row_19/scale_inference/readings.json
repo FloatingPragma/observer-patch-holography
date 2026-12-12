@@ -1,0 +1,157 @@
+{
+  "guard": {
+    "release": "20261203-electric-seams-v1",
+    "manifest_sha256": {
+      "level2": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+      "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+    },
+    "receiver": [
+      1597173365,
+      14,
+      202,
+      149
+    ],
+    "receipt_sha256": "98368ed2f9f9e41cf82eec3cad06ba6a564eaaf8be56a97847e987ad3ffabc54",
+    "product_checks": [
+      {
+        "panels": 1,
+        "single_verdict_information": "2/33",
+        "signed_slope_bits": "1/66",
+        "variance_bits2": "1/264"
+      },
+      {
+        "panels": 2,
+        "single_verdict_information": "14/121",
+        "signed_slope_bits": "32/1089",
+        "variance_bits2": "1/132"
+      },
+      {
+        "panels": 3,
+        "single_verdict_information": "5960/35937",
+        "signed_slope_bits": "1025/23958",
+        "variance_bits2": "1/88"
+      }
+    ]
+  },
+  "sparc_sha256": {
+    "table1.dat": "86771a7f9f7af768ba7932dc57c6a9d81de16a287d98f4cd49bd2b4fb2a42c5c",
+    "table2.dat": "7d027e515441c6b4ebbf6aadee0327e6ad81156c4e8b151af2f6d62cb44c3962"
+  },
+  "planck_length_m": 1.616255e-35,
+  "screen_sha256": "0d2647c7614ffd88dc4b6eb29e287cfa3f5db2e6362e10c72704a5ad317eca78",
+  "whole_screen_entropy_nats": 3.369254034e+122,
+  "quality_and_inclination_galaxies": 153,
+  "sample_checks": [
+    {
+      "quoted_errors": 1,
+      "deep_rings": 1240,
+      "consistent": 119,
+      "positive_required": 119,
+      "without_deep_rings": 32,
+      "inconsistent": [
+        "CamB",
+        "D631-7"
+      ],
+      "least_information_among_positive_cases": 7.6174821025e+89
+    },
+    {
+      "quoted_errors": 3,
+      "deep_rings": 1240,
+      "consistent": 121,
+      "positive_required": 118,
+      "without_deep_rings": 32,
+      "inconsistent": [],
+      "least_information_among_positive_cases": 4.2067968708e+92
+    },
+    {
+      "quoted_errors": 5,
+      "deep_rings": 1240,
+      "consistent": 121,
+      "positive_required": 113,
+      "without_deep_rings": 32,
+      "inconsistent": [],
+      "least_information_among_positive_cases": 1.1291176213e+90
+    }
+  ],
+  "ngc3198": {
+    "single_ring_kpc": 22.12,
+    "minimum_mass_length_m": 128610919210000.0,
+    "minimum_fraction_at_twice_radius": 7.0659968924e-08,
+    "minimum_information_at_twice_radius": 2.5828717529e+99,
+    "minimum_information_at_last_ring": 6.4858568782e+99,
+    "with_whole_screen_budget": 4.2829990291e+89,
+    "allowed_fractions_one_error": [
+      {
+        "kpc": 18.13,
+        "low": 0.0,
+        "high": 1.9458666624e-07
+      },
+      {
+        "kpc": 20.05,
+        "low": 2.9839614193e-08,
+        "high": 1.8059761798e-07
+      },
+      {
+        "kpc": 22.12,
+        "low": 5.2577201968e-08,
+        "high": 1.7053866852e-07
+      },
+      {
+        "kpc": 24.03,
+        "low": 6.7487304972e-08,
+        "high": 1.6286565413e-07
+      },
+      {
+        "kpc": 26.1,
+        "low": 7.8218288428e-08,
+        "high": 1.5672250364e-07
+      },
+      {
+        "kpc": 28.16,
+        "low": 8.5944234671e-08,
+        "high": 1.5193504852e-07
+      },
+      {
+        "kpc": 30.08,
+        "low": 9.1277440548e-08,
+        "high": 1.4797918071e-07
+      },
+      {
+        "kpc": 32.14,
+        "low": 9.5231356496e-08,
+        "high": 1.4551327853e-07
+      },
+      {
+        "kpc": 34.06,
+        "low": 9.8831404229e-08,
+        "high": 1.4418254449e-07
+      },
+      {
+        "kpc": 36.12,
+        "low": 1.02392882e-07,
+        "high": 1.4313451703e-07
+      },
+      {
+        "kpc": 38.19,
+        "low": 1.0533594456e-07,
+        "high": 1.4268858566e-07
+      },
+      {
+        "kpc": 40.1,
+        "low": 1.0794494416e-07,
+        "high": 1.426530102e-07
+      },
+      {
+        "kpc": 42.17,
+        "low": 1.1059590444e-07,
+        "high": 1.4293066517e-07
+      },
+      {
+        "kpc": 44.08,
+        "low": 1.1237746567e-07,
+        "high": 1.4298881057e-07
+      }
+    ]
+  }
+}

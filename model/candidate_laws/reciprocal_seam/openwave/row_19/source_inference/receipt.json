@@ -1,0 +1,269 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": {
+    "level2": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "aperture_receipt_sha256": "98368ed2f9f9e41cf82eec3cad06ba6a564eaaf8be56a97847e987ad3ffabc54",
+  "single_panel_herald_counts": {
+    "00": 110053,
+    "01": 4068,
+    "10": 3396,
+    "11": 132
+  },
+  "source_owners": [
+    1597173349,
+    1597173351,
+    1597173357,
+    1597173354,
+    1597173365,
+    1597173370
+  ],
+  "receiver": 1597173365,
+  "single_panel_loads_4_to_8": [
+    {
+      "sign": -1,
+      "counts": [
+        2,
+        13,
+        102,
+        13,
+        2
+      ],
+      "variance": "7/22",
+      "both_extreme": "1/33",
+      "slope_bits": "-1/66"
+    },
+    {
+      "sign": 0,
+      "counts": [
+        1,
+        15,
+        100,
+        15,
+        1
+      ],
+      "variance": "19/66",
+      "both_extreme": "1/66",
+      "slope_bits": "0"
+    },
+    {
+      "sign": 1,
+      "counts": [
+        0,
+        17,
+        98,
+        17,
+        0
+      ],
+      "variance": "17/66",
+      "both_extreme": "0",
+      "slope_bits": "1/66"
+    }
+  ],
+  "level2_panels": [
+    {
+      "home": 14,
+      "owners": [
+        28,
+        31,
+        17,
+        2,
+        14,
+        22
+      ]
+    },
+    {
+      "home": 202,
+      "owners": [
+        278,
+        279,
+        284,
+        273,
+        275,
+        197
+      ]
+    },
+    {
+      "home": 149,
+      "owners": [
+        312,
+        80,
+        148,
+        36,
+        39,
+        315
+      ]
+    }
+  ],
+  "level2_two_panel": {
+    "ordered_openings": 17424,
+    "matched_groups": 2592,
+    "responsive": [
+      {
+        "electric_guard_pairs": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "summed_load": 10,
+        "words": 6
+      },
+      {
+        "electric_guard_pairs": [
+          [
+            0,
+            0
+          ],
+          [
+            -3,
+            -3
+          ]
+        ],
+        "summed_load": 12,
+        "words": 6
+      },
+      {
+        "electric_guard_pairs": [
+          [
+            -3,
+            -3
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "summed_load": 12,
+        "words": 6
+      },
+      {
+        "electric_guard_pairs": [
+          [
+            -3,
+            -3
+          ],
+          [
+            -3,
+            -3
+          ]
+        ],
+        "summed_load": 14,
+        "words": 6
+      }
+    ],
+    "conditional_vote_means": {
+      "-1": 8,
+      "1/2": 16
+    },
+    "comparisons": [
+      {
+        "homes": [
+          14,
+          202
+        ],
+        "local_slopes_bits": [
+          "1/4356",
+          "1/4356"
+        ]
+      },
+      {
+        "homes": [
+          14,
+          149
+        ],
+        "local_slopes_bits": [
+          "1/4356",
+          "1/4356"
+        ]
+      },
+      {
+        "homes": [
+          202,
+          149
+        ],
+        "local_slopes_bits": [
+          "1/4356",
+          "1/4356"
+        ]
+      }
+    ],
+    "covariance_slope": "1/2178",
+    "summed_slope_bits": "1/2178",
+    "upper_bound_bits": "1/2178",
+    "lower_bound_bits": "-1/2178",
+    "before_report_bits": "0"
+  },
+  "mathematical_products": [
+    {
+      "independent_pairs": 1,
+      "majority_bits": "1/2178",
+      "minority_bits": "-1/2178",
+      "all_positive_bits": "1/2178",
+      "repeated_pair_bits": "1/2178",
+      "unselected_bits": "0"
+    },
+    {
+      "independent_pairs": 2,
+      "majority_bits": "1/2178",
+      "minority_bits": "-1/2178",
+      "all_positive_bits": "1/1089",
+      "repeated_pair_bits": "1/2178",
+      "unselected_bits": "0"
+    },
+    {
+      "independent_pairs": 3,
+      "majority_bits": "1/1452",
+      "minority_bits": "-1/1452",
+      "all_positive_bits": "1/726",
+      "repeated_pair_bits": "1/2178",
+      "unselected_bits": "0"
+    },
+    {
+      "independent_pairs": 4,
+      "majority_bits": "1/1452",
+      "minority_bits": "-1/1452",
+      "all_positive_bits": "2/1089",
+      "repeated_pair_bits": "1/2178",
+      "unselected_bits": "0"
+    },
+    {
+      "independent_pairs": 9,
+      "majority_bits": "35/30976",
+      "minority_bits": "-35/30976",
+      "all_positive_bits": "1/242",
+      "repeated_pair_bits": "1/2178",
+      "unselected_bits": "0"
+    },
+    {
+      "independent_pairs": 16,
+      "majority_bits": "65/45056",
+      "minority_bits": "-65/45056",
+      "all_positive_bits": "8/1089",
+      "repeated_pair_bits": "1/2178",
+      "unselected_bits": "0"
+    },
+    {
+      "independent_pairs": 64,
+      "majority_bits": "9255677479508033/3170534137668829184",
+      "minority_bits": "-9255677479508033/3170534137668829184",
+      "all_positive_bits": "32/1089",
+      "repeated_pair_bits": "1/2178",
+      "unselected_bits": "0"
+    },
+    {
+      "independent_pairs": 65,
+      "majority_bits": "601619036168022145/202914184810805067776",
+      "minority_bits": "-601619036168022145/202914184810805067776",
+      "all_positive_bits": "65/2178",
+      "repeated_pair_bits": "1/2178",
+      "unselected_bits": "0"
+    }
+  ]
+}
