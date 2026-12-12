@@ -1,0 +1,429 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "mouths_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "protocol_sha256": {
+    "PROTOCOL.md": "2d2d0ac7d6eb8085361ffed287f7445483b2ad2977a31312b0ee01a21ee56a20",
+    "DIRECT.md": "503dd4c66514c15de2d1a08203f62cdd8deb6247e00519cc2c3f1ef6e71b747d"
+  },
+  "wasm_sha256": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916",
+  "reader_sha256": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+  "owners": 80,
+  "seams": 105,
+  "direct": {
+    "host_count": 537,
+    "host_tuples_sha256": "bb05d028a667774cbf1d93173c3e158ae5f16a22510dce9fc23e0d8f6239d86e",
+    "first": {
+      "centres": [
+        0,
+        4,
+        9
+      ],
+      "probe": 37,
+      "tips": [
+        [
+          3,
+          16
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          6,
+          11
+        ]
+      ],
+      "routes_to_probe": [
+        [
+          0,
+          4,
+          7,
+          6,
+          9,
+          37
+        ],
+        [
+          4,
+          7,
+          6,
+          9,
+          37
+        ],
+        [
+          9,
+          37
+        ]
+      ]
+    },
+    "first_controls": {
+      "opening_odd": "1/2",
+      "bare_colour_compensation": [
+        1,
+        2,
+        5,
+        10,
+        12,
+        13
+      ],
+      "matching_output_terms": 16
+    },
+    "words_first": 48,
+    "words_each_other": 1,
+    "independent_orientations_per_word": 4,
+    "dressed_opposites_per_word": 3,
+    "readings": {
+      "core_raw_thirds_counts_of_16": {
+        "(-1, 2, -1)": 4,
+        "(-1, 2, 2)": 4,
+        "(2, -1, -1)": 4,
+        "(2, -1, 2)": 4
+      },
+      "odd_probability": {
+        "raw": "1",
+        "copy": "1/2",
+        "symmetric": "0"
+      },
+      "common_port": "0",
+      "common_flip_given_probe": "1/9"
+    }
+  },
+  "routed": {
+    "increasing_neutral": {
+      "centres": [
+        9,
+        13,
+        5
+      ],
+      "send": [
+        37,
+        9,
+        11,
+        10,
+        13
+      ],
+      "probe": 7,
+      "readings": {
+        "core_raw_thirds_counts_of_16": {
+          "(-1, 2, -1)": 4,
+          "(-1, 2, 2)": 4,
+          "(2, -1, -1)": 4,
+          "(2, -1, 2)": 4
+        },
+        "odd_probability": {
+          "raw": "1",
+          "copy": "1/2",
+          "symmetric": "0"
+        },
+        "common_port": "0",
+        "common_flip_given_probe": "1/9"
+      }
+    },
+    "increasing_charged_by_external_lower": {
+      "centres": [
+        5,
+        9,
+        0
+      ],
+      "send": [
+        7,
+        6,
+        9
+      ],
+      "probe": 16,
+      "readings": {
+        "core_raw_thirds_counts_of_16": {
+          "(-1, 2, -1)": 4,
+          "(-1, 2, 2)": 4,
+          "(2, -1, -1)": 4,
+          "(2, -1, 2)": 4
+        },
+        "odd_probability": {
+          "raw": "1",
+          "copy": "1/2",
+          "symmetric": "0"
+        },
+        "common_port": "0",
+        "common_flip_given_probe": "1/9"
+      }
+    },
+    "decreasing_neutral": {
+      "centres": [
+        39,
+        79,
+        11
+      ],
+      "send": [
+        38,
+        39,
+        37,
+        78,
+        79
+      ],
+      "probe": 10,
+      "readings": {
+        "core_raw_thirds_counts_of_16": {
+          "(-1, 2, -1)": 4,
+          "(-1, 2, 2)": 4,
+          "(2, -1, -1)": 4,
+          "(2, -1, 2)": 4
+        },
+        "odd_probability": {
+          "raw": "1",
+          "copy": "1/2",
+          "symmetric": "0"
+        },
+        "common_port": "0",
+        "common_flip_given_probe": "1/9"
+      }
+    },
+    "decreasing_charged_by_external_lower": {
+      "centres": [
+        24,
+        1,
+        7
+      ],
+      "send": [
+        27,
+        25,
+        1
+      ],
+      "probe": 6,
+      "readings": {
+        "core_raw_thirds_counts_of_16": {
+          "(-1, 2, -1)": 4,
+          "(-1, 2, 2)": 4,
+          "(2, -1, -1)": 4,
+          "(2, -1, 2)": 4
+        },
+        "odd_probability": {
+          "raw": "1",
+          "copy": "1/2",
+          "symmetric": "0"
+        },
+        "common_port": "0",
+        "common_flip_given_probe": "1/9"
+      }
+    }
+  },
+  "internal": {
+    "absorb": {
+      "unknowns": 36,
+      "rank": 35,
+      "least_nonzero_singular_value": 2.0,
+      "wrong_tensor_residual": 5.93295879
+    },
+    "emit": {
+      "unknowns": 36,
+      "rank": 35,
+      "least_nonzero_singular_value": 2.0,
+      "wrong_tensor_residual": 6.92820323
+    },
+    "entries_aux_in_left_out_right_out_halves_coin": {
+      "0": {
+        "withhold": [],
+        "exchange": [
+          [
+            4,
+            4,
+            0,
+            2,
+            null
+          ],
+          [
+            5,
+            5,
+            0,
+            2,
+            null
+          ]
+        ],
+        "repair": [
+          [
+            6,
+            4,
+            5,
+            1,
+            0
+          ],
+          [
+            6,
+            5,
+            4,
+            -1,
+            0
+          ],
+          [
+            6,
+            4,
+            5,
+            1,
+            1
+          ],
+          [
+            6,
+            5,
+            4,
+            -1,
+            1
+          ]
+        ]
+      },
+      "6": {
+        "withhold": [],
+        "exchange": [
+          [
+            4,
+            4,
+            6,
+            2,
+            null
+          ],
+          [
+            5,
+            5,
+            6,
+            2,
+            null
+          ]
+        ],
+        "repair": [
+          [
+            0,
+            4,
+            5,
+            1,
+            0
+          ],
+          [
+            0,
+            5,
+            4,
+            -1,
+            0
+          ],
+          [
+            0,
+            4,
+            5,
+            1,
+            1
+          ],
+          [
+            0,
+            5,
+            4,
+            -1,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  "turns": {
+    "odd_no_pulses": 1.0,
+    "proper": [
+      5,
+      0,
+      3,
+      6,
+      8,
+      1,
+      2,
+      11,
+      10,
+      7,
+      4,
+      9
+    ],
+    "opposite": [
+      3,
+      2,
+      1,
+      0,
+      7,
+      6,
+      5,
+      4,
+      11,
+      10,
+      9,
+      8
+    ],
+    "signs_v_w_all": {
+      "(-1, -1)": 240,
+      "(-1, 1)": 240,
+      "(0, 0)": 360,
+      "(1, -1)": 240,
+      "(1, 1)": 240
+    },
+    "signs_v_w_enrolled": {
+      "(-1, 1)": 36,
+      "(0, 0)": 17
+    },
+    "direct_centres": {
+      "0": {
+        "order": [
+          3,
+          1,
+          10
+        ],
+        "det_v": -0.470228202,
+        "det_w": 0.760845213,
+        "odd": 0.684924639,
+        "reverse": 0.641952362,
+        "shifts_copied": 0.763481955
+      },
+      "4": {
+        "order": [
+          8,
+          0,
+          2
+        ],
+        "det_v": -0.470228202,
+        "det_w": 0.760845213,
+        "odd": 0.684924639,
+        "reverse": 0.641952362,
+        "shifts_copied": 0.848939781
+      },
+      "9": {
+        "order": [
+          10,
+          3,
+          0
+        ],
+        "det_v": 0.0,
+        "det_w": 0.0,
+        "odd": 0.933012702,
+        "reverse": 0.933012702,
+        "shifts_copied": 0.846761036
+      }
+    },
+    "controls": [
+      {
+        "order": [
+          0,
+          1,
+          6
+        ],
+        "det_v": 0.760845213,
+        "det_w": 0.470228202,
+        "odd": 0.775169028,
+        "reverse": 0.74672341,
+        "shifts_copied": 0.763481955
+      },
+      {
+        "order": [
+          0,
+          1,
+          8
+        ],
+        "det_v": 0.470228202,
+        "det_w": -0.760845213,
+        "odd": 0.840827916,
+        "reverse": 0.889907591,
+        "shifts_copied": 0.848939781
+      }
+    ]
+  }
+}

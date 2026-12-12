@@ -1,0 +1,360 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "level1_manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "sphere_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "wasm_sha256": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916",
+  "reader_sha256": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+  "impulses_sha256": "e44902a81e3275210e0fc065934b488f3a92f3b5a361a7ce7db8c5fbd17d167f",
+  "source_sites": [
+    0,
+    3,
+    16,
+    4,
+    7,
+    8,
+    9,
+    6,
+    11
+  ],
+  "known_vacancy": 1,
+  "native_exchange_columns": 49,
+  "owners": 80,
+  "seams": 105,
+  "bfs_root": 13,
+  "chords": [
+    [
+      1,
+      18
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      20,
+      78
+    ],
+    [
+      21,
+      23
+    ],
+    [
+      24,
+      27
+    ],
+    [
+      24,
+      62
+    ],
+    [
+      25,
+      66
+    ],
+    [
+      26,
+      60
+    ],
+    [
+      29,
+      70
+    ],
+    [
+      30,
+      69
+    ],
+    [
+      32,
+      35
+    ],
+    [
+      36,
+      74
+    ],
+    [
+      37,
+      39
+    ],
+    [
+      40,
+      43
+    ],
+    [
+      40,
+      44
+    ],
+    [
+      41,
+      61
+    ],
+    [
+      42,
+      60
+    ],
+    [
+      44,
+      47
+    ],
+    [
+      46,
+      64
+    ],
+    [
+      48,
+      52
+    ],
+    [
+      49,
+      51
+    ],
+    [
+      54,
+      55
+    ],
+    [
+      54,
+      57
+    ],
+    [
+      58,
+      59
+    ],
+    [
+      73,
+      75
+    ],
+    [
+      77,
+      79
+    ]
+  ],
+  "per_half_motifs": 2471,
+  "per_half_laps": 20670,
+  "per_half_exchanges": 556166,
+  "total_cycle_exchanges": 1112332,
+  "per_half_most_bookings": 59692,
+  "busiest_owner": 11,
+  "post_service_forward": [
+    {
+      "slot": 0,
+      "motifs": 228,
+      "laps": 2751,
+      "exchanges": 68254,
+      "edge_bytes_sha256": "ef322ef4503378cd21cdb6800f747a2f8c6ff8a0cbae53a8b4b9de90c753f338",
+      "reverse_edge_bytes_sha256": "582eaa895c94c6401d56e519cfe3abf5a3b1ef466d7bb11a3b58f7dce8153a84"
+    },
+    {
+      "slot": 1,
+      "motifs": 230,
+      "laps": 2770,
+      "exchanges": 65166,
+      "edge_bytes_sha256": "743f18cc9c3dc03b2b302c0f51054dd2046a082c1aa778f7403fa5065f343758",
+      "reverse_edge_bytes_sha256": "dbb8ab13760c40a727995cd269b0afbb26eadf54b97390df48fe160a22ac47d7"
+    },
+    {
+      "slot": 2,
+      "motifs": 227,
+      "laps": 2500,
+      "exchanges": 62340,
+      "edge_bytes_sha256": "b9d4c418bb21ba20160d1f66320524b3ac6dee384458f7dd250b64562de84de9",
+      "reverse_edge_bytes_sha256": "2b1aed8eaa43d8d2bfe13ceedaa0a5ce1d189cd2ed5dc7991c3149a5d521b7dc"
+    },
+    {
+      "slot": 3,
+      "motifs": 229,
+      "laps": 2391,
+      "exchanges": 61146,
+      "edge_bytes_sha256": "2eef21886af27eda4c2627dcd58442b51a639bfba6303febe7f469dea4234dea",
+      "reverse_edge_bytes_sha256": "665526052c72c74080715e8523fb4c17acc3b3c67df2bb50d9ee2b5319888288"
+    },
+    {
+      "slot": 4,
+      "motifs": 231,
+      "laps": 2012,
+      "exchanges": 51980,
+      "edge_bytes_sha256": "23255e00bf9ebf09ebde02f8049c42c842b1b9609166822c66f273cdefc5de0d",
+      "reverse_edge_bytes_sha256": "2ad8648155abeafea1a1230a5d05009ea379745bd941d7ccadbd4f53edbac006"
+    },
+    {
+      "slot": 5,
+      "motifs": 226,
+      "laps": 1901,
+      "exchanges": 52496,
+      "edge_bytes_sha256": "71787ec7099749131088e75ad6fc4e731cdf62cff5093b91bd8efc65a3121497",
+      "reverse_edge_bytes_sha256": "2cec14c3106f2d5c7e50d371f748fc2b0b6a00a22690b5662319bf84968a38c7"
+    },
+    {
+      "slot": 6,
+      "motifs": 216,
+      "laps": 1610,
+      "exchanges": 44476,
+      "edge_bytes_sha256": "1df9914ae0c0bbf2d47909bce5b5516bb71b32b38641bafae3e22aa5a87b1301",
+      "reverse_edge_bytes_sha256": "ac5367d3e872e7da1e10b51676221a1a2b11cdefeef61fb8b1483ec73a279c5d"
+    },
+    {
+      "slot": 7,
+      "motifs": 224,
+      "laps": 1420,
+      "exchanges": 41060,
+      "edge_bytes_sha256": "a40f733220164522d157ffa364eff5ee7f7c2ef6deb70ee4d9b1f125c36c9b81",
+      "reverse_edge_bytes_sha256": "bf24d2744292f6091335c38fc16cb476d27c39c8de55ef4fd1d997e52ee82e3f"
+    },
+    {
+      "slot": 8,
+      "motifs": 219,
+      "laps": 1292,
+      "exchanges": 39102,
+      "edge_bytes_sha256": "94723d3ff7b088ed80c511a02dbca248e9253a73342d1fc4b98c99eb040a44dc",
+      "reverse_edge_bytes_sha256": "2ae19cadf0caea6694a97fb4934d1f38cface5d8cf2b3a251a5cc7bb09fddda7"
+    },
+    {
+      "slot": 9,
+      "motifs": 221,
+      "laps": 1172,
+      "exchanges": 39206,
+      "edge_bytes_sha256": "82c3475e909fbd8cf03677f80b25e36b980dfefa2bfa082897cf3f96be52893f",
+      "reverse_edge_bytes_sha256": "7d3d0008050af400a0eccd967a90499811465bd3d676ad78059954053c08cd46"
+    },
+    {
+      "slot": 10,
+      "motifs": 220,
+      "laps": 851,
+      "exchanges": 30940,
+      "edge_bytes_sha256": "217b97ec0f972409df6eae5e4652ec94d6dc41ea47c1ad8a6ceda7fc2062ad81",
+      "reverse_edge_bytes_sha256": "c0aa308f8e941e2c18a6a894b20b71bbd05e87296db4edc7d7202335158ea117"
+    }
+  ],
+  "post_service_edge_bytes_sha256": "8dbc8c11e68439d7b79c9372063b9e00b7457342ec555ab86eca13097ed3e6a9",
+  "pre_service_edge_bytes_sha256": "55a272681124b5e65e05947920a4e94e8413a3d83ae8c378e390d37630af13d5",
+  "control_identical_stock_permutation": true,
+  "control_lost_cycle_edges": 15,
+  "column_replays": [
+    {
+      "source": [
+        6,
+        2,
+        3,
+        0,
+        1,
+        3,
+        6,
+        1,
+        2,
+        0
+      ],
+      "increasing_slot_order": false,
+      "increments_sha256": "1b8b89d6fd536ad3c22f31e99e9bd63db279e62959de481e6f01412e3436e2b0"
+    },
+    {
+      "source": [
+        2,
+        5,
+        3,
+        3,
+        1,
+        4,
+        1,
+        5,
+        2,
+        4
+      ],
+      "increasing_slot_order": true,
+      "increments_sha256": "dae65d245a90a19f62ddef166a77740004d2291666f50d0b301ba5a71998ad74"
+    },
+    {
+      "source": [
+        2,
+        4,
+        3,
+        3,
+        1,
+        5,
+        1,
+        4,
+        2,
+        5
+      ],
+      "increasing_slot_order": true,
+      "increments_sha256": "12ab15ca6cddeccedc13d9c6b57fca8c8602f362209bdbf756ebdeadd1f6801d"
+    }
+  ],
+  "changed_control_seams": [
+    [
+      0,
+      3,
+      1
+    ],
+    [
+      0,
+      4,
+      -1
+    ],
+    [
+      1,
+      3,
+      -1
+    ],
+    [
+      1,
+      18,
+      1
+    ],
+    [
+      4,
+      8,
+      -1
+    ],
+    [
+      8,
+      11,
+      -1
+    ],
+    [
+      10,
+      11,
+      1
+    ],
+    [
+      10,
+      13,
+      -1
+    ],
+    [
+      13,
+      15,
+      -1
+    ],
+    [
+      14,
+      15,
+      1
+    ],
+    [
+      14,
+      17,
+      -1
+    ],
+    [
+      17,
+      29,
+      -1
+    ],
+    [
+      18,
+      28,
+      1
+    ],
+    [
+      28,
+      31,
+      1
+    ],
+    [
+      29,
+      31,
+      -1
+    ]
+  ],
+  "distinct_closing_charge_histories": 162,
+  "wrong_blank_mismatched_slot_seams": 1090,
+  "wrong_blank_largest_raw_error": 468
+}

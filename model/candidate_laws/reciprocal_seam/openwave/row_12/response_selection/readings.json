@@ -1,0 +1,470 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "level1_manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "wasm_sha256": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916",
+  "electric_reader_sha256": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+  "sphere_field_sha256": "f03c0a550c047cdd0fa3a1f424bd6e8b16a0f52a26886147bb3692eb9a023f6e",
+  "chart": {
+    "owners": 80,
+    "seams": 105,
+    "faces": 27
+  },
+  "word": {
+    "eligible": 18,
+    "cost": 322,
+    "face": 3,
+    "multiplier": 18,
+    "D_squared": 1620,
+    "D_K_D": 2016,
+    "signed_edges": [
+      [
+        [
+          6,
+          18
+        ],
+        [
+          7,
+          -18
+        ],
+        [
+          10,
+          18
+        ],
+        [
+          32,
+          18
+        ],
+        [
+          37,
+          -18
+        ]
+      ],
+      [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          -2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          -2
+        ],
+        [
+          6,
+          -22
+        ],
+        [
+          7,
+          22
+        ],
+        [
+          8,
+          -2
+        ],
+        [
+          10,
+          -22
+        ],
+        [
+          13,
+          2
+        ],
+        [
+          14,
+          -2
+        ],
+        [
+          30,
+          -1
+        ],
+        [
+          31,
+          -1
+        ],
+        [
+          32,
+          -23
+        ],
+        [
+          33,
+          1
+        ],
+        [
+          34,
+          1
+        ],
+        [
+          35,
+          -1
+        ],
+        [
+          36,
+          -1
+        ],
+        [
+          37,
+          23
+        ],
+        [
+          38,
+          1
+        ],
+        [
+          39,
+          1
+        ],
+        [
+          40,
+          1
+        ],
+        [
+          41,
+          -1
+        ],
+        [
+          92,
+          1
+        ],
+        [
+          93,
+          -1
+        ],
+        [
+          95,
+          -1
+        ],
+        [
+          96,
+          1
+        ],
+        [
+          102,
+          1
+        ],
+        [
+          104,
+          -1
+        ]
+      ],
+      [
+        [
+          6,
+          18
+        ],
+        [
+          7,
+          -18
+        ],
+        [
+          10,
+          18
+        ],
+        [
+          32,
+          18
+        ],
+        [
+          37,
+          -18
+        ]
+      ]
+    ]
+  },
+  "two_forward_steps": {
+    "radians_per_squared_raw_charge": "-56/3",
+    "signals": [
+      {
+        "stock": 0,
+        "reverse_to_forward": "0",
+        "idle_to_alone": "0",
+        "in_weak_units": "0",
+        "seam_reading": "0"
+      },
+      {
+        "stock": 1,
+        "reverse_to_forward": "224",
+        "idle_to_alone": "-56/3",
+        "in_weak_units": "1/3",
+        "seam_reading": "1"
+      },
+      {
+        "stock": 2,
+        "reverse_to_forward": "224",
+        "idle_to_alone": "-56/3",
+        "in_weak_units": "1/3",
+        "seam_reading": "1"
+      },
+      {
+        "stock": 3,
+        "reverse_to_forward": "224",
+        "idle_to_alone": "-56/3",
+        "in_weak_units": "1/3",
+        "seam_reading": "1"
+      },
+      {
+        "stock": 4,
+        "reverse_to_forward": "0",
+        "idle_to_alone": "0",
+        "in_weak_units": "0",
+        "seam_reading": "0"
+      },
+      {
+        "stock": 5,
+        "reverse_to_forward": "-672",
+        "idle_to_alone": "-168",
+        "in_weak_units": "-1",
+        "seam_reading": "-3"
+      },
+      {
+        "stock": 6,
+        "reverse_to_forward": "-672",
+        "idle_to_alone": "-168",
+        "in_weak_units": "-1",
+        "seam_reading": "-3"
+      }
+    ],
+    "two_lowers": {
+      "odd_shared": "-1344",
+      "odd_separate_sum": "-1344",
+      "even_shared": "-672",
+      "even_separate_sum": "-336"
+    },
+    "missing_last_impulse_seams": [
+      [
+        6,
+        "-54"
+      ],
+      [
+        7,
+        "54"
+      ],
+      [
+        10,
+        "-54"
+      ],
+      [
+        32,
+        "-54"
+      ],
+      [
+        37,
+        "54"
+      ]
+    ],
+    "checked_histories": 31,
+    "complete_histories_restoring_all_stocks_and_field": 30,
+    "native_exchange_calls": 14024,
+    "stations": [
+      8,
+      9,
+      16
+    ],
+    "route_lengths": [
+      [
+        96,
+        144,
+        96
+      ],
+      [
+        96,
+        144,
+        96
+      ],
+      [
+        98,
+        144,
+        98
+      ]
+    ],
+    "replay_sha256": "8d90571bfcc7f3de8a588e7c63f5a0fd41e4a4857bb136d96c15a7c625b2b789",
+    "programme_sha256": "fc2ef8de1541959403f243742ef7478e7f00dd38642f9a44be1b4b37be47b05c"
+  },
+  "four_forward_steps": {
+    "signal": [
+      2,
+      4,
+      5
+    ],
+    "weak": [
+      5,
+      4,
+      2
+    ],
+    "stations": [
+      8,
+      9,
+      16
+    ],
+    "route_lengths": [
+      [
+        186,
+        198,
+        304,
+        352,
+        456
+      ],
+      [
+        456,
+        352,
+        304,
+        198,
+        186
+      ],
+      [
+        188,
+        198,
+        304,
+        352,
+        458
+      ]
+    ],
+    "checked_histories": 37,
+    "native_exchange_calls": 69674,
+    "fringes": [
+      {
+        "stock": 0,
+        "signal": "0",
+        "weak": "0",
+        "both": "0",
+        "reverse": "0"
+      },
+      {
+        "stock": 1,
+        "signal": "0",
+        "weak": "0",
+        "both": "-1008",
+        "reverse": "1008"
+      },
+      {
+        "stock": 2,
+        "signal": "0",
+        "weak": "0",
+        "both": "-1008",
+        "reverse": "1008"
+      },
+      {
+        "stock": 3,
+        "signal": "0",
+        "weak": "0",
+        "both": "-1008",
+        "reverse": "1008"
+      },
+      {
+        "stock": 4,
+        "signal": "0",
+        "weak": "0",
+        "both": "0",
+        "reverse": "0"
+      },
+      {
+        "stock": 5,
+        "signal": "0",
+        "weak": "0",
+        "both": "3024",
+        "reverse": "-3024"
+      },
+      {
+        "stock": 6,
+        "signal": "0",
+        "weak": "0",
+        "both": "3024",
+        "reverse": "-3024"
+      }
+    ],
+    "two_lowers": "6048",
+    "programme_sha256": "7d0a1a15e63810d300a268821919614258036217382f864f699a341b7393470f",
+    "replay_sha256": "acc530c206150ce82638cc923ec97219625d01a7b9a691daaab3ab1217b9be2d",
+    "missing_last_impulse_seams": [
+      [
+        6,
+        "-378"
+      ],
+      [
+        7,
+        "378"
+      ],
+      [
+        10,
+        "-378"
+      ],
+      [
+        32,
+        "-378"
+      ],
+      [
+        37,
+        "378"
+      ]
+    ]
+  },
+  "determinant_test": {
+    "weak_determinant_radians": "3024",
+    "gate_fraction": 0.110233569333,
+    "positive_weak_pulse_fraction": 0.607646660192,
+    "controls": [
+      {
+        "raw_colour": "-3",
+        "components_with_pi_6": 3,
+        "weak_reads_per_colour_in_identity_component": 3,
+        "colour_reads_per_weak_in_identity_component": 1,
+        "colour_mixture_chord": 0.0927355349
+      },
+      {
+        "raw_colour": "0",
+        "components_with_pi_6": 12,
+        "weak_reads_per_colour_in_identity_component": "circle",
+        "colour_reads_per_weak_in_identity_component": 1,
+        "colour_mixture_chord": 0.1718633058
+      },
+      {
+        "raw_colour": "1/13",
+        "components_with_pi_6": 1,
+        "weak_reads_per_colour_in_identity_component": 1,
+        "colour_reads_per_weak_in_identity_component": 13,
+        "colour_mixture_chord": 0.1619690023
+      },
+      {
+        "raw_colour": "1/2",
+        "components_with_pi_6": 12,
+        "weak_reads_per_colour_in_identity_component": 1,
+        "colour_reads_per_weak_in_identity_component": 2,
+        "colour_mixture_chord": 0.198808952
+      },
+      {
+        "raw_colour": "1",
+        "components_with_pi_6": 1,
+        "weak_reads_per_colour_in_identity_component": 1,
+        "colour_reads_per_weak_in_identity_component": 1,
+        "colour_mixture_chord": 0.0
+      },
+      {
+        "raw_colour": "2",
+        "components_with_pi_6": 12,
+        "weak_reads_per_colour_in_identity_component": 2,
+        "colour_reads_per_weak_in_identity_component": 1,
+        "colour_mixture_chord": 0.1718633058
+      },
+      {
+        "raw_colour": "3",
+        "components_with_pi_6": 6,
+        "weak_reads_per_colour_in_identity_component": 3,
+        "colour_reads_per_weak_in_identity_component": 1,
+        "colour_mixture_chord": 0.2152933204
+      },
+      {
+        "raw_colour": "13",
+        "components_with_pi_6": 1,
+        "weak_reads_per_colour_in_identity_component": 13,
+        "colour_reads_per_weak_in_identity_component": 1,
+        "colour_mixture_chord": 0.2125753353
+      }
+    ]
+  }
+}

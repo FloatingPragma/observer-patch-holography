@@ -1,0 +1,7 @@
+# Can the neighbours choose a common zero?
+
+The empty-probe branch in the first comparison agrees with transport. Changing which side of the outer strict seam held a double creates a uniform offset on all three inferred charges.
+
+Use a separate calibration independent of the choice of that branch. Every owner in the same complete component supplies a record when it is vacant. Use the home opening at initially vacant stations, the final record at vacated ones, and an extra booked movement of the probe if needed. Each owner records the sum of its own outgoing seam readings, including zeros. Ask whether one time-independent pair of opposite offsets on every enrolled edge can give zero at all those empty readings. Test all four initial double orientations. Impose no value for a colour. If the offsets exist, calibrate the initial probe by a swap into a vacancy. Check the whole signal and the three additively inferred charges including in the previously missed orientation. Use an incomplete vacancy set, a coherent shift of a link reference, a changed colour coupling and an extra parked single as falsification controls.
+
+Require an exact derivation that common calibration extends to the entire specified history and any cut on that component. Test whether the reciprocal law forces this calibration universally across other preparations or selects it here. Audit whether the inference uses a deliberately balanced inventory or a charged witness of the same table in disguise.
