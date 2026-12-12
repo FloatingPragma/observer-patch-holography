@@ -2,6 +2,8 @@
 
 **OW-02 · Open on Reciprocal Seam · expected 🚧 · hold.** The [catalogue lead](https://ldc.floatingpragma.ai/catalogue.html?run=level202-r7904&id=79044661257994) is a single negative weak component at observer **1553752664**. A detector at **1553752665** identifies that component after two booked exchanges on a replica. One such charge can give exactly the reading proposed for two separated charges. The observers can tell the cases apart by testing who received the charge. The meter that adds the two electric costs cannot tell them apart.
 
+[Which energy comparisons survive the controls?](CHECKS.md) The two local clocks agree on matched waits. Reversing a field around six observers changes the work needed to push the same charge. Selecting the lowest guide line removes the sign reversal. Using a known energy increment to calibrate that line gives a speed limit below the measured response. [Reproduce the test](CIRCULATION.md)
+
 [Split before delivery or after return](SUPPLIER.md). The receiver distinguishes the negative single from the original double while the entire measured field history agrees. This cancels the electric part of the comparison. The source still needs an independent energy reading against an empty receiver with the same neutral partner.
 
 [Question and controls](DESIGN.md) · [Terminal records](TERMINAL.md) · [Collider replay](route.mjs) · [Route readings](route.json) · [Proof](Reading.lean) · [Independent check](test_route.py)

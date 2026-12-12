@@ -2,6 +2,8 @@
 
 **The five owners establish an entropy balance and a material response.** The Einstein argument needs those readings in the proper geometry and clock units of the same region. The proof can supply the area change and the distant acceleration. Measuring either tiny effect directly is optional.
 
+**New independent calibrations.** The [contact sign](clock/NOTE.md) gives the material coefficient from the two frequency weights. Its required mean first-exit exposure is 0.129064. The [five-port timing and distance checks](clock/exit/NOTE.md) exclude the tested first marks as that calibration. The [optical power and rank tests](optical/NOTE.md) distinguish a lost port but fail to recover the required boundary cost. At other centres [two local work readings](../../../../operational_coarea/rotating_rim/return_area/NOTE.md) predict the change in angular area after conditioning on a birth. Neither experiment identifies the proper ball of the other.
+
 [Two readings](readings.json) · [Replay](check.py) · [Lean comparison](TwoReadings.lean) · [Transfer into the rest theorem](../Transfer.lean) · [Regional comparison and exterior](../../../../../experiments/static_exterior/README.md)
 
 ## One source, two independent changes

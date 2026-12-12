@@ -14,6 +14,12 @@ Rank the comparisons by how many later measurements can reuse the result, then b
 | 4 · Which constituents stay together? | The [two-round bound](row_13/coherent_exit/overlap/README.md) permits overlapping exits. Include controller work in the [one-bit disconnection](row_14/camera_release/README.md) and require a per-route budget. Test the [fixed joint score](row_14/independent_mass/README.md) through removal of the guide. | **13 and 14 first**. Retain one source definition for separation, recoil and the signed centre. A common failure would also affect 15–18, 22 and 25. |
 | 5 · Does the same measured source change proper geometry? | Use the [measured finite contrast](experiments/finite_source_response/README.md) at one fifth and one half. The same frozen error trend accompanies opposite entropy signs. Survey proper area at matched volume and ordinary stress, with combined error below 0.00104881 nats at one fifth. Include a known area change and a control revealing the exterior charge. | **26 and 27 first**, then apply the same coupling to the joint records of 19. The [static horizon implication](row_28/static_cap/README.md) for 28 needs its own horizon identification. No direct microscopic pull is needed if the finite implication closes. |
 
+### Next comparisons for 04, 13, 14 and 23
+
+1. **04 first.** The [two charge reports](row_04/released_memory/README.md) recover a phase tag at the original pair. Give the later receiver only distant records, blind the sender and compare with a fresh pair, a field-only relay and fixed storage. Require a record that follows the same material response. This identity check also matters for 02, 03, 09, 23 and 30.
+2. **13 and 14 together.** Test whether the [late local response](row_13/local_response/README.md) survives a split allowed to dissolve a triple. Use the [matched transfer clock](row_14/transfer_clock/README.md) on the same preparation. Separate the measured interaction with the outside partner before comparing recoil at two momenta. A shared additive exit price has already failed.
+3. **23 in parallel.** The [two cuts](row_23/two_cut/README.md) rule out a single response multiplied by fixed spatial weights. Change the timing of the supplied returns at fixed geometry and predict the price from the independently measured charge transitions. Require a residual tied to an independent length before crediting an intrinsic onset.
+
 ### What the second set of shared tests decides
 
 | Source and affected rows | Established on this construction | Smallest unresolved comparison |

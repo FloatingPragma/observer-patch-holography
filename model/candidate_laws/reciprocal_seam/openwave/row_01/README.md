@@ -1,5 +1,7 @@
 # Row 1 · Quantized electric charge
 
+**Which direction do the two products remember?** On all 119 corrected Z comparisons the two owners kept opposite signs. A [single material port](port_quotient/README.md) yields a whole and a zero after averaging away colour, yet its predicted signs disagree with the counts. A charge difference as small as 1/361 of the parent along Z gives the same idle sign probabilities as a whole unit. The [original receipts](port_quotient/archive.json) test the direction and leave the amount open.
+
 **One listening pair can tell whether the charge came back.** At Level 202, three successive field comparisons identify the formation, delivery and return transfers as arbitrary signed amounts. The last reading is 7/18 on return and 13/18 if the charged single stays away. The same measurements cannot tell a delivered double from a single carrying the whole charge. [Timed replay](single_listener/README.md) · [Finite implication](single_listener/Timed.lean) · [Where the instrument stops working](single_listener/GUARD.md)
 
 **No positive wait hides a split from the paired comparison.** Delay the repair until the delivery comes back. Compare the two orders at neighbouring waits against an intact exchange. The two reference readings give a positive moment of 4/27. The [all-wait proof](single_listener/WAIT.md) then guarantees a nonzero reference at every positive wait on the stated finite charts. Exact local readings distinguish every real share.

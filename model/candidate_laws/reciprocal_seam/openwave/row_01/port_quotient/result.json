@@ -1,0 +1,105 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r3000",
+  "rows_sha256": "ac7fd5a465c7db7dba96cd9bba65faa86b1dd4cee0568c6dfcdf692f71af6317",
+  "counts_sha256": "a69986ec5f8064c5199f7d46bb20cdf9b418180574fc591017bf7b5b896ff078",
+  "counts_axes": [
+    "active X,Y,Z",
+    "held X,Y,Z",
+    "total, raw opposite, corrected opposite"
+  ],
+  "counts": [
+    [
+      [
+        98,
+        46,
+        56
+      ],
+      [
+        122,
+        70,
+        60
+      ],
+      [
+        110,
+        54,
+        58
+      ]
+    ],
+    [
+      [
+        91,
+        52,
+        43
+      ],
+      [
+        124,
+        73,
+        59
+      ],
+      [
+        110,
+        58,
+        56
+      ]
+    ],
+    [
+      [
+        108,
+        63,
+        53
+      ],
+      [
+        107,
+        81,
+        45
+      ],
+      [
+        119,
+        80,
+        119
+      ]
+    ]
+  ],
+  "material": {
+    "signed_port_pairs": 12,
+    "ordered_words_in_one_average": 30,
+    "matrix_units_checked": 25,
+    "projected_generator_eigenvalues": [
+      "-1",
+      "0",
+      "1/3",
+      "1/3",
+      "1/3"
+    ],
+    "averaged_colour_pulse_modulus_squared": "(5+2 sqrt(3))/9"
+  },
+  "opposite_probabilities_XYZ": {
+    "one_fixed_port_per_trial_ZZ_max": 0.8618033988749895,
+    "equal_shifts_diagonal": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "unequal_on_Z_diagonal": [
+      0.5,
+      0.5,
+      1.0
+    ]
+  },
+  "primitive_upper_tail": 2.058619614027935e-08,
+  "active_mouth_common_rotation": {
+    "line_counts": [
+      40,
+      35,
+      0,
+      0,
+      23,
+      21
+    ],
+    "max_mean_square": 0.559360815027,
+    "all_opposite_bound": 1.37428846864e-13,
+    "bound_using_only_line_counts": 2.24344467022e-13
+  },
+  "common_population_partial_dephasing_bound": 5.177311447835791e-08
+}

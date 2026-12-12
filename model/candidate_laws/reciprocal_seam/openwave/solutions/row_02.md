@@ -2,6 +2,8 @@
 
 **Open · expected 🚧.** The [catalogue experiment](../row_02/catalogue_balance/README.md) identifies a negative weak single after a booked transfer. Local probes distinguish one arrival from two even when the two final route readings agree exactly. The energy of the route alone gives no rest energy. The electron, muon and tau labels predict the same records here.
 
+[Which energy comparisons survive the controls?](../row_02/catalogue_balance/CHECKS.md) The two local clocks agree on matched waits. Reversing a field around six observers changes the work needed to push the same charge. Selecting the lowest guide line removes the sign reversal. Using a known energy increment to calibrate that line gives a speed limit below the measured response. [Reproduce the test](../row_02/catalogue_balance/CIRCULATION.md)
+
 [Split before delivery or after return](../row_02/catalogue_balance/SUPPLIER.md). The receiver distinguishes the negative single from the original double while the entire measured field history agrees. This cancels the electric part of the comparison. The source still needs an independent energy reading against an empty receiver with the same neutral partner.
 
 [Try recoil on the same three observers](../row_02/catalogue_balance/IMPULSE.md). A fitted mass and momentum scale predict 0.33103 exchange units on the third push. The calculated response is 0.32258. Even an arbitrary fixed spread of initial momenta would have nonnegative second energy difference under equal mechanical impulses. The two guide settings give −0.04322 and −0.00838. [Lean implication](../row_02/catalogue_balance/Impulse.lean) · [Current between resolved levels](../row_02/catalogue_balance/LINES.md)

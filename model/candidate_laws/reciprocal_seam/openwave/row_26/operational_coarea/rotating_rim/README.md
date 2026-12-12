@@ -5,6 +5,8 @@ seeing a change in an orbit. They can even leave one common volume per
 configuration unknown. This works because they can rotate which neighbour
 starts vacant and ask the same readers to repeat the experiment.
 
+The [whole-sphere comparison](return_area/NOTE.md) removes the choice of a marked corner. Closing either of two different contacts now costs one optical unit in the regular limit. Two work readings suffice for the accepted mean over every live central enrollment. Holding the last-link frequency fixed restores a first-variation balance on the tested stock changes. Its relation to proper volume is open.
+
 **The marked pulse weight passes every rotation.** A directional optical
 area calculated from the very same light returns fails at 22, for every
 common conversion factor and every assignment of one volume per closed

@@ -1,5 +1,17 @@
 # Minimal experiments named by the row solutions
 
+## Four comparisons after release
+
+These are controlled follow-ups on copies of archived geometries. The catalogue separates the [Level 1 phase comparison](https://ldc.floatingpragma.ai/catalogue.html#memory), [three-group tests](https://ldc.floatingpragma.ai/catalogue.html#groups) and [Level 4 probe response](https://ldc.floatingpragma.ai/catalogue.html#modes).
+
+* [04 · What survives at a birth address?](../row_04/released_memory/README.md) For three released pairs on Level 1 the first visibility and two chart moments bound the reconstructed phase overlap above 0.94198 at every free wait. This requires both other charge reports and a calibrated frame for each wait. A tag-independent replacement scores 0.5. The joint matter and field record can persist at fixed sites.
+
+* [13 · Can the three groups still signal?](../row_13/local_response/README.md) With three intact groups only five of 786,225 placements fall silent across a split at sensitivity 1/200. The field work excess exceeds 0.00789130 neutral and 0.00265260 positive. Both gaps disappear at coarser resolution. A common field can connect distant groups.
+
+* [14 · Does the reference follow the group?](../row_14/transfer_clock/README.md) On two Level 202 layouts moving the same outside probe changes the positive minus neutral transition by −1/6 and zero. Any additive account with one exit price shared across layouts misses at least one reading by 1/24. The reference-subtracted ordering reverses with the track.
+
+* [23 · What changes an interaction price?](../row_23/two_cut/README.md) On two Level 4 cuts at rise 0.1 per cycle the broad interaction falls by 3.785% and the fine one rises by 0.0333%. The spatial half point of the signed correction moves from 1.40804 to 0.85754 with unchanged charge profile. Marking the charge erases the response.
+
 Each [row solution](../solutions/README.md) names the smallest experiment for the first open link of its chain. Each folder here holds one such experiment: the link and the theorem it decides, the preparation, the named observers and their readings, the controls, the result with a second method, the scope, the rows it serves and the commands that reproduce it. Every experiment was recomputed independently with code that shares nothing with the first computation, and each record states its result in the form that recomputation left it. [Exact tests of the ten open premises](../premises/README.md) · [Row programme](../ROW_PROGRAM.md)
 
 An experiment ends in one of four ways. The link holds on its construction and domain. It holds in part. One mechanism is stopped on the tested construction and domain, a finite obstruction with its exact scope. Or the records do not tell the alternatives apart, and the record that would is named. A reading that the preparation or a commissioned apparatus supplies is named as supplied and discharges no premise. A reading of the wiring, of a spectrum or of a declared chart is a diagnostic of the computation and no finding about space, time, particles or fields.
