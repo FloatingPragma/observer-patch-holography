@@ -11,6 +11,7 @@ quarters can give the very same drop if the reader can make one extra query.
 [Plan](DESIGN.md) · [Circuit replay](replay.mjs) · [All comparisons](readings.json)
 · [Checks](test_original_flag.py) · [Lean implications](OriginalFlag.lean)
 · [Independent assessment](../REVIEW_20261212.md)
+· [Can repeated questions distinguish the readers?](REPEATED.md)
 
 ## One comparison, three settings
 

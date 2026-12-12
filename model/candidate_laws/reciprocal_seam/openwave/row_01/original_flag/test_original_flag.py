@@ -101,3 +101,35 @@ def test_collider_replay():
         pytest.skip("Live replay needs Node and sibling large-defect-collider")
     output = subprocess.check_output(["node", HERE / "replay.mjs", collider])
     assert output == (HERE / "readings.json").read_bytes()
+
+
+def test_repeated_reader_matches_the_blank_and_both_written_orders():
+    data = json.loads((HERE / "repeated.json").read_bytes())
+    assert data["openings"] == [-12, 0, 12]
+    by_direction = {s["orientation"]: s for s in RECORD["scans"]}
+    assert {(c["orientation"], c["k"]) for c in data["cases"]} == {
+        (direction, k) for direction in by_direction for k in [0, 3, 6, 9]
+    }
+    for row in data["cases"]:
+        k = row["k"]
+        raw = by_direction[row["orientation"]]["terms"]
+        signed = 1 if row["orientation"] == "double_to_vacancy" else -1
+        for col, term in [("before", "change"), ("after", "afterSwap")]:
+            assert row[col] == [0] + [signed * (12 - k if w[term] else k) for w in raw]
+        mask = [
+            abs(a) <= abs(b) for a, b in zip(row["before"], row["after"], strict=True)
+        ]
+        assert mask[0] and row["matched"] == (
+            mask == [True] + [w["change"] == 0 for w in raw]
+        )
+        assert row["matched"] == (k in (0, 3))
+        if row["matched"]:
+            assert row["selectiveUnits"] == 16 and row["spectatorUnits"] == 64
+    collider = HERE.parents[5].parent / "large-defect-collider"
+    if (collider / "docs/LSS/bay-census.js").exists() and shutil.which("node"):
+        assert (
+            json.loads(
+                subprocess.check_output(["node", HERE / "repeated.mjs", collider])
+            )
+            == data
+        )
