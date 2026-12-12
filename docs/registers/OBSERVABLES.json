@@ -8308,7 +8308,9 @@
     "model/candidate_laws/reciprocal_seam/openwave/experiments/compact_charge/two_writes/TwoWrites.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/operational_coarea/rotating_rim/CommonVolume.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/mesh_limit/curvature/Gamma.lean",
-    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/band_drift/Band.lean"
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/band_drift/Band.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/kinetic_shell/Shell.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/tagged_mass_response/boost_weighing/BoostWeighing.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -8468,7 +8470,14 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/mesh_limit/curvature/readings.json",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/band_drift/LIMIT.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/band_drift/README.md",
-    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/band_drift/readings.json"
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/band_drift/readings.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/recoil_mass/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/recoil_mass/measure.py",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/recoil_mass/readings.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/kinetic_shell/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/kinetic_shell/measure.py",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/kinetic_shell/readings.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/tagged_mass_response/boost_weighing/README.md"
    ],
    "papers": [
     "paper/executable_observer_construction.tex"
