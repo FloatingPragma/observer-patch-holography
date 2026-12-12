@@ -1,5 +1,7 @@
 # What the observer's scale reads with the electric field attached
 
+[Which measured orientations can cross fixed ports?](WEAK_PORTS.md) For the original orientation the two local reflection measurements bound recovery below .735% throughout a symmetric release. Two of sixty proper turns give the largest upper limit, 78.93%.
+
 [Can the charge arrive without the measured excitation?](WEAK_TRANSFER.md) Two equal-price paths give the same mean transferred charge with and without the angular excitation. Separate odd counts predict the different complete recovery probabilities. At half exposure they are .06641 and .00868.
 
 [Separate readings at the two ends](WEAK_SPLIT.md) give 3.4171 to 3.4206 exchange units each after the charge has already arrived. The measured increments predict the entire pair price. The charge-probe probabilities differ by a factor of 36.
