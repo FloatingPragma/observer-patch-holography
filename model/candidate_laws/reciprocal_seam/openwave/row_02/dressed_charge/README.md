@@ -1,5 +1,7 @@
 # What the observer's scale reads with the electric field attached
 
+[An undriven passage with the electric price active](WEAK_CORRIDOR.md) After release R recovers its double and T reads the priced angular column. Reorientation changes the selected rate by a factor of 213. Accepting the whole line leaves overlapping counting intervals.
+
 [Which measured orientations can cross fixed ports?](WEAK_PORTS.md) For the original orientation the two local reflection measurements bound recovery below .735% throughout a symmetric release. Two of sixty proper turns give the largest upper limit, 78.93%.
 
 [Can the charge arrive without the measured excitation?](WEAK_TRANSFER.md) Two equal-price paths give the same mean transferred charge with and without the angular excitation. Separate odd counts predict the different complete recovery probabilities. At half exposure they are .06641 and .00868.

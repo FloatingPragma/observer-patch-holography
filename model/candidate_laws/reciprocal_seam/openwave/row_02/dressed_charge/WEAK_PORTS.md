@@ -2,7 +2,7 @@
 
 **On the three faces the original orientation limits recovery to below .735% at every wait in the symmetric release.** Rotating the preparation and the final comparison together raises the upper bound to 78.93% at the same exchange price. This is a limit on the probability of recovery. The dynamics determine how close the experiment comes.
 
-[Port checks and counts](weak_ports.py) · [Independent integer and full word calculations](test_weak_ports.py) · [Steered transfer](WEAK_TRANSFER.md) · [Earlier symmetry tests](ORBITAL_PASSAGE.md)
+[Port checks and counts](weak_ports.py) · [Independent integer and full word calculations](test_weak_ports.py) · [Steered transfer](WEAK_TRANSFER.md) · [Undriven release](WEAK_CORRIDOR.md) · [Earlier symmetry tests](ORBITAL_PASSAGE.md)
 
 ## Which slots are actually open?
 
