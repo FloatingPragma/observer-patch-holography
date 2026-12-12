@@ -1,5 +1,10 @@
 # Reciprocal Seam OpenWave row programme
 
+## Which comparisons could distinguish binding from pinning?
+
+1. **13 and 14.** The [relocation bound](row_13/intact_release/README.md) limits any different nine even when connected. Compare translation of the same identified group and relative separation on a shared, independently calibrated work supply. Preserve all terminal comparisons on both routes. Check whether the [two standards](row_14/recoil_reference/README.md) predict different recoil on the same held preparation. Repeating the six permission tests with ordinary quiet services cannot start a transfer.
+2. **04 and 23.** At the [single distant contact](row_04/local_flight/README.md) resolve a source beyond the equal-packet alternatives or explicitly retain the source owner's report. Test any proposed response at both [return settings](row_23/charged_edge/README.md) with the incoming charge record fixed. The observed switch predicts a conditional terminal price, leaving the threshold of an intrinsic change open.
+
 ## Which readings would distinguish the remaining alternatives?
 
 1. **13 and 14.** The [exact separation](row_13/radiation_exchange/PROOF.md) removes radiation as a source of rational stationary work on this chart. Check a released trigger on the six opposite-price assignments against the same charge pattern with the other region unavailable. Use independent recoil of the same group to resolve the [return-price ambiguity](row_14/equal_return/README.md).

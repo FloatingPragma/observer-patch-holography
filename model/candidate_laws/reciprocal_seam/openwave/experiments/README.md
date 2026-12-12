@@ -1,5 +1,17 @@
 # Minimal experiments named by the row solutions
 
+## What one contact, a move of the nine and the lowest charge report can tell us
+
+[Calibrated observer comparisons](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
+
+* [04 · Can one distant contact count the travelling packet?](../row_04/local_flight/README.md) After a successful launch, observers 52 and 56 sample their shared contact 52 times over 1,019 more records. Across three sources and six waits, the calculated chance of exactly one quantum in the expected packet and none elsewhere is at least 95.10%. A packet stopped for thirteen records gives at most 41.73%. The test needs precise calibration and many successful copies. Several origins give the same packet reading. The charge stays home.
+
+* [13 and 14 · Can the nine keep their joint signal elsewhere?](../row_13/intact_release/README.md) Both releases score above 7.999999 out of eight. Under exact work conservation with the same inventory, every different set of nine holders scores at most five, even when all nine stay connected. The group may be pinned to its launch sites. On a separate preparation five local charge readings identify all six opportunities for balanced transfer. Two pairs of assignments still look identical until the holders compare occupancy. Ordinary release leaves the charges in place.
+
+* [14 · Can the standard change which group looks heavier?](../row_14/recoil_reference/README.md) Keep the same nine and change just one contact in the comparison standard. At full exposure the assigned difference between the positive and neutral groups changes from −0.026028 to +0.017653. The total bill and the response to moving the nine are identical in both accounts. The ordering needs a separate test of recoil or a calibrated rest reference.
+
+* [23 · Why does the lowest work reading jump?](../row_23/charged_edge/README.md) Move a visitor among 66 sites. At four of them a different charge placement becomes cheapest. A separate exchange at another contact detects the switch. Moving one return charge removes all four switches. When observers keep the same placement or count all initial work readings for the reversal, the extra response vanishes. The selection explains this apparent change of strength. A change in the coupling itself remains open.
+
 ## Testing the reference, the price and the three-contact signal
 
 [Four observer comparisons](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)

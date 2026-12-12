@@ -1,5 +1,7 @@
 # Who can pay 1/18?
 
+**[Can the nine keep their joint signal elsewhere?](../intact_release/README.md)** Both releases score above 7.999999 out of eight. Under exact work conservation with the same inventory, every different set of nine holders scores at most five, even when all nine stay connected. The group may be pinned to its launch sites. On a separate preparation five local charge readings identify all six opportunities for balanced transfer. Two pairs of assignments still look identical until the holders compare occupancy. Ordinary release leaves the charges in place.
+
 **A second group can pay on six of the 810 neutral assignments. Radiation cannot pay on this chart under exact conservation, even with unlimited quanta.** The paired move is available to a controller. Ordinary release leaves both groups in place.
 
 [Exploratory design](DESIGN.md) · [Exact proof](PROOF.md) · [Spectrum](spectrum.json) · [Routes and pointers](match.json) · [Acquisition](match.py) · [Checks](test_exchange.py) · [External supply](SUPPLY.md)

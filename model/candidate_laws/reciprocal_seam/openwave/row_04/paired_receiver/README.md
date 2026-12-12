@@ -1,5 +1,7 @@
 # Can two releases calibrate each other?
 
+**[Can one distant contact count the travelling packet?](../local_flight/README.md)** After a successful launch, observers 52 and 56 sample their shared contact 52 times over 1,019 more records. Across three sources and six waits, the calculated chance of exactly one quantum in the expected packet and none elsewhere is at least 95.10%. A packet stopped for thirteen records gives at most 41.73%. The test needs precise calibration and many successful copies. Several origins give the same packet reading. The charge stays home.
+
 **Yes, within a calibrated passive receiver.** On all 8,605 launching contacts, four yes/no cells and independent copies suffice to predict at least **94.46%** probability in one common single-quantum direction with nothing elsewhere. No receiver needs the waveform, a coherent input or a relative phase setting. When one release precedes the other by thirteen continuing comparisons, the squared overlap of the inferred directions falls below **0.886**. This second test matters. Two identical stopped packets would pass the first.
 
 [Exploratory plan](DESIGN.md) · [Calculated readings](result.json) · [Replay](reference.py) · [Number checks](test_reference.py)

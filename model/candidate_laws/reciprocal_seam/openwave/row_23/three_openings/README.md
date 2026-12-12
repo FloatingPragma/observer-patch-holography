@@ -1,5 +1,7 @@
 # Can two local signals disappear while all three openings still interact?
 
+**[Why does the lowest work reading jump?](../charged_edge/README.md)** Move a visitor among 66 sites. At four of them a different charge placement becomes cheapest. A separate exchange at another contact detects the switch. Moving one return charge removes all four switches. When observers keep the same placement or count all initial work readings for the reversal, the extra response vanishes. The selection explains this apparent change of strength. A change in the coupling itself remains open.
+
 **Yes.** At record 383 the two local fringe lengths are 0.000990 and 0.000432. Comparing the three groups’ reports gives a joint fidelity of at least **0.944595**, above **0.580298** for any mixture in which some group is separate on each trial. Erasing a third group's phase loses this test. The same records bound a different question. An extra passive interaction in the band of the three observed charge beats can carry less than **6.85 parts per million** of any of the three static cross terms under the assumptions below.
 
 The third charge participates in a genuine joint phase comparison. It supplies no detectable change in the calibrated interaction strength. No onset from a lightest charged excitation has been established. This is an exploratory follow-up with no OW23 promotion.
