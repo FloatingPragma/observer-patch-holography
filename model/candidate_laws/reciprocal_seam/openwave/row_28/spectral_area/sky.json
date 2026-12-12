@@ -1,0 +1,193 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "seed": 2026120113,
+  "manifest": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "archives": {
+    "level3-seed2026120113.npz": "61bfc1810eefd91ab2fdd49aaba7e90a5ba15c5ad3598ba4e42c86052848d130",
+    "level4-seed2026120113.npz": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593"
+  },
+  "panels": [
+    {
+      "chart": "level3-seed2026120113",
+      "owners": 1280,
+      "faces": 395,
+      "weight": 11520.0,
+      "lines": [
+        0.005890275731,
+        0.006038086076,
+        0.006660325241,
+        0.01626115753
+      ],
+      "min_norm": 0.8566001149,
+      "max_norm": 1.143534209,
+      "rms_norm_error": 0.06407451121,
+      "max_norm_error": 0.1435342086,
+      "sky": {
+        "degree": 1,
+        "minority_owners": [],
+        "minimum_abs_det": 0.0007526206026,
+        "absolute_degree_sum": 1.0,
+        "unsigned_area_over_4pi": 1.0,
+        "active": 786,
+        "flipped": 0,
+        "repeated": 494,
+        "other_degenerate": 0,
+        "smallest_active_angle": 0.0003790426309,
+        "largest_angle": 0.06735840666,
+        "minimum_edge_cos": 0.7759391538
+      },
+      "folded": {
+        "degree": 0,
+        "minority_owners": [],
+        "minimum_abs_det": 0.0002219295898,
+        "absolute_degree_sum": 7.067899292e-17,
+        "unsigned_area_over_4pi": 0.9514392654,
+        "active": 786,
+        "flipped": 393,
+        "repeated": 494,
+        "other_degenerate": 0,
+        "smallest_active_angle": 0.0001114868081,
+        "largest_angle": 0.06735840666,
+        "minimum_edge_cos": 0.7759391538
+      }
+    },
+    {
+      "chart": "level3-full",
+      "owners": 1280,
+      "faces": 642,
+      "weight": 11520.0,
+      "lines": [
+        0.003761884129,
+        0.003761884129,
+        0.003761884129,
+        0.01118826614
+      ],
+      "min_norm": 0.9919223201,
+      "max_norm": 1.021553904,
+      "rms_norm_error": 0.007669620195,
+      "max_norm_error": 0.02155390412,
+      "sky": {
+        "degree": 1,
+        "minority_owners": [],
+        "minimum_abs_det": 0.01075670614,
+        "absolute_degree_sum": 1.0,
+        "unsigned_area_over_4pi": 1.0,
+        "active": 1280,
+        "flipped": 0,
+        "repeated": 0,
+        "other_degenerate": 0,
+        "smallest_active_angle": 0.005404223017,
+        "largest_angle": 0.0110568707,
+        "minimum_edge_cos": 0.9872835651
+      },
+      "folded": {
+        "degree": 0,
+        "minority_owners": [],
+        "minimum_abs_det": 0.01075670614,
+        "absolute_degree_sum": 7.067899292e-17,
+        "unsigned_area_over_4pi": 0.9974356219,
+        "active": 1280,
+        "flipped": 640,
+        "repeated": 0,
+        "other_degenerate": 0,
+        "smallest_active_angle": 0.005404223017,
+        "largest_angle": 0.0110568707,
+        "minimum_edge_cos": 0.9872835651
+      }
+    },
+    {
+      "chart": "level4-seed2026120113",
+      "owners": 5120,
+      "faces": 1678,
+      "weight": 46080.0,
+      "lines": [
+        0.001448932986,
+        0.001492478176,
+        0.00152728957,
+        0.004172283128
+      ],
+      "min_norm": 0.9292986622,
+      "max_norm": 1.079674752,
+      "rms_norm_error": 0.02862935713,
+      "max_norm_error": 0.07967475185,
+      "sky": {
+        "degree": 1,
+        "minority_owners": [
+          162,
+          194,
+          1617,
+          2347,
+          3576
+        ],
+        "minimum_abs_det": 1.288475809e-06,
+        "absolute_degree_sum": 1.0,
+        "unsigned_area_over_4pi": 1.000002251,
+        "active": 3352,
+        "flipped": 5,
+        "repeated": 1768,
+        "other_degenerate": 0,
+        "smallest_active_angle": 6.477015252e-07,
+        "largest_angle": 0.01919865335,
+        "minimum_edge_cos": 0.9530582251
+      },
+      "folded": {
+        "degree": 0,
+        "minority_owners": [],
+        "minimum_abs_det": 1.288475809e-06,
+        "absolute_degree_sum": 0.0,
+        "unsigned_area_over_4pi": 0.9762034954,
+        "active": 3352,
+        "flipped": 1657,
+        "repeated": 1768,
+        "other_degenerate": 0,
+        "smallest_active_angle": 6.477015252e-07,
+        "largest_angle": 0.01919865335,
+        "minimum_edge_cos": 0.9530582251
+      }
+    },
+    {
+      "chart": "level4-full",
+      "owners": 5120,
+      "faces": 2562,
+      "weight": 46080.0,
+      "lines": [
+        0.0009429790835,
+        0.0009429790835,
+        0.0009429790835,
+        0.002816360049
+      ],
+      "min_norm": 0.991645997,
+      "max_norm": 1.021666368,
+      "rms_norm_error": 0.007675663442,
+      "max_norm_error": 0.0216663683,
+      "sky": {
+        "degree": 1,
+        "minority_owners": [],
+        "minimum_abs_det": 0.002037773974,
+        "absolute_degree_sum": 1.0,
+        "unsigned_area_over_4pi": 1.0,
+        "active": 5120,
+        "flipped": 0,
+        "repeated": 0,
+        "other_degenerate": 0,
+        "smallest_active_angle": 0.001019810929,
+        "largest_angle": 0.002778113937,
+        "minimum_edge_cos": 0.9967959349
+      },
+      "folded": {
+        "degree": 0,
+        "minority_owners": [],
+        "minimum_abs_det": 0.002037773974,
+        "absolute_degree_sum": 7.067899292e-17,
+        "unsigned_area_over_4pi": 0.9973864536,
+        "active": 5120,
+        "flipped": 2560,
+        "repeated": 0,
+        "other_degenerate": 0,
+        "smallest_active_angle": 0.001019810929,
+        "largest_angle": 0.002778113937,
+        "minimum_edge_cos": 0.9967959349
+      }
+    }
+  ]
+}

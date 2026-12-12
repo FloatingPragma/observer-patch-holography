@@ -1,0 +1,57 @@
+{
+  "pole_check": {
+    "inner": 7.9301854727245535,
+    "outer": 11.33354488792976
+  },
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "archive_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+  "covariance_digest": "d237218344192843d211d71486eb4328d77cc662d17fd7e4323a41adec6c7d45",
+  "labels": [
+    0,
+    1,
+    2,
+    153,
+    289,
+    425,
+    3,
+    4,
+    5,
+    154,
+    155,
+    290,
+    291,
+    426,
+    427,
+    561,
+    8,
+    10,
+    12,
+    14,
+    158,
+    160,
+    162,
+    294,
+    296,
+    298,
+    430,
+    432,
+    434,
+    564,
+    566
+  ],
+  "potential": {
+    "dim": 16,
+    "inner_error": "39/200000000000",
+    "outer_error": "1223929/1000000000000",
+    "second_error": "57706644677/1000000000000",
+    "below_nine_tenths": true
+  },
+  "flux": {
+    "dim": 15,
+    "inner_error": "331/1000000000000",
+    "outer_error": "1917927/500000000000",
+    "second_error": "3925928569/250000000000",
+    "below_nine_tenths": true
+  }
+}
