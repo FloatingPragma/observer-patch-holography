@@ -254,6 +254,8 @@ Push CI ([tools/CI.md](tools/CI.md)) checks the following. Run the matching comm
   `paper/paper_release_manifest.json` with it.
 - A new model test: run its folder as CI does, `python -m pytest -q -W error -o consider_namespace_packages=true
   <folder>`, and add any new package to `model/requirements-tests.txt`.
+- A receipt that a test compares exactly must not depend on the BLAS build: CI runs on Linux. Compare floats,
+  and residuals scaled to integers, with a tolerance above rounding noise.
 
 ## The `docs/` directory
 
