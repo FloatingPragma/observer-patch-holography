@@ -2914,6 +2914,9 @@
       "model/candidate_laws/reciprocal_seam/openwave/row_02/catalogue_balance/SUPPLIER.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_02/catalogue_balance/supplier.json",
       "model/candidate_laws/reciprocal_seam/openwave/row_02/catalogue_balance/Supplier.lean",
+      "model/candidate_laws/reciprocal_seam/openwave/row_02/enclosure/pair/RADIAL.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_02/enclosure/pair/radial.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_02/enclosure/pair/Radial.lean",
       "model/candidate_laws/reciprocal_seam/openwave/row_02/enclosure/pair/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_02/enclosure/pair/readings.json",
       "model/candidate_laws/reciprocal_seam/openwave/row_02/enclosure/star/README.md",
@@ -3023,7 +3026,7 @@
      ],
      "show_evidence_on_scorecard": true,
      "row_review": {
-      "reading": "On ten Level 202 contacts the minimum stationary field work is 1/12 for one screened centre, 1/6 for two separated centres and 5/24 for the tested close pair. Substituting a double preserves the electrical readings.",
+      "reading": "On ten Level 202 contacts four companion placements isolate 1/12 of stationary field work. Two separated groups give 1/6 and the tested close pair gives 5/24. A double and a single have the same electrical readings.",
       "limit": "Measure the same localized charge against an independent energy reference or by calibrated recoil. Use the 511 keV scale once and test a second prediction.",
       "expected_mark": "🚧",
       "source": "model/candidate_laws/reciprocal_seam/openwave/row_02/enclosure/pair/readings.json"

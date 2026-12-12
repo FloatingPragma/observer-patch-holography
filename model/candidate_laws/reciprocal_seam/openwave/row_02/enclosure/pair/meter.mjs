@@ -51,4 +51,13 @@ for (const k of order) {
   assert.deepEqual(peer,R(-outward.n,outward.d));
   output.push(readPrefix());
 }
+if(process.argv[3]==='waits'){
+  const records=[];
+  for(let n=0;n<=3;n++){
+    check(parked);
+    records.push(edges.map(([x,y])=>show(parked.read(x,y))));
+    parked.step();
+  }
+  output.at(-1).waits=records;
+}
 console.log(JSON.stringify(output));

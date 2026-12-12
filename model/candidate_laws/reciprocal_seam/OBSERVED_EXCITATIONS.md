@@ -336,6 +336,8 @@ At footprint 79044661257994 the original partner selects a lower input and obser
 
 [Four ordinary openings](openwave/row_02/ring_reference/walls/README.md) produce local charges of both signs where neighbouring outcomes differ. Moving a negative boundary through three positions costs the same 27/704 above the uniform pattern. Four boundaries can cost the same as two. The price follows the response between openings.
 
+[Four positions of the other negative single](openwave/row_02/enclosure/pair/RADIAL.md) isolate the central field contribution without an isolated trial. Six measured voltage differences reduce the mean 67/216 to 1/12. Two possible material prices agree on every total for these ten stocks and differ by 1/3 on the lower alone.
+
 [Two screened centres](openwave/row_02/enclosure/pair/README.md) give stationary electrical work of 5/24 when sharing a neighbour and 1/6 after separation. One [screened negative](openwave/row_02/enclosure/star/README.md) contributes 1/12. The ten-owner apparatus admits exactly one minimum among 1,260 two-centre placements. The first exchange follows a recorded booking at 1553776928. The remaining exchanges are supplied. The same field history with a double leaves the negative single’s rest energy unresolved.
 
 [Changing the supplier](openwave/row_02/thermal_reference/current/boundary/README.md) breaks every tested division of crossing work. [Two clocks](openwave/row_02/enclosure/clocks/README.md) detect one another but miss a known [stationary increment](openwave/row_02/enclosure/README.md). A [rotating field signal](openwave/row_02/directed_pair/README.md) can be produced without charge, and the [travelling work signal](openwave/row_02/work_front/README.md) carries no measured charge change.
