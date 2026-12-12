@@ -103,7 +103,7 @@ Thus the installed test can detect a saving even in the **mean**, with exactly t
 
 Use the same incoming displacement meter on each sharp assignment. Split each squared effective seam term equally between its two owners. Share each $3A_f B_f^2/4$ among its corners and give $(TB)_u^2/72$ to its owner. These nonnegative local contributions $w_u$ add to $18W$. For a candidate $a$ in the nine minimize $\sum_u d(a,u)^2 w_u$ and split any ties equally. This [energy centre](centres.py) uses no weak-sign input. It uses the calibrated displacement readings on repeated preparations conditional on the same word. The range unit is the shortest enrolled path, with no calibration in femtometres.
 
-| Reference for the initial neutral charges | Probe 7 | Probe 9 |
+| Centre used for the initial neutral charges | Probe 7 | Probe 9 |
 | --- | ---: | ---: |
 | Site that transfers its lower | −41/81 | −43/81 |
 | Centre of released work | −109/243 | −88/243 |
