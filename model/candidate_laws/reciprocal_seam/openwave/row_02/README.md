@@ -1,5 +1,7 @@
 # Row 2 · Weighing a localized charged component
 
+On the full Level 4 field, [three pair measurements](dressed_charge/PAIR_SCALE.md) compare a charged pair with the apparatus before birth. Their stationary excesses vary with the connecting field. Subtracting the independently measured field between the junctions leaves **1.50** on each replica. The experiment leaves the division of the absolute energy between the two signs open.
+
 Three moving lines on 66 Level 4 contacts predict the stationary frequency of a held charge on nine different sites. The [clock comparison](dressed_charge/BAND_EDGE.md) gives **0.04166644 to 0.04166684** above the spectral centre. A separate [signed motion test](dressed_charge/CURRENT.md) measures the inertia of the charge on the guide. The same charge also has lower lines, and the [filled arm](dressed_charge/FILLING.md) fails the independent-band prediction. These are replica experiments on the registered contacts.
 
 On a Level 4 replica, observer 726 can hold one negative charge between two leaves with its exit open. The extra energy above the parked charge is **0.75** in neutral exchange units. Simultaneous releases at two and three junctions give 1.50 and 2.25. [Open exits and lower modes](dressed_charge/FORK.md) In a separate twelve-site experiment, either sign costs 0.25253719 above one stationary reference. The external connection accounts for 0.25 of each reading. [Charging a medium](dressed_charge/MEDIUM.md)

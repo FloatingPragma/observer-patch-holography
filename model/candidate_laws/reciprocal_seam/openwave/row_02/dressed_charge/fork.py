@@ -144,8 +144,8 @@ def phase_energy(count, gain=1., charge=-3):
     return count*2*(.5*charge**2/36 + gain*.5*.5)
 
 
-def verify_collider(wiring, collider, potential):
-    """Check the six fork and five mobile control impulses on the Collider step."""
+def collider_stepper(wiring, collider):
+    """Bind the full Level 4 face step to the audited LDC files."""
     import sys
 
     home = Path(collider).resolve()/"science/sphere_light"
@@ -169,6 +169,12 @@ def verify_collider(wiring, collider, potential):
                 sys.modules.pop(name, None)
     if mesh.S != 6789 or mesh.F != 1678 or mesh.summary()["bridges"] != 263:
         raise ValueError("Unexpected field enrollment.")
+    return mesh, stepper
+
+
+def verify_collider(wiring, collider, potential):
+    """Check the six fork and five mobile control impulses on the Collider step."""
+    mesh, stepper = collider_stepper(wiring, collider)
     legs = [(i, j, 3) for i, *tips in EXPECTED for j in tips]
     legs.extend((i, j, -1) for i, j in ((483, 480), (483, 481), (481, 290),
                                        (290, 291), (291, 288)))

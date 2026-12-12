@@ -1,10 +1,12 @@
 # What the observer's scale reads with the electric field attached
 
+**At three strict services the [pair scale](PAIR_SCALE.md) measures the joint excess against the apparatus before birth.** The receivers obtain 3.06199146, 3.12746217 and 3.16916640 in neutral exchange units with zero free photons. After accounting for the field between the junctions, all three give 1.50. The [local field meter](PAIR_RADIATION.md) also works while the emitted light is present. It needs two earlier readings on each seam used to separate the pair.
+
 **Three moving readings predict the frequency of a stationary charge relative to its band centre.** On a 66-site arm, the predicted interval at unit gain is 0.041428 to 0.041908. A separate nine-site clock reads 0.04166644 to 0.04166684. The [full comparison](BAND_EDGE.md) accounts for every line, including the two end modes. [Preparing the measured cuts from zero field](NATIVE_ARM.md) preserves the frequency differences. [Signed displacement](CURRENT.md) independently measures the inertia. [Two charges and a filled arm](FILLING.md) test whether the same spectrum describes the medium.
 
 **At Level 4, observer 726 can hold one negative charge on two leaves by interference while the exit remains open.** Measured against that charge parked at the junction, the released line is 0.75 in neutral exchange units. Two and three simultaneous releases at distinct junctions give exactly 1.50 and 2.25. The raw electric energy with the supports included fails this test. The complete graph and a strict birth are in the archive. The phase experiments use replicas.
 
-**OW-02 and SM-e are open. HOLD for submission.** The parked reference already contains the charged stock. The weighing measures its extra contact and electric energy on release. The common single-stock contribution cancels. No laboratory mass or 511 keV conversion enters these experiments.
+**OW-02 and SM-e are open. HOLD for submission.** The parked reference already contains the charged stock. The pair comparison uses a vacant domain next to a filled domain. Their opposite load changes cancel any common single-stock contribution. No laboratory mass or 511 keV conversion enters these experiments.
 
 ## Which records distinguish the possibilities?
 
@@ -44,6 +46,7 @@ Run from the OPH root with the [model dependencies](../../../../../requirements.
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 pkg=model.candidate_laws.reciprocal_seam.openwave.row_02.dressed_charge
 python -B -W error -m "$pkg.fork" --archive "$ARCHIVE" --collider "$COLLIDER"
+python -B -W error -m "$pkg.pair_scale" --collider "$COLLIDER"
 python -B -W error -m "$pkg.fork_probe"
 python -B -W error -m "$pkg.mobile"
 python -B -W error -m "$pkg.balanced_arm"

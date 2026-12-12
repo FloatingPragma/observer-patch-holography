@@ -3989,13 +3989,14 @@
    "category": "Particle Masses",
    "status": "Partial",
    "what": "The electron mass is the rest energy of the lightest charged lepton; it sets the size of atoms and the energy scale of chemistry.",
-   "why": "A simulated charged guide predicts a stationary frequency from three moving lines and gives an independent inertia reading, while lepton identity and the energy above a physical vacuum remain unresolved.",
+   "why": "On replicas observers measure a charged pair against its preparation and infer a stationary guide frequency from motion, while the single lepton identity and energy above a physical vacuum remain unresolved.",
    "premises": [
     "PR-15",
     "PR-47"
    ],
    "lean": [
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/ChargedBand.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/LoadBalance.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/Weighing.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/identity_scale/Family.lean",
     "Lean/SourceLaw/ChargedRegisterPole.lean",
@@ -4011,6 +4012,9 @@
    ],
    "model": [
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/BAND_EDGE.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/pair_scale.py",
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/load_balance.py",
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/moving_clock.py",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/band_edge.py",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/band_current.py",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/native_arm.py",
@@ -6096,10 +6100,11 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "The electron's rest energy is the energy equivalent of its mass and anchors the energy scale of the charged-lepton sector.",
-   "why": "The measured charge frequency is relative to the centre of two bands, and the same negative charge also has lower lines on the apparatus.",
+   "why": "Three localized pairs give the same total release cost after a field correction, but their individual rest energies remain undetermined and the measured guide frequency has lower competitors.",
    "premises": [],
    "lean": [
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/ChargedBand.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/LoadBalance.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/Weighing.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/identity_scale/Family.lean",
     "Lean/SourceLaw/ChargedRegisterPole.lean",
@@ -6135,6 +6140,8 @@
    ],
    "model": [
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/BAND_EDGE.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/pair_scale.py",
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/pair_radiation.py",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/band_edge.py",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/band_filling.py",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/README.md",

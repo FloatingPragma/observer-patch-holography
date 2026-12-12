@@ -1,7 +1,7 @@
 {
   "schema": "oph.active_surface_inventory.v1",
   "generator": "tools/check_axiom_consistency.py --inventory",
-  "surface_count": 5048,
+  "surface_count": 5050,
   "entry_surfaces": [
     "README.md",
     "README_FR.md",
@@ -16232,6 +16232,16 @@
     },
     {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/ORBITAL.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/PAIR_RADIATION.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/PAIR_SCALE.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },

@@ -227,6 +227,7 @@ jobs:
             https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/level4/manifest.json \
             --output "$archive/level4/manifest.json"
           python -B -W error -m "$pkg.fork" --archive "$archive" --collider .ci/dressed-charge
+          python -B -W error -m "$pkg.pair_scale" --collider .ci/dressed-charge
           python -B -W error -m "$pkg.fork_probe"
           python -B -W error -m "$pkg.mobile"
           python -B -W error -m "$pkg.balanced_arm"
