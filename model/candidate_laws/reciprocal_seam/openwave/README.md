@@ -1,5 +1,7 @@
 # Reciprocal Seam OpenWave research
 
+[04 · Can local electric readings count a travelling quantum?](row_04/charge_release/electric_count/README.md) · [13 · What does the controller remember?](row_13/work_record/README.md) · [14 · Can both moving groups reach the same detector?](row_14/integer_balance/README.md) · [23 · Does the coupling change across the travelling frequencies?](row_23/price_spectrum/README.md)
+
 [04 · Who hears the phase after release?](row_04/charge_release/README.md) · [13 · Can the launch reach a silent split?](row_13/silent_exit/README.md) · [14 · What does the outside charge contribute?](row_14/common_reference/README.md) · [23 · Does the free beat fix the onset?](row_23/free_scale/README.md)
 
 [04 · What survives at a birth address?](row_04/released_memory/README.md) · [13 · Can the three groups still signal?](row_13/local_response/README.md) · [14 · Does the reference follow the group?](row_14/transfer_clock/README.md) · [23 · What changes an interaction price?](row_23/two_cut/README.md)

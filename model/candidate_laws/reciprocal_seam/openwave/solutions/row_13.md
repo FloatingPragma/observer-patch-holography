@@ -1,5 +1,7 @@
 # Row 13 · Baryons: bound state (p, n)
 
+**[What does the controller remember?](../row_13/work_record/README.md)** At equal net field work the joint score stays at most seven on every disconnected placement of either prepared launch. A supplied register balancing only the mean allows a selected positive split above 7.000006. It occurs on 4.5126% of trials after a start signal.
+
 **[Can the launch reach a silent split?](../row_13/silent_exit/README.md)** On Level 1, 3 of 81 disclosed neutral records reach a different silent split by booked moves and a wait of 5,202. Every move stays below the launch field work. All 34 local comparisons across the split stay silent. An exterior path restores a signal. No positive record qualifies for these endpoints and final transfer rule.
 
 **[Can the three groups still signal?](../row_13/local_response/README.md)** With three intact groups only five of 786,225 placements fall silent across a split at sensitivity 1/200. The field work excess exceeds 0.00789130 neutral and 0.00265260 positive. Both gaps disappear at coarser resolution. A common field can connect distant groups. [Dispersion control](../row_13/local_response/dissolved/README.md) · With one dispersed group, the same nine sites and outside probe admit silent local comparisons at work 7/18 neutral and 5/9 positive. One swap connects these two endpoints. A path from the original launches to those exact endpoints remains open.

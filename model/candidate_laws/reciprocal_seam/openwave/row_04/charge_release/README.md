@@ -1,5 +1,7 @@
 # Can a distant observer recover a phase after the charges return?
 
+**[Can electric readings count a whole travelling quantum?](electric_count/README.md)** On fresh copies, 26 pairs and four consecutive appointments bound the exclusive match above 97.23% with a calibrated bridge. The count still exceeds 70.06% without that bridge.
+
 **Yes, on a prepared source with a retained reference.** At three contacts the observers open both alternatives together, wait one local record, undo the openings and compare the signals for a blank return. On success every material address is back to its starting reading. After release there is no further drive. Observers 52 and 56 compare their electric readings with a reference kept at the source. Jointly the records violate a bound obeyed by every source that just measures the prepared input and sends a replacement, subject to the detector and isolation assumptions below.
 
 [Source plan](DESIGN.md) · [Receiver after pilot](RECEIVER.md) · [Derivation](PROOF.md) · [Measurements](electric.json) · [Independent reader](listen.py) · [Verdict](verdict.json) · [Scalar bounds in Lean](Calibration.lean)
