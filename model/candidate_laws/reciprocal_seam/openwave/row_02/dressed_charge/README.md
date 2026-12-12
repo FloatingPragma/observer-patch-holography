@@ -1,5 +1,7 @@
 # What the observer's scale reads with the electric field attached
 
+The [order of two half turns](WEAK_TURN.md) gives a minus on the priced weak doublet when the turns use separate references for the fast sign. With the same reference they give plus.
+
 The [two-stock recoil comparison](WEAK_RECOIL.md) tests every common weighting of U and L along the receiving axis. Every nonzero choice separates the two orientations, both with and without the one-cell electric reader.
 
 [The one-cell field reader](ORBITAL_FIELD.md) distinguishes the two weak preparations by their magnetic response and by the signal they send after a drive. After subtracting the stored singlet, the added kick curvatures differ at the same energy and slow sign.
