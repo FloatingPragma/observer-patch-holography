@@ -1,5 +1,10 @@
 # Reciprocal Seam OpenWave row programme
 
+## Which source could start the next exchange?
+
+1. **13 and 14.** The [finite store](row_13/bounded_drive/README.md) covers every intermediate exchange, but its time sequence and exact spectral tuning are supplied. The [remote pulse](row_14/release_standard/README.md) supplies a calibrated comparison with fixed holders. Test whether a native service triggered after release can move an independently identified group. Use the matched-charge control, keep the entire supply account and distinguish a new strict birth from continued transport. An extra wait in the same all-single preparation cannot activate the quiet guard.
+2. **04 and 23.** For the [remaining exterior ties](row_04/blind_origin/README.md) identify a comparison available to the observers at the boundary. Do not infer orientation from the packet count. For the [last stationary ambiguity](row_23/charged_standard/README.md) use one reference across two different charge inventories. A charged onset requires a separate rest comparison even when that last strength is calibrated.
+
 ## Can the same source pay for motion while the observers follow it?
 
 1. **13 and 14.** Measure the largest temporary debit to an identified finite store while moving the [same nine](row_13/common_motion/README.md). Compare intact and separated outcomes with the same store and include every failure. The [mixed limits](row_13/common_motion/MIXED.md) allow many splits at fixed mean final work. Look for a release trigger and compare the free response with the [joint work signal](row_14/common_response/README.md) on the same preparation. Only a separate recoil calibration could convert this response into a mass comparison.

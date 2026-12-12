@@ -1,5 +1,17 @@
 # Minimal experiments named by the row solutions
 
+## Identifying the source, the supply and the charged response
+
+[Calibrated observer comparisons](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
+
+* [04 · Can observers locate the launch without knowing the balancing charges?](../row_04/blind_origin/README.md) Repeat the same hidden launch. Observers 52 and 56 learn its direction from accompanying radiation. Three more readings at the edge of the source region locate the contact across 456,456 possible preparations. No exchange is needed after release. Every pair of extra contacts still has a tie. Even all contacts with both ends outside the region leave 225 ties. The packet count alone cannot give the direction.
+
+* [13 and 14 · Can a finite supply pay for every exchange?](../row_13/bounded_drive/README.md) One external supply design can move all nine stocks together and keep the joint score above 7.999999 out of eight. Placing corrections before and after the move brings the peak mean field work below 8,956 units for both preparations. Both split controls have lower peaks and higher final costs than their intact counterparts. The supply needs precise tuning and a controller. The groups stay in place when the bookings stop.
+
+* [14 · Does a pulse that reaches the nine make them recoil?](../row_14/release_standard/README.md) One contact at 10–36 can read all 52 moving field components. Two phase readings at counts three and five predict an exchange work change of +0.020437 at count four. The two groups give a response ratio of 11 to 6. Matching the charges in the detector removes the difference. The pulse leaves the nine holders unchanged, so this comparison gives no recoil mass.
+
+* [23 · When does the cheapest local charge become visible outside?](../row_23/charged_standard/README.md) The lowest balanced charge pattern costs 1/6 in field work. An outside visitor sees no change in the exchange bill. At the next price, 0.202919, moving one charge exposes a response. The 267 comparisons constrain 78 of 79 possible variations in strength. The last one looks like a cost for each charge. The measured contrasts agree with a constant strength. Neither price establishes a charged rest mass.
+
 ## Following a packet and moving the three groups
 
 [Calibrated observer comparisons](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)

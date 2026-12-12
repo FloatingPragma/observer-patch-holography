@@ -1,5 +1,7 @@
 # Can all nine move together below the separation price?
 
+**[Can a finite supply pay for every exchange?](../bounded_drive/README.md)** One external supply design can move all nine stocks together and keep the joint score above 7.999999 out of eight. Placing corrections before and after the move brings the peak mean field work below 8,956 units for both preparations. Both split controls have lower peaks and higher final costs than their intact counterparts. The supply needs precise tuning and a controller. The groups stay in place when the bookings stop.
+
 **Yes, with an external controller on this specific net work test.** For each of two launches every tagged core stock reaches another holder. The neutral nine occupy seven new addresses and the positive nine occupy two. After the controls stop, each predicted exchange score exceeds 7.999999 of eight at every allowed appointment. A population of disconnected nines with that score cannot fit the same net mean work allowance in either case, even with changed charge correlations.
 
 The transfers use millions of whole exchanges and can temporarily cost much more. They change which energies occur. The [isolated test](../intact_release/README.md) with no such supply still excludes the same movement. A separated product that loses the signal can also be cheaper. This establishes selective resistance to separation under controlled transport. Free motion and general binding remain open.

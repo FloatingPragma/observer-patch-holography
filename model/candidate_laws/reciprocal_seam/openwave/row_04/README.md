@@ -1,5 +1,7 @@
 # Row 4 · Particle stability in free evolution
 
+**[Can observers locate the launch without knowing the balancing charges?](blind_origin/README.md)** Repeat the same hidden launch. Observers 52 and 56 learn its direction from accompanying radiation. Three more readings at the edge of the source region locate the contact across 456,456 possible preparations. No exchange is needed after release. Every pair of extra contacts still has a tie. Even all contacts with both ends outside the region leave 225 ties. The packet count alone cannot give the direction.
+
 **[Which end sent the packet?](source_resolve/README.md)** Three contacts give the same radiation count. With the balancing charges fixed, observers 52 and 56 use three yes-or-no readings and one scheduled exchange to identify all six launch directions. On successful trials the packet test gives at least 96.45% probability of just the predicted quantum. Changing the balancing charges can make two launches indistinguishable again.
 
 **[Can one distant contact count the travelling packet?](local_flight/README.md)** After a successful launch, observers 52 and 56 sample their shared contact 52 times over 1,019 more records. Across three sources and six waits, the calculated chance of exactly one quantum in the expected packet and none elsewhere is at least 95.10%. A packet stopped for thirteen records gives at most 41.73%. The test needs precise calibration and many successful copies. Several origins give the same packet reading. The charge stays home.

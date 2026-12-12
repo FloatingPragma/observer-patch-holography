@@ -1,5 +1,12 @@
 # What the 31 OpenWave grades measure
 
+## Which measurements distinguish a source from its apparatus?
+
+* **04 · Demonstrated on the radiative packet, expected ⚠️.** With a repeatable hidden launch the [extra comparisons](row_04/blind_origin/README.md) identify its origin without a later source exchange. The direction comes from accompanying radiation. Three additional links touch the source region. Distant reports alone still leave exact ties.
+* **13 · Partial, expected ⚠️.** An [independent replay](row_13/bounded_drive/test_drive.py) follows every prefix and all assignments. The [finite reference](row_13/bounded_drive/SUPPLY.md) bounds the disturbance due to work accounting. Reordering controls cuts the connected peak means to under 8,956 on both preparations. Both splits have lower peaks but greater final costs. The coherent drive remains supplied.
+* **14 · Partial, expected 🚧.** A [remote impulse](row_14/release_standard/README.md) and the same local readout resolve every moving field component. The response ratio disappears at matched detector charge. A reading explained by the instrument cannot settle the free mass order.
+* **23 · Partial, expected 🚧.** [Charged standards](row_23/charged_standard/README.md) leave one exact ambiguity after the exterior and moved-tip readings. A common work reference across inventories would distinguish the last direction from a per-charge offset. The stationary response gives no intrinsic running or charged mass threshold.
+
 ## Which readings survive a change of apparatus?
 
 * **04 · Demonstrated for the radiative particle, expected ⚠️.** The [source comparison](row_04/source_resolve/README.md) distinguishes all six launches at 52–56 using the fixed compensators and a booked exchange after reception. The packet counts alone coincide. Unknown compensators restore an ambiguity. The source label gives no evidence for free transport of matter.
