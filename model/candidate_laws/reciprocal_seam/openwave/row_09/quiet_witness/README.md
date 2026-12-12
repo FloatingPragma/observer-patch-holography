@@ -139,3 +139,7 @@ python3 -B complement.py
 python3 -B -m unittest test_witness
 lake env lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam/openwave/row_09/quiet_witness/Quiet.lean
 ~~~
+
+## How much depends on allowing only two transfers?
+
+The [unrestricted inversion](../../row_01/quiet_currents/README.md) permits an independent real transfer at every strict contact. Match [all 481 locations](comparison.json) by unordered endpoint addresses on exactly the same two quiet waits. **448** follow with no size restriction. Bounding transfers into the empty side between −e and zero resolves **14** more. Of the three tested assumptions, only the binary restriction resolves **one** further location, 1458034274–1458034369. The final **18** still need nine additional local answers under the binary assumption. The comparison using one quiet endpoint on further seams has a different aperture. The [cross-check](compare.py) replays the linear recipes before comparing both predicted ends. Run it from this directory with `python3 -B compare.py`.
