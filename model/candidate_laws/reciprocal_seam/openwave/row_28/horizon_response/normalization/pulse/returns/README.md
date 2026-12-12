@@ -1,5 +1,7 @@
 # Can the flag orders return at the same clock reading?
 
+[One continuously armed receiver](flight/README.md) can hear an unannounced launch with an additional interaction. The intervention reaches the sender.
+
 [The cross-check](../turn/README.md#the-clock-test-and-the-missing-scale) excludes the full interval as a prompt light time for the two settings on the proposed radial interpretation.
 
 **Yes, for two measured durations on a specified relay program.**

@@ -1,5 +1,7 @@
 # Which angular labels can represent one sky?
 
+[Four stops](ruler/README.md) exclude the entropy of the first failure as the full stationary entropy in the tested comparison.
+
 [The interior survey](bearings/README.md) recovers the bearings from returned directions in a calibrated optical geometry.
 
 **A single stored label can answer all twelve port questions with

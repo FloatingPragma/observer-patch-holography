@@ -1,5 +1,7 @@
 # Two turns select the central clock up to one scale
 
+[The phase comparison](../order/clock/README.md) and [a coherent return](../pair/README.md) test two candidates for an equal interval.
+
 **Repeated marks need no assumed stationary positions.** In the
 [order construction](../order/README.md) a flat reconstruction with
 moving marks and a positive curvature reconstruction can give the same

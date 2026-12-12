@@ -1,5 +1,7 @@
 # Does the field ground hide the pulse?
 
+[Two complementary visits](../../../../../../horizon_response/normalization/pulse/pair/README.md) restore the joint signs when the field stays parked between them. A fresh field gives the same return rate and a different correlation.
+
 **The two receivers can recover the signed pulse on the undisturbed
 flight.** They need one extra phase setting and a matched blank. A
 separate five-comparison echo gives an actual dark blank and weak

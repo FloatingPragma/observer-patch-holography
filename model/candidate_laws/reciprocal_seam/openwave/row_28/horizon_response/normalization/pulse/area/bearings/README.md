@@ -1,5 +1,7 @@
 # Can the returned frame survey the interior shell?
 
+[Four stops](../ruler/README.md) exclude the entropy of the first failure as the full stationary entropy in the tested comparison.
+
 **Two returns per bearing place all twelve marks at 3/5 of the
 horizon radius in one static reconstruction.** Their bearings give
 twenty equal angular sectors. One sector on this supported shell

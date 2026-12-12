@@ -1,5 +1,7 @@
 # Does the arriving pulse cost a home colour?
 
+[Two complementary visits](../../../../../horizon_response/normalization/pulse/pair/README.md) restore the joint signs when the field stays parked between them. A fresh field gives the same return rate and a different correlation.
+
 [Two phases and a blank](ground/README.md) recover the undisturbed mean shift on the declared vacuum. [One extra blank](ground/scale/README.md) calibrates the electric factor. The [first possible decisive click](../first/README.md) uses only local histories since release.
 
 **Yes, on the centred electric comparison.** The same free pulse that

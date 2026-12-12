@@ -1,0 +1,248 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r3000",
+  "manifest": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "chart_sha256": "7bbcf703f38dd5a5d26556cb51a6966464fdfc934407ff25dc902d7dd3281bca",
+  "ports_sha256": "1ddfe8875f8069353e1547eb1da8a8ef9d63aaa5b2a26794e523c6ee23a14c12",
+  "modes_sha256": "b98b56353ce5d1aa4c0286e54d5aa2f2e1a53621ec528b9d9819c5ab5c096598",
+  "strict": [
+    {
+      "edge": 7,
+      "owners": [
+        1597173330,
+        1597173665
+      ],
+      "first_two_new_addresses": [
+        [
+          3,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "faces": 0,
+      "phase_variance": 0.0,
+      "adjacent_covariance": 0.0,
+      "commutator_over_i": 0.0,
+      "same": 0.99826489335,
+      "word": {
+        "SS": 0.996532797296,
+        "SC": 0.00173209605463,
+        "CS": 0.00173209605463,
+        "CC": 3.01059508589e-06
+      },
+      "excess_ss": 0
+    },
+    {
+      "edge": 31,
+      "owners": [
+        1597173381,
+        1597173426
+      ],
+      "first_two_new_addresses": [
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "faces": 0,
+      "phase_variance": 0.0,
+      "adjacent_covariance": 0.0,
+      "commutator_over_i": 0.0,
+      "same": 0.99826489335,
+      "word": {
+        "SS": 0.996532797296,
+        "SC": 0.00173209605463,
+        "CS": 0.00173209605463,
+        "CC": 3.01059508589e-06
+      },
+      "excess_ss": 0
+    },
+    {
+      "edge": 71,
+      "owners": [
+        1597173417,
+        1597173422
+      ],
+      "first_two_new_addresses": [
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "faces": 2,
+      "phase_variance": 0.0238309040151,
+      "adjacent_covariance": 0.0147561211686,
+      "commutator_over_i": 0.037037037037,
+      "same": 0.992363073181,
+      "word": {
+        "SS": 0.985459996914,
+        "SC": 0.00690307626697,
+        "CS": 0.00749565597133,
+        "CC": 0.000141270847441
+      },
+      "excess_ss": 0.000675527900562
+    },
+    {
+      "edge": 114,
+      "owners": [
+        1597173462,
+        1597173463
+      ],
+      "first_two_new_addresses": [
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "faces": 2,
+      "phase_variance": 0.023739572336,
+      "adjacent_covariance": 0.01465978233,
+      "commutator_over_i": 0.037037037037,
+      "same": 0.992385557868,
+      "word": {
+        "SS": 0.985504200706,
+        "SC": 0.00688135716179,
+        "CS": 0.00747396392741,
+        "CC": 0.000140478204877
+      },
+      "excess_ss": 0.000675105241514
+    },
+    {
+      "edge": 130,
+      "owners": [
+        1597173474,
+        1597173486
+      ],
+      "first_two_new_addresses": [
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "faces": 2,
+      "phase_variance": 0.0234949567641,
+      "adjacent_covariance": 0.0144019597121,
+      "commutator_over_i": 0.037037037037,
+      "same": 0.992445784138,
+      "word": {
+        "SS": 0.985622619358,
+        "SC": 0.00682316478002,
+        "CS": 0.0074158440305,
+        "CC": 0.000138371831371
+      },
+      "excess_ss": 0.00067398490456
+    },
+    {
+      "edge": 163,
+      "owners": [
+        1597173584,
+        1597173587
+      ],
+      "first_two_new_addresses": [
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "faces": 1,
+      "phase_variance": 0.0128453555569,
+      "adjacent_covariance": 0.00872909034302,
+      "commutator_over_i": 0.0185185185185,
+      "same": 0.995074953436,
+      "word": {
+        "SS": 0.990546040564,
+        "SC": 0.00452891287121,
+        "CS": 0.00486933650916,
+        "CC": 5.57100551465e-05
+      },
+      "excess_ss": 0.000371877609436
+    }
+  ],
+  "bridge_controls": [
+    {
+      "orientation": 1,
+      "quadrature": 0.5416184581,
+      "single": 0.99826489335,
+      "repeated": 0.996532797296,
+      "unread_middle": 0.993071615781
+    },
+    {
+      "orientation": -1,
+      "quadrature": 0.4583815419,
+      "single": 0.99826489335,
+      "repeated": 0.996532797296,
+      "unread_middle": 0.993071615781
+    }
+  ],
+  "home": [
+    {
+      "commits": 0,
+      "mass": 1.0,
+      "common_flag": {
+        "to_reference": 0.2133333333,
+        "from_reference": 0.2133333333,
+        "gap": 0.0
+      },
+      "active_only_control": {
+        "to_reference": 0.2133333333,
+        "from_reference": 0.2133333333,
+        "gap": 0.0
+      }
+    },
+    {
+      "commits": 1,
+      "mass": 0.99826489335,
+      "common_flag": {
+        "to_reference": 0.2129631772,
+        "from_reference": 0.2129631772,
+        "gap": 0.0
+      },
+      "active_only_control": {
+        "to_reference": 0.2129631772,
+        "from_reference": 0.2133333333,
+        "gap": 0.0017366137
+      }
+    },
+    {
+      "commits": 2,
+      "mass": 0.996532797296,
+      "common_flag": {
+        "to_reference": 0.2125936634,
+        "from_reference": 0.2125936634,
+        "gap": 0.0
+      },
+      "active_only_control": {
+        "to_reference": 0.2125936634,
+        "from_reference": 0.2133333333,
+        "gap": 0.0034732274
+      }
+    }
+  ],
+  "bridge_conditional": {
+    "log_step": 0.00173661369077,
+    "Lambda_in_inverse_squared_light_ticks": 9.04748133288e-06
+  }
+}
