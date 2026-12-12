@@ -1,5 +1,13 @@
 # What the observer's scale reads with the electric field attached
 
+[An energy-only impulse test](WEAK_IMPULSES.md) gives incompatible free rest energies of 3.011 to 3.029 and 2.0165 to 2.0168 in neutral exchange units. Opposite pulses fail even with arbitrary impulse direction and magnitude.
+
+[A second mobile stock](WEAK_REACTION.md) receives recoil on contact. Its velocity response can vanish even when the contact current changes. The two velocities and separate direction labels admit no nonzero additive conserved momentum in the tested class.
+
+[A regional reference on three connected sites](WEAK_REGIONAL.md) has one exact modular half-turn. The first intermediate exchange violates every modular time prediction. A routed exchange supplies the missing term of the log price.
+
+[Four charged lines](WEAK_FAMILY.md) pass the projected spin comparison. A neutral receiver distinguishes two complete descents through different intermediate levels. Its reset supplies their direction.
+
 [A compensated transfer on all 63 enlargements](WEAK_CIRCUITS.md) recovers the stationary work within 0.0000038 field units at 27 records. The largest programme needs 18,442 parked exchanges. A common price of the lower cancels.
 
 [A stationary charge on the six-seat ring](WEAK_SECTOR.md) has a circulation inertia of 1.02427 to 1.02460 neutral exposures per squared pitch. Travelling lines with opposite conserved translation labels exclude that value on a common free mass shell.
