@@ -1,5 +1,7 @@
 # Can observer 0 recover a balanced report?
 
+[Two independent field ages](vacuum/ray/recurrence/README.md) and [one interior hand mark](../../horizon_response/normalization/INCIDENCE.md) test separate premises of the physical interpretation.
+
 [The electric pulse](vacuum/ray/transfer/README.md) can trigger a one-colour loss in a fixed terminal instrument. Mixing partners changes the loss at equal arrival rate.
 
 One [propagating signal](vacuum/ray/README.md) gives rank-one losses on a source charge. The [journal](vacuum/origins/README.md) tests whether new receipts give equal central intervals.

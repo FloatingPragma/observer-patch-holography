@@ -1,5 +1,7 @@
 # How much more can observer 0 learn after the recorded prefix?
 
+[Even the cheapest binary choice](binary/README.md) costs more than the proposed isolated budget if every reached exterior address must retain one local answer.
+
 **Observer 0 has heard from 1,608 of 1,800 addresses on one straight
 part of the outer edge at update 7,904.** Keep the complete journal
 through this update fixed. With independent offers and loads outside,

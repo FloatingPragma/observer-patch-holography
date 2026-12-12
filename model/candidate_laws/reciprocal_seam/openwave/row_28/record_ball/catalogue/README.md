@@ -1,5 +1,7 @@
 # Can the oscillations in the catalogue time a free comparison?
 
+The [first local response](../recovery/vacuum/ray/first/README.md) at counts 2 and 3 and the earliest possible error-free positive identification at 24 answer different questions. The latter concerns a larger algebra with a known blank.
+
 [Two local clocks and a stock exchange](../recovery/vacuum/ray/transfer/README.md) date and detect a pulse without visiting any formed address. Both hands use the whole preparation of the single.
 
 For [one catalogue pulse](../recovery/vacuum/ray/README.md), the receiver can recover the source bit at count two from a pair of contacts. Its Far contact alone needs count three.
