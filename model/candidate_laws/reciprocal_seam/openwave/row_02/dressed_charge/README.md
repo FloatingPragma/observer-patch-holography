@@ -8,6 +8,8 @@
 
 ## Which records distinguish the possibilities?
 
+**Which zero and which speed?** The [empty chamber](EMPTY_ARM.md) gives transfer work of +1/4, zero and −1/4 when the supplier moves. The stationary energy relative to the band centre remains 1/24. None of the 320 [single switches on an interacting reference](INTERACTING.md) gives that energy. A [neutral comparison](NEUTRAL_CLOCK.md) on the same path recovers the band result. Reopening one light path changes the calibrated electric work.
+
 **Charge, turning and exchange.** On [three spokes](ORBITAL.md), two stationary orientations of a single charge keep their energy under controlled turns. The measured gap shifts from 5/12 to 1/4 with the supplier. [Two copies on another junction](SIGNED_FORK.md) exchange with a minus sign when the mobile neutral background is odd. Changing only that background reverses the sign. On a [sixteen-site arm](TRAVEL.md) the far-end recovery score stays below the near-end score at every delay.
 
 **Two independent switches on one reference.** At [twelve mobile sites](MEDIUM.md), adding or removing a lower costs 0.25253719. The outside link alone costs 0.25. Throwing both switches costs 0.50660209. The interaction changes sign with the length. When the central contact between [two prepared arms](MEDIUM_SOURCE.md) reopens, the lowest excitation is invisible to the central charge reader.
@@ -54,6 +56,9 @@ python -B -W error -m "$pkg.band_edge"
 python -B -W error -m "$pkg.band_current"
 python -B -W error -m "$pkg.band_filling"
 python -B -W error -m "$pkg.native_arm"
+python -B -W error -m "$pkg.neutral_clock"
+python -B -W error -m "$pkg.empty_arm"
+python -B -W error -m "$pkg.interacting_arm"
 python -B -W error -m "$pkg.weigh" --archive "$ARCHIVE" --collider "$COLLIDER" --verify
 python -B -W error -m "$pkg.echo" --verify
 python -B -W error -m "$pkg.path_clock" --verify

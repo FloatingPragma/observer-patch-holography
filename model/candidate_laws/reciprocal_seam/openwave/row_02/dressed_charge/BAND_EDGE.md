@@ -108,4 +108,6 @@ Use 32,768 independent trials for each quadrature at each of 19 delays $1,2,\ldo
 
 ## What has been weighed?
 
+The [empty-arm work](EMPTY_ARM.md), [interacting reference](INTERACTING.md) and [neutral speed comparison](NEUTRAL_CLOCK.md) distinguish an energy above a spectral centre from an energy above a physical vacuum.
+
 A single charge moves with its own electric writes and has a measurable band inertia. At fixed returns the measured rest frequency relative to the band centre is unchanged by halving the gain, while its inertia rises by a factor of four. The [current](CURRENT.md) and [filled-background comparison](FILLING.md) test the proposed physical interpretation. In the actual one-lower sector other negative-charge lines have lower energy. No exclusion rule in this measurement fills them. A moving tag on the upper branch and a particle above a physical vacuum are distinguishable claims. A calibration that identifies the centre with that vacuum, the same tag's lepton identity and a comparison with an independent physical mass standard are still missing. [Reproduction and scope](README.md#reproduction)

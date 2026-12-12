@@ -243,6 +243,9 @@ jobs:
           python -B -W error -m "$pkg.band_current"
           python -B -W error -m "$pkg.band_filling"
           python -B -W error -m "$pkg.native_arm"
+          python -B -W error -m "$pkg.neutral_clock"
+          python -B -W error -m "$pkg.empty_arm"
+          python -B -W error -m "$pkg.interacting_arm"
           python -B -W error -m "$pkg.weigh" --verify \
             --archive "$RUNNER_TEMP/charged-area-release" --collider .ci/dressed-charge
       - name: Time the charged returns and reproduce both remote field tests
