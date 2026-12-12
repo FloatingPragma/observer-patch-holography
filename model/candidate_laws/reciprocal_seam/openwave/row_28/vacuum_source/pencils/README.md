@@ -93,11 +93,34 @@ for separate bounds.
   difference equation on sampled sections. Neither the full-field skew
   identity nor the carrier census identifies physical null pencils.
 
+## A shorter check using only three returns
+
+The [same Level 202 counters](records.json) allow a direct test of **continuous** focusing, even if the equally numbered returns occur at unequal affine intervals. Suppose on this interpretation the absolute determinant of each two-receiver response is proportional to the proper transverse area of one pencil of light. Constant changes of source and receiver basis multiply all three areas by the same factor. A gain whose logarithm is affine along the beam is also allowed.
+
+For transverse area A in an invertible twist-free pencil the optical equations above give
+
+    (log A)″ = −tr(B²) − Ric(k,k) ≤ 0.
+
+Adding an affine function to log A preserves concavity. Hence an interior reading cannot be strictly below both neighbours. The [first three determinants](pooled.json) are **36, 544/243 and 91248527/5904900**, approximately 36, 2.239 and 15.453. All stay positive under independent errors of 10⁻⁶ per normalized matrix entry. The middle dip survives. Unknown spacing, constant area gain and exponential drift in affine parameter cannot rescue this interpretation. This test allows continuous optical evolution between the readings and uses no discrete Jacobi update. A caustic, twist, a different area reader or failure of null convergence changes the hypotheses. This is a retrospective check of this instrument alone.
+
+**A single aggregate can suffice given an affine midpoint.** Each station j with each required direction reports only
+
+    Dⱼ = log(Aⱼ(0)² / (Aⱼ(−aⱼ) Aⱼ(aⱼ))).
+
+Here zero is the station's own crossing. The two gaps must agree in an affine parameter on that ray. No common duration, affine scale or absolute detector gain is needed. A linear drift of log gain cancels separately on each triple. Integration gives
+
+    Dⱼ = ∫ (aⱼ−|t|) [tr(Bⱼ²) + Ric(kⱼ,kⱼ)] dt,  −aⱼ ≤ t ≤ aⱼ.
+
+Each Dⱼ is nonnegative. A nonpositive sum with strictly positive weights forces every Dⱼ to vanish, hence every deformation vanishes throughout the interior by continuity. The three directions then give the surface result above. For a smooth surface this requires continuous coverage and positive weight on every open patch, or a separate theorem extending a finite survey. The aggregate reduces the reported numbers, without removing the need for actual proper-area comparisons. The absolute area of the surveyed surface still enters Λ.
+
+On the three measured matrices the outside product divided by the squared middle reading is 821236743/7398400. Even with the entry errors the ratio exceeds 111. If these were affine midpoints the ratio would have to be at most one. In contrast, the flat shearing control above gives 64/81 and a constant-area control gives one. The [algebra in Lean](Pencil.lean) checks the ordered comparison and noncancellation for finite sums. [The replay](pooled.py) propagates determinant errors. [Tests](test_pooled.py) check every corner of the error boxes and both controls under varied gains. A small positive aggregate bounds an integrated deformation. Without a regularity estimate it gives no pointwise bound on the tidal field.
+
 From the repository root run
 
 ~~~sh
 m=model.candidate_laws.reciprocal_seam.openwave.row_28.vacuum_source.pencils
 d=model/candidate_laws/reciprocal_seam/openwave/row_28/vacuum_source/pencils
+python3 -B -m "$m.pooled" | diff - "$d/pooled.json"
 python3 -B -m "$m.audit" | diff - "$d/records.json"
 python3 -B -m unittest "$m.test_pencils"
 (cd Lean && lake env lean -j1 -DwarningAsError=true "../$d/Pencil.lean")
