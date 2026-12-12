@@ -27,6 +27,8 @@ Take the least A_d over the allowed probe addresses **for each record**, then av
 | 4 | −0.003885 | +0.001090 | +0.037067 | +0.049230 |
 | 5 | −0.007289 | −0.001936 | +0.034782 | +0.047464 |
 
+The [fixed address comparison](fixed/README.md) separates the effect of additional addresses from the effect of conditioning on the charge record. The transfer clock at a fourth return checks the sign directly.
+
 Even the first eight neighbours suffice if one asks only what extra work placing the **charged** return forces. Assign A₀ to N and the smallest A₁ to P across those eight. The additional P allowance averages 0.170410 and 0.174109. The differences become −0.009931 and −0.008094. This is a charge-dependent assignment. The table uses the same aperture for both classes.
 
 ## A single constant also suffices for the means
