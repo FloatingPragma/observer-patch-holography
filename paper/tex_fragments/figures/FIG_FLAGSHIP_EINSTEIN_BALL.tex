@@ -1,4 +1,4 @@
-% Figure: the three measured inputs of the Einstein theorem on one small ball of fixed proper volume.
+% Figure: the three quantities of the Einstein theorem on one small ball of fixed proper volume.
 \begin{tikzpicture}[
   meas/.style={oph box=#1, text width=4.9cm, align=flush left, inner sep=3pt, font=\scriptsize}]
 % the ball: flat reference (dashed) and the ball with matter at the same volume (solid, larger radius, smaller area)
@@ -6,11 +6,11 @@
 \draw[ophnative, line width=0.8pt] (0,0) circle (1.22);
 \foreach \p in {(-0.35,0.25),(0.3,0.4),(0.1,-0.3),(-0.45,-0.35),(0.55,-0.1),(-0.05,0.7),(0.62,0.62),(-0.7,0.1)}
   \fill[ophdeclared] \p circle (0.06);
-\node[font=\scriptsize, text=ophgrey, align=center] at (0,-1.62) {flat reference (dashed) and\\the ball with matter, same volume};
-% three measurements
-\node[meas=ophnative, anchor=west] (area) at (2.1,1.0) {\textbf{Area deficit} $a_u$: rulers and clocks find\\less boundary area at the same volume};
-\node[meas=ophchecked, anchor=west] (ent) at (2.1,0) {\textbf{Entropy response} $s_u$: records of\\the matter inside the ball};
-\node[meas=ophdeclared, anchor=west] (str) at (2.1,-1.0) {\textbf{Stress} $T_{uu}$: the same matter\\weighed with material probes};
+\node[font=\scriptsize, text=ophgrey, align=center] at (0,-1.62) {Proper radii at equal volume\\Dashed circle for the reference};
+% three quantities
+\node[meas=ophnative, anchor=west] (area) at (2.1,1.0) {\textbf{Area deficit} $a_u$\\Less area at equal volume};
+\node[meas=ophchecked, anchor=west] (ent) at (2.1,0) {\textbf{Entropy response} $s_u$\\Shared interior records};
+\node[meas=ophdeclared, anchor=west] (str) at (2.1,-1.0) {\textbf{Stress} $T_{uu}$\\Weigh the same material};
 \draw[oph arrow=ophnative] (1.25,0.55)--(area.west);
 \draw[oph arrow=ophchecked] (1.25,0)--(ent.west);
 \draw[oph arrow=ophdeclared] (1.25,-0.55)--(str.west);

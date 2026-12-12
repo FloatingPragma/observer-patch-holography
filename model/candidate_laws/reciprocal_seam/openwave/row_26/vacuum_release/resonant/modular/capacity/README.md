@@ -7,6 +7,16 @@ $\log 3$ and $\log 2$ nats of conditional entropy per parity outcome.
 
 [Lean proof](Sandwich.lean) · [Reference counts](../readings.json)
 
+## How large a gain forces a smaller boundary?
+
+At the same proper volume, suppose the reference leaves at most $d_0$ unused
+and the second preparation can exceed the common ceiling by at most $d_1$.
+Eliminating the ceiling gives
+$\eta(A_0-A_1)\ge S_1-S_0-d_0-d_1$.
+A measured entropy gain larger than the combined allowance therefore
+forces contraction. At equality, a fixed area and a smaller area can both
+satisfy the bound. [Finite proof and control](Ceiling.lean)
+
 ## What follows from a physical coding order?
 
 Let $a>0$ be the surplus proper area for a binary patch and $b$ that

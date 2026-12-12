@@ -214,24 +214,23 @@ pass that test. We work back from each comparison to the preparations
 that can account for it and ask which further reading would separate
 them (Section~\ref{sec:observer-runs}).
 
-\paragraph{Gravity.} The records live on a two-dimensional screen, the
-sphere of cells. Observers who describe a three-dimensional volume draw
-its entropy and its boundary area from one budget of screen records. If
-$S+\eta A\le C(V)$ at fixed
-proper volume $V$ and the reference attains equality, every admitted
-variation obeys $\delta S+\eta\,\delta A=0$, so added entropy needs a
-smaller boundary area around the same volume. That is curvature: a small
-ball of positive curvature encloses less volume at fixed proper radius.
-Ten observers moving through one event, each weighing the matter with
-material probes and measuring the area deficit on its own shrinking
-balls, determine every component of Einstein's equation, and in the
-limit of small balls $G_N=1/(4\eta)$. A declared material of clock pairs supplies all three
+\paragraph{Gravity.} One observer sends a marked pulse, a second
+returns it, and both report the direction in which it arrived. The
+sender times the round trip on one clock. Repeat that comparison
+around a small ball. If the observers can calibrate their boundary
+records in units of proper area, a saturated entropy budget predicts
+how the area changes at fixed proper volume. A gain in matter entropy
+requires a smaller boundary around the same volume. With the matter
+stress independently weighed and the geometric relation established
+on the same balls, ten observers moving through one event can infer
+every component of the Einstein equation. In the small-ball limit
+$G_N=1/(4\eta)$ for entropy per unit area $\eta$. A declared material of clock pairs supplies these
 inputs, and an independent light beam measures the focusing they predict.
 The law's own records show what a gravitational reading must contain:
 switching a source on a complete sphere changes its own report
 everywhere and no material transfer, relayed route or clock three or
 more gateways away, so the reading needs regional
-entropy, surveyed area and independently weighed stress on one source
+entropy, calibrated geometry and independently weighed stress on one source
 (Section~\ref{sec:einstein}). On a fixed free-field chart the calibrated tangent probe has the same transfer on every background. The screen beam admits a curved Einstein--Maxwell continuation whose normal tidal response needs a geometric reading. Under a declared phase law
 that encodes the Schwarzschild lapse, gravity appears to two receivers
 who count equal numbers of ticks as a phase per recorded tick that a
@@ -2527,7 +2526,7 @@ material transfers only within two gateways, and no shell, relayed
 report or exterior clock beyond; a fixed total load redistributed on 320
 observers changes none of 8,288 clock comparisons; under a declared
 lapse-phase law a delivered source moves the phase per recorded tick of
-two receivers with equal tick counts to ratio $8/5$ & The fixed tangent transfer leaves the normal tide open. The theorem needs regional entropy, surveyed proper area and weighed stress on one source
+two receivers with equal tick counts to ratio $8/5$ & The fixed tangent transfer leaves the normal tide open. The theorem needs regional entropy, its proper-area calibration and independently weighed stress on one source
 (Section~\ref{sec:einstein-native})\\
 \bottomrule
 \end{tabular}
@@ -2537,53 +2536,79 @@ two receivers with equal tick counts to ratio $8/5$ & The fixed tangent transfer
 \section{Gravity: the Einstein equation from entropy balance}
 \label{sec:einstein}
 
-The records of the computation live on a two-dimensional screen, the
-sphere of cells, whose relaxation has spectral dimension two
-(Section~\ref{sec:continuum}). Observers who describe a
-three-dimensional volume therefore draw its entropy and its boundary
-area from one budget of screen records. Fix the proper
-volume $V$ that they survey, and let $S$ be the entropy of their
-specified joint outcomes, $A$ the independently surveyed boundary area
-and $\eta$ the ordinary positive area calibration. If $S+\eta A\le C(V)$
-and the reference preparation attains equality, every admitted two-sided
-variation has $\delta S+\eta\,\delta A=0$: the sum is at its maximum.
-Added entropy then needs a smaller boundary area around the same proper
-volume, and that is curvature. At the same small proper radius, a ball of
-positive spatial scalar curvature contains less volume than its flat
-counterpart; to enclose the original volume the observer must go farther
-out, yet its boundary has \emph{less} area \cite{jacobson16,ophEinstein}.
+Alice marks a pulse and writes down when she sent it and in which
+direction. Bob records its arrival direction and sends the mark back.
+Alice records the return direction and the number of ticks since
+emission. Bob reports how long he held the mark. They can match the
+events in their histories without agreeing on a time zero. A change
+in the return time could be a delay in Bob's apparatus. Repeating the
+comparison with a calibrated turnaround and other reflectors tests
+whether one geometry accounts for all the times and bearings. A freely
+released reflector adds a question. Do successive comparisons put it
+closer to the source than a reflector released from rest in the blank
+experiment?
 
-Three numbers enter for each observer: the entropy response of the
-matter in its ball, the deficit of the boundary area and the stress of
-the same matter weighed with independent probes. Entropy stationarity at
-fixed proper volume is a theorem,\footnote{\nolinkurl{saturated_ceiling_on_fixed_volume_path}
-in the Lean module \nolinkurl{EinsteinBranch.StationarityReadout}.} and
-the theorem below turns ten such triples into a bound on every component
-of the Einstein equation, with the coupling $G_N=1/(4\eta_*)$ in the
-limit of small balls. This tower derives macroscopic gravity from
-records. It closes on a declared material of clock pairs, which supplies
-all three numbers on shrinking balls; two quantum fields show that the
-geometry responds to a correlation that neither field's own state shows;
-and source experiments on the law's own records show which of the three
-readings its native records supply (Section~\ref{sec:einstein-native}).
-The clock-pair material reads its own clocks and optical beam, readings
-that the preparation-independent probe response of the law's field does
-not decide.
+How can a surface hold this history? On the sphere of cells, two
+coordinates locate the cell keeping a journal. The journal records a
+sequence of comparisons. A report returning by another route can
+confirm an event with the same origin without adding a second event.
+The two-dimensional screen thus carries histories whose content
+includes direction and elapsed time. Alice can point along one bearing
+and distinguish a near reflector from a far one by the return interval.
+In a stationary radar comparison with an immediate reply she assigns
+range $c\Delta\tau/2$. Two angles and that range describe a place
+in three dimensions. The other observers test her reconstruction
+by comparing their records of the same signals.
+
+To see how a record can predict a geometric change, consider five
+equally likely joint answers. Alice sees the first two as one outcome
+and the other three as another. Bob can supply the missing distinction.
+If the probability of the rarer outcome increases by a small amount
+$dp$, Alice gains $\log(3/2)\,dp$ in entropy to first order. The joint
+entropy is stationary at the uniform distribution. Exactly that much
+less uncertainty remains for Bob to resolve. Section~\ref{sec:einstein-native}
+gives an experiment in which the same change also measures material
+work.
+
+The geometric step needs a calibration. Suppose the observers can
+identify the boundary contribution to their record budget with
+$\eta A$ on the very regions they survey, where $A$ is proper area and
+$\eta>0$ is fixed independently. Let $S$ denote the bulk entropy.
+If $S+\eta A\le C(V)$ and the reference attains the bound, the sum
+has a maximum on every two-sided differentiable path at fixed proper
+volume $V$. If the interior needs more information, an unchanged or
+larger area would exceed the allowance. The boundary must lose area.
+To first order,
+\[
+ \delta A\big|_V=-\delta S/\eta .
+\]
+This predicts the first-order area change.\footnote{\nolinkurl{saturated_ceiling_on_fixed_volume_path}
+in the Lean module \nolinkurl{EinsteinBranch.StationarityReadout}.}
+A separate survey can test the prediction. The finite counting
+argument alone leaves the conversion from Bob's missing information
+to proper area undetermined.
+
+Why does less area also mean less room at a given distance? On a
+smooth spatial slice, adding a thin shell of proper thickness $dr$
+adds $dV=A(r)\,dr$ before the first cut point. Smaller shells
+throughout the interval enclose less volume. To enclose the original
+volume Alice must go farther. One must check whether the larger radius
+offsets the loss of area. On a small geodesic ball it offsets only
+part of it (Figure~\ref{fig:einstein-ball}).
 
 \begin{figure}[!htb]
 \centering
 \input{../paper/tex_fragments/figures/FIG_FLAGSHIP_EINSTEIN_BALL.tex}
-\caption{Gravity as a balance of three measurements on one small ball of
-fixed proper volume. With matter inside, the observer must go farther out
-to enclose the same volume and finds less boundary area. Entropy
-stationarity balances the area deficit against the entropy of the
-matter, which the same observer also weighs with material probes. Ten
-observers in relative motion turn these balances into every component of
-the Einstein equation (Theorem~\ref{thm:einstein}).}
+\caption{Three quantities on one ball. A calibrated, saturated
+record budget predicts the area deficit at fixed proper volume.
+Rulers and clocks can check it. Independently weighing the source
+tests whether the entropy response measures the same stress.
+Ten frames determine the Einstein residual
+(Theorem~\ref{thm:einstein}).}
 \label{fig:einstein-ball}
 \end{figure}
 
-\subsection{One source and two independent measurements}
+\subsection{From a record budget to the curvature of a ball}
 \label{sec:einstein-inputs}
 
 Use signature $(-,+,+,+)$ and units $\hbar=c=k_{\rm B}=1$. On each refinement
@@ -2607,10 +2632,22 @@ observers measure energy, momentum flux and work in those regions with
 material probes calibrated independently of the entropy and area. They
 freeze the ordinary-matter calibration before changing the overlap state.
 
-At $p$ the Gauss constraint gives $R^{(3)}=2G_{ab}u^au^b$ on the
-geodesic slice, and expanding volume and area at fixed proper volume
-gives the area coefficient $a_u=-C_\ell(G_{uu}-\Lambda)+o(\ell^4)$
-\cite{ophEinstein}, with
+Write $\mathcal R$ for the spatial scalar curvature at the centre.
+For proper radius $r$ the small-ball expansion and its shell integral
+give \cite{ophEinstein}
+\[
+ \frac{A(r)}{4\pi r^2}=1-\frac{\mathcal R r^2}{18}+o(r^2),
+ \qquad
+ \frac{V(r)}{4\pi r^3/3}=1-\frac{\mathcal R r^2}{30}+o(r^2).
+\]
+Solving for the radius that encloses $4\pi\ell^3/3$ gives
+$r=\ell+\mathcal R\ell^3/90+o(\ell^3)$. At this radius the fractional
+area loss relative to $4\pi\ell^2$ is $\mathcal R\ell^2/30$ to leading
+order, the same fraction as the volume loss at radius $\ell$. The
+geodesic slice has vanishing extrinsic curvature at its centre, so
+the Gauss relation gives $\mathcal R=2G_{ab}u^au^b$ there. Subtracting
+the vacuum comparison yields $a_u=-C_\ell(G_{uu}-\Lambda)+o(\ell^4)$,
+where
 \[
  C_\ell=\frac{4\pi\ell^4}{15}
        =\int_0^\ell 4\pi r^2\frac{\ell^2-r^2}{2\ell}\,dr .
@@ -2619,15 +2656,26 @@ If the ball's measured modular generator is the
 stress integral with weight $2\pi(\ell^2-r^2)/(2\ell)$, the modular first
 law $\delta S_{\rm bulk}=\delta\langle K_{\rm ball}\rangle$ gives the
 leading response $2\pi C_\ell T_{uu}$; this identification of
-$K_{\rm ball}$ with the action stress is a physical premise. Jacobson
-obtained the Einstein equation from the Clausius relation on local
-horizons \cite{jacobson95} and from the entanglement equilibrium of small
-balls \cite{jacobson16}; for nonconformal matter the modular generator of
-a ball differs from the stress integral \cite{casini2016}. Entropy
-stationarity independently requires the edge and centre contribution to
-be $\eta a_u$ and the total first variation at fixed proper volume to
-vanish, and the area and bulk measurements determine whether their
-signed variations cancel.
+$K_{\rm ball}$ with the action stress is a physical premise. On this
+identification the balance gives $G_{uu}-\Lambda=(2\pi/\eta)T_{uu}$
+to leading order. Eliminating $a_u$ required no separate
+detection of its small change. The geometric expansion must apply
+to the same boundary that carries the entropy term.
+
+Jacobson's 1995 derivation applies the Clausius relation to heat crossing
+local causal horizons \cite{jacobson95}. His 2016 argument uses
+entanglement equilibrium in small balls at fixed volume
+\cite{jacobson16}. The second comparison is closer to the one here.
+For nonconformal matter the identification of a ball's modular
+generator with the stress integral needs particular care
+\cite{casini2016}. There is also a useful analogy with the
+anti-de Sitter/conformal field theory correspondence (AdS/CFT). Ryu and Takayanagi
+relate a boundary region's entanglement entropy to the area of a
+minimal surface in the bulk \cite{ryu2006}. With that prescription,
+Faulkner and colleagues use the entanglement first law for all
+boundary balls to derive the linearized Einstein equations about
+anti-de Sitter space \cite{faulkner2014}. OPH must establish its own
+area calibration from the records of its observers.
 
 \subsection{Ten observers determine the Einstein tensor}
 \label{sec:einstein-theorem}
@@ -2686,6 +2734,21 @@ First variations at one reference give the linearized equation there.
 Null contractions give the direct check
 $R_{ab}k^ak^b=8\pi G_NT_{ab}k^ak^b$, and nine null directions determine a
 symmetric tensor up to a multiple of $g$ \cite{ophEinstein}.
+
+What does Alice predict for Bob's reflector? Consider an isolated
+static sphere of independently weighed mass $M$ with negligible
+cosmological term. In its vacuum exterior the time and radial
+equations give the Schwarzschild factor $f(r)=1-2G_NM/r$, where
+$r$ is defined by the area $4\pi r^2$ \cite{ophEinstein}. For
+stationary observers at $r_A<r_B$ outside the horizon, the intervals
+between the same successive pulse marks obey
+$\Delta\tau_A/\Delta\tau_B=\sqrt{f(r_A)/f(r_B)}$. Release the
+reflector at rest at $r_B$. If its free motion follows this same
+metric, the radial geodesic equation gives
+$d^2r/d\tau^2=-f'(r_B)/2=-G_NM/r_B^2$ at release on its carried
+clock. One inferred geometry therefore predicts two different
+comparisons. The spatial area deficit in a single frame alone
+would leave the clock rate undetermined.
 
 \subsection{Einstein's equation on a material of clock pairs}
 \label{sec:einstein-dust}
@@ -2750,19 +2813,40 @@ shows at preparation \cite{ophEinstein}.
 \subsection{What source experiments on the law measure}
 \label{sec:einstein-native}
 
-Theorem~\ref{thm:einstein} needs six premises on one source, each an
-observer measurement: a common proper geometry with clocks, rulers and
-observer frames; a regional entropy that measures the propagating
-stress; independent conservation of that stress; stationary generalized
-entropy at fixed proper volume; ten timelike frames with controlled
-errors across radii; and one universal coupling. Experiments on complete
-spheres and in the level-202 slices measure what native records supply
-for each, and each experiment stops one candidate reader.
+On the fully enrolled level-4 sphere, owners 0, 256, 512, 768 and
+1024 form a ring. Place three distinct colours, a weak lower and a
+vacancy around it, with the lower two or three steps after the vacancy.
+Give the ten placements equal probabilities, the colours their equal
+symmetric superposition on each placement, and each charge arrangement
+its minimum electric field with vacuum radiation. On fresh copies
+the ends of one contact report even or odd exchange, including its
+electric write. The two owners immediately beyond them report how
+many of them carry colours. The joint answers are even with zero, one
+or two colours and odd with one or two. Each has probability $1/5$.
+Odd is Alice's rarer answer in the example above.
 
-Load is conserved, the native form of the third premise: every write of
-the law conserves total load (Section~\ref{sec:law}), and all observer
-records of the complete 80-observer sphere account for every unit.
-The first premise takes its ruler from the field's light, whose long
+Repeat around the five contacts. For odd probabilities $p_i$ the
+material energy is $E=50+\sum_i p_i$ in exchange units. The four
+occupied outward contacts contribute 34 and the two load differences
+on the ring contribute 16. Thus the sum of the five binary entropy
+variations is $\log(3/2)\,\delta E$. The neighbours' conditional
+entropies lose precisely this amount. The identity also holds with
+different time weights on every contact at fixed vacancy probabilities.
+An independent motion test changes the phase of a marked lower or
+vacancy and reads its subsequent occupation. Two phase contrasts at
+different positions both cost $-0.962086$ units. With successive ring
+weights 1 through 5 their predicted changes are $-2.88626$ and
+$-3.84834$. The short releases return $-2.88619$ and $-3.84825$,
+each with a finite propagation allowance of 0.0384.\footnote{The
+\href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/resonant/modular}{five-owner comparison}
+gives the tests and Lean identities in \nolinkurl{Records} and
+\nolinkurl{Temporal}.}
+
+This identifies a time variation of the material action on the
+exchange hand. A conversion to proper time, spatial stress including
+supports, and the geometric meaning of the neighbours' records require
+independent arguments. Total load conservation alone gives no
+conservation law for the stress tensor. One candidate ruler uses the field's light, whose long
 waves travel $h\sqrt{3/2}\,\Delta$ per tick in every direction
 (Section~\ref{sec:fields}). Granting a perfect radial ruler, three smooth round
 geometries reproduce every radial reading, every stationary clock rate
@@ -2823,9 +2907,8 @@ calculation, retrospectively at that size and prospectively for fifteen
 rod readings at three smaller sizes, and halving the collar's radial
 response breaks the forecast \cite{ophEinstein}.
 
-The chain therefore names what a gravitational reading of the law
-contains, and the tower turns it into the Einstein equation at
-$G_N=1/(4\eta_*)$. Every enrollment of the law is drawn before any
+An optical comparison depends on how the material responds to the
+probe. Every enrollment of the law is drawn before any
 material is compared, and the field obeys an affine recursion
 $z_{n+1}=Sz_n+J_n$, so a calibrated probe $b$ written at step $m$ changes
 a linear receiver $r$ at step $n$ by $rS^{n-m}b$ whatever the background,
@@ -2837,9 +2920,13 @@ every preparation, and a stationarity condition that asks two
 preparations with entropy responses $s_0$ and $s_1$ to move one such
 area misses by at least $|s_1-s_0|/2$.\footnote{\nolinkurl{common_reading_residual}
 in the Lean module \nolinkurl{EinsteinBranch.CommonReadingResidual}.}
-Other record comparisons can depend on the source, and
-Section~\ref{sec:source-phase} declares one. A proper-area measurement at fixed proper volume would test how
-the source changes its geometry.
+On the five-owner ring a pulse can instead change the exchange
+current. Let it circle a nearby face once, then twice on a separate
+copy. A balanced exchange between arrival and return makes the two
+signed echoes resolve an internal energy change of $0.00835461$
+exchange units that the linear response to a common weak drive misses.
+The detector reads work. Interpreting a change of echo strength as a
+change of travel time would require a separate timing comparison.
 
 A regular patch supplies a radiation example~\cite{rsNullBeam,ophEinstein}.
 A beam read on the fully enrolled level-4 chart has two curved
@@ -3093,8 +3180,8 @@ Gauge and matter & Conditional Standard Model Lie type, a declared matter
 representation and centre characters &
 Centre classes do not identify species. Charges, spin, statistics and
 mixing must be recovered on one process and one compatible physical limit.\\
-Gravity & Entropy stationarity and ten timelike comparisons give the
-Einstein equation; a declared clock-pair material realizes them, recovers
+Gravity & A calibrated entropy balance and ten stress comparisons
+give the Einstein equation. A declared clock-pair material recovers
 $G_N$ and predicts light bending; a weighed overlap stress gravitates at
 the same coupling; a declared lapse-phase law moves the phase per tick
 to ratio $8/5$ at equal tick counts & The spherical pull, clock
@@ -3186,7 +3273,7 @@ Gravity: Einstein residual (Theorem~\ref{thm:einstein}) & Regional
 entropy, area and stress of the declared clock-pair material in ten frames
 & The Einstein equation through fourth order with $G_N$ recovered; a
 declared lapse-phase law gives a source-dependent phase per recorded
-tick. Link: the three readouts on the matter of a measured proper-area or tidal response to weighed energy\\
+tick. Link: identify the boundary term with proper area and the bulk term with action stress on the law's own records\\
 Public-record identities (Theorem~\ref{thm:born}) & Counts of completed
 journal labels, and detectors that evaluate the booked operation & A
 unique diagonal density on the journal algebra, and Born weights on the
@@ -3623,9 +3710,10 @@ units, released field pulses obey the Maxwell recurrence, and strict
 births obey the Born and L\"uders rules on a declared reader. Every
 finite order of shared records, with every protocol run on it, has a
 realization in a smooth, curved $3{+}1$-dimensional spacetime that keeps
-each observer's probabilities. Because the records live on a
-two-dimensional screen, entropy stationarity at fixed volume gives the
-Einstein equation; on a declared material of clock pairs ten moving
+each observer's probabilities. A saturated budget at fixed proper volume predicts an area deficit
+when matter entropy rises. With the boundary geometry and the stress
+of that matter identified on the same small balls, the balance gives
+the Einstein equation. On a declared material of clock pairs ten moving
 observers balance entropy and area through fourth order, clocks recover
 Newton's constant and an independent light beam measures the focusing
 they predict. Records that two observers share and neither reads alone
@@ -3638,11 +3726,11 @@ and, with the measured matter fraction, an expansion rate of
 the vacuum amplitude 4.28 standard deviations below the joint DESI fit
 of baryon acoustic oscillations and the microwave background.
 
-The finite theorems constrain what observers can recover, and the records
-of the law realize their premises. The remaining links are experiments
-on the law's own records: a weighed stress on one source of its matter
-with a measured proper-area or tidal response to weighed energy, a regional observable
-map of sufficient rank for the $3{+}1$-dimensional field, a two-valued
+The finite theorems constrain what observers can recover. The local
+record tests identify which premises the law realizes. For gravity
+the boundary record must carry proper area on the same regions where
+the bulk reading weighs the action stress. Further physical inputs
+include a regional observable map of sufficient rank for the $3{+}1$-dimensional field, a two-valued
 spatial record at fixed charge, and the identification of the screen
 with the observers' horizon.
 
@@ -4089,6 +4177,17 @@ state.'' \emph{Physical Review Letters} \textbf{75}, 1260--1263.
 Jacobson, T. (2016). ``Entanglement equilibrium and the Einstein equation.''
 \emph{Physical Review Letters} \textbf{116}, 201101.
 \url{https://doi.org/10.1103/PhysRevLett.116.201101}
+
+\bibitem{ryu2006}
+Ryu, S., and Takayanagi, T. (2006). \textit{Holographic Derivation of
+Entanglement Entropy from AdS/CFT}. \emph{Physical Review Letters}
+\textbf{96}, 181602. \url{https://arxiv.org/abs/hep-th/0603001}
+
+\bibitem{faulkner2014}
+Faulkner, T., Guica, M., Hartman, T., Myers, R.\,C., and
+Van Raamsdonk, M. (2014). \textit{Gravitation from Entanglement in
+Holographic CFTs}. \emph{Journal of High Energy Physics}
+\textbf{2014}(3), 051. \url{https://arxiv.org/abs/1312.7856}
 
 \bibitem{casini2016}
 Casini, H., Galante, D.\,A., and Myers, R.\,C. (2016). ``Comments on
