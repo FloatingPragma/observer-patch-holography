@@ -1,6 +1,6 @@
 # Waiting for the same count on both arms
 
-**Neutral, even after selecting a split.** When every alternative waits for the same number of intervening comparisons, the neutral exchange score cannot exceed **seven** in any disconnected placement. This includes arbitrary positive detector weights fixed beforehand. On the positive preparation the list of possible charge readings alone cannot settle that boundary. At 2,108 intervening comparisons one split admits at least 63 different assignments within the peak allowance. The quadratic estimate on their support exceeds seven. Whether the actual interference does so is open.
+**Neutral, even after selecting a split.** When every alternative waits for the same number of intervening comparisons, the neutral exchange score cannot exceed **seven** in any disconnected placement. This includes arbitrary positive detector weights fixed beforehand. On the positive preparation the list of possible charge readings alone cannot settle that boundary. At 2,108 intervening comparisons one split admits at least 63 different assignments within the peak allowance. The quadratic estimate on their support exceeds seven. The [detector calculation](attainable/README.md) now gives an actual conditional score above 7.01159 with a supplied controller and 0.316405 or less per heralded trial.
 
 [Design](DESIGN.md) · [Neutral check](calc.py) · [Positive example](witness.py) · [Recorded comparisons](receipt.json) · [Independent recurrence test](test_common.py)
 
@@ -32,7 +32,7 @@ On these 63 words let A be the restricted assignment adjacency and start with al
 
     vᵀAv / vᵀv = 504780003786617710508 / 71992205179433450193 > 7.01159.
 
-This exhibits a limitation of the support argument. The measured score also depends on attainable probabilities, path records and the phases of the actual comparison. The earlier all-attempt result includes those possible losses and continues to exclude seven on average. Neither study supplies free baryon binding.
+This exhibits a limitation of the support argument. The measured score also depends on attainable probabilities, path records and the phases of the actual comparison. The earlier all-attempt result includes those possible losses and continues to exclude seven on average. The [independent calculation](attainable/crosscheck.py) checks the effect of recording the input or reversing the detector. None of these experiments establishes free baryon binding.
 
 ## Replay
 
