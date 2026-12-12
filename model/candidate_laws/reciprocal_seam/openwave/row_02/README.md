@@ -4,6 +4,8 @@
 
 [Split before delivery or after return](catalogue_balance/SUPPLIER.md). The receiver distinguishes the negative single from the original double while the entire measured field history agrees. This cancels the electric part of the comparison. The source still needs an independent energy reading against an empty receiver with the same neutral partner.
 
+On a [four-site comparison](dressed_charge/CHARGE_SPECTRUM.md) the two stocks have identical motion too. Their single readings predict all six antisymmetric pair lines and currents at both contact strengths. Returning to the three-site lead, [recoil with all lines retained](dressed_charge/PACKET_METER.md) excludes a common translation of a free mixture even if each pulse has an unknown momentum response.
+
 [Recoil on this same Level 202 lead](catalogue_balance/IMPULSE.md) gives a third gain of 0.32258 exchange units where a sharp, free recoil fit to the first two gives 0.33103. The third through fifth settings fail the equal-impulse test even for an arbitrary fixed mixture of starting momenta. [The guide current](catalogue_balance/LINES.md) connects different energy lines.
 
 [Can observers reconstruct this route?](catalogue_balance/LISTENERS.md) Three pairs predict a fourth electric change exactly. The [catalogue rest-term test on this same charge](catalogue_balance/README.md#does-the-catalogues-field-test-weigh-this-charge) gives zero extra term in the free field equation. The matter energy is undetermined. An unsplit double produces the same free field readings as the lower on this route. [Eleven separate cases](catalogue_balance/CROSSCHECK.md) check the prediction at another receiver against the archive.

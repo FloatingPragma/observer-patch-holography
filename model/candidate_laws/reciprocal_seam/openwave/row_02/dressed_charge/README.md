@@ -1,5 +1,7 @@
 # What the observer's scale reads with the electric field attached
 
+The [lower and double](CHARGE_SPECTRUM.md) give the same inertia at all four single lines. Their measurements predict every joint energy and signed current in the six-dimensional antisymmetric sector. A terminal load guard distinguishes the two stocks even though their charge motion agrees with that of two identical fermions on the junction.
+
 When A, B and C [retain all three lines](PACKET_METER.md), the scale reads 3.0992 to 3.1007 in route units without using the pulse dial. The work and current exclude a rigid free recoil even for a mixture with unknown impulse at each setting and a common velocity offset.
 
 Opening the third contact lets the observers [select a line with an exchange minus](NEUTRAL_EXCHANGE.md). They begin with a sharp upper and vacancy beside two negatives. Recording the neutral position removes the definite sign without changing the charged positions. The measured inertia belongs to the joint preparation.
