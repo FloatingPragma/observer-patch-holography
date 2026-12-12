@@ -83,15 +83,15 @@ def validate(workflow: str, lakefile: str) -> list[str]:
     )
     cache_body = cache_step.group("body") if cache_step else ""
     cache_condition = (
-        "        if: steps.budget_build.outputs.status == '0' || "
-        "steps.budget_build.outputs.status == '124'"
+        "        if: steps.budget_build.outputs.status == '124' || "
+        "(steps.budget_build.outputs.status == '0' && github.event_name != 'pull_request')"
     )
     if (
         "        id: budget_build" not in changed_body.splitlines()
         or cache_condition not in cache_body.splitlines()
         or "uses: actions/cache/save@" not in cache_body
     ):
-        errors.append("the core Lean cache must save successful and timed-out builds using the declared budget_build status")
+        errors.append("the core Lean cache must save timed-out builds, and completed builds outside pull requests, using the declared budget_build status")
 
     for excluded in (
         "Screen/OPHScreen.lean|Screen/GoldenSectorPSL2F5Representations.lean) continue ;;",
