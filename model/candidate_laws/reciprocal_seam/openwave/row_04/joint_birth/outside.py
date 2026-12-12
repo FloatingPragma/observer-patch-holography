@@ -1,0 +1,142 @@
+"""Repeat the address test with the full array, including inconclusive waits."""
+
+import argparse
+from fractions import Fraction
+from hashlib import sha256
+import json
+
+import numpy as np
+from scipy.linalg import eigh
+import sympy as sp
+
+from ..charge_release.electric_count import measure as m
+from .acquire import HERE, WAITS, preparation, source_gradient
+
+INPUT = m.RECORD
+D = len(m.SENSORS)
+S = 10**11
+
+
+def certify(response):
+    a, b = [
+        sp.Matrix([[sp.Rational(v) for v in row] for row in rows]) for rows in response
+    ]
+    K, J = -a[:, :D], -b[:, :D] / 2
+
+    def positive(A):
+        assert A == A.T
+        p = A
+        while p.rows:
+            assert p[0, 0] > 0
+            p = p[1:, 1:] - p[1:, :1] * p[:1, 1:] / p[0, 0]
+
+    positive(2 * J - K)
+    positive(K - J)
+    assert a[:, D] != sp.zeros(D, 1)
+    return dict(
+        rank=D,
+        cosine_open_interval=["1/2", "1"],
+        first_change=next(str(x) for x in a[:, D] if x),
+    )
+
+
+def simulate():
+    data = json.loads(INPUT.read_text())
+    f, _, _, meta = preparation.source(None)
+    assert meta["manifest_sha256"] == data["manifest_sha256"]
+    assert meta["extra"] == data["extra"]
+    ids = m.SENSORS
+    assert all(
+        list(f.edges[j]) == pair
+        for j, pair in zip(ids, data["array"]["listeners"], strict=True)
+    )
+
+    def q(x):
+        return np.rint(S * x).astype(np.int64).tolist()
+
+    F = f.field[ids]
+    vacuum = F @ F.T
+    j = meta["pairs"][0]["seam"]
+    zeta = 3 * f.write[:, j]
+    phase0 = (9 + 6 * float(source_gradient(f, meta))) / 108 - np.dot(
+        abs(zeta) ** 2, -f.phase.imag
+    )
+    signs = {}
+    for n in WAITS:
+        rot = f.phase**n
+        d = (rot - 1) * zeta
+        z = np.exp(
+            -(np.linalg.norm(d) ** 2) / 2
+            + 1j * (np.dot(abs(zeta) ** 2, rot.imag) - phase0 * n)
+        )
+        reports = np.array([F @ (d * f.phase.conj()), F @ d]) * z
+        signs[str(n)] = q(np.stack([reports.real, reports.imag], axis=-1))
+    return dict(
+        array_sha256=sha256(INPUT.read_bytes()).hexdigest(),
+        unit=S,
+        p1=0.5,
+        stay_products=q(vacuum[m.TRI] / 2),
+        signs=signs,
+    )
+
+
+def assess(r, cal, reference):
+    data = json.loads(INPUT.read_text())
+    assert r["array_sha256"] == sha256(INPUT.read_bytes()).hexdigest()
+    response = data["calibration"]["differences"]
+    a, b = np.vectorize(lambda x: float(Fraction(x)))(response)
+    c, V = eigh(-b[:, :D] / 2, -a[:, :D])
+    s = np.sqrt(1 - c * c)
+    W = np.sqrt(2 * s[:, None]) * V.T
+    sigma = cal["scale"]
+    ds = cal["scale_error"]
+    p = r["p1"]
+    cov = np.zeros((D, D))
+    cov[m.TRI] = np.array(r["stay_products"]) / r["unit"]
+    cov[(m.TRI[1], m.TRI[0])] = cov[m.TRI]
+    diagonal = np.diag(W @ cov @ W.T)
+    weights = np.sum(abs(W), axis=1)
+    raw = diagonal.sum() / 2
+    eps = 1e-9
+    delta = eps * np.sum(weights**2 * (abs(1 - c * c / s**2) + 1 / s**2)) / 4
+    upper = (raw + delta) * (sigma + ds) - D * (1 - p - eps) / 2 + 1e-7
+    if not 0 <= upper < 0.0001 or np.max(abs(diagonal * sigma - (1 - p))) > 1e-5:
+        raise ValueError("stay calibration")
+    out = {}
+    for n, pairs in r["signs"].items():
+        a = np.array(pairs) / r["unit"]
+        t, u = (a[:, :, 0] + 1j * a[:, :, 1]) @ W.T
+        corr = (u + 1j * (c * u - t) / s) / 4
+        uncertainty = np.linalg.norm(weights * (1 + (1 + c) / s)) * eps * 2 / 4
+        lower = (
+            (sigma - ds) * max(0, np.linalg.norm(corr) - uncertainty) ** 2
+            - (p + eps) * upper
+            - 1e-7
+        )
+        out[n] = float(np.floor(lower * 1e9) / 1e9)
+    return dict(
+        certificate=certify(response),
+        manifest_sha256=data["manifest_sha256"],
+        component_error=eps,
+        stay_number_upper=float(np.ceil(upper * 1e9) / 1e9),
+        lower=out,
+        small_positive=sum(x[0] > 0 for x in reference["bounds"]["ordinary"].values()),
+    )
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--write", action="store_true")
+    write = parser.parse_args().write
+    r = simulate()
+    result = assess(
+        r,
+        json.loads((HERE / "readings.json").read_text()),
+        json.loads((HERE / "comparison.json").read_text()),
+    )
+    for name, doc in (("array", r), ("outside", result)):
+        p = HERE / (name + ".json")
+        if write:
+            p.write_text(json.dumps(doc, indent=2) + "\n")
+        else:
+            assert json.loads(p.read_text()) == doc
