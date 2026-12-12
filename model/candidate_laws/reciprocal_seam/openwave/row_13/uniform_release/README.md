@@ -1,5 +1,9 @@
 # Three groups after release
 
+**[Separation at a measured exchange score](../../row_13/contrast_floor/README.md).** On the complete 80-observer sphere, both prepared releases score above 7.999999 out of eight at every free wait. All 45 charge correlations can change. At that score disconnected placements still cost over 0.01302639 more mean field work for the neutral core and 0.00412763 more for the positive core. Breakup that loses the signal remains open. [Independent calculation](../../row_13/contrast_floor/AUDIT.md)
+
+**[Level 202 catalogue](../../row_13/contrast_floor/SOURCE.md).** Two connected nine-site groupings in a 901-owner Level 202 sample give the same neutral charge pattern. They share eight owners and both repairs. Repeating the writes with six fixed colours predicts zero or one unit with equal probability. At either probe reading only one exchange can contribute. These untreated copies cannot reach the strong signal of the prepared releases. [Camera records and replay](../../row_13/contrast_floor/camera/README.md)
+
 **[Guided separation](FEEDBACK.md).** Three successive charge readings guide a colour into a vacancy with lower mean field work in both preparations. Four sites are needed if chosen beforehand. This control permits one internal exchange before the exit. The strong exchange signal is lost. Some trials cost work and the field budget excludes the controller.
 
 Two commissioned preparations on the complete Level 1 sphere retain three identifiable groups at every subsequent recorded field comparison. One has charges $+2/3,-1/3,-1/3$ in some order and the other $+2/3,+2/3,-1/3$. In either case the measured mean field work is below that of **every disconnected placement preserving the pairwise charge products**. If those products can change, there are cheaper disconnected preparations, even ones that retain a strong coherent signal.
