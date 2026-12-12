@@ -112,3 +112,37 @@ assert_no_sorry upward
 assert_no_sorry sameMean
 end
 end ReciprocalSeam.Cold
+
+namespace ReciprocalSeam.Cold
+noncomputable section
+set_option autoImplicit false
+
+/-- Each variable charge contact contributes its odd probability,
+including its constant half. The reference log odds agree. -/
+theorem bits (l r l' r' D D' β : ℝ)
+    (base : l+r = 1+D) (other : l'+r' = 1+D') :
+    β*(l'-l)+β*(r'-r) = β*(D'-D) := by
+  linear_combination β * other - β * base
+
+/-- A fixed bank of bits at fixed gain cannot supply a nonzero compact
+source first law at three enclosing radii, even for a signed contrast.
+The radial second moment and total energy are left arbitrary. -/
+theorem threeRadii (a b c s k j : ℝ) (ab : a ≠ b) (bc : b ≠ c) (ca : c ≠ a)
+    (A : a*s = a^2*k+j) (B : b*s = b^2*k+j) (C : c*s = c^2*k+j) :
+    s=0 := by
+  have zero : (a-b)*(b-c)*(c-a)*s=0 := by
+    linear_combination (b^2-c^2)*A+(c^2-a^2)*B+(a^2-b^2)*C
+  exact (mul_eq_zero.mp zero).resolve_left (mul_ne_zero
+    (mul_ne_zero (sub_ne_zero.mpr ab) (sub_ne_zero.mpr bc)) (sub_ne_zero.mpr ca))
+
+/-- Equal incident work makes the candidate work stress vanish.
+The two error budgets must then cover the entire proposed area price. -/
+theorem errors (s B e₁ e₂ : ℝ)
+    (bulk : s ≤ e₁) (area : B-s ≤ e₂) : B ≤ e₁+e₂ := by linarith
+
+assert_no_sorry bits
+assert_no_sorry threeRadii
+assert_no_sorry errors
+
+end
+end ReciprocalSeam.Cold

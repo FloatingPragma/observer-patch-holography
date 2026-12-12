@@ -1,0 +1,36 @@
+{
+  "quarter_Lambda_R_squared_outer_if_calibrated": [
+    "28633019874713/28729365090745",
+    "414875098212065/413738821322849"
+  ],
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "frozen_beacon_sha256": "5735f574a308bd1c36c808906237848c1e41dd2e27935437327d9dfb854e47c7",
+  "emission_versions": [
+    9,
+    61
+  ],
+  "reception_versions_at_observer_0": [
+    10,
+    62
+  ],
+  "source_spans_picoradians_before_count_error": {
+    "1597151106": [
+      37625780664248,
+      37625780664249
+    ],
+    "1597151119": [
+      37629050120259,
+      37629050120260
+    ]
+  },
+  "count_allowance_per_span_picoradians": 16430000000,
+  "B_over_A_outer_interval": [
+    "37612620120259/37642210664249",
+    "3137123343355/3134112555354"
+  ],
+  "max_cap_fraction_if_A_is_pole": "14795271995/37642210664249",
+  "quarter_and_edge_predictions_if_calibrated": "1/2",
+  "unit_cap_at_pole_admitted": true,
+  "physical_latitudes_established": false
+}

@@ -6,6 +6,14 @@ On Level 202 the three local electric launches genuinely produce independent rec
 
 [Design](DESIGN.md) · [Geometric argument](PAIR.md) · [Scalar geometry in Lean](Pair.lean) · [Signals and tests](record.json) · [Instrument](read.py) · [Scalar reading tests in Lean](Readings.lean) · [Independent replay](test_surface.py)
 
+## How much of the surface must observers measure?
+
+* [Two clock rates](cap/README.md) can suffice on a static round cap. On the specified branch a ring enclosing a quarter of the total sphere area must run at half the pole rate. The Level 202 clocks agree within 0.1%. Their latitudes are unknown.
+* [Three tours and the same beacons](cap/TOURS.md) remove the need to locate the receiver or assign common beacon rates on the static de Sitter branch. The minimum required mean inverse clock rate exceeds 1.124924. The measured upper bound is 1.000842.
+* [Four stations](line/README.md) on a short geodesic can replace the area survey by one calibrated spacing once the two motions are qualified. The first usable electric comparison gives the flat limit. Nine later delays give mutually different apparent curvatures.
+* [Three parallel area surveys](TRACE.md) can test the second derivative with a bounded remainder. The Level 2 field setting changes a parked reading through −12/5, 0, 12/5. All 187 electric differences stay fixed. A separate integrated trace formula quantifies the missing correction for the folded Level 202 triangles.
+* [Allowing unknown positive edge weights](WEIGHTS.md) makes the local trace equations for the three signals feasible at delays 20 and 21. Both still fail the triangle orientation test. Those weights were selected using the readings.
+
 ## Which premise has changed?
 
 If a surface is totally geodesic, initially parallel tangents show no bending relative to its normal. Have surveyors compare how that bending changes under two displacements. Measure all components of the spatial second fundamental form, including shear. An unchanged area alone is insufficient. On the [product vacuum control](../vacuum_source/README.md#constructed-controls-with-area-4π) **every** normal displacement preserves the intrinsic metric to first order. Only one independent normal displacement preserves the bending.
