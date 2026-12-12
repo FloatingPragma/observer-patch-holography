@@ -45,6 +45,54 @@ panels give at least 98% simultaneous sampling coverage by a union bound,
 conditional on the detector models and unwrap branches. Calibration,
 physical interpretation and systematics lie outside this allowance.
 
+## Which way did the messages actually travel?
+
+**Every earliest tour went through observer 0 twice.** In the [replay](relay.py)
+of the published [passive tag protocol](../../clocked_waist_ambiguity.py)
+only a productive comparison can forward the tag. Call observer 0 O and the
+three beacons A, B, C in increasing address order (1597151106, 1597151113,
+1597151119). An ordinary trip via A then B reads O₀ → A₁ → O₂ → B₃ → O₄.
+Subscripts identify local records. Every ordered pair gives this pattern.
+The peers have no direct connection and O is their only common enrolled
+neighbour. The two transfers on the middle leg are forced. Thus the
+four-appointment tour concatenates two trips back to O. It supplies no
+independent transverse range.
+
+Now change **only the instrument**. Keep every repair and every available
+receipt. During the middle leg alone, prevent O from forwarding the added
+tag. The two direct legs may use O as before. Read the first return to O.
+
+| First then second | Ordinary return | Return with forwarding withheld |
+|---|---:|---:|
+| A → B, B → A | 4 | 6 |
+| B → C | 4 | 6 |
+| A → C | 4 | 10 |
+| C → A, C → B | 4 | No return in the recorded domain |
+
+Starting at C, the tag can leave for O or 1597151117. In this record the
+latter can pass it only to C or its own next comparison. With O excluded
+from forwarding, neither other beacon can receive it. This is a finite
+statement through the causal past of O's record 16. It says nothing
+about delivery outside that past. A → C can get through B. These
+new routes also fail as direct light paths. Their middle leg alone
+can exceed the length of a journey via O. The withheld tag never
+changes which comparisons a repair makes.
+
+The [receipt](relay.json) records both trials and the 454 nonempty lists
+of successors reachable from the launch. A row gives the local version,
+the source and all recipients at the next version. The mounted replay
+checked the current material hashes, all 344 central receipts, 1,951
+events in the past and the original tag transcript digest. Only this
+simulated follow-up attaches and suppresses tags. The [portable check](test_relay.py)
+also propagates all tagged alternatives one version at a time and tests
+an added common peer as a positive control. From RER with the mounted
+release, regenerate the receipt with
+
+~~~sh
+d=model/candidate_laws/reciprocal_seam/openwave/row_28/moving_surface/cap
+python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_28.moving_surface.cap.relay "/Volumes/My Passport/OPH Universes/Reciprocal Seam/20261203-electric-seams-v1/observations/level202-r3000" | diff - "$d/relay.json"
+~~~
+
 ## The receiver need not be geodesic
 
 Let R = √(3/Λ) and x = d/(N₀R). In the static coordinates of the

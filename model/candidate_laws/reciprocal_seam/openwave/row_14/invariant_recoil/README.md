@@ -1,5 +1,7 @@
 # Can a calibrated push weigh the same nine?
 
+**[What survives when the drive stops?](../released_ranks/README.md)** Switch off the drive and the position checks on the Level 202 ring. A last comparison still reads the kick across the nine positions. The neutral centre stays positive and the outside shells stay negative. No position changes during the wait. Changing the return current reverses which group costs more on the ring alone. Including the connection to the companion keeps the positive group more expensive in both cases. These prices do not determine the two rest masses.
+
 **On this monitored aperture the positive group takes more work for the same kick. Every occupied rank moves farther for the positive group at one appointment and farther for the neutral group at twice that wait.** Both observations survive any fixed cost per unit charge. The slowest oscillation carries over 99.97% of the displacement weight and less than 0.000022% of the energy curvature. Using the whole work as the kinetic energy of a free body fails a two-kick test.
 
 [Exploratory plan](DESIGN.md) · [Rational enclosures](recoil.py) · [Readings](receipt.json) · [Independent propagation](test_recoil.py) · [OW-14](../../solutions/row_14.md)

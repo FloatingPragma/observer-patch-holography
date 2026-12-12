@@ -1,5 +1,7 @@
 # Would an isolated supply keep the selected split above seven?
 
+**[Can a finite supply power the separation?](delivery/README.md)** Let a controller exchange energy with the field and conserve the total on every transfer. With a precisely tuned supply, the selected separation scores above 7.00793078. Copying which route was taken drops the score to zero. The construction needs about 1.68 × 10⁸⁰ supply labels. The separation occurs on 4.5126% of signalled launches, about 0.04178% of all preparations. The controller approximates the two scheduled operations. Free stability is still open.
+
 **No, if the most it can deliver is 1.762 field work units.** On the
 [63 positive routes](../../coherent_exit/overlap/common/attainable/README.md)
 the same analyzer cannot exceed 6.975078 at the published delivery rate.

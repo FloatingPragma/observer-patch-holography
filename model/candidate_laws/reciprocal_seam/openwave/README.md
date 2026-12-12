@@ -1,5 +1,7 @@
 # Reciprocal Seam OpenWave research
 
+[04 · What stays linked to the opening pair?](row_04/joint_birth/README.md) · [13 · Can a finite supply power the separation?](row_13/work_record/energy_reference/delivery/README.md) · [14 · What survives when the drive stops?](row_14/released_ranks/README.md) · [23 · Can a probe read the width of a charge?](row_23/released_radius/README.md)
+
 [04 · Can the listeners guess one hidden sign?](row_04/charge_release/electric_count/single/README.md) · [13 · Can the meter power the split by itself?](row_13/work_record/energy_reference/README.md) · [14 · Which group moves farther after a kick?](row_14/invariant_recoil/README.md) · [23 · Can one visit calibrate the phase?](row_23/pulse_scale/README.md)
 
 [04 · Can local electric readings count a travelling quantum?](row_04/charge_release/electric_count/README.md) · [13 · What does the controller remember?](row_13/work_record/README.md) · [14 · Can both moving groups reach the same detector?](row_14/integer_balance/README.md) · [23 · Does the coupling change across the travelling frequencies?](row_23/price_spectrum/README.md)
