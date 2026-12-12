@@ -1,5 +1,10 @@
 # Reciprocal Seam OpenWave row programme
 
+## Energy comparisons after the source stops
+
+1. **04 and 23.** Use [one exchange](row_04/equal_visit/README.md) to cancel the unknown static phase. Separately check the frequency-resolved response at fixed power and both clock origins. A one-step delay alone is too weak to rule out a stopped packet. The [full crossing price](row_23/free_crossing/WORK.md) gives a necessary control against reading a work convention as a new coupling.
+2. **13 and 14.** Retain the [neutral bypass](row_13/free_barrier/README.md) and the [two-contact reaction](row_14/common_rest/README.md) as positive controls for the motion of the same groups. Require a common released trigger that can move at least one control. Compare the corresponding whole reaction and radiation at fixed clearance before assigning a rest term.
+
 ## Separate the clock from the opening
 
 For 03 and 04, keep the [three local readings](row_04/confined_birth/single/README.md) and vary the aperture at fixed signed transfer. Enrol the controls before checking their frequency. A response tracking the local geometry at unchanged charge needs an independent rest reference. Check a zero transfer with a neighbouring write and a constant copy carrying the same stationary part.
