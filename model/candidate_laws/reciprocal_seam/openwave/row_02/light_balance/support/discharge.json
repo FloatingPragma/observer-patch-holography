@@ -1,0 +1,169 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "lead": 79044661257994,
+  "receipts_sha256": "b9ab1456fadcd6cb4de9f6eff6dd9a6458d82513b3a516452cc083dcaad3b870",
+  "scope": "Closed, balanced endpoint tests in the field work units of the support comparison.",
+  "terms": 104,
+  "initial": "355/1008",
+  "leave": "5/36",
+  "residual_limit": "215/1008",
+  "panels": {
+    "any": {
+      "zero_cuts": [],
+      "assignments": 36036,
+      "at_or_below_blank": 24,
+      "minimum": "47/252",
+      "witness": {
+        "negative": [
+          1553752667,
+          1553752688
+        ],
+        "positive": [
+          1553752644,
+          1553752664,
+          1553752665,
+          1553752666,
+          1553752691,
+          1553752996
+        ]
+      },
+      "available_above_minimum": "167/1008"
+    },
+    "source": {
+      "zero_cuts": [
+        1553752664
+      ],
+      "assignments": 13860,
+      "at_or_below_blank": 0,
+      "minimum": "59/252",
+      "witness": {
+        "negative": [
+          1553752667,
+          1553752688
+        ],
+        "positive": [
+          1553752644,
+          1553752665,
+          1553752666,
+          1553752689,
+          1553752691,
+          1553752996
+        ]
+      },
+      "available_above_minimum": "17/144"
+    },
+    "partner": {
+      "zero_cuts": [
+        1553752688
+      ],
+      "assignments": 13860,
+      "at_or_below_blank": 5,
+      "minimum": "29/144",
+      "witness": {
+        "negative": [
+          1553752667,
+          1553752996
+        ],
+        "positive": [
+          1553752644,
+          1553752664,
+          1553752665,
+          1553752666,
+          1553752999,
+          1553753016
+        ]
+      },
+      "available_above_minimum": "19/126"
+    },
+    "both": {
+      "zero_cuts": [
+        1553752664,
+        1553752688
+      ],
+      "assignments": 4620,
+      "at_or_below_blank": 0,
+      "minimum": "85/336",
+      "witness": {
+        "negative": [
+          1553752666,
+          1553752996
+        ],
+        "positive": [
+          1553752665,
+          1553752667,
+          1553752689,
+          1553752691,
+          1553752999,
+          1553753016
+        ]
+      },
+      "available_above_minimum": "25/252"
+    },
+    "group_and_partner": {
+      "zero_cuts": [
+        1553752664,
+        1553752688,
+        1553752666,
+        1553752691,
+        1553752996
+      ],
+      "assignments": 28,
+      "at_or_below_blank": 0,
+      "minimum": "11/36",
+      "witness": {
+        "negative": [
+          1553752665,
+          1553752968
+        ],
+        "positive": [
+          1553752644,
+          1553752667,
+          1553752689,
+          1553752998,
+          1553752999,
+          1553753016
+        ]
+      },
+      "available_above_minimum": "47/1008"
+    }
+  },
+  "mean_clear_fraction_upper": "3/13",
+  "expanded": {
+    "extra_face": [
+      1553752688,
+      1553752644,
+      1553752647,
+      1553752645,
+      1553752690,
+      1553752691
+    ],
+    "leave": "67/468",
+    "residual_limit": "79/378",
+    "both": {
+      "zero_cuts": [
+        1553752664,
+        1553752688
+      ],
+      "assignments": 84084,
+      "at_or_below_blank": 2,
+      "minimum": "97/468",
+      "witness": {
+        "negative": [
+          1553752644,
+          1553752667
+        ],
+        "positive": [
+          1553752647,
+          1553752665,
+          1553752666,
+          1553752691,
+          1553752968,
+          1553752996
+        ]
+      },
+      "available_above_minimum": "356/2457"
+    }
+  }
+}

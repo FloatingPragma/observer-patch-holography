@@ -1,5 +1,7 @@
 # Row 04 · Particle stability (Derrick escape)
 
+**[Can one local kick test how a charge signal travels?](../row_04/local_input/README.md)** At 52–56 one electric kick per illuminated trial tests whether radiation travels differently for two charge locations. A change invisible on empty input is detected even when all frequencies stay fixed. A delayed check reveals when a change disappears after thirteen records. The test needs calibrated contacts and a trusted reversal. The ordinary response shows no relative rotation.
+
 **[Can one distant pair check the two-copy result?](../row_04/local_copies/README.md)** At 52–56 two ordinary meters compare repeated launches with the three source reports. The one-quantum signal occurs on about 2.054% of attempts. Comparing unequal ages exposes a stopped signal. An extra quantum leaves every mean unchanged but changes how readings vary together. The reconstruction needs calibrated moments to within one part in a trillion in absolute units.
 
 **[Can two copies test persistence without selecting launches?](../row_04/selection_free/README.md)** Open three pairs on two copies, undo the openings after one comparison and keep every outcome. Exactly one quantum occurs on 2.05384% of attempts. Its probability and its link to the three source records persist through every free wait. Matching ages alone would miss a stopped signal. Compare one fresh copy with one older copy and the difference is already visible after one record. Reset, isolation and a two-copy detector remain supplied.

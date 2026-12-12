@@ -1,5 +1,7 @@
 # How much work does it take to separate three identified groups?
 
+**[Can ordinary repairs form both charge patterns on the same nine holders?](../field_tags/README.md)** Two ordinary repairs on six prepared colours give the same three identifiable groups without delivery bookings. Half the copies are neutral and half positive. A distant pulse tells which transfer occurred at 32 but cannot reveal the total charge. All four outcomes keep the nine together under isolated exchanges on disjoint contacts. A controller can extract work and split the positive example in two moves. Wider isolated operations can also separate the nine.
+
 Two prepared sets of nine holders each keep three charges and their colour correlations through every allowed free wait. **Every separation by individual whole exchanges has a positive peak cost** even if observers let the three groups dissolve. The least increase is **1/18 neutral** and **0.00822475774 positive**. One occupancy report distinguishes a neutral control that comes apart for free despite matching every electric reading.
 
 Neutral fragments can finish at the original work if they lose their group identities. For the positive preparation even a lower final price is possible. The peak during exchanges and the final energy of fragments answer different questions.

@@ -1,5 +1,17 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+## What can observers tell from a pulse and the local charges?
+
+[Opening, return and separation controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
+
+* [04 · Can one local kick test how a charge signal travels?](openwave/row_04/local_input/README.md) At 52–56 one electric kick per illuminated trial tests whether radiation travels differently for two charge locations. A change invisible on empty input is detected even when all frequencies stay fixed. A delayed check reveals when a change disappears after thirteen records. The test needs calibrated contacts and a trusted reversal. The ordinary response shows no relative rotation.
+
+* [13 and 14 · Can ordinary repairs form both charge patterns on the same nine holders?](openwave/row_13/field_tags/README.md) Two ordinary repairs on six prepared colours give the same three identifiable groups without delivery bookings. Half the copies are neutral and half positive. A distant pulse tells which transfer occurred at 32 but cannot reveal the total charge. All four outcomes keep the nine together under isolated exchanges on disjoint contacts. A controller can extract work and split the positive example in two moves. Wider isolated operations can also separate the nine.
+
+* [14 · Which energy orders survive a distant return?](openwave/row_14/sharp_reference/README.md) For the earlier prepared releases the neutral field costs one third. The least positive price rises from 0.314081 at three contacts to 0.371930 at four when the balancing response is normalized and each station price is nonnegative. With those conditions a distant return gives a higher positive field price. A price per stock and a signed offset can still reverse the mass order.
+
+* [23 · Does the cheapest active charge change another pair’s price?](openwave/row_23/dynamic_scale/README.md) Four charge placements attain the lowest stationary field cost for an ordinary opening, 0.202919. At a common time resolution two of the four responses fall below half strength. The extra variation requires reversing the opening coherently. Recording the charge location removes it. The threshold identifies an eligible preparation. Intrinsic running remains open.
+
 ## Which readings distinguish separation, rest cost and a change in the field?
 
 [Observer comparisons on fresh copies](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)

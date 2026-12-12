@@ -1,5 +1,7 @@
 # Can one distant pair check the two-copy result?
 
+**[Can one local kick test how a charge signal travels?](../local_input/README.md)** At 52–56 one electric kick per illuminated trial tests whether radiation travels differently for two charge locations. A change invisible on empty input is detected even when all frequencies stay fixed. A delayed check reveals when a change disappears after thirteen records. The test needs calibrated contacts and a trusted reversal. The ordinary response shows no relative rotation.
+
 **Yes, with repeated local readings and the source reports.** At 52–56 each trial uses at most two ordinary electric meters, read and discarded individually. There is no mixing of beams, storage of an earlier signal, photon counter or long-lived receiver memory. The receiver checks all 26 moving directions, including those the original source leaves empty.
 
 The reconstructed probability of exactly one quantum per attempt is **0.02053839 ± 0.00008**. The purity of that component together with the private source records is at least **0.98425**. A signal frozen at release fails the age comparison after one count. Adding an extra quantum outside every emitted direction fails even though all the mean readings and source reports agree.

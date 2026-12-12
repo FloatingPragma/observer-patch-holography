@@ -22,7 +22,7 @@ def paths(g, start):
     return prev
 
 
-def drive(patch, pair):
+def drive(patch, pair, *, common=False, internal=False):
     # The two selected strict contacts both moved +3 to their first
     # endpoint, so it now holds the upper single and the other the lower.
     g = {}
@@ -41,11 +41,15 @@ def drive(patch, pair):
     tap = patch["taps"][source]
     assert tap[-1] and patch["before"][source] == -3 and patch["e"][source] == 3
     start = (tap[0], tap[3])
-    routes = paths(g, start)
+    if internal:
+        local = {edge[j] for edge in pair[8] for j in (0, 3)}
+        routes = paths({x: g[x] & local for x in local}, start)
+    else:
+        routes = paths(g, start)
     operations = []
     for f in (0, 1):
         # In the first face's direction the lower travels forward. On
-        # the second face invert the direction to write the difference.
+        # the second face invert for the difference, keep for the sum.
         nxt = {}
         for i, (a, b) in enumerate(zip(patch["left"], patch["right"], strict=True)):
             if f not in (a, b):
@@ -53,7 +57,7 @@ def drive(patch, pair):
             u, _, _, v, *_ = patch["taps"][i]
             if b == f:
                 u, v = v, u
-            if f == 1:
+            if f == 1 and not common:
                 u, v = v, u
             nxt[u] = v
         assert len(nxt) == 6
@@ -71,6 +75,11 @@ def drive(patch, pair):
         assert len(along) == 5
         operations += route + [(u, v)] + along + along[-2::-1] + route[::-1]
     target = [3 * e[7] for e in pair[8]] + [0] * (len(patch["taps"]) - len(pair[8]))
+    if common:
+        target = [
+            3 * (int(a in (0, 1)) - int(b in (0, 1)))
+            for a, b in zip(patch["left"], patch["right"], strict=True)
+        ]
     for first in (4, 5):
         # Coefficients are linear in the endpoint charges. Testing every
         # spectator with a unique symbol checks its current cancels.
