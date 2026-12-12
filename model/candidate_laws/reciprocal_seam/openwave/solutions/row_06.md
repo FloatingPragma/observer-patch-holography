@@ -1,5 +1,7 @@
 # Row 06 · Spin ħ/2
 
+A calibrated sequence of exchanges realizes 120 signed rotations on each of three charged lines. The pulse sequence supplies the angle assignment. The direct third incident exchange loses at least 11/36 from the prepared pair. No transfer of a measured angular momentum unit to a released carrier follows. [Spatial turn and control](../../particles/standard_model/charged_lepton_comparison/spatial_spin/README.md)
+
 Two separately identified negative stocks reached a nominated pair of receivers in 994,829 of 4,194,304 simulated trials. Two alternative exchange laws with a minus sign predicted zero at every exposure on this filled junction. [What carries the minus sign when two charges exchange?](../row_07/filled_junction/README.md)
 
 **Well-posed observation with a mechanism clause.** The requirement names the field of the electron state as the

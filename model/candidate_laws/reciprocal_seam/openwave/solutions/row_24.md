@@ -1,5 +1,7 @@
 # Row 24 · Muon decay
 
+Fifteen ordered chains occur among 426 strict formations in the camera. Eleven groupings across three paths give the proposed charged and neutral balances. Every grouping admits an earlier neutral spectator and a charged single already present after the first contact. The tested tag transfer requires a booking. No muon lifetime follows from the contact order. [Decay controls](../../particles/standard_model/charged_lepton_comparison/weak_reactions/README.md) · [Tracking and handoffs](../../particles/standard_model/charged_lepton_comparison/defect_histories/README.md)
+
 A finite implication identifies the order of a two-step charged-current decay among at most three independently qualified carrier classes. The observed isolated native birth supplies one negative single and one neutral. A tagged heavy-parent cascade is open. [Observer tests and identification theorem](../../particles/standard_model/charged_lepton_comparison/composite_doublets/README.md) · [Formation, recoil and clock](../../particles/standard_model/charged_lepton_comparison/three_measurements/README.md)
 
 Observers 5 and 7 recorded three beat rates on the same transported neutral stock with equally shaped receiver openings. The first receiver predicted all three held returns at the second. Observer 4 used openings of a different shape and resolved only two rates. [Do three particle lines travel with the particle?](../row_10/family_clock/README.md)

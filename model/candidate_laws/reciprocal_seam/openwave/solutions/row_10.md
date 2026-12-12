@@ -1,5 +1,9 @@
 # Row 10 · Neutrino oscillations
 
+On sixteen bridge paths, a joint reading of nine weak positions and their compensating records isolates exactly three directions at arrival and one free field record later. The three bridge works are 13, 14 and 14½. The neutral partners have the same values. Moving a pair changes the result. The matched neutral interval supplies no independent oscillation between the charged energy lines. [Full charged and neutral comparison](../../particles/standard_model/charged_lepton_comparison/nine_echo/README.md)
+
+For a common closed set of exact weak doublets, a difference of a constant and single-position terms between partner energies forces one common shift. A charged eigenline then returns only to itself after a matched neutral wait. Two conditional neutral pulses give three nonzero outputs on the same detector. Their settings supply the mixing. [Partner-gap theorem and controls](../../particles/standard_model/charged_lepton_comparison/partner_gaps/README.md) · [Two detectors](../../particles/standard_model/charged_lepton_comparison/paired_currents/README.md)
+
 Observers 5 and 7 recorded three beat rates on the same transported neutral stock with equally shaped receiver openings. The first receiver predicted all three held returns at the second. Observer 4 used openings of a different shape and resolved only two rates. [Do three particle lines travel with the particle?](../row_10/family_clock/README.md)
 
 **Well-posed on observer records.** Official requirement ([OW-10](../../../../evaluation/openwave_criteria.json)):

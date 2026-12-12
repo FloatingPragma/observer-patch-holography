@@ -1,0 +1,338 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "relay_input_subset_sha256": "8e9ef9901e249ce407cd514f60a0dd74485e92ba995fad5153f7d8a6a4fc60f8",
+  "geometry": {
+    "observer": 1569391557,
+    "ports_toward_0_2_3": [
+      8,
+      2,
+      0
+    ],
+    "port_dot": "-1/sqrt(5)",
+    "same_result_for_true_port_rays": "(1-1/sqrt(5))/2",
+    "measured_trine_same_result": "1/4",
+    "maximum_error_lower_bound_real_axes": "(1-2/sqrt(5))/4",
+    "difference_axes_order": [
+      "8 minus 2",
+      "0 minus 8",
+      "2 minus 0"
+    ],
+    "difference_axis_dot": "-1/2",
+    "port_certificate_sha256": "5a2c60a59c2ee4142c04240a2e927866aea42b4ca4a4d26ba7269ae73d427fd5",
+    "proper_half_turn_maps": [
+      [
+        3,
+        8,
+        11,
+        0,
+        10,
+        6,
+        5,
+        9,
+        1,
+        7,
+        4,
+        2
+      ],
+      [
+        11,
+        2,
+        1,
+        8,
+        7,
+        10,
+        9,
+        4,
+        3,
+        6,
+        5,
+        0
+      ],
+      [
+        1,
+        0,
+        3,
+        2,
+        6,
+        7,
+        4,
+        5,
+        11,
+        10,
+        9,
+        8
+      ]
+    ],
+    "distinct_generated_maps": 6,
+    "total_registered": 60,
+    "extra_axis": "5 minus 8",
+    "extra_half_turn": [
+      4,
+      2,
+      1,
+      7,
+      0,
+      11,
+      8,
+      3,
+      6,
+      10,
+      9,
+      5
+    ],
+    "delay_cos_sin": [
+      "sqrt(5)/3",
+      "2/3"
+    ],
+    "extended_proper_maps": 60,
+    "signed_lifts": 120,
+    "calibrated_tests": {
+      "half_angle": 144,
+      "covariance": 720,
+      "perpendicular_pairs_of_half_turns": 15,
+      "numerical_tolerance": 2e-14
+    }
+  },
+  "channels": [
+    {
+      "flags": [
+        0,
+        0
+      ],
+      "absolute_action": "91/9",
+      "launch_after_optional_03": "3/4",
+      "second_given_launch": "3/16",
+      "incident_01_loss_bounds": [
+        "3/4",
+        "3/4"
+      ],
+      "lower_on_3_2_1_in_order": "2 I/3 - S/3"
+    },
+    {
+      "flags": [
+        0,
+        1
+      ],
+      "absolute_action": "82/9",
+      "launch_after_optional_03": "3/16",
+      "second_given_launch": "3/16",
+      "incident_01_loss_bounds": [
+        "11/36",
+        "3/4"
+      ],
+      "lower_on_3_2_1_in_order": "4 I/9 + S/9"
+    },
+    {
+      "flags": [
+        1,
+        1
+      ],
+      "absolute_action": "73/9",
+      "launch_after_optional_03": "1/4",
+      "second_given_launch": "3/16",
+      "incident_01_loss_bounds": [
+        "3/4",
+        "3/4"
+      ],
+      "lower_on_3_2_1_in_order": "2 I/3 - S/3"
+    }
+  ],
+  "order_five_test": {
+    "scalar_pair_tensor": [
+      [
+        0,
+        1,
+        "-2/27"
+      ],
+      [
+        0,
+        2,
+        "-2/27"
+      ],
+      [
+        0,
+        3,
+        "-2/27"
+      ],
+      [
+        0,
+        4,
+        "-1/9"
+      ],
+      [
+        0,
+        5,
+        "-2/9"
+      ],
+      [
+        0,
+        6,
+        "-2/9"
+      ],
+      [
+        1,
+        2,
+        "-1/3"
+      ],
+      [
+        1,
+        3,
+        "-1/3"
+      ],
+      [
+        1,
+        4,
+        "-2/27"
+      ],
+      [
+        1,
+        5,
+        "0"
+      ],
+      [
+        1,
+        6,
+        "0"
+      ],
+      [
+        2,
+        3,
+        "-1/3"
+      ],
+      [
+        2,
+        4,
+        "-2/27"
+      ],
+      [
+        2,
+        5,
+        "0"
+      ],
+      [
+        2,
+        6,
+        "0"
+      ],
+      [
+        3,
+        4,
+        "-2/27"
+      ],
+      [
+        3,
+        5,
+        "0"
+      ],
+      [
+        3,
+        6,
+        "0"
+      ],
+      [
+        4,
+        5,
+        "-2/9"
+      ],
+      [
+        4,
+        6,
+        "-2/9"
+      ],
+      [
+        5,
+        6,
+        "-5/9"
+      ]
+    ],
+    "nonzero_pair_graph_connected": true,
+    "connected_projector_support_words": 24,
+    "monomial_blocks": [
+      {
+        "diagonal_weight_in_integer_units": 16,
+        "ray_count": 6,
+        "words_per_ray": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "largest_off_diagonal_magnitude": 8,
+        "cycle_lengths_at_this_magnitude": [
+          3,
+          3
+        ]
+      },
+      {
+        "diagonal_weight_in_integer_units": 20,
+        "ray_count": 12,
+        "words_per_ray": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "largest_off_diagonal_magnitude": 12,
+        "cycle_lengths_at_this_magnitude": [
+          4,
+          4,
+          4
+        ]
+      }
+    ],
+    "charge_correlation_automorphism_order": 24,
+    "automorphisms_by_cycle_order": {
+      "1": 1,
+      "2": 15,
+      "3": 2,
+      "6": 6
+    },
+    "orders_divisible_by_five": 0
+  },
+  "pulses": {
+    "restrictions": [
+      "Z",
+      "(-Z+sqrt(3) X)/2",
+      "(-Z-sqrt(3) X)/2"
+    ],
+    "single_pi": "S",
+    "other_two_pi": "i S",
+    "other_two_at_2pi_4pi": [
+      -1,
+      1
+    ],
+    "add_all_three_at_2pi_4pi": [
+      1,
+      1
+    ],
+    "three_two_turn_products": -1,
+    "single_swap_cycle_cubed": 1,
+    "fifth_turn_after_5_and_10": [
+      -1,
+      1
+    ],
+    "measured_13_flip_after_1_and_2": [
+      "5/8 - sqrt(5)/8",
+      "sqrt(5)/8 + 5/8"
+    ],
+    "opposite_order_bright": "0",
+    "trine_order_control": "1/4",
+    "complete_propagations_checked": 22,
+    "norm_tolerance": 2e-12
+  },
+  "scope": "Same c4 relay and connected work on both arms. Supplied coherent pulses and spatial assignment. The spin axes are differences of ports. No physical reorientation or identification of a lepton is assumed."
+}

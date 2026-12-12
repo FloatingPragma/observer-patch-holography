@@ -500,13 +500,19 @@
         ]
       },
       "e": {
-        "note": "The Level 4 separated-pair phase with an independently balanced whole-sphere field doubles as predicted. The charge-transfer control identifies the weighed quantity as the occupied bridge's electric energy. The negative lower has a six-receiver kinetic response. Halving its exchange gain doubles the predicted inertia in the same receiver and neutral-clock units. Two compatible energy assignments give different rest calibrations. The local readings also admit muon and tau labels. Receiver 1431127787 measures the negative weak branch on its calibrated probe. Its family remains undistinguished.",
+        "note": "The Level 4 separated-pair phase with an independently balanced whole-sphere field doubles as predicted. The charge-transfer control identifies the weighed quantity as the occupied bridge's electric energy. The negative lower has a six-receiver kinetic response. Halving its exchange gain doubles the predicted inertia in the same receiver and neutral-clock units. Two compatible energy assignments give different rest calibrations. The local readings also admit muon and tau labels. Receiver 1431127787 measures the negative weak branch on its calibrated probe. Its family remains undistinguished. Six signed clock rates on one transported charge change with two neighbours. Subtracting their contribution leaves 1/4 unit of electric work. The same matter on both arms cancels any rest offset. On the seven-position recoil guide, three tags have equal impulse responses and the third bin disagrees with the shell fitted at the first two. Three charged directions survive the bridge comparison with the same three energies as their neutral partners. Their spacing also fails the lepton test.",
         "evidence": [
           "model/candidate_laws/reciprocal_seam/openwave/experiments/shared_source_closure/LOCAL_READERS.md",
           "model/candidate_laws/reciprocal_seam/openwave/experiments/shared_source_closure/absolute-bridge.json",
           "model/candidate_laws/reciprocal_seam/openwave/experiments/shared_source_closure/README.md",
           "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/free_scale/README.md",
-          "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/composite_doublets/README.md"
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/composite_doublets/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/bridge_clock/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/recoil_balance/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/release_energy/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/nine_tags/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/nine_electric/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/nine_echo/README.md"
         ],
         "additional_comparisons": [
           {
@@ -530,9 +536,14 @@
         ]
       },
       "mu": {
-        "note": "Two six-stock doublets can be distinguished after booked transport. A stopped parent feeding a lighter charged daughter with a neutral balance has no identified muon-class source.",
+        "note": "Two six-stock doublets can be distinguished after booked transport. A stopped parent feeding a lighter charged daughter with a neutral balance has no identified muon-class source. Fifteen ordered chains occur among 426 strict formations in the camera. Eleven groupings across three paths give the proposed charged and neutral balances. Every grouping admits an earlier neutral spectator and a charged single already present after the first contact. The tested tag transfer requires a booking. No muon lifetime follows from the contact order. Three charged directions survive the bridge comparison with the same three energies as their neutral partners. Their spacing also fails the lepton test.",
         "evidence": [
-          "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/composite_doublets/README.md"
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/composite_doublets/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/weak_reactions/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/defect_histories/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/nine_tags/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/nine_electric/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/nine_echo/README.md"
         ],
         "additional_comparisons": [
           {
@@ -544,9 +555,16 @@
         ]
       },
       "tau": {
-        "note": "No observed two-stage weak-decay chain or independent rest energy identifies a tau-class source on the tested catalogue.",
+        "note": "No observed two-stage weak-decay chain or independent rest energy identifies a tau-class source on the tested catalogue. At 1569391614 the relay has three stationary charged lines with two directions each. All 108 qualifying binary exchange settings have gap fraction 1/2. The laboratory fraction is about 0.05919. In 24 settings the two outer lines share a charged part and three pulses on the neutral remainder switch the reading with certainty. The measured lines belong to the apparatus. Three rest minima remain open. Three charged directions survive the bridge comparison with the same three energies as their neutral partners. Their spacing also fails the lepton test.",
         "evidence": [
-          "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/composite_doublets/README.md"
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/composite_doublets/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/independent_energy/SEVEN.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/family_cuts/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/release_energy/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/partner_gaps/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/nine_tags/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/nine_electric/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/nine_echo/README.md"
         ],
         "additional_comparisons": [
           {
@@ -555,6 +573,30 @@
             "law": "Reciprocal Seam",
             "finding": "The data provide no two-stage charged weak decay and no independent tau rest energy."
           }
+        ]
+      },
+      "nu-e": {
+        "note": "A probe accepts a neutral partner of each of six charged directions on the seven-position relay. A second preparation retains an internal label through arbitrarily many field records when the detector includes the compensating parents. The wider cut sees zero charge transfer. Neither comparison establishes a freely propagating light daughter. All three neutral partners have the same bridge works as their charged counterparts.",
+        "evidence": [
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/independent_energy/SEVEN.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/bridge_dressing/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/nine_echo/README.md"
+        ]
+      },
+      "nu-mu": {
+        "note": "For a common closed set of exact weak doublets, a difference of a constant and single-position terms between partner energies forces one common shift. A charged eigenline then returns only to itself after a matched neutral wait. Two conditional neutral pulses give three nonzero outputs on the same detector. Their settings supply the mixing. All three neutral partners have the same bridge works as their charged counterparts.",
+        "evidence": [
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/partner_gaps/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/paired_currents/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/nine_echo/README.md"
+        ]
+      },
+      "nu-tau": {
+        "note": "For a common closed set of exact weak doublets, a difference of a constant and single-position terms between partner energies forces one common shift. A charged eigenline then returns only to itself after a matched neutral wait. Two conditional neutral pulses give three nonzero outputs on the same detector. Their settings supply the mixing. All three neutral partners have the same bridge works as their charged counterparts.",
+        "evidence": [
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/partner_gaps/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/paired_currents/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/nine_echo/README.md"
         ]
       }
     },

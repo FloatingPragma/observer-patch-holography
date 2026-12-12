@@ -1,5 +1,7 @@
 # Row 09 · Neutrinos: neutral light products of a decay
 
+A probe accepts a neutral partner of each of six charged directions on the seven-position relay. A second preparation retains an internal label through arbitrarily many field records when the detector includes the compensating parents. The wider cut sees zero charge transfer. Neither comparison establishes a freely propagating light daughter. [Charged and neutral readings](../../particles/standard_model/charged_lepton_comparison/independent_energy/SEVEN.md) · [Compensating currents](../../particles/standard_model/charged_lepton_comparison/bridge_dressing/README.md)
+
 On fresh copies of the rank-eight Level 202 conversion, the same receiver had arrival probabilities 1/4 for the neutral product and 8/33 for its charged partner on the commissioned track at zero circulation. With a large electric bias the neutral arrived 53.53 times as often. Signed comparisons recovered equal exchange strengths and predicted both probabilities at the next receiver. The isolated rest energies are unresolved. [Can a faster arrival identify the lighter product?](../row_09/sibling_flight/README.md)
 
 In observer 0’s first 13 local versions on Level 202, all 194 first load reports carried the origin’s initial reading. At 19 origins, repair changed the reading on the material cut. The version orders first arrivals for observer 0. [What does the first load report date?](../experiments/native_record_provenance/README.md)

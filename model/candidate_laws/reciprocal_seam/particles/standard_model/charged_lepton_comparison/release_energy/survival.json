@@ -1,0 +1,564 @@
+{
+  "manifests": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "camera_sha256": "c0860409023144b2658b6594d4cee3328e08152ef3b2e1e2a25bf0213066e9be",
+  "h": "1/3",
+  "action_unit": 18,
+  "hypotheses": "Fixed path dressings, one complete field update, regular transverse wave functions. Same total weak comparison before and after.",
+  "cases": {
+    "line_0_length_5": {
+      "sites": [
+        1569393264,
+        1569393220,
+        1569393544,
+        1569393547,
+        1569393545
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "distal_positive_thirds": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "transverse_rank": 4,
+      "test_fluxes": [
+        "9/2",
+        "4",
+        "-5",
+        "12"
+      ],
+      "words": 10,
+      "lowered_words": 5,
+      "surviving_dimension_parked": 5,
+      "live_stacked_rank": 10,
+      "left_inverse_error_less_than": "1/1000",
+      "surviving_dimension_live": 0
+    },
+    "line_0_length_7": {
+      "sites": [
+        1569393264,
+        1569393220,
+        1569393544,
+        1569393547,
+        1569393545,
+        1569393222,
+        1569393228
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "distal_positive_thirds": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "transverse_rank": 6,
+      "test_fluxes": [
+        "9/2",
+        "8",
+        "-1",
+        "16",
+        "8",
+        "0"
+      ],
+      "words": 35,
+      "lowered_words": 21,
+      "surviving_dimension_parked": 14,
+      "live_stacked_rank": 35,
+      "left_inverse_error_less_than": "1/1000",
+      "surviving_dimension_live": 0
+    },
+    "line_0_length_9": {
+      "sites": [
+        1569393264,
+        1569393220,
+        1569393544,
+        1569393547,
+        1569393545,
+        1569393222,
+        1569393228,
+        1569393217,
+        1569393219
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "distal_positive_thirds": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "transverse_rank": 8,
+      "test_fluxes": [
+        "9/2",
+        "8",
+        "-1",
+        "16",
+        "0",
+        "-8",
+        "-5",
+        "10"
+      ],
+      "words": 126,
+      "lowered_words": 84,
+      "surviving_dimension_parked": 42,
+      "live_stacked_rank": 126,
+      "left_inverse_error_less_than": "1/1000",
+      "surviving_dimension_live": 0
+    },
+    "line_1_length_5": {
+      "sites": [
+        1569392745,
+        1569392747,
+        1569392744,
+        1569392756,
+        1569392724
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "distal_positive_thirds": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "transverse_rank": 4,
+      "test_fluxes": [
+        "9",
+        "-4",
+        "-13/2",
+        "23/2"
+      ],
+      "words": 10,
+      "lowered_words": 5,
+      "surviving_dimension_parked": 5,
+      "live_stacked_rank": 10,
+      "left_inverse_error_less_than": "1/1000",
+      "surviving_dimension_live": 0
+    },
+    "line_1_length_7": {
+      "sites": [
+        1569392745,
+        1569392747,
+        1569392744,
+        1569392756,
+        1569392724,
+        1569392727,
+        1569392725
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "distal_positive_thirds": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "transverse_rank": 5,
+      "test_fluxes": [
+        "9",
+        "-4",
+        "-9/2",
+        "31/2",
+        "31/2",
+        "34/3"
+      ],
+      "words": 35,
+      "lowered_words": 21,
+      "surviving_dimension_parked": 14,
+      "live_stacked_rank": 35,
+      "left_inverse_error_less_than": "1/1000",
+      "surviving_dimension_live": 0
+    },
+    "line_1_length_9": {
+      "sites": [
+        1569392745,
+        1569392747,
+        1569392744,
+        1569392756,
+        1569392724,
+        1569392727,
+        1569392725,
+        1569392733,
+        1569392730
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "distal_positive_thirds": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "transverse_rank": 6,
+      "test_fluxes": [
+        "9",
+        "-4",
+        "-9/2",
+        "31/2",
+        "31/2",
+        "35/3",
+        "0",
+        "0"
+      ],
+      "words": 126,
+      "lowered_words": 84,
+      "surviving_dimension_parked": 42,
+      "live_stacked_rank": 126,
+      "left_inverse_error_less_than": "1/1000",
+      "surviving_dimension_live": 0
+    },
+    "prepared_star": {
+      "sites": [
+        1569393544,
+        1569393220,
+        1569393264,
+        1569393547,
+        1569393545,
+        1569393592,
+        1569393572
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "distal_positive_thirds": [
+        5,
+        3,
+        4,
+        0,
+        3,
+        2
+      ],
+      "transverse_rank": 5,
+      "test_fluxes": [
+        "3",
+        "1/2",
+        "-13",
+        "8",
+        "10",
+        "-3"
+      ],
+      "words": 35,
+      "lowered_words": 21,
+      "surviving_dimension_parked": 14,
+      "live_stacked_rank": 35,
+      "left_inverse_error_less_than": "1/1000",
+      "surviving_dimension_live": 0
+    },
+    "archive_star": {
+      "sites": [
+        1569391614,
+        1569391602,
+        1569391603,
+        1569391615,
+        1569391613,
+        1569391609,
+        1569391611
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "distal_positive_thirds": [
+        5,
+        3,
+        2,
+        1,
+        5,
+        3
+      ],
+      "transverse_rank": 5,
+      "test_fluxes": [
+        "12",
+        "10",
+        "-10",
+        "11",
+        "-2",
+        "-3/2"
+      ],
+      "words": 35,
+      "lowered_words": 21,
+      "surviving_dimension_parked": 14,
+      "live_stacked_rank": 35,
+      "left_inverse_error_less_than": "1/1000",
+      "surviving_dimension_live": 0
+    },
+    "relay": {
+      "sites": [
+        1569391614,
+        1569391557,
+        1569391556,
+        1569391567,
+        1569391612,
+        1569391578,
+        1569391573
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "distal_positive_thirds": [
+        5,
+        4,
+        2,
+        1,
+        2,
+        1,
+        5,
+        4,
+        2,
+        1,
+        2,
+        1
+      ],
+      "transverse_rank": 10,
+      "test_fluxes": [
+        "9",
+        "10",
+        "-7",
+        "12",
+        "17",
+        "7",
+        "-9",
+        "-1",
+        "0",
+        "-2",
+        "-1",
+        "1/3"
+      ],
+      "words": 35,
+      "lowered_words": 21,
+      "surviving_dimension_parked": 14,
+      "live_stacked_rank": 35,
+      "left_inverse_error_less_than": "1/1000",
+      "surviving_dimension_live": 0
+    }
+  }
+}

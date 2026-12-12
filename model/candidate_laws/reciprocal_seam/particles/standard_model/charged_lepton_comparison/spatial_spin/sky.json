@@ -1,0 +1,690 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "input_seven_sha256": "95842a034d6b0fb0ee39dd6d8192b0dbfa32cb05dc350854281cd7551974a834",
+  "collider": {
+    "wasm": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916",
+    "reader": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+    "camera": "c0860409023144b2658b6594d4cee3328e08152ef3b2e1e2a25bf0213066e9be",
+    "layouts": [
+      {
+        "hub": 1569393544,
+        "all_repairs_incident": 14,
+        "full_branches": 64,
+        "accepted_branches": 64,
+        "coin_groups": 8,
+        "cut_thirds": -3,
+        "endpoint_checks": 735
+      },
+      {
+        "hub": 1569391614,
+        "all_repairs_incident": 20,
+        "full_branches": 256,
+        "accepted_branches": 128,
+        "coin_groups": 16,
+        "cut_thirds": -3,
+        "endpoint_checks": 735
+      }
+    ]
+  },
+  "checked_generators_in_each_pair": {
+    "HZ": "2 I - Z/2",
+    "HX": "4 I + sqrt(2) X",
+    "nearest_projection": "2 I - Z/4",
+    "initial_hub_loss_at_plus": "(5/24) t^2 + O(t^4)",
+    "periodicity_against_idle": [
+      "-1",
+      "+1"
+    ],
+    "with_extra_half_arm_gain": [
+      "+1",
+      "+1"
+    ],
+    "opposite_order_bright": "0",
+    "one_arm_replacement_bright": "1/9",
+    "hub_lower": "(2+Z)/3",
+    "inner_B_minus_C": "sqrt(2) X / 3",
+    "first_derivative_B_minus_C": "sqrt(2) Y / 3"
+  },
+  "plans": [
+    {
+      "hub": 1569393544,
+      "geometry": {
+        "ports": [
+          10,
+          3,
+          1
+        ],
+        "distinct_axis_dot": "-sqrt(5)/5",
+        "smallest_gram_eigenvalue": "1-2/sqrt(5)",
+        "required_same_sign_overlap": "(1-1/sqrt(5))/2",
+        "real_reader_max_error_at_least": "(1-2/sqrt(5))/4"
+      },
+      "positive_reference_counts": [
+        5,
+        3,
+        4,
+        0,
+        3,
+        2
+      ],
+      "charged_comparisons": [
+        {
+          "tag": "A",
+          "c4_plus_at_one_period": [
+            0.333871867,
+            0.438850962
+          ],
+          "c4_lost_from_pair": [
+            0.183406991,
+            0.256669679
+          ],
+          "c4_order_bright_range": [
+            0.1270833067,
+            0.1496491381
+          ],
+          "c4_nearest_arm_readings": {
+            "0.333333333": {
+              "half_diameters": [
+                0.004543447,
+                0.24873827,
+                0.247882323
+              ],
+              "singular_values": [
+                0.331722232,
+                0.115314252,
+                5.29e-07
+              ],
+              "bright_overlaps_AB_AC_BC": [
+                0.335588122,
+                0.336287826,
+                0.107665454
+              ]
+            },
+            "1": {
+              "half_diameters": [
+                0.035617487,
+                0.236906244,
+                0.23179035
+              ],
+              "singular_values": [
+                0.315831171,
+                0.106633032,
+                9.0426e-05
+              ],
+              "bright_overlaps_AB_AC_BC": [
+                0.345073269,
+                0.35160019,
+                0.092011975
+              ]
+            },
+            "2": {
+              "half_diameters": [
+                0.102087346,
+                0.199063122,
+                0.195748298
+              ],
+              "singular_values": [
+                0.262508206,
+                0.139443355,
+                0.003215765
+              ],
+              "bright_overlaps_AB_AC_BC": [
+                0.322195965,
+                0.337600474,
+                0.116017249
+              ]
+            }
+          }
+        },
+        {
+          "tag": "B",
+          "c4_plus_at_one_period": [
+            0.275844565,
+            0.680575706
+          ],
+          "c4_lost_from_pair": [
+            0.575040231,
+            0.727896924
+          ],
+          "c4_order_bright_range": [
+            0.3128092158,
+            0.6349349284
+          ],
+          "c4_nearest_arm_readings": {
+            "0.333333333": {
+              "half_diameters": [
+                0.249590305,
+                0.004536873,
+                0.247912757
+              ],
+              "singular_values": [
+                0.332475946,
+                0.115049483,
+                1.592e-06
+              ],
+              "bright_overlaps_AB_AC_BC": [
+                0.3359003,
+                0.10679464,
+                0.33730559
+              ]
+            },
+            "1": {
+              "half_diameters": [
+                0.241694954,
+                0.035373414,
+                0.233582825
+              ],
+              "singular_values": [
+                0.321375794,
+                0.104624391,
+                3.7938e-05
+              ],
+              "bright_overlaps_AB_AC_BC": [
+                0.347347396,
+                0.085930581,
+                0.359537438
+              ]
+            },
+            "2": {
+              "half_diameters": [
+                0.199088718,
+                0.103026033,
+                0.20523338
+              ],
+              "singular_values": [
+                0.27216907,
+                0.135259398,
+                0.000560355
+              ],
+              "bright_overlaps_AB_AC_BC": [
+                0.350041635,
+                0.094097262,
+                0.343224265
+              ]
+            }
+          }
+        },
+        {
+          "tag": "C",
+          "c4_plus_at_one_period": [
+            0.255594446,
+            0.678227294
+          ],
+          "c4_lost_from_pair": [
+            0.501125508,
+            0.710364075
+          ],
+          "c4_order_bright_range": [
+            0.3563393215,
+            0.7718547385
+          ],
+          "c4_nearest_arm_readings": {
+            "0.333333333": {
+              "half_diameters": [
+                0.249584578,
+                0.248762852,
+                0.004527642
+              ],
+              "singular_values": [
+                0.333193751,
+                0.114794782,
+                1.005e-06
+              ],
+              "bright_overlaps_AB_AC_BC": [
+                0.105959015,
+                0.336891271,
+                0.337595364
+              ]
+            },
+            "1": {
+              "half_diameters": [
+                0.24142283,
+                0.238359707,
+                0.034805029
+              ],
+              "singular_values": [
+                0.32503328,
+                0.103271914,
+                3.7776e-05
+              ],
+              "bright_overlaps_AB_AC_BC": [
+                0.082150174,
+                0.353972422,
+                0.359413875
+              ]
+            },
+            "2": {
+              "half_diameters": [
+                0.19923662,
+                0.206890685,
+                0.100549737
+              ],
+              "singular_values": [
+                0.273331014,
+                0.133788453,
+                0.000206173
+              ],
+              "bright_overlaps_AB_AC_BC": [
+                0.094759517,
+                0.357106612,
+                0.335146539
+              ]
+            }
+          }
+        }
+      ],
+      "parked_electric_common_fringe": [
+        {
+          "action_over_pi": 0.0,
+          "mean_plus_probability": 1.0
+        },
+        {
+          "action_over_pi": 0.5,
+          "mean_plus_probability": 0.146446609407
+        },
+        {
+          "action_over_pi": 1.0,
+          "mean_plus_probability": 0.5
+        },
+        {
+          "action_over_pi": 1.5,
+          "mean_plus_probability": 0.853553390593
+        },
+        {
+          "action_over_pi": 2.0,
+          "mean_plus_probability": 0.0
+        },
+        {
+          "action_over_pi": 4.0,
+          "mean_plus_probability": 1.0
+        }
+      ]
+    },
+    {
+      "hub": 1569391614,
+      "geometry": {
+        "ports": [
+          2,
+          8,
+          0
+        ],
+        "distinct_axis_dot": "-sqrt(5)/5",
+        "smallest_gram_eigenvalue": "1-2/sqrt(5)",
+        "required_same_sign_overlap": "(1-1/sqrt(5))/2",
+        "real_reader_max_error_at_least": "(1-2/sqrt(5))/4"
+      },
+      "positive_reference_counts": [
+        5,
+        3,
+        2,
+        1,
+        5,
+        3
+      ],
+      "charged_comparisons": [
+        {
+          "tag": "A",
+          "c4_plus_at_one_period": [
+            0.337094046,
+            0.614220886
+          ],
+          "c4_lost_from_pair": [
+            0.460736161,
+            0.589128279
+          ],
+          "c4_order_bright_range": [
+            0.3290352282,
+            0.8378313583
+          ],
+          "c4_nearest_arm_readings": {
+            "0.333333333": {
+              "half_diameters": [
+                0.004543465,
+                0.247050202,
+                0.249564506
+              ],
+              "singular_values": [
+                0.331723963,
+                0.115308717,
+                1.518e-06
+              ],
+              "bright_overlaps_AB_AC_BC": [
+                0.336986894,
+                0.334888475,
+                0.107666317
+              ]
+            },
+            "1": {
+              "half_diameters": [
+                0.035611859,
+                0.228036183,
+                0.240194761
+              ],
+              "singular_values": [
+                0.315735908,
+                0.106174297,
+                0.000289111
+              ],
+              "bright_overlaps_AB_AC_BC": [
+                0.357891025,
+                0.339690099,
+                0.091497334
+              ]
+            },
+            "2": {
+              "half_diameters": [
+                0.100864148,
+                0.197821762,
+                0.190258497
+              ],
+              "singular_values": [
+                0.25934075,
+                0.134973018,
+                0.005475519
+              ],
+              "bright_overlaps_AB_AC_BC": [
+                0.342834307,
+                0.330615335,
+                0.107367005
+              ]
+            }
+          }
+        },
+        {
+          "tag": "B",
+          "c4_plus_at_one_period": [
+            0.152221988,
+            0.663730039
+          ],
+          "c4_lost_from_pair": [
+            0.220260774,
+            0.324356607
+          ],
+          "c4_order_bright_range": [
+            0.1517824391,
+            0.1999230943
+          ],
+          "c4_nearest_arm_readings": {
+            "0.333333333": {
+              "half_diameters": [
+                0.2496088,
+                0.004516519,
+                0.2496088
+              ],
+              "singular_values": [
+                0.333930946,
+                0.114540944,
+                0.0
+              ],
+              "bright_overlaps_AB_AC_BC": [
+                0.337886948,
+                0.105122566,
+                0.337886948
+              ]
+            },
+            "1": {
+              "half_diameters": [
+                0.242901141,
+                0.034302515,
+                0.242901141
+              ],
+              "singular_values": [
+                0.329841235,
+                0.101898728,
+                0.0
+              ],
+              "bright_overlaps_AB_AC_BC": [
+                0.360338349,
+                0.078021507,
+                0.360338349
+              ]
+            },
+            "2": {
+              "half_diameters": [
+                0.209510873,
+                0.09955197,
+                0.209510873
+              ],
+              "singular_values": [
+                0.283310807,
+                0.132042391,
+                0.0
+              ],
+              "bright_overlaps_AB_AC_BC": [
+                0.353617182,
+                0.085711718,
+                0.353617182
+              ]
+            }
+          }
+        },
+        {
+          "tag": "C",
+          "c4_plus_at_one_period": [
+            0.337094046,
+            0.614220886
+          ],
+          "c4_lost_from_pair": [
+            0.460736161,
+            0.589128279
+          ],
+          "c4_order_bright_range": [
+            0.3439644332,
+            0.8530693942
+          ],
+          "c4_nearest_arm_readings": {
+            "0.333333333": {
+              "half_diameters": [
+                0.249564506,
+                0.247050202,
+                0.004543465
+              ],
+              "singular_values": [
+                0.331723963,
+                0.115308717,
+                1.518e-06
+              ],
+              "bright_overlaps_AB_AC_BC": [
+                0.107666317,
+                0.334888475,
+                0.336986894
+              ]
+            },
+            "1": {
+              "half_diameters": [
+                0.240194761,
+                0.228036183,
+                0.035611859
+              ],
+              "singular_values": [
+                0.315735908,
+                0.106174297,
+                0.000289111
+              ],
+              "bright_overlaps_AB_AC_BC": [
+                0.091497334,
+                0.339690099,
+                0.357891025
+              ]
+            },
+            "2": {
+              "half_diameters": [
+                0.190258497,
+                0.197821762,
+                0.100864148
+              ],
+              "singular_values": [
+                0.25934075,
+                0.134973018,
+                0.005475519
+              ],
+              "bright_overlaps_AB_AC_BC": [
+                0.107367005,
+                0.330615335,
+                0.342834307
+              ]
+            }
+          }
+        }
+      ],
+      "parked_electric_common_fringe": [
+        {
+          "action_over_pi": 0.0,
+          "mean_plus_probability": 1.0
+        },
+        {
+          "action_over_pi": 0.5,
+          "mean_plus_probability": 0.146446609407
+        },
+        {
+          "action_over_pi": 1.0,
+          "mean_plus_probability": 0.5
+        },
+        {
+          "action_over_pi": 1.5,
+          "mean_plus_probability": 0.853553390593
+        },
+        {
+          "action_over_pi": 2.0,
+          "mean_plus_probability": 0.0
+        },
+        {
+          "action_over_pi": 4.0,
+          "mean_plus_probability": 1.0
+        }
+      ]
+    }
+  ],
+  "block_exchange": {
+    "ordered_cuts": [
+      [
+        1569393544,
+        1569393220,
+        1569393264,
+        1569393547,
+        1569393545,
+        1569393592,
+        1569393572,
+        1569393546,
+        1569393549,
+        1569393575,
+        1569393593,
+        1569393243,
+        1569393265,
+        1569393266,
+        1569393573,
+        1569393597
+      ],
+      [
+        1569391614,
+        1569391602,
+        1569391603,
+        1569391615,
+        1569391613,
+        1569391609,
+        1569391611,
+        1569391562,
+        1569391563,
+        1569391601,
+        1569391605,
+        1569391610,
+        1569391567,
+        1569391573,
+        1569391576,
+        1569391588
+      ]
+    ],
+    "spanning_connector": [
+      1569393573,
+      1569393581,
+      1569393583,
+      1569393582,
+      1569393570,
+      1569393617,
+      1569393619,
+      1569393618,
+      1569393489,
+      1569393500,
+      1569393503,
+      1569393501,
+      1569393498,
+      1569393521,
+      1569393523,
+      1569393522,
+      1569393477,
+      1569393485,
+      1569393487,
+      1569393486,
+      1569393474,
+      1569392961,
+      1569392963,
+      1569392962,
+      1569394305,
+      1569394316,
+      1569394319,
+      1569394317,
+      1569394314,
+      1569394361,
+      1569394366,
+      1569394367,
+      1569394364,
+      1569394358,
+      1569394359,
+      1569394356,
+      1569394344,
+      1569394388,
+      1569394391,
+      1569394389,
+      1569394397,
+      1569394394,
+      1569394395,
+      1569394392,
+      1569394260,
+      1569394292,
+      1569394295,
+      1569394293,
+      1569394301,
+      1569394298,
+      1569394277,
+      1569394279,
+      1569394278,
+      1569391257,
+      1569391259,
+      1569391258,
+      1569391281,
+      1569391292,
+      1569391295,
+      1569391293,
+      1569391290,
+      1569391269,
+      1569391271,
+      1569391268,
+      1569391448,
+      1569391472,
+      1569391475,
+      1569391473,
+      1569391484,
+      1569391478,
+      1569391479,
+      1569391476,
+      1569391444
+    ],
+    "tree_owners": 126,
+    "swap_count": 2650,
+    "step_sha256": "4183b96017217326436ee7906fcfed75209be96204a087ebd678cc2d6ce34a4d",
+    "symmetric_contrast": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "correlated_control": "-1"
+  },
+  "scope": "Commissioned turn exposures and computed probabilities. A common exterior phase cancels between matched arms. c4 comparisons keep all six active seam terms, with free face steps held."
+}

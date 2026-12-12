@@ -1,0 +1,715 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "native_receipt_sha256": "401dd199ad83e670890d4c1cfcf92a5f677c0eae2796dcf8a7606231b39ddb79",
+  "owners_H_A_B_C_D_E": [
+    1557804866,
+    1557804353,
+    1557804867,
+    1557804878,
+    1557804355,
+    1557804364
+  ],
+  "both_neutral_pairs_and_donors_bright_router_probability": "1/64",
+  "matched_open_contacts_hub_herald": [
+    {
+      "neutral_leaf_flux": -2,
+      "negative_hub_readings": [
+        {
+          "exposure": 0.333333333333,
+          "joint_charge_probability": 0.016132431662
+        },
+        {
+          "exposure": 1.0,
+          "joint_charge_probability": 0.005921170809
+        },
+        {
+          "exposure": 1.570796326795,
+          "joint_charge_probability": 0.00280600962
+        },
+        {
+          "exposure": 3.14159265359,
+          "joint_charge_probability": 0.009018183454
+        }
+      ],
+      "conditional_neutral_exchange_sign": -1
+    },
+    {
+      "neutral_leaf_flux": -1,
+      "negative_hub_readings": [
+        {
+          "exposure": 0.333333333333,
+          "joint_charge_probability": 0.015228467399
+        },
+        {
+          "exposure": 1.0,
+          "joint_charge_probability": 0.007376391286
+        },
+        {
+          "exposure": 1.570796326795,
+          "joint_charge_probability": 0.000533300317
+        },
+        {
+          "exposure": 3.14159265359,
+          "joint_charge_probability": 0.002732333998
+        }
+      ],
+      "conditional_neutral_exchange_sign": -1
+    }
+  ],
+  "both_neutral_pairs_and_donors_open_for_one_third": 6.1418052e-05,
+  "booked_charge_hop_class": {
+    "one_fork_1_negative": {
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "reachable_origin_permutations": 4,
+      "closed": [
+        {
+          "shortest_word_edge_indices": [],
+          "origin_permutation": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "charged_origins_exchanged": false,
+          "all_forks": 1,
+          "first_fork_only": 1
+        }
+      ]
+    },
+    "one_fork_2_negative": {
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "reachable_origin_permutations": 12,
+      "closed": [
+        {
+          "shortest_word_edge_indices": [],
+          "origin_permutation": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "charged_origins_exchanged": false,
+          "all_forks": 1,
+          "first_fork_only": 1
+        },
+        {
+          "shortest_word_edge_indices": [
+            0,
+            2,
+            1,
+            0,
+            2,
+            1
+          ],
+          "origin_permutation": [
+            3,
+            2,
+            1,
+            0
+          ],
+          "charged_origins_exchanged": true,
+          "all_forks": -1,
+          "first_fork_only": -1
+        }
+      ]
+    },
+    "spare_beyond_C_1_negative": {
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "reachable_origin_permutations": 5,
+      "closed": [
+        {
+          "shortest_word_edge_indices": [],
+          "origin_permutation": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "charged_origins_exchanged": false,
+          "all_forks": 1,
+          "first_fork_only": 1
+        }
+      ]
+    },
+    "spare_beyond_C_2_negative": {
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "reachable_origin_permutations": 20,
+      "closed": [
+        {
+          "shortest_word_edge_indices": [],
+          "origin_permutation": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "charged_origins_exchanged": false,
+          "all_forks": 1,
+          "first_fork_only": 1
+        },
+        {
+          "shortest_word_edge_indices": [
+            0,
+            2,
+            1,
+            0,
+            2,
+            1
+          ],
+          "origin_permutation": [
+            3,
+            2,
+            1,
+            0,
+            4
+          ],
+          "charged_origins_exchanged": true,
+          "all_forks": -1,
+          "first_fork_only": -1
+        }
+      ]
+    },
+    "two_forks_1_negative": {
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "reachable_origin_permutations": 6,
+      "closed": [
+        {
+          "shortest_word_edge_indices": [],
+          "origin_permutation": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "charged_origins_exchanged": false,
+          "all_forks": 1,
+          "first_fork_only": 1
+        }
+      ]
+    },
+    "two_forks_2_negative": {
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "reachable_origin_permutations": 60,
+      "closed": [
+        {
+          "shortest_word_edge_indices": [],
+          "origin_permutation": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "charged_origins_exchanged": false,
+          "all_forks": 1,
+          "first_fork_only": 1
+        },
+        {
+          "shortest_word_edge_indices": [
+            0,
+            2,
+            1,
+            0,
+            2,
+            1
+          ],
+          "origin_permutation": [
+            3,
+            2,
+            1,
+            0,
+            4,
+            5
+          ],
+          "charged_origins_exchanged": true,
+          "all_forks": -1,
+          "first_fork_only": -1
+        },
+        {
+          "shortest_word_edge_indices": [
+            1,
+            3,
+            0,
+            4,
+            3,
+            0,
+            1,
+            4
+          ],
+          "origin_permutation": [
+            0,
+            2,
+            1,
+            3,
+            5,
+            4
+          ],
+          "charged_origins_exchanged": true,
+          "all_forks": -1,
+          "first_fork_only": 1
+        },
+        {
+          "shortest_word_edge_indices": [
+            0,
+            2,
+            1,
+            0,
+            2,
+            3,
+            0,
+            4,
+            3,
+            0,
+            1,
+            4
+          ],
+          "origin_permutation": [
+            3,
+            1,
+            2,
+            0,
+            5,
+            4
+          ],
+          "charged_origins_exchanged": false,
+          "all_forks": 1,
+          "first_fork_only": -1
+        }
+      ]
+    }
+  },
+  "open_exchange_and_electric_contacts": {
+    "sites_4_load_gain_8": {
+      "sharp_words": 12,
+      "signed_sector_dimension": 6,
+      "closed_to_first_order": 3,
+      "closed_at_all_exposures": 1,
+      "readings": [
+        {
+          "exposure": 0.333333333333,
+          "joint_charge_probability": 1.786e-09,
+          "lost_signed_background_probability": 0.211816818551
+        },
+        {
+          "exposure": 1.0,
+          "joint_charge_probability": 1.450659e-06,
+          "lost_signed_background_probability": 0.861586788257
+        },
+        {
+          "exposure": 1.570796326795,
+          "joint_charge_probability": 1.7911127e-05,
+          "lost_signed_background_probability": 0.253535092675
+        },
+        {
+          "exposure": 3.14159265359,
+          "joint_charge_probability": 0.000476768987,
+          "lost_signed_background_probability": 0.659842235592
+        }
+      ]
+    },
+    "sites_4_load_gain_0": {
+      "sharp_words": 12,
+      "signed_sector_dimension": 6,
+      "closed_to_first_order": 6,
+      "closed_at_all_exposures": 6,
+      "readings": [
+        {
+          "exposure": 0.333333333333,
+          "joint_charge_probability": 0.0,
+          "lost_signed_background_probability": 0.0
+        },
+        {
+          "exposure": 1.0,
+          "joint_charge_probability": 0.0,
+          "lost_signed_background_probability": 0.0
+        },
+        {
+          "exposure": 1.570796326795,
+          "joint_charge_probability": 0.0,
+          "lost_signed_background_probability": 0.0
+        },
+        {
+          "exposure": 3.14159265359,
+          "joint_charge_probability": 0.0,
+          "lost_signed_background_probability": 0.0
+        }
+      ]
+    },
+    "sites_6_load_gain_8": {
+      "sharp_words": 90,
+      "signed_sector_dimension": 15,
+      "closed_to_first_order": 5,
+      "closed_at_all_exposures": 0,
+      "readings": [
+        {
+          "exposure": 0.333333333333,
+          "joint_charge_probability": 2.11e-09,
+          "lost_signed_background_probability": 0.218872262055
+        },
+        {
+          "exposure": 1.0,
+          "joint_charge_probability": 1.376531e-06,
+          "lost_signed_background_probability": 0.840209228225
+        },
+        {
+          "exposure": 1.570796326795,
+          "joint_charge_probability": 1.5117755e-05,
+          "lost_signed_background_probability": 0.361437281843
+        },
+        {
+          "exposure": 3.14159265359,
+          "joint_charge_probability": 0.00030800058,
+          "lost_signed_background_probability": 0.644445243932
+        }
+      ]
+    },
+    "sites_6_load_gain_0": {
+      "sharp_words": 90,
+      "signed_sector_dimension": 15,
+      "closed_to_first_order": 11,
+      "closed_at_all_exposures": 0,
+      "readings": [
+        {
+          "exposure": 0.333333333333,
+          "joint_charge_probability": 3.971e-09,
+          "lost_signed_background_probability": 0.00027523497
+        },
+        {
+          "exposure": 1.0,
+          "joint_charge_probability": 1.8921761e-05,
+          "lost_signed_background_probability": 0.015014078228
+        },
+        {
+          "exposure": 1.570796326795,
+          "joint_charge_probability": 0.000423594015,
+          "lost_signed_background_probability": 0.049146257005
+        },
+        {
+          "exposure": 3.14159265359,
+          "joint_charge_probability": 0.020346877789,
+          "lost_signed_background_probability": 0.125634445578
+        }
+      ]
+    }
+  },
+  "survival_by_charge_records": {
+    "monitor_exposure": 1,
+    "integer_Taylor_order": 64,
+    "norm_tail_upper_bound": "820372540492004450672852207187001344/394830051417060280697926188635362823989313079498291015625",
+    "positive_leading_minors": 10,
+    "squared_orthogonal_survival_bound": "199/200",
+    "hub_held_initial_word": [
+      5,
+      0,
+      5,
+      4
+    ],
+    "stationary_energy": "19/2",
+    "c4_control": {
+      "monitor_exposure": 1,
+      "integer_Taylor_order": 64,
+      "norm_tail_upper_bound": "820372540492004450672852207187001344/394830051417060280697926188635362823989313079498291015625",
+      "positive_leading_minors": 10,
+      "squared_orthogonal_survival_bound": "622/625",
+      "stationary_energy": "37/4",
+      "electric_denominator": 36,
+      "probe_count": 4096,
+      "postselection_infidelity_upper": "1/50000000"
+    },
+    "charge_retaining_kernel_rank": 1,
+    "words_and_relative_amplitudes": [
+      [
+        [
+          5,
+          0,
+          4,
+          5
+        ],
+        -1
+      ],
+      [
+        [
+          5,
+          0,
+          5,
+          4
+        ],
+        1
+      ],
+      [
+        [
+          5,
+          4,
+          0,
+          5
+        ],
+        1
+      ],
+      [
+        [
+          5,
+          4,
+          5,
+          0
+        ],
+        -1
+      ],
+      [
+        [
+          5,
+          5,
+          0,
+          4
+        ],
+        -1
+      ],
+      [
+        [
+          5,
+          5,
+          4,
+          0
+        ],
+        1
+      ]
+    ],
+    "probe_count": 4096,
+    "joint_survival_numeric": 0.1666666667,
+    "joint_survival_exact_bounds": [
+      "1/6",
+      "(1 + 1/100000000)/6"
+    ],
+    "postselection_infidelity_upper": "1/100000000",
+    "ideal_leaf_B_negative_probability": "1/3",
+    "conditional_bright_probability_upper": "1/30000000",
+    "booked_route_comparison": {
+      "two_origins_exchanged_using_only_charge_hops": -1,
+      "transposing_just_charges_with_direct_occupied_occupied_swap": 1,
+      "transposing_just_neutrals": -1,
+      "dephased_neutrals": 0,
+      "twice_around": 1
+    },
+    "hub_wrong_charge_after_release": {
+      "selected_eigenmode_exact": 0,
+      "record_all_three_leaf_origins": [
+        {
+          "exposure": 0.333333333333,
+          "joint_charge_probability": 0.027760351548
+        },
+        {
+          "exposure": 1.0,
+          "joint_charge_probability": 0.211480366363
+        },
+        {
+          "exposure": 1.570796326795,
+          "joint_charge_probability": 0.391142918398
+        },
+        {
+          "exposure": 3.14159265359,
+          "joint_charge_probability": 0.274285451298
+        }
+      ],
+      "add_closed_third": [
+        {
+          "exposure": 0.333333333333,
+          "joint_charge_probability": 9.4916443e-05
+        },
+        {
+          "exposure": 1.0,
+          "joint_charge_probability": 0.005979229274
+        },
+        {
+          "exposure": 1.570796326795,
+          "joint_charge_probability": 0.030936531092
+        },
+        {
+          "exposure": 3.14159265359,
+          "joint_charge_probability": 0.222010448837
+        }
+      ]
+    }
+  },
+  "unparked_faces": {
+    "which_leaf_comparisons": [
+      {
+        "leaves": [
+          1557804353,
+          1557804867
+        ],
+        "face_steps": 0,
+        "distinguishing_seams_faces": [
+          0,
+          0
+        ]
+      },
+      {
+        "leaves": [
+          1557804353,
+          1557804867
+        ],
+        "face_steps": 1,
+        "distinguishing_seams_faces": [
+          11,
+          2
+        ]
+      },
+      {
+        "leaves": [
+          1557804353,
+          1557804878
+        ],
+        "face_steps": 0,
+        "distinguishing_seams_faces": [
+          0,
+          0
+        ]
+      },
+      {
+        "leaves": [
+          1557804353,
+          1557804878
+        ],
+        "face_steps": 1,
+        "distinguishing_seams_faces": [
+          10,
+          2
+        ]
+      },
+      {
+        "leaves": [
+          1557804867,
+          1557804878
+        ],
+        "face_steps": 0,
+        "distinguishing_seams_faces": [
+          0,
+          0
+        ]
+      },
+      {
+        "leaves": [
+          1557804867,
+          1557804878
+        ],
+        "face_steps": 1,
+        "distinguishing_seams_faces": [
+          11,
+          2
+        ]
+      }
+    ],
+    "leading_hub_loss_coefficient_no_field_step": 0,
+    "leading_hub_loss_coefficient_after_one_field_step": "1/2"
+  },
+  "units": "Each active contact has (I-S)/2 plus eight per load mismatch, with E\u00b2/18 on its flux. Exposure is calibrated on the isolated exchange. Faces held except in the separate field comparison.",
+  "scope": "Prepared replicas. All reported Born probabilities are computed from the instrument. A closed-hop sign and a stationary charge-conditioned mode do not identify intrinsic spin or unguided fermion motion."
+}

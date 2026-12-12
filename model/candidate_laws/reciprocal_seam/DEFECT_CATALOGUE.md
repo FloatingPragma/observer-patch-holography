@@ -1,5 +1,7 @@
 # Reciprocal Seam defect and excitation catalogue
 
+At Level 202 receiver 1569391614 a controlled seven-position preparation resolves three charged lines with two directions each. All 108 qualifying equal-gain settings give equal spacing. In 24 settings a neutral part alone can switch between the outer lines. On sixteen paths a separate joint comparison retains exactly three charged directions through the first complete field step, with bridge work 13, 14 and 14½ and the same values for the neutral partners. Family-specific rest energies, free decays and intrinsic spatial spin remain open. [Identification tests and controls](particles/standard_model/charged_lepton_comparison/README.md)
+
 Receiver 1431127787 supplies a single negative weak candidate. Observer 1557806144 is common to eight connected six-site selections with the required charge counts. Two internal doublet preparations can be distinguished after delivery. Exchanging independent copies gives +1 on the calibrated tree. Physical spin, family-specific decay and three rest energies remain open. [Charged-lepton identification and exact source addresses](particles/standard_model/charged_lepton_comparison/composite_doublets/README.md)
 
 The complete three-run release also covers the nine measured payload/load/charge combinations, with direct examples for every signed formation signature, weak terminal sign, primary transfer and received contour category. [Run-scoped excitation and particle maps](openwave/flux_settling_20261203/excitation_catalogue/README.md)
