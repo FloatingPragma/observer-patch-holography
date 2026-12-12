@@ -68,7 +68,8 @@ def compute(n_scr: float = DEFAULT_N_SCR, p: float = DEFAULT_P, *,
         r_ds = _finite("r_dS", math.sqrt(3 / cosmological_lambda))
         a_oph = _finite("a_OPH", 15 * c**2 / (8 * math.pi**2 * r_ds))
         epsilon = p / 24
-        presence = _finite("lambda_presence", 1 - epsilon)
+        # Subtract before dividing to preserve the small gap as P approaches 24.
+        presence = _finite("lambda_presence", (24.0 - p) / 24.0)
         poisson = _finite("lambda_poisson", math.exp(-epsilon))
         a_presence = _finite("a_eff_presence", a_oph / presence**2)
         a_poisson = _finite("a_eff_poisson", a_oph / poisson**2)
@@ -91,10 +92,10 @@ def compute(n_scr: float = DEFAULT_N_SCR, p: float = DEFAULT_P, *,
             "sources": [{"path": path, "lines": list(lines), "sha256": digest, "role": role}
                         for path, lines, digest, role in SOURCES],
             "input_roles": {
-                "N_scr": "Declared capacity benchmark; exact external dataset attachment unproved.",
-                "P": "Working CODATA-alpha-located coordinate under historical SL-2.",
-                "SI_constants": "Declared SI literals; source edition and uncertainty unspecified.",
-                "overrides": "Returned inputs are the supplied computational values.",
+                "N_scr": "The default is a declared capacity benchmark with no verified external dataset attachment.",
+                "P": "The default uses the historical SL-2 coordinate located with CODATA alpha.",
+                "SI_constants": "The default SI literals have no stated source edition or uncertainty.",
+                "overrides": "User-supplied values replace the corresponding historical inputs.",
             },
         },
         "physical_normalization": "UNPROVED",

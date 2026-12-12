@@ -51,6 +51,14 @@ class AccelerationNormalizationTests(unittest.TestCase):
         for value in result["readings"].values():
             self.assertEqual(value, result["intermediates"]["a_OPH"])
 
+    def test_last_representable_reserve(self):
+        p = math.nextafter(24.0, 0.0)
+        result = compute(p=p)
+        gap = math.ulp(24.0) / 24.0
+        self.assertEqual(result["intermediates"]["lambda_presence"], gap)
+        self.assertEqual(result["readings"]["a_eff_presence"],
+                         result["intermediates"]["a_OPH"] / gap**2)
+
     def test_invalid_domains(self):
         for name in ("n_scr", "p", "c", "g", "hbar"):
             invalid = [-1, math.nan, math.inf, -math.inf, True, "1", None]
