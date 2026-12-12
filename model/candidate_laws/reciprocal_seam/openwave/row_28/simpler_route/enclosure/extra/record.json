@@ -1,0 +1,54 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "level202_manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "chart_table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "enclosure_sha256": "73badab8de5b6f0d0fbf0dbe2e6808f3e6d4db8439bd94b38e9c20e7dc6542eb",
+  "complete_spheres": [
+    {
+      "level": 1,
+      "through_formation": 0,
+      "different_route": 1
+    },
+    {
+      "level": 2,
+      "through_formation": 3,
+      "different_route": 3
+    },
+    {
+      "level": 3,
+      "through_formation": 8,
+      "different_route": 8
+    },
+    {
+      "level": 4,
+      "through_formation": 23,
+      "different_route": 27
+    }
+  ],
+  "owners": "826319960987810748689894135040963799785505853705351524105810994093007239045389182281486513049644106059489015031279197880320",
+  "success_minimum": 0.99,
+  "failure_upper_over_fresh_loads": "exp(-400)",
+  "births_per_owner_upper": "40016823543/823543000000",
+  "through_formation_per_owner_upper": "63502401/2401000000",
+  "target_nats_per_owner": 0.40774206035,
+  "moment_order": "65/64",
+  "denominator": 34359738368,
+  "factors_and_nats_per_owner_upper_by_matched_reads": {
+    "2": {
+      "held": 4.246,
+      "through_formation": 5.727,
+      "different_route": 5.059,
+      "fixed_sign": 0.373288,
+      "selectable_sign": 0.406969,
+      "independent_nominees_selectable_sign": 0.33805
+    },
+    "4": {
+      "held": 4.516,
+      "through_formation": 8.628,
+      "different_route": 6.542,
+      "fixed_sign": 0.402236,
+      "selectable_sign": 0.435917,
+      "independent_nominees_selectable_sign": 0.359898
+    }
+  }
+}

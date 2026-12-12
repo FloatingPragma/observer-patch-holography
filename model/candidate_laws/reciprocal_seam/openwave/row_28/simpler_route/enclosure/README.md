@@ -1,5 +1,7 @@
 # Can two one-sided bounds identify the horizon?
 
+The [extra reads](extra/README.md) exclude the specified complete encoding with four reads and signs set in advance, or with two reads even when all birth signs can be chosen. Four reads with freely chosen signs and unrestricted nominations remain undecided.
+
 **Yes, if both concern the same observers and the same physical cut.**
 A geometric lower bound and a coding upper bound can suffice. The
 two-copy experiment below rules out one proposed encoding of the full

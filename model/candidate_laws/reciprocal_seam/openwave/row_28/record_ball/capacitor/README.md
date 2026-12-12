@@ -1,5 +1,7 @@
 # Can a charge comparison and an echo set the scale?
 
+[Four local hands](beam/flight/README.md) rule out using first counts as exact static light intervals. An [equal-work control](beam/range/README.md) delays a first arrival with the same launch readings.
+
 [Two turns](beam/README.md) distinguish electrical directions at 38077. A [second tagged reply](echo/spectrum/README.md) at 77348–77458 takes four comparisons. Neither test supplies the physical angular calibration.
 
 Calibrated [oblique returns](local/FLIGHT.md) would let one observer predict both Λ and the charging work without an outer clock. [Two distinguishable electrical changes](echo/direction/README.md) leave the polar angles open.
