@@ -1,0 +1,68 @@
+{
+  "trial": "29859/581",
+  "gap_lower_bound": "1967563/27888000",
+  "weighted_lower_bound": "17/1100",
+  "separated": [
+    {
+      "center": [
+        0,
+        8,
+        0
+      ],
+      "columns": 784,
+      "entries": 14560
+    },
+    {
+      "center": [
+        1,
+        7,
+        -9
+      ],
+      "columns": 784,
+      "entries": 14560
+    }
+  ],
+  "centroid": {
+    "8": {
+      "acceleration": "0",
+      "curvature": "17/9296",
+      "added_price_acceleration": "-1496918/52374276955",
+      "added_price_scaled": 1.0002467245707487
+    },
+    "13": {
+      "acceleration": "0",
+      "curvature": "17/9296",
+      "added_price_acceleration": "-2093926/193488277395",
+      "added_price_scaled": 1.0000934194029545
+    },
+    "23": {
+      "acceleration": "0",
+      "curvature": "17/9296",
+      "added_price_acceleration": "-111452102/32238748114755",
+      "added_price_scaled": 1.000029842807344
+    }
+  },
+  "contact_per_mismatch": {
+    "8": "-50/3",
+    "0": "-2/3",
+    "-8": "46/3"
+  },
+  "channel_bound": {
+    "512": {
+      "column": 0.00013500395268214785,
+      "adjacent": 0.0002700079053642957
+    },
+    "768": {
+      "column": 6.793331125724247e-10,
+      "adjacent": 1.3586662251448493e-09
+    },
+    "1024": {
+      "column": 3.418370119309579e-15,
+      "adjacent": 6.836740238619158e-15
+    },
+    "2048": {
+      "column": 2.191615092624985e-36,
+      "adjacent": 4.38323018524997e-36
+    }
+  }
+}
