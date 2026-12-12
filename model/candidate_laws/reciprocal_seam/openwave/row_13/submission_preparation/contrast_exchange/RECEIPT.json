@@ -1,0 +1,22 @@
+{
+  "schema": "oph.openwave13.retrospective-reproduction.v1",
+  "kind": "known-result offline reproduction; not the prospective confirmatory run",
+  "completed_utc": "2026-12-08T06:38:57.300160+00:00",
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "command": "python3 -I -B headline.py",
+  "clean_copy": true,
+  "network_or_external_imports": false,
+  "elapsed_seconds": 3.469218,
+  "exit_code": 0,
+  "stdout": "OW13 exact headline passed: 291060 uniform classes; complete native selector; both binding witnesses; exchange-only and dephasing controls.\n",
+  "stderr": "",
+  "confirmatory_run_executed": false,
+  "upstream_registration": null,
+  "implementation_integrity_control": {
+    "mutation": "Erase both signed currents on the red-vacancy native exchange pair, preserving its stock swap",
+    "exit_code": 1,
+    "last_error": "ValueError: Different native current law",
+    "scope": "Check of faithful implementation and nonzero failure exit; not credited as a dynamical binding experiment."
+  }
+}

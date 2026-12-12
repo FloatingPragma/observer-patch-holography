@@ -1,20 +1,35 @@
-# OpenWave row 13: three-quark binding bound
+# OW-13 · Can the three groups separate?
 
-**This folder is the package of OpenWave row 13 on the Reciprocal Seam law. Local grade: Partial. Expected mark: ⚠️. No full credit is requested. Filing: HOLD. No OpenWave award is recorded.** The [independent audit of 8 December 2026](AUDIT.md) records what holds, and its section [What would show it](AUDIT.md#what-would-show-it) states what full credit needs.
+**HOLD · Local Partial · Expected ⚠️ on Reciprocal Seam.** The official [M10 cell](https://github.com/openwave-labs/openwave/blob/97a9d53da034414ddb7b8cc43d15f5793e7b7114/MODELS.md#oph-m10) is 🚧 on Interval Echo. No filing or pin change is requested.
 
-On the continuous contrast and exchange generator H = Σ[8(n_a − n_b)² + (I − S^E)/2], commissioned beside the registered services, energy-filtered six-colour singlet sources have a computed mean below every primitive breakup floor and keep a positive one-owner connected-occupation bound at every exposure. The binding term is the colour-blind contrast, the coupling 8 is inherited from the pair-persistence programme, and three constituents are not identified from records.
+Separating the three groups while keeping their exchange signal costs more field work in both preparations. When the observers instead record each charge, the signal disappears. With a fixed probe, 11 of 81 neutral records resist the controller's attempts to separate the groups. All 81 positive records have an exit. The comparison leaves open the physical identity of the quarks and stability against all breakup channels.
 
-Start with the [independent audit of 8 December 2026](AUDIT.md), [PR.md](PR.md), [the illustrated explanation](explanation.html) and the equations in [METHOD_NOTE.md](METHOD_NOTE.md). The illustrated page is an unpublished package artifact. The [premise map](PREMISES.md) names the source operations and [PIN.md](PIN.md) states the construction. The research record is in [row 13](../../model/candidate_laws/reciprocal_seam/openwave/row_13/README.md). [REVIEW.md](REVIEW.md) is the review written by the session that produced the package. It is no independent review.
+[Draft and mathematics](PR.md) · [Illustrated experiment](https://floatingpragma.ai/experiments/reciprocal-seam-row-13.html) · [Scientific reviews and limits](REVIEW.md)
 
-Run the bounded offline check from this directory with Python 3.11 or later:
+## Reproduce from the repository root
 
-```sh
-python3 -I -B headline.py
-python3 -I -B manifest.py
-```
+Use Python 3.11 or later. These commands verify the package, recompute its results offline and check that altered evidence fails.
 
-The first command reconstructs the native source, all 291,060 spatial/pairing classes, both binding certificates and the exchange-only/dephasing controls using only the standard library and the two included inputs. It does not download or import another package. Verification preserves the saved result; `--record` is the explicit reconstruction mode. [Execution receipt](RECEIPT.json)
+~~~sh
+python3 -I -B openwave/13/manifest.py
+python3 -I -B openwave/13/headline.py
+python3 -I -B openwave/13/test_checks.py
+~~~
 
-[TASK_DRAFT.md](TASK_DRAFT.md) and unsigned [PREREG.json](PREREG.json) stage a known-result confirmatory task. They are not an upstream registration. A confirmatory run awaits the required public registration and its actual task identifier. The computations in this packet are explicitly retrospective.
+The second command reconstructs the exchange graph and score loss for each charge class, rounds the field bounds outwards and checks the disconnection paths and price inequalities. The reported margins exceed **0.01302639** and **0.00412763**. Blocked records with fixed and mobile probe number **11 and 6** for neutral, **0 and 0** for positive. The [method](METHOD_NOTE.md) lists what the short check takes from the [source receipts](SOURCE_INPUTS.json). [Local manifest](MANIFEST.sha256) · [Execution record](RECEIPT.json)
 
-The mandatory [CHECKLIST.md](CHECKLIST.md) carries the audited value of every item the audit bears on. [MANIFEST.sha256](MANIFEST.sha256) binds the local packet; [SOURCE_INPUTS.json](SOURCE_INPUTS.json) binds its research and historical inputs. The current working-tree base is not represented as the unpublished package's future public commit.
+For the independent exchange calculation and the full sharp-disclosure replay, use the [Level 1 observations](https://github.com/FloatingPragma/observer-patch-holography/blob/610208373a89abb7a8dcf758ae0a5dce16d01fe1/model/candidate_laws/reciprocal_seam/RUNS.md#local-data-and-collider) of `20261203-electric-seams-v1`. Set `ARCHIVE` to the release's `observations` directory. The five unit tests use the committed sphere extract offline. These Python commands use the model environment with NumPy, NetworkX, SciPy and SymPy.
+
+~~~sh
+row=model.candidate_laws.reciprocal_seam.openwave.row_13
+python3 -B -m "$row.contrast_floor.audit" --archive "$ARCHIVE"
+python3 -B -m "$row.unconditional_breakup.measure" --archive "$ARCHIVE"
+python3 -B -m unittest "$row.unconditional_breakup.test_breakup"
+(cd Lean && lake env lean -j1 -DwarningAsError=true ../openwave/13/Score.lean)
+~~~
+
+## Evidence and filing status
+
+[Design and choices](DESIGN.md) · [Criterion](CLAUSES.md) · [Premises](PREMISES.md) · [Controls](CONTROLS.md) · [Candidate](PIN.md) · [Cell draft](CELL.md) · [Checklist](CHECKLIST.md)
+
+The [8 December packet](../../model/candidate_laws/reciprocal_seam/openwave/row_13/submission_preparation/contrast_exchange/README.md) concerns a separate continuous contrast generator. Its [original tree](https://github.com/FloatingPragma/observer-patch-holography/tree/e8ec9fe51ffcbcddf082ac12dc8128b13e9aa693/openwave/13) preserves its original relative links and checksums.

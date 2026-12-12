@@ -1,6 +1,6 @@
 # OW-27 · Scientific review, 12 December 2026
 
-**Local Partial on Reciprocal Seam. Expected external mark 🚧. HOLD.** The [published test](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md) asks for light bending and a gravitational change of clock rate or signal delay. The [maintainer's clarification](https://github.com/openwave-labs/openwave/issues/783#issuecomment-7554634690) admits a finite implication from measured premises. The [previous spherical-dust preparation](../../../../../../../openwave/27/README.md) has a separate clock and light action. Keep the two accounts separate.
+**Local Partial on Reciprocal Seam. Expected external mark 🚧. HOLD.** The [published test](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md) asks for light bending and a gravitational change of clock rate or signal delay. The [maintainer's clarification](https://github.com/openwave-labs/openwave/issues/783#issuecomment-7554634690) admits a finite implication from measured premises. The [previous spherical-dust preparation](../../../../../interval_echo_published_records/openwave/row_27/submission_preparation/archived_packet/README.md) has a separate clock and light action. Keep the two accounts separate.
 
 Three independent reviews of the first banks support credit for the conical lensing clause. They checked the following against the actual counter arrays and survey, including alternatives to interpreting the excess as another image.
 

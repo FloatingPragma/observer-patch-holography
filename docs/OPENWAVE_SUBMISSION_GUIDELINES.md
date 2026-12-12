@@ -1248,9 +1248,15 @@ after the maintainers decide.
 
 A candidate's research evidence, independent scientific review and HOLD findings live in `model/candidate_laws/<law>/openwave/`.
 The scorecard cites that evidence. First audit the actual observer measurements and derivation against every clause
-of the official row on the named law. Once that scientific audit supports a Partial or Demonstrated grade on
-that law, prepare `openwave/<n>/PR.md` in the [submission archive](../openwave/README.md). Use the decimal row
-number, for example `openwave/28/PR.md`. This file is the proposed upstream PR text. Its head states the audit's
+of the official row on the named law. Prepare a package only when the independent scientific review supports
+a local **Partial or Demonstrated** grade and forecasts **at least partial OpenWave credit (⚠️ or ✅)**
+for the same result on the same law. A possible ceiling or a mark on another candidate is insufficient.
+Keep Open rows, results expected to earn 🚧 or ❌, and standalone pin proposals with the law. If a package
+falls below this threshold or is superseded, return it to research with its path and digest manifest and
+update the index and evidence links.
+
+Use the decimal row number in the [submission directory](../openwave/README.md), for example
+`openwave/13/PR.md`. This file is the proposed upstream PR text. Its head states the audit's
 verdict and the expected mark. The verdict is HOLD until the audit expects full credit and every filing gate of
 section 9 is met, and a package on HOLD requests no full credit. Include the necessary data alongside it, with
 the exact source, outgoing diff, controls, receipts and replay. For a large archive, include the inputs needed

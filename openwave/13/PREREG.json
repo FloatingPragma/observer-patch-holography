@@ -1,29 +1,7 @@
 {
-  "schema": "oph.openwave13.prereg.v1",
-  "status": "UNSIGNED_UNREGISTERED_DRAFT",
-  "created_utc": "2026-12-08T06:42:23Z",
-  "filing_timezone": "Asia/Bangkok",
-  "upstream_task_id": null,
-  "upstream_task_url": null,
-  "published_source_commit": null,
-  "registration_commit": null,
-  "signature": null,
-  "confirmatory_run_executed": false,
-  "execution_boundary": "Actual upstream task filing and public pushed source/hash registration precede the run that will claim a cell. Current replays are retrospective.",
-  "known_prior_results": "The selector, complete census, energy bounds and controls are already known, reviewed by the session that produced the package and audited independently on 8 December 2026 (AUDIT.md, local grade Partial); this is a future reproduction, not a held-out discovery. \u03ba8 was chosen earlier for generic pair persistence/binding.",
-  "protocol_sha256": {
-    "headline.py": "ccd016d3cbc55153cf05f704e61592440dca649677f1a0bfd39e3747814afec4",
-    "BindingBridge.lean": "7a3d673fa7a763a5c74148deb220974e009ed5dc8cc05e032597897b3dd274ce",
-    "data/geometry.json": "00b6c64889938efc08ab4ac0da8d53ff0676b0b196e2ce8002a0330ec4b37b2d",
-    "data/native-columns.json": "e99cae00df62186567ee5f9aaa68f2533af92a73b63f3828a36c913aeafd8109",
-    "data/headline.json": "8d8ec6ba3a40cba1692137f08be37b1ad801937640177e73b55382c71909e7da",
-    "data/ancestry.json": "2bc62148523084f6b24dbd1d0046c95dcad1787b1a2ca00a2f68a1e85404819d",
-    "GATES.json": "64e30b456cd91b26ed48bb6bc56d3138676655db06a39c9105361d0464548063",
-    "DESIGN.md": "19f5f4a35271cf6317110c2478b6c027eda2a15ccdbfc715d5b218cc7f107f68",
-    "PIN.md": "b19b0d3cd2e66367b4cdbfde315c5538b6cd07d75132a4264cfc9fd71fd2440d",
-    "METHOD_NOTE.md": "eb3a6d44ed06f6b26029b537c2cad6bfc1e541c7188eac8254984d887202226b",
-    "PREMISES.md": "c657e1aa8059aeb140381fb9df5e9e0962e921575a822161ab0344136e40562c",
-    "CONTROLS.md": "76344fdc03d6bb08174842d13ff46b092724bbcbc03f9602aeb34926887fcc16",
-    "TASK_DRAFT.md": "265fda82b3a635a44f68d083e10e8f0904bbcfaa0cf2d1ea6d452ae11b6bd44f"
-  }
+  "row": 13,
+  "scope": "Retrospective reproduction",
+  "registered_upstream": false,
+  "selection": "Launch work, pilot signal and preliminary spectral margins known at selection",
+  "design": "DESIGN.md"
 }

@@ -187,9 +187,11 @@ observer instrument; a result transfers only through an explicit proved
 connection on the claimed domain.
 
 Keep working research drafts, HOLD reviews and experiments in the tested law's OpenWave directory.
-Once an independent audit supports a Partial or Demonstrated grade on the tested law, prepare
-`openwave/<n>/PR.md` and the necessary data for that row, with the verdict and the expected mark at its head.
-Use its decimal number, for example `openwave/28/PR.md`.
+Create `openwave/<n>/PR.md` and its data only when independent review supports **both** a local Partial or
+Demonstrated grade and an expected OpenWave mark of ⚠️ or ✅ on the same law. A ceiling alone is insufficient.
+Use the decimal row number, for example `openwave/13/PR.md`. State the verdict and forecast at the head.
+Move ineligible or superseded packets back to research with a path and digest manifest. Update evidence links
+and the submission index. Standalone repin drafts belong with the law.
 Link the beginner-friendly experiment-atlas page. For a theorem-led result trace each premise from
 observer records or an established theorem, with the full informal argument and formal derivation linked
 to its Lean source. The human owner files after the exact outgoing package passes review.

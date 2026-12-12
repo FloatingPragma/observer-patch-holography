@@ -20,6 +20,6 @@ python3 -I -B openwave/4/flight/test_checks.py
 
 [MANIFEST.sha256](flight/MANIFEST.sha256) uses paths relative to `openwave/4/`. The test script checks that altered data fail after the input digest checks. The optional Lean command is in the [method note](flight/METHOD_NOTE.md).
 
-## Historical packets · 3–8 December 2026
+## Separate material test
 
-The other files and directories here preserve earlier material, charged-single and quiet-service work. They carry no premise or mark into the active packet. The [old cover](PR-20261208.md) and [old index](README-20261208.md) retain their original bytes. For consistent older links, filenames, reviews, receipts and digest checks use the [8 December tree](https://github.com/FloatingPragma/observer-patch-holography/blob/e8ec9fe51ffcbcddf082ac12dc8128b13e9aa693/openwave/4/README.md) at `e8ec9fe51ffcbcddf082ac12dc8128b13e9aa693`. Its checks refer to the covers under their former names and to research files at that revision. The old SHA lists remain historical.
+The [charged-stock research](../../model/candidate_laws/reciprocal_seam/openwave/row_04/full_local_state/README.md) concerns a single at its original address under completed primary repairs. It supplies no premise for free radiation. The [sealed material packet](../../model/candidate_laws/reciprocal_seam/openwave/row_04/submission_preparation/charged_stock/) retains the original cover and index. Use the [8 December revision](https://github.com/FloatingPragma/observer-patch-holography/blob/e8ec9fe51ffcbcddf082ac12dc8128b13e9aa693/openwave/4/README.md) for its original paths and source checks.

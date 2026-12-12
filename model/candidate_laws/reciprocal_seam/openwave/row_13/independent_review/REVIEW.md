@@ -2,7 +2,7 @@
 
 **This review is written by the session that produced the package. It is no
 independent review. The standing of the row is in the
-[independent audit of 8 December 2026](../../../../../../openwave/13/AUDIT.md):
+[independent audit of 8 December 2026](../submission_preparation/contrast_exchange/AUDIT.md):
 local grade Partial, filing HOLD.** The review covers the static test, “a
 stable three-quark composite,” on the continuous contrast and exchange
 generator, commissioned beside the registered services, and the observer

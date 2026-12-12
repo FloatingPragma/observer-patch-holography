@@ -1,6 +1,6 @@
 # Reciprocal Seam electric simulation archive
 
-Release `20261203-electric-seams-v1` records the electric rule in the [OpenWave re-pin](../../../openwave/PR_Repin_Reciprocal_Seam/PR.md). Each run manifest identifies its exact material and electric preparations and data digests. [Release catalogue](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/catalogue.json) · [Queryable coverage](https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3) · [Atlas downloads](https://floatingpragma.ai/experiments/lss202-data.html#reciprocal-seam-v3)
+Release `20261203-electric-seams-v1` records the electric rule in the [archived OpenWave repin draft](openwave/submission_preparation/repin/PR.md). Each run manifest identifies its exact material and electric preparations and data digests. [Release catalogue](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/catalogue.json) · [Queryable coverage](https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3) · [Atlas downloads](https://floatingpragma.ai/experiments/lss202-data.html#reciprocal-seam-v3)
 
 | Preparation | Journal evidence | Material and electric evidence |
 | --- | --- | --- |
