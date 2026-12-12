@@ -8,6 +8,8 @@
 
 ## Which records distinguish the possibilities?
 
+**Can either clock supply a rest energy?** A [moving phase comparison](MOVING_CLOCK.md) uses the current crossing 5017–5019 and two propagation modes. Three settings give incompatible rest frequencies on the tested relativistic interpretation. On a [balanced pair of arms](LOAD_BALANCE.md), adding one stock and removing four give the same weak and electric changes. Matching the average load still leaves a fifth-turn ambiguity in the phase of either arm on its own.
+
 **Tests on the same charged line.** An [electric force](FORCE.md) recovers the band parameter from nine position counts after 21 comparisons. [Two identical copies](LINE_IDENTITY.md) give the positive exchange sign. The [first field pulse](OPTICAL_RETURN.md) costs exactly 1/24 of quadratic field energy, including for a different load of equal charge. The [full oscillator test](LIT_GUIDE.md) rejects the original common band centre after one field link reopens.
 
 **Which zero and which speed?** The [empty chamber](EMPTY_ARM.md) gives transfer work of +1/4, zero and −1/4 when the supplier moves. The stationary energy relative to the band centre remains 1/24. None of the 320 [single switches on an interacting reference](INTERACTING.md) gives that energy. A [neutral comparison](NEUTRAL_CLOCK.md) on the same path recovers the band result. Reopening one light path changes the calibrated electric work.
@@ -65,6 +67,8 @@ python -B -W error -m "$pkg.force"
 python -B -W error -m "$pkg.line_identity"
 python -B -W error -m "$pkg.optical_return"
 python -B -W error -m "$pkg.lit_guide"
+python -B -W error -m "$pkg.load_balance"
+python -B -W error -m "$pkg.moving_clock"
 python -B -W error -m "$pkg.weigh" --archive "$ARCHIVE" --collider "$COLLIDER" --verify
 python -B -W error -m "$pkg.echo" --verify
 python -B -W error -m "$pkg.path_clock" --verify
@@ -82,4 +86,5 @@ python -B -W error -m "$pkg.six_charge_field"
 python -B -W error -m "$pkg.circuit"
 python -B -m pytest -q -W error model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge
 (cd Lean && lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/ChargedBand.lean)
+(cd Lean && lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/LoadBalance.lean)
 ```

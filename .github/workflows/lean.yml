@@ -11,6 +11,7 @@ on:
     paths:
       - "Lean/**"
       - "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/ChargedBand.lean"
+      - "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/LoadBalance.lean"
       - "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/Weighing.lean"
       - "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/identity_scale/Family.lean"
       - "model/candidate_laws/reciprocal_seam/openwave/row_26/colour_exchange_source/ReleaseCurvature.lean"
@@ -29,6 +30,7 @@ on:
     paths:
       - "Lean/**"
       - "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/ChargedBand.lean"
+      - "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/LoadBalance.lean"
       - "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/Weighing.lean"
       - "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/identity_scale/Family.lean"
       - "model/candidate_laws/reciprocal_seam/openwave/row_26/colour_exchange_source/ReleaseCurvature.lean"
@@ -100,6 +102,7 @@ jobs:
           lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/Weighing.lean
           lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/identity_scale/Family.lean
           lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/ChargedBand.lean
+          lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/LoadBalance.lean
 
       - name: Restore Lake build cache
         uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
