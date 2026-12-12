@@ -65,7 +65,7 @@ We ran the released native Collider on **all four** top-ranked lower weak-Z sour
 
 The historical lower weak-Z outcome selects an independent cohort from the sharp electric preparation. Three of the four tied issuers actually carry −e in the sharp preparation. In the other case the partner carries it. Every footprint's endpoint load-entropy change is −ln 2, and its ordered seam-load and empirical sign entropies are zero. One comparison distinguishes which of the recorded electric energies accompanies **making** the source, and another distinguishes what happens when it is **moved**. All entries below use the law's field energy units. The booked-link entry refers to a fresh gate initially reading zero.
 
-| Component ID | Settled issuer charge | Site gaps, bond half-gaps, whole footprint | Zero-reference U at issuer's birth link | Zero-reference U on all footprint links | Booked-link energy after sending, withhold/ordinary |
+| Component ID | Settled issuer charge | Site gaps, bond half-gaps, whole footprint | Change-field energy U at issuer's birth link | Change-field energy U on all footprint links | Booked-link energy after sending, withhold/ordinary |
 |---|---:|---:|---:|---:|---:|
 | 79044312035368 | 0 | 1, 3 | ½ | ½ | 0, 0/0 |
 | 79044382025234 | −e | 2, 3 | 0 | ½ | ½, 0/0 |

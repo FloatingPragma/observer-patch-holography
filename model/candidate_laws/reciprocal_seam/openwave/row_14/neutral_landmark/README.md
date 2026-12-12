@@ -66,7 +66,7 @@ $$
 
 The magnetic cross term with $J$ vanishes because every face circulation has zero divergence. The same applies to every later free face step. The measured outward cuts therefore suffice for the cross term. All transverse work and the positive target's own steady field relative to the common return remain.
 
-| Probe | Raw neutral minus positive | Reference square | Cross term | Corrected neutral minus positive | Retained positive mean gradient work |
+| Probe | Raw neutral minus positive | Probe correction $\lVert J\rVert^2/18$ | Cross term | Corrected neutral minus positive | Retained positive mean gradient work |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | 7 | −0.168886 | 0.455447 | −0.677952 | +0.053619 | 0.166223 |
 | 9 | +0.008588 | 0.397285 | −0.455589 | +0.066892 | 0.155159 |

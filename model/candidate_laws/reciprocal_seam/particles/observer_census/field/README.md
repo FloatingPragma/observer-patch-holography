@@ -61,7 +61,7 @@ Each calibration adds a closed, divergence-free pattern to the opening electric 
 
 Stacking the predicted increment rows over comparison numbers gives the following **exact rational ranks**. The number of samples counts increments after opening.
 
-| Allowed opening | Unknown dynamic coefficients | Measured increments per seam | Near and Far | Isolated and Connected | Replacements one step earlier |
+| Allowed opening | Unknown dynamic coefficients | Simulated increment samples per seam | Near and Far | Isolated and Connected | Replacements one step earlier |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | B fixed to zero | 27 | 26 | 25 | 27 | 26 |
 | Arbitrary B | 54 | 52 | 50 | 54 | 53 |

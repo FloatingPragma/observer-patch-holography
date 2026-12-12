@@ -97,7 +97,7 @@ Suppose a second angular mode really can be resolved in the same optical compari
 
 For a comparison of two specified radii with contrasts A > B, the two intervals are disjoint exactly when **e < (A−B)/(A+B)**. At fixed pitch, quadrupling the area halves h. With u = cosh(h/2) and k = (1+e)/(1−e), separation requires 2u² − ku − 1 > 0. The [finite algebra](Precision.lean) checks cancellation, separation and the reduction of this inequality. The numerical calculation uses 230 decimal digits and positive half-angle products for the small differences.
 
-| Synthetic comparison, ℓ = 24 and 25 | C − 1 | Relative gap error required against flat | Against four times the area |
+| Synthetic clock setting, ℓ = 24 and 25 | C − 1 | Relative gap error required against flat | Against four times the area |
 | --- | ---: | ---: | ---: |
 | Level 202, one Planck time per central step | 4.196 × 10⁻¹²² | below 2.098 × 10⁻¹²² | below 1.573 × 10⁻¹²² |
 | Optical pitch 0.05 of the horizon radius | 0.0012503 | below 0.0006247 | below 0.0004685 |

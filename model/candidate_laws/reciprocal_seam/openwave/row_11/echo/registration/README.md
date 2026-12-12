@@ -10,7 +10,7 @@ The [signed transfer](../landmarks/README.md) on [Level 202 footprint 7904409660
 
 Bypass the forward and backward cycle calls, leaving each detector's two reference circuits connected. All branches return the carrier to the same position. Count every output. At each station order its three cables by **brightest, dimmest, intermediate**. In the signed convention of the [two-circuit instrument](../README.md) that order is port 0, 1, 2 for both settings. This uses the signs and ranges of the two phases. Reversing a circuit without recording the change can interchange the rotating labels. A calibration at zero phase leaves two cables tied.
 
-| Reference | Phase | Port 0 | Port 1 | Port 2 |
+| Calibration circuit | Phase | Port 0 | Port 1 | Port 2 |
 |---|---:|---:|---:|---:|
 | Colour at launch | $-2/9$ | 0.943621 | 0.000271 | 0.056108 |
 | Neutral after delivery | $-1/6$ | 0.955699 | 0.001650 | 0.042651 |

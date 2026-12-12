@@ -12,7 +12,7 @@ The Level 202 radius-3,000 camera records a double at A, owner 1569405423, facin
 
 On fresh replicas the Collider replays the conversion, including both signs and both private coins. Each term has weight ¼. B reports its original weak label 4 or 5, each with probability ½. No electric report enters that selection. A and C coherently split their order, A applies two signed material port pulses to whatever is home, and they undo the split. A and C report which end is occupied. Comparing their answer with B's report is enough to find the silent directions.
 
-| Partner report | Spectrum relative to the pooled comparison | Silent turn on A's two weak labels, up to scale |
+| Partner report | Spectrum relative to both partner reports together | Silent turn on A's two weak labels, up to scale |
 |---|---|---|
 | 4 | 0, 1, 1, 2 | diag(−1, 0) |
 | 5 | 0, 1, 1, 2 | diag(0, −1) |
