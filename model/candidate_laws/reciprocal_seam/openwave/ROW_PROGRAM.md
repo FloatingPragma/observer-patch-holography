@@ -1,5 +1,10 @@
 # Reciprocal Seam OpenWave row programme
 
+## Which comparison removes the next shared ambiguity?
+
+1. **04 and 23.** Use [the extracted line](row_04/local_current/README.md) as a source with independently countable occupation. Compare one and two excitations on the same stationary background. A nonlinear phase test must check propagation and the detector separately. The [54-bill implication](row_23/intrinsic_work/README.md) leaves nonlinear and phase-only responses open.
+2. **13 and 14.** Use [the single opening](row_14/group_inertia/paired/README.md) to price the circulation and the companion on separate copies before interpreting a return. Test whether the same trigger both preserves the [three signed groups](row_13/passive_groups/README.md) and transfers them after release without a booked route. Check recoil against an independently calibrated work account.
+
 ## Can one receiver settle several prices?
 
 1. **13 and 14.** Use [the protected exchange](row_13/protected_route/README.md) to compare the own-clock records of one group across a real change of partners. Check holder 13 without pooling opening prices. Seek a [receiver work measurement](row_14/bare_reference/README.md) on that same preparation that bounds energy spread independently of the carried stock. Repeating a coherent return alone leaves an opposite mass order possible.

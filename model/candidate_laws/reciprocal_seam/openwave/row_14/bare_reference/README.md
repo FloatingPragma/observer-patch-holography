@@ -1,5 +1,7 @@
 # How much work could the receiver be hiding?
 
+**[Can moving all nine together measure their inertia?](../group_inertia/README.md)** Moving one triple gives the same extra 0.025439 for the neutral preparation as three routes moving all nine. One coherent opening at 17–19 reads that difference. A missed circulation reverses its sign without changing the charges. Even with all 36 internal distances preserved, moving the companion can reverse the order. These booked transfers include field work. The isolated masses remain open.
+
 A measurement of the **spread** of the receiver’s final energies could bound how much weak-stock pricing changes the order without knowing the receiver’s energy zero. On 34–35 the selected pulse changes an upper to a lower, or the reverse, with probability **0.603956** in either direction. If a common interval of width .30 contains at least 95% of each final energy distribution under the conditions below, even an unknown charge-dependent price would leave a neutral excess above .022254. This interval is a proposed test. No measurement of it is supplied by the field reader.
 
 A separate two-use interference test distinguishes independent receiver records from a coherent return. Even a perfect return can conceal the price. An explicit receiver of width .36 reverses the order while preserving the interference.

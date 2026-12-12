@@ -1,5 +1,7 @@
 # Row 23 · Running coupling
 
+**[Does the charge clock change a visitor’s bill?](../row_23/intrinsic_work/README.md)** After the same opening at 9–37 two visitors see half the steady effect at 0.883588 and 0.335253 per record. Propagation predicts both. At the earlier return’s half point both visitors still see over 99% of that effect. Under stationary passive linear response, 54 exact mean bills at the opening fix all frequencies visible to that source. The test detects a planted one-percent change. Intrinsic running remains open.
+
 **[Which prices can observers measure independently?](../row_04/material_signal/CALIBRATION.md)** On the three recorded openings, randomly delayed exchanges isolate six stationary prices without a report from the unused pair on each comparison. Marking the opening leaves these prices intact and destroys coherent delivery. This is an independent work calibration on a different preparation.
 
 **[Can two charge prices predict the half point?](../row_23/charge_clock/README.md)** After one opening at 9–37 two charge prices predict where the change in field work falls to half its marked value. The crossing lies between 0.030 and 0.032 per record even when only even waits are sampled. Keeping the location record removes the change. This clock depends on the charges and the terminal return. An intrinsic change of strength remains open.
