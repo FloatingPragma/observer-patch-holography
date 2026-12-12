@@ -1,0 +1,89 @@
+{
+  "run": {
+    "level": 4,
+    "seed": 2026120113,
+    "release": "20261203-electric-seams-v1",
+    "manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+    "archive_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593"
+  },
+  "geometry": {
+    "pentagons": [
+      0,
+      45,
+      89,
+      225,
+      361,
+      497,
+      753,
+      889,
+      1025,
+      1161,
+      1297,
+      1361
+    ],
+    "rim": 60,
+    "spokes": 60,
+    "sensitive": 4320,
+    "control_edge": [
+      4,
+      48
+    ],
+    "control_projection": [
+      1,
+      1
+    ]
+  },
+  "receivers": {
+    "430": {
+      "common": -9.186955175947982e-31,
+      "selective": -3.387900623996914e-10,
+      "mean": -1.693950311998457e-10,
+      "control_common": -2.3283061819020446e-10,
+      "control_selective": -3.387901277317362e-10
+    },
+    "434": {
+      "common": 3.5378956036131263e-31,
+      "selective": -3.3879006206135346e-10,
+      "mean": -1.6939503103067673e-10,
+      "control_common": -2.328306507840486e-10,
+      "control_selective": -3.387900604363231e-10
+    }
+  },
+  "weak_rate_derivatives": {
+    "ordinary": {
+      "work": -0.0,
+      "bright": 0.0,
+      "dark": 0
+    },
+    "even": {
+      "work": -0.979836413,
+      "bright": 7.95384013e-05,
+      "dark": 0
+    },
+    "odd": {
+      "work": 0.979836413,
+      "bright": -7.95384013e-05,
+      "dark": 0
+    },
+    "same_work": {
+      "work": -0.0,
+      "bright": 6.4518e-07,
+      "dark": 0
+    },
+    "same_weak_light": {
+      "work": 0.008354609,
+      "bright": 0.0,
+      "dark": 0
+    },
+    "one_word": {
+      "work": -0.0,
+      "bright": 0.0,
+      "dark": 0
+    },
+    "imaginary": {
+      "work": -0.0,
+      "bright": 0.0,
+      "dark": 0
+    }
+  }
+}
