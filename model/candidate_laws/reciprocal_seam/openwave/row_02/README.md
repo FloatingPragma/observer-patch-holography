@@ -1,5 +1,7 @@
 # Row 2 · Weighing a localized charged component
 
+[Stationary prices with the transfer contacts active](dressed_charge/WEAK_ACTIVE.md) show a sign change in the lowest one-charge excess. Four single-charge readings predict all three pair lines on a measured reference.
+
 [Charge motion on the four-chamber reference](dressed_charge/WEAK_WEDGE.md) gives eighteen two-charge arrival probabilities predicted from one-charge measurements. The same transfer with the other background sign fails that test.
 
 [A four-chamber reference](dressed_charge/WEAK_REFERENCE.md) gives opposite predictions for two identical charged tags at the same clock price. Measuring the background first tests the sign without selecting the final pair jointly.
