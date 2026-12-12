@@ -51,6 +51,8 @@ Let Gₚ on the inside have entries (Rᵢₚ + Rⱼₚ − Rᵢⱼ)/2. Let M be 
 
 ## Why a rest comparison still needs a standard
 
+The [minimum work for nested sets of observers](floor/README.md) gives a stronger ambiguity on each sharp record. A rule charging the nine alone and the same rule covering five surrounding rings with three allowed returns give opposite mean orderings on both layouts. Allowing eight return positions changes the sign again. These are lower bounds. The comparison below keeps a single convention for all six ensemble means.
+
 Fix any one admissible completion. Let λ be the least of the six T values on this completion. Every Δ is smaller than **every** T by more than 0.0209. For the same layout this follows from the table. For the other layout extend M by zeros to the union of ten internal positions and add the diagonal of the difference of the two P mean vectors, here minus there. Since the diagonal of Gₚ is Rᵢₚ this tests Δ here minus T there. The largest certified upper bound in the cross comparison is −0.02091802.
 
 Two ways of reporting the **ensemble means** are therefore possible.
