@@ -1,5 +1,7 @@
 # Does the changing reading identify a photon?
 
+Even allowing the receiver axes to rotate at each delay, equal gains for a fixed pair on the Level 202 camera would give fewer than 137 coincidences per million selected trials. The simulated lower bound exceeds 593. [What a rotating frame can explain](ROTATING.md)
+
 The face 67 send scores 0.111327 on 31 return comparisons. Two orthogonal copies with identical free propagation and no mixing would each score below 0.107231 on this camera. [What the return test rules out](DELAY_PAIR.md)
 
 On selected Level 202 trials, a simulated coherent array of 100 loops gives at least 91.12% probability of one quantum in the monitored field without assuming which modes arrived. The bound for one in the predicted packet alone is 83.74%. [How the collective vacuum test works](MATCHED.md)
