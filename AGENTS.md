@@ -245,6 +245,17 @@ openwave-labs/openwave. Read them in full before such work.
   OpenWave research repository; `python tools/check_private_links.py` fails on
   such a link.
 
+## Before pushing to `main`
+
+Push CI ([tools/CI.md](tools/CI.md)) checks the following. Run the matching command before pushing:
+
+- Prose in papers, essays or registers: `python tools/check_reader_style.py`.
+- A changed `.tex` source: `python tools/refresh_paper_release.py --preview`, then commit the rebuilt PDFs and
+  `paper/paper_release_manifest.json` with it.
+- A new model test: run its folder as CI does, `python -m pytest -q -W error -o consider_namespace_packages=true
+  <folder>`. Mark a test that reads the Large Defect Collider checkout `@pytest.mark.collider`, and add any new
+  package to `model/requirements-tests.txt`.
+
 ## The `docs/` directory
 
 The full rules are in the [docs index](docs/README.md#rules-for-this-directory).
