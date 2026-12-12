@@ -1,5 +1,7 @@
 # Row 13 · Can three quark-like constituents bind?
 
+[New comparison](unconditional_breakup/README.md) · With the probe fixed, 11 of 81 neutral records resist separation within the field budget. All 81 positive records have an escape route once the charges are disclosed. The earlier barrier requires retained exchange contrast. Test coherent breakup with all work counted and identify the same quarks on both releases.
+
 **[Separation at a measured exchange score](../row_13/contrast_floor/README.md).** On the complete 80-observer sphere, both prepared releases score above 7.999999 out of eight at every free wait. All 45 charge correlations can change. At that score disconnected placements still cost over 0.01302639 more mean field work for the neutral core and 0.00412763 more for the positive core. Breakup that loses the signal remains open. [Independent calculation](../row_13/contrast_floor/AUDIT.md)
 
 **[Level 202 catalogue](../row_13/contrast_floor/SOURCE.md).** Two connected nine-site groupings in a 901-owner Level 202 sample give the same neutral charge pattern. They share eight owners and both repairs. Repeating the writes with six fixed colours predicts zero or one unit with equal probability. At either probe reading only one exchange can contribute. These untreated copies cannot reach the strong signal of the prepared releases. [Camera records and replay](../row_13/contrast_floor/camera/README.md)

@@ -404,8 +404,11 @@ def test_reciprocal_seam_scorecard_retains_evidence_and_submission_hold():
     directory = ev.INDEX.parent / 'reciprocal_seam'
     rendered = ev.report.scorecard([result], directory)
     stability = ev.criterion(result, 'OW-04')
-    assert stability['status'] == 'partial'
-    assert 'full_credit' not in stability
+    assert stability['status'] == 'demonstrated'
+    assert stability['full_credit']['source'].endswith('row_04/quantum_flight/readings.json')
+    assert 'radiation packet' in stability['full_credit']['scope']
+    assert stability['row_review']['expected_mark'] == '⚠️'
+    assert 'material particle remains open' in stability['row_review']['limit']
     assert any(path.endswith('row_04/quiet-selector.json') for path in stability['evidence'])
     assert stability['filing']['resubmission'] == 'HOLD'
     assert 'Interval Echo pin' in stability['filing']['official_status']

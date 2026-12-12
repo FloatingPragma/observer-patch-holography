@@ -1,5 +1,9 @@
 # Row 04 · Particle stability (Derrick escape)
 
+**[Demonstrated for one radiative quantum · expected ⚠️](../row_04/quantum_flight/README.md).** For all 66 Level 1 source settings the free packet retains its one-quantum probability. Two simulated tests put at least 98.63% of selected trials in that packet with no extra quantum. The independent review credits the measured one-quantum packet under free evolution on the complete Level 1 sphere. The simultaneous 99% lower bound uses simulated detectors at six waits through 1,024 comparisons. Every occupation probability persists by the finite rotation identity. Omitting the first electric return drops calculated single occupancy below 8.33%. The source selects 2.45–4.35% of attempts. The quantum calibration and detectors are supplied. The packet spreads. Free persistence of a material particle remains open. [Finite implication](../row_04/quantum_flight/PROOF.md) · [Independent review](../row_04/quantum_flight/AUDIT.md). Filing is on HOLD.
+
+The source owners on the eleven six-edge faces prepare two opposite routes and compare their output after a wait on their own clocks. The [oscillator rotation and counting bounds](../row_04/quantum_flight/Flight.lean) connect the signed currents to one excitation in the moving packet. A matched coherent wave, reversed propagation and a missing return distinguish three failures. The c4 action and c5 reference fix the source yield. The persistence identity holds at every positive action scale for the corresponding calibrated stable modes. This supplies the particle reading of OW-04. The evidence below concerns the stronger question of the identity of a material charge.
+
 [What actually arrives?](../experiments/free_matter_identity/README.md) On a five-station path the final two observers distinguish every launch from a sham. Their local records give all four choices of origin and charge the same probabilities. One extra upstream report fixes the origin. The initial tag stays there. The arrival is a fresh product. To test a freely moving body, follow a localized signature that survives an independent change of the launch tag.
 
 In observer 0’s first 13 local versions on Level 202, all 194 first load reports carried the origin’s initial reading. At 19 origins, repair changed the reading on the material cut. The version orders first arrivals for observer 0. [What does the first load report date?](../experiments/native_record_provenance/README.md)
@@ -13,7 +17,7 @@ preparation or law choice fixed independently of the persistence target." [All r
 Law: Reciprocal Seam ([specification](../../SPEC.md)), release `20261203-electric-seams-v1`. Row record:
 [row 04](../row_04/README.md), [persistence](../row_04/PERSISTENCE.md), [charged single](../row_04/CHARGED_PROFILE.md).
 
-**Partial for particle stability. Expected 🚧. Filing is on HOLD.** The [review](../ROW_REVIEW.md) credits the complete persistence theorem on its service domain. Identifying the free evolution of the same matter is open. A native strict repair and a complete
+**Separate matter test · Partial.** The [review](../ROW_REVIEW.md) credits the complete persistence theorem on its service domain. Identifying the free evolution of the same matter is open. A native strict repair and a complete
 flux herald prepare a load-one, charge −e single. Under the registered completed primary service and the source-free
 field step, every local stock reading of the charged observer keeps its law at that address after every finite
 sequence of services, with any reference the observers keep (link 13). The registered primary service returns every
@@ -30,7 +34,7 @@ separate. [Dated rule sources, proof and controls](../row_04/QUIET_SELECTOR.md) 
 [Complete local state](../row_04/full_local_state/README.md) ·
 [Independent audit of 8 December 2026](../../../../../openwave/4/charged_single/AUDIT.md)
 
-## The observation
+## The observation on the charged single
 
 Physicists see the same electron again and again. A charged track in a bubble chamber keeps one ionization density
 and one ratio of curvature to momentum over metres. A single electron held in a Penning trap reads the same cyclotron
@@ -216,7 +220,7 @@ opposite sign. Ordinary physics agrees on what is read: an electron's stability 
 a lump that resists spreading. On this law the type persists under every changed service tested, while the spatial
 profile depends on the quiet service; the native restoration keeps both.
 
-## Answer to OpenWave
+## Earlier answer for the charged single
 
 The native strict comparison makes a single identifiable by its two sharp readings `(1,−e)`. In completed primary
 material repair the same owner reads those values again, and every other local stock reading at that address keeps

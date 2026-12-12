@@ -1,5 +1,7 @@
 # Row 4 · Particle stability in free evolution
 
+[New comparison](quantum_flight/README.md) · For all 66 Level 1 source settings the free packet retains its one-quantum probability. Two simulated tests put at least 98.63% of selected trials in that packet with no extra quantum. The source selects 2.45–4.35% of attempts. The quantum calibration and detectors are supplied. The packet spreads. Free persistence of a material particle remains open.
+
 In observer 0’s first 13 local versions on Level 202, all 194 first load reports carried the origin’s initial reading. At 19 origins, repair changed the reading on the material cut. The version orders first arrivals for observer 0. [What does the first load report date?](../experiments/native_record_provenance/README.md)
 
 OpenWave tests whether a prepared particle persists in free evolution. Its partial mark for OPH belongs to Interval Echo. The Reciprocal Seam experiments here ask what the endpoints of a spontaneously formed pair and a later receiving observer can establish about that pair. [Row criterion and pin decision](../../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#row-4) · [Reciprocal Seam specification](../../SPEC.md)
