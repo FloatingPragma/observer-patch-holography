@@ -12,6 +12,8 @@ A separate [planar sign experiment](PLANAR.md) asks how a neutral probe responds
 
 At the [59–57 optical aperture](SCREEN_FRACTION.md), two pulse columns independently measure the extra optical cell. The load comparison 57–77 identifies the same cell. If directional rates carry those readings, their products give a candidate radial stress and distinct predictions for hydrogen speeds and shear. Matching the witnessed load removes the area signal.
 
+[Counting distinct heralds](JOINT_RATES.md) tests the moving entropy comparison. Retransmitting the same signed messages and counting each distinct source label once gives a different factor from the moving area. A new accepted report on independent arrival coincidences gives the product in a controlled experiment.
+
 ## What the contact measures
 
 The release is `20261203-electric-seams-v1`. The [reader](measure.py) checks the manifests and uses the primary service order on both reporting cuts. At Level 202 the shared and private guards are 1597173357 and 1597173370. The receiver is 1597173365. The other three receivers are 14, 202 and 149 on the complete Level 2 sphere. All three two-hop apertures, their contact panels and their Gauss preparation trees are pairwise disjoint. A hop selects observers. It gives no proper radius.
@@ -94,6 +96,8 @@ python -m model.candidate_laws.reciprocal_seam.openwave.row_19.active_profile.si
 python -m model.candidate_laws.reciprocal_seam.openwave.row_19.active_profile.release_response --verify
 python -m model.candidate_laws.reciprocal_seam.openwave.row_19.active_profile.fixed_energy --verify
 python -m model.candidate_laws.reciprocal_seam.openwave.row_19.active_profile.aperture_wedge --verify
+python -m model.candidate_laws.reciprocal_seam.openwave.row_19.active_profile.held_wedge --verify
+python -m model.candidate_laws.reciprocal_seam.openwave.row_19.active_profile.joint_rates --verify
 python -m model.candidate_laws.reciprocal_seam.openwave.row_19.active_profile.screen_fraction --verify
 python -m pytest -q model/candidate_laws/reciprocal_seam/openwave/row_19/active_profile
 cd Lean
@@ -102,4 +106,5 @@ lake env lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam/open
 lake env lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam/openwave/row_19/active_profile/PlanarSigns.lean
 lake env lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam/openwave/row_19/active_profile/FixedEnergy.lean
 lake env lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam/openwave/row_19/active_profile/ScreenFraction.lean
+lake env lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam/openwave/row_19/active_profile/JointRates.lean
 ```

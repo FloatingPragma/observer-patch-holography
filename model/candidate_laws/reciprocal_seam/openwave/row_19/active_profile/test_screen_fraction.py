@@ -8,6 +8,7 @@ import numpy as np
 
 from model.candidate_laws.reciprocal_seam.openwave.row_19.active_profile import (
     aperture_wedge,
+    joint_rates,
     screen_fraction as screen,
 )
 
@@ -69,6 +70,22 @@ def test_stress_weights_and_bearing():
     assert table[0]["number_current"] != table[1]["number_current"]
 
 
+def test_held_determinants_match_exterior_receivers():
+    data = json.loads((HERE / "held-wedge.json").read_text())
+    assert data["determinant_checks"] == 72
+    assert [x["receiver"] for x in data["probes"]] == [57, 58, 56, 9]
+    for probe in data["probes"]:
+        assert [x["area"] for x in probe["readings"]] == [1, 2, 2]
+        for row in probe["readings"]:
+            first, second = (
+                np.array(row[key], dtype=int) for key in ("first", "second")
+            )
+            assert sum(first) == sum(second) == 0
+            np.testing.assert_array_equal(
+                abs(np.cross(first, second)), np.full(3, row["area"] - 1)
+            )
+
+
 def test_orbit_light_identity():
     data = json.loads((HERE / "screen-fraction.json").read_text())
     units = data["absolute_units"]
@@ -94,3 +111,23 @@ def test_orbit_light_identity():
         np.testing.assert_allclose(
             prediction["predicted_bins"], bare + 0.75 * (cold - bare), rtol=1e-8
         )
+
+
+def test_unique_records_and_fresh_coincidences():
+    data = joint_rates.run()
+    assert data["small_prefix_tests"] == 125
+    for row in data["controls"]:
+        gains = {k: Q(v) for k, v in row["gains"].items()}
+        assert (
+            gains["joint_complete"]
+            < gains["second_column_only"]
+            < gains["product_count"]
+            < gains["unique_complete"]
+        )
+        measured = [
+            Q(x["gate_control"]["normalized_fresh_slope"]) for x in row["counts"]
+        ]
+        assert sum(measured) / 2 == gains["product_count"]
+    for row in data["transmitted_rate_check"]:
+        assert abs(row["fresh_coincidence_slope"] - row["measured_gain"]) < 2e-7
+        assert abs(row["recovered_slope"] - row["measured_gain"]) > 0.09
