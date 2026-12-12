@@ -1,5 +1,7 @@
 # What the observer's scale reads with the electric field attached
 
+When A, B and C [retain all three lines](PACKET_METER.md), the scale reads 3.0992 to 3.1007 in route units without using the pulse dial. The work and current exclude a rigid free recoil even for a mixture with unknown impulse at each setting and a common velocity offset.
+
 Opening the third contact lets the observers [select a line with an exchange minus](NEUTRAL_EXCHANGE.md). They begin with a sharp upper and vacancy beside two negatives. Recording the neutral position removes the definite sign without changing the charged positions. The measured inertia belongs to the joint preparation.
 
 On the [guarded Level 202 receiver route](GUARDED_SCALE.md), a clock and two position flags recover inertia between 1.74318 and 1.74344 in route units. The reading doubles for two separated preparations and quadruples for two identical singles sharing one vacancy. The same three recoil readings exclude a common free relativistic mass for the guided single.

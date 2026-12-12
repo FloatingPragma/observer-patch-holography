@@ -206,4 +206,73 @@ theorem contact_correction (loss gain adjacent odd j : R)
 
 end Recoil
 
+namespace Packet
+
+open Lean.Grind OrderedRing
+
+variable {F : Type} [CommRing F] [LE F] [LT F] [Std.IsLinearOrder F]
+  [Std.LawfulOrderLT F] [OrderedRing F]
+
+/-- The tangent at the first positive energy bounds the signed work below.
+The transverse momentum and rest mass enter only through r. -/
+theorem tangent (r p d a b v : F) (ha : 0 < a) (hb : 0 ≤ b)
+    (left : a*a = r*r + p*p) (right : b*b = r*r + (p+d)*(p+d))
+    (current : a*v = p) : v*d ≤ b-a := by
+  have he : (a*b)^2 - (a*a+p*d)^2 = (r*d)^2 := by grind
+  have hn : 0 ≤ (r*d)^2 := sq_nonneg
+  have hab : 0 ≤ a*b := mul_nonneg (by grind) hb
+  by_cases h : a*b < a*a+p*d
+  · have := mul_pos (show 0 < a*a+p*d-a*b by grind)
+      (show 0 < a*a+p*d+a*b by grind)
+    have hid : (a*a+p*d-a*b)*(a*a+p*d+a*b) = -((r*d)^2) := by grind
+    rw [hid] at this
+    grind
+  by_cases h' : b-a < v*d
+  · have := mul_lt_mul_of_pos_left h' ha
+    have h1 : a*(b-a) = a*b-a*a := by grind
+    have h2 : a*(v*d) = p*d := by grind
+    rw [h1,h2] at this
+    grind
+  grind
+
+/-- Positive mixtures of records preserve each bound with the same d. -/
+theorem mix (d v w k l x : F) (hv : v*d ≤ k) (hw : w*d ≤ l)
+    (hx : 0 ≤ x) : (v+x*w)*d ≤ k+x*l := by
+  have h := mul_le_mul_of_nonneg_left hw hx
+  have eq : (v+x*w)*d = v*d+x*(w*d) := by grind
+  rw [eq]
+  grind
+
+/-- A rise in work with a falling signed velocity forces the final velocity
+below the zero of the reader, even if the impulse can be changed arbitrarily. -/
+theorem below (x y u d k : F) (order : y < x) (rise : 0 < k)
+    (lo : (x-u)*d ≤ k) (hi : k ≤ (y-u)*d) : y < u := by
+  have hd : d < 0 := by
+    by_cases h : 0 < d
+    · have := mul_lt_mul_of_pos_right (show y-u < x-u by grind) h
+      grind
+    by_cases hz : d = 0
+    · have h0 : (y-u)*d = 0 := by grind
+      grind
+    grind
+  by_cases h : 0 ≤ y-u
+  · have := mul_nonneg h (show 0 ≤ -d by grind)
+    have h' : (y-u)*(-d) = -((y-u)*d) := by grind
+    grind
+  grind
+
+/-- The two directions cannot share even an unknown velocity zero. -/
+theorem mirrors (x y z t u d f k l : F)
+    (fall : y < x) (rise : z < t) (split : t ≤ y)
+    (kp : 0 < k) (km : 0 < l)
+    (lp : (x-u)*d ≤ k) (hp : k ≤ (y-u)*d)
+    (lm : (z-u)*f ≤ l) (hm : l ≤ (t-u)*f) : False := by
+  have a := below x y u d k fall kp lp hp
+  have b := below (-z) (-t) (-u) (-f) l (by grind) km
+    (by rw [show (-z - -u)*(-f) = (z-u)*f by grind]; exact lm)
+    (by rw [show (-t - -u)*(-f) = (t-u)*f by grind]; exact hm)
+  grind
+
+end Packet
+
 end ReciprocalSeam.ChargedBand
