@@ -24,7 +24,7 @@ On fresh copies compare occupied addresses and the probe's location. Record a sp
 | Any | Neutral | 128,390 | 715/108 | 7.15 |
 | Any | Positive | 68,581 | 559513/81000 | 7.24 |
 
-These are certified **upper** bounds. The retained sets may include impossible records. Seven remains unresolved for selected splits at longer waits. The bound does exclude reproducing the strength of either [original release signal](../../uniform_source/README.md#fixed-comparisons-after-release), above 7.49, or reaching 7.4504, the weaker of the [two monitored recoil bounds](../../../row_14/independent_mass/README.md), even after selection. This compares detector levels. Each proof applies on its own preparation.
+These are certified **upper** bounds. The retained sets may include impossible records. With timing chosen separately for different paths, seven remains unresolved for selected splits at longer waits. With [one common intervening wait](common/README.md) the selected neutral score is at most seven for every count. A positive example at 2,108 counts limits this proof. The bound does exclude reproducing the strength of either [original release signal](../../uniform_source/README.md#fixed-comparisons-after-release), above 7.49, or reaching 7.4504, the weaker of the [two monitored recoil bounds](../../../row_14/independent_mass/README.md), even after selection. This compares detector levels. Each proof applies on its own preparation.
 
 ## Why overlapping moves have a price
 

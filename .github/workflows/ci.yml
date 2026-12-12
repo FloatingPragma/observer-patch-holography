@@ -1,7 +1,7 @@
 name: CI
 
-# The required jobs run in parallel with individual time limits. The mandatory steps live in
-# tools/run_mandatory_suite.py and the replay lanes in tools/ci_lanes.py. Lean builds run in lean.yml.
+# Fast checks on every push and pull request: the registers, the model test suite and the paper build.
+# The long certificate replays run in nightly.yml and the Lean build in lean.yml. See tools/CI.md.
 
 on:
   push:
@@ -21,8 +21,8 @@ env:
   PYTHONUTF8: '1'
 
 jobs:
-  ledgers:
-    name: Ledgers and registers
+  checks:
+    name: Registers and repository checks
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -41,35 +41,37 @@ jobs:
         env:
           LEDGER_BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
         run: python tools/report_grade_changes.py --base "$LEDGER_BASE"
-      - name: Claim registry, premise countermodels, observables register and claim views
+      - name: Registers, axiom consistency, prose style and receipt paths
         run: |
           python tools/check_claim_registry.py
           python -W error code/audit/test_basis_principle_boundaries.py
           python tools/check_observables.py
-          python -m pytest -q tools/test_observable_completion.py tools/test_report_grade_changes.py
           python tools/build_claim_views.py --check
-      - name: QFT/WZ theorem oracle
-        working-directory: code/particles/calibration/q1_q4_wz_theorem_oracle
-        run: |
-          python verify_symbolic_q1_q4_wz.py
-          python -m unittest -v test_theorem_oracle.py
-      - name: Lean trust inventory and CI wiring
-        run: |
+          python tools/check_axiom_consistency.py
+          python tools/check_reader_style.py
+          python tools/check_receipt_portability.py
           python tools/check_lean_native_decide_inventory.py
           python tools/check_lean_ci_budget.py
-          python -m pytest -q tools/test_check_lean_ci_budget.py tools/test_check_lean_native_decide_inventory.py tools/test_mandatory_suite_shards.py tools/test_ci_lanes.py
+      - name: Tests of the register and CI tools
+        run: python -m pytest -q tools/test_observable_completion.py tools/test_report_grade_changes.py tools/test_check_lean_ci_budget.py tools/test_check_lean_native_decide_inventory.py tools/test_mandatory_suite_shards.py tools/test_ci_lanes.py
       - name: Documentation policy on changed files
         if: github.event_name == 'pull_request'
         run: python tools/check_docs_policy.py --changed "${{ github.event.pull_request.base.sha }}"
 
   model:
-    name: Executable model and candidate laws (${{ matrix.suite }})
+    name: Model tests (${{ matrix.part }})
     runs-on: ubuntu-latest
-    timeout-minutes: ${{ matrix.suite == 'tests' && 45 || 30 }}
+    timeout-minutes: 30
     strategy:
       fail-fast: false
       matrix:
-        suite: [tests, replays, bound-matter]
+        include:
+          - part: reciprocal seam
+            paths: model/candidate_laws/reciprocal_seam
+          - part: other laws
+            paths: model/candidate_laws --ignore=model/candidate_laws/reciprocal_seam
+          - part: experiments
+            paths: model --ignore=model/candidate_laws
     env:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -86,534 +88,9 @@ jobs:
       - run: python -m pip install -r model/requirements-tests.txt
       - name: Fetch the archived pre-electric revision
         run: git fetch --no-tags --depth=1 origin "$(sed -n 's/^REVISION = "\([0-9a-f]*\)"$/\1/p' model/candidate_laws/reciprocal_seam_history/source.py)"
-      - name: Reciprocal Seam charged-stock energy and exterior source tests
-        if: matrix.suite == 'replays'
-        run: |
-          rows=model.candidate_laws.reciprocal_seam.openwave
-          python -B -O -W error -m "$rows.row_01.spatial_charge_source"
-          python -B -O -W error -m "$rows.row_01.crossing_charge.probe" --verify
-          python -B -O -W error -m "$rows.row_01.crossing_charge.second_moment" --verify
-          python -B -O -W error -m "$rows.row_01.crossing_charge.stored_counts"
-          python -B -O -W error -m "$rows.row_02.balance_laws" --verify
-          python -B -O -W error -m "$rows.row_02.pair_interaction" --verify
-          python -B -O -W error -m "$rows.row_02.stock_flight" --verify
-          python -B -O -W error -m "$rows.row_03.release_clock" --verify
-          python -B -O -W error -m "$rows.row_26.closed_surfaces" --verify
-      - name: Fixed carrier, candidate laws and their evaluation
-        if: matrix.suite == 'replays'
-        run: |
-          python -B -O -m model carrier
-          python -B -O -W error -m model.candidate_laws.frame_transport.flux_audit
-          python -B -m model --full
-          python -B -m model run --law interval_echo --full
-          python -B -O -m model run --law contrast_memory_spherical_v1
-          python -B -W error -m model run --law interval_echo_partition_repair --full
-          python -B -W error -m model run --law interval_echo_published_records --check
-          python -B -O -m model run --law scalar_channel
-          python -B -O -m model run --law scalar_channel --extended
-          python -B -O -W error -m model.candidate_laws.frame_transport.gateway_channel
-          python -B -O -m model evaluate --check
-      - name: Experiments
-        if: matrix.suite == 'replays'
-        run: |
-          python -B -O -W error -m model.candidate_laws.frame_transport.probe_replay
-          python -B -O -W error -m model.experiments.interval_echo_encounter.gateway
-          python -B -O -W error -m model.experiments.interval_echo_encounter.gateway_complement
-          python -B -O -W error -m model.experiments.interval_echo_encounter.gateway_message
-          python -B -O -W error -m model.experiments.cage
-          python -B -O -W error -m model.experiments.contact.material_radar
-          python -B -O -W error -m model.experiments.contact.radar_checks
-          python -B -O -W error -m model.experiments.contact.message_replay
-          python -B -O -W error -m model.experiments.interval_echo_encounter.dwell
-          python -B -O -W error -m model.experiments.interval_echo_encounter.dwell_scaling
-          python -B -O -W error -m model.experiments.interval_echo_encounter.dwell_checks
-          python -B -O -W error -m model.experiments.seam_program
-          python -B -O -W error -m model.experiments.seam_program.preparation
-          python -B -O -W error -m model.experiments.seam_program.receiver
-          python -B -O -W error -m model.experiments.seam_program.clocked_run
-          python -B -O -W error -m model.experiments.seam_program.free_marker
-          python -B -O -m model.experiments.contrast_clock
-          python -B -O -W error -m model.experiments.interval_echo_space.shells
-          python -B -O -W error -m model.experiments.interval_echo_space.shell_spectroscopy
-          python -B -O -W error -m model.experiments.interval_echo_space.shell_beats
-          python -B -O -W error -m model.candidate_laws.frame_transport.gateway_interference
-      - name: Reproduce bound-pair capture, work and recoil readings
-        if: matrix.suite == 'bound-matter'
-        run: |
-          pkg=model.candidate_laws.reciprocal_seam.openwave.row_02.pair_inertia
-          for experiment in capture spectrum release primary; do
-            python -B -O -W error -m "$pkg.$experiment" --verify
-          done
-      - name: Reproduce the signed charge and bound transition on the Level 202 ring
-        if: matrix.suite == 'bound-matter'
-        run: python -B -W error -m model.candidate_laws.reciprocal_seam.openwave.row_12.flux_period.measure
-      - name: Reproduce the tagged impulse and neutral singlet profile on Level 202
-        if: matrix.suite == 'bound-matter'
-        run: |
-          python -B -W error -m model.candidate_laws.reciprocal_seam.openwave.row_02.field_impulse.measure
-          python -B -W error -m model.candidate_laws.reciprocal_seam.openwave.row_14.neutral_singlet_profile.measure --verify
-      - name: Reproduce aperture, spectroscopy, radiation and origin measurements
-        if: matrix.suite == 'bound-matter'
-        run: |
-          python -B -W error -m model.candidate_laws.reciprocal_seam.openwave.row_12.resolved_charge_apertures.measure
-          python -B -W error -m model.candidate_laws.reciprocal_seam.openwave.row_14.companion_spectroscopy.measure --verify
-          python -B -W error -m model.candidate_laws.reciprocal_seam.openwave.row_29.occupation_counters.measure
-          python -B -W error -m model.candidate_laws.reciprocal_seam.openwave.experiments.native_record_provenance.measure
-      - name: Release the filtered neutral singlet and check its translation work
-        if: matrix.suite == 'bound-matter'
-        run: |
-          pkg=model.candidate_laws.reciprocal_seam.openwave.row_26.neutral_composite_release
-          python -B -W error -m "$pkg.translation" --verify
-          python -B -W error -m "$pkg.early_release" --verify
-          python -B -W error -m "$pkg.composite" --verify
-      - name: Fetch the two Collider modules used by the charged-area survey
-        if: matrix.suite == 'bound-matter'
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          repository: muellerberndt/large-defect-collider
-          ref: 1a06d089ea593c5766fc8b0a6a825542faca4f7b
-          path: .ci/charged-area
-          persist-credentials: false
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            /science/sphere_light/chart.py
-            /science/sphere_light/light.py
-      - name: Reproduce the charged-area survey from the deposited Level 1 journal
-        if: matrix.suite == 'bound-matter'
-        run: |
-          archive="$RUNNER_TEMP/charged-area-release"
-          mkdir -p "$archive/level1"
-          curl --fail --silent --show-error --location --retry 3 --max-time 30 \
-            https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/level1/manifest.json \
-            --output "$archive/level1/manifest.json"
-          python -B -W error -m model.candidate_laws.reciprocal_seam.openwave.row_26.charged_area_survey.measure \
-            --ldc .ci/charged-area --archive "$archive"
-      - name: Fetch the Collider for charge weighing and release
-        if: matrix.suite == 'bound-matter'
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          repository: muellerberndt/large-defect-collider
-          ref: 9d8143583b5748c2acca5dfbf967dfc91ce5c706
-          path: .ci/dressed-charge
-          persist-credentials: false
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            /science/sphere_light/chart.py
-            /science/sphere_light/light.py
-            /science/sphere_vacuum/vacuum.py
-            /docs/LSS/data/player-electric/manifest.json
-            /docs/LSS/data/player-electric/row9.json
-            /docs/LSS/data/player-electric/face.json
-            /docs/LSS/electric-field.js
-            /docs/LSS/engine/lss.wasm
-      - name: Check charged release, field memory and the momentum control
-        if: matrix.suite == 'bound-matter'
-        run: |
-          pkg=model.candidate_laws.reciprocal_seam.openwave.row_02.dressed_charge
-          python -B -W error -m "$pkg.echo" --verify
-          python -B -W error -m "$pkg.identity"
-          python -B -W error -m "$pkg.path_clock" --verify
-          python -B -W error -m "$pkg.conjugate" --verify
-          python -B -W error -m "$pkg.reservoir" --verify
-          python -B -W error -m "$pkg.pair"
-          python -B -W error -m "$pkg.counter"
-          python -B -W error -m "$pkg.band"
-          python -B -W error -m "$pkg.cloud"
-          python -B -W error -m "$pkg.screening"
-          python -B -W error -m "$pkg.arrival"
-          python -B -W error -m "$pkg.six_charge"
-          python -B -W error -m "$pkg.six_charge_field"
-          python -B -W error -m "$pkg.circuit"
-          archive="$RUNNER_TEMP/charged-area-release"
-          mkdir -p "$archive/level4"
-          curl --fail --silent --show-error --location --retry 3 --max-time 30 \
-            https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/level4/manifest.json \
-            --output "$archive/level4/manifest.json"
-          python -B -W error -m "$pkg.fork" --archive "$archive" --collider .ci/dressed-charge
-          python -B -W error -m "$pkg.pair_scale" --collider .ci/dressed-charge
-          python -B -W error -m "$pkg.fork_probe"
-          python -B -W error -m "$pkg.mobile"
-          python -B -W error -m "$pkg.balanced_arm"
-          python -B -W error -m "$pkg.medium"
-          python -B -W error -m "$pkg.medium_bounds"
-          python -B -W error -m "$pkg.medium_open"
-          python -B -W error -m "$pkg.medium_source"
-          python -B -W error -m "$pkg.terminals"
-          python -B -W error -m "$pkg.orbital"
-          python -B -W error -m "$pkg.signed_fork"
-          python -B -W error -m "$pkg.charge_travel"
-          python -B -W error -m "$pkg.alternating_source"
-          python -B -W error -m "$pkg.band_edge"
-          python -B -W error -m "$pkg.band_current"
-          python -B -W error -m "$pkg.band_filling"
-          python -B -W error -m "$pkg.native_arm"
-          python -B -W error -m "$pkg.neutral_clock"
-          python -B -W error -m "$pkg.empty_arm"
-          python -B -W error -m "$pkg.interacting_arm"
-          python -B -W error -m "$pkg.force"
-          python -B -W error -m "$pkg.line_identity"
-          python -B -W error -m "$pkg.optical_return"
-          python -B -W error -m "$pkg.lit_guide"
-          python -B -W error -m "$pkg.load_balance"
-          python -B -W error -m "$pkg.moving_clock"
-          python -B -W error -m "$pkg.recoil_clock"
-          python -B -W error -m "$pkg.frame_turns"
-          python -B -W error -m "$pkg.frame_dimers"
-          python -B -W error -m "$pkg.frame_arms"
-          python -B -W error -m "$pkg.frame_neutral"
-          python -B -W error -m "$pkg.frame_exchange"
-          python -B -W error -m "$pkg.frame_inertia"
-          python -B -W error -m "$pkg.frame_escape"
-          python -B -W error -m "$pkg.frame_sharp"
-          python -B -W error -m "$pkg.frame_scale"
-          python -B -W error -m "$pkg.frame_split"
-          python -B -W error -m "$pkg.frame_reference"
-          python -B -W error -m "$pkg.frame_camera" .ci/dressed-charge/docs/LSS/data/player-electric
-          python -B -W error -m "$pkg.clock_barrier"
-          python -B -W error -m "$pkg.charged_edge"
-          python -B -W error -m "$pkg.edge_clock"
-          python -B -W error -m "$pkg.edge_split"
-          python -B -W error -m "$pkg.edge_camera" .ci/dressed-charge/docs/LSS/data/player-electric
-          python -B -W error -m "$pkg.edge_pair" .ci/dressed-charge/docs/LSS/data/player-electric
-          python -B -W error -m "$pkg.edge_gain"
-          python -B -W error -m "$pkg.edge_layers"
-          python -B -W error -m "$pkg.face_recoil" .ci/dressed-charge/docs/LSS/data/player-electric
-          python -B -W error -m "$pkg.scatter"
-          python -B -W error -m "$pkg.scatter_window"
-          python -B -W error -m "$pkg.pulse_recoil"
-          python -B -W error -m "$pkg.pulse_impulse"
-          python -B -W error -m "$pkg.response_balance"
-          python -B -W error -m "$pkg.label_clock"
-          python -B -W error -m "$pkg.label_recoil"
-          python -B -W error -m "$pkg.pair_translation"
-          python -B -W error -m "$pkg.speed_shell"
-          python -B -W error -m "$pkg.registered_inertia"
-          python -B -W error -m "$pkg.tag_recovery"
-          python -B -W error -m "$pkg.loop_scale"
-          python -B -W error -m "$pkg.guarded_scale"
-          python -B -W error -m "$pkg.neutral_exchange"
-          python -B -W error -m "$pkg.weigh" --verify \
-            --archive "$RUNNER_TEMP/charged-area-release" --collider .ci/dressed-charge
-      - name: Weigh the charged contact and verify the compensated pair threshold
-        if: matrix.suite == 'bound-matter'
-        run: |
-          pkg=model.candidate_laws.reciprocal_seam.openwave.row_02.electron_weighing
-          dir=model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing
-          python -B -W error -m model.candidate_laws.reciprocal_seam.openwave.row_02.electron_weighing.force_and_parity.acquire --collider .ci/dressed-charge --archive "$RUNNER_TEMP/charged-area-release"
-          python -B -W error -m "$pkg.receiver_scale.measure" --verify
-          node "$dir/conjugate_reference/acquire.mjs" .ci/dressed-charge --verify
-          python -B -W error -m "$pkg.conjugate_reference.measure" --verify
-          python -B -W error -m "$pkg.conjugate_reference.finite_meter" --verify
-      - name: Time the charged returns and reproduce both remote field tests
-        if: matrix.suite == 'bound-matter'
-        run: |
-          reader=model.candidate_laws.reciprocal_seam.openwave.row_27.charged_wave_ranging
-          for experiment in acquire live_current identifiability bearing; do
-            python -B -W error -m "$reader.$experiment" \
-              --ldc .ci/charged-area --archive "$RUNNER_TEMP/charged-area-release"
-          done
-          python -B -W error -m "$reader.clock_reader"
-      - name: Reproduce three-tag binding, breakup, transport and source readouts
-        if: matrix.suite == 'bound-matter'
-        run: |
-          row=model.candidate_laws.reciprocal_seam.openwave.row_13
-          for reader in archived_sources tagged_composites transfer_barrier pairing_readout dressed_release; do
-            python -B -O -W error -m "$row.$reader" --verify
-          done
+      # Namespace packages give every test module its full dotted name, so equal file names never collide.
       - name: Tests of the model
-        if: matrix.suite == 'tests'
-        run: python -B -m pytest -q -W error model
-      - name: Regenerate private-record joint outcomes and continuous-time bounds
-        if: matrix.suite == 'replays'
-        run: python -B -O -W error -m model run --law private_record_walk --check
-      - name: Formed-pair return and torus detector acquisitions
-        if: matrix.suite == 'replays'
-        run: |
-          python -B -O -W error -m model.experiments.interval_echo_encounter.return_lines
-          python -B -O -W error -m model.benchmarks.eight_slot_torus.formed_clocks.fringe
-          python -B -O -W error -m model.benchmarks.eight_slot_torus.formed_clocks.fringe_resonance
-          python -B -O -W error -m model.benchmarks.eight_slot_torus.formed_clocks.fringe_flight
-          python -B -O -W error -m model.benchmarks.eight_slot_torus.formed_clocks.fringe_reference
-      - name: Theory certificates on the model pins
-        if: matrix.suite == 'replays'
-        run: python tools/ci_lanes.py run --tier push --profile model --buckets 1 --bucket 0
-
-  reciprocal-measurements:
-    name: Reciprocal Seam work, phase, transport and source measurements
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    env:
-      OPENBLAS_NUM_THREADS: '1'
-      OMP_NUM_THREADS: '1'
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
-        with:
-          python-version: '3.12'
-          cache: pip
-          cache-dependency-path: model/requirements.txt
-      - run: python -m pip install -r model/requirements.txt
-      - name: Fetch the archived pre-electric revision
-        run: git fetch --no-tags --depth=1 origin "$(sed -n 's/^REVISION = "\([0-9a-f]*\)"$/\1/p' model/candidate_laws/reciprocal_seam_history/source.py)"
-      - name: Fetch the Collider electric reader for the charge balance
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          repository: muellerberndt/large-defect-collider
-          ref: dd5ee41355634869899bac67bb2fef242e67c3cf
-          path: .ci/charge-balance
-          persist-credentials: false
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            /package.json
-            /docs/LSS/causal-set.js
-            /docs/LSS/electric-field.js
-            /docs/LSS/engine/lss.wasm
-            /docs/LSS/native-preparation.js
-            /docs/LSS/native-settlement.js
-            /docs/LSS/sphere-field.js
-            /docs/LSS/sphere-frame.js
-            /docs/LSS/sphere-geometry.js
-            /docs/LSS/whole-sphere.js
-      - name: Replay the charged birth, work, separation and optical controls
-        run: |
-          pan=model/candidate_laws/reciprocal_seam/openwave/row_02/archived_charge_balance
-          node "$pan/two-arm-balance.mjs" .ci/charge-balance "$pan/../../row_30/collective-wiring.json" --verify "$pan/two-arm-balance.json"
-          node "$pan/pair/pair_words.mjs" . .ci/charge-balance > "$RUNNER_TEMP/charge-pair.json"
-          diff -u "$pan/pair/words.json" "$RUNNER_TEMP/charge-pair.json"
-          node "$pan/level4_drive/drive.mjs" --collider .ci/charge-balance --verify
-          python -B -W error -m model.candidate_laws.reciprocal_seam.openwave.row_02.archived_charge_balance.optics.optical_scatter .ci/charge-balance --verify
-      - name: Fetch the signed material and repair ports for the gravity probe
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          repository: muellerberndt/large-defect-collider
-          ref: 1fe8ebffd533269d62452c7ec92f0a6fc13eb150
-          path: .ci/row26-material
-          persist-credentials: false
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            /docs/LSS/electric-field.js
-            /docs/LSS/engine/lss.wasm
-            /docs/LSS/data/player-electric/face.json
-      - name: Check the signed native columns for the material release
-        run: python -B -O -W error -m model.candidate_laws.reciprocal_seam.openwave.row_26.material_equivalence.kernel --collider .ci/row26-material
-      - name: Reproduce released colour, energy meters and electric pilot on the ten-owner ring
-        run: |
-          pkg=model.candidate_laws.reciprocal_seam.openwave.row_26.colour_exchange_source
-          python -B -W error -m "$pkg.native" --collider .ci/row26-material --verify
-          for meter in probe calorimeter energy_record binned walk_meter; do
-            python -B -W error -m "$pkg.$meter" --verify
-          done
-      - name: Reproduce the two-station optical and material-clock comparisons
-        run: |
-          pkg=model.candidate_laws.reciprocal_seam.openwave.row_27.quantum_transfer
-          python -B -W error -m "$pkg.native" --collider .ci/row26-material
-          for experiment in transfer spectroscopy scattering; do
-            python -B -W error -m "$pkg.$experiment" --verify
-          done
-      - name: Wind and unwind the neutral probe's sources in the Collider
-        run: python -B -W error -m model.candidate_laws.reciprocal_seam.openwave.row_26.neutral_composite_release.source --collider .ci/row26-material
-      - name: Weigh the charged lower against its parked and neutral references
-        run: |
-          pkg=model.candidate_laws.reciprocal_seam.openwave.row_02.electron_weighing
-          dir=model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing
-          for script in native coil identity_scale/reader free_scale/words; do
-            node "$dir/$script.mjs" --collider .ci/row26-material --verify
-          done
-          for reader in parking inertia threshold observer_scale free_scale.flight free_scale.tilt; do
-            python -B -W error -m "$pkg.$reader" --verify
-          done
-          python -B -W error -m "$pkg.companion" --collider .ci/row26-material --verify
-          python -B -W error -m "$pkg.boost_balance.measure" --collider .ci/row26-material --verify
-      - name: Fetch the Collider for the same-source electron scale comparisons
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          repository: muellerberndt/large-defect-collider
-          ref: 137ed066329209f82bab318f26ec8f11eb942359
-          path: .ci/observer-scale
-          persist-credentials: false
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            /package.json
-            /docs/LSS/electric-field.js
-            /docs/LSS/engine/lss.wasm
-      - name: Replay the charge, clock, field and work comparisons
-        run: |
-          dir=model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing
-          pkg=model.candidate_laws.reciprocal_seam.openwave.row_02.electron_weighing
-          node "$dir/dispersion_scale/flight.mjs" --collider .ci/observer-scale --verify
-          node "$dir/field_threshold/measure.mjs" .ci/observer-scale --verify
-          node "$dir/sector_scale/collider.mjs" .ci/observer-scale
-          python -B -W error -m "$pkg.energy_flow.measure" --verify
-          python -B -W error -m "$pkg.energy_flow.sharp_lines" --verify
-          python -B -W error -m "$pkg.energy_flow.translation"
-          python -B -W error -m "$pkg.sector_scale.measure" --verify
-      - name: Reproduce passive source weighing and the exterior probe comparison
-        run: |
-          pkg=model.candidate_laws.reciprocal_seam.openwave.row_26.passive_weighing
-          dir=model/candidate_laws/reciprocal_seam/openwave/row_26/passive_weighing
-          camera=.ci/row26-material/docs/LSS/data/player-electric/face.json
-          node "$dir/collider.mjs" .ci/row26-material
-          python -B -W error -m "$pkg.passive" --camera "$camera" --verify
-          python -B -W error -m "$pkg.counts" --verify
-          python -B -W error -m "$pkg.clock" --verify
-          python -B -W error -m "$pkg.external_probe" --camera "$camera" --verify
-          python -B -W error -m unittest discover -s "$dir"
-      - name: Reproduce exterior number, phase and clock measurements
-        run: |
-          pkg=model.candidate_laws.reciprocal_seam.openwave.row_26.compact_probe
-          for meter in source scattering scattering_full enclosure; do
-            python -B -O -W error -m "$pkg.$meter" --verify
-          done
-          python -B -O -W error -m "$pkg.clocks" --verify
-          python -B -O -W error -m "$pkg.paired_clocks" --verify
-      - name: Measure spatial charge and resolve the sharp half-flux control
-        run: |
-          row=model.candidate_laws.reciprocal_seam.openwave.row_01
-          python -B -W error -m "$row.lepton_cut"
-          for study in spatial_degree enclosing_stations release_charge_operations; do
-            python -B -O -W error -m "$row.$study" --verify
-          done
-      - name: Reproduce transverse waves and independent neutral range on the Level 202 screen
-        run: |
-          pkg=model.candidate_laws.reciprocal_seam.openwave.row_29
-          for experiment in spatial_carrier polarization_channels paired_wavefront wave_clock screen_field; do
-            python -B -O -W error -m "$pkg.$experiment" --verify
-          done
-      - name: Replay complete comparisons and adversarial controls
-        run: |
-          rows=model.candidate_laws.reciprocal_seam.openwave
-          for experiment in row_02.reservoir_balance row_02.reservoir_phase row_26.source_readout row_30.orientation_transport; do
-            python -B -O -W error -m "$rows.$experiment" --verify
-          done
-          python -B -O -W error -m unittest "$rows.row_02.test_reservoir_balance" "$rows.row_02.reservoir_phase_audit" "$rows.row_26.test_source_readout" "$rows.row_30.test_orientation_transport"
-      - name: Reproduce released weak-pair stability and charged-route comparisons
-        run: |
-          rows=model.candidate_laws.reciprocal_seam.openwave
-          for experiment in released_phase phase_domain local_visibility catalogue_phase phase_echo \
-            persistence_source persistence_proof persistence_apparatus recovery_aperture recovery_meter; do
-            python -B -O -W error -m "$rows.row_04.$experiment" --verify
-          done
-          python -B -O -W error -m "$rows.row_02.energy_exchange.multiface_echo" --verify
-      - name: Reproduce two-core exchange, dressing and rotation comparisons
-        run: |
-          pkg=model.candidate_laws.reciprocal_seam.openwave.row_07
-          for study in exchange_routes exchange_class dressing_spectrum rotation; do
-            python -B -O -W error -m "$pkg.$study" --verify
-          done
-      - name: Reproduce electrostatic voltages, route memory and held distance shells
-        run: |
-          row=model.candidate_laws.reciprocal_seam.openwave.row_20
-          for experiment in camera_electrostatics route_memory terminal_voltage camera_shells; do
-            python -B -O -W error -m "$row.$experiment" --verify
-          done
-      - name: Verify colour separation work, integer winding sectors and catalogue controls
-        run: |
-          rows=model.candidate_laws.reciprocal_seam.openwave
-          for experiment in source_chart relaxed_potential colour_channel field_control native_work winding_sectors booking_infima; do
-            python -B -O -W error -m "$rows.row_22.$experiment" --verify
-          done
-      - name: Reproduce released wave arrivals, receiver reconstruction and distance controls
-        run: |
-          pkg=model.candidate_laws.reciprocal_seam.openwave.row_29
-          for experiment in camera_pulse wave_observability wave_ranging pulse_identification; do
-            python -B -O -W error -m "$pkg.$experiment" --verify
-          done
-      - name: Replay independent source probes and the finite work reference
-        run: |
-          rows=model.candidate_laws.reciprocal_seam.openwave
-          probe="$rows.row_26.free_probe"
-          work="$rows.row_02.finite_work_reference"
-          python -B -O -W error -m "$work.measure" --verify
-          python -B -O -W error -m "$probe.measure"
-          python -B -O -W error -m "$probe.phase_probe" --verify
-          python -B -O -W error -m unittest "$work.test_finite_work_reference" "$probe.test_phase_probe" "$probe.test_free_body_measurement"
-      - name: Recompute collider work, dispersion and optical range results
-        run: |
-          rows=model.candidate_laws.reciprocal_seam.openwave
-          python -B -O -W error -m "$rows.row_02.collider_energy.measure" --verify
-          python -B -O -W error -m "$rows.row_02.collider_dispersion.study" --verify
-          python -B -O -W error -m "$rows.row_26.collider_ranging.measure" --verify
-      - name: Fetch the pinned Collider camera, electric reader and native kernel
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          repository: muellerberndt/large-defect-collider
-          ref: 1fe8ebffd533269d62452c7ec92f0a6fc13eb150
-          path: .ci/row27-collider
-          persist-credentials: false
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            /docs/LSS/electric-field.js
-            /docs/LSS/engine/lss.wasm
-            /docs/LSS/data/player-electric/face.json
-      - name: Weigh the coherent tagged source with local and routed receivers (OW26)
-        run: |
-          pkg=model.candidate_laws.reciprocal_seam.openwave.row_26.tagged_mass_response
-          python -B -W error -m "$pkg.source_patch" .ci/row27-collider/docs/LSS/data/player-electric/face.json
-          for reader in coherent parity_balance ramsey remote_fringe finite_balance field_control; do
-            python -B -W error -m "$pkg.$reader" --verify
-          done
-          python -B -W error -m unittest discover -s model/candidate_laws/reciprocal_seam/openwave/row_26/tagged_mass_response
-          node model/candidate_laws/reciprocal_seam/openwave/row_26/tagged_mass_response/field_control.mjs .ci/row27-collider
-      - name: Reacquire the five-station transfer across all birth-current classes
-        run: python -B -O -W error -m model.candidate_laws.reciprocal_seam.openwave.row_27.optical_transfer.native --verify --collider .ci/row27-collider
-
-  einstein:
-    name: Einstein certificates (${{ matrix.suite }})
-    runs-on: ubuntu-latest
-    timeout-minutes: 25
-    strategy:
-      fail-fast: false
-      matrix:
-        suite: [regional_modular, regional_stations, full_algebra, optical, regional_response, remaining]
-    env:
-      PYTHONDONTWRITEBYTECODE: '1'
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
-        with:
-          python-version: '3.12'
-          cache: pip
-          cache-dependency-path: model/requirements.txt
-      - run: python -m pip install -r model/requirements.txt
-      - name: Matched finite Einstein tests
-        run: python tools/ci_lanes.py run --lane einstein_${{ matrix.suite }}
-
-  certificates:
-    name: Certificates (shard ${{ matrix.shard }})
-    runs-on: ubuntu-latest
-    timeout-minutes: 25
-    strategy:
-      fail-fast: false
-      matrix:
-        shard: [0, 1, 2, 3, 4, 5]
-    env:
-      SHARDS: '6'
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          # Some audits resolve pinned commits; blobs are fetched lazily.
-          fetch-depth: 0
-          filter: blob:none
-      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
-        with:
-          python-version: '3.12'
-          cache: pip
-          cache-dependency-path: requirements.txt
-      - run: python -m pip install -r requirements.txt
-      - name: Mandatory steps
-        run: python tools/run_mandatory_suite.py --shard-index ${{ matrix.shard }} --shard-count $SHARDS
-      - name: Replay lanes
-        run: python tools/ci_lanes.py run --tier push --profile root --buckets $SHARDS --bucket ${{ matrix.shard }}
-      - name: Additional scientific evidence
-        if: matrix.shard == 0
-        run: |
-          python -m pytest -q code/P_derivation/test_selection_accounting.py code/P_derivation/test_printed_pair_identity.py evidence/source_net_causal_poset/manifold_refinement/test_verify.py code/thermodynamics/test_collar_stationary_regressions.py code/thermodynamics/test_exact_count_chain_controls.py tools/test_check_docs_policy.py code/a5_closure/tests/test_galois_port_frame_certificate.py code/a5_closure/tests/test_port_gram_support_attachment.py
-      - name: Sampled-manifold evidence
-        if: matrix.shard == 0
-        # The package vendors its own oph_exact and needs its root on the path.
-        env:
-          PYTHONPATH: ${{ github.workspace }}/evidence/source_net_causal_poset/manifold_sampled
-        run: python -m pytest -q evidence/source_net_causal_poset/manifold_sampled/tests/test_exact_source_net_manifold_sampled.py evidence/source_net_causal_poset/manifold_sampled/tests/test_retained_receipt_mutations.py
+        run: python -B -m pytest -q -W error -o consider_namespace_packages=true ${{ matrix.paths }}
 
   papers:
     name: Paper preview build
@@ -677,22 +154,3 @@ jobs:
             echo "::error::The committed book PDF does not match its manuscript. Run 'python3 tools/build_book_pdf.py' and commit the PDF."
             exit 1
           fi
-
-  ci-ok:
-    name: CI result
-    if: always()
-    needs: [ledgers, model, reciprocal-measurements, einstein, certificates, papers]
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    steps:
-      - name: Require every job to succeed
-        env:
-          RESULTS: ${{ join(needs.*.result, ' ') }}
-        run: |
-          echo "job results: $RESULTS"
-          for result in $RESULTS; do
-            if [ "$result" != "success" ]; then
-              echo "::error::a required CI job ended with: $result"
-              exit 1
-            fi
-          done

@@ -1,9 +1,12 @@
 """Reproduction and controls on the complete balanced comparison."""
 
 import json
+import sys
 import unittest
+from pathlib import Path
 
-import check
+sys.path.insert(0, str(Path(__file__).resolve().parent))  # sibling modules are imported by bare name
+import check  # noqa: E402
 
 
 class Balanced(unittest.TestCase):

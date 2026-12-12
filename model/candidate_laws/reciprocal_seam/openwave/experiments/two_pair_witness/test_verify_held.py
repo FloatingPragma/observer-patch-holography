@@ -2,11 +2,14 @@
 from copy import deepcopy
 import itertools
 import json
+import sys
+from pathlib import Path
 
 import pytest
 
-from verify import HERE, SIGNS, control_draw, count_score, digest, join_trials
-from verify_held import HELD_CASES, check_difference, score_held_trials
+sys.path.insert(0, str(Path(__file__).resolve().parent))  # sibling modules are imported by bare name
+from verify import HERE, SIGNS, control_draw, count_score, digest, join_trials  # noqa: E402
+from verify_held import HELD_CASES, check_difference, score_held_trials  # noqa: E402
 
 PROTOCOL = json.loads((HERE / "protocol.json").read_bytes())
 RECEIPT = json.loads((HERE / "receipt.json").read_bytes())

@@ -1,10 +1,12 @@
 # Weighing one excitation from local motion, shared records and two echoes
 
-**On the neutral five-owner rim three readings give the same change in material energy.** The observers can kick the vacancy and the lower separately, compare exchange records with their neighbours, or send one turn of a light pulse and then two. A change of **0.00835461** exchange units can be invisible to *every* weak linear light comparison of the type below. The second pulse strength resolves it.
+**On the neutral five-owner rim three readings give the same change in material energy.** The observers can kick the vacancy and the lower separately, compare exchange records with their neighbours, or send one turn of a light pulse and then two. A change of **0.00835461** exchange units is invisible in the weak magnetic mean for a single exchange. A second pulse strength or a [second exchange on the same contact](../../../../row_27/phase_source/stationary/revisit/NOTE.md) resolves it.
 
 [Design](DESIGN.md) · [Simulated observations](readings.json) · [Replay](measure.py) · [Independent checks](test_records.py) · [Finite implications in Lean](Records.lean) · [Field calculation](LIGHT.md)
 
 Two further tests separate the gravity premises. [Retaining every outside charge](partition/NOTE.md) gives the same entropy balance. In a symmetric additive area model only two independent differences in area cost need calibration. [Two equal changes of material energy](virial/NOTE.md) give different local motion. Only the collective contrast stays fixed at every contact in the reduced release. Neither test identifies a proper area by counting records.
+
+**[Which Einstein premises are established?](calibration/NOTE.md)** Two preparations separate the response to exposure from the response to field overlap. They determine two independent tests of a proposed stress and boundary calibration on that span. The measured record balance still requires a proper boundary interpretation.
 
 ## The observers' five answers
 
@@ -61,6 +63,10 @@ The last two controls commute with $B$. They have identical charge populations a
 
 ## Exactly what this supplies for gravity
 
+* **Source.** In the [stationary comparison](virial/total/NOTE.md) the extra work survives while its first derivative with respect to the Gaussian overlap vanishes on every contact. The equal-work control changes that derivative. [Passive receivers](passive/NOTE.md) recover the work from colour returns without sending in a pulse. Their raw return entropies also change at fixed work. The entropy of all unconditioned transverse radiation has zero first derivative in both comparisons.
+* **Boundary.** At fixed word frequencies even [one neighbour's colour report](partition/bit/NOTE.md) suffices for first-order entropy balance. A [compatible electric reading](electric/NOTE.md) can add information while preserving that slope. Agreement on the slope leaves the physical boundary cost undetermined.
+* **Propagation.** After two exchanges the work affects the weak optical phase. [Comparing the two receivers](../../../../row_27/phase_source/stationary/revisit/transfer/NOTE.md) removes the unknown emission from the active contact. The calibrated transmission still accounts for all six simulated pairs. A changed source signal alone cannot establish a gravitational delay.
+
 This is a local modular response to the energy governing the material motion and an equal conditional information loss in the same record. The [regional theorem](../../../../experiments/static_exterior/README.md) needs the ball-weighted action stress, its clock and length calibration and a calibrated boundary term at fixed proper volume. An entropy derivative per internal exchange unit alone gives none of those calibrations. The kicks resolve internal motion. They do not translate the entire excitation relative to a surveyed station. Its invariant rest mass and the gravitational coupling remain open. The two echoes are a source meter. A common weak metric interpreted solely from the specified linear field response would miss the last row of the table.
 
 ## How to conclude gravity without detecting the area change
@@ -90,7 +96,7 @@ cd "$d"
 "$leanexe" -DwarningAsError=true Transfer.lean
 ~~~
 
-[Three transition thermometers](balance/README.md) · [How much of a field record can neighbours recover?](aperture/README.md) · [Two exterior frequencies](../../../../row_27/phase_source/stationary/clock/README.md) · [Mass standards](../../mass_gravity/README.md)
+[Three transition thermometers](balance/README.md) · [How much of a field record can neighbours recover?](aperture/README.md) · [Two exterior frequencies](../../../../row_27/phase_source/stationary/clock/README.md) · [Mass standards](../../../mass_gravity/README.md)
 
 From RER with the sibling large-defect-collider checkout run
 

@@ -6,6 +6,7 @@ import json
 from math import isclose, log
 
 import numpy as np
+import pytest
 
 from model.candidate_laws.reciprocal_seam.openwave.row_26.operational_coarea.consensus_code.instrument import (
     HERE,
@@ -46,6 +47,7 @@ def test_posterior_and_unconditional_area():
             assert Q(obs["regional_energy"]) - Q(2629, 168) == Q(965, 84) * x
 
 
+@pytest.mark.collider
 def test_independent_launch_inversion():
     """Use sparse seam intersections, with no face-area metadata in the estimator."""
     build, _, _ = collider()
@@ -92,6 +94,7 @@ def test_hidden_colour_and_herald():
     )
 
 
+@pytest.mark.collider
 def test_same_charge_control():
     """At a fixed mask relocate 17 units of material energy with no flux changes."""
     build, _, _ = collider()
