@@ -1,8 +1,12 @@
 # Row 27 · Local metric effects
 
-**Partial on Reciprocal Seam · Expected 🚧.** Two local detector counts predict a change in arrival and direction at a separate Level 202 receiver. Reversing the detector reverses both readings. A common gravitational clock or delay and bending remain open. Separate material timing and scattering from a gravitational delay or clock shift and light bending on one measured geometry.
+**Partial on Reciprocal Seam · Expected 🚧.** A balanced opening changes a pilot’s first return at a Level 202 receiver. The first arrival stays fixed. A common gravitational delay or clock shift and bending remain open. Separate material timing and scattering from a gravitational delay or clock shift and light bending on one measured geometry.
 
 The [tagged Level 202 pilot](../row_27/catalogue_link/NOTE.md) changes its first contact at the detector and its centroid shifts by 0.001079 calibrated intervals. On separate patches [a zero-charge neighbour](../row_26/catalogue_source/broadcast/NOTE.md) lets a confined oscillation change the outside squared reading. The different preparations cannot be combined into one gravity result.
+
+[The opening](../row_26/catalogue_source/opening/NOTE.md) changes a [separate clock and pilot](../row_27/catalogue_link/opening/NOTE.md) while the mean conserved field quadratic stays fixed. In a [four-stock comparison](../row_27/catalogue_link/material/launch/NOTE.md) one placement gives an advance and the other a lag. Reversing the pilot isolates the response. The two sites have equal contact counts from the source.
+
+A [seven-face programme](../row_27/phase_source/stationary/radiation/optical_mass/gateway/active/flower/light/NOTE.md) gives inward impulse, slower clock, later arrival and inward turn together. At matched work, leading clock loss and leading impulse the [optical ratios](../row_27/phase_source/stationary/radiation/optical_mass/gateway/active/flower/light/calibration/NOTE.md) are 130.276 and 65.101. The [cost of recurring emission](../row_27/phase_source/stationary/radiation/optical_mass/gateway/active/flower/budget/NOTE.md) grows with the duration.
 
 ### A colour clock and a beam
 

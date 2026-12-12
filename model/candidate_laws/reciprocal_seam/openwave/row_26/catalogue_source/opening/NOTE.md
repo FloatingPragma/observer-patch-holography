@@ -1,6 +1,6 @@
 # One ordinary opening pays for its pulse
 
-**A single primary repair converts stationary field work into oscillation with exactly zero change of the mean field energy.** The two partners can check this with a local return measurement. One count later a disjoint pair reads a nonzero mean electric change. The emitter uses no programmed pulse, reversal or feedback in the flight experiment. On two other preparations the same output accompanies a net loss or gain of field energy.
+**A single primary repair converts stationary field work into oscillation with exactly zero mean change of the conserved field quadratic.** The two partners can check this with a local return measurement. One count later a disjoint pair reads a nonzero mean electric change. The emitter uses no programmed pulse, reversal or feedback in the flight experiment. On two other preparations the same output accompanies a net loss or gain of field energy.
 
 [Preparation and exact calculation](price.py) · [Bounded sample](sample.json) · [Bills](readings.json) · [Return phases](PHASE.md) · [Checks](test_price.py) · [Lean balance](Opening.lean) · [Pilot and bearing](../../../row_27/catalogue_link/opening/NOTE.md) · [Different controlled release](../broadcast/cooling/NOTE.md)
 
