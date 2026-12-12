@@ -1,0 +1,680 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "level1_manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "hashes": {
+    "runs/manifest.json": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+    "runs/level1-seed2026120113.npz": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+    "openwave/row_01/centered_work/DESIGN.md": "5f541f0aac3c66dc07243cf7987d124cbe188b0f66698f5183f23164cd5cbe26",
+    "openwave/row_01/contrast_routing/source.json": "d02c56139de8610b491cad83b7dd126de4d7c5f5a28e0961276d9daff46d7863",
+    "openwave/row_14/paired_work/full.json": "dabb37b7947e57c4fe3b274265e9beef6752dd47f4c2536177018835bb61880a",
+    "openwave/row_01/chiral_response/readings.json": "80aa121366d86798afeccb5effe04f7070ba0b9bf98761d94fd001c7192dd424"
+  },
+  "wasm_sha256": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916",
+  "reader_sha256": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+  "strict_columns": [
+    {
+      "left": 4,
+      "right": 5,
+      "amplitudeHalves": 1,
+      "coin": 0,
+      "collar": 2,
+      "changeThirds": 3
+    },
+    {
+      "left": 5,
+      "right": 4,
+      "amplitudeHalves": -1,
+      "coin": 0,
+      "collar": 2,
+      "changeThirds": 0
+    },
+    {
+      "left": 4,
+      "right": 5,
+      "amplitudeHalves": 1,
+      "coin": 1,
+      "collar": 2,
+      "changeThirds": 3
+    },
+    {
+      "left": 5,
+      "right": 4,
+      "amplitudeHalves": -1,
+      "coin": 1,
+      "collar": 2,
+      "changeThirds": 0
+    }
+  ],
+  "sources": [
+    {
+      "rank": 8,
+      "owners": [
+        25,
+        66
+      ],
+      "slots": [
+        0,
+        2
+      ],
+      "ports": [
+        3,
+        0
+      ],
+      "archived_changes": [
+        0,
+        0
+      ],
+      "tree_link": "-2",
+      "face": 2,
+      "brackets": [
+        {
+          "setting": "0",
+          "exchange": "-1/6",
+          "strict": [
+            "-1/6",
+            "0",
+            "-1/6",
+            "0"
+          ],
+          "midpoint_difference": "0"
+        },
+        {
+          "setting": "2",
+          "exchange": "1/2",
+          "strict": [
+            "1/2",
+            "0",
+            "1/2",
+            "0"
+          ],
+          "midpoint_difference": "0"
+        }
+      ],
+      "center": "1/2",
+      "opening_link": "-3/2",
+      "idle_work": "65/72",
+      "exchange_work": "65/72",
+      "disjoint_edges": [
+        [
+          1,
+          18
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "idle_after_step": [
+        "-429/290",
+        "1837/1044"
+      ],
+      "exchange_changes": [
+        "2/5",
+        "0"
+      ],
+      "strict": {
+        "costs": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "disjoint_changes": [
+          [
+            "2/5",
+            "0",
+            "2/5",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "ratios": [
+          "1",
+          null
+        ]
+      },
+      "altered_response": {
+        "equal": {
+          "share": "1/2",
+          "costs": [
+            "-1/8",
+            "-1/8",
+            "-1/8",
+            "-1/8"
+          ],
+          "disjoint_changes": [
+            [
+              "1/5",
+              "1/5",
+              "1/5",
+              "1/5"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "ratios": [
+            "1/2",
+            null
+          ]
+        },
+        "quarter": {
+          "share": "1/4",
+          "costs": [
+            "-3/32",
+            "-3/32",
+            "-3/32",
+            "-3/32"
+          ],
+          "disjoint_changes": [
+            [
+              "1/10",
+              "3/10",
+              "1/10",
+              "3/10"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "ratios": [
+            "5/8",
+            null
+          ]
+        },
+        "third": {
+          "share": "1/3",
+          "costs": [
+            "-1/9",
+            "-1/9",
+            "-1/9",
+            "-1/9"
+          ],
+          "disjoint_changes": [
+            [
+              "2/15",
+              "4/15",
+              "2/15",
+              "4/15"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "ratios": [
+            "5/9",
+            null
+          ]
+        },
+        "opposite": {
+          "share": "-1/2",
+          "costs": [
+            "3/8",
+            "3/8",
+            "3/8",
+            "3/8"
+          ],
+          "disjoint_changes": [
+            [
+              "-1/5",
+              "3/5",
+              "-1/5",
+              "3/5"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "ratios": [
+            "5/2",
+            null
+          ]
+        }
+      },
+      "gradient": {
+        "resistance": "3315132020015794584/4582192060693737427",
+        "opening": "-14064206177661107451/9164384121387474854",
+        "full_exchange": "-52938332596649195/4582192060693737427",
+        "minimum_difference": "-1372936705871241233/9164384121387474854",
+        "transverse_excess": "1267060040677942843/9164384121387474854"
+      }
+    },
+    {
+      "rank": 32,
+      "owners": [
+        10,
+        11
+      ],
+      "slots": [
+        1,
+        1
+      ],
+      "ports": [
+        0,
+        2
+      ],
+      "archived_changes": [
+        0,
+        0
+      ],
+      "tree_link": "-3",
+      "face": 0,
+      "brackets": [
+        {
+          "setting": "0",
+          "exchange": "-1/2",
+          "strict": [
+            "-1/2",
+            "0",
+            "-1/2",
+            "0"
+          ],
+          "midpoint_difference": "0"
+        },
+        {
+          "setting": "2",
+          "exchange": "1/6",
+          "strict": [
+            "1/6",
+            "0",
+            "1/6",
+            "0"
+          ],
+          "midpoint_difference": "0"
+        }
+      ],
+      "center": "3/2",
+      "opening_link": "-3/2",
+      "idle_work": "41/24",
+      "exchange_work": "41/24",
+      "disjoint_edges": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          16
+        ]
+      ],
+      "idle_after_step": [
+        "91/1044",
+        "0"
+      ],
+      "exchange_changes": [
+        "-2/29",
+        "0"
+      ],
+      "strict": {
+        "costs": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "disjoint_changes": [
+          [
+            "-2/29",
+            "0",
+            "-2/29",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "ratios": [
+          "1",
+          null
+        ]
+      },
+      "altered_response": {
+        "equal": {
+          "share": "1/2",
+          "costs": [
+            "-1/8",
+            "-1/8",
+            "-1/8",
+            "-1/8"
+          ],
+          "disjoint_changes": [
+            [
+              "-1/29",
+              "-1/29",
+              "-1/29",
+              "-1/29"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "ratios": [
+            "1/2",
+            null
+          ]
+        },
+        "quarter": {
+          "share": "1/4",
+          "costs": [
+            "-3/32",
+            "-3/32",
+            "-3/32",
+            "-3/32"
+          ],
+          "disjoint_changes": [
+            [
+              "-1/58",
+              "-3/58",
+              "-1/58",
+              "-3/58"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "ratios": [
+            "5/8",
+            null
+          ]
+        },
+        "third": {
+          "share": "1/3",
+          "costs": [
+            "-1/9",
+            "-1/9",
+            "-1/9",
+            "-1/9"
+          ],
+          "disjoint_changes": [
+            [
+              "-2/87",
+              "-4/87",
+              "-2/87",
+              "-4/87"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "ratios": [
+            "5/9",
+            null
+          ]
+        },
+        "opposite": {
+          "share": "-1/2",
+          "costs": [
+            "3/8",
+            "3/8",
+            "3/8",
+            "3/8"
+          ],
+          "disjoint_changes": [
+            [
+              "1/29",
+              "-3/29",
+              "1/29",
+              "-3/29"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "ratios": [
+            "5/2",
+            null
+          ]
+        }
+      },
+      "gradient": {
+        "resistance": "483382414191458597/654598865813391061",
+        "opening": "-923979505889099588/654598865813391061",
+        "full_exchange": "115837585661974007/3927593194880346366",
+        "minimum_difference": "-397811769203823385/3927593194880346366",
+        "transverse_excess": "85608225810966232/654598865813391061"
+      }
+    },
+    {
+      "rank": 36,
+      "owners": [
+        1,
+        3
+      ],
+      "slots": [
+        1,
+        0
+      ],
+      "ports": [
+        10,
+        8
+      ],
+      "archived_changes": [
+        0,
+        0
+      ],
+      "tree_link": "-2",
+      "face": 0,
+      "brackets": [
+        {
+          "setting": "0",
+          "exchange": "-1/6",
+          "strict": [
+            "-1/6",
+            "0",
+            "-1/6",
+            "0"
+          ],
+          "midpoint_difference": "0"
+        },
+        {
+          "setting": "2",
+          "exchange": "1/2",
+          "strict": [
+            "1/2",
+            "0",
+            "1/2",
+            "0"
+          ],
+          "midpoint_difference": "0"
+        }
+      ],
+      "center": "1/2",
+      "opening_link": "-3/2",
+      "idle_work": "71/72",
+      "exchange_work": "71/72",
+      "disjoint_edges": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          16
+        ]
+      ],
+      "idle_after_step": [
+        "167/348",
+        "-1"
+      ],
+      "exchange_changes": [
+        "-41/174",
+        "0"
+      ],
+      "strict": {
+        "costs": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "disjoint_changes": [
+          [
+            "-41/174",
+            "0",
+            "-41/174",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "ratios": [
+          "1",
+          null
+        ]
+      },
+      "altered_response": {
+        "equal": {
+          "share": "1/2",
+          "costs": [
+            "-1/8",
+            "-1/8",
+            "-1/8",
+            "-1/8"
+          ],
+          "disjoint_changes": [
+            [
+              "-41/348",
+              "-41/348",
+              "-41/348",
+              "-41/348"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "ratios": [
+            "1/2",
+            null
+          ]
+        },
+        "quarter": {
+          "share": "1/4",
+          "costs": [
+            "-3/32",
+            "-3/32",
+            "-3/32",
+            "-3/32"
+          ],
+          "disjoint_changes": [
+            [
+              "-41/696",
+              "-41/232",
+              "-41/696",
+              "-41/232"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "ratios": [
+            "5/8",
+            null
+          ]
+        },
+        "third": {
+          "share": "1/3",
+          "costs": [
+            "-1/9",
+            "-1/9",
+            "-1/9",
+            "-1/9"
+          ],
+          "disjoint_changes": [
+            [
+              "-41/522",
+              "-41/261",
+              "-41/522",
+              "-41/261"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "ratios": [
+            "5/9",
+            null
+          ]
+        },
+        "opposite": {
+          "share": "-1/2",
+          "costs": [
+            "3/8",
+            "3/8",
+            "3/8",
+            "3/8"
+          ],
+          "disjoint_changes": [
+            [
+              "41/348",
+              "-41/116",
+              "41/348",
+              "-41/116"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "ratios": [
+            "5/2",
+            null
+          ]
+        }
+      },
+      "gradient": {
+        "resistance": "11467953593866604950/13746576182081212281",
+        "opening": "-7153654232372177228/4582192060693737427",
+        "full_exchange": "-560732282663142175/27493152364162424562",
+        "minimum_difference": "-473225811812958251/4582192060693737427",
+        "transverse_excess": "2278622588214607331/27493152364162424562"
+      }
+    }
+  ]
+}

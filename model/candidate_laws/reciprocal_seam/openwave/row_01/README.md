@@ -1,5 +1,7 @@
 # Row 1 · Quantized electric charge
 
+**A field-work comparison resolves the whole unit at three contacts.** A separate parent exchange calibrates a zero without using the product readings. All twelve outcomes leave the field work unchanged there. Two halves would lower it by ⅛. [Three contacts](centered_work/README.md) · [Allowing unknown work costs](centered_work/WORK.md) · [Why the frame rotations do not fix the electric period](determinant_loop/README.md)
+
 **Can both products leave by the dark exit?** Observers send them through the same two routes in turn. Either passage can register that exit. Both together have probability zero. On sharp links two halves would give 3/8. This identifies one neutral product without choosing it. [Two-exit test](route_order/README.md) · [Independent review and filing decision](REVIEW_20261212.md)
 
 A [two-patch comparison](settled_exchange/README.md) finds a whole exchange step whenever the specified inventory agrees. [Moving two coloured stocks](contrast_routing/README.md) can imitate a split into thirds. One [mass pairing within a single particle family](chiral_response/README.md) would force the step to equal the parent's charge. The five-receiver experiment confirms the predicted sums. Establishing the pairing independently remains open.

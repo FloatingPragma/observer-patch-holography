@@ -123,6 +123,10 @@ Compare the two exits of a six-contact loop after one conversion. Observers can 
 
 A [separate inventory theorem](../row_01/settled_exchange/INVENTORY.md) gives a relative unit across a family of electric assignments. At fixed material index all changes are multiples of the weak gap, assuming trace balance. The gap equals the parent in magnitude exactly when one weak product is neutral. [Transported spectators](../row_01/contrast_routing/README.md) can imitate three fractional charges when that index changes.
 
+### An independent setting for the detector
+
+Set the incident circulation using only the parent exchange and a parked copy. The [field comparison](../row_01/centered_work/README.md) then gives equal work in all twelve strict outcomes. At that setting a complementary pair with transfers $u,v$ changes field work by $-uv/18$. An unknown apparatus contribution could erase the difference in a total-work test. The [work proof](../row_01/centered_work/WORK.md) removes fixed offsets at three settings for one pair, or five for an arbitrary finite signed mixture. The work responds to the assigned electric transfer. Separately, the [fourteen chart comparisons](../row_01/determinant_loop/README.md) show no independent electric winding of the parent. The [neighbour test](../row_01/chiral_response/REFERENCE.md) explains why one station's change cannot be identified with a local mass pairing from a joint return.
+
 ## The premises
 
 - **Q = T3 + Y with t = 0** (links 5 and 6). The isospin weight is measured; the zero per unit of load is declared by

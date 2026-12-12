@@ -1,0 +1,248 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run_manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "level1_archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "primary_rows_sha256": "01741517ec180547959f4bcc4a11a32a1be2b951f77296aede5186b8bbe28d8a",
+  "chart_certificate_sha256": "5a2c60a59c2ee4142c04240a2e927866aea42b4ca4a4d26ba7269ae73d427fd5",
+  "charts": {
+    "proper_maps": 60,
+    "signed_lifts": 120,
+    "compiler_entries": 120,
+    "distinct_compiled": 87,
+    "determinants": [
+      1
+    ],
+    "identity_words": [
+      [],
+      [
+        2,
+        2,
+        6,
+        2,
+        2,
+        6
+      ]
+    ]
+  },
+  "level1_sender_receiver_chart": [
+    [
+      5,
+      7,
+      20
+    ],
+    [
+      14,
+      15,
+      30
+    ],
+    [
+      23,
+      20,
+      31
+    ],
+    [
+      25,
+      27,
+      20
+    ],
+    [
+      34,
+      35,
+      38
+    ],
+    [
+      43,
+      40,
+      31
+    ],
+    [
+      46,
+      47,
+      102
+    ],
+    [
+      52,
+      55,
+      30
+    ],
+    [
+      58,
+      59,
+      30
+    ],
+    [
+      60,
+      63,
+      30
+    ],
+    [
+      67,
+      64,
+      31
+    ],
+    [
+      69,
+      71,
+      30
+    ],
+    [
+      74,
+      75,
+      30
+    ],
+    [
+      76,
+      79,
+      30
+    ]
+  ],
+  "circles": {
+    "registered": {
+      "full": [
+        1,
+        0,
+        -3
+      ],
+      "colour_intersection": 3,
+      "weak": [
+        0,
+        -1
+      ],
+      "degree": -1,
+      "shares": [
+        "0",
+        "1"
+      ],
+      "turns_to_close": 1,
+      "turns_to_close_on_rays": 1,
+      "half_in_signed_span": false,
+      "same_raw_fifth_and_twelfth_samples": true
+    },
+    "thirds": {
+      "full": [
+        1,
+        -1,
+        -2
+      ],
+      "colour_intersection": 1,
+      "weak": [
+        -1,
+        -2
+      ],
+      "degree": -3,
+      "shares": [
+        "1/3",
+        "2/3"
+      ],
+      "turns_to_close": 3,
+      "turns_to_close_on_rays": 3,
+      "half_in_signed_span": false,
+      "same_raw_fifth_and_twelfth_samples": false
+    },
+    "equal_halves": {
+      "full": [
+        2,
+        -3,
+        -3
+      ],
+      "colour_intersection": 3,
+      "weak": [
+        -1,
+        -1
+      ],
+      "degree": -2,
+      "shares": [
+        "1/2",
+        "1/2"
+      ],
+      "turns_to_close": 2,
+      "turns_to_close_on_rays": 1,
+      "half_in_signed_span": true,
+      "same_raw_fifth_and_twelfth_samples": false
+    },
+    "distinct_signed_halves": {
+      "full": [
+        2,
+        3,
+        -9
+      ],
+      "colour_intersection": 3,
+      "weak": [
+        1,
+        -3
+      ],
+      "degree": -2,
+      "shares": [
+        "-1/2",
+        "3/2"
+      ],
+      "turns_to_close": 2,
+      "turns_to_close_on_rays": 1,
+      "half_in_signed_span": true,
+      "same_raw_fifth_and_twelfth_samples": false
+    },
+    "quarters": {
+      "full": [
+        4,
+        -3,
+        -9
+      ],
+      "colour_intersection": 3,
+      "weak": [
+        -1,
+        -3
+      ],
+      "degree": -4,
+      "shares": [
+        "1/4",
+        "3/4"
+      ],
+      "turns_to_close": 4,
+      "turns_to_close_on_rays": 2,
+      "half_in_signed_span": true,
+      "same_raw_fifth_and_twelfth_samples": false
+    },
+    "integers_no_zero": {
+      "full": [
+        1,
+        6,
+        -9
+      ],
+      "colour_intersection": 3,
+      "weak": [
+        2,
+        -3
+      ],
+      "degree": -1,
+      "shares": [
+        "-2",
+        "3"
+      ],
+      "turns_to_close": 1,
+      "turns_to_close_on_rays": 1,
+      "half_in_signed_span": false,
+      "same_raw_fifth_and_twelfth_samples": false
+    },
+    "same_finite_samples": {
+      "full": [
+        61,
+        -180,
+        -3
+      ],
+      "colour_intersection": 3,
+      "weak": [
+        -60,
+        -1
+      ],
+      "degree": -61,
+      "shares": [
+        "60/61",
+        "1/61"
+      ],
+      "turns_to_close": 61,
+      "turns_to_close_on_rays": 61,
+      "half_in_signed_span": false,
+      "same_raw_fifth_and_twelfth_samples": true
+    }
+  }
+}
