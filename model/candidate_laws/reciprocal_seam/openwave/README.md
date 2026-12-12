@@ -1,5 +1,7 @@
 # Reciprocal Seam OpenWave research
 
+[04 · Can a birth stay on just two faces?](row_04/confined_birth/README.md) · [13 · How many seams must change for a breakup?](row_13/local_exit/README.md) · [14 · What remains after moving the nine out and back?](row_14/rest_response/README.md) · [23 · Can a third charge link disjoint crossings?](row_23/mediated_price/README.md)
+
 [04 · Do both changes leave the sender?](row_04/two_fronts/README.md) · [13 · Can all nine keep their readings after separation?](row_13/free_threshold/README.md) · [14 · Does a more distant receiver fix the ordering?](row_14/balanced_shell/README.md) · [23 · Does the radius set the change in price?](row_23/incident_response/README.md)
 
 [04 · Can two pairs catch a quantum signal?](row_04/capture/README.md) · [13 · Can observers follow the same three groups?](row_13/released_colours/README.md) · [14 · Which receiver gets energy from the conversion?](row_14/separated_clock/README.md) · [23 · Does the price change with wavelength?](row_23/crossed_price/README.md)

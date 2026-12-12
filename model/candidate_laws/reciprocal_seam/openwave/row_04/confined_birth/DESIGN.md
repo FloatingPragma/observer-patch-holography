@@ -1,0 +1,5 @@
+# What remains after one ordinary write?
+
+The [two-face measurements](../../../particles/observer_census/free_field/README.md) isolate persistent projections. A projection can hide an outgoing wave. Ask instead about every signed difference after changing a single sharp outcome of the strict repair. Inspect the entire existing register for a birth on a shared seam. The selection and the oscillator calculation are exploratory. There is no cut on the initial electric value or on a later return. Use all other strict births on those same rims for controls.
+
+Require exact cancellation on every exterior completion, a changing reading on a different seam, and an observable that stays distinguishable from a quiet pair at every available comparison. Test the full differences in the Collider on the archived surroundings. Compare only matched launches. A fresh coherent version asks how much of an ordinary birth survives a terminal inverse. Count both failed outcomes and all nearby charge reports. Compare keeping and forgetting the reports. The archive supplies sharp readings only.

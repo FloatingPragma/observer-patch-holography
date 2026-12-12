@@ -1,5 +1,7 @@
 # Row 14 · Baryons: mass ordering and charge profile
 
+**[What remains after moving the nine out and back?](../row_14/rest_response/README.md)** Move each group out and back. With waits that average away interference, the neutral preparation leaves more energy in radiation on all 20,128 directed paths tested. Moving the companion leaves this comparison unchanged. At full preparation, spacing the exchanges on each leg one record apart reverses 24 results. The comparison measures work left in the field. The ordering of the isolated rest masses remains open.
+
 **[Does a more distant receiver fix the ordering?](../row_14/balanced_shell/README.md)** Keep the nine together and move the return at least four contacts from the preparation. Even the most favourable fixed blend of the return fields then gives the positive preparation a higher mean price. Both launch settings agree. Blending electric readings before squaring differs from actually sending the return to a randomly chosen receiver. Neither operation gives the isolated rest masses.
 
 **[Which receiver gets energy from the conversion?](../row_14/separated_clock/README.md)** A meter can gain energy when the neutral group changes into the positive group and its partner. Only 28 of 382,480 layouts give a positive mean at full preparation. Moving the receiver from 78 to 76 reverses the sign. Even after removing the measured interaction, two ways of grouping the same charges pass the same colour test and give opposite signs. The meter reads the whole conversion. The isolated rest masses remain unresolved.

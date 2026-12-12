@@ -1,10 +1,16 @@
 # Row 26 · Newton limit
 
-**Partial on Reciprocal Seam · Expected 🚧.** A charge kick measures the source work. Two routes round a face predict an inward response falling as inverse distance squared. Its strength differs 8.47-fold between probes. A neutral packet reverses its response at fixed work and inertia. Establish fixed-volume stationarity and normalized stress on the same regions or show a common pull between weighed masses. Derive G without fitting.
+**Partial on Reciprocal Seam · Expected 🚧.** Two disks recover the energy of a compact free pulse in the wave limit. For every electric stream supported on 61 faces, the wider cuts recover the energy from the phase advance within 3.41% on both finite charts. Identify the entropy and proper area at fixed volume for a weighed stationary source, including the stress and release map, or establish common attraction directly. Derive G without fitting.
+
+The entropy slope of a signed pulse is measurable when the observers lack the preparation label. The central magnetic history generates the radial disk comparisons in the smooth limit. A second test uses one disk at three times. The 6 and 12 pitch cuts miss the 5% diagnostic for some streams. The 8 and 16 pitch cuts pass it with the phase generator. The conserved local work gives different answers. The measured energy belongs to a spreading two-dimensional pulse. [Disk and history](../row_26/vacuum_release/retarded/cold/region/disk/NOTE.md) · [Interval energy](../row_26/vacuum_release/retarded/cold/source/diamond/line/NOTE.md) · [Rim comparisons](../row_26/vacuum_release/retarded/cold/region/rim/NOTE.md) · [Entire support](../row_26/vacuum_release/retarded/cold/region/disk/SUPPORT.md) · [Same pulse and light](../row_27/phase_source/stationary/direct/triangle/NOTE.md)
+
+### Probe and material controls
+
+A charge kick measures the source work. Two routes round a face predict an inward response falling as inverse distance squared. Its strength differs 8.47-fold between probes. A neutral packet reverses its response at fixed work and inertia. Establish fixed-volume stationarity and normalized stress on the same regions or show a common pull between weighed masses. Derive G without fitting.
 
 The lower tag reverses at one raw setting. With static phase references supplied, all twelve initial releases agree with the prediction within 2.8%. In a neutral four-mark release a change of correlation reverses all four responses while preserving the full kick curve. The sixteen-stock receiver redistributes work with no translation in its projected band. A magnetic interval selects a thermal clock, while the tested detector entropy falls short of the regional normalization. [Two routes](../row_26/vacuum_release/retarded/cold/routes/NOTE.md) · [Movable packet](../row_26/vacuum_release/retarded/cold/source/translation/NOTE.md) · [Interval clock](../row_26/vacuum_release/retarded/cold/source/diamond/NOTE.md) · [Stationary receiver](../row_26/vacuum_release/retarded/cold/source/band_response/NOTE.md)
 
-### Earlier comparisons
+### Other comparisons
 
 At unchanged stock frequencies a charge kick isolates the work seen in the magnetic survey and a monitored history. Broad probes respond inward as inverse distance squared with an 8.47-fold difference. The sixteen-stock centre shows no initial acceleration. Establish the stress and entropy balance on the same proper regions or show common attraction between independently weighed masses. Derive G without fitting.
 
@@ -143,6 +149,8 @@ acceleration between the two preparations at `r` and at `2r`: `G_N ΔM_act/r²` 
 1/(4η*)` fixed beforehand by the entropy per proper area of ordinary matter.
 
 ## The chain
+
+The [disk calculation](../row_26/vacuum_release/retarded/cold/region/disk/NOTE.md) gives a measured antecedent of the [two-radius theorem](../experiments/modular_monopole/Monopole.lean). It identifies regional energy for a free-field pulse in the radial wave limit. [Disk.lean](../row_26/vacuum_release/retarded/cold/region/disk/Disk.lean) checks moment cancellation including errors. The input to the Einstein implication is a statement about the entropy of the same proper regions at fixed volume, the spatial response and the ordinary stress. An expanding pulse on two-dimensional c5 charts supplies no static three-dimensional release map.
 
 On the tagged Level 202 birth, two exterior charge receivers weigh the original mean material energy from nine passive charge-arrival probabilities. A held complex mixture reads 77.24461–77.42250 contact units with clock transfer, beside 77.33183–77.33460 from separate local meter counts. The original material generator predicts $232/3$. An exterior colour probe distinguishes two sources with identical complete material-energy distributions. Its contact-dependent return gives no calibrated radial acceleration. [Two passive scales and a released guide](../row_26/passive_weighing/README.md)
 
@@ -283,6 +291,8 @@ None of the six gates is closed on the law's own matter.
 | G6: one coupling and vacuum for all material | PR-28 Partial, PR-15 Open | Exterior clocks and messages are unchanged by a source switch, and light is the same for every source on this law. No `η` of ordinary matter is read, since the area of G4 is not yet shown | Not addressed |
 
 ## The experiment
+
+**One pulse, two local energy estimates.** The [clock](../row_26/vacuum_release/retarded/cold/source/diamond/line/NOTE.md) and the [disk](../row_26/vacuum_release/retarded/cold/region/disk/NOTE.md) compare the same class of unsigned preparations, discarding the label of a signed displacement. With the label the conditional entropy response vanishes. A [test over every stream](../row_26/vacuum_release/retarded/cold/region/disk/SUPPORT.md) compares the local and spectral energy calibrations. [Rim comparisons](../row_26/vacuum_release/retarded/cold/region/rim/NOTE.md) test the missing boundary identification.
 
 **A. The complete edge record of one region.** This exact computation ran ([edge
 record](../experiments/edge_record/README.md)). On the complete Level 1 sphere (80 owners, seed 2026120113), on the

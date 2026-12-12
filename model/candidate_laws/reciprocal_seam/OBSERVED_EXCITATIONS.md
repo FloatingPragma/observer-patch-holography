@@ -1,5 +1,19 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+**[Can two holders recognize the transfer on their own?](openwave/row_04/confined_birth/single/README.md)** Two holders compare three successive electric readings on their shared contact. In all 1,230 simulated windows they recover whether charge crossed at the opening, even without knowing how long they waited. Of the 12 archived zeros, three later oscillate because of nearby transfers. The first five readings predict 660 later values. The same rhythm occurs with and without a transfer. A supplied quantum detector can identify the charge with worst predicted error below 0.51%. The rhythm alone cannot identify a particle clock.
+
+## Local persistence and the work of moving a group
+
+[Four simulated comparisons with controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/confined-and-mediated.json)
+
+* [04 · Can a birth stay on just two faces?](openwave/row_04/confined_birth/README.md) Of 1,189 Level 202 face pairs, 26 have a strict opening on the shared edge. The archive records 14 transfers and 12 zeros there. In matched simulations, changing that single outcome changes readings on the two faces for every subsequent comparison. None of the difference reaches the outside. Three consecutive readings on another edge always distinguish the changing signal from a static one. Changing any of 14 nearby openings instead sends a signal outside at once. A mobile particle carrying this pattern remains unproved.
+
+* [13 · How many seams must change for a breakup?](openwave/row_13/local_exit/README.md) On the two prepared groups of nine, an operation that conserves energy exactly can move a colour outside by changing five seams. Six suffice to leave three separate signed triples with a colour outside. The six-seam example works on 3 of 81 assignments of each preparation. The thresholds allow a small radiation tail and count the most seams changed in one operation. They apply to the nine alone. A separate probe can still connect groups. The experiment supplies the moves.
+
+* [14 · What remains after moving the nine out and back?](openwave/row_14/rest_response/README.md) Move each group out and back. With waits that average away interference, the neutral preparation leaves more energy in radiation on all 20,128 directed paths tested. Moving the companion leaves this comparison unchanged. At full preparation, spacing the exchanges on each leg one record apart reverses 24 results. The comparison measures work left in the field. The ordering of the isolated rest masses remains open.
+
+* [23 · Can a third charge link disjoint crossings?](openwave/row_23/mediated_price/README.md) Left alone, the third charge adds zero to the interaction price. At a radius of two bonds, mixing its two alternatives at record 19 gives a joint probe score of 2.932817 against a limit of 1 for mixtures of independent preparations. Recording the initial location removes the effect. The half response arrives after seven records for one exchange direction and four for the combined comparison. Changing the charge radius from 1.5 to 2 bonds leaves those times unchanged. The operation and the choice of readings set the scale.
+
 ## Moving charge, separation and the effect of the clock
 
 [Four simulated comparisons with controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/charge-and-separation.json)

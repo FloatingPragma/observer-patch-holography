@@ -1,5 +1,7 @@
 # Can the incident wavelength change a charge's next payment?
 
+**[Can a third charge link disjoint crossings?](../mediated_price/README.md)** Left alone, the third charge adds zero to the interaction price. At a radius of two bonds, mixing its two alternatives at record 19 gives a joint probe score of 2.932817 against a limit of 1 for mixtures of independent preparations. Recording the initial location removes the effect. The half response arrives after seven records for one exchange direction and four for the combined comparison. Changing the charge radius from 1.5 to 2 bonds leaves those times unchanged. The operation and the choice of readings set the scale.
+
 **Yes. A second clock setting reveals why.** A single quantum alters what a colour pays to cross an illuminated birth. With one record between contacts, half the normalized change occurs near the inverse charge radius. Allow four records and the crossing moves by a factor of 1.81. The radius stays fixed. A single independently calibrated phase gain predicts the prices at all 26 spatial scales.
 
 There is also a positive result about the incoming signal. **An ordinary random wave added to the ground cannot reproduce one of the prices while matching the electric powers** on the tested mode. The result requires a calibrated source, coherent returns and the specified line isolation.

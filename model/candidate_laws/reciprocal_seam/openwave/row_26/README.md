@@ -1,10 +1,16 @@
 # Fixed-volume gravity test at observer 13
 
-**Partial on Reciprocal Seam · Expected 🚧.** A charge kick measures the source work. Two routes round a face predict an inward response falling as inverse distance squared. Its strength differs 8.47-fold between probes. A neutral packet reverses its response at fixed work and inertia. Establish fixed-volume stationarity and normalized stress on the same regions or show a common pull between weighed masses. Derive G without fitting.
+**Partial on Reciprocal Seam · Expected 🚧.** Two disks recover the energy of a compact free pulse in the wave limit. For every electric stream supported on 61 faces, the wider cuts recover the energy from the phase advance within 3.41% on both finite charts. Identify the entropy and proper area at fixed volume for a weighed stationary source, including the stress and release map, or establish common attraction directly. Derive G without fitting.
+
+The entropy slope of a signed pulse is measurable when the observers lack the preparation label. The central magnetic history generates the radial disk comparisons in the smooth limit. A second test uses one disk at three times. The 6 and 12 pitch cuts miss the 5% diagnostic for some streams. The 8 and 16 pitch cuts pass it with the phase generator. The conserved local work gives different answers. The measured energy belongs to a spreading two-dimensional pulse. [Disk and history](../row_26/vacuum_release/retarded/cold/region/disk/NOTE.md) · [Interval energy](../row_26/vacuum_release/retarded/cold/source/diamond/line/NOTE.md) · [Rim comparisons](../row_26/vacuum_release/retarded/cold/region/rim/NOTE.md) · [Entire support](../row_26/vacuum_release/retarded/cold/region/disk/SUPPORT.md) · [Same pulse and light](../row_27/phase_source/stationary/direct/triangle/NOTE.md)
+
+### Probe and material controls
+
+A charge kick measures the source work. Two routes round a face predict an inward response falling as inverse distance squared. Its strength differs 8.47-fold between probes. A neutral packet reverses its response at fixed work and inertia. Establish fixed-volume stationarity and normalized stress on the same regions or show a common pull between weighed masses. Derive G without fitting.
 
 The lower tag reverses at one raw setting. With static phase references supplied, all twelve initial releases agree with the prediction within 2.8%. In a neutral four-mark release a change of correlation reverses all four responses while preserving the full kick curve. The sixteen-stock receiver redistributes work with no translation in its projected band. A magnetic interval selects a thermal clock, while the tested detector entropy falls short of the regional normalization. [Two routes](../row_26/vacuum_release/retarded/cold/routes/NOTE.md) · [Movable packet](../row_26/vacuum_release/retarded/cold/source/translation/NOTE.md) · [Interval clock](../row_26/vacuum_release/retarded/cold/source/diamond/NOTE.md) · [Stationary receiver](../row_26/vacuum_release/retarded/cold/source/band_response/NOTE.md)
 
-### Earlier comparisons
+### Other comparisons
 
 At unchanged stock frequencies a charge kick isolates the work seen in the magnetic survey and a monitored history. Broad probes respond inward as inverse distance squared with an 8.47-fold difference. The sixteen-stock centre shows no initial acceleration. Establish the stress and entropy balance on the same proper regions or show common attraction between independently weighed masses. Derive G without fitting.
 

@@ -1,5 +1,7 @@
 # Row 03 · de Broglie clock (Zitterbewegung)
 
+**[Can two holders recognize the transfer on their own?](../row_04/confined_birth/single/README.md)** Two holders compare three successive electric readings on their shared contact. In all 1,230 simulated windows they recover whether charge crossed at the opening, even without knowing how long they waited. Of the 12 archived zeros, three later oscillate because of nearby transfers. The first five readings predict 660 later values. The same rhythm occurs with and without a transfer. A supplied quantum detector can identify the charge with worst predicted error below 0.51%. The rhythm alone cannot identify a particle clock.
+
 **Well-posed on observer records.** Official requirement ([OW-03](../../../../evaluation/openwave_criteria.json)):
 "Measure an internally initiated, frequency-rigid oscillation whose angular frequency equals the measured rest energy
 divided by ℏ." [All rows](README.md)
