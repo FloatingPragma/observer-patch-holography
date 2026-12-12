@@ -2,7 +2,11 @@
 
 **Open · expected 🚧.** At [Level 202 footprint 79044661257994](catalogue_balance/README.md), observer 1553752664 and its original partner identify a lower weak return. On a replica the final receiver distinguishes the negative single from a double with the same charge. One charge crossing two links gives the same electric reading as two charges crossing one each, even though the receiver tests distinguish the two preparations. A rest-energy test needs an independent energy balance or calibrated recoil for that same excitation. [Terminal comparison](catalogue_balance/TERMINAL.md) · [Route readings](catalogue_balance/route.json) · [Finite implication](catalogue_balance/Reading.lean)
 
-[An empty receiver](enclosure/transport/transfer/README.md) gains the negative single while the balancing charges stay put. Ten booked exchanges and two waits cancel the pulse. Moving the fixed suppliers between trials gives stationary differences of 0, +1/6 and −1/6. The charge's common energy cancels against the donor.
+[Reversing the moves](enclosure/transport/transfer/reciprocal/README.md) on the catalogue lead separates stationary field work from radiation. Nine pairs of simulated transfers predict an increase of 1/28 when 1553752664 delivers to the vacancy at 1553752667. The delivery gives 1/28 and another 1/14 in radiation. This comparison detects a price specific to the receiver. Any common price of the lower cancels.
+
+[Opening the neighbouring faces](enclosure/transport/transfer/opening/README.md) prevents an exact quiet finish on all 63 tested enlargements of the 1553777120 apparatus. Reversing the probes recovers the stationary field price even on seven faces. The [placement odds](enclosure/transport/transfer/weights/README.md) fail a proposed thermal calibration. On [a complete Level 1 chart](enclosure/transport/receiver/README.md) an arriving pulse changes a distant return signal while leaving the charge probabilities equal.
+
+[An empty receiver](enclosure/transport/transfer/README.md) gains the negative single while the balancing charges stay put. On the isolated loop ten booked exchanges and two waits cancel the pulse. Moving the fixed suppliers between trials gives stationary differences of 0, +1/6 and −1/6. The charge's common energy cancels against the donor.
 
 [Passive recoil](enclosure/pair/recoil/README.md) on the separated pair would require another store of work under the tested additive balance. [Opposite guide settings](opposite_boosts/guide/README.md) give a factor of three where repeated boosts require more than four.
 

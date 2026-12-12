@@ -366,7 +366,11 @@ At footprint 79044661257994 the original partner selects a lower input and obser
 
 [Four ordinary openings](openwave/row_02/ring_reference/walls/README.md) produce local charges of both signs where neighbouring outcomes differ. Moving a negative boundary through three positions costs the same 27/704 above the uniform pattern. Four boundaries can cost the same as two. The price follows the response between openings.
 
-[An empty receiver](openwave/row_02/enclosure/transport/transfer/README.md) gains the negative single while the balancing charges stay put. Ten booked exchanges and two waits cancel the pulse. Moving the fixed suppliers between trials gives stationary differences of 0, +1/6 and −1/6. The charge's common energy cancels against the donor.
+[Reversing the moves](openwave/row_02/enclosure/transport/transfer/reciprocal/README.md) on the catalogue lead separates stationary field work from radiation. Nine pairs of simulated transfers predict an increase of 1/28 when 1553752664 delivers to the vacancy at 1553752667. The delivery gives 1/28 and another 1/14 in radiation. This comparison detects a price specific to the receiver. Any common price of the lower cancels.
+
+[Opening the neighbouring faces](openwave/row_02/enclosure/transport/transfer/opening/README.md) prevents an exact quiet finish on all 63 tested enlargements of the 1553777120 apparatus. Reversing the probes recovers the stationary field price even on seven faces. The [placement odds](openwave/row_02/enclosure/transport/transfer/weights/README.md) fail a proposed thermal calibration. On [a complete Level 1 chart](openwave/row_02/enclosure/transport/receiver/README.md) an arriving pulse changes a distant return signal while leaving the charge probabilities equal.
+
+[An empty receiver](openwave/row_02/enclosure/transport/transfer/README.md) gains the negative single while the balancing charges stay put. On the isolated loop ten booked exchanges and two waits cancel the pulse. Moving the fixed suppliers between trials gives stationary differences of 0, +1/6 and −1/6. The charge's common energy cancels against the donor.
 
 [Passive recoil](openwave/row_02/enclosure/pair/recoil/README.md) on the separated pair would require another store of work under the tested additive balance. [Opposite guide settings](openwave/row_02/opposite_boosts/guide/README.md) give a factor of three where repeated boosts require more than four.
 

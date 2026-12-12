@@ -12,7 +12,11 @@ The common electric release is `20261203-electric-seams-v1`. Each link gives the
 
 | Measurement | Result | Scope |
 |---|---|---|
-| [Empty receiver](../enclosure/transport/transfer/README.md) | A pulse-free arrival resolves stationary differences 0 and ±1/6 at full contrast | A trial 1/12 at the receiver shifts the nine-wait probability by 0.124. Counting the donor cancels it. |
+| [Reverse the transfer](../enclosure/transport/transfer/reciprocal/README.md) | Nine pairs predict 1/28 of stationary field work on footprint 79044661257994. The held delivery also gives 1/14 in radiation | A trial 1/12 at the destination shifts the result to 5/42. Giving the same cost to the lower everywhere restores 1/28. |
+| [Additional faces](../enclosure/transport/transfer/opening/README.md) | Opening one neighbour leaves 1/1890 after the earlier detour | No exact return to a stationary field by finite integer exchanges and waits on these 63 expanded charts. |
+| [Placement odds](../enclosure/transport/transfer/weights/README.md) | Vacant-seat odds of 2/3 and 2 reverse the ordering predicted by positive local weights | Conditioning on zero electrical writes also fails to give the required calibration. |
+| [Distant pair](../enclosure/transport/receiver/README.md) | A pulse from 5–21 changes the sign probability at 14–32 on Level 1 | Reversing both contacts can distinguish site prices. A common lower price cancels. |
+| [Empty receiver](../enclosure/transport/transfer/README.md) | On one face a pulse-free arrival resolves stationary differences 0 and ±1/6 at full contrast | A trial 1/12 at the receiver shifts the nine-wait probability by 0.124. Counting the donor cancels it. |
 | [Passive recoil](../enclosure/pair/recoil/README.md) | On the ten-site pair losing the lower at 7120 costs at least 17/216 in absolute energy mismatch | Assumes fixed material work, an additive mode and no other supply. |
 | [Boost composition](../opposite_boosts/guide/README.md) | Opposite Level 13 guide settings give three where a repeated boost requires more than four | Excludes these sector assignments. No sequential physical boost was recorded. |
 | [Charged circuit](../enclosure/transport/README.md) | Ten exchanges and four waits carry −e and return the field. The moving arm has phase −73/324 | The field predicts the phase. A price per intact pattern would change it, a price per lower cancels. |
