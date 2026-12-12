@@ -7,6 +7,8 @@ On the enrolled path 2–5–7, two contacts acting together return the middle s
 Law: Reciprocal Seam ([specification](../../SPEC.md)), release `20261203-electric-seams-v1`. Row record:
 [row 01](../row_01/README.md). **Structural closeout: Partial.** [Exact census, alternative charge assignments, and finite implications](../row_01/topology_closeout/README.md).
 
+[Independent review](../row_01/REVIEW_20261212.md) · [Two passages](../row_01/route_order/README.md) · [Charges crossing a cut](../row_01/settled_exchange/README.md)
+
 ## The observation
 
 Physicists read whole charges in three ways. Millikan timed oil drops in a known field and found that the charge of a
@@ -114,6 +116,12 @@ The same observation in an OPH universe:
 11. **standard.** In the effective field description the flux through any closed surface equals the enclosed charge
     (Gauss's theorem; Jackson, Classical Electrodynamics, chapter 1). With whole enclosed charges every Faraday-cup
     reading is whole.
+
+### A sharp test for the missing implication
+
+Compare the two exits of a six-contact loop after one conversion. Observers can register the dark exit on either passage, never twice. For a nonperiodic electric ledger the [finite proof](../row_01/route_order/TwoExits.lean) makes that joint reading sufficient to infer one silent product. The [five-receiver comparison](../row_01/chiral_response/README.md) gives another check on this conclusion. The [one-entry theorem](../row_01/chiral_response/PacketPairing.lean) instead starts from an invariant mass pairing in one specified particle family. No such pairing has been established by the registered repairs.
+
+A [separate inventory theorem](../row_01/settled_exchange/INVENTORY.md) gives a relative unit across a family of electric assignments. At fixed material index all changes are multiples of the weak gap, assuming trace balance. The gap equals the parent in magnitude exactly when one weak product is neutral. [Transported spectators](../row_01/contrast_routing/README.md) can imitate three fractional charges when that index changes.
 
 ## The premises
 

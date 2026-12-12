@@ -1,0 +1,444 @@
+{
+  "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "registered": {
+    "trials": 120,
+    "paths_sha256": "a7cb92b3d4dbfac26a62b1a9706e137dd3e19fb1efc56b07ccebfa3abfae78b9",
+    "paths": {
+      "direct": [
+        10,
+        11
+      ],
+      "around": [
+        10,
+        36,
+        39,
+        37,
+        9,
+        6,
+        7,
+        4,
+        8,
+        11
+      ],
+      "singles": [
+        11,
+        9,
+        6,
+        7,
+        4
+      ]
+    },
+    "by_active": {
+      "L": {
+        "strict_alone": {
+          "delta_W_N_C": [
+            [
+              -1,
+              -1,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ]
+          ],
+          "change_thirds": [
+            3,
+            -3
+          ]
+        },
+        "direct": {
+          "first_owner_change_thirds": -3,
+          "forward_pulses_thirds": [
+            -3
+          ]
+        },
+        "around": {
+          "first_owner_change_thirds": -3,
+          "forward_pulses_thirds": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            -3,
+            -3,
+            -3,
+            -4,
+            -4,
+            -3,
+            -3,
+            -3,
+            -3
+          ]
+        },
+        "singles": {
+          "first_owner_change_thirds": 3,
+          "forward_pulses_thirds": [
+            3,
+            4,
+            4,
+            3,
+            -1,
+            -1,
+            0
+          ]
+        },
+        "crossing": {
+          "delta_W_N_C": [
+            [
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              0,
+              -1
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "change_thirds": [
+            4,
+            -1,
+            -3
+          ]
+        },
+        "probe": {
+          "delta_W_N_C": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "change_thirds": [
+            3,
+            -3
+          ]
+        }
+      },
+      "U": {
+        "strict_alone": {
+          "delta_W_N_C": [
+            [
+              -1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "change_thirds": [
+            0,
+            0
+          ]
+        },
+        "direct": {
+          "first_owner_change_thirds": 3,
+          "forward_pulses_thirds": [
+            3
+          ]
+        },
+        "around": {
+          "first_owner_change_thirds": 3,
+          "forward_pulses_thirds": [
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            3,
+            3,
+            3,
+            0,
+            0,
+            -1,
+            -1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "singles": {
+          "first_owner_change_thirds": 0,
+          "forward_pulses_thirds": [
+            0,
+            1,
+            1,
+            0,
+            -1,
+            -1,
+            0
+          ]
+        },
+        "crossing": {
+          "delta_W_N_C": [
+            [
+              -1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              -1
+            ],
+            [
+              0,
+              -1,
+              0
+            ]
+          ],
+          "change_thirds": [
+            -2,
+            -1,
+            3
+          ]
+        },
+        "probe": {
+          "delta_W_N_C": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "change_thirds": [
+            0,
+            0
+          ]
+        }
+      }
+    }
+  },
+  "fourfold_gain_change_only": [
+    {
+      "active": "L",
+      "t": "0",
+      "u": "0",
+      "l": "-12",
+      "gap": "12",
+      "strict_10_11": [
+        "12",
+        "-12"
+      ],
+      "crossing_A_B_P": [
+        "16",
+        "-4",
+        "-12"
+      ],
+      "equal_nonzero_halves": false
+    },
+    {
+      "active": "U",
+      "t": "0",
+      "u": "0",
+      "l": "-12",
+      "gap": "12",
+      "strict_10_11": [
+        "0",
+        "0"
+      ],
+      "crossing_A_B_P": [
+        "-8",
+        "-4",
+        "12"
+      ],
+      "equal_nonzero_halves": false
+    },
+    {
+      "active": "L",
+      "t": "1/12",
+      "u": "-1",
+      "l": "-11",
+      "gap": "10",
+      "strict_10_11": [
+        "11",
+        "-11"
+      ],
+      "crossing_A_B_P": [
+        "15",
+        "-5",
+        "-10"
+      ],
+      "equal_nonzero_halves": false
+    },
+    {
+      "active": "U",
+      "t": "1/12",
+      "u": "-1",
+      "l": "-11",
+      "gap": "10",
+      "strict_10_11": [
+        "1",
+        "-1"
+      ],
+      "crossing_A_B_P": [
+        "-5",
+        "-5",
+        "10"
+      ],
+      "equal_nonzero_halves": true
+    },
+    {
+      "active": "L",
+      "t": "1/4",
+      "u": "-3",
+      "l": "-9",
+      "gap": "6",
+      "strict_10_11": [
+        "9",
+        "-9"
+      ],
+      "crossing_A_B_P": [
+        "13",
+        "-7",
+        "-6"
+      ],
+      "equal_nonzero_halves": false
+    },
+    {
+      "active": "U",
+      "t": "1/4",
+      "u": "-3",
+      "l": "-9",
+      "gap": "6",
+      "strict_10_11": [
+        "3",
+        "-3"
+      ],
+      "crossing_A_B_P": [
+        "1",
+        "-7",
+        "6"
+      ],
+      "equal_nonzero_halves": false
+    },
+    {
+      "active": "L",
+      "t": "1/2",
+      "u": "-6",
+      "l": "-6",
+      "gap": "0",
+      "strict_10_11": [
+        "6",
+        "-6"
+      ],
+      "crossing_A_B_P": [
+        "10",
+        "-10",
+        "0"
+      ],
+      "equal_nonzero_halves": false
+    },
+    {
+      "active": "U",
+      "t": "1/2",
+      "u": "-6",
+      "l": "-6",
+      "gap": "0",
+      "strict_10_11": [
+        "6",
+        "-6"
+      ],
+      "crossing_A_B_P": [
+        "10",
+        "-10",
+        "0"
+      ],
+      "equal_nonzero_halves": false
+    },
+    {
+      "active": "L",
+      "t": "11/12",
+      "u": "-11",
+      "l": "-1",
+      "gap": "10",
+      "strict_10_11": [
+        "1",
+        "-1"
+      ],
+      "crossing_A_B_P": [
+        "5",
+        "-15",
+        "10"
+      ],
+      "equal_nonzero_halves": false
+    },
+    {
+      "active": "U",
+      "t": "11/12",
+      "u": "-11",
+      "l": "-1",
+      "gap": "10",
+      "strict_10_11": [
+        "11",
+        "-11"
+      ],
+      "crossing_A_B_P": [
+        "25",
+        "-15",
+        "-10"
+      ],
+      "equal_nonzero_halves": false
+    },
+    {
+      "active": "L",
+      "t": "1",
+      "u": "-12",
+      "l": "0",
+      "gap": "12",
+      "strict_10_11": [
+        "0",
+        "0"
+      ],
+      "crossing_A_B_P": [
+        "4",
+        "-16",
+        "12"
+      ],
+      "equal_nonzero_halves": false
+    },
+    {
+      "active": "U",
+      "t": "1",
+      "u": "-12",
+      "l": "0",
+      "gap": "12",
+      "strict_10_11": [
+        "12",
+        "-12"
+      ],
+      "crossing_A_B_P": [
+        "28",
+        "-16",
+        "-12"
+      ],
+      "equal_nonzero_halves": false
+    }
+  ]
+}

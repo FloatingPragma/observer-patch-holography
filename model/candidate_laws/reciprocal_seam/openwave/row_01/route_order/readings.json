@@ -1,0 +1,388 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "owners": [
+    1569405423,
+    1569405421,
+    1569405413,
+    1569405415,
+    1569405414,
+    1569405420,
+    1569405422
+  ],
+  "contacts": [
+    {
+      "edge": [
+        0,
+        1
+      ],
+      "slots": [
+        0,
+        1
+      ],
+      "receipts": [
+        1,
+        4
+      ],
+      "rank": 30
+    },
+    {
+      "edge": [
+        1,
+        2
+      ],
+      "slots": [
+        2,
+        0
+      ],
+      "receipts": [
+        0,
+        0
+      ],
+      "rank": 25
+    },
+    {
+      "edge": [
+        2,
+        3
+      ],
+      "slots": [
+        1,
+        0
+      ],
+      "receipts": [
+        4,
+        1
+      ],
+      "rank": 24
+    },
+    {
+      "edge": [
+        3,
+        4
+      ],
+      "slots": [
+        1,
+        1
+      ],
+      "receipts": [
+        5,
+        5
+      ],
+      "rank": 21
+    },
+    {
+      "edge": [
+        4,
+        5
+      ],
+      "slots": [
+        2,
+        0
+      ],
+      "receipts": [
+        5,
+        5
+      ],
+      "rank": 2
+    },
+    {
+      "edge": [
+        5,
+        0
+      ],
+      "slots": [
+        1,
+        2
+      ],
+      "receipts": [
+        9,
+        6
+      ],
+      "rank": 3
+    },
+    {
+      "edge": [
+        0,
+        6
+      ],
+      "slots": [
+        1,
+        1
+      ],
+      "receipts": [
+        18,
+        24
+      ],
+      "rank": 8
+    }
+  ],
+  "pins": {
+    "manifest": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+    "source": "d68ddc965007f997ff1537c46c8998d6e5ff5943844a6211d0d578175f5ebc3a",
+    "reader": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+    "decoder": "a8060c8d769c77347ae970beb831fd705f8123bbfc2c7b6fb6a66c50ce64cc9a",
+    "wasm": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916",
+    "camera": "c0860409023144b2658b6594d4cee3328e08152ef3b2e1e2a25bf0213066e9be"
+  },
+  "rules": {
+    "registered": {
+      "charges": [
+        "0",
+        "-3",
+        "-3"
+      ],
+      "sharp": {
+        "weights": [
+          12,
+          4
+        ],
+        "P_D": "3/4"
+      },
+      "both": {
+        "DD_DY_YD_YY": [
+          32,
+          16,
+          16,
+          0
+        ],
+        "first_dark": "1/4",
+        "both_dark": "0"
+      },
+      "weak_flip_at_A": "1/2",
+      "load_flip_at_P": "1",
+      "dressed_at_P": "1"
+    },
+    "swapped": {
+      "charges": [
+        "-3",
+        "0",
+        "-3"
+      ],
+      "sharp": {
+        "weights": [
+          12,
+          4
+        ],
+        "P_D": "3/4"
+      },
+      "both": {
+        "DD_DY_YD_YY": [
+          32,
+          16,
+          16,
+          0
+        ],
+        "first_dark": "1/4",
+        "both_dark": "0"
+      },
+      "weak_flip_at_A": "1/2",
+      "load_flip_at_P": "1/2",
+      "dressed_at_P": "1"
+    },
+    "quarters": {
+      "charges": [
+        "-3/4",
+        "-9/4",
+        "-3"
+      ],
+      "sharp": {
+        "weights": [
+          8,
+          8
+        ],
+        "P_D": "1/2"
+      },
+      "both": {
+        "DD_DY_YD_YY": [
+          16,
+          16,
+          16,
+          16
+        ],
+        "first_dark": "1/2",
+        "both_dark": "1/4"
+      },
+      "weak_flip_at_A": "1/2",
+      "load_flip_at_P": "1/2",
+      "dressed_at_P": "1"
+    },
+    "thirds": {
+      "charges": [
+        "-1",
+        "-2",
+        "-3"
+      ],
+      "sharp": {
+        "weights": [
+          8,
+          8
+        ],
+        "P_D": "1/2"
+      },
+      "both": {
+        "DD_DY_YD_YY": [
+          16,
+          16,
+          16,
+          16
+        ],
+        "first_dark": "1/2",
+        "both_dark": "1/4"
+      },
+      "weak_flip_at_A": "1/2",
+      "load_flip_at_P": "1/2",
+      "dressed_at_P": "1"
+    },
+    "halves": {
+      "charges": [
+        "-3/2",
+        "-3/2",
+        "-3"
+      ],
+      "sharp": {
+        "weights": [
+          8,
+          8
+        ],
+        "P_D": "1/2"
+      },
+      "both": {
+        "DD_DY_YD_YY": [
+          24,
+          8,
+          8,
+          24
+        ],
+        "first_dark": "1/2",
+        "both_dark": "3/8"
+      },
+      "weak_flip_at_A": "1",
+      "load_flip_at_P": "1/2",
+      "dressed_at_P": "1"
+    },
+    "zero": {
+      "charges": [
+        "0",
+        "0",
+        "0"
+      ],
+      "sharp": {
+        "weights": [
+          16,
+          0
+        ],
+        "P_D": "1"
+      },
+      "both": {
+        "DD_DY_YD_YY": [
+          64,
+          0,
+          0,
+          0
+        ],
+        "first_dark": "0",
+        "both_dark": "0"
+      },
+      "weak_flip_at_A": "1",
+      "load_flip_at_P": "1",
+      "dressed_at_P": "1"
+    },
+    "shifted": {
+      "charges": [
+        "-3/2",
+        "-9/2",
+        "-6"
+      ],
+      "sharp": {
+        "weights": [
+          8,
+          8
+        ],
+        "P_D": "1/2"
+      },
+      "both": {
+        "DD_DY_YD_YY": [
+          16,
+          16,
+          16,
+          16
+        ],
+        "first_dark": "1/2",
+        "both_dark": "1/4"
+      },
+      "weak_flip_at_A": "1/2",
+      "load_flip_at_P": "1/2",
+      "dressed_at_P": "1"
+    },
+    "opposites": {
+      "charges": [
+        "3/2",
+        "-3/2",
+        "0"
+      ],
+      "sharp": {
+        "weights": [
+          8,
+          8
+        ],
+        "P_D": "1/2"
+      },
+      "both": {
+        "DD_DY_YD_YY": [
+          24,
+          8,
+          8,
+          24
+        ],
+        "first_dark": "1/2",
+        "both_dark": "3/8"
+      },
+      "weak_flip_at_A": "1/2",
+      "load_flip_at_P": "1/2",
+      "dressed_at_P": "1"
+    }
+  },
+  "controls": {
+    "path_copy": {
+      "weights": [
+        8,
+        8
+      ],
+      "P_D": "1/2"
+    },
+    "reversed": {
+      "weights": [
+        4,
+        12
+      ],
+      "P_D": "1/4"
+    },
+    "two_term_halves": {
+      "weights": [
+        24,
+        8
+      ],
+      "P_D": "3/4"
+    },
+    "both_halves": {
+      "DD_DY_YD_YY": [
+        80,
+        16,
+        16,
+        16
+      ],
+      "first_dark": "1/4",
+      "both_dark": "1/8"
+    },
+    "both_copied": {
+      "DD_DY_YD_YY": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "first_dark": "1/2",
+      "both_dark": "1/4"
+    }
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level1",
+  "chartSHA256": "d02c56139de8610b491cad83b7dd126de4d7c5f5a28e0961276d9daff46d7863",
+  "inputs": {
+    "manifest.json": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+    "material/neighbors.u32": "b7a1ad4779a0b600253d398703626c3da3654f3cbd24b0d8df2d2f70d7b7b808",
+    "material/reverse.u8": "466ee738c4cc132183db6445ac4e5ca4850022f0e4cdee7f230731dfa7334674",
+    "material/ports.u8": "909cd04756b9375c84bf5b4da208536f936273e5f9c0f530820185dcb6c35df6",
+    "material/rows.u8": "01741517ec180547959f4bcc4a11a32a1be2b951f77296aede5186b8bbe28d8a",
+    "material/electric.i8": "800c8dcfd295d4d563499861cc39a1fa1d01b77475a44a7733d1ef97a9299b9a",
+    "engine/lss.wasm": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916",
+    "electric-field.js": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6"
+  },
+  "gates": [
+    [
+      10,
+      13
+    ],
+    [
+      11,
+      8
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      18
+    ],
+    [
+      2,
+      5
+    ]
+  ],
+  "initial": [
+    [
+      0,
+      3,
+      -1
+    ],
+    [
+      0,
+      4,
+      2
+    ],
+    [
+      1,
+      3,
+      1
+    ],
+    [
+      2,
+      5,
+      1
+    ],
+    [
+      4,
+      7,
+      -1
+    ],
+    [
+      4,
+      8,
+      3
+    ],
+    [
+      5,
+      7,
+      1
+    ],
+    [
+      8,
+      11,
+      3
+    ],
+    [
+      10,
+      11,
+      -3
+    ]
+  ],
+  "parentRead": -3,
+  "branches": [
+    {
+      "birth": {
+        "left": 4,
+        "right": 5,
+        "amplitudeHalves": 1,
+        "coin": 0,
+        "collar": 2,
+        "changeThirds": 3
+      },
+      "sums": [
+        0,
+        0,
+        -3,
+        -3,
+        1,
+        1,
+        -2,
+        -2,
+        1,
+        1,
+        -2,
+        -2,
+        2,
+        2,
+        -1,
+        -1,
+        1,
+        1,
+        -2,
+        -2,
+        2,
+        2,
+        -1,
+        -1,
+        2,
+        2,
+        -1,
+        -1,
+        3,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "birth": {
+        "left": 5,
+        "right": 4,
+        "amplitudeHalves": -1,
+        "coin": 0,
+        "collar": 2,
+        "changeThirds": 0
+      },
+      "sums": [
+        0,
+        -3,
+        0,
+        -3,
+        1,
+        -2,
+        1,
+        -2,
+        1,
+        -2,
+        1,
+        -2,
+        2,
+        -1,
+        2,
+        -1,
+        1,
+        -2,
+        1,
+        -2,
+        2,
+        -1,
+        2,
+        -1,
+        2,
+        -1,
+        2,
+        -1,
+        3,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "birth": {
+        "left": 4,
+        "right": 5,
+        "amplitudeHalves": 1,
+        "coin": 1,
+        "collar": 2,
+        "changeThirds": 3
+      },
+      "sums": [
+        0,
+        0,
+        -3,
+        -3,
+        1,
+        1,
+        -2,
+        -2,
+        1,
+        1,
+        -2,
+        -2,
+        2,
+        2,
+        -1,
+        -1,
+        1,
+        1,
+        -2,
+        -2,
+        2,
+        2,
+        -1,
+        -1,
+        2,
+        2,
+        -1,
+        -1,
+        3,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "birth": {
+        "left": 5,
+        "right": 4,
+        "amplitudeHalves": -1,
+        "coin": 1,
+        "collar": 2,
+        "changeThirds": 0
+      },
+      "sums": [
+        0,
+        -3,
+        0,
+        -3,
+        1,
+        -2,
+        1,
+        -2,
+        1,
+        -2,
+        1,
+        -2,
+        2,
+        -1,
+        2,
+        -1,
+        1,
+        -2,
+        1,
+        -2,
+        2,
+        -1,
+        2,
+        -1,
+        2,
+        -1,
+        2,
+        -1,
+        3,
+        0,
+        3,
+        0
+      ]
+    }
+  ]
+}

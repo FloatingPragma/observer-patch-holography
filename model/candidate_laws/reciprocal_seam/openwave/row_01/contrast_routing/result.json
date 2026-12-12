@@ -1,0 +1,666 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "collider_paths_sha256": "0356d7f8fad1c3b5b9afbc5b1a2162378e302dfa92dc41bc45114a12abf901cc",
+  "owner_cuts": [
+    [
+      11,
+      8,
+      9,
+      4
+    ],
+    [
+      6
+    ],
+    [
+      7
+    ],
+    [
+      10
+    ],
+    [
+      0
+    ]
+  ],
+  "gates": [
+    [
+      11,
+      8
+    ],
+    [
+      9,
+      6
+    ],
+    [
+      4,
+      7
+    ]
+  ],
+  "strict_branches": [
+    {
+      "coin": 0,
+      "collar": 2,
+      "partner": 4,
+      "active": 5,
+      "amplitude_halves": 1,
+      "probability": "1/4"
+    },
+    {
+      "coin": 0,
+      "collar": 2,
+      "partner": 5,
+      "active": 4,
+      "amplitude_halves": -1,
+      "probability": "1/4"
+    },
+    {
+      "coin": 1,
+      "collar": 2,
+      "partner": 4,
+      "active": 5,
+      "amplitude_halves": 1,
+      "probability": "1/4"
+    },
+    {
+      "coin": 1,
+      "collar": 2,
+      "partner": 5,
+      "active": 4,
+      "amplitude_halves": -1,
+      "probability": "1/4"
+    }
+  ],
+  "common_fixed_word_differences": {
+    "0": [
+      -3,
+      0,
+      0,
+      3,
+      0
+    ],
+    "1": [
+      -3,
+      0,
+      0,
+      3,
+      0
+    ],
+    "2": [
+      -3,
+      0,
+      0,
+      3,
+      0
+    ],
+    "3": [
+      -3,
+      0,
+      0,
+      3,
+      0
+    ],
+    "4": [
+      -3,
+      0,
+      0,
+      3,
+      0
+    ],
+    "5": [
+      -3,
+      0,
+      0,
+      3,
+      0
+    ],
+    "6": [
+      -3,
+      0,
+      0,
+      3,
+      0
+    ],
+    "7": [
+      -3,
+      0,
+      0,
+      3,
+      0
+    ]
+  },
+  "actual_delivery_controls": [
+    {
+      "edges": [
+        [
+          11,
+          9
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "lower_at": 6,
+      "difference": [
+        0,
+        -3,
+        0,
+        3,
+        0
+      ],
+      "colour_difference": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "edges": [
+        [
+          11,
+          8
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "lower_at": 7,
+      "difference": [
+        0,
+        0,
+        -3,
+        3,
+        0
+      ],
+      "colour_difference": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "coherent": {
+    "first": {
+      "active_lower": [
+        {
+          "lower_at": 8,
+          "currents": [
+            3,
+            0,
+            0
+          ],
+          "absolute": [
+            -3,
+            1,
+            1,
+            0,
+            1
+          ],
+          "difference": [
+            -3,
+            0,
+            0,
+            3,
+            0
+          ],
+          "colour_difference": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "conditional_probability": "1/4"
+        },
+        {
+          "lower_at": 8,
+          "currents": [
+            3,
+            1,
+            0
+          ],
+          "absolute": [
+            -2,
+            0,
+            1,
+            0,
+            1
+          ],
+          "difference": [
+            -2,
+            -1,
+            0,
+            3,
+            0
+          ],
+          "colour_difference": [
+            1,
+            -1,
+            0,
+            0,
+            0
+          ],
+          "conditional_probability": "1/4"
+        },
+        {
+          "lower_at": 11,
+          "currents": [
+            0,
+            0,
+            0
+          ],
+          "absolute": [
+            -3,
+            1,
+            1,
+            0,
+            1
+          ],
+          "difference": [
+            -3,
+            0,
+            0,
+            3,
+            0
+          ],
+          "colour_difference": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "conditional_probability": "1/4"
+        },
+        {
+          "lower_at": 11,
+          "currents": [
+            0,
+            1,
+            0
+          ],
+          "absolute": [
+            -2,
+            0,
+            1,
+            0,
+            1
+          ],
+          "difference": [
+            -2,
+            -1,
+            0,
+            3,
+            0
+          ],
+          "colour_difference": [
+            1,
+            -1,
+            0,
+            0,
+            0
+          ],
+          "conditional_probability": "1/4"
+        }
+      ],
+      "active_upper": [
+        {
+          "lower_at": 10,
+          "currents": [
+            0,
+            0,
+            0
+          ],
+          "absolute": [
+            0,
+            1,
+            1,
+            -3,
+            1
+          ],
+          "difference": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "colour_difference": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "conditional_probability": "1"
+        }
+      ]
+    },
+    "second": {
+      "active_lower": [
+        {
+          "lower_at": 8,
+          "currents": [
+            3,
+            0,
+            0
+          ],
+          "absolute": [
+            -3,
+            1,
+            1,
+            0,
+            1
+          ],
+          "difference": [
+            -3,
+            0,
+            0,
+            3,
+            0
+          ],
+          "colour_difference": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "conditional_probability": "1/4"
+        },
+        {
+          "lower_at": 8,
+          "currents": [
+            3,
+            0,
+            1
+          ],
+          "absolute": [
+            -2,
+            1,
+            0,
+            0,
+            1
+          ],
+          "difference": [
+            -2,
+            0,
+            -1,
+            3,
+            0
+          ],
+          "colour_difference": [
+            1,
+            0,
+            -1,
+            0,
+            0
+          ],
+          "conditional_probability": "1/4"
+        },
+        {
+          "lower_at": 11,
+          "currents": [
+            0,
+            0,
+            0
+          ],
+          "absolute": [
+            -3,
+            1,
+            1,
+            0,
+            1
+          ],
+          "difference": [
+            -3,
+            0,
+            0,
+            3,
+            0
+          ],
+          "colour_difference": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "conditional_probability": "1/4"
+        },
+        {
+          "lower_at": 11,
+          "currents": [
+            0,
+            0,
+            1
+          ],
+          "absolute": [
+            -2,
+            1,
+            0,
+            0,
+            1
+          ],
+          "difference": [
+            -2,
+            0,
+            -1,
+            3,
+            0
+          ],
+          "colour_difference": [
+            1,
+            0,
+            -1,
+            0,
+            0
+          ],
+          "conditional_probability": "1/4"
+        }
+      ],
+      "active_upper": [
+        {
+          "lower_at": 10,
+          "currents": [
+            0,
+            0,
+            0
+          ],
+          "absolute": [
+            0,
+            1,
+            1,
+            -3,
+            1
+          ],
+          "difference": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "colour_difference": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "conditional_probability": "1"
+        }
+      ]
+    },
+    "both": {
+      "active_lower": [
+        {
+          "lower_at": 8,
+          "currents": [
+            3,
+            0,
+            0
+          ],
+          "absolute": [
+            -3,
+            1,
+            1,
+            0,
+            1
+          ],
+          "difference": [
+            -3,
+            0,
+            0,
+            3,
+            0
+          ],
+          "colour_difference": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "conditional_probability": "1/4"
+        },
+        {
+          "lower_at": 8,
+          "currents": [
+            3,
+            1,
+            1
+          ],
+          "absolute": [
+            -1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "difference": [
+            -1,
+            -1,
+            -1,
+            3,
+            0
+          ],
+          "colour_difference": [
+            2,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          "conditional_probability": "1/4"
+        },
+        {
+          "lower_at": 11,
+          "currents": [
+            0,
+            0,
+            0
+          ],
+          "absolute": [
+            -3,
+            1,
+            1,
+            0,
+            1
+          ],
+          "difference": [
+            -3,
+            0,
+            0,
+            3,
+            0
+          ],
+          "colour_difference": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "conditional_probability": "1/4"
+        },
+        {
+          "lower_at": 11,
+          "currents": [
+            0,
+            1,
+            1
+          ],
+          "absolute": [
+            -1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "difference": [
+            -1,
+            -1,
+            -1,
+            3,
+            0
+          ],
+          "colour_difference": [
+            2,
+            -1,
+            -1,
+            0,
+            0
+          ],
+          "conditional_probability": "1/4"
+        }
+      ],
+      "active_upper": [
+        {
+          "lower_at": 10,
+          "currents": [
+            0,
+            0,
+            0
+          ],
+          "absolute": [
+            0,
+            1,
+            1,
+            -3,
+            1
+          ],
+          "difference": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "colour_difference": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "conditional_probability": "1"
+        }
+      ]
+    }
+  },
+  "marked_two_colour_move_probability_L_U": [
+    "1/2",
+    "1/2"
+  ],
+  "double_application_restores_every_amplitude": true
+}
