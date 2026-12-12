@@ -1,5 +1,7 @@
 # What the observer's scale reads with the electric field attached
 
+[A compensated transfer on all 63 enlargements](WEAK_CIRCUITS.md) recovers the stationary work within 0.0000038 field units at 27 records. The largest programme needs 18,442 parked exchanges. A common price of the lower cancels.
+
 [A stationary charge on the six-seat ring](WEAK_SECTOR.md) has a circulation inertia of 1.02427 to 1.02460 neutral exposures per squared pitch. Travelling lines with opposite conserved translation labels exclude that value on a common free mass shell.
 
 [A passive release after either stop](WEAK_DRIFTFREE.md) moves charge even with no applied field bias. An exact charge comparison rules out stationary mean charge for every mixture on the same four slots.
