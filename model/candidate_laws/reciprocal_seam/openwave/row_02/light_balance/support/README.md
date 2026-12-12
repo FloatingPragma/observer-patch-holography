@@ -4,6 +4,8 @@
 
 **[The measured correction](PHASE.md)** recovers the stationary difference on each of the five apertures from the arrival rates and the first magnetic response. [Two observers](DISCHARGE.md#which-observers-can-exclude-the-same-explanation-on-all-five-apertures) rule out returning all of it as light from the opening field alone while their charges match the blank.
 
+[One split, two receivers](branches/README.md) · [Radiation on a single contact](ringdown/README.md) · [Reversing a repair](fringe/README.md) · [Placements with no radiation](medium/README.md)
+
 [Receipts](receipts.json) · [Apertures and calculation](measure.py) · [Collider meter](meter.mjs) · [Independent checks](test_support.py) · [Light comparison](../README.md)
 
 ## What is removed?

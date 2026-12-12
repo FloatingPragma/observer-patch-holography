@@ -12,6 +12,9 @@ The common electric release is `20261203-electric-seams-v1`. Each link gives the
 
 | Measurement | Result | Scope |
 |---|---|---|
+| [Undo an ordinary split](../light_balance/support/fringe/README.md) | Two settings at each of two waits recover a stationary difference of −1/12 and predict both readings at a third wait. Moving the other negative changes the gap to +5/84. | The field accounts for the whole difference. A local added price of 1/20 registers. A common price per load cancels. |
+| [Radiation at the opening](../light_balance/support/ringdown/README.md) | Three electric readings recover 1/14 on each of [two transfers](../light_balance/support/branches/README.md), even when the total field changes have opposite signs. | One extra loop defeats the single-frequency check. |
+| [Exchange in a cold medium](../light_balance/support/medium/README.md) | From the least expensive of three placements, two transfers cost 1/12 and 2/21 with no light quanta. | Each leaves a charge deficit at the donor. The ordering depends on which placements the apparatus allows. |
 | [Five exchange phases and the first magnetic readings](../light_balance/support/PHASE.md) | The loop correction recovers the stationary field difference on all five layouts. The fourth loop across 688–691 needs an extra 7/1404. | Removing a negative and three positive readings also changes the supplier. The single and double give identical readings. |
 | [Two observers check the release](../light_balance/support/DISCHARGE.md) | When 1553752664 reads zero and 1553752999 reads −3 thirds, all five closed layouts need at least 1/63 extra work to release that difference as light. | Bound on a field-only supply with the given inventory. |
 | [Two colour hands](../light_balance/clock/README.md) | One extra spectator quantum changes their relative angle by 0.12510 radians. The delivery phase stays at 1/84. | These hand angles alone cannot supply a common elapsed-time comparison. |
