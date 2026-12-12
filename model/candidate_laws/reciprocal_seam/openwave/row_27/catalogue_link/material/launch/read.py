@@ -154,6 +154,16 @@ def readings(V, near, alias):
     assert radius < 0 if (near == 1) != alias else radius > 0
     assert centre < 0 if near == 1 else centre > 0
     assert drag < 0 if near == 1 else drag > 0
+    # Absolute final range is distinct from the strict-minus-parked
+    # contrast. Each final probability is affine in the six visibilities.
+    parked = iv.mpf(4)
+    for leaf in (1, 2, 3):
+        amp = [b * a] + [(w + e * int(leaf == j)) * b * price_phase for j in (1, 2, 3)]
+        prob = sum((t * co(t)).real for t in amp)
+        for i, j in combinations(range(4), 2):
+            prob += 2 * (amp[i] * co(amp[j])).real * V[i, j]
+        parked += (-1 if leaf == near else 1) * prob
+    assert 4 < parked < 5 and 4 < parked + radius < 5
     real_tap = drag * 7 / 849
     imag_tap = -drag * 19 * iv.sqrt(3) / 849
     turn = iv.atan2(imag_tap, 1 + real_tap)
@@ -170,6 +180,8 @@ def readings(V, near, alias):
             x=(-centre - silent + signed) / 2,
             y=(-centre - silent - signed) / 2,
             hops=radius,
+            parked_range=parked,
+            strict_range=parked + radius,
             pilot_write=drag,
             turn_A=turn,
             lag=lag,

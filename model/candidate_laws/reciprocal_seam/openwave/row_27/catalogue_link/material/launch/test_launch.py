@@ -68,6 +68,8 @@ def test_shift_from_unconditioned_exit_populations():
             c, x, y, z0, w = difference(0)
             impact = 2 * (difference(1) - difference(-1))
             est = dict(
+                parked_range=np.dot(case["hops"], bank(0, 0)[:4]),
+                strict_range=np.dot(case["hops"], (bank(1, 0) + bank(0, 0))[:4] / 2),
                 centre=c,
                 x=x,
                 y=y,

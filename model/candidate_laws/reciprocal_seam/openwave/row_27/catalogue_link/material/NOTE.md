@@ -4,7 +4,7 @@
 
 [Calculation](read.py) · [Observer records and bounds](readings.json) · [Independent native exchange check](test_material.py) · [Finite algebra](Star.lean) · [Emitters and work](../../../row_26/catalogue_source/broadcast/NOTE.md) · [Passive transfer and clock calibration](../broadcast/NOTE.md)
 
-The [balanced ordinary opening](launch/NOTE.md) gives two markers at the same contact count. One moves closer to the opening and the other farther away.
+The [balanced ordinary opening](launch/NOTE.md) gives two markers at the same contact count. The opening reduces one marker’s outward spread and increases the other’s.
 
 ## One aperture, no replacement
 

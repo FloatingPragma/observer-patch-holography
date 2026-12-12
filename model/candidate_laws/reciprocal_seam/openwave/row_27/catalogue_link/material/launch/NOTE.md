@@ -1,6 +1,6 @@
-# Does the marked stock move toward the ordinary opening?
+# Does the opening change the spread of a marked stock?
 
-**At one site it moves closer and at the other it moves farther away.** Both sites are four enrolled contacts from the same source. Changing only the length of each material exposure reverses both motions. The centre return probabilities and mean exchange energies are identical under that change. Even the signs of the two optical lags remain fixed.
+**The opening reduces the mean final range at one site and increases it at the other.** Both sites are four enrolled contacts from the same source. Changing only the length of each material exposure reverses both differences. The centre return probabilities and mean exchange energies are identical under that change. Even the signs of the two optical lags remain fixed.
 
 [Opening price](../../../../row_26/catalogue_source/opening/price.py) · [Shared flight](../../opening/read.py) · [Four-owner exchange](../NOTE.md) · [Calculation](read.py) · [Enclosures](readings.json) · [Native path test](test_launch.py) · [Scalar identities](Marker.lean)
 
@@ -23,7 +23,7 @@ The first source increment at the star vanishes. At two the positive branch supp
 
 ## The motion, the clock and the price
 
-The table gives strict minus parked means. A positive marker change means a greater mean range. The lag uses the first changed portion of the pilot as in the [three-contact comparison](../../broadcast/NOTE.md#what-the-receivers-can-infer-in-three-counts). A sees a positive turn when the lag is negative and a negative turn when it is positive. B sees the opposite turn and the same lag.
+The table gives strict minus parked means. All eight final mean ranges exceed the starting range of four. The negative differences mean less outward spread than on the matched parked copies. A positive marker change means a greater mean range. The lag uses the first changed portion of the pilot as in the [three-contact comparison](../../broadcast/NOTE.md#what-the-receivers-can-infer-in-three-counts). A sees a positive turn when the lag is negative and a negative turn when it is positive. B sees the opposite turn and the same lag.
 
 | Centre | Exposure | Marker range, millionths of a hop | Centre return probability, billionths | Mean exchange energy, billionths | Lag, trillionths of a count |
 |---:|---|---:|---:|---:|---:|
@@ -32,7 +32,7 @@ The table gives strict minus parked means. A positive marker change means a grea
 | 1360241223 | $2$ | +37.46 to +38.27 | +10.64 to +108.54 | +12.83 to +122.31 | +14.99 to +111.90 |
 | 1360241223 | $2+2\pi$ | −38.34 to −37.47 | same | same | +2.40 to +37.82 |
 
-The additional comparisons distinguish the marker's motion from a translation of the inventory. **One stock occupies each site throughout.** Counting each site equally gives zero centroid change exactly. For the lower alone put $D=P_X-P_Y$. Its mean range changes by $\Delta P_Z-\Delta D$ at the first star and $\Delta P_Z+\Delta D$ at the second. The [finite identity](Marker.lean) follows from conservation of probability. Each mean shift is inferred from counts on fresh copies. A direct resolution test with range score in $[3,5]$ and $2^{36}$ independent copies per arm has Hoeffding error probability at most $2\exp[-2^{36}(37\times10^{-6})^2/16]<0.006$ for missing half the separation. No such sample bank was taken. The much smaller clock and optical changes are computed enclosures.
+The additional comparisons distinguish the marker's motion from a translation of the inventory. **One stock occupies each site throughout.** Counting each site equally gives zero centroid change exactly. For the lower alone put $D=P_X-P_Y$. Its mean range changes by $\Delta P_Z-\Delta D$ at the first star and $\Delta P_Z+\Delta D$ at the second. The [finite identity](Marker.lean) follows from conservation of probability. Each mean shift is inferred from counts on fresh copies. A direct resolution test with range score in $[3,5]$ and $2^{36}$ independent copies per arm has Hoeffding error probability at most $2\exp[-2^{36}(37\times10^{-6})^2/16]<0.006$ per comparison for missing half the separation. No such sample bank was taken. The much smaller clock and optical changes are computed enclosures.
 
 **There are two prices.** The first exposure writes four units whenever the lower leaves the centre. The sum of the three possible field costs is $2/3$ because the outward readings sum to $-3$ and the magnetic shear sums to zero. Each leaf has probability $|b|^2$ after that exposure, giving mean field work $2|b|^2/3=0.137803635$ for both rates. This is a probe cost. The balanced source does not pay it. Separately the star's exchange energy is the expectation of $\sum_i (I-S_i)/2$, read from the three dressed exchange parities. It starts at $3/2$ and the table gives its change between source preparations on the second exposure. Neither quantity has been identified as rest energy or work per unit of proper time.
 
