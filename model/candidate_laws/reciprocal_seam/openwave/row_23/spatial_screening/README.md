@@ -41,6 +41,49 @@ The largest held exit error is below 4.3 × 10⁻⁸. Through both spacings 1/4 
 
 The [published test](https://github.com/openwave-labs/openwave/blob/97a9d53da034414ddb7b8cc43d15f5793e7b7114/MODELS.md#L127) scores the scale dependence and onset. The effective interaction here depends on scale even at fixed timing and fixed elementary price. A mode-independent elementary charge with this particular mobile polarization explains it. The supplied guide, loading, ground branch and chosen duty cycle need a physical selection before the result would identify the model's own onset. The [inventory comparison](../charged_sectors/README.md) shows why the lowest electrical line of a selected inventory cannot simply be promoted to that scale. A time gap on this loop is also distinct from an independently weighed charged excitation in the vacuum.
 
+## How much electric evolution per exchange?
+
+The spatial experiment uses the
+[stationary charged guide](../../row_02/stationary_recoil_lines/README.md#L9)
+with electric cost E²/18 per exchange action, E in thirds. The
+[earlier release control](../../row_02/charged_recoil_grating/README.md#what-the-electric-field-remembers-during-release)
+also ran E²/36. That uses the coefficient of the
+[c4 field phase](../../../SPEC.md#L44) at κ = 18 with one unit of field
+exposure per exchange action. The clock correspondence is supplied.
+
+This follow-up asks what observers would infer if the second timing were
+used throughout. Recompute the lowest preparation and the gaps. Multiply
+both the electric diagonal and the change during a write by the same
+rate. The price unit of the terminal probe cancels against its parked
+calibration. Keep all ten exchange contacts and the probe schedule fixed.
+The [calculation](exposure.py) evaluates the [weak response](PROOF.md)
+directly on the winding ladder.
+
+| Electric cost | Stored turns | RMS width in hops | First gap | Timed reduction at bins 0, 1, 2 | First half bin |
+| --- | ---: | ---: | ---: | --- | ---: |
+| E²/18 | 0 | 0.759 | 0.690 | .1542, .1319, .0873 | 3 |
+| E²/18 | 1 | 0.992 | 0.397 | .3805, .2940, .1508 | 2 |
+| E²/36 | 0 | 1.017 | 0.424 | .1993, .1511, .0742 | 2 |
+| E²/36 | 1 | 1.284 | 0.253 | .3900, .2598, .0959 | 2 |
+
+At either rate the predicted screening decreases with spatial frequency.
+The shift from bin 3 to bin 2 with one stored turn depends on the exposure
+ratio. In all four cases the static and timed first half bins agree with
+the inverse-width test. These are [numerical predictions](exposure.json).
+The second timing has no separate driven bank here. At the original rate
+the maximum difference from the [recorded](records.json) extrapolated
+prefix responses is below 0.0000036, including both held exits. Each
+prefix can sum several columns. Changing the cutoff from 32 to 56 and
+reflecting the opposite turn change the predicted matrices by less than
+10⁻¹⁰ in the separate checks.
+
+Run from the research repository with NumPy.
+
+~~~sh
+d=model/candidate_laws/reciprocal_seam/openwave/row_23/spatial_screening
+python3 -B "$d/exposure.py" | diff - "$d/exposure.json"
+~~~
+
 ## Replay
 
 From the research repository with NumPy, SciPy and SymPy, use the committed enrolment or add `--archive /path/to/level202-r7904` to the first command.

@@ -1,0 +1,112 @@
+{
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "records_sha256": "620bf61c5ca44bce303efc996aa9fb30c532494107cdfa6a8c6dd4e809ecf988",
+  "cut": 56,
+  "duration": 64,
+  "step": 0.125,
+  "inverse_rise": 0.2,
+  "predictions": [
+    {
+      "electric_rate": 1,
+      "bias": 0,
+      "rms_hops": 0.759331948,
+      "first_gap": 0.68962367,
+      "width_bin": 3,
+      "static_reduction": [
+        0.167072606,
+        0.142192938,
+        0.092697147,
+        0.05411744,
+        0.034875908,
+        0.029491889
+      ],
+      "static_half_bin": 3,
+      "midpoint_reduction": [
+        0.154169711,
+        0.131938486,
+        0.08731207,
+        0.051975102,
+        0.034040055,
+        0.02896217
+      ],
+      "midpoint_half_bin": 3,
+      "maximum_prefix_error": 3.587e-06
+    },
+    {
+      "electric_rate": 1,
+      "bias": 1,
+      "rms_hops": 0.991904031,
+      "first_gap": 0.397405717,
+      "width_bin": 2,
+      "static_reduction": [
+        0.47308489,
+        0.358123173,
+        0.174194211,
+        0.074231541,
+        0.039425304,
+        0.031545246
+      ],
+      "static_half_bin": 2,
+      "midpoint_reduction": [
+        0.380498703,
+        0.293997333,
+        0.150845163,
+        0.068356636,
+        0.037812266,
+        0.030632007
+      ],
+      "midpoint_half_bin": 2,
+      "maximum_prefix_error": 1.172e-06
+    },
+    {
+      "electric_rate": 0.5,
+      "bias": 0,
+      "rms_hops": 1.017203765,
+      "first_gap": 0.424172011,
+      "width_bin": 2,
+      "static_reduction": [
+        0.243462727,
+        0.180517562,
+        0.083811269,
+        0.034472015,
+        0.018193477,
+        0.014595554
+      ],
+      "static_half_bin": 2,
+      "midpoint_reduction": [
+        0.199262012,
+        0.15109227,
+        0.07424295,
+        0.032445656,
+        0.017741967,
+        0.014371022
+      ],
+      "midpoint_half_bin": 2
+    },
+    {
+      "electric_rate": 0.5,
+      "bias": 1,
+      "rms_hops": 1.28420942,
+      "first_gap": 0.252618434,
+      "width_bin": 2,
+      "static_reduction": [
+        0.622322038,
+        0.384477767,
+        0.119473768,
+        0.036538661,
+        0.017718864,
+        0.014102688
+      ],
+      "static_half_bin": 2,
+      "midpoint_reduction": [
+        0.390009932,
+        0.259814969,
+        0.095911745,
+        0.033716554,
+        0.017230386,
+        0.013856315
+      ],
+      "midpoint_half_bin": 2
+    }
+  ]
+}
