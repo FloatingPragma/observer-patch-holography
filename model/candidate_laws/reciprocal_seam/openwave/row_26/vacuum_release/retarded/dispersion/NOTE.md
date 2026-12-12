@@ -1,8 +1,8 @@
 # Does the phase of an interaction predict what moves?
 
-**Two identical colour markers respond inward at all 15 settings.** Read a joint interference phase on copies. Its difference between two placements predicts the leading change in the two velocities within 0.0014% in this simulation. A separate comparison uses each station's own two hands. The hands predict the velocity including the small correction from the order of the contacts.
+**Two identical colour markers respond inward at all 15 settings.** The difference in joint interference phase between two placements gives the leading term in the initial velocity response. The time-order correction stays below 0.0014% of that term in this calculation. A separate comparison uses each station's own two hands. The hands predict the velocity including the small correction from the order of the contacts.
 
-The controls matter. Cross the two connections between a marker and its contacts. That marker's velocity change reverses at unchanged opening work and recoil. The other marker retains its response. An inward inverse-square contribution to a measured velocity is present on this apparatus. A common acceleration of freely moving masses does not follow.
+The controls matter. Cross the two connections between a marker and its contacts. That marker's velocity change reverses at unchanged opening work and recoil. The other marker retains its response. The calculated velocity has an inward inverse-square contribution on this apparatus in the flat-window limit. A common acceleration of freely moving masses does not follow.
 
 [Design](DESIGN.md) · [Gates and mobility](marker.py) · [Local records](marker.json) · [Two time orders](action.py) · [Phases and velocities](action.json) · [Individual hands](hands.py) · [Rates](hands.json) · [Tests](test_action.py) · [Lean](Action.lean)
 
@@ -93,7 +93,7 @@ To justify the error, group by lag first. The envelope correlation after divisio
 
 For a common, effectively flat lag weight the displayed term is $-hG_*W_AW_B w/[2(R^2-1)]$. For an envelope scaled with range the coefficient contains $w(R)-R w'(R)$ to leading order. The negative slope of the nonnegative unimodal window's autocorrelation follows by integrating the overlaps of its centred interval level sets. On a growing plateau with the limit of fixed scaled windows taken first, $w$ tends to one and $R w'$ tends to zero away from the ends. No interchange with the fixed nonzero coupling or infinite clock duration is required.
 
-| Comparisons | $R$ | Measured $V_B$ | Ratio to joint phase prediction | Ratio to leading wave prediction |
+| Comparisons | $R$ | Calculated mixed velocity $V_B$ | Ratio to joint phase term | Ratio to leading wave prediction |
 |---:|---:|---:|---:|---:|
 | 392 | 32 | $-1.362\,10^{-8}$ | 1.00001 | 1.657 |
 | 392 | 63 | $-2.106\,10^{-9}$ | 1.000002 | 0.994 |
@@ -103,7 +103,7 @@ For a common, effectively flat lag weight the displayed term is $-hG_*W_AW_B w/[
 
 For example at 63 and 392 the phases at the two off-diagonal placements are $2.22466\,10^{-7}$ and $2.39312\,10^{-7}$. The two fractional changes in B's operational hand rates are $-6.34674\,10^{-7}$ and $-6.11934\,10^{-7}$ per unit A exposure rate. Multiplying by the idle readings and converting the linear envelope sum to $N$ gives the same velocity. These are changes in accumulated phase per active exposure in a weak comparison. They do not prove a change of an isolated spectral gap.
 
-The phase prediction misses by at most $1.34\,10^{-5}$ in ratio. The simple wave estimate misses by a factor up to 12.51 because it discards the mixed sine contribution. The cosine term alone is within 0.32% of that prediction. The calculation evolves the causal pilot and blank covariance separately. It extrapolates the latter using periods 1536, 2048, 3072 and 4096 with inverse powers 1, 3 and 5. The potential uses the last three periods with powers 2 and 6. Using only the last three covariances with powers 1 and 3 moves the velocity ratios by less than 0.0013% relative. The unextrapolated 2048 covariance can change the result by over 160%. These are numerical sensitivities and simulated ensemble means, without rigorous infinite-plane or sampling error bars.
+The joint phase and the velocity use the same ordered correlations. The relative difference, at most $1.34\,10^{-5}$, measures the diagonal correction within the model. There is no independent sample of landings at the fifteen settings. The separate gate and operator tests check the suggested readout on finite fixtures. The simple wave estimate misses by a factor up to 12.51 because it discards the mixed sine contribution. The cosine term alone is within 0.32% of that prediction. The calculation evolves the causal pilot and blank covariance separately. It extrapolates the latter using periods 1536, 2048, 3072 and 4096 with inverse powers 1, 3 and 5. The potential uses the last three periods with powers 2 and 6. Using only the last three covariances with powers 1 and 3 moves the velocity ratios by less than 0.0013% relative. The unextrapolated 2048 covariance can change the result by over 160%. These are numerical sensitivities and simulated ensemble means, without rigorous infinite-plane or sampling error bars.
 
 ## What is attracting what?
 

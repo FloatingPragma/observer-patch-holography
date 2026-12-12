@@ -1,6 +1,6 @@
 # Row 26 · Newton limit
 
-**Partial on Reciprocal Seam · Expected 🚧.** Two identical markers respond inward in all 15 settings. The joint phase predicts their initial velocity changes within 0.0014%. Swapping one marker’s connections reverses its response at unchanged work and recoil. Establish a common inverse-square acceleration of freely moving masses independent of the marker controls. Derive G without fitting.
+**Partial on Reciprocal Seam · Expected 🚧.** Two markers respond inward in all 15 settings. The time-order correction to the joint phase estimate of velocity stays below 0.0014% in the same calculation. Swapping one marker’s connections reverses its response at unchanged work and recoil. Establish a common inverse-square acceleration of freely moving masses independent of the marker controls. Derive G without fitting.
 
 Both colour markers remain in place during the drive. After it, the timing difference between two hands predicts the velocity of a released marker. The leading inverse-square term has a calculated coefficient for this apparatus. At the nearest setting and longest wait, the full signal is 12.51 times that estimate. A separate mobile neutral band has positive translation mobility and zero static electric stiffness. [Two markers](../row_26/vacuum_release/retarded/dispersion/NOTE.md) · [Mobile group](../row_26/vacuum_release/retarded/dispersion/recoil/NOTE.md) · [Static interaction](../row_26/vacuum_release/retarded/dispersion/lattice/NOTE.md) · [Two material lines](../row_27/phase_source/stationary/dispersion/NOTE.md)
 
@@ -162,7 +162,7 @@ acceleration between the two preparations at `r` and at `2r`: `G_N ΔM_act/r²` 
 
 ## The chain
 
-On the [two-marker preparation](../row_26/vacuum_release/retarded/dispersion/NOTE.md) the [time-order identity](../row_26/vacuum_release/retarded/dispersion/Action.lean) gives a joint phase prediction plus a measured correction for the velocity. Both directions use the same observers and work calibration. Neither the marker work nor the phase alone fixes a freely moving mass. The [stationary comparison](../row_26/vacuum_release/retarded/dispersion/lattice/NOTE.md) also separates the measured electric kernel from an added coupling hypothesis.
+On the [two-marker preparation](../row_26/vacuum_release/retarded/dispersion/NOTE.md) the [time-order identity](../row_26/vacuum_release/retarded/dispersion/Action.lean) gives a joint phase prediction plus a calculated correction for the velocity. Both directions use the same observers and work calibration. Neither the marker work nor the phase alone fixes a freely moving mass. The [stationary comparison](../row_26/vacuum_release/retarded/dispersion/lattice/NOTE.md) also separates the measured electric kernel from an added coupling hypothesis.
 
 The [coded survey](../row_26/vacuum_release/retarded/cold/region/disk/held/NOTE.md) saturates a receiver-count entropy bound to first order. The [finite implication](../row_26/vacuum_release/retarded/cold/region/disk/held/Capacity.lean) shows which radial delay relative to angular signals would preserve this balance at fixed proper volume. The free pilot gives zero for that comparison. Identifying the supporting matter and the proper survey remain separate premises of the Einstein implication.
 
