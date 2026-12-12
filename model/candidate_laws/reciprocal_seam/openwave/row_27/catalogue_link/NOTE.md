@@ -4,6 +4,8 @@
 
 On two other patches [the same assisted source](broadcast/NOTE.md) changes a disjoint clock and a pilot. A [four-owner comparison](material/NOTE.md) lets the same stocks evolve through two exposures with no programmed return. A [single strict opening](opening/NOTE.md) changes the remote readings even at zero net field cost.
 
+A [four-path comparison](geometry/NOTE.md) removes separate station filters. The local change in the stocks predicts what remains. A second pilot bypasses that change and reaches both listeners.
+
 [Reading and replay](read.py) · [Records](readings.json) · [Independent checks](test_link.py) · [Finite algebra](Taps.lean) · [Photon comparison](../../../particles/observer_census/free_modes/photon/DIRECTION.md) · [Flight clocks](../../../particles/observer_census/free_modes/photon/FLIGHT.md)
 
 ## What the stations do

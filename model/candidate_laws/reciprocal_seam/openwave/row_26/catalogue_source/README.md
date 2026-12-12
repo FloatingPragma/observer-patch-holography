@@ -4,6 +4,8 @@
 
 [One ordinary opening](opening/NOTE.md) can pay exactly for its signal from the stationary field. The [first two local phases](opening/PHASE.md) separate the total field change from the size of the transfer even at zero net cost. [Four controlled circulations](broadcast/cooling/NOTE.md) instead reduce the energy of an already confined oscillation.
 
+The [calibrated mode clock](stress/NOTE.md) gives a different work reading. [Seven waits](opening/dilation/NOTE.md) constrain its response to a virtual change in the face weights. In a [six-owner comparison](mobility/NOTE.md) an entire neutral pattern can change address during booked exchanges.
+
 [Catalogue and pair certificate](../../../particles/observer_census/free_field/README.md) · [Independent spatial and temporal calibrations](../../../particles/observer_census/free_field/rest_term/README.md) · [Inputs, readings and bookings](readings.json) · [Finite identities](PairWeight.lean) · [Gravity chain](../NEWTON_GEM_AUDIT.md)
 
 **Can the energy be communicated?** [A local helper](broadcast/NOTE.md) makes the transmitted work depend on that reading. The exterior observers stay outside every operation. A separate [Level 1 test](weights/NOTE.md) recovers radiation work from the receiving pair alone.
