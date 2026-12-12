@@ -2,6 +2,8 @@
 
 Yes, in a specific sense. Place one of four phase labels on a freshly formed pair. Stop all interventions. At a chosen later record two observers at the original addresses compare their return counts. Two other pairs report which end carries charge. **Together they recover information that a replacement which only measured the input and prepared a new pair could not preserve.** This tests a joint matter and electric response. It requires a trusted preparation and a calibrated return detector.
 
+**[One ordinary birth is enough for calibration](ORDINARY.md).** The blank count at 1–3 after one record bounds the best corrected overlap above 0.94474 at all three pairs for every free wait with the stated optical phase convention. At the sampled waits two settings on the ordinary input suffice without that convention, given exact sharp-word retention. The result includes an untouched reference. A more general decoder of the same messages and qubit cannot improve the guarantee.
+
 The three pairs come from the complete Level 1 sphere. The experiment is a **simulated follow-up** with both arms retained. The archived sharp births supply the contacts. Nobody in the archive sent the extra tags. The [Level 202 witnesses](https://ldc.floatingpragma.ai/catalogue.html#witness) answer the separate question of who formed where.
 
 [Plan](DESIGN.md) · [Follow-up after the pilot](CALIBRATION.md) · [Proof and assumptions](PROOF.md) · [Scalar lemmas](Memory.lean) · [Every simulated count](readings.json) · [Independent comparison](check.py)
@@ -40,9 +42,11 @@ From the research repository, with NumPy and SymPy, the sibling Collider and the
 m=model.candidate_laws.reciprocal_seam.openwave.row_04.released_memory
 python3 -B -m "$m.measure"
 python3 -B -m "$m.check"
-python3 -B -m unittest "$m.test_memory"
+python3 -B -m "$m.ordinary"
+python3 -B -m unittest "$m.test_memory" "$m.test_ordinary"
 cd Lean
 lake env lean -j1 -DwarningAsError=true ../model/candidate_laws/reciprocal_seam/openwave/row_04/released_memory/Memory.lean
+lake env lean -j1 -DwarningAsError=true ../model/candidate_laws/reciprocal_seam/openwave/row_04/released_memory/Single.lean
 ~~~
 
 Use `--offline` on the first command when replaying the checked local sphere alone. The count replay uses NumPy's PCG64 and binomial sampler. Check the portable joint comparison and tests on platforms with different sampling libraries. The [receipt](readings.json) identifies the release, manifest, simulator, plans, complete archive and previous echo bank.
