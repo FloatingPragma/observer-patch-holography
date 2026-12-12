@@ -1,5 +1,7 @@
 # One ordinary opening, one return, no booked exchange
 
+**[Can two copies test persistence without selecting launches?](../selection_free/README.md)** Open three pairs on two copies, undo the openings after one comparison and keep every outcome. Exactly one quantum occurs on 2.05384% of attempts. Its probability and its link to the three source records persist through every free wait. Matching ages alone would miss a stopped signal. Compare one fresh copy with one older copy and the difference is already visible after one record. Reset, isolation and a two-copy detector remain supplied.
+
 At the [catalogue receiver 52–56](https://ldc.floatingpragma.ai/catalogue.html#memory), the inferred probability of exactly one quantum in the predicted packet and none elsewhere exceeds **96.56%** on a successful release. The source uses a single calibration setting on fresh copies. It measures how often its opening can be undone after a quarter turn. Neither station needs the addresses of the compensating colours.
 
 This is a prepared signal. **Opening alone**, without a return, gives less than **1.78%** probability of one quantum per attempt at each of these three sources. The radiation then admits a mixture of coherent pulses. The local return and the choice of a successful outcome matter.

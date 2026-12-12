@@ -1,5 +1,12 @@
 # What the 31 OpenWave grades measure
 
+## What remains after the preparation ends?
+
+* **04 · Demonstrated on the radiative packet, expected ⚠️.** [Two-copy interference](row_04/selection_free/README.md) retains all source outcomes and exposes a one-quantum component on 2.05384% of attempts. Its correlation with the three local records survives free evolution. Different ages expose a stopped signal. The calibrated source reset, isolated storage and two-copy receiver are extra apparatus.
+* **13 · Partial, expected ⚠️.** The [direct field replay](row_13/shared_phase/test_direct.py) gives a joint score of 3.710 for the three ordinary openings and 0.977 after one count. [All 486 local switch tests](row_13/shared_phase/README.md) give a joint correlation with the same comparison. The split controls pass too. Shared interaction cannot establish binding by itself.
+* **14 · Partial, expected 🚧.** [Opposite groups](row_14/paired_mass/README.md) reproduce the reversed exterior responses on the same overall inventory. After the local correction the neutral pair costs more even for the least favourable pairing of charge words. The uncorrected sign can reverse. Interaction work and individual rest costs still need separate references.
+* **23 · Partial, expected 🚧.** [Phase and loss controls](row_23/free_response/README.md) distinguish native disappearance from passive loss before a charged opening. The calibrated mean energy response is unchanged. Intrinsic scale dependence and the charged threshold remain open.
+
 ## Which changes survive calibration?
 
 * **04 · Demonstrated on the radiative packet, expected ⚠️.** [One opening and a calibrated return](row_04/passive_origin/README.md) remove the booked exchange. Across 228,228 balanced placements the one-quantum probability exceeds 96.56% conditional on the release flag. The bare opening gives below 1.78% per attempt. A controlled inverse and receiver are supplied.

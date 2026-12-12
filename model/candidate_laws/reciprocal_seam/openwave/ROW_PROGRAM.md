@@ -1,5 +1,10 @@
 # Reciprocal Seam OpenWave row programme
 
+## How can the same records establish more?
+
+1. **13 and 14.** The [joint correlation](row_13/shared_phase/README.md) also appears after the three groups separate. Require the same identified groups and an independent test of their resistance to separation. Use the [opposite partners](row_14/paired_mass/README.md) to separate the measured interaction work from the local costs. Test equal response to a momentum transfer for a body and its opposite before dividing a paired energy by two.
+2. **04 and 23.** Test the [two-copy comparison](row_04/selection_free/README.md) when only a restricted set of receiving contacts is available. Vary the incoming phase at fixed powers. Compare survival, [calibrated transmission](row_23/free_response/README.md) and any measured change in charge response separately. Count missing detector channels and source outcomes.
+
 ## Which missing comparison affects more than one row?
 
 1. **13 and 14.** Use the [three phase comparisons](row_13/free_interaction/README.md) to distinguish a new location from new radiation. Follow an effective signal after release without a prescribed permutation and check for recoil using the same reference on both charge classes. The original singles are fixed even beside fresh strict services. A test of a moving excitation must identify a continuing record across holders. Pair interactions by themselves survive the split controls.

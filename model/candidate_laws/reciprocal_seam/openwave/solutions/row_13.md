@@ -1,5 +1,7 @@
 # Row 13 · Baryons: bound state (p, n)
 
+**[Can three groups develop a joint signal while left alone?](../row_13/shared_phase/README.md)** Three ordinary openings give a joint score of 3.710 after 55,474 free comparisons. If only two stations at a time share a quantum correlation the score cannot exceed 2.83. The same test with local switches passes on all 486 charge and placement cases for the nine holders. Even separated triples pass. A shared field can create the correlation without binding the groups.
+
 **[Can three phase comparisons locate all nine holders?](../row_13/free_interaction/README.md)** Hide the addresses from the analyst. Three changes in the timing of interference identify all nine holders in six simulated cases, including both splits. The detector still needs to know where to act. Even separated groups affect one another. Regrouping the same nine holders reveals an interaction missed by the nine clocks. The records distinguish the controlled moves, while free movement and binding remain open.
 
 **[Can a finite supply pay for every exchange?](../row_13/bounded_drive/README.md)** One external supply design can move all nine stocks together and keep the joint score above 7.999999 out of eight. Placing corrections before and after the move brings the peak mean field work below 8,956 units for both preparations. Both split controls have lower peaks and higher final costs than their intact counterparts. The supply needs precise tuning and a controller. The groups stay in place when the bookings stop.

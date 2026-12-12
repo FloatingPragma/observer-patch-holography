@@ -1,5 +1,7 @@
 # Can three phase comparisons locate all nine holders?
 
+**[Can three groups develop a joint signal while left alone?](../shared_phase/README.md)** Three ordinary openings give a joint score of 3.710 after 55,474 free comparisons. If only two stations at a time share a quantum correlation the score cannot exceed 2.83. The same test with local switches passes on all 486 charge and placement cases for the nine holders. Even separated triples pass. A shared field can create the correlation without binding the groups.
+
 **Yes on six anonymized records with a common calibration.** Leave the three prepared groups alone. Time changes a pointer reading for one group differently depending on the reading of a second group. Three of these differences identify all nine addresses on the 80-holder chart, allowing even internally disconnected alternatives. The three readings suffice to distinguish both commissioned splits from intact groups. A nonzero interaction by itself survives both splits.
 
 [Full signed readings](result.json) · [Replay](measure.py) · [Independent inverse search](test_decode.py) · [Pointer controls](test_phase.py) · [Which other interactions would be visible?](BASIS.md) · [Both weak labels and phase wraps](FLAVOURS.md)
