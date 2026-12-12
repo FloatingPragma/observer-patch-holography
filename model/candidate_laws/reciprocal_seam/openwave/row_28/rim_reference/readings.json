@@ -1,0 +1,85 @@
+{
+ "run": {
+  "level": 4,
+  "seed": 2026120113,
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "archive_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593"
+ },
+ "input_sha256": {
+  "readings.json": "dd3a7cb9f6be9f0aa9049c6fd936d72f61caadb5167bb8401d469ca83177064c",
+  "modular/readings.json": "9f8195b69d3f5e971de57b570549fbff4b800e3972698c953316a3903d78ccc5",
+  "modular/balance/readings.json": "c2e9130c40035ffd88ad8dfca57b942993d1d650065a209156cccf9ab403baef"
+ },
+ "shots": 274877906944,
+ "exposure": "1/2",
+ "error": ".00030",
+ "results": {
+  "uniform": {
+   "counts": [
+    137439217094,
+    137439172301
+   ],
+   "contrast": 1.63e-07,
+   "shift_direction": "unresolved",
+   "minimum_absolute_shift": 0.0,
+   "minimum_peak_joint_slope": 0.0,
+   "minimum_peak_area_residual": 0.0
+  },
+  "local_plus": {
+   "counts": [
+    195836047089,
+    79041952550
+   ],
+   "contrast": 0.424894441,
+   "shift_direction": "down",
+   "minimum_absolute_shift": 0.43525,
+   "minimum_peak_joint_slope": 0.870501,
+   "minimum_peak_area_residual": 0.3482
+  },
+  "local_minus": {
+   "counts": [
+    79041953997,
+    195835561369
+   ],
+   "contrast": -0.424892668,
+   "shift_direction": "up",
+   "minimum_absolute_shift": 0.435248,
+   "minimum_peak_joint_slope": 0.870497,
+   "minimum_peak_area_residual": 0.348199
+  },
+  "parity_sign": {
+   "counts": [
+    195828210648,
+    79050200928
+   ],
+   "contrast": 0.424835924,
+   "shift_direction": "down",
+   "minimum_absolute_shift": 0.435183,
+   "minimum_peak_joint_slope": 0.870367,
+   "minimum_peak_area_residual": 0.348147
+  },
+  "quiet_short": {
+   "counts": [
+    165778704593,
+    109099424218
+   ],
+   "contrast": 0.206198021,
+   "shift_direction": "down",
+   "minimum_absolute_shift": 0.185312,
+   "minimum_peak_joint_slope": 0.370624,
+   "minimum_peak_area_residual": 0.148249
+  },
+  "quiet_long": {
+   "counts": [
+    189695046592,
+    85182945421
+   ],
+   "contrast": 0.380212809,
+   "shift_direction": "down",
+   "minimum_absolute_shift": 0.384186,
+   "minimum_peak_joint_slope": 0.768372,
+   "minimum_peak_area_residual": 0.307348
+  }
+ }
+}

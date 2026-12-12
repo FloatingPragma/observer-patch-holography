@@ -1,0 +1,38 @@
+{
+  "ideal": {
+    "optical": [
+      ".61496897",
+      ".61496898"
+    ],
+    "lapse": [
+      ".62625871",
+      ".62625872"
+    ],
+    "vacuum_per_hand": [
+      ".38512967",
+      ".38512968"
+    ],
+    "max_same_lapse_time": [
+      "3.39655",
+      "3.39656"
+    ],
+    "unit_inner": [
+      ".87408",
+      ".87409"
+    ]
+  },
+  "count_allowance": {
+    "optical": [
+      ".59",
+      ".63"
+    ],
+    "vacuum_per_hand": [
+      ".37",
+      ".40"
+    ],
+    "inverse_lapse_tolerance": ".0004",
+    "time_tolerance": ".0025",
+    "seventh_geometry_upper": ".087",
+    "seventh_geometry_lower": ".11"
+  }
+}
