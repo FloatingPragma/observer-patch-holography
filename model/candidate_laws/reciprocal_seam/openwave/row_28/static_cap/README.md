@@ -1,5 +1,7 @@
 # OW-28 · What does the existing finite proof need?
 
+One [clock on a plate](../record_ball/capacitor/front/PROOF.md) and four intervals would suffice on the static spherical branch. [Timed returns](../record_ball/capacitor/front/README.md) exclude the proposed shell assignment around observer 0. The [two local electrodes](../record_ball/capacitor/local/README.md) still require independent proper clocks and a qualified light path.
+
 The [two-clock charging comparison](../record_ball/capacitor/clocks/README.md) could fix the scale without a radius survey. The [measured cut work](../record_ball/capacitor/cuts/README.md) and integer field durations miss the target under the stated unit conversion.
 
 The [colour comparison](../record_ball/README.md) recovers the exact shape of the area and clock relation on preparations. The [ruler test](../fixed_surface/ceiling/README.md) gives a sufficient sign on physical lengths. The [capacitor test](../record_ball/capacitor/README.md) would avoid a horizon survey with calibrated work and a prompt echo.

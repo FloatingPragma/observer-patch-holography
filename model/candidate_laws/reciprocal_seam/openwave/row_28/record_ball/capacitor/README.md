@@ -1,5 +1,9 @@
 # Can a charge comparison and an echo set the scale?
 
+Calibrated [oblique returns](local/FLIGHT.md) would let one observer predict both Λ and the charging work without an outer clock. [Two distinguishable electrical changes](echo/direction/README.md) leave the polar angles open.
+
+A [timed reply](echo/README.md) and [isolated action](tick/README.md) on the same preparation permit a [test with two clocks](local/README.md). A [single clock with four intervals](front/PROOF.md) can also identify Λ under explicit geometric premises. The [measured surfaces](front/README.md) around observer 0 fail that test.
+
 [Three disjoint exchanges](cuts/README.md) separate one charge without adding a wave. The [fourth work test](layers/README.md) rules out one equally spaced shell interpretation. A [second stationary clock](clocks/README.md) can replace the radius survey under an additional bound.
 
 **One upper bound can force both the scale and the interior curvature.**

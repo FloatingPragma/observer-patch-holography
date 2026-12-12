@@ -1,5 +1,29 @@
 # Minimal experiments named by the row solutions
 
+## How can a replacement escape the first comparison?
+
+[Four tests on fresh preparations](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
+
+* [04 · Can the launch be public?](../row_04/public_signal/README.md) Yes, if the source can test the two alternatives together at the end. On separate copies, ask 32 and 70 to undo the opening or ask 52 and 56 to compare eleven consecutive readings. A timed replacement keyed to the charge can match every distant reading but erases the return at home. A longer comparison limits the share of independent charge and pulse preparations mixed by classical records to less than 0.0187% at eight tested ages. This needs precise calibrated meters and a common process up to the detector choice. A coherent reconstruction acting on both records could pass.
+
+* [13 and 14 · Can a neutral member leave without changing the field?](../row_13/material_loss/README.md) One booked swap destroys the three groups on half the selected attempts while leaving the electric readings and colour signal unchanged. In six further comparisons every material region spanning at most two contacts gives the same statistics for loss and intact relocation. Two reports three contacts apart distinguish the outcomes perfectly. This shows how to detect a lost member. It leaves open whether losing that member costs more work or happens freely.
+
+* [14 · Can a second opening supply the missing mass reference?](../row_14/independent_offset/README.md) An outside companion can hide a price change of 0.050 inside the nine. A separate exchange between 56 and 50 without either companion exposes the change. A longer interaction fools that calibration and fails a separate check at count 12. On a calibrated phase branch, exchanges resolve 3,020 independent combinations of 3,025 site and neighbouring pair costs. Even absolute costs of all balanced preparations miss a constant per signed charge. This leaves the isolated mass order open.
+
+* [23 · Can a relay pass every frequency test and lose the signal?](../row_23/private_transfer/README.md) Yes. Copying which of 27 signals arrived can destroy a superposition. One extra test with a private reversal links all 27. With protected choices and sign averages accurate to one part in a trillion, the inferred chance of preserving any superposition exceeds 94.87%. The same receiver predicts 54 joint transfer rates. An alternative passes all 28 calibration inputs yet changes the results on the 26 reserved tests. All calibrated strengths agree. An intrinsic change with frequency remains open.
+
+## What can observers infer when no work changes hands?
+
+[Four comparisons and the finite clocks](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
+
+* [04 · Can a relay replace a pulse when the appointment is public?](../row_04/private_signal/README.md) Keep the starting side of a transfer private until 52 and 56 commit their readings. A relay that measures the released radiation and makes a replacement can match every average. Even with the arrival time it adds detectable noise. The relay must leave at least 0.007371 excess occupation, against an allowance of 0.00000008. A copy of the initial gradient can reveal the choice. The calibrated receiver and a private source remain essential.
+
+* [13 and 14 · Can three intact groups separate at the same energy?](../row_13/isolated_groups/README.md) After two ordinary openings, exact field energy and ten loads keep the six colour holders connected on two preparations. No collective move can separate three intact groups there. A third preparation allows a split at exactly the same energy. A neutral member can leave at zero field cost and destroy a group. A split can also cost less. The nearest difference on the first preparation is about 0.000000000529. Protection under exact isolation alone cannot establish full binding.
+
+* [14 · Can one pair isolate the part of the price that changes with the nine?](../row_14/isolated_response/README.md) Observers 48 and 44 distinguish six ways to prepare the nine without reading the other opening. Moving a colour from 46 to 69 lowers the extra stationary cost of the neutral pattern by 0.038099 on three backgrounds. A rule reaching two contacts can mimic all six readings. A separate move from 53 to 73 exposes the difference. The comparison leaves a common price per charge undetermined, so the isolated mass order remains open.
+
+* [23 · Can a charge move with no change in total field work?](../row_23/dressed_scale/README.md) Combine two ordinary openings. Either transfer alone changes the total field work. Both can occur together for zero field work in about 23% of all trials. Fluctuations in the full work readings predict all 27 rates on a held preparation. Reversing one opening moves the deepest dip from frequency line 7 to 24. All 26 calibrated strengths are equal. The measured interaction explains the dip without establishing intrinsic running.
+
 **[Can two contacts at a time verify the joint colour signal?](../row_13/colour_selection/collisions/README.md)** After the three odd reports, ask each of two contacts which colour is missing. The joint signal predicts they always name different colours. Four questions in two calibrated settings suffice at exact precision. Every three-question choice leaves alternatives. All 192 lookalikes from the reference test sometimes name the same colour. Repeating one setting under different names can hide these matches. Ordinary repairs alone preserve every independent colour input. This test checks the supplied preparation.
 
 ## Which signals can observers check without reversing the opening?

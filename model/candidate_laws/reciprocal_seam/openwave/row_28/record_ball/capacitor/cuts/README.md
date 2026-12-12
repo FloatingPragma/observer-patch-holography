@@ -1,5 +1,7 @@
 # Can one copy carry a whole charge across a cut?
 
+**Work convention.** The 1/12 below is the quadratic cost of the added field. The [three-contact action test](../tick/README.md) separates it from the work against an absolute Gauss-balanced background. Including that background gives −31/36 and −1/36 for the respective charge changes. A [timed reply](../echo/README.md) uses the first charged patch.
+
 **Yes.** Three disjoint exchanges separate one electric unit. The signed field changes attain the exact minimum work for that separation. There is no need to wait for a wave to leave. A longer route gives the same final stocks and, on one support, the same work and clock readings while adding a wave.
 
 [Source addresses and shot controls](../../catalogue/SOURCES.md) · [Sample](sample.json) · [Replay](read.py) · [Readings](record.json) · [Checks](test_cuts.py)
