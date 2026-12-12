@@ -1,5 +1,7 @@
 # What the observer's scale reads with the electric field attached
 
+[One stored upper and one delivered lower](ORBITAL_BALANCE.md) give two spin readings and two resolved prices under ordinary exchange. An optimal reader given only the lower loses part of the orientation information. Sending both stocks preserves it. A double can replace the lower in this comparison.
+
 On the [15 contacts of the light apparatus](OPEN_RECOIL.md), B compares a negative arrival with a second negative by counting charge outcomes. The comparison resolves a change of exchange sign. The measured initial inertia stays between 1.996 and 2.016 route units across all preparations. Halving the exchange rate doubles it.
 
 The [light and receiver balance](PASSIVE_LIGHT.md) checks both directions on each of the three measured routes. Even with all 26 stationary receiver energies, one incoming quantum misses exact work balance by at least 0.00911 units. The free clock phases give a separate test.
