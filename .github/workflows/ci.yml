@@ -70,8 +70,12 @@ jobs:
         include:
           - part: reciprocal seam rows 1-19
             paths: model/candidate_laws/reciprocal_seam/openwave/row_[01]*
+          - part: reciprocal seam rows 20-26
+            paths: model/candidate_laws/reciprocal_seam/openwave/row_2[0-6]*
           - part: reciprocal seam rest
-            paths: model/candidate_laws/reciprocal_seam '--ignore-glob=*/reciprocal_seam/openwave/row_[01]*'
+            paths: >-
+              model/candidate_laws/reciprocal_seam '--ignore-glob=*/reciprocal_seam/openwave/row_[01]*'
+              '--ignore-glob=*/reciprocal_seam/openwave/row_2[0-6]*'
           - part: other laws
             paths: model/candidate_laws --ignore=model/candidate_laws/reciprocal_seam
           - part: experiments
