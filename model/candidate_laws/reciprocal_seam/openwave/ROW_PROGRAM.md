@@ -1,5 +1,10 @@
 # Reciprocal Seam OpenWave row programme
 
+## Which readings would distinguish the remaining alternatives?
+
+1. **13 and 14.** The [exact separation](row_13/radiation_exchange/PROOF.md) removes radiation as a source of rational stationary work on this chart. Check a released trigger on the six opposite-price assignments against the same charge pattern with the other region unavailable. Use independent recoil of the same group to resolve the [return-price ambiguity](row_14/equal_return/README.md).
+2. **04 and 23.** Use [independent staggered launches](row_04/paired_receiver/README.md) to test relative propagation. A common rotation at both receivers is still invisible. To turn the [spectral limit](row_23/three_openings/README.md) into a test of running, identify the charged onset by a separate measurement. A stronger null by itself supplies no onset.
+
 ## What would advance the four comparisons?
 
 1. **13 and 14.** The [four-seam transfer](row_13/first_change/README.md) isolates the smallest energy exchange. Look for the same 1/18 in an independently observed store. Show a trigger after release and retain a neutral rearrangement as a control. Movement with that supplied gate alone earns no binding credit.
