@@ -1,5 +1,17 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+## Electric counts, work records and moving groups
+
+The [catalogue](https://ldc.floatingpragma.ai/catalogue.html#memory) distinguishes these simulated follow-ups from the archived preparations.
+
+* [04 · Can local electric readings count a travelling quantum?](openwave/row_04/charge_release/electric_count/README.md) On separate simulated Level 1 copies, 26 disjoint pairs compare electric products at four successive waits with a retained reference. After both selections, 0.07337% of preparations, the match with one travelling quantum and no other radiation exceeds 97.23%. Even without the separate phase calibration it exceeds 70.06%. Every net charge on a closed cut stays unchanged.
+
+* [13 · What does the controller remember?](openwave/row_13/work_record/README.md) At equal net field work the joint score stays at most seven on every disconnected placement of either prepared launch. A supplied register balancing only the mean allows a selected positive split above 7.000006. It occurs on 4.5126% of trials after a start signal.
+
+* [14 · Can both moving groups reach the same detector?](openwave/row_14/integer_balance/README.md) A monitored Level 202 ring delivers both moving preparations to the same detector using integer transfers. At full exposure neutral costs 0.188656 more on the ring and 0.311344 less including its connection to the companion. A conserved charge offset reverses the assigned free ordering without changing a reading.
+
+* [23 · Does the coupling change across the travelling frequencies?](openwave/row_23/price_spectrum/README.md) On Level 1, the prices at 52–56 agree with unit relative strength at all 26 frequencies. Equal chances of reading one record early or late alone reduce apparent strength from 0.934 to 0.533 across the band. The separate electric calibration predicts all 171 appointments through record 1,103 for both charges.
+
 ## Distant readings, separation and references
 
 These simulated follow-ups use fresh copies. [Catalogue records and controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/remote-readings.json) keep the launch, selection and detector together.

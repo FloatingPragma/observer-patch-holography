@@ -1,5 +1,7 @@
 # Row 23 · Running coupling
 
+**[Does the coupling change across the travelling frequencies?](../row_23/price_spectrum/README.md)** On Level 1, the prices at 52–56 agree with unit relative strength at all 26 frequencies. Equal chances of reading one record early or late alone reduce apparent strength from 0.934 to 0.533 across the band. The separate electric calibration predicts all 171 appointments through record 1,103 for both charges.
+
 **[Does the free beat fix the onset?](../row_23/free_scale/README.md)** The free Level 4 bridge turns by 1/36 radian per record yet gives one terminal price for all 256 placements of a single visit. Moving two booked swaps together changes the half-response rate from 0.00858 to 0.04320 per record at a fixed unprobed return.
 
 **[What changes an interaction price?](../row_23/two_cut/README.md)** On two Level 4 cuts at rise 0.1 per cycle the broad interaction falls by 3.785% and the fine one rises by 0.0333%. The spatial half point of the signed correction moves from 1.40804 to 0.85754 with unchanged charge profile. Marking the charge erases the response.

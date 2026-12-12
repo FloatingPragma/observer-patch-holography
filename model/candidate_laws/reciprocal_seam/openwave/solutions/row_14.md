@@ -1,5 +1,7 @@
 # Row 14 · Baryons: mass ordering and charge profile
 
+**[Can both moving groups reach the same detector?](../row_14/integer_balance/README.md)** A monitored Level 202 ring delivers both moving preparations to the same detector using integer transfers. At full exposure neutral costs 0.188656 more on the ring and 0.311344 less including its connection to the companion. A conserved charge offset reverses the assigned free ordering without changing a reading.
+
 **[What does the outside charge contribute?](../row_14/common_reference/README.md)** After removing circulating radiation and the outside interaction, the nine-site pair statistic is larger for neutral on both Level 202 layouts. Including the companion, the whole gradient costs less for neutral at all six positions. A common allocation of mean work reverses the inferred rest ordering without changing any reading. [Fixed return control](../row_14/common_reference/floor/fixed/README.md) · With five rings of surrounding readings, every fixed return gives a lower minimum work for neutral. Letting the return depend on the charge record reverses the order of the bounds with four choices. At the fourth return the one-record clock gives neutral minus positive opening work of −5/9 and −35/54.
 
 **[Does the reference follow the group?](../row_14/transfer_clock/README.md)** On two Level 202 layouts moving the same outside probe changes the positive minus neutral transition by −1/6 and zero. Any additive account with one exit price shared across layouts misses at least one reading by 1/24. The reference-subtracted ordering reverses with the track.
@@ -46,7 +48,7 @@ Holding the constituent inventory fixed, the parked lower stock plus the charged
 "Distinguish neutron and proton, obtain a heavier neutron and resolve the positive-core and negative-shell charge
 distribution." [All rows](README.md)
 
-Law: Reciprocal Seam ([specification](../../SPEC.md)). The local grade is **Open**. The [December 10 adjudication](../AUDIT_20261210.md) and the [December 11 detector audit](../AUDIT_20261211.md) distinguish a profile of the prepared neutral candidate from the required neutron profile and intrinsic mass ordering.
+Law: Reciprocal Seam ([specification](../../SPEC.md)). The local grade is **Partial** for the measured profile. The earlier [December 10 adjudication](../AUDIT_20261210.md) and the [December 11 detector audit](../AUDIT_20261211.md) distinguish a profile of the prepared neutral candidate from the required neutron profile and intrinsic mass ordering.
 The row waits for [row 13](row_13.md) (identified constituents).
 
 Two owners measure the same signed charge profile on the previously specified neutral three-tag colour singlet, before and after 58 booked transfers. Both the load and contact-energy centre prescriptions give a positive mean inner charge at all geometric aperture sensitivities and a signed second moment of −1/3 e in squared port ranges. The load rule averages its two equally minimizing centres. Independent physical neutron identification, a proper range scale and the neutron–proton rest-energy ordering are open. [Measured comparisons and controls](../experiments/tagged_profiles/README.md)
