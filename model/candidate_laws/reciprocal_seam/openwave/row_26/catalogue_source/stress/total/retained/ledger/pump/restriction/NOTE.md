@@ -6,6 +6,8 @@
 
 Use the six hidden signed deliveries of the confined source after all four drives, with exactly the same undriven blank. The contacts are from Level 202 release **20261203-electric-seams-v1**, run **level202-r7904**, manifest SHA-256 **c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac**. These are calculated follow-ups on that geometry. No occupation measurements are claimed in the archive.
 
+The [time-window test](band/NOTE.md) keeps flux readings at further appointments on the same rim. They more than double the response. Its growth is incompatible with the tested duration rule.
+
 ## What the receivers can compare
 
 At any matched c3 and c6 wait after launch, the first receiver keeps only the signed electric sum $X=C_0^\top E$ and the flux $\Phi_0$ around face **77348**. Keep the two quadratures

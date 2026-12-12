@@ -1,6 +1,14 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+**[28 · Can the receiver answer?](openwave/row_28/record_ball/recovery/vacuum/ray/reply/README.md)** A simulated reply on a weak arrival changes the sending contact at free counts 4 and 6. The stronger pulse answers first. [Four shared home tags](openwave/row_28/record_ball/recovery/vacuum/ray/recurrence/commits/README.md) give observer 0 and the hand the same gaps of 1, 2 and 3 commits.
+
+**[28 · When does a pulse become detectable?](openwave/row_28/record_ball/recovery/vacuum/ray/first/README.md)** With the declared ground, the two local histories first respond at 2 and 3. A click impossible on the matched blank first becomes possible at 24 in the stated algebra. [A separate calibration](openwave/row_28/record_ball/recovery/vacuum/ray/transfer/ground/scale/README.md) recovers the field setting without the numerical action unit.
+
 **[28 · Can a pulse select one colour?](openwave/row_28/record_ball/recovery/vacuum/ray/transfer/README.md)** In a simulated follow-up to 30004791520251, one weak arrival selects a single lost home colour. Mixing partners preserves the arrival rate and changes the joint loss. The [exterior test](openwave/row_28/record_ball/capacitor/exterior/README.md) also identifies a stored mode invisible at the specified outside contacts.
+
+**[26 · Energy hidden in correlations](openwave/row_26/catalogue_source/transfer/NOTE.md)** In a simulated follow-up at 1553752664, eighteen local mean squares agree across preparations. Comparing loop sums reveals an increase of 0.00317047 on the additive clock. The price of an independent rim message changes. The clamped field result excludes no additional energy in the supports.
+
+**[27 · Which way did the signal travel?](openwave/row_27/catalogue_link/geometry/six/optical/NOTE.md)** After removing station filters, six exchange contacts resolve two independent later responses. The first arrivals and the comparison with stored work give no change in a direct bearing.
 
 ## What does one more observer report settle?
 
@@ -365,6 +373,10 @@ At footprint 79044661257994 the original partner selects a lower input and obser
 [Four disjoint pairs](openwave/row_02/catalogue_balance/LISTENERS.md) reconstruct three charge transfers and check one further reading on the Level 202 charged lead. The same field changes accompany different numbers of negative singles. On [eleven other preparations](openwave/row_02/catalogue_balance/CROSSCHECK.md) the inferred source predicts the later booked receiver’s sign in all eleven cases.
 
 [Four ordinary openings](openwave/row_02/ring_reference/walls/README.md) produce local charges of both signs where neighbouring outcomes differ. Moving a negative boundary through three positions costs the same 27/704 above the uniform pattern. Four boundaries can cost the same as two. The price follows the response between openings.
+
+[Leaving both charges in place](openwave/row_02/enclosure/transport/transfer/spectators/README.md), four probes and two local charge readings recover 355/1008 of stationary field work on the three-face replica. A fifth comparison gives the predicted phase of −41/378 radians even with an incoming wave. The probe phase is insensitive to a common price of either single.
+
+[Opening the surroundings](openwave/row_02/enclosure/transport/transfer/escape/README.md) lets three receivers detect any field displacement initially confined to those faces with unchanged charges within two counts. On the separate ring at 1553777120, [eight equal-work transfers](openwave/row_02/enclosure/transport/transfer/diamond/README.md) rule out the tested regional clock calibration even with arbitrary signed gains on the six links.
 
 [Reversing the moves](openwave/row_02/enclosure/transport/transfer/reciprocal/README.md) on the catalogue lead separates stationary field work from radiation. Nine pairs of simulated transfers predict an increase of 1/28 when 1553752664 delivers to the vacancy at 1553752667. The delivery gives 1/28 and another 1/14 in radiation. This comparison detects a price specific to the receiver. Any common price of the lower cancels.
 

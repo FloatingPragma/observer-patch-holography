@@ -1,5 +1,7 @@
 # Can one loss identify the whole horizon?
 
+[Five sky marks](normalization/README.md) or [eight straight tracks](normalization/INCIDENCE.md) can place points on the horizon under distinct physical assumptions.
+
 **Yes, if two supported clocks and one entropy meter respond to the
 same source on the specified exterior.** One first variation suffices.
 An exact finite loss also works. Neither method needs an absolute mass

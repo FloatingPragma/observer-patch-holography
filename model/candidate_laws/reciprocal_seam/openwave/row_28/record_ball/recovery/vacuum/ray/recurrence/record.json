@@ -1,0 +1,110 @@
+{
+  "phase_ratio_at_1e5_precision": [
+    "119285861/79564122",
+    "238646861/159017463"
+  ],
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r3000",
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "transfer_sha256": "6972bb19a8406d8e60255d755941d44a6e8d03e2ccef8418d81c0ebfe9ca5726",
+  "chart_sha256": "7bbcf703f38dd5a5d26556cb51a6966464fdfc934407ff25dc902d7dd3281bca",
+  "trace_sha256": "a71b1a979ffde4db89ca52dccc89ef3e5367af75c05ffe04e9b40208066e6056",
+  "horizon": 3000,
+  "openings": 64,
+  "scale": 100000000000000,
+  "max_magnitude_milli_floor": 1783,
+  "contacts": [
+    {
+      "edge": 70,
+      "pair": [
+        1597173417,
+        1597173419
+      ],
+      "magnitude": "13/9",
+      "weak_rate_tolerance": null,
+      "age": 2,
+      "multiplicity": 16,
+      "error": "1/5000",
+      "other": {
+        "gap_floor": 56183204996,
+        "age": 2013,
+        "shot": 39
+      }
+    },
+    {
+      "edge": 70,
+      "pair": [
+        1597173417,
+        1597173419
+      ],
+      "magnitude": "137/81",
+      "weak_rate_tolerance": null,
+      "age": 3,
+      "multiplicity": 16,
+      "error": "1/2000",
+      "other": {
+        "gap_floor": 195891342028,
+        "age": 1191,
+        "shot": 32
+      }
+    },
+    {
+      "edge": 51,
+      "pair": [
+        1597173408,
+        1597173411
+      ],
+      "magnitude": "1/27",
+      "weak_rate_tolerance": "1/125000000000",
+      "age": 2,
+      "multiplicity": 32,
+      "error": "1/2000000",
+      "other": {
+        "gap_floor": 147544316,
+        "age": 39,
+        "shot": 83
+      }
+    },
+    {
+      "edge": 1,
+      "pair": [
+        1597173328,
+        1597173456
+      ],
+      "magnitude": "1/243",
+      "weak_rate_tolerance": "1/2500000000000",
+      "age": 3,
+      "multiplicity": 16,
+      "error": "1/4000000",
+      "other": {
+        "gap_floor": 77540813,
+        "age": 1799,
+        "shot": 30
+      }
+    }
+  ],
+  "hands": [
+    {
+      "owner": 1597173411,
+      "rate_scaled": 1445834078223,
+      "exposures_without_action_unit": [
+        "19877182875/10200547328",
+        "552528625/268435456"
+      ],
+      "count": 2,
+      "closest": 1737,
+      "gap_floor": 21152483832
+    },
+    {
+      "owner": 1597173328,
+      "rate_scaled": 3225385702126,
+      "exposures_without_action_unit": [
+        "14910732625/5100273664",
+        "29830857625/9663676416"
+      ],
+      "count": 3,
+      "closest": 1953,
+      "gap_floor": 4753042659
+    }
+  ]
+}

@@ -80,6 +80,8 @@ The bins are simulated with $2^{38}$ independent trials per setting, seed 202612
 
 **Stationarity.** The archived opening selects a phase. Energy is constant while the local signal oscillates. A distinct preparation with the same energy and a uniform phase gives a stationary distribution because each step translates the phase. At $Y=|X_0|\sin\phi/\Omega$ the phase-averaged probability is $[1-V J_0(6|X_0|/(\kappa\Omega))]/2$, where $J_0$ is the Bessel function. The means 0.4749230 and 0.4675180 each exceed their blank by over 0.001. Averaging retains a local energy contrast and removes the clock hand.
 
+A [three-face preparation](transfer/NOTE.md) changes additive field energy at zero first-order cost for all 18 independent diagonal gains. [One and two faces](transfer/region/NOTE.md) test the corresponding entropy and message costs.
+
 ## Can that energy pull an exterior observer?
 
 The pure projected intervention subtracts $Cu\,X_0/(\lambda N)$ from the opening. This fractional change is a mathematical isolation of the mode. The step preserves its support on every admissible exterior completion. For an exterior probe that only writes electric shifts on seams outside the support, every write is orthogonal to $Cu$. Free evolution preserves the separation. In a coherent exchange history the isolated mode therefore has the same evolution on every probe path and drops out of every comparison. This applies to motion and interference composed of those shifts and the fixed free step, provided no path touches the support and all other preparations agree. A probe routed through the source violates the hypothesis, as the arrival test shows.

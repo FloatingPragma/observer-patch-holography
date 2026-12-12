@@ -1,5 +1,7 @@
 # Does the arriving pulse cost a home colour?
 
+[Two phases and a blank](ground/README.md) recover the undisturbed mean shift on the declared vacuum. [One extra blank](ground/scale/README.md) calibrates the electric factor. The [first possible decisive click](../first/README.md) uses only local histories since release.
+
 **Yes, on the centred electric comparison.** The same free pulse that
 Near and Far record can make a weak stock change places. Every such
 arrival rejects a trial. Observer 0 sees a loss in A, with B and the

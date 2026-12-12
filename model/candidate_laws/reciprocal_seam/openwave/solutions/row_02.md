@@ -2,6 +2,10 @@
 
 **Open · expected 🚧.** The [catalogue experiment](../row_02/catalogue_balance/README.md) identifies a negative weak single after a booked transfer. Local probes distinguish one arrival from two even when the two final route readings agree exactly. The energy of the route alone gives no rest energy. The electron, muon and tau labels predict the same records here.
 
+[Leaving both charges in place](../row_02/enclosure/transport/transfer/spectators/README.md), four probes and two local charge readings recover 355/1008 of stationary field work on the three-face replica. A fifth comparison gives the predicted phase of −41/378 radians even with an incoming wave. The probe phase is insensitive to a common price of either single.
+
+[Opening the surroundings](../row_02/enclosure/transport/transfer/escape/README.md) lets three receivers detect any field displacement initially confined to those faces with unchanged charges within two counts. On the separate ring at 1553777120, [eight equal-work transfers](../row_02/enclosure/transport/transfer/diamond/README.md) rule out the tested regional clock calibration even with arbitrary signed gains on the six links.
+
 [Reversing the moves](../row_02/enclosure/transport/transfer/reciprocal/README.md) on the catalogue lead separates stationary field work from radiation. Nine pairs of simulated transfers predict an increase of 1/28 when 1553752664 delivers to the vacancy at 1553752667. The delivery gives 1/28 and another 1/14 in radiation. This comparison detects a price specific to the receiver. Any common price of the lower cancels.
 
 [Opening the neighbouring faces](../row_02/enclosure/transport/transfer/opening/README.md) prevents an exact quiet finish on all 63 tested enlargements of the 1553777120 apparatus. Reversing the probes recovers the stationary field price even on seven faces. The [placement odds](../row_02/enclosure/transport/transfer/weights/README.md) fail a proposed thermal calibration. On [a complete Level 1 chart](../row_02/enclosure/transport/receiver/README.md) an arriving pulse changes a distant return signal while leaving the charge probabilities equal.

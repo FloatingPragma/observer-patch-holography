@@ -1,0 +1,89 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r3000",
+  "manifest": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "ground_sha256": "c6fd49645a32aa6c047c90c19f49f155bfbac172d9d39e85ecbad210e04523a8",
+  "recurrence_sha256": "437e7727f7def05640890918c1fb47f91c67284fbdc5a7660711642ce64029f9",
+  "field_probability_error": "1/2000000000",
+  "phase_error": "9001/1000000000000",
+  "hand_probability_error": "1/100000",
+  "horizon": 3000,
+  "stations": [
+    {
+      "edge": 51,
+      "pair": [
+        1597173408,
+        1597173411
+      ],
+      "owner": 1597173411,
+      "calibration": {
+        "exchanges": 420,
+        "sha256": "0c2e5cb1c4aedccbafab1be7dc502b674c453ef5d6522c52b7c651227b7a79b3"
+      },
+      "rates": [
+        [
+          0.00186889173001,
+          0.16666666666667
+        ],
+        [
+          0.00232080513294,
+          0.15447058447565
+        ],
+        [
+          0.0018695119218,
+          0.16621454713798
+        ]
+      ],
+      "gain": "740740740741/10000000000000",
+      "motion": "-109739369/40000000000",
+      "alpha": 0.00462962963,
+      "field": -0.037037037037,
+      "field_error_bound": 1.26015e-07,
+      "hand": 0.014458340782239,
+      "field_age": 2,
+      "hand_count": 2,
+      "nearest_field_age": 2652,
+      "signed_gap_floor_1e14": 7834730017,
+      "nearest_hand_count": 1737,
+      "hand_gap_floor_1e14": 21152484457
+    },
+    {
+      "edge": 1,
+      "pair": [
+        1597173328,
+        1597173456
+      ],
+      "owner": 1597173328,
+      "calibration": {
+        "exchanges": 440,
+        "sha256": "26afbc291fe6750aa1ccbd110bda5bf34896f798f5685f824145c12793cde361"
+      },
+      "rates": [
+        [
+          0.00189264378302,
+          0.16666666666667
+        ],
+        [
+          0.00234449205236,
+          0.15447234227845
+        ],
+        [
+          0.00189265143861,
+          0.16671689499172
+        ]
+      ],
+      "gain": "740740740741/10000000000000",
+      "motion": "609663161/2000000000000",
+      "alpha": 0.00462962963,
+      "field": 0.004115226337,
+      "field_error_bound": 1.22015e-07,
+      "hand": 0.032253857021266,
+      "field_age": 3,
+      "hand_count": 3,
+      "nearest_field_age": 2024,
+      "signed_gap_floor_1e14": 395481966,
+      "nearest_hand_count": 1953,
+      "hand_gap_floor_1e14": 4753042073
+    }
+  ]
+}

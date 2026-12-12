@@ -4,6 +4,8 @@
 
 [Exact calculation](read.py) · [Weights and error bounds](readings.json) · [Controls](test_six.py) · [Lean](Six.lean) · [Finite-end comparison](../contour/NOTE.md)
 
+The [reciprocal timing experiment](optical/NOTE.md) separates detector delays and isolates two propagation responses. A two-radius survey gives a conditional route to the fixed-volume area.
+
 ## What the observers need
 
 Use a common orthonormal tetrad with signature $(-,+,+,+)$, with the blank beam along $z$. Each direction requires the three matched comparisons of the [Einstein paper](../../../../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex), equations `eq:record-three-estimates` and `eq:static-scalar-decoder`. In the same proper ball compare the entropy slope $s$ to independent material stress, the fixed-volume area slope $a$ to geometry, and their balance. With $\eta>0$, $C=4\pi\ell^4/15>0$, $\kappa=2\pi/\eta=8\pi G_N$, write
