@@ -50,7 +50,7 @@ def boundary(b):
     return tags, [(lo[k], hi[k]) for k in order]
 
 
-def propagate(b, basis, tags, priced):
+def propagate(b, basis, tags, priced, *, waits=WAITS, side=0):
     """Retain exactly the rows contributing to a current or odd reading."""
     if b.energy.min() < -3 or b.energy.max() > 3:
         raise ArithmeticError("Check spectral enclosure")
@@ -58,13 +58,13 @@ def propagate(b, basis, tags, priced):
     h.setdiag(h.diagonal()+priced*b.energy-12)
     h.data /= 15
     a = np.zeros((len(b.words), 4))
-    a[b.positions(0)] = basis[:, None, :]/sqrt(12)
+    a[b.positions(side)] = basis[:, None, :]/sqrt(12)
     r = h@a
-    z = 15*np.asarray(WAITS)
+    z = 15*np.asarray(waits)
     k = np.arange(int(1.5*max(z))+96)
     coeff = 2*(-1j)**(k[:, None] % 4)*jv(k[:, None], z)
     coeff[0] /= 2
-    out = np.zeros((len(WAITS), len(tags), 4), complex)
+    out = np.zeros((len(waits), len(tags), 4), complex)
     for row in coeff:
         keep = a[tags]
         for c0, data in zip(row, out, strict=True):

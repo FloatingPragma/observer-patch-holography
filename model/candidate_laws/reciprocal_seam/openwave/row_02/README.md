@@ -1,5 +1,15 @@
 # Row 2 · Weighing a localized charged component
 
+[Weighing the relay charge on spin deliveries](dressed_charge/WEAK_MIDPOINT.md) leaves the spin signal intact even when the relay records the exact slot and doubles the measured inertia by changing its contacts. The endpoints can carry the correlation.
+
+[A single negative at the relay](dressed_charge/WEAK_RELAY.md) has orbital correlations with the launch reference. Its response to a local push distinguishes two impulse calibrations with identical small-phase slope.
+
+[A gap measured from motion](dressed_charge/WEAK_STAGGER.md) gives .12473 to .12533 exchange units against .124986 to .125019 from a stationary comparison. Flattening the electric price closes this gap on the six contacts.
+
+[Subtracting both endpoint prices](dressed_charge/WEAK_RESOLVENT.md) leaves eight independent response matrices on the spin launch. A single propagation function with fixed couplers cannot reproduce this transfer.
+
+[Three charge readings](dressed_charge/WEAK_ALGEBRA.md) rule out an exactly conserved family partition within the four received directions. Two contacts preserve a sign that the third can change.
+
 [Opposing charge and load pushes](dressed_charge/WEAK_RESPONSE.md) leave a response that changes with the angular preparation even at equal opening work. This excludes a rigid excess over an unchanged background on the tested contacts.
 
 [A six-observer electric push](dressed_charge/WEAK_COAST.md) gives 1.4914 to 1.5093 exchange exposures per squared contact from the impulse and displacement. The packet response depends on the contact gain and recurs on a zero-price triple.
