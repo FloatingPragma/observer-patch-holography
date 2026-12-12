@@ -1,5 +1,9 @@
 # What the observer's scale reads with the electric field attached
 
+The [two-stock recoil comparison](WEAK_RECOIL.md) tests every common weighting of U and L along the receiving axis. Every nonzero choice separates the two orientations, both with and without the one-cell electric reader.
+
+[The one-cell field reader](ORBITAL_FIELD.md) distinguishes the two weak preparations by their magnetic response and by the signal they send after a drive. After subtracting the stored singlet, the added kick curvatures differ at the same energy and slow sign.
+
 [A lower added to a weak singlet](WEAK_ORBITAL.md) gives a weak doublet with both angular signs. Its lowest selected line costs 0.41874 to 0.41899 exchange units relative to leaving the lower at A. A quartet at the same price fails the weak comparison.
 
 The [cyclic drive](ORBITAL_WORK.md) extracts work from every preparation on the original two charged lines. On a different [filled reference](WEAK_BLANK.md), the alternating electric supports exclude a stationary weak singlet at any price.
