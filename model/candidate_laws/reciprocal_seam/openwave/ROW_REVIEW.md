@@ -29,6 +29,10 @@ Six finite studies narrow the next tests without changing a grade. The [five-sta
 
 Separate checks reconstructed the 14 five-site outcomes from registered repairs, enumerated the sharp count changes up to four slots and checked the bound on 100 exact examples. Independent field recurrences and a grounded network solve reproduced the station order. A second recurrence reproduced all 20 echo comparisons. An independent Fourier calculation and a separate inversion of the one-contact readings reproduced the two screening thresholds and the supplied timing ratios. Direct Shannon sums checked both the finite maximum and the zero near 0.398116. All of these tests concern commissioned comparisons or exact finite implications. None supplies an independent free matter law, a charge selection, a physical ruler or a proper area.
 
+## Numerical scope of the mixing test
+
+On [10](experiments/tag_precision/README.md), the probabilities pass their original tolerance but 44 of the 108 historical angle coordinates differ by more than 10⁻¹⁰ degrees from the precision replay. A separate cubic bisection with 84-digit arithmetic confirms that 32 assignments miss three intervals and four miss two. The smallest separation from an interval edge exceeds 0.0396 degrees. This preserves the rejection for the commissioned work tags only.
+
 ## Evidence checks
 
 The reviewers used the [registered law](../candidate.py), specification, [appearance sheets](solutions/README.md), linked papers, Lean implications, receipts and scoped control replays. Replaying producer checks verifies recorded results within their domains. Independent calculations are identified in the linked audits. This assessment includes neither a fresh acquisition nor a rebuild of every Lean module.
