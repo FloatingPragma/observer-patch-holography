@@ -2,6 +2,12 @@
 
 **Two local work readings predict a positive change in the pooled magnetic shell statistic when the source moves from its lowest to its highest colour-uniform mode.** The coefficient comes from the [magnetic survey](../dual/NOTE.md). The same test distinguishes two stationary preparations with equal mean work.
 
+[One bit and two correlated bits](ENTROPY.md) give a shorter test.
+On the three uniform modes a single ordinary exchange parity suffices.
+The pooled entropy of both bits varies even at fixed magnetic response.
+The [three-radius identity](../Cold.lean) tests the proposed stress
+calibration independently of the unknown interior second moment.
+
 ## What the source owners measure
 
 Use the [90-word isolated preparation](../../clock_pair/shield/band/NOTE.md) on the regular chart, including the compensating stocks, minimum fields and c5 reference. On matched copies A measures the sum of all incident odd probabilities, in unit-gap exposure units. All loads agree. Before reading apply a calibrated phase $e^{ik\cdot P}$, with $P=\sum_i Q_i x_i$ the electric dipole in thirds times face pitches. This can be imposed at preparation by a local phase for each charge. No address is read before the comparison. Since each word is neutral, translating the origin leaves $P$ unchanged. The [replay](measure.py) checks a shift by $(19,-37)$.
