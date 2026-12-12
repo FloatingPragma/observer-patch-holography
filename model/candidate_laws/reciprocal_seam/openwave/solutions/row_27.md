@@ -1,6 +1,8 @@
 # Row 27 · Local metric effects
 
-**Open on Reciprocal Seam.** The two Level 202 receivers match 2,199 further sightings at equal rates after two common sightings. In a replay one stationary observer can read both channels and their one-step separation. This calibrates a field clock. A change of proper rate or light travel from the same gravity source remains open. [Two observers and one clock signal](../row_27/catalogue_clocks/README.md)
+**Open on Reciprocal Seam.** Two marked optical routes meet 30° apart. Matched regular paths account for their timing to 0.016 hand radians. Changing the clock drive changes the fractional rate contrast from 4.85 to 77.74 parts per million. The earlier spherical dust result uses a supplied clock and light action. Reciprocal Seam still needs a proper clock or delay and a bent bearing from one gravity source. [Two paths and their bearings](../row_27/pentagon_light/geodesic/README.md) · [Driven clocks](../row_27/pentagon_light/return_clock/README.md) · [The volume test](../row_26/operational_coarea/rotating_rim/README.md)
+
+The two Level 202 receivers match 2,199 further sightings at equal rates after two common sightings. In a replay one stationary observer can read both channels and their one-step separation. This calibrates a field clock. A change of proper rate or light travel from the same gravity source remains open. [Two observers and one clock signal](../row_27/catalogue_clocks/README.md)
 
 At face 429 a second signal component arrives from −12.12° after the direct +30° arrival. Both the phase delay and the bearing contrast change sign with frequency. Measured routes and face gains explain the transfers. Changing the sign correlation of a material source leaves the separately marked light waveform unchanged. [Same energy, different correlations](../experiments/loop_caps/README.md) · [The later signal and its direction](../row_27/pentagon_light/optics/README.md)
 
