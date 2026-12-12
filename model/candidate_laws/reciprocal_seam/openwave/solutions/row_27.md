@@ -1,6 +1,12 @@
 # Row 27 · Local metric effects
 
-**Partial on Reciprocal Seam · Expected 🚧.** The same free pulse leaves six signed transmissions unchanged, including an overlap control. Three bearings sum to 180°. A marked pulse turns and arrives later through persistent cold receivers. Derive a gravitational delay or clock shift and bending from one source and geometry. The free field cone and programmed medium give different readings.
+**Partial on Reciprocal Seam · Expected 🚧.** A marked pulse meeting one charged loop arrives later and turns inward at 18 pitches. The delay reverses under a different filter. Exterior observations alone cannot distinguish this hold. Identify gravitational bending and a delay or clock shift on one geometry independently of the local scattering apparatus.
+
+In the 280-count filter the centroid shifts by 0.00001845 comparisons and the angle by 1.165 microradians. Source reversal retains the effect. Moving the encounter off the magnetic pattern removes it. A finite proof extends the null to adaptive exterior instruments commuting with the held displacement. [Held field and pulse](../row_27/phase_source/stationary/held/NOTE.md) · [Adaptive comparison](../row_26/vacuum_release/retarded/cold/region/disk/held/Capacity.lean) · [Source work](../row_26/vacuum_release/retarded/cold/region/disk/held/loop/NOTE.md)
+
+### Free propagation
+
+The same free pulse leaves six signed transmissions unchanged, including an overlap control. Three bearings sum to 180°. A marked pulse turns and arrives later through persistent cold receivers. Derive a gravitational delay or clock shift and bending from one source and geometry. The free field cone and programmed medium give different readings.
 
 An integer replay gives three 60° corners. A convex equatorial optical triangle around a positive spherical vacuum mass would have an angle deficit. The free chart cannot describe that entire cone by changing clocks alone. A separate mobile-source test suppresses the direct scattered signal of the specified passing beam faster than every inverse power of range. [Triangle](../row_27/phase_source/stationary/direct/triangle/NOTE.md) · [Mobile source](../row_27/phase_source/stationary/direct/NOTE.md) · [Pulse work](../row_26/vacuum_release/retarded/cold/region/disk/NOTE.md)
 
@@ -133,6 +139,8 @@ delivered signal with their local radial markers and find `4μ/b_ray`. Each stat
 
 ## The chain
 
+The [held source identity](../row_26/vacuum_release/retarded/cold/region/disk/held/loop/NOTE.md) and [induction](../row_26/vacuum_release/retarded/cold/region/disk/held/Capacity.lean) give equal probabilities for every adaptive exterior history under the specified commutation conditions. The [loop](../row_27/phase_source/stationary/held/NOTE.md) enters the support and the receiver can distinguish the source. This identifies one material contribution to timing and direction.
+
 The [triangle test](../row_27/phase_source/stationary/direct/triangle/NOTE.md) uses exactly the spatial pulse preparation of OW-26. Its signed response is independent of source work under the linear field step. The optical curvature of the ordinary spherical vacuum exterior gives a strict angle deficit on a convex equatorial patch. This excludes identifying the entire free cone with that optical cone. It does not assign a static mass to the pulse.
 
 **The mechanism, as the papers derive it** ([spacetime paper,
@@ -254,6 +262,8 @@ complete spheres of Levels 3 to 8. None of the six gates is closed on the law's 
 | The optical coefficient `γ = 1` | `gravity-clock-deflection-nonidentifiability`, Partial | Follows from link 6. A lapse alone does not fix it. Light of the declared construction bends past no source on this law, so no `γ` is read | Not addressed |
 
 ## The experiment
+
+**Move the encounter.** The [same loop](../row_27/phase_source/stationary/held/NOTE.md) outside the support sees the pilot with no source contrast. Change the filter on the original encounter to reverse the time shift.
 
 **Six transmissions.** Measure the angles on the same three stations with the source on and off. Moving the transmitter gives opposite changes and delaying the launch changes the time. A [separate beam](../row_27/phase_source/stationary/direct/NOTE.md) tests a compact source with mobile material and a causally accessible path through it.
 
