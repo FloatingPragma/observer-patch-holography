@@ -2,7 +2,7 @@
 
 What can a receiver compare? Planck reports how temperature and polarization vary with angle. The Dark Energy Spectroscopic Instrument (DESI) reports distances in units of an acoustic ruler from pair angles and redshifts. The conditional Observer Patch Holography (OPH) formulas can be compared with those measurements by supplying standard radiation transport and distance conversion. The [Level 202 records](../../../model/candidate_laws/reciprocal_seam/cosmology/public_pairs/README.md) independently measure paired charge changes. No conversion of those changes into sky temperature enters the calculation.
 
-[Results and numerical checks](results.json) · [CMB paper](../../../cosmology/oph_cosmology_finite_source_cmb_program.pdf) · [Inflation paper](../../../cosmology/oph_inflation_without_inflaton_observer_screen_synchronization.pdf)
+[Compare the three fits in the Atlas](https://floatingpragma.ai/experiments/reciprocal-seam-history.html#shared-area) · [Results and numerical checks](results.json) · [CMB paper](../../../cosmology/oph_cosmology_finite_source_cmb_program.pdf) · [Inflation paper](../../../cosmology/oph_inflation_without_inflaton_observer_screen_synchronization.pdf)
 
 ## Can the measured auto-powers predict the signed cross-power?
 

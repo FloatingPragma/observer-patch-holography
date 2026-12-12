@@ -13,7 +13,20 @@ comparison here establishes agreement with all public observations or at
 every physical scale.
 
 The main candidate law of the executable model of OPH is
-[Interval Echo](../../model/candidate_laws/interval_echo/README.md), which runs the contrast-memory law of the
+[Reciprocal Seam](../../model/candidate_laws/reciprocal_seam/README.md).
+Its [paired reports](../../model/candidate_laws/reciprocal_seam/cosmology/public_pairs/README.md)
+establish an electric correlation at matched addresses. Predicting a sky
+correlation from those readings requires the corresponding source, light
+path and angular detector calibration. The [signed Planck comparison and
+joint tilt and vacuum test](../../code/cosmology/public_sky/README.md)
+specify which parts of that inference use standard cosmology. The
+[Atlas](https://floatingpragma.ai/experiments/reciprocal-seam-history.html#shared-area)
+lets the reader compare the predictions with and without the DESI DR2
+distances.
+
+The OpenWave comparison uses
+[Interval Echo](../../model/candidate_laws/interval_echo/README.md),
+which runs the contrast-memory law of the
 reference candidate A-contrast-memory-spherical-v1
 ([specification](../../model/candidate_laws/contrast_memory_spherical_v1/SPEC.md),
 [binding theorem](../../model/candidate_laws/contrast_memory_spherical_v1/PROOF.md)) and gives each observer
@@ -25,8 +38,8 @@ then approximates the joint predictions for a fixed finite set of admissible
 readouts on bounded wave times, up to the source and clock errors. The
 candidate still has to produce the physical inputs for this comparison. The model reproduces particle stability on its
 observers' agreed records. The observables compared below come from the
-theory's conditional maps; deriving them from the model's own records is work
-in progress.
+theory's conditional maps. A derivation from observer records requires the
+physical inputs on the same candidate law.
 
 Two kinds of claim need separate interpretation. Fixing a parameter that a
 standard model leaves free is a testable restriction of that model. Predicting
