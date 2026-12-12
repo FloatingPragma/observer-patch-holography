@@ -1,5 +1,7 @@
 # Can nine birth clocks put the two groups on one energy scale?
 
+**[Can opposite charges remove the price of a companion?](../paired_mass/README.md)** Replace the companion by a set of groups that give the opposite electric readings. The two comparisons use the same inventory. Different ways of pairing the readings can reverse which complete preparation costs more. After removing the local field cost of making each opposite, the neutral pair costs at least 0.134275 more across both layouts. The price includes interactions. Dividing it by two would require equal rest costs for a body and its opposite.
+
 **Nine single-contact calibrations suffice for a whole conversion.** On a fixed set of nine holders the neutral and positive groups exchange one lower weak label with a companion. Two readings one record apart give the signed conversion cost, including the companion. A local clock shift that reverses the result is detected and removed. This works even when individual phases wind around the circle many times.
 
 **One offset survives every clock here.** A common price per signed charge changes the inferred energy of a charged group alone. It drops out of every comparison including the opposite charge. The result establishes a common reference for the transition, leaving the isolated mass ordering open.

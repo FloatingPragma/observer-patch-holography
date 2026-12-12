@@ -1,0 +1,61 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "turn_sha256": "c150794ea9ea4c820af1dc56e39b63e0bbbbe3d62e61664644669b2a21f4871b",
+  "map_sha256": "9d8033e0f6bc6bcdfe1312589db70caa3a9768ecbe0993ffd21549c17aec6031",
+  "centres": [
+    1597150344,
+    1597150392
+  ],
+  "electric": "1/54",
+  "magnetic": "6",
+  "u_squared": "1/972",
+  "area_squared_per_fourth_power_of_light_step": "27/4",
+  "scale": 100000000000000,
+  "hypotheses": [
+    {
+      "map": "thomson_structured_running",
+      "grain": [
+        163097209585889,
+        163097209585890
+      ],
+      "round_trip": [
+        63551570663590,
+        63551570663591
+      ],
+      "planar_tick": [
+        79231398598657,
+        79231398598658
+      ]
+    },
+    {
+      "map": "thomson_structured_running_plus_gauge_width",
+      "grain": [
+        163096824140452,
+        163096824140453
+      ],
+      "round_trip": [
+        63532637706299,
+        63532637706300
+      ],
+      "planar_tick": [
+        79231304975354,
+        79231304975355
+      ]
+    }
+  ],
+  "clock": {
+    "trips": 5350,
+    "shorter": [
+      3398,
+      3399
+    ],
+    "longer": [
+      3400,
+      3401
+    ]
+  }
+}

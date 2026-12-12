@@ -1,5 +1,7 @@
 # Reciprocal Seam OpenWave research
 
+[04 · Can two copies test persistence without selecting launches?](row_04/selection_free/README.md) · [13 and 14 · Can three groups develop a joint signal while left alone?](row_13/shared_phase/README.md) · [14 · Can opposite charges remove the price of a companion?](row_14/paired_mass/README.md) · [23 · Can a charged opening absorb a passing quantum?](row_23/free_response/README.md)
+
 [04 · Can an ordinary opening launch a clean packet?](row_04/passive_origin/README.md) · [13 and 14 · Can three phase comparisons locate all nine holders?](row_13/free_interaction/README.md) · [14 · Can nine clocks put both preparations on one scale?](row_14/common_origin/README.md) · [23 · Can observers measure the price of one charged source?](row_23/charge_origin/README.md)
 
 [04 · Can observers locate the launch without knowing the balancing charges?](row_04/blind_origin/README.md) · [13 and 14 · Can a finite supply pay for every exchange?](row_13/bounded_drive/README.md) · [14 · Does a pulse that reaches the nine make them recoil?](row_14/release_standard/README.md) · [23 · When does the cheapest local charge become visible outside?](row_23/charged_standard/README.md)

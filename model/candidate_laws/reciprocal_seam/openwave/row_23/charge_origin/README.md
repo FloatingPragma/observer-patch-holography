@@ -1,5 +1,7 @@
 # Can three ordinary exchanges price a different charge inventory?
 
+**[Can a charged opening absorb a passing quantum?](../free_response/README.md)** At 10–11 the detector can find no radiation on 1.7728% of attempts. Changing only the phases makes that probability zero even though every frequency has the same power as before. Subtract what the opening emits on an empty input and the mean incident energy comes through in full. A second test with randomized inputs detects hidden loss. A change in intrinsic coupling remains open.
+
 **Yes for additive field work.** Observer 10 and neighbours 11, 13 and 36 can reconstruct the minimum charged field price **1/6** using three comparisons that keep every stock. They never compare a charged preparation directly with an empty one. **No for an unrestricted total cost.** A change proportional to the number of colours is invisible even to a coherent preparation followed by all the tested material detectors. A proposed four-site joint measurement separates the alternatives only with an additional reference.
 
 [What the 267 external bills determine](../charged_standard/README.md) · [OW23](../../solutions/row_23.md) · [Readings](result.json) · [Producer](study.py) · [Independent checks](test_origin.py)

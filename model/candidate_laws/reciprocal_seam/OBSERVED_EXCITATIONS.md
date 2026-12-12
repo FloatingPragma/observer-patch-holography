@@ -1,5 +1,17 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+## Do the released records distinguish persistence, binding and absorption?
+
+[Observer comparisons on fresh copies](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
+
+* [04 · Can two copies test persistence without selecting launches?](openwave/row_04/selection_free/README.md) Open three pairs on two copies, undo the openings after one comparison and keep every outcome. Exactly one quantum occurs on 2.05384% of attempts. Its probability and its link to the three source records persist through every free wait. Matching ages alone would miss a stopped signal. Compare one fresh copy with one older copy and the difference is already visible after one record. Reset, isolation and a two-copy detector remain supplied.
+
+* [13 and 14 · Can three groups develop a joint signal while left alone?](openwave/row_13/shared_phase/README.md) Three ordinary openings give a joint score of 3.710 after 55,474 free comparisons. If only two stations at a time share a quantum correlation the score cannot exceed 2.83. The same test with local switches passes on all 486 charge and placement cases for the nine holders. Even separated triples pass. A shared field can create the correlation without binding the groups.
+
+* [14 · Can opposite charges remove the price of a companion?](openwave/row_14/paired_mass/README.md) Replace the companion by a set of groups that give the opposite electric readings. The two comparisons use the same inventory. Different ways of pairing the readings can reverse which complete preparation costs more. After removing the local field cost of making each opposite, the neutral pair costs at least 0.134275 more across both layouts. The price includes interactions. Dividing it by two would require equal rest costs for a body and its opposite.
+
+* [23 · Can a charged opening absorb a passing quantum?](openwave/row_23/free_response/README.md) At 10–11 the detector can find no radiation on 1.7728% of attempts. Changing only the phases makes that probability zero even though every frequency has the same power as before. Subtract what the opening emits on an empty input and the mean incident energy comes through in full. A second test with randomized inputs detects hidden loss. A change in intrinsic coupling remains open.
+
 ## Which signals survive a change of clock or reference?
 
 [Calibrated comparisons on fresh copies](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
