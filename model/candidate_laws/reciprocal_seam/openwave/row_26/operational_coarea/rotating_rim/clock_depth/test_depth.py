@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 
 import numpy as np
+import pytest
 
 from model.candidate_laws.reciprocal_seam.openwave.row_26.operational_coarea.rotating_rim.clock_depth.measure import (
     N,
@@ -17,6 +18,7 @@ from model.candidate_laws.reciprocal_seam.openwave.row_26.operational_coarea.rot
 DATA = json.loads(Path(__file__).with_name("readings.json").read_bytes())
 
 
+@pytest.mark.collider
 def test_electrical_readings():
     wiring, _ = release(2, 22)
     build, _, _ = collider()

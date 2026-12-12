@@ -3,6 +3,7 @@
 from fractions import Fraction as Q
 import json
 import numpy as np
+import pytest
 from model.candidate_laws.reciprocal_seam.openwave.row_27.phase_source.stationary.clock.transfer import (
     HERE,
     PORTS,
@@ -51,6 +52,7 @@ def test_dark_symmetry():
     assert np.array_equal(sum(4 * p * U[f] for f, p in sides), [12, 0])
 
 
+@pytest.mark.collider
 def test_chart():
     s, meta = setup()
     assert meta["gap"] == DATA["gap"] and meta["paths"] == DATA["paths"]

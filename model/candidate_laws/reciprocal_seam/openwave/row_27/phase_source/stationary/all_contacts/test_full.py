@@ -3,6 +3,7 @@
 from itertools import permutations
 import json
 import numpy as np
+import pytest
 
 from model.candidate_laws.reciprocal_seam.openwave.row_27.phase_source.stationary.all_contacts.measure import (
     HERE,
@@ -75,6 +76,7 @@ def test_control_density():
         assert stencils == [0, u["sign"] if u["tag"] == "charge" else 0, 0]
 
 
+@pytest.mark.collider
 def test_direct_flight():
     from model.candidate_laws.reciprocal_seam.openwave.row_27.phase_source.stationary.all_contacts.bypass import (
         run as bypass,
