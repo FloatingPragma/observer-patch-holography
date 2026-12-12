@@ -1,7 +1,7 @@
 {
   "schema": "oph.active_surface_inventory.v1",
   "generator": "tools/check_axiom_consistency.py --inventory",
-  "surface_count": 5388,
+  "surface_count": 5410,
   "entry_surfaces": [
     "README.md",
     "README_FR.md",
@@ -18001,6 +18001,16 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_14/singlet_impulse/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_14/singlet_impulse/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_18/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -18302,6 +18312,26 @@
     },
     {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_23/incident_modes/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_23/mobile_response/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_23/mobile_response/PROOF.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_23/mobile_response/RAMP_DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_23/mobile_response/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -18866,6 +18896,21 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/operational_coarea/rotating_rim/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/operational_coarea/rotating_rim/PRICE.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/operational_coarea/rotating_rim/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/operational_coarea/star_transport/DESIGN.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -19031,6 +19076,16 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/band_drift/LIMIT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/band_drift/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/clock_gradient/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -19042,6 +19097,26 @@
     },
     {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/energy/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/mesh_limit/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/mesh_limit/LIMIT.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/mesh_limit/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/mesh_limit/curvature/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -19151,6 +19226,11 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_27/pentagon_light/geodesic/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_27/pentagon_light/local_response/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -19162,6 +19242,11 @@
     },
     {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_27/pentagon_light/optics/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_27/pentagon_light/return_clock/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -19472,6 +19557,16 @@
     },
     {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_28/comoving_echo/volume_bridge/overlap.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_28/counted_pool/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_28/counted_pool/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
@@ -19787,6 +19882,21 @@
     },
     {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_28/simpler_route/isolated_owner/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_28/sky_radar/DESIGN.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_28/sky_radar/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_28/sky_radar/WITNESS.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
