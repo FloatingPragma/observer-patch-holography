@@ -61,6 +61,10 @@ def packet(level=13, factor=1, counts='horizon', error='1e-14'):
 
 
 class TestControls(unittest.TestCase):
+    def setUp(self):
+        self.addCleanup(setattr, e.iv, "dps", e.iv.dps)
+        e.iv.dps = 230
+
     def verify(self, plan, held):
         return e.score(plan, held, e.digest(plan))
 

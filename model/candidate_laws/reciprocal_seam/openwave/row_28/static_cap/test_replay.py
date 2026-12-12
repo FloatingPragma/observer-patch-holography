@@ -25,11 +25,14 @@ def eliminate_speed(rows, key):
 
 
 class Independent(unittest.TestCase):
+    @patch.dict(sys.modules)
     def test_rebuild_before_reference(self):
-        sys.path.insert(0, str(replay.LDC))
-        import caps
-
-        sys.path.pop(0)
+        # The light and vacuum instruments both expose a top-level chart.
+        # Use the modules from this instrument and restore prior imports.
+        for name in ("caps", "chart", "control", "screen", "vacuum"):
+            sys.modules.pop(name, None)
+        with patch.object(sys, "path", [str(replay.LDC), *sys.path]):
+            import caps
         original = Path.read_bytes
 
         def blind(p):

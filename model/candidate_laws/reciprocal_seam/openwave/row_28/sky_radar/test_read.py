@@ -3,12 +3,18 @@
 from itertools import product
 import unittest
 
-from mpmath import mp
+from mpmath import iv, mp
 
 from .read import DATA, recover, predict, score, reduce_records, synthetic
 
 
 class SkyRadar(unittest.TestCase):
+    def setUp(self):
+        # Match read.py even when other experiments were imported later.
+        self.addCleanup(setattr, mp, "dps", mp.dps)
+        self.addCleanup(setattr, iv, "dps", iv.dps)
+        mp.dps, iv.dps = 50, 36
+
     def test_nonradial(self):
         # Different timelike two-plane with nonorthogonal spatial coefficients.
         # Build each null pair directly from its central projection. Verify the

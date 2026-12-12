@@ -29,7 +29,9 @@ WEIGHTS = [Fraction(1, 12), Fraction(1, 4), Fraction(5, 12), Fraction(1, 4)]
 
 @pytest.fixture(scope="module")
 def result():
-    return json.loads(json.dumps(fr.run()))
+    # Other experiments set the shared mpmath context during collection.
+    with mp.workdps(80):
+        return json.loads(json.dumps(fr.run()))
 
 
 @pytest.fixture(scope="module")
