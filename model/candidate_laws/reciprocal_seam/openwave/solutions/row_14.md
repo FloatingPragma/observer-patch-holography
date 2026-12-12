@@ -1,5 +1,7 @@
 # Row 14 · Baryons: mass ordering and charge profile
 
+On two commissioned repairs the variance of the signed electric readings forces a neutral target's closest two groups to carry +e/3 together and the third to carry −e/3. With the same nine range anchors, resolving the individual sites changes the sign of the charge moment on 519 of 537 Level 1 layouts and all 14 surveyed Level 202 layouts. The electric work difference from the charged partner lies entirely on the outside probe link. [Charge cuts, resolution and the work of the probe](../row_14/partner_profile/README.md) · [Finite implication](../row_14/partner_profile/Profile.lean)
+
 Independent electric readings measured the work in the link to a charged companion. Subtracting that work from a material transition gave about −0.108 exchange units at two separations. Adding one measured third of winding flux reversed the internal energy difference to about +0.422. [Which energy belongs to the transition?](../row_14/companion_spectroscopy/README.md)
 
 Three neighbouring regions of a neutral Level 202 preparation read −⅓, +⅔ and −⅓ of the reference charge on about 81% of trials. About 19% gave patterns outside every placement of three point charges with those values. A grouped reference passed on every trial. [Can three charge readings identify a neutron?](../row_12/resolved_charge_apertures/README.md)

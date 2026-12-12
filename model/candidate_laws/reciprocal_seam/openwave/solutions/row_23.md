@@ -1,6 +1,8 @@
 # Row 23 · Running coupling
 
-**Well-posed on observer records.** Official requirement ([OW-23](../../../../evaluation/openwave_criteria.json)):
+**Two colours on one ring.** Observers 1557806850 and 1557806145 can compare the final addresses of two colour tags. After calibrating single-tag motion, one contact strength predicts every displacement at seven probe settings. The effective scattering coefficient decreases from 2.610058 to 1.207107 between resolutions 1/4 and 4 in exchange units. At setting 2 the chance of finishing three bonds apart is 0.052830. Keeping the coefficient at its setting-1 value predicts 0.055446. Repeated encounters account for the difference. A fixed microscopic exchange suffices. [Experiment, controls and finite implication](../row_23/colour_scattering/README.md)
+
+**Observer comparison.** The [published test](https://github.com/openwave-labs/openwave/blob/97a9d53da034414ddb7b8cc43d15f5793e7b7114/MODELS.md#L127) permits another route to the reading under [the answer on issue 783](https://github.com/openwave-labs/openwave/issues/783#issuecomment-7554634690). The [local requirement](../../../../evaluation/openwave_criteria.json) reads
 "Resolve a coupling that changes with measurement scale, including the onset near the physical core radius."
 [All rows](README.md)
 
@@ -8,14 +10,14 @@ Law: Reciprocal Seam ([specification](../../SPEC.md)), release `20261203-electri
 no Reciprocal Seam result for OW-23. The [exact test of the colour-endpoint premise](../premises/fractional_endpoints/README.md)
 read no coupling.
 
-Exactly three settled colour tags give 82, 55 and 12 admitted collars at 7, 12 and 19 owners on the complete Level 2 shot zero. Neither tested colour-sector weight yields a common heat parameter at any size. No centre retains the same triple at both extreme sizes. A calibrated running coupling remains open. [Measured comparisons and controls](../experiments/tagged_profiles/README.md)
+Exactly three settled colour tags give 82, 55 and 12 admitted collars at 7, 12 and 19 owners on the complete Level 2 shot zero. Neither tested colour-sector weight yields a common heat parameter at any size. No centre retains the same triple at both extreme sizes. The separate [collar comparison](../row_23/collar_scales/README.md) resolves no nonzero slope over 2, 7 and 19 owners. [Measured comparisons and controls](../experiments/tagged_profiles/README.md)
 
 ## The observation
 
 Electromagnetism: the fine-structure constant read at zero momentum transfer (electron g − 2, atom-recoil
 interferometry) is about 1/137.036; read from Bhabha and muon-pair cross sections at the Z pole it is about 1/128
 (1/α_em(m_Z) = 127.95,
-[gauge paper L1337-1339](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1337)).
+[gauge paper L1387-1389](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1387)).
 The strong coupling read from hadronic τ decays near 1.8 GeV, from scaling violations in deep inelastic scattering,
 from event shapes and the hadronic Z width at 91 GeV, and from jets at TeV energies falls with the momentum transfer;
 the world average is α_s(m_Z) = 0.1180(9) (same lines). The instruments are luminosity monitors, calorimeters and
@@ -30,12 +32,12 @@ ratios differ beyond geometric dilution, form factor and instrument bandwidth.
 ## The chain
 
 1. **proved** Finite matter image,
-   [flagship `thm:matter-image`, L2121-2141](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2121);
+   [flagship `thm:matter-image`, L2118-2138](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2118);
    Lean [`selection_unique`](../../../../../Lean/Screen/ExteriorSelection.lean#L101). Gives the representation content
    of one generation. On the law the module is **declared** ([row 12](row_12.md), link 1).
 2. **open** Family count: PR-36 (Partial), gauge paper
-   [`prop:generation-window`, L1238](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1515)
-   and [`prop:band-selection`, L1261](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1537).
+   [`prop:generation-window`, L1550](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1550)
+   and [`prop:band-selection`, L1572](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1572).
    The sign in link 3 needs at most eight families, not exactly three.
 3. **standard** One-loop slopes from the representation indices: Lean
    [`representation_indices`](../../../../../Lean/Screen/RGRepresentationFrontier.lean#L46) (per-copy indices 2, 2,
@@ -45,23 +47,23 @@ ratios differ beyond geometric dilution, form factor and instrument bandwidth.
    one-loop formula is imported, as the file header states. b₃ < 0: asymptotic freedom (Gross and Wilczek, Politzer,
    1973). b_Y > 0: the electric coupling grows at short distance by vacuum polarization (Uehling 1935).
 4. **declared** The coupling chain of the gauge paper
-   ([L1333-1354](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1333)):
+   ([L1384-1404](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1384)):
    from 1/α_U = 24.3166 at M_U = 2.4736 × 10¹⁶ GeV with slopes (33/5, 1, −3) it gives α_s(m_Z) = 0.11834,
    sin²θ_W(m_Z) = 0.23074 and 1/α_em(m_Z) = 128.31 against the measured 0.1180(9), 0.23122 and 127.95. The hypercharge
    slope, the factor P^{2/3} in M_U and the collar weights are declared, and "the chain is not derived". Register PR-37
    (Open).
 5. **proved** Edge-sector law,
-   [gauge paper `thm:edge-sector-law`, L1789-1800](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1789):
+   [gauge paper `thm:edge-sector-law`, L1824-1835](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1824):
    on a collar the sector frequencies are p_R = d_R e^{−tλ_R}/Z. With the two-dimensional Yang-Mills identification
    t = g²A/2, an observer reads g²_ent = 2t/A from frequencies on a collar of area A. The Casimir log-gap ratios
    Δ₈/Δ₃ = 9/4 and Δ₆/Δ₃ = 5/2 are parameter-free checks
-   ([L1749-1763](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1749)).
+   ([L1875-1888](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1875)).
    Hypotheses: A1-A3, the fixed-cutoff overlap-gauge realization, a quasi-local local-Gibbs generator, EH-1 (the edge
    generator is the group Laplacian, a declared input) and EH-2 (the one-sided algebra). The S₃ plaquette
    counterexample
-   ([L1768-1784](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1768))
+   ([L1889-1905](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1889))
    shows that gauge symmetry alone does not give EH-1. No Lean module.
-6. **open (first open link)** One interaction of the law whose strength observers read at two calibrated scales.
+6. **Open for a physical gauge interaction.** The material exchange meter gives a strength at several probe scales.
    What the law's records give: (a) the charge read on a closed cut equals the enclosed charge on every contour
    ([`isolated_endpoint`](../row_12/StringEndpoint.lean#L55)), and no tested transition changes matter amplitudes with
    the incoming field (PR-161 Open), so no polarization dressing enters the electric records; (b) the colour contrast of
@@ -69,9 +71,7 @@ ratios differ beyond geometric dilution, form factor and instrument bandwidth.
    ([colour string tests](../row_12/colour_string_tests/README.md)), a form factor with onset at one contact; (c)
    native unselected colour pairs give antisymmetric weight 0.3304 [0.30525, 0.35556]
    ([row 12, L52](../row_12/README.md)), the multiplicity value 1/3 within its interval. Read through link 5 this is t
-   between −0.065 and +0.049 at one-contact scale, a diagnostic only, since EH-1 is not yet shown on the law. No registered
-   link record depends on colour; whether a colour coupling on this law, such as the material meter's contact exchange
-   or the edge-sector coupling, changes with probe scale is not yet shown.
+   between −0.065 and +0.049 at one-contact scale, a diagnostic only, since EH-1 is not yet shown on the law. The [two-tag experiment](../row_23/colour_scattering/README.md) establishes a scale-dependent scattering coefficient of the commissioned exchange meter. Reading that response as a physical gauge coupling requires a separate identification.
 7. **open** Scale calibration: a collar area from owner count times the calibrated cell area (PR-17 Open), or a
    momentum from phase across ranged ports (PR-160 Partial; the ruler of rows 20 and 29).
 8. **standard** With links 5 to 7 on one interaction, the one-loop law of link 3 predicts the coupling at a held third
@@ -100,6 +100,8 @@ ratios differ beyond geometric dilution, form factor and instrument bandwidth.
 
 ## The experiment
 
+On the Level 202 ring two separate copies receiving identical booking lists match every sharp tag position. Keeping signed order separates a reflecting contact. A coherent comparison on the same ten bonds gives an X and Y sign product of −0.431740 at half an exchange exposure. Copying the order or using the classical list gives zero. A supplied coherent selector predicts the signed parity at separation three on the held settings. The [finite bounds](../row_23/colour_scattering/Contact.lean) use the [two order comparisons](../row_23/colour_scattering/orders.json) and cover instantaneous reflection and loss. A coherent common drive and a joint interaction can give the same records. [Independent comparison of references](../row_23/scattering_check/README.md)
+
 **E23, links 5 to 7: the edge-sector coupling on collars of three sizes.** Preparation: the complete Level 2 sphere of
 the release (manifest SHA-256 `1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594`), settled by ordinary
 service. Collars fixed before any colour read: scale A one contact (two owners sharing a seam), scale B a home and its
@@ -127,12 +129,4 @@ collar area or a momentum, and the scale at which it changes is set by which sec
 
 ## Answer to OpenWave
 
-The row asks for a coupling that changes with probe scale and starts to change at a core radius. In an OPH universe an
-observer reads a coupling as a ratio of records, such as colour-sector frequencies on a collar of calibrated area, and
-compares it at two resolutions. Proved: the edge-sector law that turns such frequencies into a coupling, under its
-declared hypotheses. Standard, with the one-loop formula imported: the slopes of the matter content, whose negative
-colour slope is asymptotic freedom. Declared: the paper's coupling chain, which gives α_s(m_Z) = 0.11834 against
-0.1180(9). Not yet shown on Reciprocal Seam: a coupling read at two calibrated scales; its native colour pairs sit at
-the multiplicity value, and its electric charge on closed cuts equals the enclosed charge at every size. A reading of
-the row places the onset at the radius of a particle core. The solution does not adopt it: in ordinary field theory the
-onset is set by the lightest charged pair.
+The ten-owner exchange experiment gives an effective coupling that changes with the probe resolution and predicts a separate detector reading. The scale comes from the single-tag exchange meter and the retained relative modes. The elementary contact acts on one bond. Interpreting this as a gauge coupling with an independently identified onset in physical units is open. The settled collar experiment gives no resolved variation. The one-loop coefficients in the gauge argument use an imported formula.

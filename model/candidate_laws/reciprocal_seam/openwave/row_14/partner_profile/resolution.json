@@ -1,0 +1,124 @@
+{
+  "readings_sha256": "8c445d0ffb2a2f9395aa485d76f61f159a4872f749b470ef455d171908fce67d",
+  "design_sha256": "1fe7ef6d3d074cd6f7368aac95b8e93501abdb2ff2e0ed8e2ccd5eb9b37d5800",
+  "level1": {
+    "anchors_then_charge_sites": {
+      "three/three": {
+        "all_layouts": 537,
+        "direct_negative": 537,
+        "permits_negative": 537,
+        "negative_for_some_pairing": 537
+      },
+      "three/nine": {
+        "all_layouts": 537,
+        "direct_negative": 49,
+        "permits_negative": 49,
+        "negative_for_some_pairing": 49,
+        "direct_positive": 488,
+        "excludes_negative": 488
+      },
+      "nine/three": {
+        "all_layouts": 537,
+        "direct_negative": 537,
+        "permits_negative": 537,
+        "negative_for_some_pairing": 537
+      },
+      "nine/nine": {
+        "all_layouts": 537,
+        "direct_positive": 519,
+        "excludes_negative": 519,
+        "negative_for_some_pairing": 18,
+        "direct_negative": 18,
+        "permits_negative": 18
+      }
+    },
+    "negative_ray_examples_full_resolution": {
+      "three": {
+        "ABCP": [
+          0,
+          4,
+          9,
+          37
+        ],
+        "moments_times_three_anchor_count": [
+          1,
+          -20,
+          25
+        ],
+        "integer_ray": [
+          -25,
+          26,
+          -1
+        ]
+      },
+      "nine": {
+        "ABCP": [
+          6,
+          9,
+          21,
+          62
+        ],
+        "moments_times_three_anchor_count": [
+          -26,
+          25,
+          118
+        ],
+        "integer_ray": [
+          -118,
+          92,
+          26
+        ]
+      }
+    }
+  },
+  "level202": {
+    "anchors_then_charge_sites": {
+      "three/three": {
+        "all_layouts": 14,
+        "direct_negative": 14,
+        "permits_negative": 14,
+        "negative_for_some_pairing": 14
+      },
+      "three/nine": {
+        "all_layouts": 14,
+        "direct_negative": 2,
+        "permits_negative": 2,
+        "negative_for_some_pairing": 2,
+        "direct_positive": 12,
+        "excludes_negative": 12
+      },
+      "nine/three": {
+        "all_layouts": 14,
+        "direct_negative": 14,
+        "permits_negative": 14,
+        "negative_for_some_pairing": 14
+      },
+      "nine/nine": {
+        "all_layouts": 14,
+        "direct_positive": 14,
+        "excludes_negative": 14,
+        "negative_for_some_pairing": 0
+      }
+    },
+    "negative_ray_examples_full_resolution": {
+      "three": {
+        "ABCP": [
+          1557806850,
+          1557806862,
+          1557806144,
+          1557804672
+        ],
+        "moments_times_three_anchor_count": [
+          -20,
+          1,
+          25
+        ],
+        "integer_ray": [
+          -25,
+          5,
+          20
+        ]
+      }
+    }
+  }
+}

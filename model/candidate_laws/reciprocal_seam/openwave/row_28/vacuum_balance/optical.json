@@ -1,0 +1,178 @@
+{
+  "optical_sha256": "15c5673aabad089f6fb9a123dee63554f8dbc42b41b55cc5a4a04f54d4b8ac34",
+  "corners": [
+    29,
+    12,
+    5,
+    5,
+    6,
+    6,
+    5,
+    6,
+    5,
+    6,
+    5,
+    24,
+    5,
+    17,
+    11,
+    12,
+    6,
+    11,
+    11,
+    6,
+    5,
+    12,
+    6,
+    6,
+    6,
+    6,
+    6
+  ],
+  "rows": [
+    {
+      "owners": [
+        1,
+        3
+      ],
+      "registered": {
+        "verdict": "below thermal floor",
+        "ground": [
+          0.004931968117,
+          0.004931975271
+        ],
+        "min_thermal": 0.004932335014,
+        "observed": [
+          0.004931941546,
+          0.004932001843
+        ],
+        "exclusion_margin": 3.33171e-07
+      },
+      "thermal": {
+        "verdict": "outside ground prediction",
+        "ground": [
+          0.004931968117,
+          0.004931975271
+        ],
+        "min_thermal": 0.004932335014,
+        "observed": [
+          0.004932434549,
+          0.004932494846
+        ],
+        "exclusion_margin": -1.59832e-07
+      },
+      "step_quarter": {
+        "verdict": "outside ground prediction",
+        "ground": [
+          0.003698975204,
+          0.003698982338
+        ],
+        "min_thermal": 0.003699250376,
+        "observed": [
+          0.002681288134,
+          0.002681348296
+        ],
+        "exclusion_margin": 0.001017902081
+      },
+      "marked": {
+        "verdict": "inconclusive"
+      }
+    },
+    {
+      "owners": [
+        10,
+        11
+      ],
+      "registered": {
+        "verdict": "below thermal floor",
+        "ground": [
+          0.00814675408,
+          0.008146765924
+        ],
+        "min_thermal": 0.008147127205,
+        "observed": [
+          0.008146729756,
+          0.008146790247
+        ],
+        "exclusion_margin": 3.36958e-07
+      },
+      "thermal": {
+        "verdict": "outside ground prediction",
+        "ground": [
+          0.00814675408,
+          0.008146765924
+        ],
+        "min_thermal": 0.008147127205,
+        "observed": [
+          0.008147237485,
+          0.008147297976
+        ],
+        "exclusion_margin": -1.70771e-07
+      },
+      "step_quarter": {
+        "verdict": "outside ground prediction",
+        "ground": [
+          0.006110064103,
+          0.006110075899
+        ],
+        "min_thermal": 0.006110343947,
+        "observed": [
+          0.004412593644,
+          0.00441265391
+        ],
+        "exclusion_margin": 0.001697690038
+      },
+      "marked": {
+        "verdict": "inconclusive"
+      }
+    },
+    {
+      "owners": [
+        25,
+        66
+      ],
+      "registered": {
+        "verdict": "below thermal floor",
+        "ground": [
+          0.009318455469,
+          0.00931846903
+        ],
+        "min_thermal": 0.009319025787,
+        "observed": [
+          0.009318431969,
+          0.00931849253
+        ],
+        "exclusion_margin": 5.33257e-07
+      },
+      "thermal": {
+        "verdict": "outside ground prediction",
+        "ground": [
+          0.009318455469,
+          0.00931846903
+        ],
+        "min_thermal": 0.009319025787,
+        "observed": [
+          0.009319188386,
+          0.009319248948
+        ],
+        "exclusion_margin": -2.2316e-07
+      },
+      "step_quarter": {
+        "verdict": "outside ground prediction",
+        "ground": [
+          0.006988839938,
+          0.006988853436
+        ],
+        "min_thermal": 0.006989267676,
+        "observed": [
+          0.005029693141,
+          0.005029753444
+        ],
+        "exclusion_margin": 0.001959514233
+      },
+      "marked": {
+        "verdict": "inconclusive"
+      }
+    }
+  ]
+}

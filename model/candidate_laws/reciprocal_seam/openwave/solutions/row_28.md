@@ -1,5 +1,7 @@
 # Row 28 · Cosmological constant
 
+On the complete Level 1 sphere, observers 1 and 3 compared two settings of their joint echo after one tick. Four independent optical pulses predicted the interference loss. The computed probabilities agree with the declared ground reference. On this calibrated channel all three pairs exclude a thermal reference with inverse temperature up to 21 records, including the small-sphere horizon analogue of 20.246. The comparison allows an error of 10⁻⁸ per conditional hit probability. It tests the field reference and clock together. The physical horizon of a Level 202 observer needs its own identification. [Can a pair tell which vacuum its clock sees?](../row_28/vacuum_balance/README.md)
+
 Four loop launches and 27 electric readings determined the relative optical weights of all 27 faces on the Level 1 sphere. Those weights predicted 2,415 readings on different launches. Observer 0 then timed a six-tick round trip to observer 33. [Can four electric loops measure an area and predict a distance?](../row_28/optical_area/README.md)
 
 On the complete Level 1 sphere, observers 0 and 3 calibrated a clock for a two-face cap using one standing pulse. It predicted the fourth seam reading on that pulse. A different pulse with identical initial cap data gave a disjoint reading. [What must two neighbours compare to predict their next reading?](../row_28/cap_modular_clock/README.md)
