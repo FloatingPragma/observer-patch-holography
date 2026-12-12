@@ -1,5 +1,7 @@
 # What the observer's scale reads with the electric field attached
 
+[Can the charge arrive without the measured excitation?](WEAK_TRANSFER.md) Two equal-price paths give the same mean transferred charge with and without the angular excitation. Separate odd counts predict the different complete recovery probabilities. At half exposure they are .06641 and .00868.
+
 [Separate readings at the two ends](WEAK_SPLIT.md) give 3.4171 to 3.4206 exchange units each after the charge has already arrived. The measured increments predict the entire pair price. The charge-probe probabilities differ by a factor of 36.
 
 [Three charge deliveries at identical static field cost](WEAK_GRADIENT.md) give a measured joint energy of 6.8332 to 6.8428 on both the product and supplier clocks. The three radiation probabilities differ. A single colour displacement removes all exact matches.
