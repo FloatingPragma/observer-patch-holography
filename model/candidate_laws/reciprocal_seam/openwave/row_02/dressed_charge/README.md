@@ -1,5 +1,7 @@
 # What the observer's scale reads with the electric field attached
 
+Opening the third contact lets the observers [select a line with an exchange minus](NEUTRAL_EXCHANGE.md). They begin with a sharp upper and vacancy beside two negatives. Recording the neutral position removes the definite sign without changing the charged positions. The measured inertia belongs to the joint preparation.
+
 On the [guarded Level 202 receiver route](GUARDED_SCALE.md), a clock and two position flags recover inertia between 1.74318 and 1.74344 in route units. The reading doubles for two separated preparations and quadruples for two identical singles sharing one vacancy. The same three recoil readings exclude a common free relativistic mass for the guided single.
 
 Opening [all six links](LOOP_SCALE.md) gives a lowest circulating line with inertia 1.20270 to 1.20357 in loop units. A change of backing moves it to 1.20070 to 1.20156. Each registered source label can reach this same line.

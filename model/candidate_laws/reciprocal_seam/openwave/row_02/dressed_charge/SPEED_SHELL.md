@@ -2,7 +2,7 @@
 
 On fresh copies, observers 5017 and 5019 can infer a **low-speed guide inertia of 0.04087 to 0.04245** from the charged lower alone. Halving the exchange strength gives **0.15793 to 0.17600**. These intervals use the neutral hand and count displacement in guide pitches. The same two readings predict a third speed at each strength.
 
-All three measured speeds rise with kinetic energy. Even so, they exclude every positive free relativistic mass with one limiting speed on this clock and ruler. This comparison leaves the limiting speed free and needs no assignment of momentum to a kick.
+In the [two-speed comparison](VELOCITY.md) the stronger push slows the charge. Here all three measured speeds rise with kinetic energy. Even so, they exclude every positive free relativistic mass with one limiting speed on this clock and ruler. This comparison leaves the limiting speed free and needs no assignment of momentum to a kick.
 
 [Calculation](speed_shell.py) · [Independent carrier and interval checks](test_speed_shell.py) · [Launch and counter](RECOIL_CLOCK.md) · [Velocity reading](MOVING_CLOCK.md)
 

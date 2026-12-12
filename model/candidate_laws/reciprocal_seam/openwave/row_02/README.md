@@ -8,6 +8,8 @@
 
 On [replicas of the guarded return](dressed_charge/GUARDED_SCALE.md), terminal positions and a separate energy clock give a directional inertia of 1.74318 to 1.74344 in route units. Two separated releases give twice that response mass. Two charges on one route move one vacancy and give four times that mass. The work and speeds of the guided single fail a common free relativistic interpretation even with the limiting speed left free.
 
+Open a third contact to [test exchange on the same pair](dressed_charge/NEUTRAL_EXCHANGE.md). The bare pair reaches a receiver combination forbidden in the antisymmetric comparison. Adding one mobile upper gives a clock-selected line with an exchange minus. Recording where the upper sits removes that definite sign without altering either negative position.
+
 On footprint 79044096602096 with [all six Level 202 links open](dressed_charge/LOOP_SCALE.md) each source label reaches the same lowest line. Its response to a circuit phase changes when one backing colour changes place with the parked upper. The neutral control gives unit inertia in the loop calibration.
 
 Three Level 202 links give a [charged to neutral impulse mass ratio](dressed_charge/REGISTERED_INERTIA.md) between 1.01154 and 1.01167 with the field modes in their vacuum and unity with the original translations. [Two field readings](dressed_charge/TAG_RECOVERY.md) allow the owners to restore a cycle label through 36 comparisons. On the separate Level 4 guide the [speeds and gains](dressed_charge/SPEED_SHELL.md) exclude a common free relativistic mass, while the [joint translation readings](dressed_charge/PAIR_TRANSLATION.md) resolve the electric and end contributions.
