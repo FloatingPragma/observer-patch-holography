@@ -7575,7 +7575,7 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "Galaxy observers infer excess attraction from motion and light, which the model must predict without fitting the amount or profile on the particle-free route.",
-   "why": "Two shared-record hypotheses give nearly equal rotation errors on 115 galaxies but unequal lensing. The cost, sign and pressure of the radial source require independent identification on Reciprocal Seam.",
+   "why": "Two conditional forecasts agree closely on the rotation error over 115 galaxies but differ on shear. Both local disk extensions overshoot all five AGC 114905 rings. Source selection and a radial law remain open.",
    "premises": [],
    "lean": [
     "model/experiments/material_inertia/pair_spectrum/neutral_guide/polar_ring/Charge.lean",
@@ -7599,7 +7599,9 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_26/free_attraction/doppler/Crossings.lean",
     "model/candidate_laws/reciprocal_seam/openwave/experiments/enclosing_survey/RecordPrice.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_19/active_profile/ScreenFraction.lean",
-    "model/candidate_laws/reciprocal_seam/openwave/row_19/active_profile/JointRates.lean"
+    "model/candidate_laws/reciprocal_seam/openwave/row_19/active_profile/JointRates.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/enclosing_survey/MatchedReading.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_19/active_profile/Selector57.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -7736,7 +7738,12 @@
     "model/candidate_laws/reciprocal_seam/openwave/experiments/enclosing_survey/slopes.json",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/operational_coarea/consensus_code/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/operational_coarea/consensus_code/visibility.md",
-    "model/candidate_laws/reciprocal_seam/openwave/row_26/free_attraction/doppler/README.md"
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/free_attraction/doppler/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/enclosing_survey/MATCHED.md",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/enclosing_survey/matched.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_19/active_profile/RENEWAL_57.md",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/enclosing_survey/resolved/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/enclosing_survey/resolved/resolved.json"
    ],
    "papers": [
     "paper/executable_observer_construction.pdf"
@@ -8270,7 +8277,9 @@
     "model/candidate_laws/reciprocal_seam/openwave/experiments/enclosing_survey/RecordSlope.lean",
     "model/candidate_laws/reciprocal_seam/openwave/experiments/enclosing_survey/AreaLaw.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/operational_coarea/consensus_code/MarkedAperture.lean",
-    "model/candidate_laws/reciprocal_seam/openwave/row_26/free_attraction/doppler/Crossings.lean"
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/free_attraction/doppler/Crossings.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/enclosing_survey/MatchedReading.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_19/active_profile/Selector57.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -8386,7 +8395,10 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_26/free_attraction/doppler/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/free_attraction/cuts/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/free_attraction/cuts/CHANNEL.md",
-    "model/candidate_laws/reciprocal_seam/openwave/experiments/enclosing_survey/survey.json"
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/enclosing_survey/survey.json",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/enclosing_survey/MATCHED.md",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/enclosing_survey/matched.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_19/active_profile/RENEWAL_57.md"
    ],
    "papers": [
     "paper/executable_observer_construction.tex"
