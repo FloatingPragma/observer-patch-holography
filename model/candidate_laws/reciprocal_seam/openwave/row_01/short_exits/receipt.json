@@ -1,0 +1,368 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "services": [
+    [
+      32,
+      70
+    ],
+    [
+      17,
+      19
+    ]
+  ],
+  "supports": {
+    "1": 16,
+    "2": 33,
+    "3": 77
+  },
+  "patterns": {
+    "UU": {
+      "connected": {
+        "permutations": {
+          "1": 32,
+          "2": 198,
+          "3": 1848
+        },
+        "occupancy_changes": {
+          "1": 6,
+          "2": 76,
+          "3": 1024
+        },
+        "vanishing": {
+          "c": 915,
+          "u": 27,
+          "cu": 124,
+          "cv": 26,
+          "v": 6,
+          "cuv": 6,
+          "uv": 2
+        },
+        "admitted_at_u_zero": {
+          "2": 1,
+          "3": 25
+        },
+        "admitted_at_v_zero": {
+          "3": 5
+        }
+      },
+      "booked": {
+        "path": [
+          32,
+          35,
+          34
+        ],
+        "whole": {
+          "booked_impulses": [
+            "1",
+            "0",
+            "-1"
+          ],
+          "net": [
+            "0",
+            "0"
+          ]
+        },
+        "quarter": {
+          "booked_impulses": [
+            "7/4",
+            "3/4",
+            "-1"
+          ],
+          "net": [
+            "3/4",
+            "3/4"
+          ]
+        }
+      },
+      "whole": {
+        "matchings": 584,
+        "circulation_zero": [
+          [
+            [
+              17,
+              19
+            ]
+          ]
+        ],
+        "bridge_work": "-1/2"
+      },
+      "quarter": {
+        "matchings": 584,
+        "circulation_zero": [
+          [
+            [
+              17,
+              19
+            ]
+          ]
+        ],
+        "bridge_work": "-1/4"
+      }
+    },
+    "UL": {
+      "connected": {
+        "permutations": {
+          "1": 32,
+          "2": 198,
+          "3": 1848
+        },
+        "occupancy_changes": {
+          "1": 6,
+          "2": 76,
+          "3": 1024
+        },
+        "vanishing": {
+          "c": 915,
+          "u": 21,
+          "cu": 88,
+          "cv": 62,
+          "v": 12,
+          "cuv": 6,
+          "uv": 2
+        },
+        "admitted_at_u_zero": {
+          "2": 1,
+          "3": 19
+        },
+        "admitted_at_v_zero": {
+          "3": 11
+        }
+      },
+      "booked": {
+        "path": [
+          32,
+          35,
+          34
+        ],
+        "whole": {
+          "booked_impulses": [
+            "1",
+            "0",
+            "-1"
+          ],
+          "net": [
+            "0",
+            "0"
+          ]
+        },
+        "quarter": {
+          "booked_impulses": [
+            "7/4",
+            "3/4",
+            "-1"
+          ],
+          "net": [
+            "3/4",
+            "3/4"
+          ]
+        }
+      },
+      "whole": {
+        "matchings": 584,
+        "circulation_zero": [
+          [
+            [
+              17,
+              19
+            ]
+          ]
+        ],
+        "bridge_work": "1/2"
+      },
+      "quarter": {
+        "matchings": 584,
+        "circulation_zero": [
+          [
+            [
+              17,
+              19
+            ]
+          ]
+        ],
+        "bridge_work": "1/4"
+      }
+    },
+    "LU": {
+      "connected": {
+        "permutations": {
+          "1": 32,
+          "2": 198,
+          "3": 1848
+        },
+        "occupancy_changes": {
+          "1": 6,
+          "2": 76,
+          "3": 1024
+        },
+        "vanishing": {
+          "c": 915,
+          "v": 21,
+          "cv": 88,
+          "cu": 62,
+          "u": 12,
+          "cuv": 6,
+          "uv": 2
+        },
+        "admitted_at_u_zero": {
+          "3": 11
+        },
+        "admitted_at_v_zero": {
+          "2": 1,
+          "3": 19
+        }
+      },
+      "booked": {
+        "path": [
+          70,
+          32,
+          35,
+          34
+        ],
+        "whole": {
+          "booked_impulses": [
+            "-3",
+            "1",
+            "0",
+            "-1",
+            "3"
+          ],
+          "net": [
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "quarter": {
+          "booked_impulses": [
+            "-3/2",
+            "7/4",
+            "3/4",
+            "-1",
+            "9/4"
+          ],
+          "net": [
+            "3/4",
+            "3/4",
+            "3/4"
+          ]
+        }
+      },
+      "whole": {
+        "matchings": 584,
+        "circulation_zero": [
+          [
+            [
+              17,
+              19
+            ]
+          ]
+        ],
+        "bridge_work": "-1/2"
+      },
+      "quarter": {
+        "matchings": 584,
+        "circulation_zero": [
+          [
+            [
+              17,
+              19
+            ]
+          ]
+        ],
+        "bridge_work": "-1/4"
+      }
+    },
+    "LL": {
+      "connected": {
+        "permutations": {
+          "1": 32,
+          "2": 198,
+          "3": 1848
+        },
+        "occupancy_changes": {
+          "1": 6,
+          "2": 76,
+          "3": 1024
+        },
+        "vanishing": {
+          "c": 915,
+          "v": 27,
+          "cv": 124,
+          "cu": 26,
+          "u": 6,
+          "cuv": 6,
+          "uv": 2
+        },
+        "admitted_at_u_zero": {
+          "3": 5
+        },
+        "admitted_at_v_zero": {
+          "2": 1,
+          "3": 25
+        }
+      },
+      "booked": {
+        "path": [
+          70,
+          32,
+          35,
+          34
+        ],
+        "whole": {
+          "booked_impulses": [
+            "-3",
+            "1",
+            "0",
+            "-1",
+            "3"
+          ],
+          "net": [
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "quarter": {
+          "booked_impulses": [
+            "-3/2",
+            "7/4",
+            "3/4",
+            "-1",
+            "9/4"
+          ],
+          "net": [
+            "3/4",
+            "3/4",
+            "3/4"
+          ]
+        }
+      },
+      "whole": {
+        "matchings": 584,
+        "circulation_zero": [
+          [
+            [
+              17,
+              19
+            ]
+          ]
+        ],
+        "bridge_work": "1/2"
+      },
+      "quarter": {
+        "matchings": 584,
+        "circulation_zero": [
+          [
+            [
+              17,
+              19
+            ]
+          ]
+        ],
+        "bridge_work": "1/4"
+      }
+    }
+  }
+}

@@ -1,5 +1,9 @@
 # Row 1 · Quantized electric charge
 
+**One distant pair can test all three ordinary openings.** At Level 1, observers 52 and 56 get two signals together at their third field comparison. With independent copies of a fixed fair split the first two moments distinguish halves, quarters and wholes. Using [16 appointments](distant_moments/README.md) also tests correlated and varying currents. This is a simulated follow-up on the archived preparation. The archive contains one draw. [Exact endpoint implication](distant_moments/Moments.lean)
+
+[What the material comparison misses](common_shift/README.md) · [How an isolated move could settle it](short_exits/README.md) · [Why balanced turns leave the split free](substrate_geometry/SUPPLIERS.md)
+
 **Can three preparation counts force a whole unit?** On a closed component two absolute balances at loads 80 and 79 exclude equal halves. A third balance with a larger colour count can force zero and whole without a numerical charge table in the inference. The experiment designs supply the balanced stocks. [Count test](closed_hosts/README.md) · [Four source checks and remaining premise](REVIEW_20261213.md)
 
 [Four source signs](substrate_catalogue/README.md) predict the third contact's response. [Material phases](substrate_geometry/README.md) separate previously tied responses. [Staged repairs](substrate_repair/README.md) bound what a common link interaction can explain.

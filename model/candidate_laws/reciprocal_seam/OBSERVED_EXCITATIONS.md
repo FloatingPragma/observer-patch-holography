@@ -1,5 +1,9 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+## Can one station identify a charge split?
+
+In a [Level 1 follow-up](openwave/row_01/distant_moments/README.md) pair 52–56 recover the first four moments of each of three opening currents without sorting outcomes. In exact arithmetic every positive-weight current must be zero or the same full step. The assigned shifts enter at the source. The [material grouping signs](openwave/row_01/common_shift/README.md) alone allow quarters. In contrast, a [short isolated move](openwave/row_01/short_exits/README.md) preserving the colour sites would force a neutral product. The recorded examples use bookings without an independent isolation certificate.
+
 ## Which signals can observers check without reversing the opening?
 
 [All four comparisons and controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)

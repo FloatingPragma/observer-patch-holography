@@ -1,5 +1,7 @@
 # Can a finite set of turns fix a continuous electric response?
 
+[Balancing the drive](SUPPLIERS.md) · Two additional weak singles can balance the intermediate operations and return on each successful diagonal turn. This works for unequal splits too.
+
 **Four private paths remove a phase ambiguity. They leave a choice of
 electric direction.** Two observers can synthesize a phase of infinite
 order from finite material commands. Even with the same parent phase,
