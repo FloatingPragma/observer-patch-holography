@@ -1,0 +1,3 @@
+# Is any detachment impossible at the initial reading?
+
+Extend the breadth-first search past four moves on the same threshold and words. Stop on a witness, or a closed visited set. Track the full cumulative seam shifts and the locations of all three material types. The integer seam shifts are bounded on the fixed-field-energy sublevel. Distinguish a closed sublevel from the stricter absence of a disconnected placement at any price in the reachable component. For a genuine positive barrier require a permitted destination and measure a path at a larger budget. Keep all these results restricted to the staged terminal comparison.

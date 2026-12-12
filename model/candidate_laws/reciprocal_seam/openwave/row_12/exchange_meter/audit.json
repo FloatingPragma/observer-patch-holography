@@ -1,0 +1,139 @@
+{
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "release": "20261203-electric-seams-v1",
+  "sharp_shot": 0,
+  "single_raw_unit": "1",
+  "single_with_additive_double": [
+    "0",
+    "1/3",
+    "1/3",
+    "1/3",
+    "0",
+    "-1",
+    "-1"
+  ],
+  "all_occupied_raw_unit": "1/2",
+  "all_occupied_alternative": [
+    "0",
+    "2/3",
+    "2/3",
+    "2/3",
+    "0",
+    "-1",
+    "-1"
+  ],
+  "conserved_material_terms": 153,
+  "independent_reread": {
+    "strict": {
+      "-3": 67,
+      "0": 67
+    },
+    "inferred_primitive_values": [
+      "0",
+      "1/3",
+      "1/3",
+      "1/3",
+      "0",
+      "-1"
+    ],
+    "banks": {
+      "vacant_receiver": {
+        "trials": 67,
+        "ordered_assignment_predictions_sha256": "d21a37551f96e195e28499581783431caf4d1c17610667edea54150d5de356c7",
+        "source_destination_counts": [
+          [
+            15,
+            13,
+            9,
+            13,
+            17
+          ]
+        ],
+        "predicted_in_weak_units": {
+          "-1": 17,
+          "0": 13,
+          "1/3": 37
+        },
+        "alternative_errors": 37,
+        "alternative_sign_errors": 0
+      },
+      "held_singles": {
+        "trials": 531,
+        "ordered_assignment_predictions_sha256": "0034d80b1d708b67abf38196a12c74e6eaae36f4a9cc303429c90c4bb66ce69b",
+        "source_destination_counts": [
+          [
+            19,
+            17,
+            21,
+            24,
+            18
+          ],
+          [
+            21,
+            27,
+            33,
+            29,
+            25
+          ],
+          [
+            21,
+            17,
+            23,
+            18,
+            24
+          ],
+          [
+            20,
+            21,
+            14,
+            16,
+            17
+          ],
+          [
+            30,
+            15,
+            14,
+            22,
+            25
+          ]
+        ],
+        "predicted_in_weak_units": {
+          "-1": 17,
+          "-1/3": 71,
+          "-4/3": 67,
+          "0": 240,
+          "1": 22,
+          "1/3": 55,
+          "4/3": 59
+        },
+        "alternative_errors": 252,
+        "alternative_sign_errors": 0
+      }
+    }
+  },
+  "level1": {
+    "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+    "sets": {
+      "increasing_neutral": {
+        "total": "0",
+        "sum_of_squares": "2/3",
+        "alternative_total": "2"
+      },
+      "increasing_charged_by_external_lower": {
+        "total": "1",
+        "sum_of_squares": "1",
+        "alternative_total": "3"
+      },
+      "decreasing_neutral": {
+        "total": "0",
+        "sum_of_squares": "2/3",
+        "alternative_total": "2"
+      },
+      "decreasing_charged_by_external_lower": {
+        "total": "1",
+        "sum_of_squares": "1",
+        "alternative_total": "3"
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "level1_manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "internal_sha256": "9acac7fec3ac31cef3f8d6dda2f489d0673da5c2e503668f710861718e142640",
+  "chart_sha256": "5a2c60a59c2ee4142c04240a2e927866aea42b4ca4a4d26ba7269ae73d427fd5",
+  "commuting_scalar_dimensions": {
+    "spatial": 2,
+    "weak": 1
+  },
+  "native_clock_ticks": 4,
+  "port": 0,
+  "readings": [
+    {
+      "extra_scalar_in_units_of_lambda_over_12": 0,
+      "orthogonal_slow_probability": "0",
+      "port_zero_cosine_sine": [
+        0.311004233964,
+        0.166666666667
+      ]
+    },
+    {
+      "extra_scalar_in_units_of_lambda_over_12": 1,
+      "orthogonal_slow_probability": "8/9",
+      "port_zero_cosine_sine": [
+        0.079611816772,
+        0.097222222222
+      ]
+    },
+    {
+      "extra_scalar_in_units_of_lambda_over_12": -1,
+      "orthogonal_slow_probability": "8/9",
+      "port_zero_cosine_sine": [
+        0.079611816772,
+        0.013888888889
+      ]
+    }
+  ]
+}

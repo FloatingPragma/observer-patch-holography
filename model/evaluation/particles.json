@@ -26,14 +26,17 @@
         ]
       },
       "u": {
-        "note": "The prepared +2e/3 charge and colour channel ties up, charm and top. A light up-type production or scattering tag on the same spin-half carrier would distinguish this assignment.",
+        "note": "The common colour and weak response is resolved on the occupied doublet. The prepared +2e/3 charge and colour channel ties up, charm and top. A light up-type production or scattering tag on the same spin-half carrier would distinguish this assignment.",
         "evidence": [
           "model/candidate_laws/reciprocal_seam/particles/standard_model/QUARKS.md",
           "model/candidate_laws/reciprocal_seam/openwave/row_12/rim_singlet/readings.json",
           "model/candidate_laws/reciprocal_seam/openwave/row_13/fragment_threshold/README.md",
           "model/candidate_laws/reciprocal_seam/particles/standard_model/QUARK_IDENTITY.md",
           "model/candidate_laws/reciprocal_seam/openwave/row_13/recovered_constituents/README.md",
-          "model/candidate_laws/reciprocal_seam/openwave/premises/reconstruction_quark_review/README.md"
+          "model/candidate_laws/reciprocal_seam/openwave/premises/reconstruction_quark_review/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_identity/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_flavour/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_spin/README.md"
         ],
         "additional_comparisons": [
           {
@@ -59,18 +62,39 @@
             "label": "Individually paired charge cuts on the six-colour singlet",
             "finding": "On the complete 80-observer sphere a singlet herald selects three identifiable two-colour pairs. Only the three true pairs always give odd exchange. Each pair’s unique common neighbour fixes whether its cut reads +2e/3 or −e/3. When the occupied groups can separate, their least static electric work is lower in both neutral tests and all 56 charged spectator controls. Regrouping into two colour singlets also admits lower-work daughters.",
             "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/recovered_constituents/README.md"
+          },
+          {
+            "law": "Reciprocal Seam",
+            "label": "Six internal components on a common three-owner measurement",
+            "finding": "A prepared colour pair and its occupied weak centre give one six-dimensional internal response. The measured turns span 36 independent operations. Two unmixed triplets permit at most 18. Twelve longer sequences agree with the reconstruction. Identical copies give the same readings, leaving the three flavours in each charge class tied.",
+            "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_identity/README.md"
+          },
+          {
+            "law": "Reciprocal Seam",
+            "label": "Three-path comparison of two strict births",
+            "finding": "Two native weak births on a prepared six-colour source link neutral and positive partners. A common detector changes the exterior probe with probability 1/9 given its initial reading. With the initial probe unread the common output is dark. Copying that reading gives 2/9 and recording the route gives 1/3.",
+            "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_flavour/README.md"
+          },
+          {
+            "law": "Reciprocal Seam",
+            "label": "Rotation and exchange on independent singlets",
+            "finding": "Exchanging equal-charge regions within a single colour singlet gives contrast −1. Matched regions from independent singlets give +1/3. A booked spatial comparison can select a spin doublet, but overlap agreement permits a second angular response. Intrinsic spin and fermionic statistics remain open.",
+            "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_spin/README.md"
           }
         ]
       },
       "c": {
-        "note": "The prepared +2e/3 charge and colour channel ties up, charm and top. A charm-tagged production or weak daughter on the same spin-half carrier would distinguish this assignment.",
+        "note": "The common colour and weak response is resolved on the occupied doublet. The prepared +2e/3 charge and colour channel ties up, charm and top. A charm-tagged production or weak daughter on the same spin-half carrier would distinguish this assignment.",
         "evidence": [
           "model/candidate_laws/reciprocal_seam/particles/standard_model/QUARKS.md",
           "model/candidate_laws/reciprocal_seam/openwave/row_12/rim_singlet/readings.json",
           "model/candidate_laws/reciprocal_seam/openwave/row_13/fragment_threshold/README.md",
           "model/candidate_laws/reciprocal_seam/particles/standard_model/QUARK_IDENTITY.md",
           "model/candidate_laws/reciprocal_seam/openwave/row_13/recovered_constituents/README.md",
-          "model/candidate_laws/reciprocal_seam/openwave/premises/reconstruction_quark_review/README.md"
+          "model/candidate_laws/reciprocal_seam/openwave/premises/reconstruction_quark_review/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_identity/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_flavour/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_spin/README.md"
         ],
         "additional_comparisons": [
           {
@@ -96,18 +120,39 @@
             "label": "Individually paired charge cuts on the six-colour singlet",
             "finding": "On the complete 80-observer sphere a singlet herald selects three identifiable two-colour pairs. Only the three true pairs always give odd exchange. Each pair’s unique common neighbour fixes whether its cut reads +2e/3 or −e/3. When the occupied groups can separate, their least static electric work is lower in both neutral tests and all 56 charged spectator controls. Regrouping into two colour singlets also admits lower-work daughters.",
             "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/recovered_constituents/README.md"
+          },
+          {
+            "law": "Reciprocal Seam",
+            "label": "Six internal components on a common three-owner measurement",
+            "finding": "A prepared colour pair and its occupied weak centre give one six-dimensional internal response. The measured turns span 36 independent operations. Two unmixed triplets permit at most 18. Twelve longer sequences agree with the reconstruction. Identical copies give the same readings, leaving the three flavours in each charge class tied.",
+            "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_identity/README.md"
+          },
+          {
+            "law": "Reciprocal Seam",
+            "label": "Three-path comparison of two strict births",
+            "finding": "Two native weak births on a prepared six-colour source link neutral and positive partners. A common detector changes the exterior probe with probability 1/9 given its initial reading. With the initial probe unread the common output is dark. Copying that reading gives 2/9 and recording the route gives 1/3.",
+            "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_flavour/README.md"
+          },
+          {
+            "law": "Reciprocal Seam",
+            "label": "Rotation and exchange on independent singlets",
+            "finding": "Exchanging equal-charge regions within a single colour singlet gives contrast −1. Matched regions from independent singlets give +1/3. A booked spatial comparison can select a spin doublet, but overlap agreement permits a second angular response. Intrinsic spin and fermionic statistics remain open.",
+            "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_spin/README.md"
           }
         ]
       },
       "t": {
-        "note": "The prepared +2e/3 charge and colour channel ties up, charm and top. A heavy up-type resonance with its tagged weak decay on the same spin-half carrier would distinguish this assignment.",
+        "note": "The common colour and weak response is resolved on the occupied doublet. The prepared +2e/3 charge and colour channel ties up, charm and top. A heavy up-type resonance with its tagged weak decay on the same spin-half carrier would distinguish this assignment.",
         "evidence": [
           "model/candidate_laws/reciprocal_seam/particles/standard_model/QUARKS.md",
           "model/candidate_laws/reciprocal_seam/openwave/row_12/rim_singlet/readings.json",
           "model/candidate_laws/reciprocal_seam/openwave/row_13/fragment_threshold/README.md",
           "model/candidate_laws/reciprocal_seam/particles/standard_model/QUARK_IDENTITY.md",
           "model/candidate_laws/reciprocal_seam/openwave/row_13/recovered_constituents/README.md",
-          "model/candidate_laws/reciprocal_seam/openwave/premises/reconstruction_quark_review/README.md"
+          "model/candidate_laws/reciprocal_seam/openwave/premises/reconstruction_quark_review/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_identity/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_flavour/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_spin/README.md"
         ],
         "additional_comparisons": [
           {
@@ -133,18 +178,39 @@
             "label": "Individually paired charge cuts on the six-colour singlet",
             "finding": "On the complete 80-observer sphere a singlet herald selects three identifiable two-colour pairs. Only the three true pairs always give odd exchange. Each pair’s unique common neighbour fixes whether its cut reads +2e/3 or −e/3. When the occupied groups can separate, their least static electric work is lower in both neutral tests and all 56 charged spectator controls. Regrouping into two colour singlets also admits lower-work daughters.",
             "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/recovered_constituents/README.md"
+          },
+          {
+            "law": "Reciprocal Seam",
+            "label": "Six internal components on a common three-owner measurement",
+            "finding": "A prepared colour pair and its occupied weak centre give one six-dimensional internal response. The measured turns span 36 independent operations. Two unmixed triplets permit at most 18. Twelve longer sequences agree with the reconstruction. Identical copies give the same readings, leaving the three flavours in each charge class tied.",
+            "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_identity/README.md"
+          },
+          {
+            "law": "Reciprocal Seam",
+            "label": "Three-path comparison of two strict births",
+            "finding": "Two native weak births on a prepared six-colour source link neutral and positive partners. A common detector changes the exterior probe with probability 1/9 given its initial reading. With the initial probe unread the common output is dark. Copying that reading gives 2/9 and recording the route gives 1/3.",
+            "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_flavour/README.md"
+          },
+          {
+            "law": "Reciprocal Seam",
+            "label": "Rotation and exchange on independent singlets",
+            "finding": "Exchanging equal-charge regions within a single colour singlet gives contrast −1. Matched regions from independent singlets give +1/3. A booked spatial comparison can select a spin doublet, but overlap agreement permits a second angular response. Intrinsic spin and fermionic statistics remain open.",
+            "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_spin/README.md"
           }
         ]
       },
       "d": {
-        "note": "The prepared −e/3 charge and colour channel ties down, strange and bottom. A light down-type production or scattering tag on the same spin-half carrier would distinguish this assignment.",
+        "note": "The common colour and weak response is resolved on the occupied doublet. The prepared −e/3 charge and colour channel ties down, strange and bottom. A light down-type production or scattering tag on the same spin-half carrier would distinguish this assignment.",
         "evidence": [
           "model/candidate_laws/reciprocal_seam/particles/standard_model/QUARKS.md",
           "model/candidate_laws/reciprocal_seam/openwave/row_12/rim_singlet/readings.json",
           "model/candidate_laws/reciprocal_seam/openwave/row_13/fragment_threshold/README.md",
           "model/candidate_laws/reciprocal_seam/particles/standard_model/QUARK_IDENTITY.md",
           "model/candidate_laws/reciprocal_seam/openwave/row_13/recovered_constituents/README.md",
-          "model/candidate_laws/reciprocal_seam/openwave/premises/reconstruction_quark_review/README.md"
+          "model/candidate_laws/reciprocal_seam/openwave/premises/reconstruction_quark_review/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_identity/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_flavour/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_spin/README.md"
         ],
         "additional_comparisons": [
           {
@@ -170,18 +236,39 @@
             "label": "Individually paired charge cuts on the six-colour singlet",
             "finding": "On the complete 80-observer sphere a singlet herald selects three identifiable two-colour pairs. Only the three true pairs always give odd exchange. Each pair’s unique common neighbour fixes whether its cut reads +2e/3 or −e/3. When the occupied groups can separate, their least static electric work is lower in both neutral tests and all 56 charged spectator controls. Regrouping into two colour singlets also admits lower-work daughters.",
             "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/recovered_constituents/README.md"
+          },
+          {
+            "law": "Reciprocal Seam",
+            "label": "Six internal components on a common three-owner measurement",
+            "finding": "A prepared colour pair and its occupied weak centre give one six-dimensional internal response. The measured turns span 36 independent operations. Two unmixed triplets permit at most 18. Twelve longer sequences agree with the reconstruction. Identical copies give the same readings, leaving the three flavours in each charge class tied.",
+            "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_identity/README.md"
+          },
+          {
+            "law": "Reciprocal Seam",
+            "label": "Three-path comparison of two strict births",
+            "finding": "Two native weak births on a prepared six-colour source link neutral and positive partners. A common detector changes the exterior probe with probability 1/9 given its initial reading. With the initial probe unread the common output is dark. Copying that reading gives 2/9 and recording the route gives 1/3.",
+            "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_flavour/README.md"
+          },
+          {
+            "law": "Reciprocal Seam",
+            "label": "Rotation and exchange on independent singlets",
+            "finding": "Exchanging equal-charge regions within a single colour singlet gives contrast −1. Matched regions from independent singlets give +1/3. A booked spatial comparison can select a spin doublet, but overlap agreement permits a second angular response. Intrinsic spin and fermionic statistics remain open.",
+            "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_spin/README.md"
           }
         ]
       },
       "s": {
-        "note": "The prepared −e/3 charge and colour channel ties down, strange and bottom. A strangeness-sensitive production or weak daughter on the same spin-half carrier would distinguish this assignment.",
+        "note": "The common colour and weak response is resolved on the occupied doublet. The prepared −e/3 charge and colour channel ties down, strange and bottom. A strangeness-sensitive production or weak daughter on the same spin-half carrier would distinguish this assignment.",
         "evidence": [
           "model/candidate_laws/reciprocal_seam/particles/standard_model/QUARKS.md",
           "model/candidate_laws/reciprocal_seam/openwave/row_12/rim_singlet/readings.json",
           "model/candidate_laws/reciprocal_seam/openwave/row_13/fragment_threshold/README.md",
           "model/candidate_laws/reciprocal_seam/particles/standard_model/QUARK_IDENTITY.md",
           "model/candidate_laws/reciprocal_seam/openwave/row_13/recovered_constituents/README.md",
-          "model/candidate_laws/reciprocal_seam/openwave/premises/reconstruction_quark_review/README.md"
+          "model/candidate_laws/reciprocal_seam/openwave/premises/reconstruction_quark_review/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_identity/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_flavour/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_spin/README.md"
         ],
         "additional_comparisons": [
           {
@@ -207,18 +294,39 @@
             "label": "Individually paired charge cuts on the six-colour singlet",
             "finding": "On the complete 80-observer sphere a singlet herald selects three identifiable two-colour pairs. Only the three true pairs always give odd exchange. Each pair’s unique common neighbour fixes whether its cut reads +2e/3 or −e/3. When the occupied groups can separate, their least static electric work is lower in both neutral tests and all 56 charged spectator controls. Regrouping into two colour singlets also admits lower-work daughters.",
             "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/recovered_constituents/README.md"
+          },
+          {
+            "law": "Reciprocal Seam",
+            "label": "Six internal components on a common three-owner measurement",
+            "finding": "A prepared colour pair and its occupied weak centre give one six-dimensional internal response. The measured turns span 36 independent operations. Two unmixed triplets permit at most 18. Twelve longer sequences agree with the reconstruction. Identical copies give the same readings, leaving the three flavours in each charge class tied.",
+            "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_identity/README.md"
+          },
+          {
+            "law": "Reciprocal Seam",
+            "label": "Three-path comparison of two strict births",
+            "finding": "Two native weak births on a prepared six-colour source link neutral and positive partners. A common detector changes the exterior probe with probability 1/9 given its initial reading. With the initial probe unread the common output is dark. Copying that reading gives 2/9 and recording the route gives 1/3.",
+            "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_flavour/README.md"
+          },
+          {
+            "law": "Reciprocal Seam",
+            "label": "Rotation and exchange on independent singlets",
+            "finding": "Exchanging equal-charge regions within a single colour singlet gives contrast −1. Matched regions from independent singlets give +1/3. A booked spatial comparison can select a spin doublet, but overlap agreement permits a second angular response. Intrinsic spin and fermionic statistics remain open.",
+            "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_spin/README.md"
           }
         ]
       },
       "b": {
-        "note": "The prepared −e/3 charge and colour channel ties down, strange and bottom. A bottom-tagged production or weak daughter on the same spin-half carrier would distinguish this assignment.",
+        "note": "The common colour and weak response is resolved on the occupied doublet. The prepared −e/3 charge and colour channel ties down, strange and bottom. A bottom-tagged production or weak daughter on the same spin-half carrier would distinguish this assignment.",
         "evidence": [
           "model/candidate_laws/reciprocal_seam/particles/standard_model/QUARKS.md",
           "model/candidate_laws/reciprocal_seam/openwave/row_12/rim_singlet/readings.json",
           "model/candidate_laws/reciprocal_seam/openwave/row_13/fragment_threshold/README.md",
           "model/candidate_laws/reciprocal_seam/particles/standard_model/QUARK_IDENTITY.md",
           "model/candidate_laws/reciprocal_seam/openwave/row_13/recovered_constituents/README.md",
-          "model/candidate_laws/reciprocal_seam/openwave/premises/reconstruction_quark_review/README.md"
+          "model/candidate_laws/reciprocal_seam/openwave/premises/reconstruction_quark_review/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_identity/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_flavour/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_spin/README.md"
         ],
         "additional_comparisons": [
           {
@@ -244,6 +352,24 @@
             "label": "Individually paired charge cuts on the six-colour singlet",
             "finding": "On the complete 80-observer sphere a singlet herald selects three identifiable two-colour pairs. Only the three true pairs always give odd exchange. Each pair’s unique common neighbour fixes whether its cut reads +2e/3 or −e/3. When the occupied groups can separate, their least static electric work is lower in both neutral tests and all 56 charged spectator controls. Regrouping into two colour singlets also admits lower-work daughters.",
             "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/recovered_constituents/README.md"
+          },
+          {
+            "law": "Reciprocal Seam",
+            "label": "Six internal components on a common three-owner measurement",
+            "finding": "A prepared colour pair and its occupied weak centre give one six-dimensional internal response. The measured turns span 36 independent operations. Two unmixed triplets permit at most 18. Twelve longer sequences agree with the reconstruction. Identical copies give the same readings, leaving the three flavours in each charge class tied.",
+            "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_identity/README.md"
+          },
+          {
+            "law": "Reciprocal Seam",
+            "label": "Three-path comparison of two strict births",
+            "finding": "Two native weak births on a prepared six-colour source link neutral and positive partners. A common detector changes the exterior probe with probability 1/9 given its initial reading. With the initial probe unread the common output is dark. Copying that reading gives 2/9 and recording the route gives 1/3.",
+            "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_flavour/README.md"
+          },
+          {
+            "law": "Reciprocal Seam",
+            "label": "Rotation and exchange on independent singlets",
+            "finding": "Exchanging equal-charge regions within a single colour singlet gives contrast −1. Matched regions from independent singlets give +1/3. A booked spatial comparison can select a spin doublet, but overlap agreement permits a second angular response. Intrinsic spin and fermionic statistics remain open.",
+            "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_spin/README.md"
           }
         ]
       },

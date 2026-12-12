@@ -1,0 +1,401 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "instrument": {
+    "wasm_sha256": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916",
+    "fringe": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "strict_members": [
+      4,
+      5
+    ],
+    "complement": [
+      1,
+      2,
+      3
+    ],
+    "signed_numerators": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      -3,
+      0
+    ],
+    "weak_scale": 3,
+    "including_weak_exterior": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      -3,
+      -3
+    ],
+    "ordered_columns": 147,
+    "checked_terms": 153,
+    "terms_changing_local_colour_count": 24
+  },
+  "independent_copy_reference": {
+    "norm": 48,
+    "single_numerators": [
+      [
+        [
+          16,
+          0,
+          0
+        ],
+        [
+          0,
+          16,
+          0
+        ],
+        [
+          0,
+          0,
+          16
+        ]
+      ],
+      [
+        [
+          16,
+          0,
+          0
+        ],
+        [
+          0,
+          16,
+          0
+        ],
+        [
+          0,
+          0,
+          16
+        ]
+      ],
+      [
+        [
+          16,
+          0,
+          0
+        ],
+        [
+          0,
+          16,
+          0
+        ],
+        [
+          0,
+          0,
+          16
+        ]
+      ],
+      [
+        [
+          16,
+          0,
+          0
+        ],
+        [
+          0,
+          16,
+          0
+        ],
+        [
+          0,
+          0,
+          16
+        ]
+      ],
+      [
+        [
+          16,
+          0,
+          0
+        ],
+        [
+          0,
+          16,
+          0
+        ],
+        [
+          0,
+          0,
+          16
+        ]
+      ],
+      [
+        [
+          16,
+          0,
+          0
+        ],
+        [
+          0,
+          16,
+          0
+        ],
+        [
+          0,
+          0,
+          16
+        ]
+      ]
+    ],
+    "same_source_swap_moment_inside_pair": "-1",
+    "same_source_swap_moment_across_pairs": "0"
+  },
+  "level202": {
+    "run": "level202-r7904",
+    "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+    "weak_unit_raw": 3,
+    "strict_calibration": {
+      "-3": 67,
+      "0": 67
+    },
+    "results": {
+      "vacant_receiver": {
+        "ordered_assignment_predictions_sha256": "d21a37551f96e195e28499581783431caf4d1c17610667edea54150d5de356c7",
+        "trials": 67,
+        "predicted_in_weak_units": {
+          "-1": 17,
+          "0": 13,
+          "1/3": 37
+        },
+        "receiver_errors": 0,
+        "facing_errors": 0,
+        "changed_colour_errors": {
+          "0": 37,
+          "1/6": 37,
+          "1": 37
+        },
+        "biased_reference_errors": 37,
+        "rotated_predictions_errors": 35
+      },
+      "held_singles": {
+        "ordered_assignment_predictions_sha256": "0034d80b1d708b67abf38196a12c74e6eaae36f4a9cc303429c90c4bb66ce69b",
+        "trials": 531,
+        "predicted_in_weak_units": {
+          "-4/3": 67,
+          "-1": 17,
+          "-1/3": 71,
+          "0": 240,
+          "1/3": 55,
+          "1": 22,
+          "4/3": 59
+        },
+        "receiver_errors": 0,
+        "facing_errors": 0,
+        "changed_colour_errors": {
+          "0": 252,
+          "1/6": 252,
+          "1": 252
+        },
+        "biased_reference_errors": 332,
+        "rotated_predictions_errors": 396
+      }
+    }
+  },
+  "regional": {
+    "level1_manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+    "packings": {
+      "increasing": {
+        "sources": {
+          "neutral": {
+            "recovered_pairs": [
+              [
+                2,
+                21
+              ],
+              [
+                6,
+                11
+              ],
+              [
+                15,
+                33
+              ]
+            ],
+            "predicted_by_common_owner": {
+              "5": "-1/3",
+              "9": "2/3",
+              "13": "-1/3"
+            },
+            "facing_check_by_common_owner": {
+              "5": "-1/3",
+              "9": "2/3",
+              "13": "-1/3"
+            },
+            "sum": "0",
+            "sum_of_squares": "2/3",
+            "distinct_orderings": 3,
+            "matching_orderings": 1
+          },
+          "charged_by_external_lower": {
+            "recovered_pairs": [
+              [
+                2,
+                21
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                6,
+                11
+              ]
+            ],
+            "predicted_by_common_owner": {
+              "5": "-1/3",
+              "0": "2/3",
+              "9": "2/3"
+            },
+            "facing_check_by_common_owner": {
+              "0": "2/3",
+              "5": "-1/3",
+              "9": "2/3"
+            },
+            "sum": "1",
+            "sum_of_squares": "1",
+            "distinct_orderings": 3,
+            "matching_orderings": 1
+          }
+        },
+        "mean_square_per_region": "5/18",
+        "individual_tip_from_two_moments": "1/3",
+        "other_tip_with_same_overall_mean": "1/6"
+      },
+      "decreasing": {
+        "sources": {
+          "neutral": {
+            "recovered_pairs": [
+              [
+                8,
+                9
+              ],
+              [
+                36,
+                37
+              ],
+              [
+                76,
+                77
+              ]
+            ],
+            "predicted_by_common_owner": {
+              "11": "-1/3",
+              "39": "2/3",
+              "79": "-1/3"
+            },
+            "facing_check_by_common_owner": {
+              "11": "-1/3",
+              "39": "2/3",
+              "79": "-1/3"
+            },
+            "sum": "0",
+            "sum_of_squares": "2/3",
+            "distinct_orderings": 3,
+            "matching_orderings": 1
+          },
+          "charged_by_external_lower": {
+            "recovered_pairs": [
+              [
+                2,
+                62
+              ],
+              [
+                3,
+                25
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            "predicted_by_common_owner": {
+              "24": "-1/3",
+              "1": "2/3",
+              "7": "2/3"
+            },
+            "facing_check_by_common_owner": {
+              "1": "2/3",
+              "7": "2/3",
+              "24": "-1/3"
+            },
+            "sum": "1",
+            "sum_of_squares": "1",
+            "distinct_orderings": 3,
+            "matching_orderings": 1
+          }
+        },
+        "mean_square_per_region": "5/18",
+        "individual_tip_from_two_moments": "1/3",
+        "other_tip_with_same_overall_mean": "1/6"
+      }
+    }
+  }
+}

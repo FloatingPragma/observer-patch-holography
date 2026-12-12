@@ -1,0 +1,1452 @@
+{
+  "input_sha256": "b76842b149a8058a22415b2017afc69f7f32a326f863d9f5dfacbc053af457ab",
+  "level1_manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "wasm_sha256": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916",
+  "electric_reader_sha256": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+  "sphere_field_sha256": "f03c0a550c047cdd0fa3a1f424bd6e8b16a0f52a26886147bb3692eb9a023f6e",
+  "owners": 80,
+  "seams": 105,
+  "faces": 27,
+  "identity_primary_columns": 47,
+  "primary_columns_touching_a_single": 45,
+  "owner_record_counts_after_release": 8,
+  "distinct_collar_histories_per_geometry": 64,
+  "cases": {
+    "increasing/neutral": {
+      "original": {
+        "idle": {
+          "cuts": [
+            -1,
+            2,
+            -1
+          ],
+          "changed_links_after_eight": 0,
+          "nonzero_faces_after_eight": 0
+        },
+        "kicked": {
+          "cuts": [
+            -1,
+            2,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "displaced": {
+          "cuts": [
+            -1,
+            1,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      },
+      "UUU": {
+        "free": {
+          "cuts": [
+            2,
+            2,
+            2
+          ],
+          "changed_links_after_eight": 0,
+          "nonzero_faces_after_eight": 0
+        },
+        "moved": {
+          "cuts": [
+            2,
+            2,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      },
+      "DUU": {
+        "free": {
+          "cuts": [
+            -1,
+            2,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            -1,
+            2,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "active_external": {
+          "external_service": [
+            0,
+            16
+          ],
+          "vacancy": 8,
+          "outcomes": [
+            {
+              "current": 3,
+              "cuts": [
+                -1,
+                2,
+                2
+              ],
+              "changed_links_after_eight": 101,
+              "nonzero_faces_after_eight": 27
+            },
+            {
+              "current": 0,
+              "cuts": [
+                -1,
+                2,
+                2
+              ],
+              "changed_links_after_eight": 101,
+              "nonzero_faces_after_eight": 27
+            }
+          ]
+        }
+      },
+      "UDU": {
+        "free": {
+          "cuts": [
+            2,
+            -1,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            2,
+            -1,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      },
+      "DDU": {
+        "free": {
+          "cuts": [
+            -1,
+            -1,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            -1,
+            -1,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      },
+      "UUD": {
+        "free": {
+          "cuts": [
+            2,
+            2,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            2,
+            2,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      },
+      "DUD": {
+        "free": {
+          "cuts": [
+            -1,
+            2,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            -2,
+            2,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      },
+      "UDD": {
+        "free": {
+          "cuts": [
+            2,
+            -1,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            2,
+            -1,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "active_external": {
+          "external_service": [
+            0,
+            16
+          ],
+          "vacancy": 8,
+          "outcomes": [
+            {
+              "current": 3,
+              "cuts": [
+                2,
+                -1,
+                -1
+              ],
+              "changed_links_after_eight": 101,
+              "nonzero_faces_after_eight": 27
+            },
+            {
+              "current": 0,
+              "cuts": [
+                2,
+                -1,
+                -1
+              ],
+              "changed_links_after_eight": 101,
+              "nonzero_faces_after_eight": 27
+            }
+          ]
+        }
+      },
+      "DDD": {
+        "free": {
+          "cuts": [
+            -1,
+            -1,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            -2,
+            -1,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      }
+    },
+    "increasing/charged_by_external_lower": {
+      "original": {
+        "idle": {
+          "cuts": [
+            2,
+            -1,
+            2
+          ],
+          "changed_links_after_eight": 0,
+          "nonzero_faces_after_eight": 0
+        },
+        "kicked": {
+          "cuts": [
+            2,
+            -1,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "displaced": {
+          "cuts": [
+            2,
+            -1,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      },
+      "UUU": {
+        "free": {
+          "cuts": [
+            2,
+            2,
+            2
+          ],
+          "changed_links_after_eight": 0,
+          "nonzero_faces_after_eight": 0
+        },
+        "moved": {
+          "cuts": [
+            2,
+            2,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      },
+      "DUU": {
+        "free": {
+          "cuts": [
+            -1,
+            2,
+            2
+          ],
+          "changed_links_after_eight": 0,
+          "nonzero_faces_after_eight": 0
+        },
+        "moved": {
+          "cuts": [
+            -1,
+            2,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "active_external": {
+          "external_service": [
+            13,
+            10
+          ],
+          "vacancy": 8,
+          "outcomes": [
+            {
+              "current": 3,
+              "cuts": [
+                -1,
+                2,
+                2
+              ],
+              "changed_links_after_eight": 101,
+              "nonzero_faces_after_eight": 27
+            },
+            {
+              "current": 0,
+              "cuts": [
+                -1,
+                2,
+                2
+              ],
+              "changed_links_after_eight": 101,
+              "nonzero_faces_after_eight": 27
+            }
+          ]
+        }
+      },
+      "UDU": {
+        "free": {
+          "cuts": [
+            2,
+            -1,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            2,
+            -1,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      },
+      "DDU": {
+        "free": {
+          "cuts": [
+            -1,
+            -1,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            -1,
+            -1,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      },
+      "UUD": {
+        "free": {
+          "cuts": [
+            2,
+            2,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            2,
+            2,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      },
+      "DUD": {
+        "free": {
+          "cuts": [
+            -1,
+            2,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            -1,
+            2,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      },
+      "UDD": {
+        "free": {
+          "cuts": [
+            2,
+            -1,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            2,
+            -1,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "active_external": {
+          "external_service": [
+            13,
+            10
+          ],
+          "vacancy": 8,
+          "outcomes": [
+            {
+              "current": 3,
+              "cuts": [
+                2,
+                -1,
+                -1
+              ],
+              "changed_links_after_eight": 101,
+              "nonzero_faces_after_eight": 27
+            },
+            {
+              "current": 0,
+              "cuts": [
+                2,
+                -1,
+                -1
+              ],
+              "changed_links_after_eight": 101,
+              "nonzero_faces_after_eight": 27
+            }
+          ]
+        }
+      },
+      "DDD": {
+        "free": {
+          "cuts": [
+            -1,
+            -1,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            -1,
+            -1,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      }
+    },
+    "increasing/first_connected": {
+      "UUU": {
+        "free": {
+          "cuts": [
+            2,
+            2,
+            2
+          ],
+          "changed_links_after_eight": 0,
+          "nonzero_faces_after_eight": 0
+        },
+        "moved": {
+          "cuts": [
+            2,
+            2,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      },
+      "DUU": {
+        "free": {
+          "cuts": [
+            -1,
+            2,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            -1,
+            2,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "active_external": {
+          "external_service": [
+            13,
+            10
+          ],
+          "vacancy": 12,
+          "outcomes": [
+            {
+              "current": 3,
+              "cuts": [
+                -1,
+                2,
+                2
+              ],
+              "changed_links_after_eight": 101,
+              "nonzero_faces_after_eight": 27
+            },
+            {
+              "current": 0,
+              "cuts": [
+                -1,
+                2,
+                2
+              ],
+              "changed_links_after_eight": 101,
+              "nonzero_faces_after_eight": 27
+            }
+          ]
+        }
+      },
+      "UDU": {
+        "free": {
+          "cuts": [
+            2,
+            -1,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            2,
+            -1,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      },
+      "DDU": {
+        "free": {
+          "cuts": [
+            -1,
+            -1,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            -1,
+            -1,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      },
+      "UUD": {
+        "free": {
+          "cuts": [
+            2,
+            2,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            2,
+            2,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      },
+      "DUD": {
+        "free": {
+          "cuts": [
+            -1,
+            2,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            -1,
+            2,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      },
+      "UDD": {
+        "free": {
+          "cuts": [
+            2,
+            -1,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            2,
+            -1,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "active_external": {
+          "external_service": [
+            13,
+            10
+          ],
+          "vacancy": 12,
+          "outcomes": [
+            {
+              "current": 3,
+              "cuts": [
+                2,
+                -1,
+                -1
+              ],
+              "changed_links_after_eight": 101,
+              "nonzero_faces_after_eight": 27
+            },
+            {
+              "current": 0,
+              "cuts": [
+                2,
+                -1,
+                -1
+              ],
+              "changed_links_after_eight": 101,
+              "nonzero_faces_after_eight": 27
+            }
+          ]
+        }
+      },
+      "DDD": {
+        "free": {
+          "cuts": [
+            -1,
+            -1,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            -1,
+            -2,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      }
+    },
+    "decreasing/neutral": {
+      "original": {
+        "idle": {
+          "cuts": [
+            -1,
+            2,
+            -1
+          ],
+          "changed_links_after_eight": 0,
+          "nonzero_faces_after_eight": 0
+        },
+        "kicked": {
+          "cuts": [
+            -1,
+            2,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "displaced": {
+          "cuts": [
+            -1,
+            1,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      },
+      "UUU": {
+        "free": {
+          "cuts": [
+            2,
+            2,
+            2
+          ],
+          "changed_links_after_eight": 0,
+          "nonzero_faces_after_eight": 0
+        },
+        "moved": {
+          "cuts": [
+            2,
+            2,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      },
+      "DUU": {
+        "free": {
+          "cuts": [
+            -1,
+            2,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            -1,
+            2,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "active_external": {
+          "external_service": [
+            1,
+            25
+          ],
+          "vacancy": 15,
+          "outcomes": [
+            {
+              "current": 3,
+              "cuts": [
+                -1,
+                2,
+                2
+              ],
+              "changed_links_after_eight": 101,
+              "nonzero_faces_after_eight": 27
+            },
+            {
+              "current": 0,
+              "cuts": [
+                -1,
+                2,
+                2
+              ],
+              "changed_links_after_eight": 101,
+              "nonzero_faces_after_eight": 27
+            }
+          ]
+        }
+      },
+      "UDU": {
+        "free": {
+          "cuts": [
+            2,
+            -1,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            2,
+            -1,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      },
+      "DDU": {
+        "free": {
+          "cuts": [
+            -1,
+            -1,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            -1,
+            -1,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      },
+      "UUD": {
+        "free": {
+          "cuts": [
+            2,
+            2,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            2,
+            2,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      },
+      "DUD": {
+        "free": {
+          "cuts": [
+            -1,
+            2,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            -1,
+            2,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      },
+      "UDD": {
+        "free": {
+          "cuts": [
+            2,
+            -1,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            2,
+            -1,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "active_external": {
+          "external_service": [
+            1,
+            25
+          ],
+          "vacancy": 15,
+          "outcomes": [
+            {
+              "current": 3,
+              "cuts": [
+                2,
+                -1,
+                -1
+              ],
+              "changed_links_after_eight": 101,
+              "nonzero_faces_after_eight": 27
+            },
+            {
+              "current": 0,
+              "cuts": [
+                2,
+                -1,
+                -1
+              ],
+              "changed_links_after_eight": 101,
+              "nonzero_faces_after_eight": 27
+            }
+          ]
+        }
+      },
+      "DDD": {
+        "free": {
+          "cuts": [
+            -1,
+            -1,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            -1,
+            -1,
+            -2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      }
+    },
+    "decreasing/charged_by_external_lower": {
+      "original": {
+        "idle": {
+          "cuts": [
+            2,
+            2,
+            -1
+          ],
+          "changed_links_after_eight": 0,
+          "nonzero_faces_after_eight": 0
+        },
+        "kicked": {
+          "cuts": [
+            2,
+            2,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "displaced": {
+          "cuts": [
+            1,
+            2,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      },
+      "UUU": {
+        "free": {
+          "cuts": [
+            2,
+            2,
+            2
+          ],
+          "changed_links_after_eight": 0,
+          "nonzero_faces_after_eight": 0
+        },
+        "moved": {
+          "cuts": [
+            2,
+            2,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      },
+      "DUU": {
+        "free": {
+          "cuts": [
+            -1,
+            2,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            -1,
+            2,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "active_external": {
+          "external_service": [
+            11,
+            8
+          ],
+          "vacancy": 0,
+          "outcomes": [
+            {
+              "current": 3,
+              "cuts": [
+                -1,
+                2,
+                2
+              ],
+              "changed_links_after_eight": 101,
+              "nonzero_faces_after_eight": 27
+            },
+            {
+              "current": 0,
+              "cuts": [
+                -1,
+                2,
+                2
+              ],
+              "changed_links_after_eight": 101,
+              "nonzero_faces_after_eight": 27
+            }
+          ]
+        }
+      },
+      "UDU": {
+        "free": {
+          "cuts": [
+            2,
+            -1,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            2,
+            -1,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      },
+      "DDU": {
+        "free": {
+          "cuts": [
+            -1,
+            -1,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            -1,
+            -1,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      },
+      "UUD": {
+        "free": {
+          "cuts": [
+            2,
+            2,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            2,
+            2,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      },
+      "DUD": {
+        "free": {
+          "cuts": [
+            -1,
+            2,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            -1,
+            2,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      },
+      "UDD": {
+        "free": {
+          "cuts": [
+            2,
+            -1,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            2,
+            -1,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "active_external": {
+          "external_service": [
+            11,
+            8
+          ],
+          "vacancy": 0,
+          "outcomes": [
+            {
+              "current": 3,
+              "cuts": [
+                2,
+                -1,
+                -1
+              ],
+              "changed_links_after_eight": 101,
+              "nonzero_faces_after_eight": 27
+            },
+            {
+              "current": 0,
+              "cuts": [
+                2,
+                -1,
+                -1
+              ],
+              "changed_links_after_eight": 101,
+              "nonzero_faces_after_eight": 27
+            }
+          ]
+        }
+      },
+      "DDD": {
+        "free": {
+          "cuts": [
+            -1,
+            -1,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            -1,
+            -2,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      }
+    },
+    "decreasing/first_connected": {
+      "UUU": {
+        "free": {
+          "cuts": [
+            2,
+            2,
+            2
+          ],
+          "changed_links_after_eight": 0,
+          "nonzero_faces_after_eight": 0
+        },
+        "moved": {
+          "cuts": [
+            2,
+            2,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      },
+      "DUU": {
+        "free": {
+          "cuts": [
+            -1,
+            2,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            -1,
+            2,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "active_external": {
+          "external_service": [
+            11,
+            8
+          ],
+          "vacancy": 15,
+          "outcomes": [
+            {
+              "current": 3,
+              "cuts": [
+                -1,
+                2,
+                2
+              ],
+              "changed_links_after_eight": 101,
+              "nonzero_faces_after_eight": 27
+            },
+            {
+              "current": 0,
+              "cuts": [
+                -1,
+                2,
+                2
+              ],
+              "changed_links_after_eight": 101,
+              "nonzero_faces_after_eight": 27
+            }
+          ]
+        }
+      },
+      "UDU": {
+        "free": {
+          "cuts": [
+            2,
+            -1,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            2,
+            -1,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      },
+      "DDU": {
+        "free": {
+          "cuts": [
+            -1,
+            -1,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            -1,
+            -1,
+            2
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      },
+      "UUD": {
+        "free": {
+          "cuts": [
+            2,
+            2,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            2,
+            2,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      },
+      "DUD": {
+        "free": {
+          "cuts": [
+            -1,
+            2,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            -1,
+            2,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      },
+      "UDD": {
+        "free": {
+          "cuts": [
+            2,
+            -1,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            2,
+            -1,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "active_external": {
+          "external_service": [
+            11,
+            8
+          ],
+          "vacancy": 15,
+          "outcomes": [
+            {
+              "current": 3,
+              "cuts": [
+                2,
+                -1,
+                -1
+              ],
+              "changed_links_after_eight": 101,
+              "nonzero_faces_after_eight": 27
+            },
+            {
+              "current": 0,
+              "cuts": [
+                2,
+                -1,
+                -1
+              ],
+              "changed_links_after_eight": 101,
+              "nonzero_faces_after_eight": 27
+            }
+          ]
+        }
+      },
+      "DDD": {
+        "free": {
+          "cuts": [
+            -1,
+            -1,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        },
+        "moved": {
+          "cuts": [
+            -1,
+            -2,
+            -1
+          ],
+          "changed_links_after_eight": 101,
+          "nonzero_faces_after_eight": 27
+        }
+      }
+    }
+  }
+}

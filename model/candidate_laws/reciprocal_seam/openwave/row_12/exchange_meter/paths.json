@@ -1,0 +1,64 @@
+{
+  "level1_manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "path": [
+    37,
+    9,
+    11,
+    10,
+    13
+  ],
+  "cycle": [
+    17,
+    14,
+    32,
+    70,
+    29
+  ],
+  "moved_probe_permutations": 96,
+  "nonzero_diagonal_columns": 60000,
+  "controls": {
+    "fixed_probe_control_per_letter": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "equal_time_different_bypass": [
+      0,
+      0,
+      0,
+      0,
+      -1
+    ],
+    "loop_difference_on_sharp_link": [
+      0,
+      0,
+      0,
+      0,
+      -1
+    ],
+    "loop_oriented_increment_on_material_match": [
+      -4,
+      -4,
+      -4,
+      -4,
+      -4
+    ]
+  }
+}
