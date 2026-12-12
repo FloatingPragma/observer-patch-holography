@@ -1,5 +1,11 @@
 # Reciprocal Seam OpenWave row programme
 
+## Which comparison could change several rows?
+
+1. **04 and 13.** [The three-reading test](row_04/confined_birth/README.md) detects the changing part of a single opening without needing to tune a loop or select a frequency. Look for the same comparison at a second location after release. Require an identity tag surviving the move and a released separated control capable of moving. The [six-seam counterexample](row_13/local_exit/README.md) identifies what conservation alone permits.
+2. **13 and 14.** Price the smallest separating and intact moves with the same supply and receiver. Use [the closed excursion](row_14/rest_response/README.md) to measure residual radiation. Require a second reference for any rest term and compare it at two cadences.
+3. **23 and 04.** Use the measured two-face response as a candidate free mediator. Compare two disjoint visitors with nonzero overlap on the same line. Hold direct work fixed. The [single intervention](row_23/mediated_price/README.md) and a permanent location record supply contrasting controls. Separate a clock effect by repeating the comparison with a second spacing.
+
 ## What the moving difference can answer
 
 1. **04 and 13.** Use the [two moving ends](row_04/two_fronts/PROOF.md) as a positive control for material movement and a negative control for independent identification of the sender. Couple an identity comparison to an unforced address change. Require a released separated control that can actually move. An unchanged address cannot decide binding if the comparison also freezes the control.

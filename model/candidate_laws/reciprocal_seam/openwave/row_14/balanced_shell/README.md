@@ -1,5 +1,7 @@
 # What can a return outside a closed shell change?
 
+**[What remains after moving the nine out and back?](../rest_response/README.md)** Move each group out and back. With waits that average away interference, the neutral preparation leaves more energy in radiation on all 20,128 directed paths tested. Moving the companion leaves this comparison unchanged. At full preparation, spacing the exchanges on each leg one record apart reverses 24 results. The comparison measures work left in the field. The ordering of the isolated rest masses remains open.
+
 **Observers can remove an exterior field without disturbing a single inner reading.** For the same nine occupied ranks the corrected work still changes sign with the receiver. There is also a unique way to equalize the mean potential at every eligible return. With four or more contacts of clearance even that most favourable field comparison makes the positive preparation more expensive.
 
 [Whole conversion](../separated_clock/README.md) · [Calculator](compare.py) · [Exact comparisons](result.json) · [Checks](test_shell.py)
