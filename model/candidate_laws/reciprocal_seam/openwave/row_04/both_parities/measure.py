@@ -11,6 +11,7 @@ import numpy as np
 from scipy.special import betaincinv
 
 from ..clocked_impulses import measure as prior
+from ..clocked_impulses.resolved import resolve
 from ...row_23.closed_price import study as benchmark
 from ...row_13.radiation_exchange.check import determinant
 
@@ -51,7 +52,7 @@ def timed(f, theta, vectors):
     banks = []
     for j in range(prior.WIDTH):
         d = 1 << j
-        z = (vectors**2) @ np.exp(1j * d * np.angle(f.phase))
+        z = (vectors**2) @ np.exp(1j * d * f.angles)
         phase = np.exp(1j * d * theta)
         singles = val(z, odd) * phase
         twins = val(z, even) * phase**2
@@ -80,12 +81,12 @@ def timed(f, theta, vectors):
     )
     # A fresh record of a reset on exactly two kills only that overlap.
     # A sign on two doubles its contribution to the dark fraction.
-    reset = [0, even[2] * np.cos(2 * (theta + np.angle(f.phase))).mean() / 2, 0]
+    reset = [0, even[2] * np.cos(2 * (theta + f.angles)).mean() / 2, 0]
     reset[2] = (
         odd[1] ** 2
         * np.real(
-            np.exp(1j * (theta + np.angle(f.phase)))[pair[0]]
-            * np.exp(1j * (theta + np.angle(f.phase)))[pair[1]]
+            np.exp(1j * (theta + f.angles))[pair[0]]
+            * np.exp(1j * (theta + f.angles))[pair[1]]
         ).mean()
         / 2
     )
@@ -158,7 +159,7 @@ def blind(D, forecast, f, theta, low_words):
             word = rng.integers(4, size=N)
             age = rng.integers(1, prior.MAX_AGE + 1, size=(N, 1))
             # Express the two amplitudes on axes co-rotating with the decoder.
-            actual = D[s, word] * np.exp(1j * (theta + np.angle(f.phase)) * age)
+            actual = D[s, word] * np.exp(1j * (theta + f.angles) * age)
             target = forecast[s, word]
             overlap = np.exp(
                 np.sum(
@@ -206,8 +207,15 @@ def blind(D, forecast, f, theta, low_words):
 
 
 def ordinary(t, C, area, f, theta, prices, mounted):
-    _, R, field, inv, pilots = benchmark.receiver.frame(mounted)
+    old, R, field, inv, pilots = benchmark.receiver.frame(mounted)
     benchmark.bank(R, field, inv)
+    # Use the same receiver calibration with the resolved phase powers.
+    r = t.seams.index(tuple(old["receiver"]))
+    contacts = [t.seams.index(tuple(a)) for a in old["contacts"]]
+    _, _, _, refined = benchmark.receiver.prob.detector(f, contacts, r)
+    signs = np.sign(field * f.field[r])
+    np.testing.assert_allclose(np.asarray(pilots) * signs, refined, atol=1e-11, rtol=0)
+    pilots = refined
     J = clock.old.words(
         *(
             3
@@ -219,7 +227,7 @@ def ordinary(t, C, area, f, theta, prices, mounted):
     det = cyclic(C, area, J[:, 1:].reshape(6, -1))
     D = J @ f.write.T
     forecast = clock.old.words(*pilots)
-    error = abs(theta + np.angle(f.phase)) * prior.MAX_AGE
+    error = abs(theta + f.angles) * prior.MAX_AGE
     residual = np.linalg.norm(abs(D - forecast) + abs(forecast) * error, axis=-1)
     assert np.max(residual) < 2.1e-6
     # Stop at a private uniform positive age, only disclosed for decoding.
@@ -290,7 +298,7 @@ def run(mounted=False):
     t, c, area, _, _, digest = src.chart(1, mounted)
     for doc in prev, prices:
         assert doc["manifest_sha256"] == src.PINS[0] and doc["archive_sha256"] == digest
-    f = clock.local.Field(c.toarray(), area, t.seams, 1)
+    f = resolve(clock.local.Field(c.toarray(), area, t.seams, 1))
     vectors, _, _, _ = prior.calibrated_modes(t, f)
     angles = json.loads(clock.FILE.read_bytes())
     assert prices["prior_sha256"] == src.digest(clock.FILE)
