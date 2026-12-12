@@ -1,0 +1,122 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "chart_table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "level202_manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "complete_manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "pilots": [
+    {
+      "level": 1,
+      "owners": 80,
+      "incident": 9,
+      "deficient": 1,
+      "births": 3,
+      "winners": 20,
+      "grants": 14,
+      "held": 13
+    },
+    {
+      "level": 2,
+      "owners": 320,
+      "incident": 47,
+      "deficient": 2,
+      "births": 20,
+      "winners": 80,
+      "grants": 55,
+      "held": 49
+    },
+    {
+      "level": 3,
+      "owners": 1280,
+      "incident": 151,
+      "deficient": 5,
+      "births": 61,
+      "winners": 319,
+      "grants": 223,
+      "held": 207
+    },
+    {
+      "level": 4,
+      "owners": 5120,
+      "incident": 532,
+      "deficient": 19,
+      "births": 218,
+      "winners": 1279,
+      "grants": 905,
+      "held": 855
+    }
+  ],
+  "cut_including_halo_births": {
+    "owners": 93721681,
+    "grants": 16915901,
+    "births": 4107926
+  },
+  "fourth_moment_factor_ceil_times_10m_and_chart": {
+    "held": {
+      "uniform_1": [
+        40152212,
+        0
+      ],
+      "uniform_2": [
+        40305237,
+        0
+      ],
+      "selected_1": [
+        41533303,
+        0
+      ],
+      "selected_2": [
+        43165614,
+        0
+      ]
+    },
+    "formed": {
+      "uniform_1": [
+        42142246,
+        23
+      ],
+      "uniform_2": [
+        44473383,
+        23
+      ],
+      "selected_1": [
+        55298577,
+        23
+      ],
+      "selected_2": [
+        81293572,
+        23
+      ]
+    }
+  },
+  "success_minimum": "0.99",
+  "target_nats_per_owner": "8154841207/20000000000",
+  "sphere_count": "826319960987810748689894135040963799785505853705351524105810994093007239045389182281486513049644106059489015031279197880320",
+  "incident_probability": "254/2401",
+  "forced_deficit_probability_lower": "2592/823543",
+  "births_per_owner_upper": "423473543/8235430000",
+  "winner_held_upper": "12507/70000",
+  "winner_formed_upper": "637401/24010000",
+  "upper_with_four_labels": 0.364281,
+  "ceilings": {
+    "uniform_1": {
+      "eligible_pool_nats_ceil_per_owner": 0.385653,
+      "independent_winners_nats_ceil_per_owner": 0.3222,
+      "reported_cut_nats_ceil_per_reporting_owner": 0.283401
+    },
+    "uniform_2": {
+      "eligible_pool_nats_ceil_per_owner": 0.389177,
+      "independent_winners_nats_ceil_per_owner": 0.324309,
+      "reported_cut_nats_ceil_per_reporting_owner": 0.286281
+    },
+    "selected_1": {
+      "eligible_pool_nats_ceil_per_owner": 0.40634,
+      "independent_winners_nats_ceil_per_owner": 0.335455,
+      "reported_cut_nats_ceil_per_reporting_owner": 0.299931
+    },
+    "selected_2": {
+      "eligible_pool_nats_ceil_per_owner": 0.433808,
+      "independent_winners_nats_ceil_per_owner": 0.352572,
+      "reported_cut_nats_ceil_per_reporting_owner": 0.322088
+    }
+  }
+}

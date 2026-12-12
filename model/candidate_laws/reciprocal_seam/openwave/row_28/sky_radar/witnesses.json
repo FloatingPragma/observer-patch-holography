@@ -1,0 +1,129 @@
+{
+  "input_sha256": "657dda9a378dc350ea17123a28323dc144eb6e47ff68b8bba32cce6d9fad0cd6",
+  "grid_denominator": 1000000,
+  "phase_half_width": "0.008273 / duty",
+  "endpoint_fraction": "99999/100000",
+  "end_direction": "(15999999,8000)/16000001",
+  "observations": {
+    "level13": [
+      {
+        "duty": 1,
+        "feasible_grid_numerator": 11371,
+        "excluded_grid_numerator": 11372,
+        "spatial_coefficients_a_b_c": [
+          0.0083210019,
+          -0.0017476383,
+          9.4364e-06
+        ],
+        "predicted_half_times": [
+          0.731765536,
+          0.7223820386,
+          0.7169607373,
+          0.7154444461,
+          0.7174450816,
+          0.7233809675,
+          0.7319909458
+        ],
+        "half_time_offsets_in_pad_units": [
+          0.99999,
+          -0.1794988717,
+          -0.9342543037,
+          -0.999760592,
+          -0.8750636526,
+          0.0418102696,
+          0.99999
+        ],
+        "next_grid_fourth_offset": -1.0001034406
+      },
+      {
+        "duty": 2,
+        "feasible_grid_numerator": 7980,
+        "excluded_grid_numerator": 7981,
+        "spatial_coefficients_a_b_c": [
+          0.005808392,
+          -0.0008616119,
+          9.5306e-06
+        ],
+        "predicted_half_times": [
+          0.7278645748,
+          0.7232345186,
+          0.7205574222,
+          0.7198121613,
+          0.720810198,
+          0.7237550199,
+          0.7280134184
+        ],
+        "half_time_offsets_in_pad_units": [
+          0.99999,
+          -0.1624941471,
+          -0.8079869906,
+          -0.9997558409,
+          -0.6472081914,
+          0.0751809072,
+          0.99999
+        ],
+        "next_grid_fourth_offset": -1.0002436777
+      }
+    ],
+    "level202-r3000": [
+      {
+        "duty": 1,
+        "feasible_grid_numerator": 11145,
+        "excluded_grid_numerator": 11146,
+        "spatial_coefficients_a_b_c": [
+          0.0081535191,
+          -0.0016770845,
+          9.4462e-06
+        ],
+        "predicted_half_times": [
+          0.731577274,
+          0.7225732502,
+          0.7173779313,
+          0.7159350826,
+          0.7178750626,
+          0.7235979364,
+          0.7318840631
+        ],
+        "half_time_offsets_in_pad_units": [
+          0.99999,
+          -0.18229922,
+          -0.7126402537,
+          -0.9999484588,
+          -0.7620564681,
+          -0.1587396579,
+          0.99999
+        ],
+        "next_grid_fourth_offset": -1.0002849243
+      },
+      {
+        "duty": 2,
+        "feasible_grid_numerator": 8538,
+        "excluded_grid_numerator": 8539,
+        "spatial_coefficients_a_b_c": [
+          0.006215735,
+          -0.0009815246,
+          9.5139e-06
+        ],
+        "predicted_half_times": [
+          0.7280036322,
+          0.7227341377,
+          0.7196995253,
+          0.7188706089,
+          0.7200375737,
+          0.7234309757,
+          0.7283253109
+        ],
+        "half_time_offsets_in_pad_units": [
+          0.99999,
+          -0.3240523495,
+          -0.9923134755,
+          -0.9999248515,
+          -0.8915250907,
+          -0.0596364931,
+          0.99999
+        ],
+        "next_grid_fourth_offset": -1.0004455765
+      }
+    ]
+  }
+}

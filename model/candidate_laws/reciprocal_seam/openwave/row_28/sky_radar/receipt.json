@@ -1,0 +1,221 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "input_sha256": "657dda9a378dc350ea17123a28323dc144eb6e47ff68b8bba32cce6d9fad0cd6",
+  "simulated_simultaneous_coverage": 0.99,
+  "frequency_count": 780,
+  "grid_denominator": 1000000,
+  "observations": {
+    "level13": {
+      "manifest_sha256": "33edffbc88f3cf1bbc61054e9b41337febea1dc2ebf29a16b9cafd01a11e8c45",
+      "receiver": "0",
+      "beacon": "268435456",
+      "challenges": [
+        [
+          9,
+          10,
+          11
+        ],
+        [
+          18,
+          19,
+          20
+        ],
+        [
+          27,
+          28,
+          29
+        ],
+        [
+          35,
+          36,
+          37
+        ],
+        [
+          44,
+          45,
+          46
+        ],
+        [
+          53,
+          54,
+          55
+        ],
+        [
+          61,
+          62,
+          63
+        ]
+      ],
+      "panels": [
+        {
+          "pulses": 1,
+          "flat_half_time_witness": 0.724,
+          "triples": 35,
+          "first_middle_last": {
+            "indices": [
+              1,
+              4,
+              7
+            ],
+            "excludes_from": 0.011372,
+            "ratio_upper": 0.99999894813166
+          },
+          "strongest": {
+            "indices": [
+              1,
+              4,
+              7
+            ],
+            "excludes_from": 0.011372,
+            "ratio_upper": 0.99999894813166
+          }
+        },
+        {
+          "pulses": 2,
+          "flat_half_time_witness": 0.724,
+          "triples": 35,
+          "first_middle_last": {
+            "indices": [
+              1,
+              4,
+              7
+            ],
+            "excludes_from": 0.007981,
+            "ratio_upper": 0.9999986877305833
+          },
+          "strongest": {
+            "indices": [
+              1,
+              4,
+              7
+            ],
+            "excludes_from": 0.007981,
+            "ratio_upper": 0.9999986877305833
+          }
+        }
+      ]
+    },
+    "level202-r3000": {
+      "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+      "beacon": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623746",
+      "challenges": [
+        [
+          9,
+          10,
+          11
+        ],
+        [
+          18,
+          19,
+          20
+        ],
+        [
+          27,
+          28,
+          29
+        ],
+        [
+          35,
+          36,
+          37
+        ],
+        [
+          44,
+          45,
+          46
+        ],
+        [
+          53,
+          54,
+          55
+        ],
+        [
+          61,
+          62,
+          63
+        ]
+      ],
+      "panels": [
+        {
+          "pulses": 1,
+          "flat_half_time_witness": 0.724,
+          "triples": 35,
+          "first_middle_last": {
+            "indices": [
+              1,
+              4,
+              7
+            ],
+            "excludes_from": 0.011146,
+            "ratio_upper": 0.9999968517933654
+          },
+          "strongest": {
+            "indices": [
+              1,
+              4,
+              7
+            ],
+            "excludes_from": 0.011146,
+            "ratio_upper": 0.9999968517933654
+          }
+        },
+        {
+          "pulses": 2,
+          "flat_half_time_witness": 0.724,
+          "triples": 35,
+          "first_middle_last": {
+            "indices": [
+              1,
+              4,
+              7
+            ],
+            "excludes_from": 0.008539,
+            "ratio_upper": 0.9999975241039015
+          },
+          "strongest": {
+            "indices": [
+              1,
+              4,
+              7
+            ],
+            "excludes_from": 0.008539,
+            "ratio_upper": 0.9999975241039015
+          }
+        }
+      ]
+    }
+  },
+  "synthetic": {
+    "oblique": {
+      "half_times": [
+        0.04507688532414478,
+        0.06569827010542366,
+        0.1275998201171837,
+        0.25375554908451403,
+        0.5000036689476675
+      ],
+      "score_at_zero": 2.1058337049192732,
+      "rate": 0.6931471805599453,
+      "fifth_prediction": 0.5000036689476675
+    },
+    "flat": {
+      "half_times": [
+        0.0625,
+        0.08838834764831845,
+        0.13975424859373686,
+        0.19764235376052372,
+        0.2576941016011038
+      ],
+      "score_at_zero": 1.0,
+      "rate": 0.0,
+      "fifth_prediction": 0.2576941016011038
+    },
+    "flat_mimic": {
+      "speed_squared": 0.004840557147386667,
+      "position_dot_velocity": -0.0012781100215337809,
+      "fourth_prediction": 0.19475184155176406
+    },
+    "minimum_radial_residual": 0.005925033684698302
+  }
+}
