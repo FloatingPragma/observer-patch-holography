@@ -1,5 +1,7 @@
 # What the observer's scale reads with the electric field attached
 
+[How much work starts the release?](WEAK_SWITCH.md) Two local occupancy counts determine the first two work moments. The standard deviation exceeds .43467 neutral exchange units for every orientation on this lower line.
+
 [An undriven passage with the electric price active](WEAK_CORRIDOR.md) After release R recovers its double and T reads the priced angular column. Reorientation changes the selected rate by a factor of 213. Accepting the whole line leaves overlapping counting intervals.
 
 [Which measured orientations can cross fixed ports?](WEAK_PORTS.md) For the original orientation the two local reflection measurements bound recovery below .735% throughout a symmetric release. Two of sixty proper turns give the largest upper limit, 78.93%.
