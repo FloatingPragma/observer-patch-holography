@@ -1,0 +1,292 @@
+{
+  "controls": {
+    "changed_input_seam": 1189,
+    "compared": 38048,
+    "confined": 1189,
+    "inverses": 1189,
+    "pairs": 1189,
+    "single_face_leaks": 1189,
+    "steps": 16
+  },
+  "endpoint_audit": {
+    "aligned": 118798001,
+    "bridges": 4611722,
+    "changed": 29173943,
+    "from_zero": 27261822,
+    "listeners": 30020043,
+    "roots": 75,
+    "unresolved": 83247
+  },
+  "engine_sha256": "f03c0a550c047cdd0fa3a1f424bd6e8b16a0f52a26886147bb3692eb9a023f6e",
+  "examples": {
+    "deep": {
+      "corners": [
+        6,
+        6
+      ],
+      "edge": [
+        1597170311,
+        0,
+        1,
+        1597170309,
+        1,
+        2,
+        0
+      ],
+      "faces": [
+        25716376,
+        25716379
+      ],
+      "first_increment": "0",
+      "rounds": 1772,
+      "turns": [
+        0,
+        0
+      ]
+    },
+    "initially_quiet": {
+      "corners": [
+        6,
+        6
+      ],
+      "edge": [
+        1360527360,
+        0,
+        2,
+        1545863168,
+        2,
+        1,
+        0
+      ],
+      "faces": [
+        1,
+        84821
+      ],
+      "first_increment": "0",
+      "rounds": 91,
+      "turns": [
+        0,
+        0
+      ]
+    },
+    "rim": {
+      "corners": [
+        12,
+        6
+      ],
+      "edge": [
+        1359242249,
+        0,
+        0,
+        1359242254,
+        2,
+        3,
+        0
+      ],
+      "faces": [
+        5832,
+        5837
+      ],
+      "first_increment": "1/6",
+      "rounds": 1,
+      "turns": [
+        -3,
+        0
+      ]
+    },
+    "transfer": {
+      "corners": [
+        24,
+        12
+      ],
+      "edge": [
+        1362100230,
+        2,
+        10,
+        1362100236,
+        0,
+        8,
+        -3
+      ],
+      "faces": [
+        2,
+        84825
+      ],
+      "first_increment": "1/4",
+      "rounds": 90,
+      "turns": [
+        -3,
+        3
+      ]
+    },
+    "zero_to_signal": {
+      "corners": [
+        6,
+        24
+      ],
+      "edge": [
+        1359216640,
+        0,
+        8,
+        1362100224,
+        2,
+        10,
+        0
+      ],
+      "faces": [
+        1,
+        2
+      ],
+      "first_increment": "-1/12",
+      "rounds": 90,
+      "turns": [
+        0,
+        -3
+      ]
+    }
+  },
+  "frequencies": {
+    "6": {
+      "components_by_size": {
+        "2": 87,
+        "3": 1
+      },
+      "directions": 89,
+      "distinct_sharp_values": {
+        "1": 51,
+        "2": 36,
+        "3": 3
+      },
+      "nonzero": 15,
+      "pairs": 90,
+      "shared": {
+        "0": 90
+      },
+      "variable": 39
+    },
+    "7": {
+      "components_by_size": {
+        "2": 1060,
+        "3": 13
+      },
+      "directions": 1086,
+      "distinct_sharp_values": {
+        "1": 713,
+        "2": 326,
+        "3": 47,
+        "4": 12,
+        "5": 1
+      },
+      "nonzero": 218,
+      "pairs": 1099,
+      "shared": {
+        "1": 1082,
+        "2": 17
+      },
+      "variable": 386
+    }
+  },
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "measurement": {
+    "blocks": 75,
+    "eligible_faces": 29993710,
+    "faces_no_rim_path": 0,
+    "faces_with_circulation": 3535907,
+    "first_changes": 29173943,
+    "first_changes_on_zero": 27261822,
+    "isolates": 66,
+    "max_corners": 228,
+    "max_depth": 1772,
+    "nonbridge_measured": 118798001,
+    "pairs": 1189,
+    "panel_rank": 30020043,
+    "tree_height": 3960
+  },
+  "mesh": {
+    "arcs": 237721346,
+    "closed_merged_faces": 30020118,
+    "confirmed_bridges": 4611722,
+    "connected_inside": 93472853,
+    "core_component_seams": 123492970,
+    "enrolled_internal": 123539727,
+    "known_outside": 246590,
+    "native_faces": 46843056,
+    "other_core_components": 202241,
+    "pentagons": 0,
+    "reporting": 93721681,
+    "uncertified_sides_seams": 83247,
+    "unknown_membership": 2238
+  },
+  "pair_columns": [
+    "a",
+    "b",
+    "lambda",
+    "shared",
+    "corners_a",
+    "corners_b",
+    "projection",
+    "value_and_first_shot",
+    "seams"
+  ],
+  "pairs_sha256": "125d56dee6c3216d0021f3caac308724f509a2ec427c44f0d078a1df7d0c994b",
+  "release": "20261203-electric-seams-v1",
+  "rounds_at_least": {
+    "1": [
+      118798001,
+      29173943
+    ],
+    "100": [
+      106105783,
+      26075319
+    ],
+    "1024": [
+      21246801,
+      5230217
+    ],
+    "1500": [
+      2843790,
+      702175
+    ],
+    "16": [
+      116910522,
+      28712492
+    ],
+    "1772": [
+      1,
+      0
+    ],
+    "2": [
+      118688403,
+      29147452
+    ],
+    "256": [
+      87277606,
+      21452094
+    ],
+    "32": [
+      114834678,
+      28202287
+    ],
+    "4": [
+      118448460,
+      29087673
+    ],
+    "512": [
+      60231098,
+      14808540
+    ]
+  },
+  "run": "level202-r7904",
+  "schema": "oph.observer-census.free-field.v1",
+  "seam_columns": [
+    "from",
+    "slot",
+    "port",
+    "to",
+    "reverse_slot",
+    "reverse_port",
+    "opening",
+    "coefficient",
+    "strict"
+  ]
+}

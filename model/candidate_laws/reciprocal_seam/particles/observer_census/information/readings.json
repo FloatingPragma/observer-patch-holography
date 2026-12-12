@@ -1,0 +1,2036 @@
+{
+  "comparisons": [
+    {
+      "counts": [
+        [
+          13014337,
+          366894
+        ],
+        [
+          65111335,
+          1837986
+        ],
+        [
+          13023438,
+          367691
+        ]
+      ],
+      "given_y": [
+        {
+          "n": 91149110,
+          "remaining_bits": 1.148711834586,
+          "shift_bits": 1.2e-10
+        },
+        {
+          "n": 2572571,
+          "remaining_bits": 1.148441634327,
+          "shift_bits": 1.50555e-07
+        }
+      ],
+      "id": "receipt",
+      "joint_bits": 1.330137444905,
+      "mutual_bits": 4.249e-09,
+      "n": 93721681,
+      "x": "Prepared load",
+      "x_bits": 1.148704422095,
+      "x_given_y_bits": 1.148704417846,
+      "x_labels": [
+        "vacancy",
+        "single",
+        "double"
+      ],
+      "y": "Arrival through version 7,904",
+      "y_bits": 0.181433027059,
+      "y_given_x_bits": 0.181433022809,
+      "y_labels": [
+        "arrived",
+        "missing"
+      ]
+    },
+    {
+      "counts": [
+        [
+          8601411,
+          2878943,
+          1533983,
+          0
+        ],
+        [
+          43039052,
+          14401941,
+          7670342,
+          0
+        ],
+        [
+          8610235,
+          2880223,
+          1532979,
+          1
+        ]
+      ],
+      "given_y": [
+        {
+          "n": 60250698,
+          "remaining_bits": 1.14872537801,
+          "shift_bits": 5.605e-09
+        },
+        {
+          "n": 20161107,
+          "remaining_bits": 1.148702355708,
+          "shift_bits": 3.397e-09
+        },
+        {
+          "n": 10737304,
+          "remaining_bits": 1.148653347054,
+          "shift_bits": 9.6647e-08
+        },
+        {
+          "n": 1,
+          "remaining_bits": 0.0,
+          "shift_bits": 2.807118220053
+        }
+      ],
+      "id": "inlet",
+      "joint_bits": 2.388433512538,
+      "mutual_bits": 4.6639e-08,
+      "n": 91149110,
+      "x": "Recorded load",
+      "x_bits": 1.148711834586,
+      "x_given_y_bits": 1.148711787948,
+      "x_labels": [
+        "vacancy",
+        "single",
+        "double"
+      ],
+      "y": "Inlet at observer 0",
+      "y_bits": 1.239721724591,
+      "y_given_x_bits": 1.239721677952,
+      "y_labels": [
+        "0",
+        "1",
+        "2",
+        "home"
+      ]
+    },
+    {
+      "counts": [
+        [
+          9371300,
+          4009931,
+          0
+        ],
+        [
+          0,
+          66949321,
+          0
+        ],
+        [
+          0,
+          4010010,
+          9381119
+        ]
+      ],
+      "given_y": [
+        {
+          "n": 9371300,
+          "remaining_bits": 0.0,
+          "shift_bits": 2.808171988603
+        },
+        {
+          "n": 74969262,
+          "remaining_bits": 0.597704316945,
+          "shift_bits": 0.136043055776
+        },
+        {
+          "n": 9381119,
+          "remaining_bits": 0.0,
+          "shift_bits": 2.80710523198
+        }
+      ],
+      "id": "load_repair",
+      "joint_bits": 1.400298655532,
+      "mutual_bits": 0.670592516104,
+      "n": 93721681,
+      "x": "Prepared load",
+      "x_bits": 1.148704422095,
+      "x_given_y_bits": 0.478111905991,
+      "x_labels": [
+        "vacancy",
+        "single",
+        "double"
+      ],
+      "y": "Settled load",
+      "y_bits": 0.922186749541,
+      "y_given_x_bits": 0.251594233436,
+      "y_labels": [
+        "vacancy",
+        "single",
+        "double"
+      ]
+    },
+    {
+      "counts": [
+        [
+          0,
+          13381231,
+          0
+        ],
+        [
+          13388705,
+          13388371,
+          40172245
+        ],
+        [
+          13391129,
+          0,
+          0
+        ]
+      ],
+      "given_y": [
+        {
+          "n": 26779834,
+          "remaining_bits": 0.99999999409,
+          "shift_bits": 0.646314404866
+        },
+        {
+          "n": 26769602,
+          "remaining_bits": 0.999999948683,
+          "shift_bits": 0.646432972149
+        },
+        {
+          "n": 40172245,
+          "remaining_bits": 0.0,
+          "shift_bits": 0.485313406922
+        }
+      ],
+      "id": "initial_charge",
+      "joint_bits": 2.127986976256,
+      "mutual_bits": 0.577337862121,
+      "n": 93721681,
+      "x": "Initial load",
+      "x_bits": 1.148704422095,
+      "x_given_y_bits": 0.571366559975,
+      "x_labels": [
+        "vacancy",
+        "single",
+        "double"
+      ],
+      "y": "Charge in e/3",
+      "y_bits": 1.556620416281,
+      "y_given_x_bits": 0.979282554161,
+      "y_labels": [
+        "-3",
+        "0",
+        "1"
+      ]
+    },
+    {
+      "counts": [
+        [
+          0,
+          9371300,
+          0
+        ],
+        [
+          17398673,
+          17398344,
+          40172245
+        ],
+        [
+          9381119,
+          0,
+          0
+        ]
+      ],
+      "given_y": [
+        {
+          "n": 26779792,
+          "remaining_bits": 0.934340948747,
+          "shift_bits": 0.438123443396
+        },
+        {
+          "n": 26769644,
+          "remaining_bits": 0.9341322472,
+          "shift_bits": 0.438159401529
+        },
+        {
+          "n": 40172245,
+          "remaining_bits": 0.0,
+          "shift_bits": 0.322083630457
+        }
+      ],
+      "id": "settled_charge",
+      "joint_bits": 2.090411994284,
+      "mutual_bits": 0.388395171784,
+      "n": 93721681,
+      "x": "Settled load",
+      "x_bits": 0.922186749541,
+      "x_given_y_bits": 0.533791577756,
+      "x_labels": [
+        "vacancy",
+        "single",
+        "double"
+      ],
+      "y": "Charge in e/3",
+      "y_bits": 1.556620416527,
+      "y_given_x_bits": 1.168225244743,
+      "y_labels": [
+        "-3",
+        "0",
+        "1"
+      ]
+    },
+    {
+      "counts": [
+        [
+          0,
+          0,
+          1001475
+        ],
+        [
+          0,
+          121537139,
+          0
+        ],
+        [
+          1001113,
+          0,
+          0
+        ]
+      ],
+      "given_y": [
+        {
+          "n": 1001113,
+          "remaining_bits": 0.0,
+          "shift_bits": 6.947226410832
+        },
+        {
+          "n": 121537139,
+          "remaining_bits": 0.0,
+          "shift_bits": 0.023577811551
+        },
+        {
+          "n": 1001475,
+          "remaining_bits": 0.0,
+          "shift_bits": 6.946704830147
+        }
+      ],
+      "id": "peer_copy",
+      "joint_bits": 0.135806432965,
+      "mutual_bits": 0.135806432965,
+      "n": 123539727,
+      "x": "Lower offset change",
+      "x_bits": 0.135806432965,
+      "x_given_y_bits": 0.0,
+      "x_labels": [
+        "-3",
+        "0",
+        "3"
+      ],
+      "y": "Higher offset change",
+      "y_bits": 0.135806432965,
+      "y_given_x_bits": 0.0,
+      "y_labels": [
+        "-3",
+        "0",
+        "3"
+      ]
+    },
+    {
+      "counts": [
+        [
+          0,
+          119530277,
+          0
+        ],
+        [
+          1001475,
+          2006862,
+          1001113
+        ]
+      ],
+      "given_y": [
+        {
+          "n": 1001475,
+          "remaining_bits": 0.0,
+          "shift_bits": 4.945426890262
+        },
+        {
+          "n": 121537139,
+          "remaining_bits": 0.121382669647,
+          "shift_bits": 0.007090856744
+        },
+        {
+          "n": 1001113,
+          "remaining_bits": 0.0,
+          "shift_bits": 4.945426890262
+        }
+      ],
+      "id": "guard_primary",
+      "joint_bits": 0.255221480669,
+      "mutual_bits": 0.087141644623,
+      "n": 123539727,
+      "x": "Enrolled decision",
+      "x_bits": 0.206556692326,
+      "x_given_y_bits": 0.119415047704,
+      "x_labels": [
+        "quiet",
+        "strict"
+      ],
+      "y": "Lower offset change",
+      "y_bits": 0.135806432965,
+      "y_given_x_bits": 0.048664788342,
+      "y_labels": [
+        "-3",
+        "0",
+        "3"
+      ]
+    },
+    {
+      "counts": [
+        [
+          0,
+          2004289,
+          0
+        ],
+        [
+          0,
+          11737678,
+          0
+        ],
+        [
+          1001475,
+          1005303,
+          0
+        ],
+        [
+          0,
+          11731627,
+          0
+        ],
+        [
+          0,
+          68560167,
+          0
+        ],
+        [
+          0,
+          11745491,
+          0
+        ],
+        [
+          0,
+          1001559,
+          1001113
+        ],
+        [
+          0,
+          11741569,
+          0
+        ],
+        [
+          0,
+          2009456,
+          0
+        ]
+      ],
+      "given_y": [
+        {
+          "n": 1001475,
+          "remaining_bits": 0.0,
+          "shift_bits": 5.943950210236
+        },
+        {
+          "n": 121537139,
+          "remaining_bits": 2.078503418206,
+          "shift_bits": 0.007090865179
+        },
+        {
+          "n": 1001113,
+          "remaining_bits": 0.0,
+          "shift_bits": 5.946905083302
+        }
+      ],
+      "id": "pair_primary",
+      "joint_bits": 2.180617158914,
+      "mutual_bits": 0.103351733911,
+      "n": 123539727,
+      "x": "Ordered input loads",
+      "x_bits": 2.14816245986,
+      "x_given_y_bits": 2.044810725949,
+      "x_labels": [
+        "0,0",
+        "0,1",
+        "0,2",
+        "1,0",
+        "1,1",
+        "1,2",
+        "2,0",
+        "2,1",
+        "2,2"
+      ],
+      "y": "Lower offset change",
+      "y_bits": 0.135806432965,
+      "y_given_x_bits": 0.032454699054,
+      "y_labels": [
+        "-3",
+        "0",
+        "3"
+      ]
+    },
+    {
+      "counts": [
+        [
+          0,
+          1001475
+        ],
+        [
+          121537139,
+          0
+        ],
+        [
+          0,
+          1001113
+        ]
+      ],
+      "given_y": [
+        {
+          "n": 121537139,
+          "remaining_bits": 0.0,
+          "shift_bits": 0.023577811551
+        },
+        {
+          "n": 2002588,
+          "remaining_bits": 0.999999976429,
+          "shift_bits": 5.946965596919
+        }
+      ],
+      "id": "primary_U",
+      "joint_bits": 0.135806432965,
+      "mutual_bits": 0.119596360291,
+      "n": 123539727,
+      "x": "Lower offset change",
+      "x_bits": 0.135806432965,
+      "x_given_y_bits": 0.016210072674,
+      "x_labels": [
+        "-3",
+        "0",
+        "3"
+      ],
+      "y": "Zero-reference contrast",
+      "y_bits": 0.119596360291,
+      "y_given_x_bits": 0.0,
+      "y_labels": [
+        "0",
+        "1/2"
+      ]
+    },
+    {
+      "counts": [
+        [
+          119530277,
+          0
+        ],
+        [
+          2006862,
+          2002588
+        ]
+      ],
+      "given_y": [
+        {
+          "n": 121537139,
+          "remaining_bits": 0.121382669647,
+          "shift_bits": 0.007090856744
+        },
+        {
+          "n": 2002588,
+          "remaining_bits": 0.0,
+          "shift_bits": 4.945426890262
+        }
+      ],
+      "id": "guard_U",
+      "joint_bits": 0.239011407995,
+      "mutual_bits": 0.087141644623,
+      "n": 123539727,
+      "x": "Enrolled decision",
+      "x_bits": 0.206556692326,
+      "x_given_y_bits": 0.119415047704,
+      "x_labels": [
+        "quiet",
+        "strict"
+      ],
+      "y": "Zero-reference contrast",
+      "y_bits": 0.119596360291,
+      "y_given_x_bits": 0.032454715668,
+      "y_labels": [
+        "0",
+        "1/2"
+      ]
+    },
+    {
+      "counts": [
+        [
+          2004289,
+          0
+        ],
+        [
+          11737678,
+          0
+        ],
+        [
+          1005303,
+          1001475
+        ],
+        [
+          11731627,
+          0
+        ],
+        [
+          68560167,
+          0
+        ],
+        [
+          11745491,
+          0
+        ],
+        [
+          1001559,
+          1001113
+        ],
+        [
+          11741569,
+          0
+        ],
+        [
+          2009456,
+          0
+        ]
+      ],
+      "given_y": [
+        {
+          "n": 121537139,
+          "remaining_bits": 2.078503418206,
+          "shift_bits": 0.007090865179
+        },
+        {
+          "n": 2002588,
+          "remaining_bits": 0.999999976429,
+          "shift_bits": 4.94542740327
+        }
+      ],
+      "id": "pair_U",
+      "joint_bits": 2.180617158914,
+      "mutual_bits": 0.087141661237,
+      "n": 123539727,
+      "x": "Ordered input loads",
+      "x_bits": 2.14816245986,
+      "x_given_y_bits": 2.061020798623,
+      "x_labels": [
+        "0,0",
+        "0,1",
+        "0,2",
+        "1,0",
+        "1,1",
+        "1,2",
+        "2,0",
+        "2,1",
+        "2,2"
+      ],
+      "y": "Zero-reference contrast",
+      "y_bits": 0.119596360291,
+      "y_given_x_bits": 0.032454699054,
+      "y_labels": [
+        "0",
+        "1/2"
+      ]
+    },
+    {
+      "counts": [
+        [
+          2582990,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1086512,
+          0,
+          157270,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2583112,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6154080,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1554451,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          156807,
+          0,
+          1085567,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1552969
+        ]
+      ],
+      "given_y": [
+        {
+          "n": 2582990,
+          "remaining_bits": 0.0,
+          "shift_bits": 2.711083278773
+        },
+        {
+          "n": 1086512,
+          "remaining_bits": 0.0,
+          "shift_bits": 3.765391693107
+        },
+        {
+          "n": 2583112,
+          "remaining_bits": 0.0,
+          "shift_bits": 2.711015138889
+        },
+        {
+          "n": 6468157,
+          "remaining_bits": 0.328794417218,
+          "shift_bits": 1.241840051568
+        },
+        {
+          "n": 1554451,
+          "remaining_bits": 0.0,
+          "shift_bits": 3.443720196661
+        },
+        {
+          "n": 1085567,
+          "remaining_bits": 0.0,
+          "shift_bits": 3.767025793971
+        },
+        {
+          "n": 1552969,
+          "remaining_bits": 0.0,
+          "shift_bits": 3.445096305596
+        }
+      ],
+      "id": "outward",
+      "joint_bits": 2.625615990784,
+      "mutual_bits": 2.41943259301,
+      "n": 16913758,
+      "x": "Idle transfer",
+      "x_bits": 2.545170108664,
+      "x_given_y_bits": 0.125737515654,
+      "x_labels": [
+        "-4",
+        "-3",
+        "-1",
+        "0",
+        "1",
+        "3",
+        "4"
+      ],
+      "y": "Outward reading",
+      "y_bits": 2.49987847513,
+      "y_given_x_bits": 0.08044588212,
+      "y_labels": [
+        "-4",
+        "-3",
+        "-1",
+        "0",
+        "1",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "counts": [
+        [
+          2582990
+        ],
+        [
+          1243782
+        ],
+        [
+          2583112
+        ],
+        [
+          6154080
+        ],
+        [
+          1554451
+        ],
+        [
+          1242374
+        ],
+        [
+          1552969
+        ]
+      ],
+      "given_y": [
+        {
+          "n": 16913758,
+          "remaining_bits": 2.545170108664,
+          "shift_bits": 0.0
+        }
+      ],
+      "id": "returned",
+      "joint_bits": 2.545170108664,
+      "mutual_bits": 0.0,
+      "n": 16913758,
+      "x": "Idle transfer",
+      "x_bits": 2.545170108664,
+      "x_given_y_bits": 2.545170108664,
+      "x_labels": [
+        "-4",
+        "-3",
+        "-1",
+        "0",
+        "1",
+        "3",
+        "4"
+      ],
+      "y": "Returned minus primary",
+      "y_bits": 0.0,
+      "y_given_x_bits": 0.0,
+      "y_labels": [
+        "0"
+      ]
+    },
+    {
+      "counts": [
+        [
+          0,
+          26528,
+          0,
+          26073,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          41073,
+          0,
+          82634,
+          122454,
+          40905,
+          122378
+        ],
+        [
+          0,
+          0,
+          0,
+          26347,
+          0,
+          26453,
+          0
+        ],
+        [
+          1151429,
+          383735,
+          0,
+          384627,
+          0,
+          0,
+          0
+        ],
+        [
+          1431561,
+          476882,
+          1431726,
+          5251756,
+          1431997,
+          476947,
+          1430591
+        ],
+        [
+          0,
+          0,
+          1151386,
+          382643,
+          0,
+          384040,
+          0
+        ],
+        [
+          0,
+          315564,
+          0,
+          0,
+          0,
+          314029,
+          0
+        ]
+      ],
+      "given_y": [
+        {
+          "n": 2582990,
+          "remaining_bits": 0.991498822448,
+          "shift_bits": 0.686875593792
+        },
+        {
+          "n": 1243782,
+          "remaining_bits": 1.836606499872,
+          "shift_bits": 0.884379809673
+        },
+        {
+          "n": 2583112,
+          "remaining_bits": 0.991486974197,
+          "shift_bits": 0.687365140266
+        },
+        {
+          "n": 6154080,
+          "remaining_bits": 0.844958452456,
+          "shift_bits": 0.119122810667
+        },
+        {
+          "n": 1554451,
+          "remaining_bits": 0.397852894363,
+          "shift_bits": 0.488817674148
+        },
+        {
+          "n": 1242374,
+          "remaining_bits": 1.835727460918,
+          "shift_bits": 0.882329160087
+        },
+        {
+          "n": 1552969,
+          "remaining_bits": 0.397945971991,
+          "shift_bits": 0.488852242645
+        }
+      ],
+      "id": "route_0",
+      "joint_bits": 3.498449333731,
+      "mutual_bits": 0.472869437771,
+      "n": 16913758,
+      "x": "Booking class",
+      "x_bits": 1.426148662838,
+      "x_given_y_bits": 0.953279225067,
+      "x_labels": [
+        "formed_double",
+        "formed_single",
+        "formed_vacancy",
+        "held_double",
+        "held_single",
+        "held_vacancy",
+        "own_partner"
+      ],
+      "y": "Idle transfer",
+      "y_bits": 2.545170108664,
+      "y_given_x_bits": 2.072300670893,
+      "y_labels": [
+        "-4",
+        "-3",
+        "-1",
+        "0",
+        "1",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "counts": [
+        [
+          0,
+          0,
+          0,
+          930460,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1242374,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1552969
+        ],
+        [
+          0,
+          1243782,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          928094,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1554451,
+          0,
+          0
+        ],
+        [
+          2582990,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2583112,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4295526,
+          0,
+          0,
+          0
+        ]
+      ],
+      "given_y": [
+        {
+          "n": 2582990,
+          "remaining_bits": 0.0,
+          "shift_bits": 2.711083278773
+        },
+        {
+          "n": 1243782,
+          "remaining_bits": 0.0,
+          "shift_bits": 3.765391693107
+        },
+        {
+          "n": 2583112,
+          "remaining_bits": 0.0,
+          "shift_bits": 2.711015138889
+        },
+        {
+          "n": 6154080,
+          "remaining_bits": 1.185729446701,
+          "shift_bits": 1.458582138755
+        },
+        {
+          "n": 1554451,
+          "remaining_bits": 0.0,
+          "shift_bits": 3.443720196661
+        },
+        {
+          "n": 1242374,
+          "remaining_bits": 0.0,
+          "shift_bits": 3.767025793971
+        },
+        {
+          "n": 1552969,
+          "remaining_bits": 0.0,
+          "shift_bits": 3.445096305596
+        }
+      ],
+      "id": "charge_pair_0",
+      "joint_bits": 2.976598409421,
+      "mutual_bits": 2.545170108664,
+      "n": 16913758,
+      "x": "Issuer and receiver charges",
+      "x_bits": 2.976598409421,
+      "x_given_y_bits": 0.431428300757,
+      "x_labels": [
+        "-3,-3",
+        "-3,0",
+        "-3,1",
+        "0,-3",
+        "0,0",
+        "0,1",
+        "1,-3",
+        "1,0",
+        "1,1"
+      ],
+      "y": "Idle transfer",
+      "y_bits": 2.545170108664,
+      "y_given_x_bits": 0.0,
+      "y_labels": [
+        "-4",
+        "-3",
+        "-1",
+        "0",
+        "1",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "counts": [
+        [
+          0,
+          26371,
+          0,
+          26230,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          41032,
+          0,
+          82039,
+          122267,
+          41183,
+          122923
+        ],
+        [
+          0,
+          0,
+          0,
+          26594,
+          0,
+          26206,
+          0
+        ],
+        [
+          1151778,
+          383635,
+          0,
+          384378,
+          0,
+          0,
+          0
+        ],
+        [
+          1431155,
+          476356,
+          1430419,
+          5251830,
+          1431080,
+          478300,
+          1432320
+        ],
+        [
+          0,
+          0,
+          1150294,
+          383317,
+          0,
+          384458,
+          0
+        ],
+        [
+          0,
+          314956,
+          0,
+          0,
+          0,
+          314637,
+          0
+        ]
+      ],
+      "given_y": [
+        {
+          "n": 2582933,
+          "remaining_bits": 0.991544300704,
+          "shift_bits": 0.687212180642
+        },
+        {
+          "n": 1242350,
+          "remaining_bits": 1.836168439121,
+          "shift_bits": 0.883935213464
+        },
+        {
+          "n": 2580713,
+          "remaining_bits": 0.991484211162,
+          "shift_bits": 0.687344728918
+        },
+        {
+          "n": 6154388,
+          "remaining_bits": 0.8451105628,
+          "shift_bits": 0.119172942208
+        },
+        {
+          "n": 1553347,
+          "remaining_bits": 0.397624390808,
+          "shift_bits": 0.488732888814
+        },
+        {
+          "n": 1244784,
+          "remaining_bits": 1.835207486957,
+          "shift_bits": 0.881054781847
+        },
+        {
+          "n": 1555243,
+          "remaining_bits": 0.398779745242,
+          "shift_bits": 0.489162738561
+        }
+      ],
+      "id": "route_1",
+      "joint_bits": 3.49859018519,
+      "mutual_bits": 0.472817307774,
+      "n": 16913758,
+      "x": "Booking class",
+      "x_bits": 1.426148662838,
+      "x_given_y_bits": 0.953331355064,
+      "x_labels": [
+        "formed_double",
+        "formed_single",
+        "formed_vacancy",
+        "held_double",
+        "held_single",
+        "held_vacancy",
+        "own_partner"
+      ],
+      "y": "Idle transfer",
+      "y_bits": 2.545258830126,
+      "y_given_x_bits": 2.072441522352,
+      "y_labels": [
+        "-4",
+        "-3",
+        "-1",
+        "0",
+        "1",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "counts": [
+        [
+          0,
+          0,
+          0,
+          930418,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1244784,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1555243
+        ],
+        [
+          0,
+          1242350,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          927673,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1553347,
+          0,
+          0
+        ],
+        [
+          2582933,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2580713,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4296297,
+          0,
+          0,
+          0
+        ]
+      ],
+      "given_y": [
+        {
+          "n": 2582933,
+          "remaining_bits": 0.0,
+          "shift_bits": 2.711115115723
+        },
+        {
+          "n": 1242350,
+          "remaining_bits": 0.0,
+          "shift_bits": 3.767053664013
+        },
+        {
+          "n": 2580713,
+          "remaining_bits": 0.0,
+          "shift_bits": 2.712355628023
+        },
+        {
+          "n": 6154388,
+          "remaining_bits": 1.185529756035,
+          "shift_bits": 1.458509936419
+        },
+        {
+          "n": 1553347,
+          "remaining_bits": 0.0,
+          "shift_bits": 3.444745189529
+        },
+        {
+          "n": 1244784,
+          "remaining_bits": 0.0,
+          "shift_bits": 3.764229915192
+        },
+        {
+          "n": 1555243,
+          "remaining_bits": 0.0,
+          "shift_bits": 3.442985324036
+        }
+      ],
+      "id": "charge_pair_1",
+      "joint_bits": 2.976636061855,
+      "mutual_bits": 2.545258830126,
+      "n": 16913758,
+      "x": "Issuer and receiver charges",
+      "x_bits": 2.976636061855,
+      "x_given_y_bits": 0.43137723173,
+      "x_labels": [
+        "-3,-3",
+        "-3,0",
+        "-3,1",
+        "0,-3",
+        "0,0",
+        "0,1",
+        "1,-3",
+        "1,0",
+        "1,1"
+      ],
+      "y": "Idle transfer",
+      "y_bits": 2.545258830126,
+      "y_given_x_bits": 0.0,
+      "y_labels": [
+        "-4",
+        "-3",
+        "-1",
+        "0",
+        "1",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "counts": [
+        [
+          0,
+          26329,
+          0,
+          26272,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          40906,
+          0,
+          81881,
+          122861,
+          40991,
+          122805
+        ],
+        [
+          0,
+          0,
+          0,
+          26475,
+          0,
+          26325,
+          0
+        ],
+        [
+          1153043,
+          383356,
+          0,
+          383392,
+          0,
+          0,
+          0
+        ],
+        [
+          1433889,
+          476882,
+          1432937,
+          5248998,
+          1430918,
+          476447,
+          1431389
+        ],
+        [
+          0,
+          0,
+          1150486,
+          384550,
+          0,
+          383033,
+          0
+        ],
+        [
+          0,
+          314615,
+          0,
+          0,
+          0,
+          314978,
+          0
+        ]
+      ],
+      "given_y": [
+        {
+          "n": 2586932,
+          "remaining_bits": 0.991481418072,
+          "shift_bits": 0.686747055207
+        },
+        {
+          "n": 1242088,
+          "remaining_bits": 1.835529119098,
+          "shift_bits": 0.88252674464
+        },
+        {
+          "n": 2583423,
+          "remaining_bits": 0.991360109245,
+          "shift_bits": 0.686431823832
+        },
+        {
+          "n": 6151568,
+          "remaining_bits": 0.845295030698,
+          "shift_bits": 0.119083030112
+        },
+        {
+          "n": 1553779,
+          "remaining_bits": 0.398902192208,
+          "shift_bits": 0.489208464558
+        },
+        {
+          "n": 1241774,
+          "remaining_bits": 1.835965910176,
+          "shift_bits": 0.883796699006
+        },
+        {
+          "n": 1554194,
+          "remaining_bits": 0.398699759874,
+          "shift_bits": 0.489132886774
+        }
+      ],
+      "id": "route_2",
+      "joint_bits": 3.498608077457,
+      "mutual_bits": 0.472777246193,
+      "n": 16913758,
+      "x": "Booking class",
+      "x_bits": 1.426148662838,
+      "x_given_y_bits": 0.953371416645,
+      "x_labels": [
+        "formed_double",
+        "formed_single",
+        "formed_vacancy",
+        "held_double",
+        "held_single",
+        "held_vacancy",
+        "own_partner"
+      ],
+      "y": "Idle transfer",
+      "y_bits": 2.545236660812,
+      "y_given_x_bits": 2.072459414619,
+      "y_labels": [
+        "-4",
+        "-3",
+        "-1",
+        "0",
+        "1",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "counts": [
+        [
+          0,
+          0,
+          0,
+          926712,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1241774,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1554194
+        ],
+        [
+          0,
+          1242088,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          930141,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1553779,
+          0,
+          0
+        ],
+        [
+          2586932,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2583423,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4294715,
+          0,
+          0,
+          0
+        ]
+      ],
+      "given_y": [
+        {
+          "n": 2586932,
+          "remaining_bits": 0.0,
+          "shift_bits": 2.708883204979
+        },
+        {
+          "n": 1242088,
+          "remaining_bits": 0.0,
+          "shift_bits": 3.767357946996
+        },
+        {
+          "n": 2583423,
+          "remaining_bits": 0.0,
+          "shift_bits": 2.710841452595
+        },
+        {
+          "n": 6151568,
+          "remaining_bits": 1.185390630156,
+          "shift_bits": 1.459171144713
+        },
+        {
+          "n": 1553779,
+          "remaining_bits": 0.0,
+          "shift_bits": 3.444344018633
+        },
+        {
+          "n": 1241774,
+          "remaining_bits": 0.0,
+          "shift_bits": 3.767722706588
+        },
+        {
+          "n": 1554194,
+          "remaining_bits": 0.0,
+          "shift_bits": 3.443958739581
+        }
+      ],
+      "id": "charge_pair_2",
+      "joint_bits": 2.976365630966,
+      "mutual_bits": 2.545236660812,
+      "n": 16913758,
+      "x": "Issuer and receiver charges",
+      "x_bits": 2.976365630966,
+      "x_given_y_bits": 0.431128970154,
+      "x_labels": [
+        "-3,-3",
+        "-3,0",
+        "-3,1",
+        "0,-3",
+        "0,0",
+        "0,1",
+        "1,-3",
+        "1,0",
+        "1,1"
+      ],
+      "y": "Idle transfer",
+      "y_bits": 2.545236660812,
+      "y_given_x_bits": 0.0,
+      "y_labels": [
+        "-4",
+        "-3",
+        "-1",
+        "0",
+        "1",
+        "3",
+        "4"
+      ]
+    }
+  ],
+  "controls": {
+    "unpaired_peer": {
+      "joint_bits": 0.27161286593,
+      "mutual_bits": 0.0,
+      "x_bits": 0.135806432965,
+      "x_given_y_bits": 0.135806432965,
+      "y_bits": 0.135806432965,
+      "y_given_x_bits": 0.135806432965
+    }
+  },
+  "inputs_sha256": {
+    "information/counts.json": "f1c0a65c5cb4425e8aa1cd87a8f98e8af1c80514a7c6a3bb2a4b134b7fc59e7f",
+    "journal.json": "9e5aa0dfc065ebc9a797f5b0cd91e947145f1330483d8bec79e1962fdcbda523",
+    "observer-census.json": "01123740e97c2c4aeaeaf3c52b10c2ab81834e370cbb4331e2c8bb01503bfe57",
+    "repeats.json": "f757fd6383d5d37a1b7e03ce7d8992f423303b54645fde7ea2fd5fbad138d4a3"
+  },
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "observer0": {
+    "closure_certified": false,
+    "home": 1597151118,
+    "reporting_without_arrival": 2572571,
+    "through": 7904
+  },
+  "release": "20261203-electric-seams-v1",
+  "rows": [
+    {
+      "bits": 1.148711834586,
+      "counts": [
+        13014337,
+        65111335,
+        13023438
+      ],
+      "id": "observer0",
+      "labels": [
+        "vacancy",
+        "single",
+        "double"
+      ],
+      "max_bits": 1.584962500721,
+      "n": 91149110,
+      "observer": "Observer 0",
+      "reading": "Prepared load at first arrival",
+      "support": 3
+    },
+    {
+      "bits": 1.148704422095,
+      "counts": [
+        13381231,
+        66949321,
+        13391129
+      ],
+      "id": "reporting",
+      "labels": [
+        "vacancy",
+        "single",
+        "double"
+      ],
+      "max_bits": 1.584962500721,
+      "n": 93721681,
+      "observer": "Reporting owners",
+      "reading": "Prepared load",
+      "support": 3
+    },
+    {
+      "bits": 0.922186749541,
+      "counts": [
+        9371300,
+        74969262,
+        9381119
+      ],
+      "id": "settled",
+      "labels": [
+        "vacancy",
+        "single",
+        "double"
+      ],
+      "max_bits": 1.584962500721,
+      "n": 93721681,
+      "observer": "Reporting owners",
+      "reading": "Settled load",
+      "support": 3
+    },
+    {
+      "bits": 1.556620416281,
+      "counts": [
+        26779834,
+        26769602,
+        40172245
+      ],
+      "id": "initial_charge",
+      "labels": [
+        "-3",
+        "0",
+        "1"
+      ],
+      "max_bits": 1.584962500721,
+      "n": 93721681,
+      "observer": "Reporting owners",
+      "reading": "Initial charge in e/3",
+      "support": 3
+    },
+    {
+      "bits": 1.556620416527,
+      "counts": [
+        26779792,
+        26769644,
+        40172245
+      ],
+      "id": "settled_charge",
+      "labels": [
+        "-3",
+        "0",
+        "1"
+      ],
+      "max_bits": 1.584962500721,
+      "n": 93721681,
+      "observer": "Reporting owners",
+      "reading": "Settled charge in e/3",
+      "support": 3
+    },
+    {
+      "bits": 0.714106650599,
+      "counts": [
+        119530277,
+        4009450,
+        17025009
+      ],
+      "id": "guard",
+      "labels": [
+        "quiet",
+        "strict",
+        "abstained"
+      ],
+      "max_bits": 1.584962500721,
+      "n": 140564736,
+      "observer": "Reporting pairs",
+      "reading": "Primary decision",
+      "support": 3
+    },
+    {
+      "bits": 0.135806432965,
+      "counts": [
+        1001475,
+        121537139,
+        1001113
+      ],
+      "id": "primary",
+      "labels": [
+        "-3",
+        "0",
+        "3"
+      ],
+      "max_bits": 1.584962500721,
+      "n": 123539727,
+      "observer": "Lower offset",
+      "reading": "Primary electric change in e/3",
+      "support": 3
+    },
+    {
+      "bits": 0.135806432965,
+      "counts": [
+        1001113,
+        121537139,
+        1001475
+      ],
+      "id": "peer",
+      "labels": [
+        "-3",
+        "0",
+        "3"
+      ],
+      "max_bits": 1.584962500721,
+      "n": 123539727,
+      "observer": "Higher offset",
+      "reading": "Reciprocal electric change in e/3",
+      "support": 3
+    },
+    {
+      "bits": 0.119596360291,
+      "counts": [
+        121537139,
+        2002588
+      ],
+      "id": "primary_U",
+      "labels": [
+        "0",
+        "1/2"
+      ],
+      "max_bits": 1.0,
+      "n": 123539727,
+      "observer": "Reporting pairs",
+      "reading": "Zero-reference electric contrast",
+      "support": 2
+    },
+    {
+      "bits": 0.999999180321,
+      "counts": [
+        2006862,
+        2002588
+      ],
+      "id": "strict",
+      "labels": [
+        "0",
+        "3"
+      ],
+      "max_bits": 1.0,
+      "n": 4009450,
+      "observer": "Double end",
+      "reading": "Strict change in e/3, shot 0",
+      "support": 2
+    },
+    {
+      "bits": 2.545170108664,
+      "counts": [
+        2582990,
+        1243782,
+        2583112,
+        6154080,
+        1554451,
+        1242374,
+        1552969
+      ],
+      "id": "booked",
+      "labels": [
+        "-4",
+        "-3",
+        "-1",
+        "0",
+        "1",
+        "3",
+        "4"
+      ],
+      "max_bits": 2.807354922058,
+      "n": 16913758,
+      "observer": "Issuer",
+      "reading": "Idle transfer in e/3, shot 0",
+      "support": 7
+    },
+    {
+      "bits": 0.999999976996,
+      "counts": [
+        2004367,
+        2005083
+      ],
+      "id": "strict_1",
+      "labels": [
+        "0",
+        "3"
+      ],
+      "max_bits": 1.0,
+      "n": 4009450,
+      "observer": "Double end",
+      "reading": "Strict change in e/3, shot 1",
+      "support": 2
+    },
+    {
+      "bits": 2.545258830126,
+      "counts": [
+        2582933,
+        1242350,
+        2580713,
+        6154388,
+        1553347,
+        1244784,
+        1555243
+      ],
+      "id": "booked_1",
+      "labels": [
+        "-4",
+        "-3",
+        "-1",
+        "0",
+        "1",
+        "3",
+        "4"
+      ],
+      "max_bits": 2.807354922058,
+      "n": 16913758,
+      "observer": "Issuer",
+      "reading": "Idle transfer in e/3, shot 1",
+      "support": 7
+    },
+    {
+      "bits": 0.999999715497,
+      "counts": [
+        2005984,
+        2003466
+      ],
+      "id": "strict_2",
+      "labels": [
+        "0",
+        "3"
+      ],
+      "max_bits": 1.0,
+      "n": 4009450,
+      "observer": "Double end",
+      "reading": "Strict change in e/3, shot 2",
+      "support": 2
+    },
+    {
+      "bits": 2.545236660812,
+      "counts": [
+        2586932,
+        1242088,
+        2583423,
+        6151568,
+        1553779,
+        1241774,
+        1554194
+      ],
+      "id": "booked_2",
+      "labels": [
+        "-4",
+        "-3",
+        "-1",
+        "0",
+        "1",
+        "3",
+        "4"
+      ],
+      "max_bits": 2.807354922058,
+      "n": 16913758,
+      "observer": "Issuer",
+      "reading": "Idle transfer in e/3, shot 2",
+      "support": 7
+    }
+  ],
+  "run": "level202-r7904",
+  "schema": "oph.observer-census.information.v1",
+  "substrate": {
+    "charge_thirds": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      -3,
+      -3
+    ],
+    "letters": 7,
+    "load_charge_unresolved_upper_bits": 0.679367903087,
+    "load_multiplicities": [
+      1,
+      5,
+      1
+    ],
+    "load_only_unresolved_upper_bits": 1.65865046065,
+    "max_letter_bits": 2.807354922058,
+    "uniform_letter_load_bits": 1.148834854281
+  }
+}

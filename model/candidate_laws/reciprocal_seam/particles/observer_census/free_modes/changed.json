@@ -1,0 +1,363 @@
+{
+  "schema": "oph.observer-census.changed-openings.v1",
+  "run": "level202-r3000",
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "native_kernel_sha256": "18e3153e4cdb4ee1e436a6807e6e43aa17cc34e5f7e7bee6fe30abab2518ebc1",
+  "electric_kernel_sha256": "de9c49ec42ac42407e5ae7b99769b1100e94c415451c8d6a29e5190f2e3c27e5",
+  "collider_sha256": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+  "modes_sha256": "b98b56353ce5d1aa4c0286e54d5aa2f2e1a53621ec528b9d9819c5ab5c096598",
+  "seed": 2026120202,
+  "shots": [
+    0,
+    829
+  ],
+  "charge_matched_shot": 829,
+  "contacts": [
+    {
+      "edge": 14,
+      "owners": [
+        1597173337,
+        1597173342
+      ],
+      "slots": [
+        0,
+        2
+      ],
+      "ports": [
+        3,
+        0
+      ],
+      "changed": 1597173337,
+      "target": 0,
+      "rank": 7,
+      "prior_single_ranks": [],
+      "before": 0,
+      "nonzero": -3,
+      "original_charge": -3,
+      "matched_charge": 0
+    },
+    {
+      "edge": 91,
+      "owners": [
+        1597173434,
+        1597173435
+      ],
+      "slots": [
+        1,
+        1
+      ],
+      "ports": [
+        2,
+        1
+      ],
+      "changed": 1597173435,
+      "target": 2,
+      "rank": 11,
+      "prior_single_ranks": [
+        9
+      ],
+      "before": 0,
+      "nonzero": -3,
+      "original_charge": 1,
+      "matched_charge": -3
+    }
+  ],
+  "listeners": [
+    "near",
+    "far",
+    "isolated",
+    "connected"
+  ],
+  "samples": 54,
+  "trials": {
+    "reference": {
+      "seam_additions": [],
+      "projections": [
+        0,
+        0
+      ],
+      "degrees": [
+        25,
+        25,
+        0,
+        25
+      ],
+      "frequencies": 25,
+      "first_increment_contrast": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    "minus": {
+      "seam_additions": [
+        14
+      ],
+      "projections": [
+        -3,
+        0
+      ],
+      "degrees": [
+        25,
+        25,
+        1,
+        25
+      ],
+      "frequencies": 26,
+      "first_increment_contrast": [
+        "0",
+        "0",
+        "-1/3",
+        "0"
+      ]
+    },
+    "plus": {
+      "seam_additions": [
+        91
+      ],
+      "projections": [
+        0,
+        -3
+      ],
+      "degrees": [
+        25,
+        25,
+        0,
+        26
+      ],
+      "frequencies": 26,
+      "first_increment_contrast": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    "joint": {
+      "seam_additions": [
+        14,
+        91
+      ],
+      "projections": [
+        -3,
+        -3
+      ],
+      "degrees": [
+        25,
+        25,
+        1,
+        26
+      ],
+      "frequencies": 27,
+      "first_increment_contrast": [
+        "0",
+        "0",
+        "-1/3",
+        "0"
+      ]
+    }
+  },
+  "panel": {
+    "trials": 193,
+    "shot": 0,
+    "lower_endpoint_load": [
+      0,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0,
+      2,
+      0,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      0,
+      2,
+      2,
+      0,
+      2,
+      0,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      2,
+      0,
+      2,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      0,
+      2,
+      0,
+      0,
+      2,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      2,
+      2,
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      2,
+      0,
+      2,
+      2,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      2,
+      0,
+      0,
+      2,
+      0,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0,
+      0,
+      2,
+      0,
+      2,
+      2,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      2,
+      2,
+      2,
+      2,
+      0,
+      2,
+      2,
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      2,
+      2,
+      0,
+      2,
+      2,
+      0,
+      2,
+      2,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      0,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      2,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "first_increment_rank": 27,
+    "changing": 122
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "electric_sha256": "232b8adbd9b1aac8d497e4462799ffc944527d787fea9af06c4c81ad02ed8dcb",
+  "cases": [
+    {
+      "label": "registered",
+      "radius": null,
+      "faces": 395,
+      "eligible": 395,
+      "all_pairs_checked": 77815,
+      "complete_pairs": [],
+      "shapes": [],
+      "admitted_pairs": [],
+      "certified_comparisons": 1595,
+      "changed": 516,
+      "onZero": 486,
+      "blocks": 1,
+      "maximum_depth": 0,
+      "first_unpromised_changes": 0
+    },
+    {
+      "label": "full",
+      "radius": null,
+      "faces": 642,
+      "eligible": 642,
+      "all_pairs_checked": 205761,
+      "complete_pairs": [],
+      "shapes": [],
+      "admitted_pairs": [],
+      "certified_comparisons": 1920,
+      "changed": 24,
+      "onZero": 18,
+      "blocks": 1,
+      "maximum_depth": 0,
+      "first_unpromised_changes": 0
+    },
+    {
+      "label": "adjacent",
+      "radius": null,
+      "faces": 635,
+      "eligible": 635,
+      "all_pairs_checked": 201295,
+      "complete_pairs": [
+        [
+          2,
+          3
+        ]
+      ],
+      "shapes": [
+        {
+          "corners": [
+            6,
+            6
+          ],
+          "contacts": 1,
+          "lambda": 7
+        }
+      ],
+      "admitted_pairs": [
+        [
+          3,
+          4
+        ]
+      ],
+      "certified_comparisons": 1912,
+      "changed": 33,
+      "onZero": 27,
+      "blocks": 1,
+      "maximum_depth": 0,
+      "first_unpromised_changes": 0
+    },
+    {
+      "label": "nonadjacent",
+      "radius": null,
+      "faces": 633,
+      "eligible": 633,
+      "all_pairs_checked": 200028,
+      "complete_pairs": [
+        [
+          1,
+          2
+        ]
+      ],
+      "shapes": [
+        {
+          "corners": [
+            6,
+            6
+          ],
+          "contacts": 0,
+          "lambda": 6
+        }
+      ],
+      "admitted_pairs": [
+        [
+          2,
+          3
+        ]
+      ],
+      "certified_comparisons": 1909,
+      "changed": 37,
+      "onZero": 31,
+      "blocks": 1,
+      "maximum_depth": 0,
+      "first_unpromised_changes": 0
+    },
+    {
+      "label": "unequal",
+      "radius": null,
+      "faces": 633,
+      "eligible": 633,
+      "all_pairs_checked": 200028,
+      "complete_pairs": [
+        [
+          2,
+          3
+        ]
+      ],
+      "shapes": [
+        {
+          "corners": [
+            6,
+            12
+          ],
+          "contacts": 2,
+          "lambda": 7
+        }
+      ],
+      "admitted_pairs": [
+        [
+          3,
+          4
+        ]
+      ],
+      "certified_comparisons": 1910,
+      "changed": 38,
+      "onZero": 32,
+      "blocks": 1,
+      "maximum_depth": 0,
+      "first_unpromised_changes": 0
+    },
+    {
+      "label": "registered cropped",
+      "radius": 15,
+      "faces": 75,
+      "eligible": 43,
+      "all_pairs_checked": 77815,
+      "complete_pairs": [],
+      "shapes": [],
+      "admitted_pairs": [],
+      "certified_comparisons": 241,
+      "changed": 59,
+      "onZero": 55,
+      "blocks": 1,
+      "maximum_depth": 4,
+      "first_unpromised_changes": 232
+    },
+    {
+      "label": "adjacent cropped",
+      "radius": 15,
+      "faces": 119,
+      "eligible": 86,
+      "all_pairs_checked": 201295,
+      "complete_pairs": [
+        [
+          2,
+          3
+        ]
+      ],
+      "shapes": [
+        {
+          "corners": [
+            6,
+            6
+          ],
+          "contacts": 1,
+          "lambda": 7
+        }
+      ],
+      "admitted_pairs": [
+        [
+          3,
+          4
+        ]
+      ],
+      "certified_comparisons": 334,
+      "changed": 33,
+      "onZero": 27,
+      "blocks": 1,
+      "maximum_depth": 6,
+      "first_unpromised_changes": 269
+    },
+    {
+      "label": "adjacent censored",
+      "radius": 6,
+      "faces": 12,
+      "eligible": 1,
+      "all_pairs_checked": 201295,
+      "complete_pairs": [
+        [
+          2,
+          3
+        ]
+      ],
+      "shapes": [
+        {
+          "corners": [
+            6,
+            6
+          ],
+          "contacts": 1,
+          "lambda": 7
+        }
+      ],
+      "admitted_pairs": [],
+      "certified_comparisons": 19,
+      "changed": 1,
+      "onZero": 0,
+      "blocks": 2,
+      "maximum_depth": 2,
+      "first_unpromised_changes": 17
+    }
+  ]
+}

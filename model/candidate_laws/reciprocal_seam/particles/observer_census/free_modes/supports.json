@@ -1,0 +1,201 @@
+{
+  "run": "level202-r3000",
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "collider_sha256": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+  "seed": 2026120202,
+  "shot": 1,
+  "samples": 54,
+  "listeners": [
+    "near",
+    "far",
+    "isolated",
+    "connected"
+  ],
+  "targets": [
+    {
+      "edge": 14,
+      "owners": [
+        1597173337,
+        1597173342
+      ],
+      "loads": [
+        2,
+        0
+      ],
+      "before": -3,
+      "flux": 3
+    },
+    {
+      "edge": 59,
+      "owners": [
+        1597173412,
+        1597173432
+      ],
+      "loads": [
+        0,
+        2
+      ],
+      "before": 0,
+      "flux": -3
+    },
+    {
+      "edge": 86,
+      "owners": [
+        1597173430,
+        1597173431
+      ],
+      "loads": [
+        2,
+        0
+      ],
+      "before": -3,
+      "flux": 3
+    },
+    {
+      "edge": 71,
+      "owners": [
+        1597173417,
+        1597173422
+      ],
+      "loads": [
+        0,
+        2
+      ],
+      "before": 0,
+      "flux": -3
+    }
+  ],
+  "supports": [
+    {
+      "factors": [],
+      "edges": [],
+      "listener_degrees": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "frequencies": 0
+    },
+    {
+      "factors": [
+        "6"
+      ],
+      "edges": [
+        14
+      ],
+      "listener_degrees": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "frequencies": 1
+    },
+    {
+      "factors": [
+        "7"
+      ],
+      "edges": [
+        59,
+        86
+      ],
+      "listener_degrees": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "frequencies": 1
+    },
+    {
+      "factors": [
+        "6",
+        "7"
+      ],
+      "edges": [
+        14,
+        59,
+        86
+      ],
+      "listener_degrees": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "frequencies": 2
+    },
+    {
+      "factors": [
+        "p"
+      ],
+      "edges": [
+        71
+      ],
+      "listener_degrees": [
+        25,
+        25,
+        0,
+        25
+      ],
+      "frequencies": 25
+    },
+    {
+      "factors": [
+        "6",
+        "p"
+      ],
+      "edges": [
+        14,
+        71
+      ],
+      "listener_degrees": [
+        25,
+        25,
+        1,
+        25
+      ],
+      "frequencies": 26
+    },
+    {
+      "factors": [
+        "7",
+        "p"
+      ],
+      "edges": [
+        59,
+        71,
+        86
+      ],
+      "listener_degrees": [
+        25,
+        25,
+        0,
+        26
+      ],
+      "frequencies": 26
+    },
+    {
+      "factors": [
+        "6",
+        "7",
+        "p"
+      ],
+      "edges": [
+        14,
+        59,
+        71,
+        86
+      ],
+      "listener_degrees": [
+        25,
+        25,
+        1,
+        26
+      ],
+      "frequencies": 27
+    }
+  ]
+}

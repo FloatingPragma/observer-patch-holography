@@ -1,0 +1,359 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level3",
+  "seed": 2026120113,
+  "manifest_sha256": "3d219cfc680b34b9ac5a66d3b6e870b5d0a23f1e7370322791dee0dac3801135",
+  "material_sha256": {
+    "neighbors.u32": "f5dc4e3286f8537b4b0b2b5dfb6c5b8cdb7659e88c8e12ad1ecb85daf98feeb7",
+    "reverse.u8": "9ffc0ec6bcde24ac6a88f9bc56522c39e5272c38782182ef1ae0f59313110f44",
+    "ports.u8": "480e6dd5fca0b21e397332b09ffad30b71f9f5116c59ec38eae259cfdf051e43",
+    "rows.u8": "9fd15dcc40db767dcf6995fd6b8265733afe902e6d2e4df84401ba7b8adc5e01"
+  },
+  "ldc_sha256": {
+    "sphere-field.js": "f03c0a550c047cdd0fa3a1f424bd6e8b16a0f52a26886147bb3692eb9a023f6e",
+    "electric-field.js": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+    "native-settlement.js": "7bd692b9b90cf0adfe6db1a13e312921e8e8742a1aa9a33de92792a05780b56c"
+  },
+  "seeded_chart": {
+    "level": 3,
+    "seed": "2026120113",
+    "enrollment": "seeded",
+    "observer": 0,
+    "sphere_owners": 1280,
+    "owners_outside": 2,
+    "V": 1278,
+    "E": 1671,
+    "F": 395,
+    "euler": 2,
+    "bridges": 76,
+    "rank_C": 394,
+    "face_classes_joined_by_seams": 1,
+    "native_faces": 642,
+    "native_pentagons": 12,
+    "native_hexagons": 630,
+    "darts_with_one_native_face": 0,
+    "enrolled_gateways_outside": 0,
+    "groups_after_abstained_gateways": 395,
+    "area_sum": "640",
+    "half_the_owners": "640",
+    "faces_by_area": [
+      [
+        "5/6",
+        5
+      ],
+      [
+        "1",
+        276
+      ],
+      [
+        "11/6",
+        2
+      ],
+      [
+        "2",
+        61
+      ],
+      [
+        "17/6",
+        1
+      ],
+      [
+        "3",
+        19
+      ],
+      [
+        "23/6",
+        1
+      ],
+      [
+        "4",
+        10
+      ],
+      [
+        "5",
+        9
+      ],
+      [
+        "6",
+        4
+      ],
+      [
+        "7",
+        2
+      ],
+      [
+        "47/6",
+        1
+      ],
+      [
+        "8",
+        1
+      ],
+      [
+        "9",
+        1
+      ],
+      [
+        "65/6",
+        1
+      ],
+      [
+        "71/6",
+        1
+      ]
+    ],
+    "largest_face": {
+      "corners": 71,
+      "area": "71/6"
+    },
+    "sha256": "7bcfaee6553f56d2f82a9cd5c5217619d68a567fb0be9c6684ed8359c7823ca7"
+  },
+  "cuts": [
+    {
+      "seam": 1,
+      "a": 0,
+      "slot_a": 1,
+      "port_a": 1,
+      "b": 3,
+      "slot_b": 2,
+      "port_b": 2
+    },
+    {
+      "seam": 6,
+      "a": 2,
+      "slot_a": 0,
+      "port_a": 10,
+      "b": 65,
+      "slot_b": 2,
+      "port_b": 8
+    },
+    {
+      "seam": 16,
+      "a": 6,
+      "slot_a": 1,
+      "port_a": 1,
+      "b": 7,
+      "slot_b": 1,
+      "port_b": 2
+    },
+    {
+      "seam": 21,
+      "a": 9,
+      "slot_a": 0,
+      "port_a": 3,
+      "b": 14,
+      "slot_b": 2,
+      "port_b": 0
+    },
+    {
+      "seam": 28,
+      "a": 13,
+      "slot_a": 1,
+      "port_a": 2,
+      "b": 15,
+      "slot_b": 0,
+      "port_b": 1
+    },
+    {
+      "seam": 411,
+      "a": 258,
+      "slot_a": 1,
+      "port_a": 2,
+      "b": 259,
+      "slot_b": 1,
+      "port_b": 1
+    },
+    {
+      "seam": 423,
+      "a": 265,
+      "slot_a": 1,
+      "port_a": 8,
+      "b": 267,
+      "slot_b": 0,
+      "port_b": 10
+    }
+  ],
+  "chart": {
+    "level": null,
+    "seed": null,
+    "enrollment": "supplied",
+    "observer": 0,
+    "sphere_owners": 1280,
+    "owners_outside": 0,
+    "V": 1280,
+    "E": 1913,
+    "F": 635,
+    "euler": 2,
+    "bridges": 1,
+    "rank_C": 634,
+    "face_classes_joined_by_seams": 1,
+    "native_faces": 642,
+    "native_pentagons": 12,
+    "native_hexagons": 630,
+    "darts_with_one_native_face": 0,
+    "enrolled_gateways_outside": 0,
+    "groups_after_abstained_gateways": 635,
+    "area_sum": "640",
+    "half_the_owners": "640",
+    "faces_by_area": [
+      [
+        "5/6",
+        12
+      ],
+      [
+        "1",
+        622
+      ],
+      [
+        "8",
+        1
+      ]
+    ],
+    "largest_face": {
+      "corners": 48,
+      "area": "8"
+    },
+    "sha256": "6eeba40903dc29cf4052c7e583e6107dbb267b9108143f2653108d90f1c01be4"
+  },
+  "pair_native": [
+    3,
+    4
+  ],
+  "pair": [
+    2,
+    3
+  ],
+  "exterior": 1,
+  "return_face": 4,
+  "shared": {
+    "seam": 2,
+    "a": 1,
+    "slot_a": 0,
+    "port_a": 1,
+    "b": 12,
+    "slot_b": 2,
+    "port_b": 2
+  },
+  "side": {
+    "seam": 3,
+    "a": 1,
+    "slot_a": 1,
+    "port_a": 10,
+    "b": 3,
+    "slot_b": 0,
+    "port_b": 8
+  },
+  "seeded_census": {
+    "examined": 77815,
+    "pairs": []
+  },
+  "commissioned_census": {
+    "examined": 201295,
+    "pairs": [
+      [
+        2,
+        3
+      ]
+    ]
+  },
+  "trace": [
+    {
+      "n": 0,
+      "shared": "2",
+      "side": "-1",
+      "with_exterior_kick_side": "-1",
+      "projection": "1",
+      "with_exterior_kick_projection": "1"
+    },
+    {
+      "n": 1,
+      "shared": "4/9",
+      "side": "-2/9",
+      "with_exterior_kick_side": "-5/9",
+      "projection": "2/9",
+      "with_exterior_kick_projection": "2/9"
+    },
+    {
+      "n": 2,
+      "shared": "-118/81",
+      "side": "59/81",
+      "with_exterior_kick_side": "35/81",
+      "projection": "-59/81",
+      "with_exterior_kick_projection": "-59/81"
+    },
+    {
+      "n": 3,
+      "shared": "-1622/729",
+      "side": "811/729",
+      "with_exterior_kick_side": "9127/7290",
+      "projection": "-811/729",
+      "with_exterior_kick_projection": "-811/729"
+    },
+    {
+      "n": 4,
+      "shared": "-8284/6561",
+      "side": "4142/6561",
+      "with_exterior_kick_side": "163963/131220",
+      "projection": "-4142/6561",
+      "with_exterior_kick_projection": "-4142/6561"
+    },
+    {
+      "n": 5,
+      "shared": "40258/59049",
+      "side": "-20129/59049",
+      "with_exterior_kick_side": "4230263/11809800",
+      "projection": "20129/59049",
+      "with_exterior_kick_projection": "20129/59049"
+    },
+    {
+      "n": 6,
+      "shared": "1113842/531441",
+      "side": "-556921/531441",
+      "with_exterior_kick_side": "-8545877/10628820",
+      "projection": "556921/531441",
+      "with_exterior_kick_projection": "556921/531441"
+    },
+    {
+      "n": 7,
+      "shared": "8991364/4782969",
+      "side": "-4495682/4782969",
+      "with_exterior_kick_side": "-13209266089/9565938000",
+      "projection": "4495682/4782969",
+      "with_exterior_kick_projection": "4495682/4782969"
+    },
+    {
+      "n": 8,
+      "shared": "8683802/43046721",
+      "side": "-4341901/43046721",
+      "with_exterior_kick_side": "-20189066213/21523360500",
+      "projection": "4341901/43046721",
+      "with_exterior_kick_projection": "4341901/43046721"
+    }
+  ],
+  "one_face": {
+    "listener": {
+      "seam": 0,
+      "a": 0,
+      "slot_a": 0,
+      "port_a": 3,
+      "b": 256,
+      "slot_b": 2,
+      "port_b": 0
+    },
+    "opening": "0",
+    "after_one": "-5/72"
+  },
+  "no_cuts": {
+    "listener": {
+      "seam": 1,
+      "a": 0,
+      "slot_a": 1,
+      "port_a": 1,
+      "b": 3,
+      "slot_b": 2,
+      "port_b": 2
+    },
+    "opening": "0",
+    "after_one": "1/9"
+  }
+}

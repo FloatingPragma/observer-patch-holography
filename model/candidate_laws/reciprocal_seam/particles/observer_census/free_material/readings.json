@@ -1,0 +1,3796 @@
+{
+  "base": {
+    "abstained": 17025009,
+    "boundary_slots": 35571,
+    "enabled_after_pass_declined": 430803,
+    "enabled_after_pass_enrolled": 0,
+    "first_declined_opposites": {
+      "owners": [
+        1359216802,
+        1359216803
+      ],
+      "ports": [
+        0,
+        3
+      ],
+      "settled": [
+        2,
+        0
+      ],
+      "slots": [
+        1,
+        1
+      ]
+    },
+    "initial_loads": [
+      13381231,
+      66949321,
+      13391129
+    ],
+    "quiet": 119530277,
+    "reporting": 93721681,
+    "strict": 4009450
+  },
+  "completed_and_moved": 48147672,
+  "completed_and_moved_with_later_read": 29484358,
+  "completed_by_transfers": [
+    112516704,
+    42528706,
+    4967296,
+    600318,
+    47391,
+    3723,
+    222,
+    14,
+    2
+  ],
+  "conditional_repeated_service_degree_minus_plus": [
+    [
+      0,
+      65152975,
+      65161419
+    ],
+    [
+      1,
+      17298965,
+      17281260
+    ],
+    [
+      2,
+      1833857,
+      1832835
+    ],
+    [
+      3,
+      64584,
+      65048
+    ]
+  ],
+  "controls": {
+    "changed_exchange_difference": [
+      -1,
+      2
+    ],
+    "common_sharp_tail_contacts": 9,
+    "conditional_perturbations_with_one_transfer_if_all_reapplied": 38376549,
+    "conditional_post_settlement_perturbations": 168690943,
+    "local_signed_cases": 12,
+    "source_reference_prediction": {
+      "acceptance_denominator": 25,
+      "original_pair_numerator": 25,
+      "receiver": 1427772576,
+      "source": 1427772578,
+      "unrelated_receiver_numerators": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    }
+  },
+  "counters": {
+    "0_to_1": {
+      "moved_to_sham_unformed": 418134,
+      "moved_to_trial_single": 418134,
+      "moved_to_trial_single_with_later_read": 263674,
+      "returned_to_origin_after_motion": 0,
+      "touched_boundary_slot": 3187
+    },
+    "1_to_0": {
+      "moved_to_sham_unformed": 17983344,
+      "moved_to_trial_single": 17983344,
+      "moved_to_trial_single_with_later_read": 10970723,
+      "returned_to_origin_after_motion": 0,
+      "touched_boundary_slot": 16228
+    },
+    "1_to_2": {
+      "moved_to_sham_unformed": 17966965,
+      "moved_to_trial_single": 17966965,
+      "moved_to_trial_single_with_later_read": 10960184,
+      "returned_to_origin_after_motion": 0,
+      "touched_boundary_slot": 16109
+    },
+    "2_to_1": {
+      "moved_to_sham_unformed": 418220,
+      "moved_to_trial_single": 418220,
+      "moved_to_trial_single_with_later_read": 264412,
+      "returned_to_origin_after_motion": 0,
+      "touched_boundary_slot": 3256
+    }
+  },
+  "histograms": {
+    "0_to_1": [
+      {
+        "completed": 9371300,
+        "first_exit": 0,
+        "later_internal_read": 0,
+        "transfers": 0
+      },
+      {
+        "completed": 3541131,
+        "first_exit": 481,
+        "later_internal_read": 2169416,
+        "transfers": 1
+      },
+      {
+        "completed": 414156,
+        "first_exit": 45,
+        "later_internal_read": 261786,
+        "transfers": 2
+      },
+      {
+        "completed": 49835,
+        "first_exit": 1,
+        "later_internal_read": 22705,
+        "transfers": 3
+      },
+      {
+        "completed": 3964,
+        "first_exit": 0,
+        "later_internal_read": 1885,
+        "transfers": 4
+      },
+      {
+        "completed": 303,
+        "first_exit": 0,
+        "later_internal_read": 117,
+        "transfers": 5
+      },
+      {
+        "completed": 14,
+        "first_exit": 0,
+        "later_internal_read": 3,
+        "transfers": 6
+      },
+      {
+        "completed": 1,
+        "first_exit": 0,
+        "later_internal_read": 1,
+        "transfers": 7
+      }
+    ],
+    "1_to_0": [
+      {
+        "completed": 46873549,
+        "first_exit": 0,
+        "later_internal_read": 0,
+        "transfers": 0
+      },
+      {
+        "completed": 17731586,
+        "first_exit": 2507,
+        "later_internal_read": 10855630,
+        "transfers": 1
+      },
+      {
+        "completed": 2069863,
+        "first_exit": 236,
+        "later_internal_read": 1311601,
+        "transfers": 2
+      },
+      {
+        "completed": 250201,
+        "first_exit": 21,
+        "later_internal_read": 114539,
+        "transfers": 3
+      },
+      {
+        "completed": 19705,
+        "first_exit": 1,
+        "later_internal_read": 9148,
+        "transfers": 4
+      },
+      {
+        "completed": 1550,
+        "first_exit": 0,
+        "later_internal_read": 551,
+        "transfers": 5
+      },
+      {
+        "completed": 94,
+        "first_exit": 0,
+        "later_internal_read": 34,
+        "transfers": 6
+      },
+      {
+        "completed": 7,
+        "first_exit": 0,
+        "later_internal_read": 3,
+        "transfers": 7
+      },
+      {
+        "completed": 1,
+        "first_exit": 0,
+        "later_internal_read": 0,
+        "transfers": 8
+      }
+    ],
+    "1_to_2": [
+      {
+        "completed": 46890736,
+        "first_exit": 0,
+        "later_internal_read": 0,
+        "transfers": 0
+      },
+      {
+        "completed": 17714911,
+        "first_exit": 2517,
+        "later_internal_read": 10845067,
+        "transfers": 1
+      },
+      {
+        "completed": 2069022,
+        "first_exit": 189,
+        "later_internal_read": 1311489,
+        "transfers": 2
+      },
+      {
+        "completed": 250507,
+        "first_exit": 20,
+        "later_internal_read": 114558,
+        "transfers": 3
+      },
+      {
+        "completed": 19786,
+        "first_exit": 0,
+        "later_internal_read": 9032,
+        "transfers": 4
+      },
+      {
+        "completed": 1542,
+        "first_exit": 0,
+        "later_internal_read": 558,
+        "transfers": 5
+      },
+      {
+        "completed": 85,
+        "first_exit": 0,
+        "later_internal_read": 36,
+        "transfers": 6
+      },
+      {
+        "completed": 5,
+        "first_exit": 0,
+        "later_internal_read": 1,
+        "transfers": 7
+      },
+      {
+        "completed": 1,
+        "first_exit": 0,
+        "later_internal_read": 1,
+        "transfers": 8
+      }
+    ],
+    "2_to_1": [
+      {
+        "completed": 9381119,
+        "first_exit": 0,
+        "later_internal_read": 0,
+        "transfers": 0
+      },
+      {
+        "completed": 3541078,
+        "first_exit": 560,
+        "later_internal_read": 2168934,
+        "transfers": 1
+      },
+      {
+        "completed": 414255,
+        "first_exit": 42,
+        "later_internal_read": 262540,
+        "transfers": 2
+      },
+      {
+        "completed": 49775,
+        "first_exit": 6,
+        "later_internal_read": 22752,
+        "transfers": 3
+      },
+      {
+        "completed": 3936,
+        "first_exit": 0,
+        "later_internal_read": 1865,
+        "transfers": 4
+      },
+      {
+        "completed": 328,
+        "first_exit": 0,
+        "later_internal_read": 99,
+        "transfers": 5
+      },
+      {
+        "completed": 29,
+        "first_exit": 0,
+        "later_internal_read": 7,
+        "transfers": 6
+      },
+      {
+        "completed": 1,
+        "first_exit": 0,
+        "later_internal_read": 0,
+        "transfers": 7
+      }
+    ]
+  },
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "native_kernel_sha256": "18e3153e4cdb4ee1e436a6807e6e43aa17cc34e5f7e7bee6fe30abab2518ebc1",
+  "one_unit_interventions": 160671002,
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "stopped_at_first_exit": 6626,
+  "witnesses": {
+    "0_to_1": {
+      "longest": {
+        "causal_comparisons": 69,
+        "contacts": [
+          {
+            "difference_now": 1446750925,
+            "owners": [
+              1446750917,
+              1446750925
+            ],
+            "ports": [
+              3,
+              0
+            ],
+            "rank": 4,
+            "sham": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "slots": [
+              0,
+              2
+            ],
+            "trial": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1446750922,
+            "owners": [
+              1446750922,
+              1446750925
+            ],
+            "ports": [
+              1,
+              2
+            ],
+            "rank": 5,
+            "sham": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              2,
+              0
+            ],
+            "trial": [
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1446750969,
+            "owners": [
+              1446750922,
+              1446750969
+            ],
+            "ports": [
+              10,
+              8
+            ],
+            "rank": 8,
+            "sham": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "slots": [
+              0,
+              2
+            ],
+            "trial": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1446750974,
+            "owners": [
+              1446750969,
+              1446750974
+            ],
+            "ports": [
+              0,
+              3
+            ],
+            "rank": 9,
+            "sham": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              0,
+              2
+            ],
+            "trial": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "difference_now": 1446750962,
+            "owners": [
+              1446750962,
+              1446750974
+            ],
+            "ports": [
+              2,
+              1
+            ],
+            "rank": 11,
+            "sham": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "slots": [
+              2,
+              0
+            ],
+            "trial": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1446750963,
+            "owners": [
+              1446750962,
+              1446750963
+            ],
+            "ports": [
+              0,
+              3
+            ],
+            "rank": 12,
+            "sham": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              1,
+              1
+            ],
+            "trial": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "difference_now": 1446750960,
+            "owners": [
+              1446750960,
+              1446750963
+            ],
+            "ports": [
+              2,
+              1
+            ],
+            "rank": 13,
+            "sham": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "slots": [
+              1,
+              2
+            ],
+            "trial": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1446750960,
+            "owners": [
+              1446750936,
+              1446750960
+            ],
+            "ports": [
+              3,
+              0
+            ],
+            "rank": 14,
+            "sham": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "slots": [
+              2,
+              0
+            ],
+            "trial": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1446750916,
+            "owners": [
+              1446750916,
+              1446750960
+            ],
+            "ports": [
+              10,
+              8
+            ],
+            "rank": 15,
+            "sham": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              0,
+              2
+            ],
+            "trial": [
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1446750916,
+            "owners": [
+              1446750916,
+              1446750919
+            ],
+            "ports": [
+              3,
+              0
+            ],
+            "rank": 30,
+            "sham": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "slots": [
+              1,
+              2
+            ],
+            "trial": [
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          }
+        ],
+        "later_internal_contact": true,
+        "path": [
+          1446750925,
+          1446750922,
+          1446750969,
+          1446750974,
+          1446750962,
+          1446750963,
+          1446750960,
+          1446750916
+        ],
+        "sham_start": 0,
+        "sham_terminal_at_destination": 1,
+        "sign": 1,
+        "transfers": 7,
+        "trial_start": 1,
+        "trial_terminal_at_destination": 2
+      },
+      "longest_with_later_read": {
+        "causal_comparisons": 69,
+        "contacts": [
+          {
+            "difference_now": 1446750925,
+            "owners": [
+              1446750917,
+              1446750925
+            ],
+            "ports": [
+              3,
+              0
+            ],
+            "rank": 4,
+            "sham": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "slots": [
+              0,
+              2
+            ],
+            "trial": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1446750922,
+            "owners": [
+              1446750922,
+              1446750925
+            ],
+            "ports": [
+              1,
+              2
+            ],
+            "rank": 5,
+            "sham": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              2,
+              0
+            ],
+            "trial": [
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1446750969,
+            "owners": [
+              1446750922,
+              1446750969
+            ],
+            "ports": [
+              10,
+              8
+            ],
+            "rank": 8,
+            "sham": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "slots": [
+              0,
+              2
+            ],
+            "trial": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1446750974,
+            "owners": [
+              1446750969,
+              1446750974
+            ],
+            "ports": [
+              0,
+              3
+            ],
+            "rank": 9,
+            "sham": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              0,
+              2
+            ],
+            "trial": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "difference_now": 1446750962,
+            "owners": [
+              1446750962,
+              1446750974
+            ],
+            "ports": [
+              2,
+              1
+            ],
+            "rank": 11,
+            "sham": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "slots": [
+              2,
+              0
+            ],
+            "trial": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1446750963,
+            "owners": [
+              1446750962,
+              1446750963
+            ],
+            "ports": [
+              0,
+              3
+            ],
+            "rank": 12,
+            "sham": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              1,
+              1
+            ],
+            "trial": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "difference_now": 1446750960,
+            "owners": [
+              1446750960,
+              1446750963
+            ],
+            "ports": [
+              2,
+              1
+            ],
+            "rank": 13,
+            "sham": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "slots": [
+              1,
+              2
+            ],
+            "trial": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1446750960,
+            "owners": [
+              1446750936,
+              1446750960
+            ],
+            "ports": [
+              3,
+              0
+            ],
+            "rank": 14,
+            "sham": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "slots": [
+              2,
+              0
+            ],
+            "trial": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1446750916,
+            "owners": [
+              1446750916,
+              1446750960
+            ],
+            "ports": [
+              10,
+              8
+            ],
+            "rank": 15,
+            "sham": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              0,
+              2
+            ],
+            "trial": [
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1446750916,
+            "owners": [
+              1446750916,
+              1446750919
+            ],
+            "ports": [
+              3,
+              0
+            ],
+            "rank": 30,
+            "sham": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "slots": [
+              1,
+              2
+            ],
+            "trial": [
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          }
+        ],
+        "later_internal_contact": true,
+        "path": [
+          1446750925,
+          1446750922,
+          1446750969,
+          1446750974,
+          1446750962,
+          1446750963,
+          1446750960,
+          1446750916
+        ],
+        "sham_start": 0,
+        "sham_terminal_at_destination": 1,
+        "sign": 1,
+        "transfers": 7,
+        "trial_start": 1,
+        "trial_terminal_at_destination": 2
+      },
+      "stationary": {
+        "causal_comparisons": 54,
+        "contacts": [
+          {
+            "difference_now": 1359216646,
+            "owners": [
+              1359216646,
+              1359216652
+            ],
+            "ports": [
+              2,
+              1
+            ],
+            "rank": 4,
+            "sham": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "slots": [
+              2,
+              0
+            ],
+            "trial": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          },
+          {
+            "difference_now": 1359216646,
+            "owners": [
+              1359216646,
+              1362100233
+            ],
+            "ports": [
+              8,
+              10
+            ],
+            "rank": 5,
+            "sham": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "slots": [
+              0,
+              2
+            ],
+            "trial": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1359216646,
+            "owners": [
+              1359216646,
+              1359216647
+            ],
+            "ports": [
+              0,
+              3
+            ],
+            "rank": 6,
+            "sham": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "slots": [
+              1,
+              1
+            ],
+            "trial": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        ],
+        "later_internal_contact": true,
+        "path": [
+          1359216646
+        ],
+        "sham_start": 0,
+        "sham_terminal_at_destination": 0,
+        "sign": 1,
+        "transfers": 0,
+        "trial_start": 1,
+        "trial_terminal_at_destination": 1
+      }
+    },
+    "1_to_0": {
+      "longest": {
+        "causal_comparisons": 64,
+        "contacts": [
+          {
+            "difference_now": 1609147570,
+            "owners": [
+              1609147525,
+              1609147570
+            ],
+            "ports": [
+              1,
+              2
+            ],
+            "rank": 3,
+            "sham": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              2,
+              0
+            ],
+            "trial": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          },
+          {
+            "difference_now": 1609147582,
+            "owners": [
+              1609147570,
+              1609147582
+            ],
+            "ports": [
+              0,
+              3
+            ],
+            "rank": 7,
+            "sham": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "slots": [
+              2,
+              0
+            ],
+            "trial": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1609147577,
+            "owners": [
+              1609147577,
+              1609147582
+            ],
+            "ports": [
+              8,
+              10
+            ],
+            "rank": 9,
+            "sham": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              0,
+              2
+            ],
+            "trial": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1609147579,
+            "owners": [
+              1609147577,
+              1609147579
+            ],
+            "ports": [
+              0,
+              3
+            ],
+            "rank": 12,
+            "sham": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "slots": [
+              1,
+              0
+            ],
+            "trial": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1609147576,
+            "owners": [
+              1609147576,
+              1609147579
+            ],
+            "ports": [
+              8,
+              10
+            ],
+            "rank": 13,
+            "sham": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              1,
+              2
+            ],
+            "trial": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1609147576,
+            "owners": [
+              1609147528,
+              1609147576
+            ],
+            "ports": [
+              1,
+              2
+            ],
+            "rank": 23,
+            "sham": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              2,
+              0
+            ],
+            "trial": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          },
+          {
+            "difference_now": 1609147556,
+            "owners": [
+              1609147556,
+              1609147576
+            ],
+            "ports": [
+              3,
+              0
+            ],
+            "rank": 24,
+            "sham": [
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "slots": [
+              0,
+              2
+            ],
+            "trial": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1609147556,
+            "owners": [
+              1609147556,
+              1609148312
+            ],
+            "ports": [
+              10,
+              8
+            ],
+            "rank": 29,
+            "sham": [
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "slots": [
+              2,
+              0
+            ],
+            "trial": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1609147559,
+            "owners": [
+              1609147556,
+              1609147559
+            ],
+            "ports": [
+              1,
+              2
+            ],
+            "rank": 31,
+            "sham": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              1,
+              2
+            ],
+            "trial": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          },
+          {
+            "difference_now": 1609147558,
+            "owners": [
+              1609147558,
+              1609147559
+            ],
+            "ports": [
+              3,
+              0
+            ],
+            "rank": 32,
+            "sham": [
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "slots": [
+              1,
+              1
+            ],
+            "trial": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1609147564,
+            "owners": [
+              1609147558,
+              1609147564
+            ],
+            "ports": [
+              1,
+              2
+            ],
+            "rank": 33,
+            "sham": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              2,
+              0
+            ],
+            "trial": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          }
+        ],
+        "later_internal_contact": false,
+        "path": [
+          1609147570,
+          1609147582,
+          1609147577,
+          1609147579,
+          1609147576,
+          1609147556,
+          1609147559,
+          1609147558,
+          1609147564
+        ],
+        "sham_start": 1,
+        "sham_terminal_at_destination": 1,
+        "sign": -1,
+        "transfers": 8,
+        "trial_start": 0,
+        "trial_terminal_at_destination": 0
+      },
+      "longest_with_later_read": {
+        "causal_comparisons": 51,
+        "contacts": [
+          {
+            "difference_now": 1427772578,
+            "owners": [
+              1427772578,
+              1427772625
+            ],
+            "ports": [
+              0,
+              3
+            ],
+            "rank": 11,
+            "sham": [
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "slots": [
+              0,
+              2
+            ],
+            "trial": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1427772579,
+            "owners": [
+              1427772578,
+              1427772579
+            ],
+            "ports": [
+              2,
+              1
+            ],
+            "rank": 18,
+            "sham": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              1,
+              1
+            ],
+            "trial": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          },
+          {
+            "difference_now": 1427772577,
+            "owners": [
+              1427772577,
+              1427772579
+            ],
+            "ports": [
+              0,
+              3
+            ],
+            "rank": 19,
+            "sham": [
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "slots": [
+              1,
+              0
+            ],
+            "trial": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1427773330,
+            "owners": [
+              1427772577,
+              1427773330
+            ],
+            "ports": [
+              2,
+              1
+            ],
+            "rank": 34,
+            "sham": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              2,
+              0
+            ],
+            "trial": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          },
+          {
+            "difference_now": 1427773331,
+            "owners": [
+              1427773330,
+              1427773331
+            ],
+            "ports": [
+              10,
+              8
+            ],
+            "rank": 36,
+            "sham": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "slots": [
+              1,
+              1
+            ],
+            "trial": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1427773328,
+            "owners": [
+              1427773328,
+              1427773331
+            ],
+            "ports": [
+              3,
+              0
+            ],
+            "rank": 40,
+            "sham": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              1,
+              2
+            ],
+            "trial": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1427772576,
+            "owners": [
+              1427772576,
+              1427773328
+            ],
+            "ports": [
+              2,
+              1
+            ],
+            "rank": 41,
+            "sham": [
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "slots": [
+              0,
+              2
+            ],
+            "trial": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1427772576,
+            "owners": [
+              1427772576,
+              1427772624
+            ],
+            "ports": [
+              0,
+              3
+            ],
+            "rank": 42,
+            "sham": [
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "slots": [
+              2,
+              0
+            ],
+            "trial": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          }
+        ],
+        "later_internal_contact": true,
+        "path": [
+          1427772625,
+          1427772578,
+          1427772579,
+          1427772577,
+          1427773330,
+          1427773331,
+          1427773328,
+          1427772576
+        ],
+        "sham_start": 1,
+        "sham_terminal_at_destination": 2,
+        "sign": -1,
+        "transfers": 7,
+        "trial_start": 0,
+        "trial_terminal_at_destination": 1
+      },
+      "stationary": {
+        "causal_comparisons": 58,
+        "contacts": [
+          {
+            "difference_now": 1359216640,
+            "owners": [
+              1359216640,
+              1544028160
+            ],
+            "ports": [
+              2,
+              1
+            ],
+            "rank": 28,
+            "sham": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              2,
+              0
+            ],
+            "trial": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1359216640,
+            "owners": [
+              1359216640,
+              1362100224
+            ],
+            "ports": [
+              8,
+              10
+            ],
+            "rank": 29,
+            "sham": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              0,
+              2
+            ],
+            "trial": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1359216640,
+            "owners": [
+              1359216640,
+              1359216643
+            ],
+            "ports": [
+              0,
+              3
+            ],
+            "rank": 30,
+            "sham": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              1,
+              2
+            ],
+            "trial": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          }
+        ],
+        "later_internal_contact": true,
+        "path": [
+          1359216640
+        ],
+        "sham_start": 1,
+        "sham_terminal_at_destination": 1,
+        "sign": -1,
+        "transfers": 0,
+        "trial_start": 0,
+        "trial_terminal_at_destination": 0
+      }
+    },
+    "1_to_2": {
+      "longest": {
+        "causal_comparisons": 69,
+        "contacts": [
+          {
+            "difference_now": 1446750925,
+            "owners": [
+              1446750917,
+              1446750925
+            ],
+            "ports": [
+              3,
+              0
+            ],
+            "rank": 4,
+            "sham": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "slots": [
+              0,
+              2
+            ],
+            "trial": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1446750922,
+            "owners": [
+              1446750922,
+              1446750925
+            ],
+            "ports": [
+              1,
+              2
+            ],
+            "rank": 5,
+            "sham": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              2,
+              0
+            ],
+            "trial": [
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1446750969,
+            "owners": [
+              1446750922,
+              1446750969
+            ],
+            "ports": [
+              10,
+              8
+            ],
+            "rank": 8,
+            "sham": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "slots": [
+              0,
+              2
+            ],
+            "trial": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1446750974,
+            "owners": [
+              1446750969,
+              1446750974
+            ],
+            "ports": [
+              0,
+              3
+            ],
+            "rank": 9,
+            "sham": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              0,
+              2
+            ],
+            "trial": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "difference_now": 1446750962,
+            "owners": [
+              1446750962,
+              1446750974
+            ],
+            "ports": [
+              2,
+              1
+            ],
+            "rank": 11,
+            "sham": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "slots": [
+              2,
+              0
+            ],
+            "trial": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1446750963,
+            "owners": [
+              1446750962,
+              1446750963
+            ],
+            "ports": [
+              0,
+              3
+            ],
+            "rank": 12,
+            "sham": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              1,
+              1
+            ],
+            "trial": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "difference_now": 1446750960,
+            "owners": [
+              1446750960,
+              1446750963
+            ],
+            "ports": [
+              2,
+              1
+            ],
+            "rank": 13,
+            "sham": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "slots": [
+              1,
+              2
+            ],
+            "trial": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1446750960,
+            "owners": [
+              1446750936,
+              1446750960
+            ],
+            "ports": [
+              3,
+              0
+            ],
+            "rank": 14,
+            "sham": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "slots": [
+              2,
+              0
+            ],
+            "trial": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1446750916,
+            "owners": [
+              1446750916,
+              1446750960
+            ],
+            "ports": [
+              10,
+              8
+            ],
+            "rank": 15,
+            "sham": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              0,
+              2
+            ],
+            "trial": [
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1446750916,
+            "owners": [
+              1446750916,
+              1446750919
+            ],
+            "ports": [
+              3,
+              0
+            ],
+            "rank": 30,
+            "sham": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "slots": [
+              1,
+              2
+            ],
+            "trial": [
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          }
+        ],
+        "later_internal_contact": true,
+        "path": [
+          1446750917,
+          1446750925,
+          1446750922,
+          1446750969,
+          1446750974,
+          1446750962,
+          1446750963,
+          1446750960,
+          1446750916
+        ],
+        "sham_start": 1,
+        "sham_terminal_at_destination": 1,
+        "sign": 1,
+        "transfers": 8,
+        "trial_start": 2,
+        "trial_terminal_at_destination": 2
+      },
+      "longest_with_later_read": {
+        "causal_comparisons": 69,
+        "contacts": [
+          {
+            "difference_now": 1446750925,
+            "owners": [
+              1446750917,
+              1446750925
+            ],
+            "ports": [
+              3,
+              0
+            ],
+            "rank": 4,
+            "sham": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "slots": [
+              0,
+              2
+            ],
+            "trial": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1446750922,
+            "owners": [
+              1446750922,
+              1446750925
+            ],
+            "ports": [
+              1,
+              2
+            ],
+            "rank": 5,
+            "sham": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              2,
+              0
+            ],
+            "trial": [
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1446750969,
+            "owners": [
+              1446750922,
+              1446750969
+            ],
+            "ports": [
+              10,
+              8
+            ],
+            "rank": 8,
+            "sham": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "slots": [
+              0,
+              2
+            ],
+            "trial": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1446750974,
+            "owners": [
+              1446750969,
+              1446750974
+            ],
+            "ports": [
+              0,
+              3
+            ],
+            "rank": 9,
+            "sham": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              0,
+              2
+            ],
+            "trial": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "difference_now": 1446750962,
+            "owners": [
+              1446750962,
+              1446750974
+            ],
+            "ports": [
+              2,
+              1
+            ],
+            "rank": 11,
+            "sham": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "slots": [
+              2,
+              0
+            ],
+            "trial": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1446750963,
+            "owners": [
+              1446750962,
+              1446750963
+            ],
+            "ports": [
+              0,
+              3
+            ],
+            "rank": 12,
+            "sham": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              1,
+              1
+            ],
+            "trial": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "difference_now": 1446750960,
+            "owners": [
+              1446750960,
+              1446750963
+            ],
+            "ports": [
+              2,
+              1
+            ],
+            "rank": 13,
+            "sham": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "slots": [
+              1,
+              2
+            ],
+            "trial": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1446750960,
+            "owners": [
+              1446750936,
+              1446750960
+            ],
+            "ports": [
+              3,
+              0
+            ],
+            "rank": 14,
+            "sham": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "slots": [
+              2,
+              0
+            ],
+            "trial": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1446750916,
+            "owners": [
+              1446750916,
+              1446750960
+            ],
+            "ports": [
+              10,
+              8
+            ],
+            "rank": 15,
+            "sham": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              0,
+              2
+            ],
+            "trial": [
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1446750916,
+            "owners": [
+              1446750916,
+              1446750919
+            ],
+            "ports": [
+              3,
+              0
+            ],
+            "rank": 30,
+            "sham": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "slots": [
+              1,
+              2
+            ],
+            "trial": [
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          }
+        ],
+        "later_internal_contact": true,
+        "path": [
+          1446750917,
+          1446750925,
+          1446750922,
+          1446750969,
+          1446750974,
+          1446750962,
+          1446750963,
+          1446750960,
+          1446750916
+        ],
+        "sham_start": 1,
+        "sham_terminal_at_destination": 1,
+        "sign": 1,
+        "transfers": 8,
+        "trial_start": 2,
+        "trial_terminal_at_destination": 2
+      },
+      "stationary": {
+        "causal_comparisons": 58,
+        "contacts": [
+          {
+            "difference_now": 1359216640,
+            "owners": [
+              1359216640,
+              1544028160
+            ],
+            "ports": [
+              2,
+              1
+            ],
+            "rank": 28,
+            "sham": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              2,
+              0
+            ],
+            "trial": [
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1359216640,
+            "owners": [
+              1359216640,
+              1362100224
+            ],
+            "ports": [
+              8,
+              10
+            ],
+            "rank": 29,
+            "sham": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              0,
+              2
+            ],
+            "trial": [
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1359216640,
+            "owners": [
+              1359216640,
+              1359216643
+            ],
+            "ports": [
+              0,
+              3
+            ],
+            "rank": 30,
+            "sham": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              1,
+              2
+            ],
+            "trial": [
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ]
+          }
+        ],
+        "later_internal_contact": true,
+        "path": [
+          1359216640
+        ],
+        "sham_start": 1,
+        "sham_terminal_at_destination": 1,
+        "sign": 1,
+        "transfers": 0,
+        "trial_start": 2,
+        "trial_terminal_at_destination": 2
+      }
+    },
+    "2_to_1": {
+      "longest": {
+        "causal_comparisons": 55,
+        "contacts": [
+          {
+            "difference_now": 1609147582,
+            "owners": [
+              1609147570,
+              1609147582
+            ],
+            "ports": [
+              0,
+              3
+            ],
+            "rank": 7,
+            "sham": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "slots": [
+              2,
+              0
+            ],
+            "trial": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1609147577,
+            "owners": [
+              1609147577,
+              1609147582
+            ],
+            "ports": [
+              8,
+              10
+            ],
+            "rank": 9,
+            "sham": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              0,
+              2
+            ],
+            "trial": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1609147579,
+            "owners": [
+              1609147577,
+              1609147579
+            ],
+            "ports": [
+              0,
+              3
+            ],
+            "rank": 12,
+            "sham": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "slots": [
+              1,
+              0
+            ],
+            "trial": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1609147576,
+            "owners": [
+              1609147576,
+              1609147579
+            ],
+            "ports": [
+              8,
+              10
+            ],
+            "rank": 13,
+            "sham": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              1,
+              2
+            ],
+            "trial": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1609147576,
+            "owners": [
+              1609147528,
+              1609147576
+            ],
+            "ports": [
+              1,
+              2
+            ],
+            "rank": 23,
+            "sham": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              2,
+              0
+            ],
+            "trial": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          },
+          {
+            "difference_now": 1609147556,
+            "owners": [
+              1609147556,
+              1609147576
+            ],
+            "ports": [
+              3,
+              0
+            ],
+            "rank": 24,
+            "sham": [
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "slots": [
+              0,
+              2
+            ],
+            "trial": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1609147556,
+            "owners": [
+              1609147556,
+              1609148312
+            ],
+            "ports": [
+              10,
+              8
+            ],
+            "rank": 29,
+            "sham": [
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "slots": [
+              2,
+              0
+            ],
+            "trial": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1609147559,
+            "owners": [
+              1609147556,
+              1609147559
+            ],
+            "ports": [
+              1,
+              2
+            ],
+            "rank": 31,
+            "sham": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              1,
+              2
+            ],
+            "trial": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          },
+          {
+            "difference_now": 1609147558,
+            "owners": [
+              1609147558,
+              1609147559
+            ],
+            "ports": [
+              3,
+              0
+            ],
+            "rank": 32,
+            "sham": [
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "slots": [
+              1,
+              1
+            ],
+            "trial": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1609147564,
+            "owners": [
+              1609147558,
+              1609147564
+            ],
+            "ports": [
+              1,
+              2
+            ],
+            "rank": 33,
+            "sham": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              2,
+              0
+            ],
+            "trial": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          }
+        ],
+        "later_internal_contact": false,
+        "path": [
+          1609147582,
+          1609147577,
+          1609147579,
+          1609147576,
+          1609147556,
+          1609147559,
+          1609147558,
+          1609147564
+        ],
+        "sham_start": 2,
+        "sham_terminal_at_destination": 1,
+        "sign": -1,
+        "transfers": 7,
+        "trial_start": 1,
+        "trial_terminal_at_destination": 0
+      },
+      "longest_with_later_read": {
+        "causal_comparisons": 51,
+        "contacts": [
+          {
+            "difference_now": 1427772578,
+            "owners": [
+              1427772578,
+              1427772625
+            ],
+            "ports": [
+              0,
+              3
+            ],
+            "rank": 11,
+            "sham": [
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "slots": [
+              0,
+              2
+            ],
+            "trial": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1427772579,
+            "owners": [
+              1427772578,
+              1427772579
+            ],
+            "ports": [
+              2,
+              1
+            ],
+            "rank": 18,
+            "sham": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              1,
+              1
+            ],
+            "trial": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          },
+          {
+            "difference_now": 1427772577,
+            "owners": [
+              1427772577,
+              1427772579
+            ],
+            "ports": [
+              0,
+              3
+            ],
+            "rank": 19,
+            "sham": [
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "slots": [
+              1,
+              0
+            ],
+            "trial": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1427773330,
+            "owners": [
+              1427772577,
+              1427773330
+            ],
+            "ports": [
+              2,
+              1
+            ],
+            "rank": 34,
+            "sham": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              2,
+              0
+            ],
+            "trial": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          },
+          {
+            "difference_now": 1427773331,
+            "owners": [
+              1427773330,
+              1427773331
+            ],
+            "ports": [
+              10,
+              8
+            ],
+            "rank": 36,
+            "sham": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "slots": [
+              1,
+              1
+            ],
+            "trial": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1427773328,
+            "owners": [
+              1427773328,
+              1427773331
+            ],
+            "ports": [
+              3,
+              0
+            ],
+            "rank": 40,
+            "sham": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "slots": [
+              1,
+              2
+            ],
+            "trial": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1427772576,
+            "owners": [
+              1427772576,
+              1427773328
+            ],
+            "ports": [
+              2,
+              1
+            ],
+            "rank": 41,
+            "sham": [
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "slots": [
+              0,
+              2
+            ],
+            "trial": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1427772576,
+            "owners": [
+              1427772576,
+              1427772624
+            ],
+            "ports": [
+              0,
+              3
+            ],
+            "rank": 42,
+            "sham": [
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "slots": [
+              2,
+              0
+            ],
+            "trial": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          }
+        ],
+        "later_internal_contact": true,
+        "path": [
+          1427772578,
+          1427772579,
+          1427772577,
+          1427773330,
+          1427773331,
+          1427773328,
+          1427772576
+        ],
+        "sham_start": 2,
+        "sham_terminal_at_destination": 2,
+        "sign": -1,
+        "transfers": 6,
+        "trial_start": 1,
+        "trial_terminal_at_destination": 1
+      },
+      "stationary": {
+        "causal_comparisons": 51,
+        "contacts": [
+          {
+            "difference_now": 1359216648,
+            "owners": [
+              1359216648,
+              1359216651
+            ],
+            "ports": [
+              8,
+              10
+            ],
+            "rank": 17,
+            "sham": [
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "slots": [
+              1,
+              2
+            ],
+            "trial": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1359216648,
+            "owners": [
+              1359216648,
+              1359216696
+            ],
+            "ports": [
+              0,
+              3
+            ],
+            "rank": 18,
+            "sham": [
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "slots": [
+              2,
+              0
+            ],
+            "trial": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "difference_now": 1359216648,
+            "owners": [
+              1359216648,
+              1544028164
+            ],
+            "ports": [
+              2,
+              1
+            ],
+            "rank": 24,
+            "sham": [
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "slots": [
+              0,
+              2
+            ],
+            "trial": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        ],
+        "later_internal_contact": true,
+        "path": [
+          1359216648
+        ],
+        "sham_start": 2,
+        "sham_terminal_at_destination": 2,
+        "sign": -1,
+        "transfers": 0,
+        "trial_start": 1,
+        "trial_terminal_at_destination": 1
+      }
+    }
+  }
+}
