@@ -1,0 +1,1204 @@
+{
+  "tracks": {
+    "level202-r3000": {
+      "contacts": [
+        {
+          "ends": [1569405423, 1569405421],
+          "slots": [0, 1],
+          "ports": [2, 1],
+          "rank": 30,
+          "receipts": [1, 4],
+          "fluxChange": 0,
+          "settledCharges": [0, 0]
+        },
+        {
+          "ends": [1569405421, 1569405413],
+          "slots": [2, 0],
+          "ports": [10, 8],
+          "rank": 25,
+          "receipts": [0, 0],
+          "fluxChange": 0,
+          "settledCharges": [0, 0]
+        },
+        {
+          "ends": [1569405413, 1569405415],
+          "slots": [1, 0],
+          "ports": [0, 3],
+          "rank": 24,
+          "receipts": [4, 1],
+          "fluxChange": 0,
+          "settledCharges": [0, 1]
+        },
+        {
+          "ends": [1569405415, 1569405414],
+          "slots": [1, 1],
+          "ports": [1, 2],
+          "rank": 21,
+          "receipts": [5, 5],
+          "fluxChange": 0,
+          "settledCharges": [1, -3]
+        },
+        {
+          "ends": [1569405414, 1569405420],
+          "slots": [2, 0],
+          "ports": [8, 10],
+          "rank": 2,
+          "receipts": [5, 5],
+          "fluxChange": 0,
+          "settledCharges": [-3, 1]
+        },
+        {
+          "ends": [1569405420, 1569405423],
+          "slots": [1, 2],
+          "ports": [3, 0],
+          "rank": 3,
+          "receipts": [9, 6],
+          "fluxChange": 0,
+          "settledCharges": [1, 0]
+        },
+        {
+          "ends": [1569405423, 1569405422],
+          "slots": [1, 1],
+          "ports": [8, 10],
+          "rank": 8,
+          "receipts": [18, 24],
+          "fluxChange": 3,
+          "settledCharges": [0, -3]
+        },
+        {
+          "ends": [1569405422, 1569405410],
+          "slots": [0, 2],
+          "ports": [1, 2],
+          "rank": 7,
+          "receipts": [4, 1],
+          "fluxChange": 0,
+          "settledCharges": [-3, 1]
+        },
+        {
+          "ends": [1569405410, 1569405329],
+          "slots": [0, 2],
+          "ports": [8, 10],
+          "rank": 10,
+          "receipts": [5, 5],
+          "fluxChange": 0,
+          "settledCharges": [1, -3]
+        },
+        {
+          "ends": [1569405329, 1569405340],
+          "slots": [0, 2],
+          "ports": [3, 0],
+          "rank": 11,
+          "receipts": [5, 5],
+          "fluxChange": 0,
+          "settledCharges": [-3, 0]
+        },
+        {
+          "ends": [1569405420, 1569405409],
+          "slots": [2, 0],
+          "ports": [1, 2],
+          "rank": 1,
+          "receipts": [9, 6],
+          "fluxChange": 0,
+          "settledCharges": [1, -3]
+        },
+        {
+          "ends": [1569405409, 1569405411],
+          "slots": [1, 0],
+          "ports": [8, 10],
+          "rank": 4,
+          "receipts": [10, 10],
+          "fluxChange": 0,
+          "settledCharges": [-3, -3]
+        },
+        {
+          "ends": [1569405411, 1569405408],
+          "slots": [2, 1],
+          "ports": [1, 2],
+          "rank": 5,
+          "receipts": [6, 9],
+          "fluxChange": 0,
+          "settledCharges": [-3, 1]
+        },
+        {
+          "ends": [1569405408, 1569405216],
+          "slots": [0, 2],
+          "ports": [0, 3],
+          "rank": 20,
+          "receipts": [5, 5],
+          "fluxChange": 0,
+          "settledCharges": [1, 1]
+        },
+        {
+          "ends": [1569405409, 1569405218],
+          "slots": [2, 0],
+          "ports": [0, 3],
+          "rank": 9,
+          "receipts": [18, 24],
+          "fluxChange": 0,
+          "settledCharges": [-3, 0]
+        },
+        {
+          "ends": [1569405414, 1569405225],
+          "slots": [0, 2],
+          "ports": [0, 3],
+          "rank": 5,
+          "receipts": [5, 5],
+          "fluxChange": 0,
+          "settledCharges": [-3, 1]
+        }
+      ],
+      "records": [
+        [
+          {"rank": 8, "left": 4, "right": 5, "amplitudeHalves": 1, "coin": 0, "collar": 2, "changeThirds": 3},
+          {"rank": 9, "left": 4, "right": 5, "amplitudeHalves": 1, "coin": 0, "collar": 2, "changeThirds": 3}
+        ],
+        [
+          {"rank": 8, "left": 4, "right": 5, "amplitudeHalves": 1, "coin": 0, "collar": 2, "changeThirds": 3},
+          {"rank": 9, "left": 5, "right": 4, "amplitudeHalves": -1, "coin": 0, "collar": 2, "changeThirds": 0}
+        ],
+        [
+          {"rank": 8, "left": 4, "right": 5, "amplitudeHalves": 1, "coin": 0, "collar": 2, "changeThirds": 3},
+          {"rank": 9, "left": 4, "right": 5, "amplitudeHalves": 1, "coin": 1, "collar": 2, "changeThirds": 3}
+        ],
+        [
+          {"rank": 8, "left": 4, "right": 5, "amplitudeHalves": 1, "coin": 0, "collar": 2, "changeThirds": 3},
+          {"rank": 9, "left": 5, "right": 4, "amplitudeHalves": -1, "coin": 1, "collar": 2, "changeThirds": 0}
+        ],
+        [
+          {"rank": 8, "left": 5, "right": 4, "amplitudeHalves": -1, "coin": 0, "collar": 2, "changeThirds": 0},
+          {"rank": 9, "left": 4, "right": 5, "amplitudeHalves": 1, "coin": 0, "collar": 2, "changeThirds": 3}
+        ],
+        [
+          {"rank": 8, "left": 5, "right": 4, "amplitudeHalves": -1, "coin": 0, "collar": 2, "changeThirds": 0},
+          {"rank": 9, "left": 5, "right": 4, "amplitudeHalves": -1, "coin": 0, "collar": 2, "changeThirds": 0}
+        ],
+        [
+          {"rank": 8, "left": 5, "right": 4, "amplitudeHalves": -1, "coin": 0, "collar": 2, "changeThirds": 0},
+          {"rank": 9, "left": 4, "right": 5, "amplitudeHalves": 1, "coin": 1, "collar": 2, "changeThirds": 3}
+        ],
+        [
+          {"rank": 8, "left": 5, "right": 4, "amplitudeHalves": -1, "coin": 0, "collar": 2, "changeThirds": 0},
+          {"rank": 9, "left": 5, "right": 4, "amplitudeHalves": -1, "coin": 1, "collar": 2, "changeThirds": 0}
+        ],
+        [
+          {"rank": 8, "left": 4, "right": 5, "amplitudeHalves": 1, "coin": 1, "collar": 2, "changeThirds": 3},
+          {"rank": 9, "left": 4, "right": 5, "amplitudeHalves": 1, "coin": 0, "collar": 2, "changeThirds": 3}
+        ],
+        [
+          {"rank": 8, "left": 4, "right": 5, "amplitudeHalves": 1, "coin": 1, "collar": 2, "changeThirds": 3},
+          {"rank": 9, "left": 5, "right": 4, "amplitudeHalves": -1, "coin": 0, "collar": 2, "changeThirds": 0}
+        ],
+        [
+          {"rank": 8, "left": 4, "right": 5, "amplitudeHalves": 1, "coin": 1, "collar": 2, "changeThirds": 3},
+          {"rank": 9, "left": 4, "right": 5, "amplitudeHalves": 1, "coin": 1, "collar": 2, "changeThirds": 3}
+        ],
+        [
+          {"rank": 8, "left": 4, "right": 5, "amplitudeHalves": 1, "coin": 1, "collar": 2, "changeThirds": 3},
+          {"rank": 9, "left": 5, "right": 4, "amplitudeHalves": -1, "coin": 1, "collar": 2, "changeThirds": 0}
+        ],
+        [
+          {"rank": 8, "left": 5, "right": 4, "amplitudeHalves": -1, "coin": 1, "collar": 2, "changeThirds": 0},
+          {"rank": 9, "left": 4, "right": 5, "amplitudeHalves": 1, "coin": 0, "collar": 2, "changeThirds": 3}
+        ],
+        [
+          {"rank": 8, "left": 5, "right": 4, "amplitudeHalves": -1, "coin": 1, "collar": 2, "changeThirds": 0},
+          {"rank": 9, "left": 5, "right": 4, "amplitudeHalves": -1, "coin": 0, "collar": 2, "changeThirds": 0}
+        ],
+        [
+          {"rank": 8, "left": 5, "right": 4, "amplitudeHalves": -1, "coin": 1, "collar": 2, "changeThirds": 0},
+          {"rank": 9, "left": 4, "right": 5, "amplitudeHalves": 1, "coin": 1, "collar": 2, "changeThirds": 3}
+        ],
+        [
+          {"rank": 8, "left": 5, "right": 4, "amplitudeHalves": -1, "coin": 1, "collar": 2, "changeThirds": 0},
+          {"rank": 9, "left": 5, "right": 4, "amplitudeHalves": -1, "coin": 1, "collar": 2, "changeThirds": 0}
+        ]
+      ],
+      "send": [
+        [
+          {"input": 0, "arm": 0, "probe": 5, "cut": 0, "output": 0},
+          {"input": 0, "arm": 1, "probe": 0, "cut": -3, "output": null},
+          {"input": 0, "arm": 2, "probe": 0, "cut": -3, "output": null}
+        ],
+        [
+          {"input": 1, "arm": 0, "probe": 0, "cut": -3, "output": null},
+          {"input": 1, "arm": 1, "probe": 5, "cut": 0, "output": 1},
+          {"input": 1, "arm": 2, "probe": 0, "cut": -3, "output": null}
+        ],
+        [
+          {"input": 2, "arm": 0, "probe": 0, "cut": -3, "output": null},
+          {"input": 2, "arm": 1, "probe": 0, "cut": -3, "output": null},
+          {"input": 2, "arm": 2, "probe": 5, "cut": 0, "output": 2}
+        ]
+      ],
+      "receive": [
+        [
+          {"input": 0, "arm": 0, "probe": 4, "cut": -3, "output": 0},
+          {"input": 0, "arm": 1, "probe": 0, "cut": -3, "output": null},
+          {"input": 0, "arm": 2, "probe": 0, "cut": -3, "output": null}
+        ],
+        [
+          {"input": 1, "arm": 0, "probe": 0, "cut": -3, "output": null},
+          {"input": 1, "arm": 1, "probe": 4, "cut": -3, "output": 1},
+          {"input": 1, "arm": 2, "probe": 0, "cut": -3, "output": null}
+        ],
+        [
+          {"input": 2, "arm": 0, "probe": 0, "cut": -3, "output": null},
+          {"input": 2, "arm": 1, "probe": 0, "cut": -3, "output": null},
+          {"input": 2, "arm": 2, "probe": 4, "cut": -3, "output": 2}
+        ]
+      ],
+      "absent": [{"probe": 0, "cut": -3}, {"probe": 0, "cut": -3}, {"probe": 0, "cut": -3}],
+      "reverse": [{"from": 0, "to": -3, "target": 3}, {"from": 0, "to": -3, "target": 4}, {"from": 0, "to": -3, "target": 5}],
+      "wrongSign": [{"from": 0, "to": 0, "cut": 0}, {"from": 0, "to": 0, "cut": 0}, {"from": 0, "to": 0, "cut": 0}],
+      "quiet": [5, 5, 5],
+      "ordered": [1569405423, 1569405421, 1569405413, 1569405420, 1569405414, 1569405415],
+      "settings": [
+        {
+          "winding": 0,
+          "before": {
+            "columns": [
+              {"path": [1569405423, 1569405421], "targets": [1, 0, 2]},
+              {"path": [1569405421, 1569405413], "targets": [0, 2, 1]}
+            ],
+            "words": [
+              {
+                "rim": [5, 0, 0, 0, 0, 0],
+                "probes": [4, 5],
+                "flux": [0, 0, 0, 0, 0, 0, -3, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [-3, 0],
+                "squareSum": 37
+              },
+              {
+                "rim": [0, 5, 0, 0, 0, 0],
+                "probes": [4, 5],
+                "flux": [3, 0, 0, 0, 0, 0, -3, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [-3, 0],
+                "squareSum": 46
+              },
+              {
+                "rim": [0, 0, 5, 0, 0, 0],
+                "probes": [4, 5],
+                "flux": [3, 3, 0, 0, 0, 0, -3, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [-3, 0],
+                "squareSum": 55
+              }
+            ]
+          },
+          "flight": {
+            "columns": [
+              {"path": [1569405423, 1569405421], "targets": [1, 0, 2, 3, 4, 5]},
+              {"path": [1569405421, 1569405413], "targets": [0, 2, 1, 3, 4, 5]},
+              {"path": [1569405413, 1569405415], "targets": [0, 1, 5, 3, 4, 2]},
+              {"path": [1569405415, 1569405414], "targets": [0, 1, 2, 3, 5, 4]},
+              {"path": [1569405414, 1569405420], "targets": [0, 1, 2, 4, 3, 5]},
+              {"path": [1569405420, 1569405423], "targets": [3, 1, 2, 0, 4, 5]},
+              {"path": [1569405421, 1569405423, 1569405420, 1569405414], "targets": [0, 4, 2, 3, 1, 5]}
+            ],
+            "words": [
+              {
+                "rim": [4, 0, 0, 0, 0, 0],
+                "probes": [5, 5],
+                "flux": [0, 0, 0, 0, 0, 0, 0, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [0, 0],
+                "squareSum": 28
+              },
+              {
+                "rim": [0, 4, 0, 0, 0, 0],
+                "probes": [5, 5],
+                "flux": [0, 0, 0, 0, 0, 0, 0, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [0, 0],
+                "squareSum": 28
+              },
+              {
+                "rim": [0, 0, 4, 0, 0, 0],
+                "probes": [5, 5],
+                "flux": [0, 0, 0, 0, 0, 0, 0, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [0, 0],
+                "squareSum": 28
+              },
+              {
+                "rim": [0, 0, 0, 4, 0, 0],
+                "probes": [5, 5],
+                "flux": [0, 0, 0, 0, 0, 0, 0, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [0, 0],
+                "squareSum": 28
+              },
+              {
+                "rim": [0, 0, 0, 0, 4, 0],
+                "probes": [5, 5],
+                "flux": [0, 0, 0, 0, 0, 0, 0, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [0, 0],
+                "squareSum": 28
+              },
+              {
+                "rim": [0, 0, 0, 0, 0, 4],
+                "probes": [5, 5],
+                "flux": [0, 0, 0, 0, 0, 0, 0, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [0, 0],
+                "squareSum": 28
+              }
+            ]
+          },
+          "after": {
+            "columns": [
+              {"path": [1569405420, 1569405414], "targets": [1, 0, 2]},
+              {"path": [1569405414, 1569405415], "targets": [0, 2, 1]}
+            ],
+            "words": [
+              {
+                "rim": [0, 0, 0, 5, 0, 0],
+                "probes": [5, 4],
+                "flux": [0, 0, 0, 0, 0, 0, 0, -3, -2, -1, -3, -3, -2, -1, 0, 0],
+                "cuts": [0, -3],
+                "squareSum": 37
+              },
+              {
+                "rim": [0, 0, 0, 0, 5, 0],
+                "probes": [5, 4],
+                "flux": [0, 0, 0, 0, -3, 0, 0, -3, -2, -1, -3, -3, -2, -1, 0, 0],
+                "cuts": [0, -3],
+                "squareSum": 46
+              },
+              {
+                "rim": [0, 0, 0, 0, 0, 5],
+                "probes": [5, 4],
+                "flux": [0, 0, 0, -3, -3, 0, 0, -3, -2, -1, -3, -3, -2, -1, 0, 0],
+                "cuts": [0, -3],
+                "squareSum": 55
+              }
+            ]
+          },
+          "calls": {"repair": 256, "exchange": 257, "withhold": 4}
+        },
+        {
+          "winding": 1,
+          "before": {
+            "columns": [
+              {"path": [1569405423, 1569405421], "targets": [1, 0, 2]},
+              {"path": [1569405421, 1569405413], "targets": [0, 2, 1]}
+            ],
+            "words": [
+              {
+                "rim": [5, 0, 0, 0, 0, 0],
+                "probes": [4, 5],
+                "flux": [3, 3, 3, 3, 3, 3, -3, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [-3, 0],
+                "squareSum": 91
+              },
+              {
+                "rim": [0, 5, 0, 0, 0, 0],
+                "probes": [4, 5],
+                "flux": [6, 3, 3, 3, 3, 3, -3, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [-3, 0],
+                "squareSum": 118
+              },
+              {
+                "rim": [0, 0, 5, 0, 0, 0],
+                "probes": [4, 5],
+                "flux": [6, 6, 3, 3, 3, 3, -3, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [-3, 0],
+                "squareSum": 145
+              }
+            ]
+          },
+          "flight": {
+            "columns": [
+              {"path": [1569405423, 1569405421], "targets": [1, 0, 2, 3, 4, 5]},
+              {"path": [1569405421, 1569405413], "targets": [0, 2, 1, 3, 4, 5]},
+              {"path": [1569405413, 1569405415], "targets": [0, 1, 5, 3, 4, 2]},
+              {"path": [1569405415, 1569405414], "targets": [0, 1, 2, 3, 5, 4]},
+              {"path": [1569405414, 1569405420], "targets": [0, 1, 2, 4, 3, 5]},
+              {"path": [1569405420, 1569405423], "targets": [3, 1, 2, 0, 4, 5]},
+              {"path": [1569405421, 1569405423, 1569405420, 1569405414], "targets": [0, 4, 2, 3, 1, 5]}
+            ],
+            "words": [
+              {
+                "rim": [4, 0, 0, 0, 0, 0],
+                "probes": [5, 5],
+                "flux": [3, 3, 3, 3, 3, 3, 0, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [0, 0],
+                "squareSum": 82
+              },
+              {
+                "rim": [0, 4, 0, 0, 0, 0],
+                "probes": [5, 5],
+                "flux": [3, 3, 3, 3, 3, 3, 0, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [0, 0],
+                "squareSum": 82
+              },
+              {
+                "rim": [0, 0, 4, 0, 0, 0],
+                "probes": [5, 5],
+                "flux": [3, 3, 3, 3, 3, 3, 0, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [0, 0],
+                "squareSum": 82
+              },
+              {
+                "rim": [0, 0, 0, 4, 0, 0],
+                "probes": [5, 5],
+                "flux": [3, 3, 3, 3, 3, 3, 0, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [0, 0],
+                "squareSum": 82
+              },
+              {
+                "rim": [0, 0, 0, 0, 4, 0],
+                "probes": [5, 5],
+                "flux": [3, 3, 3, 3, 3, 3, 0, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [0, 0],
+                "squareSum": 82
+              },
+              {
+                "rim": [0, 0, 0, 0, 0, 4],
+                "probes": [5, 5],
+                "flux": [3, 3, 3, 3, 3, 3, 0, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [0, 0],
+                "squareSum": 82
+              }
+            ]
+          },
+          "after": {
+            "columns": [
+              {"path": [1569405420, 1569405414], "targets": [1, 0, 2]},
+              {"path": [1569405414, 1569405415], "targets": [0, 2, 1]}
+            ],
+            "words": [
+              {
+                "rim": [0, 0, 0, 5, 0, 0],
+                "probes": [5, 4],
+                "flux": [3, 3, 3, 3, 3, 3, 0, -3, -2, -1, -3, -3, -2, -1, 0, 0],
+                "cuts": [0, -3],
+                "squareSum": 91
+              },
+              {
+                "rim": [0, 0, 0, 0, 5, 0],
+                "probes": [5, 4],
+                "flux": [3, 3, 3, 3, 0, 3, 0, -3, -2, -1, -3, -3, -2, -1, 0, 0],
+                "cuts": [0, -3],
+                "squareSum": 82
+              },
+              {
+                "rim": [0, 0, 0, 0, 0, 5],
+                "probes": [5, 4],
+                "flux": [3, 3, 3, 0, 0, 3, 0, -3, -2, -1, -3, -3, -2, -1, 0, 0],
+                "cuts": [0, -3],
+                "squareSum": 73
+              }
+            ]
+          },
+          "calls": {"repair": 256, "exchange": 263, "withhold": 4}
+        },
+        {
+          "winding": -1,
+          "before": {
+            "columns": [
+              {"path": [1569405423, 1569405421], "targets": [1, 0, 2]},
+              {"path": [1569405421, 1569405413], "targets": [0, 2, 1]}
+            ],
+            "words": [
+              {
+                "rim": [5, 0, 0, 0, 0, 0],
+                "probes": [4, 5],
+                "flux": [-3, -3, -3, -3, -3, -3, -3, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [-3, 0],
+                "squareSum": 91
+              },
+              {
+                "rim": [0, 5, 0, 0, 0, 0],
+                "probes": [4, 5],
+                "flux": [0, -3, -3, -3, -3, -3, -3, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [-3, 0],
+                "squareSum": 82
+              },
+              {
+                "rim": [0, 0, 5, 0, 0, 0],
+                "probes": [4, 5],
+                "flux": [0, 0, -3, -3, -3, -3, -3, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [-3, 0],
+                "squareSum": 73
+              }
+            ]
+          },
+          "flight": {
+            "columns": [
+              {"path": [1569405423, 1569405421], "targets": [1, 0, 2, 3, 4, 5]},
+              {"path": [1569405421, 1569405413], "targets": [0, 2, 1, 3, 4, 5]},
+              {"path": [1569405413, 1569405415], "targets": [0, 1, 5, 3, 4, 2]},
+              {"path": [1569405415, 1569405414], "targets": [0, 1, 2, 3, 5, 4]},
+              {"path": [1569405414, 1569405420], "targets": [0, 1, 2, 4, 3, 5]},
+              {"path": [1569405420, 1569405423], "targets": [3, 1, 2, 0, 4, 5]},
+              {"path": [1569405421, 1569405423, 1569405420, 1569405414], "targets": [0, 4, 2, 3, 1, 5]}
+            ],
+            "words": [
+              {
+                "rim": [4, 0, 0, 0, 0, 0],
+                "probes": [5, 5],
+                "flux": [-3, -3, -3, -3, -3, -3, 0, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [0, 0],
+                "squareSum": 82
+              },
+              {
+                "rim": [0, 4, 0, 0, 0, 0],
+                "probes": [5, 5],
+                "flux": [-3, -3, -3, -3, -3, -3, 0, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [0, 0],
+                "squareSum": 82
+              },
+              {
+                "rim": [0, 0, 4, 0, 0, 0],
+                "probes": [5, 5],
+                "flux": [-3, -3, -3, -3, -3, -3, 0, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [0, 0],
+                "squareSum": 82
+              },
+              {
+                "rim": [0, 0, 0, 4, 0, 0],
+                "probes": [5, 5],
+                "flux": [-3, -3, -3, -3, -3, -3, 0, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [0, 0],
+                "squareSum": 82
+              },
+              {
+                "rim": [0, 0, 0, 0, 4, 0],
+                "probes": [5, 5],
+                "flux": [-3, -3, -3, -3, -3, -3, 0, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [0, 0],
+                "squareSum": 82
+              },
+              {
+                "rim": [0, 0, 0, 0, 0, 4],
+                "probes": [5, 5],
+                "flux": [-3, -3, -3, -3, -3, -3, 0, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [0, 0],
+                "squareSum": 82
+              }
+            ]
+          },
+          "after": {
+            "columns": [
+              {"path": [1569405420, 1569405414], "targets": [1, 0, 2]},
+              {"path": [1569405414, 1569405415], "targets": [0, 2, 1]}
+            ],
+            "words": [
+              {
+                "rim": [0, 0, 0, 5, 0, 0],
+                "probes": [5, 4],
+                "flux": [-3, -3, -3, -3, -3, -3, 0, -3, -2, -1, -3, -3, -2, -1, 0, 0],
+                "cuts": [0, -3],
+                "squareSum": 91
+              },
+              {
+                "rim": [0, 0, 0, 0, 5, 0],
+                "probes": [5, 4],
+                "flux": [-3, -3, -3, -3, -6, -3, 0, -3, -2, -1, -3, -3, -2, -1, 0, 0],
+                "cuts": [0, -3],
+                "squareSum": 118
+              },
+              {
+                "rim": [0, 0, 0, 0, 0, 5],
+                "probes": [5, 4],
+                "flux": [-3, -3, -3, -6, -6, -3, 0, -3, -2, -1, -3, -3, -2, -1, 0, 0],
+                "cuts": [0, -3],
+                "squareSum": 145
+              }
+            ]
+          },
+          "calls": {"repair": 256, "exchange": 263, "withhold": 4}
+        }
+      ]
+    },
+    "level1": {
+      "contacts": [
+        {
+          "ends": [4, 8],
+          "slots": [2, 0],
+          "ports": [2, 0],
+          "rank": 27,
+          "receipts": [1, 4],
+          "fluxChange": 0,
+          "settledCharges": [0, 0]
+        },
+        {
+          "ends": [8, 11],
+          "slots": [1, 2],
+          "ports": [2, 1],
+          "rank": 29,
+          "receipts": [0, 0],
+          "fluxChange": 0,
+          "settledCharges": [0, 0]
+        },
+        {
+          "ends": [11, 9],
+          "slots": [0, 1],
+          "ports": [0, 3],
+          "rank": 19,
+          "receipts": [4, 1],
+          "fluxChange": 0,
+          "settledCharges": [0, 1]
+        },
+        {
+          "ends": [9, 6],
+          "slots": [2, 0],
+          "ports": [0, 2],
+          "rank": 18,
+          "receipts": [5, 5],
+          "fluxChange": 0,
+          "settledCharges": [1, -3]
+        },
+        {
+          "ends": [6, 7],
+          "slots": [1, 1],
+          "ports": [1, 2],
+          "rank": 17,
+          "receipts": [5, 5],
+          "fluxChange": 0,
+          "settledCharges": [-3, 0]
+        },
+        {
+          "ends": [7, 4],
+          "slots": [2, 1],
+          "ports": [3, 0],
+          "rank": 16,
+          "receipts": [5, 5],
+          "fluxChange": 0,
+          "settledCharges": [0, 0]
+        },
+        {
+          "ends": [4, 0],
+          "slots": [0, 2],
+          "ports": [8, 10],
+          "rank": 24,
+          "receipts": [1, 4],
+          "fluxChange": 0,
+          "settledCharges": [0, 0]
+        },
+        {
+          "ends": [0, 3],
+          "slots": [1, 2],
+          "ports": [1, 2],
+          "rank": 26,
+          "receipts": [0, 0],
+          "fluxChange": 0,
+          "settledCharges": [0, 0]
+        },
+        {
+          "ends": [3, 1],
+          "slots": [0, 1],
+          "ports": [8, 10],
+          "rank": 36,
+          "receipts": [24, 18],
+          "fluxChange": 0,
+          "settledCharges": [0, -3]
+        },
+        {
+          "ends": [1, 18],
+          "slots": [2, 0],
+          "ports": [3, 0],
+          "rank": 35,
+          "receipts": [6, 9],
+          "fluxChange": 0,
+          "settledCharges": [-3, 1]
+        },
+        {
+          "ends": [7, 5],
+          "slots": [0, 1],
+          "ports": [0, 2],
+          "rank": 1,
+          "receipts": [5, 5],
+          "fluxChange": 0,
+          "settledCharges": [0, -3]
+        },
+        {
+          "ends": [5, 2],
+          "slots": [2, 0],
+          "ports": [1, 10],
+          "rank": 10,
+          "receipts": [5, 5],
+          "fluxChange": 0,
+          "settledCharges": [-3, -3]
+        },
+        {
+          "ends": [2, 24],
+          "slots": [2, 0],
+          "ports": [1, 10],
+          "rank": 23,
+          "receipts": [5, 5],
+          "fluxChange": 0,
+          "settledCharges": [-3, -3]
+        },
+        {
+          "ends": [24, 27],
+          "slots": [1, 2],
+          "ports": [3, 0],
+          "rank": 12,
+          "receipts": [5, 5],
+          "fluxChange": 0,
+          "settledCharges": [-3, 1]
+        },
+        {
+          "ends": [5, 21],
+          "slots": [0, 2],
+          "ports": [0, 8],
+          "rank": 11,
+          "receipts": [5, 5],
+          "fluxChange": 0,
+          "settledCharges": [-3, 1]
+        },
+        {
+          "ends": [6, 20],
+          "slots": [2, 0],
+          "ports": [10, 8],
+          "rank": 28,
+          "receipts": [9, 6],
+          "fluxChange": 0,
+          "settledCharges": [-3, -3]
+        }
+      ],
+      "records": [
+        [
+          {"rank": 11, "left": 4, "right": 5, "amplitudeHalves": 1, "coin": 0, "collar": 2, "changeThirds": 3},
+          {"rank": 24, "left": 4, "right": 5, "amplitudeHalves": 1, "coin": 0, "collar": 2, "changeThirds": 3}
+        ],
+        [
+          {"rank": 11, "left": 5, "right": 4, "amplitudeHalves": -1, "coin": 0, "collar": 2, "changeThirds": 0},
+          {"rank": 24, "left": 4, "right": 5, "amplitudeHalves": 1, "coin": 0, "collar": 2, "changeThirds": 3}
+        ],
+        [
+          {"rank": 11, "left": 4, "right": 5, "amplitudeHalves": 1, "coin": 1, "collar": 2, "changeThirds": 3},
+          {"rank": 24, "left": 4, "right": 5, "amplitudeHalves": 1, "coin": 0, "collar": 2, "changeThirds": 3}
+        ],
+        [
+          {"rank": 11, "left": 5, "right": 4, "amplitudeHalves": -1, "coin": 1, "collar": 2, "changeThirds": 0},
+          {"rank": 24, "left": 4, "right": 5, "amplitudeHalves": 1, "coin": 0, "collar": 2, "changeThirds": 3}
+        ],
+        [
+          {"rank": 11, "left": 4, "right": 5, "amplitudeHalves": 1, "coin": 0, "collar": 2, "changeThirds": 3},
+          {"rank": 24, "left": 5, "right": 4, "amplitudeHalves": -1, "coin": 0, "collar": 2, "changeThirds": 0}
+        ],
+        [
+          {"rank": 11, "left": 5, "right": 4, "amplitudeHalves": -1, "coin": 0, "collar": 2, "changeThirds": 0},
+          {"rank": 24, "left": 5, "right": 4, "amplitudeHalves": -1, "coin": 0, "collar": 2, "changeThirds": 0}
+        ],
+        [
+          {"rank": 11, "left": 4, "right": 5, "amplitudeHalves": 1, "coin": 1, "collar": 2, "changeThirds": 3},
+          {"rank": 24, "left": 5, "right": 4, "amplitudeHalves": -1, "coin": 0, "collar": 2, "changeThirds": 0}
+        ],
+        [
+          {"rank": 11, "left": 5, "right": 4, "amplitudeHalves": -1, "coin": 1, "collar": 2, "changeThirds": 0},
+          {"rank": 24, "left": 5, "right": 4, "amplitudeHalves": -1, "coin": 0, "collar": 2, "changeThirds": 0}
+        ],
+        [
+          {"rank": 11, "left": 4, "right": 5, "amplitudeHalves": 1, "coin": 0, "collar": 2, "changeThirds": 3},
+          {"rank": 24, "left": 4, "right": 5, "amplitudeHalves": 1, "coin": 1, "collar": 2, "changeThirds": 3}
+        ],
+        [
+          {"rank": 11, "left": 5, "right": 4, "amplitudeHalves": -1, "coin": 0, "collar": 2, "changeThirds": 0},
+          {"rank": 24, "left": 4, "right": 5, "amplitudeHalves": 1, "coin": 1, "collar": 2, "changeThirds": 3}
+        ],
+        [
+          {"rank": 11, "left": 4, "right": 5, "amplitudeHalves": 1, "coin": 1, "collar": 2, "changeThirds": 3},
+          {"rank": 24, "left": 4, "right": 5, "amplitudeHalves": 1, "coin": 1, "collar": 2, "changeThirds": 3}
+        ],
+        [
+          {"rank": 11, "left": 5, "right": 4, "amplitudeHalves": -1, "coin": 1, "collar": 2, "changeThirds": 0},
+          {"rank": 24, "left": 4, "right": 5, "amplitudeHalves": 1, "coin": 1, "collar": 2, "changeThirds": 3}
+        ],
+        [
+          {"rank": 11, "left": 4, "right": 5, "amplitudeHalves": 1, "coin": 0, "collar": 2, "changeThirds": 3},
+          {"rank": 24, "left": 5, "right": 4, "amplitudeHalves": -1, "coin": 1, "collar": 2, "changeThirds": 0}
+        ],
+        [
+          {"rank": 11, "left": 5, "right": 4, "amplitudeHalves": -1, "coin": 0, "collar": 2, "changeThirds": 0},
+          {"rank": 24, "left": 5, "right": 4, "amplitudeHalves": -1, "coin": 1, "collar": 2, "changeThirds": 0}
+        ],
+        [
+          {"rank": 11, "left": 4, "right": 5, "amplitudeHalves": 1, "coin": 1, "collar": 2, "changeThirds": 3},
+          {"rank": 24, "left": 5, "right": 4, "amplitudeHalves": -1, "coin": 1, "collar": 2, "changeThirds": 0}
+        ],
+        [
+          {"rank": 11, "left": 5, "right": 4, "amplitudeHalves": -1, "coin": 1, "collar": 2, "changeThirds": 0},
+          {"rank": 24, "left": 5, "right": 4, "amplitudeHalves": -1, "coin": 1, "collar": 2, "changeThirds": 0}
+        ]
+      ],
+      "send": [
+        [
+          {"input": 0, "arm": 0, "probe": 5, "cut": 0, "output": 0},
+          {"input": 0, "arm": 1, "probe": 0, "cut": -3, "output": null},
+          {"input": 0, "arm": 2, "probe": 0, "cut": -3, "output": null}
+        ],
+        [
+          {"input": 1, "arm": 0, "probe": 0, "cut": -3, "output": null},
+          {"input": 1, "arm": 1, "probe": 5, "cut": 0, "output": 1},
+          {"input": 1, "arm": 2, "probe": 0, "cut": -3, "output": null}
+        ],
+        [
+          {"input": 2, "arm": 0, "probe": 0, "cut": -3, "output": null},
+          {"input": 2, "arm": 1, "probe": 0, "cut": -3, "output": null},
+          {"input": 2, "arm": 2, "probe": 5, "cut": 0, "output": 2}
+        ]
+      ],
+      "receive": [
+        [
+          {"input": 0, "arm": 0, "probe": 4, "cut": -3, "output": 0},
+          {"input": 0, "arm": 1, "probe": 0, "cut": -3, "output": null},
+          {"input": 0, "arm": 2, "probe": 0, "cut": -3, "output": null}
+        ],
+        [
+          {"input": 1, "arm": 0, "probe": 0, "cut": -3, "output": null},
+          {"input": 1, "arm": 1, "probe": 4, "cut": -3, "output": 1},
+          {"input": 1, "arm": 2, "probe": 0, "cut": -3, "output": null}
+        ],
+        [
+          {"input": 2, "arm": 0, "probe": 0, "cut": -3, "output": null},
+          {"input": 2, "arm": 1, "probe": 0, "cut": -3, "output": null},
+          {"input": 2, "arm": 2, "probe": 4, "cut": -3, "output": 2}
+        ]
+      ],
+      "absent": [{"probe": 0, "cut": -3}, {"probe": 0, "cut": -3}, {"probe": 0, "cut": -3}],
+      "reverse": [{"from": 0, "to": -3, "target": 3}, {"from": 0, "to": -3, "target": 4}, {"from": 0, "to": -3, "target": 5}],
+      "wrongSign": [{"from": 0, "to": 0, "cut": 0}, {"from": 0, "to": 0, "cut": 0}, {"from": 0, "to": 0, "cut": 0}],
+      "quiet": [5, 5, 5],
+      "ordered": [4, 8, 11, 7, 6, 9],
+      "settings": [
+        {
+          "winding": 0,
+          "before": {
+            "columns": [{"path": [4, 8], "targets": [1, 0, 2]}, {"path": [8, 11], "targets": [0, 2, 1]}],
+            "words": [
+              {
+                "rim": [5, 0, 0, 0, 0, 0],
+                "probes": [4, 5],
+                "flux": [0, 0, 0, 0, 0, 0, -3, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [-3, 0],
+                "squareSum": 37
+              },
+              {
+                "rim": [0, 5, 0, 0, 0, 0],
+                "probes": [4, 5],
+                "flux": [3, 0, 0, 0, 0, 0, -3, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [-3, 0],
+                "squareSum": 46
+              },
+              {
+                "rim": [0, 0, 5, 0, 0, 0],
+                "probes": [4, 5],
+                "flux": [3, 3, 0, 0, 0, 0, -3, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [-3, 0],
+                "squareSum": 55
+              }
+            ]
+          },
+          "flight": {
+            "columns": [
+              {"path": [4, 8], "targets": [1, 0, 2, 3, 4, 5]},
+              {"path": [8, 11], "targets": [0, 2, 1, 3, 4, 5]},
+              {"path": [11, 9], "targets": [0, 1, 5, 3, 4, 2]},
+              {"path": [9, 6], "targets": [0, 1, 2, 3, 5, 4]},
+              {"path": [6, 7], "targets": [0, 1, 2, 4, 3, 5]},
+              {"path": [7, 4], "targets": [3, 1, 2, 0, 4, 5]},
+              {"path": [8, 4, 7, 6], "targets": [0, 4, 2, 3, 1, 5]}
+            ],
+            "words": [
+              {
+                "rim": [4, 0, 0, 0, 0, 0],
+                "probes": [5, 5],
+                "flux": [0, 0, 0, 0, 0, 0, 0, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [0, 0],
+                "squareSum": 28
+              },
+              {
+                "rim": [0, 4, 0, 0, 0, 0],
+                "probes": [5, 5],
+                "flux": [0, 0, 0, 0, 0, 0, 0, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [0, 0],
+                "squareSum": 28
+              },
+              {
+                "rim": [0, 0, 4, 0, 0, 0],
+                "probes": [5, 5],
+                "flux": [0, 0, 0, 0, 0, 0, 0, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [0, 0],
+                "squareSum": 28
+              },
+              {
+                "rim": [0, 0, 0, 4, 0, 0],
+                "probes": [5, 5],
+                "flux": [0, 0, 0, 0, 0, 0, 0, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [0, 0],
+                "squareSum": 28
+              },
+              {
+                "rim": [0, 0, 0, 0, 4, 0],
+                "probes": [5, 5],
+                "flux": [0, 0, 0, 0, 0, 0, 0, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [0, 0],
+                "squareSum": 28
+              },
+              {
+                "rim": [0, 0, 0, 0, 0, 4],
+                "probes": [5, 5],
+                "flux": [0, 0, 0, 0, 0, 0, 0, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [0, 0],
+                "squareSum": 28
+              }
+            ]
+          },
+          "after": {
+            "columns": [{"path": [7, 6], "targets": [1, 0, 2]}, {"path": [6, 9], "targets": [0, 2, 1]}],
+            "words": [
+              {
+                "rim": [0, 0, 0, 5, 0, 0],
+                "probes": [5, 4],
+                "flux": [0, 0, 0, 0, 0, 0, 0, -3, -2, -1, -3, -3, -2, -1, 0, 0],
+                "cuts": [0, -3],
+                "squareSum": 37
+              },
+              {
+                "rim": [0, 0, 0, 0, 5, 0],
+                "probes": [5, 4],
+                "flux": [0, 0, 0, 0, -3, 0, 0, -3, -2, -1, -3, -3, -2, -1, 0, 0],
+                "cuts": [0, -3],
+                "squareSum": 46
+              },
+              {
+                "rim": [0, 0, 0, 0, 0, 5],
+                "probes": [5, 4],
+                "flux": [0, 0, 0, -3, -3, 0, 0, -3, -2, -1, -3, -3, -2, -1, 0, 0],
+                "cuts": [0, -3],
+                "squareSum": 55
+              }
+            ]
+          },
+          "calls": {"repair": 256, "exchange": 257, "withhold": 4}
+        },
+        {
+          "winding": 1,
+          "before": {
+            "columns": [{"path": [4, 8], "targets": [1, 0, 2]}, {"path": [8, 11], "targets": [0, 2, 1]}],
+            "words": [
+              {
+                "rim": [5, 0, 0, 0, 0, 0],
+                "probes": [4, 5],
+                "flux": [3, 3, 3, 3, 3, 3, -3, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [-3, 0],
+                "squareSum": 91
+              },
+              {
+                "rim": [0, 5, 0, 0, 0, 0],
+                "probes": [4, 5],
+                "flux": [6, 3, 3, 3, 3, 3, -3, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [-3, 0],
+                "squareSum": 118
+              },
+              {
+                "rim": [0, 0, 5, 0, 0, 0],
+                "probes": [4, 5],
+                "flux": [6, 6, 3, 3, 3, 3, -3, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [-3, 0],
+                "squareSum": 145
+              }
+            ]
+          },
+          "flight": {
+            "columns": [
+              {"path": [4, 8], "targets": [1, 0, 2, 3, 4, 5]},
+              {"path": [8, 11], "targets": [0, 2, 1, 3, 4, 5]},
+              {"path": [11, 9], "targets": [0, 1, 5, 3, 4, 2]},
+              {"path": [9, 6], "targets": [0, 1, 2, 3, 5, 4]},
+              {"path": [6, 7], "targets": [0, 1, 2, 4, 3, 5]},
+              {"path": [7, 4], "targets": [3, 1, 2, 0, 4, 5]},
+              {"path": [8, 4, 7, 6], "targets": [0, 4, 2, 3, 1, 5]}
+            ],
+            "words": [
+              {
+                "rim": [4, 0, 0, 0, 0, 0],
+                "probes": [5, 5],
+                "flux": [3, 3, 3, 3, 3, 3, 0, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [0, 0],
+                "squareSum": 82
+              },
+              {
+                "rim": [0, 4, 0, 0, 0, 0],
+                "probes": [5, 5],
+                "flux": [3, 3, 3, 3, 3, 3, 0, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [0, 0],
+                "squareSum": 82
+              },
+              {
+                "rim": [0, 0, 4, 0, 0, 0],
+                "probes": [5, 5],
+                "flux": [3, 3, 3, 3, 3, 3, 0, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [0, 0],
+                "squareSum": 82
+              },
+              {
+                "rim": [0, 0, 0, 4, 0, 0],
+                "probes": [5, 5],
+                "flux": [3, 3, 3, 3, 3, 3, 0, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [0, 0],
+                "squareSum": 82
+              },
+              {
+                "rim": [0, 0, 0, 0, 4, 0],
+                "probes": [5, 5],
+                "flux": [3, 3, 3, 3, 3, 3, 0, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [0, 0],
+                "squareSum": 82
+              },
+              {
+                "rim": [0, 0, 0, 0, 0, 4],
+                "probes": [5, 5],
+                "flux": [3, 3, 3, 3, 3, 3, 0, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [0, 0],
+                "squareSum": 82
+              }
+            ]
+          },
+          "after": {
+            "columns": [{"path": [7, 6], "targets": [1, 0, 2]}, {"path": [6, 9], "targets": [0, 2, 1]}],
+            "words": [
+              {
+                "rim": [0, 0, 0, 5, 0, 0],
+                "probes": [5, 4],
+                "flux": [3, 3, 3, 3, 3, 3, 0, -3, -2, -1, -3, -3, -2, -1, 0, 0],
+                "cuts": [0, -3],
+                "squareSum": 91
+              },
+              {
+                "rim": [0, 0, 0, 0, 5, 0],
+                "probes": [5, 4],
+                "flux": [3, 3, 3, 3, 0, 3, 0, -3, -2, -1, -3, -3, -2, -1, 0, 0],
+                "cuts": [0, -3],
+                "squareSum": 82
+              },
+              {
+                "rim": [0, 0, 0, 0, 0, 5],
+                "probes": [5, 4],
+                "flux": [3, 3, 3, 0, 0, 3, 0, -3, -2, -1, -3, -3, -2, -1, 0, 0],
+                "cuts": [0, -3],
+                "squareSum": 73
+              }
+            ]
+          },
+          "calls": {"repair": 256, "exchange": 263, "withhold": 4}
+        },
+        {
+          "winding": -1,
+          "before": {
+            "columns": [{"path": [4, 8], "targets": [1, 0, 2]}, {"path": [8, 11], "targets": [0, 2, 1]}],
+            "words": [
+              {
+                "rim": [5, 0, 0, 0, 0, 0],
+                "probes": [4, 5],
+                "flux": [-3, -3, -3, -3, -3, -3, -3, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [-3, 0],
+                "squareSum": 91
+              },
+              {
+                "rim": [0, 5, 0, 0, 0, 0],
+                "probes": [4, 5],
+                "flux": [0, -3, -3, -3, -3, -3, -3, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [-3, 0],
+                "squareSum": 82
+              },
+              {
+                "rim": [0, 0, 5, 0, 0, 0],
+                "probes": [4, 5],
+                "flux": [0, 0, -3, -3, -3, -3, -3, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [-3, 0],
+                "squareSum": 73
+              }
+            ]
+          },
+          "flight": {
+            "columns": [
+              {"path": [4, 8], "targets": [1, 0, 2, 3, 4, 5]},
+              {"path": [8, 11], "targets": [0, 2, 1, 3, 4, 5]},
+              {"path": [11, 9], "targets": [0, 1, 5, 3, 4, 2]},
+              {"path": [9, 6], "targets": [0, 1, 2, 3, 5, 4]},
+              {"path": [6, 7], "targets": [0, 1, 2, 4, 3, 5]},
+              {"path": [7, 4], "targets": [3, 1, 2, 0, 4, 5]},
+              {"path": [8, 4, 7, 6], "targets": [0, 4, 2, 3, 1, 5]}
+            ],
+            "words": [
+              {
+                "rim": [4, 0, 0, 0, 0, 0],
+                "probes": [5, 5],
+                "flux": [-3, -3, -3, -3, -3, -3, 0, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [0, 0],
+                "squareSum": 82
+              },
+              {
+                "rim": [0, 4, 0, 0, 0, 0],
+                "probes": [5, 5],
+                "flux": [-3, -3, -3, -3, -3, -3, 0, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [0, 0],
+                "squareSum": 82
+              },
+              {
+                "rim": [0, 0, 4, 0, 0, 0],
+                "probes": [5, 5],
+                "flux": [-3, -3, -3, -3, -3, -3, 0, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [0, 0],
+                "squareSum": 82
+              },
+              {
+                "rim": [0, 0, 0, 4, 0, 0],
+                "probes": [5, 5],
+                "flux": [-3, -3, -3, -3, -3, -3, 0, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [0, 0],
+                "squareSum": 82
+              },
+              {
+                "rim": [0, 0, 0, 0, 4, 0],
+                "probes": [5, 5],
+                "flux": [-3, -3, -3, -3, -3, -3, 0, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [0, 0],
+                "squareSum": 82
+              },
+              {
+                "rim": [0, 0, 0, 0, 0, 4],
+                "probes": [5, 5],
+                "flux": [-3, -3, -3, -3, -3, -3, 0, -3, -2, -1, 0, -3, -2, -1, 0, 0],
+                "cuts": [0, 0],
+                "squareSum": 82
+              }
+            ]
+          },
+          "after": {
+            "columns": [{"path": [7, 6], "targets": [1, 0, 2]}, {"path": [6, 9], "targets": [0, 2, 1]}],
+            "words": [
+              {
+                "rim": [0, 0, 0, 5, 0, 0],
+                "probes": [5, 4],
+                "flux": [-3, -3, -3, -3, -3, -3, 0, -3, -2, -1, -3, -3, -2, -1, 0, 0],
+                "cuts": [0, -3],
+                "squareSum": 91
+              },
+              {
+                "rim": [0, 0, 0, 0, 5, 0],
+                "probes": [5, 4],
+                "flux": [-3, -3, -3, -3, -6, -3, 0, -3, -2, -1, -3, -3, -2, -1, 0, 0],
+                "cuts": [0, -3],
+                "squareSum": 118
+              },
+              {
+                "rim": [0, 0, 0, 0, 0, 5],
+                "probes": [5, 4],
+                "flux": [-3, -3, -3, -6, -6, -3, 0, -3, -2, -1, -3, -3, -2, -1, 0, 0],
+                "cuts": [0, -3],
+                "squareSum": 145
+              }
+            ]
+          },
+          "calls": {"repair": 256, "exchange": 263, "withhold": 4}
+        }
+      ]
+    }
+  },
+  "release": "20261203-electric-seams-v1",
+  "preregistration": "ecca71478d2eb90e5356d29c2961f268b5a945a564aa478f9a505a19938e0e7a",
+  "collider_sha256": {
+    "tools/neutral-tags.mjs": "55bbb6f2ba61f5e9433ff9dfdff6e61f8c25c67052ac6718afd692e90da59df2",
+    "docs/LSS/neutral-tags.js": "8edd53300d24f5e5f282520379e121b82ef1a06c8bc72c1645ab8a1d8c3b3fa9"
+  }
+}

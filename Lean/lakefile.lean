@@ -129,7 +129,7 @@ lean_lib «OPHScreen» where
     `MatterGrammarIndexBridge, `ElectroweakBreakingComposition,
     `AssembledActionComposition, `LocalGaugeJetAction, `CartanScalarReduction, `GlobalFormCharacterDescent,
     `FermionSectorAssembly, `NeutralCurrentDictionary,
-    `ChargedCurrentDictionary, `GaugeSectorBracketCompletion,
+    `ChargedCurrentDictionary, `NeutralFlavourReadout, `GaugeSectorBracketCompletion,
     `ExteriorComponentBridge, `QuantumMatterIntegration,
     `B10EdgeCenterAction,
     `B10QuantumLimitations, `CarrierUniqueness]
