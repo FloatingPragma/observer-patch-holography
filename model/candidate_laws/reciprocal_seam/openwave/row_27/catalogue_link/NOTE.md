@@ -10,6 +10,8 @@ Two [electric contact records](geometry/echo/NOTE.md) predict the input to eithe
 
 Use the [clock survey](geometry/survey/NOTE.md) to predict the return and the [two-direction comparison](geometry/survey/aperture/NOTE.md) to distinguish a change in resolution from a changed first arrival. [Two disjoint clock contacts](geometry/survey/late/NOTE.md) also recover the stationary work.
 
+A [fourth input](geometry/survey/inputs/NOTE.md) distinguishes two sensors that agree on three independent signals. The [closed contour](geometry/contour/NOTE.md) gives a conditional prediction for calibrated light paths.
+
 [Reading and replay](read.py) · [Records](readings.json) · [Independent checks](test_link.py) · [Finite algebra](Taps.lean) · [Photon comparison](../../../particles/observer_census/free_modes/photon/DIRECTION.md) · [Flight clocks](../../../particles/observer_census/free_modes/photon/FLIGHT.md)
 
 ## What the stations do

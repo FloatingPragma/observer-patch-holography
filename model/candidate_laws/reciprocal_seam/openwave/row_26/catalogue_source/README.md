@@ -10,6 +10,8 @@ An [outside contact](stress/budget/ONE.md) predicts the work variation without s
 
 For a stationary work comparison use the [retained order](stress/total/retained/NOTE.md). At any positive wait the [six outside contacts](stress/joint/NOTE.md) can also read the work change through a separate sender. A [two-contact test](stress/total/retained/resolution/NOTE.md) checks what changes in their resolution.
 
+The [15-owner cut](stress/total/retained/ledger/NOTE.md) accounts for the measured currents. The [volume comparison](stress/total/retained/volume/NOTE.md) fixes a voltage spread, leaving its spatial interpretation open. [Six releases](stress/total/retained/exterior/NOTE.md) test the conditional exterior implication.
+
 [Catalogue and pair certificate](../../../particles/observer_census/free_field/README.md) · [Independent spatial and temporal calibrations](../../../particles/observer_census/free_field/rest_term/README.md) · [Inputs, readings and bookings](readings.json) · [Finite identities](PairWeight.lean) · [Gravity chain](../NEWTON_GEM_AUDIT.md)
 
 **Can the energy be communicated?** [A local helper](broadcast/NOTE.md) makes the transmitted work depend on that reading. The exterior observers stay outside every operation. A separate [Level 1 test](weights/NOTE.md) recovers radiation work from the receiving pair alone.
