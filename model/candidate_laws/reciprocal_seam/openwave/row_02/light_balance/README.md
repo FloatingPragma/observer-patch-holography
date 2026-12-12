@@ -2,6 +2,8 @@
 
 **Light measures a cost of delivery.** Two changes of frequency predict a third comparison, **1/28** of a field energy unit, on the same Level 202 contacts. The direct calculation at that third contact agrees. Sending the original double gives the same light readings. On some trials the outgoing light gains energy while the charge also ends at a higher electric energy. A balance using just an incident quantum and a recoiling particle misses the work supplied by the apparatus. **OW-02 stays Open.**
 
+[Which charge can the observers weigh?](support/PHASE.md) A comparison with the original partner neutral isolates a stationary electric difference on five apertures. The reference removes three positive suppliers as well as the negative single. [Can the local clocks separate the charge?](clock/README.md) A second light mode changes their readings and leaves the charge phase unchanged.
+
 [Question and controls](DESIGN.md) · [Data](light.json) · [Detector calculation](measure.py) · [Collider replay](check.mjs) · [Independent oscillator calculation](test_light_balance.py) · [Finite implications](LightBalance.lean)
 
 ## The observers and the calibration
