@@ -1,0 +1,168 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "index_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "scan": {
+    "paths": 20128,
+    "profiles": 4530,
+    "strata": 603840,
+    "grid": 10000000,
+    "least_maximal_contrast_grid": 2326,
+    "means": [
+      {
+        "duty_x2": 2,
+        "positive_costs_more": 581,
+        "both_profiles": 166,
+        "least_abs_mean_grid_squared": 4299632648
+      },
+      {
+        "duty_x2": 1,
+        "positive_costs_more": 325,
+        "both_profiles": 115,
+        "least_abs_mean_grid_squared": 4038080496
+      }
+    ]
+  },
+  "units": "Each example work and RMS floored to billionths",
+  "examples": [
+    {
+      "path": [
+        7,
+        6,
+        9,
+        11,
+        10,
+        36,
+        39,
+        38,
+        77,
+        57,
+        54
+      ],
+      "both_profiles": false,
+      "P_majority_at_gap0_minority0": [
+        [
+          -7351927,
+          4589977,
+          2761949
+        ],
+        [
+          1180137,
+          -975884,
+          -204254
+        ],
+        [
+          6171789,
+          -3614094,
+          -2557696
+        ]
+      ],
+      "readings": [
+        {
+          "duty_x2": 2,
+          "mean_N_P": [
+            695664368,
+            519708773
+          ],
+          "residual_rms_N_P": [
+            109428613,
+            60840716
+          ]
+        },
+        {
+          "duty_x2": 1,
+          "mean_N_P": [
+            697034656,
+            515110909
+          ],
+          "residual_rms_N_P": [
+            116955223,
+            59960086
+          ]
+        }
+      ]
+    },
+    {
+      "path": [
+        49,
+        69,
+        71,
+        68,
+        34,
+        35,
+        32,
+        70,
+        29,
+        31,
+        30
+      ],
+      "both_profiles": true,
+      "P_majority_at_gap0_minority0": [
+        [
+          -12826675,
+          729463,
+          12097210
+        ],
+        [
+          8281702,
+          -281546,
+          -8000157
+        ],
+        [
+          4544972,
+          -447919,
+          -4097054
+        ]
+      ],
+      "readings": [
+        {
+          "duty_x2": 2,
+          "mean_N_P": [
+            368831790,
+            476807454
+          ],
+          "residual_rms_N_P": [
+            97193750,
+            39966371
+          ]
+        },
+        {
+          "duty_x2": 1,
+          "mean_N_P": [
+            376782523,
+            455787661
+          ],
+          "residual_rms_N_P": [
+            99112722,
+            39670951
+          ]
+        }
+      ]
+    }
+  ],
+  "binary": {
+    "indices": [
+      756,
+      765,
+      758,
+      767
+    ],
+    "quiet_N_P_x1e10": [
+      [
+        9075216095,
+        9110884968,
+        8917819094,
+        7794479844
+      ],
+      [
+        9127765303,
+        9072393820,
+        8951544603,
+        8820525605
+      ]
+    ],
+    "forecast_x1e10": 7794479844,
+    "independent_x1e10": 8952869340,
+    "shots_per_setting": 16000000
+  }
+}
