@@ -2,6 +2,10 @@
 
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
+## Start with an observable excitation
+
+Choose a named comparison from the [Collider catalogue](https://ldc.floatingpragma.ai/catalogue.html). Use [the field witnesses](row_09/quiet_witness/README.md) and [their exported readings](https://ldc.floatingpragma.ai/LSS/data/observer-readings/quiet-witness.json) to check the location of a sharp product without using its archived outcome in the inference. Separate disjoint observers, later simulated measurements, any local answer and the withheld check. Use the indistinguishable alternatives as controls for a proposed identification. Add further discriminating records to the catalogue and its data alongside the research result.
+
 ## Identifying matter and measuring its mass
 
 Identify candidate matter from repeatable correlations that named observers can follow after preparation. Test both persistent stocks and travelling collective disturbances. State what triggers each subsequent operation and how the detector distinguishes the same excitation from a relay, a stored field or a booked displacement. Establish rest relative to specified stations at the resolution of their range and clock readings. An operational definition of free matter is a research result to establish on the existing law.
