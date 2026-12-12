@@ -1,5 +1,7 @@
 # Row 29 · A released electric pulse in Reciprocal Seam
 
+Coherent timing on face 67 reproduces the second packet without moving the charge to the receivers. They detect the program before the final opportunity and distinguish the two packets by their relative phase. [What can one home loop send?](../../particles/observer_census/free_modes/photon/TIMING.md)
+
 Coherent control across 103 charged routes gives a second orthogonal packet with identical frequency weights. Its spatial preparation and return gains differ. [What can the charge send?](../../particles/observer_census/free_modes/photon/SOURCE.md)
 
 Combining the calibrated count with 102 tests for other wave patterns gives at least 91.05% probability of one quantum in the predicted packet on selected simulated trials. [Which waves could the receiver miss?](../../particles/observer_census/free_modes/photon/ACCEPTANCE.md)
