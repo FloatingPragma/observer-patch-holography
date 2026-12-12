@@ -1,5 +1,7 @@
 # What the observer's scale reads with the electric field attached
 
+[A neutral work supply](WEAK_SUPPLY.md) can pay two charged angular lines exactly. The lower price reads 3.4171 to 3.4206 at both observers. Halving the supply rate removes both exact matches.
+
 [Stationary prices with the transfer contacts active](WEAK_ACTIVE.md) show a sign change in the lowest one-charge excess. Four single-charge readings predict all three pair lines on a measured reference.
 
 [Charge motion on the four-chamber reference](WEAK_WEDGE.md) gives eighteen two-charge arrival probabilities predicted from one-charge measurements. The same transfer with the other background sign fails that test.
