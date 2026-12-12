@@ -1,6 +1,12 @@
 # Row 27 · Local metric effects
 
-**Partial on Reciprocal Seam · Expected 🚧.** On the same smooth pulse a charged encounter delays a flash and turns it inward. Moving the encounter four counts along the flash reverses both changes at the same source age. Separate material timing and scattering from a gravitational delay or clock shift and light bending on one measured geometry.
+**Partial on Reciprocal Seam · Expected 🚧.** One positive exterior coefficient predicts both delay and inward bending even while it changes. Direct ray tracing checks this on a supplied metric. The exterior and clock calibration on the law remain open. Separate material timing and scattering from a gravitational delay or clock shift and light bending on one measured geometry.
+
+The [two endpoint bearings](../row_26/vacuum_release/retarded/cold/region/disk/causal/shell/LIGHT.md) and the proper round trip have positive response kernels on a spherical exterior with vanishing rest and normal Einstein components. The [same coefficient](../row_26/vacuum_release/retarded/cold/region/disk/causal/shell/NOTE.md) sets the inverse-square release. The charged detector below tests a different, material response on the law.
+
+### Pulse history
+
+On the same smooth pulse a charged encounter delays a flash and turns it inward. Moving the encounter four counts along the flash reverses both changes at the same source age.
 
 In the [same pulse comparison](../row_27/phase_source/stationary/radiation/history/NOTE.md) a delay of 0.000143 paired counts becomes an advance of 0.000096. Without the encounter the free pilot is unchanged. The [charged hands and local currents](../row_27/phase_source/stationary/radiation/history/current/NOTE.md) reconstruct the pulse spread on matched copies. [Opposite probes](../row_26/vacuum_release/retarded/cold/region/disk/causal/pooled/NOTE.md) cancel the change of pooled modular cost, which excludes a purely local clock interpretation of that change.
 

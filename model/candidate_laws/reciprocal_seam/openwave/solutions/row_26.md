@@ -1,6 +1,12 @@
 # Row 26 · Newton limit
 
-**Partial on Reciprocal Seam · Expected 🚧.** Clocks and local currents recover the spreading of two free pulses without the launch sign. For the smooth pulse at two counts the two entropy estimates exceed that prediction by 3.1% and 4.0%. The conversion to proper volume remains open. Establish a common inverse-square acceleration of freely moving masses independent of the marker controls. Derive G without fitting.
+**Partial on Reciprocal Seam · Expected 🚧.** Two disks recover phase work within 3.425% for all nonzero real combinations of 122 launch directions at three ages. At first order the interior may move. A released shell still needs calibrated spatial surveys and the normal stress at its rim. Establish a common inverse-square acceleration of freely moving masses independent of the marker controls. Derive G without fitting.
+
+The [dynamic shell identity](../row_26/vacuum_release/retarded/cold/region/disk/causal/shell/NOTE.md) cancels the interior pressure against the time dependence of the volume and area. A [control with identical spatial surveys](../row_26/vacuum_release/retarded/cold/region/disk/causal/shell/METRIC.md) gives either sign of acceleration when the boundary stress changes. The 3.425% comparison concerns total phase work. The next test concerns its spatial spread.
+
+### Pulse history
+
+Clocks and local currents recover the spreading of two free pulses without the launch sign. For the smooth pulse at two counts the two entropy estimates exceed that prediction by 3.1% and 4.0%. The conversion to proper volume remains open.
 
 The [clock comparison](../row_27/phase_source/stationary/radiation/history/current/NOTE.md) recovers the [transport moment](../row_26/vacuum_release/retarded/cold/region/disk/causal/moment/NOTE.md) from local differences and one flux square where needed. It gives 0.609974 against 0.629011 and 0.634148 from entropy. This measures a change with age at fixed energy. A [continuous alternative](../row_26/vacuum_release/retarded/dispersion/recoil/pair/field/secular/NOTE.md) for two neutral groups gives an attractive fourth-order energy proportional to inverse distance to the fifth power. [Opposite probes](../row_26/vacuum_release/retarded/cold/region/disk/causal/pooled/NOTE.md) cancel the change of pooled modular cost, which excludes a purely local clock interpretation of that change.
 
