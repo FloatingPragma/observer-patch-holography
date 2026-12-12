@@ -1,5 +1,7 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+**[28 · Can two outer contacts tell who sent a signal?](openwave/row_28/record_ball/capacitor/echo/direction/README.md)** On charged copies of 77348–77458, one contact reads one combination. A second separates two electrical responses. A different pair of simultaneous changes cancels outside for every free comparison on the fixed chart. [The timed reply](openwave/row_28/record_ball/capacitor/echo/README.md) and [the local reference](openwave/row_28/record_ball/capacitor/echo/reference/README.md) give a gain of 1/9. A [light direction](openwave/row_28/record_ball/capacitor/local/FLIGHT.md) requires independent calibration.
+
 ## What can observers infer when no work changes hands?
 
 [Four comparisons and the finite clocks](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
