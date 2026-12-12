@@ -1,0 +1,174 @@
+{
+  "measurements": {
+    "first": {
+      "multiplicities": [
+        2,
+        2,
+        3,
+        3,
+        4
+      ],
+      "signed": 5,
+      "folded": 4,
+      "odd": true,
+      "opposite_pairs": 1,
+      "certifies_whole": true
+    },
+    "last": {
+      "multiplicities": [
+        2,
+        2,
+        3,
+        3,
+        4
+      ],
+      "signed": 5,
+      "folded": 4,
+      "odd": true,
+      "opposite_pairs": 1,
+      "certifies_whole": true
+    },
+    "calibrated": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      -3,
+      -3
+    ],
+    "held_matches": {
+      "panel": {
+        "bookings": 9,
+        "births": 14
+      },
+      "held": {
+        "bookings": 14,
+        "births": 14
+      }
+    }
+  },
+  "controls": {
+    "halves": {
+      "multiplicities": [
+        2,
+        2,
+        4,
+        6
+      ],
+      "signed": 4,
+      "folded": 3,
+      "odd": false,
+      "opposite_pairs": 1,
+      "certifies_whole": false
+    },
+    "quarters": {
+      "multiplicities": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        3,
+        3
+      ],
+      "signed": 9,
+      "folded": 6,
+      "odd": true,
+      "opposite_pairs": 3,
+      "certifies_whole": false
+    },
+    "thirds": {
+      "multiplicities": [
+        1,
+        2,
+        2,
+        2,
+        3,
+        4
+      ],
+      "signed": 6,
+      "folded": 4,
+      "odd": true,
+      "opposite_pairs": 2,
+      "certifies_whole": false
+    },
+    "reversed_gain": {
+      "multiplicities": [
+        2,
+        2,
+        3,
+        3,
+        4
+      ],
+      "signed": 5,
+      "folded": 4,
+      "odd": true,
+      "opposite_pairs": 1,
+      "certifies_whole": true
+    },
+    "zero_parent": {
+      "multiplicities": [
+        1,
+        2,
+        2,
+        4,
+        5
+      ],
+      "signed": 5,
+      "folded": 3,
+      "odd": true,
+      "opposite_pairs": 2,
+      "certifies_whole": false
+    },
+    "distinct_colours": {
+      "multiplicities": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        4
+      ],
+      "signed": 9,
+      "folded": 8,
+      "odd": true,
+      "opposite_pairs": 1,
+      "certifies_whole": true
+    },
+    "unresolved_small_share": {
+      "multiplicities": [
+        2,
+        2,
+        3,
+        3,
+        4
+      ],
+      "signed": 5,
+      "folded": 4,
+      "odd": true,
+      "opposite_pairs": 1,
+      "certifies_whole": true
+    },
+    "nonadditive": {
+      "multiplicities": [
+        1,
+        1,
+        1,
+        3,
+        3,
+        5
+      ],
+      "signed": 6,
+      "folded": 5,
+      "odd": true,
+      "opposite_pairs": 1,
+      "certifies_whole": true
+    }
+  }
+}

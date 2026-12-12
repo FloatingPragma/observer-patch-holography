@@ -1,0 +1,175 @@
+{
+  "manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "parent": {
+    "edge": [
+      1569405423,
+      1569405421
+    ],
+    "away": {
+      "left": 0,
+      "right": 6,
+      "amplitudeHalves": 2,
+      "coin": null,
+      "collar": null,
+      "changeThirds": 3
+    },
+    "back": {
+      "left": 6,
+      "right": 0,
+      "amplitudeHalves": 2,
+      "coin": null,
+      "collar": null,
+      "changeThirds": -3
+    }
+  },
+  "material": {
+    "words": 20736,
+    "fixed": {
+      "by_partner_4_then_5": [
+        [
+          0.42785083296,
+          0.82214916704
+        ],
+        [
+          0.625,
+          0.625
+        ],
+        [
+          0.625,
+          0.625
+        ],
+        [
+          0.82214916704,
+          0.42785083296
+        ],
+        [
+          0.625,
+          0.625
+        ],
+        [
+          0.94399405313,
+          0.30600594687
+        ],
+        [
+          0.30600594687,
+          0.94399405313
+        ],
+        [
+          0.625,
+          0.625
+        ],
+        [
+          0.82214916704,
+          0.42785083296
+        ],
+        [
+          0.30600594687,
+          0.94399405313
+        ],
+        [
+          0.94399405313,
+          0.30600594687
+        ],
+        [
+          0.42785083296,
+          0.82214916704
+        ]
+      ],
+      "pooled": 0.625,
+      "parent": 0.25
+    },
+    "minima": 12,
+    "next_brightness": 0.65029173336,
+    "next_count": 240,
+    "gap": 0.02529173336,
+    "antipodes": [
+      3,
+      2,
+      1,
+      0,
+      7,
+      6,
+      5,
+      4,
+      11,
+      10,
+      9,
+      8
+    ],
+    "opposite_count": {
+      "0": 0.625,
+      "1": 0.71650635095,
+      "2": 0.75,
+      "3": 0.71650635095,
+      "4": 0.625
+    },
+    "six_pulse_antipodal_return": 0.5,
+    "copied_return": 0.5
+  },
+  "link": {
+    "angle_per_raw_unit": 0.6981317008,
+    "parent_return": 0.25,
+    "comparisons": {
+      "registered": {
+        "outward": [
+          0.0,
+          3.0
+        ],
+        "pooled": 0.625,
+        "by_partner_4_then_5": [
+          0.25,
+          1.0
+        ],
+        "matching_words_both_reports": 0
+      },
+      "reversed": {
+        "outward": [
+          3.0,
+          0.0
+        ],
+        "pooled": 0.625,
+        "by_partner_4_then_5": [
+          1.0,
+          0.25
+        ],
+        "matching_words_both_reports": 0
+      },
+      "quarters": {
+        "outward": [
+          0.75,
+          2.25
+        ],
+        "pooled": 0.71650635095,
+        "by_partner_4_then_5": [
+          0.5,
+          0.93301270189
+        ],
+        "matching_words_both_reports": 0
+      },
+      "halves": {
+        "outward": [
+          1.5,
+          1.5
+        ],
+        "pooled": 0.75,
+        "by_partner_4_then_5": [
+          0.75,
+          0.75
+        ],
+        "matching_words_both_reports": 276
+      },
+      "integer_alias": {
+        "outward": [
+          -9.0,
+          12.0
+        ],
+        "pooled": 0.625,
+        "by_partner_4_then_5": [
+          0.25,
+          1.0
+        ],
+        "matching_words_both_reports": 0
+      }
+    }
+  }
+}
