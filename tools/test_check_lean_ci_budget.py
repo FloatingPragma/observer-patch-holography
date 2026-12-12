@@ -104,29 +104,29 @@ def test_nonresumable_cache_key_is_rejected() -> None:
 def test_stale_core_cache_step_reference_is_rejected() -> None:
     workflow, lakefile = _inputs()
     mutated = workflow.replace(
-        "steps.budget_build.outputs.status == '0' || steps.budget_build.outputs.status == '124'",
+        "steps.budget_build.outputs.status == '124' || (steps.budget_build.outputs.status == '0' && github.event_name != 'pull_request')",
         "steps.lean_build.outcome == 'success' || steps.lean_build.outputs.timed_out == 'true'",
         1,
     )
-    assert "the core Lean cache must save successful and timed-out builds using the declared budget_build status" in validate(mutated, lakefile)
+    assert "the core Lean cache must save timed-out builds, and completed builds outside pull requests, using the declared budget_build status" in validate(mutated, lakefile)
 
 
 def test_missing_core_build_step_id_is_rejected() -> None:
     workflow, lakefile = _inputs()
     mutated = workflow.replace("        id: budget_build\n", "", 1)
-    assert "the core Lean cache must save successful and timed-out builds using the declared budget_build status" in validate(mutated, lakefile)
+    assert "the core Lean cache must save timed-out builds, and completed builds outside pull requests, using the declared budget_build status" in validate(mutated, lakefile)
 
 
 def test_core_cache_must_preserve_timed_out_progress() -> None:
     workflow, lakefile = _inputs()
-    mutated = workflow.replace(" || steps.budget_build.outputs.status == '124'", "", 1)
-    assert "the core Lean cache must save successful and timed-out builds using the declared budget_build status" in validate(mutated, lakefile)
+    mutated = workflow.replace("steps.budget_build.outputs.status == '124' || ", "", 1)
+    assert "the core Lean cache must save timed-out builds, and completed builds outside pull requests, using the declared budget_build status" in validate(mutated, lakefile)
 
 
 def test_missing_core_cache_save_is_rejected() -> None:
     workflow, lakefile = _inputs()
     mutated = workflow.replace("      - name: Save Lake build cache\n", "      - name: Missing cache save\n", 1)
-    assert "the core Lean cache must save successful and timed-out builds using the declared budget_build status" in validate(mutated, lakefile)
+    assert "the core Lean cache must save timed-out builds, and completed builds outside pull requests, using the declared budget_build status" in validate(mutated, lakefile)
 
 
 def test_golden_budget_change_is_rejected() -> None:
@@ -185,3 +185,9 @@ def test_cache_without_lakefile_independent_fallback_is_rejected() -> None:
     assert "Lean CI 'build' cache must restore across lakefile edits" in errors
     assert "Lean CI 'golden_sector_psl2f5' cache must restore across lakefile edits" in errors
     assert "Lean CI 'ophgap' cache must restore across lakefile edits" in errors
+
+
+def test_pull_request_completed_builds_are_not_cached() -> None:
+    workflow, lakefile = _inputs()
+    mutated = workflow.replace(" && github.event_name != 'pull_request'", "", 1)
+    assert "the core Lean cache must save timed-out builds, and completed builds outside pull requests, using the declared budget_build status" in validate(mutated, lakefile)

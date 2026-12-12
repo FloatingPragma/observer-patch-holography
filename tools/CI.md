@@ -11,7 +11,8 @@ replays run nightly.
   * `model` runs the model test suite in five parallel parts.
   * `papers` rebuilds every review PDF and the book and requires the committed PDFs to match.
 * `.github/workflows/lean.yml` runs the change-aware Lean build when `Lean/**` or a Lean-facing tool changes.
-  `tools/check_lean_ci_budget.py` keeps every job under 30 minutes.
+  `tools/check_lean_ci_budget.py` keeps every job under 30 minutes. A pull request saves its Lake build
+  cache only when a build ran out of budget, so one busy pull request cannot evict main's cache.
 * `.github/workflows/nightly.yml` runs the full Lean build, the mandatory suite (`tools/run_mandatory_suite.py`) and
   every lane of `tools/ci_lanes.py`: the certificate replays, the matched Einstein suites, the candidate laws with
   their evaluation and the model experiments. A failed scheduled run opens or updates one issue labelled

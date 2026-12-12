@@ -274,8 +274,11 @@ jobs:
           fi
 
       - name: Save Lake build cache
+        # A pull request saves only a build that ran out of budget, so a re-run
+        # resumes; completed builds are saved from main. One busy pull request
+        # otherwise fills the 10 GB Actions cache and evicts main's build.
         uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
-        if: steps.budget_build.outputs.status == '0' || steps.budget_build.outputs.status == '124'
+        if: steps.budget_build.outputs.status == '124' || (steps.budget_build.outputs.status == '0' && github.event_name != 'pull_request')
         with:
           path: |
             Lean/.lake/build
