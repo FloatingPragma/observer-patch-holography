@@ -1,5 +1,9 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+## Can excitation records tell us why the charge stays whole?
+
+[Four source averages](openwave/row_01/substrate_catalogue/README.md) at 1–3 and 10–11 predict a third comparison at 25–66 on a calibrated Level 1 copy. [Counting the preparations](openwave/row_01/closed_hosts/README.md) gives a way to test the unit without choosing the neutral product. Three exact balances force a whole transfer under the stated count conditions. The measurements identify the deployed response. The simulations supply the balancing stocks. [What the repair and geometry select](openwave/row_01/REVIEW_20261213.md)
+
 ## What can observers tell from a pulse and the local charges?
 
 [Opening, return and separation controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
