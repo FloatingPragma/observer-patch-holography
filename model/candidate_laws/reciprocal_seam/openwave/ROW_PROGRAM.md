@@ -1,5 +1,11 @@
 # Reciprocal Seam OpenWave row programme
 
+## After the four release tests
+
+1. **Follow the same signal between receivers.** [04](row_04/joint_birth/README.md) gives an all-wait test of a charge and its field. [14](row_14/released_ranks/README.md) gives a second test on nine occupied sites. First compare a held source with the same incoming and outgoing radiation. Require an address-changing reading on the released preparation before using the signal for recoil or mass. Both present tests admit stationary charges.
+2. **Separate extent from interaction strength.** [23](row_23/released_radius/README.md) predicts the loss of interference using a supplied width. Compare the crossed electric price at two measured widths while holding the circuit and source preparation fixed. A changed phase visibility alone has a constant-strength explanation.
+3. **Account for the controller.** [13](row_13/work_record/energy_reference/delivery/README.md) proves one finite supply sufficient for a rare controlled split. A cheaper supply would improve the apparatus bound. The row still needs the persistence of three identified constituents without those scheduled exchanges.
+
 ## Shared premises first
 
 Before considering a submission, require five independently supported ✅ forecasts and ten additional ⚠️ forecasts on one frozen candidate. The [review](ROW_REVIEW.md) gives zero and two respectively. OW-04 and OW-13 carry the partial forecasts. One local Demonstrated and twelve Partial grades measure progress on the law. The [submission standard](../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#readings-routes-and-theorem-led-rows) also asks which readings the process itself produces. These priorities are research judgments. They grant no credit or release.

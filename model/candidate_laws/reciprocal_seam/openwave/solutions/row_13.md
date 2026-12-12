@@ -1,5 +1,7 @@
 # Row 13 · Baryons: bound state (p, n)
 
+**[Can a finite supply power the separation?](../row_13/work_record/energy_reference/delivery/README.md)** Let a controller exchange energy with the field and conserve the total on every transfer. With a precisely tuned supply, the selected separation scores above 7.00793078. Copying which route was taken drops the score to zero. The construction needs about 1.68 × 10⁸⁰ supply labels. The separation occurs on 4.5126% of signalled launches, about 0.04178% of all preparations. The controller approximates the two scheduled operations. Free stability is still open.
+
 **[Can the meter power the split by itself?](../row_13/work_record/energy_reference/README.md)** A two-level meter can balance average work with an outside drive. Make it the only power supply and conserve the full energy distribution. At the same split rate, 4.5126% of signalled trials, the score can reach at most 5.021078. For the 63 selected routes even a supply with up to 1.762 available above its floor limits the score to 6.975078. Both ceilings lie below seven. A stronger supply might still reproduce the score. The calculation assumes a fixed inventory, the same detector and no other energy source.
 
 **[What does the controller remember?](../row_13/work_record/README.md)** At equal net field work the joint score stays at most seven on every disconnected placement of either prepared launch. A supplied register balancing only the mean allows a selected positive split above 7.000006. It occurs on 4.5126% of trials after a start signal.

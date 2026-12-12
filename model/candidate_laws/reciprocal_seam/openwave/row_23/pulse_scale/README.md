@@ -1,5 +1,7 @@
 # Can travelling signals calibrate their own phase scale?
 
+**[Can a probe read the width of a charge?](../released_radius/README.md)** Prepare a charge with two possible positions. At four records on Level 4, doubling its measured radius from half a bond to one bond reduces the joint interference power of two probes from 61.76% to 5.53%. Reversing one probe sign restores 100%. A lottery over positions gives the same probe readings. Including the source phase gives 1.236740 against a limit of one for separate preparations. This measures the prepared charge distribution. The interaction per shared bond stays fixed.
+
 **Yes, with a reversible one-record visit and a visible interference signal.** Observers 52 and 56 exchange two charges and put them back one record later. A distant pair at 1–3 compares the turn of its interference pattern with and without that visit. The size of the turn follows from the price of exchanging the same charges in the reverse experiment.
 
 The comparison identifies **σ = h/κ = 0.018518518519 ± 0.0000000036** for the registered calculation. It uses neither a known ground nor the phase of the bridge at 12–16. Applied to the [four-wait electric products](../../row_04/charge_release/electric_count/README.md), it retains the **0.972346 lower bound** on the specified one-quantum signal entangled with the source reference, conditional on the earlier successful release. Only 0.07337% of prepared triples passed that release. This new calibration has no such selection.

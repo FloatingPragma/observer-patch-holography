@@ -1,5 +1,17 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+## Free comparisons and the cost of a controlled split
+
+[Four simulated comparisons with controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/released-tests.json)
+
+* [04 · What stays linked to the opening pair?](openwave/row_04/joint_birth/README.md) Owners 1 and 3 let a pair form once on each copy. They compare their final charge or interference reading with electric reports from outside. Shuffling the trials leaves each side’s readings unchanged and removes the joint signal. The distant station and its neighbours pass 11 of 21 tests. A wider array of 26 pairs passes all 21. Under the exact clock and field rules the wider signal stays positive at every finite wait after opening, though it can become arbitrarily weak. The charge stays at home.
+
+* [13 · Can a finite supply power the separation?](openwave/row_13/work_record/energy_reference/delivery/README.md) Let a controller exchange energy with the field and conserve the total on every transfer. With a precisely tuned supply, the selected separation scores above 7.00793078. Copying which route was taken drops the score to zero. The construction needs about 1.68 × 10⁸⁰ supply labels. The separation occurs on 4.5126% of signalled launches, about 0.04178% of all preparations. The controller approximates the two scheduled operations. Free stability is still open.
+
+* [14 · What survives when the drive stops?](openwave/row_14/released_ranks/README.md) Switch off the drive and the position checks on the Level 202 ring. A last comparison still reads the kick across the nine positions. The neutral centre stays positive and the outside shells stay negative. No position changes during the wait. Changing the return current reverses which group costs more on the ring alone. Including the connection to the companion keeps the positive group more expensive in both cases. These prices do not determine the two rest masses.
+
+* [23 · Can a probe read the width of a charge?](openwave/row_23/released_radius/README.md) Prepare a charge with two possible positions. At four records on Level 4, doubling its measured radius from half a bond to one bond reduces the joint interference power of two probes from 61.76% to 5.53%. Reversing one probe sign restores 100%. A lottery over positions gives the same probe readings. Including the source phase gives 1.236740 against a limit of one for separate preparations. This measures the prepared charge distribution. The interaction per shared bond stays fixed.
+
 ## Single-copy readings, closed supplies and recoil
 
 [Four simulated comparisons with controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/receiver-controls.json)
