@@ -10,7 +10,7 @@ Use the [rank-49 preparation](../../row_02/charged_recoil_grating/README.md) of 
 
 The balanced input leaves one further colour at 1557806886 and the lower. The [additional surveyed route](measure.py) runs through 1557806887, 1557806884 and the earlier writer path. An endpoint swap by that route restores its intermediate stocks. Admit either of the two remaining charges, both or neither. With both, first move the lower one step round the rim. Enrolled transfers and Gauss are checked before any release. Two different loadings require different copies. During the comparison the ten exchanges run together, all other motion and faces are parked. The same two external colours and the neutral return are restored after every complete circuit. A closed pulse can never add a target stock.
 
-| Mobile contents | Lowest electrically visible gap | Half of static reduction | Measured C at 0.5 | Measured C at 0.8 |
+| Mobile contents | Lowest electrically visible gap | Half of static reduction | Circuit C at 0.5 | Circuit C at 0.8 |
 | --- | ---: | ---: | ---: | ---: |
 | None | No line | Undefined | 1 | 1 |
 | Lower, bias 0 modulo 3 | .689622–.689625 | .689622–.692301 | .890410 | .928680 |

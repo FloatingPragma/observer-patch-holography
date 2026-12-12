@@ -46,7 +46,7 @@ The perturbation can be extended, signed, anisotropic or time dependent. What ma
 
 The predictions below withhold the lower right entry of each square. They are retrospective consistency checks, with the measurements reused across tests. The last column gives additional independent error per entry that still leaves the entire square incompatible. It is a sufficient margin in nats. The prediction intervals themselves include the acquisition errors alone.
 
-| Comparison | Groups × pulses | Predicted corner | Measured corner | Additional margin |
+| Geometry under test | Groups × pulses | Predicted corner | Corner from the simulated field | Additional margin |
 |---|---:|---:|---:|---:|
 | Common rest, neighbour groups | 5 × 5 | 16.42468–16.42473 | 13.60484–13.60485 | 0.13509 |
 | Flat tangent balls, all six groups | 6 × 6 | 16.01617–16.01623 | 13.60484–13.60485 | 0.05510 |
