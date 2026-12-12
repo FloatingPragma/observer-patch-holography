@@ -1,0 +1,37 @@
+{
+  "manifest": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "clock_input_sha256": "657dda9a378dc350ea17123a28323dc144eb6e47ff68b8bba32cce6d9fad0cd6",
+  "beacon": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623746",
+  "age": {
+    "tags": [
+      1,
+      7
+    ],
+    "first_send_age_above": 9063,
+    "late_to_early_upper": "0.999999664179",
+    "release_before_hand_phase_zero_by_more_than": 9056,
+    "comparisons": 21
+  },
+  "before_home_by_more_than": 9055,
+  "exclude_K_from": 0.000220195,
+  "exponential_integral_ratio_upper": "0.999999966387",
+  "support_per_radian_below": "0.00000001769477",
+  "controls": [
+    {
+      "flat": true,
+      "K_upper": "0.000000003610606326",
+      "s_upper": "1",
+      "vacuum_rate_upper": "0",
+      "matches": 7,
+      "endpoint_slack_at_least": 0.0001
+    },
+    {
+      "flat": false,
+      "K_upper": "0.000050000000000001",
+      "s_upper": "0.000066469620364",
+      "vacuum_rate_upper": "0.0000499999998897",
+      "matches": 7,
+      "endpoint_slack_at_least": 0.0001
+    }
+  ]
+}

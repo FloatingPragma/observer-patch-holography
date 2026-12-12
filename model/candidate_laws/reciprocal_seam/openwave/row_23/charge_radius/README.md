@@ -8,6 +8,8 @@ on the original return without balancing the two prices or measuring
 a charged beat. Replacing the radius by the pooled charge spread
 gives the wrong side of half on two new probes.
 
+[Testing mixtures](MOMENTS.md) shows why the single transition matters. Two preparations with the same mean squared radius and speed put the same held probe on opposite sides of half. A separate bound for a mixed guide uses one resolved line.
+
 [Plan](DESIGN.md) · [Spatial counts](positions.json) · [Probe work](work.json) · [Comparison](comparison.json) · [Derivation and error budget](PROOF.md) · [Lean](Radius.lean)
 
 ## Which measurements enter the prediction?

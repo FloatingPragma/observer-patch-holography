@@ -2,6 +2,8 @@
 
 An observer starts with nine occupied ranks and one vacancy. After the same calibrated exposure a second observer asks two questions on separate copies. Did the original three-triple line reappear one site over? What signed charge surrounds its middle occupied rank? The neutral preparation N transfers more slowly than the positive preparation P. On a translation-invariant extension with the same contacts and an explicit limit on internal vacancies, N also has **larger small-impulse inertia**, independent of the energy zero in either charge sector. The charged line can lower its energy by splitting when that limit is removed. This comparison leaves the **free** neutron and proton mass order open.
 
+The [OW-13 separation bound](NONTRANSFER.md) requires an exchange score that no choice of phases can give these moving groups. All eight caps are below 7.000289 against the required 7.999999.
+
 [Design before calculation](DESIGN.md) · [Later controls](CHECKS.md) · [Derivation](PROOF.md) · [Readings](readings.json) · [Scalar proofs](Motion.lean)
 
 ## On ten enrolled sites
