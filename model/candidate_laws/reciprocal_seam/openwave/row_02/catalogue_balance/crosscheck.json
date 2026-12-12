@@ -1,0 +1,523 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "index_sha256": "3ab5fb46dfc9789fe5cb77fadcd2ad258faf16f4cf510b4e75f7800f4ae9600e",
+  "witness_sha256": "e89176ff6e682c711c870709cddd1377e6748c17950d23f434ec455cd0ef317d",
+  "footprints_sha256": "c354724a5ed20067e154d991b5177c7294b469d1671de2aa3f98c511d99198ac",
+  "units": "e/3",
+  "counts": {
+    "joined": 60,
+    "resolved": 57,
+    "occupied": 46,
+    "charged": 4,
+    "unresolved": 3,
+    "zero": 7,
+    "contacts": 481,
+    "footprints": 59,
+    "booked_ends": 222,
+    "linear": 6,
+    "linear_charged": 3
+  },
+  "cases": [
+    {
+      "key": "4435141-4435150/3",
+      "id": 79044327023612,
+      "birth": [
+        1442341204,
+        0,
+        0,
+        1442341236,
+        2,
+        3
+      ],
+      "gate": [
+        1442341204,
+        1,
+        2,
+        1442341207,
+        2,
+        1
+      ],
+      "rows": [
+        14616186,
+        14616218,
+        14616189
+      ],
+      "neutral": 1442341236,
+      "predict": 3,
+      "read": [
+        3,
+        -3
+      ],
+      "reset": [
+        0,
+        0
+      ],
+      "simulation": {
+        "accepted": "sent",
+        "gate": 0,
+        "other_strict": 6,
+        "meters": 67,
+        "unrestricted": true,
+        "choices": 256
+      }
+    },
+    {
+      "key": "6570457-6570458/3",
+      "id": 79044363935096,
+      "birth": [
+        1454645032,
+        0,
+        10,
+        1454645220,
+        2,
+        8
+      ],
+      "gate": [
+        1454645032,
+        1,
+        3,
+        1454645035,
+        2,
+        0
+      ],
+      "rows": [
+        21507580,
+        21507768,
+        21507583
+      ],
+      "neutral": 1454645220,
+      "predict": 3,
+      "read": [
+        3,
+        -3
+      ],
+      "reset": [
+        0,
+        0
+      ],
+      "simulation": {
+        "accepted": "sent",
+        "gate": 0,
+        "other_strict": 3,
+        "meters": 88,
+        "unrestricted": true,
+        "choices": 32
+      },
+      "example": [
+        [
+          1,
+          [
+            1454645033,
+            2,
+            10,
+            1454645222,
+            0,
+            8
+          ],
+          "-41/60"
+        ],
+        [
+          8,
+          [
+            1454645044,
+            1,
+            8,
+            1454645047,
+            2,
+            10
+          ],
+          "19/60"
+        ]
+      ]
+    },
+    {
+      "key": "9830853-9830900/1",
+      "id": 79044418594789,
+      "birth": [
+        1472864929,
+        2,
+        8,
+        1472865106,
+        0,
+        10
+      ],
+      "gate": [
+        1472864929,
+        1,
+        2,
+        1472864931,
+        0,
+        1
+      ],
+      "rows": [
+        31945961,
+        31946138,
+        31945963
+      ],
+      "neutral": 1472864929,
+      "predict": 0,
+      "read": [
+        0,
+        0
+      ],
+      "reset": [
+        0,
+        0
+      ],
+      "simulation": {
+        "accepted": "neutral",
+        "gate": 2,
+        "other_strict": 3,
+        "meters": 44,
+        "unrestricted": false,
+        "choices": 32
+      }
+    },
+    {
+      "key": "10220521-10220537/10",
+      "id": 79044422505503,
+      "birth": [
+        1474168501,
+        0,
+        2,
+        1474168509,
+        2,
+        1
+      ],
+      "gate": [
+        1474168501,
+        1,
+        8,
+        1474168503,
+        0,
+        10
+      ],
+      "rows": [
+        33198457,
+        33198465,
+        33198459
+      ],
+      "neutral": 1474168509,
+      "predict": 3,
+      "read": [
+        3,
+        -3
+      ],
+      "reset": [
+        0,
+        0
+      ],
+      "simulation": {
+        "accepted": "sent",
+        "gate": 6,
+        "other_strict": 2,
+        "meters": 66,
+        "unrestricted": false,
+        "choices": 16
+      }
+    },
+    {
+      "key": "11389235-11389236/7",
+      "id": 79044558337679,
+      "birth": [
+        1519445894,
+        2,
+        0,
+        1519445900,
+        0,
+        3
+      ],
+      "gate": [
+        1519445894,
+        1,
+        8,
+        1519445895,
+        1,
+        10
+      ],
+      "rows": [
+        37201773,
+        37201779,
+        37201774
+      ],
+      "neutral": 1519445894,
+      "predict": 0,
+      "read": [
+        0,
+        0
+      ],
+      "reset": [
+        0,
+        0
+      ],
+      "simulation": {
+        "accepted": "neutral",
+        "gate": 8,
+        "other_strict": 6,
+        "meters": 53,
+        "unrestricted": true,
+        "choices": 256
+      }
+    },
+    {
+      "key": "11670737-11670738/1",
+      "id": 79044564796477,
+      "birth": [
+        1521598825,
+        2,
+        8,
+        1521598918,
+        0,
+        10
+      ],
+      "gate": [
+        1521598825,
+        1,
+        2,
+        1521598827,
+        0,
+        1
+      ],
+      "rows": [
+        38120367,
+        38120460,
+        38120369
+      ],
+      "neutral": 1521598825,
+      "predict": 0,
+      "read": [
+        0,
+        0
+      ],
+      "reset": [
+        0,
+        0
+      ],
+      "simulation": {
+        "accepted": "neutral",
+        "gate": 2,
+        "other_strict": 4,
+        "meters": 70,
+        "unrestricted": false,
+        "choices": 64
+      }
+    },
+    {
+      "key": "16853595-16853609/2",
+      "id": 79044678842314,
+      "birth": [
+        1559614104,
+        2,
+        8,
+        1559614128,
+        0,
+        10
+      ],
+      "gate": [
+        1559614104,
+        1,
+        2,
+        1559614107,
+        2,
+        1
+      ],
+      "rows": [
+        54555057,
+        54555081,
+        54555060
+      ],
+      "neutral": 1559614128,
+      "predict": 3,
+      "read": [
+        3,
+        -3
+      ],
+      "reset": [
+        0,
+        0
+      ],
+      "simulation": {
+        "accepted": "sent",
+        "gate": 6,
+        "other_strict": 2,
+        "meters": 50,
+        "unrestricted": true,
+        "choices": 16
+      }
+    },
+    {
+      "key": "17958892-17959388/0",
+      "id": 79044690310030,
+      "birth": [
+        1563436676,
+        2,
+        0,
+        1563438152,
+        0,
+        3
+      ],
+      "gate": [
+        1563436676,
+        1,
+        8,
+        1563436679,
+        2,
+        10
+      ],
+      "rows": [
+        58062347,
+        58063823,
+        58062350
+      ],
+      "neutral": 1563436676,
+      "predict": 0,
+      "read": [
+        0,
+        0
+      ],
+      "reset": [
+        0,
+        0
+      ],
+      "simulation": {
+        "accepted": "neutral",
+        "gate": 2,
+        "other_strict": 2,
+        "meters": 57,
+        "unrestricted": false,
+        "choices": 16
+      }
+    },
+    {
+      "key": "18649388-18649390/3",
+      "id": 79044696782819,
+      "birth": [
+        1565594273,
+        0,
+        10,
+        1565594284,
+        2,
+        8
+      ],
+      "gate": [
+        1565594273,
+        1,
+        3,
+        1565594275,
+        0,
+        0
+      ],
+      "rows": [
+        60219944,
+        60219955,
+        60219946
+      ],
+      "neutral": 1565594273,
+      "predict": 0,
+      "read": [
+        0,
+        0
+      ],
+      "reset": [
+        0,
+        0
+      ],
+      "simulation": {
+        "accepted": "neutral",
+        "gate": 0,
+        "other_strict": 3,
+        "meters": 91,
+        "unrestricted": false,
+        "choices": 32
+      }
+    },
+    {
+      "key": "21487324-21487325/4",
+      "id": 79044723350303,
+      "birth": [
+        1574450101,
+        0,
+        3,
+        1574450109,
+        2,
+        0
+      ],
+      "gate": [
+        1574450101,
+        1,
+        1,
+        1574450103,
+        0,
+        2
+      ],
+      "rows": [
+        69075772,
+        69075780,
+        69075774
+      ],
+      "neutral": 1574450101,
+      "predict": 0,
+      "read": [
+        0,
+        0
+      ],
+      "reset": [
+        0,
+        0
+      ],
+      "simulation": {
+        "accepted": "neutral",
+        "gate": 0,
+        "other_strict": 1,
+        "meters": 44,
+        "unrestricted": true,
+        "choices": 8
+      }
+    },
+    {
+      "key": "27644681-27644717/5",
+      "id": 79044809580664,
+      "birth": [
+        1603193554,
+        2,
+        10,
+        1603193566,
+        0,
+        8
+      ],
+      "gate": [
+        1603193554,
+        1,
+        1,
+        1603193555,
+        1,
+        2
+      ],
+      "rows": [
+        88592819,
+        88592831,
+        88592820
+      ],
+      "neutral": 1603193554,
+      "predict": 0,
+      "read": [
+        0,
+        0
+      ],
+      "reset": [
+        0,
+        0
+      ],
+      "simulation": {
+        "accepted": "neutral",
+        "gate": 7,
+        "other_strict": 4,
+        "meters": 58,
+        "unrestricted": true,
+        "choices": 64
+      }
+    }
+  ]
+}

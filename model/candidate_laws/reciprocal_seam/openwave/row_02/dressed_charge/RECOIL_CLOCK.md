@@ -4,6 +4,8 @@ Two receivers can infer **$1/24$** using energy gains of the charged lower and i
 
 [Impulse and partner transfer](impulse.py) · [Clock and inverse](recoil_clock.py) · [Controls](test_recoil_clock.py)
 
+[Independent speed check](VELOCITY.md). The lower gains energy and slows between the nine- and eighteen-hold comparisons. The two lower readings alone exclude a common positive relativistic shell if they give kinetic energy and full speed in the same frame.
+
 ## One source and three pushes
 
 On the [zero-field vacancy preparation](NATIVE_ARM.md) of 2661 and 2663 keep the lower at 2661 and its upper at 2682. This is a replica on Level 4 of `20261203-electric-seams-v1`, seed 2026120113, manifest SHA-256 `c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6`. Add the enrolled link from 333 to a parked upper at 335. Close its other contacts. Use the same c4 electric meter and one free step per continuing comparison at observer 5017, matched across the active owners. Keep the 65 mobile contacts on release. The intervening gates, coherent controls, compensation, matched clocks and simultaneous release are supplied.
