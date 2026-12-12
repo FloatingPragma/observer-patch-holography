@@ -1,0 +1,182 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "address_base": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529355951472640",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "catalogue_sha256": "288263d7ac90aeccaa828def34a8ed7deef9c4886a909f983947e0ce71854f86",
+  "profile_sha256": "20fc83013bc60aa78974d2a1b781f503bd2054a861594825382ec77b79d9ad49",
+  "index_sha256": "99444addbbf2a8a010f338b4c60e78f46e161272ff07ac01b0760d7d76d6ff99",
+  "collider_sha256": {
+    "level202-r7904-triple-phase.json": "b87e3b13ec4d2e465b7b23073ba68e69a670756c35538f86ae244f87b69ba07b",
+    "level202-r7904-two-face-field.json": "7d96b7b1fbd2bf4fc10dc81f6263a531d320a092ddbc942401313b0b64ce6971",
+    "level202-r7904-field-response-panel.json": "43936cb6ffcab4f0caddf15e7c069ab0386821a7110bd95bdea385d2ebbdb6bb"
+  },
+  "tours_sha256": "3d1bae4a3eca3ca3f2daca4d1f2d944e58bc2b5a3fd79dcfc66c4f71e1e13ba2",
+  "component_id": 79044096602096,
+  "group": {
+    "class_id": 13,
+    "shape": "branched_component",
+    "edges": 3,
+    "faces": 4,
+    "nonzero_faces": 4,
+    "moving_primary_seams": 1,
+    "site_work_gaps": 3,
+    "bond_work_half_gaps": 4,
+    "information_bits": 11.336007166744317,
+    "third_receipts": 1,
+    "lower_z": 1,
+    "upper_z": 0,
+    "readout_group": "lower_only",
+    "count": 10,
+    "first_id": 79044096602096
+  },
+  "identical_group_ids": [
+    79044096602096,
+    79044097169893,
+    79044293383343,
+    79044335858053,
+    79044346047493,
+    79044717268186,
+    79044725381413,
+    79044754170611,
+    79044787640051,
+    79044793807537
+  ],
+  "strict_energy_field_units": 0.5,
+  "strict_seams": [
+    {
+      "ends": [
+        1365534112,
+        1365534480
+      ],
+      "rank": 17,
+      "slots": [
+        0,
+        2
+      ],
+      "ports": [
+        8,
+        10
+      ],
+      "initial": [
+        0,
+        -3
+      ],
+      "settled": [
+        0,
+        -3
+      ],
+      "outward": [
+        0,
+        0
+      ]
+    },
+    {
+      "ends": [
+        1365534656,
+        1365534560
+      ],
+      "rank": 28,
+      "slots": [
+        0,
+        2
+      ],
+      "ports": [
+        2,
+        1
+      ],
+      "initial": [
+        -3,
+        0
+      ],
+      "settled": [
+        0,
+        -3
+      ],
+      "outward": [
+        3,
+        -3
+      ]
+    },
+    {
+      "ends": [
+        1365534032,
+        1365534160
+      ],
+      "rank": 26,
+      "slots": [
+        0,
+        2
+      ],
+      "ports": [
+        0,
+        3
+      ],
+      "initial": [
+        -3,
+        0
+      ],
+      "settled": [
+        -3,
+        0
+      ],
+      "outward": [
+        0,
+        0
+      ]
+    }
+  ],
+  "separate_booking": {
+    "active_axis": "Z",
+    "booked_outward_thirds": 1,
+    "booked_returned_thirds": 0,
+    "corrected_active": 0,
+    "partner": 1365534480,
+    "partner_row": 1687314,
+    "receiver": 1365534115,
+    "receiver_row": 1686949,
+    "source": 1365534112,
+    "source_row": 1686946
+  },
+  "face_circulation_thirds": {
+    "4096602096": 3,
+    "4096602337": 0
+  },
+  "remaining_registrations": {
+    "hexagon": 12,
+    "strict": 6,
+    "moving": 2,
+    "signed": 1
+  },
+  "sharp_holder_probabilities_by_tag": [
+    [
+      "1/3",
+      "1/3",
+      "1/3"
+    ],
+    [
+      "1/3",
+      "1/3",
+      "1/3"
+    ],
+    [
+      "1/3",
+      "1/3",
+      "1/3"
+    ]
+  ],
+  "supplied_idle_cycle_bright_real_imag": [
+    [
+      1.0,
+      0.5
+    ],
+    [
+      0.25,
+      0.933012701892
+    ],
+    [
+      0.25,
+      0.066987298108
+    ]
+  ]
+}

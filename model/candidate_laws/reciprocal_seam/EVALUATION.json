@@ -3084,7 +3084,7 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L113"
      ],
      "status": "open",
-     "note": "Two adjacent charged circuits give a phase of −2/9. One detector port has ratios 1, 206.770316, 3477.472837. Two of the three independent work minima tie at fixed tag. Nine weak positions on two balanced arms give three sharp directions with constrained minima 49/36, 67/36, 103/36. Their middle gap fraction is 1/3. A shared derivation of three charged rest energies remains open. On a balanced Level 202 path five observers distinguish exactly three stationary weak doublets in four of 1,024 exchange settings. A pulse lowers either higher reading by changing its label. Even with labels fixed the middle gap fraction is 1/2 against 206/3476. The settings are supplied and the three rest energies are open. At 1569391614 the relay has three stationary charged lines with two directions each. All 108 qualifying binary exchange settings have gap fraction 1/2. The laboratory fraction is about 0.05919. In 24 settings the two outer lines share a charged part and three pulses on the neutral remainder switch the reading with certainty. The measured lines belong to the apparatus. Three rest minima remain open. On sixteen bridge paths, a joint reading of nine weak positions and their compensating records isolates exactly three directions at arrival and one free field record later. The three bridge works are 13, 14 and 14½. The neutral partners have the same values. Moving a pair changes the result. A separate 25-owner tree gives three sharp electric readings of 49/36, 67/36 and 103/36. Their middle fraction is 1/3. The measured fraction would require a path of at least 642 links for these three tags on a common tree. The shortest-path tree from 1569394661 has diameter 186.",
+     "note": "Two adjacent charged circuits give a phase of −2/9. One detector port has ratios 1, 206.770316, 3477.472837. Two work minima tie at fixed tag. The signed footprint 79044096602096 orients a calibration that recovers all three labels under 36 pairs of cable orders. A loop splits the costs at both stations and reversing it swaps them. Zero transfer in six localized tests excludes the exact click ratios as three persistent energies on this field clock, even allowing whole turns. Nine weak positions on two balanced arms give three sharp directions with constrained minima 49/36, 67/36, 103/36. Their middle gap fraction is 1/3. A shared derivation of three charged rest energies remains open. On a balanced Level 202 path five observers distinguish exactly three stationary weak doublets in four of 1,024 exchange settings. A pulse lowers either higher reading by changing its label. Even with labels fixed the middle gap fraction is 1/2 against 206/3476. The settings are supplied and the three rest energies are open. At 1569391614 the relay has three stationary charged lines with two directions each. All 108 qualifying binary exchange settings have gap fraction 1/2. The laboratory fraction is about 0.05919. In 24 settings the two outer lines share a charged part and three pulses on the neutral remainder switch the reading with certainty. The measured lines belong to the apparatus. Three rest minima remain open. On sixteen bridge paths, a joint reading of nine weak positions and their compensating records isolates exactly three directions at arrival and one free field record later. The three bridge works are 13, 14 and 14½. The neutral partners have the same values. Moving a pair changes the result. A separate 25-owner tree gives three sharp electric readings of 49/36, 67/36 and 103/36. Their middle fraction is 1/3. The measured fraction would require a path of at least 642 links for these three tags on a common tree. The shortest-path tree from 1569394661 has diameter 186.",
      "evidence": [
       "model/candidate_laws/reciprocal_seam/openwave/premises/family_label/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_18/placement_flavour/README.md",
@@ -3095,6 +3095,14 @@
       "model/candidate_laws/reciprocal_seam/openwave/row_11/echo/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_11/echo/tours.json",
       "model/candidate_laws/reciprocal_seam/openwave/row_11/echo/readings.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_11/echo/landmarks/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_11/echo/landmarks/landmarks.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_11/echo/registration/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_11/echo/registration/readings.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_11/echo/HAND.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_11/echo/hand.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_11/echo/PASSIVE.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_11/echo/passive.json",
       "model/candidate_laws/reciprocal_seam/openwave/row_11/arm_count/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_11/arm_count/readings.json",
       "model/candidate_laws/reciprocal_seam/openwave/row_11/arm_spacing/README.md",
@@ -3102,6 +3110,9 @@
       "model/candidate_laws/reciprocal_seam/openwave/row_11/PROOF.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_11/LineSpacing.lean",
       "model/candidate_laws/reciprocal_seam/openwave/row_11/echo/Signal.lean",
+      "model/candidate_laws/reciprocal_seam/openwave/row_11/echo/registration/Registration.lean",
+      "model/candidate_laws/reciprocal_seam/openwave/row_11/echo/Hand.lean",
+      "model/candidate_laws/reciprocal_seam/openwave/row_11/echo/Passive.lean",
       "model/candidate_laws/reciprocal_seam/openwave/row_11/arm_spacing/ArmSpacing.lean",
       "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/composite_doublets/README.md",
       "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/composite_doublets/archive.json",
@@ -3191,7 +3202,10 @@
       "model/candidate_laws/reciprocal_seam/openwave/row_12/response_selection/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_12/three_regions/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/README.md",
-      "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/FEEDBACK.md"
+      "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/FEEDBACK.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_12/response_selection/forest/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_12/response_selection/lift/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_13/contrast_floor/camera/README.md"
      ],
      "demonstrated_measurement": {
       "label": "Closed-loop electric character of a prepared colour stock at one third of the weak reference",
@@ -3274,6 +3288,24 @@
        "label": "Disconnection guided by measured charge",
        "finding": "Three successive charge readings guide a colour into a vacancy with lower mean field work in both preparations. Four sites are needed if chosen beforehand. This control permits one internal exchange before the exit. The strong exchange signal is lost. Some trials cost work and the field budget excludes the controller.",
        "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/FEEDBACK.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Which returns resolve one third?",
+       "finding": "When the operated contacts have no cycles, a fixed local inventory and sharp unread links without intervening field evolution or electric phases can give identical material records for every positive colour charge. On the complete Level 1 sphere one field step between disjoint exchanges and their inverses resolves 17 different ratios across settings. With one lower transfer at least eight outward exchanges are needed for a silent return unique to one third.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/response_selection/forest/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Equal turns with different electric charges",
+       "finding": "Two generators give the same signed material pulses and paired turns while predicting e/3 and 37e/147 under the same weak calibration. Electric transfers distinguish them. The registered electric coupling still fixes the fraction.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/response_selection/lift/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Two overlapping charge patterns on Level 202",
+       "finding": "Two connected nine-site groupings in a 901-owner Level 202 sample give the same neutral charge pattern. They share eight owners and both repairs. Repeating the writes with six fixed colours predicts zero or one unit with equal probability. At either probe reading only one exchange can contribute. These untreated copies cannot reach the strong signal of the prepared releases.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/contrast_floor/camera/README.md"
       }
      ]
     },
@@ -3344,7 +3376,9 @@
       "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_source/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_12/three_regions/README.md",
       "model/candidate_laws/reciprocal_seam/particles/standard_model/weak_handedness/README.md",
-      "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/FEEDBACK.md"
+      "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/FEEDBACK.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_13/contrast_floor/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_13/contrast_floor/camera/README.md"
      ],
      "additional_comparisons": [
       {
@@ -3442,6 +3476,18 @@
        "label": "Disconnection guided by measured charge",
        "finding": "Three successive charge readings guide a colour into a vacancy with lower mean field work in both preparations. Four sites are needed if chosen beforehand. This control permits one internal exchange before the exit. The strong exchange signal is lost. Some trials cost work and the field budget excludes the controller.",
        "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/FEEDBACK.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Separation at a measured exchange score",
+       "finding": "On the complete 80-observer sphere, both prepared releases score above 7.999999 out of eight at every free wait. All 45 charge correlations can change. At that score disconnected placements still cost over 0.01302639 more mean field work for the neutral core and 0.00412763 more for the positive core. Breakup that loses the signal remains open.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/contrast_floor/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Two overlapping charge patterns on Level 202",
+       "finding": "Two connected nine-site groupings in a 901-owner Level 202 sample give the same neutral charge pattern. They share eight owners and both repairs. Repeating the writes with six fixed colours predicts zero or one unit with equal probability. At either probe reading only one exchange can contribute. These untreated copies cannot reach the strong signal of the prepared releases.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/contrast_floor/camera/README.md"
       }
      ]
     },
@@ -4395,7 +4441,11 @@
       "model/candidate_laws/reciprocal_seam/particles/standard_model/weak_handedness/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_12/production_current/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/README.md",
-      "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/FEEDBACK.md"
+      "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/FEEDBACK.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_12/response_selection/forest/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_12/response_selection/lift/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_13/contrast_floor/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_13/contrast_floor/camera/README.md"
      ],
      "additional_comparisons": [
       {
@@ -4463,6 +4513,30 @@
        "label": "Disconnection guided by measured charge",
        "finding": "Three successive charge readings guide a colour into a vacancy with lower mean field work in both preparations. Four sites are needed if chosen beforehand. This control permits one internal exchange before the exit. The strong exchange signal is lost. Some trials cost work and the field budget excludes the controller.",
        "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/FEEDBACK.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Which returns resolve one third?",
+       "finding": "When the operated contacts have no cycles, a fixed local inventory and sharp unread links without intervening field evolution or electric phases can give identical material records for every positive colour charge. On the complete Level 1 sphere one field step between disjoint exchanges and their inverses resolves 17 different ratios across settings. With one lower transfer at least eight outward exchanges are needed for a silent return unique to one third.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/response_selection/forest/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Equal turns with different electric charges",
+       "finding": "Two generators give the same signed material pulses and paired turns while predicting e/3 and 37e/147 under the same weak calibration. Electric transfers distinguish them. The registered electric coupling still fixes the fraction.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/response_selection/lift/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Separation at a measured exchange score",
+       "finding": "On the complete 80-observer sphere, both prepared releases score above 7.999999 out of eight at every free wait. All 45 charge correlations can change. At that score disconnected placements still cost over 0.01302639 more mean field work for the neutral core and 0.00412763 more for the positive core. Breakup that loses the signal remains open.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/contrast_floor/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Two overlapping charge patterns on Level 202",
+       "finding": "Two connected nine-site groupings in a 901-owner Level 202 sample give the same neutral charge pattern. They share eight owners and both repairs. Repeating the writes with six fixed colours predicts zero or one unit with equal probability. At either probe reading only one exchange can contribute. These untreated copies cannot reach the strong signal of the prepared releases.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/contrast_floor/camera/README.md"
       }
      ]
     },
@@ -4494,7 +4568,11 @@
       "model/candidate_laws/reciprocal_seam/particles/standard_model/weak_handedness/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_12/production_current/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/README.md",
-      "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/FEEDBACK.md"
+      "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/FEEDBACK.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_12/response_selection/forest/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_12/response_selection/lift/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_13/contrast_floor/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_13/contrast_floor/camera/README.md"
      ],
      "additional_comparisons": [
       {
@@ -4562,6 +4640,30 @@
        "label": "Disconnection guided by measured charge",
        "finding": "Three successive charge readings guide a colour into a vacancy with lower mean field work in both preparations. Four sites are needed if chosen beforehand. This control permits one internal exchange before the exit. The strong exchange signal is lost. Some trials cost work and the field budget excludes the controller.",
        "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/FEEDBACK.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Which returns resolve one third?",
+       "finding": "When the operated contacts have no cycles, a fixed local inventory and sharp unread links without intervening field evolution or electric phases can give identical material records for every positive colour charge. On the complete Level 1 sphere one field step between disjoint exchanges and their inverses resolves 17 different ratios across settings. With one lower transfer at least eight outward exchanges are needed for a silent return unique to one third.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/response_selection/forest/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Equal turns with different electric charges",
+       "finding": "Two generators give the same signed material pulses and paired turns while predicting e/3 and 37e/147 under the same weak calibration. Electric transfers distinguish them. The registered electric coupling still fixes the fraction.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/response_selection/lift/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Separation at a measured exchange score",
+       "finding": "On the complete 80-observer sphere, both prepared releases score above 7.999999 out of eight at every free wait. All 45 charge correlations can change. At that score disconnected placements still cost over 0.01302639 more mean field work for the neutral core and 0.00412763 more for the positive core. Breakup that loses the signal remains open.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/contrast_floor/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Two overlapping charge patterns on Level 202",
+       "finding": "Two connected nine-site groupings in a 901-owner Level 202 sample give the same neutral charge pattern. They share eight owners and both repairs. Repeating the writes with six fixed colours predicts zero or one unit with equal probability. At either probe reading only one exchange can contribute. These untreated copies cannot reach the strong signal of the prepared releases.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/contrast_floor/camera/README.md"
       }
      ]
     },
@@ -4593,7 +4695,11 @@
       "model/candidate_laws/reciprocal_seam/particles/standard_model/weak_handedness/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_12/production_current/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/README.md",
-      "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/FEEDBACK.md"
+      "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/FEEDBACK.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_12/response_selection/forest/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_12/response_selection/lift/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_13/contrast_floor/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_13/contrast_floor/camera/README.md"
      ],
      "additional_comparisons": [
       {
@@ -4661,6 +4767,30 @@
        "label": "Disconnection guided by measured charge",
        "finding": "Three successive charge readings guide a colour into a vacancy with lower mean field work in both preparations. Four sites are needed if chosen beforehand. This control permits one internal exchange before the exit. The strong exchange signal is lost. Some trials cost work and the field budget excludes the controller.",
        "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/FEEDBACK.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Which returns resolve one third?",
+       "finding": "When the operated contacts have no cycles, a fixed local inventory and sharp unread links without intervening field evolution or electric phases can give identical material records for every positive colour charge. On the complete Level 1 sphere one field step between disjoint exchanges and their inverses resolves 17 different ratios across settings. With one lower transfer at least eight outward exchanges are needed for a silent return unique to one third.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/response_selection/forest/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Equal turns with different electric charges",
+       "finding": "Two generators give the same signed material pulses and paired turns while predicting e/3 and 37e/147 under the same weak calibration. Electric transfers distinguish them. The registered electric coupling still fixes the fraction.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/response_selection/lift/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Separation at a measured exchange score",
+       "finding": "On the complete 80-observer sphere, both prepared releases score above 7.999999 out of eight at every free wait. All 45 charge correlations can change. At that score disconnected placements still cost over 0.01302639 more mean field work for the neutral core and 0.00412763 more for the positive core. Breakup that loses the signal remains open.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/contrast_floor/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Two overlapping charge patterns on Level 202",
+       "finding": "Two connected nine-site groupings in a 901-owner Level 202 sample give the same neutral charge pattern. They share eight owners and both repairs. Repeating the writes with six fixed colours predicts zero or one unit with equal probability. At either probe reading only one exchange can contribute. These untreated copies cannot reach the strong signal of the prepared releases.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/contrast_floor/camera/README.md"
       }
      ]
     },
@@ -4692,7 +4822,11 @@
       "model/candidate_laws/reciprocal_seam/particles/standard_model/weak_handedness/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_12/production_current/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/README.md",
-      "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/FEEDBACK.md"
+      "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/FEEDBACK.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_12/response_selection/forest/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_12/response_selection/lift/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_13/contrast_floor/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_13/contrast_floor/camera/README.md"
      ],
      "additional_comparisons": [
       {
@@ -4760,6 +4894,30 @@
        "label": "Disconnection guided by measured charge",
        "finding": "Three successive charge readings guide a colour into a vacancy with lower mean field work in both preparations. Four sites are needed if chosen beforehand. This control permits one internal exchange before the exit. The strong exchange signal is lost. Some trials cost work and the field budget excludes the controller.",
        "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/FEEDBACK.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Which returns resolve one third?",
+       "finding": "When the operated contacts have no cycles, a fixed local inventory and sharp unread links without intervening field evolution or electric phases can give identical material records for every positive colour charge. On the complete Level 1 sphere one field step between disjoint exchanges and their inverses resolves 17 different ratios across settings. With one lower transfer at least eight outward exchanges are needed for a silent return unique to one third.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/response_selection/forest/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Equal turns with different electric charges",
+       "finding": "Two generators give the same signed material pulses and paired turns while predicting e/3 and 37e/147 under the same weak calibration. Electric transfers distinguish them. The registered electric coupling still fixes the fraction.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/response_selection/lift/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Separation at a measured exchange score",
+       "finding": "On the complete 80-observer sphere, both prepared releases score above 7.999999 out of eight at every free wait. All 45 charge correlations can change. At that score disconnected placements still cost over 0.01302639 more mean field work for the neutral core and 0.00412763 more for the positive core. Breakup that loses the signal remains open.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/contrast_floor/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Two overlapping charge patterns on Level 202",
+       "finding": "Two connected nine-site groupings in a 901-owner Level 202 sample give the same neutral charge pattern. They share eight owners and both repairs. Repeating the writes with six fixed colours predicts zero or one unit with equal probability. At either probe reading only one exchange can contribute. These untreated copies cannot reach the strong signal of the prepared releases.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/contrast_floor/camera/README.md"
       }
      ]
     },
@@ -4791,7 +4949,11 @@
       "model/candidate_laws/reciprocal_seam/particles/standard_model/weak_handedness/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_12/production_current/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/README.md",
-      "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/FEEDBACK.md"
+      "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/FEEDBACK.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_12/response_selection/forest/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_12/response_selection/lift/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_13/contrast_floor/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_13/contrast_floor/camera/README.md"
      ],
      "additional_comparisons": [
       {
@@ -4859,6 +5021,30 @@
        "label": "Disconnection guided by measured charge",
        "finding": "Three successive charge readings guide a colour into a vacancy with lower mean field work in both preparations. Four sites are needed if chosen beforehand. This control permits one internal exchange before the exit. The strong exchange signal is lost. Some trials cost work and the field budget excludes the controller.",
        "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/FEEDBACK.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Which returns resolve one third?",
+       "finding": "When the operated contacts have no cycles, a fixed local inventory and sharp unread links without intervening field evolution or electric phases can give identical material records for every positive colour charge. On the complete Level 1 sphere one field step between disjoint exchanges and their inverses resolves 17 different ratios across settings. With one lower transfer at least eight outward exchanges are needed for a silent return unique to one third.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/response_selection/forest/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Equal turns with different electric charges",
+       "finding": "Two generators give the same signed material pulses and paired turns while predicting e/3 and 37e/147 under the same weak calibration. Electric transfers distinguish them. The registered electric coupling still fixes the fraction.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/response_selection/lift/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Separation at a measured exchange score",
+       "finding": "On the complete 80-observer sphere, both prepared releases score above 7.999999 out of eight at every free wait. All 45 charge correlations can change. At that score disconnected placements still cost over 0.01302639 more mean field work for the neutral core and 0.00412763 more for the positive core. Breakup that loses the signal remains open.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/contrast_floor/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Two overlapping charge patterns on Level 202",
+       "finding": "Two connected nine-site groupings in a 901-owner Level 202 sample give the same neutral charge pattern. They share eight owners and both repairs. Repeating the writes with six fixed colours predicts zero or one unit with equal probability. At either probe reading only one exchange can contribute. These untreated copies cannot reach the strong signal of the prepared releases.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/contrast_floor/camera/README.md"
       }
      ]
     },
@@ -4890,7 +5076,11 @@
       "model/candidate_laws/reciprocal_seam/particles/standard_model/weak_handedness/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_12/production_current/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/README.md",
-      "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/FEEDBACK.md"
+      "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/FEEDBACK.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_12/response_selection/forest/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_12/response_selection/lift/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_13/contrast_floor/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_13/contrast_floor/camera/README.md"
      ],
      "additional_comparisons": [
       {
@@ -4958,6 +5148,30 @@
        "label": "Disconnection guided by measured charge",
        "finding": "Three successive charge readings guide a colour into a vacancy with lower mean field work in both preparations. Four sites are needed if chosen beforehand. This control permits one internal exchange before the exit. The strong exchange signal is lost. Some trials cost work and the field budget excludes the controller.",
        "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/FEEDBACK.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Which returns resolve one third?",
+       "finding": "When the operated contacts have no cycles, a fixed local inventory and sharp unread links without intervening field evolution or electric phases can give identical material records for every positive colour charge. On the complete Level 1 sphere one field step between disjoint exchanges and their inverses resolves 17 different ratios across settings. With one lower transfer at least eight outward exchanges are needed for a silent return unique to one third.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/response_selection/forest/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Equal turns with different electric charges",
+       "finding": "Two generators give the same signed material pulses and paired turns while predicting e/3 and 37e/147 under the same weak calibration. Electric transfers distinguish them. The registered electric coupling still fixes the fraction.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/response_selection/lift/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Separation at a measured exchange score",
+       "finding": "On the complete 80-observer sphere, both prepared releases score above 7.999999 out of eight at every free wait. All 45 charge correlations can change. At that score disconnected placements still cost over 0.01302639 more mean field work for the neutral core and 0.00412763 more for the positive core. Breakup that loses the signal remains open.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/contrast_floor/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Two overlapping charge patterns on Level 202",
+       "finding": "Two connected nine-site groupings in a 901-owner Level 202 sample give the same neutral charge pattern. They share eight owners and both repairs. Repeating the writes with six fixed colours predicts zero or one unit with equal probability. At either probe reading only one exchange can contribute. These untreated copies cannot reach the strong signal of the prepared releases.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/contrast_floor/camera/README.md"
       }
      ]
     },

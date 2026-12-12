@@ -1,5 +1,7 @@
 # Do three charged readings identify three masses?
 
+**[Following the same label through two different detectors](echo/registration/README.md).** Two observers use the [signed catalogue record](echo/landmarks/README.md) to orient a cycle on footprint 79044096602096. On fresh copies they recover all three labels under all 36 pairs of output orders. A [separate exchange test](echo/HAND.md) distinguishes the labels at both ends. Reversing its reference swaps the higher work readings. A [free field comparison](echo/PASSIVE.md) leaves the charge at its launch address and forces equal matched returns. The exact click ratios cannot give three persistent rest phases on this clock.
+
 **[Two circuits reproduce the rounded ratios at a detector port](echo/README.md).** A negative stock and two references give a phase of −2/9. Relative counts at one port are 1, 206.770316 and 3477.472837. Switching ports permutes the counts. At fixed tag the independent electric and exchange comparison gives minima 1.095489, 2.595489 and 2.595489. Its real work measurements cannot split conjugate tags.
 
 **[Exactly three sharp directions on balanced arms](arm_count/README.md).** In a separate nine-position comparison the receivers at 1569394661 get 49/36, 67/36 and 103/36 as constrained minima. The fourth tag has no sharp pure weak direction. The middle gap fraction is 1/3. The [spacing bounds](arm_spacing/README.md) test the effects of a common zero, tree size and a real electric background. No identification transports these energies to the circuit with its port ratios.

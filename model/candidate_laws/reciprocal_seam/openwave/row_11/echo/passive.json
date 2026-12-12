@@ -1,0 +1,260 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "tours_sha256": "3d1bae4a3eca3ca3f2daca4d1f2d944e58bc2b5a3fd79dcfc66c4f71e1e13ba2",
+  "kernel_sha256": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916",
+  "reader_sha256": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+  "faces": [
+    4096602096,
+    4096602337
+  ],
+  "record_counts": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "shared_link": [
+    1365534112,
+    1365534480
+  ],
+  "ordinary_columns": 66,
+  "passive": [
+    {
+      "stage": "source",
+      "holder": 1365534112,
+      "passive_holder_and_shared_flux": [
+        [
+          1365534112,
+          "-3"
+        ],
+        [
+          1365534112,
+          "-4/3"
+        ],
+        [
+          1365534112,
+          "19/27"
+        ],
+        [
+          1365534112,
+          "371/243"
+        ]
+      ],
+      "booked_cycle_holder": 1365534656
+    },
+    {
+      "stage": "source",
+      "holder": 1365534656,
+      "passive_holder_and_shared_flux": [
+        [
+          1365534656,
+          "0"
+        ],
+        [
+          1365534656,
+          "2/3"
+        ],
+        [
+          1365534656,
+          "40/27"
+        ],
+        [
+          1365534656,
+          "440/243"
+        ]
+      ],
+      "booked_cycle_holder": 1365534032
+    },
+    {
+      "stage": "source",
+      "holder": 1365534032,
+      "passive_holder_and_shared_flux": [
+        [
+          1365534032,
+          "0"
+        ],
+        [
+          1365534032,
+          "0"
+        ],
+        [
+          1365534032,
+          "0"
+        ],
+        [
+          1365534032,
+          "0"
+        ]
+      ],
+      "booked_cycle_holder": 1365534112
+    },
+    {
+      "stage": "receiver",
+      "holder": 1365534480,
+      "passive_holder_and_shared_flux": [
+        [
+          1365534480,
+          "0"
+        ],
+        [
+          1365534480,
+          "1"
+        ],
+        [
+          1365534480,
+          "20/9"
+        ],
+        [
+          1365534480,
+          "220/81"
+        ]
+      ],
+      "booked_cycle_holder": 1365534560
+    },
+    {
+      "stage": "receiver",
+      "holder": 1365534560,
+      "passive_holder_and_shared_flux": [
+        [
+          1365534560,
+          "0"
+        ],
+        [
+          1365534560,
+          "1/3"
+        ],
+        [
+          1365534560,
+          "20/27"
+        ],
+        [
+          1365534560,
+          "220/243"
+        ]
+      ],
+      "booked_cycle_holder": 1365534160
+    },
+    {
+      "stage": "receiver",
+      "holder": 1365534160,
+      "passive_holder_and_shared_flux": [
+        [
+          1365534160,
+          "0"
+        ],
+        [
+          1365534160,
+          "-1/3"
+        ],
+        [
+          1365534160,
+          "-20/27"
+        ],
+        [
+          1365534160,
+          "-220/243"
+        ]
+      ],
+      "booked_cycle_holder": 1365534480
+    }
+  ],
+  "coherent_controls": [
+    {
+      "name": "booked_cycle",
+      "matched_return": [
+        [
+          1,
+          0
+        ],
+        [
+          -0.5,
+          0.866025403784
+        ],
+        [
+          -0.5,
+          -0.866025403784
+        ]
+      ],
+      "transfer": 1,
+      "bound": 1
+    },
+    {
+      "name": "site_sign",
+      "matched_return": [
+        [
+          0.333333333333,
+          0
+        ],
+        [
+          0.333333333333,
+          0
+        ],
+        [
+          0.333333333333,
+          0
+        ]
+      ],
+      "transfer": 0,
+      "bound": 0
+    },
+    {
+      "name": "swap_two_sites",
+      "matched_return": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "transfer": 0.666666666667,
+      "bound": 0.222222222222
+    },
+    {
+      "name": "half_turn",
+      "matched_return": [
+        [
+          1,
+          0
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "transfer": 0.888888888889,
+      "bound": 0.888888888889
+    },
+    {
+      "name": "half_turn_complex",
+      "matched_return": [
+        [
+          1,
+          0
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "transfer": 0.888888888889,
+      "bound": 0.888888888889
+    }
+  ]
+}
