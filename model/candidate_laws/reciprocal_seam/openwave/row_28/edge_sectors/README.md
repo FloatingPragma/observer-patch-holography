@@ -1,5 +1,7 @@
 # Two counters for the proposed cell area
 
+[Triplets across a booked gateway](../reference_entropy/crossing/README.md#how-many-distinct-crossings-would-the-area-rule-require) would require between 0.61667 and 0.62156 distinct crossings per counted cell if they alone supplied the area at the measured colour frequency.
+
 [An opening before movement](../reference_entropy/README.md) admits independent entropy bounds from signed comparisons with the held partner. The location of the physical cut matters even when every sharp probability is fixed.
 
 **Two frequencies determine the representation contribution to the

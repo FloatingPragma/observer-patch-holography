@@ -1,0 +1,77 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "panel_sha256": "71d95f33c5ed6c373d122f914b36b440ebf4d4dd9558e7c71a6199d43007a2ea",
+  "corrected_ports": [
+    3,
+    2,
+    1,
+    0,
+    5,
+    4,
+    7,
+    6,
+    10,
+    11,
+    8,
+    9
+  ],
+  "trials": 586603,
+  "charges": [
+    1,
+    0,
+    -3
+  ],
+  "sharp_counts": [
+    351658,
+    117195,
+    117750
+  ],
+  "scale": "billionths, outward bounds",
+  "sharp_pad": [
+    2363029,
+    2363032
+  ],
+  "signed_score": [
+    82983670,
+    82983673
+  ],
+  "squared_ranges": [
+    82343,
+    82346
+  ],
+  "colour": [
+    597119071,
+    601845135
+  ],
+  "lower_limits": {
+    "unconditioned_overlap": [
+      499203451,
+      499203454
+    ],
+    "conditioned_overlap": [
+      829454994,
+      829454997
+    ],
+    "colour_entropy_contribution_nats": [
+      447757083,
+      447757086
+    ],
+    "flux_shannon_nats": [
+      946777152,
+      946777155
+    ],
+    "stock_nats": [
+      1394534237,
+      1394534240
+    ],
+    "log_dimension_contribution_nats": [
+      656002349,
+      656002352
+    ],
+    "projected_entropy_gap_nats": [
+      287224586,
+      287224589
+    ]
+  }
+}

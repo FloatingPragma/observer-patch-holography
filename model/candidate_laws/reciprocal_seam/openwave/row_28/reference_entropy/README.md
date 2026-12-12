@@ -1,5 +1,7 @@
 # How much can observers certify about a stock before it moves?
 
+[A booked transfer across the receiving owner’s boundary](crossing/README.md) leaves a colour pair entangled even with the link unread. The edge interpretation is a separate physical premise.
+
 **The corrected returns certify a five-dimensional opening with a
 held reference.** On the conditional detector model below, the
 mean opening has overlap greater than **0.9628** with the calibrated

@@ -1,5 +1,7 @@
 # One timed return can distinguish equal spheres
 
+[Two surveys of three neighbours](gram/README.md) can determine the vacuum trace without a horizon survey. The Level 202 electric increments fail a third survey in every fixed positive detector metric.
+
 At a momentarily stationary round sphere, observer A sends a signal to a
 freely falling reflector B. A measures the duration until the reply.
 Given the initial proper radius R and angular separation θ, one prompt
