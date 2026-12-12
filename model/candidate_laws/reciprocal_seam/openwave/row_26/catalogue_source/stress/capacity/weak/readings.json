@@ -1,0 +1,228 @@
+{
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "channel_sha256": "cfac7afb3b8095f3261ef7c6db16ba58e563796c9b40c3d8d83f66f99d068e5c",
+  "pilot": "1/171",
+  "quadratic_cost": "1/6",
+  "slopes": {
+    "work": {
+      "direction": [
+        "-1",
+        "0",
+        "1"
+      ],
+      "work": "25/1224",
+      "norm": "813753/200000000",
+      "fisher_error": "271251/4364800000",
+      "information_error": "2776917043/39392320000000",
+      "frozen_error": "30139/4061250000",
+      "entropy_error": "95901710862141/1240000000000000000",
+      "checks": [
+        {
+          "s": 3,
+          "t": 0,
+          "information": 5.6994e-06,
+          "frozen_rate": 5.6994e-06,
+          "work_from_entropy": 0.02042347,
+          "work_from_fisher": 0.020422029,
+          "work_from_information": 0.0204217869,
+          "work_from_frozen": 0.0204245944
+        },
+        {
+          "s": 6,
+          "t": 0,
+          "information": 2.8498e-06,
+          "frozen_rate": 2.8498e-06,
+          "work_from_entropy": 0.0204241716,
+          "work_from_fisher": 0.0204234886,
+          "work_from_information": 0.0204233699,
+          "work_from_frozen": 0.0204247178
+        },
+        {
+          "s": 8,
+          "t": 0,
+          "information": 2.1374e-06,
+          "frozen_rate": 2.1374e-06,
+          "work_from_entropy": 0.0204243412,
+          "work_from_fisher": 0.0204238358,
+          "work_from_information": 0.0204237472,
+          "work_from_frozen": 0.020424748
+        },
+        {
+          "s": 11,
+          "t": 0,
+          "information": 1.5545e-06,
+          "frozen_rate": 1.5545e-06,
+          "work_from_entropy": 0.0204244783,
+          "work_from_fisher": 0.0204241148,
+          "work_from_information": 0.0204240506,
+          "work_from_frozen": 0.0204247724
+        }
+      ]
+    },
+    "null": {
+      "direction": [
+        "1",
+        "-2",
+        "1"
+      ],
+      "work": "0",
+      "norm": "50757/1000000000",
+      "fisher_error": "16919/21824000000",
+      "information_error": "1558865903/1772654400000000",
+      "frozen_error": "16919/182756250000",
+      "entropy_error": "5981769822329/6200000000000000000",
+      "checks": [
+        {
+          "s": 3,
+          "t": 0,
+          "information": 5.6994e-06,
+          "frozen_rate": 5.6994e-06,
+          "work_from_entropy": 2.7e-09,
+          "work_from_fisher": 8.3e-09,
+          "work_from_information": 9e-09,
+          "work_from_frozen": 6e-10
+        },
+        {
+          "s": 6,
+          "t": 0,
+          "information": 2.8498e-06,
+          "frozen_rate": 2.8498e-06,
+          "work_from_entropy": 7e-10,
+          "work_from_fisher": 2e-09,
+          "work_from_information": 2.2e-09,
+          "work_from_frozen": 2e-10
+        },
+        {
+          "s": 8,
+          "t": 0,
+          "information": 2.1374e-06,
+          "frozen_rate": 2.1374e-06,
+          "work_from_entropy": 4e-10,
+          "work_from_fisher": 1.1e-09,
+          "work_from_information": 1.2e-09,
+          "work_from_frozen": 1e-10
+        },
+        {
+          "s": 11,
+          "t": 0,
+          "information": 1.5545e-06,
+          "frozen_rate": 1.5545e-06,
+          "work_from_entropy": 2e-10,
+          "work_from_fisher": 6e-10,
+          "work_from_information": 6e-10,
+          "work_from_frozen": 0.0
+        }
+      ]
+    },
+    "reverse": {
+      "direction": [
+        "1",
+        "0",
+        "-1"
+      ],
+      "work": "-25/1224",
+      "norm": "813753/200000000",
+      "fisher_error": "271251/4364800000",
+      "information_error": "2776917043/39392320000000",
+      "frozen_error": "30139/4061250000",
+      "entropy_error": "95901710862141/1240000000000000000",
+      "checks": [
+        {
+          "s": 3,
+          "t": 0,
+          "information": 5.6994e-06,
+          "frozen_rate": 5.6994e-06,
+          "work_from_entropy": -0.02042347,
+          "work_from_fisher": -0.020422029,
+          "work_from_information": -0.0204217869,
+          "work_from_frozen": -0.0204245944
+        },
+        {
+          "s": 6,
+          "t": 0,
+          "information": 2.8498e-06,
+          "frozen_rate": 2.8498e-06,
+          "work_from_entropy": -0.0204241716,
+          "work_from_fisher": -0.0204234886,
+          "work_from_information": -0.0204233699,
+          "work_from_frozen": -0.0204247178
+        },
+        {
+          "s": 8,
+          "t": 0,
+          "information": 2.1374e-06,
+          "frozen_rate": 2.1374e-06,
+          "work_from_entropy": -0.0204243412,
+          "work_from_fisher": -0.0204238358,
+          "work_from_information": -0.0204237472,
+          "work_from_frozen": -0.020424748
+        },
+        {
+          "s": 11,
+          "t": 0,
+          "information": 1.5545e-06,
+          "frozen_rate": 1.5545e-06,
+          "work_from_entropy": -0.0204244783,
+          "work_from_fisher": -0.0204241148,
+          "work_from_information": -0.0204240506,
+          "work_from_frozen": -0.0204247724
+        }
+      ]
+    },
+    "held": {
+      "direction": [
+        "11/15",
+        "-4/5",
+        "1/15"
+      ],
+      "work": "-25/3672",
+      "norm": "681423/500000000",
+      "fisher_error": "227141/10912000000",
+      "information_error": "20928090317/886327200000000",
+      "frozen_error": "227141/91378125000",
+      "entropy_error": "80306470785131/3100000000000000000",
+      "checks": [
+        {
+          "s": 3,
+          "t": 0,
+          "information": 5.6994e-06,
+          "frozen_rate": 5.6994e-06,
+          "work_from_entropy": -0.0068078222,
+          "work_from_fisher": -0.0068073397,
+          "work_from_information": -0.0068072587,
+          "work_from_frozen": -0.0068081979
+        },
+        {
+          "s": 6,
+          "t": 0,
+          "information": 2.8498e-06,
+          "frozen_rate": 2.8498e-06,
+          "work_from_entropy": -0.0068080569,
+          "work_from_fisher": -0.0068078287,
+          "work_from_information": -0.0068077891,
+          "work_from_frozen": -0.0068082392
+        },
+        {
+          "s": 8,
+          "t": 0,
+          "information": 2.1374e-06,
+          "frozen_rate": 2.1374e-06,
+          "work_from_entropy": -0.0068081136,
+          "work_from_fisher": -0.0068079448,
+          "work_from_information": -0.0068079152,
+          "work_from_frozen": -0.0068082493
+        },
+        {
+          "s": 11,
+          "t": 0,
+          "information": 1.5545e-06,
+          "frozen_rate": 1.5545e-06,
+          "work_from_entropy": -0.0068081594,
+          "work_from_fisher": -0.006808038,
+          "work_from_information": -0.0068080166,
+          "work_from_frozen": -0.0068082574
+        }
+      ]
+    }
+  }
+}
