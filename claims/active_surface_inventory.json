@@ -1,7 +1,7 @@
 {
   "schema": "oph.active_surface_inventory.v1",
   "generator": "tools/check_axiom_consistency.py --inventory",
-  "surface_count": 5232,
+  "surface_count": 5234,
   "entry_surfaces": [
     "README.md",
     "README_FR.md",
@@ -15541,6 +15541,11 @@
       "allowlisted": false
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/experiments/enclosing_survey/MATCHED.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
       "path": "model/candidate_laws/reciprocal_seam/openwave/experiments/enclosing_survey/PRICES.md",
       "glob": "model/**/*.md",
       "allowlisted": false
@@ -15552,6 +15557,11 @@
     },
     {
       "path": "model/candidate_laws/reciprocal_seam/openwave/experiments/enclosing_survey/SLOPES.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/experiments/enclosing_survey/resolved/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },
