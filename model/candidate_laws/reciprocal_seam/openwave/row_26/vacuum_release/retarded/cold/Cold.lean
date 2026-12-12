@@ -77,3 +77,38 @@ assert_no_sorry tolerance
 
 end
 end ReciprocalSeam.Cold
+
+namespace ReciprocalSeam.Cold
+noncomputable section
+set_option autoImplicit false
+
+/-- In the three uniform sectors an upward transfer x from lowest to
+middle and y from middle to highest has the following change in work
+and in the active electric term. A direct jump uses x=y. -/
+theorem upward (s h x y : ℝ) (hs : 1 < s) (hh : h*s = 1)
+    (hx : 0 ≤ x) (hy : 0 ≤ y) :
+    let work := (s+1)*x/2+(s-1)*y/2
+    let active := (s-h)*(x+y)/2
+    (1-h)*work ≤ active ∧ active ≤ (1+h)*work := by
+  have hp : 0 < h := by
+    by_contra! bad
+    nlinarith [mul_nonpos_of_nonpos_of_nonneg bad (show 0 ≤ s by linarith)]
+  have ha : 0 < 1-h := by nlinarith
+  dsimp
+  constructor
+  · have r := mul_nonneg ha.le hy
+    linear_combination -((x+y)/2) * hh + r
+  · have r := mul_nonneg (show 0 ≤ 1+h by linarith) hx
+    linear_combination -((x+y)/2) * hh + r
+
+/-- The mean energy of this endpoint lottery equals that of the middle
+line. Its active electric term is positive for 0 < h < 1. -/
+theorem sameMean (s h : ℝ) (hh : h*s=1) :
+    (1-h)/2*((33-s)/2)+(1+h)/2*((33+s)/2) = 17 ∧
+    (1-h)/2*(-(s-h)/2)+(1+h)/2*((s-h)/2) = (1-h^2)/2 := by
+  constructor <;> linear_combination hh/2
+
+assert_no_sorry upward
+assert_no_sorry sameMean
+end
+end ReciprocalSeam.Cold

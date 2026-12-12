@@ -13,7 +13,7 @@ Keep the source, paired comparison counts and units of the [cold
 test](../NOTE.md). No material tag is needed. Each face pair compares
 its reconstructed magnetic difference $X=z_f-z_g$ on fresh copies.
 Let $V_j$ be the variance of its $j$th forward difference over free
-field comparisons immediately after record $T$. Use separate copies for
+field comparisons after all drives cease at record $T$. Use separate copies for
 each quadrature. No joint measurement of noncommuting records is required.
 
 * For $V_0$ pool the magnetic readings at $T$.
@@ -70,6 +70,31 @@ coefficient. Rotating the pair changes the result from $u/2$ to
 $(u+3v)/8$. The second hand eliminates the reused magnetic variance.
 The radial agreement alone adds no independent evidence of time dilation.
 
+A check of the smaller terms uses the scaled kernel
+$l/f+s(f+it)$ in the [magnetic calculation](../dual/NOTE.md), with
+$s=p_\perp-l$. Its first two derivatives are
+$t l/f^3+s(i-t/f)$ and $3l/f^5-(2l+s)/f^3$. Integrate the imaginary
+part of each square using the same common regulator as for the pole.
+The even powers give
+$\int_0^\infty\Im f^{-2n}\,dt=\pi\binom{2n-2}{n-1}/(2\cdot4^{n-1})$
+by differentiating the simple pole. The cross term with $i$ in the
+first derivative integrates to $-2s(l+s)$ by the endpoint differences
+of $1/f$ and $f$. The integrals are therefore
+$-\pi l^2/16+(\pi/2-2)s(l+s)$ and
+$\pi(27l^2/256-3ls/16+3s^2/16)$. Average the six source axes. With
+$H$ the magnetic coefficient before its angular factor and $\alpha$
+the angle of the queried pair to the radial direction, this gives
+
+$$
+ e_j\sim H\frac{V_0}{V_j}\frac{c^{2j}}{R^{1+2j}}
+ (a_j\cos^2\alpha+b_j\sin^2\alpha),\qquad
+ (a_1,b_1)=(-1/8,1-4/\pi),\quad(a_2,b_2)=(123/128,3/8).
+$$
+
+The fine-grid differences from these terms stay below 0.163% and
+0.384% respectively across both waits, all 14 radii and all three
+angular comparisons.
+
 ## A separate marked signal
 
 At the same end of the preparation park matter and launch opposite unit
@@ -98,7 +123,8 @@ Use the long-wave branch in the same observer labels and schedule. Its
 speed is unchanged in every direction since the entire marked response
 above is unchanged. This statement concerns a free pilot with no
 material contacts during propagation. Under a common static metric with
-zero shift, write the lapse variation relative to infinity as $\nu/R$.
+zero shift, assume paired counts give one common time coordinate up to a
+source-independent scale. The paired counts alone do not imply this. Write the lapse variation relative to infinity as $\nu/R$.
 The fractional radial travel-time change per pitch in those labels
 would be $(u/2-\nu)/R$ to first order by the null condition. Thus
 

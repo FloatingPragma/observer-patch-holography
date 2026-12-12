@@ -53,3 +53,22 @@ def test_flash():
     assert radial["peak"][0] == 37 and result["extra_pitch"]["peak"][0] == 39
     np.testing.assert_allclose(radial["trace"][0][13], 1 / (3 * 9**12), rtol=2e-15)
     assert not result["extra_pitch"]["trace"][0][13]
+
+
+def test_variance_coefficients():
+    data = json.loads((c.HERE / "readings.json").read_text())
+    for case in data["fine"]:
+        v = case["variance"]
+        H = c.CHARGE**2 * np.pi * c.mesh.K**2 / (2 * c.mesh.C * v[0])
+        for j, (a, b, bound) in enumerate(
+            [(-1 / 8, 1 - 4 / np.pi, 0.00163), (123 / 128, 3 / 8, 0.00384)], start=1
+        ):
+            expected = (
+                H
+                * v[0]
+                / v[j]
+                * c.mesh.C ** (2 * j)
+                / c.RADII[:, None].astype(float) ** (2 * j + 1)
+                * np.array([a, (a + 3 * b) / 4, (a + b) / 2])
+            )
+            assert np.max(abs(np.array(case["change"][j]) / expected - 1)) < bound

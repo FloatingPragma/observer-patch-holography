@@ -11,6 +11,11 @@ It transfers well from one charge to the other. Its leading effect on
 a round fixed-volume survey cancels. Compare the [magnetic survey](dual/NOTE.md),
 which uses different records.
 
+On a [stationary source family](source/NOTE.md), a local charge kick
+predicts the pooled magnetic shell response within 0.055% at both waits.
+The [two rates and the marked signal](ticks/NOTE.md) test whether this
+can be the proper geometry of the same observers.
+
 ## What A and B do
 
 These are prospective simulated means on the regular Reciprocal Seam
