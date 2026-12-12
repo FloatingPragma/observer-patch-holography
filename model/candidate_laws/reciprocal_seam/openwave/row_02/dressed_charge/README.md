@@ -1,5 +1,11 @@
 # What the observer's scale reads with the electric field attached
 
+[Two neighbours recover the line from simultaneous electric changes](WEAK_COINCIDENCE.md) at 3.41750 to 3.42014 neutral exchange units. A timed measurement also distinguishes an interfering preparation from its dephased mixture.
+
+[A pulse on every negative charge](WEAK_KICK.md) costs less work on the angular line than on either reference. This rules out an unchanged reference plus a positive free recoil on that plate.
+
+[Exchanging two weighed preparations](WEAK_STAR.md) gives opposite order signs in different joint angular sectors. Identical inputs give plus on this route. Copying the first current removes the interference.
+
 [Reversing two charge probes](WEAK_MOMENT.md) gives a spin-half interference pattern across all five copies at the minimum angular price. For perpendicular probes the bright fraction changes from zero to 95% when A omits the middle line selection.
 
 [The full frequency survey](WEAK_SURVEY.md) finds the same angular line without setting a final energy window. After three sharp orders the first peak also contains more than twice as many quartet readings as doublet readings. The intermediate singlet selection removes the quartet.
