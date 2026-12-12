@@ -1,0 +1,5 @@
+# One aperture, several release times
+
+Before evaluating the signal, fix the [groups, windings, two waits and seven positions](../DESIGN.md). Give the source one weak exposure on every incident contact at its opening and no further instructions. The receivers repeat the parked trial on fresh copies. For each lag from zero to the selected wait they subtract their isolated phase, stop every mean by the nearest work test, then release the entire inventory. Record all landing counts.
+
+Predict the weighted sum of the derivatives of those initial accelerations. Use exactly the previous schedule evaluated at wait minus lag as the weight. The zero of the source clock now removes the initial source detuning. The receiver phase is evaluated at the actual lag. The leading inward coefficient should equal the independently scanned one in [SCANS.md](../SCANS.md), including the doubled source and the sign reversal at fixed kick inertia. Check each fixed-lag signal too, so that cancellation or reversal inside the sum is visible. Compare a second field period and the earlier repeated aperture. No sustained force is inferred from adding different trials.

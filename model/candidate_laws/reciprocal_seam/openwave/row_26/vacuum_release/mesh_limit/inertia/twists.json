@@ -1,0 +1,313 @@
+{
+  "counter": 1000000000000,
+  "sources": {
+    "middle": {
+      "low": [
+        3269742911206,
+        3629935727802,
+        3629935727802,
+        3269742911206
+      ],
+      "high": [
+        3329775047305,
+        3644943761826,
+        3644943761826,
+        3329775047305
+      ],
+      "gap": 0.060032136099,
+      "susceptibility": 0.9605141776
+    },
+    "red_lower": {
+      "low": [
+        4419957151868,
+        4479989287967,
+        4479989287967,
+        4419957151868
+      ],
+      "high": [
+        4459978575934,
+        4489994643983,
+        4489994643983,
+        4459978575934
+      ],
+      "gap": 0.040021424066,
+      "susceptibility": 0.6403427851
+    },
+    "red_blue": {
+      "low": [
+        4419957151868,
+        4419957151868,
+        4419957151868,
+        4419957151868
+      ],
+      "high": [
+        4459978575934,
+        4459978575934,
+        4459978575934,
+        4459978575934
+      ],
+      "gap": 0.040021424066,
+      "susceptibility": 0.0
+    }
+  },
+  "probes": {
+    "lower_ring": {
+      "uniform": [
+        540950191344,
+        402538952670,
+        540950191344,
+        402538952670
+      ],
+      "susceptibility": 8.4084827494,
+      "coefficient": {
+        "middle": 2.108917999e-06,
+        "red_lower": 1.405945333e-06,
+        "red_blue": 0.0
+      }
+    },
+    "lower_triple": {
+      "uniform": [
+        402538952670,
+        356401873112,
+        402538952670,
+        356401873112
+      ],
+      "susceptibility": 2.8028275831,
+      "coefficient": {
+        "middle": 7.02972666e-07,
+        "red_lower": 4.68648444e-07,
+        "red_blue": 0.0
+      }
+    },
+    "lower_peaked": {
+      "uniform": [
+        367936143002,
+        344867603223,
+        367936143002,
+        344867603223
+      ],
+      "susceptibility": 1.4014137916,
+      "coefficient": {
+        "middle": 3.51486333e-07,
+        "red_lower": 2.34324222e-07,
+        "red_blue": 0.0
+      }
+    },
+    "lower_pair": {
+      "uniform": [
+        333333333333,
+        333333333333,
+        333333333333,
+        333333333333
+      ],
+      "susceptibility": 0.0,
+      "coefficient": {
+        "middle": 0.0,
+        "red_lower": 0.0,
+        "red_blue": 0.0
+      }
+    },
+    "colour_ring": {
+      "uniform": [
+        553883273809,
+        517124950396,
+        443608303571,
+        406849980158
+      ],
+      "susceptibility": 0.9924747322,
+      "coefficient": {
+        "middle": 2.48920987e-07,
+        "red_lower": 1.65947325e-07,
+        "red_blue": 0.0
+      }
+    },
+    "colour_triple": {
+      "uniform": [
+        406849980158,
+        394597205688,
+        370091656746,
+        357838882275
+      ],
+      "susceptibility": 0.3308249106,
+      "coefficient": {
+        "middle": 8.2973662e-08,
+        "red_lower": 5.5315775e-08,
+        "red_blue": 0.0
+      }
+    },
+    "colour_peaked": {
+      "uniform": [
+        370091656746,
+        363965269510,
+        351712495040,
+        345586107804
+      ],
+      "susceptibility": 0.1654124554,
+      "coefficient": {
+        "middle": 4.1486831e-08,
+        "red_lower": 2.7657887e-08,
+        "red_blue": 0.0
+      }
+    },
+    "colour_pair": {
+      "uniform": [
+        333333333333,
+        333333333333,
+        333333333333,
+        333333333333
+      ],
+      "susceptibility": 0.0,
+      "coefficient": {
+        "middle": 0.0,
+        "red_lower": 0.0,
+        "red_blue": 0.0
+      }
+    },
+    "vacancy_ring": {
+      "uniform": [
+        555555555556,
+        555555555556,
+        555555555556,
+        555555555556
+      ],
+      "susceptibility": 0.0,
+      "coefficient": {
+        "middle": 0.0,
+        "red_lower": 0.0,
+        "red_blue": 0.0
+      }
+    },
+    "vacancy_triple": {
+      "uniform": [
+        407407407407,
+        407407407407,
+        407407407407,
+        407407407407
+      ],
+      "susceptibility": 0.0,
+      "coefficient": {
+        "middle": 0.0,
+        "red_lower": 0.0,
+        "red_blue": 0.0
+      }
+    },
+    "vacancy_peaked": {
+      "uniform": [
+        370370370370,
+        370370370370,
+        370370370370,
+        370370370370
+      ],
+      "susceptibility": 0.0,
+      "coefficient": {
+        "middle": 0.0,
+        "red_lower": 0.0,
+        "red_blue": 0.0
+      }
+    },
+    "vacancy_pair": {
+      "uniform": [
+        333333333333,
+        333333333333,
+        333333333333,
+        333333333333
+      ],
+      "susceptibility": 0.0,
+      "coefficient": {
+        "middle": 0.0,
+        "red_lower": 0.0,
+        "red_blue": 0.0
+      }
+    }
+  },
+  "held_sha256": "37c2cde7b0253027fb929bf0341b6c0143106329204c831bb29cc628ebb8a108",
+  "comparison_per_work": {
+    "lower": [
+      {
+        "pos": [
+          16,
+          0
+        ],
+        "prediction": 1.372258505e-07,
+        "compared": 1.348103271e-07,
+        "ratio": 0.98239746
+      },
+      {
+        "pos": [
+          32,
+          0
+        ],
+        "prediction": 3.43064626e-08,
+        "compared": 3.38522081e-08,
+        "ratio": 0.98675892
+      },
+      {
+        "pos": [
+          16,
+          16
+        ],
+        "prediction": 4.57419502e-08,
+        "compared": 4.59240274e-08,
+        "ratio": 1.00398053
+      }
+    ],
+    "colour": [
+      {
+        "pos": [
+          16,
+          0
+        ],
+        "prediction": 1.61971182e-08,
+        "compared": 1.59947035e-08,
+        "ratio": 0.98750304
+      },
+      {
+        "pos": [
+          32,
+          0
+        ],
+        "prediction": 4.0492796e-09,
+        "compared": 3.9975489e-09,
+        "ratio": 0.98722472
+      },
+      {
+        "pos": [
+          16,
+          16
+        ],
+        "prediction": 5.3990394e-09,
+        "compared": 5.4253709e-09,
+        "ratio": 1.00487708
+      }
+    ],
+    "rotated": [
+      {
+        "pos": [
+          16,
+          0
+        ],
+        "prediction": 1.61971182e-08,
+        "compared": 1.59566957e-08,
+        "ratio": 0.98515646
+      },
+      {
+        "pos": [
+          32,
+          0
+        ],
+        "prediction": 4.0492796e-09,
+        "compared": 3.9972132e-09,
+        "ratio": 0.98714183
+      },
+      {
+        "pos": [
+          16,
+          16
+        ],
+        "prediction": 5.3990394e-09,
+        "compared": 5.4262099e-09,
+        "ratio": 1.00503247
+      }
+    ]
+  }
+}

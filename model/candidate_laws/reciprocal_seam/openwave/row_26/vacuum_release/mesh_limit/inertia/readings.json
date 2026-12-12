@@ -1,0 +1,429 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "seed": 2026120113,
+  "level": 4,
+  "manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "archive_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+  "geometry_sha256": "24842608fc16b15a07c30775481cce87e536477c95830f2d223fb9f66e8a63cc",
+  "station": 21,
+  "owners": [
+    228,
+    248,
+    200,
+    20,
+    52,
+    40
+  ],
+  "held_faces": [
+    4,
+    9,
+    43
+  ],
+  "loop_costs": [
+    2.62872884488,
+    2.62872896355,
+    2.6287305841,
+    2.62872884488,
+    2.6287305841,
+    2.6287305841,
+    2.62872884488,
+    2.62872896355,
+    2.6287305841,
+    2.62872884488,
+    2.62872540805,
+    2.62872896355,
+    2.62872884488,
+    2.62872540805,
+    2.62872540805,
+    2.62872884488,
+    2.62872896355,
+    2.62872540805
+  ],
+  "counter": 1000000000000,
+  "results": [
+    {
+      "tag": 0,
+      "opening": "ring",
+      "uniform_ports": [
+        555555555556,
+        127572016461
+      ],
+      "signed_kicks": [
+        [
+          384900179460,
+          192450089730
+        ],
+        [
+          -384900179460,
+          -192450089730
+        ]
+      ],
+      "inverse_inertia": 0.16666666667,
+      "inferred_scale": 0.0,
+      "inferred_correlation": 1.0,
+      "cone_coefficient": 0.0,
+      "predicted": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "direct": [
+        -0.0,
+        -0.0,
+        -0.0
+      ]
+    },
+    {
+      "tag": 0,
+      "opening": "triple",
+      "uniform_ports": [
+        407407407407,
+        127572016461
+      ],
+      "signed_kicks": [
+        [
+          256600119640,
+          128300059820
+        ],
+        [
+          -256600119640,
+          -128300059820
+        ]
+      ],
+      "inverse_inertia": 0.11111111111,
+      "inferred_scale": 0.0,
+      "inferred_correlation": 0.33333333,
+      "cone_coefficient": 0.0,
+      "predicted": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "direct": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "tag": 0,
+      "opening": "peaked",
+      "uniform_ports": [
+        370370370370,
+        127572016461
+      ],
+      "signed_kicks": [
+        [
+          256600119640,
+          128300059820
+        ],
+        [
+          -256600119640,
+          -128300059820
+        ]
+      ],
+      "inverse_inertia": 0.11111111111,
+      "inferred_scale": 0.0,
+      "inferred_correlation": 0.16666667,
+      "cone_coefficient": 0.0,
+      "predicted": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "direct": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "tag": 0,
+      "opening": "pair",
+      "uniform_ports": [
+        333333333333,
+        127572016461
+      ],
+      "signed_kicks": [
+        [
+          192450089730,
+          96225044865
+        ],
+        [
+          -192450089730,
+          -96225044865
+        ]
+      ],
+      "inverse_inertia": 0.08333333333,
+      "inferred_scale": 0.0,
+      "inferred_correlation": -0.0,
+      "cone_coefficient": -0.0,
+      "predicted": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "direct": [
+        0.0,
+        0.0,
+        -0.0
+      ]
+    },
+    {
+      "tag": 1,
+      "opening": "ring",
+      "uniform_ports": [
+        553900792917,
+        127276941059
+      ],
+      "signed_kicks": [
+        [
+          383941616420,
+          191972020649
+        ],
+        [
+          -383941616420,
+          -191972020649
+        ]
+      ],
+      "inverse_inertia": 0.1662522967,
+      "inferred_scale": 0.013888889,
+      "inferred_correlation": 1.0,
+      "cone_coefficient": 2.0019459e-05,
+      "predicted": [
+        6.554698e-06,
+        1.499057e-06,
+        5.51729e-07
+      ],
+      "direct": [
+        6.554697e-06,
+        1.499057e-06,
+        5.51729e-07
+      ]
+    },
+    {
+      "tag": 1,
+      "opening": "triple",
+      "uniform_ports": [
+        406855819861,
+        127276941059
+      ],
+      "signed_kicks": [
+        [
+          255961077613,
+          127981347099
+        ],
+        [
+          -255961077613,
+          -127981347099
+        ]
+      ],
+      "inverse_inertia": 0.11083486446,
+      "inferred_scale": 0.013888889,
+      "inferred_correlation": 0.33333333,
+      "cone_coefficient": 6.673153e-06,
+      "predicted": [
+        2.184899e-06,
+        4.99686e-07,
+        1.8391e-07
+      ],
+      "direct": [
+        2.184899e-06,
+        4.99686e-07,
+        1.8391e-07
+      ]
+    },
+    {
+      "tag": 1,
+      "opening": "peaked",
+      "uniform_ports": [
+        370094576597,
+        127276941059
+      ],
+      "signed_kicks": [
+        [
+          255961077613,
+          127981347099
+        ],
+        [
+          -255961077613,
+          -127981347099
+        ]
+      ],
+      "inverse_inertia": 0.11083486446,
+      "inferred_scale": 0.013888889,
+      "inferred_correlation": 0.16666667,
+      "cone_coefficient": 3.336576e-06,
+      "predicted": [
+        1.09245e-06,
+        2.49843e-07,
+        9.1955e-08
+      ],
+      "direct": [
+        1.09245e-06,
+        2.49843e-07,
+        9.1955e-08
+      ]
+    },
+    {
+      "tag": 1,
+      "opening": "pair",
+      "uniform_ports": [
+        333333333333,
+        127276941059
+      ],
+      "signed_kicks": [
+        [
+          191970808210,
+          95986010324
+        ],
+        [
+          -191970808210,
+          -95986010324
+        ]
+      ],
+      "inverse_inertia": 0.08312614835,
+      "inferred_scale": 0.013888889,
+      "inferred_correlation": -0.0,
+      "cone_coefficient": -0.0,
+      "predicted": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "direct": [
+        0.0,
+        0.0,
+        -0.0
+      ]
+    },
+    {
+      "tag": -3,
+      "opening": "ring",
+      "uniform_ports": [
+        541098665232,
+        125266974210
+      ],
+      "signed_kicks": [
+        [
+          376358554651,
+          188189974025
+        ],
+        [
+          -376358554651,
+          -188189974025
+        ]
+      ],
+      "inverse_inertia": 0.16297421037,
+      "inferred_scale": 0.125,
+      "inferred_correlation": 1.0,
+      "cone_coefficient": 0.000169609632,
+      "predicted": [
+        5.5611704e-05,
+        1.2711332e-05,
+        4.677756e-06
+      ],
+      "direct": [
+        5.5611703e-05,
+        1.2711331e-05,
+        4.677752e-06
+      ]
+    },
+    {
+      "tag": -3,
+      "opening": "triple",
+      "uniform_ports": [
+        402588443966,
+        125266974210
+      ],
+      "signed_kicks": [
+        [
+          250905703101,
+          125459982684
+        ],
+        [
+          -250905703101,
+          -125459982684
+        ]
+      ],
+      "inverse_inertia": 0.10864947358,
+      "inferred_scale": 0.125,
+      "inferred_correlation": 0.33333333,
+      "cone_coefficient": 5.6536544e-05,
+      "predicted": [
+        1.8537235e-05,
+        4.237111e-06,
+        1.559252e-06
+      ],
+      "direct": [
+        1.8537234e-05,
+        4.23711e-06,
+        1.559251e-06
+      ]
+    },
+    {
+      "tag": -3,
+      "opening": "peaked",
+      "uniform_ports": [
+        367960888650,
+        125266974210
+      ],
+      "signed_kicks": [
+        [
+          250905703101,
+          125459982684
+        ],
+        [
+          -250905703101,
+          -125459982684
+        ]
+      ],
+      "inverse_inertia": 0.10864947358,
+      "inferred_scale": 0.125,
+      "inferred_correlation": 0.16666667,
+      "cone_coefficient": 2.8268272e-05,
+      "predicted": [
+        9.268617e-06,
+        2.118555e-06,
+        7.79626e-07
+      ],
+      "direct": [
+        9.268617e-06,
+        2.118555e-06,
+        7.79625e-07
+      ]
+    },
+    {
+      "tag": -3,
+      "opening": "pair",
+      "uniform_ports": [
+        333333333333,
+        125266974210
+      ],
+      "signed_kicks": [
+        [
+          188179277325,
+          94094987013
+        ],
+        [
+          -188179277325,
+          -94094987013
+        ]
+      ],
+      "inverse_inertia": 0.08148710519,
+      "inferred_scale": 0.125,
+      "inferred_correlation": -0.0,
+      "cone_coefficient": -0.0,
+      "predicted": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "direct": [
+        0.0,
+        0.0,
+        -0.0
+      ]
+    }
+  ]
+}
