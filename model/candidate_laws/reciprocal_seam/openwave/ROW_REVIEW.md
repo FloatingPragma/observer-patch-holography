@@ -1,5 +1,12 @@
 # What the 31 OpenWave grades measure
 
+## Can one ordinary preparation carry both charge patterns?
+
+* **04 · Demonstrated on the radiative packet, expected ⚠️.** [Local electric impulses](row_04/local_input/README.md) supply an independent comparison of the two charge locations. A hidden rotation changes the kicked signal. A thirteen-count control alone can miss it. The calibrated ports and reversal remain supplied.
+* **13 · Partial, expected ⚠️.** [Two ordinary services](row_13/field_tags/README.md) retain every outcome. All three charge and colour groups are recovered without delivery bookings. An independent check finds only one of 584 nonempty changes per outcome could preserve untouched gradients. Its half-unit cost rules it out under exact field isolation. A [zero-cost control](row_13/field_tags/control/README.md) disconnects even with all unequal moves expensive. Broader isolation and light flavour identity remain open.
+* **14 · Partial, expected 🚧.** The half unit comes entirely from the companion contact on this common opening. On [other prepared releases](row_14/sharp_reference/README.md) a distant normalized return with nonnegative station prices gives higher positive field work. The station convention and omitted stock costs matter for isolated ordering.
+* **23 · Partial, expected 🚧.** The [first active charge](row_23/dynamic_scale/README.md) is more costly than the cheapest closed star. The calibrated variations in another pair’s work disappear without the reversal. Preparation cost and intrinsic running are separate questions.
+
 ## What can a distant pair tell about a prepared source?
 
 * **04 · Demonstrated on the radiative packet, expected ⚠️.** The [local comparison](row_04/local_copies/README.md) at 52–56 reproduces the two-copy result. The purity bound is 98.425%. An extra quantum changes the covariance even when every mean agrees. Source reset, repeated trials and moment calibration remain supplied.

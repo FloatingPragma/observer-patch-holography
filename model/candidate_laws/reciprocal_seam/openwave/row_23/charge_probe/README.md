@@ -1,5 +1,7 @@
 # Can two charge records detect a change of the travelling modes?
 
+**[Does the cheapest active charge change another pair’s price?](../dynamic_scale/README.md)** Four charge placements attain the lowest stationary field cost for an ordinary opening, 0.202919. At a common time resolution two of the four responses fall below half strength. The extra variation requires reversing the opening coherently. Recording the charge location removes it. The threshold identifies an eligible preparation. Intrinsic running remains open.
+
 **A local charge comparison detects a change that leaves every vacuum reading at the pair unchanged.** The two holders let a double and vacancy form two singles. After a free wait they try to undo that opening. Use the vacuum on one bank and a random one-quantum input on another. The two return signals together test every direction in the 26 travelling modes for a difference in how they propagate at the two charge locations. This requires the lossless linear comparison stated below.
 
 The registered calculation gives **no such difference**. A second, frequency-resolved test measures the strength of the impulse itself. After calibrating the incident wave, that strength is constant. Moving a single balancing colour reverses the signs of all three stationary charge beats while preserving this result on every line. None of those beats identifies a universal onset.

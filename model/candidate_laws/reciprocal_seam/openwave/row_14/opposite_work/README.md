@@ -1,5 +1,7 @@
 # Can the nine be weighed after subtracting their opposite partner?
 
+**[Which energy orders survive a distant return?](../sharp_reference/README.md)** For the earlier prepared releases the neutral field costs one third. The least positive price rises from 0.314081 at three contacts to 0.371930 at four when the balancing response is normalized and each station price is nonnegative. With those conditions a distant return gives a higher positive field price. A price per stock and a signed offset can still reverse the mass order.
+
 **The same booked exchange changes from −0.171012 to +0.256984 when only the opposite partner changes.** Balanced calibration copies predict the switch. Four complete prices also give a nonzero interaction with neither side assigned a separate energy.
 
 The partner and its interaction can be removed exactly **for each specified reference**. Two rules that treat all stations alike and square a sign-reversing response give opposite orders. Minimizing the average assigned price at the 80 stations makes the neutral nine cost 0.066892 more on layout 9. Minimizing the largest station price makes them cost 0.234450 less. Both reproduce every paired reading, with zero added price per signed charge.

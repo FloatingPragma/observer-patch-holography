@@ -1,5 +1,10 @@
 # Reciprocal Seam OpenWave row programme
 
+## Can the colour comparison and the local price be forced?
+
+1. **13 and 14.** Start from the [two ordinary repairs](row_13/field_tags/README.md). Remove the supplied colour grouping and retain every reference outcome. Check the five signed exchanges by the measured tags alone. Determine which [wider gates](row_13/field_tags/isolation/README.md) can arise from the process and whether an independent transferred momentum fixes a [rest reference](row_14/sharp_reference/README.md). The half unit on the companion contact by itself cannot do so.
+2. **04 and 23.** The [single kick](row_04/local_input/README.md) detects changes hidden from an empty input. Test whether an [active source](row_23/dynamic_scale/README.md) can make the same comparison without an observer reversing its opening. Require an independent result for the onset and keep the recorded-location control.
+
 ## Which comparison separates the remaining alternatives?
 
 1. **13 and 14.** Start with the [identified releases](row_13/sharp_floor/README.md) and the control moving 7 to 5. Compare recoil on the same inventory after all preparation bookings stop. Require a record of motion with the same five colour comparisons and a common momentum and clock calibration. Check which [assigned cost](row_14/opposite_work/README.md), if either, predicts it.
