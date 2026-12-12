@@ -1,5 +1,7 @@
 # Does a public launch need a private instruction?
 
+**[Can two ordinary openings produce a joint signal on their own?](../two_returns/README.md)** At count 20,857 ask one pair where its charge is and the other to try to undo its opening. Swap the questions on fresh copies. On vacuum the two signed products sum to 1.9524. Mixtures of independent contact readings reach at most 1 with the calibrated instruments. Over both orientations and 27 incident preparations, simulated counts give a 99% lower confidence bound of 95.4% for overlap with a maximally entangled pair. The separate radiation check needs a precise pointer and a pause at the source during detection. This leaves the question of free material motion open.
+
 **No, if 32 and 70 can compare the two outcomes coherently at the end.** On fresh copies, 52 and 56 make electric comparisons during eleven consecutive local records. All eight ages from release through 262145 violate a bound obeyed by every mixture of independent charge and radiation preparations on the calibrated split below. Copying the location and sending exactly the right pulse at exactly the right time leaves every distant reading unchanged. It erases the return contrast at home.
 
 The [longer receiver test](../ordinary_signal/README.md) also identifies the pulse. With its tighter error requirement, the weight of a separable replacement in **any convex decomposition** of the returned joint preparation is below **0.0187%** at each tested age. This is a limit on that class of explanations. It is not a count of tracked particles.

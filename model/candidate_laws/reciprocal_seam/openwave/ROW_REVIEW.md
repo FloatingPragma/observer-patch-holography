@@ -1,5 +1,12 @@
 # What the 31 OpenWave grades measure
 
+## What do the two returns, matched routes and directional controls establish?
+
+* **04 · Demonstrated on the radiative packet, expected ⚠️.** [Two local questions](row_04/two_returns/README.md) detect a joint signal at a wait fixed by the stationary work. Independent seam and face recurrence reproduced the signs. The simultaneous simulated lower bound on Bell-pair fidelity exceeds 95.40%. A separate radiation test requires a calibrated phase pointer and holding the restored opening out of service during detection. This adds no evidence for free motion of material stocks.
+* **13 · Partial, expected ⚠️.** [Identical bookings](row_13/relocation_work/README.md) can restore or dissolve a group for no additional field work after staging. Seven staging routes have a positive cost. Six neutral handovers keep all identifications. Positive groups have no such spare at fixed charge locations. Reversing the detector payment leaves the answer unchanged.
+* **14 · Partial, expected 🚧.** [One receiver](row_14/relative_motion/README.md) sees the directional signal change sign. On the eight tested material alternatives the free phase excludes a nonzero conserved, reversal-odd reading under the stated conjugation. The conclusion leaves room for finite-window recoil with additional records or boundaries.
+* **23 · Partial, expected 🚧.** [One bit of the work reading](row_23/delayed_work/README.md) avoids sensitivity to a rare large bill. With protected settings the test rejects a planted increase on 26, 14 and 11 lines at the three specified precisions. These counts check resolution. All calibrated gains on the law agree with one.
+
 ## Which readings separate the alternatives?
 
 * **04 · Demonstrated on the radiative packet, expected ⚠️.** At eight ages the [source return and distant products](row_04/public_signal/README.md) exclude mixtures of independent address and radiation outputs. A separate calculation using the recorded coefficients confirms a minimum margin above 0.000000120. The output must stay on the calibrated two addresses until the terminal choice. A coherent reconstruction could pass.

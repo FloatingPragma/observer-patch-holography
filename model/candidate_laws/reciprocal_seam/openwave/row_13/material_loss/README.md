@@ -1,5 +1,7 @@
 # Can a local material price charge for losing a constituent?
 
+**[Does losing the neutral member cost more than moving it?](../relocation_work/README.md)** After staging, use the same booked contacts in two orders. One ending restores the three groups. The other loses a member. Both cost zero extra field work. In six neutral cases a spare can replace a departing member and every identification passes. The positive preparation has no spare at fixed charge locations. A detector can pay 38 work units on learning the outcome. Reversing that payment preserves the group readings, so it cannot establish a breakup price.
+
 **One booked swap can destroy all three-group assignments without changing any field-only reading.** This happens on half of the ordinary opening outcomes on each of [A, B and C](../isolated_groups/README.md). The colour correlations survive. In a second comparison even a different material price at each site or contact cannot make loss uniformly costlier than intact relocation. One comparison across **three contacts** resolves what all smaller material regions miss.
 
 [Replay](measure.py) · [Outcomes and routes](result.json) · [Independent local distributions](test_loss.py)

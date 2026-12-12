@@ -1,5 +1,10 @@
 # Reciprocal Seam OpenWave row programme
 
+## Where can the next measurement discriminate?
+
+1. **04 and 23.** On the [same two active openings](row_04/two_returns/README.md), determine how much of the radiative comparison a receiver can make **before** either source is reset. Keep an uncontrolled reopening after the terminal choice as a control. Compare the measured joint phase with [bounded work readings](row_23/delayed_work/README.md) when the work reference comes from a local clock. A scale effect must survive this calibration.
+2. **13 and 14.** At fixed charge locations a [silent handover](row_13/relocation_work/README.md) preserves identification only on the neutral preparation. Test whether carrying the same tag through a joint displacement of the charged and neutral records forces a different work bill. Use a boundary current on a finite interval and account for the momentum of the balancing reference. The [directional obstruction](row_14/relative_motion/README.md) rules out an exactly conserved signed direction on the eight-sector closed comparison under its specified reversal.
+
 ## Which comparison would close another premise?
 
 1. **13 and 14.** Test a measured work debit for loss using the [two reports three contacts apart](row_13/material_loss/README.md). Compare intact relocation with identical booking costs on both outcomes. Do not fit a local penalty to only one outcome. Include the [price controls](row_14/independent_offset/README.md) and a calibration that distinguishes full turns. For the isolated mass question seek a momentum dependence at fixed inventory. A constant per charge changes rest assignments but cancels in a difference at two momenta.
