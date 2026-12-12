@@ -36,7 +36,7 @@ $$
 
 The three probabilities of port zero are $(1+\sqrt2\cos(\delta+2\pi k/3))^2/6$. The two other ports cyclically permute them. The [calculation](compare.py) propagates the three arms and checks total probability one, the second register and the two-successive-click prediction $p_k^2$. Rational Taylor bounds with integer square root enclosures place the ordered ratios in $[206.770315972,206.770315973]$ and $[3477.472837104,3477.472837105]$. This matches [OW-11](https://github.com/openwave-labs/openwave/blob/97a9d53da034414ddb7b8cc43d15f5793e7b7114/MODELS.md#L113) to its printed integers. The muon ratio still misses the [laboratory comparison](../../../particles/standard_model/charged_lepton_comparison/phase_test/README.md).
 
-| Tag | Port 0 | Port 1 | Port 2 | Neutral reference, port 0 | Minimum electric plus exchange work |
+| Tag | Port 0 | Port 1 | Port 2 | Neutral control at port 0 | Minimum electric plus exchange work |
 |---|---:|---:|---:|---:|---:|
 | 0 | .943621 | .000271 | .056108 | .955699 | 1.095489 |
 | 1 | .056108 | .943621 | .000271 | .042651 | 2.595489 |

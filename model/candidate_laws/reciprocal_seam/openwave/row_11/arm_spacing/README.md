@@ -2,7 +2,7 @@
 
 The [nine-site comparison](../arm_count/) gives the receiver at 1569394661 three labels with the same enclosed charge. The receiver could calibrate its work in two different ways. **Both fail on the central shortest-path trees of this camera.** How far the exclusion extends depends on how the receiver sets zero.
 
-| Proposed comparison | Necessary size for 1, 207, 3477 | Measured limit |
+| Electric work rule | Tree size required by the three target integers | Available links |
 |---|---:|---:|
 | Sharp electric lines, any common zero and positive unit | One path of at least 3,476 links | 188 from the central shortest-path trees, 376 for any other root in this component |
 | Same, allowing half a unit each way on 207 and 3477 | One path of at least 202 links | 188 on the central trees |
