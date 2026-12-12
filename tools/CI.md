@@ -36,7 +36,8 @@ A fast consistency check (seconds) goes into the `checks` job of `ci.yml`. A rep
 as a lane with its commands, environment, install profile and measured minutes; it runs nightly.
 `tools/test_ci_lanes.py` checks that every lane runs exactly once and that the paths it names exist. Experiment
 replays are covered by the tests in their own folder: do not add per-experiment steps to the workflows.
-A test that reads the Large Defect Collider checkout beside this repository carries `@pytest.mark.collider`; CI
+`model/conftest.py` imports a test written as a script again with its own folder on `sys.path` when it imports a
+neighbour by bare name. A test that reads the Large Defect Collider checkout beside this repository carries `@pytest.mark.collider`; CI
 has no such checkout and skips it.
 
 ## Custody pins
