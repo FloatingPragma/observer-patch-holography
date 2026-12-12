@@ -1,0 +1,117 @@
+{
+  "manifest": {
+    "release": "20261203-electric-seams-v1",
+    "manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+    "sphere_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+    "level": 4,
+    "seed": 2026120113
+  },
+  "source_bank": "star-response.json",
+  "fixed_single_stock_load": 5120,
+  "panels": {
+    "registered": [
+      {
+        "active": 2,
+        "sign_cases_including_repetitions": 65280,
+        "angular_mean": 0.002137072264,
+        "angular_mean_div_sqrt_k": 0.00151113829,
+        "within_sample_fraction_inward": 0.7262658228,
+        "weak_ground_mean": 2.895430508e-05,
+        "field_energy": 1.660444378,
+        "field_energy_per_active": 0.8302221891
+      },
+      {
+        "active": 8,
+        "sign_cases_including_repetitions": 114240,
+        "angular_mean": 0.006062373281,
+        "angular_mean_div_sqrt_k": 0.002143372629,
+        "within_sample_fraction_inward": 0.8022151899,
+        "weak_ground_mean": 0.0001158172203,
+        "field_energy": 6.641777513,
+        "field_energy_per_active": 0.8302221891
+      },
+      {
+        "active": 32,
+        "sign_cases_including_repetitions": 126480,
+        "angular_mean": 0.01311176139,
+        "angular_mean_div_sqrt_k": 0.002317853848,
+        "within_sample_fraction_inward": 0.8196202532,
+        "weak_ground_mean": 0.0004632688812,
+        "field_energy": 26.56711005,
+        "field_energy_per_active": 0.8302221891
+      },
+      {
+        "active": 128,
+        "sign_cases_including_repetitions": 129540,
+        "angular_mean": 0.02577684431,
+        "angular_mean_div_sqrt_k": 0.002278372676,
+        "within_sample_fraction_inward": 0.8132911392,
+        "weak_ground_mean": 0.001853075525,
+        "field_energy": 106.2684402,
+        "field_energy_per_active": 0.8302221891
+      },
+      {
+        "active": 256,
+        "sign_cases_including_repetitions": 130050,
+        "angular_mean": 0.03625599593,
+        "angular_mean_div_sqrt_k": 0.002265999746,
+        "within_sample_fraction_inward": 0.8085443038,
+        "weak_ground_mean": 0.00370615105,
+        "field_energy": 212.5368804,
+        "field_energy_per_active": 0.8302221891
+      }
+    ],
+    "full": [
+      {
+        "active": 2,
+        "sign_cases_including_repetitions": 65280,
+        "angular_mean": 0.001529341695,
+        "angular_mean_div_sqrt_k": 0.001081407883,
+        "within_sample_fraction_inward": 0.9905063291,
+        "weak_ground_mean": 1.476470568e-05,
+        "field_energy": 1.10618376,
+        "field_energy_per_active": 0.5530918801
+      },
+      {
+        "active": 8,
+        "sign_cases_including_repetitions": 114240,
+        "angular_mean": 0.004603515521,
+        "angular_mean_div_sqrt_k": 0.001627588521,
+        "within_sample_fraction_inward": 0.9952531646,
+        "weak_ground_mean": 5.905882274e-05,
+        "field_energy": 4.424735041,
+        "field_energy_per_active": 0.5530918801
+      },
+      {
+        "active": 32,
+        "sign_cases_including_repetitions": 126480,
+        "angular_mean": 0.01005690582,
+        "angular_mean_div_sqrt_k": 0.001777826575,
+        "within_sample_fraction_inward": 0.9984177215,
+        "weak_ground_mean": 0.000236235291,
+        "field_energy": 17.69894016,
+        "field_energy_per_active": 0.5530918801
+      },
+      {
+        "active": 128,
+        "sign_cases_including_repetitions": 129540,
+        "angular_mean": 0.02004655339,
+        "angular_mean_div_sqrt_k": 0.00177188173,
+        "within_sample_fraction_inward": 0.9984177215,
+        "weak_ground_mean": 0.0009449411638,
+        "field_energy": 70.79576065,
+        "field_energy_per_active": 0.5530918801
+      },
+      {
+        "active": 256,
+        "sign_cases_including_repetitions": 130050,
+        "angular_mean": 0.02816052336,
+        "angular_mean_div_sqrt_k": 0.00176003271,
+        "within_sample_fraction_inward": 0.996835443,
+        "weak_ground_mean": 0.001889882328,
+        "field_energy": 141.5915213,
+        "field_energy_per_active": 0.5530918801
+      }
+    ]
+  }
+}

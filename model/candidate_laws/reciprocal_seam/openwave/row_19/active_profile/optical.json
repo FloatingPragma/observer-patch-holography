@@ -1,0 +1,385 @@
+{
+  "inputs": {
+    "table1.dat": "86771a7f9f7af768ba7932dc57c6a9d81de16a287d98f4cd49bd2b4fb2a42c5c",
+    "table2.dat": "7d027e515441c6b4ebbf6aadee0327e6ad81156c4e8b151af2f6d62cb44c3962"
+  },
+  "reading": "residual physical bend at b minus b/c times residual physical bend at c",
+  "intervals": "one quoted speed uncertainty at fixed catalogue geometry and baryons",
+  "scope": "nonnegative spherical extra source, weak metric, negligible slip",
+  "selected": 37,
+  "jointly_feasible": 36,
+  "forced_negative": 0,
+  "forecasts": [
+    {
+      "name": "D564-8",
+      "impacts_kpc": [
+        1.53,
+        3.07
+      ],
+      "deep_rings": 6,
+      "absolute_inner_lower_mas": 3.52231265,
+      "sheet_free_upper_mas": 4.677675241
+    },
+    {
+      "name": "D631-7",
+      "impacts_kpc": [
+        3.59,
+        7.19
+      ],
+      "deep_rings": 16,
+      "infeasible_by_kpc": 0.45,
+      "required_at_least": 0.0,
+      "allowed_at_most": -9.2969775
+    },
+    {
+      "name": "DDO154",
+      "impacts_kpc": [
+        2.96,
+        5.92
+      ],
+      "deep_rings": 12,
+      "absolute_inner_lower_mas": 18.909209617,
+      "sheet_free_upper_mas": 14.803987966
+    },
+    {
+      "name": "DDO161",
+      "impacts_kpc": [
+        6.75,
+        13.37
+      ],
+      "deep_rings": 31,
+      "absolute_inner_lower_mas": 31.283521107,
+      "sheet_free_upper_mas": 21.746268021
+    },
+    {
+      "name": "DDO168",
+      "impacts_kpc": [
+        2.06,
+        4.12
+      ],
+      "deep_rings": 8,
+      "absolute_inner_lower_mas": 18.719244718,
+      "sheet_free_upper_mas": 19.561879547
+    },
+    {
+      "name": "DDO170",
+      "impacts_kpc": [
+        6.35,
+        12.33
+      ],
+      "deep_rings": 8,
+      "absolute_inner_lower_mas": 27.901721671,
+      "sheet_free_upper_mas": 22.547059572
+    },
+    {
+      "name": "F574-1",
+      "impacts_kpc": [
+        6.11,
+        12.6
+      ],
+      "deep_rings": 13,
+      "absolute_inner_lower_mas": 74.924342599,
+      "sheet_free_upper_mas": 71.14244132
+    },
+    {
+      "name": "KK98-251",
+      "impacts_kpc": [
+        1.57,
+        3.13
+      ],
+      "deep_rings": 15,
+      "absolute_inner_lower_mas": 5.202825131,
+      "sheet_free_upper_mas": 5.579129172
+    },
+    {
+      "name": "NGC0055",
+      "impacts_kpc": [
+        6.75,
+        13.5
+      ],
+      "deep_rings": 13,
+      "absolute_inner_lower_mas": 47.545966443,
+      "sheet_free_upper_mas": 42.966044713
+    },
+    {
+      "name": "NGC0247",
+      "impacts_kpc": [
+        7.53,
+        14.54
+      ],
+      "deep_rings": 26,
+      "absolute_inner_lower_mas": 69.239385636,
+      "sheet_free_upper_mas": 58.965359532
+    },
+    {
+      "name": "NGC0289",
+      "impacts_kpc": [
+        34.77,
+        71.12
+      ],
+      "deep_rings": 16,
+      "absolute_inner_lower_mas": 247.910842967,
+      "sheet_free_upper_mas": 212.061705853
+    },
+    {
+      "name": "NGC1003",
+      "impacts_kpc": [
+        15.36,
+        30.24
+      ],
+      "deep_rings": 28,
+      "absolute_inner_lower_mas": 108.378912904,
+      "sheet_free_upper_mas": 76.519951999
+    },
+    {
+      "name": "NGC2915",
+      "impacts_kpc": [
+        5.02,
+        10.04
+      ],
+      "deep_rings": 24,
+      "absolute_inner_lower_mas": 60.880426023,
+      "sheet_free_upper_mas": 58.787255664
+    },
+    {
+      "name": "NGC3109",
+      "impacts_kpc": [
+        3.1,
+        6.45
+      ],
+      "deep_rings": 25,
+      "absolute_inner_lower_mas": 29.869194993,
+      "sheet_free_upper_mas": 23.338022451
+    },
+    {
+      "name": "NGC3198",
+      "impacts_kpc": [
+        22.12,
+        44.08
+      ],
+      "deep_rings": 14,
+      "absolute_inner_lower_mas": 197.264581496,
+      "sheet_free_upper_mas": 139.621484316
+    },
+    {
+      "name": "NGC5585",
+      "impacts_kpc": [
+        5.48,
+        10.96
+      ],
+      "deep_rings": 9,
+      "absolute_inner_lower_mas": 62.154096126,
+      "sheet_free_upper_mas": 54.297997305
+    },
+    {
+      "name": "NGC6503",
+      "impacts_kpc": [
+        11.38,
+        23.5
+      ],
+      "deep_rings": 19,
+      "absolute_inner_lower_mas": 124.786850701,
+      "sheet_free_upper_mas": 89.227190903
+    },
+    {
+      "name": "UGC00128",
+      "impacts_kpc": [
+        26.28,
+        53.75
+      ],
+      "deep_rings": 22,
+      "absolute_inner_lower_mas": 163.18397605,
+      "sheet_free_upper_mas": 118.266474736
+    },
+    {
+      "name": "UGC00191",
+      "impacts_kpc": [
+        4.97,
+        9.98
+      ],
+      "deep_rings": 3,
+      "absolute_inner_lower_mas": 49.83890933,
+      "sheet_free_upper_mas": 50.784163182
+    },
+    {
+      "name": "UGC00634",
+      "impacts_kpc": [
+        9.01,
+        18.01
+      ],
+      "deep_rings": 4,
+      "absolute_inner_lower_mas": 88.418337188,
+      "sheet_free_upper_mas": 101.15899502
+    },
+    {
+      "name": "UGC00731",
+      "impacts_kpc": [
+        5.45,
+        10.91
+      ],
+      "deep_rings": 12,
+      "absolute_inner_lower_mas": 41.380880031,
+      "sheet_free_upper_mas": 37.361916146
+    },
+    {
+      "name": "UGC02259",
+      "impacts_kpc": [
+        4.07,
+        8.14
+      ],
+      "deep_rings": 8,
+      "absolute_inner_lower_mas": 64.704293739,
+      "sheet_free_upper_mas": 54.092804585
+    },
+    {
+      "name": "UGC03580",
+      "impacts_kpc": [
+        13.58,
+        27.06
+      ],
+      "deep_rings": 9,
+      "absolute_inner_lower_mas": 126.407414624,
+      "sheet_free_upper_mas": 93.994223941
+    },
+    {
+      "name": "UGC04278",
+      "impacts_kpc": [
+        3.46,
+        6.69
+      ],
+      "deep_rings": 25,
+      "absolute_inner_lower_mas": 41.884309675,
+      "sheet_free_upper_mas": 34.523712981
+    },
+    {
+      "name": "UGC05716",
+      "impacts_kpc": [
+        6.2,
+        12.37
+      ],
+      "deep_rings": 12,
+      "absolute_inner_lower_mas": 47.378215894,
+      "sheet_free_upper_mas": 37.48100425
+    },
+    {
+      "name": "UGC05764",
+      "impacts_kpc": [
+        1.81,
+        3.62
+      ],
+      "deep_rings": 10,
+      "absolute_inner_lower_mas": 25.556530207,
+      "sheet_free_upper_mas": 22.762099683
+    },
+    {
+      "name": "UGC06818",
+      "impacts_kpc": [
+        3.5,
+        6.98
+      ],
+      "deep_rings": 6,
+      "absolute_inner_lower_mas": 23.498138587,
+      "sheet_free_upper_mas": 34.855441883
+    },
+    {
+      "name": "UGC06930",
+      "impacts_kpc": [
+        8.72,
+        16.61
+      ],
+      "deep_rings": 6,
+      "absolute_inner_lower_mas": 77.070659051,
+      "sheet_free_upper_mas": 76.922738336
+    },
+    {
+      "name": "UGC07089",
+      "impacts_kpc": [
+        4.37,
+        9.16
+      ],
+      "deep_rings": 11,
+      "absolute_inner_lower_mas": 26.463076564,
+      "sheet_free_upper_mas": 29.920963306
+    },
+    {
+      "name": "UGC07399",
+      "impacts_kpc": [
+        3.07,
+        6.13
+      ],
+      "deep_rings": 6,
+      "absolute_inner_lower_mas": 88.2363218,
+      "sheet_free_upper_mas": 75.576481022
+    },
+    {
+      "name": "UGC07524",
+      "impacts_kpc": [
+        5.51,
+        10.69
+      ],
+      "deep_rings": 31,
+      "absolute_inner_lower_mas": 45.248655975,
+      "sheet_free_upper_mas": 37.599925122
+    },
+    {
+      "name": "UGC07603",
+      "impacts_kpc": [
+        2.05,
+        4.11
+      ],
+      "deep_rings": 7,
+      "absolute_inner_lower_mas": 32.204862339,
+      "sheet_free_upper_mas": 28.63936596
+    },
+    {
+      "name": "UGC08490",
+      "impacts_kpc": [
+        5.08,
+        10.15
+      ],
+      "deep_rings": 21,
+      "absolute_inner_lower_mas": 56.292661999,
+      "sheet_free_upper_mas": 48.161180623
+    },
+    {
+      "name": "UGC08837",
+      "impacts_kpc": [
+        2.09,
+        4.2
+      ],
+      "deep_rings": 8,
+      "absolute_inner_lower_mas": 6.642772909,
+      "sheet_free_upper_mas": 8.705870157
+    },
+    {
+      "name": "UGC09133",
+      "impacts_kpc": [
+        55.42,
+        108.31
+      ],
+      "deep_rings": 19,
+      "absolute_inner_lower_mas": 498.212170765,
+      "sheet_free_upper_mas": 341.486445167
+    },
+    {
+      "name": "UGC11820",
+      "impacts_kpc": [
+        7.91,
+        15.82
+      ],
+      "deep_rings": 10,
+      "absolute_inner_lower_mas": 47.347942197,
+      "sheet_free_upper_mas": 42.539133891
+    },
+    {
+      "name": "UGC12732",
+      "impacts_kpc": [
+        7.68,
+        15.4
+      ],
+      "deep_rings": 16,
+      "absolute_inner_lower_mas": 63.969269161,
+      "sheet_free_upper_mas": 50.199196387
+    }
+  ]
+}

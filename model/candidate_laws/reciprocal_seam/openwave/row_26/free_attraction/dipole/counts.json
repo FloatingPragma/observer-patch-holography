@@ -1,0 +1,60 @@
+{
+  "manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "release": "20261203-electric-seams-v1",
+  "addresses": [
+    4,
+    48,
+    7,
+    1032,
+    24,
+    51,
+    5,
+    6,
+    1035,
+    1080
+  ],
+  "seed": 2026121201,
+  "virtual_trials": 281474976710656,
+  "hand": [
+    0,
+    1024
+  ],
+  "clock": [
+    0.249998791,
+    0.2500011215
+  ],
+  "shifts": {
+    "negative_near": {
+      "lower": {
+        "exact": 5.6185e-06,
+        "estimated": 5.60655e-06,
+        "lower_bound": 5.24035e-06,
+        "upper_bound": 5.97276e-06,
+        "calibration_error_bound": 8.537e-07
+      },
+      "upper": {
+        "exact": -3.61068e-06,
+        "estimated": -3.61656e-06,
+        "lower_bound": -3.99179e-06,
+        "upper_bound": -3.24133e-06,
+        "calibration_error_bound": 8.537e-07
+      }
+    },
+    "positive_near": {
+      "lower": {
+        "exact": 3.6132e-06,
+        "estimated": 3.62494e-06,
+        "lower_bound": 3.24971e-06,
+        "upper_bound": 4.00017e-06,
+        "calibration_error_bound": 8.537e-07
+      },
+      "upper": {
+        "exact": -5.60324e-06,
+        "estimated": -5.60262e-06,
+        "lower_bound": -5.96882e-06,
+        "upper_bound": -5.23642e-06,
+        "calibration_error_bound": 8.537e-07
+      }
+    }
+  }
+}

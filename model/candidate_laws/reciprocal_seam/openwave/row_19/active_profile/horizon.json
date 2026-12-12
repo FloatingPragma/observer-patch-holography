@@ -1,0 +1,124 @@
+{
+  "screen_sha256": "0d2647c7614ffd88dc4b6eb29e287cfa3f5db2e6362e10c72704a5ad317eca78",
+  "source_sha256": "98368ed2f9f9e41cf82eec3cad06ba6a564eaaf8be56a97847e987ad3ffabc54",
+  "lens_receipt_sha256": "a4e6bc74ec6fd736151a35180f20cd626615b4130a1b1d4de53ff52b52766bbd",
+  "lens_archive_sha256": "73adc2d4e848fa0a6a43187f7b5447e749b92eaec4a795b9902b0beaf8a78733",
+  "thermal": {
+    "radius_m": 1.67379329414e+26,
+    "one_nat_kg": 3.34482781607e-70,
+    "one_bit_kg": 2.31845797017e-70,
+    "horizon_acceleration_m_s2": 5.36957091346e-10,
+    "variance_bits_squared": "1/264",
+    "score_entropy_nats": 0.270640793617,
+    "minimum_spacing_in_planck_lengths": 0.46971863935,
+    "cases": {
+      "whole_bit": {
+        "charged_nats": 0.69314718056,
+        "variance_per_mass_kg": 8.78203776579e-73,
+        "upper_acceleration_m_s2": 1.01696418816e-12
+      },
+      "lossless_score": {
+        "charged_nats": 0.270640793617,
+        "variance_per_mass_kg": 2.24919703921e-72,
+        "upper_acceleration_m_s2": 2.60458096627e-12
+      },
+      "only_charge_the_sign": {
+        "charged_nats": 0.0420089200339,
+        "variance_per_mass_kg": 1.44903623136e-71,
+        "upper_acceleration_m_s2": 1.67799091046e-11
+      }
+    }
+  },
+  "interpretation": "first-order thermal budget, binary radial resolution, common weak metric",
+  "excess_surface_density_units": "solar masses per square parsec",
+  "surveys": {
+    "KiDS-bright": {
+      "bins": 6,
+      "observed_mean_esd": 17.2995197025,
+      "propagated_statistical_error": 0.693980421917,
+      "cross_mean_esd": -0.202939691557,
+      "max_baryon_mean_esd": 2.8962587815,
+      "two_error_floor_m_s2": 3.13915565338e-11,
+      "upper_baryonic_accelerations": [
+        4.63425580793e-13,
+        8.17669885593e-13,
+        1.44269990591e-12,
+        2.54550528909e-12,
+        4.49129936881e-12,
+        7.92446596231e-12
+      ],
+      "positive_weights": [
+        0.440266792616,
+        0.254322177086,
+        0.145893472142,
+        0.084089679358,
+        0.0480792614832,
+        0.0273486173147
+      ],
+      "tests": {
+        "whole_bit": {
+          "maximum_mean_esd": 5.23887200345,
+          "gap_in_statistical_errors": 17.3789451664,
+          "minimum_variance_multiplier_at_two_errors": 30.8679075423,
+          "resolution_radius_over_spacing_needed": 5.55588944655
+        },
+        "lossless_score": {
+          "maximum_mean_esd": 6.64526958163,
+          "gap_in_statistical_errors": 15.3523785173,
+          "minimum_variance_multiplier_at_two_errors": 12.0524402736,
+          "resolution_radius_over_spacing_needed": 3.47166246539
+        },
+        "only_charge_the_sign": {
+          "maximum_mean_esd": 12.4119986727,
+          "gap_in_statistical_errors": 7.04273618605,
+          "minimum_variance_multiplier_at_two_errors": 1.87078227529,
+          "resolution_radius_over_spacing_needed": 1.36776543138
+        }
+      }
+    },
+    "GAMA": {
+      "bins": 6,
+      "observed_mean_esd": 22.7262284415,
+      "propagated_statistical_error": 2.98959981889,
+      "cross_mean_esd": -0.113320498129,
+      "max_baryon_mean_esd": 2.83819717137,
+      "two_error_floor_m_s2": 3.64897096714e-11,
+      "upper_baryonic_accelerations": [
+        4.63425580793e-13,
+        8.17669885593e-13,
+        1.44269990591e-12,
+        2.54550528909e-12,
+        4.49129936881e-12,
+        7.92446596231e-12
+      ],
+      "positive_weights": [
+        0.447641826462,
+        0.254066087659,
+        0.144843343978,
+        0.0814406658443,
+        0.0461258074122,
+        0.0258822686454
+      ],
+      "tests": {
+        "whole_bit": {
+          "maximum_mean_esd": 5.16017610844,
+          "gap_in_statistical_errors": 5.87572029609,
+          "minimum_variance_multiplier_at_two_errors": 35.881017342,
+          "resolution_radius_over_spacing_needed": 5.9900765723
+        },
+        "lossless_score": {
+          "maximum_mean_esd": 6.554185808,
+          "gap_in_statistical_errors": 5.40943390862,
+          "minimum_variance_multiplier_at_two_errors": 14.0098196769,
+          "resolution_radius_over_spacing_needed": 3.74296936628
+        },
+        "only_charge_the_sign": {
+          "maximum_mean_esd": 12.2701202012,
+          "gap_in_statistical_errors": 3.4974942714,
+          "minimum_variance_multiplier_at_two_errors": 2.17460711163,
+          "resolution_radius_over_spacing_needed": 1.47465491273
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "registered": {
+    "receivers": 76,
+    "robust": 55,
+    "largest_ledger_site": 167,
+    "switched_response": 2.28989e-05
+  },
+  "full": {
+    "receivers": 282,
+    "robust": 276,
+    "largest_ledger_site": 212,
+    "switched_response": 6.2596e-06
+  },
+  "pulse": {
+    "receivers": 76,
+    "touched_at_launch": 13,
+    "first_later": 63,
+    "resolved": 2373
+  },
+  "projected_work_radii": [
+    2,
+    4,
+    8,
+    16,
+    32
+  ]
+}

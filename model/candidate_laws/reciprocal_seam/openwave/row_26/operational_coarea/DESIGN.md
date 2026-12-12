@@ -1,0 +1,19 @@
+# A geometric check of the two guard receivers
+
+**Exploratory component study.** The source contrast, the exterior completion result, the two guard labels, and the gravity target are known. Inspection of the sharp inputs suggested the two-direction determinant. A pilot on the 3,000 cut gave the half-unit exterior contrast, the matching mean interior volume, the translated changes of volume and the ordinary radial area slopes. The comparison tests the scope of a geometric interpretation. It supplies no prospective row claim.
+
+The gravity criteria require attractive inverse-square motion with an unfitted strength (OW-26) and galaxy excess gravity from an unfitted amount and profile (OW-19, second clause). The gravitoelectromagnetic route and a particle carrier are optional. The narrower question here is whether [observer 1597173365’s receiver](../../experiments/shared_source_closure/GRAVITY_CHAIN.md) measures the fixed-volume boundary term in [the finite gravity implication](../../../../../../Lean/ObserverPatchHolography/EinsteinBranch/SharedRecordGravity.lean).
+
+## Inputs and tests
+
+The construction is Reciprocal Seam at `b7933d37516c57218d6df40eeb8ae009825beba4`. [The law](../../../SPEC.md) and [exchange calibration](../../../candidate.py) fix the dressed full swap. [The exterior receiver](../../experiments/shared_source_closure/outside_bit.py) supplies the two cuts of the electric release, the enrolled contacts, compensated sharp openings, herald and ordinary pooled reports. This extends [the two-ended comparisons](../../experiments/shared_source_closure/LOCAL_READERS.md). [The exit test](../rim_capacity/README.md) needs a separate spatial calibration. [Interior ranging](../INTERIOR_RULER.md) warns that even a good fit to clocks need not determine area. The hypotheses of [tile capacity](../../../../../../Lean/ObserverPatchHolography/EinsteinBranch/TileCapacity.lean) distinguish these issues.
+
+| Choice | Motivation and check |
+| --- | --- |
+| Commissioned swaps before either birth on matched sharp copies, one contact at a time | Freeze the same source as the exterior charge receiver. Record all outcomes and check restoration. The pulse does work. No proposal for a spontaneous motion or a free ruler follows from the bookings. |
+| Two-direction area at each exterior receiver, three-direction volume at each interior owner | The number of directions is selected for the area and volume question. Test single contacts, face pairs with the roles reversed, a charge-only readout and an altered exchange acting on different electric charges only. The latter must transfer other stocks on this preparation. |
+| One response unit per resolved full exchange | Check that the two switch records carry a parity bit inaccessible from either one alone. This calibrates information. Check against the independently counted exterior charge possibilities on every opening and both cuts. Reject the identity on any discrepancy. |
+| Original masks and translated one-, two- and three-hop masks | Enrolled steps fix the masks and have no supplied spatial length. Test the area response against the adjacent shell's volume. Test whether an equal-mean-volume tangent also fixes individual volumes. At translated centers correct **both** entropy and area for a changing volume using one-sided interpolation on ordinary radial records. Any nonzero corrected stationarity residual excludes that exact interpolation and meter for all centers. |
+| Fixed aperture, arbitrary substitutions of openings of equal meter volume | Compare the pooled entropy derivative and the area derivative, with no change of mask. Retain mismatches even where the eight-word contrast passes. |
+
+These choices answer to a known target. They discharge no assumption about which detector gives proper spatial geometry. A changed law, an information identity or a diagnostic of a controller earns no gravity credit.

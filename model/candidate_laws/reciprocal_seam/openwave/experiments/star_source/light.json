@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "release": "20261203-electric-seams-v1",
+    "manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+    "sphere_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+    "level": 4,
+    "seed": 2026120113
+  },
+  "horizon_witness_hops": 87,
+  "launch_faces": [
+    71,
+    94,
+    95
+  ],
+  "field_steps": 32,
+  "threshold": 1e-06,
+  "source_words": 6,
+  "receivers": 76,
+  "taps_per_receiver": 9,
+  "first_resolved_by_step": {
+    "0": 13,
+    "1": 18,
+    "2": 20,
+    "3": 23,
+    "4": 2
+  },
+  "pulse_readings_over_threshold": 2373,
+  "weakest_peak": 0.1360510497,
+  "site_167": {
+    "seams": [
+      [
+        165,
+        167
+      ],
+      [
+        166,
+        167
+      ],
+      [
+        164,
+        167
+      ],
+      [
+        165,
+        173
+      ],
+      [
+        165,
+        186
+      ],
+      [
+        166,
+        1561
+      ],
+      [
+        166,
+        172
+      ],
+      [
+        164,
+        184
+      ],
+      [
+        164,
+        1560
+      ]
+    ],
+    "first_resolved": 2,
+    "peak": 0.6480669365
+  },
+  "maximum_numerical_mismatch_below": 1e-10,
+  "neutral_hand_in_quarter_turns": [
+    0.0,
+    0.5,
+    1.0,
+    0.5,
+    0.0
+  ]
+}

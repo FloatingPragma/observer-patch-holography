@@ -1,0 +1,268 @@
+{
+  "manifest": {
+    "release": "20261203-electric-seams-v1",
+    "manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+    "sphere_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+    "level": 4,
+    "seed": 2026120113
+  },
+  "source": "star-response.json",
+  "bank": "all nonconstant Hadamard rows and their reversals",
+  "registered": {
+    "homes": [
+      250,
+      231,
+      230,
+      41,
+      193,
+      195,
+      355,
+      354,
+      287,
+      48,
+      450,
+      284,
+      305,
+      4,
+      376,
+      462,
+      1176,
+      1731,
+      1553,
+      1567,
+      1540
+    ],
+    "pairs": 200,
+    "summary": [
+      {
+        "r_min": 1.0,
+        "r_below": 2.0,
+        "pairs": 16,
+        "home_inward": 8,
+        "local_inward": 6,
+        "mean_r_times_home": -4.984336099e-05,
+        "rms_r_times_transverse": 0.002306238218,
+        "mean_r_times_local": -0.0008981467401
+      },
+      {
+        "r_min": 2.0,
+        "r_below": 4.0,
+        "pairs": 30,
+        "home_inward": 15,
+        "local_inward": 13,
+        "mean_r_times_home": -0.0002246969779,
+        "rms_r_times_transverse": 0.004898072234,
+        "mean_r_times_local": -0.001197254203
+      },
+      {
+        "r_min": 4.0,
+        "r_below": 8.0,
+        "pairs": 94,
+        "home_inward": 63,
+        "local_inward": 60,
+        "mean_r_times_home": 0.00189838631,
+        "rms_r_times_transverse": 0.00366156145,
+        "mean_r_times_local": 0.004121149653
+      },
+      {
+        "r_min": 8.0,
+        "r_below": 16.0,
+        "pairs": 60,
+        "home_inward": 37,
+        "local_inward": 33,
+        "mean_r_times_home": 0.001972865932,
+        "rms_r_times_transverse": 0.004549531702,
+        "mean_r_times_local": 0.002003651447
+      }
+    ],
+    "first_pair": {
+      "home": 250,
+      "detector": 231,
+      "radius_squared": 1,
+      "retained": 0.00079195335,
+      "transverse": 0.002112183899,
+      "local": 0.0004849511324
+    }
+  },
+  "full_matched": {
+    "homes": [
+      250,
+      231,
+      230,
+      41,
+      193,
+      195,
+      355,
+      354,
+      287,
+      48,
+      450,
+      284,
+      305,
+      4,
+      376,
+      462,
+      1176,
+      1731,
+      1553,
+      1567,
+      1540
+    ],
+    "pairs": 200,
+    "summary": [
+      {
+        "r_min": 1.0,
+        "r_below": 2.0,
+        "pairs": 16,
+        "home_inward": 15,
+        "local_inward": 9,
+        "mean_r_times_home": 0.0003097689706,
+        "rms_r_times_transverse": 9.910520983e-05,
+        "mean_r_times_local": 2.027838739e-05
+      },
+      {
+        "r_min": 2.0,
+        "r_below": 4.0,
+        "pairs": 30,
+        "home_inward": 29,
+        "local_inward": 15,
+        "mean_r_times_home": 0.0005483134799,
+        "rms_r_times_transverse": 0.0003640410501,
+        "mean_r_times_local": 0.0001102769339
+      },
+      {
+        "r_min": 4.0,
+        "r_below": 8.0,
+        "pairs": 94,
+        "home_inward": 79,
+        "local_inward": 57,
+        "mean_r_times_home": 0.0003985209257,
+        "rms_r_times_transverse": 0.0003772884408,
+        "mean_r_times_local": 0.0002066527892
+      },
+      {
+        "r_min": 8.0,
+        "r_below": 16.0,
+        "pairs": 60,
+        "home_inward": 54,
+        "local_inward": 35,
+        "mean_r_times_home": 0.0002994160321,
+        "rms_r_times_transverse": 0.0003281997774,
+        "mean_r_times_local": 0.0003514324911
+      }
+    ],
+    "first_pair": {
+      "home": 250,
+      "detector": 231,
+      "radius_squared": 1,
+      "retained": 0.0001653790833,
+      "transverse": 4.964362953e-06,
+      "local": 2.470912152e-05
+    }
+  },
+  "full": {
+    "homes": [
+      253,
+      250,
+      229,
+      231,
+      230,
+      41,
+      149,
+      194,
+      193,
+      110,
+      158,
+      17,
+      195,
+      31,
+      353,
+      49,
+      192,
+      364,
+      355,
+      286,
+      82,
+      359,
+      354,
+      287,
+      48,
+      1056,
+      1554,
+      357,
+      450,
+      284,
+      285,
+      305,
+      4,
+      1059,
+      100,
+      1728,
+      1555,
+      376,
+      362,
+      462,
+      278,
+      7,
+      1032,
+      1176,
+      1634,
+      1731,
+      1553,
+      1567,
+      1540,
+      379
+    ],
+    "pairs": 1218,
+    "summary": [
+      {
+        "r_min": 1.0,
+        "r_below": 2.0,
+        "pairs": 98,
+        "home_inward": 89,
+        "local_inward": 44,
+        "mean_r_times_home": 0.0002338607093,
+        "rms_r_times_transverse": 0.0001428346796,
+        "mean_r_times_local": -3.173271554e-05
+      },
+      {
+        "r_min": 2.0,
+        "r_below": 4.0,
+        "pairs": 166,
+        "home_inward": 154,
+        "local_inward": 77,
+        "mean_r_times_home": 0.0004815852783,
+        "rms_r_times_transverse": 0.0003627028442,
+        "mean_r_times_local": 2.676616253e-05
+      },
+      {
+        "r_min": 4.0,
+        "r_below": 8.0,
+        "pairs": 516,
+        "home_inward": 448,
+        "local_inward": 310,
+        "mean_r_times_home": 0.0003665776183,
+        "rms_r_times_transverse": 0.0003791941318,
+        "mean_r_times_local": 0.0002957564952
+      },
+      {
+        "r_min": 8.0,
+        "r_below": 16.0,
+        "pairs": 438,
+        "home_inward": 389,
+        "local_inward": 298,
+        "mean_r_times_home": 0.0003390966165,
+        "rms_r_times_transverse": 0.0003508617292,
+        "mean_r_times_local": 0.0006314562106
+      }
+    ],
+    "first_pair": {
+      "home": 253,
+      "detector": 229,
+      "radius_squared": 1,
+      "retained": 0.0001302307405,
+      "transverse": -0.0001171194333,
+      "local": -0.0001706883918
+    }
+  }
+}

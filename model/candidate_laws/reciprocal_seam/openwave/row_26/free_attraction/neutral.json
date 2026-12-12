@@ -1,0 +1,182 @@
+{
+  "sphere": {
+    "release": "20261203-electric-seams-v1",
+    "manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+    "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+    "pairs": [
+      [
+        1,
+        3
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        25,
+        66
+      ]
+    ],
+    "shifts": [
+      3,
+      3,
+      3
+    ],
+    "common_productive_records": 11
+  },
+  "ring": [
+    34,
+    68,
+    71,
+    69,
+    30,
+    31,
+    29,
+    70,
+    32,
+    35
+  ],
+  "hand": [
+    2,
+    5
+  ],
+  "source": [
+    25,
+    66
+  ],
+  "first_arrivals_from_66": [
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "differential_flux_by_tick": [
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "-19/990",
+      "-19/990",
+      "-8/435",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "5659/2842290",
+      "5659/2842290",
+      "5659/2842290",
+      "-6631967/96637860",
+      "-6631967/96637860",
+      "-53219/749331",
+      "-2261/1291950",
+      "-2261/1291950",
+      "-241/258390",
+      "163/51678"
+    ]
+  ],
+  "single": {
+    "band": {
+      "edge": 18,
+      "bottom": "16",
+      "kinetic_half_bandwidth": "1"
+    },
+    "launches": [
+      {
+        "pulse_half_turns": 1,
+        "all_vacancies_clear_of_start": 0.77721489624
+      },
+      {
+        "pulse_half_turns": 2,
+        "all_vacancies_clear_of_start": 0.907412240775
+      }
+    ],
+    "initial_average_first_arrival": 4.0
+  },
+  "pair": {
+    "band": {
+      "edge": 17,
+      "bottom_interval": [
+        "4235294117/250000000",
+        "16941176469/1000000000"
+      ],
+      "kinetic_half_bandwidth_interval": [
+        "58823531/2000000000",
+        "14705883/500000000"
+      ],
+      "characteristic": [
+        1,
+        -153,
+        9243,
+        -274686,
+        3996297,
+        -22599936
+      ]
+    },
+    "launches": [
+      {
+        "pulse_half_turns": 1,
+        "all_vacancies_clear_of_start": 0.001189860899
+      },
+      {
+        "pulse_half_turns": 2,
+        "all_vacancies_clear_of_start": 0.00151805814
+      }
+    ],
+    "initial_average_first_arrival": 3.5
+  },
+  "first_label_last_label_native_attractive_repulsive": [
+    [
+      3,
+      4,
+      "0",
+      "1/12",
+      "-1/12"
+    ],
+    [
+      4,
+      5,
+      "0",
+      "1/20",
+      "-1/20"
+    ],
+    [
+      5,
+      6,
+      "0",
+      "1/30",
+      "-1/30"
+    ]
+  ]
+}
