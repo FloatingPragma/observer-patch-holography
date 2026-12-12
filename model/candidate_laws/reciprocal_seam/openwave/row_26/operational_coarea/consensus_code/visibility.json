@@ -1,0 +1,978 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests": {
+    "1": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+    "2": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594"
+  },
+  "journals": {
+    "1": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+    "2": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb"
+  },
+  "wasm_sha256": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916",
+  "prices": {
+    "mask": {
+      "distinct": 3,
+      "ambiguous_B_vacancy": 2,
+      "variance": {
+        "vacancy_only": "14/225",
+        "neutral_shift": "14/225",
+        "calibrated": "14/225"
+      },
+      "plus_KL_nats": 0.0027600556791
+    },
+    "catalog_1": {
+      "distinct": 9,
+      "ambiguous_B_vacancy": 3,
+      "variance": {
+        "vacancy_only": "56/2025",
+        "neutral_shift": "49/1800",
+        "calibrated": "351232/51622425"
+      },
+      "plus_KL_nats": 0.0296266051172
+    },
+    "catalog_4": {
+      "distinct": 9,
+      "ambiguous_B_vacancy": 3,
+      "variance": {
+        "vacancy_only": "56/2025",
+        "neutral_shift": "49/1800",
+        "calibrated": "351232/51622425"
+      },
+      "plus_KL_nats": 0.0296266051172
+    },
+    "catalog_5": {
+      "distinct": 21,
+      "ambiguous_B_vacancy": 0,
+      "variance": {
+        "vacancy_only": "4/225",
+        "neutral_shift": "98/5625",
+        "calibrated": "2809856/747703125"
+      },
+      "plus_KL_nats": 0.0533764482865
+    },
+    "sealed": {
+      "distinct": 21,
+      "ambiguous_B_vacancy": 0,
+      "variance": {
+        "vacancy_only": "4/225",
+        "neutral_shift": "98/5625",
+        "calibrated": "2809856/747703125"
+      },
+      "plus_KL_nats": 0.0533764482865
+    },
+    "vacancy": {
+      "distinct": 5,
+      "ambiguous_B_vacancy": 0,
+      "variance": {
+        "vacancy_only": "4/225",
+        "neutral_shift": "4/225",
+        "calibrated": "4/225"
+      },
+      "plus_KL_nats": 0.0098260761022
+    },
+    "charge": {
+      "distinct": 21,
+      "ambiguous_B_vacancy": 6,
+      "variance": {
+        "vacancy_only": "16/525",
+        "neutral_shift": "14/225",
+        "calibrated": "14/225"
+      },
+      "plus_KL_nats": 0.0027600556791
+    },
+    "catalog_5_and_charge": {
+      "distinct": 55,
+      "ambiguous_B_vacancy": 0,
+      "variance": {
+        "vacancy_only": "4/225",
+        "neutral_shift": "98/8325",
+        "calibrated": "1404928/724967325"
+      },
+      "plus_KL_nats": 0.1029021312851
+    },
+    "outside": {
+      "distinct": 105,
+      "ambiguous_B_vacancy": 0,
+      "variance": {
+        "vacancy_only": "4/225",
+        "neutral_shift": "98/8325",
+        "calibrated": "1404928/724967325"
+      },
+      "plus_KL_nats": 0.1029021312851
+    }
+  },
+  "panels": [
+    {
+      "center": 59,
+      "priority": [
+        57,
+        58,
+        56
+      ],
+      "accepted": 105,
+      "projected_journals": 21,
+      "routes": [
+        {
+          "closed": 57,
+          "paths_to_B_C": [
+            [
+              59,
+              58
+            ],
+            [
+              59,
+              56
+            ]
+          ]
+        },
+        {
+          "closed": 58,
+          "paths_to_B_C": [
+            [
+              59,
+              57,
+              77,
+              79,
+              76,
+              58
+            ],
+            [
+              59,
+              56
+            ]
+          ]
+        },
+        {
+          "closed": 56,
+          "paths_to_B_C": [
+            [
+              59,
+              58
+            ],
+            [
+              59,
+              57,
+              54,
+              55,
+              52,
+              56
+            ]
+          ]
+        }
+      ],
+      "late_B_witness": [
+        {
+          "stock": 0,
+          "reply_at_5": 0,
+          "version_4_sha256": "6ff2632d4e3438c191366313124fbe5fd5ec1b990f4196c71760cff184dc418a",
+          "fifth_messages": [
+            [
+              0,
+              57,
+              4,
+              [
+                [
+                  20,
+                  1
+                ],
+                [
+                  22,
+                  1
+                ],
+                [
+                  36,
+                  1
+                ],
+                [
+                  37,
+                  1
+                ],
+                [
+                  50,
+                  1
+                ],
+                [
+                  58,
+                  0
+                ],
+                [
+                  73,
+                  1
+                ],
+                [
+                  74,
+                  1
+                ]
+              ]
+            ],
+            [
+              2,
+              56,
+              4,
+              [
+                [
+                  46,
+                  1
+                ],
+                [
+                  49,
+                  1
+                ],
+                [
+                  60,
+                  1
+                ],
+                [
+                  61,
+                  1
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "stock": 4,
+          "reply_at_5": 1,
+          "version_4_sha256": "6ff2632d4e3438c191366313124fbe5fd5ec1b990f4196c71760cff184dc418a",
+          "fifth_messages": [
+            [
+              0,
+              57,
+              4,
+              [
+                [
+                  20,
+                  1
+                ],
+                [
+                  22,
+                  1
+                ],
+                [
+                  36,
+                  1
+                ],
+                [
+                  37,
+                  1
+                ],
+                [
+                  50,
+                  1
+                ],
+                [
+                  58,
+                  1
+                ],
+                [
+                  73,
+                  1
+                ],
+                [
+                  74,
+                  1
+                ]
+              ]
+            ],
+            [
+              2,
+              56,
+              4,
+              [
+                [
+                  46,
+                  1
+                ],
+                [
+                  49,
+                  1
+                ],
+                [
+                  60,
+                  1
+                ],
+                [
+                  61,
+                  1
+                ]
+              ]
+            ]
+          ]
+        }
+      ],
+      "controls": [
+        {
+          "labels": [
+            0,
+            4
+          ],
+          "distinguished_by": [
+            "catalog_5",
+            "sealed",
+            "vacancy",
+            "catalog_5_and_charge",
+            "outside"
+          ]
+        },
+        {
+          "labels": [
+            1,
+            4
+          ],
+          "distinguished_by": [
+            "charge",
+            "catalog_5_and_charge",
+            "outside"
+          ]
+        },
+        {
+          "labels": [
+            1,
+            2
+          ],
+          "distinguished_by": [
+            "outside"
+          ]
+        }
+      ]
+    },
+    {
+      "center": 59,
+      "priority": [
+        58,
+        56,
+        57
+      ],
+      "accepted": 105,
+      "projected_journals": 21,
+      "routes": [
+        {
+          "closed": 58,
+          "paths_to_B_C": [
+            [
+              59,
+              56
+            ],
+            [
+              59,
+              57
+            ]
+          ]
+        },
+        {
+          "closed": 56,
+          "paths_to_B_C": [
+            [
+              59,
+              57,
+              54,
+              55,
+              52,
+              56
+            ],
+            [
+              59,
+              57
+            ]
+          ]
+        },
+        {
+          "closed": 57,
+          "paths_to_B_C": [
+            [
+              59,
+              56
+            ],
+            [
+              59,
+              58,
+              76,
+              79,
+              77,
+              57
+            ]
+          ]
+        }
+      ],
+      "late_B_witness": [
+        {
+          "stock": 0,
+          "reply_at_5": 0,
+          "version_4_sha256": "6fb6a46a96f3c929216bbfd49d6e63c4bdb6db86577768850439f0d8cedb881f",
+          "fifth_messages": [
+            [
+              0,
+              57,
+              4,
+              [
+                [
+                  20,
+                  1
+                ],
+                [
+                  36,
+                  1
+                ],
+                [
+                  37,
+                  1
+                ],
+                [
+                  48,
+                  1
+                ],
+                [
+                  50,
+                  1
+                ],
+                [
+                  56,
+                  0
+                ],
+                [
+                  73,
+                  1
+                ],
+                [
+                  74,
+                  1
+                ]
+              ]
+            ],
+            [
+              1,
+              58,
+              4,
+              [
+                [
+                  44,
+                  1
+                ],
+                [
+                  60,
+                  1
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "stock": 4,
+          "reply_at_5": 1,
+          "version_4_sha256": "6fb6a46a96f3c929216bbfd49d6e63c4bdb6db86577768850439f0d8cedb881f",
+          "fifth_messages": [
+            [
+              0,
+              57,
+              4,
+              [
+                [
+                  20,
+                  1
+                ],
+                [
+                  36,
+                  1
+                ],
+                [
+                  37,
+                  1
+                ],
+                [
+                  48,
+                  1
+                ],
+                [
+                  50,
+                  1
+                ],
+                [
+                  56,
+                  1
+                ],
+                [
+                  73,
+                  1
+                ],
+                [
+                  74,
+                  1
+                ]
+              ]
+            ],
+            [
+              1,
+              58,
+              4,
+              [
+                [
+                  44,
+                  1
+                ],
+                [
+                  60,
+                  1
+                ]
+              ]
+            ]
+          ]
+        }
+      ],
+      "controls": [
+        {
+          "labels": [
+            0,
+            4
+          ],
+          "distinguished_by": [
+            "catalog_5",
+            "sealed",
+            "vacancy",
+            "catalog_5_and_charge",
+            "outside"
+          ]
+        },
+        {
+          "labels": [
+            1,
+            4
+          ],
+          "distinguished_by": [
+            "charge",
+            "catalog_5_and_charge",
+            "outside"
+          ]
+        },
+        {
+          "labels": [
+            1,
+            2
+          ],
+          "distinguished_by": [
+            "outside"
+          ]
+        }
+      ]
+    },
+    {
+      "center": 59,
+      "priority": [
+        56,
+        57,
+        58
+      ],
+      "accepted": 105,
+      "projected_journals": 21,
+      "routes": [
+        {
+          "closed": 56,
+          "paths_to_B_C": [
+            [
+              59,
+              57
+            ],
+            [
+              59,
+              58
+            ]
+          ]
+        },
+        {
+          "closed": 57,
+          "paths_to_B_C": [
+            [
+              59,
+              58,
+              76,
+              79,
+              77,
+              57
+            ],
+            [
+              59,
+              58
+            ]
+          ]
+        },
+        {
+          "closed": 58,
+          "paths_to_B_C": [
+            [
+              59,
+              57
+            ],
+            [
+              59,
+              57,
+              77,
+              79,
+              76,
+              58
+            ]
+          ]
+        }
+      ],
+      "late_B_witness": [
+        {
+          "stock": 0,
+          "reply_at_5": 0,
+          "version_4_sha256": "3807ef4f88ad495cfca8cdd5af77715d8f88f52078c5e1111be1445246145d22",
+          "fifth_messages": [
+            [
+              1,
+              58,
+              4,
+              [
+                [
+                  20,
+                  1
+                ],
+                [
+                  37,
+                  1
+                ],
+                [
+                  38,
+                  1
+                ],
+                [
+                  57,
+                  0
+                ],
+                [
+                  60,
+                  1
+                ]
+              ]
+            ],
+            [
+              2,
+              56,
+              4,
+              [
+                [
+                  46,
+                  1
+                ],
+                [
+                  49,
+                  1
+                ],
+                [
+                  50,
+                  1
+                ],
+                [
+                  72,
+                  1
+                ],
+                [
+                  73,
+                  1
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "stock": 4,
+          "reply_at_5": 1,
+          "version_4_sha256": "3807ef4f88ad495cfca8cdd5af77715d8f88f52078c5e1111be1445246145d22",
+          "fifth_messages": [
+            [
+              1,
+              58,
+              4,
+              [
+                [
+                  20,
+                  1
+                ],
+                [
+                  37,
+                  1
+                ],
+                [
+                  38,
+                  1
+                ],
+                [
+                  57,
+                  1
+                ],
+                [
+                  60,
+                  1
+                ]
+              ]
+            ],
+            [
+              2,
+              56,
+              4,
+              [
+                [
+                  46,
+                  1
+                ],
+                [
+                  49,
+                  1
+                ],
+                [
+                  50,
+                  1
+                ],
+                [
+                  72,
+                  1
+                ],
+                [
+                  73,
+                  1
+                ]
+              ]
+            ]
+          ]
+        }
+      ],
+      "controls": [
+        {
+          "labels": [
+            0,
+            4
+          ],
+          "distinguished_by": [
+            "catalog_5",
+            "sealed",
+            "vacancy",
+            "catalog_5_and_charge",
+            "outside"
+          ]
+        },
+        {
+          "labels": [
+            1,
+            4
+          ],
+          "distinguished_by": [
+            "charge",
+            "catalog_5_and_charge",
+            "outside"
+          ]
+        },
+        {
+          "labels": [
+            1,
+            2
+          ],
+          "distinguished_by": [
+            "outside"
+          ]
+        }
+      ]
+    },
+    {
+      "center": 22,
+      "priority": [
+        9,
+        23,
+        28
+      ],
+      "accepted": 105,
+      "projected_journals": 21,
+      "routes": [
+        {
+          "closed": 9,
+          "paths_to_B_C": [
+            [
+              22,
+              23
+            ],
+            [
+              22,
+              28
+            ]
+          ]
+        },
+        {
+          "closed": 23,
+          "paths_to_B_C": [
+            [
+              22,
+              9,
+              11,
+              8,
+              20,
+              23
+            ],
+            [
+              22,
+              28
+            ]
+          ]
+        },
+        {
+          "closed": 28,
+          "paths_to_B_C": [
+            [
+              22,
+              23
+            ],
+            [
+              22,
+              9,
+              14,
+              2,
+              17,
+              28
+            ]
+          ]
+        }
+      ],
+      "late_B_witness": [
+        {
+          "stock": 0,
+          "reply_at_5": 0,
+          "version_4_sha256": "0999184274a92affd18ce7f1c7e753cd4bd10ed7303c3cb24c762bfb88c27878",
+          "fifth_messages": [
+            [
+              0,
+              9,
+              4,
+              [
+                [
+                  5,
+                  1
+                ],
+                [
+                  23,
+                  0
+                ],
+                [
+                  84,
+                  1
+                ],
+                [
+                  99,
+                  1
+                ]
+              ]
+            ],
+            [
+              2,
+              28,
+              4,
+              [
+                [
+                  27,
+                  1
+                ],
+                [
+                  38,
+                  1
+                ],
+                [
+                  81,
+                  1
+                ],
+                [
+                  86,
+                  1
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "stock": 4,
+          "reply_at_5": 1,
+          "version_4_sha256": "0999184274a92affd18ce7f1c7e753cd4bd10ed7303c3cb24c762bfb88c27878",
+          "fifth_messages": [
+            [
+              0,
+              9,
+              4,
+              [
+                [
+                  5,
+                  1
+                ],
+                [
+                  23,
+                  1
+                ],
+                [
+                  84,
+                  1
+                ],
+                [
+                  99,
+                  1
+                ]
+              ]
+            ],
+            [
+              2,
+              28,
+              4,
+              [
+                [
+                  27,
+                  1
+                ],
+                [
+                  38,
+                  1
+                ],
+                [
+                  81,
+                  1
+                ],
+                [
+                  86,
+                  1
+                ]
+              ]
+            ]
+          ]
+        }
+      ],
+      "controls": [
+        {
+          "labels": [
+            0,
+            4
+          ],
+          "distinguished_by": [
+            "catalog_5",
+            "sealed",
+            "vacancy",
+            "catalog_5_and_charge",
+            "outside"
+          ]
+        },
+        {
+          "labels": [
+            1,
+            4
+          ],
+          "distinguished_by": [
+            "charge",
+            "catalog_5_and_charge",
+            "outside"
+          ]
+        },
+        {
+          "labels": [
+            1,
+            2
+          ],
+          "distinguished_by": [
+            "outside"
+          ]
+        }
+      ]
+    }
+  ]
+}
