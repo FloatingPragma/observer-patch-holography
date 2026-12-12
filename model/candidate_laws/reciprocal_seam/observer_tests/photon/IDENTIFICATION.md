@@ -1,5 +1,7 @@
 # Would an observer identify a photon in Reciprocal Seam?
 
+On the charged circuit, two receivers time four intervals for a neutral signal to go to the sending rim and back. The electric response arrives at two and three respectively. The difference follows from the measured loop contacts. [Which arrival can date a message?](../../particles/observer_census/free_modes/photon/FLIGHT.md)
+
 Two distinct charged loops can give two different signals at one appointment. On the measured route to faces 19 and 30 a single receiver history predicts both signals at every comparison. A receiver on another route breaks that relation. [How delays can imitate two polarizations](../../particles/observer_census/free_modes/photon/ROUTES.md)
 
 On the radius-7,904 replica, a receiver on face 75 reads the signed electromagnetic response of the face 67 launch on the declared code. Its difference signal coincides with a return to the calibrated radiation vacuum on 155,993 of 4,194,304 simulated selected trials. This implies at least 88.84% one quantum for the calibrated packet and only 0.276% as a lower bound for arbitrary input modes. [Signed probe prediction and receiver controls](../../particles/observer_census/free_modes/photon/DIRECTION.md)
