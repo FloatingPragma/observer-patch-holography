@@ -6,6 +6,8 @@ The result is a relation between observer records selected by the first successf
 
 [Design and sequence of tests](DESIGN.md) · [All offers](all.json) · [Replay](all_offers.py) · [Proof of the two-reading implication](Marked.lean) · [Independent tests](test_returns.py)
 
+**When X and Y must both detect the same external flash, one work reading suffices.** On both spheres the signal requirement removes exactly the one-contact cases. [Common flash, finite proof and controls](LISTEN.md)
+
 ## What the observers do
 
 Use the Level 1 and Level 2 journals of release 20261203-electric-seams-v1, seed 2026120113. The [signed returns](pulses.json) identify the manifests, journal hashes and Collider sources. Use both the registered surrounding enrollment and a fully enrolled control. These are simulated follow-ups. Only the wiring and priority come from the journals.
