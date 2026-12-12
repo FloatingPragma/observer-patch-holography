@@ -1,5 +1,7 @@
 # Does the changing reading identify a photon?
 
+On the radius-7,904 camera, one pair of neighbours distinguishes radiation from coherent pulses when the sender recombines both directions of the charged circuit. The simulated source sign gives at least 92.89% probability of one quantum on selected trials under the calibrated two-route model. The original trip in a definite direction gives 34.26% under the same quantization. Polarization and a common limiting speed remain open. [One receiver and two source tests](QUANTUM.md)
+
 **Two remote pairs distinguish the electric signal while every copied home record stays the same.** A strict repair can seed this signal. An independently prepared field on the same aperture can give the same changes with no strict repair anywhere on the aperture. The records establish a changing field response. They leave the photon assignment open.
 
 [Question and controls](DESIGN.md) · [Receipt](readings.json) · [Matched preparations](compare.py) · [Collider receiver](receiver.mjs) · [Archived and replayed records](../../field/README.md)

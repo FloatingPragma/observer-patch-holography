@@ -1,5 +1,7 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+On the radius-7,904 camera, one pair of neighbours distinguishes radiation from coherent pulses when the sender recombines both directions of the charged circuit. The simulated source sign gives at least 92.89% probability of one quantum on selected trials under the calibrated two-route model. The original trip in a definite direction gives 34.26% under the same quantization. Polarization and a common limiting speed remain open. [One receiver and two source tests](particles/observer_census/free_modes/photon/QUANTUM.md)
+
 Two listening pairs predict all 193 changing seam readings after 26 comparisons on the closed radius-3,000 chart. A classical wave gives the same readings. The photon assignment remains open. [What the listeners can distinguish](particles/observer_census/free_modes/photon/README.md#can-two-listening-pairs-recover-every-changing-signal)
 
 [Start from the measured change](https://ldc.floatingpragma.ai/catalogue.html#primary) and look up the [compatible inputs and unresolved information](particles/observer_census/information/README.md). Joint electric and receiver readings constrain [shape and signed class](particles/observer_census/shape_information/README.md). The [two-face tests at radius 7,904](particles/observer_census/free_field/README.md), [closed-chart lines at 3,000](particles/observer_census/free_modes/README.md) and [moving load differences](particles/observer_census/free_material/README.md) give separate tests of free evolution.

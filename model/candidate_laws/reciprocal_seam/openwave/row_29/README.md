@@ -1,5 +1,7 @@
 # Row 29 · A released electric pulse in Reciprocal Seam
 
+On the radius-7,904 camera, one pair of neighbours distinguishes radiation from coherent pulses when the sender recombines both directions of the charged circuit. The simulated source sign gives at least 92.89% probability of one quantum on selected trials under the calibrated two-route model. The original trip in a definite direction gives 34.26% under the same quantization. Polarization and a common limiting speed remain open. [One receiver and two source tests](../../particles/observer_census/free_modes/photon/QUANTUM.md)
+
 Two listening pairs predict all 193 changing seam readings after 26 comparisons on the closed radius-3,000 chart. A classical wave gives the same readings. The photon assignment remains open. [What the listeners can distinguish](../../particles/observer_census/free_modes/photon/README.md#can-two-listening-pairs-recover-every-changing-signal)
 
 On a Level 202 camera, the signed electric readings around seven circuits separated spatial variation from a local mass term. The latter was zero. Widening a three-face guide showed why a pulse can ring at zero longitudinal phase. On the separate radius-3,000 archive, the near receiver predicted all 2,994 later changes at the far receiver after calibration. [Interior pulse, guide and archive comparison](../row_02/field_mass/README.md)
