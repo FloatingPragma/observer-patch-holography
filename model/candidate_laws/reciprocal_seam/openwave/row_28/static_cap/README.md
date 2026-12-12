@@ -1,5 +1,7 @@
 # OW-28 · What does the existing finite proof need?
 
+A [local clock route](../record_ball/recovery/vacuum/README.md) can bypass the horizon on a stationary physical cone. The [two-copy proof](../record_ball/recovery/vacuum/detector/README.md) fixes a statistical interval. The link to measured proper durations is open.
+
 The [one-cover test](../record_ball/recovery/ports/README.md) distinguishes the two port comparisons. The [address test](../record_ball/recovery/screen/README.md) separates two assignments of directions. Both leave the proper area of one independently marked region open.
 
 The [extra reads](../simpler_route/enclosure/extra/README.md) exclude the specified complete encoding with four reads and signs set in advance, or with two reads even when all birth signs can be chosen. Four reads with freely chosen signs and unrestricted nominations remain undecided.

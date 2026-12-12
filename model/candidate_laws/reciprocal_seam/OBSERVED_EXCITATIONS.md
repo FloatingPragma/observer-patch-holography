@@ -1,5 +1,7 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+**[28 · Where did the pulse arrive?](openwave/row_28/record_ball/recovery/ports/marker/README.md)** A simulated probe on catalogue event 30004791520251 recovers opposite changes of magnitude 1/27 at Near and 1/243 at Far. [Seven further bins](openwave/row_28/record_ball/recovery/ports/turn/README.md) check two sky drawings. The local labels leave the physical source bearing open.
+
 ## What can a delay or a moved companion establish?
 
 [New simulated readings and controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)

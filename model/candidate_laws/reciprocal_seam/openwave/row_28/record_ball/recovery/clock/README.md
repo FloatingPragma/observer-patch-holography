@@ -1,5 +1,7 @@
 # Does the registered hand turn all three modular phases?
 
+A [short central comparison](../vacuum/fast/README.md) tests the assignment of elapsed time to the colour readings. Two exact balanced intervals exclude a common linear conversion of positive integer commit counts.
+
 **One of the existing reports requires a beat, its double and its
 triple.** Even granting access to every transition on the twelve-port
 clock, one running cell cannot supply all three at that duty. Multiplying

@@ -1,5 +1,7 @@
 # Measuring an optical area from 24 local electric returns
 
+The [directional comparison](../record_ball/recovery/screen/ruler/README.md) lets the overall scale vary freely. On the 412-reporter window the two area numbers nearly coincide while the shapes disagree.
+
 [One charge transfer](collective/README.md) now determines every measured coefficient on this aperture. A [separate estimate from broad electric variations](collective/AREA.md) tests a common Maxwell description and its dependence on the window.
 
 **Observer 0 and a neighbour each obtain a local estimate of how many low-frequency waves the screen can carry.** Their readings at filter width 32 give **1.74379 and 1.76055** square light ticks per owner. This estimate uses no sphere radius, fundamental frequency, cosmological measurement or shape fit. The answer changes with filter width. Its large-scale limit and conversion into Planck areas remain open.
