@@ -1,0 +1,5 @@
+# Can two freely falling observers exchange the recorded one-way signals?
+
+The seven repeated delays and the two-way radial tests were known. This is a structural check. Keep each actual launch and acceptance, including failed replies. Remove the return flight, the radial and comoving restrictions and any requirement to know the two clock gains. Ask if five distinct affine relations between stamps can describe direct null-related events on two free clocks in a common constant-positive-curvature vacuum. Use the first five pairs in every registered route. Confirm the last two separately.
+
+Test the exact record clock and the finite phase resolution separately. Keep the full source receipt, release, detector errors, declared duty and calibration. Require a positive expanding control that fails affinity at exact precision, a flat counterexample, and a nonzero range of rates that can reproduce the reported phase intervals. No datum about the survey rate may select the detector. The proper-clock transfer, free motion and identification of service events with prompt light are hypotheses.

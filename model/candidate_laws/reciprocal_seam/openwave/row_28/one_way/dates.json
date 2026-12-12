@@ -1,0 +1,313 @@
+{
+  "source_sha256": "657dda9a378dc350ea17123a28323dc144eb6e47ff68b8bba32cce6d9fad0cd6",
+  "release": "20261203-electric-seams-v1",
+  "phase_allowance": 0.008271853553,
+  "observations": {
+    "level13": {
+      "manifest_sha256": "33edffbc88f3cf1bbc61054e9b41337febea1dc2ebf29a16b9cafd01a11e8c45",
+      "launches": [
+        9,
+        18,
+        27,
+        35,
+        44,
+        53,
+        61
+      ],
+      "routes": [
+        {
+          "beacon": "268435456",
+          "slot": 0,
+          "acceptances": [
+            10,
+            19,
+            28,
+            36,
+            45,
+            54,
+            62
+          ],
+          "second_differences": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "missing_returns": 0
+        },
+        {
+          "beacon": "3",
+          "slot": 1,
+          "acceptances": [
+            10,
+            19,
+            28,
+            36,
+            45,
+            54,
+            62
+          ],
+          "second_differences": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "missing_returns": 7
+        },
+        {
+          "beacon": "67108864",
+          "slot": 2,
+          "acceptances": [
+            10,
+            19,
+            28,
+            36,
+            45,
+            54,
+            62
+          ],
+          "second_differences": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "missing_returns": 0
+        }
+      ],
+      "equally_spaced_launches": [
+        [
+          9,
+          18,
+          27
+        ],
+        [
+          9,
+          35,
+          61
+        ],
+        [
+          27,
+          44,
+          61
+        ],
+        [
+          35,
+          44,
+          53
+        ]
+      ],
+      "sender_max_error_rad": 0.002084320044,
+      "slot0_measured_second_difference_rad": [
+        -0.00103070198,
+        0.00124481293,
+        0.00102724716,
+        0.00297880442
+      ],
+      "comparisons": {
+        "flat": {
+          "H_per_tick": "0",
+          "max_remote_error_rad": 0.001683128485,
+          "in_remote_boxes": true,
+          "reception_second_difference_ticks": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "widest_curvature_resolved": false
+        },
+        "area_if_one_Planck_tick": {
+          "H_per_tick": "0.00007576650220820917190615123106",
+          "max_remote_error_rad": 0.00214371844,
+          "in_remote_boxes": true,
+          "reception_second_difference_ticks": [
+            "4.6443976931E-7",
+            "3.8810628044E-6",
+            "1.6603434251E-6",
+            "4.6535572333E-7"
+          ],
+          "widest_curvature_resolved": false
+        },
+        "slow": {
+          "H_per_tick": "0.0001",
+          "max_remote_error_rad": 0.002600718301,
+          "in_remote_boxes": true,
+          "reception_second_difference_ticks": [
+            "8.0874525272E-7",
+            "6.7610178899E-6",
+            "2.8930373130E-6",
+            "8.1085114780E-7"
+          ],
+          "widest_curvature_resolved": false
+        },
+        "fast": {
+          "H_per_tick": "0.002",
+          "max_remote_error_rad": 0.039379999512,
+          "in_remote_boxes": false,
+          "reception_second_difference_ticks": [
+            "3.1407667788E-4",
+            "2.7127431783E-3",
+            "1.1807338784E-3",
+            "3.3090910791E-4"
+          ],
+          "widest_curvature_resolved": false
+        }
+      }
+    },
+    "level202-r3000": {
+      "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "launches": [
+        9,
+        18,
+        27,
+        35,
+        44,
+        53,
+        61
+      ],
+      "routes": [
+        {
+          "beacon": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623746",
+          "slot": 0,
+          "acceptances": [
+            10,
+            19,
+            28,
+            36,
+            45,
+            54,
+            62
+          ],
+          "second_differences": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "missing_returns": 0
+        },
+        {
+          "beacon": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623759",
+          "slot": 1,
+          "acceptances": [
+            10,
+            19,
+            28,
+            36,
+            45,
+            54,
+            62
+          ],
+          "second_differences": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "missing_returns": 0
+        },
+        {
+          "beacon": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623753",
+          "slot": 2,
+          "acceptances": [
+            10,
+            19,
+            28,
+            36,
+            45,
+            54,
+            62
+          ],
+          "second_differences": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "missing_returns": 0
+        }
+      ],
+      "equally_spaced_launches": [
+        [
+          9,
+          18,
+          27
+        ],
+        [
+          9,
+          35,
+          61
+        ],
+        [
+          27,
+          44,
+          61
+        ],
+        [
+          35,
+          44,
+          53
+        ]
+      ],
+      "sender_max_error_rad": 0.001471394432,
+      "slot0_measured_second_difference_rad": [
+        0.00377430049,
+        0.00502661619,
+        0.0015319929,
+        -0.00177104672
+      ],
+      "comparisons": {
+        "flat": {
+          "H_per_tick": "0",
+          "max_remote_error_rad": 0.001690213987,
+          "in_remote_boxes": true,
+          "reception_second_difference_ticks": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "widest_curvature_resolved": false
+        },
+        "area_if_one_Planck_tick": {
+          "H_per_tick": "9.656240144215769223975118159E-62",
+          "max_remote_error_rad": 0.001690213987,
+          "in_remote_boxes": true,
+          "reception_second_difference_ticks": [
+            "7.5526808715E-121",
+            "6.3032250237E-120",
+            "2.6947219406E-120",
+            "7.5526808715E-121"
+          ],
+          "widest_curvature_resolved": false
+        },
+        "slow": {
+          "H_per_tick": "0.0001",
+          "max_remote_error_rad": 0.002653126198,
+          "in_remote_boxes": true,
+          "reception_second_difference_ticks": [
+            "8.0874525272E-7",
+            "6.7610178899E-6",
+            "2.8930373130E-6",
+            "8.1085114780E-7"
+          ],
+          "widest_curvature_resolved": false
+        },
+        "fast": {
+          "H_per_tick": "0.002",
+          "max_remote_error_rad": 0.037791111435,
+          "in_remote_boxes": false,
+          "reception_second_difference_ticks": [
+            "3.1407667788E-4",
+            "2.7127431783E-3",
+            "1.1807338784E-3",
+            "3.3090910791E-4"
+          ],
+          "widest_curvature_resolved": false
+        }
+      }
+    }
+  }
+}

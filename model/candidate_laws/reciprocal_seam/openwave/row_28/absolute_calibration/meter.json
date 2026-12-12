@@ -1,0 +1,197 @@
+{
+  "level1_manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "inputs_sha256": {
+    "model/candidate_laws/reciprocal_seam/runs/manifest.json": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+    "model/candidate_laws/reciprocal_seam/openwave/row_28/optical_area/readings.json": "15c5673aabad089f6fb9a123dee63554f8dbc42b41b55cc5a4a04f54d4b8ac34",
+    "model/candidate_laws/reciprocal_seam/openwave/row_28/carrier_ruler/readings.json": "a2504b669fef9b458e93c851388fea1d9a2051ce2d465dc63ca86ba337122a1b",
+    "model/candidate_laws/reciprocal_seam/runs/level1-seed2026120113.npz": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+    "model/candidate_laws/reciprocal_seam/openwave/row_28/carrier_ruler/charts.json": "22e71406a1fae332c130eaca4e2dee506614be3a203d2f50930124023c28906e",
+    "code/P_derivation/codata_2022_alpha_fixture.json": "e5a967c2895c51ce11574da0d5fda9630b05d9162335a1e9e06da12cfecc9930",
+    "code/P_derivation/runtime/selection_accounting.json": "9d8033e0f6bc6bcdfe1312589db70caa3a9768ecbe0993ffd21549c17aec6031",
+    "model/cosmology.py": "3647de1533bc882fd2bf98ec625e755199300b83ee92a23218d6324776b1eb1e",
+    "model/executable_model/spherical_carrier.py": "1b45698d7803ea6285eb7617a9c42ef01c029e3748483fbd0741a14802ec35dd"
+  },
+  "detector": {
+    "owners": [
+      9,
+      37
+    ],
+    "cycles": {
+      "6": [
+        6,
+        9,
+        37,
+        78,
+        20
+      ],
+      "7": [
+        9,
+        11,
+        10,
+        36,
+        39,
+        37
+      ]
+    },
+    "step_squared": [
+      "0.1111105",
+      "0.1111115"
+    ],
+    "further_launches": 26,
+    "launch_coefficient_uniform_coefficient_divisions": [
+      [
+        0,
+        "-1",
+        "-1",
+        -111111
+      ],
+      [
+        4,
+        "1/5",
+        "0",
+        22222
+      ],
+      [
+        5,
+        "6/5",
+        "1",
+        133333
+      ],
+      [
+        6,
+        "-7",
+        "-6",
+        -777778
+      ],
+      [
+        7,
+        "36/5",
+        "7",
+        800000
+      ],
+      [
+        8,
+        "-1",
+        "-1",
+        -111111
+      ],
+      [
+        11,
+        "6/5",
+        "1",
+        133333
+      ],
+      [
+        18,
+        "-1",
+        "-1",
+        -111111
+      ],
+      [
+        19,
+        "1/5",
+        "0",
+        22222
+      ]
+    ],
+    "uniform_face_failures": [
+      4,
+      5,
+      6,
+      7,
+      11,
+      19
+    ]
+  },
+  "conditional_regular_transfer": {
+    "declared_level": 202,
+    "regular_owner_area_in_light_ticks_squared": [
+      "2.598067118118",
+      "2.598090500852"
+    ],
+    "regular_light_travel_per_sqrt_area_in_one_tick": [
+      "0.62040153329",
+      "0.620404325107"
+    ],
+    "calibrations": {
+      "model": {
+        "area_in_Planck_units": "1.6309682414",
+        "exact_unit_tick_can_match": false,
+        "area_crossing_tick_can_match": false,
+        "required_tick_in_Planck_times": [
+          "0.792310870888",
+          "0.7923144363"
+        ],
+        "proper_over_optical_area_at_unit_tick": [
+          "0.627756516128",
+          "0.627762165968"
+        ],
+        "unit_tick_required_step_squared": [
+          "0.176996171517",
+          "0.176996171518"
+        ],
+        "conditional_rate_km_s_Mpc": "55.26744968982"
+      },
+      "measured_endpoint": {
+        "area_in_Planck_units": "1.630968209404",
+        "exact_unit_tick_can_match": false,
+        "area_crossing_tick_can_match": false,
+        "required_tick_in_Planck_times": [
+          "0.792310863116",
+          "0.792314428528"
+        ],
+        "proper_over_optical_area_at_unit_tick": [
+          "0.627756503812",
+          "0.627762153653"
+        ],
+        "unit_tick_required_step_squared": [
+          "0.17699617499",
+          "0.176996174991"
+        ],
+        "conditional_rate_km_s_Mpc": "55.26745023194"
+      },
+      "thomson_structured_running": {
+        "area_in_Planck_units": "1.630972095859",
+        "exact_unit_tick_can_match": false,
+        "area_crossing_tick_can_match": false,
+        "required_tick_in_Planck_times": [
+          "0.79231180712",
+          "0.792315372535"
+        ],
+        "proper_over_optical_area_at_unit_tick": [
+          "0.627757999701",
+          "0.627763649556"
+        ],
+        "unit_tick_required_step_squared": [
+          "0.176995753224",
+          "0.176995753225"
+        ],
+        "conditional_rate_km_s_Mpc": "55.26738438330"
+      },
+      "thomson_structured_running_plus_gauge_width": {
+        "area_in_Planck_units": "1.630968241405",
+        "exact_unit_tick_can_match": false,
+        "area_crossing_tick_can_match": false,
+        "required_tick_in_Planck_times": [
+          "0.792310870889",
+          "0.792314436301"
+        ],
+        "proper_over_optical_area_at_unit_tick": [
+          "0.627756516129",
+          "0.62776216597"
+        ],
+        "unit_tick_required_step_squared": [
+          "0.176996171517",
+          "0.176996171518"
+        ],
+        "conditional_rate_km_s_Mpc": "55.26744968975"
+      }
+    },
+    "conditional_rate_at_unit_tick_for_registered_step_km_s_Mpc": "43.78912161578",
+    "pixels_preserving_total_area_if_proper_optical_ratio_changes": {
+      "201": "6.5238729656",
+      "202": "1.6309682414",
+      "203": "0.40774206035"
+    }
+  }
+}

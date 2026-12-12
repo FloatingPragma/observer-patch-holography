@@ -1,0 +1,5093 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "level": 1,
+ "seed": 2026120113,
+ "level_manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+ "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+ "ldc_sources": {
+  "chart.py": "e7618db6212496e389b8352f61e2d0efadc8f529148687348c99cf1047787b7f",
+  "light.py": "83de7597c8430b83ea5b318255454fcf602e94d2fa5b7fe1d8b3213a2d7644df",
+  "export_wiring.mjs": "350c79ec297b3a074ec28e8ec9922586407f5fc32bae62097a26b53dc729b5cd"
+ },
+ "neighbor_receipt_sha256": "41ce969108bef45384b45b8f63580fc1acb6d8c70653db122bf9e726e684798e",
+ "boundary_sha256": "cb39159092fd7c0ac840fd2b08a4911312c41ce2f4a0fa1629ed33a2e9b75621",
+ "selection": {
+  "cycles": 11019,
+  "ties": 2,
+  "predicted_minimum": 32,
+  "predicted_returns": [
+   [
+    0,
+    4,
+    8,
+    4
+   ],
+   [
+    4,
+    0,
+    4,
+    8
+   ],
+   [
+    8,
+    4,
+    0,
+    4
+   ],
+   [
+    4,
+    8,
+    4,
+    0
+   ]
+  ]
+ },
+ "faces": [
+  1,
+  9,
+  25,
+  12
+ ],
+ "home_owners": [
+  1,
+  13,
+  53,
+  22
+ ],
+ "panels": {
+  "1": {
+   "host": 1,
+   "ports": [
+    {
+     "seam": 1,
+     "owner": 3,
+     "slot": 2,
+     "other_endpoint": 0,
+     "owner_outward_sign": -1,
+     "boundary_orientation": 1,
+     "relay_path": [
+      3,
+      1
+     ]
+    },
+    {
+     "seam": 2,
+     "owner": 0,
+     "slot": 2,
+     "other_endpoint": 4,
+     "owner_outward_sign": 1,
+     "boundary_orientation": 1,
+     "relay_path": [
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "seam": 3,
+     "owner": 25,
+     "slot": 2,
+     "other_endpoint": 1,
+     "owner_outward_sign": -1,
+     "boundary_orientation": 1,
+     "relay_path": [
+      25,
+      1
+     ]
+    },
+    {
+     "seam": 4,
+     "owner": 1,
+     "slot": 1,
+     "other_endpoint": 3,
+     "owner_outward_sign": 1,
+     "boundary_orientation": 1,
+     "relay_path": [
+      1
+     ]
+    },
+    {
+     "seam": 6,
+     "owner": 5,
+     "slot": 2,
+     "other_endpoint": 2,
+     "owner_outward_sign": -1,
+     "boundary_orientation": 1,
+     "relay_path": [
+      5,
+      2,
+      24,
+      27,
+      25,
+      1
+     ]
+    },
+    {
+     "seam": 7,
+     "owner": 2,
+     "slot": 2,
+     "other_endpoint": 24,
+     "owner_outward_sign": 1,
+     "boundary_orientation": 1,
+     "relay_path": [
+      2,
+      24,
+      27,
+      25,
+      1
+     ]
+    },
+    {
+     "seam": 8,
+     "owner": 4,
+     "slot": 1,
+     "other_endpoint": 7,
+     "owner_outward_sign": 1,
+     "boundary_orientation": 1,
+     "relay_path": [
+      4,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "seam": 11,
+     "owner": 7,
+     "slot": 0,
+     "other_endpoint": 5,
+     "owner_outward_sign": -1,
+     "boundary_orientation": 1,
+     "relay_path": [
+      7,
+      4,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "seam": 36,
+     "owner": 24,
+     "slot": 1,
+     "other_endpoint": 27,
+     "owner_outward_sign": 1,
+     "boundary_orientation": 1,
+     "relay_path": [
+      24,
+      27,
+      25,
+      1
+     ]
+    },
+    {
+     "seam": 39,
+     "owner": 27,
+     "slot": 0,
+     "other_endpoint": 25,
+     "owner_outward_sign": -1,
+     "boundary_orientation": 1,
+     "relay_path": [
+      27,
+      25,
+      1
+     ]
+    }
+   ],
+   "latency": 5
+  },
+  "9": {
+   "host": 13,
+   "ports": [
+    {
+     "seam": 22,
+     "owner": 33,
+     "slot": 2,
+     "other_endpoint": 13,
+     "owner_outward_sign": -1,
+     "boundary_orientation": 1,
+     "relay_path": [
+      33,
+      13
+     ]
+    },
+    {
+     "seam": 23,
+     "owner": 13,
+     "slot": 1,
+     "other_endpoint": 15,
+     "owner_outward_sign": 1,
+     "boundary_orientation": 1,
+     "relay_path": [
+      13
+     ]
+    },
+    {
+     "seam": 25,
+     "owner": 15,
+     "slot": 1,
+     "other_endpoint": 14,
+     "owner_outward_sign": -1,
+     "boundary_orientation": 1,
+     "relay_path": [
+      15,
+      13
+     ]
+    },
+    {
+     "seam": 26,
+     "owner": 14,
+     "slot": 2,
+     "other_endpoint": 32,
+     "owner_outward_sign": 1,
+     "boundary_orientation": 1,
+     "relay_path": [
+      14,
+      15,
+      13
+     ]
+    },
+    {
+     "seam": 48,
+     "owner": 32,
+     "slot": 1,
+     "other_endpoint": 35,
+     "owner_outward_sign": 1,
+     "boundary_orientation": 1,
+     "relay_path": [
+      32,
+      35,
+      33,
+      13
+     ]
+    },
+    {
+     "seam": 51,
+     "owner": 35,
+     "slot": 0,
+     "other_endpoint": 33,
+     "owner_outward_sign": -1,
+     "boundary_orientation": 1,
+     "relay_path": [
+      35,
+      33,
+      13
+     ]
+    }
+   ],
+   "latency": 3
+  },
+  "25": {
+   "host": 53,
+   "ports": [
+    {
+     "seam": 83,
+     "owner": 73,
+     "slot": 2,
+     "other_endpoint": 53,
+     "owner_outward_sign": -1,
+     "boundary_orientation": 1,
+     "relay_path": [
+      73,
+      53
+     ]
+    },
+    {
+     "seam": 84,
+     "owner": 53,
+     "slot": 1,
+     "other_endpoint": 55,
+     "owner_outward_sign": 1,
+     "boundary_orientation": 1,
+     "relay_path": [
+      53
+     ]
+    },
+    {
+     "seam": 86,
+     "owner": 55,
+     "slot": 1,
+     "other_endpoint": 54,
+     "owner_outward_sign": -1,
+     "boundary_orientation": 1,
+     "relay_path": [
+      55,
+      53
+     ]
+    },
+    {
+     "seam": 87,
+     "owner": 54,
+     "slot": 2,
+     "other_endpoint": 72,
+     "owner_outward_sign": 1,
+     "boundary_orientation": 1,
+     "relay_path": [
+      54,
+      55,
+      53
+     ]
+    },
+    {
+     "seam": 99,
+     "owner": 72,
+     "slot": 1,
+     "other_endpoint": 75,
+     "owner_outward_sign": 1,
+     "boundary_orientation": 1,
+     "relay_path": [
+      72,
+      75,
+      73,
+      53
+     ]
+    },
+    {
+     "seam": 100,
+     "owner": 75,
+     "slot": 0,
+     "other_endpoint": 73,
+     "owner_outward_sign": -1,
+     "boundary_orientation": 1,
+     "relay_path": [
+      75,
+      73,
+      53
+     ]
+    }
+   ],
+   "latency": 3
+  },
+  "12": {
+   "host": 22,
+   "ports": [
+    {
+     "seam": 34,
+     "owner": 22,
+     "slot": 0,
+     "other_endpoint": 76,
+     "owner_outward_sign": 1,
+     "boundary_orientation": 1,
+     "relay_path": [
+      22
+     ]
+    },
+    {
+     "seam": 35,
+     "owner": 61,
+     "slot": 0,
+     "other_endpoint": 22,
+     "owner_outward_sign": -1,
+     "boundary_orientation": 1,
+     "relay_path": [
+      61,
+      22
+     ]
+    },
+    {
+     "seam": 64,
+     "owner": 41,
+     "slot": 0,
+     "other_endpoint": 61,
+     "owner_outward_sign": 1,
+     "boundary_orientation": 1,
+     "relay_path": [
+      41,
+      61,
+      22
+     ]
+    },
+    {
+     "seam": 66,
+     "owner": 58,
+     "slot": 0,
+     "other_endpoint": 41,
+     "owner_outward_sign": -1,
+     "boundary_orientation": 1,
+     "relay_path": [
+      58,
+      76,
+      22
+     ]
+    },
+    {
+     "seam": 91,
+     "owner": 76,
+     "slot": 0,
+     "other_endpoint": 58,
+     "owner_outward_sign": -1,
+     "boundary_orientation": 1,
+     "relay_path": [
+      76,
+      22
+     ]
+    }
+   ],
+   "latency": 2
+  }
+ },
+ "hand_mode_index_ascending": 26,
+ "hand_divisions_per_unit": 100000000,
+ "hand_calibrations": {
+  "1": {
+   "slot": 0,
+   "seam": 3,
+   "outward_sign": 1,
+   "signed_divisions": [
+    14899615,
+    980984,
+    -13854044,
+    -15747171,
+    -2929914,
+    12624353,
+    16385448,
+    4839905,
+    -11226886,
+    -16805964,
+    -6685575,
+    9680214,
+    17003130,
+    8442394,
+    -8004893,
+    -16974325,
+    -10087013,
+    6223187,
+    16719932,
+    11597578,
+    -4358776,
+    -16243333,
+    -12954011,
+    2436436,
+    15550861,
+    14138286,
+    -481717,
+    -14651719,
+    -15134664,
+    -1479404,
+    13557857,
+    15929904,
+    3420865,
+    -12283811,
+    -16513436,
+    -5316862,
+    10846515,
+    16877506,
+    7142198,
+    -9265069
+   ],
+   "minimum_pair_separation": 797675
+  },
+  "13": {
+   "slot": 0,
+   "seam": 22,
+   "outward_sign": 1,
+   "signed_divisions": [
+    58023520,
+    3820241,
+    -53951756,
+    -61324156,
+    -11409953,
+    49162977,
+    63809797,
+    18848027,
+    -43720825,
+    -65447410,
+    -26035612,
+    37697626,
+    66215232,
+    32877185,
+    -31173428,
+    -66103057,
+    -39281823,
+    24234937,
+    65112377,
+    45164408,
+    -16974366,
+    -63256358,
+    -50446761,
+    9488206,
+    60559666,
+    55058680,
+    -1875949,
+    -57058140,
+    -58938872,
+    -5761240,
+    52798316,
+    62035771,
+    13321862,
+    -47836805,
+    -64308219,
+    -20705437,
+    42239546,
+    65726014,
+    27813838,
+    -36080926
+   ],
+   "minimum_pair_separation": 3106384
+  },
+  "53": {
+   "slot": 1,
+   "seam": 84,
+   "outward_sign": 1,
+   "signed_divisions": [
+    38376110,
+    2526665,
+    -35683091,
+    -40559113,
+    -7546416,
+    32515845,
+    42203089,
+    12465875,
+    -28916467,
+    -43286188,
+    -17219664,
+    24932790,
+    43794017,
+    21744604,
+    -20617758,
+    -43719826,
+    -25980560,
+    16028718,
+    43064601,
+    29871236,
+    -11226657,
+    -41837051,
+    -33364926,
+    6275394,
+    40053489,
+    36415198,
+    -1240732,
+    -37737619,
+    -38981514,
+    -3810420,
+    34920218,
+    41029768,
+    8810931,
+    -31638730,
+    -42532740,
+    -13694345,
+    27936765,
+    43470454,
+    18395763,
+    -23863523
+   ],
+   "minimum_pair_separation": 2054528
+  },
+  "22": {
+   "slot": 0,
+   "seam": 34,
+   "outward_sign": 1,
+   "signed_divisions": [
+    18400638,
+    1211489,
+    -17109384,
+    -19447348,
+    -3618367,
+    15590749,
+    20235603,
+    5977157,
+    -13864913,
+    -20754930,
+    -8256511,
+    11954813,
+    20998424,
+    10426137,
+    -9885835,
+    -20962851,
+    -12457200,
+    7685475,
+    20648683,
+    14322707,
+    -5382975,
+    -20060095,
+    -15997867,
+    3008936,
+    19204910,
+    17460416,
+    -594908,
+    -18094493,
+    -18690918,
+    -1827026,
+    16743601,
+    19673018,
+    4224679,
+    -15170188,
+    -20393665,
+    -6566186,
+    13395164,
+    20843282,
+    8820429,
+    -11442119
+   ],
+   "minimum_pair_separation": 985109
+  }
+ },
+ "outward_divisions_per_unit": 1000000000,
+ "trigger_divisions": 1000,
+ "records": [
+  {
+   "home": 1,
+   "reflector": 13,
+   "trials": [
+    {
+     "sign": 1,
+     "extra_remote_wait": 0,
+     "reply_enabled": true,
+     "phase": {
+      "launch": {
+       "pair": [
+        -13854044,
+        -15747171
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        -10087013,
+        6223187
+       ],
+       "index": 17
+      },
+      "echo": true
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        -22988506,
+        -22988506,
+        0,
+        0,
+        0
+       ]
+      ],
+      "host_trigger": 9
+     },
+     "home": {
+      "first_sample": 10,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        -15325671,
+        -15325671,
+        0,
+        -15325671,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ]
+      ],
+      "host_trigger": 17
+     }
+    },
+    {
+     "sign": 1,
+     "extra_remote_wait": 4,
+     "reply_enabled": true,
+     "phase": {
+      "launch": {
+       "pair": [
+        -13854044,
+        -15747171
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        -4358776,
+        -16243333
+       ],
+       "index": 21
+      },
+      "echo": true
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        -22988506,
+        -22988506,
+        0,
+        0,
+        0
+       ]
+      ],
+      "host_trigger": 9
+     },
+     "home": {
+      "first_sample": 14,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        -15325670,
+        -15325670,
+        0,
+        -15325670,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ]
+      ],
+      "host_trigger": 21
+     }
+    },
+    {
+     "sign": -1,
+     "extra_remote_wait": 0,
+     "reply_enabled": true,
+     "phase": {
+      "launch": {
+       "pair": [
+        -13854044,
+        -15747171
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        -10087013,
+        6223187
+       ],
+       "index": 17
+      },
+      "echo": true
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        22988506,
+        22988506,
+        0,
+        0,
+        0
+       ]
+      ],
+      "host_trigger": 9
+     },
+     "home": {
+      "first_sample": 10,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        15325671,
+        15325671,
+        0,
+        15325671,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ]
+      ],
+      "host_trigger": 17
+     }
+    },
+    {
+     "sign": 1,
+     "extra_remote_wait": 0,
+     "reply_enabled": false,
+     "phase": {
+      "launch": {
+       "pair": [
+        -13854044,
+        -15747171
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        7142198,
+        -9265069
+       ],
+       "index": 39
+      },
+      "echo": false
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        -22988506,
+        -22988506,
+        0,
+        0,
+        0
+       ]
+      ],
+      "host_trigger": 9
+     }
+    }
+   ],
+   "raw_durations": [
+    14,
+    18,
+    14
+   ],
+   "corrected_echo": 4
+  },
+  {
+   "home": 1,
+   "reflector": 53,
+   "trials": [
+    {
+     "sign": 1,
+     "extra_remote_wait": 0,
+     "reply_enabled": true,
+     "phase": {
+      "launch": {
+       "pair": [
+        -13854044,
+        -15747171
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        -4358776,
+        -16243333
+       ],
+       "index": 21
+      },
+      "echo": true
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        -547915,
+        0,
+        -852632,
+        -964090,
+        -964090,
+        -1050092
+       ]
+      ],
+      "host_trigger": 11
+     },
+     "home": {
+      "first_sample": 12,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        -682626,
+        -682626,
+        -163249,
+        -682626,
+        0,
+        0,
+        -498816,
+        0,
+        -834437,
+        -834437
+       ]
+      ],
+      "host_trigger": 21
+     }
+    },
+    {
+     "sign": 1,
+     "extra_remote_wait": 4,
+     "reply_enabled": true,
+     "phase": {
+      "launch": {
+       "pair": [
+        -13854044,
+        -15747171
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        15550861,
+        14138286
+       ],
+       "index": 25
+      },
+      "echo": true
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        -547915,
+        0,
+        -852632,
+        -964090,
+        -964090,
+        -1050092
+       ]
+      ],
+      "host_trigger": 11
+     },
+     "home": {
+      "first_sample": 16,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        -682627,
+        -682627,
+        -163249,
+        -682627,
+        0,
+        0,
+        -498815,
+        0,
+        -834437,
+        -834437
+       ]
+      ],
+      "host_trigger": 25
+     }
+    },
+    {
+     "sign": -1,
+     "extra_remote_wait": 0,
+     "reply_enabled": true,
+     "phase": {
+      "launch": {
+       "pair": [
+        -13854044,
+        -15747171
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        -4358776,
+        -16243333
+       ],
+       "index": 21
+      },
+      "echo": true
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        547915,
+        0,
+        852632,
+        964090,
+        964090,
+        1050092
+       ]
+      ],
+      "host_trigger": 11
+     },
+     "home": {
+      "first_sample": 12,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        682626,
+        682626,
+        163249,
+        682626,
+        0,
+        0,
+        498816,
+        0,
+        834437,
+        834437
+       ]
+      ],
+      "host_trigger": 21
+     }
+    },
+    {
+     "sign": 1,
+     "extra_remote_wait": 0,
+     "reply_enabled": false,
+     "phase": {
+      "launch": {
+       "pair": [
+        -13854044,
+        -15747171
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        7142198,
+        -9265069
+       ],
+       "index": 39
+      },
+      "echo": false
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        -547915,
+        0,
+        -852632,
+        -964090,
+        -964090,
+        -1050092
+       ]
+      ],
+      "host_trigger": 11
+     }
+    }
+   ],
+   "raw_durations": [
+    18,
+    22,
+    18
+   ],
+   "corrected_echo": 8
+  },
+  {
+   "home": 1,
+   "reflector": 22,
+   "trials": [
+    {
+     "sign": 1,
+     "extra_remote_wait": 0,
+     "reply_enabled": true,
+     "phase": {
+      "launch": {
+       "pair": [
+        -13854044,
+        -15747171
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        -16974325,
+        -10087013
+       ],
+       "index": 16
+      },
+      "echo": true
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        -18518519,
+        -18518519,
+        0,
+        0,
+        0
+       ]
+      ],
+      "host_trigger": 8
+     },
+     "home": {
+      "first_sample": 9,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -18518518,
+        -18518518
+       ]
+      ],
+      "host_trigger": 16
+     }
+    },
+    {
+     "sign": 1,
+     "extra_remote_wait": 3,
+     "reply_enabled": true,
+     "phase": {
+      "launch": {
+       "pair": [
+        -13854044,
+        -15747171
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        16719932,
+        11597578
+       ],
+       "index": 19
+      },
+      "echo": true
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        -18518519,
+        -18518519,
+        0,
+        0,
+        0
+       ]
+      ],
+      "host_trigger": 8
+     },
+     "home": {
+      "first_sample": 12,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -18518518,
+        -18518518
+       ]
+      ],
+      "host_trigger": 19
+     }
+    },
+    {
+     "sign": -1,
+     "extra_remote_wait": 0,
+     "reply_enabled": true,
+     "phase": {
+      "launch": {
+       "pair": [
+        -13854044,
+        -15747171
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        -16974325,
+        -10087013
+       ],
+       "index": 16
+      },
+      "echo": true
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        18518519,
+        18518519,
+        0,
+        0,
+        0
+       ]
+      ],
+      "host_trigger": 8
+     },
+     "home": {
+      "first_sample": 9,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        18518518,
+        18518518
+       ]
+      ],
+      "host_trigger": 16
+     }
+    },
+    {
+     "sign": 1,
+     "extra_remote_wait": 0,
+     "reply_enabled": false,
+     "phase": {
+      "launch": {
+       "pair": [
+        -13854044,
+        -15747171
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        7142198,
+        -9265069
+       ],
+       "index": 39
+      },
+      "echo": false
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        -18518519,
+        -18518519,
+        0,
+        0,
+        0
+       ]
+      ],
+      "host_trigger": 8
+     }
+    }
+   ],
+   "raw_durations": [
+    13,
+    16,
+    13
+   ],
+   "corrected_echo": 4
+  },
+  {
+   "home": 13,
+   "reflector": 1,
+   "trials": [
+    {
+     "sign": 1,
+     "extra_remote_wait": 0,
+     "reply_enabled": true,
+     "phase": {
+      "launch": {
+       "pair": [
+        -53951756,
+        -61324156
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        -39281823,
+        24234937
+       ],
+       "index": 17
+      },
+      "echo": true
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        -15325670,
+        -15325670,
+        0,
+        -15325670,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ]
+      ],
+      "host_trigger": 11
+     },
+     "home": {
+      "first_sample": 12,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        -22988506,
+        -22988506,
+        0,
+        0,
+        0
+       ]
+      ],
+      "host_trigger": 17
+     }
+    },
+    {
+     "sign": 1,
+     "extra_remote_wait": 6,
+     "reply_enabled": true,
+     "phase": {
+      "launch": {
+       "pair": [
+        -53951756,
+        -61324156
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        -50446761,
+        9488206
+       ],
+       "index": 23
+      },
+      "echo": true
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        -15325670,
+        -15325670,
+        0,
+        -15325670,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ]
+      ],
+      "host_trigger": 11
+     },
+     "home": {
+      "first_sample": 18,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        -22988506,
+        -22988506,
+        0,
+        0,
+        0
+       ]
+      ],
+      "host_trigger": 23
+     }
+    },
+    {
+     "sign": -1,
+     "extra_remote_wait": 0,
+     "reply_enabled": true,
+     "phase": {
+      "launch": {
+       "pair": [
+        -53951756,
+        -61324156
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        -39281823,
+        24234937
+       ],
+       "index": 17
+      },
+      "echo": true
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        15325670,
+        15325670,
+        0,
+        15325670,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ]
+      ],
+      "host_trigger": 11
+     },
+     "home": {
+      "first_sample": 12,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        22988506,
+        22988506,
+        0,
+        0,
+        0
+       ]
+      ],
+      "host_trigger": 17
+     }
+    },
+    {
+     "sign": 1,
+     "extra_remote_wait": 0,
+     "reply_enabled": false,
+     "phase": {
+      "launch": {
+       "pair": [
+        -53951756,
+        -61324156
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        27813838,
+        -36080926
+       ],
+       "index": 39
+      },
+      "echo": false
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        -15325670,
+        -15325670,
+        0,
+        -15325670,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ]
+      ],
+      "host_trigger": 11
+     }
+    }
+   ],
+   "raw_durations": [
+    14,
+    20,
+    14
+   ],
+   "corrected_echo": 4
+  },
+  {
+   "home": 13,
+   "reflector": 53,
+   "trials": [
+    {
+     "sign": 1,
+     "extra_remote_wait": 0,
+     "reply_enabled": true,
+     "phase": {
+      "launch": {
+       "pair": [
+        -53951756,
+        -61324156
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        -31173428,
+        -66103057
+       ],
+       "index": 15
+      },
+      "echo": true
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -37037037
+       ]
+      ],
+      "host_trigger": 9
+     },
+     "home": {
+      "first_sample": 10,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -37037037
+       ]
+      ],
+      "host_trigger": 15
+     }
+    },
+    {
+     "sign": 1,
+     "extra_remote_wait": 4,
+     "reply_enabled": true,
+     "phase": {
+      "launch": {
+       "pair": [
+        -53951756,
+        -61324156
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        65112377,
+        45164408
+       ],
+       "index": 19
+      },
+      "echo": true
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -37037037
+       ]
+      ],
+      "host_trigger": 9
+     },
+     "home": {
+      "first_sample": 14,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -37037037
+       ]
+      ],
+      "host_trigger": 19
+     }
+    },
+    {
+     "sign": -1,
+     "extra_remote_wait": 0,
+     "reply_enabled": true,
+     "phase": {
+      "launch": {
+       "pair": [
+        -53951756,
+        -61324156
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        -31173428,
+        -66103057
+       ],
+       "index": 15
+      },
+      "echo": true
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        37037037
+       ]
+      ],
+      "host_trigger": 9
+     },
+     "home": {
+      "first_sample": 10,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        37037037
+       ]
+      ],
+      "host_trigger": 15
+     }
+    },
+    {
+     "sign": 1,
+     "extra_remote_wait": 0,
+     "reply_enabled": false,
+     "phase": {
+      "launch": {
+       "pair": [
+        -53951756,
+        -61324156
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        27813838,
+        -36080926
+       ],
+       "index": 39
+      },
+      "echo": false
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -37037037
+       ]
+      ],
+      "host_trigger": 9
+     }
+    }
+   ],
+   "raw_durations": [
+    12,
+    16,
+    12
+   ],
+   "corrected_echo": 4
+  },
+  {
+   "home": 13,
+   "reflector": 22,
+   "trials": [
+    {
+     "sign": 1,
+     "extra_remote_wait": 0,
+     "reply_enabled": true,
+     "phase": {
+      "launch": {
+       "pair": [
+        -53951756,
+        -61324156
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        24234937,
+        65112377
+       ],
+       "index": 18
+      },
+      "echo": true
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        -343581,
+        -343581,
+        0,
+        -502972,
+        -548697
+       ]
+      ],
+      "host_trigger": 10
+     },
+     "home": {
+      "first_sample": 11,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        -448934,
+        -281228,
+        -281228,
+        0,
+        -124704,
+        -602735
+       ]
+      ],
+      "host_trigger": 18
+     }
+    },
+    {
+     "sign": 1,
+     "extra_remote_wait": 3,
+     "reply_enabled": true,
+     "phase": {
+      "launch": {
+       "pair": [
+        -53951756,
+        -61324156
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        -16974366,
+        -63256358
+       ],
+       "index": 21
+      },
+      "echo": true
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        -343581,
+        -343581,
+        0,
+        -502972,
+        -548697
+       ]
+      ],
+      "host_trigger": 10
+     },
+     "home": {
+      "first_sample": 14,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        -448934,
+        -281229,
+        -281229,
+        0,
+        -124703,
+        -602735
+       ]
+      ],
+      "host_trigger": 21
+     }
+    },
+    {
+     "sign": -1,
+     "extra_remote_wait": 0,
+     "reply_enabled": true,
+     "phase": {
+      "launch": {
+       "pair": [
+        -53951756,
+        -61324156
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        24234937,
+        65112377
+       ],
+       "index": 18
+      },
+      "echo": true
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        343581,
+        343581,
+        0,
+        502972,
+        548697
+       ]
+      ],
+      "host_trigger": 10
+     },
+     "home": {
+      "first_sample": 11,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        448934,
+        281228,
+        281228,
+        0,
+        124704,
+        602735
+       ]
+      ],
+      "host_trigger": 18
+     }
+    },
+    {
+     "sign": 1,
+     "extra_remote_wait": 0,
+     "reply_enabled": false,
+     "phase": {
+      "launch": {
+       "pair": [
+        -53951756,
+        -61324156
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        27813838,
+        -36080926
+       ],
+       "index": 39
+      },
+      "echo": false
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        -343581,
+        -343581,
+        0,
+        -502972,
+        -548697
+       ]
+      ],
+      "host_trigger": 10
+     }
+    }
+   ],
+   "raw_durations": [
+    15,
+    18,
+    15
+   ],
+   "corrected_echo": 8
+  },
+  {
+   "home": 53,
+   "reflector": 1,
+   "trials": [
+    {
+     "sign": 1,
+     "extra_remote_wait": 0,
+     "reply_enabled": true,
+     "phase": {
+      "launch": {
+       "pair": [
+        -35683091,
+        -40559113
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        -11226657,
+        -41837051
+       ],
+       "index": 21
+      },
+      "echo": true
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        -682626,
+        -682626,
+        -163249,
+        -682626,
+        0,
+        0,
+        -498815,
+        0,
+        -834438,
+        -834438
+       ]
+      ],
+      "host_trigger": 13
+     },
+     "home": {
+      "first_sample": 14,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        -547915,
+        0,
+        -852632,
+        -964090,
+        -964090,
+        -1050092
+       ]
+      ],
+      "host_trigger": 21
+     }
+    },
+    {
+     "sign": 1,
+     "extra_remote_wait": 6,
+     "reply_enabled": true,
+     "phase": {
+      "launch": {
+       "pair": [
+        -35683091,
+        -40559113
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        -1240732,
+        -37737619
+       ],
+       "index": 27
+      },
+      "echo": true
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        -682626,
+        -682626,
+        -163249,
+        -682626,
+        0,
+        0,
+        -498815,
+        0,
+        -834438,
+        -834438
+       ]
+      ],
+      "host_trigger": 13
+     },
+     "home": {
+      "first_sample": 20,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        -547915,
+        0,
+        -852632,
+        -964090,
+        -964090,
+        -1050092
+       ]
+      ],
+      "host_trigger": 27
+     }
+    },
+    {
+     "sign": -1,
+     "extra_remote_wait": 0,
+     "reply_enabled": true,
+     "phase": {
+      "launch": {
+       "pair": [
+        -35683091,
+        -40559113
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        -11226657,
+        -41837051
+       ],
+       "index": 21
+      },
+      "echo": true
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        682626,
+        682626,
+        163249,
+        682626,
+        0,
+        0,
+        498815,
+        0,
+        834438,
+        834438
+       ]
+      ],
+      "host_trigger": 13
+     },
+     "home": {
+      "first_sample": 14,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        547915,
+        0,
+        852632,
+        964090,
+        964090,
+        1050092
+       ]
+      ],
+      "host_trigger": 21
+     }
+    },
+    {
+     "sign": 1,
+     "extra_remote_wait": 0,
+     "reply_enabled": false,
+     "phase": {
+      "launch": {
+       "pair": [
+        -35683091,
+        -40559113
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        18395763,
+        -23863523
+       ],
+       "index": 39
+      },
+      "echo": false
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        -682626,
+        -682626,
+        -163249,
+        -682626,
+        0,
+        0,
+        -498815,
+        0,
+        -834438,
+        -834438
+       ]
+      ],
+      "host_trigger": 13
+     }
+    }
+   ],
+   "raw_durations": [
+    18,
+    24,
+    18
+   ],
+   "corrected_echo": 8
+  },
+  {
+   "home": 53,
+   "reflector": 13,
+   "trials": [
+    {
+     "sign": 1,
+     "extra_remote_wait": 0,
+     "reply_enabled": true,
+     "phase": {
+      "launch": {
+       "pair": [
+        -35683091,
+        -40559113
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        -20617758,
+        -43719826
+       ],
+       "index": 15
+      },
+      "echo": true
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -37037037
+       ]
+      ],
+      "host_trigger": 9
+     },
+     "home": {
+      "first_sample": 10,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -37037037
+       ]
+      ],
+      "host_trigger": 15
+     }
+    },
+    {
+     "sign": 1,
+     "extra_remote_wait": 4,
+     "reply_enabled": true,
+     "phase": {
+      "launch": {
+       "pair": [
+        -35683091,
+        -40559113
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        43064601,
+        29871236
+       ],
+       "index": 19
+      },
+      "echo": true
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -37037037
+       ]
+      ],
+      "host_trigger": 9
+     },
+     "home": {
+      "first_sample": 14,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -37037038
+       ]
+      ],
+      "host_trigger": 19
+     }
+    },
+    {
+     "sign": -1,
+     "extra_remote_wait": 0,
+     "reply_enabled": true,
+     "phase": {
+      "launch": {
+       "pair": [
+        -35683091,
+        -40559113
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        -20617758,
+        -43719826
+       ],
+       "index": 15
+      },
+      "echo": true
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        37037037
+       ]
+      ],
+      "host_trigger": 9
+     },
+     "home": {
+      "first_sample": 10,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        37037037
+       ]
+      ],
+      "host_trigger": 15
+     }
+    },
+    {
+     "sign": 1,
+     "extra_remote_wait": 0,
+     "reply_enabled": false,
+     "phase": {
+      "launch": {
+       "pair": [
+        -35683091,
+        -40559113
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        18395763,
+        -23863523
+       ],
+       "index": 39
+      },
+      "echo": false
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -37037037
+       ]
+      ],
+      "host_trigger": 9
+     }
+    }
+   ],
+   "raw_durations": [
+    12,
+    16,
+    12
+   ],
+   "corrected_echo": 4
+  },
+  {
+   "home": 53,
+   "reflector": 22,
+   "trials": [
+    {
+     "sign": 1,
+     "extra_remote_wait": 0,
+     "reply_enabled": true,
+     "phase": {
+      "launch": {
+       "pair": [
+        -35683091,
+        -40559113
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        21744604,
+        -20617758
+       ],
+       "index": 14
+      },
+      "echo": true
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        -18518519,
+        0
+       ]
+      ],
+      "host_trigger": 8
+     },
+     "home": {
+      "first_sample": 9,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        -18518519,
+        0,
+        0,
+        0
+       ]
+      ],
+      "host_trigger": 14
+     }
+    },
+    {
+     "sign": 1,
+     "extra_remote_wait": 3,
+     "reply_enabled": true,
+     "phase": {
+      "launch": {
+       "pair": [
+        -35683091,
+        -40559113
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        -25980560,
+        16028718
+       ],
+       "index": 17
+      },
+      "echo": true
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        -18518519,
+        0
+       ]
+      ],
+      "host_trigger": 8
+     },
+     "home": {
+      "first_sample": 12,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        -18518519,
+        0,
+        0,
+        0
+       ]
+      ],
+      "host_trigger": 17
+     }
+    },
+    {
+     "sign": -1,
+     "extra_remote_wait": 0,
+     "reply_enabled": true,
+     "phase": {
+      "launch": {
+       "pair": [
+        -35683091,
+        -40559113
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        21744604,
+        -20617758
+       ],
+       "index": 14
+      },
+      "echo": true
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        18518519,
+        0
+       ]
+      ],
+      "host_trigger": 8
+     },
+     "home": {
+      "first_sample": 9,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        18518519,
+        0,
+        0,
+        0
+       ]
+      ],
+      "host_trigger": 14
+     }
+    },
+    {
+     "sign": 1,
+     "extra_remote_wait": 0,
+     "reply_enabled": false,
+     "phase": {
+      "launch": {
+       "pair": [
+        -35683091,
+        -40559113
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        18395763,
+        -23863523
+       ],
+       "index": 39
+      },
+      "echo": false
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        -18518519,
+        0
+       ]
+      ],
+      "host_trigger": 8
+     }
+    }
+   ],
+   "raw_durations": [
+    11,
+    14,
+    11
+   ],
+   "corrected_echo": 4
+  },
+  {
+   "home": 22,
+   "reflector": 1,
+   "trials": [
+    {
+     "sign": 1,
+     "extra_remote_wait": 0,
+     "reply_enabled": true,
+     "phase": {
+      "launch": {
+       "pair": [
+        -17109384,
+        -19447348
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        -20962851,
+        -12457200
+       ],
+       "index": 16
+      },
+      "echo": true
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -18518519,
+        -18518519
+       ]
+      ],
+      "host_trigger": 11
+     },
+     "home": {
+      "first_sample": 12,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        -18518519,
+        -18518519,
+        0,
+        0,
+        0
+       ]
+      ],
+      "host_trigger": 16
+     }
+    },
+    {
+     "sign": 1,
+     "extra_remote_wait": 6,
+     "reply_enabled": true,
+     "phase": {
+      "launch": {
+       "pair": [
+        -17109384,
+        -19447348
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        -20060095,
+        -15997867
+       ],
+       "index": 22
+      },
+      "echo": true
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -18518519,
+        -18518519
+       ]
+      ],
+      "host_trigger": 11
+     },
+     "home": {
+      "first_sample": 18,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        -18518519,
+        -18518519,
+        0,
+        0,
+        0
+       ]
+      ],
+      "host_trigger": 22
+     }
+    },
+    {
+     "sign": -1,
+     "extra_remote_wait": 0,
+     "reply_enabled": true,
+     "phase": {
+      "launch": {
+       "pair": [
+        -17109384,
+        -19447348
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        -20962851,
+        -12457200
+       ],
+       "index": 16
+      },
+      "echo": true
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        18518519,
+        18518519
+       ]
+      ],
+      "host_trigger": 11
+     },
+     "home": {
+      "first_sample": 12,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        18518519,
+        18518519,
+        0,
+        0,
+        0
+       ]
+      ],
+      "host_trigger": 16
+     }
+    },
+    {
+     "sign": 1,
+     "extra_remote_wait": 0,
+     "reply_enabled": false,
+     "phase": {
+      "launch": {
+       "pair": [
+        -17109384,
+        -19447348
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        8820429,
+        -11442119
+       ],
+       "index": 39
+      },
+      "echo": false
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -18518519,
+        -18518519
+       ]
+      ],
+      "host_trigger": 11
+     }
+    }
+   ],
+   "raw_durations": [
+    13,
+    19,
+    13
+   ],
+   "corrected_echo": 4
+  },
+  {
+   "home": 22,
+   "reflector": 13,
+   "trials": [
+    {
+     "sign": 1,
+     "extra_remote_wait": 0,
+     "reply_enabled": true,
+     "phase": {
+      "launch": {
+       "pair": [
+        -17109384,
+        -19447348
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        7685475,
+        20648683
+       ],
+       "index": 18
+      },
+      "echo": true
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        -448934,
+        -281229,
+        -281229,
+        0,
+        -124704,
+        -602735
+       ]
+      ],
+      "host_trigger": 11
+     },
+     "home": {
+      "first_sample": 12,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        -343581,
+        -343581,
+        0,
+        -502972,
+        -548697
+       ]
+      ],
+      "host_trigger": 18
+     }
+    },
+    {
+     "sign": 1,
+     "extra_remote_wait": 4,
+     "reply_enabled": true,
+     "phase": {
+      "launch": {
+       "pair": [
+        -17109384,
+        -19447348
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        -20060095,
+        -15997867
+       ],
+       "index": 22
+      },
+      "echo": true
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        -448934,
+        -281229,
+        -281229,
+        0,
+        -124704,
+        -602735
+       ]
+      ],
+      "host_trigger": 11
+     },
+     "home": {
+      "first_sample": 16,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        -343581,
+        -343581,
+        0,
+        -502972,
+        -548697
+       ]
+      ],
+      "host_trigger": 22
+     }
+    },
+    {
+     "sign": -1,
+     "extra_remote_wait": 0,
+     "reply_enabled": true,
+     "phase": {
+      "launch": {
+       "pair": [
+        -17109384,
+        -19447348
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        7685475,
+        20648683
+       ],
+       "index": 18
+      },
+      "echo": true
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        448934,
+        281229,
+        281229,
+        0,
+        124704,
+        602735
+       ]
+      ],
+      "host_trigger": 11
+     },
+     "home": {
+      "first_sample": 12,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        343581,
+        343581,
+        0,
+        502972,
+        548697
+       ]
+      ],
+      "host_trigger": 18
+     }
+    },
+    {
+     "sign": 1,
+     "extra_remote_wait": 0,
+     "reply_enabled": false,
+     "phase": {
+      "launch": {
+       "pair": [
+        -17109384,
+        -19447348
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        8820429,
+        -11442119
+       ],
+       "index": 39
+      },
+      "echo": false
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        -448934,
+        -281229,
+        -281229,
+        0,
+        -124704,
+        -602735
+       ]
+      ],
+      "host_trigger": 11
+     }
+    }
+   ],
+   "raw_durations": [
+    15,
+    19,
+    15
+   ],
+   "corrected_echo": 8
+  },
+  {
+   "home": 22,
+   "reflector": 53,
+   "trials": [
+    {
+     "sign": 1,
+     "extra_remote_wait": 0,
+     "reply_enabled": true,
+     "phase": {
+      "launch": {
+       "pair": [
+        -17109384,
+        -19447348
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        10426137,
+        -9885835
+       ],
+       "index": 14
+      },
+      "echo": true
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        -18518519,
+        0,
+        0,
+        0
+       ]
+      ],
+      "host_trigger": 9
+     },
+     "home": {
+      "first_sample": 10,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        -18518519,
+        0
+       ]
+      ],
+      "host_trigger": 14
+     }
+    },
+    {
+     "sign": 1,
+     "extra_remote_wait": 4,
+     "reply_enabled": true,
+     "phase": {
+      "launch": {
+       "pair": [
+        -17109384,
+        -19447348
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        7685475,
+        20648683
+       ],
+       "index": 18
+      },
+      "echo": true
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        -18518519,
+        0,
+        0,
+        0
+       ]
+      ],
+      "host_trigger": 9
+     },
+     "home": {
+      "first_sample": 14,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        -18518518,
+        0
+       ]
+      ],
+      "host_trigger": 18
+     }
+    },
+    {
+     "sign": -1,
+     "extra_remote_wait": 0,
+     "reply_enabled": true,
+     "phase": {
+      "launch": {
+       "pair": [
+        -17109384,
+        -19447348
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        10426137,
+        -9885835
+       ],
+       "index": 14
+      },
+      "echo": true
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        18518519,
+        0,
+        0,
+        0
+       ]
+      ],
+      "host_trigger": 9
+     },
+     "home": {
+      "first_sample": 10,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        18518519,
+        0
+       ]
+      ],
+      "host_trigger": 14
+     }
+    },
+    {
+     "sign": 1,
+     "extra_remote_wait": 0,
+     "reply_enabled": false,
+     "phase": {
+      "launch": {
+       "pair": [
+        -17109384,
+        -19447348
+       ],
+       "index": 3
+      },
+      "return_or_stop": {
+       "pair": [
+        8820429,
+        -11442119
+       ],
+       "index": 39
+      },
+      "echo": false
+     },
+     "far": {
+      "first_sample": 4,
+      "signed_endpoint_rows": [
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        -18518519,
+        0,
+        0,
+        0
+       ]
+      ],
+      "host_trigger": 9
+     }
+    }
+   ],
+   "raw_durations": [
+    11,
+    15,
+    11
+   ],
+   "corrected_echo": 4
+  }
+ ],
+ "corrected_returns": [
+  [
+   0,
+   4,
+   8,
+   4
+  ],
+  [
+   4,
+   0,
+   4,
+   8
+  ],
+  [
+   8,
+   4,
+   0,
+   4
+  ],
+  [
+   4,
+   8,
+   4,
+   0
+  ]
+ ],
+ "squared_margins": [
+  32,
+  32,
+  32,
+  32
+ ],
+ "controls": {
+  "gains": [
+   0.5,
+   1,
+   2,
+   3
+  ],
+  "optical_squares": [
+   {
+    "H_times_radius": 0,
+    "side": 1.414213562,
+    "diagonal": 2,
+    "local_gaps": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "H_times_radius": 1,
+    "side": 1.513374007,
+    "diagonal": 2,
+    "local_gaps": [
+     -0.145150442,
+     -0.580601768,
+     -2.322407071,
+     -5.225415909
+    ]
+   }
+  ],
+  "adverse_one_tick_gap": -1
+ }
+}
