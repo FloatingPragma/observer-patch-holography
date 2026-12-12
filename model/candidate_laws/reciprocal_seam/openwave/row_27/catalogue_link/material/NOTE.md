@@ -4,6 +4,8 @@
 
 [Calculation](read.py) · [Observer records and bounds](readings.json) · [Independent native exchange check](test_material.py) · [Finite algebra](Star.lean) · [Emitters and work](../../../row_26/catalogue_source/broadcast/NOTE.md) · [Passive transfer and clock calibration](../broadcast/NOTE.md)
 
+The [balanced ordinary opening](launch/NOTE.md) gives two markers at the same contact count. One moves closer to the opening and the other farther away.
+
 ## One aperture, no replacement
 
 The patch and opening records are from **20261203-electric-seams-v1**, run **level202-r7904**, manifest SHA-256 **c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac**. All exposures and subsequent readings here are simulated follow-ups. The two patch selections and exposure choices are exploratory.
