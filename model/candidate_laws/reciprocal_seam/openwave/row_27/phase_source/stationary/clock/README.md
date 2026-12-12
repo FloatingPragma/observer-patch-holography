@@ -4,6 +4,8 @@ Two arrangements of a single launch excite the **same free frequency**. When the
 
 [Exact line and integer calibration](line.py) · [Exterior transfer](transfer.py) · [Clock quadratures](readings.json) · [Checks against the Collider](test_clock.py)
 
+[Extracting a common change](common/NOTE.md) from the two receivers’ recorded quadratures recovers a deliberately imposed timing error. The same test gives zero common change to reporting precision for the source alone under the two-component response model. The second optical mode has zero coupling to all 120 contacts touching the twelve pentagons.
+
 ## What a receiver can compare
 
 Use the [four-stock high and low work preparations](../README.md#same-four-stocks-in-both-directions) on the fully enrolled Level 4 sphere, release 20261203-electric-seams-v1, seed 2026120113, manifest SHA-256 dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a. They differ in [measured dressed exchange work](../../../../row_26/vacuum_release/resonant/README.md) by $D$ in 0.9620786664–0.9620939927. The antisymmetric word combination has the higher work. The calculation uses $D=0.9620856481722$ from the earlier two odd means. The same c2–c6 calibrations, separate minimum fields, transverse vacuum and absence of extra sector phases apply here.

@@ -4,6 +4,8 @@
 
 [Design](DESIGN.md) · [Simulated observations](readings.json) · [Replay](measure.py) · [Independent checks](test_records.py) · [Finite implications in Lean](Records.lean) · [Field calculation](LIGHT.md)
 
+Two further tests separate the gravity premises. [Retaining every outside charge](partition/NOTE.md) gives the same entropy balance. In a symmetric additive area model only two independent differences in area cost need calibration. [Two equal changes of material energy](virial/NOTE.md) give different local motion. Only the collective contrast stays fixed at every contact in the reduced release. Neither test identifies a proper area by counting records.
+
 ## The observers' five answers
 
 Take owners 0, 256, 512, 768 and 1024 in that order, on the fully enrolled Level 4 sphere. They share the [ten alternatives](../RELEASE.md) with three colours in their symmetric sum, one lower and one vacancy. The lower is two or three places from the vacancy. Give each alternative its minimum field and c5 vacuum. Relative phases survive an arbitrary parked wait. The simulated banks use the release, seed and manifest in the [design](DESIGN.md). The archive supplies the wiring. The preparation and instruments are commissioned.
@@ -59,7 +61,7 @@ The last two controls commute with $B$. They have identical charge populations a
 
 ## Exactly what this supplies for gravity
 
-This is a local modular response to the energy governing the material motion and an equal conditional information loss in the same record. The [regional theorem](../../../../experiments/static_exterior/README.md) needs the ball-weighted action stress, its clock and length calibration and the change of independent proper area at fixed volume. An entropy derivative per internal exchange unit alone gives none of those calibrations. The kicks resolve internal motion. They do not translate the entire excitation relative to a surveyed station. Its invariant rest mass and the gravitational coupling remain open. The two echoes are a source meter. A common weak metric interpreted solely from the specified linear field response would miss the last row of the table.
+This is a local modular response to the energy governing the material motion and an equal conditional information loss in the same record. The [regional theorem](../../../../experiments/static_exterior/README.md) needs the ball-weighted action stress, its clock and length calibration and a calibrated boundary term at fixed proper volume. An entropy derivative per internal exchange unit alone gives none of those calibrations. The kicks resolve internal motion. They do not translate the entire excitation relative to a surveyed station. Its invariant rest mass and the gravitational coupling remain open. The two echoes are a source meter. A common weak metric interpreted solely from the specified linear field response would miss the last row of the table.
 
 ## How to conclude gravity without detecting the area change
 

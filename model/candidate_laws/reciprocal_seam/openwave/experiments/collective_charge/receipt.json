@@ -1,0 +1,431 @@
+{
+  "design_hashes": {
+    "DESIGN.md": "df6278cc360b03c4dbc7ff7eef1b95874753bcaf46ef5da4ba9600bea7b7a82f",
+    "APERTURE.md": "70a99006ab5f1211a9764c862b7fd683fe1e0485fdcd313099989becc37e1467"
+  },
+  "algebra": {
+    "component_order": [
+      "colour cube",
+      "mixed colour",
+      "mixed weak",
+      "gravitational",
+      "abelian cube"
+    ],
+    "compressed_placements": {
+      "00": 1,
+      "01": 4,
+      "02": 4,
+      "10": 4,
+      "11": 12,
+      "12": 12,
+      "20": 6,
+      "21": 12,
+      "22": 12,
+      "30": 4,
+      "31": 4,
+      "32": 4
+    },
+    "checked_sectors": 12,
+    "examples": {
+      "one_plus_three": {
+        "copies": {
+          "01": 1,
+          "10": 1,
+          "12": 1,
+          "21": 1,
+          "30": 1
+        },
+        "central_x": "2/3",
+        "colour_if_upper_neutral": "1/3",
+        "count_difference": 5,
+        "anomaly_traces": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "doublets": 4,
+        "parity_even": true,
+        "has_triplet": true,
+        "minimum_owners": 3,
+        "fits_compressed_placements": true,
+        "fits_one_determinant": true
+      },
+      "two_no_triplet": {
+        "copies": {
+          "01": 1,
+          "30": 1,
+          "31": 3,
+          "32": 2
+        },
+        "central_x": "4/9",
+        "colour_if_upper_neutral": "2/9",
+        "count_difference": 0,
+        "anomaly_traces": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "doublets": 4,
+        "parity_even": true,
+        "has_triplet": false,
+        "minimum_owners": 4,
+        "fits_compressed_placements": true,
+        "fits_one_determinant": false
+      },
+      "two_wrong_parity": {
+        "copies": {
+          "01": 1,
+          "02": 1,
+          "10": 2,
+          "11": 1,
+          "22": 4,
+          "31": 1,
+          "32": 2
+        },
+        "central_x": "5/6",
+        "colour_if_upper_neutral": "5/12",
+        "count_difference": 0,
+        "anomaly_traces": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "doublets": 5,
+        "parity_even": false,
+        "has_triplet": true,
+        "minimum_owners": 4,
+        "fits_compressed_placements": true,
+        "fits_one_determinant": false
+      },
+      "three_with_triplet": {
+        "copies": {
+          "01": 1,
+          "02": 2,
+          "10": 2,
+          "11": 4,
+          "22": 10,
+          "31": 1,
+          "32": 3
+        },
+        "central_x": "14/15",
+        "colour_if_upper_neutral": "7/15",
+        "count_difference": 0,
+        "anomaly_traces": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "doublets": 14,
+        "parity_even": true,
+        "has_triplet": true,
+        "minimum_owners": 4,
+        "fits_compressed_placements": true,
+        "fits_one_determinant": false
+      },
+      "lift_1": {
+        "copies": {
+          "01": 1,
+          "10": 73,
+          "12": 25,
+          "21": 49,
+          "30": 73,
+          "32": 221
+        },
+        "central_x": "74/147",
+        "colour_if_upper_neutral": "37/147",
+        "count_difference": 0,
+        "anomaly_traces": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "doublets": 148,
+        "parity_even": true,
+        "has_triplet": true,
+        "minimum_owners": 4,
+        "fits_compressed_placements": false,
+        "fits_one_determinant": false
+      },
+      "lift_5": {
+        "copies": {
+          "01": 1,
+          "10": 361,
+          "12": 121,
+          "21": 241,
+          "30": 361,
+          "32": 1085
+        },
+        "central_x": "362/723",
+        "colour_if_upper_neutral": "181/723",
+        "count_difference": 0,
+        "anomaly_traces": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "doublets": 724,
+        "parity_even": true,
+        "has_triplet": true,
+        "minimum_owners": 4,
+        "fits_compressed_placements": false,
+        "fits_one_determinant": false
+      }
+    }
+  },
+  "material": {
+    "release": "20261203-electric-seams-v1",
+    "manifest": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+    "sphere_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+    "paths": [
+      {
+        "eligible": 72,
+        "sites": [
+          2,
+          5,
+          7,
+          4
+        ],
+        "retained_double": false,
+        "prefixes": [
+          [
+            1,
+            1,
+            1,
+            255,
+            5,
+            49,
+            5
+          ],
+          [
+            1,
+            1,
+            1,
+            255,
+            5,
+            5,
+            5
+          ],
+          [
+            1,
+            1,
+            1,
+            255,
+            5,
+            5,
+            5
+          ],
+          [
+            1,
+            1,
+            1,
+            255,
+            1,
+            5,
+            1
+          ]
+        ]
+      },
+      {
+        "eligible": 73,
+        "sites": [
+          4,
+          7,
+          6,
+          20
+        ],
+        "retained_double": true,
+        "prefixes": [
+          [
+            1,
+            1,
+            1,
+            255,
+            1,
+            5,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            255,
+            5,
+            5,
+            5
+          ],
+          [
+            1,
+            1,
+            1,
+            255,
+            5,
+            5,
+            9
+          ],
+          [
+            2,
+            2,
+            0,
+            255,
+            6,
+            6,
+            6
+          ]
+        ]
+      }
+    ],
+    "sharp_choices": 125,
+    "colour_gate_refusals": 98,
+    "repeat_refusals": 21,
+    "accepted_inputs": 6,
+    "colour_odd": "1/125",
+    "colour_and_four_odd": "1/500",
+    "four_odd_without_colour_gate": "1/50",
+    "fixed_double_after_odd": "1/4",
+    "odd_by_pair": [
+      [
+        0,
+        1,
+        "1",
+        "1",
+        "1/2",
+        "1/2"
+      ],
+      [
+        0,
+        2,
+        "1",
+        "1/2",
+        "1",
+        "1/2"
+      ],
+      [
+        0,
+        3,
+        "1",
+        "1/2",
+        "1/2",
+        "1"
+      ],
+      [
+        1,
+        2,
+        "1",
+        "1/2",
+        "1/2",
+        "1"
+      ],
+      [
+        1,
+        3,
+        "1",
+        "1/2",
+        "1",
+        "1/2"
+      ],
+      [
+        2,
+        3,
+        "1",
+        "1",
+        "1/2",
+        "1/2"
+      ]
+    ],
+    "adjacent_odd_rank": 1,
+    "even_rank": 0,
+    "commutant_dimension": 2,
+    "copy_double_then_retest": "1/4",
+    "masks": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        -1,
+        1
+      ]
+    ]
+  },
+  "altered_table_controls": [
+    {
+      "colour": "37/147",
+      "weak_upper": "0",
+      "weak_lower": "-1",
+      "same_detector": true,
+      "alternate_double_colour_swap": "-184/147"
+    },
+    {
+      "colour": "181/723",
+      "weak_upper": "0",
+      "weak_lower": "-1",
+      "same_detector": true,
+      "alternate_double_colour_swap": "-904/723"
+    },
+    {
+      "colour": "1/3",
+      "weak_upper": "-1/2",
+      "weak_lower": "-1/2",
+      "same_detector": true,
+      "alternate_double_colour_swap": "-4/3"
+    },
+    {
+      "colour": "1/6",
+      "weak_upper": "-1/2",
+      "weak_lower": "-1/2",
+      "same_detector": true,
+      "alternate_double_colour_swap": "-7/6"
+    }
+  ],
+  "all_mixed_summands": {
+    "copies": {
+      "01": 1,
+      "02": 1,
+      "10": 1,
+      "11": 2,
+      "12": 2,
+      "20": 1,
+      "21": 2,
+      "22": 2,
+      "30": 1,
+      "31": 2,
+      "32": 2
+    },
+    "traces_at_balance": [
+      "0",
+      "-2",
+      "1",
+      "-4",
+      "-6"
+    ],
+    "doublets": 15
+  }
+}
