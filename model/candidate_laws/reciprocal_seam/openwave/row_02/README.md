@@ -1,5 +1,7 @@
 # Row 2 · Weighing a localized charged component
 
+[Pushing the three measured lines through one seam](dressed_charge/WEAK_MOUTH.md) gives incompatible free mass estimates even after allowing a common energy offset and arbitrary conversion factor. Work and current agree on the response, which changes sign when the mouth turns.
+
 [A neutral supplier with all three transfer contacts open](dressed_charge/WEAK_STATION.md) loses 2.0338 to 2.0399 units on the lower line. Its own before and after readings agree with the charge records. A parity test distinguishes the standing wave from a mixture with the same location counts.
 
 [A neutral work supply](dressed_charge/WEAK_SUPPLY.md) can pay two charged angular lines exactly. The lower price reads 3.4171 to 3.4206 at both observers. Halving the supply rate removes both exact matches.
