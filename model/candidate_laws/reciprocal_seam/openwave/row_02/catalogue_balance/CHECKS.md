@@ -12,6 +12,10 @@ The common electric release is `20261203-electric-seams-v1`. Each link gives the
 
 | Measurement | Result | Scope |
 |---|---|---|
+| [Added inertia](../enclosure/transport/transfer/inertia/README.md) | Two current responses predict 0.941351 for a third under one inertia conversion. It gives 0.940865 | The discrepancy survives a second exchange rate. Each of the three work terms bends the wrong way. |
+| [At the opening](../enclosure/transport/transfer/birth/README.md) | The neutral partner drops out of a spatial energy balance when the charge arrives | A reversible payment can leave the same return probability. A fresh support changes the control from 1 to ½. |
+| [Addition and removal](../enclosure/transport/transfer/holes/README.md) | Each ring gains 1/24 in electric work. Equalizing contact prices requires 16 per load in one preparation and −½ in another | Parking a neutral spectator away from the hub changes the result. |
+| [Two routes](../enclosure/transport/transfer/hand/README.md) | The booked hand returns unit overlap on 314 comparisons | A differential rate is visible. Equal prices cancel. |
 | [Stationary singles](../enclosure/transport/transfer/spectators/README.md) | Four spectator probes and two local charge readings recover 355/1008. The fifth probe gives −41/378 radians | An incident wave reverses the first work reading. Five weighted appointments restore the prediction. |
 | [Open surroundings](../enclosure/transport/transfer/escape/README.md) | Three exterior seams resolve all six initially confined field differences at fixed charge in two counts | Opposite signs hide the mean. Unknown incident correlations require extra measurements. |
 | [Regional clock](../enclosure/transport/transfer/diamond/README.md) | Eight transfers with zero net field work miss a necessary modular identity by ½ log(3/2) nats | A supplied geometric control recovers both 0 and 1/12. A clock tied to total energy remains open. |
