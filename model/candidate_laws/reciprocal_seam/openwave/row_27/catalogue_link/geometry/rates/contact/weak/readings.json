@@ -1,0 +1,104 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "owners": [
+    1360241374,
+    1360241312
+  ],
+  "max_energy": "1/27",
+  "exchange_drop_per_work_ppm": [
+    38.5073,
+    38.5606
+  ],
+  "pilot_odd_write_per_work_ppt": [
+    52.6318,
+    52.9739
+  ],
+  "intervals": [
+    {
+      "waits": 2,
+      "energy": "1/27",
+      "second_exchange_drop_ppt": [
+        1426199.0,
+        1428165.0
+      ],
+      "returned_component_atto": [
+        11399.4,
+        11473.8
+      ]
+    },
+    {
+      "waits": 3,
+      "energy": "2/81",
+      "second_exchange_drop_ppt": [
+        950799.0,
+        952110.0
+      ],
+      "returned_component_atto": [
+        7599.71,
+        7649.1
+      ]
+    },
+    {
+      "waits": 4,
+      "energy": "1/243",
+      "second_exchange_drop_ppt": [
+        158465.0,
+        158686.0
+      ],
+      "returned_component_atto": [
+        1266.61,
+        1274.86
+      ]
+    },
+    {
+      "waits": 5,
+      "energy": "2/729",
+      "second_exchange_drop_ppt": [
+        105643.0,
+        105791.0
+      ],
+      "returned_component_atto": [
+        844.412,
+        849.9
+      ]
+    },
+    {
+      "waits": 6,
+      "energy": "1/2187",
+      "second_exchange_drop_ppt": [
+        17607.3,
+        17631.8
+      ],
+      "returned_component_atto": [
+        140.734,
+        141.651
+      ]
+    },
+    {
+      "waits": 7,
+      "energy": "2/6561",
+      "second_exchange_drop_ppt": [
+        11738.1,
+        11754.6
+      ],
+      "returned_component_atto": [
+        93.8236,
+        94.4333
+      ]
+    },
+    {
+      "waits": 8,
+      "energy": "1/19683",
+      "second_exchange_drop_ppt": [
+        1956.36,
+        1959.09
+      ],
+      "returned_component_atto": [
+        15.6371,
+        15.739
+      ]
+    }
+  ]
+}
