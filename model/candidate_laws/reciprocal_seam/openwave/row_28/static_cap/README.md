@@ -1,5 +1,7 @@
 # OW-28 · What does the existing finite proof need?
 
+The [two-clock charging comparison](record_ball/capacitor/clocks/README.md) could fix the scale without a radius survey. The [measured cut work](record_ball/capacitor/cuts/README.md) and integer field durations miss the target under the stated unit conversion.
+
 The [colour comparison](../record_ball/README.md) recovers the exact shape of the area and clock relation on preparations. The [ruler test](../fixed_surface/ceiling/README.md) gives a sufficient sign on physical lengths. The [capacitor test](../record_ball/capacitor/README.md) would avoid a horizon survey with calibrated work and a prompt echo.
 
 [Six stations](../common_cut/README.md) could certify an equator. The proposed timing rule fails across the Level 202 survey. [Two absolute releases](../dynamic_trace/README.md) would bypass the horizon identity on a qualified annulus.

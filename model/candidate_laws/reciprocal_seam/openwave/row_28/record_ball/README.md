@@ -1,5 +1,7 @@
 # A round geometry from three comparisons of colour records
 
+A [three-link capacitor](capacitor/cuts/README.md) separates one charge on each of two catalogue patches. The [38-boundary comparison](capacitor/layers/README.md) tests whether work can set a physical scale at equal light intervals. The [two-clock theorem](capacitor/clocks/README.md) gives an independent target.
+
 **Two local signs, two hands and a return frequency can test the same
 geometry.** At Level 202, observer 0 and its partners can infer the
 dimensionless static de Sitter metric on their colour preparations.

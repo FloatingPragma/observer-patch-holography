@@ -1,5 +1,7 @@
 # Can the oscillations in the catalogue time a free comparison?
 
+A [charged early and late comparison](phase/README.md) gives the normalized gap with no programmed hand angle. The [three-link measurements](../capacitor/cuts/README.md) separate charge at the same supports. The [clock test](../capacitor/clocks/README.md) requires the physical work and the clock labels to refer to the same shells.
+
 **Two comparisons recover 1/3 in field units at three pairs.**
 A circle also emerges from the turn and the energy gap. Detector
 contrast changes by a factor over 360 at the same turn rate.

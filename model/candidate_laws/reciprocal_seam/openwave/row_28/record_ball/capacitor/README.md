@@ -1,5 +1,7 @@
 # Can a charge comparison and an echo set the scale?
 
+[Three disjoint exchanges](cuts/README.md) separate one charge without adding a wave. The [fourth work test](layers/README.md) rules out one equally spaced shell interpretation. A [second stationary clock](clocks/README.md) can replace the radius survey under an additional bound.
+
 **One upper bound can force both the scale and the interior curvature.**
 Stationary observers compare the work of charging two spherical shells
 with the light time between them. They need a radius ratio and one
