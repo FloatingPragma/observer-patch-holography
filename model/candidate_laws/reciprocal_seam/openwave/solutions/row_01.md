@@ -2,9 +2,7 @@
 
 On the enrolled path 2–5–7, two contacts acting together return the middle stock to its original state while the endpoints undergo a coherent partial exchange. The probability of exchanging two different endpoint colours is three quarters. [Can two separated colour stocks interact through a neighbour?](../row_22/endpoint_exchange/README.md)
 
-**Well-posed observation with a mechanism clause.** The requirement names the charge as topological. Official
-requirement ([OW-01](../../../../evaluation/openwave_criteria.json)): "Exhibit an integer topological electric charge
-and exclude division of one unit between two half-charged excitations." [All rows](README.md)
+**Partial.** The [official test](https://github.com/openwave-labs/openwave/blob/97a9d53da034414ddb7b8cc43d15f5793e7b7114/MODELS.md#simplest-test-per-criterion) requires a whole charge and excludes an equal split. The [maintainer's reply](https://github.com/openwave-labs/openwave/issues/783#issuecomment-7554634690) accepts a route without topology. [All rows](README.md)
 
 Law: Reciprocal Seam ([specification](../../SPEC.md)), release `20261203-electric-seams-v1`. Row record:
 [row 01](../row_01/README.md). **Structural closeout: Partial.** [Exact census, alternative charge assignments, and finite implications](../row_01/topology_closeout/README.md).
@@ -64,10 +62,12 @@ The same observation in an OPH universe:
    are difference readings. In the family Q = s(αT3 + Y) + tN, with N the load, they give (⅓ − (α − 1)/2)/α = ⅓, so
    α = 1. They exclude Q = Y, the table under which a strict birth reads (−½, −½) with probability one. They leave t
    free, because every reader of one fixed-load stock is blind to a common shift.
-6. **open (first open link).** The zero of charge per unit of load, t = 0. The declared table is traceless on the five
+6. **Measured on the electric instrument. Independent selection open.** Distant listeners recover the zero per load without assigning a charge to the incoming stock. At update 2 the geometry isolates one transfer per listener. The two values exhaust the common additive pair. The measured value of the offset is zero on the declared electric law. [Receipts and controls](../row_01/remote_charge/README.md) · [TwoListeners.whole](../row_01/remote_charge/TwoListeners.lean)
+
+   The declared table is traceless on the five
    codes (1 + 1 + 1 + 0 − 3 = 0) and so lies in the algebra of S(U(3)×U(2)); an added tN has trace 5t and leaves it.
-   The choice decides the reading: a shift of ½ e per unit of load (t = 3/2 in thirds) gives the forbidden pair (½, −½)
-   or (−½, ½) ([the exact test of this premise](../premises/choice_ledgers/README.md)). The comparator's calibration,
+   The choice decides the reading: a shift of ½ e per unit of load (t = 3/2 in thirds) gives the opposite pair (½, −½)
+   or (−½, ½) ([offset test](../premises/choice_ledgers/README.md)). That changes the parent to zero. Two equal halves require a different change, such as pure hypercharge. The comparator's calibration,
    with the upper weak level set to 0, and the gauge paper's one-Higgs branch supply t = 0 as inputs. What would have
    to be proved: the law's electric seam couples to a generator of the integrated group on the code. A physical
    seam-link phase read against an independent reference across unequal loads could test both that coupling and
@@ -120,8 +120,7 @@ The same observation in an OPH universe:
 - **Q = T3 + Y with t = 0** (links 5 and 6). The isospin weight is measured; the zero per unit of load is declared by
   the one-Higgs branch (`96df883b3`, 2026-07-12) and the comparator calibration. The
   [register](../../../../../docs/registers/OBSERVABLES.json) entry `charge-quantization` is Conditional on PR-35 (Open),
-  PR-46 (Open), PR-47 (Open) and PR-59 (Demonstrated). The same record from the other side: an absolute charge reading
-  of the weak pair without assigning −1 and 0 to calibration references.
+  PR-46 (Open), PR-47 (Open) and PR-59 (Demonstrated). Distant listeners and occupied receivers recover the response without assigning −1 and 0 to calibration references. Both depend on the same electrical coupling in the producer.
 - **Electric seam field written by charge transfer** (link 4). Declared in the law (`161baf823`, 2026-12-03). The
   August 2026 programme asked for a sourced field with Maxwell-shaped dynamics (issue #733, 2026-08-12); that this
   request fixes the seam field is not yet shown. Register PR-179 (Partial).
@@ -148,10 +147,9 @@ That experiment reads the prescribed differences, and `equal_load_transfer_blind
 prove precisely why the two available relative comparisons do not fix the offset. The sharp kernel does not prepare
 an independent compact field phase. [Results and controls](../row_01/topology_closeout/README.md)
 
-**Smallest remaining deciding comparison.** An independently referenced absolute current across unequal loads would
-fix \(t\) in the stated family. For example, compare a booked upper single’s transfer into a vacancy against a parked
-reference, with the field reader calibrated independently of the stock table. It would read zero in the registered
-assignment and a half unit in the offset control. The quantized field of the
+**Absolute transfer on the archive.** At field update 2, two Level 202 listeners recover signed changes −3 and 0 at two former vacancies without any table in the decoder. The four visible transfers predict 22 further readings. A free initial gradient would conceal a change, so the blank preparation and the quiet-service rule matter. A different set of five observers accepted a product at an occupied double. Their two changes also give the whole charge and zero, with no birth entries in the inversion. Both tests determine the actual offset on the deployed meter. A theorem or comparison independent of that meter's assigned source must explain why this electrode couples to this material response. [Remote comparison](../row_01/remote_charge/README.md) · [Occupied receivers](../experiments/occupied_receivers/README.md)
+
+The quantized field of the
 [pair-field instrument](https://github.com/muellerberndt/large-defect-collider/tree/a8956f09caa3c7cb2e6d4749a9d2a7e202171e27/science/pair_field) is not
 the topological selector: it is the Schrödinger representation of the field step's own bracket on real seam and face
 variables, with non-compact Weyl relations and an implementer of the step that is unique up to a phase in each charge
@@ -182,7 +180,7 @@ nonzero; "two half-charged excitations" means two disjoint cuts that each read �
 
 ## Answer to OpenWave
 
-The row asks for a whole topological charge that no process splits into two halves. In the Reciprocal Seam universe,
+The row asks for a whole charge that cannot split into two equal halves. In the Reciprocal Seam universe,
 observers on two disjoint closed rims around a Level 202 release read (−1, 0) or (0, −1) on the declared neutral
 route, with probability ½ each and zero cross moment, and every owner's comparison of its own seam sum with its own
 charge balances.
@@ -199,7 +197,5 @@ Exact on the complete spheres of Levels 1 to 4: the field step keeps every owner
 On the archived Level 2 sphere the charge camera records every cell's change of charge equal to its outward link
 changes, and each repaired gateway moves one whole unit or none ([E22](https://ldc.floatingpragma.ai/evidence.html#E22)).
 Measured: the same readers resolve two sharp halves when half the current is deposited, and the colour levels read one
-third of the weak unit, which fixes the isospin weight and excludes Q = Y. Not yet shown: the zero of charge per unit of
-load as a record of the law; the gauge paper's electroweak branch and the meter calibration supply it, and a response
-of the code to a seam-link phase would read it. OpenWave requires no named mechanism and scores the reading. This
+third of the weak unit, which fixes the isospin weight and excludes Q = Y. Remote signals determine a zero offset for the deployed meter. Independent selection of that response is open. OpenWave requires no named mechanism and scores the reading. This
 explanation is the OPH route to that reading and claims no winding.

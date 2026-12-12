@@ -4,6 +4,8 @@ Five Level 202 observers each held a double when a product of an earlier local c
 
 [Design and sources](DESIGN.md) · [Paired records](records.json) · [Decoder](check.py) · [Finite implications](Inversion.lean) · [Collider controls](collider.mjs)
 
+[Independent listener reconstruction and resolution](RESOLUTION.md) · [Review across the three tests](AUDIT.md)
+
 ## Two observations suffice
 
 Use the vacancy as the zero for differences and let $d$ be the response of a double. The two products have responses $u,l$, in either order. The [registered repair and full exchange](../../../SPEC.md#electric-seams) give

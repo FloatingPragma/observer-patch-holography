@@ -1,5 +1,7 @@
 # Row 09 · Neutrinos: neutral light products of a decay
 
+On fresh copies of the rank-eight Level 202 conversion, the same receiver had arrival probabilities 1/4 for the neutral product and 8/33 for its charged partner on the commissioned track at zero circulation. With a large electric bias the neutral arrived 53.53 times as often. Signed comparisons recovered equal exchange strengths and predicted both probabilities at the next receiver. The isolated rest energies are unresolved. [Can a faster arrival identify the lighter product?](../row_09/sibling_flight/README.md)
+
 In observer 0’s first 13 local versions on Level 202, all 194 first load reports carried the origin’s initial reading. At 19 origins, repair changed the reading on the material cut. The version orders first arrivals for observer 0. [What does the first load report date?](../experiments/native_record_provenance/README.md)
 
 **Well-posed on observer records.** Official requirement ([OW-09](../../../../evaluation/openwave_criteria.json)):
@@ -25,8 +27,9 @@ The same observation in an OPH universe, on the tested law:
   formation record a strict collar receipt, loads one and one (from two and zero), and the signed seam flux with
   opposite signs. Through Gauss's law the flux assigns charge 0 to one end and −e to the other. At the named formation
   the double at 122 and the vacancy at 125 end with charges 0 and −e.
-- **Receiver.** Owner 123, a settled vacancy, records an occupied neutral arrival on an accepted booking from 122; a
-  probe receipt separates an occupied receiver from a vacant one.
+- **Receiver.** Owner 123 records a vacancy before and after the booking from 122 and zero electric transfer.
+  The signed exchange term predicts a transient occupied neutral. The archived endpoints alone also admit a vacant sham.
+  On a fresh Level 202 copy, the [occupancy probe](../row_09/SHARD_RECEIVER.md) separates the two cases.
 - **Clock.** The charge read uses ordered native services; no elapsed-time calibration enters it.
 - **Comparison.** Source owners and receiver agree on one event joined by receipts: a charged product and a product
   that reads zero. "Light" is a comparison of the neutral's energy with a reference that the same observers can read:
@@ -68,16 +71,16 @@ The same observation in an OPH universe, on the tested law:
    energy per unit of load is invisible to every native record. **Proved.**
 6. **First open link: a record of the neutral's energy against a reference.** Two readings answer "light". (a) Against
    the charged partner: the upper-minus-lower energy difference of the same formed pair, a beat that the held-reference
-   detector resolves (3/10 on blade 33 to 44 under a quarter phase) and that no registered free dwell supplies.
+   detector resolves (3/10 on blade 22 to 33 under a quarter phase) and that no registered free dwell supplies.
    (b) Against the vacuum: a recoil on one mass shell,
    [`OPH.EinsteinBranch.RecordMass.mass_shell_increment`](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/RecordMass.lean#L34),
    which needs the daughter on a free branch (PR-156). The [exact test of the free-body premise](../premises/free_body/README.md)
    finds no native operation that moves a settled single on the complete Level 1 and Level 2 spheres. **Open.**
 7. **Sum and difference give the daughter's energy.**
    [`ReciprocalSeam.CompensatedReference.independent_sum_and_difference`](../row_09/CompensatedReference.lean#L28): with
-   the ledger p − w = upper + lower and the turn gap = lower − upper, upper = (p − w − gap)/2. **Proved.** Its ledger
-   hypothesis is met in-sector: both reversible work meters extract one calibration gap at formation
-   ([shard receiver](../row_09/SHARD_RECEIVER.md), **measured**).
+   the ledger p − w = upper + lower and the turn gap = lower − upper, upper = (p − w − gap)/2. **Proved conditionally.** Both reversible work meters extract one calibration gap at formation
+   ([shard receiver](../row_09/SHARD_RECEIVER.md)). The isolated daughter sum requires a parent-energy calibration
+   and a closed account of the controller, recoil and field work.
 8. **Lightness as an endpoint.** **Standard** relativistic kinematics: a release at rest with available energy M into
    rest energies m₁ and m₂ gives p² c² = [M² − (m₁ + m₂)²][M² − (m₁ − m₂)²]/(4M²); an upper bound on the recoil fixes a
    lower bound on |m₁ − m₂| (Hagedorn, Relativistic Kinematics). With link 7 this bounds the neutral's rest energy.
@@ -86,7 +89,7 @@ The same observation in an OPH universe, on the tested law:
 
 | Premise | Register and status | First exact tests |
 | --- | --- | --- |
-| Strict birth read as a decay with a neutral product | `ow-09-neutrinos`, Partial across laws; open on this law | An interpretive premise; the criterion does not say against what "light" is read |
+| Strict birth read as a decay with a neutral product | `ow-09-neutrinos`, Partial locally for the occupied neutral | An interpretive premise; the criterion does not say against what "light" is read |
 | A free body with one mass parameter | PR-156, Open; PR-157, Partial | [Free body](../premises/free_body/README.md): native free translation of a settled single stopped on the complete Level 1 and 2 spheres |
 | An energy fixed across sectors, or a recoil | The same unknown as row 02 | [Free body](../premises/free_body/README.md): the per-load offset is free in every native record; commissioned chambers give support-dependent values |
 | Electron-flavour production of the neutral | pc-nue, Partial | Row 10 |
@@ -112,7 +115,7 @@ charged partner or the vacuum on a daughter branch that continues.
   free-body census did not run: the joined gateway dwell ([running clock](../../../../experiments/joined_seam/RUNNING_CLOCK.md)),
   the declared continuous sum of blank contacts ([screen and bulk](../../../../experiments/screen_bulk_depth/README.md)),
   the Level 13 five-gateway circuit and the chamber generator 8D + (D − A)/2.
-- Reading: the held-reference blade 33 to 44 at several dwells. The compared quantity is the phase rate of upper
+- Reading: the held-reference blade 22 to 33 at several dwells. The compared quantity is the phase rate of upper
   against lower.
 - Control that can fail: a planted quarter phase on the weak levels must read 3/10; a common phase on all five levels
   must read 1/2.
@@ -149,9 +152,10 @@ receiver records.
 
 The row asks for an electrically neutral, light product of a decay. On the Reciprocal Seam law every strict birth turns
 a charged double beside a vacancy into a −e product and an occupied product that reads charge zero by Gauss's law
-(20 of 20 on a complete 320-observer sphere, 426 of 426 on a Level 202 shard), and a third observer records the
-neutral's arrival on a booked exchange. Reading that birth as the decay is a declared identification. Neutrality,
-persistence at the birth seam and the unreadability of a common energy per unit of load are proved. The records fix the
-sum of the two products' energies and leave the split open, so lightness is not yet shown. It needs either an
+(20 of 20 on a complete 320-observer sphere, 426 of 426 on a Level 202 shard), and on a fresh copy a third observer can
+distinguish a booked delivery from an empty receiver. Reading that birth as the decay is a declared identification. Neutrality,
+persistence at the birth seam and the unreadability of a common energy per unit of load are proved. Even a known sum of the two products’ energies would leave the split open.
+The [matched flight test](../row_09/sibling_flight/README.md) separates electric bias from transport on one apparatus.
+Neither product has a greater kinetic coefficient there. A rest-energy comparison needs either an
 upper-versus-lower energy difference on the same pair or a recoil on one mass shell, and the smallest experiment for
 each is specified above.

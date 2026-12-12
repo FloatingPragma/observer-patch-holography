@@ -50,3 +50,13 @@ def test_competing_colour(value, reason):
             r[6], r[9] = r[5]+value, r[8]-value
     with pytest.raises(ValueError, match=reason):
         reader.analyze(data)
+
+
+def test_listener_error_and_copy_controls():
+    s = spec_from_file_location("receiver_resolution", HERE / "resolution.py")
+    r = module_from_spec(s)
+    s.loader.exec_module(r)
+    r.audit()
+    disputed = b'{"tick":0,"outward_numerators_hex":["-2","0"],"peer_numerators_hex":["1","0"]}'
+    with pytest.raises(ValueError, match="disputed copies"):
+        list(r.read_pairs([disputed]))

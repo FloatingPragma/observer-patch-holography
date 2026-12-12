@@ -1,0 +1,1183 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "camera_sha256": "c0860409023144b2658b6594d4cee3328e08152ef3b2e1e2a25bf0213066e9be",
+  "tracks": {
+    "1": {
+      "manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+      "seed": 2026120113,
+      "receipts": [
+        {
+          "edge": [
+            1,
+            18
+          ],
+          "slots": [
+            2,
+            0
+          ],
+          "ports": [
+            3,
+            0
+          ],
+          "rank": 35,
+          "loads_and_guard": [
+            6,
+            9
+          ],
+          "outward_thirds": 0
+        },
+        {
+          "edge": [
+            18,
+            28
+          ],
+          "slots": [
+            2,
+            0
+          ],
+          "ports": [
+            8,
+            10
+          ],
+          "rank": 5,
+          "loads_and_guard": [
+            1,
+            4
+          ],
+          "outward_thirds": 0
+        },
+        {
+          "edge": [
+            28,
+            66
+          ],
+          "slots": [
+            2,
+            0
+          ],
+          "ports": [
+            1,
+            2
+          ],
+          "rank": 4,
+          "loads_and_guard": [
+            0,
+            0
+          ],
+          "outward_thirds": 0
+        },
+        {
+          "edge": [
+            66,
+            25
+          ],
+          "slots": [
+            2,
+            0
+          ],
+          "ports": [
+            0,
+            3
+          ],
+          "rank": 8,
+          "loads_and_guard": [
+            24,
+            18
+          ],
+          "outward_thirds": 0
+        },
+        {
+          "edge": [
+            25,
+            1
+          ],
+          "slots": [
+            2,
+            0
+          ],
+          "ports": [
+            2,
+            1
+          ],
+          "rank": 9,
+          "loads_and_guard": [
+            9,
+            6
+          ],
+          "outward_thirds": 0
+        },
+        {
+          "edge": [
+            1,
+            3
+          ],
+          "slots": [
+            1,
+            0
+          ],
+          "ports": [
+            10,
+            8
+          ],
+          "rank": 36,
+          "loads_and_guard": [
+            18,
+            24
+          ],
+          "outward_thirds": 0
+        },
+        {
+          "edge": [
+            3,
+            0
+          ],
+          "slots": [
+            2,
+            1
+          ],
+          "ports": [
+            2,
+            1
+          ],
+          "rank": 26,
+          "loads_and_guard": [
+            0,
+            0
+          ],
+          "outward_thirds": 0
+        },
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "slots": [
+            2,
+            0
+          ],
+          "ports": [
+            10,
+            8
+          ],
+          "rank": 24,
+          "loads_and_guard": [
+            4,
+            1
+          ],
+          "outward_thirds": 0
+        },
+        {
+          "edge": [
+            4,
+            7
+          ],
+          "slots": [
+            1,
+            2
+          ],
+          "ports": [
+            0,
+            3
+          ],
+          "rank": 16,
+          "loads_and_guard": [
+            5,
+            5
+          ],
+          "outward_thirds": 0
+        }
+      ],
+      "branches": [
+        {
+          "term": {
+            "left": 4,
+            "right": 5,
+            "amplitudeHalves": 1,
+            "coin": 0,
+            "collar": 2,
+            "changeThirds": 3
+          },
+          "quiet_receiver": [
+            0,
+            0
+          ],
+          "exchange_receiver": [
+            1,
+            0
+          ],
+          "rim_thirds": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "term": {
+            "left": 5,
+            "right": 4,
+            "amplitudeHalves": -1,
+            "coin": 0,
+            "collar": 2,
+            "changeThirds": 0
+          },
+          "quiet_receiver": [
+            0,
+            0
+          ],
+          "exchange_receiver": [
+            1,
+            -3
+          ],
+          "rim_thirds": [
+            [
+              0,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "term": {
+            "left": 4,
+            "right": 5,
+            "amplitudeHalves": 1,
+            "coin": 1,
+            "collar": 2,
+            "changeThirds": 3
+          },
+          "quiet_receiver": [
+            0,
+            0
+          ],
+          "exchange_receiver": [
+            1,
+            0
+          ],
+          "rim_thirds": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "term": {
+            "left": 5,
+            "right": 4,
+            "amplitudeHalves": -1,
+            "coin": 1,
+            "collar": 2,
+            "changeThirds": 0
+          },
+          "quiet_receiver": [
+            0,
+            0
+          ],
+          "exchange_receiver": [
+            1,
+            -3
+          ],
+          "rim_thirds": [
+            [
+              0,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              3
+            ]
+          ]
+        }
+      ],
+      "withheld_exchange_receiver": [
+        2,
+        -3
+      ]
+    },
+    "202": {
+      "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "seed": 2026120202,
+      "receipts": [
+        {
+          "edge": [
+            1569405423,
+            1569405421
+          ],
+          "slots": [
+            0,
+            1
+          ],
+          "ports": [
+            2,
+            1
+          ],
+          "rank": 30,
+          "loads_and_guard": [
+            1,
+            4
+          ],
+          "outward_thirds": 0
+        },
+        {
+          "edge": [
+            1569405421,
+            1569405413
+          ],
+          "slots": [
+            2,
+            0
+          ],
+          "ports": [
+            10,
+            8
+          ],
+          "rank": 25,
+          "loads_and_guard": [
+            0,
+            0
+          ],
+          "outward_thirds": 0
+        },
+        {
+          "edge": [
+            1569405413,
+            1569405415
+          ],
+          "slots": [
+            1,
+            0
+          ],
+          "ports": [
+            0,
+            3
+          ],
+          "rank": 24,
+          "loads_and_guard": [
+            4,
+            1
+          ],
+          "outward_thirds": 0
+        },
+        {
+          "edge": [
+            1569405415,
+            1569405414
+          ],
+          "slots": [
+            1,
+            1
+          ],
+          "ports": [
+            1,
+            2
+          ],
+          "rank": 21,
+          "loads_and_guard": [
+            5,
+            5
+          ],
+          "outward_thirds": 0
+        },
+        {
+          "edge": [
+            1569405414,
+            1569405420
+          ],
+          "slots": [
+            2,
+            0
+          ],
+          "ports": [
+            8,
+            10
+          ],
+          "rank": 2,
+          "loads_and_guard": [
+            5,
+            5
+          ],
+          "outward_thirds": 0
+        },
+        {
+          "edge": [
+            1569405420,
+            1569405423
+          ],
+          "slots": [
+            1,
+            2
+          ],
+          "ports": [
+            3,
+            0
+          ],
+          "rank": 3,
+          "loads_and_guard": [
+            9,
+            6
+          ],
+          "outward_thirds": 0
+        },
+        {
+          "edge": [
+            1569405423,
+            1569405422
+          ],
+          "slots": [
+            1,
+            1
+          ],
+          "ports": [
+            8,
+            10
+          ],
+          "rank": 8,
+          "loads_and_guard": [
+            18,
+            24
+          ],
+          "outward_thirds": 3
+        },
+        {
+          "edge": [
+            1569405422,
+            1569405410
+          ],
+          "slots": [
+            0,
+            2
+          ],
+          "ports": [
+            1,
+            2
+          ],
+          "rank": 7,
+          "loads_and_guard": [
+            4,
+            1
+          ],
+          "outward_thirds": 0
+        },
+        {
+          "edge": [
+            1569405410,
+            1569405329
+          ],
+          "slots": [
+            0,
+            2
+          ],
+          "ports": [
+            8,
+            10
+          ],
+          "rank": 10,
+          "loads_and_guard": [
+            5,
+            5
+          ],
+          "outward_thirds": 0
+        },
+        {
+          "edge": [
+            1569405329,
+            1569405340
+          ],
+          "slots": [
+            0,
+            2
+          ],
+          "ports": [
+            3,
+            0
+          ],
+          "rank": 11,
+          "loads_and_guard": [
+            5,
+            5
+          ],
+          "outward_thirds": 0
+        }
+      ],
+      "branches": [
+        {
+          "term": {
+            "left": 4,
+            "right": 5,
+            "amplitudeHalves": 1,
+            "coin": 0,
+            "collar": 2,
+            "changeThirds": 3
+          },
+          "quiet_receiver": [
+            0,
+            0
+          ],
+          "exchange_receiver": [
+            1,
+            0
+          ],
+          "rim_thirds": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "term": {
+            "left": 5,
+            "right": 4,
+            "amplitudeHalves": -1,
+            "coin": 0,
+            "collar": 2,
+            "changeThirds": 0
+          },
+          "quiet_receiver": [
+            0,
+            0
+          ],
+          "exchange_receiver": [
+            1,
+            -3
+          ],
+          "rim_thirds": [
+            [
+              0,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        {
+          "term": {
+            "left": 4,
+            "right": 5,
+            "amplitudeHalves": 1,
+            "coin": 1,
+            "collar": 2,
+            "changeThirds": 3
+          },
+          "quiet_receiver": [
+            0,
+            0
+          ],
+          "exchange_receiver": [
+            1,
+            0
+          ],
+          "rim_thirds": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "term": {
+            "left": 5,
+            "right": 4,
+            "amplitudeHalves": -1,
+            "coin": 1,
+            "collar": 2,
+            "changeThirds": 0
+          },
+          "quiet_receiver": [
+            0,
+            0
+          ],
+          "exchange_receiver": [
+            1,
+            -3
+          ],
+          "rim_thirds": [
+            [
+              0,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              3
+            ]
+          ]
+        }
+      ],
+      "withheld_exchange_receiver": [
+        2,
+        -3
+      ]
+    }
+  },
+  "by_initial_thirds": {
+    "0": {
+      "upper": {
+        "arrival": "1/4",
+        "real_plus": "1/2",
+        "imaginary_plus": "3/4",
+        "inferred_gain": "1",
+        "inferred_bias": "0",
+        "held": {
+          "1": {
+            "arrivals": [
+              "201/260",
+              "2/13",
+              "19/260"
+            ],
+            "second_contact_half_gain": [
+              "893/1183",
+              "257/1183",
+              "33/1183"
+            ]
+          },
+          "2": {
+            "arrivals": [
+              "3/5",
+              "1/5",
+              "1/5"
+            ],
+            "second_contact_half_gain": [
+              "43/74",
+              "47/148",
+              "15/148"
+            ]
+          }
+        }
+      },
+      "lower": {
+        "arrival": "8/33",
+        "real_plus": "37/66",
+        "imaginary_plus": "49/66",
+        "inferred_gain": "1",
+        "inferred_bias": "1/4",
+        "held": {
+          "1": {
+            "arrivals": [
+              "7733/9797",
+              "1432/9797",
+              "632/9797"
+            ],
+            "second_contact_half_gain": [
+              "14933/19333",
+              "3872/19333",
+              "528/19333"
+            ]
+          },
+          "2": {
+            "arrivals": [
+              "697/1093",
+              "224/1093",
+              "172/1093"
+            ],
+            "second_contact_half_gain": [
+              "1733/2773",
+              "800/2773",
+              "240/2773"
+            ]
+          }
+        }
+      },
+      "slow_lower": {
+        "arrival": "1/546",
+        "real_plus": "277/546",
+        "imaginary_plus": "289/546",
+        "inferred_gain": "1/16",
+        "inferred_bias": "1/4",
+        "held": {
+          "1": {
+            "arrivals": [
+              "764991799/766373266",
+              "689098/383186633",
+              "3271/766373266"
+            ],
+            "second_contact_half_gain": [
+              "5974800713/5985679963",
+              "10872737/5985679963",
+              "6513/5985679963"
+            ]
+          },
+          "2": {
+            "arrivals": [
+              "26900407/27059218",
+              "78922/13529609",
+              "967/27059218"
+            ],
+            "second_contact_half_gain": [
+              "201065033/202282843",
+              "1215905/202282843",
+              "1905/202282843"
+            ]
+          }
+        }
+      },
+      "inverse_rate_ratio": "1",
+      "changed_ratio": "1/16"
+    },
+    "-3": {
+      "upper": {
+        "arrival": "1/4",
+        "real_plus": "1/2",
+        "imaginary_plus": "3/4",
+        "inferred_gain": "1",
+        "inferred_bias": "0",
+        "held": {
+          "1": {
+            "arrivals": [
+              "201/260",
+              "2/13",
+              "19/260"
+            ],
+            "second_contact_half_gain": [
+              "893/1183",
+              "257/1183",
+              "33/1183"
+            ]
+          },
+          "2": {
+            "arrivals": [
+              "3/5",
+              "1/5",
+              "1/5"
+            ],
+            "second_contact_half_gain": [
+              "43/74",
+              "47/148",
+              "15/148"
+            ]
+          }
+        }
+      },
+      "lower": {
+        "arrival": "8/33",
+        "real_plus": "29/66",
+        "imaginary_plus": "49/66",
+        "inferred_gain": "1",
+        "inferred_bias": "-1/4",
+        "held": {
+          "1": {
+            "arrivals": [
+              "7477/9797",
+              "1688/9797",
+              "632/9797"
+            ],
+            "second_contact_half_gain": [
+              "2245/2997",
+              "688/2997",
+              "64/2997"
+            ]
+          },
+          "2": {
+            "arrivals": [
+              "665/1093",
+              "256/1093",
+              "172/1093"
+            ],
+            "second_contact_half_gain": [
+              "293/501",
+              "176/501",
+              "32/501"
+            ]
+          }
+        }
+      },
+      "slow_lower": {
+        "arrival": "1/546",
+        "real_plus": "269/546",
+        "imaginary_plus": "289/546",
+        "inferred_gain": "1/16",
+        "inferred_bias": "-1/4",
+        "held": {
+          "1": {
+            "arrivals": [
+              "764950871/766373266",
+              "709562/383186633",
+              "3271/766373266"
+            ],
+            "second_contact_half_gain": [
+              "690650945/691927107",
+              "1275433/691927107",
+              "243/230642369"
+            ]
+          },
+          "2": {
+            "arrivals": [
+              "26884055/27059218",
+              "87098/13529609",
+              "967/27059218"
+            ],
+            "second_contact_half_gain": [
+              "24977473/25136451",
+              "158761/25136451",
+              "217/25136451"
+            ]
+          }
+        }
+      },
+      "inverse_rate_ratio": "1",
+      "changed_ratio": "1/16"
+    },
+    "3": {
+      "upper": {
+        "arrival": "1/4",
+        "real_plus": "1/2",
+        "imaginary_plus": "3/4",
+        "inferred_gain": "1",
+        "inferred_bias": "0",
+        "held": {
+          "1": {
+            "arrivals": [
+              "201/260",
+              "2/13",
+              "19/260"
+            ],
+            "second_contact_half_gain": [
+              "893/1183",
+              "257/1183",
+              "33/1183"
+            ]
+          },
+          "2": {
+            "arrivals": [
+              "3/5",
+              "1/5",
+              "1/5"
+            ],
+            "second_contact_half_gain": [
+              "43/74",
+              "47/148",
+              "15/148"
+            ]
+          }
+        }
+      },
+      "lower": {
+        "arrival": "8/41",
+        "real_plus": "53/82",
+        "imaginary_plus": "57/82",
+        "inferred_gain": "1",
+        "inferred_bias": "3/4",
+        "held": {
+          "1": {
+            "arrivals": [
+              "22029/26077",
+              "3224/26077",
+              "824/26077"
+            ],
+            "second_contact_half_gain": [
+              "38861/46909",
+              "7376/46909",
+              "672/46909"
+            ]
+          },
+          "2": {
+            "arrivals": [
+              "3693/4697",
+              "736/4697",
+              "268/4697"
+            ],
+            "second_contact_half_gain": [
+              "7661/10045",
+              "400/2009",
+              "384/10045"
+            ]
+          }
+        }
+      },
+      "slow_lower": {
+        "arrival": "1/802",
+        "real_plus": "413/802",
+        "imaginary_plus": "417/802",
+        "inferred_gain": "1/16",
+        "inferred_bias": "3/4",
+        "held": {
+          "1": {
+            "arrivals": [
+              "4277089047/4282272146",
+              "2589146/2141136073",
+              "4807/4282272146"
+            ],
+            "second_contact_half_gain": [
+              "33157981001/33198763099",
+              "40772561/33198763099",
+              "9537/33198763099"
+            ]
+          },
+          "2": {
+            "arrivals": [
+              "890270103/892289042",
+              "1008218/446144521",
+              "2503/892289042"
+            ],
+            "second_contact_half_gain": [
+              "6771739721/6787524955",
+              "3156061/1357504991",
+              "4929/6787524955"
+            ]
+          }
+        }
+      },
+      "inverse_rate_ratio": "1",
+      "changed_ratio": "1/16"
+    },
+    "-60": {
+      "upper": {
+        "arrival": "1/4",
+        "real_plus": "1/2",
+        "imaginary_plus": "3/4",
+        "inferred_gain": "1",
+        "inferred_bias": "0",
+        "held": {
+          "1": {
+            "arrivals": [
+              "201/260",
+              "2/13",
+              "19/260"
+            ],
+            "second_contact_half_gain": [
+              "893/1183",
+              "257/1183",
+              "33/1183"
+            ]
+          },
+          "2": {
+            "arrivals": [
+              "3/5",
+              "1/5",
+              "1/5"
+            ],
+            "second_contact_half_gain": [
+              "43/74",
+              "47/148",
+              "15/148"
+            ]
+          }
+        }
+      },
+      "lower": {
+        "arrival": "8/1553",
+        "real_plus": "1397/3106",
+        "imaginary_plus": "1569/3106",
+        "inferred_gain": "1",
+        "inferred_bias": "-39/4",
+        "held": {
+          "1": {
+            "arrivals": [
+              "3620355333/3641216917",
+              "20824472/3641216917",
+              "37112/3641216917"
+            ],
+            "second_contact_half_gain": [
+              "15576244373/15661197253",
+              "84914912/15661197253",
+              "37968/15661197253"
+            ]
+          },
+          "2": {
+            "arrivals": [
+              "1778379537/1788716573",
+              "10318624/1788716573",
+              "18412/1788716573"
+            ],
+            "second_contact_half_gain": [
+              "15309894533/15394083733",
+              "84151520/15394083733",
+              "37680/15394083733"
+            ]
+          }
+        }
+      },
+      "slow_lower": {
+        "arrival": "1/49186",
+        "real_plus": "24437/49186",
+        "imaginary_plus": "24609/49186",
+        "inferred_gain": "1/16",
+        "inferred_bias": "-39/4",
+        "held": {
+          "1": {
+            "arrivals": [
+              "1888845884188599/1888884532327826",
+              "19323922058/944442266163913",
+              "295111/1888884532327826"
+            ],
+            "second_contact_half_gain": [
+              "15182777768961353/15183087438485083",
+              "309668932577/15183087438485083",
+              "591153/15183087438485083"
+            ]
+          },
+          "2": {
+            "arrivals": [
+              "1855808522389047/1855846795258898",
+              "1472022194/71378722894573",
+              "292807/1855846795258898"
+            ],
+            "second_contact_half_gain": [
+              "14917639310978633/14917945974535003",
+              "306662969825/14917945974535003",
+              "586545/14917945974535003"
+            ]
+          }
+        }
+      },
+      "inverse_rate_ratio": "1",
+      "changed_ratio": "1/16"
+    },
+    "60": {
+      "upper": {
+        "arrival": "1/4",
+        "real_plus": "1/2",
+        "imaginary_plus": "3/4",
+        "inferred_gain": "1",
+        "inferred_bias": "0",
+        "held": {
+          "1": {
+            "arrivals": [
+              "201/260",
+              "2/13",
+              "19/260"
+            ],
+            "second_contact_half_gain": [
+              "893/1183",
+              "257/1183",
+              "33/1183"
+            ]
+          },
+          "2": {
+            "arrivals": [
+              "3/5",
+              "1/5",
+              "1/5"
+            ],
+            "second_contact_half_gain": [
+              "43/74",
+              "47/148",
+              "15/148"
+            ]
+          }
+        }
+      },
+      "lower": {
+        "arrival": "8/1713",
+        "real_plus": "1877/3426",
+        "imaginary_plus": "1729/3426",
+        "inferred_gain": "1",
+        "inferred_bias": "41/4",
+        "held": {
+          "1": {
+            "arrivals": [
+              "4878549733/4899445877",
+              "20855192/4899445877",
+              "40952/4899445877"
+            ],
+            "second_contact_half_gain": [
+              "2007375277/2016363357",
+              "8983648/2016363357",
+              "4432/2016363357"
+            ]
+          },
+          "2": {
+            "arrivals": [
+              "2400497057/2410845613",
+              "10328224/2410845613",
+              "20332/2410845613"
+            ],
+            "second_contact_half_gain": [
+              "1974686237/1983587757",
+              "8897120/1983587757",
+              "4400/1983587757"
+            ]
+          }
+        }
+      },
+      "slow_lower": {
+        "arrival": "1/54306",
+        "real_plus": "27317/54306",
+        "imaginary_plus": "27169/54306",
+        "inferred_gain": "1/16",
+        "inferred_bias": "41/4",
+        "held": {
+          "1": {
+            "arrivals": [
+              "2544144424495799/2544190992508306",
+              "567898618/31026719420833",
+              "325831/2544190992508306"
+            ],
+            "second_contact_half_gain": [
+              "2251182973784897/2251224303426627",
+              "41329569433/2251224303426627",
+              "24099/750408101142209"
+            ]
+          },
+          "2": {
+            "arrivals": [
+              "2503824449734967/2503870604139538",
+              "23077040522/1251935302069769",
+              "323527/2503870604139538"
+            ],
+            "second_contact_half_gain": [
+              "2215452300956737/2215493263397187",
+              "40962368665/2215493263397187",
+              "71785/2215493263397187"
+            ]
+          }
+        }
+      },
+      "inverse_rate_ratio": "1",
+      "changed_ratio": "1/16"
+    }
+  }
+}

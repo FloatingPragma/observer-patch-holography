@@ -1,10 +1,12 @@
 # Row 1 · Quantized electric charge
 
+Two Level 202 listeners can reconstruct two different deliveries from one record each. One empty station received the parent charge, the other received zero. The calculation allows arbitrary real amounts. Two equal halves would have given the same signal. [Two distant listeners](remote_charge/README.md) · [Five occupied receivers](../experiments/occupied_receivers/README.md)
+
+**OW-01 is Partial.** The [OpenWave ruling](https://github.com/openwave-labs/openwave/issues/783#issuecomment-7554634690) accepts any mechanism that produces the whole charge and rules out a split. The registered electric rule specifies the coupling that selects one whole unit at birth. Explaining that selection independently is open. [Choice ledger and audit](../AUDIT_20261210.md) · [Electric rule](../../SPEC.md#electric-seams)
+
+Observers surrounding a released Level 202 excitation measure a primitive spatial degree of −1 on a balanced preparation. Moving the charge exchanges the two disjoint readings. The same instrument resolves sharp halves. The equal-load loop and the relative comparison of the two strict branches are blind to the charge offset per load. The remote listeners recover it because a strict transfer takes one load across a seam. [Spatial periods](spatial-degree.json) · [One-unit proof](CHARGE_SECTOR.md) · [Offset comparison](topology_closeout/README.md)
+
 On the enrolled path 2–5–7, two contacts acting together return the middle stock to its original state while the endpoints undergo a coherent partial exchange. The probability of exchanging two different endpoint colours is three quarters. [Can two separated colour stocks interact through a neighbour?](../row_22/endpoint_exchange/README.md)
-
-**OW-01 is Partial on the full criterion.** The balanced weak release establishes a whole-unit readout. The physical attachment of its absolute charge to a native topological invariant remains open. [Choice ledger and audit](../AUDIT_20261206.md) Observers surrounding a released Level 202 excitation measure a primitive spatial degree of −1. A disjoint observer measures zero. Moving the unit exchanges those readings. Native release excludes two sharp half-charged daughters, although the same electric instruments can resolve them. This is a result on simulated preparations. The public OpenWave pin and the historical filing packet have their own scope. [Spatial periods](spatial-degree.json) · [One-unit proof](CHARGE_SECTOR.md) · [Filing packet](submission_preparation/README.md)
-
-The [structural closeout](topology_closeout/README.md) independently checks the native term census and shows why the cut topology does not fix the absolute charge by itself. A coherent translation can produce phase kickback with a separately prepared phase reference. The equal-load loop and the relative comparison of the two strict branches are still blind to the absolute charge per load, and the archived absolute current is compiled from the supplied charge table.
 
 ## Measuring the spatial degree
 
@@ -34,7 +36,7 @@ Under a driven terminal operation, the station must also account for the charge 
 
 [Dependencies across rows](SEAM_DEPENDENCIES.md) lists which observer comparisons share the electric seam operations and records the effect of joint and endpoint-only phase comparisons on the Row 4 singlet witness.
 
-The OpenWave test asks for integer topological electric charge and an obstruction to separating one unit into two half-charged excitations. A receiver can distinguish the two charges of the registered weak doublet. Showing that a spatially separated daughter must carry an allowed charge requires a measurement or a theorem covering that daughter. [OpenWave criteria](https://github.com/openwave-labs/openwave/blob/f953600b2d64c5f720f66837e4ff65dc8207f6ad/MODELS.md#simplest-test-per-criterion) · [Maintainer review](https://github.com/openwave-labs/openwave/blob/f953600b2d64c5f720f66837e4ff65dc8207f6ad/openwave/xperiments/m10_oph/research/findings/m10_2_maintainer_review.md)
+The test requires a whole charge that cannot separate into two half charges. A topological explanation is optional. The no-split result covers the identified strict pair under subsequent quiet contacts, full exchanges and free face steps, with any other sources accounted for. [OpenWave criteria](https://github.com/openwave-labs/openwave/blob/f953600b2d64c5f720f66837e4ff65dc8207f6ad/MODELS.md#simplest-test-per-criterion) · [Maintainer review](https://github.com/openwave-labs/openwave/blob/f953600b2d64c5f720f66837e4ff65dc8207f6ad/openwave/xperiments/m10_oph/research/findings/m10_2_maintainer_review.md)
 
 ## What the charge measurements establish
 
