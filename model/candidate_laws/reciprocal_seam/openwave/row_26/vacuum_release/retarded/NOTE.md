@@ -2,7 +2,9 @@
 
 **OW-26 · Local Partial · Expected 🚧 · Research only.** In the regular Reciprocal Seam chart, doubling the distance from a neutral source leaves about a quarter of the inward change in a probe's initial acceleration. Both preparations have positive measured tag recoil after averaging. The signal depends on which exchange the source owners operate. Their total opening work and tag recoil alone cannot predict it.
 
-**Do the readings give one metric?** A [charge kick]({y}/source/NOTE.md) predicts the changing magnetic signal in a stationary family. At equal mean work the kick can differ. A [broad release](cold/NOTE.md) and its work gradient give opposite signs. A [stationary source comparison](clock_pair/shield/band/NOTE.md) retains the preparation dependence. [Pooled fluxes](cold/dual/NOTE.md) predict a positive shell coefficient. A [rotated rate and free pulse](cold/ticks/NOTE.md) test its interpretation.
+**Same work contrast in three experiments.** Compare the [history, shell and pulse](cold/region/NOTE.md) with the [whole-body release](cold/source/body/NOTE.md).
+
+**Do the readings give one metric?** A [charge kick](cold/source/NOTE.md) predicts the changing magnetic signal in a stationary family. At equal mean work the kick can differ. A [broad release](cold/NOTE.md) and its work gradient give opposite signs. A [stationary source comparison](clock_pair/shield/band/NOTE.md) retains the preparation dependence. [Pooled fluxes](cold/dual/NOTE.md) predict a positive shell coefficient. A [rotated rate and free pulse](cold/ticks/NOTE.md) test its interpretation.
 
 **Two markers with no phase correction.** A local [path identity](clock_pair/shield/PROOF.md) cancels the isolated price difference. The [paired test](clock_pair/shield/NOTE.md) gives opposite signs at identical work, recoil and source response. An [independent colour meter](clock_pair/NOTE.md) reads a phase that accumulates with renewal.
 

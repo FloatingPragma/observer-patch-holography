@@ -430,7 +430,8 @@ def test_reciprocal_seam_scorecard_retains_evidence_and_submission_hold():
     assert 'inverse distance squared' in gravity['reading']
     assert '8.47' in gravity['reading'] and 'charge kick' in gravity['reading']
     assert 'derive g without fitting' in gravity['limit'].lower()
-    assert gravity['source'].endswith('retarded/cold/NOTE.md')
+    assert gravity['source'].endswith('retarded/cold/region/NOTE.md')
+    assert 'sixteen-stock' in gravity['reading']
     historical = ev.criterion(result, 'OW-26')
     assert 'same work and recoil inertia' in historical['note']
     assert any(str(source).endswith('clock_pair/shield/NOTE.md') for source in historical['evidence'])
@@ -441,8 +442,9 @@ def test_reciprocal_seam_scorecard_retains_evidence_and_submission_hold():
     clock = ev.criterion(result, 'OW-27')
     assert '1,232' in clock['note']
     assert 'fresh pairs' in clock['note']
-    assert '60°' in clock['row_review']['reading']
-    assert clock['row_review']['source'].endswith('cold/ticks/NOTE.md')
+    assert '60°' in clock['note'] and 'marked pulse' in clock['row_review']['reading']
+    assert clock['row_review']['source'].endswith('medium/dynamic/pilot/NOTE.md')
+    assert any(str(path).endswith('cold/ticks/NOTE.md') for path in clock['evidence'])
     assert 'programmed medium' in clock['row_review']['limit']
     assert clock['row_review']['expected_mark'] == '🚧'
     assert gravity['expected_mark'] == '🚧'
