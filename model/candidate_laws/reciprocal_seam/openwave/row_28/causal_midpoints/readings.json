@@ -1,0 +1,406 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests_sha256": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "inputs": {
+    "ldc/causal_charts/largest_margin.py": "cfa47e03e22a08ab58c767bea37238eab090be211e4d3c3bedf96ddb6fedac62",
+    "openwave/row_28/causal_midpoints/DESIGN.md": "40c88dfd74e71faf94b59b4abde778e4073d41bffa007128b34ca48c17d8ff8c",
+    "runs/manifest.json": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+    "observer_tests/causality/observer-past-order.json.gz": "db9e39e354fe918c3b892a4a001db6c65b015a7dca5ca34bd61a44bb52a19015",
+    "observer_tests/causality/observer-past.json": "3b41b899997aff0ea2aab922dfdfc8c3d801d2f5000612e92c803dacd01c339d",
+    "openwave/row_28/level202-v16-enrolled-ball.json": "1ecaf12cc8012f9e9f13e5886434fecc73d961d9300a43bd026196a992e44f01",
+    "openwave/row_28/beacon_observation/results.json": "5735f574a308bd1c36c808906237848c1e41dd2e27935437327d9dfb854e47c7",
+    "cosmology/beacon-clock-audit.json": "77805624b44e945bc0f02c0026df42f4589ac76b61487a6ea19b7b43430889de"
+  },
+  "past_sizes": [
+    1951,
+    2002
+  ],
+  "credited_windows": 366547,
+  "credited_misses": 108,
+  "credited_misses_by_last_record": {
+    "6": 1,
+    "7": 4,
+    "8": 10,
+    "9": 15,
+    "10": 22,
+    "11": 23,
+    "12": 15,
+    "13": 10,
+    "14": 5,
+    "15": 2,
+    "16": 1
+  },
+  "consulted_windows_on_same_events": 368794,
+  "consulted_misses": 0,
+  "first_credited": [
+    [
+      [
+        1597151119,
+        0
+      ],
+      [
+        1597151114,
+        2
+      ],
+      [
+        [
+          1597151119,
+          0
+        ],
+        [
+          1597151117,
+          1
+        ],
+        [
+          1597151114,
+          2
+        ]
+      ]
+    ],
+    [
+      [
+        1597151119,
+        1
+      ],
+      [
+        1597151114,
+        4
+      ],
+      []
+    ],
+    [
+      [
+        1597151119,
+        2
+      ],
+      [
+        1597151114,
+        6
+      ],
+      [
+        [
+          1597151119,
+          2
+        ],
+        [
+          1597151118,
+          3
+        ],
+        [
+          1597151113,
+          4
+        ],
+        [
+          1597151115,
+          5
+        ],
+        [
+          1597151114,
+          6
+        ]
+      ]
+    ]
+  ],
+  "first_consulted": [
+    [
+      [
+        1597151119,
+        0
+      ],
+      [
+        1597151114,
+        2
+      ],
+      [
+        [
+          1597151119,
+          0
+        ],
+        [
+          1597151117,
+          1
+        ],
+        [
+          1597151114,
+          2
+        ]
+      ]
+    ],
+    [
+      [
+        1597151119,
+        1
+      ],
+      [
+        1597151114,
+        4
+      ],
+      [
+        [
+          1597151119,
+          1
+        ],
+        [
+          1597151117,
+          2
+        ],
+        [
+          1597151119,
+          2
+        ],
+        [
+          1597151114,
+          3
+        ],
+        [
+          1597151117,
+          3
+        ],
+        [
+          1597151114,
+          4
+        ]
+      ]
+    ],
+    [
+      [
+        1597151119,
+        2
+      ],
+      [
+        1597151114,
+        6
+      ],
+      [
+        [
+          1597151119,
+          2
+        ],
+        [
+          1597151117,
+          3
+        ],
+        [
+          1597151118,
+          3
+        ],
+        [
+          1597151119,
+          3
+        ],
+        [
+          1597151113,
+          4
+        ],
+        [
+          1597151114,
+          4
+        ],
+        [
+          1597151117,
+          4
+        ],
+        [
+          1597151119,
+          4
+        ],
+        [
+          1597151114,
+          5
+        ],
+        [
+          1597151115,
+          5
+        ],
+        [
+          1597151117,
+          5
+        ],
+        [
+          1597151161,
+          5
+        ],
+        [
+          1597151114,
+          6
+        ]
+      ]
+    ]
+  ],
+  "witness_first_received_by": {
+    "1597151118": 9,
+    "1597151106": 10,
+    "1597151119": 8,
+    "1597151113": 8
+  },
+  "four_clocks": {
+    "station_to_home_and_back_facts": [
+      [
+        1597151106,
+        3584,
+        1799
+      ],
+      [
+        1597151119,
+        1505,
+        2702
+      ],
+      [
+        1597151113,
+        677,
+        1767
+      ]
+    ],
+    "single_stamp_error": 0.008208548084296009,
+    "station_duty_and_maximum_residual": [
+      [
+        1597151118,
+        1,
+        0.0022266876
+      ],
+      [
+        1597151118,
+        2,
+        0.0021706279
+      ],
+      [
+        1597151106,
+        1,
+        0.0025249169
+      ],
+      [
+        1597151119,
+        1,
+        0.0017958329
+      ],
+      [
+        1597151113,
+        1,
+        0.0022408413
+      ]
+    ],
+    "windows": [
+      {
+        "first": 0,
+        "last": 8,
+        "marks": 36,
+        "pairs": 630,
+        "ordered": 528,
+        "free_clock_inference": {
+          "half_window": 4,
+          "positive_root_count": 1,
+          "cosh_minus_one_strict_bracket": [
+            "56260826402701809/1000000000000000000",
+            "5626082640270181/100000000000000000"
+          ],
+          "h_at_bracket_approx": [
+            "0.333889365022247225",
+            "0.333889365022247228"
+          ],
+          "realization_at_lower_end": {
+            "centre_leaf_deficit": 0.0179151909565513,
+            "leaf_leaf_deficit": 0.053264141769139364,
+            "least_absolute_inner_product_margin": 3.4853317469159047e-19
+          }
+        }
+      },
+      {
+        "first": 1,
+        "last": 15,
+        "marks": 60,
+        "pairs": 1770,
+        "ordered": 1596,
+        "free_clock_inference": {
+          "half_window": 7,
+          "positive_root_count": 1,
+          "cosh_minus_one_strict_bracket": [
+            "15763114766644947/1000000000000000000",
+            "3940778691661237/250000000000000000"
+          ],
+          "h_at_bracket_approx": [
+            "0.177323858159284239",
+            "0.177323858159284245"
+          ],
+          "realization_at_lower_end": {
+            "centre_leaf_deficit": 0.005186280402120206,
+            "leaf_leaf_deficit": 0.015518494949746494,
+            "least_absolute_inner_product_margin": 4.448219334872713e-19
+          }
+        }
+      },
+      {
+        "first": 0,
+        "last": 64,
+        "marks": 260,
+        "pairs": 33670,
+        "ordered": 32896,
+        "free_clock_inference": {
+          "half_window": 32,
+          "positive_root_count": 1,
+          "cosh_minus_one_strict_bracket": [
+            "16560540200427/25000000000000000",
+            "662421608017081/1000000000000000000"
+          ],
+          "h_at_bracket_approx": [
+            "0.0363963868317162948",
+            "0.0363963868317163222"
+          ],
+          "realization_at_lower_end": {
+            "centre_leaf_deficit": 0.00022068538305583884,
+            "leaf_leaf_deficit": 0.0006619830961100748,
+            "least_absolute_inner_product_margin": 1.2479976775818805e-19
+          }
+        }
+      }
+    ]
+  },
+  "interior_4_8_credited_then_consulted": {
+    "1597151118": [
+      [
+        17,
+        76
+      ],
+      [
+        17,
+        76
+      ]
+    ],
+    "1597151106": [
+      [
+        18,
+        83
+      ],
+      [
+        18,
+        83
+      ]
+    ],
+    "1597151119": [
+      [
+        11,
+        52
+      ],
+      [
+        12,
+        58
+      ]
+    ],
+    "1597151113": [
+      [
+        17,
+        80
+      ],
+      [
+        17,
+        80
+      ]
+    ]
+  },
+  "volume": {
+    "minimum_ratio_strict": "2425781250000/156531800881",
+    "minimum_fractional_count_error_strict": "431498005633/781392619367"
+  }
+}

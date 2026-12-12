@@ -1,0 +1,44 @@
+{
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "summary_sha256": "e91b3a0eef7a52f7fbdc7269268c3fe4ccb1759efff7470564f11b5996692c3c",
+  "tested_chart_trial_pairs": 18840,
+  "minimum_no_hand_click": 0.3255925408231705,
+  "single_grant_common_probability_lower": "1/729",
+  "counted_classes": {
+    "30": [
+      96,
+      97,
+      98,
+      107
+    ],
+    "31": [
+      96,
+      97,
+      98,
+      107
+    ]
+  },
+  "all_analyzers_common_arm_probabilities": {
+    "held": {
+      "comparisons": 2880,
+      "limiting_chart": 49,
+      "setting": 2,
+      "numerator": 1842803852594081,
+      "denominator": 10000000000000000
+    },
+    "formed": {
+      "comparisons": 1080,
+      "limiting_chart": 12,
+      "setting": 7,
+      "numerator": 516824641755040,
+      "denominator": 10000000000000000
+    }
+  },
+  "core_owners": 93721681,
+  "births_including_halo": 4107926,
+  "grants": 16915901,
+  "without_counts": 0.030381415425624878,
+  "with_counts": 0.28059479102184703,
+  "sphere_ceiling_without_counts": 0.34657359027997264
+}

@@ -1,0 +1,3 @@
+# Keep the first contact time on one record
+
+The uniform split bank showed the preferred line. An independent review asked which part survives fixing the first contact at record 2. Analytically the differential slope at any one split k is $-\operatorname{Im}(v_{T-k})/8$ per integrated phase, independent of frequency. Test the first split at the same twelve source settings. Reuse all of the earlier weights, compare the observed finite pulse response with the independently forecast nonlinear term and report the zero-amplitude slope separately. A near-zero integrated phase gives no gain estimate. The design follows the bank results and precedes extraction of individual splits.
