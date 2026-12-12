@@ -16,7 +16,7 @@ test even allowing any fixed positive metric on the receiver readings.
 
 Assume four-dimensional Einstein vacuum Ric = Λg with a fixed stress
 reference. In a parallel orthonormal frame along the clock, the
-[timelike deviation equation](../../../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L4565-L4575)
+[timelike deviation equation](../../../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L4609-L4619)
 for the three infinitesimal separation columns X is
 
     X″ = M X,      tr M = −Ric(u,u) = Λ.

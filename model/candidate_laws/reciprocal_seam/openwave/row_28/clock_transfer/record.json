@@ -1,0 +1,128 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "complete_manifest": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "manifests": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "ports": "3e93bc1a60596c9d8e10fc927f3e326ec2723c48f06fde866ed59bd4b83c99dd",
+  "owners": [
+    1597150784,
+    1597150785,
+    1597150787,
+    1597150790,
+    1597150796,
+    1597151104,
+    1597151106,
+    1597151107,
+    1597151113,
+    1597151118
+  ],
+  "seam": [
+    1597150785,
+    1597151106
+  ],
+  "level202": {
+    "moments": [
+      "7",
+      "617/12"
+    ],
+    "ground_squared": [
+      "345744/1485119",
+      "7/29"
+    ],
+    "beta_forecast": 3.2011991,
+    "beta_floor": 4.49386137,
+    "warm_floor": 0.51750359,
+    "click_ground_max": 0.31795344,
+    "click_warm_min": 0.33052155
+  },
+  "level1": {
+    "samples": [
+      {
+        "preparation": "c5",
+        "seam": [
+          6,
+          7
+        ],
+        "faces": [
+          4,
+          5
+        ],
+        "clicks": 332141,
+        "ground_forecast": 0.31708166,
+        "beta_interval": [
+          6.7082,
+          null
+        ]
+      },
+      {
+        "preparation": "c5",
+        "seam": [
+          9,
+          11
+        ],
+        "faces": [
+          4,
+          7
+        ],
+        "clicks": 331994,
+        "ground_forecast": 0.3170351,
+        "beta_interval": [
+          6.81507,
+          null
+        ]
+      },
+      {
+        "preparation": "heated",
+        "seam": [
+          6,
+          7
+        ],
+        "faces": [
+          4,
+          5
+        ],
+        "clicks": 361537,
+        "ground_forecast": 0.31708166,
+        "beta_interval": [
+          3.10746,
+          3.254
+        ]
+      },
+      {
+        "preparation": "heated",
+        "seam": [
+          9,
+          11
+        ],
+        "faces": [
+          4,
+          7
+        ],
+        "clicks": 360860,
+        "ground_forecast": 0.3170351,
+        "beta_interval": [
+          3.13401,
+          3.28426
+        ]
+      }
+    ],
+    "single_line_controls": [
+      {
+        "index_from_one": 1,
+        "occupation": 25.817533189,
+        "faces_4_5": 0.34423581,
+        "faces_4_7": 0.33030153
+      },
+      {
+        "index_from_one": 24,
+        "occupation": 0.228782458,
+        "faces_4_5": 0.34423581,
+        "faces_4_7": 0.34267627
+      }
+    ]
+  },
+  "copies_per_bank": 1048576,
+  "click_half_width": 0.001785349
+}

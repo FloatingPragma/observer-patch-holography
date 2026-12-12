@@ -1,5 +1,7 @@
 # A seventh clock tests the curvature inferred by six
 
+On four of these stations, [checking every incident electric direction](../focal/README.md) advances three of six first contacts by one comparison. The times violate a convexity inequality even with unknown nonnegative station delays.
+
 **Six stations can give an exactly consistent positive vacuum rate in hand units. The next station contradicts that geometry.** This happens on the enrolled Level 202 aperture if one interprets the first resolvable electric change as direct light travel. The seventh result survives independent clock errors. This study rules out that identification on this set of comparisons. It supplies no expansion rate for our universe.
 
 [Question](DESIGN.md) · [What was known when choosing ports](PROTOCOL.md) · [Receipts](readings.json) · [Clock counts](hands.json) · [Rate intervals](geometry.json) · [Proof of the interval bounds](BOUNDS.md) · [Lean checks](Ring.lean)
