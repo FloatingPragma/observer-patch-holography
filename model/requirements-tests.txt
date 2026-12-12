@@ -3,3 +3,5 @@
 cryptography==50.0.2
 # The acceleration tests use the shared cosmology distance reader.
 camb==1.6.6
+# The high-precision disk and shell tests use ball arithmetic.
+python-flint==0.9.0
