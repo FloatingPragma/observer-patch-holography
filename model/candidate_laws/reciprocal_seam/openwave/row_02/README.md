@@ -1,5 +1,7 @@
 # Row 2 · Weighing a localized charged component
 
+[Five settings of one contact](dressed_charge/WEAK_EXCHANGE.md) preserve both angular signs of either even line on a successful return. An unread copy of the setting destroys the entanglement. [Averaging all bearings](dressed_charge/WEAK_SPEED.md) leaves incompatible rest energies at two pulse strengths under the sharp free velocity interpretation of the odd lines.
+
 [A and H compare the same service before and after a wait](dressed_charge/WEAK_PAIR.md) on two matched weak singlets. Each measures 2.03680 to 2.03699 neutral exchange units on the selected angular line. The same charge changes reach another weak doublet at zero internal cost. The pair balance leaves the electron assignment open.
 
 **Open · expected 🚧.** At [Level 202 footprint 79044661257994](catalogue_balance/README.md), observer 1553752664 and its original partner identify a lower weak return. On a replica the final receiver distinguishes the negative single from a double with the same charge. One charge crossing two links gives the same electric reading as two charges crossing one each, even though the receiver tests distinguish the two preparations. A rest-energy test needs an independent energy balance or calibrated recoil for that same excitation. [Terminal comparison](catalogue_balance/TERMINAL.md) · [Route readings](catalogue_balance/route.json) · [Finite implication](catalogue_balance/Reading.lean)
