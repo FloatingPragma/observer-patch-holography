@@ -23,7 +23,7 @@ The odd exchange probabilities with no light are **0.9810428240861** for the ant
 
 Take half the difference of the two tour signs. At each channel linearly interpolate the first descending zero between two consecutive samples. Estimate the direction of propagation from the gradient of these seven arrival readings. The least-squares plane on the regular aperture gives the same direction as $\arg\sum_{j=0}^5 t_j e^{ij\pi/3}$ using the neighbouring times in rim order. This measures the motion of the specified feature of the pulse. It needs no triangulation using distant clocks.
 
-| Pulse | Receiver | Higher minus lower crossing, in local comparison intervals | Change of bearing |
+| Pulse | Receiver | Higher minus lower crossing in local field steps | Change of bearing |
 |---|---:|---:|---:|
 | Single loop | 429 | +0.00242283 | +0.029463° |
 | Single loop | 9 | +0.00242282 | −0.017199° |
