@@ -149,8 +149,9 @@ def detector():
     return twice/2, weights, basis
 
 
-def angular_probes(line):
-    """Project the same signed current probe for L alone and for all negatives."""
+@cache
+def line_basis(line):
+    """Recover the four independent columns of one simple line."""
     k = chamber()[0]
     energies, _, columns = detector()
     v = columns[:, line]
@@ -162,6 +163,22 @@ def angular_probes(line):
     assert s[3] > 1 and s[4] < 1e-10
     basis = basis[:, :4]
     np.testing.assert_allclose(k @ basis, 2*energies[line]*basis, atol=1e-11, rtol=0)
+    return basis
+
+
+def signed_probe(basis, charge):
+    """Sum the thirty marked exchange returns in each of four bearing charts."""
+    op = np.zeros((4, 4, 4))
+    for (i, j), row in zip(moment.cur.EDGES, moment.rows().T/sqrt(30), strict=True):
+        dest, sign = exchange(i, j)
+        word = (charge[:, i]-charge[:, j])*sign
+        op += row[:, None, None]*(basis.T @ (word[:, None]*basis[dest]))
+    return op
+
+
+def angular_probes(line):
+    """Project the same signed current probe for L alone and for all negatives."""
+    basis = line_basis(line)
     placement = np.linalg.norm(uniform(basis))**2/4
     a = WORDS[:, 3, None] == np.arange(12)
     colour = np.any(WORDS[:, :3, None] == np.arange(12), axis=1)
@@ -169,11 +186,7 @@ def angular_probes(line):
     negative = a + (~(a | colour))/8
     results = {}
     for name, charge in (("lower", a.astype(float)), ("negative", negative)):
-        op = np.zeros((4, 4, 4))
-        for (i, j), row in zip(moment.cur.EDGES, moment.rows().T/sqrt(30), strict=True):
-            dest, sign = exchange(i, j)
-            word = (charge[:, i]-charge[:, j])*sign
-            op += row[:, None, None]*(basis.T @ (word[:, None]*basis[dest]))
+        op = signed_probe(basis, charge)
         gram = moment.rows()[:3] @ moment.rows()[:3].T
         rates = np.sum(op*op, axis=(1, 2))/4
         for i, x in enumerate(op):

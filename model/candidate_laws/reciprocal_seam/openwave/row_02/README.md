@@ -1,5 +1,7 @@
 # Row 2 · Weighing a localized charged component
 
+[Deliver a private input into the net negative line](dressed_charge/WEAK_RAIL.md) and read its work and angular correlations together. Recording the input slot removes the correlation violation while the work remains unchanged.
+
 [A receiver with one negative charge in total](dressed_charge/WEAK_COLOUR.md) finds a line at 2.2059 to 2.2179 exchange units above its neutral colour singlet. A lower peak survives averaging the placement of the negative single.
 
 [A single fixed contact](dressed_charge/WEAK_SPECIES.md) transmits a spin correlation with a score above 2.761 on a different charged reference. Recording the receiving singlet direction leaves arrival unchanged and removes the violation.
