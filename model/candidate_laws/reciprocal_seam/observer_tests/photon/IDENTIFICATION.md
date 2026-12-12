@@ -1,5 +1,7 @@
 # Would an observer identify a photon in Reciprocal Seam?
 
+Two distinct charged loops can give two different signals at one appointment. On the measured route to faces 19 and 30 a single receiver history predicts both signals at every comparison. A receiver on another route breaks that relation. [How delays can imitate two polarizations](../../particles/observer_census/free_modes/photon/ROUTES.md)
+
 On the radius-7,904 replica, a receiver on face 75 reads the signed electromagnetic response of the face 67 launch on the declared code. Its difference signal coincides with a return to the calibrated radiation vacuum on 155,993 of 4,194,304 simulated selected trials. This implies at least 88.84% one quantum for the calibrated packet and only 0.276% as a lower bound for arbitrary input modes. [Signed probe prediction and receiver controls](../../particles/observer_census/free_modes/photon/DIRECTION.md)
 
 On the radius-7,904 camera, one pair of neighbours distinguishes radiation from coherent pulses when the sender recombines both directions of the charged circuit. The simulated source sign gives at least 92.89% probability of one quantum on selected trials under the calibrated two-route model. The original trip in a definite direction gives 34.26% under the same quantization. Polarization and a common limiting speed remain open. [One receiver and two source tests](../../particles/observer_census/free_modes/photon/QUANTUM.md)
