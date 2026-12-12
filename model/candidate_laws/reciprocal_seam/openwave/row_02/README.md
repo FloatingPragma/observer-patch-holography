@@ -1,5 +1,7 @@
 # Row 2 · Weighing a localized charged component
 
+[With no checks in flight, B recovers the charged angular line](dressed_charge/WEAK_FLIGHT.md) on .2376% to .2396% of A's prepared launches. A separate comparison certifies four entangled dimensions on arrival. With one bridge charge crosses but the whole line cannot.
+
 [A and H start at zero exchange energy and form both products on one link.](dressed_charge/WEAK_THRESHOLD.md) The two angular lines together cost 6.83667 to 6.83856 exchange units. A balanced circulation removes the electric cost and gives 6.83726 to 6.83821. The same charge records also admit zero exchange energy outside this angular type.
 
 [Two neighbours can read the entire exchange energy](dressed_charge/WEAK_ELECTRIC.md) through five electric comparisons on any mixture or superposition of the four weak labels. The charge records give 3.41860 to 3.41911 exchange units above the zero blank and correctly price an interfering preparation.
