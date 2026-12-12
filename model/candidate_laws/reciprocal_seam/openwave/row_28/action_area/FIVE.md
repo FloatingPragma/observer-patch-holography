@@ -1,5 +1,7 @@
 # Five readings on one loop rule out the local calibration
 
+[A tighter enclosure](patch/FILTER.md) puts the widest estimate on faces 0 and 2 above the five-path floor. [The same comparison on faces 15 and 16](patch/README.md) fails even with only three paths. The earlier bounds below retain their original inputs.
+
 The group at 1597151106 sends a balanced pulse around face 0. **Just five signed sums rounded to thousandths** give an upper bound of 1.381 on the local area estimate at widths 32 and 64. The same face requires at least 1.518 square light ticks per owner under the [five measured actions and local Maxwell assumptions](README.md). No clock in seconds is needed. This rules out assigning this particular optical reading to the proper area of its launch patch under those assumptions.
 
 | Comparison after release | 4 | 8 | 12 | 16 | 20 |
