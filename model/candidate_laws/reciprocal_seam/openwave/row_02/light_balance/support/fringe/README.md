@@ -2,7 +2,7 @@
 
 **The two ends can separate a stationary energy change from radiation without measuring the light.** After one and two waits they count how often the repair reverses, at two settings each. This predicts both rates at a third wait. Moving another negative charge reverses the sign of the stationary change. The radiated work stays at 1/14.
 
-[Design](DESIGN.md) · [Rates](counts.json) · [Detector and decoder](measure.py) · [Finite algebra](Decoder.lean) · [Independent checks](test_measure.py) · [Electrical comparison](../ringdown/README.md)
+[What an energy supply would have to cover](WORK.md) · [Design](DESIGN.md) · [Rates](counts.json) · [Detector and decoder](measure.py) · [Finite algebra](Decoder.lean) · [Independent checks](test_measure.py) · [Electrical comparison](../ringdown/README.md)
 
 ## Preparation and detector
 
