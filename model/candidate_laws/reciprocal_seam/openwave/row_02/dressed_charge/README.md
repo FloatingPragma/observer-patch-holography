@@ -1,5 +1,7 @@
 # What the observer's scale reads with the electric field attached
 
+[Reversing two charge probes](WEAK_MOMENT.md) gives a spin-half interference pattern across all five copies at the minimum angular price. For perpendicular probes the bright fraction changes from zero to 95% when A omits the middle line selection.
+
 [The full frequency survey](WEAK_SURVEY.md) finds the same angular line without setting a final energy window. After three sharp orders the first peak also contains more than twice as many quartet readings as doublet readings. The intermediate singlet selection removes the quartet.
 
 [Three services starting from zero internal energy](WEAK_ZERO.md) prepare the reference and the weighed angular excitation in the same chamber. A measures 3.41848 to 3.41943 neutral exchange units above the initial blank. One service gives the same electric change at zero internal cost on its uniform line.

@@ -1,5 +1,7 @@
 # Row 2 · Weighing a localized charged component
 
+[Reversing two charge probes](dressed_charge/WEAK_MOMENT.md) gives a spin-half interference pattern across all five copies at the minimum angular price. For perpendicular probes the bright fraction changes from zero to 95% when A omits the middle line selection.
+
 [A frequency survey with no final energy cut](dressed_charge/WEAK_SURVEY.md) finds the same charged angular line with or without the intermediate reference selection. The two preparations differ in the weak records at that peak.
 
 [A starts at zero internal exchange energy](dressed_charge/WEAK_ZERO.md) and prepares the weighed excitation with three strict comparisons on a replica. The internal reading is 3.41848 to 3.41943 neutral exchange units including preparation of the reference. The three sharp electric changes alone also admit a zero internal reading on a different protocol.
