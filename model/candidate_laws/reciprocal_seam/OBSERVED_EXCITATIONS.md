@@ -1,5 +1,7 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+**[28 · When can the receiver tell?](openwave/row_28/record_ball/recovery/vacuum/ray/README.md)** At 1597173456 two free field readings at count two identify the source transfer in the 64-opening test. The Far contact alone needs count three. A different source tag loses both possible answers under the same flags.
+
 ## Which changes escape the final counts?
 
 [Simulated detector readings and controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)

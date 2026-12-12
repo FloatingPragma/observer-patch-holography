@@ -1,5 +1,7 @@
 # Can the restricted modular clock set a shell temperature?
 
+A [single launch](../record_ball/recovery/vacuum/temperature/README.md) excludes autonomous thermal rotation of this pair using just two later responses.
+
 On the quiet Level 202 pair, the modular cost per unit work differs
 by **more than 1.51%** between two conjugate local pulses. No common
 clock gain reconciles them. A specific continuation into the exterior

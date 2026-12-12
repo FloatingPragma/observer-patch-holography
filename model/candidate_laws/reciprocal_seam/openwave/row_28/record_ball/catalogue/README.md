@@ -1,5 +1,7 @@
 # Can the oscillations in the catalogue time a free comparison?
 
+For [one catalogue pulse](../recovery/vacuum/ray/README.md), the receiver can recover the source bit at count two from a pair of contacts. Its Far contact alone needs count three.
+
 [Five local readings](../recovery/ports/marker/README.md) recover the two signed contacts of the first electric change at each of two listeners. A [sky prediction](../recovery/ports/turn/README.md) gives opposite signs in one further bin at Far for two fixed maps.
 
 [Two independent inputs](../capacitor/beam/flight/README.md) give a return at four or five local counts on 38077. At observer 0 a [later message](../recovery/README.md) crosses the limit of a different comparison, the ability to recover balanced signs.
