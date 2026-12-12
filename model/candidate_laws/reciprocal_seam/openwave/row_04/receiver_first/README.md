@@ -1,5 +1,7 @@
 # Can the receiver finish before either opening resets?
 
+**[Can eighteen delays test an entire flight?](../clocked_impulses/README.md)** Compare an early and a late pulse. The simulation gave two unexpected clicks in 525,769,130 successful preparations. Only 0.680% of attempts prepare the test pulse. Combining eighteen delays covers every wait through 262,145 counts. For one calibrated quantum the simultaneous 99% lower confidence bound on retention exceeds 99.12%. The test requires a repeatable process and unchanged blank reference. It can miss a device that converts two quanta into one.
+
 **Yes.** At the appointed count ask 52–56 to make their comparison first. At the other end, 5–21 try to undo their opening only after the receiver has finished. The partners at 14–32 report which end has the charge. Interchange the two source roles on fresh copies. The two signed products at 20,857 on vacuum for the first source are **0.931306** and **−0.068694**. Their difference is one. No pause at a restored source is necessary.
 
 The same local electric contact can also transfer one chosen wave to a supplied oscillator. A wrong answer now shows up as a failed trial. The ideal model predicts zero failures on each of **756** settings. If 100,000 independent trials per setting all pass, the simultaneous 99% lower bound on retention for arbitrary superpositions of the four addressed words exceeds **94.96%** with both ends checked. This is a sample requirement conditional on exact instruments. No experimental counts at this precision were collected.

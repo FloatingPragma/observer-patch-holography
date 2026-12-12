@@ -1,5 +1,10 @@
 # Reciprocal Seam OpenWave row programme
 
+## Which signal can distinguish the remaining alternatives?
+
+1. **13 and 14.** [Allow all ten holders to move](row_13/mobile_partner/README.md) but follow the charge, load and colour tag of each group. Test whether a neutral loss can be distinguished from a change of partners by a direct local report at fixed total work. Apply the [companion test](row_14/partner_reference/README.md) to shared records of that same event. A price of the stocks independent of the field would distinguish rest work from the identified stationary contribution.
+2. **04 and 23.** A [two-quantum substitution](row_04/clocked_impulses/README.md) passes every odd pulse test. Extend the timed comparison to both parities and include the [work-preserving phase control](row_23/closed_price/README.md). Test coherence on the actual ordinary launches without access to the chosen delay. Compare the direct measurement to the calibration required to resolve the rare changes of line.
+
 ## Which shared premise could change the assessment?
 
 1. **04 and 23.** Use the [receiver before reset](row_04/receiver_first/README.md) on the [two resolved transitions](row_23/local_threshold/README.md). Separate work supplied at the opening from energy received after release. Check the lowest accessible charged preparation with a closed work account. Bound the detector error on the rare output using independently measured times and strengths. A local beat alone can give the wrong work.

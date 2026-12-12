@@ -12,6 +12,11 @@ The common electric release is `20261203-electric-seams-v1`. Each link gives the
 
 | Measurement | Result | Scope |
 |---|---|---|
+| [Screened charge](../enclosure/star/README.md) and [pair](../enclosure/pair/README.md) | Stationary field work 1/12, separated 1/6, close 5/24 | Three compensating neighbours enter each separated reading. Replacing a single with a double is invisible electrically. |
+| [Known field increment](../enclosure/README.md) and [two outside clocks](../enclosure/clocks/README.md) | Both clocks resolve a pilot. Neither changes with an increment of 1/9 | The unaltered records rule out the required nonzero gain on these probes. |
+| [Matched deliveries](../thermal_reference/current/README.md) and [supplier subtraction](../thermal_reference/current/boundary/README.md) | A fixed donor gives a common 7/24 across twenty placements under one allocation | With two other donors the receiver intervals miss by at least 11/196. |
+| [Travelling work](../work_front/README.md) and [directed signal](../directed_pair/README.md) | A pulse changes three signed costs with zero charge change. Two releases leave a turn of either sign | A delivered lower changes the charge comparison. The turn is reproduced without charges. |
+| [Thermal calibration](../thermal_reference/README.md) and [energy moment](../ring_reference/copies/centroid/README.md) | The home frequencies fail equilibrium. An affine moment fails for every fixed seam assignment on the ring | Spreading work over a face restores a constant moment but leaves the cost per load free. |
 | [Independent reference](../coherent_reference/split/REFERENCE.md) | Two calibrated differences leave one unknown additive price | A neutral group of five loads would fix it. Comparing that group coherently with vacancy needs an extra detector. |
 | [Changing the pattern](../ring_reference/walls/README.md) | Five neighbouring owners detect opposite unit charges at the boundaries | The same price occurs with two and four boundaries. The additive weak current differs from the single’s. |
 | [Two moves](../ring_reference/copies/README.md) | Mean release 1/24 and 1/12 independently, 7/52 together with two extra paths | Both sides already hold the lower. An intact double gives the same electric change. |

@@ -1,5 +1,7 @@
 # Reciprocal Seam OpenWave research
 
+[04 · Can eighteen delays test an entire flight?](row_04/clocked_impulses/README.md) · [13 and 14 · What changes when the companion can move?](row_13/mobile_partner/README.md) · [14 · What can moving the companion tell us about the nine?](row_14/partner_reference/README.md) · [23 · Which charge can move without a work payment?](row_23/closed_price/README.md)
+
 [04 · Can the receiver finish before either opening resets?](row_04/receiver_first/README.md) · [13 and 14 · Can a whole constituent move below the price of detaching it?](row_13/carried_groups/README.md) · [14 · Can work crossing the boundary weigh the nine?](row_14/boundary_recoil/README.md) · [23 · Does crossing the charge price change the interaction?](row_23/local_threshold/README.md)
 
 [04 · Can two ordinary openings produce a joint signal on their own?](row_04/two_returns/README.md) · [13 and 14 · Does losing the neutral member cost more than moving it?](row_13/relocation_work/README.md) · [14 · Can a direction carried by the field weigh the nine?](row_14/relative_motion/README.md) · [23 · Can a rare burst fool the work test?](row_23/delayed_work/README.md)

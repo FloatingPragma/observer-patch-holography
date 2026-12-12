@@ -2,6 +2,10 @@
 
 **Open · expected 🚧.** The [catalogue experiment](../row_02/catalogue_balance/README.md) identifies a negative weak single after a booked transfer. Local probes distinguish one arrival from two even when the two final route readings agree exactly. The energy of the route alone gives no rest energy. The electron, muon and tau labels predict the same records here.
 
+[Two screened centres](../row_02/enclosure/pair/README.md) give stationary electrical work of 5/24 when sharing a neighbour and 1/6 after separation. One [screened negative](../row_02/enclosure/star/README.md) contributes 1/12. The ten-owner apparatus admits exactly one minimum among 1,260 two-centre placements. The first exchange follows a recorded booking at 1553776928. The remaining exchanges are supplied. The same field history with a double leaves the negative single’s rest energy unresolved.
+
+[Changing the supplier](../row_02/thermal_reference/current/boundary/README.md) breaks every tested division of crossing work. [Two clocks](../row_02/enclosure/clocks/README.md) detect one another but miss a known [stationary increment](../row_02/enclosure/README.md). A [rotating field signal](../row_02/directed_pair/README.md) can be produced without charge, and the [travelling work signal](../row_02/work_front/README.md) carries no measured charge change.
+
 [A minimal independent reference](../row_02/coherent_reference/split/REFERENCE.md) would price three colours and a double against vacancy. With two calibrated phase differences this fixes the weak price in the additive model. A supplied detector recovers both planted answers. Ordinary comparisons cannot read the phase between the group and the blank.
 
 [Four ordinary openings](../row_02/ring_reference/walls/README.md) produce local charges of both signs where neighbouring outcomes differ. Moving a negative boundary through three positions costs the same 27/704 above the uniform pattern. Four boundaries can cost the same as two. The price follows the response between openings.

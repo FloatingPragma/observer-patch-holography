@@ -1,5 +1,7 @@
 # Does crossing the charge price change the interaction?
 
+**[Which charge can move without a work payment?](../closed_price/README.md)** The cheapest preparation for a charge change in one round of exactly balanced exchanges costs 0.324124 field units. All 56,554 allowed moves at the tested inventory use bridges. A local charge reading changes without a travelling signal. The rare changes of radiation line in a separate test already occur at launch. A control preserves work and every line count while reversing a phase comparison. No intrinsic change of coupling has been established.
+
 **The empty-field detector and one field clock predict the two contacts’ joint turn at 20,857 counts.** Five independent comparisons price the cheapest eligible charged preparation on the chart. The rate of one outgoing signal more than doubles as the lost radiation work crosses that price. The empty-field readings predict the entire rise. These records show no extra change of strength at the crossing.
 
 [Records](result.json) · [Calculation](study.py) · [Independent checks](test_local.py) · [OW23](../../solutions/row_23.md)
