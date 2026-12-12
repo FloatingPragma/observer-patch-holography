@@ -1,0 +1,67 @@
+{
+  "projection_sha256": "44b11c25b4137aaf0306898519c96142a653cd497ba5ced375f700a0e3f3ace6",
+  "script_sha256": "bf66ab904da517465209568a668ccd5b8ca61ea7604c4212d7cad295e9e37250",
+  "receiver": "one calibrated observer, two comoving sources, first derivatives",
+  "units": "cm/s per ten Julian years",
+  "redshifts": [
+    0.934,
+    4.0
+  ],
+  "weight": 0.39755352,
+  "DR2": {
+    "weighted": {
+      "screen": [
+        4.40985523,
+        4.41334094
+      ],
+      "reference": [
+        4.45005079,
+        4.45356827
+      ],
+      "signed_gap": 0.03670986,
+      "strict_per_line_error_limit": 0.01313361,
+      "common_additive_error_gain": 0.60244648
+    },
+    "unit_weight": {
+      "screen": [
+        6.46923802,
+        8.07094743
+      ],
+      "reference": [
+        6.52820474,
+        8.14451363
+      ],
+      "signed_gap": -1.5427427,
+      "strict_per_line_error_limit": 0.0,
+      "common_additive_error_gain": 0.0
+    }
+  },
+  "replacement": {
+    "weighted": {
+      "screen": [
+        4.41122818,
+        4.41331505
+      ],
+      "reference": [
+        4.45143626,
+        4.45354215
+      ],
+      "signed_gap": 0.03812121,
+      "strict_per_line_error_limit": 0.01363855,
+      "common_additive_error_gain": 0.60244648
+    },
+    "unit_weight": {
+      "screen": [
+        6.7294546,
+        8.00761582
+      ],
+      "reference": [
+        6.79079318,
+        8.08060476
+      ],
+      "signed_gap": -1.21682264,
+      "strict_per_line_error_limit": 0.0,
+      "common_additive_error_gain": 0.0
+    }
+  }
+}

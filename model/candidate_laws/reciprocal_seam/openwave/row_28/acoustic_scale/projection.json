@@ -1,0 +1,178 @@
+{
+  "likelihood_sha256": {
+    "desi_gaussian_bao_ALL_GCcomb_mean.txt": "9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585",
+    "desi_gaussian_bao_ALL_GCcomb_cov.txt": "252a143274c8a07c78694c119617d36594f6d7965d00319ca611c6ffb886e509"
+  },
+  "archive_context_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "script_sha256": "6bf316c49b0356c5de3202692b448d1d4013f5b41b11baa4f21c8cd18d7c2734",
+  "scope": "Retrospective flat dust plus vacuum. The two DESI reductions overlap.",
+  "DR2": {
+    "fraction_bounds": [
+      0.26908875,
+      0.32923889
+    ],
+    "product_km_s": [
+      8113.45636749,
+      8892.21936202
+    ],
+    "witnesses_fraction_product_chi2": [
+      [
+        0.26913452,
+        8881.55063401,
+        22.3539726
+      ],
+      [
+        0.32919312,
+        8121.64171236,
+        22.35642005
+      ],
+      [
+        0.3285675,
+        8113.97484306,
+        22.36183927
+      ],
+      [
+        0.26983643,
+        8891.64193391,
+        22.36183927
+      ]
+    ],
+    "dyadic_depth": 16,
+    "intervals_retained": 3942,
+    "chi2_ceiling": 22.36203249,
+    "acceleration_transition_z": [
+      0.59721083,
+      0.75792242
+    ],
+    "screen": {
+      "fixed_vacuum_rate_km_s_Mpc": 55.26744969,
+      "ruler_Mpc": [
+        146.80352383,
+        160.89433133
+      ],
+      "linear_drift_cm_s_per_decade": {
+        "0.934": [
+          1.99925372,
+          3.05099964
+        ],
+        "2.33": [
+          -1.56357959,
+          0.38044297
+        ],
+        "4": [
+          -6.0715642,
+          -3.41836663
+        ]
+      }
+    },
+    "Planck_reference": {
+      "fixed_vacuum_rate_km_s_Mpc": 55.77120917,
+      "ruler_Mpc": [
+        145.47750513,
+        159.44103588
+      ],
+      "linear_drift_cm_s_per_decade": {
+        "0.934": [
+          2.01747679,
+          3.07880932
+        ],
+        "2.33": [
+          -1.57783153,
+          0.38391068
+        ],
+        "4": [
+          -6.12690614,
+          -3.44952484
+        ]
+      }
+    }
+  },
+  "replacement": {
+    "fraction_bounds": [
+      0.27880859,
+      0.32685852
+    ],
+    "product_km_s": [
+      8136.41514016,
+      8761.2338222
+    ],
+    "witnesses_fraction_product_chi2": [
+      [
+        0.27885437,
+        8751.14067178,
+        22.35678159
+      ],
+      [
+        0.32679749,
+        8144.62251053,
+        22.35387724
+      ],
+      [
+        0.32620239,
+        8137.00067706,
+        22.36181963
+      ],
+      [
+        0.27952576,
+        8760.59202742,
+        22.36181963
+      ]
+    ],
+    "dyadic_depth": 16,
+    "intervals_retained": 3149,
+    "chi2_ceiling": 22.36203249,
+    "acceleration_transition_z": [
+      0.60297044,
+      0.72951684
+    ],
+    "screen": {
+      "fixed_vacuum_rate_km_s_Mpc": 55.26744969,
+      "ruler_Mpc": [
+        147.21893603,
+        158.52430086
+      ],
+      "linear_drift_cm_s_per_decade": {
+        "0.934": [
+          2.04112147,
+          2.88153618
+        ],
+        "2.33": [
+          -1.48664534,
+          0.06525623
+        ],
+        "4": [
+          -5.96639087,
+          -3.84802116
+        ]
+      }
+    },
+    "Planck_reference": {
+      "fixed_vacuum_rate_km_s_Mpc": 55.77120917,
+      "ruler_Mpc": [
+        145.88916507,
+        157.09241297
+      ],
+      "linear_drift_cm_s_per_decade": {
+        "0.934": [
+          2.05972616,
+          2.90780121
+        ],
+        "2.33": [
+          -1.50019603,
+          0.06585104
+        ],
+        "4": [
+          -6.02077417,
+          -3.88309564
+        ]
+      }
+    }
+  },
+  "controls": {
+    "planted_fraction": 0.3125,
+    "planted_product_km_s": 8127.07847689,
+    "planted_recovered": true,
+    "reciprocal_rescaling_agrees": true,
+    "increased_lowest_distance_by_half_rejected": true
+  }
+}
