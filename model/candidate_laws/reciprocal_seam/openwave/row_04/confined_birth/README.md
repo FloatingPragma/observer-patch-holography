@@ -1,5 +1,7 @@
 # Can a birth stay on just two faces?
 
+[Three readings by the two holders alone](single/README.md) · Two holders compare three successive electric readings on their shared contact. In all 1,230 simulated windows they recover whether charge crossed at the opening, even without knowing how long they waited. Of the 12 archived zeros, three later oscillate because of nearby transfers. The first five readings predict 660 later values. The same rhythm occurs with and without a transfer. A supplied quantum detector can identify the charge with worst predicted error below 0.51%. The rhythm alone cannot identify a particle clock.
+
 **A single ordinary strict repair can change the electric readings for as long as observers keep comparing, without any of that change leaving two faces.** Of 1,189 certified face pairs on Level 202, 26 have a strict opening on their common boundary. Fourteen recorded a nonzero write. Twelve recorded zero. In a simulation comparing the two possible outcomes, every one of the 26 confines the entire difference. Change a neighbouring opening instead and all 14 such controls send a signal outside by the first comparison.
 
 The repair writes at one contact. No loop is prepared and no frequency filter is applied. On **any three consecutive readings** of a different seam on either face, at least one successive change in the difference exceeds 1/11 in the instrument's units. A static charge alone fails this test. Whether an independently mobile particle can carry this response remains open.

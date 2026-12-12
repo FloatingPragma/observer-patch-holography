@@ -1,5 +1,7 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+**[Can two holders recognize the transfer on their own?](openwave/row_04/confined_birth/single/README.md)** Two holders compare three successive electric readings on their shared contact. In all 1,230 simulated windows they recover whether charge crossed at the opening, even without knowing how long they waited. Of the 12 archived zeros, three later oscillate because of nearby transfers. The first five readings predict 660 later values. The same rhythm occurs with and without a transfer. A supplied quantum detector can identify the charge with worst predicted error below 0.51%. The rhythm alone cannot identify a particle clock.
+
 ## Local persistence and the work of moving a group
 
 [Four simulated comparisons with controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/confined-and-mediated.json)

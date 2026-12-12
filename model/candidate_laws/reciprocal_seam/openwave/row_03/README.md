@@ -1,5 +1,7 @@
 # Does the released weak pair keep time?
 
+**[Can two holders recognize the transfer on their own?](../row_04/confined_birth/single/README.md)** Two holders compare three successive electric readings on their shared contact. In all 1,230 simulated windows they recover whether charge crossed at the opening, even without knowing how long they waited. Of the 12 archived zeros, three later oscillate because of nearby transfers. The first five readings predict 660 later values. The same rhythm occurs with and without a transfer. A supplied quantum detector can identify the charge with worst predicted error below 0.51%. The rhythm alone cannot identify a particle clock.
+
 The [same-tag interference test](local_clock_fringe/README.md) compares two independent local material hands against the original stock's reunion fringe. The two commissioned holding modes give rates of 8 and 9 in booked exposure units and a work comparison resolves their gap of one. Native quiet return gives a flat fringe. The physical proper-time and rest-energy identification remains open.
 
 The [corrected running-hand replay](local_clock_fringe/CLOCK_AUDIT.md) verifies that both station clocks and the original tagged stock agree through the transfer when the experimental clock lift is active. The [filing audit](CLAUSE_AUDIT.md) records which parts of the official criterion this comparison establishes.

@@ -1,5 +1,9 @@
 # Reciprocal Seam OpenWave row programme
 
+## Separate the clock from the opening
+
+For 03 and 04, keep the [three local readings](row_04/confined_birth/single/README.md) and vary the aperture at fixed signed transfer. Enrol the controls before checking their frequency. A response tracking the local geometry at unchanged charge needs an independent rest reference. Check a zero transfer with a neighbouring write and a constant copy carrying the same stationary part.
+
 ## Which comparison could change several rows?
 
 1. **04 and 13.** [The three-reading test](row_04/confined_birth/README.md) detects the changing part of a single opening without needing to tune a loop or select a frequency. Look for the same comparison at a second location after release. Require an identity tag surviving the move and a released separated control capable of moving. The [six-seam counterexample](row_13/local_exit/README.md) identifies what conservation alone permits.
