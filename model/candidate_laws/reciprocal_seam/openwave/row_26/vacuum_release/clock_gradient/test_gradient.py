@@ -2,6 +2,7 @@
 
 from itertools import combinations
 import json
+import math
 from types import SimpleNamespace
 
 import networkx as nx
@@ -13,6 +14,18 @@ from model.candidate_laws.reciprocal_seam.openwave.row_26.vacuum_release.clock_g
     measure,
     reader,
 )
+
+
+def close(a, b, rel, absolute):
+    """Equal records; numbers agree to the tolerance, since BLAS builds differ in the last bits."""
+    if isinstance(a, dict):
+        return isinstance(b, dict) and a.keys() == b.keys() and all(close(a[k], b[k], rel, absolute) for k in a)
+    if isinstance(a, list):
+        return isinstance(b, list) and len(a) == len(b) and all(close(x, y, rel, absolute) for x, y in zip(a, b))
+    numbers = all(isinstance(x, (int, float)) and not isinstance(x, bool) for x in (a, b))
+    if numbers and (isinstance(a, float) or isinstance(b, float)):
+        return math.isclose(a, b, rel_tol=rel, abs_tol=absolute)
+    return a == b
 
 
 def test_material_moments():
@@ -85,7 +98,8 @@ def test_smooth_tensor():
 def test_stations():
     records = json.loads((reader.HERE / "stations.json").read_bytes())
     result = measure.run(records)
-    assert measure.matches(reader.HERE / "readings.json", result)
+    # Readings carry nine significant digits; exact zeros and cancelled differences move by about 1e-17.
+    assert close(json.loads((reader.HERE / "readings.json").read_bytes()), result, 1e-8, 1e-15)
     for row in result["stations"].values():
         assert row["tags"]["0"]["echo_gradient"] == 0
         for q in ("1", "-3"):

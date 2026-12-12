@@ -8,10 +8,12 @@ import unittest
 
 import networkx as nx
 import numpy as np
+import pytest
 
 from model.candidate_laws.reciprocal_seam.openwave.row_14.neutral_landmark import measure
 
 
+@pytest.mark.collider
 class TestComparison(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

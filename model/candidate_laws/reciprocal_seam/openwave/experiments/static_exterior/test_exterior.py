@@ -2,6 +2,7 @@
 
 import json
 from itertools import product
+import pytest
 
 from model.candidate_laws.reciprocal_seam.openwave.experiments.static_exterior import (
     ball,
@@ -11,6 +12,7 @@ from model.candidate_laws.reciprocal_seam.openwave.experiments.static_exterior i
 )
 
 
+@pytest.mark.collider
 def test_order():
     report = order.run()
     assert report == json.loads((order.HERE / "order.json").read_text())
@@ -42,6 +44,7 @@ def test_round_control():
     assert set(product((True, False), repeat=4)) - words == {(True,) * 4, (False,) * 4}
 
 
+@pytest.mark.collider
 def test_angular_and_symmetric():
     report = ports.experiment()
     assert report == json.loads((ports.HERE / "ports.json").read_text())

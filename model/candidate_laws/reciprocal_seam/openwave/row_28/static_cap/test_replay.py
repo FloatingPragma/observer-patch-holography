@@ -13,6 +13,7 @@ else:
     import replay
 
 import numpy as np
+import pytest
 
 
 def eliminate_speed(rows, key):
@@ -25,6 +26,7 @@ def eliminate_speed(rows, key):
 
 
 class Independent(unittest.TestCase):
+    @pytest.mark.collider
     @patch.dict(sys.modules)
     def test_rebuild_before_reference(self):
         # The light and vacuum instruments both expose a top-level chart.
@@ -96,6 +98,7 @@ class Independent(unittest.TestCase):
                 [len(val), min(val), max(val)], expected[k], atol=1e-6
             )
 
+    @pytest.mark.collider
     def test_pure_mode_exclusion(self):
         data = json.loads(replay.OUT.read_bytes())
         published = json.loads((replay.LDC / "results.json").read_bytes())
