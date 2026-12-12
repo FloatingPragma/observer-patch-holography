@@ -1,13 +1,15 @@
 """Focused regressions for the fixed witness and receipt evidence."""
 from copy import deepcopy
 import json
+import sys
 from pathlib import Path
 
 import numpy as np
 import pytest
 
-from study import diagnostics, fixtures
-from verify import check_replay_table, coefficients, control_draw, count_score, digest
+sys.path.insert(0, str(Path(__file__).resolve().parent))  # sibling modules are imported by bare name
+from study import diagnostics, fixtures  # noqa: E402
+from verify import check_replay_table, coefficients, control_draw, count_score, digest  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
 PROTOCOL = json.loads((HERE / "protocol.json").read_bytes())

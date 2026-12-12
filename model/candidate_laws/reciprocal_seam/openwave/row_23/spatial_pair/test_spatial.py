@@ -4,11 +4,14 @@ from contextlib import redirect_stdout
 from copy import deepcopy
 from io import StringIO
 import json
+import sys
 import unittest
+from pathlib import Path
 
-import calibrated
-import elastic
-import spatial
+sys.path.insert(0, str(Path(__file__).resolve().parent))  # sibling modules are imported by bare name
+import calibrated  # noqa: E402
+import elastic  # noqa: E402
+import spatial  # noqa: E402
 
 
 class Comparisons(unittest.TestCase):

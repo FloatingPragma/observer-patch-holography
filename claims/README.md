@@ -61,9 +61,6 @@ discharge its physical hypotheses. Retrospective conditional fits belong in
 the observation/postdiction ledgers and cannot become prospective prediction
 successes through a status or wording change.
 
-`claims/active_surface_inventory.json` is a generated reachability projection
-written by `tools/check_axiom_consistency.py --inventory`; it is not a ledger.
-
 The validator is:
 
 ```bash

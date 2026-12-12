@@ -4,6 +4,7 @@ import json
 import unittest
 
 import sympy as sp
+import pytest
 
 from model.candidate_laws.reciprocal_seam.openwave.row_23.colour_scattering import (
     measure as m,
@@ -75,6 +76,7 @@ class Scattering(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "copies disagree"):
             orders.permutations(incomplete)
 
+    @pytest.mark.collider
     def test_shared_control(self):
         shared.verify(m.HERE.parents[6] / "large-defect-collider")
 

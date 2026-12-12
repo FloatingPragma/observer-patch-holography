@@ -6,6 +6,7 @@ from pathlib import Path
 import unittest
 
 import numpy as np
+import pytest
 
 from model.candidate_laws.reciprocal_seam.openwave.row_28.quantum_words import (
     measure,
@@ -80,6 +81,7 @@ class Checks(unittest.TestCase):
         with self.assertRaises(AssertionError):
             measure.certify(Q(78) + Q(1, 100))
 
+    @pytest.mark.collider
     def test_different_passive_boundaries(self):
         cols, corners, _ = survey.restore()
         e = sorted(set.union(*map(set, cols)))

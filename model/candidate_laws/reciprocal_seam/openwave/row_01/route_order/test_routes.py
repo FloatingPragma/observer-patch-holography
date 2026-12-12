@@ -1,6 +1,7 @@
 """Compare path amplitudes, then check the two dark exits by finite differences."""
 from fractions import Fraction as F
 from functools import cache
+import pytest
 
 from .measure import EDGES, RULES, Rig, get_source, run, weight
 
@@ -35,6 +36,7 @@ def dress(bank, base, other):
             for (x,f,coin,flag),a in bank.items()}
 
 
+@pytest.mark.collider
 def test_tree_full_amplitude_record():
     base=Rig(native(),'registered')
     for name in RULES:
@@ -51,6 +53,7 @@ def test_tree_full_amplitude_record():
     assert base.circuit()['P_D']!=Rig(native(),'shifted').circuit()['P_D']
 
 
+@pytest.mark.collider
 def test_two_dark_exits_by_differences():
     for name,(u,l) in RULES.items():
         rig=Rig(native(),name)
@@ -64,6 +67,7 @@ def test_two_dark_exits_by_differences():
             assert (expected==0 and F(row['first_dark'])>0)==((u==0) != (l==0))
 
 
+@pytest.mark.collider
 def test_controls():
     r=run()
     assert r['controls']['two_term_halves']['P_D']=='3/4'

@@ -1,11 +1,14 @@
 """Instrument controls and exact finite bounds, runnable without the mounted release."""
 
 import json
+import sys
 from pathlib import Path
 import unittest
 import numpy as np
-from census import validate
-from repeats import allowed, LABELS
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))  # sibling modules are imported by bare name
+from census import validate  # noqa: E402
+from repeats import allowed, LABELS  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
 

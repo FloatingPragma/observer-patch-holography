@@ -3,11 +3,13 @@ from fractions import Fraction as F
 import json
 from random import Random
 import unittest
+import pytest
 
 from model.candidate_laws.reciprocal_seam.openwave.row_01.centered_work import no_label as m
 
 
 class WorkInference(unittest.TestCase):
+    @pytest.mark.collider
     def test_receipt(self):
         self.assertEqual(json.dumps(m.study(), indent=2, default=str)+'\n',
                          (m.HERE/'no_label.json').read_text())

@@ -83,16 +83,8 @@ MANDATORY_STEPS: list[tuple[str, list[str]]] = [
         ],
     ),
     (
-        "Regression-test the active-surface inventory guard",
+        "Regression-test the axiom-consistency guard",
         [sys.executable, "-m", "pytest", "-q", "tools/test_check_axiom_consistency.py"],
-    ),
-    (
-        "Validate the active-surface inventory without rewriting it",
-        [
-            sys.executable,
-            "tools/check_axiom_consistency.py",
-            "--check-inventory",
-        ],
     ),
     (
         "Validate reader-facing prose style across papers, essays and registers",
