@@ -1,0 +1,248 @@
+{
+  "meta": {
+    "release": "20261203-electric-seams-v1",
+    "manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+    "sphere_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+    "seed": 2026120113
+  },
+  "static": {
+    "cuts": [
+      {
+        "missing": "Y",
+        "edge": [
+          57,
+          59
+        ],
+        "resistance": "14360894679232359140/21168412271360647359",
+        "dual_return": "6807517592128288219/21168412271360647359",
+        "star_norm2": 6.1095640936,
+        "first_strict": "-24/7",
+        "B_vacant": "-24/7"
+      },
+      {
+        "missing": "B",
+        "edge": [
+          58,
+          59
+        ],
+        "resistance": "29069701719699660799/42336824542721294718",
+        "dual_return": "13267122823021633919/42336824542721294718",
+        "star_norm2": 6.1911082084,
+        "first_strict": "-27/7",
+        "B_vacant": "-24/7"
+      },
+      {
+        "missing": "C",
+        "edge": [
+          56,
+          59
+        ],
+        "resistance": "9530082786880027479/14112274847573764906",
+        "dual_return": "4582192060693737427/14112274847573764906",
+        "star_norm2": 6.0798086725,
+        "first_strict": "-27/7",
+        "B_vacant": "-24/7"
+      }
+    ],
+    "localized_control": [
+      {
+        "radius": 1,
+        "contacts": 6,
+        "positive": 3,
+        "negative": 3,
+        "net": 0,
+        "rms": 0.636275786
+      },
+      {
+        "radius": 2,
+        "contacts": 12,
+        "positive": 6,
+        "negative": 6,
+        "net": 0,
+        "rms": 0.3816088298
+      },
+      {
+        "radius": 3,
+        "contacts": 8,
+        "positive": 4,
+        "negative": 4,
+        "net": 0,
+        "rms": 0.1504969617
+      },
+      {
+        "radius": 4,
+        "contacts": 13,
+        "positive": 6,
+        "negative": 7,
+        "net": 0,
+        "rms": 0.1216366453
+      },
+      {
+        "radius": 5,
+        "contacts": 9,
+        "positive": 6,
+        "negative": 3,
+        "net": 0,
+        "rms": 0.0737686598
+      },
+      {
+        "radius": 6,
+        "contacts": 13,
+        "positive": 6,
+        "negative": 7,
+        "net": 0,
+        "rms": 0.0617180673
+      },
+      {
+        "radius": 7,
+        "contacts": 10,
+        "positive": 7,
+        "negative": 2,
+        "net": 0,
+        "rms": 0.0553908431
+      },
+      {
+        "radius": 8,
+        "contacts": 10,
+        "positive": 6,
+        "negative": 4,
+        "net": 0,
+        "rms": 0.0513664287
+      },
+      {
+        "radius": 9,
+        "contacts": 8,
+        "positive": 3,
+        "negative": 4,
+        "net": 0,
+        "rms": 0.0490432758
+      },
+      {
+        "radius": 10,
+        "contacts": 2,
+        "positive": 0,
+        "negative": 0,
+        "net": 0,
+        "rms": 0.0
+      }
+    ]
+  },
+  "waves": {
+    "launch_faces": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      14,
+      15,
+      16,
+      17,
+      23
+    ],
+    "taps": 81,
+    "participant_min_horizon": 11,
+    "ticks": 10,
+    "arrival_shift": {
+      "-1": 2,
+      "0": 1180
+    },
+    "examples": [
+      {
+        "launch": 3,
+        "receiver": [
+          73,
+          75
+        ],
+        "arrival": [
+          3,
+          4,
+          4
+        ],
+        "amplitude": [
+          "-1/2916",
+          "2213/10464795",
+          "-6161/355803030"
+        ]
+      },
+      {
+        "launch": 5,
+        "receiver": [
+          73,
+          75
+        ],
+        "arrival": [
+          3,
+          4,
+          4
+        ],
+        "amplitude": [
+          "-1/2916",
+          "30323/104647950",
+          "54238/889507575"
+        ]
+      }
+    ],
+    "initially_clear": 1182,
+    "distinguished": 1182,
+    "positive_at_10": 583,
+    "negative_at_10": 599,
+    "selected": {
+      "launch": 17,
+      "receiver": [
+        37,
+        39
+      ],
+      "peak_tick": 10,
+      "first": 3,
+      "first_difference": "1/486",
+      "readings": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0022627295,
+          0.0104048208,
+          0.0229111206,
+          0.0277722078,
+          0.0084948863,
+          -0.0379569749,
+          -0.0865689052,
+          -0.0928623776
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0002051163,
+          0.0012165734,
+          0.0036245874,
+          0.0066649965,
+          0.0070473398,
+          0.0003620209,
+          -0.0139753676,
+          -0.0277960197
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0002051163,
+          0.0008694811,
+          0.0016192864,
+          0.0011244265,
+          -0.0017963401,
+          -0.0059832248,
+          -0.0069610843,
+          0.0004116418
+        ]
+      ]
+    }
+  }
+}

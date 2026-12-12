@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "release": "20261203-electric-seams-v1",
+    "manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+    "sphere_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+    "seed": 2026120113
+  },
+  "finite": {
+    "full": 28.779598343966,
+    "cuts": [
+      {
+        "edge": [
+          57,
+          59
+        ],
+        "single": 27.63047814518,
+        "minimum": -0.005732787425,
+        "maximum": -3.8157e-08
+      },
+      {
+        "edge": [
+          58,
+          59
+        ],
+        "single": 27.622012936461,
+        "minimum": -0.008108126478,
+        "maximum": -1.213316e-06
+      },
+      {
+        "edge": [
+          56,
+          59
+        ],
+        "single": 27.630736984472,
+        "minimum": -0.005254698672,
+        "maximum": -3.9933e-08
+      }
+    ],
+    "receivers": 81,
+    "negative_pairs": 243,
+    "more_negative_under_Y_cut": 40,
+    "more_negative_under_C_cut": 41,
+    "examples": [
+      {
+        "endpoint": [
+          72,
+          75
+        ],
+        "hops": 3,
+        "interaction": [
+          -0.005732787425,
+          -0.001869508504,
+          -0.001063593968
+        ],
+        "Y_minus_C": -0.004669193457
+      },
+      {
+        "endpoint": [
+          60,
+          63
+        ],
+        "hops": 4,
+        "interaction": [
+          -0.000293367275,
+          -0.008108126478,
+          -0.005209572844
+        ],
+        "Y_minus_C": 0.004916205569
+      }
+    ]
+  },
+  "regular": {
+    "prediction": 0.03512062008,
+    "pairs": [
+      {
+        "radius": 2,
+        "energy": -0.00323018958119964,
+        "magnitude_times_R5": 0.1033660666,
+        "gain_toward_source": 0.00301468674437029,
+        "gain_over_R5_drop": 0.1111004935
+      },
+      {
+        "radius": 4,
+        "energy": -4.2563155765e-05,
+        "magnitude_times_R5": 0.0435846715,
+        "gain_toward_source": 2.967217015572e-05,
+        "gain_over_R5_drop": 0.0451932149
+      },
+      {
+        "radius": 8,
+        "energy": -1.13328116813e-06,
+        "magnitude_times_R5": 0.0371353573,
+        "gain_toward_source": 5.1127014039e-07,
+        "gain_over_R5_drop": 0.0376418557
+      },
+      {
+        "radius": 16,
+        "energy": -3.401607611e-08,
+        "magnitude_times_R5": 0.035668441,
+        "gain_toward_source": 8.93592579e-09,
+        "gain_over_R5_drop": 0.0358328498
+      },
+      {
+        "radius": 32,
+        "energy": -1.0512085e-09,
+        "magnitude_times_R5": 0.035272704,
+        "gain_toward_source": 1.50124e-10,
+        "gain_over_R5_drop": 0.0353232557
+      },
+      {
+        "radius": 64,
+        "energy": -3.274786e-11,
+        "magnitude_times_R5": 0.0351627502,
+        "gain_toward_source": 2.44377e-12,
+        "gain_over_R5_drop": 0.0351775832
+      },
+      {
+        "radius": 128,
+        "energy": -1.02248e-12,
+        "magnitude_times_R5": 0.0351322071,
+        "gain_toward_source": 3.903e-14,
+        "gain_over_R5_drop": 0.0351364217
+      }
+    ]
+  }
+}

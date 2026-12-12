@@ -2,6 +2,8 @@
 
 The [neutral electric dipole test](dipole/README.md) measures inward motion itself. Its selected lower line moves inward for either source polarity on 57 of 80 enrolled Level 4 trees. The upper and unresolved controls distinguish the electric response from a universal mass coupling.
 
+Changing [which of two enrolled connections is kept](cuts/README.md) can advance a remote optical mark by one record. Two disjoint missing seams have a measured [negative joint energy contribution](cuts/VACUUM.md). Two extended end faces instead give an [inverse-square energy increment](cuts/CHANNEL.md) in a specified one-dimensional limit. Their free motion and gravitational identification remain open.
+
 Two observers can lose interference contrast together even when the work one can do on the other is zero. On the regular continuation of a measured Reciprocal Seam patch, the difference of two such joint readings falls as **one over distance squared**. Its coefficient follows from the measured local response and the specified vacuum. The same calculation also predicts the mutual electric work. The work depends on orientation and sums to zero on the three axes at nonzero separation. A neutral single and a mobile bound pair both miss a pull on the tested closed guide, despite an electric signal on every contact.
 
 **OW-26 stays open.** The inverse-square quantity here measures shared visibility. A Newton result would predict inward accelerations for independently weighed probes and a source under a common calibration of proper range and clock, with the strength determined before measuring the pull. The tests below separate these two comparisons.
