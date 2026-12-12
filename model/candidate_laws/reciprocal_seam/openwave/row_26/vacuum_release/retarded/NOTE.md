@@ -2,6 +2,8 @@
 
 **OW-26 · Local Partial · Expected 🚧 · Research only.** In the regular Reciprocal Seam chart, doubling the distance from a neutral source leaves about a quarter of the inward change in a probe's initial acceleration. Both preparations have positive measured tag recoil after averaging. The signal depends on which exchange the source owners operate. Their total opening work and tag recoil alone cannot predict it.
 
+**Two markers with no phase correction.** A local [path identity](clock_pair/shield/PROOF.md) cancels the isolated price difference. The [paired test](clock_pair/shield/NOTE.md) gives opposite signs at identical work, recoil and source response. An [independent colour meter](clock_pair/NOTE.md) reads a phase that accumulates with renewal.
+
 **Release every member.** The [four-ring calibration](groups/SCANS.md) weighs all four mobile stocks. The [28 releases](groups/NOTE.md) show an inward change and its reversal at equal inertia. Holding the receiver fixed, [two centred sources](groups/MATCHED.md) agree on inertia and work yet differ in their distant response. The [single opening](groups/impulse/NOTE.md) removes the repeated source correction and tests the sum over arrival times. On the earlier tag, [directional recoil](optical_recoil/NOTE.md) predicts the acceleration but differs from the direction dependence of light.
 
 ## What the observers compare
