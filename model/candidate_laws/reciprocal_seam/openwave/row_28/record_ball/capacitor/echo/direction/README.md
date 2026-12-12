@@ -1,5 +1,7 @@
 # How many directions can the two electrodes distinguish?
 
+With silent preparation and [all charges restored](pilot/README.md) the two components reduce to one for these inside launches. [Two other rims](../../beam/README.md) give two independent signals while restoring all charges.
+
 The [one-clock flight test](../../local/FLIGHT.md) needs calibrated launch angles. For the two equal-clock controls a tagged reply at 30° would distinguish the alternatives.
 
 **Two independent electric responses reach the outside in one comparison.** The original relay sees only one linear combination. Adding a reading at a second outer contact separates the two contributions. Even this pair cannot determine the [physical launch and arrival angles](../../local/README.md).

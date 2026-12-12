@@ -1,5 +1,7 @@
 # Curvature from two local clocks and a capacitor
 
+The [two-loop experiment](../beam/README.md) tests the angle assignment under the spherical law for the squared sines. Five settings rule out the six detector pairs tested.
+
 [Nine oblique flights](FLIGHT.md) with the radial one can replace the outer clock, the work calibration and the arrival bearing. [One measured bearing](OBLIQUE.md) reduces that sufficient number to five. The [two electric responses](../echo/direction/README.md) can be distinguished on the same preparation. A physical launch angle remains open.
 
 **A receiver at the centre is unnecessary.** On a static spherical

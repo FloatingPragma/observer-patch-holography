@@ -1,5 +1,7 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+**[28 · Can a charge return home and leave a signal?](openwave/row_28/record_ball/capacitor/beam/README.md)** Two closed routes near 38077 keep the source labels intact and send two independent signals to 1360103510. On the paired rims at 77348–77458 the same [quiet preparation condition](openwave/row_28/record_ball/capacitor/echo/direction/pilot/README.md) leaves only one. A [second tagged reply](openwave/row_28/record_ball/capacitor/echo/spectrum/README.md) reaches 1360241572 after four free comparisons.
+
 ## How can a replacement escape the first comparison?
 
 [Four tests on fresh preparations](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
@@ -283,6 +285,8 @@ The [two clock readings](openwave/experiments/two_line_delay/README.md) distingu
 At footprint 79044661257994 the original partner selects a lower input and observer 1553752664 reads a lower return. On a sharp replica, a vacant neighbour at 1553752670 lets receiver 1553752665 distinguish a negative single from the equally charged double. These readings leave the electron, muon and tau tied. [One charge on two links and two charges on one link each](openwave/row_02/catalogue_balance/README.md)
 
 [Four disjoint pairs](openwave/row_02/catalogue_balance/LISTENERS.md) reconstruct three charge transfers and check one further reading on the Level 202 charged lead. The same field changes accompany different numbers of negative singles. On [eleven other preparations](openwave/row_02/catalogue_balance/CROSSCHECK.md) the inferred source predicts the later booked receiver’s sign in all eleven cases.
+
+[Four ordinary openings](openwave/row_02/ring_reference/walls/README.md) produce local charges of both signs where neighbouring outcomes differ. Moving a negative boundary through three positions costs the same 27/704 above the uniform pattern. Four boundaries can cost the same as two. The price follows the response between openings.
 
 [Two independent moves](openwave/row_02/ring_reference/copies/README.md) release exactly twice the mean field energy of one, 1/12 against 1/24. When two more paths connect the rings, observer 1553752996 sees a response to the first move that predicts the new joint reading of 7/52. This prices relocation. One negative single is present per ring in all four outcomes. [Charging the rings](openwave/row_02/ring_reference/README.md) gives opposite signs with equal local costs only while the entrances stay neutral.
 
