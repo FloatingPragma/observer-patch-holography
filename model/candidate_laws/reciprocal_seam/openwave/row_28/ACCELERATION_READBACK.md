@@ -1,5 +1,9 @@
 # What would establish acceleration on Reciprocal Seam?
 
+**The shortest proof is static.** The [maintainer’s ruling](https://github.com/openwave-labs/openwave/issues/783#issuecomment-7554634690) accepts a checked implication from observer records. The [Λ-only reduction](static_cap/README.md) drops the expansion clock and any need to recover all public information. On the specified vacuum branch the missing physical comparison is whether the area calibrated at Level 202 is the horizon area of the same observers. A calibrated shell area and its independent stationary lapse would suffice.
+
+**Why more records are relevant.** For [fresh production in the same comoving region](late_query/WINDOWS.md), four equal proper-time windows determine the vacuum rate in a flat expanding dust plus constant vacuum history. A fifth checks it. An expanding dust control has increasing counts and zero vacuum term. A [separate two-line forecast](late_query/DRIFTS.md) eliminates the matter fraction without using the acoustic ruler. These are alternative tests. Neither is a prerequisite for the static proof.
+
 OpenWave asks for a cosmological constant produced by the model's mechanism, with the gaps and a falsification test identified. The completed Level 13 sphere and the certified Level 202 slices give a history of what each observer learns and separately booked clock and echo readings. The finite comparison of those records can reject specified geometric interpretations. Establishing a physical vacuum term requires a measurement that closes the area, horizon and clock premises on this law. [Official static criterion](https://github.com/openwave-labs/openwave/blob/3b8e70c20af310738568c9a94ff2d75aff651dab/MODELS.md#L132) · [Pinned electric release](../../RUNS.md)
 
 | Claim | Observable that establishes it | What the electric release establishes |

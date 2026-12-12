@@ -4487,7 +4487,10 @@
                 "model/candidate_laws/reciprocal_seam/openwave/row_28/lapse_line/README.md",
                 "model/candidate_laws/reciprocal_seam/openwave/row_28/charge_routes/LIFETIME.md",
                 "model/candidate_laws/reciprocal_seam/openwave/row_28/sealed_loads/README.md",
-                "model/candidate_laws/reciprocal_seam/openwave/row_28/late_query/README.md"
+                "model/candidate_laws/reciprocal_seam/openwave/row_28/late_query/README.md",
+                "model/candidate_laws/reciprocal_seam/openwave/row_28/static_cap/README.md",
+                "model/candidate_laws/reciprocal_seam/openwave/row_28/late_query/WINDOWS.md",
+                "model/candidate_laws/reciprocal_seam/openwave/row_28/late_query/DRIFTS.md"
               ],
               "demonstrated_measurement": {
                 "label": "Level 10 clock calibration predicts 32 Level 202 detector counts",
@@ -4541,6 +4544,21 @@
                   "law": "Reciprocal Seam",
                   "finding": "23,696 time and inlet classes contain different loads. Under the independent full-sphere preparation a quarter-area limit on all retained information beyond the stated public counts would force over 8.76% random query error.",
                   "source": "model/candidate_laws/reciprocal_seam/openwave/row_28/late_query/README.md"
+                },
+                {
+                  "law": "Reciprocal Seam",
+                  "finding": "On the static branch the area identity suffices. A cap response follows the area profile better than unity but a two-dimensional conformal control does too. Its correspondence with a physical shell remains open.",
+                  "source": "model/candidate_laws/reciprocal_seam/openwave/row_28/static_cap/README.md"
+                },
+                {
+                  "law": "Reciprocal Seam",
+                  "finding": "Four matched proper windows of fresh production fix the vacuum rate on the stated dust model. Synthetic increasing dust counts give zero.",
+                  "source": "model/candidate_laws/reciprocal_seam/openwave/row_28/late_query/WINDOWS.md"
+                },
+                {
+                  "law": "Reciprocal Seam",
+                  "finding": "Opposite signed drifts determine the rate without a matter prior on the flat dust and vacuum branch. A separate third line rejects the altered synthetic history.",
+                  "source": "model/candidate_laws/reciprocal_seam/openwave/row_28/late_query/DRIFTS.md"
                 }
               ]
             },

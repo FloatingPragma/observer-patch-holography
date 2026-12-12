@@ -6,6 +6,8 @@ There is a conditional, quantitative test of one horizon interpretation. **Even 
 
 [Design](DESIGN.md) · [Two reports](addresses.json) · [Counts by time, inlet and load](arrival.npz) · [Results](recall.json) · [Reader](read.py) · [Level 202 catalogue](https://ldc.floatingpragma.ai/catalogue.html?board=l202#arrival)
 
+[From memory limits to two spectral drifts](DRIFTS.md) · [Production in four clock windows](WINDOWS.md) · [Static proof without a drift measurement](../static_cap/README.md)
+
 ## What was measured
 
 Use release 20261203-electric-seams-v1, radius 7,904, manifest SHA-256 `c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac`. The [collector](collect.py) authenticates the journal, checks the ranges and sums the readings back to the [independent inlet census](../../../particles/observer_census/information/README.md). Observer 0 is at offset 1597151118. Its own initial double at version zero is excluded. A query asks for a named origin's original home load in this receiver's record. It asks nothing about settlement or the origin's present position. No answer is invented for an absent origin. Through version 7,904 the receiver has 91,149,109 remote reports.

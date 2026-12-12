@@ -1,0 +1,1164 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run_manifest_sha256": "3d219cfc680b34b9ac5a66d3b6e870b5d0a23f1e7370322791dee0dac3801135",
+  "archive_sha256": "61bfc1810eefd91ab2fdd49aaba7e90a5ba15c5ad3598ba4e42c86052848d130",
+  "instruments": {
+    "caps": "f5abb540069737d40415e8823994f2ebb75bc84c4ae095d5dc5c846fd4f4612a",
+    "chart": "dc4e0d710b08921c01778816c66ef4dfeddbac0fc7e70bcdd9cbbb7e3067f766",
+    "control": "36cb8d13f55b850403bd2009aa73ba93ca06ad6e861dd5190086d978482f853c",
+    "screen": "adf3294393c3b9239faac7ccf95af02c86f6f6f423ed9085ab0ac7c1cfec463c",
+    "vacuum": "0d299c60734863fafb998c94d4ac4011ebfb38befb2102b2d9221bcd400d4bac"
+  },
+  "charts": {
+    "L3_registered": {
+      "speed": 1.682651946,
+      "regular_speed": 1.316074013,
+      "area": 640.0,
+      "rows": [
+        {
+          "centre": "pentagon",
+          "nominal": 0.2,
+          "faces": 73,
+          "share": 0.1791666667,
+          "area": 114.6666667,
+          "rim": 0.9256437548,
+          "energy": 0.1908208638,
+          "modular": 2.05172822,
+          "unresolved": 0.0,
+          "accepted": true,
+          "flat_energy": 0.2764033938,
+          "angle_energy": 0.3058063589,
+          "counted": 0.8464540896,
+          "angular": 0.9364973403,
+          "alternate": 1.082224561,
+          "temperature": [
+            0.8694285708,
+            0.8694285708
+          ]
+        },
+        {
+          "centre": "pentagon",
+          "nominal": 0.3,
+          "faces": 121,
+          "share": 0.3299479167,
+          "area": 211.1666667,
+          "rim": 1.173495004,
+          "energy": 0.4482311101,
+          "modular": 7.139413252,
+          "unresolved": 0.0008571311904,
+          "accepted": true,
+          "flat_energy": 0.9215992904,
+          "angle_energy": 0.8740612193,
+          "counted": 0.811072131,
+          "angular": 0.7692352882,
+          "alternate": 1.036987347,
+          "temperature": [
+            0.822086983,
+            0.8224157815
+          ]
+        },
+        {
+          "centre": "pentagon",
+          "nominal": 0.4,
+          "faces": 161,
+          "share": 0.4203125,
+          "area": 269.0,
+          "rim": 1.369147912,
+          "energy": 0.7981798221,
+          "modular": 15.53257063,
+          "unresolved": 0.003253067347,
+          "accepted": false,
+          "flat_energy": 1.835699909,
+          "angle_energy": 1.75188225,
+          "counted": 0.7425713987,
+          "angular": 0.70866575,
+          "alternate": 0.9494064898,
+          "temperature": [
+            0.7503216414,
+            0.7514614424
+          ]
+        },
+        {
+          "centre": "pentagon",
+          "nominal": 0.5,
+          "faces": 198,
+          "share": 0.5140625,
+          "area": 329.0,
+          "rim": 1.566472207,
+          "energy": 1.342509981,
+          "modular": 31.7053156,
+          "unresolved": 0.0088172416,
+          "accepted": false,
+          "flat_energy": 3.355699444,
+          "angle_energy": 3.228634545,
+          "counted": 0.6650140849,
+          "angular": 0.6398330611,
+          "alternate": 0.8502464398,
+          "temperature": [
+            0.6711403297,
+            0.6740498371
+          ]
+        },
+        {
+          "centre": "pentagon",
+          "nominal": 0.6,
+          "faces": 238,
+          "share": 0.6203125,
+          "area": 397.0,
+          "rim": 1.781133333,
+          "energy": 2.241241615,
+          "modular": 61.03886401,
+          "unresolved": 0.01234047356,
+          "accepted": false,
+          "flat_energy": 6.042828922,
+          "angle_energy": 5.840377475,
+          "counted": 0.6220334292,
+          "angular": 0.6011935925,
+          "alternate": 0.7952939954,
+          "temperature": [
+            0.6229752377,
+            0.6265658708
+          ]
+        },
+        {
+          "centre": "pentagon",
+          "nominal": 0.7,
+          "faces": 275,
+          "share": 0.7153645833,
+          "area": 457.8333333,
+          "rim": 1.9907682,
+          "energy": 3.482193411,
+          "modular": 118.7837057,
+          "unresolved": 0.0293425482,
+          "accepted": false,
+          "flat_energy": 9.93586347,
+          "angle_energy": 9.698780868,
+          "counted": 0.5255676359,
+          "angular": 0.5130269098,
+          "alternate": 0.671958717,
+          "temperature": [
+            0.5228596623,
+            0.5303220177
+          ]
+        },
+        {
+          "centre": "generic_1",
+          "nominal": 0.2,
+          "faces": 78,
+          "share": 0.20234375,
+          "area": 129.5,
+          "rim": 0.9206893907,
+          "energy": 0.266977181,
+          "modular": 3.112075825,
+          "unresolved": 0.0,
+          "accepted": true,
+          "flat_energy": 0.4210506421,
+          "angle_energy": 0.4252007108,
+          "counted": 0.8500882873,
+          "angular": 0.8584671484,
+          "alternate": 1.086871024,
+          "temperature": [
+            0.883386923,
+            0.883386923
+          ]
+        },
+        {
+          "centre": "generic_1",
+          "nominal": 0.3,
+          "faces": 116,
+          "share": 0.2927083333,
+          "area": 187.3333333,
+          "rim": 1.156650022,
+          "energy": 0.6132612028,
+          "modular": 8.730066751,
+          "unresolved": 0.0008671733919,
+          "accepted": true,
+          "flat_energy": 1.149409971,
+          "angle_energy": 1.18562888,
+          "counted": 0.8272509303,
+          "angular": 0.8533183277,
+          "alternate": 1.057672573,
+          "temperature": [
+            0.8468754604,
+            0.8471955702
+          ]
+        },
+        {
+          "centre": "generic_1",
+          "nominal": 0.4,
+          "faces": 155,
+          "share": 0.3786458333,
+          "area": 242.3333333,
+          "rim": 1.353201242,
+          "energy": 1.088360294,
+          "modular": 18.88367976,
+          "unresolved": 0.003310557129,
+          "accepted": false,
+          "flat_energy": 2.310161933,
+          "angle_energy": 2.396357772,
+          "counted": 0.7686624481,
+          "angular": 0.7973424741,
+          "alternate": 0.9827649138,
+          "temperature": [
+            0.7833341205,
+            0.784564441
+          ]
+        },
+        {
+          "centre": "generic_1",
+          "nominal": 0.5,
+          "faces": 196,
+          "share": 0.5046875,
+          "area": 323.0,
+          "rim": 1.56114827,
+          "energy": 1.795997121,
+          "modular": 38.75475566,
+          "unresolved": 0.004488285845,
+          "accepted": false,
+          "flat_energy": 4.450293149,
+          "angle_energy": 4.428372221,
+          "counted": 0.7215118778,
+          "angular": 0.7179579074,
+          "alternate": 0.9224810711,
+          "temperature": [
+            0.7345459019,
+            0.7363953016
+          ]
+        },
+        {
+          "centre": "generic_1",
+          "nominal": 0.6,
+          "faces": 240,
+          "share": 0.6385416667,
+          "area": 408.6666667,
+          "rim": 1.784772583,
+          "energy": 2.807772491,
+          "modular": 80.07350748,
+          "unresolved": 0.00630479876,
+          "accepted": false,
+          "flat_energy": 7.861286588,
+          "angle_energy": 7.624347349,
+          "counted": 0.6168572096,
+          "angular": 0.5982651285,
+          "alternate": 0.7886759968,
+          "temperature": [
+            0.6259481571,
+            0.628202091
+          ]
+        },
+        {
+          "centre": "generic_1",
+          "nominal": 0.7,
+          "faces": 276,
+          "share": 0.7260416667,
+          "area": 464.6666667,
+          "rim": 1.997638791,
+          "energy": 4.037636558,
+          "modular": 138.5588545,
+          "unresolved": 0.0145333388,
+          "accepted": false,
+          "flat_energy": 11.92549871,
+          "angle_energy": 11.75612202,
+          "counted": 0.5407818835,
+          "angular": 0.5331012112,
+          "alternate": 0.6914107258,
+          "temperature": [
+            0.5448049815,
+            0.5485790242
+          ]
+        },
+        {
+          "centre": "generic_2",
+          "nominal": 0.2,
+          "faces": 83,
+          "share": 0.21328125,
+          "area": 136.5,
+          "rim": 0.9306533796,
+          "energy": 0.2267265878,
+          "modular": 2.567376695,
+          "unresolved": 0.0,
+          "accepted": true,
+          "flat_energy": 0.3609655489,
+          "angle_energy": 0.3457629312,
+          "counted": 0.8833972194,
+          "angular": 0.8461915907,
+          "alternate": 1.129457793,
+          "temperature": [
+            0.9001021843,
+            0.9001021843
+          ]
+        },
+        {
+          "centre": "generic_2",
+          "nominal": 0.3,
+          "faces": 117,
+          "share": 0.28515625,
+          "area": 182.5,
+          "rim": 1.154833468,
+          "energy": 0.5977393664,
+          "modular": 8.133922535,
+          "unresolved": 0.001291680018,
+          "accepted": false,
+          "flat_energy": 1.046664248,
+          "angle_energy": 1.102498099,
+          "counted": 0.8085134073,
+          "angular": 0.8516432053,
+          "alternate": 1.033715919,
+          "temperature": [
+            0.810677446,
+            0.8111138951
+          ]
+        },
+        {
+          "centre": "generic_2",
+          "nominal": 0.4,
+          "faces": 153,
+          "share": 0.3677083333,
+          "area": 235.3333333,
+          "rim": 1.361748365,
+          "energy": 1.189343493,
+          "modular": 19.52065193,
+          "unresolved": 0.008279820033,
+          "accepted": false,
+          "flat_energy": 2.358493081,
+          "angle_energy": 2.560729307,
+          "counted": 0.7591369967,
+          "angular": 0.8242315277,
+          "alternate": 0.9705862527,
+          "temperature": [
+            0.7635893024,
+            0.7659901681
+          ]
+        },
+        {
+          "centre": "generic_2",
+          "nominal": 0.5,
+          "faces": 191,
+          "share": 0.4734375,
+          "area": 303.0,
+          "rim": 1.559769857,
+          "energy": 1.974919159,
+          "modular": 40.74781264,
+          "unresolved": 0.007744739506,
+          "accepted": false,
+          "flat_energy": 4.543894481,
+          "angle_energy": 4.81079502,
+          "counted": 0.7006543221,
+          "angular": 0.7418095507,
+          "alternate": 0.8958138728,
+          "temperature": [
+            0.7150185286,
+            0.7175968496
+          ]
+        },
+        {
+          "centre": "generic_2",
+          "nominal": 0.6,
+          "faces": 238,
+          "share": 0.6119791667,
+          "area": 391.6666667,
+          "rim": 1.760894884,
+          "energy": 2.973471967,
+          "modular": 79.11897505,
+          "unresolved": 0.01019311357,
+          "accepted": false,
+          "flat_energy": 8.003832913,
+          "angle_energy": 8.006211365,
+          "counted": 0.6356195253,
+          "angular": 0.6358084086,
+          "alternate": 0.812664349,
+          "temperature": [
+            0.6456381058,
+            0.6493745048
+          ]
+        },
+        {
+          "centre": "generic_2",
+          "nominal": 0.7,
+          "faces": 279,
+          "share": 0.73359375,
+          "area": 469.5,
+          "rim": 1.985497404,
+          "energy": 4.314496609,
+          "modular": 152.5339102,
+          "unresolved": 0.01474572826,
+          "accepted": false,
+          "flat_energy": 12.83321536,
+          "angle_energy": 12.64747422,
+          "counted": 0.5286265206,
+          "angular": 0.5209754612,
+          "alternate": 0.6758696204,
+          "temperature": [
+            0.5381786286,
+            0.5421799204
+          ]
+        }
+      ],
+      "summary": {
+        "reached": 18,
+        "resolved": 5,
+        "counted": {
+          "q": [
+            0.811072131,
+            0.8833972194
+          ],
+          "coefficient": [
+            1.029670226,
+            1.582411949
+          ],
+          "rms_to_unit": 0.1582289844,
+          "rms_to_share": 0.03363061007
+        },
+        "angular": {
+          "q": [
+            0.7692352882,
+            0.9364973403
+          ],
+          "coefficient": [
+            0.6863594318,
+            1.33138657
+          ],
+          "rms_to_unit": 0.1565177484,
+          "rms_to_share": 0.03571820204
+        },
+        "alternate": {
+          "q": [
+            1.036987347,
+            1.129457793
+          ],
+          "coefficient": [
+            -1.292541684,
+            -0.2283474284
+          ],
+          "rms_to_unit": 0.08457063673,
+          "rms_to_share": 0.2107357553
+        }
+      }
+    },
+    "L3_full": {
+      "speed": 1.311898366,
+      "regular_speed": 1.316074013,
+      "area": 640.0,
+      "rows": [
+        {
+          "centre": "pentagon",
+          "nominal": 0.2,
+          "faces": 126,
+          "share": 0.1966145833,
+          "area": 125.8333333,
+          "rim": 0.9348765583,
+          "energy": 0.2378242298,
+          "modular": 3.336243805,
+          "unresolved": 5.073854661e-20,
+          "accepted": true,
+          "flat_energy": 0.4652805382,
+          "angle_energy": 0.4865720376,
+          "counted": 0.8762680465,
+          "angular": 0.9163665656,
+          "alternate": 0.8734878181,
+          "temperature": [
+            0.8842223496,
+            0.8842223496
+          ]
+        },
+        {
+          "centre": "pentagon",
+          "nominal": 0.3,
+          "faces": 191,
+          "share": 0.296875,
+          "area": 190.0,
+          "rim": 1.147468753,
+          "energy": 0.5008412412,
+          "modular": 8.940556286,
+          "unresolved": 1.317469707e-05,
+          "accepted": true,
+          "flat_energy": 1.220801467,
+          "angle_energy": 1.226808174,
+          "counted": 0.8579468208,
+          "angular": 0.862168175,
+          "alternate": 0.8552247221,
+          "temperature": [
+            0.8644227823,
+            0.8644325969
+          ]
+        },
+        {
+          "centre": "pentagon",
+          "nominal": 0.4,
+          "faces": 261,
+          "share": 0.40625,
+          "area": 260.0,
+          "rim": 1.367059761,
+          "energy": 0.9476878521,
+          "modular": 21.62750981,
+          "unresolved": 2.243428393e-05,
+          "accepted": true,
+          "flat_energy": 2.705546743,
+          "angle_energy": 2.679082742,
+          "counted": 0.7860105806,
+          "angular": 0.7783223067,
+          "alternate": 0.7835167216,
+          "temperature": [
+            0.7909410449,
+            0.7909607041
+          ]
+        },
+        {
+          "centre": "pentagon",
+          "nominal": 0.5,
+          "faces": 326,
+          "share": 0.5078125,
+          "area": 325.0,
+          "rim": 1.586185781,
+          "energy": 1.629494444,
+          "modular": 45.32471274,
+          "unresolved": 0.0003889831742,
+          "accepted": true,
+          "flat_energy": 5.150939768,
+          "angle_energy": 5.147774489,
+          "counted": 0.7140543671,
+          "angular": 0.713615577,
+          "alternate": 0.7117888112,
+          "temperature": [
+            0.7173849193,
+            0.7174380354
+          ]
+        },
+        {
+          "centre": "pentagon",
+          "nominal": 0.6,
+          "faces": 381,
+          "share": 0.59375,
+          "area": 380.0,
+          "rim": 1.774532892,
+          "energy": 2.446118198,
+          "modular": 81.96674006,
+          "unresolved": 0.002261711386,
+          "accepted": false,
+          "flat_energy": 8.278617663,
+          "angle_energy": 8.339288946,
+          "counted": 0.6345999466,
+          "angular": 0.6392507222,
+          "alternate": 0.6325864842,
+          "temperature": [
+            0.6347688756,
+            0.635156799
+          ]
+        },
+        {
+          "centre": "pentagon",
+          "nominal": 0.7,
+          "faces": 451,
+          "share": 0.703125,
+          "area": 450.0,
+          "rim": 1.9941239,
+          "energy": 3.700310171,
+          "modular": 156.5466485,
+          "unresolved": 0.01605690763,
+          "accepted": false,
+          "flat_energy": 13.53725679,
+          "angle_energy": 13.54083275,
+          "counted": 0.5433338483,
+          "angular": 0.5434773739,
+          "alternate": 0.5416099554,
+          "temperature": [
+            0.5424841586,
+            0.5457435927
+          ]
+        },
+        {
+          "centre": "generic_1",
+          "nominal": 0.2,
+          "faces": 130,
+          "share": 0.20234375,
+          "area": 129.5,
+          "rim": 0.9295312526,
+          "energy": 0.2402205791,
+          "modular": 3.434385719,
+          "unresolved": 1.283157212e-05,
+          "accepted": true,
+          "flat_energy": 0.4854176501,
+          "angle_energy": 0.4815499626,
+          "counted": 0.8880682882,
+          "angular": 0.8809923804,
+          "alternate": 0.88525062,
+          "temperature": [
+            0.8836116768,
+            0.8836146122
+          ]
+        },
+        {
+          "centre": "generic_1",
+          "nominal": 0.3,
+          "faces": 192,
+          "share": 0.29921875,
+          "area": 191.5,
+          "rim": 1.159426528,
+          "energy": 0.5651017696,
+          "modular": 10.3933657,
+          "unresolved": 4.649281166e-05,
+          "accepted": true,
+          "flat_energy": 1.382128421,
+          "angle_energy": 1.383423485,
+          "counted": 0.8355492567,
+          "angular": 0.8363321726,
+          "alternate": 0.8328982211,
+          "temperature": [
+            0.8362576231,
+            0.8362727455
+          ]
+        },
+        {
+          "centre": "generic_1",
+          "nominal": 0.4,
+          "faces": 258,
+          "share": 0.4018229167,
+          "area": 257.1666667,
+          "rim": 1.375408424,
+          "energy": 1.070529148,
+          "modular": 24.32491585,
+          "unresolved": 0.000301211966,
+          "accepted": true,
+          "flat_energy": 3.02785237,
+          "angle_energy": 3.033529528,
+          "counted": 0.7821016788,
+          "angular": 0.7835681025,
+          "alternate": 0.779620222,
+          "temperature": [
+            0.7853848154,
+            0.7854897676
+          ]
+        },
+        {
+          "centre": "generic_1",
+          "nominal": 0.5,
+          "faces": 321,
+          "share": 0.5,
+          "area": 320.0,
+          "rim": 1.570796327,
+          "energy": 1.727825724,
+          "modular": 48.33682393,
+          "unresolved": 0.001035915387,
+          "accepted": false,
+          "flat_energy": 5.441384493,
+          "angle_energy": 5.44354924,
+          "counted": 0.7073122377,
+          "angular": 0.7075936278,
+          "alternate": 0.7050680733,
+          "temperature": [
+            0.7104299601,
+            0.7107652972
+          ]
+        },
+        {
+          "centre": "generic_1",
+          "nominal": 0.6,
+          "faces": 384,
+          "share": 0.5981770833,
+          "area": 382.8333333,
+          "rim": 1.76618423,
+          "energy": 2.597895418,
+          "modular": 89.72745137,
+          "unresolved": 0.003431200473,
+          "accepted": false,
+          "flat_energy": 8.918859105,
+          "angle_energy": 8.912371425,
+          "counted": 0.624545149,
+          "angular": 0.6240908477,
+          "alternate": 0.6225635884,
+          "temperature": [
+            0.6272124551,
+            0.6281261846
+          ]
+        },
+        {
+          "centre": "generic_1",
+          "nominal": 0.7,
+          "faces": 450,
+          "share": 0.70078125,
+          "area": 448.5,
+          "rim": 1.982166126,
+          "energy": 3.828008167,
+          "modular": 163.3334695,
+          "unresolved": 0.009794797043,
+          "accepted": false,
+          "flat_energy": 14.13404759,
+          "angle_energy": 14.13054995,
+          "counted": 0.5437148947,
+          "angular": 0.5435803459,
+          "alternate": 0.5419897929,
+          "temperature": [
+            0.5469570986,
+            0.5490251104
+          ]
+        },
+        {
+          "centre": "generic_2",
+          "nominal": 0.2,
+          "faces": 129,
+          "share": 0.20078125,
+          "area": 128.5,
+          "rim": 0.9203747872,
+          "energy": 0.2180849568,
+          "modular": 3.053279287,
+          "unresolved": 0.0,
+          "accepted": true,
+          "flat_energy": 0.4419504949,
+          "angle_energy": 0.4312869495,
+          "counted": 0.9094670337,
+          "angular": 0.8875230758,
+          "alternate": 0.9065814713,
+          "temperature": [
+            0.9135085368,
+            0.9135085368
+          ]
+        },
+        {
+          "centre": "generic_2",
+          "nominal": 0.3,
+          "faces": 190,
+          "share": 0.29609375,
+          "area": 189.5,
+          "rim": 1.15632855,
+          "energy": 0.5422177865,
+          "modular": 9.787292109,
+          "unresolved": 3.428534614e-05,
+          "accepted": true,
+          "flat_energy": 1.315743282,
+          "angle_energy": 1.315990569,
+          "counted": 0.8446727414,
+          "angular": 0.8448314934,
+          "alternate": 0.8419927588,
+          "temperature": [
+            0.8452403624,
+            0.8452496734
+          ]
+        },
+        {
+          "centre": "generic_2",
+          "nominal": 0.4,
+          "faces": 254,
+          "share": 0.3958333333,
+          "area": 253.3333333,
+          "rim": 1.367782967,
+          "energy": 1.03372155,
+          "modular": 23.36902408,
+          "unresolved": 0.0002398245324,
+          "accepted": true,
+          "flat_energy": 2.889731379,
+          "angle_energy": 2.901528102,
+          "counted": 0.7769566107,
+          "angular": 0.7801283732,
+          "alternate": 0.7744914782,
+          "temperature": [
+            0.7778500787,
+            0.7779184502
+          ]
+        },
+        {
+          "centre": "generic_2",
+          "nominal": 0.5,
+          "faces": 321,
+          "share": 0.5,
+          "area": 320.0,
+          "rim": 1.570796327,
+          "energy": 1.717351983,
+          "modular": 47.83229882,
+          "unresolved": 0.001241319663,
+          "accepted": false,
+          "flat_energy": 5.39303276,
+          "angle_energy": 5.393804118,
+          "counted": 0.7084214021,
+          "angular": 0.7085227267,
+          "alternate": 0.7061737185,
+          "temperature": [
+            0.7107019864,
+            0.711078295
+          ]
+        },
+        {
+          "centre": "generic_2",
+          "nominal": 0.6,
+          "faces": 388,
+          "share": 0.6041666667,
+          "area": 386.6666667,
+          "rim": 1.773809687,
+          "energy": 2.630941535,
+          "modular": 90.21689364,
+          "unresolved": 0.003676319969,
+          "accepted": false,
+          "flat_energy": 9.063700844,
+          "angle_energy": 9.037004225,
+          "counted": 0.6312444341,
+          "angular": 0.6293851393,
+          "alternate": 0.6292416181,
+          "temperature": [
+            0.634349862,
+            0.6353422959
+          ]
+        },
+        {
+          "centre": "generic_2",
+          "nominal": 0.7,
+          "faces": 452,
+          "share": 0.70390625,
+          "area": 450.5,
+          "rim": 1.985264104,
+          "energy": 3.846182988,
+          "modular": 165.6086057,
+          "unresolved": 0.009378837504,
+          "accepted": false,
+          "flat_energy": 14.21825006,
+          "angle_energy": 14.19943037,
+          "counted": 0.5394399615,
+          "angular": 0.5387259431,
+          "alternate": 0.5377284232,
+          "temperature": [
+            0.5424009683,
+            0.5445523271
+          ]
+        }
+      ],
+      "summary": {
+        "reached": 18,
+        "resolved": 10,
+        "counted": {
+          "q": [
+            0.7140543671,
+            0.9094670337
+          ],
+          "coefficient": [
+            0.8609853494,
+            1.180758348
+          ],
+          "rms_to_unit": 0.1822549426,
+          "rms_to_share": 0.0124479357
+        },
+        "angular": {
+          "q": [
+            0.713615577,
+            0.9163665656
+          ],
+          "coefficient": [
+            0.8151598664,
+            1.106297702
+          ],
+          "rms_to_unit": 0.181662818,
+          "rms_to_share": 0.01225271146
+        },
+        "alternate": {
+          "q": [
+            0.7117888112,
+            0.9065814713
+          ],
+          "coefficient": [
+            0.8870850035,
+            1.20550077
+          ],
+          "rms_to_unit": 0.1846891948,
+          "rms_to_share": 0.01168888824
+        }
+      }
+    },
+    "conformal": {
+      "speed": 1.0,
+      "regular_speed": 1.0,
+      "area": 12.56637061,
+      "rows": [
+        {
+          "centre": "generic",
+          "nominal": 0.2,
+          "faces": 128,
+          "share": 0.1984473336,
+          "area": 2.493762742,
+          "rim": 0.923255088,
+          "energy": 0.00446877696,
+          "modular": 0.01160342247,
+          "unresolved": 5.4630977e-06,
+          "accepted": true,
+          "flat_energy": 0.00164513691,
+          "angle_energy": 0.001643113402,
+          "counted": 0.8908320011,
+          "angular": 0.8897362834,
+          "alternate": 0.8908320011,
+          "temperature": [
+            0.8951728029,
+            0.8951743299
+          ]
+        },
+        {
+          "centre": "generic",
+          "nominal": 0.3,
+          "faces": 193,
+          "share": 0.3008393138,
+          "area": 3.780458313,
+          "rim": 1.160896108,
+          "energy": 0.01069339198,
+          "modular": 0.03631669748,
+          "unresolved": 9.505023323e-06,
+          "accepted": true,
+          "flat_energy": 0.004831730182,
+          "angle_energy": 0.004828747872,
+          "counted": 0.8359420926,
+          "angular": 0.8354261204,
+          "alternate": 0.8359420926,
+          "temperature": [
+            0.8401010044,
+            0.840103926
+          ]
+        },
+        {
+          "centre": "generic",
+          "nominal": 0.4,
+          "faces": 257,
+          "share": 0.4013366323,
+          "area": 5.043344863,
+          "rim": 1.372241486,
+          "energy": 0.0199310885,
+          "modular": 0.0838638078,
+          "unresolved": 7.270551716e-05,
+          "accepted": true,
+          "flat_energy": 0.01036084114,
+          "angle_energy": 0.01035992377,
+          "counted": 0.7762476629,
+          "angular": 0.7761789326,
+          "alternate": 0.7762476629,
+          "temperature": [
+            0.7787583815,
+            0.7787734912
+          ]
+        },
+        {
+          "centre": "generic",
+          "nominal": 0.5,
+          "faces": 322,
+          "share": 0.5012104167,
+          "area": 6.298395853,
+          "rim": 1.573147831,
+          "energy": 0.03276850604,
+          "modular": 0.1688092659,
+          "unresolved": 0.0004098665253,
+          "accepted": true,
+          "flat_energy": 0.01894919588,
+          "angle_energy": 0.01894724236,
+          "counted": 0.7053007932,
+          "angular": 0.705228082,
+          "alternate": 0.7053007932,
+          "temperature": [
+            0.7078033583,
+            0.707887871
+          ]
+        },
+        {
+          "centre": "generic",
+          "nominal": 0.6,
+          "faces": 385,
+          "share": 0.5986633677,
+          "area": 7.523025751,
+          "rim": 1.769351167,
+          "energy": 0.04972356922,
+          "modular": 0.31356567,
+          "unresolved": 0.002098862579,
+          "accepted": false,
+          "flat_energy": 0.03125728563,
+          "angle_energy": 0.03125627395,
+          "counted": 0.6263291444,
+          "angular": 0.6263088727,
+          "alternate": 0.6263291444,
+          "temperature": [
+            0.6282061294,
+            0.6286260753
+          ]
+        },
+        {
+          "centre": "generic",
+          "nominal": 0.7,
+          "faces": 449,
+          "share": 0.6991606862,
+          "area": 8.785912302,
+          "rim": 1.980696546,
+          "energy": 0.07333280451,
+          "modular": 0.5742827636,
+          "unresolved": 0.009013553341,
+          "accepted": false,
+          "flat_energy": 0.0494739804,
+          "angle_energy": 0.04948236216,
+          "counted": 0.5412911659,
+          "angular": 0.5413828702,
+          "alternate": 0.5412911659,
+          "temperature": [
+            0.5421279922,
+            0.5438872872
+          ]
+        },
+        {
+          "centre": "vertex",
+          "nominal": 0.2,
+          "faces": 126,
+          "share": 0.1992251285,
+          "area": 2.503536801,
+          "rim": 0.9249064577,
+          "energy": 0.004508749944,
+          "modular": 0.01178163155,
+          "unresolved": 2.08919311e-06,
+          "accepted": true,
+          "flat_energy": 0.001659517136,
+          "angle_energy": 0.001660480449,
+          "counted": 0.8850262919,
+          "angular": 0.8855400304,
+          "alternate": 0.8850262919,
+          "temperature": [
+            0.8897505791,
+            0.8897508788
+          ]
+        },
+        {
+          "centre": "vertex",
+          "nominal": 0.3,
+          "faces": 191,
+          "share": 0.2958994045,
+          "area": 3.718381581,
+          "rim": 1.149339705,
+          "energy": 0.01030492015,
+          "modular": 0.03475800285,
+          "unresolved": 2.631935908e-05,
+          "accepted": true,
+          "flat_energy": 0.004615139964,
+          "angle_energy": 0.004614715892,
+          "counted": 0.8342763461,
+          "angular": 0.8341996869,
+          "alternate": 0.8342763461,
+          "temperature": [
+            0.8383192453,
+            0.8383234281
+          ]
+        },
+        {
+          "centre": "vertex",
+          "nominal": 0.4,
+          "faces": 261,
+          "share": 0.4035212587,
+          "area": 5.070797688,
+          "rim": 1.376691603,
+          "energy": 0.02016962544,
+          "modular": 0.08591470427,
+          "unresolved": 0.0001143043398,
+          "accepted": true,
+          "flat_energy": 0.01050564033,
+          "angle_energy": 0.01051246907,
+          "counted": 0.7683071895,
+          "angular": 0.7688065944,
+          "alternate": 0.7683071895,
+          "temperature": [
+            0.7690473191,
+            0.7690739775
+          ]
+        },
+        {
+          "centre": "vertex",
+          "nominal": 0.5,
+          "faces": 341,
+          "share": 0.5322707289,
+          "area": 6.688711247,
+          "rim": 1.635373784,
+          "energy": 0.0376492128,
+          "modular": 0.2067890933,
+          "unresolved": 0.0007862815467,
+          "accepted": true,
+          "flat_energy": 0.02239124559,
+          "angle_energy": 0.0223984579,
+          "counted": 0.6803470295,
+          "angular": 0.6805661718,
+          "alternate": 0.6803470295,
+          "temperature": [
+            0.6808875149,
+            0.6810501426
+          ]
+        },
+        {
+          "centre": "vertex",
+          "nominal": 0.6,
+          "faces": 381,
+          "share": 0.5964787413,
+          "area": 7.495572927,
+          "rim": 1.76490105,
+          "energy": 0.04928777502,
+          "modular": 0.3077782477,
+          "unresolved": 0.001913579643,
+          "accepted": false,
+          "flat_energy": 0.03092244193,
+          "angle_energy": 0.03092923535,
+          "counted": 0.6312708394,
+          "angular": 0.6314095247,
+          "alternate": 0.6312708394,
+          "temperature": [
+            0.6317198109,
+            0.6321090082
+          ]
+        },
+        {
+          "centre": "vertex",
+          "nominal": 0.7,
+          "faces": 451,
+          "share": 0.7041005955,
+          "area": 8.847989033,
+          "rim": 1.992252949,
+          "energy": 0.07479116852,
+          "modular": 0.5912775234,
+          "unresolved": 0.01859047426,
+          "accepted": false,
+          "flat_energy": 0.05060159223,
+          "angle_energy": 0.0506357327,
+          "counted": 0.5377156551,
+          "angular": 0.5380784474,
+          "alternate": 0.5377156551,
+          "temperature": [
+            0.5370552908,
+            0.5408105617
+          ]
+        }
+      ],
+      "summary": {
+        "reached": 12,
+        "resolved": 8,
+        "counted": {
+          "q": [
+            0.6803470295,
+            0.8908320011
+          ],
+          "coefficient": [
+            0.9902897814,
+            1.087857061
+          ],
+          "rms_to_unit": 0.2157221137,
+          "rms_to_share": 0.004690544738
+        },
+        "angular": {
+          "q": [
+            0.6805661718,
+            0.8897362834
+          ],
+          "coefficient": [
+            0.9905556398,
+            1.083291331
+          ],
+          "rms_to_unit": 0.2157278937,
+          "rms_to_share": 0.004649149893
+        },
+        "alternate": {
+          "q": [
+            0.6803470295,
+            0.8908320011
+          ],
+          "coefficient": [
+            0.9902897814,
+            1.087857061
+          ],
+          "rms_to_unit": 0.2157221137,
+          "rms_to_share": 0.004690544738
+        }
+      }
+    }
+  },
+  "comparison_sha256": "88b3b6be2f45da9d47ba1da32ea463b58842c6e25660767b83036ea71508b6d4"
+}

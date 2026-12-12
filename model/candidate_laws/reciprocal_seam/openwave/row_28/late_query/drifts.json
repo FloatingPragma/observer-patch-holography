@@ -1,0 +1,112 @@
+{
+  "design_sha256": "6fde8b68c97c66b1e0a17f1ef5d6712100a49cd5c70111d7d76e71ba66f588b2",
+  "prior_sha256": "44b11c25b4137aaf0306898519c96142a653cd497ba5ced375f700a0e3f3ace6",
+  "recall_sha256": "4384c0479ec89c1065ce4f0b8e37409f31579391988ab5a2c230fd77d99ed5b9",
+  "release_manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "units": "velocities in cm/s per ten Julian years, rates in km/s/Mpc",
+  "screen_rate": [
+    55.267449689,
+    55.26744969
+  ],
+  "numerical_foil": 55.77120917,
+  "synthetic_drifts": [
+    2.5117260092,
+    -4.7822554288
+  ],
+  "screen_dust_fraction": 0.3,
+  "allowed_rate_by_error": {
+    "0": [
+      55.2674496,
+      55.2674497
+    ],
+    "0.01": [
+      55.0923631,
+      55.4425368
+    ],
+    "0.10": [
+      53.5166079,
+      57.0183427
+    ],
+    "0.5": [
+      46.5138364,
+      64.02236
+    ]
+  },
+  "foil_box_radius": [
+    0.028771865,
+    0.028771866
+  ],
+  "prospective_per_line_error_below_for_foil": 0.014385932,
+  "hypotheses": [
+    {
+      "error_at_most": 0.0,
+      "density_over": 0.74054039,
+      "rate_below": 41.0098144,
+      "box_radius_to_ceiling": [
+        0.814438185,
+        0.814438186
+      ],
+      "prospective_per_line_error_below": 0.407219092
+    },
+    {
+      "error_at_most": 0.01,
+      "density_over": 0.6820127,
+      "rate_below": 42.7332525,
+      "box_radius_to_ceiling": [
+        0.715975022,
+        0.715975023
+      ],
+      "prospective_per_line_error_below": 0.357987511
+    },
+    {
+      "error_at_most": 0.05,
+      "density_over": 0.52368987,
+      "rate_below": 48.7668934,
+      "box_radius_to_ceiling": [
+        0.371298336,
+        0.371298337
+      ],
+      "prospective_per_line_error_below": 0.185649168
+    },
+    {
+      "error_at_most": 0.0876,
+      "density_over": 0.40790791,
+      "rate_below": 55.256213,
+      "box_radius_to_ceiling": [
+        0.000641782,
+        0.000641783
+      ],
+      "prospective_per_line_error_below": 0.000320891
+    }
+  ],
+  "minimum_separation_per_unit_rate_over": 0.056918503,
+  "uniform_per_line_error_below_for_foil": 0.014336617,
+  "evolving_control": {
+    "synthetic_signed_pair": [
+      0.5946127485,
+      -5.6835626511
+    ],
+    "apparent_rate": [
+      35.7658841,
+      35.7658842
+    ],
+    "held_redshift": 2.5,
+    "error_per_line": 0.001,
+    "forecast_constant": [
+      -2.6594058,
+      -2.6534723
+    ],
+    "measured_control": [
+      -2.3915709,
+      -2.3895708
+    ]
+  },
+  "common_offset_010_mimics_rate": [
+    56.0240636,
+    56.0240637
+  ],
+  "near_only_dust_fraction_for_rate_41": [
+    0.249897157,
+    0.249897158
+  ]
+}

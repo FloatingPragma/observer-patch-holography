@@ -1,0 +1,67 @@
+{
+  "scope": "Synthetic exact weights. Conditional sensitivity only.",
+  "script_sha256": "119f07092c9bd43050079d2c63247660cc6c1df13b42e15cd1eb7a1a3a20ccd9",
+  "controls": {
+    "vacuum": {
+      "windows": [
+        128,
+        256,
+        512,
+        1024,
+        2048
+      ],
+      "k": "5/4",
+      "h_delta": "0.2310490601866484",
+      "predicted_fifth": 2048,
+      "held_error": 0
+    },
+    "dust_vacuum": {
+      "windows": [
+        2321,
+        4241,
+        8273,
+        16433,
+        32801
+      ],
+      "k": "5/4",
+      "h_delta": "0.2310490601866484",
+      "predicted_fifth": 32801,
+      "held_error": 0
+    },
+    "dust": {
+      "windows": [
+        7,
+        19,
+        37,
+        61,
+        91
+      ],
+      "k": "1",
+      "h_delta": "0.0000000000000000",
+      "predicted_fifth": 91,
+      "held_error": 0
+    }
+  },
+  "changed_fifth": {
+    "reading": 32802,
+    "residual": 1
+  },
+  "level_202_sensitivity": [
+    {
+      "proper_ticks": 7904,
+      "duration_seconds": "4.261241128354E-40",
+      "three_h_delta": "2.289687662996E-57",
+      "pure_vacuum_growth_fraction": "2.289687662996E-57",
+      "recurrence_k_minus_one": "2.621334797039E-114",
+      "third_difference_over_middle_increment": "5.242669594078E-114"
+    },
+    {
+      "proper_ticks": 1580,
+      "duration_seconds": "8.518169259615E-41",
+      "three_h_delta": "4.577057828358E-58",
+      "pure_vacuum_growth_fraction": "4.577057828358E-58",
+      "recurrence_k_minus_one": "1.047472918207E-115",
+      "third_difference_over_middle_increment": "2.094945836414E-115"
+    }
+  ]
+}
