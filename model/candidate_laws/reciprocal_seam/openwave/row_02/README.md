@@ -4,6 +4,8 @@
 
 [Can light weigh the single?](light_balance/README.md) On a three-face apparatus, two changes in light frequency predict a delivery cost of 1/28 of a field energy unit. A separate calculation agrees. The original double gives the same readings. The light can gain energy even as the charge goes uphill, so a recoil balance must include the work of the pulses.
 
+The [passive light test](dressed_charge/PASSIVE_LIGHT.md) includes every outgoing population on those two light spacings. With the chamber initially on its ground line, none of the six directed deliveries balances the energy without another source or sink of work.
+
 [Can a phase comparison weigh the single?](coherent_reference/README.md) After a neutral partner reading, the calculated positive rate changes from ¾ to ¼ when the receiver reverses its pulses. A common energy per load cancels even with coherent inputs. A second contact at the same source rules out extending the weak charge reflection to every local stock.
 
 [Which energy comparisons survive the controls?](catalogue_balance/CHECKS.md) The two local clocks agree on matched waits. Reversing a field around six observers changes the work needed to push the same charge. Selecting the lowest guide line removes the sign reversal. Using a known energy increment to calibrate that line gives a speed limit below the measured response. [Reproduce the test](catalogue_balance/CIRCULATION.md)

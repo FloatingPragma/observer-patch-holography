@@ -1,5 +1,7 @@
 # What the observer's scale reads with the electric field attached
 
+The [light and receiver balance](PASSIVE_LIGHT.md) checks both directions on each of the three measured routes. Even with all 26 stationary receiver energies, one incoming quantum misses exact work balance by at least 0.00911 units. The free clock phases give a separate test.
+
 Two [neutral markers](MARKER_TURN.md) give the first excited line of one negative lower the measured rotation probabilities of slow spin. The increment above a return to the donor is 0.3723 to 0.3746 neutral exchange units. Disconnecting the markers removes the increment and the turn sign. A neutral upper driving the same contacts gives the same increment.
 
 The [vacant receiver](STOCK_BALANCE.md) measures one addition relative to the average price of taking a stock from the donor. Twelve source settings give 39.986 to 40.014 exchange units with the stronger load contact. The neutral control gives the same interval. Two separated deliveries give 79.80 to 80.20 and two additions in the same receiver give 65.738 to 65.791.
