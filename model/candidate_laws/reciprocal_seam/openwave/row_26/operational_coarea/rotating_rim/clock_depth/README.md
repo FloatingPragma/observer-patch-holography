@@ -65,7 +65,7 @@ like ends across readers. This ratio needs neither the factor 108 nor
 the aperture area. The whole-field calculation uses the global energy
 difference. The detector uses only the local means and sampled fringes.
 
-| Closed | Sheet prediction | Common-depth prediction | Four measured ratios, outer bounds |
+| Closed contact | Sheet factor | Common-depth factor | Outer bounds on four ratios from simulated counts |
 |---|---:|---:|---:|
 | 9 | 1.736081 | 1.317604 | 0.999932–1.000066 |
 | 23 | 0.887349 | 0.941992 | 0.999885–1.000111 |
