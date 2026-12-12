@@ -1,0 +1,5 @@
+# Two separated inputs to the same work comparison
+
+Exploratory combination of the 77341 capacity writer and the 77348 pilot. The early gains and the one-contact signs are known. The second contact 23 was selected after checking the area determinant and the gradient relation. The phase test keeps both exits and fixed signed launch settings. Its cross and field-null mixtures, support, clock and exposures are inherited. Compare two receiver means and the covariance of single-copy pairs before any clock operation. Use independent matched copies for the clock return.
+
+Test whether the matrix of first increments is invertible, whether the determinant of the covariance increases or decreases at positive work slope across all allowed completions and whether any determinant change remains at the first echo after calibrating the local stock write. A zero determinant leaves the second input unresolved. A residual after calibration contradicts the single-clock explanation. Reverse the mixer, mark the paths separately, replace one output with a voltage duplicate and change the common field step. Separate optical readings from their electrical calibration.

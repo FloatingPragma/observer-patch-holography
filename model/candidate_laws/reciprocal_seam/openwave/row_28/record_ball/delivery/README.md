@@ -1,5 +1,7 @@
 # The probe can send its sign on the free field
 
+With a [decision after the sign](../recovery/README.md), the switch changes only a branch from which the pair cannot recover balance. The home mean changes by 1/6 over all trials.
+
 **Observer 0 can read the probe result after one free field comparison.**
 The sender uses the same operations on every trial. Nobody has to read
 the probe first, select a successful branch or announce its outcome.

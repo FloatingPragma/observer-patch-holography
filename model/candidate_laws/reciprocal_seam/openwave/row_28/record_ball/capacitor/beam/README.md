@@ -1,5 +1,7 @@
 # Can two turns aim a signal without leaving a charge behind?
 
+[A distant listener](flight/README.md) reads both inputs after two free comparisons. [Three other listeners](range/README.md) compare the areas spanned by the two signals after one comparison.
+
 **Yes for electrical signals.** On a charged copy at 38077–38078,
 observer 1360103643 selects two closed routes. All source labels
 return to their initial owners. The preparations leave every contact

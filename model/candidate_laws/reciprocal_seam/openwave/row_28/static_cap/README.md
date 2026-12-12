@@ -1,5 +1,7 @@
 # OW-28 · What does the existing finite proof need?
 
+The [extra reads](../simpler_route/enclosure/extra/README.md) exclude the specified complete encoding with four reads and signs set in advance, or with two reads even when all birth signs can be chosen. Four reads with freely chosen signs and unrestricted nominations remain undecided.
+
 The [two-copy capacity bound](../simpler_route/enclosure/README.md) excludes one proposed carrier of the entire horizon once the signs precede the selected message. A separate physical area comparison and a full encoding are open. The [oblique clock comparison](../record_ball/capacitor/local/FLIGHT.md) removes the second clock for qualified light paths.
 
 One [clock on a plate](../record_ball/capacitor/front/PROOF.md) and four intervals would suffice on the static spherical branch. [Timed returns](../record_ball/capacitor/front/README.md) exclude the proposed shell assignment around observer 0. The [two local electrodes](../record_ball/capacitor/local/README.md) still require independent proper clocks and a qualified light path.

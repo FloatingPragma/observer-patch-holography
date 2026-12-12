@@ -1,5 +1,7 @@
 # Can a second opening supply the missing mass reference?
 
+**[Can a direction carried by the field weigh the nine?](../relative_motion/README.md)** Observers 52 and 56 see a signed reading reverse between counts 455 and 1,364. On two ordinary preparations the signs are opposite. Adding one or two quanta costs the same for either charge class. The added energy is all in the radiation. On these eight material alternatives every conserved directional reading that reverses with the specified clock reversal vanishes. A local recoil comparison and the isolated mass order remain open.
+
 **One comparison exposes a price hidden by the companion.** On two ordinary preparations even exact neutral versus positive transition readings could miss a change of −0.050 inside the first nine. Exchange the weak labels at 56 and 50 on an independent calibration copy. Its sine reading changes from −0.163832 to −0.171364. Neither companion is present.
 
 **A constant per signed charge survives.** Allow an extra diagonal price on every single stock and every occupied neighbouring pair. On a resolved phase branch, exchanges at fixed inventory resolve 3,020 independent combinations of 3,025 coefficients. The [full-turn ambiguity](../../row_13/material_loss/README.md) survives sampling at integer counts alone. Even granting absolute costs for all balanced preparations leaves one direction that changes the order assigned to the nine alone.

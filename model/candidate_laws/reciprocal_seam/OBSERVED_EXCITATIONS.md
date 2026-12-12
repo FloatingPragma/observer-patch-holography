@@ -1,5 +1,23 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+**[28 · When is a return impossible?](openwave/row_28/record_ball/recovery/README.md)** One colour report prevents a balanced continuation. A later choice on that report changes observer 0’s electric mean by 1/6. At 38077 two closed launches reach [1360103636](openwave/row_28/record_ball/capacitor/beam/flight/README.md) on count two. [Changing the route](openwave/row_28/record_ball/capacitor/beam/range/README.md) can suppress a first arrival at equal work.
+
+## What can neighbours learn from the same crossing?
+
+* [01 · Can a neighbour measure the transferred fraction?](openwave/row_01/bridge_price/README.md) In a follow-up to the Level 3 opening at 726–1049, the same outward crossing sets two references and tests the product. The signed price matches either +½ or −½. A half transfer gives zero. In a [Level 202 comparison](openwave/row_01/wall_scale/README.md) halving the boundary strength preserves all eight peak patterns. The price contrast depends on the assigned response.
+
+## Which reading belongs to the excitation?
+
+[Linked measurements and controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
+
+* [04 · Can two ordinary openings produce a joint signal on their own?](openwave/row_04/two_returns/README.md) At count 20,857 ask one pair where its charge is and the other to try to undo its opening. Swap the questions on fresh copies. On vacuum the two signed products sum to 1.9524. Mixtures of independent contact readings reach at most 1 with the calibrated instruments. Over both orientations and 27 incident preparations, simulated counts give a 99% lower confidence bound of 95.4% for overlap with a maximally entangled pair. The separate radiation check needs a precise pointer and a pause at the source during detection. This leaves the question of free material motion open.
+
+* [13 and 14 · Does losing the neutral member cost more than moving it?](openwave/row_13/relocation_work/README.md) After staging, use the same booked contacts in two orders. One ending restores the three groups. The other loses a member. Both cost zero extra field work. In six neutral cases a spare can replace a departing member and every identification passes. The positive preparation has no spare at fixed charge locations. A detector can pay 38 work units on learning the outcome. Reversing that payment preserves the group readings, so it cannot establish a breakup price.
+
+* [14 · Can a direction carried by the field weigh the nine?](openwave/row_14/relative_motion/README.md) Observers 52 and 56 see a signed reading reverse between counts 455 and 1,364. On two ordinary preparations the signs are opposite. Adding one or two quanta costs the same for either charge class. The added energy is all in the radiation. On these eight material alternatives every conserved directional reading that reverses with the specified clock reversal vanishes. A local recoil comparison and the isolated mass order remain open.
+
+* [23 · Can a rare burst fool the work test?](openwave/row_23/delayed_work/README.md) A rare burst in a control preserves average bills but raises the apparent strength inferred from their squares by 18% to 55%. After release choose between reading the pulse and checking whether the outgoing radiation is empty. The second test recovers equal strength on all 26 lines. With protected inputs and the stated precision it rejects a planted increase. The model gives no independent onset on these preparations.
+
 **[28 · Can a charge return home and leave a signal?](openwave/row_28/record_ball/capacitor/beam/README.md)** Two closed routes near 38077 keep the source labels intact and send two independent signals to 1360103510. On the paired rims at 77348–77458 the same [quiet preparation condition](openwave/row_28/record_ball/capacitor/echo/direction/pilot/README.md) leaves only one. A [second tagged reply](openwave/row_28/record_ball/capacitor/echo/spectrum/README.md) reaches 1360241572 after four free comparisons.
 
 ## How can a replacement escape the first comparison?

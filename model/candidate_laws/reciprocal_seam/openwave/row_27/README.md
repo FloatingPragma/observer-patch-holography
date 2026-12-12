@@ -1,6 +1,8 @@
 # Can a switched source delay or deflect another observer’s signal?
 
-**Partial on Reciprocal Seam · Expected 🚧.** Two contacts separate the source from the pilot before it reaches the detector. Four paths to two Level 202 receivers resolve material scattering. A gravitational delay or clock shift and bending remain open. Separate material timing and scattering from a gravitational delay or clock shift and light bending on one measured geometry.
+**Partial on Reciprocal Seam · Expected 🚧.** Two Level 202 receivers separate the first arrival from a turn and delay predicted by the relay clock. A gravitational delay or clock shift and light bending remain open. Separate material timing and scattering from a gravitational delay or clock shift and light bending on one measured geometry.
+
+**Did the light path change?** The [relay clock](../row_27/catalogue_link/geometry/survey/NOTE.md) predicts the first changed return. Reversing its setting reverses the apparent turn and delay. The [two-input test](../row_27/catalogue_link/geometry/survey/aperture/NOTE.md) separates the resolution of the two signals from their first arrivals. [Two exchange clocks](../row_27/catalogue_link/geometry/survey/late/NOTE.md) recover the stationary work with three waits. Their differential electrical response needs an independent proper-time calibration.
 
 The [two-contact calibration](../row_27/catalogue_link/geometry/echo/NOTE.md) predicts the incident shift at both material sites. A third electric reading separates the two pilots and predicts the other five listener readings. A physical polar angle or proper duration needs a separate calibration.
 

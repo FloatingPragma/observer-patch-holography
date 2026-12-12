@@ -1,5 +1,7 @@
 # A material comparison that separates thirds from wholes
 
+[Subtracting an unknown reference](REFERENCE.md) · What all 343 three-seat words can establish at fixed load.
+
 **Observers 112 and 113 each hold a single stock. Their only enrolled
 neighbour, 115, has a vacancy.** In a fresh test, 115 can compare
 whether the two singles are in the same family without looking at

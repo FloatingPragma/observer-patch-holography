@@ -8,6 +8,8 @@ A [four-path comparison](geometry/NOTE.md) removes separate station filters. The
 
 Two [electric contact records](geometry/echo/NOTE.md) predict the input to either material site before any exchange. A third recovers the individual pilot counts.
 
+Use the [clock survey](geometry/survey/NOTE.md) to predict the return and the [two-direction comparison](geometry/survey/aperture/NOTE.md) to distinguish a change in resolution from a changed first arrival. [Two disjoint clock contacts](geometry/survey/late/NOTE.md) also recover the stationary work.
+
 [Reading and replay](read.py) · [Records](readings.json) · [Independent checks](test_link.py) · [Finite algebra](Taps.lean) · [Photon comparison](../../../particles/observer_census/free_modes/photon/DIRECTION.md) · [Flight clocks](../../../particles/observer_census/free_modes/photon/FLIGHT.md)
 
 ## What the stations do

@@ -2,7 +2,7 @@
 
 **The partners can test this with three contacts and no choice between service and silence.** The field alone gives zero phase difference. A planted difference of 1/36 radian per record changes the two correlations from (0.433013, 0.433013) to (0.425902, 0.439789) after one wait. The calculation leaves the material contribution unassigned.
 
-[All outcomes](readings.json) · [Reader](measure.py) · [Exact contraction and controls](test_split.py) · [Earlier comparison with a timing controller](../README.md)
+[Which additional rate would fix the weak price?](REFERENCE.md) · [All outcomes](readings.json) · [Reader](measure.py) · [Exact contraction and controls](test_split.py) · [Earlier comparison with a timing controller](../README.md)
 
 ## The three contacts
 

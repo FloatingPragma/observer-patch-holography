@@ -1,5 +1,7 @@
 # How far does a two-colour comparison move the readings?
 
+[Extending a report](recovery/README.md) gives the same optical radius from two extremal frequencies. One additional electric comparison tests whether a later signal can arrive.
+
 The [electric delivery experiment](delivery/README.md) transmits the probe result to observer 0. It measures one free field comparison for either conditional length tested.
 
 Use the same pair as the [hand comparison](test_joint.py). Observer 0

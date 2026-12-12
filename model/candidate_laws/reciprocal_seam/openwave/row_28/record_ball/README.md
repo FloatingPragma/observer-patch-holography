@@ -1,5 +1,7 @@
 # A round geometry from three comparisons of colour records
 
+[Successive sign reports](recovery/README.md) also give the expanding form of this geometry. A second comparison distinguishes a limit on balanced returns from loss of electrical contact.
+
 [Two closed launches](capacitor/beam/README.md) transmit independent signals while restoring all charges. The five settings discriminate electrical changes from the proposed sky directions.
 
 [Timed returns](capacitor/front/README.md) replace the count of layers at observer 0. [The two local plates](capacitor/echo/README.md) also exchange a signal after charging.

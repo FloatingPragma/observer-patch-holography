@@ -1,5 +1,7 @@
 # Can a reader follow every line and miss the quantum signal?
 
+**[Can a rare burst fool the work test?](../delayed_work/README.md)** A rare burst in a control preserves average bills but raises the apparent strength inferred from their squares by 18% to 55%. After release choose between reading the pulse and checking whether the outgoing radiation is empty. The second test recovers equal strength on all 26 lines. With protected inputs and the stated precision it rejects a planted increase. The model gives no independent onset on these preparations.
+
 **Yes if the opening direction is public.** A relay can read which of 27 orthogonal signals arrived and prepare it anew. Every individual test passes, even for the two-charge work fluctuations. Keeping just one other preparation private tests what that strategy loses. On the same pair of openings a receiver at 52–56 can check coherent transmission across all 27 directions.
 
 On the calibrated model probabilities, the bound for retaining **any superposition of vacuum and the 26 one-quantum directions**, including one entangled with an untouched reference, exceeds **94.87%** in the forward displaced coordinates. The bound assumes the protected inputs, detector and precision below. A scale-dependent phase invisible on every forward probe fails the private test. The measured two-charge strength remains constant after accounting for the two ordinary writes.
