@@ -64,6 +64,19 @@ This calculation uses a supplied reference with zero magnetic displacement. The 
 
 The two middle experiments on the same links give identical final signed changes and different **local** probe records, (0,+3) and (+3,+3). The opening stocks and order differ. A reader of the full histories can distinguish them. All ten unordered pairs of the five sharp negatives give the last two-route prediction on the disjoint charged preparations. These are exact outcomes on a joint set of links with no interaction between the two routes. The sum follows from the chosen quadratic form. It provides no independent weighing. Setting the opening of the first link to −3 changes its one-hop W from +¼ to −¼ without changing the positive tag. The openings are apparatus controls. No claim of identical absolute Gauss preparations is made. [Lean `route_readings` and `no_arrival_decoder`](Reading.lean)
 
+## Does the catalogue’s field test weigh this charge?
+
+Use just the two complete faces beside B–C, left and right in the direction from 1553752667 toward 1553752665. They have six and twelve corners. The [catalogue test](../../../particles/observer_census/free_field/rest_term/README.md) compares the temporal second difference D of the oriented rim reading t to the weighted differences S from neighbouring faces. Fit D = aS + μt. At matched incoming magnetic reading the inverse free step leaves the opening electric reading unchanged, so D equals opening minus first return. This is the time-symmetric free continuation of the opening. It does not treat the booking itself as a free step. All changed links have both sides inside the patch, so outside faces have zero opening contrast.
+
+* Pause after the first exchange on the replica. The two faces give t = (3, 0), S = (21, 3) and D = (7/3, 1/3). The second face alone gives a = 1/9. The first then gives **μ = 0**. Two independent scalar equations are sufficient and necessary in this two-coefficient family. The parked trial gives none. Adding 1/3 to the first temporal difference recovers a planted μ = 1/9. With t and S exact, a uniform absolute D error ε allows at most 8ε/3 in μ.
+* After both moves, t = (6, −3) and S = (81/2, −15) predict first returns **(3/2, −4/3)**. The Collider gives both exactly. The double and two-single controls share those returns. These are rational first-step calculations on the lead’s own contacts. They test the source-free field term. The matter rest energy is unmeasured.
+
+[Calculation](rest.py) · [Six comparisons](rest.json) · [Sensitivity check](test_rest.py)
+
+## Try weighing this same negative single by recoil
+
+[Three equally spaced pulses](IMPULSE.md) on the two-link replica give work increments of 0.32258, 0.48387 and 0.60194 exchange units. The middle reading exceeds the mean of its neighbours. That rules out a rigid sequence of equal mechanical kicks on a positive relativistic branch even with unresolved starting momenta. The calculation retains every level reached by the sharp source. [Selecting a sharp line](LINES.md) also resolves fluctuations of local current. Those fluctuations connect different guide energies.
+
 ## Which reading would close the premise?
 
 A rest energy is a total excess relative to the same apparatus with the body absent, at rest relative to those observers. The [particle paper, section on mass](../../../../../../paper/tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex#L674) and [`RecordMass.descent`](../../../../../../Lean/ObserverPatchHolography/EinsteinBranch/RecordMass.lean) require the energy to be identifiable from the records. The 55 supported guarded repair terms, 49 exchanges and 49 withheld operations all conserve the number of weak units, counting a double as two. A port turn preserves its weak block, and a field step changes no material load. With the reference included, a cost λ per weak unit leaves every fixed-inventory work difference and every common-exposure probability unchanged. A vacant reference has zero weak units. The assigned lower excess above it shifts by λ. This also holds on both parts of the receiver test. [Probability and work proof](../native_mass_identifiability/NativeMassIdentifiability.lean) · [Two independent inventory offsets](../defect_comparison/electron_decision/rest_readout/ConstituentCalibration.lean)
@@ -83,6 +96,7 @@ Run from the RER root with a sibling [Collider checkout](https://github.com/muel
 ~~~sh
 study=model/candidate_laws/reciprocal_seam/openwave/row_02/catalogue_balance
 node "$study/route.mjs" ../large-defect-collider --verify
+python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_02.catalogue_balance.rest ../large-defect-collider
 python3 -B -m pytest -q "$study"
 python3 -B "$study/test_route.py" ../large-defect-collider
 python3 -B "$study/terminal.py" --verify

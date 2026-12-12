@@ -1,5 +1,9 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+At the [two catalogue encounters](openwave/row_14/camera_release/README.md), two overlapping groups have the neutral charge total. New preparations on their enrolments give a positive centre and a joint signal after two free field comparisons. Both can coexist with a separation that lowers the average field work. [Try the comparison](https://ldc.floatingpragma.ai/catalogue.html#groups).
+
+The [two clock readings](openwave/experiments/two_line_delay/README.md) distinguish all 64 local sampling schedules in the test. The [receiver-only phase comparison](openwave/experiments/same_load_signal/receiver/README.md) distinguishes two radiation signals without an emitter report. The emitter’s charge returns home.
+
 At footprint 79044661257994 the original partner selects a lower input and observer 1553752664 reads a lower return. On a sharp replica, a vacant neighbour at 1553752670 lets receiver 1553752665 distinguish a negative single from the equally charged double. These readings leave the electron, muon and tau tied. [One charge on two links and two charges on one link each](openwave/row_02/catalogue_balance/README.md)
 
 [Four disjoint pairs](openwave/row_02/catalogue_balance/LISTENERS.md) reconstruct three charge transfers and check one further reading on the Level 202 charged lead. The same field changes accompany different numbers of negative singles. On [eleven other preparations](openwave/row_02/catalogue_balance/CROSSCHECK.md) the inferred source predicts the later booked receiver’s sign in all eleven cases.

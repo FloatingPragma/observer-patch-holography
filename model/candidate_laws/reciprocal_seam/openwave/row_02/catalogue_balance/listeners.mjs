@@ -59,6 +59,17 @@ function read(name,branch) {
     assert.equal(field.read(x,y).n,-field.read(y,x).n);
     return Number(field.read(x,y).n);
   });
+  if (process.argv[3] === '--rest') {
+    // Both rims touching B→C, at the original placement and after one wait.
+    const sides = [chart.left[2],chart.right[2]];
+    const sample = f => sides.map(i=>showFraction(f.circulation(i)));
+    const e0 = chart.left.map((_,i)=>rational(writes[i]??0));
+    const launch = new SphereField(chart).load(e0);
+    const wait = new SphereField(chart).load(e0).step();
+    const back = new SphereField(chart).load(e0).step(rational(1,3),true);
+    assert.deepEqual(sample(back),sample(launch));
+    return {writes, sides, before:sample(launch), after:sample(wait)};
+  }
   // The first three oriented seams carry the writes. The next four are listeners.
   const start = chart.left.map((_,i)=>rational(writes[i]??0));
   const step = topology => {
