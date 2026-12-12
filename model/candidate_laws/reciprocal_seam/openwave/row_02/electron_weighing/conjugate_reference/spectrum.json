@@ -1,0 +1,39 @@
+{
+  "one_chamber_ground_native_units": {
+    "3": 0.4896426463,
+    "4": 0.4619897715,
+    "5": 0.4896426463
+  },
+  "whole_pair_line": 0.3053057497,
+  "single_chamber_internal_field_increment": -0.0096689909,
+  "single_chamber_odd_exchange_increment": 0.0373218657,
+  "bridge_field_work": 0.25,
+  "pair_after_bridge_subtraction": 0.0553057497,
+  "pair_after_subtraction_bounds_1e-9": [
+    55305749,
+    55305750
+  ],
+  "symmetrized_cost_per_charge": 0.0276528749,
+  "single_costs_add_remove_lambda_half": [
+    0.5276528749,
+    -0.4723471251
+  ],
+  "ground_line_weight_per_transfer_direction": 0.2218399248,
+  "oriented_bridge_current_weight": 0.0554599812,
+  "excess_lower_profile_remote_to_bridge": [
+    -0.00436797,
+    -0.02268015,
+    -0.04816381,
+    -0.02828764,
+    -0.00763519,
+    0.20358068,
+    0.42157697,
+    0.48597712
+  ],
+  "pair_after_subtraction_by_shorter_active_length": {
+    "2": 0.0,
+    "4": 0.0743715039,
+    "6": 0.0526223834
+  },
+  "zero_electric_gain_pair_gap": 0
+}

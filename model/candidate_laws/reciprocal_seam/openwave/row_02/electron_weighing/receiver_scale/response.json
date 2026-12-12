@@ -1,0 +1,230 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "level": 1,
+  "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "area_receipt_sha256": "b80d97bfa0ebc5a20017c9c612df20a7f25641317950a75f0d5cf2260ed33644",
+  "current_receipt_sha256": "009deaaeeea27eeae3a0a922b6ba4783eb075f40c00d4989700ca91852a9aeaa",
+  "birth": {
+    "owners": [
+      10,
+      11
+    ],
+    "slot": 1,
+    "outward_thirds": 0,
+    "charged_receiver": 10
+  },
+  "charge_receivers": [
+    10,
+    13
+  ],
+  "remote_port_owner": 74,
+  "readings": {
+    "10": {
+      "short_blank": {
+        "crossed": 502,
+        "copies": 1024,
+        "detuning": "1/2",
+        "calculated_transfer": 0.4737387693,
+        "calculated_coefficient": 0.2368693846,
+        "calculated_mass": 4.2217359644,
+        "transfer_interval": [
+          0.428586,
+          0.551882
+        ],
+        "signed_impulse_coefficient": [
+          0.214293,
+          0.275941
+        ],
+        "signed_impulse_mass": [
+          3.623964,
+          4.666498
+        ]
+      },
+      "blank": {
+        "crossed": 101383,
+        "copies": 131072,
+        "detuning": "1/2",
+        "calculated_transfer": 0.7728129695,
+        "calculated_coefficient": 0.3864064848,
+        "calculated_mass": 2.5879482862,
+        "transfer_interval": [
+          0.768041,
+          0.77894
+        ],
+        "signed_impulse_coefficient": [
+          0.38402,
+          0.38947
+        ],
+        "signed_impulse_mass": [
+          2.567592,
+          2.604025
+        ]
+      },
+      "reverse": {
+        "crossed": 127540,
+        "copies": 131072,
+        "detuning": "1/6",
+        "calculated_transfer": 0.9725162661,
+        "calculated_coefficient": 0.1620860443,
+        "calculated_mass": 6.1695626175,
+        "transfer_interval": [
+          0.967604,
+          0.978502
+        ],
+        "signed_impulse_coefficient": [
+          0.161267,
+          0.163084
+        ],
+        "signed_impulse_mass": [
+          6.131822,
+          6.200884
+        ]
+      },
+      "double": {
+        "crossed": 24463,
+        "copies": 131072,
+        "detuning": "7/6",
+        "calculated_transfer": 0.1874752504,
+        "calculated_coefficient": 0.2187211255,
+        "calculated_mass": 4.5720320695,
+        "transfer_interval": [
+          0.181188,
+          0.192087
+        ],
+        "signed_impulse_coefficient": [
+          0.211387,
+          0.224102
+        ],
+        "signed_impulse_mass": [
+          4.462268,
+          4.730658
+        ]
+      }
+    },
+    "13": {
+      "short_blank": {
+        "crossed": 509,
+        "copies": 1024,
+        "detuning": "-1/2",
+        "calculated_transfer": 0.4737387693,
+        "calculated_coefficient": -0.2368693846,
+        "calculated_mass": -4.2217359644,
+        "transfer_interval": [
+          0.435422,
+          0.558718
+        ],
+        "signed_impulse_coefficient": [
+          -0.279359,
+          -0.217711
+        ],
+        "signed_impulse_mass": [
+          -4.593236,
+          -3.579625
+        ]
+      },
+      "blank": {
+        "crossed": 101224,
+        "copies": 131072,
+        "detuning": "-1/2",
+        "calculated_transfer": 0.7728129695,
+        "calculated_coefficient": -0.3864064848,
+        "calculated_mass": -2.5879482862,
+        "transfer_interval": [
+          0.766828,
+          0.777727
+        ],
+        "signed_impulse_coefficient": [
+          -0.388864,
+          -0.383414
+        ],
+        "signed_impulse_mass": [
+          -2.608144,
+          -2.571597
+        ]
+      },
+      "reverse": {
+        "crossed": 127495,
+        "copies": 131072,
+        "detuning": "-1/6",
+        "calculated_transfer": 0.9725162661,
+        "calculated_coefficient": -0.1620860443,
+        "calculated_mass": -6.1695626175,
+        "transfer_interval": [
+          0.96726,
+          0.978159
+        ],
+        "signed_impulse_coefficient": [
+          -0.163027,
+          -0.16121
+        ],
+        "signed_impulse_mass": [
+          -6.203085,
+          -6.133974
+        ]
+      },
+      "double": {
+        "crossed": 24386,
+        "copies": 131072,
+        "detuning": "-7/6",
+        "calculated_transfer": 0.1874752504,
+        "calculated_coefficient": -0.2187211255,
+        "calculated_mass": -4.5720320695,
+        "transfer_interval": [
+          0.180601,
+          0.1915
+        ],
+        "signed_impulse_coefficient": [
+          -0.223416,
+          -0.210701
+        ],
+        "signed_impulse_mass": [
+          -4.746045,
+          -4.475957
+        ]
+      }
+    }
+  },
+  "held_stock_checks": [
+    {
+      "owner": 10,
+      "setting": "reverse",
+      "held_stock_count": 127420,
+      "transfer_interval": [
+        0.966688,
+        0.977587
+      ]
+    },
+    {
+      "owner": 13,
+      "setting": "reverse",
+      "held_stock_count": 127596,
+      "transfer_interval": [
+        0.968031,
+        0.97893
+      ]
+    },
+    {
+      "owner": 10,
+      "setting": "double",
+      "held_stock_count": 24351,
+      "transfer_interval": [
+        0.180334,
+        0.191233
+      ]
+    },
+    {
+      "owner": 13,
+      "setting": "double",
+      "held_stock_count": 24602,
+      "transfer_interval": [
+        0.182249,
+        0.193148
+      ]
+    }
+  ],
+  "changed_optical_control": {
+    "10": "Nonzero signal at a calibrated silent port",
+    "13": "Nonzero signal at a calibrated silent port"
+  }
+}
