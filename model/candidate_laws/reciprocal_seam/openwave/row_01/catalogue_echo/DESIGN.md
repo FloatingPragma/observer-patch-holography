@@ -20,3 +20,9 @@ An independent reader suggested a stronger inverse. Use the numerical histogram 
 ## Parent calibration without an additivity hypothesis
 
 The known ordered differences also permit a check with no product labels and **without using additivity**. Use the [separate parent and vacancy replay](../primitive_character/parent.mjs) to fix the parent compared with an empty station. Assume that the same response applies across these preparations. Keep every possible weak pair consistent with the support and the observed unequal responses. Check the opposite parent, a changed gain and the explicit nonadditive alternative. This is a retrospective cross-check on a different link.
+
+## Which operation rejects other shares?
+
+Run the released C++ producer on the smallest complete sphere, all 80 owners at Level 1, seed 2026120113, shot zero. The summary, code guard and intended responses are known. Require a byte-for-byte replay. Keep every material input, assigned coin, booked exchange and inverse fixed. At a common fourfold gain, try every split into nonnegative shares on the grid of twelfths. On a separate control put a half on every colour single. Which cases can the same records and flux arithmetic represent? Which does the original guard admit?
+
+In a temporary copy replace the guard's two weak equalities by the additive equation only. Keep the zero of the vacancy. Check every previously refused additive split on exactly the same owners. Require that both guards reject an unbalanced table. A mismatch with the original bytes, a changed set of bookings, a failure of reciprocity, Gauss changes or inverse checks, or any remaining obstruction to an additive half refutes the corresponding claim. This is a sensitivity test of the producer. No change is made to Reciprocal Seam or its archive.

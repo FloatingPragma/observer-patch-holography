@@ -4,7 +4,7 @@
 
 The distinction for [OW-01](https://github.com/openwave-labs/openwave/issues/783#issuecomment-7554634690) is how the model produces those receipts. Its [electric producer](../../../coupled/electric_run.cpp#L101-L105) requires a zero on one weak input and the same response on the other input and its parent. The comparison recovers this property without consulting that calibration. Explaining why the response has to take that form remains open. **Local Partial. Full credit on hold.**
 
-[Design](DESIGN.md) · [Acquisition](acquire.py) · [28 exchanges and hashes](panel.json) · [Decoder](evaluate.py) · [Results](verdict.json) · [Proof in Lean](Menu.lean) · [Tests](test_menu.py)
+[Design](DESIGN.md) · [Acquisition](acquire.py) · [28 exchanges and hashes](panel.json) · [Decoder](evaluate.py) · [Results](verdict.json) · [Proof in Lean](Menu.lean) · [Tests](test_menu.py) · [Which operation excludes halves?](PRODUCER.md)
 
 ## What the observers compare
 
@@ -57,7 +57,7 @@ A completed quiet service preserves each single. Full exchanges permute the stoc
 
 The last case uses the same raw integer resolution and parent as the released table. These alternatives are calculated by changing the electric assignment on the same material menu. The production loader rejects them. No altered reading is attributed to the archive. If differences can merge, rounding a split of −0.1 and −2.9 to the nearest raw unit can pass both questions. Substituting one duplicate setting for another can even make halves pass. Neither an uncontrolled sample's parity nor a finite precision near zero can establish an exact result.
 
-The [material phase comparison](../port_reference/routing/README.md) reproduces the two separate electric returns under one calibrated programme. The [unlabelled four-turn comparison](../primitive_character/README.md) establishes the exact integer alternatives, and the [partner test](../order_stabilizer/README.md) resolves two different silent directions. All three material records survive a change in electric shares. The [original admission review](https://github.com/openwave-labs/openwave/issues/723) asks for a unit that arises even though other values can be represented. Hiding the electric labels from the decoder cannot remove the assignment from the producer.
+The [material phase comparison](../port_reference/routing/README.md) reproduces the two separate electric returns under one calibrated programme. The [unlabelled four-turn comparison](../primitive_character/README.md) establishes the exact integer alternatives, and the [partner test](../order_stabilizer/README.md) resolves two different silent directions. All three material records survive a change in electric shares. The [original admission review](https://github.com/openwave-labs/openwave/issues/723) asks for a unit that arises even though other values can be represented. The [compiled Level 1 replay](PRODUCER.md) isolates this choice. In a temporary build, replacing the two weak calibration checks with conservation admits all thirteen tested splits, including halves. Every reciprocal and inverse check passes.
 
 ## Independent review
 
