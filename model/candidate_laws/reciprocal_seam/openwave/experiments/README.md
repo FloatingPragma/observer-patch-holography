@@ -6,6 +6,8 @@ An experiment ends in one of four ways. The link holds on its construction and d
 
 | Experiment | Rows | Outcome | Record |
 | --- | --- | --- | --- |
+| Which records accompany a change in area? | 19, 26 | A fifth load report removes a vacancy ambiguity. A compensated preparation moves the marked area at fixed accepted mean work with zero entropy slope in the complete load record. | [Five updates](enclosing_survey/SLOPES.md) |
+| Can light distinguish two nearly equal rotation errors? | 19, 26, 27 | Two conditional information prices and stress choices differ on light. A pulse relay distinguishes propagation senses. | [Prices, orbits and shear](enclosing_survey/PRICES.md) · [Moving receivers](../row_26/free_attraction/doppler/README.md) |
 | The mass inside two radii | 19, 26 | Two properly calibrated windows remove the internal second moment. The seven-owner source has different information prices across apertures. | [Enclosing mass](modular_monopole/README.md) |
 | A neutral probe and a pulse at the same receivers | 19, 26, 27 | Two error rates predict the material response. The other line reverses it. Light transfer stays fixed. | [Four signed sources](star_source/README.md) |
 | Pay for the charged signs | 19, 26 | A calibrated electric response has a square-root density dependence in the Gaussian comparison. Its proposed horizon normalization misses all three selected outer hydrogen speeds. | [Source population](screen_population/README.md) |
