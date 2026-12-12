@@ -1888,7 +1888,8 @@
                 "model/candidate_laws/reciprocal_seam/openwave/row_12/production_current/README.md",
                 "model/candidate_laws/reciprocal_seam/openwave/row_12/response_selection/README.md",
                 "model/candidate_laws/reciprocal_seam/openwave/row_12/three_regions/README.md",
-                "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/README.md"
+                "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/README.md",
+                "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/FEEDBACK.md"
               ],
               "demonstrated_measurement": {
                 "label": "Closed-loop electric character of a prepared colour stock at one third of the weak reference",
@@ -1965,6 +1966,12 @@
                   "label": "Both released preparations against every disconnected placement at fixed pair products",
                   "finding": "The neutral and positive preparations retain three identifiable groups at every subsequent field comparison. Their mean field work is 0.580543 and 0.593016. Every disconnected placement with the same pairwise charge products costs at least 0.596655 and 0.600238 respectively. Cheaper disconnected controls keep the individual frequencies and a strong coherent signal while changing products between groups.",
                   "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/README.md"
+                },
+                {
+                  "law": "Reciprocal Seam",
+                  "label": "Disconnection guided by measured charge",
+                  "finding": "Three successive charge readings guide a colour into a vacancy with lower mean field work in both preparations. Four sites are needed if chosen beforehand. This control permits one internal exchange before the exit. The strong exchange signal is lost. Some trials cost work and the field budget excludes the controller.",
+                  "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/FEEDBACK.md"
                 }
               ]
             },
@@ -2101,7 +2108,8 @@
                 "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/README.md",
                 "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_source/README.md",
                 "model/candidate_laws/reciprocal_seam/openwave/row_12/three_regions/README.md",
-                "model/candidate_laws/reciprocal_seam/particles/standard_model/weak_handedness/README.md"
+                "model/candidate_laws/reciprocal_seam/particles/standard_model/weak_handedness/README.md",
+                "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/FEEDBACK.md"
               ],
               "additional_comparisons": [
                 {
@@ -2193,6 +2201,12 @@
                   "label": "A weak contact on the same colour pairs",
                   "finding": "A single contact converts two weak singlets into a pair of doublet components on the same colour tips. A three-turn asymmetry also appears on a bare weak pair. Physical handedness and generation remain unresolved.",
                   "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/weak_handedness/README.md"
+                },
+                {
+                  "law": "Reciprocal Seam",
+                  "label": "Disconnection guided by measured charge",
+                  "finding": "Three successive charge readings guide a colour into a vacancy with lower mean field work in both preparations. Four sites are needed if chosen beforehand. This control permits one internal exchange before the exit. The strong exchange signal is lost. Some trials cost work and the field budget excludes the controller.",
+                  "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/FEEDBACK.md"
                 }
               ]
             },

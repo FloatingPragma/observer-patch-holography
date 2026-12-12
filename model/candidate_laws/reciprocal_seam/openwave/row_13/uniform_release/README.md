@@ -1,5 +1,7 @@
 # Three groups after release
 
+**[Guided separation](FEEDBACK.md).** Three successive charge readings guide a colour into a vacancy with lower mean field work in both preparations. Four sites are needed if chosen beforehand. This control permits one internal exchange before the exit. The strong exchange signal is lost. Some trials cost work and the field budget excludes the controller.
+
 Two commissioned preparations on the complete Level 1 sphere retain three identifiable groups at every subsequent recorded field comparison. One has charges $+2/3,-1/3,-1/3$ in some order and the other $+2/3,+2/3,-1/3$. In either case the measured mean field work is below that of **every disconnected placement preserving the pairwise charge products**. If those products can change, there are cheaper disconnected preparations, even ones that retain a strong coherent signal.
 
 [Plan](DESIGN.md) · [Programme](measure.py) · [Exact release records](readings.json) · [Check the chain](join.py) · [Independent replay and counterexamples](AUDIT.md)
