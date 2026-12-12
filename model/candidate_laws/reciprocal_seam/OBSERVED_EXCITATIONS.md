@@ -1,5 +1,17 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+## What can one receiver check before the source restarts?
+
+[Simulated comparisons and controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
+
+* [04 · Can the receiver finish before either opening resets?](openwave/row_04/receiver_first/README.md) Owners 52 and 56 finish their comparison first. The source can then restart without a pause. At count 20,857 the first pair’s two products of signs are 0.931306 and −0.068694 on vacuum. Their difference is one. With an added oscillator a wrong answer can register in a single trial. If 100,000 trials on each of 756 settings all pass, the simultaneous 99% lower bound on retention for the four addressed words exceeds 94.96% with exact instruments. These are predicted requirements. Material motion remains open.
+
+* [13 and 14 · Can a whole constituent move below the price of detaching it?](openwave/row_13/carried_groups/README.md) Keep six holders and their companion fixed. On two outcomes of layout A a second copy can take up the work of moving the other three together. Each of 411 detached placements changes the stationary bill by more than this account allows. This requires exact work conservation and a limited store. With booked exchanges a group can split in five rounds while mean field work stays below its starting value at each reading. General binding remains open.
+
+* [14 · Can work crossing the boundary weigh the nine?](openwave/row_14/boundary_recoil/README.md) On four matched comparisons the neutral nine carry at least 0.02255 more stationary field work in the calibrated units. The order survives every way of dividing shared bills that keeps both shares nondecreasing for a fixed direction. Including the exterior reverses the order on layout B. Over six records the flow through the ends and sides accounts for the directional change. An extra booked exchange is visible. The isolated rest masses remain unknown.
+
+* [23 · Does crossing the charge price change the interaction?](openwave/row_23/local_threshold/README.md) Using a raw clock beat as the work price misclassifies 25 of 325 comparisons. After calibration, changing the input from line 21 to 22 crosses the price of the cheapest opening preparation. Forward events on line 16 rise from 2.035 to 4.301 per million. The empty-field comparison already predicts that rise and the joint half turn at count 20,857. A control diverts half the higher events at the same mean work. These simulated rates give no independent change in coupling or mass threshold.
+
 **[28 · When is a return impossible?](openwave/row_28/record_ball/recovery/README.md)** One colour report prevents a balanced continuation. A later choice on that report changes observer 0’s electric mean by 1/6. At 38077 two closed launches reach [1360103636](openwave/row_28/record_ball/capacitor/beam/flight/README.md) on count two. [Changing the route](openwave/row_28/record_ball/capacitor/beam/range/README.md) can suppress a first arrival at equal work.
 
 ## What can neighbours learn from the same crossing?

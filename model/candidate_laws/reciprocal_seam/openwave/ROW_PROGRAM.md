@@ -1,5 +1,10 @@
 # Reciprocal Seam OpenWave row programme
 
+## Which shared premise could change the assessment?
+
+1. **04 and 23.** Use the [receiver before reset](row_04/receiver_first/README.md) on the [two resolved transitions](row_23/local_threshold/README.md). Separate work supplied at the opening from energy received after release. Check the lowest accessible charged preparation with a closed work account. Bound the detector error on the rare output using independently measured times and strengths. A local beat alone can give the wrong work.
+2. **13 and 14.** Keep the [narrow reference](row_13/carried_groups/README.md) but let the companion move. Test whether every detached result still changes the combined price when the fixed six retain their identities. Compare lost neutral members separately. On the same cases follow the [boundary work](row_14/boundary_recoil/README.md) of the companion and the nine. Test the regional ordering against an independent recoil measurement with a common calibration.
+
 ## Where can the next measurement discriminate?
 
 1. **04 and 23.** On the [same two active openings](row_04/two_returns/README.md), determine how much of the radiative comparison a receiver can make **before** either source is reset. Keep an uncontrolled reopening after the terminal choice as a control. Compare the measured joint phase with [bounded work readings](row_23/delayed_work/README.md) when the work reference comes from a local clock. A scale effect must survive this calibration.

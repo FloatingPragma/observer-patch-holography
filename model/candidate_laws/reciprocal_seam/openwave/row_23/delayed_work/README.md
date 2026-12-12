@@ -1,5 +1,7 @@
 # Can an almost perfect signal guarantee the work reading?
 
+**[Does crossing the charge price change the interaction?](../local_threshold/README.md)** Using a raw clock beat as the work price misclassifies 25 of 325 comparisons. After calibration, changing the input from line 21 to 22 crosses the price of the cheapest opening preparation. Forward events on line 16 rise from 2.035 to 4.301 per million. The empty-field comparison already predicts that rise and the joint half turn at count 20,857. A control diverts half the higher events at the same mean work. These simulated rates give no independent change in coupling or mass threshold.
+
 **A very rare burst can preserve every mean work bill and fake an increase of 18% to 55% in the strength inferred from squared bills.** A delayed choice between reading the arriving pulse and checking a single work threshold closes this loophole for a bounded comparison. On both ordinary openings this second comparison gives unit strength at all 26 scales.
 
 [Replay](study.py) · [Receipt](result.json) · [Independent checks](test_delayed.py) · [Source and timing](../private_transfer/README.md) · [Original energy test](../dressed_scale/README.md)

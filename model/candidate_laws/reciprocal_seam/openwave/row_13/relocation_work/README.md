@@ -1,5 +1,7 @@
 # Does losing the neutral member cost more than moving it?
 
+**[Can a whole constituent move below the price of detaching it?](../carried_groups/README.md)** Keep six holders and their companion fixed. On two outcomes of layout A a second copy can take up the work of moving the other three together. Each of 411 detached placements changes the stationary bill by more than this account allows. This requires exact work conservation and a limited store. With booked exchanges a group can split in five rounds while mean field work stays below its starting value at each reading. General binding remains open.
+
 **The field pays exactly zero on both routes once the choice is available.** The holders book the same directed contacts and the same number of active exchanges. Two reports three contacts apart distinguish the endings. A detector can arrange a payment on the loss result, but the records locate the payment in the detector.
 
 There is a second distinction. Require the three groups to remain identifiable after every round of disjoint exchanges at fixed charge locations. In the positive preparation no upper can change site. In the neutral preparation a spare upper can replace the departing one while every identification still passes. The difference follows from which records identify a group.

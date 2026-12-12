@@ -1,5 +1,7 @@
 # Can a direction carried by the field weigh the nine?
 
+**[Can work crossing the boundary weigh the nine?](../boundary_recoil/README.md)** On four matched comparisons the neutral nine carry at least 0.02255 more stationary field work in the calibrated units. The order survives every way of dividing shared bills that keeps both shares nondecreasing for a fixed direction. Including the exterior reverses the order on layout B. Over six records the flow through the ends and sides accounts for the directional change. An extra booked exchange is visible. The isolated rest masses remain unknown.
+
 **One pair can see the direction reverse.** After the ordinary openings, observers 52 and 56 read a directional correlation in the free signal. On the positive branch of A it goes from **−.004471 at count 455 to +.004471 at 1364**. On B the same test goes from +.006555 to −.006555. These are predictions on fresh copies with no movement scheduled after release.
 
 **A more general restriction.** On these eight released material alternatives with arbitrary transverse radiation, no signed direction can be both conserved by the calibrated step and odd under the record reversal below. This applies even to readings mixing different alternatives. A directional field comparison at a finite age is possible. Interpreting it as a conserved signed recoil on this chart fails.

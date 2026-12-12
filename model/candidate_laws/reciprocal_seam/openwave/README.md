@@ -1,5 +1,7 @@
 # Reciprocal Seam OpenWave research
 
+[04 · Can the receiver finish before either opening resets?](row_04/receiver_first/README.md) · [13 and 14 · Can a whole constituent move below the price of detaching it?](row_13/carried_groups/README.md) · [14 · Can work crossing the boundary weigh the nine?](row_14/boundary_recoil/README.md) · [23 · Does crossing the charge price change the interaction?](row_23/local_threshold/README.md)
+
 [04 · Can two ordinary openings produce a joint signal on their own?](row_04/two_returns/README.md) · [13 and 14 · Does losing the neutral member cost more than moving it?](row_13/relocation_work/README.md) · [14 · Can a direction carried by the field weigh the nine?](row_14/relative_motion/README.md) · [23 · Can a rare burst fool the work test?](row_23/delayed_work/README.md)
 
 [04 · Can the launch be public?](row_04/public_signal/README.md) · [13 and 14 · Can a neutral member leave without changing the field?](row_13/material_loss/README.md) · [14 · Can a second opening supply the missing mass reference?](row_14/independent_offset/README.md) · [23 · Can a relay pass every frequency test and lose the signal?](row_23/private_transfer/README.md)

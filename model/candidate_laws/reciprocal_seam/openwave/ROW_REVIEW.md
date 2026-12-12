@@ -1,5 +1,12 @@
 # What the 31 OpenWave grades measure
 
+## Which inferences survive a change of apparatus?
+
+* **04 · Demonstrated on radiation, expected ⚠️.** [Measure first](row_04/receiver_first/README.md) at 52–56. The two signed products recover the incoming comparison without holding a restored source. With a supplied oscillator the predicted all-pass requirement gives a simultaneous 99% lower bound above 94.40% for the four addressed words even with the specified residual correction of 0.0001. This remains conditional on calibration, sample outcomes and the selected law.
+* **13 · Partial, expected ⚠️.** [Carry a triple](row_13/carried_groups/README.md) against a narrow stationary reference on a second copy. For two outcomes of A, exact conservation rules out each detached placement while allowing one intact move. A booked split below the starting mean at every round exposes the importance of the exact account. Neither test closes the general loss channel.
+* **14 · Partial, expected 🚧.** [Account for both sides](row_14/boundary_recoil/README.md) of each shared contact. Neutral costs more on the nine for every monotone division in each direction on four preparations. Including the exterior can reverse the order. The local current needs side terms. No missing recoil or isolated rest energy is identified.
+* **23 · Partial, expected 🚧.** [Local clock and five charge comparisons](row_23/local_threshold/README.md) price an opening. Changing from line 21 to 22 crosses it. Empty-field probabilities explain both event rates and the predicted half turn. This supplies a detector of scale dependence and leaves an intrinsic onset open.
+
 ## What do the two returns, matched routes and directional controls establish?
 
 * **04 · Demonstrated on the radiative packet, expected ⚠️.** [Two local questions](row_04/two_returns/README.md) detect a joint signal at a wait fixed by the stationary work. Independent seam and face recurrence reproduced the signs. The simultaneous simulated lower bound on Bell-pair fidelity exceeds 95.40%. A separate radiation test requires a calibrated phase pointer and holding the restored opening out of service during detection. This adds no evidence for free motion of material stocks.
