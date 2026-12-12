@@ -1,0 +1,202 @@
+{
+ "run": "level202-r3000",
+ "release": "20261203-electric-seams-v1",
+ "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+ "chart_sha256": "7bbcf703f38dd5a5d26556cb51a6966464fdfc934407ff25dc902d7dd3281bca",
+ "trace_sha256": "a71b1a979ffde4db89ca52dccc89ef3e5367af75c05ffe04e9b40208066e6056",
+ "listeners": {
+  "51": [
+   1597173408,
+   1597173411
+  ],
+  "1": [
+   1597173328,
+   1597173456
+  ],
+  "52": [
+   1597173408,
+   1597173456
+  ],
+  "53": [
+   1597173408,
+   1597173584
+  ],
+  "105": [
+   1597173456,
+   1597173459
+  ]
+ },
+ "spectrum": {
+  "prime": 1000000007,
+  "near": {
+   "order": 50,
+   "determinant_mod_prime": 349625849,
+   "tested": 150
+  },
+  "far": {
+   "order": 50,
+   "determinant_mod_prime": 932398592,
+   "tested": 150
+  },
+  "every_other_far": {
+   "order": 50,
+   "determinant_mod_prime": 372742873,
+   "tested": 150
+  },
+  "switching": {
+   "order": 100,
+   "determinant_mod_prime": 261720398,
+   "tested": 200
+  },
+  "missed_by_fixed": 250
+ },
+ "clock": {
+  "near": [
+   -729,
+   2916,
+   -6057,
+   7536,
+   -6057,
+   2916,
+   -729
+  ],
+  "far": [
+   6561,
+   -34992,
+   95904,
+   -166338,
+   198871,
+   -166338,
+   95904,
+   -34992,
+   6561
+  ],
+  "centres": 2992,
+  "first_values": [
+   "-13841/19683",
+   "-18280/59049",
+   "535771/1594323",
+   "815042/1594323",
+   "-262813/14348907"
+  ],
+  "min_modulus": 0.000229343579,
+  "signs_sha256": "740b520643ee3171cee72d59c822cdc4e99cae35f7b460149ec838714ab2b56b",
+  "unique_100": 2893,
+  "unique_99": 2893,
+  "total_99": 2894,
+  "hidden_starts": [
+   137,
+   389
+  ],
+  "compare": {
+   "first_two": [
+    [
+     252,
+     0
+    ],
+    [
+     253,
+     1
+    ]
+   ],
+   "rate": "1",
+   "offset": "-252",
+   "held": 2199,
+   "missed": 0
+  },
+  "calibration": {
+   "first_two": [
+    [
+     1767,
+     -100
+    ],
+    [
+     1774,
+     -95
+    ]
+   ],
+   "rate": "5/7",
+   "offset": "-9535/7",
+   "held": 2199,
+   "missed": 0
+  },
+  "jump": {
+   "first_two": [
+    [
+     252,
+     0
+    ],
+    [
+     253,
+     1
+    ]
+   ],
+   "rate": "1",
+   "offset": "-252",
+   "held": 2199,
+   "missed": 1201
+  }
+ },
+ "replay": {
+  "appointments": 128,
+  "compared_contacts": 193,
+  "shots": {
+   "0": {
+    "clock_sightings": 21,
+    "sighting": {
+     "first": [
+      2,
+      3
+     ],
+     "at_later_sample": [
+      "-23/243",
+      "22/243",
+      "1/243"
+     ]
+    }
+   },
+   "17": {
+    "clock_sightings": 0,
+    "sighting": null
+   },
+   "40": {
+    "clock_sightings": 21,
+    "sighting": {
+     "first": [
+      2,
+      3
+     ],
+     "at_later_sample": [
+      "-23/243",
+      "22/243",
+      "1/243"
+     ]
+    }
+   },
+   "43": {
+    "clock_sightings": 21,
+    "sighting": {
+     "first": [
+      4,
+      5
+     ],
+     "at_later_sample": [
+      "-49/19683",
+      "16/6561",
+      "1/19683"
+     ]
+    }
+   }
+  },
+  "source": {
+   "edge": 71,
+   "footprint": 30004791520251,
+   "opening": -3,
+   "owners": [
+    1597173417,
+    1597173422
+   ]
+  },
+  "collider_sha256": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6"
+ }
+}
