@@ -1,5 +1,7 @@
 # What the observer's scale reads with the electric field attached
 
+Two [neutral markers](MARKER_TURN.md) give the first excited line of one negative lower the measured rotation probabilities of slow spin. The increment above a return to the donor is 0.3723 to 0.3746 neutral exchange units. Disconnecting the markers removes the increment and the turn sign. A neutral upper driving the same contacts gives the same increment.
+
 The [vacant receiver](STOCK_BALANCE.md) measures one addition relative to the average price of taking a stock from the donor. Twelve source settings give 39.986 to 40.014 exchange units with the stronger load contact. The neutral control gives the same interval. Two separated deliveries give 79.80 to 80.20 and two additions in the same receiver give 65.738 to 65.791.
 
 The [two charge patterns on the weighed line](GATEWAY_TURNS.md) reproduce all 120 signed turns when the observers pulse internal exchanges. A separate position reading resolves sixteen ports after starting from eight. The measured sign can come from controlled motion alone.

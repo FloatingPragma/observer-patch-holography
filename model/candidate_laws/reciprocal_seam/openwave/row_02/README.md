@@ -10,6 +10,8 @@
 
 [Split before delivery or after return](catalogue_balance/SUPPLIER.md). The receiver distinguishes the negative single from the original double while the entire measured field history agrees. This cancels the electric part of the comparison. The source still needs an independent energy reading against an empty receiver with the same neutral partner.
 
+With [two neutral markers at C](dressed_charge/MARKER_TURN.md), a stationary negative charge at B gives a turn sign and an energy increment of 0.3723 to 0.3746 exchange units above a return to A. This requires an added contact. The neutral control gives the same increment.
+
 The [vacant receiver and twelve donor settings](dressed_charge/STOCK_BALANCE.md) measure the first addition relative to the average donor price. The neutral control gives the same reading and halving the load contact halves it. A [finite proof](dressed_charge/StockBalance.lean) isolates the one common price that all these transfers leave undetermined.
 
 The [turn test on the retained lower](dressed_charge/GATEWAY_TURNS.md) gives the slow spin probabilities under controlled exchanges. Its position record rules out a passive permutation of ports for the same operation. The link to the observers’ own rotations remains open.
