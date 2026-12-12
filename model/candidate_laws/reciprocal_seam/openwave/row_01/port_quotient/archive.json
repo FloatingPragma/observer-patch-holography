@@ -1,0 +1,326 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r3000",
+  "seed": 2026120202,
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "kernel_sha256": "18e3153e4cdb4ee1e436a6807e6e43aa17cc34e5f7e7bee6fe30abab2518ebc1",
+  "tables_sha256": {
+    "rows.u8": "ac7fd5a465c7db7dba96cd9bba65faa86b1dd4cee0568c6dfcdf692f71af6317",
+    "core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b",
+    "ports.u8": "5f07ac87c246cc62f26a0b125177d05d791979f4dbe4ed4598cd91efe39578a9",
+    "keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+    "neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997"
+  },
+  "summary_sha256": "7c3146d2a161a46232ed1e37c3e68caa32a83ab7a130f6467454d699a5d6dacc",
+  "counts_sha256": "a69986ec5f8064c5199f7d46bb20cdf9b418180574fc591017bf7b5b896ff078",
+  "reporting_owners": 13504501,
+  "acquisitions": 2438364,
+  "selected": 989,
+  "axes": [
+    "active X,Y,Z",
+    "held X,Y,Z",
+    "total, raw opposite, corrected opposite"
+  ],
+  "formed_idle": [
+    [
+      [
+        98,
+        46,
+        56
+      ],
+      [
+        122,
+        70,
+        60
+      ],
+      [
+        110,
+        54,
+        58
+      ]
+    ],
+    [
+      [
+        91,
+        52,
+        43
+      ],
+      [
+        124,
+        73,
+        59
+      ],
+      [
+        110,
+        58,
+        56
+      ]
+    ],
+    [
+      [
+        108,
+        63,
+        53
+      ],
+      [
+        107,
+        81,
+        45
+      ],
+      [
+        119,
+        80,
+        119
+      ]
+    ]
+  ],
+  "by_route": {
+    "same": [
+      [
+        [
+          53,
+          21,
+          30
+        ],
+        [
+          62,
+          37,
+          31
+        ],
+        [
+          57,
+          27,
+          28
+        ]
+      ],
+      [
+        [
+          57,
+          32,
+          30
+        ],
+        [
+          72,
+          40,
+          38
+        ],
+        [
+          60,
+          30,
+          32
+        ]
+      ],
+      [
+        [
+          52,
+          39,
+          24
+        ],
+        [
+          61,
+          55,
+          26
+        ],
+        [
+          66,
+          43,
+          66
+        ]
+      ]
+    ],
+    "distinct": [
+      [
+        [
+          45,
+          25,
+          26
+        ],
+        [
+          60,
+          33,
+          29
+        ],
+        [
+          53,
+          27,
+          30
+        ]
+      ],
+      [
+        [
+          34,
+          20,
+          13
+        ],
+        [
+          52,
+          33,
+          21
+        ],
+        [
+          50,
+          28,
+          24
+        ]
+      ],
+      [
+        [
+          56,
+          24,
+          29
+        ],
+        [
+          46,
+          26,
+          19
+        ],
+        [
+          53,
+          37,
+          53
+        ]
+      ]
+    ]
+  },
+  "zz_columns": [
+    "total",
+    "corrected opposite"
+  ],
+  "zz_by_active_formation_mouth": [
+    [
+      19,
+      19
+    ],
+    [
+      14,
+      14
+    ],
+    [
+      21,
+      21
+    ],
+    [
+      21,
+      21
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      23,
+      23
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      21,
+      21
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "examples": "First core rows in dense order. Bits in active, partner order.",
+  "first": {
+    "same_XX": {
+      "dense_row": 720,
+      "source": 1430258384,
+      "partner": 1430258387,
+      "receiver": 1430258387,
+      "source_formation_slot": 1,
+      "source_formation_mouth": 3,
+      "return_slot": 1,
+      "chart": 30,
+      "raw": [
+        0,
+        1
+      ],
+      "corrected": [
+        1,
+        0
+      ],
+      "single_seam_id": 30004290775153
+    },
+    "same_ZZ": {
+      "dense_row": 149314,
+      "source": 1430420902,
+      "partner": 1430420903,
+      "receiver": 1430420903,
+      "source_formation_slot": 1,
+      "source_formation_mouth": 2,
+      "return_slot": 1,
+      "chart": 30,
+      "raw": [
+        1,
+        1
+      ],
+      "corrected": [
+        1,
+        0
+      ],
+      "single_seam_id": 30004291262707
+    },
+    "distinct_XX": {
+      "dense_row": 396306,
+      "source": 1430943962,
+      "partner": 1430943965,
+      "receiver": 1430943963,
+      "source_formation_slot": 2,
+      "source_formation_mouth": 0,
+      "return_slot": 1,
+      "chart": 30,
+      "raw": [
+        0,
+        0
+      ],
+      "corrected": [
+        1,
+        0
+      ],
+      "single_seam_id": 30004292831888
+    },
+    "distinct_ZZ": {
+      "dense_row": 562482,
+      "source": 1431203122,
+      "partner": 1431203134,
+      "receiver": 1431203123,
+      "source_formation_slot": 2,
+      "source_formation_mouth": 1,
+      "return_slot": 1,
+      "chart": 30,
+      "raw": [
+        0,
+        1
+      ],
+      "corrected": [
+        1,
+        0
+      ],
+      "single_seam_id": 30004293609368
+    }
+  },
+  "prior_footprint": {
+    "id": 30004708216267,
+    "source": 1569405422,
+    "partner": 1569405423,
+    "dense_row": 4869833,
+    "terminal_status": 7,
+    "catalogue_receipt_sha256": "c23583700db1a14a90e85156e5f78c477a9fc3deb7b63cb85d5f2c5f31ec40cd"
+  }
+}

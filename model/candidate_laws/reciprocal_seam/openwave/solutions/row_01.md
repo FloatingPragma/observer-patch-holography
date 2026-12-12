@@ -36,6 +36,23 @@ The same observation in an OPH universe:
   590 independent spatial periods of the radius-24 aperture agree with the signed winding count at ticks 0, 1 and 3
   ([spatial degree](../row_01/spatial-degree.json), [enclosing stations](../row_01/enclosing-stations.json)).
 
+## A check on the origin of the unit
+
+The [Level 202 comparison](../row_01/port_quotient/README.md) uses all
+989 idle pairs at radius 3,000. The receiver and the original partner
+agree with every copy. After correction, 119 of 119 Z pairs give opposite
+signs. A single primitive port with colour averaged out has weak readings
+0 and −1. Its predicted chance of opposite signs along Z is at most
+86.2%. Even one free common rotation of the actual formation mouths
+fails the count test. The deployed detector explicitly distinguishes
+the two Z labels. Every nonzero gap on that axis gives the same idle
+pair probabilities. [PortResponse.split](../row_01/port_quotient/PortResponse.lean)
+fixes the gap for a bracket-preserving identification with a surviving
+transverse response. Equating this material action and the parent’s
+real exposure to the electric action remains open. The [alternative
+continuous generators](../row_01/port_quotient/LIFTS.md) show why
+identical signed pulses and a colour third cannot fix it.
+
 ## The chain
 
 1. **proved.** Consensus normal form, `thm:confluence`
