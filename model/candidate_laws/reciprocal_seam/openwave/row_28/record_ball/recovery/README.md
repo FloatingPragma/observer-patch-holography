@@ -1,5 +1,7 @@
 # Can observer 0 recover a balanced report?
 
+[The electric pulse](vacuum/ray/transfer/README.md) can trigger a one-colour loss in a fixed terminal instrument. Mixing partners changes the loss at equal arrival rate.
+
 One [propagating signal](vacuum/ray/README.md) gives rank-one losses on a source charge. The [journal](vacuum/origins/README.md) tests whether new receipts give equal central intervals.
 
 [Four detector comparisons](vacuum/detector/README.md) force the interval for a fixed reader on two flagged copies. [Four clock ratios](vacuum/README.md) suffice under a different set of hypotheses. Both require the link to physical light and an independently measured duration.

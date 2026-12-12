@@ -1,5 +1,7 @@
 # Four clock comparisons can establish a local vacuum curvature
 
+[Two quiet clock contacts](ray/transfer/README.md) distinguish field counts zero through three on matched trials of the pulse assay. The proper time unit is open.
+
 Three additional tests compare [one propagating pulse](ray/README.md), [the journal at observer 0](origins/README.md) and [a thermal clock](temperature/README.md) with the physical premises.
 
 There is also a [four-input detector proof](detector/README.md) of the statistical interval. The [short central test](fast/README.md) checks exact integer clocks and the cost of making the interval small.

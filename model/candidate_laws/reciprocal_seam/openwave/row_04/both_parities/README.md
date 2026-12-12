@@ -1,5 +1,7 @@
 # Can one ordinary opening test every radiation line?
 
+**[Can a second material pair recover the signal?](../material_signal/README.md)** After 20,857 counts the second pair can recover a message about the first charge and its electric record. With one reported sign the simulated lower bound on recovery exceeds 97.13% at simultaneous 99% coverage under the stated calibration. Without the sign opposite phases look identical. The lower stays with its own pair. The three recorded birth sites also allow a simulated comparison with an extra report from the third pair.
+
 **[Can two source signs cover the silent address?](ADDRESSES.md)** Reverse the second opening privately and compare one sign at each source. A location silent in one preparation emits in the other. With the same flight process, exact work and fixed charge locations, two perfect signs fix the radiation and relative phases on all four outcomes. Revealing the starting side lets a controller evade both tests.
 
 **Yes, on each active movement record, with exact work conservation and an exact return.** The two source pairs need only their ordinary opening on vacuum. Owners 52 and 56 ask whether undoing the predicted radiation leaves any counts. A perfect comparison would fix the phase response on *every finite occupation*, even for a process leaving extra records. This is a conditional theorem. Finite sensitivity loses this reach.

@@ -1,5 +1,7 @@
 # Can a charge hide an interaction in phase alone?
 
+**[Can two charge prices predict the half point?](../charge_clock/README.md)** After one opening at 9–37 two charge prices predict where the change in field work falls to half its marked value. The crossing lies between 0.030 and 0.032 per record even when only even waits are sampled. Keeping the location record removes the change. This clock depends on the charges and the terminal return. An intrinsic change of strength remains open.
+
 **A signed electric reading detects a change that preserves every line count.** At 13 continuing records on the forward launch, 52–56 measure +.079761 when both charges move, relative to neither. The [work-preserving phase switch](../closed_price/README.md) gives +.106491. Changing only the sign of exactly two quanta gives +.068185. This second control even passes every vacuum and odd-sector comparison.
 
 **A stronger result uses 27 signed readings on one mixed probe for each charge word.** On this chart their exact values force the free rotation on every radiation input, including many quanta and coherent superpositions, under the stated conservation and address hypotheses. The comparison permits arbitrary occupation-dependent phases and unread records. No extra change in strength or onset appears. A one-step comparison at the receiver distinguishes both controls without a source reset or an incident line.

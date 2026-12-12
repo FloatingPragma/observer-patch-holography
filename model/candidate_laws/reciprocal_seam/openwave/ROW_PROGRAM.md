@@ -1,5 +1,10 @@
 # Reciprocal Seam OpenWave row programme
 
+## Can one receiver settle several prices?
+
+1. **13 and 14.** Use [the protected exchange](row_13/protected_route/README.md) to compare the own-clock records of one group across a real change of partners. Check holder 13 without pooling opening prices. Seek a [receiver work measurement](row_14/bare_reference/README.md) on that same preparation that bounds energy spread independently of the carried stock. Repeating a coherent return alone leaves an opposite mass order possible.
+2. **04 and 23.** Compare [one-sign delivery](row_04/material_signal/README.md) with [the charge clock](row_23/charge_clock/README.md). Use the same source with several independently priced receivers. Hold the source fixed while changing terminal price and delay. A scale that moves with the return apparatus cannot yet establish intrinsic running. To infer free material travel, follow the recovered information with a conserved charge or recoil record at a new owner.
+
 ## What could break the remaining ambiguities?
 
 1. **13 and 14.** Check [the first occupancy report](row_13/neutral_identity/README.md) without disclosing which opening occurred. Seek a common counter record that follows the same nine through release and prices the carrier. A [compensating register](row_14/stock_price/README.md) makes identical terminal readings compatible with opposite assigned mass orders. A comparison must fix its charge-dependent price independently or measure recoil of the same group.

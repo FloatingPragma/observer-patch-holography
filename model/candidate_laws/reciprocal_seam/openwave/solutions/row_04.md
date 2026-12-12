@@ -1,5 +1,7 @@
 # Row 04 · Particle stability (Derrick escape)
 
+**[Can a second material pair recover the signal?](../row_04/material_signal/README.md)** After 20,857 counts the second pair can recover a message about the first charge and its electric record. With one reported sign the simulated lower bound on recovery exceeds 97.13% at simultaneous 99% coverage under the stated calibration. Without the sign opposite phases look identical. The lower stays with its own pair. The three recorded birth sites also allow a simulated comparison with an extra report from the third pair.
+
 **[Can two source signs cover the silent address?](../row_04/both_parities/ADDRESSES.md)** Reverse the second opening privately and compare one sign at each source. A location silent in one preparation emits in the other. With the same flight process, exact work and fixed charge locations, two perfect signs fix the radiation and relative phases on all four outcomes. Revealing the starting side lets a controller evade both tests.
 
 **[Can one ordinary opening test every radiation line?](../row_04/both_parities/README.md)** Owners 52 and 56 choose when to stop. In 98,304 simulated trials the ordinary return missed zero times. A phase change preserved every line count but caused 3,415 misses. Under exact work and address preservation, a perfect return on a blank launch fixes the radiation response on each active movement pattern. Finite precision limits the inference. A phase common to a whole pattern can escape it.

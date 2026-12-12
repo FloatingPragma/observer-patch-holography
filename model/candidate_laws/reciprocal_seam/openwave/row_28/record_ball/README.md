@@ -1,5 +1,7 @@
 # A round geometry from three comparisons of colour records
 
+[A travelling field](recovery/vacuum/ray/transfer/README.md) drives the loss of one home colour in a follow-up. [Two clock responses](../horizon_response/README.md) and a calibrated loss of horizon entropy would determine the scale. A third clock setting rejects the tested assignment.
+
 [Archived counts](recovery/ports/cover/README.md) give one angular cover. [Two flagged arrivals](recovery/vacuum/ray/README.md) give a zero interval on a binary tag. The [journal comparison](recovery/vacuum/origins/README.md) and [thermal test](recovery/vacuum/temperature/README.md) check two proposed clocks.
 
 A [fixed detector](recovery/vacuum/detector/README.md) determines the whole local statistical interval up to scale. A [clock comparison](recovery/vacuum/README.md) gives an independent route if the same observers measure physical light and duration on this chart. [Two pulse readings](recovery/ports/turn/README.md) test the sky assignment.

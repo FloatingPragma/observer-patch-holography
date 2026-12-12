@@ -1,5 +1,7 @@
 # Can a receiver set the price of the stock itself?
 
+**[How much work could the receiver be hiding?](../bare_reference/README.md)** A pulse at 34–35 changes the weak label on 60.3956% of trials in either direction. If at least 95% of each final receiver energy distribution fits in one window of width 0.30, a neutral excess above 0.022254 follows under the stated calibration. The receiver window still needs measuring. A wider receiver can reverse the order while returning the same interference.
+
 Moving the balancing stock on the carried neutral and positive preparations fixes the **positive stationary field contribution** under the response conditions below. The neutral field contribution then exceeds it by **at least 0.177254**. The inference requires one comparison where a colour moves temporarily. Holding every member fixed throughout leaves a smaller lower bound of 0.136399.
 
 There is a separate ambiguity in extending this field comparison to the price of the stocks. Even the registered driven terminal probabilities admit a charge-compensated reading which leaves that ambiguity intact. A two-pulse comparison below would distinguish the prices given an independently calibrated receiver.

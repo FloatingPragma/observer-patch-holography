@@ -1,5 +1,7 @@
 # Does the same electric pulse give a null record?
 
+[One local stock exchange](transfer/README.md) can flag this pulse. The home reference forces just one lost colour when the flag uses only the chosen partner. Two separate contacts give local field counts.
+
 **Two successive reports of observer 1597173456 reject only one of the two possible charge records at the source.** Their loss tables have rank one separately and together. A receiver keeping both contacts can resolve that source one count earlier. The null result is exact for the named binary source record. The contrast depends on which fact is carried in the report.
 
 [Addresses and readings](record.json) · [Replay](read.py) · [Controls](test_ray.py) · [Two-copy comparison](../detector/README.md)
