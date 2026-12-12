@@ -1,5 +1,7 @@
 # Row 1 · Quantized electric charge
 
+**A neighbour can recover an unknown transfer without a list of allowed charges.** On the Level 202 catalogue, one field comparison and 15 local readings determine all 481 transfers. The former vacancies recorded 251 whole transfers and 230 zeros. Without the direct readings, equal halves at 18 contacts could escape every later free-field comparison. [Real-valued reconstruction](quiet_currents/README.md) · [Independent checks](quiet_currents/AUDIT.md) · [Why a difference can miss an offset](catalogue_pairs/README.md)
+
 **A field-work comparison resolves the whole unit at three contacts.** A separate parent exchange calibrates a zero without using the product readings. All twelve outcomes leave the field work unchanged there. Two halves would lower it by ⅛. [Three contacts](centered_work/README.md) · [Allowing unknown work costs](centered_work/WORK.md) · [Why the frame rotations do not fix the electric period](determinant_loop/README.md)
 
 **Can both products leave by the dark exit?** Observers send them through the same two routes in turn. Either passage can register that exit. Both together have probability zero. On sharp links two halves would give 3/8. This identifies one neutral product without choosing it. [Two-exit test](route_order/README.md) · [Independent review and filing decision](REVIEW_20261212.md)

@@ -151,6 +151,20 @@ Set the incident circulation using only the parent exchange and a parked copy. T
 
 ## The experiment
 
+**A quiet listener with no menu of charges.** On the radius-7,904 chart,
+1360103519 and 1360103517 compare opposite signed changes. The first
+reads +1/3. With every strict impulse allowed any real value, this
+fixes the change at 1360103513 to −3 in raw units. With a common
+complementary response and parent −3, [common_pair](../row_01/quiet_currents/Interval.lean)
+forces one whole charge and zero. A [wider check](../row_01/quiet_currents/README.md)
+recovers 450 transfers after one field comparison and resolves the rest
+with 15 local reports. The 481 vacancy readings give 251 whole transfers
+and 230 zeros. The [independent checks](../row_01/quiet_currents/AUDIT.md)
+explain why extending this result to every possible birth requires
+an independent derivation of the common response. A [comparison of two births](../row_01/catalogue_pairs/README.md)
+alone cancels a common offset. The [phase identities](../row_01/catalogue_pairs/SELECTION.md)
+are valid for unequal fractional responses as well.
+
 **Two archived panels.** With stock labels withheld, [14 exchanges at each end of the Level 202 catalogue](../row_01/catalogue_echo/README.md) give the same five groups of sizes 2, 2, 3, 3, 4. Only one magnitude occurs with both signs. [whole_from_counts](../row_01/catalogue_echo/Menu.lean) proves that these two count properties force the whole unit for additive products and arbitrary real colour responses. [whole_of_parent](../row_01/catalogue_echo/Parent.lean) uses the measured parent and the signed support in place of additivity. Both compare the same stock responses across sites. The seeded sharp preparation selects the ordered inputs. Neither proof needs a possible-charge grid. The labelled deliveries and inverses check the prediction on the release. These experiments establish the sharp shares needed for the disjoint-cut implication in link 8.
 
 **Which electric response does the material process require?** The [two partner reports](../row_01/order_stabilizer/README.md) each select a different rank-one null direction. The [pooled four-turn test](../row_01/primitive_character/README.md) has return 5/8. [whole_shares](../row_01/primitive_character/Whole.lean) proves the integral alternatives, including aliases, for sharp additive shares. A [routed test](../row_01/port_reference/routing/README.md) agrees separately on the two products. All material readings survive a change in the electric split. The register of weak assignments used at production supplies the equality with the electric result.
