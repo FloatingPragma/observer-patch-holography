@@ -2,6 +2,7 @@ import Mathlib.Data.Real.Basic
 import Mathlib.Logic.Relation
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
+import SourceLaw.ColourSingletGateway.ReaderIntegral
 
 /-!
 # Currents at colour-singlet gateways
