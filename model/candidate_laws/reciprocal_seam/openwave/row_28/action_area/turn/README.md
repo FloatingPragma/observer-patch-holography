@@ -1,5 +1,7 @@
 # What does a turn cost?
 
+The [normal light comparison](../../grain/README.md) gives distinct round trips for two interpretations that agree on all tangential actions in a uniform Maxwell layer.
+
 **The turn costs exactly the sum of its two legs on all 30 comparisons.**
 The two owners sharing a seam can therefore determine the shape and
 the electric calibration of their triangles under a specified local

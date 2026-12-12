@@ -1,5 +1,7 @@
 # OW-28 · What does the existing finite proof need?
 
+[Six stations](../common_cut/README.md) could certify an equator. The proposed timing rule fails across the Level 202 survey. [Two absolute releases](../dynamic_trace/README.md) would bypass the horizon identity on a qualified annulus.
+
 A [travelling gyroscope](../gyro/README.md) could supply an independent comparison on a supported sphere. Two speeds suffice. The Level 202 two-colour transport fails the full family of delayed laps even allowing unrecorded whole turns.
 
 [Two interior disks](../redistribution/pulse/DISK.md) could determine Λ and the unit of area together. A [clocked volume bound](../fixed_surface/README.md) tests ΛA = 12π even without round symmetry. Neither required physical survey is in hand.
