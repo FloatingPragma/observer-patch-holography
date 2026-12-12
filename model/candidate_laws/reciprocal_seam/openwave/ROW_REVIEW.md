@@ -1,5 +1,12 @@
 # What the 31 OpenWave grades measure
 
+## Which readings survive a change of apparatus?
+
+* **04 · Demonstrated for the radiative particle, expected ⚠️.** The [source comparison](row_04/source_resolve/README.md) distinguishes all six launches at 52–56 using the fixed compensators and a booked exchange after reception. The packet counts alone coincide. Unknown compensators restore an ambiguity. The source label gives no evidence for free transport of matter.
+* **13 · Partial, expected ⚠️.** [Controlled relocation](row_13/common_motion/README.md) preserves the joint signal within an average final work allowance of 1/150. After the first correction, mean transverse work exceeds 572,000 units. At this allowance [mixed trials](row_13/common_motion/MIXED.md) put the largest possible fraction of lost cores between 41.3754% and 42.2842% for neutral and between 92.2968% and 93.2805% for positive. These are ensemble constraints under supplied controls. Spontaneous binding remains open.
+* **14 · Partial, expected 🚧.** [Subtracting each group's response](row_14/common_response/README.md) leaves greater work variation for the neutral nine on every tested route. The ordinary mean reverses on 581 routes at full duty. The joint result tests scheduled motion. A free mass comparison remains open.
+* **23 · Partial, expected 🚧.** The [staggered comparison](row_23/scale_response/README.md) recovers opposite phases in opposite reading orders. Both frequency comparisons recover equal gains. The test detects an inserted increase and can miss a stationary change. The charged onset and intrinsic running remain open.
+
 ## What changes when the comparison moves?
 
 * **04 · Demonstrated for the radiative particle, expected ⚠️.** At [one distant contact](row_04/local_flight/README.md) two binary averages resolve the packet. The long coherent reader, its precision, the successful launch and the calibration remain conditions. Some sources look identical. This adds no claim about motion of charge.

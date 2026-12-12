@@ -1,5 +1,7 @@
 # Which charge placement costs least when a visitor comes closer?
 
+**[What changes when one pair reads a record later?](../scale_response/README.md)** Stagger two readings by one record. At six records the measured phase in the simulation changes from −0.017861 radians to +0.017861 when the order reverses. Reading together hides the effect. Both pair comparisons recover one relative strength across 26 frequencies. The detector catches a deliberately increasing strength. A change confined to stationary prices could escape this test.
+
 **At four of 66 addresses a different charge placement wins.** One reference gap and three incident field readings predict the winner. A second observer can reverse a real exchange in another pair and find the corresponding price jump. Keep the charge placement fixed or average over all first work reports and the extra response disappears.
 
 [Calculation](study.py) · [Reports](result.json) · [Independent checks](test_charge.py) · [Row target](../../solutions/row_23.md)

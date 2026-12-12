@@ -1,5 +1,7 @@
 # Can an intact signal move to another nine?
 
+**[Can all nine move together below the separation price?](../common_motion/README.md)** A controller moves all nine stocks in each preparation and retains the joint signal above 7.999999 of eight. With a mean increase of 1/150 in final field work, some splits fit but a population made entirely of splits does not. The controller uses millions of exchanges. On the connected routes, mean transverse work after the first correction exceeds 572,000 units. Mean final field work is below 0.6. This test leaves free motion and binding without the signal open.
+
 **On either tested launch, the original nine can score above 7.999999 out of eight after any free wait. Any other nine score at most five under exact isolated work conservation.** This holds even if the new nine are connected. It leaves a crucial ambiguity. A cost that pins the group to its launch sites can prevent a break without establishing an attraction among the constituents.
 
 On a separate path preparation, **five charge readings flag every opportunity for balanced work transfer**. Neither region acts under ordinary release. Their joint phase alone would miss even a successful transfer. [The permission comparison below](#does-the-second-region-trigger-a-transfer) gives the resolving records.

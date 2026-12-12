@@ -1,5 +1,7 @@
 # Can one distant electric contact count the packet?
 
+**[Which end sent the packet?](../source_resolve/README.md)** Three contacts give the same radiation count. With the balancing charges fixed, observers 52 and 56 use three yes-or-no readings and one scheduled exchange to identify all six launch directions. On successful trials the packet test gives at least 96.45% probability of just the predicted quantum. Changing the balancing charges can make two launches indistinguishable again.
+
 **Yes, if it can keep a coherent pointer through a long local readout.** On fresh simulated Level 1 copies, owners 52 and 56 use only their shared electric reading. After each nominated launch the two sign averages give at least **95.10%** probability of exactly one quantum in the predicted packet and none elsewhere. A thirteen-record stop gives at most **41.73%**.
 
 [Design](DESIGN.md) · [Predictions](result.json) · [Replay](local.py) · [Independent checks](test_local.py)
