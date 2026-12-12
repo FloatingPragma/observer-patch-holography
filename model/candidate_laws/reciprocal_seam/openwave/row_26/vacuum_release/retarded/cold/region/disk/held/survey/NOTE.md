@@ -47,11 +47,11 @@ The optical reading needs no numerical differentiation. A first-order displaceme
 
 Let $D=b\sigma_b-a\sigma_a$. With exact balance, an inward or zero radial release throughout the annulus requires $O\ge D/(8\pi\eta)$. If the static compact branch also gives $g=-\mu/R^2$ with the same $\mu=2J/(b^2-a^2)$, then $P=-J$ and **$O=2J$**. The weaker inequality requires neither vacuum pressure nor this value of the coupling.
 
-At period 384 the [independent disk replay](../smooth.json) gives area-equivalent blank radii 7.87556 and 15.35230 and slopes 252.2493 and 499.3087 nats per unit probability. The script counts the blank faces and restores the factor $\pi\sqrt6$ from the stored slopes. It obtains $D=5678.9314$ and $\eta J=225.9575$ at zero residual.
+At period 384 the [independent disk replay](../smooth.json) gives area-equivalent blank radii 8.15077 and 16.02010 and slopes 252.2493 and 499.3087 nats per unit probability. The script counts all 241 and 931 blank faces, including those whose oblique axial coordinates exceed the disk radius, and restores the factor $\pi\sqrt6$ from the stored slopes. It obtains $D=5942.9480$ and $\eta J=236.4624$ at zero residual.
 
-* An inward release requires $\eta O\ge225.9575$. Since $|O|\le 2b^3\max(|s|,|t|)$, some fractional optical slope has magnitude at least $0.0312231/\eta$ in any radial gauge.
-* Flat optics with exact balance instead requires $\max g\ge 4J/(b^4-a^4)=0.0174808/\eta$. This is outward.
-* Flat optics and nonpositive release together require $\max(|e_a|,|e_b|)\ge244.4879$ nats per unit probability in the ideal survey. For total additional error at most $q$ in the units of $D$, replace $D$ by $D-q$ in the lower bounds. All physical calibration, shape and interpolation errors must be included.
+* An inward release requires $\eta O\ge236.4624$. Since $|O|\le 2b^3\max(|s|,|t|)$, some fractional optical slope has magnitude at least $0.0287565/\eta$ in any radial gauge.
+* Flat optics with exact balance instead requires $\max g\ge 4J/(b^4-a^4)=0.0153916/\eta$. This is outward.
+* Flat optics and nonpositive release together require $\max(|e_a|,|e_b|)\ge245.8723$ nats per unit probability in the ideal survey. For total additional error at most $q$ in the units of $D$, replace $D$ by $D-q$ in the lower bounds. All physical calibration, shape and interpolation errors must be included.
 
 These are derivative thresholds. The [finite-probability limit](../NOTE.md) prevents reading them as the change on a typical occupied trial. No numerical $\eta$ has been selected.
 
@@ -81,7 +81,7 @@ Three comparison geometries enter the replay, with $\eta=1$ only for the unit co
 
 1. Set $h=\mu/R$, $x=0$, $\phi=-\mu/R$. It gives inward release and $O=2J$. A quadratic relabelling and a clock rescaling leave it unchanged.
 2. Set $h=\phi=\mu/R$, $x=\mu$. It gives the same $J$ with zero optical response and outward release. A clock ratio would distinguish this conformal change.
-3. Inside each strip take $h=x/R=\phi=A\,16y^2(1-y)^2$ with $y$ the fractional radial position. Even the clock changes at **every sampled station** vanish, while $J=3\int R^2\phi\,dR$ can be set to the required value. The period-384 control takes $\eta A=0.1354004$. Its acceleration changes sign inside each strip. This is why unresolved clock profiles can hide volume from a finite survey but cannot hide a uniformly inward branch when the full light channel is unchanged.
+3. Inside each strip take $h=x/R=\phi=A\,16y^2(1-y)^2$ with $y$ the fractional radial position. Even the clock changes at **every sampled station** vanish, while $J=3\int R^2\phi\,dR$ can be set to the required value. The period-384 control takes $\eta A=0.1242321$. Its acceleration changes sign inside each strip. This is why unresolved clock profiles can hide volume from a finite survey but cannot hide a uniformly inward branch when the full light channel is unchanged.
 
 This excludes a specified common interpretation of the completed-hold records. The candidate still needs a shared calibrated physical geometry, the appropriate regional entropy and an accounting of the controller and stress on that same construction. No direct measurement of a tiny final pull would be necessary if those premises implied the observer readings.
 

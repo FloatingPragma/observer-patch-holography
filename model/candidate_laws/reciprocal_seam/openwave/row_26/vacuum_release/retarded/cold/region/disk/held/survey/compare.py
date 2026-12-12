@@ -160,10 +160,11 @@ def analyzer(n, k, lag):
 
 
 def area_radius(k):
+    # The oblique lattice disk extends to 2k/√3 on either axial coordinate.
     count = sum(
         i * i + i * j + j * j <= k * k
-        for i in range(-k, k + 1)
-        for j in range(-k, k + 1)
+        for i in range(-2 * k, 2 * k + 1)
+        for j in range(-2 * k, 2 * k + 1)
     )
     return sqrt(count * sqrt(3) / (2 * pi))
 

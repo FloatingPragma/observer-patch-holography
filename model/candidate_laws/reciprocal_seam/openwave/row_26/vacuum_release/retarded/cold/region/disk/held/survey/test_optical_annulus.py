@@ -41,6 +41,9 @@ def test_hand_by_local_commutator():
 def test_mass_length_and_hidden_geometry():
     row = m.estimate(384)
     a, b = row["radii"]
+    np.testing.assert_allclose(
+        np.pi * np.square([a, b]) * 2 / np.sqrt(3), [241, 931], rtol=1e-13
+    )
     mu = row["eta_mass_length"]
     target = row["eta_area"]
     for key in ("inward", "moved", "hidden"):
@@ -50,8 +53,8 @@ def test_mass_length_and_hidden_geometry():
     assert row["inward"]["release"] < 0 and row["hidden"]["release"] > 0
     np.testing.assert_allclose(row["hidden"]["light"], 0, atol=1e-10)
     assert (
-        244 < row["min_entropy_error"] < 245
-        and 0.031 < row["eta_min_optical_max"] < 0.032
+        245 < row["min_entropy_error"] < 246
+        and 0.028 < row["eta_min_optical_max"] < 0.029
     )
     # Independent finite differentiation of the actual annular volume
     # minus the Euclidean volume with its two measured areas.
