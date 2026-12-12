@@ -1,5 +1,7 @@
 # Row 2 · Weighing a localized charged component
 
+[A four-chamber reference](dressed_charge/WEAK_REFERENCE.md) gives opposite predictions for two identical charged tags at the same clock price. Measuring the background first tests the sign without selecting the final pair jointly.
+
 [Weighing the donor and receiver in one scan](dressed_charge/WEAK_SETTLEMENT.md) gives 6.8278 to 6.8474 exchange units for the complete pair after the sender recovers its blank. Every endpoint field has the same squared price as at the start.
 
 [The minimum across all one-chamber inventories](dressed_charge/WEAK_MINIMUM.md) follows from 77 permutation classes. At B’s charge and load a calibrated current also distinguishes the two doublet copies at this price.
