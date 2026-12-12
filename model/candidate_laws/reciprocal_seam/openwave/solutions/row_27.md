@@ -1,6 +1,12 @@
 # Row 27 · Local metric effects
 
-**Partial on Reciprocal Seam · Expected 🚧.** A marked pulse meeting one charged loop arrives later and turns inward at 18 pitches. The delay reverses under a different filter. Exterior observations alone cannot distinguish this hold. Identify gravitational bending and a delay or clock shift on one geometry independently of the local scattering apparatus.
+**Partial on Reciprocal Seam · Expected 🚧.** Two local frequencies fall by 88 and 56 parts per million in one slow exchange test. Changing the source rate reverses one shift. A separate charged encounter turns and delays a pulse. Separate material timing and scattering from a gravitational delay or clock shift and light bending on one measured geometry.
+
+Both material clocks use the same local comparison count. Their frequency ratio changes. At resonance the receiver sees two lines. These are changes in the spectrum. In the two-marker experiment, accumulated hand phases predict the velocity, with no inference to an isolated frequency shift. [Two clock readings](../row_27/phase_source/stationary/dispersion/NOTE.md) · [Two marker hands](../row_26/vacuum_release/retarded/dispersion/NOTE.md) · [Finite response](../row_26/vacuum_release/retarded/dispersion/Action.lean)
+
+### Held magnetic field
+
+A marked pulse meeting one charged loop arrives later and turns inward at 18 pitches. The delay reverses under a different filter. Exterior observations alone cannot distinguish this hold. Identify gravitational bending and a delay or clock shift on one geometry independently of the local scattering apparatus.
 
 In the 280-count filter the centroid shifts by 0.00001845 comparisons and the angle by 1.165 microradians. Source reversal retains the effect. Moving the encounter off the magnetic pattern removes it. A finite proof extends the null to adaptive exterior instruments commuting with the held displacement. [Held field and pulse](../row_27/phase_source/stationary/held/NOTE.md) · [Adaptive comparison](../row_26/vacuum_release/retarded/cold/region/disk/held/Capacity.lean) · [Source work](../row_26/vacuum_release/retarded/cold/region/disk/held/loop/NOTE.md)
 
@@ -139,6 +145,8 @@ delivered signal with their local radial markers and find `4μ/b_ray`. Each stat
 
 ## The chain
 
+The [two-clock experiment](../row_27/phase_source/stationary/dispersion/NOTE.md) predicts two stationary material spectra under the stated slow-exposure limit. The [marker experiment](../row_26/vacuum_release/retarded/dispersion/NOTE.md) instead measures two finite phase responses and predicts release from them. A common lapse cannot by itself change the ratio of frequencies at one station.
+
 The [held source identity](../row_26/vacuum_release/retarded/cold/region/disk/held/loop/NOTE.md) and [induction](../row_26/vacuum_release/retarded/cold/region/disk/held/Capacity.lean) give equal probabilities for every adaptive exterior history under the specified commutation conditions. The [loop](../row_27/phase_source/stationary/held/NOTE.md) enters the support and the receiver can distinguish the source. This identifies one material contribution to timing and direction.
 
 The [triangle test](../row_27/phase_source/stationary/direct/triangle/NOTE.md) uses exactly the spatial pulse preparation of OW-26. Its signed response is independent of source work under the linear field step. The optical curvature of the ordinary spherical vacuum exterior gives a strict angle deficit on a convex equatorial patch. This excludes identifying the entire free cone with that optical cone. It does not assign a static mass to the pulse.
@@ -262,6 +270,8 @@ complete spheres of Levels 3 to 8. None of the six gates is closed on the law's 
 | The optical coefficient `γ = 1` | `gravity-clock-deflection-nonidentifiability`, Partial | Follows from link 6. A lapse alone does not fix it. Light of the declared construction bends past no source on this law, so no `γ` is read | Not addressed |
 
 ## The experiment
+
+**Change the source frequency.** At the same receiver, four samples of a line predict three held readings. Changing the source opening reverses one [clock shift](../row_27/phase_source/stationary/dispersion/readings.json). The optical bearing of a pulse experiencing a common metric remains to be established.
 
 **Move the encounter.** The [same loop](../row_27/phase_source/stationary/held/NOTE.md) outside the support sees the pilot with no source contrast. Change the filter on the original encounter to reverse the time shift.
 

@@ -1,6 +1,12 @@
 # Fixed-volume gravity test at observer 13
 
-**Partial on Reciprocal Seam · Expected 🚧.** Returning currents hold a compact magnetic pattern. Two disks recover the free phase energy within 2.62% for every drive on 37 faces. A fixed receiver budget gives exact first-order entropy balance. Identify the balance at fixed proper volume, the total stress including supports and a common acceleration between weighed bodies. Derive G without fitting.
+**Partial on Reciprocal Seam · Expected 🚧.** Two identical markers respond inward in all 15 settings. The joint phase predicts their initial velocity changes within 0.0014%. Swapping one marker’s connections reverses its response at unchanged work and recoil. Establish a common inverse-square acceleration of freely moving masses independent of the marker controls. Derive G without fitting.
+
+Both colour markers remain in place during the drive. After it, the timing difference between two hands predicts the velocity of a released marker. The leading inverse-square term has a calculated coefficient for this apparatus. At the nearest setting and longest wait, the full signal is 12.51 times that estimate. A separate mobile neutral band has positive translation mobility and zero static electric stiffness. [Two markers](../row_26/vacuum_release/retarded/dispersion/NOTE.md) · [Mobile group](../row_26/vacuum_release/retarded/dispersion/recoil/NOTE.md) · [Static interaction](../row_26/vacuum_release/retarded/dispersion/lattice/NOTE.md) · [Two material lines](../row_27/phase_source/stationary/dispersion/NOTE.md)
+
+### Held magnetic field
+
+Returning currents hold a compact magnetic pattern. Two disks recover the free phase energy within 2.62% for every drive on 37 faces. A fixed receiver budget gives exact first-order entropy balance. Identify the balance at fixed proper volume, the total stress including supports and a common acceleration between weighed bodies. Derive G without fitting.
 
 On the central drive the stored work and the held phase magnitude are 3.5. Releasing the field gives phase energy 4.08267. A smooth drive reduces that difference to 0.34% at width 15. The holding current cancels the measured outward pressure. Changing the message budget changes the inferred area, and the free pilot fails a necessary volume test. [Capacity and volume](../row_26/vacuum_release/retarded/cold/region/disk/held/NOTE.md) · [Stationary source](../row_26/vacuum_release/retarded/cold/region/disk/held/loop/NOTE.md) · [Pressure](../row_26/vacuum_release/retarded/cold/region/disk/held/stress/NOTE.md) · [Same source and light](../row_27/phase_source/stationary/held/NOTE.md)
 

@@ -1,6 +1,12 @@
 # Can a switched source delay or deflect another observer’s signal?
 
-**Partial on Reciprocal Seam · Expected 🚧.** A marked pulse meeting one charged loop arrives later and turns inward at 18 pitches. The delay reverses under a different filter. Exterior observations alone cannot distinguish this hold. Identify gravitational bending and a delay or clock shift on one geometry independently of the local scattering apparatus.
+**Partial on Reciprocal Seam · Expected 🚧.** Two local frequencies fall by 88 and 56 parts per million in one slow exchange test. Changing the source rate reverses one shift. A separate charged encounter turns and delays a pulse. Separate material timing and scattering from a gravitational delay or clock shift and light bending on one measured geometry.
+
+Both material clocks use the same local comparison count. Their frequency ratio changes. At resonance the receiver sees two lines. These are changes in the spectrum. In the two-marker experiment, accumulated hand phases predict the velocity, with no inference to an isolated frequency shift. [Two clock readings](../row_27/phase_source/stationary/dispersion/NOTE.md) · [Two marker hands](../row_26/vacuum_release/retarded/dispersion/NOTE.md) · [Finite response](../row_26/vacuum_release/retarded/dispersion/Action.lean)
+
+### Held magnetic field
+
+A marked pulse meeting one charged loop arrives later and turns inward at 18 pitches. The delay reverses under a different filter. Exterior observations alone cannot distinguish this hold. Identify gravitational bending and a delay or clock shift on one geometry independently of the local scattering apparatus.
 
 In the 280-count filter the centroid shifts by 0.00001845 comparisons and the angle by 1.165 microradians. Source reversal retains the effect. Moving the encounter off the magnetic pattern removes it. A finite proof extends the null to adaptive exterior instruments commuting with the held displacement. [Held field and pulse](../row_27/phase_source/stationary/held/NOTE.md) · [Adaptive comparison](../row_26/vacuum_release/retarded/cold/region/disk/held/Capacity.lean) · [Source work](../row_26/vacuum_release/retarded/cold/region/disk/held/loop/NOTE.md)
 
