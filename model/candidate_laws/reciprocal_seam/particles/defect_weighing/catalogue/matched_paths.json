@@ -1,0 +1,145 @@
+{
+  "run": "level202-r7904",
+  "release": "20261203-electric-seams-v1",
+  "run_manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "catalogue_sha256": "288263d7ac90aeccaa828def34a8ed7deef9c4886a909f983947e0ce71854f86",
+  "detail_sha256": "efa73a415d730c4f7def67f48eb9892ce2fee6943eee0050e9aefcae31cd9d9d",
+  "detail_footprints": 8192,
+  "address_base": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529355951472640",
+  "selection": "Two-seam interior-mark paths, one delivery with complete contour coverage and lower Z",
+  "selection_count": 7,
+  "matching_issuer_and_contour": [
+    {
+      "component_id": 79044080555326,
+      "class_id": 2,
+      "site_work_gaps": 2,
+      "bond_work_half_gaps": 3,
+      "source_offset": 1360185108,
+      "partner_offset": 1360185288,
+      "receiver_offset": 1360185111,
+      "source_seam_slot": 2,
+      "source_route_slot": 1,
+      "receiver_slot": 2,
+      "outcome": "shared_only",
+      "sharp_issuer_thirds": -3,
+      "seams": [
+        {
+          "first_offset": 1360185108,
+          "second_offset": 1360185288,
+          "first_slot": 2,
+          "second_slot": 0,
+          "first_initial_charge_thirds": -3,
+          "first_settled_charge_thirds": -3,
+          "second_initial_charge_thirds": 0,
+          "second_settled_charge_thirds": 0,
+          "first_primary_flux_thirds": 0,
+          "second_primary_flux_thirds": 0,
+          "bond_work_half_gaps": 1
+        },
+        {
+          "first_offset": 1360185289,
+          "second_offset": 1360185291,
+          "first_slot": 1,
+          "second_slot": 0,
+          "first_initial_charge_thirds": 0,
+          "first_settled_charge_thirds": 0,
+          "second_initial_charge_thirds": -3,
+          "second_settled_charge_thirds": -3,
+          "first_primary_flux_thirds": 0,
+          "second_primary_flux_thirds": 0,
+          "bond_work_half_gaps": 2
+        }
+      ],
+      "strict_field_energy": 0.0,
+      "whole_rest_mass": null
+    },
+    {
+      "component_id": 79044080132485,
+      "class_id": 2,
+      "site_work_gaps": 2,
+      "bond_work_half_gaps": 3,
+      "source_offset": 1360044161,
+      "partner_offset": 1360056386,
+      "receiver_offset": 1360044163,
+      "source_seam_slot": 2,
+      "source_route_slot": 1,
+      "receiver_slot": 0,
+      "outcome": "shared_only",
+      "sharp_issuer_thirds": -3,
+      "seams": [
+        {
+          "first_offset": 1360044161,
+          "second_offset": 1360056386,
+          "first_slot": 2,
+          "second_slot": 0,
+          "first_initial_charge_thirds": 0,
+          "first_settled_charge_thirds": -3,
+          "second_initial_charge_thirds": -3,
+          "second_settled_charge_thirds": 0,
+          "first_primary_flux_thirds": -3,
+          "second_primary_flux_thirds": 3,
+          "bond_work_half_gaps": 1
+        },
+        {
+          "first_offset": 1360044166,
+          "second_offset": 1360044172,
+          "first_slot": 2,
+          "second_slot": 0,
+          "first_initial_charge_thirds": 0,
+          "first_settled_charge_thirds": 0,
+          "second_initial_charge_thirds": -3,
+          "second_settled_charge_thirds": -3,
+          "first_primary_flux_thirds": 0,
+          "second_primary_flux_thirds": 0,
+          "bond_work_half_gaps": 2
+        }
+      ],
+      "strict_field_energy": 0.5,
+      "whole_rest_mass": null
+    },
+    {
+      "component_id": 79044077652688,
+      "class_id": 2,
+      "site_work_gaps": 2,
+      "bond_work_half_gaps": 3,
+      "source_offset": 1359217562,
+      "partner_offset": 1359217565,
+      "receiver_offset": 1359217563,
+      "source_seam_slot": 2,
+      "source_route_slot": 1,
+      "receiver_slot": 1,
+      "outcome": "shared_only",
+      "sharp_issuer_thirds": -3,
+      "seams": [
+        {
+          "first_offset": 1359217562,
+          "second_offset": 1359217565,
+          "first_slot": 2,
+          "second_slot": 0,
+          "first_initial_charge_thirds": 0,
+          "first_settled_charge_thirds": -3,
+          "second_initial_charge_thirds": -3,
+          "second_settled_charge_thirds": 0,
+          "first_primary_flux_thirds": -3,
+          "second_primary_flux_thirds": 3,
+          "bond_work_half_gaps": 2
+        },
+        {
+          "first_offset": 1359217585,
+          "second_offset": 1359217596,
+          "first_slot": 0,
+          "second_slot": 2,
+          "first_initial_charge_thirds": -3,
+          "first_settled_charge_thirds": 0,
+          "second_initial_charge_thirds": 0,
+          "second_settled_charge_thirds": -3,
+          "first_primary_flux_thirds": 3,
+          "second_primary_flux_thirds": -3,
+          "bond_work_half_gaps": 1
+        }
+      ],
+      "strict_field_energy": 1.0,
+      "whole_rest_mass": null
+    }
+  ]
+}

@@ -79,3 +79,19 @@ From this directory, run the following with the current LDC checkout next to RER
 python3 -B register.py --lookup level202-r7904 79044382025234
 python3 -B register.py --verify
 ```
+
+### Does one shape fix the electric energy?
+
+In the first 8,192 complete footprints of the radius-7,904 catalogue, seven two-seam paths with a marked interior face have one third-receiver delivery with complete contour coverage and a lower Z reading. All seven fall in signed class 2. Their site and bond meters assign two gaps and three half-gaps respectively. Two footprints carry zero primary electric energy, four carry ½ and one carries 1 field unit.
+
+Three of these paths also agree on the contour comparison (`shared_only`) and the settled issuer charge (−e on the separate sharp preparation). Here are the first-facing readings in order of increasing native endpoint offset. Each reciprocal peer recorded the opposite change. The three paths exhaust the energies possible on two strict seams in this release.
+
+| Footprint | Issuer offset | Receiver offset | First ends in thirds of e | U in field units |
+| --- | ---: | ---: | --- | ---: |
+| [79044080555326](https://ldc.floatingpragma.ai/catalogue.html?run=level202-r7904&id=79044080555326) | 1360185108 | 1360185111 | 0, 0 | 0 |
+| [79044080132485](https://ldc.floatingpragma.ai/catalogue.html?run=level202-r7904&id=79044080132485) | 1360044161 | 1360044163 | −3, 0 | ½ |
+| [79044077652688](https://ldc.floatingpragma.ai/catalogue.html?run=level202-r7904&id=79044077652688) | 1359217562 | 1359217563 | −3, +3 | 1 |
+
+This comparison distinguishes the electric contribution even when a structural label, both work assignments and the receiver readings above agree. It gives no ordering of rest masses. The selection is a finite counterexample to a unique assignment from those readings. Frequencies for the entire cut require the [full catalogue comparison](https://ldc.floatingpragma.ai/catalogue.html?run=level202-r7904&seams=2).
+
+Run `python3 -B matched_paths.py --verify` here to check the [endpoint and receiver records](matched_paths.json) against the [signed shard](matched_paths.py). The acquisition manifest SHA-256 is `c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac`.
