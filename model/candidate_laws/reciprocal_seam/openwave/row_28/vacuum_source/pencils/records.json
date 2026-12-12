@@ -1,0 +1,175 @@
+{
+  "replay": {
+    "law": "Reciprocal Seam v3",
+    "owners": 80,
+    "hashes": {
+      "material-ray-readings.npz": "c1ddc88777aa9a79037322855255a4000128e22b5e24d188f95e094baf2d00bf",
+      "boundary-survey-records.npz": "81b4fd71fe848f60c6c093c2c1a1e569bb08cec6e8d54d75f4b9d56f7259eaae"
+    },
+    "matched_independent_rays": 13,
+    "clocked_receivers": [],
+    "optical_triangles": [
+      {
+        "from_owners": [
+          14,
+          34,
+          74
+        ],
+        "to_owners": [
+          15,
+          35,
+          75
+        ],
+        "sender_sides": [
+          3.0,
+          4.0,
+          3.0
+        ],
+        "receiver_sides": [
+          3.0,
+          4.0,
+          3.0
+        ],
+        "squared_area_ratio": "1"
+      },
+      {
+        "from_owners": [
+          34,
+          52,
+          69
+        ],
+        "to_owners": [
+          35,
+          55,
+          71
+        ],
+        "sender_sides": [
+          4.0,
+          3.0,
+          4.0
+        ],
+        "receiver_sides": [
+          4.0,
+          3.0,
+          5.0
+        ],
+        "squared_area_ratio": "64/55"
+      },
+      {
+        "from_owners": [
+          34,
+          52,
+          74
+        ],
+        "to_owners": [
+          35,
+          55,
+          75
+        ],
+        "sender_sides": [
+          4.0,
+          3.0,
+          5.0
+        ],
+        "receiver_sides": [
+          4.0,
+          3.0,
+          3.0
+        ],
+        "squared_area_ratio": "5/9"
+      },
+      {
+        "from_owners": [
+          58,
+          60,
+          76
+        ],
+        "to_owners": [
+          59,
+          63,
+          79
+        ],
+        "sender_sides": [
+          4.0,
+          1.0,
+          4.0
+        ],
+        "receiver_sides": [
+          4.0,
+          3.0,
+          4.0
+        ],
+        "squared_area_ratio": "55/7"
+      }
+    ]
+  },
+  "electric": {
+    "release": "20261203-electric-seams-v1",
+    "manifests": {
+      "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+    },
+    "normalized_matrices": [
+      [
+        [
+          "6",
+          "0"
+        ],
+        [
+          "0",
+          "6"
+        ]
+      ],
+      [
+        [
+          "64/45",
+          "-8/45"
+        ],
+        [
+          "-8/45",
+          "431/270"
+        ]
+      ],
+      [
+        [
+          "-8162/2025",
+          "-997/4050"
+        ],
+        [
+          "-997/4050",
+          "-70147/18225"
+        ]
+      ],
+      [
+        [
+          "-6609353/1093500",
+          "2318/91125"
+        ],
+        [
+          "2318/91125",
+          "-245650997/39366000"
+        ]
+      ]
+    ],
+    "first_determinants": [
+      "36",
+      "544/243",
+      "91248527/5904900",
+      "12988530397601/344373768000"
+    ],
+    "skew_determinant": "192073623491/25104847687200",
+    "per_entry_error": "1/1000000",
+    "determinant_error_ceiling_millionths": 4033
+  },
+  "constructed_controls": {
+    "flat_free_shear": [
+      "1",
+      "9/8",
+      "1"
+    ],
+    "product_oblique_area_ratio_bounds": [
+      "15202033287257/16314697265625",
+      "90784642537371451307/97429332733154296875"
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+# Three electric loops and an independent magnetic cost
+
+Can observer 0's own three incident face circuits determine both angular and radial coefficients of a constant-curvature metric? Take all three incident, nonzero c2 loops on the complete Level 2 chart. The rest of the chart forms a fourth group. Compare rank with all other homes in this component. Repeat the original one-loop readout in each direction and use the cross readings to infer four areas without the area census as input. Check if the inverse matrix predicts a separate magnetic preparation and its energy, including a redistribution inside the complement that preserves its total flux. Treat the observer's accessible area as a variable only where independently justified.
+
+For a second check, ask the same instruments for one-step electric returns. Compare the actual readings with a change of adjacency at fixed total weights. A kinetic response insensitive to this change cannot establish a light time without another implication. Keep the flux cost, geometry of group shares, proper distance, time symmetry and reference stress as separate questions.

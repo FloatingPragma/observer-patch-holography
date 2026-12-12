@@ -1,5 +1,7 @@
 # Row 01 · Charge quantization
 
+[Can a yes-or-no question reveal a whole charge?](../row_01/original_flag/README.md) On Level 1 observers 1 and 3 compare their link with its opening value. They use the answer privately for two phase pulses. The chance of the original formation answer falls from one to zero. A drop forces one silent and one whole transfer when the binary comparison has just those two readings and is independent of origin, units and orientation. With one extra reading even quarters can produce the drop. The charge table still fixes which result the registered comparison gives.
+
 [Can a finite reference hide a charge transfer?](../experiments/charge_identifiability/README.md) Two independent neutral changes of inventory could separate the competing additive charge assignments. The tested material operations supply neither. For a success that consumes one count bin from a finite bank, a returned bank has a detectable change even if only successful runs count. With three bins and half the trials successful, the change is at least 1/6 in probability. Count or independently calibrate the reference before inferring charge.
 
 On the enrolled path 2–5–7, two contacts acting together return the middle stock to its original state while the endpoints undergo a coherent partial exchange. The probability of exchanging two different endpoint colours is three quarters. [Can two separated colour stocks interact through a neighbour?](../row_22/endpoint_exchange/README.md)

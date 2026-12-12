@@ -1,0 +1,132 @@
+{
+  "counters_sha256": "7b82811b067c4c891a203b9417f83adbc4c6d2c4906e593609714b66226a0bac",
+  "response_grid": 1000000,
+  "cases": {
+    "registered-pentagon-0.2": {
+      "corners": 688,
+      "responses": {
+        "side": [
+          652674,
+          882991
+        ],
+        "along": [
+          660941,
+          830451
+        ],
+        "sum": [
+          593398,
+          832574
+        ],
+        "difference": [
+          691412,
+          883836
+        ]
+      }
+    },
+    "registered-pentagon-0.3": {
+      "corners": 1267,
+      "responses": {
+        "side": [
+          529872,
+          881973
+        ],
+        "along": [
+          691622,
+          957559
+        ],
+        "sum": [
+          565590,
+          901247
+        ],
+        "difference": [
+          651024,
+          944940
+        ]
+      }
+    },
+    "registered-generic_1-0.2": {
+      "corners": 777,
+      "responses": {
+        "side": [
+          717292,
+          901070
+        ],
+        "along": [
+          664630,
+          874285
+        ],
+        "sum": [
+          692255,
+          915805
+        ],
+        "difference": [
+          670051,
+          863946
+        ]
+      }
+    },
+    "registered-generic_1-0.3": {
+      "corners": 1124,
+      "responses": {
+        "side": [
+          704690,
+          869706
+        ],
+        "along": [
+          603438,
+          821040
+        ],
+        "sum": [
+          666685,
+          859725
+        ],
+        "difference": [
+          637555,
+          835520
+        ]
+      }
+    },
+    "full-pentagon-0.2": {
+      "corners": 755,
+      "responses": {
+        "side": [
+          848985,
+          891227
+        ],
+        "along": [
+          848887,
+          891228
+        ],
+        "sum": [
+          847402,
+          891551
+        ],
+        "difference": [
+          847401,
+          891551
+        ]
+      }
+    },
+    "full-pentagon-0.3": {
+      "corners": 1140,
+      "responses": {
+        "side": [
+          767613,
+          883549
+        ],
+        "along": [
+          767627,
+          883549
+        ],
+        "sum": [
+          771399,
+          883206
+        ],
+        "difference": [
+          771719,
+          882930
+        ]
+      }
+    }
+  }
+}

@@ -2,6 +2,8 @@
 
 Observer 59 and neighbour 58 compare their first material exchange. What can they tell a receiver far away? On prepared copies they can predict how much of the sphere's light response the receiver group will lose on average. The same test works at 22 and 28. **One of the work readings alone gives an incorrect prediction even with perfect precision.** The second tells the observers how often the participating contact is the last link left. A loop of light cannot circulate through that link.
 
+**Compare the same two flashes.** [Two material hands](hands/NOTE.md) give the same interval after electrical calibration. A [two-boundary test](lapse/NOTE.md) predicts a static clock ratio from proper and optical areas on those boundaries. The existing measurements give the wrong sign for one far-reference identification. A [rotation test](rays/NOTE.md) also reverses the relative delay and turn in a periodic continuation.
+
 The result is a relation between observer records selected by the first successful repair. A change of the prepared stocks changes which trials pass the trigger. No stock changes an already sealed offer. There is no inference here that loading a body makes it pull on another body.
 
 [Design and sequence of tests](DESIGN.md) · [All offers](all.json) · [Replay](all_offers.py) · [Proof of the two-reading implication](Marked.lean) · [Independent tests](test_returns.py)

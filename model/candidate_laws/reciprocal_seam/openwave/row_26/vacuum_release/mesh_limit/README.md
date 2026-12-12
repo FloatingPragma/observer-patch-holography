@@ -8,6 +8,8 @@ tag** on the fully enrolled c2 subdivisions. The coefficient follows from the
 charge, flat field readings and the measured five-sector closure. No fall
 measurement sets its value.
 
+The [local energy tests](inertia/NOTE.md) use two spectral measurements to predict 36 releases on Level 4. A separate flux phase comparison predicts which of two exchanges with equal work and tag recoil will affect the distant probe.
+
 [Limit proof](LIMIT.md) · [Finite curvature inequality](curvature/README.md)
 · [Closed-mesh results](mesh.json) · [Calculation](measure.py)
 · [Independent checks](test_mesh.py) · [Design](DESIGN.md)

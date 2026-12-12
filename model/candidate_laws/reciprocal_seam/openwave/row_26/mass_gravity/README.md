@@ -1,5 +1,7 @@
 # How can observers weigh a source and measure its gravity independently?
 
+**One calibration now moves every member.** A common impulse gives four constituents equal initial velocity increments when divided in proportion to their individual inverse mobilities. The total translation inertia is 48.36579762 on this preparation. [Weigh and release](../vacuum_release/retarded/groups/NOTE.md) · [Two sources with the same measured inertia and work](../vacuum_release/retarded/groups/MATCHED.md). The second comparison distinguishes this inertia from the source of the electric response.
+
 A vacancy kick, a lower kick and two light echoes [weigh a neutral excitation](../vacuum_release/resonant/modular/README.md). Five exchange records give the same energy change in their modular response. This measures motion inside the excitation. Its inertia under translation of the entire body and its gravitational mass still need independent calibrations.
 
 The independently clocked −8 source shift predicts a −16 source–probe contact energy. A separate guide calibration then predicts all twelve held probabilities of a released vacancy. Removing the source-facing contact decouples the moving probe from the source. Exterior free fall and a common proper metric remain open. [Matched source, local clocks, signals and released matter](common_geometry/README.md)

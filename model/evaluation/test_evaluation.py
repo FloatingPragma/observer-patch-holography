@@ -427,7 +427,10 @@ def test_reciprocal_seam_scorecard_retains_evidence_and_submission_hold():
         assert f"Expected {review['expected_mark']}" in line
         assert ev.report.local_link(review['source'], directory) in line
     gravity = ev.criterion(result, 'OW-26')['row_review']
-    assert 'inverse-square' in gravity['reading'] and 'same work and tag recoil' in gravity['limit']
+    assert 'inverse-square' in gravity['reading'] and '28' in gravity['reading']
+    assert 'same work and translation inertia' in gravity['limit']
+    assert gravity['source'].endswith('retarded/groups/NOTE.md')
+    assert '1,232' in ev.criterion(result, 'OW-27')['row_review']['reading']
     assert gravity['expected_mark'] == '🚧'
     assert 'galactic' in ev.criterion(result, 'OW-19')['note']
     assert 'HOLD for submission' in ev.criterion(result, 'OW-28')['note']

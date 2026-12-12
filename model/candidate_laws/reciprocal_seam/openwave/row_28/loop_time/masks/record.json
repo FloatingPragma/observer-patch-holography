@@ -1,0 +1,36 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "right_launch": "18",
+  "left_first": "-8/15",
+  "controlled_predictions": [
+    {
+      "duty": "0",
+      "right_excess": "0",
+      "left_excess": "0",
+      "missing_term": "0"
+    },
+    {
+      "duty": "1/2",
+      "right_excess": "81",
+      "left_excess": "16/225",
+      "missing_term": "1/4"
+    },
+    {
+      "duty": "1/7",
+      "right_excess": "1944/49",
+      "left_excess": "128/3675",
+      "missing_term": "6/49"
+    },
+    {
+      "duty": "1",
+      "right_excess": "0",
+      "left_excess": "0",
+      "missing_term": "0"
+    }
+  ],
+  "participation_gap": "1/5"
+}

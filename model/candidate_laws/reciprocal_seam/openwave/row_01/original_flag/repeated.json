@@ -1,0 +1,169 @@
+{
+  "openings": [
+    -12,
+    0,
+    12
+  ],
+  "cases": [
+    {
+      "orientation": "double_to_vacancy",
+      "k": 0,
+      "before": [
+        0,
+        12,
+        0,
+        12,
+        0
+      ],
+      "after": [
+        0,
+        0,
+        12,
+        0,
+        12
+      ],
+      "matched": true,
+      "selectiveUnits": 16,
+      "spectatorUnits": 64
+    },
+    {
+      "orientation": "double_to_vacancy",
+      "k": 3,
+      "before": [
+        0,
+        9,
+        3,
+        9,
+        3
+      ],
+      "after": [
+        0,
+        3,
+        9,
+        3,
+        9
+      ],
+      "matched": true,
+      "selectiveUnits": 16,
+      "spectatorUnits": 64
+    },
+    {
+      "orientation": "double_to_vacancy",
+      "k": 6,
+      "before": [
+        0,
+        6,
+        6,
+        6,
+        6
+      ],
+      "after": [
+        0,
+        6,
+        6,
+        6,
+        6
+      ],
+      "matched": false
+    },
+    {
+      "orientation": "double_to_vacancy",
+      "k": 9,
+      "before": [
+        0,
+        3,
+        9,
+        3,
+        9
+      ],
+      "after": [
+        0,
+        9,
+        3,
+        9,
+        3
+      ],
+      "matched": false
+    },
+    {
+      "orientation": "vacancy_to_double",
+      "k": 0,
+      "before": [
+        0,
+        0,
+        -12,
+        0,
+        -12
+      ],
+      "after": [
+        0,
+        -12,
+        0,
+        -12,
+        0
+      ],
+      "matched": true,
+      "selectiveUnits": 16,
+      "spectatorUnits": 64
+    },
+    {
+      "orientation": "vacancy_to_double",
+      "k": 3,
+      "before": [
+        0,
+        -3,
+        -9,
+        -3,
+        -9
+      ],
+      "after": [
+        0,
+        -9,
+        -3,
+        -9,
+        -3
+      ],
+      "matched": true,
+      "selectiveUnits": 16,
+      "spectatorUnits": 64
+    },
+    {
+      "orientation": "vacancy_to_double",
+      "k": 6,
+      "before": [
+        0,
+        -6,
+        -6,
+        -6,
+        -6
+      ],
+      "after": [
+        0,
+        -6,
+        -6,
+        -6,
+        -6
+      ],
+      "matched": false
+    },
+    {
+      "orientation": "vacancy_to_double",
+      "k": 9,
+      "before": [
+        0,
+        -9,
+        -3,
+        -9,
+        -3
+      ],
+      "after": [
+        0,
+        -3,
+        -9,
+        -3,
+        -9
+      ],
+      "matched": false
+    }
+  ]
+}

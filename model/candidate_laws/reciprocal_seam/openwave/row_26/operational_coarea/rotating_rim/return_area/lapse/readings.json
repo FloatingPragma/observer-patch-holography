@@ -1,0 +1,256 @@
+{
+  "units": "Synthetic controls in geometric units, P T O divided by 4 pi. Measured filter losses in optical chart units only.",
+  "angular_chart": {
+    "release": "20261203-electric-seams-v1",
+    "manifests": {
+      "1": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+      "2": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594"
+    },
+    "sha256": {
+      "listen.json": "d03387fcdaf584707c13a312fe7710fd14636446639bb54c6817f441c9185304",
+      "all.json": "b91c67810fffa64a1fc9d81b2a9c891f00b65e0a8e3d14b49cfdb8aeee36adf4",
+      "pulses.json": "165428e854121d6f765f7096f9ca6eec5bce9abebb3dc1fa4fb2d6ccafea8e74"
+    },
+    "delta_p": "4881178904/679230663551",
+    "regular_slope": "225/287",
+    "regular_loss": "3826708200/679230663551",
+    "panels": [
+      {
+        "home": 59,
+        "full": false,
+        "filters": [
+          {
+            "z": 0.7,
+            "slope": 0.5259607232,
+            "high_minus_low": 0.0037797298
+          },
+          {
+            "z": 0.8,
+            "slope": 0.3327642206,
+            "high_minus_low": 0.0023913551
+          },
+          {
+            "z": 0.9,
+            "slope": 0.1057139688,
+            "high_minus_low": 0.000759696
+          }
+        ]
+      },
+      {
+        "home": 59,
+        "full": true,
+        "filters": [
+          {
+            "z": 0.7,
+            "slope": 0.749791365,
+            "high_minus_low": 0.0053882518
+          },
+          {
+            "z": 0.8,
+            "slope": 0.5950977487,
+            "high_minus_low": 0.0042765716
+          },
+          {
+            "z": 0.9,
+            "slope": 0.2350147379,
+            "high_minus_low": 0.0016888946
+          }
+        ]
+      },
+      {
+        "home": 22,
+        "full": false,
+        "filters": [
+          {
+            "z": 0.7,
+            "slope": 0.5319088418,
+            "high_minus_low": 0.003822475
+          },
+          {
+            "z": 0.8,
+            "slope": 0.41118908,
+            "high_minus_low": 0.0029549424
+          },
+          {
+            "z": 0.9,
+            "slope": 0.2083225552,
+            "high_minus_low": 0.0014970756
+          }
+        ]
+      },
+      {
+        "home": 22,
+        "full": true,
+        "filters": [
+          {
+            "z": 0.7,
+            "slope": 0.7529635007,
+            "high_minus_low": 0.0054110478
+          },
+          {
+            "z": 0.8,
+            "slope": 0.7434067092,
+            "high_minus_low": 0.0053423694
+          },
+          {
+            "z": 0.9,
+            "slope": 0.5668271502,
+            "high_minus_low": 0.0040734097
+          }
+        ]
+      }
+    ]
+  },
+  "synthetic_shell_controls": [
+    {
+      "name": "matched",
+      "reference": "24",
+      "shells": [
+        [
+          "1",
+          "1/100",
+          "1/100"
+        ],
+        [
+          "3",
+          "1/50",
+          "1/50"
+        ]
+      ],
+      "inner_P_T_O": [
+        "29/400",
+        "-51/400",
+        "29/200"
+      ],
+      "outer_P_T_O": [
+        "173/800",
+        "-83/800",
+        "173/400"
+      ],
+      "proper_mass": "3/100",
+      "from_same_surfaces": "3/100",
+      "from_two_volumes": "3/100",
+      "inward_release_at_8": "3/6400"
+    },
+    {
+      "name": "near_reference",
+      "reference": "8",
+      "shells": [
+        [
+          "1",
+          "1/100",
+          "1/100"
+        ],
+        [
+          "3",
+          "1/50",
+          "1/50"
+        ]
+      ],
+      "inner_P_T_O": [
+        "29/400",
+        "-19/400",
+        "29/200"
+      ],
+      "outer_P_T_O": [
+        "173/800",
+        "173/800",
+        "173/400"
+      ],
+      "proper_mass": "3/100",
+      "from_same_surfaces": "3/100",
+      "from_two_volumes": "3/100",
+      "inward_release_at_8": "3/6400"
+    },
+    {
+      "name": "constant_lapse",
+      "reference": "24",
+      "shells": [
+        [
+          "1",
+          "1/100",
+          "0"
+        ],
+        [
+          "3",
+          "1/50",
+          "0"
+        ]
+      ],
+      "inner_P_T_O": [
+        "29/400",
+        "29/400",
+        "29/400"
+      ],
+      "outer_P_T_O": [
+        "173/800",
+        "173/800",
+        "173/800"
+      ],
+      "proper_mass": "3/100",
+      "from_same_surfaces": "0",
+      "from_two_volumes": "0",
+      "inward_release_at_8": "0"
+    },
+    {
+      "name": "reversed",
+      "reference": "24",
+      "shells": [
+        [
+          "1",
+          "1/100",
+          "-1/100"
+        ],
+        [
+          "3",
+          "1/50",
+          "-1/50"
+        ]
+      ],
+      "inner_P_T_O": [
+        "29/400",
+        "109/400",
+        "0"
+      ],
+      "outer_P_T_O": [
+        "173/800",
+        "429/800",
+        "0"
+      ],
+      "proper_mass": "3/100",
+      "from_same_surfaces": "-3/100",
+      "from_two_volumes": "-3/100",
+      "inward_release_at_8": "-3/6400"
+    },
+    {
+      "name": "different_interior_moments",
+      "reference": "24",
+      "shells": [
+        [
+          "1",
+          "1/100",
+          "3/100"
+        ],
+        [
+          "3",
+          "1/50",
+          "0"
+        ]
+      ],
+      "inner_P_T_O": [
+        "29/400",
+        "-51/400",
+        "37/200"
+      ],
+      "outer_P_T_O": [
+        "173/800",
+        "-83/800",
+        "181/400"
+      ],
+      "proper_mass": "3/100",
+      "from_same_surfaces": "3/100",
+      "from_two_volumes": "3/100",
+      "inward_release_at_8": "3/6400"
+    }
+  ]
+}
