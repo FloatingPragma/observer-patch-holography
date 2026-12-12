@@ -1,0 +1,111 @@
+{
+  "run": "level202-r7904",
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "camera_sha256": "de1d0a637387f348154a8cbeba6578b70a9e062789adac0b318fba2596782020",
+  "engine_sha256": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+  "source": 67,
+  "receiver": 75,
+  "stations": [
+    1557806168,
+    1557806171,
+    1557806169,
+    1557806886,
+    1557806887,
+    1557806884
+  ],
+  "comparison": 13,
+  "magnetic_contrast": "252780565652/94143178827",
+  "seed": 1557806169,
+  "per_setting": 4194304,
+  "probe_norm": 0.6684757823866925,
+  "overlap": [
+    0.0535637944912107,
+    -0.22375542657611266
+  ],
+  "packet_projection": 0.07919087953987845,
+  "counts": {
+    "selected": {
+      "joint": 155993,
+      "interval": [
+        0.036888305441001,
+        0.03749662085614595
+      ],
+      "predicted": 0.03712316480609453
+    },
+    "blank": {
+      "joint": 0,
+      "interval": [
+        0.0,
+        1.8121947222667816e-06
+      ],
+      "predicted": 0.0
+    },
+    "bright": {
+      "joint": 0,
+      "interval": [
+        0.0,
+        1.8121947222667816e-06
+      ],
+      "predicted": 7.52316384526264e-37
+    },
+    "one_reference": {
+      "joint": 170211,
+      "interval": [
+        0.040265140605054796,
+        0.04089944415600344
+      ],
+      "predicted": 0.040584464779290744
+    },
+    "orthogonal": {
+      "joint": 0,
+      "interval": [
+        0.0,
+        1.8121947222667816e-06
+      ],
+      "predicted": 0.0
+    },
+    "perpendicular_to_source": {
+      "joint": 1266623,
+      "interval": [
+        0.30124902546812077,
+        0.30272459956531234
+      ],
+      "predicted": 0.3020021058423897
+    },
+    "marked_source": {
+      "joint": 57599,
+      "interval": [
+        0.013546441331158374,
+        0.01392065475692935
+      ],
+      "predicted": 0.013686274880839707
+    },
+    "marked_detector": {
+      "joint": 77999,
+      "interval": [
+        0.018380101160449504,
+        0.01881445520655466
+      ],
+      "predicted": 0.01856158240304727
+    },
+    "same_route": {
+      "joint": 0,
+      "interval": [
+        0.0,
+        1.8121947222667816e-06
+      ],
+      "predicted": 0.0
+    },
+    "marked_detector_blank": {
+      "joint": 1074615,
+      "interval": [
+        0.2555071147121424,
+        0.25691012614222325
+      ],
+      "predicted": 0.25624456386327565
+    }
+  },
+  "one_lower_packet": 0.888451598140971,
+  "one_lower_unrestricted": 0.002761826314082391
+}

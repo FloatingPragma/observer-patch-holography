@@ -1,5 +1,7 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+On the radius-7,904 replica, a receiver on face 75 reads the signed electromagnetic response of the face 67 launch on the declared code. Its difference signal coincides with a return to the calibrated radiation vacuum on 155,993 of 4,194,304 simulated selected trials. This implies at least 88.84% one quantum for the calibrated packet and only 0.276% as a lower bound for arbitrary input modes. [Signed probe prediction and receiver controls](particles/observer_census/free_modes/photon/DIRECTION.md)
+
 On the radius-7,904 camera, one pair of neighbours distinguishes radiation from coherent pulses when the sender recombines both directions of the charged circuit. The simulated source sign gives at least 92.89% probability of one quantum on selected trials under the calibrated two-route model. The original trip in a definite direction gives 34.26% under the same quantization. Polarization and a common limiting speed remain open. [One receiver and two source tests](particles/observer_census/free_modes/photon/QUANTUM.md)
 
 Two listening pairs predict all 193 changing seam readings after 26 comparisons on the closed radius-3,000 chart. A classical wave gives the same readings. The photon assignment remains open. [What the listeners can distinguish](particles/observer_census/free_modes/photon/README.md#can-two-listening-pairs-recover-every-changing-signal)
