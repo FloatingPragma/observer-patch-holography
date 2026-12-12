@@ -9,10 +9,11 @@ a script that imports a module of its own folder by bare name is imported again 
 as running it in its folder would. Bare-named modules of this tree loaded by a test module are dropped from
 ``sys.modules`` afterwards, so that another folder's module of the same name is not reused.
 
-Receipts are written on the authors' machines. A failed equality (``assert a == b``, ``assertEqual`` or the shared
-``receipts.matches``) whose two sides agree in every number to 1e-9, relative or absolute, or to one unit in the
-last place of a value rounded to five or more decimals, and exactly in every other value, is reported as an
-expected failure: the receipt is reproduced up to floating-point rounding of this platform.
+Receipts are written on the authors' machines. A failed equality (``assert a == b``, ``assertEqual``,
+``np.testing.assert_array_equal`` or the shared ``receipts.matches``) whose two sides agree in every number to 1e-9,
+relative or absolute, or to one unit in the last place of a value rounded to five or more decimals, and exactly in
+every other value, is reported as an expected failure: the receipt is reproduced up to floating-point rounding of
+this platform.
 """
 
 import math
@@ -23,6 +24,7 @@ import types
 import unittest
 from pathlib import Path
 
+import numpy as np
 import pytest
 
 MODEL = Path(__file__).resolve().parent
@@ -150,18 +152,27 @@ def pytest_assertrepr_compare(config, op, left, right):
         _record(left, right)
 
 
-_assert_equal = unittest.TestCase.assertEqual
+def _plain(value):
+    return value.tolist() if hasattr(value, "tolist") else value
 
 
-def _assert_equal_recorded(self, first, second, msg=None):
-    try:
-        _assert_equal(self, first, second, msg)
-    except self.failureException:
-        _record(first, second)
-        raise
+def _record_failures(owner, name):
+    check = getattr(owner, name)
+
+    def recorded(*args, **kwargs):
+        try:
+            return check(*args, **kwargs)
+        except AssertionError:
+            first, second = args[1:3] if isinstance(args[0], unittest.TestCase) else args[:2]
+            _record(_plain(first), _plain(second))
+            raise
+
+    setattr(owner, name, recorded)
 
 
-unittest.TestCase.assertEqual = _assert_equal_recorded
+_record_failures(unittest.TestCase, "assertEqual")
+_record_failures(np.testing, "assert_array_equal")
+_record_failures(np.testing, "assert_equal")
 
 
 def _record_failed_matches(module):

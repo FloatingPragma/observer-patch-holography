@@ -24,3 +24,16 @@ def test_other_differences_are_not():
 def test_recording_never_raises():
     rules._record(10**400, 1.5)
     assert rules._last_comparison["rounding_only"] is False
+
+
+def test_numpy_and_unittest_failures_are_recorded():
+    import numpy as np
+    import pytest
+    import unittest
+
+    with pytest.raises(AssertionError):
+        np.testing.assert_array_equal(np.array([1500000000000]), np.array([1500000000001]))
+    assert rules._last_comparison["rounding_only"] is True
+    with pytest.raises(AssertionError):
+        unittest.TestCase().assertEqual([1, 2], [1, 3], "message")
+    assert rules._last_comparison["rounding_only"] is False

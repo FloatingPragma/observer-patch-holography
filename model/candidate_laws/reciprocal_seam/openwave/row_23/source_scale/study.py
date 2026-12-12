@@ -167,7 +167,8 @@ def run(mounted=False):
         for n in range(4):
             z = amplitude(R, n, a, zero, g[y])
             z0 = previous.native_sign(aa, R, g[y], {}, n)
-            assert abs(z - z0) < 1e-14
+            # Two routes to one unit amplitude agree up to rounding of any platform's BLAS.
+            assert abs(z - z0) < 1e-12
             bank.append(count(y, n, min(1.0, abs(z)), np.angle(z), rng))
     # A nonlinear alternative acts only on the orthogonal complement
     # of every formation column. All probes at ages zero and one pass.

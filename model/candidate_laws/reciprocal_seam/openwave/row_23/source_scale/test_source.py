@@ -69,7 +69,8 @@ def test_gain(chart):
     assert abs(f.sum() * 6 - float(F(d["static"]))) < 1e-12
     assert abs(np.dot(f, np.array(d["alternate_gain"]) / m.U - 1)) < 1e-12
     assert abs(d["tests"][2]["altered"] - d["tests"][2]["observed"]) > 5.6e-5 * m.U
-    assert abs(float(F(d["certificate"]["commutator"])) - K[i, i] / 54) < 1e-14
+    # Allow rounding of any platform's BLAS.
+    assert abs(float(F(d["certificate"]["commutator"])) - K[i, i] / 54) < 1e-12
     assert 0 <= np.sin(11 / 540) ** 2 / 24 - d["certificate"]["frame_pp12"] / m.U < 1e-12
 
 

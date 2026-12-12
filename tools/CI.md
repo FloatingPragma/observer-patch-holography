@@ -8,7 +8,7 @@ replays run nightly.
   request cancels its older run.
   * `checks` validates the claim and observable registers, the claim views, axiom consistency, reader
     prose style, receipt paths and the Lean trust inventory, and tests the register and CI tools.
-  * `model` runs the model test suite in four parallel parts.
+  * `model` runs the model test suite in five parallel parts.
   * `papers` rebuilds every review PDF and the book and requires the committed PDFs to match.
 * `.github/workflows/lean.yml` runs the change-aware Lean build when `Lean/**` or a Lean-facing tool changes.
   `tools/check_lean_ci_budget.py` keeps every job under 30 minutes.
