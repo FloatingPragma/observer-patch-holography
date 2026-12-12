@@ -430,12 +430,14 @@ def test_reciprocal_seam_scorecard_retains_evidence_and_submission_hold():
     assert 'inverse distance squared' in gravity['reading']
     assert '8.47' in gravity['reading'] and 'charge kick' in gravity['reading']
     assert 'derive g without fitting' in gravity['limit'].lower()
-    assert gravity['source'].endswith('retarded/cold/region/NOTE.md')
-    assert 'sixteen-stock' in gravity['reading']
+    assert gravity['source'].endswith('retarded/cold/routes/NOTE.md')
+    assert 'neutral packet' in gravity['reading']
     historical = ev.criterion(result, 'OW-26')
     assert 'same work and recoil inertia' in historical['note']
     assert any(str(source).endswith('clock_pair/shield/NOTE.md') for source in historical['evidence'])
     assert any(str(source).endswith('cold/source/NOTE.md') for source in historical['evidence'])
+    assert 'sixteen-stock' in historical['note']
+    assert any(str(path).endswith('cold/region/NOTE.md') for path in historical['evidence'])
     assert '28' in historical['note'] and 'inverse-square' in historical['note']
     assert 'same work and translation inertia' in historical['note']
     assert any(str(source).endswith('retarded/groups/NOTE.md') for source in historical['evidence'])
@@ -443,7 +445,9 @@ def test_reciprocal_seam_scorecard_retains_evidence_and_submission_hold():
     assert '1,232' in clock['note']
     assert 'fresh pairs' in clock['note']
     assert '60°' in clock['note'] and 'marked pulse' in clock['row_review']['reading']
-    assert clock['row_review']['source'].endswith('medium/dynamic/pilot/NOTE.md')
+    assert clock['row_review']['source'].endswith('medium/autonomous/flight/NOTE.md')
+    assert 'persistent cold receivers' in clock['row_review']['reading']
+    assert any(str(path).endswith('medium/dynamic/pilot/NOTE.md') for path in clock['evidence'])
     assert any(str(path).endswith('cold/ticks/NOTE.md') for path in clock['evidence'])
     assert 'programmed medium' in clock['row_review']['limit']
     assert clock['row_review']['expected_mark'] == '🚧'
