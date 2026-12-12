@@ -2,6 +2,8 @@
 
 **Open · expected 🚧.** The [catalogue experiment](../row_02/catalogue_balance/README.md) identifies a negative weak single after a booked transfer. Local probes distinguish one arrival from two even when the two final route readings agree exactly. The energy of the route alone gives no rest energy. The electron, muon and tau labels predict the same records here.
 
+[Can a phase comparison weigh the single?](../row_02/coherent_reference/README.md) After a neutral partner reading, the calculated positive rate changes from ¾ to ¼ when the receiver reverses its pulses. A common energy per load cancels even with coherent inputs. A second contact at the same source rules out extending the weak charge reflection to every local stock.
+
 [Which energy comparisons survive the controls?](../row_02/catalogue_balance/CHECKS.md) The two local clocks agree on matched waits. Reversing a field around six observers changes the work needed to push the same charge. Selecting the lowest guide line removes the sign reversal. Using a known energy increment to calibrate that line gives a speed limit below the measured response. [Reproduce the test](../row_02/catalogue_balance/CIRCULATION.md)
 
 [Split before delivery or after return](../row_02/catalogue_balance/SUPPLIER.md). The receiver distinguishes the negative single from the original double while the entire measured field history agrees. This cancels the electric part of the comparison. The source still needs an independent energy reading against an empty receiver with the same neutral partner.

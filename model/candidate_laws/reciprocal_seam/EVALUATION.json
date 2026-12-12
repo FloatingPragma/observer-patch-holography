@@ -2822,6 +2822,10 @@
       "model/candidate_laws/reciprocal_seam/openwave/row_02/catalogue_balance/SUPPLIER.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_02/catalogue_balance/supplier.json",
       "model/candidate_laws/reciprocal_seam/openwave/row_02/catalogue_balance/Supplier.lean",
+      "model/candidate_laws/reciprocal_seam/openwave/row_02/coherent_reference/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_02/coherent_reference/readings.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_02/coherent_reference/Coherent.lean",
+      "model/candidate_laws/reciprocal_seam/openwave/row_02/coherent_reference/Reflection.lean",
       "model/candidate_laws/reciprocal_seam/openwave/row_02/catalogue_balance/route.json",
       "model/candidate_laws/reciprocal_seam/openwave/row_02/catalogue_balance/terminal.json",
       "model/candidate_laws/reciprocal_seam/openwave/row_02/catalogue_balance/Reading.lean",
@@ -2871,10 +2875,10 @@
      ],
      "show_evidence_on_scorecard": true,
      "row_review": {
-      "reading": "Receiver 1553752667 distinguishes the negative single from its source double. Splitting before delivery or after return leaves identical electric readings on this branch.",
+      "reading": "Receiver 1553752667 distinguishes the negative single from its source double. With the partner neutral, reversing a pulse changes the calculated positive rate from ¾ to ¼. A common energy per load leaves both rates unchanged.",
       "limit": "Measure the same localized charge against an independent energy reference or by calibrated recoil. Use the 511 keV scale once and test a second prediction.",
       "expected_mark": "🚧",
-      "source": "model/candidate_laws/reciprocal_seam/openwave/row_02/catalogue_balance/supplier.json"
+      "source": "model/candidate_laws/reciprocal_seam/openwave/row_02/coherent_reference/readings.json"
      }
     },
     {

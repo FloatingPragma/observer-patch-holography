@@ -1,0 +1,104 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "lead": 79044661257994,
+  "supplier_sha256": "8eb608970003b10b545c3a53aa3fdf0a4059ac1a283bf253e68fb5349ff2a974",
+  "scope": "Coherent replicas. Joint probabilities with H upper.",
+  "echo_dimension": 104,
+  "echo_nonzero": 142,
+  "fringes": {
+    "idle": {
+      "X": [
+        0.5,
+        0.0
+      ],
+      "Y": [
+        0.25,
+        0.25
+      ]
+    },
+    "positive": {
+      "X": [
+        0.466506350946,
+        0.033493649054
+      ],
+      "Y": [
+        0.375,
+        0.125
+      ]
+    },
+    "negative": {
+      "X": [
+        0.466506350946,
+        0.033493649054
+      ],
+      "Y": [
+        0.125,
+        0.375
+      ]
+    },
+    "both": {
+      "X": [
+        0.5,
+        0.0
+      ],
+      "Y": [
+        0.25,
+        0.25
+      ]
+    },
+    "copied": {
+      "X": [
+        0.25,
+        0.25
+      ],
+      "Y": [
+        0.25,
+        0.25
+      ]
+    }
+  },
+  "unchanged_with_quarter_turn_per_load": true,
+  "supplied_coherence": {
+    "unchanged_bins": 104,
+    "nonzero_bins": 5,
+    "external_mixer_plus": [
+      "1",
+      "1/2",
+      "0",
+      "1/2"
+    ]
+  },
+  "mirror_test": {
+    "first": 1553752664,
+    "neighbour": 1553752996,
+    "slots": [
+      0,
+      2
+    ],
+    "change": 4,
+    "reversed_from_upper": [
+      -3,
+      0,
+      1
+    ],
+    "weak_control": [
+      3,
+      -3
+    ],
+    "archived_blank": [
+      1553752664,
+      1553752667,
+      3,
+      -3
+    ],
+    "archived_colour": [
+      1553752999,
+      1553752996,
+      4,
+      -4
+    ]
+  },
+  "rest_energy": null
+}
