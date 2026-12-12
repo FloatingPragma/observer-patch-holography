@@ -1,0 +1,198 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "owners": [
+    1553752664,
+    1553752667,
+    1553752665
+  ],
+  "inputs": {
+    "route": "b10a7621e0b72d3d26971c92895761708a09bdb2244f472bceb2cbb36142a8f8",
+    "listeners": "afed3ccb4388221ee2297415a16efc51ed281226c7a4e32770984f75eb3f24eb",
+    "impulse": "ac0fa117a072cc47a12879da088435fbb7a0c3e87e9385e0bf8fbde730d8feaa"
+  },
+  "cases": [
+    {
+      "load": 0,
+      "exposure_thirds": 0,
+      "initial_curvature": 0.3225806451,
+      "counts_as_probabilities": {
+        "-4": {
+          "middle": 0.2580645161,
+          "quadratures": [
+            0.2033499218,
+            0.1463193027
+          ]
+        },
+        "-2": {
+          "middle": 0.2580645161,
+          "quadratures": [
+            0.2033499218,
+            0.1463193027
+          ]
+        },
+        "2": {
+          "middle": 0.2580645161,
+          "quadratures": [
+            0.538585562,
+            0.3698097295
+          ]
+        },
+        "4": {
+          "middle": 0.2580645161,
+          "quadratures": [
+            0.538585562,
+            0.3698097295
+          ]
+        }
+      },
+      "inferred_slope": 0.3225806452
+    },
+    {
+      "load": 0,
+      "exposure_thirds": 1,
+      "initial_curvature": 0.3225806451,
+      "counts_as_probabilities": {
+        "-4": {
+          "middle": 0.2500905169,
+          "quadratures": [
+            0.290366409,
+            0.1254289623
+          ]
+        },
+        "-2": {
+          "middle": 0.2399615076,
+          "quadratures": [
+            0.2391699558,
+            0.1318071868
+          ]
+        },
+        "2": {
+          "middle": 0.2753007619,
+          "quadratures": [
+            0.5171210539,
+            0.4068257085
+          ]
+        },
+        "4": {
+          "middle": 0.2844135226,
+          "quadratures": [
+            0.5606670713,
+            0.4014923039
+          ]
+        }
+      },
+      "inferred_slope": 0.3108157891
+    },
+    {
+      "load": 0,
+      "exposure_thirds": 9,
+      "initial_curvature": 0.3225806451,
+      "counts_as_probabilities": {
+        "-4": {
+          "middle": 0.4005816559,
+          "quadratures": [
+            0.4077314014,
+            0.5950822011
+          ]
+        },
+        "-2": {
+          "middle": 0.28010346,
+          "quadratures": [
+            0.491202665,
+            0.3781903355
+          ]
+        },
+        "2": {
+          "middle": 0.2602048055,
+          "quadratures": [
+            0.2569337388,
+            0.2771123906
+          ]
+        },
+        "4": {
+          "middle": 0.2546405157,
+          "quadratures": [
+            0.1903858269,
+            0.3362884998
+          ]
+        }
+      },
+      "inferred_slope": -0.1654177589
+    },
+    {
+      "load": 8,
+      "exposure_thirds": 0,
+      "initial_curvature": 0.0625528317,
+      "counts_as_probabilities": {
+        "-4": {
+          "middle": 0.0067624683,
+          "quadratures": [
+            0.4453746591,
+            0.0038342336
+          ]
+        },
+        "-2": {
+          "middle": 0.0067624683,
+          "quadratures": [
+            0.4453746591,
+            0.0038342336
+          ]
+        },
+        "2": {
+          "middle": 0.0067624683,
+          "quadratures": [
+            0.5478628726,
+            0.009690703
+          ]
+        },
+        "4": {
+          "middle": 0.0067624683,
+          "quadratures": [
+            0.5478628726,
+            0.009690703
+          ]
+        }
+      },
+      "inferred_slope": 0.0625528318
+    },
+    {
+      "load": 8,
+      "exposure_thirds": 1,
+      "initial_curvature": 0.0625528317,
+      "counts_as_probabilities": {
+        "-4": {
+          "middle": 0.0244572407,
+          "quadratures": [
+            0.5688113108,
+            0.0250663556
+          ]
+        },
+        "-2": {
+          "middle": 0.0104142446,
+          "quadratures": [
+            0.5464928808,
+            0.0076769817
+          ]
+        },
+        "2": {
+          "middle": 0.0125324669,
+          "quadratures": [
+            0.4570705936,
+            0.0157205883
+          ]
+        },
+        "4": {
+          "middle": 0.0261480441,
+          "quadratures": [
+            0.4582662194,
+            0.01042661
+          ]
+        }
+      },
+      "inferred_slope": -0.0350114257
+    }
+  ],
+  "restEnergy": null
+}

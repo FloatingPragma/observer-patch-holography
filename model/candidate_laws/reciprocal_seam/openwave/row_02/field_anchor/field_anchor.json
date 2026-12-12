@@ -1,0 +1,158 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "route": "b10a7621e0b72d3d26971c92895761708a09bdb2244f472bceb2cbb36142a8f8",
+  "engine": "42e4b0ffea1c43c65ebbee770873c1133e9518fd65a7cae56697bdb60a0a08c8",
+  "apertures": [
+    {
+      "id": 79044080123329,
+      "endpoints": [
+        1360041109,
+        1360041142
+      ],
+      "openingLoad": 0,
+      "changeThirds": -3,
+      "Q": 9,
+      "corners": [
+        6,
+        6
+      ],
+      "tap": [
+        1360041108,
+        1360041111
+      ],
+      "tapSide": 1,
+      "tapChange": "1/3",
+      "sourceChange": "-7/3"
+    },
+    {
+      "id": 79044661207247,
+      "endpoints": [
+        1553735749,
+        1553735757
+      ],
+      "openingLoad": 0,
+      "changeThirds": -3,
+      "Q": 9,
+      "corners": [
+        6,
+        6
+      ],
+      "tap": [
+        1553735754,
+        1553735801
+      ],
+      "tapSide": 1,
+      "tapChange": "1/3",
+      "sourceChange": "-7/3"
+    },
+    {
+      "id": 79044661257994,
+      "endpoints": [
+        1553752664,
+        1553752688
+      ],
+      "openingLoad": 2,
+      "changeThirds": 0,
+      "Q": 0,
+      "corners": [
+        6,
+        6
+      ],
+      "tap": [
+        1553752666,
+        1553752667
+      ],
+      "tapSide": 1,
+      "tapChange": "0",
+      "sourceChange": "0"
+    },
+    {
+      "id": 79044831427069,
+      "endpoints": [
+        1610475689,
+        1610475734
+      ],
+      "openingLoad": 0,
+      "changeThirds": -3,
+      "Q": 9,
+      "corners": [
+        36,
+        18
+      ],
+      "tap": [
+        1610475604,
+        1610475636
+      ],
+      "tapSide": 1,
+      "tapChange": "1/18",
+      "sourceChange": "-17/6"
+    },
+    {
+      "id": 79044831447604,
+      "endpoints": [
+        1610482534,
+        1610482540
+      ],
+      "openingLoad": 2,
+      "changeThirds": 0,
+      "Q": 0,
+      "corners": [
+        6,
+        12
+      ],
+      "tap": [
+        1610482533,
+        1610482535
+      ],
+      "tapSide": 1,
+      "tapChange": "0",
+      "sourceChange": "0"
+    }
+  ],
+  "alternatives": {
+    "repair": [
+      [
+        4,
+        5,
+        0,
+        1
+      ],
+      [
+        5,
+        4,
+        -3,
+        1
+      ],
+      [
+        4,
+        5,
+        0,
+        1
+      ],
+      [
+        5,
+        4,
+        -3,
+        1
+      ]
+    ],
+    "exchange": [
+      [
+        6,
+        0,
+        -3,
+        4
+      ]
+    ],
+    "withhold": [
+      [
+        0,
+        6,
+        0,
+        4
+      ]
+    ]
+  }
+}
