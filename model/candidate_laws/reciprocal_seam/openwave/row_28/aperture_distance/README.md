@@ -1,5 +1,7 @@
 # Four flashes and one optical distance determine Λ
 
+[An extra listener](incidence/README.md) tests the event assignment before measuring any angles. It receives a reply three reports early. [One carried clock](ruler/README.md) can replace the ruler under a specified motion protocol. A [phase comparison](bands/README.md) recovers three consecutive samples on each of eight links but fails on the fourth. [One passing pulse](../passing/README.md) gives a separate measurement with one free listener.
+
 **The clock at the centre need not fall freely. The relays can move
 sideways and accelerate.** On the four-dimensional de Sitter branch,
 four light paths from the same emission to the same final reception,
