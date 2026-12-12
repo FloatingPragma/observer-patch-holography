@@ -8,7 +8,7 @@ For one Planck time that exceeds the proposed 1.6309682414 Planck areas.
 The physical action and time correspondence are therefore substantive
 premises. No horizon or vacuum term follows from these trials alone.
 
-[Same two faces](FACES.md) · [Design](DESIGN.md) · [Observations](record.json) · [Replay](measure.py) ·
+[Five readings on one loop](FIVE.md) · [Same two faces](FACES.md) · [Design](DESIGN.md) · [Observations](record.json) · [Replay](measure.py) ·
 [Finite algebra](Area.lean) · [Controls](test_area.py)
 
 ## What the observers record

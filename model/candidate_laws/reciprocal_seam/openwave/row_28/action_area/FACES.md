@@ -54,7 +54,9 @@ bounds for all completions of the surveyed chart at exact input.
 | 32 and 64 | 0.552754–0.553328 | Fails even at three times the upper bound |
 | 64 and 128 | 1.675855–2.048373 | Passes throughout |
 
-The last row permits these two readings under the inequality. It
+**A [second weighting of the same five paths](FIVE.md) strengthens the bound to 1.715933.** The last interval crosses that threshold. Five rounded returns on face 0 alone rule out the middle pair.
+
+The last row permits these two readings under the equal-weight inequality. It
 does not verify the Maxwell layer, the filter as a proper ruler,
 a global spectral average or the horizon identity. Precision limits
 on the exact filter inputs still apply. The choice to compare these

@@ -55,4 +55,16 @@ assert_no_sorry determinant
 assert_no_sorry triangle
 assert_no_sorry area_term
 assert_no_sorry five
+/-- Use the energy budget of all five paths, but only the area of face zero.
+Here a is proper area divided by twice the squared light tick. -/
+theorem one_face {a u root : ℝ}
+    (ha : 0 < a) (hr : 0 < root)
+    (electric : 3*root*u ≤ 7/27)
+    (magnetic : 1 ≤ (66/5)*a*u) :
+    135*root/154 ≤ a := by
+  have h := mul_le_mul_of_nonneg_left electric ha.le
+  have k := mul_le_mul_of_nonneg_left magnetic hr.le
+  linarith only [h,k]
+
+assert_no_sorry one_face
 end ActionArea
