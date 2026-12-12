@@ -1,8 +1,9 @@
 """Full-energy checks without using the price recurrence."""
 
 import json
-from math import acos, cos, sin, sqrt
+from math import acos, cos, nextafter, sin, sqrt
 import unittest
+from unittest.mock import patch
 
 import numpy as np
 
@@ -77,3 +78,18 @@ class Work(unittest.TestCase):
 
     def test_receipt(self):
         self.assertEqual(work.run(), json.loads((work.HERE / "work.json").read_text()))
+
+    def test_parent_replay(self):
+        replay = json.loads((work.HERE / "result.json").read_bytes())
+        expected = json.loads((work.HERE / "work.json").read_bytes())
+        first = replay["comparisons"][0]
+        first["worst"] = nextafter(first["worst"], 1)
+        with patch.object(work.compare, "run", return_value=replay):
+            self.assertEqual(work.run(), expected)
+            with patch.dict(replay, half_q=nextafter(replay["half_q"], 1)):
+                with self.assertRaises(AssertionError):
+                    work.run()
+            # Even an equivalent spelling of the recorded 1/9 must fail.
+            with patch.dict(first, price1="2/18"):
+                with self.assertRaises(AssertionError):
+                    work.run()
