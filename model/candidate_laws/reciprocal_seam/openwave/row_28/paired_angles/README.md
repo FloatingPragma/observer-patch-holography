@@ -11,6 +11,8 @@ required.
 [Design](DESIGN.md) · [Receipt](record.json) · [Replay](measure.py) ·
 [Scalar proof](Bounds.lean) · [Tests](test_measure.py)
 
+**No radius survey is necessary if the two ends compare signal spacings.** The [same-path clock test](FREQUENCY.md) combines that shift with the three directions. The ten available comparisons all exceed the allowed ceiling.
+
 ## The observer comparison
 
 A central observer O compares the directions to two supported stations
