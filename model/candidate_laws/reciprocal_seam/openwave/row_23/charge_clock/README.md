@@ -1,5 +1,7 @@
 # Can two charge prices predict the half point?
 
+**[Which prices can observers measure independently?](../../row_04/material_signal/CALIBRATION.md)** On the three recorded openings, randomly delayed exchanges isolate six stationary prices without a report from the unused pair on each comparison. Marking the opening leaves these prices intact and destroys coherent delivery. This is an independent work calibration on a different preparation.
+
 **Yes for one coherent return.** At 9–37 an ordinary opening starts two possible charge histories. Prepare one balancing colour at 78 or at 20. At the appointed count ask the pair to try to undo its opening once, then total the field work on **all** outcomes. The change in that bill between the two preparations measures a two-contact interaction. Relative to a marked opening it goes from **1.097763 to 0.355188** as the inverse observation time increases. Two independently priced charge changes predict a crossing of half between **.030 and .032 per record**, on either sampling grid. Recording which charge moved makes the ratio one throughout.
 
 The preparation is active at the lowest possible steady field price of an ordinary opening. The scale depends on the two charge arrangements. No one operates on the pair between opening and detection. The terminal reader converts the charge phase into work. Without this conversion there is no change of the price contrast with waiting time. This supplies a scale of coherent charge response in a specified instrument. **Intrinsic running remains open.**

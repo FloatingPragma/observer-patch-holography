@@ -60,6 +60,16 @@ For either opposite input the two interfering amplitudes are W₀₀W₁₁ and 
 
 The independent banks retain distinguishable records, killing the cross term. The comparison can detect this lost interference while giving **identical answers at every common slope z** for the shared bank. A clean return therefore does not certify a narrow energy window during the first turn.
 
+## Would two means suffice?
+
+**Yes, if the receiver can measure the change in its own energy.** On the same 34–35 turn isolate all stock-external accounts between staging and return. Compare the mean change for an upper input with that for a lower. Keep all no-flips and refusals. With exact energy conservation, zero other changes and the same stock price difference z, their difference is
+
+    D = mean(change | upper) − mean(change | lower) = (t₊ + t₋) z.
+
+Each mean uses the final and initial energies for that input. This removes an unknown common zero and even a difference of initial means. The comparison requires a common energy scale, matched controls, bounded tails and coverage of all work, including any drive on a refusal. Include a bound for every departure from the two-price conservation rule in the error on D.
+
+On the two [three-level controls](test_study.py), z = 0 and .18, the charge and interference tests agree but D is **0 and .21742410**. With .01 uncertainty in each nominal flip rate and using the conservative gap .177254, an upper bound on |D| below **.21056** would exclude a tie under the stated additive response assumptions. This is an alternative to the window test. The field and quiet charge records supply neither independent reading.
+
 The new measurable premise is a common narrow receiver window or an equivalent independent bound on all exchanged work. The subsequent [rest-energy identification](../../../../../../Lean/ObserverPatchHolography/EinsteinBranch/RecordMass.lean) still requires that the response and calibrated stock terms exhaust the difference of the identified bodies at rest, with controlled uncertainties. OW-14 remains Partial, expected 🚧.
 
 From the RER root run

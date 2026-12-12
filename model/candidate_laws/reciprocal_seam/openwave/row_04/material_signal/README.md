@@ -1,5 +1,7 @@
 # Can a second material pair recover the signal?
 
+**[Can two pairs recover the signal with the third pair silent?](NATIVE.md)** Use only one sign from the sender. On the three recorded birth sites all six directions clear 80% recovery at later appointments in the simulation. The same native sign settings work for every pair. Each lower stays at its own contact.
+
 **Yes, with one sign from the first pair.** At count 20,857 owners 5 and 21 compare their return with the reports from 14 and 32. In either direction and orientation two ordinary comparisons give a lower bound above **97.13%** on recovery of an arbitrary encoded qubit, even one correlated with another observer's reference. Simulated confirmation on six preparations gives a mean above **98.27%**. Both include sampling at simultaneous 99% coverage on this instrument. Without the first report the second pair alone cannot tell opposite input phases apart.
 
 These numbers concern the charge **and** its associated electric write. Neither lower travels between the pairs. The same fixed address that lets the sender answer is why discarding its report loses the phase. OW04 retains its radiative result. Free travel of material stock remains open.

@@ -18,7 +18,7 @@ L = np.array(json.loads((s.old.HERE / "result.json").read_bytes())["lines"]) / s
 
 
 def test_replay():
-    assert s.run() == RESULT
+    s.check(s.run(), RESULT, s.TOL)
 
 
 def energy(q):

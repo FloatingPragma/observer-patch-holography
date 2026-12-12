@@ -1,5 +1,7 @@
 # Row 23 · Running coupling
 
+**[Which prices can observers measure independently?](../row_04/material_signal/CALIBRATION.md)** On the three recorded openings, randomly delayed exchanges isolate six stationary prices without a report from the unused pair on each comparison. Marking the opening leaves these prices intact and destroys coherent delivery. This is an independent work calibration on a different preparation.
+
 **[Can two charge prices predict the half point?](../row_23/charge_clock/README.md)** After one opening at 9–37 two charge prices predict where the change in field work falls to half its marked value. The crossing lies between 0.030 and 0.032 per record even when only even waits are sampled. Keeping the location record removes the change. This clock depends on the charges and the terminal return. An intrinsic change of strength remains open.
 
 **[Can a charge hide an interaction in phase alone?](../row_23/phase_scale/README.md)** After 13 records the forward signed change is 0.079761. Two controls give 0.106491 and 0.068185 while keeping every line count unchanged. On this chart 27 exact signed readings per charge pattern on a mixed probe fix the radiation response if work and the material reports are preserved. This free process shows no added change of coupling.
