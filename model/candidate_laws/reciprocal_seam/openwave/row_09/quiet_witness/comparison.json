@@ -1,0 +1,149 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "basis": "Least restrictive of the three tested transfer assumptions sufficient on the two quiet waits. Counts are disjoint.",
+  "counts": {
+    "any_real": 448,
+    "bounded": 14,
+    "extra_local": 18,
+    "binary": 1
+  },
+  "additional_locations": [
+    {
+      "contact": [
+        1363212372,
+        1363212504
+      ],
+      "sufficient": "bounded",
+      "neutral": 1363212372,
+      "real_recovery_stage": 4
+    },
+    {
+      "contact": [
+        1363212392,
+        1363212404
+      ],
+      "sufficient": "bounded",
+      "neutral": 1363212392,
+      "real_recovery_stage": 4
+    },
+    {
+      "contact": [
+        1440574166,
+        1440574172
+      ],
+      "sufficient": "bounded",
+      "neutral": 1440574172,
+      "real_recovery_stage": 3
+    },
+    {
+      "contact": [
+        1458034274,
+        1458034369
+      ],
+      "sufficient": "binary",
+      "neutral": 1458034369,
+      "real_recovery_stage": 3
+    },
+    {
+      "contact": [
+        1561241785,
+        1561241787
+      ],
+      "sufficient": "bounded",
+      "neutral": 1561241785,
+      "real_recovery_stage": 4
+    },
+    {
+      "contact": [
+        1561241789,
+        1561241791
+      ],
+      "sufficient": "bounded",
+      "neutral": 1561241789,
+      "real_recovery_stage": 4
+    },
+    {
+      "contact": [
+        1562455080,
+        1562455092
+      ],
+      "sufficient": "bounded",
+      "neutral": 1562455092,
+      "real_recovery_stage": 4
+    },
+    {
+      "contact": [
+        1562455082,
+        1562455083
+      ],
+      "sufficient": "bounded",
+      "neutral": 1562455083,
+      "real_recovery_stage": 4
+    },
+    {
+      "contact": [
+        1562455268,
+        1562455288
+      ],
+      "sufficient": "bounded",
+      "neutral": 1562455268,
+      "real_recovery_stage": 4
+    },
+    {
+      "contact": [
+        1585977408,
+        1598301312
+      ],
+      "sufficient": "bounded",
+      "neutral": 1585977408,
+      "real_recovery_stage": 4
+    },
+    {
+      "contact": [
+        1590865320,
+        1590865332
+      ],
+      "sufficient": "bounded",
+      "neutral": 1590865332,
+      "real_recovery_stage": 4
+    },
+    {
+      "contact": [
+        1590865322,
+        1590865333
+      ],
+      "sufficient": "bounded",
+      "neutral": 1590865322,
+      "real_recovery_stage": 4
+    },
+    {
+      "contact": [
+        1594744789,
+        1594744822
+      ],
+      "sufficient": "bounded",
+      "neutral": 1594744789,
+      "real_recovery_stage": 4
+    },
+    {
+      "contact": [
+        1594744817,
+        1594744828
+      ],
+      "sufficient": "bounded",
+      "neutral": 1594744828,
+      "real_recovery_stage": 4
+    },
+    {
+      "contact": [
+        1598301313,
+        1598301315
+      ],
+      "sufficient": "bounded",
+      "neutral": 1598301315,
+      "real_recovery_stage": 4
+    }
+  ]
+}

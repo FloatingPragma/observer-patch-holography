@@ -6,7 +6,10 @@ from math import asinh, cosh, pi, sinh, sqrt
 import unittest
 import numpy as np
 from scipy.optimize import brentq
-from . import measure as m, geometry as g
+from model.candidate_laws.reciprocal_seam.openwave.row_28.clock_ring import (
+    geometry as g,
+    measure as m,
+)
 
 
 class TestRing(unittest.TestCase):
