@@ -66,3 +66,5 @@ python -m model.candidate_laws.reciprocal_seam.openwave.experiments.enclosing_su
 python -m pytest -q model/candidate_laws/reciprocal_seam/openwave/experiments/enclosing_survey
 (cd Lean && lake env lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam/openwave/experiments/enclosing_survey/AreaLaw.lean)
 ~~~
+
+[How much can the observer change the aperture for a fixed information budget?](PRICES.md)
