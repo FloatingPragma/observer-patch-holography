@@ -1,5 +1,7 @@
 # A moving reflector fits all seven returns just below the limit
 
+**Scope of this example.** These trajectories use the original 0.008273 raw radian allowance. The [direct test of the same counts](angular/README.md) excludes 0.008538 at simultaneous 99% coverage on the Level 202 double-pulse panel.
+
 Each panel admits a genuinely oblique free trajectory **one grid step below** its [exclusion threshold](README.md#seven-actual-tags-on-the-registered-apertures). On the Level 202 double-pulse hand, for example, 0.008538 per reference radian works. No rate of 0.008539 or higher works in the same timing model. Zero also works. These two close numbers locate the **upper edge of compatibility**. They do not locate the physical rate.
 
 | Home panel | Feasible oblique rate | Excluded from | Fourth offset at feasible rate | Fourth offset one step higher |

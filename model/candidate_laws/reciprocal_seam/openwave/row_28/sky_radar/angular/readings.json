@@ -1,0 +1,271 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "source_sha256": "657dda9a378dc350ea17123a28323dc144eb6e47ff68b8bba32cce6d9fad0cd6",
+  "pairs": 390,
+  "copies_per_axis": 8388608,
+  "raw_angular_pad": 0.005677,
+  "angular_failure_upper": "0.009999715708",
+  "raw_marginal_pad": 0.0077,
+  "marginal_failure_upper": "0.009268633065",
+  "previous_raw_pad": 0.008273,
+  "rate_unit": "per reference radian",
+  "levels": {
+    "level13": {
+      "manifest": "33edffbc88f3cf1bbc61054e9b41337febea1dc2ebf29a16b9cafd01a11e8c45",
+      "receiver": "0",
+      "beacon": "268435456",
+      "tags": [
+        [
+          9,
+          10,
+          11
+        ],
+        [
+          18,
+          19,
+          20
+        ],
+        [
+          27,
+          28,
+          29
+        ],
+        [
+          35,
+          36,
+          37
+        ],
+        [
+          44,
+          45,
+          46
+        ],
+        [
+          53,
+          54,
+          55
+        ],
+        [
+          61,
+          62,
+          63
+        ]
+      ],
+      "panels": [
+        {
+          "duty": 1,
+          "flat_duration": 1.448,
+          "angular": {
+            "triples": 35,
+            "tags": [
+              1,
+              4,
+              7
+            ],
+            "exclude_from": 0.009395,
+            "ratio_upper": "0.999997590622"
+          },
+          "marginal": {
+            "triples": 35,
+            "tags": [
+              1,
+              4,
+              7
+            ],
+            "exclude_from": 0.010966,
+            "ratio_upper": "0.999996901385"
+          },
+          "previous": {
+            "triples": 35,
+            "tags": [
+              1,
+              4,
+              7
+            ],
+            "exclude_from": 0.011372,
+            "ratio_upper": "0.999998948133"
+          }
+        },
+        {
+          "duty": 2,
+          "flat_duration": 1.448,
+          "angular": {
+            "triples": 35,
+            "tags": [
+              1,
+              4,
+              7
+            ],
+            "exclude_from": 0.00658,
+            "ratio_upper": "0.999999730851"
+          },
+          "marginal": {
+            "triples": 35,
+            "tags": [
+              1,
+              4,
+              7
+            ],
+            "exclude_from": 0.007694,
+            "ratio_upper": "0.999997464782"
+          },
+          "previous": {
+            "triples": 35,
+            "tags": [
+              1,
+              4,
+              7
+            ],
+            "exclude_from": 0.007981,
+            "ratio_upper": "0.999998687732"
+          }
+        }
+      ]
+    },
+    "level202-r3000": {
+      "manifest": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "receiver": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+      "beacon": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623746",
+      "tags": [
+        [
+          9,
+          10,
+          11
+        ],
+        [
+          18,
+          19,
+          20
+        ],
+        [
+          27,
+          28,
+          29
+        ],
+        [
+          35,
+          36,
+          37
+        ],
+        [
+          44,
+          45,
+          46
+        ],
+        [
+          53,
+          54,
+          55
+        ],
+        [
+          61,
+          62,
+          63
+        ]
+      ],
+      "panels": [
+        {
+          "duty": 1,
+          "flat_duration": 1.448,
+          "angular": {
+            "triples": 35,
+            "tags": [
+              1,
+              4,
+              7
+            ],
+            "exclude_from": 0.009121,
+            "ratio_upper": "0.999998800754"
+          },
+          "marginal": {
+            "triples": 35,
+            "tags": [
+              1,
+              4,
+              7
+            ],
+            "exclude_from": 0.010731,
+            "ratio_upper": "0.999997838527"
+          },
+          "previous": {
+            "triples": 35,
+            "tags": [
+              1,
+              4,
+              7
+            ],
+            "exclude_from": 0.011146,
+            "ratio_upper": "0.999996851795"
+          }
+        },
+        {
+          "duty": 2,
+          "flat_duration": 1.448,
+          "angular": {
+            "triples": 35,
+            "tags": [
+              1,
+              3,
+              7
+            ],
+            "exclude_from": 0.007115,
+            "ratio_upper": "0.999998569402"
+          },
+          "marginal": {
+            "triples": 35,
+            "tags": [
+              1,
+              3,
+              7
+            ],
+            "exclude_from": 0.008258,
+            "ratio_upper": "0.999999381851"
+          },
+          "previous": {
+            "triples": 35,
+            "tags": [
+              1,
+              4,
+              7
+            ],
+            "exclude_from": 0.008539,
+            "ratio_upper": "0.999997524105"
+          },
+          "comoving_angular": {
+            "pairs": 21,
+            "tags": [
+              1,
+              7
+            ],
+            "exclude_from": 0.000220195,
+            "ratio_upper": "0.999999966387"
+          },
+          "old_example": {
+            "rate": 0.008538,
+            "tags": [
+              1,
+              4,
+              7
+            ],
+            "pad_and_ratio_upper": [
+              [
+                0.005677,
+                "0.996418765262"
+              ],
+              [
+                0.008272,
+                "0.999999138271"
+              ],
+              [
+                0.008273,
+                "1.000000520482"
+              ]
+            ],
+            "required_raw_error_greater_than": 0.008272,
+            "simultaneous_tail_upper": "0.000000032024336"
+          }
+        }
+      ]
+    }
+  }
+}
