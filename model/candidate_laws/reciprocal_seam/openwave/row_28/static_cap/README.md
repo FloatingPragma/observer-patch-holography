@@ -1,5 +1,7 @@
 # OW-28 · What does the existing finite proof need?
 
+[Two disclosure orders](../horizon_response/normalization/pulse/README.md) select exactly the same final trials. This can locate the horizon without a calibrated lapse if the comparisons really identify prompt tracks and central returns on the stated static branch. It leaves the absolute area open.
+
 [Eight chains and a hand](../horizon_response/normalization/INCIDENCE.md) give a sufficient comparison on a static patch. All eight chains have a common loss direction within each chain. Their identification with prompt light and the proper lapse bound are open.
 
 [Two relative clock responses and one horizon loss](../horizon_response/README.md) would fix the scale on the stated exterior. The [journal test](../sealed_loads/frontier/README.md) bounds how much a single isolated observer could retain at the proposed area. The physical horizon identification is open.

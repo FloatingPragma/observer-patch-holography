@@ -1,5 +1,7 @@
 # Can the pulse tell the receivers when to look?
 
+[Newly received load tags](commits/README.md) select both appointments on the committed record clocks in a joint replay. The tags do not carry the electric outcomes.
+
 **The sender and each receiver can date a single local field reading
 without a clock label.** At the two arrivals, the field gives ages 2
 and 3. Comparing the receivers' hands with one charged exposure gives

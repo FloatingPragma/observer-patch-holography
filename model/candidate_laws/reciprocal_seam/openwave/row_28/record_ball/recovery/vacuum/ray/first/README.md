@@ -1,5 +1,7 @@
 # The first detectable change and the first decisive click
 
+[Can the first pulse change the home counts by enough?](contrast/README.md) For the specified decision with 75% blank retention, counts 5 and 7 are the earliest possible in the enlarged detector class.
+
 **Near can first hear the transfer after two free advances. Far can
 first hear it after three. Neither can get even one click that rules
 out a blank before count 24** using the local field histories below.

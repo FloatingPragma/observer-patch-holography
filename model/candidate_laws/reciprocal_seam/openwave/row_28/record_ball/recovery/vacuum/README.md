@@ -1,5 +1,7 @@
 # Four clock comparisons can establish a local vacuum curvature
 
+[The common list](../../../horizon_response/normalization/pulse/README.md) allows a test without a calibrated lapse. [Journal triggers](ray/recurrence/commits/README.md) distinguish the hand mark from a phase rate.
+
 [Matched trials on the ground](ray/transfer/ground/scale/README.md) recover the phase scale and decode the two [local arrivals](ray/first/README.md). The [sending end](ray/recurrence/sender/README.md) dates the same transfer from a different contact.
 
 [Two quiet clock contacts](ray/transfer/README.md) distinguish field counts zero through three on matched trials of the pulse assay. The proper time unit is open.

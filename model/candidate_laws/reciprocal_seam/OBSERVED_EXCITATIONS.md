@@ -1,5 +1,7 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+**[28 · Can the receiver answer?](openwave/row_28/record_ball/recovery/vacuum/ray/reply/README.md)** A simulated reply on a weak arrival changes the sending contact at free counts 4 and 6. The stronger pulse answers first. [Four shared home tags](openwave/row_28/record_ball/recovery/vacuum/ray/recurrence/commits/README.md) give observer 0 and the hand the same gaps of 1, 2 and 3 commits.
+
 **[28 · When does a pulse become detectable?](openwave/row_28/record_ball/recovery/vacuum/ray/first/README.md)** With the declared ground, the two local histories first respond at 2 and 3. A click impossible on the matched blank first becomes possible at 24 in the stated algebra. [A separate calibration](openwave/row_28/record_ball/recovery/vacuum/ray/transfer/ground/scale/README.md) recovers the field setting without the numerical action unit.
 
 **[28 · Can a pulse select one colour?](openwave/row_28/record_ball/recovery/vacuum/ray/transfer/README.md)** In a simulated follow-up to 30004791520251, one weak arrival selects a single lost home colour. Mixing partners preserves the arrival rate and changes the joint loss. The [exterior test](openwave/row_28/record_ball/capacitor/exterior/README.md) also identifies a stored mode invisible at the specified outside contacts.

@@ -1,5 +1,7 @@
 # A round geometry from three comparisons of colour records
 
+[Four flags](../horizon_response/normalization/pulse/README.md) give exact return sublists. The [signal reply](recovery/vacuum/ray/reply/README.md) tests one assignment of radii.
+
 [Pulse receivers](recovery/vacuum/ray/transfer/ground/scale/README.md) recover two counts with independent hands. [Eight chains](../horizon_response/normalization/INCIDENCE.md) test the geometry at a squared hand mark of 8/9.
 
 [A travelling field](recovery/vacuum/ray/transfer/README.md) drives the loss of one home colour in a follow-up. [Two clock responses](../horizon_response/README.md) and a calibrated loss of horizon entropy would determine the scale. A third clock setting rejects the tested assignment.

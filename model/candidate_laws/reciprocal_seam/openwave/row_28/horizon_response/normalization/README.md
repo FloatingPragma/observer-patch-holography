@@ -1,5 +1,7 @@
 # One class of equal readings can locate the outer sphere
 
+[Two return comparisons](pulse/README.md) suffice without a hand ratio if the same physical stations, prompt tracks and central event order are established. Either measured pulse sets a nonzero interior mark.
+
 [Eight straight tracks and one interior mark](INCIDENCE.md) give a second test. It requires no distance ties.
 
 **The five-ray test needs no angular or length calibration.** Observer 0

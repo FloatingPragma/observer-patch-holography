@@ -1,5 +1,7 @@
 # Can a blank calibrate the pulse and the hand?
 
+A [receiver command](../step/README.md) applies the measured phase to a fresh home comparison. A separate [reply experiment](../../../reply/README.md) detects the return on the sending contact.
+
 **Yes. Leaving one spectator at home calibrates the phase per charge
 third.** With that calibration both receivers recover the signed pulse
 shift and independently count their local hand exposures. The answers

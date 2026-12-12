@@ -1,5 +1,7 @@
 # Can observer 0 recover a balanced report?
 
+[One four-flag list](../../horizon_response/normalization/pulse/README.md) suffices for the return identities. The [pulse phase](vacuum/ray/transfer/ground/step/README.md) can set the step in the next batch.
+
 [Two independent field ages](vacuum/ray/recurrence/README.md) and [one interior hand mark](../../horizon_response/normalization/INCIDENCE.md) test separate premises of the physical interpretation.
 
 [The electric pulse](vacuum/ray/transfer/README.md) can trigger a one-colour loss in a fixed terminal instrument. Mixing partners changes the loss at equal arrival rate.
