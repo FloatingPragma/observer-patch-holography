@@ -1,5 +1,7 @@
 # What the observer's scale reads with the electric field attached
 
+[Opposing charge and load pushes](WEAK_RESPONSE.md) leave a response that changes with the angular preparation even at equal opening work. This excludes a rigid excess over an unchanged background on the tested contacts.
+
 [A six-observer electric push](WEAK_COAST.md) gives 1.4914 to 1.5093 exchange exposures per squared contact from the impulse and displacement. The packet response depends on the contact gain and recurs on a zero-price triple.
 
 [One repeating contact at B](WEAK_SURVIVAL.md) distinguishes the two inventories at the minimum angular price. For any direction of the double and lower, the probability of missing all 32,768 services is below 1/4000.
