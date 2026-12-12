@@ -1,5 +1,7 @@
 # What the observer's scale reads with the electric field attached
 
+[The full frequency survey](WEAK_SURVEY.md) finds the same angular line without setting a final energy window. After three sharp orders the first peak also contains more than twice as many quartet readings as doublet readings. The intermediate singlet selection removes the quartet.
+
 [Three services starting from zero internal energy](WEAK_ZERO.md) prepare the reference and the weighed angular excitation in the same chamber. A measures 3.41848 to 3.41943 neutral exchange units above the initial blank. One service gives the same electric change at zero internal cost on its uniform line.
 
 [The full angular minimum](WEAK_ANGULAR.md) occurs twice among the weak doublets. [A signed crossing](WEAK_CROSSING.md) separates the two copies. The prepared copy gives an inverse current slope of 35.0806 to 35.0899 in contact units. Two finite pushes reject a common sharp free mass for that same copy.
