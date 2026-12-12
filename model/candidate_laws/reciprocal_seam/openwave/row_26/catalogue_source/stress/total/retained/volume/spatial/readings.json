@@ -1,0 +1,71 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "volume_sha256": "94efd4fbb356dc2bbb22bad3bf90a25232a64b15eda9cacc977f1680ec06d4d7",
+  "pilot_sha256": "10fabb2cf38377cdc0bc8d39409c66ca7f4bd7e595ec8382c881656c8c13399e",
+  "menus": {
+    "extra_face": 77342,
+    "route": [
+      1223,
+      1222,
+      1228,
+      1231,
+      1229,
+      1221,
+      1223
+    ],
+    "first": [
+      "0",
+      "1/171",
+      "-1/171"
+    ],
+    "second": [
+      "-1/1539",
+      "859/87723",
+      "-916/87723"
+    ],
+    "held_second": [
+      "-1/1539",
+      "299/29241",
+      "-106/9747"
+    ],
+    "third_projection": "508/171",
+    "hull_ratio_middle": "28/27",
+    "hull_ratio_outer_at_least": "508/171"
+  },
+  "reciprocal_clock": {
+    "taps": [
+      0,
+      7
+    ],
+    "per_signed_write_pair": [
+      "0",
+      "1/9234",
+      "8/29241"
+    ],
+    "normalized_gain_change": "0"
+  },
+  "slopes": {
+    "signal_normal": [
+      1,
+      -1,
+      -1
+    ],
+    "local_normal_response": "-1/9",
+    "normal_variance_open": [
+      "8",
+      "81/10"
+    ],
+    "count_area_loss_open": [
+      "1/60",
+      "3/100"
+    ]
+  },
+  "geometric_test": {
+    "inner_secant_below": "1515/1000",
+    "outer_secant_above": "2101/1000",
+    "ratio_above": "138/100",
+    "common_fit_relative_error_above": "15/100"
+  }
+}

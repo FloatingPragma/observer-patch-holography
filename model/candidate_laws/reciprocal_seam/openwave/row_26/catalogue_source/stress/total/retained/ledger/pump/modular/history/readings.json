@@ -1,0 +1,101 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "single_read_sha256": "cf6c776fe96671a5635e08ef4658fe5b16d6794bc9a6d1cf0e066208b742f6f1",
+  "joint_gain_unit_nats": "722/sqrt(5)",
+  "endpoint_test": {
+    "endpoints": [
+      0,
+      10
+    ],
+    "pairs": [
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        6
+      ]
+    ],
+    "odds_ratio": 6,
+    "blank_cross_moments": [
+      "-22/27",
+      "-79/81"
+    ],
+    "absolute_magnitude_gap": "13/81",
+    "finite_magnitude_gap_above": "0.15"
+  },
+  "gains": [
+    {
+      "intervals": 1,
+      "width": "1/2",
+      "all": 1,
+      "without_terminal": "4/5",
+      "signed_offsets_only": "24/113",
+      "invalid_without_kicks": "49/29"
+    },
+    {
+      "intervals": 1,
+      "width": "2",
+      "all": 1,
+      "without_terminal": "1/5",
+      "signed_offsets_only": "24/173",
+      "invalid_without_kicks": "46/41"
+    },
+    {
+      "intervals": 2,
+      "width": "1/2",
+      "all": 1,
+      "without_terminal": "184/187",
+      "signed_offsets_only": "720/2801",
+      "invalid_without_kicks": "1081/581"
+    },
+    {
+      "intervals": 2,
+      "width": "2",
+      "all": 1,
+      "without_terminal": "37/101",
+      "signed_offsets_only": "720/2141",
+      "invalid_without_kicks": "574/449"
+    },
+    {
+      "intervals": 4,
+      "width": "1/2",
+      "all": 1,
+      "without_terminal": "247472/247499",
+      "signed_offsets_only": "392040/1183123",
+      "invalid_without_kicks": "107761/57161"
+    },
+    {
+      "intervals": 4,
+      "width": "2",
+      "all": 1,
+      "without_terminal": "81767/130919",
+      "signed_offsets_only": "784080/1510361",
+      "invalid_without_kicks": "25772/19447"
+    },
+    {
+      "intervals": 8,
+      "width": "1/2",
+      "all": 1,
+      "without_terminal": "427203762784/427203764971",
+      "signed_offsets_only": "2217618000/52036827731",
+      "invalid_without_kicks": "1392622561/717834641"
+    },
+    {
+      "intervals": 8,
+      "width": "2",
+      "all": 1,
+      "without_terminal": "4801625010517/5584382800213",
+      "signed_offsets_only": "4435236000/25755893767",
+      "invalid_without_kicks": "127395211/85220966"
+    }
+  ],
+  "two_axis_code_max_error_nats": "0.084",
+  "at_least_one_cut_error_above_nats": {
+    "coded_band": 171,
+    "free_angle": 128
+  }
+}
