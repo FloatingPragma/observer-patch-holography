@@ -163,6 +163,15 @@ The last field change is 7/18 with the return and 13/18 without it.
 and one in either order with no balance or return imposed on the inverse.
 Material identification additionally uses the guard against a vacancy.
 
+**Can a later field oscillation hide the split?** On the same contacts
+A delays the repair until the stock comes back. A compares the two
+source links on each schedule with waits n and n−1. An intact exchange
+gives −2 and −40/9 at waits one and two. These [two measured premises](../row_01/single_listener/WAIT.md)
+give a positive moment 4/27. The trivalent chart identity, rational
+spectrum argument and [finite implication](../row_01/single_listener/AllWait.lean)
+then recover the share at H for every positive n in exact arithmetic.
+This result tests any supplied response, including halves.
+
 **Are the integer phases electric?** A [port comparison](../row_01/port_phase/README.md)
 recovers seven turns on one set of triangles and one on another.
 A [common action on the measured principal angles](../row_01/port_phase/LIFTS.md)

@@ -1,0 +1,551 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "run": "level202-r7904",
+  "lead": 79044661257994,
+  "sites": [
+    1553752664,
+    1553752688,
+    1553752667
+  ],
+  "units": "e/3",
+  "engine": "42e4b0ffea1c43c65ebbee770873c1133e9518fd65a7cae56697bdb60a0a08c8",
+  "timed_sha256": "5eee05cad84857005b22bed7ba800ce0ed0dd86684755f7355b03b056045a99f",
+  "supplier_sha256": "8eb608970003b10b545c3a53aa3fdf0a4059ac1a283bf253e68fb5349ff2a974",
+  "interior_moment": "4/27",
+  "parent": [
+    {
+      "wait": 0,
+      "early": [
+        "3",
+        "0"
+      ],
+      "late": [
+        "3",
+        "0"
+      ],
+      "difference": "0",
+      "consecutive": "0",
+      "final": [
+        0,
+        6,
+        0
+      ],
+      "weight": 1,
+      "earlyWrites": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "lateWrites": [
+        0,
+        3,
+        -3,
+        3
+      ]
+    },
+    {
+      "wait": 1,
+      "early": [
+        "7/3",
+        "1/3"
+      ],
+      "late": [
+        "10/3",
+        "-2/3"
+      ],
+      "difference": "-2",
+      "consecutive": "-2",
+      "final": [
+        0,
+        6,
+        0
+      ],
+      "weight": 1,
+      "earlyWrites": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "lateWrites": [
+        0,
+        3,
+        -3,
+        3
+      ]
+    },
+    {
+      "wait": 2,
+      "early": [
+        "41/27",
+        "20/27"
+      ],
+      "late": [
+        "101/27",
+        "-40/27"
+      ],
+      "difference": "-40/9",
+      "consecutive": "-58/9",
+      "final": [
+        0,
+        6,
+        0
+      ],
+      "weight": 1,
+      "earlyWrites": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "lateWrites": [
+        0,
+        3,
+        -3,
+        3
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "coin": 0,
+      "readings": [
+        {
+          "wait": 0,
+          "early": [
+            "3",
+            "0"
+          ],
+          "late": [
+            "3",
+            "0"
+          ],
+          "difference": "0",
+          "consecutive": "0",
+          "final": [
+            4,
+            5,
+            0
+          ],
+          "weight": 0.25,
+          "earlyWrites": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "lateWrites": [
+            0,
+            3,
+            -3,
+            3
+          ]
+        },
+        {
+          "wait": 1,
+          "early": [
+            "7/3",
+            "1/3"
+          ],
+          "late": [
+            "10/3",
+            "-2/3"
+          ],
+          "difference": "-2",
+          "consecutive": "-2",
+          "final": [
+            4,
+            5,
+            0
+          ],
+          "weight": 0.25,
+          "earlyWrites": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "lateWrites": [
+            0,
+            3,
+            -3,
+            3
+          ]
+        },
+        {
+          "wait": 2,
+          "early": [
+            "41/27",
+            "20/27"
+          ],
+          "late": [
+            "101/27",
+            "-40/27"
+          ],
+          "difference": "-40/9",
+          "consecutive": "-58/9",
+          "final": [
+            4,
+            5,
+            0
+          ],
+          "weight": 0.25,
+          "earlyWrites": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "lateWrites": [
+            0,
+            3,
+            -3,
+            3
+          ]
+        }
+      ],
+      "inferred": "1"
+    },
+    {
+      "coin": 0,
+      "readings": [
+        {
+          "wait": 0,
+          "early": [
+            "0",
+            "0"
+          ],
+          "late": [
+            "0",
+            "0"
+          ],
+          "difference": "0",
+          "consecutive": "0",
+          "final": [
+            5,
+            4,
+            0
+          ],
+          "weight": 0.25,
+          "earlyWrites": [
+            0,
+            3,
+            -3,
+            0
+          ],
+          "lateWrites": [
+            0,
+            3,
+            -3,
+            0
+          ]
+        },
+        {
+          "wait": 1,
+          "early": [
+            "1/3",
+            "-2/3"
+          ],
+          "late": [
+            "1/3",
+            "-2/3"
+          ],
+          "difference": "0",
+          "consecutive": "0",
+          "final": [
+            5,
+            4,
+            0
+          ],
+          "weight": 0.25,
+          "earlyWrites": [
+            0,
+            3,
+            -3,
+            0
+          ],
+          "lateWrites": [
+            0,
+            3,
+            -3,
+            0
+          ]
+        },
+        {
+          "wait": 2,
+          "early": [
+            "20/27",
+            "-40/27"
+          ],
+          "late": [
+            "20/27",
+            "-40/27"
+          ],
+          "difference": "0",
+          "consecutive": "0",
+          "final": [
+            5,
+            4,
+            0
+          ],
+          "weight": 0.25,
+          "earlyWrites": [
+            0,
+            3,
+            -3,
+            0
+          ],
+          "lateWrites": [
+            0,
+            3,
+            -3,
+            0
+          ]
+        }
+      ],
+      "inferred": "0"
+    },
+    {
+      "coin": 1,
+      "readings": [
+        {
+          "wait": 0,
+          "early": [
+            "3",
+            "0"
+          ],
+          "late": [
+            "3",
+            "0"
+          ],
+          "difference": "0",
+          "consecutive": "0",
+          "final": [
+            4,
+            5,
+            0
+          ],
+          "weight": 0.25,
+          "earlyWrites": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "lateWrites": [
+            0,
+            3,
+            -3,
+            3
+          ]
+        },
+        {
+          "wait": 1,
+          "early": [
+            "7/3",
+            "1/3"
+          ],
+          "late": [
+            "10/3",
+            "-2/3"
+          ],
+          "difference": "-2",
+          "consecutive": "-2",
+          "final": [
+            4,
+            5,
+            0
+          ],
+          "weight": 0.25,
+          "earlyWrites": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "lateWrites": [
+            0,
+            3,
+            -3,
+            3
+          ]
+        },
+        {
+          "wait": 2,
+          "early": [
+            "41/27",
+            "20/27"
+          ],
+          "late": [
+            "101/27",
+            "-40/27"
+          ],
+          "difference": "-40/9",
+          "consecutive": "-58/9",
+          "final": [
+            4,
+            5,
+            0
+          ],
+          "weight": 0.25,
+          "earlyWrites": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "lateWrites": [
+            0,
+            3,
+            -3,
+            3
+          ]
+        }
+      ],
+      "inferred": "1"
+    },
+    {
+      "coin": 1,
+      "readings": [
+        {
+          "wait": 0,
+          "early": [
+            "0",
+            "0"
+          ],
+          "late": [
+            "0",
+            "0"
+          ],
+          "difference": "0",
+          "consecutive": "0",
+          "final": [
+            5,
+            4,
+            0
+          ],
+          "weight": 0.25,
+          "earlyWrites": [
+            0,
+            3,
+            -3,
+            0
+          ],
+          "lateWrites": [
+            0,
+            3,
+            -3,
+            0
+          ]
+        },
+        {
+          "wait": 1,
+          "early": [
+            "1/3",
+            "-2/3"
+          ],
+          "late": [
+            "1/3",
+            "-2/3"
+          ],
+          "difference": "0",
+          "consecutive": "0",
+          "final": [
+            5,
+            4,
+            0
+          ],
+          "weight": 0.25,
+          "earlyWrites": [
+            0,
+            3,
+            -3,
+            0
+          ],
+          "lateWrites": [
+            0,
+            3,
+            -3,
+            0
+          ]
+        },
+        {
+          "wait": 2,
+          "early": [
+            "20/27",
+            "-40/27"
+          ],
+          "late": [
+            "20/27",
+            "-40/27"
+          ],
+          "difference": "0",
+          "consecutive": "0",
+          "final": [
+            5,
+            4,
+            0
+          ],
+          "weight": 0.25,
+          "earlyWrites": [
+            0,
+            3,
+            -3,
+            0
+          ],
+          "lateWrites": [
+            0,
+            3,
+            -3,
+            0
+          ]
+        }
+      ],
+      "inferred": "0"
+    }
+  ],
+  "controls": [
+    {
+      "toH": "3/2",
+      "local": [
+        "0",
+        "-1",
+        "-29/9"
+      ]
+    },
+    {
+      "toH": "3/4",
+      "local": [
+        "0",
+        "-1/2",
+        "-29/18"
+      ]
+    },
+    {
+      "toH": "9/4",
+      "local": [
+        "0",
+        "-3/2",
+        "-29/6"
+      ]
+    },
+    {
+      "toH": "-3/2",
+      "local": [
+        "0",
+        "1",
+        "29/9"
+      ]
+    },
+    {
+      "toH": "9/2",
+      "local": [
+        "0",
+        "-3",
+        "-29/3"
+      ]
+    }
+  ]
+}

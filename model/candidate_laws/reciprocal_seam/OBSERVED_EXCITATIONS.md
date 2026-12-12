@@ -1,5 +1,7 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+On a [prepared Level 1 split](openwave/row_13/coherent_exit/overlap/common/attainable/README.md), station 79 is isolated from the other eight holders. Observers who keep only this placement can still establish a joint signal with a calibrated detector. Keeping a route record erases the signal. The placement occurs on 4.5126% of heralded attempts. This result belongs to the small sphere, separate from the Level 202 catalogue layouts.
+
 At the [two catalogue encounters](openwave/row_14/camera_release/README.md), two overlapping groups have the neutral charge total. New preparations on their enrolments give a positive centre and a joint signal after two free field comparisons. Both can coexist with a separation that lowers the average field work. [Try the comparison](https://ldc.floatingpragma.ai/catalogue.html#groups).
 
 The [two clock readings](openwave/experiments/two_line_delay/README.md) distinguish all 64 local sampling schedules in the test. The [receiver-only phase comparison](openwave/experiments/same_load_signal/receiver/README.md) distinguishes two radiation signals without an emitter report. The emitter’s charge returns home.

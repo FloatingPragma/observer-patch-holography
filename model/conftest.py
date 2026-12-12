@@ -2,8 +2,14 @@
 
 Tests marked ``collider`` read the Large Defect Collider checkout beside this repository. They are skipped where it
 is absent, as on the CI runner.
+
+CI collects with ``consider_namespace_packages``, so every test module gets its full dotted name. A test written as
+a script that imports a module of its own folder by bare name is imported again with that folder on ``sys.path``,
+as running it in its folder would. The bare modules it loaded are then dropped from ``sys.modules`` so that another
+folder's module of the same name is not reused.
 """
 
+import sys
 from pathlib import Path
 
 import pytest
@@ -18,6 +24,30 @@ collect_ignore = [
     "experiments/n4_register_defect_catalogue",
     "experiments/mamenas_visser_family_measurements/observer_metrology",
 ]
+
+
+class _Module(pytest.Module):
+    def _getobj(self):
+        try:
+            return super()._getobj()
+        except self.CollectError as error:
+            folder = self.path.parent
+            name = (getattr(error.__cause__, "name", None) or "").partition(".")[0]
+            if not name or not ((folder / f"{name}.py").is_file() or (folder / name).is_dir()):
+                raise
+        if str(folder) not in sys.path:
+            sys.path.insert(0, str(folder))
+        before = set(sys.modules)
+        module = super()._getobj()
+        for loaded in set(sys.modules) - before:
+            source = getattr(sys.modules[loaded], "__file__", None)
+            if "." not in loaded and source and Path(source).resolve().parent == folder.resolve():
+                del sys.modules[loaded]
+        return module
+
+
+def pytest_pycollect_makemodule(module_path, parent):
+    return _Module.from_parent(parent, path=module_path)
 
 
 def pytest_configure(config):

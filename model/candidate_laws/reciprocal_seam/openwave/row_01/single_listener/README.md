@@ -10,6 +10,10 @@ allowing any real size and either sign for each transfer.
 · [Exact inverse](replay.py) · [Lean implications](Timed.lean)
 · [Extent of the calculation](GUARD.md) · [Three noisy cosine averages](COSINES.md)
 
+A [separate comparison with a delayed repair](WAIT.md) lets A recover
+the share sent to H for every positive integer wait, using paired
+readings one update apart. Its calibration uses two short measurements.
+
 ## Who compares what?
 
 Use the [charged lead](../../row_02/catalogue_balance/LISTENERS.md) at
