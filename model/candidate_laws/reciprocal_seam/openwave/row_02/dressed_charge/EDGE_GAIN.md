@@ -53,11 +53,11 @@ Let $q=2^{-68}$. The [tests](test_edge_gain.py) independently count negative piv
 | Simulated setting | Predicted charging frequency in $10^{-23}$ radians per comparison |
 | --- | ---: |
 | Nominal | 3.926801 to 3.926896 |
-| Every gain increased by $q$ | 11.04899 to 11.04910 |
+| Every charged gain increased by $q$ | 11.04899 to 11.04910 |
 | Only 2663–2660 decreased by $q$, only when all open | −1.887239 to −1.887144 |
 | Only $V_1$ raised by $q/3$ | 50.43912 to 50.43922 |
 
-The third change evades every isolated contact test. The fourth separates diagonal drift from gain drift. These seeded simulations draw aggregate counts for **458,621,976,576 trials**. They assume stable clocks, phase control, storage and coherence for up to $2^{100}+2(W-1)$ comparisons. The archived observers did not run that schedule.
+The third change evades every isolated contact test. The fourth separates diagonal drift from gain drift. These seeded simulations draw aggregate counts for **458,621,976,576 trials**. They assume stable clocks, phase control, storage and coherence for up to $2^{100}+2(W-1)$ comparisons for the release and random waits, plus up to 94 comparisons for loading and reversal. The isolated error includes one binary64 spacing at the largest reported shift. The archived observers did not run that schedule.
 
 If the simultaneous electric terms may also change, even exact ordinary frequencies are insufficient. For nominal lowest rate $x$, factor $G-xI=LL^T$ with a 45 by 44 lower bidiagonal $L$. Choose a bidiagonal $C$ keeping the first diagonal entry and satisfying $C^TC=L^TL+2xI$. In order, increase the squared subdiagonal by $2x$ plus the loss in that column's squared diagonal. Preserve each adjacent product by reducing the next diagonal. All square roots stay positive. Then $CC^T-xI$ preserves the 44 ordinary frequencies and replaces $x$ by $-x$. The [control](test_edge_gain.py) finds changes below $1.18\times10^{-22}$ in the electric terms and $2.36\times10^{-22}$ in gains. This is a different diagonal response. A direct [charging measurement](edge_clock.py) can discriminate it.
 

@@ -1,5 +1,113 @@
 # What the observer's scale reads with the electric field attached
 
+[Pushing the three measured lines through one seam](WEAK_MOUTH.md) gives incompatible free mass estimates even after allowing a common energy offset and arbitrary conversion factor. Work and current agree on the response, which changes sign when the mouth turns.
+
+[A neutral supplier with all three transfer contacts open](WEAK_STATION.md) loses 2.0338 to 2.0399 units on the lower line. Its own before and after readings agree with the charge records. A parity test distinguishes the standing wave from a mixture with the same location counts.
+
+[A neutral work supply](WEAK_SUPPLY.md) can pay two charged angular lines exactly. The lower price reads 3.4171 to 3.4206 at both observers. Halving the supply rate removes both exact matches.
+
+[Stationary prices with the transfer contacts active](WEAK_ACTIVE.md) show a sign change in the lowest one-charge excess. Four single-charge readings predict all three pair lines on a measured reference.
+
+[Charge motion on the four-chamber reference](WEAK_WEDGE.md) gives eighteen two-charge arrival probabilities predicted from one-charge measurements. The same transfer with the other background sign fails that test.
+
+[A four-chamber reference](WEAK_REFERENCE.md) gives opposite predictions for two identical charged tags at the same clock price. Measuring the background first tests the sign without selecting the final pair jointly.
+
+[Weighing the donor and receiver in one scan](WEAK_SETTLEMENT.md) gives 6.8278 to 6.8474 exchange units for the complete pair after the sender recovers its blank. Every endpoint field has the same squared price as at the start.
+
+[The minimum across all one-chamber inventories](WEAK_MINIMUM.md) follows from 77 permutation classes. At B’s charge and load a calibrated current also distinguishes the two doublet copies at this price.
+
+[An exchange of one negative charge](WEAK_RETURN.md) returns the original double blank to A. B finds the angular line in a blind frequency scan and two neighbours weigh the same frequency window by electric changes.
+
+[A phase between two placements](WEAK_WHOLE.md) separates the responses of material, charge and line recovery at any two distinct positive algebraic waits on three releases.
+
+[A release with electric pricing active](WEAK_LIVE.md) transmits the angular line at matched endpoint prices for both weak partners.
+
+[A search below the measured price](WEAK_EMISSION.md) finds two lower exits. No lower, rotation-invariant stationary selection with this inventory passes the complete spin response test.
+
+[Pushing the released line](WEAK_DRIFT.md) gives an immediate response that reverses after one calibrated wait. Pushing every stock gives more work in the blank.
+
+[A controlled three-chamber transfer](WEAK_MOBILITY.md) delivers all four angular components with probability above .99934 conditional on loading. Removing the intermediate checks gives zero at the far end.
+
+[A second service distinguishes the two five-double preparations](WEAK_LADDER.md) at the same charge and angular price. It accepts one with probability 1/484 and the other with probability zero. A wider inventory comparison finds two distinct terminal preparations.
+
+[Exchanging the entire contents before or after a wait](WEAK_DIFFERENTIAL.md) resolves a local clock difference. A phase proportional to total load on the common wait remains invisible.
+
+[With no checks in flight, B recovers the charged angular line](WEAK_FLIGHT.md) on .2376% to .2396% of A's prepared launches. A separate comparison certifies four entangled dimensions on arrival. With one bridge charge crosses but the whole line cannot.
+
+[A and H start at zero exchange energy and form both products on one link.](WEAK_THRESHOLD.md) The two angular lines together cost 6.83667 to 6.83856 exchange units. A balanced circulation removes the electric cost and gives 6.83726 to 6.83821. The same charge records also admit zero exchange energy outside this angular type.
+
+[Two neighbours can read the entire exchange energy](WEAK_ELECTRIC.md) through five electric comparisons on any mixture or superposition of the four weak labels. The charge records give 3.41860 to 3.41911 exchange units above the zero blank and correctly price an interfering preparation.
+
+[Two neighbours recover the line from simultaneous electric changes](WEAK_COINCIDENCE.md) at 3.41750 to 3.42014 neutral exchange units. A timed measurement also distinguishes an interfering preparation from its dephased mixture.
+
+[A pulse on every negative charge](WEAK_KICK.md) costs less work on the angular line than on either reference. This rules out an unchanged reference plus a positive free recoil on that plate.
+
+[Exchanging two weighed preparations](WEAK_STAR.md) gives opposite order signs in different joint angular sectors. Identical inputs give plus on this route. Copying the first current removes the interference.
+
+[Reversing two charge probes](WEAK_MOMENT.md) gives a spin-half interference pattern across all five copies at the minimum angular price. For perpendicular probes the bright fraction changes from zero to 95% when A omits the middle line selection.
+
+[The full frequency survey](WEAK_SURVEY.md) finds the same angular line without setting a final energy window. After three sharp orders the first peak also contains more than twice as many quartet readings as doublet readings. The intermediate singlet selection removes the quartet.
+
+[Three services starting from zero internal energy](WEAK_ZERO.md) prepare the reference and the weighed angular excitation in the same chamber. A measures 3.41848 to 3.41943 neutral exchange units above the initial blank. One service gives the same electric change at zero internal cost on its uniform line.
+
+[The full angular minimum](WEAK_ANGULAR.md) occurs twice among the weak doublets. [A signed crossing](WEAK_CROSSING.md) separates the two copies. The prepared copy gives an inverse current slope of 35.0806 to 35.0899 in contact units. Two finite pushes reject a common sharp free mass for that same copy.
+
+[Five settings of one contact](WEAK_EXCHANGE.md) preserve both angular signs of either even line on a successful return. An unread copy of the setting destroys the entanglement. [Averaging all bearings](WEAK_SPEED.md) leaves incompatible rest energies at two pulse strengths under the sharp free velocity interpretation of the odd lines.
+
+[Two half-filled receivers](WEAK_PAIR.md) measure a pair excess of 4.07368 to 4.07388 neutral exchange units from one strict service. Independent switching gives 2.03680 to 2.03699 on either side. A second charged doublet on the same preparation costs zero after field subtraction.
+
+The [order of two half turns](WEAK_TURN.md) gives a minus on the priced weak doublet when the turns use separate references for the fast sign. With the same reference they give plus.
+
+The [two-stock recoil comparison](WEAK_RECOIL.md) tests every common weighting of U and L along the receiving axis. Every nonzero choice separates the two orientations, both with and without the one-cell electric reader.
+
+[The one-cell field reader](ORBITAL_FIELD.md) distinguishes the two weak preparations by their magnetic response and by the signal they send after a drive. After subtracting the stored singlet, the added kick curvatures differ at the same energy and slow sign.
+
+[A lower added to a weak singlet](WEAK_ORBITAL.md) gives a weak doublet with both angular signs. Its lowest selected line costs 0.41874 to 0.41899 exchange units relative to leaving the lower at A. A quartet at the same price fails the weak comparison.
+
+The [cyclic drive](ORBITAL_WORK.md) extracts work from every preparation on the original two charged lines. On a different [filled reference](WEAK_BLANK.md), the alternating electric supports exclude a stationary weak singlet at any price.
+
+[A and B open all five contacts](ORBITAL_PASSAGE.md). The full eight-dimensional signal can cross. At the selected wait A accepts about 0.44% of launches. The stationary label changes on about 4.94% of arrivals. A single bridge blocks the passage at every wait.
+
+[Thirty local current readings](ORBITAL_CURRENT.md) recover both angular signs of the joint excitation. They give opposite initial responses on the two lines. A hemisphere kick puts one quarter of the probability outside the selected space. This part takes all the work.
+
+[One stored upper and one delivered lower](ORBITAL_BALANCE.md) give two spin readings and two resolved prices under ordinary exchange. An optimal reader given only the lower loses part of the orientation information. Sending both stocks preserves it. A double can replace the lower in this comparison.
+
+On the [15 contacts of the light apparatus](OPEN_RECOIL.md), B compares a negative arrival with a second negative by counting charge outcomes. The comparison resolves a change of exchange sign. The measured initial inertia stays between 1.996 and 2.016 route units across all preparations. Halving the exchange rate doubles it.
+
+The [light and receiver balance](PASSIVE_LIGHT.md) checks both directions on each of the three measured routes. Even with all 26 stationary receiver energies, one incoming quantum misses exact work balance by at least 0.00911 units. The free clock phases give a separate test.
+
+Two [neutral markers](MARKER_TURN.md) give the first excited line of one negative lower the measured rotation probabilities of slow spin. The increment above a return to the donor is 0.3723 to 0.3746 neutral exchange units. Disconnecting the markers removes the increment and the turn sign. A neutral upper driving the same contacts gives the same increment.
+
+The [vacant receiver](STOCK_BALANCE.md) measures one addition relative to the average price of taking a stock from the donor. Twelve source settings give 39.986 to 40.014 exchange units with the stronger load contact. The neutral control gives the same interval. Two separated deliveries give 79.80 to 80.20 and two additions in the same receiver give 65.738 to 65.791.
+
+The [two charge patterns on the weighed line](GATEWAY_TURNS.md) reproduce all 120 signed turns when the observers pulse internal exchanges. A separate position reading resolves sixteen ports after starting from eight. The measured sign can come from controlled motion alone.
+
+The [two cells sharing the birth port](GATEWAY_PAIR.md) can retain the lower without a preparatory inward swap. After compensating the measured field price the retained energy is 2.99984 to 3.00019 neutral exchange units. Two separated preparations give 5.99982 to 6.00019. Equal exchange gains leave zero indefinitely confined weight from the same gateway.
+
+Two [independent proper waits](SUPPLIER_ECHO.md) could separate a charge from the work of its donor. The receiver clocks have no such archived readings. A [three-axis measurement](MOMENT_BALANCE.md) recovers rest energy on the free control using only histograms. Both guide settings fail its first-axis tests.
+
+The [lower and double](CHARGE_SPECTRUM.md) give the same inertia at all four single lines. Their measurements predict every joint energy and signed current in the six-dimensional antisymmetric sector. A terminal load guard distinguishes the two stocks even though their charge motion agrees with that of two identical fermions on the junction.
+
+When A, B and C [retain all three lines](PACKET_METER.md), the scale reads 3.0992 to 3.1007 in route units without using the pulse dial. The work and current exclude a rigid free recoil even for a mixture with unknown impulse at each setting and a common velocity offset.
+
+Opening the third contact lets the observers [select a line with an exchange minus](NEUTRAL_EXCHANGE.md). They begin with a sharp upper and vacancy beside two negatives. Recording the neutral position removes the definite sign without changing the charged positions. The measured inertia belongs to the joint preparation.
+
+On the [guarded Level 202 receiver route](GUARDED_SCALE.md), a clock and two position flags recover inertia between 1.74318 and 1.74344 in route units. The reading doubles for two separated preparations and quadruples for two identical singles sharing one vacancy. The same three recoil readings exclude a common free relativistic mass for the guided single.
+
+Opening [all six links](LOOP_SCALE.md) gives a lowest circulating line with inertia 1.20270 to 1.20357 in loop units. A change of backing moves it to 1.20070 to 1.20156. Each registered source label can reach this same line.
+
+On the three [Level 202 delivery links](REGISTERED_INERTIA.md) the negative lower gives 1.01154 to 1.01167 times the neutral upper's impulse mass in the c5 preparation. The original translations give equal responses. Two [mode readings and phase correction](TAG_RECOVERY.md) restore the signed labels with probability above 0.9998 after 36 comparisons. The labels show no relative clock shift.
+
+On the Level 4 guide, [two measured speeds and energy gains](SPEED_SHELL.md) predict a third speed and determine the low-speed inertia. No common limiting speed fits a free relativistic mass to those same readings. The [joint translation test](PAIR_TRANSLATION.md) measures separately how the supports and the ends change the recoil.
+
+**The three [registered labels](../../row_11/echo/registration/README.md) give the same response on direct delivery.** The [joint impulse and label detector](LABEL_RECOIL.md) can distinguish them when one arm takes a different route. The [passive clock](LABEL_CLOCK.md) gives identical energy spectra for the three labels at each station. After one free comparison the chance of keeping the label is 0.960423 at the source and 0.950705 at the receiver.
+
+On the Level 4 apparatus, [four launches and a withheld collision](RESPONSE_BALANCE.md) distinguish alternating electric costs from alternating exchange. Separate local measurements at every seat and bond leave less than 0.000109 neutral exchange units unaccounted for relative to the parked calibration.
+
+**A finite collision transfers energy between the two partners.** On Level 4 replicas the [moving packets](PULSE_RECOIL.md) give a common band half-gap of 0.03903 to 0.04407 in neutral exchange units with the gain and centre left free. [Kicking the same packets](PULSE_IMPULSE.md) gives five different immediate responses. The measured alternating electric work accounts for the half-gap. [Two Level 202 births](FACE_RECOIL.md) give a separate control where the field responds and the primary contact transfers no charge.
+
+The [ideal scattering calculation](SCATTER.md) predicts which neutral signals reverse. The [finite window](SCATTER_WINDOW.md) tests the local phase and a held launch without identifying a stationary wave on the entire finite guide. [Alternating which contacts open](EDGE_LAYERS.md) tests whether the tiny charging frequency survives a local exchange schedule.
+
 **The lowest charge reading changes with the scale.** On [two Level 202 camera replicas](EDGE_CAMERA.md), observers 1569296118 and 1597173462 use the recorded negative singles and a prepared electric guide. The [45-site device](CHARGED_EDGE.md) gives a positive first line at 3.92685 × 10⁻²³ radians per comparison. The [joint counter](EDGE_PAIR.md) reads 1.905 to 2.082 times the single reading. Changing one length by four sites moves that ratio to about 1 or 82. The sharp counts are simulations. None of the sixteen tested lengths gives the electron benchmark under the [stated clock conversion](FRAME_REFERENCE.md).
 
 **Which choices matter?** The [other 44 lines](EDGE_GAIN.md) predict the first frequency if the held electric terms transfer to the open guide. A [separate field step](EDGE_SPLIT.md) removes the tiny scale. A [different storage arm](FRAME_REFERENCE.md) changes the nine-site reading, and [sequential releases](FRAME_SPLIT.md) test confinement under different timing. [Replaying the aperture](FRAME_CAMERA.md) distinguishes the recorded field from the prepared field. The [barrier test](CLOCK_BARRIER.md) measures a splitting with the same charge on both sides.
@@ -112,6 +220,15 @@ python -B -W error -m "$pkg.edge_split"
 python -B -W error -m "$pkg.edge_camera" "$COLLIDER/docs/LSS/data/player-electric"
 python -B -W error -m "$pkg.edge_pair" "$COLLIDER/docs/LSS/data/player-electric"
 python -B -W error -m "$pkg.edge_gain"
+python -B -W error -m "$pkg.edge_layers"
+python -B -W error -m "$pkg.face_recoil" "$COLLIDER/docs/LSS/data/player-electric"
+python -B -W error -m "$pkg.scatter"
+python -B -W error -m "$pkg.scatter_window"
+python -B -W error -m "$pkg.pulse_recoil"
+python -B -W error -m "$pkg.pulse_impulse"
+python -B -W error -m "$pkg.response_balance"
+python -B -W error -m "$pkg.label_clock"
+python -B -W error -m "$pkg.label_recoil"
 python -B -W error -m "$pkg.weigh" --archive "$ARCHIVE" --collider "$COLLIDER" --verify
 python -B -W error -m "$pkg.echo" --verify
 python -B -W error -m "$pkg.path_clock" --verify

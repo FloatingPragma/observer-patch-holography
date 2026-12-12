@@ -174,4 +174,105 @@ theorem second_node (cancel : ∀ u v : R, v ≠ 0 → u*v = 0 → u = 0)
 
 end Exit
 
+namespace Recoil
+
+/-- At one seat, u is the amplitude, s the sum of neighboring amplitudes
+and t the sum reached in two hops. Missing neighbors contribute nothing.
+Use a signed staggered cost m at this seat, hence -m at each neighbor. -/
+theorem finite_square (j m u s t : R) :
+    m*(m*u-j*s) - j*(-m*s-j*t) = m*m*u+j*j*t := by grind
+
+/-- v is the second readout of G, t the real boundary cross term, b the
+endpoint probability and p the measured squared cosine. Clear quarters.
+The two premises expand the square about the fitted centre and evaluate
+it by the finite recurrence, respectively. -/
+theorem moment_offset (v t b p u j c m a : R)
+    (expand : a = 4*v+4*j*t+j*j*b-8*c*u-4*c*j*b+4*c*c)
+    (measured : a = 4*m*m+j*j*(4*p-b)) :
+    4*v+4*j*t-j*j*(4*p-2*b) = 4*c*(2*u+j*b)+4*(m*m-c*c) := by
+  grind
+
+/-- At unit exchange with centre -m, the same measurements give the
+half-gap when the corrected first moment is nonzero. -/
+theorem packet_inverse (v t b p u m : R)
+    (mom : 4*v+4*t-(4*p-2*b) = 4*(-m)*(2*u+b)+4*(m*m-(-m)*(-m))) :
+    4*m*(2*u+b) = 4*p-2*b-4*v-4*t := by grind
+
+/-- The measured loss of the neutral signal pays the charged gain and
+the connected contact energy. Omitting that term biases the inverse. -/
+theorem contact_correction (loss gain adjacent odd j : R)
+    (balance : gain-loss+j*odd-adjacent = 0) :
+    gain = loss+adjacent-j*odd := by grind
+
+end Recoil
+
+namespace Packet
+
+open Lean.Grind OrderedRing
+
+variable {F : Type} [CommRing F] [LE F] [LT F] [Std.IsLinearOrder F]
+  [Std.LawfulOrderLT F] [OrderedRing F]
+
+/-- The tangent at the first positive energy bounds the signed work below.
+The transverse momentum and rest mass enter only through r. -/
+theorem tangent (r p d a b v : F) (ha : 0 < a) (hb : 0 ≤ b)
+    (left : a*a = r*r + p*p) (right : b*b = r*r + (p+d)*(p+d))
+    (current : a*v = p) : v*d ≤ b-a := by
+  have he : (a*b)^2 - (a*a+p*d)^2 = (r*d)^2 := by grind
+  have hn : 0 ≤ (r*d)^2 := sq_nonneg
+  have hab : 0 ≤ a*b := mul_nonneg (by grind) hb
+  by_cases h : a*b < a*a+p*d
+  · have := mul_pos (show 0 < a*a+p*d-a*b by grind)
+      (show 0 < a*a+p*d+a*b by grind)
+    have hid : (a*a+p*d-a*b)*(a*a+p*d+a*b) = -((r*d)^2) := by grind
+    rw [hid] at this
+    grind
+  by_cases h' : b-a < v*d
+  · have := mul_lt_mul_of_pos_left h' ha
+    have h1 : a*(b-a) = a*b-a*a := by grind
+    have h2 : a*(v*d) = p*d := by grind
+    rw [h1,h2] at this
+    grind
+  grind
+
+/-- Positive mixtures of records preserve each bound with the same d. -/
+theorem mix (d v w k l x : F) (hv : v*d ≤ k) (hw : w*d ≤ l)
+    (hx : 0 ≤ x) : (v+x*w)*d ≤ k+x*l := by
+  have h := mul_le_mul_of_nonneg_left hw hx
+  have eq : (v+x*w)*d = v*d+x*(w*d) := by grind
+  rw [eq]
+  grind
+
+/-- A rise in work with a falling signed velocity forces the final velocity
+below the zero of the reader, even if the impulse can be changed arbitrarily. -/
+theorem below (x y u d k : F) (order : y < x) (rise : 0 < k)
+    (lo : (x-u)*d ≤ k) (hi : k ≤ (y-u)*d) : y < u := by
+  have hd : d < 0 := by
+    by_cases h : 0 < d
+    · have := mul_lt_mul_of_pos_right (show y-u < x-u by grind) h
+      grind
+    by_cases hz : d = 0
+    · have h0 : (y-u)*d = 0 := by grind
+      grind
+    grind
+  by_cases h : 0 ≤ y-u
+  · have := mul_nonneg h (show 0 ≤ -d by grind)
+    have h' : (y-u)*(-d) = -((y-u)*d) := by grind
+    grind
+  grind
+
+/-- The two directions cannot share even an unknown velocity zero. -/
+theorem mirrors (x y z t u d f k l : F)
+    (fall : y < x) (rise : z < t) (split : t ≤ y)
+    (kp : 0 < k) (km : 0 < l)
+    (lp : (x-u)*d ≤ k) (hp : k ≤ (y-u)*d)
+    (lm : (z-u)*f ≤ l) (hm : l ≤ (t-u)*f) : False := by
+  have a := below x y u d k fall kp lp hp
+  have b := below (-z) (-t) (-u) (-f) l (by grind) km
+    (by rw [show (-z - -u)*(-f) = (z-u)*f by grind]; exact lm)
+    (by rw [show (-t - -u)*(-f) = (t-u)*f by grind]; exact hm)
+  grind
+
+end Packet
+
 end ReciprocalSeam.ChargedBand

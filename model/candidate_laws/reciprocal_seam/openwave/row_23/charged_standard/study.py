@@ -89,6 +89,8 @@ def acquire_prices(L, m, lines, half):
         80, dtype=object
     )
     N, z = DomainMatrix.from_list(matrix.tolist(), ZZ).inv_den()
+    # Fraction requires a Rational denominator even when ZZ uses FLINT integers.
+    z = int(z)
     N = np.array(N.to_list(), dtype=object) * half.denominator
     assert np.array_equal(matrix @ N, np.eye(80, dtype=object) * (z * half.denominator))
 
