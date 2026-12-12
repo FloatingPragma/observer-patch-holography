@@ -1,10 +1,16 @@
 # Can a switched source delay or deflect another observer’s signal?
 
-**Partial on Reciprocal Seam · Expected 🚧.** A marked pulse arrives later and turns inward through persistent cold receivers. Two material lines account for both bands. The original clock line keeps its rate to first order. Derive the delay or clock shift and the bending from one gravitational geometry. Explain the exterior response independently of the programmed medium.
+**Partial on Reciprocal Seam · Expected 🚧.** The same free pulse leaves six signed transmissions unchanged, including an overlap control. Three bearings sum to 180°. A marked pulse turns and arrives later through persistent cold receivers. Derive a gravitational delay or clock shift and bending from one source and geometry. The free field cone and programmed medium give different readings.
+
+An integer replay gives three 60° corners. A convex equatorial optical triangle around a positive spherical vacuum mass would have an angle deficit. The free chart cannot describe that entire cone by changing clocks alone. A separate mobile-source test suppresses the direct scattered signal of the specified passing beam faster than every inverse power of range. [Triangle](../row_27/phase_source/stationary/direct/triangle/NOTE.md) · [Mobile source](../row_27/phase_source/stationary/direct/NOTE.md) · [Pulse work](../row_26/vacuum_release/retarded/cold/region/disk/NOTE.md)
+
+### Probe and material controls
+
+A marked pulse arrives later and turns inward through persistent cold receivers. Two material lines account for both bands. The original clock line keeps its rate to first order. Derive the delay or clock shift and the bending from one gravitational geometry. Explain the exterior response independently of the programmed medium.
 
 A single cold receiver at each occupied site suffices in the thin-row limit. A two-band check predicts the held arrival. On one local clock a single reflection changes strength only. Overlapping echoes can give both effects and reverse them when the rows are interchanged. A null rate shift is a control. A gravitational delay alone alongside bending would meet the timing clause. [Transmitted packet](../row_27/phase_source/stationary/medium/autonomous/flight/NOTE.md) · [Persistent receiver](../row_27/phase_source/stationary/medium/autonomous/NOTE.md) · [Local clock](../row_27/phase_source/stationary/medium/autonomous/clock/NOTE.md) · [Two bands](../row_27/phase_source/stationary/medium/autonomous/dispersion/NOTE.md) · [Calibrated lines](../row_27/phase_source/stationary/medium/autonomous/dispersion/calibrated/NOTE.md) · [Echo](../row_27/phase_source/stationary/medium/autonomous/flight/echo/NOTE.md)
 
-### Earlier comparisons
+### Other comparisons
 
 A marked pulse arrives later and tilts inward in both directions through a calibrated strip. A common response across the strip removes the tilt. The extended medium and the magnetic ruler disagree on which direction slows more. Show how the same source predicts a gravitational delay or clock shift and bending without supplying the effect through a programmed medium.
 
