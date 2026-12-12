@@ -6506,13 +6506,15 @@
    "category": "OpenWave Recovery",
    "status": "Demonstrated",
    "what": "Particles persist under free evolution, while localized configurations in many classical field theories collapse or disperse, as Derrick's theorem shows.",
-   "why": "Interval Echo retains signed history with weight at least 0.9999994989, and a private Reciprocal Seam launch tests radiative persistence against a timed replacement while free material motion remains open.",
+   "why": "Interval Echo retains signed history with weight at least 0.9999994989. On Reciprocal Seam a source return and distant electric readings detect a timed classical replacement on a public launch. Free material motion remains open.",
    "premises": [],
    "lean": [
     "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/SectorHistory.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_04/full_local_state/RankOnePersistence.lean"
    ],
    "model": [
+    "model/candidate_laws/reciprocal_seam/openwave/row_04/public_signal/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_23/private_transfer/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_04/private_signal/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_04/ordinary_signal/README.md",
     "model/candidate_laws/interval_echo/openwave/review_packets/row_04/spectroscopy_release/METHOD_NOTE.md",
@@ -7332,12 +7334,13 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "Protons and neutrons are stable bound states of three quarks held together by the strong force.",
-   "why": "On two Reciprocal Seam preparations exact field isolation prevents three intact groups from separating, although neutral members can leave and cheaper splits exist.",
+   "why": "At exact field energy two Reciprocal Seam preparations resist separation into three intact groups. A booked swap can destroy the identification. Two reports three contacts apart expose the loss.",
    "premises": [],
    "lean": [
     "model/candidate_laws/reciprocal_seam/openwave/row_13/BindingBridge.lean"
    ],
    "model": [
+    "model/candidate_laws/reciprocal_seam/openwave/row_13/material_loss/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_13/isolated_groups/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_13/colour_selection/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_13/colour_selection/collisions/README.md",
@@ -7391,13 +7394,15 @@
    "category": "OpenWave Recovery",
    "status": "Open",
    "what": "The neutron is slightly heavier than the proton and has a positive core with a negative outer charge distribution.",
-   "why": "Observers distinguish the neutral shell profile and preparation-dependent stationary work on Reciprocal Seam, while the companion and an undetermined charge offset leave isolated rest masses open.",
+   "why": "Separate exchanges expose a change hidden by a companion on Reciprocal Seam. Every balanced reading misses a common price per signed charge. The isolated mass order remains open.",
    "premises": [],
    "lean": [
     "Lean/Screen/NeutralClusterEnergy.lean",
     "model/candidate_laws/interval_echo/openwave/row_14_profile/recoil_radius/RecoilRadius.lean"
    ],
    "model": [
+    "model/candidate_laws/reciprocal_seam/openwave/row_14/independent_offset/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_13/material_loss/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_14/isolated_response/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_14/ordinary_mass/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_13/isolated_groups/README.md",
@@ -8076,13 +8081,14 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "Measured couplings change with the energy scale of the probe, with structure that sets in at the size of the scatterer.",
-   "why": "On Reciprocal Seam the signed interaction predicts the dip in the joint transfer rate, with equal calibrated strength on all 26 lines and intrinsic running still open.",
+   "why": "One Reciprocal Seam receiver predicts 54 joint transfer rates. A private reversal tests coherent transmission across the same lines. The calibrated strengths agree and no intrinsic onset follows.",
    "premises": [],
    "lean": [
     "model/candidate_laws/interval_echo/openwave/row_23_coupling/free_bath/SignedMoments.lean",
     "model/candidate_laws/interval_echo/openwave/row_23_coupling/relaxed_charge/StaticWork.lean"
    ],
    "model": [
+    "model/candidate_laws/reciprocal_seam/openwave/row_23/private_transfer/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_23/dressed_scale/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_23/ordinary_scale/README.md",
     "model/evaluation/SCORECARD.md",

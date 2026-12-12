@@ -1,5 +1,7 @@
 # Can a relay replace a pulse when the appointment is public?
 
+**[Can the launch be public?](../public_signal/README.md)** Yes, if the source can test the two alternatives together at the end. On separate copies, ask 32 and 70 to undo the opening or ask 52 and 56 to compare eleven consecutive readings. A timed replacement keyed to the charge can match every distant reading but erases the return at home. A longer comparison limits the share of independent charge and pulse preparations mixed by classical records to less than 0.0187% at eight tested ages. This needs precise calibrated meters and a common process up to the detector choice. A coherent reconstruction acting on both records could pass.
+
 **One private bit at 32–70 defeats a timed measurement and replacement.** The readers at 52–56 need no source outcome, matching beam or reversal. On two ordinary openings their largest allowed error in displaced occupation is **0.00000008**. Even a relay with the full released field and the clock must leave at least **0.007371** if it can only measure and prepare anew. It can match every mean and still fail on the noise.
 
 There is also a single-quantum implication. With the starting charges fixed, sign one local electric impulse privately. The same test bounds the probability of returning a pure one-quantum input in the right moving direction, with no other quanta, above **98.44%** and **95.13%** at the two tested strengths. These are channel bounds inferred from coherent probes. The actual launches include vacuum and higher numbers.

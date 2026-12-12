@@ -1,5 +1,7 @@
 # Reciprocal Seam OpenWave research
 
+[04 · Can the launch be public?](row_04/public_signal/README.md) · [13 and 14 · Can a neutral member leave without changing the field?](row_13/material_loss/README.md) · [14 · Can a second opening supply the missing mass reference?](row_14/independent_offset/README.md) · [23 · Can a relay pass every frequency test and lose the signal?](row_23/private_transfer/README.md)
+
 [04 · Can a relay replace a pulse when the appointment is public?](row_04/private_signal/README.md) · [13 and 14 · Can three intact groups separate at the same energy?](row_13/isolated_groups/README.md) · [14 · Can one pair isolate the part of the price that changes with the nine?](row_14/isolated_response/README.md) · [23 · Can a charge move with no change in total field work?](row_23/dressed_scale/README.md)
 
 [04 · Can one pair follow a signal without choosing the launch?](row_04/ordinary_signal/README.md) · [13 and 14 · Can three local comparisons select the joint colour signal?](row_13/colour_selection/README.md) · [14 · Can two ordinary openings give the neutral nine a higher stationary price?](row_14/ordinary_mass/README.md) · [23 · Do different frequency bands need different charge strengths?](row_23/ordinary_scale/README.md)

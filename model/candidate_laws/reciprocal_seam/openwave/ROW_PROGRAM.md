@@ -1,5 +1,10 @@
 # Reciprocal Seam OpenWave row programme
 
+## Which comparison would close another premise?
+
+1. **13 and 14.** Test a measured work debit for loss using the [two reports three contacts apart](row_13/material_loss/README.md). Compare intact relocation with identical booking costs on both outcomes. Do not fit a local penalty to only one outcome. Include the [price controls](row_14/independent_offset/README.md) and a calibration that distinguishes full turns. For the isolated mass question seek a momentum dependence at fixed inventory. A constant per charge changes rest assignments but cancels in a difference at two momenta.
+2. **04 and 23.** Try the [public return](row_04/public_signal/README.md) on [both active charges](row_23/private_transfer/README.md). The second opening can affect the first echo. Measure that effect and test a delayed detector choice shared by work and transmission. Require a held scale prediction after removal of the calibrated displacement.
+
 ## What is left after the exact energy comparison?
 
 1. **13 and 14.** On [A and B](row_13/isolated_groups/README.md) test whether a measured material contribution charges for loss of an upper even when the electric field is unchanged. Use the same comparison on intact translation and on the equal-energy split C. A common price per load or charge cannot do this. An identified [external work account](row_14/isolated_response/README.md) or calibrated recoil would distinguish rest energy from stationary field work.

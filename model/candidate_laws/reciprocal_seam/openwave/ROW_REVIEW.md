@@ -1,5 +1,12 @@
 # What the 31 OpenWave grades measure
 
+## Which readings separate the alternatives?
+
+* **04 · Demonstrated on the radiative packet, expected ⚠️.** At eight ages the [source return and distant products](row_04/public_signal/README.md) exclude mixtures of independent address and radiation outputs. A separate calculation using the recorded coefficients confirms a minimum margin above 0.000000120. The output must stay on the calibrated two addresses until the terminal choice. A coherent reconstruction could pass.
+* **13 · Partial, expected ⚠️.** [Six matched comparisons](row_13/material_loss/README.md) give equal material averages on every region of diameter at most two. Two reports at distance three distinguish the outcomes. A booked exchange that loses a neutral member costs zero field work. The packet's earlier positive result concerns its declared exchange process.
+* **14 · Partial, expected 🚧.** A [separate calibrated exchange](row_14/independent_offset/README.md) resolves a change masked by the companion. Independent checks confirm the three price identities and the common charge ambiguity. Resolving the phase branch is an additional premise. Integer counts miss full turns.
+* **23 · Partial, expected 🚧.** On the [same two charge openings](row_23/private_transfer/README.md), an independent check puts the weakest overlap at 0.00121386. Coherent retention above 94.87% assumes common receiver trials, protected inputs and sign precision of one part in a trillion. Equal strengths persist after calibration. None of the four changes a grade or forecast.
+
 ## Which answers survive exact isolation?
 
 * **04 · Demonstrated for the radiative packet, expected ⚠️.** A [private preparation](row_04/private_signal/README.md) removes the timed replacement ambiguity for measurement followed by fresh preparation. The smallest excess for the relay exceeds the calibrated allowance by more than 90,000 times. Disclosure before release or control of the detector defeats the test. Single-quantum transfer on the ordinary pair has a lower bound of 85.95% with the stated errors.

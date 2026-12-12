@@ -1,5 +1,17 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+## How can a replacement escape the first comparison?
+
+[Four tests on fresh preparations](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
+
+* [04 · Can the launch be public?](openwave/row_04/public_signal/README.md) Yes, if the source can test the two alternatives together at the end. On separate copies, ask 32 and 70 to undo the opening or ask 52 and 56 to compare eleven consecutive readings. A timed replacement keyed to the charge can match every distant reading but erases the return at home. A longer comparison limits the share of independent charge and pulse preparations mixed by classical records to less than 0.0187% at eight tested ages. This needs precise calibrated meters and a common process up to the detector choice. A coherent reconstruction acting on both records could pass.
+
+* [13 and 14 · Can a neutral member leave without changing the field?](openwave/row_13/material_loss/README.md) One booked swap destroys the three groups on half the selected attempts while leaving the electric readings and colour signal unchanged. In six further comparisons every material region spanning at most two contacts gives the same statistics for loss and intact relocation. Two reports three contacts apart distinguish the outcomes perfectly. This shows how to detect a lost member. It leaves open whether losing that member costs more work or happens freely.
+
+* [14 · Can a second opening supply the missing mass reference?](openwave/row_14/independent_offset/README.md) An outside companion can hide a price change of 0.050 inside the nine. A separate exchange between 56 and 50 without either companion exposes the change. A longer interaction fools that calibration and fails a separate check at count 12. On a calibrated phase branch, exchanges resolve 3,020 independent combinations of 3,025 site and neighbouring pair costs. Even absolute costs of all balanced preparations miss a constant per signed charge. This leaves the isolated mass order open.
+
+* [23 · Can a relay pass every frequency test and lose the signal?](openwave/row_23/private_transfer/README.md) Yes. Copying which of 27 signals arrived can destroy a superposition. One extra test with a private reversal links all 27. With protected choices and sign averages accurate to one part in a trillion, the inferred chance of preserving any superposition exceeds 94.87%. The same receiver predicts 54 joint transfer rates. An alternative passes all 28 calibration inputs yet changes the results on the 26 reserved tests. All calibrated strengths agree. An intrinsic change with frequency remains open.
+
 **[28 · Can two outer contacts tell who sent a signal?](openwave/row_28/record_ball/capacitor/echo/direction/README.md)** On charged copies of 77348–77458, one contact reads one combination. A second separates two electrical responses. A different pair of simultaneous changes cancels outside for every free comparison on the fixed chart. [The timed reply](openwave/row_28/record_ball/capacitor/echo/README.md) and [the local reference](openwave/row_28/record_ball/capacitor/echo/reference/README.md) give a gain of 1/9. A [light direction](openwave/row_28/record_ball/capacitor/local/FLIGHT.md) requires independent calibration.
 
 ## What can observers infer when no work changes hands?
