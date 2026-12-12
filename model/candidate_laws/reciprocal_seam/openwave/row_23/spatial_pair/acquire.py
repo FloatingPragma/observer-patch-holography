@@ -3,17 +3,13 @@
 import argparse
 import json
 from pathlib import Path
-import sys
 from itertools import product
 
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
 PAIR = HERE.parent / "pair_response"
-sys.path.insert(0, str(PAIR))
-import measure  # noqa: E402
-
-sys.path.pop(0)
+from model.candidate_laws.reciprocal_seam.openwave.row_23.pair_response import measure
 
 N = 11
 DIV = 10**12

@@ -44,7 +44,7 @@ def chart(mounted=False):
 def standards(g, m):
     r = m.exact.diagonal()
     H = r[:, None] + r[None, :] - 2 * m.exact
-    least, u, v = min((F(H[i, j], m.den), i, j) for i, j in combinations(range(80), 2))
+    least, u, v = min((F(int(H[i, j]), int(m.den)), i, j) for i, j in combinations(range(80), 2))
     assert 0 < least < F(2, 3) and (u, v) == OPEN[1:]
     centers = sorted(h for h in g if g.degree(h) == 3)
     winners = []
@@ -96,18 +96,18 @@ def acquire_prices(L, m, lines, half):
         assert (q[a], q[b]) == (1, 0) and set(q) == {-3, 0, 1}
         after = q + unit(b) - unit(a)
         n = m.exact @ q
-        price = F(m.den - 2 * int(n[a] - n[b]), 18 * m.den)
+        price = F(int(m.den - 2 * int(n[a] - n[b])), 18 * int(m.den))
         # Control acts only on the stationary work. The terminal pulse,
         # including its circulating remainder, is the same in all arms.
-        extra = F(int(after @ N @ after - q @ N @ q), 18 * z)
+        extra = F(int(after @ N @ after - q @ N @ q), 18 * int(z))
         contact = F(int(after @ after - q @ q), 72)
         assert contact == 0
         return price, price + extra
 
     def full(h):
         q = source(h, L)
-        base = F(int(q @ m.exact @ q), 18 * m.den)
-        return (base, base + F(int(q @ N @ q), 18 * z), base + F(int(q @ q), 72))
+        base = F(int(q @ m.exact @ q), 18 * int(m.den))
+        return (base, base + F(int(q @ N @ q), 18 * int(z)), base + F(int(q @ q), 72))
 
     energies = {str(h): list(map(str, full(h))) for h in (*HUBS, 9, -1)}
     assert all(F(x[0]) == F(1, 6) for k, x in energies.items() if k != "-1")

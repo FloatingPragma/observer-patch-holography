@@ -136,6 +136,10 @@ def infer(v, p=1.5):
 
 def measure(archive=None):
     wiring, source = replay.wire(archive)
+    # These Collider modules import one another by bare name. Other model tests
+    # use the same names, so keep their cached modules out of this import.
+    names = ("caps", "chart", "control", "screen", "vacuum")
+    saved = {name: sys.modules.pop(name) for name in names if name in sys.modules}
     sys.path.insert(0, str(replay.LDC))
     try:
         import caps
@@ -145,6 +149,9 @@ def measure(archive=None):
         import vacuum
     finally:
         sys.path.pop(0)
+        for name in names:
+            sys.modules.pop(name, None)
+        sys.modules.update(saved)
     modules = [caps, chart, control, screen, vacuum]
     assert all(
         Path(m.__file__).resolve().parent == replay.LDC.resolve() for m in modules

@@ -29,7 +29,7 @@ def test_relay_range_on_two_edges_matches_direct_grounded_inverse():
         L[v, u] -= p
     G = L[:-1, :-1].inv().row_join(Matrix.zeros(n - 1, 1)).col_join(Matrix.zeros(1, n))
     assert all(
-        Q(R[i, j], den) == G[i, i] + G[j, j] - 2 * G[i, j]
+        Q(int(R[i, j]), int(den)) == G[i, i] + G[j, j] - 2 * G[i, j]
         for i in range(n)
         for j in range(n)
     )
