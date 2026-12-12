@@ -1,0 +1,64 @@
+{
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "phases_sha256": "162e8d03171a1b0d9d7e75bbc2f3a231d974214de50d93db124933ba19e0eef3",
+  "shifts": [
+    "-341/204",
+    "271/204",
+    "-3/2",
+    "3/2",
+    "-59/51",
+    "94/51"
+  ],
+  "active_fraction": "1/1024",
+  "variance_range": [
+    6,
+    10
+  ],
+  "slopes_per_active_fraction": {
+    "cross": {
+      "x": [
+        -1,
+        0,
+        1
+      ],
+      "work": "35/816",
+      "variance_times_score_slope": "105/136",
+      "third_moment_slope": "3675/9248",
+      "error": "72512597/1023000000000",
+      "entropy_bounds": [
+        "1341454785851/17391000000000",
+        "2239045214149/17391000000000"
+      ]
+    },
+    "reverse": {
+      "x": [
+        1,
+        0,
+        -1
+      ],
+      "work": "-35/816",
+      "variance_times_score_slope": "-105/136",
+      "third_moment_slope": "-3675/9248",
+      "error": "72512597/1023000000000",
+      "entropy_bounds": [
+        "-2239045214149/17391000000000",
+        "-1341454785851/17391000000000"
+      ]
+    },
+    "null": {
+      "x": [
+        2,
+        -3,
+        1
+      ],
+      "work": "0",
+      "variance_times_score_slope": "0",
+      "third_moment_slope": "3675/4624",
+      "error": "8920421/1023000000000",
+      "entropy_bounds": [
+        "-8920421/1023000000000",
+        "8920421/1023000000000"
+      ]
+    }
+  }
+}
