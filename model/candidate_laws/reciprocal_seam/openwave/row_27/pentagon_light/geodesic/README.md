@@ -12,7 +12,7 @@ On the cone, unfold the two routes into straight segments. Write $(x,y)$ for $x+
 
 The bearings relative to the receiver's central pilot are $\theta$ and $\theta-30°$. The respective lengths are $2r-b$ and $\sqrt3 r$. For the conditional smooth model use constant stationary clocks and the [long-wave speed](../../../../SPEC.md) $c=1/\sqrt6$ face spacings per comparison. The two round trips then differ by $2\sqrt6(\sqrt3r-2r+b)$. This is a difference of geometric lengths. The unfolded static cone has no additional propagation delay or stationary redshift.
 
-| Sender and receiver | Intermediate faces +, − | Measured bearings +, − | Recovered squared lengths | Smooth return difference − minus + | Recorded difference, hand radians |
+| Sender and receiver | Intermediate faces +, − | Simulated pulse bearings +, − | Recovered squared lengths | Smooth return difference − minus + | Recorded difference, hand radians |
 |---|---|---|---|---:|---:|
 | 38 to 444 | 1, 155 | +8.9483°, −21.0517° | 121, 108 | −2.9771 | 1.9852 to 2.0148 |
 | 37 to 441 | 3, 153 | +19.1066°, −10.8934° | 100, 108 | +1.9219 | 3.9838 to 4.0134 |
