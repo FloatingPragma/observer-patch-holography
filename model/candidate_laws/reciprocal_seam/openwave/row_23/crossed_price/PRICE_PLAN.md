@@ -1,0 +1,5 @@
+# Can a direct payment show the same onset?
+
+The two-mask mixed differences are already known. Test a new bank with **one unperturbed visit per window** and no finite difference. Include the other two common angles, π and 3π/2. Draw uniformly from all four on fresh copies. Each pulse occupies 64+u and 64−u records at the original clock. Preserve all three endpoint outcomes and both private coins. Use the exact same visit and repeat while leaving a permanent charge mark after the first echo. Compare actual work on the original bridge. Also retain the two counter settings, changed action, shorter window, delayed price and translated visitor controls.
+
+Only histories agreeing in the sum of their two occupancy bits remain coherent in the average. The first bank predicts an absolute marked payment of 5/72 and a change of −cos(qd)/16 without the mark. An extra half turn on the second echo alone should reverse the change. The comparison must work with the same probe, source, clock, number of visits and radius. It measures the contribution from coherent address changes through two active contacts.
