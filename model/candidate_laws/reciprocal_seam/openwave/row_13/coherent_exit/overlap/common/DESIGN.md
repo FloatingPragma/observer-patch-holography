@@ -1,0 +1,5 @@
+# Does a common wait leave fewer split assignments?
+
+Follow the [two-round calculation](../README.md). Keep that budget, grouping and detector, and in addition fix a single wait between bookings for all inputs and paths. Earlier exploratory roots of the 81-word graphs give at most 21 neutral and three positive placement and grouping choices above seven in the conservative envelope. Test whether the same 26 cosines can admit more than seven on each such support, retaining a superset of every true wait. The choices and threshold are known beforehand. This is an exploratory bound on the stated controlled comparison.
+
+Pair conflicts left one unresolved maximal candidate set in each of the three positive cases. An exploratory subdivision by cosine signs was inconclusive. A numerical search over waits 0 through 39,999 with lower-price estimates found a candidate at 440. Repeating through 79,999 with approximate upper-price estimates gave 2,108. This wait is selected after inspection. The final witness checks it with exact error allowances. Neither the search nor the Rayleigh example is evidence of a measured score above seven.
