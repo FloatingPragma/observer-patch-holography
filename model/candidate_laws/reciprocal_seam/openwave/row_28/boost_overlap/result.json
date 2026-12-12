@@ -1,0 +1,95 @@
+{
+  "reciprocal": [
+    {
+      "allowance": "0",
+      "ab": [
+        0.9376406,
+        0.93764095
+      ],
+      "bc": [
+        0.9376406,
+        0.93764095
+      ],
+      "ac": [
+        0.72629872,
+        0.72629899
+      ],
+      "required_ac_lower": 0.75833979,
+      "excluded": true
+    },
+    {
+      "allowance": "1/25",
+      "ab": [
+        0.93196038,
+        0.94335466
+      ],
+      "bc": [
+        0.93196038,
+        0.94335466
+      ],
+      "ac": [
+        0.72123806,
+        0.7313895
+      ],
+      "required_ac_lower": 0.73710033,
+      "excluded": true
+    }
+  ],
+  "rest": {
+    "size": 5,
+    "half_width": "15419/12500000000",
+    "guaranteed_extra_margin": 0.13509743,
+    "prediction": [
+      16.42468574,
+      16.42472627
+    ],
+    "observed": [
+      13.60484297,
+      13.60484544
+    ]
+  },
+  "ball": {
+    "size": 6,
+    "half_width": "15419/12500000000",
+    "guaranteed_extra_margin": 0.05510759,
+    "prediction": [
+      16.01617704,
+      16.01622305
+    ],
+    "observed": [
+      13.60484297,
+      13.60484544
+    ]
+  },
+  "moving": {
+    "size": 11,
+    "half_width": "455707/25000000000",
+    "guaranteed_extra_margin": 0.00657247,
+    "prediction": [
+      21.32365019,
+      21.32419069
+    ],
+    "observed": [
+      20.69943478,
+      20.69946968
+    ]
+  },
+  "conformal": {
+    "size": 16,
+    "half_width": "4047457/200000000000",
+    "guaranteed_extra_margin": 0.00041165,
+    "prediction": [
+      20.48523231,
+      20.56285
+    ],
+    "observed": [
+      18.52019936,
+      18.52019958
+    ]
+  },
+  "opposite": {
+    "comparisons": 160,
+    "changed_rejected": 160,
+    "largest_prediction_width": 0.00013723
+  }
+}

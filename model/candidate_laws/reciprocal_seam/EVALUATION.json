@@ -3564,7 +3564,8 @@
       "model/candidate_laws/reciprocal_seam/openwave/row_14/sealed_transfer/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_14/packet_recoil/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_14/moving_tip/README.md",
-      "model/candidate_laws/reciprocal_seam/openwave/row_14/singlet_impulse/README.md"
+      "model/candidate_laws/reciprocal_seam/openwave/row_14/singlet_impulse/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_14/singlet_band/README.md"
      ],
      "demonstrated_measurement": {
       "kind": "record",
@@ -3610,6 +3611,11 @@
        "law": "Reciprocal Seam",
        "finding": "The same twelve holders see +0.322 e inside one step and a positive signed second moment even after the joint tags. Counting a neutral spectator in the impulse reverses the inferred inertia ordering.",
        "source": "model/candidate_laws/reciprocal_seam/openwave/row_14/singlet_impulse/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "finding": "On the closed ten-link guide a neutral line carries the joint charge and colour signal through four positions. The tagged centre is negative and the second momentum gain is below the first. The two masses have no common measurement.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_14/singlet_band/README.md"
       }
      ]
     },
@@ -3930,7 +3936,9 @@
       "model/candidate_laws/reciprocal_seam/openwave/row_23/balanced_power/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_23/spatial_pair/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_23/incident_modes/README.md",
-      "model/candidate_laws/reciprocal_seam/openwave/row_23/mobile_response/README.md"
+      "model/candidate_laws/reciprocal_seam/openwave/row_23/mobile_response/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_23/spatial_screening/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_23/charged_sectors/README.md"
      ],
      "demonstrated_measurement": {
       "label": "Balanced electric form factor and coherent return on all three strict pairs of the complete Level 1 sphere",
@@ -3971,6 +3979,16 @@
        "law": "Reciprocal Seam",
        "finding": "On a charged ten-link guide the response rises from 0.845830 to 0.958425 of the direct work. One stored turn moves the independently predicted half-screening band. The measured effect requires the mobile charge and the supplied exchange exposure.",
        "source": "model/candidate_laws/reciprocal_seam/openwave/row_23/mobile_response/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "finding": "For the same moving charge and ten links the first two-quadrature pattern to lose half its uniform screening has three cycles. With one stored turn it has two. A separate bound using the stationary profile and first transition predicts both bins. A single orientation can cross back.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_23/spatial_screening/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "finding": "The single positive charge has its first electric transition at 0.153275 and loses half its static screening near that rate. With the negative charge moving too, a lower transition at 0.026246 provides only 30.9% and the half point rises to 0.655–0.657.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_23/charged_sectors/README.md"
       }
      ]
     },
@@ -4397,7 +4415,8 @@
       "model/candidate_laws/reciprocal_seam/openwave/row_28/late_query/WINDOWS.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_28/late_query/DRIFTS.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_28/sky_radar/README.md",
-      "model/candidate_laws/reciprocal_seam/openwave/row_28/counted_pool/README.md"
+      "model/candidate_laws/reciprocal_seam/openwave/row_28/counted_pool/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_28/boost_overlap/README.md"
      ],
      "demonstrated_measurement": {
       "label": "Level 10 clock calibration predicts 32 Level 202 detector counts",
@@ -4476,6 +4495,11 @@
        "law": "Reciprocal Seam",
        "finding": "With exact exposure counts one terminal read carries at most 0.406340 nats per owner on the fresh-load branch at 99% decoding success. This instrument alone cannot exhaust the proposed quarter area.",
        "source": "model/candidate_laws/reciprocal_seam/openwave/row_28/counted_pool/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "finding": "On a fully enrolled Level 4 preparation, three groups give a candidate mutual lapse at most 0.72630 where common static geometry requires at least 0.75833. Even averaging five directions fails a separate consistency test. This excludes one reading of these modular responses. The Level 202 horizon identity is open.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_28/boost_overlap/README.md"
       }
      ]
     },

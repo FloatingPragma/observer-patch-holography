@@ -1,0 +1,56 @@
+{
+  "observed": [
+    {
+      "extra": "0",
+      "pole_mean": [
+        0.95783491,
+        0.95783511
+      ],
+      "ring_mean": [
+        0.86557573,
+        0.86557598
+      ],
+      "required_minimum": 0.91744771,
+      "excluded": true
+    },
+    {
+      "extra": "1/10",
+      "pole_mean": [
+        0.94215544,
+        0.97377064
+      ],
+      "ring_mean": [
+        0.85488187,
+        0.8764282
+      ],
+      "required_minimum": 0.88765688,
+      "excluded": true
+    },
+    {
+      "extra": "1/4",
+      "pole_mean": [
+        0.91910296,
+        0.99816801
+      ],
+      "ring_mean": [
+        0.83913054,
+        0.89301127
+      ],
+      "required_minimum": 0.84475026,
+      "excluded": false
+    }
+  ],
+  "control": {
+    "extra": "0",
+    "pole_mean": [
+      0.8,
+      0.80000001
+    ],
+    "ring_mean": [
+      0.6544,
+      0.65440001
+    ],
+    "required_minimum": 0.64,
+    "excluded": false
+  }
+}

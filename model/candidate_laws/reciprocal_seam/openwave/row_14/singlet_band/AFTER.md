@@ -1,0 +1,9 @@
+# Follow-up after seeing the resolved band
+
+The first and second bins cost about 1.90 and 0.73 millionths above bin zero. The first signed form factor is negative. To check what the branch transports, use a superposition of bins zero and one, oriented with the largest compact-block probability at the origin. Compare all ten final block positions and the noncompact remainder at 0, 250,000, 500,000 and 1,000,000 exchange actions. These times are chosen after seeing the gap. Compare with continuous monitoring. The hand must maintain phase through that many calibrated exposures.
+
+Test loading from the same open eight-site singlet at zero winding. On each translated compact block separately, retain the ordering of its eight sites to apply the OW-13 nearest-pair tag with the same colour pairs. Count failures as well. Evaluate the joint event only at the terminal reading. Test that the registered weak and colour relabelling under a rigid one-step movement translates every electric reading at zero gap winding. Compare against a dark charge detector and an opposite signed profile with the same stocks.
+
+For the algebraic check, lift the rounded trial vectors into an integral basis and verify the action and translation defects there. Distinguish a small residual norm from a bound on the error of an individual energy. In particular the half-turn phase bin is very close to zero gain. Compare the two using the gap to the remaining spectrum and the residual mean before calling their order.
+
+The compact peak shifts 0, 1, 2, 3. The joint tag accepts about 1.49% in each stationary bin. On seeing those numbers I added a stricter check. Does the *tagged* peak shift on the four original time settings? Report the pair of conditional shell profiles at bins zero and one, including their signs. Keep all ten addresses and all failures in the unconditional probabilities. Unchanged tag probability alone could arise without the tagged part moving.
