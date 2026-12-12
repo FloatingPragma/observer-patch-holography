@@ -68,3 +68,5 @@ python -m pytest -q model/candidate_laws/reciprocal_seam/openwave/experiments/en
 ~~~
 
 [How much can the observer change the aperture for a fixed information budget?](PRICES.md)
+
+[Which record survives at fixed regional work?](MATCHED.md) · [Five resolved rings of AGC 114905](resolved/README.md)

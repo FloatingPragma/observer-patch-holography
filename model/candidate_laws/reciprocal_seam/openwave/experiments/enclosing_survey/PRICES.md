@@ -60,3 +60,5 @@ python -m pytest -q model/candidate_laws/reciprocal_seam/openwave/experiments/en
 ~~~
 
 [How the entropy slope changes when the fifth load report arrives](SLOPES.md)
+
+[Motion at five measured radii in AGC 114905](resolved/README.md) · [The four records at fixed offers](MATCHED.md)
