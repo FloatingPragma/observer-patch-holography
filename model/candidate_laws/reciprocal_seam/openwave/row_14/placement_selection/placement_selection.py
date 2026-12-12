@@ -58,8 +58,16 @@ def require(condition, message):
         raise ValueError(message)
 
 
+# Cited files that moved after the pre-registration was written: the current link and the link as written.
+MOVED_LINKS = {
+    "../submission_preparation/archived_packet/headline.py": "../../../../../../openwave/14/headline.py",
+}
+
+
 def preregistration_sha256():
     text = README.read_text(encoding="utf-8")
+    for current, written in MOVED_LINKS.items():
+        text = text.replace(f"]({current})", f"]({written})")
     body = text.split("## Pre-registration\n", 1)[1]
     return sha256(body.split("\n## ", 1)[0].strip().encode()).hexdigest()
 

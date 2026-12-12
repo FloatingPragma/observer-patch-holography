@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import re
+from fnmatch import fnmatch
 import shlex
 import sys
 from collections import Counter
@@ -47,12 +48,33 @@ def test_nightly_runs_every_lane_once():
     assert {"certificates", "model-lanes"} <= set(_job("nightly.yml", "report")["needs"])
 
 
+def _selected(paths):
+    """Test files that pytest collects from one matrix part, as the runner's shell expands it."""
+    roots, ignored, patterns = [], [], []
+    for token in shlex.split(paths):
+        if token.startswith("--ignore="):
+            ignored.append(ROOT / token.removeprefix("--ignore="))
+        elif token.startswith("--ignore-glob="):
+            patterns.append(token.removeprefix("--ignore-glob="))
+        else:
+            roots += sorted(ROOT.glob(token))
+    selected = set()
+    for root in roots:
+        for path in root.rglob("test_*.py"):
+            if any(path.is_relative_to(i) for i in ignored):
+                continue
+            if any(fnmatch(str(p), g) for g in patterns for p in (path, *path.parents)):
+                continue
+            selected.add(path)
+    return selected
+
+
 def test_push_model_tests_cover_the_model_tree_once():
     job = _job("ci.yml", "model")
-    parts = [item["paths"].split() for item in job["strategy"]["matrix"]["include"]]
-    assert parts == [["model/candidate_laws/reciprocal_seam"],
-                     ["model/candidate_laws", "--ignore=model/candidate_laws/reciprocal_seam"],
-                     ["model", "--ignore=model/candidate_laws"]]
+    parts = [_selected(item["paths"]) for item in job["strategy"]["matrix"]["include"]]
+    assert all(parts)
+    assert set().union(*parts) == set((ROOT / "model").rglob("test_*.py"))
+    assert sum(map(len, parts)) == len(set().union(*parts))
     assert "pytest -q -W error -o consider_namespace_packages=true ${{ matrix.paths }}" in _runs(job)
 
 
