@@ -79,3 +79,47 @@ assert_no_sorry three_cuts
 assert_no_sorry no_shape
 assert_no_sorry oblique
 end VacuumPencil
+
+namespace VacuumPencil
+
+/-- A common additive drift rate in log area cancels between secant slopes.
+The measured middle value cannot be strictly below both neighbours. -/
+theorem ordered_areas {l m r a b g : ℝ} (ha : 0 < a) (hb : 0 < b)
+    (concave : (r-m-g*b)*a ≤ (m-l-g*a)*b) :
+    l ≤ m ∨ r ≤ m := by
+  by_cases hl : l ≤ m
+  · exact Or.inl hl
+  right
+  by_contra hr
+  have left := mul_pos (sub_pos.mpr (lt_of_not_ge hl)) hb
+  have right := mul_pos (sub_pos.mpr (lt_of_not_ge hr)) ha
+  linarith only [concave,left,right]
+
+/-- Each entry is a weighted middle log-area excess. -/
+def combined : List ℝ → ℝ
+  | [] => 0
+  | d :: ds => d + combined ds
+
+theorem pooled (ds : List ℝ) (h : ∀ d ∈ ds, 0 ≤ d) (empty : combined ds ≤ 0) :
+    ∀ d ∈ ds, d = 0 := by
+  have pos (xs : List ℝ) (hx : ∀ x ∈ xs, 0 ≤ x) : 0 ≤ combined xs := by
+    induction xs with
+    | nil => exact le_rfl
+    | cons x xs ih =>
+      exact add_nonneg (hx x List.mem_cons_self)
+        (ih (fun d hd => hx d (List.mem_cons_of_mem _ hd)))
+  induction ds with
+  | nil => simp
+  | cons d ds ih =>
+    have dne := h d List.mem_cons_self
+    have rest : ∀ x ∈ ds, 0 ≤ x := fun x hx => h x (List.mem_cons_of_mem _ hx)
+    have tail := pos ds rest
+    rw [combined] at empty
+    intro x hx
+    rcases List.mem_cons.mp hx with rfl | hm
+    · linarith
+    · exact ih rest (by linarith) x hm
+
+assert_no_sorry ordered_areas
+assert_no_sorry pooled
+end VacuumPencil

@@ -1,5 +1,7 @@
 # Row 23 · Running coupling
 
+**[Does the free beat fix the onset?](../row_23/free_scale/README.md)** The free Level 4 bridge turns by 1/36 radian per record yet gives one terminal price for all 256 placements of a single visit. Moving two booked swaps together changes the half-response rate from 0.00858 to 0.04320 per record at a fixed unprobed return.
+
 **[What changes an interaction price?](../row_23/two_cut/README.md)** On two Level 4 cuts at rise 0.1 per cycle the broad interaction falls by 3.785% and the fine one rises by 0.0333%. The spatial half point of the signed correction moves from 1.40804 to 0.85754 with unchanged charge profile. Marking the charge erases the response.
 
 **[Partial · expected 🚧](../row_23/released_onset/README.md).** All six directed pairs show a reversal in the response after release. The same phase gain of 1/18 explains all 12,264 resolved comparisons. An intact birth changes a second pair’s later comparison with no intervening material contact. At 10 to 1 the optical prediction places the reversal at 0.079410 per record. Changing the timing weights changes the result. The calibrated phase gain remains constant. The charge stays put until detection. Separate a changing interaction strength and its onset from propagation, charge memory and the timing of the receiver. [Finite implication](../row_23/released_onset/PROOF.md) · [Independent review](../row_23/released_onset/AUDIT.md). Filing is on HOLD.
