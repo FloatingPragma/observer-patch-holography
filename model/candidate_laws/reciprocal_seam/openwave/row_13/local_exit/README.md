@@ -1,5 +1,7 @@
 # How local can a breakup be?
 
+**[All radiation occupations](../radiation_exchange/PROOF.md)** · On this chart exact isolated work fixes the steady price and every line count. Under the same inventory and operation assumptions the radiation allowance for the prohibited patterns drops to zero. The permitted splits remain.
+
 **Five seams for a colour to leave. Six for three separate groups with a colour gone.** These are sharp thresholds for both selected Level 1 launches, above a small allowance for radiation. Count the largest number of seams a single operation can change, allowing arbitrarily many such operations. Each must separately conserve the full c4/c5 energy operator H on the fixed inventory. The bounds even allow disconnected supports. Connected operations attain them.
 
 These are tests of possible competing motions. The [registered law](../../../SPEC.md) provides quiet primary repairs, free field steps and booked swaps. The conserving compound moves below are supplied alternatives. Neither their automatic execution nor their exclusion follows from the registered dynamics. **Locality and energy conservation alone leave a breakup channel open.**

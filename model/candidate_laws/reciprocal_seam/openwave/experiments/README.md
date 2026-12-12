@@ -1,5 +1,17 @@
 # Minimal experiments named by the row solutions
 
+## Testing the reference, the price and the three-contact signal
+
+[Four observer comparisons](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
+
+* [04 · Can two launches check each other?](../row_04/paired_receiver/README.md) Send two independent successful launches into a balanced mixer and count which of four cells click. The receivers need no preset wave shape. On all 8,605 launching contacts the readings put at least 94.46% in one single-quantum direction at each tested age. If the signal stopped on both copies, the two would still agree. Start one 13 records earlier and the squared overlap of their dominant directions is below 88.53%. This conditional prediction needs complete collection and calibrated mixing. Simultaneous success averages only 2.71 pairs per million attempts.
+
+* [13 and 14 · Who can pay the first charge transfer?](../row_13/radiation_exchange/README.md) One group needs 1/18 of a work unit. On six of the 810 neutral path assignments a second group can supply exactly that much. The two moves together have the same phase as doing nothing, but the holders can distinguish them by comparing their signed changes. Under exact conservation on this sphere, no rearrangement of radiation alone can pay any nonzero rational price. Three quanta can come within 0.000000205 of paying. The paired move still needs a controller. Neutral rearrangements and some equal-price splits remain possible.
+
+* [14 · Does the outside partner always cost the same?](../row_14/equal_return/README.md) Use two settings to cancel the work of the extra charges. Move the return from holder 17 to 65. The positive group’s price rises by 0.091788 on the binding preparation and falls by 0.018930 on the full path preparation. The price of the return depends on the group. Even after measuring that interaction, two positive ways to divide the total price give opposite mass orders. The isolated masses need a further comparison.
+
+* [23 · Can three openings stay linked when two local signals fade?](../row_23/three_openings/README.md) At record 383 two local interference signals fall below 0.001. Comparing all three groups gives a match of at least 94.45% to a shared prediction. Mixtures in which one group is separate on each trial reach at most 58.04% on the calibrated test. A second test uses 233 waits to limit an extra response between 0.05 and 0.08 radians per record. It resolves a planted one percent change. The bound assumes a positive spectral response and calibrated phases. The original readings still agree with one strength.
+
 ## A single click, a joint charge transfer and two clocked outputs
 
 [Calibrated observer comparisons](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)

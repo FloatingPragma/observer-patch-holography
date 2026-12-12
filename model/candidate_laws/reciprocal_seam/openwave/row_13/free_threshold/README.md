@@ -1,5 +1,7 @@
 # Can the three groups separate and keep their local readings?
 
+**[All radiation occupations](../radiation_exchange/PROOF.md)** · On this chart exact isolated work fixes the steady price and every line count. Under the same inventory and operation assumptions the radiation allowance for the prohibited patterns drops to zero. The permitted splits remain.
+
 **A conditional exclusion and a counterexample.** In the two [Level 1 releases](../uniform_source/README.md), every core holder sometimes reports a weak label and sometimes a colour. Suppose an isolated evolution preserves the complete c5 energy distribution on this fixed inventory. At any one terminal appointment, the probability of a disconnected nine retaining **at least 30% of each reading at every site** is at most **0.0000002628 neutral, 0.0000007285 positive**. Resolving the companion address reduces the positive bound to **0.0000002429**. No intermediate interrogation, energy meter or work controller is used.
 
 This tests whether a particular signature can survive separation. Energy alone permits breakup with a changed signature, even into three connected triples with the original signed totals. It also permits rotations among colour labels in place. **Free stability of the full identity against competing motion remains open.**

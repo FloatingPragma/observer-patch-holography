@@ -1,5 +1,7 @@
 # Can one contact launch a quantum without tuning a phase?
 
+**[Two launches as a reference](../paired_receiver/README.md)** · A four-cell comparison dispenses with the supplied waveform. A 13-record stagger also rejects a shared freeze.
+
 **Yes, with a low preparation rate.** Exchange two charges once between equal visits to the two ends. A local outcome recorded before release prepares radiation. On the four complete charts 8,605 of 8,974 contacts can launch this way. The 369 bridges never do. Averaged over all contacts and both directions, the success probability is **0.15117% per attempt**. Conditional on that outcome, the simulated detector gives a lower bound of **95.80%** for exactly one quantum in the independently predicted packet and none elsewhere, at every available free comparison.
 
 A [bound independent of the particular layout](PROOF.md) exceeds **94%** on every eligible contact in the stated class. No frequency, coupling, loop, return time or detector result selects the launch site. The exchange and terminal source reading are booked operations. The conclusion concerns the persistence of a prepared radiative particle. It leaves autonomous motion of a massive stock and binding open.

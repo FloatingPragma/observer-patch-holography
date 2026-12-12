@@ -1,5 +1,7 @@
 # A clock comparison from one flux threshold
 
+The [two-pulse comparison](../local_equilibrium/README.md) tests the conversion from the restricted modular generator to work. Two local shifts differ by over 1.51% on the quiet pair. Extending them outside changes the result.
+
 **One adjacent pair can read a temperature in field comparisons, given
 a calibrated response and thermal equilibrium.** On every finite c2
 completion of the Level 202 port survey, the passive c5 ground gives

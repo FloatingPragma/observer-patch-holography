@@ -1,0 +1,120 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "ports_sha256": "3e93bc1a60596c9d8e10fc927f3e326ec2723c48f06fde866ed59bd4b83c99dd",
+  "owners": [
+    1597150784,
+    1597150785,
+    1597150787,
+    1597150790,
+    1597150796,
+    1597151104,
+    1597151106,
+    1597151107,
+    1597151113,
+    1597151118
+  ],
+  "shared_seam": [
+    1597150785,
+    1597151106
+  ],
+  "four_nu_squared": [
+    "8101/8100",
+    "108115679/100000000"
+  ],
+  "face_response_corners": [
+    [
+      0,
+      "50/9",
+      6
+    ],
+    [
+      1,
+      "-1207/216",
+      6
+    ],
+    [
+      2,
+      "71/108",
+      6
+    ],
+    [
+      3,
+      "-73/108",
+      12
+    ],
+    [
+      4,
+      "-97/72",
+      12
+    ],
+    [
+      5,
+      "1/36",
+      30
+    ],
+    [
+      6,
+      "295/216",
+      18
+    ],
+    [
+      7,
+      "7/108",
+      12
+    ],
+    [
+      8,
+      "-1/36",
+      12
+    ],
+    [
+      9,
+      "1/24",
+      12
+    ],
+    [
+      10,
+      "-1/24",
+      6
+    ],
+    [
+      11,
+      "-1/72",
+      24
+    ],
+    [
+      12,
+      "-1/18",
+      6
+    ],
+    [
+      13,
+      "-1/36",
+      12
+    ],
+    [
+      14,
+      "-1/36",
+      18
+    ],
+    [
+      20,
+      "5/54",
+      24
+    ]
+  ],
+  "mean_square_frequency": "2407/432",
+  "variance_square_frequency": "6162977/5598720",
+  "local_cost_ratio_upper_ppb": 984895909,
+  "relative_error_margin_lower_ppb": 7609512,
+  "minimal_packet_inverse_temperature_lower_nanocomparisons": 3834409991,
+  "one_face_assignment_inverse_temperature_planck_billionths": [
+    3201199101,
+    3201199104
+  ],
+  "compatible_tick_upper_billionths_planck": 834860934
+}

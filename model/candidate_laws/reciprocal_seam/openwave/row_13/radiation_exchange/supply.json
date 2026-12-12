@@ -1,0 +1,150 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "launch_sha256": "1c67c57f39b674a50b31d582c60963d7085cdfa6ceb5604110f71f4a735fc6a8",
+  "detector_sha256": "d9142d231c11025d18f67fbccae56faa36d5f93d9dc3362653c8d45775d9eb10",
+  "previous_sha256": "58d7323b2cca04816366b9334ea43c7ac126035b3cf00a46c13517770e9d4b16",
+  "spectrum_sha256": "fdccdd5c7cd85260b46de5d4e0f0151a1ebc5a41ac394c2d6b65f280fd899a6c",
+  "start": [
+    6,
+    20,
+    7,
+    10,
+    11,
+    36,
+    37,
+    39,
+    78,
+    9
+  ],
+  "end": [
+    6,
+    7,
+    20,
+    10,
+    11,
+    36,
+    37,
+    39,
+    79,
+    9
+  ],
+  "gradient_denominator": "494876742554923642116",
+  "external_gap": "109/250",
+  "largest_absolute_gradient_change": "3842806871295292231/9164384121387474854",
+  "unchanged_ladder": [
+    [
+      6,
+      6
+    ],
+    [
+      7,
+      7
+    ],
+    [
+      15,
+      15
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      24,
+      24
+    ],
+    [
+      25,
+      25
+    ],
+    [
+      33,
+      60
+    ],
+    [
+      34,
+      61
+    ],
+    [
+      42,
+      69
+    ],
+    [
+      43,
+      70
+    ],
+    [
+      51,
+      78
+    ],
+    [
+      52,
+      79
+    ],
+    [
+      60,
+      33
+    ],
+    [
+      61,
+      34
+    ],
+    [
+      69,
+      42
+    ],
+    [
+      70,
+      43
+    ],
+    [
+      78,
+      51
+    ],
+    [
+      79,
+      52
+    ]
+  ],
+  "directed_score_terms": 90,
+  "score_ceiling": 5,
+  "earlier_rate_bounds": [
+    {
+      "split_probability": "23997401726477816731/531787078577304922392",
+      "excited_probability_upper": "20794326371866164380203807910277903891/11998700863238908365500000000000000000000000",
+      "small_supply_upper_millionths": 6975078,
+      "ladder_upper_millionths": 5021078
+    },
+    {
+      "split_probability": "1/100",
+      "excited_probability_upper": "2815396535733464281/360000000000000000000000",
+      "small_supply_upper_millionths": 6998807,
+      "ladder_upper_millionths": 5044807
+    }
+  ],
+  "any_single_gap": {
+    "absolute_price_differences_including_zero": 6391,
+    "extra_vertex_histogram": {
+      "0": 1288,
+      "1": 5103
+    },
+    "maximum_assignments": 19,
+    "score_ceiling": "5049/1000"
+  },
+  "necessary_to_exceed_seven": {
+    "distinct_gaps": 37,
+    "distinct_levels": 10,
+    "equally_spaced_levels": 38
+  },
+  "changed_gap": {
+    "input": 8,
+    "output": 8,
+    "supply_decrease": "1599511052928854938/13746576182081212281",
+    "new_partners": [
+      6,
+      7
+    ],
+    "ideal_graph_quotient": "1145/227"
+  }
+}

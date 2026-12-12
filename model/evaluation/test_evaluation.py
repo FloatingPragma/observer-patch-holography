@@ -432,7 +432,8 @@ def test_reciprocal_seam_scorecard_retains_evidence_and_submission_hold():
     assert '2.62%' in ev.criterion(result, 'OW-26')['note']
     assert '61 faces' in ev.criterion(result, 'OW-26')['note']
     assert 'derive g without fitting' in gravity['limit'].lower()
-    assert gravity['source'].endswith('retarded/dispersion/NOTE.md')
+    assert gravity['source'].endswith('translate/mobile/NOTE.md')
+    assert '33 placements' in gravity['reading'] and 'matched mean' in gravity['reading']
     historical = ev.criterion(result, 'OW-26')
     assert all(key in historical['note'] for key in ('inverse distance squared', '8.47', 'charge kick', 'neutral packet'))
     assert any(str(path).endswith('cold/routes/NOTE.md') for path in historical['evidence'])
@@ -449,7 +450,8 @@ def test_reciprocal_seam_scorecard_retains_evidence_and_submission_hold():
     assert '1,232' in clock['note']
     assert 'fresh pairs' in clock['note']
     assert '60°' in clock['note'] and 'marked pulse' in clock['note']
-    assert clock['row_review']['source'].endswith('stationary/dispersion/NOTE.md')
+    assert clock['row_review']['source'].endswith('stationary/radiation/NOTE.md')
+    assert 'launch age' in clock['row_review']['reading']
     assert '180°' in clock['note'] and 'exterior observations' in clock['note'].lower()
     assert '88 and 56' in clock['row_review']['reading']
     assert any(str(path).endswith('dispersion/hands.json') for path in clock['evidence'])

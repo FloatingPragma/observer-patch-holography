@@ -1,5 +1,7 @@
 # How many seam readings must a charge transfer change?
 
+**[All radiation occupations](../radiation_exchange/PROOF.md)** · On this chart exact isolated work fixes the steady price and every line count. Under the same inventory and operation assumptions the radiation allowance for the prohibited patterns drops to zero. The permitted splits remain.
+
 **Four with a store. Five or six without one.** A lone exchange of two different charges would need at least 101 of the 105 fluxes to change. An operation on disjoint contacts cannot start a charge change from these openings. The four-seam alternative requires overlapping contacts in one operation.
 
 Use the 81 N and 81 P assignments of [OW-13](../uniform_source/README.md) and both 810-pattern openings of [OW-14](../../row_14/separated_clock/README.md) on the original path with companion 78. Both preparation duties have the same support. Keep the six colours, two uppers and two lowers. The mounted Level 1 graph is from release `20261203-electric-seams-v1`, manifest SHA-256 `af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3`. The gates are calculated alternatives.

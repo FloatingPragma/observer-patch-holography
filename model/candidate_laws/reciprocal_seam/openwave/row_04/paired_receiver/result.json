@@ -1,0 +1,916 @@
+{
+  "rates": {
+    "contacts": 8974,
+    "nonbridge": 8605,
+    "flag_mean": 0.0015117092785289726,
+    "two_independent_flags_mean": 2.712736968217184e-06,
+    "batch_range": [
+      1563,
+      30460
+    ],
+    "at_least_two_min": 0.908440354875517,
+    "two_staggered_batches_min": 0.9637156500952391
+  },
+  "release": "20261203-electric-seams-v1",
+  "trials_sha256": "133df854f69d7a57ed1515aac13a301026465650d7039acc130e3542e2c1e026",
+  "design_sha256": "35afacaa4a15ca696cb49415b03da7a41f196c93452347e10822d49c6121bbb3",
+  "error": 0.0005,
+  "levels": [
+    {
+      "level": 1,
+      "manifest": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+      "addresses": 105,
+      "launching": 101,
+      "sharp_histories": [
+        256,
+        1024
+      ],
+      "one_pair_intensity": [
+        0.0022141916,
+        0.0100697833
+      ],
+      "retained": [
+        0.434596083,
+        0.446744489
+      ],
+      "mean_single_flag": 0.0015634622,
+      "mean_simultaneous_pair_flag": 2.8409e-06,
+      "native_flags": 3,
+      "eligible_flags": 3,
+      "sharp": {
+        "matched": {
+          "low": [
+            0.9483987811,
+            0.9761232782
+          ],
+          "max_upper": 1.0,
+          "pass94": 101,
+          "reject94": 0
+        },
+        "worst": {
+          "owners": [
+            37,
+            78
+          ],
+          "measured": 0.9483987811,
+          "arms": 256,
+          "sign_sum": 106,
+          "dark": [
+            0.9900049373,
+            0.6434592158,
+            0.4575128408,
+            0.4897032658
+          ]
+        },
+        "controls_upper": {
+          "orthogonal": 0.0076205175,
+          "marked": 0.0266004605
+        },
+        "1": {
+          "low": [
+            0.9362980651,
+            0.9588992723
+          ],
+          "max_upper": 1.0,
+          "pass94": 91,
+          "reject94": 0
+        },
+        "13": {
+          "low": [
+            0.0,
+            0.6259783877
+          ],
+          "max_upper": 0.6792476841,
+          "pass94": 0,
+          "reject94": 101
+        },
+        "150": {
+          "low": [
+            0.0,
+            0.5324273602
+          ],
+          "max_upper": 0.5898045686,
+          "pass94": 0,
+          "reject94": 101
+        },
+        "151": {
+          "low": [
+            0.0,
+            0.5290573467
+          ],
+          "max_upper": 0.5864173314,
+          "pass94": 0,
+          "reject94": 101
+        },
+        "1024": {
+          "low": [
+            0.0,
+            0.4650501997
+          ],
+          "max_upper": 0.5051379012,
+          "pass94": 0,
+          "reject94": 101
+        }
+      },
+      "pair": {
+        "matched": {
+          "low": [
+            0.9464769116,
+            0.9765700079
+          ],
+          "max_upper": 0.9922068668,
+          "pass94": 101,
+          "reject94": 0,
+          "any_phase": {
+            "min_low": 0.9446165807,
+            "max_upper": 0.9926909709,
+            "max_overlap": 0.9776427401,
+            "max_principal_directions_squared": 1.0
+          }
+        },
+        "worst": {
+          "owners": [
+            37,
+            78
+          ],
+          "measured": 0.9464769116,
+          "histogram": [
+            [
+              0.0,
+              0.22996404758,
+              0.22996694827
+            ],
+            [
+              0.24467452013,
+              0.00996001877,
+              0.00996014441
+            ],
+            [
+              0.27525862929,
+              0.00010784509,
+              0.00010784645
+            ]
+          ],
+          "single": [
+            0.0,
+            0.96921394315,
+            0.03057776544,
+            0.00020794737,
+            3.4403e-07
+          ]
+        },
+        "controls_upper": {
+          "orthogonal": 0.0099728697,
+          "marked": 0.0266004605
+        },
+        "1": {
+          "low": [
+            0.9357564799,
+            0.959776159
+          ],
+          "max_upper": 0.9756863326,
+          "pass94": 92,
+          "reject94": 0,
+          "any_phase": {
+            "min_low": 0.9331872753,
+            "max_upper": 0.9762374592,
+            "max_overlap": 0.9591363921,
+            "max_principal_directions_squared": 1.0
+          }
+        },
+        "13": {
+          "low": [
+            0.0157570003,
+            0.6382659038
+          ],
+          "max_upper": 0.6564049485,
+          "pass94": 0,
+          "reject94": 101,
+          "any_phase": {
+            "min_low": 0.0150101985,
+            "max_upper": 0.6580793105,
+            "max_overlap": 0.6369662514,
+            "max_principal_directions_squared": 0.6959774775
+          }
+        },
+        "150": {
+          "low": [
+            0.0,
+            0.5494419859
+          ],
+          "max_upper": 0.5684177377,
+          "pass94": 0,
+          "reject94": 101,
+          "any_phase": {
+            "min_low": 0.0,
+            "max_upper": 0.570436085,
+            "max_overlap": 0.5500977487,
+            "max_principal_directions_squared": 0.6067200393
+          }
+        },
+        "151": {
+          "low": [
+            0.0,
+            0.5466298379
+          ],
+          "max_upper": 0.5656015508,
+          "pass94": 0,
+          "reject94": 101,
+          "any_phase": {
+            "min_low": 0.0,
+            "max_upper": 0.5673088067,
+            "max_overlap": 0.5470819704,
+            "max_principal_directions_squared": 0.6033938429
+          }
+        },
+        "1024": {
+          "low": [
+            0.0,
+            0.4775351198
+          ],
+          "max_upper": 0.4933818776,
+          "pass94": 0,
+          "reject94": 101,
+          "any_phase": {
+            "min_low": 0.0,
+            "max_upper": 0.4939574244,
+            "max_overlap": 0.483275189,
+            "max_principal_directions_squared": 0.5199267859
+          }
+        }
+      }
+    },
+    {
+      "level": 2,
+      "manifest": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+      "addresses": 409,
+      "launching": 383,
+      "sharp_histories": [
+        256,
+        4096
+      ],
+      "one_pair_intensity": [
+        0.000797445,
+        0.0100757956
+      ],
+      "retained": [
+        0.4356551568,
+        0.4469946777
+      ],
+      "mean_single_flag": 0.0013841626,
+      "mean_simultaneous_pair_flag": 2.3932e-06,
+      "native_flags": 20,
+      "eligible_flags": 20,
+      "sharp": {
+        "matched": {
+          "low": [
+            0.948642903,
+            0.9828370902
+          ],
+          "max_upper": 1.0,
+          "pass94": 383,
+          "reject94": 0
+        },
+        "worst": {
+          "owners": [
+            104,
+            260
+          ],
+          "measured": 0.948642903,
+          "arms": 256,
+          "sign_sum": 106,
+          "dark": [
+            0.9899980233,
+            0.6432620103,
+            0.4575012633,
+            0.489737135
+          ]
+        },
+        "controls_upper": {
+          "orthogonal": 0.0076130049,
+          "marked": 0.026482689
+        },
+        "1": {
+          "low": [
+            0.9353537702,
+            0.9622785145
+          ],
+          "max_upper": 1.0,
+          "pass94": 371,
+          "reject94": 0
+        },
+        "13": {
+          "low": [
+            0.0,
+            0.7100789898
+          ],
+          "max_upper": 0.773580288,
+          "pass94": 0,
+          "reject94": 383
+        },
+        "150": {
+          "low": [
+            0.0,
+            0.2932322282
+          ],
+          "max_upper": 0.3509512795,
+          "pass94": 0,
+          "reject94": 383
+        },
+        "151": {
+          "low": [
+            0.0,
+            0.3012329423
+          ],
+          "max_upper": 0.3589926489,
+          "pass94": 0,
+          "reject94": 383
+        },
+        "1024": {
+          "low": [
+            0.0,
+            0.2496488172
+          ],
+          "max_upper": 0.2962745752,
+          "pass94": 0,
+          "reject94": 383
+        }
+      },
+      "pair": {
+        "matched": {
+          "low": [
+            0.9466400841,
+            0.9834329411
+          ],
+          "max_upper": 0.9984551553,
+          "pass94": 383,
+          "reject94": 0,
+          "any_phase": {
+            "min_low": 0.9447958295,
+            "max_upper": 0.9986049764,
+            "max_overlap": 0.9899314788,
+            "max_principal_directions_squared": 1.0
+          }
+        },
+        "worst": {
+          "owners": [
+            104,
+            260
+          ],
+          "measured": 0.9466400841,
+          "histogram": [
+            [
+              0.0,
+              0.23002774163,
+              0.23003064716
+            ],
+            [
+              0.24470502859,
+              0.00990430499,
+              0.00990443009
+            ],
+            [
+              0.27521462136,
+              0.00010661242,
+              0.00010661377
+            ]
+          ],
+          "single": [
+            0.0,
+            0.96931454764,
+            0.03047916682,
+            0.00020594817,
+            3.3737e-07
+          ]
+        },
+        "controls_upper": {
+          "orthogonal": 0.0099402908,
+          "marked": 0.026482689
+        },
+        "1": {
+          "low": [
+            0.936870815,
+            0.9630174735
+          ],
+          "max_upper": 0.9787434567,
+          "pass94": 363,
+          "reject94": 0,
+          "any_phase": {
+            "min_low": 0.9355243173,
+            "max_upper": 0.9792294856,
+            "max_overlap": 0.9693378625,
+            "max_principal_directions_squared": 1.0
+          }
+        },
+        "13": {
+          "low": [
+            0.0,
+            0.7207303275
+          ],
+          "max_upper": 0.7414089641,
+          "pass94": 0,
+          "reject94": 383,
+          "any_phase": {
+            "min_low": 0.0,
+            "max_upper": 0.7443296018,
+            "max_overlap": 0.7138174084,
+            "max_principal_directions_squared": 0.7984936749
+          }
+        },
+        "150": {
+          "low": [
+            0.0,
+            0.3201379694
+          ],
+          "max_upper": 0.33938249,
+          "pass94": 0,
+          "reject94": 383,
+          "any_phase": {
+            "min_low": 0.0,
+            "max_upper": 0.3412731755,
+            "max_overlap": 0.3282971159,
+            "max_principal_directions_squared": 0.3643293218
+          }
+        },
+        "151": {
+          "low": [
+            0.0,
+            0.3279423949
+          ],
+          "max_upper": 0.3471981977,
+          "pass94": 0,
+          "reject94": 383,
+          "any_phase": {
+            "min_low": 0.0,
+            "max_upper": 0.3490133092,
+            "max_overlap": 0.3357429504,
+            "max_principal_directions_squared": 0.3725923729
+          }
+        },
+        "1024": {
+          "low": [
+            0.0,
+            0.2711082316
+          ],
+          "max_upper": 0.2879885104,
+          "pass94": 0,
+          "reject94": 383,
+          "any_phase": {
+            "min_low": 0.0,
+            "max_upper": 0.2890156751,
+            "max_overlap": 0.2807592157,
+            "max_principal_directions_squared": 0.3040888868
+          }
+        }
+      }
+    },
+    {
+      "level": 3,
+      "manifest": "3d219cfc680b34b9ac5a66d3b6e870b5d0a23f1e7370322791dee0dac3801135",
+      "addresses": 1671,
+      "launching": 1595,
+      "sharp_histories": [
+        256,
+        4096
+      ],
+      "one_pair_intensity": [
+        0.0007830864,
+        0.0100658169
+      ],
+      "retained": [
+        0.4355063867,
+        0.4470570671
+      ],
+      "mean_single_flag": 0.001445086,
+      "mean_simultaneous_pair_flag": 2.5242e-06,
+      "native_flags": 61,
+      "eligible_flags": 57,
+      "sharp": {
+        "matched": {
+          "low": [
+            0.9485417112,
+            0.9835782828
+          ],
+          "max_upper": 1.0,
+          "pass94": 1595,
+          "reject94": 0
+        },
+        "worst": {
+          "owners": [
+            544,
+            1168
+          ],
+          "measured": 0.9485417112,
+          "arms": 256,
+          "sign_sum": 106,
+          "dark": [
+            0.9900018657,
+            0.6433715988,
+            0.4575125998,
+            0.4897235569
+          ]
+        },
+        "controls_upper": {
+          "orthogonal": 0.0076147703,
+          "marked": 0.026527282
+        },
+        "1": {
+          "low": [
+            0.935184104,
+            0.9653708633
+          ],
+          "max_upper": 1.0,
+          "pass94": 1559,
+          "reject94": 0
+        },
+        "13": {
+          "low": [
+            0.0,
+            0.8020101715
+          ],
+          "max_upper": 0.8617768549,
+          "pass94": 0,
+          "reject94": 1595
+        },
+        "150": {
+          "low": [
+            0.0,
+            0.3249029986
+          ],
+          "max_upper": 0.3828013909,
+          "pass94": 0,
+          "reject94": 1595
+        },
+        "151": {
+          "low": [
+            0.0,
+            0.3264244081
+          ],
+          "max_upper": 0.3843305315,
+          "pass94": 0,
+          "reject94": 1595
+        },
+        "1024": {
+          "low": [
+            0.0,
+            0.1735739032
+          ],
+          "max_upper": 0.2307033034,
+          "pass94": 0,
+          "reject94": 1595
+        }
+      },
+      "pair": {
+        "matched": {
+          "low": [
+            0.9465746986,
+            0.9842734888
+          ],
+          "max_upper": 0.9992398139,
+          "pass94": 1595,
+          "reject94": 0,
+          "any_phase": {
+            "min_low": 0.9447241387,
+            "max_upper": 0.9993608835,
+            "max_overlap": 0.9914851939,
+            "max_principal_directions_squared": 1.0
+          }
+        },
+        "worst": {
+          "owners": [
+            544,
+            1168
+          ],
+          "measured": 0.9465746986,
+          "histogram": [
+            [
+              0.0,
+              0.23000219479,
+              0.23000509775
+            ],
+            [
+              0.24469331385,
+              0.0099256315,
+              0.00992575678
+            ],
+            [
+              0.27523383611,
+              0.00010708394,
+              0.00010708529
+            ]
+          ],
+          "single": [
+            0.0,
+            0.96927420701,
+            0.03051872046,
+            0.00020673258,
+            3.3996e-07
+          ]
+        },
+        "controls_upper": {
+          "orthogonal": 0.0099532155,
+          "marked": 0.026527282
+        },
+        "1": {
+          "low": [
+            0.9360846786,
+            0.9660897082
+          ],
+          "max_upper": 0.9816401472,
+          "pass94": 1530,
+          "reject94": 0,
+          "any_phase": {
+            "min_low": 0.9335226283,
+            "max_upper": 0.9825345516,
+            "max_overlap": 0.9704502078,
+            "max_principal_directions_squared": 1.0
+          }
+        },
+        "13": {
+          "low": [
+            0.0,
+            0.8073675467
+          ],
+          "max_upper": 0.8271897399,
+          "pass94": 0,
+          "reject94": 1595,
+          "any_phase": {
+            "min_low": 0.0,
+            "max_upper": 0.8297253923,
+            "max_overlap": 0.798491758,
+            "max_principal_directions_squared": 0.8852026991
+          }
+        },
+        "150": {
+          "low": [
+            0.0,
+            0.350665106
+          ],
+          "max_upper": 0.3699576618,
+          "pass94": 0,
+          "reject94": 1595,
+          "any_phase": {
+            "min_low": 0.0,
+            "max_upper": 0.3719049109,
+            "max_overlap": 0.3577597459,
+            "max_principal_directions_squared": 0.3970386071
+          }
+        },
+        "151": {
+          "low": [
+            0.0,
+            0.3523045223
+          ],
+          "max_upper": 0.3715994481,
+          "pass94": 0,
+          "reject94": 1595,
+          "any_phase": {
+            "min_low": 0.0,
+            "max_upper": 0.3733844606,
+            "max_overlap": 0.3591830218,
+            "max_principal_directions_squared": 0.3986181461
+          }
+        },
+        "1024": {
+          "low": [
+            0.0,
+            0.2046611507
+          ],
+          "max_upper": 0.2237426302,
+          "pass94": 0,
+          "reject94": 1595,
+          "any_phase": {
+            "min_low": 0.0,
+            "max_upper": 0.2254960136,
+            "max_overlap": 0.2169194172,
+            "max_principal_directions_squared": 0.2407352539
+          }
+        }
+      }
+    },
+    {
+      "level": 4,
+      "manifest": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6",
+      "addresses": 6789,
+      "launching": 6526,
+      "sharp_histories": [
+        256,
+        4096
+      ],
+      "one_pair_intensity": [
+        0.0005238621,
+        0.0100825739
+      ],
+      "retained": [
+        0.4349823387,
+        0.4470395879
+      ],
+      "mean_single_flag": 0.0015349911,
+      "mean_simultaneous_pair_flag": 2.7764e-06,
+      "native_flags": 218,
+      "eligible_flags": 210,
+      "sharp": {
+        "matched": {
+          "low": [
+            0.948421992,
+            0.9838554023
+          ],
+          "max_upper": 1.0,
+          "pass94": 6526,
+          "reject94": 0
+        },
+        "worst": {
+          "owners": [
+            2432,
+            4928
+          ],
+          "measured": 0.948421992,
+          "arms": 256,
+          "sign_sum": 106,
+          "dark": [
+            0.9900038516,
+            0.6434282449,
+            0.4575088712,
+            0.4897062796
+          ]
+        },
+        "controls_upper": {
+          "orthogonal": 0.0076209721,
+          "marked": 0.0265911354
+        },
+        "1": {
+          "low": [
+            0.9338010771,
+            0.9676420332
+          ],
+          "max_upper": 1.0,
+          "pass94": 6276,
+          "reject94": 0
+        },
+        "13": {
+          "low": [
+            0.0,
+            0.7509626422
+          ],
+          "max_upper": 0.8103438296,
+          "pass94": 0,
+          "reject94": 6526
+        },
+        "150": {
+          "low": [
+            0.0,
+            0.2953770657
+          ],
+          "max_upper": 0.3533425698,
+          "pass94": 0,
+          "reject94": 6526
+        },
+        "151": {
+          "low": [
+            0.0,
+            0.2959909124
+          ],
+          "max_upper": 0.3540831733,
+          "pass94": 0,
+          "reject94": 6526
+        },
+        "1024": {
+          "low": [
+            0.0,
+            0.1306956737
+          ],
+          "max_upper": 0.1899280198,
+          "pass94": 0,
+          "reject94": 6526
+        }
+      },
+      "pair": {
+        "matched": {
+          "low": [
+            0.9464914257,
+            0.9847805742
+          ],
+          "max_upper": 0.999718895,
+          "pass94": 6526,
+          "reject94": 0,
+          "any_phase": {
+            "min_low": 0.9446324699,
+            "max_upper": 0.9998255876,
+            "max_overlap": 0.9924345648,
+            "max_principal_directions_squared": 1.0
+          }
+        },
+        "worst": {
+          "owners": [
+            2432,
+            4928
+          ],
+          "measured": 0.9464914257,
+          "histogram": [
+            [
+              0.0,
+              0.22996971934,
+              0.22997262073
+            ],
+            [
+              0.24467700743,
+              0.00995550752,
+              0.00995563312
+            ],
+            [
+              0.27525402097,
+              0.00010774476,
+              0.00010774612
+            ]
+          ],
+          "single": [
+            0.0,
+            0.96922289867,
+            0.03056898151,
+            0.00020777636,
+            3.4347e-07
+          ]
+        },
+        "controls_upper": {
+          "orthogonal": 0.0099700203,
+          "marked": 0.0265911354
+        },
+        "1": {
+          "low": [
+            0.9354452484,
+            0.9683575499
+          ],
+          "max_upper": 0.9837558661,
+          "pass94": 6025,
+          "reject94": 0,
+          "any_phase": {
+            "min_low": 0.9334753647,
+            "max_upper": 0.984067665,
+            "max_overlap": 0.9717821858,
+            "max_principal_directions_squared": 1.0
+          }
+        },
+        "13": {
+          "low": [
+            0.0,
+            0.7583641512
+          ],
+          "max_upper": 0.7780856819,
+          "pass94": 0,
+          "reject94": 6526,
+          "any_phase": {
+            "min_low": 0.0,
+            "max_upper": 0.7805072652,
+            "max_overlap": 0.7511967448,
+            "max_principal_directions_squared": 0.8325647313
+          }
+        },
+        "150": {
+          "low": [
+            0.0,
+            0.3222799338
+          ],
+          "max_upper": 0.3415852255,
+          "pass94": 0,
+          "reject94": 6526,
+          "any_phase": {
+            "min_low": 0.0,
+            "max_upper": 0.3435002056,
+            "max_overlap": 0.3303803369,
+            "max_principal_directions_squared": 0.3668160961
+          }
+        },
+        "151": {
+          "low": [
+            0.0,
+            0.32313087
+          ],
+          "max_upper": 0.3424663409,
+          "pass94": 0,
+          "reject94": 6526,
+          "any_phase": {
+            "min_low": 0.0,
+            "max_upper": 0.3442897058,
+            "max_overlap": 0.3311098942,
+            "max_principal_directions_squared": 0.3677142359
+          }
+        },
+        "1024": {
+          "low": [
+            0.0,
+            0.1649275305
+          ],
+          "max_upper": 0.1850272199,
+          "pass94": 0,
+          "reject94": 6526,
+          "any_phase": {
+            "min_low": 0.0,
+            "max_upper": 0.1870078739,
+            "max_overlap": 0.179222095,
+            "max_principal_directions_squared": 0.2008472134
+          }
+        }
+      }
+    }
+  ]
+}
