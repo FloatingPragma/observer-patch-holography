@@ -1,5 +1,7 @@
 # What the observer's scale reads with the electric field attached
 
+On the [15 contacts of the light apparatus](OPEN_RECOIL.md), B compares a negative arrival with a second negative by counting charge outcomes. The comparison resolves a change of exchange sign. The measured initial inertia stays between 1.996 and 2.016 route units across all preparations. Halving the exchange rate doubles it.
+
 The [light and receiver balance](PASSIVE_LIGHT.md) checks both directions on each of the three measured routes. Even with all 26 stationary receiver energies, one incoming quantum misses exact work balance by at least 0.00911 units. The free clock phases give a separate test.
 
 Two [neutral markers](MARKER_TURN.md) give the first excited line of one negative lower the measured rotation probabilities of slow spin. The increment above a return to the donor is 0.3723 to 0.3746 neutral exchange units. Disconnecting the markers removes the increment and the turn sign. A neutral upper driving the same contacts gives the same increment.

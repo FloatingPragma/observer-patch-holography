@@ -37,6 +37,34 @@ def test_two_markers_and_exact_integer_spectrum():
     assert SparseMatrix(operator()).charpoly(x).as_expr() == expand(poly)
 
 
+def test_ordinary_inversion_and_sharp_spread():
+    a = m.geometry()[0]
+    eye = np.eye(12, dtype=int)
+    frame = np.array(m.frame_turns.identity.oriented_cell_frames()[0].evalf(), float).T
+    p = eye[(frame@frame.T).argmin(axis=1)]
+    np.testing.assert_array_equal(a@a@a-4*a@a-5*a+10*eye, 10*p)
+    x = Symbol("x")
+    poly = (x-5)*(x+1)**5*(x*x-5)**3
+    assert SparseMatrix(a).charpoly(x).as_expr() == expand(poly)
+    h = (5*eye-a)/2
+    vals, vecs = np.linalg.eigh(a)
+    odd = vecs[:, np.isclose(vals, -np.sqrt(5))]
+    # For every gateway, construct a closest pair attaining the imbalance inequality.
+    for port in range(12):
+        sign = np.where(frame@frame[port] > 0, 1, -1)
+        np.testing.assert_array_equal(sign, 2*(a+eye)[port]-1)
+        np.testing.assert_array_equal(np.diag(sign)@p, -p@np.diag(sign))
+        # Select a vector in the -sqrt(5) space orthogonal to the hemisphere sign.
+        v = odd@np.linalg.svd(sign[None, :]@odd)[2][-1]
+        w = sign*v
+        np.testing.assert_allclose(h@w, 3*w, rtol=0, atol=1e-12)
+        psi = (v+2*w)/np.sqrt(5)
+        d = psi@(sign*psi)
+        spread = np.linalg.norm(h@psi-(psi@h@psi)*psi)
+        assert abs(d-.8) < 1e-12
+        assert abs(spread-(np.sqrt(5)-1)*d/4) < 1e-12
+
+
 def test_all_lifts_and_halves():
     _, dest, _ = m.geometry()
     group = m.frame_turns.group()
@@ -75,6 +103,7 @@ def test_full_selection_and_return():
     h = (5*np.eye(240)-operator())/2
     action = expm(-1j*h)
     filt = np.linalg.matrix_power((np.eye(240)+action)/2, m.ROUNDS)
+    frame = np.array(m.frame_turns.identity.oriented_cell_frames()[0].evalf(), float).T
     for mouth in (1, 3, 10):
         for parity in (0, 1):
             # T^10 moves the first marker by two and leaves the second still.
@@ -87,22 +116,33 @@ def test_full_selection_and_return():
             predicted = np.vdot(a, b)/np.linalg.norm(a)/np.sqrt(12)
             measured = m.return_signal(m.wiring(), components, parity, mouth)
             assert abs(measured-predicted) < 1e-12
+            # Compare the same two count settings using full position and marker vectors.
+            positive = frame@frame[mouth] > 0
+            sign = 2*np.linalg.norm(v.reshape(12, 20)[positive])**2-1
+            assert abs(sign-parity*(1+np.sqrt(5))/6) < 1e-11
+            z = np.vdot(v, action@v)
+            assert abs(z-np.vdot(components, m.dwell(m.wiring(), components, parity))) < 1e-12
 
 
 def test_observer_records():
     data = m.run()
     target = (5-np.sqrt((25+np.sqrt(125))/2))/2
-    for bank in data["single"].values():
+    for key, bank in data["single"].items():
         odd = bank["odd"]
         assert 2.11e-6 < odd["selection"] < 2.12e-6
         assert 0 < odd["selected"] < odd["partner"] < odd["trials"]
         assert odd["counts"][2] == m.N
+        assert odd["hemisphere"]["ordinary_spread_floor"] > .16665
+        assert odd["hemisphere"]["spread_upper"] < .045
+        if int(key) == m.ladder.source.route.LEAD:
+            assert odd["hemisphere"]["positive_ports"] == [0, 2, 6, 7, 10, 11]
         assert 2.616 < odd["ratio"][0] < (3+np.sqrt(5))/2 < odd["ratio"][1] < 2.620
         for arm in ("clock", "neutral"):
             lo, hi = odd[arm]["energy"]
             assert .3722 < lo < target < hi < .3746
             assert odd[arm]["refused"] > 0
         for tag in ("plain", "even"):
+            assert bank[tag]["hemisphere"]["imbalance_lower"] == 0
             lo, hi = bank[tag]["clock"]["energy"]
             assert -.0016 < lo < 0 < hi < .0016
             assert bank[tag]["counts"][2] == 0

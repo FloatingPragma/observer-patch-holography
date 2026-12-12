@@ -2,7 +2,7 @@
 from functools import cache
 from itertools import combinations
 import json
-from math import log, pi, sqrt
+from math import log, pi, sin, sqrt
 
 import numpy as np
 from scipy.linalg import expm
@@ -111,11 +111,34 @@ def turn_test(shifts, gateway, state, parity):
         float(np.linalg.norm(order)**2/4)]
 
 
+def dwell(links, state, parity):
+    return np.array([expm(-1j*sector(links, q))@v
+                     for q, v in zip(range(parity, 20, 2), state, strict=True)])
+
+
 def return_signal(links, state, parity, site):
     """Complex fringe after one dwell, including every retained component."""
-    out = np.array([expm(-1j*sector(links, q))@v
-                    for q, v in zip(range(parity, 20, 2), state, strict=True)])
+    out = dwell(links, state, parity)
     return np.vdot(state[:, site], out[:, site])/np.linalg.norm(state[:, site])/sqrt(12)
+
+
+def hemisphere(rng, links, state, parity, site):
+    """Before any turn, compare the two hemispheres and a full dwell against holding."""
+    positive = geometry()[0][site].astype(bool)
+    positive[site] = True
+    hits = int(rng.binomial(N, np.linalg.norm(state[:, positive])**2))
+    z = np.vdot(state, dwell(links, state, parity))
+    counts = ladder.quadratures(rng, 0, abs(z), np.angle(z), N)
+    amplitude = abs(complex(counts[2]-counts[0], counts[3]-counts[1]))/N
+    deficit = 1-max(0., amplitude-2*sqrt(2)*RADIUS)**2
+    if deficit < 0:
+        raise ArithmeticError("Dwell visibility exceeds unity outside the counting interval")
+    imbalance = max(0., abs(2*hits/N-1)-2*RADIUS)
+    # Both generators have spectral width at most five after common shifts.
+    return dict(positive_ports=np.flatnonzero(positive).tolist(), hits=hits, counts=counts,
+                imbalance_lower=imbalance,
+                ordinary_spread_floor=(sqrt(5)-1)*imbalance/4,
+                spread_upper=2.5*sqrt(deficit)/sin(2.5))
 
 
 def price(rng, parts):
@@ -134,6 +157,7 @@ def price(rng, parts):
 def run():
     rng = np.random.default_rng(ladder.source.route.LEAD+9)
     neutral_rng = np.random.default_rng(ladder.source.route.LEAD+10)
+    bearing_rng = np.random.default_rng(ladder.source.route.LEAD+11)
     shifts = wiring()
     data = {}
     for key, (_, slot, ports) in ladder.source.RECEIVERS.items():
@@ -157,6 +181,7 @@ def run():
                         field=field, selection=p, counts=counts.tolist(), ratio=ratio,
                         trials=trials, partner=partner, selected=selected)
             part["clock"] = price(rng, [part])
+            part["hemisphere"] = hemisphere(bearing_rng, links, v, parity, site)
             if tag == "odd":
                 # Trigger the same contact on a neutral upper. With the
                 # lower held at H, the A-B electric translation vanishes.

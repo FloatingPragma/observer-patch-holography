@@ -51,6 +51,24 @@ One way to see the two directions is to assign normalized spinors to the twelve 
 
 The observers keep the odd marker result and compare one exchange exposure with holding, retaining the plus result 256 times. Apply the same comparison to the even control. In a line of energy $E$ the amplitude factor is $[(1+\exp(-iE))/2]^{256}$, with the common $5g$ phase compensated or $g=0$. No estimated energy enters the filter. With the odd flag the first retained line has initial weight $4/240=1/60$. Its survival contribution is $\cos^{512}(E_*/2)/60$. The full calculation keeps all residual lines. The independent test evolves the untransformed graph and compares the selected norm and the final fringe directly.
 
+## Can an ordinary excited line imitate the bearing?
+
+Before any turn, B scores $+1$ at the receiving port and its five neighbours, $-1$ elsewhere. For [the lower heralded by 1553752688](../catalogue_balance/TERMINAL.md), B is 1553752667 and the positive ports are 0, 2, 6, 7, 10 and 11. The slow orientation law for a launch at $x$ gives $(1+r_x\cdot r_j)/12$ at $j$, hence mean sign $d=(1+\sqrt5)/6$. **On ordinary contacts this sign requires an energy standard deviation of at least $1/6$ exchange unit.**
+
+Write $A_0$ for the twelve-port adjacency and $P$ for the permutation of antipodes. The [integer check](test_marker_turn.py) gives $10P=A_0^3-4A_0^2-5A_0+10I$ and characteristic polynomial $(x-5)(x+1)^5(x^2-5)^3$ for $A_0$. With the common offset removed, $(5I-A_0)/2$ has energies $0,3$ at even parity and $(5\pm\sqrt5)/2$ at odd parity. The two sets are separated by $\Delta=(\sqrt5-1)/2$.
+
+The sign operator $D$ reverses parity. For parity probabilities $p_+,p_-$, Cauchy applied to the two parts of a purification gives $|d|\le 2\sqrt{p_+p_-}$. Half the mean squared energy difference of two independent copies is the energy variance. Keeping just opposite parities gives
+$$
+\sigma_E^2\ge p_+p_-\Delta^2\ge d^2\Delta^2/4 .
+$$
+This covers mixtures and untouched references. Every stationary line, including each degenerate line, gives zero imbalance. The bound is sharp for the single sign. Choose a unit vector $v$ in the three-dimensional $-\sqrt5$ adjacency space orthogonal to $D\mathbf1$. Then $Dv$ is even and orthogonal to the constant, hence has energy 3. Real normalized combinations of $v,Dv$ attain equality for every $d$. This construction makes no claim to fit the full port distribution.
+
+On separate selected copies B compares one exchange exposure against holding, retaining every port and marker. Four pointer settings give the two quadratures of $z=\langle e^{-iK}\rangle$ by opposite probability differences. Both contact graphs have degree five, so the spectral width of $K$ is at most five. Averaging $1-\cos(E-E')$ over the two independent energy readings and using the decrease of $\sin u/u$ up to $u=2.5$ gives
+$$
+\sigma_E\le 2.5\sqrt{1-|z|^2}/\sin(2.5).
+$$
+Use the [counting radius below](#count-the-opposite-port-and-weigh-the-same-preparation) with seed 79044661258005. Subtract twice that radius from the measured absolute imbalance and $2\sqrt2$ times the radius from the measured modulus, flooring both at zero. At all five gateways the coupled odd counts require $\sigma_E>0.16665$ under ordinary exchange, while the actual dwell gives $\sigma_E<0.045$. Ordinary and coupled even counts admit zero imbalance. The changed contact therefore distinguishes the mechanisms on this detector. The bound concerns a single lower in the vacant chamber with parked external contacts. It does not exclude other spin readers.
+
 ## Count the opposite port and weigh the same preparation
 
 For each receiving port choose the first registered 72° vertex turn that moves it. Read the port opposite the starting one after one turn or two. The projected sharp input in either selected character has a port probability proportional to the squared spinor overlap. The original and opposite ports have probabilities $1/6$ and zero. Turning once or twice gives opposite probabilities $(1\mp1/\sqrt5)/12$. The ratio is $(3+\sqrt5)/2$. The [test](test_marker_turn.py) also checks the alternative characters 7 and 13 against the independent weak frame. They reverse the ordering.
