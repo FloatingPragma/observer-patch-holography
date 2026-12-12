@@ -1,3 +1,6 @@
+import Mathlib.Algebra.Order.BigOperators.Group.Finset
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.Ring
 import Mathlib.Data.Real.Basic
 import Mathlib.Tactic.Linarith
 import Mathlib.Util.AssertNoSorry
@@ -56,4 +59,40 @@ assert_no_sorry saturated_gap
 assert_no_sorry equal_area
 assert_no_sorry equal_entropy
 assert_no_sorry threshold_witness
+
+/-- Convexity of reciprocal area. The lower estimate uses only the
+reference area and the guaranteed information gain. -/
+theorem radial_step {η a b g : ℝ} (hη : 0 < η) (ha : 0 < a) (hb : 0 < b)
+    (gap : g ≤ η * (a - b)) :
+    g / (η * a^2) ≤ 1 / b - 1 / a := by
+  apply (div_le_iff₀ (mul_pos hη (pow_pos ha 2))).2
+  apply gap.trans
+  have h := mul_nonneg hη.le (sq_nonneg (a - b))
+  field_simp
+  nlinarith
+
+/-- A quadrature for dr = dV/A at matching proper volumes. The reference
+radius r may be underestimated by e₀, and the second radius R overestimated
+by e₁. The decisive inequality uses no changed area. The entropy bounds,
+the quadrature errors and the inverse calibration remain physical premises. -/
+theorem less_volume {n : ℕ} {η e₀ e₁ r R V : ℝ}
+    (w a b C s₀ s₁ d₀ d₁ : Fin n → ℝ)
+    (hη : 0 < η) (hw : ∀ i, 0 ≤ w i) (ha : ∀ i, 0 < a i) (hb : ∀ i, 0 < b i)
+    (reserve : ∀ i, C i - (s₀ i + η*a i) ≤ d₀ i)
+    (bound : ∀ i, s₁ i + η*b i ≤ C i + d₁ i)
+    (ref : r ≤ (∑ i, w i * (1 / a i)) + e₀)
+    (survey : (∑ i, w i * (1 / b i)) ≤ R + e₁)
+    (gain : e₀ + e₁ < ∑ i, w i * ((s₁ i - s₀ i - d₀ i - d₁ i) / (η * a i ^ 2)))
+    (volume : ℝ → ℝ) (order : ∀ x y, 0 ≤ x → x < y → y ≤ R → volume x < volume y)
+    (hr : 0 ≤ r) (matched : volume R = V) :
+    r < R ∧ volume r < V := by
+  have h := Finset.sum_le_sum (s := Finset.univ) fun i _ =>
+    mul_le_mul_of_nonneg_left (radial_step hη (ha i) (hb i)
+      (finite_gap (reserve i) (bound i))) (hw i)
+  simp only [mul_sub, Finset.sum_sub_distrib] at h
+  have longer : r < R := by linarith only [ref, survey, gain, h]
+  exact ⟨longer, matched ▸ order r R hr longer le_rfl⟩
+
+assert_no_sorry radial_step
+assert_no_sorry less_volume
 end OPH.RimCapacity

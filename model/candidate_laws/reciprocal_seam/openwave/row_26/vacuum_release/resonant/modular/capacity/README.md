@@ -17,6 +17,52 @@ A measured entropy gain larger than the combined allowance therefore
 forces contraction. At equality, a fixed area and a smaller area can both
 satisfy the bound. [Finite proof and control](Ceiling.lean)
 
+## What must change in the three-dimensional survey?
+
+Survey the same region by adding thin shells. The volume added per
+unit of proper radius is its area. A smaller area means more distance
+for the same volume increment. One smaller outer shell alone need not
+make the entire trip longer.
+
+For example take two unit increments of volume with exact shell
+averages of reciprocal area. Let their effective areas be 1 and 4, so
+the total thickness is $1+1/4$. Reducing the second area to 3 gives
+$1+1/3$ if the first stays at 1, but $1/2+1/3$ if it grows to 2.
+The same outer change admits opposite readings. This is a control on
+the arithmetic of two shells.
+
+[The Lean theorem `less_volume`](Ceiling.lean) gives a sufficient test
+for any finite survey. At matching interior volumes use positive reference
+areas $a_i$, positive changed areas $b_i$, common nonnegative volume
+weights $w_i$ and the calibrated coefficient $\eta>0$. Let
+$g_i=S_{1,i}-S_{0,i}-d_{0,i}-d_{1,i}$. The finite bound above and
+$(a_i-b_i)^2\ge0$ imply
+
+$$
+\frac{1}{b_i}-\frac{1}{a_i}
+\ge \frac{a_i-b_i}{a_i^2}
+\ge \frac{g_i}{\eta a_i^2}.
+$$
+
+Approximate each radius by summing $w_i/A_i$ up to the target volume
+$V$. Allow the first sum to underestimate its radius by at most
+$e_0$ and the second to overestimate its radius by at most $e_1$.
+Then
+
+$$
+\sum_i\frac{w_i g_i}{\eta a_i^2}> e_0+e_1
+\quad\Longrightarrow\quad
+R_1(V)>R_0(V),\qquad V_1(R_0(V))<V.
+$$
+
+The final step uses strict increase of enclosed volume over the surveyed
+interval. The test on the left needs no changed area. Its application
+requires independent bounds on the two integration errors, including
+any unobserved central interval, and the same record budget on the
+nested proper regions. An exact sum on one ring cannot certify these
+inputs. The entropy gains must also come from the weighted stress for
+this to predict the gravitational response to a weighed source.
+
 ## What follows from a physical coding order?
 
 Let $a>0$ be the surplus proper area for a binary patch and $b$ that
@@ -74,6 +120,8 @@ premises.
 From the RER root use the project's Lean environment.
 
 ~~~sh
-f="$PWD/model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/resonant/modular/capacity/Sandwich.lean"
-(cd Lean && lake env lean -j2 -DwarningAsError=true "$f")
+f="$PWD/model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/resonant/modular/capacity"
+for proof in Sandwich Ceiling; do
+  (cd Lean && lake env lean -j2 -DwarningAsError=true "$f/$proof.lean") || exit 1
+done
 ~~~
