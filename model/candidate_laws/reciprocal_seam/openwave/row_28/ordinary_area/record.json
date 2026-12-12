@@ -1,0 +1,182 @@
+{
+  "source_sha256": "ae29229eb6e679751a6c6fa99979409f4b02dd2959aa4be18c6b5839fbff240c",
+  "owner_counts": [
+    482,
+    1862
+  ],
+  "area_ratio": "931/241",
+  "comparisons": [
+    {
+      "period": 192,
+      "profile": "one",
+      "from_age_zero": [
+        {
+          "age": 1,
+          "outer_over_inner": 0.5297416219859938,
+          "k_a_squared": -0.030255127904518744
+        },
+        {
+          "age": 2,
+          "outer_over_inner": 0.5299807398164312,
+          "k_a_squared": -0.03061816184266437
+        },
+        {
+          "age": 3,
+          "outer_over_inner": 0.530376816514604,
+          "k_a_squared": -0.031220418367396915
+        },
+        {
+          "age": 4,
+          "outer_over_inner": 0.5309262495545303,
+          "k_a_squared": -0.032057774671871174
+        },
+        {
+          "age": 5,
+          "outer_over_inner": 0.5316241455442408,
+          "k_a_squared": -0.0331246103886226
+        },
+        {
+          "age": 6,
+          "outer_over_inner": 0.532464457996396,
+          "k_a_squared": -0.03441394682490979
+        }
+      ],
+      "sharp_error": "17878745281268642732803693/988933321332028000000000000000",
+      "sharp_error_approx": 1.8078817747982392e-05,
+      "binding_age_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "attaining_ratio": "85902782637141/161330547695866"
+    },
+    {
+      "period": 192,
+      "profile": "smooth",
+      "from_age_zero": [
+        {
+          "age": 1,
+          "outer_over_inner": 0.5230029325166287,
+          "k_a_squared": -0.020194460691946123
+        },
+        {
+          "age": 2,
+          "outer_over_inner": 0.5230277866726757,
+          "k_a_squared": -0.020230971842135098
+        }
+      ],
+      "sharp_error": "54994165436842981717689/45307164268658000000000000000",
+      "sharp_error_approx": 1.21380727142277e-06,
+      "binding_age_pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "attaining_ratio": "15559076502223/29748087766435"
+    },
+    {
+      "period": 384,
+      "profile": "one",
+      "from_age_zero": [
+        {
+          "age": 1,
+          "outer_over_inner": 0.5248788977678333,
+          "k_a_squared": -0.022962551839963034
+        },
+        {
+          "age": 2,
+          "outer_over_inner": 0.5251096564669687,
+          "k_a_squared": -0.023304773877681147
+        },
+        {
+          "age": 3,
+          "outer_over_inner": 0.5254920047399607,
+          "k_a_squared": -0.023872643642303376
+        },
+        {
+          "age": 4,
+          "outer_over_inner": 0.5260226362921312,
+          "k_a_squared": -0.02466247751868579
+        },
+        {
+          "age": 5,
+          "outer_over_inner": 0.5266970537971194,
+          "k_a_squared": -0.02566924768549797
+        },
+        {
+          "age": 6,
+          "outer_over_inner": 0.5275096870035404,
+          "k_a_squared": -0.02688669676583931
+        }
+      ],
+      "sharp_error": "3068151737939477454686643/175506821096659000000000000000",
+      "sharp_error_approx": 1.748166663134829e-05,
+      "binding_age_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "attaining_ratio": "424266270361330/804281477315283"
+    },
+    {
+      "period": 384,
+      "profile": "smooth",
+      "from_age_zero": [
+        {
+          "age": 1,
+          "outer_over_inner": 0.512907773975318,
+          "k_a_squared": -0.005716920681996633
+        },
+        {
+          "age": 2,
+          "outer_over_inner": 0.5129396908919173,
+          "k_a_squared": -0.005761607056285475
+        }
+      ],
+      "sharp_error": "1758994047845710379473/1123094302650637500000000000",
+      "sharp_error_approx": 1.5662033399103468e-06,
+      "binding_age_pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "attaining_ratio": "30461473007135/59386071204916"
+    }
+  ],
+  "controls": [
+    {
+      "x": "2/25",
+      "y": "9/200",
+      "u": "1/24",
+      "pixel": "8/5",
+      "lambda_in_pi_per_planck_area": "3/10"
+    },
+    {
+      "x": "2/25",
+      "y": "9/200",
+      "u": "1/48",
+      "pixel": "16/5",
+      "lambda_in_pi_per_planck_area": "3/20"
+    }
+  ]
+}

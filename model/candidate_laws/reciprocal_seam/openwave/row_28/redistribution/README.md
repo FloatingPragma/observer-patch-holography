@@ -1,5 +1,7 @@
 # Three electric loops predict a magnetic energy
 
+[Single transfers at different delays](pulse/README.md) recover the same response on the complete Level 2 sphere. A [two-circle test](pulse/DISK.md) separates that electric result from the physical calibration needed for Λ.
+
 **Observer 0 can infer four area weights from the electric returns of its three incident face circuits.** On the complete Level 2 chart they are 5/6, 1, 7 and 907/6. The last weight belongs to the rest of the sphere. With no change of parameters the same response matrix predicts the minimum magnetic energy for a new preparation. A single comparison on the electric seams recovers **206729/63490**, exactly the prediction.
 
 The independent variable in this energy experiment is a redistribution of magnetic flux. The same formula, evaluated on varying *area shares*, would give the metric of a round three-dimensional space. An independent range or wave measurement is needed to make that change of variable physical. In fact every nonzero combination of the three launches immediately excites structure inside the fourth group.

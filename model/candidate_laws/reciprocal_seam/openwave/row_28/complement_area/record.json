@@ -1,0 +1,188 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "ports_sha256": "3e93bc1a60596c9d8e10fc927f3e326ec2723c48f06fde866ed59bd4b83c99dd",
+  "panel_sha256": "7e88afd580a5c32375bbf9d45b3cea7ceadcc73d690c3cad46705da93915d0ca",
+  "declared_action": 18,
+  "homes": [
+    {
+      "home": 1597172492,
+      "peer_service_sharp_shift": [
+        [
+          1597172495,
+          0,
+          0
+        ],
+        [
+          1597172481,
+          1,
+          0
+        ]
+      ],
+      "negative_bit": 0
+    },
+    {
+      "home": 1597172495,
+      "peer_service_sharp_shift": [
+        [
+          1597172493,
+          0,
+          0
+        ],
+        [
+          1597172494,
+          1,
+          -3
+        ],
+        [
+          1597172492,
+          0,
+          0
+        ]
+      ],
+      "negative_bit": 1
+    }
+  ],
+  "faces": [
+    11,
+    14,
+    32
+  ],
+  "boundary_incidence": [
+    [
+      -1,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      -1
+    ],
+    [
+      0,
+      -1,
+      1
+    ]
+  ],
+  "s_nats_billionths": [
+    155300195,
+    269911785
+  ],
+  "conditional_in_units_of_s": {
+    "values": {
+      "000": 0,
+      "001": 1,
+      "010": 0,
+      "011": 0,
+      "100": 0,
+      "101": 0,
+      "110": 1,
+      "111": 0
+    },
+    "mean": "p*q - p*r - q*r + r",
+    "hessian": [
+      [
+        0,
+        1,
+        -1
+      ],
+      [
+        1,
+        0,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        0
+      ]
+    ],
+    "eigenvalues": [
+      -1,
+      -1,
+      2
+    ]
+  },
+  "negative_plane_columns": [
+    [
+      1,
+      1
+    ],
+    [
+      -1,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "stationary_probabilities": [
+    "1/2",
+    "1/2",
+    "1/2"
+  ],
+  "minimal_uniform_adjustment_nats": [
+    "31060039/600000000",
+    "17994119/200000000"
+  ],
+  "decoders_at_ambiguous_outer_total": [
+    {
+      "A": 0,
+      "B": -3,
+      "C": [
+        -3,
+        0
+      ],
+      "inner_plus_first_outer_minus_opening": 0
+    },
+    {
+      "A": -3,
+      "B": 0,
+      "C": [
+        0,
+        -3
+      ],
+      "inner_plus_first_outer_minus_opening": -3
+    }
+  ],
+  "common_outer_record_in_units_of_s": {
+    "values": {
+      "000": 0,
+      "001": 1,
+      "010": 1,
+      "011": 1,
+      "100": 1,
+      "101": 1,
+      "110": 1,
+      "111": 0
+    },
+    "mean": "-p*q - p*r + p - q*r + q + r",
+    "hessian": [
+      [
+        0,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        0,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        0
+      ]
+    ],
+    "eigenvalues": [
+      -2,
+      1,
+      1
+    ]
+  }
+}
