@@ -2,6 +2,8 @@
 
 **The local energy and the clock can both be inferred.** At [faces 38077–38078](https://ldc.floatingpragma.ai/catalogue.html#pairs/live/38077-38078/0), two observers can compare how often they exchange a marked stock. In simulation their counts recover a confined field energy of 1/56 within the interval 0.017646–0.018064. At [77348–77458](https://ldc.floatingpragma.ai/catalogue.html#pairs/live/77348-77458/0) the same test resolves 1/48. These are energies of **projected changes**, with the declared action and clock calibration. Removing just that oscillation leaves the exterior electrical readings exactly unchanged.
 
+[One ordinary opening](opening/NOTE.md) can pay exactly for its signal from the stationary field. The [first two local phases](opening/PHASE.md) separate the total field change from the size of the transfer even at zero net cost. [Four controlled circulations](broadcast/cooling/NOTE.md) instead reduce the energy of an already confined oscillation.
+
 [Catalogue and pair certificate](../../../particles/observer_census/free_field/README.md) · [Independent spatial and temporal calibrations](../../../particles/observer_census/free_field/rest_term/README.md) · [Inputs, readings and bookings](readings.json) · [Finite identities](PairWeight.lean) · [Gravity chain](../NEWTON_GEM_AUDIT.md)
 
 **Can the energy be communicated?** [A local helper](broadcast/NOTE.md) makes the transmitted work depend on that reading. The exterior observers stay outside every operation. A separate [Level 1 test](weights/NOTE.md) recovers radiation work from the receiving pair alone.

@@ -46,13 +46,19 @@ def preparations(collider=False):
             == json.loads((LDC / "receipts.json").read_bytes())["files"][name]
         )
         data = json.loads(path.read_bytes())
-        assert not data["archived"] and data["revision"] == REV
-        assert len(data["inputs"]) == 44
+        # The reference comparison used REV (44 receipts). Later catalogues
+        # append unrelated studies. Check the actual two files and their URLs.
+        revision = data["revision"]
+        assert not data["archived"] and len(revision) == 40
+        assert all(c in "0123456789abcdef" for c in revision)
         for key, (folder, pin) in PINS.items():
-            assert data[key] == records[key] and data["inputs"][key]["sha256"] == pin
-            assert data["inputs"][key]["url"].endswith(
-                f"/{REV}/model/candidate_laws/reciprocal_seam/openwave/row_04/{folder}"
-            )
+            assert data[key] == records[key]
+            assert data["inputs"][key] == {
+                "file": "result.json",
+                "sha256": pin,
+                "url": "https://github.com/FloatingPragma/observer-patch-holography/tree/"
+                f"{revision}/model/candidate_laws/reciprocal_seam/openwave/row_04/{folder}",
+            }
     return records["localCopies"], records["selection"]
 
 
