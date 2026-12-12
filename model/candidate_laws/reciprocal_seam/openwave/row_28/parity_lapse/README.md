@@ -21,7 +21,7 @@ proper time inferred at other stations.
 
 Use the [two-frame exterior argument](../../experiments/static_exterior/README.md)
 with a constant vacuum term retained. In the
-[Einstein paper, Theorem 6.2](../../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf#page=28),
+[Einstein paper, Theorem 6.2](../../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf#page=30),
 the entropy response, modular stress and fixed-volume area response have to
 refer to the same calibrated balls. The
 [regional bound](../../../../../../Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean)

@@ -6,7 +6,7 @@ Six electric pulses at face 9 predict the initial acceleration of the charge −
 
 **The first returning pulses at 59 and 22 fail a necessary test of that interpretation.** Four receivers discern sixteen arrival orders that no four points on the same round shell can report for shortest light paths. This result uses neither a radius nor a mass fit. We also reconstructed how the birth changes the direction of the light, and predicted the returns independently. The mechanism is a change in which paths enter the experiment. The proper spatial survey and source calibration needed for gravity remain open.
 
-[Experiment design](DESIGN.md) · [Theorem 6.2 of the Einstein paper](../../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf#page=28) · [Lean first integrals and readings](Exterior.lean) · [Lean arrival order test](Order.lean) · [OW-26](../../solutions/row_26.md) · [OW-27](../../solutions/row_27.md)
+[Experiment design](DESIGN.md) · [Theorem 6.2 of the Einstein paper](../../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf#page=30) · [Lean first integrals and readings](Exterior.lean) · [Lean arrival order test](Order.lean) · [OW-26](../../solutions/row_26.md) · [OW-27](../../solutions/row_27.md)
 
 ## Work back from the observers
 
