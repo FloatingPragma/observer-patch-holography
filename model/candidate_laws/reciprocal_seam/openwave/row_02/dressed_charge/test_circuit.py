@@ -94,3 +94,18 @@ def test_no_projection_between_hops():
     # Forward and reverse jumps back to one address agree on this endpoint.
     assert circuit.tail(state, 0*state, u, twice) > 0
     assert circuit.tail(0*state, state, u, twice) > 0
+
+
+def test_pairwise_consistent_doublings_can_exclude_a_common_rate():
+    n = 2**22
+    delta = np.arcsin(2*np.sqrt(np.log(2*100/.01)/n))
+    phases = [.1]
+    # Each adjacent pair overlaps (2.6 < 3), but the first and last
+    # disagree by 7.8 radii, above the fourfold allowance of 5.
+    for _ in range(2):
+        phases.append(2*phases[-1]+2.6*delta)
+    samples = np.rint((1+np.column_stack([np.cos(phases), np.sin(phases)]))*n/2).astype(int)
+    with pytest.raises(ValueError, match="turn count"):
+        circuit.read_energy(samples, n, 0, 100)
+    with pytest.raises(ValueError, match="valid pair"):
+        circuit.read_energy(np.empty((0, 2), int), n, 0, 100)

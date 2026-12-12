@@ -8,6 +8,7 @@ import mpmath as mp
 from mpmath.matrices.eigen_symmetric import tridiag_eigen
 import numpy as np
 
+from .phase_consistency import doubled_errors
 from . import charged_edge as edge
 
 M = 11
@@ -183,10 +184,10 @@ def read(samples):
     if max(abs(angles[0])) > 1+delta or 3*delta >= pi:
         raise ValueError("Unresolved alias")
     turns = np.zeros(ROWS, dtype=object)
+    errors = np.maximum(-delta, -1-angles[0]), np.minimum(delta, 1-angles[0])
     for x, y in zip(angles, angles[1:]):
         step = np.rint((2*x-y)/(2*pi)).astype(int)
-        if max(abs(y+2*pi*step-2*x)) > 3*delta:
-            raise ValueError("Inconsistent doubled records")
+        errors = doubled_errors(errors, y+2*pi*step-2*x, delta, "Inconsistent doubled records")
         turns = 2*turns+step.astype(object)
     with mp.workdps(75):
         readings = [mp.mpf(ref)/10**6+(t*2*mp.pi+float(a))/2**POWER

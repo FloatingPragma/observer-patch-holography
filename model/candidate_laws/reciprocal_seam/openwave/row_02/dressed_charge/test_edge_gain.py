@@ -106,3 +106,15 @@ def test_hidden_diagonal_can_reverse_only_the_unmeasured_level():
         change = c*c.T-x*mp.eye(45)-a
         assert max(abs(sum(change[i, j] for j in range(45))) for i in range(45)) < 1.18e-22
         assert max(6*abs(change[i, i+1]) for i in range(44)) < 2.36e-22
+
+
+def test_drift_in_early_neutral_counts_invalidates_the_rate():
+    samples = g.counts("unit")
+    delta = g.read(samples)[1]*2**g.POWER - 1e-10
+    initial = complex(*(2*samples[0, 0]/g.SHOTS-1))
+    # Two adjacent residuals near 2.6 radii each evade a pairwise test.
+    for j, angle in enumerate((1/3-1.95*delta, 2/3-1.3*delta), start=1):
+        z = initial/abs(initial)*np.exp(-1j*angle)
+        samples[0, j] = np.rint(g.SHOTS*(1+np.array([z.real, z.imag]))/2).astype(int)
+    with pytest.raises(ValueError, match="doubled"):
+        g.read(samples)

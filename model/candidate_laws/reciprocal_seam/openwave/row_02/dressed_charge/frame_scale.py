@@ -6,6 +6,7 @@ from math import asin, log, pi, sqrt
 
 import numpy as np
 
+from .phase_consistency import doubled_errors
 from . import frame_escape as op
 
 TRIMER = (1544, 3972, 3975)
@@ -146,13 +147,14 @@ def recover(counts):
     if np.max(abs(abs(z)-1)) > RADIUS:
         raise ValueError("A unit visibility is excluded")
     delta = 2*asin(RADIUS)
+    errors = (-delta, delta)
     angle = 0.
     for n, x in zip(DELAYS[1:], -np.angle(z[1:]*z[0].conjugate()), strict=True):
         if n == 1 and abs(x)+delta >= pi:
             raise ValueError("The first reading crosses a phase cut")
         x += 2*pi*round((2*angle-x)/(2*pi))
-        if n > 1 and abs(x-2*angle) > 3*delta:
-            raise ValueError("The doubled delays disagree")
+        if n > 1:
+            errors = doubled_errors(errors, x-2*angle, delta, "The doubled delays disagree")
         angle = x
     return tuple(float((angle+s*delta)/DELAYS[-1]) for s in (-1, 1))
 

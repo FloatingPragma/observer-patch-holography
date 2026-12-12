@@ -6,6 +6,7 @@ from math import asin, log, pi, sqrt
 import numpy as np
 from scipy.linalg import eigh
 
+from .phase_consistency import doubled_errors
 from ....electric import repair_terms, swap_term
 from . import fork, medium, medium_bounds, medium_source as source
 
@@ -116,6 +117,7 @@ def decode(counts, dominant, other):
     if np.any(abs(abs(vis)-dominant) > other+radius):
         raise ValueError("Incompatible visibility.")
     phases = np.angle(vis*vis[0].conjugate())
+    errors = (-err, err)
     last = 0.
     for j in range(1, len(DELAYS)):
         phase = phases[j]
@@ -124,8 +126,7 @@ def decode(counts, dominant, other):
                 raise ValueError("First clock exceeds the chosen branch.")
         else:
             phase += 2*pi*round((2*last-phase)/(2*pi))
-            if abs(phase-2*last) > 3*err:
-                raise ValueError("Clock hands disagree.")
+            errors = doubled_errors(errors, phase-2*last, err, "Clock hands disagree.")
         last = phase
     return (last-err)/(CLOCK*DELAYS[-1]), (last+err)/(CLOCK*DELAYS[-1])
 

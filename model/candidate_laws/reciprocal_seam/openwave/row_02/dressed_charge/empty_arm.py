@@ -7,6 +7,7 @@ from math import asin, log, pi, sqrt
 import numpy as np
 from scipy.linalg import expm
 
+from .phase_consistency import doubled_errors
 from ....electric import swap_term
 from . import arm_copies, native_arm as source
 from .band_edge import measured_matrix
@@ -144,14 +145,14 @@ def timed(counts):
     if np.max(abs(abs(hand)-1)) > radius:
         raise ValueError("The rest arm lost visibility.")
     eps = asin(radius)
+    errors = (-eps, eps)
     theta = 0.
     for i, t in enumerate(-np.angle(hand)):
         if not i and abs(t)+eps >= pi:
             raise ValueError("Initial frequency out of range.")
         if i:
             t += 2*pi*round((2*theta-t)/(2*pi))
-            if abs(t-2*theta) > 3*eps:
-                raise ValueError("Incompatible dwell phases.")
+            errors = doubled_errors(errors, t-2*theta, eps, "Incompatible dwell phases.")
         theta = t
     return tuple(float(3*(theta+s*eps)/DELAYS[-1]) for s in (-1, 1))
 

@@ -9,6 +9,7 @@ import numpy as np
 from scipy import sparse
 from scipy.linalg import eigh
 
+from .phase_consistency import doubled_errors
 from . import medium_source
 from .field import H
 
@@ -154,6 +155,7 @@ def readout(counts, n=N):
         raise ValueError("The two strict alternatives have no resolved coherence.")
     error = 2*asin(radius/strength)
     angles = np.angle(z*z[0].conjugate())
+    errors = (-error, error)
     last = 0.
     for j in range(1, len(DELAYS)):
         angle = angles[j]
@@ -162,8 +164,7 @@ def readout(counts, n=N):
                 raise ValueError("Principal phase unresolved.")
         else:
             angle += 2*pi*round((2*last-angle)/(2*pi))
-            if abs(angle-2*last) > 3*error:
-                raise ValueError("The clock refuses a common line.")
+            errors = doubled_errors(errors, angle-2*last, error, "The clock refuses a common line.")
         last = angle
     return ((last-error)/(H*DELAYS[-1]), (last+error)/(H*DELAYS[-1]))
 

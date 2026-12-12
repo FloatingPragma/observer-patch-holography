@@ -9,6 +9,7 @@ from scipy import sparse
 from scipy.sparse.linalg import LinearOperator, cg, eigsh
 from scipy.special import eval_genlaguerre, gammaln
 
+from .phase_consistency import doubled_errors
 from ....electric import CHARGE_THIRDS, swap_term
 from . import clock, path_clock as path, release
 
@@ -180,7 +181,7 @@ def herald(ring, report, duration=1024, repetitions=4):
 def read_energy(counts, n, contamination, tests, risk=.01):
     """Reconstruct the parked difference from the two complementary Ramsey panels."""
     data = np.asarray(counts)
-    if data.shape != (len(data), 2) or not np.all((0 <= data) & (data <= n)):
+    if not data.size or data.shape != (len(data), 2) or not np.all((0 <= data) & (data <= n)):
         raise ValueError("Need a valid pair of counts at each delay.")
     # Simultaneous two-sided bound on the means of signs. The off-line
     # spectral component can shift the complex visibility by at most 2p.
@@ -188,6 +189,7 @@ def read_energy(counts, n, contamination, tests, risk=.01):
     if radius >= sin(pi/3):
         raise ValueError("Insufficient precision to unfold successive turns.")
     delta = asin(radius)
+    errors = (-delta, delta)
     estimate = 0.
     for step, (x, y) in enumerate(2*data/n-1):
         visibility = x+1j*y
@@ -199,8 +201,7 @@ def read_energy(counts, n, contamination, tests, risk=.01):
                 raise ValueError("First comparison crosses the phase cut.")
         else:
             phase += 2*pi*round((2*estimate-phase)/(2*pi))
-            if abs(phase-2*estimate) > 3*delta:
-                raise ValueError("Unresolved turn count.")
+            errors = doubled_errors(errors, phase-2*estimate, delta, "Unresolved turn count.")
         estimate = phase
     return ((estimate-delta)/(path.H*2**step), (estimate+delta)/(path.H*2**step))
 

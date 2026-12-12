@@ -7,6 +7,7 @@ from math import hypot, pi, sin, sqrt
 import numpy as np
 from scipy.linalg import eigh_tridiagonal
 
+from .phase_consistency import doubled_errors
 from . import alternating_source as source
 from . import band_clock as clock
 
@@ -160,14 +161,14 @@ def invert_echo(counts):
     if np.max(abs(abs(z)-1)) > radius:
         raise ValueError("The standing comparison lost coherence.")
     err = np.arcsin(radius)
+    errors = (-err, err)
     theta = 0.
     for i, phase in enumerate(-np.angle(z)):
         if not i and abs(phase)+err >= pi:
             raise ValueError("The first echo is unresolved.")
         if i:
             phase += 2*pi*round((2*theta-phase)/(2*pi))
-            if abs(phase-2*theta) > 3*err:
-                raise ValueError("The echo does not have a single frequency.")
+            errors = doubled_errors(errors, phase-2*theta, err, "The echo does not have a single frequency.")
         theta = phase
     return tuple(float((theta+s*err)/(2*clock.STEP*DELAYS[-1])) for s in (-1, 1))
 

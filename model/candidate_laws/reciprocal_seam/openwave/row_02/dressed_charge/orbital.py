@@ -7,6 +7,7 @@ from math import asin, log, pi, sqrt
 
 import numpy as np
 
+from .phase_consistency import doubled_errors
 from ....electric import repair_terms, swap_term
 from . import fork, medium_source as source
 
@@ -210,6 +211,7 @@ def decode(data):
     if np.max(abs(abs(z)-1)) > error:
         raise ValueError("The pair difference is inconsistent with one line.")
     angle = 2*asin(error)
+    errors = (-angle, angle)
     last = 0.
     for j, phase in enumerate(np.angle(z[0]*z[1:].conj())):
         if j == 0:
@@ -217,8 +219,7 @@ def decode(data):
                 raise ValueError("First comparison is aliased.")
         else:
             phase += 2*pi*round((2*last-phase)/(2*pi))
-            if abs(phase-2*last) > 3*angle:
-                raise ValueError("Inconsistent successive clock readings.")
+            errors = doubled_errors(errors, phase-2*last, angle, "Inconsistent successive clock readings.")
         last = phase
     return tuple(float((last+s*angle)/(HAND*DELAYS[-1])) for s in (-1, 1))
 
