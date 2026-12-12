@@ -1,5 +1,10 @@
 # Reciprocal Seam OpenWave row programme
 
+## What would advance the four comparisons?
+
+1. **13 and 14.** The [four-seam transfer](row_13/first_change/README.md) isolates the smallest energy exchange. Look for the same 1/18 in an independently observed store. Show a trigger after release and retain a neutral rearrangement as a control. Movement with that supplied gate alone earns no binding credit.
+2. **04 and 23.** Use [the yes or no reading](row_04/equal_visit/BINARY.md) after the reference has been calibrated on sharp copies. Check the coherent reference and complete detector independently. The [two outputs](row_23/port_delay/README.md) already test a monotone change on the excited lines. For a fresh scale comparison require an independent charged threshold and a predicted change that survives the detector calibration.
+
 ## Energy comparisons after the source stops
 
 1. **04 and 23.** Use [one exchange](row_04/equal_visit/README.md) to cancel the unknown static phase. Separately check the frequency-resolved response at fixed power and both clock origins. A one-step delay alone is too weak to rule out a stopped packet. The [full crossing price](row_23/free_crossing/WORK.md) gives a necessary control against reading a work convention as a new coupling.
