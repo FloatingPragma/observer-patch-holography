@@ -1,0 +1,226 @@
+{
+  "run": {
+    "level": 4,
+    "seed": 2026120113,
+    "release": "20261203-electric-seams-v1",
+    "manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+    "archive_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593"
+  },
+  "cases": {
+    "ordinary": {
+      "predictions": {
+        "flank": {
+          "even_odd_by_bit": [
+            [
+              0.3,
+              0.1
+            ],
+            [
+              0.3,
+              0.3
+            ]
+          ],
+          "five_setting_loss": 0.0,
+          "five_setting_entropy_gain": 0.0
+        },
+        "opposite": {
+          "even_odd_by_bit": [
+            [
+              0.2,
+              0.2
+            ],
+            [
+              0.4,
+              0.2
+            ]
+          ],
+          "five_setting_loss": 0.0,
+          "five_setting_entropy_gain": 0.0
+        },
+        "erased": {
+          "even_odd_by_bit": [
+            [
+              0.6,
+              0.4
+            ]
+          ],
+          "five_setting_loss": 0.0,
+          "five_setting_entropy_gain": 0.0
+        }
+      },
+      "linear_gain": -0.0
+    },
+    "same_weak_light": {
+      "predictions": {
+        "flank": {
+          "even_odd_by_bit": [
+            [
+              0.3,
+              0.1
+            ],
+            [
+              0.29832907814,
+              0.30167092186
+            ]
+          ],
+          "five_setting_loss": 0.00340496611,
+          "five_setting_entropy_gain": 0.00335843287
+        },
+        "opposite": {
+          "even_odd_by_bit": [
+            [
+              0.19832907814,
+              0.20167092186
+            ],
+            [
+              0.4,
+              0.2
+            ]
+          ],
+          "five_setting_loss": 0.00342823318,
+          "five_setting_entropy_gain": 0.00335843287
+        },
+        "erased": {
+          "even_odd_by_bit": [
+            [
+              0.59832907814,
+              0.40167092186
+            ]
+          ],
+          "five_setting_loss": 0.0,
+          "five_setting_entropy_gain": 0.00335843287
+        }
+      },
+      "linear_gain": 0.00338750256
+    },
+    "same_work": {
+      "predictions": {
+        "flank": {
+          "even_odd_by_bit": [
+            [
+              0.3,
+              0.1
+            ],
+            [
+              0.3,
+              0.3
+            ]
+          ],
+          "five_setting_loss": 0.0,
+          "five_setting_entropy_gain": 0.0
+        },
+        "opposite": {
+          "even_odd_by_bit": [
+            [
+              0.2,
+              0.2
+            ],
+            [
+              0.4,
+              0.2
+            ]
+          ],
+          "five_setting_loss": 0.0,
+          "five_setting_entropy_gain": 0.0
+        },
+        "erased": {
+          "even_odd_by_bit": [
+            [
+              0.6,
+              0.4
+            ]
+          ],
+          "five_setting_loss": 0.0,
+          "five_setting_entropy_gain": 0.0
+        }
+      },
+      "linear_gain": -0.0
+    },
+    "even": {
+      "predictions": {
+        "flank": {
+          "even_odd_by_bit": [
+            [
+              0.3,
+              0.1
+            ],
+            [
+              0.49596728262,
+              0.10403271738
+            ]
+          ],
+          "five_setting_loss": -0.13955776986,
+          "five_setting_entropy_gain": -0.83534638984
+        },
+        "opposite": {
+          "even_odd_by_bit": [
+            [
+              0.39596728262,
+              0.00403271738
+            ],
+            [
+              0.4,
+              0.2
+            ]
+          ],
+          "five_setting_loss": 0.43819387512,
+          "five_setting_entropy_gain": -0.83534638984
+        },
+        "erased": {
+          "even_odd_by_bit": [
+            [
+              0.79596728262,
+              0.20403271738
+            ]
+          ],
+          "five_setting_loss": 0.0,
+          "five_setting_entropy_gain": -0.83534638984
+        }
+      },
+      "linear_gain": -0.39728947717
+    },
+    "odd": {
+      "predictions": {
+        "flank": {
+          "even_odd_by_bit": [
+            [
+              0.3,
+              0.1
+            ],
+            [
+              0.10403271738,
+              0.49596728262
+            ]
+          ],
+          "five_setting_loss": 0.7037950342,
+          "five_setting_entropy_gain": 0.00800641422
+        },
+        "opposite": {
+          "even_odd_by_bit": [
+            [
+              0.00403271738,
+              0.39596728262
+            ],
+            [
+              0.4,
+              0.2
+            ]
+          ],
+          "five_setting_loss": 1.28154667918,
+          "five_setting_entropy_gain": 0.00800641422
+        },
+        "erased": {
+          "even_odd_by_bit": [
+            [
+              0.40403271738,
+              0.59596728262
+            ]
+          ],
+          "five_setting_loss": 0.0,
+          "five_setting_entropy_gain": 0.00800641422
+        }
+      },
+      "linear_gain": 0.39728947717
+    }
+  }
+}

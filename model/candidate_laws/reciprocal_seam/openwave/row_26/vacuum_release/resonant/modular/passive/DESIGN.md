@@ -1,0 +1,9 @@
+# Can an exterior observer tell which energy was released?
+
+Use the ten-word source and five satellite faces of the [two echoes](../LIGHT.md). The emitter gets one balanced dressed exchange, with the rim contact drawn uniformly. Neither the receiver nor the decoder learns its index. No optical preparation is sent in. Compare fresh copies with the same word probabilities and with all inter-word phases removed. Each receiver has a separate bank. Use only the second field comparison, the first possible response at these ports, for inference. Check the first as a null.
+
+The receiver has its own neutral minimum-field stock. At the terminal comparison split a colour against a vacancy, tour the vacant receiving face, undo the split and read the colour's return. Tour four and eight times on separate copies. Predict twelve tours without using their outcome to infer the energy. The choices use the c5 visibility of the port and integer face loops. This is a design after looking at the unit pilot transfer and receiver variance.
+
+Require agreement with the independently counted source parities to 0.0001 exchange unit on all seven earlier preparations. Include the control that changes work without changing weak illumination, the control at fixed work, a single word and an imaginary coherence. Also test localized real pairs separately, so a rule based on identical responses at all five ports can fail. Require independent propagation of the source writes and explicit interference of the receiver arms. State how much precision and which calibrations the comparison requires.
+
+A successful remote weighing identifies the source. Test separately whether a receiver's arrival time or its unprocessed binary entropy gives the required boundary response. A fitted conversion using this source is ineligible.
