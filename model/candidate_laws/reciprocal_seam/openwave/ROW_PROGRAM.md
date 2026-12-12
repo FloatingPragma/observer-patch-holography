@@ -1,5 +1,10 @@
 # Reciprocal Seam OpenWave row programme
 
+## Which missing comparison affects more than one row?
+
+1. **13 and 14.** Use the [three phase comparisons](row_13/free_interaction/README.md) to distinguish a new location from new radiation. Follow an effective signal after release without a prescribed permutation and check for recoil using the same reference on both charge classes. The original singles are fixed even beside fresh strict services. A test of a moving excitation must identify a continuing record across holders. Pair interactions by themselves survive the split controls.
+2. **04 and 23.** The [calibrated return](row_04/passive_origin/README.md) clears the distinguishing record of a single opening. In the [charged calibration](row_23/charge_origin/README.md) different colour inventories retain a distinguishable electric mark. Seek a preparation with matched final marks and a separately measured energy reference. A supplied comparison can test sensitivity. It cannot choose the rest cost of a colour.
+
 ## Which source could start the next exchange?
 
 1. **13 and 14.** The [finite store](row_13/bounded_drive/README.md) covers every intermediate exchange, but its time sequence and exact spectral tuning are supplied. The [remote pulse](row_14/release_standard/README.md) supplies a calibrated comparison with fixed holders. Test whether a native service triggered after release can move an independently identified group. Use the matched-charge control, keep the entire supply account and distinguish a new strict birth from continued transport. An extra wait in the same all-single preparation cannot activate the quiet guard.

@@ -1,5 +1,17 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+## Which signals survive a change of clock or reference?
+
+[Calibrated comparisons on fresh copies](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
+
+* [04 · Can an ordinary opening launch a clean packet?](openwave/row_04/passive_origin/README.md) An ordinary opening alone gives less than a 1.78% chance of one quantum per attempt. Calibrate one angle on matched copies and try to undo the opening after one comparison. No exchange is needed. Only about one to three attempts in a thousand give the release flag. Among flagged trials the predicted probability of one quantum in the travelling packet and none elsewhere exceeds 96.56% across all 228,228 placements. The return and the detector still require apparatus.
+
+* [13 and 14 · Can three phase comparisons locate all nine holders?](openwave/row_13/free_interaction/README.md) Hide the addresses from the analyst. Three changes in the timing of interference identify all nine holders in six simulated cases, including both splits. The detector still needs to know where to act. Even separated groups affect one another. Regrouping the same nine holders reveals an interaction missed by the nine clocks. The records distinguish the controlled moves, while free movement and binding remain open.
+
+* [14 · Can nine clocks put both preparations on one scale?](openwave/row_14/common_origin/README.md) With the companion at 9, changing one clock reverses the apparent work difference. Nine local comparisons recover the original +0.008588. With the companion at 7 the corrected result is −0.168886. The price includes the companion. A cost proportional to signed charge cancels from every complete comparison and can reverse the order for the nine alone.
+
+* [23 · Can observers measure the price of one charged source?](openwave/row_23/charge_origin/README.md) At holder 10, three exchanges costing 1/18 each recover a field price of 1/6 if the cost is a sum over contacts. A similar calibration works at 44 of 53 centres without changing the inventory. A separate price for each colour can mimic the remaining strength change. The comparisons still leave the rest mass and the onset of a change in strength open.
+
 ## Identifying the source, the supply and the charged response
 
 [Calibrated observer comparisons](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)

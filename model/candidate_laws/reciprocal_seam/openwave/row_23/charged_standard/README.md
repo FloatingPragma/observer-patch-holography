@@ -1,5 +1,7 @@
 # When does the cheapest local charge become visible outside?
 
+**[Can observers measure the price of one charged source?](../charge_origin/README.md)** At holder 10, three exchanges costing 1/18 each recover a field price of 1/6 if the cost is a sum over contacts. A similar calibration works at 44 of 53 centres without changing the inventory. A separate price for each colour can mimic the remaining strength change. The comparisons still leave the rest mass and the onset of a change in strength open.
+
 **The least steady field work with any nonzero local charge is 1/6.** A lower surrounded by three compensating colours attains it. Another visitor exchanging places outside those four reports no change in its bill. The next distinct minimum is **0.202918707442**. One colour has moved one link. A visitor at 77–79 now records a change of magnitude **0.012672880**.
 
 The two prices are thresholds for **balanced charge patterns**. All cut sums together still total zero. The calculation does not identify a lightest isolated charged particle or a mass. It gives an independent way to test stationary changes missed by the [ordered phase comparison](../scale_response/README.md). In a class of 79 spatial strengths, the external bills leave exactly one ambiguity after calibration. This ambiguity has the same effect as a cost per charge. The row's intrinsic running and onset remain open.

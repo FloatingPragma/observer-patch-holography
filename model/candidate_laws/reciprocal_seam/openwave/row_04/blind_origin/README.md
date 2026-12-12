@@ -1,5 +1,7 @@
 # Can the observers recover a launch without knowing the compensators?
 
+**[Can an ordinary opening launch a clean packet?](../passive_origin/README.md)** An ordinary opening alone gives less than a 1.78% chance of one quantum per attempt. Calibrate one angle on matched copies and try to undo the opening after one comparison. No exchange is needed. Only about one to three attempts in a thousand give the release flag. Among flagged trials the predicted probability of one quantum in the travelling packet and none elsewhere exceeds 96.56% across all 228,228 placements. The return and the detector still require apparatus.
+
 **Yes on repeated preparations of one hidden ordered contact.** The [distant receiver](https://ldc.floatingpragma.ai/catalogue.html#memory) distinguishes the two directions statistically. Three further electric comparisons from holders 7, 18 and 25 locate the contact. No exchange follows release and no compensator address enters the decoder. All three additional links touch the candidate source region. Even monitoring every link whose **two** ends lie outside leaves exact ties.
 
 [Exploratory design](DESIGN.md) · [Results](result.json) · [Replay](blind.py) · [Checks](test_blind.py)

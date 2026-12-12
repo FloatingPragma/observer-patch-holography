@@ -1,11 +1,18 @@
 # What the 31 OpenWave grades measure
 
+## Which changes survive calibration?
+
+* **04 · Demonstrated on the radiative packet, expected ⚠️.** [One opening and a calibrated return](row_04/passive_origin/README.md) remove the booked exchange. Across 228,228 balanced placements the one-quantum probability exceeds 96.56% conditional on the release flag. The bare opening gives below 1.78% per attempt. A controlled inverse and receiver are supplied.
+* **13 · Partial, expected ⚠️.** The [independent search](row_13/free_interaction/test_decode.py) locates all nine holders from three signed comparisons under the common calibration on six fixed tests. The nearest alternative differs by more than 3.45 × 10⁻⁷ in at least one reading. Both split controls still interact. [Both weak labels](row_13/free_interaction/FLAVOURS.md) supply 109 independent contrasts and remove a third-turn ambiguity on the revised grouping. Binding under free evolution is open.
+* **14 · Partial, expected 🚧.** [Nine clocks](row_14/common_origin/README.md) correct arbitrary fixed local signed-charge shifts shared by the calibration and target. [Changing the three groups](row_13/free_interaction/BASIS.md) reveals a two-holder alternative invisible on all nine calibration contacts. A charge price that cancels against the companion still leaves the isolated order undetermined.
+* **23 · Partial, expected 🚧.** [Three comparisons](row_23/charge_origin/README.md) fix the charged source price at 10 under additive contact costs. The coherent control retains a distinguishable electric record under the tested operations. A common cost per colour can still mimic a change of strength. No prediction of a running threshold follows.
+
 ## Which measurements distinguish a source from its apparatus?
 
 * **04 · Demonstrated on the radiative packet, expected ⚠️.** With a repeatable hidden launch the [extra comparisons](row_04/blind_origin/README.md) identify its origin without a later source exchange. The direction comes from accompanying radiation. Three additional links touch the source region. Distant reports alone still leave exact ties.
 * **13 · Partial, expected ⚠️.** An [independent replay](row_13/bounded_drive/test_drive.py) follows every prefix and all assignments. The [finite reference](row_13/bounded_drive/SUPPLY.md) bounds the disturbance due to work accounting. Reordering controls cuts the connected peak means to under 8,956 on both preparations. Both splits have lower peaks but greater final costs. The coherent drive remains supplied.
 * **14 · Partial, expected 🚧.** A [remote impulse](row_14/release_standard/README.md) and the same local readout resolve every moving field component. The response ratio disappears at matched detector charge. A reading explained by the instrument cannot settle the free mass order.
-* **23 · Partial, expected 🚧.** [Charged standards](row_23/charged_standard/README.md) leave one exact ambiguity after the exterior and moved-tip readings. A common work reference across inventories would distinguish the last direction from a per-charge offset. The stationary response gives no intrinsic running or charged mass threshold.
+* **23 · Partial, expected 🚧.** [Charged standards](row_23/charged_standard/README.md) leave one exact ambiguity after the exterior and moved-tip readings. An independently calibrated field-only reference across inventories would fix the last direction. The stationary response gives no intrinsic running or charged mass threshold.
 
 ## Which readings survive a change of apparatus?
 

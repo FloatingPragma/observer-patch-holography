@@ -1,5 +1,7 @@
 # Row 4 · Particle stability in free evolution
 
+**[Can an ordinary opening launch a clean packet?](passive_origin/README.md)** An ordinary opening alone gives less than a 1.78% chance of one quantum per attempt. Calibrate one angle on matched copies and try to undo the opening after one comparison. No exchange is needed. Only about one to three attempts in a thousand give the release flag. Among flagged trials the predicted probability of one quantum in the travelling packet and none elsewhere exceeds 96.56% across all 228,228 placements. The return and the detector still require apparatus.
+
 **[Can observers locate the launch without knowing the balancing charges?](blind_origin/README.md)** Repeat the same hidden launch. Observers 52 and 56 learn its direction from accompanying radiation. Three more readings at the edge of the source region locate the contact across 456,456 possible preparations. No exchange is needed after release. Every pair of extra contacts still has a tie. Even all contacts with both ends outside the region leave 225 ties. The packet count alone cannot give the direction.
 
 **[Which end sent the packet?](source_resolve/README.md)** Three contacts give the same radiation count. With the balancing charges fixed, observers 52 and 56 use three yes-or-no readings and one scheduled exchange to identify all six launch directions. On successful trials the packet test gives at least 96.45% probability of just the predicted quantum. Changing the balancing charges can make two launches indistinguishable again.
