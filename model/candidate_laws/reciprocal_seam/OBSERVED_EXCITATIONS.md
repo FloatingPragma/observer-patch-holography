@@ -1,5 +1,17 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+## What does one more observer report settle?
+
+[Simulated detector readings and controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
+
+* [04 · Can a second material pair recover the signal?](openwave/row_04/material_signal/README.md) After 20,857 counts the second pair can recover a message about the first charge and its electric record. With one reported sign the simulated lower bound on recovery exceeds 97.13% at simultaneous 99% coverage under the stated calibration. Without the sign opposite phases look identical. The lower stays with its own pair. The three recorded birth sites also allow a simulated comparison with an extra report from the third pair.
+
+* [13 and 14 · Can partners trade places without losing a group?](openwave/row_13/protected_route/README.md) Check the stationary price for the original opening and the outward sum at 13 after each exchange round. Together they rule out every wrong step among 4,834 alternatives on this preparation at the stated precision. The price alone allows a change that breaks a group. The successful trade needs a drive. A separate bound on loss including radiation needs an isolated work reference.
+
+* [14 · How much work could the receiver be hiding?](openwave/row_14/bare_reference/README.md) A pulse at 34–35 changes the weak label on 60.3956% of trials in either direction. If at least 95% of each final receiver energy distribution fits in one window of width 0.30, a neutral excess above 0.022254 follows under the stated calibration. The receiver window still needs measuring. A wider receiver can reverse the order while returning the same interference.
+
+* [23 · Can two charge prices predict the half point?](openwave/row_23/charge_clock/README.md) After one opening at 9–37 two charge prices predict where the change in field work falls to half its marked value. The crossing lies between 0.030 and 0.032 per record even when only even waits are sampled. Keeping the location record removes the change. This clock depends on the charges and the terminal return. An intrinsic change of strength remains open.
+
 **[28 · When can the receiver tell?](openwave/row_28/record_ball/recovery/vacuum/ray/README.md)** At 1597173456 two free field readings at count two identify the source transfer in the 64-opening test. The Far contact alone needs count three. A different source tag loses both possible answers under the same flags.
 
 ## Which changes escape the final counts?

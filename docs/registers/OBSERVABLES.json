@@ -6506,13 +6506,15 @@
    "category": "OpenWave Recovery",
    "status": "Demonstrated",
    "what": "Particles persist under free evolution, while localized configurations in many classical field theories collapse or disperse, as Derrick's theorem shows.",
-   "why": "Interval Echo retains signed history with weight at least 0.9999994989. In 98,304 simulated Reciprocal Seam trials there were zero free misses and 3,415 with a phase change. Exact transfer to all occupations requires an ideal return and work conservation.",
+   "why": "Interval Echo retains signed history with weight at least 0.9999994989. On Reciprocal Seam one sign from the first pair lets the second recover the encoded signal above 97.13% in a calibrated simulation. The lower stays at its own contact.",
    "premises": [],
    "lean": [
     "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/SectorHistory.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_04/full_local_state/RankOnePersistence.lean"
    ],
    "model": [
+    "model/candidate_laws/reciprocal_seam/openwave/row_04/material_signal/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_23/charge_clock/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_04/both_parities/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_23/phase_scale/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_04/clocked_impulses/README.md",
@@ -7342,12 +7344,13 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "Protons and neutrons are stable bound states of three quarks held together by the strong force.",
-   "why": "One of 209 common routing patterns passes all four opening tests. A conditional change can hide a swap of identical uppers. Exact isolation can prevent the carry itself.",
+   "why": "The opening price and holder 13 distinguish all 4,834 competing matchings on a controlled partner exchange. The control splits at zero work. Free binding remains open.",
    "premises": [],
    "lean": [
     "model/candidate_laws/reciprocal_seam/openwave/row_13/BindingBridge.lean"
    ],
    "model": [
+    "model/candidate_laws/reciprocal_seam/openwave/row_13/protected_route/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_13/neutral_identity/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_13/mobile_partner/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_13/carried_groups/README.md",
@@ -7406,13 +7409,15 @@
    "category": "OpenWave Recovery",
    "status": "Open",
    "what": "The neutron is slightly heavier than the proton and has a positive core with a negative outer charge distribution.",
-   "why": "On carried groups the stationary work comparison gives at least 0.177254 neutral excess under the response rule. A compensating receiver hides a price offset that reverses the total order.",
+   "why": "A receiver window of width 0.30 could limit the hidden price and leave a neutral excess above 0.022254 under the stated assumptions. The width is unmeasured. Interference permits the opposite order.",
    "premises": [],
    "lean": [
     "Lean/Screen/NeutralClusterEnergy.lean",
     "model/candidate_laws/interval_echo/openwave/row_14_profile/recoil_radius/RecoilRadius.lean"
    ],
    "model": [
+    "model/candidate_laws/reciprocal_seam/openwave/row_14/bare_reference/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_13/protected_route/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_14/stock_price/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_13/neutral_identity/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_14/partner_reference/README.md",
@@ -8101,13 +8106,14 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "Measured couplings change with the energy scale of the probe, with structure that sets in at the size of the scatterer.",
-   "why": "Two phase changes evade line counts but alter the signed signal at 52–56. On isolated work sectors the mixed probe fixes the ordinary rotation. It shows no added change of coupling.",
+   "why": "Two independently priced charge changes predict a half point between 0.030 and 0.032 per record. This scale depends on the preparation and the final return.",
    "premises": [],
    "lean": [
     "model/candidate_laws/interval_echo/openwave/row_23_coupling/free_bath/SignedMoments.lean",
     "model/candidate_laws/interval_echo/openwave/row_23_coupling/relaxed_charge/StaticWork.lean"
    ],
    "model": [
+    "model/candidate_laws/reciprocal_seam/openwave/row_23/charge_clock/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_23/phase_scale/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_23/closed_price/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_23/local_threshold/README.md",

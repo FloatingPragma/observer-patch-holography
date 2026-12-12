@@ -1,5 +1,7 @@
 # Reciprocal Seam OpenWave research
 
+[04 · Can a second material pair recover the signal?](row_04/material_signal/README.md) · [13 and 14 · Can partners trade places without losing a group?](row_13/protected_route/README.md) · [14 · How much work could the receiver be hiding?](row_14/bare_reference/README.md) · [23 · Can two charge prices predict the half point?](row_23/charge_clock/README.md)
+
 [04 · Can one ordinary opening test every radiation line?](row_04/both_parities/README.md) · [13 and 14 · Can the owners detect a neutral replacement?](row_13/neutral_identity/README.md) · [14 · Can a receiver set the price of the stock itself?](row_14/stock_price/README.md) · [23 · Can a charge hide an interaction in phase alone?](row_23/phase_scale/README.md)
 
 [04 · Can eighteen delays test an entire flight?](row_04/clocked_impulses/README.md) · [13 and 14 · What changes when the companion can move?](row_13/mobile_partner/README.md) · [14 · What can moving the companion tell us about the nine?](row_14/partner_reference/README.md) · [23 · Which charge can move without a work payment?](row_23/closed_price/README.md)

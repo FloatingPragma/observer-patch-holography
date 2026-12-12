@@ -1,5 +1,7 @@
 # Can the owners tell whether a neutral member was replaced?
 
+**[Can partners trade places without losing a group?](../protected_route/README.md)** Check the stationary price for the original opening and the outward sum at 13 after each exchange round. Together they rule out every wrong step among 4,834 alternatives on this preparation at the stated precision. The price alone allows a change that breaks a group. The successful trade needs a drive. A separate bound on loss including radiation needs an isolated work reference.
+
 **Yes across the four ordinary outcomes if the same routing rule is used without seeing the outcome.** On A a lost upper can leave the entire field unchanged. Repeat the same route when that origin supplies a lower. Two charge reports can now expose the loss. The four outcomes together force the route of every weak member, including the companion, under a two-sided stationary work bound. An independent colour check detects damaged pairings.
 
 **On a single neutral record even every terminal measurement can miss a replacement.** Two uppers can exchange origins at zero field work. A comparison one appointment into the route separates the three tested histories. Conditioning the route on the opening can defeat every terminal challenge below.

@@ -1,5 +1,7 @@
 # Row 13 · Can three quark-like constituents bind?
 
+**[Can partners trade places without losing a group?](protected_route/README.md)** Check the stationary price for the original opening and the outward sum at 13 after each exchange round. Together they rule out every wrong step among 4,834 alternatives on this preparation at the stated precision. The price alone allows a change that breaks a group. The successful trade needs a drive. A separate bound on loss including radiation needs an isolated work reference.
+
 **[Can the owners detect a neutral replacement?](neutral_identity/README.md)** Keep the routing fixed across four opening outcomes. Only one of 209 routing patterns passes all four charge checks. Two early occupancy reports distinguish idle, loss and replacement in the tested example. A route chosen after seeing the opening can hide a swap of identical neutral members. The 19 exchanges that carry the group require a drive. Unrestricted binding remains open.
 
 **[What changes when the companion can move?](mobile_partner/README.md)** Let the companion move. With two groups fixed, none of 29,181 detached placements on layout A fits either price of the second chart. On two outcomes the exclusion survives moving all ten holders while retaining the charge of the nine. Giving the work store intermediate prices permits 23 detached placements on one positive branch with two groups fixed. A neutral member can leave with no change in the field. General binding remains open.

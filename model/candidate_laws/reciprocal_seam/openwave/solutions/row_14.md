@@ -1,5 +1,9 @@
 # Row 14 · Baryons: mass ordering and charge profile
 
+**[How much work could the receiver be hiding?](../row_14/bare_reference/README.md)** A pulse at 34–35 changes the weak label on 60.3956% of trials in either direction. If at least 95% of each final receiver energy distribution fits in one window of width 0.30, a neutral excess above 0.022254 follows under the stated calibration. The receiver window still needs measuring. A wider receiver can reverse the order while returning the same interference.
+
+**[Can partners trade places without losing a group?](../row_13/protected_route/README.md)** Check the stationary price for the original opening and the outward sum at 13 after each exchange round. Together they rule out every wrong step among 4,834 alternatives on this preparation at the stated precision. The price alone allows a change that breaks a group. The successful trade needs a drive. A separate bound on loss including radiation needs an isolated work reference.
+
 **[Can a receiver set the price of the stock itself?](../row_14/stock_price/README.md)** After carriage, moving the companion with a temporary colour exchange puts the neutral excess in stationary field work at 0.177254 or more under the stated response rule. A receiver can compensate a charge price. Opposite price orderings reproduce all 904,320 held probabilities. A separately priced reference is needed to tell them apart.
 
 **[Can the owners detect a neutral replacement?](../row_13/neutral_identity/README.md)** Keep the routing fixed across four opening outcomes. Only one of 209 routing patterns passes all four charge checks. Two early occupancy reports distinguish idle, loss and replacement in the tested example. A route chosen after seeing the opening can hide a swap of identical neutral members. The 19 exchanges that carry the group require a drive. Unrestricted binding remains open.
