@@ -1,5 +1,7 @@
 # Can short electric echoes predict the lowest tones?
 
+[Three constrained variations on the full measured charts](rigidity/README.md) predict all six low frequency bins and the five reversed Level 4 triangles.
+
 **On registered Level 4 the measured product is 1.019, against 1 on a round sphere. The flat control gives 1.801.** The product uses an area estimate from many short signals and frequencies from two long ones. The three low tones split. Taking only the lowest gives 0.992. The clock step sets the units. The conversion into a physical vacuum curvature remains open.
 
 [Design and detector revision](DESIGN.md) · [Readings and digests](record.json) · [Replay](read.py) · [Algebra](Spectrum.lean) · [Controls](test_spectrum.py) · [Directions](SKY.md) · [Level 202 version](../light_area/PAIRED.md)

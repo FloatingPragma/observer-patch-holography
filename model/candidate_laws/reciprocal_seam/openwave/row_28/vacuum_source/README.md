@@ -1,5 +1,7 @@
 # A closed surface can fix the vacuum term without identifying a horizon
 
+A [mixed response to two opposite light directions](opposed/README.md) can test the required curvature at one section. The complete Level 2 field reader is insensitive to both commands.
+
 On a specified vacuum branch, [three total areas](front/README.md) of one advancing light front can replace local beam area measurements. The [Level 202 arrival groups](../light_area/collective/README.md) fail the proposed whole-screen identification on the expanding branch.
 
 A network of observers surveys the area of one closed surface with

@@ -1,5 +1,7 @@
 # One transfer measures 1,059 loop responses on Level 202
 
+[Four chains of receivers](markers/README.md) distinguish four marks through twelve groups. A mark made at observer 0 can arrive too late for the next group of first responses.
+
 **Move one colour from 1597151106 to observer 0, then let the disturbance travel freely.** Neighbours pool signed electric differences against a parked copy. Thirteen comparisons after release determine all 1,059 local response coefficients. They predict a separate transfer from 1597151113 to observer 0 through twelve comparisons, including all 15,600 nonzero link readings. These are simulated means from many receivers, with no claim of statistical independence.
 
 [One transfer](single.json) · [Decoder](single.py) · [Four-decimal comparison](cover.json) · [Replay](cover.py) · [Optical area](AREA.md) · [Tests](test_collective.py) · [Design](DESIGN.md)
