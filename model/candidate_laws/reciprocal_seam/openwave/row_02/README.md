@@ -1,5 +1,7 @@
 # Row 2 · Weighing a localized charged component
 
+With [all six Level 202 links open](dressed_charge/LOOP_SCALE.md) each source label reaches the same lowest line. Its response to a circuit phase changes when one backing colour changes place with the parked upper. The neutral control gives unit inertia in the loop calibration.
+
 Three Level 202 links give a [charged to neutral impulse mass ratio](dressed_charge/REGISTERED_INERTIA.md) between 1.01154 and 1.01167 with the field modes in their vacuum and unity with the original translations. [Two field readings](dressed_charge/TAG_RECOVERY.md) allow the owners to restore a cycle label through 36 comparisons. On the separate Level 4 guide the [speeds and gains](dressed_charge/SPEED_SHELL.md) exclude a common free relativistic mass, while the [joint translation readings](dressed_charge/PAIR_TRANSLATION.md) resolve the electric and end contributions.
 
 On Level 202 footprint 79044096602096 the [registered cycle labels](../row_11/echo/registration/README.md) have the same [passive energy spectrum](dressed_charge/LABEL_CLOCK.md) within each station. [Joint current and label readings](dressed_charge/LABEL_RECOIL.md) agree across all three tags on direct delivery. An extra cycle on one arm separates the currents. The route chooses their order, leaving the electron assignment open.

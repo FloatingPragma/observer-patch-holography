@@ -1,5 +1,7 @@
 # What the observer's scale reads with the electric field attached
 
+Opening [all six links](LOOP_SCALE.md) gives a lowest circulating line with inertia 1.20270 to 1.20357 in loop units. A change of backing moves it to 1.20070 to 1.20156. Each registered source label can reach this same line.
+
 On the three [Level 202 delivery links](REGISTERED_INERTIA.md) the negative lower gives 1.01154 to 1.01167 times the neutral upper's impulse mass in the c5 preparation. The original translations give equal responses. Two [mode readings and phase correction](TAG_RECOVERY.md) restore the signed labels with probability above 0.9998 after 36 comparisons. The labels show no relative clock shift.
 
 On the Level 4 guide, [two measured speeds and energy gains](SPEED_SHELL.md) predict a third speed and determine the low-speed inertia. No common limiting speed fits a free relativistic mass to those same readings. The [joint translation test](PAIR_TRANSLATION.md) measures separately how the supports and the ends change the recoil.
