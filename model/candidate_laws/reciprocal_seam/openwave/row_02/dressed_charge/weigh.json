@@ -1,0 +1,424 @@
+{
+  "source": {
+    "birth": {
+      "owners": [
+        10,
+        11
+      ],
+      "slot": 1,
+      "outward_thirds": 0,
+      "charged_receiver": 10
+    },
+    "other": 11,
+    "receiver": 13,
+    "measured_shifts_in_thirds": [
+      3,
+      0
+    ],
+    "release": "20261203-electric-seams-v1",
+    "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+    "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+    "sharp_replica": {
+      "wasm": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916",
+      "reader": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+      "tested": 372,
+      "repair": [
+        [
+          4,
+          5,
+          1,
+          0,
+          2,
+          3
+        ],
+        [
+          5,
+          4,
+          -1,
+          0,
+          2,
+          0
+        ],
+        [
+          4,
+          5,
+          1,
+          1,
+          2,
+          3
+        ],
+        [
+          5,
+          4,
+          -1,
+          1,
+          2,
+          0
+        ]
+      ]
+    }
+  },
+  "collider": "9d8143583b5748c2acca5dfbf967dfc91ce5c706",
+  "files_sha256_lf": {
+    "sphere_light/chart.py": "e7618db6212496e389b8352f61e2d0efadc8f529148687348c99cf1047787b7f",
+    "sphere_light/light.py": "83de7597c8430b83ea5b318255454fcf602e94d2fa5b7fe1d8b3213a2d7644df",
+    "sphere_vacuum/vacuum.py": "0d299c60734863fafb998c94d4ac4011ebfb38befb2102b2d9221bcd400d4bac"
+  },
+  "status": "Calculated observer laws on a commissioned replica",
+  "active_positions": 76,
+  "contacts": 93,
+  "radiative_modes": 26,
+  "step": 0.3333333333333333,
+  "dimer": {
+    "bias": 0.032799223360280294,
+    "heralds_per_duration": 64,
+    "joint_99_radius": 0.21635229782528567,
+    "principal": {
+      "lines": [
+        {
+          "energy": 0.02237688967390609,
+          "residual": 4.6388557321648145e-06,
+          "x": 0.9910663399018538,
+          "at_13": 0.48333267212470093,
+          "input_weight": 0.5161234976028416,
+          "sine_error": 4.785007803647277e-06
+        },
+        {
+          "energy": 0.9918654279357948,
+          "residual": 3.228604241714614e-05,
+          "x": -0.8162715604067834,
+          "at_13": 0.5148919103249474,
+          "input_weight": 0.4571656234206863,
+          "sine_error": 0.00030414243376115197
+        }
+      ],
+      "third_line_lower": 1.0980197781127283,
+      "arrivals": [
+        {
+          "records": 768,
+          "relative_phase_over_pi": 79.00103328528164,
+          "phase_error_rad": 0.009452773926223604,
+          "omitted_weight_upper": 0.027019806418036918,
+          "probability_at_13": [
+            0.6401056055786489,
+            1.0
+          ]
+        },
+        {
+          "records": 797,
+          "relative_phase_over_pi": 81.98414521923105,
+          "phase_error_rad": 0.009809714608333608,
+          "omitted_weight_upper": 0.027019806418036918,
+          "probability_at_13": [
+            0.0,
+            0.127947582273616
+          ]
+        }
+      ]
+    },
+    "turn_plus_one": {
+      "lines": [
+        {
+          "energy": 0.02511820085374787,
+          "residual": 7.853471324523316e-05,
+          "x": 0.9822740505461347,
+          "at_13": 0.4832956361484902,
+          "input_weight": 0.5166950707459613,
+          "sine_error": 8.000781963989184e-05
+        },
+        {
+          "energy": 1.006795162672167,
+          "residual": 8.899205857577177e-05,
+          "x": -0.9787229900268399,
+          "at_13": 0.516704231168927,
+          "input_weight": 0.4832837959573633,
+          "sine_error": 9.066035164524227e-05
+        }
+      ],
+      "third_line_lower": 19.947575699651487,
+      "arrivals": [
+        {
+          "records": 768,
+          "relative_phase_over_pi": 79.99423538833163,
+          "phase_error_rad": 0.04288685358617726,
+          "omitted_weight_upper": 0.00019180146796049513,
+          "probability_at_13": [
+            0.0,
+            0.0033854386930935016
+          ]
+        },
+        {
+          "records": 797,
+          "relative_phase_over_pi": 83.01485104752642,
+          "phase_error_rad": 0.044506279047113635,
+          "omitted_weight_upper": 0.00019180146796049513,
+          "probability_at_13": [
+            0.8831348720200963,
+            1.0
+          ]
+        }
+      ]
+    }
+  },
+  "base": {
+    "neutral_at": 11,
+    "colours_at": [
+      75,
+      76,
+      77
+    ],
+    "charged_gain": 1.0,
+    "complement_control": 0.05,
+    "parked_energy": 0.2620229702138228,
+    "static_only_ground": 0.2624342012350619,
+    "static_only_first": 0.2709746764967439,
+    "release_relative_to_parked": [
+      0.014984530401055407,
+      0.015145307128342611
+    ],
+    "radiative_shift": [
+      0.014573299379816329,
+      0.014734076107103533
+    ],
+    "full_field": {
+      "ground": [
+        0.2770075006148782,
+        0.2771682773421654
+      ],
+      "first": [
+        0.28697965152426935,
+        0.2871780670107143
+      ],
+      "tail_floor": 2.3249762059584222,
+      "photon_residual": 0.01813459151553616,
+      "detector_error": 0.022225555347324035,
+      "input_weight": [
+        0.0007098463970592593,
+        0.0011272844882987936
+      ]
+    },
+    "filter": {
+      "durations": 16384,
+      "repetitions": 4,
+      "tune_relative_to_parked": 0.015064918764699009,
+      "off_line_weight_bound": 3.529088934047366e-12,
+      "high_frequency_weight_bound": 6.234009161170657e-12,
+      "herald_probability": [
+        0.0006656051755674542,
+        0.0011272844980618917
+      ],
+      "conditional_excited_weight_bound": 1.4668001858142797e-08,
+      "held_position_probability": [
+        0.0,
+        0.03440132193823123
+      ]
+    },
+    "recoil": {
+      "odd_bank_size": 39,
+      "crossing_contacts": 81,
+      "panel_count": 3,
+      "accepted_per_sign": 100000,
+      "half_difference_counting_error": 0.011997121206454625,
+      "odd_probability_ground": [
+        0.504327683855811,
+        0.5487787945504591
+      ],
+      "gap_lower": 0.009811374182103927,
+      "ground_response_lower_from_gap": 0.00485899729662167,
+      "signed_current_half_difference": [
+        0.7926865290057111,
+        0.8251977683426007
+      ],
+      "inverse_response": [
+        1.2118307130283295,
+        1.2615327287753053
+      ],
+      "current_norm_bound": 1.5,
+      "current_total_variation_lower": 0.5284576860038074,
+      "conserved_meter_total_variation_upper": 0.00024222305305765426,
+      "sampled_conserved_meter_upper": 0.159397166144953
+    },
+    "order_control": {
+      "ground_weight_lower": 0.9999999853319982,
+      "plus_probability_lower": 0.9999999853319982,
+      "detected_plus_probability_lower": 0.9999999853319982,
+      "efficiency_lower": 1.0,
+      "zero_plus_risk": 0.01,
+      "heralds_for_zero_plus_test": 1
+    }
+  },
+  "relocated_partner": {
+    "neutral_at": 75,
+    "colours_at": [
+      11,
+      76,
+      77
+    ],
+    "charged_gain": 1.0,
+    "complement_control": 0.05,
+    "parked_energy": 0.20977639483672694,
+    "static_only_ground": 0.24152348335998994,
+    "static_only_first": 0.29763481864858315,
+    "release_relative_to_parked": [
+      0.04816342565842546,
+      0.04836504866807101
+    ],
+    "radiative_shift": [
+      0.016416337135162468,
+      0.016617960144808014
+    ],
+    "full_field": {
+      "ground": [
+        0.2579398204951524,
+        0.25814144350479795
+      ],
+      "first": [
+        0.31220738993994107,
+        0.31237191950448573
+      ],
+      "tail_floor": 2.3134528835130825,
+      "photon_residual": 0.020345538097064353,
+      "detector_error": 0.014065753476147401,
+      "input_weight": [
+        0.02112177264818865,
+        0.021597233425496746
+      ]
+    },
+    "filter": {
+      "durations": 16384,
+      "repetitions": 4,
+      "tune_relative_to_parked": 0.048264237163248236,
+      "off_line_weight_bound": 4.365509559505435e-18,
+      "high_frequency_weight_bound": 6.786017946258887e-12,
+      "herald_probability": [
+        0.019086995332167844,
+        0.02159723343228277
+      ],
+      "conditional_excited_weight_bound": 3.5553119761700425e-10,
+      "held_position_probability": [
+        0.4931720723363034,
+        0.5213412903584645
+      ]
+    },
+    "recoil": {
+      "odd_bank_size": 39,
+      "crossing_contacts": 81,
+      "panel_count": 3,
+      "accepted_per_sign": 100000,
+      "half_difference_counting_error": 0.011997121206454625,
+      "odd_probability_ground": [
+        0.5639774933590486,
+        0.5921090003113433
+      ],
+      "gap_lower": 0.05406594643514312,
+      "ground_response_lower_from_gap": 0.02611557489215712,
+      "signed_current_half_difference": [
+        0.8914036284753957,
+        0.9178442539073688
+      ],
+      "inverse_response": [
+        1.0895094627905386,
+        1.1218262614774648
+      ],
+      "current_norm_bound": 1.5,
+      "current_total_variation_lower": 0.5942690856502638,
+      "conserved_meter_total_variation_upper": 3.7711069866393566e-05,
+      "sampled_conserved_meter_upper": 0.15919265416176173
+    },
+    "order_control": {
+      "ground_weight_lower": 0.9999999996444688,
+      "plus_probability_lower": 0.9999999996444688,
+      "detected_plus_probability_lower": 0.9999999996444688,
+      "efficiency_lower": 1.0,
+      "zero_plus_risk": 0.01,
+      "heralds_for_zero_plus_test": 1
+    }
+  },
+  "half_gain": {
+    "neutral_at": 11,
+    "colours_at": [
+      75,
+      76,
+      77
+    ],
+    "charged_gain": 0.5,
+    "complement_control": 0.15,
+    "parked_energy": 0.2620229702138228,
+    "static_only_ground": 0.23589384561343427,
+    "static_only_first": 0.23629416360477776,
+    "release_relative_to_parked": [
+      -0.019512750535044393,
+      -0.019471297108714758
+    ],
+    "radiative_shift": [
+      0.006616374065344155,
+      0.00665782749167379
+    ],
+    "full_field": {
+      "ground": [
+        0.24251021967877842,
+        0.24255167310510806
+      ],
+      "first": [
+        0.2431810421904118,
+        0.2432189803465744
+      ],
+      "tail_floor": 2.3249762059584222,
+      "photon_residual": 0.009288235657169297,
+      "detector_error": 0.07222329159463742,
+      "input_weight": [
+        0.00830899040798316,
+        0.008831173888601435
+      ]
+    },
+    "filter": {
+      "durations": 131072,
+      "repetitions": 4,
+      "tune_relative_to_parked": -0.01949202382187959,
+      "off_line_weight_bound": 6.043822842403657e-10,
+      "high_frequency_weight_bound": 4.02509995476022e-13,
+      "herald_probability": [
+        0.006309754436574565,
+        0.008831174493386228
+      ],
+      "conditional_excited_weight_bound": 9.584917168282784e-08,
+      "held_position_probability": [
+        0.1972224480115009,
+        0.34228822154851324
+      ]
+    },
+    "recoil": {
+      "odd_bank_size": 39,
+      "crossing_contacts": 81,
+      "panel_count": 3,
+      "accepted_per_sign": 100000,
+      "half_difference_counting_error": 0.005998560603227313,
+      "odd_probability_ground": [
+        0.6178861029555147,
+        0.7623326861447897
+      ],
+      "gap_lower": 0.0006293690853037548,
+      "ground_response_lower_from_gap": 0.0002280601476228433,
+      "signed_current_half_difference": [
+        0.30395011037500963,
+        0.3887931747928378
+      ],
+      "inverse_response": [
+        2.572061612277103,
+        3.2900136103461626
+      ],
+      "current_norm_bound": 0.75,
+      "current_total_variation_lower": 0.4052668138333462,
+      "conserved_meter_total_variation_upper": 0.0006191903477375204,
+      "sampled_conserved_meter_upper": 0.0801966618936852
+    },
+    "order_control": {
+      "ground_weight_lower": 0.9999999041508283,
+      "plus_probability_lower": 0.9999999041508283,
+      "detected_plus_probability_lower": 0.9999999041508283,
+      "efficiency_lower": 1.0,
+      "zero_plus_risk": 0.01,
+      "heralds_for_zero_plus_test": 1
+    }
+  }
+}

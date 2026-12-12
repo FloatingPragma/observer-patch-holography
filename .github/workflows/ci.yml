@@ -188,27 +188,104 @@ jobs:
             --output "$archive/level1/manifest.json"
           python -B -W error -m model.candidate_laws.reciprocal_seam.openwave.row_26.charged_area_survey.measure \
             --ldc .ci/charged-area --archive "$archive"
-      - name: Fetch the Collider field, chart and coherent pair kernel for charge weighing
+      - name: Fetch the Collider for charge weighing and release
         if: matrix.suite == 'bound-matter'
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: muellerberndt/large-defect-collider
           ref: 9d8143583b5748c2acca5dfbf967dfc91ce5c706
-          path: .ci/charge-weighing
+          path: .ci/dressed-charge
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /science/sphere_light/chart.py
+            /science/sphere_light/light.py
+            /science/sphere_vacuum/vacuum.py
+            /docs/LSS/data/player-electric/manifest.json
+            /docs/LSS/data/player-electric/row9.json
+            /docs/LSS/data/player-electric/face.json
             /docs/LSS/electric-field.js
             /docs/LSS/engine/lss.wasm
-            /science/sphere_light/chart.py
+      - name: Check charged release, field memory and the momentum control
+        if: matrix.suite == 'bound-matter'
+        run: |
+          pkg=model.candidate_laws.reciprocal_seam.openwave.row_02.dressed_charge
+          python -B -W error -m "$pkg.echo" --verify
+          python -B -W error -m "$pkg.identity"
+          python -B -W error -m "$pkg.path_clock" --verify
+          python -B -W error -m "$pkg.conjugate" --verify
+          python -B -W error -m "$pkg.reservoir" --verify
+          python -B -W error -m "$pkg.pair"
+          python -B -W error -m "$pkg.counter"
+          python -B -W error -m "$pkg.band"
+          python -B -W error -m "$pkg.cloud"
+          python -B -W error -m "$pkg.screening"
+          python -B -W error -m "$pkg.arrival"
+          python -B -W error -m "$pkg.six_charge"
+          python -B -W error -m "$pkg.six_charge_field"
+          python -B -W error -m "$pkg.circuit"
+          archive="$RUNNER_TEMP/charged-area-release"
+          mkdir -p "$archive/level4"
+          curl --fail --silent --show-error --location --retry 3 --max-time 30 \
+            https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/level4/manifest.json \
+            --output "$archive/level4/manifest.json"
+          python -B -W error -m "$pkg.fork" --archive "$archive" --collider .ci/dressed-charge
+          python -B -W error -m "$pkg.pair_scale" --collider .ci/dressed-charge
+          python -B -W error -m "$pkg.fork_probe"
+          python -B -W error -m "$pkg.mobile"
+          python -B -W error -m "$pkg.balanced_arm"
+          python -B -W error -m "$pkg.medium"
+          python -B -W error -m "$pkg.medium_bounds"
+          python -B -W error -m "$pkg.medium_open"
+          python -B -W error -m "$pkg.medium_source"
+          python -B -W error -m "$pkg.terminals"
+          python -B -W error -m "$pkg.orbital"
+          python -B -W error -m "$pkg.signed_fork"
+          python -B -W error -m "$pkg.charge_travel"
+          python -B -W error -m "$pkg.alternating_source"
+          python -B -W error -m "$pkg.band_edge"
+          python -B -W error -m "$pkg.band_current"
+          python -B -W error -m "$pkg.band_filling"
+          python -B -W error -m "$pkg.native_arm"
+          python -B -W error -m "$pkg.neutral_clock"
+          python -B -W error -m "$pkg.empty_arm"
+          python -B -W error -m "$pkg.interacting_arm"
+          python -B -W error -m "$pkg.force"
+          python -B -W error -m "$pkg.line_identity"
+          python -B -W error -m "$pkg.optical_return"
+          python -B -W error -m "$pkg.lit_guide"
+          python -B -W error -m "$pkg.load_balance"
+          python -B -W error -m "$pkg.moving_clock"
+          python -B -W error -m "$pkg.recoil_clock"
+          python -B -W error -m "$pkg.frame_turns"
+          python -B -W error -m "$pkg.frame_dimers"
+          python -B -W error -m "$pkg.frame_arms"
+          python -B -W error -m "$pkg.frame_neutral"
+          python -B -W error -m "$pkg.frame_exchange"
+          python -B -W error -m "$pkg.frame_inertia"
+          python -B -W error -m "$pkg.frame_escape"
+          python -B -W error -m "$pkg.frame_sharp"
+          python -B -W error -m "$pkg.frame_scale"
+          python -B -W error -m "$pkg.frame_split"
+          python -B -W error -m "$pkg.frame_reference"
+          python -B -W error -m "$pkg.frame_camera" .ci/dressed-charge/docs/LSS/data/player-electric
+          python -B -W error -m "$pkg.clock_barrier"
+          python -B -W error -m "$pkg.charged_edge"
+          python -B -W error -m "$pkg.edge_clock"
+          python -B -W error -m "$pkg.edge_split"
+          python -B -W error -m "$pkg.edge_camera" .ci/dressed-charge/docs/LSS/data/player-electric
+          python -B -W error -m "$pkg.edge_pair" .ci/dressed-charge/docs/LSS/data/player-electric
+          python -B -W error -m "$pkg.edge_gain"
+          python -B -W error -m "$pkg.weigh" --verify \
+            --archive "$RUNNER_TEMP/charged-area-release" --collider .ci/dressed-charge
       - name: Weigh the charged contact and verify the compensated pair threshold
         if: matrix.suite == 'bound-matter'
         run: |
           pkg=model.candidate_laws.reciprocal_seam.openwave.row_02.electron_weighing
           dir=model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing
-          python -B -W error -m model.candidate_laws.reciprocal_seam.openwave.row_02.electron_weighing.force_and_parity.acquire --collider .ci/charge-weighing --archive "$RUNNER_TEMP/charged-area-release"
+          python -B -W error -m model.candidate_laws.reciprocal_seam.openwave.row_02.electron_weighing.force_and_parity.acquire --collider .ci/dressed-charge --archive "$RUNNER_TEMP/charged-area-release"
           python -B -W error -m "$pkg.receiver_scale.measure" --verify
-          node "$dir/conjugate_reference/acquire.mjs" .ci/charge-weighing --verify
+          node "$dir/conjugate_reference/acquire.mjs" .ci/dressed-charge --verify
           python -B -W error -m "$pkg.conjugate_reference.measure" --verify
           python -B -W error -m "$pkg.conjugate_reference.finite_meter" --verify
       - name: Time the charged returns and reproduce both remote field tests

@@ -1,0 +1,59 @@
+{
+  "scope": "Seeded binary detector on six oscillator levels per reference mode",
+  "delay_count": 65536,
+  "shots_per_phase": 65536,
+  "unit": {
+    "binary_returns": [
+      19197,
+      19149,
+      19334,
+      19292
+    ],
+    "counts_sha256": "061811fcb2455b6065246337cf8b98f8e034388033ba45a03dfe0ab309d3f2ea",
+    "grid_points": 13908,
+    "simultaneous_error": 0.031188561820781738,
+    "unrestricted_peak": 0.551298314096213,
+    "unrestricted_maximum": 0.18340248384409352,
+    "selected_frequency": 0.551298314096213,
+    "selected_maximum": 0.18340248384409352,
+    "interval": [
+      0.5509968239842395,
+      0.5515998042081864
+    ]
+  },
+  "phase_erased": {
+    "binary_returns": [
+      19236,
+      19389,
+      19370,
+      19174
+    ],
+    "counts_sha256": "1ee34a823487201495b86093e252a665704ebbd00970797fc2ac481457cc3ffd",
+    "grid_points": 13908,
+    "simultaneous_error": 0.031188561820781738,
+    "unrestricted_peak": 0.42992208425476164,
+    "unrestricted_maximum": 0.008308046174978465,
+    "selected_frequency": 0.42992208425476164,
+    "selected_maximum": 0.008308046174978465,
+    "interval": null
+  },
+  "half": {
+    "binary_returns": [
+      19196,
+      19323,
+      19189,
+      19389
+    ],
+    "counts_sha256": "b5a72ea95abe11854560b46bb079a977a8d22ed7d8140e564c00c3af9593ce3b",
+    "grid_points": 13908,
+    "simultaneous_error": 0.031188561820781738,
+    "unrestricted_peak": 0.059969061426404284,
+    "unrestricted_maximum": 0.37359989810510097,
+    "selected_frequency": 0.5541745280734985,
+    "selected_maximum": 0.19548065760315395,
+    "interval": [
+      0.5538910329306329,
+      0.5544580232163642
+    ]
+  }
+}
