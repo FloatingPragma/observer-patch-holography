@@ -37,16 +37,16 @@ def launches(rng, probability):
     return int(rng.binomial(f.TRIALS, probability, size=BATCHES).sum())
 
 
-def analyse(counts):
-    """Rows are the two terminal exchange signs, columns are V/D, U and L."""
+def analyse(counts, scores=SCORES):
+    """Rows are exchange signs. The columns count spectators, minority and majority."""
     c = np.asarray(counts)
     if (c.shape != (2, 3) or c.dtype.kind not in 'iu' or (c < 0).any()
             or np.any(c.sum(axis=1) <= 0) or np.any(c.sum(axis=1) > BATCHES*f.TRIALS)):
         raise ValueError("Check both exchange banks")
     n = c.sum(axis=1)
-    means = (c/n[:, None])@SCORES.T
+    means = (c/n[:, None])@scores.T
     value = (means[0]-means[1])/2
-    error = sum(f.interval(0, k)[1] for k in n)*np.ptp(SCORES, axis=1)/2
+    error = sum(f.interval(0, k)[1] for k in n)*np.ptp(scores, axis=1)/2
     return value, error
 
 

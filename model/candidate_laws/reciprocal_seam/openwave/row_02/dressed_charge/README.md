@@ -1,5 +1,9 @@
 # What the observer's scale reads with the electric field attached
 
+[A phase between two placements](WEAK_WHOLE.md) separates the responses of material, charge and line recovery at any two distinct positive algebraic waits on three releases.
+
+[A release with electric pricing active](WEAK_LIVE.md) transmits the angular line at matched endpoint prices for both weak partners.
+
 [A search below the measured price](WEAK_EMISSION.md) finds two lower exits. No lower, rotation-invariant stationary selection with this inventory passes the complete spin response test.
 
 [Pushing the released line](WEAK_DRIFT.md) gives an immediate response that reverses after one calibrated wait. Pushing every stock gives more work in the blank.

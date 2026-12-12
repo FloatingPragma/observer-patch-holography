@@ -1,5 +1,9 @@
 # Row 2 · Weighing a localized charged component
 
+[A phase between two placements](dressed_charge/WEAK_WHOLE.md) separates the responses of material, charge and line recovery at any two distinct positive algebraic waits on three releases.
+
+[A release with electric pricing active](dressed_charge/WEAK_LIVE.md) transmits the angular line at matched endpoint prices for both weak partners.
+
 [A search below the measured price](dressed_charge/WEAK_EMISSION.md) finds two lower exits. No lower, rotation-invariant stationary selection with this inventory passes the complete spin response test.
 
 [Pushing the released line](dressed_charge/WEAK_DRIFT.md) gives an immediate response that reverses after one calibrated wait. Pushing every stock gives more work in the blank.
