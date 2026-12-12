@@ -1,5 +1,7 @@
 # Reciprocal Seam OpenWave research
 
+[04 · Can one contact count a trapped quantum?](row_04/local_current/README.md) · [13 and 14 · Can two nines stay together without a referee?](row_13/passive_groups/README.md) · [14 · Can moving all nine together measure their inertia?](row_14/group_inertia/README.md) · [23 · Does the charge clock change a visitor’s bill?](row_23/intrinsic_work/README.md)
+
 [04 · Can a second material pair recover the signal?](row_04/material_signal/README.md) · [13 and 14 · Can partners trade places without losing a group?](row_13/protected_route/README.md) · [14 · How much work could the receiver be hiding?](row_14/bare_reference/README.md) · [23 · Can two charge prices predict the half point?](row_23/charge_clock/README.md)
 
 [04 · Can one ordinary opening test every radiation line?](row_04/both_parities/README.md) · [13 and 14 · Can the owners detect a neutral replacement?](row_13/neutral_identity/README.md) · [14 · Can a receiver set the price of the stock itself?](row_14/stock_price/README.md) · [23 · Can a charge hide an interaction in phase alone?](row_23/phase_scale/README.md)

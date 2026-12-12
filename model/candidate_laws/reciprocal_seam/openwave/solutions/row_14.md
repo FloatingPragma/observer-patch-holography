@@ -1,5 +1,9 @@
 # Row 14 · Baryons: mass ordering and charge profile
 
+**[Can moving all nine together measure their inertia?](../row_14/group_inertia/README.md)** Moving one triple gives the same extra 0.025439 for the neutral preparation as three routes moving all nine. One coherent opening at 17–19 reads that difference. A missed circulation reverses its sign without changing the charges. Even with all 36 internal distances preserved, moving the companion can reverse the order. These booked transfers include field work. The isolated masses remain open.
+
+**[Can two nines stay together without a referee?](../row_13/passive_groups/README.md)** Isolate two prepared copies and let both rearrange by disjoint contact exchanges. Exact combined work conservation protects all three signed groups in each nine without a check at holder 13. Opposite charges can trade places at zero combined cost. A different preparation splits at zero. Overlapping exchanges can evade the protection. Free binding remains open.
+
 **[Would two means suffice?](../row_14/bare_reference/README.md#would-two-means-suffice)** The two receivers that agree on the interference differ by .21742410 in the contrast of mean work changes. A measured upper bound below .21056 including errors would exclude a tie under the stated response assumptions. This independent measurement is open.
 
 **[How much work could the receiver be hiding?](../row_14/bare_reference/README.md)** A pulse at 34–35 changes the weak label on 60.3956% of trials in either direction. If at least 95% of each final receiver energy distribution fits in one window of width 0.30, a neutral excess above 0.022254 follows under the stated calibration. The receiver window still needs measuring. A wider receiver can reverse the order while returning the same interference.

@@ -6506,13 +6506,15 @@
    "category": "OpenWave Recovery",
    "status": "Demonstrated",
    "what": "Particles persist under free evolution, while localized configurations in many classical field theories collapse or disperse, as Derrick's theorem shows.",
-   "why": "Interval Echo retains signed history with weight at least 0.9999994989. On Reciprocal Seam one sign from the first pair lets the second recover the encoded signal above 97.13% in a calibrated simulation. The lower stays at its own contact.",
+   "why": "Interval Echo retains signed history with weight at least 0.9999994989. Five supplied pulses on one Reciprocal Seam contact extract a confined line. One quantum occurs on at least 94.36% of corrected successes in the simulation. Free charge travel remains open.",
    "premises": [],
    "lean": [
     "model/candidate_laws/mamenas_visser/openwave/row_04/uniform_release/SectorHistory.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_04/full_local_state/RankOnePersistence.lean"
    ],
    "model": [
+    "model/candidate_laws/reciprocal_seam/openwave/row_04/local_current/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_23/intrinsic_work/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_04/material_signal/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_23/charge_clock/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_04/both_parities/README.md",
@@ -7344,12 +7346,13 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "Protons and neutrons are stable bound states of three quarks held together by the strong force.",
-   "why": "The opening price and holder 13 distinguish all 4,834 competing matchings on a controlled partner exchange. The control splits at zero work. Free binding remains open.",
+   "why": "Exact combined work protects three groups on each of two prepared copies through disjoint exchanges. A different preparation splits at zero. Overlapping operations can evade protection.",
    "premises": [],
    "lean": [
     "model/candidate_laws/reciprocal_seam/openwave/row_13/BindingBridge.lean"
    ],
    "model": [
+    "model/candidate_laws/reciprocal_seam/openwave/row_13/passive_groups/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_13/protected_route/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_13/neutral_identity/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_13/mobile_partner/README.md",
@@ -7409,13 +7412,15 @@
    "category": "OpenWave Recovery",
    "status": "Open",
    "what": "The neutron is slightly heavier than the proton and has a positive core with a negative outer charge distribution.",
-   "why": "A receiver window of width 0.30 could limit the hidden price and leave a neutral excess above 0.022254 under the stated assumptions. The width is unmeasured. Interference permits the opposite order.",
+   "why": "One triple and three transfers of all nine give the same extra .025439 on the neutral preparation. A missed circulation reverses the sign. Free inertia remains open.",
    "premises": [],
    "lean": [
     "Lean/Screen/NeutralClusterEnergy.lean",
     "model/candidate_laws/interval_echo/openwave/row_14_profile/recoil_radius/RecoilRadius.lean"
    ],
    "model": [
+    "model/candidate_laws/reciprocal_seam/openwave/row_14/group_inertia/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_13/passive_groups/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_14/bare_reference/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_13/protected_route/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_14/stock_price/README.md",
@@ -8106,13 +8111,14 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "Measured couplings change with the energy scale of the probe, with structure that sets in at the size of the scatterer.",
-   "why": "Two independently priced charge changes predict a half point between 0.030 and 0.032 per record. This scale depends on the preparation and the final return.",
+   "why": "Two visitors reach half response at .883588 and .335253 per record. The same source and propagation predict both. Intrinsic running remains open.",
    "premises": [],
    "lean": [
     "model/candidate_laws/interval_echo/openwave/row_23_coupling/free_bath/SignedMoments.lean",
     "model/candidate_laws/interval_echo/openwave/row_23_coupling/relaxed_charge/StaticWork.lean"
    ],
    "model": [
+    "model/candidate_laws/reciprocal_seam/openwave/row_23/intrinsic_work/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_23/charge_clock/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_23/phase_scale/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_23/closed_price/README.md",

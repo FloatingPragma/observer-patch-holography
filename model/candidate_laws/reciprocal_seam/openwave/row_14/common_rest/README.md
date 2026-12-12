@@ -1,5 +1,9 @@
 # How much would a separated product cost?
 
+**[Can moving all nine together measure their inertia?](../../row_14/group_inertia/README.md)** Moving one triple gives the same extra 0.025439 for the neutral preparation as three routes moving all nine. One coherent opening at 17–19 reads that difference. A missed circulation reverses its sign without changing the charges. Even with all 36 internal distances preserved, moving the companion can reverse the order. These booked transfers include field work. The isolated masses remain open.
+
+**[Can two nines stay together without a referee?](../../row_13/passive_groups/README.md)** Isolate two prepared copies and let both rearrange by disjoint contact exchanges. Exact combined work conservation protects all three signed groups in each nine without a check at holder 13. Opposite charges can trade places at zero combined cost. A different preparation splits at zero. Overlapping exchanges can evade the protection. Free binding remains open.
+
 **[How much work could the receiver be hiding?](../../row_14/bare_reference/README.md)** A pulse at 34–35 changes the weak label on 60.3956% of trials in either direction. If at least 95% of each final receiver energy distribution fits in one window of width 0.30, a neutral excess above 0.022254 follows under the stated calibration. The receiver window still needs measuring. A wider receiver can reverse the order while returning the same interference.
 
 **[Can partners trade places without losing a group?](../../row_13/protected_route/README.md)** Check the stationary price for the original opening and the outward sum at 13 after each exchange round. Together they rule out every wrong step among 4,834 alternatives on this preparation at the stated precision. The price alone allows a change that breaks a group. The successful trade needs a drive. A separate bound on loss including radiation needs an isolated work reference.

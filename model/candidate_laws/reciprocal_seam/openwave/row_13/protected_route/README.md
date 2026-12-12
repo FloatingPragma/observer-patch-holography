@@ -1,5 +1,7 @@
 # Can partners change places without losing a group?
 
+**[Can two nines stay together without a referee?](../passive_groups/README.md)** Isolate two prepared copies and let both rearrange by disjoint contact exchanges. Exact combined work conservation protects all three signed groups in each nine without a check at holder 13. Opposite charges can trade places at zero combined cost. A different preparation splits at zero. Overlapping exchanges can evade the protection. Free binding remains open.
+
 **Yes, even when the controller knows the opening.** On a shared two-opening preparation, a colour and its weak partner can trade places. All three signed groups survive any number of disjoint exchange rounds that stay within the two stationary prices below and leave the outward sum at 13 zero. The extra charge comparison matters. Without it an exact price match on one of the four outcomes loses a group.
 
 A separate result covers the **complete work** with a moving reference and a small independent allowance. It protects the two nonradiating launches exactly. On either radiating launch the probability of losing the identified groups is below .00000472 at any appointed reading. This requires isolation at every round, a specified reference and the 13 check. An unprotected control splits in one ordinary booking with zero field work.

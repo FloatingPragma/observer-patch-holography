@@ -1,5 +1,17 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+## What can one contact settle?
+
+[Simulated readings and controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
+
+* [04 · Can one contact count a trapped quantum?](openwave/row_04/local_current/README.md) At 26 Level 202 openings five pulses separate the oscillation from the steady charge. In the simulation the corrected release succeeds on about 0.22% to 0.29% of attempts. Given success, the detector counts exactly one quantum on that line 94.36% to 98.70% of the time. Recording the address early lowers that conditional chance to at most 2.42%. The detector changes the field. A separate Level 1 test recovers a message with under 2% of the launch work at the receiving faces.
+
+* [13 and 14 · Can two nines stay together without a referee?](openwave/row_13/passive_groups/README.md) Isolate two prepared copies and let both rearrange by disjoint contact exchanges. Exact combined work conservation protects all three signed groups in each nine without a check at holder 13. Opposite charges can trade places at zero combined cost. A different preparation splits at zero. Overlapping exchanges can evade the protection. Free binding remains open.
+
+* [14 · Can moving all nine together measure their inertia?](openwave/row_14/group_inertia/README.md) Moving one triple gives the same extra 0.025439 for the neutral preparation as three routes moving all nine. One coherent opening at 17–19 reads that difference. A missed circulation reverses its sign without changing the charges. Even with all 36 internal distances preserved, moving the companion can reverse the order. These booked transfers include field work. The isolated masses remain open.
+
+* [23 · Does the charge clock change a visitor’s bill?](openwave/row_23/intrinsic_work/README.md) After the same opening at 9–37 two visitors see half the steady effect at 0.883588 and 0.335253 per record. Propagation predicts both. At the earlier return’s half point both visitors still see over 99% of that effect. Under stationary passive linear response, 54 exact mean bills at the opening fix all frequencies visible to that source. The test detects a planted one-percent change. Intrinsic running remains open.
+
 **[28 · Can the receiver answer?](openwave/row_28/record_ball/recovery/vacuum/ray/reply/README.md)** A simulated reply on a weak arrival changes the sending contact at free counts 4 and 6. The stronger pulse answers first. [Four shared home tags](openwave/row_28/record_ball/recovery/vacuum/ray/recurrence/commits/README.md) give observer 0 and the hand the same gaps of 1, 2 and 3 commits.
 
 **[28 · When does a pulse become detectable?](openwave/row_28/record_ball/recovery/vacuum/ray/first/README.md)** With the declared ground, the two local histories first respond at 2 and 3. A click impossible on the matched blank first becomes possible at 24 in the stated algebra. [A separate calibration](openwave/row_28/record_ball/recovery/vacuum/ray/transfer/ground/scale/README.md) recovers the field setting without the numerical action unit.

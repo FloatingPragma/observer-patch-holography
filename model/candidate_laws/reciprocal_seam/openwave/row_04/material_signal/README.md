@@ -1,5 +1,7 @@
 # Can a second material pair recover the signal?
 
+**[Can one contact count a trapped quantum?](../local_current/README.md)** At 26 Level 202 openings five pulses separate the oscillation from the steady charge. In the simulation the corrected release succeeds on about 0.22% to 0.29% of attempts. Given success, the detector counts exactly one quantum on that line 94.36% to 98.70% of the time. Recording the address early lowers that conditional chance to at most 2.42%. The detector changes the field. A separate Level 1 test recovers a message with under 2% of the launch work at the receiving faces.
+
 **[Can two pairs recover the signal with the third pair silent?](NATIVE.md)** Use only one sign from the sender. On the three recorded birth sites all six directions clear 80% recovery at later appointments in the simulation. The same native sign settings work for every pair. Each lower stays at its own contact.
 
 **Yes, with one sign from the first pair.** At count 20,857 owners 5 and 21 compare their return with the reports from 14 and 32. In either direction and orientation two ordinary comparisons give a lower bound above **97.13%** on recovery of an arbitrary encoded qubit, even one correlated with another observer's reference. Simulated confirmation on six preparations gives a mean above **98.27%**. Both include sampling at simultaneous 99% coverage on this instrument. Without the first report the second pair alone cannot tell opposite input phases apart.

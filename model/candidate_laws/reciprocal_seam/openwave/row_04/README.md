@@ -1,5 +1,7 @@
 # Row 4 · Particle stability in free evolution
 
+**[Can one contact count a trapped quantum?](local_current/README.md)** At 26 Level 202 openings five pulses separate the oscillation from the steady charge. In the simulation the corrected release succeeds on about 0.22% to 0.29% of attempts. Given success, the detector counts exactly one quantum on that line 94.36% to 98.70% of the time. Recording the address early lowers that conditional chance to at most 2.42%. The detector changes the field. A separate Level 1 test recovers a message with under 2% of the launch work at the receiving faces.
+
 **[Can two pairs recover the signal with the third pair silent?](material_signal/NATIVE.md)** Use only one sign from the sender. On the three recorded birth sites all six directions clear 80% recovery at later appointments in the simulation. The same native sign settings work for every pair. Each lower stays at its own contact.
 
 **[Can a second material pair recover the signal?](material_signal/README.md)** After 20,857 counts the second pair can recover a message about the first charge and its electric record. With one reported sign the simulated lower bound on recovery exceeds 97.13% at simultaneous 99% coverage under the stated calibration. Without the sign opposite phases look identical. The lower stays with its own pair. The three recorded birth sites also allow a simulated comparison with an extra report from the third pair.
