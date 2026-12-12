@@ -1,5 +1,7 @@
 # Does the changing reading identify a photon?
 
+On selected Level 202 trials, a simulated coherent array of 100 loops gives at least 91.12% probability of one quantum in the monitored field without assuming which modes arrived. The bound for one in the predicted packet alone is 83.74%. [How the collective vacuum test works](MATCHED.md)
+
 On the charged circuit, two receivers time four intervals for a neutral signal to go to the sending rim and back. The electric response arrives at two and three respectively. The difference follows from the measured loop contacts. [Which arrival can date a message?](FLIGHT.md)
 
 Two distinct charged loops can give two different signals at one appointment. On the measured route to faces 19 and 30 a single receiver history predicts both signals at every comparison. A receiver on another route breaks that relation. [How delays can imitate two polarizations](ROUTES.md)

@@ -1,5 +1,7 @@
 # Row 29 · Electromagnetic waves (Maxwell)
 
+On selected Level 202 trials, a simulated coherent array of 100 loops gives at least 91.12% probability of one quantum in the monitored field without assuming which modes arrived. The bound for one in the predicted packet alone is 83.74%. [How the collective vacuum test works](../../particles/observer_census/free_modes/photon/MATCHED.md)
+
 On the Level 202 camera, 103 seam readings predict all 340 others at each comparison. In a separate complete sphere control, a scalar wave gives two equally strong responses at the opposite receiver. [What can two equal responses establish?](../row_29/OPPOSITE.md)
 
 [Compare a pulse with the voltage at its receiver](../experiments/ranged_voltage/README.md) In a commissioned Level 202 comparison 85 of 141 selected receivers detect a signal. Two report first responses at appointments 9 and 12 with voltages 1.228 and 0.896 against the same terminal. A common clock factor preserves this reversed order. A physical distance requires calibrated return and detector delays. A missed arrival supplies no range.

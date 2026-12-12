@@ -1,5 +1,7 @@
 # Row 29 · A released electric pulse in Reciprocal Seam
 
+On selected Level 202 trials, a simulated coherent array of 100 loops gives at least 91.12% probability of one quantum in the monitored field without assuming which modes arrived. The bound for one in the predicted packet alone is 83.74%. [How the collective vacuum test works](../../particles/observer_census/free_modes/photon/MATCHED.md)
+
 On the Level 202 camera, 103 seam readings predict all 340 others at each comparison. In a separate complete sphere control, a scalar wave gives two equally strong responses at the opposite receiver. [What can two equal responses establish?](OPPOSITE.md)
 
 On the charged circuit, two receivers time four intervals for a neutral signal to go to the sending rim and back. The electric response arrives at two and three respectively. The difference follows from the measured loop contacts. [Which arrival can date a message?](../../particles/observer_census/free_modes/photon/FLIGHT.md)
