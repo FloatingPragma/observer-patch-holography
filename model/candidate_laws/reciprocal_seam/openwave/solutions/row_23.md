@@ -1,5 +1,7 @@
 # Row 23 · Running coupling
 
+**[When does the cheapest local charge become visible outside?](../row_23/charged_standard/README.md)** The lowest balanced charge pattern costs 1/6 in field work. An outside visitor sees no change in the exchange bill. At the next price, 0.202919, moving one charge exposes a response. The 267 comparisons constrain 78 of 79 possible variations in strength. The last one looks like a cost for each charge. The measured contrasts agree with a constant strength. Neither price establishes a charged rest mass.
+
 **[What changes when one pair reads a record later?](../row_23/scale_response/README.md)** Stagger two readings by one record. At six records the measured phase in the simulation changes from −0.017861 radians to +0.017861 when the order reverses. Reading together hides the effect. Both pair comparisons recover one relative strength across 26 frequencies. The detector catches a deliberately increasing strength. A change confined to stationary prices could escape this test.
 
 **[Why does the lowest work reading jump?](../row_23/charged_edge/README.md)** Move a visitor among 66 sites. At four of them a different charge placement becomes cheapest. A separate exchange at another contact detects the switch. Moving one return charge removes all four switches. When observers keep the same placement or count all initial work readings for the reversal, the extra response vanishes. The selection explains this apparent change of strength. A change in the coupling itself remains open.

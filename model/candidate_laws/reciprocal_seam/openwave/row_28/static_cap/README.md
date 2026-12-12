@@ -1,5 +1,7 @@
 # OW-28 · What does the existing finite proof need?
 
+A [travelling gyroscope](../gyro/README.md) could supply an independent comparison on a supported sphere. Two speeds suffice. The Level 202 two-colour transport fails the full family of delayed laps even allowing unrecorded whole turns.
+
 [Two interior disks](../redistribution/pulse/DISK.md) could determine Λ and the unit of area together. A [clocked volume bound](../fixed_surface/README.md) tests ΛA = 12π even without round symmetry. Neither required physical survey is in hand.
 
 **A calibrated horizon area is enough on the stated vacuum branch.** The [OpenWave test](https://github.com/openwave-labs/openwave/blob/97a9d53da034414ddb7b8cc43d15f5793e7b7114/MODELS.md#L132) is [static](https://github.com/openwave-labs/openwave/blob/97a9d53da034414ddb7b8cc43d15f5793e7b7114/MODELS.md#L87). The [maintainer’s answer](https://github.com/openwave-labs/openwave/issues/783#issuecomment-7554634690) accepts a finite implication from records on the candidate. A full expansion history, a detector resolving accelerations of order 10⁻³⁶ per second squared, a proof of information saturation and a fit to a survey are all unnecessary for the area proof. A test must distinguish the claimed physical reading from alternatives allowed by the same premises.

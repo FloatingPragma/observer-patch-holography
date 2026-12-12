@@ -1,5 +1,7 @@
 # Which of three equal packet sources fired?
 
+**[Can observers locate the launch without knowing the balancing charges?](../blind_origin/README.md)** Repeat the same hidden launch. Observers 52 and 56 learn its direction from accompanying radiation. Three more readings at the edge of the source region locate the contact across 456,456 possible preparations. No exchange is needed after release. Every pair of extra contacts still has a tie. Even all contacts with both ends outside the region leave 225 ties. The packet count alone cannot give the direction.
+
 At the [catalogue contact 52–56](https://ldc.floatingpragma.ai/catalogue.html#memory), radiation counts leave contacts 0–4, 0–3 and 1–3 tied. With three fixed compensators, the same contact can distinguish **all six ordered launches**. It uses a separate reading of the charge background. Unknown compensators admit an exact collision.
 
 [Design](DESIGN.md) · [Predictions and pulse weights](result.json) · [Replay](resolve.py) · [Independent tests](test_resolve.py)

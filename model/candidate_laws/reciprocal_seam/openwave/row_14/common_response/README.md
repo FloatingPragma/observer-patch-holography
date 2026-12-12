@@ -1,5 +1,7 @@
 # What part of a push depends on two groups together?
 
+**[Does a pulse that reaches the nine make them recoil?](../release_standard/README.md)** One contact at 10–36 can read all 52 moving field components. Two phase readings at counts three and five predict an exchange work change of +0.020437 at count four. The two groups give a response ratio of 11 to 6. Matching the charges in the detector removes the difference. The pulse leaves the nine holders unchanged, so this comparison gives no recoil mass.
+
 **The neutral nine always have the larger joint variation in the work left after this round trip.** This holds on all 20,128 directed paths of ten contacts. The ordinary mean gives the opposite ordering on 581 of them at full duty. A single yes-or-no detector also tests the joint response. Seven opening probabilities predict an eighth of **.779448**. Independent contributions would give **.895287**.
 
 [Calculation](study.py) · [Receipt](result.json) · [Direct clock propagation and controls](test_study.py) · [Translation experiment](../rest_response/README.md)

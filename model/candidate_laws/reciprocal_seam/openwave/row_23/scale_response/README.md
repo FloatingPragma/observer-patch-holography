@@ -1,5 +1,7 @@
 # Can the order of two readings expose the interaction?
 
+**[When does the cheapest local charge become visible outside?](../charged_standard/README.md)** The lowest balanced charge pattern costs 1/6 in field work. An outside visitor sees no change in the exchange bill. At the next price, 0.202919, moving one charge exposes a response. The 267 comparisons constrain 78 of 79 possible variations in strength. The last one looks like a cost for each charge. The measured contrasts agree with a constant strength. Neither price establishes a charged rest mass.
+
 **One record of separation exposes a phase that equal appointments miss.** At six records the effect between 10–11 and 25–66 is −0.017861 radians if 25–66 reads last. Reverse the order and it becomes +0.017861. This forces a small loss of interference at one or both pairs for **every** common incident field on this apparatus.
 
 Both comparisons give unit relative strength across 26 travelling frequencies. An inserted rising strength is recovered. A change only in stationary prices could escape detection. **No intrinsic running or charged onset is established.**

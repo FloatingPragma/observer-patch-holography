@@ -1,0 +1,186 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "survey_sha256": "3e93bc1a60596c9d8e10fc927f3e326ec2723c48f06fde866ed59bd4b83c99dd",
+  "reference": 1597151118,
+  "loop": 15,
+  "home": 1597150344,
+  "traces": [
+    {
+      "held": [
+        1597151108,
+        1597151111,
+        1597151152
+      ],
+      "path": [
+        [
+          1597150344,
+          1597150392,
+          -1
+        ],
+        [
+          1597150392,
+          1597150395,
+          -1
+        ],
+        [
+          1597150395,
+          1597150393,
+          -1
+        ],
+        [
+          1597150393,
+          1597150346,
+          -1
+        ],
+        [
+          1597150346,
+          1597150347,
+          -1
+        ],
+        [
+          1597150347,
+          1597150344,
+          -1
+        ]
+      ],
+      "basis": [
+        1,
+        2
+      ],
+      "marker": {
+        "initial": [
+          "1",
+          "1/2"
+        ],
+        "returned": [
+          "1",
+          "1/2"
+        ],
+        "diagonal": [
+          "1/2",
+          "1"
+        ],
+        "diagonal_returned": [
+          "1/2",
+          "1"
+        ],
+        "quarter_turn": [
+          "1/2",
+          "1"
+        ],
+        "opposite_quarter": [
+          "1/2",
+          "0"
+        ]
+      }
+    },
+    {
+      "held": [
+        1597151108,
+        1597151111,
+        1597151152
+      ],
+      "path": [
+        [
+          1597150344,
+          1597150347,
+          -1
+        ],
+        [
+          1597150347,
+          1597150346,
+          -1
+        ],
+        [
+          1597150346,
+          1597150393,
+          -1
+        ],
+        [
+          1597150393,
+          1597150395,
+          -1
+        ],
+        [
+          1597150395,
+          1597150392,
+          -1
+        ],
+        [
+          1597150392,
+          1597150344,
+          -1
+        ]
+      ],
+      "basis": [
+        1,
+        2
+      ],
+      "marker": {
+        "initial": [
+          "1",
+          "1/2"
+        ],
+        "returned": [
+          "1",
+          "1/2"
+        ],
+        "diagonal": [
+          "1/2",
+          "1"
+        ],
+        "diagonal_returned": [
+          "1/2",
+          "1"
+        ],
+        "quarter_turn": [
+          "1/2",
+          "1"
+        ],
+        "opposite_quarter": [
+          "1/2",
+          "0"
+        ]
+      }
+    }
+  ],
+  "aliases": [
+    {
+      "fast": 3,
+      "slow": 2,
+      "prediction": {
+        "intercept": "7/3",
+        "slope": "20/3",
+        "lapse_squared": "3/7",
+        "perimeter_squared": "20/7",
+        "lambda_over_12_pi_squared": "1/5"
+      },
+      "wait_factor": 3,
+      "turns_squared": "83/27"
+    },
+    {
+      "fast": 4,
+      "slow": 3,
+      "prediction": {
+        "intercept": "20/3",
+        "slope": "28/3",
+        "lapse_squared": "3/20",
+        "perimeter_squared": "7/5",
+        "lambda_over_12_pi_squared": "17/28"
+      },
+      "wait_factor": 3,
+      "turns_squared": "208/27"
+    }
+  ],
+  "calibration": {
+    "intercept": "875/396",
+    "slope": "400/11",
+    "lapse_squared": "396/875",
+    "perimeter_squared": "576/35",
+    "lambda_over_12_pi_squared": "479/14400"
+  }
+}
