@@ -1,5 +1,7 @@
 # Row 2 · Weighing a localized charged component
 
+[Charge motion on the four-chamber reference](dressed_charge/WEAK_WEDGE.md) gives eighteen two-charge arrival probabilities predicted from one-charge measurements. The same transfer with the other background sign fails that test.
+
 [A four-chamber reference](dressed_charge/WEAK_REFERENCE.md) gives opposite predictions for two identical charged tags at the same clock price. Measuring the background first tests the sign without selecting the final pair jointly.
 
 [Weighing the donor and receiver in one scan](dressed_charge/WEAK_SETTLEMENT.md) gives 6.8278 to 6.8474 exchange units for the complete pair after the sender recovers its blank. Every endpoint field has the same squared price as at the start.

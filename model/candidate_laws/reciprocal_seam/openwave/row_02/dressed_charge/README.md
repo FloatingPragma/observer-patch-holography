@@ -1,5 +1,7 @@
 # What the observer's scale reads with the electric field attached
 
+[Charge motion on the four-chamber reference](WEAK_WEDGE.md) gives eighteen two-charge arrival probabilities predicted from one-charge measurements. The same transfer with the other background sign fails that test.
+
 [A four-chamber reference](WEAK_REFERENCE.md) gives opposite predictions for two identical charged tags at the same clock price. Measuring the background first tests the sign without selecting the final pair jointly.
 
 [Weighing the donor and receiver in one scan](WEAK_SETTLEMENT.md) gives 6.8278 to 6.8474 exchange units for the complete pair after the sender recovers its blank. Every endpoint field has the same squared price as at the start.
