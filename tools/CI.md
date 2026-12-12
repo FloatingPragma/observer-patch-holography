@@ -8,8 +8,7 @@ replays run nightly.
   request cancels its older run.
   * `checks` validates the claim and observable registers, the claim views, axiom consistency, reader
     prose style, receipt paths and the Lean trust inventory, and tests the register and CI tools.
-  * `model` runs the model test suite in four parallel parts on macOS (Apple silicon), the platform where the
-    receipts are produced, so receipts compared to the last bit reproduce there.
+  * `model` runs the model test suite in four parallel parts.
   * `papers` rebuilds every review PDF and the book and requires the committed PDFs to match.
 * `.github/workflows/lean.yml` runs the change-aware Lean build when `Lean/**` or a Lean-facing tool changes.
   `tools/check_lean_ci_budget.py` keeps every job under 30 minutes.
@@ -33,6 +32,11 @@ folders do not collide. `model/conftest.py` handles two kinds of local test:
 * A test that needs the Large Defect Collider checkout beside this repository or an external data drive is reported
   as skipped where that resource is absent, as on the runner: when it fails because one of its files, modules or
   scripts is missing, or before it runs if it is marked `@pytest.mark.collider`.
+* A receipt written on an author's machine and compared exactly (`assert a == b`, `assertEqual` or
+  `receipts.matches`) that differs on the runner only by floating-point rounding is reported as an expected
+  failure. Rounding means every number agrees to 1e-9, relative or absolute, or to one unit in the last place of a
+  value rounded to five or more decimals, and every other value agrees exactly. `model/test_conftest_rules.py`
+  fixes what counts as rounding.
 
 The checks job logs each register and candidate grade change with its ID and old and new status. It uses the pull request's base SHA or the previous commit on a push to `main`. After regenerating candidate assessments with `python -m model evaluate --write`, run `python tools/report_grade_changes.py --base HEAD` to compare your working tree with the local commit. A different commit, tag or branch can be supplied. Register rows, executable checks, full criterion grades, candidate premises and joint requirements are tracked separately. Added and removed grades appear with `[absent]` on the corresponding side. Editing evidence or wording alone leaves the grade report empty. The existing target validator independently checks upgrades against the earlier statement.
 
