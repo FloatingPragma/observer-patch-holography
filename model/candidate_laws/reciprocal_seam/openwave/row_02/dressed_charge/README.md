@@ -1,5 +1,13 @@
 # What the observer's scale reads with the electric field attached
 
+[A receiver with one negative charge in total](WEAK_COLOUR.md) finds a line at 2.2059 to 2.2179 exchange units above its neutral colour singlet. A lower peak survives averaging the placement of the negative single.
+
+[A single fixed contact](WEAK_SPECIES.md) transmits a spin correlation with a score above 2.761 on a different charged reference. Recording the receiving singlet direction leaves arrival unchanged and removes the violation.
+
+[A passive clock at 1553752664](WEAK_SITE.md) reads 26.9835 to 27.0167 intervals for a 27-record wait. The local lower price above vacancy agrees with the three-neighbour mean within .000040 field units.
+
+[Four delayed measurements](WEAK_BOOST.md) can reproduce the known 1/6 field work with an incorrect mechanical assignment. Six signed circuits resolve the missing test of the moment.
+
 [Two separately timed field stores](WEAK_PAYMENT.md) reveal a supplied transfer of 1/12 with error below .000439 field units. Simultaneous timing misses it. A second reading distinguishes no payment from equal transfers in opposite directions.
 
 [One service on two alternative pairs](WEAK_STORES.md) tests each outcome against an idle holder. Comparing all sixteen pairs exposes a payment hidden by correlated records.
