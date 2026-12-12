@@ -1,5 +1,7 @@
 # Two released surfaces remove the gravity of the moving interior
 
+[One shell followed past release](contrast/README.md) can suffice on a spherical vacuum annulus. The higher derivative of the powered area retains Λ even in a difference. The cancellation below applies to the second derivative taken alone.
+
 **Two fractional accelerations and one initial area ratio determine Λ**
 on the spherical branch below when the intervening matter and both rim
 pressures vanish. The mass inside can be unknown and both releases
