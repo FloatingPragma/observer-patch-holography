@@ -1,5 +1,7 @@
 # Can moving all nine together measure their inertia?
 
+**[Can the nine be priced without choosing where the companion waits?](../recoil_account/README.md)** Ten routes on the new nine separate the field work fixed by the nine outward readings. The neutral excess is 0.310237 or 0.173368. Adding a circulating pulse or relocating the companion leaves both intact. A stock price can still reverse the order. Under the stated additive and nonnegative regional accounts a separate upper-versus-vacancy price below 0.006084 would settle both signs. This comparison remains open.
+
 **[One opening compares both deliveries](paired/README.md)** Hold 17–19 coherent. Three booked transfers of one triple recover the .025439 difference with the same visibility as the paired switch. A missed circulation reverses the sign.
 
 **A return clock can resolve the work of transferring the nine with their three tags.** Each of the three connected single-contact routes gives the same extra 0.025439 for the neutral preparation. Moving just one triple gives exactly that difference too. Even allowing an unknown common impulse on each route, two routes give incompatible rest energies if that work is read as kinetic energy. Preserving all 36 internal distances on a longer transfer still leaves a sign change when the exterior companion follows.

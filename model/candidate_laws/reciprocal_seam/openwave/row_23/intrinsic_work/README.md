@@ -1,5 +1,7 @@
 # Does the charge clock change a visitor’s bill?
 
+**[Can a charged opening hide a phase on two incoming quanta?](../phase_response/README.md)** At 9–37 single-frequency readings predict the joint signs for 325 distinct pairs of frequencies. Across the charged price one predicted sign is 0.969224. Adding a phase invisible to the number readings changes it to 0.118149. The calibrated comparison detects that change. The opening shows no extra phase here. An intrinsic change of coupling with scale remains open.
+
 **The half point moves when the visitor changes contacts.** Open 9–37 once at the least eligible steady charge price. At a chosen delay let a colour exchange with a neutral neighbour, with no return at the opening. Moving the same colour from 78 towards 20 gives half the steady effect at .883588 per record. Moving it towards 79 gives half at .335253. Around the [coherent return’s](../charge_clock/README.md) half point near .031, **both visitors retain over 99%**. The charge preparation and the transition are identical. Propagation accounts for the spread.
 
 A finite check goes further. Under a stationary passive linear work law, **54 exact mean bills fix every subsequent source delay** and all possible frequencies in other receivers coupled to that source. Each visitor needs only its first 53 mean bills to determine its own later readings. No additional line appears at the charged beat. A separate finite-precision test detects a one-percent change that preserves the immediate, one-count and steady prices. Intrinsic running remains open.

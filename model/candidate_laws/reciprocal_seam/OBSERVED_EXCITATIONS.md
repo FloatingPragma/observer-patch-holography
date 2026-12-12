@@ -1,5 +1,17 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+## What can the terminal signs distinguish?
+
+[Simulated readings and controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
+
+* [04 · Can one final reading test for one quantum?](openwave/row_04/terminal_line/README.md) At 26 Level 202 openings each pair takes one final electric reading per fresh copy. With eleven possible stopping times the simulated lower bound for one quantum on that line is 91.03% given a corrected release, at simultaneous 99% confidence. The release succeeds about 0.22% to 0.29% of the time. With an early address record the upper bound is 68.50%. This comparison needs a calibrated rotation and a steady reference. It allows any number of extra quanta in other lines.
+
+* [13 and 14 · What changes when the three groups are left alone?](openwave/row_13/free_groups/README.md) Two ordinary openings leave three identifiable signed groups. With no exchange during the wait the joint score reaches 1.955 at count 131. Separate quantum memories with shared randomness cannot exceed one. The signal includes the outside companion. The colour preparation needs a prior exchange and the singles stay at their addresses. Unrestricted binding remains open.
+
+* [14 · Can the nine be priced without choosing where the companion waits?](openwave/row_14/recoil_account/README.md) Ten routes on the new nine separate the field work fixed by the nine outward readings. The neutral excess is 0.310237 or 0.173368. Adding a circulating pulse or relocating the companion leaves both intact. A stock price can still reverse the order. Under the stated additive and nonnegative regional accounts a separate upper-versus-vacancy price below 0.006084 would settle both signs. This comparison remains open.
+
+* [23 · Can a charged opening hide a phase on two incoming quanta?](openwave/row_23/phase_response/README.md) At 9–37 single-frequency readings predict the joint signs for 325 distinct pairs of frequencies. Across the charged price one predicted sign is 0.969224. Adding a phase invisible to the number readings changes it to 0.118149. The calibrated comparison detects that change. The opening shows no extra phase here. An intrinsic change of coupling with scale remains open.
+
 ## What can one contact settle?
 
 [Simulated readings and controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)

@@ -1,5 +1,7 @@
 # Row 4 · Particle stability in free evolution
 
+**[Can one final reading test for one quantum?](terminal_line/README.md)** At 26 Level 202 openings each pair takes one final electric reading per fresh copy. With eleven possible stopping times the simulated lower bound for one quantum on that line is 91.03% given a corrected release, at simultaneous 99% confidence. The release succeeds about 0.22% to 0.29% of the time. With an early address record the upper bound is 68.50%. This comparison needs a calibrated rotation and a steady reference. It allows any number of extra quanta in other lines.
+
 **[Can one contact count a trapped quantum?](local_current/README.md)** At 26 Level 202 openings five pulses separate the oscillation from the steady charge. In the simulation the corrected release succeeds on about 0.22% to 0.29% of attempts. Given success, the detector counts exactly one quantum on that line 94.36% to 98.70% of the time. Recording the address early lowers that conditional chance to at most 2.42%. The detector changes the field. A separate Level 1 test recovers a message with under 2% of the launch work at the receiving faces.
 
 **[Can two pairs recover the signal with the third pair silent?](material_signal/NATIVE.md)** Use only one sign from the sender. On the three recorded birth sites all six directions clear 80% recovery at later appointments in the simulation. The same native sign settings work for every pair. Each lower stays at its own contact.

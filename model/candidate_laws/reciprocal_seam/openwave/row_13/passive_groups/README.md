@@ -1,5 +1,7 @@
 # Can two groups of nine protect each other without a referee?
 
+**[What changes when the three groups are left alone?](../free_groups/README.md)** Two ordinary openings leave three identifiable signed groups. With no exchange during the wait the joint score reaches 1.955 at count 131. Separate quantum memories with shared randomness cannot exceed one. The signal includes the outside companion. The colour preparation needs a prior exchange and the singles stay at their addresses. Unrestricted binding remains open.
+
 **[One opening compares both deliveries](../../row_14/group_inertia/paired/README.md)** Hold 17–19 coherent. Three booked transfers of one triple recover the .025439 difference with the same visibility as the paired switch. A missed circulation reverses the sign.
 
 **Two ordinary openings on each of two copies suffice for a conditional stability result.** Neither copy has to stay at a chosen reference price. Allow both to rearrange simultaneously, even coherently, by disjoint contact exchanges with exact combined work conservation. All three constituent tags survive on each copy. Two initially neutral nines remain neutral. Two positive nines remain positive. With opposite charges a real exchange of the two exterior companion readings can convert one nine into the other.
