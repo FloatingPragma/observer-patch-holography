@@ -427,10 +427,19 @@ def test_reciprocal_seam_scorecard_retains_evidence_and_submission_hold():
         assert f"Expected {review['expected_mark']}" in line
         assert ev.report.local_link(review['source'], directory) in line
     gravity = ev.criterion(result, 'OW-26')['row_review']
-    assert 'inverse-square' in gravity['reading'] and '28' in gravity['reading']
-    assert 'same work and translation inertia' in gravity['limit']
-    assert gravity['source'].endswith('retarded/groups/NOTE.md')
-    assert '1,232' in ev.criterion(result, 'OW-27')['row_review']['reading']
+    assert 'inverse distance squared' in gravity['reading']
+    assert 'same work and recoil inertia' in gravity['reading']
+    assert 'derive g without fitting' in gravity['limit'].lower()
+    assert gravity['source'].endswith('clock_pair/shield/NOTE.md')
+    historical = ev.criterion(result, 'OW-26')
+    assert '28' in historical['note'] and 'inverse-square' in historical['note']
+    assert 'same work and translation inertia' in historical['note']
+    assert any(str(source).endswith('retarded/groups/NOTE.md') for source in historical['evidence'])
+    clock = ev.criterion(result, 'OW-27')
+    assert '1,232' in clock['note']
+    assert 'fresh pairs' in clock['row_review']['reading']
+    assert 'programmed medium' in clock['row_review']['limit']
+    assert clock['row_review']['expected_mark'] == '🚧'
     assert gravity['expected_mark'] == '🚧'
     assert 'galactic' in ev.criterion(result, 'OW-19')['note']
     assert 'HOLD for submission' in ev.criterion(result, 'OW-28')['note']
