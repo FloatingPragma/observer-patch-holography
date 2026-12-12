@@ -1,5 +1,9 @@
 # What the observer's scale reads with the electric field attached
 
+[Two separately timed field stores](WEAK_PAYMENT.md) reveal a supplied transfer of 1/12 with error below .000439 field units. Simultaneous timing misses it. A second reading distinguishes no payment from equal transfers in opposite directions.
+
+[One service on two alternative pairs](WEAK_STORES.md) tests each outcome against an idle holder. Comparing all sixteen pairs exposes a payment hidden by correlated records.
+
 [An energy-only impulse test](WEAK_IMPULSES.md) gives incompatible free rest energies of 3.011 to 3.029 and 2.0165 to 2.0168 in neutral exchange units. Opposite pulses fail even with arbitrary impulse direction and magnitude.
 
 [A second mobile stock](WEAK_REACTION.md) receives recoil on contact. Its velocity response can vanish even when the contact current changes. The two velocities and separate direction labels admit no nonzero additive conserved momentum in the tested class.
