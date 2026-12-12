@@ -1,0 +1,429 @@
+{
+  "catalogue_sha256": "288263d7ac90aeccaa828def34a8ed7deef9c4886a909f983947e0ce71854f86",
+  "conventional_targets": 17,
+  "criteria": {
+    "control": 2,
+    "receiver": 2,
+    "representation": 0,
+    "source": 7,
+    "species": 0
+  },
+  "discovery_sha256": "1751d044ba39a9c3abea913957030860387c67f8bcbe1935c89bd6c0f5c9e0b9",
+  "eligible": {
+    "control": 4,
+    "receiver": 2,
+    "representation": 0,
+    "source": 7,
+    "species": 0
+  },
+  "footprints": 3668264,
+  "groups": 13,
+  "identified": 0,
+  "initial_charge_by_load": [
+    [
+      0,
+      13381231,
+      0
+    ],
+    [
+      13388705,
+      13388371,
+      40172245
+    ],
+    [
+      13391129,
+      0,
+      0
+    ]
+  ],
+  "initial_charge_thirds": [
+    "-3",
+    "0",
+    "1"
+  ],
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "paired_directions": 1175,
+  "paired_rates": 2,
+  "panels": [
+    {
+      "label": "Two-hop occupancy",
+      "receipt": "level202-r7904-weak-two-hop.json",
+      "result": "Both receiving-site probes were compared in both sharp sectors on 14 disjoint source geometries. A scalar carrying the same routed stock remains tied. The selected historical Z signs and sharp charges belong to separately prepared copies.",
+      "scores": [
+        {
+          "comparisons": 6,
+          "label": "Routed occupied stock",
+          "matched": 6,
+          "rank": 1
+        },
+        {
+          "comparisons": 6,
+          "label": "Vacant sites receiving reports only",
+          "matched": 3,
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "label": "Quark-charge rims",
+      "receipt": "level202-r7904-rim-transfer.json",
+      "result": "Each scored arm must match the pair of receiver readings at both endpoint geometries. The applied full exchange could disrupt a breakable composite. Its binding energy remains open.",
+      "scores": [
+        {
+          "comparisons": 4,
+          "label": "Separately routed stocks",
+          "matched": 4,
+          "rank": 1
+        },
+        {
+          "comparisons": 4,
+          "label": "Mandatory joint arrival",
+          "matched": 2,
+          "rank": 2
+        },
+        {
+          "comparisons": 4,
+          "label": "Both gates required",
+          "matched": 2,
+          "rank": 2
+        },
+        {
+          "comparisons": 4,
+          "label": "Stationary under every gate setting",
+          "matched": 1,
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "label": "Field evolution",
+      "receipt": "level202-r7904-field-response-panel.json",
+      "result": "Diffusion was calibrated to match the first step. All meters at the held-out time must match on a setting. A classical reversible field remains tied with the photon-compatible response. The distant meter\u2019s sign depends on aperture and step size.",
+      "scores": [
+        {
+          "comparisons": 9,
+          "label": "Reversible",
+          "matched": 9,
+          "rank": 1
+        },
+        {
+          "comparisons": 9,
+          "label": "Diffusion",
+          "matched": 0,
+          "rank": 2
+        },
+        {
+          "comparisons": 9,
+          "label": "Static",
+          "matched": 0,
+          "rank": 2
+        }
+      ]
+    }
+  ],
+  "ranking_sha256": "806eacc4a03c9c1533c3413ae2d357cde93d6559b61b002f9090b6df1c6efa4e",
+  "release": "20261203-electric-seams-v1",
+  "roster_labels": [
+    "Electron",
+    "Muon",
+    "Tau",
+    "Electron neutrino",
+    "Muon neutrino",
+    "Tau neutrino",
+    "Up quark",
+    "Charm quark",
+    "Top quark",
+    "Down quark",
+    "Strange quark",
+    "Bottom quark",
+    "Photon",
+    "Gluons",
+    "$W^+$",
+    "$W^-$",
+    "$Z$",
+    "Higgs"
+  ],
+  "rows": [
+    {
+      "alternative": "A charged weak stock or scalar with the same internal charge and routing.",
+      "canonical": [
+        "electron",
+        "muon",
+        "tau"
+      ],
+      "credited": [
+        "source",
+        "control"
+      ],
+      "designs": {
+        "control": "occupancy",
+        "source": "primary"
+      },
+      "id": "charged-leptons",
+      "measured": [
+        "source",
+        "control"
+      ],
+      "score": 2,
+      "targets": [
+        "electron",
+        "muon",
+        "tau"
+      ]
+    },
+    {
+      "alternative": "Positive directed flux at a peer and motion of independently supplied positive stocks.",
+      "canonical": [
+        "electron",
+        "muon",
+        "tau"
+      ],
+      "credited": [],
+      "designs": {},
+      "id": "charged-antileptons",
+      "measured": [],
+      "score": 0,
+      "targets": [
+        "positron",
+        "antimuon",
+        "antitau"
+      ]
+    },
+    {
+      "alternative": "A neutral weak stock or scalar with identical occupancy, route and charge.",
+      "canonical": [
+        "electron neutrino",
+        "muon neutrino",
+        "tau neutrino"
+      ],
+      "credited": [
+        "source",
+        "control"
+      ],
+      "designs": {
+        "control": "occupancy",
+        "source": "primary"
+      },
+      "id": "neutrinos",
+      "measured": [
+        "source",
+        "control"
+      ],
+      "score": 2,
+      "targets": [
+        "electron neutrino",
+        "muon neutrino",
+        "tau neutrino",
+        "electron antineutrino",
+        "muon antineutrino",
+        "tau antineutrino"
+      ]
+    },
+    {
+      "alternative": "Two independently retained +e/3 stocks.",
+      "canonical": [
+        "up quark",
+        "charm quark",
+        "top quark"
+      ],
+      "credited": [
+        "source"
+      ],
+      "designs": {
+        "source": "primary"
+      },
+      "id": "up-type",
+      "measured": [
+        "source"
+      ],
+      "score": 1,
+      "targets": [
+        "up quark",
+        "charm quark",
+        "top quark"
+      ]
+    },
+    {
+      "alternative": "Two independently retained +e/3 stocks beside a lower weak endpoint.",
+      "canonical": [
+        "down quark",
+        "strange quark",
+        "bottom quark"
+      ],
+      "credited": [
+        "source"
+      ],
+      "designs": {
+        "source": "primary"
+      },
+      "id": "down-type",
+      "measured": [
+        "source"
+      ],
+      "score": 1,
+      "targets": [
+        "down quark",
+        "strange quark",
+        "bottom quark"
+      ]
+    },
+    {
+      "alternative": "A lower weak stock and one independently retained +e/3 neighbour.",
+      "canonical": [
+        "up quark",
+        "charm quark",
+        "top quark"
+      ],
+      "credited": [
+        "source"
+      ],
+      "designs": {
+        "source": "primary"
+      },
+      "id": "anti-up-type",
+      "measured": [
+        "source"
+      ],
+      "score": 1,
+      "targets": [
+        "up antiquark",
+        "charm antiquark",
+        "top antiquark"
+      ]
+    },
+    {
+      "alternative": "An ordinary seeded +e/3 stock with no measured antiflavour or conjugate colour tag.",
+      "canonical": [
+        "down quark",
+        "strange quark",
+        "bottom quark"
+      ],
+      "credited": [
+        "source",
+        "receiver"
+      ],
+      "designs": {
+        "receiver": "rim",
+        "source": "primary"
+      },
+      "id": "anti-down-type",
+      "measured": [
+        "source",
+        "receiver",
+        "control"
+      ],
+      "score": 2,
+      "targets": [
+        "down antiquark",
+        "strange antiquark",
+        "bottom antiquark"
+      ]
+    },
+    {
+      "alternative": "A reversible classical electric field on the same finite chart.",
+      "canonical": [
+        "photon"
+      ],
+      "credited": [
+        "source",
+        "receiver"
+      ],
+      "designs": {
+        "receiver": "field",
+        "source": "primary"
+      },
+      "id": "photon",
+      "measured": [
+        "source",
+        "receiver",
+        "control"
+      ],
+      "score": 2,
+      "targets": [
+        "photon"
+      ]
+    },
+    {
+      "alternative": "Colour-bearing matter and an abelian seam field.",
+      "canonical": [
+        "gluon"
+      ],
+      "credited": [],
+      "designs": {},
+      "id": "gluon",
+      "measured": [],
+      "score": 0,
+      "targets": [
+        "gluon"
+      ]
+    },
+    {
+      "alternative": "Positive transfer of the weak stock itself.",
+      "canonical": [
+        "W"
+      ],
+      "credited": [],
+      "designs": {},
+      "id": "w-plus",
+      "measured": [],
+      "score": 0,
+      "targets": [
+        "W+ boson"
+      ]
+    },
+    {
+      "alternative": "Negative transfer of the weak stock itself.",
+      "canonical": [
+        "W"
+      ],
+      "credited": [],
+      "designs": {},
+      "id": "w-minus",
+      "measured": [],
+      "score": 0,
+      "targets": [
+        "W\u2212 boson"
+      ]
+    },
+    {
+      "alternative": "The neutral weak stock and its chosen internal Z analyzer.",
+      "canonical": [
+        "Z"
+      ],
+      "credited": [],
+      "designs": {},
+      "id": "z-boson",
+      "measured": [],
+      "score": 0,
+      "targets": [
+        "Z boson"
+      ]
+    },
+    {
+      "alternative": "A neutral internal response without an independently tagged radial resonance.",
+      "canonical": [
+        "Higgs"
+      ],
+      "credited": [],
+      "designs": {},
+      "id": "higgs",
+      "measured": [],
+      "score": 0,
+      "targets": [
+        "Higgs boson"
+      ]
+    }
+  ],
+  "run": "level202-r7904",
+  "schema": "oph.observer-census.species.v1",
+  "scores": {
+    "0": 6,
+    "1": 3,
+    "2": 4
+  },
+  "signed_classes": 68,
+  "weak_deliveries": {
+    "lower_z": 85776,
+    "upper_z": 85748
+  }
+}

@@ -1,0 +1,43 @@
+# Does the changing reading identify a photon?
+
+**Two remote pairs distinguish the electric signal while every copied home record stays the same.** A strict repair can seed this signal. An independently prepared field on the same aperture can give the same changes with no strict repair anywhere on the aperture. The records establish a changing field response. They leave the photon assignment open.
+
+[Question and controls](DESIGN.md) · [Receipt](readings.json) · [Matched preparations](compare.py) · [Collider receiver](receiver.mjs) · [Archived and replayed records](../../field/README.md)
+
+## What the receivers saw
+
+On the parked Level 202 radius-3,000 comparison, observers 1597173417 and 1597173422 recorded opposite electric changes of −3 and +3 in thirds of e at [formation 30004791520251](https://ldc.floatingpragma.ai/catalogue.html?run=level202-r3000&id=30004791520251). At sample zero both listening pairs have zero outward change. Follow each pair's first increment after that, oriented from the first owner to the second. The second owner sees the opposite sign.
+
+| Receiver offsets | First increment in shot 0 | With transfer on seam 71 set to zero, shot 43 |
+| --- | ---: | ---: |
+| Near 1597173408 → 1597173411 | −1/27 at 2 | −1/2187 at 4 |
+| Far 1597173328 → 1597173456 | +1/243 at 3 | +1/19683 at 5 |
+
+Shot 0 has two deposited traces, reproduced at all 3,001 samples per listener. Other shots and other listeners are simulations. Neither listener shares an owner with the source. No listener endpoint is listed as a formation owner or tagged receiver in the complete or additional station indices on this cut. The 27 active hexagons have a closed exterior. The [declared electric step](../../../../SPEC.md#electric-seams) advances the field alone, with zero opening magnetic reading, no further current and h = 1/3. A sample counts one comparison in this experiment. These counts supply neither measured physical path lengths nor universal elapsed time.
+
+## What was transferred?
+
+The primary material preparation, enrollment and ballot ordering are identical across the six-contact shot comparisons. The electric draw changes only the calibrated sharp outcomes. On this chart the only difference between openings 0 and 43 is the transfer on seam 71. Both still have the strict repair. Pair 40 versus 17 isolates the same transfer against a blank electric background. No claim of a change at just one point outside the chart is needed. The instrument is closed. The shot labels sort preparations by the source result, without giving an observer control of a random branch.
+
+The [journal rule](../../../../SPEC.md#renewal-of-an-observer-record) starts from identical home loads with the same enrollment. If the prior versions agree then the new home entries and the supplying neighbours are identical by the same union and tie rule. Induction gives agreement at every shared version, including the stopping decision. A detector restricted to these copies cannot see the difference between the shots. A receiver reading the electric increments can.
+
+Two contacts are adjacent for the field when they share an active face. In one step an electric difference can pass between adjacent contacts because the intervening face reads a circulation and then both contacts read the face. A contact farther away cannot respond earlier, by induction. The minimum counts of 2 and 3 are both attained. This comparison of the field's contact distances differs from the gateway distance used for copying a home entry.
+
+Across the 32 paired openings that hold the other five transfers fixed, the complete signed contrasts agree for six steps on every monitored contact. The selected two pairs of shots agree for 52 steps. Of 193 contacts, 116 change in the isolated response, including 96 whose two endpoints both lie outside the station index. The frozen field, blank shot 17 and single transfers at contacts 7 and 31 in shots 10 and 78 give no increments. Those two contacts have no active face here. A commissioned sign reversal reverses the full trace.
+
+## Can the same reading occur with no material formation?
+
+Keep the enrolled chart and consider the field instrument with a vacant material background. Every home has load and sharp charge zero. No primary contact needs a strict write. Both tests below supply a divergence-free field at opening, with zero magnetic reading. A blank remains blank. This is an independent calibration preparation and uses no inference about the spontaneous creation of the input field.
+
+1. Supply +1 in thirds of e along each of the six oriented edges of one loop incident on contact 71. Both receiver pairs start outside that face. Near reads −1/9 at comparison 1 and Far reads +1/81 at comparison 2. Reversing the loop reverses the signal. A different input pattern has a different first arrival.
+2. Let C be the signed seam-by-face incidence and v the isolated sharp opening on seam 71. Supply the distributed electric reading q = C(CᵀC)⁻¹Cᵀv. The columns of C are independent on this specific aperture. Each column is a closed circuit, so q adds zero charge at every owner. The difference q − v has zero circulation on every face. Hence the magnetic steps agree, preserving the same static electric difference forever by induction. The Collider checked all 10,036 signed increments per preparation through step 52. The distributed opening reads about +0.0770 at Near and −0.0138 at Far, in thirds of e. An absolute opening reading at either listener separates these preparations. Comparing only increments or face circulations leaves them indistinguishable. This control is deliberately distributed and supplies no localized emission.
+
+## What a photon claim would require
+
+A classical field gives these same propagation and cancellation results. To identify a photon one would need to track the same released signal with an electromagnetic detector, calibrate gapless propagation on a shared light cone, resolve two independent transverse helicities at fixed propagation direction with a sensitive longitudinal control, and establish the quantum response. [Identification tests](../../../../observer_tests/photon/IDENTIFICATION.md)
+
+A [different, three-face Level 202 experiment](../../../../openwave/row_29/occupation_counters/README.md) at radius 7,904 used observer 1557806886's source herald and observer 1557806150's electric quadrature meter. Its simultaneous 99% bound for exactly one centered field quantum after the herald was at least 92.2924%. It uses a supplied source, declared quantization and vacuum, and a calibrated detector. The matched coherent pulse gave a distinct pair count and the half-efficiency reading met the forecast. [Separate remote interference test](../../../../observer_tests/photon/charge_loop_quantum/README.md). Other quantum oscillators can give such results. No photon counts or helicity data on the present 27-face field can be inferred from that aperture.
+
+## Reproduce
+
+Run `python3 -B compare.py` from this directory with Python 3.12, NumPy, SymPy, Node 22+ and an adjacent Collider checkout. The reader authenticates release `20261203-electric-seams-v1`, run `level202-r3000`, manifest SHA-256 `4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47`. It verifies the chart, material files, native and Collider electric kernels, station routes and trace. Use `--archive DIR` for another observations directory, `--collider DIR` for the Collider and `--write` to regenerate the receipt. The listener series in the JSON file give increments at samples 1 through 6, in thirds of e. The distributed control stores a common denominator and one numerator per chart seam in [chart order](../../field/readings.json).

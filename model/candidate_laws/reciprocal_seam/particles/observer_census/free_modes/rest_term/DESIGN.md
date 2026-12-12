@@ -1,0 +1,7 @@
+# Can the received rate be separated from a spatial variation?
+
+12 December 2026. Level 202, radius 3,000, release `20261203-electric-seams-v1`, manifest SHA-256 `4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47`. The declared aperture and comparison counts stay fixed. The chart closes on 27 unit hexagons. No comparison with a different cut is assumed.
+
+1. Use the archived signed increments at Near to measure the temporal spectrum without fixing the propagation coefficient. Infer a positive common slope and a constant intercept only if all the spatial directions visible to that listener are resolved, using the first two spectral moments. Predict the remaining trace and Far. Refuse a silent or single-rate calibration. Check that a changed propagation coefficient and a planted restoring term are distinguishable.
+2. Run the Collider on the opening and on the separately witnessed joint intervention at the same enrollment. Sum the 193 reciprocal readings around the 27 oriented circuits. Test whether the fitted law predicts the second differences on the entire panel. Determine the rank of the measured circulations, and identify a linear operator on its full domain only if the readings span the chart. Freeze the prediction and check later readings.
+3. Alter just one otherwise hidden direction in a synthetic control. Determine whether the old archive could have detected it and whether a changed preparation exposes it. A zero common term on the admitted channel establishes no material rest energy.

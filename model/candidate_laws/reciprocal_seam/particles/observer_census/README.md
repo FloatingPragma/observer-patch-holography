@@ -2,6 +2,8 @@
 
 [Start with a reading](https://ldc.floatingpragma.ai/catalogue.html#primary). Identify the observer, the reference, the measurement and the comparison another observer can check. Only then invert the record. Report the complete set of compatible preparations within the tested family, and what further reading would separate them. A grouping available to an auditor needs its own delivery evidence before assigning it to one receiver.
 
+[Count overlaps and test the rest term](free_field/rest_term/README.md) · [Check the archived lines independently](free_modes/rest_term/README.md) · [Compare pulse preparations](free_modes/photon/README.md) · [Charge sums with independent controls](charge_groups/README.md) · [Which particle assignments remain tied?](species/README.md)
+
 | Observer reading or model test | What it resolves in the substrate | What it leaves open |
 | --- | --- | --- |
 | [Signed outward change](information/README.md) | A nonzero primary change identifies a strict repair and the side that held the double. Zero occurs at 119,530,277 quiet and 2,006,862 strict contacts. | The two input loads separate a quiet zero from a strict zero. Squaring the change loses the orientation. |
