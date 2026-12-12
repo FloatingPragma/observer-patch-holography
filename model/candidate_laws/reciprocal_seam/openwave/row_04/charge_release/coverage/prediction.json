@@ -1,0 +1,75 @@
+{
+  "source_sha256": "51e299602c480acfa15326444e2b8c3bb5eda1a517088ad8f37460961f5fde08",
+  "release": "20261203-electric-seams-v1",
+  "level": 1,
+  "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "listener": [
+    52,
+    56
+  ],
+  "one_moved": "3/8",
+  "cap": 0.08569,
+  "gram_eigenvalues": [
+    0.064301913907,
+    0.08568644657
+  ],
+  "results": {
+    "compensated": {
+      "blank_given_one_moved": 0.001956572088,
+      "release_per_triple": 0.000733714533,
+      "s1": 0.018808639323,
+      "t1": 0.03674711365,
+      "given_release": {
+        "nonempty": 0.25535540049,
+        "one": 0.255075850584,
+        "filter_success": 0.219496316054,
+        "filter_and_bell": 0.214418914983
+      },
+      "per_prepared_triple": {
+        "nonempty": 0.000187357968,
+        "one": 0.000187152859,
+        "filter_success": 0.000161047637,
+        "filter_and_bell": 0.000157322274
+      },
+      "bell_given_filter_success": 0.976867944021
+    },
+    "uncompensated": {
+      "blank_given_one_moved": 0.002399263226,
+      "release_per_triple": 0.00089972371,
+      "s1": 0.015326804263,
+      "t1": 0.029896228929,
+      "given_release": {
+        "nonempty": 0.208062235104,
+        "one": 0.207834171828,
+        "filter_success": 0.178863394363,
+        "filter_and_bell": 0.174444094581
+      },
+      "per_prepared_triple": {
+        "nonempty": 0.000187198526,
+        "one": 0.000186993332,
+        "filter_success": 0.000160927637,
+        "filter_and_bell": 0.000156951488
+      },
+      "bell_given_filter_success": 0.975292318484
+    },
+    "marked": {
+      "blank_given_one_moved": 0.125,
+      "release_per_triple": 0.046875,
+      "s1": 0.00021198145,
+      "t1": 0.000206996311,
+      "given_release": {
+        "nonempty": 0.002871738345,
+        "one": 0.002866672862,
+        "filter_success": 0.002473817831,
+        "filter_and_bell": 0.001207820696
+      },
+      "per_prepared_triple": {
+        "nonempty": 0.000134612735,
+        "one": 0.00013437529,
+        "filter_success": 0.000115960211,
+        "filter_and_bell": 5.6616595e-05
+      },
+      "bell_given_filter_success": 0.488241567704
+    }
+  }
+}
