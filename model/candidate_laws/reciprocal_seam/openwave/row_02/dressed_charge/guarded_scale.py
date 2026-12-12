@@ -175,6 +175,69 @@ def shell_check(settings, split):
     return dict(split=split, speed_squared=intervals, excluded=bool(excluded))
 
 
+# B is the centre. The two paths from AB to CD exchange the assignments.
+OCCUPIED = ((0, 1), (0, 2), (1, 2), (2, 3), (1, 3), (0, 3))
+BRANCHES = ((0, 1), (1, 2), (1, 3))
+
+
+def junction(gain, opening=0, odd=False):
+    """Compile the two-body motion after opening B's spare contact to D."""
+    words = [tuple(5*int(i in pair) for i in range(4)) for pair in OCCUPIED]
+    cuts = [(3*int(0 not in pair), 3*int(2 in pair), opening+3*int(3 in pair))
+            for pair in OCCUPIED]
+    h = np.diag([(sum(x*x for x in cut)-opening**2)/36 for cut in cuts])
+    both = []
+    for i, word in enumerate(words):
+        # C uses E. D uses B in reverse. Only a quiet positive crossing counts.
+        d, b = word[3], word[1]
+        term, = repair_terms(d, b, -cuts[i][2])
+        forward = swap_term(term.left, term.right, term.flux)
+        both.append(guarded(word[2]) == 3 and forward.flux-term.flux == 3)
+        for k, (left, right) in enumerate(BRANCHES):
+            t = swap_term(word[left], word[right], cuts[i][k])
+            out = list(word)
+            out[left], out[right] = t.left, t.right
+            j = words.index(tuple(out))
+            after = list(cuts[i])
+            after[k] = t.flux
+            if tuple(after) != cuts[j]:
+                raise ArithmeticError("Unpaid junction crossing")
+            if i == j:
+                continue
+            # Odd transport is a comparison sector. Keep all diagonal prices fixed.
+            sign = -1 if odd and any(word[left+1:right]) else 1
+            h[i, i] += gain/2
+            h[j, i] -= sign*gain/2
+    if both != [False, False, False, True, False, False]:
+        raise ArithmeticError("Ambiguous joint flag")
+    return h
+
+
+def coincidence(gain, opening, odd, ticks):
+    values, u = np.linalg.eigh(junction(gain, opening, odd))
+    phase = np.exp((-1j/3)*ticks*values)
+    return abs((u[3]*u[0])@phase)**2
+
+
+def junction_test():
+    """Simulated positive-sector trials, with odd alternatives kept as predictions."""
+    shots = 2**20
+    radius = sqrt(log(2*8/.01)/(2*shots))
+    rng = np.random.default_rng(LEAD+1)
+    results = []
+    for gain in (1., .5):
+        for opening in (0, 1):
+            for ticks in (6, 12):
+                p, q = (coincidence(gain, opening, sign, ticks) for sign in (False, True))
+                flags = int(rng.binomial(shots, p))
+                results.append(dict(gain=gain, opening=opening, ticks=ticks,
+                                    positive=p, odd=q, flags=flags,
+                                    tolerance=sqrt(max(0., flags/shots-radius))*3/ticks
+                                    if not opening else None))
+    return dict(shots=shots, radius=radius, trials=results)
+
+
+
 def run():
     a, b = booking()
     rng = np.random.default_rng(LEAD)
@@ -186,7 +249,7 @@ def run():
             if name == "single":
                 reading["shell"] = shell_check(reading["settings"], 1. if gain == 1 else 1/3)
             rows.append(dict(name=name, gain=gain, counts=counts, **reading))
-    return dict(lead=a, other=b, shots=SHOTS, radius=RADIUS, rows=rows)
+    return dict(lead=a, other=b, shots=SHOTS, radius=RADIUS, rows=rows, junction=junction_test())
 
 
 if __name__ == "__main__":

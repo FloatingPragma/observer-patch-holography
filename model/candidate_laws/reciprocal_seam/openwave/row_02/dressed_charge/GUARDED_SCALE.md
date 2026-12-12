@@ -62,6 +62,22 @@ This compares mean launch motion and work as a single body. At $R=1$ the three r
 
 The [common weak inventory ambiguity](../catalogue_balance/README.md#which-reading-would-close-the-premise) survives. A body present on both clock arms contributes the same common offset. Neither this measurement nor its two-copy control fixes an energy above vacancy, a laboratory conversion or the charged-lepton family.
 
+## Can an exchange sign distinguish the two singles?
+
+On A–B–C alone two identical negatives cannot pass one another by vacancy hops. The shared reading therefore survives changing the sign of a particle interchange. To test that missing information, start a separate AB release at the same appointment. This time open B's spare link to D (1553752666) as a third mobile contact. Use the same signed writes, electric term and three simultaneous odd exchange projectors. Begin with two identical lowers, vacancies C and D, and zero route changes. Keep both residual field and material words coherent during flight.
+
+At the end, C uses its vacant probe as before. D probes B in reverse. Each requires a quiet comparison and a +3 change on its outward exchange. In this sector the joint flag identifies CD uniquely. No intermediate trajectory is read. In order AB, AC, BC, CD, BD, AD the configurations form a six-cycle. The two shortest paths from AB to CD exchange the assignments of the original stocks. Both make the final changes $(3,3,3)$ on AB, BC, BD. The exchange diagonal is $J$ and the electric diagonal is $(0,1,2,3,2,1)/4$. Every neighbouring matrix element is $-J/2$.
+
+For comparison take antisymmetric transport of a single identical internal species on the same star, leaving the measured diagonal fixed. Its vacancy amplitudes acquire a minus sign when a hop goes past the other occupied index in the ordering A,B,C,D. The tests construct this matrix independently on the exterior square. The product of hopping signs around the cycle reverses. Rephasing individual words cannot change that product.
+
+The reflection interchanging C and D commutes with the antisymmetric generator. It fixes AB and negates CD. Thus **every** exposure gives zero joint flags in this sector. This holds even with arbitrary reflection-preserving diagonal interactions. In the actual exchange law the reflection fixes both states. At 12 comparisons, four neutral exposures, the probability of CD is **0.57380967** at unit gain and **0.05164413** at half gain. The first nonzero short-time transition amplitude is cubic, from the sum of the two three-hop products. In the antisymmetric control they cancel.
+
+With one positive third in the opening of B to D, the cost of each D placement rises by $1/6$ after subtracting the opening. The reflection fails. The antisymmetric unit-gain probability at the same exposure rises to 0.02579444. This is a separate reference, with its own exterior field. The symmetric prediction becomes 0.48376202.
+
+For opening changes zero and one, both gains and delays 6 and 12, use $2^{20}$ independent simulated trials each, seed 79044661257995. The separate simultaneous 99% radius is $\sqrt{\log(1600)/(2\cdot2^{20})}<0.001876$. The unit-gain symmetric opening gives 601695 flags at 12 comparisons. A perturbation of norm $\eta$ around any dark generator can change the transition amplitude by at most $t\eta$, by integrating the difference of the propagators. The lower frequency bound requires $\eta>0.189$ in neutral units. This bound assumes the stated preparation and ideal terminal flags.
+
+The two transported bare words therefore fail this specific identical-fermion comparison. The conclusion depends on the reflection, the absence of other which-route records and the chosen exchange dynamics. It leaves composite encodings, different spin preparations and additional dynamical phases open. The charge reading by itself cannot supply the missing identification.
+
 ~~~sh
 pkg=model.candidate_laws.reciprocal_seam.openwave.row_02.dressed_charge
 python -B -W error -m "$pkg.guarded_scale"
