@@ -1,5 +1,15 @@
 # Row 2 · Weighing a localized charged component
 
+[Time two visits to one contact](dressed_charge/WEAK_REVISIT.md) against two local waits. The lower line costs 1.705647 to 1.705957 exchange units above the specified neutral blank.
+
+[Leave a single contact open](dressed_charge/WEAK_UNWATCHED.md) and let both chambers evolve. The lower line can cross without an intermediate check.
+
+[Keep the field running](dressed_charge/WEAK_LINKAGE.md) during alternating transfers. A short timing measurement predicts the longer arrival count.
+
+[Turn one angular factor](dressed_charge/WEAK_ROTATION.md) and read the other on both lines. The isolated spin response requires coherent controls.
+
+[Measure the vacancy and preparation costs](dressed_charge/WEAK_GROUND.md) including refused launches, and distinguish net work from temporary borrowing.
+
 [Move the negative line with its private comparison](dressed_charge/WEAK_STEP.md) by alternating two slot pairs. Independent phase and push experiments predict the transfer on that aperture.
 
 [Test a single contact](dressed_charge/WEAK_HOPPING.md) where the charge moves and the private reference remains in the neutral residue.
