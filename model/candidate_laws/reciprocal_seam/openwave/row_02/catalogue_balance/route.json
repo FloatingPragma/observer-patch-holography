@@ -1,0 +1,1030 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "files": {
+    "data/excitations/level202-r7904-weak-two-hop.json": "eb46716e665c71c0141014043adaa9b30663a5409192c0601cfdad9d7bd99d99",
+    "engine/lss.wasm": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916",
+    "electric-field.js": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6"
+  },
+  "units": "Thirds of e. Receivers B,C report probe changes or null for strict refusal. work36 is a difference of squared route readings. No total calorimeter.",
+  "lead": 79044661257994,
+  "calibration": [
+    {
+      "stock": 0,
+      "guarded": 0,
+      "bypass": 0
+    },
+    {
+      "stock": 1,
+      "guarded": -1,
+      "bypass": -1
+    },
+    {
+      "stock": 2,
+      "guarded": -1,
+      "bypass": -1
+    },
+    {
+      "stock": 3,
+      "guarded": -1,
+      "bypass": -1
+    },
+    {
+      "stock": 4,
+      "guarded": 0,
+      "bypass": 0
+    },
+    {
+      "stock": 5,
+      "guarded": 3,
+      "bypass": 3
+    },
+    {
+      "stock": 6,
+      "guarded": null,
+      "bypass": 3
+    }
+  ],
+  "support": {
+    "repair": 55,
+    "exchange": 49,
+    "withhold": 49
+  },
+  "selected": [
+    {
+      "id": 79044080098360,
+      "offsets": [
+        1360032786,
+        1360032798,
+        1360032787,
+        1360032784,
+        1360032785,
+        1360029728
+      ],
+      "rows": [
+        87074,
+        87086,
+        87075,
+        87072,
+        87073,
+        84016
+      ],
+      "sharpThirds": 0,
+      "birthThirds": 0,
+      "firstOut": 0,
+      "replayFarProbe": 0
+    },
+    {
+      "id": 79044080114878,
+      "offsets": [
+        1360038292,
+        1360038376,
+        1360038295,
+        1360038293,
+        1360038294,
+        1360038301
+      ],
+      "rows": [
+        92580,
+        92664,
+        92583,
+        92581,
+        92582,
+        92589
+      ],
+      "sharpThirds": 0,
+      "birthThirds": 0,
+      "firstOut": 0,
+      "replayFarProbe": 0
+    },
+    {
+      "id": 79044080123329,
+      "offsets": [
+        1360041109,
+        1360041142,
+        1360041111,
+        1360041108,
+        1360041110,
+        1360041140
+      ],
+      "rows": [
+        95397,
+        95430,
+        95399,
+        95396,
+        95398,
+        95428
+      ],
+      "sharpThirds": -3,
+      "birthThirds": -3,
+      "firstOut": 3,
+      "replayFarProbe": 3
+    },
+    {
+      "id": 79044080344451,
+      "offsets": [
+        1360114817,
+        1360114828,
+        1360114819,
+        1360114818,
+        1360114816,
+        1360115585
+      ],
+      "rows": [
+        152329,
+        152340,
+        152331,
+        152330,
+        152328,
+        153097
+      ],
+      "sharpThirds": 0,
+      "birthThirds": 3,
+      "firstOut": 0,
+      "replayFarProbe": 0
+    },
+    {
+      "id": 79044080540209,
+      "offsets": [
+        1360180069,
+        1360180090,
+        1360180071,
+        1360180070,
+        1360180068,
+        1360179545
+      ],
+      "rows": [
+        214193,
+        214214,
+        214195,
+        214194,
+        214192,
+        213669
+      ],
+      "sharpThirds": 0,
+      "birthThirds": 3,
+      "firstOut": 0,
+      "replayFarProbe": 0
+    },
+    {
+      "id": 79044661207247,
+      "offsets": [
+        1553735749,
+        1553735757,
+        1553735751,
+        1553735748,
+        1553735750,
+        1553736456
+      ],
+      "rows": [
+        48676702,
+        48676710,
+        48676704,
+        48676701,
+        48676703,
+        48677409
+      ],
+      "sharpThirds": -3,
+      "birthThirds": -3,
+      "firstOut": 3,
+      "replayFarProbe": 3
+    },
+    {
+      "id": 79044661237252,
+      "offsets": [
+        1553745750,
+        1553745756,
+        1553745751,
+        1553745748,
+        1553745749,
+        1553745780
+      ],
+      "rows": [
+        48686703,
+        48686709,
+        48686704,
+        48686701,
+        48686702,
+        48686733
+      ],
+      "sharpThirds": 0,
+      "birthThirds": 0,
+      "firstOut": 0,
+      "replayFarProbe": 0
+    },
+    {
+      "id": 79044661257994,
+      "offsets": [
+        1553752664,
+        1553752688,
+        1553752667,
+        1553752665,
+        1553752666,
+        1553752670
+      ],
+      "rows": [
+        48693617,
+        48693641,
+        48693620,
+        48693618,
+        48693619,
+        48693623
+      ],
+      "sharpThirds": -3,
+      "birthThirds": 0,
+      "firstOut": 3,
+      "replayFarProbe": 3
+    },
+    {
+      "id": 79044661353356,
+      "offsets": [
+        1553784452,
+        1553784496,
+        1553784455,
+        1553784454,
+        1553784453,
+        1553783113
+      ],
+      "rows": [
+        48725405,
+        48725449,
+        48725408,
+        48725407,
+        48725406,
+        48724066
+      ],
+      "sharpThirds": 0,
+      "birthThirds": 3,
+      "firstOut": 0,
+      "replayFarProbe": 0
+    },
+    {
+      "id": 79044661712977,
+      "offsets": [
+        1553904325,
+        1553904370,
+        1553904327,
+        1553904326,
+        1553904324,
+        1553904233
+      ],
+      "rows": [
+        48845278,
+        48845323,
+        48845280,
+        48845279,
+        48845277,
+        48845186
+      ],
+      "sharpThirds": 0,
+      "birthThirds": 0,
+      "firstOut": 0,
+      "replayFarProbe": 0
+    },
+    {
+      "id": 79044661762034,
+      "offsets": [
+        1553920678,
+        1553920857,
+        1553920679,
+        1553920677,
+        1553920676,
+        1553920685
+      ],
+      "rows": [
+        48861631,
+        48861810,
+        48861632,
+        48861630,
+        48861629,
+        48861638
+      ],
+      "sharpThirds": 0,
+      "birthThirds": 3,
+      "firstOut": 0,
+      "replayFarProbe": 0
+    },
+    {
+      "id": 79044831427069,
+      "offsets": [
+        1610475689,
+        1610475734,
+        1610475691,
+        1610475690,
+        1610475688,
+        1610475701
+      ],
+      "rows": [
+        95874954,
+        95874999,
+        95874956,
+        95874955,
+        95874953,
+        95874966
+      ],
+      "sharpThirds": -3,
+      "birthThirds": -3,
+      "firstOut": 3,
+      "replayFarProbe": 3
+    },
+    {
+      "id": 79044831447604,
+      "offsets": [
+        1610482534,
+        1610482540,
+        1610482535,
+        1610482532,
+        1610482533,
+        1610482552
+      ],
+      "rows": [
+        95881799,
+        95881805,
+        95881800,
+        95881797,
+        95881798,
+        95881817
+      ],
+      "sharpThirds": -3,
+      "birthThirds": 0,
+      "firstOut": 3,
+      "replayFarProbe": 3
+    },
+    {
+      "id": 79044831490036,
+      "offsets": [
+        1610496681,
+        1610496686,
+        1610496683,
+        1610496680,
+        1610496682,
+        1610496724
+      ],
+      "rows": [
+        95895946,
+        95895951,
+        95895948,
+        95895945,
+        95895947,
+        95895989
+      ],
+      "sharpThirds": 0,
+      "birthThirds": 0,
+      "firstOut": 0,
+      "replayFarProbe": 0
+    }
+  ],
+  "replays": 672,
+  "key": "Initial source stock (0 vacancy or 6 double) / lower (0 no or 1 yes) / route. Each result agrees for both coins on all 14 geometries.",
+  "settings": {
+    "0/0/two_exchanges": {
+      "birthThirds": 0,
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0
+      ],
+      "receivers": [
+        0,
+        0
+      ],
+      "tagCount": 0,
+      "work36": 0,
+      "restEnergy": null
+    },
+    "0/0/park_at_source": {
+      "birthThirds": 0,
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0
+      ],
+      "receivers": [
+        0,
+        0
+      ],
+      "tagCount": 0,
+      "work36": 0,
+      "restEnergy": null
+    },
+    "0/0/park_at_first_receiver": {
+      "birthThirds": 0,
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0
+      ],
+      "receivers": [
+        0,
+        0
+      ],
+      "tagCount": 0,
+      "work36": 0,
+      "restEnergy": null
+    },
+    "0/0/first_gate_ordinary": {
+      "birthThirds": 0,
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0
+      ],
+      "receivers": [
+        0,
+        0
+      ],
+      "tagCount": 0,
+      "work36": 0,
+      "restEnergy": null
+    },
+    "0/0/second_gate_ordinary": {
+      "birthThirds": 0,
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0
+      ],
+      "receivers": [
+        0,
+        0
+      ],
+      "tagCount": 0,
+      "work36": 0,
+      "restEnergy": null
+    },
+    "0/0/both_withheld": {
+      "birthThirds": 0,
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0
+      ],
+      "receivers": [
+        0,
+        0
+      ],
+      "tagCount": 0,
+      "work36": 0,
+      "restEnergy": null
+    },
+    "0/1/two_exchanges": {
+      "birthThirds": -3,
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        3,
+        3
+      ],
+      "receivers": [
+        0,
+        3
+      ],
+      "tagCount": 1,
+      "work36": 18,
+      "restEnergy": null
+    },
+    "0/1/park_at_source": {
+      "birthThirds": -3,
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0
+      ],
+      "receivers": [
+        0,
+        0
+      ],
+      "tagCount": 0,
+      "work36": 0,
+      "restEnergy": null
+    },
+    "0/1/park_at_first_receiver": {
+      "birthThirds": -3,
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        3,
+        0
+      ],
+      "receivers": [
+        3,
+        0
+      ],
+      "tagCount": 1,
+      "work36": 9,
+      "restEnergy": null
+    },
+    "0/1/first_gate_ordinary": {
+      "birthThirds": -3,
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0
+      ],
+      "receivers": [
+        0,
+        0
+      ],
+      "tagCount": 0,
+      "work36": 0,
+      "restEnergy": null
+    },
+    "0/1/second_gate_ordinary": {
+      "birthThirds": -3,
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        3,
+        0
+      ],
+      "receivers": [
+        3,
+        0
+      ],
+      "tagCount": 1,
+      "work36": 9,
+      "restEnergy": null
+    },
+    "0/1/both_withheld": {
+      "birthThirds": -3,
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0
+      ],
+      "receivers": [
+        0,
+        0
+      ],
+      "tagCount": 0,
+      "work36": 0,
+      "restEnergy": null
+    },
+    "6/0/two_exchanges": {
+      "birthThirds": 3,
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0
+      ],
+      "receivers": [
+        0,
+        0
+      ],
+      "tagCount": 0,
+      "work36": 0,
+      "restEnergy": null
+    },
+    "6/0/park_at_source": {
+      "birthThirds": 3,
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0
+      ],
+      "receivers": [
+        0,
+        0
+      ],
+      "tagCount": 0,
+      "work36": 0,
+      "restEnergy": null
+    },
+    "6/0/park_at_first_receiver": {
+      "birthThirds": 3,
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0
+      ],
+      "receivers": [
+        0,
+        0
+      ],
+      "tagCount": 0,
+      "work36": 0,
+      "restEnergy": null
+    },
+    "6/0/first_gate_ordinary": {
+      "birthThirds": 3,
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0
+      ],
+      "receivers": [
+        0,
+        0
+      ],
+      "tagCount": 0,
+      "work36": 0,
+      "restEnergy": null
+    },
+    "6/0/second_gate_ordinary": {
+      "birthThirds": 3,
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0
+      ],
+      "receivers": [
+        0,
+        0
+      ],
+      "tagCount": 0,
+      "work36": 0,
+      "restEnergy": null
+    },
+    "6/0/both_withheld": {
+      "birthThirds": 3,
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0
+      ],
+      "receivers": [
+        0,
+        0
+      ],
+      "tagCount": 0,
+      "work36": 0,
+      "restEnergy": null
+    },
+    "6/1/two_exchanges": {
+      "birthThirds": 0,
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        3,
+        3
+      ],
+      "receivers": [
+        0,
+        3
+      ],
+      "tagCount": 1,
+      "work36": 18,
+      "restEnergy": null
+    },
+    "6/1/park_at_source": {
+      "birthThirds": 0,
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0
+      ],
+      "receivers": [
+        0,
+        0
+      ],
+      "tagCount": 0,
+      "work36": 0,
+      "restEnergy": null
+    },
+    "6/1/park_at_first_receiver": {
+      "birthThirds": 0,
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        3,
+        0
+      ],
+      "receivers": [
+        3,
+        0
+      ],
+      "tagCount": 1,
+      "work36": 9,
+      "restEnergy": null
+    },
+    "6/1/first_gate_ordinary": {
+      "birthThirds": 0,
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0
+      ],
+      "receivers": [
+        0,
+        0
+      ],
+      "tagCount": 0,
+      "work36": 0,
+      "restEnergy": null
+    },
+    "6/1/second_gate_ordinary": {
+      "birthThirds": 0,
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        3,
+        0
+      ],
+      "receivers": [
+        3,
+        0
+      ],
+      "tagCount": 1,
+      "work36": 9,
+      "restEnergy": null
+    },
+    "6/1/both_withheld": {
+      "birthThirds": 0,
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0
+      ],
+      "receivers": [
+        0,
+        0
+      ],
+      "tagCount": 0,
+      "work36": 0,
+      "restEnergy": null
+    }
+  },
+  "pairs": [
+    {
+      "ids": [
+        79044080123329,
+        79044661207247
+      ],
+      "readings": [
+        3,
+        0,
+        3,
+        0
+      ],
+      "jointWork36": 18,
+      "tagCount": 2
+    },
+    {
+      "ids": [
+        79044080123329,
+        79044661257994
+      ],
+      "readings": [
+        3,
+        0,
+        3,
+        0
+      ],
+      "jointWork36": 18,
+      "tagCount": 2
+    },
+    {
+      "ids": [
+        79044080123329,
+        79044831427069
+      ],
+      "readings": [
+        3,
+        0,
+        3,
+        0
+      ],
+      "jointWork36": 18,
+      "tagCount": 2
+    },
+    {
+      "ids": [
+        79044080123329,
+        79044831447604
+      ],
+      "readings": [
+        3,
+        0,
+        3,
+        0
+      ],
+      "jointWork36": 18,
+      "tagCount": 2
+    },
+    {
+      "ids": [
+        79044661207247,
+        79044661257994
+      ],
+      "readings": [
+        3,
+        0,
+        3,
+        0
+      ],
+      "jointWork36": 18,
+      "tagCount": 2
+    },
+    {
+      "ids": [
+        79044661207247,
+        79044831427069
+      ],
+      "readings": [
+        3,
+        0,
+        3,
+        0
+      ],
+      "jointWork36": 18,
+      "tagCount": 2
+    },
+    {
+      "ids": [
+        79044661207247,
+        79044831447604
+      ],
+      "readings": [
+        3,
+        0,
+        3,
+        0
+      ],
+      "jointWork36": 18,
+      "tagCount": 2
+    },
+    {
+      "ids": [
+        79044661257994,
+        79044831427069
+      ],
+      "readings": [
+        3,
+        0,
+        3,
+        0
+      ],
+      "jointWork36": 18,
+      "tagCount": 2
+    },
+    {
+      "ids": [
+        79044661257994,
+        79044831447604
+      ],
+      "readings": [
+        3,
+        0,
+        3,
+        0
+      ],
+      "jointWork36": 18,
+      "tagCount": 2
+    },
+    {
+      "ids": [
+        79044831427069,
+        79044831447604
+      ],
+      "readings": [
+        3,
+        0,
+        3,
+        0
+      ],
+      "jointWork36": 18,
+      "tagCount": 2
+    }
+  ],
+  "leadControls": {
+    "one": {
+      "birthThirds": 0,
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        3,
+        0
+      ],
+      "receivers": [
+        3,
+        0
+      ],
+      "tagCount": 1,
+      "work36": 9,
+      "restEnergy": null
+    },
+    "two": {
+      "birthThirds": 0,
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        3,
+        3
+      ],
+      "receivers": [
+        0,
+        3
+      ],
+      "tagCount": 1,
+      "work36": 18,
+      "restEnergy": null
+    },
+    "reversed": {
+      "birthThirds": 0,
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        3,
+        3
+      ],
+      "receivers": [
+        3,
+        3
+      ],
+      "tagCount": 2,
+      "work36": 18,
+      "restEnergy": null
+    },
+    "openingMinusThree": {
+      "birthThirds": 0,
+      "before": [
+        -3,
+        0
+      ],
+      "after": [
+        0,
+        0
+      ],
+      "receivers": [
+        3,
+        0
+      ],
+      "tagCount": 1,
+      "work36": -9,
+      "restEnergy": null
+    }
+  }
+}

@@ -1,5 +1,7 @@
 # Row 02 · Electron rest energy
 
+**Open · expected 🚧.** The [catalogue experiment](../row_02/catalogue_balance/README.md) identifies a negative weak single after a booked transfer. Local probes distinguish one arrival from two even when the two final route readings agree exactly. The energy of the route alone gives no rest energy. The electron, muon and tau labels predict the same records here.
+
 [What actually arrives?](../experiments/free_matter_identity/README.md) On a five-station path the final two observers distinguish every launch from a sham. Their local records give all four choices of origin and charge the same probabilities. One extra upstream report fixes the origin. The initial tag stays there. The arrival is a fresh product. To test a freely moving body, follow a localized signature that survives an independent change of the launch tag.
 
 On the rank-49 star, replacing a neighboring neutral spectator with a negative single lowers the predicted hop cost by one exchange unit. The Collider returns the same before-and-after electric flux on the target seam in both preparations. Distinct rest-energy assignments give identical source, clock and hop comparisons. On the six-address guide, the tested energy currents fail the free-particle relation between energy flow, momentum and work for both the holder and bond-midpoint energy allocations. The negative stock’s electron identity and its absolute rest energy remain open. [Spectator and field controls](../row_02/electron_weighing/sector_scale/README.md) · [Energy-current comparison and domain](../row_02/electron_weighing/energy_flow/README.md)
@@ -177,6 +179,16 @@ In a published laboratory scattering test, a resting electron’s reconstructed 
 - The register row `ow-02-electron-rest-energy` (Partial) lists no premises.
 
 ## The experiment
+
+**Which reading doubles?** At Level 202 radius 7,904, release `20261203-electric-seams-v1`, manifest SHA-256
+`c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac`, the held partner 1553752688
+and returning source 1553752664 give opposite Z signs. The corrected turn of trial 75 predicts that return.
+The sharp transfer is a different preparation. On the [booked replica](../row_02/catalogue_balance/README.md)
+a quiet comparison with a vacancy followed by +3 outward thirds identifies a lower single. At 1553752667
+and 1553752665 the two probes distinguish a single taking two steps from two singles stepping once each.
+Both write +3 on each route link. Giving a first crossing the 511 keV scale yields 1,022 keV in both cases.
+The [finite proof](../row_02/catalogue_balance/Reading.lean) isolates a possible rest term given independently
+measured total costs and a common link calibration. The crossed-link records alone leave that premise open.
 
 **Step 1, one body or a relay (precondition of link 7): ran.** Record:
 [one body or a relay](../experiments/one_body_or_relay/README.md). Preparation: the complete Level 1 sphere (manifest
