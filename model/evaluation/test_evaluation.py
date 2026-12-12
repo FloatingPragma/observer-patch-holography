@@ -427,9 +427,10 @@ def test_reciprocal_seam_scorecard_retains_evidence_and_submission_hold():
         assert f"Expected {review['expected_mark']}" in line
         assert ev.report.local_link(review['source'], directory) in line
     gravity = ev.criterion(result, 'OW-26')['row_review']
-    assert '61 faces' in gravity['reading'] and '3.41%' in gravity['reading']
+    assert '37 faces' in gravity['reading'] and '2.62%' in gravity['reading']
+    assert '61 faces' in ev.criterion(result, 'OW-26')['note']
     assert 'derive g without fitting' in gravity['limit'].lower()
-    assert gravity['source'].endswith('cold/region/disk/NOTE.md')
+    assert gravity['source'].endswith('cold/region/disk/held/NOTE.md')
     historical = ev.criterion(result, 'OW-26')
     assert all(key in historical['note'] for key in ('inverse distance squared', '8.47', 'charge kick', 'neutral packet'))
     assert any(str(path).endswith('cold/routes/NOTE.md') for path in historical['evidence'])
@@ -446,13 +447,13 @@ def test_reciprocal_seam_scorecard_retains_evidence_and_submission_hold():
     assert '1,232' in clock['note']
     assert 'fresh pairs' in clock['note']
     assert '60°' in clock['note'] and 'marked pulse' in clock['row_review']['reading']
-    assert clock['row_review']['source'].endswith('direct/triangle/NOTE.md')
-    assert '180°' in clock['row_review']['reading']
+    assert clock['row_review']['source'].endswith('stationary/held/NOTE.md')
+    assert '180°' in clock['note'] and 'exterior observations' in clock['row_review']['reading'].lower()
     assert any(str(path).endswith('medium/autonomous/flight/NOTE.md') for path in clock['evidence'])
-    assert 'persistent cold receivers' in clock['row_review']['reading']
+    assert 'persistent cold receivers' in clock['note']
     assert any(str(path).endswith('medium/dynamic/pilot/NOTE.md') for path in clock['evidence'])
     assert any(str(path).endswith('cold/ticks/NOTE.md') for path in clock['evidence'])
-    assert 'programmed medium' in clock['row_review']['limit']
+    assert 'programmed medium' in clock['note'] and 'scattering' in clock['row_review']['limit']
     assert clock['row_review']['expected_mark'] == '🚧'
     assert gravity['expected_mark'] == '🚧'
     assert 'galactic' in ev.criterion(result, 'OW-19')['note']

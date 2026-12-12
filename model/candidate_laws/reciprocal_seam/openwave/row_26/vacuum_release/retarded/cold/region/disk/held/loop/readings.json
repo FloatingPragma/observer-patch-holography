@@ -1,0 +1,235 @@
+{
+  "native": {
+    "reader_sha256": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+    "wasm_sha256": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916"
+  },
+  "tested_faces": 61,
+  "smooth": {
+    "1": {
+      "offset": 0,
+      "hold_swaps": 316,
+      "build_and_close_swaps": 640
+    },
+    "3": {
+      "offset": 0,
+      "hold_swaps": 1090172,
+      "build_and_close_swaps": 15432164
+    },
+    "5": {
+      "offset": 2,
+      "hold_swaps": 67986616,
+      "build_and_close_swaps": 2550549580
+    },
+    "7": {
+      "offset": 4,
+      "hold_swaps": 1021981388,
+      "build_and_close_swaps": 73778912144
+    },
+    "9": {
+      "offset": 6,
+      "hold_swaps": 7750950376,
+      "build_and_close_swaps": 910704806632
+    },
+    "11": {
+      "offset": 8,
+      "hold_swaps": 38922209020,
+      "build_and_close_swaps": 6774518445184
+    },
+    "13": {
+      "offset": 10,
+      "hold_swaps": 148741695952,
+      "build_and_close_swaps": 36006855547720
+    },
+    "15": {
+      "offset": 12,
+      "hold_swaps": 468244188820,
+      "build_and_close_swaps": 150613664582200
+    }
+  },
+  "positive": {
+    "build": {
+      "step_before": false,
+      "swaps": 118,
+      "work": "9/2",
+      "peak_above_start": "125/27",
+      "stored": "9/2",
+      "angle": "0"
+    },
+    "trim": {
+      "step_before": true,
+      "swaps": 286,
+      "work": "-1",
+      "peak_above_start": "85/108",
+      "stored": "7/2",
+      "angle": "-1"
+    },
+    "hold": {
+      "step_before": true,
+      "swaps": 316,
+      "work": "0",
+      "peak_above_start": "11/54",
+      "stored": "7/2",
+      "angle": "7/2"
+    },
+    "release": {
+      "step_before": false,
+      "swaps": 118,
+      "work": "1",
+      "peak_above_start": "10/9",
+      "stored": "9/2",
+      "angle": "-9/2"
+    },
+    "close": {
+      "step_before": true,
+      "swaps": 118,
+      "work": "-9/2",
+      "peak_above_start": "7/54",
+      "stored": "0",
+      "angle": "0"
+    }
+  },
+  "negative": {
+    "build": {
+      "step_before": false,
+      "swaps": 118,
+      "work": "9/2",
+      "peak_above_start": "125/27",
+      "stored": "9/2",
+      "angle": "0"
+    },
+    "trim": {
+      "step_before": true,
+      "swaps": 286,
+      "work": "-1",
+      "peak_above_start": "49/108",
+      "stored": "7/2",
+      "angle": "-1"
+    },
+    "hold": {
+      "step_before": true,
+      "swaps": 316,
+      "work": "0",
+      "peak_above_start": "1/9",
+      "stored": "7/2",
+      "angle": "7/2"
+    },
+    "release": {
+      "step_before": false,
+      "swaps": 118,
+      "work": "1",
+      "peak_above_start": "31/27",
+      "stored": "9/2",
+      "angle": "-9/2"
+    },
+    "close": {
+      "step_before": true,
+      "swaps": 118,
+      "work": "-9/2",
+      "peak_above_start": "7/54",
+      "stored": "0",
+      "angle": "0"
+    }
+  },
+  "counts": {
+    "192": {
+      "0": {
+        "reference": [
+          0.9977357998846894,
+          0.508193921983346
+        ],
+        "either_sign": [
+          0.8469491745771343,
+          0.8569794631411812
+        ],
+        "visibility": 0.9956064821892648,
+        "closed_phase": "-11/2"
+      },
+      "1": {
+        "reference": [
+          0.9964260720783025,
+          0.5104998304356979
+        ],
+        "either_sign": [
+          0.30296132932237685,
+          0.04423157882992207
+        ],
+        "visibility": 0.993074199600957,
+        "closed_phase": "-2"
+      },
+      "2": {
+        "reference": [
+          0.9961873826838052,
+          0.5122792550289923
+        ],
+        "either_sign": [
+          0.5228504116232215,
+          0.9958130267825981
+        ],
+        "visibility": 0.9926785962005465,
+        "closed_phase": "3/2"
+      },
+      "5": {
+        "reference": [
+          0.9979311091677913,
+          0.5218054385830068
+        ],
+        "either_sign": [
+          0.9318813454560646,
+          0.2512242574608136
+        ],
+        "visibility": 0.9968166664514877,
+        "closed_phase": "12"
+      }
+    },
+    "384": {
+      "0": {
+        "reference": [
+          0.9977357996488552,
+          0.5081939219794637
+        ],
+        "either_sign": [
+          0.8469491744127449,
+          0.8569794629720393
+        ],
+        "visibility": 0.9956064817175324,
+        "closed_phase": "-11/2"
+      },
+      "1": {
+        "reference": [
+          0.9964260715490655,
+          0.5104998304245041
+        ],
+        "either_sign": [
+          0.3029613295324386,
+          0.04423157931581417
+        ],
+        "visibility": 0.9930741985422463,
+        "closed_phase": "-2"
+      },
+      "2": {
+        "reference": [
+          0.9961873817433766,
+          0.5122792550057194
+        ],
+        "either_sign": [
+          0.522850411579913,
+          0.995813025842879
+        ],
+        "visibility": 0.9926785943191136,
+        "closed_phase": "3/2"
+      },
+      "5": {
+        "reference": [
+          0.9979311062773879,
+          0.52180543845643
+        ],
+        "either_sign": [
+          0.9318813429490687,
+          0.25122425890491346
+        ],
+        "visibility": 0.9968166606651406,
+        "closed_phase": "12"
+      }
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "192": {
+    "disks": {
+      "8": {
+        "entropy_slope": 252.4785498082779,
+        "half_slope_requires_p_below": 8.133996613072024e-55,
+        "area_loss_if_calibrated": [
+          160.00524702940092,
+          115.90489755483433
+        ],
+        "gap_at_one_per_thousand": [
+          0.0033252315485143786,
+          4.503050511541029e-05
+        ]
+      },
+      "16": {
+        "entropy_slope": 501.3904503266804,
+        "half_slope_requires_p_below": 7.240549878413752e-109,
+        "area_loss_if_calibrated": [
+          315.2827221606596,
+          228.62121062641373
+        ],
+        "gap_at_one_per_thousand": [
+          0.003325234276645016,
+          4.5030522816024564e-05
+        ]
+      }
+    },
+    "radii": [
+      8.150774926246335,
+      16.0200999004015
+    ],
+    "flat_minimum_error": 246.59873980907625,
+    "required_integrated_optical_term": 2980.2536361671405
+  },
+  "384": {
+    "disks": {
+      "8": {
+        "entropy_slope": 252.24932567399685,
+        "half_slope_requires_p_below": 9.121775418618564e-55,
+        "area_loss_if_calibrated": [
+          159.86007470046425,
+          115.79972485548419
+        ],
+        "gap_at_one_per_thousand": [
+          0.0033252315416402215,
+          4.503050507080948e-05
+        ]
+      },
+      "16": {
+        "entropy_slope": 499.3087167163455,
+        "half_slope_requires_p_below": 2.0502851186429642e-108,
+        "area_loss_if_calibrated": [
+          313.9740634868887,
+          227.67221547518096
+        ],
+        "gap_at_one_per_thousand": [
+          0.0033252342748159836,
+          4.503052280415746e-05
+        ]
+      }
+    },
+    "radii": [
+      8.150774926246335,
+      16.0200999004015
+    ],
+    "flat_minimum_error": 246.37485392771936,
+    "required_integrated_optical_term": 2977.547877360275
+  }
+}

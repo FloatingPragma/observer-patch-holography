@@ -1,0 +1,478 @@
+{
+  "192": {
+    "readings": {
+      "1": {
+        "cuts": [
+          8,
+          16
+        ],
+        "norm_squared": 42,
+        "free_over_work": 1.1664780993863875,
+        "upper_excess": 0.2751322751322751,
+        "meter_over_work": 1.1661999863744124,
+        "meter_over_free": 0.999761578882517,
+        "small": {
+          "scaled_entropy": 32.809452944271946,
+          "occupation_step": 4.399204521912181,
+          "unreserved_loss_fraction": [
+            0.9879225537808796,
+            0.9929351467538713
+          ]
+        },
+        "large": {
+          "scaled_entropy": 65.15542171480419,
+          "occupation_step": 4.399204934600135,
+          "unreserved_loss_fraction": [
+            0.9939183195620547,
+            0.99644244500064
+          ]
+        }
+      },
+      "3": {
+        "cuts": [
+          8,
+          16
+        ],
+        "norm_squared": 594074622,
+        "free_over_work": 1.0666236065078356,
+        "upper_excess": 0.12158368287350346,
+        "meter_over_work": 1.0715450140598104,
+        "meter_over_free": 1.0046140058423119,
+        "small": {
+          "scaled_entropy": 412586660.637701,
+          "occupation_step": 93437681.20439823,
+          "unreserved_loss_fraction": [
+            0.9796011626169816,
+            0.9880674284011929
+          ]
+        },
+        "large": {
+          "scaled_entropy": 839764226.4794294,
+          "occupation_step": 93438520.81027178,
+          "unreserved_loss_fraction": [
+            0.9899776745237303,
+            0.9941373151644348
+          ]
+        }
+      },
+      "5": {
+        "cuts": [
+          8,
+          16
+        ],
+        "norm_squared": 953803392882,
+        "free_over_work": 1.0279329387147047,
+        "upper_excess": 0.05356631658235805,
+        "meter_over_work": 1.0380216482897717,
+        "meter_over_free": 1.0098145600701167,
+        "small": {
+          "scaled_entropy": 608621005943.8295,
+          "occupation_step": 225043407297.6002,
+          "unreserved_loss_fraction": [
+            0.9666957410208344,
+            0.9805178819353298
+          ]
+        },
+        "large": {
+          "scaled_entropy": 1289256529762.8506,
+          "occupation_step": 225071532133.89935,
+          "unreserved_loss_fraction": [
+            0.9842753621941269,
+            0.9908016716647009
+          ]
+        }
+      },
+      "7": {
+        "cuts": [
+          8,
+          16
+        ],
+        "norm_squared": 113221331308314,
+        "free_over_work": 1.0149571194405984,
+        "upper_excess": 0.02920875878520608,
+        "meter_over_work": 1.025847382375364,
+        "meter_over_free": 1.010729776387763,
+        "small": {
+          "scaled_entropy": 65312040613290.99,
+          "occupation_step": 36184986814627.98,
+          "unreserved_loss_fraction": [
+            0.9501129280983901,
+            0.9708137005180688
+          ]
+        },
+        "large": {
+          "scaled_entropy": 148149415982892.47,
+          "occupation_step": 36219655625930.336,
+          "unreserved_loss_fraction": [
+            0.9779787828352656,
+            0.9871183755498971
+          ]
+        }
+      },
+      "9": {
+        "cuts": [
+          16,
+          20
+        ],
+        "norm_squared": 3925724684590062,
+        "free_over_work": 1.00924667579307,
+        "upper_excess": 0.018211083362815107,
+        "meter_over_work": 1.041607840086754,
+        "meter_over_free": 1.0320646726611753,
+        "small": {
+          "scaled_entropy": 4961868369849464.0,
+          "occupation_step": 1592591755353661.0,
+          "unreserved_loss_fraction": [
+            0.9710900318768282,
+            0.9830885603872251
+          ]
+        },
+        "large": {
+          "scaled_entropy": 6436711392389901.0,
+          "occupation_step": 1592676226529030.2,
+          "unreserved_loss_fraction": [
+            0.9777125690231441,
+            0.9869626449621103
+          ]
+        }
+      },
+      "11": {
+        "cuts": [
+          16,
+          20
+        ],
+        "norm_squared": 66087632052080226,
+        "free_over_work": 1.0062613348554383,
+        "upper_excess": 0.012389141560010598,
+        "meter_over_work": 1.0366521193412415,
+        "meter_over_free": 1.0302016816438337,
+        "small": {
+          "scaled_entropy": 8.013370625501856e+16,
+          "occupation_step": 3.2533125638072176e+16,
+          "unreserved_loss_fraction": [
+            0.9634342515647033,
+            0.9786096504944453
+          ]
+        },
+        "large": {
+          "scaled_entropy": 1.0544727530936046e+17,
+          "occupation_step": 3.2538631831297984e+16,
+          "unreserved_loss_fraction": [
+            0.9722058208703233,
+            0.9837412872858078
+          ]
+        }
+      },
+      "13": {
+        "cuts": [
+          16,
+          20
+        ],
+        "norm_squared": 690803610622110966,
+        "free_over_work": 1.004513988131056,
+        "upper_excess": 0.008956960954940432,
+        "meter_over_work": 1.0320356202494367,
+        "meter_over_free": 1.0273979580608787,
+        "small": {
+          "scaled_entropy": 7.972570524420143e+17,
+          "occupation_step": 4.00083065501974e+17,
+          "unreserved_loss_fraction": [
+            0.9548090552693539,
+            0.9735623857164126
+          ]
+        },
+        "large": {
+          "scaled_entropy": 1.0680483781915505e+18,
+          "occupation_step": 4.0027778817337184e+17,
+          "unreserved_loss_fraction": [
+            0.9662444721876607,
+            0.9802537853683378
+          ]
+        }
+      },
+      "15": {
+        "cuts": [
+          16,
+          20
+        ],
+        "norm_squared": 5148071010130638378,
+        "free_over_work": 1.003405922664164,
+        "upper_excess": 0.006770643213741702,
+        "meter_over_work": 1.0275530721641837,
+        "meter_over_free": 1.0240651853398532,
+        "small": {
+          "scaled_entropy": 5.601844816523397e+18,
+          "occupation_step": 3.427535958003264e+18,
+          "unreserved_loss_fraction": [
+            0.9449216800281545,
+            0.9677726945446001
+          ]
+        },
+        "large": {
+          "scaled_entropy": 7.674215827726438e+18,
+          "occupation_step": 3.432246491866716e+18,
+          "unreserved_loss_fraction": [
+            0.9597204585845961,
+            0.9764365934351898
+          ]
+        }
+      }
+    },
+    "blank": {
+      "8": {
+        "faces": 241,
+        "vacuum_entropy": 4.0394129859445105,
+        "nats_per_chart_area": [
+          1.5779391894684869,
+          2.1783251194267343
+        ]
+      },
+      "16": {
+        "faces": 931,
+        "vacuum_entropy": 8.491587147333355,
+        "nats_per_chart_area": [
+          1.5902883827271237,
+          2.193105569482766
+        ]
+      }
+    }
+  },
+  "384": {
+    "readings": {
+      "1": {
+        "cuts": [
+          8,
+          16
+        ],
+        "norm_squared": 42,
+        "free_over_work": 1.1664780993863875,
+        "upper_excess": 0.2751322751322751,
+        "meter_over_work": 1.1600548963980428,
+        "meter_over_free": 0.9944935074291378,
+        "small": {
+          "scaled_entropy": 32.77966539022786,
+          "occupation_step": 4.399204520872318,
+          "unreserved_loss_fraction": [
+            0.9879115787617333,
+            0.9929287267788798
+          ]
+        },
+        "large": {
+          "scaled_entropy": 64.88490154197106,
+          "occupation_step": 4.399204934323455,
+          "unreserved_loss_fraction": [
+            0.9938929636291525,
+            0.9964276127306817
+          ]
+        }
+      },
+      "3": {
+        "cuts": [
+          8,
+          16
+        ],
+        "norm_squared": 594074622,
+        "free_over_work": 1.0666236065078352,
+        "upper_excess": 0.12158368287350346,
+        "meter_over_work": 1.0587985325638196,
+        "meter_over_free": 0.992663697019012,
+        "small": {
+          "scaled_entropy": 412052094.02507776,
+          "occupation_step": 93437679.20488958,
+          "unreserved_loss_fraction": [
+            0.9795746992306715,
+            0.9880519482523403
+          ]
+        },
+        "large": {
+          "scaled_entropy": 831999955.2384183,
+          "occupation_step": 93438520.29612063,
+          "unreserved_loss_fraction": [
+            0.9898841456827299,
+            0.9940826042925833
+          ]
+        }
+      },
+      "5": {
+        "cuts": [
+          8,
+          16
+        ],
+        "norm_squared": 953803392882,
+        "free_over_work": 1.0279329387147047,
+        "upper_excess": 0.05356631658235805,
+        "meter_over_work": 1.0247495130394646,
+        "meter_over_free": 0.9969030803904187,
+        "small": {
+          "scaled_entropy": 607977513488.9127,
+          "occupation_step": 225043347480.14914,
+          "unreserved_loss_fraction": [
+            0.9666605032892568,
+            0.9804972680035047
+          ]
+        },
+        "large": {
+          "scaled_entropy": 1276403977754.2317,
+          "occupation_step": 225071517777.227,
+          "unreserved_loss_fraction": [
+            0.9841170267463711,
+            0.9907090512307176
+          ]
+        }
+      },
+      "7": {
+        "cuts": [
+          8,
+          16
+        ],
+        "norm_squared": 113221331308314,
+        "free_over_work": 1.0149571194405982,
+        "upper_excess": 0.02920875878520608,
+        "meter_over_work": 1.014118924204242,
+        "meter_over_free": 0.9991741569960926,
+        "small": {
+          "scaled_entropy": 65261889792667.81,
+          "occupation_step": 36184927695719.12,
+          "unreserved_loss_fraction": [
+            0.9500747025971826,
+            0.9707913295646473
+          ]
+        },
+        "large": {
+          "scaled_entropy": 146810029526158.7,
+          "occupation_step": 36219643204062.2,
+          "unreserved_loss_fraction": [
+            0.9777778876861883,
+            0.987000858429849
+          ]
+        }
+      },
+      "9": {
+        "cuts": [
+          16,
+          20
+        ],
+        "norm_squared": 3925724684590062,
+        "free_over_work": 1.0092466757930703,
+        "upper_excess": 0.018211083362815107,
+        "meter_over_work": 1.0120629123295126,
+        "meter_over_free": 1.0027904342951928,
+        "small": {
+          "scaled_entropy": 4922502642498715.0,
+          "occupation_step": 1592589770928528.2,
+          "unreserved_loss_fraction": [
+            0.9708588846933802,
+            0.9829533433468316
+          ]
+        },
+        "large": {
+          "scaled_entropy": 6335116921247628.0,
+          "occupation_step": 1592674995969909.8,
+          "unreserved_loss_fraction": [
+            0.9773551750601783,
+            0.9867535807645434
+          ]
+        }
+      },
+      "11": {
+        "cuts": [
+          16,
+          20
+        ],
+        "norm_squared": 66087632052080226,
+        "free_over_work": 1.0062613348554383,
+        "upper_excess": 0.012389141560010598,
+        "meter_over_work": 1.009545498166389,
+        "meter_over_free": 1.0032637280169594,
+        "small": {
+          "scaled_entropy": 7.958621155606925e+16,
+          "occupation_step": 3.2533008523732476e+16,
+          "unreserved_loss_fraction": [
+            0.9631828836196299,
+            0.9784625932407455
+          ]
+        },
+        "large": {
+          "scaled_entropy": 1.039264720681844e+17,
+          "occupation_step": 3.253856110178957e+16,
+          "unreserved_loss_fraction": [
+            0.9717991775011745,
+            0.9835034087957553
+          ]
+        }
+      },
+      "13": {
+        "cuts": [
+          16,
+          20
+        ],
+        "norm_squared": 690803610622110966,
+        "free_over_work": 1.004513988131056,
+        "upper_excess": 0.008956960954940432,
+        "meter_over_work": 1.0076963263782717,
+        "meter_over_free": 1.0031680377623575,
+        "small": {
+          "scaled_entropy": 7.925451807987473e+17,
+          "occupation_step": 4.0007945527528326e+17,
+          "unreserved_loss_fraction": [
+            0.954540934257596,
+            0.9734054946815466
+          ]
+        },
+        "large": {
+          "scaled_entropy": 1.05411546210768e+18,
+          "occupation_step": 4.002756904599144e+17,
+          "unreserved_loss_fraction": [
+            0.9657985422537496,
+            0.9799929117861147
+          ]
+        }
+      },
+      "15": {
+        "cuts": [
+          16,
+          20
+        ],
+        "norm_squared": 5148071010130638378,
+        "free_over_work": 1.003405922664164,
+        "upper_excess": 0.006770643213741702,
+        "meter_over_work": 1.0060193674370448,
+        "meter_over_free": 1.0026045737959586,
+        "small": {
+          "scaled_entropy": 5.572849372927732e+18,
+          "occupation_step": 3.427464551085972e+18,
+          "unreserved_loss_fraction": [
+            0.9446366568883362,
+            0.9676058240636342
+          ]
+        },
+        "large": {
+          "scaled_entropy": 7.584006881568139e+18,
+          "occupation_step": 3.4322074450420393e+18,
+          "unreserved_loss_fraction": [
+            0.9592419657061656,
+            0.9761566383474163
+          ]
+        }
+      }
+    },
+    "blank": {
+      "8": {
+        "faces": 241,
+        "vacuum_entropy": 4.039675698725036,
+        "nats_per_chart_area": [
+          1.5779382447221155,
+          2.1783240503274004
+        ]
+      },
+      "16": {
+        "faces": 931,
+        "vacuum_entropy": 8.493643809979343,
+        "nats_per_chart_area": [
+          1.590286507016514,
+          2.1931034301845944
+        ]
+      }
+    }
+  }
+}

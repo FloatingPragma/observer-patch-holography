@@ -1,6 +1,12 @@
 # Can a switched source delay or deflect another observer’s signal?
 
-**Partial on Reciprocal Seam · Expected 🚧.** The same free pulse leaves six signed transmissions unchanged, including an overlap control. Three bearings sum to 180°. A marked pulse turns and arrives later through persistent cold receivers. Derive a gravitational delay or clock shift and bending from one source and geometry. The free field cone and programmed medium give different readings.
+**Partial on Reciprocal Seam · Expected 🚧.** A marked pulse meeting one charged loop arrives later and turns inward at 18 pitches. The delay reverses under a different filter. Exterior observations alone cannot distinguish this hold. Identify gravitational bending and a delay or clock shift on one geometry independently of the local scattering apparatus.
+
+In the 280-count filter the centroid shifts by 0.00001845 comparisons and the angle by 1.165 microradians. Source reversal retains the effect. Moving the encounter off the magnetic pattern removes it. A finite proof extends the null to adaptive exterior instruments commuting with the held displacement. [Held field and pulse](../row_27/phase_source/stationary/held/NOTE.md) · [Adaptive comparison](../row_26/vacuum_release/retarded/cold/region/disk/held/Capacity.lean) · [Source work](../row_26/vacuum_release/retarded/cold/region/disk/held/loop/NOTE.md)
+
+### Free propagation
+
+The same free pulse leaves six signed transmissions unchanged, including an overlap control. Three bearings sum to 180°. A marked pulse turns and arrives later through persistent cold receivers. Derive a gravitational delay or clock shift and bending from one source and geometry. The free field cone and programmed medium give different readings.
 
 An integer replay gives three 60° corners. A convex equatorial optical triangle around a positive spherical vacuum mass would have an angle deficit. The free chart cannot describe that entire cone by changing clocks alone. A separate mobile-source test suppresses the direct scattered signal of the specified passing beam faster than every inverse power of range. [Triangle](../row_27/phase_source/stationary/direct/triangle/NOTE.md) · [Mobile source](../row_27/phase_source/stationary/direct/NOTE.md) · [Pulse work](../row_26/vacuum_release/retarded/cold/region/disk/NOTE.md)
 

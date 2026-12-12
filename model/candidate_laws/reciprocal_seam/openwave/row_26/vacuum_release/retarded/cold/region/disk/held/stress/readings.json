@@ -1,0 +1,80 @@
+{
+  "bounds": {
+    "inputs": 37,
+    "faces": 61,
+    "independent_entries": 703,
+    "units_12_work_gram_trace": 1554
+  },
+  "central": {
+    "work": "7/2",
+    "spread": "7/6",
+    "pressure": [
+      [
+        "7/2",
+        "0"
+      ],
+      [
+        "0",
+        "7/2"
+      ]
+    ],
+    "support": [
+      [
+        "-7/2",
+        "0"
+      ],
+      [
+        "0",
+        "-7/2"
+      ]
+    ],
+    "miss_one_return": [
+      [
+        "5/12",
+        "0"
+      ],
+      [
+        "0",
+        "5/12"
+      ]
+    ],
+    "site_trace_fraction": "-5/21",
+    "electric_after_step": "26/9"
+  },
+  "off_axis": {
+    "work": "67/3",
+    "spread": "67/9",
+    "pressure": [
+      [
+        "67/3",
+        "0"
+      ],
+      [
+        "0",
+        "67/3"
+      ]
+    ],
+    "support": [
+      [
+        "-67/3",
+        "0"
+      ],
+      [
+        "0",
+        "-67/3"
+      ]
+    ],
+    "miss_one_return": [
+      [
+        "25/72",
+        "-7/72"
+      ],
+      [
+        "-1/36",
+        "35/72"
+      ]
+    ],
+    "site_trace_fraction": "-61/268",
+    "electric_after_step": "329/18"
+  }
+}

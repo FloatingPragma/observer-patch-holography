@@ -1,6 +1,12 @@
 # Row 26 · Newton limit
 
-**Partial on Reciprocal Seam · Expected 🚧.** Two disks recover the energy of a compact free pulse in the wave limit. For every electric stream supported on 61 faces, the wider cuts recover the energy from the phase advance within 3.41% on both finite charts. Identify the entropy and proper area at fixed volume for a weighed stationary source, including the stress and release map, or establish common attraction directly. Derive G without fitting.
+**Partial on Reciprocal Seam · Expected 🚧.** Returning currents hold a compact magnetic pattern. Two disks recover the free phase energy within 2.62% for every drive on 37 faces. A fixed receiver budget gives exact first-order entropy balance. Identify the balance at fixed proper volume, the total stress including supports and a common acceleration between weighed bodies. Derive G without fitting.
+
+On the central drive the stored work and the held phase magnitude are 3.5. Releasing the field gives phase energy 4.08267. A smooth drive reduces that difference to 0.34% at width 15. The holding current cancels the measured outward pressure. Changing the message budget changes the inferred area, and the free pilot fails a necessary volume test. [Capacity and volume](../row_26/vacuum_release/retarded/cold/region/disk/held/NOTE.md) · [Stationary source](../row_26/vacuum_release/retarded/cold/region/disk/held/loop/NOTE.md) · [Pressure](../row_26/vacuum_release/retarded/cold/region/disk/held/stress/NOTE.md) · [Same source and light](../row_27/phase_source/stationary/held/NOTE.md)
+
+### Free propagation
+
+Two disks recover the energy of a compact free pulse in the wave limit. For every electric stream supported on 61 faces, the wider cuts recover the energy from the phase advance within 3.41% on both finite charts. Identify the entropy and proper area at fixed volume for a weighed stationary source, including the stress and release map, or establish common attraction directly. Derive G without fitting.
 
 The entropy slope of a signed pulse is measurable when the observers lack the preparation label. The central magnetic history generates the radial disk comparisons in the smooth limit. A second test uses one disk at three times. The 6 and 12 pitch cuts miss the 5% diagnostic for some streams. The 8 and 16 pitch cuts pass it with the phase generator. The conserved local work gives different answers. The measured energy belongs to a spreading two-dimensional pulse. [Disk and history](../row_26/vacuum_release/retarded/cold/region/disk/NOTE.md) · [Interval energy](../row_26/vacuum_release/retarded/cold/source/diamond/line/NOTE.md) · [Rim comparisons](../row_26/vacuum_release/retarded/cold/region/rim/NOTE.md) · [Entire support](../row_26/vacuum_release/retarded/cold/region/disk/SUPPORT.md) · [Same pulse and light](../row_27/phase_source/stationary/direct/triangle/NOTE.md)
 
@@ -150,6 +156,8 @@ acceleration between the two preparations at `r` and at `2r`: `G_N ΔM_act/r²` 
 
 ## The chain
 
+The [coded survey](../row_26/vacuum_release/retarded/cold/region/disk/held/NOTE.md) saturates a receiver-count entropy bound to first order. The [finite implication](../row_26/vacuum_release/retarded/cold/region/disk/held/Capacity.lean) shows which radial delay relative to angular signals would preserve this balance at fixed proper volume. The free pilot gives zero for that comparison. Identifying the supporting matter and the proper survey remain separate premises of the Einstein implication.
+
 The [disk calculation](../row_26/vacuum_release/retarded/cold/region/disk/NOTE.md) gives a measured antecedent of the [two-radius theorem](../experiments/modular_monopole/Monopole.lean). It identifies regional energy for a free-field pulse in the radial wave limit. [Disk.lean](../row_26/vacuum_release/retarded/cold/region/disk/Disk.lean) checks moment cancellation including errors. The input to the Einstein implication is a statement about the entropy of the same proper regions at fixed volume, the spatial response and the ordinary stress. An expanding pulse on two-dimensional c5 charts supplies no static three-dimensional release map.
 
 On the tagged Level 202 birth, two exterior charge receivers weigh the original mean material energy from nine passive charge-arrival probabilities. A held complex mixture reads 77.24461–77.42250 contact units with clock transfer, beside 77.33183–77.33460 from separate local meter counts. The original material generator predicts $232/3$. An exterior colour probe distinguishes two sources with identical complete material-energy distributions. Its contact-dependent return gives no calibrated radial acceleration. [Two passive scales and a released guide](../row_26/passive_weighing/README.md)
@@ -291,6 +299,8 @@ None of the six gates is closed on the law's own matter.
 | G6: one coupling and vacuum for all material | PR-28 Partial, PR-15 Open | Exterior clocks and messages are unchanged by a source switch, and light is the same for every source on this law. No `η` of ordinary matter is read, since the area of G4 is not yet shown | Not addressed |
 
 ## The experiment
+
+**Omit one return.** The [seam momentum](../row_26/vacuum_release/retarded/cold/region/disk/held/stress/NOTE.md) predicts the spread in work. A [separate phase experiment](../row_26/vacuum_release/retarded/cold/region/disk/held/loop/NOTE.md) weighs the same hold. Two output budgets and a source label control test how the inferred area changes.
 
 **One pulse, two local energy estimates.** The [clock](../row_26/vacuum_release/retarded/cold/source/diamond/line/NOTE.md) and the [disk](../row_26/vacuum_release/retarded/cold/region/disk/NOTE.md) compare the same class of unsigned preparations, discarding the label of a signed displacement. With the label the conditional entropy response vanishes. A [test over every stream](../row_26/vacuum_release/retarded/cold/region/disk/SUPPORT.md) compares the local and spectral energy calibrations. [Rim comparisons](../row_26/vacuum_release/retarded/cold/region/rim/NOTE.md) test the missing boundary identification.
 
