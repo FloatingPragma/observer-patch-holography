@@ -1212,8 +1212,9 @@ same scalar. The rest direction and the six axial boosts of that theorem
 also read it, with weights $-59/32$ and $9/64$ and the sharp coefficient
 $43/16$, the value $1+3/(\Gamma^2-1)$ at their Lorentz factor $5/3$. The
 five readings fix the source of the lapse that released bodies and supported
-clocks follow. Light bending and delay also read the spatial metric, which
-needs the ten readings. The theorem is algebra on the three estimates: the
+clocks follow. Light bending and delay also read the spatial metric.
+Ten readings suffice in general. Static spherical symmetry permits the
+reduction in Theorem~\ref{thm:two-exterior-balances}. In all cases the
 proper regions, the stress and the coupling of a source enter as before.
 
 \subsection{Which parts are checked in Lean}
@@ -1788,6 +1789,63 @@ by positivity of its second moment.  None of the nested choices of
 the same three sectors can double the maximal positive inner deficit.
 A proper enclosing survey would need additional records or a different
 correspondence to these optical readings.
+
+\begin{theorem}[Two regional balances for a static spherical exterior]
+\label{thm:two-exterior-balances}
+Assume a common static spherical description with increasing area radius,
+$ds^2=-w\,dt^2+dr^2/f+r^2d\Omega^2$, $w,f>0$. Take zero cosmological term
+and a regular centre. Let the regional estimates converge in the rest
+direction through the source and in the exterior, and also in one
+radially moving direction throughout the connected exterior. The exterior
+has zero measured stress. With $d\ell=dr/\sqrt f$ and rest density $\rho$,
+put
+\[
+ M=\int_{\rm source}\rho\,\frac{dr}{d\ell}\,dV,\qquad
+ \mu=M/(4\eta).
+\]
+Then $f=1-2\mu/r$ and $w/f$ is constant outside. A probe released from
+rest records $a=-d^2r/d\tau^2=\mu/r^2$. If $\alpha$ is a direct ray's
+local angle to the outward marker and $\phi$ increases along the ray,
+\[
+ \frac{d(\phi+\alpha)}{d\phi}
+ =1-\sqrt f+\frac{ra}{\sqrt f}.
+\]
+Both readings have positive sign for positive $M$.
+\end{theorem}
+\begin{proof}
+The rest balance gives $2\eta[r(1-f)]'=4\pi r^2\rho$.
+Regularity removes the integration constant and $dV=4\pi r^2d\ell$.
+Write $R=r^2G_{\hat0\hat0}$ and $P=r^2G_{\hat r\hat r}$.
+Static symmetry removes the flux. A radial boost of rapidity $s\ne0$
+reads $(1+t)R+tP$ with $t=\sinh^2 s$. Both exterior balances vanish,
+so $P=f-1+rfw'/w=0$. Thus $(w/f)'=0$. The radial geodesic equation at
+rest gives $a=fw'/(2w)$. In the optical metric the circumferential radius
+is $u=r/\sqrt w$ and $d\sigma=dr/\sqrt{fw}$. Conservation of $u\sin\alpha$
+gives $d\alpha/d\phi=-du/d\sigma$, with continuity at an ordinary turn.
+The result follows. The finite residual of the acceleration satisfies
+$4\eta r^2a-M=2\eta r(1-f)-M+2\eta rP$.
+\end{proof}
+
+The \href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/openwave/experiments/static_exterior}{exterior checks}
+include the Lean derivation of the first integrals and the observer identities
+given the spherical contractions and propagation laws. Two directions are
+needed here at each exterior location. Two samples at different radii do
+not suffice. A constant clock rate on the same spatial geometry preserves
+the rest balance and removes the pull.
+
+On Reciprocal Seam, can the first arrivals on record clocks supply such
+an exterior? Equal clock rates on a positive-mass exterior put static
+stations on one sphere. With shortest direct paths in a spherical domain,
+travel time increases with angular separation, since reducing the angular
+sweep shortens the path. Four receivers compare returns from eight pairs of
+targets. On each of three enrollments around observer 59 and three around
+observer 22 the orders give all sixteen strict sign patterns on exchanging
+target labels. For unit directions $v_i$ and targets $p,q$, a preference
+for $p$ requires $v_i\cdot(p-q)>0$. Any linear dependence among the four
+directions contradicts the pattern matching the signs of its coefficients.
+Thus these first arrivals cannot have this interpretation, even allowing
+a fresh angular assignment on each enrollment. A different clock or a
+long-wave travel measurement requires its own test.
 
 \paragraph{Clocks, echoes and bearings around one source.}
 Outside a static source of active mass $M$, with $\mu=G_NM$ and
