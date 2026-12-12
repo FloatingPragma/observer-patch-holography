@@ -1,7 +1,7 @@
 {
   "schema": "oph.active_surface_inventory.v1",
   "generator": "tools/check_axiom_consistency.py --inventory",
-  "surface_count": 5520,
+  "surface_count": 5522,
   "entry_surfaces": [
     "README.md",
     "README_FR.md",
@@ -19437,6 +19437,16 @@
     },
     {
       "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/resonant/modular/balance/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/resonant/modular/capacity/README.md",
+      "glob": "model/**/*.md",
+      "allowlisted": false
+    },
+    {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/resonant/modular/stress/README.md",
       "glob": "model/**/*.md",
       "allowlisted": false
     },

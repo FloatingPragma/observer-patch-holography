@@ -61,6 +61,33 @@ The last two controls commute with $B$. They have identical charge populations a
 
 This is a local modular response to the energy governing the material motion and an equal conditional information loss in the same record. The [regional theorem](../../../../experiments/static_exterior/README.md) needs the ball-weighted action stress, its clock and length calibration and the change of independent proper area at fixed volume. An entropy derivative per internal exchange unit alone gives none of those calibrations. The kicks resolve internal motion. They do not translate the entire excitation relative to a surveyed station. Its invariant rest mass and the gravitational coupling remain open. The two echoes are a source meter. A common weak metric interpreted solely from the specified linear field response would miss the last row of the table.
 
+## How to conclude gravity without detecting the area change
+
+The [rest-frame theorem](../../../../../../../../Lean/ObserverPatchHolography/EinsteinBranch/SmallBall.lean) **derives** the contraction from fixed-volume stationarity and the stress identification on a matched small ball. Its third line is the small-ball geometric identity. No measurement of the contraction produced by the test source enters that proof. The [direct application](Transfer.lean) connects the derivatives above to the theorem and exposes the assumptions in its type.
+
+1. **Temporal stress.** The [contact calculation](stress/README.md) establishes a stronger identity than the total work sum. At fixed vacancy probabilities the entropy derivative follows the derivative of the material generator for *any* common set of contact weights. Unequal weights are resolved by independent kick measurements. When vacancy probabilities move, the observed extra load and outgoing terms are necessary. For the regional theorem the weights, clock conversion, field and support contributions must give the normalized ball stress in the observers' proper units. An exchange exposure alone does not fix that normalization.
+2. **Fixed-volume stationarity.** The full reference words saturate the five-outcome bound. An independent geometric interpretation of their completion counts would turn it into stationarity on proper balls. For example, suppose the proper area costs of the two and three continuations are additive on independent patches and ordered by lossless encoding. Let the ordinary binary patch have surplus area $a$. The [block proof](capacity/README.md) forces the ternary cost $b=a\log 3/\log 2$. Therefore at fixed volume $\delta A=(a-b)\sum_e\delta p_e$ and $\eta\delta A=-\delta S$ with $\eta=\log 2/a$. This is a sufficient structural route. The count alone does not establish the physical gluing or the ordering of proper patches.
+3. **Feed the tower.** For the same calibrated region set $C_\ell=4\pi\ell^4/15$. Geometry gives $\delta A=-C_\ell\delta G_{uu}$. With $\delta S=2\pi C_\ell\delta T_{uu}$, the relation is $\delta G_{uu}=8\pi G_N\delta T_{uu}$ and $G_N=a/(4\log 2)$. The theorem consumes no measured force. Applying the [static exterior result](../../../../experiments/static_exterior/README.md) also requires a calibrated mass integral and the required exterior frame comparisons. It predicts the range acceleration and clock and bearing records on that domain.
+
+The memory reserved by an apparatus is a useful control. With three slots physically reserved for both parities, the same five letters and the same measured work can coexist with constant reserved area. Counting reachable continuations distinguishes this reader from one counting installed slots. Establish which count, if either, represents the proper boundary by an independent structural argument or a calibration on ordinary material. The area change in the weighed experiment can lie below resolution.
+
+To check the composition from RER with the repository Lean project and mathlib available, run
+
+~~~sh
+root="$PWD"
+d="$root/model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/resonant/modular"
+cd Lean
+lake build ObserverPatchHolography.EinsteinBranch.SmallBall
+tmp=$(mktemp -d)
+mkdir -p "$tmp/capacity"
+export LEAN_PATH="$tmp:$(lake env printenv LEAN_PATH)"
+leanexe=$(lake env which lean)
+cd "$d"
+"$leanexe" -o "$tmp/Records.olean" Records.lean
+"$leanexe" -o "$tmp/capacity/Sandwich.olean" capacity/Sandwich.lean
+"$leanexe" -DwarningAsError=true Transfer.lean
+~~~
+
 [Three transition thermometers](balance/README.md) · [How much of a field record can neighbours recover?](aperture/README.md) · [Two exterior frequencies](../../../../row_27/phase_source/stationary/clock/README.md) · [Mass standards](../../mass_gravity/README.md)
 
 From RER with the sibling large-defect-collider checkout run
