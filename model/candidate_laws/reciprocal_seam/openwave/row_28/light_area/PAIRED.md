@@ -1,5 +1,7 @@
 # Can either receiver stand in for a whole-screen average?
 
+[Using the full port survey](../action_area/patch/FILTER.md) tightens the widest harmonic mean on faces 0 and 2 to 1.88130–1.88215. The same procedure on faces 15 and 16 gives 1.60978–1.61991, below the action bound from three transfers. The earlier intervals below use the short signals alone.
+
 **The same short-record filter gives different answers at two nearby receivers.** At widths 32 and 64 the intervals are disjoint at each receiver. At width 16, the slope correction even makes observer 0’s result negative. The finite statistic is signed. It cannot be read directly as a positive proper area at every site.
 
 The [24 electric returns](record.json) come from the [two balanced Level 202 launches](README.md) on the agreed aperture of the radius-3,000 and radius-7,904 cuts. This comparison reuses both records in full. It applies the [complete-sphere filters](../spectral_area/read.py) locally. The earlier positive difference of return probabilities is a separate statistic.

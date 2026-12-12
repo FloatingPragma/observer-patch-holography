@@ -1,5 +1,7 @@
 # One electric loop reads the area of the whole closed chart
 
+[An independent response measurement](gain/README.md) attains the predicted maximum on three local rims. The [clock comparison](gain/LINES.md) tests which phase or modular frequencies could realize a rate with that value.
+
 **Observer 0 can recover all 320 owner contributions on Level 2, including three owners whose home records never reach it.** A unit circulation on one six-sided face and 187 scalar readings suffice in exact arithmetic. The area returned by this comparison is 160 in face units. A control removing 1½ units elsewhere gives the same first three readings and then returns 158½. The reading is sensitive to the area rule.
 
 For the [two calibrated Level 202 circuits](../quantum_words/README.md), the first eight mean readings alone put a lower bound of **91.8995** on the total in the same units. On the full closed construction a finite identity fixes the response even beyond the sampled windows. With N = 20 × 4²⁰² supplied, the predicted missing fraction of a single unit loop is **2/N ≈ 2.42037 × 10⁻¹²³**. The measurement concerns the declared carrier. Establishing that fraction as the physical lapse deficit of the same observer is open.

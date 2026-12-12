@@ -1,5 +1,7 @@
 # Do two local optical readings agree with the action on those faces?
 
+[A tighter enclosure](patch/FILTER.md) puts the widest estimate on faces 0 and 2 above the five-path floor. [The same comparison on faces 15 and 16](patch/README.md) fails even with only three paths. The earlier bounds below retain their original inputs.
+
 **At filter widths 32 and 64, both readings are positive but together
 fall short by a factor greater than three.** The next pair of widths
 passes this necessary comparison. No conversion to seconds or Planck

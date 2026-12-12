@@ -1,5 +1,7 @@
 # Row 4 · Particle stability in free evolution
 
+**[Two appointments after one ordinary opening](joint_birth/paired/README.md)** · The full 26-pair detector has a uniform guarantee on matched copies one record apart. At least one reported joint lower bound exceeds 0.00060. The first measured response and the rotation law suffice under the stated error bounds. Independent rational elimination confirmed the calibration margin. A single wait can still miss the signal.
+
 **[What stays linked to the opening pair?](joint_birth/README.md)** Owners 1 and 3 let a pair form once on each copy. They compare their final charge or interference reading with electric reports from outside. Shuffling the trials leaves each side’s readings unchanged and removes the joint signal. The distant station and its neighbours pass 11 of 21 tests. A wider array of 26 pairs passes all 21. Under the exact clock and field rules the wider signal stays positive at every finite wait after opening, though it can become arbitrarily weak. The charge stays at home.
 
 **[Can local electric readings count a travelling quantum?](charge_release/electric_count/README.md)** On separate simulated Level 1 copies, 26 disjoint pairs compare electric products at four successive waits with a retained reference. After both selections, 0.07337% of preparations, the match with one travelling quantum and no other radiation exceeds 97.23%. Even without the separate phase calibration it exceeds 70.06%. Every net charge on a closed cut stays unchanged.

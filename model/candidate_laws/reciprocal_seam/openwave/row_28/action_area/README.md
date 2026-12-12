@@ -1,5 +1,7 @@
 # Can observers calibrate an area by comparing two actions?
 
+[Three transfers on loops 15 and 16](patch/README.md) now decide the widest wave comparison on that pair. [Ten paths](patch/record.json) strengthen the conditional area floor there to 2.12622 squared light ticks per owner.
+
 **Five Level 202 transfers recover the magnetic action on five faces.**
 The electric phases and the returning field changes together also bound
 area under a local Maxwell interpretation. The lower bound per owner

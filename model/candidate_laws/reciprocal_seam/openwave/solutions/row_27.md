@@ -1,6 +1,10 @@
 # Row 27 · Local metric effects
 
-**Partial on Reciprocal Seam · Expected 🚧.** A radial rate agrees with the magnetic shell within 0.12%. Turning the instrument by 60° more than doubles the inferred mass. An independent free pulse keeps its timing and bearing. Predict light bending and a clock shift or delay from one measured source and geometry, independent of a programmed medium.
+**Partial on Reciprocal Seam · Expected 🚧.** A marked pulse arrives later and tilts inward in both directions through a calibrated strip. A common response across the strip removes the tilt. The extended medium and the magnetic ruler disagree on which direction slows more. Show how the same source predicts a gravitational delay or clock shift and bending without supplying the effect through a programmed medium.
+
+Five receivers track the same packet at two waits. The phase delays are 1.349–1.357 times 10⁻⁸ paired comparisons per unit source and renewal rates. Moving the source across the path reverses the tilt. The pulse also changes shape. The schedule and calibration are supplied. [Packet](../row_27/phase_source/stationary/medium/dynamic/pilot/NOTE.md) · [Transparent comparison](../row_27/phase_source/stationary/medium/dynamic/NOTE.md) · [Metric test](../row_26/vacuum_release/retarded/cold/region/NOTE.md)
+
+A radial rate agrees with the magnetic shell within 0.12%. Turning the instrument by 60° more than doubles the inferred mass. An independent free pulse keeps its timing and bearing. Predict light bending and a clock shift or delay from one measured source and geometry, independent of a programmed medium.
 
 The radial rate and magnetic survey reuse one variance. The two inferred lengths are 0.004018 and 0.009458 for the radial and rotated rate. On fixed faces with paired counts as coordinate time the free signal excludes their interpretation as one static positive mass metric. A separate equilibrium ring cancels the leading slowing. [Two hands and the pulse](../row_26/vacuum_release/retarded/cold/ticks/NOTE.md) · [Lean implication](../row_26/vacuum_release/retarded/cold/Cold.lean) · [Magnetic survey](../row_26/vacuum_release/retarded/cold/dual/NOTE.md) · [Equilibrium light test](../row_27/phase_source/stationary/medium/passive/NOTE.md)
 

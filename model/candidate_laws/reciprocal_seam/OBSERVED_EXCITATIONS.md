@@ -1,5 +1,7 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+**[Two appointments after one ordinary opening](openwave/row_04/joint_birth/paired/README.md)** · The full 26-pair detector has a uniform guarantee on matched copies one record apart. At least one reported joint lower bound exceeds 0.00060. The first measured response and the rotation law suffice under the stated error bounds. Independent rational elimination confirmed the calibration margin. A single wait can still miss the signal.
+
 ## Free comparisons and the cost of a controlled split
 
 [Four simulated comparisons with controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/released-tests.json)
