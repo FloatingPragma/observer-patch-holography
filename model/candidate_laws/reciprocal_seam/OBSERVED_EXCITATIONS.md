@@ -1,5 +1,17 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+## Reception, three identities and two work controls
+
+[Four simulated comparisons with controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/terminal-comparisons.json)
+
+* [04 · Can two pairs catch a quantum signal?](openwave/row_04/capture/README.md) Two pairs open at different times and finish together. They can keep a quantum correlation with the source after discarding the radiation. On this apparatus a head start of one record suffices. Opening together always allows a classical explanation. At delay 43 the pairs also pass when all eight local flag combinations count. The stations compare records afterwards. No sender result guides the receivers. Radiation between fixed charges explains the result.
+
+* [13 · Can observers follow the same three groups?](openwave/row_13/released_colours/README.md) Two colour settings identify the same three groups as the charge readings after the drive stops. An outside controller can then separate one group and keep the identity test intact. With return −2, 82.96% of the full positive preparation can reach the chosen destination within each branch’s starting mean field energy. Less than 0.07% of the neutral preparation can. This leaves the controller’s cost and free stability open.
+
+* [14 · Which receiver gets energy from the conversion?](openwave/row_14/separated_clock/README.md) A meter can gain energy when the neutral group changes into the positive group and its partner. Only 28 of 382,480 layouts give a positive mean at full preparation. Moving the receiver from 78 to 76 reverses the sign. Even after removing the measured interaction, two ways of grouping the same charges pass the same colour test and give opposite signs. The meter reads the whole conversion. The isolated rest masses remain unresolved.
+
+* [23 · Does the price change with wavelength?](openwave/row_23/crossed_price/README.md) With two controlled returns, changing how long a visitor waits on each side changes its next payment from 0.006944 to 0.131915. Keeping a private record of the intermediate charge gives 0.069444 in both schedules. Changing the incoming wave affects the approach. All 1,677 circulating modes have zero response on the crossing itself. The timing effect alone cannot establish a change in the interaction strength.
+
 **[Two appointments after one ordinary opening](openwave/row_04/joint_birth/paired/README.md)** · The full 26-pair detector has a uniform guarantee on matched copies one record apart. At least one reported joint lower bound exceeds 0.00060. The first measured response and the rotation law suffice under the stated error bounds. Independent rational elimination confirmed the calibration margin. A single wait can still miss the signal.
 
 ## Free comparisons and the cost of a controlled split

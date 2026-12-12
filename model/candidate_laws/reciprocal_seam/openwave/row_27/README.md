@@ -1,6 +1,12 @@
 # Can a switched source delay or deflect another observer’s signal?
 
-**Partial on Reciprocal Seam · Expected 🚧.** A marked pulse arrives later and tilts inward in both directions through a calibrated strip. A common response across the strip removes the tilt. The extended medium and the magnetic ruler disagree on which direction slows more. Show how the same source predicts a gravitational delay or clock shift and bending without supplying the effect through a programmed medium.
+**Partial on Reciprocal Seam · Expected 🚧.** A marked pulse arrives later and turns inward through persistent cold receivers. Two material lines account for both bands. The original clock line keeps its rate to first order. Derive the delay or clock shift and the bending from one gravitational geometry. Explain the exterior response independently of the programmed medium.
+
+A single cold receiver at each occupied site suffices in the thin-row limit. A two-band check predicts the held arrival. On one local clock a single reflection changes strength only. Overlapping echoes can give both effects and reverse them when the rows are interchanged. A null rate shift is a control. A gravitational delay alone alongside bending would meet the timing clause. [Transmitted packet](../row_27/phase_source/stationary/medium/autonomous/flight/NOTE.md) · [Persistent receiver](../row_27/phase_source/stationary/medium/autonomous/NOTE.md) · [Local clock](../row_27/phase_source/stationary/medium/autonomous/clock/NOTE.md) · [Two bands](../row_27/phase_source/stationary/medium/autonomous/dispersion/NOTE.md) · [Calibrated lines](../row_27/phase_source/stationary/medium/autonomous/dispersion/calibrated/NOTE.md) · [Echo](../row_27/phase_source/stationary/medium/autonomous/flight/echo/NOTE.md)
+
+### Earlier comparisons
+
+A marked pulse arrives later and tilts inward in both directions through a calibrated strip. A common response across the strip removes the tilt. The extended medium and the magnetic ruler disagree on which direction slows more. Show how the same source predicts a gravitational delay or clock shift and bending without supplying the effect through a programmed medium.
 
 Five receivers track the same packet at two waits. The phase delays are 1.349–1.357 times 10⁻⁸ paired comparisons per unit source and renewal rates. Moving the source across the path reverses the tilt. The pulse also changes shape. The schedule and calibration are supplied. [Packet](../row_27/phase_source/stationary/medium/dynamic/pilot/NOTE.md) · [Transparent comparison](../row_27/phase_source/stationary/medium/dynamic/NOTE.md) · [Metric test](../row_26/vacuum_release/retarded/cold/region/NOTE.md)
 

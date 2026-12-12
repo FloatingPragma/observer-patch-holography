@@ -1,5 +1,7 @@
 # Row 13 · Can three quark-like constituents bind?
 
+**[Can observers follow the same three groups?](released_colours/README.md)** Two colour settings identify the same three groups as the charge readings after the drive stops. An outside controller can then separate one group and keep the identity test intact. With return −2, 82.96% of the full positive preparation can reach the chosen destination within each branch’s starting mean field energy. Less than 0.07% of the neutral preparation can. This leaves the controller’s cost and free stability open.
+
 **[What does the controller remember?](work_record/README.md)** At equal net field work the joint score stays at most seven on every disconnected placement of either prepared launch. A supplied register balancing only the mean allows a selected positive split above 7.000006. It occurs on 4.5126% of trials after a start signal.
 
 **[Can the launch reach a silent split?](silent_exit/README.md)** On Level 1, 3 of 81 disclosed neutral records reach a different silent split by booked moves and a wait of 5,202. Every move stays below the launch field work. All 34 local comparisons across the split stay silent. An exterior path restores a signal. No positive record qualifies for these endpoints and final transfer rule.

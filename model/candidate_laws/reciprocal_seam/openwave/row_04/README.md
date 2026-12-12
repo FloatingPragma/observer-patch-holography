@@ -1,5 +1,7 @@
 # Row 4 · Particle stability in free evolution
 
+**[Can two pairs catch a quantum signal?](capture/README.md)** Two pairs open at different times and finish together. They can keep a quantum correlation with the source after discarding the radiation. On this apparatus a head start of one record suffices. Opening together always allows a classical explanation. At delay 43 the pairs also pass when all eight local flag combinations count. The stations compare records afterwards. No sender result guides the receivers. Radiation between fixed charges explains the result.
+
 **[Two appointments after one ordinary opening](joint_birth/paired/README.md)** · The full 26-pair detector has a uniform guarantee on matched copies one record apart. At least one reported joint lower bound exceeds 0.00060. The first measured response and the rotation law suffice under the stated error bounds. Independent rational elimination confirmed the calibration margin. A single wait can still miss the signal.
 
 **[What stays linked to the opening pair?](joint_birth/README.md)** Owners 1 and 3 let a pair form once on each copy. They compare their final charge or interference reading with electric reports from outside. Shuffling the trials leaves each side’s readings unchanged and removes the joint signal. The distant station and its neighbours pass 11 of 21 tests. A wider array of 26 pairs passes all 21. Under the exact clock and field rules the wider signal stays positive at every finite wait after opening, though it can become arbitrarily weak. The charge stays at home.
