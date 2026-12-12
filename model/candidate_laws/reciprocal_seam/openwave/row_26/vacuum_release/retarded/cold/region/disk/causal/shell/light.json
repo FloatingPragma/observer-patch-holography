@@ -1,0 +1,180 @@
+{
+  "radius": 12.0,
+  "impact": 6.0,
+  "blank": {
+    "out_clock": 20.78460969082651,
+    "out_emitter": 0.5235987755983,
+    "out_receiver": 0.5235987755983,
+    "out_bend": 8.881784197001252e-16,
+    "out_log_frequency": 0.0,
+    "back_clock": 20.78460969082652,
+    "back_emitter": 0.5235987755982998,
+    "back_receiver": 0.5235987755982999,
+    "back_bend": 8.881784197001252e-16,
+    "back_log_frequency": 0.0,
+    "round_clock": 41.56921938165303
+  },
+  "eps": 0.0009765625,
+  "constant": {
+    "kernel": {
+      "out_clock": 1.8037299725615124,
+      "out_emitter": 0.28867513459481287,
+      "out_receiver": 0.28867513459481287,
+      "out_bend": 0.5773502691896257,
+      "out_log_frequency": -0.0,
+      "back_clock": 1.8037299725615124,
+      "back_emitter": 0.28867513459481287,
+      "back_receiver": 0.28867513459481287,
+      "back_bend": 0.5773502691896257,
+      "back_log_frequency": -0.0,
+      "round_clock": 3.6074599451230247
+    },
+    "coarse": {
+      "out_clock": 1.803730063536932,
+      "out_emitter": 0.28867518619699695,
+      "out_receiver": 0.28867518619699695,
+      "out_bend": 0.5773503723939939,
+      "out_log_frequency": 0.0,
+      "back_clock": 1.8037300635005522,
+      "back_emitter": 0.2886751861965422,
+      "back_receiver": 0.28867518619671273,
+      "back_bend": 0.5773503723939939,
+      "back_log_frequency": 0.0,
+      "round_clock": 3.607460127037484
+    },
+    "fine": {
+      "out_clock": 1.8037299782517948,
+      "out_emitter": 0.28867513782029164,
+      "out_receiver": 0.28867513782029164,
+      "out_bend": 0.5773502756383095,
+      "out_log_frequency": 0.0,
+      "back_clock": 1.8037299782663467,
+      "back_emitter": 0.28867513781938214,
+      "back_receiver": 0.28867513781915477,
+      "back_bend": 0.5773502756419475,
+      "back_log_frequency": 0.0,
+      "round_clock": 3.6074599565181416
+    },
+    "extrapolated": {
+      "out_clock": 1.803729972566119,
+      "out_emitter": 0.28867513459517796,
+      "out_receiver": 0.28867513459517796,
+      "out_bend": 0.5773502691879305,
+      "out_log_frequency": 0.0,
+      "back_clock": 1.8037299725840663,
+      "back_emitter": 0.28867513459423816,
+      "back_receiver": 0.28867513459398425,
+      "back_bend": 0.5773502691918111,
+      "back_log_frequency": 0.0,
+      "round_clock": 3.607459945150185
+    }
+  },
+  "moving": {
+    "kernel": {
+      "out_clock": 1.8010678957113504,
+      "out_emitter": 0.29918919560059887,
+      "out_receiver": 0.2983494688294705,
+      "out_bend": 0.5975386644300694,
+      "out_log_frequency": 0.0014544494320701123,
+      "back_clock": 1.800355939528312,
+      "back_emitter": 0.3013109150730416,
+      "back_receiver": 0.30162701227318967,
+      "back_bend": 0.6029379273462313,
+      "back_log_frequency": -0.0005474964107866909,
+      "round_clock": 3.6014238352396624
+    },
+    "coarse": {
+      "out_clock": 1.801068087148451,
+      "out_emitter": 0.2991892669454046,
+      "out_receiver": 0.29834949994233284,
+      "out_bend": 0.5975387668877374,
+      "out_log_frequency": 0.0014545754714497677,
+      "back_clock": 1.8003558290583896,
+      "back_emitter": 0.3013109765956301,
+      "back_receiver": 0.30162682218372083,
+      "back_bend": 0.6029377987788394,
+      "back_log_frequency": -0.0005470765933017849,
+      "round_clock": 3.6014239162032027
+    },
+    "fine": {
+      "out_clock": 1.8010679078288376,
+      "out_emitter": 0.29918920006002736,
+      "out_receiver": 0.29834947077506513,
+      "out_bend": 0.5975386708350925,
+      "out_log_frequency": 0.0014544573104310395,
+      "back_clock": 1.8003559327044059,
+      "back_emitter": 0.3013109189184888,
+      "back_receiver": 0.3016270003925001,
+      "back_bend": 0.6029379193105342,
+      "back_log_frequency": -0.0005474701710097532,
+      "round_clock": 3.6014238405332435
+    },
+    "extrapolated": {
+      "out_clock": 1.8010678958741968,
+      "out_emitter": 0.2991891956010022,
+      "out_receiver": 0.2983494688305806,
+      "out_bend": 0.5975386644315829,
+      "out_log_frequency": 0.001454449433029791,
+      "back_clock": 1.8003559396141402,
+      "back_emitter": 0.30131091507334606,
+      "back_receiver": 0.3016270122730854,
+      "back_bend": 0.6029379273459805,
+      "back_log_frequency": -0.0005474964095236178,
+      "round_clock": 3.6014238354885797
+    }
+  },
+  "negative": {
+    "kernel": {
+      "out_clock": -1.8010678957113504,
+      "out_emitter": -0.29918919560059887,
+      "out_receiver": -0.2983494688294705,
+      "out_bend": -0.5975386644300694,
+      "out_log_frequency": -0.0014544494320701123,
+      "back_clock": -1.800355939528312,
+      "back_emitter": -0.3013109150730416,
+      "back_receiver": -0.30162701227318967,
+      "back_bend": -0.6029379273462313,
+      "back_log_frequency": 0.0005474964107866909,
+      "round_clock": -3.6014238352396624
+    },
+    "coarse": {
+      "out_clock": -1.801068087148451,
+      "out_emitter": -0.2991892669454046,
+      "out_receiver": -0.29834949994233284,
+      "out_bend": -0.5975387668877374,
+      "out_log_frequency": -0.0014545754714497677,
+      "back_clock": -1.8003558290583896,
+      "back_emitter": -0.3013109765956301,
+      "back_receiver": -0.30162682218372083,
+      "back_bend": -0.6029377987788394,
+      "back_log_frequency": 0.0005470765933017849,
+      "round_clock": -3.6014239162032027
+    },
+    "fine": {
+      "out_clock": -1.8010679078288376,
+      "out_emitter": -0.29918920006002736,
+      "out_receiver": -0.29834947077506513,
+      "out_bend": -0.5975386708350925,
+      "out_log_frequency": -0.0014544573104310395,
+      "back_clock": -1.8003559327044059,
+      "back_emitter": -0.3013109189184888,
+      "back_receiver": -0.3016270003925001,
+      "back_bend": -0.6029379193105342,
+      "back_log_frequency": 0.0005474701710097532,
+      "round_clock": -3.6014238405332435
+    },
+    "extrapolated": {
+      "out_clock": -1.8010678958741968,
+      "out_emitter": -0.2991891956010022,
+      "out_receiver": -0.2983494688305806,
+      "out_bend": -0.5975386644315829,
+      "out_log_frequency": -0.001454449433029791,
+      "back_clock": -1.8003559396141402,
+      "back_emitter": -0.30131091507334606,
+      "back_receiver": -0.3016270122730854,
+      "back_bend": -0.6029379273459805,
+      "back_log_frequency": 0.0005474964095236178,
+      "round_clock": -3.6014238354885797
+    }
+  }
+}

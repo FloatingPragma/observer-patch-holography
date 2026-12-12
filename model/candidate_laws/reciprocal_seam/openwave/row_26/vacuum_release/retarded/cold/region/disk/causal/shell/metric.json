@@ -1,0 +1,42 @@
+{
+  "polynomial": {
+    "energy": "2*R**3",
+    "boundary": "2*R**3*(q - 1)",
+    "integrated_trace": "2*R**3*(q - 1)",
+    "survey": "2*R**5/5",
+    "coordinate": "-R*(q + 1)",
+    "released": "-R*q",
+    "static_shortcut": "-R*q"
+  },
+  "gauge": {
+    "energy": "0",
+    "boundary": "0",
+    "integrated_trace": "0",
+    "survey": "0",
+    "coordinate": "-R",
+    "released": "0",
+    "static_shortcut": "0"
+  },
+  "tilted": {
+    "rest": "15",
+    "plus": "3*(659 + 720*sqrt(3))/64",
+    "minus": "-3*(-659 + 720*sqrt(3))/64",
+    "normal": "-621/64",
+    "one_boost": "9*(-69 + 80*sqrt(3))/64"
+  },
+  "interior": {
+    "energy": "2",
+    "boundary": "2*(b - 1)",
+    "integrated_trace": "2*(105*b - 137)/105",
+    "survey": "2*(16*t**2 + 21)/105",
+    "coordinate": "-b",
+    "released": "-b",
+    "static_shortcut": "-(105*b - 32)/105"
+  },
+  "exterior": {
+    "survey": "(105*R**2 + 32*t**2 - 63)/105",
+    "energy": "2",
+    "boundary": "2*(b - 1)",
+    "released": "-b/R**2"
+  }
+}
