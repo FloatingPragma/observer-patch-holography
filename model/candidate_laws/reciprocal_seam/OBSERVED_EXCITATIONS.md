@@ -36,6 +36,11 @@
 
 **[27 · Which way did the signal travel?](openwave/row_27/catalogue_link/geometry/six/optical/NOTE.md)** After removing station filters, six exchange contacts resolve two independent later responses. The first arrivals and the comparison with stored work give no change in a direct bearing.
 
+## Can clocks and message budgets identify the gravitational response?
+
+* **26 · Partial, expected 🚧.** A [restored sender](openwave/row_26/catalogue_source/transfer/joint/NOTE.md) balances entropy and capacity on two nested records. Their slope difference stays below 0.00060 for stationary pulse mixtures, below the required 0.00083 at one count of separation. A [timing control](openwave/row_26/catalogue_source/transfer/joint/phase/NOTE.md) preserves the sign of the field price. [Opening the neighbours](openwave/row_26/catalogue_source/transfer/support/NOTE.md) preserves the prepared agreement for just two readings. [Eight steps](openwave/row_26/catalogue_source/transfer/support/leak/NOTE.md) test confinement. Proper area and stress, free attraction and unfitted strength remain open.
+* **27 · Partial, expected 🚧.** The [pilot](openwave/row_27/catalogue_link/geometry/transfer/NOTE.md) separates detector offsets from signed responses. [Two clocks](openwave/row_27/catalogue_link/geometry/transfer/clock/NOTE.md) accumulate an additional 1/84 radian and zero between the same received marks. Matching the charge placements removes both differences while preserving the excess field energy. Electrical work explains this comparison. A gravitational clock shift or delay and a calibrated bearing remain open.
+
 ## What does one more observer report settle?
 
 [Simulated detector readings and controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
