@@ -1,5 +1,11 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+## Can the neighbours reject a substitute?
+
+[Boundary and phase readings](https://ldc.floatingpragma.ai/LSS/data/observer-readings/private-cut.json)
+
+* [13 and 14 · Can a fresh replacement fool both readers?](openwave/row_13/collective_charge/private_cut/README.md) Privately change the two opening phases on fresh copies. Seven neighbours report eight boundary readings. Each endpoint must hold a single, with one upper and one lower per pair. At count 131 the predicted signs certify at least 90.8% recovery of each charge pattern without a work assumption. A driven colour move fails the boundary sum, missing neutral members fail the load check and a fresh copy misses the private phases. This requires a common response with no access to the settings except through the prepared signal. Recovery at an appointment leaves earlier separation and return possible.
+
 ## Which records separate the alternatives?
 
 [Simulations and controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)

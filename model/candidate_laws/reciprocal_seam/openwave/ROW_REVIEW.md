@@ -1,5 +1,9 @@
 # What the 31 OpenWave grades measure
 
+## Can the same charge test work with an unknown drive?
+
+**13 · Partial, expected ⚠️.** [Private phases and a boundary sum](row_13/collective_charge/private_cut/README.md) replace the conservation and stationary-store assumptions for recovery at a terminal appointment. An independent inversion of the 32 calculated products at count 131 confirms both correlations. Checking the charge of each pair alone misses a double beside a vacancy. The individual load tests, common channel and privacy matter. A parity mark remains invisible. A positive unrestricted cost of separating the groups is unproved. **14 remains Partial, expected 🚧.** This comparison can identify the groups used for a price measurement. It gives no neutral work calibration.
+
 ## What changes when the other charges are hidden?
 
 * **04 · Demonstrated on radiation, expected ⚠️.** [All attempts of a strict opening](row_04/whole_opening/README.md) give at least 98.80% joint agreement in simulation. Independent quadrature and propagation checked all 410 signs. The direct inequality excludes separability in all 369 positive-age comparisons using the full exchange convention. The readout needs the calibrated voltage and rotation. The addresses remain fixed.
