@@ -12,6 +12,7 @@ The common electric release is `20261203-electric-seams-v1`. Each link gives the
 
 | Measurement | Result | Scope |
 |---|---|---|
+| [Changing the pattern](../ring_reference/walls/README.md) | Five neighbouring owners detect opposite unit charges at the boundaries | The same price occurs with two and four boundaries. The additive weak current differs from the single’s. |
 | [Two moves](../ring_reference/copies/README.md) | Mean release 1/24 and 1/12 independently, 7/52 together with two extra paths | Both sides already hold the lower. An intact double gives the same electric change. |
 | [Opposite ring charges](../ring_reference/README.md) | Both interiors gain 1/24 on the restricted placement | A lower at the entrance erases one gain. |
 | [Charge phase and recoil](../charge_echo/README.md) | The pointer returns exactly for all ordinary waits | Deliberately moving the charge changes the answer. A collective mode could carry other readings. |

@@ -2,6 +2,8 @@
 
 **Open · expected 🚧.** The [catalogue experiment](../row_02/catalogue_balance/README.md) identifies a negative weak single after a booked transfer. Local probes distinguish one arrival from two even when the two final route readings agree exactly. The energy of the route alone gives no rest energy. The electron, muon and tau labels predict the same records here.
 
+[Four ordinary openings](../row_02/ring_reference/walls/README.md) produce local charges of both signs where neighbouring outcomes differ. Moving a negative boundary through three positions costs the same 27/704 above the uniform pattern. Four boundaries can cost the same as two. The price follows the response between openings.
+
 [Two independent moves](../row_02/ring_reference/copies/README.md) release exactly twice the mean field energy of one, 1/12 against 1/24. When two more paths connect the rings, observer 1553752996 sees a response to the first move that predicts the new joint reading of 7/52. This prices relocation. One negative single is present per ring in all four outcomes. [Charging the rings](../row_02/ring_reference/README.md) gives opposite signs with equal local costs only while the entrances stay neutral.
 
 [Checking recoil](../row_02/charge_echo/README.md) at 1553752664 gives an unchanged pointer throughout ordinary waits. A booked exchange changes it. [Comparing the double with its products](../row_02/coherent_reference/split/README.md) can detect a relative phase, including one due to the recorder. Neither reading fixes the price of a single above vacancy.

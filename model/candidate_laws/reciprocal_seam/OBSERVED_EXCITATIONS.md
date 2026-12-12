@@ -286,6 +286,8 @@ At footprint 79044661257994 the original partner selects a lower input and obser
 
 [Four disjoint pairs](openwave/row_02/catalogue_balance/LISTENERS.md) reconstruct three charge transfers and check one further reading on the Level 202 charged lead. The same field changes accompany different numbers of negative singles. On [eleven other preparations](openwave/row_02/catalogue_balance/CROSSCHECK.md) the inferred source predicts the later booked receiver’s sign in all eleven cases.
 
+[Four ordinary openings](openwave/row_02/ring_reference/walls/README.md) produce local charges of both signs where neighbouring outcomes differ. Moving a negative boundary through three positions costs the same 27/704 above the uniform pattern. Four boundaries can cost the same as two. The price follows the response between openings.
+
 [Two independent moves](openwave/row_02/ring_reference/copies/README.md) release exactly twice the mean field energy of one, 1/12 against 1/24. When two more paths connect the rings, observer 1553752996 sees a response to the first move that predicts the new joint reading of 7/52. This prices relocation. One negative single is present per ring in all four outcomes. [Charging the rings](openwave/row_02/ring_reference/README.md) gives opposite signs with equal local costs only while the entrances stay neutral.
 
 [Checking recoil](openwave/row_02/charge_echo/README.md) at 1553752664 gives an unchanged pointer throughout ordinary waits. A booked exchange changes it. [Comparing the double with its products](openwave/row_02/coherent_reference/split/README.md) can detect a relative phase, including one due to the recorder. Neither reading fixes the price of a single above vacancy.
