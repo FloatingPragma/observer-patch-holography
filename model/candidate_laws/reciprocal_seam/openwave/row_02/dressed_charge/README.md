@@ -1,5 +1,7 @@
 # What the observer's scale reads with the electric field attached
 
+**One localized negative activation costs 0.24999877 to 0.25000132 above storage.** On Level 4 replicas, [observers 10 and 154](FRAME_SCALE.md) measure two together at 0.49999838 to 0.50000179. An [independent loading experiment](FRAME_SHARP.md) starts at one address without preparing the stationary wave. The [open detector](FRAME_ESCAPE.md) admits exactly one persistent line per arm at unit gain. All five lower lines reach the exit. These results use a neutral clock and a supplied charged store.
+
 **At three strict services the [pair scale](PAIR_SCALE.md) measures the joint excess against the apparatus before birth.** The receivers obtain 3.06199146, 3.12746217 and 3.16916640 in neutral exchange units with zero free photons. After accounting for the field between the junctions, all three give 1.50. The [local field meter](PAIR_RADIATION.md) also works while the emitted light is present. It needs two earlier readings on each seam used to separate the pair.
 
 **Three moving readings predict the frequency of a stationary charge relative to its band centre.** On a 66-site arm, the predicted interval at unit gain is 0.041428 to 0.041908. A separate nine-site clock reads 0.04166644 to 0.04166684. The [full comparison](BAND_EDGE.md) accounts for every line, including the two end modes. [Preparing the measured cuts from zero field](NATIVE_ARM.md) preserves the frequency differences. [Signed displacement](CURRENT.md) independently measures the inertia. [Two charges and a filled arm](FILLING.md) test whether the same spectrum describes the medium.
@@ -9,6 +11,12 @@
 **OW-02 and SM-e are open. HOLD for submission.** The parked reference already contains the charged stock. The pair comparison uses a vacant domain next to a filled domain. Their opposite load changes cancel any common single-stock contribution. No laboratory mass or 511 keV conversion enters these experiments.
 
 ## Which records distinguish the possibilities?
+
+**Turning the charged line.** An [orientation test on thirty positions](FRAME_TURNS.md) retains charge and measures the slow spin-half angle ratio 2.618. The positions are supplied as a direction reference. [Thirty stationary lines](FRAME_ARMS.md) preserve this response at a common energy. [Thirty pairs on the open path](FRAME_DIMERS.md) lose at least 1.49% of it in one comparison when the contacts between pairs reopen.
+
+**Inserting a second charge.** On the same [stationary lines with a neutral register](FRAME_EXCHANGE.md), two receivers see an exclusion zero and an exchange minus. Changing only the [neutral word preparation](FRAME_NEUTRAL.md) switches both tests while leaving the energy unchanged.
+
+**Pushing the selected charge.** With the exit closed, an [electric increment](FRAME_INERTIA.md) gives zero mean work on the original standing wave. Its signed work distribution independently detects 1/24. The moving preparation gives a small-gradient inertia of 5/96 in clock and pitch units. The outgoing energy spread exceeds the mean increment by more than a factor of fifty at the three weak settings.
 
 **A direct recoil test.** On the vacancy guide, [an electric push and its double](RECOIL_CLOCK.md) compare energy gains of both members of the same strict pair. All three settings recover 1/24 using the neutral energy as a momentum reference. The reference fails a separate test of whether two pushes add.
 
@@ -75,6 +83,15 @@ python -B -W error -m "$pkg.lit_guide"
 python -B -W error -m "$pkg.load_balance"
 python -B -W error -m "$pkg.moving_clock"
 python -B -W error -m "$pkg.recoil_clock"
+python -B -W error -m "$pkg.frame_turns"
+python -B -W error -m "$pkg.frame_dimers"
+python -B -W error -m "$pkg.frame_arms"
+python -B -W error -m "$pkg.frame_neutral"
+python -B -W error -m "$pkg.frame_exchange"
+python -B -W error -m "$pkg.frame_inertia"
+python -B -W error -m "$pkg.frame_escape"
+python -B -W error -m "$pkg.frame_sharp"
+python -B -W error -m "$pkg.frame_scale"
 python -B -W error -m "$pkg.weigh" --archive "$ARCHIVE" --collider "$COLLIDER" --verify
 python -B -W error -m "$pkg.echo" --verify
 python -B -W error -m "$pkg.path_clock" --verify

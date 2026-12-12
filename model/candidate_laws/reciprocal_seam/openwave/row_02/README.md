@@ -1,5 +1,7 @@
 # Row 2 · Weighing a localized charged component
 
+On Level 4 replicas, observers 10 and 154 [weigh a negative activation](dressed_charge/FRAME_SCALE.md) at 0.24999877 to 0.25000132 above its parked reference and two at 0.49999838 to 0.50000179. A [sharp charge at the entrance](dressed_charge/FRAME_SHARP.md) gives the same result without a shaped launch. At unit gain the [open exit](dressed_charge/FRAME_ESCAPE.md) distinguishes the line from every lower competitor. The [exchange sign](dressed_charge/FRAME_EXCHANGE.md) changes with the neutral preparation. Identifying a free electron and establishing its rest reference remain open.
+
 On the full Level 4 field, [three pair measurements](dressed_charge/PAIR_SCALE.md) compare a charged pair with the apparatus before birth. Their stationary excesses vary with the connecting field. Subtracting the independently measured field between the junctions leaves **1.50** on each replica. The experiment leaves the division of the absolute energy between the two signs open.
 
 Three moving lines on 66 Level 4 contacts predict the stationary frequency of a held charge on nine different sites. The [clock comparison](dressed_charge/BAND_EDGE.md) gives **0.04166644 to 0.04166684** above the spectral centre. A separate [signed motion test](dressed_charge/CURRENT.md) measures the inertia of the charge on the guide. The same charge also has lower lines, and the [filled arm](dressed_charge/FILLING.md) fails the independent-band prediction. These are replica experiments on the registered contacts.

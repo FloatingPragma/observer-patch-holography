@@ -254,6 +254,15 @@ jobs:
           python -B -W error -m "$pkg.load_balance"
           python -B -W error -m "$pkg.moving_clock"
           python -B -W error -m "$pkg.recoil_clock"
+          python -B -W error -m "$pkg.frame_turns"
+          python -B -W error -m "$pkg.frame_dimers"
+          python -B -W error -m "$pkg.frame_arms"
+          python -B -W error -m "$pkg.frame_neutral"
+          python -B -W error -m "$pkg.frame_exchange"
+          python -B -W error -m "$pkg.frame_inertia"
+          python -B -W error -m "$pkg.frame_escape"
+          python -B -W error -m "$pkg.frame_sharp"
+          python -B -W error -m "$pkg.frame_scale"
           python -B -W error -m "$pkg.weigh" --verify \
             --archive "$RUNNER_TEMP/charged-area-release" --collider .ci/dressed-charge
       - name: Time the charged returns and reproduce both remote field tests
