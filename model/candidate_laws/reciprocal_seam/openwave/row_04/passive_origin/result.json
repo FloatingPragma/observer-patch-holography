@@ -1,0 +1,183 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "filter_sha256": "11421821261d58b4b150ca1465ba2442f362485a7ba44c0dddaeac0f80e40a35",
+  "design_sha256": "29d5275a2055d7669fb7bcf0710b583a6d985e1da5960b47884a8b668ab308fd",
+  "receiver": [
+    52,
+    56
+  ],
+  "waits": [
+    0,
+    1,
+    13,
+    150,
+    151,
+    1024
+  ],
+  "source_sign_error": 0.003,
+  "phase_error": 0.005,
+  "calibration_trials": 1421540,
+  "late_pointer_sd": 0.01,
+  "detector_sign_error": 0.000363,
+  "empty_sign": 0.5,
+  "records": [
+    {
+      "owners": [
+        1,
+        3
+      ],
+      "placements": 76076,
+      "extrema": [
+        {
+          "guards": [
+            18,
+            25,
+            28
+          ],
+          "steady": -0.2895700404,
+          "phase": -0.0672461089,
+          "blank_quarter": 0.4665675757
+        },
+        {
+          "guards": [
+            0,
+            12,
+            16
+          ],
+          "steady": -2.0054443122,
+          "phase": 0.0280802396,
+          "blank_quarter": 0.5139692088
+        }
+      ],
+      "norm_squared": 0.0098639434,
+      "visibility": 0.9950801705,
+      "calibration_bias_upper": 0.0003812603,
+      "fixed_phase_best": 0.8072115322,
+      "unadjusted_below_94": 67647,
+      "rate_min": 0.0012299573,
+      "rate_max": 0.0012330671,
+      "exactly_one": 0.9926283339,
+      "one_sign_min": 0.3471388223,
+      "packet_lower": 0.9709391697,
+      "late_rate": 0.0006149979,
+      "late_packet_lower": 0.973411455,
+      "frozen_upper": [
+        0.9936638781,
+        0.9629569179,
+        0.1023414793,
+        0.0496530213,
+        0.0620884731,
+        0.0786265444
+      ],
+      "other_upper": 0.0524089944,
+      "marked_upper": 0.0059191063,
+      "unclosed_any_one": 0.0117889009
+    },
+    {
+      "owners": [
+        10,
+        11
+      ],
+      "placements": 76076,
+      "extrema": [
+        {
+          "guards": [
+            13,
+            15,
+            33
+          ],
+          "steady": -0.4016205134,
+          "phase": -0.0610210826,
+          "blank_quarter": 0.4697557886
+        },
+        {
+          "guards": [
+            4,
+            8,
+            9
+          ],
+          "steady": -1.7804302305,
+          "phase": 0.0155794572,
+          "blank_quarter": 0.5077262128
+        }
+      ],
+      "norm_squared": 0.01629352,
+      "visibility": 0.9918863349,
+      "calibration_bias_upper": 0.0005326599,
+      "fixed_phase_best": 0.9065742773,
+      "unadjusted_below_94": 35493,
+      "rate_min": 0.0020284162,
+      "rate_max": 0.002031516,
+      "exactly_one": 0.9878514909,
+      "one_sign_min": 0.3458132644,
+      "packet_lower": 0.9671583535,
+      "late_rate": 0.0010142273,
+      "late_packet_lower": 0.9686469577,
+      "frozen_upper": [
+        0.988887035,
+        0.9527336458,
+        0.1624228284,
+        0.0536197764,
+        0.0912708062,
+        0.1160250143
+      ],
+      "other_upper": 0.0523434632,
+      "marked_upper": 0.0090506403,
+      "unclosed_any_one": 0.0177282752
+    },
+    {
+      "owners": [
+        25,
+        66
+      ],
+      "placements": 76076,
+      "extrema": [
+        {
+          "guards": [
+            1,
+            24,
+            27
+          ],
+          "steady": -0.4363963032,
+          "phase": -0.0590890943,
+          "blank_quarter": 0.470746514
+        },
+        {
+          "guards": [
+            45,
+            65,
+            67
+          ],
+          "steady": -1.8422276413,
+          "phase": 0.0190126467,
+          "blank_quarter": 0.5094175831
+        }
+      ],
+      "norm_squared": 0.0186369245,
+      "visibility": 0.9907248201,
+      "calibration_bias_upper": 0.0005821223,
+      "fixed_phase_best": 0.9118594114,
+      "unadjusted_below_94": 5134,
+      "rate_min": 0.0023187949,
+      "rate_max": 0.0023218911,
+      "exactly_one": 0.9861159732,
+      "one_sign_min": 0.3452722295,
+      "packet_lower": 0.9656151893,
+      "late_rate": 0.0011594166,
+      "late_packet_lower": 0.9669138214,
+      "frozen_upper": [
+        0.9871515173,
+        0.962602054,
+        0.3022610231,
+        0.1673351671,
+        0.1631907648,
+        0.0676293091
+      ],
+      "other_upper": 0.0038875567,
+      "marked_upper": 0.0101819472,
+      "unclosed_any_one": 0.017721584
+    }
+  ]
+}
