@@ -1,5 +1,7 @@
 # Row 28 · Cosmological constant
 
+**Three checks on the inferred vacuum rate.** Two Level 202 observers can [predict a third link](../row_28/late_inverse/README.md) from twelve private readings after an unknown launch. Flat and positive curvature give the same wave readings with different passive supports. Pooling [one round of primary and terminal readings](../row_28/terminal_capacity/README.md) at 99% decoding success gives a whole-sphere ceiling below 0.400352 nats per owner on the stated fresh cohorts, short of 0.407742. A repeated comparison on the recorded aperture can exceed that density. A [six-line telescope control](../row_28/drift_inverse/README.md) tests the assumed expansion separately from the numerical vacuum amplitude. Its inputs are synthetic. The measured horizon area and its relation to the Level 202 census are open.
+
 **What selects the vacuum rate?** The fixed screen gives a precise conditional prediction. Four further comparisons test the proposed identification on the same law.
 
 * Three equally spaced direct light emissions between two distinct freely falling observers in a common de Sitter vacuum must reach the receiver with a longer second gap. No reply or clock synchronization is needed. All six challenge routes give equal gaps in record counts. The measured phase intervals admit both flat and expanding controls. [Three signals, finite inequality and recovery of a planted rate](../row_28/one_way/README.md)

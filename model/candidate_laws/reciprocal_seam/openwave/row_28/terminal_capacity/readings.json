@@ -1,0 +1,69 @@
+{
+  "repetition_control": {
+    "inputs": [
+      0,
+      84,
+      98,
+      118,
+      74,
+      18,
+      86,
+      101,
+      83,
+      34
+    ],
+    "joint_gap_lower": 0.004433,
+    "repetitions_per_grant": 5910991,
+    "nats_per_owner": 0.41559542105484726
+  },
+  "release": "20261203-electric-seams-v1",
+  "table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "level1": {
+    "file_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+    "manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+    "primary_sha256": "01741517ec180547959f4bcc4a11a32a1be2b951f77296aede5186b8bbe28d8a",
+    "grants": 14,
+    "births": 3
+  },
+  "quarter_area_nats_per_owner": 0.40774206035,
+  "minimum_success": 0.99,
+  "click_comparison": {
+    "moment_maxima": {
+      "held": {
+        "chart_trial": [
+          103,
+          0
+        ],
+        "upper_numerator": "8576923331738534316981810421698889505697",
+        "denominator": "8166776806102523123120990578362437074944",
+        "fourth_power": 1.2165315179016492
+      },
+      "formed": {
+        "chart_trial": [
+          102,
+          46
+        ],
+        "upper_numerator": "3226170883778804381813084966926082067054",
+        "denominator": "3062541302288446171170371466885913903104",
+        "fourth_power": 1.2314638053047922
+      }
+    },
+    "bound_per_grant": 1.24,
+    "sphere_owners": "826319960987810748689894135040963799785505853705351524105810994093007239045389182281486513049644106059489015031279197880320",
+    "nats_per_owner": 0.400351435184209
+  },
+  "counted_exposures": {
+    "level202_manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+    "summary_sha256": "e91b3a0eef7a52f7fbdc7269268c3fe4ccb1759efff7470564f11b5996692c3c",
+    "reporting_owners": 93721681,
+    "grants": 16915901,
+    "strict_including_halo": 4107926,
+    "active_chart_bounds": {
+      "30": 6.645954989129677,
+      "31": 6.645954989595339
+    },
+    "max_all_charts": 6.921600243076682,
+    "nats_per_owner_using_seven": 0.38160029130521195,
+    "command_copy_nats_per_owner": 0.912605840637208
+  }
+}

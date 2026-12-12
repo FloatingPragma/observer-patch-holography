@@ -1,0 +1,229 @@
+{
+  "inputs_sha256": "44b11c25b4137aaf0306898519c96142a653cd497ba5ced375f700a0e3f3ace6",
+  "redshifts": [
+    0.1,
+    0.5,
+    1.6,
+    3.2,
+    5.0,
+    2.5
+  ],
+  "scope": "Designed first derivatives, no observed drifts. Last line withheld.",
+  "coefficients": [
+    "H0 plus offset",
+    "dust",
+    "radiation",
+    "vacuum",
+    "curvature minus intercept squared"
+  ],
+  "controls": {
+    "screen": {
+      "cm_s_per_decade": [
+        "0.92068951900811",
+        "2.44579625384891",
+        "0.84906623329542",
+        "-3.41719089127481",
+        "-7.82738598541733",
+        "-1.55425812621458"
+      ],
+      "coefficients": [
+        66.44464609910897,
+        1399.999999999817,
+        0.40000000000749936,
+        3054.4909952363396,
+        -4454.890995236168
+      ],
+      "held_residual": -6.922055161376107e-13,
+      "simultaneous": {
+        "0.000001": {
+          "bounded": true,
+          "dust_lower": 1399.7950474796269,
+          "radiation_lower": 0.3919861764676093,
+          "home_squared_lower": 4412.740630221529,
+          "positive_expansion_certified": true,
+          "vacuum_rate_if_real": [
+            55.26398939,
+            55.27090977
+          ],
+          "vacuum_square_positive": true,
+          "sixth_residual_radius": 0.0014424540827703883,
+          "sixth_excludes_family": false
+        },
+        "0.00005": {
+          "bounded": true,
+          "dust_lower": 1389.6968780378616,
+          "radiation_lower": -0.002851140110131816,
+          "home_squared_lower": 4306.924053347432,
+          "positive_expansion_certified": true,
+          "vacuum_rate_if_real": [
+            55.09322814,
+            55.44112375
+          ],
+          "vacuum_square_positive": true,
+          "sixth_residual_radius": 0.07251746480412462,
+          "sixth_excludes_family": false
+        },
+        "0.01": {
+          "bounded": false,
+          "singular_at_cm_s_per_decade": 0.009081520260552454
+        }
+      }
+    },
+    "shifted": {
+      "cm_s_per_decade": [
+        "4.17068951900811",
+        "5.69579625384891",
+        "4.09906623329542",
+        "-0.16719089127481",
+        "-4.57738598541733",
+        "1.69574187378542"
+      ],
+      "coefficients": [
+        77.04472837490313,
+        1399.999999999817,
+        0.40000000000749936,
+        3054.4909952363396,
+        -5975.890170362934
+      ],
+      "held_residual": -6.922055161376107e-13,
+      "simultaneous": {
+        "0.000001": {
+          "bounded": true,
+          "dust_lower": 1399.7950474796269,
+          "radiation_lower": 0.3919861764676093,
+          "home_squared_lower": 4412.428424305106,
+          "positive_expansion_certified": true,
+          "vacuum_rate_if_real": [
+            55.26398939,
+            55.27090977
+          ],
+          "vacuum_square_positive": true,
+          "sixth_residual_radius": 0.0014424540827703883,
+          "sixth_excludes_family": false
+        },
+        "0.00005": {
+          "bounded": true,
+          "dust_lower": 1389.6968780378616,
+          "radiation_lower": -0.002851140110131816,
+          "home_squared_lower": 4291.229045996022,
+          "positive_expansion_certified": true,
+          "vacuum_rate_if_real": [
+            55.09322814,
+            55.44112375
+          ],
+          "vacuum_square_positive": true,
+          "sixth_residual_radius": 0.07251746480412462,
+          "sixth_excludes_family": false
+        },
+        "0.01": {
+          "bounded": false,
+          "singular_at_cm_s_per_decade": 0.009081520260552454
+        }
+      }
+    },
+    "other_rate": {
+      "cm_s_per_decade": [
+        "0.93795208184661",
+        "2.50938062298596",
+        "0.95780560603789",
+        "-3.29480451332054",
+        "-7.70132492448786",
+        "-1.43539362520688"
+      ],
+      "coefficients": [
+        66.8642488351165,
+        1400.0000000001053,
+        0.39999999999559394,
+        3110.4277722840884,
+        -4510.827772284188
+      ],
+      "held_residual": -1.648869207918668e-12,
+      "simultaneous": {
+        "0.000001": {
+          "bounded": true,
+          "dust_lower": 1399.7633444361413,
+          "radiation_lower": 0.39080003377236205,
+          "home_squared_lower": 4468.318464047197,
+          "positive_expansion_certified": true,
+          "vacuum_rate_if_real": [
+            55.76717871,
+            55.77523934
+          ],
+          "vacuum_square_positive": true,
+          "sixth_residual_radius": 0.0015167557383393552,
+          "sixth_excludes_family": false
+        },
+        "0.00005": {
+          "bounded": true,
+          "dust_lower": 1388.0930464614894,
+          "radiation_lower": -0.06287040642107786,
+          "home_squared_lower": 4344.755539505278,
+          "positive_expansion_certified": true,
+          "vacuum_rate_if_real": [
+            55.56805963,
+            55.97362141
+          ],
+          "vacuum_square_positive": true,
+          "sixth_residual_radius": 0.07632126946410982,
+          "sixth_excludes_family": false
+        },
+        "0.01": {
+          "bounded": false,
+          "singular_at_cm_s_per_decade": 0.007854438497406526
+        }
+      }
+    },
+    "changing": {
+      "cm_s_per_decade": [
+        "0.92650143896199",
+        "2.46020524752622",
+        "0.85941390506724",
+        "-3.41231574186725",
+        "-7.82487451118575",
+        "-1.54760273793550"
+      ],
+      "coefficients": [
+        61.922321134563155,
+        1279.5282455937852,
+        4.81997525376222,
+        2830.0226557160854,
+        -4117.282532126699
+      ],
+      "held_residual": -0.5361259242226529,
+      "simultaneous": {
+        "0.000001": {
+          "bounded": true,
+          "dust_lower": 1279.3531440299855,
+          "radiation_lower": 4.813085083001146,
+          "home_squared_lower": 3829.685356055469,
+          "positive_expansion_certified": true,
+          "vacuum_rate_if_real": [
+            53.19488654,
+            53.20102779
+          ],
+          "vacuum_square_positive": true,
+          "sixth_residual_radius": 0.0013102617333364977,
+          "sixth_excludes_family": true
+        },
+        "0.00005": {
+          "bounded": true,
+          "dust_lower": 1270.7299245141196,
+          "radiation_lower": 4.473774213677988,
+          "home_squared_lower": 3742.2776899883656,
+          "positive_expansion_certified": true,
+          "vacuum_rate_if_real": [
+            53.04344299,
+            53.35202402
+          ],
+          "vacuum_square_positive": true,
+          "sixth_residual_radius": 0.06583925785259424,
+          "sixth_excludes_family": true
+        },
+        "0.01": {
+          "bounded": false,
+          "singular_at_cm_s_per_decade": 0.009949368101225103
+        }
+      }
+    }
+  }
+}
