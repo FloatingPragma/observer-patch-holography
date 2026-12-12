@@ -1,0 +1,1860 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests": {
+    "1": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+    "2": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594"
+  },
+  "journals": {
+    "1": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+    "2": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb"
+  },
+  "wasm_sha256": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916",
+  "ldc_sha256": {
+    "chart.py": "e7618db6212496e389b8352f61e2d0efadc8f529148687348c99cf1047787b7f",
+    "light.py": "83de7597c8430b83ea5b318255454fcf602e94d2fa5b7fe1d8b3213a2d7644df"
+  },
+  "sharp_pilot": {
+    "sender": 4,
+    "receiver": 7,
+    "readings": [
+      [
+        0,
+        0,
+        null
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        1,
+        0,
+        null
+      ],
+      [
+        1,
+        -3,
+        null
+      ],
+      [
+        2,
+        -3,
+        null
+      ]
+    ],
+    "capacity": 7
+  },
+  "ordinary": {
+    "pilot_letters": 7,
+    "one_spare_contact_pair_gap": [
+      "80/7",
+      "1/7",
+      "-3/2"
+    ],
+    "delta_E": "965/84",
+    "entropy_gain": 1.9459101490553132,
+    "entropy_per_contact_energy": 0.16938492489186147,
+    "conditional_G_per_hexagon": 0.12847458559243768,
+    "conditional_G_regular_tick_units": 0.6675735291823756
+  },
+  "neutral": {
+    "pilot_letters": 2,
+    "one_spare_contact_pair_gap": [
+      "8",
+      "1/2",
+      "0"
+    ],
+    "delta_E": "17/2",
+    "entropy_gain": 0.6931471805599453,
+    "entropy_per_contact_energy": 0.08154672712469944,
+    "conditional_G_per_hexagon": 0.36067376022224085,
+    "conditional_G_regular_tick_units": 1.8741158329855077
+  },
+  "panels": [
+    {
+      "center": 59,
+      "priority": [
+        57,
+        58,
+        56
+      ],
+      "archived_priority": [
+        58,
+        56,
+        57
+      ],
+      "secondary_witnesses": {
+        "57": [
+          54,
+          77
+        ],
+        "58": [
+          41,
+          76
+        ],
+        "56": [
+          40,
+          52
+        ]
+      },
+      "decoder": {
+        "receivers": [
+          [
+            58,
+            41
+          ],
+          [
+            56,
+            40
+          ]
+        ],
+        "records": [
+          {
+            "ports": [
+              1,
+              7
+            ],
+            "full_words": 7,
+            "load_only": 3,
+            "charge_only": 3,
+            "central_sharp_histories": 28,
+            "sharp_residual_words": 1,
+            "load_residual_histogram": {
+              "1": 8,
+              "5": 4
+            },
+            "residual_size_histogram": {
+              "2": 2,
+              "3": 1
+            }
+          },
+          {
+            "ports": [
+              7,
+              7
+            ],
+            "full_words": 49,
+            "load_only": 9,
+            "charge_only": 9,
+            "central_sharp_histories": 28,
+            "sharp_residual_words": 7,
+            "load_residual_histogram": {
+              "7": 8,
+              "35": 4
+            },
+            "residual_size_histogram": {
+              "4": 4,
+              "6": 4,
+              "9": 1
+            }
+          },
+          {
+            "ports": [
+              7,
+              7
+            ],
+            "full_words": 49,
+            "load_only": 9,
+            "charge_only": 9,
+            "central_sharp_histories": 28,
+            "sharp_residual_words": 7,
+            "load_residual_histogram": {
+              "7": 8,
+              "35": 4
+            },
+            "residual_size_histogram": {
+              "4": 4,
+              "6": 4,
+              "9": 1
+            }
+          }
+        ],
+        "compared_in_both_orders": 105
+      },
+      "regional_energies": [
+        [
+          [
+            "160/7",
+            "53/14",
+            "249/28"
+          ],
+          [
+            "80/7",
+            "51/14",
+            "291/28"
+          ],
+          [
+            "80/7",
+            "51/14",
+            "291/28"
+          ]
+        ],
+        [
+          [
+            "28",
+            "27/8",
+            "27/4"
+          ],
+          [
+            "20",
+            "23/8",
+            "27/4"
+          ],
+          [
+            "20",
+            "23/8",
+            "27/4"
+          ]
+        ]
+      ],
+      "optical": {
+        "pilot": {
+          "face": 4,
+          "launch": [
+            [
+              6,
+              9,
+              1
+            ],
+            [
+              6,
+              20,
+              -1
+            ],
+            [
+              9,
+              37,
+              1
+            ],
+            [
+              20,
+              78,
+              -1
+            ],
+            [
+              37,
+              78,
+              1
+            ]
+          ],
+          "receiver": [
+            4,
+            7
+          ],
+          "units": -2
+        },
+        "loop_tests": [
+          {
+            "receiver": [
+              40,
+              56
+            ],
+            "launch": [
+              [
+                41,
+                43,
+                1
+              ],
+              [
+                41,
+                61,
+                -1
+              ],
+              [
+                42,
+                43,
+                -1
+              ],
+              [
+                42,
+                60,
+                1
+              ],
+              [
+                60,
+                63,
+                1
+              ],
+              [
+                61,
+                63,
+                -1
+              ]
+            ],
+            "rules": [
+              [
+                22,
+                61,
+                -1
+              ],
+              [
+                22,
+                61,
+                -1
+              ],
+              [
+                22,
+                61,
+                -1
+              ]
+            ]
+          },
+          {
+            "receiver": [
+              41,
+              58
+            ],
+            "launch": [
+              [
+                26,
+                60,
+                1
+              ],
+              [
+                26,
+                65,
+                -1
+              ],
+              [
+                40,
+                43,
+                -1
+              ],
+              [
+                40,
+                44,
+                1
+              ],
+              [
+                42,
+                43,
+                1
+              ],
+              [
+                42,
+                60,
+                -1
+              ],
+              [
+                44,
+                47,
+                1
+              ],
+              [
+                46,
+                47,
+                -1
+              ],
+              [
+                46,
+                64,
+                1
+              ],
+              [
+                64,
+                67,
+                1
+              ],
+              [
+                65,
+                67,
+                -1
+              ]
+            ],
+            "rules": [
+              [
+                13,
+                66,
+                1
+              ],
+              [
+                13,
+                66,
+                1
+              ],
+              [
+                13,
+                66,
+                1
+              ]
+            ]
+          }
+        ],
+        "masks": [
+          {
+            "closed": 57,
+            "face": 21,
+            "receipts": [
+              -2,
+              2
+            ],
+            "area_in_pilot_units": 1,
+            "native_corners": [
+              25,
+              25,
+              21
+            ],
+            "total_incident_area": 3,
+            "release_owners_in_component": 80,
+            "backgrounds": 14,
+            "exterior_field_squared": "358/7"
+          },
+          {
+            "closed": 58,
+            "face": 21,
+            "receipts": [
+              -1,
+              1
+            ],
+            "area_in_pilot_units": 2,
+            "native_corners": [
+              25,
+              21,
+              21
+            ],
+            "total_incident_area": 3,
+            "release_owners_in_component": 80,
+            "backgrounds": 98,
+            "exterior_field_squared": "51479/784"
+          },
+          {
+            "closed": 56,
+            "face": 21,
+            "receipts": [
+              -1,
+              1
+            ],
+            "area_in_pilot_units": 2,
+            "native_corners": [
+              21,
+              26,
+              21
+            ],
+            "total_incident_area": 3,
+            "release_owners_in_component": 80,
+            "backgrounds": 98,
+            "exterior_field_squared": "66833/784"
+          }
+        ]
+      },
+      "stock_transfer": {
+        "B": [
+          64,
+          0,
+          0,
+          0,
+          -64,
+          68,
+          -68
+        ],
+        "C": [
+          97,
+          0,
+          0,
+          0,
+          -97,
+          101,
+          -101
+        ],
+        "baseline_per_letter": 202,
+        "trials_per_mask": 1999396,
+        "ordinary_mask_energies": [
+          "4559/168",
+          "2629/168",
+          "2629/168"
+        ],
+        "runs": [
+          {
+            "sign": -1,
+            "accepted": [
+              195132,
+              1999396,
+              1999396
+            ],
+            "conditional_fraction": "69/1483",
+            "regional_energy": "4031977/249144",
+            "aperture_hexagons": "2897/1483"
+          },
+          {
+            "sign": 0,
+            "accepted": [
+              285628,
+              1999396,
+              1999396
+            ],
+            "conditional_fraction": "1/15",
+            "regional_energy": "8273/504",
+            "aperture_hexagons": "29/15"
+          },
+          {
+            "sign": 1,
+            "accepted": [
+              376124,
+              1999396,
+              1999396
+            ],
+            "conditional_fraction": "19/221",
+            "regional_energy": "205893/12376",
+            "aperture_hexagons": "423/221"
+          }
+        ],
+        "parked_B_energy_change": 17
+      }
+    },
+    {
+      "center": 59,
+      "priority": [
+        58,
+        56,
+        57
+      ],
+      "archived_priority": [
+        58,
+        56,
+        57
+      ],
+      "secondary_witnesses": {
+        "58": [
+          41,
+          76
+        ],
+        "56": [
+          40,
+          52
+        ],
+        "57": [
+          54,
+          77
+        ]
+      },
+      "decoder": {
+        "receivers": [
+          [
+            56,
+            40
+          ],
+          [
+            57,
+            54
+          ]
+        ],
+        "records": [
+          {
+            "ports": [
+              1,
+              7
+            ],
+            "full_words": 7,
+            "load_only": 3,
+            "charge_only": 3,
+            "central_sharp_histories": 28,
+            "sharp_residual_words": 1,
+            "load_residual_histogram": {
+              "1": 8,
+              "5": 4
+            },
+            "residual_size_histogram": {
+              "2": 2,
+              "3": 1
+            }
+          },
+          {
+            "ports": [
+              7,
+              7
+            ],
+            "full_words": 49,
+            "load_only": 9,
+            "charge_only": 9,
+            "central_sharp_histories": 28,
+            "sharp_residual_words": 7,
+            "load_residual_histogram": {
+              "7": 8,
+              "35": 4
+            },
+            "residual_size_histogram": {
+              "4": 4,
+              "6": 4,
+              "9": 1
+            }
+          },
+          {
+            "ports": [
+              7,
+              7
+            ],
+            "full_words": 49,
+            "load_only": 9,
+            "charge_only": 9,
+            "central_sharp_histories": 28,
+            "sharp_residual_words": 7,
+            "load_residual_histogram": {
+              "7": 8,
+              "35": 4
+            },
+            "residual_size_histogram": {
+              "4": 4,
+              "6": 4,
+              "9": 1
+            }
+          }
+        ],
+        "compared_in_both_orders": 105
+      },
+      "regional_energies": [
+        [
+          [
+            "160/7",
+            "53/14",
+            "249/28"
+          ],
+          [
+            "80/7",
+            "51/14",
+            "291/28"
+          ],
+          [
+            "80/7",
+            "51/14",
+            "291/28"
+          ]
+        ],
+        [
+          [
+            "28",
+            "27/8",
+            "27/4"
+          ],
+          [
+            "20",
+            "23/8",
+            "27/4"
+          ],
+          [
+            "20",
+            "23/8",
+            "27/4"
+          ]
+        ]
+      ],
+      "optical": {
+        "pilot": {
+          "face": 4,
+          "launch": [
+            [
+              6,
+              9,
+              1
+            ],
+            [
+              6,
+              20,
+              -1
+            ],
+            [
+              9,
+              37,
+              1
+            ],
+            [
+              20,
+              78,
+              -1
+            ],
+            [
+              37,
+              78,
+              1
+            ]
+          ],
+          "receiver": [
+            4,
+            7
+          ],
+          "units": -2
+        },
+        "loop_tests": [
+          {
+            "receiver": [
+              52,
+              56
+            ],
+            "launch": [
+              [
+                53,
+                55,
+                1
+              ],
+              [
+                53,
+                73,
+                -1
+              ],
+              [
+                54,
+                55,
+                -1
+              ],
+              [
+                54,
+                72,
+                1
+              ],
+              [
+                72,
+                75,
+                1
+              ],
+              [
+                73,
+                75,
+                -1
+              ]
+            ],
+            "rules": [
+              [
+                26,
+                82,
+                1
+              ],
+              [
+                25,
+                82,
+                1
+              ],
+              [
+                26,
+                82,
+                1
+              ]
+            ]
+          },
+          {
+            "receiver": [
+              54,
+              57
+            ],
+            "launch": [
+              [
+                48,
+                51,
+                -1
+              ],
+              [
+                48,
+                52,
+                1
+              ],
+              [
+                50,
+                51,
+                1
+              ],
+              [
+                50,
+                53,
+                -1
+              ],
+              [
+                52,
+                55,
+                1
+              ],
+              [
+                53,
+                55,
+                -1
+              ]
+            ],
+            "rules": [
+              [
+                24,
+                85,
+                -1
+              ],
+              [
+                24,
+                85,
+                -1
+              ],
+              [
+                24,
+                85,
+                -1
+              ]
+            ]
+          }
+        ],
+        "masks": [
+          {
+            "closed": 58,
+            "face": 25,
+            "receipts": [
+              2,
+              -2
+            ],
+            "area_in_pilot_units": 1,
+            "native_corners": [
+              25,
+              21,
+              21
+            ],
+            "total_incident_area": 3,
+            "release_owners_in_component": 80,
+            "backgrounds": 14,
+            "exterior_field_squared": "547/16"
+          },
+          {
+            "closed": 56,
+            "face": 21,
+            "receipts": [
+              1,
+              -1
+            ],
+            "area_in_pilot_units": 2,
+            "native_corners": [
+              21,
+              26,
+              21
+            ],
+            "total_incident_area": 3,
+            "release_owners_in_component": 80,
+            "backgrounds": 98,
+            "exterior_field_squared": "57257/784"
+          },
+          {
+            "closed": 57,
+            "face": 25,
+            "receipts": [
+              1,
+              -1
+            ],
+            "area_in_pilot_units": 2,
+            "native_corners": [
+              25,
+              25,
+              21
+            ],
+            "total_incident_area": 3,
+            "release_owners_in_component": 80,
+            "backgrounds": 98,
+            "exterior_field_squared": "3110/49"
+          }
+        ]
+      },
+      "stock_transfer": {
+        "B": [
+          64,
+          0,
+          0,
+          0,
+          -64,
+          68,
+          -68
+        ],
+        "C": [
+          97,
+          0,
+          0,
+          0,
+          -97,
+          101,
+          -101
+        ],
+        "baseline_per_letter": 202,
+        "trials_per_mask": 1999396,
+        "ordinary_mask_energies": [
+          "4559/168",
+          "2629/168",
+          "2629/168"
+        ],
+        "runs": [
+          {
+            "sign": -1,
+            "accepted": [
+              195132,
+              1999396,
+              1999396
+            ],
+            "conditional_fraction": "69/1483",
+            "regional_energy": "4031977/249144",
+            "aperture_hexagons": "2897/1483"
+          },
+          {
+            "sign": 0,
+            "accepted": [
+              285628,
+              1999396,
+              1999396
+            ],
+            "conditional_fraction": "1/15",
+            "regional_energy": "8273/504",
+            "aperture_hexagons": "29/15"
+          },
+          {
+            "sign": 1,
+            "accepted": [
+              376124,
+              1999396,
+              1999396
+            ],
+            "conditional_fraction": "19/221",
+            "regional_energy": "205893/12376",
+            "aperture_hexagons": "423/221"
+          }
+        ],
+        "parked_B_energy_change": 17
+      }
+    },
+    {
+      "center": 59,
+      "priority": [
+        56,
+        57,
+        58
+      ],
+      "archived_priority": [
+        58,
+        56,
+        57
+      ],
+      "secondary_witnesses": {
+        "56": [
+          40,
+          52
+        ],
+        "57": [
+          54,
+          77
+        ],
+        "58": [
+          41,
+          76
+        ]
+      },
+      "decoder": {
+        "receivers": [
+          [
+            57,
+            54
+          ],
+          [
+            58,
+            41
+          ]
+        ],
+        "records": [
+          {
+            "ports": [
+              1,
+              7
+            ],
+            "full_words": 7,
+            "load_only": 3,
+            "charge_only": 3,
+            "central_sharp_histories": 28,
+            "sharp_residual_words": 1,
+            "load_residual_histogram": {
+              "1": 8,
+              "5": 4
+            },
+            "residual_size_histogram": {
+              "2": 2,
+              "3": 1
+            }
+          },
+          {
+            "ports": [
+              7,
+              7
+            ],
+            "full_words": 49,
+            "load_only": 9,
+            "charge_only": 9,
+            "central_sharp_histories": 28,
+            "sharp_residual_words": 7,
+            "load_residual_histogram": {
+              "7": 8,
+              "35": 4
+            },
+            "residual_size_histogram": {
+              "4": 4,
+              "6": 4,
+              "9": 1
+            }
+          },
+          {
+            "ports": [
+              7,
+              7
+            ],
+            "full_words": 49,
+            "load_only": 9,
+            "charge_only": 9,
+            "central_sharp_histories": 28,
+            "sharp_residual_words": 7,
+            "load_residual_histogram": {
+              "7": 8,
+              "35": 4
+            },
+            "residual_size_histogram": {
+              "4": 4,
+              "6": 4,
+              "9": 1
+            }
+          }
+        ],
+        "compared_in_both_orders": 105
+      },
+      "regional_energies": [
+        [
+          [
+            "160/7",
+            "53/14",
+            "249/28"
+          ],
+          [
+            "80/7",
+            "51/14",
+            "291/28"
+          ],
+          [
+            "80/7",
+            "51/14",
+            "291/28"
+          ]
+        ],
+        [
+          [
+            "28",
+            "27/8",
+            "27/4"
+          ],
+          [
+            "20",
+            "23/8",
+            "27/4"
+          ],
+          [
+            "20",
+            "23/8",
+            "27/4"
+          ]
+        ]
+      ],
+      "optical": {
+        "pilot": {
+          "face": 4,
+          "launch": [
+            [
+              6,
+              9,
+              1
+            ],
+            [
+              6,
+              20,
+              -1
+            ],
+            [
+              9,
+              37,
+              1
+            ],
+            [
+              20,
+              78,
+              -1
+            ],
+            [
+              37,
+              78,
+              1
+            ]
+          ],
+          "receiver": [
+            4,
+            7
+          ],
+          "units": -2
+        },
+        "loop_tests": [
+          {
+            "receiver": [
+              58,
+              76
+            ],
+            "launch": [
+              [
+                37,
+                39,
+                1
+              ],
+              [
+                37,
+                78,
+                -1
+              ],
+              [
+                38,
+                39,
+                -1
+              ],
+              [
+                38,
+                77,
+                1
+              ],
+              [
+                77,
+                79,
+                1
+              ],
+              [
+                78,
+                79,
+                -1
+              ]
+            ],
+            "rules": [
+              [
+                19,
+                91,
+                1
+              ],
+              [
+                19,
+                91,
+                1
+              ],
+              [
+                19,
+                91,
+                1
+              ]
+            ]
+          },
+          {
+            "receiver": [
+              57,
+              77
+            ],
+            "launch": [
+              [
+                20,
+                23,
+                -1
+              ],
+              [
+                20,
+                78,
+                1
+              ],
+              [
+                21,
+                23,
+                1
+              ],
+              [
+                21,
+                62,
+                -1
+              ],
+              [
+                22,
+                61,
+                1
+              ],
+              [
+                22,
+                76,
+                -1
+              ],
+              [
+                24,
+                27,
+                -1
+              ],
+              [
+                24,
+                62,
+                1
+              ],
+              [
+                25,
+                27,
+                1
+              ],
+              [
+                25,
+                66,
+                -1
+              ],
+              [
+                26,
+                60,
+                -1
+              ],
+              [
+                26,
+                65,
+                1
+              ],
+              [
+                60,
+                63,
+                -1
+              ],
+              [
+                61,
+                63,
+                1
+              ],
+              [
+                65,
+                67,
+                1
+              ],
+              [
+                66,
+                67,
+                -1
+              ],
+              [
+                76,
+                79,
+                -1
+              ],
+              [
+                78,
+                79,
+                1
+              ]
+            ],
+            "rules": [
+              [
+                11,
+                88,
+                -1
+              ],
+              [
+                11,
+                89,
+                -1
+              ],
+              [
+                11,
+                89,
+                -1
+              ]
+            ]
+          }
+        ],
+        "masks": [
+          {
+            "closed": 56,
+            "face": 26,
+            "receipts": [
+              2,
+              -2
+            ],
+            "area_in_pilot_units": 1,
+            "native_corners": [
+              21,
+              26,
+              21
+            ],
+            "total_incident_area": 3,
+            "release_owners_in_component": 80,
+            "backgrounds": 14,
+            "exterior_field_squared": "7939/112"
+          },
+          {
+            "closed": 57,
+            "face": 25,
+            "receipts": [
+              1,
+              -1
+            ],
+            "area_in_pilot_units": 2,
+            "native_corners": [
+              25,
+              25,
+              21
+            ],
+            "total_incident_area": 3,
+            "release_owners_in_component": 80,
+            "backgrounds": 98,
+            "exterior_field_squared": "3224/49"
+          },
+          {
+            "closed": 58,
+            "face": 21,
+            "receipts": [
+              1,
+              -1
+            ],
+            "area_in_pilot_units": 2,
+            "native_corners": [
+              25,
+              21,
+              21
+            ],
+            "total_incident_area": 3,
+            "release_owners_in_component": 80,
+            "backgrounds": 98,
+            "exterior_field_squared": "43727/784"
+          }
+        ]
+      },
+      "stock_transfer": {
+        "B": [
+          64,
+          0,
+          0,
+          0,
+          -64,
+          68,
+          -68
+        ],
+        "C": [
+          97,
+          0,
+          0,
+          0,
+          -97,
+          101,
+          -101
+        ],
+        "baseline_per_letter": 202,
+        "trials_per_mask": 1999396,
+        "ordinary_mask_energies": [
+          "4559/168",
+          "2629/168",
+          "2629/168"
+        ],
+        "runs": [
+          {
+            "sign": -1,
+            "accepted": [
+              195132,
+              1999396,
+              1999396
+            ],
+            "conditional_fraction": "69/1483",
+            "regional_energy": "4031977/249144",
+            "aperture_hexagons": "2897/1483"
+          },
+          {
+            "sign": 0,
+            "accepted": [
+              285628,
+              1999396,
+              1999396
+            ],
+            "conditional_fraction": "1/15",
+            "regional_energy": "8273/504",
+            "aperture_hexagons": "29/15"
+          },
+          {
+            "sign": 1,
+            "accepted": [
+              376124,
+              1999396,
+              1999396
+            ],
+            "conditional_fraction": "19/221",
+            "regional_energy": "205893/12376",
+            "aperture_hexagons": "423/221"
+          }
+        ],
+        "parked_B_energy_change": 17
+      }
+    },
+    {
+      "center": 22,
+      "priority": [
+        9,
+        23,
+        28
+      ],
+      "archived_priority": [
+        28,
+        23,
+        9
+      ],
+      "secondary_witnesses": {
+        "9": [
+          11,
+          14
+        ],
+        "23": [
+          20,
+          21
+        ],
+        "28": [
+          17,
+          31
+        ]
+      },
+      "decoder": {
+        "receivers": [
+          [
+            23,
+            20
+          ],
+          [
+            28,
+            17
+          ]
+        ],
+        "records": [
+          {
+            "ports": [
+              1,
+              7
+            ],
+            "full_words": 7,
+            "load_only": 3,
+            "charge_only": 3,
+            "central_sharp_histories": 28,
+            "sharp_residual_words": 1,
+            "load_residual_histogram": {
+              "1": 8,
+              "5": 4
+            },
+            "residual_size_histogram": {
+              "2": 2,
+              "3": 1
+            }
+          },
+          {
+            "ports": [
+              7,
+              7
+            ],
+            "full_words": 49,
+            "load_only": 9,
+            "charge_only": 9,
+            "central_sharp_histories": 28,
+            "sharp_residual_words": 7,
+            "load_residual_histogram": {
+              "7": 8,
+              "35": 4
+            },
+            "residual_size_histogram": {
+              "4": 4,
+              "6": 4,
+              "9": 1
+            }
+          },
+          {
+            "ports": [
+              7,
+              7
+            ],
+            "full_words": 49,
+            "load_only": 9,
+            "charge_only": 9,
+            "central_sharp_histories": 28,
+            "sharp_residual_words": 7,
+            "load_residual_histogram": {
+              "7": 8,
+              "35": 4
+            },
+            "residual_size_histogram": {
+              "4": 4,
+              "6": 4,
+              "9": 1
+            }
+          }
+        ],
+        "compared_in_both_orders": 105
+      },
+      "regional_energies": [
+        [
+          [
+            "160/7",
+            "53/14",
+            "249/28"
+          ],
+          [
+            "80/7",
+            "51/14",
+            "291/28"
+          ],
+          [
+            "80/7",
+            "51/14",
+            "291/28"
+          ]
+        ],
+        [
+          [
+            "28",
+            "27/8",
+            "27/4"
+          ],
+          [
+            "20",
+            "23/8",
+            "27/4"
+          ],
+          [
+            "20",
+            "23/8",
+            "27/4"
+          ]
+        ]
+      ],
+      "optical": {
+        "pilot": {
+          "face": 1,
+          "launch": [
+            [
+              48,
+              51,
+              -1
+            ],
+            [
+              48,
+              64,
+              1
+            ],
+            [
+              50,
+              51,
+              1
+            ],
+            [
+              50,
+              65,
+              -1
+            ],
+            [
+              64,
+              67,
+              1
+            ],
+            [
+              65,
+              67,
+              -1
+            ]
+          ],
+          "receiver": [
+            0,
+            3
+          ],
+          "units": 2
+        },
+        "loop_tests": [
+          {
+            "receiver": [
+              28,
+              31
+            ],
+            "launch": [
+              [
+                21,
+                29,
+                1
+              ],
+              [
+                21,
+                86,
+                -1
+              ],
+              [
+                26,
+                29,
+                -1
+              ],
+              [
+                26,
+                81,
+                1
+              ],
+              [
+                81,
+                92,
+                1
+              ],
+              [
+                86,
+                92,
+                -1
+              ]
+            ],
+            "rules": [
+              [
+                11,
+                43,
+                1
+              ],
+              [
+                12,
+                43,
+                1
+              ],
+              [
+                12,
+                43,
+                1
+              ]
+            ]
+          },
+          {
+            "receiver": [
+              21,
+              23
+            ],
+            "launch": [
+              [
+                24,
+                27,
+                -1
+              ],
+              [
+                24,
+                36,
+                1
+              ],
+              [
+                25,
+                27,
+                1
+              ],
+              [
+                25,
+                30,
+                -1
+              ],
+              [
+                26,
+                29,
+                1
+              ],
+              [
+                26,
+                81,
+                -1
+              ],
+              [
+                29,
+                31,
+                1
+              ],
+              [
+                30,
+                31,
+                -1
+              ],
+              [
+                36,
+                148,
+                1
+              ],
+              [
+                81,
+                83,
+                -1
+              ],
+              [
+                82,
+                83,
+                1
+              ],
+              [
+                82,
+                313,
+                -1
+              ],
+              [
+                148,
+                312,
+                1
+              ],
+              [
+                312,
+                315,
+                1
+              ],
+              [
+                313,
+                315,
+                -1
+              ]
+            ],
+            "rules": [
+              [
+                13,
+                32,
+                1
+              ],
+              [
+                13,
+                33,
+                1
+              ],
+              [
+                13,
+                33,
+                1
+              ]
+            ]
+          }
+        ],
+        "masks": [
+          {
+            "closed": 9,
+            "face": 12,
+            "receipts": [
+              2,
+              2
+            ],
+            "area_in_pilot_units": 1,
+            "native_corners": [
+              3,
+              3,
+              12
+            ],
+            "total_incident_area": 3,
+            "release_owners_in_component": 317,
+            "backgrounds": 14,
+            "exterior_field_squared": "2579/56"
+          },
+          {
+            "closed": 23,
+            "face": 9,
+            "receipts": [
+              1,
+              1
+            ],
+            "area_in_pilot_units": 2,
+            "native_corners": [
+              3,
+              9,
+              9
+            ],
+            "total_incident_area": 3,
+            "release_owners_in_component": 317,
+            "backgrounds": 98,
+            "exterior_field_squared": "21687/392"
+          },
+          {
+            "closed": 28,
+            "face": 3,
+            "receipts": [
+              1,
+              1
+            ],
+            "area_in_pilot_units": 2,
+            "native_corners": [
+              3,
+              9,
+              3
+            ],
+            "total_incident_area": 3,
+            "release_owners_in_component": 317,
+            "backgrounds": 98,
+            "exterior_field_squared": "5811/98"
+          }
+        ]
+      },
+      "stock_transfer": {
+        "B": [
+          64,
+          0,
+          0,
+          0,
+          -64,
+          68,
+          -68
+        ],
+        "C": [
+          97,
+          0,
+          0,
+          0,
+          -97,
+          101,
+          -101
+        ],
+        "baseline_per_letter": 202,
+        "trials_per_mask": 1999396,
+        "ordinary_mask_energies": [
+          "4559/168",
+          "2629/168",
+          "2629/168"
+        ],
+        "runs": [
+          {
+            "sign": -1,
+            "accepted": [
+              195132,
+              1999396,
+              1999396
+            ],
+            "conditional_fraction": "69/1483",
+            "regional_energy": "4031977/249144",
+            "aperture_hexagons": "2897/1483"
+          },
+          {
+            "sign": 0,
+            "accepted": [
+              285628,
+              1999396,
+              1999396
+            ],
+            "conditional_fraction": "1/15",
+            "regional_energy": "8273/504",
+            "aperture_hexagons": "29/15"
+          },
+          {
+            "sign": 1,
+            "accepted": [
+              376124,
+              1999396,
+              1999396
+            ],
+            "conditional_fraction": "19/221",
+            "regional_energy": "205893/12376",
+            "aperture_hexagons": "423/221"
+          }
+        ],
+        "parked_B_energy_change": 17
+      }
+    }
+  ],
+  "controls": {
+    "face_slopes_on_transfer_to_57": {
+      "57": "-1",
+      "58": "1/2",
+      "56": "1/2"
+    },
+    "any_birth_completion_counts": [
+      13,
+      49,
+      49
+    ],
+    "full_incident_area_slope": 0,
+    "any_birth_slope_nats": 1.32687094064909,
+    "unseen_colour_pilot_classes": {
+      "0": 2,
+      "1": 3,
+      "-3": 2
+    }
+  }
+}

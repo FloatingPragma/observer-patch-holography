@@ -1,0 +1,564 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests": {
+    "1": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+    "2": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594"
+  },
+  "journals": {
+    "1": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+    "2": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb"
+  },
+  "shell_sha256": "6afddd21bfa500452a63ad0fcee331a1dcaf0b09593bd41bb823db52482b4b35",
+  "panels": [
+    {
+      "center": 59,
+      "priority": [
+        57,
+        58,
+        56
+      ],
+      "delta_probability": "12928/327743",
+      "regional_energy_change": "3118880/6882603",
+      "menus": [
+        {
+          "sectors": "",
+          "values": [
+            0,
+            0,
+            0
+          ],
+          "observed_means": [
+            "0",
+            "0",
+            "0"
+          ],
+          "deficit_slope": "0"
+        },
+        {
+          "sectors": "Y",
+          "values": [
+            1,
+            2,
+            2
+          ],
+          "observed_means": [
+            "2897/1483",
+            "29/15",
+            "423/221"
+          ],
+          "deficit_slope": "1"
+        },
+        {
+          "sectors": "B",
+          "values": [
+            2,
+            1,
+            2
+          ],
+          "observed_means": [
+            "2259/1483",
+            "23/15",
+            "341/221"
+          ],
+          "deficit_slope": "-1/2"
+        },
+        {
+          "sectors": "YB",
+          "values": [
+            3,
+            3,
+            2
+          ],
+          "observed_means": [
+            "3742/1483",
+            "38/15",
+            "562/221"
+          ],
+          "deficit_slope": "-1/2"
+        },
+        {
+          "sectors": "C",
+          "values": [
+            2,
+            2,
+            1
+          ],
+          "observed_means": [
+            "2259/1483",
+            "23/15",
+            "341/221"
+          ],
+          "deficit_slope": "-1/2"
+        },
+        {
+          "sectors": "YC",
+          "values": [
+            3,
+            2,
+            3
+          ],
+          "observed_means": [
+            "3742/1483",
+            "38/15",
+            "562/221"
+          ],
+          "deficit_slope": "-1/2"
+        },
+        {
+          "sectors": "BC",
+          "values": [
+            2,
+            3,
+            3
+          ],
+          "observed_means": [
+            "4380/1483",
+            "44/15",
+            "644/221"
+          ],
+          "deficit_slope": "1"
+        },
+        {
+          "sectors": "YBC",
+          "values": [
+            3,
+            3,
+            3
+          ],
+          "observed_means": [
+            "3",
+            "3",
+            "3"
+          ],
+          "deficit_slope": "0"
+        }
+      ],
+      "nested_including_repeats": 27,
+      "positive_inner_pairs": 6,
+      "minimum_twice_inner_minus_outer": "1",
+      "isotropic": "0"
+    },
+    {
+      "center": 59,
+      "priority": [
+        58,
+        56,
+        57
+      ],
+      "delta_probability": "12928/327743",
+      "regional_energy_change": "3118880/6882603",
+      "menus": [
+        {
+          "sectors": "",
+          "values": [
+            0,
+            0,
+            0
+          ],
+          "observed_means": [
+            "0",
+            "0",
+            "0"
+          ],
+          "deficit_slope": "0"
+        },
+        {
+          "sectors": "Y",
+          "values": [
+            1,
+            2,
+            2
+          ],
+          "observed_means": [
+            "2897/1483",
+            "29/15",
+            "423/221"
+          ],
+          "deficit_slope": "1"
+        },
+        {
+          "sectors": "B",
+          "values": [
+            2,
+            1,
+            2
+          ],
+          "observed_means": [
+            "2259/1483",
+            "23/15",
+            "341/221"
+          ],
+          "deficit_slope": "-1/2"
+        },
+        {
+          "sectors": "YB",
+          "values": [
+            3,
+            3,
+            2
+          ],
+          "observed_means": [
+            "3742/1483",
+            "38/15",
+            "562/221"
+          ],
+          "deficit_slope": "-1/2"
+        },
+        {
+          "sectors": "C",
+          "values": [
+            2,
+            2,
+            1
+          ],
+          "observed_means": [
+            "2259/1483",
+            "23/15",
+            "341/221"
+          ],
+          "deficit_slope": "-1/2"
+        },
+        {
+          "sectors": "YC",
+          "values": [
+            3,
+            2,
+            3
+          ],
+          "observed_means": [
+            "3742/1483",
+            "38/15",
+            "562/221"
+          ],
+          "deficit_slope": "-1/2"
+        },
+        {
+          "sectors": "BC",
+          "values": [
+            2,
+            3,
+            3
+          ],
+          "observed_means": [
+            "4380/1483",
+            "44/15",
+            "644/221"
+          ],
+          "deficit_slope": "1"
+        },
+        {
+          "sectors": "YBC",
+          "values": [
+            3,
+            3,
+            3
+          ],
+          "observed_means": [
+            "3",
+            "3",
+            "3"
+          ],
+          "deficit_slope": "0"
+        }
+      ],
+      "nested_including_repeats": 27,
+      "positive_inner_pairs": 6,
+      "minimum_twice_inner_minus_outer": "1",
+      "isotropic": "0"
+    },
+    {
+      "center": 59,
+      "priority": [
+        56,
+        57,
+        58
+      ],
+      "delta_probability": "12928/327743",
+      "regional_energy_change": "3118880/6882603",
+      "menus": [
+        {
+          "sectors": "",
+          "values": [
+            0,
+            0,
+            0
+          ],
+          "observed_means": [
+            "0",
+            "0",
+            "0"
+          ],
+          "deficit_slope": "0"
+        },
+        {
+          "sectors": "Y",
+          "values": [
+            1,
+            2,
+            2
+          ],
+          "observed_means": [
+            "2897/1483",
+            "29/15",
+            "423/221"
+          ],
+          "deficit_slope": "1"
+        },
+        {
+          "sectors": "B",
+          "values": [
+            2,
+            1,
+            2
+          ],
+          "observed_means": [
+            "2259/1483",
+            "23/15",
+            "341/221"
+          ],
+          "deficit_slope": "-1/2"
+        },
+        {
+          "sectors": "YB",
+          "values": [
+            3,
+            3,
+            2
+          ],
+          "observed_means": [
+            "3742/1483",
+            "38/15",
+            "562/221"
+          ],
+          "deficit_slope": "-1/2"
+        },
+        {
+          "sectors": "C",
+          "values": [
+            2,
+            2,
+            1
+          ],
+          "observed_means": [
+            "2259/1483",
+            "23/15",
+            "341/221"
+          ],
+          "deficit_slope": "-1/2"
+        },
+        {
+          "sectors": "YC",
+          "values": [
+            3,
+            2,
+            3
+          ],
+          "observed_means": [
+            "3742/1483",
+            "38/15",
+            "562/221"
+          ],
+          "deficit_slope": "-1/2"
+        },
+        {
+          "sectors": "BC",
+          "values": [
+            2,
+            3,
+            3
+          ],
+          "observed_means": [
+            "4380/1483",
+            "44/15",
+            "644/221"
+          ],
+          "deficit_slope": "1"
+        },
+        {
+          "sectors": "YBC",
+          "values": [
+            3,
+            3,
+            3
+          ],
+          "observed_means": [
+            "3",
+            "3",
+            "3"
+          ],
+          "deficit_slope": "0"
+        }
+      ],
+      "nested_including_repeats": 27,
+      "positive_inner_pairs": 6,
+      "minimum_twice_inner_minus_outer": "1",
+      "isotropic": "0"
+    },
+    {
+      "center": 22,
+      "priority": [
+        9,
+        23,
+        28
+      ],
+      "delta_probability": "12928/327743",
+      "regional_energy_change": "3118880/6882603",
+      "menus": [
+        {
+          "sectors": "",
+          "values": [
+            0,
+            0,
+            0
+          ],
+          "observed_means": [
+            "0",
+            "0",
+            "0"
+          ],
+          "deficit_slope": "0"
+        },
+        {
+          "sectors": "Y",
+          "values": [
+            1,
+            2,
+            2
+          ],
+          "observed_means": [
+            "2897/1483",
+            "29/15",
+            "423/221"
+          ],
+          "deficit_slope": "1"
+        },
+        {
+          "sectors": "B",
+          "values": [
+            2,
+            1,
+            2
+          ],
+          "observed_means": [
+            "2259/1483",
+            "23/15",
+            "341/221"
+          ],
+          "deficit_slope": "-1/2"
+        },
+        {
+          "sectors": "YB",
+          "values": [
+            3,
+            3,
+            2
+          ],
+          "observed_means": [
+            "3742/1483",
+            "38/15",
+            "562/221"
+          ],
+          "deficit_slope": "-1/2"
+        },
+        {
+          "sectors": "C",
+          "values": [
+            2,
+            2,
+            1
+          ],
+          "observed_means": [
+            "2259/1483",
+            "23/15",
+            "341/221"
+          ],
+          "deficit_slope": "-1/2"
+        },
+        {
+          "sectors": "YC",
+          "values": [
+            3,
+            2,
+            3
+          ],
+          "observed_means": [
+            "3742/1483",
+            "38/15",
+            "562/221"
+          ],
+          "deficit_slope": "-1/2"
+        },
+        {
+          "sectors": "BC",
+          "values": [
+            2,
+            3,
+            3
+          ],
+          "observed_means": [
+            "4380/1483",
+            "44/15",
+            "644/221"
+          ],
+          "deficit_slope": "1"
+        },
+        {
+          "sectors": "YBC",
+          "values": [
+            3,
+            3,
+            3
+          ],
+          "observed_means": [
+            "3",
+            "3",
+            "3"
+          ],
+          "deficit_slope": "0"
+        }
+      ],
+      "nested_including_repeats": 27,
+      "positive_inner_pairs": 6,
+      "minimum_twice_inner_minus_outer": "1",
+      "isotropic": "0"
+    }
+  ],
+  "shell": {
+    "volume_allowance": "1/100000",
+    "binomial_terms": 8,
+    "cases": [
+      {
+        "source": "same exterior mass",
+        "volume": "6924526621495139/1000000000000",
+        "mass_bracket": [
+          "858993125/17179869184",
+          "1717987587/34359738368"
+        ],
+        "mass_decimal": [
+          0.04999998054699972,
+          0.05000001945882104
+        ],
+        "acceleration_change_at_20": [
+          -4.8647052608430385e-11,
+          4.863250069320202e-11
+        ]
+      },
+      {
+        "source": "increased exterior mass",
+        "volume": "6924635235556649/1000000000000",
+        "mass_bracket": [
+          "1725237571/34359738368",
+          "1725238907/34359738368"
+        ],
+        "mass_decimal": [
+          0.050211021763971075,
+          0.050211060646688566
+        ],
+        "acceleration_change_at_20": [
+          -5.27651616721414e-07,
+          -5.275544099276885e-07
+        ]
+      }
+    ]
+  }
+}
