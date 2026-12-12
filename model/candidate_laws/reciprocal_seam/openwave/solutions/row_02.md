@@ -2,6 +2,10 @@
 
 **Open · expected 🚧.** The [catalogue experiment](../row_02/catalogue_balance/README.md) identifies a negative weak single after a booked transfer. Local probes distinguish one arrival from two even when the two final route readings agree exactly. The energy of the route alone gives no rest energy. The electron, muon and tau labels predict the same records here.
 
+[An empty receiver](../row_02/enclosure/transport/transfer/README.md) gains the negative single while the balancing charges stay put. Ten booked exchanges and two waits cancel the pulse. Moving the fixed suppliers between trials gives stationary differences of 0, +1/6 and −1/6. The charge's common energy cancels against the donor.
+
+[Passive recoil](../row_02/enclosure/pair/recoil/README.md) on the separated pair would require another store of work under the tested additive balance. [Opposite guide settings](../row_02/opposite_boosts/guide/README.md) give a factor of three where repeated boosts require more than four.
+
 [A complete turn](../row_02/enclosure/transport/README.md) carries −e past each of six contacts and restores every signed field reading on a Level 202 replica. The shortest such circuit uses ten booked exchanges. The [least peak field work](../row_02/enclosure/transport/short/README.md) is 7/36, including the initial 1/12. The loop phase responds to an extra cost of keeping the screening pattern together. Any additional price that the single carries throughout the comparison cancels.
 
 [Five interaction readings](../row_02/enclosure/coupling/README.md) recover the same 1/12 after the partner exchange and 1/9 before it. A [turn of the weak code](../row_02/enclosure/turns/README.md) separates two proposed material prices only with an independently calibrated drive. [Unequal terminal counts](../row_02/enclosure/residence/README.md) do not supply a difference in elapsed time on the reunited arms.

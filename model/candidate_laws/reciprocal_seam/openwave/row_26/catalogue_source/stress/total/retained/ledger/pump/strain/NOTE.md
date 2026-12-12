@@ -6,6 +6,8 @@
 
 The [support argument](../../../../../../../tagged_mass_response/released_source/MATCHED_RIM.md) removes changes of basis and unchanged holder terms. It leaves a potential energy response to physical strain. Here the single remaining scalar on a specified oscillator and support class is a **measurable ratio derivative**. Changes confined to the exterior give zero exactly. The original records lack a measured change of proper scale across the source.
 
+A [two-contact timing comparison](hands/NOTE.md) removes variation of the elapsed interval relative to a bridge energy. Held readings can test the [shape of a colour display](shape/NOTE.md). The [six-station experiment](scale/NOTE.md) rejects one way of using first arrivals for a physical dilation.
+
 ## What to read
 
 Use release **20261203-electric-seams-v1**, run **level202-r7904**, manifest SHA-256 **c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac**. This is a calculated follow-up. After the four drives on the registered chart, the owners of the twelve contacts around faces 77348 and 77458 compare the same sum $X=d^\top E/12$ as in the transfer. Take the half difference of the means with opposite overall signs. Choose $(m,n)=(57,-19)$ on calibration copies. At launch the signed electric displacement vanishes and the magnetic displacement is $-114$ in the face difference. Keep the sign and ticket on these copies.

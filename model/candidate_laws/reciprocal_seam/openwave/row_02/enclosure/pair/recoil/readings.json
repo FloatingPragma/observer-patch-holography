@@ -1,0 +1,41 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "pair_sha256": "62e3214c9584d767c224227e41215f6a263aa23e56e3a9a56aee2d6465758bed",
+  "scope": "Finite separated release. Fixed inventory and additive mode work. No outside energy.",
+  "owner": 1553777120,
+  "placements": 1260,
+  "without_lower": 1008,
+  "initial_stationary": "1/6",
+  "largest_stationary": "161/72",
+  "least_without_lower": "53/216",
+  "minimizers_without_lower": 4,
+  "stationary_spread": "149/72",
+  "quantum_lower_bound_squared": "5",
+  "minimum_absolute_mismatch": "17/216",
+  "powered_control": [
+    [
+      1553776928,
+      1553776931,
+      -1,
+      "7/36",
+      "-1"
+    ],
+    [
+      1553777120,
+      1553776928,
+      3,
+      "5/18",
+      "-1"
+    ],
+    [
+      1553777120,
+      1553777123,
+      1,
+      "53/216",
+      "-4/3"
+    ]
+  ],
+  "single_rest_cost": null
+}
