@@ -415,7 +415,7 @@ def test_reciprocal_seam_scorecard_retains_evidence_and_submission_hold():
     for key in ('OW-02', 'OW-26', 'OW-27', 'OW-28'):
         case = ev.criterion(result, key)
         line = next(s for s in rendered.splitlines() if s.startswith(f'| [{key}]'))
-        assert case['status'] == ('partial' if key == 'OW-27' else 'open') and case['note'] in line
+        assert case['status'] == ('partial' if key in ('OW-26', 'OW-27') else 'open') and case['note'] in line
         assert all(ev.report.local_link(s, directory) in line for s in case['evidence'])
     for number in range(1, 32):
         key = f'OW-{number:02}'
@@ -426,6 +426,9 @@ def test_reciprocal_seam_scorecard_retains_evidence_and_submission_hold():
         assert review['reading'] in line and review['limit'] in line
         assert f"Expected {review['expected_mark']}" in line
         assert ev.report.local_link(review['source'], directory) in line
+    gravity = ev.criterion(result, 'OW-26')['row_review']
+    assert 'inverse-square' in gravity['reading'] and 'same work and tag recoil' in gravity['limit']
+    assert gravity['expected_mark'] == '🚧'
     assert 'galactic' in ev.criterion(result, 'OW-19')['note']
     assert 'HOLD for submission' in ev.criterion(result, 'OW-28')['note']
     for switch in ('yes', True):
