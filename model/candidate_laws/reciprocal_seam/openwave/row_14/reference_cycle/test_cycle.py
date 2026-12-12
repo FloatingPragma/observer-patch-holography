@@ -3,7 +3,7 @@
 import json
 from math import atan2, asin, sqrt
 import unittest
-from .cycle import collect, RECEIPT, route
+from model.candidate_laws.reciprocal_seam.openwave.row_14.reference_cycle.cycle import collect, RECEIPT, route
 
 
 def decode(d):

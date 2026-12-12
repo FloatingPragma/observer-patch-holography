@@ -3,7 +3,7 @@
 import unittest
 import json
 import numpy as np
-from . import read
+from model.candidate_laws.reciprocal_seam.openwave.row_23.released_kernel import read
 
 
 class Kernel(unittest.TestCase):

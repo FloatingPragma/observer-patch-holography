@@ -1,0 +1,81 @@
+{
+  "unknown_background_control": {
+    "loss_and_relative_mass": [
+      [
+        197,
+        19107
+      ],
+      [
+        392,
+        37626
+      ],
+      [
+        585,
+        55563
+      ],
+      [
+        776,
+        72924
+      ]
+    ],
+    "empty_nats": 10000
+  },
+  "stationary_same_energy_loss_nats": [
+    0.059934,
+    0.059974
+  ],
+  "run": {
+    "level": 4,
+    "seed": 2026120113,
+    "release": "20261203-electric-seams-v1",
+    "manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+    "archive_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593"
+  },
+  "unit_meter_count": 331611915,
+  "alternating_minus_uniform": [
+    0.9797,
+    0.98
+  ],
+  "loss_nats": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.135209,
+      0.135263
+    ],
+    [
+      0.351246,
+      0.351409
+    ],
+    [
+      0.682245,
+      0.682627
+    ]
+  ],
+  "first_pair_inferred_empty_nats": [
+    0.663896,
+    0.667623
+  ],
+  "bends_steps_per_nat_squared": [
+    [
+      -7.887949,
+      -7.862663
+    ],
+    [
+      -2.947665,
+      -2.927746
+    ]
+  ],
+  "excluded_mass_error_per_sample_in_steps": 0.050916,
+  "control_empty_nats": 1271,
+  "control_losses": [
+    171,
+    380,
+    [
+      734.698303,
+      734.700104
+    ]
+  ]
+}
