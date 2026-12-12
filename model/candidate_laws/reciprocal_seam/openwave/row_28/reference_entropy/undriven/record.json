@@ -1,0 +1,87 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "panel_sha256": "f6d0d2b119f0bf0372c4a16f1243ded7a432c7f64e8682c50f181a5ce1918857",
+  "owners": 13504501,
+  "original_singles": 9647286,
+  "interior_births": 577724,
+  "enrolled": 11850,
+  "abstentions": 1653,
+  "crossing_births": 412,
+  "inside_doubles": 210,
+  "shot": {
+    "nonzero_shifts": 193,
+    "negative_inside": 227,
+    "sum_flux_thirds": -51,
+    "same_total_words": "48922239740221934043330199167152937996802468782162024305038617100223640433163365857287980630944495265402711581874250766240",
+    "two_sided_iid_fair_tail_billionths": [
+      43260410,
+      43260413
+    ],
+    "same_total_control": {
+      "archived": [
+        [
+          1430951477,
+          1430951485,
+          0,
+          0
+        ],
+        [
+          1430349341,
+          1430349338,
+          -3,
+          3
+        ]
+      ],
+      "other": [
+        [
+          1430951477,
+          1430951485,
+          -3,
+          3
+        ],
+        [
+          1430349341,
+          1430349338,
+          0,
+          0
+        ]
+      ]
+    },
+    "recovered_bits_sha256": "4365da0315585130daf31277d80aea7454597855f1369a12c2b7638e6ff099cb"
+  },
+  "dimensions": {
+    "support": "10576895500643977583230644928524336637254474927428499508554380724390492659780981533203027367035444557561459392400373732868096",
+    "full_flux_block": 1,
+    "total_flux_sectors": 413
+  },
+  "nats_billionths": {
+    "whole": [
+      285576638389,
+      285576638392
+    ],
+    "per_enrolled_link": [
+      24099293,
+      24099296
+    ],
+    "per_carrier_side": [
+      21149124,
+      21149127
+    ],
+    "given_all_fluxes": [
+      0,
+      0
+    ],
+    "total_flux_shannon": [
+      3736302532,
+      3736302535
+    ],
+    "given_total_flux": [
+      281840335855,
+      281840335858
+    ]
+  }
+}

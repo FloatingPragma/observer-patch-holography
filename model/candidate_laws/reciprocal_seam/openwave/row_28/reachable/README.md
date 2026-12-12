@@ -1,5 +1,7 @@
 # What can reach one observer?
 
+[A single delayed pulse](boundary/age/README.md) lets the receiving rim recover its age and signed chart share given exact calibration. [Two matched launches](boundary/README.md) give persistent detection even where the receiver cannot resolve all modes. These tests use free field comparisons.
+
 In v3 each enrolled journal comparison transmits origin-tagged sharp readings. After version zero, an observer compares its retained readings with its neighbours' previous versions. By induction its journal at version (r) contains exactly the tags originating at enrolled distance at most (r). On a complete finite preparation every reachable source has a shortest path with a source at each intermediate distance. The first empty arrival layer therefore seals the entire enrolled component. This gives a precise causal boundary for that observable and each named observer. [Versioned repair and confluence proof](../../../experiments/causal_order/VERSIONED_REPAIR.md)
 
 ## Complete histories and a certified prefix
