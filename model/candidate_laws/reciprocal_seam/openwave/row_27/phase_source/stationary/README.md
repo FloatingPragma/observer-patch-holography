@@ -1,5 +1,7 @@
 # A weighed source delays a pulse feature and turns its bearing inward
 
+[Two equally fast light patterns](clock/README.md) respond differently to the source. A [material hand](clock/material/README.md) remains unchanged during three source exchanges. These controls separate the observed line shift from a common change of clock rate.
+
 **Both receivers see a later falling edge and an inward turn when the measured source energy is higher.** The source can wait. Moving the launch by eight comparisons gives the same result. The calibrated optical signal changes before the falling edge, but the earliest arrival stays fixed. An independent magnetic pilot and the measured exchange energy predict the whole difference, including its dependence on the pulse.
 
 [Leading and trailing edges](front/README.md) · [Release every contact and test a second path](all_contacts/README.md) · [Persistent energy](../../../row_26/vacuum_release/resonant/README.md)

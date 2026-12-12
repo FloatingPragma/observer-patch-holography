@@ -1,5 +1,7 @@
 # An energy difference that survives an unknown wait
 
+[The local energy test](modular/README.md) now recovers the material work from two moving labels and independently from returned signals. Five joint outcomes give an exact balance between the parity entropy derivative and the change in the neighbours’ conditional entropy.
+
 **A neutral group of four stocks has a persistent internal energy gap.** Observers can weigh it on one contact. On the fully enrolled Level 4 sphere the simulated difference is **0.962078 to 0.962094 exchange units**. At every age the two preparations have identical load, charge and electric-field distributions. Their odd exchange probabilities differ.
 
 [Design](DESIGN.md) · [Counts and bounds](readings.json) · [Word and energy checks](shell.py) · [Replay](measure.py) · [Sixty-word test](test_shell.py) · [Finite release proof](RELEASE.md) · [Lean identities](Ring.lean)

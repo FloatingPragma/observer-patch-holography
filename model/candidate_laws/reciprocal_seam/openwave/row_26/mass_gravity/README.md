@@ -1,5 +1,7 @@
 # How can observers weigh a source and measure its gravity independently?
 
+A vacancy kick, a lower kick and two light echoes [weigh a neutral excitation](../vacuum_release/resonant/modular/README.md). Five exchange records give the same energy change in their modular response. This measures motion inside the excitation. Its inertia under translation of the entire body and its gravitational mass still need independent calibrations.
+
 The independently clocked −8 source shift predicts a −16 source–probe contact energy. A separate guide calibration then predicts all twelve held probabilities of a released vacancy. Removing the source-facing contact decouples the moving probe from the source. Exterior free fall and a common proper metric remain open. [Matched source, local clocks, signals and released matter](common_geometry/README.md)
 
 Two observer clocks and an independent spectrum resolve the stationary pair. Removing one neighbouring material contact at either end shifts the oscillation frequency to $\sqrt{65}$ by detuning the endpoints. Symmetric removal preserves the one-unit gap and changes the guard-minus-reference work from −½ to +7½. All four settings return the signal at two sender landmarks. The energy response to proper strain remains undetermined. [Joint measurements](stress/strain/README.md)
