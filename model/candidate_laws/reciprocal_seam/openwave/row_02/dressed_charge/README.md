@@ -12,7 +12,7 @@
 
 **At Level 4, observer 726 can hold one negative charge on two leaves by interference while the exit remains open.** Measured against that charge parked at the junction, the released line is 0.75 in neutral exchange units. Two and three simultaneous releases at distinct junctions give exactly 1.50 and 2.25. The raw electric energy with the supports included fails this test. The complete graph and a strict birth are in the archive. The phase experiments use replicas.
 
-**OW-02 and SM-e are open. HOLD for submission.** The parked reference already contains the charged stock. The pair comparison uses a vacant domain next to a filled domain. Their opposite load changes cancel any common single-stock contribution. No laboratory mass or 511 keV conversion enters these experiments.
+**OW-02 and SM-e are open. HOLD for submission.** The parked reference contains the charged stock. The pair comparison uses a vacant domain next to a filled domain. Their opposite load changes cancel any common single-stock contribution. The frequency decoder uses no laboratory mass. The [comparison with the electron benchmark](FRAME_REFERENCE.md#a-physical-clock-test) assumes one Planck time per comparison. The benchmark was known during the study.
 
 ## Which records distinguish the possibilities?
 
@@ -51,6 +51,12 @@ The journal identifies the contacts and the sharp source. A replica supplies the
 On the [observer record criterion](../../../../../../Lean/ObserverPatchHolography/EinsteinBranch/RecordMass.lean), an assignment must agree for every presentation with the same readings. For the two contacts all four sites remain weak singles on both arms of the phase test. Any scalar mass term on the weak doublet cancels site by site. The same cancellation holds for every gain and delay. The transfer reading is therefore insensitive to the additive single-stock energy whose value a weighing above vacancy would require. The [native offset theorem](../native_mass_identifiability/README.md) applies to the loading experiment as well.
 
 A comparison that can supply this missing information is joint work and mechanical recoil on a freely reidentified negative excitation. On a calibrated common mass shell, nonzero kinetic gain $K$ and momentum $p$ give $E_0=((pc)^2-K^2)/(2K)$. A second momentum tests the same inferred $E_0$. The bank current fails the momentum test on this preparation. The translating four-stock test keeps its compensators. A charged lepton name also requires independent spin and family readings on the weighed excitation. [Particle identification](../../../particles/standard_model/charged_lepton_comparison/composite_doublets/README.md)
+
+## Can one rate explain the whole clock record?
+
+For a sequence of doubled delays, the phase at the next delay must be twice the previous phase, up to whole turns. Two adjacent comparisons can each pass while requiring incompatible values of the first phase. The [clock check](phase_consistency.py) keeps the interval of phase errors allowed by all readings so far. If the next unwrapped angle exceeds twice the preceding angle by $r$, the new error is $2e-r$ for each surviving error $e$. Intersect this range with the new measurement allowance. An empty intersection rejects the record.
+
+The [ring test](test_circuit.py) and [gain test](test_edge_gain.py) introduce drift that passes every adjacent comparison. Both decoders reject those records. For a consistent sequence, the reported uncertainty keeps the full allowance of the final reading.
 
 ## Reproduction
 
