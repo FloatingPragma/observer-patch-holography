@@ -1,5 +1,13 @@
 # What the observer's scale reads with the electric field attached
 
+[Acceleration across two open links](WEAK_TRANSIT.md) is positive on every selected spin input. The inverse inertia ranges from .40510 to .41053 in squared contacts per neutral exchange exposure for the pooled preparation. Halving the two gains halves the response.
+
+[The magnetic energy of a circulating negative](WEAK_FLOW.md) gives a coefficient of 1/72 on six contacts across three schedules. It changes to 1/100 around two faces and vanishes with opposite current.
+
+[A neutral upper on the same scale](WEAK_AXIS.md) can reproduce the motion and terminal spin probabilities with the negative parked. A charge-controlled push distinguishes the moving stock.
+
+[A differential material clock](WEAK_DURATION.md) distinguishes pulse instruction errors and common recorder drift. A phase proportional to occupied duration on both commands and exchanges still gives the same readings.
+
 [Fixing the endpoints instead](WEAK_SCALE.md) leaves a single negative at H. Both signs of every work and speed probe retain the spin correlation on arrival. The pooled response gives 3.5541 to 3.6057 exchange exposures per squared slot, while the two reference outcomes give opposite signs at the same adjustment.
 
 [Weighing the relay charge on spin deliveries](WEAK_MIDPOINT.md) leaves the spin signal intact even when the relay records the exact slot and doubles the measured inertia by changing its contacts. The endpoints can carry the correlation.
