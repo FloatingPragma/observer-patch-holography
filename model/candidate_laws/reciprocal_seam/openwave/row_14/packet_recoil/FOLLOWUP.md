@@ -1,0 +1,9 @@
+# Following the excitation
+
+The original measurement found neutral-to-positive inverse velocity ratios above one and positive first apertures in both directions of the specified path. The equal vacuum amplitudes erased the ordinary neutral profile. Leaving the source's electric writes untouched gave equal slopes. These findings precede this extension.
+
+A vacancy is a possible rival carrier. The load centroid and the vacancy address obey an exact affine identity. Test three sharper readings on the same release.
+
+* Read all nine ranked positions separately and bound the finite displacement in each. Also ask for the same internal preparation on each occupied support at arrival. Keep rejections with zero centred contribution. Give a leakage bound and a bound on retention of the original two-angle three-group signal.
+* Mark the ordered charge word while erasing no alternatives for the location of the vacancy. The marked copy should have zero three-group signal and the same leading impulse slope. Test explicitly whether the cubic term in the actual joint motion can distinguish the two preparations. Compare the same two kicks and held third kick, the same source, geometric orientation and unsteered exposure. Use the registered generator and include every adjacent exchange. A remaining difference marks sensitivity to internal coherence. A common centroid response alone is insufficient to assign a mass to that coherence.
+* Repeat the velocity and centre comparisons on **every** shortest nine-hop path avoiding the exterior owner, including both orderings, with no search for a replacement. Keep all signs. Variations of position, visibility and charge profiles delimit the scope of the first receiver. Retain the same initial tree and supply the same chamber and vacuum questions at each location.

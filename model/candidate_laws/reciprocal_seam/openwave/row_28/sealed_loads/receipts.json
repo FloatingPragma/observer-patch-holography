@@ -1,0 +1,85 @@
+{
+  "design_sha256": "8a252f7cb6ed6b2196945e1b05b2dc063991a9016b80383da1f88ce852433932",
+  "release": "20261203-electric-seams-v1",
+  "index_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "replays": [
+    {
+      "level": 1,
+      "seed": 2026120113,
+      "receiver_and_neighbour": [
+        0,
+        16
+      ],
+      "seal_versions": [
+        12,
+        13
+      ],
+      "components": [
+        80
+      ],
+      "matched_receipt_cells": 6400,
+      "whole_journal_sha256": "2c49ff1f22d1abb925fd3cb4db321ba4888d15e61bf02d286f6350aff5207db0",
+      "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+      "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+      "inventory": [
+        12,
+        56,
+        12
+      ],
+      "placements": "438717598881518399358479200",
+      "log_placements_per_sphere_owner": 0.76682372694,
+      "changed_addresses": [
+        1,
+        2
+      ],
+      "first_detected_by_receiver": 2
+    },
+    {
+      "level": 2,
+      "seed": 2026120113,
+      "receiver_and_neighbour": [
+        0,
+        64
+      ],
+      "seal_versions": [
+        25,
+        25
+      ],
+      "components": [
+        3,
+        317
+      ],
+      "matched_receipt_cells": 102400,
+      "whole_journal_sha256": "08a0d255ac02db8f85dc1b65f530ad37664e6ceb73270993108d2f6d217728ff",
+      "archive_sha256": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb",
+      "manifest_sha256": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+      "inventory": [
+        48,
+        221,
+        48
+      ],
+      "placements": "838088151332198886104393066017696693653418831565090982172206774871543070008293742320802801524245304242496570000",
+      "log_placements_per_sphere_owner": 0.798157229159,
+      "changed_addresses": [
+        1,
+        2
+      ],
+      "first_detected_by_receiver": 2
+    }
+  ],
+  "prefix": {
+    "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+    "summary_sha256": "8774e4f45dccb4a7ad942af396e649c7e0593d7b905d9a0d9d054588652500da",
+    "observed": 91149110,
+    "version": 7904,
+    "sealed": false
+  },
+  "bound": {
+    "sphere_owners": "826319960987810748689894135040963799785505853705351524105810994093007239045389182281486513049644106059489015031279197880320",
+    "iid_load_entropy_nats": 0.796311640174,
+    "mean_conditional_nats_per_owner_exceeds": "0.74056",
+    "likely_fixed_inventory_nats_per_owner_exceeds": "0.7405",
+    "exceptional_probability_below": "1e-100",
+    "insufficient_memory_success_exponent_exceeds": "0.33275"
+  }
+}
