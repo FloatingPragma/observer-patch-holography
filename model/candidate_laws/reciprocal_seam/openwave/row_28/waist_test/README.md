@@ -52,6 +52,8 @@ We tested one relative-area reader on the certified central window. Assign each 
 
 ## Can the three nearest reflectors survey a stationary shell?
 
+**Extension.** [Allow the receiver to be anywhere in a static patch](../moving_surface/cap/TOURS.md) and give the three beacons different lapses. The three tours need a mean receiver-to-beacon clock ratio greater than 1.124924. The phase readings give less than 1.000842. The prompt optical interpretation fails even after removing the central and common-lapse assumptions used below.
+
 At the nearest three reflectors, the direct returns all reached central appointment 2, and all six ordered tours through two reflectors reached appointment 4. Grant a stationary common shell, prompt direct optical propagation, and a central clock measuring proper time. Let `s` be the radial optical distance and `R` the static horizon radius in the same units. A reflector pair separated by sky angle `θ` has optical separation `d = 2R asinh(sinh(s/R) sin(θ/2))`. Its ratio `d/(2s)` is the elapsed time from the direct return to the tour return divided by the direct round-trip time. [Static-patch geometry](https://arxiv.org/abs/1109.4942)
 
 For any three unit sky directions, at least one of the pair angles is at most 120°. Otherwise the squared norm of the sum of the three vectors would be negative. Thus the shortest of the three chord ratios is at most `asinh(k sinh x)/x`, with `k = √3/2` and `x = s/R`. This upper limit increases with `x`. The numerator vanishes at zero and its second derivative is `k(1−k²)sinh(x)/(1+k²sinh²(x))^(3/2) > 0`. The common shell lapse is `q = sech x`. [Lean proof of the angle bound](ShellLapse.lean)

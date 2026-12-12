@@ -4,6 +4,8 @@
 
 [Exact replay](check.py) · [Receipt](record.json) · [Controls](test_cap.py) · [Alternative using two motions](../PAIR.md)
 
+**Can we avoid assigning latitudes?** [Three beacons and three tours](TOURS.md) test direct propagation even for a receiver away from the centre, with different beacon rates. The routes require a mean inverse clock ratio above 1.124924. The three beacon readings give less than 1.000842. This excludes the proposed use of those tours for every positive de Sitter radius.
+
 ## What has to be measured independently
 
 Use light-distance units, spacetime signature −+++ and the [same Einstein equation and stress convention](../../vacuum_source/README.md) throughout. Assume the following on one smooth timelike tube in the reconstructed four-dimensional spacetime.
