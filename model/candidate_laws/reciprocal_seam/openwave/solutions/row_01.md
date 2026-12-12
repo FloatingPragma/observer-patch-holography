@@ -137,6 +137,10 @@ The same observation in an OPH universe:
 
 ## The experiment
 
+**Two archived panels.** With stock labels withheld, [14 exchanges at each end of the Level 202 catalogue](../row_01/catalogue_echo/README.md) give the same five groups of sizes 2, 2, 3, 3, 4. Only one magnitude occurs with both signs. [whole_from_counts](../row_01/catalogue_echo/Menu.lean) proves that these two count properties force the whole unit for additive products and arbitrary real colour responses. [whole_of_parent](../row_01/catalogue_echo/Parent.lean) uses the measured parent and the signed support in place of additivity. Both compare the same stock responses across sites. The seeded sharp preparation selects the ordered inputs. Neither proof needs a possible-charge grid. The labelled deliveries and inverses check the prediction on the release. These experiments establish the sharp shares needed for the disjoint-cut implication in link 8.
+
+**Which electric response does the material process require?** The [two partner reports](../row_01/order_stabilizer/README.md) each select a different rank-one null direction. The [pooled four-turn test](../row_01/primitive_character/README.md) has return 5/8. [whole_shares](../row_01/primitive_character/Whole.lean) proves the integral alternatives, including aliases, for sharp additive shares. A [routed test](../row_01/port_reference/routing/README.md) agrees separately on the two products. All material readings survive a change in the electric split. The register of weak assignments used at production supplies the equality with the electric result.
+
 **A measurement without an assigned neutral label.** In the [order test](../experiments/return_balance/README.md), two pairs of observers report only which order their stocks returned in. One compares a double with a vacancy, the other compares both strict products. The measured equality of the parent magnitude and the product difference, with a nonzero parent, forces one whole and one zero by [ParentGap.lean](../experiments/return_balance/ParentGap.lean) on the additive response. Two other pairings check that inference without using additivity. The [proof for arbitrary sharp signed counts](../experiments/return_balance/ClosedCuts.lean) bounds the distance to either half by at least 1/6 of the parent. A whole reading requires net colour count divisible by three. [The 153 material terms](../experiments/return_balance/SELECTION.md) leave a real family of splits even after trace balance and normalization. The deployed electric assignment selects the measured member. The experiment uses coherent splitters, a common field preparation and a shared response across placements.
 
 **Completed exact census and circuit comparison.** Collider and Python agree on all 459 exact branch records across
@@ -187,17 +191,6 @@ observers on two disjoint closed rims around a Level 202 release read (−1, 0) 
 route, with probability ½ each and zero cross moment, and every owner's comparison of its own seam sum with its own
 charge balances.
 
-**The named mechanism.** The charge is to be topological. Proved on a balanced preparation: every closed cut reads
-its enclosed charge and keeps it under deformation across neutral owners. Not yet shown: that this invariance alone
-makes the reading whole. The quantized field of the declared construction is non-compact, with real seam and face
-variables, and carries no winding class.
+The [maintainer’s ruling](https://github.com/openwave-labs/openwave/issues/783#issuecomment-7554634690) makes topology optional. On a balanced preparation the measured cut is invariant under deformations across neutral sites. The field accepts real readings. The whole unit in this comparison follows from the strict product measurements and the finite preservation theorem. The colour-singlet gauge theorem separately requires the electromagnetic branch.
 
-**Alternate explanation.** The whole unit comes from the gauge group of the matter code and from the owners' Gauss
-comparison. Proved: only gain one keeps those comparisons balanced on any finite graph, completed services move charge
-between regions only in whole units, and colour singlets of the gauge group carry whole charge given Q = T3 + Y.
-Exact on the complete spheres of Levels 1 to 4: the field step keeps every owner's Gauss comparison.
-On the archived Level 2 sphere the charge camera records every cell's change of charge equal to its outward link
-changes, and each repaired gateway moves one whole unit or none ([E22](https://ldc.floatingpragma.ai/evidence.html#E22)).
-Measured: the same readers resolve two sharp halves when half the current is deposited, and the colour levels read one
-third of the weak unit, which fixes the isospin weight and excludes Q = Y. Remote signals determine a zero offset for the deployed meter. Independent selection of that response is open. OpenWave requires no named mechanism and scores the reading. This
-explanation is the OPH route to that reading and claims no winding.
+The [producer](../../coupled/electric_run.cpp#L101-L105) checks one product against zero and the other against the double before any trial. The anonymous comparisons recover that assignment, and the apparatus separates it from other representable responses. The open question is why the physical seam uses that assignment independently of the check. Local Partial, expected 🚧. The full-credit request stays on hold.

@@ -1,5 +1,9 @@
 # Row 1 · Quantized electric charge
 
+**Two sets of 14 Level 202 exchanges identify a whole charge and zero from anonymous receipts.** Five different changes reduce to four when signs are ignored. Two of the changes occur three times each. Equal halves would give all even counts. Unequal nonzero shares would give two or more opposite pairs. A separate parent reading establishes the same conclusion without assuming the products add up. [Catalogue records and proofs](catalogue_echo/README.md)
+
+Observers can also compare material turns with the electric record. [Each partner report](order_stabilizer/README.md) picks a different silent direction. [Four turns](primitive_character/README.md) match the average electrical response at all twelve ports. A [signed chart](port_reference/CHART.md) and a [two-station comparison](port_reference/routing/README.md) recover both individual returns. Changing the electric write leaves all the material comparisons intact.
+
 Two pairs of observers can establish a whole unit without naming a neutral product in advance. Each pair records only whether its stocks came back in order. Their answers agree with probability ¾ on sharp links. Comparing the other pairings checks which product matches the parent. A separate proof bounds the distance from a half unit on every sharp additive cut. [Order experiment and finite proofs](../experiments/return_balance/README.md) · [Which electrical rule does the material repair select?](../experiments/return_balance/SELECTION.md)
 
 Two Level 202 listeners can reconstruct two different deliveries from one record each. One empty station received the parent charge, the other received zero. The calculation allows arbitrary real amounts. Two equal halves would have given the same signal. [Two distant listeners](remote_charge/README.md) · [Five occupied receivers](../experiments/occupied_receivers/README.md)
