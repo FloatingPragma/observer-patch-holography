@@ -2,7 +2,7 @@
 
 from functools import cache
 import json
-from math import asin, log, pi, sqrt
+from math import asin, log, pi, sqrt, ulp
 
 import mpmath as mp
 from mpmath.matrices.eigen_symmetric import tridiag_eigen
@@ -227,8 +227,11 @@ def infer(samples):
     extra = weights[0]@dv+grad[0]@gains
     radius = err+sum(grad[0])*tol+remainder+1e-33
     low, high = map(float, edge.certificate(M))
-    return dict(neutral_shift=h, rate_error=err, diagonal_shifts=dv.tolist(),
-                isolated_shifts=isolated, isolated_error=24*err,
+    # An isolated contact can depart much further from unity than an open gain.
+    # Charge the reported binary64 estimates for the final decimal conversion too.
+    export_error = max(map(ulp, isolated))
+    return dict(neutral_shift=h, rate_error=err+1e-34, diagonal_shifts=dv.tolist(),
+                isolated_shifts=isolated, isolated_error=24*err+export_error,
                 open_shifts=gains.tolist(), open_error=tol,
                 predicted=(float(low+extra-radius), float(high+extra+radius)))
 

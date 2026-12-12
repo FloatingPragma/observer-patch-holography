@@ -276,6 +276,12 @@ jobs:
           python -B -W error -m "$pkg.edge_camera" .ci/dressed-charge/docs/LSS/data/player-electric
           python -B -W error -m "$pkg.edge_pair" .ci/dressed-charge/docs/LSS/data/player-electric
           python -B -W error -m "$pkg.edge_gain"
+          python -B -W error -m "$pkg.edge_layers"
+          python -B -W error -m "$pkg.face_recoil" .ci/dressed-charge/docs/LSS/data/player-electric
+          python -B -W error -m "$pkg.scatter"
+          python -B -W error -m "$pkg.scatter_window"
+          python -B -W error -m "$pkg.pulse_recoil"
+          python -B -W error -m "$pkg.pulse_impulse"
           python -B -W error -m "$pkg.weigh" --verify \
             --archive "$RUNNER_TEMP/charged-area-release" --collider .ci/dressed-charge
       - name: Weigh the charged contact and verify the compensated pair threshold

@@ -1,5 +1,9 @@
 # What the observer's scale reads with the electric field attached
 
+**A finite collision transfers energy between the two partners.** On Level 4 replicas the [moving packets](PULSE_RECOIL.md) give a common band half-gap of 0.03903 to 0.04407 in neutral exchange units with the gain and centre left free. [Kicking the same packets](PULSE_IMPULSE.md) gives five different immediate responses. The measured alternating electric work accounts for the half-gap. [Two Level 202 births](FACE_RECOIL.md) give a separate control where the field responds and the primary contact transfers no charge.
+
+The [ideal scattering calculation](SCATTER.md) predicts which neutral signals reverse. The [finite window](SCATTER_WINDOW.md) tests the local phase and a held launch without identifying a stationary wave on the entire finite guide. [Alternating which contacts open](EDGE_LAYERS.md) tests whether the tiny charging frequency survives a local exchange schedule.
+
 **The lowest charge reading changes with the scale.** On [two Level 202 camera replicas](EDGE_CAMERA.md), observers 1569296118 and 1597173462 use the recorded negative singles and a prepared electric guide. The [45-site device](CHARGED_EDGE.md) gives a positive first line at 3.92685 × 10⁻²³ radians per comparison. The [joint counter](EDGE_PAIR.md) reads 1.905 to 2.082 times the single reading. Changing one length by four sites moves that ratio to about 1 or 82. The sharp counts are simulations. None of the sixteen tested lengths gives the electron benchmark under the [stated clock conversion](FRAME_REFERENCE.md).
 
 **Which choices matter?** The [other 44 lines](EDGE_GAIN.md) predict the first frequency if the held electric terms transfer to the open guide. A [separate field step](EDGE_SPLIT.md) removes the tiny scale. A [different storage arm](FRAME_REFERENCE.md) changes the nine-site reading, and [sequential releases](FRAME_SPLIT.md) test confinement under different timing. [Replaying the aperture](FRAME_CAMERA.md) distinguishes the recorded field from the prepared field. The [barrier test](CLOCK_BARRIER.md) measures a splitting with the same charge on both sides.
@@ -112,6 +116,12 @@ python -B -W error -m "$pkg.edge_split"
 python -B -W error -m "$pkg.edge_camera" "$COLLIDER/docs/LSS/data/player-electric"
 python -B -W error -m "$pkg.edge_pair" "$COLLIDER/docs/LSS/data/player-electric"
 python -B -W error -m "$pkg.edge_gain"
+python -B -W error -m "$pkg.edge_layers"
+python -B -W error -m "$pkg.face_recoil" "$COLLIDER/docs/LSS/data/player-electric"
+python -B -W error -m "$pkg.scatter"
+python -B -W error -m "$pkg.scatter_window"
+python -B -W error -m "$pkg.pulse_recoil"
+python -B -W error -m "$pkg.pulse_impulse"
 python -B -W error -m "$pkg.weigh" --archive "$ARCHIVE" --collider "$COLLIDER" --verify
 python -B -W error -m "$pkg.echo" --verify
 python -B -W error -m "$pkg.path_clock" --verify

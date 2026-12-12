@@ -4050,7 +4050,7 @@
    "category": "Particle Masses",
    "status": "Partial",
    "what": "The electron mass is the rest energy of the lightest charged lepton; it sets the size of atoms and the energy scale of chemistry.",
-   "why": "The charged contact gives a signed kinetic response and two replica receivers resolve a guide-dependent charging energy, leaving the lepton identity and free rest energy open.",
+   "why": "The same charged packets give different impulse responses and a common gap accounted for by measured electric supports, leaving the free rest energy and lepton identity open.",
    "premises": [
     "PR-15",
     "PR-47"
@@ -4077,6 +4077,12 @@
     "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/nine_echo/Nine.lean"
    ],
    "model": [
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/edge_layers.py",
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/face_recoil.py",
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/scatter.py",
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/scatter_window.py",
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/pulse_recoil.py",
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/pulse_impulse.py",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/frame_split.py",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/frame_reference.py",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/frame_camera.py",
@@ -6228,7 +6234,7 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "The electron's rest energy is the energy equivalent of its mass and anchors the energy scale of the charged-lepton sector.",
-   "why": "Matched guides admit twice the single charging cost by construction, and none of the sixteen lengths reproduces the electron benchmark on the calibrated clock.",
+   "why": "Finite recoil readings measure a guide gap, while matched guides admit twice the charging cost by construction and none of the sixteen lengths reproduces the electron benchmark on the calibrated clock.",
    "premises": [],
    "lean": [
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/ChargedBand.lean",
@@ -6269,6 +6275,12 @@
     "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/recoil_balance/SevenRecoil.lean"
    ],
    "model": [
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/edge_layers.py",
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/face_recoil.py",
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/scatter.py",
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/scatter_window.py",
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/pulse_recoil.py",
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/pulse_impulse.py",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/frame_split.py",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/frame_reference.py",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/frame_camera.py",

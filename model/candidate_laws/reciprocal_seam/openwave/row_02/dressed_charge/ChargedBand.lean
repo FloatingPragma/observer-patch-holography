@@ -174,4 +174,36 @@ theorem second_node (cancel : ∀ u v : R, v ≠ 0 → u*v = 0 → u = 0)
 
 end Exit
 
+namespace Recoil
+
+/-- At one seat, u is the amplitude, s the sum of neighboring amplitudes
+and t the sum reached in two hops. Missing neighbors contribute nothing.
+Use a signed staggered cost m at this seat, hence -m at each neighbor. -/
+theorem finite_square (j m u s t : R) :
+    m*(m*u-j*s) - j*(-m*s-j*t) = m*m*u+j*j*t := by grind
+
+/-- v is the second readout of G, t the real boundary cross term, b the
+endpoint probability and p the measured squared cosine. Clear quarters.
+The two premises expand the square about the fitted centre and evaluate
+it by the finite recurrence, respectively. -/
+theorem moment_offset (v t b p u j c m a : R)
+    (expand : a = 4*v+4*j*t+j*j*b-8*c*u-4*c*j*b+4*c*c)
+    (measured : a = 4*m*m+j*j*(4*p-b)) :
+    4*v+4*j*t-j*j*(4*p-2*b) = 4*c*(2*u+j*b)+4*(m*m-c*c) := by
+  grind
+
+/-- At unit exchange with centre -m, the same measurements give the
+half-gap when the corrected first moment is nonzero. -/
+theorem packet_inverse (v t b p u m : R)
+    (mom : 4*v+4*t-(4*p-2*b) = 4*(-m)*(2*u+b)+4*(m*m-(-m)*(-m))) :
+    4*m*(2*u+b) = 4*p-2*b-4*v-4*t := by grind
+
+/-- The measured loss of the neutral signal pays the charged gain and
+the connected contact energy. Omitting that term biases the inverse. -/
+theorem contact_correction (loss gain adjacent odd j : R)
+    (balance : gain-loss+j*odd-adjacent = 0) :
+    gain = loss+adjacent-j*odd := by grind
+
+end Recoil
+
 end ReciprocalSeam.ChargedBand
