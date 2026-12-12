@@ -282,6 +282,9 @@ jobs:
           python -B -W error -m "$pkg.scatter_window"
           python -B -W error -m "$pkg.pulse_recoil"
           python -B -W error -m "$pkg.pulse_impulse"
+          python -B -W error -m "$pkg.response_balance"
+          python -B -W error -m "$pkg.label_clock"
+          python -B -W error -m "$pkg.label_recoil"
           python -B -W error -m "$pkg.weigh" --verify \
             --archive "$RUNNER_TEMP/charged-area-release" --collider .ci/dressed-charge
       - name: Weigh the charged contact and verify the compensated pair threshold

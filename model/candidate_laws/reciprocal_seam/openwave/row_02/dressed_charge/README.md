@@ -1,5 +1,9 @@
 # What the observer's scale reads with the electric field attached
 
+**The three [registered labels](../../row_11/echo/registration/README.md) give the same response on direct delivery.** The [joint impulse and label detector](LABEL_RECOIL.md) can distinguish them when one arm takes a different route. The [passive clock](LABEL_CLOCK.md) gives identical energy spectra for the three labels at each station. After one free comparison the chance of keeping the label is 0.960423 at the source and 0.950705 at the receiver.
+
+On the Level 4 apparatus, [four launches and a withheld collision](RESPONSE_BALANCE.md) distinguish alternating electric costs from alternating exchange. Separate local measurements at every seat and bond leave less than 0.000109 neutral exchange units unaccounted for relative to the parked calibration.
+
 **A finite collision transfers energy between the two partners.** On Level 4 replicas the [moving packets](PULSE_RECOIL.md) give a common band half-gap of 0.03903 to 0.04407 in neutral exchange units with the gain and centre left free. [Kicking the same packets](PULSE_IMPULSE.md) gives five different immediate responses. The measured alternating electric work accounts for the half-gap. [Two Level 202 births](FACE_RECOIL.md) give a separate control where the field responds and the primary contact transfers no charge.
 
 The [ideal scattering calculation](SCATTER.md) predicts which neutral signals reverse. The [finite window](SCATTER_WINDOW.md) tests the local phase and a held launch without identifying a stationary wave on the entire finite guide. [Alternating which contacts open](EDGE_LAYERS.md) tests whether the tiny charging frequency survives a local exchange schedule.
@@ -122,6 +126,9 @@ python -B -W error -m "$pkg.scatter"
 python -B -W error -m "$pkg.scatter_window"
 python -B -W error -m "$pkg.pulse_recoil"
 python -B -W error -m "$pkg.pulse_impulse"
+python -B -W error -m "$pkg.response_balance"
+python -B -W error -m "$pkg.label_clock"
+python -B -W error -m "$pkg.label_recoil"
 python -B -W error -m "$pkg.weigh" --archive "$ARCHIVE" --collider "$COLLIDER" --verify
 python -B -W error -m "$pkg.echo" --verify
 python -B -W error -m "$pkg.path_clock" --verify
