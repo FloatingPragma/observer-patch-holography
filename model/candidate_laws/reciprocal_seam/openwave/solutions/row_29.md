@@ -1,5 +1,7 @@
 # Row 29 · Electromagnetic waves (Maxwell)
 
+[Compare a pulse with the voltage at its receiver](../experiments/ranged_voltage/README.md) In a commissioned Level 202 comparison 85 of 141 selected receivers detect a signal. Two report first responses at appointments 9 and 12 with voltages 1.228 and 0.896 against the same terminal. A common clock factor preserves this reversed order. A physical distance requires calibrated return and detector delays. A missed arrival supplies no range.
+
 On three enrolled Level 202 faces, electric-field measurements bounded the probability of exactly one quantum in the three selected modes at 92.29% or higher after the source herald. A classical coherent pulse with the same mean energy gave a different coincidence reading. [Can receivers count one quantum of radiation?](../row_29/occupation_counters/README.md)
 
 In observer 0’s first 13 local versions on Level 202, all 194 first load reports carried the origin’s initial reading. At 19 origins, repair changed the reading on the material cut. The version orders first arrivals for observer 0. [What does the first load report date?](../experiments/native_record_provenance/README.md)

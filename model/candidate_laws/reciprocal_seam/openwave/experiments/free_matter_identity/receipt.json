@@ -1,0 +1,1411 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "input_sha256": {
+    "readings.json": "87a42a6f9e992b24f382af74815c421a5ab935ac4748db0fd3ffdef6492a8de8",
+    "electric.py": "990a421bad592d30eed5459e770b384b2e7720faafda13c3e87ad98f4c3de76d",
+    "replay.py": "d777cf61d5647650e452575ffcd6a68ab5aa636987ebf69145db801bc0566806",
+    "DESIGN.md": "b284f6f9e6733e00e38e0c9aea199c4e4155ca0ef02ec9dea9e859d9be56f4ad",
+    "EXTENSION.md": "5ff66f780fd61ebe1f7ee165451767463b50edea3d04ff1620a22e0a6ab28c8e"
+  },
+  "sites": [
+    1569393264,
+    1569393220,
+    1569393544,
+    1569393547,
+    1569393545
+  ],
+  "services": [
+    {
+      "a": 1569393264,
+      "b": 1569393220,
+      "rank": 9,
+      "words": [
+        24,
+        18
+      ],
+      "electric_thirds": [
+        -3,
+        3
+      ]
+    },
+    {
+      "a": 1569393220,
+      "b": 1569393544,
+      "rank": 35,
+      "words": [
+        1,
+        4
+      ],
+      "electric_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "a": 1569393544,
+      "b": 1569393547,
+      "rank": 36,
+      "words": [
+        24,
+        18
+      ],
+      "electric_thirds": [
+        0,
+        0
+      ]
+    },
+    {
+      "a": 1569393547,
+      "b": 1569393545,
+      "rank": 37,
+      "words": [
+        1,
+        4
+      ],
+      "electric_thirds": [
+        0,
+        0
+      ]
+    }
+  ],
+  "reporter_tests": [
+    {
+      "owners": 3,
+      "first_strict": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "minimum_fixed_reporters": 1
+    },
+    {
+      "owners": 5,
+      "first_strict": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "minimum_fixed_reporters": 2
+    },
+    {
+      "owners": 7,
+      "first_strict": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "minimum_fixed_reporters": 3
+    },
+    {
+      "owners": 9,
+      "first_strict": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "minimum_fixed_reporters": 4
+    }
+  ],
+  "primary": {
+    "joint_with_first_bit": {
+      "sham": [
+        {
+          "local_record": [
+            [
+              0,
+              2,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              [
+                1,
+                -3
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          ],
+          "first_strict": 1,
+          "p": "1/2"
+        },
+        {
+          "local_record": [
+            [
+              0,
+              2,
+              1,
+              3
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          ],
+          "first_strict": 1,
+          "p": "1/2"
+        }
+      ],
+      "0U": [
+        {
+          "local_record": [
+            [
+              1,
+              2,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              [
+                1,
+                -3
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "first_strict": 0,
+          "p": "1/2"
+        },
+        {
+          "local_record": [
+            [
+              1,
+              2,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              1,
+              3,
+              -3
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                -3
+              ]
+            ]
+          ],
+          "first_strict": 0,
+          "p": "1/2"
+        }
+      ],
+      "0L": [
+        {
+          "local_record": [
+            [
+              1,
+              2,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              [
+                1,
+                -3
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "first_strict": 0,
+          "p": "1/2"
+        },
+        {
+          "local_record": [
+            [
+              1,
+              2,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              1,
+              3,
+              -3
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                -3
+              ]
+            ]
+          ],
+          "first_strict": 0,
+          "p": "1/2"
+        }
+      ],
+      "2U": [
+        {
+          "local_record": [
+            [
+              1,
+              2,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              [
+                1,
+                -3
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "first_strict": 1,
+          "p": "1/2"
+        },
+        {
+          "local_record": [
+            [
+              1,
+              2,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              1,
+              3,
+              -3
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                -3
+              ]
+            ]
+          ],
+          "first_strict": 1,
+          "p": "1/2"
+        }
+      ],
+      "2L": [
+        {
+          "local_record": [
+            [
+              1,
+              2,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              [
+                1,
+                -3
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "first_strict": 1,
+          "p": "1/2"
+        },
+        {
+          "local_record": [
+            [
+              1,
+              2,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              1,
+              3,
+              -3
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                -3
+              ]
+            ]
+          ],
+          "first_strict": 1,
+          "p": "1/2"
+        }
+      ],
+      "4U": [
+        {
+          "local_record": [
+            [
+              0,
+              2,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              [
+                1,
+                -3
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "first_strict": 1,
+          "p": "1/2"
+        },
+        {
+          "local_record": [
+            [
+              0,
+              2,
+              1,
+              3
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "first_strict": 1,
+          "p": "1/2"
+        }
+      ],
+      "4L": [
+        {
+          "local_record": [
+            [
+              0,
+              2,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              [
+                1,
+                -3
+              ],
+              [
+                1,
+                -3
+              ]
+            ]
+          ],
+          "first_strict": 1,
+          "p": "1/2"
+        },
+        {
+          "local_record": [
+            [
+              0,
+              2,
+              1,
+              3
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                -3
+              ]
+            ]
+          ],
+          "first_strict": 1,
+          "p": "1/2"
+        }
+      ]
+    },
+    "distances": {
+      "sham_0U": {
+        "joint": "1",
+        "extra": "1",
+        "presence": "1",
+        "charge": "1/2"
+      },
+      "sham_0L": {
+        "joint": "1",
+        "extra": "1",
+        "presence": "1",
+        "charge": "1/2"
+      },
+      "sham_2U": {
+        "joint": "1",
+        "extra": "1",
+        "presence": "1",
+        "charge": "1/2"
+      },
+      "sham_2L": {
+        "joint": "1",
+        "extra": "1",
+        "presence": "1",
+        "charge": "1/2"
+      },
+      "sham_4U": {
+        "joint": "1",
+        "extra": "1",
+        "presence": "1",
+        "charge": "0"
+      },
+      "sham_4L": {
+        "joint": "1",
+        "extra": "1",
+        "presence": "1",
+        "charge": "1"
+      },
+      "0U_0L": {
+        "joint": "0",
+        "extra": "0",
+        "presence": "0",
+        "charge": "0"
+      },
+      "0U_2U": {
+        "joint": "0",
+        "extra": "1",
+        "presence": "0",
+        "charge": "0"
+      },
+      "0U_2L": {
+        "joint": "0",
+        "extra": "1",
+        "presence": "0",
+        "charge": "0"
+      },
+      "0U_4U": {
+        "joint": "1",
+        "extra": "1",
+        "presence": "0",
+        "charge": "1/2"
+      },
+      "0U_4L": {
+        "joint": "1",
+        "extra": "1",
+        "presence": "0",
+        "charge": "1/2"
+      },
+      "0L_2U": {
+        "joint": "0",
+        "extra": "1",
+        "presence": "0",
+        "charge": "0"
+      },
+      "0L_2L": {
+        "joint": "0",
+        "extra": "1",
+        "presence": "0",
+        "charge": "0"
+      },
+      "0L_4U": {
+        "joint": "1",
+        "extra": "1",
+        "presence": "0",
+        "charge": "1/2"
+      },
+      "0L_4L": {
+        "joint": "1",
+        "extra": "1",
+        "presence": "0",
+        "charge": "1/2"
+      },
+      "2U_2L": {
+        "joint": "0",
+        "extra": "0",
+        "presence": "0",
+        "charge": "0"
+      },
+      "2U_4U": {
+        "joint": "1",
+        "extra": "1",
+        "presence": "0",
+        "charge": "1/2"
+      },
+      "2U_4L": {
+        "joint": "1",
+        "extra": "1",
+        "presence": "0",
+        "charge": "1/2"
+      },
+      "2L_4U": {
+        "joint": "1",
+        "extra": "1",
+        "presence": "0",
+        "charge": "1/2"
+      },
+      "2L_4L": {
+        "joint": "1",
+        "extra": "1",
+        "presence": "0",
+        "charge": "1/2"
+      },
+      "4U_4L": {
+        "joint": "1",
+        "extra": "1",
+        "presence": "0",
+        "charge": "1"
+      }
+    }
+  },
+  "mixed_quiet_exchange": {
+    "joint_with_first_bit": {
+      "sham": [
+        {
+          "local_record": [
+            [
+              1,
+              2,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              3,
+              -3
+            ],
+            [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                -3
+              ]
+            ]
+          ],
+          "first_strict": 1,
+          "p": "1/2"
+        },
+        {
+          "local_record": [
+            [
+              1,
+              2,
+              0,
+              3
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "first_strict": 1,
+          "p": "1/2"
+        }
+      ],
+      "0U": [
+        {
+          "local_record": [
+            [
+              1,
+              2,
+              0,
+              3
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "first_strict": 0,
+          "p": "1"
+        }
+      ],
+      "0L": [
+        {
+          "local_record": [
+            [
+              1,
+              2,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              3,
+              -3
+            ],
+            [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                -3
+              ]
+            ]
+          ],
+          "first_strict": 0,
+          "p": "1"
+        }
+      ],
+      "2U": [
+        {
+          "local_record": [
+            [
+              1,
+              2,
+              0,
+              3
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "first_strict": 1,
+          "p": "1"
+        }
+      ],
+      "2L": [
+        {
+          "local_record": [
+            [
+              1,
+              2,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              3,
+              -3
+            ],
+            [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                -3
+              ]
+            ]
+          ],
+          "first_strict": 1,
+          "p": "1"
+        }
+      ],
+      "4U": [
+        {
+          "local_record": [
+            [
+              1,
+              2,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              [
+                1,
+                -3
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "first_strict": 1,
+          "p": "1/2"
+        },
+        {
+          "local_record": [
+            [
+              1,
+              2,
+              0,
+              3
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "first_strict": 1,
+          "p": "1/2"
+        }
+      ],
+      "4L": [
+        {
+          "local_record": [
+            [
+              1,
+              2,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              [
+                1,
+                -3
+              ],
+              [
+                1,
+                -3
+              ]
+            ]
+          ],
+          "first_strict": 1,
+          "p": "1/2"
+        },
+        {
+          "local_record": [
+            [
+              1,
+              2,
+              0,
+              3
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                -3
+              ]
+            ]
+          ],
+          "first_strict": 1,
+          "p": "1/2"
+        }
+      ]
+    },
+    "distances": {
+      "sham_0U": {
+        "joint": "1/2",
+        "extra": "1",
+        "presence": "0",
+        "charge": "1/2"
+      },
+      "sham_0L": {
+        "joint": "1/2",
+        "extra": "1",
+        "presence": "0",
+        "charge": "1/2"
+      },
+      "sham_2U": {
+        "joint": "1/2",
+        "extra": "1/2",
+        "presence": "0",
+        "charge": "1/2"
+      },
+      "sham_2L": {
+        "joint": "1/2",
+        "extra": "1/2",
+        "presence": "0",
+        "charge": "1/2"
+      },
+      "sham_4U": {
+        "joint": "1",
+        "extra": "1",
+        "presence": "0",
+        "charge": "1/2"
+      },
+      "sham_4L": {
+        "joint": "1",
+        "extra": "1",
+        "presence": "0",
+        "charge": "1/2"
+      },
+      "0U_0L": {
+        "joint": "1",
+        "extra": "1",
+        "presence": "0",
+        "charge": "1"
+      },
+      "0U_2U": {
+        "joint": "0",
+        "extra": "1",
+        "presence": "0",
+        "charge": "0"
+      },
+      "0U_2L": {
+        "joint": "1",
+        "extra": "1",
+        "presence": "0",
+        "charge": "1"
+      },
+      "0U_4U": {
+        "joint": "1",
+        "extra": "1",
+        "presence": "0",
+        "charge": "0"
+      },
+      "0U_4L": {
+        "joint": "1",
+        "extra": "1",
+        "presence": "0",
+        "charge": "1"
+      },
+      "0L_2U": {
+        "joint": "1",
+        "extra": "1",
+        "presence": "0",
+        "charge": "1"
+      },
+      "0L_2L": {
+        "joint": "0",
+        "extra": "1",
+        "presence": "0",
+        "charge": "0"
+      },
+      "0L_4U": {
+        "joint": "1",
+        "extra": "1",
+        "presence": "0",
+        "charge": "1"
+      },
+      "0L_4L": {
+        "joint": "1",
+        "extra": "1",
+        "presence": "0",
+        "charge": "0"
+      },
+      "2U_2L": {
+        "joint": "1",
+        "extra": "1",
+        "presence": "0",
+        "charge": "1"
+      },
+      "2U_4U": {
+        "joint": "1",
+        "extra": "1",
+        "presence": "0",
+        "charge": "0"
+      },
+      "2U_4L": {
+        "joint": "1",
+        "extra": "1",
+        "presence": "0",
+        "charge": "1"
+      },
+      "2L_4U": {
+        "joint": "1",
+        "extra": "1",
+        "presence": "0",
+        "charge": "1"
+      },
+      "2L_4L": {
+        "joint": "1",
+        "extra": "1",
+        "presence": "0",
+        "charge": "0"
+      },
+      "4U_4L": {
+        "joint": "1",
+        "extra": "1",
+        "presence": "0",
+        "charge": "1"
+      }
+    }
+  },
+  "alternative_rules": [
+    {
+      "rule_01_12_02": [
+        "keep",
+        "keep",
+        "keep"
+      ],
+      "p_single": {
+        "sham": "0",
+        "0U": "0",
+        "0L": "0",
+        "2U": "0",
+        "2L": "0"
+      },
+      "charge_tv_0_2": [
+        "0",
+        "0"
+      ],
+      "detects": false,
+      "rejects_sham": true,
+      "reads_tags": false
+    },
+    {
+      "rule_01_12_02": [
+        "keep",
+        "keep",
+        "swap"
+      ],
+      "p_single": {
+        "sham": "0",
+        "0U": "0",
+        "0L": "0",
+        "2U": "0",
+        "2L": "0"
+      },
+      "charge_tv_0_2": [
+        "0",
+        "0"
+      ],
+      "detects": false,
+      "rejects_sham": true,
+      "reads_tags": false
+    },
+    {
+      "rule_01_12_02": [
+        "keep",
+        "keep",
+        "strict"
+      ],
+      "p_single": {
+        "sham": "0",
+        "0U": "1",
+        "0L": "1",
+        "2U": "1",
+        "2L": "1"
+      },
+      "charge_tv_0_2": [
+        "0",
+        "0"
+      ],
+      "detects": true,
+      "rejects_sham": true,
+      "reads_tags": false
+    },
+    {
+      "rule_01_12_02": [
+        "keep",
+        "swap",
+        "keep"
+      ],
+      "p_single": {
+        "sham": "0",
+        "0U": "0",
+        "0L": "0",
+        "2U": "0",
+        "2L": "0"
+      },
+      "charge_tv_0_2": [
+        "0",
+        "0"
+      ],
+      "detects": false,
+      "rejects_sham": true,
+      "reads_tags": false
+    },
+    {
+      "rule_01_12_02": [
+        "keep",
+        "swap",
+        "swap"
+      ],
+      "p_single": {
+        "sham": "0",
+        "0U": "0",
+        "0L": "0",
+        "2U": "0",
+        "2L": "0"
+      },
+      "charge_tv_0_2": [
+        "0",
+        "0"
+      ],
+      "detects": false,
+      "rejects_sham": true,
+      "reads_tags": false
+    },
+    {
+      "rule_01_12_02": [
+        "keep",
+        "swap",
+        "strict"
+      ],
+      "p_single": {
+        "sham": "0",
+        "0U": "0",
+        "0L": "0",
+        "2U": "0",
+        "2L": "0"
+      },
+      "charge_tv_0_2": [
+        "0",
+        "0"
+      ],
+      "detects": false,
+      "rejects_sham": true,
+      "reads_tags": false
+    },
+    {
+      "rule_01_12_02": [
+        "swap",
+        "keep",
+        "keep"
+      ],
+      "p_single": {
+        "sham": "0",
+        "0U": "0",
+        "0L": "0",
+        "2U": "0",
+        "2L": "0"
+      },
+      "charge_tv_0_2": [
+        "0",
+        "0"
+      ],
+      "detects": false,
+      "rejects_sham": true,
+      "reads_tags": false
+    },
+    {
+      "rule_01_12_02": [
+        "swap",
+        "keep",
+        "swap"
+      ],
+      "p_single": {
+        "sham": "0",
+        "0U": "0",
+        "0L": "0",
+        "2U": "0",
+        "2L": "0"
+      },
+      "charge_tv_0_2": [
+        "0",
+        "0"
+      ],
+      "detects": false,
+      "rejects_sham": true,
+      "reads_tags": false
+    },
+    {
+      "rule_01_12_02": [
+        "swap",
+        "keep",
+        "strict"
+      ],
+      "p_single": {
+        "sham": "1",
+        "0U": "1",
+        "0L": "1",
+        "2U": "1",
+        "2L": "1"
+      },
+      "charge_tv_0_2": [
+        "0",
+        "0"
+      ],
+      "detects": true,
+      "rejects_sham": false,
+      "reads_tags": false
+    },
+    {
+      "rule_01_12_02": [
+        "swap",
+        "swap",
+        "keep"
+      ],
+      "p_single": {
+        "sham": "0",
+        "0U": "1",
+        "0L": "1",
+        "2U": "0",
+        "2L": "0"
+      },
+      "charge_tv_0_2": [
+        "1",
+        "0"
+      ],
+      "detects": false,
+      "rejects_sham": true,
+      "reads_tags": false
+    },
+    {
+      "rule_01_12_02": [
+        "swap",
+        "swap",
+        "swap"
+      ],
+      "p_single": {
+        "sham": "0",
+        "0U": "1",
+        "0L": "1",
+        "2U": "0",
+        "2L": "0"
+      },
+      "charge_tv_0_2": [
+        "1",
+        "0"
+      ],
+      "detects": false,
+      "rejects_sham": true,
+      "reads_tags": false
+    },
+    {
+      "rule_01_12_02": [
+        "swap",
+        "swap",
+        "strict"
+      ],
+      "p_single": {
+        "sham": "1",
+        "0U": "1",
+        "0L": "1",
+        "2U": "1",
+        "2L": "1"
+      },
+      "charge_tv_0_2": [
+        "1",
+        "1"
+      ],
+      "detects": true,
+      "rejects_sham": false,
+      "reads_tags": true
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # Row 04 · Particle stability (Derrick escape)
 
+[What actually arrives?](../experiments/free_matter_identity/README.md) On a five-station path the final two observers distinguish every launch from a sham. Their local records give all four choices of origin and charge the same probabilities. One extra upstream report fixes the origin. The initial tag stays there. The arrival is a fresh product. To test a freely moving body, follow a localized signature that survives an independent change of the launch tag.
+
 In observer 0’s first 13 local versions on Level 202, all 194 first load reports carried the origin’s initial reading. At 19 origins, repair changed the reading on the material cut. The version orders first arrivals for observer 0. [What does the first load report date?](../experiments/native_record_provenance/README.md)
 
 A native Level 1 birth and subsequent quiet service supply the stationary input for a tag-conditioned radar. With the pointers held fixed, the radar distinguishes its active transponder from a booked displacement. This calibrates localization on a specified set of fixed placements. [Observer comparison](../row_02/tagged_radar/README.md)

@@ -1,5 +1,7 @@
 # Row 01 · Charge quantization
 
+[Can a finite reference hide a charge transfer?](../experiments/charge_identifiability/README.md) Two independent neutral changes of inventory could separate the competing additive charge assignments. The tested material operations supply neither. For a success that consumes one count bin from a finite bank, a returned bank has a detectable change even if only successful runs count. With three bins and half the trials successful, the change is at least 1/6 in probability. Count or independently calibrate the reference before inferring charge.
+
 On the enrolled path 2–5–7, two contacts acting together return the middle stock to its original state while the endpoints undergo a coherent partial exchange. The probability of exchanging two different endpoint colours is three quarters. [Can two separated colour stocks interact through a neighbour?](../row_22/endpoint_exchange/README.md)
 
 **Partial.** The [official test](https://github.com/openwave-labs/openwave/blob/97a9d53da034414ddb7b8cc43d15f5793e7b7114/MODELS.md#simplest-test-per-criterion) requires a whole charge and excludes an equal split. The [maintainer's reply](https://github.com/openwave-labs/openwave/issues/783#issuecomment-7554634690) accepts a route without topology. [All rows](README.md)

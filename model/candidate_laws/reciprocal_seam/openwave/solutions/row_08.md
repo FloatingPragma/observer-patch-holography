@@ -1,5 +1,7 @@
 # Row 08 · Antimatter and annihilation
 
+[Can a finite reference hide a charge transfer?](../experiments/charge_identifiability/README.md) Two independent neutral changes of inventory could separate the competing additive charge assignments. The tested material operations supply neither. For a success that consumes one count bin from a finite bank, a returned bank has a detectable change even if only successful runs count. With three bins and half the trials successful, the change is at least 1/6 in probability. Count or independently calibrate the reference before inferring charge.
+
 In observer 0’s first 13 local versions on Level 202, all 194 first load reports carried the origin’s initial reading. At 19 origins, repair changed the reading on the material cut. The version orders first arrivals for observer 0. [What does the first load report date?](../experiments/native_record_provenance/README.md)
 
 Observer 10 sent its negatively charged stock to 13 and received it back. The two exchanges restored the stock and its longitudinal field. Waiting four field records deposited 0.24305–0.24932 work units, and waiting seven deposited 0.10297–0.10924. The field calorimeter agreed with both local work readings. [Where does the energy go when the charge returns?](../row_02/closed_field_work/README.md)

@@ -1,0 +1,199 @@
+{
+  "manifests": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "home": 1597173365,
+  "exterior": 1597173349,
+  "histograms": {
+    "inside": [
+      {
+        "d": 1,
+        "shift": -1,
+        "histories": 16
+      },
+      {
+        "d": 1,
+        "shift": 0,
+        "histories": 208
+      },
+      {
+        "d": 1,
+        "shift": 1,
+        "histories": 32
+      },
+      {
+        "d": 2,
+        "shift": -1,
+        "histories": 16
+      },
+      {
+        "d": 2,
+        "shift": 0,
+        "histories": 384
+      }
+    ],
+    "charge": [
+      {
+        "d": 1,
+        "shift": -1,
+        "histories": 32
+      },
+      {
+        "d": 1,
+        "shift": 0,
+        "histories": 992
+      },
+      {
+        "d": 1,
+        "shift": 1,
+        "histories": 32
+      }
+    ],
+    "coin": [
+      {
+        "d": 1,
+        "shift": -1,
+        "histories": 32
+      },
+      {
+        "d": 1,
+        "shift": 0,
+        "histories": 416
+      },
+      {
+        "d": 1,
+        "shift": 1,
+        "histories": 64
+      },
+      {
+        "d": 2,
+        "shift": -1,
+        "histories": 32
+      },
+      {
+        "d": 2,
+        "shift": 0,
+        "histories": 768
+      }
+    ]
+  },
+  "panel": {
+    "-1": {
+      "error": "17/44",
+      "score_nats": "-0.010502230008",
+      "inside": {
+        "sign": -1,
+        "delta_nats": "-0.049936922212",
+        "relative_entropy": "0.039434692204"
+      },
+      "charge": {
+        "sign": -1,
+        "delta_nats": "-0.042008920034",
+        "relative_entropy": "0.042008920034"
+      }
+    },
+    "-1/2": {
+      "error": "101/264",
+      "score_nats": "-0.005251115004",
+      "inside": {
+        "sign": -1,
+        "delta_nats": "-0.012416408336",
+        "relative_entropy": "0.007165293332"
+      },
+      "charge": {
+        "sign": -1,
+        "delta_nats": "-0.007928002178",
+        "relative_entropy": "0.007928002178"
+      }
+    },
+    "-1/4": {
+      "error": "67/176",
+      "score_nats": "-0.002625557502",
+      "inside": {
+        "sign": -1,
+        "delta_nats": "-0.004328862967",
+        "relative_entropy": "0.001703305465"
+      },
+      "charge": {
+        "sign": -1,
+        "delta_nats": "-0.001914178327",
+        "relative_entropy": "0.001914178327"
+      }
+    },
+    "0": {
+      "error": "25/66",
+      "score_nats": "0.000000000000",
+      "inside": {
+        "sign": 0,
+        "delta_nats": "0.000000000000",
+        "relative_entropy": "0.000000000000"
+      },
+      "charge": {
+        "sign": 0,
+        "delta_nats": "0.000000000000",
+        "relative_entropy": "0.000000000000"
+      }
+    },
+    "1/5": {
+      "error": "83/220",
+      "score_nats": "0.002100446002",
+      "inside": {
+        "sign": 1,
+        "delta_nats": "0.001048810137",
+        "relative_entropy": "0.001051635865"
+      },
+      "charge": {
+        "sign": -1,
+        "delta_nats": "-0.001220334155",
+        "relative_entropy": "0.001220334155"
+      }
+    },
+    "1/4": {
+      "error": "199/528",
+      "score_nats": "0.002625557502",
+      "inside": {
+        "sign": 1,
+        "delta_nats": "0.000982869823",
+        "relative_entropy": "0.001642687680"
+      },
+      "charge": {
+        "sign": -1,
+        "delta_nats": "-0.001914178327",
+        "relative_entropy": "0.001914178327"
+      }
+    },
+    "1/2": {
+      "error": "3/8",
+      "score_nats": "0.005251115004",
+      "inside": {
+        "sign": -1,
+        "delta_nats": "-0.001389773259",
+        "relative_entropy": "0.006640888263"
+      },
+      "charge": {
+        "sign": -1,
+        "delta_nats": "-0.007928002178",
+        "relative_entropy": "0.007928002178"
+      }
+    },
+    "1": {
+      "error": "49/132",
+      "score_nats": "0.010502230008",
+      "inside": {
+        "sign": -1,
+        "delta_nats": "-0.021004460017",
+        "relative_entropy": "0.031506690025"
+      },
+      "charge": {
+        "sign": -1,
+        "delta_nats": "-0.042008920034",
+        "relative_entropy": "0.042008920034"
+      }
+    }
+  },
+  "zero_bracket": [
+    "509/1280",
+    "51/128"
+  ]
+}

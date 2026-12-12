@@ -1,5 +1,7 @@
 # Row 30 · Quantum wave equation (Klein–Gordon)
 
+[What actually arrives?](../experiments/free_matter_identity/README.md) On a five-station path the final two observers distinguish every launch from a sham. Their local records give all four choices of origin and charge the same probabilities. One extra upstream report fixes the origin. The initial tag stays there. The arrival is a fresh product. To test a freely moving body, follow a localized signature that survives an independent change of the launch tag.
+
 On an enrolled Level 202 ring observers sent the same negative charge around a loop to set an electric bias. With the tag released, local work and neighbouring phase readings predicted its later current and displacement. Reversing the phase while keeping the starting position and flux readings fixed reversed its acceleration. [Can an electric work reading predict where the charge goes?](../row_02/field_impulse/README.md)
 
 For a stock independently found at rest, two moving observers with equal and opposite calibrated rapidities can infer its rest energy from the difference of their mechanical momentum readings, conditional on the material boost law. A shared zero cancels. Swapping the two detectors between matched runs also cancels unequal fixed zeros. [Which two momentum readings would weigh the same stock?](../row_02/opposite_boosts/README.md)
