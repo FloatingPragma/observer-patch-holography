@@ -1,5 +1,7 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+**Which reading distinguishes whole transfers from halves at Level 202?** At [1360241572–1360241575](openwave/row_01/catalogue_voltage/README.md) seven local layouts permit one opening with no weak singles present beforehand and no field cost to exchanging the intact parent. A comparison later, the mean displacement toward 1360241240 at 1360241243 is −1/6 for any split. The predicted mean square is 1/18 for whole, 5/144 for quarters and 1/36 for halves. This uses simulated follow-ups on the catalogue geometry.
+
 **[Can two contacts at a time verify the joint colour signal?](openwave/row_13/colour_selection/collisions/README.md)** After the three odd reports, ask each of two contacts which colour is missing. The joint signal predicts they always name different colours. Four questions in two calibrated settings suffice at exact precision. Every three-question choice leaves alternatives. All 192 lookalikes from the reference test sometimes name the same colour. Repeating one setting under different names can hide these matches. Ordinary repairs alone preserve every independent colour input. This test checks the supplied preparation.
 
 ## Can one station identify a charge split?
@@ -249,6 +251,8 @@ The [two clock readings](openwave/experiments/two_line_delay/README.md) distingu
 At footprint 79044661257994 the original partner selects a lower input and observer 1553752664 reads a lower return. On a sharp replica, a vacant neighbour at 1553752670 lets receiver 1553752665 distinguish a negative single from the equally charged double. These readings leave the electron, muon and tau tied. [One charge on two links and two charges on one link each](openwave/row_02/catalogue_balance/README.md)
 
 [Four disjoint pairs](openwave/row_02/catalogue_balance/LISTENERS.md) reconstruct three charge transfers and check one further reading on the Level 202 charged lead. The same field changes accompany different numbers of negative singles. On [eleven other preparations](openwave/row_02/catalogue_balance/CROSSCHECK.md) the inferred source predicts the later booked receiver’s sign in all eleven cases.
+
+At 1553752664 and 1553752688 [four reversal rates](openwave/row_02/light_balance/support/fringe/README.md) predict a third pair of readings on three simulated loops. Moving a second negative changes the stationary difference by 1/7, exactly the electric contribution. On [four loops](openwave/row_02/light_balance/support/fringe/WORK.md) the stationary field pays for the light on average. The standard deviation of the field change is 0.412918 on transfer. If each trial starts at a fixed total and conserves it, the rest of the apparatus must cover this spread. The supplier’s work and the energy of the resting single remain undetermined. [Collider comparison](https://ldc.floatingpragma.ai/journal.html#charged-support)
 
 On [three simulated loops around 1553752664](openwave/row_02/light_balance/README.md), two rates of light conversion measured in both directions predict an electric cost of 1/28 of a field energy unit for delivery to 1553752667. A separate calculation agrees. Sending the original double gives the same readings. The carrier’s rest energy cancels. [Compare the rates](https://ldc.floatingpragma.ai/journal.html#charged-light)
 
