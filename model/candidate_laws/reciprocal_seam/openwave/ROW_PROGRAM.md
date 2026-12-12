@@ -1,5 +1,11 @@
 # Reciprocal Seam OpenWave row programme
 
+## Tests after the receiving pairs
+
+1. **Distinguish matter from radiation first.** [04](row_04/capture/PROOF.md) proves that two time-offset detectors can recover a quantum correlation even with stationary matter. For 02, 04, 09, 14 and 30 require a change in an identified material address after release that matched radiation from stationary charges cannot reproduce. Compare the same three [groups](row_13/released_colours/README.md) before and after. Identity alone survives even a controlled separation.
+2. **Close the work account on those groups.** [13](row_13/released_colours/BRANCH.md) gives the sharp admitted fraction for fixed destinations and individual mean budgets. [14](row_14/separated_clock/INTERACTION.md) shows that even matching the colour projection does not fix a subtraction. Require a transfer reading invariant under both neutral calibrations, with the same controller returned or its work measured.
+3. **Choose a crossing with a measurable incident response.** [23](row_23/crossed_price/INCIDENT.md) rules out the bridge for this test. Use a nonbridge with a nonzero calibrated response before inferring anything from a scan of wavelength. Keep contact timing fixed and include a matched source with a private charge record.
+
 ## After the four release tests
 
 1. **Follow the same signal between receivers.** [04](row_04/joint_birth/README.md) gives an all-wait test of a charge and its field. [14](row_14/released_ranks/README.md) gives a second test on nine occupied sites. First compare a held source with the same incoming and outgoing radiation. Require an address-changing reading on the released preparation before using the signal for recoil or mass. Both present tests admit stationary charges.

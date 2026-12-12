@@ -1,5 +1,7 @@
 # The same nine after the drive stops
 
+**[Which receiver gets energy from the conversion?](../separated_clock/README.md)** A meter can gain energy when the neutral group changes into the positive group and its partner. Only 28 of 382,480 layouts give a positive mean at full preparation. Moving the receiver from 78 to 76 reverses the sign. Even after removing the measured interaction, two ways of grouping the same charges pass the same colour test and give opposite signs. The meter reads the whole conversion. The isolated rest masses remain unresolved.
+
 **The kick is still readable, even though no rank travels.** A terminal comparison reveals the phase across two possible positions of all nine ranks. A second test keeps the gap fixed. Both rule out mixtures of independent fragments on the measured inventory after every finite forward wait on the stated release. The first free clock record also reads a work difference. Its sign on the ring depends on the return.
 
 [Design](DESIGN.md) · [Terminal routes, counters and bounds](receipt.json) · [Checker](release.py) · [Independent tests](test_release.py) · [OW-14](../../solutions/row_14.md)

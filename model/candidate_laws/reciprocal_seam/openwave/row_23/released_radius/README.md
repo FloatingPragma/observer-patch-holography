@@ -1,5 +1,7 @@
 # Does a released charge have a measurable radius?
 
+**[Does the price change with wavelength?](../crossed_price/README.md)** With two controlled returns, changing how long a visitor waits on each side changes its next payment from 0.006944 to 0.131915. Keeping a private record of the intermediate charge gives 0.069444 in both schedules. Changing the incoming wave affects the approach. All 1,677 circulating modes have zero response on the crossing itself. The timing effect alone cannot establish a change in the interaction strength.
+
 **Two charged probes see the change at a scale predicted by the charge locations.** Wait four records from release. With the charge spread over one bond, the joint probe retains 61.76% of its sharp-source interference power. With the charge spread over two bonds it retains **5.53%**. Keep the same probes and the same wait and reverse one phase sign. Both preparations now retain 100%.
 
 The charge never changes sides after release. Ordinary electrical interaction turns the probe phases differently at the two possible locations. Finer resolution separates them. There is also a direct test of whether a classical lottery of the two locations explains all the records.
