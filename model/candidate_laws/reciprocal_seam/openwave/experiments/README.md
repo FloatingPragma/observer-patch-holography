@@ -1,5 +1,7 @@
 # Minimal experiments named by the row solutions
 
+**[Can two contacts at a time verify the joint colour signal?](../row_13/colour_selection/collisions/README.md)** After the three odd reports, ask each of two contacts which colour is missing. The joint signal predicts they always name different colours. Four questions in two calibrated settings suffice at exact precision. Every three-question choice leaves alternatives. All 192 lookalikes from the reference test sometimes name the same colour. Repeating one setting under different names can hide these matches. Ordinary repairs alone preserve every independent colour input. This test checks the supplied preparation.
+
 ## Which signals can observers check without reversing the opening?
 
 [All four comparisons and controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)

@@ -1,5 +1,9 @@
 # What the 31 OpenWave grades measure
 
+## Which colour preparation has the joint signal?
+
+**13 · Partial, expected ⚠️ and 14 · Partial, expected 🚧.** The [missing-colour comparison](row_13/colour_selection/collisions/README.md) detects all 192 false alternatives among the retained reference choices. On the same odd support the summed pair agreement probabilities across the first two settings must reach at least 2/3 if one contact is independent of the others, even allowing mixtures over the split. All three independent require at least one. The [native audit](row_13/colour_selection/collisions/NATIVE.md) establishes when those restrictions apply. A [six-pulse programme](row_13/colour_selection/collisions/CALIBRATION.md) realizes each additional setting with adjustable angles. Physical calibration and source preparation remain supplied. Separation and opposite stationary orderings remain possible.
+
 ## What survives when every launch outcome counts?
 
 * **04 · Demonstrated on the radiative packet, expected ⚠️.** An [ordinary source](row_04/ordinary_signal/README.md) gives a one-quantum probability of 0.01477598 per attempt. A receiver comparing adjacent ages rules out blind measurement followed by replacement under the stated calibration. A timed relay can pass. This does not prove motion of a charged stock.

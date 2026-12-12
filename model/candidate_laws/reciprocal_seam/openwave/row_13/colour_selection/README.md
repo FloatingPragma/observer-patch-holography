@@ -1,5 +1,7 @@
 # Can three local comparisons select the joint colour signal?
 
+**[Can two contacts at a time verify the joint colour signal?](collisions/README.md)** After the three odd reports, ask each of two contacts which colour is missing. The joint signal predicts they always name different colours. Four questions in two calibrated settings suffice at exact precision. Every three-question choice leaves alternatives. All 192 lookalikes from the reference test sometimes name the same colour. Repeating one setting under different names can hide these matches. Ordinary repairs alone preserve every independent colour input. This test checks the supplied preparation.
+
 **Yes, with three independent emissions of the same symmetric pair.** The six holders need no joint selector or list of which source served which pair. For equal coherent emissions they record three odd signs on **2/135** of all trials with uniformly shuffled wiring. A second colour setting catches a change that can leave every local sign frequency intact. The same procedure works for both [stationary price comparisons](../../row_14/ordinary_mass/README.md).
 
 This is a conditional preparation. The openings do not generate the pair sources. Six independent colours and the same contact apparatus alone cannot give this joint signal. **OW-13 stays Partial, expected ⚠️.** The [earlier separation controls](../field_tags/isolation/README.md) still apply. Unrestricted binding, light flavour and a moving composite remain open.

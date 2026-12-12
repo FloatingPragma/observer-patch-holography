@@ -1,5 +1,9 @@
 # Reciprocal Seam OpenWave row programme
 
+## Which colour records to keep on the next motion test?
+
+On 13 and 14 use the [two-setting comparison](row_13/colour_selection/collisions/README.md) after selection and again on fresh copies at the destination. Preserve every failed opening and require chart pilots before interpreting a zero. Ordinary repairs with classically chosen whole exchanges preserve independent colour inputs. A source claim needs to identify where a coherent resource first enters. Retain the same charge and recoil comparisons on the selected and split controls.
+
 ## What would distinguish the remaining alternatives?
 
 1. **13 and 14.** [Three local comparisons](row_13/colour_selection/README.md) replace the joint colour selector. Test a source arising in ordinary service against the proportionality criterion and the two local colour bases. Preserve both [stationary layouts](row_14/ordinary_mass/README.md). Compare free recoil at two transferred momenta with the same isolated reference on both layouts, retaining the companion. A shell profile cannot choose between the opposite orders.
