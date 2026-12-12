@@ -119,7 +119,7 @@ of the charging work and of any common clock conversion,
     s_a / s_b = atanh(√6/6) / atanh(√7/6) = 0.9156927568…
 
 This cannot be a ratio of two finite positive integer counts with a
-common uniform duration. The [earlier echo argument](../../../../loop_time/README.md#why-the-list-is-complete)
+common uniform duration. The [earlier echo argument](../../../loop_time/README.md#why-the-list-is-complete)
 applies directly. For a rational ratio p/q we would have
 [(6+√6)/(6−√6)]ᑫ = [(6+√7)/(6−√7)]ᵖ. Changing the sign of √6
 while fixing √7 in their biquadratic field inverts only the first
