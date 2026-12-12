@@ -1,5 +1,7 @@
 # What the observer's scale reads with the electric field attached
 
+[Pushing the released line](WEAK_DRIFT.md) gives an immediate response that reverses after one calibrated wait. Pushing every stock gives more work in the blank.
+
 [A controlled three-chamber transfer](WEAK_MOBILITY.md) delivers all four angular components with probability above .99934 conditional on loading. Removing the intermediate checks gives zero at the far end.
 
 [A second service distinguishes the two five-double preparations](WEAK_LADDER.md) at the same charge and angular price. It accepts one with probability 1/484 and the other with probability zero. A wider inventory comparison finds two distinct terminal preparations.
