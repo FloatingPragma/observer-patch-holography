@@ -1,0 +1,137 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "wasm_sha256": "2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916",
+  "reader_sha256": "6ce1b645705dfc526f1aaf113cae019658b14aa7c821b0f57c1e810334f434c6",
+  "groups": [
+    [
+      0,
+      3,
+      16
+    ],
+    [
+      9,
+      6,
+      37
+    ],
+    [
+      8,
+      4,
+      11
+    ]
+  ],
+  "probe": 38,
+  "distance": 2,
+  "bookings_before": [
+    [
+      4,
+      8
+    ],
+    [
+      37,
+      39
+    ]
+  ],
+  "strict": [
+    [
+      0,
+      4
+    ],
+    [
+      9,
+      37
+    ]
+  ],
+  "bookings_after": [
+    [
+      4,
+      8
+    ],
+    [
+      37,
+      39
+    ],
+    [
+      39,
+      38
+    ]
+  ],
+  "colour_words": 48,
+  "accepted_collars": 4,
+  "outputs": {
+    "LL": {
+      "terms": 192,
+      "probability": "1/4",
+      "work": "1/3"
+    },
+    "LU": {
+      "terms": 192,
+      "probability": "1/4",
+      "work": "3/2"
+    },
+    "UL": {
+      "terms": 192,
+      "probability": "1/4",
+      "work": "1"
+    },
+    "UU": {
+      "terms": 192,
+      "probability": "1/4",
+      "work": "13/6"
+    }
+  },
+  "herald": "LL",
+  "raw_cut_sums": [
+    -1,
+    -1,
+    2
+  ],
+  "raw_residual": 0,
+  "peak_accepted_work": "4/9",
+  "odd_certain": [
+    [
+      3,
+      16
+    ],
+    [
+      6,
+      37
+    ],
+    [
+      4,
+      11
+    ]
+  ],
+  "other_odd": "1/2",
+  "block_tests": [
+    {
+      "pairs": [
+        0,
+        1
+      ],
+      "bookings": 18,
+      "odd": "1",
+      "marked": "1/2"
+    },
+    {
+      "pairs": [
+        1,
+        2
+      ],
+      "bookings": 6,
+      "odd": "1",
+      "marked": "1/2"
+    }
+  ],
+  "dephased_max": "1/2",
+  "split_overlap_bounds": {
+    "1/3": 15,
+    "1/6": 12,
+    "1/16": 4
+  },
+  "delayed": {
+    "raw_residual_squared": "31/87",
+    "work": "553/1566"
+  }
+}
