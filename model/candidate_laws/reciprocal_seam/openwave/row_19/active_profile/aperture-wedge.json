@@ -1,0 +1,127 @@
+{
+  "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "journal_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "launches": [
+    18,
+    22,
+    13
+  ],
+  "seams_to_57_from": [
+    59,
+    77,
+    54
+  ],
+  "readings": [
+    {
+      "closed": 57,
+      "at_launch": [
+        "0",
+        "-1",
+        "1"
+      ],
+      "after_step_times_18": [
+        "0",
+        "0",
+        "0"
+      ],
+      "minors": [
+        "0",
+        "0",
+        "0"
+      ],
+      "area_in_hexagons": 1
+    },
+    {
+      "closed": 58,
+      "at_launch": [
+        "0",
+        "-1",
+        "1"
+      ],
+      "after_step_times_18": [
+        "-1",
+        "1",
+        "0"
+      ],
+      "minors": [
+        "-1",
+        "1",
+        "-1"
+      ],
+      "area_in_hexagons": 2
+    },
+    {
+      "closed": 56,
+      "at_launch": [
+        "0",
+        "-1",
+        "1"
+      ],
+      "after_step_times_18": [
+        "1",
+        "0",
+        "-1"
+      ],
+      "minors": [
+        "1",
+        "-1",
+        "1"
+      ],
+      "area_in_hexagons": 2
+    }
+  ],
+  "rate_hypothesis": [
+    {
+      "speed": 0.6,
+      "pressure_to_rest": {
+        "radial": {
+          "radial_pair": -0.5,
+          "outer_pair": 0.25,
+          "all_pairs": -0.25,
+          "single_sense": 0.3333333333,
+          "signed_pilot_normalized": -1.0
+        },
+        "in_plane": {
+          "radial_pair": 0.0,
+          "outer_pair": -0.75,
+          "all_pairs": -0.25,
+          "single_sense": 0.0,
+          "signed_pilot_normalized": -1.0
+        },
+        "normal": {
+          "radial_pair": 0.0,
+          "outer_pair": 0.0,
+          "all_pairs": 0.0,
+          "single_sense": 0.0,
+          "signed_pilot_normalized": -1.0
+        }
+      }
+    },
+    {
+      "speed": 0.8,
+      "pressure_to_rest": {
+        "radial": {
+          "radial_pair": -0.5,
+          "outer_pair": 0.25,
+          "all_pairs": -0.25,
+          "single_sense": 0.125,
+          "signed_pilot_normalized": -1.0
+        },
+        "in_plane": {
+          "radial_pair": 0.0,
+          "outer_pair": -0.75,
+          "all_pairs": -0.25,
+          "single_sense": 0.0,
+          "signed_pilot_normalized": -1.0
+        },
+        "normal": {
+          "radial_pair": 0.0,
+          "outer_pair": 0.0,
+          "all_pairs": 0.0,
+          "single_sense": 0.0,
+          "signed_pilot_normalized": -1.0
+        }
+      }
+    }
+  ]
+}

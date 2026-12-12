@@ -7,6 +7,7 @@ from math import log, sqrt
 
 import numpy as np
 from scipy.linalg import hadamard
+from scipy.optimize import linprog
 
 from ....electric import CHARGE_THIRDS
 from ...row_26.free_attraction.dipole import measure
@@ -246,6 +247,66 @@ def summarize(panel, score, high, size, radius):
     )
 
 
+def uniformity(inward, pairs, score, high):
+    """Can any price-preserving tilt give a common nonzero r times acceleration?"""
+    count = len(inward)
+    even = [i for i in high if i.bit_count() % 2 == 0]
+    design = (score[even] @ inward) * pairs[:, 2]
+    # For a vector b of ones, w = (I - projection)b annihilates every
+    # response while w·b > 0. Holder bounds the worst mismatch to b.
+    target = np.ones(len(pairs))
+    fit = np.linalg.lstsq(design.T, target, rcond=1e-11)[0]
+    weight = target - fit @ design
+    weight /= np.sum(abs(weight))
+    require(np.max(abs(design @ weight)) < 1e-12, "Failed cancellation")
+    require(weight.sum() > 0.88, "Weak radial discrepancy")
+    selected = np.flatnonzero(inward.max(axis=0) < -1e-10)
+    # One unrelated feasibility control. Allow each even parity to vary.
+    # Ask only for inward signs, without an amplitude or radial law.
+    labels = score[even] * count
+    test = linprog(
+        np.r_[np.zeros(len(even)), -1.0],
+        A_ub=np.vstack(
+            [
+                np.column_stack([-design.T * 1e6, target]),
+                np.column_stack([-labels.T, np.zeros(count)]),
+            ]
+        ),
+        b_ub=np.r_[np.zeros(len(pairs)), np.ones(count)],
+        bounds=(None, None),
+        method="highs",
+    )
+    require(test.success, "Could not check directional feasibility")
+    if count == 32:
+        require(
+            np.min(weight) > 1e-7 and abs(test.fun) < 1e-9, "Lost positive cancellation"
+        )
+        positive = None
+    else:
+        # Move halfway from the independent reference, away from optimizer
+        # zeros. Re-evaluate every reading on the actual words.
+        law = score[0] + 0.5 * test.x[:-1] @ score[even]
+        require(np.min(law) > 0 and abs(law.sum() - 1) < 1e-10, "Illegal tilt")
+        for i in range(1, count):
+            if i.bit_count() <= 3:
+                require(abs(law @ score[i]) < 1e-12, "Changed preserved moments")
+        change = ((law - 1 / count) @ inward) * pairs[:, 2]
+        require(change.min() > 1e-10, "Missing all-inward control")
+        positive = dict(
+            min_r_delta_a=float(change.min()),
+            max_r_delta_a=float(change.max()),
+            entropy_nats=float(law @ np.log(law * count)),
+        )
+    return dict(
+        always_outward=len(selected),
+        first_outward=pairs[selected[0]].tolist(),
+        first_upper_acceleration=float(inward[:, selected[0]].max()),
+        cancellation_min_weight=float(weight.min()),
+        worst_error_floor=float(weight.sum()),
+        optimized_directional_control=positive,
+    )
+
+
 def trial(n):
     g, m, sources, probes, arms, triples, _, points = places()
     hubs = sources[: 2 * n]
@@ -309,6 +370,7 @@ def trial(n):
             motion=trial,
             radial_bin_singular_values=singular.tolist(),
             parity_response=response_table,
+            radial_test=uniformity(motion[:, :, 0], pairs, score, high),
         )
     )
 

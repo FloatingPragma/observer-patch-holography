@@ -72,6 +72,11 @@ def test_signed_parity_and_price_matching():
     base = np.array([x["baseline"] for x in bins])
     estimate = base + table["joint_parities"] @ response
     assert np.max(abs(estimate - table["observed"])) < 1e-12
+    assert rows["radial_test"]["cancellation_min_weight"] > 0
+    survey = json.loads((meter.HERE / "fixed-energy.json").read_text())["larger"]
+    control = survey["radial_test"]["optimized_directional_control"]
+    assert 0 < control["min_r_delta_a"] < control["max_r_delta_a"] / 1e4
+    assert survey["radial_test"]["worst_error_floor"] > 0.88
 
 
 def test_common_covariance_and_active_load():

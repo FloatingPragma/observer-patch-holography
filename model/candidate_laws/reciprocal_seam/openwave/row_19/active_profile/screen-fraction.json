@@ -1,0 +1,447 @@
+{
+  "panel": {
+    "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+    "journal_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+    "cards": [
+      {
+        "closed": 57,
+        "accepted": 7,
+        "opposite_area": 1,
+        "companion_area": 2,
+        "mean_work": "4559/168"
+      },
+      {
+        "closed": 58,
+        "accepted": 49,
+        "opposite_area": 2,
+        "companion_area": 1,
+        "mean_work": "2629/168"
+      },
+      {
+        "closed": 56,
+        "accepted": 49,
+        "opposite_area": 2,
+        "companion_area": 1,
+        "mean_work": "2629/168"
+      }
+    ],
+    "accepted": 105,
+    "x0": "1/15",
+    "hexagons_per_tile": "29/15",
+    "work_contrast": "965/84",
+    "free_variance": "14/225",
+    "variance_fixing_total": "192290959/3237058350",
+    "variance_fixing_57_77": "0",
+    "projected_min_max": [
+      "-77646277/431607780",
+      "398220263/431607780"
+    ]
+  },
+  "horizon_radius_m": 1.673793294e+26,
+  "absolute_units": {
+    "c6_optical": {
+      "area_planck_squared": 5.196152423,
+      "optical_tick_over_planck": 1.0,
+      "converse_gravity_over_G": 0.6675735292
+    },
+    "ordinary_eta": {
+      "area_planck_squared": 7.783640596,
+      "optical_tick_over_planck": 1.223912714,
+      "converse_gravity_over_G": 1.0
+    },
+    "two_pixels": {
+      "area_planck_squared": 3.261936483,
+      "optical_tick_over_planck": 0.7923130498,
+      "converse_gravity_over_G": 0.4190759379
+    }
+  },
+  "conditional_clock": "ordinary_eta",
+  "forecast": {
+    "free_variance": {
+      "a0_m_s2": 3.026520735e-10,
+      "a0_over_horizon": 0.5636429397,
+      "shear": {
+        "KiDS-bright": {
+          "observed_weighted": 17.2995197,
+          "statistical_error": 0.6939804219,
+          "predicted_weighted": 23.74652962,
+          "lowest_weighted": 20.01633607,
+          "predicted_bins": [
+            15.44565452,
+            20.74455225,
+            27.95737419,
+            37.84567581,
+            51.52285455,
+            70.64749172
+          ],
+          "centre_chi2": 171.8135451,
+          "best_within_bin_distance2": 56.59297468
+        },
+        "GAMA": {
+          "observed_weighted": 22.72622844,
+          "statistical_error": 2.989599819,
+          "predicted_weighted": 23.52127546,
+          "lowest_weighted": 19.82838726,
+          "predicted_bins": [
+            15.44565452,
+            20.74455225,
+            27.95737419,
+            37.84567581,
+            51.52285455,
+            70.64749172
+          ],
+          "centre_chi2": 14.95317573,
+          "best_within_bin_distance2": 7.21509264
+        }
+      }
+    },
+    "variance_fixing_total": {
+      "a0_m_s2": 2.88939205e-10,
+      "a0_over_horizon": 0.5381048312,
+      "shear": {
+        "KiDS-bright": {
+          "observed_weighted": 17.2995197,
+          "statistical_error": 0.6939804219,
+          "predicted_weighted": 23.23513518,
+          "lowest_weighted": 19.58135511,
+          "predicted_bins": [
+            15.10366405,
+            20.29028335,
+            27.35396488,
+            37.04416201,
+            50.45819683,
+            69.23329767
+          ],
+          "centre_chi2": 152.5539777,
+          "best_within_bin_distance2": 48.60770561
+        },
+        "GAMA": {
+          "observed_weighted": 22.72622844,
+          "statistical_error": 2.989599819,
+          "predicted_weighted": 23.01438551,
+          "lowest_weighted": 19.39723771,
+          "predicted_bins": [
+            15.10366405,
+            20.29028335,
+            27.35396488,
+            37.04416201,
+            50.45819683,
+            69.23329767
+          ],
+          "centre_chi2": 14.364243,
+          "best_within_bin_distance2": 6.93358908
+        }
+      }
+    },
+    "variance_fixing_57_77": {
+      "a0_m_s2": 0.0,
+      "a0_over_horizon": 0.0,
+      "shear": {
+        "KiDS-bright": {
+          "observed_weighted": 17.2995197,
+          "statistical_error": 0.6939804219,
+          "predicted_weighted": 1.431564298,
+          "lowest_weighted": 1.035712847,
+          "predicted_bins": [
+            0.5227201829,
+            0.9222895107,
+            1.627291177,
+            2.871198841,
+            5.06595433,
+            8.938389396
+          ],
+          "centre_chi2": 569.4501312,
+          "best_within_bin_distance2": 536.4542051
+        },
+        "GAMA": {
+          "observed_weighted": 22.72622844,
+          "statistical_error": 2.989599819,
+          "predicted_weighted": 1.402865575,
+          "lowest_weighted": 1.014949801,
+          "predicted_bins": [
+            0.5227201829,
+            0.9222895107,
+            1.627291177,
+            2.871198841,
+            5.06595433,
+            8.938389396
+          ],
+          "centre_chi2": 54.60330524,
+          "best_within_bin_distance2": 52.80775507
+        }
+      }
+    }
+  },
+  "lens_sha256": "a4e6bc74ec6fd736151a35180f20cd626615b4130a1b1d4de53ff52b52766bbd",
+  "input_sha256": "63ba426f9f11b89db24030fdd823e7c7dae7972543766c6289edf8e5bcad0813",
+  "selection_sha256": "e6be83d64ac8ecd2606acb2c3306f81a384cc1cec25e5a0315d1784ba81d0799",
+  "galaxies": {
+    "NGC2685": {
+      "radius_kpc": 24.98,
+      "observed_kms": 144.0,
+      "speed_error_kms": 10.0,
+      "point_mass_kms": 67.94266349,
+      "nats_per_tile": 1.779690179e-12,
+      "paid_energy_per_tile_planck": 2.735096119e-74,
+      "free_kl_work_over_baryon_energy": 2.691746583e+67,
+      "free_signed_nats_over_budget": 514563.3052,
+      "paired_rate_speed_kms": 144.9973537,
+      "paired_rate_fixed_total_speed_kms": 143.6947826,
+      "exact_tangential_ratio": 5.848153388e-08,
+      "trials": {
+        "divergence_positive": {
+          "bias": 4.706092216e-07,
+          "spatial_mass_length_over_radius": 3.651278444e-07,
+          "extra_v2_kms2": 32816.0541,
+          "cold_total_speed_kms": 193.4741834
+        },
+        "divergence_negative": {
+          "bias": -4.706081934e-07,
+          "spatial_mass_length_over_radius": -3.651270466e-07,
+          "extra_v2_kms2": -32815.9824,
+          "cold_total_speed_kms": null
+        },
+        "divergence_fixed_total_leading": {
+          "bias": 4.598237177e-07,
+          "spatial_mass_length_over_radius": 3.56759781e-07,
+          "extra_v2_kms2": 32063.97007,
+          "cold_total_speed_kms": 191.5206923
+        },
+        "signed_first_variation": {
+          "bias": 9.145798327e-13,
+          "spatial_mass_length_over_radius": 7.095878013e-13,
+          "extra_v2_kms2": 0.06377457111,
+          "cold_total_speed_kms": 67.94313282
+        },
+        "direct_regional_price": {
+          "bias": 1.748341484e-74,
+          "spatial_mass_length_over_radius": 1.356471841e-74,
+          "extra_v2_kms2": 1.219136092e-63,
+          "cold_total_speed_kms": 67.94266349
+        },
+        "matched_witness_or_complete_sheet": {
+          "bias": 0,
+          "spatial_mass_length_over_radius": 0.0,
+          "extra_v2_kms2": 0.0,
+          "cold_total_speed_kms": 67.94266349
+        }
+      },
+      "required_stress_on_positive_branch": [
+        {
+          "at_error": -1,
+          "radial_pressure_to_density": -0.5934979131,
+          "boost_ratio": 1.228657424,
+          "lensing_to_cold_fraction": 0.7032510435
+        },
+        {
+          "at_error": 0,
+          "radial_pressure_to_density": -0.5087832795,
+          "boost_ratio": 1.276309405,
+          "lensing_to_cold_fraction": 0.7456083603
+        },
+        {
+          "at_error": 1,
+          "radial_pressure_to_density": -0.4179740679,
+          "boost_ratio": 1.327389587,
+          "lensing_to_cold_fraction": 0.7910129661
+        }
+      ]
+    },
+    "NGC3838": {
+      "radius_kpc": 16.8,
+      "observed_kms": 159.0,
+      "speed_error_kms": 14.0,
+      "point_mass_kms": 68.48007598,
+      "nats_per_tile": 1.215918825e-12,
+      "paid_energy_per_tile_planck": 1.868670681e-74,
+      "free_kl_work_over_baryon_energy": 3.256521868e+67,
+      "free_signed_nats_over_budget": 622527.6431,
+      "paired_rate_speed_kms": 135.0996492,
+      "paired_rate_fixed_total_speed_kms": 133.9443632,
+      "exact_tangential_ratio": 5.076998625e-08,
+      "trials": {
+        "divergence_positive": {
+          "bias": 3.889917942e-07,
+          "spatial_mass_length_over_radius": 3.018039782e-07,
+          "extra_v2_kms2": 27124.78884,
+          "cold_total_speed_kms": 178.3656627
+        },
+        "divergence_negative": {
+          "bias": -3.889910916e-07,
+          "spatial_mass_length_over_radius": -3.018034332e-07,
+          "extra_v2_kms2": -27124.73985,
+          "cold_total_speed_kms": null
+        },
+        "divergence_fixed_total_leading": {
+          "bias": 3.800768847e-07,
+          "spatial_mass_length_over_radius": 2.948872381e-07,
+          "extra_v2_kms2": 26503.14324,
+          "cold_total_speed_kms": 176.6144503
+        },
+        "signed_first_variation": {
+          "bias": 6.248586685e-13,
+          "spatial_mass_length_over_radius": 4.848041394e-13,
+          "extra_v2_kms2": 0.04357202309,
+          "cold_total_speed_kms": 68.48039411
+        },
+        "direct_regional_price": {
+          "bias": 1.194500789e-74,
+          "spatial_mass_length_over_radius": 9.267678537e-75,
+          "extra_v2_kms2": 8.32937408e-64,
+          "cold_total_speed_kms": 68.48007598
+        },
+        "matched_witness_or_complete_sheet": {
+          "bias": 0,
+          "spatial_mass_length_over_radius": 0.0,
+          "extra_v2_kms2": 0.0,
+          "cold_total_speed_kms": 68.48007598
+        }
+      },
+      "required_stress_on_positive_branch": [
+        {
+          "at_error": -1,
+          "radial_pressure_to_density": -0.3977656641,
+          "boost_ratio": 1.338756814,
+          "lensing_to_cold_fraction": 0.801117168
+        },
+        {
+          "at_error": 0,
+          "radial_pressure_to_density": -0.2408612168,
+          "boost_ratio": 1.427015566,
+          "lensing_to_cold_fraction": 0.8795693916
+        },
+        {
+          "at_error": 1,
+          "radial_pressure_to_density": -0.06950504413,
+          "boost_ratio": 1.523403413,
+          "lensing_to_cold_fraction": 0.9652474779
+        }
+      ]
+    },
+    "NGC6798": {
+      "radius_kpc": 27.13,
+      "observed_kms": 190.0,
+      "speed_error_kms": 8.0,
+      "point_mass_kms": 96.37974547,
+      "nats_per_tile": 3.88944986e-12,
+      "paid_energy_per_tile_planck": 5.977455708e-74,
+      "free_kl_work_over_baryon_energy": 1.820801115e+67,
+      "free_signed_nats_over_budget": 348070.4483,
+      "paired_rate_speed_kms": 183.1545096,
+      "paired_rate_fixed_total_speed_kms": 181.630523,
+      "exact_tangential_ratio": 9.331121303e-08,
+      "trials": {
+        "divergence_positive": {
+          "bias": 6.957168896e-07,
+          "spatial_mass_length_over_radius": 5.397803454e-07,
+          "extra_v2_kms2": 48513.03808,
+          "cold_total_speed_kms": 240.4206593
+        },
+        "divergence_negative": {
+          "bias": -6.957146424e-07,
+          "spatial_mass_length_over_radius": -5.397786018e-07,
+          "extra_v2_kms2": -48512.88138,
+          "cold_total_speed_kms": null
+        },
+        "divergence_fixed_total_leading": {
+          "bias": 6.797719739e-07,
+          "spatial_mass_length_over_radius": 5.274092901e-07,
+          "extra_v2_kms2": 47401.18308,
+          "cold_total_speed_kms": 238.0971197
+        },
+        "signed_first_variation": {
+          "bias": 1.998781836e-12,
+          "spatial_mass_length_over_radius": 1.550779011e-12,
+          "extra_v2_kms2": 0.1393770667,
+          "cold_total_speed_kms": 96.38046853
+        },
+        "direct_regional_price": {
+          "bias": 3.820938399e-74,
+          "spatial_mass_length_over_radius": 2.964521172e-74,
+          "extra_v2_kms2": 2.664378756e-63,
+          "cold_total_speed_kms": 96.37974547
+        },
+        "matched_witness_or_complete_sheet": {
+          "bias": 0,
+          "spatial_mass_length_over_radius": 0.0,
+          "extra_v2_kms2": 0.0,
+          "cold_total_speed_kms": 96.37974547
+        }
+      },
+      "required_stress_on_positive_branch": [
+        {
+          "at_error": -1,
+          "radial_pressure_to_density": -0.5086899191,
+          "boost_ratio": 1.27636192,
+          "lensing_to_cold_fraction": 0.7456550404
+        },
+        {
+          "at_error": 0,
+          "radial_pressure_to_density": -0.4473455853,
+          "boost_ratio": 1.310868108,
+          "lensing_to_cold_fraction": 0.7763272073
+        },
+        {
+          "at_error": 1,
+          "radial_pressure_to_density": -0.3833627856,
+          "boost_ratio": 1.346858433,
+          "lensing_to_cold_fraction": 0.8083186072
+        }
+      ]
+    }
+  },
+  "required_stress_interval": {
+    "common_lower": -0.3977656641,
+    "common_upper": -0.4179740679
+  },
+  "radial_boost_pressure_ratios": [
+    {
+      "gamma": "5/4",
+      "unchanged_code": "-1",
+      "number_current": "-5/9",
+      "dust": "0",
+      "radial_beams": "1"
+    },
+    {
+      "gamma": "5/3",
+      "unchanged_code": "-1",
+      "number_current": "-5/8",
+      "dust": "0",
+      "radial_beams": "1"
+    }
+  ],
+  "paired_rate_shear": {
+    "KiDS-bright": {
+      "observed_weighted": 17.2995197,
+      "statistical_error": 0.6939804219,
+      "predicted_weighted": 18.16778829,
+      "lowest_weighted": 15.27118027,
+      "predicted_bins": [
+        11.71492094,
+        15.78898656,
+        21.37485344,
+        29.10205657,
+        39.9086295,
+        55.22021614
+      ],
+      "centre_chi2": 33.64600557,
+      "best_within_bin_distance2": 7.691200445
+    },
+    "GAMA": {
+      "observed_weighted": 22.72622844,
+      "statistical_error": 2.989599819,
+      "predicted_weighted": 17.99167299,
+      "lowest_weighted": 15.1250279,
+      "predicted_bins": [
+        11.71492094,
+        15.78898656,
+        21.37485344,
+        29.10205657,
+        39.9086295,
+        55.22021614
+      ],
+      "centre_chi2": 12.32547488,
+      "best_within_bin_distance2": 7.133202956
+    }
+  }
+}
