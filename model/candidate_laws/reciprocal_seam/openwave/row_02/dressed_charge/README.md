@@ -1,5 +1,9 @@
 # What the observer's scale reads with the electric field attached
 
+On the three [Level 202 delivery links](REGISTERED_INERTIA.md) the negative lower gives 1.01154 to 1.01167 times the neutral upper's impulse mass in the c5 preparation. The original translations give equal responses. Two [mode readings and phase correction](TAG_RECOVERY.md) restore the signed labels with probability above 0.9998 after 36 comparisons. The labels show no relative clock shift.
+
+On the Level 4 guide, [two measured speeds and energy gains](SPEED_SHELL.md) predict a third speed and determine the low-speed inertia. No common limiting speed fits a free relativistic mass to those same readings. The [joint translation test](PAIR_TRANSLATION.md) measures separately how the supports and the ends change the recoil.
+
 **The three [registered labels](../../row_11/echo/registration/README.md) give the same response on direct delivery.** The [joint impulse and label detector](LABEL_RECOIL.md) can distinguish them when one arm takes a different route. The [passive clock](LABEL_CLOCK.md) gives identical energy spectra for the three labels at each station. After one free comparison the chance of keeping the label is 0.960423 at the source and 0.950705 at the receiver.
 
 On the Level 4 apparatus, [four launches and a withheld collision](RESPONSE_BALANCE.md) distinguish alternating electric costs from alternating exchange. Separate local measurements at every seat and bond leave less than 0.000109 neutral exchange units unaccounted for relative to the parked calibration.
