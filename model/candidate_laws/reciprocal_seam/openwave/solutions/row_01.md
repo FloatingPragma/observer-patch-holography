@@ -17,7 +17,7 @@ Physicists read whole charges in three ways. Millikan timed oil drops in a known
 drop changes only in whole steps of e; automated Millikan-type searches find no free fractional charge. An
 electrometer on a closed Faraday cup reads the same enclosed charge whatever the shape of the cup, which is Gauss's law.
 Bulk matter reads neutral to about 10⁻²¹ e per atom (the bound quoted beside `thm:charge-quantization` in the
-[gauge paper](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1144)).
+[gauge paper](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1181)).
 From these readings they infer a charge that is a whole number and that no deformation of the surface changes.
 
 The same observation in an OPH universe:
@@ -39,20 +39,20 @@ The same observation in an OPH universe:
 ## The chain
 
 1. **proved.** Consensus normal form, `thm:confluence`
-   ([flagship line 977](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L1022)). Consumes journals
+   ([flagship line 994](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L994)). Consumes journals
    with protected initial readings, a descending count and commuting appends. Gives one completed journal per observer
    under every accepted schedule, so the rim sums are shared records.
 2. **proved** on a declared module. Finite matter image, `thm:matter-image`
-   ([flagship line 2043](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2188)), and gauge
-   Lie-type forcing, `thm:inner-action-closure` ([line 1986](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2116)).
+   ([flagship line 2126](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2126)), and gauge
+   Lie-type forcing, `thm:inner-action-closure` ([line 2096](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2096)).
    Consume the five-level code and its twelve port generators. Give the conjugate pair (d^c, L) and the integrated
    group S(U(3)×U(2)) on one cell. Signed π/6 pulses with paired frame rotations close to the finite menu
    G_12 = {A ⊕ B ∈ S(U(3)×U(2)) : (det A)¹² = 1}, and independently selectable fifth-turns give G_60; both have
    identity component SU(3)×SU(2), and neither is a dynamical nonabelian gauge field
    ([E22](https://ldc.floatingpragma.ai/evidence.html#E22)).
 3. **proved** on its premises. `thm:hypercharge`
-   ([gauge paper line 896](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1096))
-   fixes Y up to normalization on the declared packet. `thm:charge-quantization` ([line 944](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1144)):
+   ([gauge paper line 1133](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1133))
+   fixes Y up to normalization on the declared packet. `thm:charge-quantization` ([line 1181](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1181)):
    if the faithful image is the packet group and Q = T3 + Y on a separately assumed electroweak branch, every colour
    singlet has integer charge. Lean [`Z6Descent.lean`](../../../../../Lean/Screen/Z6Descent.lean#L73):
    `kernel_on_realized_weights` and `fractional_singlet_kernel_is_trivial`.
@@ -60,20 +60,23 @@ The same observation in an OPH universe:
    colours, weak upper, weak lower, double), which is Q = T3 + Y ([specification, electric seams](../../SPEC.md#electric-seams)).
    The overall sign is a convention (`prop:conditional-matter-image`,
    [gauge paper line 869](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1069)).
-5. **measured.** The isospin weight. A comparator calibrated on the two weak levels reads the three colour levels at
-   0.363, 0.353 and 0.333 of the weak unit; each interval contains ⅓ and excludes 0, ½ and 1
-   ([flagship lines 2113 to 2121](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2258)). These
-   are difference readings. In the family Q = s(αT3 + Y) + tN, with N the load, they give (⅓ − (α − 1)/2)/α = ⅓, so
-   α = 1. They exclude Q = Y, the table under which a strict birth reads (−½, −½) with probability one. They leave t
-   free, because every reader of one fixed-load stock is blind to a common shift.
+5. **Calibrated material response.** The [Level 13 comparator](../../../../../flagship/from_observer_consensus_to_standard_physics.tex#L2212-L2220)
+   gives 0.363, 0.353 and 0.333 of the weak contrast for the three colour levels.
+   Each interval contains ⅓. The [weighting audit](../row_01/port_phase/WEIGHTING.md)
+   shows that the analyzer takes α = 1 before forming those ratios.
+   In Q = s(αT3 + Y) + tN with load N, the ideal difference ratio for
+   sα ≠ 0 is 5/(6α) − ½. An independently established electric ratio
+   of exactly ⅓ would give α = 1. At α = 0 the weak reference vanishes.
+   Reweighting the same counts tests the analyzer and leaves the electric
+   source open. All these differences cancel a common shift per load.
 6. **Measured on the electric instrument. Independent selection open.** Distant listeners recover the zero per load without assigning a charge to the incoming stock. At update 2 the geometry isolates one transfer per listener. The two values exhaust the common additive pair. The measured value of the offset is zero on the declared electric law. [Receipts and controls](../row_01/remote_charge/README.md) · [TwoListeners.whole](../row_01/remote_charge/TwoListeners.lean)
 
    The declared table is traceless on the five
    codes (1 + 1 + 1 + 0 − 3 = 0) and so lies in the algebra of S(U(3)×U(2)); an added tN has trace 5t and leaves it.
    The choice decides the reading: a shift of ½ e per unit of load (t = 3/2 in thirds) gives the opposite pair (½, −½)
-   or (−½, ½) ([offset test](../premises/choice_ledgers/README.md)). That changes the parent to zero. Two equal halves require a different change, such as pure hypercharge. The comparator's calibration,
-   with the upper weak level set to 0, and the gauge paper's one-Higgs branch supply t = 0 as inputs. What would have
-   to be proved: the law's electric seam couples to a generator of the integrated group on the code. A physical
+   or (−½, ½) ([offset test](../premises/choice_ledgers/README.md)). That changes the parent to zero. Two equal halves require a different change, such as pure hypercharge. Within the represented algebra zero trace
+   fixes t = 0 while leaving α free. The electric source would have to be
+   identified with that algebra and its electromagnetic direction independently. A physical
    seam-link phase read against an independent reference across unequal loads could test both that coupling and
    the offset. An equal-load loop cannot test the latter. [Specification](../../SPEC.md) ·
    [Finite offset implications](../row_01/topology_closeout/ChargeAttachment.lean)
@@ -131,8 +134,8 @@ Set the incident circulation using only the parent exchange and a parked copy. T
 
 ## The premises
 
-- **Q = T3 + Y with t = 0** (links 5 and 6). The isospin weight is measured; the zero per unit of load is declared by
-  the one-Higgs branch (`96df883b3`, 2026-07-12) and the comparator calibration. The
+- **Q = T3 + Y with t = 0** (links 5 and 6). The one-Higgs branch and the comparator calibration
+  supply the direction and reference. The source identification remains open. The
   [register](../../../../../docs/registers/OBSERVABLES.json) entry `charge-quantization` is Conditional on PR-35 (Open),
   PR-46 (Open), PR-47 (Open) and PR-59 (Demonstrated). Distant listeners and occupied receivers recover the response without assigning −1 and 0 to calibration references. Both depend on the same electrical coupling in the producer.
 - **Electric seam field written by charge transfer** (link 4). Declared in the law (`161baf823`, 2026-12-03). The
@@ -150,6 +153,22 @@ Set the incident circulation using only the parent exchange and a parked copy. T
 - The register row `ow-01-charge-quantization` (Partial) lists PR-151, a premise of another candidate law.
 
 ## The experiment
+
+**Does the charge return?** At footprint 79044661257994 observers
+1553752691 and 1553752689 compare opposite readings after formation,
+delivery and return. A single local triple determines all three writes.
+The last field change is 7/18 with the return and 13/18 without it.
+[Timed.endpoints](../row_01/single_listener/Timed.lean) and the
+[calibrated comparison](../row_01/single_listener/README.md) give zero
+and one in either order with no balance or return imposed on the inverse.
+Material identification additionally uses the guard against a vacancy.
+
+**Are the integer phases electric?** A [port comparison](../row_01/port_phase/README.md)
+recovers seven turns on one set of triangles and one on another.
+A [common action on the measured principal angles](../row_01/port_phase/LIFTS.md)
+would exclude fractional shares. The four material panels agree
+unchanged with two half charges. The action relating the two instruments
+is an open premise.
 
 **A quiet listener with no menu of charges.** On the radius-7,904 chart,
 1360103519 and 1360103517 compare opposite signed changes. The first
@@ -202,8 +221,8 @@ would be a separate construction. The clause that makes the reading an outcome s
 maintainers' answer): the process has to exclude the division of one unit between two half-charged excitations.
 
 **Alternate explanation.** The integer comes from the gauge group of the matter code (its Z6 quotient makes every
-colour singlet whole, given Q = T3 + Y) and from the owners' Gauss comparison, which fixes the gain. With the zero of
-charge per unit of load supplied as an input (link 6, open), it accounts for the same whole-unit readings without a
+colour singlet whole, given Q = T3 + Y) and from the owners' Gauss comparison, which fixes the gain. With the electric
+direction and reference supplied (links 5 and 6), it accounts for the same whole-unit readings without a
 winding. On the complete spheres of Levels 1 to 4 the field step keeps every owner's Gauss comparison exactly.
 OpenWave requires no named mechanism and scores the reading; a reading earns a mark only where it comes out of the
 law's process ([readings, routes and theorem-led rows](../../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#readings-routes-and-theorem-led-rows)).

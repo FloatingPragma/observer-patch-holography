@@ -1,0 +1,898 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "lead": 79044661257994,
+  "units": "e/3",
+  "timing": "one matched 1/3 field step per operation, from the same opening",
+  "write_order": [
+    "A to H",
+    "A to B",
+    "A to B"
+  ],
+  "site_order": [
+    "A",
+    "H",
+    "B"
+  ],
+  "route_sha256": "afed3ccb4388221ee2297415a16efc51ed281226c7a4e32770984f75eb3f24eb",
+  "engine": "42e4b0ffea1c43c65ebbee770873c1133e9518fd65a7cae56697bdb60a0a08c8",
+  "chart": {
+    "left": [
+      0,
+      7,
+      0,
+      2,
+      2,
+      2,
+      2,
+      5,
+      8,
+      1,
+      2,
+      8,
+      2,
+      2,
+      2,
+      3,
+      4,
+      1,
+      3,
+      4,
+      3,
+      4,
+      2,
+      4,
+      6,
+      5,
+      6,
+      7,
+      6,
+      0,
+      6,
+      6,
+      6,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      0,
+      6,
+      8,
+      3,
+      3,
+      6,
+      3,
+      3,
+      1,
+      3,
+      3,
+      3,
+      1,
+      2,
+      2,
+      2,
+      5,
+      2,
+      2,
+      5,
+      7,
+      7,
+      5,
+      3,
+      3,
+      3
+    ],
+    "right": [
+      5,
+      0,
+      1,
+      -1,
+      2,
+      -1,
+      -1,
+      8,
+      -1,
+      2,
+      8,
+      1,
+      -1,
+      2,
+      -1,
+      -1,
+      -1,
+      3,
+      4,
+      1,
+      -1,
+      2,
+      4,
+      -1,
+      -1,
+      7,
+      7,
+      -1,
+      0,
+      6,
+      -1,
+      -1,
+      -1,
+      3,
+      -1,
+      3,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      8,
+      1,
+      1,
+      3,
+      -1,
+      -1,
+      6,
+      -1,
+      3,
+      3,
+      3,
+      1,
+      3,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "faces": 9,
+    "corners": [
+      6,
+      12,
+      24,
+      42,
+      6,
+      6,
+      12,
+      6,
+      6
+    ]
+  },
+  "sites": [
+    1553752664,
+    1553752688,
+    1553752667
+  ],
+  "listener": {
+    "first": [
+      1553752691,
+      0,
+      8
+    ],
+    "peer": [
+      1553752689,
+      1,
+      10
+    ],
+    "corners": [
+      6,
+      12
+    ]
+  },
+  "arms": {
+    "blank": {
+      "writes": [
+        "0",
+        "0",
+        "0"
+      ],
+      "beforeWait": "0",
+      "timed": [
+        "0",
+        "0",
+        "0"
+      ],
+      "snapshots": [
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0
+        ]
+      ],
+      "probability": 1,
+      "parentUnits": [
+        "0",
+        "0",
+        "0"
+      ],
+      "parentTotal": false,
+      "returned": true,
+      "endpoint": false,
+      "sameMagnitude": false
+    },
+    "parentAH": {
+      "writes": [
+        "3",
+        "0",
+        "0"
+      ],
+      "beforeWait": "-1/3",
+      "timed": [
+        "-1/3",
+        "-13/18",
+        "-137/162"
+      ],
+      "snapshots": [
+        [
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ]
+      ],
+      "probability": 1,
+      "parentUnits": [
+        "1",
+        "0",
+        "0"
+      ],
+      "parentTotal": true,
+      "returned": true,
+      "endpoint": true,
+      "sameMagnitude": true
+    },
+    "parentOut": {
+      "writes": [
+        "0",
+        "3",
+        "0"
+      ],
+      "beforeWait": "1/3",
+      "timed": [
+        "0",
+        "1/3",
+        "13/18"
+      ],
+      "snapshots": [
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          6
+        ]
+      ],
+      "probability": 1,
+      "parentUnits": [
+        "0",
+        "1",
+        "0"
+      ],
+      "parentTotal": true,
+      "returned": false,
+      "endpoint": true,
+      "sameMagnitude": true
+    },
+    "parentAB": {
+      "writes": [
+        "0",
+        "3",
+        "-3"
+      ],
+      "beforeWait": "1/3",
+      "timed": [
+        "0",
+        "1/3",
+        "7/18"
+      ],
+      "snapshots": [
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6
+        ],
+        [
+          6,
+          0,
+          0
+        ]
+      ],
+      "probability": 1,
+      "parentUnits": [
+        "0",
+        "1",
+        "-1"
+      ],
+      "parentTotal": true,
+      "returned": true,
+      "endpoint": true,
+      "sameMagnitude": true
+    },
+    "orders": [
+      {
+        "coin": 0,
+        "writes": [
+          "3",
+          "0",
+          "0"
+        ],
+        "beforeWait": "-1/3",
+        "timed": [
+          "-1/3",
+          "-13/18",
+          "-137/162"
+        ],
+        "snapshots": [
+          [
+            4,
+            5,
+            0
+          ],
+          [
+            0,
+            5,
+            4
+          ],
+          [
+            4,
+            5,
+            0
+          ]
+        ],
+        "probability": 0.25,
+        "parentUnits": [
+          "1",
+          "0",
+          "0"
+        ],
+        "parentTotal": true,
+        "returned": true,
+        "endpoint": true,
+        "sameMagnitude": true
+      },
+      {
+        "coin": 0,
+        "writes": [
+          "0",
+          "3",
+          "-3"
+        ],
+        "beforeWait": "1/3",
+        "timed": [
+          "0",
+          "1/3",
+          "7/18"
+        ],
+        "snapshots": [
+          [
+            5,
+            4,
+            0
+          ],
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            5,
+            4,
+            0
+          ]
+        ],
+        "probability": 0.25,
+        "parentUnits": [
+          "0",
+          "1",
+          "-1"
+        ],
+        "parentTotal": true,
+        "returned": true,
+        "endpoint": true,
+        "sameMagnitude": true
+      },
+      {
+        "coin": 1,
+        "writes": [
+          "3",
+          "0",
+          "0"
+        ],
+        "beforeWait": "-1/3",
+        "timed": [
+          "-1/3",
+          "-13/18",
+          "-137/162"
+        ],
+        "snapshots": [
+          [
+            4,
+            5,
+            0
+          ],
+          [
+            0,
+            5,
+            4
+          ],
+          [
+            4,
+            5,
+            0
+          ]
+        ],
+        "probability": 0.25,
+        "parentUnits": [
+          "1",
+          "0",
+          "0"
+        ],
+        "parentTotal": true,
+        "returned": true,
+        "endpoint": true,
+        "sameMagnitude": true
+      },
+      {
+        "coin": 1,
+        "writes": [
+          "0",
+          "3",
+          "-3"
+        ],
+        "beforeWait": "1/3",
+        "timed": [
+          "0",
+          "1/3",
+          "7/18"
+        ],
+        "snapshots": [
+          [
+            5,
+            4,
+            0
+          ],
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            5,
+            4,
+            0
+          ]
+        ],
+        "probability": 0.25,
+        "parentUnits": [
+          "0",
+          "1",
+          "-1"
+        ],
+        "parentTotal": true,
+        "returned": true,
+        "endpoint": true,
+        "sameMagnitude": true
+      }
+    ]
+  },
+  "controls": {
+    "half": [
+      {
+        "writes": [
+          "3/2",
+          "3/2",
+          "-3/2"
+        ],
+        "beforeWait": "0",
+        "timed": [
+          "-1/6",
+          "-7/36",
+          "-37/162"
+        ],
+        "parentUnits": [
+          "1/2",
+          "1/2",
+          "-1/2"
+        ],
+        "parentTotal": true,
+        "returned": true,
+        "endpoint": false,
+        "sameMagnitude": false
+      },
+      {
+        "writes": [
+          "3/2",
+          "3/2",
+          "-3/2"
+        ],
+        "beforeWait": "0",
+        "timed": [
+          "-1/6",
+          "-7/36",
+          "-37/162"
+        ],
+        "parentUnits": [
+          "1/2",
+          "1/2",
+          "-1/2"
+        ],
+        "parentTotal": true,
+        "returned": true,
+        "endpoint": false,
+        "sameMagnitude": false
+      },
+      {
+        "writes": [
+          "3/2",
+          "3/2",
+          "-3/2"
+        ],
+        "beforeWait": "0",
+        "timed": [
+          "-1/6",
+          "-7/36",
+          "-37/162"
+        ],
+        "parentUnits": [
+          "1/2",
+          "1/2",
+          "-1/2"
+        ],
+        "parentTotal": true,
+        "returned": true,
+        "endpoint": false,
+        "sameMagnitude": false
+      },
+      {
+        "writes": [
+          "3/2",
+          "3/2",
+          "-3/2"
+        ],
+        "beforeWait": "0",
+        "timed": [
+          "-1/6",
+          "-7/36",
+          "-37/162"
+        ],
+        "parentUnits": [
+          "1/2",
+          "1/2",
+          "-1/2"
+        ],
+        "parentTotal": true,
+        "returned": true,
+        "endpoint": false,
+        "sameMagnitude": false
+      }
+    ],
+    "quarter": [
+      {
+        "writes": [
+          "9/4",
+          "3/4",
+          "-3/4"
+        ],
+        "beforeWait": "-1/6",
+        "timed": [
+          "-1/4",
+          "-11/24",
+          "-29/54"
+        ],
+        "parentUnits": [
+          "3/4",
+          "1/4",
+          "-1/4"
+        ],
+        "parentTotal": true,
+        "returned": true,
+        "endpoint": false,
+        "sameMagnitude": false
+      },
+      {
+        "writes": [
+          "3/4",
+          "9/4",
+          "-9/4"
+        ],
+        "beforeWait": "1/6",
+        "timed": [
+          "-1/12",
+          "5/72",
+          "13/162"
+        ],
+        "parentUnits": [
+          "1/4",
+          "3/4",
+          "-3/4"
+        ],
+        "parentTotal": true,
+        "returned": true,
+        "endpoint": false,
+        "sameMagnitude": false
+      },
+      {
+        "writes": [
+          "9/4",
+          "3/4",
+          "-3/4"
+        ],
+        "beforeWait": "-1/6",
+        "timed": [
+          "-1/4",
+          "-11/24",
+          "-29/54"
+        ],
+        "parentUnits": [
+          "3/4",
+          "1/4",
+          "-1/4"
+        ],
+        "parentTotal": true,
+        "returned": true,
+        "endpoint": false,
+        "sameMagnitude": false
+      },
+      {
+        "writes": [
+          "3/4",
+          "9/4",
+          "-9/4"
+        ],
+        "beforeWait": "1/6",
+        "timed": [
+          "-1/12",
+          "5/72",
+          "13/162"
+        ],
+        "parentUnits": [
+          "1/4",
+          "3/4",
+          "-3/4"
+        ],
+        "parentTotal": true,
+        "returned": true,
+        "endpoint": false,
+        "sameMagnitude": false
+      }
+    ],
+    "overshoot": [
+      {
+        "writes": [
+          "9/2",
+          "-3/2",
+          "3/2"
+        ],
+        "beforeWait": "-2/3",
+        "timed": [
+          "-1/2",
+          "-5/4",
+          "-79/54"
+        ],
+        "parentUnits": [
+          "3/2",
+          "-1/2",
+          "1/2"
+        ],
+        "parentTotal": true,
+        "returned": true,
+        "endpoint": false,
+        "sameMagnitude": false
+      },
+      {
+        "writes": [
+          "-3/2",
+          "9/2",
+          "-9/2"
+        ],
+        "beforeWait": "2/3",
+        "timed": [
+          "1/6",
+          "31/36",
+          "163/162"
+        ],
+        "parentUnits": [
+          "-1/2",
+          "3/2",
+          "-3/2"
+        ],
+        "parentTotal": true,
+        "returned": true,
+        "endpoint": false,
+        "sameMagnitude": false
+      },
+      {
+        "writes": [
+          "9/2",
+          "-3/2",
+          "3/2"
+        ],
+        "beforeWait": "-2/3",
+        "timed": [
+          "-1/2",
+          "-5/4",
+          "-79/54"
+        ],
+        "parentUnits": [
+          "3/2",
+          "-1/2",
+          "1/2"
+        ],
+        "parentTotal": true,
+        "returned": true,
+        "endpoint": false,
+        "sameMagnitude": false
+      },
+      {
+        "writes": [
+          "-3/2",
+          "9/2",
+          "-9/2"
+        ],
+        "beforeWait": "2/3",
+        "timed": [
+          "1/6",
+          "31/36",
+          "163/162"
+        ],
+        "parentUnits": [
+          "-1/2",
+          "3/2",
+          "-3/2"
+        ],
+        "parentTotal": true,
+        "returned": true,
+        "endpoint": false,
+        "sameMagnitude": false
+      }
+    ],
+    "changedTotal": {
+      "writes": [
+        "1",
+        "4",
+        "-4"
+      ],
+      "beforeWait": "1/3",
+      "timed": [
+        "-1/9",
+        "11/54",
+        "115/486"
+      ],
+      "parentUnits": [
+        "1/3",
+        "4/3",
+        "-4/3"
+      ],
+      "parentTotal": false,
+      "returned": true,
+      "endpoint": false,
+      "sameMagnitude": true
+    },
+    "noReturn": {
+      "writes": [
+        "0",
+        "3",
+        "0"
+      ],
+      "beforeWait": "1/3",
+      "timed": [
+        "0",
+        "1/3",
+        "13/18"
+      ],
+      "snapshots": [
+        [
+          5,
+          4,
+          0
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          0,
+          4,
+          5
+        ]
+      ],
+      "probability": 0.25,
+      "parentUnits": [
+        "0",
+        "1",
+        "0"
+      ],
+      "parentTotal": true,
+      "returned": false,
+      "endpoint": true,
+      "sameMagnitude": true
+    }
+  },
+  "basis": [
+    {
+      "writes": [
+        "1",
+        "0",
+        "0"
+      ],
+      "beforeWait": "-1/9",
+      "timed": [
+        "-1/9",
+        "-13/54",
+        "-137/486"
+      ]
+    },
+    {
+      "writes": [
+        "0",
+        "1",
+        "0"
+      ],
+      "beforeWait": "1/9",
+      "timed": [
+        "0",
+        "1/9",
+        "13/54"
+      ]
+    },
+    {
+      "writes": [
+        "0",
+        "0",
+        "1"
+      ],
+      "beforeWait": "0",
+      "timed": [
+        "0",
+        "0",
+        "1/9"
+      ]
+    }
+  ]
+}
