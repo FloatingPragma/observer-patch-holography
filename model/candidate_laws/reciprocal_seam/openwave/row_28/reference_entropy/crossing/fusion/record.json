@@ -1,0 +1,97 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "rows_sha256": "d37f8f258e8775300e87bc6a7cb09c6c1f760f27b807781aa3e7bf3e1c6ee270",
+  "counts_sha256": "17135e41b16c4c1e487a5e20d908e338a5a8750f6c06f2a6ce6bf181f7325765",
+  "subgroup_sha256": "71d95f33c5ed6c373d122f914b36b440ebf4d4dd9558e7c71a6199d43007a2ea",
+  "scale": "billionths, enclosures of one-sided endpoints and intermediate numbers",
+  "slope": "1.283",
+  "schur_test": [
+    999994523,
+    999994526
+  ],
+  "tails": 3,
+  "samples": {
+    "full": {
+      "trials": 2412415,
+      "D": [
+        79558787,
+        79558790
+      ],
+      "V": [
+        19919,
+        19922
+      ],
+      "K_lower": [
+        540161167,
+        540161170
+      ],
+      "log_dimension_lower": [
+        508639067,
+        508639070
+      ],
+      "excess_over_pixel_lower": [
+        100897006,
+        100897009
+      ],
+      "count_ratio_upper": [
+        801633388,
+        801633391
+      ]
+    },
+    "known_load": {
+      "trials": 586603,
+      "D": [
+        82983670,
+        82983673
+      ],
+      "V": [
+        82343,
+        82346
+      ],
+      "K_lower": [
+        507444637,
+        507444640
+      ],
+      "log_dimension_lower": [
+        466663759,
+        466663762
+      ],
+      "excess_over_pixel_lower": [
+        58921698,
+        58921701
+      ],
+      "count_ratio_upper": [
+        873738426,
+        873738429
+      ]
+    },
+    "complement": {
+      "trials": 1825812,
+      "D": [
+        78458429,
+        78458432
+      ],
+      "V": [
+        26276,
+        26279
+      ],
+      "K_lower": [
+        523512615,
+        523512618
+      ],
+      "log_dimension_lower": [
+        487278975,
+        487278978
+      ],
+      "excess_over_pixel_lower": [
+        79536914,
+        79536917
+      ],
+      "count_ratio_upper": [
+        836773347,
+        836773350
+      ]
+    }
+  }
+}

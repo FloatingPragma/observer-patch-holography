@@ -1,0 +1,35 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "complete_manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "redistribution_sha256": "9d9bcde9751769c996482c0d9f03545a752cc45a5936a097654ee0fc40a8c5ba",
+  "local_sha256": "b91f1506f6410d709326a49f58e8aba1401391edb40c0ca6f7df418f26bde209",
+  "level202_manifests": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "incident": [
+    "1/192",
+    "1/160",
+    "7/160"
+  ],
+  "grouped": [
+    "1/192",
+    "1/160",
+    "949/960"
+  ],
+  "enlarged": {
+    "extra": "160",
+    "old_faces": 94,
+    "old_ports": 409,
+    "extra_eigenvalue": "1/80",
+    "test_edge": [
+      0,
+      64
+    ],
+    "old_then_extended": [
+      "160/477",
+      "320/957"
+    ],
+    "absolute_gap": "160/152163"
+  }
+}

@@ -2373,6 +2373,36 @@ can delay and turn a pulse. Its timing contrast reverses with the
 filter, while exterior operations that commute with the displacement
 give identical histories on both preparations.
 
+\paragraph{Can the observers predict which way a marker will move?}
+Two stations each put a colour marker on a pair of neighbouring
+sites. Each position selects a different exchange. On fresh copies
+the observers can compare interference phases, then open the contacts
+and record where the colour lands. Let $h$ be the projected spacing,
+$\Gamma_{ij}$ the joint phase response for choices $i,j$ and
+$D_{ij}$ the part with station A acting first. Take the mixed
+derivative at zero exposure at both stations and divide by the sum
+of the squared pulse weights. For reflected stations the
+\href{https://github.com/FloatingPragma/observer-patch-holography/blob/0f4792eccf4a0fd32703998bfda9dd7df678e822/model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/retarded/dispersion/Action.lean}{finite identity}
+for the initial velocity responses is
+\[
+ V_A=-V_B,\qquad
+ V_B=\tfrac{h}{4}(\Gamma_{01}-\Gamma_{10})
+      +\tfrac{h}{2}(D_{11}-D_{00}).
+\]
+The second term stays below $0.0014\%$ of the first in
+\href{https://github.com/FloatingPragma/observer-patch-holography/blob/0f4792eccf4a0fd32703998bfda9dd7df678e822/model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/retarded/dispersion/NOTE.md}{fifteen simulated comparisons}.
+Both come from the same ordered correlations. Approximating the
+phases by the leading wave term can miss the velocity by a factor
+of $12.51$. Cross the two connections at B and its response
+reverses at unchanged work and recoil. The part invariant under
+that exchange vanishes in this comparison. Similarly,
+\href{https://github.com/FloatingPragma/observer-patch-holography/blob/0f4792eccf4a0fd32703998bfda9dd7df678e822/model/candidate_laws/reciprocal_seam/openwave/row_27/phase_source/stationary/dispersion/NOTE.md}{two spectral lines} at a single receiver
+shift by $-88.22$ and $-55.88$ parts per million in a separate
+slow exchange limit. Their ratio changes, so a common rescaling
+of time cannot explain the whole effect. A gravity inference needs
+the component shared by freely moving bodies, clocks and light on
+the same reconstructed geometry.
+
 \paragraph{Which part of the delay belongs to the receiver?}
 A \href{https://github.com/FloatingPragma/observer-patch-holography/blob/c9db125d54726565b262c38e0539403361bc9744/model/candidate_laws/reciprocal_seam/openwave/row_27/phase_source/stationary/medium/autonomous/flight/NOTE.md}{persistent cold receiver}
 can delay a packet and tilt its wave normal inward. Its measured

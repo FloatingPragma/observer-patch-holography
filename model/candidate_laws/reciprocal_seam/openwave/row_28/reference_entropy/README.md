@@ -1,5 +1,9 @@
 # How much can observers certify about a stock before it moves?
 
+The [quiet field on two faces](../passive_field/README.md) carries ordinary quantum entropy. Its largest eigenvalue excludes a nontrivial exactly mixed factor on that conditional sector.
+
+For [undriven births across a camera cut](undriven/README.md) either side can read all 412 bits on the calibrated register. The [colour cancellation test](crossing/fusion/README.md) concerns a different preparation where a stock has crossed by appointment.
+
 [A booked transfer across the receiving owner’s boundary](crossing/README.md) leaves a colour pair entangled even with the link unread. The edge interpretation is a separate physical premise.
 
 **The corrected returns certify a five-dimensional opening with a
@@ -174,7 +178,7 @@ The release holds the two registers at one home before the exchange.
 Moving the partner across an abstract partition changes the entropy
 without changing the detector counts. The booked sample also selects
 original singles. No multiplication by the sphere size is warranted.
-The [area-to-entropy calibration](../../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L4517-L4530)
+The [area-to-entropy calibration](../../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L4676-L4692)
 and the identity of the physical surface remain open.
 
 Run from the RER root with the research environment.

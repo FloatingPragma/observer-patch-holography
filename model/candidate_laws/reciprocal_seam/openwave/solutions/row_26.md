@@ -1,6 +1,12 @@
 # Row 26 · Newton limit
 
-**Partial on Reciprocal Seam · Expected 🚧.** Returning currents hold a compact magnetic pattern. Two disks recover the free phase energy within 2.62% for every drive on 37 faces. A fixed receiver budget gives exact first-order entropy balance. Identify the balance at fixed proper volume, the total stress including supports and a common acceleration between weighed bodies. Derive G without fitting.
+**Partial on Reciprocal Seam · Expected 🚧.** Two markers respond inward in all 15 settings. The time-order correction to the joint phase estimate of velocity stays below 0.0014% in the same calculation. Swapping one marker’s connections reverses its response at unchanged work and recoil. Establish a common inverse-square acceleration of freely moving masses independent of the marker controls. Derive G without fitting.
+
+Both colour markers remain in place during the drive. After it, the timing difference between two hands predicts the velocity of a released marker. The leading inverse-square term has a calculated coefficient for this apparatus. At the nearest setting and longest wait, the full signal is 12.51 times that estimate. A separate mobile neutral band has positive translation mobility and zero static electric stiffness. [Two markers](../row_26/vacuum_release/retarded/dispersion/NOTE.md) · [Mobile group](../row_26/vacuum_release/retarded/dispersion/recoil/NOTE.md) · [Static interaction](../row_26/vacuum_release/retarded/dispersion/lattice/NOTE.md) · [Two material lines](../row_27/phase_source/stationary/dispersion/NOTE.md)
+
+### Held magnetic field
+
+Returning currents hold a compact magnetic pattern. Two disks recover the free phase energy within 2.62% for every drive on 37 faces. A fixed receiver budget gives exact first-order entropy balance. Identify the balance at fixed proper volume, the total stress including supports and a common acceleration between weighed bodies. Derive G without fitting.
 
 On the central drive the stored work and the held phase magnitude are 3.5. Releasing the field gives phase energy 4.08267. A smooth drive reduces that difference to 0.34% at width 15. The holding current cancels the measured outward pressure. Changing the message budget changes the inferred area, and the free pilot fails a necessary volume test. [Capacity and volume](../row_26/vacuum_release/retarded/cold/region/disk/held/NOTE.md) · [Stationary source](../row_26/vacuum_release/retarded/cold/region/disk/held/loop/NOTE.md) · [Pressure](../row_26/vacuum_release/retarded/cold/region/disk/held/stress/NOTE.md) · [Same source and light](../row_27/phase_source/stationary/held/NOTE.md)
 
@@ -156,6 +162,8 @@ acceleration between the two preparations at `r` and at `2r`: `G_N ΔM_act/r²` 
 
 ## The chain
 
+On the [two-marker preparation](../row_26/vacuum_release/retarded/dispersion/NOTE.md) the [time-order identity](../row_26/vacuum_release/retarded/dispersion/Action.lean) gives a joint phase prediction plus a calculated correction for the velocity. Both directions use the same observers and work calibration. Neither the marker work nor the phase alone fixes a freely moving mass. The [stationary comparison](../row_26/vacuum_release/retarded/dispersion/lattice/NOTE.md) also separates the measured electric kernel from an added coupling hypothesis.
+
 The [coded survey](../row_26/vacuum_release/retarded/cold/region/disk/held/NOTE.md) saturates a receiver-count entropy bound to first order. The [finite implication](../row_26/vacuum_release/retarded/cold/region/disk/held/Capacity.lean) shows which radial delay relative to angular signals would preserve this balance at fixed proper volume. The free pilot gives zero for that comparison. Identifying the supporting matter and the proper survey remain separate premises of the Einstein implication.
 
 The [disk calculation](../row_26/vacuum_release/retarded/cold/region/disk/NOTE.md) gives a measured antecedent of the [two-radius theorem](../experiments/modular_monopole/Monopole.lean). It identifies regional energy for a free-field pulse in the radial wave limit. [Disk.lean](../row_26/vacuum_release/retarded/cold/region/disk/Disk.lean) checks moment cancellation including errors. The input to the Einstein implication is a statement about the entropy of the same proper regions at fixed volume, the spatial response and the ordinary stress. An expanding pulse on two-dimensional c5 charts supplies no static three-dimensional release map.
@@ -299,6 +307,8 @@ None of the six gates is closed on the law's own matter.
 | G6: one coupling and vacuum for all material | PR-28 Partial, PR-15 Open | Exterior clocks and messages are unchanged by a source switch, and light is the same for every source on this law. No `η` of ordinary matter is read, since the area of G4 is not yet shown | Not addressed |
 
 ## The experiment
+
+**Swap the connections.** Hold recoil and activation work fixed. Exchanging the connections on one side reverses the [measured velocity change](../row_26/vacuum_release/retarded/dispersion/action.json). Reducing that marker’s coherence halves the change and doubles its recoil inertia.
 
 **Omit one return.** The [seam momentum](../row_26/vacuum_release/retarded/cold/region/disk/held/stress/NOTE.md) predicts the spread in work. A [separate phase experiment](../row_26/vacuum_release/retarded/cold/region/disk/held/loop/NOTE.md) weighs the same hold. Two output budgets and a source label control test how the inferred area changes.
 

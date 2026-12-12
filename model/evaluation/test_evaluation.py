@@ -427,10 +427,11 @@ def test_reciprocal_seam_scorecard_retains_evidence_and_submission_hold():
         assert f"Expected {review['expected_mark']}" in line
         assert ev.report.local_link(review['source'], directory) in line
     gravity = ev.criterion(result, 'OW-26')['row_review']
-    assert '37 faces' in gravity['reading'] and '2.62%' in gravity['reading']
+    assert '15 settings' in gravity['reading'] and '0.0014%' in gravity['reading']
+    assert '2.62%' in ev.criterion(result, 'OW-26')['note']
     assert '61 faces' in ev.criterion(result, 'OW-26')['note']
     assert 'derive g without fitting' in gravity['limit'].lower()
-    assert gravity['source'].endswith('cold/region/disk/held/NOTE.md')
+    assert gravity['source'].endswith('retarded/dispersion/NOTE.md')
     historical = ev.criterion(result, 'OW-26')
     assert all(key in historical['note'] for key in ('inverse distance squared', '8.47', 'charge kick', 'neutral packet'))
     assert any(str(path).endswith('cold/routes/NOTE.md') for path in historical['evidence'])
@@ -446,9 +447,11 @@ def test_reciprocal_seam_scorecard_retains_evidence_and_submission_hold():
     clock = ev.criterion(result, 'OW-27')
     assert '1,232' in clock['note']
     assert 'fresh pairs' in clock['note']
-    assert '60°' in clock['note'] and 'marked pulse' in clock['row_review']['reading']
-    assert clock['row_review']['source'].endswith('stationary/held/NOTE.md')
-    assert '180°' in clock['note'] and 'exterior observations' in clock['row_review']['reading'].lower()
+    assert '60°' in clock['note'] and 'marked pulse' in clock['note']
+    assert clock['row_review']['source'].endswith('stationary/dispersion/NOTE.md')
+    assert '180°' in clock['note'] and 'exterior observations' in clock['note'].lower()
+    assert '88 and 56' in clock['row_review']['reading']
+    assert any(str(path).endswith('dispersion/hands.json') for path in clock['evidence'])
     assert any(str(path).endswith('medium/autonomous/flight/NOTE.md') for path in clock['evidence'])
     assert 'persistent cold receivers' in clock['note']
     assert any(str(path).endswith('medium/dynamic/pilot/NOTE.md') for path in clock['evidence'])

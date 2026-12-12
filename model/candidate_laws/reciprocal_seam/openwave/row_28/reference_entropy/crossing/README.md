@@ -1,5 +1,7 @@
 # A held reference across one booked gateway
 
+[How much colour can other stocks cancel?](fusion/README.md) The measured correlation with the outside reference bounds the log dimension of the total inside sector even when the receiver has a conjugate triplet.
+
 **A colour triplet remains entangled across the gateway even if the
 observers disregard the electric link.** In 586,603 Level 202 bookings
 the transferred stock and the reference left behind have a conditional
@@ -174,7 +176,7 @@ decide whether this degeneracy belongs to a non-Abelian boundary
 factor or to the transported matter. The same link records support
 both assignments. Neither the statistics of original singles sent
 into known loads nor the count of such bookings identifies an
-undisturbed screen ensemble. The [same-source geometric premise](../../../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L4566-L4581)
+undisturbed screen ensemble. The [same-source geometric premise](../../../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L4676-L4692)
 and the observer's reception boundary remain open.
 
 ## How many distinct crossings would the area rule require?
