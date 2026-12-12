@@ -1,5 +1,7 @@
 # Row 2 · Weighing a localized charged component
 
+[Three charge deliveries at identical static field cost](dressed_charge/WEAK_GRADIENT.md) give a measured joint energy of 6.8332 to 6.8428 on both the product and supplier clocks. The three radiation probabilities differ. A single colour displacement removes all exact matches.
+
 [Pushing the three measured lines through one seam](dressed_charge/WEAK_MOUTH.md) gives incompatible free mass estimates even after allowing a common energy offset and arbitrary conversion factor. Work and current agree on the response, which changes sign when the mouth turns.
 
 [A neutral supplier with all three transfer contacts open](dressed_charge/WEAK_STATION.md) loses 2.0338 to 2.0399 units on the lower line. Its own before and after readings agree with the charge records. A parity test distinguishes the standing wave from a mixture with the same location counts.
