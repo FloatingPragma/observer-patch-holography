@@ -116,6 +116,7 @@ def test_emission_and_trace_limit():
         assert h["dark"] == native["dark"] == 0
         assert abs(h["matched"] / unit - (0.02 + 0.98 * A) * np.exp(-A) / 2) < 1e-12
         assert abs(h["mixed"] * 26 - h["matched"]) <= 14
+        assert h["trace_ceiling"] == h["loss_trace"] + 1 == data["loss"] + 1
         for t in z["tests"].values():
             assert t["trace_ceiling"] >= t["loss_trace"]
         for x, y in product([-1, 1], repeat=2):

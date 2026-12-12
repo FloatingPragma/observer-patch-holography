@@ -97,15 +97,21 @@ def opening(f, key):
         assert loss <= upper + 1e-12 and min(o.values()) >= -1e-13
         if label == "ordinary":
             assert abs(delta) < 1e-13 and o["dark"] < 1e-14
+            ceiling = 0
+        elif label == "hidden":
+            # Loss along a saturates the trace bound on the reporting grid.
+            # Ceil on a floating approximation can add a spurious second unit.
+            assert abs(upper - ETA) < 0.5 / UNIT
+            ceiling = pp(upper) + 1
+        else:
+            ceiling = int(np.ceil((upper + 1e-12) * UNIT))
         tests[label] = dict(
             vacuum=pp(o["vacuum"]),
             matched=pp(o["matched"]),
             dark=pp(o["dark"]),
             mixed=pp(avg),
             loss_trace=pp(loss),
-            trace_ceiling=int(np.ceil(max(0.0, upper + 1e-12) * UNIT))
-            if label != "ordinary"
-            else 0,
+            trace_ceiling=ceiling,
         )
     # Worst case absolute errors in both probability reports.
     err = 1e-6 + 1e-12

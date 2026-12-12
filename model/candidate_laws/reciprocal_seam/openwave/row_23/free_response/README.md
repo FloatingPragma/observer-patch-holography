@@ -59,6 +59,8 @@ Because I−T₁T₁† is positive with trace L₁, the deficit A−a†T₁T�
 
     L₀ + L₁ ≤ 2 exp(A) [dP − A exp(−A)/2] / (1−A).
 
+For the hidden control the loss acts along a alone. Then L₀ = 0 and the deficit equals AL₁, so the two readings saturate the bound at exactly 0.02. The replay checks this equality to half a reporting unit before rounding to the nearest unit and adding one unit of margin. Rounding the floating estimate upward at this grid point can add a second unit on another machine.
+
 It also bounds loss in any unit direction on either branch. No monotonicity, diagonal frequency response or sign assumption on phase shifts is required. Unitary mode mixing can escape both readings. The bound does not exclude a change only in phases, emission strength, post-impulse damping with recalibrated input, or a more general nonlinear process.
 
 For tests using only pure one-quantum preparations, their directions must span the visible space to cover all passive losses. If a direction is omitted from the span, a loss acting only there leaves every probe and the vacuum unchanged. Uniform randomization supplies that span with a single mixed preparation.
