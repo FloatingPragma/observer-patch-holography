@@ -97,3 +97,94 @@ python3 -B "$d/check.py" --verify
 python3 -B "$d/test_loss.py"
 (cd Lean && lake env lean -j1 -DwarningAsError=true "../$d/Response.lean")
 ~~~
+
+## Does asking a better question rescue the horizon reading?
+
+**Every fixed finite report of the three outside charges that passes the
+two exchange contrasts fails this horizon test on the alternating line.**
+This includes a [single neighbour's colour bit](../../row_26/vacuum_release/resonant/modular/partition/bit/NOTE.md)
+and all its parity-independent stochastic refinements from the three
+charges. Any of them can retain the correct first variation. The
+following obstruction concerns the next, finite comparison.
+
+Use four mixtures with alternating fraction j/300 for j = 0,1,2,3. These
+are exact predictions from the same two calibrated endpoints. There is
+no request to resolve the small divided difference in a new count bank.
+The [independent replay](test_reports.py) enumerates all 4,140
+deterministic partitions of the eight outside triples, using the
+[record classification](../../row_26/vacuum_release/resonant/modular/partition/NOTE.md).
+Of these, 1,694 satisfy the two contrasts, including 296 that also pass
+the diagonal check. Directly summing each joint probability table at
+the central calibration gives a **positive** third divided difference
+for all 1,694, ranging from 10.25 to 1,428.20 in the normalization below.
+The spherical control gives a negative sign. Erasing the report gives
+zero loss and fails the contrast requirement.
+
+### Why the sign holds even with random reporting
+
+Keep the mixing label hidden. Use the same channel at each fixed outside
+charge triple in both parities and in every preparation, including the
+pure alternating endpoint. The report probabilities stay fixed. Quiet
+words are even, exits split evenly, and the resonant pairs are evenly
+split at the reference. Hence each report's reference even mass is at
+least its odd mass. For the joint entropy to have zero slope when odd
+mass increases on a resonant triple, the weighted sum of the logs of
+these ratios must be zero. All terms are nonnegative. Thus any label
+that receives a changing pair must have equal even and odd masses.
+This conclusion uses the outside-charge channel, beyond the fact of a
+first variation alone.
+
+Write t for the increase in odd probability at one contact. It equals
+the mixture fraction times (F₁+F₄)/10, with that factor between 0.19
+and 0.20 under the measured calibration. At changing label i let mᵢ
+be its total probability and 1/2 + aᵢt its conditional odd probability.
+Both resonant transfers increase on this line, so aᵢ ≥ 0. Positivity at
+the full endpoint gives aᵢ ≤ 3. Also Σmᵢaᵢ = 1 and Σmᵢ ≤ 4/5 since
+the reference odd probability is 2/5. Ignore zero-probability labels.
+For the average over five contacts use the joint label of the setting
+and the report, with weights divided by five. This allows different
+qualified channels at different contacts.
+
+With h binary entropy in nats, the loss **per contact** in conditional
+information is exactly
+
+    x(t) = h(2/5+t) − h(2/5) + Σmᵢ [log 2 − h(1/2 + aᵢt)].
+
+On 0 ≤ t ≤ 1/500 let zᵢ = 1/4 − (aᵢt)² and X = Σmᵢaᵢ²/zᵢ.
+Cauchy gives X ≥ 4/Σmᵢ ≥ 5. Since zᵢ > 0.249, X ≤ 29. Each contribution
+to X is increasing with its derivative at most 0.15 times itself.
+Using h″(p) = −1/[p(1−p)] and h‴(p) = 1/p² − 1/(1−p)² gives
+
+    x″ ≥ X − 25/6,       x‴ ≤ 7/2 + 0.15 X,
+    0.4 < log(3/2) ≤ x′ ≤ 0.41 + X/500.
+
+The upper slope follows by integrating the increasing X from zero.
+[Refinements.lean](Refinements.lean) checks the scalar bounds on zᵢ,
+the contribution derivative and the resulting polynomial inequality
+
+    3(x″)² − x′ x‴ > 12(x′)⁵.
+
+By differentiating the inverse, d³t/dx³ > 12. Thus for any four distinct
+settings here the third divided difference of t against x exceeds two
+by the mean value theorem. On the specified exterior it must be negative
+when complete mass tracks t by an increasing affine calibration and
+horizon loss tracks x by another. This uses the [finite radius sign](Response.lean)
+and tolerates unknown positive gains and offsets. The chosen x spacings
+exceed 0.4 × 0.19 / 300 > 1/4000. Even perturbing each t ordinate by
+2 × 10⁻¹¹ changes that divided difference by less than two, using the
+sum of the absolute interpolation weights bounded by (4/3) × 4000³.
+The earlier large-step test has much better resolution for its one report.
+
+This excludes a **particular identification** across an entire report
+class. It leaves the local area derivative intact. It also leaves open
+a record of the actual horizon, other regional readings, an instrument
+using electric data beyond the outside charges, or a different relation
+of material work to total exterior mass. No Level 4 entropy has been
+substituted for a Level 202 area.
+
+~~~sh
+d=model/candidate_laws/reciprocal_seam/openwave/row_28/horizon_loss
+python3 -B "$d/test_reports.py"
+python3 -B -m pytest -q "$d"
+(cd Lean && lake env lean -j1 -DwarningAsError=true "../$d/Refinements.lean")
+~~~
