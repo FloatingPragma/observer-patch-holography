@@ -2,7 +2,7 @@
 
 The [official M10 column](https://github.com/openwave-labs/openwave/blob/97a9d53da034414ddb7b8cc43d15f5793e7b7114/MODELS.md#oph-m10) scores **Interval Echo at 09f062f7**. The [row 4 decision](https://github.com/openwave-labs/openwave/pull/754) gives it ⚠️ for particle stability. All other cells carry 🚧.
 
-The [Reciprocal Seam scorecard](../SCORECARD.md#openwave-empirical-criteria) gives the local grade, record, missing comparison and forecast for each row. **1 Demonstrated, 11 Partial, 19 Open. All filings are on HOLD.** [Shared premises and deciding experiments](ROW_PROGRAM.md#shared-premises-first) · The local Partial rows are 01, 04, 09, 12, 13, 14, 20, 21, 23, 27, 29 and 30. We forecast ⚠️ for the restricted separation result on 13 and 🚧 elsewhere. Only the maintainers can award a mark. The [observer arguments](solutions/README.md) give the derivations and the [evidence ledger](../../../evaluation/EVIDENCE.md#ow-01) retains the detailed tests.
+The [Reciprocal Seam scorecard](../SCORECARD.md#openwave-empirical-criteria) gives the local grade, record, missing comparison and forecast for each row. **1 Demonstrated, 11 Partial, 19 Open. All filings are on HOLD.** [Shared premises and deciding experiments](ROW_PROGRAM.md#shared-premises-first) · Row 04 is Demonstrated for a prepared radiative quantum. The local Partial rows are 01, 09, 12, 13, 14, 20, 21, 23, 27, 29 and 30. Only [04](../../../../openwave/4/PR.md) and [13](../../../../openwave/13/PR.md) have ⚠️ forecasts. The other 29 have 🚧. [Research drafts and sealed records](submission_preparation/README.md) · Only the maintainers can award a mark. The [observer arguments](solutions/README.md) give the derivations and the [evidence ledger](../../../evaluation/EVIDENCE.md#ow-01) retains the detailed tests.
 
 ## Standard and scope
 
@@ -38,6 +38,12 @@ On [13](row_13/unconditional_breakup/AUDIT.md) all 81 positive records admit a d
 ## Which additional comparisons can other rows reuse?
 
 The [collective relay](experiments/released_carrier/README.md) identifies all 27 launch words from earlier and later remote reports, under the specified contact order. A same-load quantum tag is invisible to the restricted material readers. The [four-owner test](experiments/collective_charge/README.md) limits invariant detector labels, while the theorem needs a complete chiral count. The [two-wait experiment](experiments/visibility_calibration/README.md) predicts the voltage matrix and the released interference records from fringe magnitudes. With excess noise one conditional phase distinguishes a wrong inferred scale. The declared quantum reference and a physical range standard need separate evidence. These results sharpen premises across several rows without supplying a second award for one reading.
+
+### What the catalogue and follow-up tests add
+
+* **04 and 09.** The [quiet readers](row_09/quiet_witness/AUDIT.md) resolve 463 of 481 neutral endpoints in a replay of Level 202 records. The other 18 have nine independent binary ambiguities. The [equal-load test](experiments/same_load_signal/AUDIT.md) on a different, complete Level 1 sphere beats a classical relay after the sender reports a bit. Neither comparison demonstrates free motion of the source.
+* **13 and 14.** With [coherent control](row_13/coherent_exit/AUDIT.md) and a field allowance of 0.000001 per route, one round of disjoint exchanges can separate the groups only at scores below seven. Overlapping exchanges and a mean budget are distinct tests. [Emptying the companion chamber](row_14/reference_cycle/README.md) identifies the controlled energy difference. Carrying it over to free recoil still needs a matched body and clock.
+* **20, 23 and 29.** In the [two-background test](row_23/noise_control/AUDIT.md) changing the rate or noise does not require a new gain. An inserted 5% gain change fails. The catalogue gives two listener pairs for a separate 27-line test. It has no measured fringe ratios for that comparison.
 
 ## Checks on the shared premises
 
