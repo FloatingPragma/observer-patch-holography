@@ -12,6 +12,8 @@
 
 * [23 · Does the charge clock change a visitor’s bill?](openwave/row_23/intrinsic_work/README.md) After the same opening at 9–37 two visitors see half the steady effect at 0.883588 and 0.335253 per record. Propagation predicts both. At the earlier return’s half point both visitors still see over 99% of that effect. Under stationary passive linear response, 54 exact mean bills at the opening fix all frequencies visible to that source. The test detects a planted one-percent change. Intrinsic running remains open.
 
+**[28 · Can the return time measure distance?](openwave/row_28/horizon_response/normalization/pulse/turn/README.md)** Two settings from catalogue event 30004791520251 give distinct turns on matched pairs. Their simulated full relays both take 388 comparisons. A prompt echo on the proposed optical correspondence would require a duration ratio near 81.
+
 **[28 · Can the receiver answer?](openwave/row_28/record_ball/recovery/vacuum/ray/reply/README.md)** A simulated reply on a weak arrival changes the sending contact at free counts 4 and 6. The stronger pulse answers first. [Four shared home tags](openwave/row_28/record_ball/recovery/vacuum/ray/recurrence/commits/README.md) give observer 0 and the hand the same gaps of 1, 2 and 3 commits.
 
 **[28 · When does a pulse become detectable?](openwave/row_28/record_ball/recovery/vacuum/ray/first/README.md)** With the declared ground, the two local histories first respond at 2 and 3. A click impossible on the matched blank first becomes possible at 24 in the stated algebra. [A separate calibration](openwave/row_28/record_ball/recovery/vacuum/ray/transfer/ground/scale/README.md) recovers the field setting without the numerical action unit.

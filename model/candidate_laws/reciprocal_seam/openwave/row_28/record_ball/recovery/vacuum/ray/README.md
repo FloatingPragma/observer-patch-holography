@@ -1,5 +1,7 @@
 # Does the same electric pulse give a null record?
 
+[Two turns](../../../../horizon_response/normalization/pulse/turn/TWICE.md) would fix central clock ratios on the physical optical correspondence. [Two timed relays](../../../../horizon_response/normalization/pulse/turn/README.md#the-clock-test-and-the-missing-scale) give equal counts where that interpretation requires a ratio near 81. The full relay cannot supply the light time.
+
 [The local change](first/contrast/README.md) constrains the shift of the home counts on one launch. [One shared command](transfer/ground/step/README.md) sets a later comparison. [Actual home reports](recurrence/commits/README.md) and [electric replies](reply/README.md) have different timing records.
 
 [Single sharp magnitudes](recurrence/README.md) identify the two ages. With the declared ground, [matched trials](transfer/ground/scale/README.md) recover the shifts. The [first decisive click](first/README.md) is a separate question.

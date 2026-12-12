@@ -1,5 +1,7 @@
 # One interior clock mark and eight straight tracks
 
+[Five turns](pulse/turn/README.md) fix the interior radii in horizon units under the optical transport hypothesis. [Two successive turns](pulse/turn/TWICE.md) suffice with the common order hypothesis.
+
 [Two return comparisons](pulse/README.md) suffice without a hand ratio if the same physical stations, prompt tracks and central event order are established. Either measured pulse sets a nonzero interior mark.
 
 **A single inequality at an interior station can place both ends of

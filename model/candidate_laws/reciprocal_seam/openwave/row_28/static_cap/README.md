@@ -1,5 +1,7 @@
 # OW-28 · What does the existing finite proof need?
 
+[Two turns](../horizon_response/normalization/pulse/turn/TWICE.md) would fix central clock ratios on the physical optical correspondence. [Two timed relays](../horizon_response/normalization/pulse/turn/README.md#the-clock-test-and-the-missing-scale) give equal counts where that interpretation requires a ratio near 81. The full relay cannot supply the light time.
+
 [Two disclosure orders](../horizon_response/normalization/pulse/README.md) select exactly the same final trials. This can locate the horizon without a calibrated lapse if the comparisons really identify prompt tracks and central returns on the stated static branch. It leaves the absolute area open.
 
 [Eight chains and a hand](../horizon_response/normalization/INCIDENCE.md) give a sufficient comparison on a static patch. All eight chains have a common loss direction within each chain. Their identification with prompt light and the proper lapse bound are open.

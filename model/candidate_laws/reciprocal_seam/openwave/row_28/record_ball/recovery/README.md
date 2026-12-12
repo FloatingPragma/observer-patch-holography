@@ -1,5 +1,7 @@
 # Can observer 0 recover a balanced report?
 
+[Two turns](../../horizon_response/normalization/pulse/turn/TWICE.md) would fix central clock ratios on the physical optical correspondence. [Two timed relays](../../horizon_response/normalization/pulse/turn/README.md#the-clock-test-and-the-missing-scale) give equal counts where that interpretation requires a ratio near 81. The full relay cannot supply the light time.
+
 [One four-flag list](../../horizon_response/normalization/pulse/README.md) suffices for the return identities. The [pulse phase](vacuum/ray/transfer/ground/step/README.md) can set the step in the next batch.
 
 [Two independent field ages](vacuum/ray/recurrence/README.md) and [one interior hand mark](../../horizon_response/normalization/INCIDENCE.md) test separate premises of the physical interpretation.

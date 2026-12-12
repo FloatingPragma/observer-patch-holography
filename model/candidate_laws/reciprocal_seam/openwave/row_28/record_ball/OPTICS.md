@@ -1,5 +1,7 @@
 # How far does a two-colour comparison move the readings?
 
+[Two turns](../horizon_response/normalization/pulse/turn/TWICE.md) would fix central clock ratios on the physical optical correspondence. [Two timed relays](../horizon_response/normalization/pulse/turn/README.md#the-clock-test-and-the-missing-scale) give equal counts where that interpretation requires a ratio near 81. The full relay cannot supply the light time.
+
 The [three-colour instrument](recovery/reference/README.md) compares the two limiting weights with one unfiltered reference. The angular comparison also has a [port test](recovery/ports/README.md).
 
 [Extending a report](recovery/README.md) gives the same optical radius from two extremal frequencies. One additional electric comparison tests whether a later signal can arrive.
