@@ -6,6 +6,8 @@
 
 A [pilot on the stationary field comparison](transfer/NOTE.md) measures two mode frequencies after removing endpoint phases. [Two running matter clocks](transfer/clock/NOTE.md) disagree between the same marks. Charge work accounts for the change.
 
+The [same two local phase gains](transfer/gain/NOTE.md) persist after the six screening charges move on a native static source. The two stations can resolve a change at one contact in a calibration trial.
+
 ## Four paths
 
 Use the Level 202 faces 77348–77458 of **20261203-electric-seams-v1**, run **level202-r7904**, manifest SHA-256 **c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac**. These are commissioned predictions on the enrolled contacts. All paired counts use the [previous local hand calibrations](../opening/readings.json), with one free advance per interval supplied.
