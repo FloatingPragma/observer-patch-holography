@@ -1,5 +1,12 @@
 # What the 31 OpenWave grades measure
 
+## What survives when every launch outcome counts?
+
+* **04 · Demonstrated on the radiative packet, expected ⚠️.** An [ordinary source](row_04/ordinary_signal/README.md) gives a one-quantum probability of 0.01477598 per attempt. A receiver comparing adjacent ages rules out blind measurement followed by replacement under the stated calibration. A timed relay can pass. This does not prove motion of a charged stock.
+* **13 · Partial, expected ⚠️.** [Three contact signs](row_13/colour_selection/README.md) select the joint colour result with probability 2/135 for shuffled equal coherent pairs. A separate tensor calculation checks the source identity and a phase control. [Retained references](row_13/colour_selection/references/README.md) reduce the yield to 2/32805 with the stated uncorrected comparisons. The conditional preparation leaves wider separation controls in force.
+* **14 · Partial, expected 🚧.** [Stationary costs](row_14/ordinary_mass/README.md) on one common opening separate every neutral pattern from every positive one. Moving one colour reverses the mean at identical signed shells. The companion and charge offset remain decisive for isolated rest costs.
+* **23 · Partial, expected 🚧.** [Eight radiating transfers](row_23/ordinary_scale/README.md) suffice to resolve 26 common power factors. Independent work and silence records agree on unit factors. Changing the detector alone can mimic reduced emission in the silence readings. This comparison gives no onset of running.
+
 ## Can one ordinary preparation carry both charge patterns?
 
 * **04 · Demonstrated on the radiative packet, expected ⚠️.** [Local electric impulses](row_04/local_input/README.md) supply an independent comparison of the two charge locations. A hidden rotation changes the kicked signal. A thirteen-count control alone can miss it. The calibrated ports and reversal remain supplied.

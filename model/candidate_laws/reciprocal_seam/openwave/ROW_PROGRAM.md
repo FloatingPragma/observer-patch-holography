@@ -1,5 +1,10 @@
 # Reciprocal Seam OpenWave row programme
 
+## What would distinguish the remaining alternatives?
+
+1. **13 and 14.** [Three local comparisons](row_13/colour_selection/README.md) replace the joint colour selector. Test a source arising in ordinary service against the proportionality criterion and the two local colour bases. Preserve both [stationary layouts](row_14/ordinary_mass/README.md). Compare free recoil at two transferred momenta with the same isolated reference on both layouts, retaining the companion. A shell profile cannot choose between the opposite orders.
+2. **04 and 23.** Compare [replacement with known age](row_04/ordinary_signal/README.md) against a continuing response using a privately randomized input and a retained record at the source. Require a causal comparison at a separate receiver. Test the [work calibration](row_23/ordinary_scale/README.md) on that same launch. Look for a residual dependence on scale after accounting for the known interference, clock and loss.
+
 ## Can the colour comparison and the local price be forced?
 
 1. **13 and 14.** Start from the [two ordinary repairs](row_13/field_tags/README.md). Remove the supplied colour grouping and retain every reference outcome. Check the five signed exchanges by the measured tags alone. Determine which [wider gates](row_13/field_tags/isolation/README.md) can arise from the process and whether an independent transferred momentum fixes a [rest reference](row_14/sharp_reference/README.md). The half unit on the companion contact by itself cannot do so.

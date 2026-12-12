@@ -1,5 +1,17 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+## Which signals can observers check without reversing the opening?
+
+[All four comparisons and controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
+
+* [04 · Can one pair follow a signal without choosing the launch?](openwave/row_04/ordinary_signal/README.md) After two ordinary openings, holders 52 and 56 compare electric readings from fresh copies. Keeping even the silent trials gives a predicted 1.4776% chance of exactly one travelling quantum. No reversal or launch announcement is needed. A relay that measures and replaces the pulse without knowing its age fails the comparison. A relay told the age can pass. Clock, ground and receiver calibration remain supplied.
+
+* [13 and 14 · Can three local comparisons select the joint colour signal?](openwave/row_13/colour_selection/README.md) Shuffle three identical coherent pairs among six holders. Three local exchange tests select the joint colour signal on 2/135 of attempts. The same rule works on both preparations used to compare stationary costs. On all eight successful layouts a phase change can leave every exchange frequency unchanged. A second colour setting catches it every time. Independent single colours alone cannot supply the signal. Free binding remains open.
+
+* [14 · Can two ordinary openings give the neutral nine a higher stationary price?](openwave/row_14/ordinary_mass/README.md) Two clocks separate stationary field cost from radiation. On one preparation even the cheapest neutral pattern costs 0.018216 more than the dearest positive pattern. Around holder 52 the neutral readings start positive and turn negative in the next shell. Moving one prepared colour from 46 to 69 preserves all shell readings and reverses the mean difference. The price includes a companion. The isolated mass order remains open.
+
+* [23 · Do different frequency bands need different charge strengths?](openwave/row_23/ordinary_scale/README.md) Nine ordinary openings give 512 charge patterns. Among trials with no radiation in the selected band, 25 of 28 transfer pairs reverse their apparent association between bands. The waves add before the detector registers silence. Radiation and work comparisons recover unit strength on all 26 measured lines. A weakened source and a lossy detector can agree on silence and disagree on work. Intrinsic running remains open.
+
 ## Can excitation records tell us why the charge stays whole?
 
 [Four source averages](openwave/row_01/substrate_catalogue/README.md) at 1–3 and 10–11 predict a third comparison at 25–66 on a calibrated Level 1 copy. [Counting the preparations](openwave/row_01/closed_hosts/README.md) gives a way to test the unit without choosing the neutral product. Three exact balances force a whole transfer under the stated count conditions. The measurements identify the deployed response. The simulations supply the balancing stocks. [What the repair and geometry select](openwave/row_01/REVIEW_20261213.md)
