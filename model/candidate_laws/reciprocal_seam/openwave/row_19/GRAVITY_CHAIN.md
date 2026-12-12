@@ -1,5 +1,7 @@
 # When would a shared seam correlation gravitate?
 
+On a second source, two frozen prediction errors determine the response of a neutral probe at all 76 enrolled receivers. Changing the shared record at fixed individual sign frequencies leaves the marked optical signal unchanged. The simplest population of new signs has an explicit electrical cost and misses three outer hydrogen speeds. [Two receivers and light](../experiments/star_source/README.md) · [Population, clocks and limits](../experiments/screen_population/README.md) · [Lensing bound](active_profile/HORIZON.md)
+
 The signed-recovery experiment now measures the missing entropy contribution directly on all 132 openings. The finite equation specifies the remaining area and frame comparisons. [Reconstruction errors, proper geometry and whole galaxy curves](../experiments/shared_source_closure/GRAVITY_CHAIN.md)
 
 An outside observer now predicts the six-owner energy increment of **81/880 exchange units** from two passive current readings on a commissioned replica. The particle-free explanation uses the ordinary gravitational coupling and an additional positive contribution to the active source. The spherical bound shows when a smaller matched-volume rim forces extra attraction. Applying it here requires the three positive bond readings to enter the complete decoded mass profile with that coupling. [Remote source measurement](../row_27/optical_transfer/FACE_PROBE.md) · [Gravity implication and redistribution control](../row_26/shell_mass/POSITIVE_SOURCE.md)

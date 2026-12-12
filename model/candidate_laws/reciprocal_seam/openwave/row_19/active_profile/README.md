@@ -8,6 +8,8 @@ Pricing the same scores at the calibrated horizon temperature yields an [unfitte
 
 A separate [planar sign experiment](PLANAR.md) asks how a neutral probe responds if two observers use the same unresolved electric records. A constant work change per doubling of range follows in a specified planar limit. A probe that clears its own footprint retains half the ideal gradient. The registered contacts give inward mean curvature on 123 of 200 translated comparisons.
 
+[Holding the initial energy fixed](FIXED_ENERGY.md) separates the amount of information from the signs that observers compare. Two source ensembles have the same relative entropy and mean energy on every seam. The average release reverses direction in two of four distance bands. A signed four-observer agreement rate predicts the difference on this preparation.
+
 ## What the contact measures
 
 The release is `20261203-electric-seams-v1`. The [reader](measure.py) checks the manifests and uses the primary service order on both reporting cuts. At Level 202 the shared and private guards are 1597173357 and 1597173370. The receiver is 1597173365. The other three receivers are 14, 202 and 149 on the complete Level 2 sphere. All three two-hop apertures, their contact panels and their Gauss preparation trees are pairwise disjoint. A hop selects observers. It gives no proper radius.
@@ -88,9 +90,11 @@ python -m model.candidate_laws.reciprocal_seam.openwave.row_19.active_profile.ho
 python -m model.candidate_laws.reciprocal_seam.openwave.row_19.active_profile.star_response --verify
 python -m model.candidate_laws.reciprocal_seam.openwave.row_19.active_profile.sign_density --verify
 python -m model.candidate_laws.reciprocal_seam.openwave.row_19.active_profile.release_response --verify
+python -m model.candidate_laws.reciprocal_seam.openwave.row_19.active_profile.fixed_energy --verify
 python -m pytest -q model/candidate_laws/reciprocal_seam/openwave/row_19/active_profile
 cd Lean
 lake env lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam/openwave/row_19/active_profile/DetectorBounds.lean
 lake env lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam/openwave/row_19/active_profile/HorizonScale.lean
 lake env lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam/openwave/row_19/active_profile/PlanarSigns.lean
+lake env lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam/openwave/row_19/active_profile/FixedEnergy.lean
 ```

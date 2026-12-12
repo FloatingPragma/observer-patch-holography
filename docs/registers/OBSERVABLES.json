@@ -7362,11 +7362,11 @@
   {
    "id": "ow-19-dark-matter-candidate",
    "kind": "observable",
-   "name": "Stable neutral massive excitation (dark-matter candidate)",
+   "name": "Galactic excess gravity or a stable neutral massive candidate",
    "category": "OpenWave Recovery",
    "status": "Partial",
-   "what": "A dark-matter particle would be a stable, electrically neutral, massive excitation that emits no light.",
-   "why": "The neutral partner of a strict birth keeps load one and the declared charge entry zero under primary repair, and its rest energy, a measured neutrality and a lifetime on a calibrated clock are open.",
+   "what": "Galaxy observers infer excess attraction from motion and light, which the model must predict without fitting the amount or profile on the particle-free route.",
+   "why": "Two source comparisons predict the electric response of a neutral probe, but allocating a horizon bit per new charged sign misses three outer speeds and a normalized gravitational profile remains open on Reciprocal Seam.",
    "premises": [],
    "lean": [
     "model/experiments/material_inertia/pair_spectrum/neutral_guide/polar_ring/Charge.lean",
@@ -7380,7 +7380,10 @@
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/paid_shells/PaidShells.lean",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row19_overlap/stress_balance/StressBalance.lean",
     "model/candidate_laws/mamenas_visser/openwave/gravity_geometry/row26_stationarity/ordinary_equilibrium/OrdinaryEquilibrium.lean",
-    "model/candidate_laws/reciprocal_seam/openwave/row_19/NeutralSingle.lean"
+    "model/candidate_laws/reciprocal_seam/openwave/row_19/NeutralSingle.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/star_source/StarPrice.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/modular_monopole/Monopole.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/screen_population/StaticBudget.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -7501,7 +7504,13 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_19/NEUTRAL_PARTNER.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_19/neutral-partner.json",
     "model/candidate_laws/reciprocal_seam/openwave/row_19/neutral_partner.py",
-    "model/candidate_laws/reciprocal_seam/openwave/row_19/submission_preparation/REVIEW.md"
+    "model/candidate_laws/reciprocal_seam/openwave/row_19/submission_preparation/REVIEW.md",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/screen_population/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/screen_population/readings.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_19/active_profile/PLANAR.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_19/active_profile/HORIZON.md",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/star_source/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/modular_monopole/README.md"
    ],
    "papers": [
     "paper/executable_observer_construction.pdf"
@@ -7987,7 +7996,7 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "Masses attract with an inverse-square force of strength G, the Newtonian limit of general relativity.",
-   "why": "The enrolled rotors have stationary means, and increasing ring exchange energy by one gap leaves the initial curvature of the blue hop distance unchanged at four release sites, with the coupling to inward proper acceleration still open.",
+   "why": "The selected neutral line has an inverse-square term on a regular screen, but reversing the line reverses the motion and the common gravitational coupling between masses remains open on Reciprocal Seam.",
    "premises": [],
    "lean": [
     "Lean/ObserverPatchHolography/EinsteinBranch/NestedVolumes.lean",
@@ -8023,7 +8032,10 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_26/colour_exchange_source/ReleaseCurvature.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/material_balance/BoundaryShare.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/mass_current/StockTwin.lean",
-    "Lean/ObserverPatchHolography/EinsteinBranch/StaticScalarReadout.lean"
+    "Lean/ObserverPatchHolography/EinsteinBranch/StaticScalarReadout.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/star_source/StarPrice.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/modular_monopole/Monopole.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/free_attraction/dipole/Response.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -8122,7 +8134,15 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_26/neutral_composite_release/source.json",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/neutral_composite_release/composite.json",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/neutral_composite_release/early-release.json",
-    "model/candidate_laws/reciprocal_seam/openwave/row_26/neutral_composite_release/translation.json"
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/neutral_composite_release/translation.json",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/modular_monopole/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/free_attraction/dipole/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/free_attraction/dipole/AUDIT.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/free_attraction/dipole/COINCIDENCE.md",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/star_source/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/star_source/light.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/operational_coarea/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/operational_coarea/star_transport/README.md"
    ],
    "papers": [
     "paper/executable_observer_construction.tex"

@@ -1,5 +1,7 @@
 # How a failed reconstruction can enter the gravity measured by an observer
 
+Two [enclosing surveys](../modular_monopole/README.md) can eliminate the unknown shape of a compact source. The observers must identify the same physical region. The charge of the six source offices changes when the receiver gains either missing birth record. On an independent [four-sign source](../star_source/README.md) a switch changes the motion of a neutral probe while preserving the marked optical transfer. An [unfitted calculation for three hydrogen rings](../screen_population/README.md) tests the size of this electrical alternative.
+
 Each guard can record the same individual stock frequencies in two preparations while their pooled records distinguish them. On the tested Reciprocal Seam aperture, the change in a receiver’s actual prediction-error rate determines an omitted **signed modular charge** exactly. A finite OPH theorem carries that charge into a particular observer’s Einstein curvature reading once the proper-volume geometry and reference calibrations hold on the same region. This gives OW-26 and OW-19 a common source experiment. Both rows remain Open on Reciprocal Seam. [Executable comparison](gravity_chain.py) · [Machine-checked implications](GravityChain.lean) · [OpenWave’s criterion](https://github.com/openwave-labs/openwave/issues/783#issuecomment-7554634690)
 
 ## The charge measured at one boundary

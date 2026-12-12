@@ -1,0 +1,518 @@
+{
+  "minimal": {
+    "manifest": {
+      "release": "20261203-electric-seams-v1",
+      "manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+      "sphere_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+      "level": 4,
+      "seed": 2026120113
+    },
+    "paired_hubs": [
+      [
+        5008,
+        2428
+      ],
+      [
+        1689,
+        4297
+      ],
+      [
+        685,
+        827
+      ],
+      [
+        720,
+        455
+      ],
+      [
+        3508,
+        2779
+      ]
+    ],
+    "tilt_first_hubs": [
+      1689,
+      685,
+      720,
+      3508
+    ],
+    "copies": 32,
+    "contrast_dimension": 6,
+    "theta": [
+      -0.5,
+      0.5
+    ],
+    "relative_entropy_nats": 0.1308120359,
+    "prices": {
+      "seams": 6789,
+      "average_total": 35.14276759,
+      "min_single_copy": 33.79201444,
+      "max_single_copy": 37.92211707,
+      "maximum_per_seam_change": {
+        "oriented_flux": 0.0,
+        "electric": 0.0,
+        "exchange": 0.0
+      },
+      "minimum_gap_ignoring_global_reversal": 0.00403639314,
+      "equalized": {
+        "faces": [
+          1,
+          35,
+          36,
+          101,
+          110
+        ],
+        "initial_total": 38.74012528,
+        "added_mean": 3.597357696,
+        "max_spread": 0.0,
+        "mean_per_seam_change": 0.0
+      }
+    },
+    "first_pair": [
+      250.0,
+      231.0,
+      1.0
+    ],
+    "first_triple": [
+      253,
+      229,
+      230
+    ],
+    "angular_work": {
+      "first_observer_baseline": -0.01335611869,
+      "first_observer_slope": 0.005670762651,
+      "fixed_parity_positive": 327,
+      "fixed_parity_negative": 256,
+      "modes_above_1e_8": 5,
+      "largest_two_singular_values": [
+        0.05396905378,
+        0.04458818519
+      ],
+      "mean_by_radius": [
+        {
+          "r_min": 1,
+          "r_below": 2,
+          "observations": 152,
+          "baseline": 0.009092958564,
+          "parity_slope": -5.801721438e-05,
+          "rms_slope": 0.0001407381192
+        },
+        {
+          "r_min": 2,
+          "r_below": 4,
+          "observations": 258,
+          "baseline": 0.01007423349,
+          "parity_slope": 0.0002292833095,
+          "rms_slope": 0.0002879058335
+        },
+        {
+          "r_min": 4,
+          "r_below": 8,
+          "observations": 222,
+          "baseline": 0.003765316887,
+          "parity_slope": 0.0008377610099,
+          "rms_slope": 0.0009946399342
+        }
+      ],
+      "high_order_even_scores": 5,
+      "measurements": 632
+    },
+    "motion": {
+      "inward": {
+        "first_observer_baseline": -5.304674156e-06,
+        "first_observer_slope": 5.350265081e-06,
+        "fixed_parity_positive": 96,
+        "fixed_parity_negative": 104,
+        "modes_above_1e_8": 5,
+        "largest_two_singular_values": [
+          0.000661157832,
+          0.0004496872025
+        ],
+        "mean_by_radius": [
+          {
+            "r_min": 1,
+            "r_below": 2,
+            "observations": 16,
+            "baseline": -2.228920632e-05,
+            "parity_slope": 8.595594457e-07,
+            "rms_slope": 3.009035059e-06
+          },
+          {
+            "r_min": 2,
+            "r_below": 4,
+            "observations": 30,
+            "baseline": 1.715860477e-06,
+            "parity_slope": 5.166008599e-06,
+            "rms_slope": 6.674862163e-06
+          },
+          {
+            "r_min": 4,
+            "r_below": 8,
+            "observations": 94,
+            "baseline": 9.530539747e-07,
+            "parity_slope": -3.577090695e-06,
+            "rms_slope": 6.517107886e-06
+          },
+          {
+            "r_min": 8,
+            "r_below": 16,
+            "observations": 60,
+            "baseline": 1.624643264e-05,
+            "parity_slope": -5.238780639e-06,
+            "rms_slope": 9.699719657e-06
+          }
+        ],
+        "high_order_even_scores": 5,
+        "measurements": 200
+      },
+      "transverse": {
+        "first_observer_baseline": 0.0005696203974,
+        "first_observer_slope": 5.63743449e-06,
+        "fixed_parity_positive": 95,
+        "fixed_parity_negative": 105,
+        "modes_above_1e_8": 5,
+        "largest_two_singular_values": [
+          0.0007679644184,
+          0.0003892612864
+        ],
+        "mean_by_radius": [
+          {
+            "r_min": 1,
+            "r_below": 2,
+            "observations": 16,
+            "baseline": -5.113028333e-05,
+            "parity_slope": -4.868874109e-07,
+            "rms_slope": 3.373962669e-06
+          },
+          {
+            "r_min": 2,
+            "r_below": 4,
+            "observations": 30,
+            "baseline": -1.878241277e-05,
+            "parity_slope": -4.068622204e-06,
+            "rms_slope": 5.346781416e-06
+          },
+          {
+            "r_min": 4,
+            "r_below": 8,
+            "observations": 94,
+            "baseline": -5.382006789e-05,
+            "parity_slope": 2.772466631e-06,
+            "rms_slope": 6.5774775e-06
+          },
+          {
+            "r_min": 8,
+            "r_below": 16,
+            "observations": 60,
+            "baseline": -2.542043066e-05,
+            "parity_slope": 2.912802618e-06,
+            "rms_slope": 1.975037283e-05
+          }
+        ],
+        "high_order_even_scores": 5,
+        "measurements": 200
+      }
+    },
+    "radial_bin_singular_values": [
+      1.126476867e-05,
+      6.257636127e-06,
+      4.687130617e-06,
+      1.463938882e-06
+    ],
+    "parity_response": {
+      "skipped_pair": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inward_coefficients": [
+        [
+          8.595594457e-07,
+          5.166008599e-06,
+          -3.577090695e-06,
+          -5.238780639e-06
+        ],
+        [
+          2.726116692e-06,
+          1.023575037e-06,
+          2.191495422e-06,
+          4.350011454e-06
+        ],
+        [
+          -1.938925049e-07,
+          1.909667873e-06,
+          1.630190357e-06,
+          -1.342430276e-06
+        ],
+        [
+          5.296270249e-07,
+          -1.273718471e-06,
+          4.465701436e-06,
+          -3.436118639e-06
+        ],
+        [
+          -7.520892485e-07,
+          -3.398417878e-06,
+          1.50812972e-06,
+          5.840214795e-06
+        ]
+      ],
+      "joint_parities": [
+        0.125,
+        -0.125,
+        0.125,
+        -0.125,
+        0.125
+      ],
+      "forecast": [
+        -2.270697707e-05,
+        2.20678573e-06,
+        6.605803997e-08,
+        1.603957152e-05
+      ],
+      "observed": [
+        -2.270697707e-05,
+        2.20678573e-06,
+        6.605803997e-08,
+        1.603957152e-05
+      ]
+    }
+  },
+  "larger": {
+    "manifest": {
+      "release": "20261203-electric-seams-v1",
+      "manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+      "sphere_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+      "level": 4,
+      "seed": 2026120113
+    },
+    "paired_hubs": [
+      [
+        5008,
+        2428
+      ],
+      [
+        1689,
+        4297
+      ],
+      [
+        685,
+        827
+      ],
+      [
+        720,
+        455
+      ],
+      [
+        3508,
+        2779
+      ],
+      [
+        2280,
+        3421
+      ],
+      [
+        888,
+        2818
+      ],
+      [
+        3128,
+        1374
+      ]
+    ],
+    "tilt_first_hubs": [
+      3508,
+      2280,
+      888,
+      3128
+    ],
+    "copies": 256,
+    "contrast_dimension": 163,
+    "theta": [
+      -0.5,
+      0.5
+    ],
+    "relative_entropy_nats": 0.1308120359,
+    "prices": {
+      "seams": 6789,
+      "average_total": 57.07481649,
+      "min_single_copy": 53.57358863,
+      "max_single_copy": 61.84498319,
+      "maximum_per_seam_change": {
+        "oriented_flux": 0.0,
+        "electric": 0.0,
+        "exchange": 0.0
+      },
+      "minimum_gap_ignoring_global_reversal": 0.0001902711368,
+      "equalized": {
+        "faces": [
+          1,
+          35,
+          36,
+          101,
+          110,
+          114,
+          116,
+          118
+        ],
+        "initial_total": 63.67176425,
+        "added_mean": 6.596947755,
+        "max_spread": 0.0,
+        "mean_per_seam_change": 0.0
+      }
+    },
+    "first_pair": [
+      250.0,
+      231.0,
+      1.0
+    ],
+    "first_triple": [
+      253,
+      229,
+      230
+    ],
+    "angular_work": {
+      "first_observer_baseline": -0.01334407064,
+      "first_observer_slope": 1.36679469e-05,
+      "fixed_parity_positive": 291,
+      "fixed_parity_negative": 334,
+      "modes_above_1e_8": 99,
+      "largest_two_singular_values": [
+        0.07663255569,
+        0.07243154934
+      ],
+      "mean_by_radius": [
+        {
+          "r_min": 1,
+          "r_below": 2,
+          "observations": 152,
+          "baseline": 0.008958009157,
+          "parity_slope": -1.534655988e-05,
+          "rms_slope": 0.0001555705927
+        },
+        {
+          "r_min": 2,
+          "r_below": 4,
+          "observations": 258,
+          "baseline": 0.0103022843,
+          "parity_slope": -4.223558138e-05,
+          "rms_slope": 0.000972717223
+        },
+        {
+          "r_min": 4,
+          "r_below": 8,
+          "observations": 222,
+          "baseline": 0.004045210747,
+          "parity_slope": -3.67978062e-05,
+          "rms_slope": 0.001745901927
+        }
+      ],
+      "high_order_even_scores": 99,
+      "measurements": 632
+    },
+    "motion": {
+      "inward": {
+        "first_observer_baseline": 9.392410505e-06,
+        "first_observer_slope": -5.131325123e-07,
+        "fixed_parity_positive": 90,
+        "fixed_parity_negative": 109,
+        "modes_above_1e_8": 99,
+        "largest_two_singular_values": [
+          0.001052607202,
+          0.0007509112715
+        ],
+        "mean_by_radius": [
+          {
+            "r_min": 1,
+            "r_below": 2,
+            "observations": 16,
+            "baseline": -1.930559016e-05,
+            "parity_slope": 7.045156613e-07,
+            "rms_slope": 1.692295562e-05
+          },
+          {
+            "r_min": 2,
+            "r_below": 4,
+            "observations": 30,
+            "baseline": -1.675763374e-05,
+            "parity_slope": -1.807961692e-06,
+            "rms_slope": 1.423254751e-05
+          },
+          {
+            "r_min": 4,
+            "r_below": 8,
+            "observations": 94,
+            "baseline": 1.057104325e-05,
+            "parity_slope": -4.362426408e-07,
+            "rms_slope": 1.255848199e-05
+          },
+          {
+            "r_min": 8,
+            "r_below": 16,
+            "observations": 60,
+            "baseline": 2.782455606e-06,
+            "parity_slope": 2.539431083e-07,
+            "rms_slope": 2.182270792e-05
+          }
+        ],
+        "high_order_even_scores": 99,
+        "measurements": 200
+      },
+      "transverse": {
+        "first_observer_baseline": 0.0004373439956,
+        "first_observer_slope": 2.845956595e-06,
+        "fixed_parity_positive": 111,
+        "fixed_parity_negative": 89,
+        "modes_above_1e_8": 99,
+        "largest_two_singular_values": [
+          0.0008242516699,
+          0.0007351232313
+        ],
+        "mean_by_radius": [
+          {
+            "r_min": 1,
+            "r_below": 2,
+            "observations": 16,
+            "baseline": -4.801014316e-05,
+            "parity_slope": 2.210389371e-06,
+            "rms_slope": 3.434610841e-05
+          },
+          {
+            "r_min": 2,
+            "r_below": 4,
+            "observations": 30,
+            "baseline": -1.53229175e-05,
+            "parity_slope": -1.008498172e-07,
+            "rms_slope": 1.281414044e-05
+          },
+          {
+            "r_min": 4,
+            "r_below": 8,
+            "observations": 94,
+            "baseline": -5.856891427e-05,
+            "parity_slope": 7.20275685e-07,
+            "rms_slope": 1.270017517e-05
+          },
+          {
+            "r_min": 8,
+            "r_below": 16,
+            "observations": 60,
+            "baseline": 1.697290156e-06,
+            "parity_slope": -1.952078045e-06,
+            "rms_slope": 2.640395754e-05
+          }
+        ],
+        "high_order_even_scores": 99,
+        "measurements": 200
+      }
+    },
+    "radial_bin_singular_values": [
+      2.263671807e-05,
+      1.846157338e-05,
+      1.407971319e-05,
+      8.450376689e-06
+    ],
+    "parity_response": {}
+  }
+}

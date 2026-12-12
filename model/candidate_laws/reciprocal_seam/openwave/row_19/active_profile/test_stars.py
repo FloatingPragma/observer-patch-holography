@@ -7,6 +7,7 @@ import numpy as np
 from scipy.linalg import hadamard
 
 from model.candidate_laws.reciprocal_seam.openwave.row_19.active_profile import (
+    fixed_energy,
     sign_density,
     star_response as meter,
 )
@@ -36,6 +37,41 @@ def test_fixed_hole_removes_contact():
     assert isclose(trial["trace_free_gradient"], -pi / 2)
     assert isclose(trial["fixed_hole_work_difference"], -pi / 2)
     assert isclose(trial["full_work_difference"], -pi)
+
+
+def test_signed_parity_and_price_matching():
+    signs, _, _ = fixed_energy.contrasts(5)
+    parity = signs[:, 1:].prod(axis=1)
+    rows = json.loads((meter.HERE / "fixed-energy.json").read_text())["minimal"]
+    costs = []
+    for t in (-0.5, 0.5):
+        weights = (1 + t * parity) / len(signs)
+        costs.append(float(weights @ np.log(len(signs) * weights)))
+        assert isclose(weights @ parity, t)
+        # Direct marginal check over all three-sign books.
+        for i in range(5):
+            for j in range(i):
+                for k in range(j):
+                    encoded = ((signs[:, [i, j, k]] + 1) // 2) @ [1, 2, 4]
+                    assert np.all(np.bincount(encoded, weights=weights) == 1 / 8)
+    assert all(isclose(d, rows["relative_entropy_nats"]) for d in costs)
+    price = rows["prices"]
+    assert (
+        price["min_single_copy"]
+        < price["max_single_copy"]
+        < price["equalized"]["initial_total"]
+    )
+    assert price["equalized"]["max_spread"] < 1e-9
+    assert price["minimum_gap_ignoring_global_reversal"] > 0.004
+    bins = rows["motion"]["inward"]["mean_by_radius"]
+    for row in bins[1:3]:
+        assert abs(row["baseline"]) < abs(row["parity_slope"]) / 2
+    table = rows["parity_response"]
+    response = np.array(table["inward_coefficients"])
+    assert np.linalg.matrix_rank(response, tol=1e-8) == 4
+    base = np.array([x["baseline"] for x in bins])
+    estimate = base + table["joint_parities"] @ response
+    assert np.max(abs(estimate - table["observed"])) < 1e-12
 
 
 def test_common_covariance_and_active_load():

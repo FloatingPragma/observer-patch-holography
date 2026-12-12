@@ -6,7 +6,7 @@ The effect comes from the response of a polarized electric probe to a spatially 
 
 [All releases and controls](result.json) · [Independent position counts](counts.json) · [Lean response identities](Response.lean) · [Source and chart](../../../experiments/star_source/chart.py) · [Transport outside the tree](../../operational_coarea/star_transport/)
 
-The [independent four-hub audit](AUDIT.md) uses the same probe to distinguish a changed correlation from a change of mean source energy. A [second test with coincident waves](COINCIDENCE.md) separates changed interference contrast from changed clock and wave phases.
+At [longer exposures without selecting a member](UNFILTERED.md), five of 80 guides give inward motion for both polarities. The inverse-square coefficient of that response has opposite radial signs on opposite bearings. The [independent four-hub audit](AUDIT.md) uses the same probe to distinguish a changed correlation from a change of mean source energy. A [test with coincident waves](COINCIDENCE.md) separates changed interference contrast from changed clock and wave phases.
 
 ## What the observers do
 
