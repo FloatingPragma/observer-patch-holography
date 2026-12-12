@@ -76,4 +76,41 @@ theorem common_record {Message Label Outcome : Type}
   obtain ⟨o, hi, hj⟩ := common i j eq
   exact (correct i o hi).symm.trans (correct j o hj)
 
+/-- In the units of the distance test let speed be c times kilometres per
+megaparsec, and H the numerical value in km/s/Mpc. The curvature equation
+is the cross-multiplied conclusion of ObservedSphere.vacuum_amplitude.
+Only the same-horizon hypothesis licenses substituting the code entropy. -/
+theorem rate_product {N sigma ell speed curvature H pi : ℝ}
+    (area : (N*sigma)*(curvature*ell^2) = 3*pi)
+    (clock : 3*H^2 = speed^2*curvature) :
+    (H^2*sigma)*(N*ell^2) = pi*speed^2 := by
+  have h1 := congrArg (fun x : ℝ => x * speed^2) area
+  have h2 := congrArg (fun x : ℝ => x * (N*sigma*ell^2)) clock
+  dsimp at h1 h2
+  linarith only [h1,h2]
+
+/- Central unit conversion. The printed length in metres is 1616255/10^41.
+The product below uses a lower bound on pi. It needs no pixel calibration. -/
+set_option exponentiation.threshold 512 in
+theorem unit_margin :
+    (1245443/1000:ℝ) * ((20*4^202) * (1616255/10^41)^2) <
+      (314159/100000) * (299792458 * 30856775814913673000)^2 := by
+  norm_num
+
+/-- Conditional on the zero-error channel ceiling and the geometric branch,
+even the least allowed rate is too high for the replacement at this ruler.
+The two rounded inputs weaken the contradiction. -/
+theorem sky_bound {H sigma : ℝ}
+    (positive : 0 ≤ H) (capacity : sigma ≤ 346574/1000000)
+    (geometric : 1245443/1000 < H^2*sigma) :
+    599465/10000 < H ∧ 8762 < H*(14705/100) := by
+  have h : 599465/10000 < H := by
+    by_contra! h
+    have upper := pow_le_pow_left₀ positive h 2
+    have hs := mul_le_mul_of_nonneg_left capacity (sq_nonneg H)
+    linarith only [upper,hs,geometric]
+  constructor
+  · exact h
+  · linarith only [h]
+
 end ReciprocalSeam.QuantumWindow

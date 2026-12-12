@@ -99,3 +99,5 @@ requirement reads: observers read a positive equal-inventory decay release and s
 centre fixed by the composite's own records. Proved: closed work differences are blind to a common energy per unit of
 load, so the ordering is offset-free when the inventories agree; Gauss on nested cuts, given a balanced opening record.
 The balanced finite opening, port ranges and signed profile have now been measured on the tagged preparation. Identified physical nucleons, a rest-energy reference and the physical length calibration remain open.
+
+On the [sealed transfers](../row_14/sealed_transfer/README.md), even allowing all placements of the outgoing group leaves a work deficit when the two charged products have separate cuts and the exchange score is at least 7.999999. Locating the centre by the field reverses the positive central sign obtained with the neutral marker. A recoil experiment must identify the same centre for the charge and rest comparisons. The registered field is one contribution to that energy balance.

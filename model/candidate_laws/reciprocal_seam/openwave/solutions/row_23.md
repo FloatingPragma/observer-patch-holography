@@ -134,3 +134,5 @@ collar area or a momentum, and the scale at which it changes is set by which sec
 ## Answer to OpenWave
 
 The ten-owner exchange experiment gives an effective coupling that changes with the probe resolution and predicts a separate detector reading. The scale comes from the single-tag exchange meter and the retained relative modes. The elementary contact acts on one bond. Interpreting this as a gauge coupling with an independently identified onset in physical units is open. The settled collar experiment gives no resolved variation. The one-loop coefficients in the gauge argument use an imported formula.
+
+The [three-station drive](../row_23/delayed_contact/README.md) puts the scale choice in the source. At fixed geometry a separate measured charge frequency predicts the largest of three transfers at the final observer. A single first contact gives a constant linear response per accumulated phase. The distribution of start times is supplied. Observers measure a frequency-dependent susceptibility of this preparation. The open comparison is to predict an onset with contact ages fixed by the process itself, or identify a change that survives controlling for them.
