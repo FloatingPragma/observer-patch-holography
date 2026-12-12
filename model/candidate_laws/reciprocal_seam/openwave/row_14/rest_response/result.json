@@ -1,0 +1,219 @@
+{
+  "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "index_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "units": "floor of N minus P or named work times 1e9",
+  "directed_paths": 20128,
+  "preserving": 4530,
+  "rank_slide_count_budget": [
+    [
+      [
+        12,
+        165
+      ],
+      [
+        24,
+        144
+      ]
+    ],
+    [
+      [
+        12,
+        90
+      ],
+      [
+        24,
+        87
+      ]
+    ]
+  ],
+  "waits": [
+    1,
+    120
+  ],
+  "weight_sum": "664743635112698778205957377045882722309898240",
+  "coefficients_sha256": "82cb5a5374912e78731184ebb73ebc7be8d654ae04a23fd41dfd8d02f4df8a33",
+  "comparisons": [
+    {
+      "duty_x2": 2,
+      "rank_slide_floors_x1e9": [
+        [
+          443423,
+          1193102
+        ],
+        [
+          1275140,
+          2659861
+        ]
+      ],
+      "gradient": {
+        "minimum": 360778650,
+        "maximum": 574499327,
+        "negative": 0,
+        "negative_preserving": 0,
+        "ties": 0
+      },
+      "trip": {
+        "minimum": 2981736,
+        "maximum": 392970495,
+        "negative": 0,
+        "negative_preserving": 0,
+        "ties": 0
+      },
+      "fixed_legs": {
+        "minimum": -24237446,
+        "maximum": 341174268,
+        "negative": 24,
+        "negative_preserving": 12,
+        "ties": 0
+      },
+      "original": {
+        "path": [
+          57,
+          77,
+          38,
+          39,
+          36,
+          10,
+          11,
+          9,
+          6,
+          7,
+          5
+        ],
+        "gradient_gap": 454411583,
+        "trip_N": 762324995,
+        "trip_P": 495632326,
+        "trip_gap": 266692668,
+        "fixed_gap": 167105523
+      },
+      "contrast": {
+        "path": [
+          12,
+          16,
+          0,
+          3,
+          1,
+          25,
+          66,
+          67,
+          65,
+          26,
+          60
+        ],
+        "gradient_gap": 535047994,
+        "trip_N": 356078247,
+        "trip_P": 353096510,
+        "trip_gap": 2981736,
+        "fixed_gap": -24237446
+      },
+      "original_idle": [
+        {
+          "receiver": 78,
+          "clearance": 2,
+          "gap": 2990887
+        },
+        {
+          "receiver": 12,
+          "clearance": 4,
+          "gap": -1453566144
+        },
+        {
+          "receiver": 67,
+          "clearance": 6,
+          "gap": -488385521
+        }
+      ]
+    },
+    {
+      "duty_x2": 1,
+      "rank_slide_floors_x1e9": [
+        [
+          405662,
+          1091500
+        ],
+        [
+          1166552,
+          2433353
+        ]
+      ],
+      "gradient": {
+        "minimum": 375257043,
+        "maximum": 564012405,
+        "negative": 0,
+        "negative_preserving": 0,
+        "ties": 0
+      },
+      "trip": {
+        "minimum": 23782061,
+        "maximum": 378647823,
+        "negative": 0,
+        "negative_preserving": 0,
+        "ties": 0
+      },
+      "fixed_legs": {
+        "minimum": -10668665,
+        "maximum": 317869391,
+        "negative": 4,
+        "negative_preserving": 2,
+        "ties": 0
+      },
+      "original": {
+        "path": [
+          57,
+          77,
+          38,
+          39,
+          36,
+          10,
+          11,
+          9,
+          6,
+          7,
+          5
+        ],
+        "gradient_gap": 455374791,
+        "trip_N": 763852088,
+        "trip_P": 494104670,
+        "trip_gap": 269747417,
+        "fixed_gap": 171914471
+      },
+      "contrast": {
+        "path": [
+          12,
+          16,
+          0,
+          3,
+          1,
+          25,
+          66,
+          67,
+          65,
+          26,
+          60
+        ],
+        "gradient_gap": 528695436,
+        "trip_N": 366478389,
+        "trip_P": 342696327,
+        "trip_gap": 23782061,
+        "fixed_gap": -10668665
+      },
+      "original_idle": [
+        {
+          "receiver": 78,
+          "clearance": 2,
+          "gap": -7659995
+        },
+        {
+          "receiver": 12,
+          "clearance": 4,
+          "gap": -1458455305
+        },
+        {
+          "receiver": 67,
+          "clearance": 6,
+          "gap": -491228557
+        }
+      ]
+    }
+  ]
+}

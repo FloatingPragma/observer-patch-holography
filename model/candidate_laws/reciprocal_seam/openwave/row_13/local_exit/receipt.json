@@ -1,0 +1,84 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "source_sha256": "1c67c57f39b674a50b31d582c60963d7085cdfa6ceb5604110f71f4a735fc6a8",
+  "lines_sha256": "aac9bcde315da130a805303799dde88c25ef2e9cb14da1a60607d12ab9e95c08",
+  "tags": 288,
+  "screened": 5570,
+  "neutral": {
+    "counts": {
+      "width5_moved": 7,
+      "width5_moved_and_split": 4,
+      "no_charge_change_three_possible": 0
+    },
+    "tail_upper_in_1e10": 789,
+    "gates": {
+      "words": {
+        "five_edge_control": 12,
+        "six_edge_middle_split": 18,
+        "three_edge_control": 18,
+        "six_edge_three": 3,
+        "five_edge_colour": 2
+      },
+      "example": {
+        "input_index": 2,
+        "groups": [
+          [
+            4,
+            8,
+            0
+          ],
+          [
+            33,
+            35,
+            74
+          ],
+          [
+            37,
+            39,
+            78
+          ]
+        ],
+        "gradient": "61722410876389721975/123719185638730910529"
+      }
+    }
+  },
+  "positive": {
+    "counts": {
+      "width5_moved": 8,
+      "width5_moved_and_split": 3,
+      "no_charge_change_three_possible": 9
+    },
+    "tail_upper_in_1e10": 729,
+    "gates": {
+      "words": {
+        "three_edge_control": 9,
+        "six_edge_middle_split": 9,
+        "five_edge_control": 6,
+        "six_edge_three": 3,
+        "five_edge_colour": 8
+      },
+      "example": {
+        "input_index": 7,
+        "groups": [
+          [
+            6,
+            20,
+            7
+          ],
+          [
+            33,
+            35,
+            74
+          ],
+          [
+            37,
+            39,
+            38
+          ]
+        ],
+        "gradient": "128953942905614738383/247438371277461821058"
+      }
+    }
+  }
+}
