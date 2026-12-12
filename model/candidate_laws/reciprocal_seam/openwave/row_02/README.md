@@ -1,5 +1,7 @@
 # Row 2 · Weighing a localized charged component
 
+[A and H start at zero exchange energy and form both products on one link.](dressed_charge/WEAK_THRESHOLD.md) The two angular lines together cost 6.83667 to 6.83856 exchange units. A balanced circulation removes the electric cost and gives 6.83726 to 6.83821. The same charge records also admit zero exchange energy outside this angular type.
+
 [Two neighbours can read the entire exchange energy](dressed_charge/WEAK_ELECTRIC.md) through five electric comparisons on any mixture or superposition of the four weak labels. The charge records give 3.41860 to 3.41911 exchange units above the zero blank and correctly price an interfering preparation.
 
 [Two neighbours recover the line from simultaneous electric changes](dressed_charge/WEAK_COINCIDENCE.md) at 3.41750 to 3.42014 neutral exchange units. A timed measurement also distinguishes an interfering preparation from its dephased mixture.

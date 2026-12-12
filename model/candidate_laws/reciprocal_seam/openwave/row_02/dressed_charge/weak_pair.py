@@ -110,22 +110,22 @@ def fringe(t, gains, current=3, excited=False, upper=(0, 0), marked=False):
     return p, (0j if marked else v*z*np.exp(1j*t*current**2/36))
 
 
-def sample(rng, probability, visibility):
+def sample(rng, probability, visibility, trials=TRIALS):
     """Separate trials per pointer phase. Keep every rejection."""
     counts = []
     for value in (visibility.real, visibility.imag):
-        ok = int(rng.binomial(TRIALS, probability))
+        ok = int(rng.binomial(trials, probability))
         plus = int(rng.binomial(ok, np.clip((1+value)/2, 0, 1)))
-        counts.append([TRIALS-ok, ok-plus, plus])
+        counts.append([trials-ok, ok-plus, plus])
     return counts
 
 
-def angle(counts):
+def angle(counts, trials=TRIALS):
     v = []
     err = 0.
     for lost, minus, plus in counts:
         n = plus+minus
-        if min(lost, minus, plus) < 0 or n+lost != TRIALS or not n:
+        if min(lost, minus, plus) < 0 or n+lost != trials or not n:
             raise ValueError("Incomplete bank")
         v.append((plus-minus)/n)
         err += (2*sqrt(TAIL/n)+1e-9)**2
@@ -143,13 +143,13 @@ def ratio(a, b, tick):
     return min(ends), max(ends)
 
 
-def price(history, clocks):
+def price(history, clocks, trials=TRIALS):
     """Resolve the long phase with an unaliased first comparison."""
-    c, d = map(angle, clocks)
+    c, d = (angle(row, trials) for row in clocks)
     if c[0]+c[1] >= pi/61:
         raise ValueError("Short clock can wrap")
-    lo, hi = ratio(*angle(history[0]), c)
-    y, radius = angle(history[1])
+    lo, hi = ratio(*angle(history[0], trials), c)
+    y, radius = angle(history[1], trials)
     rough = [u*v for u in (lo, hi) for v in (d[0]-d[1], d[0]+d[1])]
     k = round(((max(rough)+min(rough))/2-y)/(2*pi))
     centre = y+2*pi*k
