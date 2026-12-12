@@ -1,5 +1,13 @@
 # Row 2 · Weighing a localized charged component
 
+[A stationary charge on the six-seat ring](dressed_charge/WEAK_SECTOR.md) has a circulation inertia of 1.02427 to 1.02460 neutral exposures per squared pitch. Travelling lines with opposite conserved translation labels exclude that value on a common free mass shell.
+
+[A passive release after either stop](dressed_charge/WEAK_DRIFTFREE.md) moves charge even with no applied field bias. An exact charge comparison rules out stationary mean charge for every mixture on the same four slots.
+
+[Locating the stopped charge at A](dressed_charge/WEAK_LOCAL.md) preserves both reference directions. A two-copy test finds that the reference is entangled with the two orbital slots. Intrinsic spin remains unresolved.
+
+[Unequal local residence on the returned transfer](dressed_charge/WEAK_HANDS.md) gives the single an extra 2π of booked exposure with equal final hands. A phase tied to clock differences at every exchange can reproduce the active response.
+
 [Two ways to stop the charge](dressed_charge/WEAK_REST.md) give zero initial current within 0.0000005 contacts per neutral exposure for every spin direction. The same electric force distinguishes the two inertias even at fixed gains. The complete range for this family of preparations has endpoints near 2.0443 and 2.0972 exposures per squared contact.
 
 [Acceleration across two open links](dressed_charge/WEAK_TRANSIT.md) is positive on every selected spin input. The inverse inertia ranges from .40510 to .41053 in squared contacts per neutral exchange exposure for the pooled preparation. Halving the two gains halves the response.
