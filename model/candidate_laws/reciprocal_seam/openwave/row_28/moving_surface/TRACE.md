@@ -1,5 +1,7 @@
 # Measure the area twice more
 
+The [two-ruler sign](../fixed_surface/ceiling/README.md) only needs an upper bound on this trace for a static vacuum sphere. The [colour comparison](../record_ball/area/README.md) detects unequal stretches at equal area on its statistical geometry.
+
 For a smooth sphere in a time-symmetric Einstein vacuum slice, repeat
 the area survey after moving every point by signed proper distance s along
 its normal. If the initial spatial bending vanishes, the exact test is

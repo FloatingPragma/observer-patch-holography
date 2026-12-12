@@ -1,0 +1,71 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "decoder": "624793a1f4954cfba333dc1a6e5f259ffa1e508392c0205f85ac224b7cf949d5",
+  "directory": "3ab5fb46dfc9789fe5cb77fadcd2ad258faf16f4cf510b4e75f7800f4ae9600e",
+  "selected": [
+    {
+      "id": 1597151113,
+      "rows": [
+        11084122,
+        82550378
+      ],
+      "material": "010101ff090509070600030007000df9647a8cde7adb0701ffffffffffffffffffffffffffffffffffffffffffffff01",
+      "electric": "0000008080000080",
+      "status": "Lost reservation",
+      "contact": null,
+      "clicks": null,
+      "exposure": null
+    },
+    {
+      "id": 1597151118,
+      "rows": [
+        11084127,
+        82550383
+      ],
+      "material": "020200ff060606070f00130006006a582ebbadc0adbb0201ffffffffffffffffffffffffffffffffffffffffffffff01",
+      "electric": "0000008080fdfd80",
+      "status": "No single stock",
+      "contact": null,
+      "clicks": null,
+      "exposure": null
+    },
+    {
+      "id": 1597151106,
+      "rows": [
+        11084115,
+        82550371
+      ],
+      "material": "010101ff09050907080010000f0022ae687f992f9ec201011e020102010111010004ffffffffffff6100b50004ffff01",
+      "electric": "0000000300fdfd01",
+      "status": "Acquired",
+      "contact": 1597151107,
+      "clicks": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "exposure": [
+        97,
+        181
+      ]
+    },
+    {
+      "id": 1597150785,
+      "rows": [
+        11083794,
+        82550050
+      ],
+      "material": "020200ff0a06060709000e000800c32c4afdc9daa2c30201ffffffffffffffffffffffffffffffffffffffffffffff01",
+      "electric": "0000008080fdfd80",
+      "status": "No single stock",
+      "contact": null,
+      "clicks": null,
+      "exposure": null
+    }
+  ]
+}

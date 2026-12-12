@@ -1,5 +1,7 @@
 # A clocked volume test for the whole horizon
 
+A [local upper bound on two squared lengths](ceiling/README.md) can identify the horizon even if the candidate might be interior. The [colour measurement](../record_ball/area/README.md) gives that bound on a statistical metric.
+
 **One volume and one area would suffice on a static Einstein vacuum with one regular spherical horizon.** No roundness, preferred radial coordinate or assumption of vanishing Weyl curvature is required. Normalize the static time by a clock where the stationary lapse is greatest. Let V be the proper four-volume swept by the entire static region per unit of that clock's proper duration, using light-distance units. Let A be the proper area of the horizon. Then
 
     36π V² ≥ A³.

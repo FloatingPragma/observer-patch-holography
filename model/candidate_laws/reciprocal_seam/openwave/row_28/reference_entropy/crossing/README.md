@@ -176,7 +176,7 @@ decide whether this degeneracy belongs to a non-Abelian boundary
 factor or to the transported matter. The same link records support
 both assignments. Neither the statistics of original singles sent
 into known loads nor the count of such bookings identifies an
-undisturbed screen ensemble. The [same-source geometric premise](../../../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L4720-L4736)
+undisturbed screen ensemble. The [same-source geometric premise](https://github.com/FloatingPragma/observer-patch-holography/blob/887758b1f6446f92f2299e6b586d7b4c17691cf9/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L4921-L4936)
 and the observer's reception boundary remain open.
 
 ## How many distinct crossings would the area rule require?

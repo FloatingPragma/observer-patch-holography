@@ -130,7 +130,7 @@ draws agrees on every endpoint. Exact equiprobability is a property
 of the calibrated amplitude rule. One shot neither establishes it
 empirically nor rules out a preparation with different phases.
 
-The [area conversion](../../../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L4720-L4736)
+The [area conversion](https://github.com/FloatingPragma/observer-patch-holography/blob/887758b1f6446f92f2299e6b586d7b4c17691cf9/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L4921-L4936)
 still needs the full physical shared cut and independently identified
 density. A larger algebra or another sector in the same construction
 could carry an additional contribution. This test fixes the passive

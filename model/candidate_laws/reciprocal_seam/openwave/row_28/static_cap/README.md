@@ -1,5 +1,7 @@
 # OW-28 · What does the existing finite proof need?
 
+The [colour comparison](../record_ball/README.md) recovers the exact shape of the area and clock relation on preparations. The [ruler test](../fixed_surface/ceiling/README.md) gives a sufficient sign on physical lengths. The [capacitor test](../record_ball/capacitor/README.md) would avoid a horizon survey with calibrated work and a prompt echo.
+
 [Six stations](../common_cut/README.md) could certify an equator. The proposed timing rule fails across the Level 202 survey. [Two absolute releases](../dynamic_trace/README.md) would bypass the horizon identity on a qualified annulus.
 
 A [travelling gyroscope](../gyro/README.md) could supply an independent comparison on a supported sphere. Two speeds suffice. The Level 202 two-colour transport fails the full family of delayed laps even allowing unrecorded whole turns.
@@ -32,7 +34,7 @@ Name a central reader and a shell of observers stationary relative to that reade
 
 This checks the same property without observing a horizon boundary. For example, survey S/A = 1/4 without using the clock answer. The target predicts q² = 3/4. A horizon with area 4A predicts q² = 15/16 on that same shell. The response separates them. A central hand alone gives q = 1 at S = 0 for either geometry. More generally, for a measured positive fraction in [u,v] and squared rate in [l,r] within [0,1], the normalized amplitude is in [(1−r)/v,(1−l)/u]. A small shell loses sensitivity. This supplies a falsifier with a stated denominator, not a requirement to perform that particular experiment.
 
-Why this comparison matters even in an emergent geometry is addressed in the [spacetime paper](../../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L2665-L2684). The [alternative shell theorem](../../../../../../Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean#L118) permits the same fixed screen inside any larger horizon. The relevant distinction is what clock and area measurements those observers agree on. No background external to them is needed.
+Why this comparison matters even in an emergent geometry is addressed in the [spacetime paper](https://github.com/FloatingPragma/observer-patch-holography/blob/887758b1f6446f92f2299e6b586d7b4c17691cf9/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L3572-L3590). The [alternative shell theorem](../../../../../../Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean#L118) permits the same fixed screen inside any larger horizon. The relevant distinction is what clock and area measurements those observers agree on. No background external to them is needed.
 
 ## Why growth of the observer's history matters
 
