@@ -6,6 +6,8 @@
 
 Two further tests separate the gravity premises. [Retaining every outside charge](partition/NOTE.md) gives the same entropy balance. In a symmetric additive area model only two independent differences in area cost need calibration. [Two equal changes of material energy](virial/NOTE.md) give different local motion. Only the collective contrast stays fixed at every contact in the reduced release. Neither test identifies a proper area by counting records.
 
+**[Which Einstein premises are established?](calibration/NOTE.md)** Two preparations separate the response to exposure from the response to field overlap. They determine two independent tests of a proposed stress and boundary calibration on that span. The measured record balance still requires a proper boundary interpretation.
+
 ## The observers' five answers
 
 Take owners 0, 256, 512, 768 and 1024 in that order, on the fully enrolled Level 4 sphere. They share the [ten alternatives](../RELEASE.md) with three colours in their symmetric sum, one lower and one vacancy. The lower is two or three places from the vacancy. Give each alternative its minimum field and c5 vacuum. Relative phases survive an arbitrary parked wait. The simulated banks use the release, seed and manifest in the [design](DESIGN.md). The archive supplies the wiring. The preparation and instruments are commissioned.

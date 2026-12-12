@@ -1,0 +1,29 @@
+{
+  "run": {
+    "level": 4,
+    "seed": 2026120113,
+    "release": "20261203-electric-seams-v1",
+    "manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+    "archive_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593"
+  },
+  "gradients_sha256": "b826dd240cf12dae98fc30cef616a3cbb778d7ea7730c54d06184c2090d4662d",
+  "readings": {
+    "same_weak_light": {
+      "work": 0.00835460929,
+      "overlap_derivative": 0.0,
+      "entropy_slope": 0.0033875025589713247
+    },
+    "same_work": {
+      "work": 0.0,
+      "overlap_derivative": -0.06647806965,
+      "entropy_slope": 0.0
+    }
+  },
+  "per_row_absolute_budget": [
+    5.01e-06,
+    4.26e-05
+  ],
+  "determinant_magnitude_lower_bound": 0.000554709336,
+  "physical_bulk_calibration": null,
+  "proper_boundary_calibration": null
+}

@@ -28,6 +28,13 @@ The exposure rate $\epsilon$ is per paired field comparison. The dots refer to t
 
 [Release.lean](continuum/Release.lean) and [Source.lean](source/Source.lean) check scalar steps. The asymptotic and recoil arguments are mathematical derivations with executable checks. The complete limiting argument has not been formalized in Lean. The [finite exposure bound](ASYMPTOTIC.md#7-finite-nonzero-exposure) specifies a positive-rate sequence. Fixed intensity, long-lived free fall and a whole-body inertial calibration remain unestablished.
 
+## Two ways to test universality
+
+* [Open all three internal contacts](all_contacts/NOTE.md). The bare response from the outer pair reverses with the release time. One measured phase correction makes [all 15 comparisons](all_contacts/NUMERICS.md) inward. The finite discrepancy reaches 24.6% at 32 pitches. A [partner control](all_contacts/test_partner.py) matches all nine opening work readings and the same red tag’s recoil. Only one preparation writes charge in the changing exchange.
+* [Change the released tag](probes/NOTE.md). At 32 pitches one tag responds 8.47 times as strongly as the other. Even for the same tag, two sign preparations with identical work at every kick reverse the acceleration contrast. These are releases relative to parked companions. They exclude a common mass law for this reader and leave whole-body motion undecided.
+
+The [two calibrated comparisons required on the five-owner rim](../resonant/modular/calibration/NOTE.md) address the independent Einstein route.
+
 ## What earns credit
 
 The [published test](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#simplest-test-per-criterion) asks for attraction between masses and the unfitted strength. The [maintainer's answer](https://github.com/openwave-labs/openwave/issues/783#issuecomment-7554634690) permits a checked implication from records. A direct reading of an arbitrarily small pull is unnecessary if that implication closes.
