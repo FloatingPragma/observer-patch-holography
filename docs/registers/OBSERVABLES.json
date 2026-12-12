@@ -8245,7 +8245,7 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "Masses attract with an inverse-square force of strength G, the Newtonian limit of general relativity.",
-   "why": "The fifth load report can cancel the entropy slope at a changing optical area. A common enclosing volume, free attraction between weighed sources and a strength derived on Reciprocal Seam remain open.",
+   "why": "A calibrated recoil and optical excess coexist with a charge-dependent inward release. A single mass coupling, the inverse-square limit on that source and proper units remain open.",
    "premises": [],
    "lean": [
     "Lean/ObserverPatchHolography/EinsteinBranch/NestedVolumes.lean",
@@ -8290,7 +8290,14 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_26/operational_coarea/consensus_code/MarkedAperture.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/free_attraction/doppler/Crossings.lean",
     "model/candidate_laws/reciprocal_seam/openwave/experiments/enclosing_survey/MatchedReading.lean",
-    "model/candidate_laws/reciprocal_seam/openwave/row_19/active_profile/Selector57.lean"
+    "model/candidate_laws/reciprocal_seam/openwave/row_19/active_profile/Selector57.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/static_exterior/Exterior.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/static_exterior/Order.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/Release.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/cone/Cone.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/energy/VacuumEnergy.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/operational_coarea/optical_horizon/OpticalArea.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/static_exterior/Ring.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -8409,7 +8416,21 @@
     "model/candidate_laws/reciprocal_seam/openwave/experiments/enclosing_survey/survey.json",
     "model/candidate_laws/reciprocal_seam/openwave/experiments/enclosing_survey/MATCHED.md",
     "model/candidate_laws/reciprocal_seam/openwave/experiments/enclosing_survey/matched.json",
-    "model/candidate_laws/reciprocal_seam/openwave/row_19/active_profile/RENEWAL_57.md"
+    "model/candidate_laws/reciprocal_seam/openwave/row_19/active_profile/RENEWAL_57.md",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/static_exterior/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/static_exterior/ports.json",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/static_exterior/order.json",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/static_exterior/ball.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/measurements.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/cone/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/cone/measurements.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/energy/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/energy/energy.json",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/static_exterior/RING.md",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/static_exterior/ring.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/operational_coarea/optical_horizon/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/operational_coarea/optical_horizon/readings.json"
    ],
    "papers": [
     "paper/executable_observer_construction.tex"
@@ -8422,7 +8443,7 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "Gravity bends light, slows clocks and delays signals, observed as light deflection, gravitational redshift and Shapiro delay.",
-   "why": "A prescribed spherical exterior predicts held rays and clocks, and native records predict two material images and a charged echo’s measured bearing and duration, with the source-dependent proper metric and physical Newton coupling open.",
+   "why": "A static spherical control predicts clocks and bending from two regional balances. On Reciprocal Seam the shortened return around the pentagon agrees with an equal-arc control. A gravitational attribution remains open.",
    "premises": [],
    "lean": [
     "code/matched_einstein_limit/source_implication/full_geometry/station_balls/reciprocal_screen/range_contraction/RangeContraction.lean",
@@ -8443,7 +8464,11 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_27/source_optical_triangle/OpticalTriangle.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_27/localized_paths/LocalizedPaths.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_27/common_light/CommonLight.lean",
-    "Lean/ObserverPatchHolography/EinsteinBranch/ReferenceClockInvariant.lean"
+    "Lean/ObserverPatchHolography/EinsteinBranch/ReferenceClockInvariant.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/static_exterior/Exterior.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/static_exterior/Order.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/conditioned_echo/FirstMark.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/pentagon_light/Reciprocity.lean"
    ],
    "model": [
     "model/candidate_laws/reciprocal_seam/openwave/row_27/charged_wave_ranging/wave-records.json",
@@ -8561,7 +8586,16 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_27/quantum_transfer/transfer.json",
     "model/candidate_laws/reciprocal_seam/openwave/row_27/quantum_transfer/spectroscopy.json",
     "model/candidate_laws/reciprocal_seam/openwave/row_27/quantum_transfer/scattering.json",
-    "model/candidate_laws/reciprocal_seam/openwave/experiments/reference_clock/README.md"
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/reference_clock/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/static_exterior/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/static_exterior/ports.json",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/static_exterior/order.json",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/static_exterior/ball.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/conditioned_echo/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/conditioned_echo/measurements.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/conditioned_echo/single.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/pentagon_light/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/pentagon_light/measurements.json"
    ],
    "papers": [
     "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf",
