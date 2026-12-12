@@ -1,0 +1,190 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+ "archive_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+ "clock_sha256": "3d52fa2d16137d171f989c1c44483ecd516f1fac821e5fef5246924be482836d",
+ "contacts": [
+  [
+   0,
+   1024
+  ],
+  [
+   768,
+   512
+  ]
+ ],
+ "stationary_source": [
+  {
+   "parity": [
+    1,
+    1
+   ],
+   "work": 16,
+   "charge_write": 0
+  },
+  {
+   "parity": [
+    1,
+    -1
+   ],
+   "work": 17,
+   "charge_write": 0
+  },
+  {
+   "parity": [
+    -1,
+    1
+   ],
+   "work": 17,
+   "charge_write": 0
+  },
+  {
+   "parity": [
+    -1,
+    -1
+   ],
+   "work": 18,
+   "charge_write": 0
+  }
+ ],
+ "electric_control": {
+  "rim": [
+   0,
+   1024,
+   768,
+   512,
+   256
+  ],
+  "word": [
+   5,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "control_ppm": 50,
+ "baseline_phase_error_bound_rad": 3e-06,
+ "receivers": [
+  {
+   "face": 4,
+   "word": 0,
+   "arrival": [
+    5,
+    690
+   ],
+   "signed_mean_rad": 6.339728907,
+   "electric_shifts_rad": [
+    4.557221,
+    1.683403,
+    -0.438611,
+    -3.666415,
+    -12.257779,
+    10.122181
+   ],
+   "mean_electric_shift_exact": 0,
+   "parity_shift_exact": 0,
+   "common_control_rad": 0.000316986
+  },
+  {
+   "face": 4,
+   "word": 1,
+   "arrival": [
+    5,
+    690
+   ],
+   "signed_mean_rad": 1.952160566,
+   "electric_shifts_rad": [
+    4.557221,
+    1.683403,
+    -0.438611,
+    -3.666415,
+    -12.257779,
+    10.122181
+   ],
+   "mean_electric_shift_exact": 0,
+   "parity_shift_exact": 0,
+   "common_control_rad": 9.7608e-05
+  },
+  {
+   "face": 14,
+   "word": 0,
+   "arrival": [
+    6,
+    691
+   ],
+   "signed_mean_rad": 6.342002901,
+   "electric_shifts_rad": [
+    1.494987,
+    0.262351,
+    -0.825741,
+    -2.122013,
+    -1.683403,
+    2.873819
+   ],
+   "mean_electric_shift_exact": 0,
+   "parity_shift_exact": 0,
+   "common_control_rad": 0.0003171
+  },
+  {
+   "face": 14,
+   "word": 1,
+   "arrival": [
+    6,
+    691
+   ],
+   "signed_mean_rad": 1.953087896,
+   "electric_shifts_rad": [
+    1.494987,
+    0.262351,
+    -0.825741,
+    -2.122013,
+    -1.683403,
+    2.873819
+   ],
+   "mean_electric_shift_exact": 0,
+   "parity_shift_exact": 0,
+   "common_control_rad": 9.7654e-05
+  },
+  {
+   "face": 9,
+   "word": 0,
+   "arrival": [
+    6,
+    691
+   ],
+   "signed_mean_rad": 6.342405774,
+   "electric_shifts_rad": [
+    1.088092,
+    0.498671,
+    -0.163766,
+    -0.952464,
+    -1.296273,
+    0.825741
+   ],
+   "mean_electric_shift_exact": 0,
+   "parity_shift_exact": 0,
+   "common_control_rad": 0.00031712
+  },
+  {
+   "face": 9,
+   "word": 1,
+   "arrival": [
+    6,
+    691
+   ],
+   "signed_mean_rad": 1.953262015,
+   "electric_shifts_rad": [
+    1.088092,
+    0.498671,
+    -0.163766,
+    -0.952464,
+    -1.296273,
+    0.825741
+   ],
+   "mean_electric_shift_exact": 0,
+   "parity_shift_exact": 0,
+   "common_control_rad": 9.7663e-05
+  }
+ ]
+}

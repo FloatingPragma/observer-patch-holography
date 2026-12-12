@@ -1,0 +1,144 @@
+{
+  "small_manifest": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "table": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "pilots": [
+    {
+      "level": 1,
+      "owners": 80,
+      "incident": 9,
+      "deficient": 1,
+      "births": 3,
+      "winners": 20,
+      "grants": 14,
+      "held": 13
+    },
+    {
+      "level": 2,
+      "owners": 320,
+      "incident": 47,
+      "deficient": 2,
+      "births": 20,
+      "winners": 80,
+      "grants": 55,
+      "held": 49
+    },
+    {
+      "level": 3,
+      "owners": 1280,
+      "incident": 151,
+      "deficient": 5,
+      "births": 61,
+      "winners": 319,
+      "grants": 223,
+      "held": 207
+    },
+    {
+      "level": 4,
+      "owners": 5120,
+      "incident": 532,
+      "deficient": 19,
+      "births": 218,
+      "winners": 1279,
+      "grants": 905,
+      "held": 855
+    }
+  ],
+  "within_count_squared_overlap_strict_lower": [
+    0.38999,
+    0.14999
+  ],
+  "count_class_size": [
+    1,
+    12,
+    12,
+    132
+  ],
+  "controls_held_same_other": [
+    {
+      "sources_receivers_chart_load": [
+        [
+          5,
+          7,
+          30,
+          1
+        ],
+        [
+          14,
+          15,
+          30,
+          1
+        ],
+        [
+          23,
+          20,
+          31,
+          1
+        ],
+        [
+          34,
+          35,
+          30,
+          1
+        ]
+      ],
+      "commands": [
+        25,
+        49
+      ],
+      "success_by_number_of_grants": [
+        0.88758376,
+        0.95845037,
+        0.98384494,
+        0.99361567
+      ]
+    },
+    {
+      "sources_receivers_chart_load": [
+        [
+          100,
+          103,
+          30,
+          2
+        ],
+        [
+          166,
+          167,
+          30,
+          2
+        ]
+      ],
+      "commands": [
+        32,
+        149
+      ],
+      "success_by_number_of_grants": [
+        0.95865314,
+        0.99367554
+      ]
+    },
+    {
+      "sources_receivers_chart_load": [
+        [
+          17,
+          19,
+          30,
+          2
+        ],
+        [
+          122,
+          123,
+          30,
+          2
+        ]
+      ],
+      "commands": [
+        32,
+        149
+      ],
+      "success_by_number_of_grants": [
+        0.95865314,
+        0.99367554
+      ]
+    }
+  ]
+}

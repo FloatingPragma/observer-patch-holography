@@ -1,0 +1,61 @@
+# An information bound before any detector discards the links
+
+[Question](DESIGN.md) · [Result and scope](README.md) · [Grants](rate.py) · [Coordinate bounds](price.py) · [Finite decoding inequalities](Return.lean)
+
+## A word is a trial on a granted route
+
+The [record-capacity theorem](../../../../../../paper/tex_fragments/PUBLIC_RECORD_CAPACITY.tex#L60-L177) tests joint recovery at every admitted checkpoint on a specified interface. Fix the primary comparisons, grant and route identities, codebook, charts and settings before the message. Allow k strict signs to be chosen freely on separate copies. This deliberately helps the writer. The signs actually seen are random. Give each of g = h + f successful senders one of the 157 actual commands, with h held sources and f formed sources. A message can correlate all these choices. It makes no further choice of signal, path, grant, stopping time or number of calls. A convex mixture of choices cannot improve success for a particular message over its best word.
+
+On independent matched preparations given this word, hold the two material returns, references and **all electric link changes** of the [electric comparison](../../../coupled/ELECTRIC_READERS.md), including the birth change on a formed pair. Let the reader perform any joint measurement. Add either the four hand outcomes per appointment or both exact exposure counts. The counts suffice to simulate the hands when their innovations are fresh. All classical detector coins are independent of the message conditional on their specified inputs. Neither the intermediate link trajectory nor a separately driven radiative copy is retained. This assumption is substantive. Any additional record requires a new bound or a proof of simulation from these data.
+
+Write V for the signed chart, U for the command, d = 5 for the held code or d = 2 for the occupied weak block of a formed pair. The raw and corrected returns act by UV and V†UV. Each starting stock is maximally entangled with its reference. A fixed change of reference basis converts the singlet into the same coefficient convention. The two arm vectors have components given by the matrix entries divided by √d. The surviving stock and reference labels (k,i) distinguish all components. Appending link changes depending on those labels is an isometry, even when several components give the same link reading. In particular, on the same seam the birth and exchange changes add, on distinct seams both survive. This uses a single reference for the initial basis and no command-dependent phase from intermediate field evolution.
+
+The normalized inner product of either arm for two commands U and W is tr(U†W)/d by cancellation and cyclicity. The combined inner product is its square. Equality of all inner products gives an isometry on the spanned subspaces by taking the same linear combinations on both sides. Thus for **arbitrary** decoding one can represent the pair by two identical copies of vec(U)/√d. Nonzero entries lie in 13 or 4 coordinates. Taking diagonal products and √2 times off-diagonal products leaves 91 or 10 orthonormal symmetric coordinates. This compression uses no averaging over the chart distribution and no apparatus capable of measuring a global state. Any effective detector using the given returns is covered by the ideal receiver bound.
+
+## A finite witness for every input
+
+The [certificate](price.py) assigns a basis and nonnegative prices tᵢ ≤ 28 in nats to each input family. The only requirements are ∑ exp(−tᵢ) ≤ 1 and the following upper bounds for the mean price ∑ tᵢ |zᵢ|² of each individual normalized input in that basis. The coordinate experiment is a device for bounding any readout. No restriction to a measurement in this basis is imposed.
+
+| Trial family | Held | Formed |
+| --- | ---: | ---: |
+| All, before clock outcomes | 1.325 | 1.080 |
+| Idle | .002 | .002 |
+| One forward or one inverse, separately | .635 | .541 |
+| Two forward | 1.053 | 1.080 |
+
+With exact counts the chart length is known. Subtraction leaves one of 0, 1, 11 and 2. Use a separate basis for each label. Add to its prices the difference between the overall budget (2.035 held or 2.001 formed) and that label's bound. The exponentials of the negative additions sum to at most one by [positive Taylor sums](rate.py). This defines a single block reference of total mass at most one. Equivalently give each label that exponential as its classical reference weight.
+
+With only the four clock outcomes use the first row and an independent Bernoulli reference of parameter 1/6 per click. The physical probabilities are 1/6 plus sine or cosine divided by 4√3 on each of two arms. The mean log likelihood ratio of a Bernoulli p against q is at most (p−q)²/[q(1−q)], by log x ≤ x−1. Each pair contributes at most 3/20 by the sum of squares. The local total means are therefore at most 1.625 or 1.380. Each click likelihood ratio is between 1/8 and 2. With either timing policy the random sum of the local coordinate price and the classical log likelihood ratio lies in an interval of length at most 40 (28 + 4 log 16 < 40). Use **40** throughout for both policies.
+
+**Arithmetic.** The eigensolver only proposes a basis and prices. Build every input independently with interval square roots from the exact two conjugate cell frames and the two signed π/6 rotations. Round each real and imaginary coordinate on a 10⁻⁸ grid, enclosing every endpoint within one grid unit. The Euclidean error is less than 1.4 × 10⁻⁷. Verify by integer products that the sum of absolute real and imaginary errors in each row of V†V−I of the rounded basis is below 10⁻⁵. Hermiticity bounds the spectral error by the same number. The polar unitary is then within 10⁻⁵ in operator norm by taking square roots of the squared singular values. Thus the vector error after a basis change is below 1.1 × 10⁻⁵. The change in expectation of a price bounded by 28 is below 28 × 1.1 × 10⁻⁵ × (2+1.1 × 10⁻⁵) < .0007. The verifier allows exactly this last .0007 and tests all remaining inequalities by integers. The first 81 nonnegative terms of exp(t) suffice for an upper bound on exp(−t) by reciprocation. No convergence or optimality assumption about the proposed basis enters the bound.
+
+## Why an entangled measurement is covered
+
+Use a reference distribution q(y) of total mass at most one for the classical signs and timing, fair on the signs. For each classical output y let Rᵧ be diagonal in the selected tensor basis, with entries rⱼ the products of exp(−tᵢ) for local coordinates. Its trace is at most one. For a fixed codeword let p(y) be the actual output probability and z the normalized product vector in that basis. For the proof only, sample j with probability |zⱼ|². The cost
+
+    L = log[p(y)/q(y)] − log rⱼ
+
+has expected value bounded by B = k log 2 plus the stated budgets per grant. Given the codeword, grants have product innovations and the coordinate weights factor. The sign costs are constant. The variance is at most 40² g/4 by the midpoint of each local interval. The probability above T = B + 40√g is at most 1/4 by Chebyshev. If g = 0 no cost exceeds B.
+
+For a given y split z as u+v retaining only coordinates with L ≤ T in u. There is no actual projection. We have ∑ p(y)‖v‖² ≤ 1/4 and
+
+    p(y) ∑ⱼ |uⱼ|²/rⱼ ≤ exp(T) q(y) ∑ⱼ |uⱼ|² ≤ exp(T) q(y).
+
+For any positive measurement effect E ≤ I, Cauchy applied to each row of √E gives p(y)⟨u,Eu⟩ ≤ exp(T) q(y) tr(E Rᵧ). Also ⟨z,Ez⟩ ≤ 2⟨u,Eu⟩ + 2‖v‖². [Lean](Return.lean) checks the scalar inequalities on absolute amplitudes and the sum over messages. For a successful message the retained contribution is at least .99/2−1/4 = .245. Sum over y and messages, using that all successful decoding effects at y sum to at most I, on the same reference for every message. Hence
+
+    log M ≤ B + 40√g + 2.
+
+This argument does not charge a factor 1/.99 to the extensive part. A bound that did would miss the small difference in this test. The result is an upper bound for this checkpoint. Further processing, including ignoring links or using a local material detector, cannot improve it.
+
+## Which owners can actually deliver a trial?
+
+For the recorded cut use its grant count directly, charge every grant at the more expensive held rate and count every strict pair including those in the halo. For the full-sphere implication use independent fresh home loads with probabilities (1,5,1)/7, independent half-edges with enrollment 15/16, and independent continuous priorities (or independent uniform ordering within each sibling family, independent of the offers and loads). The full Level 202 graph is fixed. This is a probabilistic branch. The deterministic seed and 64-bit priorities on a finite cut do not prove it.
+
+* **Births.** Let p = (15/16)² and w = 1−p/7. Count each initial extreme with a mutually offered opposite neighbour. These include both ends of every strict birth. The expected count divided by 2N is (1−w³)/7.
+* **Nominations.** The three outer children offer to the central child. The centre offers to outer child zero. For a mask m of the three admitted internal edges, the candidate list consists of the indicated children and also the centre if bit zero is set. The highest priority wins before checking the stock. Give each listed choice weight P(m)/(4 times list size), per owner. There is no term for the empty list.
+* **Held.** Given a nomination, a held sender costs probability 5/7. When the receiver is an extreme, consider its other neighbours with an available edge. If any has the opposite load and no other possible opposite, the receiver must enter some strict pair under every completed order. It will refuse this held sender. The witness probability per neighbour is at least (a/7)(6/7)² given these loads, where a = 1 for each other admitted internal edge at a central receiver, a = p for each of the two outside edges at an outer receiver. Only two further loads have to avoid the extreme. A known held sender already avoids it. A pair of witnesses has probability at most (a/7)². Subtract the resulting two-event lower bound on refusal times 2/7. This counts a superset of the grants.
+* **Formed.** Only the lower-address endpoint can send. The centre has no higher neighbour. A nominated outer child with e higher external neighbours has probability at most (2/7)(1−6wᵉ/7) to be eligible. Count the admitted internal edge and those e external edges. Across the three outer positions in every family, the mean e over the entire sphere is one, since every external edge has one lower endpoint. For e = 0,1,2 the bracket is at most 1−6w/7 + (6/7)w(1−w)(e−1). The two nonzero-index positions have identical nomination weights above the weight of position zero. Replace all three by that larger weight in the slope term. Their total then vanishes. Restoring the lower weight costs at most the weight difference times the slope, since e−1 ≥ −1 for position zero. The formula in [rate.py](rate.py) uses that upper bound.
+
+Only the bounding indicators are local. A change to an actual priority can propagate through many repairs. Each bounding indicator at an owner uses only the loads, offers and nominations within four graph steps. One independent input can affect at most two such balls, each of size at most 1+3(2⁴−1) = 46 on a graph of degree three. Use at most 5N independent inputs. Replacing up to 91,149,111 predetermined loads costs less than half of 10⁻⁵ N. For each upper count the bounded differences inequality gives failure probability below exp(−402) with the remaining margin. This follows by revealing the independent variables successively. Each martingale increment has conditional range at most 92 and hence exponential moment at most exp(t²92²/8) by convexity on that interval. Multiply and minimize the exponential tail. The union has probability below exp(−400). No sphere-size approximation of the grant frequency enters.
+
+The exact-count ceiling uses the sibling statistics. With only the independent nominees of the [previous bound](../counted_pool/README.md), the upper estimate for that case exceeds the proposed capacity. This is an inconclusive control. Neither estimate establishes that a late observer actually has only this aperture.
