@@ -1,0 +1,109 @@
+{
+  "faces": {
+    "0": {
+      "min_hops": 0,
+      "swaps": {
+        "material_low": 52.40958904,
+        "material_high": 52.77123288,
+        "phase_gap": 0.3616438356,
+        "electric_squared": 3.005479452,
+        "connected_floor": 0.7017979452
+      },
+      "minimum": {
+        "material_low": 52.41002485,
+        "material_high": 52.77079706,
+        "phase_gap": 0.3607722108,
+        "electric_squared": 3.00362567,
+        "connected_floor": 0.7018251835
+      }
+    },
+    "9": {
+      "min_hops": 5,
+      "swaps": {
+        "material_low": 52.40958904,
+        "material_high": 52.77123288,
+        "phase_gap": 0.3616438356,
+        "electric_squared": 3.005479452,
+        "connected_floor": 0.7017979452,
+        "radial_mobility": 0.001883561644,
+        "inward": 0.0,
+        "single": 0.0,
+        "corner": 0.0,
+        "reversed_inward": 0.0
+      },
+      "minimum": {
+        "material_low": 52.41003713,
+        "material_high": 52.77078479,
+        "phase_gap": 0.3607476675,
+        "electric_squared": 3.003652884,
+        "connected_floor": 0.7018259505,
+        "radial_mobility": 0.001878904943,
+        "inward": -5.793313223e-07,
+        "single": -5.775370123e-07,
+        "corner": -1.794310075e-09,
+        "reversed_inward": 5.757427022e-07
+      }
+    },
+    "43": {
+      "min_hops": 9,
+      "swaps": {
+        "material_low": 52.40958904,
+        "material_high": 52.77123288,
+        "phase_gap": 0.3616438356,
+        "electric_squared": 3.005479452,
+        "connected_floor": 0.7017979452,
+        "radial_mobility": 0.001883561644,
+        "inward": 0.0,
+        "single": 0.0,
+        "corner": 0.0,
+        "reversed_inward": 0.0
+      },
+      "minimum": {
+        "material_low": 52.41003847,
+        "material_high": 52.77078345,
+        "phase_gap": 0.360744978,
+        "electric_squared": 3.003652958,
+        "connected_floor": 0.7018260345,
+        "radial_mobility": 0.001878887006,
+        "inward": -2.140592321e-07,
+        "single": -2.13393725e-07,
+        "corner": -6.65507147e-10,
+        "reversed_inward": 2.127282179e-07
+      }
+    },
+    "21": {
+      "min_hops": 13,
+      "swaps": {
+        "material_low": 52.40958904,
+        "material_high": 52.77123288,
+        "phase_gap": 0.3616438356,
+        "electric_squared": 3.005479452,
+        "connected_floor": 0.7017979452,
+        "radial_mobility": 0.001883561644,
+        "inward": 0.0,
+        "single": 0.0,
+        "corner": 0.0,
+        "reversed_inward": 0.0
+      },
+      "minimum": {
+        "material_low": 52.41003897,
+        "material_high": 52.77078295,
+        "phase_gap": 0.3607439759,
+        "electric_squared": 3.003652965,
+        "connected_floor": 0.7018260658,
+        "radial_mobility": 0.001878878861,
+        "inward": -7.65577752e-08,
+        "single": -7.631639387e-08,
+        "corner": -2.413813334e-10,
+        "reversed_inward": 7.607501253e-08
+      }
+    }
+  },
+  "minimum_asymptotic": {
+    "single": -9.215069722e-06,
+    "corner": -2.634113296e-08,
+    "inward": -9.241410855e-06,
+    "radial_mobility": 0.001878824974,
+    "phase_gap": 0.3607343949
+  }
+}
