@@ -1,0 +1,14 @@
+# Do two pulses at one clock interval decide a whole flight?
+
+This study follows the [local receiver](../receiver_first/README.md) and the independently read [field clock](../../row_23/local_threshold/README.md). The propagation and its positive flight results are known. This is an exploratory inference test. It gives no prospective provenance to the original choices.
+
+* Use the complete registered Level 1 chart. Measure each of the 26 calibrated electric quadratures of unit vacuum variance using the two signed strengths 1/8 and 1/4. Use the unique ratio that cancels the three-quantum contamination while leaving one. Keep all preparation failures. The old 1/4 meter scale, contamination calculation and the desired long flight are known.
+* Interfere an early launch and a late launch on matched clocks. With the same command on either arm compare the complex signs at delays 1, 2, 4, …, 131072. Predict all integers through 262145 by composition, including ages outside the measured list. Do not assume a passive or linear transfer on excitations in the inference. Allow unmeasured modes, a surrounding record and entanglement with a spectator. Specify the stationary-blank and clock assumptions. Bound cumulative error for absolute error 10⁻⁶ on each normalized in-phase sign, including calibration. Use the recorded field clock to set the phase.
+* Compare a single bounded kick on 52–56 against the other contacts on every prior appointment. Retain the two ordinary contacts, all 26 incident lines and the two transitions of the price test. Inspect whether the error budget for persistence can be used on an event of only a few per million.
+* Keep controls for dephasing that preserves every separate line count, a hidden direction, stopped propagation, a delayed fault and an effect tied to the declared controller. Audit what happens to choice dependence under the OpenWave rule.
+
+## Refinements before generating counts
+
+The one-step error repeated 262145 times is potentially large. Compare early and late branches for delays 2^k, k = 0,…,17. A signed representation of a wait can reduce the number of applications to ten because a common forward extension preserves distance. No operation uses reverse time. The expected squared contamination of the two-strength preparation is about 8·10⁻⁹ from the Hermite coefficients. Test the following counting budget with that estimate known.
+
+Choose a uniform fresh line on each of 2^32 attempts per delay. Keep the port failures. On the successful comparison use an exact one-sided binomial upper limit on the destructive port fraction with total family error 1%, seed 2026121404. Allow an additional 0.0000005 per dark fraction. Report the weakest result and the exact counting assumptions. Use a fixed phase from the old work comparison. Also report the nonsampled prediction with the original absolute sign error of 0.000001. Check a tagged event that entirely hides from the ordinary line populations.
