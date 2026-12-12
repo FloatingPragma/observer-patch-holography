@@ -1,0 +1,5 @@
+# What if only the two holders meet again?
+
+The [matched comparison](../README.md) used two openings and a free difference. This follow-up removes the second opening, remote charge reports and even knowledge of how long the holders waited. Ask the two ends of a single seam to compare three raw readings and recover the original transfer. Include all 26 openings on the earlier list, all allowed outcomes of the strict repairs on the two faces, every record count, and every exterior consistent with the identified faces. Keep all failures.
+
+Exploratory. The shared contacts, archived outcomes and the previous oscillator calculation are known. The pilot used the 13 cases with no other strict opening on the rim. Before generating the raw readings, inspection of all 14 other strict writes suggested the same test on the full set. Require correct recognition at every wait, reject a constant copy, include launches with zero transfer but an oscillating report, and check that an unrelated outside change can be detected elsewhere. Use the area-weighted schedule. Do not infer a single quantum detection from a sharp electrical trace.
