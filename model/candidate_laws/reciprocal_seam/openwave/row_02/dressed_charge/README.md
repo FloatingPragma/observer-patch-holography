@@ -1,5 +1,7 @@
 # What the observer's scale reads with the electric field attached
 
+[Two neighbours can read the entire exchange energy](WEAK_ELECTRIC.md) through five electric comparisons on any mixture or superposition of the four weak labels. The charge records give 3.41860 to 3.41911 exchange units above the zero blank and correctly price an interfering preparation.
+
 [Two neighbours recover the line from simultaneous electric changes](WEAK_COINCIDENCE.md) at 3.41750 to 3.42014 neutral exchange units. A timed measurement also distinguishes an interfering preparation from its dephased mixture.
 
 [A pulse on every negative charge](WEAK_KICK.md) costs less work on the angular line than on either reference. This rules out an unchanged reference plus a positive free recoil on that plate.
