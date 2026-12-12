@@ -1,5 +1,7 @@
 # Two ways to balance the same nine
 
+**[Can the standard change which group looks heavier?](../recoil_reference/README.md)** Keep the same nine and change just one contact in the comparison standard. At full exposure the assigned difference between the positive and neutral groups changes from −0.026028 to +0.017653. The total bill and the response to moving the nine are identical in both accounts. The ordering needs a separate test of recoil or a calibrated rest reference.
+
 **An observer can reject a fixed price for the outside partner.** Use one bank for two families of nine. All four exterior contacts together cost exactly one on either side of every comparison. The bank's remaining contribution cancels in two readings per preparation. Sending the return through holder 65 instead of 17 then raises the positive group's price by .091788 on OW-13 and lowers it by .018930 on OW-14. A single additive price for each return site would predict identical changes.
 
 After measuring the interaction responsible for this difference, there is still one free constant in a split into separate prices. Both mass orders fit every comparison, even requiring positive prices for each part on every tested word.

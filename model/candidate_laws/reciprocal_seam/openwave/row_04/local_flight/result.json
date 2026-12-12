@@ -1,0 +1,198 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "trials_sha256": "133df854f69d7a57ed1515aac13a301026465650d7039acc130e3542e2c1e026",
+  "design_sha256": "5794916904f659bb150ef9404785b68e0c72a6ebf2cab55ddac1ccb690d40189",
+  "receiver": [
+    52,
+    56
+  ],
+  "slots": [
+    0,
+    28,
+    43,
+    56,
+    58,
+    90,
+    99,
+    108,
+    123,
+    148,
+    179,
+    199,
+    201,
+    264,
+    285,
+    304,
+    323,
+    337,
+    381,
+    392,
+    426,
+    433,
+    459,
+    468,
+    493,
+    514,
+    554,
+    583,
+    593,
+    600,
+    607,
+    625,
+    634,
+    654,
+    693,
+    718,
+    751,
+    772,
+    794,
+    824,
+    826,
+    841,
+    878,
+    887,
+    930,
+    942,
+    952,
+    968,
+    981,
+    986,
+    1017,
+    1019
+  ],
+  "waits": [
+    0,
+    1,
+    13,
+    150,
+    151,
+    1024
+  ],
+  "complete_contacts": 101,
+  "blind_bridges": 4,
+  "minimum_gain": 0.0488642,
+  "first_vacuum_sign": 0.8142740443,
+  "calibration_tolerance": 1e-12,
+  "radial_limit": 40,
+  "sign_tolerance": 0.0002,
+  "extra_sign_allowance": 0.00016,
+  "per_bank_99": 444091816,
+  "controls": {
+    "matching_plus_orthogonal": [
+      0.3506009837,
+      0.48
+    ],
+    "coherent_one_upper": 0.3678794412
+  },
+  "records": [
+    {
+      "owners": [
+        1,
+        3
+      ],
+      "distance": 9,
+      "one_sign": 0.345082796,
+      "empty_sign": 0.4999887172,
+      "lower": 0.9646692975,
+      "truth": 0.9837056615,
+      "flag": 0.0006777797,
+      "marked_upper": 0.0102406957,
+      "wrong_source_upper": 0.0525664231,
+      "mean_number": 1.0163869712,
+      "missed_wait_upper": [
+        0.9852877627,
+        0.9675565431,
+        0.1922280373,
+        0.0201374697,
+        0.0263419711,
+        0.0826101397
+      ],
+      "first_sharp_difference": [
+        2,
+        "-73943/237202020"
+      ],
+      "equivalent_contacts": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "owners": [
+        10,
+        11
+      ],
+      "distance": 7,
+      "one_sign": 0.3417448828,
+      "empty_sign": 0.4999796898,
+      "lower": 0.9546973798,
+      "truth": 0.9737508355,
+      "flag": 0.0012275581,
+      "marked_upper": 0.0160733172,
+      "wrong_source_upper": 0.0520279874,
+      "mean_number": 1.0264890195,
+      "missed_wait_upper": [
+        0.9757672155,
+        0.9547676553,
+        0.2372322573,
+        0.0663925358,
+        0.0931811705,
+        0.1607311764
+      ],
+      "first_sharp_difference": [
+        1,
+        "1/891"
+      ],
+      "equivalent_contacts": [
+        [
+          10,
+          11
+        ]
+      ]
+    },
+    {
+      "owners": [
+        25,
+        66
+      ],
+      "distance": 7,
+      "one_sign": 0.3403716448,
+      "empty_sign": 0.4999854586,
+      "lower": 0.9510690045,
+      "truth": 0.9701177952,
+      "flag": 0.001531891,
+      "marked_upper": 0.018618913,
+      "wrong_source_upper": 0.0028246548,
+      "mean_number": 1.0301866322,
+      "missed_wait_upper": [
+        0.9718504039,
+        0.9617946508,
+        0.4172396128,
+        0.1932966412,
+        0.196246767,
+        0.1212190351
+      ],
+      "first_sharp_difference": [
+        1,
+        "209/82620"
+      ],
+      "equivalent_contacts": [
+        [
+          25,
+          66
+        ]
+      ]
+    }
+  ]
+}

@@ -1,6 +1,12 @@
 # Can a switched source delay or deflect another observer’s signal?
 
-**Partial on Reciprocal Seam · Expected 🚧.** Two local frequencies fall by 88 and 56 parts per million in one slow exchange test. Changing the source rate reverses one shift. A separate charged encounter turns and delays a pulse. A passing pulse delays and tilts a tagged signal inward on average. Both shifts reverse at a different launch age. The sum over ages predicts a material response that depends on preparation. Separate material timing and scattering from a gravitational delay or clock shift and light bending on one measured geometry.
+**Partial on Reciprocal Seam · Expected 🚧.** A charged screen gives a stationary delay and inward turn. Changing angular correlations at equal total work and identical central histories changes the delay by a factor of 203 at 128 pitches. Separate material timing and scattering from a gravitational delay or clock shift and light bending on one measured geometry.
+
+The [same signed pilot](../row_27/phase_source/stationary/radiation/standing/NOTE.md) gives the delay and bearing through one charged encounter. Reflecting an angular preparation keeps both optical readings fixed but [reverses a material response](../row_26/vacuum_release/retarded/dispersion/translate/mobile/balanced/NOTE.md). The radiation extends through the receiver. The [early interior comparison](../row_26/vacuum_release/retarded/cold/region/disk/causal/NOTE.md) excludes fixing the geometry of two enclosing cuts solely from the still unchanged annulus while using the full disk entropy.
+
+### Earlier comparisons
+
+Two local frequencies fall by 88 and 56 parts per million in one slow exchange test. Changing the source rate reverses one shift. A separate charged encounter turns and delays a pulse. A passing pulse delays and tilts a tagged signal inward on average. Both shifts reverse at a different launch age. The sum over ages predicts a material response that depends on preparation.
 
 The [passing disk](../row_27/phase_source/stationary/radiation/NOTE.md) gives a timing difference and an inward tilt through a charged encounter. The inverse-square tilt concerns the sum over launch ages. A [separate disk](../row_26/vacuum_release/retarded/dispersion/translate/mobile/held.json) tests the prediction for two material receivers. The [two-boundary test](../row_26/vacuum_release/retarded/cold/region/disk/held/survey/NOTE.md) gives a necessary optical change for the held source if fixed-volume balance and inward acceleration hold. The specified exterior pilot gives zero.
 

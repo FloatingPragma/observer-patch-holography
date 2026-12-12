@@ -1,0 +1,143 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "source_sha256": "1c67c57f39b674a50b31d582c60963d7085cdfa6ceb5604110f71f4a735fc6a8",
+  "index_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "order": [
+    "13",
+    "14 full",
+    "14 half"
+  ],
+  "ports": [
+    17,
+    65
+  ],
+  "pilot": [
+    14,
+    26,
+    28
+  ],
+  "pilot_complete_x1e9": [
+    553206731,
+    517534879
+  ],
+  "lower_bound_x1e9": [
+    [
+      115839038,
+      243298885
+    ],
+    [
+      138290770,
+      155032240
+    ],
+    [
+      128484682,
+      159101464
+    ]
+  ],
+  "X": [
+    21,
+    40,
+    76
+  ],
+  "Y": [
+    21,
+    40,
+    22
+  ],
+  "positive_minus_neutral": [
+    {
+      "weight_X_16": 0,
+      "gaps_x1e9": [
+        119991119,
+        17653261,
+        26321047
+      ]
+    },
+    {
+      "weight_X_16": 1,
+      "gaps_x1e9": [
+        115015270,
+        12467531,
+        21163796
+      ]
+    },
+    {
+      "weight_X_16": 15,
+      "gaps_x1e9": [
+        79732876,
+        -25753196,
+        -16658239
+      ]
+    },
+    {
+      "weight_X_16": 16,
+      "gaps_x1e9": [
+        79668383,
+        -26027570,
+        -16904135
+      ]
+    }
+  ],
+  "positive_shift_x1e9": [
+    657582185,
+    654897187
+  ],
+  "end_effects_N_P_x1e9": [
+    [
+      -4276960,
+      -3117162
+    ],
+    [
+      -17911780,
+      -15591812
+    ]
+  ],
+  "sweep": [
+    {
+      "distance": 2,
+      "eligible_sites": 51,
+      "triples": 20825,
+      "positive_lighter": [
+        2,
+        236,
+        194
+      ],
+      "positive_lighter_together": [
+        [
+          21,
+          33,
+          58
+        ],
+        [
+          21,
+          33,
+          76
+        ]
+      ],
+      "reversing_one_contact_both_duties": 343,
+      "min_gap_x1e9": [
+        -15097564,
+        -67231339,
+        -61999830
+      ]
+    },
+    {
+      "distance": 3,
+      "eligible_sites": 42,
+      "triples": 11480,
+      "positive_lighter": [
+        0,
+        0,
+        0
+      ],
+      "positive_lighter_together": [],
+      "reversing_one_contact_both_duties": 0,
+      "min_gap_x1e9": [
+        65409728,
+        5320834,
+        10404310
+      ]
+    }
+  ]
+}
