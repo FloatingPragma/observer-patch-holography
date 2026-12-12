@@ -51,3 +51,45 @@ def test_exact_resolution_and_pairing_are_essential():
     # Dropping one matching reference and doubling another can mimic odd multiplicity.
     halves[0] = halves[1]
     assert m.compare(halves)["certifies_whole"]
+
+
+def test_signed_inverse_exhaustive():
+    from .inverse import alternatives, replay
+
+    data = json.loads((m.HERE / "panel.json").read_text())
+    a = replay(data)
+    assert a["calibrated"] == [0, 1, 1, 1, 0, -3, -3]
+    assert a["alternatives"] == [(-3, (1, 1, 1)), (3, (4, 4, 4))]
+    assert a["held"] == dict(bookings=14, births=14)
+    total = missed = 0
+    for u, v, a, b, c in product(range(-3, 4), repeat=5):
+        steps = m.menu(u, v, [a, b, c])
+        if m.compare(steps)["certifies_whole"]:
+            total += 1
+            assert (u + v, tuple(sorted((a, b, c)))) in list(alternatives(steps))
+        elif (u == 0) != (v == 0):
+            missed += 1
+    assert (total, missed) == (2432, 1684)
+
+
+def test_nonidentifiability_and_corruption():
+    from .inverse import infer
+
+    with pytest.raises(ValueError, match="permutation"):
+        infer(m.menu(0, -3, [1, 2, 4]), 3)
+    with pytest.raises(ValueError, match="unresolved"):
+        infer(m.menu(0, -3, [1, 1, 1]), 0)
+    with pytest.raises(ValueError, match="missing translate"):
+        infer(m.menu(0, -3, [1, 1, 1])[:-1] + [19], 3)
+
+
+def test_independent_parent_disambiguates_nonadditive_menu():
+    from .inverse import parent_only
+
+    actual = m.menu(0, -3, [1] * 3)
+    foil = m.menu(-1, -4, [-1, 0, 0], d=-4)
+    assert Counter(actual) == Counter(foil)
+    assert parent_only(actual, -3) == [(-3, 0)]
+    assert parent_only(actual, 3) == [(0, 3)]
+    assert (-4, -1) in parent_only(foil, -4)
+    assert parent_only([F(x, -5) for x in actual], F(3, 5)) == [(0, F(3, 5))]
