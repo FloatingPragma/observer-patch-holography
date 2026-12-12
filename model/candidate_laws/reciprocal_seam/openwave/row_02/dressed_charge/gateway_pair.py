@@ -197,6 +197,49 @@ def field_test():
                 exchanges=len(exchange_route(GATES[2])))
 
 
+def unread_birth():
+    """Compare the *unread* strict input to a measured lower on the same pair."""
+    from ..pattern_anchor import pattern
+
+    rows = leads()
+    results = {}
+    for owners, _, raw, flipped, bounds in pattern.predictions():
+        gate, = (g for g in GATES if rows[g[0]]["offsets"][:2] == owners)
+        key = gate[0]
+        opening = rows[key]["birthThirds"]
+        right = 11 if opening == 0 else 13
+        h, exits, start, peer = apparatus(gate, opening, 12, right)
+        step = expm(-1j*h/144)
+        step[exits] = 0
+        filtered = np.linalg.matrix_power(step, STEPS)
+        supplies = (6, 0) if opening == 0 else (0, 6)
+        branches = {}
+        for term in route.repair_terms(*supplies):
+            at = start if term.left == 5 else peer
+            if term.flux != opening+3*int(at == peer):
+                raise ValueError("Wrong strict phase reference")
+            state = branches.setdefault(term.collar, np.zeros(24))
+            state[at] += float(term.amplitude)
+        phase = np.ones(24)
+        phase[peer] = -1
+        coherent = sum(np.linalg.norm(filtered@x)**2 for x in branches.values())
+        changed = sum(np.linalg.norm(filtered@(phase*x))**2 for x in branches.values())
+        marked = sum(np.linalg.norm(filtered*x)**2 for x in branches.values())
+        if (raw, flipped) != (-1, 1):
+            raise ValueError("Recheck strict comparison")
+        if key == route.LEAD:
+            bounds = field_test()["visibility"]
+        # Fresh terminal projection test. No continued sharp-price dwell
+        # on a field superposition is assumed.
+        lo, hi = bounds
+        results[key] = dict(unread=float(coherent), flipped=float(changed), marked=float(marked),
+                            after_one_min=[3*(1-hi)/16, 3*(1-lo)/16],
+                            after_one_max=[3*(1+lo)/16, 3*(1+hi)/16])
+    if set(results) != set(rows):
+        raise ValueError("Incomplete appointment panel")
+    return results
+
+
 def run():
     rows = leads()
     rng = np.random.default_rng(79044661257999)
@@ -235,4 +278,5 @@ if __name__ == "__main__":
     cli.add_argument("--verify-public", action="store_true")
     if cli.parse_args().verify_public:
         verify_source(fetch_public)
-    print(json.dumps(dict(preparations=run(), release=field_test()), allow_nan=False, indent=2))
+    print(json.dumps(dict(preparations=run(), release=field_test(), strict=unread_birth()),
+                     allow_nan=False, indent=2))

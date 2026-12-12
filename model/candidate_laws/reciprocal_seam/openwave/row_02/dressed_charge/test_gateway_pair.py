@@ -203,6 +203,22 @@ def test_free_field_and_both_chamber_outcomes():
             assert abs(np.linalg.norm(minus)**2-(1-overlap.real)/2) < 1e-14
 
 
+def test_unread_charge_and_dephased_control():
+    data = g.unread_birth()
+    for gate in g.GATES:
+        key, a, h, i, j = gate
+        x = g.compact_word(gate)/np.sqrt(48)
+        p, q = x[a[i]], x[12+h[j]]
+        r = data[key]
+        assert r["unread"] < 1e-20 and p == q
+        assert abs(r["flipped"]-(p+q)**2/2) < 1e-9
+        assert abs(r["marked"]-(p*p+q*q)/2) < 1e-9
+        assert 0 < r["after_one_min"][0] < r["after_one_min"][1] < p*p
+        np.testing.assert_allclose(np.add(r["after_one_min"], r["after_one_max"][::-1]),
+                                   3/8, rtol=0, atol=1e-14)
+    assert data[79044831427069]["after_one_min"][1] < data[g.route.LEAD]["after_one_min"][0]
+
+
 def test_missing_flags_and_wrong_source():
     with pytest.raises(ValueError):
         g.decode([0]*4, 0, 12, 11)

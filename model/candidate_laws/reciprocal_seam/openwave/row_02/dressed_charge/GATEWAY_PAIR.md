@@ -1,6 +1,6 @@
 # Can the negative charge stay at its birth gateway?
 
-**Yes, on a tuned two-cell apparatus.** All five negative inputs have weight $3/16$ in a stationary line reached directly from the birth port. The neutral clock reads 2.99984 to 3.00019 exchange units for one retained excitation and 5.99982 to 6.00019 for two separated ones. Equal contact strengths give zero indefinitely confined weight from the same input. A change of the apparatus halves both readings.
+**Yes, on a tuned two-cell apparatus after a sharp charge reading.** All five sharp negative inputs have weight $3/16$ in a stationary line reached directly from the birth port. The coherent strict pair before a placement reading has zero weight. The neutral clock reads 2.99984 to 3.00019 exchange units for one retained excitation and 5.99982 to 6.00019 for two separated ones. Equal contact strengths give zero indefinitely confined weight from the same input. A change of the apparatus halves both readings.
 
 [Calculation and counters](gateway_pair.py) · [Exact subspaces and integer error bounds](test_gateway_pair.py) · [Earlier one-cell exclusion](../compact_selection/README.md) · [Source readings](../catalogue_balance/README.md)
 
@@ -86,6 +86,14 @@ $$
 For each cell let $P$ be the eigenprojector at the chosen line, restricted to its three mouths with the source first. A vector in that eigenspace with prescribed mouth readings $(1,0,0)$ has minimum squared norm $(P^{-1})_{11}$, by orthogonal projection onto the three projected port vectors. The reciprocals in order are $(1-1/\sqrt5)/8,\ 3/8,\ (1+1/\sqrt5)/8$. These are positive, so each matching pair exists. The projection weight at A is the reciprocal of the **sum** of the two minimum squared norms. The [symbolic checks](test_gateway_pair.py) use the actual cell adjacency.
 
 For each tested $J_A$ and each field sign, the nine possible positive settings $J_H=(J_A r_i-\delta)/r_j$ are distinct. Only the middle-to-middle match has a rational gain. At the selected settings no other confined energy is accessible at the birth. With a continuously tunable apparatus the lowest line can instead be reached, for example by selecting $J_H=J_A-\delta/r_1$ with $r_1=(5-\sqrt5)/2$. The unique observed frequency on one setting does not establish a lepton family.
+
+## Does the untreated strict birth feed the line?
+
+**No.** On fresh copies of the [same five appointments](../pattern_anchor/README.md) keep both weak placements coherent, including the registered electric translations and both collar outcomes. In the dressed basis each collar gives opposite amplitudes at the two shared ports. Every confined eigenvector found above has equal amplitudes there. Their inner product vanishes. This exclusion applies to all positive internal gains, including the tuned apparatus. It concerns a launch from the two forming ports with the faces parked.
+
+The [calculation](gateway_pair.py) runs each native strict output through the full filter. At the tuned setting the probabilities for a lasting capture follow from the two entries of $w/\sqrt{48}$. A single relative sign reverses the cancellation, giving $3/8$. Copying the placement and keeping both outcomes gives $3/16$. Conditioning on the lower at A alone gives the same $3/16$ per retained input. These preparations have different implications for a spontaneous formation.
+
+On separate copies let the coherent pair experience one free field step before a terminal projection onto the same dressed shape. A relative phase scan varies the projection probability between $3(1-V)/16$ and $3(1+V)/16$. Indeed the gateway amplitudes each have squared overlap $3/16$ with the tested shape and their interference is reduced by the [field visibility](../pattern_anchor/pattern.py). On the lead the lower endpoint lies between 0.00218 and 0.00316. On footprint 79044831427069 with 36 and 18 corners it lies between 0.00050 and 0.00185. The latter bound uses only the first spectral moment. This test compares the charge shape after the wait. Extending the stationary energy calculation to a coherently evolving field would need an additional proof.
 
 ## What happens when the field advances?
 
