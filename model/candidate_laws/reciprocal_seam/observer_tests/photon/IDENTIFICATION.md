@@ -1,5 +1,7 @@
 # Would an observer identify a photon in Reciprocal Seam?
 
+The face 67 send scores 0.111327 on 31 return comparisons. Two orthogonal copies with identical free propagation and no mixing would each score below 0.107231 on this camera. [What the return test rules out](../../particles/observer_census/free_modes/photon/DELAY_PAIR.md)
+
 On selected Level 202 trials, a simulated coherent array of 100 loops gives at least 91.12% probability of one quantum in the monitored field without assuming which modes arrived. The bound for one in the predicted packet alone is 83.74%. [How the collective vacuum test works](../../particles/observer_census/free_modes/photon/MATCHED.md)
 
 On the Level 202 camera, 103 seam readings predict all 340 others at each comparison. In a separate complete sphere control, a scalar wave gives two equally strong responses at the opposite receiver. [What can two equal responses establish?](../../openwave/row_29/OPPOSITE.md)
