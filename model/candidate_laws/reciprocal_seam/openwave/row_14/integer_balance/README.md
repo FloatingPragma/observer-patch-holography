@@ -1,5 +1,7 @@
 # Two moving charge groups on one integer return circuit
 
+**[Which group moves farther after a kick?](../invariant_recoil/README.md)** On the monitored Level 202 ring, compare the response to opposite kicks. At 2³² actions of a separate hand, all nine positions move farther for the positive preparation. At 2³³ they move farther for neutral. At full exposure the immediate work for a small kick has about 3.70% greater curvature for the positive group. This comparison cancels a fixed energy offset per charge. Selecting slower responses reverses the order. These guide readings do not establish a free mass ordering.
+
 **The same nine ranks can change their weak companion and still reach the far detector.** At full electric exposure the detector accepts at least 96.2% of early changes and 89.1% of late ones. The neutral group costs 0.188656 more per ring exposure. Including its companion connection reverses the difference to −0.311344. The comparison identifies the energy of the switched ring on the monitored aperture. The independent reference for free rest energy remains open.
 
 [Exploratory design](DESIGN.md) · [Calculation](check.py) · [Counters and input hashes](receipt.json) · [Checks](test_check.py) · [OW-14](../../solutions/row_14.md)

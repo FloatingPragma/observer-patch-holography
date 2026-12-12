@@ -1,5 +1,7 @@
 # Row 23 · Running coupling
 
+**[Can one visit calibrate the phase?](../row_23/pulse_scale/README.md)** Observers 52 and 56 exchange two charges for one record and then exchange them back. At 919 records, 1 and 3 compare the turn of their interference pattern with and without that visit. They subtract the offset at the first record. The reverse comparison supplies a price at record 918. The ratio gives a step per action of 0.018518518519 within 3.6 billionths under the stated tolerances. The comparison needs a visible signal and matched inputs. It keeps the one-quantum bound above 97.23% at release without using a bridge phase or assuming a known ground. The strength still shows no intrinsic onset.
+
 **[Does the coupling change across the travelling frequencies?](../row_23/price_spectrum/README.md)** On Level 1, the prices at 52–56 agree with unit relative strength at all 26 frequencies. Equal chances of reading one record early or late alone reduce apparent strength from 0.934 to 0.533 across the band. The separate electric calibration predicts all 171 appointments through record 1,103 for both charges.
 
 **[Does the free beat fix the onset?](../row_23/free_scale/README.md)** The free Level 4 bridge turns by 1/36 radian per record yet gives one terminal price for all 256 placements of a single visit. Moving two booked swaps together changes the half-response rate from 0.00858 to 0.04320 per record at a fixed unprobed return.

@@ -21,6 +21,8 @@ Read the vacancy h after the wait. Rank j, counted from zero, is at site j or j+
 
 At twice the kick both orders repeat. The least separation over both impulses, timings and all nine ranks exceeds .0061 site. Recording h before the kick makes its phase common within each retained alternative. All opposite-kick differences then vanish. The positions are ranks and a separate exchange test checks their joint signal. Tracking an individual colour through each comparison would require another measurement.
 
+For the rank ordering alone, allow an error of 10⁻⁴ radian in the phase increment per site. The norm of the change in the kicked vector is at most 4.5 times this error, so each rank difference moves by at most .00045 site. A separate appointment error of 10⁶ hand actions moves the two-line prediction by at most .00018 site since its amplitude is at most 1/2 and its frequency below 3.6 × 10⁻¹⁰. The bounds below already allow arbitrary other phases. Even adding both errors for both preparations preserves the order. These allowances concern the position comparison only.
+
 ## A charge-independent work meter
 
 On fresh copies immediately after the kick use only the exchange on one selected contact for π/2 action. Compare the probabilities that its left and right holders report the vacancy. Count every other vacancy position as zero. Write uₕ for the real three-component block of the initial even line at hole h. The two outgoing blocks for contact h to h+1, apart from a common phase, are

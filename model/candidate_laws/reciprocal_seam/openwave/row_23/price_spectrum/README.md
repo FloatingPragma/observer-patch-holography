@@ -1,5 +1,7 @@
 # Can a change of coupling hide in one of the travelling signals?
 
+**[Can one visit calibrate the phase?](../pulse_scale/README.md)** Observers 52 and 56 exchange two charges for one record and then exchange them back. At 919 records, 1 and 3 compare the turn of their interference pattern with and without that visit. They subtract the offset at the first record. The reverse comparison supplies a price at record 918. The ratio gives a step per action of 0.018518518519 within 3.6 billionths under the stated tolerances. The comparison needs a visible signal and matched inputs. It keeps the one-quantum bound above 97.23% at release without using a bridge phase or assuming a known ground. The strength still shows no intrinsic onset.
+
 **A remote observer can separate all 26 frequencies of this sphere.** Two kinds of charge report the same strength at every one. Keep the same charges and randomly read one record early or late, and the apparent strength drops from 0.934 to 0.533 across the band. Even the agreement of three sources and two probes can survive a timing error.
 
 [Design](DESIGN.md) · [Observer records](records.json) · [Line results](comparison.json) · [Proof and limits](PROOF.md) · [Scalar lemmas in Lean](Address.lean)

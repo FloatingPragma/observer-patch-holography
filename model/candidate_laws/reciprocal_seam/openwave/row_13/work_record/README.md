@@ -1,5 +1,7 @@
 # How much can the controller remember about the work?
 
+**[Can the meter power the split by itself?](energy_reference/README.md)** A two-level meter can balance average work with an outside drive. Make it the only power supply and conserve the full energy distribution. At the same split rate, 4.5126% of signalled trials, the score can reach at most 5.021078. For the 63 selected routes even a supply with up to 1.762 available above its floor limits the score to 6.975078. Both ceilings lie below seven. A stronger supply might still reproduce the score. The calculation assumes a fixed inventory, the same detector and no other energy source.
+
 **For either release, no separated placement scores above seven if all
 interfering histories make the same net change in sharp field work.**
 This holds for any finite number of full exchanges and free waits, even

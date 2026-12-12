@@ -1,5 +1,7 @@
 # Can electric listeners count one travelling excitation?
 
+**[Can the listeners guess one hidden sign?](single/README.md)** On each successful release, 26 pairs share one electric reading each. A reference owner names a direction and withholds the sign until they guess. The detector is the same for every direction. At waits 150 and 1,024 the specified source predicts over 73.16% correct for every direction. Even the earlier count alone gives over 57.4% with the calibrated detector. The reference bias alone gives at most 53.13%. Recording the launch position brings the predicted score below 50.26% at 150. Only 0.07337% of preparations pass both checks.
+
 **Yes on a successful release.** On a complete Level 1 sphere, 26 pairs of observers compare electric readings with a reference kept at the source. Their records put more than **97.23%** of successful preparations in the specified travelling one-quantum signal entangled with that reference, with all other radiative modes empty. Without the separate phase calibration the lower bound still exceeds **70.06%**. A device that reads the input and sends a replacement can reach at most 50% without another entangled channel.
 
 [Design and pilot disclosure](DESIGN.md) · [Measurements](readings.json) · [Estimator](count.py) · [Bounds](result.json) · [Proof](PROOF.md) · [Scalar steps in Lean](Count.lean) · [Price comparison](price-check.json)
