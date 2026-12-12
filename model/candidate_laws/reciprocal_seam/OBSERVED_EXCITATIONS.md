@@ -1,5 +1,7 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+**[28 · Which signs cover a sky?](openwave/row_28/record_ball/recovery/ports/README.md)** Observer 0 can compare twelve colour directions with a second stock. The twenty faces cover once. Weak returns give seven covers on shorter arcs. A [separate colour reference](openwave/row_28/record_ball/recovery/reference/README.md) recovers the retained fraction 5/8 from two transition rates.
+
 ## What can one receiver check before the source restarts?
 
 [Simulated comparisons and controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)

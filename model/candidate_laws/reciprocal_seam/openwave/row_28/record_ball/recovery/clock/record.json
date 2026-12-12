@@ -1,0 +1,100 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "recovery_sha256": "d76810e4911ddd95ade5c162d046743acd5cb7defc2e3e53f3ceeea71cb80052",
+  "beat_sha256": "ef707f4eaa343fd4075f03602d98a31f166b98ffa9d2860cd5f7e1a7d1265b27",
+  "archive_sha256": "fa08cff6ee2dd6a22ed9086dc2cc184f4b7b45497cc792c82c808c691f2b9056",
+  "observer_0": 1597151118,
+  "archived": {
+    "owner": 1597151106,
+    "contact": 1597151107,
+    "exposure": [
+      97,
+      181
+    ],
+    "clicks": [
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  "simulated": {
+    "first_half": {
+      "u": "5/16",
+      "v": [
+        "0",
+        "0",
+        "-3/16"
+      ],
+      "p": "1/2",
+      "q": "1/8"
+    },
+    "second_half": {
+      "u": "7/16",
+      "v": [
+        "0",
+        "0",
+        "-1/16"
+      ],
+      "p": "1/2",
+      "q": "3/8"
+    },
+    "expansion": {
+      "u": "3/4",
+      "v": [
+        "1/8",
+        "0",
+        "0"
+      ],
+      "p": "7/8",
+      "q": "5/8"
+    },
+    "transverse": {
+      "u": "1/8",
+      "v": [
+        "1/24",
+        "1/24",
+        "0"
+      ],
+      "p": "(3+sqrt(2))/24",
+      "q": "(3-sqrt(2))/24"
+    }
+  },
+  "energy_levels_a_b": [
+    [
+      0,
+      0
+    ],
+    [
+      5,
+      -1
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      5,
+      1
+    ]
+  ],
+  "signed_gaps_including_zero": 13,
+  "lower_bounds": {
+    "1": {
+      "residual_lower_pi_over_six": 0.23606,
+      "phase_chord_lower": 0.07868
+    },
+    "97": {
+      "residual_lower_pi_over_six": 0.1014,
+      "phase_chord_lower": 0.0338
+    },
+    "181": {
+      "residual_lower_pi_over_six": 0.13584,
+      "phase_chord_lower": 0.04528
+    }
+  }
+}

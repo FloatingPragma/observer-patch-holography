@@ -1,5 +1,7 @@
 # A uniform colour beat with a varying hand signal
 
+The [three-frequency test](../recovery/clock/README.md) uses these two booked exposure counts. It grants the hand every cell transition.
+
 **Observer 0 can predict the next colour reading and the other hand's signal from three local signs.** The pair advances by π/6 in phase each time. Its normalized hand signal rises from zero to one. That signal measures how fast a population is changing per unit of booked exchange exposure. Interpreting it as a proper clock ratio needs an independent comparison.
 
 [Recorded comparison](record.json) · [Calculation](measure.py) · [Controls](test_beat.py) · [Archive extract](archive.json)
