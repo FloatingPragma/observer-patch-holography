@@ -1,6 +1,6 @@
 # Fixed-volume gravity test at observer 13
 
-**Partial on Reciprocal Seam · Expected 🚧.** The opening balances the conserved field quadratic but costs 0.00549729 units on the calibrated mode clock. Reversing two exposures reverses the effect on a neutral group. Free inverse-square attraction with unfitted G remains open. Establish a common inverse-square acceleration of freely moving masses independent of the marker controls. Derive G without fitting.
+**Partial on Reciprocal Seam · Expected 🚧.** The opening balances the conserved field quadratic but costs 0.00549729 units on the calibrated mode clock. A separate emitter gives a 3.496-fold change of inverse-square impulse strength at equal outgoing work. Free inverse-square attraction with unfitted G remains open. Establish a common inverse-square acceleration of freely moving masses independent of the marker controls. Derive G without fitting.
 
 [Seven phase readings](../row_26/catalogue_source/opening/dilation/NOTE.md) constrain the response to a virtual change of face weights. [A comparison at one reference](../row_26/catalogue_source/stress/NOTE.md) varies mean work with slope 35/816 while every unlabelled radiative reading stays fixed. A full [neutral group](../row_26/catalogue_source/mobility/NOTE.md) can change address. All tested mean ranges from home grow.
 

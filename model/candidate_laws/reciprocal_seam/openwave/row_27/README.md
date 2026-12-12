@@ -1,6 +1,6 @@
 # Can a switched source delay or deflect another observer’s signal?
 
-**Partial on Reciprocal Seam · Expected 🚧.** Four paths cancel independent station filters. Local stock counts then predict the entire change, and a signal bypassing the stocks reaches both listeners unchanged. A gravitational clock shift or delay and bending remain open. Separate material timing and scattering from a gravitational delay or clock shift and light bending on one measured geometry.
+**Partial on Reciprocal Seam · Expected 🚧.** Four paths to two Level 202 receivers cancel independent station filters. Local stock counts then predict the entire change, and a signal bypassing the stocks reaches both listeners unchanged. A gravitational clock shift or delay and bending remain open. Separate material timing and scattering from a gravitational delay or clock shift and light bending on one measured geometry.
 
 The [two senders and two listeners](../row_27/catalogue_link/geometry/NOTE.md) use the same opening. Even the changed four-path signal left after comparing station filters follows from the local material response. A signed combination that bypasses the response gives an unchanged mean at both receivers for every later free count.
 

@@ -4,6 +4,10 @@
 
 **[Can two contacts at a time verify the joint colour signal?](openwave/row_13/colour_selection/collisions/README.md)** After the three odd reports, ask each of two contacts which colour is missing. The joint signal predicts they always name different colours. Four questions in two calibrated settings suffice at exact precision. Every three-question choice leaves alternatives. All 192 lookalikes from the reference test sometimes name the same colour. Repeating one setting under different names can hide these matches. Ordinary repairs alone preserve every independent colour input. This test checks the supplied preparation.
 
+## Where does the pulse energy come from?
+
+On the [Level 202 opening](openwave/row_26/catalogue_source/opening/NOTE.md) at 1360241572 and 1360241575, two local phases separate a transfer from its net change of mean field work. One prepared triple of colours balances the mean conserved field quadratic exactly. The [mode clock](openwave/row_26/catalogue_source/opening/dilation/NOTE.md) reads 0.00549729 more units of work per attempt. [Another pair](openwave/row_27/catalogue_link/opening/NOTE.md) detects the same outgoing pulse with a negative, zero or positive change in the field quadratic. The contacts come from the archive. These readings are calculated on new preparations.
+
 ## Can one station identify a charge split?
 
 In a [Level 1 follow-up](openwave/row_01/distant_moments/README.md) pair 52–56 recover the first four moments of each of three opening currents without sorting outcomes. In exact arithmetic every positive-weight current must be zero or the same full step. The assigned shifts enter at the source. The [material grouping signs](openwave/row_01/common_shift/README.md) alone allow quarters. In contrast, a [short isolated move](openwave/row_01/short_exits/README.md) preserving the colour sites would force a neutral product. The recorded examples use bookings without an independent isolation certificate.
