@@ -4,6 +4,8 @@
 
 [Can light weigh the single?](light_balance/README.md) On a three-face apparatus, two changes in light frequency predict a delivery cost of 1/28 of a field energy unit. A separate calculation agrees. The original double gives the same readings. The light can gain energy even as the charge goes uphill, so a recoil balance must include the work of the pulses.
 
+With a [weak singlet in the receiver](dressed_charge/WEAK_ORBITAL.md), the same delivery gives a weak doublet and the two angular signs. A [filled arm with alternating supports](dressed_charge/WEAK_BLANK.md) cannot provide a stationary singlet. A [cyclic work test](dressed_charge/ORBITAL_WORK.md) rules out a passive ground preparation on the two original lines.
+
 With [both chambers open](dressed_charge/ORBITAL_PASSAGE.md), A receives a joint signal from B without a programmed return. Equalizing two electric prices cuts the number of accessible components from eight to at most four. The work of opposite pulses rules out a common free recoil reading on the lower line.
 
 The [local current meter](dressed_charge/ORBITAL_CURRENT.md) on the same two lines separates their angular responses. In the hemisphere test all the push work goes to other lines. The retained charged signal has no change of motion.

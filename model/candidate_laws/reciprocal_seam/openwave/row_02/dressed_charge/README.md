@@ -1,5 +1,9 @@
 # What the observer's scale reads with the electric field attached
 
+[A lower added to a weak singlet](WEAK_ORBITAL.md) gives a weak doublet with both angular signs. Its lowest selected line costs 0.41874 to 0.41899 exchange units relative to leaving the lower at A. A quartet at the same price fails the weak comparison.
+
+The [cyclic drive](ORBITAL_WORK.md) extracts work from every preparation on the original two charged lines. On a different [filled reference](WEAK_BLANK.md), the alternating electric supports exclude a stationary weak singlet at any price.
+
 [A and B open all five contacts](ORBITAL_PASSAGE.md). The full eight-dimensional signal can cross. At the selected wait A accepts about 0.44% of launches. The stationary label changes on about 4.94% of arrivals. A single bridge blocks the passage at every wait.
 
 [Thirty local current readings](ORBITAL_CURRENT.md) recover both angular signs of the joint excitation. They give opposite initial responses on the two lines. A hemisphere kick puts one quarter of the probability outside the selected space. This part takes all the work.
