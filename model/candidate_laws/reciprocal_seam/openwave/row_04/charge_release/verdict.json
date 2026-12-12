@@ -1,0 +1,40 @@
+{
+  "source_sha256": "51e299602c480acfa15326444e2b8c3bb5eda1a517088ad8f37460961f5fde08",
+  "contacts": [
+    52,
+    56
+  ],
+  "settings": 1353,
+  "first": 177,
+  "last": 262094,
+  "phase_error": 1e-12,
+  "moment_error": 1e-06,
+  "residual": 1e-08,
+  "filter_caps": [
+    67,
+    21
+  ],
+  "measurements": {
+    "compensated": {
+      "witness": 0.01421325,
+      "trace": 0.01892058,
+      "trace_upper": 0.0190958,
+      "error": 0.0005587,
+      "lower": 0.0136545
+    },
+    "marked": {
+      "witness": -0.0001121,
+      "trace": 0.00028405,
+      "trace_upper": 0.0004486,
+      "error": 0.0005247,
+      "lower": -0.0006368
+    },
+    "raw": {
+      "witness": 0.01152151,
+      "trace": 0.01543127,
+      "trace_upper": 0.0156045,
+      "error": 0.0005523,
+      "lower": 0.0109692
+    }
+  }
+}

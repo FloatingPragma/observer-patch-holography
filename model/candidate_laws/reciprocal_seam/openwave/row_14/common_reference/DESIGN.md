@@ -1,0 +1,9 @@
+# A common reference for two charge classes
+
+The [one-record comparison](../transfer_clock/README.md) rules out an outside price independent of the nine. Its measured shift has a specific dependence on the nine charges and the chosen path. Test whether the mixed response of two *independently calibrated* dipoles fixes the complete interaction, including the effect of moving the outside charge, once the freely circulating field is removed. A change of instrument must keep the same group and inventory at the time of each test.
+
+Exploratory follow-up. The carrier placements, prior detector and charge means are known. A numerical pilot suggested a positive contrast on both camera layouts. Before certifying it, keep the following three distinctions.
+
+1. Use the actual ten-site releases, both layouts and all three probe addresses. Retain the full joint charge distribution. Compare the one-record clock with the reading predicted by a blank track. A mean-only replacement and a change of probe are controls.
+2. Derive the instrument's response on every admissible completion of the Level 202 camera. Check first whether the nine local contacts alone settle the sign, then bound the value with the connected surveyed graph. Compare directly on both complete Level 1 layouts with the [separate local response test](../../row_13/local_response/README.md). Keep these different preparations separate. Include finite clock counts, the largest residual bias and the effect of reading before propagation. An extra closed electric pulse should change field work and leave the measured difference intact.
+3. Test what, if anything, fixes a charge-dependent zero after subtraction. Exhibit two accounts with predictable opposite signs and identical whole readings if possible. An interaction reading, a preparation price and a free rest mass require separate identification.

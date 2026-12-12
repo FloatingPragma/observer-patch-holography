@@ -1,0 +1,137 @@
+{
+  "records_sha256": "c407358103f44c7a6a56d02dd01f1ef15745d886a0a0c08647869df16396d4c7",
+  "free_radians_per_record": 0.0277777778,
+  "max_clock_error": 1.205e-09,
+  "rates_per_record": [
+    "0",
+    "1/128",
+    "1/64",
+    "1/36",
+    "1/32",
+    "1/24",
+    "1/16"
+  ],
+  "price_unit": 1000000000000,
+  "comparisons": [
+    {
+      "after": null,
+      "unprobed": [
+        0,
+        132547124870,
+        150582475833
+      ],
+      "signed_wait": 260,
+      "distinct_single": 1,
+      "normalized_response": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "half_per_record": null,
+      "phase_adjacent": 0.111111111,
+      "phase_separated": 0.111111111,
+      "max_contrast_error": 2.475e-09,
+      "max_response_error": 4.06e-10
+    },
+    {
+      "after": 0,
+      "unprobed": [
+        0,
+        166152792378,
+        92573552376
+      ],
+      "signed_wait": 4,
+      "distinct_single": 2,
+      "normalized_response": [
+        0.0,
+        -0.462117157,
+        -0.761594156,
+        -0.94445565,
+        -0.96402758,
+        -0.990390494,
+        -0.999329299
+      ],
+      "half_per_record": 0.0085829085,
+      "phase_adjacent": -0.111111111,
+      "phase_separated": 0.0,
+      "max_contrast_error": 7.3e-11,
+      "max_response_error": 3.52e-10
+    },
+    {
+      "after": 32,
+      "unprobed": [
+        0,
+        166152792378,
+        92573552376
+      ],
+      "signed_wait": 4,
+      "distinct_single": 2,
+      "normalized_response": [
+        0.0,
+        -0.138697987,
+        -0.068460866,
+        0.200610384,
+        0.277474631,
+        0.475338762,
+        0.729420203
+      ],
+      "half_per_record": 0.0431979246,
+      "phase_adjacent": 0.111111111,
+      "phase_separated": 0.0,
+      "max_contrast_error": 5.6e-11,
+      "max_response_error": 3.52e-10
+    },
+    {
+      "after": 64,
+      "unprobed": [
+        0,
+        166152792378,
+        92573552376
+      ],
+      "signed_wait": 4,
+      "distinct_single": 2,
+      "normalized_response": [
+        0.0,
+        0.113181116,
+        0.351945726,
+        0.671361104,
+        0.734197771,
+        0.861700799,
+        0.963381006
+      ],
+      "half_per_record": 0.0205774671,
+      "phase_adjacent": 0.111111111,
+      "phase_separated": 0.0,
+      "max_contrast_error": 5.6e-11,
+      "max_response_error": 3.52e-10
+    },
+    {
+      "after": 128,
+      "unprobed": [
+        0,
+        166152792378,
+        92573552376
+      ],
+      "signed_wait": 4,
+      "distinct_single": 2,
+      "normalized_response": [
+        0.0,
+        0.462117157,
+        0.761594156,
+        0.94445565,
+        0.96402758,
+        0.990390494,
+        0.999329299
+      ],
+      "half_per_record": 0.0085829085,
+      "phase_adjacent": 0.111111111,
+      "phase_separated": 0.0,
+      "max_contrast_error": 5.6e-11,
+      "max_response_error": 3.52e-10
+    }
+  ]
+}

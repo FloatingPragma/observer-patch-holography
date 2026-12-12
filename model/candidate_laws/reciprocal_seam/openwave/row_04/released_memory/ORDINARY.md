@@ -53,6 +53,16 @@ The second inequality forces θ<1/2 and excludes high-gain phase aliases. Over t
 
 At θ=0.09 the left exceeds the right by 0.000011476104 and increases thereafter. Thus θ<0.09. At each contact and every wait, loss is at most 2G, giving S > 1 − 0.09 × 0.614 = 0.94474 with both reports. The [Lean proof](Single.lean) starts from the optical reading and rational chart moments. A changed gain that quadruples θ gives first contrast 0.92649 and fails. Removing mutual phases gives 0.99163 and passes. The first count cannot establish that other messages are necessary. The later records do that. With the gain unknown, zero positive waits cannot suffice because changing it preserves all zero-wait readings.
 
+## When the background phase is unknown
+
+The one-count estimate above assumes the reference phase. In the [absolute electric preparation](../charge_release/PROOF.md), the first phase at a stationary seam with gradient E is θ(1 + 2E/3). A changed-gain control with the nine balancing charges on 8, 9 and 12 through 18 has E = −1.94604644 at 1–3. Multiplying the common scale by 3/2 gives θ = 1/8, yet the contrast 0.99194369 passes the one-count threshold. This exploratory counterexample defeats the extension of θ < 0.09 to unknown backgrounds. It does not by itself show a failure of 0.94 retention.
+
+Measure both quadratures on matched copies of the ordinary input at the same first wait. The preceding count bank gives (0.99162601, 0.08285738) and the new balanced preparation gives (0.99266254, −0.06932266). Each length exceeds 0.9950. Deduct 0.0004 in length, allowing 0.0003 for the joint count error above and 0.0001 for assumed systematic error. This requires a stable common phase, calibrated orthogonal settings and unchanged amplitude law. With v the true length, the unknown angle cancels.
+
+    v = exp(−tθ) ≥ 0.9946,     v(1+tθ) ≤ 1,     t ≥ 0.05468.
+
+Thus θ < 0.1. At every pair and wait the chart gives G ≤ 0.614θ and loss ≤ 2G. Consequently S ≥ (1 + (1−G)²)/2 > 0.94048. The [Lean implication](../charge_release/Calibration.lean) and [count test](../charge_release/test_release.py) use the same units. This is recoverability with both reports and an appropriate phase correction at each wait. The two readings do not predict the later phase frame.
+
 ## Why the phase has no independent distant reader
 
 For any compatible pair of terminal measurements take an endpoint's guess j of the sharp word and a remote observer's result k. The joint effects on the input have diagonal entries p(j,k|0), p(j,k|1). Positivity limits their off-diagonal magnitudes to the geometric means. For opposite phase inputs the total variation distance of the remote distributions is at most the sum of these magnitudes. Cauchy–Schwarz first sums over k at fixed j, then pairs the correct with incorrect probabilities for j=0,1. With equal-prior endpoint success p, the distance is at most 2√(p(1−p)), giving remote guessing success at most
