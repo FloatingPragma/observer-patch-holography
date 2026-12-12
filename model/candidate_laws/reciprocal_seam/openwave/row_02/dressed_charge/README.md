@@ -1,5 +1,13 @@
 # What the observer's scale reads with the electric field attached
 
+[Move the negative line with its private comparison](WEAK_STEP.md) by alternating two slot pairs. Independent phase and push experiments predict the transfer on that aperture.
+
+[Test a single contact](WEAK_HOPPING.md) where the charge moves and the private reference remains in the neutral residue.
+
+[Remove the placement selection](WEAK_INVENTORY.md) and use only negative charge in the current probe. A phase applied to the neutral preparation opens a lower two-input line.
+
+[Exchange two accepted packets](WEAK_INTERCHANGE.md) and reverse their polarizations. The matched swap gives plus. A chart turn can imitate a minus for a single input.
+
 [Deliver a private input into the net negative line](WEAK_RAIL.md) and read its work and angular correlations together. Recording the input slot removes the correlation violation while the work remains unchanged.
 
 [A receiver with one negative charge in total](WEAK_COLOUR.md) finds a line at 2.2059 to 2.2179 exchange units above its neutral colour singlet. A lower peak survives averaging the placement of the negative single.

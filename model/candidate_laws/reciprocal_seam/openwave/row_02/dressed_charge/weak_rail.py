@@ -113,12 +113,13 @@ def joint(marked):
 
 def correlations(rng, n, marked):
     # All accepted pairs receive settings. No probe sign can be discarded.
-    draws = rng.multinomial(n, (joint(marked)/6).ravel()).reshape(3, 2, 2, 2)
+    # Fix the sampling grid across BLAS versions. Include its error in each mean.
+    draws = rng.multinomial(n, np.round(joint(marked)/6, 12).ravel()).reshape(3, 2, 2, 2)
     totals = draws.sum(axis=(2, 3))
     assert np.all(totals > 0) and totals.sum() == n
     mean = 2*np.trace(draws, axis1=2, axis2=3)[:2]/totals[:2]-1
     score = mean.sum()-2*mean[1, 1]
-    error = np.sqrt(2*log(128/.01)/totals[:2]).sum()
+    error = np.sqrt(2*log(128/.01)/totals[:2]).sum()+4e-10
     return dict(pairs=draws.tolist(), score=bracket(score, error))
 
 
@@ -127,7 +128,7 @@ def least_rate(pairs, lower):
     rows = np.asarray(pairs).sum(axis=(1, 3))
     n = rows.sum(axis=1)
     mean = 2*rows[:, 0]/n-1
-    limit = np.linalg.norm(np.abs(mean)+np.sqrt(2*log(128/.01)/n))
+    limit = np.linalg.norm(np.abs(mean)+np.sqrt(2*log(128/.01)/n)+1e-10)
     return float(np.floor(1e8*lower*max(0., 1-limit))/1e8)
 
 
