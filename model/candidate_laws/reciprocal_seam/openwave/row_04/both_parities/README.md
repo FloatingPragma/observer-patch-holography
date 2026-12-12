@@ -1,5 +1,7 @@
 # Can one ordinary opening test every radiation line?
 
+**[Can two source signs cover the silent address?](ADDRESSES.md)** Reverse the second opening privately and compare one sign at each source. A location silent in one preparation emits in the other. With the same flight process, exact work and fixed charge locations, two perfect signs fix the radiation and relative phases on all four outcomes. Revealing the starting side lets a controller evade both tests.
+
 **Yes, on each active movement record, with exact work conservation and an exact return.** The two source pairs need only their ordinary opening on vacuum. Owners 52 and 56 ask whether undoing the predicted radiation leaves any counts. A perfect comparison would fix the phase response on *every finite occupation*, even for a process leaving extra records. This is a conditional theorem. Finite sensitivity loses this reach.
 
 **On 98,304 simulated trials** with a private stopping count there were **zero** failures in the free process and **3,415** with a work-preserving phase change that keeps all individual line counts unchanged. A second test with timed pulses now detects two quanta being replaced by one. It can still miss a phase affecting three distinct lines. The ordinary test sees that too.
