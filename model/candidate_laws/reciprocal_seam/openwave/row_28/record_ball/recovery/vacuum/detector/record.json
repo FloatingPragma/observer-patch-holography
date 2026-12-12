@@ -1,0 +1,175 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "path": [
+    1597151118,
+    1597151106,
+    1597150785,
+    1597150787
+  ],
+  "vacuum_sha256": "c5370f1e505dbca7e9ca33ac4743c9cb24c0437bd86b4519d3d7315f226815dd",
+  "steps_unit": "pi divided by the second entry",
+  "dark": [
+    {
+      "prefix": [],
+      "steps": [
+        [
+          "j",
+          3
+        ]
+      ],
+      "turns": 0,
+      "active_before": 0.6666666667,
+      "conditional_rejected": "3/8",
+      "signed_sums": [
+        0.0,
+        0.0,
+        0.375
+      ],
+      "both_rejected_and_order_01": "0"
+    },
+    {
+      "prefix": [],
+      "steps": [
+        [
+          "j",
+          3
+        ]
+      ],
+      "turns": 2,
+      "active_before": 0.6666666667,
+      "conditional_rejected": "3/8",
+      "signed_sums": [
+        0.0,
+        0.0,
+        -0.375
+      ],
+      "both_rejected_and_order_01": "0"
+    },
+    {
+      "prefix": [],
+      "steps": [
+        [
+          "j",
+          3
+        ]
+      ],
+      "turns": 1,
+      "active_before": 0.6666666667,
+      "conditional_rejected": "3/8",
+      "signed_sums": [
+        0.375,
+        0.0,
+        0.0
+      ],
+      "both_rejected_and_order_01": "0"
+    }
+  ],
+  "bright": {
+    "prefix": [],
+    "steps": [
+      [
+        "j",
+        3
+      ],
+      [
+        "b",
+        3
+      ]
+    ],
+    "turns": 0,
+    "active_before": 0.6666666667,
+    "conditional_rejected": "3/4",
+    "signed_sums": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "both_rejected_and_order_01": "9/64"
+  },
+  "certificate": {
+    "rank": 15,
+    "least_positive_eigenvalue": "9/64 - 9*sqrt(2)/128",
+    "omitted_zero_alternative_clicks": [
+      "3/32",
+      "3/32",
+      "9/128"
+    ]
+  },
+  "held": {
+    "unequal": {
+      "prefix": [],
+      "steps": [
+        [
+          "j",
+          3
+        ],
+        [
+          "b",
+          6
+        ]
+      ],
+      "turns": 0,
+      "active_before": 0.6666666667,
+      "conditional_rejected": "1/2",
+      "signed_sums": [
+        0.0,
+        0.0,
+        0.25
+      ],
+      "both_rejected_and_order_01": "3/64"
+    },
+    "equal": {
+      "prefix": [],
+      "steps": [
+        [
+          "j",
+          4
+        ],
+        [
+          "b",
+          4
+        ]
+      ],
+      "turns": 0,
+      "active_before": 0.6666666667,
+      "conditional_rejected": "1/2",
+      "signed_sums": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "both_rejected_and_order_01": "1/16"
+    },
+    "stationary": {
+      "prefix": [
+        [
+          "j",
+          3
+        ]
+      ],
+      "steps": [
+        [
+          "j",
+          4
+        ],
+        [
+          "b",
+          4
+        ]
+      ],
+      "turns": 0,
+      "active_before": 0.4166666667,
+      "conditional_rejected": "1/2",
+      "signed_sums": [
+        0.0,
+        0.0,
+        -0.3
+      ],
+      "both_rejected_and_order_01": "1/25"
+    }
+  }
+}

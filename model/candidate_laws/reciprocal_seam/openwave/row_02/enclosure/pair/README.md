@@ -4,6 +4,8 @@
 
 [Readings](readings.json) · [Experiment](measure.py) · [Collider replay](meter.mjs) · [Independent checks](test_pair.py) · [Finite identities](Pair.lean) · [First single and its partner](../star/README.md)
 
+[Four positions of the other negative single](RADIAL.md) isolate the central field contribution without an isolated trial. Six measured voltage differences reduce the mean 67/216 to 1/12. Two possible material prices agree on every total for these ten stocks and differ by 1/3 on the lower alone.
+
 ## The observation
 
 Level 202, release 20261203-electric-seams-v1, run level202-r7904, manifest SHA-256 c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac. Use the last four digits after 155377. The loop goes through 7120, 7123, 7122, 7041, 7043 and 7040. Retain 7120–6928–6931, 7122–7134 and 7041–7052. The [checked block](measure.py) supplies all ten endpoints, links and sharp load and charge readings. Observer 7120 has just received the lower outcome of a split. Observer 7122 also has a lower. All sites have single load. Different labels giving the same colour charge are grouped.

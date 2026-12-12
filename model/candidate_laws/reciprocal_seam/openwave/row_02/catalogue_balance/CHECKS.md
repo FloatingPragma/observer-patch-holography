@@ -12,6 +12,7 @@ The common electric release is `20261203-electric-seams-v1`. Each link gives the
 
 | Measurement | Result | Scope |
 |---|---|---|
+| [Four companion placements](../enclosure/pair/RADIAL.md) | The electrical lower and upper bounds coincide at 1/12 | Two nonnegative accounting rules tie on total material and give different single prices. |
 | [Screened charge](../enclosure/star/README.md) and [pair](../enclosure/pair/README.md) | Stationary field work 1/12, separated 1/6, close 5/24 | Three compensating neighbours enter each separated reading. Replacing a single with a double is invisible electrically. |
 | [Known field increment](../enclosure/README.md) and [two outside clocks](../enclosure/clocks/README.md) | Both clocks resolve a pilot. Neither changes with an increment of 1/9 | The unaltered records rule out the required nonzero gain on these probes. |
 | [Matched deliveries](../thermal_reference/current/README.md) and [supplier subtraction](../thermal_reference/current/boundary/README.md) | A fixed donor gives a common 7/24 across twenty placements under one allocation | With two other donors the receiver intervals miss by at least 11/196. |

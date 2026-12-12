@@ -1,5 +1,7 @@
 # Do twelve port readings cover one sky?
 
+[Five detector bins](marker/README.md) use the colour signs to locate a pulse on two local contacts. The [booking and pulse comparison](turn/README.md) separates two fixed sky drawings and checks what happens under a common rotation.
+
 **The colour signs at observer 0 cover a unit sky once. The weak comparison of the same port pairs covers it seven times** if each face uses the shorter great-circle arcs. Even changing the interpolation cannot give a one-to-one weak sky while respecting the fivefold turn about one port. This tests two readings of a local cell. Relating its twenty angular faces to the twenty root regions of the physical screen requires an independent comparison.
 
 [Question](DESIGN.md) · [Signed counts and 66 echoes](record.json) · [Reader](read.py) · [Controls](test_ports.py) · [Scalar arithmetic](Ports.lean)

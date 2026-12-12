@@ -1,5 +1,7 @@
 # Can three shared directions tell a shell from a horizon?
 
+[Three full returns](../record_ball/recovery/ports/turn/README.md) also exclude the proposed transport on three positive disjoint regions with curved boundaries on a round sphere. The gateway labels tolerate every positive shell lapse through one.
+
 A [travelling gyroscope](../gyro/README.md) could supply an independent comparison on a supported sphere. Two speeds suffice. The Level 202 two-colour transport fails the full family of delayed laps even allowing unrecorded whole turns.
 
 **A calibrated spatial comparison can.** Three observers seen from the

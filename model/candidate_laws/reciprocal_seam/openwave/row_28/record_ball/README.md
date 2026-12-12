@@ -1,5 +1,7 @@
 # A round geometry from three comparisons of colour records
 
+A [fixed detector](recovery/vacuum/detector/README.md) determines the whole local statistical interval up to scale. A [clock comparison](recovery/vacuum/README.md) gives an independent route if the same observers measure physical light and duration on this chart. [Two pulse readings](recovery/ports/turn/README.md) test the sky assignment.
+
 [A third colour](recovery/reference/README.md) recovers a fraction from transition counts. [Twelve settings](recovery/ports/README.md) give one angular cover. A [proper area](recovery/screen/README.md) and a [running clock](recovery/clock/README.md) need separate tests.
 
 [Successive sign reports](recovery/README.md) also give the expanding form of this geometry. A second comparison distinguishes a limit on balanced returns from loss of electrical contact.

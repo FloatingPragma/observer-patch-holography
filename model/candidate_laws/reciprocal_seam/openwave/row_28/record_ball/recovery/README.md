@@ -1,5 +1,7 @@
 # Can observer 0 recover a balanced report?
 
+[Four detector comparisons](vacuum/detector/README.md) force the interval for a fixed reader on two flagged copies. [Four clock ratios](vacuum/README.md) suffice under a different set of hypotheses. Both require the link to physical light and an independently measured duration.
+
 A [third colour](reference/README.md) recovers the missing weight on a larger comparison algebra. [One running hand](clock/README.md) fails the simultaneous phase test. The [twelve-port preparation](ports/README.md) gives a single angular cover, compatible with [two different address drawings](screen/README.md).
 
 **There is a sharp boundary for recovering three balanced signs. A message can still arrive.** On the Level 202 colour comparison, the partner can restore balance on at most 1/4 of the original attempts after one specified result. The other result, on 3/8 of attempts, permits no positive balanced return. A later switch that affects only those 3/8 changes observer 0's first electric mean by 1/6.
