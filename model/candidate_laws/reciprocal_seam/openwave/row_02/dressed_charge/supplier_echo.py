@@ -40,9 +40,10 @@ def incompatible_gaps(residual, tap):
     return abs(tap) not in {x, y, x + y, abs(x - y)}
 
 
-def visibility_bounds(q1, q2):
-    """One-step c4 and c5 field overlap from two moments, with squared kick 18."""
-    m, s = F(q1, 18), F(4*q1-q2, 18)
+def visibility_bounds(q1, q2, *, kick_squared=18):
+    """One-step c4 and c5 field overlap from two moments of a nonzero kick."""
+    require(kick_squared > 0, "Zero field kick")
+    m, s = F(q1, kick_squared), F(4*q1-q2, kick_squared)
     require(0 < m < 1 and m*m <= s < m, "Invalid spectral moments")
     a, b = (m-s)/(1-m), s/m
 
@@ -51,20 +52,20 @@ def visibility_bounds(q1, q2):
 
     low = m/b * f(b)
     high = ((1-m)*f(a) + (m-a)*f(F(1))) / (1-a)
-    return exp(-high/12), exp(-low/12)
+    return exp(-high*kick_squared/216), exp(-low*kick_squared/216)
 
 
-def rim_forms(chart):
+def rim_forms(chart, kicks=(3, -3)):
     """Audit the two moments using only the complete rims touched at launch."""
     links = list(zip(chart["left"], chart["right"], strict=True))
     require(links[:2] == [(0, 5), (7, 0)], "Different source orientations")
     turn = {0: 0, 5: 0, 7: 0}
-    for (left, right), kick in zip(links[:2], (3, -3), strict=True):
+    for (left, right), kick in zip(links[:2], kicks, strict=True):
         turn[left] += kick
         turn[right] -= kick
     require(all(chart["corners"][i] == 6 for i in turn), "Different face areas")
     r = [F(turn.get(j, 0) - turn.get(i, 0), 9) for i, j in links]
-    q = local_form((0, 0), r[:2])
+    q = -sum(d*v for d, v in zip(kicks, r[:2], strict=True))
     return q, 4*q - sum(x*x for x in r)
 
 
@@ -82,7 +83,7 @@ def invert(first, second):
     return (s*c - t*b) / det, (h*t - k*s) / det
 
 
-def check():
+def check(*, single_bridge=False):
     run = receipt(BALANCE.parents[2] / "runs/level202-r7904/manifest.json", MANIFEST)
     source = receipt(BALANCE / "supplier.json", SUPPLIER)
     taps = receipt(BALANCE / "listeners.json", LISTENERS)
@@ -138,6 +139,8 @@ def check():
             require(readings.setdefault((n, 5), r) == r, "Delayed readings disagree")
     q2 = local_form(readings[1, 5], readings[2, 5])
     require((q1, q2) == rim_forms(timed["chart"]) and q2 == F(58, 3), "Rim comparison")
+    if single_bridge:
+        return rim_forms(timed["chart"], (3, 0))
     return q1, q2
 
 

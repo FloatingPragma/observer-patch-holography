@@ -162,6 +162,41 @@ def close_pair(gate, opening, left, right, rng):
     return dict(counts=counts, field=field, energy=[price-radius, price+radius])
 
 
+def exchange_route(gate):
+    """Compile a whole-chamber interchange into signed full swaps on the two cells."""
+    _, a, h, i, j = gate
+    start, peer = a[i], 12+h[j]
+    word = compact_word(gate)
+    # Pair ports with identical coefficients. Use one shared physical seam.
+    edges = [(x+k, y+k) for k in (0, 12) for x, y in CELL_SEAMS]+[(start, peer)]
+    order = [*np.argsort(word[:12], kind="stable")]
+    targets = np.argsort(word[12:], kind="stable")+12
+    route_edges = []
+    for u, v in zip(order, targets, strict=True):
+        paths = {int(u): []}
+        queue = [int(u)]
+        for site in queue:
+            for x, y in edges:
+                if x == site or y == site:
+                    other = y if site == x else x
+                    if other not in paths:
+                        paths[other] = paths[site]+[(x, y)]
+                        queue.append(other)
+        path = paths[int(v)]
+        route_edges.extend(path+path[-2::-1])
+    return route_edges
+
+
+def field_test():
+    from . import supplier_echo
+
+    q1, q2 = supplier_echo.check(single_bridge=True)
+    lo, hi = supplier_echo.visibility_bounds(q1, q2, kick_squared=9)
+    return dict(visibility=[lo, hi], minimum_bridge_odd=[3*(1-hi)/16, 3*(1-lo)/16],
+                minimum_odd_word=[(1-hi)/2, (1-lo)/2],
+                exchanges=len(exchange_route(GATES[2])))
+
+
 def run():
     rows = leads()
     rng = np.random.default_rng(79044661257999)
@@ -200,4 +235,4 @@ if __name__ == "__main__":
     cli.add_argument("--verify-public", action="store_true")
     if cli.parse_args().verify_public:
         verify_source(fetch_public)
-    print(json.dumps(run(), allow_nan=False, indent=2))
+    print(json.dumps(dict(preparations=run(), release=field_test()), allow_nan=False, indent=2))

@@ -130,6 +130,79 @@ def test_independent_energy_and_phase_counters():
             assert joint["rejected"] > 0
 
 
+def test_complete_resonance_list():
+    from sympy import Rational as Q, prod, simplify, sqrt, symbols
+
+    t = symbols("t")
+    adj = Matrix.zeros(12)
+    for i, j in g.CELL_SEAMS:
+        adj[i, j] = adj[j, i] = 1
+    spectrum = (5, sqrt(5), -1, -sqrt(5))
+    assert adj.charpoly(t).as_expr().expand() == (
+        (t-5)*(t+1)**5*(t**2-5)**3).expand()
+    denominator = (t-5)*(t+1)*(t**2-5)
+    column = ((adj-t*eye(12)).inv()*denominator).applyfunc(simplify)
+    weights = ((1-1/sqrt(5))/8, Q(3, 8), (1+1/sqrt(5))/8)
+    for mouths in ((0, 2, 8), (3, 1, 10)):
+        a, b, c = mouths
+        assert column[b, a] == column[c, a] == -2*t
+        assert column[a, a].subs(t, 0)/denominator.subs(t, 0) == -Q(2, 5)
+        for eigen, expected in zip(spectrum[1:], weights, strict=True):
+            p = prod(((adj-r*eye(12))/(eigen-r) for r in spectrum if r != eigen),
+                     start=eye(12)).applyfunc(simplify)
+            mouth = p[[a, b, c], [a, b, c]]
+            assert simplify(1/mouth.inv()[0, 0]-expected) == 0
+    levels = [Q(1, 2)*(5-x) for x in spectrum[1:]]
+    for left in (Q(1), Q(1, 2)):
+        for price in (-Q(1, 4), Q(1, 4)):
+            settings = [simplify((left*u-price)/v) for u in levels for v in levels]
+            assert all(x > 0 for x in settings)
+            assert all(simplify(x-y) != 0 for x, y in g.combinations(settings, 2))
+            assert [x for x in settings if x.is_rational] == [left-price/3]
+
+
+def test_free_field_and_both_chamber_outcomes():
+    q = g.field_test()
+    assert .98319 < q["visibility"][0] < q["visibility"][1] < .98838
+    assert .00218 < q["minimum_bridge_odd"][0] < q["minimum_bridge_odd"][1] < .00316
+    for gate in g.GATES:
+        h, _, _, _ = g.apparatus(gate, 0, 12, 11)
+        w = g.compact_word(gate)
+        a = np.r_[w[:12], np.zeros(12)]/np.sqrt(24)
+        b = np.r_[np.zeros(12), w[12:]]/np.sqrt(24)
+        swaps = g.exchange_route(gate)
+        eye = np.eye(24)
+        s = eye.copy()
+        for x, y in swaps:
+            assert h[x, y] < 0
+            s[[x, y]] = s[[y, x]]
+        np.testing.assert_array_equal(s@s, eye)
+        np.testing.assert_array_equal(s@a, b)
+        # Reconstruct the physical flux during every transport, on all inputs.
+        for start in range(24):
+            at, flux = start, 3*int(start >= 12)
+            for x, y in swaps:
+                if x < 12 <= y:
+                    flux = g.route.swap_term(5 if at == x else 4, 5 if at == y else 4, flux).flux
+                at = y if at == x else x if at == y else at
+                assert flux == 3*int(at >= 12)
+            assert s[at, start] == 1
+        # The correction is a local exchange exposure on H with no face step.
+        flip = eye.astype(complex)
+        local = np.eye(12)
+        cell = sum(np.outer(local[u]-local[v], local[u]-local[v]) for u, v in g.CELL_SEAMS)
+        flip[12:, 12:] = g.expm(-1j*np.pi*cell/6)
+        np.testing.assert_allclose(flip@b, -b, atol=1e-14)
+        # Arbitrary reference, including orthogonal field marks and a common phase.
+        for overlap in (0., .985, 1j, -.4j):
+            entangled = np.outer(a, [1., 0.])+np.outer(b, [overlap, np.sqrt(1-abs(overlap)**2)])
+            plus = (eye+s)@entangled/(2*np.sqrt(2))
+            minus = (eye-s)@entangled/(2*np.sqrt(2))
+            restored = plus@plus.conj().T + flip@minus@minus.conj().T@flip.conj().T
+            np.testing.assert_allclose(restored, np.outer(a+b, a+b)/2, atol=1e-14)
+            assert abs(np.linalg.norm(minus)**2-(1-overlap.real)/2) < 1e-14
+
+
 def test_missing_flags_and_wrong_source():
     with pytest.raises(ValueError):
         g.decode([0]*4, 0, 12, 11)

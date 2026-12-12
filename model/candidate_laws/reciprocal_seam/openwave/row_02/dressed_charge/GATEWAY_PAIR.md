@@ -66,6 +66,37 @@ Use $2^{34}$ retained simulated trials per setting with seed 79044661257999. For
 
 **What was weighed?** The sum is an excitation energy of a negative substitution on an occupied background. The active versus parked phase tests the same switching cost. A common energy per conserved weak load cancels. The charge, background and controller differ from an isolated particle above an independently priced empty receiver. Changing the contact gain changes the line. Both [the supplier balance](../catalogue_balance/SUPPLIER.md) and a species test beyond this lower weak reading remain relevant. No electron energy is used as input or inferred in laboratory units.
 
+## Are there other confined lines?
+
+A confined eigenvector visible at the birth must have equal nonzero amplitudes $a_0,h_0$ at the two shared ports. To see this, write $M$ for the adjacency inside a cell and $t=5-2(E-V)/J$, where $V$ is zero in A and $\delta$ in H. In A the equation is
+
+$$
+(M-tI)u=(a_0-h_0)e_a/J_A
+$$
+
+and similarly in H with the opposite source. If the two amplitudes differ, neither $t$ can be an adjacency eigenvalue. Every eigenprojector has nonzero diagonal at its source, so the equation would be inconsistent there. At either outside mouth the resolvent column of the source is $-2t/[(t-5)(t+1)(t^2-5)]$. Vanishing at both therefore requires $t=0$ in each cell. The diagonal resolvent is then $-2/5$. Subtracting the two source readings gives $1=-2(1/J_A+1/J_H)/5$, impossible for positive gains.
+
+The shared exchange thus vanishes on the accessible line. The constant mode cannot vanish at the exits. The remaining possibilities are exactly
+
+$$
+E=J_A r_i=J_H r_j+\delta,\qquad
+r=\left((5-\sqrt5)/2,\ 3,\ (5+\sqrt5)/2\right).
+$$
+
+For each cell let $P$ be the eigenprojector at the chosen line, restricted to its three mouths with the source first. A vector in that eigenspace with prescribed mouth readings $(1,0,0)$ has minimum squared norm $(P^{-1})_{11}$, by orthogonal projection onto the three projected port vectors. The reciprocals in order are $(1-1/\sqrt5)/8,\ 3/8,\ (1+1/\sqrt5)/8$. These are positive, so each matching pair exists. The projection weight at A is the reciprocal of the **sum** of the two minimum squared norms. The [symbolic checks](test_gateway_pair.py) use the actual cell adjacency.
+
+For each tested $J_A$ and each field sign, the nine possible positive settings $J_H=(J_A r_i-\delta)/r_j$ are distinct. Only the middle-to-middle match has a rational gain. At the selected settings no other confined energy is accessible at the birth. With a continuously tunable apparatus the lowest line can instead be reached, for example by selecting $J_H=J_A-\delta/r_1$ with $r_1=(5-\sqrt5)/2$. The unique observed frequency on one setting does not establish a lepton family.
+
+## What happens when the field advances?
+
+This is a new release test on the lead A 1553752664 and H 1553752688. Keep the two chamber shapes and replace the sharp background by the [c4 and c5 comparison](SUPPLIER_ECHO.md) with a common vacuum centre before the controlled translation. The H half has one extra crossing on AH. Park matter, leave no copy of the charge position and let the field advance once. Compare the two fields after accounting for the translation on H. Using the [three measured rims](../../row_01/single_listener/record.json) with only the first kick gives $q_1=2$ and $4q_1-q_2=14/9$. The first residual has magnitude $2/3$ on the central seam and $1/3$ on ten others. The normalized spectral moments are $2/9$ and $14/81$ and the squared kick is 9. The same two-moment bounds therefore give $0.98319<V<0.98838$ for the overlap modulus.
+
+Each shared mouth carries probability $3/16$. At the best scalar rephasing the signed bridge swap gives odd probability $3(1-V)/16$, between 0.00218 and 0.00316. A phase adjustment alone cannot restore the null. The calculation changes the field preparation and enables a step. It does not assign that loss to the original sharp counter runs.
+
+There is an active recovery on the declared subspace. Use coordinates where the mandatory H write is included in the H basis. Let $A_*,H_*$ be the normalized halves of $w$ and let $f,g$ include arbitrary fields and references. The joint vector is $(A_*f+H_*g)/\sqrt2$. Swap all twelve pairs of matched coefficients between the chambers. The [compiled word](gateway_pair.py) uses 84 neighbouring full swaps on this lead with the field step parked. For each transposition walk to the destination and retrace all edges except the last. The [test](test_gateway_pair.py) verifies the signed change at each crossing for all 24 initial positions.
+
+Compare that involution coherently with holding, recording both outcomes. The two unnormalized outputs factor as $(A_*\pm H_*)(f\pm g)/(2\sqrt2)$. At best phase the odd probability is $(1-V)/2$, between 0.00581 and 0.00841. On the odd flag alone pulse the internal H exchange through integrated gain $\pi/3$ with the other actions parked. Its eigenvalue 3 reverses the relative sign. Either flag restores the charged shape, including against arbitrary quantum references. The field and the controller retain the outcome. This procedure consumes an additional controlled comparison and conditional work. It gives no passive stability theorem for a freely moving charge.
+
 ~~~sh
 pkg=model.candidate_laws.reciprocal_seam.openwave.row_02.dressed_charge
 python -B -W error -m "$pkg.gateway_pair" --verify-public
