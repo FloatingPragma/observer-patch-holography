@@ -1,5 +1,7 @@
 # Does one ordinary opening change the cost of a disjoint crossing?
 
+**[Can a charged opening hide a phase on two incoming quanta?](../../row_23/phase_response/README.md)** At 9–37 single-frequency readings predict the joint signs for 325 distinct pairs of frequencies. Across the charged price one predicted sign is 0.969224. Adding a phase invisible to the number readings changes it to 0.118149. The calibrated comparison detects that change. The opening shows no extra phase here. An intrinsic change of coupling with scale remains open.
+
 **[Does the charge clock change a visitor’s bill?](../../row_23/intrinsic_work/README.md)** After the same opening at 9–37 two visitors see half the steady effect at 0.883588 and 0.335253 per record. Propagation predicts both. At the earlier return’s half point both visitors still see over 99% of that effect. Under stationary passive linear response, 54 exact mean bills at the opening fix all frequencies visible to that source. The test detects a planted one-percent change. Intrinsic running remains open.
 
 **[Can two charge prices predict the half point?](../../row_23/charge_clock/README.md)** After one opening at 9–37 two charge prices predict where the change in field work falls to half its marked value. The crossing lies between 0.030 and 0.032 per record even when only even waits are sampled. Keeping the location record removes the change. This clock depends on the charges and the terminal return. An intrinsic change of strength remains open.

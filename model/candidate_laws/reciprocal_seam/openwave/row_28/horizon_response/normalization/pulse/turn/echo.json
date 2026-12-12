@@ -1,0 +1,33 @@
+{
+  "angular_sha256": "ef1ce88f5a57292c510899b26f90f1ab5b7833137e41f3930303b72b86710ebc",
+  "clock_sha256": "b6d3a9573fd4d0f63fdae299870914772efef1c44cfd6207858bc95fb0f6255c",
+  "comparisons": [
+    {
+      "edge": 51,
+      "owner": 1597173411,
+      "elapsed": 388,
+      "x": 1.88167701332e-06,
+      "joint_y": -6.27225671124e-07,
+      "c_time_over_radius": [
+        3.76332933257e-06,
+        3.76337872081e-06
+      ]
+    },
+    {
+      "edge": 1,
+      "owner": 1597173328,
+      "elapsed": 388,
+      "x": 2.32305732075e-08,
+      "joint_y": -7.74352443278e-09,
+      "c_time_over_radius": [
+        4.64584026664e-08,
+        4.64638902445e-08
+      ]
+    }
+  ],
+  "near_over_far": [
+    80.9947103604,
+    81.0053403651
+  ],
+  "maximum_prompt_share_far": 0.0123464852896
+}

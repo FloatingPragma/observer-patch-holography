@@ -1,5 +1,7 @@
 # Can observer 0 assign one sky patch to each screen address?
 
+[Two returns per bearing](../../../horizon_response/normalization/pulse/area/bearings/README.md) give a conditional area comparison on an interior shell. The [twenty optimal labels](../../../horizon_response/normalization/pulse/area/README.md) alone yield no absolute area.
+
 [Four booked exchanges](../ports/turn/README.md) distinguish these maps at fixed orientation. Neither shape agrees with a [homogeneous electric ruler](ruler/README.md) on the twelve finite windows tested.
 
 **There is an exact equal-area assignment. The Collider's midpoint drawing gives a different answer.** Both cover the full angular sky once. With the midpoint rule, observer 0's triangle has **0.95196997** times the mean solid angle. The difference matters for using a single calibrated pixel as a ruler. It has no effect on the total area if that total was independently established.

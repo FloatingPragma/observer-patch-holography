@@ -1,5 +1,7 @@
 # A round geometry from three comparisons of colour records
 
+[Two turns](../horizon_response/normalization/pulse/turn/TWICE.md) would fix central clock ratios on the physical optical correspondence. [Two timed relays](../horizon_response/normalization/pulse/turn/README.md#the-clock-test-and-the-missing-scale) give equal counts where that interpretation requires a ratio near 81. The full relay cannot supply the light time.
+
 [Four flags](../horizon_response/normalization/pulse/README.md) give exact return sublists. The [signal reply](recovery/vacuum/ray/reply/README.md) tests one assignment of radii.
 
 [Pulse receivers](recovery/vacuum/ray/transfer/ground/scale/README.md) recover two counts with independent hands. [Eight chains](../horizon_response/normalization/INCIDENCE.md) test the geometry at a squared hand mark of 8/9.

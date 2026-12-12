@@ -1,5 +1,7 @@
 # One return record for two different routes
 
+[Actual relay orders](returns/README.md) agree at counts 194 and 388. [A test with two settings](turn/README.md#the-clock-test-and-the-missing-scale) excludes interpreting the full interval as a prompt echo. [The comparison order](order/README.md) and [two returned directions](turn/TWICE.md) give a conditional path to the clock without assuming stationarity. [The angular survey](area/bearings/README.md) gives an alternative via an interior area.
+
 **Any nonzero interior mark works.** Observer 0 keeps one trial
 list. Four flags let the observer compare a journey out and back
 with two shorter journeys. The returns have exactly the same trial

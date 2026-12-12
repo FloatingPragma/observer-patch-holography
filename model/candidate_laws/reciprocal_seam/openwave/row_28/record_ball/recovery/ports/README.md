@@ -1,5 +1,7 @@
 # Do twelve port readings cover one sky?
 
+[Two returns per bearing](../../../horizon_response/normalization/pulse/area/bearings/README.md) give a conditional area comparison on an interior shell. The [twenty optimal labels](../../../horizon_response/normalization/pulse/area/README.md) alone yield no absolute area.
+
 The [archived corrected counts](cover/README.md) give one cover directly without the calibrated angles. The raw colour differences fold on fifteen edges.
 
 [Five detector bins](marker/README.md) use the colour signs to locate a pulse on two local contacts. The [booking and pulse comparison](turn/README.md) separates two fixed sky drawings and checks what happens under a common rotation.

@@ -1,5 +1,17 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+## What can the terminal signs distinguish?
+
+[Simulated readings and controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
+
+* [04 · Can one final reading test for one quantum?](openwave/row_04/terminal_line/README.md) At 26 Level 202 openings each pair takes one final electric reading per fresh copy. With eleven possible stopping times the simulated lower bound for one quantum on that line is 91.03% given a corrected release, at simultaneous 99% confidence. The release succeeds about 0.22% to 0.29% of the time. With an early address record the upper bound is 68.50%. This comparison needs a calibrated rotation and a steady reference. It allows any number of extra quanta in other lines.
+
+* [13 and 14 · What changes when the three groups are left alone?](openwave/row_13/free_groups/README.md) Two ordinary openings leave three identifiable signed groups. With no exchange during the wait the joint score reaches 1.955 at count 131. Separate quantum memories with shared randomness cannot exceed one. The signal includes the outside companion. The colour preparation needs a prior exchange and the singles stay at their addresses. Unrestricted binding remains open.
+
+* [14 · Can the nine be priced without choosing where the companion waits?](openwave/row_14/recoil_account/README.md) Ten routes on the new nine separate the field work fixed by the nine outward readings. The neutral excess is 0.310237 or 0.173368. Adding a circulating pulse or relocating the companion leaves both intact. A stock price can still reverse the order. Under the stated additive and nonnegative regional accounts a separate upper-versus-vacancy price below 0.006084 would settle both signs. This comparison remains open.
+
+* [23 · Can a charged opening hide a phase on two incoming quanta?](openwave/row_23/phase_response/README.md) At 9–37 single-frequency readings predict the joint signs for 325 distinct pairs of frequencies. Across the charged price one predicted sign is 0.969224. Adding a phase invisible to the number readings changes it to 0.118149. The calibrated comparison detects that change. The opening shows no extra phase here. An intrinsic change of coupling with scale remains open.
+
 ## What can one contact settle?
 
 [Simulated readings and controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
@@ -12,6 +24,8 @@
 
 * [23 · Does the charge clock change a visitor’s bill?](openwave/row_23/intrinsic_work/README.md) After the same opening at 9–37 two visitors see half the steady effect at 0.883588 and 0.335253 per record. Propagation predicts both. At the earlier return’s half point both visitors still see over 99% of that effect. Under stationary passive linear response, 54 exact mean bills at the opening fix all frequencies visible to that source. The test detects a planted one-percent change. Intrinsic running remains open.
 
+**[28 · Can the return time measure distance?](openwave/row_28/horizon_response/normalization/pulse/turn/README.md)** Two settings from catalogue event 30004791520251 give distinct turns on matched pairs. Their simulated full relays both take 388 comparisons. A prompt echo on the proposed optical correspondence would require a duration ratio near 81.
+
 **[28 · Can the receiver answer?](openwave/row_28/record_ball/recovery/vacuum/ray/reply/README.md)** A simulated reply on a weak arrival changes the sending contact at free counts 4 and 6. The stronger pulse answers first. [Four shared home tags](openwave/row_28/record_ball/recovery/vacuum/ray/recurrence/commits/README.md) give observer 0 and the hand the same gaps of 1, 2 and 3 commits.
 
 **[28 · When does a pulse become detectable?](openwave/row_28/record_ball/recovery/vacuum/ray/first/README.md)** With the declared ground, the two local histories first respond at 2 and 3. A click impossible on the matched blank first becomes possible at 24 in the stated algebra. [A separate calibration](openwave/row_28/record_ball/recovery/vacuum/ray/transfer/ground/scale/README.md) recovers the field setting without the numerical action unit.
@@ -21,6 +35,11 @@
 **[26 · Energy hidden in correlations](openwave/row_26/catalogue_source/transfer/NOTE.md)** In a simulated follow-up at 1553752664, eighteen local mean squares agree across preparations. Comparing loop sums reveals an increase of 0.00317047 on the additive clock. The price of an independent rim message changes. The clamped field result excludes no additional energy in the supports.
 
 **[27 · Which way did the signal travel?](openwave/row_27/catalogue_link/geometry/six/optical/NOTE.md)** After removing station filters, six exchange contacts resolve two independent later responses. The first arrivals and the comparison with stored work give no change in a direct bearing.
+
+## Can clocks and message budgets identify the gravitational response?
+
+* **26 · Partial, expected 🚧.** A [restored sender](openwave/row_26/catalogue_source/transfer/joint/NOTE.md) balances entropy and capacity on two nested records. Their slope difference stays below 0.00060 for stationary pulse mixtures, below the required 0.00083 at one count of separation. A [timing control](openwave/row_26/catalogue_source/transfer/joint/phase/NOTE.md) preserves the sign of the field price. [Opening the neighbours](openwave/row_26/catalogue_source/transfer/support/NOTE.md) preserves the prepared agreement for just two readings. [Eight steps](openwave/row_26/catalogue_source/transfer/support/leak/NOTE.md) test confinement. Proper area and stress, free attraction and unfitted strength remain open.
+* **27 · Partial, expected 🚧.** The [pilot](openwave/row_27/catalogue_link/geometry/transfer/NOTE.md) separates detector offsets from signed responses. [Two clocks](openwave/row_27/catalogue_link/geometry/transfer/clock/NOTE.md) accumulate an additional 1/84 radian and zero between the same received marks. Matching the charge placements removes both differences while preserving the excess field energy. Electrical work explains this comparison. A gravitational clock shift or delay and a calibrated bearing remain open.
 
 ## What does one more observer report settle?
 

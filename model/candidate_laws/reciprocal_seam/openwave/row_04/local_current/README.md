@@ -1,5 +1,7 @@
 # Can one contact count a trapped quantum?
 
+**[Can one final reading test for one quantum?](../terminal_line/README.md)** At 26 Level 202 openings each pair takes one final electric reading per fresh copy. With eleven possible stopping times the simulated lower bound for one quantum on that line is 91.03% given a corrected release, at simultaneous 99% confidence. The release succeeds about 0.22% to 0.29% of the time. With an early address record the upper bound is 68.50%. This comparison needs a calibrated rotation and a steady reference. It allows any number of extra quanta in other lines.
+
 **Yes, with a supplied detector.** Two holders couple a single oscillator to their shared electric reading five times. The oscillator receives exactly the oscillating part at the start of its window. All stationary offsets cancel. Four successive contacts cannot do this in the specified class. The detector changes what remains in the field.
 
 On 26 Level 202 contacts, a calibrated release gives **94.36% to 98.70%** probability of one quantum on that line, conditional on a flag that occurs on **0.218% to 0.291%** of attempts. With a permanent early location record the conditional probability is at most 2.42%. These are calculated follow-ups. The archive identifies openings and writes. It contains no quantum counts.

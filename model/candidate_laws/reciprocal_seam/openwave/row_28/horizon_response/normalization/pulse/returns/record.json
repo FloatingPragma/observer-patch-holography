@@ -1,0 +1,559 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r3000",
+  "manifest": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "survey": "65fce9350eed08c7c8bf2eed8d61859c05dfc1f664d2c2ddff2eb674f1835fee",
+  "command": "95c1a03ede6d7355cc28ac313d98b06d9dc9be6492896b1d32976716b06eae3f",
+  "response": "3f966e2f678350183389d9375334b05bbcb23d0c62143a0874a014916d16d63d",
+  "route": [
+    1597151118,
+    1597151113,
+    1597150790,
+    1597150796,
+    1597150799,
+    1597150797,
+    1597150794,
+    1597150841,
+    1597150843,
+    1597150840,
+    1597150820,
+    1597150823,
+    1597150822,
+    1597172121,
+    1597172126,
+    1597172127,
+    1597172124,
+    1597172118,
+    1597172201,
+    1597172203,
+    1597172202,
+    1597172213,
+    1597172221,
+    1597172223,
+    1597172222,
+    1597172210,
+    1597172165,
+    1597172167,
+    1597172166,
+    1597172073,
+    1597172078,
+    1597172079,
+    1597172076,
+    1597172070,
+    1597173401,
+    1597173403,
+    1597173402,
+    1597173425,
+    1597173436,
+    1597173430,
+    1597173431,
+    1597173428,
+    1597173416,
+    1597173419,
+    1597173417
+  ],
+  "probe": [
+    1597151118,
+    1597151106,
+    1597150785
+  ],
+  "activations": [
+    {
+      "contact": 51,
+      "receiver": [
+        -0.0,
+        -0.0,
+        -0.00045211952869
+      ],
+      "sender": [
+        -0.0,
+        -0.0,
+        -2.232689031e-05
+      ]
+    },
+    {
+      "contact": 1,
+      "receiver": [
+        -0.0,
+        -0.0,
+        -0.0,
+        5.022832505e-05
+      ],
+      "sender": [
+        0.0,
+        0.0,
+        0.0,
+        -2.7560123e-07
+      ]
+    }
+  ],
+  "programs": [
+    {
+      "setting_from": 1597173411,
+      "h": 0.002743484225,
+      "orders": {
+        "13": {
+          "active": [
+            {
+              "flag": "1",
+              "returned": 96,
+              "sign": 9.408385e-07,
+              "survival": 0.9999990591624,
+              "first_failure": 9.40837621e-07,
+              "pilot_floor": -18397274762,
+              "free_age": 96
+            },
+            {
+              "flag": "3",
+              "returned": 194,
+              "sign": -0.0,
+              "survival": 0.9999981183248,
+              "first_failure": 9.40837621e-07,
+              "pilot_floor": -21196132161,
+              "free_age": 194
+            }
+          ],
+          "switch_wait": [
+            96,
+            195
+          ]
+        },
+        "31": {
+          "active": [
+            {
+              "flag": "3",
+              "returned": 98,
+              "sign": -9.408385e-07,
+              "survival": 0.9999990591624,
+              "first_failure": 9.40837621e-07,
+              "pilot_floor": -20773343388,
+              "free_age": 98
+            },
+            {
+              "flag": "1",
+              "returned": 194,
+              "sign": -0.0,
+              "survival": 0.9999981183248,
+              "first_failure": 9.40837621e-07,
+              "pilot_floor": -21196132161,
+              "free_age": 194
+            }
+          ],
+          "switch_wait": [
+            98,
+            194
+          ]
+        },
+        "1324": {
+          "active": [
+            {
+              "flag": "1",
+              "returned": 96,
+              "sign": 9.408385e-07,
+              "survival": 0.9999990591624,
+              "first_failure": 9.40837621e-07,
+              "pilot_floor": -18397274762,
+              "free_age": 96
+            },
+            {
+              "flag": "3",
+              "returned": 194,
+              "sign": -0.0,
+              "survival": 0.9999981183248,
+              "first_failure": 9.40837621e-07,
+              "pilot_floor": -21196132161,
+              "free_age": 194
+            },
+            {
+              "flag": "2",
+              "returned": 290,
+              "sign": 9.408385e-07,
+              "survival": 0.9999971774889,
+              "first_failure": 9.40835851e-07,
+              "pilot_floor": -20820660089,
+              "free_age": 290
+            },
+            {
+              "flag": "4",
+              "returned": 388,
+              "sign": -0.0,
+              "survival": 0.9999962366531,
+              "first_failure": 9.40835851e-07,
+              "pilot_floor": -18808611366,
+              "free_age": 388
+            }
+          ],
+          "switch_wait": [
+            96,
+            195,
+            291,
+            390
+          ]
+        },
+        "1234": {
+          "active": [
+            {
+              "flag": "1",
+              "returned": 96,
+              "sign": 9.408385e-07,
+              "survival": 0.9999990591624,
+              "first_failure": 9.40837621e-07,
+              "pilot_floor": -18397274762,
+              "free_age": 96
+            },
+            {
+              "flag": "2",
+              "returned": 192,
+              "sign": 1.881677e-06,
+              "survival": 0.9999981183265,
+              "first_failure": 9.40835851e-07,
+              "pilot_floor": -22215318223,
+              "free_age": 192
+            },
+            {
+              "flag": "3",
+              "returned": 290,
+              "sign": 9.408385e-07,
+              "survival": 0.9999971774889,
+              "first_failure": 9.40837621e-07,
+              "pilot_floor": -20820660089,
+              "free_age": 290
+            },
+            {
+              "flag": "4",
+              "returned": 388,
+              "sign": -0.0,
+              "survival": 0.9999962366531,
+              "first_failure": 9.40835851e-07,
+              "pilot_floor": -18808611366,
+              "free_age": 388
+            }
+          ],
+          "switch_wait": [
+            96,
+            192,
+            291,
+            389
+          ]
+        }
+      },
+      "conjugate": {
+        "1234": {
+          "flags": [
+            "2",
+            "4"
+          ],
+          "returns": [
+            96,
+            192,
+            290,
+            388
+          ],
+          "signs": [
+            9.408385e-07,
+            1.881677e-06,
+            9.408385e-07,
+            -0.0
+          ],
+          "survival": 0.9999962366531
+        },
+        "1324": {
+          "flags": [
+            "2",
+            "4"
+          ],
+          "returns": [
+            96,
+            194,
+            290,
+            388
+          ],
+          "signs": [
+            9.408385e-07,
+            -0.0,
+            9.408385e-07,
+            -0.0
+          ],
+          "survival": 0.9999962366531
+        }
+      }
+    },
+    {
+      "setting_from": 1597173328,
+      "h": 0.0003048315805,
+      "orders": {
+        "13": {
+          "active": [
+            {
+              "flag": "1",
+              "returned": 96,
+              "sign": 1.16153e-08,
+              "survival": 0.9999999883847,
+              "first_failure": 1.1615286e-08,
+              "pilot_floor": -18397274762,
+              "free_age": 96
+            },
+            {
+              "flag": "3",
+              "returned": 194,
+              "sign": -0.0,
+              "survival": 0.9999999767694,
+              "first_failure": 1.1615286e-08,
+              "pilot_floor": -21196132161,
+              "free_age": 194
+            }
+          ],
+          "switch_wait": [
+            96,
+            195
+          ]
+        },
+        "31": {
+          "active": [
+            {
+              "flag": "3",
+              "returned": 98,
+              "sign": -1.16153e-08,
+              "survival": 0.9999999883847,
+              "first_failure": 1.1615286e-08,
+              "pilot_floor": -20773343388,
+              "free_age": 98
+            },
+            {
+              "flag": "1",
+              "returned": 194,
+              "sign": -0.0,
+              "survival": 0.9999999767694,
+              "first_failure": 1.1615286e-08,
+              "pilot_floor": -21196132161,
+              "free_age": 194
+            }
+          ],
+          "switch_wait": [
+            98,
+            194
+          ]
+        },
+        "1324": {
+          "active": [
+            {
+              "flag": "1",
+              "returned": 96,
+              "sign": 1.16153e-08,
+              "survival": 0.9999999883847,
+              "first_failure": 1.1615286e-08,
+              "pilot_floor": -18397274762,
+              "free_age": 96
+            },
+            {
+              "flag": "3",
+              "returned": 194,
+              "sign": -0.0,
+              "survival": 0.9999999767694,
+              "first_failure": 1.1615286e-08,
+              "pilot_floor": -21196132161,
+              "free_age": 194
+            },
+            {
+              "flag": "2",
+              "returned": 290,
+              "sign": 1.16153e-08,
+              "survival": 0.9999999651541,
+              "first_failure": 1.1615286e-08,
+              "pilot_floor": -20820660089,
+              "free_age": 290
+            },
+            {
+              "flag": "4",
+              "returned": 388,
+              "sign": -0.0,
+              "survival": 0.9999999535389,
+              "first_failure": 1.1615286e-08,
+              "pilot_floor": -18808611366,
+              "free_age": 388
+            }
+          ],
+          "switch_wait": [
+            96,
+            195,
+            291,
+            390
+          ]
+        },
+        "1234": {
+          "active": [
+            {
+              "flag": "1",
+              "returned": 96,
+              "sign": 1.16153e-08,
+              "survival": 0.9999999883847,
+              "first_failure": 1.1615286e-08,
+              "pilot_floor": -18397274762,
+              "free_age": 96
+            },
+            {
+              "flag": "2",
+              "returned": 192,
+              "sign": 2.32306e-08,
+              "survival": 0.9999999767694,
+              "first_failure": 1.1615286e-08,
+              "pilot_floor": -22215318223,
+              "free_age": 192
+            },
+            {
+              "flag": "3",
+              "returned": 290,
+              "sign": 1.16153e-08,
+              "survival": 0.9999999651541,
+              "first_failure": 1.1615286e-08,
+              "pilot_floor": -20820660089,
+              "free_age": 290
+            },
+            {
+              "flag": "4",
+              "returned": 388,
+              "sign": -0.0,
+              "survival": 0.9999999535389,
+              "first_failure": 1.1615286e-08,
+              "pilot_floor": -18808611366,
+              "free_age": 388
+            }
+          ],
+          "switch_wait": [
+            96,
+            192,
+            291,
+            389
+          ]
+        }
+      },
+      "conjugate": {
+        "1234": {
+          "flags": [
+            "2",
+            "4"
+          ],
+          "returns": [
+            96,
+            192,
+            290,
+            388
+          ],
+          "signs": [
+            1.16153e-08,
+            2.32306e-08,
+            1.16153e-08,
+            -0.0
+          ],
+          "survival": 0.9999999535389
+        },
+        "1324": {
+          "flags": [
+            "2",
+            "4"
+          ],
+          "returns": [
+            96,
+            194,
+            290,
+            388
+          ],
+          "signs": [
+            1.16153e-08,
+            -0.0,
+            1.16153e-08,
+            -0.0
+          ],
+          "survival": 0.9999999535389
+        }
+      }
+    }
+  ],
+  "scale": 10000000000,
+  "watch": [
+    {
+      "owner": 1597173417,
+      "stamp": 96,
+      "contrast_floor": -18397274762,
+      "other": 2454,
+      "other_gap_floor": 471621
+    },
+    {
+      "owner": 1597173417,
+      "stamp": 98,
+      "contrast_floor": -20773343388,
+      "other": 1686,
+      "other_gap_floor": 1697509
+    },
+    {
+      "owner": 1597173417,
+      "stamp": 192,
+      "contrast_floor": -22215318223,
+      "other": 169,
+      "other_gap_floor": 3066475
+    },
+    {
+      "owner": 1597173417,
+      "stamp": 193,
+      "contrast_floor": -22479229361,
+      "other": 111,
+      "other_gap_floor": 634330
+    },
+    {
+      "owner": 1597173417,
+      "stamp": 194,
+      "contrast_floor": -21196132161,
+      "other": 2375,
+      "other_gap_floor": 1289992
+    },
+    {
+      "owner": 1597173417,
+      "stamp": 195,
+      "contrast_floor": -19009398544,
+      "other": 184,
+      "other_gap_floor": 664045
+    },
+    {
+      "owner": 1597173417,
+      "stamp": 290,
+      "contrast_floor": -20820660089,
+      "other": 208,
+      "other_gap_floor": 1718163
+    },
+    {
+      "owner": 1597173417,
+      "stamp": 291,
+      "contrast_floor": -21375208615,
+      "other": 1721,
+      "other_gap_floor": 1212979
+    },
+    {
+      "owner": 1597173417,
+      "stamp": 387,
+      "contrast_floor": -19025479792,
+      "other": 1140,
+      "other_gap_floor": 3002996
+    },
+    {
+      "owner": 1597173417,
+      "stamp": 388,
+      "contrast_floor": -18808611366,
+      "other": 1749,
+      "other_gap_floor": 2321587
+    },
+    {
+      "owner": 1597173417,
+      "stamp": 389,
+      "contrast_floor": -20031114365,
+      "other": 1442,
+      "other_gap_floor": 1743515
+    },
+    {
+      "owner": 1597173417,
+      "stamp": 390,
+      "contrast_floor": -22280416103,
+      "other": 2665,
+      "other_gap_floor": 849951
+    }
+  ]
+}

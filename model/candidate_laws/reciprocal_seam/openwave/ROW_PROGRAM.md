@@ -1,5 +1,10 @@
 # Reciprocal Seam OpenWave row programme
 
+## Which hidden contribution can the next comparison resolve?
+
+1. **13 and 14.** Keep [the same nine](row_13/free_groups/README.md) and compare one more upper with a vacancy. Use an independently priced reservoir and include its change of work. Under the [regional hypotheses](row_14/recoil_account/README.md) a bound below .006084 would force both neutral excesses on that preparation. Test whether the recorded signed groups persist with the reservoir removed.
+2. **04 and 23.** Combine a [bounded terminal reading](row_04/terminal_line/README.md) with the [phase test](row_23/phase_response/README.md) on one chart and source. Separate the formation sign from the later field response. The present two preparations use different levels. An intrinsic threshold needs a reading whose change survives the propagation and receiver controls.
+
 ## Which comparison removes the next shared ambiguity?
 
 1. **04 and 23.** Use [the extracted line](row_04/local_current/README.md) as a source with independently countable occupation. Compare one and two excitations on the same stationary background. A nonlinear phase test must check propagation and the detector separately. The [54-bill implication](row_23/intrinsic_work/README.md) leaves nonlinear and phase-only responses open.

@@ -1,5 +1,7 @@
 # Reciprocal Seam OpenWave research
 
+[04 · Can one final reading test for one quantum?](row_04/terminal_line/README.md) · [13 and 14 · What changes when the three groups are left alone?](row_13/free_groups/README.md) · [14 · Can the nine be priced without choosing where the companion waits?](row_14/recoil_account/README.md) · [23 · Can a charged opening hide a phase on two incoming quanta?](row_23/phase_response/README.md)
+
 [04 · Can one contact count a trapped quantum?](row_04/local_current/README.md) · [13 and 14 · Can two nines stay together without a referee?](row_13/passive_groups/README.md) · [14 · Can moving all nine together measure their inertia?](row_14/group_inertia/README.md) · [23 · Does the charge clock change a visitor’s bill?](row_23/intrinsic_work/README.md)
 
 [04 · Can a second material pair recover the signal?](row_04/material_signal/README.md) · [13 and 14 · Can partners trade places without losing a group?](row_13/protected_route/README.md) · [14 · How much work could the receiver be hiding?](row_14/bare_reference/README.md) · [23 · Can two charge prices predict the half point?](row_23/charge_clock/README.md)

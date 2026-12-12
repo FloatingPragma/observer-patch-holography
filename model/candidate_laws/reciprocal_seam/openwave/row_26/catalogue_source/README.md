@@ -82,6 +82,8 @@ The bins are simulated with $2^{38}$ independent trials per setting, seed 202612
 
 A [three-face preparation](transfer/NOTE.md) changes additive field energy at zero first-order cost for all 18 independent diagonal gains. [One and two faces](transfer/region/NOTE.md) test the corresponding entropy and message costs.
 
+A [single pointer on two appointments](inertia/NOTE.md) weighs a field contrast with matched local squares. The [timing control](transfer/joint/phase/NOTE.md) tests a different field balance when the pulse age is unknown. A [confinement test](transfer/support/leak/NOTE.md) checks whether a stationary contribution can be confined to 61 faces with the neighbours open.
+
 ## Can that energy pull an exterior observer?
 
 The pure projected intervention subtracts $Cu\,X_0/(\lambda N)$ from the opening. This fractional change is a mathematical isolation of the mode. The step preserves its support on every admissible exterior completion. For an exterior probe that only writes electric shifts on seams outside the support, every write is orthogonal to $Cu$. Free evolution preserves the separation. In a coherent exchange history the isolated mode therefore has the same evolution on every probe path and drops out of every comparison. This applies to motion and interference composed of those shifts and the fixed free step, provided no path touches the support and all other preparations agree. A probe routed through the source violates the hypothesis, as the arrival test shows.

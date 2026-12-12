@@ -1,0 +1,99 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "passive": {
+    "placements": 36036,
+    "work_range_1008": [
+      188,
+      1288
+    ],
+    "width": "1/100000",
+    "occupation_cut": 6,
+    "additive_drift_bound": "954468567441/5304687500000000000"
+  },
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "lead": 79044661257994,
+  "block": 1486,
+  "static_pair_numerators": [
+    [
+      666,
+      999,
+      447
+    ],
+    [
+      665,
+      1016,
+      169
+    ],
+    [
+      665,
+      691,
+      38
+    ],
+    [
+      691,
+      999,
+      -294
+    ],
+    [
+      666,
+      1016,
+      -305
+    ],
+    [
+      665,
+      999,
+      -17
+    ],
+    [
+      665,
+      666,
+      -38
+    ]
+  ],
+  "pulse_pair": [
+    999,
+    1016
+  ],
+  "static_per_arm": "2943/3400",
+  "duty": [
+    "8/75",
+    "29/350"
+  ],
+  "idle": [
+    "283/10200",
+    "1227/23800"
+  ],
+  "central_stock_classes": 25,
+  "cancelled": true,
+  "probes": [
+    {
+      "delay": 1,
+      "spoke": "-2/25",
+      "outer": "0",
+      "spoke_shear": "12",
+      "outer_shear": "6"
+    },
+    {
+      "delay": 2,
+      "spoke": "-58/225",
+      "outer": "2/225",
+      "spoke_shear": "44/3",
+      "outer_shear": "8"
+    }
+  ],
+  "spoke_square_mean_variance": [
+    [
+      6.395644213,
+      81.808529806
+    ],
+    [
+      6.475644213,
+      84.007641493
+    ]
+  ],
+  "three_stock_max_gap": "441/3400",
+  "cross_face_derivative": "1/50",
+  "work": "1/300",
+  "additive_price": 0.001268189018
+}
