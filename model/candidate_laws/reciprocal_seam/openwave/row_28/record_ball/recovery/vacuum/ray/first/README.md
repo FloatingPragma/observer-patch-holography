@@ -1,5 +1,7 @@
 # The first detectable change and the first decisive click
 
+[A coherent pair](../../../../../horizon_response/normalization/pulse/pair/README.md#when-could-a-return-by-itself-certify-the-launch) can come back at the optimal dark rate. [A certain decision](../../../../../horizon_response/normalization/pulse/returns/flight/README.md) over the 64 openings takes 49 comparisons when the local history starts at release.
+
 [Can the first pulse change the home counts by enough?](contrast/README.md) For the specified decision with 75% blank retention, counts 5 and 7 are the earliest possible in the enlarged detector class.
 
 **Near can first hear the transfer after two free advances. Far can

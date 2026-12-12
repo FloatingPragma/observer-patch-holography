@@ -1,5 +1,7 @@
 # Can one home comparison identify the prompt paths?
 
+[The strict pairs](clock/README.md) test which physical phase records could mark equal intervals.
+
 [Two signed turns](../turn/TWICE.md) can select the central time ratios without assigning any proper intervals in advance.
 
 **On the colour records, yes.** Observer 0 applies the same final

@@ -1,5 +1,7 @@
 # Two colour pairs and one local sign
 
+[Two complementary visits](../../horizon_response/normalization/pulse/pair/README.md) restore the joint signs when the field stays parked between them. A fresh field gives the same return rate and a different correlation.
+
 [Twenty local faces](../recovery/ports/README.md) cover the sign sky once. [Two whole-screen assignments](../recovery/screen/README.md) disagree at one address.
 
 **Observer 0 can read the angular area of the [one-site Fisher metric](../README.md) by comparing two separately prepared pairs.** At exposure π/3, reversing one middle contact changes the local Z mean from +1/8 to −1/8. Their difference 1/4 agrees with the angular information inferred from separate sign sensitivities. Further contacts with fixed references distinguish two preparations with equal signed area and unequal stretches.

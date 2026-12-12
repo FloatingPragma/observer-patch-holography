@@ -1,5 +1,7 @@
 # Can the pulse set the interior mark?
 
+[Two complementary visits](../../../../../../../horizon_response/normalization/pulse/pair/README.md) restore the joint signs when the field stays parked between them. A fresh field gives the same return rate and a different correlation.
+
 **A receiver can use its measured phase to set the next colour
 comparison.** Every resolved batch gives a maximal one-direction
 step and an independent hand reading on the retained pairs. No

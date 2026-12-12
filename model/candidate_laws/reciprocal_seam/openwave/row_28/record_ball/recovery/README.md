@@ -1,5 +1,7 @@
 # Can observer 0 recover a balanced report?
 
+[Two complementary visits](../../horizon_response/normalization/pulse/pair/README.md) restore the joint signs when the field stays parked between them. A fresh field gives the same return rate and a different correlation.
+
 [Two turns](../../horizon_response/normalization/pulse/turn/TWICE.md) would fix central clock ratios on the physical optical correspondence. [Two timed relays](../../horizon_response/normalization/pulse/turn/README.md#the-clock-test-and-the-missing-scale) give equal counts where that interpretation requires a ratio near 81. The full relay cannot supply the light time.
 
 [One four-flag list](../../horizon_response/normalization/pulse/README.md) suffices for the return identities. The [pulse phase](vacuum/ray/transfer/ground/step/README.md) can set the step in the next batch.

@@ -1,5 +1,7 @@
 # One return record for two different routes
 
+[Two complementary visits](pair/README.md) let the field itself return a coherent pair. [A running meter](returns/flight/README.md) distinguishes an alarm from source identification. [A repeated phase test](order/clock/README.md) and [four stations](area/ruler/README.md) check the proposed clock and area standards.
+
 [Actual relay orders](returns/README.md) agree at counts 194 and 388. [A test with two settings](turn/README.md#the-clock-test-and-the-missing-scale) excludes interpreting the full interval as a prompt echo. [The comparison order](order/README.md) and [two returned directions](turn/TWICE.md) give a conditional path to the clock without assuming stationarity. [The angular survey](area/bearings/README.md) gives an alternative via an interior area.
 
 **Any nonzero interior mark works.** Observer 0 keeps one trial
