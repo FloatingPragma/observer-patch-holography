@@ -1,5 +1,7 @@
 # Row 29 · A released electric pulse in Reciprocal Seam
 
+On a Level 202 camera, the signed electric readings around seven circuits separated spatial variation from a local mass term. The latter was zero. Widening a three-face guide showed why a pulse can ring at zero longitudinal phase. On the separate radius-3,000 archive, the near receiver predicted all 2,994 later changes at the far receiver after calibration. [Interior pulse, guide and archive comparison](../row_02/field_mass/README.md)
+
 On three enrolled Level 202 faces, electric-field measurements bounded the probability of exactly one quantum in the three selected modes at 92.29% or higher after the source herald. A classical coherent pulse with the same mean energy gave a different coincidence reading. [Can receivers count one quantum of radiation?](occupation_counters/README.md)
 
 In observer 0’s first 13 local versions on Level 202, all 194 first load reports carried the origin’s initial reading. At 19 origins, repair changed the reading on the material cut. The version orders first arrivals for observer 0. [What does the first load report date?](../experiments/native_record_provenance/README.md)
