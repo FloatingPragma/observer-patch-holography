@@ -61,7 +61,7 @@ The three returns at each site contribute \(3/4\) and the two through-corner ori
 
 Let \(B_r=\sum_j F_j (b_j\cdot n_\perp)^2/18\) be the inverse radial inertia from a phase kick, with \(b_j\) the normal to side \(j\). Test \(1/B_r\) as a candidate rest-energy clock by holding the speed fixed. Separately test \(a=B_r\partial_R E\) as a slow Hamiltonian energy gradient, independent of an additive phase reference. A common mass shell has to justify either identification. In particular, for a constant proper mass on a static metric the Hamiltonian in common time is \(N\sqrt{m_0^2c^4+c^2p^2}\). With proper momentum its curvature is \(N/m_0\), so the inverse-curvature clock is a different hypothesis, a varying inferred local rest mass.
 
-| Lower, inner to outer | Measured \(R^2a\) at endpoints | Phase \(E\) | Spread \(\sigma\) | Phase difference | Inverse radial recoil | Work times mobility |
+| Lower, inner to outer | Packet release \(R^2a\) at endpoints | Phase \(E\) | Spread \(\sigma\) | Phase difference | Inverse radial recoil | Work times mobility |
 |---|---:|---:|---:|---:|---:|---:|
 | 4 to 9 | 166.84, 152.54 | 250.59 | 137.10 | −133.74 | 145.15 | 127.93 |
 | 9 to 43 | 152.54, 126.30 | 214.56 | 113.61 | −114.56 | 144.17 | 109.55 |

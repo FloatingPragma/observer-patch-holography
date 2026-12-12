@@ -23,7 +23,7 @@ $$
 
 The leading term at a receiver counts length-$n$ walks weighted by inverse areas on entry. All lower terms use shorter walks. Up to seven links every walk to the receiver agrees between preparations, including its final side. At eight links all contributing walks lie in the first eight rings. The common direct counts still agree. Crossing the sector boundary the other way adds 4 and 13 arrivals on the two sides straddling the radial mark. Eighteen routes on each side visit the center exactly once. Each gets factor $6/5$ around 0 versus 1 around 152. The opposite launch one booking later cancels out of this difference.
 
-| Extra at comparison eight | Side toward ring position (3,7) | Side toward (3,8) |
+| Extra signal on record eight | Side toward ring position (3,7) | Side toward (3,8) |
 |---|---:|---:|
 | Other way around | 4 | 13 |
 | Extra from the center | 18/5 | 18/5 |

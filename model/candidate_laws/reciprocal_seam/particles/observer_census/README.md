@@ -2,7 +2,7 @@
 
 [Start with a reading](https://ldc.floatingpragma.ai/catalogue.html#primary). Identify the observer, the reference, the measurement and the comparison another observer can check. Only then invert the record. Report the complete set of compatible preparations within the tested family, and what further reading would separate them. A grouping available to an auditor needs its own delivery evidence before assigning it to one receiver.
 
-| Measured or tested comparison | What it resolves in the substrate | What it leaves open |
+| Observer reading or model test | What it resolves in the substrate | What it leaves open |
 | --- | --- | --- |
 | [Signed outward change](information/README.md) | A nonzero primary change identifies a strict repair and the side that held the double. Zero occurs at 119,530,277 quiet and 2,006,862 strict contacts. | The two input loads separate a quiet zero from a strict zero. Squaring the change loses the orientation. |
 | [Local sharp charge](information/README.md) | All 40,172,245 initial readings of +1 in thirds of e select singles. | Three colour letters have this reading. The bounds depend on the declared seven-letter calibration. |
