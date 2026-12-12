@@ -1,5 +1,7 @@
 # Work delivered to a separated receiver
 
+**[Does a more distant receiver fix the ordering?](../balanced_shell/README.md)** Keep the nine together and move the return at least four contacts from the preparation. Even the most favourable fixed blend of the return fields then gives the positive preparation a higher mean price. Both launch settings agree. Blending electric readings before squaring differs from actually sending the return to a randomly chosen receiver. Neither operation gives the isolated rest masses.
+
 **A complete neutral preparation can pay for the positive preparation and its separated negative partner on one shared set of contacts.** The mean delivered work is +.002990887. The free phase comparison and an energy-conserving meter agree. A signal 1.79124% of the time puts the meter above every starting energy while two joint comparisons still distinguish the output from independent fragments.
 
 The sign reverses at the next receiver and at half preparation duty. This measures a conditional conversion on a commissioned instrument. The result leaves the free rest ordering open.

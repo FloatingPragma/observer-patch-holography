@@ -1,5 +1,7 @@
 # Can the same visitor change what it pays on its next crossing?
 
+**[Does the radius set the change in price?](../incident_response/README.md)** A charged visitor crosses a pair that responds to incoming waves. The radius stays fixed. Spacing the returns four records apart instead of one moves the half point from 1.061 to 0.585 in units of inverse radius. One calibrated strength predicts all 104 contrasts. At one frequency a single quantum also gives a price ratio below the limit for a random classical wave with the same measured powers. The half point follows the clock setting.
+
 **Yes, on a charged birth with two active returns.** One colour visits the same two ends for 128 records in total. Shift how many of those records come before the first return. Its next crossing costs **0.006944** in one schedule and **0.131915** in another. Leave a private charge mark between the returns. Both now cost **0.069444**. No outcome has been discarded.
 
 [Plan](DESIGN.md) · [First readings](records.json) · [Direct payment plan](PRICE_PLAN.md) · [Direct readings](direct.json) · [Results](comparison.json) · [Calculation and assumptions](PROOF.md) · [Lean identities](Price.lean)

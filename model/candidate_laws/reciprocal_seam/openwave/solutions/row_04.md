@@ -1,5 +1,7 @@
 # Row 04 · Particle stability (Derrick escape)
 
+**[Do both changes leave the sender?](../row_04/two_fronts/README.md)** Replace a vacancy with a double at 1446750974. After three ordinary repairs both extra load units have left. The two receivers each see half a negative charge on average. Every sharp sum on that path still gives whole units. Comparing which charges go together recovers the path. Starting instead at 1446750969 gives identical final charge readings. The signed first contact tells the senders apart. A relay of local births explains the movement.
+
 **[Can two pairs catch a quantum signal?](../row_04/capture/README.md)** Two pairs open at different times and finish together. They can keep a quantum correlation with the source after discarding the radiation. On this apparatus a head start of one record suffices. Opening together always allows a classical explanation. At delay 43 the pairs also pass when all eight local flag combinations count. The stations compare records afterwards. No sender result guides the receivers. Radiation between fixed charges explains the result.
 
 **[Two appointments after one ordinary opening](../row_04/joint_birth/paired/README.md)** · The full 26-pair detector has a uniform guarantee on matched copies one record apart. At least one reported joint lower bound exceeds 0.00060. The first measured response and the rotation law suffice under the stated error bounds. Independent rational elimination confirmed the calibration margin. A single wait can still miss the signal.

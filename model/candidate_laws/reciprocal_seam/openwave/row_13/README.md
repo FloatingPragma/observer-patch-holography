@@ -1,5 +1,7 @@
 # Row 13 · Can three quark-like constituents bind?
 
+**[Can all nine keep their readings after separation?](free_threshold/README.md)** At each of nine places, require the weak reading and the colour reading each on at least 30% of copies with that placement. If the isolated system keeps its full energy distribution, the chance of a disconnected placement passing this test is below one in a million for either launch. Drop the local test and three separated groups can have the same energy on 27 of 81 neutral patterns and 14 of 81 positive patterns. Persistence under every kind of breakup remains open.
+
 **[Can observers follow the same three groups?](released_colours/README.md)** Two colour settings identify the same three groups as the charge readings after the drive stops. An outside controller can then separate one group and keep the identity test intact. With return −2, 82.96% of the full positive preparation can reach the chosen destination within each branch’s starting mean field energy. Less than 0.07% of the neutral preparation can. This leaves the controller’s cost and free stability open.
 
 **[What does the controller remember?](work_record/README.md)** At equal net field work the joint score stays at most seven on every disconnected placement of either prepared launch. A supplied register balancing only the mean allows a selected positive split above 7.000006. It occurs on 4.5126% of trials after a start signal.
