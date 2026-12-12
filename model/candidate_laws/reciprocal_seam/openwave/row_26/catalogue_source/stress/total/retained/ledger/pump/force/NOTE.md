@@ -6,6 +6,8 @@
 
 Use release **20261203-electric-seams-v1**, run **level202-r7904**, manifest SHA-256 **c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac**. These are calculated follow-ups on the archived geometry. The receivers are 1360241572, 1360241575 and the participants on the two labelled rims. The [field contact indices](readings.json) use the [archived chart order](../read.py). Use the same six signed deliveries as the [single-sum measurement](../modular/NOTE.md), one per repetition, and the matched blank. Keep the preparations of the material and the stationary gradients equal. The drives have ended. The observers pair each free c2 advance with their own continuing c3 and c6 record. The timing choices below are supplied experimental settings.
 
+A [four-launch comparison](boost/NOTE.md) tests whether the local work could already carry conserved relativistic momentum on fixed face centres.
+
 ## A boundary that includes both sides of the shared faces
 
 The earlier [15-owner enclosure](../../NOTE.md) has a single material exit. Its large shared face could still mediate a force. Instead consider the field's own incidence graph, with an electric seam at one end and a magnetic face at the other. The powered displacement has the form
