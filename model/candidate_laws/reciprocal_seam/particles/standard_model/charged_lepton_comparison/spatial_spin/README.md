@@ -14,7 +14,7 @@ Write \(S_{ij}\) for a booked transposition of the endpoints, restoring intermed
 
 The signed source column has three strict pairs. For the middle tag, first transpose 03. Select the two end flags, then optionally select odd 13 and even 12 to prepare the other direction. The table gives the acceptance of the first selection and the chance of leaving the pair if the observer uses the actual incident transposition 01. Ranges cover **every** normalized input in the pair. The work includes the measured exterior squares, \(118/36\).
 
-| Flags 04,56 | First acceptance | Work in the connected comparison | Loss on 01 |
+| Flags 04,56 | First acceptance | Work on the connected contacts | Loss on 01 |
 |---|---:|---:|---:|
 | 0,0 | 3/4 | 91/9 | 3/4 |
 | 0,1 | 3/16 | 82/9 | 11/36 to 3/4 |

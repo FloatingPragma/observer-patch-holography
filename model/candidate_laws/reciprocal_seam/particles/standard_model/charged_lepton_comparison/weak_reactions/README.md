@@ -41,7 +41,7 @@ At **1569393434, 1569393435, 1569393432, 1569393060** the camera reads $V,D,V,D$
 
 For a distinct coherent experiment, prepare a strict pair on 1569393427 and 1569393426 as the reference and original weak tag. Use three alternating colour triples, one of them for exterior compensation. Set a balanced field on the 15-owner line in the receipt, with all other flux zero. Apply the two ordinary strict services and the intervening quiet one on this line. The detector compares idle with a booked transposition of the reference and each nominated endpoint. The transposition restores all intermediate stocks. The reciprocal flux change accompanies every exchange. A retained reference-charge copy and a deliberately moved tag are separate controls. [Native signed replay](custody.mjs)
 
-| Receiver paired with 1569393427 | Ordinary contacts | Copy reference charge | Book tag to 1569393060 |
+| Receiver paired with 1569393427 | Ordinary contacts | Copy the initial charge | Book tag to 1569393060 |
 | --- | ---: | ---: | ---: |
 | Original 1569393426 | 1 | 1/2 | 1/4 |
 | Both first endpoints, each | 1/4 | 1/4 | 1/4 |
