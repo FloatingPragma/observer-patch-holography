@@ -1,5 +1,11 @@
 # What the observer's scale reads with the electric field attached
 
+[A controlled three-chamber transfer](WEAK_MOBILITY.md) delivers all four angular components with probability above .99934 conditional on loading. Removing the intermediate checks gives zero at the far end.
+
+[A second service distinguishes the two five-double preparations](WEAK_LADDER.md) at the same charge and angular price. It accepts one with probability 1/484 and the other with probability zero. A wider inventory comparison finds two distinct terminal preparations.
+
+[Exchanging the entire contents before or after a wait](WEAK_DIFFERENTIAL.md) resolves a local clock difference. A phase proportional to total load on the common wait remains invisible.
+
 [With no checks in flight, B recovers the charged angular line](WEAK_FLIGHT.md) on .2376% to .2396% of A's prepared launches. A separate comparison certifies four entangled dimensions on arrival. With one bridge charge crosses but the whole line cannot.
 
 [A and H start at zero exchange energy and form both products on one link.](WEAK_THRESHOLD.md) The two angular lines together cost 6.83667 to 6.83856 exchange units. A balanced circulation removes the electric cost and gives 6.83726 to 6.83821. The same charge records also admit zero exchange energy outside this angular type.
