@@ -1,5 +1,7 @@
 # Row 14 · Baryons: mass ordering and charge profile
 
+On each of two fixed nine-site releases, holders compare the field readings on two independent copies in the same probe class. The neutral preparation stores 0.219842 and 0.222051 more units in fluctuations. The full field work differences are −0.168886 and +0.008588 respectively. The subtracted mean includes the positive core’s own steady field. These readings isolate a contribution to field work and leave the rest masses open. [Pair products and finite inference](../row_14/paired_work/README.md) · [Direct field replay](../row_14/paired_work/FULL.md)
+
 On two commissioned repairs the variance of the signed electric readings forces a neutral target's closest two groups to carry +e/3 together and the third to carry −e/3. With the same nine range anchors, resolving the individual sites changes the sign of the charge moment on 519 of 537 Level 1 layouts and all 14 surveyed Level 202 layouts. The electric work difference from the charged partner lies entirely on the outside probe link. [Charge cuts, resolution and the work of the probe](../row_14/partner_profile/README.md) · [Finite implication](../row_14/partner_profile/Profile.lean)
 
 Independent electric readings measured the work in the link to a charged companion. Subtracting that work from a material transition gave about −0.108 exchange units at two separations. Adding one measured third of winding flux reversed the internal energy difference to about +0.422. [Which energy belongs to the transition?](../row_14/companion_spectroscopy/README.md)

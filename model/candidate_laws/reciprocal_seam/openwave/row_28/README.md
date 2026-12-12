@@ -1,5 +1,9 @@
 # Row 28 · Cosmological constant and expansion
 
+On three pairs on the 80-owner sphere, independent optical pulses predict the interference loss after one local tick. At an absolute probability error of 10⁻⁸ all three computed losses lie below the tested thermal range for inverse temperatures up to 21 records. The construction supplies the ground reference. [What the clock tests](vacuum_balance/README.md)
+
+On the flat dust and constant vacuum branch, thirteen correlated DESI distances constrain the product of the vacuum rate and acoustic ruler. The Level 202 rate requires a ruler of 146.80–160.90 Mpc or 147.21–158.53 Mpc with the replacement forest analysis. A weighted comparison of two spectral drifts separates this rate from a fixed Planck reference under a stated error budget. A free constant vacuum can give identical readings. [Ruler bounds and a two-line forecast](acoustic_scale/README.md)
+
 Four loop launches and 27 electric readings determined the relative optical weights of all 27 faces on the Level 1 sphere. Those weights predicted 2,415 readings on different launches. Observer 0 then timed a six-tick round trip to observer 33. [Can four electric loops measure an area and predict a distance?](optical_area/README.md)
 
 On the complete Level 1 sphere, observers 0 and 3 calibrated a clock for a two-face cap using one standing pulse. It predicted the fourth seam reading on that pulse. A different pulse with identical initial cap data gave a disjoint reading. [What must two neighbours compare to predict their next reading?](cap_modular_clock/README.md)

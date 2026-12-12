@@ -1,0 +1,7 @@
+# Subtracting the mean field on copies of one preparation
+
+The outside link accounts for the entire work difference after the [two local repairs](../partner_profile/README.md). The uniform nine-site experiment for OW-13 supplied a second comparison. We saw both layouts, their pair products and the reversal of the total work difference before this test. This is a deduction from existing data. No claim of blind selection.
+
+Compare the neutral and positive preparation on **each** layout, with the same nine sites, groups and probe address. Use independent copies from a fixed probe class to isolate the part of the electric readings that varies from copy to copy. Use the gradient determined by the outward cuts. Check the prediction of a larger neutral variance from the within-group pair products against a direct solution on all 81 charge assignments. Bound the change if all excess field work goes into fluctuations. Retain the total work as a rival measure. As a control fix the weak position in each triple but keep the three regional charges and their probabilities. Check the envelope across every location of the compensating probe. Reverse the two calibrations in a signed control. Test the effect of finite errors in the measured pair covariances.
+
+An ordering of the variance contribution would be a source measurement. To infer a mass ordering one would need a theorem or a separate measurement of how the total energy changes when the two prepared objects are exchanged at a common reference.
