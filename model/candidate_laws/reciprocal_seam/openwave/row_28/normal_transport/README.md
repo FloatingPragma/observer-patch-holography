@@ -1,5 +1,7 @@
 # Can three shared directions tell a shell from a horizon?
 
+A [travelling gyroscope](../gyro/README.md) could supply an independent comparison on a supported sphere. Two speeds suffice. The Level 202 two-colour transport fails the full family of delayed laps even allowing unrecorded whole turns.
+
 **A calibrated spatial comparison can.** Three observers seen from the
 centre at known openings, together with their three directions from a
 fourth observer on the same round shell, can determine its static lapse
