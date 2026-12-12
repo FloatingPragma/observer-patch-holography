@@ -12,6 +12,8 @@ for evidence of the coupling.
 [Comparison](measure.py) · [Controls](comparison.json) ·
 [Moment proof](Fifth.lean) · [One-entry proof and provenance](PAIRING.md)
 
+[Can the other station supply the pairing?](REFERENCE.md) On a fresh comparison between 1 and 25, the neighbouring stock carries away the whole complementary weak count. The two stations together give a visible return. No measurement preserving the outside load produces the corresponding local coherence.
+
 ## The experiment
 
 The [authenticated Level 1 chart](../contrast_routing/README.md) records the

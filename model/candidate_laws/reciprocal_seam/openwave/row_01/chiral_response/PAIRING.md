@@ -111,6 +111,8 @@ effective excitation with a different load identification or a measured
 reservoir carrying the missing load. Assuming an electrically silent weak
 stock in that reservoir would already assume the desired result.
 
+[Can the other station supply the pairing?](REFERENCE.md) On a fresh comparison between 1 and 25, the neighbouring stock carries away the whole complementary weak count. The two stations together give a visible return. No measurement preserving the outside load produces the corresponding local coherence.
+
 ## Earlier OPH evidence and choices
 
 The [26 October 2026 chiral action](https://github.com/FloatingPragma/observer-patch-holography/blob/53df9a2b91bf8d0bfe16e32e8db7a7e9f5c27025/model/common_source/chiral_candidate/ACTION.md#L28-L104)
