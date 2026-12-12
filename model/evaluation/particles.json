@@ -26,7 +26,7 @@
         ]
       },
       "u": {
-        "note": "The common colour and weak response is resolved on the occupied doublet. The prepared +2e/3 charge and colour channel ties up, charm and top. A light up-type production or scattering tag on the same spin-half carrier would distinguish this assignment.",
+        "note": "A single contact converts two weak singlets into a pair of doublet components on the same colour tips. A three-turn asymmetry also appears on a bare weak pair. Physical handedness and generation remain unresolved. The common colour and weak response is resolved on the occupied doublet. The prepared +2e/3 charge and colour channel ties up, charm and top. A light up-type production or scattering tag on the same spin-half carrier would distinguish this assignment.",
         "evidence": [
           "model/candidate_laws/reciprocal_seam/particles/standard_model/QUARKS.md",
           "model/candidate_laws/reciprocal_seam/openwave/row_12/rim_singlet/readings.json",
@@ -36,7 +36,10 @@
           "model/candidate_laws/reciprocal_seam/openwave/premises/reconstruction_quark_review/README.md",
           "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_identity/README.md",
           "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_flavour/README.md",
-          "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_spin/README.md"
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_spin/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/weak_handedness/README.md",
+          "model/candidate_laws/reciprocal_seam/openwave/row_12/production_current/README.md",
+          "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/README.md"
         ],
         "additional_comparisons": [
           {
@@ -80,11 +83,29 @@
             "label": "Rotation and exchange on independent singlets",
             "finding": "Exchanging equal-charge regions within a single colour singlet gives contrast −1. Matched regions from independent singlets give +1/3. A booked spatial comparison can select a spin doublet, but overlap agreement permits a second angular response. Intrinsic spin and fermionic statistics remain open.",
             "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_spin/README.md"
+          },
+          {
+            "law": "Reciprocal Seam",
+            "label": "A weak contact on the same colour pairs",
+            "finding": "A single contact converts two weak singlets into a pair of doublet components on the same colour tips. A three-turn asymmetry also appears on a bare weak pair. Physical handedness and generation remain unresolved.",
+            "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/weak_handedness/README.md"
+          },
+          {
+            "law": "Reciprocal Seam",
+            "label": "Three signed charges predicted from weak records",
+            "finding": "Weak comparisons and a common vacancy calibration predict +2e/3 or −e/3 on each of three groups. Calibrated cuts around the full nine read zero or +e. The reference requires the chosen inventory. The electric rule supplies the changes used in the calibration.",
+            "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/production_current/README.md"
+          },
+          {
+            "law": "Reciprocal Seam",
+            "label": "Both released preparations against every disconnected placement at fixed pair products",
+            "finding": "The neutral and positive preparations retain three identifiable groups at every subsequent field comparison. Their mean field work is 0.580543 and 0.593016. Every disconnected placement with the same pairwise charge products costs at least 0.596655 and 0.600238 respectively. Cheaper disconnected controls keep the individual frequencies and a strong coherent signal while changing products between groups.",
+            "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/README.md"
           }
         ]
       },
       "c": {
-        "note": "The common colour and weak response is resolved on the occupied doublet. The prepared +2e/3 charge and colour channel ties up, charm and top. A charm-tagged production or weak daughter on the same spin-half carrier would distinguish this assignment.",
+        "note": "A single contact converts two weak singlets into a pair of doublet components on the same colour tips. A three-turn asymmetry also appears on a bare weak pair. Physical handedness and generation remain unresolved. The common colour and weak response is resolved on the occupied doublet. The prepared +2e/3 charge and colour channel ties up, charm and top. A charm-tagged production or weak daughter on the same spin-half carrier would distinguish this assignment.",
         "evidence": [
           "model/candidate_laws/reciprocal_seam/particles/standard_model/QUARKS.md",
           "model/candidate_laws/reciprocal_seam/openwave/row_12/rim_singlet/readings.json",
@@ -94,7 +115,10 @@
           "model/candidate_laws/reciprocal_seam/openwave/premises/reconstruction_quark_review/README.md",
           "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_identity/README.md",
           "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_flavour/README.md",
-          "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_spin/README.md"
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_spin/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/weak_handedness/README.md",
+          "model/candidate_laws/reciprocal_seam/openwave/row_12/production_current/README.md",
+          "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/README.md"
         ],
         "additional_comparisons": [
           {
@@ -138,11 +162,29 @@
             "label": "Rotation and exchange on independent singlets",
             "finding": "Exchanging equal-charge regions within a single colour singlet gives contrast −1. Matched regions from independent singlets give +1/3. A booked spatial comparison can select a spin doublet, but overlap agreement permits a second angular response. Intrinsic spin and fermionic statistics remain open.",
             "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_spin/README.md"
+          },
+          {
+            "law": "Reciprocal Seam",
+            "label": "A weak contact on the same colour pairs",
+            "finding": "A single contact converts two weak singlets into a pair of doublet components on the same colour tips. A three-turn asymmetry also appears on a bare weak pair. Physical handedness and generation remain unresolved.",
+            "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/weak_handedness/README.md"
+          },
+          {
+            "law": "Reciprocal Seam",
+            "label": "Three signed charges predicted from weak records",
+            "finding": "Weak comparisons and a common vacancy calibration predict +2e/3 or −e/3 on each of three groups. Calibrated cuts around the full nine read zero or +e. The reference requires the chosen inventory. The electric rule supplies the changes used in the calibration.",
+            "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/production_current/README.md"
+          },
+          {
+            "law": "Reciprocal Seam",
+            "label": "Both released preparations against every disconnected placement at fixed pair products",
+            "finding": "The neutral and positive preparations retain three identifiable groups at every subsequent field comparison. Their mean field work is 0.580543 and 0.593016. Every disconnected placement with the same pairwise charge products costs at least 0.596655 and 0.600238 respectively. Cheaper disconnected controls keep the individual frequencies and a strong coherent signal while changing products between groups.",
+            "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/README.md"
           }
         ]
       },
       "t": {
-        "note": "The common colour and weak response is resolved on the occupied doublet. The prepared +2e/3 charge and colour channel ties up, charm and top. A heavy up-type resonance with its tagged weak decay on the same spin-half carrier would distinguish this assignment.",
+        "note": "A single contact converts two weak singlets into a pair of doublet components on the same colour tips. A three-turn asymmetry also appears on a bare weak pair. Physical handedness and generation remain unresolved. The common colour and weak response is resolved on the occupied doublet. The prepared +2e/3 charge and colour channel ties up, charm and top. A heavy up-type resonance with its tagged weak decay on the same spin-half carrier would distinguish this assignment.",
         "evidence": [
           "model/candidate_laws/reciprocal_seam/particles/standard_model/QUARKS.md",
           "model/candidate_laws/reciprocal_seam/openwave/row_12/rim_singlet/readings.json",
@@ -152,7 +194,10 @@
           "model/candidate_laws/reciprocal_seam/openwave/premises/reconstruction_quark_review/README.md",
           "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_identity/README.md",
           "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_flavour/README.md",
-          "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_spin/README.md"
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_spin/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/weak_handedness/README.md",
+          "model/candidate_laws/reciprocal_seam/openwave/row_12/production_current/README.md",
+          "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/README.md"
         ],
         "additional_comparisons": [
           {
@@ -196,11 +241,29 @@
             "label": "Rotation and exchange on independent singlets",
             "finding": "Exchanging equal-charge regions within a single colour singlet gives contrast −1. Matched regions from independent singlets give +1/3. A booked spatial comparison can select a spin doublet, but overlap agreement permits a second angular response. Intrinsic spin and fermionic statistics remain open.",
             "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_spin/README.md"
+          },
+          {
+            "law": "Reciprocal Seam",
+            "label": "A weak contact on the same colour pairs",
+            "finding": "A single contact converts two weak singlets into a pair of doublet components on the same colour tips. A three-turn asymmetry also appears on a bare weak pair. Physical handedness and generation remain unresolved.",
+            "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/weak_handedness/README.md"
+          },
+          {
+            "law": "Reciprocal Seam",
+            "label": "Three signed charges predicted from weak records",
+            "finding": "Weak comparisons and a common vacancy calibration predict +2e/3 or −e/3 on each of three groups. Calibrated cuts around the full nine read zero or +e. The reference requires the chosen inventory. The electric rule supplies the changes used in the calibration.",
+            "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/production_current/README.md"
+          },
+          {
+            "law": "Reciprocal Seam",
+            "label": "Both released preparations against every disconnected placement at fixed pair products",
+            "finding": "The neutral and positive preparations retain three identifiable groups at every subsequent field comparison. Their mean field work is 0.580543 and 0.593016. Every disconnected placement with the same pairwise charge products costs at least 0.596655 and 0.600238 respectively. Cheaper disconnected controls keep the individual frequencies and a strong coherent signal while changing products between groups.",
+            "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/README.md"
           }
         ]
       },
       "d": {
-        "note": "The common colour and weak response is resolved on the occupied doublet. The prepared −e/3 charge and colour channel ties down, strange and bottom. A light down-type production or scattering tag on the same spin-half carrier would distinguish this assignment.",
+        "note": "A single contact converts two weak singlets into a pair of doublet components on the same colour tips. A three-turn asymmetry also appears on a bare weak pair. Physical handedness and generation remain unresolved. The common colour and weak response is resolved on the occupied doublet. The prepared −e/3 charge and colour channel ties down, strange and bottom. A light down-type production or scattering tag on the same spin-half carrier would distinguish this assignment.",
         "evidence": [
           "model/candidate_laws/reciprocal_seam/particles/standard_model/QUARKS.md",
           "model/candidate_laws/reciprocal_seam/openwave/row_12/rim_singlet/readings.json",
@@ -210,7 +273,10 @@
           "model/candidate_laws/reciprocal_seam/openwave/premises/reconstruction_quark_review/README.md",
           "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_identity/README.md",
           "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_flavour/README.md",
-          "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_spin/README.md"
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_spin/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/weak_handedness/README.md",
+          "model/candidate_laws/reciprocal_seam/openwave/row_12/production_current/README.md",
+          "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/README.md"
         ],
         "additional_comparisons": [
           {
@@ -254,11 +320,29 @@
             "label": "Rotation and exchange on independent singlets",
             "finding": "Exchanging equal-charge regions within a single colour singlet gives contrast −1. Matched regions from independent singlets give +1/3. A booked spatial comparison can select a spin doublet, but overlap agreement permits a second angular response. Intrinsic spin and fermionic statistics remain open.",
             "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_spin/README.md"
+          },
+          {
+            "law": "Reciprocal Seam",
+            "label": "A weak contact on the same colour pairs",
+            "finding": "A single contact converts two weak singlets into a pair of doublet components on the same colour tips. A three-turn asymmetry also appears on a bare weak pair. Physical handedness and generation remain unresolved.",
+            "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/weak_handedness/README.md"
+          },
+          {
+            "law": "Reciprocal Seam",
+            "label": "Three signed charges predicted from weak records",
+            "finding": "Weak comparisons and a common vacancy calibration predict +2e/3 or −e/3 on each of three groups. Calibrated cuts around the full nine read zero or +e. The reference requires the chosen inventory. The electric rule supplies the changes used in the calibration.",
+            "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/production_current/README.md"
+          },
+          {
+            "law": "Reciprocal Seam",
+            "label": "Both released preparations against every disconnected placement at fixed pair products",
+            "finding": "The neutral and positive preparations retain three identifiable groups at every subsequent field comparison. Their mean field work is 0.580543 and 0.593016. Every disconnected placement with the same pairwise charge products costs at least 0.596655 and 0.600238 respectively. Cheaper disconnected controls keep the individual frequencies and a strong coherent signal while changing products between groups.",
+            "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/README.md"
           }
         ]
       },
       "s": {
-        "note": "The common colour and weak response is resolved on the occupied doublet. The prepared −e/3 charge and colour channel ties down, strange and bottom. A strangeness-sensitive production or weak daughter on the same spin-half carrier would distinguish this assignment.",
+        "note": "A single contact converts two weak singlets into a pair of doublet components on the same colour tips. A three-turn asymmetry also appears on a bare weak pair. Physical handedness and generation remain unresolved. The common colour and weak response is resolved on the occupied doublet. The prepared −e/3 charge and colour channel ties down, strange and bottom. A strangeness-sensitive production or weak daughter on the same spin-half carrier would distinguish this assignment.",
         "evidence": [
           "model/candidate_laws/reciprocal_seam/particles/standard_model/QUARKS.md",
           "model/candidate_laws/reciprocal_seam/openwave/row_12/rim_singlet/readings.json",
@@ -268,7 +352,10 @@
           "model/candidate_laws/reciprocal_seam/openwave/premises/reconstruction_quark_review/README.md",
           "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_identity/README.md",
           "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_flavour/README.md",
-          "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_spin/README.md"
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_spin/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/weak_handedness/README.md",
+          "model/candidate_laws/reciprocal_seam/openwave/row_12/production_current/README.md",
+          "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/README.md"
         ],
         "additional_comparisons": [
           {
@@ -312,11 +399,29 @@
             "label": "Rotation and exchange on independent singlets",
             "finding": "Exchanging equal-charge regions within a single colour singlet gives contrast −1. Matched regions from independent singlets give +1/3. A booked spatial comparison can select a spin doublet, but overlap agreement permits a second angular response. Intrinsic spin and fermionic statistics remain open.",
             "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_spin/README.md"
+          },
+          {
+            "law": "Reciprocal Seam",
+            "label": "A weak contact on the same colour pairs",
+            "finding": "A single contact converts two weak singlets into a pair of doublet components on the same colour tips. A three-turn asymmetry also appears on a bare weak pair. Physical handedness and generation remain unresolved.",
+            "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/weak_handedness/README.md"
+          },
+          {
+            "law": "Reciprocal Seam",
+            "label": "Three signed charges predicted from weak records",
+            "finding": "Weak comparisons and a common vacancy calibration predict +2e/3 or −e/3 on each of three groups. Calibrated cuts around the full nine read zero or +e. The reference requires the chosen inventory. The electric rule supplies the changes used in the calibration.",
+            "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/production_current/README.md"
+          },
+          {
+            "law": "Reciprocal Seam",
+            "label": "Both released preparations against every disconnected placement at fixed pair products",
+            "finding": "The neutral and positive preparations retain three identifiable groups at every subsequent field comparison. Their mean field work is 0.580543 and 0.593016. Every disconnected placement with the same pairwise charge products costs at least 0.596655 and 0.600238 respectively. Cheaper disconnected controls keep the individual frequencies and a strong coherent signal while changing products between groups.",
+            "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/README.md"
           }
         ]
       },
       "b": {
-        "note": "The common colour and weak response is resolved on the occupied doublet. The prepared −e/3 charge and colour channel ties down, strange and bottom. A bottom-tagged production or weak daughter on the same spin-half carrier would distinguish this assignment.",
+        "note": "A single contact converts two weak singlets into a pair of doublet components on the same colour tips. A three-turn asymmetry also appears on a bare weak pair. Physical handedness and generation remain unresolved. The common colour and weak response is resolved on the occupied doublet. The prepared −e/3 charge and colour channel ties down, strange and bottom. A bottom-tagged production or weak daughter on the same spin-half carrier would distinguish this assignment.",
         "evidence": [
           "model/candidate_laws/reciprocal_seam/particles/standard_model/QUARKS.md",
           "model/candidate_laws/reciprocal_seam/openwave/row_12/rim_singlet/readings.json",
@@ -326,7 +431,10 @@
           "model/candidate_laws/reciprocal_seam/openwave/premises/reconstruction_quark_review/README.md",
           "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_identity/README.md",
           "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_flavour/README.md",
-          "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_spin/README.md"
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_spin/README.md",
+          "model/candidate_laws/reciprocal_seam/particles/standard_model/weak_handedness/README.md",
+          "model/candidate_laws/reciprocal_seam/openwave/row_12/production_current/README.md",
+          "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/README.md"
         ],
         "additional_comparisons": [
           {
@@ -370,6 +478,24 @@
             "label": "Rotation and exchange on independent singlets",
             "finding": "Exchanging equal-charge regions within a single colour singlet gives contrast −1. Matched regions from independent singlets give +1/3. A booked spatial comparison can select a spin doublet, but overlap agreement permits a second angular response. Intrinsic spin and fermionic statistics remain open.",
             "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_spin/README.md"
+          },
+          {
+            "law": "Reciprocal Seam",
+            "label": "A weak contact on the same colour pairs",
+            "finding": "A single contact converts two weak singlets into a pair of doublet components on the same colour tips. A three-turn asymmetry also appears on a bare weak pair. Physical handedness and generation remain unresolved.",
+            "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/weak_handedness/README.md"
+          },
+          {
+            "law": "Reciprocal Seam",
+            "label": "Three signed charges predicted from weak records",
+            "finding": "Weak comparisons and a common vacancy calibration predict +2e/3 or −e/3 on each of three groups. Calibrated cuts around the full nine read zero or +e. The reference requires the chosen inventory. The electric rule supplies the changes used in the calibration.",
+            "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/production_current/README.md"
+          },
+          {
+            "law": "Reciprocal Seam",
+            "label": "Both released preparations against every disconnected placement at fixed pair products",
+            "finding": "The neutral and positive preparations retain three identifiable groups at every subsequent field comparison. Their mean field work is 0.580543 and 0.593016. Every disconnected placement with the same pairwise charge products costs at least 0.596655 and 0.600238 respectively. Cheaper disconnected controls keep the individual frequencies and a strong coherent signal while changing products between groups.",
+            "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/README.md"
           }
         ]
       },
