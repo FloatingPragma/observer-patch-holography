@@ -40,7 +40,7 @@ with $C$ the compensating triple. The electric update adds curls and $D^T C_{\rm
 
 For $p=1/2$ and **uniform coverage of all bonds**, summing the two powers over bonds before dividing gives $(1+\cos q)/2=\cos^2(q/2)$. Its half-power point is $qR=π/4$. This is an identity for the comparison geometry. The three measured strict addresses occupy only three bonds. Forecast their actual powers using each pair's measured $p$, addresses and the independently calibrated profiles. The upper two bands are held. No low-band fit is used.
 
-| Address or comparison | $q<π/4$ | $π/4$ to $π/2$ | $π/2$ to $3π/4$ | $3π/4$ to $π$ |
+| Model address or power statistic | $q<π/4$ | $π/4$ to $π/2$ | $π/2$ to $3π/4$ | $3π/4$ to $π$ |
 | --- | ---: | ---: | ---: | ---: |
 | Profiles | 12 | 28 | 25 | 14 |
 | 1 and 3 | .898160 | .682660 | .350496 | .066163 |

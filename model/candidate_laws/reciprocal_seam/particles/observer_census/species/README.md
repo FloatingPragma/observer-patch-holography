@@ -15,7 +15,7 @@ The Level 202 receiver comparisons distinguish several signals. **No registered 
 
 For the conventional elementary list used here count three charged leptons, three neutrino flavours, six quark flavours, photon, gluon, W, Z and Higgs. Count conjugates together and leave colour components and polarizations inside their target. This gives **17 named targets**. The [research register](../../standard_model/README.md) lists W⁺ and W⁻ separately. Collapsing this sign gives the same set as normalizing all the targets of the **13 Collider groups** below. The normalization is a naming convention. The count is supplied before testing any measurement.
 
-| Collider group | Credited comparison | Remaining tie or missing identification |
+| Collider group | Credited Collider test | Remaining tie or missing identification |
 |---|---|---|
 | Electron, muon, tau | Source, control | Charged weak stock, scalar, three generations |
 | Positron, antimuon, antitau | None | Directed peer flux or a supplied stock |
@@ -35,7 +35,7 @@ The [controlled matter tests](../../standard_model/README.md) resolve additional
 
 ## Count the evidence once
 
-| Question | Groups with an eligible measurement | Groups credited |
+| Question | Groups with an eligible model reading | Groups credited |
 |---|---:|---:|
 | Source | 7 | 7 |
 | Receiver | 2 | 2 |
