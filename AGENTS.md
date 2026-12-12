@@ -253,8 +253,7 @@ Push CI ([tools/CI.md](tools/CI.md)) checks the following. Run the matching comm
 - A changed `.tex` source: `python tools/refresh_paper_release.py --preview`, then commit the rebuilt PDFs and
   `paper/paper_release_manifest.json` with it.
 - A new model test: run its folder as CI does, `python -m pytest -q -W error -o consider_namespace_packages=true
-  <folder>`. Mark a test that reads the Large Defect Collider checkout `@pytest.mark.collider`, and add any new
-  package to `model/requirements-tests.txt`.
+  <folder>`, and add any new package to `model/requirements-tests.txt`.
 
 ## The `docs/` directory
 
