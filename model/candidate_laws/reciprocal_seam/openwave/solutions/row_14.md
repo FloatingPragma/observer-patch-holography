@@ -1,5 +1,7 @@
 # Row 14 · Baryons: mass ordering and charge profile
 
+**[Would two means suffice?](../row_14/bare_reference/README.md#would-two-means-suffice)** The two receivers that agree on the interference differ by .21742410 in the contrast of mean work changes. A measured upper bound below .21056 including errors would exclude a tie under the stated response assumptions. This independent measurement is open.
+
 **[How much work could the receiver be hiding?](../row_14/bare_reference/README.md)** A pulse at 34–35 changes the weak label on 60.3956% of trials in either direction. If at least 95% of each final receiver energy distribution fits in one window of width 0.30, a neutral excess above 0.022254 follows under the stated calibration. The receiver window still needs measuring. A wider receiver can reverse the order while returning the same interference.
 
 **[Can partners trade places without losing a group?](../row_13/protected_route/README.md)** Check the stationary price for the original opening and the outward sum at 13 after each exchange round. Together they rule out every wrong step among 4,834 alternatives on this preparation at the stated precision. The price alone allows a change that breaks a group. The successful trade needs a drive. A separate bound on loss including radiation needs an isolated work reference.

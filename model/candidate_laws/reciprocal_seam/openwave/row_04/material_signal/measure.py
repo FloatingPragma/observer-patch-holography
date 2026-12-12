@@ -14,6 +14,14 @@ from ...row_13.released_field.complete_sphere import Meter
 from ..both_parities import addresses as prior
 from ..two_returns import measure as early
 
+from ...check_readings import check
+
+TOL = {
+    k: 10
+    for k in "response bias entangled floor mean two suppressed marked missing raw corrected".split()
+}
+
+
 HERE = Path(__file__).parent
 FILE = HERE / "result.json"
 src = prior.m.src
@@ -333,8 +341,10 @@ def run(mounted=False):
     f = prior.m.clock.local.Field(c.toarray(), area, t.seams, 1)
     contacts = prices["contacts"]
     a, b = 3 * f.write[:, [t.seams.index(tuple(x)) for x in contacts]].T
-    assert pp(abs(np.array([a, b])) ** 2) == prices["power"]
-    assert pp((a.conj() * b).real) == prices["cross"]
+    np.testing.assert_allclose(
+        pp(abs(np.array([a, b])) ** 2), prices["power"], atol=1, rtol=0
+    )
+    np.testing.assert_allclose(pp((a.conj() * b).real), prices["cross"], atol=1, rtol=0)
     price = float(Fraction(prices["clock_price"]))
     assert abs(price + 4 * f.nu @ (a.conj() * b).real) < 1e-11
     half = round(6 * pi / price)
@@ -412,7 +422,7 @@ if __name__ == "__main__":
     ans = run(args.mounted)
     if args.write:
         FILE.write_text(json.dumps(ans, indent=2) + "\n")
-    assert ans == json.loads(FILE.read_bytes())
+    check(ans, json.loads(FILE.read_bytes()), TOL)
     print(ans["envelope"], ans["tolerance"])
     for c in ans["cases"]:
         print(

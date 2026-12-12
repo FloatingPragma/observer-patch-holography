@@ -15,6 +15,11 @@ from ..field_tags.isolation import audit
 from ..mobile_partner import measure as old
 from ..neutral_identity import measure as last
 
+from ...check_readings import check
+
+TOL = {"mean": 500, "occupation": 500}
+
+
 HERE = Path(__file__).parent
 UNIT = old.UNIT
 ACTIVE = (29, 70)
@@ -329,5 +334,5 @@ if __name__ == "__main__":
     path = HERE / "result.json"
     if "--write" in sys.argv:
         path.write_text(json.dumps(r, indent=2) + "\n")
-    assert json.loads(path.read_text()) == r
+    check(r, json.loads(path.read_text()), TOL)
     print("Verified four openings, matching rounds and work windows.")

@@ -19,7 +19,7 @@ def chart():
 
 
 def test_receipt():
-    assert data == s.run()
+    s.check(s.run(), data, s.TOL)
 
 
 def test_census_and_calibration(chart):

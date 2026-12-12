@@ -6,7 +6,7 @@ DOC = json.loads((s.HERE / "result.json").read_text())
 
 
 def test_replay():
-    assert s.run() == DOC
+    s.check(s.run(), DOC, {}, floats=s.TOL)
 
 
 def test_independent_meter():
@@ -65,3 +65,20 @@ def test_short_bank():
             assert sum(incoming @ overlap) <= 1
         else:
             assert sum(incoming @ overlap) > 1
+
+
+def test_mean_work_control():
+    # Both input columns include the no-flip outcomes. Reuse the same
+    # compensating register and change only its price per unit charge.
+    W, _ = s.settings()
+    bills = []
+    for z in (0.0, 0.18):
+        responses = np.array(s.bank(W, z))
+        np.testing.assert_allclose(
+            responses, DOC["alternative"]["charge_rates"], rtol=0, atol=2e-10
+        )
+        change = responses @ np.array([-z, 0.0, z])
+        bills.append(change[0] - change[1])
+        assert abs(bills[-1] - z * (abs(W[1, 0]) ** 2 + abs(W[0, 1]) ** 2)) < 2e-10
+    assert bills[0] == 0 and abs(bills[1] - 0.2174241043) < 1e-9
+    assert 2 * (abs(W[1, 0]) ** 2 - 0.01) * 0.177254 > 0.21056

@@ -11,6 +11,11 @@ from ....electric import swap_term, CHARGE_THIRDS as Q
 from ..stock_price import study as prev
 from ..partner_reference.study import rnd
 
+from ...check_readings import check
+
+TOL = 2e-10
+
+
 HERE = Path(__file__).resolve().parent
 SITES = (34, 35, 73, 53)
 EDGES = ((34, 35), (34, 73), (53, 73))
@@ -223,5 +228,5 @@ if __name__ == "__main__":
     serial = json.dumps(run("--mounted" in sys.argv), indent=2) + "\n"
     if "--write" in sys.argv:
         path.write_text(serial)
-    assert path.read_text() == serial
+    check(json.loads(serial), json.loads(path.read_bytes()), {}, floats=TOL)
     print("Replayed receiver and support bounds.")

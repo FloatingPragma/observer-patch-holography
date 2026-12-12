@@ -1,0 +1,5 @@
+# What escapes a mean-field subtraction?
+
+Use the third encounter on age zero of the 722-work supply. Test the full electrical distribution by adding the response of a unit positive write times the final exchanged-order bit on each copy. Compare opposite marks after subtracting the direct displacement. Keep the earlier orders coherent. Does the cancellation survive ordered products? Which comparisons does it exclude?
+
+At 1374 and 1312 take the middle slot at three and the terminal bit together. Vary the first exposure between silence and full exchange, take four phase settings before the third, and measure the first phase harmonic of the bit and of its covariance with the slot. Check whether the first affects these joint readings despite identical mean subtractions. Derive the result from the two- and three-step transfer coefficients. A wrong contact, missed phase or copied second order must be distinguishable. This is an exploratory test of correlations and the scope of the one-face result.

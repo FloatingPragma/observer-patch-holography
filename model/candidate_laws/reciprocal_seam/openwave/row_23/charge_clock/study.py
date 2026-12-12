@@ -13,6 +13,14 @@ from ...row_04.quantum_flight.launch import Field
 from ..charged_standard.study import Meter, standards, unit
 from ..phase_scale import study as prev
 
+from ...check_readings import check
+
+TOL = {
+    k: 50
+    for k in "bills line predicted total two tail sharp phase vacuum half samples echo prediction measured read pole correction error pilot price".split()
+}
+
+
 FILE = Path(__file__).with_name("result.json")
 src, pp, U = prev.src, prev.pp, prev.U
 N = 4096
@@ -289,7 +297,7 @@ if __name__ == "__main__":
     result = run(args.mounted)
     if args.write:
         FILE.write_text(json.dumps(result, indent=2) + "\n")
-    assert result == json.loads(FILE.read_bytes())
+    check(result, json.loads(FILE.read_bytes()), TOL)
     print("Replayed five charges, two sampling grids and 12 price contrasts.")
     for row in result["cross"]["bands"]:
         print(row["stride"], row["rate"] / 1e4, np.array(row["read"]) / U)

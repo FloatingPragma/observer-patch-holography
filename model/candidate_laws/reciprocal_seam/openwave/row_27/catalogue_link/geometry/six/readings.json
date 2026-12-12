@@ -1,0 +1,106 @@
+{
+  "scope": "Exact algebra on arbitrary symmetric forms. No simulated observations.",
+  "frames_txyz": [
+    [
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "2",
+      "0",
+      "0",
+      "sqrt(3)"
+    ],
+    [
+      "2",
+      "0",
+      "0",
+      "-sqrt(3)"
+    ],
+    [
+      "2",
+      "sqrt(3)",
+      "0",
+      "0"
+    ],
+    [
+      "2",
+      "-sqrt(3)/2",
+      "3/2",
+      "0"
+    ],
+    [
+      "2",
+      "-sqrt(3)/2",
+      "-3/2",
+      "0"
+    ]
+  ],
+  "symmetric_entries": 10,
+  "design_rank": 6,
+  "deleting_frame_loses_joint_decoder": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "quantities": [
+    "lapse",
+    "two_way_optical",
+    "two_way_optical_minus_twice_lapse"
+  ],
+  "weights": [
+    [
+      "-3/2",
+      "1/12",
+      "1/12",
+      "1/9",
+      "1/9",
+      "1/9"
+    ],
+    [
+      "-1/3",
+      "1/6",
+      "1/6",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "8/3",
+      "0",
+      "0",
+      "-2/9",
+      "-2/9",
+      "-2/9"
+    ]
+  ],
+  "sharp_error_factors": [
+    "2",
+    "2/3",
+    "10/3"
+  ],
+  "witness_diagonal": [
+    "-1",
+    "5/3",
+    "5/3",
+    "5/3"
+  ],
+  "witness_readings": [
+    "-1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+  ],
+  "witness_outputs": [
+    "2",
+    "2/3",
+    "-10/3"
+  ]
+}

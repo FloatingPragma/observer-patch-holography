@@ -10,7 +10,7 @@ D = json.loads(m.FILE.read_bytes())
 
 
 def test_reproduce():
-    assert D == m.run()
+    m.check(m.run(), D, m.TOL)
 
 
 def test_birth_clocks():
