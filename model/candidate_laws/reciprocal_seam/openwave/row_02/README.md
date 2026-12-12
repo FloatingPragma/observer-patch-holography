@@ -1,5 +1,7 @@
 # Row 2 · Weighing a localized charged component
 
+[An exchange of one negative charge](dressed_charge/WEAK_RETURN.md) returns the original double blank to A. B finds the angular line in a blind frequency scan and two neighbours weigh the same frequency window by electric changes.
+
 [A phase between two placements](dressed_charge/WEAK_WHOLE.md) separates the responses of material, charge and line recovery at any two distinct positive algebraic waits on three releases.
 
 [A release with electric pricing active](dressed_charge/WEAK_LIVE.md) transmits the angular line at matched endpoint prices for both weak partners.

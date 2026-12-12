@@ -106,7 +106,12 @@ def energy(probability):
 def sample(rng, success, law):
     """Fixed starts at the blank. Keep every failure and all four outputs."""
     accepted = int(rng.binomial(BATCH, success, size=BLOCKS).sum())
-    return [TRIALS-accepted, *map(int, rng.multinomial(accepted, law))]
+    # The multinomial assigns the rounding remainder to its last cell.
+    # Forbid impossible final flags even in banks larger than 2**53.
+    support = np.flatnonzero(law)
+    hits = np.zeros(len(law), dtype=np.int64)
+    hits[support] = rng.multinomial(accepted, np.asarray(law)[support])
+    return [TRIALS-accepted, *map(int, hits)]
 
 
 def interval(counts, cells=(4,)):

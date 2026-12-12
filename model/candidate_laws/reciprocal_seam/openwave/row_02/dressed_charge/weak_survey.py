@@ -108,7 +108,9 @@ def peak(counts, n, single=False):
                                 (counts > np.roll(counts, -1)) & (counts > 2*n*error))
     if not candidates.size:
         raise ValueError("No resolved maximum")
-    index = int(candidates[0])
+    # A standard has a single tone. At high counts even its sidelobes
+    # can pass the significance cut that starts a multi-line survey.
+    index = int(counts.argmax()) if single else int(candidates[0])
     if single:
         # A known single tone in the first half turn. Beyond two bins
         # even the largest sidelobe is too small to give this frequency.

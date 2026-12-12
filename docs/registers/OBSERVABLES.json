@@ -4050,7 +4050,7 @@
    "category": "Particle Masses",
    "status": "Partial",
    "what": "The electron mass is the rest energy of the lightest charged lepton; it sets the size of atoms and the energy scale of chemistry.",
-   "why": "Two matched weak singlets give a charged pair with a measured angular excitation energy, but a second weak doublet from the same repair carries the same charge changes at zero internal cost.",
+   "why": "A receiver gaining one negative charge resolves a weak doublet with a spin-half response on return to its angular line, but the particle family and its free mass remain undetermined.",
    "premises": [
     "PR-15",
     "PR-47"
@@ -4125,6 +4125,7 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/weak_emission.py",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/weak_live.py",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/weak_whole.py",
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/weak_return.py",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/weak_angular.py",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/weak_crossing.py",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/weak_exchange.py",
@@ -6288,7 +6289,7 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "The electron's rest energy is the energy equivalent of its mass and anchors the energy scale of the charged-lepton sector.",
-   "why": "Two independent switching readings predict the measured pair excess after electric subtraction, while the choice of reference changes the cost and the electron assignment remains open.",
+   "why": "A clock and two electric probes agree on the energy of a delivered excitation above a double blank, while the source reference and identification as electron rest energy remain open.",
    "premises": [],
    "lean": [
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/ChargedBand.lean",
@@ -6377,6 +6378,7 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/weak_emission.py",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/weak_live.py",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/weak_whole.py",
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/weak_return.py",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/weak_angular.py",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/weak_crossing.py",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/weak_exchange.py",
