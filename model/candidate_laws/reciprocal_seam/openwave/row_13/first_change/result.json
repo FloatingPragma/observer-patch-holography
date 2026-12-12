@@ -1,0 +1,380 @@
+{
+  "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "index_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "probe": 78,
+  "transposition_support": [
+    [
+      1,
+      4
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      101,
+      2850
+    ],
+    [
+      102,
+      225
+    ],
+    [
+      103,
+      78
+    ],
+    [
+      104,
+      2
+    ]
+  ],
+  "rare": [
+    [
+      0,
+      12,
+      2
+    ],
+    [
+      0,
+      16,
+      1
+    ],
+    [
+      12,
+      16,
+      1
+    ],
+    [
+      17,
+      19,
+      1
+    ],
+    [
+      45,
+      65,
+      1
+    ]
+  ],
+  "small_supports": [
+    [
+      1,
+      4
+    ],
+    [
+      2,
+      35
+    ],
+    [
+      3,
+      255
+    ],
+    [
+      4,
+      1510
+    ],
+    [
+      5,
+      9423
+    ]
+  ],
+  "families": {
+    "13_neutral": {
+      "changes": [
+        [
+          4,
+          "1/18",
+          36
+        ],
+        [
+          5,
+          "0",
+          7
+        ]
+      ],
+      "distinct_words": 34,
+      "matchings": 42471,
+      "swap": {
+        "tested": 47628,
+        "minimum_gap": "11855275745561/11782779584641039098",
+        "example": [
+          35,
+          37,
+          54
+        ]
+      },
+      "controls": [
+        {
+          "centres": [
+            11,
+            8
+          ],
+          "count": 12,
+          "example": 9,
+          "price": "1/18",
+          "width": 4
+        },
+        {
+          "centres": [
+            20,
+            23
+          ],
+          "count": 12,
+          "example": 28,
+          "price": "1/18",
+          "width": 4
+        },
+        {
+          "centres": [
+            39,
+            38
+          ],
+          "count": 12,
+          "example": 3,
+          "price": "1/18",
+          "width": 4
+        },
+        {
+          "centres": [
+            9,
+            11
+          ],
+          "count": 2,
+          "example": 58,
+          "price": "0",
+          "width": 5
+        },
+        {
+          "centres": [
+            37,
+            78
+          ],
+          "count": 3,
+          "example": 27,
+          "price": "0",
+          "width": 5
+        },
+        {
+          "centres": [
+            37,
+            39
+          ],
+          "count": 2,
+          "example": 19,
+          "price": "0",
+          "width": 5
+        },
+        {
+          "centres": [
+            10,
+            33
+          ],
+          "count": 18,
+          "example": 0,
+          "price": "0",
+          "width": 6
+        }
+      ]
+    },
+    "14_neutral": {
+      "changes": [
+        [
+          4,
+          "-1/18",
+          48
+        ],
+        [
+          4,
+          "1/18",
+          84
+        ]
+      ],
+      "distinct_words": 123,
+      "matchings": 1374504,
+      "swap": {
+        "tested": 476280,
+        "minimum_gap": "112109952463/9164384121387474854",
+        "example": [
+          196,
+          10,
+          74
+        ]
+      },
+      "controls": [
+        {
+          "centres": [
+            11,
+            8
+          ],
+          "count": 84,
+          "example": 48,
+          "price": "1/18",
+          "width": 4
+        },
+        {
+          "centres": [
+            38,
+            39
+          ],
+          "count": 30,
+          "example": 30,
+          "price": "-1/18",
+          "width": 4
+        },
+        {
+          "centres": [
+            38,
+            77
+          ],
+          "count": 18,
+          "example": 730,
+          "price": "-1/18",
+          "width": 4
+        },
+        {
+          "centres": [
+            10,
+            33
+          ],
+          "count": 108,
+          "example": 0,
+          "price": "0",
+          "width": 6
+        }
+      ]
+    },
+    "13_positive": {
+      "changes": [
+        [
+          4,
+          "1/18",
+          12
+        ],
+        [
+          5,
+          "0",
+          8
+        ]
+      ],
+      "distinct_words": 17,
+      "matchings": 82531,
+      "swap": {
+        "tested": 47628,
+        "minimum_gap": "1036862774726866/123719185638730910529",
+        "example": [
+          51,
+          10,
+          58
+        ]
+      },
+      "controls": [
+        {
+          "centres": [
+            20,
+            23
+          ],
+          "count": 6,
+          "example": 27,
+          "price": "1/18",
+          "width": 4
+        },
+        {
+          "centres": [
+            39,
+            38
+          ],
+          "count": 6,
+          "example": 5,
+          "price": "1/18",
+          "width": 4
+        },
+        {
+          "centres": [
+            9,
+            11
+          ],
+          "count": 8,
+          "example": 30,
+          "price": "0",
+          "width": 5
+        },
+        {
+          "centres": [
+            10,
+            33
+          ],
+          "count": 9,
+          "example": 1,
+          "price": "0",
+          "width": 6
+        }
+      ]
+    },
+    "14_positive": {
+      "changes": [
+        [
+          4,
+          "-1/18",
+          33
+        ],
+        [
+          4,
+          "1/18",
+          42
+        ]
+      ],
+      "distinct_words": 72,
+      "matchings": 2611380,
+      "swap": {
+        "tested": 476280,
+        "minimum_gap": "64101435637021/247438371277461821058",
+        "example": [
+          62,
+          9,
+          62
+        ]
+      },
+      "controls": [
+        {
+          "centres": [
+            11,
+            8
+          ],
+          "count": 42,
+          "example": 21,
+          "price": "1/18",
+          "width": 4
+        },
+        {
+          "centres": [
+            38,
+            39
+          ],
+          "count": 24,
+          "example": 57,
+          "price": "-1/18",
+          "width": 4
+        },
+        {
+          "centres": [
+            38,
+            77
+          ],
+          "count": 9,
+          "example": 784,
+          "price": "-1/18",
+          "width": 4
+        },
+        {
+          "centres": [
+            10,
+            33
+          ],
+          "count": 54,
+          "example": 27,
+          "price": "0",
+          "width": 6
+        }
+      ]
+    }
+  }
+}

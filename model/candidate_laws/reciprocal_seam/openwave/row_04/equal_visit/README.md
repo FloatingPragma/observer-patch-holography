@@ -4,6 +4,8 @@
 
 A [bound independent of the particular layout](PROOF.md) exceeds **94%** on every eligible contact in the stated class. No frequency, coupling, loop, return time or detector result selects the launch site. The exchange and terminal source reading are booked operations. The conclusion concerns the persistence of a prepared radiative particle. It leaves autonomous motion of a massive stock and binding open.
 
+**[Can a yes or no reading replace the packet sorter?](BINARY.md)** A calibrated reference at one power suffices. The bound exceeds 95.19% over every launching contact. After 13 records every stopped control falls below 88.59% on an independent upper test.
+
 [Design before acquisition](DESIGN.md) · [Delayed control](CONTROL.md) · [Signed source and detector](acquire.py) · [Every contact](trials.json) · [Second calculation](check.py) · [Results](result.json) · [Tests](test_visit.py) · [Lean](Visit.lean)
 
 ## What the observers do
