@@ -1,5 +1,7 @@
 # Row 11 · Charged-lepton families
 
+**Open on Reciprocal Seam, HOLD.** The [five-observer comparison](../row_11/README.md) resolves exactly three stationary pure weak-doublet directions in a specified charged sector on a balanced apparatus. All four binary settings with three different values give equal spacing. In the connected example, a pulse on either inner bond can lower a higher line by changing the outer exchange label. At fixed label each direction is unique. Neither interpretation gives the required spacing. The [independent check](../row_11/CHECK.md) separates the apparatus prediction from a carrier assignment.
+
 Eight overlapping charge-compatible supports in the 32-owner aperture share one weak centre. Ordered delivery preserves two distinguishable weak responses. The six-stock copy-exchange gives +1. Binding, fermionic exchange and three stationary carrier energies are open. [Observer tests and identification theorem](../../particles/standard_model/charged_lepton_comparison/composite_doublets/README.md) · [Formation, recoil and clock](../../particles/standard_model/charged_lepton_comparison/three_measurements/README.md)
 
 Observers 5 and 7 recorded three beat rates on the same transported neutral stock with equally shaped receiver openings. The first receiver predicted all three held returns at the second. Observer 4 used openings of a different shape and resolved only two rates. [Do three particle lines travel with the particle?](../row_10/family_clock/README.md)
@@ -15,14 +17,7 @@ Law: Reciprocal Seam ([specification](../../SPEC.md)), release `20261203-electri
 
 ## The observation
 
-Physicists assume three charged leptons because three excitations with the same charge readings show different
-inertia and different rest frequencies. Anderson and Neddermeyer (1936) found the muon in cosmic-ray cloud chambers:
-the curvature in a known magnetic field gives the momentum, the ionization and range give the velocity, and together
-they give a rest energy between those of the electron and the proton. Perl and collaborators (SLAC, 1975) found the tau
-as e⁺e⁻ → e^± μ^∓ events with missing energy that appear above a beam-energy threshold. The ratios come from
-frequencies on one instrument: the muon's spin-precession and muonium hyperfine frequencies in one magnet, and the tau
-pair-production threshold scanned against the beam energy. "Precisely three" comes from the absence of a fourth such
-branch in every search and from the width of the Z, which counts three light neutral partners.
+The electron, muon and tau have the same electric charge and differ in their measured rest energies. Compare a tagged release with its arrival, recoil or production threshold. The ordering must survive a change of apparatus. A count of light neutral partners by itself cannot exclude another charged branch. [Lepton measurements](https://pdg.lbl.gov/2026/tables/rpp2026-sum-leptons.pdf)
 
 The same observation in an OPH universe has these records:
 
@@ -93,8 +88,7 @@ The same observation in an OPH universe has these records:
    [`cor:declared-completion`, L1302](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1588):
    N_g = 3 by declaration. **Proved** (conditional). A bound on the law that excludes a fourth rate class with equal
    charge records: **open**.
-8. **The numbers.** The row names 1, 207 and 3477. The comparison is made once the three classes are weighed on one
-   reference, with its tolerance fixed beforehand. No ratio is compared here.
+8. **The numbers.** The [five-site comparison](../row_11/README.md) tests a necessary condition without choosing an energy zero. The middle line sits exactly halfway up the span. The target fraction is 206/3476. [No common calibration](../row_11/LineSpacing.lean) can remove this discrepancy. The comparison excludes the assignment of these lines to the three masses. A prediction of three rest energies from identified carriers is open.
 
 ## The premises
 
@@ -105,7 +99,7 @@ The same observation in an OPH universe has these records:
 | Second and third charged branch | pc-mu, Partial; pc-tau, Partial | [Family label](../premises/family_label/README.md): the home-load reader separates the −e double from the −e single; which branch is heavier is not yet shown |
 | Rest energy above vacuum | PR-156, Open | [Free body](../premises/free_body/README.md): free in every native record |
 | Spin and chirality of the branch | PR-47, Open | Not tested |
-| The numbers | `ow-11-lepton-spectrum`, Open; muon-mass, Open; tau-mass, Partial; koide, Open | Not compared |
+| The numbers | `ow-11-lepton-spectrum`, Open; muon-mass, Open; tau-mass, Partial; koide, Open | The balanced triplet misses the gap fraction |
 
 Register: [observables](../../../../../docs/registers/OBSERVABLES.json). The sharp charge camera of the archived Level 2
 sphere reads final stocks at −e, 0 and +e/3 and whole-unit transfers at the repaired gateways
@@ -143,20 +137,8 @@ spectator triplet, the changed law with complex link phases, and the home-load r
 
 ## The challenge
 
-A reading of the row takes "minima" as three valleys of one classical field energy, each holding a resting lump. The
-muon and the tau are unstable, so in ordinary quantum field theory they are no minima of anything; they are three poles
-of one charged-lepton propagator, the eigenvalues of a mass matrix on a family space whose basis is free (a U(3) frame).
-OPH reads the same thing in records: three rate classes on an observer's clock for excitations with identical charge
-records. The ratios are ratios of energies above the vacuum, so they need a vacuum-referenced reading and not only
-differences of rates.
+The observer test can ask where a tagged branch has least energy as its momentum varies. It does not require that the excitation survive every operation that changes its identity. A decay of a muon or tau is compatible with a rest reading of that parent. On the five-site apparatus, holding each label and the weak representation fixed leaves just one direction. That restriction alone supplies no momentum comparison. The masses need a common rest reference or an independent equivalent such as a calibrated recoil. Differences alone can falsify the spacing even when they cannot determine the ratios.
 
 ## Answer to OpenWave
 
-The row asks for exactly three charged-lepton minima with relative masses 1, 207 and 3477. In an OPH universe the minima
-are taken as rate classes that an observer's clock reads on excitations with identical charge records, and the ratios
-are ratios of their rest energies above one vacuum reference. On the Reciprocal Seam law one charged branch is measured
-(charge −0.99647, colour singlet), and the papers select a three-fold band as the family band by a proved conditional
-theorem; under the registered whole-stock route that band arrives at a receiver as a conserved three-valued record with
-one rate. The same band is the three directions of the cell, so records that separate the two roles are needed. A
-symmetric real register gives at most two rates (proved), irregular cells give three band levels of a declared
-generator, and three receiver-confirmed classes with their rest energies are not yet shown. No ratio is compared.
+The three outer-pair labels distinguish internal responses at charge −e. Under the supplied sum of exchange comparisons each is stationary. Independent pulses preserve the weak doublet and can mix the labels. The observer test that survives this distinction is the relative spacing. The calculated triple fails it even with each label held fixed. No result here excludes a different family assignment. To establish OW-11, follow three independently distinguished charged carriers to stationary minima on a shared rest comparison, justify the count on that domain and predict both ratios without fitting the readings. A named observer's measured premises with a complete implication to those comparisons suffice.

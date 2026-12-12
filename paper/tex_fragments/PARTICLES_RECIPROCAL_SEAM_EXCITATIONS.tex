@@ -816,6 +816,84 @@ same order. This follows by strict ordering and is checked in
 The Level 202 records supply neither this decay chain nor three rest
 energies on a common reference.
 
+\paragraph{Three stationary readings and the conditions for a minimum.}
+A test of a mass assignment can precede the choice of an energy zero.
+On fresh preparations of the level-202 path through owner 1569393544,
+five observers compare two strict pairs and a negative weak single.
+Two weak positions are neutral and three carry $-e$ each. Six positive
+colour readings inside the cut bring the total to $-e$. Three exterior
+readings close the charge balance. At the two ends compare each outer
+pair with its exchanged copy. Write $1$ for the odd result, $0$ for
+the even result. The respective preparations put the extra single
+at the left, middle and right vacancies of the opening with loads
+$(0,2,0,2,0)$. Their selected flag pairs $01,11,10$ have acceptance
+probabilities $3/4,1,3/4$.
+
+Number the sites $0$ to $4$ in path order. The observers compare electric
+readings $E_s$ in thirds of $e$ and exchange parities on separate copies.
+With face motion parked they assign the mean work of
+\[
+ H=F+\sum_{ij\in J}P_{ij},\qquad
+ F=\diag\left(\sum_s E_s^2/36\right),\qquad P_{ij}=(I-S_{ij})/2 .
+\]
+Here $S_{ij}$ exchanges the endpoints with their signed link writes
+and restores the intervening stocks. In a fixed tree frame it permutes
+the ten choices of the two neutral positions. The balanced opening,
+coherent parity comparisons and equal gains on the chosen pairs $J$
+are supplied. Subtracting the same exterior work on every copy leaves
+$F=1/4$ except on neutral pairs $01,34$, where $F=3/4$.
+
+\begin{proposition}[A ceiling on stationary weak doublets]
+On this opening at most three independent pure weak doublets at the
+specified charge are stationary under $H$. Four of the $2^{10}$ choices
+of $J$ give three distinct such lines. Their spacing is equal.
+\end{proposition}
+\begin{proof}
+Let $L_{i,A}={\bf1}_{i\in A}$ for a two-element set $A$. The weak
+doublets are $D=\ker L$ of dimension five. Every exchange preserves
+$D$, so a stationary vector there must satisfy $LFu=0$.
+The columns of $L$ at $01$ and $34$ are independent. Thus
+$u_{01}=u_{34}=0$. The resulting space has dimension three with
+one direction for each of the selected flags. A triple requires
+invariance of this entire space. Writing $J_{ij}$ for the indicator
+of membership, the two outgoing coordinates vanish identically just when
+\[
+ J_{02}=J_{12}=b,\quad J_{03}=J_{04}=J_{13}=J_{14}=c,\quad
+ J_{23}=J_{24}=d .
+\]
+Indeed each outgoing row is the sum over one exchanged endpoint
+and must vanish on the kernel of the remaining incidence columns.
+With $a=J_{01}$ and $f=J_{34}$, the parities of both outer pairs
+commute with $H$. Substitution gives the three readings, in flag order,
+as $1/4+c+(b+d)/2$ plus $(b+f,a+f,a+d)$. All three differ exactly
+when $(a,b,d,f)=(1,0,1,0)$ or $(0,1,0,1)$, with either $c$.
+\end{proof}
+
+For $J=\{01,03,04,13,14,23,24\}$ the readings are
+$7/4,11/4,15/4$. Fixing a flag and the doublet leaves a single
+ray in each case. If the comparison holds just the charge and
+doublet fixed, a pulse $\exp(itP_{12})$ on the middle preparation
+or $\exp(itP_{23})$ on the highest transfers probability
+$(3/4)\sin^2(t/2)$ to the next lower flag. This follows by expanding
+the pulse as $I+(e^{it}-1)P_{ij}$. The mean falls by $3/8$ at
+$t=\pi/2$ and by a positive amount for arbitrarily small nonzero
+$t$. The control on the lowest preparation with $P_{12}$ raises
+the mean by $3/8$ at the same angle. These are calculated responses
+to interventions that change a flag. They imply no spontaneous decay.
+
+The middle line lies halfway up the span. The relative masses
+$1,207,3477$ require the fraction $206/3476$. Even if the labels
+are held fixed, no common affine calibration identifies these
+lines with the three rest energies. The
+\href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/openwave/row_11}{receiver comparisons and proofs}
+give the controlled perturbations on general connected trees and
+the separate result for sharp electric readings. For the latter,
+match displaced charges along tree paths with no opposite crossings
+on a seam. The quadratic work change dominates the sum of the
+individual changes from the same start, since every cross term is
+nonnegative. Under all restored endpoint exchanges every local
+minimum therefore has the same value.
+
 \subsection{The defect census and what footprints identify}
 \label{sec:rs-census}
 

@@ -3064,12 +3064,17 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L113"
      ],
      "status": "open",
-     "note": "The three readable band values have one rate on the booked transport. These are not three physical rest energies. Four observers prepared two electrically neutral colour singlets with opposite phases between three possible positions of a weak constituent. The same two-site detector predicted probabilities of 0.378 and 0.955. On 256 simulated copies of each preparation it clicked 102 and 236 times. Reversing the field dial reversed the readings. Observers 5 and 7 recorded three beat rates on the same transported neutral stock with equally shaped receiver openings. The first receiver predicted all three held returns at the second. Observer 4 used openings of a different shape and resolved only two rates. All 307 connected six-site cuts in one 32-owner aperture give eight charge matches sharing one weak centre. Two prepared doublets give different receiver probabilities and the same positive whole-copy exchange sign. Three rest minima are open.",
+     "note": "On a balanced Level 202 path five observers distinguish exactly three stationary weak doublets in four of 1,024 exchange settings. A pulse lowers either higher reading by changing its label. Even with labels fixed the middle gap fraction is 1/2 against 206/3476. The settings are supplied and the three rest energies are open.",
      "evidence": [
       "model/candidate_laws/reciprocal_seam/openwave/premises/family_label/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_18/placement_flavour/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_10/family_clock/README.md",
       "model/candidate_laws/reciprocal_seam/openwave/row_11/README.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_11/readings.json",
+      "model/candidate_laws/reciprocal_seam/openwave/row_11/CHECK.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_11/Minima.lean",
+      "model/candidate_laws/reciprocal_seam/openwave/row_11/PROOF.md",
+      "model/candidate_laws/reciprocal_seam/openwave/row_11/LineSpacing.lean",
       "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/composite_doublets/README.md",
       "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/composite_doublets/archive.json",
       "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/composite_doublets/Identification.lean",
@@ -4300,24 +4305,6 @@
        "finding": "Both twelve-site cores pass the joint charge and three-pair colour comparison above the two-singlet mixture ceiling on charge-selected trials. The finite thresholds and correlations leave the three generations within each charge type tied.",
        "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/fragment_threshold/README.md"
       },
-      },
-      {
-       "law": "Reciprocal Seam",
-       "label": "A weak contact on the same colour pairs",
-       "finding": "A single contact converts two weak singlets into a pair of doublet components on the same colour tips. A three-turn asymmetry also appears on a bare weak pair. Physical handedness and generation remain unresolved.",
-       "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/weak_handedness/README.md"
-      },
-      {
-       "law": "Reciprocal Seam",
-       "label": "Three signed charges predicted from weak records",
-       "finding": "Weak comparisons and a common vacancy calibration predict +2e/3 or −e/3 on each of three groups. Calibrated cuts around the full nine read zero or +e. The reference requires the chosen inventory. The electric rule supplies the changes used in the calibration.",
-       "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/production_current/README.md"
-      },
-      {
-       "law": "Reciprocal Seam",
-       "label": "Both released preparations against every disconnected placement at fixed pair products",
-       "finding": "The neutral and positive preparations retain three identifiable groups at every subsequent field comparison. Their mean field work is 0.580543 and 0.593016. Every disconnected placement with the same pairwise charge products costs at least 0.596655 and 0.600238 respectively. Cheaper disconnected controls keep the individual frequencies and a strong coherent signal while changing products between groups.",
-       "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/README.md"
       {
        "law": "Reciprocal Seam",
        "label": "Spatial rotation and whole-copy exchange on the fractional fillings",
@@ -4347,6 +4334,24 @@
        "label": "Rotation and exchange on independent singlets",
        "finding": "Exchanging equal-charge regions within a single colour singlet gives contrast −1. Matched regions from independent singlets give +1/3. A booked spatial comparison can select a spin doublet, but overlap agreement permits a second angular response. Intrinsic spin and fermionic statistics remain open.",
        "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_spin/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "A weak contact on the same colour pairs",
+       "finding": "A single contact converts two weak singlets into a pair of doublet components on the same colour tips. A three-turn asymmetry also appears on a bare weak pair. Physical handedness and generation remain unresolved.",
+       "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/weak_handedness/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Three signed charges predicted from weak records",
+       "finding": "Weak comparisons and a common vacancy calibration predict +2e/3 or −e/3 on each of three groups. Calibrated cuts around the full nine read zero or +e. The reference requires the chosen inventory. The electric rule supplies the changes used in the calibration.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/production_current/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Both released preparations against every disconnected placement at fixed pair products",
+       "finding": "The neutral and positive preparations retain three identifiable groups at every subsequent field comparison. Their mean field work is 0.580543 and 0.593016. Every disconnected placement with the same pairwise charge products costs at least 0.596655 and 0.600238 respectively. Cheaper disconnected controls keep the individual frequencies and a strong coherent signal while changing products between groups.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/README.md"
       }
      ]
     },
@@ -4392,24 +4397,6 @@
        "finding": "Both twelve-site cores pass the joint charge and three-pair colour comparison above the two-singlet mixture ceiling on charge-selected trials. The finite thresholds and correlations leave the three generations within each charge type tied.",
        "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/fragment_threshold/README.md"
       },
-      },
-      {
-       "law": "Reciprocal Seam",
-       "label": "A weak contact on the same colour pairs",
-       "finding": "A single contact converts two weak singlets into a pair of doublet components on the same colour tips. A three-turn asymmetry also appears on a bare weak pair. Physical handedness and generation remain unresolved.",
-       "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/weak_handedness/README.md"
-      },
-      {
-       "law": "Reciprocal Seam",
-       "label": "Three signed charges predicted from weak records",
-       "finding": "Weak comparisons and a common vacancy calibration predict +2e/3 or −e/3 on each of three groups. Calibrated cuts around the full nine read zero or +e. The reference requires the chosen inventory. The electric rule supplies the changes used in the calibration.",
-       "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/production_current/README.md"
-      },
-      {
-       "law": "Reciprocal Seam",
-       "label": "Both released preparations against every disconnected placement at fixed pair products",
-       "finding": "The neutral and positive preparations retain three identifiable groups at every subsequent field comparison. Their mean field work is 0.580543 and 0.593016. Every disconnected placement with the same pairwise charge products costs at least 0.596655 and 0.600238 respectively. Cheaper disconnected controls keep the individual frequencies and a strong coherent signal while changing products between groups.",
-       "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/README.md"
       {
        "law": "Reciprocal Seam",
        "label": "Spatial rotation and whole-copy exchange on the fractional fillings",
@@ -4439,6 +4426,24 @@
        "label": "Rotation and exchange on independent singlets",
        "finding": "Exchanging equal-charge regions within a single colour singlet gives contrast −1. Matched regions from independent singlets give +1/3. A booked spatial comparison can select a spin doublet, but overlap agreement permits a second angular response. Intrinsic spin and fermionic statistics remain open.",
        "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_spin/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "A weak contact on the same colour pairs",
+       "finding": "A single contact converts two weak singlets into a pair of doublet components on the same colour tips. A three-turn asymmetry also appears on a bare weak pair. Physical handedness and generation remain unresolved.",
+       "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/weak_handedness/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Three signed charges predicted from weak records",
+       "finding": "Weak comparisons and a common vacancy calibration predict +2e/3 or −e/3 on each of three groups. Calibrated cuts around the full nine read zero or +e. The reference requires the chosen inventory. The electric rule supplies the changes used in the calibration.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/production_current/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Both released preparations against every disconnected placement at fixed pair products",
+       "finding": "The neutral and positive preparations retain three identifiable groups at every subsequent field comparison. Their mean field work is 0.580543 and 0.593016. Every disconnected placement with the same pairwise charge products costs at least 0.596655 and 0.600238 respectively. Cheaper disconnected controls keep the individual frequencies and a strong coherent signal while changing products between groups.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/README.md"
       }
      ]
     },
@@ -4484,24 +4489,6 @@
        "finding": "Both twelve-site cores pass the joint charge and three-pair colour comparison above the two-singlet mixture ceiling on charge-selected trials. The finite thresholds and correlations leave the three generations within each charge type tied.",
        "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/fragment_threshold/README.md"
       },
-      },
-      {
-       "law": "Reciprocal Seam",
-       "label": "A weak contact on the same colour pairs",
-       "finding": "A single contact converts two weak singlets into a pair of doublet components on the same colour tips. A three-turn asymmetry also appears on a bare weak pair. Physical handedness and generation remain unresolved.",
-       "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/weak_handedness/README.md"
-      },
-      {
-       "law": "Reciprocal Seam",
-       "label": "Three signed charges predicted from weak records",
-       "finding": "Weak comparisons and a common vacancy calibration predict +2e/3 or −e/3 on each of three groups. Calibrated cuts around the full nine read zero or +e. The reference requires the chosen inventory. The electric rule supplies the changes used in the calibration.",
-       "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/production_current/README.md"
-      },
-      {
-       "law": "Reciprocal Seam",
-       "label": "Both released preparations against every disconnected placement at fixed pair products",
-       "finding": "The neutral and positive preparations retain three identifiable groups at every subsequent field comparison. Their mean field work is 0.580543 and 0.593016. Every disconnected placement with the same pairwise charge products costs at least 0.596655 and 0.600238 respectively. Cheaper disconnected controls keep the individual frequencies and a strong coherent signal while changing products between groups.",
-       "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/README.md"
       {
        "law": "Reciprocal Seam",
        "label": "Spatial rotation and whole-copy exchange on the fractional fillings",
@@ -4531,6 +4518,24 @@
        "label": "Rotation and exchange on independent singlets",
        "finding": "Exchanging equal-charge regions within a single colour singlet gives contrast −1. Matched regions from independent singlets give +1/3. A booked spatial comparison can select a spin doublet, but overlap agreement permits a second angular response. Intrinsic spin and fermionic statistics remain open.",
        "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_spin/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "A weak contact on the same colour pairs",
+       "finding": "A single contact converts two weak singlets into a pair of doublet components on the same colour tips. A three-turn asymmetry also appears on a bare weak pair. Physical handedness and generation remain unresolved.",
+       "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/weak_handedness/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Three signed charges predicted from weak records",
+       "finding": "Weak comparisons and a common vacancy calibration predict +2e/3 or −e/3 on each of three groups. Calibrated cuts around the full nine read zero or +e. The reference requires the chosen inventory. The electric rule supplies the changes used in the calibration.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/production_current/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Both released preparations against every disconnected placement at fixed pair products",
+       "finding": "The neutral and positive preparations retain three identifiable groups at every subsequent field comparison. Their mean field work is 0.580543 and 0.593016. Every disconnected placement with the same pairwise charge products costs at least 0.596655 and 0.600238 respectively. Cheaper disconnected controls keep the individual frequencies and a strong coherent signal while changing products between groups.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/README.md"
       }
      ]
     },
@@ -4576,24 +4581,6 @@
        "finding": "Both twelve-site cores pass the joint charge and three-pair colour comparison above the two-singlet mixture ceiling on charge-selected trials. The finite thresholds and correlations leave the three generations within each charge type tied.",
        "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/fragment_threshold/README.md"
       },
-      },
-      {
-       "law": "Reciprocal Seam",
-       "label": "A weak contact on the same colour pairs",
-       "finding": "A single contact converts two weak singlets into a pair of doublet components on the same colour tips. A three-turn asymmetry also appears on a bare weak pair. Physical handedness and generation remain unresolved.",
-       "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/weak_handedness/README.md"
-      },
-      {
-       "law": "Reciprocal Seam",
-       "label": "Three signed charges predicted from weak records",
-       "finding": "Weak comparisons and a common vacancy calibration predict +2e/3 or −e/3 on each of three groups. Calibrated cuts around the full nine read zero or +e. The reference requires the chosen inventory. The electric rule supplies the changes used in the calibration.",
-       "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/production_current/README.md"
-      },
-      {
-       "law": "Reciprocal Seam",
-       "label": "Both released preparations against every disconnected placement at fixed pair products",
-       "finding": "The neutral and positive preparations retain three identifiable groups at every subsequent field comparison. Their mean field work is 0.580543 and 0.593016. Every disconnected placement with the same pairwise charge products costs at least 0.596655 and 0.600238 respectively. Cheaper disconnected controls keep the individual frequencies and a strong coherent signal while changing products between groups.",
-       "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/README.md"
       {
        "law": "Reciprocal Seam",
        "label": "Spatial rotation and whole-copy exchange on the fractional fillings",
@@ -4623,6 +4610,24 @@
        "label": "Rotation and exchange on independent singlets",
        "finding": "Exchanging equal-charge regions within a single colour singlet gives contrast −1. Matched regions from independent singlets give +1/3. A booked spatial comparison can select a spin doublet, but overlap agreement permits a second angular response. Intrinsic spin and fermionic statistics remain open.",
        "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_spin/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "A weak contact on the same colour pairs",
+       "finding": "A single contact converts two weak singlets into a pair of doublet components on the same colour tips. A three-turn asymmetry also appears on a bare weak pair. Physical handedness and generation remain unresolved.",
+       "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/weak_handedness/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Three signed charges predicted from weak records",
+       "finding": "Weak comparisons and a common vacancy calibration predict +2e/3 or −e/3 on each of three groups. Calibrated cuts around the full nine read zero or +e. The reference requires the chosen inventory. The electric rule supplies the changes used in the calibration.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/production_current/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Both released preparations against every disconnected placement at fixed pair products",
+       "finding": "The neutral and positive preparations retain three identifiable groups at every subsequent field comparison. Their mean field work is 0.580543 and 0.593016. Every disconnected placement with the same pairwise charge products costs at least 0.596655 and 0.600238 respectively. Cheaper disconnected controls keep the individual frequencies and a strong coherent signal while changing products between groups.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/README.md"
       }
      ]
     },
@@ -4668,24 +4673,6 @@
        "finding": "Both twelve-site cores pass the joint charge and three-pair colour comparison above the two-singlet mixture ceiling on charge-selected trials. The finite thresholds and correlations leave the three generations within each charge type tied.",
        "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/fragment_threshold/README.md"
       },
-      },
-      {
-       "law": "Reciprocal Seam",
-       "label": "A weak contact on the same colour pairs",
-       "finding": "A single contact converts two weak singlets into a pair of doublet components on the same colour tips. A three-turn asymmetry also appears on a bare weak pair. Physical handedness and generation remain unresolved.",
-       "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/weak_handedness/README.md"
-      },
-      {
-       "law": "Reciprocal Seam",
-       "label": "Three signed charges predicted from weak records",
-       "finding": "Weak comparisons and a common vacancy calibration predict +2e/3 or −e/3 on each of three groups. Calibrated cuts around the full nine read zero or +e. The reference requires the chosen inventory. The electric rule supplies the changes used in the calibration.",
-       "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/production_current/README.md"
-      },
-      {
-       "law": "Reciprocal Seam",
-       "label": "Both released preparations against every disconnected placement at fixed pair products",
-       "finding": "The neutral and positive preparations retain three identifiable groups at every subsequent field comparison. Their mean field work is 0.580543 and 0.593016. Every disconnected placement with the same pairwise charge products costs at least 0.596655 and 0.600238 respectively. Cheaper disconnected controls keep the individual frequencies and a strong coherent signal while changing products between groups.",
-       "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/README.md"
       {
        "law": "Reciprocal Seam",
        "label": "Spatial rotation and whole-copy exchange on the fractional fillings",
@@ -4715,6 +4702,24 @@
        "label": "Rotation and exchange on independent singlets",
        "finding": "Exchanging equal-charge regions within a single colour singlet gives contrast −1. Matched regions from independent singlets give +1/3. A booked spatial comparison can select a spin doublet, but overlap agreement permits a second angular response. Intrinsic spin and fermionic statistics remain open.",
        "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_spin/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "A weak contact on the same colour pairs",
+       "finding": "A single contact converts two weak singlets into a pair of doublet components on the same colour tips. A three-turn asymmetry also appears on a bare weak pair. Physical handedness and generation remain unresolved.",
+       "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/weak_handedness/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Three signed charges predicted from weak records",
+       "finding": "Weak comparisons and a common vacancy calibration predict +2e/3 or −e/3 on each of three groups. Calibrated cuts around the full nine read zero or +e. The reference requires the chosen inventory. The electric rule supplies the changes used in the calibration.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/production_current/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Both released preparations against every disconnected placement at fixed pair products",
+       "finding": "The neutral and positive preparations retain three identifiable groups at every subsequent field comparison. Their mean field work is 0.580543 and 0.593016. Every disconnected placement with the same pairwise charge products costs at least 0.596655 and 0.600238 respectively. Cheaper disconnected controls keep the individual frequencies and a strong coherent signal while changing products between groups.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/README.md"
       }
      ]
     },
@@ -4760,24 +4765,6 @@
        "finding": "Both twelve-site cores pass the joint charge and three-pair colour comparison above the two-singlet mixture ceiling on charge-selected trials. The finite thresholds and correlations leave the three generations within each charge type tied.",
        "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/fragment_threshold/README.md"
       },
-      },
-      {
-       "law": "Reciprocal Seam",
-       "label": "A weak contact on the same colour pairs",
-       "finding": "A single contact converts two weak singlets into a pair of doublet components on the same colour tips. A three-turn asymmetry also appears on a bare weak pair. Physical handedness and generation remain unresolved.",
-       "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/weak_handedness/README.md"
-      },
-      {
-       "law": "Reciprocal Seam",
-       "label": "Three signed charges predicted from weak records",
-       "finding": "Weak comparisons and a common vacancy calibration predict +2e/3 or −e/3 on each of three groups. Calibrated cuts around the full nine read zero or +e. The reference requires the chosen inventory. The electric rule supplies the changes used in the calibration.",
-       "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/production_current/README.md"
-      },
-      {
-       "law": "Reciprocal Seam",
-       "label": "Both released preparations against every disconnected placement at fixed pair products",
-       "finding": "The neutral and positive preparations retain three identifiable groups at every subsequent field comparison. Their mean field work is 0.580543 and 0.593016. Every disconnected placement with the same pairwise charge products costs at least 0.596655 and 0.600238 respectively. Cheaper disconnected controls keep the individual frequencies and a strong coherent signal while changing products between groups.",
-       "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/README.md"
       {
        "law": "Reciprocal Seam",
        "label": "Spatial rotation and whole-copy exchange on the fractional fillings",
@@ -4807,6 +4794,24 @@
        "label": "Rotation and exchange on independent singlets",
        "finding": "Exchanging equal-charge regions within a single colour singlet gives contrast −1. Matched regions from independent singlets give +1/3. A booked spatial comparison can select a spin doublet, but overlap agreement permits a second angular response. Intrinsic spin and fermionic statistics remain open.",
        "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/quark_spin/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "A weak contact on the same colour pairs",
+       "finding": "A single contact converts two weak singlets into a pair of doublet components on the same colour tips. A three-turn asymmetry also appears on a bare weak pair. Physical handedness and generation remain unresolved.",
+       "source": "model/candidate_laws/reciprocal_seam/particles/standard_model/weak_handedness/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Three signed charges predicted from weak records",
+       "finding": "Weak comparisons and a common vacancy calibration predict +2e/3 or −e/3 on each of three groups. Calibrated cuts around the full nine read zero or +e. The reference requires the chosen inventory. The electric rule supplies the changes used in the calibration.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_12/production_current/README.md"
+      },
+      {
+       "law": "Reciprocal Seam",
+       "label": "Both released preparations against every disconnected placement at fixed pair products",
+       "finding": "The neutral and positive preparations retain three identifiable groups at every subsequent field comparison. Their mean field work is 0.580543 and 0.593016. Every disconnected placement with the same pairwise charge products costs at least 0.596655 and 0.600238 respectively. Cheaper disconnected controls keep the individual frequencies and a strong coherent signal while changing products between groups.",
+       "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/README.md"
       }
      ]
     },

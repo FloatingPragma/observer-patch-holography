@@ -1,5 +1,7 @@
 # Charged leptons and neutrinos
 
+Five Level 202 observers distinguish three preparations with the same negative charge by comparing the two outer pairs. Their stationary work readings on a balanced instrument are 7/4, 11/4 and 15/4 above a common exterior. Two inner pulses each lower the mean by 3/8 while changing the recorded label with probability 3/8. Even holding the labels fixed, equal gaps exclude the charged-lepton mass ratios on any common affine scale. [The three labels and their work readings](../../openwave/row_11/README.md)
+
 Receiver 1431127787 supplies a single negative weak candidate. Observer 1557806144 is common to eight connected six-site selections with the required charge counts. Two internal doublet preparations can be distinguished after delivery. Exchanging independent copies gives +1 on the calibrated tree. Physical spin, family-specific decay and three rest energies remain open. [Charged-lepton identification and exact source addresses](charged_lepton_comparison/composite_doublets/README.md)
 
 The neutral partner at a Level 202 birth identifies its negatively charged sibling for a ring experiment. The ring calculation gives the stationary insertion relative to parking the same stock and its directional inertia under a dipole impulse. Both predicted readings depend on the electric exposure. An additive energy per weak constituent leaves both comparisons invariant, including the neutral reference. [Weighing the charged sibling](../../openwave/row_02/electron_weighing/README.md)

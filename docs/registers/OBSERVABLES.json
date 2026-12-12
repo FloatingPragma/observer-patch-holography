@@ -6985,9 +6985,11 @@
    "category": "OpenWave Recovery",
    "status": "Open",
    "what": "The electron, muon and tau share one charge and spin and form three charged-lepton species with widely separated rest energies.",
-   "why": "A recovery has to produce exactly three charged species from one dynamics, with consistent recoil and formation energies for each.",
+   "why": "Five observers distinguish three charged lines, but an exchange can change their labels and even with labels fixed their equal spacing misses the lepton mass ratios.",
    "premises": [],
    "lean": [
+    "model/candidate_laws/reciprocal_seam/openwave/row_11/Minima.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_11/LineSpacing.lean",
     "Lean/SourceLaw/SilentSeamVacancy.lean",
     "Lean/ObserverPatchHolography/LeptonRegisterCharacterisation.lean",
     "Lean/SourceLaw/ChargedRegisterPole.lean",
@@ -7001,6 +7003,10 @@
     "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/composite_doublets/Identification.lean"
    ],
    "model": [
+    "model/candidate_laws/reciprocal_seam/openwave/row_11/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_11/PROOF.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_11/readings.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_11/CHECK.md",
     "model/candidate_laws/mamenas_visser/openwave/row_11/mass_blind/README.md",
     "model/evaluation/SCORECARD.md",
     "model/evaluation/openwave_criteria.json",
