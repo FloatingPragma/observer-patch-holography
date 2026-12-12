@@ -1,5 +1,10 @@
 # Reciprocal Seam OpenWave row programme
 
+## Which comparison separates the remaining alternatives?
+
+1. **13 and 14.** Start with the [identified releases](row_13/sharp_floor/README.md) and the control moving 7 to 5. Compare recoil on the same inventory after all preparation bookings stop. Require a record of motion with the same five colour comparisons and a common momentum and clock calibration. Check which [assigned cost](row_14/opposite_work/README.md), if either, predicts it.
+2. **04 and 23.** Use the [two local meters](row_04/local_copies/README.md) to check the incident directions used in the [charge return](row_23/charge_probe/README.md). A frozen signal and an added quantum must fail independently. Then test for a strength change across calibrated inputs with the exterior charges varied.
+
 ## How can the same records establish more?
 
 1. **13 and 14.** The [joint correlation](row_13/shared_phase/README.md) also appears after the three groups separate. Require the same identified groups and an independent test of their resistance to separation. Use the [opposite partners](row_14/paired_mass/README.md) to separate the measured interaction work from the local costs. Test equal response to a momentum transfer for a body and its opposite before dividing a paired energy by two.

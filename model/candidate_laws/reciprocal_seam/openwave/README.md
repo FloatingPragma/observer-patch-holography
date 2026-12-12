@@ -1,5 +1,7 @@
 # Reciprocal Seam OpenWave research
 
+[04 · Can one distant pair check the two-copy result?](row_04/local_copies/README.md) · [13 and 14 · How much work does it take to separate three identified groups?](row_13/sharp_floor/README.md) · [14 · Can the nine be weighed after subtracting their opposite partner?](row_14/opposite_work/README.md) · [23 · Can two charge records detect a change in the travelling modes?](row_23/charge_probe/README.md)
+
 [04 · Can two copies test persistence without selecting launches?](row_04/selection_free/README.md) · [13 and 14 · Can three groups develop a joint signal while left alone?](row_13/shared_phase/README.md) · [14 · Can opposite charges remove the price of a companion?](row_14/paired_mass/README.md) · [23 · Can a charged opening absorb a passing quantum?](row_23/free_response/README.md)
 
 [04 · Can an ordinary opening launch a clean packet?](row_04/passive_origin/README.md) · [13 and 14 · Can three phase comparisons locate all nine holders?](row_13/free_interaction/README.md) · [14 · Can nine clocks put both preparations on one scale?](row_14/common_origin/README.md) · [23 · Can observers measure the price of one charged source?](row_23/charge_origin/README.md)

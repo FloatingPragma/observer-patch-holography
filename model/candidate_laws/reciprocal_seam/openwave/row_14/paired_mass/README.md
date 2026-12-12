@@ -1,5 +1,7 @@
 # Can an opposite partner give the nine a common energy reference?
 
+**[Can the nine be weighed after subtracting their opposite partner?](../opposite_work/README.md)** Independent calibration predicts the work of a further exchange at 10–11. Two ways to share the measured price between opposite partners agree on all 26,244 complete bills. In layout 9, minimizing the average station price gives a neutral excess of 0.066892. Minimizing the highest gives a deficit of 0.234450. An independent rest reference is still needed.
+
 **A composite partner reproduces the opposite electric response of all nine slots on every exterior seam.** The balancing partner uses four ordinary holders per slot. Putting the two sides together keeps exactly the same counts of every stock in the neutral and charged comparisons. A price per unit charge cancels, whatever its value.
 
 The neutral pair costs **0.0482915** more on one matched arrangement. Changing how the two sets of words are paired can reverse that sign. Removing a separately calculable local contribution of the balancing preparation gives a stronger result. The neutral pair then costs **at least 0.134275 more** on that arrangement, even allowing every possible correlation of the word lists. These are complete and corrected field comparisons. Neither establishes that an isolated charged body and its opposite have equal rest energy.

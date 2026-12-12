@@ -1,5 +1,12 @@
 # What the 31 OpenWave grades measure
 
+## What can a distant pair tell about a prepared source?
+
+* **04 · Demonstrated on the radiative packet, expected ⚠️.** The [local comparison](row_04/local_copies/README.md) at 52–56 reproduces the two-copy result. The purity bound is 98.425%. An extra quantum changes the covariance even when every mean agrees. Source reset, repeated trials and moment calibration remain supplied.
+* **13 · Partial, expected ⚠️.** [Two strict services](row_13/sharp_floor/source/README.md) and prepared colours supply a neutral release with a 1/18 peak barrier. The [positive release](row_13/sharp_floor/positive/README.md) gives 0.008225. Independent incidence calculations agree with the [separation table](row_13/sharp_floor/README.md). The positive minima tie. Peak protection on booked exchanges leaves general binding open.
+* **14 · Partial, expected 🚧.** With [opposite partners](row_14/opposite_work/README.md) two independent calibrations agree on the whole price and reverse the inferred individual order. The held exchange checks the interaction. Rest calibration remains open.
+* **23 · Partial, expected 🚧.** The [terminal comparison](row_23/charge_probe/README.md) tests relative mode rotation. The response is unchanged. A [visitor at 77–79](row_13/sharp_floor/README.md) reads the predicted 0.012673 difference for neutral separation. The two positive minima look alike there. Neither comparison establishes intrinsic running.
+
 ## What remains after the preparation ends?
 
 * **04 · Demonstrated on the radiative packet, expected ⚠️.** [Two-copy interference](row_04/selection_free/README.md) retains all source outcomes and exposes a one-quantum component on 2.05384% of attempts. Its correlation with the three local records survives free evolution. Different ages expose a stopped signal. The calibrated source reset, isolated storage and two-copy receiver are extra apparatus.
