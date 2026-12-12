@@ -16,7 +16,7 @@ Set z = (2p−1) + i(2q−1). Its phase Θ gives the response and Γ = −log|z|
 
 ## The optical prediction after one tick
 
-| Owners | Measured Γ interval | Predicted ground Γ | Minimum thermal Γ at β ≤ 21 |
+| Owners | Γ from the optical pulse | Predicted ground Γ | Minimum thermal Γ at β ≤ 21 |
 | --- | ---: | ---: | ---: |
 | 1 and 3 | 0.004931941 to 0.004932002 | 0.004931968 to 0.004931976 | 0.004932335 |
 | 10 and 11 | 0.008146729 to 0.008146791 | 0.008146754 to 0.008146766 | 0.008147127 |
@@ -64,7 +64,7 @@ $$
 
 on the thermal branch. Lines with cos φ ≥ 0.96 have nonpositive right-hand contribution. [Lean](Balance.lean) checks the weighted inequality from the stated band and gain, its sum, the ground bound and the interval rejection. It takes the trigonometric estimates and the instrument equations as inputs.
 
-| Owners | S | Thermal lower bound | S with imposed thermal reference |
+| Owners | S | Thermal lower bound | S under the imposed thermal law |
 | --- | ---: | ---: | ---: |
 | 1 and 3 | 0.00405646 | 0.04597643 | 18.10419 |
 | 10 and 11 | 0.00746702 | 0.08416289 | 28.14138 |

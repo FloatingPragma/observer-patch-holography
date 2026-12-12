@@ -12,7 +12,7 @@ The audit constructs the nine-bin matrix from address permutations on coloured w
 
 Project the stopped tables onto the first $n$ standing waves $√{2/10} sin(πkr/10)$ ordered by the isolated motion. Compare the inverse tables **after projection**, so a trip through an unresolved mode and back contributes to the inferred interaction. Use the normalized sum and difference of the two endpoints, denoted by + and −. In each parity subtract the inverse of the projected observed table from the inverse of the projected reference. Divide by the outer product of the projected endpoint vector, checking the entire matrix against the resulting coefficient. Twice the off-diagonal exchange is the plus coefficient minus the minus coefficient. These are dimensionless quantities in the calibrated one-tag exchange units.
 
-| Reference at coincidence | Two modes | Four | Six | Eight | All nine |
+| Rule at coincidence | Two modes | Four | Six | Eight | All nine |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Stop at first coincidence | 1.532151 | 1.256004 | 1.075836 | 1.007853 | 1 |
 | Permit a return from coincidence | 0.664605 | 0.484504 | 0.376296 | 0.337705 | 1/3 |

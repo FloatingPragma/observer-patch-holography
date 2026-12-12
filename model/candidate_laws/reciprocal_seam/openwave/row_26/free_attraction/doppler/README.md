@@ -92,7 +92,7 @@ $[(1-\beta^2)M-1]/\beta^2=-\cos^2\chi/2$ for angle $\chi$ to the radial arm. The
 
 At $N=4096$ the electric relay returned the following. The ideal radial gains at speeds exactly $3/5,4/5$ are $41/32,17/9$. The measured speeds and the finite symbol account for the small departures.
 
-| Motion | Measured speed | Hand rate | Gain | Inferred pressure ratio | Held frequencies | Second sense reversed |
+| Motion | Speed from wave crossings | Hand rate | Gain | Inferred pressure ratio | Held frequencies | Second sense reversed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Radial | 0.599811 | 0.800116 | 1.281055 | −0.499854 | −0.499856 | +0.500217 |
 | Radial | 0.799427 | 0.600608 | 1.886331 | −0.499453 | −0.499456 | +0.501069 |

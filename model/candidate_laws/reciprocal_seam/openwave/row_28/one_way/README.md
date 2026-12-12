@@ -31,7 +31,7 @@ The [reader](measure.py) uses all 42 outward dates, seven at each gateway, from 
 
 On slot zero at each level, recover the central and remote phases separately from the cosine and sine counts. The simultaneous 99% bound is 0.008272 radians on a single stamp. A second difference has error at most four times this, about 0.03309 radians, even with correlated errors. For the widest triple the remote differences are +0.001245 radians at Level 13 and +0.005027 at Level 202. Neither determines a sign. The phase test also allows the central launch times to be equally spaced. Both gains and the absence of missed cycles in the hand are calibrated assumptions.
 
-| One-way comparison | Largest error at Level 13 | Largest error at Level 202 |
+| Phase replay | Largest error at Level 13 | Largest error at Level 202 |
 | --- | ---: | ---: |
 | Flat, separation one light tick | 0.001683 | 0.001690 |
 | Level-specific horizon rate on the Planck tick | 0.002144 | 0.001690 |

@@ -78,7 +78,7 @@ The [two-path proof](FieldMass.lean#L38) gives the intervening fifth reading and
 
 All stored electric records are exact rationals. The following sensitivity study allows an absolute error of $10^{-6}$ in each individual electric reading in units of $e/3$. Each six-term sum carries at most six times the single-reading error. The spatial and temporal differences carry at most 72 and 24 times that error. The reader propagates those bounds through the determinant with rational interval arithmetic. These are conservative deterministic enclosures assuming the calibrated recurrence and timing. They are neither sampling intervals nor a bound on changes of the physical model.
 
-| Measurement | Enclosure for the common squared parameter |
+| Electric pulse protocol | Enclosure for the common squared parameter |
 | --- | ---: |
 | Interior, two pulses | −0.0000053335 to +0.0000053335 |
 | Four listeners, wider camera | −0.0006181029 to +0.0006180948 |
