@@ -1,5 +1,7 @@
 # Do three exact angular matches locate a horizon?
 
+[Four signals received by two groups](../aperture_distance/README.md) test the same bearing rule without stationarity or calibrated lengths. The two ratios disagree even with two degrees of tolerance per direction.
+
 **No. A second marker contradicts the distance in each of the three cases.** The observers see exactly the ratio expected for the limiting sky in a round, static vacuum. All three cases mix the same two electric signals in the proportion 3 to 5. Two cases reuse a single source. A triangle made by three of the receiving stations has angles adding to **193.17355°**. Direct light paths in this proposed optical geometry cannot give that reading.
 
 This tests the first electric change as a direction finder. A different reading, including a reconstructed long-wave direction, remains possible. An observer need never reach the horizon for this test.

@@ -1,5 +1,7 @@
 # A thermal comparison one face from the horizon
 
+The [threshold experiment](../clock_transfer/README.md) tests the one-face deficit without resolving individual modes. The c5 comparison and proposed thermal clock assignment give disjoint click rates under the specified conditions.
+
 **An area difference can put a Level 202 prediction in a measurable range.**
 If two stationary instruments independently survey proper shell areas one
 and two unit faces short of the full chart, their local inverse temperatures

@@ -139,7 +139,7 @@ does not disprove a heat law on such a cut.
 
 The [finite entropy theorem](../../../../../../Lean/ObserverPatchHolography/EinsteinBranch/Entropy.lean#L25-L103)
 uses Σ p log d for maximally mixed edge factors. The Shannon term belongs
-to the bulk. The [proper-area conversion](../../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L4676-L4692)
+to the bulk. The [proper-area conversion](../../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L4720-L4736)
 requires a measured shared cut and independent coupling on the same
 observer domain. A physical identification needs those edge factors,
 a justified reference, the actual representation distribution and the

@@ -1,0 +1,111 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "ports_sha256": "3e93bc1a60596c9d8e10fc927f3e326ec2723c48f06fde866ed59bd4b83c99dd",
+  "panel_sha256": "7e88afd580a5c32375bbf9d45b3cea7ceadcc73d690c3cad46705da93915d0ca",
+  "aperture_panel_sha256": "f6d0d2b119f0bf0372c4a16f1243ded7a432c7f64e8682c50f181a5ce1918857",
+  "aperture_crossing_births": 412,
+  "inside": [
+    1597172492,
+    1597172495
+  ],
+  "boundary_u_v_strict_sharp_change": [
+    [
+      1597172492,
+      1597172481,
+      1,
+      0
+    ],
+    [
+      1597172495,
+      1597172493,
+      0,
+      0
+    ],
+    [
+      1597172495,
+      1597172494,
+      1,
+      -3
+    ]
+  ],
+  "abstained": [
+    [
+      1597172492,
+      1597172486
+    ]
+  ],
+  "faces": [
+    11,
+    14,
+    32
+  ],
+  "incidence": [
+    [
+      -1,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      -1
+    ],
+    [
+      0,
+      -1,
+      1
+    ]
+  ],
+  "area": [
+    4,
+    3,
+    3
+  ],
+  "gram": [
+    [
+      16,
+      -2,
+      -2
+    ],
+    [
+      -2,
+      12,
+      -3
+    ],
+    [
+      -2,
+      -3,
+      14
+    ]
+  ],
+  "declared_action": 18,
+  "trial_z": [
+    "-3/10",
+    "7/10",
+    "-3/10"
+  ],
+  "s": "21/10",
+  "m": "258/25",
+  "norm_y_squared": "23/12",
+  "mahalanobis_fourth": [
+    "62208/15433",
+    "11696/625"
+  ],
+  "mean_conditional_nats_billionths": [
+    155300195,
+    269911785
+  ],
+  "total_only_stock_nats_billionths": [
+    346573589,
+    346573592
+  ],
+  "stock_without_field_nats_billionths": [
+    1386294360,
+    1386294363
+  ],
+  "given_sharp_changes_stock_nats": 0
+}

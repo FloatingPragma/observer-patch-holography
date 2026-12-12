@@ -1,5 +1,7 @@
 # Which entropy crosses an undriven Level 202 cut?
 
+The [coupled field calculation](../../joint_cut/README.md) asks what observers learn from absolute electric readings in the c5 vacuum. The archive used below reports sharp changes against a preparation reference.
+
 **The 412 strict births crossing this boundary carry exactly 412 bits
 on the calibrated primary material and electric register. Either side
 can read all 412 labels. Within each fully resolved flux sector the
@@ -128,7 +130,7 @@ draws agrees on every endpoint. Exact equiprobability is a property
 of the calibrated amplitude rule. One shot neither establishes it
 empirically nor rules out a preparation with different phases.
 
-The [area conversion](../../../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L4676-L4692)
+The [area conversion](../../../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L4720-L4736)
 still needs the full physical shared cut and independently identified
 density. A larger algebra or another sector in the same construction
 could carry an additional contribution. This test fixes the passive

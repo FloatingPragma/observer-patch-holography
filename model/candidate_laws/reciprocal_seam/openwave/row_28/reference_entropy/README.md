@@ -178,7 +178,7 @@ The release holds the two registers at one home before the exchange.
 Moving the partner across an abstract partition changes the entropy
 without changing the detector counts. The booked sample also selects
 original singles. No multiplication by the sphere size is warranted.
-The [area-to-entropy calibration](../../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L4676-L4692)
+The [area-to-entropy calibration](../../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L4720-L4736)
 and the identity of the physical surface remain open.
 
 Run from the RER root with the research environment.

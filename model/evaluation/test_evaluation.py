@@ -428,6 +428,7 @@ def test_reciprocal_seam_scorecard_retains_evidence_and_submission_hold():
         assert ev.report.local_link(review['source'], directory) in line
     gravity = ev.criterion(result, 'OW-26')['row_review']
     assert '15 settings' in gravity['reading'] and '0.0014%' in gravity['reading']
+    assert '15-pair' in gravity['reading'] and 'order 39' in gravity['reading']
     assert '2.62%' in ev.criterion(result, 'OW-26')['note']
     assert '61 faces' in ev.criterion(result, 'OW-26')['note']
     assert 'derive g without fitting' in gravity['limit'].lower()

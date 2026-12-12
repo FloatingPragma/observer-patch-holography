@@ -6,6 +6,8 @@ The controls matter. Cross the two connections between a marker and its contacts
 
 [Design](DESIGN.md) · [Gates and mobility](marker.py) · [Local records](marker.json) · [Two time orders](action.py) · [Phases and velocities](action.json) · [Individual hands](hands.py) · [Rates](hands.json) · [Tests](test_action.py) · [Lean](Action.lean)
 
+**What if the whole shield moves by one pitch?** The [phase between two complete placements](translate/NOTE.md) is readable from 15 charge pairs. It changes sign when an equal-energy source is inverted. On this preparation without intermediate placements, a sum of single-site positions is blind to that phase through order 39 of the simultaneous release exposure.
+
 ## Two markers at rest
 
 Use two copies A and B of the [neutral 16-owner shield](../clock_pair/shield/PROOF.md) on the fully enrolled regular plane. Separate their origins by $R$ pitches along direction 1. Both face the same way. Use the c3 paired counts on each observer's continuing record program, the c4 action unit 18 with no extra sector phase and the c5 transverse blank with the joint minimum on each material word. This is a commissioned comparison. No sphere archive enters.

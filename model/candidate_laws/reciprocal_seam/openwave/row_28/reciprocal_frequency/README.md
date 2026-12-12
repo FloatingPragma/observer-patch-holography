@@ -1,5 +1,7 @@
 # Can two-way signal frequencies measure vacuum curvature without a horizon?
 
+The [four-flash calculation](../aperture_distance/README.md) lets the relay move sideways. Its measured turn corrects the frequency comparison. Four such paths also allow acceleration at both tips.
+
 For a geodesic central observer, two **distinct, qualified radial light ranges** and four reciprocal frequency transfers can determine a constant positive vacuum rate. The beacon may accelerate radially, and one unknown constant relative clock gain cancels. The comparison uses one clock at each end. It needs no common time origin or observed future horizon.
 
 On the actual Level 202 circuit, observer 0 and its beacon record a different result. With the **same two owners and clock settings**, changing which pair of enrolled mouths carries the mark changes the round trip from two to six field updates. The two-way spectral comparison remains consistent with unity at both epochs. Two different first responses on these mouths cannot both be the unique prompt direct radial light return between the same fixed worldlines at one common launch. This native control tests the assignment of the optical instrument. [Signed records, three repeated round trips and count banks](readings.json)
