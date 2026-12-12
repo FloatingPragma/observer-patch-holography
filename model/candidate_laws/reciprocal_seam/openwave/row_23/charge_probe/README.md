@@ -89,6 +89,8 @@ The comparisons separate phase drift, passive charge-dependent propagation and a
 
 ## Replay
 
+The replay resolves the face modes at 40 decimal digits before casting the phase and the three write columns to double precision. It checks them against the flight calculation up to mode signs and uses the same grounded inverse as the placement survey. A one-unit change in a rounded input line can move the thirteen-record prediction by several reporting units.
+
 Run from the RER root. Omit `--mounted` for the bundled chart.
 
 ~~~sh
