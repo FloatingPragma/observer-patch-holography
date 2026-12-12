@@ -1,0 +1,9 @@
+# Can 52–56 finish before either source reopens?
+
+Keep every orientation, incident standard and appointment of [two returns](../two_returns/README.md). Use the same calibrated contacts and measurement times. Up to the terminal choice keep every outcome of the two ordinary openings. No holds or drives in transit. Use fresh copies. The earlier return signs, rotor, clock price and design weights are known. This is exploratory work.
+
+First use the old two-level pointer on 52–56, then the local echo. Register all signed products including every nonblank. Include the full detector time in the predicted phase. Compare with an extra unsolicited service after the source has been reset, and a one-count discrepancy in the flight.
+
+For a second design, supply one oscillator at 52–56, local quadratic operations and a test of the oscillator number. Use three blocks of 1,020 records to collect one mode, another three only when returning it. In each block use only the existing 53 times and cancel the steady response. Verify the transformations on arbitrary quadratures, retaining the effect of earlier measurements. Select uniformly between the 26 number checks and the two address checks. No selection by the outcome. Count a wrong answer as one miss, including any outcome outside the calibrated code.
+
+Use 100,000 independent trials per appointment, orientation and incident standard. Calculate a simultaneous 99% one-sided upper bound from zero misses on the ideal prediction. Also give the requirement to extend the radiation-only inference to 95% with both ends checked. No physical trials at such accuracy are assumed. Give loss of phase, a missing detector correction, delayed propagation and a wrong incident line controls. Use the [same finite chart](../two_returns/result.json). Check the implementation against direct ordered pulses. State separately what can be done with the binary pointer alone.

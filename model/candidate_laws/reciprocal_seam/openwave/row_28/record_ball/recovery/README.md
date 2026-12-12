@@ -1,5 +1,7 @@
 # Can observer 0 recover a balanced report?
 
+A [third colour](reference/README.md) recovers the missing weight on a larger comparison algebra. [One running hand](clock/README.md) fails the simultaneous phase test. The [twelve-port preparation](ports/README.md) gives a single angular cover, compatible with [two different address drawings](screen/README.md).
+
 **There is a sharp boundary for recovering three balanced signs. A message can still arrive.** On the Level 202 colour comparison, the partner can restore balance on at most 1/4 of the original attempts after one specified result. The other result, on 3/8 of attempts, permits no positive balanced return. A later switch that affects only those 3/8 changes observer 0's first electric mean by 1/6.
 
 The comparisons give both the expanding and static forms of a dimensionless de Sitter geometry. On two independent preparations the angular area inferred from colour signs grows from 1/36 to 1/9. A control with exactly the same loss of trials stays at 1/36. The geometry describes how **one specified record can continue**. Its area scale in square metres and its identification with the effective geometry of physical signals are open.

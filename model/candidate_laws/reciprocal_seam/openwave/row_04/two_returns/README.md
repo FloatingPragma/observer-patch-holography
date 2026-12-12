@@ -1,5 +1,7 @@
 # Can two ordinary openings produce a joint signal on their own?
 
+**[Can the receiver finish before either opening resets?](../receiver_first/README.md)** Owners 52 and 56 finish their comparison first. The source can then restart without a pause. At count 20,857 the first pair’s two products of signs are 0.931306 and −0.068694 on vacuum. Their difference is one. With an added oscillator a wrong answer can register in a single trial. If 100,000 trials on each of 756 settings all pass, the simultaneous 99% lower bound on retention for the four addressed words exceeds 94.96% with exact instruments. These are predicted requirements. Material motion remains open.
+
 **Yes.** When 5–21 check whether they can undo their opening, ask 14–32 where their charge is. On fresh copies exchange the questions. At count **20,857** the two products of signs sum to **1.9524** on the ordinary forward launch. The ceiling for mixtures of independent dressed contacts is **1**. A change in either local return alone would be easy to miss. Both local contrasts are below 0.0013.
 
 The predicted time comes from the stationary work, before using either terminal sign. Over both orientations and the vacuum and 26 single incident lines, simulated counts put the squared overlap with a maximally entangled pair above **95.40%** with simultaneous 99% coverage under the model. A further comparison at 52–56 checks what arrives in the radiation. This second result requires much higher precision. The two claims use different records.

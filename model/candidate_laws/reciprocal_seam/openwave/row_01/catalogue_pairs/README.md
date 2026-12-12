@@ -1,5 +1,7 @@
 # What two loops can tell us about a split charge
 
+[Which records can tell an electric shift from an unread material mark?](TAG.md) · [Origin of the charge assignment](ORIGIN.md)
+
 Two empty stations each receive one product when their neighbours split
 a double. Compare the two stations' electric changes. **One such
 difference predicts the other 20 differences** once we know which

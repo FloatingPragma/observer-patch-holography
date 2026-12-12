@@ -1,6 +1,8 @@
 # Row 27 · Local metric effects
 
-**Partial on Reciprocal Seam · Expected 🚧.** Two Level 202 receivers separate the first arrival from a turn and delay predicted by the relay clock. A gravitational delay or clock shift and light bending remain open. Separate material timing and scattering from a gravitational delay or clock shift and light bending on one measured geometry.
+**Partial on Reciprocal Seam · Expected 🚧.** The relay predicts the Level 202 receivers’ apparent turn and delay. Four rays test a supplied weak metric. Gravitational bending and clock shift or delay on the law remain open. Separate material timing and scattering from a gravitational delay or clock shift and light bending on one measured geometry.
+
+**Would three independent signals fix the geometry?** [The same three signals](../row_27/catalogue_link/geometry/survey/inputs/NOTE.md) calibrate two different volume readings. A local charge transfer distinguishes them. In the [four-path prediction](../row_27/catalogue_link/geometry/contour/NOTE.md) a supplied metric gives inward bending and a longer inner return. An independent survey of the stations is essential. Moving the endpoints in flat space can give both apparent signals.
 
 **Did the light path change?** The [relay clock](../row_27/catalogue_link/geometry/survey/NOTE.md) predicts the first changed return. Reversing its setting reverses the apparent turn and delay. The [two-input test](../row_27/catalogue_link/geometry/survey/aperture/NOTE.md) separates the resolution of the two signals from their first arrivals. [Two exchange clocks](../row_27/catalogue_link/geometry/survey/late/NOTE.md) recover the stationary work with three waits. Their differential electrical response needs an independent proper-time calibration.
 

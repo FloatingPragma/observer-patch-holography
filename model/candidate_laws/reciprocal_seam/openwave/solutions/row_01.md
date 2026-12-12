@@ -1,5 +1,7 @@
 # Row 01 · Charge quantization
 
+[What did the signs actually measure?](../row_01/catalogue_pairs/TAG.md) · If a contact remembers which product crossed, the material signs change. An extra unread bit on that contact lets two halves imitate the whole charge on every material setting. The direct electric records separate these controls. The [earlier calibration](../row_01/catalogue_pairs/ORIGIN.md) fixes their scale and split.
+
 [Use the same visitor three times](../row_01/bridge_price/README.md) · At 726 and 1049 the same double can cross into a vacancy before and after repair. A third crossing sets the scale. If the final price matches an endpoint price exactly, one product took the whole charge. The proof allows an unknown starting field. The booked comparison gets this answer from the assigned electric rule. [Why the clock does not choose it](../row_01/bridge_line/CLOCK.md) · [A reversible quarter split](../row_01/wall_scale/AUTONOMY.md)
 
 [Start without any weak singles](../row_01/catalogue_voltage/README.md) · At Level 202, fill just eight seats with doubles and colours. Only one repair is possible. At the next comparison the same distant pair sees an average change of −1/6 for every split. Square each change first and then average. After allowing for background noise, wholes give 1/18 and halves give 1/36. The model assigns the electric transfers before the pulse leaves.

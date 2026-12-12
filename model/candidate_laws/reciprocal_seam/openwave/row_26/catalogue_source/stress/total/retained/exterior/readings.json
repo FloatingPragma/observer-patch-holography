@@ -1,0 +1,119 @@
+{
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "profile_sha256": "cf7efc370440485d3f5529530e84d1892ea97364b7c2add6b7c6761cfe435a15",
+  "assumptions": "Conditional static weak-field Green comparison. The signed profile supplies the entire effective Poisson source only in the control.",
+  "signed_total": "25/1224",
+  "absolute_sum": "5615/124848",
+  "variation_ratio": "1123/510",
+  "contacts": 16,
+  "negative_contacts": 4,
+  "scale": 10000000,
+  "results": [
+    {
+      "radius": 2,
+      "one_release": [
+        -16923748,
+        61368192
+      ],
+      "six_release": [
+        7178956,
+        14054123
+      ],
+      "six_clock_interval": [
+        8808844,
+        11587624
+      ]
+    },
+    {
+      "radius": 3,
+      "one_release": [
+        -4516545,
+        32641545
+      ],
+      "six_release": [
+        9424288,
+        10738208
+      ],
+      "six_clock_interval": [
+        9757994,
+        10299990
+      ]
+    },
+    {
+      "radius": 4,
+      "one_release": [
+        -437822,
+        24615600
+      ],
+      "six_release": [
+        9814576,
+        10230248
+      ],
+      "six_clock_interval": [
+        9922457,
+        10094144
+      ]
+    },
+    {
+      "radius": 5,
+      "one_release": [
+        1727600,
+        20841844
+      ],
+      "six_release": [
+        9923382,
+        10093883
+      ],
+      "six_clock_interval": [
+        9968044,
+        10038458
+      ]
+    },
+    {
+      "radius": 8,
+      "one_release": [
+        4800181,
+        16162278
+      ],
+      "six_release": [
+        9988194,
+        10014275
+      ],
+      "six_clock_interval": [
+        9995091,
+        10005856
+      ]
+    },
+    {
+      "radius": 10,
+      "one_release": [
+        5811731,
+        14798410
+      ],
+      "six_release": [
+        9995153,
+        10005844
+      ],
+      "six_clock_interval": [
+        9997986,
+        10002398
+      ]
+    }
+  ],
+  "adjusted_ratio": "4299/1870",
+  "adjusted_bound": {
+    "radius": 5,
+    "one_release": [
+      1306725,
+      21262720
+    ],
+    "six_release": [
+      9919627,
+      10097637
+    ],
+    "six_clock_interval": [
+      9966494,
+      10040009
+    ]
+  }
+}

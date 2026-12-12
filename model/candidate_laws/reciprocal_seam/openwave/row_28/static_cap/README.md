@@ -1,5 +1,7 @@
 # OW-28 · What does the existing finite proof need?
 
+The [one-cover test](../record_ball/recovery/ports/README.md) distinguishes the two port comparisons. The [address test](../record_ball/recovery/screen/README.md) separates two assignments of directions. Both leave the proper area of one independently marked region open.
+
 The [extra reads](../simpler_route/enclosure/extra/README.md) exclude the specified complete encoding with four reads and signs set in advance, or with two reads even when all birth signs can be chosen. Four reads with freely chosen signs and unrestricted nominations remain undecided.
 
 The [two-copy capacity bound](../simpler_route/enclosure/README.md) excludes one proposed carrier of the entire horizon once the signs precede the selected message. A separate physical area comparison and a full encoding are open. The [oblique clock comparison](../record_ball/capacitor/local/FLIGHT.md) removes the second clock for qualified light paths.
