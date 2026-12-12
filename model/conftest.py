@@ -26,6 +26,12 @@ from pathlib import Path
 import pytest
 
 MODEL = Path(__file__).resolve().parent
+
+# Rewrite asserts in every module of this tree, so a receipt compared inside a reader is seen like one in a test.
+pytest.register_assert_rewrite(*sorted(
+    name for name in (f"model.{p.stem}" for p in MODEL.iterdir() if p.is_dir() or p.suffix == ".py")
+    if name.isascii() and name.replace(".", "_").isidentifier() and name not in sys.modules
+))
 COLLIDER = MODEL.parents[1] / "large-defect-collider"
 ROUNDING = "equal to the receipt up to floating-point rounding"
 _last_comparison = {"rounding_only": False}
@@ -116,9 +122,11 @@ def _last_place(value):
 def _close(left, right):
     if isinstance(left, bool) or isinstance(right, bool):
         return left is right
+    if isinstance(left, numbers.Integral) and isinstance(right, numbers.Integral):
+        return abs(int(left) - int(right)) * 10**9 <= max(abs(int(left)), abs(int(right)))
+    if isinstance(left, numbers.Integral) or isinstance(right, numbers.Integral):
+        return False
     if isinstance(left, numbers.Real) and isinstance(right, numbers.Real):
-        if isinstance(left, numbers.Integral) != isinstance(right, numbers.Integral):
-            return False
         return math.isclose(left, right, rel_tol=1e-9, abs_tol=max(1e-9, _last_place(left), _last_place(right)))
     if isinstance(left, dict) and isinstance(right, dict):
         return left.keys() == right.keys() and all(_close(left[k], right[k]) for k in left)
@@ -131,7 +139,10 @@ def _close(left, right):
 
 
 def _record(left, right):
-    _last_comparison["rounding_only"] = _close(left, right)
+    try:
+        _last_comparison["rounding_only"] = _close(left, right)
+    except Exception:  # noqa: BLE001 - recording must never change how an assertion fails
+        _last_comparison["rounding_only"] = False
 
 
 def pytest_assertrepr_compare(config, op, left, right):
