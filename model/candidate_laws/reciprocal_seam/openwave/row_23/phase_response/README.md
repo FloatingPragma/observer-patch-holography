@@ -1,5 +1,7 @@
 # Can a charged opening hide a phase on two incoming quanta?
 
+**[When does a moving colour first change the other charge’s phase?](../source_scale/README.md)** Move a colour from 78 to 20 before the opening at 9–37. The steady change and the emitted pulse cancel in the first reading. After two records the predicted angle changes by −1/135 radian in either direction. The delay follows from propagation. A changed rule passes the first step and changes a second reading from 0.5 to 0.483111. Finite counts leave rare inputs open. No intrinsic change in coupling was resolved.
+
 **At formation one exchange sign tests the relative action of the two charge histories.** With the stated mixed input, an exact pass fixes that relation for every incident field. A second yes-or-no comparison at 52–56 can also fix what the histories do in common. Neither proof needs linear response or conservation of work by the opening. These are implications for one fixed preparation and trusted apparatus.
 
 At 9–37, one-quantum signs predict the two-quantum signs on **all 325 distinct pairs of frequencies**, including the closest pair below and above the minimum charged opening price. A change acting only on the higher pairs would pass every incoming number test of field work. The exchange sign detects it. No such extra response occurs in this test. **OW23 remains Partial, expected 🚧.**

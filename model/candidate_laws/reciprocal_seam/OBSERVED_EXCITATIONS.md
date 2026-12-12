@@ -1,5 +1,17 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+## Which records separate the alternatives?
+
+[Simulations and controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
+
+* [04 · Can one contact recognize the whole opening?](openwave/row_04/whole_opening/README.md) At 26 Level 202 openings two holders compare the final voltage, location and exchange sign on fresh copies. Keeping every trial gives at least 98.80% joint agreement with the predicted charge and wave in simulated counts. With no other local writes, no fixed choice of line coordinates for each address makes both readings separable at successive counts. All 156 adjacent pairs tested pass. The two addresses stay fixed. Free matter travel remains open.
+
+* [13 and 14 · Can two local readers locate six unseen charges?](openwave/row_13/collective_charge/README.md) Four sign comparisons at two contacts identify one placement among 218,618,940 possible six-holder sets. At count 131 at least 90.8% of each charge pattern is intact. The colour names can be random. This needs exact total work conservation with an independent store initially diagonal in energy. A driven colour move can fool the readers. The test leaves physical flavour and unrestricted binding open.
+
+* [14 · Can one upper be weighed against a vacancy?](openwave/row_14/upper_cost/README.md) At 12–16 one extra neutral upper can cross and return five times. With a complete work meter accurate to 1/36 on 95% of each direction, a plus rate above 0.717945 would bound its price by 1/180. That would leave at least 0.000529 neutral excess on the new nine. The electric meter passes charged controls even when an unseen stock price reverses the order. Completeness remains open.
+
+* [23 · When does a moving colour first change the other charge’s phase?](openwave/row_23/source_scale/README.md) Move a colour from 78 to 20 before the opening at 9–37. The steady change and the emitted pulse cancel in the first reading. After two records the predicted angle changes by −1/135 radian in either direction. The delay follows from propagation. A changed rule passes the first step and changes a second reading from 0.5 to 0.483111. Finite counts leave rare inputs open. No intrinsic change in coupling was resolved.
+
 ## What can the terminal signs distinguish?
 
 [Simulated readings and controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
