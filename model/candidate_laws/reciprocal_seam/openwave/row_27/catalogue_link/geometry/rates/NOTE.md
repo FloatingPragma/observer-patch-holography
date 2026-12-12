@@ -8,6 +8,8 @@ A signed mark on either rim appears in **that same clock signal**. The response 
 
 With [a freely turning hand at each receiver](interval/NOTE.md), the different raw rates follow from the numbers of electrodes. Both calibrated rates stay equal during the changed signal.
 
+A [directional test](bearing/NOTE.md) predicts opposite signs at the same count. Removing the local charge response removes both turns.
+
 ## Who reads it?
 
 Use [the late comparison](../survey/late/NOTE.md) on 77348–77458, release **20261203-electric-seams-v1**, run **level202-r7904**, manifest SHA-256 **c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac**. Add 1360240000 to short labels. These are simulated follow-ups. Use active copies of the same L, M, H preparations and both [reference choices](../../../../row_26/catalogue_source/stress/total/retained/NOTE.md). This new detector disturbs the fields on its clock copies.

@@ -6,6 +6,8 @@
 
 [Two freely turning hands](../row_27/catalogue_link/geometry/rates/interval/NOTE.md) time the changed return. The ratio of their raw rates is 3/4. The electrode counts predict the entire ratio. Their calibrated rates agree.
 
+The [calibrated colour display](../row_27/catalogue_link/geometry/rates/bearing/NOTE.md) gives opposite signed turns on the same count. The measured local exchange accounts for both. Neither station has its own archived colour trial.
+
 **Would three independent signals fix the geometry?** [The same three signals](../row_27/catalogue_link/geometry/survey/inputs/NOTE.md) calibrate two different volume readings. A local charge transfer distinguishes them. In the [four-path prediction](../row_27/catalogue_link/geometry/contour/NOTE.md) a supplied metric gives inward bending and a longer inner return. An independent survey of the stations is essential. Moving the endpoints in flat space can give both apparent signals.
 
 **Did the light path change?** The [relay clock](../row_27/catalogue_link/geometry/survey/NOTE.md) predicts the first changed return. Reversing its setting reverses the apparent turn and delay. The [two-input test](../row_27/catalogue_link/geometry/survey/aperture/NOTE.md) separates the resolution of the two signals from their first arrivals. [Two exchange clocks](../row_27/catalogue_link/geometry/survey/late/NOTE.md) recover the stationary work with three waits. Their differential electrical response needs an independent proper-time calibration.
