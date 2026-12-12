@@ -1,5 +1,7 @@
 # Two charged circuits reproduce the ratios at one port
 
+**[Following the same label through two different detectors](registration/README.md).** Two observers use the [signed catalogue record](landmarks/README.md) to orient a cycle on footprint 79044096602096. On fresh copies they recover all three labels under all 36 pairs of output orders. A [separate exchange test](HAND.md) distinguishes the labels at both ends. Reversing its reference swaps the higher work readings. A [free field comparison](PASSIVE.md) leaves the charge at its launch address and forces equal matched returns. The exact click ratios cannot give three persistent rest phases on this clock.
+
 **The relative click rates round to 1, 207 and 3477. The independently measured work has a tie.** The same three tags reach a second group of observers. The identity of the lowest click rate changes when they change which port they count. Nothing about the transported charge changes. This comparison addresses the missing phase of the [historical response](../../../particles/standard_model/charged_lepton_comparison/README.md). [Design](DESIGN.md) · [Native receipts](tours.json) · [Predicted readings](readings.json) · [Finite implications](Signal.lean)
 
 ## The two questions the observers ask
