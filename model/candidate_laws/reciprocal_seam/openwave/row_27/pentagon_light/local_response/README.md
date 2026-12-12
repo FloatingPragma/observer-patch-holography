@@ -10,6 +10,8 @@ On the [same fully enrolled Level 4 sphere](../README.md), pulse one side of fac
 
 The neighbor matters. Discarding the interference term misses 26–27% of the charged response. The neutral tag is also a control. The table compares two calculations on one finite construction. It establishes a link from the measured local light response to this charged probe's motion in the specified field preparation. The dependence on charge, the fixed pole and the conversion from hand exposure to proper time still limit a gravitational interpretation.
 
+Reusing the same six pulse histories also recovers [six local shares of the field energy](energy/README.md), together 2.140074 at face 9. These are readings at the probe. The [separate source measurement](../../../row_26/vacuum_release/energy/README.md) subtracts a flat reference around face 0.
+
 [Pulse reader](response.py) · [Readings](readings.json) · [Gap certificate](gap.py) · [Finite identities](LocalPulse.lean)
 
 ## What the receivers compare
@@ -35,6 +37,16 @@ The lower frequency bound uses the whole chart. For $H=C^TC-A/100$, a sparse fac
 Thus $y\le\gamma=(1-0.01/18)^2$ off the static mode. The omitted series and endpoint correction cost at most $\gamma^{M+1}(200+1/(1-\gamma))/3$. The binomial expansion corresponds to a symmetric walk of $2m$ steps. The probability beyond harmonic $J$ is at most $2\exp(-J^2/m)$. Replacing those cosines by one costs at most $(8\cdot200/3)\exp(-J^2/(M+1))$. Together these bounds give less than $2.5\times10^{-12}$ on a two-edge path. Summed absolute filter weights are below $400/3$, giving a further $2.67\times10^{-8}$ for rounding the four electric readings entering a pair. These are analytic truncation and counter bounds for the mean signal. Computing the coefficients and field update uses floating point. The precision of the simulated mean is not a single-copy c5 measurement.
 
 For charge $q$ and the two-hop cost $K_i$ through corner $i$, the packet law weights the corner by $\exp[-q^2 K_i/(4\kappa)]$ with $\kappa=18$. Multiply by its measured radial offset from the center, sum and divide by $-12$ for the inward acceleration. This step uses the supplied material generator and vacuum calibration. It is distinct from deducing a universal coupling to an ordinary source.
+
+### How precise is the acceleration?
+
+The table shows the two calculations at their output precision. The signal error gives a separate, more conservative statement. Write $\delta$ for the sum of the analytic and counter bounds above, using their [unrounded formulas](response.py). For two nonnegative costs separated by at most $\delta$, the corresponding exponentials differ by at most $q^2\delta/72$. At face 9 the six radial offsets are $(-1,-2,-1,1,2,1)\sqrt{3}/6$ in cycle order starting at owner 5. Their absolute sum is $4/\sqrt{3}$. The [centroid error theorem](LocalPulse.lean) therefore bounds the acceleration error by
+
+$$
+\frac{4}{12\sqrt{3}}\frac{q^2}{72}\delta.
+$$
+
+This gives less than $6.42\times10^{-10}$ for charge $-3$ and $7.14\times10^{-11}$ for $+1$ in face spacings per squared exchange exposure. Both signs survive these uncertainties. They cover truncation and counter rounding on ideal mean histories. A bound on floating arithmetic, physical preparation noise or the conversion to proper time would require further inputs.
 
 ## Replay
 

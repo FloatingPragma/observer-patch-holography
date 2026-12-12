@@ -45,3 +45,23 @@ def test_no_cross_comparison():
             assert t["held"] == t["inward"] == 0
         else:
             assert 0.25 < 1 - t["ignoring_cross"] / t["inward"] < 0.28
+
+
+def test_signed_acceleration_resolution():
+    """Propagate counter and series errors on the recorded six-corner geometry."""
+    from model.candidate_laws.reciprocal_seam.openwave.row_27.pentagon_light.local_response.response import (
+        KAPPA,
+        Survey,
+    )
+
+    survey = Survey(4)
+    offsets = [survey.coords[i][1] - 12 for i, _ in BOOK["seams"]]
+    assert offsets == [-1, -2, -1, 1, 2, 1]
+    arm = sum(map(abs, offsets)) * np.sqrt(3) / 6
+    delta = bounds()["two_link_ideal_error"] + bounds()["two_link_counter_error"]
+    for q, ceiling in ((-3, 6.42e-10), (1, 7.14e-11)):
+        radius = arm * (q * q / (4 * KAPPA)) * delta / 12
+        response = BOOK["tags"][str(q)]
+        assert abs(response["inward"] - response["held"]) <= radius
+        assert 0 < radius < ceiling < response["inward"]
+        assert response["ignoring_cross"] < response["inward"] - radius
