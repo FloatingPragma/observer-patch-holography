@@ -11,7 +11,6 @@ from . import read as r
 UNIT = r.UNIT
 
 
-@pytest.mark.xfail(strict=False, reason="eigh axes in a degenerate eigenspace depend on the LAPACK build; the receipt is reproduced on the authors' machines")
 def test_receipt_and_terminal_message():
     data = r.record()
     assert data == json.loads((r.HERE / "record.json").read_bytes())

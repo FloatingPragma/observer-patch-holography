@@ -7,13 +7,11 @@ import numpy as np
 from scipy.linalg import cosm, sinm
 from sympy import Matrix
 from . import measure as m
-import pytest
 
 R = json.loads(m.FILE.read_bytes())
 U = R["unit"]
 
 
-@pytest.mark.xfail(strict=False, reason="the residual is rounded to integer units; another BLAS moves it by two units")
 def test_replay():
     assert m.run() == R
 
