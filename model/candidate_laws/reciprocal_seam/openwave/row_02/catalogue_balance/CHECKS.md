@@ -12,6 +12,9 @@ The common electric release is `20261203-electric-seams-v1`. Each link gives the
 
 | Measurement | Result | Scope |
 |---|---|---|
+| [Stationary singles](../enclosure/transport/transfer/spectators/README.md) | Four spectator probes and two local charge readings recover 355/1008. The fifth probe gives −41/378 radians | An incident wave reverses the first work reading. Five weighted appointments restore the prediction. |
+| [Open surroundings](../enclosure/transport/transfer/escape/README.md) | Three exterior seams resolve all six initially confined field differences at fixed charge in two counts | Opposite signs hide the mean. Unknown incident correlations require extra measurements. |
+| [Regional clock](../enclosure/transport/transfer/diamond/README.md) | Eight transfers with zero net field work miss a necessary modular identity by ½ log(3/2) nats | A supplied geometric control recovers both 0 and 1/12. A clock tied to total energy remains open. |
 | [Reverse the transfer](../enclosure/transport/transfer/reciprocal/README.md) | Nine pairs predict 1/28 of stationary field work on footprint 79044661257994. The held delivery also gives 1/14 in radiation | A trial 1/12 at the destination shifts the result to 5/42. Giving the same cost to the lower everywhere restores 1/28. |
 | [Additional faces](../enclosure/transport/transfer/opening/README.md) | Opening one neighbour leaves 1/1890 after the earlier detour | No exact return to a stationary field by finite integer exchanges and waits on these 63 expanded charts. |
 | [Placement odds](../enclosure/transport/transfer/weights/README.md) | Vacant-seat odds of 2/3 and 2 reverse the ordering predicted by positive local weights | Conditioning on zero electrical writes also fails to give the required calibration. |
