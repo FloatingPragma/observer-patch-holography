@@ -47,7 +47,7 @@ digit printed in the receipt. Normalization and prediction residuals are
 below 10⁻⁴⁵ in both runs. The work-ordered angles are 19.99318939159°,
 1.79552340430° and 8.14440311682°.
 
-| Comparison | Largest absolute discrepancy | At 10⁻¹⁰ |
+| Numerical test | Largest absolute discrepancy | At 10⁻¹⁰ |
 | --- | ---: | --- |
 | Historical clocks and probabilities checked here | 5.00604 × 10⁻¹³ | Pass |
 | Historical mode weights | 3.63865 × 10⁻¹¹ | Pass |

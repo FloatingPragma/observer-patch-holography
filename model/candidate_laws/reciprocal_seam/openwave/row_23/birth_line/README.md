@@ -72,7 +72,7 @@ rise time **s=1.015** the last column gives (C−1)/(C(0)−1) using
 the independently predicted static excess. The prediction for this
 column is Ω²/(Ω²+s²). No gain is fitted.
 
-| Return | a | Measured Ω | Static excess | Measured C | Fraction retained |
+| Return | a | Ω from the simulated line | Static excess | C from the simulated work | Fraction retained |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Original | 1 | 1.029598 | .444937 | 1.225671 | .507198 |
 | Original | 1/2 | 1.007481 | .242657 | 1.120441 | .496341 |
