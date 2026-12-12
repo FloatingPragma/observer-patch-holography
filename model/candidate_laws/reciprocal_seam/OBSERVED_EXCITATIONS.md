@@ -22,6 +22,8 @@ At footprint 79044661257994 the original partner selects a lower input and obser
 
 [Four disjoint pairs](openwave/row_02/catalogue_balance/LISTENERS.md) reconstruct three charge transfers and check one further reading on the Level 202 charged lead. The same field changes accompany different numbers of negative singles. On [eleven other preparations](openwave/row_02/catalogue_balance/CROSSCHECK.md) the inferred source predicts the later booked receiver’s sign in all eleven cases.
 
+On [three simulated loops around 1553752664](openwave/row_02/light_balance/README.md), two rates of light conversion measured in both directions predict an electric cost of 1/28 of a field energy unit for delivery to 1553752667. A separate calculation agrees. Sending the original double gives the same readings. The carrier’s rest energy cancels. [Compare the rates](https://ldc.floatingpragma.ai/journal.html#charged-light)
+
 On the same camera, the two charged loops give different arrival times. The record at one shared boundary predicts all 128 comparisons at two stations beyond it. [Which records distinguish two independent signals?](particles/observer_census/free_modes/photon/ROUTES.md)
 
 On the radius-7,904 replica, a receiver on face 75 reads the signed electromagnetic response of the face 67 launch on the declared code. Its difference signal coincides with a return to the calibrated radiation vacuum on 155,993 of 4,194,304 simulated selected trials. This implies at least 88.84% one quantum for the calibrated packet and only 0.276% as a lower bound for arbitrary input modes. [Signed probe prediction and receiver controls](particles/observer_census/free_modes/photon/DIRECTION.md)
