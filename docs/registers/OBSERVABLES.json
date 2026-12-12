@@ -4050,7 +4050,7 @@
    "category": "Particle Masses",
    "status": "Partial",
    "what": "The electron mass is the rest energy of the lightest charged lepton; it sets the size of atoms and the energy scale of chemistry.",
-   "why": "All three registered labels can reach one lowest charged line whose measured circulation inertia changes with the backing charges, leaving a free lepton mass unresolved.",
+   "why": "Two matched weak singlets give a charged pair with a measured angular excitation energy, but a second weak doublet from the same repair carries the same charge changes at zero internal cost.",
    "premises": [
     "PR-15",
     "PR-47"
@@ -4058,6 +4058,7 @@
    "lean": [
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/ChargedBand.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/StockBalance.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/WeakPair.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/LoadBalance.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/Weighing.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/identity_scale/Family.lean",
@@ -4106,6 +4107,7 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/weak_orbital.py",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/weak_recoil.py",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/weak_turn.py",
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/weak_pair.py",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/supplier_echo.py",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/moment_balance.py",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/edge_layers.py",
@@ -6265,11 +6267,12 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "The electron's rest energy is the energy equivalent of its mass and anchors the energy scale of the charged-lepton sector.",
-   "why": "With the neutral partner held, twelve donor settings measure the first insertion at an empty receiver relative to the mean donor price, while one common loading cost remains undetermined.",
+   "why": "Two independent switching readings predict the measured pair excess after electric subtraction, while the choice of reference changes the cost and the electron assignment remains open.",
    "premises": [],
    "lean": [
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/ChargedBand.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/StockBalance.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/WeakPair.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/LoadBalance.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/Weighing.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/identity_scale/Family.lean",
@@ -6335,6 +6338,7 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/weak_orbital.py",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/weak_recoil.py",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/weak_turn.py",
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/weak_pair.py",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/supplier_echo.py",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/moment_balance.py",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/edge_layers.py",

@@ -1,5 +1,7 @@
 # What the observer's scale reads with the electric field attached
 
+[Two half-filled receivers](WEAK_PAIR.md) measure a pair excess of 4.07368 to 4.07388 neutral exchange units from one strict service. Independent switching gives 2.03680 to 2.03699 on either side. A second charged doublet on the same preparation costs zero after field subtraction.
+
 The [order of two half turns](WEAK_TURN.md) gives a minus on the priced weak doublet when the turns use separate references for the fast sign. With the same reference they give plus.
 
 The [two-stock recoil comparison](WEAK_RECOIL.md) tests every common weighting of U and L along the receiving axis. Every nonzero choice separates the two orientations, both with and without the one-cell electric reader.

@@ -26,7 +26,7 @@ N = 2**42
 RADIUS = sqrt(log(8192/.01)/(2*N))+1e-8
 
 
-def verify_source(fetch):
+def verify_source(fetch, extra=()):
     """Check both ends directly against the hashed Level 202 blocks."""
     src = gp.src
     src.checked(fetch(gp.DATA+"manifest.json"), src.MANIFEST)
@@ -50,8 +50,8 @@ def verify_source(fetch):
         return address, peers, ports, reverse, word, e
 
     src.geometry(get)
-    for start, i, end, j in GATES:
-        row = {o.A: src.A, o.B: src.B}[start]
+    for start, i, end, j in GATES+extra:
+        row = {o.A: src.A, o.B: src.B, o.H: src.H}[start]
         addr, peers, ports, reverse, word, _ = get(row)
         s = ports.index(i)
         t = reverse[s]
