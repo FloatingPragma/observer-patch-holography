@@ -9,7 +9,7 @@
 | Neutral | 0.58054330 | 0.58843460 | >0.00789130 | 59/81 |
 | Positive | 0.59301569 | 0.59566829 | >0.00265260 | 48/81 |
 
-The test detects a **continuing electric response**. It does not establish mechanical attachment. Distant independent matter sharing the same responsive field can pass. Dissolution of a group evades the bound. The resolution was chosen after a pilot. Both work gaps disappear for a sufficiently coarse comparison.
+The test detects a **continuing electric response**. It does not establish mechanical attachment. Distant independent matter sharing the same responsive field can pass. [Dispersing one group](dissolved/README.md) permits two locally silent endpoints at 7/18 and 5/9 field work with the same probe. One exchange connects them. A route from the original preparation is still open. The resolution was chosen after a pilot. Both work gaps disappear for a sufficiently coarse comparison.
 
 [Design history](DESIGN.md) · [Calculation](study.py) · [Exact prices](receipt.json) · [Signed observations](traces.json) · [Independent checks](test_response.py)
 
