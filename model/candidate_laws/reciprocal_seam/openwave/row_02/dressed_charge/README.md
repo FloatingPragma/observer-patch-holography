@@ -1,5 +1,11 @@
 # What the observer's scale reads with the electric field attached
 
+[One repeating contact at B](WEAK_SURVIVAL.md) distinguishes the two inventories at the minimum angular price. For any direction of the double and lower, the probability of missing all 32,768 services is below 1/4000.
+
+[A third contact at each end](WEAK_POLARIZATION.md) lets R and T read a CHSH score of 2.417 to 2.529 on successful arrivals using T’s charge probes. Parking electric pricing restores an exact bound of two.
+
+[Two angular directions cross at the original contacts](WEAK_SUPPORT.md) at every nonzero algebraic exposure. Each incoming direction in this pair couples to at least 46 distinct open energies.
+
 [How much work starts the release?](WEAK_SWITCH.md) Two local occupancy counts determine the first two work moments. The standard deviation exceeds .43467 neutral exchange units for every orientation on this lower line.
 
 [An undriven passage with the electric price active](WEAK_CORRIDOR.md) After release R recovers its double and T reads the priced angular column. Reorientation changes the selected rate by a factor of 213. Accepting the whole line leaves overlapping counting intervals.

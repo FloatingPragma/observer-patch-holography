@@ -58,15 +58,20 @@ def preset():
                      for a, b in CUTS])
 
 
-def shift(words):
+def shift(words, *, third=False):
     """Total negative change downstream of each cut, in thirds."""
-    sides = np.zeros((N, 6), np.int8)
+    sides = np.zeros((N+2, 8) if third else (N, 6), np.int8)
     for i in range(4):
         sides[12:24, i] = 1
         sides[24+3*i:33, i] = 1
         sides[34, i] = 1
     sides[33, 4] = sides[34, 5] = 1
-    return 3*(sides[words[:, 1:]].sum(axis=1, dtype=np.int16)-[1, 1, 1, 1, 0, 0])
+    if third:
+        sides[35, 6] = sides[36, 7] = 1
+        sides[36, :4] = 1
+    counts = sides[words[:, 1:]].sum(axis=1, dtype=np.int16)
+    counts[:, :4] -= 1
+    return 3*counts
 
 
 def changes(words):
@@ -74,12 +79,12 @@ def changes(words):
     return (x*(x+2*preset())).sum(axis=1)/36
 
 
-def space():
+def space(size=N):
     """Distinct U, L, L, D placements. L order is unobservable."""
-    u, l, r, d = np.indices((N,)*4, dtype=np.int8)
+    u, l, r, d = np.indices((size,)*4, dtype=np.int8)
     ok = (l < r) & (u != l) & (u != r) & (d != l) & (d != r) & (d != u)
     words = np.stack([m[ok] for m in (u, l, r, d)], axis=1)
-    index = np.full((N,)*4, -1, dtype=np.int32)
+    index = np.full((size,)*4, -1, dtype=np.int32)
     index[tuple(words.T)] = np.arange(len(words))
     index[tuple(words[:, [0, 2, 1, 3]].T)] = np.arange(len(words))
     return words, index
@@ -102,10 +107,10 @@ def sectors(words, index, compressed):
                      return_inverse=True, return_counts=True)
 
 
-def exchange(words, index, rep, orbit, pop):
+def exchange(words, index, rep, orbit, pop, edges=EDGES):
     rows, cols = [], []
-    for i, j in EDGES:
-        perm = np.arange(N, dtype=np.int8)
+    for i, j in edges:
+        perm = np.arange(len(index), dtype=np.int8)
         perm[i], perm[j] = j, i
         dst = index[tuple(perm[words].T)]
         take = np.flatnonzero(dst != rep).astype(np.int32)
