@@ -1,0 +1,25 @@
+# Can one timed return predict the change over the whole illuminated sphere?
+
+The marked patch has different size under a change of address. To avoid choosing the patch, compare the trace over every circulation. First ask an observer on an open seam to predict how much of that optical response would be lost if the two sides stopped being independent. Check the prediction by repeating the light comparison on the new enrollment. The sealed offers are fixed throughout each trial.
+
+* Use the existing Level 1 and 2 birth stars. Compare all three central offers accepted with only the priority contact missing. Hold the rest of enrollment fixed. Use both the surrounding released enrollment and its fully enrolled control. Check a return on the opposite side, a spare closure instead of priority and the reference with an unaltered enrollment.
+* The observable weights an angular mode of stiffness λ by s/(λ+s)². Calibrate once from the long-wave speed and area of a regular face. Compare several widths without selecting the best. Keep the small-sphere and large-patch answers separate. For one lost contact the flat regular calculation predicts one optical area unit in the long-wave limit. The c2 weight of the whole carrier is unchanged. Test whether the order of limits matters.
+* Compare the number of accepted sharp outside records and the entire incident work contrast on those same arms, at the first enrolled service. Retain the rejection counts. Change only sharp stocks as a further check. Report the measured branch, source of the reference weights and whether any effect survives without conditioning.
+
+This is a design after the analytic prediction and a pilot using stiffness matrices on both small spheres. A timed return, the whole-sphere readout, the held change of stocks and the refinement checks follow separately. No fit to a force, density or galaxy is allowed.
+
+### Independent angular check
+
+Use the same regular limit and one join in each L by L period, L = 4, 8, 12, 16. Reconstruct the long-wave speed tensor from simulated unit-loop arrivals in the centre and adjacent periods. Infer the travel area from directions 0°, 90° and 45°, reserving −45° to check the shear. Use phase gradients 0.08/L and 0.04/L, cancelling quadratic dispersion. For an edge along the first axis the resistance identity predicts that only that squared speed increases by the factor (N+1)/(N−1), N = L². Rotate the join by 60° and check the off-diagonal response. Test the predicted loss N(1−√((N−1)/(N+1))) within 0.0001 ordinary units. The long-wavelength limit precedes the dilution limit here. This is a periodic calibration without a material detector.
+
+### Which work does the binary record see?
+
+After inspecting the incident work, use the preparatory mark Y as the candidate source location. Predict that the work touching Y survives *every* change to the distribution on accepted letters. Test it at commissioned and archived priorities and both surrounding enrollments. In the class of nonnegative fixed sums of incident work at the four owners, try to vary only the two neutral spare stocks at fixed accepted mask and fields. Determine the complete subfamily that survives. Keep the native two-mask offer odds as well as the balanced control. The calculation identifies a local energy on this preparation if successful. Exchanging a boundary with a different set of observers requires an independent geometry.
+
+### Remove the two-mask restriction
+
+Include every central enrollment in which X can act, keeping the measured priority and marking its first address Y. Weight the three independent offers with refusal probability 31/256. Explicitly count complete isolation. With just one open link Gauss fixes the whole −3 on that link. Test the resulting Y bill of 2 for Y alone and 17 when either other owner alone acts. Check all eight enrollments, all 49 stock pairs, and the registered and all-enrolled surroundings at both centres. Predict every zero-, one- and two-closure response from the open chart. Compare two stock sources on the spare contacts, randomly interchanging their placement with a fair coin. At fixed priority, change the first spare distribution alone as a failure control. The prediction at equal spare marginals is a loss of 1−2q²/(1+q) ordinary angular units per unit increase of the retained Y refusal probability. This coefficient was derived before the full replay.
+
+### Independent test after the unequal spare control
+
+The equal-work control moves the one-seam frequency. Read it on the first active contact via odd parity and flux, without the light probe. Test both signs of a 1/28 change of B vacancy with a compensating C change holding the one-seam frequency fixed. Also retain the unequal example that instead holds Y work fixed. For all these predictions use only the open contact pilot histories, the two mean works and the offer calibration. No trace after resealing enters the prediction. The finite prediction and its regular limit must handle both changes.

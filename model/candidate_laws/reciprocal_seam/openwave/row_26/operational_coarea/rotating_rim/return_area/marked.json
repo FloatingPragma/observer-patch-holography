@@ -1,0 +1,682 @@
+{
+  "source_sha256": "a53bc24dd4f467fc5595604c631dbe88004163b6ded306d64b0d4f141c8efb51",
+  "release": "20261203-electric-seams-v1",
+  "manifests": {
+    "1": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+    "2": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594"
+  },
+  "panels": [
+    {
+      "level": 1,
+      "full": false,
+      "commissioned": {
+        "home": 59,
+        "peers": [
+          57,
+          58,
+          56
+        ],
+        "work_open_Y_C": [
+          "27/16",
+          "17",
+          "27/16"
+        ],
+        "counts": [
+          49,
+          7,
+          49
+        ],
+        "neutral_changes": [
+          [
+            "33/4",
+            "0",
+            "101/4",
+            "0"
+          ],
+          [
+            "33/4",
+            "0",
+            "0",
+            "101/4"
+          ]
+        ],
+        "offers": [
+          {
+            "pre_birth": "1/2",
+            "baseline": "1/8",
+            "trials": [
+              {
+                "y_work": "681/248",
+                "missing": "15/217",
+                "information_change": -0.125401968507,
+                "penalty": 0.016673118012
+              },
+              {
+                "y_work": "461/128",
+                "missing": "1/8",
+                "information_change": 0.0,
+                "penalty": 0.0
+              },
+              {
+                "y_work": "59753/13704",
+                "missing": "299/1713",
+                "information_change": 0.08625404382,
+                "penalty": 0.010161089806
+              }
+            ]
+          },
+          {
+            "pre_birth": "31/256",
+            "baseline": "31/1606",
+            "trials": [
+              {
+                "y_work": "45121/24488",
+                "missing": "31/3061",
+                "information_change": -0.020539990646,
+                "penalty": 0.002685864463
+              },
+              {
+                "y_work": "50957/25696",
+                "missing": "31/1606",
+                "information_change": 0.0,
+                "penalty": 0.0
+              },
+              {
+                "y_work": "5555609/2619352",
+                "missing": "9269/327419",
+                "information_change": 0.015650345367,
+                "penalty": 0.001875837982
+              }
+            ]
+          }
+        ]
+      },
+      "archived_priority": {
+        "home": 59,
+        "peers": [
+          58,
+          56,
+          57
+        ],
+        "work_open_Y_C": [
+          "27/16",
+          "17",
+          "27/16"
+        ],
+        "counts": [
+          49,
+          7,
+          49
+        ],
+        "neutral_changes": [
+          [
+            "33/4",
+            "0",
+            "101/4",
+            "0"
+          ],
+          [
+            "33/4",
+            "0",
+            "0",
+            "101/4"
+          ]
+        ],
+        "offers": [
+          {
+            "pre_birth": "1/2",
+            "baseline": "1/8",
+            "trials": [
+              {
+                "y_work": "681/248",
+                "missing": "15/217",
+                "information_change": -0.125401968507,
+                "penalty": 0.016673118012
+              },
+              {
+                "y_work": "461/128",
+                "missing": "1/8",
+                "information_change": 0.0,
+                "penalty": 0.0
+              },
+              {
+                "y_work": "59753/13704",
+                "missing": "299/1713",
+                "information_change": 0.08625404382,
+                "penalty": 0.010161089806
+              }
+            ]
+          },
+          {
+            "pre_birth": "31/256",
+            "baseline": "31/1606",
+            "trials": [
+              {
+                "y_work": "45121/24488",
+                "missing": "31/3061",
+                "information_change": -0.020539990646,
+                "penalty": 0.002685864463
+              },
+              {
+                "y_work": "50957/25696",
+                "missing": "31/1606",
+                "information_change": 0.0,
+                "penalty": 0.0
+              },
+              {
+                "y_work": "5555609/2619352",
+                "missing": "9269/327419",
+                "information_change": 0.015650345367,
+                "penalty": 0.001875837982
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "level": 1,
+      "full": true,
+      "commissioned": {
+        "home": 59,
+        "peers": [
+          57,
+          58,
+          56
+        ],
+        "work_open_Y_C": [
+          "27/16",
+          "17",
+          "27/16"
+        ],
+        "counts": [
+          49,
+          7,
+          49
+        ],
+        "neutral_changes": [
+          [
+            "33/4",
+            "0",
+            "101/4",
+            "0"
+          ],
+          [
+            "33/4",
+            "0",
+            "0",
+            "101/4"
+          ]
+        ],
+        "offers": [
+          {
+            "pre_birth": "1/2",
+            "baseline": "1/8",
+            "trials": [
+              {
+                "y_work": "681/248",
+                "missing": "15/217",
+                "information_change": -0.125401968507,
+                "penalty": 0.016673118012
+              },
+              {
+                "y_work": "461/128",
+                "missing": "1/8",
+                "information_change": 0.0,
+                "penalty": 0.0
+              },
+              {
+                "y_work": "59753/13704",
+                "missing": "299/1713",
+                "information_change": 0.08625404382,
+                "penalty": 0.010161089806
+              }
+            ]
+          },
+          {
+            "pre_birth": "31/256",
+            "baseline": "31/1606",
+            "trials": [
+              {
+                "y_work": "45121/24488",
+                "missing": "31/3061",
+                "information_change": -0.020539990646,
+                "penalty": 0.002685864463
+              },
+              {
+                "y_work": "50957/25696",
+                "missing": "31/1606",
+                "information_change": 0.0,
+                "penalty": 0.0
+              },
+              {
+                "y_work": "5555609/2619352",
+                "missing": "9269/327419",
+                "information_change": 0.015650345367,
+                "penalty": 0.001875837982
+              }
+            ]
+          }
+        ]
+      },
+      "archived_priority": {
+        "home": 59,
+        "peers": [
+          58,
+          56,
+          57
+        ],
+        "work_open_Y_C": [
+          "27/16",
+          "17",
+          "27/16"
+        ],
+        "counts": [
+          49,
+          7,
+          49
+        ],
+        "neutral_changes": [
+          [
+            "33/4",
+            "0",
+            "101/4",
+            "0"
+          ],
+          [
+            "33/4",
+            "0",
+            "0",
+            "101/4"
+          ]
+        ],
+        "offers": [
+          {
+            "pre_birth": "1/2",
+            "baseline": "1/8",
+            "trials": [
+              {
+                "y_work": "681/248",
+                "missing": "15/217",
+                "information_change": -0.125401968507,
+                "penalty": 0.016673118012
+              },
+              {
+                "y_work": "461/128",
+                "missing": "1/8",
+                "information_change": 0.0,
+                "penalty": 0.0
+              },
+              {
+                "y_work": "59753/13704",
+                "missing": "299/1713",
+                "information_change": 0.08625404382,
+                "penalty": 0.010161089806
+              }
+            ]
+          },
+          {
+            "pre_birth": "31/256",
+            "baseline": "31/1606",
+            "trials": [
+              {
+                "y_work": "45121/24488",
+                "missing": "31/3061",
+                "information_change": -0.020539990646,
+                "penalty": 0.002685864463
+              },
+              {
+                "y_work": "50957/25696",
+                "missing": "31/1606",
+                "information_change": 0.0,
+                "penalty": 0.0
+              },
+              {
+                "y_work": "5555609/2619352",
+                "missing": "9269/327419",
+                "information_change": 0.015650345367,
+                "penalty": 0.001875837982
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "level": 2,
+      "full": false,
+      "commissioned": {
+        "home": 22,
+        "peers": [
+          9,
+          23,
+          28
+        ],
+        "work_open_Y_C": [
+          "27/16",
+          "17",
+          "27/16"
+        ],
+        "counts": [
+          49,
+          7,
+          49
+        ],
+        "neutral_changes": [
+          [
+            "33/4",
+            "0",
+            "101/4",
+            "0"
+          ],
+          [
+            "33/4",
+            "0",
+            "0",
+            "101/4"
+          ]
+        ],
+        "offers": [
+          {
+            "pre_birth": "1/2",
+            "baseline": "1/8",
+            "trials": [
+              {
+                "y_work": "681/248",
+                "missing": "15/217",
+                "information_change": -0.125401968507,
+                "penalty": 0.016673118012
+              },
+              {
+                "y_work": "461/128",
+                "missing": "1/8",
+                "information_change": 0.0,
+                "penalty": 0.0
+              },
+              {
+                "y_work": "59753/13704",
+                "missing": "299/1713",
+                "information_change": 0.08625404382,
+                "penalty": 0.010161089806
+              }
+            ]
+          },
+          {
+            "pre_birth": "31/256",
+            "baseline": "31/1606",
+            "trials": [
+              {
+                "y_work": "45121/24488",
+                "missing": "31/3061",
+                "information_change": -0.020539990646,
+                "penalty": 0.002685864463
+              },
+              {
+                "y_work": "50957/25696",
+                "missing": "31/1606",
+                "information_change": 0.0,
+                "penalty": 0.0
+              },
+              {
+                "y_work": "5555609/2619352",
+                "missing": "9269/327419",
+                "information_change": 0.015650345367,
+                "penalty": 0.001875837982
+              }
+            ]
+          }
+        ]
+      },
+      "archived_priority": {
+        "home": 22,
+        "peers": [
+          28,
+          23,
+          9
+        ],
+        "work_open_Y_C": [
+          "27/16",
+          "17",
+          "27/16"
+        ],
+        "counts": [
+          49,
+          7,
+          49
+        ],
+        "neutral_changes": [
+          [
+            "33/4",
+            "0",
+            "101/4",
+            "0"
+          ],
+          [
+            "33/4",
+            "0",
+            "0",
+            "101/4"
+          ]
+        ],
+        "offers": [
+          {
+            "pre_birth": "1/2",
+            "baseline": "1/8",
+            "trials": [
+              {
+                "y_work": "681/248",
+                "missing": "15/217",
+                "information_change": -0.125401968507,
+                "penalty": 0.016673118012
+              },
+              {
+                "y_work": "461/128",
+                "missing": "1/8",
+                "information_change": 0.0,
+                "penalty": 0.0
+              },
+              {
+                "y_work": "59753/13704",
+                "missing": "299/1713",
+                "information_change": 0.08625404382,
+                "penalty": 0.010161089806
+              }
+            ]
+          },
+          {
+            "pre_birth": "31/256",
+            "baseline": "31/1606",
+            "trials": [
+              {
+                "y_work": "45121/24488",
+                "missing": "31/3061",
+                "information_change": -0.020539990646,
+                "penalty": 0.002685864463
+              },
+              {
+                "y_work": "50957/25696",
+                "missing": "31/1606",
+                "information_change": 0.0,
+                "penalty": 0.0
+              },
+              {
+                "y_work": "5555609/2619352",
+                "missing": "9269/327419",
+                "information_change": 0.015650345367,
+                "penalty": 0.001875837982
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "level": 2,
+      "full": true,
+      "commissioned": {
+        "home": 22,
+        "peers": [
+          9,
+          23,
+          28
+        ],
+        "work_open_Y_C": [
+          "27/16",
+          "17",
+          "27/16"
+        ],
+        "counts": [
+          49,
+          7,
+          49
+        ],
+        "neutral_changes": [
+          [
+            "33/4",
+            "0",
+            "101/4",
+            "0"
+          ],
+          [
+            "33/4",
+            "0",
+            "0",
+            "101/4"
+          ]
+        ],
+        "offers": [
+          {
+            "pre_birth": "1/2",
+            "baseline": "1/8",
+            "trials": [
+              {
+                "y_work": "681/248",
+                "missing": "15/217",
+                "information_change": -0.125401968507,
+                "penalty": 0.016673118012
+              },
+              {
+                "y_work": "461/128",
+                "missing": "1/8",
+                "information_change": 0.0,
+                "penalty": 0.0
+              },
+              {
+                "y_work": "59753/13704",
+                "missing": "299/1713",
+                "information_change": 0.08625404382,
+                "penalty": 0.010161089806
+              }
+            ]
+          },
+          {
+            "pre_birth": "31/256",
+            "baseline": "31/1606",
+            "trials": [
+              {
+                "y_work": "45121/24488",
+                "missing": "31/3061",
+                "information_change": -0.020539990646,
+                "penalty": 0.002685864463
+              },
+              {
+                "y_work": "50957/25696",
+                "missing": "31/1606",
+                "information_change": 0.0,
+                "penalty": 0.0
+              },
+              {
+                "y_work": "5555609/2619352",
+                "missing": "9269/327419",
+                "information_change": 0.015650345367,
+                "penalty": 0.001875837982
+              }
+            ]
+          }
+        ]
+      },
+      "archived_priority": {
+        "home": 22,
+        "peers": [
+          28,
+          23,
+          9
+        ],
+        "work_open_Y_C": [
+          "27/16",
+          "17",
+          "27/16"
+        ],
+        "counts": [
+          49,
+          7,
+          49
+        ],
+        "neutral_changes": [
+          [
+            "33/4",
+            "0",
+            "101/4",
+            "0"
+          ],
+          [
+            "33/4",
+            "0",
+            "0",
+            "101/4"
+          ]
+        ],
+        "offers": [
+          {
+            "pre_birth": "1/2",
+            "baseline": "1/8",
+            "trials": [
+              {
+                "y_work": "681/248",
+                "missing": "15/217",
+                "information_change": -0.125401968507,
+                "penalty": 0.016673118012
+              },
+              {
+                "y_work": "461/128",
+                "missing": "1/8",
+                "information_change": 0.0,
+                "penalty": 0.0
+              },
+              {
+                "y_work": "59753/13704",
+                "missing": "299/1713",
+                "information_change": 0.08625404382,
+                "penalty": 0.010161089806
+              }
+            ]
+          },
+          {
+            "pre_birth": "31/256",
+            "baseline": "31/1606",
+            "trials": [
+              {
+                "y_work": "45121/24488",
+                "missing": "31/3061",
+                "information_change": -0.020539990646,
+                "penalty": 0.002685864463
+              },
+              {
+                "y_work": "50957/25696",
+                "missing": "31/1606",
+                "information_change": 0.0,
+                "penalty": 0.0
+              },
+              {
+                "y_work": "5555609/2619352",
+                "missing": "9269/327419",
+                "information_change": 0.015650345367,
+                "penalty": 0.001875837982
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

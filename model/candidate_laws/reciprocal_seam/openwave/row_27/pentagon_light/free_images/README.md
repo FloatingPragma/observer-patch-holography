@@ -2,6 +2,8 @@
 
 The transmitter writes one electric loop. In a five-sector neighbourhood the receiver resolves two incoming directions. The independent polygon survey predicts **30°** between them. Moving the two stations reverses which image arrives first. The receiver times the gap on its own material hand. A separate detector using only its seven magnetic channels confirms the second direction on two new placements.
 
+[The held third signal](differential/NOTE.md) arrives 28 hand radians after the simultaneous direct peaks. Its bearing and integrated strength distinguish diffraction from an extra delay along either image direction.
+
 **OW-27 · Partial locally for conical lensing. Expected OpenWave mark 🚧. HOLD.** The measured geometry is a feature of this fully enrolled screen. No experiment here ties the deficit to a weighed body. The gap between images is geometric. There is no residual gravitational delay relative to the two predicted lengths. [Independent assessment](AUDIT.md) · [Passive clocks](../proper_frequency/README.md)
 
 [Plan](DESIGN.md) · [Aperture](reader.py) · [Flights](measure.py) · [Seven magnetic records](ports.npz) · [Clocks and angles](readings.json) · [Two-front proof](LIMIT.md) · [Exact operator identity](Midpoint.lean) · [Checks](test_images.py)
