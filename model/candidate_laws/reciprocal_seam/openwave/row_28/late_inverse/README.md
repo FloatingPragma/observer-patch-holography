@@ -89,6 +89,21 @@ If the reporters are also identified as physical stationary clocks at distinct r
 
 **OW-28 remains Open.** With the clock, radial and vacuum identifications established, h would give H = h/(3Δt), and the [horizon test](../../../../../../Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean#L32) would compare 4πδ²/h² with the calibrated carrier area. The two observers can already predict their shared channel from private records. An observational identification of that channel with a separated Maxwell multipole, the central proper-time calibration and an independent radial comparison remain open. No horizon rate has been fitted.
 
+### How accurate would a second angular reading have to be?
+
+A [separate calculation](resolution.py) uses private samples 11 through 19 and 14 through 16 of the four full-rank launches. Reconstruct each transfer separately. **All six pairs of launches give (0,0,0) for the diagonal gaps.** The inverse square roots are undefined. This is no measurement of zero curvature. The winding changes the excitation of the same channel. Reversing one winding simply reverses the signal, so the six comparisons are dependent. [Measured gaps and sensitivity controls](resolution.json)
+
+Suppose a second angular mode really can be resolved in the same optical comparison. Allow a common positive gain in the three diagonal gaps and an arbitrary relative error of at most e on each individual gap after subtraction. The gain cancels. For C = cosh h the measured contrast belongs to [C/r, Cr] where r = √((1+e)/(1−e)). The extremes occur when the two outside gaps share one extreme error and the middle has the opposite error. All intermediate values are attainable by continuity.
+
+For a comparison of two specified radii with contrasts A > B, the two intervals are disjoint exactly when **e < (A−B)/(A+B)**. At fixed pitch, quadrupling the area halves h. With u = cosh(h/2) and k = (1+e)/(1−e), separation requires 2u² − ku − 1 > 0. The [finite algebra](Precision.lean) checks cancellation, separation and the reduction of this inequality. The numerical calculation uses 230 decimal digits and positive half-angle products for the small differences.
+
+| Synthetic comparison, ℓ = 24 and 25 | C − 1 | Relative gap error required against flat | Against four times the area |
+| --- | ---: | ---: | ---: |
+| Level 202, one Planck time per central step | 4.196 × 10⁻¹²² | below 2.098 × 10⁻¹²² | below 1.573 × 10⁻¹²² |
+| Optical pitch 0.05 of the horizon radius | 0.0012503 | below 0.0006247 | below 0.0004685 |
+
+The table rounds thresholds. At one part in 100,000 on the **differences**, the pitch would have to exceed approximately 0.00730301 of the proposed radius for this statistic to distinguish the fourfold area. This is a design constraint for an equally spaced optical grid. The larger spacing is a synthetic control. Neither spacing, a shared boundary calibration nor a second angular channel has been established by these windings. The earlier absolute error estimate on entries does not certify this relative accuracy.
+
 ## Reproduction
 
 From RER with a sibling Collider checkout, NumPy, SciPy, SymPy, mpmath, pytest and the project Lean environment, run
@@ -98,8 +113,9 @@ m=model.candidate_laws.reciprocal_seam.openwave.row_28.late_inverse
 d=model/candidate_laws/reciprocal_seam/openwave/row_28/late_inverse
 python3 -B -m "$m.inverse"
 python3 -B "$d/radial.py"
+python3 -B -m "$m.resolution" --check
 python3 -B -m pytest -q -p no:cacheprovider "$d"
-(cd Lean && lake env lean -DwarningAsError=true "../$d/Late.lean")
+(cd Lean && lake env lean -DwarningAsError=true "../$d/Late.lean" && lake env lean -DwarningAsError=true "../$d/Precision.lean")
 ```
 
 Add `--archive "/Volumes/My Passport/OPH Universes/Reciprocal Seam/20261203-electric-seams-v1/observations"` to the first Python command to rebuild both surveys. The default commands check the deposited readings without changing them.

@@ -1,0 +1,49 @@
+{
+  "input_sha256": "0408ccf0e75b5e7b690cbd8fa1b3176cda832376be736149b955a9d74c130b34",
+  "actual_comparisons": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ]
+  ],
+  "relative_error_on_diagonal_differences": 1e-05,
+  "minimum_pitch_over_radius_strict": "0.00730300800574825",
+  "synthetic_24_25_nominal_pitch": {
+    "C_minus_one": "4.19593381752439e-122",
+    "relative_error_strict_flat": "2.09796690876219e-122",
+    "relative_error_strict_fourfold_area": "1.57347518157165e-122",
+    "separate_fourfold_at_test_error": false
+  },
+  "synthetic_24_25_pitch_0.05": {
+    "C_minus_one": "0.00125026043836902",
+    "relative_error_strict_flat": "0.000624739675534212",
+    "relative_error_strict_fourfold_area": "0.000468505995863607",
+    "separate_fourfold_at_test_error": true
+  }
+}
