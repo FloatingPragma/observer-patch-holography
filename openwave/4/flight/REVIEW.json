@@ -1,0 +1,41 @@
+{
+  "status": "HOLD",
+  "row": 4,
+  "candidate": "Reciprocal Seam",
+  "scope": "One prepared radiative quantum in free evolution on the complete Level 1 sphere",
+  "evidence": "610208373a89abb7a8dcf758ae0a5dce16d01fe1",
+  "inputs_sha256": "5ee53e522b21d06b88ae1c72797cf831f915d6d92c58200325ff89b5639a91c3",
+  "pr_sha256": "127b39d6d162f518b92d2250bedd09dfdcde952d871da81425da14e677156f67",
+  "receipt_sha256": "84d407bd4cd8b7fc5c330748ec7c6de8a307dfb7f430cb619ee4f6500eda553c",
+  "manifest": "MANIFEST.sha256",
+  "preparation": "Codex, 2026-12-12 Asia/Bangkok",
+  "local_grade": "Demonstrated",
+  "official": "⚠️",
+  "official_pin": "09f062f7",
+  "expected": "⚠️",
+  "requested_mark": null,
+  "g6": "OPEN",
+  "auditor": null,
+  "filing": null,
+  "owner_release": null,
+  "blockers": [
+    "04-1",
+    "04-2",
+    "04-3",
+    "04-4"
+  ],
+  "checklist": "CHECKLIST.md",
+  "packet_audit": {
+    "auditor": "Codex, separate from the author of the standalone replay",
+    "date": "2026-12-12",
+    "verdict": "HOLD",
+    "input_manifest_sha256": "f233a0ed77e13ef197e7366a9998bff435b6a4ccab1af348eb75d9c2eb9c886e",
+    "atlas_revision": "9bb7b985ce76e88b6ee461e5334baba07f15ee79",
+    "atlas_sha256": "07363c151acf44c1a727f20bdbea0923f8f4b02abed087656a99c48f8ecbfe10",
+    "script_sha256": "f2dcb48cc3ddb6190e50c23b37b487ac5942dfa3c9bfadbd4bbdfbef59b57b1c",
+    "test_sha256": "5114e1e6c22ffbe2c6f75dfb7ad3157e323755b91f9e4ea04c0a474541046a1e",
+    "counts_sha256": "96455cc52871de12178d466783a4d9542bc4d0a9dc0df5a4821fdbea15f86289",
+    "number_of_checked_source_files": 25,
+    "upstream_patch": null
+  }
+}

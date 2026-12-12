@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-12 Asia/Bangkok",
+  "candidate": "Reciprocal Seam",
+  "research_commit": "610208373a89abb7a8dcf758ae0a5dce16d01fe1",
+  "method": "Deterministic real flux evolution, finite oscillator reduction, integrated sign and splitter probabilities, seeded aggregate sampling, simultaneous exact binomial bounds.",
+  "scope": "Read-only Level 1 reproduction. Separate Level 202 centered comparison is retained with the original receipt, excluded from the Level 1 claim.",
+  "failures": "No skipped placements or waits. Only samples selected before the wait enter the conditional inference. The complement is attempted minus selected in each bank. The changed first return fails high occupancy.",
+  "version": {
+    "python": "3.12.6",
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "platform": "macOS-15.3-arm64-arm-64bit"
+  },
+  "threads": "OPENBLAS_NUM_THREADS=OMP_NUM_THREADS=VECLIB_MAXIMUM_THREADS=MKL_NUM_THREADS=1",
+  "limits": "Exact seeded counts depend on NumPy generator behavior. Absolute errors up to 2e-9 on reals, up to 1.1e-10 for rounded bounds. Statistical intervals exclude model errors.",
+  "checks": [
+    {
+      "command": "python3 -I -B openwave/4/flight/headline.py",
+      "sha256": "f2dcb48cc3ddb6190e50c23b37b487ac5942dfa3c9bfadbd4bbdfbef59b57b1c",
+      "seconds": 2.578,
+      "exit_status": 0,
+      "output": [
+        "80 owners, 105 seams, 27 faces, 26 modes, 66 launches",
+        "396 source–wait pairs, 2376 detector banks verified",
+        "count-zero splitter heralds: 610488452 of 17716740096",
+        "99% simultaneous lower bounds   total 0.993881918   joint 0.986322648",
+        "herald          0.024497877 .. 0.043545936",
+        "one             0.994229042 .. 0.997960983",
+        "omitted_return  0.080713080 .. 0.083264593"
+      ]
+    },
+    {
+      "command": "python3 -I -B openwave/4/flight/headline.py",
+      "sha256": "f2dcb48cc3ddb6190e50c23b37b487ac5942dfa3c9bfadbd4bbdfbef59b57b1c",
+      "seconds": 4.968,
+      "exit_status": 0,
+      "output": [
+        "80 owners, 105 seams, 27 faces, 26 modes, 66 launches",
+        "396 source–wait pairs, 2376 detector banks verified",
+        "count-zero splitter heralds: 610488452 of 17716740096",
+        "99% simultaneous lower bounds   total 0.993881918   joint 0.986322648",
+        "herald          0.024497877 .. 0.043545936",
+        "one             0.994229042 .. 0.997960983",
+        "omitted_return  0.080713080 .. 0.083264593"
+      ]
+    },
+    {
+      "command": "python3 -I -B openwave/4/flight/test_checks.py",
+      "sha256": "5114e1e6c22ffbe2c6f75dfb7ad3157e323755b91f9e4ea04c0a474541046a1e",
+      "seconds": 9.157,
+      "exit_status": 0,
+      "output": [
+        "different launch rejected, exit 1",
+        "wrong delay rejected, exit 1",
+        "unregistered loss rejected, exit 1",
+        "same outcome under shear rejected, exit 1",
+        "vacuum after herald rejected, exit 1",
+        "wrong direction rejected, exit 1",
+        "inflated bound rejected, exit 1"
+      ]
+    }
+  ],
+  "lean": {
+    "command": "(cd Lean && lake env lean -DwarningAsError=true -j1 ../openwave/4/flight/Flight.lean)",
+    "exit_status": 0,
+    "sha256": "9052a578cace5c1a014e438164ecbf888b72e1da7667b51fa167e2136ff990e1"
+  }
+}

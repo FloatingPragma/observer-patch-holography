@@ -1,0 +1,3 @@
+# Pin and release status
+
+The [official M10 cell](https://github.com/openwave-labs/openwave/blob/97a9d53da034414ddb7b8cc43d15f5793e7b7114/MODELS.md#oph-m10) uses Interval Echo at `09f062f7` and retains ⚠️. The research candidate here is [Reciprocal Seam](https://github.com/FloatingPragma/observer-patch-holography/blob/610208373a89abb7a8dcf758ae0a5dce16d01fe1/model/candidate_laws/reciprocal_seam/SPEC.md) at `610208373a89abb7a8dcf758ae0a5dce16d01fe1`. Its signed face dynamics, enrolled wiring, quantum representation and radiative detector replace the earlier pair and written-memory experiment. This would require a candidate decision and review of the other cells. There is no proposal to repin, no upstream task or patch and no authorization to submit this packet. **HOLD.**
