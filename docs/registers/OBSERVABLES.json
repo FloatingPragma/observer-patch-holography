@@ -8298,7 +8298,11 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/energy/VacuumEnergy.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/operational_coarea/optical_horizon/OpticalArea.lean",
     "model/candidate_laws/reciprocal_seam/openwave/experiments/static_exterior/Ring.lean",
-    "model/candidate_laws/reciprocal_seam/openwave/row_27/pentagon_light/local_response/LocalPulse.lean"
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/pentagon_light/local_response/LocalPulse.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/loop_caps/CapRank.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/loop_caps/Receiver.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/clock_gradient/Gradient.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/source_law/SourceLaw.lean"
    ],
    "model": [
     "model/evaluation/SCORECARD.md",
@@ -8433,7 +8437,15 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_26/operational_coarea/optical_horizon/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_26/operational_coarea/optical_horizon/readings.json",
     "model/candidate_laws/reciprocal_seam/openwave/row_27/pentagon_light/local_response/README.md",
-    "model/candidate_laws/reciprocal_seam/openwave/row_27/pentagon_light/local_response/readings.json"
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/pentagon_light/local_response/readings.json",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/loop_caps/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/loop_caps/histogram.json",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/loop_caps/readings.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/clock_gradient/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/clock_gradient/readings.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/clock_gradient/stations.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/source_law/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_26/vacuum_release/source_law/scalar.json"
    ],
    "papers": [
     "paper/executable_observer_construction.tex"
@@ -8472,7 +8484,10 @@
     "model/candidate_laws/reciprocal_seam/openwave/experiments/static_exterior/Order.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_27/conditioned_echo/FirstMark.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_27/pentagon_light/Reciprocity.lean",
-    "model/candidate_laws/reciprocal_seam/openwave/row_27/pentagon_light/local_response/LocalPulse.lean"
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/pentagon_light/local_response/LocalPulse.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/loop_caps/CapRank.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/loop_caps/Receiver.lean",
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/pentagon_light/optics/Gain.lean"
    ],
    "model": [
     "model/candidate_laws/reciprocal_seam/openwave/row_27/charged_wave_ranging/wave-records.json",
@@ -8601,7 +8616,12 @@
     "model/candidate_laws/reciprocal_seam/openwave/row_27/pentagon_light/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_27/pentagon_light/measurements.json",
     "model/candidate_laws/reciprocal_seam/openwave/row_27/pentagon_light/local_response/README.md",
-    "model/candidate_laws/reciprocal_seam/openwave/row_27/pentagon_light/local_response/readings.json"
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/pentagon_light/local_response/readings.json",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/loop_caps/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/loop_caps/histogram.json",
+    "model/candidate_laws/reciprocal_seam/openwave/experiments/loop_caps/readings.json",
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/pentagon_light/optics/README.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_27/pentagon_light/optics/measurements.json"
    ],
    "papers": [
     "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf",
