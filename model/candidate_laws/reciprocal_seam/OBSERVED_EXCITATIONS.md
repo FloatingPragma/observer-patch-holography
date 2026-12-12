@@ -2,6 +2,10 @@
 
 **[28 · When is a return impossible?](openwave/row_28/record_ball/recovery/README.md)** One colour report prevents a balanced continuation. A later choice on that report changes observer 0’s electric mean by 1/6. At 38077 two closed launches reach [1360103636](openwave/row_28/record_ball/capacitor/beam/flight/README.md) on count two. [Changing the route](openwave/row_28/record_ball/capacitor/beam/range/README.md) can suppress a first arrival at equal work.
 
+## What can neighbours learn from the same crossing?
+
+* [01 · Can a neighbour measure the transferred fraction?](openwave/row_01/bridge_price/README.md) In a follow-up to the Level 3 opening at 726–1049, the same outward crossing sets two references and tests the product. The signed price matches either +½ or −½. A half transfer gives zero. In a [Level 202 comparison](openwave/row_01/wall_scale/README.md) halving the boundary strength preserves all eight peak patterns. The price contrast depends on the assigned response.
+
 ## Which reading belongs to the excitation?
 
 [Linked measurements and controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
