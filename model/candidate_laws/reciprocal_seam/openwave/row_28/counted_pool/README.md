@@ -1,5 +1,7 @@
 # Can a receiver fill the proposed horizon budget by keeping both exposure counts?
 
+The [two-copy capacity bound](../simpler_route/enclosure/README.md) excludes one proposed carrier of the entire horizon once the signs precede the selected message. A separate physical area comparison and a full encoding are open.
+
 A receiver pools every strict sign, material comparison, clock click **and both exact counts** from one terminal acquisition. Give the senders control over every sign and trial. Even with 99% success instead of perfect readback, on the fresh-load branch below the log number of messages per owner is at most **0.406340 nats**. If proposals are fixed independently of fresh loads, the ceiling is **0.335455**. Both fall below the nominated **0.40774206035**.
 
 The bottleneck is physical competition. Some potential pairs share the only owner that can repair either of them. One must lose. A second loss arises because a family selects its proposed sender before checking which loads can use that route. A rejected proposal leaves the family silent. Neither effect needs a global clock.

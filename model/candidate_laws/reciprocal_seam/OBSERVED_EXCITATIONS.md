@@ -1,5 +1,7 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+**[28 · Can a charge return home and leave a signal?](openwave/row_28/record_ball/capacitor/beam/README.md)** Two closed routes near 38077 keep the source labels intact and send two independent signals to 1360103510. On the paired rims at 77348–77458 the same [quiet preparation condition](openwave/row_28/record_ball/capacitor/echo/direction/pilot/README.md) leaves only one. A [second tagged reply](openwave/row_28/record_ball/capacitor/echo/spectrum/README.md) reaches 1360241572 after four free comparisons.
+
 ## How can a replacement escape the first comparison?
 
 [Four tests on fresh preparations](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)

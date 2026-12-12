@@ -1,5 +1,7 @@
 # Can the other plate send a reply?
 
+The [second relay](spectrum/README.md) replies after four free comparisons to the same launch. A further listener sees a predictable change in waveform. [Restoring each charge](direction/pilot/README.md) with a silent preparation leaves one independent exterior signal here.
+
 The [second exterior contact](direction/README.md) distinguishes two electric responses. One mixed launch leaves every exterior field reading unchanged.
 
 The [phase reference](reference/README.md) tests both contact gains against a repeatable background. The [clock and bearing test](../local/README.md) spells out what this echo leaves undetermined.
