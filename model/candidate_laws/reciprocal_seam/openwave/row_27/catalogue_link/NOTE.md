@@ -6,6 +6,8 @@ On two other patches [the same assisted source](broadcast/NOTE.md) changes a dis
 
 A [four-path comparison](geometry/NOTE.md) removes separate station filters. The local change in the stocks predicts what remains. A second pilot bypasses that change and reaches both listeners.
 
+Two [electric contact records](geometry/echo/NOTE.md) predict the input to either material site before any exchange. A third recovers the individual pilot counts.
+
 [Reading and replay](read.py) · [Records](readings.json) · [Independent checks](test_link.py) · [Finite algebra](Taps.lean) · [Photon comparison](../../../particles/observer_census/free_modes/photon/DIRECTION.md) · [Flight clocks](../../../particles/observer_census/free_modes/photon/FLIGHT.md)
 
 ## What the stations do

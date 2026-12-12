@@ -6,6 +6,8 @@
 
 The [calibrated mode clock](stress/NOTE.md) gives a different work reading. [Seven waits](opening/dilation/NOTE.md) constrain its response to a virtual change in the face weights. In a [six-owner comparison](mobility/NOTE.md) an entire neutral pattern can change address during booked exchanges.
 
+An [outside contact](stress/budget/ONE.md) predicts the work variation without source tags. The [same record](stress/budget/NOTE.md) gives an exact stationary sum of two information readings. [Six contacts](stress/blank/NOTE.md) provide an independent check.
+
 [Catalogue and pair certificate](../../../particles/observer_census/free_field/README.md) · [Independent spatial and temporal calibrations](../../../particles/observer_census/free_field/rest_term/README.md) · [Inputs, readings and bookings](readings.json) · [Finite identities](PairWeight.lean) · [Gravity chain](../NEWTON_GEM_AUDIT.md)
 
 **Can the energy be communicated?** [A local helper](broadcast/NOTE.md) makes the transmitted work depend on that reading. The exterior observers stay outside every operation. A separate [Level 1 test](weights/NOTE.md) recovers radiation work from the receiving pair alone.
