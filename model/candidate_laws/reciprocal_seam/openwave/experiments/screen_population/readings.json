@@ -1,0 +1,656 @@
+{
+  "archive": {
+    "release": "20261203-electric-seams-v1",
+    "manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+    "sphere_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+    "level": 4,
+    "seed": 2026120113
+  },
+  "orbit_sha256": "63ba426f9f11b89db24030fdd823e7c7dae7972543766c6289edf8e5bcad0813",
+  "enrollment_sha256": "e6be83d64ac8ecd2606acb2c3306f81a384cc1cec25e5a0315d1784ba81d0799",
+  "screen_sha256": "0d2647c7614ffd88dc4b6eb29e287cfa3f5db2e6362e10c72704a5ad317eca78",
+  "stationary": {
+    "registered": {
+      "owners": 80,
+      "seams": 105,
+      "faces": 27,
+      "bridges": 4,
+      "tested_sources": [
+        0,
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70
+      ],
+      "tested_words": 27973,
+      "tested_variance": "72576/27973",
+      "seam_pairs": 11025,
+      "all_owners_words": "2370905523400886736017677382254510666092779642964846961",
+      "all_owners_variance": "5681280178652910043187869215249810975560898549390527256/2370905523400886736017677382254510666092779642964846961",
+      "all_owners_mean_squared_field_per_owner": 2.582233171,
+      "minimum_from_degree_per_owner": 0.3993748466
+    },
+    "full": {
+      "owners": 80,
+      "seams": 120,
+      "faces": 42,
+      "bridges": 0,
+      "tested_sources": [
+        0,
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70
+      ],
+      "tested_words": 27973,
+      "tested_variance": "72576/27973",
+      "seam_pairs": 14400,
+      "all_owners_words": "2370905523400886736017677382254510666092779642964846961",
+      "all_owners_variance": "5681280178652910043187869215249810975560898549390527256/2370905523400886736017677382254510666092779642964846961",
+      "all_owners_mean_squared_field_per_owner": 1.653251669,
+      "minimum_from_degree_per_owner": 0.3993748466
+    }
+  },
+  "chart_speed_per_tick": 0.4082482905,
+  "chart_speed_in_capacity_units": 0.7923130498,
+  "electric_phase": 0.009259259259,
+  "orientation_samples": 120,
+  "calibration": {
+    "upper_stocks": {
+      "lower": {
+        "inward_factor": 0.001164828105,
+        "point_source_mu_factor": 0.00232965621,
+        "point_source_radial_range": [
+          0.001857819308,
+          0.002801493112
+        ],
+        "max_response_norm_sampled": 0.002801493112,
+        "axial_three_unit_radial": 0.001926610178
+      },
+      "upper": {
+        "inward_factor": -0.001164828105,
+        "point_source_mu_factor": -0.00232965621,
+        "point_source_radial_range": [
+          -0.002801493112,
+          -0.001857819308
+        ],
+        "max_response_norm_sampled": 0.002801493112,
+        "axial_three_unit_radial": -0.001926610178
+      },
+      "unread": {
+        "inward_factor": 0.0,
+        "point_source_mu_factor": 0.0,
+        "point_source_radial_range": [
+          -0.0008274535065,
+          0.0008274535065
+        ],
+        "max_response_norm_sampled": 0.0008274535065,
+        "axial_three_unit_radial": 0.0
+      },
+      "ground": {
+        "inward_factor": 0.0,
+        "point_source_mu_factor": 0.0,
+        "point_source_radial_range": [
+          -0.00425614501,
+          0.00425614501
+        ],
+        "max_response_norm_sampled": 0.00425614501,
+        "axial_three_unit_radial": 0.0
+      }
+    },
+    "vacancies": {
+      "lower": {
+        "inward_factor": 0.0001062274201,
+        "point_source_mu_factor": 0.0002124548402,
+        "point_source_radial_range": [
+          0.0002015813601,
+          0.0002233283204
+        ],
+        "max_response_norm_sampled": 0.0002233283204,
+        "axial_three_unit_radial": 0.0001756987386
+      },
+      "upper": {
+        "inward_factor": -0.0001062274201,
+        "point_source_mu_factor": -0.0002124548402,
+        "point_source_radial_range": [
+          -0.0002233283204,
+          -0.0002015813601
+        ],
+        "max_response_norm_sampled": 0.0002233283204,
+        "axial_three_unit_radial": -0.0001756987386
+      },
+      "unread": {
+        "inward_factor": 0.0,
+        "point_source_mu_factor": 0.0,
+        "point_source_radial_range": [
+          -4.722998982e-05,
+          4.722998982e-05
+        ],
+        "max_response_norm_sampled": 4.722998982e-05,
+        "axial_three_unit_radial": 0.0
+      },
+      "ground": {
+        "inward_factor": 0.0,
+        "point_source_mu_factor": 0.0,
+        "point_source_radial_range": [
+          -0.0001093543596,
+          0.0001093543596
+        ],
+        "max_response_norm_sampled": 0.0001093543596,
+        "axial_three_unit_radial": 0.0
+      }
+    },
+    "half_rate": {
+      "lower": {
+        "inward_factor": 0.0005532275297,
+        "point_source_mu_factor": 0.001106455059,
+        "point_source_radial_range": [
+          0.0008272946388,
+          0.00138561548
+        ],
+        "max_response_norm_sampled": 0.00138561548,
+        "axial_three_unit_radial": 0.0009150309687
+      },
+      "upper": {
+        "inward_factor": -0.0005532275297,
+        "point_source_mu_factor": -0.001106455059,
+        "point_source_radial_range": [
+          -0.00138561548,
+          -0.0008272946388
+        ],
+        "max_response_norm_sampled": 0.00138561548,
+        "axial_three_unit_radial": -0.0009150309687
+      },
+      "unread": {
+        "inward_factor": 0.0,
+        "point_source_mu_factor": 0.0,
+        "point_source_radial_range": [
+          -0.0004635059866,
+          0.0004635059866
+        ],
+        "max_response_norm_sampled": 0.0004635059866,
+        "axial_three_unit_radial": 0.0
+      },
+      "ground": {
+        "inward_factor": 0.0,
+        "point_source_mu_factor": 0.0,
+        "point_source_radial_range": [
+          -0.001656775671,
+          0.001656775671
+        ],
+        "max_response_norm_sampled": 0.001656775671,
+        "axial_three_unit_radial": 0.0
+      }
+    }
+  },
+  "galaxies": {
+    "NGC2685": {
+      "mass_solar": 26811214150.0,
+      "radius_kpc": 24.98,
+      "baryon_point_speed_kms": 67.94266349,
+      "observed_speed_kms": 144.0,
+      "observed_error_kms": 10.0,
+      "budget_per_owner_planck": 2.964343891e-75,
+      "nats_per_owner": 1.928858614e-13,
+      "log_cutoff": 139.8295904,
+      "octave_ceiling_extra_v2_over_c2": 1.63260343e-39,
+      "octave_ceiling_extra_kms": 1.211326045e-14,
+      "cases": {
+        "sign_only": {
+          "active_per_owner": 2.782754757e-13,
+          "expected_number": 2.299445802e+110,
+          "minimum_electric_to_baryon_energy": 8.692057567e+59,
+          "cases": {
+            "upper_stocks": {
+              "extra_v2_over_c2": 2.417881906e-11,
+              "excess_speed_kms": 1.474138353,
+              "total_speed_kms": 67.95865366,
+              "equivalent_acceleration_m_s2": 1.327164837e-18,
+              "short_log_one_total_kms": 68.13150626
+            },
+            "vacancies": {
+              "extra_v2_over_c2": 2.205006523e-12,
+              "excess_speed_kms": 0.4451697465,
+              "total_speed_kms": 67.94412189,
+              "equivalent_acceleration_m_s2": 1.103759497e-20,
+              "short_log_one_total_kms": 67.95990691
+            },
+            "half_rate": {
+              "extra_v2_over_c2": 4.593429118e-11,
+              "excess_speed_kms": 2.031838627,
+              "total_speed_kms": 67.97303797,
+              "equivalent_acceleration_m_s2": 4.789925232e-18,
+              "short_log_one_total_kms": 68.30097581
+            },
+            "one_action": {
+              "extra_v2_over_c2": 8.70437486e-10,
+              "excess_speed_kms": 8.844830119,
+              "total_speed_kms": 68.51595831,
+              "equivalent_acceleration_m_s2": 1.720005629e-15,
+              "short_log_one_total_kms": 74.43980058
+            }
+          }
+        },
+        "position_and_sign": {
+          "active_per_owner": 5.830443611e-15,
+          "expected_number": 4.817811937e+108,
+          "minimum_electric_to_baryon_energy": 1.821164851e+58,
+          "cases": {
+            "upper_stocks": {
+              "extra_v2_over_c2": 3.499841834e-12,
+              "excess_speed_kms": 0.5608476596,
+              "total_speed_kms": 67.94497828,
+              "equivalent_acceleration_m_s2": 2.780683323e-20,
+              "short_log_one_total_kms": 67.97003063
+            },
+            "vacancies": {
+              "extra_v2_over_c2": 3.191708435e-13,
+              "excess_speed_kms": 0.1693683703,
+              "total_speed_kms": 67.9428746,
+              "equivalent_acceleration_m_s2": 2.312603182e-22,
+              "short_log_one_total_kms": 67.94515972
+            },
+            "half_rate": {
+              "extra_v2_over_c2": 6.648908431e-12,
+              "excess_speed_kms": 0.7730291641,
+              "total_speed_kms": 67.94706099,
+              "equivalent_acceleration_m_s2": 1.003587862e-19,
+              "short_log_one_total_kms": 67.99464545
+            },
+            "one_action": {
+              "extra_v2_over_c2": 1.25994306e-10,
+              "excess_speed_kms": 3.365085958,
+              "total_speed_kms": 68.02594598,
+              "equivalent_acceleration_m_s2": 3.603765586e-17,
+              "short_log_one_total_kms": 68.92103455
+            }
+          }
+        },
+        "five_slots": {
+          "active_per_owner": 1.198467241e-13,
+          "expected_number": 9.903174035e+109,
+          "minimum_electric_to_baryon_energy": 1.497386174e+59,
+          "cases": {
+            "upper_stocks": {
+              "extra_v2_over_c2": 8.193983179e-12,
+              "excess_speed_kms": 0.8581599395,
+              "total_speed_kms": 67.94808284,
+              "equivalent_acceleration_m_s2": 1.524210091e-19,
+              "short_log_one_total_kms": 68.00671934
+            },
+            "vacancies": {
+              "extra_v2_over_c2": 7.472567753e-13,
+              "excess_speed_kms": 0.2591526378,
+              "total_speed_kms": 67.94315773,
+              "equivalent_acceleration_m_s2": 1.267635576e-21,
+              "short_log_one_total_kms": 67.94850762
+            },
+            "half_rate": {
+              "extra_v2_over_c2": 1.556671599e-11,
+              "excess_speed_kms": 1.182821483,
+              "total_speed_kms": 67.95295865,
+              "equivalent_acceleration_m_s2": 5.501089366e-19,
+              "short_log_one_total_kms": 68.0643036
+            },
+            "one_action": {
+              "extra_v2_over_c2": 2.949833945e-10,
+              "excess_speed_kms": 5.148959637,
+              "total_speed_kms": 68.13748827,
+              "equivalent_acceleration_m_s2": 1.975376277e-16,
+              "short_log_one_total_kms": 70.21186669
+            }
+          }
+        },
+        "gauss_ceiling": {
+          "active_per_owner": 3.201491402e-73,
+          "expected_number": 2.64545625e+50,
+          "minimum_electric_to_baryon_energy": 1.0,
+          "cases": {
+            "upper_stocks": {
+              "extra_v2_over_c2": 2.593425568e-41,
+              "excess_speed_kms": 1.52671368e-15,
+              "total_speed_kms": 67.94266349,
+              "equivalent_acceleration_m_s2": 1.52687074e-78,
+              "short_log_one_total_kms": 67.94266349
+            },
+            "vacancies": {
+              "extra_v2_over_c2": 2.365094954e-42,
+              "excess_speed_kms": 4.610467805e-16,
+              "total_speed_kms": 67.94266349,
+              "equivalent_acceleration_m_s2": 1.269848351e-80,
+              "short_log_one_total_kms": 67.94266349
+            },
+            "half_rate": {
+              "extra_v2_over_c2": 4.9269224e-41,
+              "excess_speed_kms": 2.104304403e-15,
+              "total_speed_kms": 67.94266349,
+              "equivalent_acceleration_m_s2": 5.510692025e-78,
+              "short_log_one_total_kms": 67.94266349
+            },
+            "one_action": {
+              "extra_v2_over_c2": 9.336332046e-40,
+              "excess_speed_kms": 9.160282079e-15,
+              "total_speed_kms": 67.94266349,
+              "equivalent_acceleration_m_s2": 1.978824479e-75,
+              "short_log_one_total_kms": 67.94266349
+            }
+          }
+        }
+      }
+    },
+    "NGC3838": {
+      "mass_solar": 18317941170.0,
+      "radius_kpc": 16.8,
+      "baryon_point_speed_kms": 68.48007598,
+      "observed_speed_kms": 159.0,
+      "observed_error_kms": 14.0,
+      "budget_per_owner_planck": 2.025297202e-75,
+      "nats_per_owner": 1.317833591e-13,
+      "log_cutoff": 139.8295904,
+      "octave_ceiling_extra_v2_over_c2": 1.349462417e-39,
+      "octave_ceiling_extra_kms": 1.101288489e-14,
+      "cases": {
+        "sign_only": {
+          "active_per_owner": 1.901231986e-13,
+          "expected_number": 1.571025941e+110,
+          "minimum_electric_to_baryon_energy": 8.692057567e+59,
+          "cases": {
+            "upper_stocks": {
+              "extra_v2_over_c2": 1.99855072e-11,
+              "excess_speed_kms": 1.340226775,
+              "total_speed_kms": 68.49318954,
+              "equivalent_acceleration_m_s2": 1.327164837e-18,
+              "short_log_one_total_kms": 68.63498295
+            },
+            "vacancies": {
+              "extra_v2_over_c2": 1.822594132e-12,
+              "excess_speed_kms": 0.4047302701,
+              "total_speed_kms": 68.48127198,
+              "equivalent_acceleration_m_s2": 1.103759497e-20,
+              "short_log_one_total_kms": 68.49421736
+            },
+            "half_rate": {
+              "extra_v2_over_c2": 3.796794645e-11,
+              "excess_speed_kms": 1.847265235,
+              "total_speed_kms": 68.50498664,
+              "equivalent_acceleration_m_s2": 4.789925232e-18,
+              "short_log_one_total_kms": 68.77406601
+            },
+            "one_action": {
+              "extra_v2_over_c2": 7.194782592e-10,
+              "excess_speed_kms": 8.041360653,
+              "total_speed_kms": 68.95059309,
+              "equivalent_acceleration_m_s2": 1.720005629e-15,
+              "short_log_one_total_kms": 73.85230966
+            }
+          }
+        },
+        "position_and_sign": {
+          "active_per_owner": 3.936736924e-15,
+          "expected_number": 3.253004301e+108,
+          "minimum_electric_to_baryon_energy": 1.799798458e+58,
+          "cases": {
+            "upper_stocks": {
+              "extra_v2_over_c2": 2.875847251e-12,
+              "excess_speed_kms": 0.508397739,
+              "total_speed_kms": 68.48196313,
+              "equivalent_acceleration_m_s2": 2.748059603e-20,
+              "short_log_one_total_kms": 68.50238815
+            },
+            "vacancies": {
+              "extra_v2_over_c2": 2.622651641e-13,
+              "excess_speed_kms": 0.1535292071,
+              "total_speed_kms": 68.48024808,
+              "equivalent_acceleration_m_s2": 2.285471103e-22,
+              "short_log_one_total_kms": 68.48211106
+            },
+            "half_rate": {
+              "extra_v2_over_c2": 5.463459763e-12,
+              "excess_speed_kms": 0.7007362383,
+              "total_speed_kms": 68.4836611,
+              "equivalent_acceleration_m_s2": 9.918135007e-20,
+              "short_log_one_total_kms": 68.52245785
+            },
+            "one_action": {
+              "extra_v2_over_c2": 1.035305011e-10,
+              "excess_speed_kms": 3.050386434,
+              "total_speed_kms": 68.54798074,
+              "equivalent_acceleration_m_s2": 3.561485245e-17,
+              "short_log_one_total_kms": 69.27878707
+            }
+          }
+        },
+        "five_slots": {
+          "active_per_owner": 8.18816048e-14,
+          "expected_number": 6.766040449e+109,
+          "minimum_electric_to_baryon_energy": 1.497386174e+59,
+          "cases": {
+            "upper_stocks": {
+              "extra_v2_over_c2": 6.772907703e-12,
+              "excess_speed_kms": 0.7802041959,
+              "total_speed_kms": 68.48452033,
+              "equivalent_acceleration_m_s2": 1.524210091e-19,
+              "short_log_one_total_kms": 68.53261178
+            },
+            "vacancies": {
+              "extra_v2_over_c2": 6.176606736e-13,
+              "excess_speed_kms": 0.2356110628,
+              "total_speed_kms": 68.4804813,
+              "equivalent_acceleration_m_s2": 1.267635576e-21,
+              "short_log_one_total_kms": 68.48486869
+            },
+            "half_rate": {
+              "extra_v2_over_c2": 1.286699379e-11,
+              "excess_speed_kms": 1.075373298,
+              "total_speed_kms": 68.48851899,
+              "equivalent_acceleration_m_s2": 5.501089366e-19,
+              "short_log_one_total_kms": 68.57984772
+            },
+            "one_action": {
+              "extra_v2_over_c2": 2.438246773e-10,
+              "excess_speed_kms": 4.681225175,
+              "total_speed_kms": 68.63989128,
+              "equivalent_acceleration_m_s2": 1.975376277e-16,
+              "short_log_one_total_kms": 70.34665131
+            }
+          }
+        },
+        "gauss_ceiling": {
+          "active_per_owner": 2.187320979e-73,
+          "expected_number": 1.807426986e+50,
+          "minimum_electric_to_baryon_energy": 1.0,
+          "cases": {
+            "upper_stocks": {
+              "extra_v2_over_c2": 2.143649996e-41,
+              "excess_speed_kms": 1.388026129e-15,
+              "total_speed_kms": 68.48007598,
+              "equivalent_acceleration_m_s2": 1.52687074e-78,
+              "short_log_one_total_kms": 68.48007598
+            },
+            "vacancies": {
+              "extra_v2_over_c2": 1.954918564e-42,
+              "excess_speed_kms": 4.191650252e-16,
+              "total_speed_kms": 68.48007598,
+              "equivalent_acceleration_m_s2": 1.269848351e-80,
+              "short_log_one_total_kms": 68.48007598
+            },
+            "half_rate": {
+              "extra_v2_over_c2": 4.072450473e-41,
+              "excess_speed_kms": 1.913148178e-15,
+              "total_speed_kms": 68.48007598,
+              "equivalent_acceleration_m_s2": 5.510692025e-78,
+              "short_log_one_total_kms": 68.48007598
+            },
+            "one_action": {
+              "extra_v2_over_c2": 7.717139985e-40,
+              "excess_speed_kms": 8.328156775e-15,
+              "total_speed_kms": 68.48007598,
+              "equivalent_acceleration_m_s2": 1.978824479e-75,
+              "short_log_one_total_kms": 68.48007598
+            }
+          }
+        }
+      }
+    },
+    "NGC6798": {
+      "mass_solar": 58594959040.0,
+      "radius_kpc": 27.13,
+      "baryon_point_speed_kms": 96.37974547,
+      "observed_speed_kms": 190.0,
+      "observed_error_kms": 8.0,
+      "budget_per_owner_planck": 6.478468596e-75,
+      "nats_per_owner": 4.215452193e-13,
+      "log_cutoff": 139.8295904,
+      "octave_ceiling_extra_v2_over_c2": 2.413529388e-39,
+      "octave_ceiling_extra_kms": 1.47281093e-14,
+      "cases": {
+        "sign_only": {
+          "active_per_owner": 6.081611974e-13,
+          "expected_number": 5.025357369e+110,
+          "minimum_electric_to_baryon_energy": 8.692057567e+59,
+          "cases": {
+            "upper_stocks": {
+              "extra_v2_over_c2": 3.574431444e-11,
+              "excess_speed_kms": 1.792355649,
+              "total_speed_kms": 96.39641007,
+              "equivalent_acceleration_m_s2": 1.327164837e-18,
+              "short_log_one_total_kms": 96.57661967
+            },
+            "vacancies": {
+              "extra_v2_over_c2": 3.25973102e-12,
+              "excess_speed_kms": 0.5412670446,
+              "total_speed_kms": 96.38126533,
+              "equivalent_acceleration_m_s2": 1.103759497e-20,
+              "short_log_one_total_kms": 96.39771623
+            },
+            "half_rate": {
+              "extra_v2_over_c2": 6.790611832e-11,
+              "excess_speed_kms": 2.470444808,
+              "total_speed_kms": 96.41140199,
+              "equivalent_acceleration_m_s2": 4.789925232e-18,
+              "short_log_one_total_kms": 96.75341957
+            },
+            "one_action": {
+              "extra_v2_over_c2": 1.28679532e-09,
+              "excess_speed_kms": 10.75413389,
+              "total_speed_kms": 96.97786723,
+              "equivalent_acceleration_m_s2": 1.720005629e-15,
+              "short_log_one_total_kms": 103.2309451
+            }
+          }
+        },
+        "position_and_sign": {
+          "active_per_owner": 1.306062919e-14,
+          "expected_number": 1.07922586e+109,
+          "minimum_electric_to_baryon_energy": 1.866671884e+58,
+          "cases": {
+            "upper_stocks": {
+              "extra_v2_over_c2": 5.238170954e-12,
+              "excess_speed_kms": 0.6861365222,
+              "total_speed_kms": 96.38218777,
+              "equivalent_acceleration_m_s2": 2.85016668e-20,
+              "short_log_one_total_kms": 96.40862165
+            },
+            "vacancies": {
+              "extra_v2_over_c2": 4.776991421e-13,
+              "excess_speed_kms": 0.2072039039,
+              "total_speed_kms": 96.3799682,
+              "equivalent_acceleration_m_s2": 2.370390213e-22,
+              "short_log_one_total_kms": 96.38237921
+            },
+            "half_rate": {
+              "extra_v2_over_c2": 9.951340852e-12,
+              "excess_speed_kms": 0.9457176707,
+              "total_speed_kms": 96.38438524,
+              "equivalent_acceleration_m_s2": 1.028665386e-19,
+              "short_log_one_total_kms": 96.4345963
+            },
+            "one_action": {
+              "extra_v2_over_c2": 1.885741543e-10,
+              "excess_speed_kms": 4.116819133,
+              "total_speed_kms": 96.46762947,
+              "equivalent_acceleration_m_s2": 3.693816018e-17,
+              "short_log_one_total_kms": 97.41389561
+            }
+          }
+        },
+        "five_slots": {
+          "active_per_owner": 2.619207713e-13,
+          "expected_number": 2.164303615e+110,
+          "minimum_electric_to_baryon_energy": 1.497386174e+59,
+          "cases": {
+            "upper_stocks": {
+              "extra_v2_over_c2": 1.2113425e-11,
+              "excess_speed_kms": 1.043408044,
+              "total_speed_kms": 96.38539328,
+              "equivalent_acceleration_m_s2": 1.524210091e-19,
+              "short_log_one_total_kms": 96.44650937
+            },
+            "vacancies": {
+              "extra_v2_over_c2": 1.104693372e-12,
+              "excess_speed_kms": 0.3150950474,
+              "total_speed_kms": 96.38026054,
+              "equivalent_acceleration_m_s2": 1.267635576e-21,
+              "short_log_one_total_kms": 96.38583597
+            },
+            "half_rate": {
+              "extra_v2_over_c2": 2.301276957e-11,
+              "excess_speed_kms": 1.438153185,
+              "total_speed_kms": 96.39047474,
+              "equivalent_acceleration_m_s2": 5.501089366e-19,
+              "short_log_one_total_kms": 96.50654232
+            },
+            "one_action": {
+              "extra_v2_over_c2": 4.360833001e-10,
+              "excess_speed_kms": 6.260448262,
+              "total_speed_kms": 96.58285846,
+              "equivalent_acceleration_m_s2": 1.975376277e-16,
+              "short_log_one_total_kms": 98.75481436
+            }
+          }
+        },
+        "gauss_ceiling": {
+          "active_per_owner": 6.996746083e-73,
+          "expected_number": 5.78155095e+50,
+          "minimum_electric_to_baryon_energy": 1.0,
+          "cases": {
+            "upper_stocks": {
+              "extra_v2_over_c2": 3.833943204e-41,
+              "excess_speed_kms": 1.856280235e-15,
+              "total_speed_kms": 96.37974547,
+              "equivalent_acceleration_m_s2": 1.52687074e-78,
+              "short_log_one_total_kms": 96.37974547
+            },
+            "vacancies": {
+              "extra_v2_over_c2": 3.496394821e-42,
+              "excess_speed_kms": 5.605714007e-16,
+              "total_speed_kms": 96.37974547,
+              "equivalent_acceleration_m_s2": 1.269848351e-80,
+              "short_log_one_total_kms": 96.37974547
+            },
+            "half_rate": {
+              "extra_v2_over_c2": 7.283625519e-41,
+              "excess_speed_kms": 2.558553528e-15,
+              "total_speed_kms": 96.37974547,
+              "equivalent_acceleration_m_s2": 5.510692025e-78,
+              "short_log_one_total_kms": 96.37974547
+            },
+            "one_action": {
+              "extra_v2_over_c2": 1.380219553e-39,
+              "excess_speed_kms": 1.113768141e-14,
+              "total_speed_kms": 96.37974547,
+              "equivalent_acceleration_m_s2": 1.978824479e-75,
+              "short_log_one_total_kms": 96.37974547
+            }
+          }
+        }
+      }
+    }
+  }
+}

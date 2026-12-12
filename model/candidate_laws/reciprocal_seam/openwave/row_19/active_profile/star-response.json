@@ -1066,5 +1066,49 @@
         "octave": 0.0
       }
     ]
-  }
+  },
+  "hole_gradient": [
+    {
+      "radius": 1.0,
+      "fixed_hole_radius": 0.125,
+      "trace_free_gradient": -3.141592654,
+      "fixed_hole_work_difference": -3.141592654,
+      "full_work_difference": -6.283185307
+    },
+    {
+      "radius": 1.0,
+      "fixed_hole_radius": 0.5,
+      "trace_free_gradient": -3.141592654,
+      "fixed_hole_work_difference": -3.141592654,
+      "full_work_difference": -6.283185307
+    },
+    {
+      "radius": 4.0,
+      "fixed_hole_radius": 0.5,
+      "trace_free_gradient": -0.7853981634,
+      "fixed_hole_work_difference": -0.7853981634,
+      "full_work_difference": -1.570796327
+    },
+    {
+      "radius": 4.0,
+      "fixed_hole_radius": 2.0,
+      "trace_free_gradient": -0.7853981634,
+      "fixed_hole_work_difference": -0.7853981634,
+      "full_work_difference": -1.570796327
+    },
+    {
+      "radius": 16.0,
+      "fixed_hole_radius": 2.0,
+      "trace_free_gradient": -0.1963495408,
+      "fixed_hole_work_difference": -0.1963495409,
+      "full_work_difference": -0.3926990817
+    },
+    {
+      "radius": 16.0,
+      "fixed_hole_radius": 8.0,
+      "trace_free_gradient": -0.1963495408,
+      "fixed_hole_work_difference": -0.1963495409,
+      "full_work_difference": -0.3926990817
+    }
+  ]
 }

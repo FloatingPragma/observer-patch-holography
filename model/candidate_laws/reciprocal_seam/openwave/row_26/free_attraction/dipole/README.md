@@ -6,7 +6,7 @@ The effect comes from the response of a polarized electric probe to a spatially 
 
 [All releases and controls](result.json) · [Independent position counts](counts.json) · [Lean response identities](Response.lean) · [Source and chart](../../../experiments/star_source/chart.py) · [Transport outside the tree](../../operational_coarea/star_transport/)
 
-The [independent four-hub audit](AUDIT.md) uses the same probe to distinguish a changed correlation from a change of total source energy.
+The [independent four-hub audit](AUDIT.md) uses the same probe to distinguish a changed correlation from a change of mean source energy. A [second test with coincident waves](COINCIDENCE.md) separates changed interference contrast from changed clock and wave phases.
 
 ## What the observers do
 
@@ -85,6 +85,8 @@ On the [regular continuation](../../../experiments/star_source/chart.py), let \(
  k=-3\sqrt3/(2\pi).
 \]
 The opposite polarity reverses \(k\). The harmonic quadratic is preserved by averaging the three nearest neighbours. The leading uniform term selects a nondegenerate split line and cancels exactly in the calibrated acceleration for **every** orientation. Therefore the predicted leading coefficient is \(-\chi_{Z_x,W_2}\) on the lower line of \(PW_1P\). The [replay](study.py) computes this coefficient without using any of the released displacements. The following values test the long-wave calculation numerically on the continued lattice. They do not describe a resolved three-dimensional proper radius.
+
+**Control of the remainder.** Eliminating the unsourced sublattice gives the triangular Laplacian with demand \(-9\) and cell area \(A=\sqrt3/2\). Its symbol in Cartesian wave numbers is \(w(k)=\tfrac32|k|^2+O(|k|^4)\), from the six unit neighbours. Take any voltage difference between two fixed offsets of a distant triangular site. Its Fourier multiplier carries a factor \(e^{ik\cdot u}-e^{ik\cdot v}=O(|k|)\). Subtract the periodization of \(2e^{-|k|^2}/(3|k|^2)\) from \(1/w(k)\) before applying this factor. The remaining difference multiplier is \(O(|k|)\), with bounded first derivatives and second derivatives \(O(1/|k|)\) near zero. These bounds follow by differentiating the trigonometric symbol and its Taylor remainder. It is smooth elsewhere on the reciprocal torus. Twice integrating by parts and applying the Riemann–Lebesgue lemma therefore gives \(o(R^{-2})\). The subtracted term unfolds to the plane. Its radial derivative for a negative source, \(6A(1-e^{-R^2/4})/(2\pi R)\), follows by integrating the Gaussian over the disk. This gives exactly the two stated logarithmic terms through order \(R^{-2}\). The other sublattice takes a three-neighbour mean, which preserves the linear and harmonic quadratic terms. A separate [two-dimensional quadrature](AUDIT.md) checks the normalization.
 
 | \(R\) | \(R^2\ddot Z_x\), negative near | Positive near |
 |---:|---:|---:|

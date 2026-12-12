@@ -1,0 +1,138 @@
+{
+  "meta": {
+    "release": "20261203-electric-seams-v1",
+    "manifest_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+    "sphere_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+    "level": 4,
+    "seed": 2026120113
+  },
+  "setup": {
+    "detectors": [
+      [
+        166,
+        1561
+      ],
+      [
+        167,
+        165
+      ]
+    ],
+    "compensating_hubs": [
+      0,
+      4
+    ],
+    "face": 71,
+    "horizon_witness": 87,
+    "matched_weight": 0.0004122815,
+    "matched_ledger": 12.4564156239,
+    "electric_only_weight": 0.0003459564,
+    "electric_only_price": 1.4564156239,
+    "banks": [
+      "ledger matched",
+      "crossed reference",
+      "electric matched"
+    ]
+  },
+  "shots": 8796093022208,
+  "seed": 2026121202,
+  "electric_seed": 2026121203,
+  "visibility_error": 4.2969e-06,
+  "first_phase_ticks": [
+    3,
+    4
+  ],
+  "joint_electric_rates": [
+    [
+      0.0134148471,
+      0.0009963133,
+      0.0007676849
+    ],
+    [
+      0.0331846752,
+      0.0030950597,
+      0.002708199
+    ]
+  ],
+  "comparisons": [
+    {
+      "parity": "sum",
+      "idle_visibility_at_20": [
+        0.9512945442,
+        0.9513852445,
+        0.9512967894
+      ],
+      "observed_visibility_at_20": [
+        0.9512944924,
+        0.9513855818,
+        0.9512976805
+      ],
+      "marked_phase": 0.0421464916,
+      "marked_rate": -0.046785031,
+      "phase_increment_ratio": [
+        0.9999537,
+        1.0000506
+      ],
+      "wave_gain_ratio": [
+        0.9995454,
+        1.0004028
+      ],
+      "electric_phase_increment_ratio": [
+        0.9999529,
+        1.0000498
+      ],
+      "electric_wave_gain_ratio": [
+        0.9995535,
+        1.0004109
+      ],
+      "coincidence_residual": [
+        9.288e-07,
+        1.2272e-06,
+        1.5373e-06
+      ],
+      "one_more_tick": [
+        1.1072595,
+        1.1073618
+      ]
+    },
+    {
+      "parity": "difference",
+      "idle_visibility_at_20": [
+        0.8890044267,
+        0.8894814311,
+        0.8890168552
+      ],
+      "observed_visibility_at_20": [
+        0.8890044857,
+        0.8894813876,
+        0.8890170495
+      ],
+      "marked_phase": 0.012058297,
+      "marked_rate": -0.0007292784,
+      "phase_increment_ratio": [
+        0.9963397,
+        1.0029957
+      ],
+      "wave_gain_ratio": [
+        0.9985544,
+        1.0017605
+      ],
+      "electric_phase_increment_ratio": [
+        0.9964638,
+        1.0031202
+      ],
+      "electric_wave_gain_ratio": [
+        0.9983456,
+        1.0015514
+      ],
+      "coincidence_residual": [
+        2.3748e-06,
+        7.725e-07,
+        1.2316e-06
+      ],
+      "one_more_tick": [
+        2.1674365,
+        2.178004
+      ]
+    }
+  ]
+}

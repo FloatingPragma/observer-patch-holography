@@ -113,7 +113,8 @@ def voltages(g, mask, sources, probes, arms, *, complete=False):
     # Independent native realization. Each positive hub carries three colour
     # tips and each negative hub a single weak lower. Probe disjointness makes
     # the effect of replacing the three tips by the hub exactly local.
-    dense = hadamard(len(sources))[1]
+    require(len(sources) % 2 == 0, "Each source needs a compensating hub")
+    dense = np.tile([1, -1], len(sources) // 2)
     sparse = np.zeros(len(sources), dtype=int)
     sparse[0], sparse[1] = 1, -1
     for sign in (dense, sparse, -dense, -sparse):
@@ -276,6 +277,54 @@ def angular_test():
     )
 
 
+def hole_test(radius, fraction, order=112):
+    """Differentiate a work comparison with the same circular exclusion at both samples.
+
+    The uniform source annulus is r/8 < d < 8r. Outside r-e < d < r+e
+    the complete angular integral contributes the same constant or zero
+    throughout the sample interval. Only this band has to be integrated.
+    """
+    r = float(radius)
+    e = fraction * r
+    require(0 < e < 7 * r / 8, "Hole outside the source annulus")
+    nodes, weights = np.polynomial.legendre.leggauss(order)
+    phase = pi / 2 * nodes[:, None]
+    d = r + e * np.sin(phase)
+    radial = e * np.cos(phase) * pi / 2 * weights[:, None]
+    cut = np.arccos((r * r + d**2 - e * e) / (2 * r * d))
+    theta = (pi - cut) * (1 + nodes) / 2 + cut
+    # Double the upper half of the angular integral. Include the source
+    # area factor d. Both receivers see the same sign for a given source.
+    area = radial * d * (pi - cut) * weights
+    u, v = d * np.cos(theta), d * np.sin(theta)
+    home_x, home_y = -u / d**2, -v / d**2
+    dx, dy = r - u, -v
+    length_sq = dx**2 + dy**2
+    grad = home_x / length_sq - 2 * dx * (home_x * dx + home_y * dy) / length_sq**2
+    trace_free = float((area * grad).sum())
+
+    def fixed_hole(x):
+        band = (area * (home_x * (x - u) + home_y * dy) / ((x - u) ** 2 + dy**2)).sum()
+        return 2 * pi * log(8 * r / (r + e)) + band
+
+    step = r * 1e-5
+    same_hole = float((fixed_hole(r + step) - fixed_hole(r - step)) / (2 * step))
+    whole = pi * log((r - step) / (r + step)) / step
+    require(
+        abs(r * trace_free + pi) < 1e-8
+        and abs(r * (same_hole - trace_free)) < 1e-8
+        and abs(r * (whole - 2 * same_hole)) < 1e-8,
+        "Contact term mismatch",
+    )
+    return dict(
+        radius=r,
+        fixed_hole_radius=e,
+        trace_free_gradient=trace_free,
+        fixed_hole_work_difference=same_hole,
+        full_work_difference=whole,
+    )
+
+
 def rounded(v):
     if isinstance(v, dict):
         return {k: rounded(x) for k, x in v.items()}
@@ -326,6 +375,7 @@ def run():
             * KAPPA**2
             * susceptibility(),
             controls=angular_test(),
+            hole_gradient=[hole_test(r, e) for r in (1, 4, 16) for e in (0.125, 0.5)],
         )
     )
 
