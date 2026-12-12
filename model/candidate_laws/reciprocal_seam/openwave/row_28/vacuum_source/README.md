@@ -1,5 +1,7 @@
 # A closed surface can fix the vacuum term without identifying a horizon
 
+On a specified vacuum branch, [three total areas](front/README.md) of one advancing light front can replace local beam area measurements. The [Level 202 arrival groups](../light_area/collective/README.md) fail the proposed whole-screen identification on the expanding branch.
+
 A network of observers surveys the area of one closed surface with
 the topology of a sphere. At each station they compare how neighbouring
 ranges change in two normal directions and how three light beams spread.

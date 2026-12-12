@@ -2,7 +2,7 @@
 
 **An ordered two-time measurement recovers the signed source during the magnetic survey.** Independently, the undriven magnetic records on a long interval select a thermal clock with central inverse temperature $\pi R/c$. Multiplying the local source frequency by this calibration gives the central ball coefficient. A direct thermal detector on the actual activation sequence gives a smaller entropy slope. The difference matters for identifying which records enter the regional first law.
 
-[Experiment](clock.py) · [Simulated readings](readings.json) · [Independent checks](test_clock.py) · [Source calibration](../stress/NOTE.md) · [Small-ball requirement](../../../../../../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex)
+[Two-radius subtraction](PAIR.md) · [Experiment](clock.py) · [Simulated readings](readings.json) · [Independent checks](test_clock.py) · [Source calibration](../stress/NOTE.md) · [Small-ball requirement](../../../../../../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex)
 
 ## Two faces and one owner
 

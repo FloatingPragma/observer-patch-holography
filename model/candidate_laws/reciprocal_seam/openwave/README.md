@@ -1,5 +1,7 @@
 # Reciprocal Seam OpenWave research
 
+[04 · Do both changes leave the sender?](row_04/two_fronts/README.md) · [13 · Can all nine keep their readings after separation?](row_13/free_threshold/README.md) · [14 · Does a more distant receiver fix the ordering?](row_14/balanced_shell/README.md) · [23 · Does the radius set the change in price?](row_23/incident_response/README.md)
+
 [04 · Can two pairs catch a quantum signal?](row_04/capture/README.md) · [13 · Can observers follow the same three groups?](row_13/released_colours/README.md) · [14 · Which receiver gets energy from the conversion?](row_14/separated_clock/README.md) · [23 · Does the price change with wavelength?](row_23/crossed_price/README.md)
 
 [04 · What stays linked to the opening pair?](row_04/joint_birth/README.md) · [13 · Can a finite supply power the separation?](row_13/work_record/energy_reference/delivery/README.md) · [14 · What survives when the drive stops?](row_14/released_ranks/README.md) · [23 · Can a probe read the width of a charge?](row_23/released_radius/README.md)

@@ -1,5 +1,11 @@
 # Reciprocal Seam OpenWave row programme
 
+## What the moving difference can answer
+
+1. **04 and 13.** Use the [two moving ends](row_04/two_fronts/PROOF.md) as a positive control for material movement and a negative control for independent identification of the sender. Couple an identity comparison to an unforced address change. Require a released separated control that can actually move. An unchanged address cannot decide binding if the comparison also freezes the control.
+2. **13 and 14.** [The energy test](row_13/free_threshold/README.md) limits disconnected placements that retain both readings at each site. It admits equal-energy changes losing that signature. Compare the first local operation that could reach one of those placements against the same preparation on an already separated path. [The exterior subtraction](row_14/balanced_shell/README.md) cancels at fixed total charge and fixed exterior receiver. Require the full internal comparison to survive that change.
+3. **23 and 04.** The [illuminated crossing](row_23/incident_response/PROOF.md) now resolves a single-quantum price beyond its calibrated classical control. Hold the measured two-window power fixed while changing spatial scale and radius independently. Demand a variation that survives a second clock spacing before assigning the scale to the charge.
+
 ## Tests after the receiving pairs
 
 1. **Distinguish matter from radiation first.** [04](row_04/capture/PROOF.md) proves that two time-offset detectors can recover a quantum correlation even with stationary matter. For 02, 04, 09, 14 and 30 require a change in an identified material address after release that matched radiation from stationary charges cannot reproduce. Compare the same three [groups](row_13/released_colours/README.md) before and after. Identity alone survives even a controlled separation.

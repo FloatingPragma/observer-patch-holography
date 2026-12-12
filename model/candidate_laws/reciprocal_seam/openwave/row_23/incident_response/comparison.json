@@ -1,0 +1,132 @@
+{
+  "prices_sha256": "1e484d6a9a95736d7a5d23bc62ee8fbacdd7d3bf6f2f4bc10460b5dc2d82f76d",
+  "moments_sha256": "3265977ae1d479e1236fe513bdab9c04735df519e66d4fd1eb15c58951563a1c",
+  "radius_bonds": 0.5,
+  "phase_gain": 0.055555555557,
+  "banks": [
+    {
+      "records_per_window": 1,
+      "half_k": 2.121320344,
+      "half_kR": 1.060660172,
+      "peak": 1,
+      "bracketing_lines": [
+        7,
+        8
+      ],
+      "samples_k_and_fraction": [
+        [
+          1.09190121,
+          0.132472
+        ],
+        [
+          1.17714793,
+          0.1539641
+        ],
+        [
+          1.75994048,
+          0.3441545
+        ],
+        [
+          2.10166788,
+          0.4907787
+        ],
+        [
+          2.252719,
+          0.5638603
+        ],
+        [
+          2.42966558,
+          0.6559194
+        ],
+        [
+          2.89955932,
+          0.9341605
+        ]
+      ],
+      "ratio_residual": 1.355e-07,
+      "phase_gain_range": [
+        0.0555555553,
+        0.0555555601
+      ],
+      "price_loss_residual_below_1e_minus_10": true,
+      "matched_difference_power": 0.00041526069,
+      "matched_price_contrast": 0.06233051513,
+      "spread_below_1e_minus_11": true,
+      "example": {
+        "line": 3,
+        "k": 1.75994047994,
+        "excess_power": 1.06761979361,
+        "difference_power": 0.36742615542,
+        "vacuum_marked": -0.04345342036,
+        "vacuum_unmarked": -0.10578397544,
+        "one_unmarked": -0.10574863304,
+        "random_unmarked": -0.10574863866,
+        "one_ratio": 0.99943298433,
+        "matched_random_ratio": 0.99943307464,
+        "classical_lower": 0.99943303791
+      }
+    },
+    {
+      "records_per_window": 4,
+      "half_k": 1.170541932,
+      "half_kR": 0.585270966,
+      "peak": 4,
+      "bracketing_lines": [
+        0,
+        1
+      ],
+      "samples_k_and_fraction": [
+        [
+          1.09190121,
+          0.4467164
+        ],
+        [
+          1.17714793,
+          0.5044907
+        ],
+        [
+          1.75994048,
+          0.8624242
+        ],
+        [
+          2.10166788,
+          0.9807139
+        ],
+        [
+          2.252719,
+          0.9990235
+        ],
+        [
+          2.42966558,
+          0.9906445
+        ],
+        [
+          2.89955932,
+          0.813382
+        ]
+      ],
+      "ratio_residual": 7.8e-09,
+      "phase_gain_range": [
+        0.0555555555,
+        0.0555555561
+      ],
+      "price_loss_residual_below_1e_minus_10": true,
+      "matched_difference_power": 0.00516814329,
+      "matched_price_contrast": 0.05510489824,
+      "spread_below_1e_minus_11": true,
+      "example": {
+        "line": 3,
+        "k": 1.75994047994,
+        "excess_power": 1.06761979361,
+        "difference_power": 36.91687963042,
+        "vacuum_marked": 0.014331896,
+        "vacuum_unmarked": -0.04077344174,
+        "one_unmarked": -0.03763406347,
+        "random_unmarked": -0.03767166832,
+        "one_ratio": 0.94302950674,
+        "matched_random_ratio": 0.94371192432,
+        "classical_lower": 0.94356839593
+      }
+    }
+  ]
+}

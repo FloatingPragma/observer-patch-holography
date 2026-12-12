@@ -1,5 +1,17 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+## Moving charge, separation and the effect of the clock
+
+[Four simulated comparisons with controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/charge-and-separation.json)
+
+* [04 · Do both changes leave the sender?](openwave/row_04/two_fronts/README.md) Replace a vacancy with a double at 1446750974. After three ordinary repairs both extra load units have left. The two receivers each see half a negative charge on average. Every sharp sum on that path still gives whole units. Comparing which charges go together recovers the path. Starting instead at 1446750969 gives identical final charge readings. The signed first contact tells the senders apart. A relay of local births explains the movement.
+
+* [13 · Can all nine keep their readings after separation?](openwave/row_13/free_threshold/README.md) At each of nine places, require the weak reading and the colour reading each on at least 30% of copies with that placement. If the isolated system keeps its full energy distribution, the chance of a disconnected placement passing this test is below one in a million for either launch. Drop the local test and three separated groups can have the same energy on 27 of 81 neutral patterns and 14 of 81 positive patterns. Persistence under every kind of breakup remains open.
+
+* [14 · Does a more distant receiver fix the ordering?](openwave/row_14/balanced_shell/README.md) Keep the nine together and move the return at least four contacts from the preparation. Even the most favourable fixed blend of the return fields then gives the positive preparation a higher mean price. Both launch settings agree. Blending electric readings before squaring differs from actually sending the return to a randomly chosen receiver. Neither operation gives the isolated rest masses.
+
+* [23 · Does the radius set the change in price?](openwave/row_23/incident_response/README.md) A charged visitor crosses a pair that responds to incoming waves. The radius stays fixed. Spacing the returns four records apart instead of one moves the half point from 1.061 to 0.585 in units of inverse radius. One calibrated strength predicts all 104 contrasts. At one frequency a single quantum also gives a price ratio below the limit for a random classical wave with the same measured powers. The half point follows the clock setting.
+
 ## Reception, three identities and two work controls
 
 [Four simulated comparisons with controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/terminal-comparisons.json)

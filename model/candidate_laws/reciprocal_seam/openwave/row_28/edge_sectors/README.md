@@ -1,5 +1,7 @@
 # Two counters for the proposed cell area
 
+[An opening before movement](../reference_entropy/README.md) admits independent entropy bounds from signed comparisons with the held partner. The location of the physical cut matters even when every sharp probability is fixed.
+
 **Two frequencies determine the representation contribution to the
 cell entropy on the paper's heat-kernel branch.** Neither the adopted
 pixel nor a clock enters that inverse. The counters have a direct test
