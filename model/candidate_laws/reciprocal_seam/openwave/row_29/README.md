@@ -1,5 +1,7 @@
 # Row 29 · A released electric pulse in Reciprocal Seam
 
+On the Level 202 camera, 103 seam readings predict all 340 others at each comparison. In a separate complete sphere control, a scalar wave gives two equally strong responses at the opposite receiver. [What can two equal responses establish?](OPPOSITE.md)
+
 On the charged circuit, two receivers time four intervals for a neutral signal to go to the sending rim and back. The electric response arrives at two and three respectively. The difference follows from the measured loop contacts. [Which arrival can date a message?](../../particles/observer_census/free_modes/photon/FLIGHT.md)
 
 Two distinct charged loops can give two different signals at one appointment. On the measured route to faces 19 and 30 a single receiver history predicts both signals at every comparison. A receiver on another route breaks that relation. [How delays can imitate two polarizations](../../particles/observer_census/free_modes/photon/ROUTES.md)
