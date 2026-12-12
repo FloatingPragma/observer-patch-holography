@@ -120,6 +120,17 @@ class AngleTest(unittest.TestCase):
         self.assertEqual(panel["marginal"]["exclude_from"], 0.008258)
         self.assertEqual(panel["previous"]["exclude_from"], old["free_excluded_from"])
         self.assertLess(edge, old["oblique_compatible_example"])
+        direct = old["direct_angular_test"]
+        self.assertTrue(direct["trial_excluded_on_both"])
+        self.assertLess(direct["comoving_fractional_growth_upper"], 0.008321)
+        self.assertGreater(direct["trial_comoving_fractional_growth_lower"], 0.3787)
+        self.assertAlmostEqual(
+            direct["screen_forecast_requires_years_per_radian_below_comoving"] / 1e6,
+            3.895692,
+            places=6,
+        )
+        tiny = direct["forecast_growth_upper_if_pulse_is_planck_time"]
+        self.assertTrue(5.021e-60 < tiny < 5.023e-60)
         rate = old["conditional_screen_h_per_second"]
         self.assertAlmostEqual(edge / rate / 31557600 / 1e6, 125.878645, places=6)
         self.assertLess(

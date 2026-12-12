@@ -10,7 +10,11 @@ HERE = Path(__file__).resolve().parent
 def comparison():
     sky, witness, clocks = [
         json.loads((HERE / filename).read_text())
-        for filename in ("receipt.json", "witnesses.json", "../comoving_echo/results.json")
+        for filename in (
+            "receipt.json",
+            "witnesses.json",
+            "../comoving_echo/results.json",
+        )
     ]
     case = "level202-r3000"
     hand = clocks["runs"][case]["phase_reductions"][1]
@@ -36,7 +40,41 @@ def comparison():
     area = 20 * 4**202 * 1.6309682414 * lp**2
     rate = c * math.sqrt(4 * math.pi / area)
     phase = math.pi * (5 - math.sqrt(5)) / 12
+    direct = json.loads((HERE / "angular/readings.json").read_text())
+    timing = direct["levels"][case]["panels"][1]
+    angular = timing["angular"]["exclude_from"]
+    comoving = timing["comoving_angular"]["exclude_from"]
+    if (
+        timing["duty"] != duty
+        or timing["previous"]["exclude_from"] != ceiling
+        or timing["old_example"]["rate"] != trial
+        or not 0 < comoving < angular < trial
+    ):
+        raise ValueError("Different angle and clock reductions")
+    # First-to-last launch span, including both independently movable endpoints.
+    pad = 2 * direct["raw_angular_pad"] / duty
     return dict(
+        direct_angular_test=dict(
+            unit="inverse single-duty phase radian",
+            sampling="simultaneous 99% on the independent counter model",
+            free_excluded_from=angular,
+            comoving_excluded_from=comoving,
+            trial_rate=trial,
+            trial_excluded_on_both=trial >= max(angular, comoving),
+            flat_duration_witness=timing["flat_duration"],
+            comoving_fractional_growth_upper=math.expm1(comoving * (span + pad)),
+            trial_comoving_fractional_growth_lower=math.expm1(trial * (span - pad)),
+            screen_forecast_requires_years_per_radian_below_free=angular
+            / rate
+            / 31557600,
+            screen_forecast_requires_years_per_radian_below_comoving=comoving
+            / rate
+            / 31557600,
+            forecast_growth_upper_if_pulse_is_planck_time=math.expm1(
+                rate * lp / c * (span + pad) / phase
+            ),
+        ),
+        legacy_interval_scope="The following echo example and bounds use the wider coordinate errors only.",
         echo_unit="inverse single-duty phase radian",
         oblique_compatible_example=trial,
         free_excluded_from=ceiling,

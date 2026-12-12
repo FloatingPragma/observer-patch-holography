@@ -1,5 +1,7 @@
 # What repeated returns can tell an observer about acceleration
 
+**A tighter reduction of the same recorded angles** gives [simultaneous limits for both kinds of motion](../sky_radar/angular/README.md). On the Level 202 double-pulse clock, rates from 0.007115 per reference radian are excluded for a free reflector and rates from 0.000220195 for one following the expansion. A stationary flat path passes. The original analysis below retains its own uncertainty calculation for comparison.
+
 The same seven clock comparisons now have joint counts from the two identified journals. A one-volume-per-origin decoder gives a minimum Level 202 scale growth far outside the conditional clock interval. [Exact spatial-volume test](volume_bridge/README.md) · [Free, held and receding control observers](consensus_range.md)
 
 A central observer challenged the same neighbouring beacon seven times. On both Level 13 and Level 202, the preselected slot-zero neighbour read each challenge one appointment after launch and the centre received its acknowledgment at the next appointment. The return durations stayed near 1.448 radians on the single-pulse central hand. Comparing repeated durations bounds how much a proposed comoving region could have expanded during these readings. Comparing the beacon’s clock to the central clock tests a second interpretation involving acceleration of the receiver. Each interpretation requires its own propagation and clock premises. [Measurements and click counts](results.json)

@@ -145,6 +145,15 @@ instrument's resolution. The [unit calculation](../units.py) and
 those assignments. No physical seconds scale or horizon identification
 comes from these tags.
 
+On the comoving interpretation the calibrated prediction would require
+less than **3.896 million Julian years per reference radian**. A check
+without any conversion to seconds compares the first and last launch.
+The [same calculation](../units.py) uses both endpoint errors to give
+less than 0.833% possible scale growth against more than 37.87% required
+by 0.008538. If a pulse were one Planck time, growth from the proposed
+vacuum term alone would be below 5.023 × 10⁻⁶⁰ over this span. That
+calibration passes this test along with zero growth.
+
 ## Replay
 
 From the research root with Python and mpmath, use the archived receipt
@@ -154,5 +163,6 @@ pins its SHA-256, both aperture manifests, beacon identities and tags.
 ~~~sh
 m=model.candidate_laws.reciprocal_seam.openwave.row_28.sky_radar.angular
 python3 -B -m "$m.check" --verify
+python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_28.sky_radar.units
 python3 -B -m unittest "$m.test_check"
 ~~~

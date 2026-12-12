@@ -1,5 +1,7 @@
 # A free reflector’s seventh return
 
+**A tighter reduction of the same recorded angles** gives [simultaneous limits for both kinds of motion](../sky_radar/angular/README.md). On the Level 202 double-pulse clock, rates from 0.007115 per reference radian are excluded for a free reflector and rates from 0.000220195 for one following the expansion. A stationary flat path passes. The original analysis below retains its own uncertainty calculation for comparison.
+
 A central observer can use two round trips to predict a third for a freely moving radial reflector at **finite** separation. The reflector may start with any radial velocity. On the same seven archived tagged exchanges at Level 202, the double-duty clock rules out every constant-curvature rate $H\ge0.00865$ per single-duty hand radian under the prompt-light, free-motion and proper-clock hypotheses. A flat stationary reflector with a constant round trip of 1.448 radians is compatible with all seven readings. Level 13 gives the corresponding upper exclusion threshold 0.00805. These are branch tests in hand units. The native tags travel on productive services, and these data supply neither an independent release nor an SI vacuum scale. [Raw inputs and all intervals](readings.json) · [Archived clock-count panels](../comoving_echo/results.json)
 
 ## An exact finite-arm forecast
