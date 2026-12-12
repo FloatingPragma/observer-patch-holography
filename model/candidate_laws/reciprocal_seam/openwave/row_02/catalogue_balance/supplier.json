@@ -1,0 +1,387 @@
+{
+  "lead": 79044661257994,
+  "run": "level202-r7904",
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "index_sha256": "3ab5fb46dfc9789fe5cb77fadcd2ad258faf16f4cf510b4e75f7800f4ae9600e",
+  "block": 1486,
+  "engine": "42e4b0ffea1c43c65ebbee770873c1133e9518fd65a7cae56697bdb60a0a08c8",
+  "clocks": [
+    {
+      "offset": 1553752664,
+      "acquired": true,
+      "hand": 0,
+      "exposure": [
+        98,
+        182
+      ]
+    },
+    {
+      "offset": 1553752688,
+      "acquired": false,
+      "hand": 255,
+      "exposure": [
+        65535,
+        65535
+      ]
+    },
+    {
+      "offset": 1553752667,
+      "acquired": false,
+      "hand": 255,
+      "exposure": [
+        65535,
+        65535
+      ]
+    }
+  ],
+  "sites": [
+    1553752664,
+    1553752688,
+    1553752667,
+    1553752665
+  ],
+  "scope": "Matched replicas. Wait counts field steps. No calibrated work or dwell phase.",
+  "cases": [
+    {
+      "wait": 0,
+      "atA": 5,
+      "atH": 4,
+      "early": {
+        "held": [
+          0,
+          4,
+          5,
+          0
+        ],
+        "guard": "quiet",
+        "probeThirds": 3,
+        "transfers": [
+          0,
+          3,
+          -3,
+          0
+        ],
+        "taps": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "residual": [
+          "0",
+          "0"
+        ]
+      },
+      "late": {
+        "held": [
+          0,
+          0,
+          6,
+          0
+        ],
+        "guard": "split",
+        "probeThirds": null,
+        "transfers": [
+          0,
+          3,
+          -3,
+          0
+        ],
+        "taps": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "residual": [
+          "0",
+          "0"
+        ]
+      },
+      "same": [
+        true,
+        true,
+        true
+      ],
+      "probability": 0.5
+    },
+    {
+      "wait": 0,
+      "atA": 4,
+      "atH": 5,
+      "early": {
+        "held": [
+          0,
+          5,
+          4,
+          0
+        ],
+        "guard": "quiet",
+        "probeThirds": 0,
+        "transfers": [
+          3,
+          0,
+          0,
+          0
+        ],
+        "taps": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "residual": [
+          "3",
+          "0"
+        ]
+      },
+      "late": {
+        "held": [
+          0,
+          0,
+          6,
+          0
+        ],
+        "guard": "split",
+        "probeThirds": null,
+        "transfers": [
+          0,
+          3,
+          -3,
+          3
+        ],
+        "taps": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "residual": [
+          "3",
+          "0"
+        ]
+      },
+      "same": [
+        false,
+        false,
+        true
+      ],
+      "probability": 0.5
+    },
+    {
+      "wait": 1,
+      "atA": 5,
+      "atH": 4,
+      "early": {
+        "held": [
+          0,
+          4,
+          5,
+          0
+        ],
+        "guard": "quiet",
+        "probeThirds": 3,
+        "transfers": [
+          0,
+          3,
+          -3,
+          0
+        ],
+        "taps": [
+          "0",
+          "1/3",
+          "0",
+          "-1/3"
+        ],
+        "residual": [
+          "1/3",
+          "-2/3"
+        ]
+      },
+      "late": {
+        "held": [
+          0,
+          0,
+          6,
+          0
+        ],
+        "guard": "split",
+        "probeThirds": null,
+        "transfers": [
+          0,
+          3,
+          -3,
+          0
+        ],
+        "taps": [
+          "0",
+          "1/3",
+          "0",
+          "-1/3"
+        ],
+        "residual": [
+          "1/3",
+          "-2/3"
+        ]
+      },
+      "same": [
+        true,
+        true,
+        true
+      ],
+      "probability": 0.5
+    },
+    {
+      "wait": 1,
+      "atA": 4,
+      "atH": 5,
+      "early": {
+        "held": [
+          0,
+          5,
+          4,
+          0
+        ],
+        "guard": "quiet",
+        "probeThirds": 0,
+        "transfers": [
+          3,
+          0,
+          0,
+          0
+        ],
+        "taps": [
+          "1/3",
+          "-1/3",
+          "0",
+          "0"
+        ],
+        "residual": [
+          "7/3",
+          "1/3"
+        ]
+      },
+      "late": {
+        "held": [
+          0,
+          0,
+          6,
+          0
+        ],
+        "guard": "split",
+        "probeThirds": null,
+        "transfers": [
+          0,
+          3,
+          -3,
+          3
+        ],
+        "taps": [
+          "0",
+          "1/3",
+          "0",
+          "-1/3"
+        ],
+        "residual": [
+          "10/3",
+          "-2/3"
+        ]
+      },
+      "same": [
+        false,
+        false,
+        false
+      ],
+      "probability": 0.5
+    }
+  ],
+  "separateWorkBench": {
+    "run": "level202-r3000",
+    "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "nativeDonorRemovalEnergy": null,
+    "controls": [
+      {
+        "supplied": [
+          2,
+          1
+        ],
+        "rungs": [
+          2,
+          4,
+          2,
+          4,
+          2
+        ],
+        "currents": [
+          0,
+          3,
+          0,
+          0,
+          -3
+        ],
+        "field": [
+          "37/36",
+          "37/36",
+          "37/36",
+          "37/36",
+          "37/36"
+        ]
+      },
+      {
+        "supplied": [
+          3,
+          2
+        ],
+        "rungs": [
+          2,
+          4,
+          2,
+          4,
+          2
+        ],
+        "currents": [
+          0,
+          3,
+          0,
+          0,
+          -3
+        ],
+        "field": [
+          "37/36",
+          "37/36",
+          "37/36",
+          "37/36",
+          "37/36"
+        ]
+      },
+      {
+        "supplied": [
+          3,
+          1
+        ],
+        "rungs": [
+          2,
+          6,
+          4,
+          6,
+          2
+        ],
+        "currents": [
+          0,
+          3,
+          0,
+          0,
+          -3
+        ],
+        "field": [
+          "37/36",
+          "37/36",
+          "37/36",
+          "37/36",
+          "37/36"
+        ]
+      }
+    ]
+  }
+}

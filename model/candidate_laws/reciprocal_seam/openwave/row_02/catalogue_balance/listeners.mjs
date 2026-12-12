@@ -85,12 +85,19 @@ function read(name,branch) {
           tags:probes.filter(x=>x===3).length,restEnergy:null};
 }
 
-const arms = {};
-for (const name of ['park','upper','one','two','reversed','double']) {
-  const terms = materialTerms(kernel,name==='double'?'withhold':'repair',6,0);
-  const paths = terms.flatMap((t,i)=>t.left===({upper:4,double:6}[name]??5)?[read(name,i)]:[]);
-  assert.equal(paths.length,name==='double'?1:2);
-  assert.deepEqual(paths[0],paths.at(-1));
-  arms[name] = paths[0];
+if (process.argv[3] === '--supplier') {
+  const {supplier} = await import('./supplier.mjs');
+  const orders = supplier({kernel,chart,links,materialTerms,ElectricField,SphereField,
+                           probe,rational,showFraction});
+  console.log(JSON.stringify({engine,orders}));
+} else {
+  const arms = {};
+  for (const name of ['park','upper','one','two','reversed','double']) {
+    const terms = materialTerms(kernel,name==='double'?'withhold':'repair',6,0);
+    const paths = terms.flatMap((t,i)=>t.left===({upper:4,double:6}[name]??5)?[read(name,i)]:[]);
+    assert.equal(paths.length,name==='double'?1:2);
+    assert.deepEqual(paths[0],paths.at(-1));
+    arms[name] = paths[0];
+  }
+  console.log(JSON.stringify({engine,arms}));
 }
-console.log(JSON.stringify({engine,arms}));
