@@ -171,12 +171,4 @@ The row asks for neutron decay into a proton, an electron and an antineutrino, a
 an OPH universe the decay is a herald's record of an identified neutral composite joined to receivers' records of the
 three products, and parity violation is a count difference between two observer groups whose apparatus are mirror
 copies. On the Reciprocal Seam law the all-left internal representation is proved and measured, and the charged current
-acts on doublets only (proved). Whether the law's own records change under reflection is not yet shown. One mechanism
-is stopped: on two owners and one seam the strict birth, the booked exchange and the booked port turns give two
-groups with mirror-copy apparatus the same readings at every setting, where the copy reverses port labels, analyzer
-axes, collar orientation, flux sign and the sense of every turn. The quantized field of the declared construction adds
-non-real amplitudes that are even under reflection: a mirror copy that reverses every face orientation has the same
-field step, the same pair phases and the same two-pair phases, so the field adds no reflection-odd record by itself.
-The next records are an unbooked operation of fixed spatial sense or a non-real write amplitude, and the same
-comparison on the complete Level 2 sphere with the field included. The identified neutron, the free decay and the
-attachment of handedness to spin are not yet shown.
+acts on doublets only (proved). Both groups agree on the two-owner birth and the registered joint meter. After a wait under the electric phase of declaration c4, a [modelled pair-and-link meter](../row_25/mirror_record/README.md) distinguishes 1,104 of 9,952 entries. No entry differs at birth or at balanced incident flux. This conditional detector effect leaves the neutron, its conversion and a parity asymmetry in the decay products open.

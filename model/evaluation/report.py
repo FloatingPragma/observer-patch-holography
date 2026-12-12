@@ -49,6 +49,10 @@ def table(*columns):
 
 def criterion_grade(case, directory=HERE):
     grade = STATUS[case['status']]
+    if review := case.get('row_review'):
+        source = local_link(review['source'], directory)
+        return (f"**{grade}**. {review['reading']} {review['limit']} "
+                f"[Evidence]({source}) · Expected {review['expected_mark']}")
     measurement = case.get('demonstrated_measurement')
     if measurement is not None:
         source = local_link(measurement['source'], directory)
@@ -154,6 +158,14 @@ def scorecard(results, directory=HERE, *, template=False, scopes=None):
                    'RER assessments describe the evidence on its stated domain.'
                    if group['id'] == 'openwave' else group['purpose'])
         lines.extend(['', '## ' + group['title'], '', purpose])
+        if not template and group['id'] == 'openwave' and any(r['candidate'] == 'reciprocal_seam' for r in results):
+            review = local_link('model/candidate_laws/reciprocal_seam/openwave/ROW_REVIEW.md', directory)
+            lines.extend(['', 'The [official M10 column](https://github.com/openwave-labs/openwave/blob/'
+                          '97a9d53da034414ddb7b8cc43d15f5793e7b7114/MODELS.md#oph-m10) scores Interval Echo '
+                          'at `09f062f7`. Only OW-04 has ⚠️. The other 30 have 🚧. '
+                          f'[Reciprocal Seam review]({review}) · All 31 filings are on HOLD. '
+                          'Expected marks are our forecasts. 🚧 means the reading is missing or supplied by the '
+                          'construction. ⚠️ means the process returns part of the reading with a qualification.'])
         historical = group['id'] == 'observer_benchmarks' and comparison
         if group.get('reference') and (group['id'] != 'observer_benchmarks' or historical):
             lines.extend(['', group['reference']])
@@ -188,9 +200,13 @@ def scorecard(results, directory=HERE, *, template=False, scopes=None):
                 if scope is None or key in scope:
                     grade = criterion_grade(case, directory)
                     if case.get('show_evidence_on_scorecard'):
-                        cited = case.get('demonstrated_measurement', {}).get('source')
-                        sources = [entry for entry in case['evidence'] if entry != cited]
-                        grade += f". {case['note']} {links(sources, directory)}".rstrip()
+                        if 'row_review' in case:
+                            grade += (' <details><summary>Measurements and controls</summary>'
+                                      f"{case['note']} {links(case['evidence'], directory)}</details>")
+                        else:
+                            cited = case.get('demonstrated_measurement', {}).get('source')
+                            sources = [entry for entry in case['evidence'] if entry != cited]
+                            grade += f". {case['note']} {links(sources, directory)}".rstrip()
                     for study in comparison_studies(case):
                         grade += f". Comparison · {comparison_link(study, directory)}"
                 cells.append(grade)
@@ -230,7 +246,9 @@ def evidence_ledger(results):
             else:
                 for r, c in zip(results, cases, strict=True):
                     heading = f"**{short(r)} · {STATUS[c['status']]}.**"
-                    if 'demonstrated_measurement' in c:
+                    if 'row_review' in c:
+                        heading = f"**{short(r)}** · {criterion_grade(c)}."
+                    elif 'demonstrated_measurement' in c:
                         heading = f"**{short(r)}** · {criterion_grade(c)}."
                     lines.append(f"- {heading} {c['note']} {links(c['evidence'])}".rstrip())
                     if 'full_credit' in c:

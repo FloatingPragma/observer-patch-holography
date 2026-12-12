@@ -10,23 +10,16 @@ decision with that package. [Package contents and audit](../docs/OPENWAVE_SUBMIS
 
 ## Next Reciprocal Seam filing
 
-The owner will open the [Reciprocal Seam repin](PR_Repin_Reciprocal_Seam/PR.md) first and file **at least ten solved rows that same day**, one PR per row. Before opening the repin, identify the frozen candidate revision and have at least ten numbered row packages whose exact-version audits support full acceptance on that revision. Count each distinct official criterion once. The Atlas grades describe the evidence on the tested preparations. The filing count comes from the audited full-credit packages. [Filing gates](../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#9-filing-gates)
+Before considering the [Reciprocal Seam repin](PR_Repin_Reciprocal_Seam/PR.md) or any row submission, require independent evidence for **at least five expected full acceptances and ten further expected partial credits** on one frozen revision. Count each criterion once. Use the [forecast for each reading](../model/candidate_laws/reciprocal_seam/SCORECARD.md#openwave-empirical-criteria). A local Partial based on a declared reading contributes no expected credit. The threshold opens consideration only. Each row filed needs its own full-credit audit, exact-version clearance and owner release. Only the maintainers award marks. [Research priorities](../model/candidate_laws/reciprocal_seam/openwave/ROW_PROGRAM.md#shared-premises-first) · [Filing gates](../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#9-filing-gates)
 
 ## Reciprocal Seam packages
 
-Every package below is on HOLD. The grades are this repository's assessment of the Reciprocal Seam law and no
-OpenWave marks. The official M10 pin is Interval Echo. The audits of rows 4, 12 and 13 reran their packages and
-state what holds, what is not yet shown and the record that would show it. The [independent audit of 10 December
-2026](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) read the then-current packages except row 13 against the published bar and the
-[maintainers' answer](../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#readings-routes-and-theorem-led-rows), and its
-verdicts are the grades and expected marks of this table. Where the text of a package states a higher expected
-mark, the audit decides. Each package's `README.md` gives its bounded headline check and the checksum list that
-verifies its files.
+All packages are on HOLD. The [research review](../model/candidate_laws/reciprocal_seam/openwave/ROW_REVIEW.md) and [scorecard](../model/candidate_laws/reciprocal_seam/SCORECARD.md#openwave-empirical-criteria) assess Reciprocal Seam. The official M10 pin is Interval Echo. A sealed draft preserves the claim and verdict at its own revision. In particular, the row 4 draft concerns the primary-service theorem. The grade for the complete free-evolution criterion is Partial. No draft requests release here.
 
 | Row | Criterion | Local grade | Expected mark | Package | Independent audit |
 | ---: | --- | --- | --- | --- | --- |
 | 1 | Charge quantization | Partial | 🚧 | [PR](1/PR.md) · [contents](1/README.md) | [10 December](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) |
-| 4 | Particle stability | Demonstrated on the registered primary service | 🚧, ⚠️ at best | [PR](4/PR.md) · [contents](4/README.md) | [8 December](4/charged_single/AUDIT.md) · [10 December](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) |
+| 4 | Particle stability | Partial for persistence under primary repairs | 🚧 | [PR](4/PR.md) · [contents](4/README.md) | [8 December](4/charged_single/AUDIT.md) · [Full criterion](../model/candidate_laws/reciprocal_seam/openwave/ROW_REVIEW.md) |
 | 8 | Antimatter and annihilation | Open | 🚧 | [PR](8/PR.md) · [contents](8/README.md) | [10 December, adjudication](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md#adjudication-of-rows-08-09-19-and-24) |
 | 9 | Neutrinos (neutral states) | Partial on one clause | 🚧 | [PR](9/PR.md) · [contents](9/README.md) | [10 December, adjudication](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md#adjudication-of-rows-08-09-19-and-24) |
 | 12 | Quarks | Partial | 🚧 | [PR](12/PR.md) · [contents](12/README.md) | [Group comparison audit](../model/candidate_laws/reciprocal_seam/openwave/row_12/three_regions/audit.md) · [Earlier evidence audit](../model/candidate_laws/reciprocal_seam/openwave/row_12/exchange_meter/audit.md) · [Earlier charge and binding audit](../model/candidate_laws/reciprocal_seam/openwave/premises/reconstruction_quark_review/README.md) · [Sealed packet audit](12/AUDIT.md) · [Response audit](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) |
@@ -41,7 +34,7 @@ verifies its files.
 | 29 | EM waves | Partial | 🚧 | [PR](29/PR.md) · [contents](29/README.md) | [10 December](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) |
 | 30 | Quantum wave equation | Partial | 🚧 | [PR](30/PR.md) · [contents](30/README.md) | [10 December](../model/candidate_laws/reciprocal_seam/openwave/AUDIT_20261210.md) |
 
-The [acceptance review of all 31 rows](../model/candidate_laws/reciprocal_seam/openwave/acceptance_review/README.md)
+The [archived acceptance review](../model/candidate_laws/reciprocal_seam/openwave/acceptance_review/README.md)
 records what a platform review would hold against each row. Research records, experiments and replays stay with
 the law under `model/candidate_laws/reciprocal_seam/openwave/row_NN/`. Rows 1 and 4 also keep their earlier
 preparation packets in place, with `SHA256SUMS` for the archived files.

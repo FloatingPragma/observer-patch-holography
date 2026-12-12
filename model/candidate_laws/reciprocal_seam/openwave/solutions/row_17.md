@@ -3,7 +3,7 @@
 **Well-posed on observer records.** Official requirement ([OW-17](../../../../evaluation/openwave_criteria.json)):
 "Recover nuclear binding across species, excitation levels and lifetimes of halo nuclei." [All rows](README.md)
 
-Law: Reciprocal Seam ([specification](../../SPEC.md)). The official criteria hold no Reciprocal Seam result for OW-17.
+Law: Reciprocal Seam ([specification](../../SPEC.md)). The local grade is Open.
 No OPH paper or Lean module treats nuclei.
 
 ## The observation

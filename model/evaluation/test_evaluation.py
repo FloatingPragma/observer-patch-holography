@@ -404,15 +404,26 @@ def test_reciprocal_seam_scorecard_retains_evidence_and_submission_hold():
     directory = ev.INDEX.parent / 'reciprocal_seam'
     rendered = ev.report.scorecard([result], directory)
     stability = ev.criterion(result, 'OW-04')
-    assert stability['status'] == 'demonstrated'
-    assert stability['full_credit']['source'].endswith('row_04/quiet-selector.json')
+    assert stability['status'] == 'partial'
+    assert 'full_credit' not in stability
+    assert any(path.endswith('row_04/quiet-selector.json') for path in stability['evidence'])
     assert stability['filing']['resubmission'] == 'HOLD'
     assert 'Interval Echo pin' in stability['filing']['official_status']
     for key in ('OW-02', 'OW-26', 'OW-27', 'OW-28'):
         case = ev.criterion(result, key)
         line = next(s for s in rendered.splitlines() if s.startswith(f'| [{key}]'))
-        assert case['status'] == 'open' and case['note'] in line
+        assert case['status'] == ('partial' if key == 'OW-27' else 'open') and case['note'] in line
         assert all(ev.report.local_link(s, directory) in line for s in case['evidence'])
+    for number in range(1, 32):
+        key = f'OW-{number:02}'
+        case = ev.criterion(result, key)
+        review = case['row_review']
+        line = next(s for s in rendered.splitlines() if s.startswith(f'| [{key}]'))
+        assert f"**{case['status'].capitalize()}**" in line
+        assert review['reading'] in line and review['limit'] in line
+        assert f"Expected {review['expected_mark']}" in line
+        assert ev.report.local_link(review['source'], directory) in line
+    assert 'galactic' in ev.criterion(result, 'OW-19')['note']
     assert 'HOLD for submission' in ev.criterion(result, 'OW-28')['note']
     for switch in ('yes', True):
         with pytest.raises(ValueError, match='showing the assessment'):

@@ -172,6 +172,14 @@ def validate_support(key, record, definition, premise_status):
     evidence = record['evidence']
     if not isinstance(evidence, list) or len(evidence) != len(set(evidence)):
         raise ValueError(f"{key}: evidence must list distinct sources")
+    if 'row_review' in record:
+        review = record['row_review']
+        if (not key.startswith('OW-') or not isinstance(review, dict)
+                or review.get('expected_mark') not in {'🚧', '⚠️', '✅', '❌'}
+                or review.get('source') not in evidence
+                or any(not isinstance(review.get(k), str) or not review[k].strip()
+                       for k in ('reading', 'limit'))):
+            raise ValueError(f"{key}: row review needs a reading, scope, expected mark and listed evidence")
     if "show_evidence_on_scorecard" in record:
         show = record["show_evidence_on_scorecard"]
         if type(show) is not bool or (show and not evidence):
@@ -224,6 +232,8 @@ def for_candidate(candidate, premise_status, known_laws, shared=None):
             if set(declared) - set(known_laws) or set(definition.get("premises", [])) - set(premise_status):
                 raise ValueError(f"{key}: unregistered candidate or premise")
             record = declared.get(candidate.NAME, {"status": "open", "note": "Awaiting candidate-specific assessment.", "evidence": []})
+            if group_id == 'openwave' and candidate.NAME == 'reciprocal_seam' and 'row_review' not in record:
+                raise ValueError(f"{key}: missing Reciprocal Seam row review")
             if (record["status"] not in STATUS or not record["note"].strip()
                     or (record["status"] != "open" and not record["evidence"])):
                 raise ValueError(f"{key}: unsupported verdict for {candidate.NAME}")

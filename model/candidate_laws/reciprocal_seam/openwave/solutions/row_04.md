@@ -11,7 +11,7 @@ preparation or law choice fixed independently of the persistence target." [All r
 Law: Reciprocal Seam ([specification](../../SPEC.md)), release `20261203-electric-seams-v1`. Row record:
 [row 04](../row_04/README.md), [persistence](../row_04/PERSISTENCE.md), [charged single](../row_04/CHARGED_PROFILE.md).
 
-**Demonstrated locally on the registered primary service. Filing is on HOLD.** A native strict repair and a complete
+**Partial for particle stability. Expected 🚧. Filing is on HOLD.** The [review](../ROW_REVIEW.md) credits the complete persistence theorem on its service domain. Identifying the free evolution of the same matter is open. A native strict repair and a complete
 flux herald prepare a load-one, charge −e single. Under the registered completed primary service and the source-free
 field step, every local stock reading of the charged observer keeps its law at that address after every finite
 sequence of services, with any reference the observers keep (link 13). The registered primary service returns every
@@ -130,10 +130,7 @@ The same observation in an OPH universe, radius-7,904 slice of the release (mani
 14. **open (first open link).** A state of the candidate in which the property is absent. In the claimed class
     nothing acts on a load-one stock, so the persistence of link 13 holds for every load-one stock, including a
     coherent weak superposition, and [section 6 of the submission guidelines](../../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#6-the-form-of-every-test)
-    reads such a property as `declared`. What persists under the candidate's other operations is not yet shown: the
-    registered whole-stock exchange (coupling 8, exposure π) and the continuous contrast and exchange generator
-    H = Σ[8(n_a − n_b)² + (I − S^E)/2], commissioned beside the registered services, under which a single next to a
-    vacancy is at home with probability cos²(t/2) at exposure t.
+    reads such a property as `declared`. The [transport census](../row_04/transport/README.md) tracks the single to a booked destination. Under the separate commissioned continuous generator the stock count persists while the probability of finding the single next to a vacancy at its starting address is cos²(t/2). Neither comparison identifies unforced material evolution.
 15. **open.** A dated record that fixes the addressed charge among the protected readings independently of this row.
     The electric readings entered the law on 3 December 2026 in commit `161baf823`, which also carries row 04
     material. On the aggregates that the joined design protects an exchange of equal-load stocks preserves every one.
@@ -219,7 +216,7 @@ profile depends on the quiet service; the native restoration keeps both.
 
 ## Answer to OpenWave
 
-The native strict comparison makes a single identifiable by its two sharp readings `(1,−e)`. In free primary
+The native strict comparison makes a single identifiable by its two sharp readings `(1,−e)`. In completed primary
 material repair the same owner reads those values again, and every other local stock reading at that address keeps
 its law, with any reference the observers keep (link 13). The registered primary service returns every stock pair
 that contains a load-one stock unchanged. The declared quiet branch therefore carries this persistence, together with

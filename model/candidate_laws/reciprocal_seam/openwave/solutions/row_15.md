@@ -1,10 +1,9 @@
 # Row 15 · Baryons: exact masses
 
 **Well-posed observation with a mechanism clause.** The requirement names the field as the source of the rest energies.
-Official requirement ([OW-15](../../../../evaluation/openwave_criteria.json)): "Predict the proton and neutron rest
-energies from the field and compare with 938.3 and 939.6 MeV, respectively." [All rows](README.md)
+The [published test](https://github.com/openwave-labs/openwave/blob/97a9d53da034414ddb7b8cc43d15f5793e7b7114/MODELS.md#simplest-test-per-criterion) requires the proton and neutron rest energies of 938.3 and 939.6 MeV. A field is one possible route under [the ruling on mechanisms](https://github.com/openwave-labs/openwave/issues/783#issuecomment-7554634690). [All rows](README.md)
 
-Law: Reciprocal Seam ([specification](../../SPEC.md)). The official criteria hold no Reciprocal Seam result for OW-15.
+Law: Reciprocal Seam ([specification](../../SPEC.md)). The local grade is Open.
 The row waits for [rows 13](row_13.md) and [14](row_14.md).
 
 ## The observation

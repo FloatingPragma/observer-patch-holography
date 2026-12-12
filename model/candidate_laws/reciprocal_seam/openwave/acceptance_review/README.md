@@ -1,6 +1,6 @@
 # OpenWave: full-criterion assessment, 8 December 2026
 
-**The 8 December review recorded 1 Demonstrated, 10 Partial and 20 Open.** The [11 December assessment of all 31 rows](../ASSESSMENT_20261211.md) gives the current standing. Rows 04, 12 and 13 carry new evidence and an independent audit. Row 04 (particle stability) is Demonstrated on the registered primary service, with the complete local state of the charged single proved. Rows 12 (quarks) and 13 (bound baryons) are Partial, each with a stronger result and a named missing step. The other 25 rows read here lack complete evidence for the literal criterion. Rows 19, 26 and 27 are assessed separately.
+**The 8 December review recorded 1 Demonstrated, 10 Partial and 20 Open.** The [full-row review](../ROW_REVIEW.md) and [scorecard](../../SCORECARD.md#openwave-empirical-criteria) give the standing on the tested law. Rows 04, 12 and 13 carry new evidence and an independent audit. Row 04 (particle stability) is Demonstrated on the registered primary service, with the complete local state of the charged single proved. Rows 12 (quarks) and 13 (bound baryons) are Partial, each with a stronger result and a named missing step. The other 25 rows read here lack complete evidence for the literal criterion. Rows 19, 26 and 27 are assessed separately.
 
 These are local grades and no OpenWave award. At the audited upstream revision M10 is **Interval Echo**, with **zero full rows, row 4 partial and 30 untested**. The two scorecards have different candidates and authorities.
 
