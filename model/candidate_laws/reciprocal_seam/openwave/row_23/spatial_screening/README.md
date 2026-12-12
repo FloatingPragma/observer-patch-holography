@@ -1,6 +1,6 @@
 # A spatial change in the electric interaction
 
-**A moving charge weakens a broad electric pattern more than a short one.** On the ten enrolled links the first pattern to lose half the uniform screening has three cycles round the loop. Write one extra turn before preparing the charge. Its distribution broadens and the crossing moves to two cycles. The same two bins follow from a bound using the charge distribution and spectrum without the driven output. The actual elementary seam price stays fixed.
+**Averaged over spatial phases, a moving charge weakens a broad electric pattern more than a short one.** On the ten enrolled links the first pattern to lose half the uniform screening has three cycles round the loop. Write one extra turn before preparing the charge. Its distribution broadens and the crossing moves to two cycles. The same two bins follow from a bound using the charge distribution and spectrum without the driven output. The actual elementary seam price stays fixed.
 
 [Question fixed before the spatial replay](DESIGN.md) · [Enrolments](gates.json) · [Raw comparisons](records.json) · [Derived results](comparison.json) · [Proof](PROOF.md) · [Other charged preparations](../charged_sectors/README.md)
 
@@ -8,11 +8,11 @@
 
 The writer at 1557806904 sends a known change along part or all of the [same guide used to measure the charged transition](../mobile_response/README.md). Each pair of neighbours can report the change in signed electric thirds as seen from either end, reversing the sign at the other end. Ask what fraction survives when the lower stock can move. Make a reference copy with the same initial distribution but motion stopped. Subtract the undriven background separately for each preparation. The stationary copy gives one on every pattern. All final positions count.
 
-The enrolments and reciprocal seams are from Level 202 radius 7,904, release 20261203-electric-seams-v1, manifest SHA-256 `c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac`. The experiment calculates expectation values on commissioned copies. At rank 49 select the lower at 1557806150, probability 1/2, and use the same loaded guide, ground filter and neutral return as the earlier comparison. The exterior ends start empty on this preparation. The clock counts calibrated exchange action. Keep the other bonds and face terms parked during exposure.
+The enrolments and reciprocal seams are from Level 202 radius 7,904, release 20261203-electric-seams-v1, manifest SHA-256 `c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac`. The experiment calculates expectation values on commissioned copies. At rank 49 select the lower at 1557806150, probability 1/2, and use the same loaded guide, ground filter and neutral return as the earlier comparison. The exterior ends start empty on this preparation. The clock counts calibrated exchange action. Keep the other bonds and face terms parked during exposure. The [stationary recoil convention](../../row_02/stationary_recoil_lines/README.md) prices an electric reading E in thirds at E²/18 per exchange action. This ratio of electric to exchange exposure is supplied.
 
 The ten link indices follow the cyclic order of [the enrolled phase comparison](../../row_02/charged_recoil_grating/README.md). Count cycles per ten links. One unit step changes the phase by 2πk/10 in bin k. This ruler needs no identification between wavelength and duration. A full wavelength of k = 2 spans five links. The spatial inputs are **linear combinations of measured responses**. The registered sources write along the first 1, 2, 4, 5, 7 or all 10 links. Two other exits at 6 and 9 test the reconstruction. Sites 3 and 8 share a chord. Reflection with the opposite stored turn supplies the missing columns in the linear limit. No fractional material transfer is used.
 
-A [second colour at 1557806171](PROBE.md) can measure this interaction by the work of one registered bond exchange on each terminal copy. Access and clearance leave the tested bond untouched. On a reading E the cost is (1−2E)/18. Nine times the driven work minus nine times the blank work gives the same signed difference as the neighbouring observers. The [probe replay](probe.py) checks the operations and price shifts across positions, turns and terminal choices.
+A [second colour at 1557806171](PROBE.md) can measure this interaction by the work of one registered bond exchange on each terminal copy. Access and clearance leave the tested bond untouched. On a reading E the cost is (1−2E)/18. Nine times the driven work minus nine times the blank work gives the same signed difference as the neighbouring observers. These work means follow from the same probabilities by linearity. The [probe replay](probe.py) checks the operations and price shifts across positions, turns and terminal choices.
 
 ## Measurements and prediction
 
@@ -43,7 +43,7 @@ The [published test](https://github.com/openwave-labs/openwave/blob/97a9d53da034
 
 ## Replay
 
-From the research repository with NumPy and SciPy, use the committed enrolment or add `--archive /path/to/level202-r7904` to the first command.
+From the research repository with NumPy, SciPy and SymPy, use the committed enrolment or add `--archive /path/to/level202-r7904` to the first command.
 
 ~~~sh
 m=model.candidate_laws.reciprocal_seam.openwave.row_23.spatial_screening
