@@ -1,5 +1,7 @@
 # What the observer's scale reads with the electric field attached
 
+[A neutral supplier with all three transfer contacts open](WEAK_STATION.md) loses 2.0338 to 2.0399 units on the lower line. Its own before and after readings agree with the charge records. A parity test distinguishes the standing wave from a mixture with the same location counts.
+
 [A neutral work supply](WEAK_SUPPLY.md) can pay two charged angular lines exactly. The lower price reads 3.4171 to 3.4206 at both observers. Halving the supply rate removes both exact matches.
 
 [Stationary prices with the transfer contacts active](WEAK_ACTIVE.md) show a sign change in the lowest one-charge excess. Four single-charge readings predict all three pair lines on a measured reference.
