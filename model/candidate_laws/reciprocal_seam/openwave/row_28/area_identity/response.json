@@ -1,0 +1,430 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "3d219cfc680b34b9ac5a66d3b6e870b5d0a23f1e7370322791dee0dac3801135",
+  "archive_sha256": "61bfc1810eefd91ab2fdd49aaba7e90a5ba15c5ad3598ba4e42c86052848d130",
+  "prior_sha256": "a75cb104049e7c431d2f4a49ab1211560319e885c425f061a3135258b49c36ac",
+  "readings": {
+    "L3_registered": [
+      {
+        "centre": "pentagon",
+        "nominal": 0.2,
+        "corners": 688,
+        "unresolved": 0,
+        "pure_lower_bound": 0,
+        "gain": 1.00191396,
+        "low": 871091,
+        "high": 871094
+      },
+      {
+        "centre": "pentagon",
+        "nominal": 0.3,
+        "corners": 1267,
+        "unresolved": 18,
+        "pure_lower_bound": 0,
+        "gain": 1.00058123,
+        "low": 822563,
+        "high": 822913
+      },
+      {
+        "centre": "pentagon",
+        "nominal": 0.4,
+        "corners": 1614,
+        "unresolved": 44,
+        "pure_lower_bound": 0,
+        "gain": 1.00023975,
+        "low": 750500,
+        "high": 751705
+      },
+      {
+        "centre": "pentagon",
+        "nominal": 0.5,
+        "corners": 1974,
+        "unresolved": 83,
+        "pure_lower_bound": 1,
+        "gain": 1.00096684,
+        "low": 671788,
+        "high": 674861
+      },
+      {
+        "centre": "pentagon",
+        "nominal": 0.6,
+        "corners": 2382,
+        "unresolved": 127,
+        "pure_lower_bound": 81,
+        "gain": 1.0012097,
+        "low": 623727,
+        "high": 627520
+      },
+      {
+        "centre": "pentagon",
+        "nominal": 0.7,
+        "corners": 2747,
+        "unresolved": 171,
+        "pure_lower_bound": 155,
+        "gain": 1.00080641,
+        "low": 523280,
+        "high": 531156
+      },
+      {
+        "centre": "generic_1",
+        "nominal": 0.2,
+        "corners": 777,
+        "unresolved": 0,
+        "pure_lower_bound": 0,
+        "gain": 1.0002425,
+        "low": 883600,
+        "high": 883603
+      },
+      {
+        "centre": "generic_1",
+        "nominal": 0.3,
+        "corners": 1124,
+        "unresolved": 7,
+        "pure_lower_bound": 0,
+        "gain": 1.00015546,
+        "low": 847006,
+        "high": 847346
+      },
+      {
+        "centre": "generic_1",
+        "nominal": 0.4,
+        "corners": 1454,
+        "unresolved": 37,
+        "pure_lower_bound": 0,
+        "gain": 1.00016783,
+        "low": 783464,
+        "high": 784764
+      },
+      {
+        "centre": "generic_1",
+        "nominal": 0.5,
+        "corners": 1938,
+        "unresolved": 83,
+        "pure_lower_bound": 0,
+        "gain": 1.00127362,
+        "low": 735480,
+        "high": 737435
+      },
+      {
+        "centre": "generic_1",
+        "nominal": 0.6,
+        "corners": 2452,
+        "unresolved": 127,
+        "pure_lower_bound": 85,
+        "gain": 1.00215923,
+        "low": 627298,
+        "high": 629682
+      },
+      {
+        "centre": "generic_1",
+        "nominal": 0.7,
+        "corners": 2788,
+        "unresolved": 172,
+        "pure_lower_bound": 157,
+        "gain": 1.00238206,
+        "low": 546101,
+        "high": 550092
+      },
+      {
+        "centre": "generic_2",
+        "nominal": 0.2,
+        "corners": 819,
+        "unresolved": 0,
+        "pure_lower_bound": 0,
+        "gain": 1.00771234,
+        "low": 907043,
+        "high": 907046
+      },
+      {
+        "centre": "generic_2",
+        "nominal": 0.3,
+        "corners": 1095,
+        "unresolved": 6,
+        "pure_lower_bound": 0,
+        "gain": 1.00149518,
+        "low": 811888,
+        "high": 812352
+      },
+      {
+        "centre": "generic_2",
+        "nominal": 0.4,
+        "corners": 1412,
+        "unresolved": 34,
+        "pure_lower_bound": 0,
+        "gain": 1.00020413,
+        "low": 763744,
+        "high": 766278
+      },
+      {
+        "centre": "generic_2",
+        "nominal": 0.5,
+        "corners": 1818,
+        "unresolved": 72,
+        "pure_lower_bound": 0,
+        "gain": 1.00001969,
+        "low": 715031,
+        "high": 717752
+      },
+      {
+        "centre": "generic_2",
+        "nominal": 0.6,
+        "corners": 2350,
+        "unresolved": 122,
+        "pure_lower_bound": 81,
+        "gain": 1.00004701,
+        "low": 645667,
+        "high": 649609
+      },
+      {
+        "centre": "generic_2",
+        "nominal": 0.7,
+        "corners": 2817,
+        "unresolved": 175,
+        "pure_lower_bound": 163,
+        "gain": 1.00004627,
+        "low": 538202,
+        "high": 542423
+      }
+    ],
+    "L3_full": [
+      {
+        "centre": "pentagon",
+        "nominal": 0.2,
+        "corners": 755,
+        "unresolved": 1,
+        "pure_lower_bound": 0,
+        "gain": 1.0,
+        "low": 884221,
+        "high": 884224
+      },
+      {
+        "centre": "pentagon",
+        "nominal": 0.3,
+        "corners": 1140,
+        "unresolved": 28,
+        "pure_lower_bound": 0,
+        "gain": 1.0,
+        "low": 864421,
+        "high": 864435
+      },
+      {
+        "centre": "pentagon",
+        "nominal": 0.4,
+        "corners": 1560,
+        "unresolved": 81,
+        "pure_lower_bound": 0,
+        "gain": 1.0,
+        "low": 790940,
+        "high": 790963
+      },
+      {
+        "centre": "pentagon",
+        "nominal": 0.5,
+        "corners": 1950,
+        "unresolved": 142,
+        "pure_lower_bound": 10,
+        "gain": 1.0,
+        "low": 717383,
+        "high": 717442
+      },
+      {
+        "centre": "pentagon",
+        "nominal": 0.6,
+        "corners": 2280,
+        "unresolved": 201,
+        "pure_lower_bound": 120,
+        "gain": 1.0,
+        "low": 634767,
+        "high": 635179
+      },
+      {
+        "centre": "pentagon",
+        "nominal": 0.7,
+        "corners": 2700,
+        "unresolved": 288,
+        "pure_lower_bound": 260,
+        "gain": 1.0,
+        "low": 542483,
+        "high": 545922
+      },
+      {
+        "centre": "generic_1",
+        "nominal": 0.2,
+        "corners": 777,
+        "unresolved": 2,
+        "pure_lower_bound": 0,
+        "gain": 1.00836901,
+        "low": 891005,
+        "high": 891011
+      },
+      {
+        "centre": "generic_1",
+        "nominal": 0.3,
+        "corners": 1149,
+        "unresolved": 28,
+        "pure_lower_bound": 0,
+        "gain": 1.00301033,
+        "low": 838774,
+        "high": 838793
+      },
+      {
+        "centre": "generic_1",
+        "nominal": 0.4,
+        "corners": 1543,
+        "unresolved": 73,
+        "pure_lower_bound": 0,
+        "gain": 1.00068863,
+        "low": 785924,
+        "high": 786038
+      },
+      {
+        "centre": "generic_1",
+        "nominal": 0.5,
+        "corners": 1920,
+        "unresolved": 128,
+        "pure_lower_bound": 0,
+        "gain": 1.00011028,
+        "low": 710507,
+        "high": 710863
+      },
+      {
+        "centre": "generic_1",
+        "nominal": 0.6,
+        "corners": 2297,
+        "unresolved": 199,
+        "pure_lower_bound": 126,
+        "gain": 1.00001081,
+        "low": 627218,
+        "high": 628184
+      },
+      {
+        "centre": "generic_1",
+        "nominal": 0.7,
+        "corners": 2691,
+        "unresolved": 286,
+        "pure_lower_bound": 258,
+        "gain": 1.00000076,
+        "low": 546956,
+        "high": 549139
+      },
+      {
+        "centre": "generic_2",
+        "nominal": 0.2,
+        "corners": 771,
+        "unresolved": 0,
+        "pure_lower_bound": 0,
+        "gain": 1.00013299,
+        "low": 913629,
+        "high": 913632
+      },
+      {
+        "centre": "generic_2",
+        "nominal": 0.3,
+        "corners": 1137,
+        "unresolved": 28,
+        "pure_lower_bound": 0,
+        "gain": 1.00005438,
+        "low": 845285,
+        "high": 845298
+      },
+      {
+        "centre": "generic_2",
+        "nominal": 0.4,
+        "corners": 1520,
+        "unresolved": 68,
+        "pure_lower_bound": 0,
+        "gain": 1.00001193,
+        "low": 777858,
+        "high": 777933
+      },
+      {
+        "centre": "generic_2",
+        "nominal": 0.5,
+        "corners": 1920,
+        "unresolved": 125,
+        "pure_lower_bound": 0,
+        "gain": 1.00000168,
+        "low": 710702,
+        "high": 711101
+      },
+      {
+        "centre": "generic_2",
+        "nominal": 0.6,
+        "corners": 2320,
+        "unresolved": 202,
+        "pure_lower_bound": 134,
+        "gain": 1.00000012,
+        "low": 634348,
+        "high": 635398
+      },
+      {
+        "centre": "generic_2",
+        "nominal": 0.7,
+        "corners": 2703,
+        "unresolved": 290,
+        "pure_lower_bound": 262,
+        "gain": 1.0,
+        "low": 542399,
+        "high": 544670
+      }
+    ]
+  },
+  "extra_error_ppm": {
+    "L3_registered": {
+      "all_centres": {
+        "optical": 70368,
+        "proper": 31835,
+        "proper_unit": 40888,
+        "flat": 251555
+      },
+      "separate": {
+        "generic_1": {
+          "optical": 70213,
+          "proper": 18571,
+          "proper_unit": 27374,
+          "flat": 232622
+        },
+        "generic_2": {
+          "optical": 46413,
+          "proper": 31835,
+          "proper_unit": 40888,
+          "flat": 251555
+        },
+        "pentagon": {
+          "optical": 68416,
+          "proper": 20948,
+          "proper_unit": 25719,
+          "flat": 242422
+        }
+      }
+    },
+    "L3_full": {
+      "all_centres": {
+        "optical": 72617,
+        "proper": 21339,
+        "proper_unit": 21997,
+        "flat": 253007
+      },
+      "separate": {
+        "generic_1": {
+          "optical": 62881,
+          "proper": 10327,
+          "proper_unit": 12544,
+          "flat": 237384
+        },
+        "generic_2": {
+          "optical": 57278,
+          "proper": 8327,
+          "proper_unit": 10446,
+          "flat": 253007
+        },
+        "pentagon": {
+          "optical": 72617,
+          "proper": 21339,
+          "proper_unit": 21997,
+          "flat": 236550
+        }
+      }
+    }
+  }
+}
