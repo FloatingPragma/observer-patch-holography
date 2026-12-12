@@ -1,5 +1,7 @@
 # What excitations enter an individual Reciprocal Seam history?
 
+[Level 202 observer census](particles/observer_census/README.md) · [Read any reporting address](https://ldc.floatingpragma.ai/observer-records.html). The strict catalogue covers formation footprints. Neighbours also recorded 9,750,294 reversible transfers between owners outside its index. On the separate field chart, three opening transfers explain all 116 changing seam readings.
+
 At Level 202 receiver 1569391614 a controlled seven-position preparation resolves three charged lines with two directions each. All 108 qualifying equal-gain settings give equal spacing. In 24 settings a neutral part alone can switch between the outer lines. On sixteen paths a separate joint comparison retains exactly three charged directions through the first complete field step, with bridge work 13, 14 and 14½ and the same values for the neutral partners. Family-specific rest energies, free decays and intrinsic spatial spin remain open. [Identification tests and controls](particles/standard_model/charged_lepton_comparison/README.md)
 
 The negative weak response at receiver 1431127787 and eight six-site cuts around centre 1557806144 are charged-lepton leads. The cuts share the same weak sites. Two supplied internal preparations survive delivery with different neutral-arrival probabilities, while independent copies give positive exchange on the tested tree. [Which records identify charged leptons?](particles/standard_model/charged_lepton_comparison/composite_doublets/README.md)

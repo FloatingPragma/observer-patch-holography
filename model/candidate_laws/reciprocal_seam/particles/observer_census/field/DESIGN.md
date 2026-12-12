@@ -1,0 +1,11 @@
+# Which field signals can two pairs miss?
+
+On the parked Level 202 radius-3,000 face experiment, compare the change between successive outward electric readings at two endpoints, with directions reversed at the peer. An appointment is a sample of this continuing field instrument. Use the archived field chart, step and initial electric preparation, without using any footprint as a selection criterion.
+
+The chart and incidence calculation, inspected before replay, select two original detector seams and two proposed replacements. Face numbers are zero-based in the signed run's chart order. Mask 1 is face 2, which has no neighbour. Mask 2 has weights +1 on 3 and 13, −1 on 5 and 8. Predicted eigenvalues of the face Gram matrix are 6 and 7. Use the first seam in chart order sensitive to each pattern. Test the exact rank on all changing records, then report how many readings would also be necessary if the static reference were unknown.
+
+Run the Collider at the deposited initial values for 52 steps. Withhold the archived traces until prediction. Read every chart seam both ways. Accept only exact agreement with both deposited receivers, including every later sample through 3,000 by an independent integer recurrence. A constant electric offset between preparations must drop out of the successive differences. The reference for each endpoint is its own opening reading. Zero magnetic field at opening is part of this preparation.
+
+Keep the same chart, step and material holdings for separate sensitivity tests. Add plus and minus one unit of closed electric circulation in each mask. Neither old pair may distinguish either addition at any sample. The selected new pair must see each sign with a changing readout after opening. A blank and frozen-step control must stay quiet. A signal deliberately stripped of its opposite sign must fail the agreement check. Confirm that a signal was actually excited before claiming observation in the archive. Classify the seams by joining to the authenticated radius-3,000 catalogue after detection.
+
+Success establishes exact discrimination on this specified field instrument. Exterior fields, noise, sources restarted during measurement, other charts and mode identity on repeated preparations are open. The two controls are commissioned probes, with no presumption that either was released spontaneously.

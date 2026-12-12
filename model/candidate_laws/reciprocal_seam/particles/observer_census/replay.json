@@ -1,0 +1,42 @@
+{
+  "kernel_sha256": "de9c49ec42ac42407e5ae7b99769b1100e94c415451c8d6a29e5190f2e3c27e5",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "seed": 2026120202,
+  "shots": {
+    "0": {
+      "including_buffer": {
+        "abstained_seams": 17441821,
+        "booked_swaps": 17215632,
+        "nonzero_booked_transfers": 10951808,
+        "nonzero_strict_seams": 2051497,
+        "quiet_seams": 122450253,
+        "strict_seams": 4107926
+      },
+      "sha256": "9e51a4802697cf7e60c8750663a84fcc2a8c2ae604e489609bfa94d2c5ec4278"
+    },
+    "1": {
+      "including_buffer": {
+        "abstained_seams": 17441821,
+        "booked_swaps": 17215632,
+        "nonzero_booked_transfers": 10951447,
+        "nonzero_strict_seams": 2054287,
+        "quiet_seams": 122450253,
+        "strict_seams": 4107926
+      },
+      "sha256": "e467b4af31fd3c84e4da0f591741b886d4df26dd11307c1d98a1c8b8bbd4e956"
+    },
+    "2": {
+      "including_buffer": {
+        "abstained_seams": 17441821,
+        "booked_swaps": 17215632,
+        "nonzero_booked_transfers": 10954140,
+        "nonzero_strict_seams": 2052580,
+        "quiet_seams": 122450253,
+        "strict_seams": 4107926
+      },
+      "sha256": "89a65623d4ffbf1b0f6b2bf46a3136f3049523460eef6bf0bc38c3c290eff92d"
+    }
+  }
+}
