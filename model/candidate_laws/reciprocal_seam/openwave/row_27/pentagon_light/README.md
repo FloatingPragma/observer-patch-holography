@@ -1,5 +1,7 @@
 # Light around the pentagon
 
+Six electric pulses at face 9 predict the initial acceleration of the charge −3 packet as 0.00001271133 face spacings per squared exchange exposure. Omitting the next seam misses 26–27% of the charged response. [From pulses to release](local_response/README.md)
+
 **Two independent light comparisons give the factor $6/5$ around face 0.** At five stations a clocked polygon turns by five local sectors. On reversing the radial signal between face 0 and face 9 the magnetic reading grows by one fifth. The corresponding sixfold patch gives six turns and equal reciprocal amplitudes. Both comparisons use the same fully enrolled Level 4 chart as the [six-site release](../../row_26/vacuum_release/cone/README.md).
 
 A source and receiver on opposite sides record two simultaneous side arrivals in addition to the central one. Moving the receiver one place around the rim changes the confirmed echo from eighteen to sixteen radians. There is **no extra delay on the radial return** and no measured change in the rate of a material clock. The timing difference away from the axis depends on how the reference stations are matched.
@@ -18,7 +20,7 @@ A separate hand on each sending rim exchanges a vacancy and a neutral upper sing
 
 Stations 11, 6, 431, 295 and 159 form the polygon around face 0. Each adjacent pair and each spoke to 0 gives a unique four-step first mark and a confirmed ten-radian return. At every outer station the preceding and following marked neighbors occupy sides two sectors apart. The radial signal enters between them. Continuing straight across a hexagon means going to the opposite side. Thus following the polygon needs one sector of turn at each corner. The result is five turns, with a one-sector deficit relative to closure of the local six-sector direction scale. The same experiment around 152 gives six. This is a discrete angular holonomy under the stated transport convention.
 
-The radial impulse tests that result independently. For electric face coefficients $U$ and magnetic records $V$ times the step, write $K=-A^{-1}C^TC/9$ with $A$ the chart areas. The registered step gives $V'=V+KU$, $U'=U+V'$. Start from the independent unit loops $U=I,V=0$. Since $AK=K^TA$, [Lean](Reciprocity.lean) proves $AV=V^TA$ at every update. At the first mark the ratio of the reverse to forward magnetic amplitude is therefore $A_9/A_0$. The two counter readings bound it within $9\times10^{-11}$ of $6/5$. The regular comparison admits one. Turning the area ratio into a fan count uses the corner-count rule of [c2](../../SPEC.md).
+The radial impulse tests that result independently. For electric face coefficients $U$ and magnetic records $V$ times the step, write $K=-A^{-1}C^TC/9$ with $A$ the chart areas. The registered step gives $V'=V+KU$, $U'=U+V'$. Start from the independent unit loops $U=I,V=0$. Since $AK=K^TA$, [Lean](Reciprocity.lean) proves $AV=V^TA$ at every update. At the first mark the ratio of the reverse to forward magnetic amplitude is therefore $A_9/A_0$. The two counter readings bound it within $9\times10^{-11}$ of $6/5$. The regular comparison admits one. Turning the area ratio into a fan count uses the corner-count rule of [c2](../../../SPEC.md).
 
 ## One pulse, several incoming directions
 

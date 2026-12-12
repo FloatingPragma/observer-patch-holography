@@ -1,5 +1,7 @@
 # What would one source make a falling body and a light receiver record?
 
+Six electric pulses at face 9 predict the initial acceleration of the charge −3 packet as 0.00001271133 face spacings per squared exchange exposure. Omitting the next seam misses 26–27% of the charged response. [Read the six pulses and the held prediction](../../row_27/pentagon_light/local_response/README.md) · [Same recoil, three outcomes](RING.md)
+
 **A shorter proof is available for a static spherical source.** In the exterior, apply the OPH regional comparison in the rest frame and in one moving radial frame. The two comparisons together determine the pull, clock ratio and light bending. There is no need to reconstruct the full tensor in ten frames here. The comparison must hold throughout the exterior used by the experiment. Two samples at different places cannot supply that result.
 
 **The first returning pulses at 59 and 22 fail a necessary test of that interpretation.** Four receivers discern sixteen arrival orders that no four points on the same round shell can report for shortest light paths. This result uses neither a radius nor a mass fit. We also reconstructed how the birth changes the direction of the light, and predicted the returns independently. The mechanism is a change in which paths enter the experiment. The proper spatial survey and source calibration needed for gravity remain open.
