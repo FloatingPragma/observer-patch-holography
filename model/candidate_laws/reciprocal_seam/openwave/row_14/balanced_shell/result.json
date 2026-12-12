@@ -1,0 +1,310 @@
+{
+  "level1_manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "path": [
+    7,
+    6,
+    9,
+    11,
+    10,
+    36,
+    39,
+    38,
+    77,
+    57
+  ],
+  "units": "floor times 1e9 for weights, prices and N minus P gaps",
+  "results": [
+    {
+      "duty_x2": 2,
+      "neutral": 611420174,
+      "shells": [
+        {
+          "radius": 2,
+          "sites": 12,
+          "minimum_weight": 15218895,
+          "gap_schedule": -230694898,
+          "gap_equalized": 160470558,
+          "exterior": 48,
+          "positive": 19,
+          "low": {
+            "receiver": 12,
+            "raw": -1453566144,
+            "matched": -453566144
+          },
+          "high": {
+            "receiver": 67,
+            "raw": -488385521,
+            "matched": 88474990
+          }
+        },
+        {
+          "radius": 3,
+          "sites": 11,
+          "minimum_weight": 50061739,
+          "gap_schedule": -486560448,
+          "gap_equalized": 56280026,
+          "exterior": 37,
+          "positive": 5,
+          "low": {
+            "receiver": 12,
+            "raw": -1453566144,
+            "matched": -953566144
+          },
+          "high": {
+            "receiver": 67,
+            "raw": -488385521,
+            "matched": 26999563
+          }
+        },
+        {
+          "radius": 4,
+          "sites": 11,
+          "minimum_weight": 33044167,
+          "gap_schedule": -573346547,
+          "gap_equalized": -2536862,
+          "exterior": 26,
+          "positive": 0,
+          "low": {
+            "receiver": 19,
+            "raw": -1191497501,
+            "matched": -691497501
+          },
+          "high": {
+            "receiver": 67,
+            "raw": -488385521,
+            "matched": -32951671
+          }
+        },
+        {
+          "radius": 5,
+          "sites": 11,
+          "minimum_weight": 28520363,
+          "gap_schedule": -558822145,
+          "gap_equalized": -67805283,
+          "exterior": 15,
+          "positive": 0,
+          "low": {
+            "receiver": 60,
+            "raw": -583003920,
+            "matched": -360502779
+          },
+          "high": {
+            "receiver": 67,
+            "raw": -488385521,
+            "matched": -85829611
+          }
+        },
+        {
+          "radius": 6,
+          "sites": 7,
+          "minimum_weight": 100708766,
+          "gap_schedule": -525019355,
+          "gap_equalized": -142611398,
+          "exterior": 8,
+          "positive": 0,
+          "low": {
+            "receiver": 26,
+            "raw": -704106586,
+            "matched": -338721970
+          },
+          "high": {
+            "receiver": 64,
+            "raw": -603125855,
+            "matched": -199279701
+          }
+        },
+        {
+          "radius": 7,
+          "sites": 5,
+          "minimum_weight": 183621866,
+          "gap_schedule": -567512678,
+          "gap_equalized": -232487903,
+          "exterior": 3,
+          "positive": 0,
+          "low": {
+            "receiver": 45,
+            "raw": -1172567119,
+            "matched": -422567119
+          },
+          "high": {
+            "receiver": 64,
+            "raw": -603125855,
+            "matched": -353125855
+          }
+        },
+        {
+          "radius": 8,
+          "sites": 2,
+          "minimum_weight": 453647636,
+          "gap_schedule": -634627720,
+          "gap_equalized": -448972475,
+          "exterior": 1,
+          "positive": 0,
+          "low": {
+            "receiver": 45,
+            "raw": -1172567119,
+            "matched": -672567119
+          },
+          "high": {
+            "receiver": 45,
+            "raw": -1172567119,
+            "matched": -672567119
+          }
+        },
+        {
+          "radius": 9,
+          "sites": 1,
+          "minimum_weight": 1000000000,
+          "gap_schedule": -1172567119,
+          "gap_equalized": -1172567119
+        }
+      ]
+    },
+    {
+      "duty_x2": 1,
+      "neutral": 615187818,
+      "shells": [
+        {
+          "radius": 2,
+          "sites": 12,
+          "minimum_weight": 22470881,
+          "gap_schedule": -241886959,
+          "gap_equalized": 153278377,
+          "exterior": 48,
+          "positive": 18,
+          "low": {
+            "receiver": 12,
+            "raw": -1458455305,
+            "matched": -458455305
+          },
+          "high": {
+            "receiver": 67,
+            "raw": -491228557,
+            "matched": 85631954
+          }
+        },
+        {
+          "radius": 3,
+          "sites": 11,
+          "minimum_weight": 55386901,
+          "gap_schedule": -490222261,
+          "gap_equalized": 52410937,
+          "exterior": 37,
+          "positive": 5,
+          "low": {
+            "receiver": 12,
+            "raw": -1458455305,
+            "matched": -958455305
+          },
+          "high": {
+            "receiver": 67,
+            "raw": -491228557,
+            "matched": 24156527
+          }
+        },
+        {
+          "radius": 4,
+          "sites": 11,
+          "minimum_weight": 35952028,
+          "gap_schedule": -575430513,
+          "gap_equalized": -4782044,
+          "exterior": 26,
+          "positive": 0,
+          "low": {
+            "receiver": 19,
+            "raw": -1181691414,
+            "matched": -681691414
+          },
+          "high": {
+            "receiver": 67,
+            "raw": -491228557,
+            "matched": -35794707
+          }
+        },
+        {
+          "radius": 5,
+          "sites": 11,
+          "minimum_weight": 28282806,
+          "gap_schedule": -562461380,
+          "gap_equalized": -69147335,
+          "exterior": 15,
+          "positive": 0,
+          "low": {
+            "receiver": 60,
+            "raw": -589525523,
+            "matched": -367024382
+          },
+          "high": {
+            "receiver": 67,
+            "raw": -491228557,
+            "matched": -88672646
+          }
+        },
+        {
+          "radius": 6,
+          "sites": 7,
+          "minimum_weight": 99986689,
+          "gap_schedule": -526586582,
+          "gap_equalized": -143940046,
+          "exterior": 8,
+          "positive": 0,
+          "low": {
+            "receiver": 26,
+            "raw": -709401999,
+            "matched": -344017384
+          },
+          "high": {
+            "receiver": 64,
+            "raw": -605138564,
+            "matched": -201292410
+          }
+        },
+        {
+          "radius": 7,
+          "sites": 5,
+          "minimum_weight": 185146558,
+          "gap_schedule": -568153084,
+          "gap_equalized": -233421000,
+          "exterior": 3,
+          "positive": 0,
+          "low": {
+            "receiver": 45,
+            "raw": -1176636344,
+            "matched": -426636344
+          },
+          "high": {
+            "receiver": 64,
+            "raw": -605138564,
+            "matched": -355138564
+          }
+        },
+        {
+          "radius": 8,
+          "sites": 2,
+          "minimum_weight": 452274903,
+          "gap_schedule": -637475215,
+          "gap_equalized": -451916706,
+          "exterior": 1,
+          "positive": 0,
+          "low": {
+            "receiver": 45,
+            "raw": -1176636344,
+            "matched": -676636344
+          },
+          "high": {
+            "receiver": 45,
+            "raw": -1176636344,
+            "matched": -676636344
+          }
+        },
+        {
+          "radius": 9,
+          "sites": 1,
+          "minimum_weight": 1000000000,
+          "gap_schedule": -1176636344,
+          "gap_equalized": -1176636344
+        }
+      ]
+    }
+  ]
+}
