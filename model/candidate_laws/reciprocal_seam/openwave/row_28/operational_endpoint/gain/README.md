@@ -1,5 +1,7 @@
 # What clock factor can an electric rim measure?
 
+[All 959 nontrivial corner counts on Level 2](patches/README.md) fail an exact test with independent free frequencies. The closest pair misses by 12.9 to 13.4 billionths.
+
 **The proposed squared lapse is exactly the maximum squared response
 per unit magnetic cost when the entire chart can participate.** Restrict
 the probe to one rim and the maximum is smaller. At observer 0 on Level

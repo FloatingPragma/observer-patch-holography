@@ -1,0 +1,9 @@
+# Measuring the cost of a broad variation
+
+Exploratory Level 202 follow-up to the [two-loop comparison](../../action_area/patch/README.md). That test gives an action bound for a local layer. Test a different identification of area from wave propagation, allowing the measured electric differences to vary inside a large patch. Keep one c3 step per comparison and use the same release, the same 3,768 port reports and the same two launch faces. No sky fit, frequency selection or new chart.
+
+Use all reporting owners with three assigned corners in the depth-12 survey. Transport the three slot labels and signs along the enrolled joins from observer 0. Compare the cost of a prescribed mean pair of signed electric differences with the cost on a fully enrolled triangular chart. An exploratory linear solve gave about 1.527 square light ticks per reporting cell. Some smaller windows give values near 1.63. Keep the full aperture and report the window dependence. Certify the response by independent feasible test fields and local divergence multipliers with integer arithmetic.
+
+For the time scale, use one early and late balanced exchange per pair of interior faces. Require the two untouched link readings to predict the first responses on the rest of the rim. Freeze the assignment of launch seams before testing a separate transfer incident on observer 0. Predict the return through all comparisons covered by the measured scale and compare with direct staggered evolution. Repeat with equal face coefficients as a control. The graph and timing convention are given. These are exact simulated comparisons on the measured ports.
+
+Compare with the response to quadratic variations of the two optimized signals through depth 11. Check bias from imposing one response matrix throughout. A constant effective inverse metric is an interpretation to test. Do not transfer a finite optical area to proper horizon area without proving the identification for the same observers.

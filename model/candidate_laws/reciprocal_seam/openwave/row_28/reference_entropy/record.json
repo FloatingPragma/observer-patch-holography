@@ -1,0 +1,63 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "counts_sha256": "17135e41b16c4c1e487a5e20d908e338a5a8750f6c06f2a6ce6bf181f7325765",
+  "rows_sha256": "d37f8f258e8775300e87bc6a7cb09c6c1f760f27b807781aa3e7bf3e1c6ee270",
+  "corrected_port_order": [
+    3,
+    2,
+    1,
+    0,
+    5,
+    4,
+    7,
+    6,
+    10,
+    11,
+    8,
+    9
+  ],
+  "trials": {
+    "30": 1838235,
+    "31": 574180
+  },
+  "units": "outward intervals in billionths; lower limits use the left endpoint",
+  "score": [
+    408160738,
+    408160741
+  ],
+  "squared_ranges": [
+    230547,
+    230550
+  ],
+  "one_sided_99_pad": [
+    23040321,
+    23040324
+  ],
+  "pair_entropy_upper_nats": [
+    277158058,
+    277158061
+  ],
+  "lower_limits": {
+    "entropy_gap_nats": [
+      1219625387,
+      1219625390
+    ],
+    "opening_fidelity": [
+      962801039,
+      962801042
+    ],
+    "stock_entropy_nats": [
+      1496783446,
+      1496783449
+    ],
+    "within_blocks_nats": [
+      803636265,
+      803636268
+    ],
+    "mean_log_dimension_nats": [
+      855333222,
+      855333225
+    ]
+  }
+}
