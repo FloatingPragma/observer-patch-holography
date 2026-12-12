@@ -1,5 +1,7 @@
 # Two clock ratios can replace the radius survey
 
+The [local comparison](../local/README.md) replaces the central clock by two electrode clocks and a bearing. The [four-interval test](../front/PROOF.md) needs only one proper clock on a plate.
+
 **One central echo and one charging work suffice with two stationary
 clock ratios and a bound on the lapse profile.** The bound follows
 from radial null saturation and angular null convergence. Substituting

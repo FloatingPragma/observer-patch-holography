@@ -1,0 +1,1 @@
+"""Local static shell comparisons."""

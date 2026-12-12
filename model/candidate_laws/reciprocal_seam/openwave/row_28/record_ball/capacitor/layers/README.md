@@ -1,5 +1,7 @@
 # Static separation on 38 boundaries and a fourth work prediction
 
+The [timed comparison](../front/README.md) uses actual reply delays to group the owners instead of assuming a light time per layer. It includes a test with unknown interior mass.
+
 **Observer 0 and neighbours can reconstruct a static field of separated
 charge.** They need only two copies on each of the four boundaries
 illustrated here. Three consecutive work readings admit a positive
