@@ -1,5 +1,7 @@
 # What can observers recognize about the neutral weak component?
 
+[Quiet witnesses](quiet_witness/README.md) locate the neutral endpoint in 463 of 481 strict contacts on a replay of the Level 202 opening. Nine independent local binary answers resolve the other 18. The catalogue separates the predicted position from the archived answer. [Try a case](https://ldc.floatingpragma.ai/catalogue.html#witness)
+
 On fresh copies of the rank-eight Level 202 conversion, the same receiver had arrival probabilities 1/4 for the neutral product and 8/33 for its charged partner on the commissioned track at zero circulation. With a large electric bias the neutral arrived 53.53 times as often. Signed comparisons recovered equal exchange strengths and predicted both probabilities at the next receiver. The isolated rest energies are unresolved. [Can a faster arrival identify the lighter product?](sibling_flight/README.md)
 
 Two Level 202 receivers at 1553066987 and 1553066999 each gained three electric thirds when a double went out and a neutral product came in. These are booked deliveries in the radius-7,904 archive. [Sharp receiver records and proof](../experiments/occupied_receivers/README.md)

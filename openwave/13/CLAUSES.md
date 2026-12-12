@@ -1,12 +1,11 @@
-# Literal criterion assessment
+# What the static comparison establishes
 
-| Published clause | Assessment | Evidence and open point |
+[OW-13](https://github.com/openwave-labs/openwave/blob/97a9d53da034414ddb7b8cc43d15f5793e7b7114/MODELS.md#simplest-test-per-criterion) asks for “a stable three-quark composite” in the proton and neutron row.
+
+| Reading | Evidence | Assessment |
 | --- | --- | --- |
-| Three quark components | Partial | The declared stock dictionary gives three antisymmetric conjugate-colour triplet tags. One or two lower weak stocks give the up-type and down-type charge classes and the totals +e and 0, and the finite native selector prepares one joint singlet. Three constituents are not identified from records: the acceptance 1/5 of a uniformly chosen matching holds for every state of the six-colour singlet space, including a two-triple singlet ε_abc ε_def. |
-| Composite | Partial | One generator weighs the complete material/electric state and every primitive-stock breakup, and a joint connected and three-odd-pair receiver event has a positive bound. The binding term is the count of occupied-vacant seams: an all-red control and a maximally mixed colour control are accepted in the same 5,985 and 32,760 classes. The smallest object the result needs is a compact cluster of seven or eight loads. |
-| Stable, static test | Partial | The accepted classes have a computed mean below every breakup floor, nonzero invariant spectral weight below it and positive receiver bounds at every exposure of the commissioned generator (1417/8512 and 1109/5824 on average, 1/16 and 1/96 in the weakest class). These are lower bounds on a single reading of a fresh copy. Under the registered primary service bound and fragmented layouts persist alike. |
-| Own process and source interpretation | Not yet shown | The Reciprocal Seam specification registers no many-body continuous exposure. The generator is commissioned beside the registered services. All layouts and pairings are sampled and all outcomes are kept, and the energy filter then keeps the compact layouts. The coupling 8 decides the outcome and comes from the pair-persistence programme, whose target is binding and persistence of loads: A6 FAIL in the forced-or-chosen test. |
+| Three constituents | Three independently specified groups with charge sums of +2 or −1 in thirds and a joint [exchange signal](data/contrast.json). | Partial. The group signals depend on a prepared source and calibrated charge rule. |
+| Proton and neutron | [Probe and launch records](data/release.json) distinguish total charges +1 and zero. | Open physical assignment. The same charges admit other flavours and spin assignments. |
+| Stability | [Separation inequality](PR.md#why-the-price-follows) at fixed score. [Disclosure control](data/breakup.json) erases the score and permits cheaper exits. | Partial. No general binding or spontaneous lifetime follows. |
 
-The assessment is that of the independent audit of 8 December 2026 ([AUDIT.md](AUDIT.md)). The local grade of the row is Partial and the row is on HOLD.
-
-Of the open links of the [solution sheet](../../model/candidate_laws/reciprocal_seam/openwave/solutions/row_13.md), links 5 (three constituents identified from records), 7 (colour-specific binding) and 8 (persistence under the law's own registered process) are needed for the clause. Link 6 (spin and exchange statistics) arguably is too: the upstream M5 cell of this row is held at ⚠️ with three-quark statistics open. Link 9 (the light flavours) is not needed. Existing row 12 and row 4 judgments are not bootstrapped by this result.
+The restricted work difference is a result of the calculation. The interpretation as stable physical baryons needs both the identity and unrestricted stability links. [Verdict](REVIEW.md)

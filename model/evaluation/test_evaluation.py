@@ -433,6 +433,27 @@ def test_reciprocal_seam_scorecard_retains_evidence_and_submission_hold():
             ev.assessment.validate_support('OW-02', {'evidence': [], 'show_evidence_on_scorecard': switch}, {}, {})
 
 
+def test_openwave_packages_match_the_reviewed_credit_forecasts():
+    result = ev.evaluate('reciprocal_seam')
+    directory = ev.ROOT / 'openwave'
+    index = (directory / 'README.md').read_text()
+    eligible = {}
+    for number in range(1, 32):
+        row = ev.criterion(result, f'OW-{number:02}')
+        mark = row['row_review']['expected_mark']
+        if row['status'] in {'partial', 'demonstrated'} and mark in {'⚠️', '✅'}:
+            eligible[str(number)] = mark
+
+    assert {p.parent.relative_to(directory).as_posix() for p in directory.rglob('PR.md')} == set(eligible)
+    assert {p.name for p in directory.iterdir() if p.is_dir() and p.name.isdecimal()} == set(eligible)
+    for number, mark in eligible.items():
+        assert f']({number}/PR.md)' in index
+        header = (directory / number / 'PR.md').read_text().split('\n\n')[1]
+        assert mark in header
+        if mark == '⚠️':
+            assert 'HOLD' in header
+
+
 def test_off_axis_clock_receipt_is_attributed_to_the_published_record_dust():
     receipt = 'model/candidate_laws/interval_echo/openwave/row_27_metric/dust_exterior/dust-clocks.json'
     for candidate in ('reciprocal_seam', 'interval_echo', 'interval_echo_published_records'):

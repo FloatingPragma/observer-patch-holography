@@ -6,6 +6,11 @@ An experiment ends in one of four ways. The link holds on its construction and d
 
 | Experiment | Rows | Outcome | Record |
 | --- | --- | --- | --- |
+| Where was the neutral partner produced? | 04, 09, 14, 29 | Quiet receivers identify 463 of 481 contacts in the Level 202 replay. Nine additional binary readings complete the comparison. | [Witnesses](../row_09/quiet_witness/README.md) |
+| What can a second observer recover? | 02, 03, 04, 09, 30 | Earlier reports resolve all 27 load patterns. At equal load, one terminal sender bit permits phase recovery above the classical relay bound. | [Guarded loads](released_carrier/README.md) · [Equal loads](same_load_signal/README.md) |
+| What would force the charge ratio? | 01, 08, 12, 13, 14 | The one-third argument now bounds copies conditionally. Identifying detector labels with chiral species remains open. | [Multiplicity](collective_charge/README.md) |
+| Does a second receiver read the same gain? | 20, 23, 29, 31 | Two waits and one phase fix a conversion on the calibrated test. Two new noise preparations predict the same gain. | [Visibility](visibility_calibration/README.md) · [Second receiver](../row_23/noise_control/README.md) |
+| Can a split retain its exchange signal? | 13, 14 | A score above seven is excluded for the specified disjoint moves at low peak field work, including perfect erasure. | [Coherent split](../row_13/coherent_exit/README.md) |
 | Which records accompany a change in area? | 19, 26 | A fifth load report removes a vacancy ambiguity. A compensated preparation moves the marked area at fixed accepted mean work with zero entropy slope in the complete load record. | [Five updates](enclosing_survey/SLOPES.md) |
 | Can light distinguish two nearly equal rotation errors? | 19, 26, 27 | Two conditional information prices and stress choices differ on light. A pulse relay distinguishes propagation senses. | [Prices, orbits and shear](enclosing_survey/PRICES.md) · [Moving receivers](../row_26/free_attraction/doppler/README.md) |
 | The mass inside two radii | 19, 26 | Two properly calibrated windows remove the internal second moment. The seven-owner source has different information prices across apertures. | [Enclosing mass](modular_monopole/README.md) |

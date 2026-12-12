@@ -1,22 +1,29 @@
 {
-  "schema": "oph.openwave13.retrospective-reproduction.v1",
-  "kind": "known-result offline reproduction; not the prospective confirmatory run",
-  "completed_utc": "2026-12-08T06:38:57.300160+00:00",
-  "python": "3.12.16",
-  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
-  "command": "python3 -I -B headline.py",
-  "clean_copy": true,
-  "network_or_external_imports": false,
-  "elapsed_seconds": 3.469218,
+  "row": 13,
+  "source_commit": "610208373a89abb7a8dcf758ae0a5dce16d01fe1",
+  "environment": "Python 3.13.7",
+  "command": "python3 -I -B openwave/13/headline.py",
   "exit_code": 0,
-  "stdout": "OW13 exact headline passed: 291060 uniform classes; complete native selector; both binding witnesses; exchange-only and dephasing controls.\n",
-  "stderr": "",
-  "confirmatory_run_executed": false,
-  "upstream_registration": null,
-  "implementation_integrity_control": {
-    "mutation": "Erase both signed currents on the red-vacancy native exchange pair, preserving its stock swap",
-    "exit_code": 1,
-    "last_error": "ValueError: Different native current law",
-    "scope": "Check of faithful implementation and nonzero failure exit; not credited as a dynamical binding experiment."
+  "seconds": 0.202,
+  "stdout": [
+    "neutral: S >= 7.9999995877, gap > 0.01302639, blocked (fixed/mobile) 11/81 and 6/81",
+    "positive: S >= 7.9999997669, gap > 0.00412763, blocked (fixed/mobile) 0/81 and 0/81"
+  ],
+  "scope": "Recorded residuals, work and placement floors, path identities, price inequalities and blocked counts",
+  "additional_replays": {
+    "model_python": "3.12.6",
+    "contrast_floor.audit": "PASS",
+    "unconditional_breakup.measure": "PASS",
+    "unconditional_breakup.test_breakup": "5 passed",
+    "contrast_floor/Score.lean": "PASS with warnings as errors"
+  },
+  "mutation_replay": {
+    "command": "python3 -I -B openwave/13/test_checks.py",
+    "expected_rejections": [
+      "no separation margin",
+      "first move under budget",
+      "invalid final addresses"
+    ],
+    "passed": 3
   }
 }

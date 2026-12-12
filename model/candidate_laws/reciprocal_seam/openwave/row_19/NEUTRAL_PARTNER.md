@@ -74,4 +74,4 @@ python3 -B -m model.candidate_laws.reciprocal_seam.openwave.row_19.neutral_partn
 (cd Lean && lake env lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam/openwave/row_19/NeutralSingle.lean)
 ```
 
-The replay [`neutral_partner.py`](neutral_partner.py) reads the kernel, the Row 9 camera and the full native arrays, and the [independent review](submission_preparation/REVIEW.md) rebuilt the counts with its own reader. The [row 19 packet](../../../../../openwave/19/README.md) documents the particle-free route, which is tracked apart from this clause.
+The replay [`neutral_partner.py`](neutral_partner.py) reads the kernel, the Row 9 camera and the full native arrays, and the [independent review](submission_preparation/REVIEW.md) rebuilt the counts with its own reader. The [row 19 packet](submission_preparation/archived_packet/README.md) documents the particle-free route, which is tracked apart from this clause.

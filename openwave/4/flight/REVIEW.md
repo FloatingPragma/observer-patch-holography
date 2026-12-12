@@ -2,7 +2,7 @@
 
 **Demonstrated locally for a prepared radiative packet. Expected ⚠️.** The [independent scientific review](https://github.com/FloatingPragma/observer-patch-holography/blob/610208373a89abb7a8dcf758ae0a5dce16d01fe1/model/candidate_laws/reciprocal_seam/openwave/row_04/quantum_flight/AUDIT.md) covered the research run, including unequal-arm oscillators, confidence intervals, the changed first step and the limited Lean claims. The [source inventory](SOURCE_INPUTS.json) binds that work to `610208373a89abb7a8dcf758ae0a5dce16d01fe1`. The reviewer of those original results prepared this packet. That earlier audit cannot attest to the subsequent draft or its standalone replay.
 
-The preparer independently reconstructed all Level 1 launches and counts and ran seven integrity mutations. [Replay receipt](RECEIPT.json) · [Checklist](CHECKLIST.md) · [Manifest](MANIFEST.sha256) · [Machine record](REVIEW.json). Historical reviews in the parent directory apply to the earlier material readings alone.
+The preparer independently reconstructed all Level 1 launches and counts and ran seven integrity mutations. [Replay receipt](RECEIPT.json) · [Checklist](CHECKLIST.md) · [Manifest](MANIFEST.sha256) · [Machine record](REVIEW.json). The [charged-stock reviews](../README.md#separate-material-test) apply only to the material readings.
 
 ## Packet check on 12 December 2026
 

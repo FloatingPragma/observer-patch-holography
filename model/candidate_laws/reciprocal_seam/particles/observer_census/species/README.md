@@ -1,5 +1,7 @@
 # How many particle assignments do the readings distinguish?
 
+For the [charged-lepton bookmark](../../../openwave/row_02/catalogue_balance/README.md), the held sign identifies an input on the terminal copy itself. A vacancy probe on a replica resolves a negative single at the second receiver. This extends the two-hop control design. Counting that design once retains 2/5 on the published checklist. The receiver can distinguish one arrival from two with identical final electric changes. Neither observation distinguishes generations.
+
 The Level 202 receiver comparisons distinguish several signals. **No registered lead passes the species discriminator** in this radius-7,904 ranking. The number of freely propagating particle species is undetermined. Counting repetitions, structural classes, colour labels or confined frequencies would answer different questions.
 
 [Count audit](readings.json) · [Independent reader](measure.py) · [Collider ranking](https://ldc.floatingpragma.ai/standard-model.html) · [Target register](../../standard_model/README.md) · [Scoring questions](https://github.com/muellerberndt/large-defect-collider/blob/3740a9a/science/electric_catalogue/RANKING.md)

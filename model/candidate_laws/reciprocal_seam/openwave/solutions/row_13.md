@@ -42,7 +42,7 @@ exact tests of the [colour-endpoint premise](../premises/fractional_endpoints/RE
 [class of a held reference](../experiments/held_reference_class/README.md), which moved one stock at a time and read no
 assembly of three, leave the row not yet shown. On the continuous contrast and exchange generator, commissioned beside
 the registered services, links 10 to 12 give a binding bound that does not read colour
-([independent audit of 8 December 2026](../../../../../openwave/13/AUDIT.md)).
+([independent audit of 8 December 2026](../row_13/submission_preparation/contrast_exchange/AUDIT.md)).
 
 ## The observation
 
@@ -132,7 +132,7 @@ their own journals, under the law's own process, find the same composite.
     colour, at coupling 8 the lowest level is 84.924 with quadratic Casimir 18, the value of the all-red level, and the
     lowest singlet level is 89.805, which is 4.88 exchange units higher
     ([colour sector](../row_13/COLOUR_SECTOR.md), [receipt](../row_13/colour-sector.json),
-    [audit](../../../../../openwave/13/AUDIT.md)). Bears on link 7. No Lean module.
+    [audit](../row_13/submission_preparation/contrast_exchange/AUDIT.md)). Bears on link 7. No Lean module.
 
 With links 5 to 9 discharged, observers would record a composite whose resolving readers return three quark-like
 constituents, whose cut reads +1 or 0, and whose singlet sector lies below every breakup at equal inventory.
@@ -191,4 +191,4 @@ equal-inventory energy comparison on one reference, and "persistent" as later re
 
 ## Answer to OpenWave
 
-**Partial, expected ⚠️.** Two charged and neutral three-tag singlets have mean energies below every partition threshold on the commissioned material generator, with positive connected-occupation bounds throughout its exposure. The all-red source also binds. The specified source and coupling therefore matter to that inference. On the separate eight-owner energy lines a joint observer actually resolves three regional charges and their colour parities. The best weak-position-dependent matching succeeds at most 49.7781% on the neutral line and 51.8864% on the charged line. An electric-only breakup comparison on a prepared neutral group admits two neutral singlet fragments at zero added field work. Together these results leave open a common preparation where the law’s own dynamics sustain a three-quark bound composite and a resolving measurement identifies its three constituents. A colour-singlet scattering or other inclusive response which resolves three net valence constituents could decide the identification without selecting a fixed microscopic pairing. This row can be addressed independently of spectroscopy for all six flavours. [Same-source tests and exact gap identity](../row_13/joint_constituents/README.md) · [Binding result](../row_13/BINDING_BRIDGE.md) · [Independent audit](../../../../../openwave/13/AUDIT.md)
+**Partial, expected ⚠️.** Two charged and neutral three-tag singlets have mean energies below every partition threshold on the commissioned material generator, with positive connected-occupation bounds throughout its exposure. The all-red source also binds. The specified source and coupling therefore matter to that inference. On the separate eight-owner energy lines a joint observer actually resolves three regional charges and their colour parities. The best weak-position-dependent matching succeeds at most 49.7781% on the neutral line and 51.8864% on the charged line. An electric-only breakup comparison on a prepared neutral group admits two neutral singlet fragments at zero added field work. Together these results leave open a common preparation where the law’s own dynamics sustain a three-quark bound composite and a resolving measurement identifies its three constituents. A colour-singlet scattering or other inclusive response which resolves three net valence constituents could decide the identification without selecting a fixed microscopic pairing. This row can be addressed independently of spectroscopy for all six flavours. [Same-source tests and exact gap identity](../row_13/joint_constituents/README.md) · [Binding result](../row_13/BINDING_BRIDGE.md) · [Independent audit](../row_13/submission_preparation/contrast_exchange/AUDIT.md)

@@ -148,7 +148,7 @@ preparer's journal order, and no duration enters.
     Σ_p H_p = diag(4, 4, 4, −6, −6) and Σ_p w_{p,z} H_p = diag(0, 0, 0, −2, 2); the colour-invariant electric
     direction lies in their span, and the weak calibration (0, −e) gives diag(1/3, 1/3, 1/3, 0, −1), the generator of
     link 3 ([exact reconstruction](../row_12/unified_character_check/source-ancestry.json), recomputed by the
-    [independent audit of 8 December 2026](../../../../../openwave/12/AUDIT.md)).
+    [independent audit of 8 December 2026](../row_12/submission_preparation/archived_packet/AUDIT.md)).
     **Declared**: the trace-free equal-rank response H_p = P_p − Q_p on the three-plus-two code
     ([specification](../../SPEC.md#material-repair-and-booked-measurements), step 4), fixed by the cell before any
     count. The third turns on it: a response P − 2Q gives 1/6, an n-plus-two code gives 1/n, and H_p + λI gives

@@ -1,39 +1,40 @@
 {
-  "schema": "oph.openwave13.source-inputs.v1",
-  "integration_base": "b9a1a5f7feaaf03cb658448feadc738e427e72f1",
-  "package_publication_commit": null,
-  "role": "Exact source and review ancestry, not extra offline execution inputs. The new packet is bound by its own manifest; publication metadata awaits the real commit.",
-  "files": {
-    "model/candidate_laws/reciprocal_seam/openwave/row_13/BINDING_PREPARATION.md": "4fbd61076fe6cab64a86d85e4c799285957d90048d2b1d7cf17570eb6dd2b62d",
-    "model/candidate_laws/reciprocal_seam/openwave/row_13/BINDING_BRIDGE.md": "b4d2d07d574c967db82a077c2f0dfba2de13026aa03cb41f6cc229f2d2f7d749",
-    "model/candidate_laws/reciprocal_seam/openwave/row_13/binding_bridge.py": "cd8c38376f0530be743dec9221df6e9aeaa4821a8fe76764a57f17bb188a6e0a",
-    "model/candidate_laws/reciprocal_seam/openwave/row_13/binding_preparation.py": "6eb075fa73738100d15e80ded6332bfb22883553e2102bde7385b761667ec171",
-    "model/candidate_laws/reciprocal_seam/openwave/row_13/binding_occupations.py": "6a8ad2a8486eaf5e3bcd62138c443b1953b82027c5b4ecdc5931c900dcdf30fe",
-    "model/candidate_laws/reciprocal_seam/openwave/row_13/binding-preparation.json": "ad2e8622727c5dac5d049631b706a9a93668b21b442369d9046695769170912a",
-    "model/candidate_laws/reciprocal_seam/openwave/row_13/binding-occupations.json": "f73394e72a9a1b7732c25140333f18d4e1285d0adc2d43e8d185a454d649750d",
-    "model/candidate_laws/reciprocal_seam/openwave/row_13/binding-bridge.json": "eb11c908c24f8ea0105e02ac1b16ac09548e06b01373479e766d22fdea7fe932",
-    "model/candidate_laws/reciprocal_seam/openwave/row_13/binding-ancestry.json": "2bc62148523084f6b24dbd1d0046c95dcad1787b1a2ca00a2f68a1e85404819d",
-    "model/candidate_laws/reciprocal_seam/openwave/row_13/BindingBridge.lean": "7a3d673fa7a763a5c74148deb220974e009ed5dc8cc05e032597897b3dd274ce",
-    "model/candidate_laws/reciprocal_seam/openwave/row_13/acquire_binding_bridge.mjs": "bc3ca9832ea4911d9322e85aab3e09fbc32d2c56ef91b4a5cb6e458f2c94907a",
-    "model/candidate_laws/reciprocal_seam/openwave/row_13/ldc-binding-bridge.json": "e99cae00df62186567ee5f9aaa68f2533af92a73b63f3828a36c913aeafd8109",
-    "model/candidate_laws/reciprocal_seam/openwave/row_13/PAIRING.md": "200241b17c116f3ba5fef5c7f133f0d7f9e4c95d7c2b6df70eeec864b13450d1",
-    "model/candidate_laws/reciprocal_seam/openwave/row_13/pairing_readout.py": "d3aeef786aff5de2f5bc9da3c95e3cd32edc6919dc9fd3baaaa1a7ded9146f63",
-    "model/candidate_laws/reciprocal_seam/openwave/row_13/pairing-readout.json": "20bf0f3508b85204454afab11c3415b9dfc09ce733513c54d3eb3798ededbd83",
-    "model/candidate_laws/reciprocal_seam/openwave/row_13/TAGGED_COMPOSITES.md": "54ae7593ac4e252ff17b200c2c2e588c880da65e300af488aa13f80159d02f70",
-    "model/candidate_laws/reciprocal_seam/openwave/row_13/tagged-composites.json": "918cc601b333f6f44738d0f2bd23b674828c5a0564ad963e88d7e436146d87f0",
-    "model/candidate_laws/reciprocal_seam/openwave/row_13/independent_review/REVIEW.md": "fa8323cd40b0b3dc29d287e6c0c000c114f713cc97a117e48a11c50d82d17442",
-    "model/candidate_laws/reciprocal_seam/openwave/row_13/independent_review/REVIEW.json": "6de4675dd1e50b43fb85a64a876ff5cf03e564cd5230592bf6140a9656ccdd57",
-    "model/candidate_laws/reciprocal_seam/SPEC.md": "a3eee7e694787832df84943aa197bb61171c6bb86255f68c873bd8aeea579b5b",
-    "model/candidate_laws/reciprocal_seam/electric.py": "990a421bad592d30eed5459e770b384b2e7720faafda13c3e87ad98f4c3de76d",
-    "model/experiments/joined_seam/replay.py": "d777cf61d5647650e452575ffcd6a68ab5aa636987ebf69145db801bc0566806",
-    "model/candidate_laws/contrast_memory_spherical_v1/law.py": "218a99ebc1e921065a818b77f00608818fdacf80782406466787b2891b1d017f",
-    "Lean/lean-toolchain": "7dc000621e0046d1aada809e2b7177e64454645cf4c741e9daaf79c99ec2e7a2",
-    "Lean/lake-manifest.json": "65c7120947e5a3ad487de7311a46f792f62dd92718e220f82fefbda2d7d3f59d"
-  },
-  "integration_parent_at_package_preparation": "8c75dd3273f23d10492b805878f27eda9b87b2d2",
-  "illustrated_explanation": {
-    "path": "openwave/13/explanation.html",
-    "sha256": "ece182cf701cb1baebc4429774c58e937772eb900186c9fdafc1be841573e7a1",
-    "publication_status": "UNPUBLISHED package illustration; no deployed page or Atlas tab is claimed."
-  }
+  "commit": "610208373a89abb7a8dcf758ae0a5dce16d01fe1",
+  "inputs": [
+    {
+      "package": "data/contrast.json",
+      "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/contrast_floor/readings.json",
+      "sha256": "82b430d0c5fd81bad16dfae0df515a27ea8430589d64fc4933b483a057a174f8"
+    },
+    {
+      "package": "data/release.json",
+      "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/readings.json",
+      "sha256": "6f67da46389c848ec5e7e374aadac30f02a70807f5e11353c4503a25e9ccd8c0"
+    },
+    {
+      "package": "data/feedback.json",
+      "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/uniform_release/feedback.json",
+      "sha256": "13c1f5f510e0dfe7a8c2984bd6269a386430c9f658ff2591426236791e1588c9"
+    },
+    {
+      "package": "data/breakup.json",
+      "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/unconditional_breakup/receipt.json",
+      "sha256": "1c67c57f39b674a50b31d582c60963d7085cdfa6ceb5604110f71f4a735fc6a8"
+    },
+    {
+      "package": "data/neutral.json",
+      "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/neutral_floor/readings.json",
+      "sha256": "1da1071b9682de70a1305838d754b476b49aa23ab3bc88ec3ee719e1dcbc63ae"
+    },
+    {
+      "package": "data/positive.json",
+      "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/charged_floor/readings.json",
+      "sha256": "92090be8c3aaca61a366eda2b460d4098852952ed248efa6b26fa1ea7b8cf9c3"
+    },
+    {
+      "package": "Score.lean",
+      "source": "model/candidate_laws/reciprocal_seam/openwave/row_13/contrast_floor/Score.lean",
+      "sha256": "cdddca94ab6f05b5329aa9a980478d0ea7cde6aff0c2250d80a081187c4a5171"
+    }
+  ]
 }

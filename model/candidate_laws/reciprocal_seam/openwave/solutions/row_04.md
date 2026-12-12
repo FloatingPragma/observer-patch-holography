@@ -32,7 +32,7 @@ or under the continuous contrast and exchange generator H = Σ[8(n_a − n_b)² 
 registered services. The coherent-pair identification, a lifetime in proper time and the prospective platform run are
 separate. [Dated rule sources, proof and controls](../row_04/QUIET_SELECTOR.md) ·
 [Complete local state](../row_04/full_local_state/README.md) ·
-[Independent audit of 8 December 2026](../../../../../openwave/4/charged_single/AUDIT.md)
+[Independent audit of 8 December 2026](../row_04/submission_preparation/charged_stock/charged_single/AUDIT.md)
 
 ## The observation on the charged single
 
@@ -209,7 +209,7 @@ reported. The same meter reads acceptance 1 at the original owner under the regi
 the inserted full exchange with a distinct peer, so it separates the outcomes. The alternative is the narrowed scope
 with the verdict `declared`. For link 15: a dated record that fixes the addressed charge among the protected readings
 without the row 04 target, or a proof that the protected readings contain every calibrated observable.
-[Open items and smallest steps](../../../../../openwave/4/charged_single/AUDIT.md#what-would-show-it)
+[Open items and smallest steps](../row_04/submission_preparation/charged_stock/charged_single/AUDIT.md#what-would-show-it)
 
 ## The challenge
 

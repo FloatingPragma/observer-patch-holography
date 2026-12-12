@@ -5,7 +5,7 @@
 | Source | Revision and meaning |
 | --- | --- |
 | Accepted OpenWave M10 pin | Interval Echo `09f062f77f7f540f2783f128ae6314c5d8b818ea`. [Canonical pin record](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m10_oph/research/m10_theory_canonical.md#1-specification-of-record-and-the-pin) |
-| Proposed Reciprocal Seam pin | `161baf823dbdb809627b254cf5c2020964460dc2`, which adopts the electric seams. [Re-pin draft](../../../../../../openwave/PR_Repin_Reciprocal_Seam/PR.md) |
+| Proposed Reciprocal Seam pin | `161baf823dbdb809627b254cf5c2020964460dc2`, which adopts the electric seams. [Re-pin draft](../../submission_preparation/repin/PR.md) |
 | Level 202 fixture | Original versioned v3 material source `97abf81d868bea3e3a4753302094804e4798afdd` and the historical radius-3000 material certificate. The archive fixes the booking. The later electric replay supplies the signed enclosing measurements. [Simulation data](../../../../../../docs/research/LSS202_DATA.md) |
 | Finite result | `047a2e7ace6927210652b8a63a3d618319c0081c` plus the pinned lepton-cut receipt in this packet. [Lean and raw replay](../CHARGE_SECTOR.md) · [Lepton cuts](../LEPTON_CUT.md) |
 
