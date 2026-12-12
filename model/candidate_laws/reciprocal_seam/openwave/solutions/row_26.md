@@ -1,6 +1,12 @@
 # Row 26 · Newton limit
 
-**Partial on Reciprocal Seam · Expected 🚧.** Light and an independent spatial survey predict a static shell’s release. Three disk groups rule out an exact empty exterior from fixed gains on their raw entropy readings. Proper calibration and unfitted attraction between masses remain open. Establish a common inverse-square acceleration of freely moving masses independent of the marker controls. Derive G without fitting.
+**Partial on Reciprocal Seam · Expected 🚧.** A colour clock predicts nine inward releases in standing radiation. A marked sender can also produce inward motion, but the strength scaled by range squared varies 2.8-fold. Attraction between free masses and an unfitted G remain open. Establish a common inverse-square acceleration of freely moving masses independent of the marker controls. Derive G without fitting.
+
+The [clock comparison](../row_27/phase_source/stationary/radiation/optical_mass/gateway/NOTE.md) predicts the initial motion from local records. In the [reversed experiment](../row_27/phase_source/stationary/radiation/optical_mass/gateway/active/mixed/INDEPENDENT.md) one selected mixture puts more work into the field. The [time window](../row_27/phase_source/stationary/radiation/optical_mass/gateway/active/ASYMPTOTICS.md) matters. A sum over lags and a single random lag have different range laws. On the standing source [entropy and pressure](../row_26/vacuum_release/retarded/cold/region/disk/causal/shell/optical/standing/NOTE.md) miss a common optical normalization by over 21% on at least one band. The [four-stock clock](../row_26/vacuum_release/retarded/dispersion/translate/mobile/balanced/standard/NOTE.md) measures an initial rate on a different probe.
+
+### Light and spatial surveys
+
+Light and an independent spatial survey predict a static shell’s release. Three disk groups rule out an exact empty exterior from fixed gains on their raw entropy readings. Proper calibration and unfitted attraction between masses remain open.
 
 The [three-cut experiment](../row_26/vacuum_release/retarded/cold/region/disk/causal/shell/optical/NOTE.md) tests the spatial premise independently of light. For a moving source the [phase stress](../row_26/vacuum_release/retarded/cold/region/disk/causal/shell/stress/NOTE.md) at cut 16 has absolute first moment below 7.4 × 10⁻⁹ of phase work in the tested family. A [weighted inward sign](../row_26/vacuum_release/retarded/cold/region/disk/causal/shell/stress/pooled/NOTE.md) needs proper surveys and calibrated moving comparisons. A [bound neutral pair](../row_26/inertial_transfer/NOTE.md) accelerates at less than 2/19 of the single’s rate in a supplied material gradient. The contact rate alone cannot supply a universal lapse.
 

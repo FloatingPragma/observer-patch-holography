@@ -1,6 +1,12 @@
 # Can a switched source delay or deflect another observer’s signal?
 
-**Partial on Reciprocal Seam · Expected 🚧.** The cold optical response would give the delay and bend of one weak spherical mass under a static continuation. Light alone leaves the clock rate undetermined. A common source, proper clocks and spatial survey remain open. Separate material timing and scattering from a gravitational delay or clock shift and light bending on one measured geometry.
+**Partial on Reciprocal Seam · Expected 🚧.** Local clocks predict later arrival and inward bending in sixteen trials in standing radiation. With a marked sender and independent timing the flash can arrive later by paired counts and earlier on the receiving hand. The gravitational interpretation remains open. Separate material timing and scattering from a gravitational delay or clock shift and light bending on one measured geometry.
+
+The [plane flash](../row_27/phase_source/stationary/radiation/optical_mass/beam/NOTE.md) gives four ranges and four ordinary filters for the [clock survey](../row_27/phase_source/stationary/radiation/optical_mass/gateway/NOTE.md). At 64 pitches, changing the clock exposure reverses the delay without changing the transmitted signal. [Independent encounters](../row_27/phase_source/stationary/radiation/optical_mass/gateway/active/mixed/INDEPENDENT.md) measure the clock and motion with the same marked sender. The [transfer theorem](../row_27/phase_source/stationary/radiation/optical_mass/gateway/active/mixed/TRANSFER.md) restricts an exact constant ratio between optical response and clock loss for these pulses.
+
+### Light and spatial surveys
+
+The cold optical response would give the delay and bend of one weak spherical mass under a static continuation. Light alone leaves the clock rate undetermined. A common source, proper clocks and spatial survey remain open.
 
 The [packet comparison](../row_27/phase_source/stationary/medium/autonomous/flight/recoil/NOTE.md) gives a common first-order optical coefficient but opposite drift signs on rotating a pair of separating waves. In the separate [standing bath](../row_27/phase_source/stationary/radiation/optical_mass/NOTE.md), all 15 delays are positive. Changing the filter can reverse the turn, and marks sent eight counts apart remain eight apart. [One independent spatial interval](../row_26/vacuum_release/retarded/cold/region/disk/causal/shell/optical/NOTE.md) would separate the optical and release coefficients in a static spherical reconstruction.
 
