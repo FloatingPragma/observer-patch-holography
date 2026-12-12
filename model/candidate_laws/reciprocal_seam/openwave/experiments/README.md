@@ -1,5 +1,17 @@
 # Minimal experiments named by the row solutions
 
+## Following a packet and moving the three groups
+
+[Calibrated observer comparisons](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
+
+* [04 · Which end sent the packet?](../row_04/source_resolve/README.md) Three contacts give the same radiation count. With the balancing charges fixed, observers 52 and 56 use three yes-or-no readings and one scheduled exchange to identify all six launch directions. On successful trials the packet test gives at least 96.45% probability of just the predicted quantum. Changing the balancing charges can make two launches indistinguishable again.
+
+* [13 and 14 · Can all nine move together below the separation price?](../row_13/common_motion/README.md) A controller moves all nine stocks in each preparation and retains the joint signal above 7.999999 of eight. With a mean increase of 1/150 in final field work, some splits fit but a population made entirely of splits does not. The controller uses millions of exchanges. On the connected routes, mean transverse work after the first correction exceeds 572,000 units. Mean final field work is below 0.6. This test leaves free motion and binding without the signal open.
+
+* [14 · What does a round trip reveal about the three groups?](../row_14/common_response/README.md) After a scheduled round trip subtract every change that just one group can explain. Across all 20,128 paths the remaining work varies more for the neutral nine than for the positive nine. Seven yes-or-no probabilities predict an eighth of 0.779448. Independent contributions would give 0.895287. The controller sets the movement. The free recoil and rest masses remain unknown.
+
+* [23 · What changes when one pair reads a record later?](../row_23/scale_response/README.md) Stagger two readings by one record. At six records the measured phase in the simulation changes from −0.017861 radians to +0.017861 when the order reverses. Reading together hides the effect. Both pair comparisons recover one relative strength across 26 frequencies. The detector catches a deliberately increasing strength. A change confined to stationary prices could escape this test.
+
 ## What one contact, a move of the nine and the lowest charge report can tell us
 
 [Calibrated observer comparisons](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)

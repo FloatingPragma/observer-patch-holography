@@ -1,5 +1,7 @@
 # Can moving a reference change which group looks heavier?
 
+**[What does a round trip reveal about the three groups?](../common_response/README.md)** After a scheduled round trip subtract every change that just one group can explain. Across all 20,128 paths the remaining work varies more for the neutral nine than for the positive nine. Seven yes-or-no probabilities predict an eighth of 0.779448. Independent contributions would give 0.895287. The controller sets the movement. The free recoil and rest masses remain unknown.
+
 **One enrolled exchange of the reference changes the sign for the same nine.** Their signed charge records, the return holder, the work of the whole preparation and the response to moving it all stay fixed. This happens even with a single linear electric calibration, squared fields, positive assigned prices on the tested charged bodies and no arbitrary fee per charge.
 
 **One extra calibration also excludes the old large fee** if the same additive prescription extends to every positive test source at the two earlier ports. A separate four-placement comparison identifies a measurable part of the response that *no* common choice of reference can remove.

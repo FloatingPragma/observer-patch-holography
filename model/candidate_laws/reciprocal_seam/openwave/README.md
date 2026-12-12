@@ -1,5 +1,7 @@
 # Reciprocal Seam OpenWave research
 
+[04 · Which end sent the packet?](row_04/source_resolve/README.md) · [13 and 14 · Can all nine move together below the separation price?](row_13/common_motion/README.md) · [14 · What does a round trip reveal about the three groups?](row_14/common_response/README.md) · [23 · What changes when one pair reads a record later?](row_23/scale_response/README.md)
+
 [04 · Can one distant contact count the travelling packet?](row_04/local_flight/README.md) · [13 and 14 · Can the nine keep their joint signal elsewhere?](row_13/intact_release/README.md) · [14 · Can the standard change which group looks heavier?](row_14/recoil_reference/README.md) · [23 · Why does the lowest work reading jump?](row_23/charged_edge/README.md)
 
 [04 · Can two launches check each other?](row_04/paired_receiver/README.md) · [13 and 14 · Who can pay the first charge transfer?](row_13/radiation_exchange/README.md) · [14 · Does the outside partner always cost the same?](row_14/equal_return/README.md) · [23 · Can three openings stay linked when two local signals fade?](row_23/three_openings/README.md)

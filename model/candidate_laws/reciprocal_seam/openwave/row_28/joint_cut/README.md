@@ -1,5 +1,7 @@
 # How much of a strict write does the electric field reveal?
 
+[Keeping the outer comparison fixed](../complement_area/README.md) changes the signs of the area variation test on these same two homes. Both protocols have a stationary point.
+
 Two neighbouring Level 202 homes can compare their settled charges
 with all three absolute electric readings on their boundary. On the
 declared vacuum preparation, the mean entropy left inside after that

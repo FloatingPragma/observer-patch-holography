@@ -1,5 +1,10 @@
 # Reciprocal Seam OpenWave row programme
 
+## Can the same source pay for motion while the observers follow it?
+
+1. **13 and 14.** Measure the largest temporary debit to an identified finite store while moving the [same nine](row_13/common_motion/README.md). Compare intact and separated outcomes with the same store and include every failure. The [mixed limits](row_13/common_motion/MIXED.md) allow many splits at fixed mean final work. Look for a release trigger and compare the free response with the [joint work signal](row_14/common_response/README.md) on the same preparation. Only a separate recoil calibration could convert this response into a mass comparison.
+2. **04 and 23.** Break the [exact source ambiguity](row_04/source_resolve/README.md) with an independent report from a compensator before drawing conclusions about an unknown launch. Compare [ordered readings](row_23/scale_response/README.md) with a stationary price on the same charge pattern. Require an independently identified threshold and check that a change survives both clock and detector calibration.
+
 ## Which comparisons could distinguish binding from pinning?
 
 1. **13 and 14.** The [relocation bound](row_13/intact_release/README.md) limits any different nine even when connected. Compare translation of the same identified group and relative separation on a shared, independently calibrated work supply. Preserve all terminal comparisons on both routes. Check whether the [two standards](row_14/recoil_reference/README.md) predict different recoil on the same held preparation. Repeating the six permission tests with ordinary quiet services cannot start a transfer.
