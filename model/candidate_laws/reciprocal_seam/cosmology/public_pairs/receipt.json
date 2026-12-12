@@ -1,0 +1,110 @@
+{
+  "prefixes_checked": 7905,
+  "prefixes": [
+    {
+      "version": 1976,
+      "origins": 5684613,
+      "complete": 244179,
+      "complete_moved": 122163,
+      "single_endpoint": 259,
+      "single_moved": 129,
+      "net_thirds": 51,
+      "weighted_thirds": 733365,
+      "centered_load_sum": -367,
+      "load_covariance_thirds": "81743063362/633624018819",
+      "moved_fraction": "40721/81393",
+      "paired_covariance_e_squared": "-1656204512/6624820449"
+    },
+    {
+      "version": 3952,
+      "origins": 22768107,
+      "complete": 975937,
+      "complete_moved": 487847,
+      "single_endpoint": 493,
+      "single_moved": 245,
+      "net_thirds": 3,
+      "weighted_thirds": 2927817,
+      "centered_load_sum": -536,
+      "load_covariance_thirds": "22220283578009/172795565454483",
+      "moved_fraction": "487847/975937",
+      "paired_covariance_e_squared": "-238113242230/952453027969"
+    },
+    {
+      "version": 7904,
+      "origins": 91149110,
+      "complete": 3908152,
+      "complete_moved": 1951846,
+      "single_endpoint": 981,
+      "single_moved": 515,
+      "net_thirds": 81,
+      "weighted_thirds": 11712621,
+      "centered_load_sum": 9101,
+      "load_covariance_thirds": "1067594979180129/8308160253792100",
+      "moved_fraction": "975923/1954076",
+      "paired_covariance_e_squared": "-954602010219/3818413013776"
+    }
+  ],
+  "version_gaps_complete": {
+    "1": 3908152
+  },
+  "version_gaps_moved": {
+    "1": 1951846
+  },
+  "raw_pair_power_in_e_squared": {
+    "constant": 0,
+    "alternating": 7807384,
+    "endpoints_separate": 3903692
+  },
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_url": "https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/level202-r7904/manifest.json",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "seed": 2026120202,
+  "shot": 0,
+  "native_kernel_sha256": "18e3153e4cdb4ee1e436a6807e6e43aa17cc34e5f7e7bee6fe30abab2518ebc1",
+  "electric_kernel_sha256": "de9c49ec42ac42407e5ae7b99769b1100e94c415451c8d6a29e5190f2e3c27e5",
+  "electric_sha256": "9e51a4802697cf7e60c8750663a84fcc2a8c2ae604e489609bfa94d2c5ec4278",
+  "journal_sha256": "b6fc5d6a7d95bf1db0cae060f200861668378cdd8589829c50295981531f5bee",
+  "observer_0_row": 82550383,
+  "observer_0_offset": 1597151118,
+  "closure_certified": false,
+  "all_strict": 4107926,
+  "earliest_examples": [
+    [
+      {
+        "row": 82550075,
+        "offset": 1597150810,
+        "version": 8,
+        "load": 2,
+        "slot": 1,
+        "change_thirds": 0
+      },
+      {
+        "row": 82550076,
+        "offset": 1597150811,
+        "version": 7,
+        "load": 0,
+        "slot": 1,
+        "change_thirds": 0
+      }
+    ],
+    [
+      {
+        "row": 82550382,
+        "offset": 1597151117,
+        "version": 2,
+        "load": 2,
+        "slot": 0,
+        "change_thirds": 3
+      },
+      {
+        "row": 82550379,
+        "offset": 1597151114,
+        "version": 3,
+        "load": 0,
+        "slot": 2,
+        "change_thirds": -3
+      }
+    ]
+  ]
+}

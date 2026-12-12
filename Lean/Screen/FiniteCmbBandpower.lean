@@ -1,4 +1,7 @@
-import Mathlib
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.LinearAlgebra.Dual.Lemmas
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.FieldSimp
 
 /-!
 # Which finite CMB bandpowers do the measured rows determine?
@@ -9,8 +12,9 @@ is a linear form in those powers. A target may be determined even when the
 whole source spectrum is not. Strictly positive spectra suffice to witness
 failure. The error theorem treats both readout errors and imperfect row span.
 
-This file does not supply a native source, physical time and metric, a
-polarized transport law, or the detector calibration.
+The last two results concern a sum of powers of matched reports and a product
+of conditional sky parameters. The journal variable orders first receipts.
+An astronomical use requires independent clock, source and transport calibrations.
 -/
 
 set_option autoImplicit false
@@ -109,6 +113,52 @@ theorem target_error_budget
     _ ≤ _ := by
       rw [← Finset.mul_sum]
       exact add_le_add_right (mul_le_mul_of_nonneg_left hM hδ) _
+
+/-- Sum the two measured components for one pair before taking its squared norm.
+The argument is a phase per journal version. -/
+noncomputable def pairPower (a b : ℝ) (r s : ℕ) (ω : ℝ) : ℝ :=
+  (a * Real.cos (r * ω) + b * Real.cos (s * ω)) ^ 2 +
+  (a * Real.sin (r * ω) + b * Real.sin (s * ω)) ^ 2
+
+private theorem pairPower_expand (a b : ℝ) (r s : ℕ) (ω : ℝ) :
+    pairPower a b r s ω =
+      a ^ 2 + b ^ 2 + 2 * a * b * Real.cos (r * ω - s * ω) := by
+  unfold pairPower
+  rw [Real.cos_sub]
+  linear_combination a ^ 2 * Real.sin_sq_add_cos_sq (r * ω) +
+                     b ^ 2 * Real.sin_sq_add_cos_sq (s * ω)
+
+omit [Fintype I] in
+/-- Opposite changes first reported one version apart determine the whole
+pair-power curve. No assumption about independence between pairs enters.
+The right hand side uses the sum of the separate endpoint squares. -/
+theorem consecutive_pair_power (pairs : Finset I) (a b : I → ℝ) (r s : I → ℕ)
+    (opposite : ∀ i ∈ pairs, b i = -a i)
+    (consecutive : ∀ i ∈ pairs, r i = s i + 1 ∨ s i = r i + 1) (ω : ℝ) :
+    (∑ i ∈ pairs, pairPower (a i) (b i) (r i) (s i) ω) =
+      (1 - Real.cos ω) * ∑ i ∈ pairs, (a i ^ 2 + b i ^ 2) := by
+  rw [Finset.mul_sum]
+  refine Finset.sum_congr rfl ?_
+  intro i hi
+  have hc : Real.cos (r i * ω - s i * ω) = Real.cos ω := by
+    rcases consecutive i hi with h | h
+    · rw [h, Nat.cast_add, Nat.cast_one, show ((s i : ℝ) + 1) * ω - s i * ω = ω by ring]
+    · rw [h, Nat.cast_add, Nat.cast_one, show (r i : ℝ) * ω - ((r i : ℝ) + 1) * ω = -ω by ring,
+          Real.cos_neg]
+  rw [pairPower_expand, hc, opposite i hi]
+  ring
+
+/-- The two conditional sky formulae imply a product independent of area
+per cell. This is a necessary consequence at the supplied cell count. -/
+theorem shared_area_product {p n tilt curvatureLpSq : ℝ} (hp : 0 < p) (hn : 0 < n)
+    (slope : tilt = 1 - p / 48) (horizon : curvatureLpSq = 12 * Real.pi / (n * p)) :
+    (1 - tilt) * curvatureLpSq = Real.pi / (4 * n) := by
+  rw [slope, horizon]
+  field_simp
+  ring
+
+#print axioms consecutive_pair_power
+#print axioms shared_area_product
 
 #print axioms positive_spectra_hide_direction
 #print axioms determines_iff_row_certificate

@@ -1,0 +1,61 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "reader_sha256": "4e1ef05b2c2e82996c8117d7f602c611afec21796bda5600a2baf62f549e020d",
+  "unit": "e/3",
+  "pairs": [
+    [
+      {
+        "row": 82550075,
+        "offset": 1597150810,
+        "load": 2,
+        "slot": 1,
+        "peer": 82550076,
+        "primary": 0,
+        "charge": [
+          -3,
+          -3
+        ]
+      },
+      {
+        "row": 82550076,
+        "offset": 1597150811,
+        "load": 0,
+        "slot": 1,
+        "peer": 82550075,
+        "primary": 0,
+        "charge": [
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "row": 82550382,
+        "offset": 1597151117,
+        "load": 2,
+        "slot": 0,
+        "peer": 82550379,
+        "primary": 3,
+        "charge": [
+          -3,
+          0
+        ]
+      },
+      {
+        "row": 82550379,
+        "offset": 1597151114,
+        "load": 0,
+        "slot": 2,
+        "peer": 82550382,
+        "primary": -3,
+        "charge": [
+          0,
+          -3
+        ]
+      }
+    ]
+  ]
+}
