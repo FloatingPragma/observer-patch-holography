@@ -1,5 +1,7 @@
 # Row 23 · Running coupling
 
+**[Do different frequency bands need different charge strengths?](../row_23/ordinary_scale/README.md)** Nine ordinary openings give 512 charge patterns. Among trials with no radiation in the selected band, 25 of 28 transfer pairs reverse their apparent association between bands. The waves add before the detector registers silence. Radiation and work comparisons recover unit strength on all 26 measured lines. A weakened source and a lossy detector can agree on silence and disagree on work. Intrinsic running remains open.
+
 **[Does the cheapest active charge change another pair’s price?](../row_23/dynamic_scale/README.md)** Four charge placements attain the lowest stationary field cost for an ordinary opening, 0.202919. At a common time resolution two of the four responses fall below half strength. The extra variation requires reversing the opening coherently. Recording the charge location removes it. The threshold identifies an eligible preparation. Intrinsic running remains open.
 
 **[Can two charge records detect a change in the travelling modes?](../row_23/charge_probe/README.md)** A return test compares empty inputs and random one-quantum inputs. With calibrated lossless propagation it can detect a charge-dependent rotation of any of 26 travelling modes. The calculation finds none. Moving one balancing colour reverses the signs of three stationary beats while the calibrated strength stays fixed. These beats do not locate an intrinsic change of strength.

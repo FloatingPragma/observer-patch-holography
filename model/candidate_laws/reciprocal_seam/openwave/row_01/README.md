@@ -1,5 +1,13 @@
 # Row 1 · Quantized electric charge
 
+**One distant pair can test all three ordinary openings.** At Level 1, observers 52 and 56 get two signals together at their third field comparison. With independent copies of a fixed fair split the first two moments distinguish halves, quarters and wholes. Using [16 appointments](distant_moments/README.md) also tests correlated and varying currents. This is a simulated follow-up on the archived preparation. The archive contains one draw. [Exact endpoint implication](distant_moments/Moments.lean)
+
+[What the material comparison misses](common_shift/README.md) · [How an isolated move could settle it](short_exits/README.md) · [Why balanced turns leave the split free](substrate_geometry/SUPPLIERS.md)
+
+**Can three preparation counts force a whole unit?** On a closed component two absolute balances at loads 80 and 79 exclude equal halves. A third balance with a larger colour count can force zero and whole without a numerical charge table in the inference. The experiment designs supply the balanced stocks. [Count test](closed_hosts/README.md) · [Four source checks and remaining premise](REVIEW_20261213.md)
+
+[Four source signs](substrate_catalogue/README.md) predict the third contact's response. [Material phases](substrate_geometry/README.md) separate previously tied responses. [Staged repairs](substrate_repair/README.md) bound what a common link interaction can explain.
+
 **One link comparison can certify a whole transfer.** On the [Level 1 phase test](original_flag/README.md), observers 1 and 3 get the formation answer with probabilities 1, ½ and 0 after zero, one and two pulses. With just the opening and next reading, an invariant flag can give a drop only if one product is silent and the other takes the whole charge. Asking one extra question lets quarters imitate that drop. The deployed charge assignment still supplies the silent product. [All real splits](original_flag/OriginalFlag.lean) · [Readings](original_flag/readings.json)
 
 **Which direction do the two products remember?** On all 119 corrected Z comparisons the two owners kept opposite signs. A [single material port](port_quotient/README.md) yields a whole and a zero after averaging away colour, yet its predicted signs disagree with the counts. A charge difference as small as 1/361 of the parent along Z gives the same idle sign probabilities as a whole unit. The [original receipts](port_quotient/archive.json) test the direction and leave the amount open.

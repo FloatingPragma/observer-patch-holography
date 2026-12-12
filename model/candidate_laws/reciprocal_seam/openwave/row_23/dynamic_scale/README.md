@@ -1,5 +1,7 @@
 # Does the cheapest active charge change another pair’s price?
 
+**[Do different frequency bands need different charge strengths?](../ordinary_scale/README.md)** Nine ordinary openings give 512 charge patterns. Among trials with no radiation in the selected band, 25 of 28 transfer pairs reverse their apparent association between bands. The waves add before the detector registers silence. Radiation and work comparisons recover unit strength on all 26 measured lines. A weakened source and a lossy detector can agree on silence and disagree on work. Intrinsic running remains open.
+
 **The lowest field work allowing an ordinary strict opening is 0.202918707442 on the Level 1 chart.** Four charge placements attain it. Their independent stationary readings predict which two of four later signals fall below half strength at a common time resolution. A second pair sees that signed signal in its own exchange bill **only when the first pair coherently reverses its opening**. Without the reversal the ordinary opening gives exactly half the change of a sharp transfer, at every delay. The known transfer probability is one half.
 
 [Calculated bills](result.json) · [Producer](study.py) · [Independent checks](test_dynamic.py) · [OW23 chain](../../solutions/row_23.md#the-chain)

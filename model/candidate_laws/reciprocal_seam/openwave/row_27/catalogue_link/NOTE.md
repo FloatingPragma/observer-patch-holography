@@ -2,6 +2,8 @@
 
 **Yes. Two stored counts on face 75 predict which way the pilot changes at face 69.** The first changed contact there faces 72. The original pilot arrived from 147. A single time shift, gain or common temporal filter cannot produce these two histories. A controlled return from the meter on 75 explains both. Reversing that control reverses both the delay and the turn.
 
+On two other patches [the same assisted source](broadcast/NOTE.md) changes a disjoint clock and a pilot. A [four-owner comparison](material/NOTE.md) lets the same stocks evolve through two exposures with no programmed return. A [single strict opening](opening/NOTE.md) changes the remote readings even at zero net field cost.
+
 [Reading and replay](read.py) · [Records](readings.json) · [Independent checks](test_link.py) · [Finite algebra](Taps.lean) · [Photon comparison](../../../particles/observer_census/free_modes/photon/DIRECTION.md) · [Flight clocks](../../../particles/observer_census/free_modes/photon/FLIGHT.md)
 
 ## What the stations do

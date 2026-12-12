@@ -1,5 +1,7 @@
 # Row 4 · Particle stability in free evolution
 
+**[Can one pair follow a signal without choosing the launch?](ordinary_signal/README.md)** After two ordinary openings, holders 52 and 56 compare electric readings from fresh copies. Keeping even the silent trials gives a predicted 1.4776% chance of exactly one travelling quantum. No reversal or launch announcement is needed. A relay that measures and replaces the pulse without knowing its age fails the comparison. A relay told the age can pass. Clock, ground and receiver calibration remain supplied.
+
 **[Can one local kick test how a charge signal travels?](local_input/README.md)** At 52–56 one electric kick per illuminated trial tests whether radiation travels differently for two charge locations. A change invisible on empty input is detected even when all frequencies stay fixed. A delayed check reveals when a change disappears after thirteen records. The test needs calibrated contacts and a trusted reversal. The ordinary response shows no relative rotation.
 
 **[Can one distant pair check the two-copy result?](local_copies/README.md)** At 52–56 two ordinary meters compare repeated launches with the three source reports. The one-quantum signal occurs on about 2.054% of attempts. Comparing unequal ages exposes a stopped signal. An extra quantum leaves every mean unchanged but changes how readings vary together. The reconstruction needs calibrated moments to within one part in a trillion in absolute units.

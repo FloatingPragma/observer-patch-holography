@@ -1,5 +1,7 @@
 # Can ordinary repairs form both charge patterns on the same nine holders?
 
+**[Can three local comparisons select the joint colour signal?](../colour_selection/README.md)** Shuffle three identical coherent pairs among six holders. Three local exchange tests select the joint colour signal on 2/135 of attempts. The same rule works on both preparations used to compare stationary costs. On all eight successful layouts a phase change can leave every exchange frequency unchanged. A second colour setting catches it every time. Independent single colours alone cannot supply the signal. Free binding remains open.
+
 **Yes. No delivery exchanges or selection of a preferred charge outcome are needed.** On the prepared six-colour input, the two eligible repairs leave the same nine together with certainty. The receivers infer three colour pairs, their weak partners and the exterior companion uniquely. The nine have total charge zero on half the copies and +1 on the other half. A distant pair can detect one transfer but cannot infer which total occurred.
 
 The [isolation proof](isolation/README.md) protects the occupied sites and charges against an arbitrary sequence of disjoint local operations with exact field energy conservation, under the conditions below. Actual free waits also preserve colour. A [matched unprotected preparation](control/README.md) can separate at zero work. A controller allowed to extract work can split even the selected positive example.

@@ -1,5 +1,7 @@
 # A thermal comparison one face from the horizon
 
+One [upper bound on the entropy response to a stress change](PULSE.md) could suffice on the static round branch. It requires a positive shell average throughout the patch and the complete calibrated observer algebra.
+
 The [threshold experiment](../clock_transfer/README.md) tests the one-face deficit without resolving individual modes. The c5 comparison and proposed thermal clock assignment give disjoint click rates under the specified conditions.
 
 **An area difference can put a Level 202 prediction in a measurable range.**

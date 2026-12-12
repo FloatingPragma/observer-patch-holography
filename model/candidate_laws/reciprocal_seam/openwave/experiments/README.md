@@ -1,5 +1,19 @@
 # Minimal experiments named by the row solutions
 
+**[Can two contacts at a time verify the joint colour signal?](../row_13/colour_selection/collisions/README.md)** After the three odd reports, ask each of two contacts which colour is missing. The joint signal predicts they always name different colours. Four questions in two calibrated settings suffice at exact precision. Every three-question choice leaves alternatives. All 192 lookalikes from the reference test sometimes name the same colour. Repeating one setting under different names can hide these matches. Ordinary repairs alone preserve every independent colour input. This test checks the supplied preparation.
+
+## Which signals can observers check without reversing the opening?
+
+[All four comparisons and controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
+
+* [04 · Can one pair follow a signal without choosing the launch?](../row_04/ordinary_signal/README.md) After two ordinary openings, holders 52 and 56 compare electric readings from fresh copies. Keeping even the silent trials gives a predicted 1.4776% chance of exactly one travelling quantum. No reversal or launch announcement is needed. A relay that measures and replaces the pulse without knowing its age fails the comparison. A relay told the age can pass. Clock, ground and receiver calibration remain supplied.
+
+* [13 and 14 · Can three local comparisons select the joint colour signal?](../row_13/colour_selection/README.md) Shuffle three identical coherent pairs among six holders. Three local exchange tests select the joint colour signal on 2/135 of attempts. The same rule works on both preparations used to compare stationary costs. On all eight successful layouts a phase change can leave every exchange frequency unchanged. A second colour setting catches it every time. Independent single colours alone cannot supply the signal. Free binding remains open.
+
+* [14 · Can two ordinary openings give the neutral nine a higher stationary price?](../row_14/ordinary_mass/README.md) Two clocks separate stationary field cost from radiation. On one preparation even the cheapest neutral pattern costs 0.018216 more than the dearest positive pattern. Around holder 52 the neutral readings start positive and turn negative in the next shell. Moving one prepared colour from 46 to 69 preserves all shell readings and reverses the mean difference. The price includes a companion. The isolated mass order remains open.
+
+* [23 · Do different frequency bands need different charge strengths?](../row_23/ordinary_scale/README.md) Nine ordinary openings give 512 charge patterns. Among trials with no radiation in the selected band, 25 of 28 transfer pairs reverse their apparent association between bands. The waves add before the detector registers silence. Radiation and work comparisons recover unit strength on all 26 measured lines. A weakened source and a lossy detector can agree on silence and disagree on work. Intrinsic running remains open.
+
 ## What can observers tell from a pulse and the local charges?
 
 [Opening, return and separation controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)

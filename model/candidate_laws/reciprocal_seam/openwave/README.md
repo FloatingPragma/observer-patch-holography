@@ -1,5 +1,7 @@
 # Reciprocal Seam OpenWave research
 
+[04 · Can one pair follow a signal without choosing the launch?](row_04/ordinary_signal/README.md) · [13 and 14 · Can three local comparisons select the joint colour signal?](row_13/colour_selection/README.md) · [14 · Can two ordinary openings give the neutral nine a higher stationary price?](row_14/ordinary_mass/README.md) · [23 · Do different frequency bands need different charge strengths?](row_23/ordinary_scale/README.md)
+
 [04 · Can one local kick test how a charge signal travels?](row_04/local_input/README.md) · [13 and 14 · Can ordinary repairs form both charge patterns on the same nine holders?](row_13/field_tags/README.md) · [14 · Which energy orders survive a distant return?](row_14/sharp_reference/README.md) · [23 · Does the cheapest active charge change another pair’s price?](row_23/dynamic_scale/README.md)
 
 [04 · Can one distant pair check the two-copy result?](row_04/local_copies/README.md) · [13 and 14 · How much work does it take to separate three identified groups?](row_13/sharp_floor/README.md) · [14 · Can the nine be weighed after subtracting their opposite partner?](row_14/opposite_work/README.md) · [23 · Can two charge records detect a change in the travelling modes?](row_23/charge_probe/README.md)

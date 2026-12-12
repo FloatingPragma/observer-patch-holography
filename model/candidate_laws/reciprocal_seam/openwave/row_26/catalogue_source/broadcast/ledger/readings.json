@@ -1,0 +1,215 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "broadcast_sha256": "fde367d6260cf26b9c32cbe1cdf7bdfcb55101a5de960ee8b27327c1324a0cd5",
+  "stock_sha256": "a39c7485db20073033bfe167b6f627423704fd9912a3e115c5586725616348a1",
+  "cases": [
+    {
+      "face": [
+        38077,
+        38078
+      ],
+      "formed": [
+        1360103518,
+        1360103513
+      ],
+      "helper": 1360103515,
+      "omega": 2.3746344747958346,
+      "one_lap": "7/2",
+      "common_pulse": "5/2",
+      "occupied": {
+        "input": 0.017857142857142856,
+        "branches": [
+          {
+            "order": "home",
+            "probability": 0.5250769653408336,
+            "conditional_input": 0.012714287002085415,
+            "retained_odd": 6.6784037592647065,
+            "assisted_pulse": 0.0,
+            "field_gain": 6.665689472262621
+          },
+          {
+            "order": "arrived",
+            "probability": 0.4749230346591664,
+            "conditional_input": 0.02354310657860536,
+            "retained_odd": 7.393158274880165,
+            "assisted_pulse": 2.5,
+            "field_gain": 9.86961516830156
+          }
+        ],
+        "retained_odd": 7.017857142857142,
+        "common": 1.1873075866479161,
+        "field_gain": 8.187307586647917,
+        "field_after": 8.205164729505059
+      },
+      "blank": {
+        "input": 0.0,
+        "branches": [
+          {
+            "order": "home",
+            "probability": 0.5262269102329191,
+            "conditional_input": 0.0,
+            "retained_odd": 6.65112317887891,
+            "assisted_pulse": 0.0,
+            "field_gain": 6.65112317887891
+          },
+          {
+            "order": "arrived",
+            "probability": 0.47377308976708093,
+            "conditional_input": 0.0,
+            "retained_odd": 7.387502742548527,
+            "assisted_pulse": 2.5,
+            "field_gain": 9.887502742548527
+          }
+        ],
+        "retained_odd": 7.0,
+        "common": 1.1844327244177024,
+        "field_gain": 8.184432724417702,
+        "field_after": 8.184432724417702
+      },
+      "occupied_minus_blank": {
+        "confined": 0.017857142857142856,
+        "controller_to_field": 0.002874862230214603,
+        "residual_after_return": 0.020732005087356953,
+        "resolved_electric_after_one": 1.4102344857831209e-05
+      },
+      "outside_seams_with_response": 41,
+      "exterior_electric_per_pulse": "1343/109512",
+      "positive_allocations_after_one": {
+        "1/6": {
+          "per_pulse": {
+            "internal": "10661/4563",
+            "boundary": "205/18252",
+            "disjoint": "1421/18252",
+            "other_faces": "340/4563"
+          },
+          "local_occupied_minus_blank": 0.020543875816714057
+        },
+        "1/12": {
+          "per_pulse": {
+            "internal": "42421/18252",
+            "boundary": "205/36504",
+            "disjoint": "1421/36504",
+            "other_faces": "599/4563"
+          },
+          "local_occupied_minus_blank": 0.02052982597500164
+        }
+      },
+      "no_helper_gain": 9.5,
+      "no_common_loop_gain": 7.0,
+      "fixed_phase_odd_gain": [
+        7.026226910232919,
+        6.973773089767081
+      ],
+      "blank_odd_tail": {
+        "lines": 8,
+        "threshold": 18.997075798366676,
+        "probability": 0.07108824732319802
+      }
+    },
+    {
+      "face": [
+        77348,
+        77458
+      ],
+      "formed": [
+        1360241572,
+        1360241575
+      ],
+      "helper": 1360241573,
+      "omega": 2.23606797749979,
+      "one_lap": "3",
+      "common_pulse": "3",
+      "occupied": {
+        "input": 0.020833333333333332,
+        "branches": [
+          {
+            "order": "home",
+            "probability": 0.532482038280662,
+            "conditional_input": 0.013836803573868805,
+            "retained_odd": 5.647829660284564,
+            "assisted_pulse": 0.0,
+            "field_gain": 5.6339928567106945
+          },
+          {
+            "order": "arrived",
+            "probability": 0.467517961719338,
+            "conditional_input": 0.028802067654277994,
+            "retained_odd": 6.445667826067578,
+            "assisted_pulse": 3.0,
+            "field_gain": 9.4168657584133
+          }
+        ],
+        "retained_odd": 6.020833333333334,
+        "common": 1.4025538851580142,
+        "field_gain": 7.402553885158014,
+        "field_after": 7.423387218491348
+      },
+      "blank": {
+        "input": 0.0,
+        "branches": [
+          {
+            "order": "home",
+            "probability": 0.5341692639620459,
+            "conditional_input": 0.0,
+            "retained_odd": 5.616197341173036,
+            "assisted_pulse": 0.0,
+            "field_gain": 5.616197341173036
+          },
+          {
+            "order": "arrived",
+            "probability": 0.4658307360379541,
+            "conditional_input": 0.0,
+            "retained_odd": 6.440107463745311,
+            "assisted_pulse": 3.0,
+            "field_gain": 9.44010746374531
+          }
+        ],
+        "retained_odd": 6.0,
+        "common": 1.3974922081138623,
+        "field_gain": 7.397492208113862,
+        "field_after": 7.397492208113862
+      },
+      "occupied_minus_blank": {
+        "confined": 0.020833333333333332,
+        "controller_to_field": 0.0050616770441518355,
+        "residual_after_return": 0.02589501037748576,
+        "resolved_electric_after_one": 2.0137538483738038e-05
+      },
+      "outside_seams_with_response": 49,
+      "exterior_electric_per_pulse": "349/29241",
+      "positive_allocations_after_one": {
+        "1/6": {
+          "per_pulse": {
+            "internal": "27412/9747",
+            "boundary": "386/9747",
+            "disjoint": "793/9747",
+            "other_faces": "650/9747"
+          },
+          "local_occupied_minus_blank": 0.025578406728028694
+        },
+        "1/12": {
+          "per_pulse": {
+            "internal": "54145/19494",
+            "boundary": "193/9747",
+            "disjoint": "793/19494",
+            "other_faces": "1579/9747"
+          },
+          "local_occupied_minus_blank": 0.025519638582052515
+        }
+      },
+      "no_helper_gain": 9.0,
+      "no_common_loop_gain": 6.0,
+      "fixed_phase_odd_gain": [
+        6.0341692639620454,
+        5.9658307360379546
+      ],
+      "blank_odd_tail": {
+        "lines": 8,
+        "threshold": 17.88854381999832,
+        "probability": 0.04733177466482885
+      }
+    }
+  ]
+}

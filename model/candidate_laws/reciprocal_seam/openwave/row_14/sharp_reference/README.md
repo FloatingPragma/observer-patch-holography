@@ -1,5 +1,7 @@
 # Which energy orders survive a distant return?
 
+**[Can two ordinary openings give the neutral nine a higher stationary price?](../ordinary_mass/README.md)** Two clocks separate stationary field cost from radiation. On one preparation even the cheapest neutral pattern costs 0.018216 more than the dearest positive pattern. Around holder 52 the neutral readings start positive and turn negative in the next shell. Moving one prepared colour from 46 to 69 preserves all shell readings and reverses the mean difference. The price includes a companion. The isolated mass order remains open.
+
 **On the sharp releases the positive nine require more field work than the neutral nine.** Even allowing every linear reference that keeps the nine signed readings intact, the positive price is at least 0.340007 against 1/3. The statement compares field squares. It goes in the opposite direction from the desired heavier neutral body.
 
 One more measured comparison makes that exclusion robust to a price per signed charge under two additional hypotheses. Keep the measured empty sites within three contacts of the positive core empty in its assigned response and require a nonnegative field price for the colour at 34. Then the lower bound is **0.335090**. Requiring nonnegative field prices at every station and a return at least as far away as the real companion raises the minimum to **0.466657** for the normalized averages below. A common price per load can undo the rest-mass inference even with those same recorded cuts.

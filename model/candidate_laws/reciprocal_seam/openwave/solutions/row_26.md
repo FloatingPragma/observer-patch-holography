@@ -1,8 +1,12 @@
 # Row 26 · Newton limit
 
-**Partial on Reciprocal Seam · Expected 🚧.** A seven-face pulse predicts an inward inverse-square impulse per unit change in emission rate on two bearings. Equal emitted work gives a 3.496-fold difference in horizontal strength. Free attraction and an unfitted G remain open. Establish a common inverse-square acceleration of freely moving masses independent of the marker controls. Derive G without fitting.
+**Partial on Reciprocal Seam · Expected 🚧.** On transfer one preparation converts 59/816 units of stationary field work to oscillations with no mean change of the conserved field quadratic. A separate inverse-square impulse per emission rate has a 3.496-fold strength change at equal work. Free attraction and an unfitted G remain open. Establish a common inverse-square acceleration of freely moving masses independent of the marker controls. Derive G without fitting.
 
 The [finite rate proof](../row_27/phase_source/stationary/radiation/optical_mass/gateway/active/flower/RATE.md) explains which sum over times an observer measures. The [horizontal](../row_27/phase_source/stationary/radiation/optical_mass/gateway/active/flower/AXIS.md) and [second bearing](../row_27/phase_source/stationary/radiation/optical_mass/gateway/active/flower/DIAGONAL.md) calculations predict a strength for a specified emitter. Separately, [two local catalogue energies](../row_26/catalogue_source/broadcast/NOTE.md) predict the excess at disjoint receivers through a helper. At Level 1 [one pair weighs the emitted radiation](../row_26/catalogue_source/weights/NOTE.md) without receiving the source flags. None of those operations identifies the complete inertial mass of the seven-face emitter.
+
+[Two local phases](../row_26/catalogue_source/opening/PHASE.md) distinguish a [balanced opening](../row_26/catalogue_source/opening/NOTE.md) from silence. The opening changes the spread of two [charged markers](../row_27/catalogue_link/material/launch/NOTE.md) in opposite directions. Both spread outward overall.
+
+A [seven-face programme](../row_27/phase_source/stationary/radiation/optical_mass/gateway/active/flower/light/NOTE.md) gives inward impulse, slower clock, later arrival and inward turn together. At matched work, leading clock loss and leading impulse the [optical ratios](../row_27/phase_source/stationary/radiation/optical_mass/gateway/active/flower/light/calibration/NOTE.md) are 130.276 and 65.101. The [cost of recurring emission](../row_27/phase_source/stationary/radiation/optical_mass/gateway/active/flower/budget/NOTE.md) grows with the duration.
 
 ### A colour clock and a beam
 

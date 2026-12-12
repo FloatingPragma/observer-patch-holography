@@ -1,5 +1,7 @@
 # One local electric kick can test the charge return
 
+**[Can one pair follow a signal without choosing the launch?](../ordinary_signal/README.md)** After two ordinary openings, holders 52 and 56 compare electric readings from fresh copies. Keeping even the silent trials gives a predicted 1.4776% chance of exactly one travelling quantum. No reversal or launch announcement is needed. A relay that measures and replaces the pulse without knowing its age fails the comparison. A relay told the age can pass. Clock, ground and receiver calibration remain supplied.
+
 **No prepared single quantum or specified incoming waveform is needed to test for a change of passive propagation.** Owners 52 and 56 kick their shared electric record once per illuminated trial. The two owners at an opening measure only how often they can undo it. At different kick ages this comparison covers all 26 travelling directions. On the registered law the change is zero. A changed propagation that gives exactly the same vacuum reports is resolved at all three contacts.
 
 The same local port can also reproduce the earlier [single-quantum reports](../../row_23/charge_probe/README.md) by combining many weak coherent trials. These are inferred responses to such inputs. No individual trial is certified to contain exactly one quantum.

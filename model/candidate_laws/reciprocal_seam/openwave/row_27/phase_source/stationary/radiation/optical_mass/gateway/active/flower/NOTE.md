@@ -2,6 +2,8 @@
 
 **A fixed source operation predicts an inward inverse-square impulse on two bearings. Equal outgoing work does not fix its strength.** Keeping the same receiver, charge contrast and number of booked swaps, changing where the source writes the field changes the asymptotic horizontal impulse by a factor of **3.496**.
 
+[A finite energy budget](budget/NOTE.md) bounds the duration of a fixed emission rate even with reabsorption. [The light test](light/NOTE.md) gives all four signs on one mixture. [An early hand comparison](light/calibration/NOTE.md) distinguishes two such mixtures at equal work and leading impulse.
+
 [Stock paths](word.py) · [Comparison](response.py) · [Readings](readings.json) · [Tests](test_flower.py) · [Horizontal proof](AXIS.md) · [30° proof](DIAGONAL.md) · [Source rate](RATE.md)
 
 ## What A and B compare
