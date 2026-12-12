@@ -201,6 +201,9 @@ jobs:
             /science/sphere_light/chart.py
             /science/sphere_light/light.py
             /science/sphere_vacuum/vacuum.py
+            /docs/LSS/data/player-electric/manifest.json
+            /docs/LSS/data/player-electric/row9.json
+            /docs/LSS/data/player-electric/face.json
             /docs/LSS/electric-field.js
             /docs/LSS/engine/lss.wasm
       - name: Check charged release, field memory and the momentum control
@@ -263,6 +266,16 @@ jobs:
           python -B -W error -m "$pkg.frame_escape"
           python -B -W error -m "$pkg.frame_sharp"
           python -B -W error -m "$pkg.frame_scale"
+          python -B -W error -m "$pkg.frame_split"
+          python -B -W error -m "$pkg.frame_reference"
+          python -B -W error -m "$pkg.frame_camera" .ci/dressed-charge/docs/LSS/data/player-electric
+          python -B -W error -m "$pkg.clock_barrier"
+          python -B -W error -m "$pkg.charged_edge"
+          python -B -W error -m "$pkg.edge_clock"
+          python -B -W error -m "$pkg.edge_split"
+          python -B -W error -m "$pkg.edge_camera" .ci/dressed-charge/docs/LSS/data/player-electric
+          python -B -W error -m "$pkg.edge_pair" .ci/dressed-charge/docs/LSS/data/player-electric
+          python -B -W error -m "$pkg.edge_gain"
           python -B -W error -m "$pkg.weigh" --verify \
             --archive "$RUNNER_TEMP/charged-area-release" --collider .ci/dressed-charge
       - name: Time the charged returns and reproduce both remote field tests

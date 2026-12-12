@@ -1,5 +1,9 @@
 # What the observer's scale reads with the electric field attached
 
+**The lowest charge reading changes with the scale.** On [two Level 202 camera replicas](EDGE_CAMERA.md), observers 1569296118 and 1597173462 use the recorded negative singles and a prepared electric guide. The [45-site device](CHARGED_EDGE.md) gives a positive first line at 3.92685 × 10⁻²³ radians per comparison. The [joint counter](EDGE_PAIR.md) reads 1.905 to 2.082 times the single reading. Changing one length by four sites moves that ratio to about 1 or 82. The sharp counts are simulations. None of the sixteen tested lengths gives the electron benchmark under the [stated clock conversion](FRAME_REFERENCE.md).
+
+**Which choices matter?** The [other 44 lines](EDGE_GAIN.md) predict the first frequency if the held electric terms transfer to the open guide. A [separate field step](EDGE_SPLIT.md) removes the tiny scale. A [different storage arm](FRAME_REFERENCE.md) changes the nine-site reading, and [sequential releases](FRAME_SPLIT.md) test confinement under different timing. [Replaying the aperture](FRAME_CAMERA.md) distinguishes the recorded field from the prepared field. The [barrier test](CLOCK_BARRIER.md) measures a splitting with the same charge on both sides.
+
 **One localized negative activation costs 0.24999877 to 0.25000132 above storage.** On Level 4 replicas, [observers 10 and 154](FRAME_SCALE.md) measure two together at 0.49999838 to 0.50000179. An [independent loading experiment](FRAME_SHARP.md) starts at one address without preparing the stationary wave. The [open detector](FRAME_ESCAPE.md) admits exactly one persistent line per arm at unit gain. All five lower lines reach the exit. These results use a neutral clock and a supplied charged store.
 
 **At three strict services the [pair scale](PAIR_SCALE.md) measures the joint excess against the apparatus before birth.** The receivers obtain 3.06199146, 3.12746217 and 3.16916640 in neutral exchange units with zero free photons. After accounting for the field between the junctions, all three give 1.50. The [local field meter](PAIR_RADIATION.md) also works while the emitted light is present. It needs two earlier readings on each seam used to separate the pair.
@@ -92,6 +96,16 @@ python -B -W error -m "$pkg.frame_inertia"
 python -B -W error -m "$pkg.frame_escape"
 python -B -W error -m "$pkg.frame_sharp"
 python -B -W error -m "$pkg.frame_scale"
+python -B -W error -m "$pkg.frame_split"
+python -B -W error -m "$pkg.frame_reference"
+python -B -W error -m "$pkg.frame_camera" "$COLLIDER/docs/LSS/data/player-electric"
+python -B -W error -m "$pkg.clock_barrier"
+python -B -W error -m "$pkg.charged_edge"
+python -B -W error -m "$pkg.edge_clock"
+python -B -W error -m "$pkg.edge_split"
+python -B -W error -m "$pkg.edge_camera" "$COLLIDER/docs/LSS/data/player-electric"
+python -B -W error -m "$pkg.edge_pair" "$COLLIDER/docs/LSS/data/player-electric"
+python -B -W error -m "$pkg.edge_gain"
 python -B -W error -m "$pkg.weigh" --archive "$ARCHIVE" --collider "$COLLIDER" --verify
 python -B -W error -m "$pkg.echo" --verify
 python -B -W error -m "$pkg.path_clock" --verify

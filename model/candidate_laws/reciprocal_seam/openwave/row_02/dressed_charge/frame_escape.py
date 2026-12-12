@@ -93,6 +93,24 @@ def rounded(a, divisor):
     return (a+divisor//2)//divisor
 
 
+def skew_series(x, divisor, scale, degree=96):
+    """Exact realified Taylor numerator and denominator for exp(-i x/divisor)."""
+    if not np.issubdtype(x.dtype, np.integer) or not np.array_equal(x, x.T):
+        raise ValueError("Expected a symmetric integer numerator")
+    x = x.astype(object)
+    radius = max(abs(x).sum(axis=1))
+    if scale*radius**(degree+1) >= divisor**(degree+1)*factorial(degree+1):
+        raise ValueError("Taylor remainder too large")
+    z = np.zeros_like(x)
+    a = np.block([[z, x], [-x, z]])
+    unit = np.eye(len(a), dtype=int).astype(object)
+    series, denominator = unit, 1
+    for n in range(degree, 0, -1):
+        denominator *= n*divisor
+        series = unit*denominator+a@series
+    return series, denominator
+
+
 def integer_bound(gain):
     """A rigorous Frobenius upper bound on the iterated bright amplitude.
 
@@ -109,18 +127,11 @@ def integer_bound(gain):
     if max(abs(x).sum(axis=1)) > 11*18:
         raise ValueError("The exponential bound needs a larger radius")
     z = np.zeros_like(x)
-    a = np.block([[z, x], [-x, z]]).astype(object)
     # P = I - |exit><exit| - |r><r|, omitting r at gain two.
     q = np.diag([5]*9+[0])-dark
     projector = np.block([[q, z], [z, q]]).astype(object)
-    scale, degree = 2**100, 96
-    if scale*11**(degree+1) >= factorial(degree+1):
-        raise ValueError("Taylor remainder too large")
-    unit = np.eye(20, dtype=int).astype(object)
-    series, denominator = unit, 1
-    for n in range(degree, 0, -1):
-        denominator *= n*18
-        series = unit*denominator+a@series
+    scale = 2**100
+    series, denominator = skew_series(x, 18, scale)
     value = rounded(scale*(projector@series@projector), 25*denominator)
     error = 21
     for _ in range(POWER):
