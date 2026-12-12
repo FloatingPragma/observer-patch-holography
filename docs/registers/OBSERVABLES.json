@@ -3989,12 +3989,13 @@
    "category": "Particle Masses",
    "status": "Partial",
    "what": "The electron mass is the rest energy of the lightest charged lepton; it sets the size of atoms and the energy scale of chemistry.",
-   "why": "The six-address generator predicts a tagged negative single's local kinetic coefficient, while independent timed arrivals, lepton identity and absolute rest energy remain unresolved.",
+   "why": "A simulated charged guide predicts a stationary frequency from three moving lines and gives an independent inertia reading, while lepton identity and the energy above a physical vacuum remain unresolved.",
    "premises": [
     "PR-15",
     "PR-47"
    ],
    "lean": [
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/ChargedBand.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/Weighing.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/identity_scale/Family.lean",
     "Lean/SourceLaw/ChargedRegisterPole.lean",
@@ -4009,6 +4010,10 @@
     "model/candidate_laws/reciprocal_seam/particles/standard_model/charged_lepton_comparison/composite_doublets/Identification.lean"
    ],
    "model": [
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/BAND_EDGE.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/band_edge.py",
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/band_current.py",
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/native_arm.py",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/companion.json",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/free_scale/flight.json",
@@ -6091,9 +6096,10 @@
    "category": "OpenWave Recovery",
    "status": "Partial",
    "what": "The electron's rest energy is the energy equivalent of its mass and anchors the energy scale of the charged-lepton sector.",
-   "why": "The calculated charged, parked and neutral comparisons admit different single-stock rest energies with identical observer readings.",
+   "why": "The measured charge frequency is relative to the centre of two bands, and the same negative charge also has lower lines on the apparatus.",
    "premises": [],
    "lean": [
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/ChargedBand.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/Weighing.lean",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/identity_scale/Family.lean",
     "Lean/SourceLaw/ChargedRegisterPole.lean",
@@ -6128,6 +6134,9 @@
     "model/candidate_laws/mamenas_visser/openwave/row_02/independent_post_echo_field/IndependentPostEchoField.lean"
    ],
    "model": [
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/BAND_EDGE.md",
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/band_edge.py",
+    "model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/band_filling.py",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/README.md",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/companion.json",
     "model/candidate_laws/reciprocal_seam/openwave/row_02/electron_weighing/free_scale/flight.json",

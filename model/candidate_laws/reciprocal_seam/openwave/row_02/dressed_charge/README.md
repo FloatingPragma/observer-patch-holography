@@ -1,5 +1,7 @@
 # What the observer's scale reads with the electric field attached
 
+**Three moving readings predict the frequency of a stationary charge relative to its band centre.** On a 66-site arm, the predicted interval at unit gain is 0.041428 to 0.041908. A separate nine-site clock reads 0.04166644 to 0.04166684. The [full comparison](BAND_EDGE.md) accounts for every line, including the two end modes. [Preparing the measured cuts from zero field](NATIVE_ARM.md) preserves the frequency differences. [Signed displacement](CURRENT.md) independently measures the inertia. [Two charges and a filled arm](FILLING.md) test whether the same spectrum describes the medium.
+
 **At Level 4, observer 726 can hold one negative charge on two leaves by interference while the exit remains open.** Measured against that charge parked at the junction, the released line is 0.75 in neutral exchange units. Two and three simultaneous releases at distinct junctions give exactly 1.50 and 2.25. The raw electric energy with the supports included fails this test. The complete graph and a strict birth are in the archive. The phase experiments use replicas.
 
 **OW-02 and SM-e are open. HOLD for submission.** The parked reference already contains the charged stock. The weighing measures its extra contact and electric energy on release. The common single-stock contribution cancels. No laboratory mass or 511 keV conversion enters these experiments.
@@ -47,6 +49,11 @@ python -B -W error -m "$pkg.terminals"
 python -B -W error -m "$pkg.orbital"
 python -B -W error -m "$pkg.signed_fork"
 python -B -W error -m "$pkg.charge_travel"
+python -B -W error -m "$pkg.alternating_source"
+python -B -W error -m "$pkg.band_edge"
+python -B -W error -m "$pkg.band_current"
+python -B -W error -m "$pkg.band_filling"
+python -B -W error -m "$pkg.native_arm"
 python -B -W error -m "$pkg.weigh" --archive "$ARCHIVE" --collider "$COLLIDER" --verify
 python -B -W error -m "$pkg.echo" --verify
 python -B -W error -m "$pkg.path_clock" --verify
@@ -63,4 +70,5 @@ python -B -W error -m "$pkg.six_charge"
 python -B -W error -m "$pkg.six_charge_field"
 python -B -W error -m "$pkg.circuit"
 python -B -m pytest -q -W error model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge
+(cd Lean && lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam/openwave/row_02/dressed_charge/ChargedBand.lean)
 ```
