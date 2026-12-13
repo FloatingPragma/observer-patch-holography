@@ -1,5 +1,7 @@
 # Row 02 · What could an observer use as a rest energy?
 
+**[Local charge and occupancy readings](../rest_reference/local_meter.md)** give the difference between two calibrated visit costs on all twelve catalogue settings. An additive constant still cancels. The [held nine comparison](../row_15/nine_meter.md) also depends on whether a companion and its electric cut are included.
+
 **[Collision and recoil on one preparation](../rest_reference/after_kick.md)** reproduce a signed kinetic response after extracting the pair. The split control can imitate the late drift. At an exact return [two infinitesimal readings must agree](../rest_reference/kick_identity.md) regardless of the rest energy.
 
 **[Identical local averages can hide a joint price difference](../row_15/bridge_path.md)** under one continuous prescription. [A coherent comparison](../row_15/joined_action.md) can read the difference between joined and isolated means once the reference is supplied. The separate [signed-ten control](../row_15/fragment_flow.md) shows why a sweep phase alone cannot calibrate the rest energy of a catalogue triple.

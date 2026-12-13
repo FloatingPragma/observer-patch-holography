@@ -2,6 +2,10 @@
 
 **[Four lines below the independent split price](steady_floor.md) · Partial locally · Expected ⚠️ · HOLD.** All [four together](low_four.md) retain the three pair signs at every count. The [two lowest](steady_pair.md) give an even stronger contrast. [Two end reports](steady_end.md) exclude a recent neutral split. The [choice of dividing link](steady_bridge.md) changes the price. [Independent assessment and scope](REVIEW.md)
 
+**[Write the same three charges and signs twice](recorded_groups.md)**. Given a successful first record the same tag returns one sweep later with probability between 1/8 and 5/8. Shuffled trials give less than .080. [A phase at the last holder](group_pulse.md) also changes the later signal when the first bit stays unread. [Three appointments](three_delays.md) distinguish each charge class from independent colour mixtures and recover the inner profile.
+
+**[Change the partners](collective.md)** and the signs still distinguish a collective signal with one extra vacancy through forty counts. On the [separate held nines](../row_15/nine_meter.md), all [independent divisions](nine_split.md) cost more under the stated duration calibration. [Release the companion](nine_release.md) and the ordered tags identify the preparation without errors through nine counts, with many abstentions.
+
 **[Admit one vacant neighbour](spare_rank.md)** and the rank signs agree exactly for five counts. At count six a coherent input falls below the ten-holder bound. Requiring adjacent partners reveals a difference from the very first count.
 
 **[Pay the switching work on both releases](cycle_work.md)**. At 1,220 sweeps the joined cumulative mean still beats all five independent divisions. At 1,240 it exceeds a stationary split even allowing the entire range of an active endpoint price. The electric change and net work have opposite signs in 46 of 100 blocks.

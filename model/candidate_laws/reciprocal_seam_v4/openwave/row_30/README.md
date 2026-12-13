@@ -4,6 +4,8 @@
 
 [OpenWave test](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#simplest-test-per-criterion) · [Registered visits](../../SPEC.md#the-local-comparison) · [Records and exterior](waves.json) · [Experiment](waves.py) · [Checks](test_waves.py) · [Six-holder action](../row_02/three_cells.md)
 
+**[A source-derived action on a different preparation](../threshold_readout/cut_action.md)** predicts the electric response of four cuts to three pulses. Its calibration uses [matched local visits](../threshold_readout/reciprocal_clock.md). It supplies no extra free-wave dispersion band.
+
 **[Include the end waits in the action](end_action.md)** and one stationary pattern lies below the interior frequency gap. Its sharp charge probabilities reflect when the gradient reverses. On the same guide the [conserved response to changing visit duration](end_duration.md) distinguishes launches that the quadratic wave energy cannot separate. These checks concern the boundary and the energy interpretation.
 
 **[Weight the nine link readings by distance](ball_duration.md)** to distinguish launches with the same total duration cost. The [pair entropy test](pair_entropy.md) separates duration from the full outcome entropy. [Pooling two answers](pair_coarsening.md) can hide this distinction. The regional stress and length calibrations remain open.

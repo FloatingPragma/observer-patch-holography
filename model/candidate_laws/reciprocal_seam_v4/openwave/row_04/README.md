@@ -1,5 +1,7 @@
 # Row 04 · Does a released excitation persist under registered v4?
 
+**[Two actual records of the three charged groups](../row_13/recorded_groups.md)** have a one-sweep repeat bound on ten occupied holders. [Three signs with a mobile vacancy](../row_13/collective.md) remain distinguishable from independent colour assignments through forty counts. These tests supplement the separate persistence proof on the moving pair.
+
 **[Check the outgoing pair with opposite impulses](../rest_reference/after_kick.md)** after capturing the rightmost signal on the 200-holder guide. At the four measured delays the two responses agree with the incoming compact pair within .000070 at both probe settings. The late drift alone can resemble two separated signals.
 
 **[Three signals reflect together](triple_walls.md)** on a prepared 48-holder guide. At any chosen count their span is at most six links with probability above .99284. At 800 counts they are also beyond their launch region with probability .94070, against .02857 on the changed contact.

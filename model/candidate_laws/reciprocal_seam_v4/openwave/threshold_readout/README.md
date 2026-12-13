@@ -1,5 +1,7 @@
 # When does a measured charge line first affect a probe?
 
+**[Measure all distance increments](onset_test.md)** from ten sharp launches and one count. On a separate [nine-holder charge comparison](nine_scale.md), aligning [local visit times](reciprocal_clock.md) makes the two directions reciprocal. A [derived quadratic action](cut_action.md) predicts a second pulse experiment, with [limits on positive kinetic models](positive_action.md).
+
 **[Forecast a collision from three rates](pair_vertex.md)** and test [what returns in the original charge order](pair_vertex_return.md). Comparing with [pure exchange and two single charges](pair_vertex_null.md) separates the electric effect from the frequency dependence present even without it.
 
 **[Double the available length](held_echo.md)**. The undriven return on twelve holders and the echo on six predict the first echo on twelve without fitting the long response. A changed pulse is resolved at the stated precision.
