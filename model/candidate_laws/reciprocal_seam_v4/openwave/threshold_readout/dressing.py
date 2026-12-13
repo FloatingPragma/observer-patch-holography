@@ -111,7 +111,11 @@ def flights(f):
     z[0] = 1 / np.sqrt(15)
     for k in range(WINDOW):
         z[k + 1] = f @ z[k]
-    return z
+    # The port decoder subtracts a unit probability at every stop. Check
+    # the complete release before removing accumulated radial roundoff.
+    norms = np.linalg.norm(z, axis=1, keepdims=True)
+    np.testing.assert_allclose(norms, 1, atol=1e-12, rtol=0)
+    return z / norms
 
 
 def select(data):

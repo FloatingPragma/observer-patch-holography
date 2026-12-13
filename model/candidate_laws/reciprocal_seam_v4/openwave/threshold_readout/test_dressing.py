@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 
 import numpy as np
+import pytest
 from scipy.linalg import expm
 
 from . import dressing as d
@@ -16,6 +17,19 @@ CHART = SAVED["chart"]
 
 def test_replay():
     check(d.read(), SAVED)
+
+
+def test_every_stop_preserves_total_probability_before_port_readout():
+    # A two-ulp radial error repeated over 256 steps can dominate the
+    # small interference signal even though the exact sweep is unitary.
+    phases = np.exp(1j*np.arange(15)/8)
+    f = np.diag(phases)
+    z = d.flights((1 + 2*np.finfo(float).eps)*f)
+    expected = phases**np.arange(d.WINDOW+1)[:, None] / np.sqrt(15)
+    np.testing.assert_allclose(z, expected, rtol=0, atol=3e-14)
+    np.testing.assert_allclose(np.sum(abs(z)**2, axis=1), 1, rtol=0, atol=1e-15)
+    with pytest.raises(AssertionError):
+        d.flights(.999*f)
 
 
 def test_exterior_and_all_charges():
