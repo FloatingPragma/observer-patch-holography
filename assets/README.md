@@ -10,7 +10,7 @@ physical realization or discharge the papers' premise boundaries.
 
 ## Theory Overview
 
-- [OPH schematic](oph-schematic.png), the README figure: primitive observers, overlapping patches and the emergent spacetime seen from inside
+- [OPH schematic](oph-schematic.svg) ([PNG](oph-schematic.png), [PDF](oph-schematic.pdf)), the README and flagship figure: primitive observers on the level-202 screen, overlapping patches, the view of one observer on its own clock and the two effective descriptions it fits to its records
 - [Reconstruction chain](prediction-chain.svg), the published reconstruction poster
 - [Unification diagram](OPH_Unification_Diagram.svg) ([PNG](OPH_Unification_Diagram.png))
 - [Science overlap map](oph_science_overlap_map.svg) ([poster PNG](oph_science_overlap_map_poster.png))
