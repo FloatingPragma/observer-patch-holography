@@ -31,6 +31,14 @@ compensating colours changes the resulting end price. One oscillation
 survives that change by a two-dimensional symmetry. It measures
 conversion between a charged pair and two neutral ends.
 
+## A kinetic mass from a sharp negative release
+
+On the [long Level 202 guide](GUIDE.md) the probability of return to
+1375516541 fixes a kinetic inertia of 2.0012068 to 2.0012090 sweeps per
+squared cell. Two early stops predict the later return peaks. A second
+measurement uses six delayed returns with calibrated impulses and no
+early counts. Changing the boundary field shifts both readings.
+
 ## Where the inference stops
 
 The charged responses describe the specified apparatus. The neutral
@@ -46,7 +54,7 @@ From the repository root with the model test requirements installed, run
 
 ```sh
 p=model.candidate_laws.reciprocal_seam_v4.openwave.row_02
-for study in pair oscillation recoil sharp
+for study in pair oscillation recoil sharp guide
 do
     python -B -W error -m "$p.$study" || exit 1
 done
