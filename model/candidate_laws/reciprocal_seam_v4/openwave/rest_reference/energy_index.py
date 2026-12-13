@@ -3,7 +3,7 @@
 import argparse
 from hashlib import sha256
 import json
-from math import floor, hypot, sqrt
+from math import cos, floor, hypot, sqrt
 
 import numpy as np
 
@@ -330,6 +330,104 @@ def add_duration_calibration(panels, duration, order, timing):
             }
 
 
+def add_charge_energy(panels, study, timing, meta):
+    """Join the stationary reference and the two-question charge follow-up."""
+    source = (HERE.parent / "slice202/long_13952.json").read_bytes()
+    configurations = json.loads(source)["panels"]
+    require(
+        study["manifest_sha256"] == PIN
+        and study["release"] == meta["release"]
+        and study["run"] == meta["run"]
+        and study["inputs"]
+        == {
+            "consensus/lapse.json": sha256(timing).hexdigest(),
+            "rest_reference/beat.json": meta["files"]["beat.json"],
+            "slice202/long_13952.json": sha256(source).hexdigest(),
+        }
+        and study["absolute_rest_energy"] is None
+        and study["duration_units"] == "radians per continuing count of A"
+        and study["rates"] == ["yes", "yes_yes_7", "no_yes_7", "no_yes_8", "no_yes_9"]
+        and set(study["panels"])
+        == set(configurations)
+        == {key for group in panels.values() for key in group},
+        "charge energy source",
+    )
+    for name, group in panels.items():
+        for key, data in group.items():
+            comparison = study["panels"][key]
+            setting = comparison["setting"]
+            trial = comparison["trials"]["sharp"]
+            require(
+                setting
+                == {
+                    k: configurations[key][k]
+                    for k in ("charge_A", "write_AH", "birth_first", "gate_reference")
+                }
+                and setting["gate_reference"] == data["gate_reference"]
+                and setting["write_AH"] == meta["groups"][name]["write_AH"]
+                and comparison["phase_gap_per_sweep"] == data["stationary_gap"]
+                and len(trial["rates"]) == len(study["rates"])
+                and abs(trial["predicted_at_5"] - trial["read_at_5"])
+                <= comparison["held_radius"],
+                "charge energy setting",
+            )
+            data["charge_energy"] = dict(
+                units=study["duration_units"],
+                sharp_excess=trial["excess"],
+                excess_radius=comparison["excess_radius"],
+                low_duration_gap=comparison["low_duration_gap"],
+                gap_radius=2 * comparison["duration_radius"],
+                rates=dict(zip(study["rates"], trial["rates"], strict=True)),
+                per_rate_error=study["per_rate_error"],
+                held_no_yes_5=trial["predicted_at_5"],
+                simulated_no_yes_5=trial["read_at_5"],
+                held_radius=comparison["held_radius"],
+            )
+
+
+def add_transition(panels, clock, charge, meta):
+    """Use the same panel with a separate stationary, coherently timed probe."""
+    require(
+        clock["manifest_sha256"] == PIN
+        and clock["run"] == meta["run"]
+        and clock["release"] == meta["release"]
+        and clock["charge_energy_sha256"] == sha256(charge).hexdigest()
+        and set(clock["panels"]) == {k for group in panels.values() for k in group},
+        "transition source",
+    )
+    for group in panels.values():
+        for key, data in group.items():
+            study = clock["panels"][key]
+            m = study["initial"]["read"]
+            duration = data["charge_energy"]["low_duration_gap"]
+            rows = []
+            for trial in study["comparisons"]:
+                n = trial["sweeps"]
+                plus, minus = trial["plus"]["read"], trial["minus"]["read"]
+                require(
+                    abs(plus + minus - m) < 1e-8
+                    and abs(plus - minus - m * cos(n * data["stationary_gap"])) < 1e-8
+                    and abs(trial["duration_prediction"] - m * cos(2 * n * duration))
+                    < 1e-10,
+                    "transition setting",
+                )
+                rows.append(
+                    dict(
+                        sweeps=n,
+                        plus=plus,
+                        minus=minus,
+                        phase_contrast=m * cos(n * data["stationary_gap"]),
+                        duration_contrast=trial["duration_prediction"],
+                    )
+                )
+            data["transition_control"] = dict(
+                preparation="Lowest even mode, coherently timed upper test at B",
+                units="Lowest odd weight per simulated attempt, two counts per sweep",
+                port_radius=0.000783,
+                comparisons=rows,
+            )
+
+
 class Catalogue:
     def __init__(self):
         index = (HERE / "energy_index.json").read_bytes()
@@ -350,6 +448,10 @@ class Catalogue:
         add_neutral_comparison(self.two_link, json.loads(order), self.meta)
         duration = json.loads((HERE / "order_duration.json").read_bytes())
         add_duration_calibration(self.two_link, duration, order, timing)
+        charge = (HERE / "charge_energy.json").read_bytes()
+        add_charge_energy(self.two_link, json.loads(charge), timing, self.meta)
+        clock = json.loads((HERE / "transition_clock.json").read_bytes())
+        add_transition(self.two_link, clock, charge, self.meta)
         self.releases = {
             k: release_rows(self.blob, v)
             for k, v in self.groups.items()
@@ -392,7 +494,8 @@ class Catalogue:
                     "use calibrated visit phases. Radii cover sampling and filtering "
                     "under that calibration. Neutral order uses lower-at-A probabilities on fresh copies. "
                     "Order duration is a calibrated mean per count, with no rest reference. "
-                    "See rest_reference/order_duration.md."
+                    "Charge energy is relative to the lowest duration line per count. "
+                    "See rest_reference/order_duration.md and rest_reference/charge_energy.md."
                 ),
             )
         elif g:

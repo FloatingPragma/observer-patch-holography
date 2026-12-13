@@ -1,5 +1,9 @@
 # Row 04 · Does a released excitation persist under registered v4?
 
+**[Check the two ends explicitly](../row_30/end_action.md)** on the charged guide. One stationary pattern lies inside the moving wave gap. It gives the same sharp charge profile at every count and follows the end conditions. The all-time change test applies to the stated travelling launches. This stationary preparation lies outside that family.
+
+**[Calibrate the sign comparison on a pair](paired_duration.md)** before using it as energy. A coherent filter that works with one neutral marker fails at every filling with at least two markers and two vacancies. The sign and duration observables still commute and bound one another. Persistence has a broader scope than this energy conversion.
+
 **[The charged wave persists at all counts](charged_wave.md)** on the same ten-holder release used for [dispersion](../row_30/README.md). For any internal ray and |k| ≤ .4, the sum of nine neighbouring odd probabilities exceeds .331. Equal-age copies agree. Two counts apart they detect a change. The proof includes both ends and both electric backgrounds. The scoped assessment and held packet are unchanged.
 
 **[Is the pair different from two signals moving independently?](pair_reference.md)** Two such signals can match the complex return. A joint sign comparison excludes them at that return. The [duration response](pair_work.md) separates the compact wave from both specified controls over any 32 sweeps. Changing only the signs of the initial aligned separated wave reverses the energy ordering. The scoped persistence result stands.

@@ -193,6 +193,72 @@ def test_duration_lookup_and_source_guards():
         m.duration_panels(index, c.groups, study)
 
 
+def test_charge_energy_settings_and_provenance():
+    c = m.Catalogue()
+    timing = (HERE.parent / "consensus/lapse.json").read_bytes()
+    study = json.loads((HERE / "charge_energy.json").read_bytes())
+    for group, releases in c.releases.items():
+        for entry in (1, len(releases)):
+            lookup = c.lookup(group, entry)
+            assert lookup["absolute_rest_energy"] is None
+            for name, data in lookup["two_link"].items():
+                q = data["charge_energy"]
+                row = study["panels"][name]
+                assert q["units"] == "radians per continuing count of A"
+                assert row["setting"]["gate_reference"] == data["gate_reference"]
+                assert q["sharp_excess"] == row["trials"]["sharp"]["excess"]
+                assert q["per_rate_error"] == 1e-5
+                assert q["excess_radius"] < 0.00247
+                assert list(q["rates"].values()) == row["trials"]["sharp"]["rates"]
+                assert (
+                    abs(q["held_no_yes_5"] - q["simulated_no_yes_5"])
+                    <= q["held_radius"]
+                    < 0.000081
+                )
+                assert (
+                    q["low_duration_gap"] - q["gap_radius"]
+                    > data["stationary_gap"] / 2 + 0.061
+                )
+                lo, hi = data["conserved_duration_excess_interval"]
+                assert lo < 2 * q["sharp_excess"] < hi
+    for key in study["inputs"]:
+        old = study["inputs"][key]
+        study["inputs"][key] = "wrong"
+        with pytest.raises(ValueError, match="charge energy source"):
+            m.add_charge_energy(c.two_link, study, timing, c.meta)
+        study["inputs"][key] = old
+    # Same beat frequency but a different lower placement and A-H write.
+    assert (
+        study["panels"]["panel_00"]["phase_gap_per_sweep"]
+        == study["panels"]["panel_02"]["phase_gap_per_sweep"]
+    )
+    study["panels"]["panel_00"] = study["panels"]["panel_02"]
+    with pytest.raises(ValueError, match="charge energy setting"):
+        m.add_charge_energy(c.two_link, study, timing, c.meta)
+
+
+def test_stationary_transition_control():
+    c = m.Catalogue()
+    study = json.loads((HERE / "transition_clock.json").read_bytes())
+    charge = (HERE / "charge_energy.json").read_bytes()
+    for group in c.two_link.values():
+        for panel in group.values():
+            control = panel["transition_control"]
+            assert control["port_radius"] < 0.0008
+            rows = {r["sweeps"]: r for r in control["comparisons"]}
+            assert set(rows) == {1, 22, 23}
+            for n, r in rows.items():
+                assert abs(r["plus"] - r["minus"] - r["phase_contrast"]) < 1e-8
+                assert r["phase_contrast"] - r["duration_contrast"] > 0.0117
+                if n > 1:
+                    assert r["duration_contrast"] < 0 < r["phase_contrast"]
+    with pytest.raises(ValueError, match="transition source"):
+        m.add_transition(c.two_link, study, b"other calibration", c.meta)
+    study["panels"]["panel_00"] = study["panels"]["panel_01"]
+    with pytest.raises(ValueError, match="transition setting"):
+        m.add_transition(c.two_link, study, charge, c.meta)
+
+
 def test_common_field_floor_and_countercontrol():
     c = m.Catalogue()
     for s in range(1, 8):

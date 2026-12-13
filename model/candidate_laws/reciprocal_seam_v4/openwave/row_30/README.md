@@ -4,6 +4,10 @@
 
 [OpenWave test](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#simplest-test-per-criterion) · [Registered visits](../../SPEC.md#the-local-comparison) · [Records and exterior](waves.json) · [Experiment](waves.py) · [Checks](test_waves.py) · [Six-holder action](../row_02/three_cells.md)
 
+**[Include the end waits in the action](end_action.md)** and one stationary pattern lies below the interior frequency gap. Its sharp charge probabilities reflect when the gradient reverses. On the same guide the [conserved response to changing visit duration](end_duration.md) distinguishes launches that the quadratic wave energy cannot separate. These checks concern the boundary and the energy interpretation.
+
+**[Weight the nine link readings by distance](ball_duration.md)** to distinguish launches with the same total duration cost. The [pair entropy test](pair_entropy.md) separates duration from the full outcome entropy. [Pooling two answers](pair_coarsening.md) can hide this distinction. The regional stress and length calibrations remain open.
+
 **[The same wave persists at every count](../row_04/charged_wave.md)** on the finite guide. [One early comparison](neutral_clock.md) bounds later errors from neutral order on product launches. [Two early comparisons](paired_check.md) cover initially correlated preparations. The dispersion reading retains its two-stop scope. These checks supplement the held packet.
 
 **Two follow-up checks on these same readings.** A [freely fitted scalar hopping band](hopping.md) misses the five selected frequencies by much more than the massive approximation does. [A common clock and ruler](shared_ruler.md) cannot remove the small mismatch between half-gap and inertia on the two charged backgrounds. These are supplementary checks outside the frozen packet.

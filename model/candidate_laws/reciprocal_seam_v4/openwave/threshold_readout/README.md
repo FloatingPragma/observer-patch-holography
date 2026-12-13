@@ -1,5 +1,9 @@
 # When does a measured charge line first affect a probe?
 
+**[Two impulses of opposite sign](end_probe.md)** and [one fixed electric strength](cell_probe.md) test the width of a charge profile. Its boundary and bias predict the crossing. Waiting another sweep distinguishes a matched moving preparation. A [separate comparison on the signed ten](../row_14/relative_profile.md) uses only the relative positions of charges.
+
+**[Stationary profiles separate the two contributions](static_profile.md)** to a measured change with wavelength. The charge redistributes, while the underlying price on the tested waves stays fixed. The same test detects an imposed change and predicts a held profile.
+
 **[Two circuits and two frequencies](mutual.md)** measure a sign reversal with no simultaneous drive of their shared exterior. [Stationary population controls](port_control.md) bound which mixtures must reproduce the effect. [One release histogram and four populations](port_minimal.md) already fix both signs at the stated accuracy. [Two spatial waves](susceptibility.md) give a separate static comparison at the same electric coefficient.
 
 **[Does the interaction itself change?](vertex.md)** On two wavelengths a joint measurement resolves a changed pair response at fixed average prices. The original local coefficient stays at 1/108 through the reversal of the broad response.
