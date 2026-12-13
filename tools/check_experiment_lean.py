@@ -3,8 +3,10 @@
 An experiment proof may import another experiment-local module by its file
 name, as the row 11 lepton evidence imports ColdGraph. The checker compiles
 such a module from its experiment source into a temporary search path before
-it checks the importing proof. Copies of one module must be byte-identical, and
-a file name that the Lean package uses never resolves to an experiment source.
+it checks the importing proof. A dotted import such as ``capacity.Sandwich``
+resolves to that path below the importing file's folder when the file exists.
+Copies of one module must be byte-identical, and a file name that the Lean
+package uses never resolves to an experiment source.
 """
 from __future__ import annotations
 
@@ -74,10 +76,16 @@ def compile_local(path: Path, local: dict[str, list[Path]], work: Path,
                   env: dict[str, str], done: set[str]) -> str:
     """Compile the experiment-local modules that path imports into work; return a failure log."""
     for module in imports(path):
-        if module in done or module not in local or on_search_path(module):
+        nested = path.parent.joinpath(*module.split(".")).with_suffix(".lean")
+        if "." in module and nested.is_file():
+            copies, root = [nested], path.parent
+        elif module in local:
+            copies, root = local[module], None
+        else:
+            continue
+        if module in done or on_search_path(module):
             continue
         done.add(module)
-        copies = local[module]
         if len({p.read_bytes() for p in copies}) != 1:
             return f"{module} names differing experiment sources: " + ", ".join(
                 str(p.relative_to(ROOT)) for p in copies)
@@ -85,8 +93,10 @@ def compile_local(path: Path, local: dict[str, list[Path]], work: Path,
         log = compile_local(source, local, work, env, done)
         if log:
             return log
+        olean = work.joinpath(*module.split(".")).with_suffix(".olean")
+        olean.parent.mkdir(parents=True, exist_ok=True)
         result = subprocess.run(
-            ["lean", f"--root={source.parent}", "-o", str(work / f"{module}.olean"), str(source)],
+            ["lean", f"--root={root or source.parent}", "-o", str(olean), str(source)],
             cwd=LEAN, env=env, capture_output=True, text=True)
         if result.returncode:
             return f"{source.relative_to(ROOT)}\n{result.stdout}{result.stderr}"
