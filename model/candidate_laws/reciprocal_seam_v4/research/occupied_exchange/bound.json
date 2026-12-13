@@ -1,0 +1,34 @@
+{
+  "path": {
+    "release": "20261203-electric-seams-v1",
+    "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+    "first": 1557807087,
+    "last": 1557806850,
+    "size": 456
+  },
+  "coefficients": [
+    1,
+    4,
+    4,
+    1,
+    0,
+    1,
+    4,
+    4,
+    1
+  ],
+  "cap": 36,
+  "count": 7645,
+  "free_at_least": 0.5294851,
+  "joined_at_most": 0.4930953,
+  "shifted_at_least": 0.901094,
+  "gain_at_least": 0.0363899,
+  "guard": 119,
+  "wall_error_below_ten_to_minus_20": true,
+  "windows": [
+    22,
+    38,
+    28
+  ],
+  "span96_through32_at_least": 0.0537173
+}

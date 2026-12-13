@@ -4,7 +4,18 @@
 
 ## Registered release
 
-[Row 04](../openwave/row_04/README.md) has a general result for one excitation on registered trees. The [identity proof](registered_persistence/README.md) covers every wait and any priority. The [quartet bound](registered_persistence/SIZE.md) covers a finite window and includes all initial colour orders in the alternating combination. The fixed interaction below has a different energy argument.
+[Row 04](../openwave/row_04/README.md) has a general result for one excitation on registered trees. The [identity proof](registered_persistence/README.md) covers every wait and any priority. The [quartet bound](registered_persistence/SIZE.md) covers a finite window and includes all initial colour orders in the alternating combination. The [local test on three holders](../openwave/row_04/SCOPE.md) now checks spatial contrast and coherence from separate terminal reports. The [switching counterexample](switch_work/WORK.md) excludes uniform 94% quartet retention over unrestricted orders and apparatus sizes.
+
+## Which readings can share one price calibration?
+
+| Reading | Result | Limit |
+|---|---|---|
+| [04 · Price and persistence](switch_work/README.md) | Prices change with the number of matched waits before the next sweep. Charging a link only on its visit removes the distant delay effect on the tested orders. | Bounded total work under that local change is open. Keeping every exchange active gives a bound but changes the range of one exposure. |
+| [13 · Three groups](contact_price/SPLIT.md) | Inserting empty links between the three triples costs a fixed amount per link at fixed order. On the complete signed P launch the registered contacts give a zero sixth-cut reading with probability .10683 after two counts. | That reading changes the partition. A breakup threshold must include the accessible changes of partners. |
+| [14 · Whole and part](contact_price/README.md) | Two local transfers determine the prepared price difference for every homogeneous quadratic of the two currents. A monotone price of the electric magnitude alone cannot give a dearer neutral preparation on this comparison. | The price of the return and the separate rest energy still need identification. |
+| [23 · Local response](contact_price/README.md#what-remains-hidden) | The reconstructed unit-probe curvature is constant for the electric square. A fourth-power control varies. | Field amplitude supplies no length scale. A physical onset remains open. |
+
+[Other occupied-contact rules](occupied_exchange/README.md) test the trade between sign protection and charge-sensitive work. Their three exact cut classes are residues on a single preparation. They supply no evidence of three families. The fixed interaction below has its own energy argument.
 
 ## One fixed two-holder interaction
 

@@ -1,0 +1,53 @@
+# When does it cost work to open a gap?
+
+**At fixed order the two signed groups have different separation costs even after every constant per-stock price cancels.** On the same inventory, a registered exchange across the sixth cut can make its electric separation cost zero. In the complete signed positive launch that reading has probability **.106834** after two matched counts. A binding argument for this law must allow the constituents to change partners.
+
+[Protocol](PLAN.md) · [Price recovery](README.md) · [Gap calculation](split.py) · [Separation readings](split.json) · [Free release](release.py) · [Terminal reports](release.json) · [Independent tests](test_split.py)
+
+## Separate the two parts while keeping every stock
+
+The [verified Level 202 path](../tie_code/path.py) gives 457 consecutive enrolled addresses including the end companion. Use the last ten, the other 447 initially vacant. The release is `20261203-electric-seams-v1`, manifest SHA-256 `c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac`. Fix the exterior to zero. A colour C carries +1, an upper U zero and a lower L −3 in electric thirds. Both complete inputs have two of each of the five labels. The N nine have two CCL groups and one CCU. P interchanges the weak assignments. Their tenth labels are U and L respectively. Use every placement, colour and sign in the [prepared tensors](../tie_code/study.py).
+
+Read the signed link fⱼ after j occupied ranks. On separate copies move the first j occupied ranks together to the left, leaving an empty gap of m links without permuting the ranks. This diagnostic uses booked whole exchanges with the field update. Reverse the bookings to undo it. Only the gap gains m extra copies of fⱼ. The other fluxes are merely translated. Thus the difference of **electric** prices in phase units is m fⱼ²/108. It is unchanged by any additive price per stock, including unequal upper and lower prices. It does not count the apparatus cost of booking or the exchange mean of a new active matching.
+
+Alternatively telescope the [two-setting detector](README.md) on one vacancy moving to the right through the first j ranks. Each crossing changes the price of that one link from the prefix price just before the stock to the price just after it. All intermediate terms cancel. These are comparisons on sharp calibration copies. For the coherent launch the final electric term is diagonal, so the average uses the original squared weights. Both calculations agree at m = 1, 8 and 447 on all 81 charge orders per class. A second count uses the 3,888 full words per class. The calculation uses the same local phase convention at both levels.
+
+| Where the extra link goes | N mean square | P mean square | Meaning with the order preserved |
+|---|---:|---:|---|
+| After the first triple | 3/2 | 7/2 | Both have a nonzero price for every term. |
+| After the second triple | 3/2 | 7/2 | The weighted mean matches the first split despite different charge distributions. |
+| Before the companion | 0 | 9 | The neutral nine can separate from the upper without increasing the electric price. |
+
+Divide the entries by 108 for the per-link cost. For example the P second split gives 1 with weight 135/162 and 16 with weight 27/162. For the four-stock control CCCL the corresponding squares are 1, 4 and 9 on its three cuts. Its colour labels can be in the alternating combination without changing the result. This linear cost therefore already has an electric explanation. A graph link has no independently measured length in fm here. Neither a strong-force tension nor a far-field law follows.
+
+## Which other partitions are allowed?
+
+Reassign the same six colours, two uppers and two lowers. A neutral subset must have three colours for each lower. For sizes 1 through 9 the minimum squared flux is therefore
+
+    0  0  1  0  0  0  1  0  0.
+
+Size three cannot be neutral because there are only two uppers. Size six can be CCCLUU. An example is UCC CLC UCC L. Exchange ranks six and seven. The first six now have three colours, one lower and two uppers. Extending the gap after them has zero electric cost. The original three constituent assignments no longer apply. On the isolated sharp contact, the registered rule permits that exchange with probability .49999627 at one count.
+
+## Does this actually happen from the coherent preparation?
+
+Use the last ten addresses as a tree, with the remaining links held outside. The earlier path verification checks both endpoints of every included contact. The additional chord is outside the comparison. The nine priorities in path order are 47, 23, 21, 29, 27, 25, 4, 5 and 43. The registered schedule visits cuts (7,3), (8,2,6), (5,9,1) and (4) at successive matched counts. The experiment supplies continuing records after release. All ten holders are occupied here, including the companion. This tests exchanges of constituents separately from spatial spreading. No gap is opened or measured during release.
+
+[release.py](release.py) keeps all 10!/(2!)⁵ = 113,400 words and the unique fluxes. It pays all electric phases in each layer. For each active edge it then applies the two-word rotation relative to the paid input phase. An equal pair contributes its identity. Colour labels remain distinct. The sixth cut is between 1557806464 and 1557806848. On different copies test that cut for zero and the [three alternating signs](../occupied_exchange/README.md#the-three-tags-after-release) in the original class with the corresponding companion at rank ten. Sum over the three minority positions. Every attempt counts.
+
+| Count | Zero at six, N | Zero at six, P | Original signs, N | Original signs, P |
+|---:|---:|---:|---:|---:|
+| 0 | 0 | 0 | 1 | 1 |
+| 1 | 0 | 0 | .50936 | .50207 |
+| 2 | 0 | .10683 | .22368 | .21098 |
+| 4 | 0 | .10683 | .10974 | .10635 |
+| 8 | 0 | .09824 | .00612 | .01449 |
+
+For the first sixth-cut reading only the prior exchange at cut seven can affect its probability. The other first-layer gate commutes with the evolved detector, and the other second-layer operations commute with its terminal reading. The inactive phases outside cuts six and seven are common on each three-holder block. The [independent calculation](test_split.py) uses the original registered generator on ranks six, seven and eight, retaining interference within each fixed outside report. It recovers the same count-two probabilities. In N, before the tenth holder participates, only one upper can reach the first six, which excludes a neutral six. In both classes a neutral three is impossible at every count.
+
+Removing the sixth exchange but retaining its electric phase leaves the zero fraction at zero. Reversing the exchange rate on all contacts gives .115316 in P at count two. Reversing the rate preserves the exchange symmetry and changes the interference. The zero reading can coexist with later recombination. It proves availability of a different partition, with no direct observation of separated free fragments. The loss of the original signs can also reflect internal change. These trials neither exclude a different identification of the three constituents nor establish an isolated baryon, a mass ordering or a physical string tension.
+
+From the research root, omit `--mounted` to use the deposited checks alone.
+
+    m=model.candidate_laws.reciprocal_seam_v4.research.contact_price
+    for r in split release; do python -B -m "$m.$r" --mounted; done
+    python -B -m pytest -q -W error -o consider_namespace_packages=true model/candidate_laws/reciprocal_seam_v4/research/contact_price

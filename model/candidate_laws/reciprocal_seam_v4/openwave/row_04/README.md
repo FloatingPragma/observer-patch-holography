@@ -1,14 +1,14 @@
 # Row 04 · Does a released excitation persist under registered v4?
 
-**A moving colour excitation retains a private answer at every chosen wait.** A neutral quartet retains its internal sign and meets a quantitative size test over a finite window. The all-time size bound uses a different, experimental interaction. The registered candidate awaits independent assessment. No grade, pin or filing changes here.
+**A moving colour excitation retains a private answer at every chosen wait.** A neutral quartet retains its internal sign and meets a quantitative size test over a finite window. For the quartet, an all-time 94% guarantee at fixed aperture fails across unrestricted schedules. A different fixed interaction has its own energy bound. The registered candidate awaits independent assessment. No grade, pin or filing changes here.
 
-[Registered rule](../../SPEC.md) · [Choice history](DESIGN.md) · [Proof and predictions](../../research/registered_persistence/README.md) · [Size test](../../research/registered_persistence/SIZE.md) · [Submission standard](../../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#row-4)
+[Scoped proof using local readings](SCOPE.md) · [Registered rule](../../SPEC.md) · [Choice history](DESIGN.md) · [Proof and predictions](../../research/registered_persistence/README.md) · [Size test](../../research/registered_persistence/SIZE.md) · [Submission standard](../../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#row-4)
 
 ## A simple way to understand the test
 
 Imagine sending an answer that can be read in two different ways. The sender keeps the answer secret. Only after the journey do the receivers learn which question to ask. If someone read and replaced the signal along the way, they could keep its location and charge readings exactly right and still spoil one of the answers. On the registered rule one receiver always gets the answer right. Often it is a different receiver from the one that started the experiment.
 
-Now repeat the launch twice. Compare two equally old signals, then two a full round apart. The difference between these tests reveals change even though the answer survives. Finally try sending a group of four. The four may still agree on their shared sign even when they have travelled far apart. The receivers must also report the distance between the two farthest detections.
+Now repeat the launch twice. Compare two equally old signals, then two a full round apart. The difference between these tests reveals change even though the answer survives. On this path each station can instead measure a local sign and then compare the three reports. Four choices of local settings recover the same age test. Finally try sending a group of four. The four may still agree on their shared sign even when they have travelled far apart. The receivers must also report the distance between the two farthest detections.
 
 ## What counts for this row
 
@@ -27,4 +27,4 @@ The [finite-current theorem](../../../../../paper/deriving_standard_model_gauge_
 
 The trials use new inputs on verified enrolled links. The deposited release is `20261203-electric-seams-v1`. The [range](../../research/registered_persistence/read.json), [star](../../research/registered_persistence/quartet.json) and [long path](../../research/registered_persistence/bounds.json) receipts give the corresponding manifest hashes. These are model predictions on fresh copies. They add no species to the archived Collider catalogue.
 
-The strongest unresolved physical question is whether a compact released group remains identifiable with a useful aperture at all waits as the apparatus grows. One sufficient premise is an independent upper bound on cumulative signed work of switching the registered contacts. The [switch measurements](../../research/registered_persistence/SIZE.md#when-the-same-interaction-stays-active) show changes of both signs on the sharp source. The [fixed generator](../../research/continuous_repair/QUARTET.md) has its own energy argument. Keeping these two rules separate leaves the new results available for review without importing a different law's guarantee.
+The [scoped proof](SCOPE.md) uses the range preparation and four terminal settings. It includes all receiving locations. The [switching counterexample](../../research/switch_work/WORK.md) concerns the stronger demand that a compact quartet fit inside one fixed aperture with probability at least .94 at every wait on every ordered tree. For a family with growing priority depth and record horizon, this demand fails. Neither that family nor the [fixed experimental generator](../../research/continuous_repair/QUARTET.md) decides long-time compactness in a specified archive. The one-excitation proof is independent of that demand.
