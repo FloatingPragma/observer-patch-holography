@@ -1,5 +1,9 @@
 # Row 15 · Can the two nines be weighed separately?
 
+**[One receiver compares four mobile lines](mobile_clock.md).** Three beats predict the fourth. The central charge independently recovers both internal angles. No multiplier of magnitude at most 2,600 maps all four held and mobile cost gaps to these angles, including independent turn counts. A [common contribution from the companion](companion_gap.md) cancels in the difference of gaps, leaving the two preparations in disagreement.
+
+**[Four delay settings after reconnection](nine_balance.md)** recover the sign of the stationary duration difference on the two held preparations. [Opening a vacancy](other_end.md) preserves that order for 100 measured sweeps. Choosing the [two lowest mobile lines](../row_14/mobile_charge.md) reverses the order. The field and exchange records price the whole preparation.
+
 **[Two preparations with the same ten stocks](nine_meter.md)** give one local beat after restoring a held contact. [Full native propagation](nine_native.md) finds a different charge on the first nine in over 39% of trials for every superposition. [Local charge, pulse and colour records](nine_local.md) recover duration costs 3.153180 and 2.963475 per sweep. [Internal clocks](nine_internal.md) still disagree with a common linear conversion in the tested range.
 
 **[A discrete action derived from the source](../threshold_readout/cut_action.md)** predicts the response of the same preparations to a train of electric pulses. A positive continuous interpolation agrees on the sampled response. [The catalogue test](../rest_reference/local_meter.md) obtains relative costs on twelve settings without an energy zero.

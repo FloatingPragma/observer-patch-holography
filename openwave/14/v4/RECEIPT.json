@@ -1,0 +1,48 @@
+{
+  "status": "HOLD",
+  "kind": "Retrospective simulation, arithmetic on the supplied reports only",
+  "command": ".venv/bin/python -I -B openwave/14/v4/headline.py",
+  "python": "3.12.6",
+  "machine": "arm64",
+  "os": "Darwin",
+  "wall_seconds": 0.030047,
+  "exit_code": 0,
+  "consecutive_stdout_identical": true,
+  "stdout_sha256": "80a207b95342bad271618c0f052ab7a364e2fb53225c6e6eaa035ad1a88cf708",
+  "headline": {
+    "scope": "OW-14 v4 HOLD. Conditional receipt replay on supplied mobile preparations.",
+    "full_replay_required": "RER tests mobile_nine, mobile_charge, profile_control, marked_charge and nine_meter for propagation, mode selection, calibration and spectral bounds.",
+    "counts_checked_per_preparation": 8,
+    "charge_bounds_e": {
+      "N_and_P_centre_above": 0.081,
+      "N_two_links_below": -0.291,
+      "P_two_links_above": -0.03,
+      "N_three_links_below": -0.015,
+      "N_four_links_above": 0.146,
+      "N_five_links_above": 0.135,
+      "N_uniform_all_radii": 0,
+      "N_marked_centre_at_40_below": -0.0005
+    },
+    "N_signed_second_moment_above_e_link_squared": 3.28,
+    "radians_per_four_counts": {
+      "mobile_N": [
+        3.006056,
+        3.068161
+      ],
+      "mobile_P_without_left_cut": [
+        3.123962,
+        3.204911
+      ],
+      "mobile_P_with_left_cut": [
+        3.457296,
+        3.538245
+      ],
+      "held_nine_N_minus_P": 0.189704
+    },
+    "physical_neutron_mass_order_established": false,
+    "negative_outer_rim_established": false
+  },
+  "test_command": ".venv/bin/python -I -B openwave/14/v4/test_headline.py",
+  "test_exit_code": 0,
+  "tests": "OK"
+}

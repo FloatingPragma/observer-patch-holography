@@ -1,5 +1,7 @@
 # When does a measured charge line first affect a probe?
 
+**[An action for eight measured fluxes](causal_action.md)** reproduces the linear response on a finite window with auxiliary multipliers. The inverse inferred from the first four response matrices violates the symmetry required of a finite-range action using only the directly driven fluxes. A common delay ratio misses by over 6.97% on N and 11.87% on P at one of two probe positions.
+
 **[Measure all distance increments](onset_test.md)** from ten sharp launches and one count. On a separate [nine-holder charge comparison](nine_scale.md), aligning [local visit times](reciprocal_clock.md) makes the two directions reciprocal. A [derived quadratic action](cut_action.md) predicts a second pulse experiment, with [limits on positive kinetic models](positive_action.md).
 
 **[Forecast a collision from three rates](pair_vertex.md)** and test [what returns in the original charge order](pair_vertex_return.md). Comparing with [pure exchange and two single charges](pair_vertex_null.md) separates the electric effect from the frequency dependence present even without it.
