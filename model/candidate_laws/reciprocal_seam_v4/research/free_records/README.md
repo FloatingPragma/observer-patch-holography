@@ -11,6 +11,8 @@ The same [two-holder interaction](../continuous_repair/README.md) also gives a s
 | [14 · Which nine are heavier?](#14--who-can-name-the-companion) | The neutral core is positive. The ten-stock comparison gives the opposite mass ordering to the one sought. Many complete readings have both names. | The physical identification and subtraction of the companion on one reference. |
 | [23 · Does the interaction change with scale?](#23--what-do-the-test-charges-see) | The induced field predicts a width-dependent energy comparison. Independent links and a single response frequency fail. | A core scale that survives changes of the boundaries and a calibrated physical ruler. |
 
+The [Collider pilot](../circuit_pilot/README.md) tests the same interaction with both coin outcomes, the companion comparison with signed electric records and the scale response on circuits without ends. Its [ordering theorem](../circuit_pilot/IDENTITY.md#an-exact-ordering-result-for-the-whole-ten) concerns a complete neutral ten.
+
 [Selection history](PLAN.md) · [Direct tests](test_checks.py) · [Candidate comparison](../COMPARISON.md) · [Registered v4](../../SPEC.md)
 
 These results are predictions for supplied preparations. No changes were made to the registered candidates or grades. Every test stays in the single-stock and vacancy sector. The strict opening never fires here. The [protected port comparison](../continuous_repair/README.md#gauge-forcing-is-a-condition-on-the-same-service) still has its twelve directions under its existing hypotheses. These experiments neither extend that forcing result to new controls nor close the work account for an irreversible record.
