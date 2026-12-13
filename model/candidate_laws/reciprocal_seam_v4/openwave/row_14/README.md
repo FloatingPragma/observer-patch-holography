@@ -2,6 +2,8 @@
 
 **Registered v4 · Partial locally for the prepared charge profile · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-14)
 
+**[A necessary control for a positive centre](neutral_centre.md)** uses the same compact outcome as the [duration comparison](../row_15/escape_price.md). At count 20 measuring and pooling the neutral sectors gives positive inner charge on both launch classes. Even mixing the four allowed charged layouts uniformly gives +1/6 e. Geometry alone can bias this particular selection.
+
 **[One reference experiment separates all the N and P inputs](../row_15/second_mean.md)** using the sign of an eight-count correlation. It measures the reference after comparing the two copies. Its ordering depends on phase and cannot establish an ordering of the masses.
 
 **[The two-sweep phase comparison](../row_15/mass_order.md)** puts every N launch above every P launch in mean. The order can reverse for energy generators giving those very same phase readings. A comparison that identifies a launch can still fail to weigh it.

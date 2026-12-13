@@ -2,6 +2,8 @@
 
 **Registered v4 · Partial locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-13)
 
+**[A terminal comparison tests the earlier colour history](history_sign.md)** with no successful layout selected. Two independent colour teams at any count through 76 give an even rate below .5512 after identical subsequent visits. The freely prepared signal gives 7/12. A [one-guide comparison](middle_sign.md) detects loss of coherence across the two-determinant question one sweep earlier. A mixture of older separations can imitate it. Remaining entangled while spatially separated is still possible.
+
 **[Read displacement, charge and three signs jointly](retention_sign.md)** in the sweep starting at 40. The middle odd fraction exceeds .53 for each matched class on selected events. A first encounter of independent fragments cannot account for this result. One previous interaction after a recorded split can give .8 on a rarer selected path. [The next visit](recapture_cost.md) costs π/6 less than the reset comparison. At fixed charge pattern an additional colour test distinguishes this route for matched input classes. Combining all six inputs coherently can erase that distinction.
 
 **[Do the incoming colours still share a signal?](crossing_reference.md)** At all 21 four-count stops from 0 to 80 a sign test excludes separable colours at their meeting. A measured split gives the opposite sign at the next sweep. A shared colour signal can later return. The [calibrated duration comparison](../row_15/local_mean.md) separates every compact input from mixtures of the sharp central splits. Two coherent splits can erase the gap.

@@ -2,6 +2,10 @@
 
 Pick an entry in the [v4 catalogue](https://ldc.floatingpragma.ai/v4/catalogue.html#rest). The two homes can ask which one carries the charge or which one is occupied. Their reports select an experiment. The index predicts how far a sharp launch sits above its **own lowest mode** when the observers repeat that experiment in isolation. A mass measurement would need an independent rest reference.
 
+**[A charge test for neutral order](neutral_order.md).** In each eligible `two_link` setting the `neutral_order` entry gives the first informative count and three unconditional probabilities that A reports the lower. Hold the lower’s starting position fixed. Compare the sharp placement of the upper and vacancy with the sum and difference of their two placements. At issuer 1442341204 and gate 0 the count-three predictions are .128803, .084513 and .173092. The sharp launch has half the weight on each exchange sign. This is a simulated control on the prepared release. It assigns no extra information to the original archived event.
+
+**[A duration estimate from the same count](order_duration.md).** Each `order_duration` entry gives the calibrated mean response to stretching both visits, in radians per continuing count of A. At field 0 for issuer 1442341204 the sharp estimate is .868732. The even and odd controls give .758498 and .978966, each within .000013 allowing for displayed rounding. The separate one-sixth-turn preparation tests the charge inference. These means use the generator convention of the calibration and a different zero and time unit from the excess above the lowest mode.
+
 [Entry data](energy_index.bin) · [Addresses, bounds and units](energy_index.json) · [Reader](energy_index.py) · [Rebuild](energy_build.py) · [Checks](test_energy_index.py) · [Contact coverage](contact_refine.md) · [OpenWave 02](../row_02/README.md)
 
 ## What the same two contacts do together

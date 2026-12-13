@@ -133,6 +133,17 @@ def test_duration_lookup_and_source_guards():
                 assert 0 < a < b < a + 0.0005
                 assert data["sweep_generator_distance_lower"] > 0.12857
                 p = data["return_probability"]
+                order = data["neutral_order"]
+                assert order["count"] == (4 if key == "release/1" else 3)
+                assert abs(order["sharp_minus_even"]) > 0.01293
+                assert abs(order["sharp"] - (order["even"] + order["odd"]) / 2) < 1e-13
+                assert abs(order["inferred_odd_weight"] - 0.5) < 1e-12
+                prices = data["order_duration"]
+                assert prices["contrast_lower"] > 0.22044
+                assert prices["even"] + prices["radius"] < 0.762
+                assert prices["odd"] - prices["radius"] > 0.912
+                assert prices["charge_to_duration_radius"] < 0.00175
+                assert prices["units"] == "radians per continuing count of A"
                 action = data["bounded_sweep"]
                 assert set(action) == {"sharp", "plus", "minus"}
                 for item in action.values():
@@ -160,6 +171,20 @@ def test_duration_lookup_and_source_guards():
     assert p["conserved_duration_excess_interval"][1] < p["minimum_mean_interval"][0]
     with pytest.raises(ValueError, match="duration source"):
         m.duration_panels(index + b" ", c.groups, study)
+    with pytest.raises(ValueError, match="order calibration"):
+        m.add_duration_calibration(
+            c.two_link,
+            json.loads((HERE / "order_duration.json").read_bytes()),
+            b"wrong",
+            b"wrong",
+        )
+    order = json.loads((HERE / "neutral_order.json").read_bytes())
+    order["panels"]["panel_00"]["gate_reference"] = -1
+    with pytest.raises(ValueError, match="neutral setting"):
+        m.add_neutral_comparison(c.two_link, order, c.meta)
+    order["eligible_sha256"] = "wrong"
+    with pytest.raises(ValueError, match="neutral source"):
+        m.add_neutral_comparison(c.two_link, order, c.meta)
     action = json.loads((HERE.parent / "consensus/three_way.json").read_bytes())
     with pytest.raises(ValueError, match="sweep source"):
         m.add_sweep_comparison(c.two_link, action, b"mismatch")
