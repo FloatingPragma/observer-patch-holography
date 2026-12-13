@@ -1,5 +1,9 @@
 # When does a measured charge line first affect a probe?
 
+**[How much does the medium contribute?](dressing.md)** Two mobile charges on six holders change a second probe's response at fixed incident power and coefficient. The broad wave passes from suppression to enhancement between two and four sweeps. Different wavelengths alone cannot isolate an intrinsic change in coupling.
+
+**[Interchange the probes](polarized.md)** on the same path. The two cross responses have opposite signs even when one receiver waits. A reciprocal quadratic coefficient can be derived for fixed mode weights and an integrated field, given a specified interpolation between drive settings.
+
 **[Two moving charges](interleaved.md)** give a fringe that all but disappears at eleven shared links and recovers at thirteen. The interaction price per link stays constant. [Two reports on one contact](rank_price.md) distinguish the price gradients of the ordered charges and predict a later return after contact.
 
 [Sharp charge reports](front.md) distinguish 2,048 sign choices and a planted response hidden from the sum of line shifts. On the [longer electric guide](edge.md) the same price is recovered for a wave that propagates and one that decays rapidly. A transmission edge alone cannot establish running.

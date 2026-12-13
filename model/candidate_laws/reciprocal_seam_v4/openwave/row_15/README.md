@@ -2,6 +2,12 @@
 
 **Registered v4 · Open locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-15)
 
+**[How much excitation is necessarily present?](mean_floor.md)** The twenty calibrated returns bound the mean energy above the bottom of any common sweep generator. Every coherent launch in the tested span of 22 inputs carries at least 2.627 radians per four counts. This includes the mobile companion and the energy of localization. It cannot order the two masses.
+
+**[Let both alternatives move](free_beat.md)** on the same twelve holders. The first neutral-versus-positive phase has a definite sign when all minority amplitudes match. Matching only their probabilities permits a reversal. For any pair from the 22 prepared launch and fragment directions, less than 5.7% of the relative frequency weight fits in any .02-radian interval per sweep. A [twenty-sweep phase measurement](phase_price.md) has limited power even if its frequency band is chosen after calibration. These comparisons include the mobile companion and leave the individual rest energies open.
+
+**[Keep the misses](return_phase.md)** when measuring a price. Among returns a phase filter can separate two preparations more than 68% of the time. Nine extra sweeps reverse the interpretation. Including every attempt, the best identification in either test is below 50.04%. A [separate charged calibration](../row_02/one_calibration.md) transfers across two paths without an additive mass input.
+
 **[Calibrate two launches on one contact](calibrated.md)** on separate copies of the signed ten. The predicted return against a reference chosen from the launch agrees with the subsequent release. The final two phase increments differ by 2.97 radians modulo a turn, or more than 2.54 under the stated error budget. A [wider coherent comparison](../row_13/common.md) can return the launch and stopping count, but the output phase can be chosen arbitrarily.
 
 **[Does a fixed phase reader follow the same body?](phase_filter.md)** In the tested space it can reject the coherent split sum for all six launches at three successive stops. Four are impossible. On one launch the reader can be chosen to reproduce any eight phases. The [neutral pair comparison](../rest_reference/passage.md) uses an independently specified reference and a separate stationary check. It leaves the absolute mass scale of the signed groups open.

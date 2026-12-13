@@ -1,5 +1,9 @@
 # Row 04 · Does a released excitation persist under registered v4?
 
+**[A private answer after release](../row_13/veto.md)** can be recovered on the signed ten while suppressing each of sixteen specified split signals at every earlier age. The receiver identifies one of 32 stopping counts and returns the launch on 600 per million simulated attempts. [Two-port checks](../row_13/veto_ports.md) would expose an apparatus that simply copied the label. This finite comparison on a larger guide retains the [original scope](SCOPE.md).
+
+**[Do the rates agree with the earlier cell?](../row_02/one_calibration.md)** Two return rates on a 25-holder guide predict ten sharp delivery rates at 0 and 16. A noisy rival passes all ten too. The original [coherent stay measurement](../onset/gauge_route.md) still matters. The [wider test on the signed ten](../row_13/extended_veto.md) suppresses all 64 specified neutral-gap directions through count 48.
+
 **[One private answer through a collision](polarized.md)** extends the location comparison to a symmetric colour preparation on 200 holders. Copying the answer can leave every position frequency unchanged and destroy the sign comparison. In the [neutral experiment](../rest_reference/continued.md) the probability of a compact left pair with the third report at least ten links farther right exceeds .992 at each of 40 further sweeps at both tested speeds. On the [signed ten](../row_13/intact.md) an early pass excludes a specified earlier separation. These results have their own preparations and finite windows. The [original scope](SCOPE.md) stands.
 
 On the whole signed ten, [one fixed comparison](../row_13/common.md) restores the arbitrary six-column input and labels the elapsed count on success. It is calibrated for eight stops and has a measured failure outside them. This gives a finite check with the same preparation used for rows 13–15.

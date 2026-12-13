@@ -1,0 +1,312 @@
+"""Look up a v4 energy comparison by LDC group and one-based entry or native issuer."""
+
+import argparse
+from hashlib import sha256
+import json
+from math import floor, hypot, sqrt
+
+import numpy as np
+
+from ...dynamics import RATE
+from . import contact_coverage as contacts
+from .arrivals import unpack
+from .eligible import HERE, PIN, require
+from .formation_cost import summary
+
+
+def total(s, m, f):
+    """Sum over s separate sharp tests. Incoming f is oriented double to vacancy."""
+    return (s - m) * summary(f, False)["excess"] + m * summary(f, True)["excess"]
+
+
+def profile(s, m):
+    if not 0 <= m <= s or not 1 <= s <= 7:
+        raise ValueError("Not a published footprint size or outcome")
+    fixed = {str(f): total(s, m, f) for f in (0, -1)}
+    best = 0.0
+    fields = []
+    if 0 < m < s:
+        d = RATE * (s - 2 * m) / (2 * sqrt(m * (s - m)))
+        k = floor(36 * d - 1.5)
+        best = min(total(s, m, k), total(s, m, k + 1))
+        fields = [f for f in (k, k + 1) if abs(total(s, m, f) - best) < 1e-13]
+    w_min = hypot(RATE, 1 / 72)
+    return dict(
+        separate_sharp_means_sum=fixed,
+        same_integer_field_infimum=best,
+        minimizing_fields=fields,
+        arbitrary_independent_fields_infimum=0,
+        finite_upper=None,
+        independent_sharp_sum_sd=sqrt(s) * RATE,
+        fresh_coherent_sum_lower=s * (RATE + w_min),
+        fresh_marked_unselected_sum_lower=s * w_min,
+    )
+
+
+def statistics(groups):
+    shapes = seams = moved = mixed = balanced = releases = incomplete = 0
+    loose = exact = 0.0
+    p = summary(0, True)["excess"] - summary(0, False)["excess"]
+    for name, g in groups.items():
+        if name.startswith("shape/"):
+            s = g["size"]
+            for m, n in enumerate(g["by_moved"]):
+                shapes += n
+                seams += s * n
+                moved += m * n
+                if 0 < m < s:
+                    mixed += n
+                if 2 * m == s:
+                    balanced += n
+                loose += s * n * p
+                exact += n * abs(total(s, m, 0) - total(s, m, -1))
+        else:
+            releases += g["count"]
+            incomplete += g["without_complete_shape"]
+    return dict(
+        footprints=shapes,
+        strict_members=seams,
+        nonzero=moved,
+        mixed=mixed,
+        balanced=balanced,
+        releases=releases,
+        without_complete_shape=incomplete,
+        mean_width_size_only=loose / shapes,
+        mean_width_with_records=exact / shapes,
+        fraction_removed=1 - exact / loose,
+    )
+
+
+def decode(blob, group, ordinal):
+    s = group["size"]
+    pos = s * (ordinal - 1)
+    start = group["byte_offset"] + pos // 8
+    word = int.from_bytes(blob[start : start + 2], "little")
+    return (word >> (pos % 8)) & ((1 << s) - 1)
+
+
+def release_rows(blob, group):
+    return np.frombuffer(
+        blob, "<u4", count=8 * group["count"], offset=group["byte_offset"]
+    ).reshape(-1, 8)
+
+
+def address(code):
+    return (
+        None if code == 0 else dict(group=f"shape/{code >> 24}", entry=code % (1 << 24))
+    )
+
+
+def single(moved):
+    return dict(
+        launch="UL" if moved else "LU",
+        sharp_infimum=0,
+        finite_upper=None,
+        incoming_field={str(f): summary(f, moved) for f in (0, -1)},
+        sharp_sd=RATE,
+        native_gap_lower=2 * hypot(RATE, 1 / 72),
+        fresh_coherent_lower=RATE + hypot(RATE, 1 / 72),
+    )
+
+
+def booked(delta):
+    if delta:
+        examples = {}
+        for f in (0, -1):
+            cost = contacts.cost(delta, f)
+            examples[str(f)] = {k: cost[k] for k in ("gap", "excess", "p1", "p2")}
+        return dict(
+            reader="charge",
+            delta=delta,
+            release_field=examples,
+            native_gap_lower=2 * hypot(RATE, (abs(delta) % 2) * abs(delta) / 216),
+            sharp_sd=RATE,
+            sharp_infimum=0,
+            finite_upper=None,
+        )
+    return dict(
+        reader="load",
+        delta=0,
+        gap=2 * RATE,
+        excess=RATE,
+        sharp_sd=RATE,
+        any_fixed_field=True,
+        p1=0.5,
+        p2=1.0,
+    )
+
+
+def by_labels(labels):
+    from .contact_refine import status
+
+    mode = status(labels)
+    if mode == "double":
+        return dict(reason="A double is outside the release domain.")
+    if mode == "same_readings":
+        if labels == "CC":
+            return dict(
+                reason="The two colours cannot be distinguished here.",
+                sharp_product_alternatives=[0.0, RATE],
+            )
+        return dict(
+            reason="One accessible word. No transition on this pair.",
+            one_word_excess=0.0,
+        )
+    a, b = labels
+    return dict(pair=booked(contacts.Q[b] - contacts.Q[a]))
+
+
+def contact(group, entry, source=None):
+    from . import contact_refine as refine
+    from . import energy_contacts as cache
+
+    if group.startswith("strict/"):
+        return dict(pair=single(group != "strict/0"))
+    if group in {"boundary", "abstained"}:
+        return dict(reason=contacts.route(group, 0)["reason"])
+    if source:
+        x = refine.lookup(group, entry - 1, *source)
+        x.pop("ordinal")
+        return dict(records=x, **by_labels(x["labels"]))
+    if cache.PATH.exists():
+        labels = cache.pair(group, entry)
+        return dict(labels=labels, **by_labels(labels))
+    if group == "quiet":
+        return dict(
+            reason="Need both settled load and charge records. Build the optional contact cache or supply --quiet-data."
+        )
+    selectors = {
+        "formed_to_third/-3": refine.third_eligible,
+        "formed_to_third/0": refine.neutral_eligible,
+        "held_to_nonsingle/0": refine.held_eligible,
+    }
+    if group == "held_to_held/0":
+        return dict(
+            reason="Equal charges, unresolved labels.",
+            sharp_product_alternatives=[0.0, RATE],
+        )
+    if group in selectors:
+        if not selectors[group](entry - 1):
+            return dict(
+                reason="Outside isolated comparison. Double or no label contrast on this reader."
+            )
+    elif not contacts.route(group, 1)["eligible_lower"]:
+        return dict(reason=contacts.route(group, 1)["reason"])
+    return dict(pair=booked(int(group.split("/")[1])))
+
+
+class Catalogue:
+    def __init__(self):
+        self.meta = json.loads((HERE / "energy_index.json").read_bytes())
+        self.blob = (HERE / "energy_index.bin").read_bytes()
+        require(
+            self.meta["manifest_sha256"] == PIN
+            and self.meta["directory_sha256"] == contacts.DIGEST,
+            "release",
+        )
+        require(sha256(self.blob).hexdigest() == self.meta["sha256"], "overlay digest")
+        self.groups = self.meta["groups"]
+        self.releases = {
+            k: release_rows(self.blob, v)
+            for k, v in self.groups.items()
+            if k.startswith("release/")
+        }
+
+    def issuer(self, native):
+        for k, rows in self.releases.items():
+            i = int(np.searchsorted(rows[:, 0], native))
+            if i < len(rows) and rows[i, 0] == native:
+                return self.lookup(k, i + 1)
+        raise ValueError("Issuer outside eligible set")
+
+    def lookup(self, group, entry, source=None):
+        g = self.groups.get(group)
+        n = g["count"] if g else contacts.COUNTS.get(group, 0)
+        if type(entry) is not int or not 1 <= entry <= n:
+            raise ValueError("Unknown group or entry outside catalogue")
+        ans = dict(
+            group=group,
+            entry=entry,
+            scope=self.meta["scope"],
+            units=self.meta["units"],
+            absolute_rest_energy=None,
+            species=None,
+        )
+        if group in self.releases:
+            a, link, rank, h, b, *tags = map(int, self.releases[group][entry - 1])
+            arrival = [unpack(t) if t < 2**31 else None for t in tags]
+            ans.update(
+                owners_A_H_B=[a, h, b],
+                observer_0_initial_reports=arrival,
+                shape=address(link),
+                member=rank or None,
+                isolated_AH=single(g["write_AH"] != 0),
+                two_link=g["panels"],
+            )
+        elif g:
+            mask = decode(self.blob, g, entry)
+            s = g["size"]
+            m = mask.bit_count()
+            linked = []
+            for k, rows in self.releases.items():
+                code = (int(group.split("/")[1]) << 24) + entry
+                for i in np.flatnonzero(rows[:, 1] == code):
+                    linked.append(
+                        dict(
+                            group=k,
+                            entry=int(i + 1),
+                            issuer=int(rows[i, 0]),
+                            member=int(rows[i, 2]),
+                        )
+                    )
+            ans.update(
+                shape=g["shape"],
+                nonzero=m,
+                size=s,
+                outcomes=["UL" if mask & (1 << i) else "LU" for i in range(s)],
+                separate_tests=self.meta["profiles"][f"{s}/{m}"],
+                per_outcome={
+                    x["launch"]: x
+                    for x in (
+                        single(j) for j in sorted({(mask >> i) & 1 for i in range(s)})
+                    )
+                },
+                releases=linked,
+            )
+        else:
+            ans.update(contact(group, entry, source))
+        return ans
+
+
+def main():
+    from pathlib import Path
+
+    p = argparse.ArgumentParser(description=__doc__)
+    mode = p.add_mutually_exclusive_group()
+    mode.add_argument("--group")
+    mode.add_argument("--issuer", type=int)
+    p.add_argument("--entry", type=int)
+    p.add_argument(
+        "--quiet-data",
+        nargs=4,
+        type=Path,
+        metavar=("DIRECTORY", "CONTACTS", "LINKS", "HOMES"),
+    )
+    args = p.parse_args()
+    if (args.group is None) != (args.entry is None):
+        p.error("Give --group and --entry together")
+    c = Catalogue()
+    try:
+        if args.issuer is not None:
+            result = c.issuer(args.issuer)
+        elif args.group is not None:
+            result = c.lookup(args.group, args.entry, args.quiet_data)
+        else:
+            result = c.meta["statistics"]
+    except ValueError as err:
+        p.error(str(err))
+    print(json.dumps(result, indent=2))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,5 +1,7 @@
 # Which entries can the observers follow?
 
+**[Find the energy comparison for any v4 entry](../rest_reference/energy_index.md)**. Each complete footprint now has the sharp outcomes of its members. Each prepared release has its original arrival records and two conditional launch bounds. The [paired scan](../rest_reference/contact_refine.md) also finds 14,376,321 quiet contacts where exchanging loads can be read even though both homes remain neutral. These predictions require fresh copies. The archive does not give a rest energy.
+
 [Catalogue](https://ldc.floatingpragma.ai/catalogue.html?law=reciprocal_seam_v4) · [Player](https://ldc.floatingpragma.ai/?law=reciprocal_seam_v4) · [Particle alternatives](https://ldc.floatingpragma.ai/standard-model.html?law=reciprocal_seam_v4) · [Detector and builders](https://github.com/muellerberndt/large-defect-collider/tree/main/science/reciprocal_seam_v4) · [Campaign](README.md)
 
 [Four charges on the guide](../charged_bound/phase.md) · The sharp charge reports alone do not distinguish opposite launch phases. A separate sign measurement selects the travelling direction. On another preparation, a [split can precede a return](../charged_bound/return_mask.md) with a [phase signature predicted on Level 1](../charged_bound/cross_phase.md). These are prepared follow-ups. No natural occurrence, species or rest price is inferred for a catalogue entry.
@@ -32,6 +34,14 @@ Of 1,605,270 bookings from formed issuers to third receivers, 59 have the origin
 Each of those triples fixes the order and the sign of the starting write. The [six distinct sharp preparations](long_13952.md) with two supplied fields each give twelve isolated histories. The [stationary gap](../rest_reference/README.md) predicts a frequency on each history by comparing occupancy and negative charge at B. [Matching all three arrivals](../rest_reference/arrivals.md) gives 160,542 fully heard triples, 24 heard in part and 4,026 still absent on observer 0’s clock. All 39 [earlier checks](long_13952.json) agree. Using the same conditional histories more often adds no independent validation of the exchange. A receiver with a single or a double needs another preparation and detector. We retain its records without assigning one of these gaps.
 
 The [four first frequencies](../rest_reference/discrimination.md) group the histories. B can distinguish all twelve with a negative charge probability at count four, or more robustly with neutral occupancy at count twenty. The latter allows an absolute error of .011 in the estimated probability under the specified settings. [Four early probabilities](../threshold_readout/origin.md) suffice to predict the later line. These distinguish preparations and leave the absolute energy offset free.
+
+## A worked example of what the records support
+
+For [footprint 79044327023612](follow.md) the local formation records give a negative charge at A and a neutral occupied partner at H. B is vacant. Both ends of the booking report changes of opposite sign and magnitude three thirds. The inverse resets them. The [three arrivals](long_13952.json) at observer 0 date reports of the initial loads. They give no flight after release.
+
+On fresh copies with both links active and supplied zero reference, the negative frequency at B after four continuing records is .62120. Keeping a mark of each position reduces it to .37508. The [neutral occupancy](../rest_reference/discrimination.md) at count twenty is .27921. A [targeted comparison](../row_02/beat_floor.md) resolves a .02033546-radian transition per two counts in both windows, below the original amplitude cut. A separate [three-stop experiment](../row_02/launch_floor.md) gives the six mode weights and a lower bound on the energy above the least expensive mode. Keeping just A–B changes the second stop and gives a different [internal transition](../row_02/stationary_cost.md).
+
+The footprint identifies a preparation and a recorded charge change. Isolation, continuing clocks, incoming electric field and readout choice belong to each follow-up. Keep the absolute rest energy, species, natural lifetime and free velocity unassigned.
 
 ## What carries over to the rows?
 
