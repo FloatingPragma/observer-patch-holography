@@ -97,7 +97,7 @@ Indeed the coefficient multiplying G+Λg in its variation is η/(4π), while the
 
 **Two checks against overinterpreting the source.** Adding a constant .17 per holder to the released generator multiplies every three-holder amplitude by exp(−.51 i n) after n matched counts. The calculation checks this directly. No address or interference probability at a common count changes. This is a fixed-support comparison. In a varying geometry an independently identified volume term can change the predictions. Even at the tensor level, replacing T by T+c g and Λ by Λ+(2π/η)c leaves the same residual. [Scalar identity](Records.lean). Fix the stress reference and measure a volume or area response before separating those terms. The [realized-history example](../../../../../Lean/Variational/RealizedHistoryLegendreNoGo.lean#L329) gives a separate caution about inferring an extension of an action solely from observed histories.
 
-The next discriminating test on this law is a calibrated change of source with a shared, independently surveyed clock and range response. Hold the preparation clock and the response instrument fixed, account for the field and switching work and test whether the *same* inferred stress predicts a held geometry comparison. The present fixed tree and face chart by themselves supply no measurement of responsive proper volume. The [existing source audit](../../../reciprocal_seam/openwave/row_26/NEWTON_GEM_AUDIT.md) states the missing calibration.
+One test is a calibrated change of source with an independently surveyed clock and range response. Alternatively a [measured stationary bound with all geometric and stress hypotheses](../../openwave/consensus/METER.md) can predict that response even when direct detection is impractical. Hold the preparation clock and the response instrument fixed, account for the field and switching work and test whether the *same* inferred stress predicts a held geometry comparison. The present fixed tree and face chart by themselves supply no measurement of responsive proper volume. The [existing source audit](../../../reciprocal_seam/openwave/row_26/NEWTON_GEM_AUDIT.md) states the missing calibration.
 
 ## Replay
 
@@ -108,3 +108,7 @@ Use the [same release, digests and environment](README.md#units-and-replay). The
       .venv/bin/python -B -m "$m.$r" --mounted
     done
     .venv/bin/python -B -m "$m.collider"
+
+## A reconstructed wave action on registered v4
+
+On one neutral path the [edge differences at matched visits](../../openwave/consensus/WAVE.md) obey a second-order equation with a local quadratic action. A single sharp transfer fixes its normalized mass coefficient. A separate [energy reference check](../../openwave/consensus/REFERENCE.md) distinguishes that propagation coefficient from the rest energy to assign to a catalogue excitation.

@@ -1,4 +1,4 @@
-# Seven comparisons on registered Reciprocal Seam v4
+# Eight comparisons on registered Reciprocal Seam v4
 
 13 December 2026 · [Rule](../SPEC.md) · [Local scorecard](../SCORECARD.md) · [OpenWave tests](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L114-L128) · [Assessment rules](../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#readings-routes-and-theorem-led-rows)
 
@@ -6,6 +6,7 @@
 
 | Row | Local assessment | What the observers can distinguish | What still decides the row |
 |---|---|---|---|
+| [04](row_04/README.md) | Demonstrated at stated scope | One moving colour disturbance preserves the private answer at every wait. Every three consecutive counts include local interference. | The [independent review](consensus/REVIEW04.md) forecasts ⚠️. Full credit needs independent support for the decisive release choice. |
 | [12](row_12/README.md) | Partial | −1 and +2 thirds on triples with identified labels | Constituent identity, confinement and independent origin of the charge map |
 | [13](row_13/README.md) | Partial | A charged probe detects coherence after rearrangement. Split preparations also give the signal | Binding and persistence below an independent breakup threshold |
 | [14](row_14/README.md) | Open | The two camera trees require an end partner. The fixed centre changes sign by count 37 | A selected neutral profile and a heavier neutral body on the same calibration |
@@ -14,7 +15,7 @@
 | [23](row_23/README.md) | Open | The Level 1 calibration predicts all four Level 3 timing gains | Intrinsic change at independently calibrated scales and a predicted onset |
 | [24](row_24/README.md) | Open | Pre-existing neutral transport produces the same early charge readings | A tagged decay and identified products |
 
-All seven forecasts are 🚧. Partial here means a clause has a reproducible local reading on the declared construction. The [original preparations](../research/group_records/PLAN.md) are supplied. The 13 count measures short retention with the given 11 holders and a finite tag comparison. It establishes neither a free bound state nor a lifetime. The 14 result changes with the unresolved preparation, and the 23 timing response lacks an independent scale comparison. Those two stay Open on registered v4. Separate [v3 assessments](../../reciprocal_seam/openwave/ROW_REVIEW.md) include additional experiments. None is transferred to this law. The [scoped 04 result](row_04/SCOPE.md) is unaffected. The seven entries here are local forecasts only. No submission or repin follows.
+Row 04 is on HOLD at expected ⚠️. The seven other forecasts are 🚧. Partial here means a clause has a reproducible local reading on the declared construction. The [original preparations](../research/group_records/PLAN.md) are supplied. The 13 count measures short retention with the given 11 holders and a finite tag comparison. It establishes neither a free bound state nor a lifetime. The 14 result changes with the unresolved preparation, and the 23 timing response lacks an independent scale comparison. Those two stay Open on registered v4. Separate [v3 assessments](../../reciprocal_seam/openwave/ROW_REVIEW.md) include additional experiments. None is transferred to this law. The [scoped 04 result](row_04/SCOPE.md) permits spreading. All eight entries here are local assessments. No submission or repin follows.
 
 ## What was run
 
@@ -54,3 +55,7 @@ In the [proposed joint operation](joint_field/README.md), the charge drives a fi
 On the registered camera trees a [known vacancy](local_energy/NEUTRAL.md) lets one receiver estimate neutral occupancy even when the internal charge comparisons agree. This still leaves the energy of the group open. On proposed circuit extensions, a [five-count comparison](local_energy/RANK.md) separates a continuing signal from two one-time preparations. A [second receiver](local_energy/PROBE.md) verifies a prediction from the inferred motion. The [conservation tests](local_energy/README.md) explain why neither result supplies a common energy across changes of partner. The [two-contact proof](local_energy/CYCLE.md) also covers readings taken only when the first pair is due again. No forecast changes.
 
 [Four shared questions](local_energy/README.md#four-shared-questions) connect the phase calibration, early compactness, field energy and geometry tests. The bridge calibration can be read on registered v4. The simultaneous circuit action has its own testable signal range and the chart variation uses a separate split operation. No row receives credit by combining different release laws.
+
+## Collider checks and the wave equation
+
+The [parallel comparisons](consensus/README.md) use registered v4 unless a control is expressly identified. Receivers can distinguish a collision from independent propagation even after removing the influence of both ends. The net generator increase is paid for by the changing contacts. Two different phase experiments identify the coefficient in a [finite wave action](consensus/WAVE.md). The [two additive ambiguities](consensus/REFERENCE.md) leave both isolated masses open. A [scale comparison](consensus/RUNNING.md) is accounted for by the contact schedule. Continue to use v3 for the reference and Interval Echo for the official column.

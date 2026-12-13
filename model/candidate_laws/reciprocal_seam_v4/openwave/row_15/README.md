@@ -27,3 +27,7 @@ The [joint field test](../joint_field/ENERGY.md) reconstructs the inherited free
 ## Can we fix the clock and remove the companion price?
 
 [Two bridge settings](../local_energy/BRANCH.md) distinguish the exchange and electric coefficients in phase units per count. In a [complete-source test](../local_energy/SCALE.md), the parked ninth cut contributes exactly −1/12 radian. The remaining phase is sensitive to dynamics, but adding a common price per occupied site and another per upper still leaves all these readings unchanged. The offset changes the assigned energies of the two separate nines.
+
+## Is a rest energy visible in recoil?
+
+[One neutral upper](../consensus/RECOIL.md) gives an effective inertia near 3.5 in matched counts per squared link. The [discrete wave equation](../consensus/WAVE.md) has an independently measurable mass coefficient. Neither value determines the energy of creating that upper. The [same-duration control](../consensus/WAIT.md) and [complete reaction count](../consensus/REFERENCE.md) explain why a common term cancels, even granting ideal cost readings for the strict opening and a compensated turn. The [collision balance](../consensus/FLIGHT.md) leaves no unexplained gain in the tested generator.

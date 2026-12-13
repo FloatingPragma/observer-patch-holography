@@ -10,6 +10,8 @@
 
 **Repair strict disagreements. Preserve equally valid alternatives coherently. Record what observers actually distinguish.**
 
+**[What did the Collider measure?](openwave/consensus/README.md)** Two freely moving pulses show a reproducible change in separation at two incoming rates. [One local transfer](openwave/consensus/WAVE.md) fixes a coefficient in a discrete wave action. The [reference check](openwave/consensus/REFERENCE.md) shows why a rest energy is still missing. The [independent review of row 04](openwave/consensus/REVIEW04.md) supports Demonstrated for one moving disturbance on three holders, expected ⚠️ and on hold.
+
 **[Four shared questions](openwave/local_energy/README.md#four-shared-questions)** Two bridge settings fix the phase scale on exact registered data. On a long path, early compactness persists even when the electric term is removed. One proposed simultaneous action conserves energy and changes the reach of the first signal. A separate chart test finds a different source response at unchanged face settings.
 
 **[Can the field pay for motion?](openwave/local_energy/README.md)** A receiver can distinguish a continuing response from a one-time magnetic preparation on two proposed circuit operations. Changing the timing alone fails to balance the energy of both sharp launches. On registered v4 a [known vacancy](openwave/local_energy/NEUTRAL.md) lets a charge probe measure neutral occupancy.
@@ -24,7 +26,7 @@
 
 **[Which repair products end up together?](research/common_source/README.md)** Either end pairing of two strict repairs can explain a positive neutral centre without selecting one symmetry outcome. The middle pairing reverses the sign. With space at both ends even a split group can later pass the original test. The Level 1 calibration predicts the Level 3 timing response while the mass reference remains open.
 
-**[Seven OpenWave comparisons on registered v4](openwave/REVIEW.md).** The short release gives simultaneous colour and occupancy reports on both prepared groups. The neutral profile changes with the source weights. The measured scale response on one bridge follows its transition frequency. The [scorecard](SCORECARD.md) records local assessments and the limits on each reading.
+**[Eight OpenWave comparisons on registered v4](openwave/REVIEW.md).** The short release gives simultaneous colour and occupancy reports on both prepared groups. The neutral profile changes with the source weights. The measured scale response on one bridge follows its transition frequency. The [scorecard](SCORECARD.md) records local assessments and the limits on each reading.
 
 **[Row 04 on registered v4](openwave/row_04/SCOPE.md).** One released colour disturbance keeps its private answer. Three holders can identify continuing motion and spatial contrast at any chosen wait using four local settings. A [separate quartet test](research/registered_persistence/SIZE.md) bounds spreading through count 37. On [unrestricted ordered trees](research/switch_work/README.md) switching work has no uniform upper bound. Even 94% quartet retention within any fixed distance can fail.
 

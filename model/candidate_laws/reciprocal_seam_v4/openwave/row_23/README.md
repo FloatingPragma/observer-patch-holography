@@ -31,3 +31,7 @@ On the [alternating contacts](../local_energy/PROBE.md) a reconstruction from 0�
 ## Can the charged line be predicted independently?
 
 [Two settings on 16–12](../local_energy/BRANCH.md) determine the two positive rates on the exact model predictions. A [signed field comparison](../local_energy/SCALE.md) checks the common scale and predicts a half setting of 1.41438721 on 100–103. The interaction coefficient is fixed throughout. The field phase gap and the quadratic energy gap also differ by a mode-dependent factor. These effects need to be separated from a genuine change of interaction with scale.
+
+## What survives a change of distance and duration?
+
+[Four gap settings](../consensus/RUNNING.md) give three consistent slopes through a full sweep. An apparent 15.988% increase at count eight follows from an extra visit, including the observed loss of interference. A synthetic change of slope is distinguishable. The [two-clock comparison](../consensus/CLOCK.md) and [idle control](../consensus/WAIT.md) test elapsed phase separately. The law still needs a scale-dependent reading with an independently predicted onset.
