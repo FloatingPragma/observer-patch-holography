@@ -8,6 +8,8 @@
 
 A [separate field experiment](openwave/local_energy/PORT.md) returns all twelve booked responses after a four-contact delivery with a supplied phase correction. It changes the field action and does not enter the registered result below.
 
+**[Test the two colour names before assuming the free contact](openwave/onset/two_charts.md)**. Nine product launches in two supplied common charts certify the stay and exchange space. [At four counts](openwave/row_04/two_colours.md) the endpoint reports select coherent turns within that space. The three-colour comparison presupposes access to the charts. The twelve-probe conclusion below has its own hypotheses.
+
 ## What the finite theorem uses
 
 Use the [finite gauge theorem](../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L184) with its stated Lie inputs. The [one-cell calculation](charts.py) checks the complete common reversible service and the inner action on that same code. The twelve Hermitian generators have positive trace Gram form, span the traceless 3+2 block algebra and close under all 66 brackets, with derived rank eleven. Two compiled turns generate 60 proper maps with 120 signed lifts. This gives the Lie algebra su(3) ⊕ su(2) ⊕ u(1). The exact pulse words and the release detector are different checks. Its 120 chart slots contain 87 distinct lifts. Only four of the full set of lifts commute with the electric charge axis.

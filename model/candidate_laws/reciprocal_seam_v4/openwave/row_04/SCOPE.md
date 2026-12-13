@@ -4,6 +4,8 @@
 
 [What was chosen](DESIGN.md) · [Records](local.json) · [Calculation](local.py) · [Independent rotations](test_local.py) · [Scalar checks in Lean](Local.lean) · [All-tree identity proof](../../research/registered_persistence/README.md)
 
+**[A separate calibration](two_colours.md)** starts with unknown local colour contacts. [Two common charts](../onset/two_charts.md) identify which part of the persistence proof needs only agreement about the two names. The [finite error test](../onset/chart_margin.md) bounds private recovery. This follow-up keeps the scope and the forecast of the held result.
+
 ## Exactly what persists
 
 Use the [existing locality control](https://github.com/FloatingPragma/observer-patch-holography/blob/d7f16fcd357d67efc83cceb28fb52314f76964d0/model/candidate_laws/reciprocal_seam_v4/runner.py#L120-L136). Observer 0 prepares colour 2 or 3 against colour 1 at holders 16 and 12. All have identical electric charge. The two measured link readings in order 16–12, 0–16 are −1, −2 in thirds. The common exterior stays fixed. Use the archived priorities 6 and 25, and the registered repeated layers after release. Match observers' own continuing records, including waits. There is no intermediate position check, support pulse or choice of route.
