@@ -1,0 +1,62 @@
+# Reciprocal Seam v4
+
+**IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
+
+[Law and derivation](SPEC.md) · [Terminal predictions](readings.json) · [Gauge comparison](GAUGE.md) · [One-cell tests](CELL.md) · [Scorecard](SCORECARD.md) · [Candidate index](../CANDIDATE.md)
+
+**One change to try.** After repair, give settled neighbours a continuing chance to exchange what they hold. Use the very same exchange that updates their opposite electric readings. Keep both alternatives coherent until the observers read them. Nobody chooses the next destination of a particular stock. The contact order and the rate are supplied.
+
+This is an experimental candidate on small trees. [Reciprocal Seam](../reciprocal_seam/SPEC.md) remains the main law. No row grade, observation of a particle or submission transfers to v4.
+
+## Which change is worth keeping?
+
+**Keep the original repair and common port service. Test the release rule separately.** No tested change answers all four questions. The simplest rule that restores the internal sign periodically uses the old whole exchange. It also gives deterministic routes with no dependence of sharp arrivals on the field. The registered v4 rotation gives field-dependent motion at the cost of a new rate and a work question. Keep those predictions separate.
+
+| Observer test | Strongest finite result | Remaining issue |
+| --- | --- | --- |
+| [04 · Can the released pair still be identified?](research/release/README.md) | Whole exchange then electric phase gives an odd sign with probability at least .972478 at every count on the three-holder path. Registered v4 first falls below .94 at count 22. | The whole exchange separates the partners with certainty at counts 2 and 5. Recovery uses a joint comparison. |
+| [13 · Can the same currents bind three groups?](research/colour/README.md) | Pricing the square of the summed currents gives a gap of 9/5 to an intact split on a fixed layout. Testing all 729 colour assignments leaves two lowest singlets. | The grouping, current price and stability against a broken group still need independent support. |
+| [14 · Which group is heavier?](research/price/STAR.md) | Two assignments preserve the same whole-system records and reverse the inferred order. The current minimum predicts the [earlier camera weights](../reciprocal_seam/openwave/row_14/camera_release/README.md) of 1,4,1. | The current price alone leaves the two spectra equal. A [different clock rule](research/price/VISITS.md) exposes a relative price but a contact phase can imitate it. |
+| [23 · Does the interaction change with scale?](research/scale/README.md) | Sharp address records predict a second visitor's response. On three holders cancelling the measured transitions removes the observed difference. | The apparent scale effect is consistent with fixed transitions. An independently priced onset is missing. |
+
+The [four-holder trial](research/star/README.md) is the smallest inventory change preserving both signed charges on the existing alphabet. It fills the vacant preparation and would let one leaf affect another in one activation. It also leaves the price ambiguity intact. Do not use it as a single local step. A [dual weak pair](research/price/README.md) would require extra states and a separate isolation test.
+
+**What survives the registered change.** The [common booked service](GAUGE.md) still has twelve visible currents, 66 closed brackets and 60 proper rotations with 120 signed lifts. Both receiver arms together resolve all twelve after free delivery. The [journal check](test_records.py) retains the same records under opposite dispatch orders. The current theorem concerns one protected code. It does not establish the physical global group, accepted federation histories or a twelve-dimensional response on an enlarged address space.
+
+## What the observers could see
+
+Prepare a double at 12, with 16 and 0 empty. Let the original repair split the double at 12–16. Observer 0 asks whether the negative charge reaches home. On every fresh preparation the participants count from their own release records and compare the terminal reports. The first active pair is 16–12, then 0–16. The cycle repeats.
+
+| Terminal question | Calculated answer | Control |
+| --- | ---: | --- |
+| Does 0 receive the negative charge after one comparison? | 0 | The first pair excludes 0. |
+| After two? | 23.6602% | The old quiet service leaves 0 empty. |
+| After four? | 31.6510% | Copying its location at release gives 43.5448%. |
+| In a separate launch from 0, does 12 report it at count three? | 24.9881% | Zero at counts 1 and 2. |
+
+These are predictions for fresh preparations on two enrolled bridges of the Level 1 sphere. The archive supplies the contacts and priorities. It contains no v4 flight data. The calculation keeps all outcomes, including failures to arrive. The different answers after making a copy test whether a location record changes what happens later.
+
+On an isolated contact, changing the starting electric reading changes the chance of transfer. The [five-level test](CELL.md) also shows why the receiver should retain the electric link. Given arrival after two comparisons, the corrected agreement with a held reference is 99.99997% with the link and at most 44.0132% without it. The joint comparison and coherent reference are supplied. The contact alone resolves three charge classes.
+
+## What still blocks the next step
+
+A single active pair balances its exchange and electric work. On a path, reading the two pairs separately misses a contribution. **A joint comparison in contact order restores a conserved quantity for equal charges. Its extension fails when the electric price changes.** The [three-holder calculation](SPEC.md#switching-contacts) rules out repairing that extension by adjusting constant weights on those three readings. It leaves other comparisons open.
+
+The most useful next reading is an independent transfer of work on the same three holders. At launch of the equal real superposition of the lower at 0 or 16, the calibrated cycle comparison predicts **3.851078** and adding separate contact readings gives **2.633972**. A transfer measurement with absolute error below .60 per prediction could distinguish them. The preparation and switch must be priced independently. Only then can one ask whether the same unit prices a moving packet, a broken group and the onset in a probe response.
+
+## Reproduce
+
+Use the repository environment from the research root.
+
+```sh
+python -B -m model run --law reciprocal_seam_v4 --check
+python -B -m model.candidate_laws.reciprocal_seam_v4.cell
+python -B -m model.candidate_laws.reciprocal_seam_v4.charts
+python -B -m model.candidate_laws.reciprocal_seam_v4.delivery
+python -B -m model evaluate --law reciprocal_seam_v4
+python -B -m pytest -q -W error -o consider_namespace_packages=true model/candidate_laws/reciprocal_seam_v4
+(cd Lean && lake env lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam_v4/Path.lean)
+(cd Lean && lake env lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam_v4/Switching.lean)
+```
+
+The default [runner](runner.py) verifies the deposited source and compares every prediction with the saved record. Add `--json` to see all outcomes, `--mounted` to check the external manifest and archive too, or `--write` to regenerate the prediction file. [Independent edge and path calculations](test_independent.py) · [Work and record checks](test_records.py) · [Cell checks](test_cell.py)
