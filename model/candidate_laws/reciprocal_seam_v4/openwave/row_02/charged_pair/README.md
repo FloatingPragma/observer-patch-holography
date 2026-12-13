@@ -10,6 +10,14 @@ to the name electron.
 
 [Preparations](modes.py) · [Registered flight](guide.py) · [Terminal experiment](weigh.py) · [Reader](meter.py) · [Readings](weigh.json) · [Independent replay](test_weigh.py) · [Algebra](Reading.lean)
 
+**[Count and weigh every line in the measured window](exchange.md).**
+Throughout the tested band exactly two lines occur on the repeated
+interior. At rest the positive inverse curvature lies between
+.0575691 and .0575693 for f = −1 and between .1782995 and .1783000
+for f = 0. A pulse applied only where the lower is present connects
+the lines. Neither passes a bare weak singlet test on the aligned
+chart.
+
 **[What the recorded opening emits](emission.md).** Keep both outcomes
 of the first charge question. Thirteen stops require at least .00028
 of the whole launch in a bound charged sector of the repeated
@@ -435,6 +443,7 @@ p=model.candidate_laws.reciprocal_seam_v4.openwave.row_02.charged_pair
 python -B -W error -m "$p.weigh"
 python -B -W error -m "$p.launch"
 python -B -W error -m "$p.emission"
+python -B -W error -m "$p.exchange"
 python -B -W error -m "$p.dispersion"
 python -B -W error -m "$p.opening"
 python -B -W error -m "$p.archived_openings"

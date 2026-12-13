@@ -96,4 +96,21 @@ theorem clock_difference (a b c h : F) :
   dsimp
   grind
 
+/-- For a charged block with diagonal product (1-p)u and off-diagonal
+    product -p u, the determinant of the contact correction apart from
+    its common phase is (p - s²)u. Here s and c are the neutral turn. -/
+theorem contact_det (a b d e p u i s c : F)
+    (diag : a*e = (1-p)*u) (cross : b*d = -p*u)
+    (imag : i^2 = -1) (turn : c^2+s^2 = 1) :
+    (i*s*a)*(i*s*e) - (c*b)*(c*d) = (p-s^2)*u := by
+  calc
+    _ = i^2*s^2*(a*e)-c^2*(b*d) := by grind
+    _ = _ := by rw [diag, cross, imag] <;> grind
+
+/-- Splitting the physical and independent products. The coincidence
+    return has the same first contact factor as the direct correction. -/
+theorem two_contacts {R : Type} [Ring R] (a b h k j : R) :
+    (b+k)*(a+h) - (b*a+j*h) = (b+k-j)*h + k*a := by
+  grind
+
 end ReciprocalSeam.ChargedPair

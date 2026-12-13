@@ -17,7 +17,7 @@ measured inverse second difference lies between **.05757 and
 reading by a factor above 2.9. The clocks compare reports with the
 same inventory. A unique electron and its absolute energy remain open.
 
-[Experiment](emission.py) · [Counts](emission.json) · [Independent calculation](test_emission.py) · [Collider replay](launch.mjs) · [Commands](README.md#replay)
+[Experiment](emission.py) · [Counts](emission.json) · [Independent calculation](test_emission.py) · [Collider replay](launch.mjs) · [Exact line count and curvature at rest](exchange.md) · [Commands](README.md#replay)
 
 ## What the holders record
 

@@ -48,6 +48,14 @@ A [short calibration](../threshold_readout/origin.md) predicts the stationary fr
 
 ## Can one charged preparation supply both readings?
 
+**[Count and weigh both charged lines](charged_pair/exchange.md).**
+On the repeated five-count guide exactly two frequencies occur in
+the measured window for every tested pitch. The positive inverse
+curvature at rest changes from .057569 to .178300 sweeps per
+squared cell with the electric field. A charge pulse connects
+the two lines. Their exchange signs exclude a bare two-label
+singlet on the specified weak chart.
+
 **[Record the opening and keep both outcomes](charged_pair/emission.md).**
 On the 200-holder guide, thirteen return comparisons require a
 bound component on the repeated interior. Its weight is at least

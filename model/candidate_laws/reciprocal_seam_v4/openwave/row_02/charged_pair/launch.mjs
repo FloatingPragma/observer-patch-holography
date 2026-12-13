@@ -11,6 +11,7 @@ const {enrolledSphere} = await import(pathToFileURL(local('native-preparation.js
 const doc = JSON.parse(readFileSync(new URL('weigh.json', import.meta.url)));
 const observed = JSON.parse(readFileSync(new URL('launch.json', import.meta.url)));
 const emitted = JSON.parse(readFileSync(new URL('emission.json', import.meta.url)));
+const signs = JSON.parse(readFileSync(new URL('exchange.json', import.meta.url)));
 const bytes = readFileSync(local('engine/lss.wasm'));
 assert.equal(createHash('sha256').update(bytes).digest('hex'),
   '2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916');
@@ -24,6 +25,7 @@ const waves = JSON.parse(readFileSync(new URL('../../row_30/waves.json', import.
 for (const key of ['level','seed','manifest_sha256','archive_sha256']) {
   assert.equal(short[key], doc[key]);
   assert.equal(emitted[key], doc[key]);
+  assert.equal(signs[key], doc[key]);
   assert.equal(short[key], waves[key]);
 }
 assert.deepEqual(short.holders, waves.holders);
@@ -47,8 +49,7 @@ function schedule(chart) {
   return layers;
 }
 const charge = x => k.electric_charge_thirds(x);
-const g = Math.PI/4;
-function flight(panel, bank, chart, source) {
+function flight(panel, bank, chart, source, g = Math.PI/4) {
   const path = chart.holders, n = path.length, a = path.indexOf(source.source[0]);
   assert.equal(path[a+1], source.source[1]);
   const layers = schedule(chart);
@@ -137,6 +138,14 @@ function flight(panel, bank, chart, source) {
   const at = x => Array.from({length:n}, (_,y)=>prob(x,y)).reduce((u,v)=>u+v,0);
   const last = recorded ? 60 : chart === short ? 4 : 100;
   for (let t=0; t<=last; t++) {
+    if (bank.exchange && signs.counts.includes(t)) {
+      let overlap = 0;
+      for (let x=0; x<n; x++) for (let y=0; y<n; y++) {
+        const i = x*n+y, j = y*n+x;
+        overlap += re[i]*re[j]+im[i]*im[j];
+      }
+      close((1-overlap)/2,bank.exchange[signs.counts.indexOf(t)]);
+    }
     if (chart === short) {
       if (t===1) close(at(a+1),bank.rates.right);
       if (t===2) close(at(a-1)+at(a+2),bank.rates.out);
@@ -145,7 +154,7 @@ function flight(panel, bank, chart, source) {
         close(even(1.5*Math.PI),bank.rates['turn'+t/2]);
       }
     } else if (recorded) {
-      if (t%5===0) close(prob(x0,y0),bank.original_pair[t/5]);
+      if (bank.original_pair && t%5===0) close(prob(x0,y0),bank.original_pair[t/5]);
     } else if (t && t%5===0) close(prob(a,a+1)+prob(a+1,a),bank.both_occupied[t/5-1]);
     const stop = !recorded && panel.unfiltered?.find(r=>r.count===t);
     if (stop) {
@@ -177,11 +186,19 @@ assert.equal(short.panels.length,4);
 short.panels.forEach(p=>flight(p,p,short,short));
 assert.deepEqual(emitted.source, observed.source);
 assert.equal(emitted.panels.length,2);
+assert.deepEqual(signs.source, emitted.source);
+assert.deepEqual(signs.counts, [0,5,60]);
 emitted.panels.forEach(({field,marked},i)=>{
   assert.deepEqual(marked.map(b=>b.lower),emitted.source);
   for (const bank of marked) {
     assert.equal(bank.original_pair.length,13);
-    flight(doc.backgrounds[i],{field,...bank},doc,emitted);
+    const panel = signs.panels[i];
+    assert.equal(panel.field,field);
+    const sign = panel.marked.find(r=>r.lower===bank.lower);
+    assert.equal(sign.registered.length,3);
+    assert.equal(sign.half_rate.length,3);
+    flight(doc.backgrounds[i],{field,...bank,exchange:sign.registered},doc,emitted);
+    flight(doc.backgrounds[i],{field,lower:bank.lower,exchange:sign.half_rate},doc,emitted,Math.PI/8);
   }
 });
-console.log('Collider wiring, electric columns, 40 returns, 14 separations, 24 opening rates and 52 recorded returns verified');
+console.log('Collider wiring, electric columns, 40 returns, 14 separations, 24 opening rates, 52 recorded returns and 24 exchange signs verified');
