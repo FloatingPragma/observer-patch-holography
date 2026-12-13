@@ -32,6 +32,10 @@
 
 Row 04 is on HOLD at expected ⚠️. The eight other forecasts are 🚧. Partial here means a clause has a reproducible local reading on the declared construction. The [original preparations](../research/group_records/PLAN.md) are supplied. The initial row 13 comparison measures short retention on 11 holders. A separate thirteen-holder launch on the longer guide has a price below the threshold for complete separation, but that price changes at the first visit. Neither comparison establishes a free bound state or lifetime. The 14 result changes with the unresolved preparation, and the 23 timing response lacks an independent scale comparison. Those two stay Open on registered v4. Separate [v3 assessments](../../reciprocal_seam/openwave/ROW_REVIEW.md) include additional experiments. None is transferred to this law. The [scoped 04 result](row_04/SCOPE.md) permits spreading. All nine entries here are local assessments. No submission or repin follows.
 
+## Shared tests on the five priority rows
+
+The [cross-checks on 04, 13, 14, 15 and 23](SHARED.md) use the same registered law. A [finite test of private recovery](onset/gauge_duration.md) allows imperfect signals. An [occupied-pair phase](rest_reference/contact_phase.md) predicts a [quartet return on another chart](charged_bound/cross_phase.md). The [moving centre](charged_bound/phase.md) remains negative on this preparation. The [two-speed result](transfer/duration.md) excludes a common duration correction as the entire source of both action differences. [Two wavelengths](threshold_readout/collapse.md) distinguish a changing response from a change of the measured coefficient. The [field work identity](local_energy/WORK.md) applies separately to the experimental joint action.
+
 ## What was run
 
 * [Primary timing and 103 local releases](../research/repair_geometry/README.md) and [the collective test](../research/repair_geometry/SIGNALS.md). The primary comparisons keep the parent rule. Allowing exchanges earlier can change them. The new release results use selected trees on existing data. An independent replay uses the Collider operations and wiring.

@@ -2,6 +2,8 @@
 
 **Registered v4 · Open locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-23)
 
+[**Two wavelengths, two lengths**](../threshold_readout/collapse.md) give a 7.84-fold difference in the lowest-line shift with the same recovered electric coefficient. An imposed 5% change in that coefficient is visible. [Eleven contact rates](../threshold_readout/extent.md) can be reconstructed without a list of frequencies. The first charged line is sensitive to the extent of the guide and cannot alone identify an intrinsic onset.
+
 [Which resonance can a receiver see?](../threshold_readout/spectral.md) Three delays and calibrated phase launches determine the delayed response on a balanced guide. A long wave sees the π/6 line while the middle wave misses it. Holder 5 distinguishes a phase control at an integer setting even though the fixed-setting spectra and sharp histories agree. The weak continuous drive is an interpolation. The result concerns a prepared response and supplies no independent momentum threshold.
 
 **[Separate loops, one charged response](../threshold_readout/induced.md)** Two edge-disjoint loops have no direct mixed term. The prepared lower gives a relative mixed phase of −.028204 radians per sweep. A [separate coherent comparison](../threshold_readout/arms.md) predicts the corresponding phase against a parked reference under stronger apparatus assumptions. A universal onset set by an independently weighed charge remains open.

@@ -2,6 +2,8 @@
 
 **The strongest compact signal in this launch is neutral.** After 84 counts the three positive reports fit in seven consecutive holders with probability .773564. Require those holders to give a net charge of +1 and the probability falls to .161244. Moving the negative return 175 sites away at preparation gives .161334 on the charge test. A detector resolving each probability to ±.001 sees the large effect on the first comparison and cannot resolve the small difference on the second.
 
+[A launch bound for twelve sweeps](sweep.md) · [The measured direction and centre](phase.md) · [Separated preparations with matching delays](harmonics.md) · [Two observers record separation and return](return_mask.md) · [Prediction from a four-holder calibration](cross_phase.md)
+
 [Plan and follow-ups](PLAN.md) · [Calculation](bound.py) · [Terminal predictions](bound.json) · [Independent checks](test_bound.py) · [Local comparison](../../SPEC.md#the-local-comparison) · [Earlier remote trial](../charged_guide/README.md)
 
 [The separation test](split.md) bounds the price of having no compact outcomes on the thirteen-holder launch. [The first visit](pump.md) isolates a change in the exchange signs even before any stock leaves those holders. The inferred price cannot be used as a conserved breakup energy.

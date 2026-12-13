@@ -2,6 +2,8 @@
 
 **On the first catalogue preparation B resolves a relative stationary line at .86217157 radians per two local counts.** Removing the upper gives an exact reference for the lower's motion. Keeping the upper supplies a second order of the neutral labels and lets the two contributions interfere. A common price for having that upper is invisible. The measured difference depends on the surrounding electric settings.
 
+[Two occupied middle sites](contact_phase.md) give a measurable interaction phase even with unknown single-stock prices. The calibration predicts a [separate Level 202 quartet return](../charged_bound/cross_phase.md). A common price per stock remains invisible.
+
 [Predicted reports](beat.json) · [Calculation](beat.py) · [Independent interval and detector checks](beat_test.py) · [All eligible issuers](eligible.md) · [Local releases](../slice202/long_13952.md) · [Exchange rule](../../SPEC.md#the-local-comparison)
 
 ## B uses two existing records

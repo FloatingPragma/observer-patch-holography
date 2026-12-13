@@ -2,6 +2,8 @@
 
 **Registered v4 · Open locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-14)
 
+The [moving centre measurement](../charged_bound/phase.md) follows the four observed positions and counts every trial. The mean charge within one site of their average stays **below −.077 e** at all 85 stops for the stated launch class. This excludes a positive central mean for that preparation and reader. The [paired action comparison](../transfer/duration.md) also leaves the ordering of the two target masses undetermined.
+
 The [threshold for complete separation](../charged_bound/split.md) constrains the size of the whole neutral launch. Neither this test nor the [change of signs at neighbouring contacts](../charged_bound/pump.md) identifies the centre of a moving neutral source or fixes its mass relative to a charged preparation.
 
 The [joint record](../charged_bound/joint.md) follows compactness of all three positive contributions together with the negative one. Its advantage over the changed-sign control concerns the whole neutral group. It cannot decide which charge sits at the centre or whether the neutral body is heavier.

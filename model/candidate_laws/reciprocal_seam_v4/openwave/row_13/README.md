@@ -2,6 +2,8 @@
 
 **Registered v4 · Partial locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-13)
 
+[One launch comparison](../charged_bound/phase.md) bounds compactness and forward displacement at specified stops on a prepared quartet. On a **different**, sharp release, [two observers can record a split before exact charge recovery](../charged_bound/return_mask.md). The [occupied-pair phase calibrated on Level 1](../charged_bound/cross_phase.md) predicts the return on this guide. [Twelve matching delays](../charged_bound/harmonics.md) can still conceal a separated preparation. These comparisons leave the identity and breakup energy of the two target bodies open.
+
 [Can the quartet be wholly separated?](../charged_bound/split.md) With vacant guide ends, every preparation having zero chance of fitting in seven holders costs more than .182592 on the mean of seven generators. The launch costs .178049. [Neighbouring exchange signs](../charged_bound/pump.md) account for most of the subsequent price increase. The launch price alone forces some compact probability through three counts. Fresh sign and charge comparisons extend the exclusion of complete separation to all 84 stops. These bounds concern the whole neutral quartet.
 
 **[A measurement at both ends](../charged_bound/joint.md)** On a prepared thirteen-holder stretch of the Level 202 guide, the estimated probability of finding all four in a seven-holder window reaches its minimum of 71.10% at count 31. At 84 it is 76.51% against 3.97% after reversing the colour symmetry. The observers compare fresh copies at each stop. This tests a neutral quartet and leaves the breakup energy of the two baryons open.

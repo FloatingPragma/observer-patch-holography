@@ -2,6 +2,8 @@
 
 **A one-count transfer predicts the first oscillation at π/6 radians per sweep.** The long and short spatial patterns both detect it. The middle pattern misses it exactly. Raising one link’s reference by one moves the line to .539985 and makes it visible to that same middle probe. The calibrated electric coefficient remains 1/108 throughout.
 
+[Reconstructing eleven rates](extent.md) separates contact calibration from guide length. [Two wavelengths at two lengths](collapse.md) separate the measured electric coefficient from a wavelength-dependent shift of the lowest line.
+
 [All probabilities](threshold.json) · [Calculation](threshold.py) · [Independent checks](test_threshold.py) · [Spatial ruler and price](../probe_scale/README.md) · [Timing question](../onset/README.md)
 
 ## One clock and two independent readings

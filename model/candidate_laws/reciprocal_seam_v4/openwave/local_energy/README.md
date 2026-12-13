@@ -2,6 +2,8 @@
 
 13 December 2026 · [Design and sequence of tests](PLAN.md) · [Registered v4](../../SPEC.md) · [Earlier joint operation](../joint_field/README.md) · [Row assessments](../REVIEW.md)
 
+**[What observers can measure about work](WORK.md)** Two correlations at the active contact reproduce the full energy change for both preparations. The [four-visit test](WINDOW.md) excludes any fixed correction confined to the three incident faces, their 23 links and the words. A [travelling conversion](EMISSION.md) conserves occupation but fails the weighted energy and [exterior electric tests](APERTURE.md). These comparisons concern experimental extensions.
+
 **Keep the registered rule unchanged.** A simple timing change makes the average energy balance look right while the two individual launches still fail. A different operation balances energy at one contact, but a receiver far away gets exactly the same signal if the charge is prepared once and held there. The tests below distinguish those problems.
 
 **[When two contacts are too few](PATCH.md)** With the inherited field step, any conservative operation in the specified two-contact class returns a uniformly placed charge to the centre with probability 1/3. The earlier joint action gives .324262. [One extra pair of linear readings](ISOLATE.md) or [three extra individual seams](width.md) permits a different conservative action. It gives less than .259 on that launch and suppresses a known remote pulse. On a separate launch it [retains all twelve booked responses](PORT.md) with a calibrated reference.

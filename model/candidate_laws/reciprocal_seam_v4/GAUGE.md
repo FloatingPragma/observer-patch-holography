@@ -4,6 +4,8 @@
 
 [Chart proof](CHARTS.md) · [Delivery](delivery.py) · [Predictions](delivery.json) · [Independent checks](test_delivery.py) · [Free contact](CELL.md) · [Scope of the original gauge result](../reciprocal_seam/particles/standard_model/FORCING_AUDIT.md)
 
+[Which free operation do the measurements select?](openwave/onset/gauge_route.md) A noisy alternative preserves every booked probability. A fixed phase comparison on the first stay distinguishes it. On three occupied holders the [two-basis comparison](openwave/onset/gauge_duration.md) bounds losses over a finite release. These are additional free-motion tests beyond the booked gauge premise.
+
 A [separate field experiment](openwave/local_energy/PORT.md) returns all twelve booked responses after a four-contact delivery with a supplied phase correction. It changes the field action and does not enter the registered result below.
 
 ## What the finite theorem uses
