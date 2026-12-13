@@ -4,6 +4,8 @@
 
 **[Test on registered v4](COMPATIBILITY.md).** Keeping the occupied electric response raises the minimum losses on the two preparations. Three local signs distinguish coherent changes of pairing from random ones. This gives a reason to keep the registered exchange while testing what stays identifiable.
 
+**[Can the signal survive a split?](SEPARATION.md)** The phase comparison across the sixth cut survives 447 booked vacancies on the zero-link reports. A fresh response at the original boundary distinguishes the layouts. The independent replay uses the Collider’s verified electric swaps and seed reconstruction.
+
 [Selection](PLAN.md) · [Terminal measurements](records.json) · [Path calculation](records.py) · [First matching](conflict.py) · [Losses](conflict.json) · [Direct checks](test_records.py) · [Lean arithmetic](Reading.lean)
 
 ## What the receivers can tell apart

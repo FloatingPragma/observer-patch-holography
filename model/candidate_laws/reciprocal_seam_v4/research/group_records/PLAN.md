@@ -13,3 +13,9 @@ After finding the invariant placements, test whether the full source can retain 
 ## Follow-up after the loss calculation
 
 Keep the original colour and charged probes on exactly the same preparations. Test the occupied restriction on the two charged comparisons and use a vacancy as a control. Include the measured mixed crossings in the bound. Check whether choosing any of the fifteen colour pairings can recover the missing correlation. The three-axis local sign test was developed after inspecting the pair projections. Compare the forward phase to a mixture, reversed phase and a held crossing, leaving every null outcome in the denominator.
+
+## Does the correlation require a costly gap?
+
+With the earlier count-two electric opening and count-one colour phase known, use the registered ten and its original schedule. Before evaluating the new joint comparison, choose the sixth cut. Compare the count-two zero field, the two three-colour determinants on either side, and a sign product with X on colour rank one, Y on four and Z on two. Use a second setting with X on one, Y on two and Z on three. Include rejected events as zero and use separate copies. Record counts 0, 1, 2, 4, 8, 16 and 37. Check whether the two local determinants pass with conditional probability 1/3 at the first opening. Test the joint frequencies against the held boundary, a removed phase and an increased gap by whole booked moves, keeping exterior, compensation and all field phases explicit. Include the cost of the gap separately from contact work.
+
+Compare against a second implementation using the Collider's seed, reciprocal wiring and WebAssembly exchange. Distinguish registered v4 from the continuous pilot on occupied contacts, repeat the colour and charged range probes, check terminal sign orientation, and compare the credited and consulted primary histories of 0, 16 and 12. No change of rule, public catalogue or standing is assumed.

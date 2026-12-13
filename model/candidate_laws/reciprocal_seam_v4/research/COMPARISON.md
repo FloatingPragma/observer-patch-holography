@@ -8,6 +8,8 @@
 
 [Testing the same rule across probes](group_records/COMPATIBILITY.md) retains the scoped colour proof and the twelve protected responses on both releases. The restricted exchange loses the charged feedback. On the full ten, the colour motion already forces at least 2/9 failure of the [original pair assignments](group_records/README.md). A three-holder sign comparison resolves a coherent exchange hidden from the pair tests.
 
+[One more contact after a controlled split](group_records/SEPARATION.md) distinguishes two layouts with identical initial local exchange and electric means. The comparison uses the registered schedule. The continuous pilot agrees on two vacancy controls and predicts zero transfer on both occupied controls.
+
 ## Which readings can share one price calibration?
 
 | Reading | Result | Limit |
