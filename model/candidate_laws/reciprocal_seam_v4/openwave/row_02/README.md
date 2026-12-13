@@ -39,6 +39,14 @@ squared cell. Two early stops predict the later return peaks. A second
 measurement uses six delayed returns with calibrated impulses and no
 early counts. Changing the boundary field shifts both readings.
 
+## A gap and inertia on the same untreated charge
+
+On a [25-holder Level 1 path](STAGGERED.md) two early returns at
+40 predict ten later returns and a separate travel measurement. An
+end detector extends the test beyond the first reflection. Changing
+only the electric preparation shifts the half-gap and inertia by
+different factors. A common conversion between them fails.
+
 ## Where the inference stops
 
 The charged responses describe the specified apparatus. The neutral
@@ -54,7 +62,7 @@ From the repository root with the model test requirements installed, run
 
 ```sh
 p=model.candidate_laws.reciprocal_seam_v4.openwave.row_02
-for study in pair oscillation recoil sharp guide
+for study in pair oscillation recoil sharp guide staggered
 do
     python -B -W error -m "$p.$study" || exit 1
 done
