@@ -1,0 +1,1358 @@
+{
+  "source": {
+    "release": "20261203-electric-seams-v1",
+    "seed": 2026120113,
+    "level": 1,
+    "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+    "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+    "enrolled": 105,
+    "central_gateways": [
+      16,
+      3,
+      4
+    ],
+    "home_loads_12_16_0": [
+      2,
+      1,
+      0
+    ],
+    "contacts": [
+      {
+        "edge": [
+          16,
+          12
+        ],
+        "priority": 6
+      },
+      {
+        "edge": [
+          0,
+          16
+        ],
+        "priority": 25
+      }
+    ]
+  },
+  "strict_release": {
+    "total_in_eighteenths": 18,
+    "support": [
+      {
+        "stock_0_12_16": [
+          0,
+          5,
+          4
+        ],
+        "A_16_12": [
+          3,
+          -3
+        ],
+        "B_0_16": [
+          3,
+          -3
+        ],
+        "reserve_16": 0
+      },
+      {
+        "stock_0_12_16": [
+          0,
+          4,
+          5
+        ],
+        "A_16_12": [
+          0,
+          0
+        ],
+        "B_0_16": [
+          3,
+          -3
+        ],
+        "reserve_16": 9
+      },
+      {
+        "stock_0_12_16": [
+          4,
+          5,
+          0
+        ],
+        "A_16_12": [
+          3,
+          -3
+        ],
+        "B_0_16": [
+          3,
+          -3
+        ],
+        "reserve_16": 0
+      },
+      {
+        "stock_0_12_16": [
+          5,
+          4,
+          0
+        ],
+        "A_16_12": [
+          0,
+          0
+        ],
+        "B_0_16": [
+          0,
+          0
+        ],
+        "reserve_16": 18
+      },
+      {
+        "stock_0_12_16": [
+          4,
+          0,
+          5
+        ],
+        "A_16_12": [
+          0,
+          0
+        ],
+        "B_0_16": [
+          3,
+          -3
+        ],
+        "reserve_16": 9
+      },
+      {
+        "stock_0_12_16": [
+          5,
+          0,
+          4
+        ],
+        "A_16_12": [
+          0,
+          0
+        ],
+        "B_0_16": [
+          0,
+          0
+        ],
+        "reserve_16": 18
+      }
+    ],
+    "terminal": {
+      "0": {
+        "home_lower": 0.0,
+        "adjacent": 1.0,
+        "reserve_0_9_18": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "odd": 1.0,
+        "flipped": 0.0,
+        "copied": 0.5
+      },
+      "1": {
+        "home_lower": 0.0,
+        "adjacent": 1.0,
+        "reserve_0_9_18": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "odd": 1.0,
+        "flipped": 0.0,
+        "copied": 0.5
+      },
+      "2": {
+        "home_lower": 0.25,
+        "adjacent": 0.5,
+        "reserve_0_9_18": [
+          0.5,
+          0.25,
+          0.25
+        ],
+        "odd": 1.0,
+        "flipped": 0.0,
+        "copied": 0.5
+      },
+      "3": {
+        "home_lower": 0.25,
+        "adjacent": 0.75,
+        "reserve_0_9_18": [
+          0.375,
+          0.375,
+          0.25
+        ],
+        "odd": 1.0,
+        "flipped": 0.0,
+        "copied": 0.5
+      },
+      "4": {
+        "home_lower": 0.4375,
+        "adjacent": 0.375,
+        "reserve_0_9_18": [
+          0.375,
+          0.1875,
+          0.4375
+        ],
+        "odd": 1.0,
+        "flipped": 0.0,
+        "copied": 0.5
+      },
+      "5": {
+        "home_lower": 0.4375,
+        "adjacent": 0.9375,
+        "reserve_0_9_18": [
+          0.09375,
+          0.46875,
+          0.4375
+        ],
+        "odd": 1.0,
+        "flipped": 0.0,
+        "copied": 0.5
+      },
+      "6": {
+        "home_lower": 0.421875,
+        "adjacent": 0.96875,
+        "reserve_0_9_18": [
+          0.09375,
+          0.484375,
+          0.421875
+        ],
+        "odd": 1.0,
+        "flipped": 0.0,
+        "copied": 0.5
+      },
+      "13": {
+        "home_lower": 0.305419921875,
+        "adjacent": 0.628662109375,
+        "reserve_0_9_18": [
+          0.380249023438,
+          0.314331054688,
+          0.305419921875
+        ],
+        "odd": 1.0,
+        "flipped": 0.0,
+        "copied": 0.5
+      },
+      "22": {
+        "home_lower": 0.494549512863,
+        "adjacent": 0.874690532684,
+        "reserve_0_9_18": [
+          0.068105220795,
+          0.437345266342,
+          0.494549512863
+        ],
+        "odd": 1.0,
+        "flipped": 0.0,
+        "copied": 0.5
+      },
+      "37": {
+        "home_lower": 0.457983770917,
+        "adjacent": 0.765038426252,
+        "reserve_0_9_18": [
+          0.159497015957,
+          0.382519213126,
+          0.457983770917
+        ],
+        "odd": 1.0,
+        "flipped": 0.0,
+        "copied": 0.5
+      },
+      "131": {
+        "home_lower": 0.214029695556,
+        "adjacent": 0.714984238298,
+        "reserve_0_9_18": [
+          0.428478185295,
+          0.357492119149,
+          0.214029695556
+        ],
+        "odd": 1.0,
+        "flipped": 0.0,
+        "copied": 0.5
+      },
+      "314": {
+        "home_lower": 0.216855040712,
+        "adjacent": 0.618836448953,
+        "reserve_0_9_18": [
+          0.473726734812,
+          0.309418224477,
+          0.216855040712
+        ],
+        "odd": 1.0,
+        "flipped": 0.0,
+        "copied": 0.5
+      }
+    }
+  },
+  "relay": {
+    "start": {
+      "stock_0_12_16": [
+        1,
+        4,
+        5
+      ],
+      "A_16_12": [
+        0,
+        0
+      ],
+      "B_0_16": [
+        3,
+        -3
+      ],
+      "reserve_16": 0
+    },
+    "total_in_eighteenths": 9,
+    "terminal": [
+      {
+        "stock_0_12_16": [
+          1,
+          4,
+          5
+        ],
+        "A_16_12": [
+          0,
+          0
+        ],
+        "B_0_16": [
+          3,
+          -3
+        ],
+        "reserve_16": 0,
+        "exported": 0,
+        "probability": 0.5
+      },
+      {
+        "stock_0_12_16": [
+          5,
+          4,
+          1
+        ],
+        "A_16_12": [
+          0,
+          0
+        ],
+        "B_0_16": [
+          -1,
+          1
+        ],
+        "reserve_16": 8,
+        "exported": 0,
+        "probability": 0.25
+      },
+      {
+        "stock_0_12_16": [
+          5,
+          1,
+          4
+        ],
+        "A_16_12": [
+          -1,
+          1
+        ],
+        "B_0_16": [
+          -1,
+          1
+        ],
+        "reserve_16": 7,
+        "exported": 0,
+        "probability": 0.25
+      }
+    ],
+    "colour_at_12": 0.25
+  },
+  "extracted": {
+    "start": {
+      "stock_0_12_16": [
+        1,
+        4,
+        5
+      ],
+      "A_16_12": [
+        0,
+        0
+      ],
+      "B_0_16": [
+        3,
+        -3
+      ],
+      "reserve_16": 0
+    },
+    "total_in_eighteenths": 9,
+    "terminal": [
+      {
+        "stock_0_12_16": [
+          1,
+          4,
+          5
+        ],
+        "A_16_12": [
+          0,
+          0
+        ],
+        "B_0_16": [
+          3,
+          -3
+        ],
+        "reserve_16": 0,
+        "exported": 0,
+        "probability": 0.5
+      },
+      {
+        "stock_0_12_16": [
+          5,
+          4,
+          1
+        ],
+        "A_16_12": [
+          0,
+          0
+        ],
+        "B_0_16": [
+          -1,
+          1
+        ],
+        "reserve_16": 0,
+        "exported": 8,
+        "probability": 0.5
+      }
+    ],
+    "colour_at_12": 0
+  },
+  "thresholds": {
+    "strict_16_to_12": {
+      "left": 6,
+      "right": 0,
+      "initial_field": 0,
+      "first_reserve": 9,
+      "outgoing": [
+        {
+          "f": 0,
+          "collar": [
+            0,
+            2
+          ],
+          "left": 5,
+          "right": 4,
+          "b": 9,
+          "probability": 0.25
+        },
+        {
+          "f": 0,
+          "collar": [
+            1,
+            2
+          ],
+          "left": 5,
+          "right": 4,
+          "b": 9,
+          "probability": 0.25
+        },
+        {
+          "f": 3,
+          "collar": [
+            0,
+            2
+          ],
+          "left": 4,
+          "right": 5,
+          "b": 0,
+          "probability": 0.25
+        },
+        {
+          "f": 3,
+          "collar": [
+            1,
+            2
+          ],
+          "left": 4,
+          "right": 5,
+          "b": 0,
+          "probability": 0.25
+        }
+      ]
+    },
+    "strict_12_to_16": {
+      "left": 0,
+      "right": 6,
+      "initial_field": 3,
+      "first_reserve": 0,
+      "outgoing": [
+        {
+          "f": 0,
+          "collar": [
+            0,
+            -2
+          ],
+          "left": 5,
+          "right": 4,
+          "b": 9,
+          "probability": 0.25
+        },
+        {
+          "f": 0,
+          "collar": [
+            1,
+            -2
+          ],
+          "left": 5,
+          "right": 4,
+          "b": 9,
+          "probability": 0.25
+        },
+        {
+          "f": 3,
+          "collar": [
+            0,
+            -2
+          ],
+          "left": 4,
+          "right": 5,
+          "b": 0,
+          "probability": 0.25
+        },
+        {
+          "f": 3,
+          "collar": [
+            1,
+            -2
+          ],
+          "left": 4,
+          "right": 5,
+          "b": 0,
+          "probability": 0.25
+        }
+      ]
+    },
+    "neutral_colour": {
+      "left": 4,
+      "right": 1,
+      "initial_field": 0,
+      "first_reserve": 1,
+      "outgoing": [
+        {
+          "f": 1,
+          "collar": null,
+          "left": 1,
+          "right": 4,
+          "b": 0,
+          "probability": 1.0
+        }
+      ]
+    },
+    "equal_price": {
+      "left": 5,
+      "right": 1,
+      "initial_field": -2,
+      "first_reserve": 0,
+      "outgoing": [
+        {
+          "f": 2,
+          "collar": null,
+          "left": 1,
+          "right": 5,
+          "b": 0,
+          "probability": 1.0
+        }
+      ]
+    },
+    "charged_colour": {
+      "left": 5,
+      "right": 1,
+      "initial_field": -1,
+      "first_reserve": 8,
+      "outgoing": [
+        {
+          "f": 3,
+          "collar": null,
+          "left": 1,
+          "right": 5,
+          "b": 0,
+          "probability": 1.0
+        }
+      ]
+    }
+  },
+  "receivers": {
+    "direct": {
+      "intact": {
+        "paid_return": 0.125,
+        "terminal": [
+          {
+            "stock_0_12_16": [
+              0,
+              4,
+              5
+            ],
+            "field_A_B": [
+              0,
+              3
+            ],
+            "reserve_16": 0,
+            "exported": 0,
+            "probability": 0.125
+          },
+          {
+            "stock_0_12_16": [
+              4,
+              0,
+              5
+            ],
+            "field_A_B": [
+              0,
+              3
+            ],
+            "reserve_16": 0,
+            "exported": 0,
+            "probability": 0.125
+          },
+          {
+            "stock_0_12_16": [
+              5,
+              0,
+              4
+            ],
+            "field_A_B": [
+              0,
+              0
+            ],
+            "reserve_16": 9,
+            "exported": 0,
+            "probability": 0.625
+          },
+          {
+            "stock_0_12_16": [
+              5,
+              4,
+              0
+            ],
+            "field_A_B": [
+              0,
+              0
+            ],
+            "reserve_16": 9,
+            "exported": 0,
+            "probability": 0.125
+          }
+        ]
+      },
+      "copy": {
+        "paid_return": 0.125,
+        "terminal": [
+          {
+            "stock_0_12_16": [
+              0,
+              4,
+              5
+            ],
+            "field_A_B": [
+              0,
+              3
+            ],
+            "reserve_16": 0,
+            "exported": 0,
+            "probability": 0.125
+          },
+          {
+            "stock_0_12_16": [
+              4,
+              0,
+              5
+            ],
+            "field_A_B": [
+              0,
+              3
+            ],
+            "reserve_16": 0,
+            "exported": 0,
+            "probability": 0.375
+          },
+          {
+            "stock_0_12_16": [
+              5,
+              0,
+              4
+            ],
+            "field_A_B": [
+              0,
+              0
+            ],
+            "reserve_16": 9,
+            "exported": 0,
+            "probability": 0.375
+          },
+          {
+            "stock_0_12_16": [
+              5,
+              4,
+              0
+            ],
+            "field_A_B": [
+              0,
+              0
+            ],
+            "reserve_16": 9,
+            "exported": 0,
+            "probability": 0.125
+          }
+        ]
+      },
+      "withdraw": {
+        "paid_return": 0.0,
+        "terminal": [
+          {
+            "stock_0_12_16": [
+              4,
+              0,
+              5
+            ],
+            "field_A_B": [
+              0,
+              3
+            ],
+            "reserve_16": 0,
+            "exported": 0,
+            "probability": 0.25
+          },
+          {
+            "stock_0_12_16": [
+              5,
+              0,
+              4
+            ],
+            "field_A_B": [
+              0,
+              0
+            ],
+            "reserve_16": 0,
+            "exported": 9,
+            "probability": 0.25
+          },
+          {
+            "stock_0_12_16": [
+              5,
+              0,
+              4
+            ],
+            "field_A_B": [
+              0,
+              0
+            ],
+            "reserve_16": 9,
+            "exported": 0,
+            "probability": 0.25
+          },
+          {
+            "stock_0_12_16": [
+              5,
+              4,
+              0
+            ],
+            "field_A_B": [
+              0,
+              0
+            ],
+            "reserve_16": 0,
+            "exported": 9,
+            "probability": 0.25
+          }
+        ]
+      }
+    },
+    "withdrawals": {
+      "0": [
+        {
+          "moves": 0,
+          "accepted": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "remaining": 0
+        },
+        {
+          "moves": 0,
+          "accepted": [
+            0,
+            0,
+            0
+          ],
+          "remaining": 0
+        }
+      ],
+      "1": [
+        {
+          "moves": 1,
+          "accepted": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "remaining": 0
+        },
+        {
+          "moves": 1,
+          "accepted": [
+            0,
+            1,
+            0
+          ],
+          "remaining": 0
+        }
+      ],
+      "7": [
+        {
+          "moves": 7,
+          "accepted": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "remaining": 0
+        },
+        {
+          "moves": 2,
+          "accepted": [
+            0,
+            1,
+            1
+          ],
+          "remaining": 5
+        }
+      ],
+      "8": [
+        {
+          "moves": 8,
+          "accepted": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "remaining": 0
+        },
+        {
+          "moves": 1,
+          "accepted": [
+            1,
+            0,
+            0
+          ],
+          "remaining": 0
+        }
+      ],
+      "9": [
+        {
+          "moves": 9,
+          "accepted": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "remaining": 0
+        },
+        {
+          "moves": 2,
+          "accepted": [
+            1,
+            1,
+            0
+          ],
+          "remaining": 0
+        }
+      ],
+      "18": [
+        {
+          "moves": 18,
+          "accepted": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "remaining": 0
+        },
+        {
+          "moves": 3,
+          "accepted": [
+            1,
+            1,
+            1
+          ],
+          "remaining": 8
+        }
+      ]
+    },
+    "adjacent": {
+      "adjacent_pairs": 18,
+      "failed": [],
+      "displaced_eight": [
+        8,
+        9
+      ]
+    },
+    "waiting_12": {
+      "strict": {
+        "matched": {
+          "earned_arm_final_reserve": 9,
+          "receiver_fields": [],
+          "real": 1.0,
+          "imag": 0.0,
+          "return_probability": 1.0
+        },
+        "inert": {
+          "earned_arm_final_reserve": 9,
+          "receiver_fields": [],
+          "real": 0.540302305868,
+          "imag": 0.841470984808,
+          "return_probability": 0.770151152934
+        },
+        "half": {
+          "earned_arm_final_reserve": 9,
+          "receiver_fields": [],
+          "real": 0.87758256189,
+          "imag": 0.479425538604,
+          "return_probability": 0.938791280945
+        }
+      },
+      "eight": {
+        "matched": {
+          "earned_arm_final_reserve": 1,
+          "receiver_fields": [
+            3
+          ],
+          "real": 1.0,
+          "imag": -0.0,
+          "return_probability": 1.0
+        },
+        "inert": {
+          "earned_arm_final_reserve": 1,
+          "receiver_fields": [
+            3
+          ],
+          "real": 0.993833508539,
+          "imag": 0.11088262851,
+          "return_probability": 0.996916754269
+        },
+        "half": {
+          "earned_arm_final_reserve": 1,
+          "receiver_fields": [
+            3
+          ],
+          "real": 0.998457186999,
+          "imag": 0.055526982005,
+          "return_probability": 0.999228593499
+        }
+      },
+      "eight_one_one": {
+        "matched": {
+          "earned_arm_final_reserve": 0,
+          "receiver_fields": [
+            3,
+            1,
+            0
+          ],
+          "real": 1.0,
+          "imag": -0.0,
+          "return_probability": 1.0
+        },
+        "inert": {
+          "earned_arm_final_reserve": 0,
+          "receiver_fields": [
+            3,
+            1,
+            0
+          ],
+          "real": 1.0,
+          "imag": -0.0,
+          "return_probability": 1.0
+        },
+        "half": {
+          "earned_arm_final_reserve": 0,
+          "receiver_fields": [
+            3,
+            1,
+            0
+          ],
+          "real": 1.0,
+          "imag": -0.0,
+          "return_probability": 1.0
+        }
+      }
+    }
+  },
+  "funding": {
+    "bridges": [
+      {
+        "level": 3,
+        "ends": [
+          100,
+          103
+        ],
+        "f": 6,
+        "donors": [],
+        "outgoing": [],
+        "available": 0,
+        "opened": true,
+        "terminal_levels": [
+          0,
+          27
+        ]
+      },
+      {
+        "level": 3,
+        "ends": [
+          234,
+          235
+        ],
+        "f": 3,
+        "donors": [],
+        "outgoing": [],
+        "available": 0,
+        "opened": true,
+        "terminal_levels": [
+          0,
+          9
+        ]
+      },
+      {
+        "level": 3,
+        "ends": [
+          403,
+          400
+        ],
+        "f": 1,
+        "donors": [
+          -2
+        ],
+        "outgoing": [
+          1
+        ],
+        "available": 3,
+        "opened": true,
+        "terminal_levels": [
+          0,
+          3
+        ]
+      },
+      {
+        "level": 3,
+        "ends": [
+          1049,
+          726
+        ],
+        "f": -3,
+        "donors": [
+          -6
+        ],
+        "outgoing": [
+          -3
+        ],
+        "available": 27,
+        "opened": true,
+        "terminal_levels": [
+          0,
+          27
+        ]
+      },
+      {
+        "level": 4,
+        "ends": [
+          86,
+          217
+        ],
+        "f": 0,
+        "donors": [
+          -3
+        ],
+        "outgoing": [
+          0
+        ],
+        "available": 9,
+        "opened": true,
+        "terminal_levels": [
+          0,
+          9
+        ]
+      },
+      {
+        "level": 4,
+        "ends": [
+          234,
+          235
+        ],
+        "f": 3,
+        "donors": [],
+        "outgoing": [],
+        "available": 0,
+        "opened": true,
+        "terminal_levels": [
+          0,
+          9
+        ]
+      },
+      {
+        "level": 4,
+        "ends": [
+          732,
+          726
+        ],
+        "f": 3,
+        "donors": [],
+        "outgoing": [],
+        "available": 0,
+        "opened": true,
+        "terminal_levels": [
+          0,
+          9
+        ]
+      },
+      {
+        "level": 4,
+        "ends": [
+          1978,
+          1979
+        ],
+        "f": 0,
+        "donors": [
+          -3
+        ],
+        "outgoing": [
+          0
+        ],
+        "available": 9,
+        "opened": true,
+        "terminal_levels": [
+          0,
+          9
+        ]
+      },
+      {
+        "level": 4,
+        "ends": [
+          2773,
+          2775
+        ],
+        "f": 0,
+        "donors": [
+          -3
+        ],
+        "outgoing": [
+          0
+        ],
+        "available": 9,
+        "opened": true,
+        "terminal_levels": [
+          0,
+          9
+        ]
+      },
+      {
+        "level": 4,
+        "ends": [
+          3187,
+          3184
+        ],
+        "f": 0,
+        "donors": [
+          -3
+        ],
+        "outgoing": [
+          0
+        ],
+        "available": 9,
+        "opened": true,
+        "terminal_levels": [
+          0,
+          9
+        ]
+      },
+      {
+        "level": 4,
+        "ends": [
+          3665,
+          3676
+        ],
+        "f": 1,
+        "donors": [
+          -2
+        ],
+        "outgoing": [
+          1
+        ],
+        "available": 3,
+        "opened": true,
+        "terminal_levels": [
+          0,
+          3
+        ]
+      },
+      {
+        "level": 4,
+        "ends": [
+          3738,
+          3741
+        ],
+        "f": 0,
+        "donors": [
+          -3
+        ],
+        "outgoing": [
+          0
+        ],
+        "available": 9,
+        "opened": true,
+        "terminal_levels": [
+          0,
+          9
+        ]
+      }
+    ],
+    "identical_donors": [
+      {
+        "donors": [],
+        "outgoing": [],
+        "available": 0,
+        "opened": false,
+        "terminal_levels": [
+          0
+        ]
+      },
+      {
+        "donors": [
+          -3
+        ],
+        "outgoing": [
+          0
+        ],
+        "available": 9,
+        "opened": false,
+        "terminal_levels": [
+          9
+        ]
+      },
+      {
+        "donors": [
+          -3,
+          -3
+        ],
+        "outgoing": [
+          0,
+          0
+        ],
+        "available": 18,
+        "opened": false,
+        "terminal_levels": [
+          18
+        ]
+      },
+      {
+        "donors": [
+          -3,
+          -3,
+          -3
+        ],
+        "outgoing": [
+          0,
+          0,
+          0
+        ],
+        "available": 27,
+        "opened": true,
+        "terminal_levels": [
+          0,
+          27
+        ]
+      }
+    ]
+  }
+}

@@ -8,6 +8,12 @@
 
 This is an experimental candidate on small trees. [Reciprocal Seam](../reciprocal_seam/SPEC.md) remains the main law. No row grade, observation of a particle or submission transfers to v4.
 
+## Can repair pay for motion?
+
+**[One local work register](research/work/README.md) is the smallest working change tested for sharp electric transfers.** Store what the link releases and require the same register to pay for the next increase. On fresh preparations of the Level 1 path, a repair pays for a later move with probability 1/8. Taking the work away prevents that move. A second test transfers energy between two contacts. The [original five-level detector](research/work/CODE.md) retains all twelve responses if the register stays coherent.
+
+This trial changes the release probabilities and can refuse an unfunded repair. [Twelve bridges](research/work/SOURCE.md) show why a fixed nine per double cannot supply every opening. The [finite proof](research/work/PROOF.md) gives a sufficient initial budget and a way to transfer it from other prepared links. The physical source and controller still need independent measurements. This variant is separate from the registered predictions below.
+
 ## Which change is worth keeping?
 
 **Keep the original repair and common port service. Test the release rule separately.** No tested change answers all four questions. The simplest rule that restores the internal sign periodically uses the old whole exchange. It also gives deterministic routes with no dependence of sharp arrivals on the field. The registered v4 rotation gives field-dependent motion at the cost of a new rate and a work question. Keep those predictions separate.
@@ -42,7 +48,7 @@ On an isolated contact, changing the starting electric reading changes the chanc
 
 A single active pair balances its exchange and electric work. On a path, reading the two pairs separately misses a contribution. **A joint comparison in contact order restores a conserved quantity for equal charges. Its extension fails when the electric price changes.** The [three-holder calculation](SPEC.md#switching-contacts) rules out repairing that extension by adjusting constant weights on those three readings. It leaves other comparisons open.
 
-The most useful next reading is an independent transfer of work on the same three holders. At launch of the equal real superposition of the lower at 0 or 16, the calibrated cycle comparison predicts **3.851078** and adding separate contact readings gives **2.633972**. A transfer measurement with absolute error below .60 per prediction could distinguish them. The preparation and switch must be priced independently. Only then can one ask whether the same unit prices a moving packet, a broken group and the onset in a probe response.
+The [paid comparison](research/work/README.md) tests independent transfer under a changed contact. For registered v4 an independent transfer of work on the same three holders remains open. At launch of the equal real superposition of the lower at 0 or 16, the calibrated cycle comparison predicts **3.851078** and adding separate contact readings gives **2.633972**. A transfer measurement with absolute error below .60 per prediction could distinguish them. The preparation and switch must be priced independently. Only then can one ask whether the same unit prices a moving packet, a broken group and the onset in a probe response.
 
 ## Reproduce
 
@@ -53,6 +59,7 @@ python -B -m model run --law reciprocal_seam_v4 --check
 python -B -m model.candidate_laws.reciprocal_seam_v4.cell
 python -B -m model.candidate_laws.reciprocal_seam_v4.charts
 python -B -m model.candidate_laws.reciprocal_seam_v4.delivery
+python -B -m model.candidate_laws.reciprocal_seam_v4.research.work.study
 python -B -m model evaluate --law reciprocal_seam_v4
 python -B -m pytest -q -W error -o consider_namespace_packages=true model/candidate_laws/reciprocal_seam_v4
 (cd Lean && lake env lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam_v4/Path.lean)
