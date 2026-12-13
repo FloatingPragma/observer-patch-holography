@@ -38,6 +38,15 @@ A [short calibration](../threshold_readout/origin.md) predicts the stationary fr
 
 ## Can one charged preparation supply both readings?
 
+[Open a vacancy and double at one contact](charged_pair/opening.md).
+On the two-count alternating guide the response inferred from two
+charge reports agrees with an independent interference test. The
+smallest positive inverse curvature over its integer electric
+settings lies between .05001534 and .05001535 sweeps per squared
+cell. Fresh copies of all 218 sharp Level 4 openings admit a
+calibrated one-contact test. The field sign and absolute price
+remain unresolved by that test.
+
 [Two compact signals](charged_pair/README.md) each carry one lower and
 one upper. The same 200 holders measure their stationary frequencies
 against separated reports and their responses to opposite kicks. At

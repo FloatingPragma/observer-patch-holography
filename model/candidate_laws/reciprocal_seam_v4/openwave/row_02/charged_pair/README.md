@@ -8,7 +8,15 @@ per sweep above the reference. The other signal has the same charge,
 opposite recoil and a different frequency. Neither has a unique claim
 to the name electron.
 
-[Preparations](modes.py) · [Registered flight](guide.py) · [Terminal experiment](weigh.py) · [Reader](meter.py) · [Readings](weigh.json) · [Independent replay](test_weigh.py) · [Four algebraic checks](Reading.lean)
+[Preparations](modes.py) · [Registered flight](guide.py) · [Terminal experiment](weigh.py) · [Reader](meter.py) · [Readings](weigh.json) · [Independent replay](test_weigh.py) · [Algebra](Reading.lean)
+
+**[Start from a local opening](opening.md)** on the two-count guide.
+Two charge counts and a separate interference test measure the
+response without preparing a moving mode. The lightest positive
+inverse curvature on that integer field family is .05001534 to
+.05001535. The [archive test](opening.md#a-single-question-after-a-recorded-opening)
+also works on sharp replicas of all 218 strict sources. The
+five-count comparison below has its own clock.
 
 ## What changes from the collision experiment?
 
@@ -408,7 +416,9 @@ p=model.candidate_laws.reciprocal_seam_v4.openwave.row_02.charged_pair
 python -B -W error -m "$p.weigh"
 python -B -W error -m "$p.launch"
 python -B -W error -m "$p.dispersion"
-python -B -W error -m pytest -q -p no:cacheprovider -o consider_namespace_packages=true --pyargs "$p.test_weigh" "$p.test_launch" "$p.test_dispersion"
+python -B -W error -m "$p.opening"
+python -B -W error -m "$p.archived_openings"
+python -B -W error -m pytest -q -p no:cacheprovider -o consider_namespace_packages=true --pyargs "$p.test_weigh" "$p.test_launch" "$p.test_dispersion" "$p.test_opening" "$p.test_archived_openings"
 node model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/launch.mjs ../large-defect-collider
 (cd Lean && lake env lean ../model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/Reading.lean)
 ~~~

@@ -46,4 +46,30 @@ theorem two_currents (m invSpeedSq k A B : F)
   rw [first, second]
   constructor <;> grind
 
+/-- Strict odd input. The first right charge probability is half the
+squared norm of (c, (r+1)t), with t² equal to the transfer rate. -/
+theorem first_charge (c r t : F) (unit : c^2 + (1+r^2)*t^2 = 1) :
+    c^2 + ((r+1)*t)^2 = 1 + 2*r*t^2 := by
+  grind
+
+/-- At rest the two lines have equal weight in the strict source.
+For b=c+i r t and imaginary hop i t, the rest block has top
+row (b²+t², -2 r t²) up to the sign of the even port. -/
+theorem even_port (c r t : F) (unit : c^2 + (1+r^2)*t^2 = 1) :
+    (c^2-(r*t)^2+t^2) = 1-2*r^2*t^2 ∧
+    (2*r*t^2)^2 + (2*c*r*t)^2 = 1-(1-2*r^2*t^2)^2 := by
+  constructor <;> grind
+
+/-- Squared sine from the trace, with inverse curvature m. The
+right side is nonnegative over the reals for every electric field. -/
+theorem floor_certificate (p r m c : F) (unit : c^2 + (1+r^2)*p = 1)
+    (curve : (m*p)^2 = 1-(1-2*r^2*p)^2) :
+    p^2*(m^2-(2*r)^2) = p*(2*r*c)^2 := by
+  grind
+
+/-- Only the two nearest integer fields can have unit detuning index. -/
+theorem field_index (f : Int) :
+    f = -1 ∨ f = -2 ∨ 2*f+3 ≥ 3 ∨ 2*f+3 ≤ -3 := by
+  omega
+
 end ReciprocalSeam.ChargedPair

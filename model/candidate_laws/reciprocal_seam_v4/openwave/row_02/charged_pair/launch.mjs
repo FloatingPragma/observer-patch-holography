@@ -1,4 +1,4 @@
-// Reconstruct the unfiltered launch from Collider columns and replay all 100 counts.
+// Reconstruct both unfiltered launches from Collider columns and replay their readings.
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
@@ -18,8 +18,14 @@ assert.equal(k.electric_abi_version(), 1);
 const {owners, wiring, seed} = enrolledSphere({level:doc.level, seed:doc.seed});
 assert.equal(owners, 5120);
 assert.equal(seed, String(doc.seed));
-const path = doc.holders, n = path.length, a = path.indexOf(observed.source[0]);
-assert.equal(path[a+1], observed.source[1]);
+const short = JSON.parse(readFileSync(new URL('opening.json', import.meta.url)));
+const waves = JSON.parse(readFileSync(new URL('../../row_30/waves.json', import.meta.url)));
+for (const key of ['level','seed','manifest_sha256','archive_sha256']) {
+  assert.equal(short[key], doc[key]);
+  assert.equal(short[key], waves[key]);
+}
+assert.deepEqual(short.holders, waves.holders);
+assert.deepEqual(short.priorities, waves.ranks);
 const linked = (i,j) => wiring.peers.slice(3*i, 3*i+3).includes(j);
 const column = (op,x,y,i=0) => Array.from({length:6}, (_,j)=>k.electric_term_value(op,x,y,i,j));
 for (const x of [0,4,5]) for (const y of [0,4,5]) {
@@ -28,18 +34,24 @@ for (const x of [0,4,5]) for (const y of [0,4,5]) {
 }
 const delta = column(1,5,0)[5];
 assert.equal(delta, 3);
-const layers = [], ready = Array(n).fill(0);
-const order = doc.priorities.map((_,j)=>j).sort((i,j)=>doc.priorities[i]-doc.priorities[j]);
-for (const j of order) {
-  const t = Math.max(ready[j],ready[j+1]);
-  (layers[t] ??= []).push(j);
-  ready[j] = ready[j+1] = t+1;
+function schedule(chart) {
+  const layers = [], ready = Array(chart.holders.length).fill(0);
+  const order = chart.priorities.map((_,j)=>j).sort((i,j)=>chart.priorities[i]-chart.priorities[j]);
+  for (const j of order) {
+    const t = Math.max(ready[j],ready[j+1]);
+    (layers[t] ??= []).push(j);
+    ready[j] = ready[j+1] = t+1;
+  }
+  return layers;
 }
-assert.deepEqual(layers, doc.layers);
-assert.equal(layers.length, observed.counts_per_sweep);
 const charge = x => k.electric_charge_thirds(x);
 const g = Math.PI/4;
-function flight(panel, bank) {
+function flight(panel, bank, chart, source) {
+  const path = chart.holders, n = path.length, a = path.indexOf(source.source[0]);
+  assert.equal(path[a+1], source.source[1]);
+  const layers = schedule(chart);
+  assert.equal(layers.length, source.counts_per_sweep);
+  if (chart === doc) assert.deepEqual(layers, doc.layers);
   const f = panel.field, balance = new Int32Array(owners), price = [0];
   assert.equal(bank.field, f);
   function put(i,j,e) {
@@ -47,11 +59,21 @@ function flight(panel, bank) {
     balance[i] += e;
     balance[j] -= e;
   }
-  for (const link of panel.fixed) put(...link);
-  for (const [j,x] of panel.held) balance[j] -= charge(x);
+  if (chart === short) {
+    // The fixed exterior routing is linear in f. Combine the two Row 30
+    // solutions, then verify every outward sum, including the added settings.
+    for (const r of waves.charged) for (const [i,j,e] of r.external) {
+      put(i,j,e*(r.f === 0 ? 1+f : -f));
+    }
+    for (const j of [1,2,3]) balance[j] -= charge(j);
+  } else {
+    for (const link of panel.fixed) put(...link);
+    for (const [j,x] of panel.held) balance[j] -= charge(x);
+  }
   balance[path[0]] -= charge(5);
   for (let j=0; j<n-1; j++) {
-    const e = j<72 ? -3 : j>=128 ? 0 : j%2 ? -3-f : f;
+    const middle = j%2 ? -3-f : f;
+    const e = chart === short ? middle : j<72 ? -3 : j>=128 ? 0 : middle;
     put(path[j],path[j+1],e);
     price.push(price[j]+((e+delta)**2-e**2)/108);
   }
@@ -90,9 +112,29 @@ function flight(panel, bank) {
   }
   const prob = (x,y) => re[x*n+y]**2+im[x*n+y]**2;
   const close = (u,v) => assert.ok(Math.abs(u-v)<2e-11, [u,v].join(' vs '));
-  for (let t=0; t<=100; t++) {
-    if (t && t%5===0) close(prob(a,a+1)+prob(a+1,a),bank.both_occupied[t/5-1]);
-    const stop = panel.unfiltered.find(r=>r.count===t);
+  function even(theta) {
+    let u = 0, v = 0;
+    for (let x=0; x<n; x++) {
+      const arg = theta*Math.floor(x/2), c = Math.cos(arg), s = Math.sin(arg);
+      for (let i=x*n; i<(x+1)*n; i++) {
+        u += c*re[i]+s*im[i];
+        v += c*im[i]-s*re[i];
+      }
+    }
+    return (u*u+v*v)/(n*(n-1));
+  }
+  const at = x => Array.from({length:n}, (_,y)=>prob(x,y)).reduce((u,v)=>u+v,0);
+  const last = chart === short ? 4 : 100;
+  for (let t=0; t<=last; t++) {
+    if (chart === short) {
+      if (t===1) close(at(a+1),bank.rates.right);
+      if (t===2) close(at(a-1)+at(a+2),bank.rates.out);
+      if (t===2 || t===4) {
+        close(even(Math.PI),bank.rates['rest'+t/2]);
+        close(even(1.5*Math.PI),bank.rates['turn'+t/2]);
+      }
+    } else if (t && t%5===0) close(prob(a,a+1)+prob(a+1,a),bank.both_occupied[t/5-1]);
+    const stop = panel.unfiltered?.find(r=>r.count===t);
     if (stop) {
       let total = 0, near = 0;
       for (let x=0; x<n; x++) for (let y=0; y<n; y++) {
@@ -103,7 +145,7 @@ function flight(panel, bank) {
       close(total,1);
       close(near,stop.close);
     }
-    if (t===100) break;
+    if (t===last) break;
     for (let x=0; x<n; x++) {
       const c = Math.cos(price[x]), s = Math.sin(price[x]);
       for (let i=x*n; i<(x+1)*n; i++) {
@@ -112,10 +154,12 @@ function flight(panel, bank) {
         im[i] = c*z-s*r;
       }
     }
-    for (const j of layers[t%5]) visit(j);
+    for (const j of layers[t%layers.length]) visit(j);
   }
 }
 assert.equal(doc.backgrounds.length,2);
 assert.equal(observed.panels.length,2);
-doc.backgrounds.forEach((p,i)=>flight(p,observed.panels[i]));
-console.log('Collider wiring, electric columns, 40 joint returns and 14 separation readings verified');
+doc.backgrounds.forEach((p,i)=>flight(p,observed.panels[i],doc,observed));
+assert.equal(short.panels.length,4);
+short.panels.forEach(p=>flight(p,p,short,short));
+console.log('Collider wiring, electric columns, 40 returns, 14 separations and 24 opening rates verified');
