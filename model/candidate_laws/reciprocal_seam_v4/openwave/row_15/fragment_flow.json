@@ -1,0 +1,85 @@
+{
+  "manifest": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "count_sha256": "bc00a715da2dda4020be2f9a51d3946876d5d79f6263916233480c8405b9fea7",
+  "nonzero_middle": {
+    "wait": 0.0,
+    "joined": 0.33160614767654983
+  },
+  "sections": [
+    {
+      "reflection": 1,
+      "neutral": 1,
+      "electric_trace": 420,
+      "exchange_trace": 168,
+      "cells": 96,
+      "tightest_centre_gap": 1.1334e-05,
+      "turns": 7,
+      "minimum": 1.73668152179582,
+      "maximum": 7.768569719057801,
+      "changed_lines": [
+        [
+          28,
+          1
+        ],
+        [
+          30,
+          -1
+        ]
+      ]
+    },
+    {
+      "reflection": 1,
+      "neutral": -1,
+      "electric_trace": 420,
+      "exchange_trace": 192,
+      "cells": 15,
+      "tightest_centre_gap": 0.177581163,
+      "turns": 11,
+      "minimum": 2.357486510592487,
+      "maximum": 8.484654409578805,
+      "changed_lines": []
+    },
+    {
+      "reflection": -1,
+      "neutral": 1,
+      "electric_trace": 420,
+      "exchange_trace": 172,
+      "cells": 64,
+      "tightest_centre_gap": 0.000445909,
+      "turns": 7,
+      "minimum": 1.8816518895719132,
+      "maximum": 8.080425710797591,
+      "changed_lines": [
+        [
+          33,
+          1
+        ],
+        [
+          35,
+          -1
+        ]
+      ]
+    },
+    {
+      "reflection": -1,
+      "neutral": -1,
+      "electric_trace": 420,
+      "exchange_trace": 188,
+      "cells": 70,
+      "tightest_centre_gap": 0.000453304,
+      "turns": 10,
+      "minimum": 2.130110660031666,
+      "maximum": 8.087344245970183,
+      "changed_lines": [
+        [
+          31,
+          1
+        ],
+        [
+          36,
+          -1
+        ]
+      ]
+    }
+  ]
+}

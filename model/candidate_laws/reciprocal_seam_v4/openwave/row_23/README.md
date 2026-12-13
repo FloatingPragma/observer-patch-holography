@@ -2,6 +2,10 @@
 
 **Registered v4 · Open locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-23)
 
+**[A six-holder reading predicts the twelve-holder echo](../threshold_readout/held_echo.md)**. Its amplitude falls from .02047 to .00566 with the interaction coefficient unchanged. A deliberate increase of the pulse gives .00690. The independent transition scale changes with the length available to the same charge.
+
+**[On the charged guide](../threshold_readout/charged_onset_echo.md)** two probe patterns miss the .252680 transition and respond at .848062 radians per sweep. A one-link driver and receiver restore the lower response. The same-count angle changes by a factor of six, while the coefficient stays at 1/108 after accounting for the complete circuits.
+
 **[One port distinguishes two exchange rules](../threshold_readout/band_control.md)** on each of [two measured transfer bands](../threshold_readout/transfer_scale.md) even with the initial setting and bridge loading hidden. The control works at counts 415 and 400. The registered rule still needs an intrinsic change with transferred momentum and an independent charged threshold.
 
 **[Two probes with the same charged launch](../threshold_readout/connected_scale.md)** give final order probabilities .187872 and .518431. [Measure at the collision](../threshold_readout/charge_detuning.md) with an electric step on the crossed link. The local electric to exchange ratio agrees within .8% under the stated precision and contact model. The detector resolves a 25% change confined to the encounter. The incoming settings leave the scale of the momentum transfer open.

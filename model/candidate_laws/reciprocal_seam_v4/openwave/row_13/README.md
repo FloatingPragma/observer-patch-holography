@@ -1,5 +1,9 @@
 # Row 13 · Do three tagged groups persist together?
 
+**[Pay the switching work on both releases](cycle_work.md)**. At 1,220 sweeps the joined cumulative mean still beats all five independent divisions. At 1,240 it exceeds a stationary split even allowing the entire range of an active endpoint price. The electric change and net work have opposite signs in 46 of 100 blocks.
+
+**[A low price forces local change](stationary_tag.md)** even if all readings repeat at the end of each sweep. On the twelve holders, a visit cost below 3.482 requires a binary comparison to change by more than .00118. [A distinct conserved-price test](../row_15/turn_threshold.md) bounds how much of the same release would have to occupy the lowest turn to beat an isolated pair. A shared binding threshold remains open.
+
 **[Two successive comparison results](double_port.md)** exclude complete separation into two neutral colour determinants at every completed count on a twelve-holder guide. [One extra preparation pass](one_filter.md) suffices. With [four passes](filtered_split.md), at least .034% of the weight stays outside the entire split span. Large split probabilities remain possible. The [weaker one-sweep reading](whole_release.md) and [fixed-gap bound](conserved_tag.md) test different alternatives.
 
 **[What changes over 8,000 records?](late_cost.md)** On input 6 of the four-pass family the cumulative cost stays below [uninterrupted independent fragments](continuous_split.md) at every twenty-sweep checkpoint through 1,220. From 1,240 through 2,000 it exceeds a feasible independent price, while both port comparisons persist. These records separate persistence from a permanent price advantage.

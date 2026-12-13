@@ -2,6 +2,10 @@
 
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
+**[Can one sweep action price two independent copies?](openwave/row_15/bridge_path.md)** On six holders two preparations with identical local readings expose a failure of additivity. [A second clock calibration](openwave/row_15/history_bridge.md) passes that test and fails on a different input. On twelve holders [one parked link](openwave/row_13/stationary_tag.md) reveals motion within a low-cost sweep, and [an endpoint charge](openwave/row_14/companion_memory.md) remembers an early label for a finite time.
+
+**[Read the work of switching contacts](openwave/row_13/cycle_work.md)** on the same 8,000-count flight. The measured correction leaves the price reversal intact. A [shorter guide predicts the longer guide’s echo](openwave/threshold_readout/held_echo.md) using the same electric coefficient.
+
 **[One detector twice](openwave/row_13/double_port.md)** excludes complete separation into a specified pair of colour determinants at any completed count on a prepared guide. [Charge labels can reverse](openwave/row_14/charge_anchor.md) and [the price advantage can disappear](openwave/row_13/late_cost.md) while the test still passes. On a separate release, [the catalogue reader](openwave/rest_reference/energy_index.md) distinguishes two relative energy measurements on all twelve settings.
 
 **[Can observers assign a rest energy?](openwave/row_02/README.md)** Charge and occupancy at one receiver separate a stationary transition on the [prepared triples](openwave/rest_reference/README.md). A [speed and phase comparison](openwave/transfer/shell.md) independently gives a neutral packet inertia. The two measurements use different excitations. The [v4 catalogue](https://ldc.floatingpragma.ai/catalogue.html?law=reciprocal_seam_v4) keeps the primary records and prepared releases separate.

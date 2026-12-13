@@ -1,5 +1,7 @@
 # Row 02 · What could an observer use as a rest energy?
 
+**[Identical local averages can hide a joint price difference](../row_15/bridge_path.md)** under one continuous prescription. [A coherent comparison](../row_15/joined_action.md) can read the difference between joined and isolated means once the reference is supplied. The separate [signed-ten control](../row_15/fragment_flow.md) shows why a sweep phase alone cannot calibrate the rest energy of a catalogue triple.
+
 **[Five charge frequencies price the same launch twice](../rest_reference/paired_excess.md)** on all twelve settings. The sweep excess is higher in ten settings and lower in two. [Two local tests](../rest_reference/stock_gradient.md) detect every relative price direction on three holders. A common price per conserved stock cancels. [The two-port bound](../row_15/packet_width.md) also excludes one sharp line for each tested six-input packet on the separate twelve-holder guide.
 
 **[The clock discrepancy persists even at zero mean switch work](../rest_reference/switch_action.md)** on one of the twelve three-holder settings. Position frequencies predict both work and the measured transition. The [same panel comparison](../rest_reference/energy_index.md) is available by issuer.

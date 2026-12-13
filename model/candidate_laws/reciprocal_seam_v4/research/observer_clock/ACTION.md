@@ -1,5 +1,11 @@
 # What action follows from the source?
 
+**[Measure the switch work separately](../../openwave/row_15/switch_pair.md)**. On a prepared pair of triples the changed central cut accounts for the entire net work. On the [signed ten](../../openwave/row_15/switch_signed.md) the next active link borders that cut and contributes an exchange sign. It can dominate the answer. These are changes of the registered active generator on the observers’ own continuing records.
+
+**[A finite interacting action on six holders](../../openwave/row_15/joined_action.md)** follows from the ordered generators and a common duration interpolation. The [disconnected control](../../openwave/row_15/bridge_path.md) rules out requiring this action to vary continuously through the join and to give additive isolated means. [Selecting a turn by shorter delays](../../openwave/row_15/history_bridge.md) fails on another input. The source still predicts every individual visit. A physical rest price needs an independent comparison.
+
+**[The signed work over a whole flight](../../openwave/row_13/cycle_work.md)** telescopes to the active price change at the endpoints. The integrated visit cost can keep growing. Adding or deducting the measured work on both guides leaves the comparison reversed on the same released input.
+
 **[Which finite action do the clocks select?](../../openwave/rest_reference/additive_clock.md)** On independent triples, continuity from zero along the calibrated source fixes an additive generator even across phase coincidences. [Charge records alone after calibration](../../openwave/rest_reference/charge_lift.md) recover its excess. A [trace identity](../../openwave/rest_reference/stock_gradient.md#a-trace-check-and-the-remaining-freedom) ties the parity sums to the same source, leaving a common shift unresolved. On a separate guide [two local clocks](../../openwave/row_15/count_energy.md) show how a fixed synchronization can corrupt that comparison.
 
 **[A differential test for the volume action](../../openwave/consensus/proper_response.md)** requires a full-rank common area response on two timing variations if both tested regions share one volume per preparation. The conditional obstruction leaves the identification of proper duration, physical volume and area open.
