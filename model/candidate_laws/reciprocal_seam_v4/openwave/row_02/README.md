@@ -52,6 +52,12 @@ A [short calibration](../threshold_readout/origin.md) predicts the stationary fr
 
 ## Can one charged preparation supply both readings?
 
+**[Test two copies of the weighed charge](charged_pair/fork.md).**
+The first six contacts admit identical charge records with
+opposite exchange signs. Two more booked contacts and three
+local pulses select the plus sign for the bare lower under the
+calibrated hopping law on all five settings.
+
 **[Compare charge transfer with no transfer](charged_pair/formation.md).**
 At 1950 four charge readings per stop recover all eight frequencies
 of each arm. The two arms predict the lowest joint transfer

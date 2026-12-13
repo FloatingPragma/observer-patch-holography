@@ -10,6 +10,13 @@ to the name electron.
 
 [Preparations](modes.py) · [Registered flight](guide.py) · [Terminal experiment](weigh.py) · [Reader](meter.py) · [Readings](weigh.json) · [Independent replay](test_weigh.py) · [Algebra](Reading.lean)
 
+**[Test the exchange sign of the weighed lower](fork.md).**
+Two copies return to the same holders by eleven routes. Three
+local pulses isolate a pair with opposite permutations. On all
+five settings the return selects the plus sign under the
+calibrated hopping law. Repeating the ordinary order alone
+admits an exact imitation with the opposite sign.
+
 **[Deliver one lower into vacancies](formation.md).**
 A strict repair at 1951–1948 supplies a lower. With a single
 central contact the observers compare transfer and no transfer.
@@ -459,6 +466,7 @@ python -B -W error -m "$p.emission"
 python -B -W error -m "$p.exchange"
 python -B -W error -m "$p.impulse"
 python -B -W error -m "$p.formation"
+python -B -W error -m "$p.fork"
 python -B -W error -m "$p.dispersion"
 python -B -W error -m "$p.opening"
 python -B -W error -m "$p.archived_openings"

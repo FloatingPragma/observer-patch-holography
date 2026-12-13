@@ -4,7 +4,7 @@ import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import {resolve} from 'node:path';
 import {pathToFileURL} from 'node:url';
-import {replay} from './formation.mjs';
+import {replay, returnTest} from './formation.mjs';
 
 assert.ok(process.argv[2], 'node launch.mjs PATH_TO_LDC');
 const local = name => resolve(process.argv[2], 'docs/LSS', name);
@@ -41,6 +41,10 @@ const formed = JSON.parse(readFileSync(new URL('formation.json', import.meta.url
 for (const key of ['level','seed','manifest_sha256','archive_sha256']) assert.equal(formed[key],doc[key]);
 replay(formed, linked, column, x=>k.electric_charge_thirds(x), owners);
 console.log('Charge formation, both wait controls and delayed joint rates verified');
+const fork = JSON.parse(readFileSync(new URL('fork.json', import.meta.url)));
+for (const key of ['level','seed','manifest_sha256','archive_sha256']) assert.equal(fork[key],doc[key]);
+returnTest(fork,formed,column);
+console.log('Eleven return routes and five exchange comparisons verified');
 const delta = column(1,5,0)[5];
 assert.equal(delta, 3);
 function schedule(chart) {

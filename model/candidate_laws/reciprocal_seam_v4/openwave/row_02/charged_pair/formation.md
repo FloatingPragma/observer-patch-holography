@@ -86,8 +86,17 @@ the receiving row of the central contact, the four rates obey
     Z = R(1) − R(−1) + i[R(−i) − R(i)] = 4 c B conjugate(a A).
 
 All link writes are included. A separate mark of the transfer
-would destroy the interference. The charge probabilities in the
-receipt are ideal simulated rates with required absolute accuracy
+would destroy the interference. For example, copy the first
+arrival at 1950 into an unread bit. During flight the receiving
+arm contains either zero or one lower. Each sharp word belongs
+to just one alternative, so all sharp flight probabilities
+survive. The bit makes the cross term at the final contact zero.
+The [test](test_fork.py) checks all 1,041 flight stops and
+verifies that the four rates lose their spread of over .497 at
+the first sweep on each setting.
+
+The charge probabilities in the receipt are ideal simulated
+rates with required absolute accuracy
 10⁻⁹. No sampling confidence is claimed.
 
 For a lower moved to position j on the right and a vacancy to
@@ -284,4 +293,6 @@ for each lower multiplies both alternatives by the same phase.
 The comparison cannot fix that cost. Spatial spin, lepton
 family and the conversion to laboratory units require independent
 evidence. The deficit in this prepared material has no established
-positron interpretation.
+positron interpretation. The [two-copy return](fork.md)
+tests whether the bare lower itself has the odd exchange sign
+under the registered contact calibration.

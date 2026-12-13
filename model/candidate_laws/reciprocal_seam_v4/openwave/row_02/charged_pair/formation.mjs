@@ -126,3 +126,63 @@ export function replay(data, linked, column, charge, owners) {
     for (const [i,n] of [0,data.lag].entries()) reports[n].forEach((a,j)=>check(a,p.both[i][j]));
   }
 }
+
+// Enumerate tagged routes. Erase the tags before asking for the same two charges.
+export function returnTest(data, source, column) {
+  const [d,c,a] = source.holders.slice(6,9), b = source.donor;
+  assert.equal(data.centre,c);
+  assert.deepEqual(data.terminal_lower,[c,d]);
+  assert.deepEqual(data.contacts,[a,b,d,a,b,d,b,a]);
+  assert.deepEqual(data.after_counts,[[1,c],[4,a],[5,c]]);
+  const marks = new Map(data.after_counts);
+  const gates = [a,b,d];
+  for (const [i,p] of data.panels.entries()) {
+    const prep = source.panels[i];
+    assert.deepEqual([p.field,p.bridge],[prep.field,prep.bridge]);
+    assert.deepEqual(p.outward,[prep.bridge,prep.strict.final,0-prep.field]);
+    for (const [name,rate] of [['registered',g],['half_exchange',g/2]]) {
+      const paths = [];
+      function visit(n,pos,field,amp,degree,locked,mark) {
+        if (n===8) {
+          if (pos.includes(c) && pos.includes(d)) {
+            assert.deepEqual(field,p.outward);
+            paths.push({amp,degree,locked,mark,odd:pos[0]===d});
+          }
+          return;
+        }
+        const leaf = data.contacts[n], k = gates.indexOf(leaf);
+        const x = pos.includes(c) ? 5 : 0, y = pos.includes(leaf) ? 5 : 0;
+        const delta = column(1,x,y)[5], e = field[k];
+        const staticPhase = phase(-field.reduce((sum,t)=>sum+t*t,0)/108);
+        const branch = x===y ? [[1,0]] : turn(((e+delta)**2-e*e)/108,rate)[0];
+        for (const [move,value] of branch.entries()) {
+          const out = !move ? pos : pos.map(j=>j===c ? leaf : j===leaf ? c : j);
+          const links = [...field];
+          if (move) links[k] += delta;
+          visit(n+1,out,links,mul(amp,mul(staticPhase,value)),
+            degree+Number(out.includes(marks.get(n+1))),locked+Number(!delta),
+            n===0 ? Number(out.includes(c)) : mark);
+        }
+      }
+      visit(0,[c,d],p.outward,[1,0],0,0,0);
+      assert.equal(paths.length,11);
+      for (let j=0; j<7; j++) {
+        const sums = [[0,0],[0,0]];
+        let odd = [0,0], disguised = [0,0];
+        for (const path of paths) {
+          const z = mul(path.amp,phase(2*Math.PI*j*path.degree/7));
+          sums[path.mark] = add(sums[path.mark],z);
+          const tagged = path.odd ? mul(z,[-1,0]) : z;
+          odd = add(odd,tagged);
+          disguised = add(disguised,mul(tagged,phase(Math.PI*path.locked/2)));
+        }
+        check(prob(add(...sums)),p[name][j]);
+        if (rate===g) {
+          check(prob(odd),p.odd[j]);
+          check(prob(disguised),p.disguised[j]);
+          check(prob(sums[0])+prob(sums[1]),p.marked[j]);
+        }
+      }
+    }
+  }
+}

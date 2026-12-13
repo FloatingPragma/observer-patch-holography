@@ -141,4 +141,26 @@ theorem formation_reversal (d left right : F) :
     2*d + (left-2*d) + (right-2*d) = -2*d + left + right := by
   grind
 
+/-- Count return histories on the four-holder fork. The pair is ordered
+    only to determine permutation parity. Holder 0 is the centre and
+    1, 2, 3 are the leaves in order. A pulse index 4 means no pulse. -/
+private def routes : List (Nat × Nat) → Nat → Nat → Nat → List (Nat × Nat)
+  | [], a, b, d =>
+    if (a == 0 && b == 3) || (a == 3 && b == 0) then [(d, a)] else []
+  | (j, pulse) :: tail, a, b, d =>
+    let hop := fun k => if k == 0 then j else if k == j then 0 else k
+    let next := fun x y =>
+      routes tail x y (if pulse == x || pulse == y then d+1 else d)
+    if (a == 0 || b == 0) == (a == j || b == j)
+    then next a b
+    else next a b ++ next (hop a) (hop b)
+
+/-- Exactly one path has degree zero, with the original order, and
+    exactly one has degree three, with the exchanged order. -/
+theorem fork_extremes :
+    let r := routes [(1,0),(2,4),(3,4),(1,1),(2,0),(3,4),(2,4),(1,4)] 0 3 0
+    r.length = 11 ∧ r.filter (·.1 == 0) = [(0,0)] ∧
+    r.filter (·.1 == 3) = [(3,3)] ∧ r.all (·.1 ≤ 3) = true := by
+  decide
+
 end ReciprocalSeam.ChargedPair
