@@ -94,3 +94,27 @@ def test_spheres(tmp_path):
             m["files"][prefix + f"level{level}-observer0-journal.npz"]["sha256"]
             == c["journal_file_sha256"]
         )
+
+
+def test_gateway_inputs_and_conservation():
+    audit = load("gateways.json")
+    run = load("level202-r13952/manifest.json")
+    assert audit["reader_sha256"] == digest(pack.BASE / "cloud/verify_slice_graph.py")
+    assert len(audit["native_inputs_sha256"]) == 10
+    for k, v in audit["native_inputs_sha256"].items():
+        assert run["files"]["level202-r13952/material/" + k]["sha256"] == v
+    c = audit["counts"]
+    assert c["owner_charge_budgets"] == run["owners"] == c["buffered_owners"]
+    assert c["reporting_owners"] == run["reporting_owners"]
+    assert (
+        c["undirected_present_seams"] * 2
+        == c["present_peer_ends"]
+        == 3 * run["owners"] - c["exterior_halo_stubs"]
+    )
+    assert c["undirected_present_seams"] == sum(
+        c[x + "_seams"] for x in ("quiet", "strict", "abstained")
+    )
+    for k, n in load("level202-r13952/material/electric-summary.json")[
+        "counts"
+    ].items():
+        assert c[k] == n
