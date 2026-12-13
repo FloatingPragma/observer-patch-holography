@@ -1,0 +1,40 @@
+# What the coherent tie rule changes
+
+**[Reciprocal Seam (v3)](../../reciprocal_seam/README.md) is the active reference. [Reciprocal Seam v4](../README.md) is the lead research candidate.** The experiment here restricts the [registered v4 exchange](../SPEC.md) to tied repairs and includes the electric work transfer. This leaves the reference data and the registered predictions intact.
+
+## One rule for the four comparisons
+
+**Repair strict disagreements. Preserve equally valid alternatives coherently. Record what observers actually distinguish.**
+
+The two holders keep their charged strict opening when the difference of loads is two. With a difference of one the two assignments have the same squared mismatch. Apply the [coherent tie](ties/README.md) to those alternatives. With equal loads the free contact leaves both stocks in place. Ties exchange whole labels including the electric update. If S is the reversible exchange then
+
+    T = (I+iS)/(1+i),     T² = S.
+
+A link with outward reading f in thirds and reserve b in eighteenths keeps C=f²+b. Set b′=C−f′². Refuse an unfunded column as a whole. Keep the register coherent. The link and register phase is common within fixed C. No extra potential, fitted angle or row-specific force enters the flights. Supply the enrolments, schedule, preparations, comparisons and budgets separately. The tests below use the strict opening and the vacancy–single sector. They do not need a completed rule for every subsequent double on a filled sphere.
+
+## How far does the same rule get?
+
+| Question | What the observers can compare | What still matters |
+|---|---|---|
+| [04 · Does the excitation persist?](pair_band/README.md) | An ordinary opening has 40% weight on two travelling pair bands. [Seven ties](pair_cap/README.md) raise this to 65%. A shaped pulse moves 10.60 links on average in 24 visits and ends within six links with probability .97647. | The pulse is supplied. On [all Level 1 contacts](tie_sphere/README.md) the neutral test loses the strong retention. With [one charged partner](tie_sphere/CHARGED.md) the eight-site pulse gives .26070 for the odd sign and range four together after four passes. |
+| [13 · Are three groups bound?](string_retention/README.md) | On 456 enrolled seats the nine tags of either prepared charge class fit inside 48 seats with probability above .95455 at each separately chosen stop through 86 layers. Whole swaps give less than .00174 even inside 80 at the last stop. | The [three groups](tie_code/README.md) are prepared. The same positional protection applies to unrelated ordered labels. Establish the constituent identities, selection and a physical breakup threshold on the same network. |
+| [14 · Is the neutral group heavier and structured?](tie_code/PATH.md) | Two cut readings around rank five give +.221482 e in the neutral preparation at launch on the 96-seat pulse. The exterior balances it. Randomized labels have zero mean there. | The path ruler and centre are supplied. Both classes have exactly the same positional response and dispersion when fully funded. The neutral excess mass remains unexplained. |
+| [23 · Does the interaction run?](tie_scattering/README.md) | At three independently calibrated scales the reflection phase differs, but the inferred strength is one every time. [Circulation](tie_loop/README.md) makes some charged and neutral returns distinguishable. | The control changes apparent strength through a fixed contact phase. Path length and launch coherence account for the loop change. An intrinsic variation with an independently established onset is missing. |
+
+These are simulated comparisons on named contacts. Each link goes to the actual preparation, observers, terminal reading, receipts and controls. The [reference scorecard](../../reciprocal_seam/SCORECARD.md) assesses a different implementation. No grade or package follows from this comparison.
+
+## What energy must explain
+
+The rule keeps three readings distinct.
+
+1. [Electric work](work/PROOF.md) accounts for changes of the link and its reserve. Exact cancellation on a funded path makes all permitted moves insensitive to the label in their positional probabilities.
+2. [Local exchange signs](tie_price/README.md) give a conserved dimensionless comparison on an alternating path. The [separation inequality](tie_price/BOUND.md) applies even to unknown independent fragments. The [finite launch](strings/FINITE.md) can beat that bound. On the 279-seat launch more than .95270 of the infinite-line spectral weight is below the independent-fragment threshold. This statement and the span test use different measurements.
+3. [Observer phase](tie_clock/README.md) separates preparations with identical sharp sign totals, electric work and total translation. Individual group readings predict the phase on the [exact travelling modes](strings/README.md). A comparison using unwrapped phases also separates those modes from splits into other modes of the family at nonzero momentum. The unwrapping and physical work calibration remain independent obligations.
+
+No rescaling of the two summed signs can repair the clock counterexample. Also, on a fully funded path every position-only gate is the same matrix for every ordered label word, even when the label is in a coherent superposition with its payment. Their product has the same property. Changing a common angle or rearranging label-independent visits would still give equal positional spectra to the two nine-tag preparations. A mass claim needs a measurement sensitive to the difference under a common calibration.
+
+## Why keep the reference
+
+The [five-level paid crossing](work/CODE.md) still gives the original twelve responses when the apparatus retains the link and reserve. The [finite gauge comparison](../GAUGE.md) specifies the protected code and the effect of enlarging the menu. These results do not cover arbitrary histories with loops, occupied spectators and face motion. A continuing schedule on a line changes both the number of offered contacts and their geometry. It cannot by itself replace the reference universe.
+
+The most discriminating next comparison is to release the same charged opening on a path, then admit a single extra route and read both the original exchange sign and the signed circulation. Repeat with and without a copy of the circulation. Use the same terminals, initial work and visit order on common edges. The [loop reversal](tie_loop/README.md) and [larger graph test](tie_sphere/CHARGED.md) specify why this can separate loss of a local signal from recoverable information on another link. Verify the complete port responses on the same expanded apparatus before carrying over a gauge claim.
