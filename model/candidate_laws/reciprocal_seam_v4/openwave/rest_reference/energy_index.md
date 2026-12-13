@@ -4,6 +4,10 @@ Pick an entry in the [v4 catalogue](https://ldc.floatingpragma.ai/v4/catalogue.h
 
 [Entry data](energy_index.bin) · [Addresses, bounds and units](energy_index.json) · [Reader](energy_index.py) · [Rebuild](energy_build.py) · [Checks](test_energy_index.py) · [Contact coverage](contact_refine.md) · [OpenWave 02](../row_02/README.md)
 
+## What the same two contacts do together
+
+For each three-holder setting, `two_link` now includes a [bounded sweep comparison](../consensus/three_way.md) in `bounded_sweep`. `sharp` retains the selected launch. On separate copies `plus` and `minus` combine it with a cyclic rotation of the three labels, with opposite quarter-turn phases. `excess_interval` uses the generator inside the calibrated contact window. `lower_at_A_count_10` is the predicted probability of the negative charge at A. Compare the simulated `observed_fraction` with its `frequency_radius`. For issuer 1442341204 at gate 0 the sharp price lies in [1.59053, 1.59189] radians per sweep and the two sign preparations predict .55615 and .37966 at A. These are follow-ups on a whole release. No sign or mass is assigned to an archived entry.
+
 ## Two different measurements on a three-home release
 
 For **all 164,592 eligible issuers**, the reader now joins both gate settings to the [duration and phase experiment](../consensus/lapse.md). Each result describes the whole isolated launch. The same twelve panels serve all issuers with the corresponding preparation. Keep the two settings separate.

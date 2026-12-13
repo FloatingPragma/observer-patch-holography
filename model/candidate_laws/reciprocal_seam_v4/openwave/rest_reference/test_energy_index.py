@@ -133,6 +133,20 @@ def test_duration_lookup_and_source_guards():
                 assert 0 < a < b < a + 0.0005
                 assert data["sweep_generator_distance_lower"] > 0.12857
                 p = data["return_probability"]
+                action = data["bounded_sweep"]
+                assert set(action) == {"sharp", "plus", "minus"}
+                for item in action.values():
+                    assert (
+                        abs(item["lower_at_A_count_10"] - item["observed_fraction"])
+                        <= item["frequency_radius"]
+                    )
+                assert (
+                    abs(
+                        action["plus"]["lower_at_A_count_10"]
+                        - action["minus"]["lower_at_A_count_10"]
+                    )
+                    > 0.028
+                )
                 h = study["panels"][name]
                 assert (
                     abs(p["lower_home_count_2"] - h["home_record"])
@@ -146,6 +160,9 @@ def test_duration_lookup_and_source_guards():
     assert p["conserved_duration_excess_interval"][1] < p["minimum_mean_interval"][0]
     with pytest.raises(ValueError, match="duration source"):
         m.duration_panels(index + b" ", c.groups, study)
+    action = json.loads((HERE.parent / "consensus/three_way.json").read_bytes())
+    with pytest.raises(ValueError, match="sweep source"):
+        m.add_sweep_comparison(c.two_link, action, b"mismatch")
     study["groups"]["release/0"]["panels"].reverse()
     with pytest.raises(ValueError, match="duration coverage"):
         m.duration_panels(index, c.groups, study)

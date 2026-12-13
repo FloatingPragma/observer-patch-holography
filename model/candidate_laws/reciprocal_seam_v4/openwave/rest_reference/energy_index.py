@@ -233,6 +233,31 @@ def duration_panels(index, groups, study):
     return result
 
 
+def add_sweep_comparison(panels, action, timing):
+    """Attach follow-ups only where the same setting and calibrated clock apply."""
+    require(
+        action["manifest_sha256"] == PIN
+        and action["inputs"]["lapse.json"] == sha256(timing).hexdigest()
+        and action["matched_counts_per_sweep"] == 2
+        and action["absolute_rest_energy"] is None
+        and {key for group in panels.values() for key in group}
+        == set(action["panels"]),
+        "sweep source",
+    )
+    for group in panels.values():
+        for key, data in group.items():
+            setting = action["panels"][key]
+            data["bounded_sweep"] = {
+                label: dict(
+                    excess_interval=setting[label]["sweep_excess"],
+                    lower_at_A_count_10=setting[label]["lower_A_10"],
+                    observed_fraction=setting[label]["yes_A_10"] / action["trials"],
+                    frequency_radius=action["frequency_radius"],
+                )
+                for label in ("sharp", "plus", "minus")
+            }
+
+
 class Catalogue:
     def __init__(self):
         index = (HERE / "energy_index.json").read_bytes()
@@ -245,8 +270,10 @@ class Catalogue:
         )
         require(sha256(self.blob).hexdigest() == self.meta["sha256"], "overlay digest")
         self.groups = self.meta["groups"]
-        study = json.loads((HERE.parent / "consensus/lapse.json").read_bytes())
-        self.two_link = duration_panels(index, self.groups, study)
+        timing = (HERE.parent / "consensus/lapse.json").read_bytes()
+        self.two_link = duration_panels(index, self.groups, json.loads(timing))
+        action = json.loads((HERE.parent / "consensus/three_way.json").read_bytes())
+        add_sweep_comparison(self.two_link, action, timing)
         self.releases = {
             k: release_rows(self.blob, v)
             for k, v in self.groups.items()
