@@ -10,6 +10,8 @@
 
 ## Current research
 
+**[What the same twelve holders can measure](openwave/SHARED.md)** · The prepared neutral nine gives three positive inner bands and three negative outer bands at two stops. [Row 14](openwave/row_14/centre.md) is now Partial locally for that profile. [A work comparison](openwave/row_13/work.md) rules out a family of 63-term energy formulas on the same release. [The source action](openwave/row_13/memory.md) predicts the six return amplitudes with memory. [Two recoil controls](openwave/rest_reference/pair_inertia.md) keep the absolute rest energy open.
+
 **Repair strict disagreements. Preserve equally valid alternatives coherently. Record what observers actually distinguish.**
 
 [**Shared tests for rows 04, 13, 14, 15 and 23**](openwave/SHARED.md) · A four-holder phase comparison predicts the return of four charges on the extended Level 202 guide. The result depends on a prepared symmetry of the three positive labels. The [persistence test](openwave/onset/gauge_duration.md) now allows for lost signals and checks for hidden memory. Neither result requires changing the registered repair.

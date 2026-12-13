@@ -1,5 +1,9 @@
 # What action follows from the source?
 
+**[A finite action for the signed ten](../../openwave/row_13/memory.md)** follows by varying the eliminated amplitudes of the registered sweep. The six retained launch amplitudes acquire memory. The first five complex returns already require 36 dimensions in an autonomous unitary description. [The work comparison](../../openwave/row_13/work.md) excludes a fixed sum of quadratic link prices and three-holder permutation terms as the conserved energy.
+
+The [entropy comparison](../../openwave/consensus/area_action.md) on a separate stationary preparation gives the relative exchange generator on both overlapping pairs. A fixed-volume variation sensitive to the odd sign would require η(A_even − A_odd) = ln(9/8) under the stated area and entropy assumptions. Identifying that measured proper area, the admitted variations and the same physical stress remains open. No spacetime Lagrangian has been inferred from the contact action alone.
+
 [Moving receiver comparison](../../openwave/transfer/action.md) derives a relative kinetic Lagrangian on the neutral mode branches and checks its prediction at a second speed. [The seven journals](../../openwave/slice202/ranges_relax.md) bound how a stationary flat chart could represent the record order. They supply no action for the volume or universal clock.
 
 The [two-speed comparison](../../openwave/transfer/duration.md) eliminates any single differentiable velocity-dependent duration and separate linear phase offsets as a complete explanation of both measured action differences. The [one-contact work formula](../../openwave/local_energy/WORK.md) identifies the measured contribution of field and exchange correlations in the experimental joint action. Neither test assumes an external clock.
