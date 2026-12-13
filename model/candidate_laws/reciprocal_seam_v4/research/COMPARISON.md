@@ -2,7 +2,20 @@
 
 **[Reciprocal Seam (v3)](../../reciprocal_seam/README.md) is the active reference. [Reciprocal Seam v4](../README.md) is the lead research candidate.** Each experiment below names its own preparation and operation. The [registered v4 exchange](../SPEC.md) and reference data are unchanged.
 
-## What can we simplify while keeping the gauge premises?
+## One fixed two-holder interaction
+
+The [continuous repair test](continuous_repair/README.md) puts the original charged write, its reverse and the one-load tie in a fixed interaction with the electric price. It dispenses with the pivot and extra balances. The protected twelve-current comparison is unchanged. Unlike the reference, a strict opening now has a probability at each stop and can reverse before a record is committed.
+
+| Question | Result on this experimental rule | Remaining distinction |
+|---|---|---|
+| [04 · Persistence](continuous_repair/QUARTET.md) | A prepared neutral quartet moves while retaining its colour sign and a span of at most 96 seats on more than .996 of launches at every chosen stop. Alternating whole transfers give .032744 at 64 layers. | This finite path result uses a supplied excitation. The original double on a six-link loop gives a different pair, with only .692675 on the shorter-arc sign test at count two. |
+| [13 · Three groups](continuous_repair/GROUPS.md) | Both intergroup gaps have a linear electric price on the ordered neutral and positive preparations. A stationary reference recovers more than .99 of the alternating signal at eight intervals. | Some cuts inside groups are neutral. The unmodified camera seeds lack a colour required for this determinant. |
+| [14 · Charge and mass](continuous_repair/GROUPS.md) | The neutral core remains positive at the reported stops. The energy order reverses under a circulation change. | A common reference for rest masses is still missing. |
+| [23 · Scale](continuous_repair/OPENING.md#a-second-frequency-test-on-the-very-same-write) | Two electric readings predict three later ones. The lowest mode can be invisible to the charge comparison. | One fixed transition accounts for the comparison. |
+
+The [two-circulation comparison](continuous_repair/OPENING.md) identifies the exchange contribution during the opening. Copying just the binary outcome changes that contribution with opposite signs in the two trials. A closed physical measurement would have to show the opposite change in the apparatus. No grade or submission follows.
+
+## Earlier tests of the gauge premises
 
 Keep the original strict write and protected five-level service. The [pivot](pivot/README.md) adds a single conditional operation. A holder with a single can coherently exchange which of its two neighbours holds the other single. It leaves no new mark after the comparison. The [circuit](pivot_gate/README.md) needs three ordered contacts and temporary control. The [gauge audit](pivot_current/README.md) checks the twelve-dimensional current on the protected service and explains why independent control of both addresses during flight would change the premise.
 
@@ -11,7 +24,7 @@ Keep the original strict write and protected five-level service. The [pivot](piv
 | [Extra centre price and transferable credit](centre/README.md) | One pair stays within two contacts. [The gauge detector](centre_gauge/README.md) retains its directions. | Keep as a control. [Two openings](centre_nine/README.md) cannot fund the measured nine-site threshold on either layout. |
 | [Bare pivot](pivot/README.md) | Exact exchange sign for the isolated pair. All 904,320 booked probabilities reproduced. | Retains the protected gauge comparison. The [six-link work](pivot/WINDING.md) is unbounded under repeated ordered turns. |
 | [Allow only equal electric prices](pivot_gate/GUARD.md) | With zero links only the neutral upper arrives. | Fails the protected delivery comparison. A new input-dependent preparation and joint reader would change the test. |
-| [Leave the pivot and electric terms active together](pivot_static/README.md) | On the loop, the mean electric work stays below 9.675. [All twelve directions](pivot_static/GAUGE.md) survive delivery. | Best energy comparison here during motion. The [strict opening](pivot_static/OPENING.md) has a separate price that varies with the measured circulation. |
+| [Leave the pivot and electric terms active together](pivot_static/README.md) | On the loop, the mean electric work stays below 9.675. [All twelve directions](pivot_static/GAUGE.md) survive delivery. | Bounds the electric work during motion. The [strict opening](pivot_static/OPENING.md) has a separate price that varies with the measured circulation. |
 
 **04.** An isolated pair can keep its joint sign and move. The ordered pivot imposes adjacency. The static trial bounds mean work but changes the sign contrast. An earlier [routing control](tie_route/README.md) also shows how an incomplete detector can miss an intact sign.
 
@@ -19,7 +32,7 @@ Keep the original strict write and protected five-level service. The [pivot](piv
 
 **23.** The [two-visitor test](tie_response/README.md) proves why fully funded shifts with affine phases cannot mediate this probe response. A quadratic phase produces a response explained by one fixed transition. A running strength remains unestablished.
 
-No grade or package follows. The next common measurement is the change of work in the surrounding observers across the same strict opening at two initial circulations. It must explain a difference of 1/12 in the static trial's phase units without defining a new account by the missing amount.
+At two initial circulations the ideal sharp write would need a difference of 1/12 in the surrounding work under this earlier static pivot rule. The continuous comparison above changes the strict dynamics.
 
 ## Earlier paid comparison on the four questions
 
