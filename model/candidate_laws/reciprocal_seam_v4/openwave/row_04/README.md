@@ -1,0 +1,30 @@
+# Row 04 · Does a released excitation persist under registered v4?
+
+**A moving colour excitation retains a private answer at every chosen wait.** A neutral quartet retains its internal sign and meets a quantitative size test over a finite window. The all-time size bound uses a different, experimental interaction. The registered candidate awaits independent assessment. No grade, pin or filing changes here.
+
+[Registered rule](../../SPEC.md) · [Choice history](DESIGN.md) · [Proof and predictions](../../research/registered_persistence/README.md) · [Size test](../../research/registered_persistence/SIZE.md) · [Submission standard](../../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#row-4)
+
+## A simple way to understand the test
+
+Imagine sending an answer that can be read in two different ways. The sender keeps the answer secret. Only after the journey do the receivers learn which question to ask. If someone read and replaced the signal along the way, they could keep its location and charge readings exactly right and still spoil one of the answers. On the registered rule one receiver always gets the answer right. Often it is a different receiver from the one that started the experiment.
+
+Now repeat the launch twice. Compare two equally old signals, then two a full round apart. The difference between these tests reveals change even though the answer survives. Finally try sending a group of four. The four may still agree on their shared sign even when they have travelled far apart. The receivers must also report the distance between the two farthest detections.
+
+## What counts for this row
+
+The [published criterion](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L438) asks for persistence after release at stated scope, with the decisive choice independent of the target. The [maintainer discussion](https://github.com/openwave-labs/openwave/issues/783#issuecomment-7554634690) permits a checked implication from measured premises. The earlier .94 reference is an author's benchmark. The row requires neither a universal lifetime theorem nor a binding energy. A conserved count alone would tell the reviewer little about the released excitation.
+
+| Observable | Evidence on this law | Remaining qualification |
+|---|---|---|
+| Recover one released excitation | [Private answer](../../research/registered_persistence/README.md#why-the-private-answer-survives-every-wait) at every wait on any registered tree with one member of the tested colour pair. Copying the colour loses half the phase answers. | This tests one disturbance against a specified background. It permits spatial spreading. A quantum relay with the same response is indistinguishable. |
+| Change without intervening control | [Two ages](../../research/registered_persistence/README.md#is-the-whole-packet-still-changing) give minus probability 0 and 1/4 on the original range experiment, also for the negative lower. An unread position record changes the first result to 1/4 from count two onward. | The two-copy comparison includes the links and uses a supplied coherent analyser. A calibrated duration in seconds is absent. |
+| Retain relative size as well as identity | [Diameter bound](../../research/registered_persistence/SIZE.md#a-bound-independent-of-the-walls) on every permitted tree through count 37. For initial diameter ≤3 the probability of sign and diameter ≤63 exceeds .99946. Whole transfers can reach diameter 75 at the same count. | The aperture was selected with this issue known. Finite propagation alone suffices. At count six the [small detector](../../research/registered_persistence/quartet.json) already reaches its largest separation with probability .83540. |
+| Keep the strict birth itself | The [older comparison](../../research/release/README.md) of the original weak partners drops below .94 at count 22. | Neither the colour signal nor the quartet repairs that particular comparison. |
+
+## Which implications actually apply?
+
+The [finite-current theorem](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L188) identifies the current algebra under its hypotheses. It supplies no stability theorem. The [booked service](../../GAUGE.md) fixes the colour chart and central current used here. The [protected-charge criterion](../../../../../Lean/Dynamics/ProtectedCharge.lean) distinguishes a fixed reading from general covariance. For this law, checking each full exchange and electric price proves the invariant subspace and the identity action on its private answer. The [new finite arguments](../../research/registered_persistence/README.md) then give the receiver probabilities. [Lean](../../research/registered_persistence/Persistence.lean) checks the count identity, scalar blocks, relay bound, age induction and algebraic steps of the two spatial estimates. The operational identification and operator inequalities have written proofs and numerical checks. There is no claim of end-to-end formalization.
+
+The trials use new inputs on verified enrolled links. The deposited release is `20261203-electric-seams-v1`. The [range](../../research/registered_persistence/read.json), [star](../../research/registered_persistence/quartet.json) and [long path](../../research/registered_persistence/bounds.json) receipts give the corresponding manifest hashes. These are model predictions on fresh copies. They add no species to the archived Collider catalogue.
+
+The strongest unresolved physical question is whether a compact released group remains identifiable with a useful aperture at all waits as the apparatus grows. One sufficient premise is an independent upper bound on cumulative signed work of switching the registered contacts. The [switch measurements](../../research/registered_persistence/SIZE.md#when-the-same-interaction-stays-active) show changes of both signs on the sharp source. The [fixed generator](../../research/continuous_repair/QUARTET.md) has its own energy argument. Keeping these two rules separate leaves the new results available for review without importing a different law's guarantee.

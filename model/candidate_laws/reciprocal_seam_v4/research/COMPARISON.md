@@ -2,6 +2,10 @@
 
 **[Reciprocal Seam (v3)](../../reciprocal_seam/README.md) is the active reference. [Reciprocal Seam v4](../README.md) is the lead research candidate.** Each experiment below names its own preparation and operation. The [registered v4 exchange](../SPEC.md) and reference data are unchanged.
 
+## Registered release
+
+[Row 04](../openwave/row_04/README.md) has a general result for one excitation on registered trees. The [identity proof](registered_persistence/README.md) covers every wait and any priority. The [quartet bound](registered_persistence/SIZE.md) covers a finite window and includes all initial colour orders in the alternating combination. The fixed interaction below has a different energy argument.
+
 ## One fixed two-holder interaction
 
 The [continuous repair test](continuous_repair/README.md) puts the original charged write, its reverse and the one-load tie in a fixed interaction with the electric price. It dispenses with the pivot and extra balances. The protected twelve-current comparison is unchanged. Unlike the reference, a strict opening now has a probability at each stop and can reverse before a record is committed.
