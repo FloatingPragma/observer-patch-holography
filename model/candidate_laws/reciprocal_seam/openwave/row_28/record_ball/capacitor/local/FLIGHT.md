@@ -1,5 +1,7 @@
 # A sender can determine Λ from flight times alone
 
+The [five-launch test](../beam/README.md) excludes six bearing readers for the proposed direct ray identification, even with both radial axes unknown. No calibrated angular flights are inferred.
+
 **Conditional finite implication.** On the [static spherical vacuum
 annulus](README.md), one radial echo and **nine** distinct oblique
 angles with direct retraced echoes suffice in exact arithmetic.

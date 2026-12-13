@@ -1,0 +1,222 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "directory_sha256": "3ab5fb46dfc9789fe5cb77fadcd2ad258faf16f4cf510b4e75f7800f4ae9600e",
+  "block": 1486,
+  "source": {
+    "owners": {
+      "1553777120": {
+        "status": 3,
+        "hand": 255,
+        "raw": 65535,
+        "returned": 65535,
+        "primary_depth": [
+          17,
+          24,
+          27
+        ],
+        "strict_slot": 0,
+        "home": 2,
+        "primary_flux": 0,
+        "held_axis": 2,
+        "held_bits": 0
+      },
+      "1553777123": {
+        "status": 8,
+        "hand": 255,
+        "raw": 65535,
+        "returned": 65535
+      },
+      "1553777122": {
+        "status": 7,
+        "hand": 255,
+        "raw": 65535,
+        "returned": 65535
+      },
+      "1553777041": {
+        "status": 7,
+        "hand": 255,
+        "raw": 65535,
+        "returned": 65535
+      },
+      "1553777043": {
+        "status": 7,
+        "hand": 255,
+        "raw": 65535,
+        "returned": 65535
+      },
+      "1553777040": {
+        "status": 1,
+        "hand": 2,
+        "raw": 97,
+        "returned": 181,
+        "chart": 30,
+        "trial": 17,
+        "payload": 1
+      },
+      "1553776928": {
+        "status": 1,
+        "hand": 6,
+        "raw": 98,
+        "returned": 182,
+        "chart": 30,
+        "trial": 140,
+        "payload": 2,
+        "primary_depth": [
+          15,
+          18,
+          17
+        ],
+        "strict_slot": 2,
+        "home": 0,
+        "primary_flux": 0,
+        "axes": 8,
+        "joint": [
+          0,
+          1
+        ],
+        "collar": 6
+      },
+      "1553776931": {
+        "status": 7,
+        "hand": 255,
+        "raw": 65535,
+        "returned": 65535,
+        "receiver_copy": 17
+      },
+      "1553777134": {
+        "status": 7,
+        "hand": 255,
+        "raw": 65535,
+        "returned": 65535
+      },
+      "1553777052": {
+        "status": 1,
+        "hand": 0,
+        "raw": 98,
+        "returned": 182,
+        "chart": 30,
+        "trial": 130,
+        "payload": 1
+      }
+    },
+    "chart_30_counts": [
+      [
+        318,
+        87,
+        90,
+        68,
+        28
+      ],
+      [
+        3483,
+        431,
+        1058,
+        1082,
+        420
+      ],
+      [
+        356,
+        40,
+        119,
+        113,
+        60
+      ]
+    ]
+  },
+  "chart_30_intervals": [
+    [
+      [
+        0.19482522,
+        0.36357374
+      ],
+      [
+        0.20316676,
+        0.37362984
+      ],
+      [
+        0.14314111,
+        0.29875067
+      ],
+      [
+        0.04374227,
+        0.15302413
+      ]
+    ],
+    [
+      [
+        0.10581098,
+        0.14337337
+      ],
+      [
+        0.27804178,
+        0.33036274
+      ],
+      [
+        0.28475413,
+        0.3374006
+      ],
+      [
+        0.10286585,
+        0.14001655
+      ]
+    ],
+    [
+      [
+        0.06384246,
+        0.17818791
+      ],
+      [
+        0.25368535,
+        0.42218715
+      ],
+      [
+        0.23829559,
+        0.40461694
+      ],
+      [
+        0.10858967,
+        0.24322886
+      ]
+    ]
+  ],
+  "scope": "Archive hands, closed-copy catalogue seals, supplied unequal-count detector controls.",
+  "seal_counts_A_H": [
+    [
+      5,
+      6
+    ],
+    [
+      4,
+      5
+    ]
+  ],
+  "separate_seal_contrast": [
+    1,
+    1
+  ],
+  "matched_residence_contrast": [
+    0,
+    0
+  ],
+  "split_sensitivity": {
+    "matched": [
+      0.433012701892,
+      0.433012701892
+    ],
+    "extra_H": [
+      0.425902103847,
+      0.439789206682
+    ],
+    "extra_A": [
+      0.439789206682,
+      0.425902103847
+    ],
+    "grant_disclosed": [
+      0.0,
+      0.0
+    ]
+  },
+  "measured_load_price": null
+}

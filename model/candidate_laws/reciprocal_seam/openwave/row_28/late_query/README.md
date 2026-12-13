@@ -1,5 +1,11 @@
 # Can a late reader answer one unannounced question?
 
+[One binary question per address](../sealed_loads/frontier/binary/README.md) suffices to test perfect recall on the independent completion. The choice of question matters on the smaller archived classes.
+
+[Conditioning on observer 0’s first 7,904 updates](../sealed_loads/frontier/README.md) gives a reach above 99.7% except on a set of probability below 10⁻¹⁰⁰ under independent preparation. One isolated memory at the proposed quarter area then misses more than 9.75% of uniform late questions on the stated classes. The comparison gives no probability for a fixed seed.
+
+A [clock test](../record_ball/recovery/vacuum/origins/README.md) uses these first receipts to bound any fixed contribution from each inlet and load.
+
 At observer 0's second update, two reports arrive through inlet 0. Offset 1597150785 reports a double and 1597151107 a single. Interchanging the answers preserves every arrival time, inlet and count of loads per time and inlet. An observer retaining the addressed reports can tell them apart.
 
 There is a conditional, quantitative test of one horizon interpretation. **Even if all arrival times, inlets and their load histograms are public, a memory of the proposed size must miss more than 8.76% of random load questions** under the full-sphere assumptions below. The question can be chosen after storage. The receiver never needs to produce a list of the entire past. This bound puts a condition on a proposed late memory. The archived prefix shows no such loss.

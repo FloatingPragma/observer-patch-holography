@@ -1,0 +1,264 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "lead": 79044661257994,
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "index_sha256": "3ab5fb46dfc9789fe5cb77fadcd2ad258faf16f4cf510b4e75f7800f4ae9600e",
+  "block": 1486,
+  "prefix": 1553752000,
+  "archive": {
+    "rows": {
+      "664": {
+        "index": 48693617,
+        "payload": 2,
+        "terminal": 1,
+        "settled": 1,
+        "thirds": -3,
+        "exposures": [
+          98,
+          182
+        ]
+      },
+      "688": {
+        "index": 48693641,
+        "payload": 2,
+        "terminal": 3,
+        "settled": 1,
+        "thirds": 0,
+        "exposures": [
+          65535,
+          65535
+        ]
+      },
+      "667": {
+        "index": 48693620,
+        "payload": 0,
+        "terminal": 2,
+        "settled": 0,
+        "thirds": 0,
+        "exposures": [
+          65535,
+          65535
+        ]
+      },
+      "665": {
+        "index": 48693618,
+        "payload": 0,
+        "terminal": 2,
+        "settled": 0,
+        "thirds": 0,
+        "exposures": [
+          65535,
+          65535
+        ]
+      },
+      "998": {
+        "index": 48693951,
+        "payload": 1,
+        "terminal": 7,
+        "settled": 1,
+        "thirds": 1,
+        "exposures": [
+          65535,
+          65535
+        ]
+      },
+      "999": {
+        "index": 48693952,
+        "payload": 1,
+        "terminal": 7,
+        "settled": 1,
+        "thirds": -3,
+        "exposures": [
+          65535,
+          65535
+        ]
+      },
+      "996": {
+        "index": 48693949,
+        "payload": 1,
+        "terminal": 1,
+        "settled": 1,
+        "thirds": 1,
+        "exposures": [
+          107,
+          191
+        ]
+      },
+      "1016": {
+        "index": 48693969,
+        "payload": 1,
+        "terminal": 7,
+        "settled": 1,
+        "thirds": 1,
+        "exposures": [
+          65535,
+          65535
+        ]
+      },
+      "968": {
+        "index": 48693921,
+        "payload": 1,
+        "terminal": 7,
+        "settled": 1,
+        "thirds": 0,
+        "exposures": [
+          65535,
+          65535
+        ]
+      }
+    },
+    "chart": 30,
+    "trial": 75,
+    "hand_bits": 0,
+    "terminal_bits": [
+      10,
+      2,
+      2
+    ]
+  },
+  "path": [
+    968,
+    1016,
+    996,
+    999,
+    998,
+    665,
+    667
+  ],
+  "other_booking": [
+    996,
+    999
+  ],
+  "control_swaps": 11,
+  "shared_turns": 314,
+  "raw_flip": 0.345491502813,
+  "corrected_flip": 0.0,
+  "parked_exposures": [
+    84,
+    86,
+    170
+  ],
+  "hand": {
+    "registered": {
+      "xy": [
+        [
+          1.0,
+          0.5
+        ],
+        [
+          1.0,
+          0.5
+        ],
+        [
+          1.0,
+          0.5
+        ]
+      ],
+      "inferred": 0,
+      "held_phase": 0
+    },
+    "extra_on_664": {
+      "xy": [
+        [
+          0.154620930125,
+          0.138457059131
+        ],
+        [
+          0.135078397073,
+          0.158192709678
+        ],
+        [
+          0.504916541686,
+          0.999975827034
+        ]
+      ],
+      "inferred": 0.027777777777,
+      "held_phase": -2.333333333335
+    },
+    "matched": {
+      "xy": [
+        [
+          1.0,
+          0.5
+        ],
+        [
+          1.0,
+          0.5
+        ],
+        [
+          1.0,
+          0.5
+        ]
+      ],
+      "inferred": 0,
+      "held_phase": 0
+    }
+  },
+  "common_waits": [
+    0,
+    1,
+    9
+  ],
+  "stationary": {
+    "bare": [
+      [
+        1.0,
+        0.5
+      ],
+      [
+        1.0,
+        0.5
+      ],
+      [
+        1.0,
+        0.5
+      ]
+    ],
+    "only_664": [
+      [
+        1.0,
+        0.5
+      ],
+      [
+        0.999807111169,
+        0.486112897165
+      ],
+      [
+        0.984456210855,
+        0.376298020373
+      ]
+    ],
+    "both": [
+      [
+        1.0,
+        0.5
+      ],
+      [
+        1.0,
+        0.5
+      ],
+      [
+        1.0,
+        0.5
+      ]
+    ]
+  },
+  "pulse_a": [
+    0.933012701892,
+    0.25
+  ],
+  "pulse_c": [
+    0.933012701892,
+    0.75
+  ],
+  "pulse_both": [
+    1.0,
+    0.5
+  ],
+  "marked": [
+    0.5,
+    0.5
+  ],
+  "rest_energy": null
+}

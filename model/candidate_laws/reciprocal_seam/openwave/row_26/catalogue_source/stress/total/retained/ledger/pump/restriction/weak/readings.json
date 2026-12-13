@@ -1,0 +1,249 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "rim_sha256": "21455a930a91467e3ed8d06304762b49adb4bac480d9b5ddf01c11c63dffab24",
+  "weights": [
+    "9/20",
+    "1/10",
+    "9/20"
+  ],
+  "launches": [
+    {
+      "waits": 0,
+      "turns": [
+        1
+      ],
+      "swaps": 32,
+      "peak_after_block": "1/3",
+      "energy": "1/3",
+      "final": [
+        "1",
+        "0"
+      ],
+      "next_means": [
+        "1",
+        "1/3",
+        "-5/9"
+      ]
+    },
+    {
+      "waits": 1,
+      "turns": [
+        1,
+        -1
+      ],
+      "swaps": 64,
+      "peak_after_block": "1/3",
+      "energy": "2/9",
+      "final": [
+        "-2/3",
+        "-2"
+      ],
+      "next_means": [
+        "-2/3",
+        "-8/9",
+        "-14/27"
+      ]
+    },
+    {
+      "waits": 2,
+      "turns": [
+        1,
+        -1,
+        1
+      ],
+      "swaps": 96,
+      "peak_after_block": "1/3",
+      "energy": "1/27",
+      "final": [
+        "1/9",
+        "-2/3"
+      ],
+      "next_means": [
+        "1/9",
+        "-5/27",
+        "-29/81"
+      ]
+    },
+    {
+      "waits": 3,
+      "turns": [
+        1,
+        -2,
+        2,
+        -1
+      ],
+      "swaps": 192,
+      "peak_after_block": "7/9",
+      "energy": "2/81",
+      "final": [
+        "-8/27",
+        "-2/9"
+      ],
+      "next_means": [
+        "-8/27",
+        "-14/81",
+        "16/243"
+      ]
+    },
+    {
+      "waits": 4,
+      "turns": [
+        1,
+        1,
+        -1,
+        1,
+        1
+      ],
+      "swaps": 160,
+      "peak_after_block": "10/9",
+      "energy": "1/243",
+      "final": [
+        "-5/81",
+        "-8/27"
+      ],
+      "next_means": [
+        "-5/81",
+        "-29/243",
+        "-71/729"
+      ]
+    },
+    {
+      "waits": 5,
+      "turns": [
+        1,
+        0,
+        -2,
+        2,
+        0,
+        -1
+      ],
+      "swaps": 192,
+      "peak_after_block": "49/27",
+      "energy": "2/729",
+      "final": [
+        "-14/243",
+        "10/81"
+      ],
+      "next_means": [
+        "-14/243",
+        "16/729",
+        "190/2187"
+      ]
+    },
+    {
+      "waits": 6,
+      "turns": [
+        1,
+        0,
+        -1,
+        0,
+        0,
+        1,
+        -2
+      ],
+      "swaps": 160,
+      "peak_after_block": "943/729",
+      "energy": "1/2187",
+      "final": [
+        "-29/729",
+        "-14/243"
+      ],
+      "next_means": [
+        "-29/729",
+        "-71/2187",
+        "-23/6561"
+      ]
+    },
+    {
+      "waits": 7,
+      "turns": [
+        2,
+        0,
+        0,
+        -1,
+        1,
+        0,
+        0,
+        -2
+      ],
+      "swaps": 192,
+      "peak_after_block": "223/81",
+      "energy": "2/6561",
+      "final": [
+        "-16/2187",
+        "-58/729"
+      ],
+      "next_means": [
+        "-16/2187",
+        "-190/6561",
+        "-616/19683"
+      ]
+    },
+    {
+      "waits": 8,
+      "turns": [
+        1,
+        -1,
+        0,
+        1,
+        -1,
+        1,
+        0,
+        -1,
+        1
+      ],
+      "swaps": 224,
+      "peak_after_block": "2240/6561",
+      "energy": "1/19683",
+      "final": [
+        "-71/6561",
+        "16/2187"
+      ],
+      "next_means": [
+        "-71/6561",
+        "-23/19683",
+        "547/59049"
+      ]
+    }
+  ],
+  "two_bit": [
+    {
+      "waits": 2,
+      "duty": "1/1024",
+      "max_added_occupation": "28/3249",
+      "clip_ppm": 7,
+      "total_ppm": 4919,
+      "oscillator_ppm": 2495,
+      "stationary_ppt": 56274813
+    },
+    {
+      "waits": 4,
+      "duty": "1/64",
+      "max_added_occupation": "28/29241",
+      "clip_ppm": 2,
+      "total_ppm": 6469,
+      "oscillator_ppm": 4267,
+      "stationary_ppt": 692876
+    },
+    {
+      "waits": 6,
+      "duty": "1/8",
+      "max_added_occupation": "28/263169",
+      "clip_ppm": 2,
+      "total_ppm": 5718,
+      "oscillator_ppm": 4264,
+      "stationary_ppt": 8552
+    },
+    {
+      "waits": 8,
+      "duty": "1",
+      "max_added_occupation": "28/2368521",
+      "clip_ppm": 2,
+      "total_ppm": 5080,
+      "oscillator_ppm": 3402,
+      "stationary_ppt": 106
+    }
+  ]
+}

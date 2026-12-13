@@ -1,5 +1,25 @@
 # OW-28 · What does the existing finite proof need?
 
+[Two complementary visits](../horizon_response/normalization/pulse/pair/README.md) restore the joint signs when the field stays parked between them. A fresh field gives the same return rate and a different correlation.
+
+[Two turns](../horizon_response/normalization/pulse/turn/TWICE.md) would fix central clock ratios on the physical optical correspondence. [Two timed relays](../horizon_response/normalization/pulse/turn/README.md#the-clock-test-and-the-missing-scale) give equal counts where that interpretation requires a ratio near 81. The full relay cannot supply the light time.
+
+[Two disclosure orders](../horizon_response/normalization/pulse/README.md) select exactly the same final trials. This can locate the horizon without a calibrated lapse if the comparisons really identify prompt tracks and central returns on the stated static branch. It leaves the absolute area open.
+
+[Eight chains and a hand](../horizon_response/normalization/INCIDENCE.md) give a sufficient comparison on a static patch. All eight chains have a common loss direction within each chain. Their identification with prompt light and the proper lapse bound are open.
+
+[Two relative clock responses and one horizon loss](../horizon_response/README.md) would fix the scale on the stated exterior. The [journal test](../sealed_loads/frontier/README.md) bounds how much a single isolated observer could retain at the proposed area. The physical horizon identification is open.
+
+The [catalogue signal](../record_ball/recovery/vacuum/ray/README.md) supplies a finite source comparison. A [test of the recorded clock](../record_ball/recovery/vacuum/origins/README.md) separates first receipts from equal gains of the central statistical clock.
+
+A [local clock route](../record_ball/recovery/vacuum/README.md) can bypass the horizon on a stationary physical cone. The [two-copy proof](../record_ball/recovery/vacuum/detector/README.md) fixes a statistical interval. The link to measured proper durations is open.
+
+The [one-cover test](../record_ball/recovery/ports/README.md) distinguishes the two port comparisons. The [address test](../record_ball/recovery/screen/README.md) separates two assignments of directions. Both leave the proper area of one independently marked region open.
+
+The [extra reads](../simpler_route/enclosure/extra/README.md) exclude the specified complete encoding with four reads and signs set in advance, or with two reads even when all birth signs can be chosen. Four reads with freely chosen signs and unrestricted nominations remain undecided.
+
+The [two-copy capacity bound](../simpler_route/enclosure/README.md) excludes one proposed carrier of the entire horizon once the signs precede the selected message. A separate physical area comparison and a full encoding are open. The [oblique clock comparison](../record_ball/capacitor/local/FLIGHT.md) removes the second clock for qualified light paths.
+
 One [clock on a plate](../record_ball/capacitor/front/PROOF.md) and four intervals would suffice on the static spherical branch. [Timed returns](../record_ball/capacitor/front/README.md) exclude the proposed shell assignment around observer 0. The [two local electrodes](../record_ball/capacitor/local/README.md) still require independent proper clocks and a qualified light path.
 
 The [two-clock charging comparison](../record_ball/capacitor/clocks/README.md) could fix the scale without a radius survey. The [measured cut work](../record_ball/capacitor/cuts/README.md) and integer field durations miss the target under the stated unit conversion.

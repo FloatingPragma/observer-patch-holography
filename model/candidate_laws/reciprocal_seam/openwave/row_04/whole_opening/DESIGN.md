@@ -1,0 +1,15 @@
+# Can the contact identify the whole opening after release?
+
+Keep the 26 contacts and all 41 local environments of [the single-line comparison](../terminal_line/README.md), including the archived zeros. Use **one ordinary opening**, no inverse, selection of the original address, phase turn at release, detector oscillator or tag throughout flight. Test the charge and line together. Use one bank with terminal voltage and charge location, and two further banks for the real and imaginary [full exchange sign](../../row_23/phase_response/README.md) including the link. Sum the two collar outcomes. Both hands run from the ordinary release on matching local records. Additional clocked waits belong to the receiver.
+
+1. At each nominated age test the voltage against each branch's predicted coherent centre using a bounded Gaussian score. Use the earlier eleven extra delays. Prove a bound on the full oscillator without a number truncation. The calibrated rotation is required during those extra waits. Include alternatives with unknown occupations or a private exterior record.
+2. Include the relative phase using the exchange sign at the nominated age itself. Derive a lower bound for the joint overlap. Compare it against **every** separable explanation on the factorization selected by these instruments. Establish an interval containing an entanglement test for every continuing free history if possible. If the sign loses too much contrast, test a later calibrated appointment as a separate inference.
+3. Compare early disclosure of the location, a frozen line and a changed higher-occupation phase that leaves number readings fixed. Check that measured contact voltages would resolve the predicted movement. Keep a single-quantum claim separate from identifying both branches of one charge opening.
+
+Choose the error budget and counting schedule after the analytic pilot. Expose the full controls, chart identity, prior inputs and sampling assumptions.
+
+## Counting after the analytic pilot
+
+The Gaussian bank passes the full oscillator estimate with the same eleven waits. The exchange at the nominated age itself suffices. Compare ages 0 through 6 followed by the preceding 13, 150 and 1,024. Use independent banks of 2²⁷ attempts per setting and pattern, including all terminal outcomes. Compare the location-recorded control at age three on the same signs. Stop the line through age three on separate copies, then restore the normal receiver. Use a phase flip above one quantum on the moved branch immediately after the service as a control at formation. Record a new bank there too. These are aggregate draws, seed 2026121904.
+
+For scores and signs reserve .005 family error by two-sided Hoeffding intervals, .00001 additional absolute score error and .00002 per signed mean. Reserve .005 for exact zero-failure upper limits on the ordinary opening at release. For this last inference state explicitly what is required of the sector test and its error. Report a smaller-bank sensitivity estimate and the exact seven-age implication. No numerical verdict was used to set the two phase hypotheses.

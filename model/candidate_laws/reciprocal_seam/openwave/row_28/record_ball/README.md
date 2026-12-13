@@ -1,5 +1,25 @@
 # A round geometry from three comparisons of colour records
 
+[Two complementary visits](../horizon_response/normalization/pulse/pair/README.md) restore the joint signs when the field stays parked between them. A fresh field gives the same return rate and a different correlation.
+
+[Two turns](../horizon_response/normalization/pulse/turn/TWICE.md) would fix central clock ratios on the physical optical correspondence. [Two timed relays](../horizon_response/normalization/pulse/turn/README.md#the-clock-test-and-the-missing-scale) give equal counts where that interpretation requires a ratio near 81. The full relay cannot supply the light time.
+
+[Four flags](../horizon_response/normalization/pulse/README.md) give exact return sublists. The [signal reply](recovery/vacuum/ray/reply/README.md) tests one assignment of radii.
+
+[Pulse receivers](recovery/vacuum/ray/transfer/ground/scale/README.md) recover two counts with independent hands. [Eight chains](../horizon_response/normalization/INCIDENCE.md) test the geometry at a squared hand mark of 8/9.
+
+[A travelling field](recovery/vacuum/ray/transfer/README.md) drives the loss of one home colour in a follow-up. [Two clock responses](../horizon_response/README.md) and a calibrated loss of horizon entropy would determine the scale. A third clock setting rejects the tested assignment.
+
+[Archived counts](recovery/ports/cover/README.md) give one angular cover. [Two flagged arrivals](recovery/vacuum/ray/README.md) give a zero interval on a binary tag. The [journal comparison](recovery/vacuum/origins/README.md) and [thermal test](recovery/vacuum/temperature/README.md) check two proposed clocks.
+
+A [fixed detector](recovery/vacuum/detector/README.md) determines the whole local statistical interval up to scale. A [clock comparison](recovery/vacuum/README.md) gives an independent route if the same observers measure physical light and duration on this chart. [Two pulse readings](recovery/ports/turn/README.md) test the sky assignment.
+
+[A third colour](recovery/reference/README.md) recovers a fraction from transition counts. [Twelve settings](recovery/ports/README.md) give one angular cover. A [proper area](recovery/screen/README.md) and a [running clock](recovery/clock/README.md) need separate tests.
+
+[Successive sign reports](recovery/README.md) also give the expanding form of this geometry. A second comparison distinguishes a limit on balanced returns from loss of electrical contact.
+
+[Two closed launches](capacitor/beam/README.md) transmit independent signals while restoring all charges. The five settings discriminate electrical changes from the proposed sky directions.
+
 [Timed returns](capacitor/front/README.md) replace the count of layers at observer 0. [The two local plates](capacitor/echo/README.md) also exchange a signal after charging.
 
 A [three-link capacitor](capacitor/cuts/README.md) separates one charge on each of two catalogue patches. The [38-boundary comparison](capacitor/layers/README.md) tests whether work can set a physical scale at equal light intervals. The [two-clock theorem](capacitor/clocks/README.md) gives an independent target.

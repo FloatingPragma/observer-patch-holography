@@ -1,0 +1,139 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "ticket": {
+    "ticket": "9/20",
+    "electric": [
+      "0",
+      "-38",
+      "-152/3"
+    ],
+    "work": "722"
+  },
+  "control_size": "1/16",
+  "absolute_error_per_signed_mean": "1/256",
+  "price_error_bound": "623808/223975",
+  "tests": {
+    "original": {
+      "negative": [
+        "-38",
+        "-152/3"
+      ],
+      "positive": [
+        "-38",
+        "-152/3"
+      ],
+      "ratio": [
+        "4/3",
+        "4/3"
+      ],
+      "leak_squared": [
+        "0",
+        "0"
+      ],
+      "derivative": "0",
+      "minus_clock_work_derivative": "0"
+    },
+    "outer": {
+      "negative": [
+        "-38",
+        "-152/3"
+      ],
+      "positive": [
+        "-38",
+        "-152/3"
+      ],
+      "ratio": [
+        "4/3",
+        "4/3"
+      ],
+      "leak_squared": [
+        "0",
+        "0"
+      ],
+      "derivative": "0",
+      "minus_clock_work_derivative": "0"
+    },
+    "one_seam": {
+      "negative": [
+        "-38",
+        "-7315/144"
+      ],
+      "positive": [
+        "-38",
+        "-7277/144"
+      ],
+      "ratio": [
+        "385/288",
+        "383/288"
+      ],
+      "leak_squared": [
+        "445/1728",
+        "445/1728"
+      ],
+      "derivative": "-1/18",
+      "minus_clock_work_derivative": "-361/10"
+    },
+    "opposite_faces": {
+      "negative": [
+        "-38",
+        "-9709/192"
+      ],
+      "positive": [
+        "-38",
+        "-9709/192"
+      ],
+      "ratio": [
+        "511/384",
+        "511/384"
+      ],
+      "leak_squared": [
+        "3989/162",
+        "3989/162"
+      ],
+      "derivative": "0",
+      "minus_clock_work_derivative": "0"
+    },
+    "uniform_magnetic": {
+      "negative": [
+        "-285/8",
+        "-3135/64"
+      ],
+      "positive": [
+        "-323/8",
+        "-10013/192"
+      ],
+      "ratio": [
+        "11/8",
+        "31/24"
+      ],
+      "leak_squared": [
+        "0",
+        "0"
+      ],
+      "derivative": "-2/3",
+      "minus_clock_work_derivative": "-2166/5"
+    },
+    "balanced": {
+      "negative": [
+        "-285/8",
+        "-95/2"
+      ],
+      "positive": [
+        "-323/8",
+        "-323/6"
+      ],
+      "ratio": [
+        "4/3",
+        "4/3"
+      ],
+      "leak_squared": [
+        "0",
+        "0"
+      ],
+      "derivative": "0",
+      "minus_clock_work_derivative": "0"
+    }
+  }
+}

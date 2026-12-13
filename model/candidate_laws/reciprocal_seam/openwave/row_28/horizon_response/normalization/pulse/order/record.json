@@ -1,0 +1,63 @@
+{
+  "sites": [
+    1597151113,
+    1597151118,
+    1597151106,
+    1597150785
+  ],
+  "manifests": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "ports": "1ddfe8875f8069353e1547eb1da8a8ef9d63aaa5b2a26794e523c6ee23a14c12",
+  "release": "20261203-electric-seams-v1",
+  "source_sha256": "95c1a03ede6d7355cc28ac313d98b06d9dc9be6492896b1d32976716b06eae3f",
+  "stations": [
+    {
+      "edge": 51,
+      "h": 0.002743484225,
+      "loss": 1.88167524297e-06,
+      "same_list": {
+        "first_pass": 0.499999059162,
+        "both_opposite_pass": 0.5,
+        "reversal": 9.40837621485e-07,
+        "feedback_reversal": 4.70418810743e-07,
+        "first_pass_second_fail": 9.40835851135e-07
+      },
+      "contacts": {
+        "strict": 6,
+        "boundary": 24,
+        "excluded": 6
+      },
+      "smallest_loss_by_class": {
+        "strict": 6.2722508099e-07,
+        "boundary": 0,
+        "excluded": -3.13612540495e-07
+      },
+      "earlier_target_reversal": 3.76335048594e-07
+    },
+    {
+      "edge": 1,
+      "h": 0.0003048315805,
+      "loss": 2.32305729376e-08,
+      "same_list": {
+        "first_pass": 0.499999988385,
+        "both_opposite_pass": 0.5,
+        "reversal": 1.16152864688e-08,
+        "feedback_reversal": 5.80764323441e-09,
+        "first_pass_second_fail": 1.1615286199e-08
+      },
+      "contacts": {
+        "strict": 6,
+        "boundary": 24,
+        "excluded": 6
+      },
+      "smallest_loss_by_class": {
+        "strict": 7.74352431255e-09,
+        "boundary": 0,
+        "excluded": -3.87176215627e-09
+      },
+      "earlier_target_reversal": 4.64611458753e-09
+    }
+  ]
+}

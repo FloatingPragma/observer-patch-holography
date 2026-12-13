@@ -68,7 +68,8 @@ def test_phase_and_impulse(cls):
     def cost(z):
         return abs(z) ** 2 @ (2 * f.nu)
 
-    assert cost(released).max() <= float(F(spec["residual_radius"])) ** 2 / 18
+    # The bound is attained; allow rounding of the floating-point cost.
+    assert cost(released).max() <= float(F(spec["residual_radius"])) ** 2 / 18 * (1 + 1e-9)
     # The star is a pure gradient, addressed only to the four new stocks.
     star = np.array([int(b == 32) - int(a == 32) for a, b in f.edges])
     assert star @ star == 3 and not np.any(star @ f.c)

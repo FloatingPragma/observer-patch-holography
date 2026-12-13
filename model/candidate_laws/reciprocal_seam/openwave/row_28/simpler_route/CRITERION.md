@@ -4,6 +4,26 @@
 
 The shortest route is to identify the Level 202 capacity with the effective vacuum horizon of the **same named observers**, then use the existing theorem. No separate measurement of acceleration, growing causal volume, matter-era \(H_0\), or global time is required. The causal comparison and moving-clock tests qualify a geometry readout. They are useful but are not independent obligations of this static row.
 
+The [two-copy capacity bound](enclosure/README.md) excludes one proposed carrier of the entire horizon once the signs precede the selected message. A separate physical area comparison and a full encoding are open.
+
+A [nested sequence of colour reports](../record_ball/recovery/README.md) has a constant-radius null edge in its statistical chart. A later electrical switch still reaches the receiver. Identifying a physical light front and its absolute area is open. The [extra reads](enclosure/extra/README.md) exclude the specified complete encoding with four reads and signs set in advance, or with two reads even when all birth signs can be chosen. Four reads with freely chosen signs and unrestricted nominations remain undecided.
+
+The [one-cover test](../record_ball/recovery/ports/README.md) distinguishes the two port comparisons. The [address test](../record_ball/recovery/screen/README.md) separates two assignments of directions. Both leave the proper area of one independently marked region open.
+
+A [local clock route](../record_ball/recovery/vacuum/README.md) can bypass the horizon on a stationary physical cone. The [two-copy proof](../record_ball/recovery/vacuum/detector/README.md) fixes a statistical interval. The link to measured proper durations is open.
+
+The [catalogue signal](../record_ball/recovery/vacuum/ray/README.md) supplies a finite source comparison. A [test of the recorded clock](../record_ball/recovery/vacuum/origins/README.md) separates first receipts from equal gains of the central statistical clock.
+
+[Two relative clock responses and one horizon loss](../horizon_response/README.md) would fix the scale on the stated exterior. The [journal test](../sealed_loads/frontier/README.md) bounds how much a single isolated observer could retain at the proposed area. The physical horizon identification is open.
+
+[Eight chains and a hand](../horizon_response/normalization/INCIDENCE.md) give a sufficient comparison on a static patch. All eight chains have a common loss direction within each chain. Their identification with prompt light and the proper lapse bound are open.
+
+[Two disclosure orders](../horizon_response/normalization/pulse/README.md) select exactly the same final trials. This can locate the horizon without a calibrated lapse if the comparisons really identify prompt tracks and central returns on the stated static branch. It leaves the absolute area open.
+
+[Two turns](../horizon_response/normalization/pulse/turn/TWICE.md) would fix central clock ratios on the physical optical correspondence. [Two timed relays](../horizon_response/normalization/pulse/turn/README.md#the-clock-test-and-the-missing-scale) give equal counts where that interpretation requires a ratio near 81. The full relay cannot supply the light time.
+
+[Two complementary visits](../horizon_response/normalization/pulse/pair/README.md) restore the joint signs when the field stays parked between them. A fresh field gives the same return rate and a different correlation.
+
 ## What the benchmark asks
 
 At OpenWave head `e1b8e71aad787f7918c3dfb083d44cc372adcc97`, the exact clause is “Λ from the model's own mechanism, never fitted; every remaining gap and a falsification named”. The row is static, so a result need not follow an evolving cosmology. The separate platform rule still requires the observable to come out of the candidate's own process. Merely declaring the physical identification is not a test of it. Level 202 is a fixed, observation-selected premise in this research. Do not reselect it or count those selection data as a blind test. The upstream M10 candidate is still Interval Echo. The Reciprocal Seam construction below is a separate research lane. [Official clause and regime](https://github.com/openwave-labs/openwave/blob/e1b8e71aad787f7918c3dfb083d44cc372adcc97/MODELS.md#L87-L132) · [Official own-process bar](https://github.com/openwave-labs/openwave/blob/e1b8e71aad787f7918c3dfb083d44cc372adcc97/MODELS.md#L43-L47) · [Canonical M10 scoring](https://github.com/openwave-labs/openwave/blob/e1b8e71aad787f7918c3dfb083d44cc372adcc97/openwave/xperiments/m10_oph/research/m10_theory_canonical.md#L214-L227) · [Current M10 pin](https://github.com/openwave-labs/openwave/blob/e1b8e71aad787f7918c3dfb083d44cc372adcc97/openwave/xperiments/m10_oph/research/m10_theory_canonical.md#L15)

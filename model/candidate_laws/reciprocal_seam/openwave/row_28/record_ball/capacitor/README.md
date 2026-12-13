@@ -1,5 +1,11 @@
 # Can a charge comparison and an echo set the scale?
 
+[Two interiors](exterior/README.md) storing 722 and zero units give identical histories for the specified exterior instruments. A different storage circuit gives an outside response.
+
+[Four local hands](beam/flight/README.md) rule out using first counts as exact static light intervals. An [equal-work control](beam/range/README.md) delays a first arrival with the same launch readings.
+
+[Two turns](beam/README.md) distinguish electrical directions at 38077. A [second tagged reply](echo/spectrum/README.md) at 77348–77458 takes four comparisons. Neither test supplies the physical angular calibration.
+
 Calibrated [oblique returns](local/FLIGHT.md) would let one observer predict both Λ and the charging work without an outer clock. [Two distinguishable electrical changes](echo/direction/README.md) leave the polar angles open.
 
 A [timed reply](echo/README.md) and [isolated action](tick/README.md) on the same preparation permit a [test with two clocks](local/README.md). A [single clock with four intervals](front/PROOF.md) can also identify Λ under explicit geometric premises. The [measured surfaces](front/README.md) around observer 0 fail that test.

@@ -1,6 +1,26 @@
 # Can a switched source delay or deflect another observer’s signal?
 
-**Partial on Reciprocal Seam · Expected 🚧.** Four paths to two Level 202 receivers cancel independent station filters. Local stock counts then predict the entire change, and a signal bypassing the stocks reaches both listeners unchanged. A gravitational clock shift or delay and bending remain open. Separate material timing and scattering from a gravitational delay or clock shift and light bending on one measured geometry.
+**Partial on Reciprocal Seam · Expected 🚧.** Two Level 202 receivers see the same returned change as the displayed turn and lag reverse. Gravitational bending and a clock shift or delay on one calibrated signal remain open. Separate material timing and scattering from a gravitational delay or clock shift and light bending on one measured geometry.
+
+**What changes at the receivers?** A [running exchange clock](../row_27/catalogue_link/geometry/rates/NOTE.md) resolves a charge-dependent beat. On the 722-unit source, [three encounters](../row_27/catalogue_link/geometry/rates/contact/NOTE.md) change the returned signal. [Two ways of encoding the same mark](../row_27/catalogue_link/geometry/rates/contact/paired/NOTE.md) reverse both indicators without changing that reply or the first arrival. The observers can test the [shared face](../row_27/catalogue_link/geometry/rates/contact/port/NOTE.md) using the received histories alone.
+
+[Two freely turning hands](../row_27/catalogue_link/geometry/rates/interval/NOTE.md) time the changed return. The ratio of their raw rates is 3/4. The electrode counts predict the entire ratio. Their calibrated rates agree.
+
+The [calibrated colour display](../row_27/catalogue_link/geometry/rates/bearing/NOTE.md) gives opposite signed turns on the same count. The measured local exchange accounts for both. Neither station has its own archived colour trial.
+
+**Can a change proportional to source energy come from a contact?** The [weak delivery](../row_27/catalogue_link/geometry/rates/contact/weak/NOTE.md) predicts just such a return. A [trial-by-trial correction](../row_27/catalogue_link/geometry/rates/residual/NOTE.md) removes the pilot dependence even in correlations. [Six observer frames](../row_27/catalogue_link/geometry/six/NOTE.md) suffice to bound the clock and optical sources if the regional premises are established.
+
+**What happens on the stationary source?** [Two stations on the same static source](../row_27/catalogue_link/geometry/transfer/gain/NOTE.md) resolve an injected 1/1024 change at one contact. Both return 1/108 electric phase gain per record when the field price doubles. This measures the product of elapsed time and the electric energy scale. A separate proper time calibration and a bearing remain open.
+
+**Did a running clock change between the same marks?** Yes. The [left hand](../row_27/catalogue_link/geometry/transfer/clock/NOTE.md) gains an extra 1/84 radian between signals while the right hand gains nothing. Matching the charges removes this difference without removing the extra energy. A [pilot reversal](../row_27/catalogue_link/geometry/transfer/NOTE.md) separates the local detector phase from the propagation measurement.
+
+**Can stations measure two directions?** The [six-contact timing comparison](../row_27/catalogue_link/geometry/six/optical/NOTE.md) resolves two independent responses after removing separate launch and detector filters. Both come from later paths and neither changes with the confined work. A second optical survey at √(3/7) of the outer radius would recover the fixed-volume correction through fourth order, given calibrated direct rays and clocks.
+
+**Would three independent signals fix the geometry?** [The same three signals](../row_27/catalogue_link/geometry/survey/inputs/NOTE.md) calibrate two different volume readings. A local charge transfer distinguishes them. In the [four-path prediction](../row_27/catalogue_link/geometry/contour/NOTE.md) a supplied metric gives inward bending and a longer inner return. An independent survey of the stations is essential. Moving the endpoints in flat space can give both apparent signals.
+
+**Did the light path change?** The [relay clock](../row_27/catalogue_link/geometry/survey/NOTE.md) predicts the first changed return. Reversing its setting reverses the apparent turn and delay. The [two-input test](../row_27/catalogue_link/geometry/survey/aperture/NOTE.md) separates the resolution of the two signals from their first arrivals. [Two exchange clocks](../row_27/catalogue_link/geometry/survey/late/NOTE.md) recover the stationary work with three waits. Their differential electrical response needs an independent proper-time calibration.
+
+The [two-contact calibration](../row_27/catalogue_link/geometry/echo/NOTE.md) predicts the incident shift at both material sites. A third electric reading separates the two pilots and predicts the other five listener readings. A physical polar angle or proper duration needs a separate calibration.
 
 The [two senders and two listeners](../row_27/catalogue_link/geometry/NOTE.md) use the same opening. Even the changed four-path signal left after comparing station filters follows from the local material response. A signed combination that bypasses the response gives an unchanged mean at both receivers for every later free count.
 

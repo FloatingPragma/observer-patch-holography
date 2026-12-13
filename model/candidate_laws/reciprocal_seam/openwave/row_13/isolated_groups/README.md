@@ -1,5 +1,7 @@
 # Can three intact groups separate at the same energy?
 
+**[Can a neutral member leave without changing the field?](../material_loss/README.md)** One booked swap destroys the three groups on half the selected attempts while leaving the electric readings and colour signal unchanged. In six further comparisons every material region spanning at most two contacts gives the same statistics for loss and intact relocation. Two reports three contacts apart distinguish the outcomes perfectly. This shows how to detect a lost member. It leaves open whether losing that member costs more work or happens freely.
+
 **No on two preparations, yes on a third.** On the first two, every charge assignment at the released energies keeps all six colour holders in one connected set. This holds for arbitrary collective operations preserving the complete field energy and total load, with no restriction on their range, history or radiation occupation. A third preparation allows a separated alternative with exactly the same energy and three intact groups.
 
 The result has a sharp limitation. A neutral upper can leave without changing any electric charge, destroying a constituent. There are also **cheaper** separated alternatives. This is stability against one specified breakup channel under isolation. It gives neither a ground state below all breakup energies nor free motion of the nine. **OW-13 remains Partial, expected ⚠️. OW-14 remains Partial, expected 🚧.**

@@ -8,10 +8,11 @@ replays run nightly.
   request cancels its older run.
   * `checks` validates the claim and observable registers, the claim views, axiom consistency, reader
     prose style, receipt paths and the Lean trust inventory, and tests the register and CI tools.
-  * `model` runs the model test suite in three parallel parts.
+  * `model` runs the model test suite in five parallel parts.
   * `papers` rebuilds every review PDF and the book and requires the committed PDFs to match.
 * `.github/workflows/lean.yml` runs the change-aware Lean build when `Lean/**` or a Lean-facing tool changes.
-  `tools/check_lean_ci_budget.py` keeps every job under 30 minutes.
+  `tools/check_lean_ci_budget.py` keeps every job under 30 minutes. A pull request saves its Lake build
+  cache only when a build ran out of budget, so one busy pull request cannot evict main's cache.
 * `.github/workflows/nightly.yml` runs the full Lean build, the mandatory suite (`tools/run_mandatory_suite.py`) and
   every lane of `tools/ci_lanes.py`: the certificate replays, the matched Einstein suites, the candidate laws with
   their evaluation and the model experiments. A failed scheduled run opens or updates one issue labelled
@@ -25,8 +26,18 @@ Run the model tests as CI does:
     python -B -m pytest -q -W error -o consider_namespace_packages=true model
 
 The option imports every test module under its full dotted name, so two `test_balance.py` files in different
-folders do not collide. A test that imports a neighbour by bare name (`import check`) in a folder without
-`__init__.py` puts its own folder on `sys.path` first.
+folders do not collide. `model/conftest.py` handles two kinds of local test:
+
+* A test written as a script that imports a neighbour by bare name (`import check`) is imported again with its own
+  folder on `sys.path`.
+* A test that needs the Large Defect Collider checkout beside this repository or an external data drive is reported
+  as skipped where that resource is absent, as on the runner: when it fails because one of its files, modules or
+  scripts is missing, or before it runs if it is marked `@pytest.mark.collider`.
+* A receipt written on an author's machine and compared exactly (`assert a == b`, `assertEqual` or
+  `receipts.matches`) that differs on the runner only by floating-point rounding is reported as an expected
+  failure. Rounding means every number agrees to 1e-9, relative or absolute, or to one unit in the last place of a
+  value rounded to five or more decimals, and every other value agrees exactly. `model/test_conftest_rules.py`
+  fixes what counts as rounding.
 
 The checks job logs each register and candidate grade change with its ID and old and new status. It uses the pull request's base SHA or the previous commit on a push to `main`. After regenerating candidate assessments with `python -m model evaluate --write`, run `python tools/report_grade_changes.py --base HEAD` to compare your working tree with the local commit. A different commit, tag or branch can be supplied. Register rows, executable checks, full criterion grades, candidate premises and joint requirements are tracked separately. Added and removed grades appear with `[absent]` on the corresponding side. Editing evidence or wording alone leaves the grade report empty. The existing target validator independently checks upgrades against the earlier statement.
 
@@ -36,9 +47,6 @@ A fast consistency check (seconds) goes into the `checks` job of `ci.yml`. A rep
 as a lane with its commands, environment, install profile and measured minutes; it runs nightly.
 `tools/test_ci_lanes.py` checks that every lane runs exactly once and that the paths it names exist. Experiment
 replays are covered by the tests in their own folder: do not add per-experiment steps to the workflows.
-`model/conftest.py` imports a test written as a script again with its own folder on `sys.path` when it imports a
-neighbour by bare name. A test that reads the Large Defect Collider checkout beside this repository carries `@pytest.mark.collider`; CI
-has no such checkout and skips it.
 
 ## Custody pins
 

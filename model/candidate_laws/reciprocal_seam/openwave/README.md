@@ -1,5 +1,25 @@
 # Reciprocal Seam OpenWave research
 
+[13 and 14 · Can a fresh replacement fool both readers?](row_13/collective_charge/private_cut/README.md)
+
+[04 · Can one contact recognize the whole opening?](row_04/whole_opening/README.md) · [13 and 14 · Can two local readers locate six unseen charges?](row_13/collective_charge/README.md) · [14 · Can one upper be weighed against a vacancy?](row_14/upper_cost/README.md) · [23 · When does a moving colour first change the other charge’s phase?](row_23/source_scale/README.md)
+
+[04 · Can one final reading test for one quantum?](row_04/terminal_line/README.md) · [13 and 14 · What changes when the three groups are left alone?](row_13/free_groups/README.md) · [14 · Can the nine be priced without choosing where the companion waits?](row_14/recoil_account/README.md) · [23 · Can a charged opening hide a phase on two incoming quanta?](row_23/phase_response/README.md)
+
+[04 · Can one contact count a trapped quantum?](row_04/local_current/README.md) · [13 and 14 · Can two nines stay together without a referee?](row_13/passive_groups/README.md) · [14 · Can moving all nine together measure their inertia?](row_14/group_inertia/README.md) · [23 · Does the charge clock change a visitor’s bill?](row_23/intrinsic_work/README.md)
+
+[04 · Can a second material pair recover the signal?](row_04/material_signal/README.md) · [13 and 14 · Can partners trade places without losing a group?](row_13/protected_route/README.md) · [14 · How much work could the receiver be hiding?](row_14/bare_reference/README.md) · [23 · Can two charge prices predict the half point?](row_23/charge_clock/README.md)
+
+[04 · Can one ordinary opening test every radiation line?](row_04/both_parities/README.md) · [13 and 14 · Can the owners detect a neutral replacement?](row_13/neutral_identity/README.md) · [14 · Can a receiver set the price of the stock itself?](row_14/stock_price/README.md) · [23 · Can a charge hide an interaction in phase alone?](row_23/phase_scale/README.md)
+
+[04 · Can eighteen delays test an entire flight?](row_04/clocked_impulses/README.md) · [13 and 14 · What changes when the companion can move?](row_13/mobile_partner/README.md) · [14 · What can moving the companion tell us about the nine?](row_14/partner_reference/README.md) · [23 · Which charge can move without a work payment?](row_23/closed_price/README.md)
+
+[04 · Can the receiver finish before either opening resets?](row_04/receiver_first/README.md) · [13 and 14 · Can a whole constituent move below the price of detaching it?](row_13/carried_groups/README.md) · [14 · Can work crossing the boundary weigh the nine?](row_14/boundary_recoil/README.md) · [23 · Does crossing the charge price change the interaction?](row_23/local_threshold/README.md)
+
+[04 · Can two ordinary openings produce a joint signal on their own?](row_04/two_returns/README.md) · [13 and 14 · Does losing the neutral member cost more than moving it?](row_13/relocation_work/README.md) · [14 · Can a direction carried by the field weigh the nine?](row_14/relative_motion/README.md) · [23 · Can a rare burst fool the work test?](row_23/delayed_work/README.md)
+
+[04 · Can the launch be public?](row_04/public_signal/README.md) · [13 and 14 · Can a neutral member leave without changing the field?](row_13/material_loss/README.md) · [14 · Can a second opening supply the missing mass reference?](row_14/independent_offset/README.md) · [23 · Can a relay pass every frequency test and lose the signal?](row_23/private_transfer/README.md)
+
 [04 · Can a relay replace a pulse when the appointment is public?](row_04/private_signal/README.md) · [13 and 14 · Can three intact groups separate at the same energy?](row_13/isolated_groups/README.md) · [14 · Can one pair isolate the part of the price that changes with the nine?](row_14/isolated_response/README.md) · [23 · Can a charge move with no change in total field work?](row_23/dressed_scale/README.md)
 
 [04 · Can one pair follow a signal without choosing the launch?](row_04/ordinary_signal/README.md) · [13 and 14 · Can three local comparisons select the joint colour signal?](row_13/colour_selection/README.md) · [14 · Can two ordinary openings give the neutral nine a higher stationary price?](row_14/ordinary_mass/README.md) · [23 · Do different frequency bands need different charge strengths?](row_23/ordinary_scale/README.md)

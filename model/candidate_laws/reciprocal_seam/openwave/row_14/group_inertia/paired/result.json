@@ -1,0 +1,64 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "seed": 2026120113,
+  "prior_sha256": "9023d8e1f671b35fd5e02fb20b8dbae062aec422c778df81e8cd83b1281fda77",
+  "groups_sha256": "9a799fcb73e9afc6d11b943819a421fdd324ce1434a2c84987e87c5f89ec90ef",
+  "comparisons": 16,
+  "contact": [
+    14,
+    17
+  ],
+  "electric": "6523589527603645115/4582192060693737427",
+  "gap": "699397126873922051/27493152364162424562",
+  "relative_quanta": 0.0314028773,
+  "visibility": 0.9911406613,
+  "all_waits_floor": 0.9391258769,
+  "single": {
+    "idle": [
+      0.9982648934,
+      0.4583815419
+    ],
+    "driven": [
+      0.9940210484,
+      0.4608444591
+    ],
+    "marked": [
+      0.5,
+      0.5
+    ]
+  },
+  "paired": {
+    "positive_signs": [
+      0.9955658764,
+      0.5021011258
+    ],
+    "opposite_work": [
+      "1/2",
+      "-1/2"
+    ],
+    "guarded_same": [
+      1.0,
+      0.5
+    ],
+    "unguarded_same": [
+      0.9890475035,
+      0.4198595486
+    ],
+    "false_gap": -0.9745610428
+  },
+  "missed_pulse": {
+    "face": 0,
+    "driven": [
+      0.9910846773,
+      0.4334733709
+    ],
+    "gap": -0.3078943761
+  },
+  "tolerance": {
+    "complex": 4e-05,
+    "paired": 0.0002421452,
+    "single": 0.0004821452
+  }
+}

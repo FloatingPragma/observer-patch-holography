@@ -1,5 +1,7 @@
 # Can one pair isolate the part of the price that changes with the nine?
 
+**[Can a second opening supply the missing mass reference?](../independent_offset/README.md)** An outside companion can hide a price change of 0.050 inside the nine. A separate exchange between 56 and 50 without either companion exposes the change. A longer interaction fools that calibration and fails a separate check at count 12. On a calibrated phase branch, exchanges resolve 3,020 independent combinations of 3,025 site and neighbouring pair costs. Even absolute costs of all balanced preparations miss a constant per signed charge. This leaves the isolated mass order open.
+
 **Yes for differences between preparations.** The owners at 48 and 44 can distinguish six ways of forming the three groups. They need no location report from the other opening. Changing just the first colour at 46 to 69 lowers the neutral excess by **0.038099** on all three backgrounds. Even arbitrary common prices for individual sites and neighbouring pairs of charge labels cannot change this difference. The absolute neutral excess remains undetermined by this test.
 
 [Calculator](study.py) · [Readings](result.json) · [Independent tests](test_study.py) · [Two-clock comparison](../ordinary_mass/README.md)

@@ -57,14 +57,15 @@ def test_entire_real_tangent_and_phase_control():
 
 
 def test_both_signs():
+    # Agreement with the receipt and between signs up to rounding of any platform's BLAS.
     result = analyze(UNIT)
-    np.testing.assert_allclose(result["spectrum"], DATA["spectrum"], atol=1e-13, rtol=0)
-    assert abs(sum(result["spectrum"]) - 1) < 1e-13
-    assert abs(result["reference"] - DATA["reference"]) < 1e-13
+    np.testing.assert_allclose(result["spectrum"], DATA["spectrum"], atol=1e-11, rtol=0)
+    assert abs(sum(result["spectrum"]) - 1) < 1e-11
+    assert abs(result["reference"] - DATA["reference"]) < 1e-11
     assert result["rows"].keys() == DATA["rows"].keys()
     for name, row in result["rows"].items():
         for k, v in row.items():
-            assert abs(DATA["rows"][name][k] - v) < 1e-13
-        assert abs(row["plus"] - row["minus"]) < 1e-13
-        assert row["plus"] <= result["reference"] + 1e-13
+            assert abs(DATA["rows"][name][k] - v) < 1e-11
+        assert abs(row["plus"] - row["minus"]) < 1e-11
+        assert row["plus"] <= result["reference"] + 1e-11
     assert result["reference"] - result["rows"]["even"]["plus"] > 1e-7

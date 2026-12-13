@@ -1,0 +1,392 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "ports": "1ddfe8875f8069353e1547eb1da8a8ef9d63aaa5b2a26794e523c6ee23a14c12",
+  "recovery_sha256": "d76810e4911ddd95ade5c162d046743acd5cb7defc2e3e53f3ceeea71cb80052",
+  "path": [
+    1597151118,
+    1597151106,
+    1597150785,
+    1597150787
+  ],
+  "shots": "exact probabilities in simulated follow-up",
+  "steps_unit": "pi",
+  "trials": {
+    "opening": {
+      "steps": [],
+      "kept": [
+        0.3333333333,
+        0.3333333333,
+        0.3333333333
+      ],
+      "rejected": [],
+      "transitions": {
+        "A": {
+          "to_reference": 0.2133333333,
+          "from_reference": 0.2133333333,
+          "gap": 0.0
+        },
+        "B": {
+          "to_reference": 0.2133333333,
+          "from_reference": 0.2133333333,
+          "gap": 0.0
+        },
+        "H": {
+          "to_reference": 0.2133333333,
+          "from_reference": 0.2133333333,
+          "gap": 0.0
+        }
+      }
+    },
+    "first": {
+      "steps": [
+        [
+          "j",
+          0.3333333333
+        ]
+      ],
+      "kept": [
+        0.0833333333,
+        0.3333333333,
+        0.3333333333
+      ],
+      "rejected": [
+        [
+          0.25,
+          0.0,
+          0.0
+        ]
+      ],
+      "transitions": {
+        "A": {
+          "to_reference": 0.0533333333,
+          "from_reference": 0.2133333333,
+          "gap": 1.3862943611
+        },
+        "B": {
+          "to_reference": 0.2133333333,
+          "from_reference": 0.2133333333,
+          "gap": 0.0
+        },
+        "H": {
+          "to_reference": 0.1333333333,
+          "from_reference": 0.2133333333,
+          "gap": 0.4700036292
+        }
+      }
+    },
+    "gentle": {
+      "steps": [
+        [
+          "j",
+          0.1666666667
+        ]
+      ],
+      "kept": [
+        0.25,
+        0.3333333333,
+        0.3333333333
+      ],
+      "rejected": [
+        [
+          0.0833333333,
+          0.0,
+          0.0
+        ]
+      ],
+      "transitions": {
+        "A": {
+          "to_reference": 0.16,
+          "from_reference": 0.2133333333,
+          "gap": 0.2876820725
+        },
+        "B": {
+          "to_reference": 0.2133333333,
+          "from_reference": 0.2133333333,
+          "gap": 0.0
+        },
+        "H": {
+          "to_reference": 0.1866666667,
+          "from_reference": 0.2133333333,
+          "gap": 0.1335313926
+        }
+      }
+    },
+    "balanced": {
+      "steps": [
+        [
+          "j",
+          0.3333333333
+        ],
+        [
+          "b",
+          0.3333333333
+        ]
+      ],
+      "kept": [
+        0.0833333333,
+        0.0833333333,
+        0.3333333333
+      ],
+      "rejected": [
+        [
+          0.25,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.25,
+          0.0
+        ]
+      ],
+      "transitions": {
+        "A": {
+          "to_reference": 0.0533333333,
+          "from_reference": 0.2133333333,
+          "gap": 1.3862943611
+        },
+        "B": {
+          "to_reference": 0.0533333333,
+          "from_reference": 0.2133333333,
+          "gap": 1.3862943611
+        },
+        "H": {
+          "to_reference": 0.0533333333,
+          "from_reference": 0.2133333333,
+          "gap": 1.3862943611
+        }
+      }
+    },
+    "split": {
+      "steps": [
+        [
+          "j",
+          0.25
+        ],
+        [
+          "j",
+          0.25
+        ]
+      ],
+      "kept": [
+        0.0833333333,
+        0.3333333333,
+        0.3333333333
+      ],
+      "rejected": [
+        [
+          0.1666666667,
+          0.0,
+          0.0
+        ],
+        [
+          0.0833333333,
+          0.0,
+          0.0
+        ]
+      ],
+      "transitions": {
+        "A": {
+          "to_reference": 0.0533333333,
+          "from_reference": 0.2133333333,
+          "gap": 1.3862943611
+        },
+        "B": {
+          "to_reference": 0.2133333333,
+          "from_reference": 0.2133333333,
+          "gap": 0.0
+        },
+        "H": {
+          "to_reference": 0.1333333333,
+          "from_reference": 0.2133333333,
+          "gap": 0.4700036292
+        }
+      }
+    },
+    "stationary_half": {
+      "steps": [
+        [
+          "j",
+          0.3333333333
+        ],
+        [
+          "j",
+          0.25
+        ],
+        [
+          "b",
+          0.25
+        ]
+      ],
+      "kept": [
+        0.0416666667,
+        0.1666666667,
+        0.3333333333
+      ],
+      "rejected": [
+        [
+          0.25,
+          0.0,
+          0.0
+        ],
+        [
+          0.0416666667,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.1666666667,
+          0.0
+        ]
+      ],
+      "transitions": {
+        "A": {
+          "to_reference": 0.0266666667,
+          "from_reference": 0.2133333333,
+          "gap": 2.0794415417
+        },
+        "B": {
+          "to_reference": 0.1066666667,
+          "from_reference": 0.2133333333,
+          "gap": 0.6931471806
+        },
+        "H": {
+          "to_reference": 0.0666666667,
+          "from_reference": 0.2133333333,
+          "gap": 1.1631508098
+        }
+      }
+    },
+    "terminal": {
+      "steps": [
+        [
+          "j",
+          0.5
+        ]
+      ],
+      "kept": [
+        0.0,
+        0.3333333333,
+        0.3333333333
+      ],
+      "rejected": [
+        [
+          0.3333333333,
+          0.0,
+          0.0
+        ]
+      ],
+      "transitions": {
+        "A": {
+          "to_reference": 0.0,
+          "from_reference": 0.2133333333,
+          "gap": null
+        },
+        "B": {
+          "to_reference": 0.2133333333,
+          "from_reference": 0.2133333333,
+          "gap": 0.0
+        },
+        "H": {
+          "to_reference": 0.1066666667,
+          "from_reference": 0.2133333333,
+          "gap": 0.6931471806
+        }
+      }
+    }
+  },
+  "omit_filter_pulse": {
+    "steps": [
+      [
+        "j",
+        0.3333333333
+      ]
+    ],
+    "kept": [
+      0.3333333333,
+      0.3333333333,
+      0.3333333333
+    ],
+    "rejected": [],
+    "transitions": {
+      "A": {
+        "to_reference": 0.2133333333,
+        "from_reference": 0.2133333333,
+        "gap": 0.0
+      },
+      "B": {
+        "to_reference": 0.2133333333,
+        "from_reference": 0.2133333333,
+        "gap": 0.0
+      },
+      "H": {
+        "to_reference": 0.2133333333,
+        "from_reference": 0.2133333333,
+        "gap": 0.0
+      }
+    }
+  },
+  "reversed_probe": {
+    "steps": [
+      [
+        "j",
+        0.3333333333
+      ]
+    ],
+    "kept": [
+      0.3333333333,
+      0.0833333333,
+      0.0833333333
+    ],
+    "rejected": [
+      [
+        0.0,
+        0.25,
+        0.25
+      ]
+    ],
+    "transitions": {
+      "A": {
+        "to_reference": 0.2133333333,
+        "from_reference": 0.0533333333,
+        "gap": -1.3862943611
+      },
+      "B": {
+        "to_reference": 0.0533333333,
+        "from_reference": 0.0533333333,
+        "gap": 0.0
+      },
+      "H": {
+        "to_reference": 0.1333333333,
+        "from_reference": 0.0533333333,
+        "gap": -0.9162907319
+      }
+    }
+  },
+  "blocked": {
+    "A": {
+      "to_reference": 0.0,
+      "from_reference": 0.0,
+      "gap": null
+    },
+    "B": {
+      "to_reference": 0.0,
+      "from_reference": 0.0,
+      "gap": null
+    },
+    "H": {
+      "to_reference": 0.0,
+      "from_reference": 0.0,
+      "gap": null
+    }
+  },
+  "coherence": {
+    "two_drives": 0.0,
+    "with_middle_reading": 0.4608
+  }
+}

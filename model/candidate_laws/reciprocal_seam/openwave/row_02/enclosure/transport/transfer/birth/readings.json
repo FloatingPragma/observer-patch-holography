@@ -1,0 +1,78 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r7904",
+  "lead": 79044661257994,
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "source_sha256": "41511d40414a29c6017448068c10d6ef10e14c37441198823e260058d1000bbc",
+  "ring": [
+    1553752664,
+    1553752688,
+    1553752691,
+    1553752689,
+    1553752666,
+    1553752667
+  ],
+  "before": [
+    "-3/2",
+    "-3/2",
+    "-1/2",
+    "1/2",
+    "3/2",
+    "3/2"
+  ],
+  "probability_each": "1/2",
+  "branches_by_receiver": {
+    "5": {
+      "donor": 4,
+      "receiver": 5,
+      "flux": 3,
+      "quadratic_change": "0",
+      "radiation": "1/24",
+      "principal_correction": 0.005350501362,
+      "midpoint_moment": 0.002675250681
+    },
+    "4": {
+      "donor": 5,
+      "receiver": 4,
+      "flux": 0,
+      "quadratic_change": "0",
+      "radiation": "0",
+      "principal_correction": 0.0,
+      "midpoint_moment": 0.0
+    }
+  },
+  "echo": {
+    "order": [
+      "stay",
+      "move",
+      "blank"
+    ],
+    "no_bank": [
+      "1",
+      "0",
+      "0"
+    ],
+    "same_bank": [
+      "1",
+      "0",
+      "0"
+    ],
+    "fresh_bank": [
+      "1/2",
+      "1/2",
+      "0"
+    ],
+    "fresh_after_old": [
+      "1/2",
+      "1/2",
+      "0"
+    ],
+    "sensitivity": {
+      "stay_min": "99/100",
+      "width": "1/6",
+      "bound_squared": "11/10000"
+    }
+  },
+  "scope": "Calculated balanced opening. No measured boost or support calibration.",
+  "lower_price": null
+}

@@ -1,5 +1,7 @@
 # Can two charges move for zero field work when neither can move alone?
 
+**[Can a relay pass every frequency test and lose the signal?](../private_transfer/README.md)** Yes. Copying which of 27 signals arrived can destroy a superposition. One extra test with a private reversal links all 27. With protected choices and sign averages accurate to one part in a trillion, the inferred chance of preserving any superposition exceeds 94.87%. The same receiver predicts 54 joint transfer rates. An alternative passes all 28 calibration inputs yet changes the results on the 26 reserved tests. All calibrated strengths agree. An intrinsic change with frequency remains open.
+
 **Yes on two matched openings.** With both present a transfer at just one always changes the total field work. With both transfers the partners can agree on zero change in about 23% of all trials. Reversing one opening moves the deepest dip from line 7 to line 24.
 
 Do the charges polarize each other? Observers can measure their signed interaction using fluctuations of the **whole** bill, including every failure. Those measurements predict the independently priced static interaction to within $10^{-10}$ and the dips on a held preparation. The calibrated power gain is one on all 26 lines. Ordinary radiation from the two writes accounts for the changing zero-work rate.

@@ -6,6 +6,14 @@
 
 The [calibrated mode clock](stress/NOTE.md) gives a different work reading. [Seven waits](opening/dilation/NOTE.md) constrain its response to a virtual change in the face weights. In a [six-owner comparison](mobility/NOTE.md) an entire neutral pattern can change address during booked exchanges.
 
+An [outside contact](stress/budget/ONE.md) predicts the work variation without source tags. The [same record](stress/budget/NOTE.md) gives an exact stationary sum of two information readings. [Six contacts](stress/blank/NOTE.md) provide an independent check.
+
+For a stationary work comparison use the [retained order](stress/total/retained/NOTE.md). At any positive wait the [six outside contacts](stress/joint/NOTE.md) can also read the work change through a separate sender. A [two-contact test](stress/total/retained/resolution/NOTE.md) checks what changes in their resolution.
+
+The [shared-face transfer](stress/total/retained/ledger/pump/NOTE.md) measures both incoming and stored work. A [separate bridge transfer](stress/total/retained/ledger/imports/NOTE.md) changes the material account. The [regional charge](stress/total/retained/ledger/pump/modular/history/NOTE.md) needs an independent spatial and clock calibration.
+
+The [15-owner cut](stress/total/retained/ledger/NOTE.md) accounts for the measured currents. The [volume comparison](stress/total/retained/volume/NOTE.md) fixes a voltage spread, leaving its spatial interpretation open. [Six releases](stress/total/retained/exterior/NOTE.md) test the conditional exterior implication.
+
 [Catalogue and pair certificate](../../../particles/observer_census/free_field/README.md) · [Independent spatial and temporal calibrations](../../../particles/observer_census/free_field/rest_term/README.md) · [Inputs, readings and bookings](readings.json) · [Finite identities](PairWeight.lean) · [Gravity chain](../NEWTON_GEM_AUDIT.md)
 
 **Can the energy be communicated?** [A local helper](broadcast/NOTE.md) makes the transmitted work depend on that reading. The exterior observers stay outside every operation. A separate [Level 1 test](weights/NOTE.md) recovers radiation work from the receiving pair alone.
@@ -71,6 +79,10 @@ The inverse uses the first three counts, $N$ and the fixed units. It loses the s
 The bins are simulated with $2^{38}$ independent trials per setting, seed 20261212. Hoeffding half-width $\sqrt{\log(20/0.01)/(2\cdot2^{38})}$ gives at least 99% simultaneous coverage for all ten means in this counting model. The first three intervals identify unique allowed rate and amplitude classes for the last two predictions. This tests resolving power under ideal preparation. It supplies no experimental precision for an actual laboratory.
 
 **Stationarity.** The archived opening selects a phase. Energy is constant while the local signal oscillates. A distinct preparation with the same energy and a uniform phase gives a stationary distribution because each step translates the phase. At $Y=|X_0|\sin\phi/\Omega$ the phase-averaged probability is $[1-V J_0(6|X_0|/(\kappa\Omega))]/2$, where $J_0$ is the Bessel function. The means 0.4749230 and 0.4675180 each exceed their blank by over 0.001. Averaging retains a local energy contrast and removes the clock hand.
+
+A [three-face preparation](transfer/NOTE.md) changes additive field energy at zero first-order cost for all 18 independent diagonal gains. [One and two faces](transfer/region/NOTE.md) test the corresponding entropy and message costs.
+
+A [single pointer on two appointments](inertia/NOTE.md) weighs a field contrast with matched local squares. The [timing control](transfer/joint/phase/NOTE.md) tests a different field balance when the pulse age is unknown. A [confinement test](transfer/support/leak/NOTE.md) checks whether a stationary contribution can be confined to 61 faces with the neighbours open.
 
 ## Can that energy pull an exterior observer?
 

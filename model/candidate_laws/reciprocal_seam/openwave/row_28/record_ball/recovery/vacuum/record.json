@@ -1,0 +1,248 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "ports": "1ddfe8875f8069353e1547eb1da8a8ef9d63aaa5b2a26794e523c6ee23a14c12",
+  "reference_sha256": "fc4b75c2ac2d9c835ece6d203102635b544a75717abee14933b5402bfbecabb0",
+  "path": [
+    1597151118,
+    1597151106,
+    1597150785,
+    1597150787
+  ],
+  "hand": 1597151113,
+  "preparation": "simulated on the enrolled contacts",
+  "rejected": [
+    0.25,
+    0.0416666667,
+    0.1666666667
+  ],
+  "start": {
+    "active_fraction": 0.625,
+    "j_reference": 0.4166666667,
+    "directions": [
+      {
+        "axis": [
+          1,
+          1,
+          1
+        ],
+        "x": [
+          0.3464101615,
+          0.3464101615,
+          0.3464101615
+        ],
+        "hand": 0.8,
+        "erased": 0.0
+      },
+      {
+        "axis": [
+          1,
+          -1,
+          -1
+        ],
+        "x": [
+          0.3464101615,
+          -0.3464101615,
+          -0.3464101615
+        ],
+        "hand": 0.8,
+        "erased": 0.0
+      },
+      {
+        "axis": [
+          -1,
+          1,
+          -1
+        ],
+        "x": [
+          -0.3464101615,
+          0.3464101615,
+          -0.3464101615
+        ],
+        "hand": 0.8,
+        "erased": 0.0
+      },
+      {
+        "axis": [
+          -1,
+          -1,
+          1
+        ],
+        "x": [
+          -0.3464101615,
+          -0.3464101615,
+          0.3464101615
+        ],
+        "hand": 0.8,
+        "erased": 0.0
+      }
+    ]
+  },
+  "end": {
+    "active_fraction": 0.3125,
+    "j_reference": 0.2083333333,
+    "directions": [
+      {
+        "axis": [
+          1,
+          1,
+          1
+        ],
+        "x": [
+          0.3464101615,
+          0.3464101615,
+          0.3464101615
+        ],
+        "hand": 0.8,
+        "erased": 0.0
+      },
+      {
+        "axis": [
+          1,
+          -1,
+          -1
+        ],
+        "x": [
+          0.3464101615,
+          -0.3464101615,
+          -0.3464101615
+        ],
+        "hand": 0.8,
+        "erased": 0.0
+      },
+      {
+        "axis": [
+          -1,
+          1,
+          -1
+        ],
+        "x": [
+          -0.3464101615,
+          0.3464101615,
+          -0.3464101615
+        ],
+        "hand": 0.8,
+        "erased": 0.0
+      },
+      {
+        "axis": [
+          -1,
+          -1,
+          1
+        ],
+        "x": [
+          -0.3464101615,
+          -0.3464101615,
+          0.3464101615
+        ],
+        "hand": 0.8,
+        "erased": 0.0
+      }
+    ]
+  },
+  "centre_all_positive": [
+    {
+      "rejected": [
+        0.1666666667,
+        0.1666666667
+      ],
+      "transitions": {
+        "A": {
+          "to_reference": 0.1066666667,
+          "from_reference": 0.2133333333,
+          "gap": 0.6931471806
+        },
+        "B": {
+          "to_reference": 0.1066666667,
+          "from_reference": 0.2133333333,
+          "gap": 0.6931471806
+        },
+        "H": {
+          "to_reference": 0.1066666667,
+          "from_reference": 0.2133333333,
+          "gap": 0.6931471806
+        }
+      },
+      "fraction": 0.5
+    },
+    {
+      "rejected": [
+        0.0833333333,
+        0.0833333333
+      ],
+      "transitions": {
+        "A": {
+          "to_reference": 0.0533333333,
+          "from_reference": 0.2133333333,
+          "gap": 1.3862943611
+        },
+        "B": {
+          "to_reference": 0.0533333333,
+          "from_reference": 0.2133333333,
+          "gap": 1.3862943611
+        },
+        "H": {
+          "to_reference": 0.0533333333,
+          "from_reference": 0.2133333333,
+          "gap": 1.3862943611
+        }
+      },
+      "fraction": 0.25
+    }
+  ],
+  "centre_two_reversed": [
+    {
+      "rejected": [
+        0.0416666667,
+        0.0416666667
+      ],
+      "transitions": {
+        "A": {
+          "to_reference": 0.1866666667,
+          "from_reference": 0.2133333333,
+          "gap": 0.1335313926
+        },
+        "B": {
+          "to_reference": 0.1866666667,
+          "from_reference": 0.2133333333,
+          "gap": 0.1335313926
+        },
+        "H": {
+          "to_reference": 0.1866666667,
+          "from_reference": 0.2133333333,
+          "gap": 0.1335313926
+        }
+      },
+      "fraction": 0.875
+    },
+    {
+      "rejected": [
+        0.0364583333,
+        0.0364583333
+      ],
+      "transitions": {
+        "A": {
+          "to_reference": 0.1633333333,
+          "from_reference": 0.2133333333,
+          "gap": 0.2670627852
+        },
+        "B": {
+          "to_reference": 0.1633333333,
+          "from_reference": 0.2133333333,
+          "gap": 0.2670627852
+        },
+        "H": {
+          "to_reference": 0.1633333333,
+          "from_reference": 0.2133333333,
+          "gap": 0.2670627852
+        }
+      },
+      "fraction": 0.765625
+    }
+  ],
+  "required_duration_ratio": 5.1908930697,
+  "conditional_lambda_c2_T2": 1.4413590418
+}

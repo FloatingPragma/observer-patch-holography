@@ -1,0 +1,180 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "sites": [
+    1597151113,
+    1597151118,
+    1597151106,
+    1597150785
+  ],
+  "pulse_sha256": "95c1a03ede6d7355cc28ac313d98b06d9dc9be6492896b1d32976716b06eae3f",
+  "radius_fraction_error": "0.0001",
+  "relative_probability_error": "0.01",
+  "half_exchange": {
+    "cos_fourth_power": "1/4",
+    "last_kept_x_then_failure_probability": [
+      [
+        "0",
+        "3/8"
+      ],
+      [
+        "3/5",
+        "3/32"
+      ],
+      [
+        "15/17",
+        "3/128"
+      ],
+      [
+        "63/65",
+        "3/512"
+      ],
+      [
+        "255/257",
+        "3/2048"
+      ]
+    ],
+    "through_five": "1025/2048",
+    "tests": [
+      {
+        "stops": [
+          1,
+          2,
+          3
+        ],
+        "area_contrast": [
+          0.10232199,
+          0.10232202
+        ],
+        "log_weight_contrast": [
+          0.12690637,
+          0.1269064
+        ],
+        "inferred_horizon_nats": [
+          1.24026481,
+          1.24026484
+        ],
+        "with_error": [
+          0.89051849,
+          1.59935775
+        ],
+        "missing_contrast_at_nominal_scale_with_error_in_1e121_nats": [
+          3.40506134,
+          3.48983652
+        ]
+      },
+      {
+        "stops": [
+          2,
+          3,
+          4
+        ],
+        "area_contrast": [
+          0.02982503,
+          0.02982506
+        ],
+        "log_weight_contrast": [
+          0.37777948,
+          0.37777951
+        ],
+        "inferred_horizon_nats": [
+          12.66651735,
+          12.66651738
+        ],
+        "with_error": [
+          10.71198551,
+          14.82361313
+        ],
+        "missing_contrast_at_nominal_scale_with_error_in_1e121_nats": [
+          0.95753603,
+          1.05202027
+        ]
+      }
+    ]
+  },
+  "half_radius": {
+    "cos_fourth_power": "1/3",
+    "last_kept_x_then_failure_probability": [
+      [
+        "0",
+        "1/3"
+      ],
+      [
+        "1/2",
+        "1/9"
+      ],
+      [
+        "4/5",
+        "1/27"
+      ],
+      [
+        "13/14",
+        "1/81"
+      ],
+      [
+        "40/41",
+        "1/243"
+      ]
+    ],
+    "through_five": "122/243",
+    "tests": [
+      {
+        "stops": [
+          1,
+          2,
+          3
+        ],
+        "area_contrast": [
+          0.10085839,
+          0.10085842
+        ],
+        "log_weight_contrast": [
+          -0.06094091,
+          -0.06094088
+        ],
+        "inferred_horizon_nats": [
+          -0.60422231,
+          -0.60422228
+        ],
+        "with_error": [
+          -0.93329432,
+          -0.28203092
+        ],
+        "missing_contrast_at_nominal_scale_with_error_in_1e121_nats": [
+          3.35949402,
+          3.43678536
+        ]
+      },
+      {
+        "stops": [
+          2,
+          3,
+          4
+        ],
+        "area_contrast": [
+          0.04159618,
+          0.04159621
+        ],
+        "log_weight_contrast": [
+          0.17434295,
+          0.17434298
+        ],
+        "inferred_horizon_nats": [
+          4.1913203,
+          4.19132033
+        ],
+        "with_error": [
+          3.2127096,
+          5.23485183
+        ],
+        "missing_contrast_at_nominal_scale_with_error_in_1e121_nats": [
+          1.35850859,
+          1.44432186
+        ]
+      }
+    ]
+  }
+}

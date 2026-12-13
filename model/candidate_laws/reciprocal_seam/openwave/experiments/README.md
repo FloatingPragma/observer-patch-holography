@@ -1,5 +1,119 @@
 # Minimal experiments named by the row solutions
 
+## Can the neighbours reject a substitute?
+
+[Boundary and phase readings](https://ldc.floatingpragma.ai/LSS/data/observer-readings/private-cut.json)
+
+* [13 and 14 · Can a fresh replacement fool both readers?](../row_13/collective_charge/private_cut/README.md) Privately change the two opening phases on fresh copies. Seven neighbours report eight boundary readings. Each endpoint must hold a single, with one upper and one lower per pair. At count 131 the predicted signs certify at least 90.8% recovery of each charge pattern without a work assumption. A driven colour move fails the boundary sum, missing neutral members fail the load check and a fresh copy misses the private phases. This requires a common response with no access to the settings except through the prepared signal. Recovery at an appointment leaves earlier separation and return possible.
+
+## Which records separate the alternatives?
+
+[Simulations and controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
+
+* [04 · Can one contact recognize the whole opening?](../row_04/whole_opening/README.md) At 26 Level 202 openings two holders compare the final voltage, location and exchange sign on fresh copies. Keeping every trial gives at least 98.80% joint agreement with the predicted charge and wave in simulated counts. With no other local writes, no fixed choice of line coordinates for each address makes both readings separable at successive counts. All 156 adjacent pairs tested pass. The two addresses stay fixed. Free matter travel remains open.
+
+* [13 and 14 · Can two local readers locate six unseen charges?](../row_13/collective_charge/README.md) Four sign comparisons at two contacts identify one placement among 218,618,940 possible six-holder sets. At count 131 at least 90.8% of each charge pattern is intact. The colour names can be random. This needs exact total work conservation with an independent store initially diagonal in energy. A driven colour move can fool the readers. The test leaves physical flavour and unrestricted binding open.
+
+* [14 · Can one upper be weighed against a vacancy?](../row_14/upper_cost/README.md) At 12–16 one extra neutral upper can cross and return five times. With a complete work meter accurate to 1/36 on 95% of each direction, a plus rate above 0.717945 would bound its price by 1/180. That would leave at least 0.000529 neutral excess on the new nine. The electric meter passes charged controls even when an unseen stock price reverses the order. Completeness remains open.
+
+* [23 · When does a moving colour first change the other charge’s phase?](../row_23/source_scale/README.md) Move a colour from 78 to 20 before the opening at 9–37. The steady change and the emitted pulse cancel in the first reading. After two records the predicted angle changes by −1/135 radian in either direction. The delay follows from propagation. A changed rule passes the first step and changes a second reading from 0.5 to 0.483111. Finite counts leave rare inputs open. No intrinsic change in coupling was resolved.
+
+## What can the terminal signs distinguish?
+
+[Simulated readings and controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
+
+* [04 · Can one final reading test for one quantum?](../row_04/terminal_line/README.md) At 26 Level 202 openings each pair takes one final electric reading per fresh copy. With eleven possible stopping times the simulated lower bound for one quantum on that line is 91.03% given a corrected release, at simultaneous 99% confidence. The release succeeds about 0.22% to 0.29% of the time. With an early address record the upper bound is 68.50%. This comparison needs a calibrated rotation and a steady reference. It allows any number of extra quanta in other lines.
+
+* [13 and 14 · What changes when the three groups are left alone?](../row_13/free_groups/README.md) Two ordinary openings leave three identifiable signed groups. With no exchange during the wait the joint score reaches 1.955 at count 131. Separate quantum memories with shared randomness cannot exceed one. The signal includes the outside companion. The colour preparation needs a prior exchange and the singles stay at their addresses. Unrestricted binding remains open.
+
+* [14 · Can the nine be priced without choosing where the companion waits?](../row_14/recoil_account/README.md) Ten routes on the new nine separate the field work fixed by the nine outward readings. The neutral excess is 0.310237 or 0.173368. Adding a circulating pulse or relocating the companion leaves both intact. A stock price can still reverse the order. Under the stated additive and nonnegative regional accounts a separate upper-versus-vacancy price below 0.006084 would settle both signs. This comparison remains open.
+
+* [23 · Can a charged opening hide a phase on two incoming quanta?](../row_23/phase_response/README.md) At 9–37 single-frequency readings predict the joint signs for 325 distinct pairs of frequencies. Across the charged price one predicted sign is 0.969224. Adding a phase invisible to the number readings changes it to 0.118149. The calibrated comparison detects that change. The opening shows no extra phase here. An intrinsic change of coupling with scale remains open.
+
+## What can one contact settle?
+
+[Simulated readings and controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
+
+* [04 · Can one contact count a trapped quantum?](../row_04/local_current/README.md) At 26 Level 202 openings five pulses separate the oscillation from the steady charge. In the simulation the corrected release succeeds on about 0.22% to 0.29% of attempts. Given success, the detector counts exactly one quantum on that line 94.36% to 98.70% of the time. Recording the address early lowers that conditional chance to at most 2.42%. The detector changes the field. A separate Level 1 test recovers a message with under 2% of the launch work at the receiving faces.
+
+* [13 and 14 · Can two nines stay together without a referee?](../row_13/passive_groups/README.md) Isolate two prepared copies and let both rearrange by disjoint contact exchanges. Exact combined work conservation protects all three signed groups in each nine without a check at holder 13. Opposite charges can trade places at zero combined cost. A different preparation splits at zero. Overlapping exchanges can evade the protection. Free binding remains open.
+
+* [14 · Can moving all nine together measure their inertia?](../row_14/group_inertia/README.md) Moving one triple gives the same extra 0.025439 for the neutral preparation as three routes moving all nine. One coherent opening at 17–19 reads that difference. A missed circulation reverses its sign without changing the charges. Even with all 36 internal distances preserved, moving the companion can reverse the order. These booked transfers include field work. The isolated masses remain open.
+
+* [23 · Does the charge clock change a visitor’s bill?](../row_23/intrinsic_work/README.md) After the same opening at 9–37 two visitors see half the steady effect at 0.883588 and 0.335253 per record. Propagation predicts both. At the earlier return’s half point both visitors still see over 99% of that effect. Under stationary passive linear response, 54 exact mean bills at the opening fix all frequencies visible to that source. The test detects a planted one-percent change. Intrinsic running remains open.
+
+## What does one more observer report settle?
+
+[Simulated detector readings and controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
+
+* [04 · Can a second material pair recover the signal?](../row_04/material_signal/README.md) After 20,857 counts the second pair can recover a message about the first charge and its electric record. With one reported sign the simulated lower bound on recovery exceeds 97.13% at simultaneous 99% coverage under the stated calibration. Without the sign opposite phases look identical. The lower stays with its own pair. The three recorded birth sites also allow a simulated comparison with an extra report from the third pair.
+
+* [13 and 14 · Can partners trade places without losing a group?](../row_13/protected_route/README.md) Check the stationary price for the original opening and the outward sum at 13 after each exchange round. Together they rule out every wrong step among 4,834 alternatives on this preparation at the stated precision. The price alone allows a change that breaks a group. The successful trade needs a drive. A separate bound on loss including radiation needs an isolated work reference.
+
+* [14 · How much work could the receiver be hiding?](../row_14/bare_reference/README.md) A pulse at 34–35 changes the weak label on 60.3956% of trials in either direction. If at least 95% of each final receiver energy distribution fits in one window of width 0.30, a neutral excess above 0.022254 follows under the stated calibration. The receiver window still needs measuring. A wider receiver can reverse the order while returning the same interference.
+
+* [23 · Can two charge prices predict the half point?](../row_23/charge_clock/README.md) After one opening at 9–37 two charge prices predict where the change in field work falls to half its marked value. The crossing lies between 0.030 and 0.032 per record even when only even waits are sampled. Keeping the location record removes the change. This clock depends on the charges and the terminal return. An intrinsic change of strength remains open.
+
+## Which changes escape the final counts?
+
+[Simulated detector readings and controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
+
+* [04 · Can one ordinary opening test every radiation line?](../row_04/both_parities/README.md) Owners 52 and 56 choose when to stop. In 98,304 simulated trials the ordinary return missed zero times. A phase change preserved every line count but caused 3,415 misses. Under exact work and address preservation, a perfect return on a blank launch fixes the radiation response on each active movement pattern. Finite precision limits the inference. A phase common to a whole pattern can escape it.
+
+* [13 and 14 · Can the owners detect a neutral replacement?](../row_13/neutral_identity/README.md) Keep the routing fixed across four opening outcomes. Only one of 209 routing patterns passes all four charge checks. Two early occupancy reports distinguish idle, loss and replacement in the tested example. A route chosen after seeing the opening can hide a swap of identical neutral members. The 19 exchanges that carry the group require a drive. Unrestricted binding remains open.
+
+* [14 · Can a receiver set the price of the stock itself?](../row_14/stock_price/README.md) After carriage, moving the companion with a temporary colour exchange puts the neutral excess in stationary field work at 0.177254 or more under the stated response rule. A receiver can compensate a charge price. Opposite price orderings reproduce all 904,320 held probabilities. A separately priced reference is needed to tell them apart.
+
+* [23 · Can a charge hide an interaction in phase alone?](../row_23/phase_scale/README.md) After 13 records the forward signed change is 0.079761. Two controls give 0.106491 and 0.068185 while keeping every line count unchanged. On this chart 27 exact signed readings per charge pattern on a mixed probe fix the radiation response if work and the material reports are preserved. This free process shows no added change of coupling.
+
+## What can a delay or a moved companion establish?
+
+[New simulated readings and controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
+
+* [04 · Can eighteen delays test an entire flight?](../row_04/clocked_impulses/README.md) Compare an early and a late pulse. The simulation gave two unexpected clicks in 525,769,130 successful preparations. Only 0.680% of attempts prepare the test pulse. Combining eighteen delays covers every wait through 262,145 counts. For one calibrated quantum the simultaneous 99% lower confidence bound on retention exceeds 99.12%. The test requires a repeatable process and unchanged blank reference. It can miss a device that converts two quanta into one.
+
+* [13 and 14 · What changes when the companion can move?](../row_13/mobile_partner/README.md) Let the companion move. With two groups fixed, none of 29,181 detached placements on layout A fits either price of the second chart. On two outcomes the exclusion survives moving all ten holders while retaining the charge of the nine. Giving the work store intermediate prices permits 23 detached placements on one positive branch with two groups fixed. A neutral member can leave with no change in the field. General binding remains open.
+
+* [14 · What can moving the companion tell us about the nine?](../row_14/partner_reference/README.md) Move the balancing stock while keeping all nine charge cuts fixed. If the remaining field pays for that entire change and the nine pay for their cuts, the neutral nine cost at least 0.008880 more in stationary field units. Seven placements fix that contribution under the stated response rule. An unmeasured cost carried by the stocks can still reverse the mass order.
+
+* [23 · Which charge can move without a work payment?](../row_23/closed_price/README.md) The cheapest preparation for a charge change in one round of exactly balanced exchanges costs 0.324124 field units. All 56,554 allowed moves at the tested inventory use bridges. A local charge reading changes without a travelling signal. The rare changes of radiation line in a separate test already occur at launch. A control preserves work and every line count while reversing a phase comparison. No intrinsic change of coupling has been established.
+
+## What can one receiver check before the source restarts?
+
+[Simulated comparisons and controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
+
+* [04 · Can the receiver finish before either opening resets?](../row_04/receiver_first/README.md) Owners 52 and 56 finish their comparison first. The source can then restart without a pause. At count 20,857 the first pair’s two products of signs are 0.931306 and −0.068694 on vacuum. Their difference is one. With an added oscillator a wrong answer can register in a single trial. If 100,000 trials on each of 756 settings all pass, the simultaneous 99% lower bound on retention for the four addressed words exceeds 94.96% with exact instruments. These are predicted requirements. Material motion remains open.
+
+* [13 and 14 · Can a whole constituent move below the price of detaching it?](../row_13/carried_groups/README.md) Keep six holders and their companion fixed. On two outcomes of layout A a second copy can take up the work of moving the other three together. Each of 411 detached placements changes the stationary bill by more than this account allows. This requires exact work conservation and a limited store. With booked exchanges a group can split in five rounds while mean field work stays below its starting value at each reading. General binding remains open.
+
+* [14 · Can work crossing the boundary weigh the nine?](../row_14/boundary_recoil/README.md) On four matched comparisons the neutral nine carry at least 0.02255 more stationary field work in the calibrated units. The order survives every way of dividing shared bills that keeps both shares nondecreasing for a fixed direction. Including the exterior reverses the order on layout B. Over six records the flow through the ends and sides accounts for the directional change. An extra booked exchange is visible. The isolated rest masses remain unknown.
+
+* [23 · Does crossing the charge price change the interaction?](../row_23/local_threshold/README.md) Using a raw clock beat as the work price misclassifies 25 of 325 comparisons. After calibration, changing the input from line 21 to 22 crosses the price of the cheapest opening preparation. Forward events on line 16 rise from 2.035 to 4.301 per million. The empty-field comparison already predicts that rise and the joint half turn at count 20,857. A control diverts half the higher events at the same mean work. These simulated rates give no independent change in coupling or mass threshold.
+
+## Which reading belongs to the excitation?
+
+[Linked measurements and controls](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
+
+* [04 · Can two ordinary openings produce a joint signal on their own?](../row_04/two_returns/README.md) At count 20,857 ask one pair where its charge is and the other to try to undo its opening. Swap the questions on fresh copies. On vacuum the two signed products sum to 1.9524. Mixtures of independent contact readings reach at most 1 with the calibrated instruments. Over both orientations and 27 incident preparations, simulated counts give a 99% lower confidence bound of 95.4% for overlap with a maximally entangled pair. The separate radiation check needs a precise pointer and a pause at the source during detection. This leaves the question of free material motion open.
+
+* [13 and 14 · Does losing the neutral member cost more than moving it?](../row_13/relocation_work/README.md) After staging, use the same booked contacts in two orders. One ending restores the three groups. The other loses a member. Both cost zero extra field work. In six neutral cases a spare can replace a departing member and every identification passes. The positive preparation has no spare at fixed charge locations. A detector can pay 38 work units on learning the outcome. Reversing that payment preserves the group readings, so it cannot establish a breakup price.
+
+* [14 · Can a direction carried by the field weigh the nine?](../row_14/relative_motion/README.md) Observers 52 and 56 see a signed reading reverse between counts 455 and 1,364. On two ordinary preparations the signs are opposite. Adding one or two quanta costs the same for either charge class. The added energy is all in the radiation. On these eight material alternatives every conserved directional reading that reverses with the specified clock reversal vanishes. A local recoil comparison and the isolated mass order remain open.
+
+* [23 · Can a rare burst fool the work test?](../row_23/delayed_work/README.md) A rare burst in a control preserves average bills but raises the apparent strength inferred from their squares by 18% to 55%. After release choose between reading the pulse and checking whether the outgoing radiation is empty. The second test recovers equal strength on all 26 lines. With protected inputs and the stated precision it rejects a planted increase. The model gives no independent onset on these preparations.
+
+## How can a replacement escape the first comparison?
+
+[Four tests on fresh preparations](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)
+
+* [04 · Can the launch be public?](../row_04/public_signal/README.md) Yes, if the source can test the two alternatives together at the end. On separate copies, ask 32 and 70 to undo the opening or ask 52 and 56 to compare eleven consecutive readings. A timed replacement keyed to the charge can match every distant reading but erases the return at home. A longer comparison limits the share of independent charge and pulse preparations mixed by classical records to less than 0.0187% at eight tested ages. This needs precise calibrated meters and a common process up to the detector choice. A coherent reconstruction acting on both records could pass.
+
+* [13 and 14 · Can a neutral member leave without changing the field?](../row_13/material_loss/README.md) One booked swap destroys the three groups on half the selected attempts while leaving the electric readings and colour signal unchanged. In six further comparisons every material region spanning at most two contacts gives the same statistics for loss and intact relocation. Two reports three contacts apart distinguish the outcomes perfectly. This shows how to detect a lost member. It leaves open whether losing that member costs more work or happens freely.
+
+* [14 · Can a second opening supply the missing mass reference?](../row_14/independent_offset/README.md) An outside companion can hide a price change of 0.050 inside the nine. A separate exchange between 56 and 50 without either companion exposes the change. A longer interaction fools that calibration and fails a separate check at count 12. On a calibrated phase branch, exchanges resolve 3,020 independent combinations of 3,025 site and neighbouring pair costs. Even absolute costs of all balanced preparations miss a constant per signed charge. This leaves the isolated mass order open.
+
+* [23 · Can a relay pass every frequency test and lose the signal?](../row_23/private_transfer/README.md) Yes. Copying which of 27 signals arrived can destroy a superposition. One extra test with a private reversal links all 27. With protected choices and sign averages accurate to one part in a trillion, the inferred chance of preserving any superposition exceeds 94.87%. The same receiver predicts 54 joint transfer rates. An alternative passes all 28 calibration inputs yet changes the results on the 26 reserved tests. All calibrated strengths agree. An intrinsic change with frequency remains open.
+
 ## What can observers infer when no work changes hands?
 
 [Four comparisons and the finite clocks](https://ldc.floatingpragma.ai/LSS/data/observer-readings/free-tests.json)

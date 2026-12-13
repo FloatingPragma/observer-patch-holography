@@ -18,11 +18,16 @@ concurrency:
 
 env:
   PYTHONUTF8: '1'
+  # python-flint is installed for the disk tests; keep SymPy on its own number types.
+  SYMPY_GROUND_TYPES: python
 
 jobs:
   lean-full:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    # Warm, the build takes about six minutes. After the Lake cache was evicted
+    # it takes about two and a half hours; the inner timeout below then fails the
+    # build early enough that the cache step still saves its progress.
+    timeout-minutes: 240
     env:
       LEAN_NUM_THREADS: "1"
     steps:
@@ -51,6 +56,7 @@ jobs:
           key: lean-core-v3-${{ runner.os }}-${{ hashFiles('Lean/lean-toolchain', 'Lean/lakefile.lean', 'Lean/lake-manifest.json', 'Lean/ObservableNormalForms/lean-toolchain', 'Lean/ObservableNormalForms/lakefile.lean', 'Lean/ObservableNormalForms/lake-manifest.json') }}-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: |
             lean-core-v3-${{ runner.os }}-${{ hashFiles('Lean/lean-toolchain', 'Lean/lakefile.lean', 'Lean/lake-manifest.json', 'Lean/ObservableNormalForms/lean-toolchain', 'Lean/ObservableNormalForms/lakefile.lean', 'Lean/ObservableNormalForms/lake-manifest.json') }}-
+            lean-core-v3-${{ runner.os }}-
 
       - name: Check zero proof debt and no axiom declarations
         working-directory: Lean
@@ -105,7 +111,7 @@ jobs:
           }
           trap finish EXIT
           trap 'echo "Lean build received SIGTERM" >&2; exit 143' TERM
-          lake build 2>&1 | tee full-build.log
+          timeout 220m lake build 2>&1 | tee full-build.log
           if grep -F 'declaration uses `sorry`' full-build.log; then
             echo "Unexpected Lean proof-debt state in the nightly full build." >&2
             exit 1
@@ -180,6 +186,7 @@ jobs:
           key: lean-core-v3-${{ runner.os }}-${{ hashFiles('Lean/lean-toolchain', 'Lean/lakefile.lean', 'Lean/lake-manifest.json', 'Lean/ObservableNormalForms/lean-toolchain', 'Lean/ObservableNormalForms/lakefile.lean', 'Lean/ObservableNormalForms/lake-manifest.json') }}-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: |
             lean-core-v3-${{ runner.os }}-${{ hashFiles('Lean/lean-toolchain', 'Lean/lakefile.lean', 'Lean/lake-manifest.json', 'Lean/ObservableNormalForms/lean-toolchain', 'Lean/ObservableNormalForms/lakefile.lean', 'Lean/ObservableNormalForms/lake-manifest.json') }}-
+            lean-core-v3-${{ runner.os }}-
 
       - name: Fetch pinned Mathlib artifacts
         working-directory: Lean
