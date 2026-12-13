@@ -1,15 +1,21 @@
 """Balanced sharp controls and untouched strict pairs on the full Level 1 sphere."""
 
 import argparse
+from importlib.util import module_from_spec, spec_from_file_location
+from itertools import product
 import json
 from pathlib import Path
-from itertools import product
 
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
 PAIR = HERE.parent / "pair_response"
-from model.candidate_laws.reciprocal_seam.openwave.row_23.pair_response import measure
+
+# The standalone replay also runs from this directory, outside the model package.
+# Resolve the sibling by path so another experiment's bare "measure" cannot win.
+_spec = spec_from_file_location("spatial_pair_measure", PAIR / "measure.py")
+measure = module_from_spec(_spec)
+_spec.loader.exec_module(measure)
 
 N = 11
 DIV = 10**12

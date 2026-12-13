@@ -8,7 +8,8 @@ replays run nightly.
   request cancels its older run.
   * `checks` validates the claim and observable registers, the claim views, axiom consistency, reader
     prose style, receipt paths and the Lean trust inventory, and tests the register and CI tools.
-  * `model` runs the model test suite in five parallel parts.
+  * `model` runs the model test suite in five parallel parts. Each of the three Reciprocal Seam jobs checks out
+    the public Large Defect Collider beside this repository at the revision pinned in `ci.yml`.
   * `papers` rebuilds every review PDF and the book and requires the committed PDFs to match.
 * `.github/workflows/lean.yml` runs the change-aware Lean build when `Lean/**` or a Lean-facing tool changes.
   `tools/check_lean_ci_budget.py` keeps every job under 30 minutes. A pull request saves its Lake build
@@ -31,7 +32,7 @@ folders do not collide. `model/conftest.py` handles two kinds of local test:
 * A test written as a script that imports a neighbour by bare name (`import check`) is imported again with its own
   folder on `sys.path`.
 * A test that needs the Large Defect Collider checkout beside this repository or an external data drive is reported
-  as skipped where that resource is absent, as on the runner: when it fails because one of its files, modules or
+  as skipped where that resource is absent: when it fails because one of its files, modules or
   scripts is missing, or before it runs if it is marked `@pytest.mark.collider`.
 * A receipt written on an author's machine and compared exactly (`assert a == b`, `assertEqual` or
   `receipts.matches`) that differs on the runner only by floating-point rounding is reported as an expected

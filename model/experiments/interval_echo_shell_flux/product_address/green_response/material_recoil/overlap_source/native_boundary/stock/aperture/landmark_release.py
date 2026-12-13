@@ -27,7 +27,7 @@ def grounded_inverse(adj):
     inv, den = matrix.inv_den(method="rref")
     assert matrix * inv == matrix.eye(matrix.shape, ZZ) * den
     grounded = np.zeros(adj.shape, dtype=object)
-    grounded[:-1, :-1] = inv.to_list()
+    grounded[:-1, :-1] = [list(map(int, row)) for row in inv.to_list()]
     return grounded, int(den)
 
 
