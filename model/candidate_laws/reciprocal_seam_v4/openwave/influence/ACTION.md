@@ -2,6 +2,8 @@
 
 **Observer 10 can use returned-charge interference on just two links to predict a separate four-contact calculation.** The instrument recovers the field response and fluctuations at those contacts. It predicts an arrival probability of .324262 on a uniform preparation where an externally prescribed reversible drive gives 1/3. The same readings recover three coefficients of the field action and predict an independent transfer at a fourth holder.
 
+[Electric records alone](ELECTRIC.md) give another route to these predictions. Two contact responses supply the kernel on a specified input. The [preparation test](ELECTRIC.md#how-to-test-the-preparation) and [sensitivity bound](ELECTRIC.md#is-the-motion-difference-large-enough) use no arm superposition.
+
 [Meter and assumptions](README.md) · [Recorded inputs](meter.json) · [Geometry calculation](geometry.py) · [Face coefficients](geometry.json) · [Forecast](predict.py) · [Outcomes](predict.json) · [Checks](test_influence.py)
 
 ## Which action?
