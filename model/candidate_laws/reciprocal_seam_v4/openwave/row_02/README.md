@@ -14,6 +14,15 @@ A [round trip one count later](../influence/README.md) gives a relative field pr
 
 A [short calibration](../threshold_readout/origin.md) predicts the stationary frequency from four early probabilities. At count twenty [B’s neutral occupancy](../rest_reference/discrimination.md) separates all twelve coherent histories despite shared frequencies. Knowing the history still leaves the price per conserved upper arbitrary.
 
+## Can one charged preparation supply both readings?
+
+[Two compact signals](charged_pair/README.md) each carry one lower and
+one upper. The same 200 holders measure their stationary frequencies
+against separated reports and their responses to opposite kicks. At
+one milliradian the moving records predict both relative rest readings.
+The direct square-root fit to two larger kicks misses the measured
+split. Fewer than 10% of unfiltered openings give a close pair at count 100.
+
 ## Which observation would count?
 
 Observers must recover a localized excitation selected by the dynamics. They must recognize the same excitation in a rest comparison and a second, independently calibrated measurement. One anchor may set its rest energy to 511 keV. The resulting prediction of the second measured quantity is the test. We have used no keV input.
