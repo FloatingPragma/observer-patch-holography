@@ -114,6 +114,8 @@ Apply the 31 published OpenWave criteria to each declared candidate. RER assessm
 
 Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L94-L137) · [MODELS.md L426-L468](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L426-L468)
 
+**Reciprocal Seam v4** · 7 of 31 assessed · 2 partial, 5 open.
+
 ### PARTICLE - ELECTRON
 
 | Requirement | Assessment |
@@ -134,10 +136,10 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/4
 | [OW-09](../../evaluation/EVIDENCE.md#ow-09) Neutrinos (neutral states) (both) |  |
 | [OW-10](../../evaluation/EVIDENCE.md#ow-10) Neutrino oscillations (PMNS) (both) |  |
 | [OW-11](../../evaluation/EVIDENCE.md#ow-11) Lepton mass spectrum (μ, τ) (static) |  |
-| [OW-12](../../evaluation/EVIDENCE.md#ow-12) Quarks (static) |  |
-| [OW-13](../../evaluation/EVIDENCE.md#ow-13) Baryons: bound state (p, n) (static) |  |
-| [OW-14](../../evaluation/EVIDENCE.md#ow-14) Baryons: mass ordering + charge profile (static) |  |
-| [OW-15](../../evaluation/EVIDENCE.md#ow-15) Baryons: exact masses (static) |  |
+| [OW-12](../../evaluation/EVIDENCE.md#ow-12) Quarks (static) | **Partial**. The first triple with two colours and a lower or upper gives −1 or +2 electric thirds in the common weak calibration. The charge map is supplied. Identify a confined constituent and establish the fractional response independently. [Evidence](openwave/row_12/README.md) · Expected 🚧 |
+| [OW-13](../../evaluation/EVIDENCE.md#ow-13) Baryons: bound state (p, n) (static) | **Partial**. After two comparisons the three original colour pairs pass together with no vacancy between the stocks on 13.90% of N and 13.82% of P launches. This measures two prepared sources. Establish persistent identity and a free breakup threshold for both. [Evidence](openwave/row_13/README.md) · Expected 🚧 |
+| [OW-14](../../evaluation/EVIDENCE.md#ow-14) Baryons: mass ordering + charge profile (static) | **Open**. The signed neutral preparation retains a positive centre. Equal weights with the same coherent signs give −0.002817 e at the centre after two comparisons. The source weights and companion still matter. Derive the profile and the heavier neutral mass on one reference. [Evidence](openwave/row_14/README.md) · Expected 🚧 |
+| [OW-15](../../evaluation/EVIDENCE.md#ow-15) Baryons: exact masses (static) | **Open**. The compensated ten keeps two uppers in both preparations. The nine has one or two, so an upper price shifts their assigned difference invisibly. Weigh the same two isolated groups and predict both absolute masses on one independent scale. [Evidence](openwave/row_15/README.md) · Expected 🚧 |
 | [OW-16](../../evaluation/EVIDENCE.md#ow-16) Deuteron (binding + quadrupole) (static) |  |
 | [OW-17](../../evaluation/EVIDENCE.md#ow-17) Nuclear structure (levels, halos) (both) |  |
 | [OW-18](../../evaluation/EVIDENCE.md#ow-18) Mesons (π, K) (static) |  |
@@ -149,9 +151,9 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/4
 | --- | --- |
 | [OW-20](../../evaluation/EVIDENCE.md#ow-20) Electric force (Coulomb 1/r, electrostatics) (static) |  |
 | [OW-21](../../evaluation/EVIDENCE.md#ow-21) Lorentz covariance (+ Coulomb = EM) (dynamic) |  |
-| [OW-22](../../evaluation/EVIDENCE.md#ow-22) Strong force: confinement (static) |  |
-| [OW-23](../../evaluation/EVIDENCE.md#ow-23) Running coupling (static) |  |
-| [OW-24](../../evaluation/EVIDENCE.md#ow-24) Weak force: muon decay (dynamic) |  |
+| [OW-22](../../evaluation/EVIDENCE.md#ow-22) Strong force: confinement (static) | **Open**. At zero incoming flux the electric price grows linearly with a booked gap. Shifting the incoming flux makes that slope zero for the +2 triple. Resolve confinement of conjugate colour charges and its tension with independently calibrated ranges and work. [Evidence](openwave/row_22/README.md) · Expected 🚧 |
+| [OW-23](../../evaluation/EVIDENCE.md#ow-23) Running coupling (static) | **Open**. One transition predicts four gains on the isolated bridge. The normalized electric price stays constant over five booked gap lengths. Separate intrinsic running from the prepared response and predict its onset on an independent scale. [Evidence](openwave/row_23/README.md) · Expected 🚧 |
+| [OW-24](../../evaluation/EVIDENCE.md#ow-24) Weak force: muon decay (dynamic) | **Open**. A pre-existing neutral and a lower reach the two receivers together on 24.97% of trials. The first charge reports match a vacant control. An identified muon, an electron and neutral products created by the decay remain open. [Evidence](openwave/row_24/README.md) · Expected 🚧 |
 | [OW-25](../../evaluation/EVIDENCE.md#ow-25) Weak force: beta decay (n → p) (dynamic) |  |
 | [OW-26](../../evaluation/EVIDENCE.md#ow-26) Gravity: Newton limit (GEM) (both) |  |
 | [OW-27](../../evaluation/EVIDENCE.md#ow-27) Gravity: local metric phenomena (both) |  |

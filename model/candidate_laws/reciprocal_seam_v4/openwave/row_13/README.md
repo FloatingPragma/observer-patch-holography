@@ -1,0 +1,17 @@
+# Row 13 · Do three tagged groups persist together?
+
+**Registered v4 · Partial locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-13)
+
+On [the signed ten](../../research/contact_price/SPLIT.md) ask the holders to resolve the weak members without copying colour names. Require exactly one weak member per triple and the common 48-term alternating tensor on the six colour positions. Within a placement the three-pair singlet projector is the corresponding rank-one test. This gives a comparison of the same nominated groups on fresh releases. It uses the prepared order and calibrated joint colour measurements.
+
+Add one vacancy at chart key 1557806145 immediately left of the ten. Use all eleven path addresses with other contacts parked. The original first two matchings gain a vacancy contact at count one. The tenth member cannot yet exchange. At count two no intervening vacancy means the first stock has stayed home. Read each occupied rank, then require the colour test and no gap together.
+
+| Count two, all launches | N | P |
+|---|---:|---:|
+| One weak member per triple | .601955 | .603590 |
+| Also all three colour pairs pass | .278041 | .276387 |
+| Also no vacancy between stocks | .139041 | .138198 |
+
+The vacancy exposure touches neither endpoint of the other active contacts at these waits. Its arrival probability depends on the first charge, which is fixed within a resolved placement. Weight each placement's pass by one minus that probability. [Explicit eleven-site propagation](../../research/group_records/test_adjacent.py) independently agrees with the [calculation](../../research/group_records/profile.json). Holding the two internal triple boundaries quiet gives unit sign retention. The [earlier loss bound](../../research/group_records/Reading.lean) checks scalar arithmetic for the first matching.
+
+These are diagnostic pass fractions for two short waits. Different assignments can fail this reader while retaining a collective signal. A [deliberately opened gap](../../research/group_records/SEPARATION.md) can preserve a phase reading. The finite apparatus also limits separation. To establish binding, identify the same composite below a measured free breakup threshold with the exterior open.

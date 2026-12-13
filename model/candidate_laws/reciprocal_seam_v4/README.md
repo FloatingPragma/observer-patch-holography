@@ -10,6 +10,8 @@
 
 **Repair strict disagreements. Preserve equally valid alternatives coherently. Record what observers actually distinguish.**
 
+**[Seven OpenWave comparisons on registered v4](openwave/REVIEW.md).** The short release gives simultaneous colour and occupancy reports on both prepared groups. The neutral profile changes with the source weights. The measured scale response on one bridge follows its transition frequency. The [scorecard](SCORECARD.md) records local assessments and the limits on each reading.
+
 **[Row 04 on registered v4](openwave/row_04/SCOPE.md).** One released colour disturbance keeps its private answer. Three holders can identify continuing motion and spatial contrast at any chosen wait using four local settings. A [separate quartet test](research/registered_persistence/SIZE.md) bounds spreading through count 37. On [unrestricted ordered trees](research/switch_work/README.md) switching work has no uniform upper bound. Even 94% quartet retention within any fixed distance can fail.
 
 **[What a transfer costs](research/contact_price/README.md).** A transfer frequency and an exchange sign recover the local price difference. The same measurement predicts a loss of the weak pair sign and the price difference between two prepared groups. [Separating the groups](research/contact_price/SPLIT.md) cancels unknown prices per stock. One allowed exchange can remove the electric cost of extending the gap. The [fixed interaction tests](research/occupied_exchange/README.md) show what is lost when the three signs are preserved perfectly.

@@ -1,0 +1,36 @@
+# Seven comparisons on registered Reciprocal Seam v4
+
+13 December 2026 · [Rule](../SPEC.md) · [Local scorecard](../SCORECARD.md) · [OpenWave tests](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L114-L128) · [Assessment rules](../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#readings-routes-and-theorem-led-rows)
+
+**The clean advance is a common free exchange on small enrolled trees.** It predicts which of several candidate signals survive a change of partners. One must still show that the same released body stays together and carries the inferred work. V4 retains the primary v3 repair and booked probes and adds matched free comparisons. A comparison of whole-law complexity or success across the full rubric would need common tests and a declared counting rule. The [continuous repair pilot](../research/circuit_pilot/README.md) is a different experiment.
+
+| Row | Local assessment | What the observers can distinguish | What still decides the row |
+|---|---|---|---|
+| [12](row_12/README.md) | Partial | −1 and +2 thirds on triples with identified labels | Constituent identity, confinement and independent origin of the charge map |
+| [13](row_13/README.md) | Partial | Three joint tags and adjacent occupied positions on about 14% of both preparations after two counts | Binding and persistence below an independent breakup threshold |
+| [14](row_14/README.md) | Open | The sign pattern depends on the source weights | A selected neutral profile and a heavier neutral body on the same calibration |
+| [15](row_15/README.md) | Open | Equal complete inventories hide the cost of a single upper | Absolute rest energies of the identified nine |
+| [22](row_22/README.md) | Open | The slope for the +2 triple disappears with a changed incoming field | A calibrated colour tension |
+| [23](row_23/README.md) | Open | A measured transition predicts the apparent variation in the isolated bridge | Intrinsic change at independently calibrated scales and a predicted onset |
+| [24](row_24/README.md) | Open | Pre-existing neutral transport produces the same early charge readings | A tagged decay and identified products |
+
+All seven forecasts are 🚧. Partial here means a clause has a reproducible local reading on the declared construction. The [original preparations](../research/group_records/PLAN.md) are supplied. The 13 count measures short retention with the given 11 holders and a finite tag comparison. It establishes neither a free bound state nor a lifetime. The 14 result changes with the unresolved preparation, and the 23 timing response lacks an independent scale comparison. Those two stay Open on registered v4. Separate [v3 assessments](../../reciprocal_seam/openwave/ROW_REVIEW.md) include additional experiments. None is transferred to this law. The [scoped 04 result](row_04/SCOPE.md) is unaffected. The seven entries here are local forecasts only. No submission or repin follows.
+
+## What was run
+
+* [Charge and tag calculation](../research/group_records/profile.py) and [all predictions](../research/group_records/profile.json). Each layout has its own normalized determinant on 48 colour orders. Unknown colour names are summed coherently until the signs are read. Repeated copies for the charge measurements use the same source. [Direct checks](../research/group_records/test_adjacent.py) propagate the extra vacancy explicitly and compare the unreduced eleven-site probabilities.
+* [Gap and coincidence measurements](../research/group_records/adjacent.py) and [predictions](../research/group_records/adjacent.json). Every move uses an independently prepared copy for transfer and exchange sign. The per-step energy is in generator phase units. The inferred changes also follow by subtracting the link squares on every tested path. [Field and work convention](../SPEC.md#switching-contacts)
+* [Time and spectrum](../research/scale/README.md). The two- and three-holder protocols measure activation timing on their own matched counts. A scheduled exposure here is a calibration assumption. An order of gateway priorities alone gives no elapsed time.
+* [Independent Collider replay](../research/group_records/SEPARATION.md). This checks the registered bridge and the first two matchings of the ten, including the measured difference from the simultaneous pilot. The new eleven-holder and adjacent-row calculations are RER simulations.
+
+The source release is `20261203-electric-seams-v1`. Mounted manifest SHA-256 values are `af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3` at Level 1, `3d219cfc680b34b9ac5a66d3b6e870b5d0a23f1e7370322791dee0dac3801135` at Level 3 and `c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac` at Level 202. The [path check](../research/tie_code/path.py) verifies the actual gateway reports. New preparations and responses are calculations. Counts, path links and electric thirds have no implied conversion to seconds, metres or MeV.
+
+From RER use the research environment. Omit `--mounted` to use deposited data only.
+
+    m=model.candidate_laws.reciprocal_seam_v4.research
+    for r in group_records.profile group_records.adjacent scale.test_scale scale.test_second; do
+      .venv/bin/python -B -m "$m.$r" --mounted
+    done
+    g=model/candidate_laws/reciprocal_seam_v4/research
+    .venv/bin/python -B -m pytest -q -W error -o consider_namespace_packages=true "$g/group_records" "$g/scale"
+    .venv/bin/python -B -m model evaluate --check
