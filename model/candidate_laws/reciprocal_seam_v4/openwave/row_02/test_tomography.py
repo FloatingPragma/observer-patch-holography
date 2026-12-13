@@ -58,6 +58,9 @@ def test_all_spacings_and_invisible_offset_from_full_generators():
         assert np.max(abs(counts/r.TRIALS-prob)) < r.RADIUS
         v, residual = r.recover(counts)
         assert abs(residual-panel["fit_residual"]) < 1e-12
+        for perturbed in (residual-2e-14, residual+2e-14):
+            assert r.error_budget(perturbed) >= r.RADIUS+perturbed+1e-10
+            assert r.error_budget(perturbed) == r.error_budget(panel["fit_residual"])
         h = r.N//2
         ratio = u[h, h]/v[h, h]
         z = ratio/abs(ratio)

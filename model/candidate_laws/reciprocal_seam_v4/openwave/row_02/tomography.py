@@ -1,7 +1,7 @@
 """Identify the single-charge sweep up to one phase from two terminal banks."""
 
 from itertools import combinations
-from math import asin, log, pi, sqrt
+from math import asin, ceil, log, pi, sqrt
 
 import numpy as np
 from scipy.linalg import polar
@@ -85,6 +85,12 @@ def recover(counts):
     return v, residual
 
 
+def error_budget(residual):
+    # Polar decompositions differ by a few last digits across LAPACK builds.
+    # Round outwards before the row and path bounds amplify the residual.
+    return RADIUS + ceil(1e12*residual)/1e12 + 1e-10
+
+
 def certificate(v, tolerance):
     """Bound the operator distance of any compatible unitary up to a scalar."""
     def error(w):
@@ -123,7 +129,7 @@ def read(mounted=False):
         u = native(s, positions)
         raw = collect(banks(u), rng)
         v, residual = recover(raw)
-        limits = certificate(v, RADIUS+residual+1e-10)
+        limits = certificate(v, error_budget(residual))
         unit = np.eye(N)[:, 0]
         columns = []
         for _ in range(N):

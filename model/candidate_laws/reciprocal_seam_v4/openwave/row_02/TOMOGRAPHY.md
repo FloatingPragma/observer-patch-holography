@@ -72,7 +72,10 @@ are sampling calculations under ideal phase control.
 
 Take the polar unitary V of the reconstructed matrix. Let t be the
 radius plus the largest absolute discrepancy of V from any observed
-probability in that preparation and 10⁻¹⁰ for numerical rounding.
+probability in that preparation, rounded up to the next multiple
+of 10⁻¹², plus 10⁻¹⁰ for numerical rounding. The upward step precedes
+the path sum so a few last digits of the polar fit cannot shrink
+the allowance below the measured discrepancy.
 For any true U compatible with the frequencies, align each row to
 match the phase of the corresponding diagonal of V. The error in
 a diagonal probability is at most t and the error in an off-diagonal
