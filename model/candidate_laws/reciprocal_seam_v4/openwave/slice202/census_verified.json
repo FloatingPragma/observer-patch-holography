@@ -1,0 +1,71 @@
+{
+  "schema": "oph.frontier.verify.v1",
+  "target_file_sha256": "ee0277cf622be7f4cf7861231baa413df5a49ecdf692b111fb4f336d54df25c2",
+  "central_receipt_sha256": "f2e8ed75e0f4d2d4a1f8f7c642e890257711da709d4f973a49dcca38e531a7b1",
+  "journal_sha256": "1149c7e00e865daa0860f4cf26e9dc2edfe14a392c60ebd287142cba84d4be6a",
+  "prior_sha256": "b6fc5d6a7d95bf1db0cae060f200861668378cdd8589829c50295981531f5bee",
+  "seed": 2026120202,
+  "central_observer": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+  "supplier_offsets_by_native_slot": [
+    1597151106,
+    1597151119,
+    1597151113
+  ],
+  "last_exact_version": 13952,
+  "arrival_fields": [
+    "version",
+    "ingress_slot_times_4_plus_home_load"
+  ],
+  "verified": 981,
+  "target_version": 7905,
+  "target_loads": [
+    512,
+    0,
+    469
+  ],
+  "ingress_slots": [
+    661,
+    223,
+    97
+  ],
+  "ingress_same": 981,
+  "examples": [
+    {
+      "source_offset": 1360088415,
+      "target_offset": 1360088413,
+      "old_arrival": [
+        7904,
+        10
+      ],
+      "new_arrival": [
+        7905,
+        8
+      ]
+    },
+    {
+      "source_offset": 1461285561,
+      "target_offset": 1461285563,
+      "old_arrival": [
+        7904,
+        2
+      ],
+      "new_arrival": [
+        7905,
+        0
+      ]
+    },
+    {
+      "source_offset": 1591541846,
+      "target_offset": 1591541847,
+      "old_arrival": [
+        7904,
+        6
+      ],
+      "new_arrival": [
+        7905,
+        4
+      ]
+    }
+  ],
+  "scope": "Journal verifies arrival and initial load. Charges belong only to the old local electric copy."
+}

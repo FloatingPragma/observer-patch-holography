@@ -1,0 +1,139 @@
+{
+  "schema": "reciprocal-seam-v4.sphere.v1",
+  "job": "20261213-v4-spheres-01",
+  "level": 10,
+  "primary": "shared v3 and v4",
+  "reference_manifest_sha256": "e2e8e20eb10c2821d274e064b26ed912feccdf463d6b462bfd74596d97568d3b",
+  "release": "20261203-electric-seams-v1",
+  "seed": 2026120113,
+  "shot": 0,
+  "owners": 20971520,
+  "tile": 262144,
+  "rings": 96,
+  "primary_seconds": 1.0629944659999992,
+  "total_seconds": 14.187947372999993,
+  "kernel_sha256": "18e3153e4cdb4ee1e436a6807e6e43aa17cc34e5f7e7bee6fe30abab2518ebc1",
+  "worker_sha256": "92697df1e1f4cc71b01ed606df92020d85820ee88df1adc4baaff4e7719acffc",
+  "raw_origin_rows_sha256": "2f160397385b533f7cdf880bd8154a7c9b6249630f86b50315c72503c7b5fed6",
+  "seal_version": 6144,
+  "observer": 0,
+  "journal": {
+    "origin_count": 20916303,
+    "last_exact_version": 6143,
+    "first_halo_version": null,
+    "deepest_origin_key_offset": 13631488,
+    "deepest_origin_load": 1,
+    "direct_signal_replay": {
+      "dispatch_orders": 2,
+      "matched_handoffs_in_each_order": 6143,
+      "received_sharp_load": 1,
+      "visited_core_owners_in_each_order": 20916303
+    },
+    "supplier_offsets_by_native_slot": [
+      4194304,
+      3,
+      1048576
+    ],
+    "complete_graph_census": {
+      "owners": 20971520,
+      "enrolled_seams": 27648762,
+      "components": 44864,
+      "implied_origin_memberships": 437491731271872,
+      "size_multiplicities": [
+        [
+          1,
+          37076
+        ],
+        [
+          2,
+          6041
+        ],
+        [
+          3,
+          1273
+        ],
+        [
+          4,
+          303
+        ],
+        [
+          5,
+          75
+        ],
+        [
+          6,
+          51
+        ],
+        [
+          7,
+          26
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          20916303,
+          1
+        ]
+      ]
+    }
+  },
+  "electric": {
+    "strict_seams": 899851,
+    "nonzero_strict_seams": 450479,
+    "quiet_seams": 26748911,
+    "abstained_seams": 3808518,
+    "booked_swaps": 3785140,
+    "nonzero_booked_transfers": 2408509
+  },
+  "files": {
+    "level10/material/neighbors.u32": {
+      "bytes": 251658240,
+      "sha256": "90edd2c33e1861db83cd4837cdc4562cb302801776556522c85fcee45f0ff54b",
+      "s3_checksum_sha256": "llfbqd+0OWuRPEehA2Vo+LqObASutp9QgikdIm68A1A=-4"
+    },
+    "level10/material/reverse.u8": {
+      "bytes": 62914560,
+      "sha256": "e9b78efa96e6946cc90f425e9af8f0f484ae0d0c1f7c3b6c53ae7e616ff68466",
+      "s3_checksum_sha256": "6beO+pbmlGzJD0Jemvjw9ISuDQwffDtsU65+YW/2hGY="
+    },
+    "level10/material/ports.u8": {
+      "bytes": 62914560,
+      "sha256": "455cde051f74010ed10a1024d55225d01be85a4e139cd36123d7290bb7c85402",
+      "s3_checksum_sha256": "RVzeBR90AQ7RChAk1VIl0BvoWk4TnNNhI9cpC7fIVAI="
+    },
+    "level10/material/rows.u8": {
+      "bytes": 1006632960,
+      "sha256": "318df856180da4cf8d79787b25624a101ec6e708747e2c31e574ea9909fd5a11",
+      "s3_checksum_sha256": "LjO9svLn9FOp3F0xO1Z0ps6z8PLbYF8rUEQQY2GEXQo=-15"
+    },
+    "level10/material/electric.i8": {
+      "bytes": 167772160,
+      "sha256": "939ea71090f85a51effa001fc5986f996ad4af44799acb088c4699b3e4659ada",
+      "s3_checksum_sha256": "T/FozPEdsj99qUexp5PaPVah9tGyGrMBn4cP7v8PI6M=-3"
+    },
+    "level10/level10-observer0-journal.npz": {
+      "bytes": 12356698,
+      "sha256": "10686aed822a5a28d4b5c8a17cba049524f121d55e83e769d2687f457dcb0f1b",
+      "s3_checksum_sha256": "EGhq7YIqWijUtcihfLoElSTxIdVeg+dp0mh/RX3LDxs="
+    },
+    "level10/route.txt.gz": {
+      "bytes": 44832,
+      "sha256": "df353042f769c9690299f27e9e53e39d6186d95bd8f1b2a523f5ee4d15459669",
+      "s3_checksum_sha256": "3zUwQvdpyWkCmfJ+nlPjnWGG2VvY8bKlI/XuTRVFlmk="
+    }
+  }
+}

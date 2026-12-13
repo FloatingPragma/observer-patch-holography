@@ -1,0 +1,23 @@
+{
+  "job": "20261213-v4-r13952-01",
+  "manifest_sha256": "da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07",
+  "seconds": 959.1073361819999,
+  "stages": {
+    "boundary-compile": 0.682,
+    "primary-compile": 0.988,
+    "geometry": 70.918,
+    "materialize": 72.464,
+    "boundary": 78.369,
+    "primary": 329.473,
+    "electric": 114.153,
+    "journal": 191.303,
+    "follow": 0.237,
+    "arrival": 8.544,
+    "census": 47.986
+  },
+  "reports": {
+    "arrival.json": "7f1db6de110baf48ac39ad3e6a734cc2c43ec4e9ca5aa2c7fba57b3fecb6825d",
+    "census.json": "377390ce111f13a9b758876d088f5c5915105320210db303b457ea71106f46b4",
+    "follow.json": "a1ac2971b2009caadf1956ce21c4c76d2a9818697bfe7f3ef9314d0118c9876d"
+  }
+}

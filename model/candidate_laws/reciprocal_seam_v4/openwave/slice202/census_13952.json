@@ -1,0 +1,225 @@
+{
+  "schema": "oph.primary-census.v1",
+  "release": "20261203-electric-seams-v1",
+  "seed": 2026120202,
+  "run": "level202-r13952",
+  "manifest_sha256": "da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07",
+  "inputs_sha256": {
+    "level202-central.json": "f2e8ed75e0f4d2d4a1f8f7c642e890257711da709d4f973a49dcca38e531a7b1",
+    "level202-central-journal.npz": "1149c7e00e865daa0860f4cf26e9dc2edfe14a392c60ebd287142cba84d4be6a",
+    "material/electric-summary.json": "57b25c3c69375404933b34917aa21bd0e0645817bc6d0e177172b7275075a8fa",
+    "material/keys.u64": "f0e2c9eb4a57bc1eeaf8e2d39535f0c630fc4bcbd63b617517f0b904e1801303",
+    "material/core-mask.u8": "fe1d3d4d59c347b4712d8428a028d9f8d4d90436991b5adc289cabbaf8b1f73e",
+    "material/rows.u8": "7bc864300b9d6d123e78c4f0b54eb68eb27b569a2d4f684f98aa47e86a7f6475",
+    "material/neighbors.u32": "eb20fa7fe9ba891c9a123d922404cbcbad99e397b674246357af1acabec516e6",
+    "material/reverse.u8": "3a40e717deb6fd92dfdfb38837034413b5afc6a3d81df3c6462a2c41c3cbdaa7",
+    "material/ports.u8": "b0c00d863cca975a3a840a21896477c0bd42f155a26a365827c584c0f1705960",
+    "material/electric.i8": "91277d7686ef2407974a856f13bb195f225a7181feb3cee190eb41f1b5573893"
+  },
+  "key_offset_base": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529355951472640",
+  "central_observer": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+  "journal_origins": 284099809,
+  "last_exact_version": 13952,
+  "supplier_offsets_by_native_slot": [
+    1597151106,
+    1597151119,
+    1597151113
+  ],
+  "scope": "Shared primary. Only initial home loads arrive in the central journal. Electric shot 0 and terminal receipts are separate local comparisons. No v4 motion or particle identity.",
+  "counts": {
+    "core_owners": 292008385,
+    "core_strict_halves": 25004519,
+    "opposite_homes": 15708196,
+    "journal_opposite_homes": 15317396,
+    "strict": 12501370,
+    "journal_strict": 12189202,
+    "quiet": 3206826,
+    "journal_quiet": 3128194,
+    "first_both": 2254025,
+    "journal_first_both": 2193949,
+    "nonzero_strict": 6248172,
+    "journal_nonzero_strict": 6092292,
+    "third_receipts": 1605211,
+    "third_receipts_all_homes_in_journal": 1565431,
+    "third_z_lower": 268164,
+    "third_z_upper": 267069,
+    "core_halves_with_partner_outside": 1779
+  },
+  "examples": {
+    "quiet": {
+      "double": {
+        "offset": 1358954637,
+        "row": 141,
+        "home_load": 2,
+        "arrival_version": 9582,
+        "ingress_slot": 0
+      },
+      "vacancy": {
+        "offset": 1358954634,
+        "row": 138,
+        "home_load": 0,
+        "arrival_version": 9581,
+        "ingress_slot": 0
+      },
+      "slots": [
+        0,
+        2
+      ],
+      "ports": [
+        3,
+        0
+      ],
+      "rank": 15,
+      "primary_bytes": [
+        1,
+        4
+      ],
+      "outward_thirds": [
+        0,
+        0
+      ],
+      "settled_thirds": [
+        0,
+        0
+      ]
+    },
+    "zero": {
+      "double": {
+        "offset": 1358954498,
+        "row": 2,
+        "home_load": 2,
+        "arrival_version": 9585,
+        "ingress_slot": 0
+      },
+      "vacancy": {
+        "offset": 3523215361,
+        "row": 259562434,
+        "home_load": 0,
+        "arrival_version": 9586,
+        "ingress_slot": 0
+      },
+      "slots": [
+        0,
+        2
+      ],
+      "ports": [
+        0,
+        3
+      ],
+      "rank": 24,
+      "primary_bytes": [
+        18,
+        24
+      ],
+      "outward_thirds": [
+        0,
+        0
+      ],
+      "settled_thirds": [
+        -3,
+        0
+      ]
+    },
+    "transfer": {
+      "double": {
+        "offset": 1358954518,
+        "row": 22,
+        "home_load": 2,
+        "arrival_version": 9575,
+        "ingress_slot": 0
+      },
+      "vacancy": {
+        "offset": 1358954697,
+        "row": 201,
+        "home_load": 0,
+        "arrival_version": 9576,
+        "ingress_slot": 0
+      },
+      "slots": [
+        0,
+        2
+      ],
+      "ports": [
+        8,
+        10
+      ],
+      "rank": 33,
+      "primary_bytes": [
+        18,
+        24
+      ],
+      "outward_thirds": [
+        3,
+        -3
+      ],
+      "settled_thirds": [
+        0,
+        -3
+      ]
+    },
+    "lower": {
+      "source": {
+        "offset": 1358954518,
+        "row": 22,
+        "home_load": 2,
+        "arrival_version": 9575,
+        "ingress_slot": 0
+      },
+      "partner": {
+        "offset": 1358954697,
+        "row": 201,
+        "home_load": 0,
+        "arrival_version": 9576,
+        "ingress_slot": 0
+      },
+      "receiver": {
+        "offset": 1358954519,
+        "row": 23,
+        "home_load": 1,
+        "arrival_version": 9576,
+        "ingress_slot": 0
+      },
+      "route_slots": [
+        1,
+        1
+      ],
+      "incoming": 16,
+      "source_raw": 2,
+      "source_corrected": 0,
+      "axes": 2,
+      "partner_copy": 1
+    },
+    "upper": {
+      "source": {
+        "offset": 1358955329,
+        "row": 833,
+        "home_load": 2,
+        "arrival_version": 9558,
+        "ingress_slot": 0
+      },
+      "partner": {
+        "offset": 1358955340,
+        "row": 844,
+        "home_load": 0,
+        "arrival_version": 9557,
+        "ingress_slot": 0
+      },
+      "receiver": {
+        "offset": 1358955331,
+        "row": 835,
+        "home_load": 1,
+        "arrival_version": 9557,
+        "ingress_slot": 0
+      },
+      "route_slots": [
+        1,
+        0
+      ],
+      "incoming": 17,
+      "source_raw": 2,
+      "source_corrected": 1,
+      "axes": 10,
+      "partner_copy": 1
+    }
+  }
+}
