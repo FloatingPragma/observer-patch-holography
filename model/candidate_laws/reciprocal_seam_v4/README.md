@@ -10,6 +10,8 @@
 
 ## Current research
 
+**[What can the observers predict after a split?](openwave/row_13/bridge_cost.md)** Two early electric readings predict charge transfer and the extra cost of the next exchange on a prepared pair. [The isolated control](openwave/row_15/fragment_branch.md) shows why a conserved cost alone cannot set the clock. [At a separate collision](openwave/threshold_readout/charge_detuning.md) the local price agrees at two probe settings despite a large change of transmission.
+
 **[Can the holders measure the energy of a passing wave?](openwave/row_30/end_action.md)** The finite action predicts a conserved wave energy. The [response to stretching the visits](openwave/row_30/end_duration.md) distinguishes preparations at equal wave energy. [Two charge questions](openwave/rest_reference/charge_energy.md) recover a relative excitation cost on all 164,592 eligible catalogue releases with the same calibration procedure. A [separation experiment](openwave/row_13/fragment_meter.md) measures where adding isolated fragment costs fails.
 
 **[The same charged wave persists](openwave/row_04/charged_wave.md)** on the finite guide used for the dispersion comparison. The holders can check [whether neutral labels change the result](openwave/row_30/paired_check.md) without watching the path. [A separate reference comparison](openwave/row_13/history_sign.md) detects independent colour teams during a release on twelve holders. [The response to changing duration](openwave/row_15/escape_price.md) depends on how that encounter ends. The measurements still need a conserved breakup price.

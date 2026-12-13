@@ -1,5 +1,7 @@
 # Row 14 · Does a neutral centre become positive on its own?
 
+**[Two joint electric readings](../row_13/bridge_cost.md)** after separation predict the next charge transfer. Changing the colour preparation preserves those readings and the transfer rate while raising the exchange cost. A charge profile alone cannot establish the mass difference.
+
 **[Two holders can compare one bit](last_pair.md)** at either of two ages. The absolute probability of a lower and a vacancy separates the full positive family from the sixteen specified splits, including coherent combinations. [Pulse signs](pulse_range.md) alone can be [imitated by a split](split_pulse.md).
 
 **[An energy comparison on the same split](../row_13/fragment_meter.md)** constrains a proposed mass reference. A price calibrated on two isolated halves requires a correction on the joined release even after both central seats report vacancy. The signed charge profile and the mass ordering require separate checks.

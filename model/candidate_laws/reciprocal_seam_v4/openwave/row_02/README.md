@@ -1,5 +1,7 @@
 # Row 02 · What could an observer use as a rest energy?
 
+**[The clock discrepancy persists even at zero mean switch work](../rest_reference/switch_action.md)** on one of the twelve three-holder settings. Position frequencies predict both work and the measured transition. The [same panel comparison](../rest_reference/energy_index.md) is available by issuer.
+
 **[A single holder can measure a relative energy](../rest_reference/charge_energy.md)** after independent calibration. Five charge frequencies predict the mean response above the lowest stationary line and a sixth held reading on all twelve settings of the eligible triples. The lowest order contrast exceeds the corresponding half-beat by over .061 radians per count. On the [ten-holder guide](../row_30/end_action.md) one pattern below the interior gap depends on the boundary. Neither comparison identifies an absolute mass.
 
 **[The clock comparison at a single sweep](../rest_reference/transition_clock.md)** distinguishes two proposed frequencies on all twelve catalogue settings. At 22 and 23 sweeps they predict opposite interference signs. The same total inventory is present at each question time. A constant price per stock cancels.
