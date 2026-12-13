@@ -2,6 +2,8 @@
 
 [Catalogue](https://ldc.floatingpragma.ai/catalogue.html?law=reciprocal_seam_v4) · [Player](https://ldc.floatingpragma.ai/?law=reciprocal_seam_v4) · [Particle alternatives](https://ldc.floatingpragma.ai/standard-model.html?law=reciprocal_seam_v4) · [Detector and builders](https://github.com/muellerberndt/large-defect-collider/tree/main/science/reciprocal_seam_v4) · [Campaign](README.md)
 
+[Joint readings on the guide](../charged_bound/joint.md) distinguish three prepared releases at 84 matched stops. Their inferred compact fractions require coherent sign comparisons on fresh copies. Observer 0’s initial reports contain no such outcomes. No catalogue entry gains a rest mass, species assignment or survival time from this test.
+
 ## What is exhaustive
 
 Level 202, radius 13,952, seed 2026120202, shot zero, release `20261203-electric-seams-v1`. [Manifest](receipts/level202-r13952/manifest.json) SHA-256 `da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07`. The [gateway audit](receipts/gateways.json) includes the surrounding buffer. For two reporting ends alone the [census](https://ldc.floatingpragma.ai/LSS/data/reciprocal_seam_v4/census.json) accounts for every slot once at each home.

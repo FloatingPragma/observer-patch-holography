@@ -2,6 +2,8 @@
 
 **Registered v4 · Open locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-15)
 
+The [delayed excursion](../influence/README.md) measures field work even when every stock comes home. In the [proposed joint extension](../influence/ACTION.md) the field gains at least .0003507 in the stated phase units on an equal mixture, under the stated error bounds. The exchange sign does not change. A fixed price per stock cancels on both arms and cannot pay this gain. The original registered release has a fixed exterior.
+
 The [guide inertia](../transfer/shell.md) gives nine for the specified nine neutral upper reports in the square-root chart. It misses a directly measured action difference when substituted for energy. The [stationary charge comparison](../rest_reference/README.md) is a relative transition in another preparation.
 
 [The moving receivers](../transfer/action.md) compare the same three neutral stocks at two speeds. At speed .4 the derived action predicts a triple versus pair-plus-single difference of .00294659 radians per sweep. An additive rest energy per stock cancels at both speeds. [The measured path](../slice202/threshold.md) supplies a finite test of compactness.

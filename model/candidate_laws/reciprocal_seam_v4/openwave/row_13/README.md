@@ -2,6 +2,8 @@
 
 **Registered v4 · Partial locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-13)
 
+**[A measurement at both ends](../charged_bound/joint.md)** On a prepared thirteen-holder stretch of the Level 202 guide, the estimated probability of finding all four in a seven-holder window reaches its minimum of 71.10% at count 31. At 84 it is 76.51% against 3.97% after reversing the colour symmetry. The observers compare fresh copies at each stop. This tests a neutral quartet and leaves the breakup energy of the two baryons open.
+
 A [two-launch contrast](../charged_bound/moment.md) excludes repairing the neutral sign transport identity by adding a function of charge and electric readings common to both colour signs. The identical electric distributions would give identical corrections. The observed sign moments require different ones. A joint sign and field comparison remains open.
 
 On the [larger charged guide](../charged_guide/README.md) distant compensation limits joint retention. Bringing the return close [raises compactness](../charged_bound/README.md). At count 84 a seven-holder window contains the three positives with probability .773564. Requiring net +1 leaves .161244, within .001 of the distant control. The strong compact signal includes the negative return.

@@ -12,6 +12,8 @@
 
 **Repair strict disagreements. Preserve equally valid alternatives coherently. Record what observers actually distinguish.**
 
+**[Can observers measure what a moving charge leaves behind?](openwave/influence/README.md)** Delaying a round trip by one count isolates a relative field price. The [recovered action](openwave/influence/ACTION.md) predicts all 48 probabilities of a separate four-contact calculation. That proposed extension still gains energy on an equal mixture. [Release selection](openwave/onset/switch.md), [a joint compactness measurement](openwave/charged_bound/joint.md) and [two separated probes](openwave/threshold_readout/induced.md) narrow the remaining questions on the registered law.
+
 **[Seven new receiver histories](openwave/slice202/README.md)** Observer 0 records 13,952 productive comparisons in the extended Level 202 cut. The first unseen batch agrees down to every incoming slot. A prepared triple on the new path beats a separated threshold and predicts a second relative action reading. [Try the two experiments](https://floatingpragma.ai/experiments/lss202-data.html?law=v4).
 
 **[Can the Collider weigh an excitation?](openwave/calibration/README.md)** A prepared neutral triple moves about 32 links while its mean span stays near 5.5 sites. The same motion of a single upper with a different phase at contact allows the triple to disperse. The [collective wave action](openwave/calibration/INERTIA.md) explains why a kinetic coefficient still leaves the rest energy unmeasured.

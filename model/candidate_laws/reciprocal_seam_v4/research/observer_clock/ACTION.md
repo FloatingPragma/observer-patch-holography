@@ -2,6 +2,8 @@
 
 [Moving receiver comparison](../../openwave/transfer/action.md) derives a relative kinetic Lagrangian on the neutral mode branches and checks its prediction at a second speed. [The seven journals](../../openwave/slice202/ranges_relax.md) bound how a stationary flat chart could represent the record order. They supply no action for the volume or universal clock.
 
+[Delayed returned charges](../../openwave/influence/README.md) recover the field coefficient from interference and an electric difference. The [two-contact action](../../openwave/influence/ACTION.md) predicts backreaction and loss of interference for a specified Gaussian input. Three chart weights predict another contact. Neither an observer volume response nor an absolute mass follows from these weights alone.
+
 [The sign centre](../../openwave/transfer/shell.md) has a constant velocity in the neutral interior even on general coherent launches. The phase and velocity also predict an inertia on the ordered modes. The square-root chart fails the split-action comparison, which fixes the need to retain the calibrated translation and sweep phase.
 
 13 December 2026 · [Registered v4](../../SPEC.md) · [Parent field step](../../../reciprocal_seam/SPEC.md#electric-seams) · [Clock and range](README.md) · [The two strict pairs](GROUPS.md)

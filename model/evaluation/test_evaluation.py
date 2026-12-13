@@ -483,18 +483,24 @@ def test_reciprocal_seam_scorecard_retains_evidence_and_submission_hold():
 
 
 def test_openwave_packages_match_the_reviewed_credit_forecasts():
-    result = ev.evaluate('reciprocal_seam')
     directory = ev.ROOT / 'openwave'
     index = (directory / 'README.md').read_text()
     eligible = {}
-    for number in range(1, 32):
-        row = ev.criterion(result, f'OW-{number:02}')
-        mark = row['row_review']['expected_mark']
-        if row['status'] in {'partial', 'demonstrated'} and mark in {'⚠️', '✅'}:
-            eligible[str(number)] = mark
+    for law, suffix in [('reciprocal_seam', ''), ('reciprocal_seam_v4', '/v4')]:
+        result = ev.evaluate(law)
+        for number in range(1, 32):
+            row = ev.criterion(result, f'OW-{number:02}')
+            # Only the reference law has reviewed every row.
+            if suffix and 'row_review' not in row:
+                assert row['status'] == 'open' and not row['evidence']
+                continue
+            mark = row['row_review']['expected_mark']
+            if row['status'] in {'partial', 'demonstrated'} and mark in {'⚠️', '✅'}:
+                eligible[f'{number}{suffix}'] = mark
 
     assert {p.parent.relative_to(directory).as_posix() for p in directory.rglob('PR.md')} == set(eligible)
-    assert {p.name for p in directory.iterdir() if p.is_dir() and p.name.isdecimal()} == set(eligible)
+    numbers = {key.split('/')[0] for key in eligible}
+    assert {p.name for p in directory.iterdir() if p.is_dir() and p.name.isdecimal()} == numbers
     for number, mark in eligible.items():
         assert f']({number}/PR.md)' in index
         header = (directory / number / 'PR.md').read_text().split('\n\n')[1]
