@@ -4,6 +4,8 @@
 
 [Plan and follow-ups](PLAN.md) · [Calculation](bound.py) · [Terminal predictions](bound.json) · [Independent checks](test_bound.py) · [Local comparison](../../SPEC.md#the-local-comparison) · [Earlier remote trial](../charged_guide/README.md)
 
+[The separation test](split.md) bounds the price of having no compact outcomes on the thirteen-holder launch. [The first visit](pump.md) isolates a change in the exchange signs even before any stock leaves those holders. The inferred price cannot be used as a conserved breakup energy.
+
 ## A measurement on the guide
 
 Use the [2,049-holder route](../slice202/guide.json) from Level 202, radius 13,952, seed 2026120202, release `20261203-electric-seams-v1`. The [manifest](../slice202/receipts/level202-r13952/manifest.json) has SHA-256 `da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07` and the guide SHA-256 `03da570cecff0870e8c4b8ed02ee70b4f415cac409acfd4016a63592fd3b1ac3`. The archive supplies the route and priorities. The trials below are calculated follow-ups with a supplied coherent source.

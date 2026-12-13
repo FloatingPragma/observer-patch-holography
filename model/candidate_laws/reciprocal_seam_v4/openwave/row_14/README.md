@@ -2,6 +2,8 @@
 
 **Registered v4 · Open locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-14)
 
+The [threshold for complete separation](../charged_bound/split.md) constrains the size of the whole neutral launch. Neither this test nor the [change of signs at neighbouring contacts](../charged_bound/pump.md) identifies the centre of a moving neutral source or fixes its mass relative to a charged preparation.
+
 The [joint record](../charged_bound/joint.md) follows compactness of all three positive contributions together with the negative one. Its advantage over the changed-sign control concerns the whole neutral group. It cannot decide which charge sits at the centre or whether the neutral body is heavier.
 
 The [held neutral preparation](../charged_bound/README.md) gives closely matched positive and negative displacements. The charge-resolving cut removes the apparent improvement for an isolated positive group. Neither the physical neutral profile nor its mass ordering follows.

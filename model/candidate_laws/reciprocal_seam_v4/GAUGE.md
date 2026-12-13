@@ -4,6 +4,8 @@
 
 [Chart proof](CHARTS.md) · [Delivery](delivery.py) · [Predictions](delivery.json) · [Independent checks](test_delivery.py) · [Free contact](CELL.md) · [Scope of the original gauge result](../reciprocal_seam/particles/standard_model/FORCING_AUDIT.md)
 
+A [separate field experiment](openwave/local_energy/PORT.md) returns all twelve booked responses after a four-contact delivery with a supplied phase correction. It changes the field action and does not enter the registered result below.
+
 ## What the finite theorem uses
 
 Use the [finite gauge theorem](../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L184) with its stated Lie inputs. The [one-cell calculation](charts.py) checks the complete common reversible service and the inner action on that same code. The twelve Hermitian generators have positive trace Gram form, span the traceless 3+2 block algebra and close under all 66 brackets, with derived rank eleven. Two compiled turns generate 60 proper maps with 120 signed lifts. This gives the Lie algebra su(3) ⊕ su(2) ⊕ u(1). The exact pulse words and the release detector are different checks. Its 120 chart slots contain 87 distinct lifts. Only four of the full set of lifts commute with the electric charge axis.

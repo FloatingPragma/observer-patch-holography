@@ -4,7 +4,11 @@
 
 **Keep the registered rule unchanged.** A simple timing change makes the average energy balance look right while the two individual launches still fail. A different operation balances energy at one contact, but a receiver far away gets exactly the same signal if the charge is prepared once and held there. The tests below distinguish those problems.
 
+**[When two contacts are too few](PATCH.md)** With the inherited field step, any conservative operation in the specified two-contact class returns a uniformly placed charge to the centre with probability 1/3. The earlier joint action gives .324262. [One extra pair of linear readings](ISOLATE.md) or [three extra individual seams](width.md) permits a different conservative action. It gives less than .259 on that launch and suppresses a known remote pulse. On a separate launch it [retains all twelve booked responses](PORT.md) with a calibrated reference.
+
 The [neutral comparison](NEUTRAL.md) uses registered v4. The circuit calculations explore what happens if matter and the transverse field can act together on the same links. The registered tree experiment, the [scoped persistence proof](../row_04/SCOPE.md) and the [booked gauge comparisons](../../GAUGE.md) retain their original domains. Any wider release still needs its own tests of persistence and gauge response.
+
+**[Could the energy balance at the end of the cycle?](SCHEDULE.md)** Two opposite incident displacements produce identical comparisons at both motion contacts through four visits. Their gains in field energy differ by .0000307123 in phase units. No fixed matter price can compensate. The finite construction works through 24 visits. A separate argument using arbitrarily strong incident fields covers every fixed finite sequence of the proposed joint action.
 
 ## Four shared questions
 
@@ -30,6 +34,7 @@ These are predictions for matched counts on prepared copies. The count has no co
 
 | Assumption or proposal | Consequence on the enrolled Level 1 component |
 |---|---|
+| [One unwritten receiver and a finite matter price](REMOTE.md), with the physical field quadratic unchanged | A moving lower requires a departure from free propagation at each of [78 distant receivers](meter.md) for some launch. Exact agreement over all inputs at just one of them rules out the proposed additive price for such motion. This is an identity test without a finite error bound. |
 | [Free field quadratic plus any fixed two-address matter term](REACH.md), conserved on every input | On all 101 links on circuits, moving charge requires a change from free propagation at some distant electric receiver within one count. The four bridges escape this argument. With the original exchange term on 10–11, one of four specified preparations must give a remote difference above .0000769 in magnitude. |
 | [Move the exchange within the electric interval](CONTACT.md) | The midpoint cancels the discrepancy on a random launch. The sharp launches still give opposite discrepancies of magnitude .0045345. |
 | [Separate pulses](INVARIANT.md) or the [joint electric exponential](JOINT.md) followed by the magnetic step | Within a fixed two-word sector on these circuit links, the only conserved tempered kernel supported on the diagonal in translated electric coordinates is constant. This covers finite differential field corrections. Operators translating those coordinates remain open. |
@@ -49,7 +54,7 @@ The [response to changing a face area](../joint_field/AREA.md) tells how the sup
 * **14 and 15.** With just charge comparisons and exchanges, three symmetric neutral preparations give the same internal readings. On registered v4, [one known vacancy](NEUTRAL.md) lets observer 1553065136 tell the difference statistically. At detector count 37 the lower returns with probability .097799 for a vacancy and .510542 for an occupied neutral site. Sharp load offers a direct check. The neutral profile is measurable under this preparation. Its rest energy and the identity of a bound body are open.
 * **23.** The two-receiver comparison removes propagation in a specified experiment. Different incident bands can still give the same three local inputs. An intrinsic scale dependence and a threshold related to a measured lightest charge remain open.
 
-**Next decision.** The [whole alternation](CYCLE.md) excludes both separate pulses and rotations undone after free propagation in the same class. The [simultaneous action](COMMON.md) evades this exclusion but changes the first-count signal. Check whether local records can permit that response with the same clock calibration. Require a remote comparison that separates the result from a single preparation and a separately checked work balance at changes of partner. Keep the equal-charge and bridge controls. The present failures give no reason to add a free work counter or alter primary repair.
+**Next decision.** The [whole alternation](CYCLE.md) excludes both separate pulses and rotations undone after free propagation in the same class. The [simultaneous action](COMMON.md) evades this exclusion but changes the first-count signal. The [wider comparison](ISOLATE.md) balances each visit but blocks a known signal. Test whether a field-dependent interaction determined by the local repair records can transfer work without blocking the calibrated pulse or designating a permanent centre. Require a remote comparison that separates the result from a single preparation and a separately checked work balance at changes of partner. Keep the equal-charge and bridge controls. The present failures give no reason to add a free work counter or alter primary repair.
 
 ## Replay
 
@@ -58,8 +63,8 @@ Release `20261203-electric-seams-v1`, Level 1 seed 2026120113, manifest SHA-256 
     export OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
     m=model.candidate_laws.reciprocal_seam_v4.openwave.local_energy
     x=model/candidate_laws/reciprocal_seam_v4/openwave/local_energy
-    for r in reach invariant contact cycle rank late neutral probe common binding branch scale geometry; do
+    for r in reach invariant contact cycle rank late neutral probe common binding branch scale geometry patch width isolate isolate_port remote meter schedule; do
       .venv/bin/python -B -W error -m "$m.$r" --mounted || exit 1
     done
     .venv/bin/python -B -m pytest -q -p no:cacheprovider -W error -o consider_namespace_packages=true "$x"
-    (cd Lean && lake env lean -DwarningAsError=true "../$x/Reach.lean")
+    (cd Lean && for proof in Reach Patch Remote; do lake env lean -DwarningAsError=true "../$x/$proof.lean" || exit 1; done)
