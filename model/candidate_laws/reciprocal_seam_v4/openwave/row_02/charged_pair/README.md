@@ -18,6 +18,12 @@ inverse curvature on that integer field family is .05001534 to
 also works on sharp replicas of all 218 strict sources. The
 five-count comparison below has its own clock.
 
+**[Test the same local calibration on the Level 202 catalogue](catalogue.md).**
+Transfer and odd-sign reports predict the relative energy and later
+charge in all 36 published cases. Reversing the A–H electric slope
+keeps the inferred inertias but fails both later comparisons in
+every case.
+
 ## What changes from the collision experiment?
 
 Use the [200 holders of the collision guide](../../rest_reference/passage.md#the-observers-and-their-clocks)
@@ -418,7 +424,8 @@ python -B -W error -m "$p.launch"
 python -B -W error -m "$p.dispersion"
 python -B -W error -m "$p.opening"
 python -B -W error -m "$p.archived_openings"
-python -B -W error -m pytest -q -p no:cacheprovider -o consider_namespace_packages=true --pyargs "$p.test_weigh" "$p.test_launch" "$p.test_dispersion" "$p.test_opening" "$p.test_archived_openings"
+python -B -W error -m "$p.catalogue"
+python -B -W error -m pytest -q -p no:cacheprovider -o consider_namespace_packages=true --pyargs "$p"
 node model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/launch.mjs ../large-defect-collider
 (cd Lean && lake env lean ../model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/Reading.lean)
 ~~~
