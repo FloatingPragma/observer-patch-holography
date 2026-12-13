@@ -1,0 +1,122 @@
+{
+  "table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "chart": 30,
+  "port_rank": 12,
+  "baseline": {
+    "probabilities": 904320,
+    "arrival_by_input": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "mean_arrival": 1.0,
+    "miss": 0.0,
+    "pulled_generator_rank": 12,
+    "largest_change": 9.992007221626409e-16,
+    "chart_change": 6.661338147750939e-16,
+    "signed": {
+      "rank": [
+        9,
+        10,
+        12
+      ],
+      "joint_min": 0.004101357932753576
+    },
+    "chart_slopes": {
+      "rank": [
+        5,
+        10,
+        11
+      ],
+      "joint_min": 1.2066319478631525e-16
+    },
+    "pooled_slopes": {
+      "rank": [
+        12,
+        12,
+        12
+      ],
+      "joint_min": 2.098792247533342
+    }
+  },
+  "active_only": {
+    "probabilities": 904320,
+    "arrival_by_input": [
+      0.9999142685680416,
+      0.9999142685680416,
+      0.9999142685680416,
+      1.0,
+      0.9930716157814623
+    ],
+    "mean_arrival": 0.9985628842971173,
+    "miss": 0.0014371157028826996,
+    "pulled_generator_rank": 12,
+    "largest_change": 0.01587789983181631,
+    "chart_change": 0.015877899831815867,
+    "signed": {
+      "rank": [
+        10,
+        10,
+        12
+      ],
+      "joint_min": 0.00442435321907006
+    },
+    "chart_slopes": {
+      "rank": [
+        10,
+        10,
+        12
+      ],
+      "joint_min": 0.0017842847678154737
+    },
+    "pooled_slopes": {
+      "rank": [
+        12,
+        12,
+        12
+      ],
+      "joint_min": 2.0961306575599923
+    }
+  },
+  "all_six": {
+    "probabilities": 904320,
+    "arrival_by_input": [
+      0.9999142685680411,
+      0.9999142685680411,
+      0.9999142685680411,
+      1.0,
+      0.9930716157814625
+    ],
+    "mean_arrival": 0.9985628842971173,
+    "miss": 0.0014371157028826994,
+    "pulled_generator_rank": 12,
+    "largest_change": 0.01919856538989617,
+    "chart_change": 0.01919856538989595,
+    "signed": {
+      "rank": [
+        10,
+        10,
+        12
+      ],
+      "joint_min": 0.00460960823878949
+    },
+    "chart_slopes": {
+      "rank": [
+        10,
+        10,
+        12
+      ],
+      "joint_min": 0.0023675511157676115
+    },
+    "pooled_slopes": {
+      "rank": [
+        12,
+        12,
+        12
+      ],
+      "joint_min": 2.095525830534774
+    }
+  }
+}

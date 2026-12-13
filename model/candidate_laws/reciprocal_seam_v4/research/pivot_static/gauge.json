@@ -1,0 +1,67 @@
+{
+  "table_sha256": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "chart": 30,
+  "port_rank": 12,
+  "static": {
+    "probabilities": 904320,
+    "arrival_by_input": [
+      0.9998610208667124,
+      0.9998610208667124,
+      0.9998610208667124,
+      1.0,
+      0.988790544824018
+    ],
+    "mean_arrival": 0.997674721484831,
+    "miss": 0.002325278515168943,
+    "pulled_generator_rank": 12,
+    "largest_change": 0.03795619337762468,
+    "chart_change": 0.03795619337762446,
+    "signed": {
+      "rank": [
+        10,
+        10,
+        12
+      ],
+      "joint_min": 0.005608413043112857
+    },
+    "chart_slopes": {
+      "rank": [
+        10,
+        10,
+        12
+      ],
+      "joint_min": 0.004440631092375849
+    },
+    "pooled_slopes": {
+      "rank": [
+        12,
+        12,
+        12
+      ],
+      "joint_min": 2.089495065602711
+    }
+  },
+  "filtered": {
+    "success": 0.988790544824018,
+    "refusal": 0.008884176660812981,
+    "signed": {
+      "rank": [
+        9,
+        10,
+        12
+      ],
+      "joint_min": 0.004055383944845673
+    },
+    "largest_joint_error": 9.992007221626409e-16
+  },
+  "release": "20261203-electric-seams-v1",
+  "seed": 2026120113,
+  "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "ceiling": [
+    0.9998610327800835,
+    0.9998610327800835,
+    0.9998610327800835,
+    1.0,
+    0.9888674202791085
+  ]
+}

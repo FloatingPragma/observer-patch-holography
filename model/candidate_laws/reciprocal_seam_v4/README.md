@@ -10,9 +10,11 @@
 
 **Repair strict disagreements. Preserve equally valid alternatives coherently. Record what observers actually distinguish.**
 
-The [four comparisons](research/COMPARISON.md) test this rule with a local work register. A [charged pair](research/pair_band/README.md) and [nine occupied positions](research/string_retention/README.md) can move together on an alternating path. Opening [all enrolled contacts](research/tie_sphere/README.md) changes the result for neutral pairs. The [two-clock comparison](research/tie_clock/README.md) shows exactly which information is lost by summing all the exchange signs.
+**Can the rule stay close to the reference?** A [three-holder comparison](research/pivot/README.md) moves an isolated pair while preserving its exchange sign and the [protected gauge comparison](research/pivot_current/README.md). It adds no permanent record. Repeating those turns can [drive the electric work upward without bound](research/pivot/WINDING.md). Keeping the same interactions [active together](research/pivot_static/README.md) bounds that work on the test loop and [retains all twelve responses](research/pivot_static/GAUGE.md). The [energy of the original opening](research/pivot_static/OPENING.md) still needs an independent source. These are research tests.
 
-The following registered calculation and the coherent tie experiments use different contact rules. Each has its own receipts. No row grade, observation of a particle or submission transfers to v4.
+The [earlier four comparisons](research/COMPARISON.md) test this rule with a local work register. A [charged pair](research/pair_band/README.md) and [nine occupied positions](research/string_retention/README.md) can move together on an alternating path. Opening [all enrolled contacts](research/tie_sphere/README.md) changes the result for neutral pairs. The [two-clock comparison](research/tie_clock/README.md) shows exactly which information is lost by summing all the exchange signs.
+
+The registered calculation, the coherent tie experiments and the three-holder tests use different contact rules. Each has its own receipts. No row grade, observation of a particle or submission transfers to v4.
 
 ## Registered implementation
 
