@@ -33,6 +33,8 @@ A positive lower bound rules out separate preparations under the stated calibrat
 
 This exploratory comparison follows the [three-contact release](../charge_release/README.md). A pilot examined several distances, combinations of adjacent readings and waits before fixing the distant station, the rounded weight 7/5 and the array follow-up. No blinded or preregistered test is claimed. A direct electric and flux recurrence checked the distant means through 151. A separate rational chart calculation counted all 26 positive roots in the strict interval and a higher-precision calculation recovered all array bounds. The checks include a marked path, independent shuffling, inconsistent gain and a damaged response. The terminal analyser, oscillator bracket, clock matching and c5 ground in the source remain supplied. OW-04 keeps its [existing grade for the radiative packet](../quantum_flight/README.md).
 
+At wait 262144 the power of the one-step phase amplifies differences between numerical libraries. Replay permits one division (10⁻¹¹) per real sign component at that wait, a hundredth of the component error budget. It checks the other 20 waits, the stay products and the calibration references exactly. The saved and replayed arrays must each reproduce [all 21 bounds](outside.json) exactly.
+
 From RER, omit `--archive` for the deposited inputs alone. The sharp calibrations and [independent phase comparison](../../row_23/pulse_scale/README.md) are reused. The Lean file checks the finite sum step, with the model attachment and the algebraic-integer proof given in prose.
 
 ~~~sh
