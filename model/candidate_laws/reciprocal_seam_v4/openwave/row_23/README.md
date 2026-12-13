@@ -2,6 +2,10 @@
 
 **Registered v4 · Open locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-23)
 
+**[A fixed-strength probe](../threshold_readout/cell_probe.md)** and [opposite impulses](../threshold_readout/end_probe.md) resolve the same half-power crossing for a charged end mode on the ten holders. A moving launch with the same location probabilities reproduces the initial response. The [relative charges on the signed ten](../row_14/relative_profile.md) give a different test, insensitive to common translations. It resolves internal correlations on selected positive reports. The response of an independently identified body remains open.
+
+**[Infer the price from stationary charge profiles](../threshold_readout/static_profile.md)** on six and twelve holders. The prepared charge screens the broad wave more than the fine one. Removing that response yields 1/108 at both scales. The inferred gradients predict a held mixed wave and resolve a 25% increase confined to the fine wave. The inverse needs the pure stationary branch.
+
 **[Two wavelengths give the same direct electric coefficient](../threshold_readout/pulse_ratio.md)** across 24 comparisons. The sign detector resolves a 25% change planted on the finer wave. [Changing only the positive colour preparation](../threshold_readout/charged_onset.md) changes the signs of the later response even at a fixed lowest charge line. The onset of an intrinsic change remains open.
 
 **[A transmitted interaction changes sign](../threshold_readout/mutual.md)** between periods 440 and 420 sweeps at fixed geometry. [One release histogram and four populations](../threshold_readout/port_minimal.md) suffice to infer both signs even without the preparation port. On [two spatial scales](../threshold_readout/susceptibility.md) pooling the ports erases the difference. The lowest detected line is internal to this prepared guide. A physical charged onset is still open.

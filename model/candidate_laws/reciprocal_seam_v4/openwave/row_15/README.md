@@ -1,5 +1,9 @@
 # Row 15 · Can the two nines be weighed separately?
 
+**[The two halves have independent duration calibrations](../row_13/fragment_meter.md)** when the final exchange is replaced by an electric wait. Every conserved price on the joined guide differs in root mean square from their sum by over .014 radians per sweep on the count-20 split. The bound allows agreement in mean on a given input and gives no absolute mass.
+
+**[A comparison using only means](../row_13/near_split.md)** leaves at least one discrepancy over .00277 radians per sweep on two probes that each pass the split test again with probability at least .990099. Requiring [exact separation](../row_13/outer_pair.md) still excludes corrections spanning six or fewer consecutive holders on the specified inputs.
+
 **Registered v4 · Open locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-15)
 
 **[At count 20 the split costs more in a duration comparison](escape_price.md)** by over .076 radians per sweep for classical mixtures of the two launch classes. The instantaneous price of both outcomes is 1/9. The ordering can reverse at an earlier count, with a coherent cross-class input or [when testing a different neutral sector](neutral_escape.md). A signed derivative of a selected transition does not supply a rest energy.

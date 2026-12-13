@@ -6,6 +6,10 @@ Pick an entry in the [v4 catalogue](https://ldc.floatingpragma.ai/v4/catalogue.h
 
 **[A duration estimate from the same count](order_duration.md).** Each `order_duration` entry gives the calibrated mean response to stretching both visits, in radians per continuing count of A. At field 0 for issuer 1442341204 the sharp estimate is .868732. The even and odd controls give .758498 and .978966, each within .000013 allowing for displayed rounding. The separate one-sixth-turn preparation tests the charge inference. These means use the generator convention of the calibration and a different zero and time unit from the excess above the lowest mode.
 
+**[Two charge questions per copy](charge_energy.md).** The `charge_energy` entry subtracts the lowest stationary duration response on this panel. At the same issuer and field, `sharp_excess` is .792738 ± .000938 radians per count. Doubling it puts the estimate inside the separately calibrated per-sweep interval below. The lowest odd and even modes differ by .492607 ± .000121 radians per count (`low_duration_gap`). Their occupation beat is .862172 radians per **two** counts. These measure different effects.
+
+A asks whether it holds the lower after a random delay in complete sweeps, then asks again 7, 8 or 9 counts later. The first answer leaves all alternatives within that answer coherent. The five `rates` are unconditional frequencies, so `no_yes_8` counts a miss then a hit divided by all attempts at lag eight. The independent check `held_no_yes_5` predicts .030090 here. Compare `simulated_no_yes_5` within `held_radius`. These are fresh simulated trials. The error allowances assume the calibrated meter and `per_rate_error` for both charge readings and calibration entries. The [twelve-panel receipt](charge_energy.json) includes the full transfer matrix and both stationary controls.
+
 [Entry data](energy_index.bin) · [Addresses, bounds and units](energy_index.json) · [Reader](energy_index.py) · [Rebuild](energy_build.py) · [Checks](test_energy_index.py) · [Contact coverage](contact_refine.md) · [OpenWave 02](../row_02/README.md)
 
 ## What the same two contacts do together

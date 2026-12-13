@@ -1,5 +1,9 @@
 # Row 13 · Do three tagged groups persist together?
 
+**[Calibrate the price on two independent halves](fragment_meter.md)** with the same four-count schedule. After one further joined sweep, a phase comparison excludes transferring that additive price unchanged on the count-20 split. The root mean square correction exceeds .014 radians per sweep for every coherent launch in the tested span. This leaves the mean on a single split free.
+
+**[Four mean readings on separated fragments](outer_pair.md)** exclude a conserved price made of terms spanning at most six consecutive holders if it must match the isolated calibration. The middle exchange is the only difference in the control. The [near-split test](near_split.md) allows an arbitrarily long reach. It asks whether recording a separation can itself change the price.
+
 **Registered v4 · Partial locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-13)
 
 **[A terminal comparison tests the earlier colour history](history_sign.md)** with no successful layout selected. Two independent colour teams at any count through 76 give an even rate below .5512 after identical subsequent visits. The freely prepared signal gives 7/12. A [one-guide comparison](middle_sign.md) detects loss of coherence across the two-determinant question one sweep earlier. A mixture of older separations can imitate it. Remaining entangled while spatially separated is still possible.

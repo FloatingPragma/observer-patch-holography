@@ -330,6 +330,61 @@ def add_duration_calibration(panels, duration, order, timing):
             }
 
 
+def add_charge_energy(panels, study, timing, meta):
+    """Join the stationary reference and the two-question charge follow-up."""
+    source = (HERE.parent / "slice202/long_13952.json").read_bytes()
+    configurations = json.loads(source)["panels"]
+    require(
+        study["manifest_sha256"] == PIN
+        and study["release"] == meta["release"]
+        and study["run"] == meta["run"]
+        and study["inputs"]
+        == {
+            "consensus/lapse.json": sha256(timing).hexdigest(),
+            "rest_reference/beat.json": meta["files"]["beat.json"],
+            "slice202/long_13952.json": sha256(source).hexdigest(),
+        }
+        and study["absolute_rest_energy"] is None
+        and study["duration_units"] == "radians per continuing count of A"
+        and study["rates"] == ["yes", "yes_yes_7", "no_yes_7", "no_yes_8", "no_yes_9"]
+        and set(study["panels"])
+        == set(configurations)
+        == {key for group in panels.values() for key in group},
+        "charge energy source",
+    )
+    for name, group in panels.items():
+        for key, data in group.items():
+            comparison = study["panels"][key]
+            setting = comparison["setting"]
+            trial = comparison["trials"]["sharp"]
+            require(
+                setting
+                == {
+                    k: configurations[key][k]
+                    for k in ("charge_A", "write_AH", "birth_first", "gate_reference")
+                }
+                and setting["gate_reference"] == data["gate_reference"]
+                and setting["write_AH"] == meta["groups"][name]["write_AH"]
+                and comparison["phase_gap_per_sweep"] == data["stationary_gap"]
+                and len(trial["rates"]) == len(study["rates"])
+                and abs(trial["predicted_at_5"] - trial["read_at_5"])
+                <= comparison["held_radius"],
+                "charge energy setting",
+            )
+            data["charge_energy"] = dict(
+                units=study["duration_units"],
+                sharp_excess=trial["excess"],
+                excess_radius=comparison["excess_radius"],
+                low_duration_gap=comparison["low_duration_gap"],
+                gap_radius=2 * comparison["duration_radius"],
+                rates=dict(zip(study["rates"], trial["rates"], strict=True)),
+                per_rate_error=study["per_rate_error"],
+                held_no_yes_5=trial["predicted_at_5"],
+                simulated_no_yes_5=trial["read_at_5"],
+                held_radius=comparison["held_radius"],
+            )
+
+
 class Catalogue:
     def __init__(self):
         index = (HERE / "energy_index.json").read_bytes()
@@ -350,6 +405,8 @@ class Catalogue:
         add_neutral_comparison(self.two_link, json.loads(order), self.meta)
         duration = json.loads((HERE / "order_duration.json").read_bytes())
         add_duration_calibration(self.two_link, duration, order, timing)
+        charge = json.loads((HERE / "charge_energy.json").read_bytes())
+        add_charge_energy(self.two_link, charge, timing, self.meta)
         self.releases = {
             k: release_rows(self.blob, v)
             for k, v in self.groups.items()
@@ -392,7 +449,8 @@ class Catalogue:
                     "use calibrated visit phases. Radii cover sampling and filtering "
                     "under that calibration. Neutral order uses lower-at-A probabilities on fresh copies. "
                     "Order duration is a calibrated mean per count, with no rest reference. "
-                    "See rest_reference/order_duration.md."
+                    "Charge energy is relative to the lowest duration line per count. "
+                    "See rest_reference/order_duration.md and rest_reference/charge_energy.md."
                 ),
             )
         elif g:

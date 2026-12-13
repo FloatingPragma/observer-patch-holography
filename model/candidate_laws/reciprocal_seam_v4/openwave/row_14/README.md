@@ -1,5 +1,9 @@
 # Row 14 · Does a neutral centre become positive on its own?
 
+**[An energy comparison on the same split](../row_13/fragment_meter.md)** constrains a proposed mass reference. A price calibrated on two isolated halves requires a correction on the joined release even after both central seats report vacancy. The signed charge profile and the mass ordering require separate checks.
+
+**[Resolve separations between the charges](relative_profile.md)** on the positive nine tagged at counts 52 or 64. Positive pairs are closer in distribution than opposite pairs, after removing any common translation. A stricter grouping of the nine can reverse the comparison at long wavelength. These comparisons concern selected reports.
+
 **Registered v4 · Partial locally for the prepared charge profile · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-14)
 
 **[A necessary control for a positive centre](neutral_centre.md)** uses the same compact outcome as the [duration comparison](../row_15/escape_price.md). At count 20 measuring and pooling the neutral sectors gives positive inner charge on both launch classes. Even mixing the four allowed charged layouts uniformly gives +1/6 e. Geometry alone can bias this particular selection.

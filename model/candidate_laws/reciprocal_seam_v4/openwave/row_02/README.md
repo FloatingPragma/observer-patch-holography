@@ -1,5 +1,7 @@
 # Row 02 · What could an observer use as a rest energy?
 
+**[A single holder can measure a relative energy](../rest_reference/charge_energy.md)** after independent calibration. Five charge frequencies predict the mean response above the lowest stationary line and a sixth held reading on all twelve settings of the eligible triples. The lowest order contrast exceeds the corresponding half-beat by over .061 radians per count. On the [ten-holder guide](../row_30/end_action.md) one pattern below the interior gap depends on the boundary. Neither comparison identifies an absolute mass.
+
 **Registered v4 · Open locally · Expected 🚧.** [OpenWave criterion](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L94-L137) · [Assessment](../REVIEW.md) · [Specification](../../SPEC.md)
 
 **[Separate the charge clock from neutral motion](../row_30/neutral_clock.md)** with one comparison on product inputs or [two on correlated inputs](../row_30/paired_check.md). A control passes the first visit and agrees with the central return after two counts. It misses the four-count return by more than .028. The [charged signal persists](../row_04/charged_wave.md) in the certified sector. The two candidate rest energies still disagree.
