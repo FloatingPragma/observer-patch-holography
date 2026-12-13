@@ -42,3 +42,9 @@ From RER use the research environment. Omit `--mounted` to use deposited data on
 ## Shared calibration on 13 December
 
 [Source-derived actions](../research/observer_clock/ACTION.md) predict the reduced coherent release and the inherited field step on their respective domains. The [remote readout](../research/observer_clock/RECEIVER.md) connects them by a stopped electric measurement. The [charge and triple bound](../research/observer_clock/GROUPS.md) and [Level 3 response rank](../research/observer_clock/VISITOR.md) explain why the measured lines and retained signs cannot settle binding or running. Grades and forecasts are unchanged.
+
+## Separate test with the complete field
+
+In the [proposed joint operation](joint_field/README.md), the charge drives a field which influences later transfers. The original all-colour comparison factors exactly. On the two camera layouts the same class and three-group test still has an upper bound below 38.63% at count two, conditional on the stated field preparation. All 26 free field lines are visible to both contacts and a separate receiver. These results test an extension beyond registered tree release. The table above assesses the registered rule.
+
+[The energy test](joint_field/ENERGY.md) shows why this does not supply the two rest masses. There is a measurable change of field price that the original exchange sign cannot pay for even on the first contact. [Combining both terms into a simultaneous flow](joint_field/RANGE.md) preserves a generator during the contact and changes the range of the first signal.

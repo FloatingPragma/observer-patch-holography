@@ -1,0 +1,239 @@
+{
+  "level1": {
+    "release": "20261203-electric-seams-v1",
+    "seed": 2026120113,
+    "level": 1,
+    "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+    "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+    "enrolled": 105,
+    "central_gateways": [
+      16,
+      3,
+      4
+    ],
+    "home_loads_12_16_0": [
+      2,
+      1,
+      0
+    ],
+    "contacts": [
+      {
+        "edge": [
+          16,
+          12
+        ],
+        "priority": 6
+      },
+      {
+        "edge": [
+          0,
+          16
+        ],
+        "priority": 25
+      }
+    ]
+  },
+  "link": [
+    10,
+    11
+  ],
+  "receiver": [
+    0,
+    3
+  ],
+  "paths": [
+    [
+      36,
+      10
+    ],
+    [
+      39,
+      36,
+      10
+    ],
+    [
+      74,
+      36,
+      10
+    ]
+  ],
+  "drive_face": 0,
+  "gain": "2/87",
+  "variance": 5.279100480991277,
+  "price": 0.009259259259259259,
+  "exchange": 0.7853981633974483,
+  "increment": 3,
+  "records": [
+    {
+      "mean": -1,
+      "readings": {
+        "sharp": {
+          "lower_at_11": 0.499259187485261,
+          "average_change": 0.18153444762449453,
+          "parked_home": -0.4885057471264366,
+          "centre_only_home": -0.4885057471264366,
+          "change_from_centre_only": -0.012519617077551337,
+          "home": -0.5010253642039879,
+          "signed_change": -0.012519617077551346,
+          "matched_final_kick": -0.03443166810243179,
+          "exchange_then_field": -0.034482758620689655,
+          "stopped_v4_then_field": -0.03448044453663492,
+          "field_then_exchange": 0.0
+        },
+        "strict": {
+          "lower_at_11": 0.5088038661322285,
+          "average_change": 0.003204983337621557,
+          "parked_home": -0.5229885057471262,
+          "centre_only_home": -0.4885057471264366,
+          "change_from_centre_only": -0.03470379195431872,
+          "home": -0.5232095390807553,
+          "signed_change": -0.0002210333336290729,
+          "matched_final_kick": -0.0006071631815330002,
+          "exchange_then_field": -0.0,
+          "stopped_v4_then_field": -0.0006097481320012649,
+          "field_then_exchange": 0.0
+        },
+        "plus": {
+          "lower_at_11": 0.4911961338677715,
+          "average_change": -0.003204983337621557,
+          "parked_home": -0.5229885057471262,
+          "centre_only_home": -0.4885057471264366,
+          "change_from_centre_only": -0.03426172528706051,
+          "home": -0.5227674724134971,
+          "signed_change": 0.0002210333336290729,
+          "matched_final_kick": 0.0006071631815330002,
+          "exchange_then_field": -0.0,
+          "stopped_v4_then_field": 0.0006097481320012649,
+          "field_then_exchange": 0.0
+        },
+        "other": {
+          "lower_at_11": 0.500740812514739,
+          "average_change": -0.18153444762449453,
+          "parked_home": -0.5574712643678159,
+          "centre_only_home": -0.4885057471264366,
+          "change_from_centre_only": -0.056445900163828,
+          "home": -0.5449516472902646,
+          "signed_change": 0.012519617077551346,
+          "matched_final_kick": 0.03443166810243179,
+          "exchange_then_field": 0.034482758620689655,
+          "stopped_v4_then_field": 0.03448044453663492,
+          "field_then_exchange": 0.0
+        }
+      }
+    },
+    {
+      "mean": 0,
+      "readings": {
+        "sharp": {
+          "lower_at_11": 0.49899172025489485,
+          "average_change": 0.18147821353027105,
+          "parked_home": 2.798182394199304e-17,
+          "centre_only_home": 2.798182394199304e-17,
+          "change_from_centre_only": -0.012515738864156623,
+          "home": -0.012515738864156595,
+          "signed_change": -0.012515738864156623,
+          "matched_final_kick": -0.03441322208654447,
+          "exchange_then_field": -0.034482758620689655,
+          "stopped_v4_then_field": -0.03446193629519198,
+          "field_then_exchange": 0.0
+        },
+        "strict": {
+          "lower_at_11": 0.5263974406640135,
+          "average_change": 0.009611971395351332,
+          "parked_home": -0.03448275862068963,
+          "centre_only_home": 2.798182394199304e-17,
+          "change_from_centre_only": -0.035145653199679404,
+          "home": -0.035145653199679376,
+          "signed_change": -0.000662894578989747,
+          "matched_final_kick": -0.0018205131492423094,
+          "exchange_then_field": -0.0,
+          "stopped_v4_then_field": -0.0018282625032992673,
+          "field_then_exchange": 0.0
+        },
+        "plus": {
+          "lower_at_11": 0.4736025593359865,
+          "average_change": -0.009611971395351332,
+          "parked_home": -0.03448275862068963,
+          "centre_only_home": 2.798182394199304e-17,
+          "change_from_centre_only": -0.033819864041699906,
+          "home": -0.03381986404169988,
+          "signed_change": 0.000662894578989747,
+          "matched_final_kick": 0.0018205131492423094,
+          "exchange_then_field": -0.0,
+          "stopped_v4_then_field": 0.0018282625032992673,
+          "field_then_exchange": 0.0
+        },
+        "other": {
+          "lower_at_11": 0.5010082797451052,
+          "average_change": -0.18147821353027105,
+          "parked_home": -0.06896551724137928,
+          "centre_only_home": 2.798182394199304e-17,
+          "change_from_centre_only": -0.05644977837722269,
+          "home": -0.05644977837722266,
+          "signed_change": 0.012515738864156623,
+          "matched_final_kick": 0.03441322208654447,
+          "exchange_then_field": 0.034482758620689655,
+          "stopped_v4_then_field": 0.03446193629519198,
+          "field_then_exchange": 0.0
+        }
+      }
+    },
+    {
+      "mean": 1,
+      "readings": {
+        "sharp": {
+          "lower_at_11": 0.4984571268110628,
+          "average_change": 0.1813657956104086,
+          "parked_home": 0.4885057471264366,
+          "centre_only_home": 0.4885057471264366,
+          "change_from_centre_only": -0.01250798590416613,
+          "home": 0.47599776122227044,
+          "signed_change": -0.012507985904166111,
+          "matched_final_kick": -0.03437635357317675,
+          "exchange_then_field": -0.034482758620689655,
+          "stopped_v4_then_field": -0.03442494343594895,
+          "field_then_exchange": 0.0
+        },
+        "strict": {
+          "lower_at_11": 0.5439485720964582,
+          "average_change": 0.01601002803914838,
+          "parked_home": 0.4540229885057469,
+          "centre_only_home": 0.4885057471264366,
+          "change_from_centre_only": -0.03558689848545854,
+          "home": 0.45291884864097803,
+          "signed_change": -0.0011041398647688538,
+          "matched_final_kick": -0.0030309360066522917,
+          "exchange_then_field": -0.0,
+          "stopped_v4_then_field": -0.003043833285272317,
+          "field_then_exchange": 0.0
+        },
+        "plus": {
+          "lower_at_11": 0.45605142790354175,
+          "average_change": -0.01601002803914838,
+          "parked_home": 0.4540229885057469,
+          "centre_only_home": 0.4885057471264366,
+          "change_from_centre_only": -0.0333786187559208,
+          "home": 0.4551271283705158,
+          "signed_change": 0.0011041398647688538,
+          "matched_final_kick": 0.0030309360066522917,
+          "exchange_then_field": -0.0,
+          "stopped_v4_then_field": 0.003043833285272317,
+          "field_then_exchange": 0.0
+        },
+        "other": {
+          "lower_at_11": 0.5015428731889372,
+          "average_change": -0.1813657956104086,
+          "parked_home": 0.41954022988505724,
+          "centre_only_home": 0.4885057471264366,
+          "change_from_centre_only": -0.05645753133721321,
+          "home": 0.43204821578922337,
+          "signed_change": 0.012507985904166111,
+          "matched_final_kick": 0.03437635357317675,
+          "exchange_then_field": 0.034482758620689655,
+          "stopped_v4_then_field": 0.03442494343594895,
+          "field_then_exchange": 0.0
+        }
+      }
+    }
+  ]
+}

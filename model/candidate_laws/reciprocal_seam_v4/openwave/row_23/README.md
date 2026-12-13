@@ -19,3 +19,7 @@ On [three holders](../../research/repair_geometry/SIGNALS.md#what-the-lower-dete
 ## Which settings actually probe the field?
 
 The [Level 3 action check](../../research/observer_clock/VISITOR.md) recovers the three visitor lines with no new rate. The two freely active links are bridges. Both have zero transverse response. Two nearby contact probes give independent field responses. On [80 of 103 paths](../../research/observer_clock/RECEIVER.md) the two responses are independent. This distinguishes suitable probe placements from repeated measurements of one response. It leaves the intrinsic scale dependence and its onset open.
+
+## How many frequencies come from propagation?
+
+On the Level 1 path, [26 free field lines](../joint_field/LINES.md) reach both motion links and observer 0. A [random launch](../joint_field/README.md) in a proposed joint operation distinguishes the ensuing motion from an externally prescribed unitary drive. An intrinsic change of coupling with scale requires separating this propagation and the source response in an independent comparison.

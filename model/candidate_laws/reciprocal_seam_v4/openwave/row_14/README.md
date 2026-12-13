@@ -40,3 +40,7 @@ On isolated fresh releases with the six original colour labels, owner 1553016904
 ## What if the centre can move?
 
 [Calibrated round trips](../../research/observer_clock/GROUPS.md#what-moving-the-reference-changes) recover the radii used by the camera. At count 37, allowing every compatible companion and every tied centre gives a neutral central contribution between −.06867 e and +.05469 e on I and between −.02238 e and +.02083 e on II. Failed identifications contribute zero. These records leave the sign unresolved under this broader identification. An extra marker can change the profile, so we use separate calibration copies.
+
+## What can the field tell us about a neutral neighbour?
+
+On the [three-holder test](../joint_field/README.md), replacing the neutral upper by a vacancy changes the distant electric mean and the [area derivative](../joint_field/AREA.md) even at the same starting charge distribution. The [ten-holder bound](../joint_field/RETENTION.md) limits the original grouping. This proposed extension still needs an identified persistent neutral body, a selected spatial profile and a comparison of masses.

@@ -32,3 +32,7 @@ The [scoped proof](SCOPE.md) uses the range preparation and four terminal settin
 ## Can two receivers follow the private answer?
 
 [Yes on a monitored release](../../research/observer_clock/README.md#a-moving-answer-on-the-same-release). One quarter of the launches give 0, 16 and 12 at counts 0, 2 and 3. The receivers can recover the answer in either basis. Writing down the locations changes the later return probability. The free persistence proof still uses separate terminal readings. The private answer alone has no internal hand.
+
+## What if the field keeps evolving?
+
+In a [separate proposed extension](../joint_field/PROTECTED.md), the field cannot tell which of two equally charged colour answers was sent. The full all-colour motion factors from that field. The private answer, spatial contrast and change test on 0–16–12 survive for every matched count. This leaves the original scope intact. A general compactness result for charged composites remains open.

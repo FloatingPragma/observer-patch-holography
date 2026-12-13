@@ -10,6 +10,8 @@
 
 **Repair strict disagreements. Preserve equally valid alternatives coherently. Record what observers actually distinguish.**
 
+**[Can the field affect the next movement?](openwave/joint_field/README.md)** A proposed extension lets the complete field evolve during release. Four contacts shift a random launch away from the uniform prediction for preselected drives. [Four electric acquisitions](openwave/joint_field/AREA.md) recover the dependence of the last magnetic operation on all 27 supplied areas. The rule for those areas to respond to matter remains open. [Two energy checks](openwave/joint_field/ENERGY.md) distinguish the proposed local comparison from [one simultaneous generator](openwave/joint_field/RANGE.md).
+
 **[What action follows from the source?](research/observer_clock/ACTION.md)** The finite exchange action predicts the three-holder response. Two field preparations recover all 27 local face weights on Level 1. In a [sequential test](research/observer_clock/RECEIVER.md), observer 0 can tell which of three holders received a charge by comparing one electric reading with observer 3. A joint matter and geometry action remains open.
 
 **[What can the existing clocks measure?](research/observer_clock/README.md)** Two-way returns recover range on the tested trees. The [two strict openings](research/observer_clock/GROUPS.md) retain the original charge class and three connected triples in fewer than 37.7% of trials after two counts, even allowing all internal colours and phases on these placements.

@@ -31,3 +31,7 @@ Compare one against three equal-price contacts on an earlier colour pair before 
 ## What if the companion can change places?
 
 [Exhausting the connected partitions](../../research/observer_clock/GROUPS.md) leaves the first two counts unchanged on both strict layouts. An independent check across 5,832 basis inputs confirms the ceiling below .377 for retaining the original charge and three triples. The [one-bit detector](../../research/observer_clock/CHANGE.md) preserves much more of the interference. That distinction prevents mistaking a persisting sign for a bound group.
+
+## Can field feedback hold the groups together?
+
+With both openings on the [two camera layouts](../joint_field/RETENTION.md), even allowing the field to respond during the release gives an upper bound of 38.63% for keeping the original class and all three connected groups after two counts. This is a conditional bound on a proposed extension. A persisting collective object could have a different way of being recognized. Its separation threshold still needs a common energy comparison.
