@@ -1,5 +1,7 @@
 # What can a stationary charge and an extra upper weigh together?
 
+**[Five calibrated comparisons predict a sixth](local_meter.md)** across the twelve catalogue settings. The holders recover relative visit prices without first declaring an electric zero. The absolute rest energies remain open.
+
 **[Apply the same impulse before and after collision](after_kick.md)** on 200 holders. At both probe settings the captured pair reproduces two signed responses within .000070 at four delays. A split preparation imitates the late drift within .004 but misses the phase response by over .020. [At an exact return](kick_identity.md) the infinitesimal responses agree even without a rest-energy law.
 
 **[The native two-count loop has zero angle](catalogue_turn.md)** on both selected lines in all twelve settings. Integer-count reports permit other duration interpolations even on sharp catalogue launches.

@@ -1,5 +1,9 @@
 # What action follows from the source?
 
+**[An electric response Lagrangian from the ordered visits](../../openwave/threshold_readout/cut_action.md)** predicts a three-pulse experiment at twelve sweeps. [Matching the observers’ delays](../../openwave/threshold_readout/reciprocal_clock.md) restores reciprocity on the two stationary preparations. [Positive discrete kinetic models](../../openwave/threshold_readout/positive_action.md) fail a measured moment test. A positive continuous interpolation still exists.
+
+**[The regional volume comparison](../../openwave/consensus/volume_test.md)** tests a separate link from the material action to entropy. Symmetric sharing of stress at the specified clock scale fails. The area response and an independent stress calibration remain open.
+
 **[A four-line action predicts a second holder's report](../../openwave/row_15/local_band.md)** at count 251 on the occupied ten. The stationary duration cost is also measurable there. [Testing common clock scales](../../openwave/row_15/affine_clock.md) separates the two comparisons within a bounded range of whole turns.
 
 **[One endpoint reads the two-line action](../../openwave/row_15/one_receiver.md)** on the ten occupied holders. The uncorrected sum of prices misses its beat. [Comparing a closed sequence of copies](../../openwave/row_15/closed_turn.md) explains the difference and a [changed interpolation](../../openwave/row_15/closed_extension.md) preserves every integer count. This action is defined on the two collective lines.

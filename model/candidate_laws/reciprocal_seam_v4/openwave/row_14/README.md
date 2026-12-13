@@ -1,5 +1,7 @@
 # Row 14 · Does a neutral centre become positive on its own?
 
+**[Three appointment times suffice and two fail](../row_13/three_delays.md)** for a common delay lottery on all four low preparations. A positive centre and negative intermediate shell survive on the pooled neutral selection. [Holding the companion](../row_15/nine_meter.md) makes the total charges distinct. The neutral duration price is higher and its short-arc phase lower. [Electric readings alone](../row_15/nine_local.md) reverse the price ordering.
+
 **[Every fixed choice of nine holders](partition_charge.md)** can give both total charges throughout the four low lines. With equal priors, even all ten electric reports at one stop distinguish two preparations with probability below .929. [Frequencies on fresh copies](../row_15/local_band.md) can distinguish every preparation in this family.
 
 **[A positive centre, a negative middle shell and a positive rim](steady_charge.md)** persist on the two lowest lines with the neutral terminal selection. [All four low lines](../row_13/low_four.md) allow reversals. Thirteen consecutive sweep settings restore the two inner signs in the mean. A [separate reference](exchange_ref.md) cancels the companion price at launch and still permits an ordering reversal.
