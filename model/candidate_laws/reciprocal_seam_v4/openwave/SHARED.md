@@ -24,7 +24,23 @@ The charge profile merits **local Partial on row 14**. Its independent checks in
 
 The [row 04 tests on this preparation](row_13/herald.md) show persistent spatial contrast and coherent change for pure inputs at every matched age. They require a stronger detector for comparing ages than the [three-holder proof](row_04/SCOPE.md). Once the observers keep an irreversible split record, even the best one-trial class detector must make some errors. No whole-body identity or uninterrupted compactness follows.
 
+## What a collision can restore
+
+[Two colour settings](row_13/octet.md) certify a correlation missed by the charge and price tests. From counts 52 through 76, at the end of each sweep, the frequency of a specified colour repeat together with charge in [−1, 0) on positions 3–8 exceeds .10814 on N and stays below .10788 on P. Include misses. With a calibrated collective analyser, the two sides can share three random bits on the octet branch.
+
+[Record the split at count 20 and let the fragments meet](row_13/fragment.md). One encounter can restore the shared signal. Selecting a compact minimum at count 24 can give identical accepted reports from either class and from separately prepared fragments. The equality of the two conditional ranges tolerates .001 error in the split map. The stronger match of flag rates for particular mixtures uses the rounded split data. This leaves the uninterrupted charge comparison intact.
+
 ## Which energy can the observers measure?
+
+On the same ten, [two-copy sign tests](row_15/receiver.md) distinguish a release with an external mark from a coherent release even when the ordinary N and P price readings agree between the two models. The difference of the N and P price losses changes sign between counts 20 and 52 for minority C. An independent receiver with additive energy at the stops cannot keep perfect phase contrast and receive those different amounts. [Eight purity settings](row_15/prices.md) imply a common payment on the launch span. No fixed nonzero sum of the 63 tested terms admits even that payment at both stops.
+
+On a separate 200-holder path, [stationary charge frequencies](rest_reference/refraction.md) give inertia 2 in cells and sweeps. A [moving pulse](rest_reference/step.md) at the weak step gains −.361707 in kinetic phase and +.361707 in electric price. At sixteen circulation units both gains are positive. [Endpoint comparisons](rest_reference/ends.md) exclude a purely interior repair of this balance for all inputs. [A four-holder control](rest_reference/weak.md) quantifies a weak failure, and [a launch with an empty central region](rest_reference/clean.md) tests the strong step independently. All are simulated follow-ups.
+
+The [propagation edge](threshold_readout/edge.md) at constant electric coefficient provides a control for row 23. At three circulation units the slower launch has probability below .0031 of reaching the far 70 positions at any complete sweep. The faster one gives .46307 at sweep 80. [Sharp arrivals and a return](threshold_readout/front.md) also detect a deliberately altered price invisible to an earlier sum over frequencies.
+
+For the spacetime action, [three repeat rates at holder 16](consensus/duration_source.md) give the conserved part of the material response to a common duration change. Two releases with identical conserved readings differ in their regional entropy response. A physical source and area calibration on those same variations remain open.
+
+## Earlier seven-holder controls
 
 | Comparison on the same seven holders | Result |
 |---|---|
@@ -71,6 +87,6 @@ These are conditional predictions on deposited geometry with fresh, simulated pr
 
 ## Next comparison
 
-Use the same moving N and P preparations. The [two fixed cuts](row_14/class_charge.md) retain launch information but can also enclose separated signals. Combine that same class reading with a size test and an independent work receiver. Compare the conserved sweep response with the work actually transferred to the receiver, including contact changes. Vary the reference and the available separation while retaining failed detections. The [parked companion recoil](row_15/recoil.md) shows why one displacement response would be insufficient. An additional law term should predict a distinguishing comparison while preserving the scoped [row 04 result](row_04/SCOPE.md) and [booked gauge readings](../GAUGE.md).
+Use the same moving N and P preparations. The [two fixed cuts](row_14/class_charge.md) retain launch information but can also enclose separated signals. Keep both accepted and rejected records at the first recollision. Test whether a fixed size and charge comparison can exclude the separately prepared fragments. For any candidate work receiver, measure its range and the loss of relative-sign contrast together. Check for interaction energy still present at the two endpoints. Vary the reference and the available separation while retaining failed detections. The [parked companion recoil](row_15/recoil.md) shows why one displacement response would be insufficient. An additional law term should predict a distinguishing comparison while preserving the scoped [row 04 result](row_04/SCOPE.md) and [booked gauge readings](../GAUGE.md).
 
-On row 23, test a charged scale that is independent of guide length. Reverse the even links of a full wave and subtract the contribution of the shared return against a parked control. Compare the result with the disjoint probes. A change in the visible line alone can arise from the [choice of launch](threshold_readout/onset_scale.md). No official mark, submission package or pin changes in this review.
+On row 23, use a second mobile charge as a probe on both sides of the measured propagation edge. Keep its incident calibration and exterior fixed, subtract the two single-charge responses and check transfer to a second length. A change in the visible line alone can arise from the [choice of launch](threshold_readout/onset_scale.md). No official mark, submission package or pin changes in this review.

@@ -10,6 +10,10 @@
 
 ## Current research
 
+**[Can motion pay for an electric crossing?](openwave/rest_reference/step.md)** On a 200-holder guide a weak step almost balances. At a stronger step the field and the moving pulse both gain. [Three endpoint frequencies](openwave/rest_reference/refraction.md) determine inertia on a supplied standing wave. A [sharp transmission threshold](openwave/threshold_readout/edge.md) appears even with constant electric coupling.
+
+**[Can another observer collect the difference?](openwave/row_15/receiver.md)** On the signed ten, a separate receiver cannot collect different amounts while preserving perfect phase contrast. [Allowing common work](openwave/row_15/prices.md) still excludes the 63 tested terms as an additive price. [A collision after a split](openwave/row_13/fragment.md) can recreate the compact colour and charge signals. Binding and absolute rest energies remain open.
+
 **[What an electric impulse weighs](openwave/rest_reference/local_force.md)** · Four local charge frequencies predict an inertia of 2 in cell and sweep units. A different launch checks it. The [stationary beat and measured currents](openwave/rest_reference/shell.md) disagree with identifying the two sweep phases as opposite relativistic energies. [One terminal charge return](openwave/rest_reference/return_bound.md) also excludes balancing the electric change by the free phase energy alone.
 
 **[What the same twelve holders can measure](openwave/SHARED.md)** · The prepared neutral nine gives three positive inner bands and three negative outer bands at two stops. [Row 14](openwave/row_14/centre.md) is now Partial locally for that profile. [A work comparison](openwave/row_13/work.md) rules out a family of 63-term energy formulas on the same release. [The source action](openwave/row_13/memory.md) predicts the six return amplitudes with memory. [Two recoil controls](openwave/rest_reference/pair_inertia.md) keep the absolute rest energy open.

@@ -23,6 +23,8 @@ Within a visit the generator commutes with its own exponential, so its mean does
 
 These are separate extrema of the three measured quantities, rounded. A loss is positive when the final price is smaller. In particular, a positive last contribution does not establish balanced work over a cycle. Each constant per-stock price drops out. No outgoing radiation was measured in this isolated comparison.
 
+[An independent work receiver](../row_15/receiver.md) would also have to preserve the measured guide coherence. [A stronger test](../row_15/prices.md) allows arbitrary common work at each stop.
+
 ## Test all weights together
 
 Use the six basis launches and the thirty pair launches of [the local reader](reader.md), with the companion mobile throughout. Compare the change from zero to each of the two stops, keeping all outcomes. The receipt orders the 63 real columns as follows, with increasing left index in each set.

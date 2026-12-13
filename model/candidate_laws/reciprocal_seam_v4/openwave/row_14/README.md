@@ -4,6 +4,8 @@
 
 ## What the new comparison establishes
 
+[A joint charge and colour frequency](../row_13/octet.md) also separates the two launch classes at every full sweep from 52 through 76. After a [split and a new encounter](../row_13/fragment.md), a positive centre can appear for either class. On unfiltered copies the [contact price loss](../row_15/receiver.md) changes its ordering between counts 20 and 52 for the same pair. The prepared radial result survives, while the identification of an isolated body and its mass remains open.
+
 [Two fixed electric cuts](class_charge.md) distinguish the two initial preparations in the mean on every complete sweep from count 52 through 76 without a terminal selection. On the same attempts used for the neutral profile, the radius-four charge also separates their means from 48 through 76. An individual charge reading cannot establish which body was present.
 
 **A selection control.** [After a minimum-price split at count 20](../row_13/herald.md), keeping only the passes with a final upper gives a positive inner mean in both classes. The outermost shell is then exactly **positive** one third e, fixed by the occupied positions and signs. This comparison differs in both wait and selection from the later measurement below. A positive centre in isolation does not identify the neutral body.
