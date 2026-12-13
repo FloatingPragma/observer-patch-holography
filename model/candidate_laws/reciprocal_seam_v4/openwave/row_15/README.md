@@ -2,6 +2,8 @@
 
 **Registered v4 · Open locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-15)
 
+**[At count 20 the split costs more in a duration comparison](escape_price.md)** by over .076 radians per sweep for classical mixtures of the two launch classes. The instantaneous price of both outcomes is 1/9. The ordering can reverse at an earlier count, with a coherent cross-class input or [when testing a different neutral sector](neutral_escape.md). A signed derivative of a selected transition does not supply a rest energy.
+
 **[A stationary reference now works with localized signals](local_mean.md)** for a specified part of the conserved duration response. Allowing coherent combinations of separated inputs erases its apparent gap. [Two sweeps](second_mean.md) distinguish N and P on one reference phase, while another gives overlapping ranges. The missing contribution has root mean square above .0544 radians per sweep across the inventory. The two individual rest energies remain open.
 
 **[A conserved response is measurable](stationary.md)** even when the neutral exchange value is fixed. A quarter-turn comparison prepares two stationary ensembles with duration readings 10.179918 and 9.902770 radians per sweep. The [independent trace calculation](residual.md) proves that a conserved contribution survives beyond the randomized charge calibration. Recovering the full conserved price of each localized signal still requires a separate comparison. The [price after one recapture](../row_13/recapture_cost.md) shows why the first visit alone is insufficient.

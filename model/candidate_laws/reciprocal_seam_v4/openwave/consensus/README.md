@@ -2,6 +2,8 @@
 
 13 December 2026 · [Registered v4](../../SPEC.md) · [Scorecard](../../SCORECARD.md) · [Initial questions](PLAN.md) · [Scope of the independent review](REVIEW04.md)
 
+**[Two overlapping colour registers](overlap_rank.md)** admit every small variation consistent with agreement at holder 16. The response of their entropy changes with the selected reference even though the recorded turnaround does not. This leaves a separate physical calibration for a spacetime action.
+
 [Conserved duration](lapse.md) and [cyclic phase](orbit_phase.md) answer different questions about the same free visits. [Keeping each stop on the clock](timed_entropy.md) also changes the entropy comparison away from first order. These are simulated preparations with controlled measurements.
 
 **Two moving neutral pulses produced a measurable collision signal.** When they met, the chance of finding them next to each other was 32.77%. With identical single-pulse motion and a different rule for two adjacent pulses, it was 26.15%. They then separated. The [second phase gradient and full series](HEADON.md) show how to repeat the test. All numbers are computed probabilities from new preparations on enrolled contacts. The archive provides the wiring and the Collider supplies its native operations.

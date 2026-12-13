@@ -258,6 +258,78 @@ def add_sweep_comparison(panels, action, timing):
             }
 
 
+def add_neutral_comparison(panels, study, meta):
+    """Attach a separate charge test without changing the release or energy labels."""
+    roster = (HERE / "eligible.json").read_bytes()
+    require(
+        study["manifest_sha256"] == PIN
+        and study["eligible_sha256"]
+        == meta["files"]["eligible.json"]
+        == sha256(roster).hexdigest()
+        and study["long_sha256"] == json.loads(roster)["source_sha256"]
+        and study["issuers"] == meta["statistics"]["releases"]
+        and set(study["panels"]) == {key for group in panels.values() for key in group},
+        "neutral source",
+    )
+    for name, group in panels.items():
+        for key, data in group.items():
+            trial = study["panels"][key]
+            require(
+                trial["issuers"] == meta["groups"][name]["count"]
+                and trial["gate_reference"] == data["gate_reference"]
+                and trial["count"] in (3, 4)
+                and abs(2 * trial["sharp"] - trial["even"] - trial["odd"]) < 1e-12,
+                "neutral setting",
+            )
+            data["neutral_order"] = {
+                k: trial[k]
+                for k in (
+                    "count",
+                    "sharp",
+                    "even",
+                    "odd",
+                    "sharp_minus_even",
+                    "inferred_odd_weight",
+                )
+            }
+
+
+def add_duration_calibration(panels, duration, order, timing):
+    require(
+        duration["manifest_sha256"] == PIN
+        and duration["neutral_order_sha256"] == sha256(order).hexdigest()
+        and duration["lapse_sha256"] == sha256(timing).hexdigest()
+        and duration["absolute_rest_energy"] is None
+        and duration["units"] == "radians per continuing count of A"
+        and set(duration["panels"])
+        == {key for group in panels.values() for key in group},
+        "order calibration",
+    )
+    for group in panels.values():
+        for key, data in group.items():
+            p = duration["panels"][key]
+            require(
+                p["gate_reference"] == data["gate_reference"]
+                and abs(p["even"] + p["odd"] - 2 * p["sharp"]) < 1e-12,
+                "order duration",
+            )
+            data["order_duration"] = {
+                k: p[k]
+                for k in (
+                    "sharp",
+                    "even",
+                    "odd",
+                    "radius",
+                    "contrast_lower",
+                    "phase_pi_over_three",
+                    "charge_to_duration_radius",
+                )
+            } | {
+                "units": duration["units"],
+                "charge_frequency_error": duration["charge_frequency_error"],
+            }
+
+
 class Catalogue:
     def __init__(self):
         index = (HERE / "energy_index.json").read_bytes()
@@ -274,6 +346,10 @@ class Catalogue:
         self.two_link = duration_panels(index, self.groups, json.loads(timing))
         action = json.loads((HERE.parent / "consensus/three_way.json").read_bytes())
         add_sweep_comparison(self.two_link, action, timing)
+        order = (HERE / "neutral_order.json").read_bytes()
+        add_neutral_comparison(self.two_link, json.loads(order), self.meta)
+        duration = json.loads((HERE / "order_duration.json").read_bytes())
+        add_duration_calibration(self.two_link, duration, order, timing)
         self.releases = {
             k: release_rows(self.blob, v)
             for k, v in self.groups.items()
@@ -314,7 +390,9 @@ class Catalogue:
                     "Separate gate settings. Duration excess and the minimum over "
                     "sweep generators measure different quantities. Return probabilities "
                     "use calibrated visit phases. Radii cover sampling and filtering "
-                    "under that calibration. See consensus/lapse.md."
+                    "under that calibration. Neutral order uses lower-at-A probabilities on fresh copies. "
+                    "Order duration is a calibrated mean per count, with no rest reference. "
+                    "See rest_reference/order_duration.md."
                 ),
             )
         elif g:

@@ -4,6 +4,8 @@
 
 [OpenWave test](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#simplest-test-per-criterion) · [Registered visits](../../SPEC.md#the-local-comparison) · [Records and exterior](waves.json) · [Experiment](waves.py) · [Checks](test_waves.py) · [Six-holder action](../row_02/three_cells.md)
 
+**[The same wave persists at every count](../row_04/charged_wave.md)** on the finite guide. [One early comparison](neutral_clock.md) bounds later errors from neutral order on product launches. [Two early comparisons](paired_check.md) cover initially correlated preparations. The dispersion reading retains its two-stop scope. These checks supplement the held packet.
+
 **Two follow-up checks on these same readings.** A [freely fitted scalar hopping band](hopping.md) misses the five selected frequencies by much more than the massive approximation does. [A common clock and ruler](shared_ruler.md) cannot remove the small mismatch between half-gap and inertia on the two charged backgrounds. These are supplementary checks outside the frozen packet.
 
 ## The comparison

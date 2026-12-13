@@ -1,5 +1,7 @@
 # What can a stationary charge and an extra upper weigh together?
 
+**[One charge reading](neutral_order.md) predicts a [conserved duration mean](order_duration.md)** on all 164,592 eligible three-holder releases at both supplied fields. The sign becomes visible to A after three or four counts. The [catalogue lookup](energy_index.md) keeps the predictions apart from the initial records. There is no measured rest mass on these trials.
+
 **[Look up a footprint, issuer or contact](energy_index.md)**. The two initial reports select a sharp comparison. A [fresh coherent opening](coherent_cost.md) and a [marked pair](formation_cost.md) differ by π/4 radians per visit at every matched field. A [six-contact loop](field_loop.md) explains why the starting field alone cannot be recovered from the archive.
 
 **[One short calibration](../row_02/one_calibration.md)** recovers the exchange and electric price magnitudes from two sharp return rates. The [two-edge test](../row_02/two_edges.md) infers curvature from two sign-resolved transfers and predicts a third. In a separate [return experiment](../row_15/return_phase.md), the same phase filter appears to favour opposite preparations at different delays. Count the rejected copies when interpreting either detector.
