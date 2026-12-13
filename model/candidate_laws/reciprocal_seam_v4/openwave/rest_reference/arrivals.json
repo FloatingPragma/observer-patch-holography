@@ -1,0 +1,23 @@
+{
+  "manifest_sha256": "da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07",
+  "issuer_index_sha256": "f5d362fb19dd3659f188b6217c10425d1be0718513bee1d8dbbb4edd4168cf20",
+  "journal_sha256": "1149c7e00e865daa0860f4cf26e9dc2edfe14a392c60ebd287142cba84d4be6a",
+  "archive": "level202-central-journal.npz",
+  "receiver": 1597151118,
+  "last_productive": 13952,
+  "complete": false,
+  "covered": {
+    "origins": 481663,
+    "homes_per_triple": [
+      4026,
+      11,
+      13,
+      160542
+    ],
+    "all_late": 109039,
+    "all_early": 51479
+  },
+  "examples": 39,
+  "triples": 164592,
+  "binary_sha256": "01cc750e4cf8ac07f9cd3079970c439ccba30bf1fa4664f73108bfb39e3f8bb8"
+}

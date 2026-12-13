@@ -2,6 +2,8 @@
 
 **Registered v4 · Open locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-23)
 
+[Two reports per link](../threshold_readout/origin.md) predict the relative stationary frequency on all twelve prepared histories. One calibrated unit change then fixes the quadratic coefficient under the stated convention. A change of field setting alone supplies no independent change of physical scale.
+
 [Three wave numbers](../probe_scale/README.md) return the same coefficient. A [controlled onset](../threshold_readout/README.md) moves under one extra unit of middle circulation. [Removing the measured transfer](../threshold_readout/inverse.md) recovers 1/108 despite the variation in the response. The onset on this supplied guide does not establish running at a core radius.
 
 [Charge readings alone](../slice202/intrinsic.md) resolve the price difference at a held field setting. [Adding neighbours](../slice202/wait_tree.md) changes the waiting times but recovers the same electric coefficient, 1/108. The change in the gate setting distinguishes two price rules. Neither setting is an independent measurement of transferred momentum. The [offset test](../slice202/offset.md) predicts the next response without a known field zero. The [turn count](../slice202/turns.md) identifies the short rotation on a bounded exposure range from charge readings alone. The clock unit and the stationary two-word preparation remain assumptions.
