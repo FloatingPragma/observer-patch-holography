@@ -4,6 +4,8 @@
 
 **[A comparison using only means](../row_13/near_split.md)** leaves at least one discrepancy over .00277 radians per sweep on two probes that each pass the split test again with probability at least .990099. Requiring [exact separation](../row_13/outer_pair.md) still excludes corrections spanning six or fewer consecutive holders on the specified inputs.
 
+**[Even freely weighting the first two returns](../row_13/outer_delay.md)** leaves a mismatch over .00132 radians per sweep on at least one of twelve separated means. A measured contribution of the two-sweep reference reaches the required distance. Its magnitude and sign fail the transfer.
+
 **Registered v4 · Open locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-15)
 
 **[At count 20 the split costs more in a duration comparison](escape_price.md)** by over .076 radians per sweep for classical mixtures of the two launch classes. The instantaneous price of both outcomes is 1/9. The ordering can reverse at an earlier count, with a coherent cross-class input or [when testing a different neutral sector](neutral_escape.md). A signed derivative of a selected transition does not supply a rest energy.

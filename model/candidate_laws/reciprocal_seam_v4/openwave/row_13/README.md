@@ -1,8 +1,12 @@
 # Row 13 · Do three tagged groups persist together?
 
+**[One terminal yes/no comparison](../row_14/last_pair.md)** separates every positive launch from every combination of the sixteen minimum-price splits supplied at 0 or 40. At either 52 or 64 the probabilities exceed .0985 and fall below .0877 respectively. A large split component can still coexist with the measured rate.
+
 **[Calibrate the price on two independent halves](fragment_meter.md)** with the same four-count schedule. After one further joined sweep, a phase comparison excludes transferring that additive price unchanged on the count-20 split. The root mean square correction exceeds .014 radians per sweep for every coherent launch in the tested span. This leaves the mean on a single split free.
 
 **[Four mean readings on separated fragments](outer_pair.md)** exclude a conserved price made of terms spanning at most six consecutive holders if it must match the isolated calibration. The middle exchange is the only difference in the control. The [near-split test](near_split.md) allows an arbitrarily long reach. It asks whether recording a separation can itself change the price.
+
+**[Two delayed measurements reach across the guide](outer_delay.md)** but no linear combination of the first two returns and their phase quadratures transfers the isolated price to all twelve separated inputs. On the [same release with an electric pulse](../row_14/relative_pulse.md) two specified fragment controls respond with the opposite sign to a compact input.
 
 **Registered v4 · Partial locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-13)
 

@@ -237,6 +237,28 @@ def test_charge_energy_settings_and_provenance():
         m.add_charge_energy(c.two_link, study, timing, c.meta)
 
 
+def test_stationary_transition_control():
+    c = m.Catalogue()
+    study = json.loads((HERE / "transition_clock.json").read_bytes())
+    charge = (HERE / "charge_energy.json").read_bytes()
+    for group in c.two_link.values():
+        for panel in group.values():
+            control = panel["transition_control"]
+            assert control["port_radius"] < 0.0008
+            rows = {r["sweeps"]: r for r in control["comparisons"]}
+            assert set(rows) == {1, 22, 23}
+            for n, r in rows.items():
+                assert abs(r["plus"] - r["minus"] - r["phase_contrast"]) < 1e-8
+                assert r["phase_contrast"] - r["duration_contrast"] > 0.0117
+                if n > 1:
+                    assert r["duration_contrast"] < 0 < r["phase_contrast"]
+    with pytest.raises(ValueError, match="transition source"):
+        m.add_transition(c.two_link, study, b"other calibration", c.meta)
+    study["panels"]["panel_00"] = study["panels"]["panel_01"]
+    with pytest.raises(ValueError, match="transition setting"):
+        m.add_transition(c.two_link, study, charge, c.meta)
+
+
 def test_common_field_floor_and_countercontrol():
     c = m.Catalogue()
     for s in range(1, 8):

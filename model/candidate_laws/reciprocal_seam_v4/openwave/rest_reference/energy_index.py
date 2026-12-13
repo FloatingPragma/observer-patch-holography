@@ -3,7 +3,7 @@
 import argparse
 from hashlib import sha256
 import json
-from math import floor, hypot, sqrt
+from math import cos, floor, hypot, sqrt
 
 import numpy as np
 
@@ -385,6 +385,49 @@ def add_charge_energy(panels, study, timing, meta):
             )
 
 
+def add_transition(panels, clock, charge, meta):
+    """Use the same panel with a separate stationary, coherently timed probe."""
+    require(
+        clock["manifest_sha256"] == PIN
+        and clock["run"] == meta["run"]
+        and clock["release"] == meta["release"]
+        and clock["charge_energy_sha256"] == sha256(charge).hexdigest()
+        and set(clock["panels"]) == {k for group in panels.values() for k in group},
+        "transition source",
+    )
+    for group in panels.values():
+        for key, data in group.items():
+            study = clock["panels"][key]
+            m = study["initial"]["read"]
+            duration = data["charge_energy"]["low_duration_gap"]
+            rows = []
+            for trial in study["comparisons"]:
+                n = trial["sweeps"]
+                plus, minus = trial["plus"]["read"], trial["minus"]["read"]
+                require(
+                    abs(plus + minus - m) < 1e-8
+                    and abs(plus - minus - m * cos(n * data["stationary_gap"])) < 1e-8
+                    and abs(trial["duration_prediction"] - m * cos(2 * n * duration))
+                    < 1e-10,
+                    "transition setting",
+                )
+                rows.append(
+                    dict(
+                        sweeps=n,
+                        plus=plus,
+                        minus=minus,
+                        phase_contrast=m * cos(n * data["stationary_gap"]),
+                        duration_contrast=trial["duration_prediction"],
+                    )
+                )
+            data["transition_control"] = dict(
+                preparation="Lowest even mode, coherently timed upper test at B",
+                units="Lowest odd weight per simulated attempt, two counts per sweep",
+                port_radius=0.000783,
+                comparisons=rows,
+            )
+
+
 class Catalogue:
     def __init__(self):
         index = (HERE / "energy_index.json").read_bytes()
@@ -405,8 +448,10 @@ class Catalogue:
         add_neutral_comparison(self.two_link, json.loads(order), self.meta)
         duration = json.loads((HERE / "order_duration.json").read_bytes())
         add_duration_calibration(self.two_link, duration, order, timing)
-        charge = json.loads((HERE / "charge_energy.json").read_bytes())
-        add_charge_energy(self.two_link, charge, timing, self.meta)
+        charge = (HERE / "charge_energy.json").read_bytes()
+        add_charge_energy(self.two_link, json.loads(charge), timing, self.meta)
+        clock = json.loads((HERE / "transition_clock.json").read_bytes())
+        add_transition(self.two_link, clock, charge, self.meta)
         self.releases = {
             k: release_rows(self.blob, v)
             for k, v in self.groups.items()

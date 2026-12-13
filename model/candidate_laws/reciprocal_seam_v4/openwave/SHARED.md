@@ -14,9 +14,13 @@
 
 ## The shared question for 13, 14 and 15
 
+**[The last two holders suffice for one separation test](row_14/last_pair.md)**. At count 52 or 64 their joint yes probability is above .0985 on every coherent positive launch and below .0877 on all sixteen minimum-price splits and combinations supplied at 0 or 40. The [pulse direction](row_14/pulse_range.md) can be [imitated by one of these splits](row_14/split_pulse.md). The probability gap constrains the weight of those alternatives at a checkpoint. It leaves uninterrupted survival open.
+
 On the same six launches, [calibrate the fragments independently](row_13/fragment_meter.md) by withholding one exchange while keeping its electric wait. The count-20 split leaves both central holders vacant. Even there, every price conserved on the joined guide differs from the isolated sum by over .014 radians per sweep in root mean square under the stated error bounds. The observers need an interaction correction or an independent asymptotic separation test before using the two prices as a binding threshold.
 
 **[Exactly separated probes](row_13/outer_pair.md)** put a lower bound on how far a correction must reach to preserve the isolated means. [Nearby probes](row_13/near_split.md) constrain the effect of writing the split result. At counts 52 and 64 the [charge pair distances](row_14/relative_profile.md) remove any dependence on collective displacement in the selected nine. An [independent electric probe](threshold_readout/cell_probe.md) on the smaller guide shows how positional spread can imitate a change of coupling.
+
+**[A pulse separates one compact launch from two split controls](row_14/relative_pulse.md)** by the sign of the change in the charge pattern. At count 64 the outer selection probability cannot have changed. The first effect on the selection is at 66. [Two complete sweeps](row_13/outer_delay.md) can also resolve a conserved phase correlation beyond the six-holder limit. No choice of coefficients for those first two returns restores all the separated means.
 
 In the sweep beginning at 40 the [displaced ten](row_13/retention_sign.md) still shows a charge-conditioned colour correlation. Recording a split, then passing through one further encounter, can give a stronger conditional correlation at much smaller yield. [One reference sweep](row_15/local_mean.md) measures a part of the conserved duration price on the original preparations. [Two](row_15/second_mean.md) separate N from P in a signed comparison. The phase choice matters. The reference has yet to weigh either body alone.
 
@@ -132,6 +136,16 @@ These are conditional predictions on deposited geometry with fresh, simulated pr
 [The two charged comparisons in #1334](https://github.com/FloatingPragma/observer-patch-holography/pull/1334) cancel common stock costs on v3 replicas. [The v4 inertia study](row_02/STAGGERED.md) uses the same negative release for a gap and curvature. Changing the electric preparation changes both. This motivated resolving a pair contribution separately. Neither study fixes a price per lower. The new calibration above uses the v4 charge study directly. The signed ten uses its own release.
 
 **Experimental extension only.** In the [proposed joint field action](local_energy/WORK.md), two local correlations determine the change of the full field and exchange price during one visit. [Opposite pulses](local_energy/WINDOW.md) rule out paying for all such changes with any fixed correction on the incident faces and links. A [travelling one-quantum conversion](local_energy/EMISSION.md) retains the calibrated booked directions but misses the original energy and reach. [Two exterior panels](local_energy/APERTURE.md) explain the finite-occupation restriction. None of these extensions is in the registered rule.
+
+## What would decide the common energy question?
+
+| Required comparison | What the holders already distinguish | Remaining test |
+| --- | --- | --- |
+| Relative transition frequency | [Coherently timing one question](rest_reference/transition_clock.md) gives the phase prediction. Replacing phase by the measured duration response reverses the predicted sign at 22 and 23 sweeps. | Test a proposed energy against both clocks on the same excitation, including any work of changing the active contacts. |
+| Binding threshold | [The same price on separated inputs](row_13/outer_pair.md) would need a term spanning at least seven holders. [The first two returns](row_13/outer_delay.md) fail even with free coefficients. | Calibrate any longer contribution independently, then predict all twelve separated means and the compact release with its companion. |
+| Identity through motion | [The internal response at count 64](row_14/relative_pulse.md) has opposite signs for one compact preparation and two split controls, before selection can change. | The [full positive family](row_14/pulse_range.md) includes both internal signs. Test the absolute rate against additional split prices and ages before inferring persistence. |
+| Individual rest energies | [Two independent additive shifts](consensus/REFERENCE.md) preserve these comparisons. | Supply a reference sensitive to a different integrated inventory, then calibrate the observer time unit independently. |
+| Regional stress | [A full report](row_30/pair_entropy.md) separates entropy from duration where a single sign suggests agreement. | Derive the matter stress and the regional register independently on the same proper region before applying the finite gravity implication. |
 
 ## Next comparison
 

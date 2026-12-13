@@ -61,7 +61,7 @@ If e is the largest absolute mean discrepancy on the four inputs, then
 
 For the stated sums D(J) vanishes. With error at most 10⁻⁶ on each F mean and each norm, allow 22 × 10⁻⁶ on the numerator and 2 × 10⁻⁶ on the denominator. F lies between 0 and 20. Each half-difference of its means is at most 10. This leaves e above .00173 on the first right test for span at most five. For span at most six the lower bounds are .00147 on the left and .00046 on the second right test. The tolerance is conditional on the specified inputs and schedule. Allow further error for J readout and for preparation. For approximate conservation subtract the commutator norm as well.
 
-The three tests constrain transferring the isolated calibration to a joined guide. A different nonlocal energy, a radiative contribution or a different physical separation criterion would require another test. No binding energy or mass ordering follows.
+The [two-sweep comparison](outer_delay.md) reaches the required span and still fails the isolated calibration. The three tests constrain transferring the isolated calibration to a joined guide. A different nonlocal energy, a radiative contribution or a different physical separation criterion would require another test. No binding energy or mass ordering follows.
 
 ~~~sh
 p=model.candidate_laws.reciprocal_seam_v4.openwave.row_13

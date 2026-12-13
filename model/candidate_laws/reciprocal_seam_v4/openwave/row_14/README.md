@@ -1,8 +1,12 @@
 # Row 14 · Does a neutral centre become positive on its own?
 
+**[Two holders can compare one bit](last_pair.md)** at either of two ages. The absolute probability of a lower and a vacancy separates the full positive family from the sixteen specified splits, including coherent combinations. [Pulse signs](pulse_range.md) alone can be [imitated by a split](split_pulse.md).
+
 **[An energy comparison on the same split](../row_13/fragment_meter.md)** constrains a proposed mass reference. A price calibrated on two isolated halves requires a correction on the joined release even after both central seats report vacancy. The signed charge profile and the mass ordering require separate checks.
 
 **[Resolve separations between the charges](relative_profile.md)** on the positive nine tagged at counts 52 or 64. Positive pairs are closer in distribution than opposite pairs, after removing any common translation. A stricter grouping of the nine can reverse the comparison at long wavelength. These comparisons concern selected reports.
+
+**[Apply a single electric impulse at count 52](relative_pulse.md)** to a known positive preparation. At 64 the change of relative squared radius has opposite signs on the compact launch and two separated controls. At this stop the impulse cannot change the chance of passing the outer occupancy test. Recording the central electric value removes sensitivity to the impulse sign.
 
 **Registered v4 · Partial locally for the prepared charge profile · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-14)
 
