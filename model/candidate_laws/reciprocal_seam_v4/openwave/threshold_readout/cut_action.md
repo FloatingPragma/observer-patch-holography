@@ -49,6 +49,8 @@ For a real discrete quadratic action with positive symmetric temporal coupling, 
 
 There is also a positive **continuous** oscillator interpolation. Choose Ωₘ = δₘ modulo 2π in (0,2π), with zero-response terms omitted. Couple the source and readout through √(2Ωₘ) [Re Cₘ, Im Cₘ] on a unit-mass oscillator of frequency Ωₘ. A unit impulse gives the factor sin(ℓΩₘ)/Ωₘ, reproducing the same integer readings. Frequencies above π allow negative sampled contributions. This control introduces an interpolation with no independent physical time calibration. A different interpolation can assign different between-count energies.
 
+**[One pair suffices to test the kinetic assumption](one_cut.md).** On the same cut a stable positive discrete fit first fails at sweep 13 on P and 23 on N. The [within-sweep comparison](reciprocal_clock.md) checks what happens if one extends a fitted oscillator to equally timed individual counts without any switching.
+
 The result is a source-derived linear electric response on a held guide. It does not supply either body's rest energy, an independently normalized running coupling, a continuum quantum field theory or a gravitational action. The [three-register entropy test](../consensus/volume_test.md) examines a different premise needed for the volume description.
 
 ~~~sh

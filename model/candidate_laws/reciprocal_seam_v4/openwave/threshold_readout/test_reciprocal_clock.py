@@ -111,3 +111,29 @@ def test_two_clocks():
         perturbed = raw(np.exp(1j * np.pi * cuts[:, 0] / 4) * x, cuts, gates, 6)
         assert perturbed[0, 2, 0, 1] > 0.78
         assert perturbed[0, 5, 1, 0] < -1.76
+
+
+def test_native_count_extension():
+    doc = json.loads(Path(__file__).with_name("nine_scale.json").read_text())
+    assert doc["unit"] == 10**9
+    err = 25_000
+    p = np.asarray(doc["P"]["response"])[:, :, 1, 1]
+    n = np.asarray(doc["N"]["response"])[:, :, 2, 2]
+    assert p[0, 0] == n[1, 0] == 0
+    assert p[1, 0] == p[0, 1] == 4_014_485_078
+    assert n[0, 0] == 3_108_004_969
+    # Equal one-count responses for any time-invariant impulse/readout.
+    assert p[1, 0] - p[0, 0] > 2 * (2_007_210_000 + err)
+    assert n[0, 0] - n[1, 0] > 2 * (1_553_970_000 + err)
+    # At one origin, positive oscillators below the sampling limit require
+    # |K(2τ)| ≤ 2 K(τ). A frequency above π per count can evade that test.
+    assert abs(p[0, 1]) - 2 * p[0, 0] > 3 * (1_338_130_000 + err)
+    # Equal positive sine weights cancel at the first and add at the second.
+    theta = np.array([np.pi / 3, 4 * np.pi / 3])
+    gains = theta * p[0, 1] / np.sqrt(3)
+    np.testing.assert_allclose(
+        np.sin(np.outer([1, 2], theta)) @ (gains / theta),
+        p[0, :2],
+        rtol=0,
+        atol=1e-5,
+    )

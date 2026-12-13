@@ -81,3 +81,20 @@ def test_noise():
         (records["N"][0]["broad_score"], 3822, 22_542_000_000),
     ):
         assert value + 25_000 * weight < -threshold
+
+
+def test_sampled_negative_weight():
+    # Exact integer margins. The polynomial bounds are 3^4 and (2*7)^2.
+    panels = a.read()
+    cases = [(panels["P"][0], "pair", a.P_WEIGHTS, 9, 81, 501, 116, 207)]
+    cases.extend((r, "broad", a.N_WEIGHTS, 49, 196, 1150, 28, 476) for r in panels["N"])
+    for row, key, weights, size, cap, m, fraction, strength in cases:
+        y = row[key]
+        err = size * 25_000
+        worst = -int(weights @ y) - int(abs(weights).sum()) * err
+        upper = y[0] + err
+        assert y[0] > err
+        assert worst * 10_000 > m * a.UNIT * cap
+        assert worst * 10_000 > fraction * (upper * cap + 2 * worst)
+        # sin(omega)<0 implies |sin(omega)|/omega <= 1/(pi+1).
+        assert 414 * m > strength * 1000
