@@ -18,7 +18,9 @@ For the Gaussian comparison the real symmetrized covariance of each normal mode 
 
     Cᵢⱼ(s) = ½ Σₖ bₖᵢ bₖⱼ sin θₖ cos(εₖs).
 
-Discard the unresolved sines below the reader floor f. The absolute omitted numerator is at most f ‖bᵢ‖ ‖bⱼ‖ / 2. With e the largest such self bound divided by its retained self reading at zero, the normalized error is at most 2e/(1−e) by Cauchy–Schwarz. It is below 4 × 10⁻⁷ in every case, conditional on the calculated decomposition. A second reconstruction factors the electric covariance X = LLᵀ and diagonalizes Lᵀ P L for conditional flux covariance P. For eigenvalue λ the smoothing factor is √(1−1/(4λ)). The two computations agree within 0.0001. This numerical check supplies no physical error bound.
+Discard the unresolved sines below the reader floor f. The absolute omitted numerator is at most f ‖bᵢ‖ ‖bⱼ‖ / 2. With e the largest such self bound divided by its retained self reading at zero, the normalized error is at most 2e/(1−e) by Cauchy–Schwarz. It is below 4 × 10⁻⁷ in every case, conditional on the calculated decomposition.
+
+For a numerical check independent of the principal-angle calculation, let A and B be the conditional electric and flux factors, with 2X = AAᵀ, 2P = BBᵀ and ABᵀ = I. Factor X = LLᵀ and form R = [BᵀL − ½(L⁻¹A)ᵀ]/√2. We verify RᵀR + I/4 = LᵀPL. A singular value t of R gives a smoothing factor t/√(t² + 1/4). This avoids subtracting nearly equal numbers for modes close to purity. The two computations agree within 0.0001. This numerical check supplies no physical error bound.
 
 ## Prediction and inversion
 

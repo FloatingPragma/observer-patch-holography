@@ -48,15 +48,29 @@ def normalized(c):
 
 
 def direct(caps, cap, w):
-    """Independent calculation using only the two conditional covariance matrices."""
+    """Independent Cholesky reconstruction using the conditional covariance factors."""
     v = cap.model.vac
-    x, p = caps.reduced_covariances(v.A_rows(cap.faces), v.B_rows(cap.faces), v.gauge)
+    ar, br = v.A_rows(cap.faces), v.B_rows(cap.faces)
+    x, p = caps.reduced_covariances(ar, br, v.gauge)
     a = np.linalg.cholesky(x)
-    lam, u = np.linalg.eigh(a.T @ p @ a)
-    assert lam.min() > 0.25 - 1e-10
-    sine = np.sqrt(np.maximum(0.0, 1 - 0.25 / lam))
+    if v.gauge:
+        h = caps._householder(len(ar))
+        ar = caps.zero_sum_rows(h, ar)
+        centre = br.sum(0)
+        centre /= np.linalg.norm(centre)
+        br = caps.zero_sum_rows(h, br)
+        br -= np.outer(br @ centre, centre)
+    # With A B^T = I and 2X = A A^T, R^T R = L^T P L - I/4.
+    # Factor the small excess before squaring to resolve nearly pure modes.
+    np.testing.assert_allclose(ar @ br.T, np.eye(len(a)), atol=1e-10, rtol=0)
+    r = (br.T @ a - 0.5 * np.linalg.solve(a, ar).T) / np.sqrt(2)
+    gram = a.T @ p @ a
+    assert np.linalg.eigvalsh(gram).min() > 0.25 - 1e-10
+    np.testing.assert_allclose(r.T @ r + 0.25 * np.eye(len(a)), gram, atol=1e-10, rtol=0)
+    _, excess, ut = np.linalg.svd(r, full_matrices=False)
+    sine = excess / np.hypot(0.5, excess)
     eps = 2 * np.arccosh(1 / np.maximum(sine, 1e-300))
-    b = u.T @ (a.T @ w)
+    b = ut @ (a.T @ w)
     return normalized([b.T @ ((sine * np.cos(eps * s))[:, None] * b) for s in TIMES])
 
 
