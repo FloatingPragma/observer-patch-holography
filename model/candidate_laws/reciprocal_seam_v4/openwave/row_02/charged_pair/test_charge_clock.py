@@ -38,6 +38,29 @@ def test_replay_and_charge_contrast():
         assert a*b < 0
 
 
+def test_independent_repeat_calibration_and_catalogue_sign():
+    # Keep the original sweep-line comparison. Replace that calibration by
+    # Bernhard's 72 stationary charge repeats on all three launches per panel.
+    source = m.charge.ROOT / "rest_reference/charge_lift.json"
+    repeat = json.loads(source.read_bytes())
+    for key, result in DATA["panels"].items():
+        ref = REF[key]
+        fresh = repeat["panels"][key]
+        assert fresh["setting"] == ref["setting"]
+        q = np.array(fresh["phase_per_sweep"])
+        p = np.array(ref["duration_per_count"])
+        response = np.vstack([np.ones(6), ref["response"][:5]])
+        contrast = q-q[0]-2*(p-p[0])
+        coeff = np.linalg.solve(response.T, contrast)
+        radius = (2*fresh["phase_radius"] + 4*ref["duration_radius"]
+                  + m.charge.BUDGET*np.linalg.norm(coeff[1:], 1) + 1e-9)
+        for t in result["trials"].values():
+            # The index uses K-D. These banks store D-K.
+            estimate = coeff @ np.r_[1, np.array(t["yes"][:5])/m.N]
+            assert abs(estimate+t["prices"][2]) < 1e-10
+            assert abs(estimate)-radius > .0008
+
+
 def test_native_terminal_banks_without_stationary_assumption():
     # Evaluate each post-answer copy in the six-word basis with explicit waits.
     for key, result in DATA["panels"].items():

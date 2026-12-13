@@ -10,6 +10,7 @@ const local = name => resolve(process.argv[2], 'docs/LSS', name);
 const {enrolledSphere} = await import(pathToFileURL(local('native-preparation.js')));
 const doc = JSON.parse(readFileSync(new URL('weigh.json', import.meta.url)));
 const observed = JSON.parse(readFileSync(new URL('launch.json', import.meta.url)));
+const emitted = JSON.parse(readFileSync(new URL('emission.json', import.meta.url)));
 const bytes = readFileSync(local('engine/lss.wasm'));
 assert.equal(createHash('sha256').update(bytes).digest('hex'),
   '2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916');
@@ -22,6 +23,7 @@ const short = JSON.parse(readFileSync(new URL('opening.json', import.meta.url)))
 const waves = JSON.parse(readFileSync(new URL('../../row_30/waves.json', import.meta.url)));
 for (const key of ['level','seed','manifest_sha256','archive_sha256']) {
   assert.equal(short[key], doc[key]);
+  assert.equal(emitted[key], doc[key]);
   assert.equal(short[key], waves[key]);
 }
 assert.deepEqual(short.holders, waves.holders);
@@ -89,6 +91,15 @@ function flight(panel, bank, chart, source) {
     // Both collars produce the same normalized release.
     if (!coin) re[x===5 ? a*n+a+1 : (a+1)*n+a] = sign/Math.SQRT2;
   }
+  const recorded = source === emitted;
+  const x0 = recorded ? path.indexOf(bank.lower) : a;
+  const y0 = 2*a+1-x0;
+  if (recorded) {
+    assert.ok(x0 === a || x0 === a+1);
+    assert.ok(Math.abs(re[x0*n+y0]**2-.5) < 1e-14);
+    re.fill(0);
+    re[x0*n+y0] = 1;
+  }
   // Prepay the entire electric price. Each live swap replaces the two
   // incident prepaid phases by the joint two-word exponential.
   function visit(j) {
@@ -124,7 +135,7 @@ function flight(panel, bank, chart, source) {
     return (u*u+v*v)/(n*(n-1));
   }
   const at = x => Array.from({length:n}, (_,y)=>prob(x,y)).reduce((u,v)=>u+v,0);
-  const last = chart === short ? 4 : 100;
+  const last = recorded ? 60 : chart === short ? 4 : 100;
   for (let t=0; t<=last; t++) {
     if (chart === short) {
       if (t===1) close(at(a+1),bank.rates.right);
@@ -133,8 +144,10 @@ function flight(panel, bank, chart, source) {
         close(even(Math.PI),bank.rates['rest'+t/2]);
         close(even(1.5*Math.PI),bank.rates['turn'+t/2]);
       }
+    } else if (recorded) {
+      if (t%5===0) close(prob(x0,y0),bank.original_pair[t/5]);
     } else if (t && t%5===0) close(prob(a,a+1)+prob(a+1,a),bank.both_occupied[t/5-1]);
-    const stop = panel.unfiltered?.find(r=>r.count===t);
+    const stop = !recorded && panel.unfiltered?.find(r=>r.count===t);
     if (stop) {
       let total = 0, near = 0;
       for (let x=0; x<n; x++) for (let y=0; y<n; y++) {
@@ -162,4 +175,13 @@ assert.equal(observed.panels.length,2);
 doc.backgrounds.forEach((p,i)=>flight(p,observed.panels[i],doc,observed));
 assert.equal(short.panels.length,4);
 short.panels.forEach(p=>flight(p,p,short,short));
-console.log('Collider wiring, electric columns, 40 returns, 14 separations and 24 opening rates verified');
+assert.deepEqual(emitted.source, observed.source);
+assert.equal(emitted.panels.length,2);
+emitted.panels.forEach(({field,marked},i)=>{
+  assert.deepEqual(marked.map(b=>b.lower),emitted.source);
+  for (const bank of marked) {
+    assert.equal(bank.original_pair.length,13);
+    flight(doc.backgrounds[i],{field,...bank},doc,emitted);
+  }
+});
+console.log('Collider wiring, electric columns, 40 returns, 14 separations, 24 opening rates and 52 recorded returns verified');

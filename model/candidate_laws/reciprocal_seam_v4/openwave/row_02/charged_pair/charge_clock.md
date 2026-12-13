@@ -64,6 +64,16 @@ on every launch. The unused delay-five frequency misses by less
 than .000006. These checks use the same simulator and some of
 the same calibrations.
 
+The [catalogue](../../rest_reference/paired_excess.md) now reports
+K − D for the sharp launch using a different calibration. We
+keep the sign of the original D − K banks here. The
+[test](test_charge_clock.py) replaces the phase lines with
+[72 stationary charge repeats](../../rest_reference/charge_lift.md)
+and applies that comparison to all three launches on each panel.
+After reversing the reporting sign the estimates agree to 10⁻¹⁰.
+All 36 differences still exclude zero by over .0008 radians per
+sweep including the larger repeat errors.
+
 ## Could a change of clock rate reconcile the readings?
 
 Allow the proposal that the duration reading generates the clock

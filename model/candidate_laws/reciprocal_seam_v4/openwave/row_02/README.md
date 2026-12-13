@@ -46,6 +46,14 @@ A [short calibration](../threshold_readout/origin.md) predicts the stationary fr
 
 ## Can one charged preparation supply both readings?
 
+**[Record the opening and keep both outcomes](charged_pair/emission.md).**
+On the 200-holder guide, thirteen return comparisons require a
+bound component on the repeated interior. Its weight is at least
+.00028 of the original launch under the stated calibrations.
+Separate terminal detectors recover two signals with opposite
+frequency curvatures from the same opening. Neither measurement
+fixes a unique species or an absolute energy.
+
 [Open a vacancy and double at one contact](charged_pair/opening.md).
 On the two-count alternating guide the response inferred from two
 charge reports agrees with an independent interference test. The

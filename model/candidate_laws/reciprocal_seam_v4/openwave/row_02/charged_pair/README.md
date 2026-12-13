@@ -10,6 +10,12 @@ to the name electron.
 
 [Preparations](modes.py) · [Registered flight](guide.py) · [Terminal experiment](weigh.py) · [Reader](meter.py) · [Readings](weigh.json) · [Independent replay](test_weigh.py) · [Algebra](Reading.lean)
 
+**[What the recorded opening emits](emission.md).** Keep both outcomes
+of the first charge question. Thirteen stops require at least .00028
+of the whole launch in a bound charged sector of the repeated
+interior. This test uses no compact template. Separate terminal
+comparisons resolve both signals in an opening at a single contact.
+
 **[Start from a local opening](opening.md)** on the two-count guide.
 Two charge counts and a separate interference test measure the
 response without preparing a moving mode. The lightest positive
@@ -282,7 +288,7 @@ therefore changes the experiment considerably.
 A uniform price for every lower or upper multiplies the test and
 reference by exactly the same phase. Charge passage and every sign
 remain invariant. This [remaining freedom](../../consensus/REFERENCE.md)
-and the weak source overlap prevent identifying either result with
+and the two responses to the same charge prevent identifying either result with
 an electron rest mass. One needs a reproducibly selected carrier
 and a reference sensitive to its rest price. Row 02 stays open.
 
@@ -428,6 +434,7 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 p=model.candidate_laws.reciprocal_seam_v4.openwave.row_02.charged_pair
 python -B -W error -m "$p.weigh"
 python -B -W error -m "$p.launch"
+python -B -W error -m "$p.emission"
 python -B -W error -m "$p.dispersion"
 python -B -W error -m "$p.opening"
 python -B -W error -m "$p.archived_openings"

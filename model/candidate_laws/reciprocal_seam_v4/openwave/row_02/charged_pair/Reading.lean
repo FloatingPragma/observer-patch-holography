@@ -72,4 +72,28 @@ theorem field_index (f : Int) :
     f = -1 ∨ f = -2 ∨ 2*f+3 ≥ 3 ∨ 2*f+3 ≤ -3 := by
   omega
 
+/-- The two sign rates add to half the sum of the two individual
+    rates, including when the analysed rays overlap. The physical
+    bound also uses that each comparison is a contraction. -/
+theorem overlapping_ports (x y u v : F) :
+    (x+u)^2 + (y+v)^2 + (x-u)^2 + (y-v)^2 =
+      2*((x^2+y^2)+(u^2+v^2)) := by
+  grind
+
+/-- The two detector pitches integrate a cubic over a symmetric
+    interval. Six times its uniform mean is 6a + 2c h². -/
+theorem two_pitches (a b c d t h : F) (node : 3*t^2 = h^2) :
+    let f := fun x => a + b*x + c*x^2 + d*x^3
+    3*(f t + f (-t)) = 6*a + 2*c*h^2 := by
+  dsimp
+  rw [← node]
+  grind
+
+/-- The second difference eliminates a common price and linear drift. -/
+theorem clock_difference (a b c h : F) :
+    let f := fun x => a + b*x + c*x^2
+    f h + f (-h) - 2*f 0 = 2*c*h^2 := by
+  dsimp
+  grind
+
 end ReciprocalSeam.ChargedPair
