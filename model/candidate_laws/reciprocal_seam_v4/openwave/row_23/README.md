@@ -2,6 +2,10 @@
 
 **Registered v4 · Open locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-23)
 
+**[What if both probes exchange roles?](../threshold_readout/polarized.md)** Driving the inner cuts changes the outer mean by −.02761 over 256 sweeps. The reverse comparison gives +.05652. A fixed readout delay cannot explain this. A symmetric quadratic response emerges under a different preparation and integrated field comparison. [Two sharp returns](../row_02/one_calibration.md) separately test whether a common electric coefficient can describe both guides.
+
+**[A probe sent after two charges respond](../threshold_readout/dressing.md)** measures .5764 of the direct response on a broad wave and .9554 on a finer one after two sweeps. At four sweeps the broad result is 1.4593. The same six holders and fixed electric coefficient give these different readings. A physical onset would need an independently determined momentum scale and a response that remains after accounting for the prepared medium.
+
 **[Two moving charges](../threshold_readout/interleaved.md)** produce a near-zero fringe at eleven common links and recover at thirteen with the same coefficient, 1/108. [Holders 1678 and 1679](../threshold_readout/rank_price.md) independently recover the local gradients for either ordering. Those measurements predict a count-20 return of .192496 after contact. A physical change with probe momentum has yet to be isolated.
 
 [First arrivals and one later charge report](../threshold_readout/front.md) recover the signed electric response on the short paths and detect a planted 25% change missed by a sum over lines. On a [200-holder guide](../threshold_readout/edge.md), a sharp transmission threshold follows from the measured inertia with the same electric coefficient on both sides. This provides a control for apparent running.

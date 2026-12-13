@@ -2,6 +2,8 @@
 
 **Registered v4 · Partial locally for the prepared charge profile · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-14)
 
+**[Three regional charges](../row_13/triple_charge.md)** distinguish the input label and stop on 60 per million simulated launches at every fourth count through 64. This receiver keeps charge differences and erases the detailed seat choices. It is separate from the radial camera. The [free phase comparison](../row_15/free_beat.md) changes sign under a change of relative preparation signs at fixed placement probabilities. It cannot establish the heavier neutral body.
+
 **[One calibrated charge and colour score](compact_readout.md)** has opposite mean signs for N and P for both schedules at every full sweep from 48 through 76. The observers need no age label in this window. [The mean enclosed charge and miss rate](class_charge.md#when-the-split-monitor-is-hidden) alone can agree exactly when the schedule is withheld. The [coherent recovery](../row_13/common.md) needs a different receiver.
 
 **[Watch for a split on fresh copies](../row_13/intact.md)** and ask the surviving holders for the charge between two fixed cuts. Assign zero score to stopped attempts. The mean score has opposite signs for N and P at every complete sweep from count 48 through 72. The guarantee fails at 76. This comparison uses the same launch as the radial profile and a different measurement schedule. The [limits of the fixed detector](../row_15/phase_filter.md) prevent inferring a permanent identity from the sign alone.

@@ -1,0 +1,215 @@
+"""Offline coverage, counterexamples, independently checked fresh releases."""
+
+from hashlib import sha256
+import json
+from math import isclose, pi, sqrt
+
+import numpy as np
+import pytest
+
+from ...dynamics import Sector
+from . import energy_build as build
+from . import energy_contacts as cache
+from . import energy_index as m
+from .eligible import HERE
+
+
+def test_full_overlay():
+    c = m.Catalogue()
+    source = json.loads((HERE / "arrivals.json").read_bytes())
+    offset = 0
+    decoded = {}
+    for key, g in c.groups.items():
+        assert g["byte_offset"] == offset
+        blob = c.blob[offset : offset + g["bytes"]]
+        assert sha256(blob).hexdigest() == g["sha256"]
+        offset += len(blob)
+        if key in c.releases:
+            continue
+        n, s = g["count"], g["size"]
+        bits = np.unpackbits(np.frombuffer(blob, "u1"), bitorder="little")
+        assert not bits[n * s :].any()
+        bits = bits[: n * s].reshape(n, s)
+        assert (
+            np.bincount(bits.sum(axis=1, dtype=np.int32), minlength=s + 1).tolist()
+            == g["by_moved"]
+        )
+        for i in {1, 2, n // 2, n, 65536, 65537}:
+            if 1 <= i <= n:
+                assert m.decode(c.blob, g, i) == sum(
+                    int(x) << j for j, x in enumerate(bits[i - 1])
+                )
+        decoded[key] = bits
+    assert offset == len(c.blob) == c.meta["bytes"]
+    stats = c.meta["statistics"]
+    assert len(decoded) == 104 and len(c.releases) == 6
+    assert stats == m.statistics(c.groups)
+    assert [
+        stats[k]
+        for k in (
+            "footprints",
+            "strict_members",
+            "nonzero",
+            "mixed",
+            "balanced",
+            "releases",
+            "without_complete_shape",
+        )
+    ] == [11435610, 12498174, 6246574, 505949, 442178, 164592, 41]
+    assert 0.6929 < stats["fraction_removed"] < 0.6931
+    assert (
+        sha256(
+            b"".join(rows[:, 5:].tobytes() for rows in c.releases.values())
+        ).hexdigest()
+        == source["binary_sha256"]
+    )
+    assert (
+        len(np.unique(np.concatenate([a[:, [0, 3, 4]] for a in c.releases.values()])))
+        == 493776
+    )
+    for k, rows in c.releases.items():
+        g = c.groups[k]
+        assert np.all(rows[1:, 0] > rows[:-1, 0])
+        no = rows[:, 1] == 0
+        assert np.array_equal(no, rows[:, 2] == 0)
+        assert no.sum() == g["without_complete_shape"]
+        for tag in np.unique(rows[~no, 1] >> 24):
+            hits = rows[(rows[:, 1] >> 24) == tag]
+            bits = decoded["shape/" + str(int(tag))]
+            j = hits[:, 1] % (1 << 24)
+            assert np.all(j > 0) and np.all(hits[:, 2] > 0)
+            assert np.all(bits[j - 1, hits[:, 2] - 1] == bool(g["write_AH"]))
+        for p in g["panels"].values():
+            a, b = p["minimum_mean_interval"]
+            assert 0.39 < p["location_only_lower"] < 1.43711 < a <= b < a + 0.0001
+    for f, h in c.meta["files"].items():
+        p = HERE.parent / "row_02" / f if f == "launch_floor.json" else HERE / f
+        assert sha256(p.read_bytes()).hexdigest() == h
+
+
+def test_issuer_and_boundary():
+    c = m.Catalogue()
+    a = c.issuer(1442341204)
+    assert a == c.lookup("release/0", 4967)
+    assert a["owners_A_H_B"] == [1442341204, 1442341236, 1442341207]
+    assert a["observer_0_initial_reports"] == [[6785, 0, 0], [6784, 0, 2], [6786, 0, 0]]
+    assert a["absolute_rest_energy"] is None and a["species"] is None
+    assert a["shape"] == dict(group="shape/1", entry=2532980)
+    reverse = c.lookup(**a["shape"])
+    assert reverse["outcomes"] == ["UL"]
+    assert reverse["releases"] == [
+        dict(group="release/0", entry=4967, issuer=1442341204, member=1)
+    ]
+    outside = c.lookup("release/0", 9887)
+    assert (
+        outside["shape"] is None and outside["observer_0_initial_reports"] == [None] * 3
+    )
+    assert len(outside["two_link"]) == 2
+    assert c.lookup("shape/2", 2)["outcomes"] == ["LU", "UL"]
+    with pytest.raises(ValueError):
+        c.issuer(0)
+    for k, v in [
+        ("shape/1", 0),
+        ("release/6", 1),
+        ("shape/105", 2),
+        ("strict/0", 6253199),
+        ("quiet", -1),
+    ]:
+        with pytest.raises(ValueError):
+            c.lookup(k, v)
+
+
+def test_common_field_floor_and_countercontrol():
+    c = m.Catalogue()
+    for s in range(1, 8):
+        for k in range(s + 1):
+            p = m.profile(s, k)
+            assert p == c.meta["profiles"][f"{s}/{k}"]
+            floor = p["same_integer_field_infimum"]
+            costs = {f: m.total(s, k, f) for f in range(-128, 129)}
+            if k in (0, s):
+                assert floor == 0 and p["minimizing_fields"] == []
+                assert m.total(s, k, 10**6 if k == 0 else -(10**6)) < 0.001
+            else:
+                assert floor >= pi / 2 * sqrt(k * (s - k)) - 1e-12
+                assert isclose(min(costs.values()), floor, abs_tol=1e-12)
+                assert [f for f, v in costs.items() if abs(v - floor) < 1e-12] == p[
+                    "minimizing_fields"
+                ]
+    assert m.profile(2, 1)["minimizing_fields"] == [-2, -1]
+    # Releasing two opposite outcomes at unrelated fields defeats the shared floor.
+    assert m.total(1, 0, 108) + m.total(1, 1, -108) < 0.21
+
+
+def test_faces_and_multiple_members():
+    root = build.components(np.array([6, 1, 5, 3, 2, 4]), np.array([0, 5, 4, 5, 7, 8]))
+    assert root.tolist() == [0, 1, 1, 1, 4, 1]
+    size = np.bincount(root, minlength=6)
+    masks, ranks = build.masks(
+        root, size, np.array([0, 1, 0, 1, 1, 1], dtype="u1"), size > 0
+    )
+    assert masks[[0, 1, 4]].tolist() == [0, 13, 1] and ranks.tolist() == [
+        0,
+        0,
+        1,
+        2,
+        0,
+        3,
+    ]
+    with pytest.raises(ValueError):
+        build.components(np.array([2]), np.array([2]))
+
+
+def test_every_charge_and_load_prediction_against_native_release():
+    for i, a in enumerate("VCCCUL"):
+        for j, b in enumerate("VCCCUL"):
+            d = m.by_labels(a + b)
+            for f in (-1, 0):
+                sector = Sector(((0, 1),), {0: i, 1: j}, (f,))
+                h = sector.hamiltonian
+                values = np.linalg.eigvalsh(h)
+                excess = h[0, 0] - values[0]
+                if a + b == "CC":
+                    assert isclose(
+                        excess,
+                        d["sharp_product_alternatives"][int(i != j)],
+                        abs_tol=1e-12,
+                    )
+                elif i == j:
+                    assert excess == d["one_word_excess"] == 0
+                else:
+                    test = d["pair"]
+                    p = test if not test["delta"] else test["release_field"][str(f)]
+                    assert abs(p["gap"] - np.ptp(values)) < 1e-12
+                    assert abs(p["excess"] - excess) < 1e-12
+                    assert (
+                        abs(
+                            np.linalg.norm(h[:, 0] - h[0, 0] * sector.launch())
+                            - test["sharp_sd"]
+                        )
+                        < 1e-12
+                    )
+                    for t in (1, 2):
+                        expected = abs(sector.evolve(t)[1]) ** 2
+                        assert abs(expected - p["p" + str(t)]) < 1e-12
+    assert "pair" not in m.by_labels("UD")
+
+
+def test_local_index_and_portable_fallback(monkeypatch, tmp_path):
+    cache.validate(json.loads(cache.RECEIPT.read_bytes()))
+    inputs = np.tile(np.arange(25, dtype="u1"), 3)
+    data = cache.pack(inputs)
+    for i, v in enumerate(inputs):
+        assert (int.from_bytes(data, "little") >> (5 * i)) & 31 == v
+    if cache.PATH.exists():
+        assert m.contact("quiet", 2)["pair"]["excess"] == pi / 4
+        assert m.contact("quiet", 6)["sharp_product_alternatives"] == [0, pi / 4]
+    monkeypatch.setattr(cache, "PATH", tmp_path / "missing.bin")
+    assert "reason" in m.contact("quiet", 2)
+    c = m.Catalogue()
+    for group, n in m.contacts.COUNTS.items():
+        for i in (1, n):
+            r = c.lookup(group, i)
+            assert r["absolute_rest_energy"] is None
+            assert ("pair" in r) != ("reason" in r)
+    assert m.contact("strict/-3", 1)["pair"] == m.contact("strict/3", 1)["pair"]

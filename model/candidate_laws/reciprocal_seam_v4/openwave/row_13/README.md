@@ -2,6 +2,10 @@
 
 **Registered v4 · Partial locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-13)
 
+**[A separation comparison on two neutral uppers](../transfer/pair_floor.md)** finds a gap to independent propagation at matched nonzero momentum. The gap vanishes at zero speed on the tested branch. The [energy bounds on the signed ten](../row_15/mean_floor.md) include the whole preparation. Which portions belong to the composite and to separated products remains open.
+
+**[What survives when earlier splits are rejected individually?](veto.md)** At every fourth count through 128 a fixed receiver recovers the launch and the stop on 600 per million simulated trials while rejecting each central minimum-price determinant split. [Recording each triple's charge](triple_charge.md) is possible on a different receiver through count 64. The [full price comparison](floor_space.md) includes additional gaps. [A neutral upper can mimic a vacancy](electric_twin.md) on every electric reading. The [wider release test](extended_veto.md) covers that alternative. Neither these returns nor an instantaneous price measures the cost of escape.
+
 **[One comparison identifies the stop and restores the launch](common.md)** with probability 8.5% per original attempt at all eight calibrated stops. It acts on a broad set of compact colour alternatives and needs no clock label. Outside the set it flags fewer than .6% and returns a wrong age. This demonstrates recoverable information on the whole ten. It leaves the identity and binding of either nine open.
 
 **[An early report rules out a previous split](intact.md)** for a specified vacancy between neutral charged fragments at completed counts. In a separate monitored experiment more than .829 survive the adjacent-vacancy test and more than .137 also give a compact octet signal per launch at every complete sweep from count 48 through 72. [The same coherent detector](../row_15/phase_filter.md) cannot remove the net split amplitude over four consecutive stops in its 24-pattern space. A conserved energy threshold for breakup remains open.

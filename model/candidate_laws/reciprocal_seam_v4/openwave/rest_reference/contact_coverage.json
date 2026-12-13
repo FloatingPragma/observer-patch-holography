@@ -1,0 +1,432 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r13952",
+  "manifest_sha256": "da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07",
+  "issuer_sha256": "47e2ad1880d9ad02844b761a89a9951e41159c99b4591e516d841ede081353a9",
+  "with_issuer_counts": {
+    "third_double_upper": 164892,
+    "third_minus3_lower": 45330,
+    "bookings_lower": 28582537,
+    "quiet_lower": 26620164,
+    "distinct_strict_or_quiet_lower": 39121534
+  },
+  "directory_sha256": "cb346a79850179dd246fe8419dc19dfe1db83d5835869ab0b5098ef9e2414c17",
+  "protocol": "Fresh sharp launch on one isolated enrolled pair with unequal charges. Examples set the pre-write field to zero on strict pairs and the release field to zero on bookings.",
+  "groups": {
+    "abstained": {
+      "count": 53038830,
+      "eligible_lower": 0,
+      "eligible_upper": 0,
+      "example": null,
+      "reason": "No mutually enrolled comparison on this link."
+    },
+    "boundary": {
+      "count": 62787,
+      "eligible_lower": 0,
+      "eligible_upper": 0,
+      "example": null,
+      "reason": "The other home is outside the paired core."
+    },
+    "formed_to_partner/-3": {
+      "count": 982162,
+      "eligible_lower": 982162,
+      "eligible_upper": 982162,
+      "example": {
+        "delta": -3,
+        "release_field": 0,
+        "p1": 0.49969807628028384,
+        "p2": 0.997188556048474,
+        "odd": 0.4734901937021606,
+        "gap": 1.5730052589603074,
+        "excess": 0.7448359628134871,
+        "nominal_excess_eV": 9.093627813581497e+27
+      },
+      "reason": null,
+      "launches": [
+        "UL"
+      ]
+    },
+    "formed_to_partner/3": {
+      "count": 980211,
+      "eligible_lower": 980211,
+      "eligible_upper": 980211,
+      "example": {
+        "delta": 3,
+        "release_field": 0,
+        "p1": 0.49969807628028384,
+        "p2": 0.997188556048474,
+        "odd": 0.4734901937021606,
+        "gap": 1.5730052589603074,
+        "excess": 0.7448359628134871,
+        "nominal_excess_eV": 9.093627813581497e+27
+      },
+      "reason": null,
+      "launches": [
+        "LU"
+      ]
+    },
+    "formed_to_third/-3": {
+      "count": 210222,
+      "eligible_lower": 0,
+      "eligible_upper": 210222,
+      "example": null,
+      "reason": "Need receiver load to distinguish a single lower from a double.",
+      "launches": [
+        "UD",
+        "UL"
+      ]
+    },
+    "formed_to_third/0": {
+      "count": 420776,
+      "eligible_lower": 0,
+      "eligible_upper": 0,
+      "example": null,
+      "reason": "No charge contrast. Different equal-charge labels would need another reader.",
+      "launches": [
+        "LD",
+        "LL",
+        "UU",
+        "UV"
+      ]
+    },
+    "formed_to_third/1": {
+      "count": 382277,
+      "eligible_lower": 382277,
+      "eligible_upper": 382277,
+      "example": {
+        "delta": 1,
+        "release_field": 0,
+        "p1": 0.49999627166532273,
+        "p2": 0.9999652538289622,
+        "odd": 0.4970527082161832,
+        "gap": 1.5708236165000733,
+        "excess": 0.7807821786204071,
+        "nominal_excess_eV": 9.532491569058709e+27
+      },
+      "reason": null,
+      "launches": [
+        "UC"
+      ]
+    },
+    "formed_to_third/3": {
+      "count": 209806,
+      "eligible_lower": 209806,
+      "eligible_upper": 209806,
+      "example": {
+        "delta": 3,
+        "release_field": 0,
+        "p1": 0.49969807628028384,
+        "p2": 0.997188556048474,
+        "odd": 0.4734901937021606,
+        "gap": 1.5730052589603074,
+        "excess": 0.7448359628134871,
+        "nominal_excess_eV": 9.093627813581497e+27
+      },
+      "reason": null,
+      "launches": [
+        "LU",
+        "LV"
+      ]
+    },
+    "formed_to_third/4": {
+      "count": 382189,
+      "eligible_lower": 382189,
+      "eligible_upper": 382189,
+      "example": {
+        "delta": 4,
+        "release_field": 0,
+        "p1": 0.4990462653049938,
+        "p2": 0.9911351253965215,
+        "odd": 0.45293293039713234,
+        "gap": 1.5777670848614078,
+        "excess": 0.71480946835663,
+        "nominal_excess_eV": 8.727037344311151e+27
+      },
+      "reason": null,
+      "launches": [
+        "LC"
+      ]
+    },
+    "held_to_held/-1": {
+      "count": 4462273,
+      "eligible_lower": 4462273,
+      "eligible_upper": 4462273,
+      "example": {
+        "delta": -1,
+        "release_field": 0,
+        "p1": 0.49999627166532273,
+        "p2": 0.9999652538289622,
+        "odd": 0.4970527082161832,
+        "gap": 1.5708236165000733,
+        "excess": 0.7807821786204071,
+        "nominal_excess_eV": 9.532491569058709e+27
+      },
+      "reason": null,
+      "launches": [
+        "CU"
+      ]
+    },
+    "held_to_held/-3": {
+      "count": 1487804,
+      "eligible_lower": 1487804,
+      "eligible_upper": 1487804,
+      "example": {
+        "delta": -3,
+        "release_field": 0,
+        "p1": 0.49969807628028384,
+        "p2": 0.997188556048474,
+        "odd": 0.4734901937021606,
+        "gap": 1.5730052589603074,
+        "excess": 0.7448359628134871,
+        "nominal_excess_eV": 9.093627813581497e+27
+      },
+      "reason": null,
+      "launches": [
+        "UL"
+      ]
+    },
+    "held_to_held/-4": {
+      "count": 4460763,
+      "eligible_lower": 4460763,
+      "eligible_upper": 4460763,
+      "example": {
+        "delta": -4,
+        "release_field": 0,
+        "p1": 0.4990462653049938,
+        "p2": 0.9911351253965215,
+        "odd": 0.45293293039713234,
+        "gap": 1.5777670848614078,
+        "excess": 0.71480946835663,
+        "nominal_excess_eV": 8.727037344311151e+27
+      },
+      "reason": null,
+      "launches": [
+        "CL"
+      ]
+    },
+    "held_to_held/0": {
+      "count": 16355237,
+      "eligible_lower": 0,
+      "eligible_upper": 0,
+      "example": null,
+      "reason": "No charge contrast. Different equal-charge labels would need another reader.",
+      "launches": [
+        "CC",
+        "LL",
+        "UU"
+      ]
+    },
+    "held_to_held/1": {
+      "count": 4458613,
+      "eligible_lower": 4458613,
+      "eligible_upper": 4458613,
+      "example": {
+        "delta": 1,
+        "release_field": 0,
+        "p1": 0.49999627166532273,
+        "p2": 0.9999652538289622,
+        "odd": 0.4970527082161832,
+        "gap": 1.5708236165000733,
+        "excess": 0.7807821786204071,
+        "nominal_excess_eV": 9.532491569058709e+27
+      },
+      "reason": null,
+      "launches": [
+        "UC"
+      ]
+    },
+    "held_to_held/3": {
+      "count": 1488686,
+      "eligible_lower": 1488686,
+      "eligible_upper": 1488686,
+      "example": {
+        "delta": 3,
+        "release_field": 0,
+        "p1": 0.49969807628028384,
+        "p2": 0.997188556048474,
+        "odd": 0.4734901937021606,
+        "gap": 1.5730052589603074,
+        "excess": 0.7448359628134871,
+        "nominal_excess_eV": 9.093627813581497e+27
+      },
+      "reason": null,
+      "launches": [
+        "LU"
+      ]
+    },
+    "held_to_held/4": {
+      "count": 4462051,
+      "eligible_lower": 4462051,
+      "eligible_upper": 4462051,
+      "example": {
+        "delta": 4,
+        "release_field": 0,
+        "p1": 0.4990462653049938,
+        "p2": 0.9911351253965215,
+        "odd": 0.45293293039713234,
+        "gap": 1.5777670848614078,
+        "excess": 0.71480946835663,
+        "nominal_excess_eV": 8.727037344311151e+27
+      },
+      "reason": null,
+      "launches": [
+        "LC"
+      ]
+    },
+    "held_to_nonsingle/-1": {
+      "count": 3585008,
+      "eligible_lower": 3585008,
+      "eligible_upper": 3585008,
+      "example": {
+        "delta": -1,
+        "release_field": 0,
+        "p1": 0.49999627166532273,
+        "p2": 0.9999652538289622,
+        "odd": 0.4970527082161832,
+        "gap": 1.5708236165000733,
+        "excess": 0.7807821786204071,
+        "nominal_excess_eV": 9.532491569058709e+27
+      },
+      "reason": null,
+      "launches": [
+        "CV"
+      ]
+    },
+    "held_to_nonsingle/-3": {
+      "count": 1196987,
+      "eligible_lower": 0,
+      "eligible_upper": 0,
+      "example": null,
+      "reason": "The receiver is a double outside the release domain.",
+      "launches": [
+        "UD"
+      ]
+    },
+    "held_to_nonsingle/-4": {
+      "count": 3588683,
+      "eligible_lower": 0,
+      "eligible_upper": 0,
+      "example": null,
+      "reason": "The receiver is a double outside the release domain.",
+      "launches": [
+        "CD"
+      ]
+    },
+    "held_to_nonsingle/0": {
+      "count": 2390006,
+      "eligible_lower": 0,
+      "eligible_upper": 0,
+      "example": null,
+      "reason": "No charge contrast. Different equal-charge labels would need another reader.",
+      "launches": [
+        "LD",
+        "UV"
+      ]
+    },
+    "held_to_nonsingle/3": {
+      "count": 1195364,
+      "eligible_lower": 1195364,
+      "eligible_upper": 1195364,
+      "example": {
+        "delta": 3,
+        "release_field": 0,
+        "p1": 0.49969807628028384,
+        "p2": 0.997188556048474,
+        "odd": 0.4734901937021606,
+        "gap": 1.5730052589603074,
+        "excess": 0.7448359628134871,
+        "nominal_excess_eV": 9.093627813581497e+27
+      },
+      "reason": null,
+      "launches": [
+        "LV"
+      ]
+    },
+    "quiet": {
+      "count": 372440984,
+      "eligible_lower": 0,
+      "eligible_upper": 372440984,
+      "example": null,
+      "reason": "A quiet primary comparison alone does not give the settled loads and charges."
+    },
+    "strict/-3": {
+      "count": 3124617,
+      "eligible_lower": 3124617,
+      "eligible_upper": 3124617,
+      "example": {
+        "delta": -3,
+        "release_field": 3,
+        "p1": 0.49969807628028384,
+        "p2": 0.997188556048474,
+        "odd": 0.5265098062978394,
+        "gap": 1.5730052589603074,
+        "excess": 0.8281692961468203,
+        "nominal_excess_eV": 1.0111036149956654e+28
+      },
+      "reason": null,
+      "launches": [
+        "UL"
+      ]
+    },
+    "strict/0": {
+      "count": 6253198,
+      "eligible_lower": 6253198,
+      "eligible_upper": 6253198,
+      "example": {
+        "delta": 3,
+        "release_field": 0,
+        "p1": 0.49969807628028384,
+        "p2": 0.997188556048474,
+        "odd": 0.4734901937021606,
+        "gap": 1.5730052589603074,
+        "excess": 0.7448359628134871,
+        "nominal_excess_eV": 9.093627813581497e+27
+      },
+      "reason": null,
+      "launches": [
+        "LU"
+      ]
+    },
+    "strict/3": {
+      "count": 3123555,
+      "eligible_lower": 3123555,
+      "eligible_upper": 3123555,
+      "example": {
+        "delta": -3,
+        "release_field": 3,
+        "p1": 0.49969807628028384,
+        "p2": 0.997188556048474,
+        "odd": 0.5265098062978394,
+        "gap": 1.5730052589603074,
+        "excess": 0.8281692961468203,
+        "nominal_excess_eV": 1.0111036149956654e+28
+      },
+      "reason": null,
+      "launches": [
+        "UL"
+      ]
+    }
+  },
+  "bookings": {
+    "count": 52699118,
+    "eligible_lower": 28537207,
+    "eligible_upper": 28747429
+  },
+  "strict": {
+    "count": 12501370,
+    "eligible_lower": 12501370,
+    "eligible_upper": 12501370
+  },
+  "bookings_inside_quiet": {
+    "count": 50736745,
+    "eligible_lower": 26574834,
+    "eligible_upper": 26785056
+  },
+  "unbooked_quiet": 321704239,
+  "quiet_with_booking_information": {
+    "count": 372440984,
+    "eligible_lower": 26574834,
+    "eligible_upper": 348489295
+  },
+  "absolute_rest_energy": null
+}
