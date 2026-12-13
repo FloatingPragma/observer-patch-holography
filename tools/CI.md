@@ -4,8 +4,8 @@ The repository runs three workflows. Push CI stays short: it checks consistency 
 replays run nightly.
 
 * `.github/workflows/ci.yml` runs on pushes to `main`, pull requests and release tags, in about 15 minutes.
-  A run on `main` is never cancelled: while one runs, only the newest push waits for it. A newer push to a pull
-  request cancels its older run.
+  Every push to `main` gets a complete run, since GitHub shows a cancelled run as a failing commit and badge. A
+  newer push to a pull request cancels its older run.
   * `checks` validates the claim and observable registers, the claim views, axiom consistency, reader
     prose style, receipt paths and the Lean trust inventory, and tests the register and CI tools.
   * `model` runs the model test suite in five parallel parts.

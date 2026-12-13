@@ -47,7 +47,8 @@ on:
       - ".github/workflows/lean.yml"
 
 concurrency:
-  group: lean-${{ github.event.pull_request.number || github.ref }}
+  # Pull requests cancel superseded runs; a push to main always finishes (see ci.yml).
+  group: lean-${{ github.event.pull_request.number || github.run_id }}
   cancel-in-progress: true
 
 permissions:

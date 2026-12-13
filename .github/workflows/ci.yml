@@ -14,8 +14,10 @@ permissions:
   contents: read
 
 concurrency:
-  group: ci-${{ github.event.pull_request.number || github.ref }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+  # A pull request cancels its superseded runs. Every other run has a group of its own and finishes:
+  # GitHub shows a cancelled run on main as a failing commit and badge.
+  group: ci-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: true
 
 env:
   PYTHONUTF8: '1'
