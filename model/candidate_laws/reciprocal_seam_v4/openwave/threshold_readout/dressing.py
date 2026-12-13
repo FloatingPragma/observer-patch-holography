@@ -111,11 +111,13 @@ def flights(f):
     z[0] = 1 / np.sqrt(15)
     for k in range(WINDOW):
         z[k + 1] = f @ z[k]
-    # The port decoder subtracts a unit probability at every stop. Check
-    # the complete release before removing accumulated radial roundoff.
-    norms = np.linalg.norm(z, axis=1, keepdims=True)
-    np.testing.assert_allclose(norms, 1, atol=1e-12, rtol=0)
-    return z / norms
+    # The two-port decoder subtracts one, so even a tiny drift in total
+    # probability looks like a change in phase. Check unitarity and the
+    # accumulated drift before restoring unit norm on each terminal copy.
+    np.testing.assert_allclose(f.conj().T @ f, np.eye(15), rtol=0, atol=1e-13)
+    norms = np.linalg.norm(z, axis=1)
+    np.testing.assert_allclose(norms, 1, rtol=0, atol=1e-12)
+    return z / norms[:, None]
 
 
 def select(data):
