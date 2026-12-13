@@ -1,19 +1,38 @@
 """Independent cell matrices, omitted phases and a separate delivery measurement."""
 
+from copy import deepcopy
 import json
 from math import pi, sin, sqrt, hypot, atan, tan
 from pathlib import Path
 import numpy as np
 import pytest
-from ...runner import check
 from . import three_cells as m
 
 HERE = Path(m.__file__).parent
 DATA = json.loads((HERE / "three_cells.json").read_bytes())
 
 
+def test_replay_in_a_common_unit():
+    trial = deepcopy(DATA)
+    row = trial["charged"][0]
+    # The same raw trial on Linux differs at the fourteenth significant digit.
+    row["nominal_half_gap"]["eV"][0] = 1.5266348257980016e26
+    m.verify(trial, DATA)
+    for values in (
+        row["nominal_half_gap"]["eV"],
+        row["nominal_inertia_scale"]["kg"],
+        row["seconds_per_tick_if_half_gap_511keV"],
+        row["fringes"],
+    ):
+        before = values[0]
+        values[0] *= 1.01
+        with pytest.raises(ValueError, match="Reading changed"):
+            m.verify(trial, DATA)
+        values[0] = before
+
+
 def test_independent_calibration():
-    check(m.read(), DATA)
+    m.verify(m.read(), DATA)
     gauge = json.loads((HERE.parent / "onset/gauge_route.json").read_bytes())
     assert gauge["manifest"] == DATA["manifest_sha256"]
     for n, intervals in enumerate(DATA["port_predictions"], 1):
@@ -66,22 +85,6 @@ def test_bulk_formula_against_every_terminal():
         )
         # The other inverse-sine branch has the opposite cos(2 theta).
         assert (p - (1 - p) * np.cos(2 * theta)) ** 2 < r["checks"][0]["observed"][0]
-
-
-def test_export_encloses_the_unrounded_phases_on_both_calibrations():
-    for row in DATA["charged"]:
-        for phases, name in (
-            (row["fit"]["half_gap"], "nominal_half_gap"),
-            (row["inertia_times_neutral_speed_squared"], "nominal_inertia_scale"),
-        ):
-            saved = row[name]
-            for delta in (-2e-15, 0, 2e-15):
-                endpoints = [p + delta for p in phases]
-                assert m.units(endpoints) == saved
-                lo, hi = [m.planck.ev(p, 2) for p in endpoints]
-                assert saved["eV"][0] <= lo < hi <= saved["eV"][1]
-                assert saved["kg"][0] <= m.planck.equivalent_kg(lo)
-                assert saved["kg"][1] >= m.planck.equivalent_kg(hi)
 
 
 def test_mass_interpretation_and_energy_origin():

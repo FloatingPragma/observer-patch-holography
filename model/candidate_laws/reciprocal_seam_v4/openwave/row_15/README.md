@@ -2,7 +2,9 @@
 
 **Registered v4 · Open locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-15)
 
-**[A conserved response is measurable](stationary.md)** even when the neutral exchange value is fixed. A quarter-turn comparison prepares two stationary ensembles with duration readings 10.179918 and 9.902770 radians per sweep. The [independent trace calculation](residual.md) proves that a conserved contribution survives beyond the randomized charge calibration. Transferring that reading to the localized releases without measuring away the signal remains open.
+**[A stationary reference now works with localized signals](local_mean.md)** for a specified part of the conserved duration response. Allowing coherent combinations of separated inputs erases its apparent gap. [Two sweeps](second_mean.md) distinguish N and P on one reference phase, while another gives overlapping ranges. The missing contribution has root mean square above .0544 radians per sweep across the inventory. The two individual rest energies remain open.
+
+**[A conserved response is measurable](stationary.md)** even when the neutral exchange value is fixed. A quarter-turn comparison prepares two stationary ensembles with duration readings 10.179918 and 9.902770 radians per sweep. The [independent trace calculation](residual.md) proves that a conserved contribution survives beyond the randomized charge calibration. Recovering the full conserved price of each localized signal still requires a separate comparison. The [price after one recapture](../row_13/recapture_cost.md) shows why the first visit alone is insufficient.
 
 **[Test the phase ordering against the actual visits](mass_order.md)**. A single calibrated phase score orders all N and P means. Two common generators reproduce all integer-sweep phases while reversing that ordering. The measured difference of the four visit prices also changes between the first and second sweeps. Neither prescription fixes the rest energies.
 

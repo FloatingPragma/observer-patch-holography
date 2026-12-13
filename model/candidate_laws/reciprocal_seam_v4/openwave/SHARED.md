@@ -1,10 +1,16 @@
 # Which readings constrain one v4 rule?
 
-13 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
+14 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
 
 **Keep registered v4 as the lead research candidate.** The observers can now distinguish an initial class after a split, weigh the response of a charged mode and reconstruct a conserved sweep comparison. Each reading has a control that limits its interpretation. A recorded split can lose information, a rest beat need not give the inertial mass and a conserved phase does not by itself measure work. The results below use the same registered law and preserve the booked gauge comparisons.
 
+**[The same rule predicts a low-gradient matter dispersion](row_30/README.md)** on a ten-holder guide. The measured half-gap and a separate neutral speed predict twelve moving readings within .035% in squared frequency. At the wider pitch both fields fail by over .59%. The clocks here are matched local counts. The result supplies no conversion to seconds.
+
+**[Compare independent and compact signals](row_04/pair_reference.md)** by holding their measured complex return fixed. The sign sum and duration both distinguish them, with opposite orderings. [The same kind of sign question on the charged preparation](row_13/crossing_reference.md) tests separability at each meeting. On [catalogue triples](consensus/three_way.md), the two elementary contacts in order produce an effective contribution that changes all three labels together.
+
 ## The shared question for 13, 14 and 15
+
+In the sweep beginning at 40 the [displaced ten](row_13/retention_sign.md) still shows a charge-conditioned colour correlation. Recording a split, then passing through one further encounter, can give a stronger conditional correlation at much smaller yield. [One reference sweep](row_15/local_mean.md) measures a part of the conserved duration price on the original preparations. [Two](row_15/second_mean.md) separate N from P in a signed comparison. The phase choice matters. The reference has yet to weigh either body alone.
 
 **[A conserved comparison that retains endpoint interference](row_15/stationary.md)** now exists on the signed ten. Prepare a common neutral exchange value. After a single sweep against a bypass, the two ports give different stationary duration readings. The [finite trace calculation](row_15/residual.md) bounds the extra contribution over the entire sector. This suggests measuring the same comparison on compact and separated inputs while keeping the two endpoint alternatives coherent. The preparation here randomizes position, so it does not yet weigh either localized nine.
 
@@ -17,6 +23,8 @@ A [measured separation can be followed by reassembly](row_13/rank_gap.md). A [mo
 **[What the contacts fix](consensus/lapse.md)** · A duration derivative supplies the middle price ordering on the three-holder guide. Its accumulated deviation from the conserved mean is bounded on any finite repeating schedule. The [additional phase](consensus/orbit_phase.md) needed for return probabilities is measurable. [Keeping the age](consensus/timed_entropy.md) matches the first entropy variations while exposing a higher-order difference. On the signed ten [price bands overlap](row_13/first_gap.md) and on the six-holder guide [the two raw pulse arms](threshold_readout/duration_twins.md) resolve preparations with identical first signed response. These tests distinguish measurements under the existing law.
 
 ## How much of the interaction transfers?
+
+[Two delayed circuits](threshold_readout/mutual.md) resolve opposite signs of the response around the first measured charge line. [A single release histogram and four populations](threshold_readout/port_minimal.md) suffice to bound both signs for stationary mixtures at the calibrated kernels. [Spatial waves](threshold_readout/susceptibility.md) still lose the difference when the ports are pooled. The onset belongs to the supplied guide until observers can identify a charged excitation independently.
 
 **[Two home frequencies](row_02/one_calibration.md)** from [the charge experiment](https://github.com/FloatingPragma/observer-patch-holography/pull/1339) at holder 40 predict 34 other home frequencies and ten sharp arrival probabilities on the earlier gauge cell. This uses both short contact angles and the electric square. [An end reading](row_02/end_sign.md) selects the electric sign relative to exchange with the native endpoint contact. [Two independent backgrounds](row_02/alias_transfer.md) can instead select the common exchange without assuming the slope ratio. [Three currents](row_02/two_edges.md) test the two branches of the dispersion. All the charged comparisons admit an arbitrary common price per lower.
 

@@ -1,6 +1,6 @@
 # OpenWave submission packages
 
-**Two v3 rows and one separate v4 result qualify for packages. All are on HOLD.** The
+**Two v3 rows and two separate v4 results qualify for packages. All are on HOLD.** The
 [official M10 column](https://github.com/openwave-labs/openwave/blob/97a9d53da034414ddb7b8cc43d15f5793e7b7114/MODELS.md#oph-m10)
 scores Interval Echo at `09f062f7`. Its ⚠️ on particle stability belongs to the
 [Interval Echo experiment](https://github.com/openwave-labs/openwave/pull/754).
@@ -24,6 +24,8 @@ six with it mobile. The result leaves unrestricted binding and constituent ident
 
 [4 · Sharp release, draft PR](4/v4/PR.md) · **Demonstrated locally at stated scope · Expected ⚠️ · HOLD.** Three receivers recover one freely moving colour answer at every matched stopping count. Interference recurs in every three consecutive counts. The [independent assessment](../model/candidate_laws/reciprocal_seam_v4/openwave/consensus/REVIEW04.md) leaves open the independent selection of coherent partial exchange. [Science](../model/candidate_laws/reciprocal_seam_v4/openwave/row_04/SCOPE.md) · [Scorecard](../model/candidate_laws/reciprocal_seam_v4/SCORECARD.md) · [Offline replay](4/v4/headline.py) · [Package review](4/v4/REVIEW.md)
 
+[30 · Matter-wave dispersion, draft PR](30/v4/PR.md) · **Partial locally · Expected ⚠️ · HOLD.** Two clock stops and independent spatial fringes test the released charge. The massive approximation agrees within .035% in squared frequency on the stated band. A broader setting fails by more than .59%. The preparation supplies the guide and the gap-producing field. [Scientific review](../model/candidate_laws/reciprocal_seam_v4/openwave/row_30/REVIEW.md) · [Replay](30/v4/headline.py)
+
 The v3 row 4 files and their checksum manifest remain separate. The v4 material is under `4/v4/` and has its own manifest. Neither candidate inherits the other's evidence or forecast.
 
 ## Which rows belong here
@@ -39,6 +41,6 @@ pin proposals in [research](../model/candidate_laws/reciprocal_seam/openwave/REA
 
 The [owner's threshold](../model/candidate_laws/reciprocal_seam/openwave/ROW_PROGRAM.md#shared-premises-first)
 for considering a submission or repin is five expected full credits and ten additional partial credits on one
-frozen candidate. The v3 forecast is zero full and two partial. Among the eight assessed v4 rows, the forecast is zero full and one partial. Each filing also requires an expected ✅ on the
+frozen candidate. The v3 forecast is zero full and two partial. Among the ten assessed v4 rows, the forecast is zero full and two partial. Each filing also requires an expected ✅ on the
 complete criterion, [exact-version review](../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#9-filing-gates) and owner
 authorization. The owner files one PR per row, including any required pin proposal. Only the maintainers award credit.

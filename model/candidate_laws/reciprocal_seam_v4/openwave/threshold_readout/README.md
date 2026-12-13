@@ -1,5 +1,7 @@
 # When does a measured charge line first affect a probe?
 
+**[Two circuits and two frequencies](mutual.md)** measure a sign reversal with no simultaneous drive of their shared exterior. [Stationary population controls](port_control.md) bound which mixtures must reproduce the effect. [One release histogram and four populations](port_minimal.md) already fix both signs at the stated accuracy. [Two spatial waves](susceptibility.md) give a separate static comparison at the same electric coefficient.
+
 **[Does the interaction itself change?](vertex.md)** On two wavelengths a joint measurement resolves a changed pair response at fixed average prices. The original local coefficient stays at 1/108 through the reversal of the broad response.
 
 **[How much does the medium contribute?](dressing.md)** Two mobile charges on six holders change a second probe's response at fixed incident power and coefficient. The broad wave passes from suppression to enhancement between two and four sweeps. Different wavelengths alone cannot isolate an intrinsic change in coupling.
