@@ -18,7 +18,7 @@
 
 | Row | Local assessment | What the observers can distinguish | What still decides the row |
 |---|---|---|---|
-| [02](row_02/README.md) | Open | Charge and occupancy distinguish a relative stationary line. The neutral guide gives a separate inertia | Selected localized charged excitation, one rest anchor and an independent validated prediction |
+| [02](row_02/README.md) | Open | [One negative charge](row_02/STAGGERED.md) gives a gap and an inertia. [Two stops](row_02/TOMOGRAPHY.md) resolve the relative spectrum | Selected localized charged excitation, one rest anchor and an independent validated prediction |
 | [04](row_04/README.md) | Demonstrated at stated scope | One moving colour disturbance preserves the private answer at every wait. Every three consecutive counts include local interference. | The [independent review](consensus/REVIEW04.md) forecasts ⚠️. The [switch test](onset/switch.md) bounds the required record. Full credit needs independent support for the release choice. |
 | [12](row_12/README.md) | Partial | −1 and +2 thirds on triples with identified labels | Constituent identity, confinement and independent origin of the charge map |
 | [13](row_13/README.md) | Partial | A charged probe detects coherence after rearrangement. Split preparations also give the signal. [Two simultaneous signs](charged_bound/joint.md) recover a neutral quartet’s compact fraction | Binding and persistence below an independent breakup threshold |

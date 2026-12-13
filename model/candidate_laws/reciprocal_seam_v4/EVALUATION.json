@@ -2636,9 +2636,24 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L102"
      ],
      "status": "open",
-     "note": "B distinguishes a stationary transition by charge and occupancy. A separate neutral launch gives a guide inertia. Select a localized charged excitation and test the same body at rest and in an independently calibrated comparison.",
+     "note": "Two returns of one negative charge give a gap and a kinetic inertia on a prepared path. Coherent launches resolve all 25 frequencies up to a common shift. Select a localized charged excitation and test the same body at rest and in an independently calibrated comparison.",
      "evidence": [
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/README.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/GUIDE.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/guide.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/guide.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/test_guide.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/STAGGERED.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/staggered.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/staggered.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/test_staggered.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/TOMOGRAPHY.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/tomography.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/tomography.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/test_tomography.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/ChargeReading.lean",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/apparatus.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/pair.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/README.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/beat.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/beat.py",
@@ -2653,7 +2668,7 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/transfer/shell_test.py"
      ],
      "row_review": {
-      "reading": "B distinguishes a stationary transition by charge and occupancy. A separate neutral launch gives a guide inertia.",
+      "reading": "Two returns of one negative charge give a gap and a kinetic inertia on a prepared path. Coherent launches resolve all 25 frequencies up to a common shift.",
       "limit": "Select a localized charged excitation and test the same body at rest and in an independently calibrated comparison.",
       "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/README.md",
       "expected_mark": "🚧"

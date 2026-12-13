@@ -47,6 +47,14 @@ end detector extends the test beyond the first reflection. Changing
 only the electric preparation shifts the half-gap and inertia by
 different factors. A common conversion between them fails.
 
+## Which frequency is still missing?
+
+[Two stops and coherent launches](TOMOGRAPHY.md) recover all 25
+frequencies on each finite path up to a common shift. Relative phases
+from the second stop remove the separate row ambiguities of the first.
+Any label preserved by a sweep and the sharp left endpoint detector
+acts by one scalar on this sector.
+
 ## Where the inference stops
 
 The charged responses describe the specified apparatus. The neutral
@@ -62,9 +70,10 @@ From the repository root with the model test requirements installed, run
 
 ```sh
 p=model.candidate_laws.reciprocal_seam_v4.openwave.row_02
-for study in pair oscillation recoil sharp guide staggered
+for study in pair oscillation recoil sharp guide staggered tomography
 do
     python -B -W error -m "$p.$study" || exit 1
 done
 python -B -m pytest -q -W error -o consider_namespace_packages=true model/candidate_laws/reciprocal_seam_v4/openwave/row_02
+(cd Lean && lake env lean ../model/candidate_laws/reciprocal_seam_v4/openwave/row_02/ChargeReading.lean)
 ```
