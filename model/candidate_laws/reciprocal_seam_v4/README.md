@@ -2,6 +2,8 @@
 
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
+**[One detector twice](openwave/row_13/double_port.md)** excludes complete separation into a specified pair of colour determinants at any completed count on a prepared guide. [Charge labels can reverse](openwave/row_14/charge_anchor.md) and [the price advantage can disappear](openwave/row_15/clock_alias.md) while the test still passes. On a separate release, [the catalogue reader](openwave/rest_reference/energy_index.md) distinguishes two relative energy measurements on all twelve settings.
+
 **[Can observers assign a rest energy?](openwave/row_02/README.md)** Charge and occupancy at one receiver separate a stationary transition on the [prepared triples](openwave/rest_reference/README.md). A [speed and phase comparison](openwave/transfer/shell.md) independently gives a neutral packet inertia. The two measurements use different excitations. The [v4 catalogue](https://ldc.floatingpragma.ai/catalogue.html?law=reciprocal_seam_v4) keeps the primary records and prepared releases separate.
 
 [Law and derivation](SPEC.md) · [Terminal predictions](readings.json) · [Gauge comparison](GAUGE.md) · [One-cell tests](CELL.md) · [Scorecard](SCORECARD.md) · [Candidate index](../CANDIDATE.md)

@@ -1,5 +1,7 @@
 # What can a stationary charge and an extra upper weigh together?
 
+**[Recover all six sweep prices](charge_lift.md)** on each of twelve catalogue settings using charge recordings and calibrated repeats. A [paired estimate](paired_excess.md) separates sweep and duration excesses in every setting. [Additivity](additive_clock.md) follows on independent copies with a specified continuous calibration. The [entry reader](energy_index.md) attaches these controls to the same eligible issuers.
+
 **[One repeat of each contact](switch_action.md)** on separate stationary preparations recovers both switch work and phase from lower positions. Reversing visit order reverses work while the phase correction stays fixed. The [catalogue lookup](energy_index.md) gives these controls at both settings of each eligible issuer.
 
 **[Ask twice about the charge](charge_energy.md)** on fresh releases at three delays. The issuer can infer the energy above the lowest duration line even when neutral order depends on the charge position. A permanent record of which leaf held the lower can destroy this information. See the [catalogue lookup](energy_index.md).
