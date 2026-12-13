@@ -15,8 +15,40 @@ Observers must recover a localized excitation selected by the dynamics. They mus
 1. **Charge and occupancy at B.** At the [first Level 202 preparation](https://ldc.floatingpragma.ai/?law=reciprocal_seam_v4&home=1442341204) compare terminal copies at even local counts. B can distinguish an upper from a vacancy by combining its negative and occupied frequencies. The [stationary comparison](../rest_reference/README.md) predicts a line at 0.86217157 radians per sweep. A changed electric setting separates two coincident transitions. An added phase common to every placement of the upper cancels exactly. This is a relative line inside the prepared triple.
 2. **Travel and gain.** A [neutral guide](../transfer/shell.md) gives the same inferred inertia from three combinations of launch, displacement and delay readings. Substituting its square-root energy as the displacement generator incorrectly predicts that a [separate phase difference](../transfer/action.md) vanishes. Mario’s [draft study](https://github.com/FloatingPragma/observer-patch-holography/pull/1334) motivated eliminating the spatial phase. The v4 formula uses the registered alternating exchange. No inertia or species assignment transfers from the other study.
 
+## Charge and recoil on the same release
+
+At A = 1442341204 the [stationary comparison and electric impulse](RECOIL.md)
+use the same charged triple. The [sharp-launch reader](SHARP.md)
+recovers the two first responses from ordinary starts and terminal
+order signs across all twelve settings. A free recoil interpretation
+fails a second delay even allowing an arbitrary fixed position ruler.
+For each lowest mode the two within-sector gaps and the first two
+displacements predict the later response.
+
+A separate [charge-pair experiment](PAIR.md) on Level 1 subtracts
+the connection cost using different path lengths. Shifting the
+compensating colours changes the resulting end price. One oscillation
+survives that change by a two-dimensional symmetry. It measures
+conversion between a charged pair and two neutral ends.
+
 ## Where the inference stops
 
-These are separate preparations. The finite calculations determine comparisons between terminal reports within each one. The localization mechanism, identification of an electron across them and relation between a charged rest reference and an independent work or recoil scale remain open. Neither detector selects a unique carrier. The stationary line and neutral inertia cannot be combined as if measured on a single body.
+The charged responses describe the specified apparatus. The neutral
+guide and the Level 1 charge pairs have separate preparations.
+A common price on every lower contributes an equal phase to the
+compared alternatives. The [constant-offset argument](../consensus/REFERENCE.md)
+therefore applies. The readings give neither a free rest energy nor a
+unique electron assignment.
 
-The next discriminating comparison would return the same tagged charged preparation and its apparatus, including the measured link changes, in both the rest and recoil trials. Check first whether changing an additive inventory price changes any detector probability. If the two alternatives always carry the same count for the same duration, that price is unobservable by this test. The [constant-offset argument](../consensus/REFERENCE.md) must be addressed before attaching a physical anchor. No complete theorem from the present records to the benchmark reading is claimed.
+## Replay the comparisons
+
+From the repository root with the model test requirements installed, run
+
+```sh
+p=model.candidate_laws.reciprocal_seam_v4.openwave.row_02
+for study in pair oscillation recoil sharp
+do
+    python -B -W error -m "$p.$study" || exit 1
+done
+python -B -m pytest -q -W error -o consider_namespace_packages=true model/candidate_laws/reciprocal_seam_v4/openwave/row_02
+```
