@@ -1,5 +1,7 @@
 # Row 14 · Does a neutral centre become positive on its own?
 
+**[Two charge classes on the same mobile guide](mobile_charge.md)** have different two-link shell readings at every count without a selection on charge. The [independent review](mobile_review.md) supports partial credit for the positive central seat and negative intermediate shell on N. An [unread record of the layout](marked_charge.md) reverses the central sign at count 40. The outer rim is positive. Widening the centre by one link can reverse its sign. The [held and released charges](../row_15/other_end.md) provide no common mass order.
+
 **[Three appointment times suffice and two fail](../row_13/three_delays.md)** for a common delay lottery on all four low preparations. A positive centre and negative intermediate shell survive on the pooled neutral selection. [Holding the companion](../row_15/nine_meter.md) makes the total charges distinct. The neutral duration price is higher and its short-arc phase lower. [Electric readings alone](../row_15/nine_local.md) reverse the price ordering.
 
 **[Every fixed choice of nine holders](partition_charge.md)** can give both total charges throughout the four low lines. With equal priors, even all ten electric reports at one stop distinguish two preparations with probability below .929. [Frequencies on fresh copies](../row_15/local_band.md) can distinguish every preparation in this family.
@@ -20,7 +22,7 @@
 
 **[Apply a single electric impulse at count 52](relative_pulse.md)** to a known positive preparation. At 64 the change of relative squared radius has opposite signs on the compact launch and two separated controls. At this stop the impulse cannot change the chance of passing the outer occupancy test. Recording the central electric value removes sensitivity to the impulse sign.
 
-**Registered v4 · Partial locally for the prepared charge profile · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-14)
+**Registered v4 · Partial locally for the prepared charge profile · Expected ⚠️ · HOLD.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-14)
 
 **[A necessary control for a positive centre](neutral_centre.md)** uses the same compact outcome as the [duration comparison](../row_15/escape_price.md). At count 20 measuring and pooling the neutral sectors gives positive inner charge on both launch classes. Even mixing the four allowed charged layouts uniformly gives +1/6 e. Geometry alone can bias this particular selection.
 

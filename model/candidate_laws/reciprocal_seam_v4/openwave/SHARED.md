@@ -2,6 +2,10 @@
 
 14 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
 
+**[All nine mobile members enter the charge reading](row_14/mobile_charge.md).** The N preparation gives a positive central seat and a negative shell two links away. A [stationary mixed control](row_14/mobile_review.md) gives zero on the same charge inventory. The outer rim is positive and the wider core can reverse sign. This supports the profile part of 14. [Two actual crossing records](row_13/mobile_nine.md) and a [test for a split across the vacancy](row_13/singlet_cuts.md) support 13 on the same releases.
+
+**[Two sharp observations](row_04/sharp_history.md)** test travel after recording positions. The [duration price of reconnecting](row_15/nine_balance.md) and the [held-line control](row_15/other_end.md) distinguish a comparison on the whole apparatus from a mass ordering. The [inverse electric response](threshold_readout/inverse_field.md) distinguishes delay weights, with a [finite inverse at the measured beat](threshold_readout/beat_pole.md).
+
 **Keep registered v4 as the lead research candidate.** The observers can now distinguish an initial class after a split, weigh the response of a charged mode and reconstruct a conserved sweep comparison. Each reading has a control that limits its interpretation. A recorded split can lose information, a rest beat need not give the inertial mass and a conserved phase does not by itself measure work. The results below use the same registered law and preserve the booked gauge comparisons.
 
 **[A shared test of identity and free motion](row_04/two_colours.md)** starts with an unknown contact on two three-colour ports. [Nine preparations per pair](onset/two_charts.md) protect the private signal with no assumed transfer probability. Two additional launches read at the same age force coherent motion up to conjugation on the specified repeated apparatus. The [finite error control](onset/chart_margin.md) limits the inference to tested precision.

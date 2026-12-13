@@ -1,5 +1,7 @@
 # Row 13 · Do three tagged groups persist together?
 
+**[A moving median on a guide with one vacancy](mobile_nine.md)** keeps the three ordered charges and signs on a crossing. Both the [neutral and positive preparations](../row_14/mobile_charge.md) beat the same four-visit test for division into two three-colour groups. [Checking all spatial cuts](singlet_cuts.md) includes a fragment with no positive labels.
+
 **[Four lines below the independent split price](steady_floor.md) · Partial locally · Expected ⚠️ · HOLD.** All [four together](low_four.md) retain the three pair signs at every count. The [two lowest](steady_pair.md) give an even stronger contrast. [Two end reports](steady_end.md) exclude a recent neutral split. The [choice of dividing link](steady_bridge.md) changes the price. [Independent assessment and scope](REVIEW.md)
 
 **[Write the same three charges and signs twice](recorded_groups.md)**. Given a successful first record the same tag returns one sweep later with probability between 1/8 and 5/8. Shuffled trials give less than .080. [A phase at the last holder](group_pulse.md) also changes the later signal when the first bit stays unread. [Three appointments](three_delays.md) distinguish each charge class from independent colour mixtures and recover the inner profile.

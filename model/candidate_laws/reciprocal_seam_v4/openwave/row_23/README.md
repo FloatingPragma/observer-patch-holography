@@ -1,5 +1,7 @@
 # Row 23 · Does the measured interaction run with scale?
 
+**[Eight measured fluxes give an interaction comparison](../threshold_readout/inverse_field.md)** that changes with temporal weighting after removing local gains. On the positive release the direction changes with probe placement. [A resonance of the response](../threshold_readout/beat_pole.md) leaves the inferred inverse response finite.
+
 **Registered v4 · Open locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-23)
 
 **[A distance test with simultaneous hops](../threshold_readout/onset_test.md)** recovers every one of ten gradients. A planted change escapes the isolated hops. On the held nines [the first comparison is flat and the second separates wavelengths](../threshold_readout/nine_scale.md). [Align the two observers’ visits](../threshold_readout/reciprocal_clock.md) to remove a factor of three between directions. The [source action](../threshold_readout/cut_action.md) predicts the response at fixed bare strength.
