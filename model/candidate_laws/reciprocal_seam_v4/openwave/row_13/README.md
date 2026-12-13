@@ -1,5 +1,7 @@
 # Row 13 · Do three tagged groups persist together?
 
+**[Four lines below the independent split price](steady_floor.md) · Partial locally · Expected ⚠️ · HOLD.** All [four together](low_four.md) retain the three pair signs at every count. The [two lowest](steady_pair.md) give an even stronger contrast. [Two end reports](steady_end.md) exclude a recent neutral split. The [choice of dividing link](steady_bridge.md) changes the price. [Independent assessment and scope](REVIEW.md)
+
 **[Pay the switching work on both releases](cycle_work.md)**. At 1,220 sweeps the joined cumulative mean still beats all five independent divisions. At 1,240 it exceeds a stationary split even allowing the entire range of an active endpoint price. The electric change and net work have opposite signs in 46 of 100 blocks.
 
 **[A low price forces local change](stationary_tag.md)** even if all readings repeat at the end of each sweep. On the twelve holders, a visit cost below 3.482 requires a binary comparison to change by more than .00118. [A distinct conserved-price test](../row_15/turn_threshold.md) bounds how much of the same release would have to occupy the lowest turn to beat an isolated pair. A shared binding threshold remains open.
@@ -20,7 +22,7 @@
 
 **[Two delayed measurements reach across the guide](outer_delay.md)** but no linear combination of the first two returns and their phase quadratures transfers the isolated price to all twelve separated inputs. On the [same release with an electric pulse](../row_14/relative_pulse.md) two specified fragment controls respond with the opposite sign to a compact input.
 
-**Registered v4 · Partial locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-13)
+[Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-13)
 
 **[A terminal comparison tests the earlier colour history](history_sign.md)** with no successful layout selected. Two independent colour teams at any count through 76 give an even rate below .5512 after identical subsequent visits. The freely prepared signal gives 7/12. A [one-guide comparison](middle_sign.md) detects loss of coherence across the two-determinant question one sweep earlier. A mixture of older separations can imitate it. Remaining entangled while spatially separated is still possible.
 

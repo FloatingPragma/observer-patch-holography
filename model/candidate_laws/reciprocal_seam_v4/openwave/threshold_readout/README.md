@@ -1,5 +1,7 @@
 # When does a measured charge line first affect a probe?
 
+**[Forecast a collision from three rates](pair_vertex.md)** and test [what returns in the original charge order](pair_vertex_return.md). Comparing with [pure exchange and two single charges](pair_vertex_null.md) separates the electric effect from the frequency dependence present even without it.
+
 **[Double the available length](held_echo.md)**. The undriven return on twelve holders and the echo on six predict the first echo on twelve without fitting the long response. A changed pulse is resolved at the stated precision.
 
 **[Which transition can a charged probe see?](charged_onset_echo.md)** Two spatial patterns miss the lowest transition by symmetry. Changing both the driver and receiver restores it. The simultaneous response prices the complete circuit. The delayed response depends on the mobile charge.

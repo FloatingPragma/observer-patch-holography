@@ -4,6 +4,8 @@
 
 **Keep registered v4 as the lead research candidate.** The observers can now distinguish an initial class after a split, weigh the response of a charged mode and reconstruct a conserved sweep comparison. Each reading has a control that limits its interpretation. A recorded split can lose information, a rest beat need not give the inertial mass and a conserved phase does not by itself measure work. The results below use the same registered law and preserve the booked gauge comparisons.
 
+**[A conserved comparison on the same ten holders](row_13/steady_floor.md)** gives four lines below every independent neutral determinant division. All [four retain three pair answers](row_13/low_four.md). On the two lowest, [one observer's clock](row_15/one_receiver.md) predicts the [charge and sign records](row_14/steady_charge.md). Both charge classes occur on every line. The [price of changing the contact](row_13/steady_bridge.md) prevents a direct identification with work of dissociation. On a separate guide [three moving reports stay close](row_04/triple_walls.md).
+
 **[The 8,000-count work comparison](row_13/cycle_work.md)** tests whether paying the net cost of changing active contacts restores the apparent advantage of the joined preparation. The electric change and net work disagree even in sign on 46 of 100 blocks. The measured correction on both the joined and independent runs leaves the price reversal between sweeps 1,220 and 1,240.
 
 ## Can the same comparison price motion and separation?

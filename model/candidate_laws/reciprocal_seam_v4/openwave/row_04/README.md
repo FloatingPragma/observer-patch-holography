@@ -1,5 +1,7 @@
 # Row 04 · Does a released excitation persist under registered v4?
 
+**[Three signals reflect together](triple_walls.md)** on a prepared 48-holder guide. At any chosen count their span is at most six links with probability above .99284. At 800 counts they are also beyond their launch region with probability .94070, against .02857 on the changed contact.
+
 **[Persistence allows change between counts](../row_13/stationary_tag.md)**. On the separate signed-ten release a low visit cost forces such a change. A parked link shows it directly even though its charge probabilities agree. This does not extend the travelling-pair proof to the composite.
 
 **[One repeated comparison](../row_13/double_port.md)** excludes complete support on the specified two-fragment alternatives at every count after a [single extra preparation pass](../row_13/one_filter.md). This is a separate distributed release on twelve holders. The moving-pair result and its scope are unchanged.

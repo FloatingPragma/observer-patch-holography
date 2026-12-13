@@ -14,6 +14,8 @@
 
 **Reciprocal Seam v4 is the lead research candidate.** [Reciprocal Seam (v3)](../reciprocal_seam/README.md) remains the active reference for the papers, websites and published experimental results.
 
+**[Four collective motions beat the independent split price](openwave/row_13/steady_floor.md)** on ten occupied holders. Every combination retains [three simultaneous pair signals](openwave/row_13/low_four.md). An [endpoint clock](openwave/row_15/one_receiver.md) predicts a later charge comparison on the two lowest lines. [Row 13 has a partial forecast](openwave/row_13/REVIEW.md). The labels still do not separate two persistent species.
+
 ## Current research
 
 **[What can the observers predict after a split?](openwave/row_13/bridge_cost.md)** Two early electric readings predict charge transfer and the extra cost of the next exchange on a prepared pair. [The isolated control](openwave/row_15/fragment_branch.md) shows why a conserved cost alone cannot set the clock. [At a separate collision](openwave/threshold_readout/charge_detuning.md) the local price agrees at two probe settings despite a large change of transmission.
