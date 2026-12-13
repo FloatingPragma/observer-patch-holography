@@ -26,6 +26,8 @@ Each interval allows 10⁻⁶ absolute error per specified expectation. These ar
 
 ## Replay from RER
 
+The 44 simultaneous controls each have two eigenvalues within 10⁻¹² of zero. Different solvers can select different directions in this pair. The [integer directions](simultaneous.json) come from replaying the [six inputs](reports.json) with [the selection rule](PROOF.md) on macOS. They reproduce every published interval. For each control the reader checks the two eigenvalues and the gap to the third. It checks both the norm error and the projection outside the pair against the rounding allowance √16 × 0.5 × 10⁻⁵. It then computes all weights and bounds from the reports and the chosen direction. The other 95 settings, including the fixed detector, use a fresh fit.
+
 Omit `--archive` to check the deposited geometry alone.
 
 ~~~sh
