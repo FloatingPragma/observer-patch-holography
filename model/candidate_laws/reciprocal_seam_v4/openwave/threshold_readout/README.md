@@ -1,5 +1,9 @@
 # When does a measured charge line first affect a probe?
 
+**[Double the available length](held_echo.md)**. The undriven return on twelve holders and the echo on six predict the first echo on twelve without fitting the long response. A changed pulse is resolved at the stated precision.
+
+**[Which transition can a charged probe see?](charged_onset_echo.md)** Two spatial patterns miss the lowest transition by symmetry. Changing both the driver and receiver restores it. The simultaneous response prices the complete circuit. The delayed response depends on the mobile charge.
+
 **[Measure transfer at both ends](transfer_scale.md)** to select two disjoint bands. [Compare the two outgoing orders coherently](band_control.md) to separate the registered exchange from a changed contact with a single receiver. A loaded guide can change an apparent width even when the contact law stays fixed.
 
 **[Measure the interaction at the encounter](charge_detuning.md)**. With one biased cut the local electric and exchange readings resolve a 25% change confined to contact even when the final order probability moves by less than .00002. The [balanced control](connected_scale.md) shows a large change of order at fixed strength.

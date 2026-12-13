@@ -1,5 +1,15 @@
 # Row 15 · Can the two nines be weighed separately?
 
+**[One electric reading](switch_pair.md)** predicts the net change over three switches on two matched triples. On the [twelve-holder release](switch_signed.md) the sign of a neighbouring exchange can reverse the inference. Net work over the cycle differs from the sum of the visit costs and from the generator of the sweep.
+
+**[What happens when we disconnect two copies?](bridge_path.md)** On six holders the generator obtained by continuously scaling all visits and then withdrawing the bridge assigns a difference of π per sweep to two isolated preparations with identical local statistics. No additive price can do this. [Three shorter delays](history_bridge.md) recover every isolated sum. Carrying those prices through the join fails on a different input.
+
+**[A coherent bridge test](joined_action.md)** recovers the difference between isolated and joined means once the calibration is fixed. [First-sweep local readings](local_join.md) fail even with every conserved joined mean. [Near a coincidence](resonant_bridge.md) a weak bridge can mix lines one whole turn apart.
+
+**[On the signed ten](fragment_flow.md)** the lowest pair price on the isolated six-plus-six division is 3.473363 under continuous scaling. [Three measured rates](turn_threshold.md) restrict the price of the released packet. Beating that independent control across the whole family would require [whole-turn coincidences within both reflection signs](turn_mirror.md). The experiment leaves the coincidences open.
+
+**[Subtract the measured work through 2,000 sweeps](../row_13/cycle_work.md)**. Comparing both guides on that convention still gives a reversal between the 1,220 and 1,240 checkpoints. This rules out a particular way of recovering a binding price.
+
 **[A second reading of the same port](packet_width.md)** forces a spread of sweep phases on every input in four released families. [One complete sweep](clock_alias.md) can hide more than a factor of four in the measured visit cost. Comparing a single visit instead distinguishes the releases. Over [2,000 sweeps](../row_13/late_cost.md) the two conserved comparisons persist while the cumulative visit cost rises past that of independent fragments.
 
 **[Four shorter delays](count_energy.md)** and balanced relative clock origins recover an additive sweep price for all 14,400 isolated mode pairs under the specified calibration. Reproducing two of those means on the joined guide requires occupied width greater than 2π + .47 radians. The comparison does not yet isolate either body's rest energy.

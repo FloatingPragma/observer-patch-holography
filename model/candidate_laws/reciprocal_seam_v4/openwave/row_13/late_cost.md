@@ -4,6 +4,8 @@
 
 [Calculation](late_cost.py) · [Block readings](late_cost.json) · [Bounds](test_late_cost.py) · [Uninterrupted independent controls](continuous_split.md)
 
+**[Does subtracting work change the crossover?](cycle_work.md)** The same two checkpoints bracket the reversal after subtracting or adding the net work on both guides.
+
 ## Read the actual visits on fresh copies
 
 Keep the same twelve holders from 1557806156 to 1557806862, electric writes, zero exterior, parked faces and continuing records, including waits. This is a simulated follow-up on the path from release `20261203-electric-seams-v1`, Level 202 radius 7,904, manifest SHA-256 `c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac`. The [single-sweep control](../row_15/clock_alias.md#what-happens-to-the-price-later) motivated the choice of input and long exposure. The checkpoints are exploratory.
