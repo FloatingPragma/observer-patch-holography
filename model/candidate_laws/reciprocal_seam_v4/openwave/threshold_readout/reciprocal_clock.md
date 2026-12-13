@@ -53,6 +53,23 @@ Let x be the transformed ray just before A. If BA x = λx, symmetry and unitarit
 
 The [checks](test_reciprocal_clock.py) cover every cut, four starts and delays 1 through 24, including all first arrivals. The first twenty delays agree with the stored finite-phase response within 2 × 10⁻⁹ in numerical replay. For a target error of 10⁻⁵ per phase-conditioned mean including apparatus, the reconstruction weights add at most .000186 to each slope. A further launch norm error of 3 × 10⁻⁷ costs at most .000044 by ‖F‖ ≤ 6 and unitarity, at fixed gates. Exact reciprocity concerns the simple stationary lines.
 
+## Can a continuous oscillator predict the intervening counts?
+
+The [positive oscillator interpolation](cut_action.md#why-a-negative-coefficient-does-not-decide-the-law) reproduces the aligned sweep readings. Test an extra hypothesis. Suppose a native count always corresponds to the same oscillator interval τ, one quarter of a sweep, with the same impulse, gain and terminal reader at every offset. Require linear time-independent dynamics with no switching. Keep each undriven control matched to its driven copy.
+
+On P, holders 1557806144 and 1557804672 phase and read their own cut 1. Its first active visit begins after count one. A pulse immediately before that visit changes the next reading. A pulse one count earlier gives no change at the first stop because the intervening visit commutes with the cut. The [record](nine_scale.json) gives
+
+    K₁₁(0,1) = 0,       K₁₁(1,1) = K₁₁(0,2) = 4.014485078.
+
+Use absolute tolerance .000025 per slope including calibration, as in the [positive kinetic test](positive_action.md). These comparisons were selected after inspecting the simulated slopes.
+
+* **Two origins, one elapsed count.** Any time-independent linear response predicts the same slope at both starts. Subtracting the matched undriven trajectory cancels the initial oscillator amplitudes. Thus the larger mismatch is at least 4.014485078/2 − .000025 > 2.00721. On N, cut 2 gives 3.108004969 and zero for starts zero and one, giving a mismatch above 1.55397. This argument allows arbitrary frequencies and either sign of kinetic weight.
+* **One origin, two stops.** Use only the pulse at start zero on P. For positive unit-mass oscillators with the same real coupling for drive and readout, the self response at elapsed time t is Σ bₘ² sin(Ωₘt)/Ωₘ. If 0 ≤ Ωₘτ ≤ π for every term, then |K(2τ)| ≤ 2K(τ) by the double-angle identity, including the zero-frequency limit. The specified positive lift has Ωₘτ < π/2. At least one mismatch exceeds 1.33813 since the two recorded slopes violate this inequality by 4.014485078 before errors, and each unit of worst error changes the comparison by at most three. Higher frequencies can evade this one-origin bound.
+
+For example, choose Ωₘτ = π/3 and 4π/3 with equal bₘ²/Ωₘ = 4.014485078/√3. The first sines cancel and the second add. These two positive oscillators exactly match the two stops from origin zero, but fail at origin one. The example was built for these two readings.
+
+These tests rule out the extension under the added timing and instrument assumptions. They leave the aligned action intact. Changing the coupling at each visit or assigning unequal elapsed times need not obey either comparison.
+
 ~~~sh
 p=model.candidate_laws.reciprocal_seam_v4.openwave.threshold_readout
 .venv/bin/python -B -W error -m pytest -q -p no:cacheprovider -o consider_namespace_packages=true --pyargs "$p.test_reciprocal_clock"

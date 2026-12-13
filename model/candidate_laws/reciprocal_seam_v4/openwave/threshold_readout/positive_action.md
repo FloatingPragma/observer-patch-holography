@@ -43,3 +43,18 @@ p=model.candidate_laws.reciprocal_seam_v4.openwave.threshold_readout
 .venv/bin/python -B -W error -m "$p.positive_action"
 .venv/bin/python -B -W error -m pytest -q -p no:cacheprovider -o consider_namespace_packages=true --pyargs "$p.test_positive_action"
 ~~~
+
+## How much negative sampled weight is necessary?
+
+Use the same unscaled profile b for both pulse and readout. For a stable oscillator sum let x = 2 cos Ω and let μ be its signed weight in the first return. The scalar response at lag ℓ is the integral of pℓ(x) against μ, where p₁ = 1, p₂ = x and pℓ₊₁ = x pℓ − pℓ₋₁. Write M₊ and M₋ for the positive and absolute negative contributions. The measured first return fixes M₊−M₋.
+
+The five-lag scores integrate (x−1)⁴ on P and x²(2x−3)² on N. On [−2,2] these lie between zero and 81 or 196 respectively. Thus a negative score of magnitude q requires M₋ ≥ q divided by that maximum. If the first return is at most h, the negative fraction is at least M₋/(h+2M₋). Carrying the same mean errors through both readings gives
+
+| Profile | First return upper bound | M₋ exceeds | Negative fraction exceeds |
+|---|---:|---:|---:|
+| P even, two cuts | 4.20365 | 0.0501 | 1.16% |
+| N either array, broad weights above | 40.25467 | 0.1150 | 0.28% |
+
+In a positive continuous interpolation by independent undamped unit-mass oscillators with instantaneous reciprocal coupling, a mode of projected coupling g contributes g² sin Ω / Ω to that first return. Time here is in aligned sampling intervals. Every negative contribution requires Ω > π. There |sin Ω| ≤ min(Ω−π,1), so |sin Ω|/Ω ≤ 1/(π+1). Hence the sum of g² above π must exceed **0.207 on P even** and **0.476 on either N array** in this normalization. These bounds concern the oscillator interpolation. They identify no physical frequency in seconds.
+
+The finite comparisons alone impose no fixed extra distance above π without a coupling budget. For L measured lags choose L distinct angles immediately below π. Their pℓ values form an invertible polynomial evaluation matrix. Solve for the L signed weights matching the reports. Any negative weight can use the reflected angle 2π−Ω and positive squared coupling instead. For symmetric matrix reports split each weight into its positive and negative spectral parts. As the angles crowd together the required couplings can grow without bound.

@@ -4,6 +4,8 @@
 
 **[A distance test with simultaneous hops](../threshold_readout/onset_test.md)** recovers every one of ten gradients. A planted change escapes the isolated hops. On the held nines [the first comparison is flat and the second separates wavelengths](../threshold_readout/nine_scale.md). [Align the two observers’ visits](../threshold_readout/reciprocal_clock.md) to remove a factor of three between directions. The [source action](../threshold_readout/cut_action.md) predicts the response at fixed bare strength.
 
+**[Probe just one cut](../threshold_readout/one_cut.md)**. Two neighbours detect the first failure of the stable positive discrete action after thirteen sweep readings on the held positive preparation and twenty-three on the neutral one. A continuous interpolation still reproduces the sampled readings.
+
 **[Measure a charged encounter](../threshold_readout/pair_vertex.md)**. At fixed spatial transfer, [changing the temporal frequency](../threshold_readout/pair_vertex_return.md) changes the pair return. [A pure exchange control](../threshold_readout/pair_vertex_null.md) also varies. Separate charge gradients predict the difference, with the physical onset still open.
 
 **[Two mixtures with identical passive charge rates](../row_15/local_band.md)** at the centre give opposite signs for its response to reversing a phase pulse. A second holder distinguishes those mixtures without changing the interaction. This limits inference of a coupling from that local response.
