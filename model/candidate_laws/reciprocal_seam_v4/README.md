@@ -10,6 +10,10 @@
 
 **Repair strict disagreements. Preserve equally valid alternatives coherently. Record what observers actually distinguish.**
 
+**[What action follows from the source?](research/observer_clock/ACTION.md)** The finite exchange action predicts the three-holder response. Two field preparations recover all 27 local face weights on Level 1. In a [sequential test](research/observer_clock/RECEIVER.md), observer 0 can tell which of three holders received a charge by comparing one electric reading with observer 3. A joint matter and geometry action remains open.
+
+**[What can the existing clocks measure?](research/observer_clock/README.md)** Two-way returns recover range on the tested trees. The [two strict openings](research/observer_clock/GROUPS.md) retain the original charge class and three connected triples in fewer than 37.7% of trials after two counts, even allowing all internal colours and phases on these placements.
+
 **[When can motion start?](research/repair_geometry/README.md)** The primary decision is inherited. Letting a neutral upper move into a vacancy before the next decision can prevent an opening. The timing test covers every enrolled contact on Levels 1–4. A [charged probe](research/repair_geometry/SIGNALS.md) detects a collective sign even after the original pairs change. The same sign can survive separation.
 
 **[Which repair products end up together?](research/common_source/README.md)** Either end pairing of two strict repairs can explain a positive neutral centre without selecting one symmetry outcome. The middle pairing reverses the sign. With space at both ends even a split group can later pass the original test. The Level 1 calibration predicts the Level 3 timing response while the mass reference remains open.

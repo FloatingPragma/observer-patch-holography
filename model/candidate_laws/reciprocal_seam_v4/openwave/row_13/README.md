@@ -27,3 +27,7 @@ A [separate bound](../../research/common_source/escape.json) dispenses with the 
 Ask whether a lower returns to its holder after probing two colour sites drawn at random. For the [six-colour singlet](../../research/repair_geometry/SIGNALS.md#six-colours-without-tracking-the-original-three-pairs) the mean odd probability is 3/5 for every wait under registered exchange. The detector translates this into .601803 return probability on the selected path. Even two independent singlets give that reading.
 
 Compare one against three equal-price contacts on an earlier colour pair before the probe. A mixture of two independent determinant triples gives zero difference. Both prepared classes give a nonzero difference across the twenty triples of colour ranks at release counts 2, 4, 8, 16 and 37. The split control gives zero at count two and a signal from count four. This identifies collective coherence after the original tags become unreliable. It leaves the charge-carrying body's persistence below breakup unproved.
+
+## What if the companion can change places?
+
+[Exhausting the connected partitions](../../research/observer_clock/GROUPS.md) leaves the first two counts unchanged on both strict layouts. An independent check across 5,832 basis inputs confirms the ceiling below .377 for retaining the original charge and three triples. The [one-bit detector](../../research/observer_clock/CHANGE.md) preserves much more of the interference. That distinction prevents mistaking a persisting sign for a bound group.

@@ -36,3 +36,7 @@ Two [boundary sign means](../../research/common_source/tags.json) add to −1/9 
 In a connected nine on a tree, the strict edge inside the nine must join adjacent triples. This leaves an end for the companion. [Both archived layouts](../../research/repair_geometry/SIGNALS.md#what-geometry-selects) contain the same two openings and put the companion beside A. An equal left and right mixture is unnecessary to read the sum of the outer charge and is not established by the camera.
 
 On isolated fresh releases with the six original colour labels, owner 1553016904 reads +1/3 e at count two. At count 37 the mean is −.07162 or −.03337 e according to the layout. Even the mean weighted by continued neutrality reverses. The camera supplies an initial radial comparison. Tracking an identified moving body and measuring its mass remain open.
+
+## What if the centre can move?
+
+[Calibrated round trips](../../research/observer_clock/GROUPS.md#what-moving-the-reference-changes) recover the radii used by the camera. At count 37, allowing every compatible companion and every tied centre gives a neutral central contribution between −.06867 e and +.05469 e on I and between −.02238 e and +.02083 e on II. Failed identifications contribute zero. These records leave the sign unresolved under this broader identification. An extra marker can change the profile, so we use separate calibration copies.

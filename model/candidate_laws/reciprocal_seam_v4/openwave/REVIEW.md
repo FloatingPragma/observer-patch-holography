@@ -38,3 +38,7 @@ From RER use the research environment. Omit `--mounted` to use deposited data on
     g=model/candidate_laws/reciprocal_seam_v4/research
     .venv/bin/python -B -m pytest -q -W error -o consider_namespace_packages=true "$g/group_records" "$g/scale"
     .venv/bin/python -B -m model evaluate --check
+
+## Shared calibration on 13 December
+
+[Source-derived actions](../research/observer_clock/ACTION.md) predict the reduced coherent release and the inherited field step on their respective domains. The [remote readout](../research/observer_clock/RECEIVER.md) connects them by a stopped electric measurement. The [charge and triple bound](../research/observer_clock/GROUPS.md) and [Level 3 response rank](../research/observer_clock/VISITOR.md) explain why the measured lines and retained signs cannot settle binding or running. Grades and forecasts are unchanged.

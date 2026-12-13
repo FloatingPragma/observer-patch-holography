@@ -1,0 +1,110 @@
+# What action follows from the source?
+
+13 December 2026 · [Registered v4](../../SPEC.md) · [Parent field step](../../../reciprocal_seam/SPEC.md#electric-seams) · [Clock and range](README.md) · [The two strict pairs](GROUPS.md)
+
+**The source determines finite variational descriptions of two existing comparisons.** A reduced quantum field on three holders predicts the private signal and the charge probe. The inherited field step gives a local discrete action for the measured electric readings. The two experiments use different domains. A common, responsive spacetime volume with the same matter source remains to be reconstructed.
+
+For an observer, an effective action is useful if a preparation and a clock predict further readings. Two observers may use different origins, signs and variables. Require that corresponding experiments give the same probabilities on their shared records. Fix the allowable field variables, variation, normalization, boundary data and order of approximation before asking about uniqueness.
+
+## 1. The coherent action from the material service
+
+The initial registered strict write, collar and preparation supply input amplitudes. An immutable outcome selects the appropriate branch. Sum amplitudes only over alternatives that the records leave indistinguishable. The following action describes **release**. It makes no assertion that the irreversible journal and selection of a preparation are unitary.
+
+In one matched comparison let M be the active contacts, Sₑ the full [exchange with its electric write](../../dynamics.py), and ψ the coherent alternatives on the selected tree. Use a parameter τ from zero to one within the specified exponential. It is a way of evaluating that comparison. It supplies no sub-tick clock. In action units of the evolution, take
+
+    L_M = (i/2)(ψ†∂τψ − ∂τψ†ψ)
+          − h/(2κ) Σₑ ‖Eₑψ‖² − (g/2) Σₑ∈M ‖(I−Sₑ)ψ‖².
+
+Here h = 1/3, κ = 18, g = π/4. They come from the [declarations](../../SPEC.md#the-local-comparison). Since Sₑ is a self-adjoint involution, (I−Sₑ)² = 2(I−Sₑ). Varying ψ† with endpoint variations zero gives i∂τψ = H_M ψ. The registered product of exponentials follows by composing these intervals. No energy or position reading sets a coefficient. The action depends explicitly on the sequence M. Its existence does **not** remove [work at switches](../../SPEC.md#switching-contacts).
+
+### Eliminate all but three amplitudes
+
+Use owners 0, 16, 12 in that spatial order. Fix the electric readings fₑ and initial marker position j₀. The marker differs in charge by Δ from two spectators of equal charge. Keep their exchange parity σ = ±1, fixed by the preparation. In each marker location j the electric reading is forced by conservation on the fixed tree. For the component Aₑ on the first endpoint's side of a cut,
+
+    Eₑ(j) = fₑ + Δ [1(j∈Aₑ) − 1(j₀∈Aₑ)].
+
+Write zⱼ for the three location amplitudes with spectator order taken along the path. A marker crossing does not reverse that order. On active contact a–b with remaining holder c, the potential and exchange part subtracted from the time term is exactly
+
+    h/(2κ) Σⱼ |zⱼ|² Σₑ Eₑ(j)² + g |zₐ−z_b|² + g(1−σ) |z_c|².
+
+The first term includes idle links. The second is the cost of the difference on the active pair. The last term is forced because the two spectators exchange when the marker is outside. It vanishes for identical spectators. Thus the answer on the location field depends on which alternatives can interfere.
+
+[Source calculation](matter.py) · [All records](matter.json). No terminal readings enter. The check maps the reduced variables back to ordered labels with their link values and verifies H_full V = V H_reduced separately on each contact. It compares all three starting positions for the private tag, the two parities and the two reversed-gap preparations, at seven stops, including the complex relative amplitudes. Each launch fixes its own boundary. These are trials of the tree service and allow fixed divergence offsets. They need not be balanced solutions on the entire sphere.
+
+| Probability at 16 after 37 counts, starting there | Source prediction | Remove the spectator term | Remove idle phase |
+|---|---:|---:|---:|
+| Even | .097799 | .097799 | .228744 |
+| Odd | .923285 | .097799 | .814301 |
+
+This gives an exact finite quantum action for a tested sector. A relativistic local quantum field theory on reconstructed 3+1 dimensional regions requires further identifications. The [conditional field action](../../../../../paper/deriving_the_particle_zoo_from_observer_consistency.tex#L546) specifies some of them, including the spin and statistics, scalar representation and operator cutoff. The [twelve-current test](../../GAUGE.md) on the booked code stays intact. The current algebra alone leaves the coefficients of the spacetime field theory open.
+
+## 2. A discrete field action and its independent recovery
+
+Use the source-free update of the parent on its area-weighted chart. Let C be oriented seam by face incidence, A the diagonal of face areas and D the owner divergence. The recorded E has opposite signs at the two ends. Between kicks,
+
+    Bₙ₊₁ = Bₙ − h A⁻¹ Cᵀ Eₙ
+    Eₙ₊₁ = Eₙ + h C Bₙ₊₁.
+
+There are two useful choices of variables. Define q₀ = 0 and qₙ₊₁−qₙ = h Bₙ₊₁, so Eₙ = E₀+Cqₙ. The local action per interval
+
+    L(qₙ,qₙ₊₁) = (qₙ₊₁−qₙ)ᵀ A (qₙ₊₁−qₙ)/(2h) − h ‖E₀+Cqₙ‖²/2
+
+gives the first equation by varying qₙ at each interior count. The second is the definition of q. This retains face information even if C has a null direction.
+
+To predict just the electric records, subtract successive updates and eliminate B. In a normalization with unit kinetic coefficient one can use
+
+    K = h² C A⁻¹ Cᵀ
+    L(Eₙ,Eₙ₊₁) = ‖Eₙ₊₁−Eₙ‖²/2 − Eₙᵀ K Eₙ/2
+    Eₙ₊₁ = 2Eₙ − Eₙ₋₁ − K Eₙ.
+
+The last line is the stationarity equation for the summed action. [Lean variation](Records.lean). Require compatible initial records, in particular E₁−E₀ in the image of C. Then D C = 0 preserves the initial charges. The electric description discards unobservable face components. The quadratic function here is a predictor of successive electric records. Its normalization is no absolute energy calibration.
+
+### Could the observers recover it?
+
+Use the verified complete Level 1 chart of observer 0, 80 owners and 105 enrolled links. Give the observers access to signed local records and let them compare those records. Launch unit electric differences on chosen links with fixed compensating endpoint charges, zero initial face difference and no subsequent current. All 105 readings of E₀−E₁ give one column of K. The experiment supplies these interventions. It does not require a single observer with simultaneous access to every link.
+
+In the class of symmetric positive semidefinite K with image in ker D and the given kinetic normalization, rank is at most 105−80+1 = 26. Use the 26 links outside a breadth-first spanning tree. Stack the measured columns as Y and take their corresponding rows W. The [exact computation](action.py) finds W invertible. Hence rank is 26. The other columns are linear combinations of Y. Symmetry fixes their coefficients, so
+
+    K = Y W⁻¹ Yᵀ.
+
+With fewer than 26 independent input vectors there is a nonzero circulation u orthogonal to all of them. Adding a small positive multiple of uuᵀ leaves those readings unchanged. The [control](action.json) omits column 93 and changes its own diagonal by 1/100 with all other training columns unchanged. The minimum is within that broad class. With the face incidence supplied, [two divergence-free probes](WEIGHTS.md) determine all 27 independent weights. One suffices when their ratios are supplied. Both reconstructions give the same K.
+
+The reconstruction used no later readings. It predicted all 79 other one-step experiments and 15 further counts of a face pulse from the first two electric readings. That is **9,870 scalar comparisons** by rational arithmetic, including observer 0 at seam 0–3. Reversing alternate sign conventions gives the conjugate K and the same corresponding readings. The [independent Collider check](collider.py) regenerated the Level 1 wiring, aligned the signed seams and reproduced all 105 impulse columns. Its largest later pulse error was below 2 × 10⁻¹⁵. This is a simulation agreement on the supplied chart and calendar.
+
+## 3. Can the same source drive both?
+
+The diagnostic for a proposed sharp change J is
+
+    Jᵀ K J = h² ‖A⁻¹/² Cᵀ J‖².
+
+Apply the transfer before one field step instead of after. Subtract the after case. The difference is −KJ in E and −h A⁻¹ CᵀJ in B. These expressions follow by substituting the same source into the two updates. They identify exactly when the order is detectable on these variables. A true bridge supports no circulating current, since summing D over one side leaves only the bridge. Its row of C vanishes and a transfer solely there drives no transverse difference. Its electric price is still present. Parking other contacts to select a tree does not imply that its edges are bridges of the complete chart.
+
+On Level 1 both 0–16 and 16–12 are true bridges. The material exchange can move a measured charge on them while *every* free face response to that increment is zero. One can leave the other field modes to evolve independently on this restricted support. Merely adding the two actions and counting their electric terms both as physical energy is unjustified. The [earlier price test](../../../reciprocal_seam/openwave/row_23/closed_price/README.md) and [nonbridge incident control](../../../reciprocal_seam/openwave/row_23/crossed_price/INCIDENT.md) apply to booked services. A combined unbooked operation on a circuit must account for independent flux histories, interaction order and detector access.
+
+On [80 of 103 small-sphere paths](RECEIVER.md) the two relative responses are independent. On 11–10–13 a detector on 0–3 reads out three different charge positions without being given a position. The [Level 3 visitor](VISITOR.md) instead moves on two true bridges. Its three frequency differences follow from the same reduced action, with zero sensitivity to the transverse response at fixed electric coefficient.
+
+## 4. What a spacetime action would require
+
+One possible endpoint is a **single effective action** with a material and gauge part depending on a reconstructed metric, and a geometric part on the same region. The two parts must use the same stress, units and volume. A separate action per observer need only be another representation where their comparisons agree.
+
+The [OPH regional theorem](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1159) needs ten directions in a common local frame, entropy response s, area response a and independently measured stress T on the same regions. It bounds the components of G + Λg − (2π/η)T in terms of the errors in the three comparisons. The [Lean bound and limit](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean#L175) require the corresponding refinement control to pass to zero error. Here G denotes the Einstein tensor and η the entropy per physical area in the theorem's units.
+
+If those premises hold, and one restricts to the [Einstein–Hilbert form](https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S4.html) with the usual stress variation and fixed boundary data, the compatible bulk term is
+
+    S_geometry = η/(4π) ∫ (R − 2Λ) √(−det g) d⁴x.
+
+Indeed the coefficient multiplying G+Λg in its variation is η/(4π), while the material term contributes −T/2. The curvature and volume terms play different roles. The scalar volume term alone cannot give a general tidal response. The formula is conditional. The regional equation does not select all higher-order terms or boundary contributions. No sphere step h or action convention κ fixes η by itself.
+
+**Two checks against overinterpreting the source.** Adding a constant .17 per holder to the released generator multiplies every three-holder amplitude by exp(−.51 i n) after n matched counts. The calculation checks this directly. No address or interference probability at a common count changes. This is a fixed-support comparison. In a varying geometry an independently identified volume term can change the predictions. Even at the tensor level, replacing T by T+c g and Λ by Λ+(2π/η)c leaves the same residual. [Scalar identity](Records.lean). Fix the stress reference and measure a volume or area response before separating those terms. The [realized-history example](../../../../../Lean/Variational/RealizedHistoryLegendreNoGo.lean#L329) gives a separate caution about inferring an extension of an action solely from observed histories.
+
+The next discriminating test on this law is a calibrated change of source with a shared, independently surveyed clock and range response. Hold the preparation clock and the response instrument fixed, account for the field and switching work and test whether the *same* inferred stress predicts a held geometry comparison. The present fixed tree and face chart by themselves supply no measurement of responsive proper volume. The [existing source audit](../../../reciprocal_seam/openwave/row_26/NEWTON_GEM_AUDIT.md) states the missing calibration.
+
+## Replay
+
+Use the [same release, digests and environment](README.md#units-and-replay). The Collider command uses the sibling repository's `science/sphere_light` code and Node. Run from RER.
+
+    m=model.candidate_laws.reciprocal_seam_v4.research.observer_clock
+    for r in action weights matter joint receiver visitor; do
+      .venv/bin/python -B -m "$m.$r" --mounted
+    done
+    .venv/bin/python -B -m "$m.collider"

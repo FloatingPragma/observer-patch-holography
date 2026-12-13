@@ -15,3 +15,7 @@ A scale-dependent detector gain alone does not establish an intrinsic running co
 ## An interaction control
 
 On [three holders](../../research/repair_geometry/SIGNALS.md#what-the-lower-detects), changing the parity of two electrically identical spectators changes a lower's return at count 37 from .097799 to .923285. Reversing the detunings exchanges those readings. On a sharp launch omitting the [idle electric phase](../../research/repair_geometry/README.md#contact-order-and-local-clock-exposure) changes the count-16 return by .02531. Both effects occur at fixed coupling. A scale test must distinguish them from an intrinsic change.
+
+## Which settings actually probe the field?
+
+The [Level 3 action check](../../research/observer_clock/VISITOR.md) recovers the three visitor lines with no new rate. The two freely active links are bridges. Both have zero transverse response. Two nearby contact probes give independent field responses. On [80 of 103 paths](../../research/observer_clock/RECEIVER.md) the two responses are independent. This distinguishes suitable probe placements from repeated measurements of one response. It leaves the intrinsic scale dependence and its onset open.
