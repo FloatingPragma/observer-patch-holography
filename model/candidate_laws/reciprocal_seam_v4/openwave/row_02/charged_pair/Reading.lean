@@ -1,0 +1,173 @@
+import Init
+
+/-!
+Algebra used by the charged-pair detector. The preparations, isolation,
+clock matching and the extrapolation hypothesis are separate inputs.
+-/
+namespace ReciprocalSeam.ChargedPair
+open Lean.Grind
+variable {F : Type} [CommRing F]
+
+/-- At the two launch phases the two sign differences give the real
+    and imaginary parts of a times conjugate b. The probabilities each
+    have denominator four. Other outcomes score zero. -/
+theorem signs (x y u v : F) :
+    ((x+u)^2 + (y+v)^2) - ((x-u)^2 + (y-v)^2) = 4*(x*u + y*v) ∧
+    ((x-v)^2 + (y+u)^2) - ((x+v)^2 + (y-u)^2) = 4*(y*u - x*v) := by
+  constructor <;> grind
+
+/-- An equal unit phase multiplying both alternatives leaves both
+    detector quadratures unchanged, for any pair of input amplitudes. -/
+theorem common_phase (x y u v a b : F) (unit : a^2 + b^2 = 1) :
+    let X := a*x-b*y
+    let Y := b*x+a*y
+    let U := a*u-b*v
+    let V := b*u+a*v
+    X*U + Y*V = x*u + y*v ∧ Y*U - X*V = y*u - x*v := by
+  dsimp
+  constructor <;> grind
+
+/-- On a quadratic branch the two opposite launches recover four times
+    the rest intercept even with an unknown linear drift. -/
+theorem moving_intercept (e d a k : F) :
+    let price := fun p => e+d*p+a*p^2
+    let current := fun p => d+2*a*p
+    2*(price k + price (-k)) - k*(current k-current (-k)) = 4*e := by
+  dsimp
+  grind
+
+/-- Consequences of the square-root hypothesis at k and 2k.
+    A and B stand for the squared ratios of kick to differential speed.
+    The empirical test uses positive mass and speed on the short branch. -/
+theorem two_currents (m invSpeedSq k A B : F)
+    (first : A = m^2 + k^2*invSpeedSq)
+    (second : B = m^2 + (2*k)^2*invSpeedSq) :
+    4*A-B = 3*m^2 ∧ B-A = 3*k^2*invSpeedSq := by
+  rw [first, second]
+  constructor <;> grind
+
+/-- Strict odd input. The first right charge probability is half the
+squared norm of (c, (r+1)t), with t² equal to the transfer rate. -/
+theorem first_charge (c r t : F) (unit : c^2 + (1+r^2)*t^2 = 1) :
+    c^2 + ((r+1)*t)^2 = 1 + 2*r*t^2 := by
+  grind
+
+/-- At rest the two lines have equal weight in the strict source.
+For b=c+i r t and imaginary hop i t, the rest block has top
+row (b²+t², -2 r t²) up to the sign of the even port. -/
+theorem even_port (c r t : F) (unit : c^2 + (1+r^2)*t^2 = 1) :
+    (c^2-(r*t)^2+t^2) = 1-2*r^2*t^2 ∧
+    (2*r*t^2)^2 + (2*c*r*t)^2 = 1-(1-2*r^2*t^2)^2 := by
+  constructor <;> grind
+
+/-- Squared sine from the trace, with inverse curvature m. The
+right side is nonnegative over the reals for every electric field. -/
+theorem floor_certificate (p r m c : F) (unit : c^2 + (1+r^2)*p = 1)
+    (curve : (m*p)^2 = 1-(1-2*r^2*p)^2) :
+    p^2*(m^2-(2*r)^2) = p*(2*r*c)^2 := by
+  grind
+
+/-- Only the two nearest integer fields can have unit detuning index. -/
+theorem field_index (f : Int) :
+    f = -1 ∨ f = -2 ∨ 2*f+3 ≥ 3 ∨ 2*f+3 ≤ -3 := by
+  omega
+
+/-- The two sign rates add to half the sum of the two individual
+    rates, including when the analysed rays overlap. The physical
+    bound also uses that each comparison is a contraction. -/
+theorem overlapping_ports (x y u v : F) :
+    (x+u)^2 + (y+v)^2 + (x-u)^2 + (y-v)^2 =
+      2*((x^2+y^2)+(u^2+v^2)) := by
+  grind
+
+/-- The two detector pitches integrate a cubic over a symmetric
+    interval. Six times its uniform mean is 6a + 2c h². -/
+theorem two_pitches (a b c d t h : F) (node : 3*t^2 = h^2) :
+    let f := fun x => a + b*x + c*x^2 + d*x^3
+    3*(f t + f (-t)) = 6*a + 2*c*h^2 := by
+  dsimp
+  rw [← node]
+  grind
+
+/-- The second difference eliminates a common price and linear drift. -/
+theorem clock_difference (a b c h : F) :
+    let f := fun x => a + b*x + c*x^2
+    f h + f (-h) - 2*f 0 = 2*c*h^2 := by
+  dsimp
+  grind
+
+/-- For a charged block with diagonal product (1-p)u and off-diagonal
+    product -p u, the determinant of the contact correction apart from
+    its common phase is (p - s²)u. Here s and c are the neutral turn. -/
+theorem contact_det (a b d e p u i s c : F)
+    (diag : a*e = (1-p)*u) (cross : b*d = -p*u)
+    (imag : i^2 = -1) (turn : c^2+s^2 = 1) :
+    (i*s*a)*(i*s*e) - (c*b)*(c*d) = (p-s^2)*u := by
+  calc
+    _ = i^2*s^2*(a*e)-c^2*(b*d) := by grind
+    _ = _ := by rw [diag, cross, imag] <;> grind
+
+/-- Splitting the physical and independent products. The coincidence
+    return has the same first contact factor as the direct correction. -/
+theorem two_contacts {R : Type} [Ring R] (a b h k j : R) :
+    (b+k)*(a+h) - (b*a+j*h) = (b+k-j)*h + k*a := by
+  grind
+
+/-- For the unit ratio x+i y of the half-sweep eigenvalues the
+    squared modulus of its square minus itself is 2(1-x). -/
+theorem crossing_factor (x y : F) (unit : x^2+y^2 = 1) :
+    (x^2-y^2-x)^2 + (2*x*y-y)^2 = 2*(1-x) := by
+  grind
+
+/-- Moving a lower across a rightward cut raises its flux by three.
+    Alternating cuts cancel in the formation comparison. -/
+theorem formation_alternation (f : F) :
+    ((f+3)^2-f^2) + ((-3-f+3)^2-(-3-f)^2) = 0 := by
+  grind
+
+/-- One measured pulse term interferes with the blank. All other
+    contributions cancel, even while a second transfer is possible. -/
+theorem local_formation (x y u v p : F) :
+    let right := fun a b => p+(x+a)^2+(y+b)^2
+    right u v - right (-u) (-v) = 4*(x*u + y*v) ∧
+    right v (-u) - right (-v) u = 4*(x*v - y*u) := by
+  dsimp
+  constructor <;> grind
+
+/-- Reversing the field on two identical arms subtracts four single
+    cut prices. The same shift results by reversing only the bridge
+    when all three original fields match. -/
+theorem formation_reversal (d left right : F) :
+    2*d + (left-2*d) + (right-2*d) = -2*d + left + right := by
+  grind
+
+/-- Count return histories on the four-holder fork. The pair is ordered
+    only to determine permutation parity. Holder 0 is the centre and
+    1, 2, 3 are the leaves in order. A pulse index 4 means no pulse. -/
+private def routes : List (Nat × Nat) → Nat → Nat → Nat → List (Nat × Nat)
+  | [], a, b, d =>
+    if (a == 0 && b == 3) || (a == 3 && b == 0) then [(d, a)] else []
+  | (j, pulse) :: tail, a, b, d =>
+    let hop := fun k => if k == 0 then j else if k == j then 0 else k
+    let next := fun x y =>
+      routes tail x y (if pulse == x || pulse == y then d+1 else d)
+    if (a == 0 || b == 0) == (a == j || b == j)
+    then next a b
+    else next a b ++ next (hop a) (hop b)
+
+/-- Exactly one path has degree zero, with the original order, and
+    exactly one has degree three, with the exchanged order. -/
+theorem fork_extremes :
+    let r := routes [(1,0),(2,4),(3,4),(1,1),(2,0),(3,4),(2,4),(1,4)] 0 3 0
+    r.length = 11 ∧ r.filter (·.1 == 0) = [(0,0)] ∧
+    r.filter (·.1 == 3) = [(3,3)] ∧ r.all (·.1 ≤ 3) = true := by
+  decide
+
+/-- Three choices of the neutral pair. Apply to the real and
+    imaginary coordinates separately and sum over a passive reference.
+    With one upper these are the three swap expectations. -/
+theorem three_neutral_seats (a b e : F) :
+    (2*a*b + e^2) + (2*a*e + b^2) + (2*b*e + a^2) = (a+b+e)^2 := by
+  grind
+
+end ReciprocalSeam.ChargedPair

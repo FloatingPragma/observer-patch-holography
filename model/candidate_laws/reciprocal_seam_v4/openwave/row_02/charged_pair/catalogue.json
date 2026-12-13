@@ -1,0 +1,265 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "seed": 2026120202,
+  "manifest_sha256": "da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07",
+  "inputs": {
+    "rest_reference/energy_index.json": "f03216855d00dced0e2d637e95d991e4eb291bc70132589d116fdcbc8f301eef",
+    "rest_reference/energy_index.bin": "de9a947223372494d4c2e9995f29dcb97ae9713dda3be347b7f485374c1c5615",
+    "rest_reference/neutral_order.json": "e6c068b2a9dac9acb1928333384fbbd0ac6d8904843d7a49b3f4e16e6f4df9a0",
+    "slice202/long_13952.json": "3b9f6b78abb80d0eb0d364e60d69673ba41d49c9c839cb3e36a2fa37007496f1",
+    "consensus/lapse.json": "ecc1a29162387a7330aec060055aeeb60d207bacccd8fb48ebb801b9f159ee9d",
+    "consensus/three_way.json": "79462698ff233b9b87841ae9d6c3215a2839272efdd18ea348eb07f0c0b74b77"
+  },
+  "issuers": 164592,
+  "least_margins_energy_charge": [
+    0.0005106434257374117,
+    9.848716229596883e-05
+  ],
+  "least_reversed_misses_energy_charge": [
+    0.026451788357737805,
+    0.005386568175463926
+  ],
+  "panels": {
+    "panel_00": {
+      "group": "release/0",
+      "issuers": 20758,
+      "excess_error": 1.2150261836640058e-07,
+      "probability_error": 2.3464922293082228e-07,
+      "readings": {
+        "sharp": {
+          "excess": 1.5911317853146056,
+          "lower_A_10": 0.7134225205864451
+        },
+        "plus": {
+          "excess": 1.7875210081754513,
+          "lower_A_10": 0.5561548981417105
+        },
+        "minus": {
+          "excess": 1.240742133029832,
+          "lower_A_10": 0.37966273839363607
+        }
+      }
+    },
+    "panel_01": {
+      "group": "release/0",
+      "issuers": 20758,
+      "excess_error": 1.215026142958432e-07,
+      "probability_error": 2.3464921506652672e-07,
+      "readings": {
+        "sharp": {
+          "excess": 1.6111816745184901,
+          "lower_A_10": 0.6879897722093089
+        },
+        "plus": {
+          "excess": 1.8103289246058258,
+          "lower_A_10": 0.5280173235775026
+        },
+        "minus": {
+          "excess": 1.2633934240268467,
+          "lower_A_10": 0.4006810318993144
+        }
+      }
+    },
+    "panel_02": {
+      "group": "release/1",
+      "issuers": 20656,
+      "excess_error": 1.2150261836640053e-07,
+      "probability_error": 2.3464922293082217e-07,
+      "readings": {
+        "sharp": {
+          "excess": 1.4371313558906786,
+          "lower_A_10": 0.22239511594890235
+        },
+        "plus": {
+          "excess": 1.865507873340927,
+          "lower_A_10": 0.1713344539570205
+        },
+        "minus": {
+          "excess": 1.3167556972882846,
+          "lower_A_10": 0.11524302545653545
+        }
+      }
+    },
+    "panel_03": {
+      "group": "release/1",
+      "issuers": 20656,
+      "excess_error": 1.2150261429584315e-07,
+      "probability_error": 2.3464921506652661e-07,
+      "readings": {
+        "sharp": {
+          "excess": 1.4625406741141853,
+          "lower_A_10": 0.24070858326750885
+        },
+        "plus": {
+          "excess": 1.838930486925999,
+          "lower_A_10": 0.1721411656626568
+        },
+        "minus": {
+          "excess": 1.2915002024693987,
+          "lower_A_10": 0.1398690621280338
+        }
+      }
+    },
+    "panel_04": {
+      "group": "release/2",
+      "issuers": 30909,
+      "excess_error": 1.2150261836640053e-07,
+      "probability_error": 2.3464922293082217e-07,
+      "readings": {
+        "sharp": {
+          "excess": 1.4371313558906758,
+          "lower_A_10": 0.06418236346465331
+        },
+        "plus": {
+          "excess": 1.316755697288284,
+          "lower_A_10": 0.1713344539570203
+        },
+        "minus": {
+          "excess": 1.8655078733409252,
+          "lower_A_10": 0.11524302545653473
+        }
+      }
+    },
+    "panel_05": {
+      "group": "release/2",
+      "issuers": 30909,
+      "excess_error": 1.2150261429584315e-07,
+      "probability_error": 2.3464921506652661e-07,
+      "readings": {
+        "sharp": {
+          "excess": 1.4625406741141855,
+          "lower_A_10": 0.06123196017386087
+        },
+        "plus": {
+          "excess": 1.2915002024693978,
+          "lower_A_10": 0.18223040602025686
+        },
+        "minus": {
+          "excess": 1.8389304869259997,
+          "lower_A_10": 0.12977982177043365
+        }
+      }
+    },
+    "panel_06": {
+      "group": "release/3",
+      "issuers": 30639,
+      "excess_error": 1.215026183664007e-07,
+      "probability_error": 2.3464922293082246e-07,
+      "readings": {
+        "sharp": {
+          "excess": 1.4814862481411337,
+          "lower_A_10": 0.6609578767313667
+        },
+        "plus": {
+          "excess": 1.277044577604146,
+          "lower_A_10": 0.480811774091467
+        },
+        "minus": {
+          "excess": 1.8238538848276369,
+          "lower_A_10": 0.26231373010525005
+        }
+      }
+    },
+    "panel_07": {
+      "group": "release/3",
+      "issuers": 30639,
+      "excess_error": 1.215026183664005e-07,
+      "probability_error": 2.3464922293082212e-07,
+      "readings": {
+        "sharp": {
+          "excess": 1.5127962032716882,
+          "lower_A_10": 0.6702597417602562
+        },
+        "plus": {
+          "excess": 1.3109679114755475,
+          "lower_A_10": 0.4051017796137142
+        },
+        "minus": {
+          "excess": 1.857913459355764,
+          "lower_A_10": 0.3322326768273053
+        }
+      }
+    },
+    "panel_08": {
+      "group": "release/4",
+      "issuers": 30692,
+      "excess_error": 1.215026183664007e-07,
+      "probability_error": 2.3464922293082246e-07,
+      "readings": {
+        "sharp": {
+          "excess": 1.6194122142906497,
+          "lower_A_10": 0.08216762746535036
+        },
+        "plus": {
+          "excess": 1.3461436475577644,
+          "lower_A_10": 0.15533125192127012
+        },
+        "minus": {
+          "excess": 1.8926807810235333,
+          "lower_A_10": 0.18371087134736197
+        }
+      }
+    },
+    "panel_09": {
+      "group": "release/4",
+      "issuers": 30692,
+      "excess_error": 1.2150261836640066e-07,
+      "probability_error": 2.3464922293082244e-07,
+      "readings": {
+        "sharp": {
+          "excess": 1.656085167559624,
+          "lower_A_10": 0.06707471468076355
+        },
+        "plus": {
+          "excess": 1.3314028273455731,
+          "lower_A_10": 0.14456557114870455
+        },
+        "minus": {
+          "excess": 1.8780959421694816,
+          "lower_A_10": 0.18517468709103835
+        }
+      }
+    },
+    "panel_10": {
+      "group": "release/5",
+      "issuers": 30938,
+      "excess_error": 1.2150261836640053e-07,
+      "probability_error": 2.3464922293082217e-07,
+      "readings": {
+        "sharp": {
+          "excess": 1.5911317853146079,
+          "lower_A_10": 0.7134225205864442
+        },
+        "plus": {
+          "excess": 1.2407421330298334,
+          "lower_A_10": 0.4952263077148631
+        },
+        "minus": {
+          "excess": 1.7875210081754525,
+          "lower_A_10": 0.2823785763362344
+        }
+      }
+    },
+    "panel_11": {
+      "group": "release/5",
+      "issuers": 30938,
+      "excess_error": 1.215026142958432e-07,
+      "probability_error": 2.3464921506652672e-07,
+      "readings": {
+        "sharp": {
+          "excess": 1.611181674518491,
+          "lower_A_10": 0.6879897722093091
+        },
+        "plus": {
+          "excess": 1.2633934240268478,
+          "lower_A_10": 0.41071220096042804
+        },
+        "minus": {
+          "excess": 1.8103289246058274,
+          "lower_A_10": 0.338509531422742
+        }
+      }
+    }
+  },
+  "electron_rest_energy": null
+}

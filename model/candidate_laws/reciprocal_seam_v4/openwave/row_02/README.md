@@ -50,6 +50,63 @@ A [round trip one count later](../influence/README.md) gives a relative field pr
 
 A [short calibration](../threshold_readout/origin.md) predicts the stationary frequency from four early probabilities. At count twenty [B’s neutral occupancy](../rest_reference/discrimination.md) separates all twelve coherent histories despite shared frequencies. Knowing the history still leaves the price per conserved upper arbitrary.
 
+## Can one charged preparation supply both readings?
+
+**[Test two copies of the weighed charge](charged_pair/fork.md).**
+The first six contacts admit identical charge records with
+opposite exchange signs. Two more booked contacts and three
+local pulses select the plus sign in vacancies on all five
+settings. Keeping the neutral partner gives a minus sign on
+one pair and a positive half on each of two others. The sum
+cannot be negative for any preparation of these neutral seats.
+
+**[Compare charge transfer with no transfer](charged_pair/formation.md).**
+At 1950 four charge readings per stop recover all eight frequencies
+of each arm. The two arms predict the lowest joint transfer
+price on five settings. Reversing the field at the join can
+change the sign of that price while preserving the inertia of
+the mobile lower. The lowest finite line lies below its moving
+band.
+
+**[Count and weigh both charged lines](charged_pair/exchange.md).**
+On the repeated five-count guide exactly two frequencies occur in
+the measured window for every tested pitch. The positive inverse
+curvature at rest changes from .057569 to .178300 sweeps per
+squared cell with the electric field. A charge pulse connects
+the two lines. Their exchange signs exclude a bare two-label
+singlet on the specified weak chart.
+
+**[Record the opening and keep both outcomes](charged_pair/emission.md).**
+On the 200-holder guide, thirteen return comparisons require a
+bound component on the repeated interior. Its weight is at least
+.00028 of the original launch under the stated calibrations.
+Separate terminal detectors recover two signals with opposite
+frequency curvatures from the same opening. Neither measurement
+fixes a unique species or an absolute energy.
+
+[Open a vacancy and double at one contact](charged_pair/opening.md).
+On the two-count alternating guide the response inferred from two
+charge reports agrees with an independent interference test. The
+smallest positive inverse curvature over its integer electric
+settings lies between .05001534 and .05001535 sweeps per squared
+cell. Fresh copies of all 218 sharp Level 4 openings admit a
+calibrated one-contact test. The field sign and absolute price
+remain unresolved by that test.
+
+[Two compact signals](charged_pair/README.md) each carry one lower and
+one upper. The same 200 holders measure their stationary frequencies
+against separated reports and their responses to opposite kicks. At
+one milliradian the moving records predict both relative rest readings.
+The direct square-root fit to two larger kicks misses the measured
+split. Fewer than 10% of unfiltered openings give a close pair at count 100.
+
+[Move the upper away](charged_pair/README.md#does-the-mass-reading-survive-a-change-of-preparation)
+on that same guide. The lower gives positive inertia .108886 or
+.325291 sweeps per squared cell depending on the electric field.
+With a neutral speed calibration, the squared-frequency prediction
+at both signs of .020 radians misses by less than .003% for the
+isolated lower and over 9% for the compact pair.
+
 ## Which observation would count?
 
 Observers must recover a localized excitation selected by the dynamics. They must recognize the same excitation in a rest comparison and a second, independently calibrated measurement. One anchor may set its rest energy to 511 keV. The resulting prediction of the second measured quantity is the test. We have used no keV input.
