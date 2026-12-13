@@ -44,6 +44,25 @@ Use the last ten addresses as a tree, with the remaining links held outside. The
 
 For the first sixth-cut reading only the prior exchange at cut seven can affect its probability. The other first-layer gate commutes with the evolved detector, and the other second-layer operations commute with its terminal reading. The inactive phases outside cuts six and seven are common on each three-holder block. The [independent calculation](test_split.py) uses the original registered generator on ranks six, seven and eight, retaining interference within each fixed outside report. It recovers the same count-two probabilities. In N, before the tenth holder participates, only one upper can reach the first six, which excludes a neutral six. In both classes a neutral three is impossible at every count.
 
+## Four local readings predict the opening
+
+There is a shorter derivation of the count-two result. It uses two local settings in each of two electric backgrounds. No fitted exchange rate, energy zero or joint measurement on the ten holders enters the prediction.
+
+In P the third triple contains U with probability 5/6 and L with probability 1/6, from the three supplied minority weights 1, 4 and 1. The sixth cut f is respectively 1 or 4. In either case zero after one visit requires a colour at rank six and the third triple's weak stock at rank seven. A colour occupies six with probability 2/3. Independently the third weak stock starts on seven or eight with probability 2/3. Conditional on those positions the signed amplitudes of the two orders are opposite for every fixed outside word. An upper or lower at nine cannot reach seven in time.
+
+For each f let W be the indicated weak stock. At contact seven prepare W,C with reading 1 and compare the **odd sign** after one visit. Call the probability o. At contact six prepare C,W with reading f and compare **transfer** after one visit. Call this probability p. Use a fresh copy and the matching exterior each time.
+
+The contact generator is real symmetric in the two orders with their link readings. Its exponential equals its transpose. Thus the amplitude from a sharp order to the odd combination equals that from the odd combination to this sharp order, in the same real sign convention. In particular the required fraction on seven is o. The sixth contact then succeeds with probability p. There is no incoming zero-cut component at that contact. Each successful output has a unique exchanged input, and the two weak cases remain orthogonal. Hence
+
+    Pr(zero at six after two counts) = (4/9) [(5/6) o₁ p₁ + (1/6) o₄ p₄].
+
+| f | Weak stock | Odd on seven | Transfer on six |
+|---:|---|---:|---:|
+| 1 | U | .491159 | .499996 |
+| 4 | L | .429568 | .499046 |
+
+The [four probabilities](release.json) give .106834197297. The same calculation on the sign-reversed generator gives .115315997046. Both agree with the full release to 10⁻¹². With exact source weights and absolute error ε on each probability in [0,1], the product rule bounds the final absolute error by 8ε/9. With only transfer readings the two signs of the exchange have identical local probabilities. The odds on seven resolve that ambiguity. This implication depends on the calibrated antisymmetric preparation, reciprocal contact amplitudes, the indicated order and the absence of other marks. A recorded order at seven before the first visit would invalidate its input.
+
 Removing the sixth exchange but retaining its electric phase leaves the zero fraction at zero. Reversing the exchange rate on all contacts gives .115316 in P at count two. Reversing the rate preserves the exchange symmetry and changes the interference. The zero reading can coexist with later recombination. It proves availability of a different partition, with no direct observation of separated free fragments. The loss of the original signs can also reflect internal change. These trials neither exclude a different identification of the three constituents nor establish an isolated baryon, a mass ordering or a physical string tension.
 
 From the research root, omit `--mounted` to use the deposited checks alone.

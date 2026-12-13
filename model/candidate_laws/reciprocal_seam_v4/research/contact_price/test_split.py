@@ -59,3 +59,19 @@ def test_release():
         assert abs(obs["registered"][2]["zero"][1][p] - prob) < 1e-12
     assert prob > 0.1068
     assert obs["reversed"][2]["zero"][1][1] > 0.115
+
+
+def test_local_reciprocity():
+    x = json.loads(Path(release.__file__).with_suffix(".json").read_text())[
+        "isolated_predictions"
+    ]
+    for a, b in zip(
+        x["registered"]["contacts"], x["reversed"]["contacts"], strict=True
+    ):
+        f = a["f"]
+        u = Sector(((0, 1),), {0: a["weak"], 1: 1}, (1,))
+        odd = [2**-0.5, -(2**-0.5)]
+        assert abs(abs(u.evolve(1, odd)[0]) ** 2 - a["odd_at_7"]) < 1e-13
+        assert abs(a["transfer_at_6"] - b["transfer_at_6"]) < 1e-13
+        assert abs(a["odd_at_7"] + b["odd_at_7"] - 1) < 1e-13
+        assert f in (1, 4)

@@ -3,7 +3,7 @@
 import json
 import numpy as np
 from scipy.linalg import expm
-from ...dynamics import RATE, _layers
+from ...dynamics import RATE, _layers, Sector
 from ..free_records.box import cli
 from ..tie_code.path import path
 from ..tie_code.study import Q, signed, source, camera
@@ -69,6 +69,34 @@ def block(k, g, states, stride, codes, cuts):
     return stay[:, None], move[:, None], swap
 
 
+def predict(positions, sign):
+    """Four isolated terminal settings predict the complete count-two zero fraction."""
+    records = []
+    prob = 0.0
+    for f, weak, weight in ((1, 4, 5), (4, 5, 1)):
+        x, y, z = positions[5:8]
+        a = Sector(((y, z),), {y: weak, z: 1}, (1,))
+        b = Sector(((x, y),), {x: 1, y: weak}, (f,))
+        assert a.fluxes == ((1,), (f + 1,)) and b.fluxes == ((f,), (0,))
+
+        def once(s):
+            if sign == 1:
+                return s.evolve(1)
+            h = 2 * np.diag(s.electric) - s.hamiltonian
+            return expm(-1j * h)[:, 0]
+
+        u, v = once(a), once(b)
+        odd = float(abs(u[0] - u[1]) ** 2 / 2)
+        moves = float(abs(v[1]) ** 2)
+        prob += weight / 6 * (4 / 9) * odd * moves
+        records.append(
+            dict(
+                f=f, weak=weak, weight_sixths=weight, odd_at_7=odd, transfer_at_6=moves
+            )
+        )
+    return dict(contacts=records, zero_at_6=prob)
+
+
 def read(mounted=False):
     positions, priorities, schedule = paths(mounted)
     chart, _ = source(mounted)
@@ -97,7 +125,11 @@ def read(mounted=False):
                     z = a * z + (b * z)[swap]
                 v = z
             rows["held" if omit else "registered" if sign > 0 else "reversed"] = records
+    local = {k: predict(positions, g) for k, g in (("registered", 1), ("reversed", -1))}
+    for k, p in local.items():
+        assert abs(p["zero_at_6"] - rows[k][2]["zero"][1][1]) < 1e-12
     return dict(
+        isolated_predictions=local,
         manifest_sha256=chart["manifest_sha256"],
         positions=positions,
         priority=priorities,

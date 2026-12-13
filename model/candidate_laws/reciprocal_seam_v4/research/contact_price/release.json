@@ -1,4 +1,44 @@
 {
+  "isolated_predictions": {
+    "registered": {
+      "contacts": [
+        {
+          "f": 1,
+          "weak": 4,
+          "weight_sixths": 5,
+          "odd_at_7": 0.4911586520859817,
+          "transfer_at_6": 0.49999627166532257
+        },
+        {
+          "f": 4,
+          "weak": 5,
+          "weight_sixths": 1,
+          "odd_at_7": 0.42956776598192714,
+          "transfer_at_6": 0.4990462653049935
+        }
+      ],
+      "zero_at_6": 0.10683419729662746
+    },
+    "reversed": {
+      "contacts": [
+        {
+          "f": 1,
+          "weak": 4,
+          "weight_sixths": 5,
+          "odd_at_7": 0.5088413479140186,
+          "transfer_at_6": 0.49999627166532273
+        },
+        {
+          "f": 4,
+          "weak": 5,
+          "weight_sixths": 1,
+          "odd_at_7": 0.5704322340180725,
+          "transfer_at_6": 0.4990462653049938
+        }
+      ],
+      "zero_at_6": 0.11531599704645454
+    }
+  },
   "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
   "positions": [
     1557806147,
