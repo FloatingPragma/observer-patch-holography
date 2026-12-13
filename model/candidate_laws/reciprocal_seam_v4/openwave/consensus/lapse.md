@@ -2,6 +2,8 @@
 
 **A holder can weigh a release by comparing the two visits at a randomly chosen age. Using that conserved reading alone to run the clock gives the wrong return on every one of twelve panels.** Two separate contact calibrations supply the missing phase. Together they predict both the lower's return at count 2 and the full arrangement at count 18. All twelve comparisons use the [registered law](../../SPEC.md).
 
+**[Four visits on the signed ten](../row_15/residual.md)** give a conserved component which cannot commute with the sharp positive-charge question at either end. [One sweep against a reference](../row_15/stationary.md) prepares two stationary groups that differ by over .27714 radians per sweep at the same mean neutral exchange sign. That calculation uses a sum per four-count sweep, while the two-contact calculation below uses a mean per count.
+
 [Detector and calculation](lapse.py) · [Counts and bounds](lapse.json) · [Independent checks](test_lapse.py) · [Catalogue lookup](../rest_reference/energy_index.md) · [Three visits](orbit_phase.md)
 
 ## Which clocks and which records?

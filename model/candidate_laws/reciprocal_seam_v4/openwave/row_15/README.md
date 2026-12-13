@@ -2,6 +2,8 @@
 
 **Registered v4 · Open locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-15)
 
+**[A conserved response is measurable](stationary.md)** even when the neutral exchange value is fixed. A quarter-turn comparison prepares two stationary ensembles with duration readings 10.179918 and 9.902770 radians per sweep. The [independent trace calculation](residual.md) proves that a conserved contribution survives beyond the randomized charge calibration. Transferring that reading to the localized releases without measuring away the signal remains open.
+
 **[Test the phase ordering against the actual visits](mass_order.md)**. A single calibrated phase score orders all N and P means. Two common generators reproduce all integer-sweep phases while reversing that ordering. The measured difference of the four visit prices also changes between the first and second sweeps. Neither prescription fixes the rest energies.
 
 **[A change at the companion alone](companion_shift.md)** reverses the N minus P difference between ±π/24 per sweep on a stationary calibration. The original releases and sixteen split controls all agree on it. The [one-endpoint theorem](../row_13/sweep_cuts.md) extends this equality to every reading conserved over the sweep and compatible with that one binary charge comparison. It leaves the coherent part of the price open.

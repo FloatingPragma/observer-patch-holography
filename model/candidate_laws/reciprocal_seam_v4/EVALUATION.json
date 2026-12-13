@@ -3488,7 +3488,15 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/companion_shift.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/test_companion_shift.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/companion_shift.py",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/companion_shift.json"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/companion_shift.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/residual.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/test_residual.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/residual.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/residual.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/stationary.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/test_stationary.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/stationary.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/stationary.json"
      ],
      "row_review": {
       "reading": "On the signed ten every sweep-conserved reading compatible with one endpoint colour question agrees on all 22 preparations. An eight-sweep phase test separates the compact launches from sixteen specified splits in mean. A different recorded separation can reproduce both earlier phase scores.",
@@ -3708,7 +3716,7 @@
       "https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L117"
      ],
      "status": "open",
-     "note": "Two sweeps separate the N and P mean phase scores. Common generators reproducing every full-sweep return reverse the energy ordering. Changing the companion sign reverses a stationary comparison by shifting its difference from −π/24 to +π/24. The unrandomized duration difference changes between sweeps. Isolate both rest energies from the companion and predict both values on one independent scale.",
+     "note": "A conserved duration response differs by over .27714 radians per sweep at fixed neutral exchange on two stationary ensembles. On localized launches, common generators reproduce every full-sweep phase while reversing the energy order. The direct duration difference changes between sweeps. Separate each body from its companion and predict both rest energies on one independent scale.",
      "evidence": [
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/README.md",
       "model/candidate_laws/reciprocal_seam_v4/research/group_records/adjacent.json",
@@ -4044,11 +4052,19 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/three_cells.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/test_three_cells.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/three_cells.py",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/three_cells.json"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/three_cells.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/residual.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/test_residual.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/residual.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/residual.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/stationary.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/test_stationary.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/stationary.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/stationary.json"
      ],
      "row_review": {
-      "reading": "Two sweeps separate the N and P mean phase scores. Common generators reproducing every full-sweep return reverse the energy ordering. Changing the companion sign reverses a stationary comparison by shifting its difference from −π/24 to +π/24.",
-      "limit": "The unrandomized duration difference changes between sweeps. Isolate both rest energies from the companion and predict both values on one independent scale.",
+      "reading": "A conserved duration response differs by over .27714 radians per sweep at fixed neutral exchange on two stationary ensembles. On localized launches, common generators reproduce every full-sweep phase while reversing the energy order.",
+      "limit": "The direct duration difference changes between sweeps. Separate each body from its companion and predict both rest energies on one independent scale.",
       "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/README.md",
       "expected_mark": "🚧"
      }

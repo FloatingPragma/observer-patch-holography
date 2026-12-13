@@ -2,6 +2,8 @@
 
 **Registered v4 · Partial locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-13)
 
+**[A way past the endpoint restriction](../row_15/stationary.md)** uses a phase comparison to prepare two stationary ensembles, then measures the electric and exchange terms on fresh copies. The conserved difference exceeds .27714 radians per sweep at a fixed neutral exchange reading. It leaves the corresponding difference between compact and separated preparations unmeasured.
+
 **[Eight sweeps suffice for a specific separation test](phase_witness.md).** Seven can give [identical phase means on pure inputs](pure_overlap.md). Both compactness scores can then [miss a different split of the same launch](same_input.md). A [revised score](split_phase.md) separates both classes of split when the class choice is recorded. [Allowing coherent combinations of both classes](joint_score.md) permits identical phase means through twenty sweeps. The short phase test establishes a difference of means, with no independent conversion to binding energy.
 
 **[Can a conserved reading tell the preparations apart?](sweep_cuts.md)** On the twelve holders every exactly conserved sweep reading jointly measurable with the positive-charge question at either endpoint gives identical statistics on all 22 preparations. The [broader separation test](rank_gap.md) also shows how one further sweep can restore a compact signal after a measured split. The [finite pair proof](../row_04/walls.md) uses a different preparation and [exchange sign](../row_04/relational.md).
