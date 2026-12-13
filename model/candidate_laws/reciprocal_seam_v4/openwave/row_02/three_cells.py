@@ -7,6 +7,7 @@ import networkx as nx
 import numpy as np
 
 from ...dynamics import Sector
+from ...runner import check
 from ...research.free_records.box import cli
 from . import planck
 from .apparatus import wiring
@@ -242,5 +243,24 @@ def read(mounted=False):
     )
 
 
+def verify(actual, expected):
+    """Apply the replay's absolute tolerance in radians per two-count sweep."""
+    from copy import deepcopy
+
+    def in_radians(receipt):
+        result = deepcopy(receipt)
+        scales = units([1.0])
+        seconds = planck.HBAR / (2 * 511000 * planck.ELEMENTARY_CHARGE)
+        for row in result["charged"]:
+            for name in ("nominal_half_gap", "nominal_inertia_scale"):
+                for unit, (scale,) in scales.items():
+                    row[name][unit] = [x / scale for x in row[name][unit]]
+            key = "seconds_per_tick_if_half_gap_511keV"
+            row[key] = [x / seconds for x in row[key]]
+        return result
+
+    check(in_radians(actual), in_radians(expected))
+
+
 if __name__ == "__main__":
-    cli(read, __file__)
+    cli(read, __file__, verify=verify)

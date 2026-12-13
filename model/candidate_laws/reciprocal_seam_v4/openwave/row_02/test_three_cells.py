@@ -1,19 +1,38 @@
 """Independent cell matrices, omitted phases and a separate delivery measurement."""
 
+from copy import deepcopy
 import json
 from math import pi, sin, sqrt, hypot, atan, tan
 from pathlib import Path
 import numpy as np
 import pytest
-from ...runner import check
 from . import three_cells as m
 
 HERE = Path(m.__file__).parent
 DATA = json.loads((HERE / "three_cells.json").read_bytes())
 
 
+def test_replay_in_a_common_unit():
+    trial = deepcopy(DATA)
+    row = trial["charged"][0]
+    # The same raw trial on Linux differs at the fourteenth significant digit.
+    row["nominal_half_gap"]["eV"][0] = 1.5266348257980016e26
+    m.verify(trial, DATA)
+    for values in (
+        row["nominal_half_gap"]["eV"],
+        row["nominal_inertia_scale"]["kg"],
+        row["seconds_per_tick_if_half_gap_511keV"],
+        row["fringes"],
+    ):
+        before = values[0]
+        values[0] *= 1.01
+        with pytest.raises(ValueError, match="Reading changed"):
+            m.verify(trial, DATA)
+        values[0] = before
+
+
 def test_independent_calibration():
-    check(m.read(), DATA)
+    m.verify(m.read(), DATA)
     gauge = json.loads((HERE.parent / "onset/gauge_route.json").read_bytes())
     assert gauge["manifest"] == DATA["manifest_sha256"]
     for n, intervals in enumerate(DATA["port_predictions"], 1):
