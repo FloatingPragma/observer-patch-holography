@@ -2,6 +2,8 @@
 
 **Registered v4 · Open locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-23)
 
+[Two disjoint probes](../threshold_readout/mixed_scale.md) give .07900747 radians per sweep at the middle wavelength on both lengths, as predicted from the charged line and one detuned contact. Regrouping the same incident wave gives .22293753 on six holders. Only the reversed subset accounts for the difference. The bare electric coefficient remains 1/108. This resolves a response to the joint preparation while leaving the physical onset in the coupling open.
+
 **[Keep local responses separate](../threshold_readout/local_onset.md).** Adding the signed contributions before comparing frequencies gives π/2 on both lengths. For the matched launch the first local signal moves from .722734 to .368100 radians per sweep. On the same guide the other launch predicts it by cos b = 1 − sin a. The two preparations have [identical sharp charge profiles](../threshold_readout/onset_scale.md). Every squared electric reading in the balanced flight is four. A change of its coefficient therefore shifts only a common phase in this experiment. The next comparison needs an independently identified charged scale and the connected response to a new probe on both sides of it.
 
 [**Two wavelengths, two lengths**](../threshold_readout/collapse.md) give a 7.84-fold difference in the lowest-line shift with the same recovered electric coefficient. An imposed 5% change in that coefficient is visible. [Eleven contact rates](../threshold_readout/extent.md) can be reconstructed without a list of frequencies. The first charged line is sensitive to the extent of the guide and cannot alone identify an intrinsic onset.

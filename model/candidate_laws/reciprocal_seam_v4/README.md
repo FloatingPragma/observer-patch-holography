@@ -10,6 +10,8 @@
 
 ## Current research
 
+**[What an electric impulse weighs](openwave/rest_reference/local_force.md)** · Four local charge frequencies predict an inertia of 2 in cell and sweep units. A different launch checks it. The [stationary beat and measured currents](openwave/rest_reference/shell.md) disagree with identifying the two sweep phases as opposite relativistic energies. [One terminal charge return](openwave/rest_reference/return_bound.md) also excludes balancing the electric change by the free phase energy alone.
+
 **[What the same twelve holders can measure](openwave/SHARED.md)** · The prepared neutral nine gives three positive inner bands and three negative outer bands at two stops. [Row 14](openwave/row_14/centre.md) is now Partial locally for that profile. [A work comparison](openwave/row_13/work.md) rules out a family of 63-term energy formulas on the same release. [The source action](openwave/row_13/memory.md) predicts the six return amplitudes with memory. [Two recoil controls](openwave/rest_reference/pair_inertia.md) keep the absolute rest energy open.
 
 **Repair strict disagreements. Preserve equally valid alternatives coherently. Record what observers actually distinguish.**

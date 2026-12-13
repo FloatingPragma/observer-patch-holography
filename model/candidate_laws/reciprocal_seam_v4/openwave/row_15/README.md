@@ -2,6 +2,8 @@
 
 **Registered v4 · Open locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-15)
 
+[After the same two-fragment report](../row_13/herald.md) the next comparison raises the mean generator price by at least π/2 for every successful launch. The N and P ranges overlap. On a separate [seven-holder test](../rest_reference/cycle.md) every nonconstant quadratic dependence on electric offset fails conservation for some input. A [charged inertia measurement](../rest_reference/local_force.md) works there, but the [stationary beat](../rest_reference/shell.md) fails the opposite-energy identification. Neither comparison supplies the missing price of the companion. On the [four-window control](../rest_reference/reflected.md), equal sums of the nonlinear energies and equal momentum totals still give a nonzero joint beat.
+
 **[Which price survives five sweeps?](../row_13/work.md)** For every launch superposition on the same twelve holders used in rows 13 and 14 the electric cost increases and the total contact cost declines. No fixed sum of the 63 measured terms restores conservation. A [separate recoil measurement](recoil.md) changes which nine seems more responsive when observers change the aperture. The companion is parked in that test.
 
 The [stationary two-upper gap](../rest_reference/gap_mass.md) survives an unknown cost per upper. Kicking the reference instead of the signal can produce a spurious inertia. A [compact pair and two far singles](../rest_reference/pair_inertia.md) have equal signed inverse curvatures and different rest phases. This is a direct control on any inference of rest energy from that curvature alone.

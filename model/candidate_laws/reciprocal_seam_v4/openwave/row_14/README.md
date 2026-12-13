@@ -4,6 +4,10 @@
 
 ## What the new comparison establishes
 
+[Two fixed electric cuts](class_charge.md) distinguish the two initial preparations in the mean on every complete sweep from count 52 through 76 without a terminal selection. On the same attempts used for the neutral profile, the radius-four charge also separates their means from 48 through 76. An individual charge reading cannot establish which body was present.
+
+**A selection control.** [After a minimum-price split at count 20](../row_13/herald.md), keeping only the passes with a final upper gives a positive inner mean in both classes. The outermost shell is then exactly **positive** one third e, fixed by the occupied positions and signs. This comparison differs in both wait and selection from the later measurement below. A positive centre in isolation does not identify the neutral body.
+
 **[The centre follows the nine occupied reports](centre.md).** Start from the N launch of [the twelve-holder test](../row_13/escape.md). At counts 52 and 64, if the last occupied report is an upper, take the other nine and find their mean position without weighting by charge. Count a miss as zero. Read the electric difference across intervals of increasing width about that point. Successive bands out to six links give **three positive means then three negative means** for every tested N superposition. The equal mixture of N placements begins with zero in every band. Randomizing the signs within the same terminal layouts also gives zero.
 
 The terminal condition admits only about a fifth of launches. A second test choosing either neutral upper to leave out with equal probability gives a positive **enclosed** mean at every nontrivial integer radius across the six launch columns. The negative complement follows from neutrality. [Signed proximity](fragment_shape.md) is an independent comparison. It can disagree with direct centring on an individual trial. On the [original camera layouts](shape.md) the proximity sign even reverses with the wait.
