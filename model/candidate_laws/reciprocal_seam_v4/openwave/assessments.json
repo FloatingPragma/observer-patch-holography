@@ -747,7 +747,7 @@
   },
   "OW-13": {
     "status": "partial",
-    "note": "With one vacancy a one-link shift of the occupied median retains the same three ordered charges and even signs above .0256 per direction on N and .0157 on P. Both two-line families cost less over four visits than any complete division into rank-ordered colour determinants. A split into two nonempty colour singlets across the vacancy has probability below .033 on N and .028 on P at any chosen count. The signs compare present ranks. A finite guide, selected sectors and duration costs leave constituent identity and work of unconstrained dissociation open.",
+    "note": "With one vacancy a one-link shift of the occupied median retains three ordered charges and even signs above .0256 per direction on N and .0157 on P. Requiring rejection of every contiguous colour-singlet division at both readings gives above .0104 on N and .0063 on P per release. Fixed positive outer pairs protect the ordered tag and exclude those divisions throughout one central visit. The protection can end at the next visit. The signs compare present ranks. A finite guide, selected sectors and duration costs leave constituent identity and work of unconstrained dissociation open.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/README.md",
       "model/candidate_laws/reciprocal_seam_v4/research/group_records/profile.json",
@@ -1264,10 +1264,14 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/positive_split.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/positive_split.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/positive_split.json",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/test_positive_split.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/test_positive_split.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/whole_move.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/whole_move.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/whole_move.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_whole_move.py"
     ],
     "row_review": {
-      "reading": "With one vacancy a one-link shift of the occupied median retains the same three ordered charges and even signs above .0256 per direction on N and .0157 on P. Both two-line families cost less over four visits than any complete division into rank-ordered colour determinants. A split into two nonempty colour singlets across the vacancy has probability below .033 on N and .028 on P at any chosen count.",
+      "reading": "With one vacancy a one-link shift of the occupied median retains three ordered charges and even signs above .0256 per direction on N and .0157 on P. Requiring rejection of every contiguous colour-singlet division at both readings gives above .0104 on N and .0063 on P per release. Fixed positive outer pairs protect the ordered tag and exclude those divisions throughout one central visit. The protection can end at the next visit.",
       "limit": "The signs compare present ranks. A finite guide, selected sectors and duration costs leave constituent identity and work of unconstrained dissociation open.",
       "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/README.md",
       "expected_mark": "⚠️"
@@ -1681,7 +1685,7 @@
   },
   "OW-15": {
     "status": "open",
-    "note": "The stationary duration difference N minus P falls from +.18970 to +.04392 per sweep when a companion rejoins. Four delays distinguish it from a transient reversal. Opening a vacancy on the held launches preserves the positive sign for 100 sweeps. Selecting the lowest vacancy-symmetric lines reverses it. The comparison includes the apparatus. Separate each body from its companion and predict both rest masses on one independent scale.",
+    "note": "After reconnecting a companion the stationary N minus P cost falls from +.18970 to +.04392 per sweep. Reselecting the lowest mobile lines reverses the ordering. Three relative beats predict a fourth. Independent central charges confirm both mobile internal angles. No common multiplier of magnitude at most 2,600 converts all four held and mobile cost gaps to the measured internal angles within the tested errors. The comparison includes the apparatus. Separate each body from its companion and predict both rest masses on one independent scale.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/README.md",
       "model/candidate_laws/reciprocal_seam_v4/research/group_records/adjacent.json",
@@ -2296,10 +2300,16 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/mobile_charge.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/mobile_charge.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/mobile_charge.json",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/test_mobile_charge.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/test_mobile_charge.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/mobile_clock.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/mobile_clock.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/mobile_clock.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/test_mobile_clock.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/companion_gap.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/test_companion_gap.py"
     ],
     "row_review": {
-      "reading": "The stationary duration difference N minus P falls from +.18970 to +.04392 per sweep when a companion rejoins. Four delays distinguish it from a transient reversal. Opening a vacancy on the held launches preserves the positive sign for 100 sweeps. Selecting the lowest vacancy-symmetric lines reverses it.",
+      "reading": "After reconnecting a companion the stationary N minus P cost falls from +.18970 to +.04392 per sweep. Reselecting the lowest mobile lines reverses the ordering. Three relative beats predict a fourth. Independent central charges confirm both mobile internal angles. No common multiplier of magnitude at most 2,600 converts all four held and mobile cost gaps to the measured internal angles within the tested errors.",
       "limit": "The comparison includes the apparatus. Separate each body from its companion and predict both rest masses on one independent scale.",
       "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/README.md",
       "expected_mark": "🚧"
@@ -2331,7 +2341,7 @@
   },
   "OW-23": {
     "status": "open",
-    "note": "Ten two-charge distance increments agree at 1/36 per count. On the held nines an interaction inferred from eight measured cuts varies with the weighting of delays even after local calibration factors cancel. Moving four probes by two links reverses that effect on the positive preparation. The measured internal resonance leaves the inverse response finite. The signal depends on position. Establish an onset at an independently identified core radius that survives changes of apparatus.",
+    "note": "Ten two-charge distance increments agree at 1/36 per count. A quadratic action with auxiliary variables reproduces the measured eight-cut linear response on a finite window. An action with only the directly driven fluxes and finite memory fails inverse symmetry. A common ratio across two probe placements misses by over 6.97% on N and 11.87% on P at one or more placements. The signal depends on position. Establish an onset at an independently identified core radius that survives changes of apparatus.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/README.md",
       "model/candidate_laws/reciprocal_seam_v4/research/group_records/adjacent.json",
@@ -2613,10 +2623,12 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/beat_pole.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/beat_pole.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/beat_pole.json",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/test_beat_pole.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/test_beat_pole.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/causal_action.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/test_causal_action.py"
     ],
     "row_review": {
-      "reading": "Ten two-charge distance increments agree at 1/36 per count. On the held nines an interaction inferred from eight measured cuts varies with the weighting of delays even after local calibration factors cancel. Moving four probes by two links reverses that effect on the positive preparation. The measured internal resonance leaves the inverse response finite.",
+      "reading": "Ten two-charge distance increments agree at 1/36 per count. A quadratic action with auxiliary variables reproduces the measured eight-cut linear response on a finite window. An action with only the directly driven fluxes and finite memory fails inverse symmetry. A common ratio across two probe placements misses by over 6.97% on N and 11.87% on P at one or more placements.",
       "limit": "The signal depends on position. Establish an onset at an independently identified core radius that survives changes of apparatus.",
       "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/README.md",
       "expected_mark": "🚧"

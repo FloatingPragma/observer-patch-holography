@@ -1,5 +1,7 @@
 # Row 13 · Do three tagged groups persist together?
 
+**[Three ordered readings survive one step with no detected division](whole_move.md).** On the same trial the centre moves and observers reject every contiguous colour-singlet cut at both records. Some tagged moves instead admit a division twice. With the two outer pairs positive and the vacancy in the two central seats, one visit preserves the ordered tag and prevents every such division. The next visit can leave that space.
+
 **[A moving median on a guide with one vacancy](mobile_nine.md)** keeps the three ordered charges and signs on a crossing. Both the [neutral and positive preparations](../row_14/mobile_charge.md) beat the same four-visit test for division into two three-colour groups. [Checking all spatial cuts](singlet_cuts.md) includes a fragment with no positive labels.
 
 **[Four lines below the independent split price](steady_floor.md) · Partial locally · Expected ⚠️ · HOLD.** All [four together](low_four.md) retain the three pair signs at every count. The [two lowest](steady_pair.md) give an even stronger contrast. [Two end reports](steady_end.md) exclude a recent neutral split. The [choice of dividing link](steady_bridge.md) changes the price. [Independent assessment and scope](REVIEW.md)

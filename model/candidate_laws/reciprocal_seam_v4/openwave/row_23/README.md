@@ -1,5 +1,7 @@
 # Row 23 · Does the measured interaction run with scale?
 
+**[Deriving an action from eight local readings](../threshold_readout/causal_action.md)** distinguishes the measured inverse from a finite-memory quadratic action with only directly driven fluxes. Auxiliary multipliers suffice on the tested time window. A single relative change in strength for both probe placements misses at least one by more than 6.97% on N and 11.87% on P.
+
 **[Eight measured fluxes give an interaction comparison](../threshold_readout/inverse_field.md)** that changes with temporal weighting after removing local gains. On the positive release the direction changes with probe placement. [A resonance of the response](../threshold_readout/beat_pole.md) leaves the inferred inverse response finite.
 
 **Registered v4 · Open locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-23)
