@@ -61,6 +61,19 @@ def test_packet():
     assert abs(data["split"]["phase"] - data["compact"]["phase"]) > 1.86
 
 
+def test_close_floors_round_down():
+    data = stored(c)
+    for label in ("compact", "split"):
+        row = data[label]
+        close, visibility = row["initial_close"], row["visibility"]
+        error = 2 * np.sqrt(2) * c.SCALE * c.EPS
+        raw = c.floor(close, visibility, 78)
+        reduced = c.floor(close - c.EPS, visibility - error, 20)
+        assert 0 <= raw - row["close_floor_78"] < 1e-8
+        assert 0 <= reduced - row["close_floor_20_with_error"] < 1e-8
+    assert p.reported_lower(0.9590608048908892) == data["compact"]["close_floor_78"]
+
+
 def test_eraser():
     for name in ("compact", "split"):
         trial = stored(c)[name]

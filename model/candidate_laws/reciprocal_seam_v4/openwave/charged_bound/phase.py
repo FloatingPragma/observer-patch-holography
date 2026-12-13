@@ -105,6 +105,12 @@ def evaluate(layers, launch, g):
     return np.array(results)
 
 
+def first_at(table, bounds):
+    # The last matching can leave a detector unchanged. Give its first
+    # occurrence within numerical resolution, without rounding the bounds.
+    return (abs(table - bounds) <= 1e-12).argmax(axis=0).tolist()
+
+
 def run():
     sw.gates()
     data, _, layers, _ = b.setup()
@@ -148,8 +154,8 @@ def run():
         comparisons=values,
         minima=table.min(axis=0).tolist(),
         maxima=table.max(axis=0).tolist(),
-        first_min=table.argmin(axis=0).tolist(),
-        first_max=table.argmax(axis=0).tolist(),
+        first_min=first_at(table, table.min(axis=0)),
+        first_max=first_at(table, table.max(axis=0)),
         release=table[0].tolist(),
         end=table[-1].tolist(),
     )

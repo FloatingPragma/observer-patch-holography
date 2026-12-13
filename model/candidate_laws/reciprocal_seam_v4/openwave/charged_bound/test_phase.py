@@ -58,6 +58,12 @@ def test_sharp_angle_and_mixed_bound():
             assert p.lower(prob) <= np.real(axis @ state @ axis) <= p.upper(prob)
 
 
+def test_first_extremum_ignores_tied_last_digits():
+    table = np.array([[0.0, 0.0], [1.0, -1.0], [1.0 + 1e-14, -1.0 - 1e-14]])
+    assert p.first_at(table, table.max(axis=0)) == [1, 0]
+    assert p.first_at(table, table.min(axis=0)) == [0, 1]
+
+
 def test_price_control():
     record = p.run()
     p.b.check(record, json.loads(Path(p.__file__).with_suffix(".json").read_bytes()))

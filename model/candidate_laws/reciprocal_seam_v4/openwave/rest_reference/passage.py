@@ -5,6 +5,7 @@ import json
 import subprocess
 from functools import lru_cache
 from hashlib import sha256
+from math import floor
 
 import numpy as np
 
@@ -19,6 +20,11 @@ WIDTH = 0.034
 RAYS = np.arange(-40, 41) / 5
 PANEL = ((0.4, 89), (0.7, 76), (1.0, 81))
 PHASES = np.array([1, -1, 1j, -1j])
+
+
+def reported_lower(value):
+    """Round only the stored lower bound down after amplified norm differences."""
+    return floor(value * 10**8) / 10**8
 
 
 @lru_cache(maxsize=16)
@@ -161,7 +167,9 @@ def collision(n, d, t, ldc=None, split=False):
         ports=ports,
         close=bank,
         shifts=[dx, dy],
-        inferred=float(-dy * q(1, 0.5 + d) / dx),
+        # This ratio amplifies platform differences in the subtracted means.
+        # Preserve the original ports and displacements for further inference.
+        inferred=round(float(-dy * q(1, 0.5 + d) / dx), 8),
     )
     # A coherent comparison of a complete guide with two matched controls.
     # In the second arm only the terms with the probe on the right can

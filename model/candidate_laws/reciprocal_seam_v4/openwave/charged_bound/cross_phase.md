@@ -41,7 +41,7 @@ For each amplitude use central differences d with step h = 10⁻⁶. Taylor's bo
 
     r = Σᵢ Dᵢ (|dᵢ| + h² Kᵢ³/6) + (D · K)²/2 + 10⁻⁸.
 
-The last allowance assumes absolute numerical errors below 10⁻¹¹ per evaluated amplitude, including the difference samples. The independent calculation uses direct signed words, scalar two-seat evolutions and contraction from both ends of the time interval. Agreement is checked to 2 × 10⁻¹³. This is a numerical check, without interval arithmetic. For return amplitude a use error 2|a|r + r². For F₂₈ = conjugate(b) c use |b|r_c + |c|r_b + r_b r_c. Fourier weights have absolute sum one.
+Round each slope bound |dᵢ| + h² Kᵢ³/6 up to a multiple of 10⁻⁷ before forming r. The signed derivatives with respect to w above use the derivative of the pair factor at every active step. The last allowance assumes absolute numerical errors below 10⁻¹¹ per evaluated amplitude, including the difference samples. The independent calculation uses direct signed words, scalar two-seat evolutions and contraction from both ends of the time interval. Agreement is checked to 2 × 10⁻¹³. This is a numerical check, without interval arithmetic. For return amplitude a use error 2|a|r + r². For F₂₈ = conjugate(b) c use |b|r_c + |c|r_b + r_b r_c. Fourier weights have absolute sum one.
 
 All paths keep the same stock totals at each count. An additive rest price per stock multiplies every amplitude by the same phase, cancelling from both readings. Neither a negative w nor a negative real interference establishes attraction, a conserved binding energy or a rest mass.
 

@@ -61,10 +61,16 @@ def test_pulse_comparison():
 
 
 def test_isolation_bound():
-    for r in json.loads(Path(o.__file__).with_suffix(".json").read_bytes())["results"]:
+    results = json.loads(Path(o.__file__).with_suffix(".json").read_bytes())["results"]
+    assert p.reported_lower(0.9596754325691587) == results[0]["continuation"]["bound40"]
+    for r in results:
         b = r["continuation"]
         distance = np.sqrt(2 * (b["accepted"] - b["return_modulus"]))
         assert abs(distance - b["chord"]) < 1e-12
+        for k in (20, 40):
+            escape = np.sqrt(b["accepted"] - b["initial"]) + k * distance
+            lower = max(0.0, b["accepted"] - escape**2)
+            assert 0 <= lower - b[f"bound{k}"] < 1e-8
         assert b["bound40"] <= b["direct40"] + b["omitted"] + 1e-11
         if r["split"]:
             assert b["direct40"] + b["omitted"] < 0.004

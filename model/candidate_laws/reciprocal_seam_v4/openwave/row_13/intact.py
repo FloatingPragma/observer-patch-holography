@@ -1,5 +1,6 @@
 """Vacancy support and coherent first-split comparisons on the signed ten."""
 
+from copy import deepcopy
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -10,6 +11,7 @@ from scipy.linalg import eigvalsh
 from . import escape as e
 from ..row_14 import class_charge, fragment_shape
 from ...research.repair_geometry import colour
+from ...runner import check
 
 STOPS = (8, 12, 16, 20, 24, 48, 52, 56, 60, 64, 68, 72, 76)
 
@@ -171,5 +173,27 @@ def read(mounted=False):
     )
 
 
+def check_replay(actual, expected):
+    """Compare rounded model probabilities separately from integer observations."""
+    # These three banks encode ideal probabilities to the nearest trillionth.
+    # At a half unit two reductions can round to adjacent integers. Keep the
+    # archived integer certificate and all other fields under their usual checks.
+    a, b = deepcopy(actual), deepcopy(expected)
+    for stop in STOPS:
+        for name in ("quiet_compact", "survival", "floor"):
+            x, y = [r["series"][str(stop)]["banks"].pop(name) for r in (a, b)]
+            if not all(type(z) is list and len(z) == 36 for z in (x, y)):
+                raise ValueError(f"Incomplete {name} at {stop}")
+            for j, (u, w) in enumerate(zip(x, y, strict=True)):
+                if not (
+                    type(u) is type(w) is int
+                    and 0 <= u <= 10**12
+                    and 0 <= w <= 10**12
+                    and abs(u - w) <= 1
+                ):
+                    raise ValueError(f"Changed {name}[{j}] at {stop}")
+    check(a, b)
+
+
 if __name__ == "__main__":
-    e.cli(read, __file__)
+    e.cli(read, __file__, verify=check_replay)

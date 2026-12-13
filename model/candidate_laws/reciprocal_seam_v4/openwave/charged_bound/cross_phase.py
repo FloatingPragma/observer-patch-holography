@@ -53,7 +53,7 @@ def instrument(layers):
     start = b.indices(m.SOURCE - space.lo)
     assert (space.lo, space.hi) == (1018, 1034) and space.cost.max() == 131
 
-    def amplitudes(parameters):
+    def amplitudes(parameters, *, tangent=False):
         g, s, w = parameters
         electric = space.cost * s / 9
         phase = np.exp(-1j * electric)
@@ -73,26 +73,38 @@ def instrument(layers):
                     positive.extend((i, k) for k in set(b.R) - {j, j + 1})
                 moving.append((i, j, u))
             gates.append((moving, positive))
-        v = np.zeros((space.size, 4, 4), complex)
+        v = np.zeros((space.size, 4, 8 if tangent else 4), complex)
+        branches = v.reshape(space.size, 4, -1, 4)
         v[start, m.NEGATIVE, 0] = 1
         for t in range(1, 29):
             moving, positive = gates[(t - 1) % 7]
             b.step(v, moving, phase, 1)
             for i, k in positive:
                 v[i, k] *= pairs
+                if tangent:
+                    # d/dw exp(-i(2g+w)) = -i times the same pair factor.
+                    v[i, k, 4:] -= 1j * v[i, k, :4]
             if t == 7:
                 for k in (3, 2, 1):
-                    v[flags == k, :, k] = v[flags == k, :, 0]
-                v[flags != 0, :, 0] = 0
+                    branches[flags == k, :, :, k] = branches[flags == k, :, :, 0]
+                branches[flags != 0, :, :, 0] = 0
             if t == 14:
-                unmarked = v[start, m.NEGATIVE].sum()
-        return np.array([unmarked, *v[start, m.NEGATIVE]])
+                unmarked = branches[start, m.NEGATIVE].sum(axis=1)
+        result = np.column_stack((unmarked, branches[start, m.NEGATIVE]))
+        return result if tangent else result[0]
 
     return amplitudes
 
 
+def slope_bounds(differences, norm):
+    # Subtraction followed by division by 2H amplifies last-bit differences.
+    # Round these upper bounds outwards, before propagating any radii.
+    slopes = abs(differences) + H**2 * norm**3 / 6
+    return np.ceil(1e7 * slopes) / 1e7
+
+
 def budget(amplitudes, params):
-    a = amplitudes(params)
+    a, dw = amplitudes(params, tangent=True)
     differences = np.array(
         [
             (amplitudes(params + d) - amplitudes(params - d)) / (2 * H)
@@ -100,12 +112,11 @@ def budget(amplitudes, params):
         ]
     )
     norm = np.array([8, 15, 1])[:, None] * np.array([14, 28, 28, 28, 28])
-    slopes = abs(differences) + H**2 * norm**3 / 6
+    slopes = slope_bounds(differences, norm)
     radii = ERROR @ slopes + (ERROR @ norm) ** 2 / 2 + 1e-8
     e, f, h = radii[[0, 1, 4]]
     p_radius = 2 * abs(a[0]) * e + e**2
     f_radius = abs(a[1]) * h + abs(a[4]) * f + f * h
-    dw = differences[2]
     dp = 2 * np.real(np.conj(a[0]) * dw[0])
     dF = np.conj(dw[1]) * a[4] + np.conj(a[1]) * dw[4]
     record = m.settings(a[1:])
