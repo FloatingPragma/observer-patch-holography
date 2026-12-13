@@ -1,5 +1,7 @@
 # Row 14 · Does a neutral centre become positive on its own?
 
+**[A positive centre, a negative middle shell and a positive rim](steady_charge.md)** persist on the two lowest lines with the neutral terminal selection. [All four low lines](../row_13/low_four.md) allow reversals. Thirteen consecutive sweep settings restore the two inner signs in the mean. A [separate reference](exchange_ref.md) cancels the companion price at launch and still permits an ordering reversal.
+
 **[A single endpoint still remembers the early charge](companion_memory.md)** on the specified balanced preparation. Its yes/no rule beats chance through count 86 and reverses at 87. Changing the source mixture can erase the distinction even for a receiver with the whole later history. This limits the use of a companion address as a permanent identity.
 
 **[Record the charge before filtering](charge_anchor.md)** on the shared twelve-holder guide. The early label predicts a small bias in the opposite direction at counts 52, 56, 60, 64 and 68. The reversal fails at 72. On [two other low preparations](low_profile.md) every input can return every one of the six triple charge patterns. The earlier spatial profile remains conditional on the preparation.

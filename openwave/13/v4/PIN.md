@@ -1,0 +1,3 @@
+# Candidate and source
+
+[Registered Reciprocal Seam v4](https://github.com/FloatingPragma/observer-patch-holography/blob/169eb8788f3fa67078beb2b2d773dbc9accb5b66/model/candidate_laws/reciprocal_seam_v4/SPEC.md) at `169eb8788f3fa67078beb2b2d773dbc9accb5b66` adds coherent exchange after release on the enrolled contacts. The initial repair and booked comparisons are unchanged. This packet uses only that candidate and its own simulated releases. The reference v3 comparison in the parent directory is separate. [Official M10](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#oph-m10) is on Interval Echo at `09f062f7`. No owner pin decision, new upstream registration, outgoing patch or filing is recorded here.

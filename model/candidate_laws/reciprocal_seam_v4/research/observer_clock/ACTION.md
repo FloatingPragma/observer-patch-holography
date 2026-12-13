@@ -1,5 +1,7 @@
 # What action follows from the source?
 
+**[One endpoint reads the two-line action](../../openwave/row_15/one_receiver.md)** on the ten occupied holders. The uncorrected sum of prices misses its beat. [Comparing a closed sequence of copies](../../openwave/row_15/closed_turn.md) explains the difference and a [changed interpolation](../../openwave/row_15/closed_extension.md) preserves every integer count. This action is defined on the two collective lines.
+
 **[Measure the switch work separately](../../openwave/row_15/switch_pair.md)**. On a prepared pair of triples the changed central cut accounts for the entire net work. On the [signed ten](../../openwave/row_15/switch_signed.md) the next active link borders that cut and contributes an exchange sign. It can dominate the answer. These are changes of the registered active generator on the observers’ own continuing records.
 
 **[A finite interacting action on six holders](../../openwave/row_15/joined_action.md)** follows from the ordered generators and a common duration interpolation. The [disconnected control](../../openwave/row_15/bridge_path.md) rules out requiring this action to vary continuously through the join and to give additive isolated means. [Selecting a turn by shorter delays](../../openwave/row_15/history_bridge.md) fails on another input. The source still predicts every individual visit. A physical rest price needs an independent comparison.

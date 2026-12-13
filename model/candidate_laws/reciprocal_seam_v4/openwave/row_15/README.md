@@ -1,5 +1,7 @@
 # Row 15 · Can the two nines be weighed separately?
 
+**[One holder reads the collective frequency](one_receiver.md)** and predicts the other holders’ charge tests at count 94. [Balanced timings](relative_clock.md) exclude every common signed allocation of the 45 visit terms. A [closed comparison](closed_turn.md) recovers the phase discrepancy with the [interpolation specified](closed_extension.md). A [two-count catalogue cycle](../rest_reference/catalogue_turn.md) has zero angle.
+
 **[One electric reading](switch_pair.md)** predicts the net change over three switches on two matched triples. On the [twelve-holder release](switch_signed.md) the sign of a neighbouring exchange can reverse the inference. Net work over the cycle differs from the sum of the visit costs and from the generator of the sweep.
 
 **[What happens when we disconnect two copies?](bridge_path.md)** On six holders the generator obtained by continuously scaling all visits and then withdrawing the bridge assigns a difference of π per sweep to two isolated preparations with identical local statistics. No additive price can do this. [Three shorter delays](history_bridge.md) recover every isolated sum. Carrying those prices through the join fails on a different input.
