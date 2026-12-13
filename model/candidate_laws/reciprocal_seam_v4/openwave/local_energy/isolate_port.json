@@ -1,0 +1,68 @@
+{
+  "manifest": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "input": "5e7181b4c72be5d0ddadc446b7013763d08632a54210f6583fe3f6795aa51200",
+  "reference": [
+    10,
+    36,
+    39,
+    37,
+    78
+  ],
+  "booked_table": "7537d4f64fd7e4e39cc2ed1dc9587b0639efaa67f6c8f4ee206e61fcf82be13a",
+  "static_prices": [
+    0.0780441097181999,
+    0.0780441097181999,
+    0.0780441097181999,
+    0.05878296595275102,
+    0.05676940804028747
+  ],
+  "chart": 30,
+  "outputs": {
+    "one_combination": {
+      "acceptance": 0.34381810113563943,
+      "no_arrival": 0.6561818988643606,
+      "returned": {
+        "rank": [
+          9,
+          10,
+          12
+        ],
+        "joint_min": 0.0014101210965168935
+      },
+      "copied": {
+        "rank": [
+          6,
+          6,
+          6
+        ],
+        "joint_min": 2.764205130994737e-18
+      },
+      "joint_error": 8.326672684688674e-17,
+      "probabilities": 904320,
+      "phase_omitted": 0.005292261301746176
+    },
+    "five_seams": {
+      "acceptance": 0.33571628993408054,
+      "no_arrival": 0.6642837100659195,
+      "returned": {
+        "rank": [
+          9,
+          10,
+          12
+        ],
+        "joint_min": 0.001376892668875748
+      },
+      "copied": {
+        "rank": [
+          6,
+          6,
+          6
+        ],
+        "joint_min": 2.4766107789894667e-18
+      },
+      "joint_error": 8.326672684688674e-17,
+      "probabilities": 904320,
+      "phase_omitted": 0.0051675532024504645
+    }
+  }
+}

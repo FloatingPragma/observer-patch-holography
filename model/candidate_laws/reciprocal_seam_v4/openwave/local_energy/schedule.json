@@ -1,0 +1,52 @@
+{
+  "manifest": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "archive": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+  "signed_drive": [
+    5,
+    21
+  ],
+  "prior": [
+    "322/105705",
+    "-1/35235"
+  ],
+  "zero_counts": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "control_at_five": [
+    "-322/105705",
+    "1/35235"
+  ],
+  "prime": 1000003,
+  "determinant": 298995,
+  "lower": {
+    "exposure": "433208543/2392830720",
+    "magnetic_slope": "3184729/23950080"
+  },
+  "first": [
+    {
+      "edge": [
+        10,
+        11
+      ],
+      "variance": 5.279100480991277,
+      "transfer": 0.49899172025489497,
+      "exposure": 0.18147821353027108,
+      "magnetic_slope": 0.1360352931943527
+    },
+    {
+      "edge": [
+        10,
+        13
+      ],
+      "variance": 6.013273961624872,
+      "transfer": 0.4988936742866747,
+      "exposure": 0.18145759103954864,
+      "magnetic_slope": 0.13597849220757754
+    }
+  ],
+  "signed_gain": 3.071229930085683e-05
+}
