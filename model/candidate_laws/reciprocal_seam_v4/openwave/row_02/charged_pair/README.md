@@ -10,6 +10,14 @@ to the name electron.
 
 [Preparations](modes.py) · [Registered flight](guide.py) · [Terminal experiment](weigh.py) · [Reader](meter.py) · [Readings](weigh.json) · [Independent replay](test_weigh.py) · [Algebra](Reading.lean)
 
+**[Deliver one lower into vacancies](formation.md).**
+A strict repair at 1951–1948 supplies a lower. With a single
+central contact the observers compare transfer and no transfer.
+The lowest joint price reverses sign when only the join changes.
+The receiving arm has positive inertia 2.0001341 to 2.0001342
+sweeps per squared cell at the bottom of its moving band on the
+first setting. It uses two counts per sweep.
+
 **[Count and weigh every line in the measured window](exchange.md).**
 Throughout the tested band exactly two lines occur on the repeated
 interior. At rest the positive inverse curvature lies between
@@ -450,6 +458,7 @@ python -B -W error -m "$p.launch"
 python -B -W error -m "$p.emission"
 python -B -W error -m "$p.exchange"
 python -B -W error -m "$p.impulse"
+python -B -W error -m "$p.formation"
 python -B -W error -m "$p.dispersion"
 python -B -W error -m "$p.opening"
 python -B -W error -m "$p.archived_openings"

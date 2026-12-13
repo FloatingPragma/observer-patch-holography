@@ -52,6 +52,14 @@ A [short calibration](../threshold_readout/origin.md) predicts the stationary fr
 
 ## Can one charged preparation supply both readings?
 
+**[Compare charge transfer with no transfer](charged_pair/formation.md).**
+At 1950 four charge readings per stop recover all eight frequencies
+of each arm. The two arms predict the lowest joint transfer
+price on five settings. Reversing the field at the join can
+change the sign of that price while preserving the inertia of
+the mobile lower. The lowest finite line lies below its moving
+band.
+
 **[Count and weigh both charged lines](charged_pair/exchange.md).**
 On the repeated five-count guide exactly two frequencies occur in
 the measured window for every tested pitch. The positive inverse

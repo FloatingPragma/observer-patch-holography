@@ -119,4 +119,26 @@ theorem crossing_factor (x y : F) (unit : x^2+y^2 = 1) :
     (x^2-y^2-x)^2 + (2*x*y-y)^2 = 2*(1-x) := by
   grind
 
+/-- Moving a lower across a rightward cut raises its flux by three.
+    Alternating cuts cancel in the formation comparison. -/
+theorem formation_alternation (f : F) :
+    ((f+3)^2-f^2) + ((-3-f+3)^2-(-3-f)^2) = 0 := by
+  grind
+
+/-- One measured pulse term interferes with the blank. All other
+    contributions cancel, even while a second transfer is possible. -/
+theorem local_formation (x y u v p : F) :
+    let right := fun a b => p+(x+a)^2+(y+b)^2
+    right u v - right (-u) (-v) = 4*(x*u + y*v) ∧
+    right v (-u) - right (-v) u = 4*(x*v - y*u) := by
+  dsimp
+  constructor <;> grind
+
+/-- Reversing the field on two identical arms subtracts four single
+    cut prices. The same shift results by reversing only the bridge
+    when all three original fields match. -/
+theorem formation_reversal (d left right : F) :
+    2*d + (left-2*d) + (right-2*d) = -2*d + left + right := by
+  grind
+
 end ReciprocalSeam.ChargedPair
