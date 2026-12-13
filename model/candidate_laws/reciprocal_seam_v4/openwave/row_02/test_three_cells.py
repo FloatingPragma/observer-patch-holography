@@ -68,6 +68,22 @@ def test_bulk_formula_against_every_terminal():
         assert (p - (1 - p) * np.cos(2 * theta)) ** 2 < r["checks"][0]["observed"][0]
 
 
+def test_export_encloses_the_unrounded_phases_on_both_calibrations():
+    for row in DATA["charged"]:
+        for phases, name in (
+            (row["fit"]["half_gap"], "nominal_half_gap"),
+            (row["inertia_times_neutral_speed_squared"], "nominal_inertia_scale"),
+        ):
+            saved = row[name]
+            for delta in (-2e-15, 0, 2e-15):
+                endpoints = [p + delta for p in phases]
+                assert m.units(endpoints) == saved
+                lo, hi = [m.planck.ev(p, 2) for p in endpoints]
+                assert saved["eV"][0] <= lo < hi <= saved["eV"][1]
+                assert saved["kg"][0] <= m.planck.equivalent_kg(lo)
+                assert saved["kg"][1] >= m.planck.equivalent_kg(hi)
+
+
 def test_mass_interpretation_and_energy_origin():
     _, links = m.wiring(False)
     for r, margin in zip(DATA["charged"], (8.42e-7, 2.497e-5), strict=True):

@@ -67,6 +67,8 @@ The sensitivity calculation allows absolute error 10⁻⁸ per simulated raw pro
 
 ## What a unit convention would give
 
+For the eV and kg intervals alone, round the lower phase down and the upper phase up to a grid of 10⁻¹² radians before conversion. This keeps last-bit differences in the simulated phases from changing the exported figures across numerical libraries. The comparisons above use the original intervals.
+
 Use [the proposed clock](../../../../../paper/screen_microphysics_and_observer_synchronization.tex) and [physical calibration import](../../../../../Lean/Thermodynamics/PhysicalCalibrationImport.lean) **conditionally**. At one Planck time per continuing count the [conversion](planck.py) is ℏδ/(2tₚ). Use [CODATA 2022](https://physics.nist.gov/cuu/pdf/all.pdf) tₚ = 5.391247(60) × 10⁻⁴⁴ s and [SI defining constants](https://www.bipm.org/en/measurement-units/si-defining-constants). The two nominal half-gaps are 1.52664 × 10²⁶ and 4.57964 × 10²⁶ eV, with mass equivalents 2.72148 × 10⁻¹⁰ and 8.16395 × 10⁻¹⁰ kg. The receipt varies the readings at fixed nominal tₚ. Its standard relative uncertainty adds about 1.1 × 10⁻⁵ in the scale. Fitting 511 keV would require incompatible count durations of about 1.61 and 4.83 × 10⁻²³ s for the same charge. Neither inference supplies an absolute mass for a [catalogue entry](../rest_reference/energy_index.md).
 
 ~~~sh

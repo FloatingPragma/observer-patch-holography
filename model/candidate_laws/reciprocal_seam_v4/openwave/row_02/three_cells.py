@@ -1,7 +1,7 @@
 """Compare a gapless speed, a signed fringe and a scalar field action on six holders."""
 
 from itertools import pairwise
-from math import asin, pi, sin, sqrt
+from math import asin, ceil, floor, pi, sin, sqrt
 
 import networkx as nx
 import numpy as np
@@ -179,7 +179,11 @@ def source_fit(fit):
 
 
 def units(interval):
-    ev = [planck.ev(x, 2) for x in interval]
+    # The clock multiplies last-bit phase differences by about 6e27.
+    # Enclose the endpoints on a picoradian grid for this export only.
+    lo, hi = interval
+    phase = (floor(lo * 10**12) / 10**12, ceil(hi * 10**12) / 10**12)
+    ev = [planck.ev(x, 2) for x in phase]
     return dict(eV=ev, kg=[planck.equivalent_kg(x) for x in ev])
 
 
