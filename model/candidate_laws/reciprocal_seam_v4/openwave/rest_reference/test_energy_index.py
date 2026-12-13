@@ -388,3 +388,99 @@ def test_stationary_switch():
     study["panels"]["panel_00"] = study["panels"]["panel_10"]
     with pytest.raises(ValueError, match="switch setting"):
         m.add_switch(c.two_link, study, charge, clock, c.meta)
+
+
+def test_charge_lift():
+    c = m.Catalogue()
+    panels = {name: d for g in c.two_link.values() for name, d in g.items()}
+    assert len(panels) == 12
+    assert sum(len(v) for v in c.releases.values()) == 164592
+    for name, rows in c.releases.items():
+        for i in (0, len(rows) // 2, len(rows) - 1):
+            by_id = c.issuer(int(rows[i, 0]))["two_link"]
+            assert len(by_id) == 2 and by_id == c.two_link[name]
+    for data in panels.values():
+        x = data["charge_lift"]
+        assert x["absolute_rest_energy"] is None
+        assert x["line_excesses"][0] == 0
+        assert abs(x["line_excesses"][3] - data["stationary_gap"]) < 1e-10
+        for start in (0, 3):
+            assert np.all(
+                np.diff(x["line_excesses"][start : start + 3]) > x["line_excess_radius"]
+            )
+        a, b = data["bounded_sweep"]["sharp"]["excess_interval"]
+        assert a - x["excess_radius"] <= x["sharp_excess"] <= b + x["excess_radius"]
+    study = json.loads((HERE / "charge_lift.json").read_bytes())
+    switch = (HERE / "switch_action.json").read_bytes()
+    charge = (HERE / "charge_energy.json").read_bytes()
+    with pytest.raises(ValueError, match="charge lift source"):
+        m.add_lift(c.two_link, study, charge, b"other control", c.meta)
+    study["panels"]["panel_00"]["phase_per_sweep"][3] += 0.1
+    with pytest.raises(ValueError, match="charge lift setting"):
+        m.add_lift(c.two_link, study, charge, switch, c.meta)
+
+
+def test_paired_prices():
+    """Enclose the difference using one shared bank of charge histories."""
+    from fractions import Fraction
+
+    c = m.Catalogue()
+    charge = json.loads((HERE / "charge_energy.json").read_bytes())
+    lift = json.loads((HERE / "charge_lift.json").read_bytes())
+    rational = np.vectorize(Fraction, otypes=[object])
+    err = 2 * Fraction(charge["per_rate_error"]) + 2 * (
+        Fraction("0.17") ** 10 + Fraction("1e-10")
+    )
+    paired, separate, negative = set(), set(), set()
+    for group in c.two_link.values():
+        for key, data in group.items():
+            x = data["charge_lift"]
+            r = charge["panels"][key]
+            a = lift["panels"][key]
+            # Solve the transposed system exactly on the stored binary inputs.
+            q, p = rational(a["phase_per_sweep"]), rational(r["duration_per_count"])
+            dq, dp = Fraction(a["phase_radius"]), Fraction(r["duration_radius"])
+            assert min(q[1:]) - q[0] > 2 * dq and min(p[1:]) - p[0] > 2 * dp
+            assert x["line_excesses"] == list(map(float, q - q[0]))
+            assert x["excess_radius"] == a["excess_radius"]
+            assert data["charge_energy"]["excess_radius"] == r["excess_radius"]
+            diff = q - q[0] - 2 * (p - p[0])
+            response = rational(np.vstack([np.ones(6), r["response"][:5]]))
+            aug = np.column_stack([response.T, diff])
+            for i in range(6):
+                aug[i] /= aug[i, i]
+                for j in range(6):
+                    if j != i:
+                        aug[j] -= aug[j, i] * aug[i]
+            weights = aug[:, 6]
+            assert np.all(weights @ response == diff)
+            exact = weights @ rational([1, *r["trials"]["sharp"]["rates"]])
+            delta = Fraction(x["sweep_minus_duration_excess"])
+            rad = Fraction(x["paired_radius"])
+            budget = sum(abs(weights[1:])) * err + 4 * dp + 2 * dq
+            assert budget + abs(exact - delta) < rad < Fraction("0.000969")
+            assert abs(delta) > rad + Fraction("0.00081")
+            paired.add(key)
+            inferred = diff @ rational(r["trials"]["sharp"]["populations"])
+            assert abs(delta - inferred) < Fraction("1e-11")
+            # Compare with separate source prices without the measured inverse.
+            lo, hi = data["conserved_duration_excess_interval"]
+            assert (
+                a["trials"]["sharp"]["direct"] - hi - rad
+                < delta
+                < a["trials"]["sharp"]["direct"] - lo + rad
+            )
+            if delta < 0:
+                negative.add(key)
+            # Control: propagate two independently reported excess intervals.
+            apart = Fraction(a["trials"]["sharp"]["excess"]) - 2 * Fraction(
+                r["trials"]["sharp"]["excess"]
+            )
+            assert abs(apart - delta) < Fraction("1e-10")
+            if abs(apart) > Fraction(a["excess_radius"]) + 2 * Fraction(
+                r["excess_radius"]
+            ):
+                separate.add(key)
+    assert paired == set(charge["panels"]) == set(lift["panels"]) and len(paired) == 12
+    assert separate == {"panel_00", "panel_02", "panel_04", "panel_10"}
+    assert negative == {"panel_06", "panel_07"}

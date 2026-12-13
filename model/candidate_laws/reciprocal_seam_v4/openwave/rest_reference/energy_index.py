@@ -500,6 +500,82 @@ def add_switch(panels, study, charge, clock, meta):
             )
 
 
+def add_lift(panels, study, charge, switch, meta):
+    """Attach the charge-only estimate of the bounded sweep excess."""
+    require(
+        study["manifest_sha256"] == PIN
+        and study["release"] == meta["release"]
+        and study["run"] == meta["run"]
+        and study["absolute_rest_energy"] is None
+        and study["inputs"]
+        == {
+            "charge_energy.json": sha256(charge).hexdigest(),
+            "switch_action.json": sha256(switch).hexdigest(),
+        }
+        and set(study["panels"]) == {k for group in panels.values() for k in group},
+        "charge lift source",
+    )
+    calibration = json.loads(charge)
+    source = calibration["panels"]
+    budget = 2 * calibration["per_rate_error"] + 2 * (0.17**10 + 1e-10)
+    for group in panels.values():
+        for key, data in group.items():
+            panel = study["panels"][key]
+            q = np.array(panel["phase_per_sweep"])
+            sharp = panel["trials"]["sharp"]
+            a, b = data["bounded_sweep"]["sharp"]["excess_interval"]
+            expected = (q - q[0]) @ source[key]["trials"]["sharp"]["populations"]
+            require(
+                panel["setting"] == source[key]["setting"]
+                and q.shape == (6,)
+                and 0 <= q.min()
+                and q.max() < 3.5
+                and q[0] == q.min()
+                and 0 < panel["phase_radius"] < 0.0003
+                and abs(q[3] - q[0] - data["stationary_gap"]) < 1e-10
+                and abs(expected - sharp["excess"]) < 1e-10
+                and 0 < panel["excess_radius"] < 0.01
+                and abs(sharp["excess"] - sharp["direct"]) <= panel["excess_radius"]
+                and a <= sharp["direct"] <= b,
+                "charge lift setting",
+            )
+            # The very same five frequencies enter both estimates. Subtract
+            # their coefficients before propagating their common uncertainty.
+            ref = source[key]
+            response = np.vstack([np.ones(6), ref["response"][:5]])
+            price = q - 2 * np.array(ref["duration_per_count"])
+            weights = np.linalg.solve(response.T, price - price[0])
+            contrast = float(weights @ np.r_[1, ref["trials"]["sharp"]["rates"]])
+            radius = (
+                2 * panel["phase_radius"]
+                + 4 * ref["duration_radius"]
+                + float(np.linalg.norm(weights[1:], 1)) * budget
+                + 1e-9
+            )
+            require(
+                abs(contrast - sharp["excess"] + 2 * ref["trials"]["sharp"]["excess"])
+                < 1e-10
+                and np.linalg.norm(response.T @ weights - (price - price[0]), np.inf)
+                < 1e-12,
+                "paired charge excess",
+            )
+            data["charge_lift"] = dict(
+                units="radians per two continuing counts",
+                preparation="Sharp release above its lowest bounded sweep line",
+                sharp_excess=sharp["excess"],
+                excess_radius=panel["excess_radius"],
+                line_excesses=(q - q[0]).tolist(),
+                sweep_minus_duration_excess=contrast,
+                paired_radius=radius,
+                paired_reference="rest_reference/paired_excess.md",
+                line_order="Even then odd under upper and vacancy exchange, increasing within each",
+                line_excess_radius=2 * panel["phase_radius"],
+                assumptions="Calibrated contacts, charge histories and stationary controls",
+                absolute_rest_energy=None,
+                reference="rest_reference/charge_lift.md",
+            )
+
+
 class Catalogue:
     def __init__(self):
         index = (HERE / "energy_index.json").read_bytes()
@@ -524,8 +600,10 @@ class Catalogue:
         add_charge_energy(self.two_link, json.loads(charge), timing, self.meta)
         clock = (HERE / "transition_clock.json").read_bytes()
         add_transition(self.two_link, json.loads(clock), charge, self.meta)
-        switch = json.loads((HERE / "switch_action.json").read_bytes())
-        add_switch(self.two_link, switch, charge, clock, self.meta)
+        switch = (HERE / "switch_action.json").read_bytes()
+        add_switch(self.two_link, json.loads(switch), charge, clock, self.meta)
+        lift = json.loads((HERE / "charge_lift.json").read_bytes())
+        add_lift(self.two_link, lift, charge, switch, self.meta)
         self.releases = {
             k: release_rows(self.blob, v)
             for k, v in self.groups.items()

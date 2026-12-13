@@ -2,6 +2,8 @@
 
 **Registered v4 · Open locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-23)
 
+**[One port distinguishes two exchange rules](../threshold_readout/band_control.md)** on each of [two measured transfer bands](../threshold_readout/transfer_scale.md) even with the initial setting and bridge loading hidden. The control works at counts 415 and 400. The registered rule still needs an intrinsic change with transferred momentum and an independent charged threshold.
+
 **[Two probes with the same charged launch](../threshold_readout/connected_scale.md)** give final order probabilities .187872 and .518431. [Measure at the collision](../threshold_readout/charge_detuning.md) with an electric step on the crossed link. The local electric to exchange ratio agrees within .8% under the stated precision and contact model. The detector resolves a 25% change confined to the encounter. The incoming settings leave the scale of the momentum transfer open.
 
 **[A fixed-strength probe](../threshold_readout/cell_probe.md)** and [opposite impulses](../threshold_readout/end_probe.md) resolve the same half-power crossing for a charged end mode on the ten holders. A moving launch with the same location probabilities reproduces the initial response. The [relative charges on the signed ten](../row_14/relative_profile.md) give a different test, insensitive to common translations. It resolves internal correlations on selected positive reports. The response of an independently identified body remains open.

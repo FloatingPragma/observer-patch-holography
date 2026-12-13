@@ -1,5 +1,7 @@
 # When does a measured charge line first affect a probe?
 
+**[Measure transfer at both ends](transfer_scale.md)** to select two disjoint bands. [Compare the two outgoing orders coherently](band_control.md) to separate the registered exchange from a changed contact with a single receiver. A loaded guide can change an apparent width even when the contact law stays fixed.
+
 **[Measure the interaction at the encounter](charge_detuning.md)**. With one biased cut the local electric and exchange readings resolve a 25% change confined to contact even when the final order probability moves by less than .00002. The [balanced control](connected_scale.md) shows a large change of order at fixed strength.
 
 **[Two impulses of opposite sign](end_probe.md)** and [one fixed electric strength](cell_probe.md) test the width of a charge profile. Its boundary and bias predict the crossing. Waiting another sweep distinguishes a matched moving preparation. A [separate comparison on the signed ten](../row_14/relative_profile.md) uses only the relative positions of charges.

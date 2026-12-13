@@ -1,6 +1,8 @@
 # What did the observers measure in the Collider?
 
-13 December 2026 · [Registered v4](../../SPEC.md) · [Scorecard](../../SCORECARD.md) · [Initial questions](PLAN.md) · [Scope of the independent review](REVIEW04.md)
+14 December 2026 · [Registered v4](../../SPEC.md) · [Scorecard](../../SCORECARD.md) · [Initial questions](PLAN.md) · [Scope of the independent review](REVIEW04.md)
+
+**[Two timing controls on the same source](proper_response.md)** recover the stationary derivative using integer counts. Under the stated common-volume assumptions a shared area response of rank one fails on two hidden preparations. The area response of an actual reconstructed geometry still needs to be derived.
 
 **[One holder's two history frequencies](metric_response.md)** identify opposite second derivatives of phase on preparations with equal adjacent tables. A three-count comparison tests the sign. The derivative is taken in the specified continuation of the source visits. A physical lapse and a fixed-volume area response remain open.
 

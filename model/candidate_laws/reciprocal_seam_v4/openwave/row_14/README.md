@@ -1,5 +1,7 @@
 # Row 14 · Does a neutral centre become positive on its own?
 
+**[Record the charge before filtering](charge_anchor.md)** on the shared twelve-holder guide. The early label predicts a small bias in the opposite direction at counts 52, 56, 60, 64 and 68. The reversal fails at 72. On [two other low preparations](low_profile.md) every input can return every one of the six triple charge patterns. The earlier spatial profile remains conditional on the preparation.
+
 **[Two joint electric readings](../row_13/bridge_cost.md)** after separation predict the next charge transfer. Changing the colour preparation preserves those readings and the transfer rate while raising the exchange cost. A charge profile alone cannot establish the mass difference.
 
 **[Two holders can compare one bit](last_pair.md)** at either of two ages. The absolute probability of a lower and a vacancy separates the full positive family from the sixteen specified splits, including coherent combinations. [Pulse signs](pulse_range.md) alone can be [imitated by a split](split_pulse.md).

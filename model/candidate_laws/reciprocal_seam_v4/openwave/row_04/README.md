@@ -1,5 +1,7 @@
 # Row 04 · Does a released excitation persist under registered v4?
 
+**[One repeated comparison](../row_13/double_port.md)** excludes complete support on the specified two-fragment alternatives at every count after a [single extra preparation pass](../row_13/one_filter.md). This is a separate distributed release on twelve holders. The moving-pair result and its scope are unchanged.
+
 **[How recently could the signed ten have split?](../row_13/split_reach.md)** Two electric reports exclude a neutral division at the middle throughout the preceding sweep on over 63% of launches at either tested stop. This separate finite test leaves the earlier persistence theorem and its preparation unchanged.
 
 **[Check the two ends explicitly](../row_30/end_action.md)** on the charged guide. One stationary pattern lies inside the moving wave gap. It gives the same sharp charge profile at every count and follows the end conditions. The all-time change test applies to the stated travelling launches. This stationary preparation lies outside that family.

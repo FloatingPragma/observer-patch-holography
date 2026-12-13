@@ -1,5 +1,9 @@
 # Row 15 · Can the two nines be weighed separately?
 
+**[A second reading of the same port](packet_width.md)** forces a spread of sweep phases on every input in four released families. [One complete sweep](clock_alias.md) can hide more than a factor of four in the measured visit cost. Comparing a single visit instead distinguishes the releases.
+
+**[Four shorter delays](count_energy.md)** and balanced relative clock origins recover an additive sweep price for all 14,400 isolated mode pairs under the specified calibration. Reproducing two of those means on the joined guide requires occupied width greater than 2π + .47 radians. The comparison does not yet isolate either body's rest energy.
+
 **[One sweep with both halves isolated](fragment_branch.md#what-happens-without-reconnection)** distinguishes the calibrated duration price from the generator of the sweep on every tested split. Reconnecting the halves changes the distribution of sweep energies. A generator reproducing the isolated means on two positive inputs would need more than 2π + .30 radians of spectral width per sweep.
 
 **[The two halves have independent duration calibrations](../row_13/fragment_meter.md)** when the final exchange is replaced by an electric wait. Every conserved price on the joined guide differs in root mean square from their sum by over .014 radians per sweep on the count-20 split. The bound allows agreement in mean on a given input and gives no absolute mass.
