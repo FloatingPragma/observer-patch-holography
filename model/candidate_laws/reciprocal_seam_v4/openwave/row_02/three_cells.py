@@ -23,25 +23,32 @@ PROBES = (Z, np.array([1, 1]) / sqrt(2), np.array([1, 1j]) / sqrt(2))
 def book(links, f):
     """Use a common exterior on all six placements within a preparation."""
     assert [links[e] for e in EDGES] == [4, 24, 21, 23, 15]
-    order = tuple(sorted(EDGES, key=links.__getitem__))
+    return alternating(links, f, PATH)
+
+
+def alternating(links, f, path):
+    """Close an even open path with one fixed exterior for all positions."""
+    assert len(path) >= 6 and len(path) % 2 == 0 and not set(path) & {0, 1, 2, 3}
+    edges = tuple(pairwise(path))
+    order = tuple(sorted(edges, key=links.__getitem__))
     charged = f is not None
     label = 5 if charged else 4
     fields = {
         e: ((f if j % 2 == 0 else -3 - f) + 3 * (j < 2)) if charged else 0
-        for j, e in enumerate(EDGES)
+        for j, e in enumerate(edges)
     }
-    stock = {a: label if a == PATH[2] else 0 for a in PATH}
+    stock = {a: label if a == path[2] else 0 for a in path}
     s = Sector(order, stock, [fields[e] for e in order])
     assert [{order[j] for j in layer} for layer in s.layers] == [
-        set(EDGES[::2]),
-        set(EDGES[1::2]),
+        set(edges[::2]),
+        set(edges[1::2]),
     ]
     graph = nx.Graph()
     graph.add_edges_from(sorted(links))
-    graph.remove_edges_from(EDGES)
+    graph.remove_edges_from(edges)
     held = {1: 1, 2: 1, 3: 1} if charged else {}
     demand = dict.fromkeys(graph, 0) | held
-    demand[PATH[2]] = -3 if charged else 0
+    demand[path[2]] = -3 if charged else 0
     for (a, b), value in fields.items():
         demand[a] -= value
         demand[b] += value
@@ -54,7 +61,7 @@ def book(links, f):
     ix = []
     for w, flux in zip(s.words, s.fluxes, strict=True):
         pos = s.owners[w.index(label)]
-        ix.append(PATH.index(pos))
+        ix.append(path.index(pos))
         net = dict.fromkeys(graph, 0)
         for (a, b), e in (outside | dict(zip(order, flux, strict=True))).items():
             assert links[a, b] == links[b, a] > 0
