@@ -6,6 +6,17 @@
 
 The [neutral comparison](NEUTRAL.md) uses registered v4. The circuit calculations explore what happens if matter and the transverse field can act together on the same links. The registered tree experiment, the [scoped persistence proof](../row_04/SCOPE.md) and the [booked gauge comparisons](../../GAUGE.md) retain their original domains. Any wider release still needs its own tests of persistence and gauge response.
 
+## Four shared questions
+
+| Question | New comparison | Still to establish |
+|---|---|---|
+| Which energy pays for a change of partner? | [One simultaneous action](COMMON.md) conserves a measurable energy with both contacts active. Both far receivers see a first-count difference above .000217, where the split operation gives zero. | Whether this timing and reach follow from the local record protocol. The proposal changes the release schedule. |
+| Does the same group stay bound? | [A complete sweep](BINDING.md) on 457 holders keeps nine of ten within ten sites about 95.3% of the time even without the electric term. | Identify the moving group independently of its membership and compare against a measured breakup threshold. |
+| Can the holders agree on a phase scale? | [Two settings and three probabilities](BRANCH.md) fix the two positive rates on exact bridge data. A [field pulse and complete-source interference](SCALE.md) check the scale and remove the contribution of one parked cut. | A rest reference for the separated bodies and an intrinsic change of coupling after accounting for propagation and timing. |
+| Does the measured source change the reconstructed geometry? | [A bridge clock beside the field](GEOMETRY.md) recovers the same prescribed chart. The released and held sources give different action slopes along a fixed-total-area variation. | A stress measurement that predicts an independent change of clocks or ranges on the same region. A source-independent chart action with only that magnetic variation cannot do this at those settings. |
+
+The bridge and sweep tests use the registered comparison. The two circuit proposals differ from it and from each other. The geometry test combines a compatible bridge clock with the earlier split operation. These results cannot be pooled as evidence on one frozen candidate.
+
 ## A test with two receivers
 
 Suppose 10 and 11 can trade a charge. A distant observer sees a changing electric signal. Some of it can be an echo from arranging the experiment. To isolate what the charge did later, first measure how a known input travels to that receiver.
@@ -38,16 +49,16 @@ The [response to changing a face area](../joint_field/AREA.md) tells how the sup
 * **14 and 15.** With just charge comparisons and exchanges, three symmetric neutral preparations give the same internal readings. On registered v4, [one known vacancy](NEUTRAL.md) lets observer 1553065136 tell the difference statistically. At detector count 37 the lower returns with probability .097799 for a vacancy and .510542 for an occupied neutral site. Sharp load offers a direct check. The neutral profile is measurable under this preparation. Its rest energy and the identity of a bound body are open.
 * **23.** The two-receiver comparison removes propagation in a specified experiment. Different incident bands can still give the same three local inputs. An intrinsic scale dependence and a threshold related to a measured lightest charge remain open.
 
-**Next decision.** The [whole alternation](CYCLE.md) excludes both separate pulses and rotations undone after free propagation in the same class. Test a genuinely joint operation involving the magnetic variables during exchange. Keep the incoming field fixed and vary the starting pair. Require a remote comparison that separates the result from a single preparation and a separately checked work balance at changes of partner. Keep the equal-charge and bridge controls. The present failures give no reason to add a free work counter or alter primary repair.
+**Next decision.** The [whole alternation](CYCLE.md) excludes both separate pulses and rotations undone after free propagation in the same class. The [simultaneous action](COMMON.md) evades this exclusion but changes the first-count signal. Check whether local records can permit that response with the same clock calibration. Require a remote comparison that separates the result from a single preparation and a separately checked work balance at changes of partner. Keep the equal-charge and bridge controls. The present failures give no reason to add a free work counter or alter primary repair.
 
 ## Replay
 
-Release `20261203-electric-seams-v1`, Level 1 seed 2026120113, manifest SHA-256 `af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3`. For the two [camera layouts](NEUTRAL.md#provenance-and-replay) use `level202-r7904`, manifest SHA-256 `c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac`. The archive supplies geometry. The new readings are simulated follow-ups. Omit `--mounted` to use the deposited data. From RER run
+Release `20261203-electric-seams-v1`, Level 1 seed 2026120113, manifest SHA-256 `af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3`. For the two [camera layouts](NEUTRAL.md#provenance-and-replay) use `level202-r7904`, manifest SHA-256 `c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac`. The [Level 3 timing trial](SCALE.md#replay) uses manifest SHA-256 `3d219cfc680b34b9ac5a66d3b6e870b5d0a23f1e7370322791dee0dac3801135`. The archive supplies geometry. The new readings are simulated follow-ups. Omit `--mounted` to use the deposited data. From RER run
 
     export OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
     m=model.candidate_laws.reciprocal_seam_v4.openwave.local_energy
     x=model/candidate_laws/reciprocal_seam_v4/openwave/local_energy
-    for r in reach invariant contact cycle rank late neutral probe; do
+    for r in reach invariant contact cycle rank late neutral probe common binding branch scale geometry; do
       .venv/bin/python -B -W error -m "$m.$r" --mounted || exit 1
     done
     .venv/bin/python -B -m pytest -q -p no:cacheprovider -W error -o consider_namespace_packages=true "$x"

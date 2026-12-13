@@ -48,3 +48,5 @@ On the [three-holder test](../joint_field/README.md), replacing the neutral uppe
 ## Can we measure the neutral component directly?
 
 On registered v4 the [known-vacancy test](../local_energy/NEUTRAL.md) separates symmetric neutral preparations that internal charge readings cannot distinguish. The detector at 1553065136 sees a return with probability .510542 for an occupied neutral site and .097799 for a vacancy after 37 detector counts. The inferred profile agrees with the independent load comparison. This is terminal staging with a supplied reference. Neither the identity of a freely moving neutral body nor a mass difference follows.
+
+The [complete-source interference comparison](../local_energy/SCALE.md) removes the exact contribution from one companion cut. It leaves a phase of −.114994 radians on this prepared comparison, with visibility below one. This phase alone cannot rank the masses of two isolated bodies.

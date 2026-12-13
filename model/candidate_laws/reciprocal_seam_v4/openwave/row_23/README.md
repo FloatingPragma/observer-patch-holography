@@ -27,3 +27,7 @@ On the Level 1 path, [26 free field lines](../joint_field/LINES.md) reach both m
 ## Does removing free propagation isolate an intrinsic coupling?
 
 On the [alternating contacts](../local_energy/PROBE.md) a reconstruction from 0–3 and the idle holder predicts all twelve independent readings on 33–74. On the strict trial it gives −.146270 at count four. Using just the final charge locations gives −.204091. There is frequency dependence even at fixed coupling, and different incident bands can produce identical local inputs for three contacts. This removes a source of confusion in the proposed extension. The intrinsic change and its onset remain open.
+
+## Can the charged line be predicted independently?
+
+[Two settings on 16–12](../local_energy/BRANCH.md) determine the two positive rates on the exact model predictions. A [signed field comparison](../local_energy/SCALE.md) checks the common scale and predicts a half setting of 1.41438721 on 100–103. The interaction coefficient is fixed throughout. The field phase gap and the quadratic energy gap also differ by a mode-dependent factor. These effects need to be separated from a genuine change of interaction with scale.

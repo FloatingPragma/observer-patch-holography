@@ -23,3 +23,7 @@ The [joint field test](../joint_field/ENERGY.md) reconstructs the inherited free
 ## Can a simpler pulse fix the energy?
 
 [Moving the exchange](../local_energy/CONTACT.md) to the middle balances an equal mixture, while the two sharp launches still miss by ±.0045345. The [separate](../local_energy/INVARIANT.md) and [joint](../local_energy/JOINT.md) electric pulses admit only constant conserved readings in the tested operator class on the specified circuit sectors. Even after a [whole change of partners](../local_energy/CYCLE.md), the same A reading rises by .0137592 for a rotation control that conserves it on a fixed pair. [Counting neutral occupants](../local_energy/NEUTRAL.md) on registered v4 fixes one ambiguity of identification but supplies no cost per occupant.
+
+## Can we fix the clock and remove the companion price?
+
+[Two bridge settings](../local_energy/BRANCH.md) distinguish the exchange and electric coefficients in phase units per count. In a [complete-source test](../local_energy/SCALE.md), the parked ninth cut contributes exactly −1/12 radian. The remaining phase is sensitive to dynamics, but adding a common price per occupied site and another per upper still leaves all these readings unchanged. The offset changes the assigned energies of the two separate nines.

@@ -39,3 +39,7 @@ With both openings on the [two camera layouts](../joint_field/RETENTION.md), eve
 ## Could a remote signal be left over from preparing the group?
 
 In a [controlled circuit trial](../local_energy/RANK.md), a single magnetic preparation mimics a second source signal. A receiver using counts two through five can reject that particular explanation for the proposed joint operation. Even a continuing response does not give the energy needed to split the group. The [fixed-contact energy](../local_energy/CONTACT.md) changes when the active pair changes. The two changes [do not cancel over the period](../local_energy/CYCLE.md).
+
+## Does allowing a group to move help?
+
+[On the 457-holder path](../local_energy/BINDING.md), search for any nine of ten after one full sweep, allowing every position. About 95.3% fit inside ten sites even with the electric term removed. Every load-only pass fraction on any one fixed compact start changes by less than .005621 under that removal. A comparison of charge-sensitive breakup costs on the same identified group remains open.
