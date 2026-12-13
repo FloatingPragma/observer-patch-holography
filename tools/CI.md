@@ -8,8 +8,9 @@ replays run nightly.
   newer push to a pull request cancels its older run.
   * `checks` validates the claim and observable registers, the claim views, axiom consistency, reader
     prose style, receipt paths and the Lean trust inventory, and tests the register and CI tools.
-  * `model` runs the model test suite in five parallel parts. Each of the three Reciprocal Seam jobs checks out
+  * `model` runs the model test suite in six parallel parts. The three jobs for `reciprocal_seam` check out
     the public Large Defect Collider beside this repository at the revision pinned in `ci.yml`.
+    `reciprocal_seam_v4` runs separately from the other candidate laws.
   * `papers` rebuilds every review PDF and the book and requires the committed PDFs to match.
 * `.github/workflows/lean.yml` runs the change-aware Lean build when `Lean/**` or a Lean-facing tool changes.
   `tools/check_lean_ci_budget.py` keeps every job under 30 minutes. A pull request saves its Lake build
