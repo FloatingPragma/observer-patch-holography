@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 
 import numpy as np
+import pytest
 from scipy.linalg import expm
 
 from . import dressing as d
@@ -12,6 +13,31 @@ from ...runner import check
 
 SAVED = json.loads(Path(d.__file__).with_suffix(".json").read_bytes())
 CHART = SAVED["chart"]
+
+
+def test_port_readout_does_not_amplify_norm_drift():
+    # A few ulps per sweep accumulate enough to move the inferred field
+    # at the 1e-12 level if the decoder assumes unit incident probability.
+    u = -d.B
+    law, fields = d.sector(CHART, u)
+    f = np.eye(15)
+    for layer in law.layers:
+        f = expm(-1j * law._generator(layer)) @ f
+    states = d.flights(f * (1 + 8 * np.finfo(float).eps))
+    np.testing.assert_allclose((abs(states) ** 2).sum(1), 1, rtol=0, atol=1e-15)
+    for j in d.CUTS:
+        sign = 1 if j < 2 else -1
+        sharp = np.eye(15)[np.flatnonzero(fields[:, j] == 4 * sign)[0]]
+        raw = d.ports(CHART, u, j, np.vstack((law.launch(), sharp, states)))
+        _, means = d.read_field(raw, sign)
+        np.testing.assert_allclose(
+            means, abs(states) ** 2 @ fields[:, j], rtol=0, atol=1e-12
+        )
+    # A lossy map must still fail, including loss outside this input.
+    with pytest.raises(AssertionError):
+        d.flights(0.999 * f)
+    with pytest.raises(AssertionError):
+        d.flights(np.ones((15, 15)) / 15)
 
 
 def test_replay():
