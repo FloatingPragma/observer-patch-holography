@@ -2,7 +2,7 @@
 
 **Registered v4 · Open locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-23)
 
-[Two reports per link](../threshold_readout/origin.md) predict the relative stationary frequency on all twelve prepared histories. One calibrated unit change then fixes the quadratic coefficient under the stated convention. A change of field setting alone supplies no independent change of physical scale.
+[Two reports per link](../threshold_readout/origin.md) predict the relative stationary frequency on all twelve prepared histories. [Using both links](../threshold_readout/branches.md) excludes longer rotations at the unequal-price setting on the stated domain. One calibrated unit change then fixes the quadratic coefficient under the stated convention. A change of field setting alone supplies no independent change of physical scale.
 
 [Three wave numbers](../probe_scale/README.md) return the same coefficient. A [controlled onset](../threshold_readout/README.md) moves under one extra unit of middle circulation. [Removing the measured transfer](../threshold_readout/inverse.md) recovers 1/108 despite the variation in the response. The onset on this supplied guide does not establish running at a core radius.
 

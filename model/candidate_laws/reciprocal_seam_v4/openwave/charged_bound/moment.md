@@ -10,7 +10,7 @@ Use the same calibrated signs and matched first layer as in the [parity comparis
 
     Q′−Q,   J′−J,   M′−M−J.
 
-Allow arbitrary additions to Q, J and M from the sharp charge and electric readings, including weighted sums of link squares and their first moments. Even the coefficients and weights can depend on address and count. Require the same prescription on the two launches. By [first-sweep insensitivity](parity.md#why-the-first-sweep-is-insensitive) every such correction agrees between signs at both stops. Taking the symmetric minus alternating contrast therefore removes every added term. This also covers nonlinear functions of the terminal electric distributions used as additive terms. A joint phase and electric instrument or a sign-dependent coefficient would require another test.
+Allow arbitrary additions to Q, J and M from the sharp charge and electric readings, including weighted sums of link squares and their first moments. Even the coefficients and weights can depend on address and count. Require the same prescription on the two launches. By [first-sweep insensitivity](parity.md#why-the-first-sweep-is-insensitive) every such correction agrees between signs at both stops. Taking the symmetric minus alternating contrast therefore removes every added term. This also covers nonlinear functions of the terminal electric distributions used as additive terms. Changing X inside QX can introduce mixed terms outside this class. A joint phase and electric instrument or a sign-dependent coefficient would also require another test.
 
 ## An exact two-launch contrast
 

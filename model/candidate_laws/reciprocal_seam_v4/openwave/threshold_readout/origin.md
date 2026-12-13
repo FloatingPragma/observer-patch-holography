@@ -22,7 +22,7 @@ On the first informative visit every component contains the lower on the same en
 
     g = asin(√(|p−b| (1+q²))) / √(1+q²).
 
-Use this g for both contacts. Higher rotation branches require a separate [clock comparison](../slice202/turns.md). The first example at the original setting gives (p,o) = (.499698,.473490) at B and (.250000,.513263) at H. The recovered g is π/4 and (D_H,D_B) = (−1/12,1/12) in radians per count.
+Use this g for both contacts. [Both contacts together](branches.md) exclude every longer branch at the second setting for exact data with common g. At finite precision that exclusion needs an exposure bound. At the first setting an explicit rival agrees with all four probabilities and fails a third-count sign comparison. The first example at the original setting gives (p,o) = (.499698,.473490) at B and (.250000,.513263) at H. The recovered g is π/4 and (D_H,D_B) = (−1/12,1/12) in radians per count.
 
 ## From the reports to B's peak
 
