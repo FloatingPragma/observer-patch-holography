@@ -10,6 +10,12 @@
 
 ## Current research
 
+**[Can a collision weigh a pair?](openwave/rest_reference/passage.md)** Two collision measurements predict a stationary frequency of 1.85428 radians per sweep. An independent local clock gives 1.85459. [After the encounter](openwave/rest_reference/continued.md) the two left reports stay close and the third stays separate with probability above 99.2% at each of 40 further complete stops. This comparison leaves the absolute energy scale free.
+
+**[What an early charge report excludes](openwave/row_13/intact.md)** On the signed ten a successful count-12 report rules out an earlier vacancy between neutral charged fragments at completed counts. A [fixed detector](openwave/row_15/phase_filter.md) that rejects the later split contribution works for only three consecutive stops in its restricted space. [Keeping the wider colour comparison](openwave/row_13/common.md) recovers both the launch and the count with probability .085 across eight stops. [A reference chosen at launch](openwave/row_15/calibrated.md) gives unequal phase increments.
+
+**[What the action predicts](research/observer_clock/ACTION.md)** The exchange gives a collision phase and a [local response to changing the contact duration](openwave/consensus/local_duration.md). [Two moving charges](openwave/threshold_readout/rank_price.md) test the price at the same contact with the companion on either side. The coefficient stays fixed in these comparisons.
+
 **[Can motion pay for an electric crossing?](openwave/rest_reference/step.md)** On a 200-holder guide a weak step almost balances. At a stronger step the field and the moving pulse both gain. [Three endpoint frequencies](openwave/rest_reference/refraction.md) determine inertia on a supplied standing wave. A [sharp transmission threshold](openwave/threshold_readout/edge.md) appears even with constant electric coupling.
 
 **[Can another observer collect the difference?](openwave/row_15/receiver.md)** On the signed ten, a separate receiver cannot collect different amounts while preserving perfect phase contrast. [Allowing common work](openwave/row_15/prices.md) still excludes the 63 tested terms as an additive price. [A collision after a split](openwave/row_13/fragment.md) can recreate the compact colour and charge signals. Binding and absolute rest energies remain open.

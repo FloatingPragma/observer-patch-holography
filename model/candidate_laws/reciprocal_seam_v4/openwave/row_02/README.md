@@ -2,6 +2,8 @@
 
 **Registered v4 · Open locally · Expected 🚧.** [OpenWave criterion](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L94-L137) · [Assessment](../REVIEW.md) · [Specification](../../SPEC.md)
 
+**[Measure the shift after a collision](../rest_reference/passage.md)** and compare the outgoing signal with the target and probe sent alone. The corrected phase estimate is 1.85428 radians per sweep versus 1.85459 on a separate stationary reference. The [actual finite packet](../rest_reference/packet_clock.md) reads 1.85311 [before and after](../rest_reference/outgoing.md) at the quoted precision. Its placement remains [compact after passage](../rest_reference/continued.md) in the tested window. These relative measurements preserve the number of stocks. A common price for creating each stock still cancels.
+
 [Three stationary charge frequencies](../rest_reference/refraction.md) recover an inertial coefficient of 2 per two-link cell and five-count sweep. A second launch checks a predicted ratio on the far side. The [moving pulse](../rest_reference/step.md) detects a relative price but also a whole-turn ambiguity. The same inventory is present at each stop, so an arbitrary common stock cost still cancels.
 
 [One local charged impulse](../rest_reference/local_force.md) predicts an inertia of 2 and a relative gap of π on the seven holders. The [measured currents](../rest_reference/shell.md) exclude reading that gap as twice the rest energy of opposite relativistic branches using translation phase and sweep phase. The nonlinear sine relation holds on the alternating continuation. The launched pulse can disperse.

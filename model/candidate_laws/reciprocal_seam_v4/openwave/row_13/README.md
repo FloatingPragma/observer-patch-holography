@@ -2,6 +2,12 @@
 
 **Registered v4 · Partial locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-13)
 
+**[One comparison identifies the stop and restores the launch](common.md)** with probability 8.5% per original attempt at all eight calibrated stops. It acts on a broad set of compact colour alternatives and needs no clock label. Outside the set it flags fewer than .6% and returns a wrong age. This demonstrates recoverable information on the whole ten. It leaves the identity and binding of either nine open.
+
+**[An early report rules out a previous split](intact.md)** for a specified vacancy between neutral charged fragments at completed counts. In a separate monitored experiment more than .829 survive the adjacent-vacancy test and more than .137 also give a compact octet signal per launch at every complete sweep from count 48 through 72. [The same coherent detector](../row_15/phase_filter.md) cannot remove the net split amplitude over four consecutive stops in its 24-pattern space. A conserved energy threshold for breakup remains open.
+
+A [charge and colour comparison](../row_14/compact_readout.md) on the same aperture separates N and P in the mean on fresh copies. The receiver can record its settings directly and needs no coherence across terminal patterns.
+
 [Two colour settings](octet.md) reveal correlations that a pair of independent groups cannot reproduce at the same charge and price. Yet [one encounter after separation](fragment.md) can regenerate even the compact signal. The same accepted reports are possible from either initial class. On uninterrupted copies [a separate receiver](../row_15/prices.md) cannot restore additive balance in the tested family with perfect phase retention. An independent measurement of binding remains necessary.
 
 [Two electric cuts](../row_14/class_charge.md) separate the mean charge of the two initial preparations at every full sweep from counts 52 through 76, with all attempts retained. [Four reported addresses](identity.md) distinguish neutral and positive launches with a small guaranteed advantage through count 64. A different detector retaining [both fragments coherently](branch_readout.md) succeeds on at least 81.91% **conditional on a rare split**. On those passes [the next contact price rises by at least π/2](herald.md) before any motion. Only about a quarter still have both middle vacancies one sweep later. These are tests of what survives the split. The binding threshold remains open.

@@ -1,5 +1,7 @@
 # When does a measured charge line first affect a probe?
 
+**[Two moving charges](interleaved.md)** give a fringe that all but disappears at eleven shared links and recovers at thirteen. The interaction price per link stays constant. [Two reports on one contact](rank_price.md) distinguish the price gradients of the ordered charges and predict a later return after contact.
+
 [Sharp charge reports](front.md) distinguish 2,048 sign choices and a planted response hidden from the sum of line shifts. On the [longer electric guide](edge.md) the same price is recovered for a wave that propagates and one that decays rapidly. A transmission edge alone cannot establish running.
 
 **A one-count transfer predicts the first oscillation at π/6 radians per sweep.** The long and short spatial patterns both detect it. The middle pattern misses it exactly. Raising one link’s reference by one moves the line to .539985 and makes it visible to that same middle probe. The calibrated electric coefficient remains 1/108 throughout.

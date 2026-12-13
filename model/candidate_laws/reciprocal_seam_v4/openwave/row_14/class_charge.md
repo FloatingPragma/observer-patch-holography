@@ -33,6 +33,17 @@ For the six stops 52 through 72 an absolute error of .003 e in the final mean in
 
 **One trial.** The difference of the two cuts can give any integer from −6 to 6 before division. At both 52 and 64 every such outcome has predicted probability above .000346 on either class for every minority input, by independent sums of the sharp word probabilities. No single outcome certifies the launch. A randomized guess P with probability 1/2 + .23(Q/e − .15) is legal over [−2,2] and succeeds with probability above .50072 on either class through the six stops ending at 72. This is a small one-copy advantage. It uses no optimized address table.
 
+## When the split monitor is hidden
+
+The [two schedules](../row_13/intact.md) admit a sharper comparison on the eight complete sweeps from count 48 through 76. In the unmonitored release let W = 1. With the monitor let W indicate survival, scoring earlier stops as zero. Write q = W Q/e. The [exact checks on the rounded records](test_schedule.py) give
+
+* Mean q − .147 W below −.00015 for N and above .00015 for P on free copies.
+* Mean q − .1494 W below −.00015 for N and above .00015 for P on monitored copies.
+
+Use the threshold for the recorded schedule. The bounds come from leading minors of both three-column blocks and are retrospective. Even 10⁻⁵ error per input score mean (including rounding and threshold calibration) leaves both signs distinguishable by the row-sum estimate below.
+
+If the experimenter may mix the two schedules and the ages while withholding both, even knowing the two means of q and W exactly can fail. Normalize each of the following vectors in the minority basis A,B,C. At 52 use N with (4, −7+i, 6) and the monitor. Compare a mixture of three P trials with (5, 1, 0) monitored at 76, (6, 6+5i, i) free at 48 and (1, 0, 0) free at 48. Use the three P columns (1, 1−⟨W⟩, ⟨q⟩) to solve for weights reproducing the N column. Rational elimination gives all weights above .001 and sum one on the rounded [free](class_charge.json) and [monitored](../row_13/intact.json) readings. This is an ambiguity of these two means. The full histograms may differ. A [joint electric and colour comparison](compact_readout.md) at the same two cuts distinguishes the classes even across the unknown schedules and stops.
+
 ## Use exactly the trials of the neutral profile
 
 There is a second way to retain class information. On the [profile preparation](centre.md) let A = 1 if the last occupied site is a neutral upper, 0 otherwise. On a pass omit that upper and find the unweighted mean position of the nine remaining sites. Let qᵣ be the enclosed charge in units of e within r links of the mean, zero on a miss. This aperture moves with the recorded positions. No label follows the original companion through exchanges.

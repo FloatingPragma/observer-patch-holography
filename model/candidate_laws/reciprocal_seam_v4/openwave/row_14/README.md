@@ -2,6 +2,10 @@
 
 **Registered v4 · Partial locally for the prepared charge profile · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-14)
 
+**[One calibrated charge and colour score](compact_readout.md)** has opposite mean signs for N and P for both schedules at every full sweep from 48 through 76. The observers need no age label in this window. [The mean enclosed charge and miss rate](class_charge.md#when-the-split-monitor-is-hidden) alone can agree exactly when the schedule is withheld. The [coherent recovery](../row_13/common.md) needs a different receiver.
+
+**[Watch for a split on fresh copies](../row_13/intact.md)** and ask the surviving holders for the charge between two fixed cuts. Assign zero score to stopped attempts. The mean score has opposite signs for N and P at every complete sweep from count 48 through 72. The guarantee fails at 76. This comparison uses the same launch as the radial profile and a different measurement schedule. The [limits of the fixed detector](../row_15/phase_filter.md) prevent inferring a permanent identity from the sign alone.
+
 ## What the new comparison establishes
 
 [A joint charge and colour frequency](../row_13/octet.md) also separates the two launch classes at every full sweep from 52 through 76. After a [split and a new encounter](../row_13/fragment.md), a positive centre can appear for either class. On unfiltered copies the [contact price loss](../row_15/receiver.md) changes its ordering between counts 20 and 52 for the same pair. The prepared radial result survives, while the identification of an isolated body and its mass remains open.

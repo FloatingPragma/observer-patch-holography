@@ -1,5 +1,9 @@
 # Row 04 · Does a released excitation persist under registered v4?
 
+**[One private answer through a collision](polarized.md)** extends the location comparison to a symmetric colour preparation on 200 holders. Copying the answer can leave every position frequency unchanged and destroy the sign comparison. In the [neutral experiment](../rest_reference/continued.md) the probability of a compact left pair with the third report at least ten links farther right exceeds .992 at each of 40 further sweeps at both tested speeds. On the [signed ten](../row_13/intact.md) an early pass excludes a specified earlier separation. These results have their own preparations and finite windows. The [original scope](SCOPE.md) stands.
+
+On the whole signed ten, [one fixed comparison](../row_13/common.md) restores the arbitrary six-column input and labels the elapsed count on success. It is calibrated for eight stops and has a measured failure outside them. This gives a finite check with the same preparation used for rows 13–15.
+
 [Two independent copies](../row_15/receiver.md) test whether the complete twelve-holder guide preserves a relative sign. Marking the launch label leaves sharp class readings unchanged but destroys that contrast. A [single encounter](../row_13/fragment.md) can also recreate shared colour after a split. Neither comparison extends the grade to a bound composite.
 
 [The twelve-holder comparison](../row_13/herald.md) extends two tests to the signed ten. The sum of adjacent odd probabilities stays at least 1/24 and pure launches retain an age contrast, even starting again from the two-fragment pass. The second test assumes coherent access to both copies. Keeping an irreversible record of the split prevents perfect recovery of the source class on this apparatus. The [three-holder result](SCOPE.md) remains the scope of the grade.
