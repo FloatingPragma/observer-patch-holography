@@ -1,0 +1,112 @@
+{
+  "path": {
+    "release": "20261203-electric-seams-v1",
+    "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+    "first": 1557807087,
+    "last": 1557806850,
+    "size": 456
+  },
+  "population": [
+    {
+      "weight_by_zero_cuts": {
+        "0": 12,
+        "1": 102,
+        "2": 48
+      },
+      "cuts_by_charged_neighbours": {
+        "1": 36,
+        "2": 54
+      }
+    },
+    {
+      "weight_by_zero_cuts": {
+        "0": 42,
+        "1": 87,
+        "2": 33
+      },
+      "cuts_by_charged_neighbours": {
+        "1": 36,
+        "2": 36
+      }
+    }
+  ],
+  "trials": [
+    {
+      "order": [
+        1,
+        5,
+        1,
+        1,
+        1,
+        4,
+        1,
+        5,
+        1
+      ],
+      "cut": 4,
+      "weighted_caps": [
+        36,
+        36
+      ],
+      "dimensions": [
+        2560,
+        26500
+      ],
+      "occupied_support": 216,
+      "empty_guard": 120,
+      "free_floor": 0.3994703,
+      "independent_trial": 0.4012515,
+      "joined_trial": 0.3695484,
+      "shifted_trial_min": 0.7775471,
+      "margin": 0.029922,
+      "apertures": [
+        22,
+        31,
+        36
+      ],
+      "localization_error": 0.013989,
+      "stop": 32,
+      "boundary_error": 1.3272715071951993e-31,
+      "in_96_min": 0.0570873
+    },
+    {
+      "order": [
+        1,
+        4,
+        1,
+        5,
+        1,
+        1,
+        1,
+        4,
+        1,
+        5
+      ],
+      "cut": 5,
+      "weighted_caps": [
+        36,
+        56
+      ],
+      "dimensions": [
+        26500,
+        5253
+      ],
+      "occupied_support": 237,
+      "empty_guard": 109,
+      "free_floor": 0.6286114,
+      "independent_trial": 0.6385361,
+      "joined_trial": 0.5971068,
+      "shifted_trial_min": 1.0051054,
+      "margin": 0.0315047,
+      "apertures": [
+        22,
+        43,
+        23
+      ],
+      "localization_error": 0.0226611,
+      "stop": 32,
+      "boundary_error": 2.6765650259336317e-24,
+      "in_96_min": 0.0222689
+    }
+  ]
+}

@@ -4,6 +4,8 @@
 
 The strongest result is a [freely moving neutral quartet](QUARTET.md). On a 456-site path it retains a joint size and colour-sign probability above .996 at any chosen stop. The [ordinary strict pair](OPENING.md) fares worse. Both its opening probability and its later identification depend on the other active contacts. The [three-group tests](GROUPS.md) separate phase drift from loss of the prepared signal and expose a colour limitation on the actual seeds.
 
+The [follow-up on the same interaction](../free_records/README.md) releases a sharp quartet on every Level 1 gateway, tests the companion and the scale response, and shows why [an electrically neutral cut can still bind](../free_records/BREAKUP.md).
+
 [Plan and earlier evidence](PLAN.md) · [Executable rule](law.py) · [Local and gauge checks](test_law.py) · [Earlier fixed pivot](../pivot_static/README.md) · [Registered v4](../../SPEC.md)
 
 ## The proposed minimal change

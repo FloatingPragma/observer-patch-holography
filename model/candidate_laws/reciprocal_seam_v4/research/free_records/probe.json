@@ -1,0 +1,915 @@
+{
+  "path": {
+    "release": "20261203-electric-seams-v1",
+    "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+    "first": 1557803339,
+    "last": 1557806705,
+    "size": 24
+  },
+  "shorter": [
+    {
+      "size": 14,
+      "lower": 1,
+      "rms_colour_distance": 3.956064,
+      "peak_after_subtraction": 10,
+      "minimum_after_subtraction": 0.658891,
+      "gap": 0.045272,
+      "next_gap": 0.081298,
+      "arm_centres": [
+        6.131105,
+        6.709055
+      ],
+      "weight": 0.052043,
+      "fraction": 0.050786
+    },
+    {
+      "size": 14,
+      "lower": 2,
+      "rms_colour_distance": 3.589384,
+      "peak_after_subtraction": 5,
+      "minimum_after_subtraction": 0.595115,
+      "gap": 0.013125,
+      "next_gap": 0.056395,
+      "arm_centres": [
+        3.762408,
+        9.237592
+      ],
+      "weight": 5.756732,
+      "fraction": 0.745782
+    },
+    {
+      "size": 18,
+      "lower": 1,
+      "rms_colour_distance": 3.858866,
+      "peak_after_subtraction": 14,
+      "minimum_after_subtraction": 0.779765,
+      "gap": 0.044279,
+      "next_gap": 0.085262,
+      "arm_centres": [
+        8.406892,
+        8.459398
+      ],
+      "weight": 0.000306,
+      "fraction": 0.000345
+    },
+    {
+      "size": 18,
+      "lower": 2,
+      "rms_colour_distance": 3.382852,
+      "peak_after_subtraction": 5,
+      "minimum_after_subtraction": 0.660356,
+      "gap": 0.001937,
+      "next_gap": 0.03965,
+      "arm_centres": [
+        3.692879,
+        13.307121
+      ],
+      "weight": 37.136039,
+      "fraction": 0.94437
+    },
+    {
+      "size": 20,
+      "lower": 1,
+      "rms_colour_distance": 3.849686,
+      "peak_after_subtraction": 16,
+      "minimum_after_subtraction": 0.812048,
+      "gap": 0.04423,
+      "next_gap": 0.086977,
+      "arm_centres": [
+        9.424231,
+        9.43911
+      ],
+      "weight": 2.3e-05,
+      "fraction": 2.6e-05
+    },
+    {
+      "size": 20,
+      "lower": 2,
+      "rms_colour_distance": 3.300584,
+      "peak_after_subtraction": 5,
+      "minimum_after_subtraction": 0.751446,
+      "gap": 0.000673,
+      "next_gap": 0.038923,
+      "arm_centres": [
+        3.651634,
+        15.348366
+      ],
+      "weight": 103.66895,
+      "fraction": 0.981165
+    }
+  ],
+  "orders": [
+    {
+      "lower": 1,
+      "energy": 0.260382,
+      "first": {
+        "gap": 0.044219,
+        "next_gap": 0.088048,
+        "arm_centres": [
+          11.430549,
+          11.431723
+        ],
+        "weight": 0.0,
+        "fraction": 0.0
+      },
+      "rms_colour_distance": 3.846751,
+      "mean_diameter": 5.356794,
+      "widths": [
+        {
+          "links": 1,
+          "linear": 0.961979,
+          "without_lowest": 0.961979,
+          "separate": 0.961979,
+          "one_gap": 0.961979,
+          "middle_linear": 0.997745,
+          "middle_unit": 0.997718,
+          "middle_small": 0.997745,
+          "middle_voltage": 0.9977
+        },
+        {
+          "links": 2,
+          "linear": 0.942321,
+          "without_lowest": 0.942321,
+          "separate": 0.965964,
+          "one_gap": 0.954428,
+          "middle_linear": 0.99332,
+          "middle_unit": 0.992964,
+          "middle_small": 0.99332,
+          "middle_voltage": 0.9933
+        },
+        {
+          "links": 3,
+          "linear": 0.927294,
+          "without_lowest": 0.927294,
+          "separate": 0.967173,
+          "one_gap": 0.949035
+        },
+        {
+          "links": 4,
+          "linear": 0.913719,
+          "without_lowest": 0.913719,
+          "separate": 0.968028,
+          "one_gap": 0.94418,
+          "middle_linear": 0.985847,
+          "middle_unit": 0.696287,
+          "middle_small": 0.985846,
+          "middle_voltage": 0.9858
+        },
+        {
+          "links": 5,
+          "linear": 0.902683,
+          "without_lowest": 0.902683,
+          "separate": 0.969249,
+          "one_gap": 0.940583
+        },
+        {
+          "links": 6,
+          "linear": 0.89512,
+          "without_lowest": 0.89512,
+          "separate": 0.970749,
+          "one_gap": 0.938596
+        },
+        {
+          "links": 7,
+          "linear": 0.890908,
+          "without_lowest": 0.890908,
+          "separate": 0.972274,
+          "one_gap": 0.938006
+        },
+        {
+          "links": 8,
+          "linear": 0.889218,
+          "without_lowest": 0.889218,
+          "separate": 0.973626,
+          "one_gap": 0.93833,
+          "middle_linear": 0.960692,
+          "middle_unit": 0.346535,
+          "middle_small": 0.96069,
+          "middle_voltage": 0.9607
+        },
+        {
+          "links": 9,
+          "linear": 0.889016,
+          "without_lowest": 0.889016,
+          "separate": 0.974704,
+          "one_gap": 0.939065
+        },
+        {
+          "links": 10,
+          "linear": 0.889383,
+          "without_lowest": 0.889383,
+          "separate": 0.975474,
+          "one_gap": 0.939807
+        },
+        {
+          "links": 11,
+          "linear": 0.889625,
+          "without_lowest": 0.889625,
+          "separate": 0.975932,
+          "one_gap": 0.940276
+        },
+        {
+          "links": 12,
+          "linear": 0.889256,
+          "without_lowest": 0.889256,
+          "separate": 0.976083,
+          "one_gap": 0.940285
+        },
+        {
+          "links": 13,
+          "linear": 0.887939,
+          "without_lowest": 0.887939,
+          "separate": 0.975932,
+          "one_gap": 0.939713
+        },
+        {
+          "links": 14,
+          "linear": 0.885432,
+          "without_lowest": 0.885432,
+          "separate": 0.975474,
+          "one_gap": 0.938471
+        },
+        {
+          "links": 15,
+          "linear": 0.881556,
+          "without_lowest": 0.881556,
+          "separate": 0.974704,
+          "one_gap": 0.936497
+        },
+        {
+          "links": 16,
+          "linear": 0.876216,
+          "without_lowest": 0.876216,
+          "separate": 0.973626,
+          "one_gap": 0.933765,
+          "middle_linear": 0.826921,
+          "middle_unit": 0.541086,
+          "middle_small": 0.826908,
+          "middle_voltage": 0.8269
+        },
+        {
+          "links": 17,
+          "linear": 0.869512,
+          "without_lowest": 0.869512,
+          "separate": 0.972274,
+          "one_gap": 0.930327
+        },
+        {
+          "links": 18,
+          "linear": 0.861973,
+          "without_lowest": 0.861973,
+          "separate": 0.970749,
+          "one_gap": 0.926398
+        },
+        {
+          "links": 19,
+          "linear": 0.854952,
+          "without_lowest": 0.854952,
+          "separate": 0.969249,
+          "one_gap": 0.922484
+        },
+        {
+          "links": 20,
+          "linear": 0.851149,
+          "without_lowest": 0.851149,
+          "separate": 0.968028,
+          "one_gap": 0.91954
+        },
+        {
+          "links": 21,
+          "linear": 0.854945,
+          "without_lowest": 0.854945,
+          "separate": 0.967173,
+          "one_gap": 0.919087
+        },
+        {
+          "links": 22,
+          "linear": 0.871413,
+          "without_lowest": 0.871413,
+          "separate": 0.965964,
+          "one_gap": 0.922939
+        },
+        {
+          "links": 23,
+          "linear": 0.900311,
+          "without_lowest": 0.900311,
+          "separate": 0.961979,
+          "one_gap": 0.930955,
+          "middle_linear": 0.900311,
+          "middle_unit": 0.689188,
+          "middle_small": 0.900307,
+          "middle_voltage": 0.9003
+        }
+      ]
+    },
+    {
+      "lower": 2,
+      "energy": 0.150074,
+      "first": {
+        "gap": 8e-05,
+        "next_gap": 0.039319,
+        "arm_centres": [
+          3.632327,
+          19.367673
+        ],
+        "weight": 850.856223,
+        "fraction": 0.997825
+      },
+      "rms_colour_distance": 3.252382,
+      "mean_diameter": 6.241876,
+      "widths": [
+        {
+          "links": 1,
+          "linear": -36.07439,
+          "without_lowest": 0.919359,
+          "separate": -36.07439,
+          "one_gap": -36.07439,
+          "middle_linear": -0.133212,
+          "middle_unit": 0.886014,
+          "middle_small": -0.119124,
+          "middle_voltage": -0.1332
+        },
+        {
+          "links": 2,
+          "linear": -68.491834,
+          "without_lowest": 0.86476,
+          "separate": -36.131611,
+          "one_gap": -53.34871,
+          "middle_linear": -1.741468,
+          "middle_unit": 0.822739,
+          "middle_small": -1.590231,
+          "middle_voltage": -1.7415
+        },
+        {
+          "links": 3,
+          "linear": -92.573413,
+          "without_lowest": 0.83599,
+          "separate": -35.045285,
+          "one_gap": -62.388714
+        },
+        {
+          "links": 4,
+          "linear": -106.959813,
+          "without_lowest": 0.828105,
+          "separate": -32.921354,
+          "one_gap": -65.807867,
+          "middle_linear": -6.119735,
+          "middle_unit": 0.562854,
+          "middle_small": -4.667311,
+          "middle_voltage": -6.1197
+        },
+        {
+          "links": 5,
+          "linear": -113.396173,
+          "without_lowest": 0.831949,
+          "separate": -30.499095,
+          "one_gap": -65.940483
+        },
+        {
+          "links": 6,
+          "linear": -115.022576,
+          "without_lowest": 0.840786,
+          "separate": -28.239094,
+          "one_gap": -64.513807
+        },
+        {
+          "links": 7,
+          "linear": -114.485645,
+          "without_lowest": 0.850485,
+          "separate": -26.304555,
+          "one_gap": -62.648836
+        },
+        {
+          "links": 8,
+          "linear": -113.490213,
+          "without_lowest": 0.858755,
+          "separate": -24.746527,
+          "one_gap": -60.971993,
+          "middle_linear": -30.899678,
+          "middle_unit": 0.352068,
+          "middle_small": -13.022109,
+          "middle_voltage": -30.8997
+        },
+        {
+          "links": 9,
+          "linear": -113.042024,
+          "without_lowest": 0.864776,
+          "separate": -23.572524,
+          "one_gap": -59.773294
+        },
+        {
+          "links": 10,
+          "linear": -113.696876,
+          "without_lowest": 0.868644,
+          "separate": -22.764356,
+          "one_gap": -59.156533
+        },
+        {
+          "links": 11,
+          "linear": -115.672997,
+          "without_lowest": 0.870793,
+          "separate": -22.29442,
+          "one_gap": -59.134946
+        },
+        {
+          "links": 12,
+          "linear": -118.865723,
+          "without_lowest": 0.871662,
+          "separate": -22.140522,
+          "one_gap": -59.666508
+        },
+        {
+          "links": 13,
+          "linear": -122.806995,
+          "without_lowest": 0.871622,
+          "separate": -22.29442,
+          "one_gap": -60.648512
+        },
+        {
+          "links": 14,
+          "linear": -126.607885,
+          "without_lowest": 0.871047,
+          "separate": -22.764356,
+          "one_gap": -61.894365
+        },
+        {
+          "links": 15,
+          "linear": -128.938959,
+          "without_lowest": 0.870441,
+          "separate": -23.572524,
+          "one_gap": -63.112288
+        },
+        {
+          "links": 16,
+          "linear": -128.124867,
+          "without_lowest": 0.870533,
+          "separate": -24.746527,
+          "one_gap": -63.904975,
+          "middle_linear": -186.62065,
+          "middle_unit": 0.193056,
+          "middle_small": -28.348944,
+          "middle_voltage": -186.6205
+        },
+        {
+          "links": 17,
+          "linear": -122.438138,
+          "without_lowest": 0.872278,
+          "separate": -26.304555,
+          "one_gap": -63.809572
+        },
+        {
+          "links": 18,
+          "linear": -110.655881,
+          "without_lowest": 0.876765,
+          "separate": -28.239094,
+          "one_gap": -62.389152
+        },
+        {
+          "links": 19,
+          "linear": -92.849751,
+          "without_lowest": 0.885143,
+          "separate": -30.499095,
+          "one_gap": -59.364332
+        },
+        {
+          "links": 20,
+          "linear": -71.081967,
+          "without_lowest": 0.898233,
+          "separate": -32.921354,
+          "one_gap": -54.756541
+        },
+        {
+          "links": 21,
+          "linear": -49.12227,
+          "without_lowest": 0.91466,
+          "separate": -35.045285,
+          "one_gap": -49.037352
+        },
+        {
+          "links": 22,
+          "linear": -30.487664,
+          "without_lowest": 0.928707,
+          "separate": -36.131611,
+          "one_gap": -43.232272
+        },
+        {
+          "links": 23,
+          "linear": -16.995465,
+          "without_lowest": 0.9347,
+          "separate": -36.07439,
+          "one_gap": -38.584468,
+          "middle_linear": -16.995465,
+          "middle_unit": 0.48992,
+          "middle_small": -5.600219,
+          "middle_voltage": -16.9955
+        }
+      ]
+    },
+    {
+      "lower": 3,
+      "energy": 0.150074,
+      "first": {
+        "gap": 8e-05,
+        "next_gap": 0.039319,
+        "arm_centres": [
+          3.632327,
+          19.367673
+        ],
+        "weight": 850.856223,
+        "fraction": 0.997825
+      },
+      "rms_colour_distance": 3.252382,
+      "mean_diameter": 6.241876,
+      "widths": [
+        {
+          "links": 1,
+          "linear": -36.07439,
+          "without_lowest": 0.919359,
+          "separate": -36.07439,
+          "one_gap": -36.07439,
+          "middle_linear": -0.133212,
+          "middle_unit": 0.886014,
+          "middle_small": -0.119124,
+          "middle_voltage": -0.1332
+        },
+        {
+          "links": 2,
+          "linear": -68.491834,
+          "without_lowest": 0.86476,
+          "separate": -36.131611,
+          "one_gap": -53.34871,
+          "middle_linear": -1.453682,
+          "middle_unit": 0.847252,
+          "middle_small": -1.331089,
+          "middle_voltage": -1.4537
+        },
+        {
+          "links": 3,
+          "linear": -92.573413,
+          "without_lowest": 0.83599,
+          "separate": -35.045285,
+          "one_gap": -62.388714
+        },
+        {
+          "links": 4,
+          "linear": -106.959813,
+          "without_lowest": 0.828105,
+          "separate": -32.921354,
+          "one_gap": -65.807867,
+          "middle_linear": -5.186415,
+          "middle_unit": 0.561103,
+          "middle_small": -4.037095,
+          "middle_voltage": -5.1864
+        },
+        {
+          "links": 5,
+          "linear": -113.396173,
+          "without_lowest": 0.831949,
+          "separate": -30.499095,
+          "one_gap": -65.940483
+        },
+        {
+          "links": 6,
+          "linear": -115.022576,
+          "without_lowest": 0.840786,
+          "separate": -28.239094,
+          "one_gap": -64.513807
+        },
+        {
+          "links": 7,
+          "linear": -114.485645,
+          "without_lowest": 0.850485,
+          "separate": -26.304555,
+          "one_gap": -62.648836
+        },
+        {
+          "links": 8,
+          "linear": -113.490213,
+          "without_lowest": 0.858755,
+          "separate": -24.746527,
+          "one_gap": -60.971993,
+          "middle_linear": -23.49467,
+          "middle_unit": 0.353858,
+          "middle_small": -10.803804,
+          "middle_voltage": -23.4947
+        },
+        {
+          "links": 9,
+          "linear": -113.042024,
+          "without_lowest": 0.864776,
+          "separate": -23.572524,
+          "one_gap": -59.773294
+        },
+        {
+          "links": 10,
+          "linear": -113.696876,
+          "without_lowest": 0.868644,
+          "separate": -22.764356,
+          "one_gap": -59.156533
+        },
+        {
+          "links": 11,
+          "linear": -115.672997,
+          "without_lowest": 0.870793,
+          "separate": -22.29442,
+          "one_gap": -59.134946
+        },
+        {
+          "links": 12,
+          "linear": -118.865723,
+          "without_lowest": 0.871662,
+          "separate": -22.140522,
+          "one_gap": -59.666508
+        },
+        {
+          "links": 13,
+          "linear": -122.806995,
+          "without_lowest": 0.871622,
+          "separate": -22.29442,
+          "one_gap": -60.648512
+        },
+        {
+          "links": 14,
+          "linear": -126.607885,
+          "without_lowest": 0.871047,
+          "separate": -22.764356,
+          "one_gap": -61.894365
+        },
+        {
+          "links": 15,
+          "linear": -128.938959,
+          "without_lowest": 0.870441,
+          "separate": -23.572524,
+          "one_gap": -63.112288
+        },
+        {
+          "links": 16,
+          "linear": -128.124867,
+          "without_lowest": 0.870533,
+          "separate": -24.746527,
+          "one_gap": -63.904975,
+          "middle_linear": -84.613959,
+          "middle_unit": 0.272013,
+          "middle_small": -18.12248,
+          "middle_voltage": -84.6139
+        },
+        {
+          "links": 17,
+          "linear": -122.438138,
+          "without_lowest": 0.872278,
+          "separate": -26.304555,
+          "one_gap": -63.809572
+        },
+        {
+          "links": 18,
+          "linear": -110.655881,
+          "without_lowest": 0.876765,
+          "separate": -28.239094,
+          "one_gap": -62.389152
+        },
+        {
+          "links": 19,
+          "linear": -92.849751,
+          "without_lowest": 0.885143,
+          "separate": -30.499095,
+          "one_gap": -59.364332
+        },
+        {
+          "links": 20,
+          "linear": -71.081967,
+          "without_lowest": 0.898233,
+          "separate": -32.921354,
+          "one_gap": -54.756541
+        },
+        {
+          "links": 21,
+          "linear": -49.12227,
+          "without_lowest": 0.91466,
+          "separate": -35.045285,
+          "one_gap": -49.037352
+        },
+        {
+          "links": 22,
+          "linear": -30.487664,
+          "without_lowest": 0.928707,
+          "separate": -36.131611,
+          "one_gap": -43.232272
+        },
+        {
+          "links": 23,
+          "linear": -16.995465,
+          "without_lowest": 0.9347,
+          "separate": -36.07439,
+          "one_gap": -38.584468,
+          "middle_linear": -16.995465,
+          "middle_unit": 0.48992,
+          "middle_small": -5.600219,
+          "middle_voltage": -16.9955
+        }
+      ]
+    },
+    {
+      "lower": 4,
+      "energy": 0.260382,
+      "first": {
+        "gap": 0.044219,
+        "next_gap": 0.088048,
+        "arm_centres": [
+          11.568277,
+          11.569451
+        ],
+        "weight": 0.0,
+        "fraction": 0.0
+      },
+      "rms_colour_distance": 3.846751,
+      "mean_diameter": 5.356794,
+      "widths": [
+        {
+          "links": 1,
+          "linear": 0.961979,
+          "without_lowest": 0.961979,
+          "separate": 0.961979,
+          "one_gap": 0.961979,
+          "middle_linear": 0.997745,
+          "middle_unit": 0.997718,
+          "middle_small": 0.997745,
+          "middle_voltage": 0.9977
+        },
+        {
+          "links": 2,
+          "linear": 0.942321,
+          "without_lowest": 0.942321,
+          "separate": 0.965964,
+          "one_gap": 0.954428,
+          "middle_linear": 0.996957,
+          "middle_unit": 0.996814,
+          "middle_small": 0.996957,
+          "middle_voltage": 0.997
+        },
+        {
+          "links": 3,
+          "linear": 0.927294,
+          "without_lowest": 0.927294,
+          "separate": 0.967173,
+          "one_gap": 0.949035
+        },
+        {
+          "links": 4,
+          "linear": 0.913719,
+          "without_lowest": 0.913719,
+          "separate": 0.968028,
+          "one_gap": 0.94418,
+          "middle_linear": 0.993472,
+          "middle_unit": 0.666004,
+          "middle_small": 0.993472,
+          "middle_voltage": 0.9935
+        },
+        {
+          "links": 5,
+          "linear": 0.902683,
+          "without_lowest": 0.902683,
+          "separate": 0.969249,
+          "one_gap": 0.940583
+        },
+        {
+          "links": 6,
+          "linear": 0.89512,
+          "without_lowest": 0.89512,
+          "separate": 0.970749,
+          "one_gap": 0.938596
+        },
+        {
+          "links": 7,
+          "linear": 0.890908,
+          "without_lowest": 0.890908,
+          "separate": 0.972274,
+          "one_gap": 0.938006
+        },
+        {
+          "links": 8,
+          "linear": 0.889218,
+          "without_lowest": 0.889218,
+          "separate": 0.973626,
+          "one_gap": 0.93833,
+          "middle_linear": 0.980697,
+          "middle_unit": 0.318118,
+          "middle_small": 0.980696,
+          "middle_voltage": 0.9807
+        },
+        {
+          "links": 9,
+          "linear": 0.889016,
+          "without_lowest": 0.889016,
+          "separate": 0.974704,
+          "one_gap": 0.939065
+        },
+        {
+          "links": 10,
+          "linear": 0.889383,
+          "without_lowest": 0.889383,
+          "separate": 0.975474,
+          "one_gap": 0.939807
+        },
+        {
+          "links": 11,
+          "linear": 0.889625,
+          "without_lowest": 0.889625,
+          "separate": 0.975932,
+          "one_gap": 0.940276
+        },
+        {
+          "links": 12,
+          "linear": 0.889256,
+          "without_lowest": 0.889256,
+          "separate": 0.976083,
+          "one_gap": 0.940285
+        },
+        {
+          "links": 13,
+          "linear": 0.887939,
+          "without_lowest": 0.887939,
+          "separate": 0.975932,
+          "one_gap": 0.939713
+        },
+        {
+          "links": 14,
+          "linear": 0.885432,
+          "without_lowest": 0.885432,
+          "separate": 0.975474,
+          "one_gap": 0.938471
+        },
+        {
+          "links": 15,
+          "linear": 0.881556,
+          "without_lowest": 0.881556,
+          "separate": 0.974704,
+          "one_gap": 0.936497
+        },
+        {
+          "links": 16,
+          "linear": 0.876216,
+          "without_lowest": 0.876216,
+          "separate": 0.973626,
+          "one_gap": 0.933765,
+          "middle_linear": 0.883012,
+          "middle_unit": 0.492121,
+          "middle_small": 0.883003,
+          "middle_voltage": 0.883
+        },
+        {
+          "links": 17,
+          "linear": 0.869512,
+          "without_lowest": 0.869512,
+          "separate": 0.972274,
+          "one_gap": 0.930327
+        },
+        {
+          "links": 18,
+          "linear": 0.861973,
+          "without_lowest": 0.861973,
+          "separate": 0.970749,
+          "one_gap": 0.926398
+        },
+        {
+          "links": 19,
+          "linear": 0.854952,
+          "without_lowest": 0.854952,
+          "separate": 0.969249,
+          "one_gap": 0.922484
+        },
+        {
+          "links": 20,
+          "linear": 0.851149,
+          "without_lowest": 0.851149,
+          "separate": 0.968028,
+          "one_gap": 0.91954
+        },
+        {
+          "links": 21,
+          "linear": 0.854945,
+          "without_lowest": 0.854945,
+          "separate": 0.967173,
+          "one_gap": 0.919087
+        },
+        {
+          "links": 22,
+          "linear": 0.871413,
+          "without_lowest": 0.871413,
+          "separate": 0.965964,
+          "one_gap": 0.922939
+        },
+        {
+          "links": 23,
+          "linear": 0.900311,
+          "without_lowest": 0.900311,
+          "separate": 0.961979,
+          "one_gap": 0.930955,
+          "middle_linear": 0.900311,
+          "middle_unit": 0.689188,
+          "middle_small": 0.900307,
+          "middle_voltage": 0.9003
+        }
+      ]
+    }
+  ]
+}
