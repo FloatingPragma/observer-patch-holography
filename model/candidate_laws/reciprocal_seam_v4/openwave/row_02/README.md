@@ -39,6 +39,13 @@ one milliradian the moving records predict both relative rest readings.
 The direct square-root fit to two larger kicks misses the measured
 split. Fewer than 10% of unfiltered openings give a close pair at count 100.
 
+[Move the upper away](charged_pair/README.md#does-the-mass-reading-survive-a-change-of-preparation)
+on that same guide. The lower gives positive inertia .108886 or
+.325291 sweeps per squared cell depending on the electric field.
+With a neutral speed calibration, the squared-frequency prediction
+at both signs of .020 radians misses by less than .003% for the
+isolated lower and over 9% for the compact pair.
+
 ## Which observation would count?
 
 Observers must recover a localized excitation selected by the dynamics. They must recognize the same excitation in a rest comparison and a second, independently calibrated measurement. One anchor may set its rest energy to 511 keV. The resulting prediction of the second measured quantity is the test. We have used no keV input.

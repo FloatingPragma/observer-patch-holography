@@ -321,6 +321,83 @@ All 40 joint returns and 14 close fractions agree with the Python
 calculation to 2 × 10⁻¹¹. This is a second calculation of the same
 replica, separate from the catalogue's primary records.
 
+## Does the mass reading survive a change of preparation?
+
+**On the same 200 holders the isolated lower has positive inertial
+coefficient .108886 or .325291, depending on the electric setting.**
+The upper stays on the guide throughout. Moving it close to the lower
+and preparing the two compact signals changes the wave test sharply.
+
+[Matched experiment](dispersion.py) · [Raw reports and intervals](dispersion.json) · [Cross-checks](test_dispersion.py) · [Row 30 detector](../../row_30/README.md)
+
+Keep the same fields, writes, priorities, stock, five-count sweep,
+two-link cell and alignment. Use the Row 30 projections here on
+fresh simulations. Its ten holders have a two-count sweep, so none
+of their numerical frequencies enter this comparison.
+
+* Put U at index 194 and spread L across the five central cells
+  with the same internal ray in each, in the aligned chart. The
+  cell ratio is −exp(ik). At counts five and ten score the central
+  cell's return to the ray, summing over U. The two labels cannot
+  meet in this window. Repeat for the first site, equal sum and
+  equal sum with relative phase i. For the sum R of the three
+  unconditional probabilities, (5R−1)/2 = cos²(nω) after n sweeps.
+  Use the short branch and compare both stops as in Row 30.
+* At count five compare the central cell and its right neighbour
+  for the first ray. For the compact trials translate both labels
+  by one cell, summing over internal position and relative
+  separation. The two central outputs have complete predecessors
+  and differ only by the cell ratio. Projecting on the normalized
+  difference and the sum with relative phase −i gives (1+cos k)/5
+  and (1+sin k)/5. Include every miss. The reader obtains k from
+  these reports, retaining uncertainty even on the zero setting.
+  Both compact branches must agree on k. Take half their clock
+  separation for ω.
+* On sharp trials exchange the roles of the central and distant
+  labels. The central label starts at 98. Reaching 100 in a sweep
+  requires both transfers. Each has the same probability p for L
+  or p₀ for U, so the two observed probabilities give p² and p₀².
+  The neutral ruler gives c² = p₀ = .5 within the numerical budget.
+
+For an isolated label strip the common phase from each interior
+turn. Write b and its conjugate on the diagonal, with imaginary
+off-diagonal t and |t|² = p. The crossing turn multiplies t by the
+cell ratio and its inverse in opposite directions. The determinant
+of the product is one. Half the trace is Re(b²) + p cos k. Thus
+
+    cos ω(k) = cos δ − p(1−cos k),    δ = ω(0).
+
+For the neutral trial b is real, δ = 0 and the small-gradient
+speed squared is p₀. For L the two branches have opposite
+curvatures. Differentiating twice gives the positive inverse
+curvature sin δ / p. This is the inertia of the positive branch on
+the repeated interior in sweeps per squared cell. A quadratic
+massive wave in ω² with the neutral speed would give δ/c².
+The clock and two-transfer readings distinguish these numbers.
+
+| f | Inverse curvature | δ/c² | Predicted ω at either sign of .020 | Measured ω |
+| ---: | ---: | ---: | ---: | ---: |
+| −1 | .10888599 to .10888607 | .10893253 to .10893261 | .05627305 to .05627309 | .05627305 to .05627309 |
+| 0 | .32529103 to .32529107 | .32654349 to .32654353 | .16388541 to .16388544 | .16388541 to .16388544 |
+
+The discrete prediction uses the stationary returns, sharp
+transfers and signed spatial reports alone. The moving returns
+check it. For each preparation separately compare ω² with its
+own stationary value plus c² times the change in k². The isolated
+lower is **.0024% to .0029% above** this prediction. The compact
+half-split is **36.33% to 36.35% below** for f = −1 and **9.23%
+to 9.25% below** for f = 0. Both signs agree. A second check uses
+the count-five to count-ten interval and the other reference arm.
+With exchange disabled and the electric writes unchanged, the
+spatial signs survive while the moving and stationary returns
+become identical.
+
+This comparison uses the same 10⁻⁹ probability allowance as the
+clock reader. It tests a common speed and specified branch
+identification at two nonzero gradients. It leaves other dispersion
+laws open. A field-dependent inertia on a prepared guide gives
+neither a species identification nor an absolute rest energy.
+
 ## Replay
 
 From the repository root with the model test requirements installed, run
@@ -330,7 +407,8 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 p=model.candidate_laws.reciprocal_seam_v4.openwave.row_02.charged_pair
 python -B -W error -m "$p.weigh"
 python -B -W error -m "$p.launch"
-python -B -W error -m pytest -q -p no:cacheprovider -o consider_namespace_packages=true --pyargs "$p.test_weigh" "$p.test_launch"
+python -B -W error -m "$p.dispersion"
+python -B -W error -m pytest -q -p no:cacheprovider -o consider_namespace_packages=true --pyargs "$p.test_weigh" "$p.test_launch" "$p.test_dispersion"
 node model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/launch.mjs ../large-defect-collider
 (cd Lean && lake env lean ../model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/Reading.lean)
 ~~~
