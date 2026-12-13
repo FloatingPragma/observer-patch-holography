@@ -16,10 +16,16 @@ HERE = Path(__file__).parent
 def spacing(p, step=1, offset=0):
     order = np.argsort(p)
     gaps = np.diff(p[order])
-    j = int(np.argmin(gaps))
-    return dict(
-        min_gap=float(gaps[j]), nearest=(order[j : j + 2] * step + offset).tolist()
+    gap = float(np.min(gaps))
+    # Keep every adjacent pair indistinguishable at the replay resolution.
+    pairs = sorted(
+        (order[j : j + 2] * step + offset).tolist()
+        for j in np.flatnonzero(gaps <= gap + 2e-11)
     )
+    result = dict(min_gap=gap, nearest=pairs[0])
+    if len(pairs) > 1:
+        result["also_nearest"] = pairs[1:]
+    return result
 
 
 def survey(x, stops):

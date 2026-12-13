@@ -21,6 +21,13 @@ The two sweep factors are invertible. Reversing their order conjugates their pro
 
 ## The shortest comparison
 
+The replay keeps the smallest computed gap. Adjacent pairs within
+2 × 10⁻¹¹ of this gap share the same reported resolution. The receipt
+lists the first pair in panel order under `nearest` and any other
+pairs under `also_nearest`. Changing the last digits can exchange
+their numerical order. This convention leaves the probabilities and
+discrimination thresholds unchanged.
+
 Read B's probability of a negative charge. This also asks whether the lower reached B. Use a separate terminal copy for each trial. The smallest separation below ranges over **all** panel pairs unless a field is specified.
 
 | Terminal question | Count | Separation exceeds | Sufficient absolute error per reported probability |
