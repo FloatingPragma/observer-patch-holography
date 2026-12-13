@@ -4,9 +4,15 @@
 
 [Law and derivation](SPEC.md) · [Terminal predictions](readings.json) · [Gauge comparison](GAUGE.md) · [One-cell tests](CELL.md) · [Scorecard](SCORECARD.md) · [Candidate index](../CANDIDATE.md)
 
-**One change to try.** After repair, give settled neighbours a continuing chance to exchange what they hold. Use the very same exchange that updates their opposite electric readings. Keep both alternatives coherent until the observers read them. Nobody chooses the next destination of a particular stock. The contact order and the rate are supplied.
+**Registered v4.** After repair, give settled neighbours a continuing chance to exchange what they hold. Use the very same exchange that updates their opposite electric readings. Keep both alternatives coherent until the observers read them. Nobody chooses the next destination of a particular stock. The contact order and the rate are supplied.
 
 This is an experimental candidate on small trees. [Reciprocal Seam](../reciprocal_seam/SPEC.md) remains the main law. No row grade, observation of a particle or submission transfers to v4.
+
+## Where could motion first enter?
+
+**[Keep the two equally good destinations](research/ties/README.md) when neighbours differ by one unit of load.** The native comparison already stages both. The completed primary service returns the input. A coherent return preserving their equal weights fixes the size of the exchange on this sector, up to phase choices. In the Level 1 test this permits a later strict repair with probability 1/4 inside the original pass. A control moving just one weak constituent instead gives zero. Observer 0's home journal keeps the original load in every case. The changing signal is the later joint record.
+
+This change acts during an existing visit. The work comparison below asks a separate question about the energy of that change.
 
 ## Can repair pay for motion?
 
@@ -16,11 +22,11 @@ This trial changes the release probabilities and can refuse an unfunded repair. 
 
 ## Which change is worth keeping?
 
-**Keep the original repair and common port service. Test the release rule separately.** No tested change answers all four questions. The simplest rule that restores the internal sign periodically uses the old whole exchange. It also gives deterministic routes with no dependence of sharp arrivals on the field. The registered v4 rotation gives field-dependent motion at the cost of a new rate and a work question. Keep those predictions separate.
+**Keep the strict write and common port service. Compare the three treatments of a tie on the same preparation.** No tested change answers all four questions. The simplest rule that restores the internal sign periodically uses the old whole exchange. It also gives deterministic routes with no dependence of sharp arrivals on the field. The registered v4 rotation gives field-dependent motion at the cost of a new rate and a work question. Keep those predictions separate.
 
 | Observer test | Strongest finite result | Remaining issue |
 | --- | --- | --- |
-| [04 · Can the released pair still be identified?](research/release/README.md) | Whole exchange then electric phase gives an odd sign with probability at least .972478 at every count on the three-holder path. Registered v4 first falls below .94 at count 22. | The whole exchange separates the partners with certainty at counts 2 and 5. Recovery uses a joint comparison. |
+| [04 · Can the released pair still be identified?](research/release/README.md) | With the [coherent work register](research/work/PROOF.md) the joint odd sign persists exactly on the three-holder path. Registered v4 first falls below .94 at count 22. | The paid pair is adjacent with probability only 3/8 at count four. Recovery needs a joint comparison. |
 | [13 · Can the same currents bind three groups?](research/colour/README.md) | Pricing the square of the summed currents gives a gap of 9/5 to an intact split on a fixed layout. Testing all 729 colour assignments leaves two lowest singlets. | The grouping, current price and stability against a broken group still need independent support. |
 | [14 · Which group is heavier?](research/price/STAR.md) | Two assignments preserve the same whole-system records and reverse the inferred order. The current minimum predicts the [earlier camera weights](../reciprocal_seam/openwave/row_14/camera_release/README.md) of 1,4,1. | The current price alone leaves the two spectra equal. A [different clock rule](research/price/VISITS.md) exposes a relative price but a contact phase can imitate it. |
 | [23 · Does the interaction change with scale?](research/scale/README.md) | Sharp address records predict a second visitor's response. On three holders cancelling the measured transitions removes the observed difference. | The apparent scale effect is consistent with fixed transitions. An independently priced onset is missing. |
