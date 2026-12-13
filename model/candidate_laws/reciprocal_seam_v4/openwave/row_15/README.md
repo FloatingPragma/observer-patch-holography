@@ -1,5 +1,7 @@
 # Row 15 · Can the two nines be weighed separately?
 
+**[One sweep with both halves isolated](fragment_branch.md#what-happens-without-reconnection)** distinguishes the calibrated duration price from the generator of the sweep on every tested split. Reconnecting the halves changes the distribution of sweep energies. A generator reproducing the isolated means on two positive inputs would need more than 2π + .30 radians of spectral width per sweep.
+
 **[The two halves have independent duration calibrations](../row_13/fragment_meter.md)** when the final exchange is replaced by an electric wait. Every conserved price on the joined guide differs in root mean square from their sum by over .014 radians per sweep on the count-20 split. The bound allows agreement in mean on a given input and gives no absolute mass.
 
 **[A comparison using only means](../row_13/near_split.md)** leaves at least one discrepancy over .00277 radians per sweep on two probes that each pass the split test again with probability at least .990099. Requiring [exact separation](../row_13/outer_pair.md) still excludes corrections spanning six or fewer consecutive holders on the specified inputs.

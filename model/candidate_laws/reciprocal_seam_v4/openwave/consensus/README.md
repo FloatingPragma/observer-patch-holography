@@ -2,6 +2,8 @@
 
 13 December 2026 · [Registered v4](../../SPEC.md) · [Scorecard](../../SCORECARD.md) · [Initial questions](PLAN.md) · [Scope of the independent review](REVIEW04.md)
 
+**[One holder's two history frequencies](metric_response.md)** identify opposite second derivatives of phase on preparations with equal adjacent tables. A three-count comparison tests the sign. The derivative is taken in the specified continuation of the source visits. A physical lapse and a fixed-volume area response remain open.
+
 **[Two overlapping colour registers](overlap_rank.md)** admit every small variation consistent with agreement at holder 16. The response of their entropy changes with the selected reference even though the recorded turnaround does not. This leaves a separate physical calibration for a spacetime action.
 
 [Conserved duration](lapse.md) and [cyclic phase](orbit_phase.md) answer different questions about the same free visits. [Keeping each stop on the clock](timed_entropy.md) also changes the entropy comparison away from first order. These are simulated preparations with controlled measurements.

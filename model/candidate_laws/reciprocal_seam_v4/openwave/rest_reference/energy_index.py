@@ -428,6 +428,78 @@ def add_transition(panels, clock, charge, meta):
             )
 
 
+def add_switch(panels, study, charge, clock, meta):
+    """Separate timing controls on supplied stationary preparations."""
+    settings = json.loads(charge)["panels"]
+    require(
+        study["manifest_sha256"] == PIN
+        and study["release"] == meta["release"]
+        and study["run"] == meta["run"]
+        and study["inputs"]
+        == {
+            "charge_energy.json": sha256(charge).hexdigest(),
+            "transition_clock.json": sha256(clock).hexdigest(),
+        }
+        and study["sweeps"] == [1, 22, 23]
+        and set(study["panels"]) == {key for group in panels.values() for key in group},
+        "switch source",
+    )
+    for group in panels.values():
+        for key, data in group.items():
+            panel = study["panels"][key]
+            ref = data["charge_energy"]
+            rows = data["transition_control"]["comparisons"]
+            require(
+                panel["setting"] == settings[key]["setting"]
+                and all(
+                    abs(panel["odd"][name] - panel["even"][name] - panel[name + "_gap"])
+                    < 1e-10
+                    for name in ("phase", "duration")
+                )
+                and abs(panel["phase_gap"] - data["stationary_gap"]) < 1e-10
+                and abs(panel["duration_gap"] - 2 * ref["low_duration_gap"])
+                <= 2 * ref["gap_radius"]
+                and abs(
+                    panel["phase_gap"] - panel["duration_gap"] - panel["correction"]
+                )
+                < 1e-10
+                and [row["sweeps"] for row in rows] == study["sweeps"]
+                and all(
+                    abs(pred - row["phase_contrast"]) < 1e-8
+                    for pred, row in zip(panel["predictions"], rows, strict=True)
+                ),
+                "switch setting",
+            )
+            for parity in ("even", "odd"):
+                line = panel[parity]
+                a, b = line["visits"]
+                require(
+                    abs(line["work"] - (b["mean"] - a["mean"])) < 1e-10
+                    and abs(line["duration"] - a["mean"] - b["mean"]) < 1e-10
+                    and abs(line["phase"] - a["angle"] - b["angle"]) < 1e-10
+                    and all(
+                        abs(visit["mean"] - visit["direct"]) < 1e-10 for visit in (a, b)
+                    ),
+                    "switch work",
+                )
+            data["stationary_switch"] = dict(
+                preparation="Fresh lowest phase mode in each upper/vacancy parity",
+                units="Radians at first switch, gaps in radians per two-count sweep",
+                first_switch_even=panel["even"]["work"],
+                first_switch_odd=panel["odd"]["work"],
+                phase_gap_per_sweep=panel["phase_gap"],
+                duration_gap_per_sweep=panel["duration_gap"],
+                phase_minus_duration_per_sweep=panel["correction"],
+                position_error=1e-6,
+                first_switch_radius=0.000184,
+                phase_gap_radius=0.000491,
+                duration_gap_radius=0.000368,
+                phase_minus_duration_radius=0.000859,
+                assumptions="Exact calibrated contacts and specified stationary preparations",
+                reference="rest_reference/switch_action.md",
+            )
+
+
 class Catalogue:
     def __init__(self):
         index = (HERE / "energy_index.json").read_bytes()
@@ -450,8 +522,10 @@ class Catalogue:
         add_duration_calibration(self.two_link, duration, order, timing)
         charge = (HERE / "charge_energy.json").read_bytes()
         add_charge_energy(self.two_link, json.loads(charge), timing, self.meta)
-        clock = json.loads((HERE / "transition_clock.json").read_bytes())
-        add_transition(self.two_link, clock, charge, self.meta)
+        clock = (HERE / "transition_clock.json").read_bytes()
+        add_transition(self.two_link, json.loads(clock), charge, self.meta)
+        switch = json.loads((HERE / "switch_action.json").read_bytes())
+        add_switch(self.two_link, switch, charge, clock, self.meta)
         self.releases = {
             k: release_rows(self.blob, v)
             for k, v in self.groups.items()
@@ -495,7 +569,7 @@ class Catalogue:
                     "under that calibration. Neutral order uses lower-at-A probabilities on fresh copies. "
                     "Order duration is a calibrated mean per count, with no rest reference. "
                     "Charge energy is relative to the lowest duration line per count. "
-                    "See rest_reference/order_duration.md and rest_reference/charge_energy.md."
+                    "Stationary switch uses separate simulated controls. See rest_reference/energy_index.md."
                 ),
             )
         elif g:

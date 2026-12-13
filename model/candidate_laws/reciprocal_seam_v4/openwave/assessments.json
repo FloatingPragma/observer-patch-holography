@@ -1,7 +1,7 @@
 {
   "OW-02": {
     "status": "open",
-    "note": "On 164,592 prepared triples at two settings, one holder’s charge histories at three delays recover six stationary populations and a mean cost above the lowest duration line. In a separate timing test the duration gap predicts the wrong interference sign at 22 and 23 sweeps. A common price per load cancels. Identify a localized excitation and measure its rest energy against an independent reference.",
+    "note": "For 164,592 eligible three-holder releases, charge histories recover a mean above the lowest stationary line. On separate stationary controls a phase discrepancy of .1405 radians per sweep persists at zero mean switch work. A common price per load cancels. Identify a localized excitation and measure its rest energy against an independent reference.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/coherent_cost.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/coherent_cost.md",
@@ -281,10 +281,14 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/test_transition_clock.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/transition_clock.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/transition_clock.md",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/transition_clock.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/transition_clock.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/switch_action.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/switch_action.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/switch_action.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/test_switch_action.py"
     ],
     "row_review": {
-      "reading": "On 164,592 prepared triples at two settings, one holder’s charge histories at three delays recover six stationary populations and a mean cost above the lowest duration line. In a separate timing test the duration gap predicts the wrong interference sign at 22 and 23 sweeps.",
+      "reading": "For 164,592 eligible three-holder releases, charge histories recover a mean above the lowest stationary line. On separate stationary controls a phase discrepancy of .1405 radians per sweep persists at zero mean switch work.",
       "limit": "A common price per load cancels. Identify a localized excitation and measure its rest energy against an independent reference.",
       "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/README.md",
       "expected_mark": "🚧"
@@ -499,7 +503,16 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_30/end_duration.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_30/test_duration_filter.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_30/test_end_action.py",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_30/test_end_duration.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_30/test_end_duration.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/metric_response.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/metric_response.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/metric_response.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/test_metric_response.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/split_reach.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/split_reach.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/split_reach.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_split_reach.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/joint_rates.py"
     ],
     "row_review": {
       "reading": "A scoped moving signal persists. On the separate charged guide, travelling launches retain a sum of neighbouring odd probabilities above .331 at each count. The end waits also give a stationary preparation below the interior gap.",
@@ -526,7 +539,7 @@
   },
   "OW-13": {
     "status": "partial",
-    "note": "At count 52 or 64 the last two holders report a lower and a vacancy above 9.85% on positive launches and below 8.77% for the sixteen minimum-price splits supplied at 0 or 40, including coherent combinations. Matching twelve separated means requires a conserved price reaching across at least seven holders. The first two returns cannot supply it. Entangled fragments can separate. Identify three constituents and both persisting composites below an independently measured breakup threshold.",
+    "note": "Two electric reports at count 52 or 64 exclude a neutral middle division throughout the preceding sweep on over 63% of launches. On measured determinant splits, joint charge records predict the extra .515 to .581 radians of the next contact. Entangled fragments can separate. Identify three constituents and both persisting composites below an independently measured breakup threshold.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/README.md",
       "model/candidate_laws/reciprocal_seam_v4/research/group_records/profile.json",
@@ -831,10 +844,24 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/split_pulse.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/test_last_pair.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/test_pulse_range.py",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/test_split_pulse.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/test_split_pulse.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/bridge_cost.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/bridge_cost.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/bridge_cost.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/split_reach.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/split_reach.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/split_reach.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_bridge_cost.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_bridge_entangled.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_split_reach.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/fragment_branch.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/fragment_branch.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/fragment_branch.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/test_fragment_branch.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/joint_rates.py"
     ],
     "row_review": {
-      "reading": "At count 52 or 64 the last two holders report a lower and a vacancy above 9.85% on positive launches and below 8.77% for the sixteen minimum-price splits supplied at 0 or 40, including coherent combinations. Matching twelve separated means requires a conserved price reaching across at least seven holders. The first two returns cannot supply it.",
+      "reading": "Two electric reports at count 52 or 64 exclude a neutral middle division throughout the preceding sweep on over 63% of launches. On measured determinant splits, joint charge records predict the extra .515 to .581 radians of the next contact.",
       "limit": "Entangled fragments can separate. Identify three constituents and both persisting composites below an independently measured breakup threshold.",
       "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/README.md",
       "expected_mark": "🚧"
@@ -1067,7 +1094,17 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/split_pulse.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/test_last_pair.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/test_pulse_range.py",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/test_split_pulse.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/test_split_pulse.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/bridge_cost.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/bridge_cost.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/bridge_cost.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/split_reach.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/split_reach.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/split_reach.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_bridge_cost.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_bridge_entangled.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_split_reach.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/joint_rates.py"
     ],
     "row_review": {
       "reading": "At counts 52 and 64 tagged N reports have positive inner and negative outer mean charge. Like charges are closer in distribution than opposite charges on tagged P reports. A pulse changes the internal comparison before it can change the selection rate.",
@@ -1078,7 +1115,7 @@
   },
   "OW-15": {
     "status": "open",
-    "note": "A conditional duration ordering can reverse with the stop or preparation. On the count-20 split every conserved price on the joined guide differs from the sum for isolated halves by over .014 radians per sweep in root mean square. The conditional response is not a conserved rest energy. Separate each body from its companion and predict both masses on one independent scale.",
+    "note": "Even in isolation the conserved duration price differs from the sweep generator on every tested split. Matching two isolated means on the joined guide requires spectral width over 2π + .30 radians per sweep. The conditional response is not a conserved rest energy. Separate each body from its companion and predict both masses on one independent scale.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/README.md",
       "model/candidate_laws/reciprocal_seam_v4/research/group_records/adjacent.json",
@@ -1456,10 +1493,20 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_near_split.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_outer_pair.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/outer_delay.md",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_outer_delay.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_outer_delay.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/bridge_cost.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/bridge_cost.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/bridge_cost.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_bridge_cost.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_bridge_entangled.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/fragment_branch.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/fragment_branch.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/fragment_branch.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/test_fragment_branch.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/joint_rates.py"
     ],
     "row_review": {
-      "reading": "A conditional duration ordering can reverse with the stop or preparation. On the count-20 split every conserved price on the joined guide differs from the sum for isolated halves by over .014 radians per sweep in root mean square.",
+      "reading": "Even in isolation the conserved duration price differs from the sweep generator on every tested split. Matching two isolated means on the joined guide requires spectral width over 2π + .30 radians per sweep.",
       "limit": "The conditional response is not a conserved rest energy. Separate each body from its companion and predict both masses on one independent scale.",
       "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/README.md",
       "expected_mark": "🚧"
@@ -1491,7 +1538,7 @@
   },
   "OW-23": {
     "status": "open",
-    "note": "Two wavelengths recover 1/108. The charge profile accounts for the half-power crossing on a biased end mode. A pulse on the separate signed ten changes a relative charge comparison at fixed selection probability. Establish a physical onset from independently identified charged matter and a held change of effective interaction beyond the prepared medium.",
+    "note": "Two incoming probe settings produce different transmission at fixed exchange strength. At the encounter a biased link recovers the same local electric to exchange ratio within .8% under the stated calibration and resolves an imposed 25% increase. Establish a physical onset from independently identified charged matter and a held change of effective interaction beyond the prepared medium.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/README.md",
       "model/candidate_laws/reciprocal_seam_v4/research/group_records/adjacent.json",
@@ -1684,10 +1731,18 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/split_pulse.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/test_last_pair.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/test_pulse_range.py",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/test_split_pulse.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/test_split_pulse.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/charge_detuning.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/charge_detuning.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/charge_detuning.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/connected_scale.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/connected_scale.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/connected_scale.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/test_charge_detuning.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/test_connected_scale.py"
     ],
     "row_review": {
-      "reading": "Two wavelengths recover 1/108. The charge profile accounts for the half-power crossing on a biased end mode. A pulse on the separate signed ten changes a relative charge comparison at fixed selection probability.",
+      "reading": "Two incoming probe settings produce different transmission at fixed exchange strength. At the encounter a biased link recovers the same local electric to exchange ratio within .8% under the stated calibration and resolves an imposed 25% increase.",
       "limit": "Establish a physical onset from independently identified charged matter and a held change of effective interaction beyond the prepared medium.",
       "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/README.md",
       "expected_mark": "🚧"

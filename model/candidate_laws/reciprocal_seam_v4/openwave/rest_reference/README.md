@@ -1,5 +1,7 @@
 # What can a stationary charge and an extra upper weigh together?
 
+**[One repeat of each contact](switch_action.md)** on separate stationary preparations recovers both switch work and phase from lower positions. Reversing visit order reverses work while the phase correction stays fixed. The [catalogue lookup](energy_index.md) gives these controls at both settings of each eligible issuer.
+
 **[Ask twice about the charge](charge_energy.md)** on fresh releases at three delays. The issuer can infer the energy above the lowest duration line even when neutral order depends on the charge position. A permanent record of which leaf held the lower can destroy this information. See the [catalogue lookup](energy_index.md).
 
 **[One sweep already separates the clock predictions](transition_clock.md)** on the same twelve panels. If B asks about the upper coherently at either of two times, the measured phase predicts the contrast. Using the duration difference gives the wrong sign at both longer delays. The [entry index](energy_index.md) includes the test on a separate stationary launch.

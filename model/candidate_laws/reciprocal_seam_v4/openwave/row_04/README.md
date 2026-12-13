@@ -1,5 +1,7 @@
 # Row 04 · Does a released excitation persist under registered v4?
 
+**[How recently could the signed ten have split?](../row_13/split_reach.md)** Two electric reports exclude a neutral division at the middle throughout the preceding sweep on over 63% of launches at either tested stop. This separate finite test leaves the earlier persistence theorem and its preparation unchanged.
+
 **[Check the two ends explicitly](../row_30/end_action.md)** on the charged guide. One stationary pattern lies inside the moving wave gap. It gives the same sharp charge profile at every count and follows the end conditions. The all-time change test applies to the stated travelling launches. This stationary preparation lies outside that family.
 
 **[Calibrate the sign comparison on a pair](paired_duration.md)** before using it as energy. A coherent filter that works with one neutral marker fails at every filling with at least two markers and two vacancies. The sign and duration observables still commute and bound one another. Persistence has a broader scope than this energy conversion.

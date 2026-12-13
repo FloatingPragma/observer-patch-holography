@@ -1,5 +1,7 @@
 # Row 13 · Do three tagged groups persist together?
 
+**[Two local electric reports](split_reach.md)** exclude a neutral middle division throughout the last sweep with probability over .6317 at count 52 and .6532 at 64. On the [earlier successful separation](bridge_cost.md), a different pair of electric readings predicts both the next exchange cost and the charge transferred. The [isolated control](../row_15/fragment_branch.md) already distinguishes a conserved price from the generator of motion.
+
 **[One terminal yes/no comparison](../row_14/last_pair.md)** separates every positive launch from every combination of the sixteen minimum-price splits supplied at 0 or 40. At either 52 or 64 the probabilities exceed .0985 and fall below .0877 respectively. A large split component can still coexist with the measured rate.
 
 **[Calibrate the price on two independent halves](fragment_meter.md)** with the same four-count schedule. After one further joined sweep, a phase comparison excludes transferring that additive price unchanged on the count-20 split. The root mean square correction exceeds .014 radians per sweep for every coherent launch in the tested span. This leaves the mean on a single split free.

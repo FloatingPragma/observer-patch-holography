@@ -353,3 +353,38 @@ def test_local_index_and_portable_fallback(monkeypatch, tmp_path):
             assert r["absolute_rest_energy"] is None
             assert ("pair" in r) != ("reason" in r)
     assert m.contact("strict/-3", 1)["pair"] == m.contact("strict/3", 1)["pair"]
+
+
+def test_stationary_switch():
+    c = m.Catalogue()
+    study = json.loads((HERE / "switch_action.json").read_bytes())
+    clock = (HERE / "transition_clock.json").read_bytes()
+    charge = (HERE / "charge_energy.json").read_bytes()
+    compared = {
+        k: panel["stationary_switch"]
+        for group in c.two_link.values()
+        for k, panel in group.items()
+    }
+    assert len(compared) == 12
+    assert sum(len(rows) for rows in c.releases.values()) == 164592
+    first = c.issuer(1442341204)["two_link"]["panel_00"]["stationary_switch"]
+    assert first == compared["panel_00"]
+    assert np.isclose(first["first_switch_even"], 0.0025782, rtol=0, atol=1e-7)
+    assert np.isclose(first["first_switch_odd"], -0.1793096, rtol=0, atol=1e-7)
+    for key in ("first_switch_even", "first_switch_odd"):
+        assert abs(first[key] + compared["panel_10"][key]) < 1e-12
+        assert abs(compared["panel_06"][key]) < 1e-12
+    assert abs(compared["panel_06"]["phase_minus_duration_per_sweep"]) > 0.14
+    with pytest.raises(ValueError, match="switch source"):
+        m.add_switch(c.two_link, study, charge, b"wrong timing", c.meta)
+    panel = study["panels"]["panel_00"]
+    panel["odd"], panel["even"] = panel["even"], panel["odd"]
+    with pytest.raises(ValueError, match="switch setting"):
+        m.add_switch(c.two_link, study, charge, clock, c.meta)
+    panel["odd"], panel["even"] = panel["even"], panel["odd"]
+    study["panels"]["panel_00"]["even"]["work"] += 0.1
+    with pytest.raises(ValueError, match="switch work"):
+        m.add_switch(c.two_link, study, charge, clock, c.meta)
+    study["panels"]["panel_00"] = study["panels"]["panel_10"]
+    with pytest.raises(ValueError, match="switch setting"):
+        m.add_switch(c.two_link, study, charge, clock, c.meta)
