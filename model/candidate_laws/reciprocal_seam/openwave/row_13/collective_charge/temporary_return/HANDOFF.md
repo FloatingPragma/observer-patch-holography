@@ -47,6 +47,16 @@ The v4 extensions test electric readings with different active contacts.
 Those numbers do not calibrate these terminal phases. [v4 geometry and timing
 context](../../../../../reciprocal_seam_v4/openwave/joint_field/RANGE.md)
 
+The [OW-27 charged hand](../../../row_27/phase_source/stationary/radiation/history/NOTE.md#what-a-charged-hand-retains)
+integrates electric readings on a regular chart under a circulation
+pulse, with one dressed order comparison. The
+[OW-26 held loop](../../../row_26/vacuum_release/retarded/cold/region/disk/held/loop/NOTE.md#make-the-relative-phase-visible)
+uses driven closed circulation and a retraced reference. The
+[coherent exit](../../coherent_exit/README.md) bounds one round of
+disjoint moves using a different preparation and a terminal comparison
+on the split placement. The addition here is the signed two-contact
+pair after return with the complete finite deadline census.
+
 [Design](DESIGN.md) · [Derivation and budgets](README.md) · [Receipt](result.json) ·
 [Independent exact reconstruction](verify.py)
 
@@ -125,6 +135,19 @@ replay pass the recovered-harmonic check.
   The live OPH template lists GPT-6.2 Astra, the newest Claude Fable, and
   Gemini Carbon. GPT-6 is not eligible under that list. Owner review of
   contribution eligibility is required before an OPH research PR.
+
+The two receipt writes were byte-identical. The read-only producer,
+independent verifier and 18 targeted tests passed on the reviewed
+implementation and follow-up controls. Observables, axiom consistency,
+reader style, receipt portability, private-link and docs policy checks
+passed. The Linux row 1–19 shard on implementation commit df23998f3
+passed with the workflow-pinned Collider at ea5ed60b and the historical
+OPH object available. It recorded 1,834 passed, nine skipped, 17 expected
+failures and 172 passed subtests. The sandboxed development run's
+Row 01 nested Node failure also occurred on untouched upstream and
+passed outside the sandbox. The refreshed-digest mutation from
+30a2ebf10 passed in the final targeted suite. The optional v4 context
+replays were outside this run.
 
 A minimum Collider acquisition would book the late 41→61 departure at
 count 130 and return at count 131, with fresh matched waiting copies and
