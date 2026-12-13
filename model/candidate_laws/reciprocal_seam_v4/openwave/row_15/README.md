@@ -1,5 +1,7 @@
 # Row 15 · Can the two nines be weighed separately?
 
+**[A second recoil measurement](../rest_reference/after_kick.md)** on the neutral compact pair recovers its response after collision. A common phase cancels in this comparison. The same issue limits converting a kinetic response into an absolute price on the separate ten-holder preparation.
+
 **[Read all four collective motions](local_band.md)** with fifteen binary frequencies. One holder with a phase pulse predicts another's charge at count 251. Two passive holders predict the pulse response. [No clock gain of magnitude at most 1,200](affine_clock.md) converts all four stationary prices to their phases within the stated errors. Higher turns can fit.
 
 **[One holder reads the collective frequency](one_receiver.md)** and predicts the other holders’ charge tests at count 94. [Balanced timings](relative_clock.md) exclude every common signed allocation of the 45 visit terms. A [closed comparison](closed_turn.md) recovers the phase discrepancy with the [interpolation specified](closed_extension.md). A [two-count catalogue cycle](../rest_reference/catalogue_turn.md) has zero angle.
