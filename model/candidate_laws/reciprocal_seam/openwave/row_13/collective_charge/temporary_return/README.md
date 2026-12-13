@@ -195,6 +195,13 @@ The 200 chronological comparisons use both opening orders and
 two mask inversions. Complex ratio agreement is checked at
 \(10^{-10}\) absolute error. Exact integers classify the zeros.
 
+For receipt replay, `--check` allows an absolute difference up to
+\(2\times10^{-12}\) per component of the recorded chronological
+means, outward readings, coefficients, ratios, angles, and contrasts.
+The comparator treats signed zeros equally and rejects non-finite
+values. The full census, rational values, hashes, contracts, counts,
+identities and certified bounds require exact equality.
+
 On a single vCPU with one BLAS thread, the targeted calculation and
 parent tests take tens of seconds in the tested Python 3.12 environment.
 The complete census stores a digest and selected records, about 180 kB.

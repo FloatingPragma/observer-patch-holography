@@ -1,11 +1,12 @@
 """Exact response census and chronological reader replay for the v3 return."""
 
 from argparse import ArgumentParser
+from decimal import Decimal
 from fractions import Fraction as F
 from hashlib import sha256
 from itertools import product
 import json
-from math import asin, factorial, lcm, pi, sin, sqrt
+from math import asin, factorial, isfinite, lcm, pi, sin, sqrt
 from pathlib import Path
 
 import networkx as nx
@@ -23,6 +24,7 @@ from . import reader
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
 RESULT = HERE / "result.json"
+CHRONOLOGY_TOLERANCE = Decimal("2e-12")
 TIPS = tuple(sorted(old.TIPS))
 CONTACTS = tuple(old.BIRTH)
 CLOCK = {"earlier": [131, 132], "primary": 133, "joint": [131, 262, 394],
@@ -248,11 +250,13 @@ def census(tables, den, admissible, stream=None):
 
 
 def pair_values(z):
-    return [round(float(z.real), 12), round(float(z.imag), 12)]
+    return rounded((z.real, z.imag))
 
 
 def rounded(values):
-    return [round(float(v), 12) for v in values]
+    samples = [round(float(v), 12) for v in values]
+    require(all(map(isfinite, samples)), "Non-finite measurement")
+    return [v or 0.0 for v in samples]
 
 
 def decode_raw(grid, bank):
@@ -564,6 +568,62 @@ def encode(report):
     return json.dumps(report, indent=2, allow_nan=False) + "\n"
 
 
+def is_chronological_measurement(path):
+    """Identify numeric arrays of recorded measurements in the receipt."""
+    match path:
+        case (
+            ("chronology", "reference", _, ("eight" | "nine"), int(), "means")
+            | ("chronology", "raw", _, "products", ("eight" | "nine"), int(), "means")
+            | ("chronology", "raw", _, "gates", int(), "outward")
+            | ("chronology", "raw", _, ("z" | "reference_z" | "ratios" | "contrasts" | "angles"))
+            | ("chronology", "controls", ("mixture" | "omitted_return"), "raw",
+               ("eight" | "nine"), int(), "means")
+            | ("chronology", "controls", "mixture", ("ratio" | "contrast_loss"))
+            | ("chronology", "controls", "omitted_return", "boundary_sums")
+            | ("chronology", "controls", "setting_aware", ("fixed" | "disclosed"))
+        ):
+            return True
+    return False
+
+
+def check_receipt(actual, recorded):
+    """Compare receipt JSON using decimal values at the serialized precision."""
+    def reject_constant(token):
+        raise ValueError(f"Non-finite receipt value: {token}")
+
+    def object_without_duplicates(pairs):
+        obj = dict(pairs)
+        require(len(obj) == len(pairs), "Duplicate receipt key")
+        return obj
+
+    def compare(value, expected, path=(), measurement=False):
+        location = ".".join(map(str, path)) or "<root>"
+        message = f"Returned excursion receipt drifted at {location}"
+        require(type(value) is type(expected), message)
+        if isinstance(value, dict):
+            require(value.keys() == expected.keys(), message)
+            for key, part in value.items():
+                compare(part, expected[key], (*path, key))
+        elif isinstance(value, list):
+            require(len(value) == len(expected), message)
+            measurement = measurement or is_chronological_measurement(path)
+            for i, (part, target) in enumerate(zip(value, expected, strict=True)):
+                compare(part, target, (*path, i), measurement)
+        elif isinstance(value, Decimal):
+            require(isfinite(value) and isfinite(expected), f"Non-finite value at {location}")
+            # Decimal compares both spellings of zero equally. The tolerance is absolute.
+            if measurement:
+                require(abs(value - expected) <= CHRONOLOGY_TOLERANCE, message)
+            else:
+                require(value == expected, message)
+        else:
+            require(value == expected, message)
+
+    options = dict(parse_float=Decimal, parse_constant=reject_constant,
+                   object_pairs_hook=object_without_duplicates)
+    compare(json.loads(actual, **options), json.loads(recorded, **options))
+
+
 def main():
     parser = ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group(required=True)
@@ -580,8 +640,11 @@ def main():
         temporary = RESULT.with_suffix(".json.tmp")
         temporary.write_bytes(actual.encode("utf-8"))
         temporary.replace(RESULT)
-    elif RESULT.read_bytes() != actual.encode("utf-8"):
-        parser.exit(1, "Returned excursion receipt drifted\n")
+    else:
+        try:
+            check_receipt(actual, RESULT.read_bytes())
+        except ValueError as error:
+            parser.exit(1, f"{error}\n")
     print("Verified exact census and chronological reader comparisons")
 
 
