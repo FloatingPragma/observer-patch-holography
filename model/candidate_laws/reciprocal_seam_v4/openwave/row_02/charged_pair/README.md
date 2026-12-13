@@ -24,6 +24,13 @@ charge in all 36 published cases. Reversing the A–H electric slope
 keeps the inferred inertias but fails both later comparisons in
 every case.
 
+**[Can a different clock rate repair the energy discrepancy?](charge_clock.md)**
+After calibration one holder can distinguish the two relative
+energies on all 36 launches by asking whether it holds the lower.
+Even fitting the duration clock to the first return leaves an error
+above .028 on the third on every panel, for any initial preparation
+on the stated short branch.
+
 ## What changes from the collision experiment?
 
 Use the [200 holders of the collision guide](../../rest_reference/passage.md#the-observers-and-their-clocks)
@@ -425,6 +432,7 @@ python -B -W error -m "$p.dispersion"
 python -B -W error -m "$p.opening"
 python -B -W error -m "$p.archived_openings"
 python -B -W error -m "$p.catalogue"
+python -B -W error -m "$p.charge_clock"
 python -B -W error -m pytest -q -p no:cacheprovider -o consider_namespace_packages=true --pyargs "$p"
 node model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/launch.mjs ../large-defect-collider
 (cd Lean && lake env lean ../model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/Reading.lean)
