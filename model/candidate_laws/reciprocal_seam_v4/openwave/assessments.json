@@ -1,7 +1,32 @@
 {
+  "OW-02": {
+    "status": "open",
+    "note": "B distinguishes a stationary transition by charge and occupancy. A separate neutral launch gives a guide inertia. Select a localized charged excitation and test the same body at rest and in an independently calibrated comparison.",
+    "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/README.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/README.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/beat.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/beat.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/beat_test.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/discrimination.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/discrimination.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/discrimination.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/discrimination_test.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/transfer/shell.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/transfer/shell.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/transfer/shell.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/transfer/shell_test.py"
+    ],
+    "row_review": {
+      "reading": "B distinguishes a stationary transition by charge and occupancy. A separate neutral launch gives a guide inertia.",
+      "limit": "Select a localized charged excitation and test the same body at rest and in an independently calibrated comparison.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/README.md",
+      "expected_mark": "🚧"
+    }
+  },
   "OW-04": {
     "status": "demonstrated",
-    "note": "On the registered three-holder path one sharp colour disturbance retains its private answer at every matched wait. Local sign comparisons distinguish motion and certify interference in every three-count window. The preparation came from a range test. Coherent partial exchange, a closed release and aligned readouts are supplied. Independent selection of the free rule for full credit remains open.",
+    "note": "On the registered three-holder path one sharp colour disturbance retains its private answer at every matched wait. Local sign comparisons distinguish motion and certify interference in every three-count window. The quiet and released comparisons require a distinguishable control record. The preparation came from a range test. Coherent partial exchange, a closed release and aligned readouts are supplied. Independent selection of the free rule for full credit remains open.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_04/README.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_04/DESIGN.md",
@@ -15,10 +40,14 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/test_window.py",
       "model/candidate_laws/reciprocal_seam_v4/research/registered_persistence/README.md",
       "model/candidate_laws/reciprocal_seam_v4/research/registered_persistence/Persistence.lean",
-      "model/candidate_laws/reciprocal_seam_v4/research/registered_persistence/read.json"
+      "model/candidate_laws/reciprocal_seam_v4/research/registered_persistence/read.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/onset/switch.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/onset/switch.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/onset/switch.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/onset/test_switch.py"
     ],
     "row_review": {
-      "reading": "On the registered three-holder path one sharp colour disturbance retains its private answer at every matched wait. Local sign comparisons distinguish motion and certify interference in every three-count window.",
+      "reading": "On the registered three-holder path one sharp colour disturbance retains its private answer at every matched wait. Local sign comparisons distinguish motion and certify interference in every three-count window. The quiet and released comparisons require a distinguishable control record.",
       "limit": "The preparation came from a range test. Coherent partial exchange, a closed release and aligned readouts are supplied. Independent selection of the free rule for full credit remains open.",
       "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_04/README.md",
       "expected_mark": "⚠️"
@@ -42,7 +71,7 @@
   },
   "OW-13": {
     "status": "partial",
-    "note": "The six-colour sign survives rearrangement. A second reading excludes mixtures of two independent determinant triples at the tested counts from 2 to 37. On the extended guide three prepared neutral uppers give a sign mean below every independent split at the measured translation. A binary sign distinguishes phase aliases. Identify the same charged and neutral composites below a physical breakup threshold. The neutral sign has no independent work calibration.",
+    "note": "A six-colour sign survives rearrangement. In a separate prepared neutral quartet, joint signs and charges recover all 84 compact fractions. The minimum is 71.10% within seven holders. Identify the same charged and neutral composites below a calibrated breakup threshold. The seven-holder window alone cannot establish binding.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/README.md",
       "model/candidate_laws/reciprocal_seam_v4/research/group_records/profile.json",
@@ -84,18 +113,24 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/slice202/guide.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/transfer/alias.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/transfer/alias.json",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/transfer/alias_test.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/transfer/alias_test.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/charged_bound/README.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/charged_bound/bound.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/charged_bound/joint.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/charged_bound/joint.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/charged_bound/joint.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/charged_bound/test_joint.py"
     ],
     "row_review": {
-      "reading": "The six-colour sign survives rearrangement. A second reading excludes mixtures of two independent determinant triples at the tested counts from 2 to 37. On the extended guide three prepared neutral uppers give a sign mean below every independent split at the measured translation. A binary sign distinguishes phase aliases.",
-      "limit": "Identify the same charged and neutral composites below a physical breakup threshold. The neutral sign has no independent work calibration.",
+      "reading": "A six-colour sign survives rearrangement. In a separate prepared neutral quartet, joint signs and charges recover all 84 compact fractions. The minimum is 71.10% within seven holders.",
+      "limit": "Identify the same charged and neutral composites below a calibrated breakup threshold. The seven-holder window alone cannot establish binding.",
       "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/README.md",
       "expected_mark": "🚧"
     }
   },
   "OW-14": {
     "status": "open",
-    "note": "The fixed central mean reverses by count 37 on both camera trees. A displacement cost is resolved. On the longer charged guide a placement-sensitive conserved mean must involve both ends. Identify the moving neutral source, calibrate its profile and compare both masses on one reference.",
+    "note": "The fixed central mean reverses by count 37 on both camera trees. A displacement cost is resolved. On the longer charged guide a placement-sensitive conserved mean must involve both ends. The neutral quartet stays compact more often than its control while the net positive cut loses that advantage. Identify the moving neutral source, calibrate its profile and compare both masses on one reference.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/README.md",
       "model/candidate_laws/reciprocal_seam_v4/research/group_records/profile.json",
@@ -127,10 +162,16 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/transfer/price.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/transfer/price.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/transfer/price_test.py",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/slice202/calibrate.md"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/slice202/calibrate.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/charged_bound/README.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/charged_bound/bound.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/charged_bound/joint.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/charged_bound/joint.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/charged_bound/joint.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/charged_bound/test_joint.py"
     ],
     "row_review": {
-      "reading": "The fixed central mean reverses by count 37 on both camera trees. A displacement cost is resolved. On the longer charged guide a placement-sensitive conserved mean must involve both ends.",
+      "reading": "The fixed central mean reverses by count 37 on both camera trees. A displacement cost is resolved. On the longer charged guide a placement-sensitive conserved mean must involve both ends. The neutral quartet stays compact more often than its control while the net positive cut loses that advantage.",
       "limit": "Identify the moving neutral source, calibrate its profile and compare both masses on one reference.",
       "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/README.md",
       "expected_mark": "🚧"
@@ -138,7 +179,7 @@
   },
   "OW-15": {
     "status": "open",
-    "note": "A moving lower detects the upper on all 103 eligible small-sphere paths. A translating receiver sequence gives a compact neutral triple with positive relative frequency curvature. The same-stock comparison hides the absolute creation price. Weigh the same two isolated groups and predict both absolute masses on one independent scale.",
+    "note": "A moving lower detects the upper on all 103 eligible small-sphere paths. A delayed return measures relative field work with supplied coherent arms. Adding a constant rest price per conserved stock leaves these readings unchanged. Weigh the same two isolated groups and predict both absolute masses on one independent scale.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/README.md",
       "model/candidate_laws/reciprocal_seam_v4/research/group_records/adjacent.json",
@@ -165,10 +206,25 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/transfer/branch.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/transfer/branch.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/transfer/branch_test.py",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/slice202/threshold.md"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/slice202/threshold.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/influence/ACTION.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/influence/README.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/influence/Work.lean",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/influence/__init__.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/influence/geometry.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/influence/geometry.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/influence/meter.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/influence/meter.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/influence/predict.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/influence/predict.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/influence/test_influence.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/transfer/shell.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/transfer/shell.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/transfer/shell.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/transfer/shell_test.py"
     ],
     "row_review": {
-      "reading": "A moving lower detects the upper on all 103 eligible small-sphere paths. A translating receiver sequence gives a compact neutral triple with positive relative frequency curvature. The same-stock comparison hides the absolute creation price.",
+      "reading": "A moving lower detects the upper on all 103 eligible small-sphere paths. A delayed return measures relative field work with supplied coherent arms. Adding a constant rest price per conserved stock leaves these readings unchanged.",
       "limit": "Weigh the same two isolated groups and predict both absolute masses on one independent scale.",
       "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/README.md",
       "expected_mark": "🚧"
@@ -200,7 +256,7 @@
   },
   "OW-23": {
     "status": "open",
-    "note": "A coherent medium screens two scales differently. On Levels 8, 10 and 13 longer waits change the return while the inferred electric coefficient stays at 1/108. The detector resolves a 10% change on one arm. Separate intrinsic running from prepared screening and exposure. Predict the onset on an independent momentum scale.",
+    "note": "On two disjoint probe loops a prepared lower induces a relative shift of −0.028204 radians per sweep with zero direct mixed price. The calibrated electric coefficient remains 1/108. Separate the response of the prepared medium from intrinsic running and predict the onset on an independent momentum scale.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/README.md",
       "model/candidate_laws/reciprocal_seam_v4/research/group_records/adjacent.json",
@@ -236,11 +292,19 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/slice202/calibrate.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/slice202/wait_tree.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/slice202/wait_tree.json",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/slice202/wait_tree_test.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/slice202/wait_tree_test.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/induced.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/induced.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/induced.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/test_induced.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/arms.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/arms.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/arms.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/test_arms.py"
     ],
     "row_review": {
-      "reading": "A coherent medium screens two scales differently. On Levels 8, 10 and 13 longer waits change the return while the inferred electric coefficient stays at 1/108. The detector resolves a 10% change on one arm.",
-      "limit": "Separate intrinsic running from prepared screening and exposure. Predict the onset on an independent momentum scale.",
+      "reading": "On two disjoint probe loops a prepared lower induces a relative shift of −0.028204 radians per sweep with zero direct mixed price. The calibrated electric coefficient remains 1/108.",
+      "limit": "Separate the response of the prepared medium from intrinsic running and predict the onset on an independent momentum scale.",
       "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/README.md",
       "expected_mark": "🚧"
     }

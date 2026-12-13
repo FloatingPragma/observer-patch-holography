@@ -2,6 +2,12 @@
 
 **Registered v4 · Partial locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-13)
 
+**[A measurement at both ends](../charged_bound/joint.md)** On a prepared thirteen-holder stretch of the Level 202 guide, the estimated probability of finding all four in a seven-holder window reaches its minimum of 71.10% at count 31. At 84 it is 76.51% against 3.97% after reversing the colour symmetry. The observers compare fresh copies at each stop. This tests a neutral quartet and leaves the breakup energy of the two baryons open.
+
+A [two-launch contrast](../charged_bound/moment.md) excludes repairing the neutral sign transport identity by adding a function of charge and electric readings common to both colour signs. The identical electric distributions would give identical corrections. The observed sign moments require different ones. A joint sign and field comparison remains open.
+
+On the [larger charged guide](../charged_guide/README.md) distant compensation limits joint retention. Bringing the return close [raises compactness](../charged_bound/README.md). At count 84 a seven-holder window contains the three positives with probability .773564. Requiring net +1 leaves .161244, within .001 of the distant control. The strong compact signal includes the negative return.
+
 On the new 2,049-holder path, a [conserved sign and a translation reading](../slice202/threshold.md) bound both gaps in a neutral triple. At any of 319 aligned stops the probability that both gaps stay below 200 vacancies exceeds .6372. [One binary detector](../slice202/split.md) also excludes coherent combinations of the specified separated launches on a small aperture. The [occupation test](../slice202/occupancy.md) already distinguishes the fixed-block launches with two receivers at release. Identifying the charged and neutral baryons from these measurements remains open.
 
 On [the signed ten](../../research/contact_price/SPLIT.md) ask the holders to resolve the weak members without copying colour names. Require exactly one weak member per triple and the common 48-term alternating tensor on the six colour positions. Within a placement the three-pair singlet projector is the corresponding rank-one test. This gives a comparison of the same nominated groups on fresh releases. It uses the prepared order and calibrated joint colour measurements.

@@ -1,0 +1,37 @@
+# Which entries can the observers follow?
+
+[Catalogue](https://ldc.floatingpragma.ai/catalogue.html?law=reciprocal_seam_v4) · [Player](https://ldc.floatingpragma.ai/?law=reciprocal_seam_v4) · [Particle alternatives](https://ldc.floatingpragma.ai/standard-model.html?law=reciprocal_seam_v4) · [Detector and builders](https://github.com/muellerberndt/large-defect-collider/tree/main/science/reciprocal_seam_v4) · [Campaign](README.md)
+
+[Joint readings on the guide](../charged_bound/joint.md) distinguish three prepared releases at 84 matched stops. Their inferred compact fractions require coherent sign comparisons on fresh copies. Observer 0’s initial reports contain no such outcomes. No catalogue entry gains a rest mass, species assignment or survival time from this test.
+
+## What is exhaustive
+
+Level 202, radius 13,952, seed 2026120202, shot zero, release `20261203-electric-seams-v1`. [Manifest](receipts/level202-r13952/manifest.json) SHA-256 `da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07`. The [gateway audit](receipts/gateways.json) includes the surrounding buffer. For two reporting ends alone the [census](https://ldc.floatingpragma.ai/LSS/data/reciprocal_seam_v4/census.json) accounts for every slot once at each home.
+
+| Local reading | Paired comparisons | Electric change |
+|---|---:|---:|
+| Strict repair | 12,501,370 | 6,248,172 nonzero and 6,253,198 zero |
+| Quiet | 372,440,984 | Zero |
+| Abstained | 53,038,830 | No reading |
+| Exchange and return on matched copies | 52,699,118 | 33,533,099 outward changes relative to primary |
+
+Twice the first three counts plus 62,787 ends at the reporting boundary gives 3 × 292,008,385 slots. The last row uses other copies. It overlaps the primary population. There are 980,605 changes hidden by a zero outward value. Of the 49,131,475 bookings outside the formation directory, 30,386,232 change the reading. Neither a nonzero electric threshold nor a formation-only search would suffice. These counts refer to contacts, with no identification of distinct particles or their abundance.
+
+The same shared-face rule as v3 joins 12,498,174 fully covered seams into 11,435,610 footprints in 104 classes. The 4,538 incomplete footprints include 3,196 further strict pairs inside and 1,779 strict contacts across the boundary. Positions in the formation directory use native offsets. A footprint describes a local pattern in the repair records. It supplies no physical trajectory.
+
+Observer 0 receives initial home loads. Its [journal-linked census](census.md) covers a different question. It is consistent with this larger comparison of both ends, including homes whose reports have yet to arrive. Neither the primary settlement nor a later booking is evidence of spontaneous release.
+
+## What can be inferred on a fresh copy?
+
+Of 1,605,270 bookings from formed issuers to third receivers, 59 have the original partner outside the core. Of the remaining 1,605,211, **164,592** have the required vacant receiver. [Selection and controls](../rest_reference/eligible.md) · [Issuer list and classification](../rest_reference/eligible.json) · [Calculation](../rest_reference/eligible.py) · [Native check](../rest_reference/eligible_native.json)
+
+Each of those triples fixes the order and the sign of the starting write. The [six distinct sharp preparations](long_13952.md) with two supplied fields each give twelve isolated histories. The [stationary gap](../rest_reference/README.md) predicts a frequency on each history by comparing occupancy and negative charge at B. [Matching all three arrivals](../rest_reference/arrivals.md) gives 160,542 fully heard triples, 24 heard in part and 4,026 still absent on observer 0’s clock. All 39 [earlier checks](long_13952.json) agree. Using the same conditional histories more often adds no independent validation of the exchange. A receiver with a single or a double needs another preparation and detector. We retain its records without assigning one of these gaps.
+
+The [four first frequencies](../rest_reference/discrimination.md) group the histories. B can distinguish all twelve with a negative charge probability at count four, or more robustly with neutral occupancy at count twenty. The latter allows an absolute error of .011 in the estimated probability under the specified settings. [Four early probabilities](../threshold_readout/origin.md) suffice to predict the later line. These distinguish preparations and leave the absolute energy offset free.
+
+## What carries over to the rows?
+
+* [02 and 15](../row_02/README.md). A relative stationary line and a [neutral guide inertia](../transfer/shell.md) are measurable on their respective preparations. A price per conserved upper remains invisible. Neither gives a selected species with a calibrated rest energy.
+* [04](../row_04/README.md). A stationary two-word comparison that obeys the [two specified transitions](../onset/first.md) cannot wait invisibly for a later start. The start of that sequence on an unprepared source is still a separate premise.
+* [13 and 14](../charged_bound/README.md). The neutral group has a strong compact signal. The net-positive cut loses the advantage. [Colour signs](../charged_bound/parity.md) are invisible to sharp charge probabilities through one full sweep. A later comparison distinguishes them. The neutral velocity comparison fails on the charged constituents even at zero total charge. A [common additive electric correction](../charged_bound/moment.md) cannot fix the two signs simultaneously.
+* [23](../threshold_readout/inverse.md). A nearly 39-fold transfer contrast returns a constant electric coefficient after the sign correction on the tested four-holder apparatus. The first [resolved transition](../threshold_readout/README.md) depends on the supplied circulation. A scale-dependent coupling at a derived core radius remains open.

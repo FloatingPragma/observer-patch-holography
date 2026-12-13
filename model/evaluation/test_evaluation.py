@@ -486,23 +486,24 @@ def test_openwave_packages_match_the_reviewed_credit_forecasts():
     directory = ev.ROOT / 'openwave'
     index = (directory / 'README.md').read_text(encoding='utf-8')
     eligible = {}
-    for law, suffix in (('reciprocal_seam', ''), ('reciprocal_seam_v4', '/v4')):
+    for law, suffix in [('reciprocal_seam', ''), ('reciprocal_seam_v4', '/v4')]:
         result = ev.evaluate(law)
         for number in range(1, 32):
             row = ev.criterion(result, f'OW-{number:02}')
-            # Only some v4 rows have an independent review. Never inherit a v3 forecast.
-            if law == 'reciprocal_seam_v4' and 'row_review' not in row:
+            # Only the reference law has reviewed every row.
+            if suffix and 'row_review' not in row:
+                assert row['status'] == 'open' and not row['evidence']
                 continue
             mark = row['row_review']['expected_mark']
             if row['status'] in {'partial', 'demonstrated'} and mark in {'⚠️', '✅'}:
                 eligible[f'{number}{suffix}'] = mark
 
     assert {p.parent.relative_to(directory).as_posix() for p in directory.rglob('PR.md')} == set(eligible)
-    numbers = {path.split('/')[0] for path in eligible}
+    numbers = {key.split('/')[0] for key in eligible}
     assert {p.name for p in directory.iterdir() if p.is_dir() and p.name.isdecimal()} == numbers
-    for path, mark in eligible.items():
-        assert f']({path}/PR.md)' in index
-        header = (directory / path / 'PR.md').read_text(encoding='utf-8').split('\n\n')[1]
+    for number, mark in eligible.items():
+        assert f']({number}/PR.md)' in index
+        header = (directory / number / 'PR.md').read_text(encoding='utf-8').split('\n\n')[1]
         assert mark in header
         if mark == '⚠️':
             assert 'HOLD' in header
