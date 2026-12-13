@@ -113,4 +113,10 @@ theorem two_contacts {R : Type} [Ring R] (a b h k j : R) :
     (b+k)*(a+h) - (b*a+j*h) = (b+k-j)*h + k*a := by
   grind
 
+/-- For the unit ratio x+i y of the half-sweep eigenvalues the
+    squared modulus of its square minus itself is 2(1-x). -/
+theorem crossing_factor (x y : F) (unit : x^2+y^2 = 1) :
+    (x^2-y^2-x)^2 + (2*x*y-y)^2 = 2*(1-x) := by
+  grind
+
 end ReciprocalSeam.ChargedPair

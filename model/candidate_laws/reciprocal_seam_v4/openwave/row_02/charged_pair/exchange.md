@@ -246,6 +246,8 @@ for any signal confined to these two lines in this chart. The
 unmarked strict opening passes the same sign test. The negative
 charge alone cannot distinguish these preparations.
 
+The [current test](impulse.md) relates the pulse probability and
+the measured frequency gap to an independent charge reading.
 The pulse mixes the two lines. Counting them as two separately
 conserved particle labels under this intervention fails. Internal
 label exchange does not test spatial spin or exchange of two

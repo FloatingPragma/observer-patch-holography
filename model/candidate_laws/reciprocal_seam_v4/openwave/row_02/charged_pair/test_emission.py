@@ -53,7 +53,7 @@ def test_separated_band_analytic_margin():
         assert abs(reference-modes.reference(f)[1]) < 1e-10
 
 
-def fibre(f, k):
+def fibre(f, k, *, sweeps=1):
     """Direct two-site exponentials in an enlarged relative window."""
     d, g = (6*f+9)/108, np.pi/4
     price = np.diag([0, d])
@@ -61,8 +61,8 @@ def fibre(f, k):
     free = expm(-1j*swap)
     wait = expm(-.75j*price)
     charged = wait @ expm(-1j*(swap+price)) @ wait
-    # Keep every possible exit of the trial template during two layers.
-    reach = modes.REACH+4
+    # Include every possible exit of the trial over the requested sweeps.
+    reach = modes.REACH+4*sweeps
     index = {(x, r): i for i, (x, r) in enumerate(
         product((0, 1), [r for r in range(-reach, reach+1) if r]))}
 

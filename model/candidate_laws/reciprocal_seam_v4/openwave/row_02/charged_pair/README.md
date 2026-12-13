@@ -18,6 +18,11 @@ for f = 0. A pulse applied only where the lower is present connects
 the lines. Neither passes a bare weak singlet test on the aligned
 chart.
 
+**[Kick a fixed rest profile](impulse.md).** Both first responses
+are positive despite opposite frequency curvatures. The gap and
+pulse predict a separate current measurement. Coupling to the
+other line explains most of the curvature on both settings.
+
 **[What the recorded opening emits](emission.md).** Keep both outcomes
 of the first charge question. Thirteen stops require at least .00028
 of the whole launch in a bound charged sector of the repeated
@@ -444,6 +449,7 @@ python -B -W error -m "$p.weigh"
 python -B -W error -m "$p.launch"
 python -B -W error -m "$p.emission"
 python -B -W error -m "$p.exchange"
+python -B -W error -m "$p.impulse"
 python -B -W error -m "$p.dispersion"
 python -B -W error -m "$p.opening"
 python -B -W error -m "$p.archived_openings"

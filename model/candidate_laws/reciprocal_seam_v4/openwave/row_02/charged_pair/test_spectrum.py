@@ -51,7 +51,7 @@ def turns(d):
     return lo, up
 
 
-def sweep(v, k, blocks, order=0):
+def sweep(v, k, blocks, order=0, even_only=False):
     """Differentiate the lower's cell phase on the second layer only."""
     lower, upper = blocks
     phases = {j: cis(-j*k)*((-1j*j)**order) for j in (-1, 0, 1)}
@@ -72,6 +72,8 @@ def sweep(v, k, blocks, order=0):
                 key = (i % 2, j-i)
                 out[key] = out.get(key, 0)+z
         v = out
+        if even_only:
+            break
     return v
 
 
@@ -176,6 +178,10 @@ def test_gap_lines(f, pitch):
         assert iv.mpf(".878") < theta < iv.mpf(".947")
         angles.append(theta)
         if not pitch:
+            # Reflection about the even holder changes the lower's cell by -x.
+            a = sweep(v, k, blocks, even_only=True)
+            reflected = {(x, -r): t*(-1)**x for (x, r), t in a.items()}
+            assert (-1 if line == 0 else 1)*dot(v, reflected).real > .83
             check_derivative(f, v, derivative_trial(f, raw), z, blocks, line)
 
         # The aligned sharp input is the adjoint of the even turn up to phase.
