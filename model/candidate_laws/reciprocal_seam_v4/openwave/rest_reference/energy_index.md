@@ -1,6 +1,6 @@
 # How much energy does each catalogue preparation put into motion?
 
-Pick an entry in the [v4 catalogue](https://ldc.floatingpragma.ai/catalogue.html?law=reciprocal_seam_v4). The two homes can ask which one carries the charge or which one is occupied. Their reports select an experiment. The index predicts how far a sharp launch sits above its **own lowest mode** when the observers repeat that experiment in isolation. A mass measurement would need an independent rest reference.
+Pick an entry in the [v4 catalogue](https://ldc.floatingpragma.ai/v4/catalogue.html#rest). The two homes can ask which one carries the charge or which one is occupied. Their reports select an experiment. The index predicts how far a sharp launch sits above its **own lowest mode** when the observers repeat that experiment in isolation. A mass measurement would need an independent rest reference.
 
 [Entry data](energy_index.bin) · [Addresses, bounds and units](energy_index.json) · [Reader](energy_index.py) · [Rebuild](energy_build.py) · [Checks](test_energy_index.py) · [Contact coverage](contact_refine.md) · [OpenWave 02](../row_02/README.md)
 

@@ -1,5 +1,7 @@
 # When does a measured charge line first affect a probe?
 
+**[Does the interaction itself change?](vertex.md)** On two wavelengths a joint measurement resolves a changed pair response at fixed average prices. The original local coefficient stays at 1/108 through the reversal of the broad response.
+
 **[How much does the medium contribute?](dressing.md)** Two mobile charges on six holders change a second probe's response at fixed incident power and coefficient. The broad wave passes from suppression to enhancement between two and four sweeps. Different wavelengths alone cannot isolate an intrinsic change in coupling.
 
 **[Interchange the probes](polarized.md)** on the same path. The two cross responses have opposite signs even when one receiver waits. A reciprocal quadratic coefficient can be derived for fixed mode weights and an integrated field, given a specified interpolation between drive settings.

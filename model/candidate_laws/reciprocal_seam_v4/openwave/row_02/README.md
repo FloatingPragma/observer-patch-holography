@@ -2,6 +2,8 @@
 
 **Registered v4 · Open locally · Expected 🚧.** [OpenWave criterion](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L94-L137) · [Assessment](../REVIEW.md) · [Specification](../../SPEC.md)
 
+**[One sweep on three cells](three_cells.md)** determines a scalar interior action. The charged half-gaps exceed the corresponding inertias times the neutral squared speed by about 37 and 334 parts per million. On the [moving compact pair](packet_kick.md), a push and a phase comparison give inverse inertias −.25016 and −.24824 at 32 sweeps. Both approach −1/4 on the specified branch. These are calibrated comparisons of motion. The common energy origin remains free.
+
 **[What remains invisible?](split_clock.md)** One extra free contact can read the sign of an added split phase. Repetition cannot determine a common energy per unit load. A [single endpoint comparison](anchor_clock.md) resolves 59 stationary lines in five simulations. For [three-home catalogue preparations](../consensus/lapse.md), the response to lengthening the visits and the phase determining the return can be measured separately.
 
 **[Look up any catalogue entry](../rest_reference/energy_index.md)**. The ordered charge changes reduce the mean range over two settings by 69.3% for isolated footprint members. A [load-only comparison](../rest_reference/contact_refine.md) fixes the relative excitation for 14,376,321 quiet pairs. A [six-contact loop](../rest_reference/field_loop.md) leaves the starting field free. Fresh [coherent and marked copies](../rest_reference/coherent_cost.md) give a field-independent difference.

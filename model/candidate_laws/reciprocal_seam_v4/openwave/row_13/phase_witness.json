@@ -1,0 +1,132 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "phase_price_sha256": "c0a238eca4fb8970edeada9eb1249263f938a3fa7a58437835837e08cd2084c0",
+  "unit": 10000000,
+  "compact_split": {
+    "weights": [
+      -8814,
+      -22582,
+      -25337,
+      -25677,
+      19064,
+      -29940,
+      23668,
+      21055,
+      -30763,
+      102989,
+      50978,
+      95865,
+      377994,
+      470,
+      119529,
+      45277
+    ],
+    "weight_sum": 1000002,
+    "nominal_lower_upper": [
+      34433,
+      34238
+    ],
+    "adverse_lower_upper": [
+      34415,
+      34286
+    ],
+    "minimum_gap": 129
+  },
+  "compact_split_long": {
+    "weights": [
+      -11,
+      -205,
+      0,
+      -42,
+      109,
+      0,
+      60,
+      0,
+      -398,
+      529,
+      0,
+      706,
+      1050,
+      0,
+      0,
+      0,
+      170,
+      385,
+      1,
+      0,
+      -31,
+      -66,
+      0,
+      446,
+      -472,
+      -91,
+      394,
+      -1362,
+      0,
+      487,
+      -342,
+      241,
+      0,
+      -220,
+      -718,
+      -1,
+      130,
+      -815,
+      0,
+      -518
+    ],
+    "weight_sum": 10000,
+    "nominal_lower_upper": [
+      34644,
+      15340
+    ],
+    "adverse_lower_upper": [
+      34626,
+      15388
+    ],
+    "minimum_gap": 19238
+  },
+  "neutral_positive": {
+    "weights": [
+      0,
+      0,
+      1,
+      -1
+    ],
+    "weight_sum": 2,
+    "nominal_lower_upper": [
+      54591,
+      33495
+    ],
+    "adverse_lower_upper": [
+      54582,
+      33504
+    ],
+    "minimum_gap": 21078
+  },
+  "compact_split_overlap": {
+    "sweeps": 7,
+    "dimension": [
+      6,
+      16
+    ],
+    "singular_floor": 200000,
+    "perturbation_bound": 200,
+    "witness_floor": 80000,
+    "witness_norm_ceiling": 40000000,
+    "residual_bound": 10
+  },
+  "neutral_positive_overlap": {
+    "sweeps": 1,
+    "dimension": [
+      3,
+      3
+    ],
+    "singular_floor": 200000,
+    "perturbation_bound": 20,
+    "witness_floor": 80000,
+    "witness_norm_ceiling": 90000000,
+    "residual_bound": 10
+  }
+}
