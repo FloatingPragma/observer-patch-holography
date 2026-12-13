@@ -47,3 +47,7 @@ In a [controlled circuit trial](../local_energy/RANK.md), a single magnetic prep
 ## What happens in an actual encounter?
 
 On [two freely moving neutral pulses](../consensus/HEADON.md), receivers see more neighbouring replies than under the free control at two incident rates. The [outgoing separation](../consensus/SHIFT.md) remains distinguishable beyond closest approach, and [switching](../consensus/FLIGHT.md) pays the net increase in generator price. Neither pulse is a nominated baryon. For the original ten, [two separated neutral fragments](../consensus/BREAKUPS.md) attain the exact floor of every matching separately. This rules out using any one matching as a positive binding margin on that sector.
+
+## How to tell travelling together from merely moving
+
+On a [457-holder path](../calibration/RELEASE.md) three neutral uppers move together. With whole swaps the centre travels almost as far but the gaps grow. Changing only the doubly occupied contact phase makes the difference larger still. The [finite bound](../calibration/SPEED.md#all-complete-sweeps) covers all 51 complete sweeps including release. The [charged obstruction](../calibration/DETUNE.md) and the [four-holder exception](../calibration/LOCALITY.md) identify why applying this argument to the three tagged groups needs a separate proof.

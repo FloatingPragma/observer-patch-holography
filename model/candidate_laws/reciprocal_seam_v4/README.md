@@ -10,6 +10,8 @@
 
 **Repair strict disagreements. Preserve equally valid alternatives coherently. Record what observers actually distinguish.**
 
+**[Can the Collider weigh an excitation?](openwave/calibration/README.md)** A prepared neutral triple moves about 32 links while its mean span stays near 5.5 sites. The same motion of a single upper with a different phase at contact allows the triple to disperse. The [collective wave action](openwave/calibration/INERTIA.md) explains why a kinetic coefficient still leaves the rest energy unmeasured.
+
 **[What did the Collider measure?](openwave/consensus/README.md)** Two freely moving pulses show a reproducible change in separation at two incoming rates. [One local transfer](openwave/consensus/WAVE.md) fixes a coefficient in a discrete wave action. The [reference check](openwave/consensus/REFERENCE.md) shows why a rest energy is still missing. The [independent review of row 04](openwave/consensus/REVIEW04.md) supports Demonstrated for one moving disturbance on three holders, expected ⚠️ and on hold.
 
 **[Four shared questions](openwave/local_energy/README.md#four-shared-questions)** Two bridge settings fix the phase scale on exact registered data. On a long path, early compactness persists even when the electric term is removed. One proposed simultaneous action conserves energy and changes the reach of the first signal. A separate chart test finds a different source response at unchanged face settings.

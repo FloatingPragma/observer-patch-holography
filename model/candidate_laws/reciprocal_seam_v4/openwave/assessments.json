@@ -42,7 +42,7 @@
   },
   "OW-13": {
     "status": "partial",
-    "note": "The six-colour sign survives rearrangement. A second reading excludes mixtures of two independent determinant triples at the tested counts from 2 to 37. A split control also gives a signal. Identify a persistent bound body below a free breakup threshold.",
+    "note": "The six-colour sign survives rearrangement. A second reading excludes mixtures of two independent determinant triples at the tested counts from 2 to 37. Three prepared neutral uppers stay close on the finite guide. Their identification with three charged groups is open. A split control also gives a signal. Identify a persistent bound body below a free breakup threshold.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/README.md",
       "model/candidate_laws/reciprocal_seam_v4/research/group_records/profile.json",
@@ -69,10 +69,17 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/BREAKUPS.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/breakups.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/test_breakups.py",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/GAP.md"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/GAP.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/calibration/TRIO.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/calibration/INVARIANT.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/calibration/RELEASE.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/calibration/SPEED.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/calibration/release.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/calibration/window.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/calibration/SCATTER.md"
     ],
     "row_review": {
-      "reading": "The six-colour sign survives rearrangement. A second reading excludes mixtures of two independent determinant triples at the tested counts from 2 to 37.",
+      "reading": "The six-colour sign survives rearrangement. A second reading excludes mixtures of two independent determinant triples at the tested counts from 2 to 37. Three prepared neutral uppers stay close on the finite guide. Their identification with three charged groups is open.",
       "limit": "A split control also gives a signal. Identify a persistent bound body below a free breakup threshold.",
       "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/README.md",
       "expected_mark": "🚧"
@@ -80,7 +87,7 @@
   },
   "OW-14": {
     "status": "open",
-    "note": "The two camera trees require an end partner. The fixed central mean starts positive and reverses by count 37 on both releases. Identify the moving neutral source, calibrate its profile and compare both masses on one reference.",
+    "note": "The two camera trees require an end partner. The fixed central mean starts positive and reverses by count 37 on both releases. The bridge comparison isolates a displacement cost while leaving the shared charge reference undetermined. Identify the moving neutral source, calibrate its profile and compare both masses on one reference.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/README.md",
       "model/candidate_laws/reciprocal_seam_v4/research/group_records/profile.json",
@@ -105,10 +112,13 @@
       "model/candidate_laws/reciprocal_seam_v4/research/repair_geometry/contacts.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/PRICE.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/price.json",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/test_price.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/test_price.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/calibration/STORE.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/calibration/store.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/calibration/LOCALITY.md"
     ],
     "row_review": {
-      "reading": "The two camera trees require an end partner. The fixed central mean starts positive and reverses by count 37 on both releases.",
+      "reading": "The two camera trees require an end partner. The fixed central mean starts positive and reverses by count 37 on both releases. The bridge comparison isolates a displacement cost while leaving the shared charge reference undetermined.",
       "limit": "Identify the moving neutral source, calibrate its profile and compare both masses on one reference.",
       "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/README.md",
       "expected_mark": "🚧"
@@ -116,7 +126,7 @@
   },
   "OW-15": {
     "status": "open",
-    "note": "A moving lower detects the upper on all 103 eligible small-sphere paths. Equal inventories still hide an additive upper price. Weigh the same two isolated groups and predict both absolute masses on one independent scale.",
+    "note": "A moving lower detects the upper on all 103 eligible small-sphere paths. Equal inventories still hide an additive upper price. Positive collective inertia occurs on a neutral branch whose internal gaps diverge on approaching zero speed. Weigh the same two isolated groups and predict both absolute masses on one independent scale.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/README.md",
       "model/candidate_laws/reciprocal_seam_v4/research/group_records/adjacent.json",
@@ -135,10 +145,14 @@
       "model/candidate_laws/reciprocal_seam_v4/research/repair_geometry/neutral.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/RECOIL.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/recoil.json",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/test_recoil.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/test_recoil.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/calibration/INERTIA.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/calibration/inertia.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/calibration/STORE.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/calibration/RESPONSE.md"
     ],
     "row_review": {
-      "reading": "A moving lower detects the upper on all 103 eligible small-sphere paths. Equal inventories still hide an additive upper price.",
+      "reading": "A moving lower detects the upper on all 103 eligible small-sphere paths. Equal inventories still hide an additive upper price. Positive collective inertia occurs on a neutral branch whose internal gaps diverge on approaching zero speed.",
       "limit": "Weigh the same two isolated groups and predict both absolute masses on one independent scale.",
       "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/README.md",
       "expected_mark": "🚧"
@@ -170,7 +184,7 @@
   },
   "OW-23": {
     "status": "open",
-    "note": "The Level 1 calibration predicts the Level 3 timing gains. Equal-charge exchange signs and idle phases change return probabilities at fixed coupling. Separate intrinsic running from the prepared response and predict its onset on an independent scale.",
+    "note": "The Level 1 calibration predicts the Level 3 timing gains. Equal-charge exchange signs and idle phases change return probabilities at fixed coupling. A prepared charge screens broad and fine probes differently. Marking its initial position erases both reductions. Separate intrinsic running from the prepared response and predict its onset on an independent scale.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/README.md",
       "model/candidate_laws/reciprocal_seam_v4/research/group_records/adjacent.json",
@@ -194,10 +208,16 @@
       "model/candidate_laws/reciprocal_seam_v4/research/repair_geometry/schedule.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/RUNNING.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/running.json",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/test_running.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/test_running.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/calibration/SCREEN.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/calibration/screen.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/calibration/LINEAR.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/calibration/linear.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/calibration/DETUNE.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/calibration/LOCALITY.md"
     ],
     "row_review": {
-      "reading": "The Level 1 calibration predicts the Level 3 timing gains. Equal-charge exchange signs and idle phases change return probabilities at fixed coupling.",
+      "reading": "The Level 1 calibration predicts the Level 3 timing gains. Equal-charge exchange signs and idle phases change return probabilities at fixed coupling. A prepared charge screens broad and fine probes differently. Marking its initial position erases both reductions.",
       "limit": "Separate intrinsic running from the prepared response and predict its onset on an independent scale.",
       "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/README.md",
       "expected_mark": "🚧"

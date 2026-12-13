@@ -35,3 +35,7 @@ On the [alternating contacts](../local_energy/PROBE.md) a reconstruction from 0â
 ## What survives a change of distance and duration?
 
 [Four gap settings](../consensus/RUNNING.md) give three consistent slopes through a full sweep. An apparent 15.988% increase at count eight follows from an extra visit, including the observed loss of interference. A synthetic change of slope is distinguishable. The [two-clock comparison](../consensus/CLOCK.md) and [idle control](../consensus/WAIT.md) test elapsed phase separately. The law still needs a scale-dependent reading with an independently predicted onset.
+
+## A scale contrast at fixed interaction
+
+The [three-holder experiment](../calibration/SCREEN.md) transmits 59.97% of a broad input and 94.70% of a fine one. Marking the initial location restores 100% for both. [Eight preparations](../calibration/LINEAR.md) predict the relative signs of the two returns at every sweep. This is a response of prepared matter with a measured transition spectrum. The relation to the lightest charged scale remains open.

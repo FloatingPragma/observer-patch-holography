@@ -31,3 +31,7 @@ The [joint field test](../joint_field/ENERGY.md) reconstructs the inherited free
 ## Is a rest energy visible in recoil?
 
 [One neutral upper](../consensus/RECOIL.md) gives an effective inertia near 3.5 in matched counts per squared link. The [discrete wave equation](../consensus/WAVE.md) has an independently measurable mass coefficient. Neither value determines the energy of creating that upper. The [same-duration control](../consensus/WAIT.md) and [complete reaction count](../consensus/REFERENCE.md) explain why a common term cancels, even granting ideal cost readings for the strict opening and a compensated turn. The [collision balance](../consensus/FLIGHT.md) leaves no unexplained gain in the tested generator.
+
+## Can a moving group be slowed and weighed?
+
+For the [exact neutral family](../calibration/INERTIA.md) the branch with positive inertia spreads at low speed. The compact zero-speed branch has negative curvature. The [moving triple](../calibration/RELEASE.md) tests persistence at speed. A [separate transfer](../calibration/STORE.md) recovers a displacement cost with arbitrary common price. No rest energy has been assigned.

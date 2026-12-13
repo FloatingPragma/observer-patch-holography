@@ -54,3 +54,7 @@ The [complete-source interference comparison](../local_energy/SCALE.md) removes 
 ## Can a collision distinguish the masses?
 
 A [collision between two neutral packets](../consensus/COLLISION.md) separates charge and measures an interaction cost. A [single lower detector](../consensus/PRICE.md) distinguishes the two source alternatives. Even granting a [second weak pulse](../consensus/PORT.md), an unknown charge-store cost can reverse the inferred ordering. A separately priced store could fix that particular ambiguity in the [additive model](../consensus/REFERENCE.md). The neutral profile still needs an identified moving frame and a source selected independently of that profile.
+
+## Which electric costs can be compared
+
+Two transfers with matching fields [isolate an upper displacement](../calibration/STORE.md). Calibrating more charge stores against one another still leaves the same common linear price. Neither the heavier body nor its neutral profile follows.

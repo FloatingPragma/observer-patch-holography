@@ -44,6 +44,8 @@ Let A apply all even T, B all odd T. For even j, T_j D_j^+ T_j† = 3I−a−2b.
 
 The last differences sum to zero. The odd layer repeats the shift by one. Thus BA commutes with Q_even. Reflecting about the midpoint of an even pair gives Q_odd, with the same layer order. The result extends to the infinite path on finitely many tags because exterior densities vanish on vacancies. A truncated path with open ends needs its own boundary terms. In particular this proof does not cover the [ten-site delivery](../tie_code/README.md) with one sharp vacancy.
 
+The [open-path proof](../../openwave/calibration/INVARIANT.md) supplies both end terms for the averaged price and maps every fixed priority sequence to alternating visits. A [finite detector bound](../../openwave/calibration/TRIO.md) applies the independent-fragment inequality on three neutral uppers.
+
 ## Price on the exact modes
 
 Use the [mode convention](../strings/study.py) with n tags, H = −n/2+it and h_j = H+j. Successive steps to the right of the jth tag multiply its ordered amplitude by (h_j−1−i)/h_j from an even site and (h_j−1)/(h_j−i) from an odd site. These ratios refer to allowed positions. For a triple whose first occupied tag has index j put u = h_j−i on an even start and u = h_j on an odd start.

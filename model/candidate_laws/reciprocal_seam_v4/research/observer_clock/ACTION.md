@@ -38,6 +38,8 @@ The first term includes idle links. The second is the cost of the difference on 
 
 This gives an exact finite quantum action for a tested sector. A relativistic local quantum field theory on reconstructed 3+1 dimensional regions requires further identifications. The [conditional field action](../../../../../paper/deriving_the_particle_zoo_from_observer_consistency.tex#L546) specifies some of them, including the spin and statistics, scalar representation and operator cutoff. The [twelve-current test](../../GAUGE.md) on the booked code stays intact. The current algebra alone leaves the coefficients of the spacetime field theory open.
 
+On a longer guide, the [collective neutral action](../../openwave/calibration/INERTIA.md) derives its coefficients for any tag count in an exact family. The [periodic symmetry](../../openwave/calibration/RESPONSE.md) distinguishes conservation of a relative phase reading from the work of changing contacts. The [four-holder charged test](../../openwave/calibration/LOCALITY.md) admits a conserved measurement with weights chosen on the whole guide. The identification with physical stress remains open.
+
 ## 2. A discrete field action and its independent recovery
 
 Use the source-free update of the parent on its area-weighted chart. Let C be oriented seam by face incidence, A the diagonal of face areas and D the owner divergence. The recorded E has opposite signs at the two ends. Between kicks,

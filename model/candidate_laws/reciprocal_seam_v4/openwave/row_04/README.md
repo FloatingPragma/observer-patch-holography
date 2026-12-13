@@ -42,3 +42,7 @@ In a [separate proposed extension](../joint_field/PROTECTED.md), the field canno
 The [new bound](../local_energy/REACH.md) concerns unequal charges on links that belong to a circuit. The four Level 1 bridges escape this argument. The private colour comparison involves equal charges and retains the proof above. The [change of partners](../local_energy/CONTACT.md) illustrates why a conserved reading for one fixed interaction would still leave all-time compactness under a varying interaction open.
 
 The [first complete sweep](../local_energy/BINDING.md) on the 457-holder path adds a sensitivity bound. At any fixed compact quartet start the probability of any terminal load event changes by less than .001875 on deleting the electric term. This leaves the sign comparison and later motion to be tested separately.
+
+## What a conserved sign can add
+
+A [sum of local signs](../calibration/INVARIANT.md) survives each complete sweep of a field-free open path with any fixed priorities. A [separate finite test](../calibration/SPEED.md#all-complete-sweeps) controls both gaps of a prepared moving triple. Neither result selects the release independently. The reviewed three-holder proof and its forecast retain their original scope.

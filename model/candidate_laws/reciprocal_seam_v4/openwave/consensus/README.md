@@ -27,9 +27,9 @@ At count 60 the two [outgoing displacements](SHIFT.md) increase the average sepa
 
 The [reference test](REFERENCE.md) grants more information than the observers yet have, including a cost for every native transition. Two independent offsets still affect the two proposed isolated bodies. The machine record leaves both rest-energy fields null.
 
-## What to try next
+## What the later experiments found
 
-Keep the free rule fixed. Measure an outgoing internal frequency after controlling for the observed change in packet shape and for signed switch work. Test whether an independent reversible source of charge can fix the difference between the compensator and the moving upper. A long-lived internal frequency after separation could identify a transition energy within one inventory. A rest-energy determination would still need an independent reference. A [mere change of exchange rate](WAVE.md) cannot give the exact continuum dispersion for these standing modes and this ruler.
+The [outgoing phase](../calibration/SCATTER.md) distinguishes inputs that the old position reports alone could not tell apart. A [positive sum of local signs](../calibration/INVARIANT.md) survives the entire neutral schedule. The [charged bridge](../calibration/STORE.md) checks a displacement price, while a common additive term still cancels. The [collective field action](../calibration/INERTIA.md) gives two different zero-speed limits for an exact family. Neither supplies a catalogue rest energy. [Current assessment and next test](../calibration/README.md)
 
 ## Replay
 
