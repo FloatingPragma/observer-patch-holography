@@ -78,6 +78,16 @@ def test_push_model_tests_cover_the_model_tree_once():
     assert "pytest -q -W error -o consider_namespace_packages=true ${{ matrix.paths }}" in _runs(job)
 
 
+def test_reciprocal_seam_jobs_fetch_the_pinned_collider():
+    job = _job("ci.yml", "model")
+    for item in job["strategy"]["matrix"]["include"]:
+        root = shlex.split(item["paths"])[0]
+        assert item.get("collider", False) == root.startswith("model/candidate_laws/reciprocal_seam")
+    step, = [step for step in job["steps"] if "large-defect-collider.git" in step.get("run", "")]
+    assert step["if"] == "matrix.collider"
+    assert re.search(r"large-defect-collider\.git [0-9a-f]{40}$", step["run"], re.MULTILINE)
+
+
 def test_every_referenced_repository_path_exists():
     missing = []
     for lane in ci_lanes.LANES:

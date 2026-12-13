@@ -12,7 +12,7 @@
 
 Use the [electric release](../../../RUNS.md#local-data-and-collider) `20261203-electric-seams-v1`, Level 202 radius 7,904, seed 2026120202, manifest SHA-256 `c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac`. Numbers in the table are native address offsets. Each arrow goes from the first named owner to the second. Slot and port labels are local. The measured geometry and preparation come from the [14 disjoint Collider appointments](https://github.com/muellerberndt/large-defect-collider/blob/fcd26ae75c744fd970341a82703ff914bc151760/docs/LSS/data/excitations/level202-r7904-weak-two-hop.json).
 
-| Comparison at footprint 79044661257994 | Slots | Ports | Evidence |
+| Owner pair at footprint 79044661257994 | Slots | Ports | Evidence |
 |---|---|---|---|
 | A 1553752664 → H 1553752688 | 2 → 0 | 0 → 3 | A double and a vacancy form two singles at service rank 4. H keeps the partner. |
 | A → B 1553752667 | 1 → 2 | 8 → 10 | B starts vacant. The sharp idle appointment gives +3 at A and −3 at B in thirds of e. Both return to zero. |

@@ -1,0 +1,37 @@
+# Row 15 · Can the two nines be weighed separately?
+
+**Registered v4 · Open locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-15)
+
+Use the same transfers and product measurements as [row 14](../row_14/README.md). Count occupied sites and neutral uppers in the [full and reduced sources](../../research/group_records/adjacent.json). Each complete preparation has ten occupied sites and two uppers. N alone has nine sites and one upper. P alone has nine and two.
+
+Every [released exchange](../../SPEC.md#the-local-comparison) preserves these totals on the full preparation. If the attribution includes a common site price b and upper price a, every full-history amplitude gains the same scalar phase per count from 10b + 2a. Every comparison between branches on this sector cancels it. The attribution to the two nines would instead shift by 9b + a and 9b + 2a. Even their difference is ambiguous by a. This is an identifiability test, without adding those prices to the registered rule.
+
+The [two-setting price probe](../../research/contact_price/README.md) resolves relative field changes. Predicting 938.3 and 939.6 MeV requires identifying the bodies, independently accounting for the companion and fixing a common rest-energy calibration. Neither target is used to set that calibration here.
+
+## What does the common calibration buy?
+
+[On the same minority input](../../research/common_source/README.md#3-one-calibration-for-two-scales-and-the-complete-ten), the full P minus N generator difference on the first matching of the filled ten is positive at zero incoming field for every input. For either strict end pairing it becomes negative at incoming −1. The change between settings, combined with the boundary signs on the zero-sum plane, determines all three launch populations. A common additive offset cancels. The cost of the isolated companion remains unidentified.
+
+## Does a probe notice the upper?
+
+[Yes on every eligible three-holder path](../../research/repair_geometry/README.md#do-we-need-another-settlement) of the four small spheres with the archived sharp preparations. At count four, erasing the neutral upper changes at least one lower address probability by .04428 or more. This compares a moving lower with and without a neighbour. A common phase in either inventory remains invisible to the detector. No portable cost follows.
+
+## Does the observer have a complete energy comparison yet?
+
+The [joint field test](../joint_field/ENERGY.md) reconstructs the inherited free field quadratic from three sets of electric readings. On an equal random launch, one contact increases that field price by .00048519 with unchanged exchange sign and charge frequencies. Neither a change of matching nor a new constant per stock can explain the gain. The [simultaneous alternative](../joint_field/RANGE.md) conserves its generator during that contact but changes the first-count range of the signal. Both are research tests. An independently measured rest reference for the two identified bodies remains open.
+
+## Can a simpler pulse fix the energy?
+
+[Moving the exchange](../local_energy/CONTACT.md) to the middle balances an equal mixture, while the two sharp launches still miss by ±.0045345. The [separate](../local_energy/INVARIANT.md) and [joint](../local_energy/JOINT.md) electric pulses admit only constant conserved readings in the tested operator class on the specified circuit sectors. Even after a [whole change of partners](../local_energy/CYCLE.md), the same A reading rises by .0137592 for a rotation control that conserves it on a fixed pair. [Counting neutral occupants](../local_energy/NEUTRAL.md) on registered v4 fixes one ambiguity of identification but supplies no cost per occupant.
+
+## Can we fix the clock and remove the companion price?
+
+[Two bridge settings](../local_energy/BRANCH.md) distinguish the exchange and electric coefficients in phase units per count. In a [complete-source test](../local_energy/SCALE.md), the parked ninth cut contributes exactly −1/12 radian. The remaining phase is sensitive to dynamics, but adding a common price per occupied site and another per upper still leaves all these readings unchanged. The offset changes the assigned energies of the two separate nines.
+
+## Is a rest energy visible in recoil?
+
+[One neutral upper](../consensus/RECOIL.md) gives an effective inertia near 3.5 in matched counts per squared link. The [discrete wave equation](../consensus/WAVE.md) has an independently measurable mass coefficient. Neither value determines the energy of creating that upper. The [same-duration control](../consensus/WAIT.md) and [complete reaction count](../consensus/REFERENCE.md) explain why a common term cancels, even granting ideal cost readings for the strict opening and a compensated turn. The [collision balance](../consensus/FLIGHT.md) leaves no unexplained gain in the tested generator.
+
+## Can a moving group be slowed and weighed?
+
+For the [exact neutral family](../calibration/INERTIA.md) the branch with positive inertia spreads at low speed. The compact zero-speed branch has negative curvature. The [moving triple](../calibration/RELEASE.md) tests persistence at speed. A [separate transfer](../calibration/STORE.md) recovers a displacement cost with arbitrary common price. No rest energy has been assigned.

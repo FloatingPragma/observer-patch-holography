@@ -1,0 +1,69 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "start": 157,
+  "owners": [
+    1557806309,
+    1557806311,
+    1557806308,
+    1557806328,
+    1557806331,
+    1557806329,
+    1557806282,
+    1557806283,
+    1557806280,
+    1557806100
+  ],
+  "active": [
+    4
+  ],
+  "arms": {
+    "LC": {
+      "word": "4123512354",
+      "transfer_thirds": 4,
+      "charged_probability": 0.49904626530499363,
+      "odd_initial": 0.5,
+      "odd_terminal": 0.4529329303971323,
+      "field_gain": 0.4435966802711053,
+      "exchange_drop": 0.44359668027110644,
+      "turn_on": 4.71238898038469,
+      "turn_off": -4.268792300113583
+    },
+    "LU": {
+      "word": "4123541235",
+      "transfer_thirds": 3,
+      "charged_probability": 0.499698076280284,
+      "odd_initial": 0.5,
+      "odd_terminal": 0.4734901937021607,
+      "field_gain": 0.24984903814014198,
+      "exchange_drop": 0.24984903814014103,
+      "turn_on": 4.71238898038469,
+      "turn_off": -4.462539942244549
+    },
+    "UC": {
+      "word": "1235412354",
+      "transfer_thirds": 1,
+      "charged_probability": 0.4999962716653229,
+      "odd_initial": 0.5,
+      "odd_terminal": 0.49705270821618325,
+      "field_gain": 0.02777757064807348,
+      "exchange_drop": 0.02777757064807318,
+      "turn_on": 4.71238898038469,
+      "turn_off": -4.6846114097366165
+    },
+    "UU": {
+      "word": "1235441235",
+      "transfer_thirds": 0,
+      "charged_probability": 0.0,
+      "odd_initial": 0.0,
+      "odd_terminal": 0.0,
+      "field_gain": 0.0,
+      "exchange_drop": 0.0,
+      "turn_on": 0.0,
+      "turn_off": -0.0
+    }
+  },
+  "inferred_coefficient": 0.009259259259259219,
+  "predicted_LC": 0.4990462653049938,
+  "field_contrast": 0.16597007148288986
+}

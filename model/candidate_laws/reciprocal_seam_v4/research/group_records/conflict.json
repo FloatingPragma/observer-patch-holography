@@ -1,0 +1,50 @@
+{
+  "rim_manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "range_manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "at_16_count_two": 0.5000000000000002,
+  "at_12_count_three": 0.2500000000000001,
+  "launches": {
+    "N": {
+      "weights": [
+        2880,
+        576
+      ],
+      "minimum_loss": 0.2222222222222222,
+      "observations": {
+        "registered": {
+          "source": 0.4444444444444497,
+          "miss": 0.2222222222222178
+        },
+        "within": {
+          "source": 0.4444444444444497,
+          "miss": 0.22222222222221838
+        },
+        "hold_cut": {
+          "source": 0.4444444444444497,
+          "miss": -5.551115123125783e-17
+        }
+      }
+    },
+    "P": {
+      "weights": [
+        576,
+        2880
+      ],
+      "minimum_loss": 0.22222222222222232,
+      "observations": {
+        "registered": {
+          "source": 0.4444444444444497,
+          "miss": 0.2222222222222136
+        },
+        "within": {
+          "source": 0.4444444444444497,
+          "miss": 0.22222222222221838
+        },
+        "hold_cut": {
+          "source": 0.4444444444444497,
+          "miss": 0.0
+        }
+      }
+    }
+  }
+}

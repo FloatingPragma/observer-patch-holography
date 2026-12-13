@@ -1,0 +1,120 @@
+{
+  "source": {
+    "release": "20261203-electric-seams-v1",
+    "seed": 2026120113,
+    "level": 1,
+    "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+    "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+    "enrolled": 105,
+    "central_gateways": [
+      16,
+      3,
+      4
+    ],
+    "home_loads_12_16_0": [
+      2,
+      1,
+      0
+    ],
+    "contacts": [
+      {
+        "edge": [
+          16,
+          12
+        ],
+        "priority": 6
+      },
+      {
+        "edge": [
+          0,
+          16
+        ],
+        "priority": 25
+      }
+    ]
+  },
+  "upper_recoil_sha256": [
+    "d5aecc064d619221c934db316ef5164e8122bb6b54e3f81340166686a6bd547b",
+    "5698ba80f1ad995ae64ec410b7a10804bdac0f56b7aeedef95039bfc45dcc25b"
+  ],
+  "v4": {
+    "primary_inputs": 49,
+    "upper_at_12": [
+      0.0,
+      0.5000000000000001,
+      0.9999999999999998
+    ],
+    "prices": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "1/6",
+      "-1/6",
+      "0"
+    ],
+    "field_only": [
+      "1088/3507",
+      "608/3507"
+    ],
+    "with_prices": [
+      "-27/1169",
+      "-187/1169"
+    ]
+  },
+  "changed_grammar": {
+    "assumptions": "dual weak labels, isolated matched contacts, signed load",
+    "needed_upper_below": 0.006084883946392929,
+    "absolute_error": 0.0002,
+    "readings": {
+      "neutral": [
+        0.47368029984850624,
+        0.6317581396044187
+      ],
+      "charged": [
+        0.5256068418853128,
+        0.13140171047132818
+      ],
+      "initial_sign": [
+        0.0,
+        0.75
+      ],
+      "final_sign": [
+        0.055768618005978224,
+        0.7639421545014946
+      ]
+    },
+    "fit": {
+      "determinant": 0.2557928429091591,
+      "neutral_sum": -4.687647026824764e-16,
+      "charged_sum": -2.275957200481571e-15,
+      "neutral_error": 0.0051074859232705504
+    },
+    "conditional_margin": 0.0009773980231228465,
+    "offset_control": {
+      "neutral": [
+        0.49098508167061344,
+        0.622825478501587
+      ],
+      "charged": [
+        0.5083104744643229,
+        0.13168198066310635
+      ],
+      "initial_sign": [
+        0.0,
+        0.75
+      ],
+      "final_sign": [
+        0.05332065600111644,
+        0.7459747748383414
+      ]
+    },
+    "offset_fit": {
+      "determinant": 0.25637564800913576,
+      "neutral_sum": 0.16666666666666793,
+      "charged_sum": -0.16666666666666652,
+      "neutral_error": 0.004963998276843257
+    },
+    "disabled_fit": null
+  }
+}

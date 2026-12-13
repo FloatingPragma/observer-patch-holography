@@ -3,7 +3,7 @@
 **OPH proposes that the Universe is what its observers agree on, and builds that idea as a program you can run.**
 
 <p align="center">
-  <img src="assets/oph-schematic.png" alt="Observer Patch Holography schematic. Primitive observers on an icosahedral carrier read, record and act. Overlapping observer patches on a holographic screen agree on shared records, which become shared facts. From inside, one patch encodes a whole history: an emergent spacetime with three space dimensions and one time, where gravity appears as geometry." width="100%">
+  <img src="assets/oph-schematic.png" alt="Observer Patch Holography schematic. Left: the holographic screen is the level-202 sphere, with a capacity of about 4.86 × 10¹²² bits and one primitive observer in every icosahedral cell, which reads, records and acts. Overlapping observer patches agree on shared records, which become shared facts. Right: the subjective view of observer P on its own modular clock. Each tick adds a shell of reports that reach P, and read geometrically the shells form a ball that grows out of P's frame. P measures ranges by round trips timed on its clock and bearings by the direction of arrival. Observer Q keeps its own clock, and P and Q agree where they can compare records. P fits two subjective effective descriptions to what it records: a 3+1D continuum quantum field, whose states in a Hilbert space give the probabilities of P's detector records, and a curved 3+1D spacetime, in which gravity is how ranges, bearings and tick counts shift near a source." width="100%">
 </p>
 <p align="center"><b><a href="https://philpapers.org/rec/MUEFOC">Synthesis paper</a> · <a href="https://doi.org/10.5281/zenodo.24191882">Paper stack</a> · <a href="https://oph-book.floatingpragma.ai/">Book</a> · <a href="https://floatingpragma.ai/faq/">Reality FAQ</a> · <a href="https://notebook.google.com/notebook/d5249760-6ce8-44a0-927b-ccf90402711a">Notebook</a> · <a href="https://floatingpragma.ai/oph/simulation">Simulation</a></b></p>
 
@@ -135,17 +135,21 @@ lies in our own future. The [basis](docs/BASIS.md) states the hypothesis in full
   [Gravity from records](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) ·
   [Phase per tick](https://ldc.floatingpragma.ai/evidence.html#E21)
 
-## Research focus
+## Current research focus
+
+We investigate how different repair rules shape the quantum fields and
+spacetime geometries that observers reconstruct from their shared records.
+
+- **[Reciprocal Seam (v3)](model/candidate_laws/reciprocal_seam/README.md) is the active reference** described in the papers and on the project websites.
+- **[Reciprocal Seam v4](model/candidate_laws/reciprocal_seam_v4/README.md) is the lead research candidate.** We are testing whether keeping equally valid repair choices coherent lets observers follow a moving excitation after its source stops.
 
 The research has three goals.
 
 1. **Finding the correct unifying repair law.** One local rule, followed by
    every observer, has to produce everything the observers record: a shared
    history, the rules of quantum measurement, the forces of the Standard Model
-   and gravity. The
-   [reciprocal seam law](model/candidate_laws/reciprocal_seam/README.md) is the
-   leading candidate, and every candidate law is tested against the same
-   requirements in the [candidate scorecards](model/candidate_laws/CANDIDATE.md).
+   and gravity. We test each repair rule against the same requirements in
+   the [candidate scorecards](model/candidate_laws/CANDIDATE.md).
 2. **Identifying the Standard Model particles.** Observers inside the program
    reconstruct effective quantum fields from their shared records. The task is
    to find the electron, the quarks, the photon and the rest of the Standard
@@ -161,7 +165,7 @@ The research has three goals.
    light, gravity and cosmic acceleration. OPH has a column in its comparison
    table, scored by the OpenWave maintainers. Our
    [self-assessment](https://floatingpragma.ai/experiments/reciprocal-seam-openwave.html)
-   grades every criterion on the reciprocal seam law and links the experiment
+   grades every criterion on Reciprocal Seam v3 and links the experiment
    behind each grade.
 
 Every run is public with checksums in the

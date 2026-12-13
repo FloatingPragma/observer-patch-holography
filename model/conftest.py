@@ -1,7 +1,7 @@
 """Collect each law once and keep local scratch checkouts out of its test suite.
 
 Some tests read the Large Defect Collider checkout beside this repository or an external data drive. Where that
-resource is absent, as on the CI runner, such a test is reported as skipped: a test marked ``collider`` before it
+resource is absent, such a test is reported as skipped: a test marked ``collider`` before it
 runs, any other when it fails because a file, module or script of the absent resource is missing.
 
 CI collects with ``consider_namespace_packages``, so every test module gets its full dotted name. A test written as

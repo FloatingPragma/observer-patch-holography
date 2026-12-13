@@ -5,14 +5,16 @@ import unittest
 from pathlib import Path
 
 if __package__:
-    from .infer import acquire, F, infer
+    from .infer import acquire, F, infer, MANIFEST
 else:
-    from infer import acquire, F, infer
+    from infer import acquire, F, infer, MANIFEST
 
 
 class Quiet(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
+        if not MANIFEST.is_file():
+            raise unittest.SkipTest("requires the local Level 202 archive manifest")
         cls.patches, cls.meters, _ = acquire()
         cls.catalogue = json.loads(
             (Path(__file__).parent / "decisions.json").read_text()

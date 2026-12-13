@@ -108,7 +108,7 @@ All sixteen contrasts with age zero give B y² > x² even with 0.000012
 absolute error per printed slope. Negative apparent z here rejects
 that joint interpretation. It gives no inference of negative Λ.
 
-| Period | Pulse | Apparent z, first to last comparison with age zero | Minimum error per slope for any common ratio |
+| Period | Pulse | Apparent z across the comparisons with age zero, first to last | Minimum error per slope for any common ratio |
 |---:|---|---:|---:|
 | 192 | single | −0.03026 to −0.03441 | 0.000018079 |
 | 192 | smooth | −0.02019 to −0.02023 | 0.000001214 |

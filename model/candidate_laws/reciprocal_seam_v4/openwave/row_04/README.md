@@ -1,0 +1,48 @@
+# Row 04 · Does a released excitation persist under registered v4?
+
+**A moving colour excitation retains a private answer at every chosen wait.** A neutral quartet retains its internal sign and meets a quantitative size test over a finite window. For the quartet, an all-time 94% guarantee at fixed aperture fails across unrestricted schedules. A different fixed interaction has its own energy bound. **Registered v4 · Demonstrated on the sharp range test · Expected ⚠️ · HOLD.** The [independent review](../consensus/REVIEW04.md) verifies a further test. In every three consecutive stopping counts the receivers can detect interference at least once. Moving the entire answer on each visit loses this feature. The choice of coherent partial exchange still needs independent justification for full credit. The official pin is unchanged.
+
+[Scoped proof using local readings](SCOPE.md) · [Registered rule](../../SPEC.md) · [Choice history](DESIGN.md) · [Proof and predictions](../../research/registered_persistence/README.md) · [Size test](../../research/registered_persistence/SIZE.md) · [Submission standard](../../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#row-4)
+
+## A simple way to understand the test
+
+Imagine sending an answer that can be read in two different ways. The sender keeps the answer secret. Only after the journey do the receivers learn which question to ask. If someone read and replaced the signal along the way, they could keep its location and charge readings exactly right and still spoil one of the answers. On the registered rule one receiver always gets the answer right. Often it is a different receiver from the one that started the experiment.
+
+Now repeat the launch twice. Compare two equally old signals, then two a full round apart. The difference between these tests reveals change even though the answer survives. On this path each station can instead measure a local sign and then compare the three reports. Four choices of local settings recover the same age test. Finally try sending a group of four. The four may still agree on their shared sign even when they have travelled far apart. The receivers must also report the distance between the two farthest detections.
+
+## What counts for this row
+
+The [published criterion](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L438) asks for persistence after release at stated scope, with the decisive choice independent of the target. The [maintainer discussion](https://github.com/openwave-labs/openwave/issues/783#issuecomment-7554634690) permits a checked implication from measured premises. The earlier .94 reference is an author's benchmark. The row requires neither a universal lifetime theorem nor a binding energy. A conserved count alone would tell the reviewer little about the released excitation.
+
+| Observable | Evidence on this law | Remaining qualification |
+|---|---|---|
+| Recover one released excitation | [Private answer](../../research/registered_persistence/README.md#why-the-private-answer-survives-every-wait) at every wait on any registered tree with one member of the tested colour pair. Copying the colour loses half the phase answers. | This tests one disturbance against a specified background. It permits spatial spreading. A quantum relay with the same response is indistinguishable. |
+| Change without intervening control | [Two ages](../../research/registered_persistence/README.md#is-the-whole-packet-still-changing) give minus probability 0 and 1/4 on the original range experiment, also for the negative lower. An unread position record changes the first result to 1/4 from count two onward. | The two-copy comparison includes the links and uses a supplied coherent analyser. A calibrated duration in seconds is absent. |
+| Retain relative size as well as identity | [Diameter bound](../../research/registered_persistence/SIZE.md#a-bound-independent-of-the-walls) on every permitted tree through count 37. For initial diameter ≤3 the probability of sign and diameter ≤63 exceeds .99946. Whole transfers can reach diameter 75 at the same count. | The aperture was selected with this issue known. Finite propagation alone suffices. At count six the [small detector](../../research/registered_persistence/quartet.json) already reaches its largest separation with probability .83540. |
+| Keep the strict birth itself | The [older comparison](../../research/release/README.md) of the original weak partners drops below .94 at count 22. | Neither the colour signal nor the quartet repairs that particular comparison. |
+
+## Which implications actually apply?
+
+The [finite-current theorem](../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L188) identifies the current algebra under its hypotheses. It supplies no stability theorem. The [booked service](../../GAUGE.md) fixes the colour chart and central current used here. The [protected-charge criterion](../../../../../Lean/Dynamics/ProtectedCharge.lean) distinguishes a fixed reading from general covariance. For this law, checking each full exchange and electric price proves the invariant subspace and the identity action on its private answer. The [new finite arguments](../../research/registered_persistence/README.md) then give the receiver probabilities. [Lean](../../research/registered_persistence/Persistence.lean) checks the count identity, scalar blocks, relay bound, age induction and algebraic steps of the two spatial estimates. The operational identification and operator inequalities have written proofs and numerical checks. There is no claim of end-to-end formalization.
+
+The trials use new inputs on verified enrolled links. The deposited release is `20261203-electric-seams-v1`. The [range](../../research/registered_persistence/read.json), [star](../../research/registered_persistence/quartet.json) and [long path](../../research/registered_persistence/bounds.json) receipts give the corresponding manifest hashes. These are model predictions on fresh copies. They add no species to the archived Collider catalogue.
+
+The [scoped proof](SCOPE.md) uses the range preparation and four terminal settings. It includes all receiving locations. The [switching counterexample](../../research/switch_work/WORK.md) concerns the stronger demand that a compact quartet fit inside one fixed aperture with probability at least .94 at every wait on every ordered tree. For a family with growing priority depth and record horizon, this demand fails. Neither that family nor the [fixed experimental generator](../../research/continuous_repair/QUARTET.md) decides long-time compactness in a specified archive. The one-excitation proof is independent of that demand.
+
+## Can two receivers follow the private answer?
+
+[Yes on a monitored release](../../research/observer_clock/README.md#a-moving-answer-on-the-same-release). One quarter of the launches give 0, 16 and 12 at counts 0, 2 and 3. The receivers can recover the answer in either basis. Writing down the locations changes the later return probability. The free persistence proof still uses separate terminal readings. The private answer alone has no internal hand.
+
+## What if the field keeps evolving?
+
+In a [separate proposed extension](../joint_field/PROTECTED.md), the field cannot tell which of two equally charged colour answers was sent. The full all-colour motion factors from that field. The private answer, spatial contrast and change test on 0–16–12 survive for every matched count. This leaves the original scope intact. A general compactness result for charged composites remains open.
+
+## Does the energy test affect the persistence proof?
+
+The [new bound](../local_energy/REACH.md) concerns unequal charges on links that belong to a circuit. The four Level 1 bridges escape this argument. The private colour comparison involves equal charges and retains the proof above. The [change of partners](../local_energy/CONTACT.md) illustrates why a conserved reading for one fixed interaction would still leave all-time compactness under a varying interaction open.
+
+The [first complete sweep](../local_energy/BINDING.md) on the 457-holder path adds a sensitivity bound. At any fixed compact quartet start the probability of any terminal load event changes by less than .001875 on deleting the electric term. This leaves the sign comparison and later motion to be tested separately.
+
+## What a conserved sign can add
+
+A [sum of local signs](../calibration/INVARIANT.md) survives each complete sweep of a field-free open path with any fixed priorities. A [separate finite test](../calibration/SPEED.md#all-complete-sweeps) controls both gaps of a prepared moving triple. Neither result selects the release independently. The reviewed three-holder proof and its forecast retain their original scope.

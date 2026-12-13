@@ -36,7 +36,7 @@ This is below 3.81 × 10⁻⁷, or 0.0052 percent relative. The second-transfer 
 
 Wind one colour around face 0. With G = CᵀC the first contribution to a new rim is the sum of (−Gᵢⱼ) kⱼ yⱼ over its preceding neighbours. All nonzero off-diagonal multipliers are positive. The winding gives one sign on all adjacent faces at release. Induction gives the sign and first response at every successive distance. The [free propagation](cover.py) verifies all twelve groups.
 
-| Group | Comparison from release | Faces | Exact weight | Four-place bound |
+| Group | Comparisons from release | Faces | Exact weight | Four-place bound |
 |---:|---:|---:|---:|---:|
 | 1 | 0 | 4 | 10 | 9.971–10.033 |
 | 10 | 9 | 146 | 236 | 235.474–236.573 |

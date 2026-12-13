@@ -12,7 +12,7 @@ Use the [neutral three-bit pointer](https://github.com/muellerberndt/large-defec
 
 Prepare the pointer in (u+v)/√2 with u uniform and v having entries (−i)ʲ/√8 for j = 0,…,7. The shift fixes u and multiplies v by i for charge −3 or by one for zero. Apply the shift, wait n matched records with ordinary repairs and free field advances, then apply its inverse at A. On separate copies measure the two plus probabilities X and Y along (u+v)/√2 and (u+iv)/√2. The pointer preparation, coherent storage and these Fourier measurements are supplied. No controlled evolution or assigned momentum enters the measurement.
 
-| Comparison | X | Y |
+| Preparation | X | Y |
 |---|---:|---:|
 | Lower initially at A or H, ordinary wait | 1 | ½ |
 | Lower initially at A, exchange before inverse | ½ | 1 |

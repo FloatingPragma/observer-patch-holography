@@ -1,0 +1,908 @@
+{
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "rim": [
+    1557806145,
+    1557806147,
+    1557806144,
+    1557804672,
+    1557804864,
+    1557804352,
+    1557806464,
+    1557806848,
+    1557806851,
+    1557806850
+  ],
+  "companion": 1557806862,
+  "columns": 12600,
+  "all_words": 226800,
+  "cases": {
+    "whole": {
+      "electric_N": {
+        "companion": 0.0,
+        "full_mean": 12.06268335800588,
+        "active_mean": 12.06268335800588,
+        "records": [
+          {
+            "count": 0,
+            "three_signs": 1.0000000000000007,
+            "original_colour": 1.0000000000000002,
+            "core_e": 0.33333333333333326,
+            "active_field": 0.19444444444444442,
+            "vacancy_right": 0.0
+          },
+          {
+            "count": 1,
+            "three_signs": 0.34192709162103174,
+            "original_colour": 0.5691897152092413,
+            "core_e": 0.2021919466155977,
+            "active_field": 0.23426910802334605,
+            "vacancy_right": 8.679855527697611e-14
+          },
+          {
+            "count": 2,
+            "three_signs": 0.1302324045318844,
+            "original_colour": 0.3516254940795708,
+            "core_e": 0.09608130393018956,
+            "active_field": 0.28335832325690613,
+            "vacancy_right": 1.5656876229046635e-08
+          },
+          {
+            "count": 4,
+            "three_signs": 0.0794563814504731,
+            "original_colour": 0.39404333846731737,
+            "core_e": 0.09777507072116247,
+            "active_field": 0.3701723080059153,
+            "vacancy_right": 0.000880401860321714
+          },
+          {
+            "count": 8,
+            "three_signs": 0.026681635395002866,
+            "original_colour": 0.4242039947731785,
+            "core_e": 0.03862153276115644,
+            "active_field": 0.49265367365302276,
+            "vacancy_right": 0.15231794809328283
+          },
+          {
+            "count": 16,
+            "three_signs": 0.03576565800054368,
+            "original_colour": 0.45506159884441183,
+            "core_e": 0.03961279632996238,
+            "active_field": 0.4969871459259705,
+            "vacancy_right": 0.12409806155184627
+          },
+          {
+            "count": 32,
+            "three_signs": 0.05776812974829952,
+            "original_colour": 0.45369819865957267,
+            "core_e": 0.038378907047872196,
+            "active_field": 0.4519808245802479,
+            "vacancy_right": 0.11908565653489574
+          }
+        ]
+      },
+      "mean_N": {
+        "companion": 0.041666666666666664,
+        "full_mean": 12.164535209857734,
+        "active_mean": 12.122868543191068,
+        "records": [
+          {
+            "count": 0,
+            "three_signs": 1.0000000000000007,
+            "original_colour": 1.0000000000000002,
+            "core_e": 0.33333333333333326,
+            "active_field": 0.2546296296296296,
+            "vacancy_right": 0.0
+          },
+          {
+            "count": 1,
+            "three_signs": 0.34133067297189845,
+            "original_colour": 0.5690259688530107,
+            "core_e": 0.20231123597107636,
+            "active_field": 0.2889142457909596,
+            "vacancy_right": 8.677435420798981e-14
+          },
+          {
+            "count": 2,
+            "three_signs": 0.13022825274817457,
+            "original_colour": 0.3521698086208962,
+            "core_e": 0.0998182242868912,
+            "active_field": 0.33529804207547376,
+            "vacancy_right": 1.5637386225117184e-08
+          },
+          {
+            "count": 4,
+            "three_signs": 0.08521627762240269,
+            "original_colour": 0.39661122467946885,
+            "core_e": 0.089044835098355,
+            "active_field": 0.4205555232874366,
+            "vacancy_right": 0.0008757528378978929
+          },
+          {
+            "count": 8,
+            "three_signs": 0.041939386510211535,
+            "original_colour": 0.4257836859426789,
+            "core_e": -0.0251131586725668,
+            "active_field": 0.5250341008267362,
+            "vacancy_right": 0.15015760844277348
+          },
+          {
+            "count": 16,
+            "three_signs": 0.05762406839765394,
+            "original_colour": 0.453465492663058,
+            "core_e": 0.10201150392360876,
+            "active_field": 0.4974558364158106,
+            "vacancy_right": 0.13227770808453668
+          },
+          {
+            "count": 32,
+            "three_signs": 0.04808437387713342,
+            "original_colour": 0.4128829761102351,
+            "core_e": 0.013730865665238677,
+            "active_field": 0.5112924725353793,
+            "vacancy_right": 0.10922352639270164
+          }
+        ]
+      },
+      "electric_P": {
+        "companion": 0.08333333333333333,
+        "full_mean": 12.266387061709587,
+        "active_mean": 12.183053728376253,
+        "records": [
+          {
+            "count": 0,
+            "three_signs": 1.0000000000000007,
+            "original_colour": 1.0000000000000002,
+            "core_e": 2.3129646346357427e-18,
+            "active_field": 0.3148148148148147,
+            "vacancy_right": 0.0
+          },
+          {
+            "count": 1,
+            "three_signs": 0.3377366756127482,
+            "original_colour": 0.5689436280308721,
+            "core_e": 0.1377492576705945,
+            "active_field": 0.3517683384779848,
+            "vacancy_right": 8.673446809816708e-14
+          },
+          {
+            "count": 2,
+            "three_signs": 0.12719390847451745,
+            "original_colour": 0.3530931657199631,
+            "core_e": 0.2123346268167202,
+            "active_field": 0.41618451505369414,
+            "vacancy_right": 1.559912508832433e-08
+          },
+          {
+            "count": 4,
+            "three_signs": 0.08533519477220591,
+            "original_colour": 0.4005279599551157,
+            "core_e": 0.2922805117996418,
+            "active_field": 0.5497491004561023,
+            "vacancy_right": 0.0008603549986494086
+          },
+          {
+            "count": 8,
+            "three_signs": 0.0167259475277973,
+            "original_colour": 0.42380785023450274,
+            "core_e": 0.3183882958107063,
+            "active_field": 0.6240042353017722,
+            "vacancy_right": 0.13378531463827129
+          },
+          {
+            "count": 16,
+            "three_signs": 0.05135845892718091,
+            "original_colour": 0.454952353555643,
+            "core_e": 0.3876081254251645,
+            "active_field": 0.6836644661957795,
+            "vacancy_right": 0.11864545515000749
+          },
+          {
+            "count": 32,
+            "three_signs": 0.049978635139206626,
+            "original_colour": 0.4041222180210702,
+            "core_e": 0.38207481159810364,
+            "active_field": 0.612520189739875,
+            "vacancy_right": 0.12695125899507825
+          }
+        ]
+      },
+      "mean_P": {
+        "companion": 0.041666666666666664,
+        "full_mean": 12.164535209857734,
+        "active_mean": 12.122868543191068,
+        "records": [
+          {
+            "count": 0,
+            "three_signs": 1.0000000000000007,
+            "original_colour": 1.0000000000000002,
+            "core_e": 2.3129646346357427e-18,
+            "active_field": 0.2546296296296296,
+            "vacancy_right": 0.0
+          },
+          {
+            "count": 1,
+            "three_signs": 0.34133067297189845,
+            "original_colour": 0.5690259688530107,
+            "core_e": 0.13340825621556915,
+            "active_field": 0.2889142457909596,
+            "vacancy_right": 8.677435420798981e-14
+          },
+          {
+            "count": 2,
+            "three_signs": 0.13022825274817457,
+            "original_colour": 0.3521698086208962,
+            "core_e": 0.190460544354905,
+            "active_field": 0.33529804207547376,
+            "vacancy_right": 1.5637386225117184e-08
+          },
+          {
+            "count": 4,
+            "three_signs": 0.08521627762240269,
+            "original_colour": 0.39661122467946885,
+            "core_e": 0.2276549019628209,
+            "active_field": 0.4205555232874366,
+            "vacancy_right": 0.0008757528378978929
+          },
+          {
+            "count": 8,
+            "three_signs": 0.041939386510211535,
+            "original_colour": 0.4257836859426789,
+            "core_e": 0.3737071613515983,
+            "active_field": 0.5250341008267362,
+            "vacancy_right": 0.15015760844277348
+          },
+          {
+            "count": 16,
+            "three_signs": 0.05762406839765394,
+            "original_colour": 0.453465492663058,
+            "core_e": 0.42496823649843113,
+            "active_field": 0.4974558364158106,
+            "vacancy_right": 0.13227770808453668
+          },
+          {
+            "count": 32,
+            "three_signs": 0.04808437387713342,
+            "original_colour": 0.4128829761102351,
+            "core_e": 0.38905507040791215,
+            "active_field": 0.5112924725353793,
+            "vacancy_right": 0.10922352639270164
+          }
+        ]
+      }
+    },
+    "quiet": {
+      "electric_N": {
+        "companion": 0.0,
+        "full_mean": 0.9798426078418926,
+        "active_mean": 0.9798426078418926,
+        "records": [
+          {
+            "count": 0,
+            "three_signs": 1.0000000000000007,
+            "original_colour": 1.0000000000000002,
+            "core_e": 0.33333333333333326,
+            "active_field": 0.19444444444444442,
+            "vacancy_right": 0.0
+          },
+          {
+            "count": 1,
+            "three_signs": 0.9946098609337408,
+            "original_colour": 0.9999999999999998,
+            "core_e": 0.3333104438643762,
+            "active_field": 0.20792497774514082,
+            "vacancy_right": 8.789875616284301e-14
+          },
+          {
+            "count": 2,
+            "three_signs": 0.9772721353188991,
+            "original_colour": 0.9999999999999971,
+            "core_e": 0.330162328707775,
+            "active_field": 0.21732718221164815,
+            "vacancy_right": 1.6476848852151336e-08
+          },
+          {
+            "count": 4,
+            "three_signs": 0.9108212634243105,
+            "original_colour": 1.000000000000001,
+            "core_e": 0.2834017955260198,
+            "active_field": 0.21401366195365323,
+            "vacancy_right": 0.0010742640606288029
+          },
+          {
+            "count": 8,
+            "three_signs": 0.6980881017999652,
+            "original_colour": 1.0000000000000007,
+            "core_e": 0.3253325906006682,
+            "active_field": 0.20984477665407822,
+            "vacancy_right": 0.3029136173030002
+          },
+          {
+            "count": 16,
+            "three_signs": 0.31581639604129336,
+            "original_colour": 0.9999999999999987,
+            "core_e": 0.3192712087758507,
+            "active_field": 0.213677048054901,
+            "vacancy_right": 0.10813884919793178
+          },
+          {
+            "count": 32,
+            "three_signs": 0.03441024930979284,
+            "original_colour": 0.9999999999999939,
+            "core_e": 0.3206367148485808,
+            "active_field": 0.21272919043298344,
+            "vacancy_right": 0.11319099418462147
+          }
+        ]
+      },
+      "mean_N": {
+        "companion": 0.041666666666666664,
+        "full_mean": 1.0816944596937443,
+        "active_mean": 1.0400277930270776,
+        "records": [
+          {
+            "count": 0,
+            "three_signs": 1.0000000000000007,
+            "original_colour": 1.0000000000000002,
+            "core_e": 0.33333333333333326,
+            "active_field": 0.2546296296296296,
+            "vacancy_right": 0.0
+          },
+          {
+            "count": 1,
+            "three_signs": 0.9953416524530243,
+            "original_colour": 1.0000000000000004,
+            "core_e": 0.3333104615874239,
+            "active_field": 0.26427415450882696,
+            "vacancy_right": 8.792617020077652e-14
+          },
+          {
+            "count": 2,
+            "three_signs": 0.9812445421995967,
+            "original_colour": 0.9999999999999984,
+            "core_e": 0.3301706590370138,
+            "active_field": 0.27451121201339757,
+            "vacancy_right": 1.649780806317465e-08
+          },
+          {
+            "count": 4,
+            "three_signs": 0.9246330236505722,
+            "original_colour": 1.0000000000000007,
+            "core_e": 0.28334027465944717,
+            "active_field": 0.2815850454512047,
+            "vacancy_right": 0.0010802027641275682
+          },
+          {
+            "count": 8,
+            "three_signs": 0.7192679189838468,
+            "original_colour": 1.0000000000000002,
+            "core_e": 0.32540637907609143,
+            "active_field": 0.2874820703097656,
+            "vacancy_right": 0.3131938351292357
+          },
+          {
+            "count": 16,
+            "three_signs": 0.2836590799221493,
+            "original_colour": 1.0000000000000018,
+            "core_e": 0.32101879880694545,
+            "active_field": 0.2836348526623994,
+            "vacancy_right": 0.10518957492177886
+          },
+          {
+            "count": 32,
+            "three_signs": 0.014798531221203514,
+            "original_colour": 0.9999999999999947,
+            "core_e": 0.32179424409500956,
+            "active_field": 0.2869097609569982,
+            "vacancy_right": 0.12041126147308766
+          }
+        ]
+      },
+      "residue_N": {
+        "companion": 0.009259259259259259,
+        "full_mean": 0.9705833485826333,
+        "active_mean": 0.961324089323374,
+        "records": [
+          {
+            "count": 0,
+            "three_signs": 1.0000000000000007,
+            "original_colour": 1.0000000000000002,
+            "core_e": 0.33333333333333326,
+            "active_field": 0.17592592592592593,
+            "vacancy_right": 0.0
+          },
+          {
+            "count": 1,
+            "three_signs": 1.0,
+            "original_colour": 0.9999999999999943,
+            "core_e": 0.3333104609078718,
+            "active_field": 0.18214113581788222,
+            "vacancy_right": 8.791618775732276e-14
+          },
+          {
+            "count": 2,
+            "three_signs": 1.0000000000000002,
+            "original_colour": 0.9999999999999944,
+            "core_e": 0.33017117023458403,
+            "active_field": 0.19679494834977276,
+            "vacancy_right": 1.6490171422546597e-08
+          },
+          {
+            "count": 4,
+            "three_signs": 1.0000000000000009,
+            "original_colour": 1.000000000000003,
+            "core_e": 0.2837454728075323,
+            "active_field": 0.1883582439739566,
+            "vacancy_right": 0.0010780481501492896
+          },
+          {
+            "count": 8,
+            "three_signs": 0.9999999999999964,
+            "original_colour": 0.9999999999999979,
+            "core_e": 0.3261256241719887,
+            "active_field": 0.19374476631173618,
+            "vacancy_right": 0.30995585599546893
+          },
+          {
+            "count": 16,
+            "three_signs": 0.9999999999999931,
+            "original_colour": 0.999999999999996,
+            "core_e": 0.3196725309960185,
+            "active_field": 0.20395279727799726,
+            "vacancy_right": 0.10365798699687244
+          },
+          {
+            "count": 32,
+            "three_signs": 0.9999999999999547,
+            "original_colour": 0.9999999999999564,
+            "core_e": 0.3198741667400557,
+            "active_field": 0.19734580884341313,
+            "vacancy_right": 0.08252866707887069
+          }
+        ]
+      },
+      "electric_P": {
+        "companion": 0.08333333333333333,
+        "full_mean": 1.183546311545596,
+        "active_mean": 1.1002129782122627,
+        "records": [
+          {
+            "count": 0,
+            "three_signs": 1.0000000000000007,
+            "original_colour": 1.0000000000000002,
+            "core_e": 2.3129646346357427e-18,
+            "active_field": 0.3148148148148147,
+            "vacancy_right": 0.0
+          },
+          {
+            "count": 1,
+            "three_signs": 0.9853170162100761,
+            "original_colour": 0.9999999999999998,
+            "core_e": 3.1920167483749186e-08,
+            "active_field": 0.3205527133919877,
+            "vacancy_right": 8.794232924895248e-14
+          },
+          {
+            "count": 2,
+            "three_signs": 0.9427242978837604,
+            "original_colour": 1.0000000000000018,
+            "core_e": 1.1593776363896339e-05,
+            "active_field": 0.3313616794934867,
+            "vacancy_right": 1.651043416328027e-08
+          },
+          {
+            "count": 4,
+            "three_signs": 0.7901913035486672,
+            "original_colour": 1.0000000000000013,
+            "core_e": -0.0015666697765915477,
+            "active_field": 0.34924596164800387,
+            "vacancy_right": 0.0010840964886917111
+          },
+          {
+            "count": 8,
+            "three_signs": 0.4506724674940888,
+            "original_colour": 1.0000000000000009,
+            "core_e": -0.001976039686946819,
+            "active_field": 0.36562344025787386,
+            "vacancy_right": 0.3225014653215026
+          },
+          {
+            "count": 16,
+            "three_signs": 0.11013847991223352,
+            "original_colour": 1.0000000000000002,
+            "core_e": 0.004393766990179543,
+            "active_field": 0.3518152353652835,
+            "vacancy_right": 0.0999963296132953
+          },
+          {
+            "count": 32,
+            "three_signs": 0.0428117334359281,
+            "original_colour": 0.9999999999999941,
+            "core_e": 0.004792491799386521,
+            "active_field": 0.358471269364232,
+            "vacancy_right": 0.13432751211674723
+          }
+        ]
+      },
+      "mean_P": {
+        "companion": 0.041666666666666664,
+        "full_mean": 1.0816944596937443,
+        "active_mean": 1.0400277930270776,
+        "records": [
+          {
+            "count": 0,
+            "three_signs": 1.0000000000000007,
+            "original_colour": 1.0000000000000002,
+            "core_e": 2.3129646346357427e-18,
+            "active_field": 0.2546296296296296,
+            "vacancy_right": 0.0
+          },
+          {
+            "count": 1,
+            "three_signs": 0.9953416524530243,
+            "original_colour": 1.0000000000000004,
+            "core_e": 1.453242776001488e-08,
+            "active_field": 0.26427415450882696,
+            "vacancy_right": 8.792617020077652e-14
+          },
+          {
+            "count": 2,
+            "three_signs": 0.9812445421995967,
+            "original_colour": 0.9999999999999984,
+            "core_e": 5.123610053968386e-06,
+            "active_field": 0.27451121201339757,
+            "vacancy_right": 1.649780806317465e-08
+          },
+          {
+            "count": 4,
+            "three_signs": 0.9246330236505722,
+            "original_colour": 1.0000000000000007,
+            "core_e": -0.000851817609432301,
+            "active_field": 0.2815850454512047,
+            "vacancy_right": 0.0010802027641275682
+          },
+          {
+            "count": 8,
+            "three_signs": 0.7192679189838468,
+            "original_colour": 1.0000000000000002,
+            "core_e": -0.001087700993617064,
+            "active_field": 0.2874820703097656,
+            "vacancy_right": 0.3131938351292357
+          },
+          {
+            "count": 16,
+            "three_signs": 0.2836590799221493,
+            "original_colour": 1.0000000000000018,
+            "core_e": 0.0021053982871180633,
+            "active_field": 0.2836348526623994,
+            "vacancy_right": 0.10518957492177886
+          },
+          {
+            "count": 32,
+            "three_signs": 0.014798531221203514,
+            "original_colour": 0.9999999999999947,
+            "core_e": 0.001612673907520459,
+            "active_field": 0.2869097609569982,
+            "vacancy_right": 0.12041126147308766
+          }
+        ]
+      },
+      "residue_P": {
+        "companion": 0.009259259259259259,
+        "full_mean": 0.9705833485826333,
+        "active_mean": 0.961324089323374,
+        "records": [
+          {
+            "count": 0,
+            "three_signs": 1.0000000000000007,
+            "original_colour": 1.0000000000000002,
+            "core_e": 2.3129646346357427e-18,
+            "active_field": 0.17592592592592593,
+            "vacancy_right": 0.0
+          },
+          {
+            "count": 1,
+            "three_signs": 1.0,
+            "original_colour": 0.9999999999999943,
+            "core_e": -2.3129646346357427e-18,
+            "active_field": 0.18214113581788222,
+            "vacancy_right": 8.791618775732276e-14
+          },
+          {
+            "count": 2,
+            "three_signs": 1.0000000000000002,
+            "original_colour": 0.9999999999999944,
+            "core_e": 0.0,
+            "active_field": 0.19679494834977276,
+            "vacancy_right": 1.6490171422546597e-08
+          },
+          {
+            "count": 4,
+            "three_signs": 1.0000000000000009,
+            "original_colour": 1.000000000000003,
+            "core_e": 4.625929269271485e-18,
+            "active_field": 0.1883582439739566,
+            "vacancy_right": 0.0010780481501492896
+          },
+          {
+            "count": 8,
+            "three_signs": 0.9999999999999964,
+            "original_colour": 0.9999999999999979,
+            "core_e": 0.0,
+            "active_field": 0.19374476631173618,
+            "vacancy_right": 0.30995585599546893
+          },
+          {
+            "count": 16,
+            "three_signs": 0.9999999999999931,
+            "original_colour": 0.999999999999996,
+            "core_e": 8.0953762212251e-18,
+            "active_field": 0.20395279727799726,
+            "vacancy_right": 0.10365798699687244
+          },
+          {
+            "count": 32,
+            "three_signs": 0.9999999999999547,
+            "original_colour": 0.9999999999999564,
+            "core_e": 0.0,
+            "active_field": 0.19734580884341313,
+            "vacancy_right": 0.08252866707887069
+          }
+        ]
+      }
+    },
+    "graded": {
+      "electric_N": {
+        "companion": 0.0,
+        "full_mean": 2.463372472037073,
+        "active_mean": 2.463372472037073,
+        "records": [
+          {
+            "count": 0,
+            "three_signs": 1.0000000000000007,
+            "original_colour": 1.0000000000000002,
+            "core_e": 0.33333333333333326,
+            "active_field": 0.19444444444444442,
+            "vacancy_right": 0.0
+          },
+          {
+            "count": 1,
+            "three_signs": 0.335244449319121,
+            "original_colour": 0.5691861489118678,
+            "core_e": 0.20544102133387612,
+            "active_field": 0.22514882903231548,
+            "vacancy_right": 8.668461407136002e-14
+          },
+          {
+            "count": 2,
+            "three_signs": 0.14210670233773554,
+            "original_colour": 0.35293687640149807,
+            "core_e": 0.10581755404357097,
+            "active_field": 0.25394787804896024,
+            "vacancy_right": 1.55873251525999e-08
+          },
+          {
+            "count": 4,
+            "three_signs": 0.09035759789378212,
+            "original_colour": 0.39421410408239177,
+            "core_e": 0.04075822155910957,
+            "active_field": 0.28261707154859084,
+            "vacancy_right": 0.0008684233449371123
+          },
+          {
+            "count": 8,
+            "three_signs": 0.08446419453802076,
+            "original_colour": 0.4424925426712438,
+            "core_e": -0.06071228383537312,
+            "active_field": 0.27848671462893754,
+            "vacancy_right": 0.14090684567735123
+          },
+          {
+            "count": 16,
+            "three_signs": 0.16160158276786712,
+            "original_colour": 0.45603300207410236,
+            "core_e": 0.05891840039845201,
+            "active_field": 0.26560764399794146,
+            "vacancy_right": 0.14658773441550615
+          },
+          {
+            "count": 32,
+            "three_signs": 0.08392901953809499,
+            "original_colour": 0.4220089225810815,
+            "core_e": 0.07344491063075959,
+            "active_field": 0.2857745920529124,
+            "vacancy_right": 0.12006783041269226
+          }
+        ]
+      },
+      "mean_N": {
+        "companion": 0.041666666666666664,
+        "full_mean": 2.5652243238889247,
+        "active_mean": 2.523557657222258,
+        "records": [
+          {
+            "count": 0,
+            "three_signs": 1.0000000000000007,
+            "original_colour": 1.0000000000000002,
+            "core_e": 0.33333333333333326,
+            "active_field": 0.2546296296296296,
+            "vacancy_right": 0.0
+          },
+          {
+            "count": 1,
+            "three_signs": 0.33631191295637486,
+            "original_colour": 0.5693376964998966,
+            "core_e": 0.2050652499651716,
+            "active_field": 0.28063498261779685,
+            "vacancy_right": 8.671050802905096e-14
+          },
+          {
+            "count": 2,
+            "three_signs": 0.14310348624556782,
+            "original_colour": 0.351962191498828,
+            "core_e": 0.09785634196079367,
+            "active_field": 0.30689662571815945,
+            "vacancy_right": 1.560820395652871e-08
+          },
+          {
+            "count": 4,
+            "three_signs": 0.09839005827863911,
+            "original_colour": 0.39255564231026907,
+            "core_e": 0.018048385820268544,
+            "active_field": 0.33511028495916806,
+            "vacancy_right": 0.0008736902123744087
+          },
+          {
+            "count": 8,
+            "three_signs": 0.06012214200309558,
+            "original_colour": 0.42572156732832117,
+            "core_e": -0.11038382519255215,
+            "active_field": 0.31964245756173654,
+            "vacancy_right": 0.1434886761778867
+          },
+          {
+            "count": 16,
+            "three_signs": 0.13604841761023587,
+            "original_colour": 0.45566009651965134,
+            "core_e": 0.06484567591444212,
+            "active_field": 0.3068385747881083,
+            "vacancy_right": 0.14071049880646494
+          },
+          {
+            "count": 32,
+            "three_signs": 0.1095762705301874,
+            "original_colour": 0.4612928948368018,
+            "core_e": 0.05695892632622126,
+            "active_field": 0.32231166019790275,
+            "vacancy_right": 0.10331203022451635
+          }
+        ]
+      },
+      "electric_P": {
+        "companion": 0.08333333333333333,
+        "full_mean": 2.667076175740777,
+        "active_mean": 2.5837428424074433,
+        "records": [
+          {
+            "count": 0,
+            "three_signs": 1.0000000000000007,
+            "original_colour": 1.0000000000000002,
+            "core_e": 2.3129646346357427e-18,
+            "active_field": 0.3148148148148147,
+            "vacancy_right": 0.0
+          },
+          {
+            "count": 1,
+            "three_signs": 0.33460049855986296,
+            "original_colour": 0.5695673339141425,
+            "core_e": 0.11539464950250451,
+            "active_field": 0.3280979896166848,
+            "vacancy_right": 8.672255040194845e-14
+          },
+          {
+            "count": 2,
+            "three_signs": 0.1412567082206232,
+            "original_colour": 0.3513190317859511,
+            "core_e": 0.10926649809257027,
+            "active_field": 0.334176959576684,
+            "vacancy_right": 1.5615772566193283e-08
+          },
+          {
+            "count": 4,
+            "three_signs": 0.09918411993868181,
+            "original_colour": 0.39081355444270216,
+            "core_e": 0.07312938989733599,
+            "active_field": 0.3240303259796509,
+            "vacancy_right": 0.000873495073605408
+          },
+          {
+            "count": 8,
+            "three_signs": 0.05924032900969209,
+            "original_colour": 0.4298331387801064,
+            "core_e": 0.23997305301503935,
+            "active_field": 0.3108652378110303,
+            "vacancy_right": 0.14449257370793087
+          },
+          {
+            "count": 16,
+            "three_signs": 0.09750706292107852,
+            "original_colour": 0.44871873652296457,
+            "core_e": 0.23717056260328442,
+            "active_field": 0.3239567531953447,
+            "vacancy_right": 0.1329681749015595
+          },
+          {
+            "count": 32,
+            "three_signs": 0.08427321483258561,
+            "original_colour": 0.44239407223637295,
+            "core_e": 0.25561093800863466,
+            "active_field": 0.3190869594829945,
+            "vacancy_right": 0.11624500246376762
+          }
+        ]
+      },
+      "mean_P": {
+        "companion": 0.041666666666666664,
+        "full_mean": 2.5652243238889247,
+        "active_mean": 2.523557657222258,
+        "records": [
+          {
+            "count": 0,
+            "three_signs": 1.0000000000000007,
+            "original_colour": 1.0000000000000002,
+            "core_e": 2.3129646346357427e-18,
+            "active_field": 0.2546296296296296,
+            "vacancy_right": 0.0
+          },
+          {
+            "count": 1,
+            "three_signs": 0.33631191295637486,
+            "original_colour": 0.5693376964998966,
+            "core_e": 0.11993501940542535,
+            "active_field": 0.28063498261779685,
+            "vacancy_right": 8.671050802905096e-14
+          },
+          {
+            "count": 2,
+            "three_signs": 0.14310348624556782,
+            "original_colour": 0.351962191498828,
+            "core_e": 0.13293406571778987,
+            "active_field": 0.30689662571815945,
+            "vacancy_right": 1.560820395652871e-08
+          },
+          {
+            "count": 4,
+            "three_signs": 0.09839005827863911,
+            "original_colour": 0.39255564231026907,
+            "core_e": 0.098175106226064,
+            "active_field": 0.33511028495916806,
+            "vacancy_right": 0.0008736902123744087
+          },
+          {
+            "count": 8,
+            "three_signs": 0.06012214200309558,
+            "original_colour": 0.42572156732832117,
+            "core_e": 0.1362400208740396,
+            "active_field": 0.31964245756173654,
+            "vacancy_right": 0.1434886761778867
+          },
+          {
+            "count": 16,
+            "three_signs": 0.13604841761023587,
+            "original_colour": 0.45566009651965134,
+            "core_e": 0.27669123934545964,
+            "active_field": 0.3068385747881083,
+            "vacancy_right": 0.14071049880646494
+          },
+          {
+            "count": 32,
+            "three_signs": 0.1095762705301874,
+            "original_colour": 0.4612928948368018,
+            "core_e": 0.17617184244260228,
+            "active_field": 0.32231166019790275,
+            "vacancy_right": 0.10331203022451635
+          }
+        ]
+      }
+    }
+  }
+}

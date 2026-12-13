@@ -1,0 +1,43 @@
+{
+  "status": "HOLD",
+  "scientific_review": "independent component review only",
+  "kind": "Retrospective exact sector reduction, numerical probabilities, no sampled trials",
+  "command": ".venv/bin/python -I -B openwave/4/v4/headline.py",
+  "python": "3.12.6",
+  "numpy": "2.3.5",
+  "machine": "arm64",
+  "os": "Darwin",
+  "wall_seconds": 0.1787,
+  "exit_code": 0,
+  "consecutive_stdout_identical": true,
+  "stdout_sha256": "b02576df5fd3e31134c4024d5d0034d0934e79f8057f1958657b2db9b5b21fe9",
+  "headline": {
+    "ages": [
+      0,
+      0.25
+    ],
+    "contrast_floor": "1/3",
+    "copy_Z_X": [
+      1,
+      0.5
+    ],
+    "marked_equal": 0.25,
+    "private_Z_X": [
+      1,
+      1
+    ],
+    "stored_stops": 18,
+    "three_stop_minima": [
+      0.23617394,
+      0.2499368,
+      0.23617394
+    ],
+    "whole_max": 0.0,
+    "windows": 1027
+  },
+  "absolute_tolerance": 2e-11,
+  "scope": "One coherent colour marker in an otherwise uniform three-holder path, continuing matched counts, ideal terminal settings. Wiring only from archive.",
+  "outgoing_diff": null,
+  "upstream_task": null,
+  "evidence_commit": "0cc3bd671f05b5541a84924cdd6b0ae9cad2abaf"
+}

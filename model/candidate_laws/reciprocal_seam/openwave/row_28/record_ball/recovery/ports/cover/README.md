@@ -54,7 +54,7 @@ The [tests](test_cover.py) also add the spherical areas directly.
 The [weak comparison](../README.md) has no fold by the first test
 and **seven** sheets by the second. Orientation alone misses that.
 
-| Comparison | Trials | Folds | Faces containing test ray | Lower integer bound on nσ² |
+| Case | Trials | Folds | Faces containing test ray | Lower integer bound on nσ² |
 |---|---:|---:|---:|---:|
 | Corrected 30 | 229,126 | 0 | 1 | 69 |
 | Corrected 31 | 71,669 | 0 | 1 | 18 |

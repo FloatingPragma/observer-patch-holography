@@ -8,7 +8,7 @@
 
 Use the same Level 202 ring. Observer 1553777120 is position 0 and 1553777122 is position 2. The observers compare a single lower at 0 against one at 2. The other five ring seats are either vacant or occupied by upper singles. Three leaves hold positive colours and the remaining leaves hold uppers. The digits in a setting identify the three positive leaves. Each entry below is the ratio of the probabilities of **two complete sharp words**, position 0 divided by position 2. The transfer itself is a separate booked comparison.
 
-| Material comparison | Seats | 024 | 015 | 123 |
+| Material case | Seats | 024 | 015 | 123 |
 | --- | --- | ---: | ---: | ---: |
 | Home | Either | 1 | 1 | 1 |
 | After primary repair | Upper | 1 | 3/4 | 4/3 |

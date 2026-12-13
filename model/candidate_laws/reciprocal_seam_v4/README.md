@@ -1,0 +1,123 @@
+# Reciprocal Seam v4
+
+**IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
+
+[Law and derivation](SPEC.md) · [Terminal predictions](readings.json) · [Gauge comparison](GAUGE.md) · [One-cell tests](CELL.md) · [Scorecard](SCORECARD.md) · [Candidate index](../CANDIDATE.md)
+
+**Reciprocal Seam v4 is the lead research candidate.** [Reciprocal Seam (v3)](../reciprocal_seam/README.md) remains the active reference for the papers, websites and published experimental results.
+
+## Current research
+
+**Repair strict disagreements. Preserve equally valid alternatives coherently. Record what observers actually distinguish.**
+
+**[Can the Collider weigh an excitation?](openwave/calibration/README.md)** A prepared neutral triple moves about 32 links while its mean span stays near 5.5 sites. The same motion of a single upper with a different phase at contact allows the triple to disperse. The [collective wave action](openwave/calibration/INERTIA.md) explains why a kinetic coefficient still leaves the rest energy unmeasured.
+
+**[What did the Collider measure?](openwave/consensus/README.md)** Two freely moving pulses show a reproducible change in separation at two incoming rates. [One local transfer](openwave/consensus/WAVE.md) fixes a coefficient in a discrete wave action. The [reference check](openwave/consensus/REFERENCE.md) shows why a rest energy is still missing. The [independent review of row 04](openwave/consensus/REVIEW04.md) supports Demonstrated for one moving disturbance on three holders, expected ⚠️ and on hold.
+
+**[Four shared questions](openwave/local_energy/README.md#four-shared-questions)** Two bridge settings fix the phase scale on exact registered data. On a long path, early compactness persists even when the electric term is removed. One proposed simultaneous action conserves energy and changes the reach of the first signal. A separate chart test finds a different source response at unchanged face settings.
+
+**[Can the field pay for motion?](openwave/local_energy/README.md)** A receiver can distinguish a continuing response from a one-time magnetic preparation on two proposed circuit operations. Changing the timing alone fails to balance the energy of both sharp launches. On registered v4 a [known vacancy](openwave/local_energy/NEUTRAL.md) lets a charge probe measure neutral occupancy.
+
+**[Can the field affect the next movement?](openwave/joint_field/README.md)** A proposed extension lets the complete field evolve during release. Four contacts shift a random launch away from the uniform prediction for preselected drives. [Four electric acquisitions](openwave/joint_field/AREA.md) recover the dependence of the last magnetic operation on all 27 supplied areas. The rule for those areas to respond to matter remains open. [Two energy checks](openwave/joint_field/ENERGY.md) distinguish the proposed local comparison from [one simultaneous generator](openwave/joint_field/RANGE.md).
+
+**[What action follows from the source?](research/observer_clock/ACTION.md)** The finite exchange action predicts the three-holder response. Two field preparations recover all 27 local face weights on Level 1. In a [sequential test](research/observer_clock/RECEIVER.md), observer 0 can tell which of three holders received a charge by comparing one electric reading with observer 3. A joint matter and geometry action remains open.
+
+**[What can the existing clocks measure?](research/observer_clock/README.md)** Two-way returns recover range on the tested trees. The [two strict openings](research/observer_clock/GROUPS.md) retain the original charge class and three connected triples in fewer than 37.7% of trials after two counts, even allowing all internal colours and phases on these placements.
+
+**[When can motion start?](research/repair_geometry/README.md)** The primary decision is inherited. Letting a neutral upper move into a vacancy before the next decision can prevent an opening. The timing test covers every enrolled contact on Levels 1–4. A [charged probe](research/repair_geometry/SIGNALS.md) detects a collective sign even after the original pairs change. The same sign can survive separation.
+
+**[Which repair products end up together?](research/common_source/README.md)** Either end pairing of two strict repairs can explain a positive neutral centre without selecting one symmetry outcome. The middle pairing reverses the sign. With space at both ends even a split group can later pass the original test. The Level 1 calibration predicts the Level 3 timing response while the mass reference remains open.
+
+**[Eight OpenWave comparisons on registered v4](openwave/REVIEW.md).** The short release gives simultaneous colour and occupancy reports on both prepared groups. The neutral profile changes with the source weights. The measured scale response on one bridge follows its transition frequency. The [scorecard](SCORECARD.md) records local assessments and the limits on each reading.
+
+**[Row 04 on registered v4](openwave/row_04/SCOPE.md).** One released colour disturbance keeps its private answer. Three holders can identify continuing motion and spatial contrast at any chosen wait using four local settings. A [separate quartet test](research/registered_persistence/SIZE.md) bounds spreading through count 37. On [unrestricted ordered trees](research/switch_work/README.md) switching work has no uniform upper bound. Even 94% quartet retention within any fixed distance can fail.
+
+**[What a transfer costs](research/contact_price/README.md).** A transfer frequency and an exchange sign recover the local price difference. The same measurement predicts a loss of the weak pair sign and the price difference between two prepared groups. [Separating the groups](research/contact_price/SPLIT.md) cancels unknown prices per stock. One allowed exchange can remove the electric cost of extending the gap. The [fixed interaction tests](research/occupied_exchange/README.md) show what is lost when the three signs are preserved perfectly.
+
+**[Can a change of partners be measured?](research/group_records/COMPATIBILITY.md)** On registered v4, all fifteen colour pair tests miss the distinction between a coherent exchange and a fair mixture on the first crossing. Three holders comparing local signs predict +1/27 across all trials for coherent exchange and zero for the mixture. A [restriction on mixed contacts](research/group_records/README.md) protects three unambiguous layouts out of 27 at every wait but erases the occupied electric response. The row 04 colour proof survives either choice. Binding and rest calibration remain open.
+
+**[A controlled split on registered v4](research/group_records/SEPARATION.md).** The cross-cut colour signal and one mean work comparison agree even after six stocks move 447 positions away along the path. One more exposure at the old boundary distinguishes the layouts. The Collider and RER calculations agree. Whether the groups separate freely remains open.
+
+**First experimental Collider kernel.** The [Level 1 pilot](research/circuit_pilot/README.md) runs the continuous comparison on enrolled contacts with both private coin outcomes. Independent RER calculations agree on the release, work and probe readings. The two [example groups](research/circuit_pilot/IDENTITY.md) have identifiable companions at the specified incoming reading. A change of that reading reverses their total price order. The [closed circuits](research/circuit_pilot/SCALE.md) also change the apparent scale signal. These results concern the experimental kernel only.
+
+**Can opening and motion share one two-holder rule?** The [continuous repair experiment](research/continuous_repair/README.md) keeps the original write, its adjoint and vacancy exchanges active together. It needs no added balance or three-holder operation. On 456 enrolled seats a [prepared neutral quartet](research/continuous_repair/QUARTET.md) moves and passes a joint size and colour-sign test with probability above .996 at any chosen stop. The [strict pair](research/continuous_repair/OPENING.md) and [three groups](research/continuous_repair/GROUPS.md) give weaker results. The protected gauge comparison remains intact. Preparation, recording work and a causal implementation are open.
+
+**What survives release?** With all 105 Level 1 gateways active the [earlier four-stock source](research/free_records/README.md) keeps its sign within five links on over 96% of trials after one interval. Only about 12% still occupy the original addresses. [Exchange alone lowers the cost of joining neutral fragments](research/free_records/BREAKUP.md) on a path. The companion needed for the positive group still confounds a mass comparison, and the strongest apparent scale signal follows the ends of the path.
+
+**Earlier comparison.** A [three-holder comparison](research/pivot/README.md) moves an isolated pair while preserving its exchange sign and the [protected gauge comparison](research/pivot_current/README.md). It adds no permanent record. Repeating those turns can [drive the electric work upward without bound](research/pivot/WINDING.md). Keeping the same interactions [active together](research/pivot_static/README.md) bounds that work on the test loop and [retains all twelve responses](research/pivot_static/GAUGE.md). The [energy of the original opening](research/pivot_static/OPENING.md) still needs an independent source. These are research tests.
+
+The [earlier four comparisons](research/COMPARISON.md) test this rule with a local work register. A [charged pair](research/pair_band/README.md) and [nine occupied positions](research/string_retention/README.md) can move together on an alternating path. Opening [all enrolled contacts](research/tie_sphere/README.md) changes the result for neutral pairs. The [two-clock comparison](research/tie_clock/README.md) shows exactly which information is lost by summing all the exchange signs.
+
+The registered calculation, the continuous exposure, the coherent tie experiments and the three-holder tests use different contact rules. Each has its own receipts. No row grade, observation of a particle or submission transfers to v4.
+
+## Registered implementation
+
+**Registered v4.** After repair, give settled neighbours a continuing chance to exchange what they hold. Use the very same exchange that updates their opposite electric readings. Keep both alternatives coherent until the observers read them. Nobody chooses the next destination of a particular stock. The contact order and the rate are supplied.
+
+This registered implementation runs on small trees.
+
+## Where could motion first enter?
+
+**[Keep the two equally good destinations](research/ties/README.md) when neighbours differ by one unit of load.** The native comparison already stages both. The completed primary service returns the input. A coherent return preserving their equal weights fixes the size of the exchange on this sector, up to phase choices. In the Level 1 test this permits a later strict repair with probability 1/4 inside the original pass. A control moving just one weak constituent instead gives zero. Observer 0's home journal keeps the original load in every case. The changing signal is the later joint record.
+
+This change acts during an existing visit. The work comparison below asks a separate question about the energy of that change.
+
+## Can repair pay for motion?
+
+**[One local work register](research/work/README.md) is the smallest working change tested for sharp electric transfers.** Store what the link releases and require the same register to pay for the next increase. On fresh preparations of the Level 1 path, a repair pays for a later move with probability 1/8. Taking the work away prevents that move. A second test transfers energy between two contacts. The [original five-level detector](research/work/CODE.md) retains all twelve responses if the register stays coherent.
+
+This trial changes the release probabilities and can refuse an unfunded repair. [Twelve bridges](research/work/SOURCE.md) show why a fixed nine per double cannot supply every opening. The [finite proof](research/work/PROOF.md) gives a sufficient initial budget and a way to transfer it from other prepared links. The physical source and controller still need independent measurements. This variant is separate from the registered predictions below.
+
+## Which change is worth keeping?
+
+**Keep the strict write and common port service. Compare the three treatments of a tie on the same preparation.** No tested change answers all four questions. The simplest rule that restores the internal sign periodically uses the old whole exchange. It also gives deterministic routes with no dependence of sharp arrivals on the field. The registered v4 rotation gives field-dependent motion at the cost of a new rate and a work question. Keep those predictions separate.
+
+| Observer test | Strongest finite result | Remaining issue |
+| --- | --- | --- |
+| [04 · Can the released pair still be identified?](research/release/README.md) | With the [coherent work register](research/work/PROOF.md) the joint odd sign persists exactly on the three-holder path. Registered v4 first falls below .94 at count 22. | The paid pair is adjacent with probability only 3/8 at count four. Recovery needs a joint comparison. |
+| [13 · Can the same currents bind three groups?](research/colour/README.md) | Pricing the square of the summed currents gives a gap of 9/5 to an intact split on a fixed layout. Testing all 729 colour assignments leaves two lowest singlets. | The grouping, current price and stability against a broken group still need independent support. |
+| [14 · Which group is heavier?](research/price/STAR.md) | Two assignments preserve the same whole-system records and reverse the inferred order. The current minimum predicts the [earlier camera weights](../reciprocal_seam/openwave/row_14/camera_release/README.md) of 1,4,1. | The current price alone leaves the two spectra equal. A [different clock rule](research/price/VISITS.md) exposes a relative price but a contact phase can imitate it. |
+| [23 · Does the interaction change with scale?](research/scale/README.md) | Sharp address records predict a second visitor's response. On three holders cancelling the measured transitions removes the observed difference. | The apparent scale effect is consistent with fixed transitions. An independently priced onset is missing. |
+
+The [four-holder trial](research/star/README.md) is the smallest inventory change preserving both signed charges on the existing alphabet. It fills the vacant preparation and would let one leaf affect another in one activation. It also leaves the price ambiguity intact. Do not use it as a single local step. A [dual weak pair](research/price/README.md) would require extra states and a separate isolation test.
+
+**What survives the registered change.** The [common booked service](GAUGE.md) still has twelve visible currents, 66 closed brackets and 60 proper rotations with 120 signed lifts. Both receiver arms together resolve all twelve after free delivery. The [journal check](test_records.py) retains the same records under opposite dispatch orders. The current theorem concerns one protected code. It does not establish the physical global group, accepted federation histories or a twelve-dimensional response on an enlarged address space.
+
+## What the observers could see
+
+Prepare a double at 12, with 16 and 0 empty. Let the original repair split the double at 12–16. Observer 0 asks whether the negative charge reaches home. On every fresh preparation the participants count from their own release records and compare the terminal reports. The first active pair is 16–12, then 0–16. The cycle repeats.
+
+| Terminal question | Calculated answer | Control |
+| --- | ---: | --- |
+| Does 0 receive the negative charge after one comparison? | 0 | The first pair excludes 0. |
+| After two? | 23.6602% | The old quiet service leaves 0 empty. |
+| After four? | 31.6510% | Copying its location at release gives 43.5448%. |
+| In a separate launch from 0, does 12 report it at count three? | 24.9881% | Zero at counts 1 and 2. |
+
+These are predictions for fresh preparations on two enrolled bridges of the Level 1 sphere. The archive supplies the contacts and priorities. It contains no v4 flight data. The calculation keeps all outcomes, including failures to arrive. The different answers after making a copy test whether a location record changes what happens later.
+
+On an isolated contact, changing the starting electric reading changes the chance of transfer. The [five-level test](CELL.md) also shows why the receiver should retain the electric link. Given arrival after two comparisons, the corrected agreement with a held reference is 99.99997% with the link and at most 44.0132% without it. The joint comparison and coherent reference are supplied. The contact alone resolves three charge classes.
+
+## What still blocks the next step
+
+A single active pair balances its exchange and electric work. On a path, reading the two pairs separately misses a contribution. **A joint comparison in contact order restores a conserved quantity for equal charges. Its extension fails when the electric price changes.** The [three-holder calculation](SPEC.md#switching-contacts) rules out repairing that extension by adjusting constant weights on those three readings. It leaves other comparisons open.
+
+The [paid comparison](research/work/README.md) tests independent transfer under a changed contact. For registered v4 an independent transfer of work on the same three holders remains open. At launch of the equal real superposition of the lower at 0 or 16, the calibrated cycle comparison predicts **3.851078** and adding separate contact readings gives **2.633972**. A transfer measurement with absolute error below .60 per prediction could distinguish them. The preparation and switch must be priced independently. Only then can one ask whether the same unit prices a moving packet, a broken group and the onset in a probe response.
+
+## Reproduce
+
+Use the repository environment from the research root.
+
+```sh
+python -B -m model run --law reciprocal_seam_v4 --check
+python -B -m model.candidate_laws.reciprocal_seam_v4.cell
+python -B -m model.candidate_laws.reciprocal_seam_v4.charts
+python -B -m model.candidate_laws.reciprocal_seam_v4.delivery
+python -B -m model.candidate_laws.reciprocal_seam_v4.research.work.study
+python -B -m model evaluate --law reciprocal_seam_v4
+python -B -m pytest -q -W error -o consider_namespace_packages=true model/candidate_laws/reciprocal_seam_v4
+(cd Lean && lake env lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam_v4/Path.lean)
+(cd Lean && lake env lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam_v4/Switching.lean)
+```
+
+The default [runner](runner.py) verifies the deposited source and compares every prediction with the saved record. Add `--json` to see all outcomes, `--mounted` to check the external manifest and archive too, or `--write` to regenerate the prediction file. [Independent edge and path calculations](test_independent.py) · [Work and record checks](test_records.py) · [Cell checks](test_cell.py)

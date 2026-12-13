@@ -41,7 +41,7 @@ On a round sphere of radius R the first angular modes have squared frequency 2/R
 
 ## Results and controls
 
-| Complete comparison | Widths 16,32 | 32,64 | 64,128 | Last pair with low modes removed from area |
+| Complete case | Widths 16,32 | 32,64 | 64,128 | Last pair with low modes removed from area |
 |---|---:|---:|---:|---:|
 | Level 3 registered | 0.811 | 0.989 | 0.998 | 0.902 |
 | Level 3 fully enrolled | 0.769 | 0.962 | 0.988 | 0.970 |

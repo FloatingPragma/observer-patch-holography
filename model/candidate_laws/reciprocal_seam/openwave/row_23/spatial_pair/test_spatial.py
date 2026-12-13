@@ -4,6 +4,7 @@ from contextlib import redirect_stdout
 from copy import deepcopy
 from io import StringIO
 import json
+import subprocess
 import sys
 import unittest
 from pathlib import Path
@@ -19,6 +20,18 @@ class Comparisons(unittest.TestCase):
     def setUpClass(cls):
         cls.data, cls.prior = spatial.read()
         cls.returns = json.loads((spatial.HERE / "elastic.json").read_text())
+
+    def test_standalone_reader_ignores_another_measure(self):
+        subprocess.run(
+            [
+                sys.executable, "-B", "-c",
+                "import sys, types; sys.modules['measure'] = types.ModuleType('measure'); "
+                "import acquire; assert acquire.measure.HERE == acquire.PAIR; "
+                "assert sys.modules['measure'] is not acquire.measure",
+            ],
+            cwd=spatial.HERE,
+            check=True,
+        )
 
     def test_held_response(self):
         with redirect_stdout(StringIO()):

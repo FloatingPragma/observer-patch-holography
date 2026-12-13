@@ -16,7 +16,7 @@ In release `20261203-electric-seams-v1`, seed 2026120113, observer 0's Level 1 c
 
 ## What came out
 
-| Held comparison | Largest absolute difference |
+| Held check | Largest absolute difference |
 |---|---:|
 | Second-wait matrix, apart from its supplied trace | 1.87 × 10⁻¹² |
 | All 11,025 static voltage transfers against an independent grounded solve | 2.20 × 10⁻¹¹ |

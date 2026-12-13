@@ -1,0 +1,20 @@
+{
+  "first_sweeps": 10,
+  "grid": 262144,
+  "tail_from": 32768,
+  "norm_squared": [
+    0.9980010006017217,
+    0.9982587107696289
+  ],
+  "overlap": 0.26486651781292786,
+  "boundary": 0.0035719679057578165,
+  "junction": 0.003185784595097658,
+  "tail_bound": 1.909726764002248e-05,
+  "margins": {
+    "overlap_above": 0.264,
+    "through_32767_below": 0.0115,
+    "tail_below": 0.0001,
+    "retained_above": 0.252,
+    "escaping_probability_above": 0.0625
+  }
+}

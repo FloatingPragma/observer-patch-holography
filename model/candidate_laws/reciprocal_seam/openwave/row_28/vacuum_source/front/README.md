@@ -58,7 +58,7 @@ On the complete registered Level 2 chart of release `20261203-electric-seams-v1`
 
 The following is a retrospective choice of pulse and times after inspecting the chart. Use comparisons 1 through 4, after the immediate response at release. A group belongs to the first-arrival layer at t if its signed sum first becomes nonzero there. Separately mark the lowest numbered unit face in that layer. Each of the four layers is connected by rim adjacency. The first marked face includes observer 0. The distinct response times are measured in free updates. They are not inferred proper times or affine advances.
 
-| Comparison | Newly responding rims | Marked face | First signed sum there | Inferred whole chart | Weight of the new group |
+| Comparisons after release | Newly responding rims | Marked face | First signed sum there | Inferred whole chart | Weight of the new group |
 |---:|---:|---:|---:|---:|---:|
 | 1 | 15 | 1 | −1/7 | 160 | 43/2 |
 | 2 | 18 | 17 | −1/54 | 160 | 233/6 |

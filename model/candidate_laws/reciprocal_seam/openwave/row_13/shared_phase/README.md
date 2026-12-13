@@ -28,7 +28,7 @@ Use [both launches and their controlled moves and splits](../bounded_drive/READM
 
 Each triple supplies its own independent equal-amplitude pointer and performs the whole exchange on the one branch. Leave the groups and the pointers alone. At the chosen count repeat the controlled exchange to bring both arms back to identical material words and compare the local signs. No coupling between pointers is supplied. The initial and terminal controls, including coherence and their energy references, are supplied. They must leave no independent record of the arm. Either colour label on an active seam undergoes the same electric write and comes back unchanged. The waiting record is determined by the announced sharp preparation before the pointer settings. Include all 81 assignments in each case.
 
-| Copies | Wait range | Reference score, minimum | Certified lower bound |
+| Copies | Wait range | Zero-radiation score, minimum | Certified lower bound |
 |---|---:|---:|---:|
 | Neutral launch | 357–59,034 | 3.45348 | 3.12354 |
 | Neutral together | 330–63,194 | 3.47945 | 2.99591 |

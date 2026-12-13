@@ -24,8 +24,10 @@ env:
 jobs:
   lean-full:
     runs-on: ubuntu-latest
-    # A cold build takes about 30 minutes when the Lake cache was evicted.
-    timeout-minutes: 60
+    # Warm, the build takes about six minutes. After the Lake cache was evicted
+    # it takes about two and a half hours; the inner timeout below then fails the
+    # build early enough that the cache step still saves its progress.
+    timeout-minutes: 240
     env:
       LEAN_NUM_THREADS: "1"
     steps:
@@ -109,7 +111,7 @@ jobs:
           }
           trap finish EXIT
           trap 'echo "Lean build received SIGTERM" >&2; exit 143' TERM
-          lake build 2>&1 | tee full-build.log
+          timeout 220m lake build 2>&1 | tee full-build.log
           if grep -F 'declaration uses `sorry`' full-build.log; then
             echo "Unexpected Lean proof-debt state in the nightly full build." >&2
             exit 1

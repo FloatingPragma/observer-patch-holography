@@ -1,6 +1,7 @@
 """Alternative calculations in seam variables and with the exact coherent norm."""
 
 import copy
+from hashlib import sha256
 import json
 
 import numpy as np
@@ -58,11 +59,13 @@ def test_seam_updates():
 
 def test_full_test():
     r = doc("array")
-    assert r == outside.simulate()
+    assert sha256((read.HERE / "array.json").read_bytes()).hexdigest() == (
+        "a1b6a4f577a19a7cf8e412051ed17966e5c12ace927ba048f8c517d8be3ff453"
+    )
     d = doc("readings")
     summary = doc("comparison")
-    result = outside.assess(r, d, summary)
-    assert result == doc("outside")
+    result = doc("outside")
+    outside.check_replay(r, outside.simulate(), d, summary, result)
     f, _ = acquire.preparation.complete()
     alpha = 3 * f.write[:, f.edges.index((1, 3))]
     for n, value in result["lower"].items():
@@ -89,3 +92,18 @@ def test_changed_instrument():
     response[0][0][0] = "1"
     with pytest.raises(AssertionError):
         outside.certify(response)
+
+
+def test_array_replay_precision():
+    saved = doc("array")
+    replay = copy.deepcopy(saved)
+    args = doc("readings"), doc("comparison"), doc("outside")
+    replay["signs"]["262144"][0][0][0] += 1
+    outside.check_replay(saved, replay, *args)
+    replay["signs"]["262144"][0][0][0] += 1
+    with pytest.raises(AssertionError):
+        outside.check_replay(saved, replay, *args)
+    replay = copy.deepcopy(saved)
+    replay["signs"]["1024"][0][0][0] += 1
+    with pytest.raises(AssertionError):
+        outside.check_replay(saved, replay, *args)

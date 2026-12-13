@@ -1,0 +1,63 @@
+# Eight comparisons on registered Reciprocal Seam v4
+
+13 December 2026 · [Rule](../SPEC.md) · [Local scorecard](../SCORECARD.md) · [OpenWave tests](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L114-L128) · [Assessment rules](../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#readings-routes-and-theorem-led-rows)
+
+**The clean advance is a common free exchange on small enrolled trees.** It predicts which of several candidate signals survive a change of partners. One must still show that the same released body stays together and carries the inferred work. V4 retains the primary v3 repair and booked probes and adds matched free comparisons. A comparison of whole-law complexity or success across the full rubric would need common tests and a declared counting rule. The [continuous repair pilot](../research/circuit_pilot/README.md) is a different experiment.
+
+**[Latest calibration tests](calibration/README.md)** A [three-upper comparison](calibration/RELEASE.md) separates collective persistence from ordinary free motion. The [relative phase meter](calibration/RESPONSE.md) and [electric store](calibration/STORE.md) still leave the creation price free. The [screening test](calibration/SCREEN.md) isolates a response of a prepared medium. No forecast changes.
+
+| Row | Local assessment | What the observers can distinguish | What still decides the row |
+|---|---|---|---|
+| [04](row_04/README.md) | Demonstrated at stated scope | One moving colour disturbance preserves the private answer at every wait. Every three consecutive counts include local interference. | The [independent review](consensus/REVIEW04.md) forecasts ⚠️. Full credit needs independent support for the decisive release choice. |
+| [12](row_12/README.md) | Partial | −1 and +2 thirds on triples with identified labels | Constituent identity, confinement and independent origin of the charge map |
+| [13](row_13/README.md) | Partial | A charged probe detects coherence after rearrangement. Split preparations also give the signal. Neutral upper packets pass a separate compactness test | Binding and persistence below an independent breakup threshold |
+| [14](row_14/README.md) | Open | The two camera trees require an end partner. The fixed centre changes sign by count 37 | A selected neutral profile and a heavier neutral body on the same calibration |
+| [15](row_15/README.md) | Open | A displacement cost is resolved. The positive-inertia neutral branch spreads at low speed | Absolute rest energies of the identified nine |
+| [22](row_22/README.md) | Open | The slope for the +2 triple disappears with a changed incoming field | A calibrated colour tension |
+| [23](row_23/README.md) | Open | The prepared lower screens two scales differently. Marking its initial location erases both reductions | Intrinsic change at independently calibrated scales and a predicted onset |
+| [24](row_24/README.md) | Open | Pre-existing neutral transport produces the same early charge readings | A tagged decay and identified products |
+
+Row 04 is on HOLD at expected ⚠️. The seven other forecasts are 🚧. Partial here means a clause has a reproducible local reading on the declared construction. The [original preparations](../research/group_records/PLAN.md) are supplied. The 13 count measures short retention with the given 11 holders and a finite tag comparison. It establishes neither a free bound state nor a lifetime. The 14 result changes with the unresolved preparation, and the 23 timing response lacks an independent scale comparison. Those two stay Open on registered v4. Separate [v3 assessments](../../reciprocal_seam/openwave/ROW_REVIEW.md) include additional experiments. None is transferred to this law. The [scoped 04 result](row_04/SCOPE.md) permits spreading. All eight entries here are local assessments. No submission or repin follows.
+
+## What was run
+
+* [Primary timing and 103 local releases](../research/repair_geometry/README.md) and [the collective test](../research/repair_geometry/SIGNALS.md). The primary comparisons keep the parent rule. Allowing exchanges earlier can change them. The new release results use selected trees on existing data. An independent replay uses the Collider operations and wiring.
+
+* [Three tests on the same source](../research/common_source/README.md). Two boundary sign readings identify the even extreme on the prepared subspace. The twelve-holder release tests compactness under arbitrary minority amplitudes. Repeating the energy comparison at a second incoming field separates a source asymmetry from a common offset. All are calculated comparisons on registered v4.
+
+* [Charge and tag calculation](../research/group_records/profile.py) and [all predictions](../research/group_records/profile.json). Each layout has its own normalized determinant on 48 colour orders. Unknown colour names are summed coherently until the signs are read. Repeated copies for the charge measurements use the same source. [Direct checks](../research/group_records/test_adjacent.py) propagate the extra vacancy explicitly and compare the unreduced eleven-site probabilities.
+* [Gap and coincidence measurements](../research/group_records/adjacent.py) and [predictions](../research/group_records/adjacent.json). Every move uses an independently prepared copy for transfer and exchange sign. The per-step energy is in generator phase units. The inferred changes also follow by subtracting the link squares on every tested path. [Field and work convention](../SPEC.md#switching-contacts)
+* [Time and spectrum](../research/scale/README.md). The two- and three-holder protocols measure activation timing on their own matched counts. A scheduled exposure here is a calibration assumption. An order of gateway priorities alone gives no elapsed time.
+* [Independent Collider replay](../research/group_records/SEPARATION.md). This checks the registered bridge and the first two matchings of the ten, including the measured difference from the simultaneous pilot. The new eleven-holder and adjacent-row calculations are RER simulations.
+
+The source release is `20261203-electric-seams-v1`. Mounted manifest SHA-256 values are `af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3` at Level 1, `3d219cfc680b34b9ac5a66d3b6e870b5d0a23f1e7370322791dee0dac3801135` at Level 3 and `c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac` at Level 202. The [path check](../research/tie_code/path.py) verifies the actual gateway reports. New preparations and responses are calculations. Counts, path links and electric thirds have no implied conversion to seconds, metres or MeV.
+
+From RER use the research environment. Omit `--mounted` to use deposited data only.
+
+    m=model.candidate_laws.reciprocal_seam_v4.research
+    for r in group_records.profile group_records.adjacent scale.test_scale scale.test_second; do
+      .venv/bin/python -B -m "$m.$r" --mounted
+    done
+    g=model/candidate_laws/reciprocal_seam_v4/research
+    .venv/bin/python -B -m pytest -q -W error -o consider_namespace_packages=true "$g/group_records" "$g/scale"
+    .venv/bin/python -B -m model evaluate --check
+
+## Shared calibration on 13 December
+
+[Source-derived actions](../research/observer_clock/ACTION.md) predict the reduced coherent release and the inherited field step on their respective domains. The [remote readout](../research/observer_clock/RECEIVER.md) connects them by a stopped electric measurement. The [charge and triple bound](../research/observer_clock/GROUPS.md) and [Level 3 response rank](../research/observer_clock/VISITOR.md) explain why the measured lines and retained signs cannot settle binding or running. Grades and forecasts are unchanged.
+
+## Separate test with the complete field
+
+In the [proposed joint operation](joint_field/README.md), the charge drives a field which influences later transfers. The original all-colour comparison factors exactly. On the two camera layouts the same class and three-group test still has an upper bound below 38.63% at count two, conditional on the stated field preparation. All 26 free field lines are visible to both contacts and a separate receiver. These results test an extension beyond registered tree release. The table above assesses the registered rule.
+
+[The energy test](joint_field/ENERGY.md) shows why this does not supply the two rest masses. There is a measurable change of field price that the original exchange sign cannot pay for even on the first contact. [Combining both terms into a simultaneous flow](joint_field/RANGE.md) preserves a generator during the contact and changes the range of the first signal.
+
+## Which comparisons survive the controls?
+
+On the registered camera trees a [known vacancy](local_energy/NEUTRAL.md) lets one receiver estimate neutral occupancy even when the internal charge comparisons agree. This still leaves the energy of the group open. On proposed circuit extensions, a [five-count comparison](local_energy/RANK.md) separates a continuing signal from two one-time preparations. A [second receiver](local_energy/PROBE.md) verifies a prediction from the inferred motion. The [conservation tests](local_energy/README.md) explain why neither result supplies a common energy across changes of partner. The [two-contact proof](local_energy/CYCLE.md) also covers readings taken only when the first pair is due again. No forecast changes.
+
+[Four shared questions](local_energy/README.md#four-shared-questions) connect the phase calibration, early compactness, field energy and geometry tests. The bridge calibration can be read on registered v4. The simultaneous circuit action has its own testable signal range and the chart variation uses a separate split operation. No row receives credit by combining different release laws.
+
+## Collider checks and the wave equation
+
+The [parallel comparisons](consensus/README.md) use registered v4 unless a control is expressly identified. Receivers can distinguish a collision from independent propagation even after removing the influence of both ends. The net generator increase is paid for by the changing contacts. Two different phase experiments identify the coefficient in a [finite wave action](consensus/WAVE.md). The [two additive ambiguities](consensus/REFERENCE.md) leave both isolated masses open. A [scale comparison](consensus/RUNNING.md) is accounted for by the contact schedule. Continue to use v3 for the reference and Interval Echo for the official column.

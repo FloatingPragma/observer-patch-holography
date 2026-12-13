@@ -1,0 +1,53 @@
+# Row 13 · Do three tagged groups persist together?
+
+**Registered v4 · Partial locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-13)
+
+On [the signed ten](../../research/contact_price/SPLIT.md) ask the holders to resolve the weak members without copying colour names. Require exactly one weak member per triple and the common 48-term alternating tensor on the six colour positions. Within a placement the three-pair singlet projector is the corresponding rank-one test. This gives a comparison of the same nominated groups on fresh releases. It uses the prepared order and calibrated joint colour measurements.
+
+Add one vacancy at chart key 1557806145 immediately left of the ten. Use all eleven path addresses with other contacts parked. The original first two matchings gain a vacancy contact at count one. The tenth member cannot yet exchange. At count two no intervening vacancy means the first stock has stayed home. Read each occupied rank, then require the colour test and no gap together.
+
+| Count two, all launches | N | P |
+|---|---:|---:|
+| One weak member per triple | .601955 | .603590 |
+| Also all three colour pairs pass | .278041 | .276387 |
+| Also no vacancy between stocks | .139041 | .138198 |
+
+The vacancy exposure touches neither endpoint of the other active contacts at these waits. Its arrival probability depends on the first charge, which is fixed within a resolved placement. Weight each placement's pass by one minus that probability. [Explicit eleven-site propagation](../../research/group_records/test_adjacent.py) independently agrees with the [calculation](../../research/group_records/profile.json). Holding the two internal triple boundaries quiet gives unit sign retention. The [earlier loss bound](../../research/group_records/Reading.lean) checks scalar arithmetic for the first matching.
+
+These are diagnostic pass fractions for two short waits. Different assignments can fail this reader while retaining a collective signal. A [deliberately opened gap](../../research/group_records/SEPARATION.md) can preserve a phase reading. The finite apparatus also limits separation. To establish binding, identify the same composite below a measured free breakup threshold with the exterior open.
+
+## What if both ends can move?
+
+The [twelve-holder test](../../research/common_source/README.md#2-can-the-whole-group-move-together) opens both ends on a newly enrolled path. Its matching order differs from the eleven-holder trial. The original joint test passes on 14.69% of compact N launches and 14.76% of P after two counts. By count eight even optimizing all three minority amplitudes gives less than 0.19% for either class. At count sixteen the deliberately split launch beats every compact choice of those amplitudes.
+
+A [separate bound](../../research/common_source/escape.json) dispenses with the colour test entirely. For any initial ten consecutive positions of this neutral inventory, the chance of remaining consecutive after two counts is at most 50.031% at the specified start phase and incoming field. This excludes exact packing. A body that can stretch requires an identity test robust to rearrangement and a free separation measurement.
+
+## A comparison that survives changes of partner
+
+Ask whether a lower returns to its holder after probing two colour sites drawn at random. For the [six-colour singlet](../../research/repair_geometry/SIGNALS.md#six-colours-without-tracking-the-original-three-pairs) the mean odd probability is 3/5 for every wait under registered exchange. The detector translates this into .601803 return probability on the selected path. Even two independent singlets give that reading.
+
+Compare one against three equal-price contacts on an earlier colour pair before the probe. A mixture of two independent determinant triples gives zero difference. Both prepared classes give a nonzero difference across the twenty triples of colour ranks at release counts 2, 4, 8, 16 and 37. The split control gives zero at count two and a signal from count four. This identifies collective coherence after the original tags become unreliable. It leaves the charge-carrying body's persistence below breakup unproved.
+
+## What if the companion can change places?
+
+[Exhausting the connected partitions](../../research/observer_clock/GROUPS.md) leaves the first two counts unchanged on both strict layouts. An independent check across 5,832 basis inputs confirms the ceiling below .377 for retaining the original charge and three triples. The [one-bit detector](../../research/observer_clock/CHANGE.md) preserves much more of the interference. That distinction prevents mistaking a persisting sign for a bound group.
+
+## Can field feedback hold the groups together?
+
+With both openings on the [two camera layouts](../joint_field/RETENTION.md), even allowing the field to respond during the release gives an upper bound of 38.63% for keeping the original class and all three connected groups after two counts. This is a conditional bound on a proposed extension. A persisting collective object could have a different way of being recognized. Its separation threshold still needs a common energy comparison.
+
+## Could a remote signal be left over from preparing the group?
+
+In a [controlled circuit trial](../local_energy/RANK.md), a single magnetic preparation mimics a second source signal. A receiver using counts two through five can reject that particular explanation for the proposed joint operation. Even a continuing response does not give the energy needed to split the group. The [fixed-contact energy](../local_energy/CONTACT.md) changes when the active pair changes. The two changes [do not cancel over the period](../local_energy/CYCLE.md).
+
+## Does allowing a group to move help?
+
+[On the 457-holder path](../local_energy/BINDING.md), search for any nine of ten after one full sweep, allowing every position. About 95.3% fit inside ten sites even with the electric term removed. Every load-only pass fraction on any one fixed compact start changes by less than .005621 under that removal. A comparison of charge-sensitive breakup costs on the same identified group remains open.
+
+## What happens in an actual encounter?
+
+On [two freely moving neutral pulses](../consensus/HEADON.md), receivers see more neighbouring replies than under the free control at two incident rates. The [outgoing separation](../consensus/SHIFT.md) remains distinguishable beyond closest approach, and [switching](../consensus/FLIGHT.md) pays the net increase in generator price. Neither pulse is a nominated baryon. For the original ten, [two separated neutral fragments](../consensus/BREAKUPS.md) attain the exact floor of every matching separately. This rules out using any one matching as a positive binding margin on that sector.
+
+## How to tell travelling together from merely moving
+
+On a [457-holder path](../calibration/RELEASE.md) three neutral uppers move together. With whole swaps the centre travels almost as far but the gaps grow. Changing only the doubly occupied contact phase makes the difference larger still. The [finite bound](../calibration/SPEED.md#all-complete-sweeps) covers all 51 complete sweeps including release. The [charged obstruction](../calibration/DETUNE.md) and the [four-holder exception](../calibration/LOCALITY.md) identify why applying this argument to the three tagged groups needs a separate proof.

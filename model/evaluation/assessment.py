@@ -32,6 +32,9 @@ READOUTS = {
                             "appointments/37/sharp_home", None),
     "reciprocal_seam": ("Boundary-certified productive local journal versions at the central observer of the Level 202 archive",
                         "model/candidate_laws/reciprocal_seam/runs/level202-central.json", "last_exact_version", None),
+    "reciprocal_seam_v4": ("Predicted probability that observer 16 receives the negative stock from 0 after two matched "
+                           "records on the isolated contact, with 12 holding a neutral upper",
+                           "model/candidate_laws/reciprocal_seam_v4/readings.json", "biased_transfer", None),
     "interval_echo": ("Traveller/home ratio for the designed closing filter on alternating 2- and 6-window handoffs",
                       "model/candidate_laws/interval_echo/RESULTS.json",
                       "cohorts/panels/alternating_2_6/three_bits/ratio",

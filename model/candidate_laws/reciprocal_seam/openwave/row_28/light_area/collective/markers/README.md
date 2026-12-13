@@ -8,7 +8,7 @@
 
 Use [the same measured aperture](../README.md#what-the-observers-compare) around observer 0. The release supplies the wiring. The receipt gives both manifest hashes and the digest of the port reports. The numbers below refer to loops. Loop 0 and observer 0 are different labels. On matched copies, transfer one stock across a seam on loop 0, subtract the parked reading and choose the sign giving +1 at the selected neighbour. Repeat for each distinct neighbour. The four marks name these trials. Red and blue are labels independent of the stock's internal code.
 
-| Mark | Source → partner | Sign for comparison | Multiplicity in winding |
+| Mark | Source → partner | Chosen sign | Multiplicity in winding |
 |---|---|---:|---:|
 | 1 | 1597150785 → 1597151106 | + | 1 |
 | 3, red | 1597150784 → 1597150787 | + | 2 |

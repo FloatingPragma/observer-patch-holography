@@ -177,6 +177,47 @@
       ]
     },
     {
+      "path": "model/candidate_laws/reciprocal_seam/openwave/row_19/light_comparison/README.md",
+      "heading": "## Comparison",
+      "scope": "Retrospective comparison of the four unsplit Kilo-Degree Survey weak-lensing mass bins (Mistele et al. 2024, Tables 1 and 2) with the compact exterior profile of the dark sector paper. The measured column is the published deprojected mean speed with its statistical error. The rotation calibration a0 is fitted to disk rotation curves, and the horizon ratio and exponential suppression are hypotheses. Intervals and receipts are in light_comparison/results.json.",
+      "label_column": "$\\log_{10}(M_{\\rm eff}/M_\\odot)$",
+      "comparison_column": "Measured",
+      "rows": [
+        {
+          "label": "10.10",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-DM-CONT"
+          }
+        },
+        {
+          "label": "10.66",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-DM-CONT"
+          }
+        },
+        {
+          "label": "10.96",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-DM-CONT"
+          }
+        },
+        {
+          "label": "11.29",
+          "role": "conditional_branch",
+          "lane": {
+            "kind": "registry_claim",
+            "claim_id": "OPH-DM-CONT"
+          }
+        }
+      ]
+    },
+    {
       "path": "code/cosmology/rar_deep_regime/udg_transfer/README.md",
       "heading": "## Transfer between catalogues",
       "label_column": "AGC",

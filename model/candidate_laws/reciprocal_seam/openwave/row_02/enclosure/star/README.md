@@ -27,7 +27,7 @@ For the edge reading x toward that partner, the two other centre links share −
 
 On fresh copies close the two enrolled hexagons through 1553776928 and the centre. Retain the link 1553777121–1553777132 to balance the eleven actual charges. Supply stationary gradients and common ground fluctuations. The blank empties the centre and its three neighbours after the exchange and leaves all other holders in place. On the same closed network the difference g is precisely the three-link gradient above. Its product with the blank field is minus the blank's outward sum at the centre, zero. This cancellation holds for any matched background with zero centre charge.
 
-| Calculated comparison | Field cost |
+| Calculated case | Field cost |
 |---|---:|
 | Blank | 13/36 |
 | Before booking, stationary | 659/1260 |

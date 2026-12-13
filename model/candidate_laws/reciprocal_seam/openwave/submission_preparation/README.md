@@ -13,7 +13,7 @@ Both paths start at the repository root. The files retain their original bytes,
 including historical relative links and replay commands. Use the linked tree
 for commands that depend on those locations.
 
-| Candidate and comparison | Historical material |
+| Candidate and case | Historical material |
 | --- | --- |
 | Reciprocal Seam, charged stock | [4](../row_04/submission_preparation/charged_stock/) |
 | Reciprocal Seam, contrast generator | [13](../row_13/submission_preparation/contrast_exchange/) |

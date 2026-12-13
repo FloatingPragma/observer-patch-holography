@@ -36,7 +36,7 @@ order. Read again on the next comparison. Each owner checks its original
 label and charge at release. The undo writes only inside. Thus the first
 column of readings is also available **before** the undo.
 
-| Launch | Taps 23, 37 at release | Taps 23, 37 one comparison later |
+| Launch | Taps 23, 37 at release | Taps 23, 37 at release + 1 |
 |---|---|---|
 | 6 | 4/9, 0 | 280/513, 4/1539 |
 | 7 | −1/57, −1/57 | −470/9747, −49/3249 |

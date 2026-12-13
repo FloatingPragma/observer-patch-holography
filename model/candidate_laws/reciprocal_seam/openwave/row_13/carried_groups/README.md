@@ -14,7 +14,7 @@ Use observer 0's complete Level 1 enrolment, seed 2026120113, release `20261203-
 
 Keep every word LL, LU, UL, UU. The letters identify lower or upper at each original double, in order. The second letter L gives neutral and U gives positive. The first constituent starts on these three holders, weak first.
 
-| Layout | Carried | Fixed groups | Companion | Connected comparison | Detached comparison |
+| Layout | Carried | Fixed groups | Companion | Connected placement | Detached placement |
 |---|---|---|---:|---|---|
 | A | 50,49,51 | 56,48,52 and 53,54,55 | 40 | 34,73,75 | excluded below |
 | B | 72,74,75 | 50,53,73 and 54,52,55 | 51 | 57,38,77 | 39,38,77 |

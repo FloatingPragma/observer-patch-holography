@@ -1,0 +1,252 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "cases": [
+    {
+      "rate": 0.7853981633974483,
+      "first_transfer": 0.4999999999999999,
+      "inferred_b": [
+        0.5,
+        0.5000000000000006
+      ],
+      "staggered_coefficient": 0.5857864376269051,
+      "action_coefficient": 2.0000000000000004,
+      "edge_limit": 1.5707963267948966,
+      "beats": [
+        {
+          "mode": 1,
+          "mirror": 456,
+          "wrapped_beat": 3.141498140818021,
+          "visibility": 0.6367080017469635,
+          "inferred_gain": 0.7071067811865477
+        },
+        {
+          "mode": 76,
+          "mirror": 381,
+          "wrapped_beat": 2.638280060181886,
+          "visibility": 0.749977264582834,
+          "inferred_gain": 0.7071067811865475
+        },
+        {
+          "mode": 114,
+          "mirror": 343,
+          "wrapped_beat": 2.098361752525724,
+          "visibility": 0.8026154834025796,
+          "inferred_gain": 0.7071067811865477
+        },
+        {
+          "mode": 152,
+          "mirror": 305,
+          "wrapped_beat": 1.4514666759066461,
+          "visibility": 0.8361420194603248,
+          "inferred_gain": 0.707106781186548
+        }
+      ],
+      "launches": [
+        {
+          "source": 0,
+          "shared_labels": [
+            4,
+            17
+          ],
+          "action_residual": 3.461109636380607e-15,
+          "nonzero_neighbors": 286,
+          "windows": 6840,
+          "gain": 0.7071067811865475,
+          "largest_residual": 3.039419333414107e-15,
+          "massless_residual": 0.21991064833477958
+        },
+        {
+          "source": 228,
+          "shared_labels": [
+            4,
+            17
+          ],
+          "action_residual": 3.4255166806895365e-15,
+          "nonzero_neighbors": 541,
+          "windows": 6840,
+          "gain": 0.7071067811865478,
+          "largest_residual": 2.941182599985645e-15,
+          "massless_residual": 0.3278234391017432
+        },
+        {
+          "source": 456,
+          "shared_labels": [
+            4,
+            17
+          ],
+          "action_residual": 3.1719170905745497e-15,
+          "nonzero_neighbors": 276,
+          "windows": 6840,
+          "gain": 0.7071067811865474,
+          "largest_residual": 2.9842084482901956e-15,
+          "massless_residual": 0.2932141977797039
+        }
+      ]
+    },
+    {
+      "rate": 0.5235987755982988,
+      "first_transfer": 0.24999999999999994,
+      "inferred_b": [
+        0.25000000000000017,
+        0.4330127018922184
+      ],
+      "staggered_coefficient": 1.0,
+      "action_coefficient": 3.0,
+      "edge_limit": 2.0943951023931957,
+      "beats": [
+        {
+          "mode": 1,
+          "mirror": 456,
+          "wrapped_beat": 2.094340534989205,
+          "visibility": 0.6366518331104478,
+          "inferred_gain": 0.5000000000000001
+        },
+        {
+          "mode": 76,
+          "mirror": 381,
+          "wrapped_beat": 1.7925994968108985,
+          "visibility": 0.6907383009289666,
+          "inferred_gain": 0.5000000000000001
+        },
+        {
+          "mode": 114,
+          "mirror": 343,
+          "wrapped_beat": 1.4480648525624227,
+          "visibility": 0.7243544558617601,
+          "inferred_gain": 0.5000000000000004
+        },
+        {
+          "mode": 152,
+          "mirror": 305,
+          "wrapped_beat": 1.0148179374844302,
+          "visibility": 0.7500678881164549,
+          "inferred_gain": 0.5000000000000016
+        }
+      ],
+      "launches": [
+        {
+          "source": 0,
+          "shared_labels": [
+            4,
+            17
+          ],
+          "action_residual": 5.220814951350312e-15,
+          "nonzero_neighbors": 289,
+          "windows": 6840,
+          "gain": 0.49999999999999994,
+          "largest_residual": 3.800893601666196e-15,
+          "massless_residual": 0.37541095902743143
+        },
+        {
+          "source": 228,
+          "shared_labels": [
+            4,
+            17
+          ],
+          "action_residual": 4.036027188910803e-15,
+          "nonzero_neighbors": 541,
+          "windows": 6840,
+          "gain": 0.4999999999999987,
+          "largest_residual": 3.6142246537544436e-15,
+          "massless_residual": 0.5734497121530583
+        },
+        {
+          "source": 456,
+          "shared_labels": [
+            4,
+            17
+          ],
+          "action_residual": 5.395890206468523e-15,
+          "nonzero_neighbors": 279,
+          "windows": 6840,
+          "gain": 0.5,
+          "largest_residual": 3.6776923217477935e-15,
+          "massless_residual": 0.5005479453699075
+        }
+      ]
+    },
+    {
+      "rate": 1.5707963267948966,
+      "first_transfer": 1.0,
+      "inferred_b": [
+        1.0,
+        0.0
+      ],
+      "staggered_coefficient": 0.0,
+      "action_coefficient": 0.0,
+      "edge_limit": 0.0,
+      "beats": [
+        {
+          "mode": 1,
+          "mirror": 456,
+          "wrapped_beat": -0.027497528696628384,
+          "visibility": 0.9999999999999998,
+          "inferred_gain": 1.0
+        },
+        {
+          "mode": 76,
+          "mirror": 381,
+          "wrapped_beat": -2.0898121809437575,
+          "visibility": 0.9999999999999993,
+          "inferred_gain": 0.9999999999999999
+        },
+        {
+          "mode": 114,
+          "mirror": 343,
+          "wrapped_beat": -3.134718271415636,
+          "visibility": 0.9999999999999978,
+          "inferred_gain": 0.9999999999999999
+        },
+        {
+          "mode": 152,
+          "mirror": 305,
+          "wrapped_beat": 2.1035609452920716,
+          "visibility": 0.9999999999999991,
+          "inferred_gain": 0.9999999999999998
+        }
+      ],
+      "launches": [
+        {
+          "source": 0,
+          "shared_labels": [
+            4,
+            17
+          ],
+          "action_residual": 2.3733857464271978e-15,
+          "nonzero_neighbors": 63,
+          "windows": 6840,
+          "gain": 0.9999999999999999,
+          "largest_residual": 2.3733857464271978e-15,
+          "massless_residual": 2.3733857464271978e-15
+        },
+        {
+          "source": 228,
+          "shared_labels": [
+            4,
+            17
+          ],
+          "action_residual": 0.0,
+          "nonzero_neighbors": 56,
+          "windows": 6840,
+          "gain": 1.0,
+          "largest_residual": 0.0,
+          "massless_residual": 0.0
+        },
+        {
+          "source": 456,
+          "shared_labels": [
+            4,
+            17
+          ],
+          "action_residual": 2.3733857464271978e-15,
+          "nonzero_neighbors": 68,
+          "windows": 6840,
+          "gain": 1.0,
+          "largest_residual": 2.3733857464271978e-15,
+          "massless_residual": 2.3733857464271978e-15
+        }
+      ]
+    }
+  ]
+}

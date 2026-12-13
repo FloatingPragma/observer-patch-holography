@@ -1,0 +1,41 @@
+# Row 23 · Does the measured interaction run with scale?
+
+**Registered v4 · Open locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-23)
+
+On the [Level 3 test](../../research/scale/README.md), holders 100 and 103 compare a charged transfer and the resulting visitor price at a matched deadline. With the same measured transition the four predictions at activation parameters .5, 1.4, 1.44 and 3 are 1.040784, 1.026668, 1.026231 and 1.015596. Sharp location frequencies predict these gains. Equal mean ages can give different responses. Releasing an additional stock reveals more frequencies. Cancelling all three in that test gives 1.061622 at every tested shift. A nonlinear meter breaks this equality.
+
+The [booked path test](../row_22/README.md) instead changes the length. The difference between the two unit-charge costs and twice the neutral cost, normalized by twice the number of added links, gives 1/108 at both incoming settings and every tested length. A separate [field-price control](../../research/contact_price/README.md) can detect a nonquadratic price. The uniform path result is a property of the electric square. Path steps and activation parameters are distinct instrument settings.
+
+A scale-dependent detector gain alone does not establish an intrinsic running coupling. Compare the same source at independently calibrated probe scales and predict a held change and its onset after accounting for the source response. The [continuous pilot](../../research/circuit_pilot/SCALE.md) is a separate interaction.
+
+## Can another bridge predict the same response?
+
+[Yes](../../research/common_source/README.md#3-one-calibration-for-two-scales-and-the-complete-ten). Level 1 observers 16 and 12 determine the shortest-branch exchange rate and the electric price increment. A lower on 0–16 checks the factor of nine. With the signed Level 3 preparation and the same count convention, these inputs alone give the four known gains and a half parameter of 1.414387. The [independent terminal calculation](../../research/common_source/clock.json) agrees within numerical precision. The matching count and chosen distribution of exposure ages remain supplied. This strengthens the explanation by timing and leaves the scale test open.
+
+## An interaction control
+
+On [three holders](../../research/repair_geometry/SIGNALS.md#what-the-lower-detects), changing the parity of two electrically identical spectators changes a lower's return at count 37 from .097799 to .923285. Reversing the detunings exchanges those readings. On a sharp launch omitting the [idle electric phase](../../research/repair_geometry/README.md#contact-order-and-local-clock-exposure) changes the count-16 return by .02531. Both effects occur at fixed coupling. A scale test must distinguish them from an intrinsic change.
+
+## Which settings actually probe the field?
+
+The [Level 3 action check](../../research/observer_clock/VISITOR.md) recovers the three visitor lines with no new rate. The two freely active links are bridges. Both have zero transverse response. Two nearby contact probes give independent field responses. On [80 of 103 paths](../../research/observer_clock/RECEIVER.md) the two responses are independent. This distinguishes suitable probe placements from repeated measurements of one response. It leaves the intrinsic scale dependence and its onset open.
+
+## How many frequencies come from propagation?
+
+On the Level 1 path, [26 free field lines](../joint_field/LINES.md) reach both motion links and observer 0. A [random launch](../joint_field/README.md) in a proposed joint operation distinguishes the ensuing motion from an externally prescribed unitary drive. An intrinsic change of coupling with scale requires separating this propagation and the source response in an independent comparison.
+
+## Does removing free propagation isolate an intrinsic coupling?
+
+On the [alternating contacts](../local_energy/PROBE.md) a reconstruction from 0–3 and the idle holder predicts all twelve independent readings on 33–74. On the strict trial it gives −.146270 at count four. Using just the final charge locations gives −.204091. There is frequency dependence even at fixed coupling, and different incident bands can produce identical local inputs for three contacts. This removes a source of confusion in the proposed extension. The intrinsic change and its onset remain open.
+
+## Can the charged line be predicted independently?
+
+[Two settings on 16–12](../local_energy/BRANCH.md) determine the two positive rates on the exact model predictions. A [signed field comparison](../local_energy/SCALE.md) checks the common scale and predicts a half setting of 1.41438721 on 100–103. The interaction coefficient is fixed throughout. The field phase gap and the quadratic energy gap also differ by a mode-dependent factor. These effects need to be separated from a genuine change of interaction with scale.
+
+## What survives a change of distance and duration?
+
+[Four gap settings](../consensus/RUNNING.md) give three consistent slopes through a full sweep. An apparent 15.988% increase at count eight follows from an extra visit, including the observed loss of interference. A synthetic change of slope is distinguishable. The [two-clock comparison](../consensus/CLOCK.md) and [idle control](../consensus/WAIT.md) test elapsed phase separately. The law still needs a scale-dependent reading with an independently predicted onset.
+
+## A scale contrast at fixed interaction
+
+The [three-holder experiment](../calibration/SCREEN.md) transmits 59.97% of a broad input and 94.70% of a fine one. Marking the initial location restores 100% for both. [Eight preparations](../calibration/LINEAR.md) predict the relative signs of the two returns at every sweep. This is a response of prepared matter with a measured transition spectrum. The relation to the lightest charged scale remains open.

@@ -1,6 +1,6 @@
 # OpenWave submission packages
 
-**Two Reciprocal Seam rows qualify for a package. Both are on HOLD.** The
+**Two v3 rows and one separate v4 result qualify for packages. All are on HOLD.** The
 [official M10 column](https://github.com/openwave-labs/openwave/blob/97a9d53da034414ddb7b8cc43d15f5793e7b7114/MODELS.md#oph-m10)
 scores Interval Echo at `09f062f7`. Its ⚠️ on particle stability belongs to the
 [Interval Echo experiment](https://github.com/openwave-labs/openwave/pull/754).
@@ -11,15 +11,20 @@ The marks below are forecasts for Reciprocal Seam.
 | [4 · Particle stability](4/PR.md) | Demonstrated for one prepared radiative quantum | ⚠️ | [Replay](4/README.md) · [Scientific audit](../model/candidate_laws/reciprocal_seam/openwave/row_04/quantum_flight/AUDIT.md) · [Package review](4/flight/REVIEW.md) |
 | [13 · Three-quark binding](13/PR.md) | Partial for separation at fixed exchange contrast | ⚠️ | [Replay](13/README.md) · [Separation audit](../model/candidate_laws/reciprocal_seam/openwave/row_13/contrast_floor/AUDIT.md) · [Breakup audit](../model/candidate_laws/reciprocal_seam/openwave/row_13/unconditional_breakup/AUDIT.md) · [Package review](13/REVIEW.md) |
 
-**4.** Once the emitter stops, two simulated detector tests give a simultaneous 99% lower bound of 98.63% for
+**4 · v3.** Once the emitter stops, two simulated detector tests give a simultaneous 99% lower bound of 98.63% for
 one quantum in the predicted moving packet and none elsewhere, conditional on selection. The source selects
-2.45–4.35% of attempts. The result relies on supplied detectors and quantum calibration. Free persistence of
-material particles is open.
+2.45–4.35% of attempts. The result relies on supplied detectors and quantum calibration. The v3 packet leaves free material persistence open.
 
-**13.** Separating the three groups while preserving their exchange signal costs extra field work in both
+**13 · v3.** Separating the three groups while preserving their exchange signal costs extra field work in both
 preparations. Measuring the individual charges removes that signal. Within the tested field budget all 81
 positive records then admit separation. Of 81 neutral records, 11 resist separation with the probe fixed and
 six with it mobile. The result leaves unrestricted binding and constituent identity open.
+
+## Reciprocal Seam v4
+
+[4 · Sharp release, draft PR](4/v4/PR.md) · **Demonstrated locally at stated scope · Expected ⚠️ · HOLD.** Three receivers recover one freely moving colour answer at every matched stopping count. Interference recurs in every three consecutive counts. The [independent assessment](../model/candidate_laws/reciprocal_seam_v4/openwave/consensus/REVIEW04.md) leaves open the independent selection of coherent partial exchange. [Science](../model/candidate_laws/reciprocal_seam_v4/openwave/row_04/SCOPE.md) · [Scorecard](../model/candidate_laws/reciprocal_seam_v4/SCORECARD.md) · [Offline replay](4/v4/headline.py) · [Package review](4/v4/REVIEW.md)
+
+The v3 row 4 files and their checksum manifest remain separate. The v4 material is under `4/v4/` and has its own manifest. Neither candidate inherits the other's evidence or forecast.
 
 ## Which rows belong here
 
@@ -34,6 +39,6 @@ pin proposals in [research](../model/candidate_laws/reciprocal_seam/openwave/REA
 
 The [owner's threshold](../model/candidate_laws/reciprocal_seam/openwave/ROW_PROGRAM.md#shared-premises-first)
 for considering a submission or repin is five expected full credits and ten additional partial credits on one
-frozen candidate. The forecast is zero full and two partial. Each filing also requires an expected ✅ on the
+frozen candidate. The v3 forecast is zero full and two partial. Among the eight assessed v4 rows, the forecast is zero full and one partial. Each filing also requires an expected ✅ on the
 complete criterion, [exact-version review](../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#9-filing-gates) and owner
 authorization. The owner files one PR per row, including any required pin proposal. Only the maintainers award credit.

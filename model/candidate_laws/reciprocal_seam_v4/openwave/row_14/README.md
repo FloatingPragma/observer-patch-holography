@@ -1,0 +1,60 @@
+# Row 14 · Does a neutral centre become positive on its own?
+
+**Registered v4 · Open locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-14)
+
+Measure the three regional charges of the first nine by differencing the links after occupied ranks 3, 6 and 9 with zero incoming field. The compensator is still untouched through count two. Use the same preparation as [row 13](../row_13/README.md). Compare the original coherent minority amplitudes −1, 2, −1 with equal coherent amplitudes −1, 1, −1 after normalization. Then mix the three minority locations equally while retaining each placement superposition. Also copy all sharp labels between contacts on separate equal-weight trials.
+
+| Neutral nine in units of e | Left | Centre | Right |
+|---|---:|---:|---:|
+| Original launch | −.166667 | +.333333 | −.166667 |
+| Original after two counts | −.082633 | +.164248 | −.081616 |
+| Equal starting weights | 0 | 0 | 0 |
+| Equal coherent after two counts | +.000818 | −.002817 | +.001999 |
+| Equal mixture after two counts | +.000163 | −.000654 | +.000491 |
+| Copied equal control after two counts | +.000163 | −.000326 | +.000163 |
+
+The [initial mean identity](../../research/group_records/Reading.lean) uses the supplied weights. The [full calculation](../../research/group_records/profile.json) keeps every trial. On the same signed input the mean central charge times the simultaneous three-pair pass indicator is +.063771 e. For the equal coherent input it is −.0010471 e. For the equal mixture it is +.0000348 e. Selecting only passes can reverse the sign of the full-ensemble answer. A calibrated absolute error below .00032 e per mean would separate the small unfiltered negative mean from zero.
+
+Changing only the weights with all relative signs retained suffices to reverse the central mean. Removing coherence between minority branches changes the size again. A regional profile on a path still needs an identified physical radius. Derive why a particular source is selected, then recover the neutron and proton on the [same mass reference](../row_15/README.md).
+
+## Which comparison would select the weights?
+
+The earlier [tag comparison](../../research/colour/README.md#what-the-weak-tags-add) and [filtered preparation](../../../reciprocal_seam/openwave/row_14/camera_release/README.md) give a reason to test (−1, 2, −1). If a pure vector of minority amplitudes has zero sum **and** is even under exchanging the outer groups, it is necessarily proportional to (1, −2, 1). Reflection symmetry of the probabilities alone is weaker. The odd vector (1, 0, −1) also has symmetric probabilities and zero sum. Selection of the even channel in the earlier comparison is supplied. The registered release has yet to establish that selection for the observed source.
+
+The first equal coherent control above has a nonzero sum. Repeat with the [two cyclic alternatives](../../../reciprocal_seam/openwave/row_13/uniform_source/DESIGN.md), proportional to (1, z, z²) and its conjugate for z = exp(2πi/3). Both have zero sum and equal probabilities. On the same v4 path at count two their central means are −.00199634 e and −.00147438 e. Their equal mixture gives −.00173536 e. An [independent calculation](../../research/group_records/test_adjacent.py) gets the mixture mean by averaging the even and odd zero-sum inputs, the same projector divided by two. This checks the source ambiguity within the zero-sum plane without assuming either cyclic phase is selected.
+
+The earlier joint proposal for 13 and 14 was to measure the zero-sum and outer-exchange signs before reading the profile. Keep both sign outcomes and their absolute frequencies. A forced even branch would explain the source weights, with persistence and the independent mass comparison still to prove.
+
+## Can the centre be positive without selecting an even answer?
+
+[Yes, for a specified pairing](../../research/common_source/README.md#let-both-strict-writes-through). Give the companion one partner in an end triple. Keep both outer parity outcomes together. Two ordinary strict openings give 3/4 even weight for every collar and companion reading. The already prepared colour and within-triple signs remain supplied. The centre at two counts is +.080371 e or +.082142 e depending on the end. A middle partner gives −.167719 e. For the equal mixture of the ends the three means are −.041071, +.081257 and −.040185 e. The source still has to explain why those pairings occur.
+
+Two [boundary sign means](../../research/common_source/tags.json) add to −1/9 only on the even direction within this family. The end preparation gives −1/18. Copy the minority location before comparing and the sum becomes +1/18 at the same initial charge frequencies. This distinguishes coherence from a charge histogram. The [complete price difference](../../research/common_source/price.json) also reverses under a change of incoming field for both end choices. A single such comparison cannot determine the mass ordering.
+
+## Which partner does the camera actually select?
+
+In a connected nine on a tree, the strict edge inside the nine must join adjacent triples. This leaves an end for the companion. [Both archived layouts](../../research/repair_geometry/SIGNALS.md#what-geometry-selects) contain the same two openings and put the companion beside A. An equal left and right mixture is unnecessary to read the sum of the outer charge and is not established by the camera.
+
+On isolated fresh releases with the six original colour labels, owner 1553016904 reads +1/3 e at count two. At count 37 the mean is −.07162 or −.03337 e according to the layout. Even the mean weighted by continued neutrality reverses. The camera supplies an initial radial comparison. Tracking an identified moving body and measuring its mass remain open.
+
+## What if the centre can move?
+
+[Calibrated round trips](../../research/observer_clock/GROUPS.md#what-moving-the-reference-changes) recover the radii used by the camera. At count 37, allowing every compatible companion and every tied centre gives a neutral central contribution between −.06867 e and +.05469 e on I and between −.02238 e and +.02083 e on II. Failed identifications contribute zero. These records leave the sign unresolved under this broader identification. An extra marker can change the profile, so we use separate calibration copies.
+
+## What can the field tell us about a neutral neighbour?
+
+On the [three-holder test](../joint_field/README.md), replacing the neutral upper by a vacancy changes the distant electric mean and the [area derivative](../joint_field/AREA.md) even at the same starting charge distribution. The [ten-holder bound](../joint_field/RETENTION.md) limits the original grouping. This proposed extension still needs an identified persistent neutral body, a selected spatial profile and a comparison of masses.
+
+## Can we measure the neutral component directly?
+
+On registered v4 the [known-vacancy test](../local_energy/NEUTRAL.md) separates symmetric neutral preparations that internal charge readings cannot distinguish. The detector at 1553065136 sees a return with probability .510542 for an occupied neutral site and .097799 for a vacancy after 37 detector counts. The inferred profile agrees with the independent load comparison. This is terminal staging with a supplied reference. Neither the identity of a freely moving neutral body nor a mass difference follows.
+
+The [complete-source interference comparison](../local_energy/SCALE.md) removes the exact contribution from one companion cut. It leaves a phase of −.114994 radians on this prepared comparison, with visibility below one. This phase alone cannot rank the masses of two isolated bodies.
+
+## Can a collision distinguish the masses?
+
+A [collision between two neutral packets](../consensus/COLLISION.md) separates charge and measures an interaction cost. A [single lower detector](../consensus/PRICE.md) distinguishes the two source alternatives. Even granting a [second weak pulse](../consensus/PORT.md), an unknown charge-store cost can reverse the inferred ordering. A separately priced store could fix that particular ambiguity in the [additive model](../consensus/REFERENCE.md). The neutral profile still needs an identified moving frame and a source selected independently of that profile.
+
+## Which electric costs can be compared
+
+Two transfers with matching fields [isolate an upper displacement](../calibration/STORE.md). Calibrating more charge stores against one another still leaves the same common linear price. Neither the heavier body nor its neutral profile follows.

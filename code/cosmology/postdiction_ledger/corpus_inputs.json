@@ -46,29 +46,29 @@
     },
     "clock_branch_diagnostic_alternative": {
       "kind": "statement",
-      "statement": "theta = e (P_star - varphi) is a diagnostic clock choice; neither the survival cocycle nor a particle/memory fixed point selects it",
+      "statement": "1 - e (P_C - varphi) is an alternate clock expression; the scalar covariance composition law alone selects neither it nor the fixed tilt",
       "source_file": "cosmology/oph_inflation_without_inflaton_observer_screen_synchronization.tex",
-      "anchor_text": "The diagnostic clock choice \\(\\theta=e(P_\\star-\\varphi)\\)"
+      "anchor_text": "The alternate clock expression \\(1-\\exp(1)(P_C-\\varphi)=0.96484\\)"
     },
     "clock_branch_paper_display": {
       "kind": "display",
       "value": 0.96484,
       "decimals": 5,
       "source_file": "cosmology/oph_inflation_without_inflaton_observer_screen_synchronization.tex",
-      "anchor_text": "The diagnostic clock choice \\(\\theta=e(P_\\star-\\varphi)\\) gives \\(0.96484\\)."
+      "anchor_text": "\\(1-\\exp(1)(P_C-\\varphi)=0.96484\\)"
     },
     "edge_center_paper_display": {
       "kind": "display",
       "value": 0.96602,
       "decimals": 5,
       "source_file": "cosmology/oph_inflation_without_inflaton_observer_screen_synchronization.tex",
-      "anchor_text": "the declared density gives \\(n_s=0.96602\\)"
+      "anchor_text": "n_s=0.966021495"
     },
     "zero_running_dilation_exponent": {
       "kind": "statement",
       "statement": "dn_s/dlnk = 0 exactly for the fixed dilation exponent of the covariance-survival cocycle",
       "source_file": "cosmology/oph_inflation_without_inflaton_observer_screen_synchronization.tex",
-      "anchor_text": "The fixed dilation exponent gives zero running."
+      "anchor_text": "A fixed exponent under continuous dilation gives zero running of the primordial index on that range."
     },
     "homogeneous_radial_source_family_theorem": {
       "kind": "statement",
@@ -79,15 +79,15 @@
     },
     "zero_isocurvature_single_clock": {
       "kind": "statement",
-      "statement": "beta_iso = 0 at the source: a Gaussian single-clock source has no independent isocurvature mode",
+      "statement": "beta_iso = 0 at the source when every species shares one local time displacement; a single scalar seed alone does not guarantee it",
       "source_file": "cosmology/oph_inflation_without_inflaton_observer_screen_synchronization.tex",
-      "anchor_text": "A Gaussian single-clock source has no independent isocurvature mode."
+      "anchor_text": "Adiabatic initial conditions require a common local time displacement for all species, even with a single scalar seed."
     },
     "zero_tensor_scalar_screen_field": {
       "kind": "statement",
       "statement": "r = 0 for linear tensors under zero initial tensor amplitude and velocity, no tensor forcing, and positive scalar power; the scalar source alone does not determine tensor initial data",
       "source_file": "cosmology/oph_inflation_without_inflaton_observer_screen_synchronization.tex",
-      "anchor_text": "Zero linear tensors requires both zero initial tensor amplitude and velocity and zero forcing"
+      "anchor_text": "A prediction of zero additionally requires zero initial displacement and velocity for every tensor mode."
     },
     "gaussian_maxent_release": {
       "kind": "statement",
@@ -100,7 +100,7 @@
       "kind": "statement",
       "statement": "Omega_K = 0: vanishing small-loop holonomy of the spatial connection identifies a flat FLRW branch without selecting it",
       "source_file": "cosmology/oph_inflation_without_inflaton_observer_screen_synchronization.tex",
-      "anchor_text": "vanishing area-normalized small-loop holonomy of the spatial Levi--Civita connection identifies \\(K=0\\) and hence \\(\\kappa=0\\). It does not select that sector from the raw FLRW fiber."
+      "anchor_text": "Exact vanishing for all tangent planes identifies \\(\\kappa=0\\) within this family. A finite uncertainty bounds curvature. The question of why the observers occupy this sector requires a selection rule."
     },
     "fixed_capacity_cpl_point": {
       "kind": "statement",

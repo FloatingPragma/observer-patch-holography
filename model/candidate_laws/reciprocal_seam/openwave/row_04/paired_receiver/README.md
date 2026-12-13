@@ -56,7 +56,7 @@ Use adverse endpoints with 0.0005 absolute error per probability. The dark calib
 
 ## Comparisons and limits
 
-| Comparison across launching contacts | Sharp histories | Two flags |
+| Bound across launching contacts | Sharp histories | Two flags |
 | --- | ---: | ---: |
 | Smallest matched lower bound under nominal phases | 0.948398 | 0.946476 |
 | Smallest matched lower bound under arbitrary relative phase | requires phase control | 0.944616 |

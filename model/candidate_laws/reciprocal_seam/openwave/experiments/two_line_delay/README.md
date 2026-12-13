@@ -112,7 +112,7 @@ that sector, and touching an owner requires one more exchange to
 drive a seam inside it. The conclusion concerns open-loop exchanges
 after the source choice, without any controller reading that choice.
 
-| Threshold for absolute change at Connected, in thirds | Every local record | Every third record, in marks | Source delayed by 3 and 6 two-record marks | Last comparison delayed by one extra receiver mark |
+| Threshold for absolute change at Connected, in thirds | Every local record | Every third record, in marks | Source delayed by 3 and 6 two-record marks | Last test delayed by one extra receiver mark |
 | --- | ---: | ---: | --- | --- |
 | Any nonzero change | 8 | 3 | 5, 7 | 8 |
 | 0.001 | 18 | 6 | 8, 10 | 11 |

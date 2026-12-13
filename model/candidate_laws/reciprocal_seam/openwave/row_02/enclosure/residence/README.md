@@ -40,7 +40,7 @@ More generally let nᵢ be each owner's count and Nᵢ its held load. Between tr
 
 On fresh replicas **after** ordinary service use the [three-contact echo](../../coherent_reference/split/README.md) with the verified signed strict column. The intact and unshifted split have equal charges at both sites. Keep the collar private. As a sensitivity control insert a phase of 1/36 radian per unmatched load count. This coupling and a reunion at unmatched counts are supplied.
 
-| Comparison | Positive setting | Negative setting |
+| Case | Positive setting | Negative setting |
 |---|---:|---:|
 | Matched records | 0.433013 | 0.433013 |
 | One extra count at H | 0.425902 | 0.439789 |
