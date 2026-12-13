@@ -149,7 +149,12 @@ def price(rng, parts):
     cross = np.prod([complex(*part["signal"]) for part in parts])*np.exp(-1j*field)
     zero = ladder.quadratures(rng, 0, sqrt(prob), 0, N)
     wait = ladder.quadratures(rng, 0, abs(cross), -np.angle(cross), N)
-    refused = int(rng.negative_binomial(8*N, prob))
+    # Round only the rejection sampler's probability, in units of the
+    # ordinary return (one of 12 gateways, then a 1/12 overlap per arm).
+    # Last-bit changes here can shift the RNG stream for the next pair.
+    scale = 144 ** len(parts)
+    draw_probability = round(prob * scale, 10) / scale
+    refused = int(rng.negative_binomial(8*N, draw_probability))
     return dict(keep=prob, refused=refused, zero=zero, wait=wait,
                 energy=ladder.difference(zero, wait, field, 1, N))
 

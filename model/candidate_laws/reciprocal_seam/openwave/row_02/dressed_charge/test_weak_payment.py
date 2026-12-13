@@ -1,5 +1,6 @@
 """Cross-check the two-store readout with actual seam currents and calibrated shifts."""
 
+from hashlib import sha256
 import json
 from cmath import exp
 from fractions import Fraction as F
@@ -57,8 +58,31 @@ def test_all_orders_against_the_energy_changes():
 
 
 def test_recover_conditional_first_and_second_moments():
-    data = json.loads(p.OUT.read_bytes())
-    assert data == p.run()
+    saved = json.loads(p.OUT.read_bytes())
+    replay = p.run()
+    # NumPy 2.3.5 on macOS arm64 moves one trial between bins in seven
+    # multinomial draws. Pin both full count banks and decode both exactly.
+    def digest(data):
+        raw = [row["counts"] for row in data["records"]]
+        return sha256(json.dumps(raw, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
+
+    assert digest(saved) == "7086a12dc151595573176afc6d196dccd2a7055aaff61bbc30f75945b4549ee7"
+    assert digest(replay) in {
+        digest(saved), "d4c6d69c00dc69b2f76a14935b48e80ba5a9051a02cb6eac53d7685bfdaf01a5"
+    }
+    def metadata(data):
+        return {**data, "records": [(x["case"], x["clock"]) for x in data["records"]]}
+
+    assert metadata(saved) == metadata(replay)
+    for original, current in zip(saved["records"], replay["records"], strict=True):
+        for axis in ("x", "y"):
+            delta = np.subtract(original["counts"][axis], current["counts"][axis])
+            assert np.abs(delta).sum() <= 2 and delta.sum() == 0
+    for data in (saved, replay):
+        check_moments(data)
+
+
+def check_moments(data):
     assert abs(data["calibration"]["from_phase"]-1/6) < 2e-9
     bounds = data["simultaneous_99"]
     assert bounds["work"] < .000439 and bounds["transferred"] < .00482
@@ -69,6 +93,9 @@ def test_recover_conditional_first_and_second_moments():
         for col in ("x", "y"):
             assert sum(sum(x) for x in row["counts"][col]) == 2**24
         for j in range(4):
+            work, transfer = p.estimate(row["counts"], j, F(1, 6))
+            assert row["work"][j] == round(work, 9)
+            assert row["transferred"][j] == round(float(transfer), 9)
             rate = dict(none=0, all=1, half=.5, coin=j % 2, reverse=1, balanced=1)[case]
             delta = dict(balanced=0, reverse=-1).get(case, 1)*rate
             assert abs(row["work"][j]-sign*delta/6) < bounds["work"]
