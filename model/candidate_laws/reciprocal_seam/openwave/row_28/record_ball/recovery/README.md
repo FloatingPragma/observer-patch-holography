@@ -155,7 +155,7 @@ measure XY and YX sign products in separate trials. Subtract the latter
 mean from the former and divide by the fraction with both words.
 This measures the signed angular area [for perpendicular arms](../area/README.md).
 
-| Comparison | Both words | Signed difference per initial pair | Angular fraction |
+| Case | Both words | Signed difference per initial pair | Angular fraction |
 |---|---:|---:|---:|
 | Preparation | 9/16 | 1/64 | 1/36 |
 | Equal amounts removed | 9/64 | 1/64 | 1/9 |

@@ -68,7 +68,7 @@ over the same clocks. The first-record phase at 1 and 26 independent
 optical profiles predict when the contrast falls to half its value at
 s = 1/64. Here both other pairs are on their unchanged branch.
 
-| Receiver | Charged line per record | Predicted half interval | Measured half | Fraction at .067 | Half with others unread |
+| Receiver | Charged line per record | Predicted half interval | Recorded half | Fraction at .067 | Half with others unread |
 |---|---:|---:|---:|---:|---:|
 | 1 | .069520 | .07296–.07324 | .073099 | .54564 | .078782 |
 | 10 | .061537 | .06531–.06584 | .065578 | .48868 | .065681 |

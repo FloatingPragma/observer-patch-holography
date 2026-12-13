@@ -4,7 +4,7 @@
 
 [Four-site calculation](study.py) · [Records](result.json) · [Symbolic and finite checks](test_study.py) · [Single-tag modes](../strings/README.md) · [Payment calibration](../tie_code/README.md)
 
-| Mode difference Δ | Measured scale | Reflection S | Inferred g | Last pair at 0,1 | Changed contact, apparent g | Changed contact, last pair at 0,1 |
+| Mode difference Δ | Recorded scale | Reflection S | Inferred g | Last pair at 0,1 | Changed contact, apparent g | Changed contact, last pair at 0,1 |
 |---:|---:|---:|---:|---:|---:|---:|
 | 2 | 1.78885 | .6 − .8i | 1 | .290698 | .4 | .249658 |
 | 3 | 1.30158 | .8 − .6i | 1 | .310546 | −.1 | .323352 |

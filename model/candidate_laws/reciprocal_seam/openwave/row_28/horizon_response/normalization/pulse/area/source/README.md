@@ -149,7 +149,7 @@ of the filters. Inferring physical J requires the same correspondence
 for nearby angles. The finite readings alone do not determine an
 arbitrary physical response curve.
 
-| Comparison | Kept fraction per opening | T | Inferred J² |
+| Case | Kept fraction per opening | T | Inferred J² |
 | --- | ---: | ---: | ---: |
 | Full edge, both arms | 0.025520 | −0.272290 | 3 |
 | Half edge, both arms | 0.047487 | −0.182457 | 3 |

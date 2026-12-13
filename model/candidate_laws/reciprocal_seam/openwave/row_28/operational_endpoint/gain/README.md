@@ -78,7 +78,7 @@ after the trial. Each index below refers to the cycle in the receipt.
    The inferred matrix predicts the entire next rim record in each
    combined comparison.
 
-| Face | a | B | Squared gain for equal rim coefficients | Calibrated maximum and measured result | Cost zᵀKz |
+| Face | a | B | Squared gain for equal rim coefficients | Calibrated maximum and recorded result | Cost zᵀKz |
 |---:|---:|---:|---:|---:|---:|
 | 1 | 1 | 12 | 1080/1201 | 12/13 | 156 |
 | 2 | 1 | 11 | 1080/1189 | 11/12 | 132 |

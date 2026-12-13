@@ -74,7 +74,7 @@ The geometric cosine sum at angle t is K(t) = sinh²(sb/2) / [sinh²(sb/2) + sin
 
 At each placement K(g) alone is read by subtracting four times the weighted moved-and-empty probability divided by Z from the sum of weights. These 60 checks agree within 5·10⁻¹¹. For the crossed bills the predicted half points from I₀ are .030989 and .030983. Both lie between the reserved rates .030 and .032. The settings were chosen in exploration. No delayed bill enters the prediction.
 
-| Inverse time per record | I₀, all counts | Measured I, all counts | Measured I, even counts | Marked | Stationary turn removed, all |
+| Inverse time per record | I₀, all counts | Recorded I, all counts | Recorded I, even counts | Marked | Stationary turn removed, all |
 |---|---:|---:|---:|---:|---:|
 | .0060 | 1.097761 | 1.097763 | 1.097753 | 1 | .037555 |
 | .0125 | 1.042966 | 1.042974 | 1.042932 | 1 | .037546 |

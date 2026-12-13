@@ -27,7 +27,7 @@ Use a lower at the centre, one colour at each tip and neutral upper singles else
 
 For oriented link (a,b), define d = eₐ−eᵦ. The exchange changes its electric reading by −1. The expected field bill is (1−2Eₐᵦ)/18 including the circulating part of the kick. Initially the mean magnetic field vanishes and fluctuations cancel in the difference. The first bill minus the second is therefore −dᵀG(qᵢ−qⱼ)/9. The visitor and its returns cancel. A star produces zero on every exterior link. Moving one tip adds a dipole whose response is fixed by the chart.
 
-| Source comparison | Visitor | First bill | Second bill | Difference |
+| Source pair | Visitor | First bill | Second bill | Difference |
 |---|---|---:|---:|---:|
 | 1 versus 10 | 0 → 4 | .175896273 | .175896273 | 0 |
 | 9 versus displaced 9 | 77 → 79 | .005425720 | .018098600 | −.012672880 |

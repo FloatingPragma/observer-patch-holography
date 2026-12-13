@@ -14,7 +14,7 @@ This is a **simulated follow-up** on the complete Level 1 sphere, release `20261
 
 Keep exactly one moved charge without disclosing which, probability 3/8. The reference distinguishes two superpositions of these three alternatives. On one bank use the measured stationary electric gradient to correct the phases at the inverse. Three blank returns then occur with probability 0.00195657 given the first selection, or **0.07337% of prepared triples** for this reference input. Include every success. No arrival selection is made. The launch calculation gives the following probabilities conditional on success.
 
-| Launch | Exactly one quantum | Distant comparison W | W after deducting errors |
+| Launch | Exactly one quantum | Distant score W | W after deducting errors |
 | --- | ---: | ---: | ---: |
 | Correct the three phases | 0.992296 | +0.01421325 | ≥0.0136545 |
 | Omit the correction | 0.809197 | +0.01152151 | ≥0.0109692 |

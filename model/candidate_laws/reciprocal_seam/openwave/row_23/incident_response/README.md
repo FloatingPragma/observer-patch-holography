@@ -22,7 +22,7 @@ Release `20261203-electric-seams-v1`, seed 2026120113, manifest SHA-256 `af8af2c
 
 The ratio is 2−2cos(Nφ), where φ is the independently measured phase advance of that incident line. Use the maximum over the full registered band 0 ≤ k ≤ 3 as the unit for each bank. The continuous half point is a prediction between discrete measured lines.
 
-| N | Maximum | Last measured fraction below half | First above half | Predicted k at half | kR |
+| N | Maximum | Last recorded fraction below half | First above half | Predicted k at half | kR |
 | ---: | ---: | ---: | ---: | ---: | ---: |
 | 1 | 1 | 0.490779 at 2.101668 | 0.563860 at 2.252719 | 2.121320 | 1.060660 |
 | 4 | 4 | 0.446716 at 1.091901 | 0.504491 at 1.177148 | 1.170542 | 0.585271 |

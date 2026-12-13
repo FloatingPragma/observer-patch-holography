@@ -108,7 +108,7 @@ No line fit, population assumptions or later exposures enter this bound.
 Opposite phase responses force opposite signs of the work change where
 the bound is positive.
 
-| Opening | Measured R | Lower bound on absolute shift | Joint slope bound | Area residual bound |
+| Opening | Recorded R | Lower bound on absolute shift | Joint slope bound | Area residual bound |
 | --- | ---: | ---: | ---: | ---: |
 | Ordinary uniform | 0.000000163 | 0 | 0 | 0 |
 | Stationary parity preparation | 0.424836 | 0.435183 | 0.870367 | 0.348147 |

@@ -19,7 +19,7 @@ The ratio gives σ once the electric products select the phase branch. The one-r
 
 ## Can the receiver tell what changed?
 
-| Calibration copies | Offset at one record | Measured σ | Minimum fringe length |
+| Calibration copies | Offset at one record | Recorded σ | Minimum fringe length |
 | --- | ---: | ---: | ---: |
 | Registered | 0 | 0.018518518519 | 0.963027 |
 | Two displaced inputs mixed, plus a fixed phase | 0.37 | 0.018518518517 | 0.866924 |

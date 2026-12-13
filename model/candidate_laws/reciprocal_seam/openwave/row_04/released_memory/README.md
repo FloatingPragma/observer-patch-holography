@@ -20,7 +20,7 @@ Each of the two other pairs sends one of two answers. All four combinations matt
 
 These three waits were chosen after examining predictions. They test the need for four distinct messages in this class of receivers at the historical 0.94 comparison. Each deficit exceeds the 0.0003 sampling allowance. Two binary reports suffice. No general limit on compression across copies, on different measurements or on quantum communication follows.
 
-| Pair | First ideal miss through record 1,024 with one / two / three messages | Lowest four-message score through 1,024 | Lowest measured score using independent frames at ten waits through 8,192 |
+| Pair | First ideal miss through record 1,024 with one / two / three messages | Lowest four-message score through 1,024 | Lowest sampled score using independent frames at ten waits through 8,192 |
 | --- | --- | ---: | ---: |
 | 1 and 3 | 94 / 182 / 373 | 0.97991885 | 0.98373 |
 | 10 and 11 | 74 / 129 / none | 0.97075336 | 0.97239 |

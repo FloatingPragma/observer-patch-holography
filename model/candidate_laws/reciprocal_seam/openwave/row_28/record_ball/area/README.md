@@ -61,7 +61,7 @@ explains why the area alone can miss unequal or tilted arms. This procedure pres
 
 For a pair beginning in orthogonal colours the inner polarization is $\cos^2(s/2)-\sin^2(s/2)=\cos s$. Thus for equal exposures and the specified orthogonal axes, the two vector lengths are each $\cos s$ for $0\le s\le π/2$. The [optimal sign calculation](../Ball.lean) gives the angular metric $\cos^2s\,dΩ^2$. In an orthonormal angular basis its area density relative to $s=0$ is $\cos^2s$, and its trace is $2\cos^2s$. The contact difference reads that density with a sign fixed by the chosen orientation. No derivative or clock appears in the decoder.
 
-| Both exposures | Forward Z | Reverse Z | Signed area | Reference trace U |
+| Both exposures | Forward Z | Reverse Z | Signed area | Trace U |
 |---:|---:|---:|---:|---:|
 | 0 | 1/2 | −1/2 | 1 | 2 |
 | π/6 | 3/8 | −3/8 | 3/4 | 3/2 |

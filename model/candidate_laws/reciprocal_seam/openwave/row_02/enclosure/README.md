@@ -16,7 +16,7 @@ Enclose the two hexagons sharing 664–996. Neither endpoint moves. A colour fro
 
 For a conservative resolution check suppose each of the 56 binary settings is sampled independently N = 2²⁴ times. Hoeffding and a union bound put every complex contrast within radius ρ = 2√(log(112/0.01)/N) of its expectation with at least 99% probability. Even allowing two radii from expectation, the summed phase changes the price by at most 3 times the number of crossings times arcsin(2ρ / minimum visibility). That is below 0.072 on eight and 0.018 on two, resolving the signs and the 1/6 difference from the vacancy control. This estimate assumes the declared calibration and no systematic errors.
 
-| Comparison | Field work | Outside change after one count |
+| Configuration | Field work | Outside change after one count |
 | --- | ---: | --- |
 | Three loops, two crossings | −1/18 | zero |
 | Open four additional faces and retain the two exchanges | −233/4536 | +1/9 at 645 toward 690 |

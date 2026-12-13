@@ -16,7 +16,7 @@ For a move of one load unit from the higher count m to the lower n, write d = m�
 
     (m−1)² + (n+1)² − m² − n² = 2(1−d).
 
-| Difference | Change for a move | Proposed comparison |
+| Difference | Change for a move | Proposed test |
 | ---: | ---: | --- |
 | 2 | −2 | Keep the original strict write, the signed collar, both coin outcomes and the weak pair with its link. |
 | 1 | 0 | Keep the equal alternatives already staged by the native comparison. |

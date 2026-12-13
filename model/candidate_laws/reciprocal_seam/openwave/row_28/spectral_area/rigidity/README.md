@@ -33,7 +33,7 @@ factor 8π comes from the round dipole formula. **The inequality below
 allows other shifts.** How well it works measures the error in using
 three optimized variations for the free response.
 
-| Complete chart | Forecast peak positions, in bins | Bins in the 65,536-comparison record | Largest relative width in squared frequency |
+| Complete chart | Forecast peak positions, in bins | Bins in the record of 65,536 comparisons | Largest relative width in squared frequency |
 |---|---|---|---:|
 | Level 3 | 1132.512–1132.684, 1146.702–1146.794, 1204.460–1204.495 | 1133, 1147, 1204 | 0.0302% |
 | Level 4 | 561.526–561.557, 569.919–569.936, 576.534–576.543 | 562, 570, 577 | 0.0106% |
@@ -116,7 +116,7 @@ mass-weighted mean square difference over one common orthogonal
 alignment is 2Σ(1−sⱼ)/3. For η < 1 this is at most
 2η/[3(1+√(1−η))].
 
-| Chart | RMS bound | Measured RMS difference | Winding magnitude | Reversed triangles |
+| Chart | RMS bound | Recorded RMS difference | Winding magnitude | Reversed triangles |
 |---|---:|---:|---:|---|
 | Level 3 | 0.01516 | 0.00312 | 1 | None |
 | Level 4 | 0.00847 | 0.00166 | 1 | 162, 194, 1617, 2347, 3576 |
