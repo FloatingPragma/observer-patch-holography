@@ -2,6 +2,8 @@
 
 [Moving receiver comparison](../../openwave/transfer/action.md) derives a relative kinetic Lagrangian on the neutral mode branches and checks its prediction at a second speed. [The seven journals](../../openwave/slice202/ranges_relax.md) bound how a stationary flat chart could represent the record order. They supply no action for the volume or universal clock.
 
+[The sign centre](../../openwave/transfer/shell.md) has a constant velocity in the neutral interior even on general coherent launches. The phase and velocity also predict an inertia on the ordered modes. The square-root chart fails the split-action comparison, which fixes the need to retain the calibrated translation and sweep phase.
+
 13 December 2026 · [Registered v4](../../SPEC.md) · [Parent field step](../../../reciprocal_seam/SPEC.md#electric-seams) · [Clock and range](README.md) · [The two strict pairs](GROUPS.md)
 
 **The source determines finite variational descriptions of two existing comparisons.** A reduced quantum field on three holders predicts the private signal and the charge probe. The inherited field step gives a local discrete action for the measured electric readings. The two experiments use different domains. A common, responsive spacetime volume with the same matter source remains to be reconstructed.

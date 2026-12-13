@@ -2,6 +2,8 @@
 
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
+**[Can observers assign a rest energy?](openwave/row_02/README.md)** Charge and occupancy at one receiver separate a stationary transition on the [prepared triples](openwave/rest_reference/README.md). A [speed and phase comparison](openwave/transfer/shell.md) independently gives a neutral packet inertia. The two measurements use different excitations. The [v4 catalogue](https://ldc.floatingpragma.ai/catalogue.html?law=reciprocal_seam_v4) keeps the primary records and prepared releases separate.
+
 [Law and derivation](SPEC.md) · [Terminal predictions](readings.json) · [Gauge comparison](GAUGE.md) · [One-cell tests](CELL.md) · [Scorecard](SCORECARD.md) · [Candidate index](../CANDIDATE.md)
 
 **Reciprocal Seam v4 is the lead research candidate.** [Reciprocal Seam (v3)](../reciprocal_seam/README.md) remains the active reference for the papers, websites and published experimental results.
@@ -30,7 +32,7 @@
 
 **[Which repair products end up together?](research/common_source/README.md)** Either end pairing of two strict repairs can explain a positive neutral centre without selecting one symmetry outcome. The middle pairing reverses the sign. With space at both ends even a split group can later pass the original test. The Level 1 calibration predicts the Level 3 timing response while the mass reference remains open.
 
-**[Eight OpenWave comparisons on registered v4](openwave/REVIEW.md).** The short release gives simultaneous colour and occupancy reports on both prepared groups. The neutral profile changes with the source weights. The measured scale response on one bridge follows its transition frequency. The [scorecard](SCORECARD.md) records local assessments and the limits on each reading.
+**[Nine OpenWave comparisons on registered v4](openwave/REVIEW.md).** The short release gives simultaneous colour and occupancy reports on both prepared groups. The neutral profile changes with the source weights. The measured scale response on one bridge follows its transition frequency. The [scorecard](SCORECARD.md) records local assessments and the limits on each reading.
 
 **[Row 04 on registered v4](openwave/row_04/SCOPE.md).** One released colour disturbance keeps its private answer. Three holders can identify continuing motion and spatial contrast at any chosen wait using four local settings. A [separate quartet test](research/registered_persistence/SIZE.md) bounds spreading through count 37. On [unrestricted ordered trees](research/switch_work/README.md) switching work has no uniform upper bound. Even 94% quartet retention within any fixed distance can fail.
 

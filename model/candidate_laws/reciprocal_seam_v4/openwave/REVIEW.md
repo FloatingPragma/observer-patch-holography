@@ -1,6 +1,8 @@
-# Eight comparisons on registered Reciprocal Seam v4
+# Nine comparisons on registered Reciprocal Seam v4
 
 13 December 2026 · [Rule](../SPEC.md) · [Local scorecard](../SCORECARD.md) · [OpenWave tests](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L114-L128) · [Assessment rules](../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#readings-routes-and-theorem-led-rows)
+
+**[What belongs in the catalogue](slice202/CATALOGUE.md)** A stationary line survives two observation windows. A [neutral group](charged_bound/README.md) stays compact more often than its separated control, but that advantage disappears on the net positive cut. A [frequency comparison](threshold_readout/inverse.md) gives a 39-fold change in signal at fixed electric coefficient.
 
 **The clean advance is a common free exchange on small enrolled trees.** It predicts which of several candidate signals survive a change of partners. One must still show that the same released body stays together and carries the inferred work. V4 retains the primary v3 repair and booked probes and adds matched free comparisons. A comparison of whole-law complexity or success across the full rubric would need common tests and a declared counting rule. The [continuous repair pilot](../research/circuit_pilot/README.md) is a different experiment.
 
@@ -10,6 +12,7 @@
 
 | Row | Local assessment | What the observers can distinguish | What still decides the row |
 |---|---|---|---|
+| [02](row_02/README.md) | Open | Charge and occupancy distinguish a relative stationary line. The neutral guide gives a separate inertia | Selected localized charged excitation, one rest anchor and an independent validated prediction |
 | [04](row_04/README.md) | Demonstrated at stated scope | One moving colour disturbance preserves the private answer at every wait. Every three consecutive counts include local interference. | The [independent review](consensus/REVIEW04.md) forecasts ⚠️. Full credit needs independent support for the decisive release choice. |
 | [12](row_12/README.md) | Partial | −1 and +2 thirds on triples with identified labels | Constituent identity, confinement and independent origin of the charge map |
 | [13](row_13/README.md) | Partial | A charged probe detects coherence after rearrangement. Split preparations also give the signal. Neutral upper packets pass a separate compactness test | Binding and persistence below an independent breakup threshold |
@@ -19,7 +22,7 @@
 | [23](row_23/README.md) | Open | The prepared lower screens two scales differently. Marking its initial location erases both reductions | Intrinsic change at independently calibrated scales and a predicted onset |
 | [24](row_24/README.md) | Open | Pre-existing neutral transport produces the same early charge readings | A tagged decay and identified products |
 
-Row 04 is on HOLD at expected ⚠️. The seven other forecasts are 🚧. Partial here means a clause has a reproducible local reading on the declared construction. The [original preparations](../research/group_records/PLAN.md) are supplied. The 13 count measures short retention with the given 11 holders and a finite tag comparison. It establishes neither a free bound state nor a lifetime. The 14 result changes with the unresolved preparation, and the 23 timing response lacks an independent scale comparison. Those two stay Open on registered v4. Separate [v3 assessments](../../reciprocal_seam/openwave/ROW_REVIEW.md) include additional experiments. None is transferred to this law. The [scoped 04 result](row_04/SCOPE.md) permits spreading. All eight entries here are local assessments. No submission or repin follows.
+Row 04 is on HOLD at expected ⚠️. The eight other forecasts are 🚧. Partial here means a clause has a reproducible local reading on the declared construction. The [original preparations](../research/group_records/PLAN.md) are supplied. The 13 count measures short retention with the given 11 holders and a finite tag comparison. It establishes neither a free bound state nor a lifetime. The 14 result changes with the unresolved preparation, and the 23 timing response lacks an independent scale comparison. Those two stay Open on registered v4. Separate [v3 assessments](../../reciprocal_seam/openwave/ROW_REVIEW.md) include additional experiments. None is transferred to this law. The [scoped 04 result](row_04/SCOPE.md) permits spreading. All eight entries here are local assessments. No submission or repin follows.
 
 ## What was run
 

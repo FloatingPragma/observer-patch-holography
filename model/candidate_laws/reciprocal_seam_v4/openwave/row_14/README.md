@@ -2,6 +2,8 @@
 
 **Registered v4 · Open locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-14)
 
+The [held neutral preparation](../charged_bound/README.md) gives closely matched positive and negative displacements. The charge-resolving cut removes the apparent improvement for an isolated positive group. Neither the physical neutral profile nor its mass ordering follows.
+
 [Rearranging the 39 examples](../slice202/intrinsic.md) reverses the sign of the measured contrast on all ten initially double A homes. A charge-only calibration survives this control. A [conserved mean sensitive to placement](../transfer/price.md) on the five-holder guide requires a term joining both endpoints. These comparisons still lack the two identified profiles and the sign of a calibrated mass difference.
 
 Measure the three regional charges of the first nine by differencing the links after occupied ranks 3, 6 and 9 with zero incoming field. The compensator is still untouched through count two. Use the same preparation as [row 13](../row_13/README.md). Compare the original coherent minority amplitudes −1, 2, −1 with equal coherent amplitudes −1, 1, −1 after normalization. Then mix the three minority locations equally while retaining each placement superposition. Also copy all sharp labels between contacts on separate equal-weight trials.

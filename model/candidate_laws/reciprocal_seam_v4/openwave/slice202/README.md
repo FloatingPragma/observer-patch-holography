@@ -1,5 +1,7 @@
 # What seven receivers can agree on
 
+[All two-end readings](CATALOGUE.md) · [Who qualifies for a replay?](../rest_reference/eligible.md) · [Compare stationary lines](../rest_reference/README.md)
+
 13 December 2026 · [Explore the histories and download the data](https://floatingpragma.ai/experiments/lss202-data.html?law=v4) · [Observer catalogue](https://ldc.floatingpragma.ai/catalogue.html?law=reciprocal_seam_v4) · [v4 assessment](../REVIEW.md) · [Rule](../../SPEC.md)
 
 **Observer 0 learned 284,099,809 initial readings, including its own, through 13,952 productive comparisons.** Each new page of its notebook adds a batch of reports. A person reading only that notebook could tell when the news arrived. To know whether two of those neighbours actually exchanged anything, ask both neighbours for their local records.

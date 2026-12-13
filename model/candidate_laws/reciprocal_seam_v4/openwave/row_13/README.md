@@ -2,6 +2,8 @@
 
 **Registered v4 · Partial locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-13)
 
+On the [larger charged guide](../charged_guide/README.md) distant compensation limits joint retention. Bringing the return close [raises compactness](../charged_bound/README.md). At count 84 a seven-holder window contains the three positives with probability .773564. Requiring net +1 leaves .161244, within .001 of the distant control. The strong compact signal includes the negative return.
+
 On the new 2,049-holder path, a [conserved sign and a translation reading](../slice202/threshold.md) bound both gaps in a neutral triple. At any of 319 aligned stops the probability that both gaps stay below 200 vacancies exceeds .6372. [One binary detector](../slice202/split.md) also excludes coherent combinations of the specified separated launches on a small aperture. The [occupation test](../slice202/occupancy.md) already distinguishes the fixed-block launches with two receivers at release. Identifying the charged and neutral baryons from these measurements remains open.
 
 On [the signed ten](../../research/contact_price/SPLIT.md) ask the holders to resolve the weak members without copying colour names. Require exactly one weak member per triple and the common 48-term alternating tensor on the six colour positions. Within a placement the three-pair singlet projector is the corresponding rank-one test. This gives a comparison of the same nominated groups on fresh releases. It uses the prepared order and calibrated joint colour measurements.

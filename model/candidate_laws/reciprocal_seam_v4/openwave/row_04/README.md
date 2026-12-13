@@ -2,6 +2,8 @@
 
 **A moving colour excitation retains a private answer at every chosen wait.** A neutral quartet retains its internal sign and meets a quantitative size test over a finite window. For the quartet, an all-time 94% guarantee at fixed aperture fails across unrestricted schedules. A different fixed interaction has its own energy bound. **Registered v4 · Demonstrated on the sharp range test · Expected ⚠️ · HOLD.** The [independent review](../consensus/REVIEW04.md) verifies a further test. In every three consecutive stopping counts the receivers can detect interference at least once. Moving the entire answer on each visit loses this feature. The choice of coherent partial exchange still needs independent justification for full credit. The official pin is unchanged.
 
+The [first-visit test](../onset/first.md) forces immediate response under a stationary two-word map with specified later transitions. Its clock already spans readiness. The archive does not establish that release condition. The scoped persistence proof is unchanged.
+
 A [separate check on the extended slice](../slice202/README.md) identifies a real supplier path for exchange experiments. Its initial reports test the common repair. The [prepared triple](../slice202/threshold.md) tests relative compactness. Neither converts receipt times to exchange times or extends this row's single-disturbance proof.
 
 [Scoped proof using local readings](SCOPE.md) · [Registered rule](../../SPEC.md) · [Choice history](DESIGN.md) · [Proof and predictions](../../research/registered_persistence/README.md) · [Size test](../../research/registered_persistence/SIZE.md) · [Submission standard](../../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#row-4)
