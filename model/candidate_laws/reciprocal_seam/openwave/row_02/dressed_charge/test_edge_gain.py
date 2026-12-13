@@ -73,6 +73,21 @@ def test_all_gains_and_withheld_energy(case):
     assert hi-lo < 2e-27 and (hi < 0) == (case == "open_only")
 
 
+def test_export_radius_includes_rounding_of_an_isolated_gain():
+    with g.mp.workdps(75):
+        drift = g.mp.mpf("1.234567890123456789e-9")
+        samples = g.counts("unit")
+        v = g.operator("unit")[0]
+        ref = g.mp.mpf(g.windows()[0])/10**6
+        d, w = g.narrow(v[0], v[1], 1+drift)
+        phase = np.exp(-1j*g.loading()[0]/108)
+        z = phase*sum(float(a)*g.weight(x-ref)*g.wave(x) for a, x in zip(w, d, strict=True))
+        rng = np.random.default_rng(42)
+        samples[g.N+1] = rng.binomial(g.SHOTS, (1+np.column_stack([z.real, z.imag]))/2)
+        result = g.infer(samples)
+        assert abs(result["isolated_shifts"][0]-drift) < result["isolated_error"] < 1e-24
+
+
 def test_lost_and_incompatible_counts():
     panel = g.counts("unit")
     with pytest.raises(ValueError, match="Incomplete"):

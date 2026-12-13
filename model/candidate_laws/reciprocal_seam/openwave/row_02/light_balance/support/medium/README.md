@@ -33,6 +33,8 @@ At one record $3\operatorname{atan2}(Y-R,X-R)$ recovers Δ modulo 6π. The stati
 
 At zero delay, selecting H alone gives A a joint rate X of 1 because the returning write cancels the split. Ignoring only the final light also gives 1. At one record those controls separate at 0.98840037 and 0.99352779. The tests check both by exponentiating the three oscillator translations in a truncated number basis.
 
+Long waits amplify rounding in a product of link phases. The rate calculation forms the exact difference of the two stationary prices before exponentiation. It uses 45 decimal digits for the phases and oscillator overlaps and rounds the joint probabilities to 14 places.
+
 Opening the vacancies to exchange inserts 689 at 49/144 between H and A. Adding the complete hexagon across H–691 with new sites vacant and keeping the original three choices puts 968 below A. The ordering depends on the medium and aperture. No free propagation, intrinsic single price or electron identification follows.
 
 From RER with the [mounted release](../../../../../RUNS.md#local-data-and-collider) and adjacent Collider, run

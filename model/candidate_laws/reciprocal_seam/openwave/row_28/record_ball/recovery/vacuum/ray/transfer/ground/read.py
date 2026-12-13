@@ -8,6 +8,7 @@ import json
 from math import sin
 from pathlib import Path
 
+from mpmath import mp
 import networkx as nx
 import numpy as np
 
@@ -185,11 +186,19 @@ def passive(c, prior):
     r = js.matrix([[1], [js.PHI], [0], [0], [0]])
     w = js.matrix([[0], [0], [0], [0], [1]])
     assert shift * r == r and shift * w == w.scalarmul(js.I)
-    k, v = np.linalg.eigh(c.T @ c)
-    assert k.min() > 0 and k.max() < 36
-    nu = np.sqrt(k - k * k / 36)
-    var = 9 * np.sum((c @ v) ** 2 / nu, axis=1)
-    assert var[0] == var[54] == 0
+    # The second variance is within 4e-16 of a decimal rounding boundary.
+    # Resolve it on the small face Gram matrix before casting to binary64.
+    ctx = mp.clone()
+    ctx.dps = 40
+    k, v = ctx.eigsy(ctx.matrix((c.T @ c).tolist()))
+    assert 0 < k[0] and k[len(k)-1] < 36
+    nu = [ctx.sqrt(x - x*x/36) for x in k]
+
+    def variance(edge):
+        weights = ctx.matrix([c[edge].tolist()])*v
+        return float(9*ctx.fsum(w*w/f for w, f in zip(weights, nu, strict=True)))
+
+    assert variance(0) == variance(54) == 0
 
     def rates(mu, vis):
         phi = 2 * mu / 27
@@ -206,7 +215,8 @@ def passive(c, prior):
     for item in prior["stations"]:
         e = item["edge"]
         delta = float(Q(item["signal"]["field"]))
-        vis = np.exp(-2 * var[e] / 729)
+        var = variance(e)
+        vis = np.exp(-2 * var / 729)
         for background in (0.0, -27.0, 12.25):
             ref0 = rates(background, vis)
             active = rates(background + delta, vis)
@@ -220,7 +230,7 @@ def passive(c, prior):
                 out.append(
                     dict(
                         edge=e,
-                        variance=rnd(var[e]),
+                        variance=rnd(var),
                         visibility=rnd(vis),
                         blank=list(map(rnd, ref0)),
                         live=list(map(rnd, active)),

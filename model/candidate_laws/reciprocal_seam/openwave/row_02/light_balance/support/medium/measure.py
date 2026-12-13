@@ -1,13 +1,13 @@
 """Resolve two stationary placement gaps from a common herald and two counted opportunities."""
 
 import argparse
-import cmath
 from hashlib import sha256
 import json
-from math import acos, atan2, exp, prod, sqrt
+from math import acos, atan2, exp, sqrt
 from pathlib import Path
 import subprocess
 
+from mpmath import mp
 import sympy as sp
 
 from .. import measure as reference
@@ -132,64 +132,73 @@ def means(powers):
 
 
 def compare(start, end, residual, m, initial):
+    # Keep exact field costs through the long wait and round only the rates.
+    ctx = mp.clone()
+    ctx.dps = 45
+    angles = [ctx.acos(1 - ctx.mpf(k) / 18) for k in (4, 7)]
+
+    def number(x):
+        return ctx.mpf(int(x.p)) / int(x.q)
+
+    def occupations(values):
+        return [number(x) / (108 * ctx.sin(t)) for x, t in zip(values, angles, strict=True)]
+
+    def rate(x):
+        return int(ctx.nint(x * 10**14)) / 10**14
+
     powers = modes(m, residual)
-    occupation = means(powers)
-    p0 = exp(-sum(occupation))
+    occupation = occupations(powers)
+    p0 = ctx.exp(-sum(occupation))
     # A lower tag alone leaves displacement v from the split. In each eigenspace
     # u and v have a common oscillator phase because both are pure electric writes.
-    incoming = means(modes(m, initial))
-    combined = means(modes(m, initial + residual))
+    incoming = occupations(modes(m, initial))
+    combined = occupations(modes(m, initial + residual))
     cross = [
         (c - a - b) / 2 for c, a, b in zip(combined, incoming, occupation, strict=True)
     ]
 
-    def phase(e):
-        return prod(cmath.exp(-1j * float(x * x) / 108) for x in e)
-
-    ratio = phase(end) * phase(start).conjugate()
+    gap = work(end) - work(start)
+    ratio = ctx.exp(-1j * number(gap) / 3)
     rows = []
     for n in WAITS:
         # Joint arrival and vacuum. Multiply both branch amplitudes by sqrt(p0).
         # The late alternative has factor 1 or -i. Keep both timing outcomes.
         z = ratio**n
         joint = [p0 * abs(z + v) ** 2 / 4 for v in (1, -1j)]
-        raw = z * cmath.exp(
+        raw = z * ctx.exp(
             sum(
-                b * (cmath.exp(-1j * n * t) - 1)
-                for b, t in zip(occupation, ANGLES, strict=True)
+                b * (ctx.exp(-1j * n * t) - 1)
+                for b, t in zip(occupation, angles, strict=True)
             )
         )
         # <0|R D(u)D(v)|0> and <0|D(u)R D(v)|0>, with the common phase removed.
-        early = z * exp(-sum(combined) / 2)
-        late = cmath.exp(
+        early = z * ctx.exp(-sum(combined) / 2)
+        late = ctx.exp(
             -sum(incoming + occupation) / 2
             - sum(
-                x * cmath.exp(-1j * t * n) for x, t in zip(cross, ANGLES, strict=True)
+                x * ctx.exp(-1j * t * n) for x, t in zip(cross, angles, strict=True)
             )
         )
         record = dict(
-            wait=n,
             vacuum=joint,
             marked=p0 / 2,
             unfiltered=[(1 + raw.real) / 2, (1 - raw.imag) / 2],
             tag_only=[abs(early + v * late) ** 2 / 4 for v in (1, -1j)],
         )
-        rows.append(
-            {
-                k: [round(x, 14) for x in v] if isinstance(v, list) else round(v, 14)
-                for k, v in record.items()
-            }
-        )
+        rates = {
+            k: [rate(x) for x in v] if isinstance(v, list) else rate(v)
+            for k, v in record.items()
+        }
+        rows.append(dict(wait=n, **rates))
     x, y = rows[1]["vacuum"]
     r = rows[1]["marked"]
     estimate = 3 * atan2(y - r, x - r)
-    gap = work(end) - work(start)
     assert abs(estimate - float(gap)) < 1e-12
     return dict(
         gap=str(gap),
         squared_projections=list(map(str, powers)),
         radiation=str(work(residual)),
-        vacuum_probability=round(p0, 14),
+        vacuum_probability=rate(p0),
         rates=rows,
         one_record_inference=round(estimate, 12),
     )

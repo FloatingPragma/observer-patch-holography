@@ -40,7 +40,7 @@ def test_ensemble_average_from_exchange_matrices():
     roots, weights = np.polynomial.hermite.hermgauss(32)
     for var, mu in [
         (4.11035495127257, -1 / 27),
-        (4.16289356892078, 1 / 243),
+        (4.16289356892077, 1 / 243),
         (4.16, 0),
     ]:
         n = read.COPIES

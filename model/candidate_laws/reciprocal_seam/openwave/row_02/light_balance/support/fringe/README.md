@@ -17,7 +17,7 @@ Keep both collar coins coherent. The outcomes either keep the negative at A or d
 | Third, predicted | 0.97072682 | 0.53375018 |
 | Third, simulated | 0.97072682 | 0.53375018 |
 
-The simulation advances each oscillator in 16 number levels and projects the four signed terms back onto the original column. The independent check uses the untruncated overlap and recomputes stationary prices from the cut equations. The earlier field prices were known. Only the first four probabilities enter this prediction.
+The simulation advances each oscillator in 16 number levels and projects the four signed terms back onto the original column. For the reported rates a second calculation contracts those same 16 levels with 45 decimal digits before rounding to 14 places. The unshifted arm stays in the ground state, so the cross term needs only the return amplitude in each mode. The full projection and this contraction must agree within $2\cdot10^{-14}$. The independent check uses the untruncated overlap and recomputes stationary prices from the cut equations. The earlier field prices were known. Only the first four probabilities enter this prediction.
 
 ## Inverting the rates
 

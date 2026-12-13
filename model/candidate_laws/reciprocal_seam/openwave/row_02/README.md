@@ -1,5 +1,166 @@
 # Row 2 · Weighing a localized charged component
 
+**The electron mass remains open.** On Level 202 replicas of the
+[Reciprocal Seam v3 reference](../../README.md), A (1553752664) and
+B (1553752667) compare a charged preparation with a neutral one.
+The [two visits](dressed_charge/WEAK_REVISIT.md) and the
+[two-slot delivery](dressed_charge/WEAK_RAIL.md) select different lines.
+Each timing comparison cancels a common energy per conserved load.
+The [exchange test](dressed_charge/WEAK_INTERCHANGE.md) also leaves
+the particle assignment open. These readings belong to the specified
+replicas and instruments. Applying them to v4 would require a separate
+derivation or experiment.
+
+[Time two visits to one contact](dressed_charge/WEAK_REVISIT.md) against two local waits. The lower line costs 1.705647 to 1.705957 exchange units above the specified neutral blank.
+
+[Leave a single contact open](dressed_charge/WEAK_UNWATCHED.md) and let both chambers evolve. The lower line can cross without an intermediate check.
+
+[Keep the field running](dressed_charge/WEAK_LINKAGE.md) during alternating transfers. A short timing measurement predicts the longer arrival count.
+
+[Turn one angular factor](dressed_charge/WEAK_ROTATION.md) and read the other on both lines. The isolated spin response requires coherent controls.
+
+[Measure the vacancy and preparation costs](dressed_charge/WEAK_GROUND.md) including refused launches, and distinguish net work from temporary borrowing.
+
+[Move the negative line with its private comparison](dressed_charge/WEAK_STEP.md) by alternating two slot pairs. Independent phase and push experiments predict the transfer on that aperture.
+
+[Test a single contact](dressed_charge/WEAK_HOPPING.md) where the charge moves and the private reference remains in the neutral residue.
+
+[Remove the placement selection](dressed_charge/WEAK_INVENTORY.md) and use only negative charge in the current probe. A phase applied to the neutral preparation opens a lower two-input line.
+
+[Exchange two accepted packets](dressed_charge/WEAK_INTERCHANGE.md) and reverse their polarizations. The matched swap gives plus. A chart turn can imitate a minus for a single input.
+
+[Deliver a private input into the net negative line](dressed_charge/WEAK_RAIL.md) and read its work and angular correlations together. Recording the input slot removes the correlation violation while the work remains unchanged.
+
+[A receiver with one negative charge in total](dressed_charge/WEAK_COLOUR.md) finds a line at 2.2059 to 2.2179 exchange units above its neutral colour singlet. A lower peak survives averaging the placement of the negative single.
+
+[A single fixed contact](dressed_charge/WEAK_SPECIES.md) transmits a spin correlation with a score above 2.761 on a different charged reference. Recording the receiving singlet direction leaves arrival unchanged and removes the violation.
+
+[A passive clock at 1553752664](dressed_charge/WEAK_SITE.md) reads 26.9835 to 27.0167 intervals for a 27-record wait. The local lower price above vacancy agrees with the three-neighbour mean within .000040 field units.
+
+[Four delayed measurements](dressed_charge/WEAK_BOOST.md) can reproduce the known 1/6 field work with an incorrect mechanical assignment. Six signed circuits resolve the missing test of the moment.
+
+[Two separately timed field stores](dressed_charge/WEAK_PAYMENT.md) reveal a supplied transfer of 1/12 with error below .000439 field units. Simultaneous timing misses it. A second reading distinguishes no payment from equal transfers in opposite directions.
+
+[One service on two alternative pairs](dressed_charge/WEAK_STORES.md) tests each outcome against an idle holder. Comparing all sixteen pairs exposes a payment hidden by correlated records.
+
+[An energy-only impulse test](dressed_charge/WEAK_IMPULSES.md) gives incompatible free rest energies of 3.011 to 3.029 and 2.0165 to 2.0168 in neutral exchange units. Opposite pulses fail even with arbitrary impulse direction and magnitude.
+
+[A second mobile stock](dressed_charge/WEAK_REACTION.md) receives recoil on contact. Its velocity response can vanish even when the contact current changes. The two velocities and separate direction labels admit no nonzero additive conserved momentum in the tested class.
+
+[A regional reference on three connected sites](dressed_charge/WEAK_REGIONAL.md) has one exact modular half-turn. The first intermediate exchange violates every modular time prediction. A routed exchange supplies the missing term of the log price.
+
+[Four charged lines](dressed_charge/WEAK_FAMILY.md) pass the projected spin comparison. A neutral receiver distinguishes two complete descents through different intermediate levels. Its reset supplies their direction.
+
+[A compensated transfer on all 63 enlargements](dressed_charge/WEAK_CIRCUITS.md) recovers the stationary work within 0.0000038 field units at 27 records. The largest programme needs 18,442 parked exchanges. A common price of the lower cancels.
+
+[A stationary charge on the six-seat ring](dressed_charge/WEAK_SECTOR.md) has a circulation inertia of 1.02427 to 1.02460 neutral exposures per squared pitch. Travelling lines with opposite conserved translation labels exclude that value on a common free mass shell.
+
+[A passive release after either stop](dressed_charge/WEAK_DRIFTFREE.md) moves charge even with no applied field bias. An exact charge comparison rules out stationary mean charge for every mixture on the same four slots.
+
+[Locating the stopped charge at A](dressed_charge/WEAK_LOCAL.md) preserves both reference directions. A two-copy test finds that the reference is entangled with the two orbital slots. Intrinsic spin remains unresolved.
+
+[Unequal local residence on the returned transfer](dressed_charge/WEAK_HANDS.md) gives the single an extra 2π of booked exposure with equal final hands. A phase tied to clock differences at every exchange can reproduce the active response.
+
+[Two ways to stop the charge](dressed_charge/WEAK_REST.md) give zero initial current within 0.0000005 contacts per neutral exposure for every spin direction. The same electric force distinguishes the two inertias even at fixed gains. The complete range for this family of preparations has endpoints near 2.0443 and 2.0972 exposures per squared contact.
+
+[Acceleration across two open links](dressed_charge/WEAK_TRANSIT.md) is positive on every selected spin input. The inverse inertia ranges from .40510 to .41053 in squared contacts per neutral exchange exposure for the pooled preparation. Halving the two gains halves the response.
+
+[The magnetic energy of a circulating negative](dressed_charge/WEAK_FLOW.md) gives a coefficient of 1/72 on six contacts across three schedules. It changes to 1/100 around two faces and vanishes with opposite current.
+
+[A neutral upper on the same scale](dressed_charge/WEAK_AXIS.md) can reproduce the motion and terminal spin probabilities with the negative parked. A charge-controlled push distinguishes the moving stock.
+
+[A differential material clock](dressed_charge/WEAK_DURATION.md) distinguishes pulse instruction errors and common recorder drift. A phase proportional to occupied duration on both commands and exchanges still gives the same readings.
+
+[Fixing the endpoints instead](dressed_charge/WEAK_SCALE.md) leaves a single negative at H. Both signs of every work and speed probe retain the spin correlation on arrival. The pooled response gives 3.5541 to 3.6057 exchange exposures per squared slot, while the two reference outcomes give opposite signs at the same adjustment.
+
+[Weighing the relay charge on spin deliveries](dressed_charge/WEAK_MIDPOINT.md) leaves the spin signal intact even when the relay records the exact slot and doubles the measured inertia by changing its contacts. The endpoints can carry the correlation.
+
+[A single negative at the relay](dressed_charge/WEAK_RELAY.md) has orbital correlations with the launch reference. Its response to a local push distinguishes two impulse calibrations with identical small-phase slope.
+
+[A gap measured from motion](dressed_charge/WEAK_STAGGER.md) gives .12473 to .12533 exchange units against .124986 to .125019 from a stationary comparison. Flattening the electric price closes this gap on the six contacts.
+
+[Subtracting both endpoint prices](dressed_charge/WEAK_RESOLVENT.md) leaves eight independent response matrices on the spin launch. A single propagation function with fixed couplers cannot reproduce this transfer.
+
+[Three charge readings](dressed_charge/WEAK_ALGEBRA.md) rule out an exactly conserved family partition within the four received directions. Two contacts preserve a sign that the third can change.
+
+[Opposing charge and load pushes](dressed_charge/WEAK_RESPONSE.md) leave a response that changes with the angular preparation even at equal opening work. This excludes a rigid excess over an unchanged background on the tested contacts.
+
+[A six-observer electric push](dressed_charge/WEAK_COAST.md) gives 1.4914 to 1.5093 exchange exposures per squared contact from the impulse and displacement. The packet response depends on the contact gain and recurs on a zero-price triple.
+
+[One repeating contact at B](dressed_charge/WEAK_SURVIVAL.md) distinguishes the two inventories at the minimum angular price. For any direction of the double and lower, the probability of missing all 32,768 services is below 1/4000.
+
+[A third contact at each end](dressed_charge/WEAK_POLARIZATION.md) lets R and T read a CHSH score of 2.417 to 2.529 on successful arrivals using T’s charge probes. Parking electric pricing restores an exact bound of two.
+
+[Two angular directions cross at the original contacts](dressed_charge/WEAK_SUPPORT.md) at every nonzero algebraic exposure. Each incoming direction in this pair couples to at least 46 distinct open energies.
+
+[How much work starts the release?](dressed_charge/WEAK_SWITCH.md) Two local occupancy counts determine the first two work moments. The standard deviation exceeds .43467 neutral exchange units for every orientation on this lower line.
+
+[An undriven passage with the electric price active](dressed_charge/WEAK_CORRIDOR.md) After release R recovers its double and T reads the priced angular column. Reorientation changes the selected rate by a factor of 213. Accepting the whole line leaves overlapping counting intervals.
+
+[Which measured orientations can cross fixed ports?](dressed_charge/WEAK_PORTS.md) For the original orientation the two local reflection measurements bound recovery below .735% throughout a symmetric release. Two of sixty proper turns give the largest upper limit, 78.93%.
+
+[Can the charge arrive without the measured excitation?](dressed_charge/WEAK_TRANSFER.md) Two equal-price paths give the same mean transferred charge with and without the angular excitation. Separate odd counts predict the different complete recovery probabilities. At half exposure they are .06641 and .00868.
+
+[Separate readings at the two ends](dressed_charge/WEAK_SPLIT.md) give 3.4171 to 3.4206 exchange units each after the charge has already arrived. The measured increments predict the entire pair price. The charge-probe probabilities differ by a factor of 36.
+
+[Three charge deliveries at identical static field cost](dressed_charge/WEAK_GRADIENT.md) give a measured joint energy of 6.8332 to 6.8428 on both the product and supplier clocks. The three radiation probabilities differ. A single colour displacement removes all exact matches.
+
+[Pushing the three measured lines through one seam](dressed_charge/WEAK_MOUTH.md) gives incompatible free mass estimates even after allowing a common energy offset and arbitrary conversion factor. Work and current agree on the response, which changes sign when the mouth turns.
+
+[A neutral supplier with all three transfer contacts open](dressed_charge/WEAK_STATION.md) loses 2.0338 to 2.0399 units on the lower line. Its own before and after readings agree with the charge records. A parity test distinguishes the standing wave from a mixture with the same location counts.
+
+[A neutral work supply](dressed_charge/WEAK_SUPPLY.md) can pay two charged angular lines exactly. The lower price reads 3.4171 to 3.4206 at both observers. Halving the supply rate removes both exact matches.
+
+[Stationary prices with the transfer contacts active](dressed_charge/WEAK_ACTIVE.md) show a sign change in the lowest one-charge excess. Four single-charge readings predict all three pair lines on a measured reference.
+
+[Charge motion on the four-chamber reference](dressed_charge/WEAK_WEDGE.md) gives eighteen two-charge arrival probabilities predicted from one-charge measurements. The same transfer with the other background sign fails that test.
+
+[A four-chamber reference](dressed_charge/WEAK_REFERENCE.md) gives opposite predictions for two identical charged tags at the same clock price. Measuring the background first tests the sign without selecting the final pair jointly.
+
+[Weighing the donor and receiver in one scan](dressed_charge/WEAK_SETTLEMENT.md) gives 6.8278 to 6.8474 exchange units for the complete pair after the sender recovers its blank. Every endpoint field has the same squared price as at the start.
+
+[The minimum across all one-chamber inventories](dressed_charge/WEAK_MINIMUM.md) follows from 77 permutation classes. At B’s charge and load a calibrated current also distinguishes the two doublet copies at this price.
+
+[An exchange of one negative charge](dressed_charge/WEAK_RETURN.md) returns the original double blank to A. B finds the angular line in a blind frequency scan and two neighbours weigh the same frequency window by electric changes.
+
+[A phase between two placements](dressed_charge/WEAK_WHOLE.md) separates the responses of material, charge and line recovery at any two distinct positive algebraic waits on three releases.
+
+[A release with electric pricing active](dressed_charge/WEAK_LIVE.md) transmits the angular line at matched endpoint prices for both weak partners.
+
+[A search below the measured price](dressed_charge/WEAK_EMISSION.md) finds two lower exits. No lower, rotation-invariant stationary selection with this inventory passes the complete spin response test.
+
+[Pushing the released line](dressed_charge/WEAK_DRIFT.md) gives an immediate response that reverses after one calibrated wait. Pushing every stock gives more work in the blank.
+
+[A controlled three-chamber transfer](dressed_charge/WEAK_MOBILITY.md) delivers all four angular components with probability above .99934 conditional on loading. Removing the intermediate checks gives zero at the far end.
+
+[A second service distinguishes the two five-double preparations](dressed_charge/WEAK_LADDER.md) at the same charge and angular price. It accepts one with probability 1/484 and the other with probability zero. A wider inventory comparison finds two distinct terminal preparations.
+
+[Exchanging the entire contents before or after a wait](dressed_charge/WEAK_DIFFERENTIAL.md) resolves a local clock difference. A phase proportional to total load on the common wait remains invisible.
+
+[With no checks in flight, B recovers the charged angular line](dressed_charge/WEAK_FLIGHT.md) on .2376% to .2396% of A's prepared launches. A separate comparison certifies four entangled dimensions on arrival. With one bridge charge crosses but the whole line cannot.
+
+[A and H start at zero exchange energy and form both products on one link.](dressed_charge/WEAK_THRESHOLD.md) The two angular lines together cost 6.83667 to 6.83856 exchange units. A balanced circulation removes the electric cost and gives 6.83726 to 6.83821. The same charge records also admit zero exchange energy outside this angular type.
+
+[Two neighbours can read the entire exchange energy](dressed_charge/WEAK_ELECTRIC.md) through five electric comparisons on any mixture or superposition of the four weak labels. The charge records give 3.41860 to 3.41911 exchange units above the zero blank and correctly price an interfering preparation.
+
+[Two neighbours recover the line from simultaneous electric changes](dressed_charge/WEAK_COINCIDENCE.md) at 3.41750 to 3.42014 neutral exchange units. A timed measurement also distinguishes an interfering preparation from its dephased mixture.
+
+[A pulse on every negative charge](dressed_charge/WEAK_KICK.md) costs less work on the angular line than on either reference. This rules out an unchanged reference plus a positive free recoil on that plate.
+
+[Exchanging two weighed preparations](dressed_charge/WEAK_STAR.md) gives opposite order signs in different joint angular sectors. Identical inputs give plus on this route. Copying the first current removes the interference.
+
+[Reversing two charge probes](dressed_charge/WEAK_MOMENT.md) gives a spin-half interference pattern across all five copies at the minimum angular price. For perpendicular probes the bright fraction changes from zero to 95% when A omits the middle line selection.
+
+[A frequency survey with no final energy cut](dressed_charge/WEAK_SURVEY.md) finds the same charged angular line with or without the intermediate reference selection. The two preparations differ in the weak records at that peak.
+
+[A starts at zero internal exchange energy](dressed_charge/WEAK_ZERO.md) and prepares the weighed excitation with three strict comparisons on a replica. The internal reading is 3.41848 to 3.41943 neutral exchange units including preparation of the reference. The three sharp electric changes alone also admit a zero internal reading on a different protocol.
+
+There are [two weak doublets at the minimum angular price](dressed_charge/WEAK_ANGULAR.md). [Charge transfer with recovery of the original reference](dressed_charge/WEAK_CROSSING.md) selects the copy created by the service. Two independent pushes on that copy require incompatible rest energies under a sharp free interpretation.
+
+[Five settings of one contact](dressed_charge/WEAK_EXCHANGE.md) preserve both angular signs of either even line on a successful return. An unread copy of the setting destroys the entanglement. [Averaging all bearings](dressed_charge/WEAK_SPEED.md) leaves incompatible rest energies at two pulse strengths under the sharp free velocity interpretation of the odd lines.
+
+[A and H compare the same service before and after a wait](dressed_charge/WEAK_PAIR.md) on two matched weak singlets. Each measures 2.03680 to 2.03699 neutral exchange units on the selected angular line. The same charge changes reach another weak doublet at zero internal cost. The pair balance leaves the electron assignment open.
+
 **Open · expected 🚧.** At [Level 202 footprint 79044661257994](catalogue_balance/README.md), observer 1553752664 and its original partner identify a lower weak return. On a replica the final receiver distinguishes the negative single from a double with the same charge. One charge crossing two links gives the same electric reading as two charges crossing one each, even though the receiver tests distinguish the two preparations. A rest-energy test needs an independent energy balance or calibrated recoil for that same excitation. [Terminal comparison](catalogue_balance/TERMINAL.md) · [Route readings](catalogue_balance/route.json) · [Finite implication](catalogue_balance/Reading.lean)
 
 [On the 224 recorded stations](enclosure/transport/transfer/quiet/README.md), two preparation exchanges enable a simulated transfer of the lower at 1553752664 to 1553752691. Three positive stocks also change places. The transfer adds no radiation. Two spectator choices move its field cost from zero to −1/9. [A local return](enclosure/transport/transfer/relay/README.md) at the sender gives the predicted one-radian phase after 27 free counts, even when the sender is empty on delivery. A common price of the lower cancels.
@@ -50,17 +211,55 @@
 
 [Can light weigh the single?](light_balance/README.md) On a three-face apparatus, two changes in light frequency predict a delivery cost of 1/28 of a field energy unit. A separate calculation agrees. The original double gives the same readings. The light can gain energy even as the charge goes uphill, so a recoil balance must include the work of the pulses.
 
+On the charged weak doublet, [two orders of the same half turns](dressed_charge/WEAK_TURN.md) give opposite amplitudes when the observer separates the two fast references. Ordinary port permutations give equal amplitudes.
+
+The [one-cell field test](dressed_charge/ORBITAL_FIELD.md) distinguishes two weak preparations at the same price. The [added response to a push](dressed_charge/WEAK_RECOIL.md) depends on the second angular sign at every nonzero weighting of the two kinds of stock along the receiving axis.
+
+With a [weak singlet in the receiver](dressed_charge/WEAK_ORBITAL.md), the same delivery gives a weak doublet and the two angular signs. A [filled arm with alternating supports](dressed_charge/WEAK_BLANK.md) cannot provide a stationary singlet. A [cyclic work test](dressed_charge/ORBITAL_WORK.md) rules out a passive ground preparation on the two original lines.
+
+With [both chambers open](dressed_charge/ORBITAL_PASSAGE.md), A receives a joint signal from B without a programmed return. Equalizing two electric prices cuts the number of accessible components from eight to at most four. The work of opposite pulses rules out a common free recoil reading on the lower line.
+
+The [local current meter](dressed_charge/ORBITAL_CURRENT.md) on the same two lines separates their angular responses. In the hemisphere test all the push work goes to other lines. The retained charged signal has no change of motion.
+
+With [one upper already at B](dressed_charge/ORBITAL_BALANCE.md), ordinary internal exchange gives two stationary prices with the slow spin probabilities. The entire two-stock transfer preserves the orientation. The lower alone loses part of it.
+
+With [all 15 light contacts open](dressed_charge/OPEN_RECOIL.md), B's charge counts resolve a change of exchange sign at fixed total load. A neutral neighbour can mimic a change of cargo. Moving a separately identified reference removes that ambiguity. The initial inertia agrees for a lower and a double.
+
+The [passive light test](dressed_charge/PASSIVE_LIGHT.md) includes every outgoing population on those two light spacings. With the chamber initially on its ground line, none of the six directed deliveries balances the energy without another source or sink of work.
+
 [Can a phase comparison weigh the single?](coherent_reference/README.md) After a neutral partner reading, the calculated positive rate changes from ¾ to ¼ when the receiver reverses its pulses. A common energy per load cancels even with coherent inputs. A second contact at the same source rules out extending the weak charge reflection to every local stock.
 
 [Which energy comparisons survive the controls?](catalogue_balance/CHECKS.md) The two local clocks agree on matched waits. Reversing a field around six observers changes the work needed to push the same charge. Selecting the lowest guide line removes the sign reversal. Using a known energy increment to calibrate that line gives a speed limit below the measured response. [Reproduce the test](catalogue_balance/CIRCULATION.md)
 
 [Split before delivery or after return](catalogue_balance/SUPPLIER.md). The receiver distinguishes the negative single from the original double while the entire measured field history agrees. This cancels the electric part of the comparison. The source still needs an independent energy reading against an empty receiver with the same neutral partner.
 
+With [two neutral markers at C](dressed_charge/MARKER_TURN.md), a stationary negative charge at B gives a turn sign and an energy increment of 0.3723 to 0.3746 exchange units above a return to A. This requires an added contact. The neutral control gives the same increment.
+
+The [vacant receiver and twelve donor settings](dressed_charge/STOCK_BALANCE.md) measure the first addition relative to the average donor price. The neutral control gives the same reading and halving the load contact halves it. A [finite proof](dressed_charge/StockBalance.lean) isolates the one common price that all these transfers leave undetermined.
+
+The [turn test on the retained lower](dressed_charge/GATEWAY_TURNS.md) gives the slow spin probabilities under controlled exchanges. Its position record rules out a passive permutation of ports for the same operation. The link to the observers’ own rotations remains open.
+
+The [two forming cells](dressed_charge/GATEWAY_PAIR.md) retain a stationary lower at all five negative gateways when their independently read electric prices are compensated. Separated clocks measure twice the single energy. Close pairs give less. The line moves when the apparatus gain changes. The [order comparison](dressed_charge/SUPPLIER_ECHO.md) identifies which other clock readings would price a lower above vacancy. [Recoil moments](dressed_charge/MOMENT_BALANCE.md) offer an independent test and exclude the measured three-site pulse interpretation.
+
+On a [four-site comparison](dressed_charge/CHARGE_SPECTRUM.md) the two stocks have identical motion too. Their single readings predict all six antisymmetric pair lines and currents at both contact strengths. Returning to the three-site lead, [recoil with all lines retained](dressed_charge/PACKET_METER.md) excludes a common translation of a free mixture even if each pulse has an unknown momentum response.
+
 [Recoil on this same Level 202 lead](catalogue_balance/IMPULSE.md) gives a third gain of 0.32258 exchange units where a sharp, free recoil fit to the first two gives 0.33103. The third through fifth settings fail the equal-impulse test even for an arbitrary fixed mixture of starting momenta. [The guide current](catalogue_balance/LINES.md) connects different energy lines.
 
 [Can observers reconstruct this route?](catalogue_balance/LISTENERS.md) Three pairs predict a fourth electric change exactly. The [catalogue rest-term test on this same charge](catalogue_balance/README.md#does-the-catalogues-field-test-weigh-this-charge) gives zero extra term in the free field equation. The matter energy is undetermined. An unsplit double produces the same free field readings as the lower on this route. [Eleven separate cases](catalogue_balance/CROSSCHECK.md) check the prediction at another receiver against the archive.
 
 [Can a different momentum calibration recover the rest energy?](dressed_charge/VELOCITY.md) On the separate Level 4 guide, the stronger of two impulses raises the measured kinetic increment and reduces the speed. No choice of momentum or common signal speed puts those two measurements of the branch on one positive relativistic shell. The measured small-push coefficient is an inertia of this prepared guide.
+
+On [replicas of the guarded return](dressed_charge/GUARDED_SCALE.md), terminal positions and a separate energy clock give a directional inertia of 1.74318 to 1.74344 in route units. Two separated releases give twice that response mass. Two charges on one route move one vacancy and give four times that mass. The work and speeds of the guided single fail a common free relativistic interpretation even with the limiting speed left free.
+
+Open a third contact to [test exchange on the same pair](dressed_charge/NEUTRAL_EXCHANGE.md). The bare pair reaches a receiver combination forbidden in the antisymmetric comparison. Adding one mobile upper gives a clock-selected line with an exchange minus. Recording where the upper sits removes that definite sign without altering either negative position.
+
+On footprint 79044096602096 with [all six Level 202 links open](dressed_charge/LOOP_SCALE.md) each source label reaches the same lowest line. Its response to a circuit phase changes when one backing colour changes place with the parked upper. The neutral control gives unit inertia in the loop calibration.
+
+Three Level 202 links give a [charged to neutral impulse mass ratio](dressed_charge/REGISTERED_INERTIA.md) between 1.01154 and 1.01167 with the field modes in their vacuum and unity with the original translations. [Two field readings](dressed_charge/TAG_RECOVERY.md) allow the owners to restore a cycle label through 36 comparisons. On the separate Level 4 guide the [speeds and gains](dressed_charge/SPEED_SHELL.md) exclude a common free relativistic mass, while the [joint translation readings](dressed_charge/PAIR_TRANSLATION.md) resolve the electric and end contributions.
+
+On Level 202 footprint 79044096602096 the [registered cycle labels](../row_11/echo/registration/README.md) have the same [passive energy spectrum](dressed_charge/LABEL_CLOCK.md) within each station. [Joint current and label readings](dressed_charge/LABEL_RECOIL.md) agree across all three tags on direct delivery. An extra cycle on one arm separates the currents. The route chooses their order, leaving the electron assignment open.
+
+After a [finite collision](dressed_charge/PULSE_RECOIL.md) of the strict partners from 2661 and 2663 on Level 4 replicas, the charged gain agrees with the neutral loss only after accounting for the remaining contact energy. The [same-packet impulse test](dressed_charge/PULSE_IMPULSE.md) gives different signed responses for packets with a common band gap. The measured electric supports account for that gap. On [two Level 202 births](dressed_charge/FACE_RECOIL.md), the primary contact transfers zero charge even though the field can carry a signal between the apertures on matched replicas.
 
 Identify the same excitation in the records of the preparation and receiver. A calibrated change of velocity after a known impulse weighs its directional inertia. A rest mass requires the total energy of that excitation at zero total momentum relative to a weighed reference, or a separately established relation between energy and momentum. A stationary stressed region also contributes through its stresses. At observer 228 a signed impulse predicts motion. The same tag has different inertia at two widths. A single relativistic dispersion for momentum proportional to the phase imprint fails a held energy reading. These are Level 4 simulations. The Level 202 catalogue leaves the whole rest energy unmeasured. [One kick](../row_26/vacuum_release/recoil_mass/README.md) · [The third energy](../row_26/vacuum_release/kinetic_shell/README.md) · [A stressed source](../row_26/tagged_mass_response/boost_weighing/README.md)
 

@@ -11,7 +11,6 @@ from . import read as r
 UNIT = r.UNIT
 
 
-@pytest.mark.xfail(strict=False, reason="eigh axes in a degenerate eigenspace depend on the LAPACK build; the receipt is reproduced on the authors' machines")
 def test_receipt_and_terminal_message():
     data = r.record()
     assert data == json.loads((r.HERE / "record.json").read_bytes())
@@ -40,6 +39,21 @@ def test_receipt_and_terminal_message():
                 atol=1e-10,
                 rtol=0,
             )
+
+
+def test_equal_filters_keep_the_declared_colour_frame():
+    for angle, w in [(2 * pi / 3, 3 / 8), (pi / 3, 1 / 8)]:
+        kept, _ = r.visit(r.START, angle)
+        for g, weight, z in [
+            (r.START, w, [(1 - w) / 2, -(1 - w) / 2]),
+            (kept, 1 / 2, [(1 - 2 * w) / 4, -1 / 4]),
+        ]:
+            direct = r.fixed_fraction(g, weight, UNIT)
+            swapped = r.fixed_fraction(g, weight, r.ball.X)
+            assert [loss["v"] for loss in direct["losses"]] == [[0, 0, t] for t in z]
+            assert swapped["losses"] == direct["losses"][::-1]
+            for key in ("end", "both_lost_and_odd", "squared_local"):
+                assert direct[key] == swapped[key]
 
 
 def test_exchange_and_balance_without_analyser():

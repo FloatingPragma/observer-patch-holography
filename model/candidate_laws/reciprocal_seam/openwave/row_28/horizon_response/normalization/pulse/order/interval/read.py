@@ -169,6 +169,13 @@ def arrival(outward, back, var, wait=0, block=False):
     return None
 
 
+def contrast(response, var, mu):
+    """Live minus blank for the two opposite-setting differences."""
+    scale = 3 * response * exp(-2 * var / 729)
+    # 1 - cos(2 mu/27) loses the smaller quadrature at weak drive.
+    return scale * 2 * sin(mu / 27) ** 2, scale * sin(2 * mu / 27)
+
+
 def measure(row, c, setup):
     j = row["edge"]
     var = row["variance"]
@@ -188,9 +195,8 @@ def measure(row, c, setup):
     for k, name in enumerate(("plain", "quarter")):
         assert abs(readings[k] - row[name]["live"]["balance"]) < 1e-12
     z = (start - np.roll(start, 2)) - (base - np.roll(base, 2))
-    assert (
-        abs(z[1] - 3 * float(back[b]) * exp(-2 * var / 729) * sin(2 * mu / 27)) < 1e-14
-    )
+    stable = contrast(float(back[b]), var, mu)
+    np.testing.assert_allclose(z[:2], stable, atol=1e-14, rtol=0)
     assert abs(z[1]) > ETA + 8 * EPS
     watch = []
     # Calibrate using the first independent 71 impulse, no marker transport.
@@ -211,7 +217,7 @@ def measure(row, c, setup):
         watch=watch,
         live=list(map(f, start)),
         blank=list(map(f, base)),
-        contrast=list(map(f, z[:2])),
+        contrast=list(map(f, stable)),
         decoded=list(map(f, readings)),
         conditional_error=f(uncertainty(start)),
         logs=[f(-log(q)) for q in readings[:2]],
