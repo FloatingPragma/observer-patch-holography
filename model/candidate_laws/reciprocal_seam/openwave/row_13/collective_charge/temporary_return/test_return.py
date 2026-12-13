@@ -4,6 +4,7 @@ from copy import deepcopy
 from fractions import Fraction as F
 from hashlib import sha256
 import json
+from math import copysign
 
 import numpy as np
 import pytest
@@ -175,3 +176,83 @@ def test_changed_chart_with_refreshed_case_digest(result, independent, monkeypat
     verify.verify(counterfeit, changed)
     with pytest.raises(ValueError, match="Independent census differs"):
         verify.verify(counterfeit, independent)
+
+
+def test_receipt_allows_last_decimal_chronology_variation(result):
+    replay = deepcopy(result)
+    chronology = replay["chronology"]
+    witness = chronology["raw"]["41,61,130,131,133"]
+    controls = chronology["controls"]
+    samples = [
+        chronology["reference"]["133"]["eight"][0]["means"],
+        witness["products"]["nine"][0]["means"],
+        witness["gates"][0]["outward"],
+        witness["z"][0],
+        witness["reference_z"][0],
+        witness["ratios"][0],
+        witness["contrasts"],
+        witness["angles"],
+        controls["mixture"]["raw"]["eight"][0]["means"],
+        controls["mixture"]["ratio"][0],
+        controls["mixture"]["contrast_loss"],
+        controls["omitted_return"]["boundary_sums"],
+        controls["omitted_return"]["raw"]["nine"][0]["means"],
+        controls["setting_aware"]["fixed"][0],
+        controls["setting_aware"]["disclosed"][0],
+    ]
+    for array in samples:
+        array[0] = round(array[0] - 2e-12, 12)
+    measure.check_receipt(measure.encode(replay), measure.encode(result))
+
+
+def test_receipt_normalizes_signed_zero(result):
+    replay = deepcopy(result)
+    ratio = replay["chronology"]["controls"]["mixture"]["ratio"][0]
+    assert ratio[1] == 0.0
+    ratio[1] = -copysign(0.0, ratio[1])
+    assert measure.encode(replay) != measure.encode(result)
+    measure.check_receipt(measure.encode(replay), measure.encode(result))
+    assert copysign(1, measure.rounded([-1e-14])[0]) == 1
+
+
+def test_receipt_rejects_excessive_drift(result):
+    replay = deepcopy(result)
+    ratio = replay["chronology"]["controls"]["mixture"]["ratio"][0]
+    ratio[0] = round(ratio[0] + 3e-12, 12)
+    with pytest.raises(ValueError, match=r"chronology\.controls\.mixture\.ratio\.0\.0"):
+        measure.check_receipt(measure.encode(replay), measure.encode(result))
+
+
+def test_receipt_requires_exact_metadata_and_bounds(result):
+    changes = [
+        (("census", "count"), 69167),
+        (("census", "zero_cases", "131", 0, 0), 42),
+        (("census", "extrema", "133", "min"), "2/29160"),
+        (("census", "ordered_sha256"), "0"*64),
+        (("contract", "law"), "Reciprocal Seam v4"),
+        (("chronology", "cases"), 200.0),
+        (("chronology", "both_orders"), 1),
+        (("chronology", "raw", "41,61,130,131,133", "gates", 0, "accepted"), False),
+        (("chronology", "reference", "133", "eight", 0, "mask", 0), 1),
+        (("chronology", "max_ratio_error_upper"), 2e-12),
+        (("precision", "budgets", "nine", "schedule", "133", "sufficient_mean_error"),
+         result["precision"]["budgets"]["nine"]["schedule"]["133"]["sufficient_mean_error"] + 1e-12),
+    ]
+    for path, replacement in changes:
+        replay = deepcopy(result)
+        node = replay
+        for key in path[:-1]:
+            node = node[key]
+        assert measure.encode(node[path[-1]]) != measure.encode(replacement), path
+        node[path[-1]] = replacement
+        with pytest.raises(ValueError, match=r"receipt drifted at"):
+            measure.check_receipt(measure.encode(replay), measure.encode(result))
+
+
+def test_receipt_rejects_non_finite_measurements():
+    template = '{"chronology":{"controls":{"mixture":{"ratio":[[1.0,%s]]}}}}'
+    for token in ("NaN", "Infinity", "-Infinity", "1e309"):
+        with pytest.raises(ValueError, match="Non-finite"):
+            measure.check_receipt(template % "0.0", template % token)
+    with pytest.raises(ValueError, match="Non-finite"):
+        measure.rounded([float("nan")])
