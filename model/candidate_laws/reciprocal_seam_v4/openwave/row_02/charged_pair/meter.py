@@ -48,6 +48,14 @@ def phase(rows):
     return iv.mpf([x-r, x+r])
 
 
+def binding(clock, mesh):
+    """Price of the lowest separated reports above the prepared pair, on this arc."""
+    gap = -phase(clock[:2])
+    if gap.a <= 0:
+        raise ValueError("No resolved positive separation cost")
+    return [float(gap.a)-2*pi/mesh-1e-10, float(gap.b)]
+
+
 def velocity(record):
     a, b = record["right"]
     return 5*(probability(b)-probability(a))

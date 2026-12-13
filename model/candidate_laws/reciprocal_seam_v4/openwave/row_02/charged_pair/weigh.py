@@ -10,6 +10,7 @@ from . import guide, meter, modes
 from .guide import CELLS, DISTANT, N, X, Guide
 
 OFFSETS = (0, -1, 1, -4, 4, -8, 8, -20, 20)
+MESH = 4096
 
 
 def ports(a, b):
@@ -53,13 +54,19 @@ def unfiltered(device, f):
     return results
 
 
-def branch(device, v, standard, zero):
-    """The flight uses the archived matchings. The clock compares two upper addresses."""
-    q = [v, device.release(v), device.release(v, 2)]
+def clocks(q, standard):
     clock = []
     for a, b in zip(q, standard, strict=True):
         assert max(abs(a[X, DISTANT]), abs(b[X, X+1])) < 1e-12
         clock.append(ports(a[X, X+1], b[X, DISTANT]))
+    return clock
+
+
+def branch(device, v, standard, zero, separated):
+    """The flight uses the archived matchings. The clock compares two upper addresses."""
+    q = [v, device.release(v), device.release(v, 2)]
+    clock = clocks(q, standard)
+    edge = clocks(q, separated)
     z0 = meter.fringe(clock[0])[0]
     z1 = meter.fringe(clock[1])[0]
     angle = float(-np.angle(z1/z0))
@@ -73,7 +80,7 @@ def branch(device, v, standard, zero):
         scores.append(float(CELLS*np.sum(abs(a[central][dist <= 7])**2)))
     return dict(
         clock=clock, right=right, relative_phase=angle, current=CELLS*(right[1]-right[0]),
-        central_seven=scores,
+        central_seven=scores, edge_clock=edge, separation_cost=meter.binding(edge, MESH),
         adjacent=float(CELLS*sum(abs(v[x, x+j])**2 for x in (X, X+1) for j in (-1, 1))),
         odd_at_source=float(abs(v[X, X+1]-v[X+1, X])**2/2),
         central_counts=[float(np.sum(abs(a[central])**2)) for a in q],
@@ -109,9 +116,12 @@ def experiment(chart, graph, f):
         pair = list(modes.candidates(f, k))
         if setting == 0:
             late = follow(device, f, pair)
-        branches = [branch(device, v, standard, zero) for v in pair]
-        panels.append(dict(milliradians=setting, branches=branches,
-                           separated_angles=modes.continuum(f, k)))
+        free, index, angle = modes.edge_reference(f, k, MESH)
+        separated = [free, device.release(free), device.release(free, 2)]
+        branches = [branch(device, v, standard, zero, separated) for v in pair]
+        panels.append(dict(milliradians=setting, branches=branches, grid=MESH,
+                           lower_index=index, grid_minimum=angle,
+                           separated_angles=modes.continuum(f, k, MESH)))
     return dict(field=f, **boundary, reference_angle=zero, unfiltered=unfiltered(device, f),
                 prepared=late, panels=panels, reading=meter.report(panels))
 

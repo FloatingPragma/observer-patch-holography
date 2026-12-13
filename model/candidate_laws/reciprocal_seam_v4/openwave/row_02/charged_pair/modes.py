@@ -78,6 +78,36 @@ def reference(f):
     return v, float(-np.angle(values[j]))
 
 
+def edge_reference(f, k, mesh=4096):
+    """Prepare a separated pair with the same total translation phase."""
+    lower, upper = blocks(increment(f))
+
+    def waves(turn, q):
+        odd = np.broadcast_to(turn, (mesh, 2, 2)).copy()
+        odd[:, 0, 1] *= np.exp(-1j*q)
+        odd[:, 1, 0] *= np.exp(1j*q)
+        values, columns = np.linalg.eig(odd @ turn)
+        # Complementary low and high frequencies lie in [0, 2 pi).
+        angles = (-np.angle(values)+1e-10) % (2*pi)-1e-10
+        idx = angles.argmin(axis=1)
+        return angles[np.arange(mesh), idx], columns[np.arange(mesh), :, idx]
+
+    q = np.arange(mesh)*(2*pi/mesh)
+    a, left = waves(lower, q)
+    b, right = waves(upper, k-q)
+    price = a+b
+    # Select the first minimum within numerical resolution, preserving ties.
+    j = int(np.flatnonzero(price <= min(price)+1e-11)[0])
+    x = np.array(WINDOW)
+    y = x + DISTANT-X
+    u = left[j, x % 2]*np.exp(1j*q[j]*((x-X)//2))
+    w = right[j, y % 2]*np.exp(1j*(k-q[j])*((y-DISTANT)//2))
+    v = np.zeros((N, N), complex)
+    v[np.ix_(x, y)] = np.outer(u, w)/CELLS
+    v *= np.exp(-1j*np.angle(v[X, DISTANT]))
+    return v, j, float(price[j])
+
+
 def continuum(f, k, mesh=4096):
     """Enclose all separated L and U angles at fixed total cell phase."""
     d = increment(f)

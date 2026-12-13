@@ -143,6 +143,28 @@ def test_native_clock_with_stock_price_and_half_exchange_controls():
         assert np.sum(abs(difference))/2 > .1
 
 
+def test_same_momentum_separation_clock_and_shifted_reference():
+    for run in DATA["backgrounds"]:
+        for row in run["panels"]:
+            step = 2*pi/row["grid"]
+            # Diagonalizing the single L and U blocks agrees with the trace envelope.
+            assert abs(row["grid_minimum"] - row["separated_angles"][0] - step) < 2e-10
+            for b in row["branches"]:
+                obs = b["edge_clock"]
+                lo, hi = meter.binding(obs, row["grid"])
+                assert lo > .07
+                ref = row["grid_minimum"]-run["reference_angle"]
+                for joint, baseline in zip((obs[:2], obs[1:]),
+                                            (b["clock"][:2], b["clock"][1:]), strict=True):
+                    gap = -np.mean(meter.bounds(meter.phase(joint)))
+                    assert lo < gap < hi
+                    assert abs(gap+np.mean(meter.bounds(meter.phase(baseline)))-ref) < 1e-10
+                # A surviving label removes the cross term at either quadrature.
+                copied = [[(p+m)/2]*2 for p, m in obs[0]]
+                with pytest.raises(ValueError):
+                    meter.binding([copied, obs[1]], row["grid"])
+
+
 def test_detector_requires_resolved_interference_and_independent_launches():
     with pytest.raises(ValueError):
         meter.fringe([[.1, .1]]*2)

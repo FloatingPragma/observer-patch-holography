@@ -206,6 +206,40 @@ angle zero. This argument concerns the repeated interior at the
 tested momenta. The residual and band margins are numerical checks
 using double precision. They give no lifetime on the finite path.
 
+## Compare directly with separated reports at the same K
+
+The first clock uses a common zero-phase launch on the reference
+arm. Now set the total cell phase of that arm to K. At each of the
+4,096 grid points diagonalize the separate L and U two-site sweeps.
+For each walker the odd layer has the same diagonal as the even
+layer. Multiply its upper right and lower left entries by exp(−iq)
+and exp(iq) for L, using K−q for U. Take the two low branches. Keep
+the first minimum within 10⁻¹¹. The [launch](modes.py) repeats each
+single over five cells with the selected phase. The aperture around
+194 fits all predecessors through two sweeps. The detector at 4926
+again compares the two upper addresses. It uses no predicted
+frequency in the [inversion](meter.py).
+
+The negative of the new relative phase is the price difference
+between that separated comparison and the compact signal. Subtract
+the grid margin from its lower endpoint to bound the difference to
+the continuous minimum on this branch. All nine settings for each
+signal on both backgrounds have a lower endpoint above .07. The
+stationary comparisons give the following bounds in radians per sweep.
+
+| f | First signal | Second signal |
+| ---: | ---: | ---: |
+| −1 | .12981 to .13135 | .10690 to .10844 |
+| 0 | .15198 to .15352 | .08455 to .08609 |
+
+Repeating from count 5 to 10 checks the same readings. Subtracting
+the two clock readings for a given signal recovers the predicted
+difference of the reference phases. This separation comparison
+retains the same inventory and compares a specific continuation of
+the phases. A sweep alone cannot exclude extra whole turns or
+establish an ordinary energy that is conserved when the contacts
+switch.
+
 ## What the actual source produces
 
 On fresh copies omit the terminal conversion and count every pair
