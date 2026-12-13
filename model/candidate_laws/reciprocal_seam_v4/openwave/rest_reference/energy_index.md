@@ -4,6 +4,22 @@ Pick an entry in the [v4 catalogue](https://ldc.floatingpragma.ai/catalogue.html
 
 [Entry data](energy_index.bin) · [Addresses, bounds and units](energy_index.json) · [Reader](energy_index.py) · [Rebuild](energy_build.py) · [Checks](test_energy_index.py) · [Contact coverage](contact_refine.md) · [OpenWave 02](../row_02/README.md)
 
+## Two different measurements on a three-home release
+
+For **all 164,592 eligible issuers**, the reader now joins both gate settings to the [duration and phase experiment](../consensus/lapse.md). Each result describes the whole isolated launch. The same twelve panels serve all issuers with the corresponding preparation. Keep the two settings separate.
+
+| What to read under `two_link` | Meaning | Issuer 1442341204 with gate 0 |
+|---|---|---:|
+| `conserved_duration_excess_interval` | Mean response to lengthening the two visits together above its own lowest response | [1.585235, 1.585715] |
+| `minimum_mean_interval` | Smallest possible mean excitation among constant generators repeating the sweep | [1.591102, 1.591161] |
+| `sweep_generator_distance_lower` | Lower bound on the operator difference between the duration response per sweep and every such generator, allowing a common shift | >.12857 |
+| `return_probability.lower_home_count_2` | Lower back at the starting home after one sweep | .250302 ± .001984 |
+| `return_probability.full_arrangement_count_18` | All three labels back after nine sweeps | .355863 ± .012088 |
+
+The first three rows use radians per two matched continuing counts. The last two are probabilities. These predictions assume calibrated visits. The radii allow for filtering and simulated sampling. The two 99% sampling budgets give at least 98% simultaneous coverage under the model. Changing this issuer's gate to −1 gives .387791 for the last probability. A clock using only the conserved duration response would give .310852 for the first return at gate 0, outside the separate measurement. The missing phase comes from the calibrated contacts.
+
+The [reader](energy_index.py) checks the release manifest, digest of this index, issuer counts, panel order and preceding bounds against [the duration receipt](../consensus/lapse.json) before joining. The binary layout stays unchanged. Neither relative interval is a lower or upper bound on an individual rest mass.
+
 ## Look up a reading
 
 Run from the research root. Entry numbers start at one, as on the Collider. The six prepared releases use internal keys `release/0` through `release/5`. Shape identifiers start at one. An issuer is a native offset. The number on a footprint in an earlier cut is a different address.

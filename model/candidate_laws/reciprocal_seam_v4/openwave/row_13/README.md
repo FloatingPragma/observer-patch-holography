@@ -2,6 +2,8 @@
 
 **Registered v4 · Partial locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-13)
 
+**[Can a conserved energy threshold separate every split?](first_gap.md#could-a-conserved-price-completely-separate-the-splits)** At count 12 every original signed launch has a higher split probability above 23 per million under the stated accuracy. Every conserved price covering the six launches has some support among those splits. Different mean prices and subsequent reassembly remain possible.
+
 **[A separation comparison on two neutral uppers](../transfer/pair_floor.md)** finds a gap to independent propagation at matched nonzero momentum. The gap vanishes at zero speed on the tested branch. The [energy bounds on the signed ten](../row_15/mean_floor.md) include the whole preparation. Which portions belong to the composite and to separated products remains open.
 
 **[What survives when earlier splits are rejected individually?](veto.md)** At every fourth count through 128 a fixed receiver recovers the launch and the stop on 600 per million simulated trials while rejecting each central minimum-price determinant split. [Recording each triple's charge](triple_charge.md) is possible on a different receiver through count 64. The [full price comparison](floor_space.md) includes additional gaps. [A neutral upper can mimic a vacancy](electric_twin.md) on every electric reading. The [wider release test](extended_veto.md) covers that alternative. Neither these returns nor an instantaneous price measures the cost of escape.

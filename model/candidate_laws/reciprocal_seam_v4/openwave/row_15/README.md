@@ -2,6 +2,8 @@
 
 **Registered v4 · Open locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-15)
 
+**[A conserved reading and a clock give different answers](../consensus/lapse.md)** on all twelve three-home panels. A [third visit](../consensus/orbit_phase.md) makes the cyclic phase measurable. On the signed ten, [a bound on the widths](../row_13/first_gap.md#could-a-conserved-price-completely-separate-the-splits) restricts a possible mean price gap. A [split beat](../row_02/split_clock.md) measures a relative rate including the apparatus.
+
 **[How much excitation is necessarily present?](mean_floor.md)** The twenty calibrated returns bound the mean energy above the bottom of any common sweep generator. Every coherent launch in the tested span of 22 inputs carries at least 2.627 radians per four counts. This includes the mobile companion and the energy of localization. It cannot order the two masses.
 
 **[Let both alternatives move](free_beat.md)** on the same twelve holders. The first neutral-versus-positive phase has a definite sign when all minority amplitudes match. Matching only their probabilities permits a reversal. For any pair from the 22 prepared launch and fragment directions, less than 5.7% of the relative frequency weight fits in any .02-radian interval per sweep. A [twenty-sweep phase measurement](phase_price.md) has limited power even if its frequency band is chosen after calibration. These comparisons include the mobile companion and leave the individual rest energies open.
