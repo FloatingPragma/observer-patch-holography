@@ -1,6 +1,6 @@
 # Row 02 · What could an observer use as a rest energy?
 
-**[Five charge frequencies price the same launch twice](../rest_reference/paired_excess.md)** on all twelve settings. The sweep excess is higher in ten settings and lower in two. Both lose the common price per conserved stock. [The two-port bound](../row_15/packet_width.md) also excludes one sharp line for each tested six-input packet on the separate twelve-holder guide.
+**[Five charge frequencies price the same launch twice](../rest_reference/paired_excess.md)** on all twelve settings. The sweep excess is higher in ten settings and lower in two. [Two local tests](../rest_reference/stock_gradient.md) detect every relative price direction on three holders. A common price per conserved stock cancels. [The two-port bound](../row_15/packet_width.md) also excludes one sharp line for each tested six-input packet on the separate twelve-holder guide.
 
 **[The clock discrepancy persists even at zero mean switch work](../rest_reference/switch_action.md)** on one of the twelve three-holder settings. Position frequencies predict both work and the measured transition. The [same panel comparison](../rest_reference/energy_index.md) is available by issuer.
 

@@ -90,7 +90,7 @@ def prepare(data, launch, prices=None):
     return frame, single, low, float(p[0])
 
 
-def half(n, start):
+def half(n, start, *, return_sweep=False):
     """Isolated determinant with n−4 neutral ranks and the original waits."""
     forms = []
     for colours in combinations(range(n), 3):
@@ -133,6 +133,8 @@ def half(n, start):
         static = static + h
         visited = visited + u.conj().T @ (h @ u)
         u = gate @ u
+    if return_sweep:
+        return static, visited, u
     return static, visited
 
 

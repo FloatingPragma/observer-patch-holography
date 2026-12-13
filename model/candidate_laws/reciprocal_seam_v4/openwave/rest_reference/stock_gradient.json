@@ -1,0 +1,657 @@
+{
+  "manifest_sha256": "da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07",
+  "run": "level202-r13952",
+  "release": "20261203-electric-seams-v1",
+  "charge_lift_sha256": "3fd53fb8be27d68461a4b82e9aeef67398780237b52510c4db11804e5c5417d6",
+  "panels": {
+    "panel_00": {
+      "setting": {
+        "charge_A": -3,
+        "write_AH": -3,
+        "birth_first": false,
+        "gate_reference": 0
+      },
+      "visits": [
+        {
+          "leaf": 2,
+          "controls": {
+            "registered": {
+              "transfer": 0.5000000000000001,
+              "odd": 0.5000000000000001,
+              "gradient": -3.487868498008631e-16
+            },
+            "common": {
+              "transfer": 0.5000000000000002,
+              "odd": 0.5000000000000001,
+              "gradient": -3.4878684980086303e-16
+            },
+            "signed": {
+              "transfer": 0.48922140598452213,
+              "odd": 0.6557240100576073,
+              "gradient": -0.49999999999999994
+            }
+          }
+        },
+        {
+          "leaf": 1,
+          "controls": {
+            "registered": {
+              "transfer": 0.5000000000000001,
+              "odd": 0.4999999999999999,
+              "gradient": 3.487868498008631e-16
+            },
+            "common": {
+              "transfer": 0.5000000000000001,
+              "odd": 0.4999999999999999,
+              "gradient": 3.487868498008631e-16
+            },
+            "signed": {
+              "transfer": 0.4892214059845226,
+              "odd": 0.3442759899423926,
+              "gradient": 0.49999999999999983
+            }
+          }
+        }
+      ],
+      "parity_sums": [
+        3.6415926535897976,
+        6.783185307179588
+      ]
+    },
+    "panel_01": {
+      "setting": {
+        "charge_A": -3,
+        "write_AH": -3,
+        "birth_first": false,
+        "gate_reference": -1
+      },
+      "visits": [
+        {
+          "leaf": 2,
+          "controls": {
+            "registered": {
+              "transfer": 0.4999999999999999,
+              "odd": 0.4999999999999999,
+              "gradient": 3.4878684980086327e-16
+            },
+            "common": {
+              "transfer": 0.4999999999999998,
+              "odd": 0.5000000000000001,
+              "gradient": -3.487868498008633e-16
+            },
+            "signed": {
+              "transfer": 0.4892214059845224,
+              "odd": 0.6557240100576078,
+              "gradient": -0.5000000000000014
+            }
+          }
+        },
+        {
+          "leaf": 1,
+          "controls": {
+            "registered": {
+              "transfer": 0.5000000000000001,
+              "odd": 0.5000000000000001,
+              "gradient": -3.487868498008631e-16
+            },
+            "common": {
+              "transfer": 0.4999999999999998,
+              "odd": 0.4999999999999999,
+              "gradient": 3.487868498008633e-16
+            },
+            "signed": {
+              "transfer": 0.48922140598452213,
+              "odd": 0.3442759899423926,
+              "gradient": 0.5000000000000003
+            }
+          }
+        }
+      ],
+      "parity_sums": [
+        3.586037098034237,
+        6.727629751624036
+      ]
+    },
+    "panel_02": {
+      "setting": {
+        "charge_A": 0,
+        "write_AH": 0,
+        "birth_first": false,
+        "gate_reference": 0
+      },
+      "visits": [
+        {
+          "leaf": 2,
+          "controls": {
+            "registered": {
+              "transfer": 0.5000000000000001,
+              "odd": 0.5000000000000001,
+              "gradient": -3.487868498008631e-16
+            },
+            "common": {
+              "transfer": 0.5000000000000002,
+              "odd": 0.5000000000000001,
+              "gradient": -3.4878684980086303e-16
+            },
+            "signed": {
+              "transfer": 0.48922140598452213,
+              "odd": 0.6557240100576073,
+              "gradient": -0.49999999999999994
+            }
+          }
+        },
+        {
+          "leaf": 1,
+          "controls": {
+            "registered": {
+              "transfer": 0.5000000000000001,
+              "odd": 0.4999999999999999,
+              "gradient": 3.487868498008631e-16
+            },
+            "common": {
+              "transfer": 0.5000000000000001,
+              "odd": 0.4999999999999999,
+              "gradient": 3.487868498008631e-16
+            },
+            "signed": {
+              "transfer": 0.4892214059845226,
+              "odd": 0.3442759899423926,
+              "gradient": 0.49999999999999983
+            }
+          }
+        }
+      ],
+      "parity_sums": [
+        3.6415926535897984,
+        6.783185307179588
+      ]
+    },
+    "panel_03": {
+      "setting": {
+        "charge_A": 0,
+        "write_AH": 0,
+        "birth_first": false,
+        "gate_reference": -1
+      },
+      "visits": [
+        {
+          "leaf": 2,
+          "controls": {
+            "registered": {
+              "transfer": 0.4999999999999999,
+              "odd": 0.4999999999999999,
+              "gradient": 3.4878684980086327e-16
+            },
+            "common": {
+              "transfer": 0.4999999999999998,
+              "odd": 0.4999999999999999,
+              "gradient": 3.487868498008633e-16
+            },
+            "signed": {
+              "transfer": 0.4892214059845224,
+              "odd": 0.6557240100576078,
+              "gradient": -0.5000000000000014
+            }
+          }
+        },
+        {
+          "leaf": 1,
+          "controls": {
+            "registered": {
+              "transfer": 0.5000000000000001,
+              "odd": 0.5000000000000001,
+              "gradient": -3.487868498008631e-16
+            },
+            "common": {
+              "transfer": 0.4999999999999998,
+              "odd": 0.4999999999999999,
+              "gradient": 3.487868498008633e-16
+            },
+            "signed": {
+              "transfer": 0.48922140598452213,
+              "odd": 0.3442759899423926,
+              "gradient": 0.5000000000000003
+            }
+          }
+        }
+      ],
+      "parity_sums": [
+        3.586037098034229,
+        6.727629751624034
+      ]
+    },
+    "panel_04": {
+      "setting": {
+        "charge_A": 0,
+        "write_AH": 0,
+        "birth_first": true,
+        "gate_reference": 0
+      },
+      "visits": [
+        {
+          "leaf": 1,
+          "controls": {
+            "registered": {
+              "transfer": 0.5000000000000001,
+              "odd": 0.4999999999999999,
+              "gradient": 3.487868498008631e-16
+            },
+            "common": {
+              "transfer": 0.5000000000000001,
+              "odd": 0.4999999999999999,
+              "gradient": 3.487868498008631e-16
+            },
+            "signed": {
+              "transfer": 0.4892214059845226,
+              "odd": 0.3442759899423926,
+              "gradient": 0.49999999999999983
+            }
+          }
+        },
+        {
+          "leaf": 2,
+          "controls": {
+            "registered": {
+              "transfer": 0.5000000000000001,
+              "odd": 0.5000000000000001,
+              "gradient": -3.487868498008631e-16
+            },
+            "common": {
+              "transfer": 0.5000000000000002,
+              "odd": 0.5000000000000001,
+              "gradient": -3.4878684980086303e-16
+            },
+            "signed": {
+              "transfer": 0.48922140598452213,
+              "odd": 0.6557240100576073,
+              "gradient": -0.49999999999999994
+            }
+          }
+        }
+      ],
+      "parity_sums": [
+        3.641592653589794,
+        6.7831853071795845
+      ]
+    },
+    "panel_05": {
+      "setting": {
+        "charge_A": 0,
+        "write_AH": 0,
+        "birth_first": true,
+        "gate_reference": -1
+      },
+      "visits": [
+        {
+          "leaf": 1,
+          "controls": {
+            "registered": {
+              "transfer": 0.5000000000000001,
+              "odd": 0.5000000000000001,
+              "gradient": -3.487868498008631e-16
+            },
+            "common": {
+              "transfer": 0.4999999999999998,
+              "odd": 0.4999999999999999,
+              "gradient": 3.487868498008633e-16
+            },
+            "signed": {
+              "transfer": 0.48922140598452213,
+              "odd": 0.3442759899423926,
+              "gradient": 0.5000000000000003
+            }
+          }
+        },
+        {
+          "leaf": 2,
+          "controls": {
+            "registered": {
+              "transfer": 0.4999999999999999,
+              "odd": 0.4999999999999999,
+              "gradient": 3.4878684980086327e-16
+            },
+            "common": {
+              "transfer": 0.4999999999999998,
+              "odd": 0.5000000000000001,
+              "gradient": -3.487868498008633e-16
+            },
+            "signed": {
+              "transfer": 0.4892214059845224,
+              "odd": 0.6557240100576078,
+              "gradient": -0.5000000000000014
+            }
+          }
+        }
+      ],
+      "parity_sums": [
+        3.586037098034235,
+        6.727629751624024
+      ]
+    },
+    "panel_06": {
+      "setting": {
+        "charge_A": -3,
+        "write_AH": 0,
+        "birth_first": true,
+        "gate_reference": 0
+      },
+      "visits": [
+        {
+          "leaf": 1,
+          "controls": {
+            "registered": {
+              "transfer": 0.5000000000000001,
+              "odd": 0.5000000000000001,
+              "gradient": -3.487868498008631e-16
+            },
+            "common": {
+              "transfer": 0.4999999999999999,
+              "odd": 0.5000000000000001,
+              "gradient": -3.4878684980086327e-16
+            },
+            "signed": {
+              "transfer": 0.4892214059845224,
+              "odd": 0.3442759899423926,
+              "gradient": 0.5
+            }
+          }
+        },
+        {
+          "leaf": 2,
+          "controls": {
+            "registered": {
+              "transfer": 0.5000000000000001,
+              "odd": 0.5000000000000001,
+              "gradient": -3.487868498008631e-16
+            },
+            "common": {
+              "transfer": 0.4999999999999996,
+              "odd": 0.4999999999999996,
+              "gradient": 1.2207539743030221e-15
+            },
+            "signed": {
+              "transfer": 0.48922140598452224,
+              "odd": 0.655724010057607,
+              "gradient": -0.4999999999999991
+            }
+          }
+        }
+      ],
+      "parity_sums": [
+        3.4749259869231217,
+        6.61651864051292
+      ]
+    },
+    "panel_07": {
+      "setting": {
+        "charge_A": -3,
+        "write_AH": 0,
+        "birth_first": true,
+        "gate_reference": -1
+      },
+      "visits": [
+        {
+          "leaf": 1,
+          "controls": {
+            "registered": {
+              "transfer": 0.4999999999999998,
+              "odd": 0.4999999999999999,
+              "gradient": 3.487868498008633e-16
+            },
+            "common": {
+              "transfer": 0.5000000000000001,
+              "odd": 0.5000000000000001,
+              "gradient": -3.487868498008631e-16
+            },
+            "signed": {
+              "transfer": 0.4892214059845224,
+              "odd": 0.3442759899423926,
+              "gradient": 0.5
+            }
+          }
+        },
+        {
+          "leaf": 2,
+          "controls": {
+            "registered": {
+              "transfer": 0.5000000000000001,
+              "odd": 0.4999999999999999,
+              "gradient": 3.487868498008631e-16
+            },
+            "common": {
+              "transfer": 0.5000000000000001,
+              "odd": 0.5000000000000001,
+              "gradient": -3.487868498008631e-16
+            },
+            "signed": {
+              "transfer": 0.48922140598452224,
+              "odd": 0.6557240100576074,
+              "gradient": -0.5000000000000002
+            }
+          }
+        }
+      ],
+      "parity_sums": [
+        3.419370431367571,
+        6.560963084957358
+      ]
+    },
+    "panel_08": {
+      "setting": {
+        "charge_A": 0,
+        "write_AH": 3,
+        "birth_first": true,
+        "gate_reference": 0
+      },
+      "visits": [
+        {
+          "leaf": 1,
+          "controls": {
+            "registered": {
+              "transfer": 0.5000000000000001,
+              "odd": 0.5000000000000001,
+              "gradient": -3.487868498008631e-16
+            },
+            "common": {
+              "transfer": 0.4999999999999999,
+              "odd": 0.5000000000000001,
+              "gradient": -3.4878684980086327e-16
+            },
+            "signed": {
+              "transfer": 0.4892214059845224,
+              "odd": 0.3442759899423926,
+              "gradient": 0.5
+            }
+          }
+        },
+        {
+          "leaf": 2,
+          "controls": {
+            "registered": {
+              "transfer": 0.5000000000000001,
+              "odd": 0.5000000000000001,
+              "gradient": -3.487868498008631e-16
+            },
+            "common": {
+              "transfer": 0.4999999999999996,
+              "odd": 0.4999999999999996,
+              "gradient": 1.2207539743030221e-15
+            },
+            "signed": {
+              "transfer": 0.48922140598452224,
+              "odd": 0.655724010057607,
+              "gradient": -0.4999999999999991
+            }
+          }
+        }
+      ],
+      "parity_sums": [
+        3.474925986923128,
+        6.61651864051292
+      ]
+    },
+    "panel_09": {
+      "setting": {
+        "charge_A": 0,
+        "write_AH": 3,
+        "birth_first": true,
+        "gate_reference": -1
+      },
+      "visits": [
+        {
+          "leaf": 1,
+          "controls": {
+            "registered": {
+              "transfer": 0.4999999999999998,
+              "odd": 0.4999999999999999,
+              "gradient": 3.487868498008633e-16
+            },
+            "common": {
+              "transfer": 0.5000000000000001,
+              "odd": 0.5000000000000001,
+              "gradient": -3.487868498008631e-16
+            },
+            "signed": {
+              "transfer": 0.4892214059845224,
+              "odd": 0.3442759899423926,
+              "gradient": 0.5
+            }
+          }
+        },
+        {
+          "leaf": 2,
+          "controls": {
+            "registered": {
+              "transfer": 0.5000000000000001,
+              "odd": 0.4999999999999999,
+              "gradient": 3.487868498008631e-16
+            },
+            "common": {
+              "transfer": 0.5000000000000001,
+              "odd": 0.5000000000000001,
+              "gradient": -3.487868498008631e-16
+            },
+            "signed": {
+              "transfer": 0.48922140598452224,
+              "odd": 0.6557240100576074,
+              "gradient": -0.5000000000000002
+            }
+          }
+        }
+      ],
+      "parity_sums": [
+        3.4193704313675646,
+        6.560963084957363
+      ]
+    },
+    "panel_10": {
+      "setting": {
+        "charge_A": -3,
+        "write_AH": -3,
+        "birth_first": true,
+        "gate_reference": 0
+      },
+      "visits": [
+        {
+          "leaf": 1,
+          "controls": {
+            "registered": {
+              "transfer": 0.5000000000000001,
+              "odd": 0.4999999999999999,
+              "gradient": 3.487868498008631e-16
+            },
+            "common": {
+              "transfer": 0.5000000000000001,
+              "odd": 0.4999999999999999,
+              "gradient": 3.487868498008631e-16
+            },
+            "signed": {
+              "transfer": 0.4892214059845226,
+              "odd": 0.3442759899423926,
+              "gradient": 0.49999999999999983
+            }
+          }
+        },
+        {
+          "leaf": 2,
+          "controls": {
+            "registered": {
+              "transfer": 0.5000000000000001,
+              "odd": 0.5000000000000001,
+              "gradient": -3.487868498008631e-16
+            },
+            "common": {
+              "transfer": 0.5000000000000002,
+              "odd": 0.5000000000000001,
+              "gradient": -3.4878684980086303e-16
+            },
+            "signed": {
+              "transfer": 0.48922140598452213,
+              "odd": 0.6557240100576073,
+              "gradient": -0.49999999999999994
+            }
+          }
+        }
+      ],
+      "parity_sums": [
+        3.6415926535897967,
+        6.783185307179588
+      ]
+    },
+    "panel_11": {
+      "setting": {
+        "charge_A": -3,
+        "write_AH": -3,
+        "birth_first": true,
+        "gate_reference": -1
+      },
+      "visits": [
+        {
+          "leaf": 1,
+          "controls": {
+            "registered": {
+              "transfer": 0.5000000000000001,
+              "odd": 0.5000000000000001,
+              "gradient": -3.487868498008631e-16
+            },
+            "common": {
+              "transfer": 0.4999999999999998,
+              "odd": 0.4999999999999999,
+              "gradient": 3.487868498008633e-16
+            },
+            "signed": {
+              "transfer": 0.48922140598452213,
+              "odd": 0.3442759899423926,
+              "gradient": 0.5000000000000003
+            }
+          }
+        },
+        {
+          "leaf": 2,
+          "controls": {
+            "registered": {
+              "transfer": 0.4999999999999999,
+              "odd": 0.4999999999999999,
+              "gradient": 3.4878684980086327e-16
+            },
+            "common": {
+              "transfer": 0.4999999999999998,
+              "odd": 0.5000000000000001,
+              "gradient": -3.487868498008633e-16
+            },
+            "signed": {
+              "transfer": 0.4892214059845224,
+              "odd": 0.6557240100576078,
+              "gradient": -0.5000000000000014
+            }
+          }
+        }
+      ],
+      "parity_sums": [
+        3.5860370980342395,
+        6.727629751624027
+      ]
+    }
+  },
+  "common_price": null
+}
