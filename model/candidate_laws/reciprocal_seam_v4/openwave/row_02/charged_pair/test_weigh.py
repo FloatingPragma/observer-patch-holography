@@ -17,6 +17,19 @@ from . import guide as g, meter, modes, weigh
 DATA = json.loads(Path(weigh.__file__).with_suffix(".json").read_bytes())
 
 
+def test_stored_endpoints_enclose_the_interval():
+    iv = meter.iv
+    for sign in (-1, 1):
+        x = sign*iv.mpf("1.0000000000000000001")
+        lo, hi = json.loads(json.dumps(meter.bounds(x)))
+        assert iv.mpf(lo) <= x.a and iv.mpf(hi) >= x.b
+    assert meter.bounds(iv.mpf([0, 1])) == [0., 1.]
+    for p in (0., .125, .5, 1.):
+        interval = meter.probability(p)
+        assert 0 <= interval.a <= max(0, iv.mpf(p)-meter.EPS)
+        assert min(1, iv.mpf(p)+meter.EPS) <= interval.b <= 1
+
+
 def test_complete_replay_and_measurement_limits():
     check(weigh.read(), DATA)
     assert DATA["electron_rest_energy"] is None

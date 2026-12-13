@@ -61,7 +61,8 @@ def interval(yes):
     b = 2*t/3
     lo = (sqrt(t/2+max(0., q-b))-sqrt(t/2))**2
     hi = (sqrt(t/2+q+b)+sqrt(t/2))**2
-    return iv.mpf([max(0., lo-EPS), min(1., hi+EPS)])
+    band = iv.mpf([lo, hi]) + iv.mpf([-EPS, EPS])
+    return iv.mpf([max(0, band.a), min(1, band.b)])
 
 
 def local(right, out):

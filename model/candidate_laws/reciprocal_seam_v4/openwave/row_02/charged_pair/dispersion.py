@@ -1,7 +1,7 @@
 """Compare a free charge and a compact pair with the same five-count ruler."""
 
 import json
-from math import asin, pi, sqrt
+from math import pi, sqrt
 from pathlib import Path
 
 import numpy as np
@@ -58,7 +58,8 @@ def gradient(values):
     x, y = [5*p-1 for p in values]
     if not x > .9 or not abs(x*x+y*y-1) <= 3*eps:
         raise ValueError("Unresolved spatial phase")
-    return [asin(y-eps), asin(y+eps)]
+    sine = 5*meter.probability(values[1])-1
+    return meter.bounds(meter.iv.atan2(sine, meter.iv.sqrt(1-sine**2)))
 
 
 def angle(cosine):

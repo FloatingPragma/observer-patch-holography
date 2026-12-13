@@ -85,7 +85,7 @@ def interior(ports, wait):
     same, hop = (a+b)/2, (x+y)/2
 
     def box(t):
-        return iv.mpf([t-e, t+e])
+        return iv.mpf(t) + iv.mpf([-e, e])
 
     c, s = box(-hop.real), box(-hop.imag)
     p = iv.sqrt(c**2+s**2)

@@ -213,7 +213,9 @@ probability including launch, alignment and rounding. The right
 probabilities are rounded to ten decimals before fitting. Every
 complex sign has radius 2√2 times the budget. Add the two arcsine
 angle errors when taking a ratio. The current calculations propagate
-intervals. These are ideal simulated probabilities with an explicit
+intervals. The reader rounds interval endpoints outwards where
+necessary to preserve the enclosure when reloading the saved
+numbers as binary64. These are ideal simulated probabilities with an explicit
 accuracy requirement. No such accuracy has been established on
 archived trials. For M binary means, N independent trials per mean
 and joint error probability α, add √(log(2M/α)/(2N)) to any systematic

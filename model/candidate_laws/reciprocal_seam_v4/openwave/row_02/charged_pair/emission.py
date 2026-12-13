@@ -148,7 +148,7 @@ def price(reports):
     unwrapped = long+tau*round((DEGREE*short-long)/tau)
     if abs(unwrapped-DEGREE*short) > DEGREE*radius+late:
         raise ValueError("Incompatible clock stops")
-    return meter.iv.mpf([(unwrapped-late)/DEGREE, (unwrapped+late)/DEGREE])
+    return (meter.iv.mpf(unwrapped) + meter.iv.mpf([-late, late]))/DEGREE
 
 
 def response(blocks, beta, detectors):

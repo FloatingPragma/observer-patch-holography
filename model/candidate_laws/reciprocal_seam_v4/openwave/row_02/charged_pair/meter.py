@@ -1,6 +1,6 @@
 """Read the split at rest and the response to a kick from separate terminal banks."""
 
-from math import asin, atan2, hypot, pi, sqrt
+from math import asin, atan2, hypot, inf, nextafter, pi, sqrt
 
 from mpmath.ctx_iv import MPIntervalContext
 
@@ -11,13 +11,20 @@ iv.dps = 35
 
 
 def bounds(x):
-    return [float(x.a), float(x.b)]
+    """Enclose both endpoints after the receipt is read back as binary64."""
+    lo, hi = float(x.a), float(x.b)
+    if iv.mpf(lo) > x.a:
+        lo = nextafter(lo, -inf)
+    if iv.mpf(hi) < x.b:
+        hi = nextafter(hi, inf)
+    return [lo, hi]
 
 
 def probability(p):
     if not 0 <= p <= 1:
         raise ValueError("Invalid probability")
-    return iv.mpf([max(0., p-EPS), min(1., p+EPS)])
+    band = iv.mpf(p) + iv.mpf([-EPS, EPS])
+    return iv.mpf([max(0, band.a), min(1, band.b)])
 
 
 def fringe(rows):
@@ -45,7 +52,7 @@ def phase(rows):
     r = da+db+1e-12
     if abs(x)+r >= pi:
         raise ValueError("Unresolved turn")
-    return iv.mpf([x-r, x+r])
+    return iv.mpf(x) + iv.mpf([-r, r])
 
 
 def binding(clock, mesh):
@@ -53,7 +60,7 @@ def binding(clock, mesh):
     gap = -phase(clock[:2])
     if gap.a <= 0:
         raise ValueError("No resolved positive separation cost")
-    return [float(gap.a)-2*pi/mesh-1e-10, float(gap.b)]
+    return bounds(gap - iv.mpf([0, (2*iv.pi/mesh + 1e-10).b]))
 
 
 def velocity(record):
