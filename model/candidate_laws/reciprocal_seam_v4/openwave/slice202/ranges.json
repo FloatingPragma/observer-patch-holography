@@ -1,0 +1,573 @@
+{
+  "central": {
+    "receipt_sha256": "f2e8ed75e0f4d2d4a1f8f7c642e890257711da709d4f973a49dcca38e531a7b1",
+    "journal_file_sha256": "1149c7e00e865daa0860f4cf26e9dc2edfe14a392c60ebd287142cba84d4be6a",
+    "raw_origin_rows_sha256": "3878bbc39858ad8f75fcbbe7d0b21a4b0acb0e9a7a820cfc96ee17ff1c00a1ba",
+    "release": "20261203-electric-seams-v1",
+    "seed": 2026120202
+  },
+  "histories_sha256": "493b284ebd8292f2be115a24708e83f70988ed3fd9787c61add325940cb312cd",
+  "exchanges_sha256": "083a520fe8d861fc459fd9793311e7f3465075a9def4af68daca4110abebaab1",
+  "offsets": [
+    1597151118,
+    1597151106,
+    1597151119,
+    1597151113,
+    1565594273,
+    1565594284,
+    1565594275
+  ],
+  "productive_ticks": [
+    13952,
+    13951,
+    13951,
+    13951,
+    10238,
+    10237,
+    10239
+  ],
+  "direct_records": [
+    [
+      0,
+      1,
+      1,
+      1,
+      3728,
+      3727,
+      3729
+    ],
+    [
+      1,
+      0,
+      2,
+      2,
+      3727,
+      3726,
+      3728
+    ],
+    [
+      1,
+      2,
+      0,
+      2,
+      3727,
+      3726,
+      3728
+    ],
+    [
+      1,
+      2,
+      2,
+      0,
+      3727,
+      3726,
+      3728
+    ],
+    [
+      3728,
+      3727,
+      3727,
+      3727,
+      0,
+      1,
+      1
+    ],
+    [
+      3727,
+      3726,
+      3726,
+      3726,
+      1,
+      0,
+      2
+    ],
+    [
+      3729,
+      3728,
+      3728,
+      3728,
+      1,
+      2,
+      0
+    ]
+  ],
+  "record_order": {
+    "events": 86526,
+    "ancestor_pairs": [
+      [
+        97336128,
+        97322176,
+        97322176,
+        97322176,
+        21199816,
+        21199816,
+        21199816
+      ],
+      [
+        97336128,
+        97322176,
+        97308225,
+        97308225,
+        21206328,
+        21206328,
+        21206328
+      ],
+      [
+        97336128,
+        97308225,
+        97322176,
+        97308225,
+        21206328,
+        21206328,
+        21206328
+      ],
+      [
+        97336128,
+        97308225,
+        97308225,
+        97322176,
+        21206328,
+        21206328,
+        21206328
+      ],
+      [
+        52280425,
+        52280425,
+        52280425,
+        52280425,
+        52413441,
+        52403203,
+        52423680
+      ],
+      [
+        52290651,
+        52290651,
+        52290651,
+        52290651,
+        52413441,
+        52403203,
+        52413441
+      ],
+      [
+        52270200,
+        52270200,
+        52270200,
+        52270200,
+        52413441,
+        52392966,
+        52423680
+      ]
+    ],
+    "ordered": 2910648918,
+    "incomparable": 832682157,
+    "three_separate_arms": true
+  },
+  "shared_origins": 152773440,
+  "extra_home": {
+    "origin": 1510014976,
+    "load": 1,
+    "arrivals": [
+      9279,
+      9278,
+      9280,
+      9280,
+      7395,
+      7394,
+      7396
+    ],
+    "ingress": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  "external_origins": 152773433,
+  "joint_range_bounds": [
+    3726,
+    3728
+  ],
+  "direct_exchange": 3728,
+  "earliest_resolution": {
+    "observer_0": null,
+    "observer_0_and_B": null,
+    "all_seven": null
+  },
+  "thirds": [
+    {
+      "same_origin_dependencies": {
+        "observer_0_before_B": 0,
+        "B_before_observer_0": 0,
+        "incomparable": 31543826
+      },
+      "worst_same_tick": {
+        "observer_0": 3728,
+        "other": [
+          2,
+          7454
+        ],
+        "origins": [
+          1565594274,
+          1452827031
+        ],
+        "minimax_ticks": 3726.0
+      },
+      "origins": 31543826,
+      "observer_0_ticks": [
+        2,
+        4651
+      ],
+      "earliest_supplier_multiplicity": [
+        14037874,
+        12441553,
+        5064399
+      ],
+      "reversed_priority_disagreements": 17505952,
+      "ingress_joint": [
+        [
+          20868254,
+          1,
+          0
+        ],
+        [
+          7013542,
+          0,
+          0
+        ],
+        [
+          3662029,
+          0,
+          0
+        ]
+      ],
+      "other_minus_0": [
+        -3726,
+        3726
+      ],
+      "distinct_differences": 3727,
+      "direct_range_bounds": [
+        3726,
+        3728
+      ],
+      "witnesses": {
+        "lower": {
+          "origin": 1451491328,
+          "load": 0,
+          "arrivals": [
+            3425,
+            3424,
+            3426,
+            3424,
+            7151,
+            7150,
+            7152
+          ],
+          "ingress": [
+            0,
+            0,
+            1,
+            2,
+            0,
+            1,
+            0
+          ]
+        },
+        "upper": {
+          "origin": 1565540352,
+          "load": 2,
+          "arrivals": [
+            3232,
+            3231,
+            3231,
+            3231,
+            496,
+            495,
+            497
+          ],
+          "ingress": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        "tie": {
+          "origin": 1451491328,
+          "load": 0,
+          "arrivals": [
+            3425,
+            3424,
+            3426,
+            3424,
+            7151,
+            7150,
+            7152
+          ],
+          "ingress": [
+            0,
+            0,
+            1,
+            2,
+            0,
+            1,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "same_origin_dependencies": {
+        "observer_0_before_B": 0,
+        "B_before_observer_0": 0,
+        "incomparable": 73998974
+      },
+      "worst_same_tick": {
+        "observer_0": 4652,
+        "other": [
+          936,
+          8378
+        ],
+        "origins": [
+          1565852697,
+          1452413467
+        ],
+        "minimax_ticks": 3721.0
+      },
+      "origins": 73998974,
+      "observer_0_ticks": [
+        4652,
+        9302
+      ],
+      "earliest_supplier_multiplicity": [
+        32715092,
+        25835929,
+        15447953
+      ],
+      "reversed_priority_disagreements": 41283882,
+      "ingress_joint": [
+        [
+          45777956,
+          0,
+          0
+        ],
+        [
+          20372597,
+          0,
+          0
+        ],
+        [
+          7848421,
+          0,
+          0
+        ]
+      ],
+      "other_minus_0": [
+        -3716,
+        3726
+      ],
+      "distinct_differences": 3722,
+      "direct_range_bounds": [
+        3726,
+        5588
+      ],
+      "witnesses": {
+        "lower": {
+          "origin": 1444937728,
+          "load": 1,
+          "arrivals": [
+            5475,
+            5474,
+            5476,
+            5474,
+            9201,
+            9200,
+            9202
+          ],
+          "ingress": [
+            0,
+            0,
+            1,
+            2,
+            0,
+            1,
+            0
+          ]
+        },
+        "upper": {
+          "origin": 1565852697,
+          "load": 1,
+          "arrivals": [
+            4652,
+            4651,
+            4651,
+            4651,
+            936,
+            935,
+            937
+          ],
+          "ingress": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        "tie": {
+          "origin": 1363148800,
+          "load": 1,
+          "arrivals": [
+            7313,
+            7314,
+            7312,
+            7312,
+            8999,
+            8998,
+            9000
+          ],
+          "ingress": [
+            1,
+            2,
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "same_origin_dependencies": {
+        "observer_0_before_B": 0,
+        "B_before_observer_0": 0,
+        "incomparable": 47230633
+      },
+      "worst_same_tick": {
+        "observer_0": 9303,
+        "other": [
+          5587,
+          10237
+        ],
+        "origins": [
+          1520731672,
+          1436035616
+        ],
+        "minimax_ticks": 2325.0
+      },
+      "origins": 47230633,
+      "observer_0_ticks": [
+        9303,
+        13952
+      ],
+      "earliest_supplier_multiplicity": [
+        8937132,
+        14674630,
+        23618871
+      ],
+      "reversed_priority_disagreements": 38293501,
+      "ingress_joint": [
+        [
+          32556003,
+          0,
+          0
+        ],
+        [
+          14674630,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "other_minus_0": [
+        -3716,
+        934
+      ],
+      "distinct_differences": 2326,
+      "direct_range_bounds": [
+        3716,
+        14890
+      ],
+      "witnesses": {
+        "lower": {
+          "origin": 1514405888,
+          "load": 2,
+          "arrivals": [
+            12961,
+            12960,
+            12960,
+            12960,
+            9245,
+            9244,
+            9246
+          ],
+          "ingress": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        "upper": {
+          "origin": 1520731672,
+          "load": 1,
+          "arrivals": [
+            9303,
+            9302,
+            9302,
+            9302,
+            5587,
+            5586,
+            5588
+          ],
+          "ingress": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        "tie": {
+          "origin": 1377828864,
+          "load": 1,
+          "arrivals": [
+            9981,
+            9982,
+            9980,
+            9980,
+            9241,
+            9240,
+            9242
+          ],
+          "ingress": [
+            1,
+            2,
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        }
+      }
+    }
+  ]
+}

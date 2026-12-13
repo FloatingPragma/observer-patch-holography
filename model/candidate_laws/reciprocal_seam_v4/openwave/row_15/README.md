@@ -2,6 +2,8 @@
 
 **Registered v4 · Open locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-15)
 
+[The moving receivers](../transfer/action.md) compare the same three neutral stocks at two speeds. At speed .4 the derived action predicts a triple versus pair-plus-single difference of .00294659 radians per sweep. An additive rest energy per stock cancels at both speeds. [The measured path](../slice202/threshold.md) supplies a finite test of compactness.
+
 Use the same transfers and product measurements as [row 14](../row_14/README.md). Count occupied sites and neutral uppers in the [full and reduced sources](../../research/group_records/adjacent.json). Each complete preparation has ten occupied sites and two uppers. N alone has nine sites and one upper. P alone has nine and two.
 
 Every [released exchange](../../SPEC.md#the-local-comparison) preserves these totals on the full preparation. If the attribution includes a common site price b and upper price a, every full-history amplitude gains the same scalar phase per count from 10b + 2a. Every comparison between branches on this sector cancels it. The attribution to the two nines would instead shift by 9b + a and 9b + 2a. Even their difference is ambiguous by a. This is an identifiability test, without adding those prices to the registered rule.

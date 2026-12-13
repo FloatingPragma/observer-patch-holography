@@ -1,0 +1,123 @@
+{
+  "schema": "reciprocal-seam-v4.sphere.v1",
+  "job": "20261213-v4-spheres-01",
+  "level": 8,
+  "primary": "shared v3 and v4",
+  "reference_manifest_sha256": "9d07963031855c80293882694d086fb310fa34ceefcdcb1ca84f551935cf57ce",
+  "release": "20261203-electric-seams-v1",
+  "seed": 2026120113,
+  "shot": 0,
+  "owners": 1310720,
+  "tile": 16384,
+  "rings": 96,
+  "primary_seconds": 0.15254068400000165,
+  "total_seconds": 1.0894939259999958,
+  "kernel_sha256": "18e3153e4cdb4ee1e436a6807e6e43aa17cc34e5f7e7bee6fe30abab2518ebc1",
+  "worker_sha256": "92697df1e1f4cc71b01ed606df92020d85820ee88df1adc4baaff4e7719acffc",
+  "raw_origin_rows_sha256": "f7ceb6d1bb7c4588de7d67b7692d671ee522131b0b06eb90d80838376ae82013",
+  "seal_version": 1536,
+  "observer": 0,
+  "journal": {
+    "origin_count": 1307271,
+    "last_exact_version": 1535,
+    "first_halo_version": null,
+    "deepest_origin_key_offset": 851968,
+    "deepest_origin_load": 2,
+    "direct_signal_replay": {
+      "dispatch_orders": 2,
+      "matched_handoffs_in_each_order": 1535,
+      "received_sharp_load": 2,
+      "visited_core_owners_in_each_order": 1307269
+    },
+    "supplier_offsets_by_native_slot": [
+      262144,
+      3,
+      65536
+    ],
+    "complete_graph_census": {
+      "owners": 1310720,
+      "enrolled_seams": 1727513,
+      "components": 2844,
+      "implied_origin_memberships": 1708957472488,
+      "size_multiplicities": [
+        [
+          1,
+          2375
+        ],
+        [
+          2,
+          365
+        ],
+        [
+          3,
+          81
+        ],
+        [
+          4,
+          14
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          1307271,
+          1
+        ]
+      ]
+    }
+  },
+  "electric": {
+    "strict_seams": 56001,
+    "nonzero_strict_seams": 28079,
+    "quiet_seams": 1671512,
+    "abstained_seams": 238567,
+    "booked_swaps": 237464,
+    "nonzero_booked_transfers": 151181
+  },
+  "files": {
+    "level8/material/neighbors.u32": {
+      "bytes": 15728640,
+      "sha256": "7c6fdccacd61887d70e4138d8a30e23966d591088044e76e69e766b4122422e3",
+      "s3_checksum_sha256": "fG/cys1hiH1w5BONijDiOWbVkQiAROduaedmtBIkIuM="
+    },
+    "level8/material/reverse.u8": {
+      "bytes": 3932160,
+      "sha256": "3edfb6fc0dc14f9124e1a5b60cde4401c56d53ccc1bff00153e8fd6a1ad4f66b",
+      "s3_checksum_sha256": "Pt+2/A3BT5Ek4aW2DN5EAcVtU8zBv/ABU+j9ahrU9ms="
+    },
+    "level8/material/ports.u8": {
+      "bytes": 3932160,
+      "sha256": "cfec7593d09cf122aa380e0f63c64caec0468ef69ffd1015c981b7984b608b5a",
+      "s3_checksum_sha256": "z+x1k9Cc8SKqOA4PY8ZMrsBGjvaf/RAVyYG3mEtgi1o="
+    },
+    "level8/material/rows.u8": {
+      "bytes": 62914560,
+      "sha256": "66e3029520a3a951f829b6afdc4c2e1d593d7e5734b511e51afe0fe836d8331f",
+      "s3_checksum_sha256": "ZuMClSCjqVH4Kbav3EwuHVk9flc0tRHlGv4P6DbYMx8="
+    },
+    "level8/material/electric.i8": {
+      "bytes": 10485760,
+      "sha256": "941b24acb8ef2ae9554adf3f51e7900ef467cdf8c384907e672e55a4ad196453",
+      "s3_checksum_sha256": "lBskrLjvKulVSt8/UeeQDvRnzfjDhJB+Zy5VpK0ZZFM="
+    },
+    "level8/level8-observer0-journal.npz": {
+      "bytes": 791596,
+      "sha256": "bee8b91a9d79a601788720279e46e80fd1056947d67f857588ec404fe89b3aca",
+      "s3_checksum_sha256": "vui5Gp15pgF4hyAnnkboD9EFaUfWf4V1iOxAT+ibOso="
+    },
+    "level8/route.txt.gz": {
+      "bytes": 10862,
+      "sha256": "cf2fea98db6e3fc75faec26fe31ce3759a1d8701ee8c64ad0c6032cd3eff98d4",
+      "s3_checksum_sha256": "zy/qmNtuP8dfrsJv4xzjdZodhwHujGStDGAyzT7/mNQ="
+    }
+  }
+}

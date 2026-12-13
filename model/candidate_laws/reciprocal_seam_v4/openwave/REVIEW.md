@@ -4,6 +4,8 @@
 
 **The clean advance is a common free exchange on small enrolled trees.** It predicts which of several candidate signals survive a change of partners. One must still show that the same released body stays together and carries the inferred work. V4 retains the primary v3 repair and booked probes and adds matched free comparisons. A comparison of whole-law complexity or success across the full rubric would need common tests and a declared counting rule. The [continuous repair pilot](../research/circuit_pilot/README.md) is a different experiment.
 
+**[Level 202 and the complete spheres](slice202/README.md)** The shared primary predicts the next 23,110 reports. The [separate guide test](slice202/threshold.md) excludes independent neutral fragments on one measured path. The [relative action](transfer/action.md) survives a change in speed. A [charge-only detector](slice202/intrinsic.md) separates rearrangement from a change in the electric coefficient. None supplies an absolute mass or the identities of the two baryons.
+
 **[Latest calibration tests](calibration/README.md)** A [three-upper comparison](calibration/RELEASE.md) separates collective persistence from ordinary free motion. The [relative phase meter](calibration/RESPONSE.md) and [electric store](calibration/STORE.md) still leave the creation price free. The [screening test](calibration/SCREEN.md) isolates a response of a prepared medium. No forecast changes.
 
 | Row | Local assessment | What the observers can distinguish | What still decides the row |

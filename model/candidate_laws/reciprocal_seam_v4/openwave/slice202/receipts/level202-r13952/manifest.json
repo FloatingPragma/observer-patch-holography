@@ -1,0 +1,101 @@
+{
+  "schema": "reciprocal-seam-v4.shared-primary.v1",
+  "run": "level202-r13952",
+  "job": "20261213-v4-r13952-01",
+  "release": "20261203-electric-seams-v1",
+  "owners": 296040529,
+  "reporting_owners": 292008385,
+  "seed": 2026120202,
+  "native_kernel_sha256": "18e3153e4cdb4ee1e436a6807e6e43aa17cc34e5f7e7bee6fe30abab2518ebc1",
+  "electric_kernel_sha256": "de9c49ec42ac42407e5ae7b99769b1100e94c415451c8d6a29e5190f2e3c27e5",
+  "last_exact_version": 13952,
+  "origin_count": 284099809,
+  "journal_scope": "Native core readings only, up to but excluding the first reachable halo owner. Every path of this length stays within certified core records. Further unobserved arrivals can enlarge the component. A prefix ending at the core boundary has no closure seal.",
+  "closure_certified": false,
+  "files": {
+    "level202-r13952/execution.json": {
+      "bytes": 267,
+      "sha256": "0bd6116fd0384358276d8e3a00edbb11ab8e52e179356ad2183f8c480a7ac64d",
+      "s3_checksum_sha256": "C9YRb9A4Q1gnbY46AO27EauOUuF5NWrSGD+MSAp6xk0="
+    },
+    "level202-r13952/geometry-certificate.json": {
+      "bytes": 2163,
+      "sha256": "03098968f5db5227ee61f93df092c83377600a68348c322a9590f88b1b78338d",
+      "s3_checksum_sha256": "AwmJaPXbUifuYfk98JLIM3dgCmg0jDIqlZD4ixt4M40="
+    },
+    "level202-r13952/level202-central-journal.npz": {
+      "bytes": 170640053,
+      "sha256": "1149c7e00e865daa0860f4cf26e9dc2edfe14a392c60ebd287142cba84d4be6a",
+      "s3_checksum_sha256": "VML932ak8D0p8IuCuJ7IptI+cgqIKZfihWU1ZTV5ok4=-3"
+    },
+    "level202-r13952/level202-central-route.txt.gz": {
+      "bytes": 104574,
+      "sha256": "eb745e5af4f9e2d2158bb3f8957b4047787dabda2b5926496e777ff57c04eb3c",
+      "s3_checksum_sha256": "63ReWvT54tIVi7P4lXtAR3h9q9orWSZJbnd/9XwE6zw="
+    },
+    "level202-r13952/level202-central.json": {
+      "bytes": 4340,
+      "sha256": "f2e8ed75e0f4d2d4a1f8f7c642e890257711da709d4f973a49dcca38e531a7b1",
+      "s3_checksum_sha256": "8ujtdeD00tSh+PfGQuiQJXcR2nCdT5c6SdzKOOUxp7E="
+    },
+    "level202-r13952/material/boundary.json": {
+      "bytes": 326,
+      "sha256": "524a1acd0a6e3a451e5a6fb701c686c0c6db47a12c58b97574ce30fdcba34674",
+      "s3_checksum_sha256": "UkoazQpuOkUeWm+3AcaGwMbbR6EsWLl1dM4w/cujRnQ="
+    },
+    "level202-r13952/material/core-mask.u8": {
+      "bytes": 296040529,
+      "sha256": "fe1d3d4d59c347b4712d8428a028d9f8d4d90436991b5adc289cabbaf8b1f73e",
+      "s3_checksum_sha256": "OCAgJyo7+OrZdT+ABX11+9jhQ7RE5KHMSIszZ7WmE3E=-5"
+    },
+    "level202-r13952/material/electric-summary.json": {
+      "bytes": 1710,
+      "sha256": "57b25c3c69375404933b34917aa21bd0e0645817bc6d0e177172b7275075a8fa",
+      "s3_checksum_sha256": "V7JcPGk3VASTOzSReqIb0OBkWBe8bQ4XcXK3J1B1qPo="
+    },
+    "level202-r13952/material/electric.i8": {
+      "bytes": 2368324232,
+      "sha256": "91277d7686ef2407974a856f13bb195f225a7181feb3cee190eb41f1b5573893",
+      "s3_checksum_sha256": "qi/7IvPDnvyN2SIb5j2LNC61+kWUNpNByyWA4hW8Ln4=-36"
+    },
+    "level202-r13952/material/geometry.json": {
+      "bytes": 1459,
+      "sha256": "907a0853d3524820e770b25f4340f8a62518508d508ce5b91b5a8f3c7367c2a6",
+      "s3_checksum_sha256": "kHoIU9NSSCDncLJfQ0D4piUYUI1QjOW5G1qPPHNnwqY="
+    },
+    "level202-r13952/material/keys.u64": {
+      "bytes": 2368324232,
+      "sha256": "f0e2c9eb4a57bc1eeaf8e2d39535f0c630fc4bcbd63b617517f0b904e1801303",
+      "s3_checksum_sha256": "yU+D+00pGCD28iDwHREwoGkaRDWIIk8OltTQ57XTf2Y=-36"
+    },
+    "level202-r13952/material/neighbors.u32": {
+      "bytes": 3552486348,
+      "sha256": "eb20fa7fe9ba891c9a123d922404cbcbad99e397b674246357af1acabec516e6",
+      "s3_checksum_sha256": "oRb/aQLtN84bW0yJKK6Gs4fSrA+i95XT75qTN5pQjgU=-53"
+    },
+    "level202-r13952/material/ports.u8": {
+      "bytes": 888121587,
+      "sha256": "b0c00d863cca975a3a840a21896477c0bd42f155a26a365827c584c0f1705960",
+      "s3_checksum_sha256": "A8lh3Yk2JmkKBFTHrvI+LCWhF9X8BmvPw6c36yuLwoQ=-14"
+    },
+    "level202-r13952/material/reverse.u8": {
+      "bytes": 888121587,
+      "sha256": "3a40e717deb6fd92dfdfb38837034413b5afc6a3d81df3c6462a2c41c3cbdaa7",
+      "s3_checksum_sha256": "q1Un2J741occJvzwWh/8uRrQcrPqIsuKz2Ca7/aTgU0=-14"
+    },
+    "level202-r13952/material/rows.u8": {
+      "bytes": 14209945392,
+      "sha256": "7bc864300b9d6d123e78c4f0b54eb68eb27b569a2d4f684f98aa47e86a7f6475",
+      "s3_checksum_sha256": "dXxN8YaAkguNzXzXbCISewk5C40Hk4bpGYMZK0S+ku0=-212"
+    },
+    "level202-r13952/material/summary.json": {
+      "bytes": 2128,
+      "sha256": "f298c2aca66743fd57a663257b631eae9f3821f6a08a841abc3ea959d45aa34d",
+      "s3_checksum_sha256": "8pjCrKZnQ/1XpmMle2Merp84IfagioQavD6pWdRao00="
+    },
+    "level202-r13952/registration.json": {
+      "bytes": 619,
+      "sha256": "60de6011a2fa8959685b8c5962ffbb8ece517787be9fdba1b203286312010efe"
+    }
+  }
+}
