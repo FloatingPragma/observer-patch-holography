@@ -163,4 +163,11 @@ theorem fork_extremes :
     r.filter (·.1 == 3) = [(3,3)] ∧ r.all (·.1 ≤ 3) = true := by
   decide
 
+/-- Three choices of the neutral pair. Apply to the real and
+    imaginary coordinates separately and sum over a passive reference.
+    With one upper these are the three swap expectations. -/
+theorem three_neutral_seats (a b e : F) :
+    (2*a*b + e^2) + (2*a*e + b^2) + (2*b*e + a^2) = (a+b+e)^2 := by
+  grind
+
 end ReciprocalSeam.ChargedPair

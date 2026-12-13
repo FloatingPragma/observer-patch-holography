@@ -13,9 +13,11 @@ to the name electron.
 **[Test the exchange sign of the weighed lower](fork.md).**
 Two copies return to the same holders by eleven routes. Three
 local pulses isolate a pair with opposite permutations. On all
-five settings the return selects the plus sign under the
-calibrated hopping law. Repeating the ordinary order alone
-admits an exact imitation with the opposite sign.
+five settings the return selects the plus sign in vacancies.
+Keeping the neutral upper can reverse the sign. On three
+choices of neutral pair the same preparation gives −1,
+one half and one half. The sum is nonnegative for every preparation on these
+neutral seats under the calibrated hopping law.
 
 **[Deliver one lower into vacancies](formation.md).**
 A strict repair at 1951–1948 supplies a lower. With a single

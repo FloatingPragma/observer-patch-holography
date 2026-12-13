@@ -1,7 +1,9 @@
 # Do two copies of the weighed charge exchange with a minus sign?
 
-**The return at 1951 and 1949 selects the plus sign on all five
-electric settings.** The ordinary order of visits admits an exact
+**The return at 1951 and 1949 selects the plus sign in vacancies
+on all five electric settings.** Keeping the neutral upper from
+the same repair [can reverse the sign](#can-this-same-law-produce-the-minus-sign).
+The ordinary order of visits admits an exact
 imitation with a minus sign. Two extra booked contacts separate
 the alternatives. This rules out identifying the [weighed lower](formation.md)
 with a single species of fermion moving by the calibrated hops,
@@ -155,3 +157,101 @@ junction. A spectator-dependent hopping phase could compensate
 the permutation sign. A dressed excitation would require its
 own calibrated routes. This experiment measures neither a
 spatial rotation nor an absolute rest energy.
+
+## Can this same law produce the minus sign?
+
+**Yes. Keep the neutral partner of the strict repair in the
+experiment.** Changing only the upper's phase reverses the sign.
+The lower inventory, its sharp placement, every initial electric
+report and the entire sequence of charge questions stay fixed.
+The sign can be assigned to a comparison of the neutral seats.
+
+Include E at 1938. Start before parking the upper, with the
+lower at C, the second lower at D, the upper at B and vacancies
+at A and E. Use a whole exchange on CA, one isolated visit on
+CB, then undo CA. The isolated visit mixes an upper and a
+vacancy at equal electric price. Up to a common phase it gives
+
+    (|upper at B⟩ + i |upper at A⟩)/√2.
+
+Apply a local phase +i, −i or 1 to an upper at A. The resulting
+relative amplitudes at A against B are −1, +1 and i. These are
+supplied [occupancy pulses](../../rest_reference/local_meter.md).
+No outcome is discarded. Every preparation has identical
+single-seat probabilities before the charge trial.
+
+For the first test leave the seats alone. For the other two,
+exchange B with E or A with E before release. The first
+transposition uses CB, CA, AE, CA, CB. The second uses AE.
+Both restore the lowers and electric readings. The choices
+therefore present the original seats AB, AE or BE at the fork.
+During the eight visits keep the electric wait at AE, with no
+further exchange there. Repeat the same seven charge comparisons.
+Sum over all possible locations of the upper at the end.
+
+| Preparation | H/H₊ on AB | On AE | On BE |
+| --- | ---: | ---: | ---: |
+| Relative amplitude −1 | −1 | +½ | +½ |
+| Relative amplitude +1 | +1 | | |
+| Relative amplitude i | 0 | | |
+
+All entries hold on all five panels with the same ratio error
+bound above. The blank cells are untested. On AB the plus and
+minus launches differ by over .32 in a return probability on
+each panel. Halving just the eight flight exchanges changes a
+minus return by over .54 on each panel. The sharp preparation
+and pulse calibration stay fixed.
+
+### What the charge detector measures
+
+Fix the two neutral places on the fork by the locations of the
+two lowers. In each such configuration order the neutral places
+by C,A,B,D. Resolve their contents into even and odd parts under
+interchange. The case with the upper at E has two vacancies on
+the fork and is even. Each charge pulse preserves these parts.
+
+* A mixed contact exchanges a lower and a neutral. In the even
+  part the ordering is irrelevant and every visit reproduces
+  the two-vacancy trial up to the common electric wait at AE.
+* In the odd part a hop changes sign if it crosses the other
+  neutral in the stated order. The number of intermediate
+  neutrals plus the number of intermediate lowers is the number
+  of intervening holders. Only the B link has an odd number of
+  intervening holders. Multiplying each basis word by −1 when B
+  has a lower thus converts the neutral convention into the
+  odd **lower** hopping sign. This has no effect on sharp reports.
+* Two neutral ends contribute exp(−2ig) = −i on the odd part
+  because their exchange has eigenvalue −1. Two lowers still
+  contribute one apart from the electric term. Thus this sector
+  reproduces odd hopping with a specific equal-contact phase.
+  Ignoring that phase changes a measured rate by over .16 on
+  every panel even though the extracted sign agrees.
+
+These identities apply to every contact in the trial. Orthogonal
+neutral sectors add in probability when C and D read charge.
+The extreme routes have one identical neutral contact each.
+Consequently **H/H₊ is the mean swap sign of the selected neutral
+pair**. The [operator check](test_fork.py) tests the complete
+return effects on the three possible upper positions, including
+their coherences. The [independent replay](formation.mjs) uses
+the two permutation signs and the neutral contact phase.
+
+### A bound for the three comparisons
+
+For one upper let a,b,e be the amplitudes for its three places.
+At AB the sign is 2 Re(a conjugate(b)) + |e|². Adding the signs
+for all three pairs gives |a+b+e|², hence a nonnegative sum.
+The [identity](Reading.lean) applies separately to the real and
+imaginary coordinates, including each component along a passive
+reference. Interchanging upper and vacancy gives the same bound
+for two uppers. Zero or three uppers give three. Swaps preserve
+the number of uppers, so the bound holds on the entire neutral
+two-label space, also for mixtures.
+
+On the minus preparation the sum is zero to within 3.93 × 10⁻⁷.
+No single preparation in this space can supply a negative sign
+on all three pairs beyond that uncertainty. The ordinary
+two-vacancy experiment and the odd return both stand. The
+additional readings locate the difference in the neutral
+preparation. Other internal labels or a different coupling of
+motion to that preparation would require a new comparison.

@@ -10,6 +10,7 @@ from ....research.free_records.box import cli
 from . import formation as m
 
 C, A, B, D = m.PATH[7], m.PATH[8], m.DONOR, m.PATH[6]
+E = m.PATH[9]
 LEAVES = (A, B, D)
 ORDER = (A, B, D, A, B, D, B, A)
 PULSES = {1: C, 4: A, 5: C}
@@ -54,9 +55,9 @@ def turns(s, odd=False, equal=1, rate=RATE):
     return result
 
 
-def rates(s, gates, order=ORDER, mark=False):
+def rates(s, gates, order=ORDER, mark=False, source=None):
     """Evaluate seven pulses at once. Keep marked alternatives in separate columns."""
-    v = np.tile(s.launch()[:, None], (1, len(PHASES)))
+    v = np.tile((s.launch() if source is None else source)[:, None], (1, len(PHASES)))
     for n, j in enumerate(order, 1):
         v = gates[j] @ v
         if n in PULSES:
@@ -64,7 +65,40 @@ def rates(s, gates, order=ORDER, mark=False):
             v[occupied] *= np.tile(PHASES, v.shape[1]//len(PHASES))
             if n == 1 and mark:
                 v = np.hstack((v*occupied[:, None], v*~occupied[:, None]))
-    return (abs(v[0])**2).reshape(-1, len(PHASES)).sum(axis=0).tolist()
+    returned = [w[s.owners.index(C)] == w[s.owners.index(D)] == 5 for w in s.words]
+    return (abs(v[returned])**2).reshape(-1, len(PHASES)).sum(axis=0).tolist()
+
+
+def with_upper(s, outer_flux):
+    """Keep the original neutral upper at B and include the parked seat E in the support."""
+    initial = dict(zip(s.owners, s.initial, strict=True))
+    initial[B] = 4
+    initial[E] = 0
+    return Sector([*s.edges, (A, E)], initial, [*s.fluxes[0], outer_flux])
+
+
+def neutral_source(s, pulse):
+    """CA, isolated CB on vacancy and upper, CA. Then phase the upper at A."""
+    move = s.swaps[0]
+    v = (expm(-1j*s._generator([1])) @ s.launch()[move])[move]
+    v[np.array([w[s.owners.index(A)] == 4 for w in s.words])] *= pulse
+    return v
+
+
+def compare_neutrals(s):
+    gates = turns(s)
+    minus = neutral_source(s, 1j)
+    # Edge 3 exchanges A and E. Use the already booked CA and CB
+    # exchanges to transpose B and E with A and C restored.
+    def route(indices):
+        v = minus
+        for k in indices:
+            v = v[s.swaps[k]]
+        return rates(s, gates, source=v)
+
+    return dict(ab=route([]), ae=route([1, 0, 3, 0, 1]), be=route([3]),
+                even=rates(s, gates, source=neutral_source(s, -1j)),
+                quarter=rates(s, gates, source=neutral_source(s, 1)))
 
 
 def harmonic(bank):
@@ -94,17 +128,22 @@ def read(mounted=False):
         bank = rates(s, native)
         calibrated = prediction(s.fluxes[0])
         ratio = harmonic(bank)/calibrated
+        joint = with_upper(s, m.preparation(f, b)[1][0][8])
         rows.append(dict(field=f, bridge=b, outward=list(s.fluxes[0]), registered=bank,
                          odd=rates(s, turns(s, odd=True)),
                          disguised=rates(s, turns(s, odd=True, equal=1j)),
                          marked=rates(s, native, mark=True),
                          half_exchange=rates(s, turns(s, rate=RATE/2)),
+                         neutral=compare_neutrals(joint),
+                         neutral_half=rates(joint, turns(joint, rate=RATE/2),
+                                            source=neutral_source(joint, 1j)),
                          expected=[float(calibrated.real), float(calibrated.imag)],
                          ratio=[float(ratio.real), float(ratio.imag)]))
     return dict(release=m.step.s.RELEASE, manifest_sha256=m.step.PIN,
                 archive_sha256=m.step.DIGEST, level=4, seed=m.step.s.SEED, centre=C,
                 contacts=list(ORDER), after_counts=[[n, j] for n, j in PULSES.items()],
-                terminal_lower=[C, D], panels=rows, electron_identified=False)
+                terminal_lower=[C, D], neutral_seats=[A, B, E],
+                panels=rows, electron_identified=False)
 
 
 if __name__ == "__main__":

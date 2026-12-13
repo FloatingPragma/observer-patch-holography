@@ -84,6 +84,70 @@ def test_equal_contacts_cancel(links):
     assert abs(f.harmonic(f.rates(s, hopping))/f.prediction(s.fluxes[0])+1) < 1e-12
 
 
+@pytest.mark.parametrize("panel", DATA["panels"])
+def test_neutral_order_read_from_the_returns(links, panel):
+    z = panel["neutral"]
+    h = complex(*panel["expected"])
+    for key, sign in (("ab", -1), ("ae", .5), ("be", .5), ("even", 1), ("quarter", 0)):
+        assert abs(f.harmonic(z[key])/h-sign) < 1e-12
+    minus, plus = np.array(z["ab"]), np.array(z["even"])
+    assert max(abs(plus-panel["registered"])) < 1e-12
+    assert max(abs(plus-minus)) > .32
+    assert max(abs(minus-panel["odd"])) > .16
+    assert max(abs(minus-panel["neutral_half"])) > .54
+    assert max(abs((plus+minus)/2-z["quarter"])) < 1e-12
+    for key in ("ae", "be"):
+        assert max(abs((3*plus+minus)/4-z[key])) < 1e-12
+
+    field, bridge = panel["field"], panel["bridge"]
+    bare = f.prepare(links, field, bridge)
+    s = f.with_upper(bare, f.m.preparation(field, bridge)[1][0][8])
+    assert len(s.words) == 30
+    gates = f.turns(s)
+    # Check the operator on all three input seats, including off-diagonal entries.
+    basis = []
+    for j in (f.A, f.B, f.E):
+        w = tuple(5 if i in (f.C, f.D) else 4 if i == j else 0 for i in s.owners)
+        basis.append(s.words.index(w))
+    parity = np.eye(3)[[1, 0, 2]]
+    for pulse, relative in [(1j, -1), (-1j, 1), (1, 1j)]:
+        v = f.neutral_source(s, pulse)
+        assert abs(v[basis[0]]-relative*v[basis[1]]) < 1e-13
+        assert abs(abs(v[basis[1]])**2-.5) < 1e-13
+    for i, phase in enumerate(f.PHASES):
+        v = np.eye(len(s.words), dtype=complex)[:, basis]
+        for n, j in enumerate(f.ORDER, 1):
+            v = gates[j] @ v
+            if n in f.PULSES:
+                index = s.owners.index(f.PULSES[n])
+                v[[w[index] == 5 for w in s.words]] *= phase
+        ret = v[basis]
+        expected = ((plus[i]+minus[i])*np.eye(3)+(plus[i]-minus[i])*parity)/2
+        assert np.max(abs(ret.conj().T@ret-expected)) < 1e-13
+
+
+def test_odd_subspace_intertwines_all_three_contacts(links):
+    s = f.prepare(links, -1, -1)
+    z = f.with_upper(s, -1)
+    # Ordered neutral seat pair, with the extra change of convention on B.
+    embedding = np.zeros((30, 6))
+    for k, w in enumerate(s.words):
+        vacant = [j for j in (f.C, *f.LEAVES) if not w[s.owners.index(j)]]
+        for i, upper in enumerate(vacant):
+            labels = dict(zip(s.owners, w, strict=True))
+            labels[upper], labels[f.E] = 4, 0
+            j = z.words.index(tuple(labels[h] for h in z.owners))
+            embedding[j, k] = (-1)**(i+int(f.B not in vacant))/np.sqrt(2)
+    alt = f.turns(s, odd=True)
+    for j, gate in f.turns(z).items():
+        for k, w in enumerate(s.words):
+            if w[s.owners.index(f.C)] == w[s.owners.index(j)] == 0:
+                alt[j][k, k] *= -1j
+        # A–E continues to pay its electric term even with no exchange.
+        wait = np.exp(-1j*z.fluxes[0][-1]**2/f.PHASE_DENOMINATOR)
+        assert np.max(abs(gate@embedding-wait*embedding@alt[j])) < 1e-13
+
+
 def test_a_mark_preserves_all_flight_rates_and_destroys_the_price(links):
     # A separate experiment on the two arms. Copy the first transfer into an orthogonal bit.
     for field, bridge in f.m.SETTINGS:

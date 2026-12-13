@@ -55,8 +55,10 @@ A [short calibration](../threshold_readout/origin.md) predicts the stationary fr
 **[Test two copies of the weighed charge](charged_pair/fork.md).**
 The first six contacts admit identical charge records with
 opposite exchange signs. Two more booked contacts and three
-local pulses select the plus sign for the bare lower under the
-calibrated hopping law on all five settings.
+local pulses select the plus sign in vacancies on all five
+settings. Keeping the neutral partner gives a minus sign on
+one pair and a positive half on each of two others. The sum
+cannot be negative for any preparation of these neutral seats.
 
 **[Compare charge transfer with no transfer](charged_pair/formation.md).**
 At 1950 four charge readings per stop recover all eight frequencies

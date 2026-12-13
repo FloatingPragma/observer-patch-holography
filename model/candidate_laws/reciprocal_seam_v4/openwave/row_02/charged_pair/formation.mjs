@@ -130,6 +130,7 @@ export function replay(data, linked, column, charge, owners) {
 // Enumerate tagged routes. Erase the tags before asking for the same two charges.
 export function returnTest(data, source, column) {
   const [d,c,a] = source.holders.slice(6,9), b = source.donor;
+  assert.deepEqual(data.neutral_seats,[a,b,source.holders[9]]);
   assert.equal(data.centre,c);
   assert.deepEqual(data.terminal_lower,[c,d]);
   assert.deepEqual(data.contacts,[a,b,d,a,b,d,b,a]);
@@ -142,11 +143,11 @@ export function returnTest(data, source, column) {
     assert.deepEqual(p.outward,[prep.bridge,prep.strict.final,0-prep.field]);
     for (const [name,rate] of [['registered',g],['half_exchange',g/2]]) {
       const paths = [];
-      function visit(n,pos,field,amp,degree,locked,mark) {
+      function visit(n,pos,field,amp,degree,locked,mark,empty) {
         if (n===8) {
           if (pos.includes(c) && pos.includes(d)) {
             assert.deepEqual(field,p.outward);
-            paths.push({amp,degree,locked,mark,odd:pos[0]===d});
+            paths.push({amp,degree,locked,mark,empty,odd:pos[0]===d});
           }
           return;
         }
@@ -161,23 +162,31 @@ export function returnTest(data, source, column) {
           if (move) links[k] += delta;
           visit(n+1,out,links,mul(amp,mul(staticPhase,value)),
             degree+Number(out.includes(marks.get(n+1))),locked+Number(!delta),
-            n===0 ? Number(out.includes(c)) : mark);
+            n===0 ? Number(out.includes(c)) : mark,empty+Number(x+y===0));
         }
       }
-      visit(0,[c,d],p.outward,[1,0],0,0,0);
+      visit(0,[c,d],p.outward,[1,0],0,0,0,0);
       assert.equal(paths.length,11);
       for (let j=0; j<7; j++) {
         const sums = [[0,0],[0,0]];
-        let odd = [0,0], disguised = [0,0];
+        let odd = [0,0], disguised = [0,0], neutral = [0,0];
         for (const path of paths) {
           const z = mul(path.amp,phase(2*Math.PI*j*path.degree/7));
           sums[path.mark] = add(sums[path.mark],z);
           const tagged = path.odd ? mul(z,[-1,0]) : z;
           odd = add(odd,tagged);
+          neutral = add(neutral,mul(tagged,phase(-2*rate*path.empty)));
           disguised = add(disguised,mul(tagged,phase(Math.PI*path.locked/2)));
         }
         check(prob(add(...sums)),p[name][j]);
-        if (rate===g) {
+        if (rate!==g) {
+          check(prob(neutral),p.neutral_half[j]);
+        } else {
+          const plus = prob(add(...sums)), minus = prob(neutral);
+          check(plus,p.neutral.even[j]);
+          check(minus,p.neutral.ab[j]);
+          check((plus+minus)/2,p.neutral.quarter[j]);
+          for (const pair of ['ae','be']) check((3*plus+minus)/4,p.neutral[pair][j]);
           check(prob(odd),p.odd[j]);
           check(prob(disguised),p.disguised[j]);
           check(prob(sums[0])+prob(sums[1]),p.marked[j]);
