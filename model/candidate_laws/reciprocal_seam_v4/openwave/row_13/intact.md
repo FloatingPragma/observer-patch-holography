@@ -68,7 +68,7 @@ The filter cancels the **sum at the registered weights**. It need not cancel an 
 
 ## Precision and replay
 
-The [36 means](escape.md#how-36-binary-frequencies-suffice) for the probabilities use trillionths, the charge score uses 10⁻¹⁰. Integer leading minors certify the bounds on the rounded banks. An absolute error ε per mean costs less than 16ε in a six-column comparison and less than 7ε within a class. At 12, for example, 10⁻⁹ per coherent pass mean would still leave probability above 8 × 10⁻⁸. The charge score signs allow 10⁻⁵ per mean.
+The [36 means](escape.md#how-36-binary-frequencies-suffice) for the probabilities use trillionths, the charge score uses 10⁻¹⁰. Integer leading minors certify the bounds on the rounded banks. Recomputing the ideal survival, quiet compact and floor probabilities can round to adjacent trillionths on different platforms. Replay allows one such unit for these three banks. The integer certificates use the original deposited values. An absolute error ε per mean costs less than 16ε in a six-column comparison and less than 7ε within a class. At 12, for example, 10⁻⁹ per coherent pass mean would still leave probability above 8 × 10⁻⁸. The charge score signs allow 10⁻⁵ per mean.
 
 The two real components of Z use 10⁻¹¹. Integer elimination on the real representation checks the inequality. Since ‖Z‖ < .02, an operator error δ perturbs the Gram matrix by at most (.04+δ)δ. At δ = 10⁻⁷ the required contraction still exists for the corrected map. A decoder fixed at the old calibration can leave output amplitude at most δ on the perturbed difference block for a unit input. These are sensitivity budgets. No propagation enclosure or attained apparatus accuracy is assumed.
 

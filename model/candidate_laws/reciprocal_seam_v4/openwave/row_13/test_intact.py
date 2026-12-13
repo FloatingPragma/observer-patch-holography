@@ -1,21 +1,36 @@
 """Check the path obstruction, sharp colour comparison and calibrated filter."""
 
+from copy import deepcopy
 from itertools import product
 import json
 from pathlib import Path
 
 import numpy as np
+import pytest
 import sympy as sp
 
 from . import intact as m
 from ..row_14.test_fragment_shape import certify
-from ...runner import check
 
 SAVED = json.loads(Path(m.__file__).with_suffix(".json").read_bytes())
 
 
 def test_replay():
-    check(m.read(), SAVED)
+    m.check_replay(m.read(), SAVED)
+
+
+def test_rounded_means_only():
+    other = deepcopy(SAVED)
+    banks = other["series"]["20"]["banks"]
+    banks["quiet_compact"][10] += 1
+    m.check_replay(other, SAVED)
+    banks["quiet_compact"][10] += 1
+    with pytest.raises(ValueError, match="quiet_compact"):
+        m.check_replay(other, SAVED)
+    banks["quiet_compact"][10] -= 2
+    banks["fixed"][10] += 1
+    with pytest.raises(ValueError, match="fixed"):
+        m.check_replay(other, SAVED)
 
 
 def test_geometry():

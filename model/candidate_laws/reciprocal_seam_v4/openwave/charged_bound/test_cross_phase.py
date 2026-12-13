@@ -77,11 +77,24 @@ def test_scalar(case):
     params = np.array([np.pi / 4, 1 / 12, -np.pi / 2 if case == "registered" else 0])
     forecast = c.instrument(layers)
     offsets = [params + sign * d for d in c.H * np.eye(3) for sign in (-1, 1)]
+    sampled = []
     for p in (params, params + c.ERROR * [1, -1, 1], *offsets):
         a = direct(basis, p)
+        sampled.append(a)
         np.testing.assert_allclose(forecast(p), a, atol=2e-13, rtol=0)
         assert abs(abs(a[0]) ** 2 - r["p14"]) < r["p14_error"]
         assert abs(np.conj(a[1]) * a[4] - complex(*r["F28"])) < r["F28_error"]
+
+    # Independently check that all nine reported amplitude bounds round
+    # outwards and retain the same grid point under 1e-9 slope noise.
+    d = (np.array(sampled[3::2]) - sampled[2::2])[:, [0, 1, 4]] / (2 * c.H)
+    norm = np.outer([8, 15, 1], [14, 28, 28])
+    raw = abs(d) + c.H**2 * norm**3 / 6
+    upper = np.array(r["slope_bounds"])
+    assert np.all(upper >= raw + 1e-9)
+    assert np.all(upper < raw - 1e-9 + 1e-7)
+    for noise in (-1e-9, 1e-9):
+        np.testing.assert_array_equal(c.slope_bounds(abs(d) + noise, norm), upper)
 
     extra = np.array([0, 0, 1e-5])
     plus, minus = (direct(basis, params + d) for d in [extra, -extra])

@@ -20,6 +20,21 @@ def test_all_lines():
     assert [t["issuers"] for t in data["first_lines"]] == [103261, 103261, 61331, 61331]
 
 
+def test_tied_resolutions():
+    import numpy as np
+
+    upper = data["upper"]["readings"]["4"]["probabilities"]
+    for perturb in (-1e-14, 1e-14):
+        readings = np.array(upper[1::2])
+        readings[2] += perturb
+        gap = study.spacing(readings, 2, 1)
+        assert gap["nearest"] == [9, 5]
+        assert gap["also_nearest"] == [[11, 7]]
+        assert gap["min_gap"] == min(readings[2]-readings[4], readings[3]-readings[5])
+    assert study.spacing(np.array([0., .1, .201]))["nearest"] == [0, 1]
+    assert "also_nearest" not in study.spacing(np.array([0., .1, .201]))
+
+
 def swap(w, j):
     u = list(w)
     u[0], u[j] = u[j], u[0]

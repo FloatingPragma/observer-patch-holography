@@ -32,7 +32,7 @@
 
 | Row | Local assessment | What the observers can distinguish | What still decides the row |
 |---|---|---|---|
-| [02](row_02/README.md) | Open | [Charge frequencies](rest_reference/local_force.md) give an inertia. [Collisions](rest_reference/passage.md) independently predict a relative stationary frequency on a neutral guide. | Selected localized charged excitation, one rest anchor and an independent validated prediction |
+| [02](row_02/README.md) | Open | [One charge](row_02/STAGGERED.md) yields a gap and an inertia. [Two stops](row_02/TOMOGRAPHY.md) give relative sweep phases. [Collisions](rest_reference/passage.md) predict a separate stationary beat. | Selected localized charged excitation, one rest anchor and an independent validated prediction |
 | [04](row_04/README.md) | Demonstrated at stated scope | One moving colour disturbance preserves the private answer at every wait. Every three consecutive counts include local interference. | The [independent review](consensus/REVIEW04.md) forecasts ⚠️. The [switch test](onset/switch.md) bounds the required record. The [price ordering](onset/choice.md) selecting partial exchange needs independent support. |
 | [12](row_12/README.md) | Partial | −1 and +2 thirds on triples with identified labels | Constituent identity, confinement and independent origin of the charge map |
 | [13](row_13/README.md) | Partial | [A compact octet comparison](row_13/common.md) can recover both the launch and the stop with probability .085 across eight stops. [One early report](row_13/intact.md) rules out an earlier neutral split across a vacancy. | Identify the same free composite below a conserved breakup threshold. |

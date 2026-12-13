@@ -63,8 +63,8 @@ def measure(v, ldc=None):
         chord_rms=sqrt(2 * (1 - abs(a))),
         phase_error=asin(err / abs(a)),
         initial_close=close,
-        close_floor_78=floor(close, abs(a), 78),
-        close_floor_20_with_error=floor(close - EPS, abs(a) - err, 20),
+        close_floor_78=p.reported_lower(floor(close, abs(a), 78)),
+        close_floor_20_with_error=p.reported_lower(floor(close - EPS, abs(a) - err, 20)),
     )
 
 
