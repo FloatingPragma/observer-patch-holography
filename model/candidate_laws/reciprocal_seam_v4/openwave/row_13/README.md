@@ -2,6 +2,8 @@
 
 **[Four lines below the independent split price](steady_floor.md) · Partial locally · Expected ⚠️ · HOLD.** All [four together](low_four.md) retain the three pair signs at every count. The [two lowest](steady_pair.md) give an even stronger contrast. [Two end reports](steady_end.md) exclude a recent neutral split. The [choice of dividing link](steady_bridge.md) changes the price. [Independent assessment and scope](REVIEW.md)
 
+**[Admit one vacant neighbour](spare_rank.md)** and the rank signs agree exactly for five counts. At count six a coherent input falls below the ten-holder bound. Requiring adjacent partners reveals a difference from the very first count.
+
 **[Pay the switching work on both releases](cycle_work.md)**. At 1,220 sweeps the joined cumulative mean still beats all five independent divisions. At 1,240 it exceeds a stationary split even allowing the entire range of an active endpoint price. The electric change and net work have opposite signs in 46 of 100 blocks.
 
 **[A low price forces local change](stationary_tag.md)** even if all readings repeat at the end of each sweep. On the twelve holders, a visit cost below 3.482 requires a binary comparison to change by more than .00118. [A distinct conserved-price test](../row_15/turn_threshold.md) bounds how much of the same release would have to occupy the lowest turn to beat an isolated pair. A shared binding threshold remains open.
