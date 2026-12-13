@@ -65,8 +65,31 @@ The [four probabilities](release.json) give .106834197297. The same calculation 
 
 Removing the sixth exchange but retaining its electric phase leaves the zero fraction at zero. Reversing the exchange rate on all contacts gives .115316 in P at count two. Reversing the rate preserves the exchange symmetry and changes the interference. The zero reading can coexist with later recombination. It proves availability of a different partition, with no direct observation of separated free fragments. The loss of the original signs can also reflect internal change. These trials neither exclude a different identification of the three constituents nor establish an isolated baryon, a mass ordering or a physical string tension.
 
+## Why changing the electric price alone cannot close the opening
+
+The dominant contribution comes from U. It has the same electric charge as a vacancy. With any price of the electric reading alone, common exchange rate and the same calibrated links, the two local blocks for this branch are already measured with a **single colour and a vacancy**. With field zero the transfer to unit field has the same probability as transfer back from unit field at cut six. With field one the odd reply on a vacancy beside a colour is exactly the odd reply on U beside a colour at cut seven. No comparison of the two weak names enters this calibration.
+
+Consequently the two [vacancy readings](guard.json) alone imply
+
+    Pr(zero at six) ≥ (10/27) × .49115865208 × .49999627166 > .09095.
+
+The last digits are rounded down. The bound keeps the same conditional preparations and gate order. It holds for any electric-only price that leaves those readings intact. This supplies a falsifier for the claim that one could protect the original partition by adjusting the electric square while retaining those two readings. Higher electric fields, including the entire L contribution, can only add probability here.
+
+## A minimal change that prevents the zero but loses the signs
+
+As a control [hold the free exchange quiet](guard.py) when one occupied endpoint is a colour and the other is weak. Keep all phases, vacancy exchanges, bookings and within-block exchanges. The partition is supplied by the original gauge service. The protected single-stock delivery meets only vacancies, so its entire operation and each of its [twelve responses](../../GAUGE.md) are unchanged. This says nothing about new controls on two occupied stocks.
+
+On the filled path every arrangement in the two input superpositions then keeps exactly four colours and two weak stocks in the first six positions. With k lowers among those two the sixth flux is 4−3k, always nonzero. This part is exact for all waits. Compare the probabilities of the original three signs, including the companion assignment, with another control that holds **all** occupied exchanges quiet.
+
+| Free contacts | N at count 2 | P at count 2 | N at count 37 | P at count 37 |
+|---|---:|---:|---:|---:|
+| Within each block | .08966 | .09556 | .00827 | .01975 |
+| All occupied pairs quiet | .98035 | .94366 | .02087 | .02588 |
+
+The [independent calculation](test_guard.py) checks the first layer by accumulating each signed word directly. Even in the quiet case the order-dependent electric phases spoil the signs. The filled ten have no vacancy for translation. A separate measurement of movement would be necessary. On the quartet CCCL the diagonal separation prices are unchanged, while a lower and an adjacent colour can no longer pass each other under free exchange. These are tests of possible changes to v4. Neither is adopted.
+
 From the research root, omit `--mounted` to use the deposited checks alone.
 
     m=model.candidate_laws.reciprocal_seam_v4.research.contact_price
-    for r in split release; do python -B -m "$m.$r" --mounted; done
+    for r in split release guard; do python -B -m "$m.$r" --mounted; done
     python -B -m pytest -q -W error -o consider_namespace_packages=true model/candidate_laws/reciprocal_seam_v4/research/contact_price
