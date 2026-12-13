@@ -7,8 +7,8 @@
 | Row | Local assessment | What the observers can distinguish | What still decides the row |
 |---|---|---|---|
 | [12](row_12/README.md) | Partial | −1 and +2 thirds on triples with identified labels | Constituent identity, confinement and independent origin of the charge map |
-| [13](row_13/README.md) | Partial | About 14% joint passes at two counts with one vacancy. A split control can pass at later counts with two vacancies | Binding and persistence below an independent breakup threshold |
-| [14](row_14/README.md) | Open | Both end pairings give a positive centre without an even filter. Pairing in the middle reverses it | A selected neutral profile and a heavier neutral body on the same calibration |
+| [13](row_13/README.md) | Partial | A charged probe detects coherence after rearrangement. Split preparations also give the signal | Binding and persistence below an independent breakup threshold |
+| [14](row_14/README.md) | Open | The two camera trees require an end partner. The fixed centre changes sign by count 37 | A selected neutral profile and a heavier neutral body on the same calibration |
 | [15](row_15/README.md) | Open | Equal complete inventories hide the cost of a single upper | Absolute rest energies of the identified nine |
 | [22](row_22/README.md) | Open | The slope for the +2 triple disappears with a changed incoming field | A calibrated colour tension |
 | [23](row_23/README.md) | Open | The Level 1 calibration predicts all four Level 3 timing gains | Intrinsic change at independently calibrated scales and a predicted onset |
@@ -17,6 +17,8 @@
 All seven forecasts are 🚧. Partial here means a clause has a reproducible local reading on the declared construction. The [original preparations](../research/group_records/PLAN.md) are supplied. The 13 count measures short retention with the given 11 holders and a finite tag comparison. It establishes neither a free bound state nor a lifetime. The 14 result changes with the unresolved preparation, and the 23 timing response lacks an independent scale comparison. Those two stay Open on registered v4. Separate [v3 assessments](../../reciprocal_seam/openwave/ROW_REVIEW.md) include additional experiments. None is transferred to this law. The [scoped 04 result](row_04/SCOPE.md) is unaffected. The seven entries here are local forecasts only. No submission or repin follows.
 
 ## What was run
+
+* [Primary timing and 103 local releases](../research/repair_geometry/README.md) and [the collective test](../research/repair_geometry/SIGNALS.md). The primary comparisons keep the parent rule. Allowing exchanges earlier can change them. The new release results use selected trees on existing data. An independent replay uses the Collider operations and wiring.
 
 * [Three tests on the same source](../research/common_source/README.md). Two boundary sign readings identify the even extreme on the prepared subspace. The twelve-holder release tests compactness under arbitrary minority amplitudes. Repeating the energy comparison at a second incoming field separates a source asymmetry from a common offset. All are calculated comparisons on registered v4.
 

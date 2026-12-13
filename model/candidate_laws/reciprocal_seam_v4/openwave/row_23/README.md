@@ -11,3 +11,7 @@ A scale-dependent detector gain alone does not establish an intrinsic running co
 ## Can another bridge predict the same response?
 
 [Yes](../../research/common_source/README.md#3-one-calibration-for-two-scales-and-the-complete-ten). Level 1 observers 16 and 12 determine the shortest-branch exchange rate and the electric price increment. A lower on 0–16 checks the factor of nine. With the signed Level 3 preparation and the same count convention, these inputs alone give the four known gains and a half parameter of 1.414387. The [independent terminal calculation](../../research/common_source/clock.json) agrees within numerical precision. The matching count and chosen distribution of exposure ages remain supplied. This strengthens the explanation by timing and leaves the scale test open.
+
+## An interaction control
+
+On [three holders](../../research/repair_geometry/SIGNALS.md#what-the-lower-detects), changing the parity of two electrically identical spectators changes a lower's return at count 37 from .097799 to .923285. Reversing the detunings exchanges those readings. On a sharp launch omitting the [idle electric phase](../../research/repair_geometry/README.md#contact-order-and-local-clock-exposure) changes the count-16 return by .02531. Both effects occur at fixed coupling. A scale test must distinguish them from an intrinsic change.

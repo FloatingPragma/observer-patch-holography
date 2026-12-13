@@ -10,6 +10,8 @@
 
 **Repair strict disagreements. Preserve equally valid alternatives coherently. Record what observers actually distinguish.**
 
+**[When can motion start?](research/repair_geometry/README.md)** The primary decision is inherited. Letting a neutral upper move into a vacancy before the next decision can prevent an opening. The timing test covers every enrolled contact on Levels 1–4. A [charged probe](research/repair_geometry/SIGNALS.md) detects a collective sign even after the original pairs change. The same sign can survive separation.
+
 **[Which repair products end up together?](research/common_source/README.md)** Either end pairing of two strict repairs can explain a positive neutral centre without selecting one symmetry outcome. The middle pairing reverses the sign. With space at both ends even a split group can later pass the original test. The Level 1 calibration predicts the Level 3 timing response while the mass reference remains open.
 
 **[Seven OpenWave comparisons on registered v4](openwave/REVIEW.md).** The short release gives simultaneous colour and occupancy reports on both prepared groups. The neutral profile changes with the source weights. The measured scale response on one bridge follows its transition frequency. The [scorecard](SCORECARD.md) records local assessments and the limits on each reading.

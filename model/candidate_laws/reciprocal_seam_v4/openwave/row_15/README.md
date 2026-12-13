@@ -11,3 +11,7 @@ The [two-setting price probe](../../research/contact_price/README.md) resolves r
 ## What does the common calibration buy?
 
 [On the same minority input](../../research/common_source/README.md#3-one-calibration-for-two-scales-and-the-complete-ten), the full P minus N generator difference on the first matching of the filled ten is positive at zero incoming field for every input. For either strict end pairing it becomes negative at incoming −1. The change between settings, combined with the boundary signs on the zero-sum plane, determines all three launch populations. A common additive offset cancels. The cost of the isolated companion remains unidentified.
+
+## Does a probe notice the upper?
+
+[Yes on every eligible three-holder path](../../research/repair_geometry/README.md#do-we-need-another-settlement) of the four small spheres with the archived sharp preparations. At count four, erasing the neutral upper changes at least one lower address probability by .04428 or more. This compares a moving lower with and without a neighbour. A common phase in either inventory remains invisible to the detector. No portable cost follows.
