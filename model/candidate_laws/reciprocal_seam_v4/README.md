@@ -10,7 +10,23 @@
 
 ## Current research
 
+**[Can a collision weigh a pair?](openwave/rest_reference/passage.md)** Two collision measurements predict a stationary frequency of 1.85428 radians per sweep. An independent local clock gives 1.85459. [After the encounter](openwave/rest_reference/continued.md) the two left reports stay close and the third stays separate with probability above 99.2% at each of 40 further complete stops. This comparison leaves the absolute energy scale free.
+
+**[What an early charge report excludes](openwave/row_13/intact.md)** On the signed ten a successful count-12 report rules out an earlier vacancy between neutral charged fragments at completed counts. A [fixed detector](openwave/row_15/phase_filter.md) that rejects the later split contribution works for only three consecutive stops in its restricted space. [Keeping the wider colour comparison](openwave/row_13/common.md) recovers both the launch and the count with probability .085 across eight stops. [A reference chosen at launch](openwave/row_15/calibrated.md) gives unequal phase increments.
+
+**[What the action predicts](research/observer_clock/ACTION.md)** The exchange gives a collision phase and a [local response to changing the contact duration](openwave/consensus/local_duration.md). [Two moving charges](openwave/threshold_readout/rank_price.md) test the price at the same contact with the companion on either side. The coefficient stays fixed in these comparisons.
+
+**[Can motion pay for an electric crossing?](openwave/rest_reference/step.md)** On a 200-holder guide a weak step almost balances. At a stronger step the field and the moving pulse both gain. [Three endpoint frequencies](openwave/rest_reference/refraction.md) determine inertia on a supplied standing wave. A [sharp transmission threshold](openwave/threshold_readout/edge.md) appears even with constant electric coupling.
+
+**[Can another observer collect the difference?](openwave/row_15/receiver.md)** On the signed ten, a separate receiver cannot collect different amounts while preserving perfect phase contrast. [Allowing common work](openwave/row_15/prices.md) still excludes the 63 tested terms as an additive price. [A collision after a split](openwave/row_13/fragment.md) can recreate the compact colour and charge signals. Binding and absolute rest energies remain open.
+
+**[What an electric impulse weighs](openwave/rest_reference/local_force.md)** · Four local charge frequencies predict an inertia of 2 in cell and sweep units. A different launch checks it. The [stationary beat and measured currents](openwave/rest_reference/shell.md) disagree with identifying the two sweep phases as opposite relativistic energies. [One terminal charge return](openwave/rest_reference/return_bound.md) also excludes balancing the electric change by the free phase energy alone.
+
+**[What the same twelve holders can measure](openwave/SHARED.md)** · The prepared neutral nine gives three positive inner bands and three negative outer bands at two stops. [Row 14](openwave/row_14/centre.md) is now Partial locally for that profile. [A work comparison](openwave/row_13/work.md) rules out a family of 63-term energy formulas on the same release. [The source action](openwave/row_13/memory.md) predicts the six return amplitudes with memory. [Two recoil controls](openwave/rest_reference/pair_inertia.md) keep the absolute rest energy open.
+
 **Repair strict disagreements. Preserve equally valid alternatives coherently. Record what observers actually distinguish.**
+
+[**Shared tests for rows 04, 13, 14, 15 and 23**](openwave/SHARED.md) · A four-holder phase comparison predicts the return of four charges on the extended Level 202 guide. The result depends on a prepared symmetry of the three positive labels. The [persistence test](openwave/onset/gauge_duration.md) now allows for lost signals and checks for hidden memory. Neither result requires changing the registered repair.
 
 **[What pays for motion?](openwave/local_energy/PATCH.md)** [One distant comparison](openwave/local_energy/REMOTE.md) rules out an additive energy for the proposed moving charge. [Waiting for a full cycle](openwave/local_energy/SCHEDULE.md) cannot restore that balance. A field-dependent energy on the two contacts still restricts what the centre can report. [One wider field comparison](openwave/local_energy/ISOLATE.md) permits exact transfers through changes of partner and [retains the booked gauge comparison](openwave/local_energy/PORT.md) with a reference, at the cost of trapping a field signal. On registered v4, [early compactness](openwave/charged_bound/split.md) and [the first price increase](openwave/charged_bound/pump.md) can now be tested separately.
 

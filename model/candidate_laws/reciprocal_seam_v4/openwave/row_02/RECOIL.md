@@ -101,6 +101,14 @@ A constant ruler gives zero response. The result excludes uniform free
 drift after a kick over the first two sweeps on this apparatus.
 A confined particle could also fail that comparison.
 
+The [same checks](test_recoil.py) give π/4 < d₁ < π/2 < d₂ < 3π/4 and
+d₁+d₂ > π+.0079 in every block, with the gaps ordered increasingly.
+Consequently cos(2d₁) < cos(2d₂) < 0. For a nonzero response let a,b
+be the two weighted sine terms at sweep two, including the factor two.
+Then a ≥ 0, b ≤ 0. If a+b is negative, the response has already reversed.
+Otherwise a > 0 and J(4) = 2[a cos(2d₁)+b cos(2d₂)] is strictly negative.
+This sign test uses the same ruler for the pulse and readout.
+
 For a separate prediction put u = 2(cos d₁ + cos d₂) and
 v = 1 + 4 cos d₁ cos d₂. Each sine in the response satisfies a
 second-order recurrence. Multiplying the two recurrence polynomials

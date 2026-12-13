@@ -17,7 +17,13 @@ seed 2026120202, release `20261203-electric-seams-v1`, manifest SHA-256
 `da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07`.
 The [source check](../slice202/guide_alias.py) binds every address and
 priority to the deposited selection and rebuilds all seven local counts
-per sweep. Each holder counts continuing reports after release, including
+per sweep. With `--mounted`, the reader also rebuilds the guide from the
+Level 202 manifest, central route and material arrays on My Passport.
+It checks every selected address and priority against the deposited
+guide. For a different mount, pass the path to `level202-r13952` as
+`archive` in `guide.read(mounted=True, archive=path)`.
+
+Each holder counts continuing reports after release, including
 waits. One cell is two successive links. No clock or length conversion to
 the laboratory is assumed.
 
@@ -31,8 +37,9 @@ report opposite readings, with the left report
 Supply fixed exterior divergence −f−3 at the left endpoint 1372060505
 and f at the right endpoint 1375009276, zero elsewhere. These sum to
 the charge in thirds. This specifies boundary data on the tree. We
-have no record of preparing this exterior in the full sphere. Observer
-0's acquired journal supplies the route. These releases are new.
+have no record of preparing this exterior in the full sphere. The route
+comes from the acquired records of observer 0. The releases are
+simulated follow-ups.
 
 At the chosen stop the origin and the other holders compare whether the
 negative report is back. Count every launch, including every miss. The
@@ -77,7 +84,7 @@ diagonal and cancels in a return at every power. In particular split each
 holder's cost equally among its incident contacts and equally before
 and after each rotation. The resulting contact matrices are symmetric.
 
-We can now reorder these matrices into two alternating sets for this
+We can reorder these matrices into two alternating sets for this
 one detector. Reversing the entire product transposes it and preserves
 the return, so first fix the required order of the two contacts at the
 origin. Adjacent exchanges of disjoint operations are harmless. Moving

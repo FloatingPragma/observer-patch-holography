@@ -11,7 +11,7 @@ same path with the same four singles nearly triples both quantities.
 | Alternating references | Half the nearest gap, radians per sweep | Kinetic inertia, sweeps per squared cell | Probability of reaching the first eight sites at sweep 5 |
 | --- | ---: | ---: | ---: |
 | −1, −2 | .0642784 to .0642886 | .1284770 to .1284974 | .534854 |
-| 0, −3 | .1926241 to .1926276 | .3831014 to .3831086 | .431091 |
+| 0, −3 | .1926240 to .1926276 | .3831013 to .3831085 | .431091 |
 
 The gap is the minimum phase separation of the two branches of the
 **interior transfer rule**. The inertia comes from its curvature at
@@ -116,8 +116,9 @@ finds .226967 or .076823 in the two backgrounds. The competing signs
 predict .19544 to .19682 or .04749 to .04819. The surviving sign
 predicts the returns at 40 at sweeps 13 and 20. Both tests pass.
 At 20 the measured probabilities are .037430 and .043346. Reversing
-all slopes independently preserves the twelve home returns but changes
-the reading at 0 at sweep 11 by over .06 on both preparations.
+all slopes together by substituting −3−f for f preserves the twelve
+home returns but changes the reading at 0 at sweep 11 by over .06 on
+both preparations.
 
 ## The physical test
 
@@ -130,7 +131,7 @@ cos ω = A cos β + p cos k. The nearest separation is 2δ where
 This defines the kinetic inertia for the stated cell and clock.
 If δ were a rest energy with this inertia, their ratio would require
 a squared speed δp/sin δ. The intervals are .5003106 to .5003113 and
-.5028013 to .5028020. **No single conversion works for both.**
+.5028013 to .5028021. **No single conversion works for both.**
 Even on one preparation the squared group velocity of either branch
 is p² sin² k/(1−q²) ≤ p, by convexity of the square applied to
 q = A cos β + p cos k. The required ratio exceeds p. Thus using a

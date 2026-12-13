@@ -4,9 +4,12 @@ from pathlib import Path
 import json
 import sys
 import numpy as np
+import sympy as sp
+from mpmath import mp
 from scipy.linalg import qr
 
 from ..local_flight import local
+from ..clocked_impulses.resolved import powers, resolve
 from ..local_copies.read import meter_pair
 from ...row_23.charge_probe import study as prior
 
@@ -20,26 +23,40 @@ UNIT = 10**14
 
 
 def spectral(H, H1):
-    # Vacuum correlations alone determine complex kick coordinates.
-    lam, Q = np.linalg.eigh(H)
-    assert abs(lam[:26]).max() < 1e-10 and lam[26] > 0.023
-    W = Q[:, 26:] / np.sqrt(lam[26:])
-    phases, T = np.linalg.eig(W.conj().T @ H1 @ W)
-    order = np.argsort(-np.angle(phases))
-    B = T[:, order].conj().T @ W.conj().T @ H
-    B *= np.exp(-1j * np.angle(B[:, :1]))
-    return phases[order], B
+    # The input Gram matrices retain the original 14-place observations.
+    # Their eigenspaces and the inverse commands need guard digits.
+    with mp.workdps(35):
+        h, h1 = mp.matrix(H.tolist()), mp.matrix(H1.tolist())
+        lam, q = mp.eighe(h)
+        assert max(map(abs, list(lam)[:26])) < 1e-10 and lam[26] > 0.023
+        w = q[:, 26:] * mp.diag([1 / mp.sqrt(x) for x in list(lam)[26:]])
+        phases, t = mp.eig(w.H * h1 * w)
+        order = sorted(range(26), key=lambda i: -mp.arg(phases[i]))
+        b = t.H * w.H * h
+        rows = [b[i, :] * mp.exp(-mp.j * mp.arg(b[i, 0])) for i in order]
+        return np.array([phases[i] for i in order], complex), np.array(
+            [list(row) for row in rows], complex
+        )
+
+
+def contract(a, b):
+    """Keep scalar multiply-adds in a fixed order on the 10^-14 detector grid."""
+    return np.asarray(np.asarray(a, object) @ np.asarray(b, object), complex)
 
 
 def echo(a, S, V, gap, n, b):
     # Rows of b are coherent inputs. Compute the two actual outgoing
     # coherent arms, adding phases both when writing and when erasing.
-    x = b @ np.linalg.matrix_power(S, n).T
-    y = (b + a) @ np.linalg.matrix_power(V, n).T
-    phase = -n * gap + (b.conj() @ a - y.conj() @ a).imag
-    y = y - a
-    q = (x.conj() * y).sum(axis=-1)
-    return np.exp(1j * (phase + q.imag) - 0.5 * (abs(x - y) ** 2).sum(axis=-1))
+    x = contract(b, np.linalg.matrix_power(S.astype(object), n).T)
+    y = contract(b + a, np.linalg.matrix_power(V.astype(object), n).T)
+    phase = -n * gap + (contract(b.conj(), a) - contract(y.conj(), a)).imag
+    y -= a
+    phase += (x.real * y.imag - x.imag * y.real).sum(axis=-1)
+    norm2 = ((x.real - y.real)**2 + (x.imag - y.imag)**2).sum(axis=-1)
+    with mp.workdps(35):
+        values = [complex(mp.exp(mp.mpc(r, u))) for r, u in
+                  zip(np.ravel(-norm2 / 2), np.ravel(phase), strict=True)]
+    return np.array(values).reshape(np.shape(phase))
 
 
 def sample(z):
@@ -54,7 +71,9 @@ def recover(raw):
 
 def derivative(z):
     # Last two indices are power and phase. Include all outcomes.
-    return ((z.mean(axis=-1) * np.exp(STEP * np.arange(4))) @ COEFF) / (6 * STEP)
+    with mp.workdps(35):
+        weight = np.array([float(mp.exp(STEP * i)) for i in range(4)])
+    return (z.mean(axis=-1) * weight * COEFF).sum(axis=-1) / (6 * STEP)
 
 
 def phasespace(f, B):
@@ -62,7 +81,12 @@ def phasespace(f, B):
     # the vacuum two-meter covariance and half the signed kick shift.
     lags = np.arange(SLOTS[-1] + 2)
     F = f.field[f.edges.index(local.PAIR)]
-    raw = (f.phase[None, :] ** lags[:, None]) @ (F**2)
+    with mp.workdps(35):
+        weights = [mp.mpf(float(x))**2 for x in F]
+        raw = np.array([
+            complex(mp.fsum(z ** int(n) * w for z, w in zip(f.unit, weights, strict=True)))
+            for n in lags
+        ])
     values = np.round(raw.real, 14) + 1j * np.round(raw.imag, 14)
 
     def lag(d):
@@ -73,7 +97,9 @@ def phasespace(f, B):
     H1 = lag(t + 1)
     np.testing.assert_allclose(H, B.conj().T @ B, atol=1e-11, rtol=0)
     phases, approx = spectral(H, H1)
-    P = np.linalg.inv(np.vstack([approx.real, approx.imag]))
+    with mp.workdps(35):
+        commands = mp.matrix(np.vstack([approx.real, approx.imag]).tolist())
+        P = np.array((commands**-1).tolist(), float)
     hidden = B @ P
     orientation = np.diag(hidden[:, :26])
     np.testing.assert_allclose(
@@ -162,18 +188,24 @@ def contact(ref, f, B, P, take, D, phases):
     q[ref["owners"][0]] = -3
     q[[12, 19, 45]] = 1
     dx = 3 * D[:, f.edges.index(tuple(ref["owners"]))]
-    g = dx @ np.linalg.pinv(D @ D.T) @ (2 * q + dx) / 108
+    # Both charges sum to zero. Fix one potential and use the exact cut inverse.
+    assert q.sum() == dx.sum() == 0 and np.array_equal(D, D.astype(int))
+    cut = sp.Matrix((D @ D.T)[1:, 1:].astype(int))
+    change = sp.Matrix(dx[1:].astype(int))
+    total = sp.Matrix((2 * q + dx)[1:].astype(int))
+    g = float((change.T * cut.inv() * total)[0] / 108)
     assert abs(g - ref["stationary"] / prior.UNIT) < 1e-12
     # In the same pulse window generate every spectral input, with no
     # operation after the opening except terminal charge readout.
     powers = np.sqrt(STEP * np.arange(4))
     z = powers[:, None] * PHASES
-    X = (B @ P[:, :26]).T[:, None, None, :]
-    Y = (B @ P[:, 26:]).T[:, None, None, :]
+    X = contract(B, P[:, :26]).T[:, None, None, :]
+    Y = contract(B, P[:, 26:]).T[:, None, None, :]
     samples = X * z.real[:, :, None] + Y * z.imag[:, :, None]
     experiments = []
     high_program = samples[:, -1, :, :] * (0.5 / np.sqrt(3 * STEP))
-    for name, V in [("ordinary", S), ("rotation", H @ S @ H), ("wrapped", alias)]:
+    rotated = contract(contract(H, S), H)
+    for name, V in [("ordinary", S), ("rotation", rotated), ("wrapped", alias)]:
         for j, n in enumerate((1, 13)):
 
             def measure(incoming):
@@ -212,9 +244,8 @@ def contact(ref, f, B, P, take, D, phases):
                 recovered = c / (1 - phases.conj())
                 _, _, bright, dark = prior.basis(recovered)
                 programs = np.stack([bright, dark])
-                held = programs.real @ high_program.reshape(
-                    26, -1
-                ) + programs.imag @ np.roll(high_program, -1, axis=1).reshape(26, -1)
+                held = contract(programs.real, high_program.reshape(26, -1))
+                held += contract(programs.imag, np.roll(high_program, -1, axis=1).reshape(26, -1))
                 held = held.reshape(2, 4, 26)
             if name == "ordinary" and n == 13:
                 packet_signs = measure(held)
@@ -284,11 +315,12 @@ def run(mounted=False):
         raw["archive_sha256"] == digest and raw["manifest_sha256"] == local.src.PINS[0]
     )
     assert sorted(strict) == [tuple(x["owners"]) for x in raw["contacts"]]
-    f = local.Field(c.toarray(), area, t.seams, 1)
-    B = -1j * f.field[t.seams.index(local.PAIR), :, None] * f.phase[:, None] ** SLOTS
+    f = resolve(local.Field(c.toarray(), area, t.seams, 1))
+    rotations = np.array([powers(f, n) for n in SLOTS])
+    B = -1j * f.field[t.seams.index(local.PAIR), :, None] * rotations.T
     P, H, phases = phasespace(f, B)
     take, control = check_span(B, H)
-    A = f.field[t.seams.index(local.PAIR)] * f.phase[None, :] ** SLOTS[:, None]
+    A = f.field[t.seams.index(local.PAIR)] * rotations
     frame = verify_incident(A, B[:, take])
     np.testing.assert_allclose(frame, H[np.ix_(take, take)], atol=5e-10, rtol=0)
     residual = (2e-12 + (502e-12) ** 2) * 19001 / 4

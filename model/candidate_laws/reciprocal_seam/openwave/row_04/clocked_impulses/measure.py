@@ -8,6 +8,7 @@ import numpy as np
 from scipy.special import betaincinv
 
 from ..receiver_first import measure as prior
+from .resolved import powers as rotations, resolve
 from ...row_23.local_threshold import study as clock
 
 HERE = Path(__file__).parent
@@ -83,7 +84,7 @@ def samples(f, theta, vectors, order):
         delay = 2**k
         # The pulse and its reciprocal are built from equal-age data, not
         # from an estimate of the output phase. Only scoring uses theta.
-        z = ((vectors**2) @ np.exp(1j * np.angle(f.phase) * delay))[order]
+        z = ((vectors**2) @ np.exp(1j * f.angles * delay))[order]
         C = odd(z) / odd(1.0)
         score = C * np.exp(1j * delay * theta)
         dark = np.maximum(0, 1 - score.real) / 2
@@ -121,7 +122,7 @@ def local(f, t, words, bright):
         if r["sign"] < 0:
             continue
         n = r["age"]
-        cross = F @ (a * f.phase**n)
+        cross = F @ (a * rotations(f, n))
         overlap = np.sinh(S * cross) / sinh(S)
         direct = abs(overlap) ** 2
         j = int(np.argmax(direct))
@@ -163,10 +164,10 @@ def run(mounted=False):
     prices = json.loads(clock.FILE.read_bytes())
     for d in (prev, prices):
         assert d["manifest_sha256"] == src.PINS[0] and d["archive_sha256"] == digest
-    f = clock.local.Field(c.toarray(), area, t.seams, 1)
+    f = resolve(clock.local.Field(c.toarray(), area, t.seams, 1))
     vectors, order, powers, bright = calibrated_modes(t, f)
     theta = np.array(prices["angles"]) / prices["unit"]
-    assert max(abs(theta + np.angle(f.phase))) < 1e-10
+    assert max(abs(theta + f.angles)) < 1e-10
     bank = samples(f, theta, vectors, order)
     counts = costs(MAX_AGE)
     p = 36 * S / odd(1.0)

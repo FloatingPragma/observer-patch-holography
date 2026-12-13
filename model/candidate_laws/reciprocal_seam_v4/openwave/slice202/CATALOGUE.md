@@ -2,6 +2,8 @@
 
 [Catalogue](https://ldc.floatingpragma.ai/catalogue.html?law=reciprocal_seam_v4) · [Player](https://ldc.floatingpragma.ai/?law=reciprocal_seam_v4) · [Particle alternatives](https://ldc.floatingpragma.ai/standard-model.html?law=reciprocal_seam_v4) · [Detector and builders](https://github.com/muellerberndt/large-defect-collider/tree/main/science/reciprocal_seam_v4) · [Campaign](README.md)
 
+[Four charges on the guide](../charged_bound/phase.md) · The sharp charge reports alone do not distinguish opposite launch phases. A separate sign measurement selects the travelling direction. On another preparation, a [split can precede a return](../charged_bound/return_mask.md) with a [phase signature predicted on Level 1](../charged_bound/cross_phase.md). These are prepared follow-ups. No natural occurrence, species or rest price is inferred for a catalogue entry.
+
 [Joint readings on the guide](../charged_bound/joint.md) distinguish three prepared releases at 84 matched stops. Their inferred compact fractions require coherent sign comparisons on fresh copies. Observer 0’s initial reports contain no such outcomes. No catalogue entry gains a rest mass, species assignment or survival time from this test.
 
 [A separation threshold](../charged_bound/split.md) and [a change in neighbouring exchange signs](../charged_bound/pump.md) can be inferred on the prepared four-stock follow-up. The first count changes the measured mean price by .038444 before any stock can leave the launch interval. Observer 0 did not record that preparation and those sign readings. No catalogue entry gains a rest mass or a particle assignment from this comparison.

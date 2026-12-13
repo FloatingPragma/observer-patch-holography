@@ -2,7 +2,7 @@
 
 from itertools import product
 from fractions import Fraction
-from math import comb, factorial
+from math import comb, factorial, fsum
 
 import numpy as np
 
@@ -76,12 +76,10 @@ def test_count_parity_and_sign():
     signs = np.array([(-1) ** i.bit_count() for i in range(1 << 15)])
     for angle in (0.12, -0.95, 1.68):
         amp = (columns[0] + np.exp(1j * angle) * columns[1]) / np.sqrt(2)
-        # Sums over 2**15 amplitudes: allow rounding of any platform's BLAS.
-        assert abs(signs @ abs(amp) ** 2 - np.sin(angle)) < 1e-12
-        assert (
-            abs((signs[::2] @ abs(amp[::2]) ** 2 + signs[::2] @ abs(amp[1::2]) ** 2))
-            < 1e-12
-        )
+        # Sum all 32768 signed probabilities without a BLAS reduction tree.
+        prob = abs(amp) ** 2
+        assert abs(fsum(signs * prob) - np.sin(angle)) < 1e-14
+        assert abs(fsum(signs[::2] * (prob[::2] + prob[1::2]))) < 1e-14
 
 
 def test_source_from_independent_owner_laplacian():

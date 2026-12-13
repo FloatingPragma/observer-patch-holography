@@ -3,13 +3,15 @@
 from argparse import ArgumentParser
 from hashlib import sha256
 from itertools import combinations
-from math import lcm
 from fractions import Fraction
-import sympy as sp
 import json
+from math import lcm
 from pathlib import Path
+from types import SimpleNamespace
 
+from mpmath import mp
 import numpy as np
+import sympy as sp
 
 from ....electric import repair_terms
 from ...row_04.equal_visit import acquire
@@ -207,6 +209,35 @@ def contact(f, D, pinv, key):
     )
 
 
+def resolved_modes(f, keys):
+    """Resolve the 10^-14 detector grid before rounding individual lines."""
+    with mp.workdps(40):
+        b = mp.matrix(f.c.tolist())
+        for j, area in enumerate(f.area):
+            b[:, j] /= mp.sqrt(float(area))
+        values, vectors = mp.eigsy(b.T * b)
+        assert abs(values[0]) < mp.mpf("1e-35")
+        k = list(values)[1:]
+        nu = [mp.sqrt(x * (1 - x / 36)) for x in k]
+        phase = np.array([complex(1 - x / 18, -y / 3) for x, y in zip(k, nu)])
+        write = np.zeros_like(f.write)
+        for key in keys:
+            i = f.edges.index(key)
+            u = b[i, :] * vectors[:, 1:]
+            write[:, i] = [
+                complex(a * (y - mp.j * x / 6) / (x * mp.sqrt(36 * y)))
+                for a, x, y in zip(u, k, nu)
+            ]
+            # A change in eigenvector sign rotates both write and analyser.
+            np.testing.assert_allclose(
+                abs(write[:, i]), abs(f.write[:, i]), atol=1e-12, rtol=0
+            )
+        np.testing.assert_allclose(phase, f.phase, atol=1e-13, rtol=0)
+        return SimpleNamespace(
+            edges=f.edges, k=np.array(k, float), phase=phase, write=write
+        )
+
+
 def run(mounted=False):
     t, c, area, D, strict, digest = acquire.chart(1, mounted)
     assert strict == {(1, 3): 1, (10, 11): 1, (25, 66): 1}
@@ -225,9 +256,10 @@ def run(mounted=False):
         < 1e-12
     )
     D = D.toarray()
-    G = np.linalg.pinv(D @ D.T)
+    f = resolved_modes(f, strict)
     exact = sp.zeros(80)
     exact[1:, 1:] = sp.Matrix((D @ D.T)[1:, 1:].astype(int)).inv()
+    G = np.array(exact, float)
     return dict(
         release=acquire.native.RELEASE,
         manifest_sha256=acquire.PINS[0],

@@ -53,3 +53,26 @@ $\langle T^\dagger e^{-ihH}T e^{ihH}\rangle$
 by this factor. Hence even a mean-matched line has an ambiguous phase relative to its separate blank. At general shifts the components can split. A sharp difference is essential. A mean hypercharge alone does not give the identity.
 
 The [native total-load shift](../native_mass_identifiability/README.md) is common to the **whole** apparatus. The other arm supplies the inverse factor exactly. No terminal reading resolves that shift. When weak and colour inventories are separately conserved with no relative phase reference, the [continuous ambiguity](../vacuum_reference/README.md) already permits a shift proportional to $-2Y$. The fifth-turn test needs only total-load conservation and equal exposures. It applies to this assignment of a single-arm rest phase. An independently calibrated recoil law or a proper-time comparison with measured coupling to the same tag could still fix a mass. [Reproduction](README.md#reproduction)
+
+## Can an exactly equal load carry either charged lepton weight?
+
+Compare the weak current of the whole tagged arm with its blank in the same calibrated weak frame. Count a double as one upper and one lower. In units of $e$, $Q=C/3-L$ with $L$ the lower count. For any finite replacement with $\Delta Q=-1$ and $\Delta N=0$, integrality gives $\Delta C=3k$. Hence
+
+$$
+\Delta Y=5k/2,\qquad t=\Delta T_3=\Delta Q-\Delta Y=-1-5k/2 .
+$$
+
+Every allowed $t$ lies outside $[-1/2,1/2]$. This excludes both the charged weak doublet weight and the weak singlet weight for the **replacement**. The outgoing lower alone can have $T_3=-1/2$. For example, replacing U with L in the [four-single comparison](TRANSFER.md) gives $t=-1$ at W. This test assumes the stated weak-current identification and says nothing about spatial spin.
+
+Observers 11 and 10 can score one bit, $|t|\le1/2$, by comparing half the upper-minus-lower counts on the blank and delivered words. For a coherent transition use the output and a retained dual input reference. Every supported matrix element has the same exclusion on their difference. Weak-neutral field dressing preserves it. If the two sharp conditions hold jointly with probability at least $1-\epsilon$, the bit has probability at most $\epsilon$. Separate unpaired marginals do not establish that joint condition.
+
+The [exact control](load_balance.py) uses the first blank at depth zero with three uppers at B slots 1, 3, 6, a double at 7 and three balancing colours at 8, 9, 10. These are supplied stocks on the Level 4 replica. Keep repairs parked. In all four booked comparisons the bridge reads three thirds outward at 10 and the inverse restores the blank.
+
+| What A receives or exchanges | $\Delta N$ | $t$ | Bit |
+|---|---:|---:|---:|
+| Upper exchanged for B's lower | 0 | −1 | 0 |
+| Three colours exchanged for B's three uppers | 0 | 3/2 | 0 |
+| Lower into a vacancy | 1 | −1/2 | 1 |
+| Double into a vacancy | 2 | 0 | 1 |
+
+Mixing the first two with probabilities $4/5,1/5$ reproduces the single's mean. Using $3/5,2/5$ reproduces the double's mean. The bit distinguishes both mixtures exactly. Since $(t+1)(t-3/2)\ge0$, their variances 1 and $3/2$ are the respective minima among all equal-load replacements with those means. [Independent enumeration and controls](test_load_balance.py)

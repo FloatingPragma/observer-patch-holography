@@ -2,6 +2,14 @@
 
 **Registered v4 · Open locally · Expected 🚧.** [OpenWave criterion](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L94-L137) · [Assessment](../REVIEW.md) · [Specification](../../SPEC.md)
 
+**[Measure the shift after a collision](../rest_reference/passage.md)** and compare the outgoing signal with the target and probe sent alone. The corrected phase estimate is 1.85428 radians per sweep versus 1.85459 on a separate stationary reference. The [actual finite packet](../rest_reference/packet_clock.md) reads 1.85311 [before and after](../rest_reference/outgoing.md) at the quoted precision. Its placement remains [compact after passage](../rest_reference/continued.md) in the tested window. These relative measurements preserve the number of stocks. A common price for creating each stock still cancels.
+
+[Three stationary charge frequencies](../rest_reference/refraction.md) recover an inertial coefficient of 2 per two-link cell and five-count sweep. A second launch checks a predicted ratio on the far side. The [moving pulse](../rest_reference/step.md) detects a relative price but also a whole-turn ambiguity. The same inventory is present at each stop, so an arbitrary common stock cost still cancels.
+
+[One local charged impulse](../rest_reference/local_force.md) predicts an inertia of 2 and a relative gap of π on the seven holders. The [measured currents](../rest_reference/shell.md) exclude reading that gap as twice the rest energy of opposite relativistic branches using translation phase and sweep phase. The nonlinear sine relation holds on the alternating continuation. The launched pulse can disperse.
+
+[Swap which pattern receives the impulse](../rest_reference/gap_mass.md). A stationary two-upper gap of 1.287002 radians per sweep appears to give an inertia of four. Moving the reference accounts for this result. [Interfere a compact pair with two distant uppers](../rest_reference/pair_inertia.md). The signed inverse curvatures agree but the phases differ by 1.854590 radians per sweep. Both controls count the same stocks on both arms. They leave the absolute rest energy uncalibrated.
+
 A [round trip one count later](../influence/README.md) gives a relative field price. Every complete arm carries the same stocks for the same duration. The change in field price survives while any common price per stock cancels.
 
 A [short calibration](../threshold_readout/origin.md) predicts the stationary frequency from four early probabilities. At count twenty [B’s neutral occupancy](../rest_reference/discrimination.md) separates all twelve coherent histories despite shared frequencies. Knowing the history still leaves the price per conserved upper arbitrary.
@@ -50,7 +58,8 @@ different factors. A common conversion between them fails.
 ## Which frequency is still missing?
 
 [Two stops and coherent launches](TOMOGRAPHY.md) recover all 25
-frequencies on each finite path up to a common shift. Relative phases
+sweep eigenphases modulo 2π up to one common shift for each background.
+They do not select an unwrapping or a common energy zero. Relative phases
 from the second stop remove the separate row ambiguities of the first.
 Any label preserved by a sweep and the sharp left endpoint detector
 acts by one scalar on this sector.
@@ -74,6 +83,6 @@ for study in pair oscillation recoil sharp guide staggered tomography
 do
     python -B -W error -m "$p.$study" || exit 1
 done
-python -B -m pytest -q -W error -o consider_namespace_packages=true model/candidate_laws/reciprocal_seam_v4/openwave/row_02
+python -B -m pytest -q -W error -o consider_namespace_packages=true model/candidate_laws/reciprocal_seam_v4/openwave/row_02 model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/{beat,discrimination}_test.py
 (cd Lean && lake env lean ../model/candidate_laws/reciprocal_seam_v4/openwave/row_02/ChargeReading.lean)
 ```

@@ -7,6 +7,7 @@ import json
 from math import acos, log, sin
 from pathlib import Path
 
+from mpmath import mp
 import numpy as np
 from scipy.linalg import expm
 import sympy as sp
@@ -73,6 +74,42 @@ def prepare(chart, receiver, swap):
     return m, e, kick
 
 
+def resolved_rates(m, initial, kick, local, levels):
+    """Contract the same truncated oscillators with guard digits before rounding."""
+    # The unshifted arm has only the ground state, so the cross term needs
+    # one matrix element per mode. The common load phase cancels exactly.
+    assert not any(m.T * initial)
+    ctx = mp.clone()
+    ctx.dps = 45
+    gram = m.T * m
+    eig, axes = ctx.eigsy(ctx.matrix(gram.tolist()))
+    curl = m.T * kick
+    field = initial + kick - m * gram.inv() * curl
+    delta = (field.dot(field) - initial.dot(initial)) / 36
+
+    def number(x):
+        return ctx.mpf(int(x.p)) / int(x.q)
+
+    price = number(delta) + ctx.mpf(str(local))
+    turns = [ctx.acos(1 - k / 18) for k in eig]
+    ladder = ctx.zeros(levels)
+    for j in range(1, levels):
+        ladder[j, j - 1], ladder[j - 1, j] = ctx.sqrt(j), -ctx.sqrt(j)
+    factors = []
+    for i, t in enumerate(turns):
+        v = sum(axes[j, i] * number(x) for j, x in enumerate(curl))
+        amp = v / ctx.sqrt(eig[i] * 108 * ctx.sin(t))
+        col = ctx.expm(amp * ladder)[:, 0]
+        factors.append([a * a for a in col])
+    rows = []
+    for n in (1, 2, 3):
+        z = ctx.exp(-1j * n * price / 3)
+        for t, weights in zip(turns, factors, strict=True):
+            z *= sum(w * ctx.exp(-1j * n * t * j) for j, w in enumerate(weights))
+        rows.append([int(ctx.nint((1 + x) * 10**14 / 2)) / 10**14 for x in (z.real, z.imag)])
+    return rows
+
+
 def simulate(m, initial, kick, terms, *, local=0, per_load=0, levels=16):
     """Propagate the oscillator arms, project back onto the full incoming column."""
     matrix = np.asarray(m, dtype=float)
@@ -104,7 +141,9 @@ def simulate(m, initial, kick, terms, *, local=0, per_load=0, levels=16):
             blank = sum(v * (setting if d else 1) for d, v in paths)
             entry.append(round(float(np.vdot(blank, blank).real), 14))
         rows.append(entry)
-    return rows
+    resolved = resolved_rates(m, initial, kick, local, levels)
+    assert np.allclose(rows, resolved, rtol=0, atol=2e-14)
+    return resolved
 
 
 def run():

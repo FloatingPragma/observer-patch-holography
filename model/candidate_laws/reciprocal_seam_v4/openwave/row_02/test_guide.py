@@ -102,3 +102,19 @@ def test_reject_missing_or_unresolved_banks():
         for bad in ([g.TRIALS, 0], [1, 2], [True, g.TRIALS-1]):
             with pytest.raises(ValueError):
                 fn([bad, *row[key][1:]])
+
+
+def test_mounted_requires_the_same_route_and_priorities(monkeypatch, tmp_path):
+    data, *_ = g.guide_alias.setup()
+    calls = []
+
+    def changed(path):
+        calls.append(path)
+        priorities = data["priorities"].copy()
+        priorities[0] += 1
+        return {**data, "priorities": priorities}
+
+    monkeypatch.setattr(g.slice_guide, "read", changed)
+    with pytest.raises(ValueError, match="Mounted Level 202 guide"):
+        g.read(mounted=True, archive=tmp_path)
+    assert calls == [tmp_path]

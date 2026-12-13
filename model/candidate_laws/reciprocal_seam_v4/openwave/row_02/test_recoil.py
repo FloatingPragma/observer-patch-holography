@@ -23,7 +23,7 @@ def test_all_panels_and_delayed_forecast():
     assert DATA["electron_rest_energy"] is None
     for name, panel in DATA["panels"].items():
         measured = r.decode(panel["clock"], panel["recoil"])
-        assert measured == panel["reading"]
+        check(measured, panel["reading"])
         lo, hi = measured["line"]
         assert lo < LINES["panels"][name]["gap"] < hi
         assert max(panel["half_exchange_overlap"]) < 0.999
@@ -49,6 +49,12 @@ def test_spectral_moment_and_any_fixed_position_ruler():
             phases, modes = beat.multipliers(u)
             delta = phases[1:] - phases[0]
             assert 0.847 < min(delta) < max(delta) < 2.350
+            # Strict margins also cover the phase enclosure in beat_test.
+            assert pi/4 < delta[0] < pi/2 - 1e-5
+            assert pi/2 + 1e-5 < delta[1] < 3*pi/4
+            assert sum(delta) > pi + .0079
+            c1, c2 = np.cos(2*delta)
+            assert c1 < c2 < 0
             assert np.cos(delta).max() < (0.162 if parity else 0.662)
             for x in ([-1, 0, 1], [-7, 0, 4], [0, 1, 0], [1, 1, 2]):
                 w = modes[:, 0]

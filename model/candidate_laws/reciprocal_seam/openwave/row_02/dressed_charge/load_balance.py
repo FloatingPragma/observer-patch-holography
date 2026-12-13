@@ -106,6 +106,37 @@ def arm_reading(labels, arm):
     return source.readings([labels[i] for i in arm])
 
 
+def replacement_records():
+    """Four exact signed transfers on the first blank with a supplied store on B."""
+    blank, _ = prepare(MATCH, 0)
+    # Three upper singles and a double balanced by three colour singles.
+    for slot, stock in zip((1, 3, 6, 7, 8, 9, 10), (U, U, U, 6, 1, 2, 3), strict=True):
+        if blank[B[slot]]:
+            raise ValueError("Occupied store slot")
+        blank[B[slot]] = stock
+    routes = {
+        "weak_exchange": transpose(A[3], B[4]),
+        "colour_exchange": transpose(A[1], B[1])+transpose(A[6], B[3])+transpose(A[7], B[6]),
+        "single": transpose(A[0], B[4]),
+        "double": transpose(A[0], B[7]),
+    }
+    results = {}
+    for name, route in routes.items():
+        held, _ = walk(blank, route)
+        if walk(held, route[::-1])[0] != blank:
+            raise ValueError("Failed to return the store")
+        def difference(arm):
+            before, after = arm_reading(blank, arm), arm_reading(held, arm)
+            return {k: after[k]-before[k] for k in before}
+
+        a, b = difference(A), difference(B)
+        if (any(a[k]+b[k] for k in a) or a["thirds"] != -3
+                or source.transport(EDGES, held)[BRIDGE] != 3):
+            raise ValueError("Inconsistent transfer")
+        results[name] = dict(a, in_window=abs(a["twice_t3"]) <= 1)
+    return results
+
+
 def comparison(layout, depth):
     blank, routes = prepare(layout, depth)
     rows = []

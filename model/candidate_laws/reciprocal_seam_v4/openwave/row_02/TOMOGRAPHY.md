@@ -1,11 +1,11 @@
-# Which frequencies can the charge readers recover?
+# Which sweep phases can the charge readers recover?
 
-**All 25 frequencies up to one common shift, on each of the two
-25-holder preparations.** The holders use coherent launches and
-terminal charge reports at counts 6 and 12. The shifted and unshifted
-models agree even on every later charge comparison within this sector.
-This leaves the absolute rest assignment open even with a complete
-relative spectrum.
+**The charge readers recover all 25 eigenphases modulo 2π per
+six-count sweep, up to one common shift for each preparation.**
+The holders use coherent launches and terminal charge reports at
+counts 6 and 12. Any common shift cancels on every later comparison
+of equal duration within the same sector. The absolute rest assignment
+and the individual whole turns of an unwrapped frequency remain open.
 
 [Two preparations](STAGGERED.md) · [Reader](tomography.py) · [Spacings and errors](tomography.json) · [Tests](test_tomography.py) · [Finite algebra](ChargeReading.lean)
 
@@ -101,8 +101,29 @@ The larger accumulated bound plus √N a is an operator norm bound ε
 after a common phase adjustment. Each eigenvalue of either unitary
 lies within ε of the other spectrum, by expanding its unit eigenvector
 in the other orthonormal eigenbasis. The angular radius is 2 asin(ε/2).
-All 25 arcs are disjoint, hence each contains exactly one frequency.
+All 25 arcs are disjoint, hence each contains exactly one eigenphase.
 A spacing carries twice the angular error.
+
+### Reading the directed spectrum
+
+For each multiplier exp(−iω) take ω in radians per sweep, increasing
+in the direction of **decreasing** multiplier argument. The receipt
+keeps the list of spacings sorted by size and also gives the 25
+`relative_phases` in order of increasing ω. Start at the line just
+after the widest gap and assign it zero. The other entries reconstruct
+the corresponding multiplier ratios by exponentiating −i times each
+entry. This convention supplies no physical zero.
+
+Write η for the angular radius above. The largest gap exceeds the
+second largest by more than 4η. Even after deducting 4η the margins
+are above 2.875 and 2.619 radians respectively. Thus every compatible
+spectrum has the same starting line. Each relative angle differs from
+its true value by at most 2η, since only the line and its reference
+enter that difference. The reader stops if the widest gap is unresolved.
+A common price shift preserves the list. Complex conjugation leaves
+the sorted spacings unchanged but reverses the directed spectrum,
+changing at least one anchored angle by over .25 radians in both
+preparations. The coherent comparisons distinguish the two signs.
 
 | References | Angular error per sweep below | Smallest circular spacing in radians per sweep |
 | --- | ---: | ---: |

@@ -62,10 +62,23 @@ def schedule(values):
     return out
 
 
+def _work_inputs(record):
+    # Bind the provenance, ordered contexts and all work inputs exactly.
+    # The full receipt, including phase fits, is replayed in test_crossing.
+    keys = ("release", "manifest_sha256", "hashes", "half_q")
+    fields = ("faces", "to", "writer", "other", "stationary", "price1")
+    inputs = {k: record[k] for k in keys}
+    inputs["comparisons"] = [
+        {k: row[k] for k in fields} for row in record["comparisons"]
+    ]
+    return inputs
+
+
 def run():
     raw = (HERE / "result.json").read_bytes()
-    parent = json.loads(raw)
-    assert json.loads(json.dumps(compare.run(False))) == parent
+    parent = _work_inputs(json.loads(raw))
+    replay = _work_inputs(compare.run(False))
+    assert json.dumps(replay, sort_keys=True) == json.dumps(parent, sort_keys=True)
     matched = []
     ratios = []
     for row, p, j, w in cases():

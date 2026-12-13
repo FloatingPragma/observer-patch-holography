@@ -1,13 +1,15 @@
 """Weigh a sharp lower by return counts on the measured Level 202 guide."""
 
 from itertools import product
-from math import acos, asin, log, pi, sqrt
+from math import acos, asin, log, sqrt
+from pathlib import Path
 
 import numpy as np
 from scipy.linalg import expm
 
 from ...dynamics import PHASE_DENOMINATOR, RATE
 from ...research.free_records.box import cli
+from ..slice202 import guide as slice_guide
 from ..slice202 import guide_alias
 from .pair import TRIALS, mean, sample
 
@@ -17,6 +19,10 @@ LATE = tuple(range(16, 22))
 # Simultaneous 99% coverage for at most 64 binary frequencies.
 RADIUS = sqrt(log(128 / 0.01) / (2 * TRIALS)) + 1e-10
 CENTRE = guide_alias.START
+MOUNT = (
+    Path("/Volumes/My Passport/OPH Universes/Reciprocal Seam v4")
+    / "20261213-v4-r13952-01/observations/level202-r13952"
+)
 
 
 def sweep(v, layers, slope, origin, rate=RATE):
@@ -127,8 +133,8 @@ def late(rows):
         low, high = -1, 1
         for j, n in enumerate(LATE[1:-1], 1):
             values = [
-                (1 + ((n-1)*(2*n+1)*l + (n+1)*(2*n-1)*r)/m) / (4*n*n - 1)
-                for l, m, r in product(*amps[j-1:j+2])
+                (1 + ((n-1)*(2*n+1)*left + (n+1)*(2*n-1)*right)/mid) / (4*n*n - 1)
+                for left, mid, right in product(*amps[j-1:j+2])
             ]
             low, high = max(low, min(values)-1e-12), min(high, max(values)+1e-12)
         if low <= high:
@@ -138,8 +144,10 @@ def late(rows):
     return solutions
 
 
-def read(mounted=False):
+def read(mounted=False, *, archive=MOUNT):
     data, _, plan, _ = guide_alias.setup()
+    if mounted and slice_guide.read(Path(archive)) != data:
+        raise ValueError("Mounted Level 202 guide differs from the deposited selection")
     sites = data["source_offsets"]
     layers = [np.asarray(layer) for layer in plan]
     assert 2*max(EARLY + LATE) < min(CENTRE, len(sites) - CENTRE - 1)

@@ -1,12 +1,15 @@
 """One negative and one positive charge report against two neutral end pairs."""
 
+import argparse
+import json
 from math import asin, atan2, hypot, log, pi, sin, sqrt
+from pathlib import Path
 
 import numpy as np
 from scipy.linalg import expm
 
 from ...dynamics import PHASE_DENOMINATOR, RATE
-from ...research.free_records.box import cli
+from ...runner import check
 from .apparatus import PATHS, at, book, wiring
 
 TRIALS = 2**46
@@ -171,5 +174,38 @@ def read(mounted=False):
     )
 
 
+def check_replay(actual, saved):
+    """Allow one simulated event to change bins across the entire control bank."""
+    # Even at exactly (.3125, .3125, .375), NumPy multinomial draws at
+    # 2**46 trials can differ by one event across platforms. Each row must
+    # keep its total, so one reassignment costs exactly two in L1.
+    controls = actual["controls"]
+    reference = saved["controls"]
+    if controls.keys() != reference.keys():
+        raise ValueError("Changed simulated controls")
+    distance = 0
+    for name, panels in controls.items():
+        for panel, expected in zip(panels, reference[name], strict=True):
+            for row, original in zip(panel, expected, strict=True):
+                for counts in (row, original):
+                    mean(counts, (1, -1, 0))
+                distance += sum(abs(a - b) for a, b in zip(row, original, strict=True))
+    if distance > 2:
+        raise ValueError("More than one reassigned control event")
+    # Retain the usual strict count comparison for every observation and loss.
+    check(actual | {"controls": reference}, saved)
+
+
 if __name__ == "__main__":
-    cli(read, __file__)
+    if not __debug__:
+        raise RuntimeError("Enable assertions")
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--mounted", action="store_true")
+    parser.add_argument("--write", action="store_true")
+    args = parser.parse_args()
+    record = read(args.mounted)
+    out = Path(__file__).with_suffix(".json")
+    if args.write:
+        out.write_text(json.dumps(record, indent=2) + "\n")
+    check_replay(record, json.loads(out.read_bytes()))
+    print(out.name, "verified")

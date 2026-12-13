@@ -1,5 +1,6 @@
 """Cross-check the small balance against the electric stepper and a full control."""
 
+from fractions import Fraction
 from itertools import product
 
 import numpy as np
@@ -76,6 +77,38 @@ def test_discrete_offset_and_sharpness():
     assert 4*1+(-4) == 0 and (4*1+16)/5 == 4
     # A mean hypercharge alone would also admit a vacuum and a double.
     assert (1+np.exp(-2j*s.ANGLE))/2 != pytest.approx(np.exp(-1j*s.ANGLE))
+
+
+def test_charged_replacements_and_matched_mean_controls():
+    records = s.replacement_records()
+    assert all(r["thirds"] == -3 for r in records.values())
+    assert {k: (r["load"], r["twice_t3"], r["six_y"], r["in_window"])
+            for k, r in records.items()} == {
+        "weak_exchange": (0, -2, 0, False),
+        "colour_exchange": (0, 3, -15, False),
+        "single": (1, -1, -3, True),
+        "double": (2, 0, -6, True),
+    }
+    x, y = (Fraction(records[k]["twice_t3"], 2) for k in ("weak_exchange", "colour_exchange"))
+    for k, p, variance in (("single", Fraction(4, 5), 1), ("double", Fraction(3, 5), Fraction(3, 2))):
+        mean = p*x+(1-p)*y
+        assert 2*mean == records[k]["twice_t3"]
+        assert p*x*x+(1-p)*y*y-mean*mean == variance
+
+
+def test_weight_window_all_three_site_words():
+    # Independent sharp populations, including holes, determinants and colours.
+    def read(word):
+        weak = word.count(4)+word.count(5)+2*word.count(6)
+        colour = sum(word.count(j) for j in (1, 2, 3))
+        return weak+colour, sum(CHARGE_THIRDS[i] for i in word), word.count(4)-word.count(5)
+
+    words = [read(w) for w in product(range(7), repeat=3)]
+    changes = {u-t for n, q, t in words for m, r, u in words if m == n and r == q-3}
+    assert changes == {-2, 3}
+    for k in range(-100, 101):
+        t = -2-5*k
+        assert abs(t) >= 2 and (t+2)*(t-3) >= 0
 
 
 def test_all_count_intervals_and_failures(capsys):

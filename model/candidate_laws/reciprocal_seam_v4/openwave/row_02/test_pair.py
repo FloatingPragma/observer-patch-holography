@@ -1,5 +1,6 @@
 """Independent local spectra, direct electric subtraction and release controls."""
 
+from copy import deepcopy
 import json
 from itertools import product
 from math import hypot, sin
@@ -8,13 +9,12 @@ from pathlib import Path
 import numpy as np
 import pytest
 
-from ...runner import check
 from . import pair as p
 
 
 def test_sign_records_and_transfer_prediction():
-    data = p.read()
-    check(data, json.loads(Path(p.__file__).with_suffix(".json").read_bytes()))
+    data = json.loads(Path(p.__file__).with_suffix(".json").read_bytes())
+    p.check_replay(p.read(), data)
     fit = data["fit"]
     assert data["electron_rest_energy"] is None
     assert fit["slope"][0] < 9/108 < fit["slope"][1]
@@ -33,6 +33,30 @@ def test_sign_records_and_transfer_prediction():
             assert (size * fit["slope"][0] + bounds[0] - radius < price
                     < size * fit["slope"][1] + bounds[1] + radius)
     assert fit["by_split"]["1"][1] * 8 < fit["endpoint_pair"][0]
+
+
+def test_one_control_event_across_the_whole_replay():
+    saved = json.loads(Path(p.__file__).with_suffix(".json").read_bytes())
+    replay = deepcopy(saved)
+    row = replay["controls"]["no_field"][1][1]
+    row[1] += 1
+    with pytest.raises(ValueError, match="Incomplete"):
+        p.check_replay(replay, saved)
+    row[2] -= 1
+    p.check_replay(replay, saved)
+    for other in (row, replay["controls"]["copied"][0][0]):
+        other[0] += 1
+        other[2] -= 1
+        with pytest.raises(ValueError, match="More than one"):
+            p.check_replay(replay, saved)
+        other[0] -= 1
+        other[2] += 1
+    replay = deepcopy(saved)
+    measured = replay["observations"][0]["records"][0]["signs"][0]
+    measured[0] += 1
+    measured[1] -= 1
+    with pytest.raises(ValueError, match="Record changed"):
+        p.check_replay(replay, saved)
 
 
 def test_two_independent_end_comparisons():

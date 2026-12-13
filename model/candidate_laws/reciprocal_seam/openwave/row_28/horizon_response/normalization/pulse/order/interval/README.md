@@ -104,7 +104,11 @@ return is twice the first age n, since both directions have the
 same transfer polynomial. At that time the only possible split
 is n out and n back. The zero phase of the blank is checked in
 the [terminal calibration](../../../../../record_ball/recovery/vacuum/ray/transfer/ground/README.md).
-The detector contrast is evaluated on original starts.
+For the other contrast, the change in B₀−B₂ is
+3 H V (1−cos(2A/9)) = 6 H V sin²(A/9). The replay uses the
+squared sine to retain the small difference and checks both
+expressions against direct subtraction on the original starts.
+Only the measured means enter the weight decoder.
 
 The same sender has an independently prepared undisturbed
 [71 comparison](../../returns/README.md#an-independent-watch-at-s)

@@ -2,6 +2,8 @@
 
 **The source can fix the entire pair and its only possible next neighbour. It still leaves the start of free exchange undecided.** Thirteen strict openings on the complete Level 8 sphere occur on isolated two-owner components. Six have no recorded electric booking. The neighbours can identify the first opportunity for motion from their own receipts. A timed charge comparison on fresh copies could test when the free visits actually begin.
 
+[First stay and two arrivals](gauge_route.md) distinguish which coherent operation occurs on a single beside a vacancy. A [finite-duration comparison on three occupied sites](gauge_duration.md) tolerates leakage and tests for loss of a private answer. Both take a release as given.
+
 [Source rows and predictions](pair.json) · [Archive and release calculation](pair.py) · [Independent checks](test_pair.py) · [Registered v4 comparison](../../SPEC.md#which-clock-and-which-order)
 
 ## A minimal source with no choice of route

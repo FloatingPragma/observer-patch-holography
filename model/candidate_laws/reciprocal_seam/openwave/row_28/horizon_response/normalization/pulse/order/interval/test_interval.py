@@ -25,6 +25,25 @@ def test_bias_and_disconnected_control():
         m.decode(np.zeros(4))
 
 
+def test_contrast_against_four_settings_and_weak_drive():
+    setup = m.apparatus()
+    var, response = 1.25, -0.125
+    blank, _ = m.contacts(var, 0, setup)
+    for mu in (0, -0.5, 0.5, 3):
+        live, _ = m.contacts(var, mu, setup)
+        delta = -4 * response * (live - blank)
+        np.testing.assert_allclose(
+            m.contrast(response, var, mu), delta[:2] - delta[2:], atol=1e-14, rtol=0
+        )
+    # The smaller component survives even when 1 - cos(2 mu/27) rounds to zero.
+    mu = 1e-9
+    even, odd = m.contrast(1, 0, mu)
+    assert even > 0
+    np.testing.assert_allclose(
+        [even, odd], [6 * (mu / 27) ** 2, 6 * mu / 27], atol=0, rtol=1e-14
+    )
+
+
 def test_integer_survey_independent():
     # Run the actual free recurrence through all 27 possible first ages.
     _, _, c = m.pair.ground.setup()

@@ -95,3 +95,44 @@ def test_identifiability_controls():
         r.recover(r.collect(r.banks(np.eye(r.N)), np.random.default_rng(1)))
     with pytest.raises(ValueError):
         r.certificate(u, 0.001)
+
+
+def test_directed_spectrum():
+    _, links = r.t.wiring()
+    for name, model in DATA["panels"].items():
+        s, pos, _ = r.t.book(links, int(name))
+        native = np.linalg.eigvals(r.native(s, pos))
+        error = model["frequency_error"]
+        relative = np.array(model["relative_phases"])
+        assert relative[0] == 0 and len(relative) == r.N
+        gaps = np.diff(np.r_[relative, 2*np.pi])
+        assert gaps.min() > 2*error
+        assert gaps[-1]-gaps[:-1].max()-4*error > 2.61
+        np.testing.assert_allclose(np.sort(gaps), model["circular_spacings"],
+                                   atol=1e-13, rtol=0)
+        # Independently locate the first native line from its incoming gap.
+        # Reconstruct the multipliers by their ratios, in the stated sign.
+        differences = np.angle(native[None, :] / native[:, None]) % (2*np.pi)
+        np.fill_diagonal(differences, np.inf)
+        anchor = np.argmax(differences.min(axis=1))
+        predicted = native[anchor]*np.exp(-1j*relative)
+        distance = abs(np.angle(predicted[:, None]/native[None, :]))
+        hits = distance < model["relative_phase_error"]
+        assert np.all(hits.sum(axis=0) == 1) and np.all(hits.sum(axis=1) == 1)
+        # Moving the branch cut or permuting modes leaves the answer fixed.
+        for shift in (0.0, 1.1, 6*0.73):
+            lifted = np.exp(-1j*shift)*native[::-1]
+            direct = r.spectrum(lifted, error)
+            reverse = r.spectrum(lifted.conj(), error)
+            phases = np.array(direct["relative_phases"])
+            assert max(abs(phases-relative)) < 2*error
+            np.testing.assert_allclose(direct["circular_spacings"],
+                                       reverse["circular_spacings"], atol=1e-13, rtol=0)
+            reflected = np.array(reverse["relative_phases"])
+            np.testing.assert_allclose(reflected, phases[-1]-phases[::-1],
+                                       atol=1e-13, rtol=0)
+            assert max(abs(reflected-phases)) > 0.25
+    # The lines resolve individually here, but the widest gap can switch.
+    near_tie = np.exp(-1j*np.array([0, .99, 2, 3, 4, 5, 6]))
+    with pytest.raises(ValueError, match="widest"):
+        r.spectrum(near_tie, .003)

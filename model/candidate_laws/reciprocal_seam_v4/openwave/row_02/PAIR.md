@@ -125,6 +125,11 @@ The first two probabilities give cos² θ = p₂/(4p₁). The folded beat
 is **1.988315–1.988319 radians per sweep**. Taking g from a neutral
 upper control with p₁ = sin² g on the registered branch and s from
 fresh separation measurements independently predicts 1.98830–1.98833.
+This neutral calibration uses two uppers on an otherwise empty four-site
+path with zero exterior flux and no compensating colours. It keeps the
+contact order. The charged preparations use the declared exchange and
+electric coefficients when preparing the end modes. The held comparisons
+test predictions conditional on that preparation.
 The predicted trace uncertainty is at most twice the sum of the errors
 on g and d₀ by the unitary difference bound for the two traceless factors.
 
@@ -145,7 +150,11 @@ comparison keeps both outcomes. Across both experiments at most 128
 means enter the checks. For each allow √(2 log(256/.01)/2⁴⁶) + 10⁻¹⁰.
 This gives simultaneous counting coverage of at least 99% by Hoeffding
 and a union bound, including a margin for rounding the sampling
-probabilities. The angular error is bounded by the arcsine of the joint
+probabilities. The deposited controls remain fixed. On different numerical
+libraries a seeded multinomial draw moved one event between two bins.
+Replay allows one such reassignment across the entire simulated control
+bank, retaining exact integer totals and exact observation and loss bins.
+Its effect on any sign mean is at most 2/2⁴⁶. The angular error is bounded by the arcsine of the joint
 radius divided by the observed modulus. Unresolved contrasts fail.
 The forecast propagates both endpoints, using that sin² is 1-Lipschitz.
 The bounds assume the calibrated phases and exact preparation model.

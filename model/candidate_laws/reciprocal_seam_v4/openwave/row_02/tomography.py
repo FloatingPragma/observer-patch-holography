@@ -91,6 +91,27 @@ def error_budget(residual):
     return RADIUS + ceil(1e12*residual)/1e12 + 1e-10
 
 
+def spectrum(multipliers, phase):
+    """Read exp(−iω) in order of increasing ω after the unique widest gap."""
+    angles = np.sort(np.angle(multipliers))
+    # Reverse the order of increasing multiplier argument to follow ω.
+    directed = np.diff(np.r_[angles, angles[0]+2*pi])[::-1]
+    gaps = np.sort(directed)
+    if gaps[0] <= 2*phase:
+        raise ValueError("Overlapping frequency intervals")
+    margin = float(gaps[-1]-gaps[-2]-4*phase)
+    if margin <= 0:
+        raise ValueError("Unresolved widest gap")
+    cyclic = np.roll(directed, -int(np.argmax(directed))-1)
+    return dict(
+        circular_spacings=gaps.tolist(),
+        smallest_spacing=[float(gaps[0]-2*phase), float(gaps[0]+2*phase)],
+        relative_phases=np.r_[0.0, np.cumsum(cyclic[:-1])].tolist(),
+        relative_phase_error=2*phase,
+        anchor_margin=margin,
+    )
+
+
 def certificate(v, tolerance):
     """Bound the operator distance of any compatible unitary up to a scalar."""
     def error(w):
@@ -111,13 +132,8 @@ def certificate(v, tolerance):
     if distance >= 2:
         raise ValueError("Unresolved unitary")
     phase = 2*asin(distance/2)
-    angles = np.sort(np.angle(np.linalg.eigvals(v)))
-    gaps = np.sort(np.diff(np.r_[angles, angles[0]+2*pi]))
-    if gaps[0] <= 2*phase:
-        raise ValueError("Overlapping frequency intervals")
     return dict(operator_error=distance, frequency_error=phase,
-                circular_spacings=gaps.tolist(),
-                smallest_spacing=[float(gaps[0]-2*phase), float(gaps[0]+2*phase)])
+                **spectrum(np.linalg.eigvals(v), phase))
 
 
 def read(mounted=False):

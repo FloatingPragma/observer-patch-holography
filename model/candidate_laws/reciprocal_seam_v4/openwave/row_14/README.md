@@ -1,6 +1,28 @@
 # Row 14 · Does a neutral centre become positive on its own?
 
-**Registered v4 · Open locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-14)
+**Registered v4 · Partial locally for the prepared charge profile · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-14)
+
+**[One calibrated charge and colour score](compact_readout.md)** has opposite mean signs for N and P for both schedules at every full sweep from 48 through 76. The observers need no age label in this window. [The mean enclosed charge and miss rate](class_charge.md#when-the-split-monitor-is-hidden) alone can agree exactly when the schedule is withheld. The [coherent recovery](../row_13/common.md) needs a different receiver.
+
+**[Watch for a split on fresh copies](../row_13/intact.md)** and ask the surviving holders for the charge between two fixed cuts. Assign zero score to stopped attempts. The mean score has opposite signs for N and P at every complete sweep from count 48 through 72. The guarantee fails at 76. This comparison uses the same launch as the radial profile and a different measurement schedule. The [limits of the fixed detector](../row_15/phase_filter.md) prevent inferring a permanent identity from the sign alone.
+
+## What the new comparison establishes
+
+[A joint charge and colour frequency](../row_13/octet.md) also separates the two launch classes at every full sweep from 52 through 76. After a [split and a new encounter](../row_13/fragment.md), a positive centre can appear for either class. On unfiltered copies the [contact price loss](../row_15/receiver.md) changes its ordering between counts 20 and 52 for the same pair. The prepared radial result survives, while the identification of an isolated body and its mass remains open.
+
+[Two fixed electric cuts](class_charge.md) distinguish the two initial preparations in the mean on every complete sweep from count 52 through 76 without a terminal selection. On the same attempts used for the neutral profile, the radius-four charge also separates their means from 48 through 76. An individual charge reading cannot establish which body was present.
+
+**A selection control.** [After a minimum-price split at count 20](../row_13/herald.md), keeping only the passes with a final upper gives a positive inner mean in both classes. The outermost shell is then exactly **positive** one third e, fixed by the occupied positions and signs. This comparison differs in both wait and selection from the later measurement below. A positive centre in isolation does not identify the neutral body.
+
+**[The centre follows the nine occupied reports](centre.md).** Start from the N launch of [the twelve-holder test](../row_13/escape.md). At counts 52 and 64, if the last occupied report is an upper, take the other nine and find their mean position without weighting by charge. Count a miss as zero. Read the electric difference across intervals of increasing width about that point. Successive bands out to six links give **three positive means then three negative means** for every tested N superposition. The equal mixture of N placements begins with zero in every band. Randomizing the signs within the same terminal layouts also gives zero.
+
+The terminal condition admits only about a fifth of launches. A second test choosing either neutral upper to leave out with equal probability gives a positive **enclosed** mean at every nontrivial integer radius across the six launch columns. The negative complement follows from neutrality. [Signed proximity](fragment_shape.md) is an independent comparison. It can disagree with direct centring on an individual trial. On the [original camera layouts](shape.md) the proximity sign even reverses with the wait.
+
+**Scope of Partial.** The process produces a radial charge contrast on the supplied one-dimensional preparation at these two stops. A profile can also appear after a P launch if one removes an upper. That upper cannot be the initial P companion, which was a lower. There is no surviving neutron label established by this operation. The static profile of an identified free neutron, the corresponding proton and their mass ordering remain open. A reset of the law or of the official OpenWave pin does not follow.
+
+## Other releases and readers
+
+The [moving centre measurement](../charged_bound/phase.md) follows the four observed positions and counts every trial. The mean charge within one site of their average stays **below −.077 e** at all 85 stops for the stated launch class. This excludes a positive central mean for that preparation and reader. The [paired action comparison](../transfer/duration.md) also leaves the ordering of the two target masses undetermined.
 
 The [threshold for complete separation](../charged_bound/split.md) constrains the size of the whole neutral launch. Neither this test nor the [change of signs at neighbouring contacts](../charged_bound/pump.md) identifies the centre of a moving neutral source or fixes its mass relative to a charged preparation.
 

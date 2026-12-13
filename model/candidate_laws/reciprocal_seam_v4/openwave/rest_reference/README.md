@@ -1,6 +1,16 @@
 # What can a stationary charge and an extra upper weigh together?
 
+**[Send a probe through a compact pair](passage.md)** and use two collision fringes to infer the pair's stationary frequency. The corrected prediction is 1.85428 radians per sweep. An independent local comparison gives 1.85459. The [incoming packet](packet_clock.md) and [outgoing packet](outgoing.md) agree to five millionths at the ideal simulated rates. [Continuing with all three moving](continued.md) tests the compact signal at each later stop. All of these comparisons leave a common rest price per stock free.
+
+**[Weigh a standing wave](refraction.md)** on a Level 4 guide. Three endpoint frequencies give the inertial coefficient 2 in cells and sweeps. The opposite end fixes the relative step on a selected branch. A second winding tests the prediction. A [moving packet](step.md) almost balances a weak step but misses whole turns at stronger steps. The [two-setting proof](ends.md), [short weak-step test](weak.md) and [empty-centre test](clean.md) delimit which prices could restore exact balance. The detector still needs an independent rest reference.
+
+**A separate seven-holder test measures charged inertia.** [An electric push](force.md) and a [two-site launch](local_force.md) independently give 2 in cell and sweep units. [The two branches](shell.md) obey a nonlinear dispersion, while using the measured phases directly fails the relativistic rest-gap test. [A single holder's return](return_bound.md) excludes a proposed work balance. [Four offsets](cycle.md) determine a conserved phase comparison with a [necessary end-to-end term](reach.md). The [four-window null test](reflected.md) holds the proposed nonlinear energies and momenta fixed in total and still detects a beat. All these measurements still permit any constant price per conserved stock.
+
 **On the first catalogue preparation B resolves a relative stationary line at .86217157 radians per two local counts.** Removing the upper gives an exact reference for the lower's motion. Keeping the upper supplies a second order of the neutral labels and lets the two contributions interfere. A common price for having that upper is invisible. The measured difference depends on the surrounding electric settings.
+
+[Swap which pattern receives the impulse](gap_mass.md). A stationary two-upper gap of 1.287002 radians per sweep appears to give an inertia of four. Moving the reference accounts for this result. [Interfere a compact pair with two distant uppers](pair_inertia.md). The signed inverse curvatures agree but the phases differ by 1.854590 radians per sweep. Both controls count the same stocks on both arms. They leave the absolute rest energy uncalibrated.
+
+[Two occupied middle sites](contact_phase.md) give a measurable interaction phase even with unknown single-stock prices. The calibration predicts a [separate Level 202 quartet return](../charged_bound/cross_phase.md). A common price per stock remains invisible.
 
 [Predicted reports](beat.json) · [Calculation](beat.py) · [Independent interval and detector checks](beat_test.py) · [All eligible issuers](eligible.md) · [Local releases](../slice202/long_13952.md) · [Exchange rule](../../SPEC.md#the-local-comparison)
 
