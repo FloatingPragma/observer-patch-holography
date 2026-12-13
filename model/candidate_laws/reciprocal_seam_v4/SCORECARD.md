@@ -114,7 +114,7 @@ Apply the 31 published OpenWave criteria to each declared candidate. RER assessm
 
 Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L94-L137) · [MODELS.md L426-L468](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L426-L468)
 
-**Reciprocal Seam v4** · 10 of 31 assessed · 1 demonstrated, 4 partial, 5 open.
+**Reciprocal Seam v4** · 14 of 31 assessed · 1 demonstrated, 4 partial, 9 open.
 
 ### PARTICLE - ELECTRON
 
@@ -143,7 +143,7 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/4
 | [OW-16](../../evaluation/EVIDENCE.md#ow-16) Deuteron (binding + quadrupole) (static) |  |
 | [OW-17](../../evaluation/EVIDENCE.md#ow-17) Nuclear structure (levels, halos) (both) |  |
 | [OW-18](../../evaluation/EVIDENCE.md#ow-18) Mesons (π, K) (static) |  |
-| [OW-19](../../evaluation/EVIDENCE.md#ow-19) Dark matter candidate (static) |  |
+| [OW-19](../../evaluation/EVIDENCE.md#ow-19) Dark matter candidate (static) | **Open**. On six released pairs an unread stock record changes conserved work with opposite signs on the two placements. A fair reference gives zero first entropy response despite the signed work change. Establish a common active source and predict the galactic excess with amount and profile independent of the test data. [Evidence](openwave/row_19/shared.md) · Expected 🚧 |
 
 ### FORCES
 
@@ -155,9 +155,9 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/4
 | [OW-23](../../evaluation/EVIDENCE.md#ow-23) Running coupling (static) | **Open**. Ten two-charge distance increments agree at 1/36 per count. A quadratic action with auxiliary variables reproduces the measured eight-cut linear response on a finite window. An action with only the directly driven fluxes and finite memory fails inverse symmetry. A common ratio across two probe placements misses by over 6.97% on N and 11.87% on P at one or more placements. The signal depends on position. Establish an onset at an independently identified core radius that survives changes of apparatus. [Evidence](openwave/row_23/README.md) · Expected 🚧 |
 | [OW-24](../../evaluation/EVIDENCE.md#ow-24) Weak force: muon decay (dynamic) | **Open**. A pre-existing neutral and a lower reach the two receivers together on 24.97% of trials. The first charge reports match a vacant control. An identified muon, an electron and neutral products created by the decay remain open. [Evidence](openwave/row_24/README.md) · Expected 🚧 |
 | [OW-25](../../evaluation/EVIDENCE.md#ow-25) Weak force: beta decay (n → p) (dynamic) |  |
-| [OW-26](../../evaluation/EVIDENCE.md#ow-26) Gravity: Newton limit (GEM) (both) |  |
-| [OW-27](../../evaluation/EVIDENCE.md#ow-27) Gravity: local metric phenomena (both) |  |
-| [OW-28](../../evaluation/EVIDENCE.md#ow-28) Cosmology: Λ / cosmic acceleration (static) |  |
+| [OW-26](../../evaluation/EVIDENCE.md#ow-26) Gravity: Newton limit (GEM) (both) | **Open**. The electric difference reverses while a joint exchange and electric reading recovers the initial work on six independent pairs. The pair entropy slope alone fails a three-radius test with an unchanged independent exterior. Identify stress on the surveyed regions and derive an attractive inverse-square force between masses and its strength without fitting G. [Evidence](openwave/row_26/entropy.md) · Expected 🚧 |
+| [OW-27](../../evaluation/EVIDENCE.md#ow-27) Gravity: local metric phenomena (both) | **Open**. Both neutral signals first reach holder 950 at count two. The phase contrast depends on the probe. Matching the launch price eliminates the original interference reading. Recover a bent light bearing and gravitational time dilation or a propagation delay on one calibrated geometry. [Evidence](openwave/row_27/neighbour_phase.md) · Expected 🚧 |
+| [OW-28](../../evaluation/EVIDENCE.md#ow-28) Cosmology: Λ / cosmic acceleration (static) | **Open**. The specified area gives a conditional vacuum curvature. Seven histories admit both static and expanding examples when one additional light path is allowed on the tested subset. Establish the physical horizon identity independently of the level selection or derive an unfitted cosmological constant by another route. [Evidence](openwave/row_28/census.md) · Expected 🚧 |
 
 ### WAVES + QUANTUM EMERGENCE
 

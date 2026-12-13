@@ -1,5 +1,7 @@
 # Row 02 · What could an observer use as a rest energy?
 
+**[One source, two ways to weigh it](../rest_reference/stress.md)** gives a falsifiable relation between the work of a record and an exterior measurement. The [charged packet](charged_pair/README.md) supplies a relative rest frequency and recoil on a separate preparation. The two calibrations need a common source.
+
 **[Local charge and occupancy readings](../rest_reference/local_meter.md)** give the difference between two calibrated visit costs on all twelve catalogue settings. An additive constant still cancels. The [held nine comparison](../row_15/nine_meter.md) also depends on whether a companion and its electric cut are included.
 
 **[Collision and recoil on one preparation](../rest_reference/after_kick.md)** reproduce a signed kinetic response after extracting the pair. The split control can imitate the late drift. At an exact return [two infinitesimal readings must agree](../rest_reference/kick_identity.md) regardless of the rest energy.

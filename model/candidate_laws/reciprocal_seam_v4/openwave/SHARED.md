@@ -2,6 +2,8 @@
 
 14 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
 
+**[What changes when a contact switches?](row_15/nine_cycle.md)** Opposite pulses reverse the work with identical conserved sweep readings on each tested preparation. A [positive entropy response](row_26/entropy.md) prices the work on a single contact. [A neighbouring probe](row_27/probe_work.md) can match the launch price and fails to preserve it at the second visit. The [rest-energy comparison](rest_reference/stress.md) asks which part would weigh as a common source.
+
 **[A tagged move with no detected split](row_13/whole_move.md)** connects motion and the three charge records in one trial. A [local clock](row_15/mobile_clock.md) on the same preparations predicts a fourth beat from three others. [Removing a common companion price](row_15/companion_gap.md) leaves a discrepancy between preparations. On the held guide, [an action for eight readings](threshold_readout/causal_action.md) needs more freedom than a finite-memory action of the measured fluxes with direct sources.
 
 **[All nine mobile members enter the charge reading](row_14/mobile_charge.md).** The N preparation gives a positive central seat and a negative shell two links away. A [stationary mixed control](row_14/mobile_review.md) gives zero on the same charge inventory. The outer rim is positive and the wider core can reverse sign. This supports the profile part of 14. [Two actual crossing records](row_13/mobile_nine.md) and a [test for a split across the vacancy](row_13/singlet_cuts.md) support 13 on the same releases.

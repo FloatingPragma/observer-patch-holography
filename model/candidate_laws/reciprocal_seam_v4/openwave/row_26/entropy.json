@@ -1,0 +1,77 @@
+{
+  "acquisition": {
+    "run": "level202-r7904",
+    "release": "20261203-electric-seams-v1",
+    "blocks": [
+      1485,
+      1486
+    ],
+    "lead": 79044661257994,
+    "manifest_sha256": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+    "index_sha256": "3ab5fb46dfc9789fe5cb77fadcd2ad258faf16f4cf510b4e75f7800f4ae9600e",
+    "geometry": "f33ed534101511c703a3d4b0799c3b2e0adc02c64f0187fba19b9ebb2f8d54f0",
+    "halo": "eb793e3ba318b92f4fdea12d2afd0b37dc404360976fe3ce6e284a3c1f45a3e2"
+  },
+  "shared_sha256": "782bbb1442690d476cadfb33c2154bf34c957e74cd9fe03b824b04518e9f6713",
+  "contacts": [
+    [
+      1553752919,
+      1553752917
+    ],
+    [
+      1553752948,
+      1553752936
+    ],
+    [
+      1553753048,
+      1553753051
+    ],
+    [
+      1553752913,
+      1553753042
+    ],
+    [
+      1553752918,
+      1553753049
+    ],
+    [
+      1553752927,
+      1553752926
+    ]
+  ],
+  "unit": 1000000000000,
+  "waits": [
+    499986355520,
+    27288960,
+    499986355520
+  ],
+  "columns": [
+    "low",
+    "low_marked_at_one",
+    "high"
+  ],
+  "odd_copy_rates": {
+    "low": [
+      249991313643,
+      249999999935,
+      250008686357
+    ],
+    "high": [
+      250008686357,
+      250000000065,
+      249991313643
+    ],
+    "fair": [
+      250000000000,
+      250000000000,
+      250000000000
+    ]
+  },
+  "mark_work": 4629595108,
+  "entropy_slope_from_odd": 34745570,
+  "entropy_slope_from_work": 34745570,
+  "junction_plus_minus": [
+    -1570796326795,
+    0
+  ]
+}

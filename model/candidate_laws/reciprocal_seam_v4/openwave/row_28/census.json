@@ -1,0 +1,67 @@
+{
+  "primary": {
+    "release": "20261203-electric-seams-v1",
+    "manifest": "da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07",
+    "level": 202,
+    "observer_zero_offset": 1597151118,
+    "productive_ticks": 13952,
+    "origins": 284099809,
+    "closure_certified": false,
+    "proper_lapse_measured": null,
+    "horizon_area_measured": null
+  },
+  "if_screen_is_horizon": {
+    "cells": 826319960987810748689894135040963799785505853705351524105810994093007239045389182281486513049644106059489015031279197880320,
+    "area_per_cell_lP2": "1.6309682414",
+    "planck_length_m": "1.616255E-35",
+    "radius_m": "1.673793294141E+26",
+    "lambda_m_inverse_square": "1.070822794923E-52",
+    "vacuum_rate_per_s": "1.791096063352E-18",
+    "acceleration_per_s2": "3.208025108154E-36"
+  },
+  "conditional_integer_test": {
+    "prefix_deficit_upper_exclusive": "4.69e-112",
+    "minimum_centre_budget": 226257272053932007379276448978244206775568,
+    "designs": [
+      {
+        "emission_interval": 5000,
+        "radius_over_ell": "3728",
+        "centre_budget": 13952,
+        "screen_losses": [
+          0,
+          1
+        ],
+        "larger_losses": [
+          0,
+          1
+        ]
+      },
+      {
+        "emission_interval": 75419090684644002459758816326081402258522,
+        "radius_over_ell": "377095453423220012298794081630407011292608/5",
+        "centre_budget": 226257272053932007379276448978244206775568,
+        "screen_losses": [
+          2,
+          3
+        ],
+        "larger_losses": [
+          0,
+          1
+        ]
+      },
+      {
+        "emission_interval": 100000000000000000000000000000000000000000,
+        "radius_over_ell": "100000000000000000000000000000000000000000",
+        "centre_budget": 300000000000000000000000000000000000000007,
+        "screen_losses": [
+          4,
+          5
+        ],
+        "larger_losses": [
+          1,
+          2
+        ]
+      }
+    ]
+  }
+}

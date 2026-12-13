@@ -1,5 +1,7 @@
 # Row 15 · Can the two nines be weighed separately?
 
+**[The sign of work over four visits](nine_cycle.md)** reverses when the holders reverse a phase pulse on N or P. Every conserved sweep reading on the prepared sector has the same distribution on both pulse signs. A stationary line alone misses the work of switching.
+
 **[One receiver compares four mobile lines](mobile_clock.md).** Three beats predict the fourth. The central charge independently recovers both internal angles. No multiplier of magnitude at most 2,600 maps all four held and mobile cost gaps to these angles, including independent turn counts. A [common contribution from the companion](companion_gap.md) cancels in the difference of gaps, leaving the two preparations in disagreement.
 
 **[Four delay settings after reconnection](nine_balance.md)** recover the sign of the stationary duration difference on the two held preparations. [Opening a vacancy](other_end.md) preserves that order for 100 measured sweeps. Choosing the [two lowest mobile lines](../row_14/mobile_charge.md) reverses the order. The field and exchange records price the whole preparation.

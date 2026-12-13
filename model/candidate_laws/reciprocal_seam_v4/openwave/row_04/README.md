@@ -1,5 +1,7 @@
 # Row 04 · Does a released excitation persist under registered v4?
 
+**[One fixed holder remembers a launch](islands.md)** on all 68 complete Level 8 trees with one single and at least one vacancy. Every window of sixteen continuing counts can separate different starting seats, a sweep of age and a position mark on repeated releases.
+
 **[Two address records on one release](sharp_history.md)** distinguish three moving signals from products of single-marker paths. All 46 sharp starts exceed that independent bound by a factor greater than 35.9. Even the successful trials allow separation between records.
 
 **[Nine pair preparations](../onset/two_charts.md)** certify private recovery and spatial contrast for a class of otherwise unknown colour contacts. [Two endpoint launches read at the fourth count](two_colours.md) force coherent half exchanges up to conjugation under repeatability. [Finite errors](../onset/chart_margin.md) give finite guarantees. The test uses no binding target or work price.

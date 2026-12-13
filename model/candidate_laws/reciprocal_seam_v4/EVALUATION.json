@@ -3023,7 +3023,11 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/test_nine_internal.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/test_nine_local.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/test_nine_meter.py",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/test_nine_native.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/test_nine_native.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/stress.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/stress.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/stress.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/test_stress.py"
      ],
      "row_review": {
       "reading": "On 164,592 eligible issuers, five charge frequencies separate the bounded sweep excess from the duration excess on all twelve settings under their shared calibration. The sweep excess is higher in ten settings and lower in two.",
@@ -3384,7 +3388,12 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_04/sharp_history.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_04/sharp_history.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_04/sharp_history.json",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_04/test_sharp_history.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_04/test_sharp_history.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_04/island_proof.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_04/islands.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_04/islands.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_04/islands.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_04/test_islands.py"
      ],
      "row_review": {
       "reading": "Two position records on 48 holders give three adjacent signals displaced by at least twelve places twice on .5056% to .9520% of releases across all 46 sharp starts. Every rate exceeds the independent amplitude bound by a factor over 35.9. On the three-holder guide two endpoint launches at count four certify coherent motion under repeatable contacts.",
@@ -4061,7 +4070,15 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/whole_move.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/whole_move.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/whole_move.json",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_whole_move.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_whole_move.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/move_memory.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/move_memory.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/move_memory.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_move_memory.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_whole_sweep.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/whole_sweep.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/whole_sweep.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/whole_sweep.py"
      ],
      "row_review": {
       "reading": "With one vacancy a one-link shift of the occupied median retains three ordered charges and even signs above .0256 per direction on N and .0157 on P. Requiring rejection of every contiguous colour-singlet division at both readings gives above .0104 on N and .0063 on P per release. Fixed positive outer pairs protect the ordered tag and exclude those divisions throughout one central visit. The protection can end at the next visit.",
@@ -4476,7 +4493,15 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/marked_charge.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/marked_charge.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/marked_charge.py",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/test_marked_charge.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/test_marked_charge.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_whole_sweep.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/whole_sweep.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/whole_sweep.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/whole_sweep.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/nine_cycle.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/nine_cycle.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/nine_cycle.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/test_nine_cycle.py"
      ],
      "row_review": {
       "reading": "On the mobile nine the mean central charge exceeds .081 e and the two-link shell is below −.291 e on N, compared with above −.030 e on P. All four clock offsets and all inputs on each prepared pair of lines pass without selecting a charge after release. Uniform N gives zero throughout. Copying charges and vacancy after every visit reverses the neutral centre by count 40.",
@@ -5118,7 +5143,11 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/mobile_clock.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/test_mobile_clock.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/companion_gap.md",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/test_companion_gap.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/test_companion_gap.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/nine_cycle.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/nine_cycle.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/nine_cycle.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/test_nine_cycle.py"
      ],
      "row_review": {
       "reading": "After reconnecting a companion the stationary N minus P cost falls from +.18970 to +.04392 per sweep. Reselecting the lowest mobile lines reverses the ordering. Three relative beats predict a fourth. Independent central charges confirm both mobile internal angles. No common multiplier of magnitude at most 2,600 converts all four held and mobile cost gaps to the measured internal angles within the tested errors.",
@@ -5190,8 +5219,32 @@
       "https://github.com/openwave-labs/openwave/blob/3b8e70c20af310738568c9a94ff2d75aff651dab/MODELS.md#L454"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "On six released pairs an unread stock record changes conserved work with opposite signs on the two placements. A fair reference gives zero first entropy response despite the signed work change. Establish a common active source and predict the galactic excess with amount and profile independent of the test data.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/GRAVITY.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/stress.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/stress.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/stress.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/test_stress.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_19/shared.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_19/shared.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_19/shared.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_19/test_shared.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/entropy.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/entropy.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/entropy.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/screening.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/screening.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/screening.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_entropy.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_screening.py"
+     ],
+     "row_review": {
+      "reading": "On six released pairs an unread stock record changes conserved work with opposite signs on the two placements. A fair reference gives zero first entropy response despite the signed work change.",
+      "limit": "Establish a common active source and predict the galactic excess with amount and profile independent of the test data.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_19/shared.md",
+      "expected_mark": "🚧"
+     }
     },
     {
      "id": "OW-20",
@@ -5551,7 +5604,15 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/beat_pole.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/test_beat_pole.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/causal_action.md",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/test_causal_action.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/test_causal_action.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/sector_clock.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/sector_clock.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/sector_clock.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/staggered_action.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/staggered_action.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/staggered_action.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/test_sector_clock.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/test_staggered_action.py"
      ],
      "row_review": {
       "reading": "Ten two-charge distance increments agree at 1/36 per count. A quadratic action with auxiliary variables reproduces the measured eight-cut linear response on a finite window. An action with only the directly driven fluxes and finite memory fails inverse symmetry. A common ratio across two probe placements misses by over 6.97% on N and 11.87% on P at one or more placements.",
@@ -5612,8 +5673,32 @@
       "https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L130"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "The electric difference reverses while a joint exchange and electric reading recovers the initial work on six independent pairs. The pair entropy slope alone fails a three-radius test with an unchanged independent exterior. Identify stress on the surveyed regions and derive an attractive inverse-square force between masses and its strength without fitting G.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/GRAVITY.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/stress.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/stress.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/stress.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/test_stress.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_19/shared.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_19/shared.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_19/shared.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_19/test_shared.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/entropy.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/entropy.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/entropy.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/screening.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/screening.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/screening.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_entropy.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_screening.py"
+     ],
+     "row_review": {
+      "reading": "The electric difference reverses while a joint exchange and electric reading recovers the initial work on six independent pairs. The pair entropy slope alone fails a three-radius test with an unchanged independent exterior.",
+      "limit": "Identify stress on the surveyed regions and derive an attractive inverse-square force between masses and its strength without fitting G.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/entropy.md",
+      "expected_mark": "🚧"
+     }
     },
     {
      "id": "OW-27",
@@ -5627,8 +5712,28 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L131"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "Both neutral signals first reach holder 950 at count two. The phase contrast depends on the probe. Matching the launch price eliminates the original interference reading. Recover a bent light bearing and gravitational time dilation or a propagation delay on one calibrated geometry.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/GRAVITY.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/screening.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/screening.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/screening.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_screening.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/neighbour_phase.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/neighbour_phase.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/neighbour_phase.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/probe_work.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/probe_work.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/probe_work.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/test_neighbour_phase.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/test_probe_work.py"
+     ],
+     "row_review": {
+      "reading": "Both neutral signals first reach holder 950 at count two. The phase contrast depends on the probe. Matching the launch price eliminates the original interference reading.",
+      "limit": "Recover a bent light bearing and gravitational time dilation or a propagation delay on one calibrated geometry.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/neighbour_phase.md",
+      "expected_mark": "🚧"
+     }
     },
     {
      "id": "OW-28",
@@ -5642,8 +5747,25 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L132"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "The specified area gives a conditional vacuum curvature. Seven histories admit both static and expanding examples when one additional light path is allowed on the tested subset. Establish the physical horizon identity independently of the level selection or derive an unfitted cosmological constant by another route.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/GRAVITY.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_28/census.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_28/census.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_28/census.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_28/expansion.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_28/expansion.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_28/expansion.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_28/test_census.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_28/test_expansion.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/slice202/ranges.json"
+     ],
+     "row_review": {
+      "reading": "The specified area gives a conditional vacuum curvature. Seven histories admit both static and expanding examples when one additional light path is allowed on the tested subset.",
+      "limit": "Establish the physical horizon identity independently of the level selection or derive an unfitted cosmological constant by another route.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_28/census.md",
+      "expected_mark": "🚧"
+     }
     },
     {
      "id": "OW-29",

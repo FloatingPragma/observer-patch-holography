@@ -2,6 +2,8 @@
 
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
+**[Can gravity help weigh an excitation?](openwave/rest_reference/stress.md)** On six released pairs a [two-copy entropy measurement](openwave/row_26/entropy.md) predicts a change in work. Adding a common price per occupied single preserves five sets of readings. A [comparison of v3 and v4 gravity experiments](openwave/GRAVITY.md) separates these readings from a measurement of gravitational stress. [Seven Level 202 histories](openwave/row_28/expansion.md) constrain one proposed expansion model.
+
 **[Can one sweep action price two independent copies?](openwave/row_15/bridge_path.md)** On six holders two preparations with identical local readings expose a failure of additivity. [A second clock calibration](openwave/row_15/history_bridge.md) passes that test and fails on a different input. On twelve holders [one parked link](openwave/row_13/stationary_tag.md) reveals motion within a low-cost sweep, and [an endpoint charge](openwave/row_14/companion_memory.md) remembers an early label for a finite time.
 
 **[Read the work of switching contacts](openwave/row_13/cycle_work.md)** on the same 8,000-count flight. The measured correction leaves the price reversal intact. A [shorter guide predicts the longer guide’s echo](openwave/threshold_readout/held_echo.md) using the same electric coefficient.
