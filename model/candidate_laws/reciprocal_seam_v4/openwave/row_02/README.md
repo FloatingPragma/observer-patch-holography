@@ -2,6 +2,8 @@
 
 **Registered v4 · Open locally · Expected 🚧.** [OpenWave criterion](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L94-L137) · [Assessment](../REVIEW.md) · [Specification](../../SPEC.md)
 
+**[What remains invisible?](split_clock.md)** One extra free contact can read the sign of an added split phase. Repetition cannot determine a common energy per unit load. A [single endpoint comparison](anchor_clock.md) resolves 59 stationary lines in five simulations. For [three-home catalogue preparations](../consensus/lapse.md), the response to lengthening the visits and the phase determining the return can be measured separately.
+
 **[Look up any catalogue entry](../rest_reference/energy_index.md)**. The ordered charge changes reduce the mean range over two settings by 69.3% for isolated footprint members. A [load-only comparison](../rest_reference/contact_refine.md) fixes the relative excitation for 14,376,321 quiet pairs. A [six-contact loop](../rest_reference/field_loop.md) leaves the starting field free. Fresh [coherent and marked copies](../rest_reference/coherent_cost.md) give a field-independent difference.
 
 **[How much energy did the launch put into motion?](launch_floor.md)** At count two the charge returns to its first holder with probability .250302 on the first simulated catalogue release. This alone requires mean excitation above the lowest mode of at least .66626 radians per two counts on the closed sweep. With six calibrated lines and three sign measurements the bound rises to 1.59110. An [isolated contact](stationary_cost.md) also gives a stationary transition and predicts [a separate end-pair comparison](pair_limit.md).

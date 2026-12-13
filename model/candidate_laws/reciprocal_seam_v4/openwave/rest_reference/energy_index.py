@@ -195,9 +195,48 @@ def contact(group, entry, source=None):
     return dict(pair=booked(int(group.split("/")[1])))
 
 
+def duration_panels(index, groups, study):
+    """Join the two field settings without pooling preparations or units."""
+    require(
+        study["level_202_manifest"] == PIN
+        and study["inputs"]["energy_index.json"] == sha256(index).hexdigest(),
+        "duration source",
+    )
+    require(
+        study["groups"]
+        == {
+            k: dict(count=g["count"], panels=list(g["panels"]))
+            for k, g in groups.items()
+            if k.startswith("release/")
+        },
+        "duration coverage",
+    )
+    result = {}
+    for name, data in study["groups"].items():
+        result[name] = {}
+        for key in data["panels"]:
+            panel = groups[name]["panels"][key]
+            r = study["panels"][key]
+            require(r["lift_minimum"] == panel["minimum_mean_interval"], "launch bound")
+            c = r["closure"]
+            result[name][key] = dict(
+                **panel,
+                conserved_duration_excess_interval=r["excess_per_sweep"],
+                sweep_generator_distance_lower=r["any_log_distance_lower"],
+                return_probability=dict(
+                    lower_home_count_2=c["home"],
+                    lower_home_radius=c["home_radius"],
+                    full_arrangement_count_18=c["sharp_9"],
+                    full_arrangement_radius=c["sharp_9_radius"],
+                ),
+            )
+    return result
+
+
 class Catalogue:
     def __init__(self):
-        self.meta = json.loads((HERE / "energy_index.json").read_bytes())
+        index = (HERE / "energy_index.json").read_bytes()
+        self.meta = json.loads(index)
         self.blob = (HERE / "energy_index.bin").read_bytes()
         require(
             self.meta["manifest_sha256"] == PIN
@@ -206,6 +245,8 @@ class Catalogue:
         )
         require(sha256(self.blob).hexdigest() == self.meta["sha256"], "overlay digest")
         self.groups = self.meta["groups"]
+        study = json.loads((HERE.parent / "consensus/lapse.json").read_bytes())
+        self.two_link = duration_panels(index, self.groups, study)
         self.releases = {
             k: release_rows(self.blob, v)
             for k, v in self.groups.items()
@@ -241,7 +282,13 @@ class Catalogue:
                 shape=address(link),
                 member=rank or None,
                 isolated_AH=single(g["write_AH"] != 0),
-                two_link=g["panels"],
+                two_link=self.two_link[group],
+                two_link_scope=(
+                    "Separate gate settings. Duration excess and the minimum over "
+                    "sweep generators measure different quantities. Return probabilities "
+                    "use calibrated visit phases. Radii cover sampling and filtering "
+                    "under that calibration. See consensus/lapse.md."
+                ),
             )
         elif g:
             mask = decode(self.blob, g, entry)

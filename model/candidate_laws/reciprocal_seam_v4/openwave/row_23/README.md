@@ -2,6 +2,8 @@
 
 **Registered v4 · Open locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-23)
 
+**[Two indistinguishable charge histories](../threshold_readout/twins.md)** have different first resolved lines at fixed coupling. Even matching the [fifteen local duration derivatives](../threshold_readout/duration_twins.md) and first signed arrival leaves opposite later responses. Keeping both raw pulse probabilities at the first arrival supplies the two independent numbers missing from the static data on this calibrated family.
+
 **[What if both probes exchange roles?](../threshold_readout/polarized.md)** Driving the inner cuts changes the outer mean by −.02761 over 256 sweeps. The reverse comparison gives +.05652. A fixed readout delay cannot explain this. A symmetric quadratic response emerges under a different preparation and integrated field comparison. [Two sharp returns](../row_02/one_calibration.md) separately test whether a common electric coefficient can describe both guides.
 
 **[A probe sent after two charges respond](../threshold_readout/dressing.md)** measures .5764 of the direct response on a broad wave and .9554 on a finer one after two sweeps. At four sweeps the broad result is 1.4593. The same six holders and fixed electric coefficient give these different readings. A physical onset would need an independently determined momentum scale and a response that remains after accounting for the prepared medium.

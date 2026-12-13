@@ -119,6 +119,38 @@ def test_issuer_and_boundary():
             c.lookup(k, v)
 
 
+def test_duration_lookup_and_source_guards():
+    c = m.Catalogue()
+    index = (HERE / "energy_index.json").read_bytes()
+    study = json.loads((HERE.parent / "consensus/lapse.json").read_bytes())
+    for key, rows in c.releases.items():
+        for i in (1, len(rows)):
+            r = c.lookup(key, i)
+            assert r["absolute_rest_energy"] is None
+            assert len(r["two_link"]) == 2
+            for name, data in r["two_link"].items():
+                a, b = data["conserved_duration_excess_interval"]
+                assert 0 < a < b < a + 0.0005
+                assert data["sweep_generator_distance_lower"] > 0.12857
+                p = data["return_probability"]
+                h = study["panels"][name]
+                assert (
+                    abs(p["lower_home_count_2"] - h["home_record"])
+                    < p["lower_home_radius"]
+                )
+                assert (
+                    abs(p["full_arrangement_count_18"] - h["held_sharp_9"])
+                    < p["full_arrangement_radius"]
+                )
+    p = c.issuer(1442341204)["two_link"]["panel_00"]
+    assert p["conserved_duration_excess_interval"][1] < p["minimum_mean_interval"][0]
+    with pytest.raises(ValueError, match="duration source"):
+        m.duration_panels(index + b" ", c.groups, study)
+    study["groups"]["release/0"]["panels"].reverse()
+    with pytest.raises(ValueError, match="duration coverage"):
+        m.duration_panels(index, c.groups, study)
+
+
 def test_common_field_floor_and_countercontrol():
     c = m.Catalogue()
     for s in range(1, 8):
