@@ -195,11 +195,23 @@ The 200 chronological comparisons use both opening orders and
 two mask inversions. Complex ratio agreement is checked at
 \(10^{-10}\) absolute error. Exact integers classify the zeros.
 
+On a single vCPU with one BLAS thread, the targeted calculation and
+parent tests take tens of seconds in the tested Python 3.12 environment.
+The complete census stores a digest and selected records, about 180 kB.
+
 The private-cut setup is from the OPH collective-charge work and
 the Large Defect Collider catalogue. OW-23 supplies the signed
 moving-source control. Arithmon's exploratory timing calculation
 supplies the known benchmarks listed in the design. The
 [v4 joint-field research](../../../../../reciprocal_seam_v4/openwave/joint_field/RANGE.md)
-compares electric readings with different active contacts. Its
-electric sensitivity is a different calibration. The scope of
-this v3 research is the booked field and reader comparison.
+compares electric readings with different active contacts. With the
+two coherent inputs on 10–11 the split rule gives identical first-count
+electric distributions on 6–20, while the simultaneous extension predicts
+a difference above 0.000334375 electric units between the means. The
+[two-contact extension](../../../../../reciprocal_seam_v4/openwave/local_energy/COMMON.md)
+compares a sharp release from 10 toward 11 and 13 with holding it still.
+It predicts a first-count change above 0.000217 on each of 6–20 and
+34–73. The extensions share the full free step with the contact off.
+During a contact the within-count current matters. Neither electric
+bound supplies a phase calibration or a detection count for the
+instantaneous v3 return experiment.

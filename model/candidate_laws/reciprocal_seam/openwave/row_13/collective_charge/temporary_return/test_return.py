@@ -127,6 +127,9 @@ def test_return_tick_and_link_sign():
     assert measure.difference(samples, 133, 130, 132)[1] == good[1]
     # An early, less local excursion distinguishes a one-tick return shift alone.
     assert measure.difference(samples, 133, 16, 17) != measure.difference(samples, 133, 16, 18)
+    # Change just the return write to the outgoing sign.
+    wrong_return = tuple(a+b for a, b in zip(samples[133-16], samples[133-17], strict=True))
+    assert wrong_return != measure.difference(samples, 133, 16, 17)
     reversed_samples = [tuple(-v for v in point) for point in samples]
     assert measure.difference(reversed_samples, 133, 130, 131) == tuple(-v for v in good)
 
@@ -156,3 +159,19 @@ def test_saved_products_mutation(result):
     _, _, ratio = reader.compare("eight", measure.decode_raw("eight", witness),
                                 measure.decode_raw("eight", ref))
     assert np.max(abs(ratio - np.exp(1j*np.array([1, -1])/14580))) > 1e-4
+
+
+def test_changed_chart_with_refreshed_case_digest(result, independent, monkeypatch):
+    corners, sides, rows = verify.wiring()
+    a, b = sides[41, 61]
+    assert corners[a] != corners[b]
+    corners[a], corners[b] = corners[b], corners[a]
+    monkeypatch.setattr(verify, "wiring", lambda: (corners, sides, rows))
+    changed = verify.reconstruct()
+    assert changed["ordered_sha256"] != independent["ordered_sha256"]
+    # The mutant has a digest obtained by serializing its own exact cases.
+    counterfeit = deepcopy(result)
+    counterfeit["census"].update(changed)
+    verify.verify(counterfeit, changed)
+    with pytest.raises(ValueError, match="Independent census differs"):
+        verify.verify(counterfeit, independent)

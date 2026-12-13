@@ -79,7 +79,10 @@ node "$LDC_ROOT/tools/sphere-field.mjs" --level 1 --out "$WORK/collider-level1.j
 
 The separate local Collider worktree holds the field driver
 `temporary-return-field.mjs` and its saved output. Run from that worktree
-with Node 22.22.3. It uses the supported exact SphereField path, including
+with Node 22.22.3. The OPH replay used Python 3.12.13, NumPy 2.3.5
+and SciPy 1.18.1. The Collider field receipt has SHA-256
+053e9f35ffc070d7114496d3121808a4177382c21cd131c5325f326787f04d28.
+The driver uses the supported exact SphereField path, including
 the two commissioned signed writes, and reproduces all 200 cumulative
 electric responses and zero returned boundary sums. The two opening
 collars, private phase masks and four dressed terminal products have
