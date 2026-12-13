@@ -28,9 +28,20 @@ def recover(bank):
     return np.vstack([(a + b)[2], a - b]).reshape(-1)
 
 
-def select(bank):
+def select(bank, direction=None):
     M = np.einsum("i,ijk->jk", recover(bank), PAULI) / (16 * UNIT)
-    _, v = np.linalg.eigh(M)
+    values, v = np.linalg.eigh(M)
+    if direction is not None:
+        # Simultaneous openings have a numerical null pair. LAPACK can rotate
+        # its eigenvectors. Check the saved detector against the whole pair.
+        assert max(abs(values[:2])) < 1e-12 and 1e-8 < values[2]
+        assert np.shape(direction) == (8, 2)
+        assert all(type(a) is int for row in direction for a in row)
+        x = np.array([complex(a, b) for a, b in direction]) / 10**5
+        # Sixteen real components rounded to half a division each.
+        assert abs(np.linalg.norm(x) - 1) <= 2e-5
+        assert np.linalg.norm(v[:, 2:].conj().T @ x) <= 2e-5
+        return direction
     x = v[:, 0]
     x = x * np.exp(-1j * np.angle(x[np.argmax(abs(x))]))
     return np.rint(np.column_stack((x.real, x.imag)) * 10**5).astype(int).tolist()
@@ -73,7 +84,12 @@ def assess(r):
     fixed = select(rows[ANCHOR])
     w = weights(fixed)
     scan = {k: interval(b, w) for k, b in rows.items() if k.endswith("/4/2")}
-    opt = {k: interval(b, weights(select(b))) for k, b in rows.items()}
+    simultaneous = json.loads((HERE / "simultaneous.json").read_bytes())
+    assert set(simultaneous) == {k for k in rows if k.split("/")[1] == k.split("/")[2]}
+    opt = {
+        k: interval(b, weights(select(b, simultaneous.get(k))))
+        for k, b in rows.items()
+    }
     return dict(
         release=r["release"],
         manifest_sha256=r["manifest_sha256"],

@@ -97,3 +97,20 @@ def test_loss():
     d["XXY"][4] = 0
     with pytest.raises(ValueError, match="lost pointer"):
         v.signs(d)
+
+
+def test_simultaneous_detector(monkeypatch):
+    bank = load("reports")["records"]["0/3/3"]
+    direction = load("simultaneous")["0/3/3"]
+    solve = np.linalg.eigh
+
+    def rotate(matrix):
+        values, vectors = solve(matrix)
+        vectors[:, :2] = vectors[:, :2] @ np.array([[1, 1], [-1, 1]]) / np.sqrt(2)
+        return values, vectors
+
+    monkeypatch.setattr(np.linalg, "eigh", rotate)
+    assert r.select(bank, direction) == direction
+    # A normalized detector on a resolved direction must fail the same check.
+    with pytest.raises(AssertionError):
+        r.select(bank, [[0, 0], [100000, 0]] + [[0, 0]] * 6)
