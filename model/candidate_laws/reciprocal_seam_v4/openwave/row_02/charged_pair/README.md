@@ -265,6 +265,62 @@ and the weak source overlap prevent identifying either result with
 an electron rest mass. One needs a reproducibly selected carrier
 and a reference sensitive to its rest price. Row 02 stays open.
 
+## A lower bound from the unfiltered records
+
+**At least 1.6367 and 1.6293 radians per five-count sweep** above
+the minimum of any fixed Hermitian generator of that sweep, on the
+two electrical settings respectively. This applies to the actual odd
+opening on a replica. It uses no supplied mode projection or coherent
+phase standard between delays.
+
+[Occupancy and window trials](launch.py) · [Counts and bounds](launch.json) · [Collider replay](launch.mjs) · [Checks](test_launch.py) · [Catalogue conventions](../../rest_reference/energy_index.md)
+
+Stop fresh copies after n = 1,…,20 sweeps. Record yes if **both 4926
+and 4927 are occupied**, regardless of the charge order. The starting
+state belongs entirely to that subspace. Thus its return amplitude
+has magnitude at most the square root of the yes probability.
+Each collar gives the same state. Hold the exterior fixed and assume
+the same closed sweep on every copy.
+
+Apply the [twenty-delay bound](../../row_15/mean_floor.md). For
+a generator H with the sweep equal to exp(−iH) up to a common phase,
+put A = H − min H. The expectation of exp(−inA) has the same modulus
+as the return amplitude. The linked trigonometric polynomial with
+coefficients cₙ lies below x on x ≥ 0. Taking its mean therefore gives
+
+    mean A ≥ c₀ − 2 Σₙ |cₙ| √Pₙ.
+
+Use the existing outward integer bounds on the coefficients and
+round each adverse square root upward in units of 10⁻⁷. The unknown
+global phase and all choices of whole turns are allowed. The
+calculation concerns a *mean above the minimum*. No conservation of
+the instantaneous generator between successive contacts is assumed.
+
+On the prepared stationary copies ask only whether L returns to
+indices 94 through 103 after ten sweeps, with the conversion restored
+at readout. The
+[one-stop inequality](../launch_floor.md#a-lower-bound-from-one-ordinary-location-question)
+gives 4(1−√P)/30 per sweep because the delay is ten. The first and
+second signals give at least .07816 and .08030 for f = −1, and
+.07276 and .07915 for f = 0. These bounds cannot be subtracted to
+order the masses.
+
+Each binary bank simulates 2³⁴ independent copies. The simultaneous
+99% radius for all 44 rates is √(log(88/.01)/(2 × 2³⁴)) + 10⁻⁹,
+including probability rounding and a numerical allowance. On the
+[conditional clock](../planck.py) declaring one nominal Planck time
+per continuing report, even the smallest prepared bound exceeds
+1.77 × 10²⁶ eV. Identifying that whole excitation with a 511 keV rest
+energy fails on this clock. No laboratory clock conversion follows
+from the path.
+
+The independent JavaScript replay uses the Collider's native Level 4
+geometry and WebAssembly electric columns. It reconstructs the
+two collars, reciprocal writes and simultaneous exchange blocks.
+All 40 joint returns and 14 close fractions agree with the Python
+calculation to 2 × 10⁻¹¹. This is a second calculation of the same
+replica, separate from the catalogue's primary records.
+
 ## Replay
 
 From the repository root with the model test requirements installed, run
@@ -273,6 +329,8 @@ From the repository root with the model test requirements installed, run
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 p=model.candidate_laws.reciprocal_seam_v4.openwave.row_02.charged_pair
 python -B -W error -m "$p.weigh"
-python -B -W error -m pytest -q -p no:cacheprovider -o consider_namespace_packages=true --pyargs "$p.test_weigh"
+python -B -W error -m "$p.launch"
+python -B -W error -m pytest -q -p no:cacheprovider -o consider_namespace_packages=true --pyargs "$p.test_weigh" "$p.test_launch"
+node model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/launch.mjs ../large-defect-collider
 (cd Lean && lake env lean ../model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/Reading.lean)
 ~~~

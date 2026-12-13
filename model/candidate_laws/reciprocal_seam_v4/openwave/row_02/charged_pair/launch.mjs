@@ -1,0 +1,121 @@
+// Reconstruct the unfiltered launch from Collider columns and replay all 100 counts.
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+import {readFileSync} from 'node:fs';
+import {resolve} from 'node:path';
+import {pathToFileURL} from 'node:url';
+
+assert.ok(process.argv[2], 'node launch.mjs PATH_TO_LDC');
+const local = name => resolve(process.argv[2], 'docs/LSS', name);
+const {enrolledSphere} = await import(pathToFileURL(local('native-preparation.js')));
+const doc = JSON.parse(readFileSync(new URL('weigh.json', import.meta.url)));
+const observed = JSON.parse(readFileSync(new URL('launch.json', import.meta.url)));
+const bytes = readFileSync(local('engine/lss.wasm'));
+assert.equal(createHash('sha256').update(bytes).digest('hex'),
+  '2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916');
+const {instance:{exports:k}} = await WebAssembly.instantiate(bytes);
+assert.equal(k.electric_abi_version(), 1);
+const {owners, wiring, seed} = enrolledSphere({level:doc.level, seed:doc.seed});
+assert.equal(owners, 5120);
+assert.equal(seed, String(doc.seed));
+const path = doc.holders, n = path.length, a = path.indexOf(observed.source[0]);
+assert.equal(path[a+1], observed.source[1]);
+const linked = (i,j) => wiring.peers.slice(3*i, 3*i+3).includes(j);
+const column = (op,x,y,i=0) => Array.from({length:6}, (_,j)=>k.electric_term_value(op,x,y,i,j));
+for (const x of [0,4,5]) for (const y of [0,4,5]) {
+  assert.equal(k.electric_term_count(1,x,y), 1);
+  assert.deepEqual(column(1,x,y), [y,x,2,-1,0,k.electric_charge_thirds(y)-k.electric_charge_thirds(x)]);
+}
+const delta = column(1,5,0)[5];
+assert.equal(delta, 3);
+const layers = [], ready = Array(n).fill(0);
+const order = doc.priorities.map((_,j)=>j).sort((i,j)=>doc.priorities[i]-doc.priorities[j]);
+for (const j of order) {
+  const t = Math.max(ready[j],ready[j+1]);
+  (layers[t] ??= []).push(j);
+  ready[j] = ready[j+1] = t+1;
+}
+assert.deepEqual(layers, doc.layers);
+assert.equal(layers.length, observed.counts_per_sweep);
+const charge = x => k.electric_charge_thirds(x);
+const g = Math.PI/4;
+function flight(panel, bank) {
+  const f = panel.field, balance = new Int32Array(owners), price = [0];
+  assert.equal(bank.field, f);
+  function put(i,j,e) {
+    assert.ok(linked(i,j) && linked(j,i));
+    balance[i] += e;
+    balance[j] -= e;
+  }
+  for (const link of panel.fixed) put(...link);
+  for (const [j,x] of panel.held) balance[j] -= charge(x);
+  balance[path[0]] -= charge(5);
+  for (let j=0; j<n-1; j++) {
+    const e = j<72 ? -3 : j>=128 ? 0 : j%2 ? -3-f : f;
+    put(path[j],path[j+1],e);
+    price.push(price[j]+((e+delta)**2-e**2)/108);
+  }
+  assert.ok(balance.every(x=>x===0));
+  const re = new Float64Array(n*n), im = new Float64Array(n*n);
+  assert.equal(k.electric_term_count(0,0,6),4);
+  for (let i=0; i<4; i++) {
+    const [x,y,sign,coin,contrast,write] = column(0,0,6,i);
+    assert.deepEqual([x,y].sort(),[4,5]);
+    assert.equal(contrast,-2);
+    assert.equal(write,charge(x));
+    assert.equal(sign,x===4 ? 1 : -1);
+    // Both collars produce the same normalized release.
+    if (!coin) re[x===5 ? a*n+a+1 : (a+1)*n+a] = sign/Math.SQRT2;
+  }
+  // Prepay the entire electric price. Each live swap replaces the two
+  // incident prepaid phases by the joint two-word exponential.
+  function visit(j) {
+    function orbit(u,v,d) {
+      const w = Math.hypot(g,d), b = Math.sin(w)/w, c = Math.cos(w);
+      const x = re[u], y = im[u], z = re[v], h = im[v];
+      const p = Math.cos(g+d), q = Math.sin(g+d);
+      const r = Math.cos(g-d), s = Math.sin(g-d);
+      const l = p*x+q*y, m = p*y-q*x, t = r*z+s*h, o = r*h-s*z;
+      re[u] = c*l-b*(d*m+g*o);
+      im[u] = c*m+b*(d*l+g*t);
+      re[v] = c*t+b*(d*o-g*m);
+      im[v] = c*o+b*(g*l-d*t);
+    }
+    const half = (price[j+1]-price[j])/2;
+    orbit(j*n+j+1,(j+1)*n+j,half);
+    for (let i=0; i<n; i++) if (i!==j && i!==j+1) {
+      orbit(j*n+i,(j+1)*n+i,half);
+      orbit(i*n+j,i*n+j+1,0);
+    }
+  }
+  const prob = (x,y) => re[x*n+y]**2+im[x*n+y]**2;
+  const close = (u,v) => assert.ok(Math.abs(u-v)<2e-11, [u,v].join(' vs '));
+  for (let t=0; t<=100; t++) {
+    if (t && t%5===0) close(prob(a,a+1)+prob(a+1,a),bank.both_occupied[t/5-1]);
+    const stop = panel.unfiltered.find(r=>r.count===t);
+    if (stop) {
+      let total = 0, near = 0;
+      for (let x=0; x<n; x++) for (let y=0; y<n; y++) {
+        const p = prob(x,y);
+        total += p;
+        if (Math.abs(x-y)<=7) near += p;
+      }
+      close(total,1);
+      close(near,stop.close);
+    }
+    if (t===100) break;
+    for (let x=0; x<n; x++) {
+      const c = Math.cos(price[x]), s = Math.sin(price[x]);
+      for (let i=x*n; i<(x+1)*n; i++) {
+        const r = re[i], z = im[i];
+        re[i] = c*r+s*z;
+        im[i] = c*z-s*r;
+      }
+    }
+    for (const j of layers[t%5]) visit(j);
+  }
+}
+assert.equal(doc.backgrounds.length,2);
+assert.equal(observed.panels.length,2);
+doc.backgrounds.forEach((p,i)=>flight(p,observed.panels[i]));
+console.log('Collider wiring, electric columns, 40 joint returns and 14 separation readings verified');
