@@ -135,17 +135,21 @@ lies in our own future. The [basis](docs/BASIS.md) states the hypothesis in full
   [Gravity from records](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) ·
   [Phase per tick](https://ldc.floatingpragma.ai/evidence.html#E21)
 
-## Research focus
+## Current research focus
+
+We investigate how different repair rules shape the quantum fields and
+spacetime geometries that observers reconstruct from their shared records.
+
+- **[Reciprocal Seam (v3)](model/candidate_laws/reciprocal_seam/README.md) is the active reference** described in the papers and on the project websites.
+- **[Reciprocal Seam v4](model/candidate_laws/reciprocal_seam_v4/README.md) is the lead research candidate.** We are testing whether keeping equally valid repair choices coherent lets observers follow a moving excitation after its source stops.
 
 The research has three goals.
 
 1. **Finding the correct unifying repair law.** One local rule, followed by
    every observer, has to produce everything the observers record: a shared
    history, the rules of quantum measurement, the forces of the Standard Model
-   and gravity. The
-   [reciprocal seam law](model/candidate_laws/reciprocal_seam/README.md) is the
-   leading candidate, and every candidate law is tested against the same
-   requirements in the [candidate scorecards](model/candidate_laws/CANDIDATE.md).
+   and gravity. We test each repair rule against the same requirements in
+   the [candidate scorecards](model/candidate_laws/CANDIDATE.md).
 2. **Identifying the Standard Model particles.** Observers inside the program
    reconstruct effective quantum fields from their shared records. The task is
    to find the electron, the quarks, the photon and the rest of the Standard
@@ -161,7 +165,7 @@ The research has three goals.
    light, gravity and cosmic acceleration. OPH has a column in its comparison
    table, scored by the OpenWave maintainers. Our
    [self-assessment](https://floatingpragma.ai/experiments/reciprocal-seam-openwave.html)
-   grades every criterion on the reciprocal seam law and links the experiment
+   grades every criterion on Reciprocal Seam v3 and links the experiment
    behind each grade.
 
 Every run is public with checksums in the

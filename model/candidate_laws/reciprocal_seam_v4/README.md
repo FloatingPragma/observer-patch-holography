@@ -4,9 +4,21 @@
 
 [Law and derivation](SPEC.md) · [Terminal predictions](readings.json) · [Gauge comparison](GAUGE.md) · [One-cell tests](CELL.md) · [Scorecard](SCORECARD.md) · [Candidate index](../CANDIDATE.md)
 
+**Reciprocal Seam v4 is the lead research candidate.** [Reciprocal Seam (v3)](../reciprocal_seam/README.md) remains the active reference for the papers, websites and published experimental results.
+
+## Current research
+
+**Repair strict disagreements. Preserve equally valid alternatives coherently. Record what observers actually distinguish.**
+
+The [four comparisons](research/COMPARISON.md) test this rule with a local work register. A [charged pair](research/pair_band/README.md) and [nine occupied positions](research/string_retention/README.md) can move together on an alternating path. Opening [all enrolled contacts](research/tie_sphere/README.md) changes the result for neutral pairs. The [two-clock comparison](research/tie_clock/README.md) shows exactly which information is lost by summing all the exchange signs.
+
+The following registered calculation and the coherent tie experiments use different contact rules. Each has its own receipts. No row grade, observation of a particle or submission transfers to v4.
+
+## Registered implementation
+
 **Registered v4.** After repair, give settled neighbours a continuing chance to exchange what they hold. Use the very same exchange that updates their opposite electric readings. Keep both alternatives coherent until the observers read them. Nobody chooses the next destination of a particular stock. The contact order and the rate are supplied.
 
-This is an experimental candidate on small trees. [Reciprocal Seam](../reciprocal_seam/SPEC.md) remains the main law. No row grade, observation of a particle or submission transfers to v4.
+This registered implementation runs on small trees.
 
 ## Where could motion first enter?
 
