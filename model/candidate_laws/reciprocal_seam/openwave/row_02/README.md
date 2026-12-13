@@ -1,5 +1,16 @@
 # Row 2 · Weighing a localized charged component
 
+**The electron mass remains open.** On Level 202 replicas of the
+[Reciprocal Seam v3 reference](../../README.md), A (1553752664) and
+B (1553752667) compare a charged preparation with a neutral one.
+The [two visits](dressed_charge/WEAK_REVISIT.md) and the
+[two-slot delivery](dressed_charge/WEAK_RAIL.md) select different lines.
+Each timing comparison cancels a common energy per conserved load.
+The [exchange test](dressed_charge/WEAK_INTERCHANGE.md) also leaves
+the particle assignment open. These readings belong to the specified
+replicas and instruments. Applying them to v4 would require a separate
+derivation or experiment.
+
 [Time two visits to one contact](dressed_charge/WEAK_REVISIT.md) against two local waits. The lower line costs 1.705647 to 1.705957 exchange units above the specified neutral blank.
 
 [Leave a single contact open](dressed_charge/WEAK_UNWATCHED.md) and let both chambers evolve. The lower line can cross without an intermediate check.

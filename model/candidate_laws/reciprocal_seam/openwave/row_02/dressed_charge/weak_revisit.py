@@ -2,7 +2,7 @@
 
 from functools import cache
 import json
-from math import asin, ceil, cos, floor, log, pi, sin, sqrt
+from math import asin, ceil, floor, log, pi, sin, sqrt
 from pathlib import Path
 
 import numpy as np
@@ -92,8 +92,12 @@ def compare(rng, delay, setting, gain, copy=False):
 
 
 def read_angle(rows):
+    if len(rows) != 2:
+        raise ValueError("Both X and Y sign banks are required")
     point, widths = [], []
     for misses, other, negative, positive in rows:
+        if any(type(n) is not int for n in (misses, other, negative, positive)):
+            raise ValueError("Sign counts must be integers")
         n = positive+negative
         if n <= 0 or min(misses, other, negative, positive) < 0 or n+misses+other != N:
             raise ValueError("Incomplete signs")
@@ -123,14 +127,19 @@ def interval(lo, hi):
 
 def decode(banks):
     """Intersect all allowed aliases with the full interval of a 30-edge difference."""
+    if not banks:
+        raise ValueError("No clock comparisons")
     lo, hi = -30., 30.
     readings = []
     for bank in banks:
-        y = 2*bank["clock"]/N-1
+        count = bank["clock"]
+        if type(count) is not int or not 0 <= count <= N:
+            raise ValueError("Invalid dimer count")
+        y = 2*count/N-1
         radius = sqrt(2*LOG/N)+1e-9
-        t0, t1 = [100*asin(y+r) for r in (-radius, radius)]
-        if not 0 < t0 < t1:
+        if not radius < y < 1-radius:
             raise ValueError("Unresolved dimer")
+        t0, t1 = [100*asin(y+r) for r in (-radius, radius)]
         u, v, w = [read_angle(bank[k]) for k in ("pair", "remove", "insert")]
         centre = u[0]-v[0]-w[0]
         error = u[1]+v[1]+w[1]

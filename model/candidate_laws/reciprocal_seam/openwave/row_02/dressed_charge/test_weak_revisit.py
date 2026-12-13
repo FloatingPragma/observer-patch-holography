@@ -35,6 +35,30 @@ def test_energy_from_counts_only():
         r.decode([data["common"][0], data["half"][1]])
 
 
+def test_incomplete_or_impossible_counts_cannot_give_a_phase():
+    arms = json.loads(r.OUT.read_bytes())["common"]
+    with pytest.raises(ValueError, match="No clock"):
+        r.decode([])
+    for bad in (-1, r.N+1, 0.75*r.N, True):
+        with pytest.raises(ValueError, match="Invalid dimer"):
+            r.decode([dict(arms[0], clock=bad)])
+    for end in (r.N//2, r.N):
+        with pytest.raises(ValueError, match="Unresolved dimer"):
+            r.decode([dict(arms[0], clock=end)])
+    for key in ("remove", "insert", "pair"):
+        x, y = arms[0][key]
+        for rows in ([x], [y], [x, y, x]):
+            with pytest.raises(ValueError, match="Both X and Y"):
+                r.decode([dict(arms[0], **{key: rows})])
+    # Keep the sum fixed while corrupting the two sign counts.
+    x, y = arms[0]["pair"]
+    missed, refused, minus, plus = x
+    with pytest.raises(ValueError, match="integers"):
+        r.read_angle([[missed, refused, minus+.5, plus-.5], y])
+    with pytest.raises(ValueError, match="Incomplete"):
+        r.read_angle([[missed, refused, minus-1, plus], y])
+
+
 def labelled():
     _, packet, blank, _ = r.states()
     words = np.array(list(permutations(range(12), 5)))

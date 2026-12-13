@@ -20,7 +20,7 @@ Use `20261203-electric-seams-v1/level202-r7904`, manifest SHA-256 `c13ed79a95c83
 
 Start the replica after the sharp selection with the lower at A's forming port and upper at H's. Fill the other ports with uppers as in the [weak background comparison](../COMPACT_LEPTON_TAG.md). The single lower is distinguished by charge and load. A sharp negative birth has probability one half in a fresh strict comparison. All counts below condition on that input. The original catalogue contains no such background, dwell sequence or energy measurement.
 
-Use all thirty internal exchanges per cell. They move the lower within an owner and leave the external readings unchanged. Across the shared seam use the [signed exchange](../../electric.py). A lower at H gives $f+3$ and the inverse restores $f$. Associate each placement with that sharp field word and park the face step. Distinct placements can interfere through swaps that also translate the field. No intermediate field copy is made. The load contrast vanishes everywhere. The controlled evolution, rejection tests and clock comparison are supplied instruments.
+Use all thirty internal exchanges per cell. They move the lower within an owner and leave the external readings unchanged. Across the shared seam use the [signed exchange](../../../electric.py). A lower at H gives $f+3$ and the inverse restores $f$. Associate each placement with that sharp field word and park the face step. Distinct placements can interfere through swaps that also translate the field. No intermediate field copy is made. The load contrast vanishes everywhere. The controlled evolution, rejection tests and clock comparison are supplied instruments.
 
 ## An exact resonance and its cost
 
