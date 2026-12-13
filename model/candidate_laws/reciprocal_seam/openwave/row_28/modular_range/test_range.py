@@ -1,4 +1,6 @@
 import json
+import sys
+from types import ModuleType
 from pathlib import Path
 
 import numpy as np
@@ -59,5 +61,12 @@ def test_round_and_changed_reference():
     assert max(offsets[0]) < 0.0006 < 0.005 < min(offsets[1])
 
 
-def test_portable_replay():
+def test_portable_replay(monkeypatch):
+    # Simulate previously collected experiments with the same bare module names.
+    others = {name: ModuleType(name) for name in ("caps", "chart", "control", "screen", "vacuum")}
+    for name, module in others.items():
+        monkeypatch.setitem(sys.modules, name, module)
+    path = sys.path.copy()
     read.verify(read.portable(read.measure()), DATA)
+    assert sys.path == path
+    assert all(sys.modules[name] is module for name, module in others.items())

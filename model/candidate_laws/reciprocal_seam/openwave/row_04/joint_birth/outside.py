@@ -135,19 +135,39 @@ def assess(r, cal, reference):
     )
 
 
+def check_replay(saved, replay, cal, reference, result):
+    """Check every array report and recompute the complete bound on both arrays."""
+    wait = "262144"
+    a, b = saved["signs"], replay["signs"]
+    assert saved | {"signs": b} == replay
+    assert a.keys() == b.keys() and a | {wait: b[wait]} == b
+    # At this wait, raising the computed phase to a large power can change
+    # the last reported digit. One division is 1/100 of the component budget.
+    assert saved["unit"] == S
+    for signs in (a[wait], b[wait]):
+        assert np.shape(signs) == (2, D, 2)
+    for x, y in zip(
+        np.asarray(a[wait], dtype=object).flat,
+        np.asarray(b[wait], dtype=object).flat,
+        strict=True,
+    ):
+        assert type(x) is int and type(y) is int and abs(x - y) <= 1
+    assert assess(saved, cal, reference) == result
+    assert assess(replay, cal, reference) == result
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--write", action="store_true")
     write = parser.parse_args().write
     r = simulate()
-    result = assess(
-        r,
-        json.loads((HERE / "readings.json").read_text()),
-        json.loads((HERE / "comparison.json").read_text()),
-    )
-    for name, doc in (("array", r), ("outside", result)):
-        p = HERE / (name + ".json")
-        if write:
-            p.write_text(json.dumps(doc, indent=2) + "\n")
-        else:
-            assert json.loads(p.read_text()) == doc
+    cal = json.loads((HERE / "readings.json").read_text())
+    reference = json.loads((HERE / "comparison.json").read_text())
+    if write:
+        result = assess(r, cal, reference)
+        for name, doc in (("array", r), ("outside", result)):
+            (HERE / (name + ".json")).write_text(json.dumps(doc, indent=2) + "\n")
+    else:
+        saved = json.loads((HERE / "array.json").read_text())
+        result = json.loads((HERE / "outside.json").read_text())
+        check_replay(saved, r, cal, reference, result)

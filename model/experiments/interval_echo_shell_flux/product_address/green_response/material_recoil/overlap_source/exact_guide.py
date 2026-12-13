@@ -37,7 +37,8 @@ def orbit_solve(nodes, fold, load):
     rhs = [load(x) * 8 for x in nodes]
     den = int(sp.ilcm(*(v.denominator for v in rhs)))
     b = DomainMatrix(
-        {i: {0: sp.ZZ(v * den)} for i, v in enumerate(rhs) if v}, (size, 1), sp.ZZ
+        {i: {0: sp.ZZ(v.numerator * (den // v.denominator))}
+         for i, v in enumerate(rhs) if v}, (size, 1), sp.ZZ
     )
     solution, scale = a.solve_den(b, method="rref")
     vector = solution.to_list()
