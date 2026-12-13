@@ -2,6 +2,10 @@
 
 **Registered v4 · Partial locally for the prepared charge profile · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-14)
 
+**[The two-sweep phase comparison](../row_15/mass_order.md)** puts every N launch above every P launch in mean. The order can reverse for energy generators giving those very same phase readings. A comparison that identifies a launch can still fail to weigh it.
+
+**[Read identity and charge together](coincidence.md)** at a known stop. The ideal detector identifies the N launch on at least 2.58% and P on at least 3.49% of their respective attempts. [Hiding the stop](two_ages.md) at 52 or 64 still permits both identifications and a positive inner charge on N. Stops 56 and 60 produce false identifications. The [conserved-reading restriction](../row_13/sweep_cuts.md) applies even if only one endpoint charge question must stay compatible.
+
 [The same launch can split](../row_13/first_gap.md) while preserving access to the input. A positive centre and negative exterior therefore still require a separate identification of the persisting body before comparing masses. The [split phase](../row_02/split_clock.md) leaves a common price per load unresolved.
 
 **[Three regional charges](../row_13/triple_charge.md)** distinguish the input label and stop on 60 per million simulated launches at every fourth count through 64. This receiver keeps charge differences and erases the detailed seat choices. It is separate from the radial camera. The [free phase comparison](../row_15/free_beat.md) changes sign under a change of relative preparation signs at fixed placement probabilities. It cannot establish the heavier neutral body.

@@ -1,5 +1,7 @@
 # Which entries can the observers follow?
 
+**[Look up the twelve release panels in the Collider](https://ldc.floatingpragma.ai/v4/catalogue.html#rest)** or open [one prepared triple](https://ldc.floatingpragma.ai/v4/catalogue.html?group=release%2F0&entry=4967#lookup). The conserved duration response and the return probabilities refer to the selected simulated comparison. A [separate test of two energy scales](../row_02/three_cells.md) shows why assigning a rest mass to these entries would be premature.
+
 **[Find the energy comparison for any v4 entry](../rest_reference/energy_index.md)**. Each complete footprint now has the sharp outcomes of its members. Each prepared release has its original arrival records and two conditional launch bounds. The [paired scan](../rest_reference/contact_refine.md) also finds 14,376,321 quiet contacts where exchanging loads can be read even though both homes remain neutral. These predictions require fresh copies. The archive does not give a rest energy.
 
 [Two settings for each of the 164,592 prepared releases](../rest_reference/energy_index.md#two-different-measurements-on-a-three-home-release) now give a conserved duration response and probabilities for the lower returning after two counts and all three labels returning after eighteen. The [contact phase](../consensus/lapse.md) is needed to reproduce those probabilities. Twelve simulated panels cover these preparations by equivalence.

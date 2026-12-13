@@ -1,0 +1,115 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "archive_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+  "manifest_sha256": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6",
+  "seed": 2026120113,
+  "walls_sha256": "7b75df6a6641e3bab29c8e3d52d6bb0c86f3353b72a79351a59c818e64363caf",
+  "active": 200,
+  "exterior": {
+    "component": 5068,
+    "available": 4828,
+    "held_colours": 400,
+    "held_lowers": 200,
+    "first_four": [
+      58,
+      59,
+      60,
+      62
+    ],
+    "held_and_writes_sha256": "03f2f548f146e6e004cc44025b798535a44ea567f4db05b5638dfbefb0c31e59"
+  },
+  "integer_examples": [
+    {
+      "active": 3,
+      "held": 6,
+      "placements": 3,
+      "words": 744,
+      "gram": [
+        [
+          576,
+          192,
+          192
+        ],
+        [
+          192,
+          576,
+          192
+        ],
+        [
+          192,
+          192,
+          576
+        ]
+      ]
+    },
+    {
+      "active": 4,
+      "held": 8,
+      "placements": 6,
+      "words": 10224,
+      "gram": [
+        [
+          9216,
+          3072,
+          3072,
+          3072,
+          3072,
+          1536
+        ],
+        [
+          3072,
+          9216,
+          3072,
+          3072,
+          1536,
+          3072
+        ],
+        [
+          3072,
+          3072,
+          9216,
+          1536,
+          3072,
+          3072
+        ],
+        [
+          3072,
+          3072,
+          1536,
+          9216,
+          3072,
+          3072
+        ],
+        [
+          3072,
+          1536,
+          3072,
+          3072,
+          9216,
+          3072
+        ],
+        [
+          1536,
+          3072,
+          3072,
+          3072,
+          3072,
+          9216
+        ]
+      ]
+    }
+  ],
+  "control": {
+    "determinant_odd": 1,
+    "symmetric_odd": 0,
+    "determinant_phase": [
+      0,
+      -1
+    ],
+    "symmetric_phase": [
+      1,
+      0
+    ]
+  },
+  "within_four_lower": 0.9964323665717564
+}
