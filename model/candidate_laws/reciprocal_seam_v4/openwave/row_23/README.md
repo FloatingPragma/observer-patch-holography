@@ -4,6 +4,8 @@
 
 **[Measure a charged encounter](../threshold_readout/pair_vertex.md)**. At fixed spatial transfer, [changing the temporal frequency](../threshold_readout/pair_vertex_return.md) changes the pair return. [A pure exchange control](../threshold_readout/pair_vertex_null.md) also varies. Separate charge gradients predict the difference, with the physical onset still open.
 
+**[Two mixtures with identical passive charge rates](../row_15/local_band.md)** at the centre give opposite signs for its response to reversing a phase pulse. A second holder distinguishes those mixtures without changing the interaction. This limits inference of a coupling from that local response.
+
 **[A six-holder reading predicts the twelve-holder echo](../threshold_readout/held_echo.md)**. Its amplitude falls from .02047 to .00566 with the interaction coefficient unchanged. A deliberate increase of the pulse gives .00690. The independent transition scale changes with the length available to the same charge.
 
 **[On the charged guide](../threshold_readout/charged_onset_echo.md)** two probe patterns miss the .252680 transition and respond at .848062 radians per sweep. A one-link driver and receiver restore the lower response. The same-count angle changes by a factor of six, while the coefficient stays at 1/108 after accounting for the complete circuits.

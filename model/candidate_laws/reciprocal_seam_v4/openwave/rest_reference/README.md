@@ -1,5 +1,7 @@
 # What can a stationary charge and an extra upper weigh together?
 
+**[Apply the same impulse before and after collision](after_kick.md)** on 200 holders. At both probe settings the captured pair reproduces two signed responses within .000070 at four delays. A split preparation imitates the late drift within .004 but misses the phase response by over .020. [At an exact return](kick_identity.md) the infinitesimal responses agree even without a rest-energy law.
+
 **[The native two-count loop has zero angle](catalogue_turn.md)** on both selected lines in all twelve settings. Integer-count reports permit other duration interpolations even on sharp catalogue launches.
 
 **[Recover all six sweep prices](charge_lift.md)** on each of twelve catalogue settings using charge recordings and calibrated repeats. A [paired estimate](paired_excess.md) separates sweep and duration excesses in every setting. [Additivity](additive_clock.md) follows on independent copies with a specified continuous calibration. The [entry reader](energy_index.md) attaches these controls to the same eligible issuers. [Two exchange comparisons](stock_gradient.md) determine relative prices at the three holders under a static price model. Uniform shifts remain invisible.

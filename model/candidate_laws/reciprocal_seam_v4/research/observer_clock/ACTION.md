@@ -1,5 +1,7 @@
 # What action follows from the source?
 
+**[A four-line action predicts a second holder's report](../../openwave/row_15/local_band.md)** at count 251 on the occupied ten. The stationary duration cost is also measurable there. [Testing common clock scales](../../openwave/row_15/affine_clock.md) separates the two comparisons within a bounded range of whole turns.
+
 **[One endpoint reads the two-line action](../../openwave/row_15/one_receiver.md)** on the ten occupied holders. The uncorrected sum of prices misses its beat. [Comparing a closed sequence of copies](../../openwave/row_15/closed_turn.md) explains the difference and a [changed interpolation](../../openwave/row_15/closed_extension.md) preserves every integer count. This action is defined on the two collective lines.
 
 **[Measure the switch work separately](../../openwave/row_15/switch_pair.md)**. On a prepared pair of triples the changed central cut accounts for the entire net work. On the [signed ten](../../openwave/row_15/switch_signed.md) the next active link borders that cut and contributes an exchange sign. It can dominate the answer. These are changes of the registered active generator on the observers’ own continuing records.
