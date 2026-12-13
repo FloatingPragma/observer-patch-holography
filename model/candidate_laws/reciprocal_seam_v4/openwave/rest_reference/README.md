@@ -1,6 +1,6 @@
 # What can a stationary charge and an extra upper weigh together?
 
-**[Recover all six sweep prices](charge_lift.md)** on each of twelve catalogue settings using charge recordings and calibrated repeats. A [paired estimate](paired_excess.md) separates sweep and duration excesses in every setting. [Additivity](additive_clock.md) follows on independent copies with a specified continuous calibration. The [entry reader](energy_index.md) attaches these controls to the same eligible issuers.
+**[Recover all six sweep prices](charge_lift.md)** on each of twelve catalogue settings using charge recordings and calibrated repeats. A [paired estimate](paired_excess.md) separates sweep and duration excesses in every setting. [Additivity](additive_clock.md) follows on independent copies with a specified continuous calibration. The [entry reader](energy_index.md) attaches these controls to the same eligible issuers. [Two exchange comparisons](stock_gradient.md) determine relative prices at the three holders under a static price model. Uniform shifts remain invisible.
 
 **[One repeat of each contact](switch_action.md)** on separate stationary preparations recovers both switch work and phase from lower positions. Reversing visit order reverses work while the phase correction stays fixed. The [catalogue lookup](energy_index.md) gives these controls at both settings of each eligible issuer.
 

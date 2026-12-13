@@ -2,6 +2,8 @@
 
 **[Two successive comparison results](double_port.md)** exclude complete separation into two neutral colour determinants at every completed count on a twelve-holder guide. [One extra preparation pass](one_filter.md) suffices. With [four passes](filtered_split.md), at least .034% of the weight stays outside the entire split span. Large split probabilities remain possible. The [weaker one-sweep reading](whole_release.md) and [fixed-gap bound](conserved_tag.md) test different alternatives.
 
+**[What changes over 8,000 records?](late_cost.md)** On input 6 of the four-pass family the cumulative cost stays below [uninterrupted independent fragments](continuous_split.md) at every twenty-sweep checkpoint through 1,220. From 1,240 through 2,000 it exceeds a feasible independent price, while both port comparisons persist. These records separate persistence from a permanent price advantage.
+
 **[Three pair signs persist over twenty sweeps](protected_split.md)** at low measured cost. On a [later stop](../row_15/clock_alias.md) the price exceeds a feasible independent preparation. [The early charge record](../row_14/charge_anchor.md) also fails to give a fixed label to the released nine.
 
 **[Two local electric reports](split_reach.md)** exclude a neutral middle division throughout the last sweep with probability over .6317 at count 52 and .6532 at 64. On the [earlier successful separation](bridge_cost.md), a different pair of electric readings predicts both the next exchange cost and the charge transferred. The [isolated control](../row_15/fragment_branch.md) already distinguishes a conserved price from the generator of motion.

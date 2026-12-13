@@ -1,6 +1,6 @@
 # What action follows from the source?
 
-**[Which finite action do the clocks select?](../../openwave/rest_reference/additive_clock.md)** On independent triples, continuity from zero along the calibrated source fixes an additive generator even across phase coincidences. [Charge records alone after calibration](../../openwave/rest_reference/charge_lift.md) recover its excess. On a separate guide [two local clocks](../../openwave/row_15/count_energy.md) show how a fixed synchronization can corrupt that comparison.
+**[Which finite action do the clocks select?](../../openwave/rest_reference/additive_clock.md)** On independent triples, continuity from zero along the calibrated source fixes an additive generator even across phase coincidences. [Charge records alone after calibration](../../openwave/rest_reference/charge_lift.md) recover its excess. A [trace identity](../../openwave/rest_reference/stock_gradient.md#a-trace-check-and-the-remaining-freedom) ties the parity sums to the same source, leaving a common shift unresolved. On a separate guide [two local clocks](../../openwave/row_15/count_energy.md) show how a fixed synchronization can corrupt that comparison.
 
 **[A differential test for the volume action](../../openwave/consensus/proper_response.md)** requires a full-rank common area response on two timing variations if both tested regions share one volume per preparation. The conditional obstruction leaves the identification of proper duration, physical volume and area open.
 

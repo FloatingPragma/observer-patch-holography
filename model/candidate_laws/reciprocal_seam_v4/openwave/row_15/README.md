@@ -1,6 +1,6 @@
 # Row 15 · Can the two nines be weighed separately?
 
-**[A second reading of the same port](packet_width.md)** forces a spread of sweep phases on every input in four released families. [One complete sweep](clock_alias.md) can hide more than a factor of four in the measured visit cost. Comparing a single visit instead distinguishes the releases.
+**[A second reading of the same port](packet_width.md)** forces a spread of sweep phases on every input in four released families. [One complete sweep](clock_alias.md) can hide more than a factor of four in the measured visit cost. Comparing a single visit instead distinguishes the releases. Over [2,000 sweeps](../row_13/late_cost.md) the two conserved comparisons persist while the cumulative visit cost rises past that of independent fragments.
 
 **[Four shorter delays](count_energy.md)** and balanced relative clock origins recover an additive sweep price for all 14,400 isolated mode pairs under the specified calibration. Reproducing two of those means on the joined guide requires occupied width greater than 2π + .47 radians. The comparison does not yet isolate either body's rest energy.
 
