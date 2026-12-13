@@ -8,6 +8,10 @@
 | Mixture of folded products, each truncated to three blocks of eight | At least .75 |
 | Arbitrary coherent combinations of those products and mixtures of combinations | At least 111/1024 = .1083984375 |
 
+This is a comparison of probabilities over fresh copies. It uses a coherent idle arm, a full-exchange arm and erasure of the route label on each pair. The conclusion applies at release after alignment with the stated three blocks. It does not classify each shot or exclude an arbitrary separated preparation at later counts.
+
+For the specified spatially separated blocks, [two occupation readings](occupancy.md) already give a simpler exclusion. The sign comparison tests a distinct observable on the same preparations.
+
 A threshold of .10738 tolerates an absolute probability error of .001 with exact preparations. [Replay](split.py) · [Certificate](split.json) · [Tests](split_test.py) · [Native priority detector](guide_alias.json)
 
 Use aligned indices 1022–1045 on the [2,049-holder guide](guide.json) under release `20261203-electric-seams-v1`, manifest SHA-256 `da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07`. The supplied inverse alignment and terminal alignment cancel at this stop. The priority replay also checks this directly. Only the prepared copies with neutral uppers against vacancies enter this test.

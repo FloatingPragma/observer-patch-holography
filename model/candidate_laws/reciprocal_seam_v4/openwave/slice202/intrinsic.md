@@ -25,6 +25,8 @@ The smallest absolute contrast exceeds .00094. An absolute error below .0004 per
 
 ## A charge-only calibration
 
+Only the terminal detector needs to read charge alone. Inferring a coefficient also uses the calibrated +3 write, a known unit change in the applied field, the sharp Y alternative, coherent staging, the fixed exterior and one continuing count as the unit of exposure. Without that calibration the experiment compares generator phases per count. These 39 examples represent three dynamical classes.
+
 On separate unmarked and marked copies, stage the full A–B exchange followed by A–H. This is a supplied coherent preparation using the registered exchange maps. It transfers the two stocks to A and B and parks the vacancy at H. The two moves are minimal for this rearrangement using full exchanges on this tree because B and H have no direct contact. Release only A–B for one count. Use the same detector at B.
 
 Start with the catalogue example A,H,B = 1442341204,1442341236,1442341207. Let p be the sharp transfer probability starting with the lower at A after staging, corresponding to original Y. Let c be B's negative probability on the unmarked release minus 1/2. The marked probability is exactly 1/2 by unitarity within the pair. For exchange coefficient g and diagonal cost difference D on moving the lower from A to B, the registered two-word rotation gives
@@ -42,11 +44,13 @@ This assumes g > 0 and 0 < w < π/2. The phase reference is the declared minus s
 
 The first two settings give g = π/4 and χ = [D(0)−D(−1)]/6 = 1/108 for D(f) = χ(6f+9). A constant displacement cost cancels in the difference. The replay assumes the quadratic rule with zero additional displacement cost to predict the first table and the held probability. The isolated results agree in all three groups in the first table. At probability errors up to .0001 on the four calibration numbers, the [interval check](intrinsic_test.py) bounds the error in χ by .00012 and the held probability error by .001.
 
+An [offset-independent extrapolation](offset.md) predicts the third pair directly from four charge probabilities. The [rotation test](turns.md) checks when those measurements identify the short branch.
+
 ## What every sharp launch misses
 
 Let h and f be the outward A–H and A–B readings with the lower at A. The opening from zero gives h = −3 for A vacant before formation and h = 0 for A double. In each word add 3 to the link whose leaf has the lower. On a separate copy use h′ = −3−h and f′ = −3−f, changing the supplied pre-repair references and balancing exterior accordingly. Absolute field readings can distinguish these settings. Charge changes and occupied positions on sharp launches have a stronger ambiguity.
 
-Each link's two possible squared prices interchange under this replacement. Hence the electric diagonal changes from V to a constant minus V. All three labels are distinct. Let J be the diagonal sign of their permutation. Every full exchange S satisfies JSJ = −S. Thus the new single-contact generator is a scalar minus J H J. Its visit is J conjugate(U) J up to a common phase. This holds in any order for any number of visits, including intervening full exchanges up to an overall sign. It preserves every sharp-to-sharp probability. Diagonal position measurements and subsequent choices based on their outcomes preserve the ambiguity by conditioning.
+Each link's two possible squared prices interchange under this replacement. Hence the electric diagonal changes from V to a constant minus V. All three labels are distinct. Let J be the diagonal sign of their permutation. Every full exchange S satisfies JSJ = −S. Thus the new single-contact generator is a scalar minus J H J. Its visit is J conjugate(U) J up to a common phase. This holds in any order for any number of visits, including intervening full exchanges up to an overall sign. It preserves every sharp-to-sharp probability. Projective position readings or real diagonal measurement operators preserve the ambiguity by conditioning, including choices among the same operations based on their outcomes. A coherent phase applied with the readout would need a separate test.
 
 The two strict alternatives have opposite permutation signs. The same transformation interchanges the minus and plus superpositions. Their equal mixture is the marked preparation. Consequently every contrast in the first table reverses under the mirrored references, despite exact agreement on sharp launches. The executable checks all three stops.
 
