@@ -6,6 +6,8 @@
 
 [Row 04](../openwave/row_04/README.md) has a general result for one excitation on registered trees. The [identity proof](registered_persistence/README.md) covers every wait and any priority. The [quartet bound](registered_persistence/SIZE.md) covers a finite window and includes all initial colour orders in the alternating combination. The [local test on three holders](../openwave/row_04/SCOPE.md) now checks spatial contrast and coherence from separate terminal reports. The [switching counterexample](switch_work/WORK.md) excludes uniform 94% quartet retention over unrestricted orders and apparatus sizes.
 
+[Testing the same rule across probes](group_records/COMPATIBILITY.md) retains the scoped colour proof and the twelve protected responses on both releases. The restricted exchange loses the charged feedback. On the full ten, the colour motion already forces at least 2/9 failure of the [original pair assignments](group_records/README.md). A three-holder sign comparison resolves a coherent exchange hidden from the pair tests.
+
 ## Which readings can share one price calibration?
 
 | Reading | Result | Limit |
