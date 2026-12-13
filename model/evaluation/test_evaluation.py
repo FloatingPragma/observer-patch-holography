@@ -483,21 +483,26 @@ def test_reciprocal_seam_scorecard_retains_evidence_and_submission_hold():
 
 
 def test_openwave_packages_match_the_reviewed_credit_forecasts():
-    result = ev.evaluate('reciprocal_seam')
     directory = ev.ROOT / 'openwave'
-    index = (directory / 'README.md').read_text()
+    index = (directory / 'README.md').read_text(encoding='utf-8')
     eligible = {}
-    for number in range(1, 32):
-        row = ev.criterion(result, f'OW-{number:02}')
-        mark = row['row_review']['expected_mark']
-        if row['status'] in {'partial', 'demonstrated'} and mark in {'⚠️', '✅'}:
-            eligible[str(number)] = mark
+    for law, suffix in (('reciprocal_seam', ''), ('reciprocal_seam_v4', '/v4')):
+        result = ev.evaluate(law)
+        for number in range(1, 32):
+            row = ev.criterion(result, f'OW-{number:02}')
+            # Only some v4 rows have an independent review. Never inherit a v3 forecast.
+            if law == 'reciprocal_seam_v4' and 'row_review' not in row:
+                continue
+            mark = row['row_review']['expected_mark']
+            if row['status'] in {'partial', 'demonstrated'} and mark in {'⚠️', '✅'}:
+                eligible[f'{number}{suffix}'] = mark
 
     assert {p.parent.relative_to(directory).as_posix() for p in directory.rglob('PR.md')} == set(eligible)
-    assert {p.name for p in directory.iterdir() if p.is_dir() and p.name.isdecimal()} == set(eligible)
-    for number, mark in eligible.items():
-        assert f']({number}/PR.md)' in index
-        header = (directory / number / 'PR.md').read_text().split('\n\n')[1]
+    numbers = {path.split('/')[0] for path in eligible}
+    assert {p.name for p in directory.iterdir() if p.is_dir() and p.name.isdecimal()} == numbers
+    for path, mark in eligible.items():
+        assert f']({path}/PR.md)' in index
+        header = (directory / path / 'PR.md').read_text(encoding='utf-8').split('\n\n')[1]
         assert mark in header
         if mark == '⚠️':
             assert 'HOLD' in header
