@@ -2,6 +2,8 @@
 
 **Registered v4 · Open locally · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-23)
 
+**[A transmitted interaction changes sign](../threshold_readout/mutual.md)** between periods 440 and 420 sweeps at fixed geometry. [One release histogram and four populations](../threshold_readout/port_minimal.md) suffice to infer both signs even without the preparation port. On [two spatial scales](../threshold_readout/susceptibility.md) pooling the ports erases the difference. The lowest detected line is internal to this prepared guide. A physical charged onset is still open.
+
 **[Measure the response at each charge separately](../threshold_readout/vertex.md)** on the same two wavelengths. The local price stays at 1/108 while the broad wave changes from .57643 to 1.45929 of direct response. The detector resolves a control changing a joint phase by 1/27 radian even at fixed mean prices. The scale dependence here can come from the prepared medium.
 
 **[Two indistinguishable charge histories](../threshold_readout/twins.md)** have different first resolved lines at fixed coupling. Even matching the [fifteen local duration derivatives](../threshold_readout/duration_twins.md) and first signed arrival leaves opposite later responses. Keeping both raw pulse probabilities at the first arrival supplies the two independent numbers missing from the static data on this calibrated family.

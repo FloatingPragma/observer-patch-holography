@@ -2,6 +2,8 @@
 
 **Registered v4 · Partial locally for the prepared charge profile · Expected 🚧.** [Evidence and replay](../REVIEW.md) · [Criterion](../../../../evaluation/EVIDENCE.md#ow-14)
 
+**[One reference experiment separates all the N and P inputs](../row_15/second_mean.md)** using the sign of an eight-count correlation. It measures the reference after comparing the two copies. Its ordering depends on phase and cannot establish an ordering of the masses.
+
 **[The two-sweep phase comparison](../row_15/mass_order.md)** puts every N launch above every P launch in mean. The order can reverse for energy generators giving those very same phase readings. A comparison that identifies a launch can still fail to weigh it.
 
 **[Read identity and charge together](coincidence.md)** at a known stop. The ideal detector identifies the N launch on at least 2.58% and P on at least 3.49% of their respective attempts. [Hiding the stop](two_ages.md) at 52 or 64 still permits both identifications and a positive inner charge on N. Stops 56 and 60 produce false identifications. The [conserved-reading restriction](../row_13/sweep_cuts.md) applies even if only one endpoint charge question must stay compatible.

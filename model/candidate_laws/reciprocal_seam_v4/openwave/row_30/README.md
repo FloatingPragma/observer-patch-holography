@@ -4,6 +4,8 @@
 
 [OpenWave test](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#simplest-test-per-criterion) · [Registered visits](../../SPEC.md#the-local-comparison) · [Records and exterior](waves.json) · [Experiment](waves.py) · [Checks](test_waves.py) · [Six-holder action](../row_02/three_cells.md)
 
+**Two follow-up checks on these same readings.** A [freely fitted scalar hopping band](hopping.md) misses the five selected frequencies by much more than the massive approximation does. [A common clock and ruler](shared_ruler.md) cannot remove the small mismatch between half-gap and inertia on the two charged backgrounds. These are supplementary checks outside the frozen packet.
+
 ## The comparison
 
 Take this path on the complete Level 4 sphere, in pairs from left to right.
@@ -19,7 +21,7 @@ Supply equal amplitudes across five cells, with ratio −exp(ik) between neighbo
 
 * **Space.** On Z trials at count two, compare cells three and four. For the two internal positions separately form the normalized projections on (1,−1) and (1,−i) across cells, then add the probabilities over internal positions. These give (1+cos k)/5 and (1+sin k)/5. The two adjacent outputs have the same internal ray and the original cell ratio. Infer signed k on the positive cosine branch from this spatial record alone.
 * **Time.** On fresh trials at counts two and four project the central cell onto the launch ray, once for each of Z,X,Y. Denote the sum of these three unconditional probabilities by Rₙ after n sweeps. Then (5Rₙ−1)/2 = cos²(nω). Invert on 0 ≤ nω ≤ π/2. The measured angular frequency is half a branch separation. A common phase per sweep is invisible. The four-count prediction from count two is 5R₂ = 1+2(5R₁−2)².
-* **Rulers.** Launch one upper sharply at 1239. Its probability of reaching 1238 on the next count gives c² = 1/2 in cells and sweeps by the gapless version of the same interior equation. The zero-gradient lower trial gives δ = ω(0) on each field. Predict ω² = δ² + c²k² before using the moving lower's time readings. Separately use a sharp lower transfer p and the same δ to predict the discrete correction below. No spatial slope is fitted to the moving frequencies.
+* **Rulers.** Launch one upper sharply at 1239. Its probability of reaching 1238 on the next count gives c² = 1/2 in cells and sweeps by the gapless version of the same interior equation. The lower trial at zero envelope gradient gives δ = ω(0) on each field. Predict ω² = δ² + c²k² before using the moving lower's time readings. Separately use a sharp lower transfer p and the same δ to predict the discrete correction below. No spatial slope is fitted to the moving frequencies.
 
 All departures and misses count. The tests resolve the alternating carrier's local phase gradient. The guide is much shorter than one cycle of the slow envelope. The central two cells used for space have a full first-sweep dependence region. Only the central cell has the entire five-cell region for two sweeps. No inference of indefinite bulk propagation on this finite guide is needed.
 
@@ -30,7 +32,7 @@ All departures and misses count. The tests resolve the alternating carrier's loc
 | −1 | .025009 | .49996645 | .030626 | .043305 | .074990 | .283006 |
 | 0 | .075021 | .49969808 | .077077 | .082937 | .103091 | .291752 |
 
-Each moving reading has an opposite-gradient check. The spatial sine reverses and the time readings agree. The sensitivity analysis allows 10⁻⁹ absolute error per simulated raw probability, including sharp transfers. The return inversion uses 7.5 times that error on cos²(nω) and the signed fringe inversion uses five times it on sin k. With adverse endpoints, at the six signed small gradients for each setting, ω²/(δ²+c²k²)−1 lies between −.000339 and .000043. At .4 the discrepancy is negative on both backgrounds. These are arithmetic sensitivity intervals on calculated frequencies. A laboratory sampling budget or measured instrument precision would require separate evidence.
+Each moving reading has an opposite-gradient check. The spatial sine reverses. The sum of the three time readings agrees even when individual ray probabilities differ. The sensitivity analysis allows 10⁻⁹ absolute error per simulated raw probability, including sharp transfers. The return inversion uses 7.5 times that error on cos²(nω) and the signed fringe inversion uses five times it on sin k. With adverse endpoints, at the six signed small gradients for each setting, ω²/(δ²+c²k²)−1 lies between −.000339 and .000043. At .4 the discrepancy is negative on both backgrounds. These are arithmetic sensitivity intervals on calculated frequencies. A laboratory sampling budget or measured instrument precision would require separate evidence.
 
 **Controls.** An unread mark of the initial cell erases the signed spatial signal and the dependence of the returns on k. Keeping all electric phases while removing exchange preserves the spatial signal but removes the dependence of time on k. Comparing time alone, or simply reading the preparation pitch, would miss one of these controls. Both signs, both fields and the wider setting are included. The comparisons are retrospective tests derived from the previous six-holder study, with no prospective blind trial claimed.
 
