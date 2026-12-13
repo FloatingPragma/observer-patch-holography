@@ -36,3 +36,7 @@ The [scoped proof](SCOPE.md) uses the range preparation and four terminal settin
 ## What if the field keeps evolving?
 
 In a [separate proposed extension](../joint_field/PROTECTED.md), the field cannot tell which of two equally charged colour answers was sent. The full all-colour motion factors from that field. The private answer, spatial contrast and change test on 0–16–12 survive for every matched count. This leaves the original scope intact. A general compactness result for charged composites remains open.
+
+## Does the energy test affect the persistence proof?
+
+The [new bound](../local_energy/REACH.md) concerns unequal charges on links that belong to a circuit. The four Level 1 bridges escape this argument. The private colour comparison involves equal charges and retains the proof above. The [change of partners](../local_energy/CONTACT.md) illustrates why a conserved reading for one fixed interaction would still leave all-time compactness under a varying interaction open.

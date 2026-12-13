@@ -19,3 +19,7 @@ The [two-setting price probe](../../research/contact_price/README.md) resolves r
 ## Does the observer have a complete energy comparison yet?
 
 The [joint field test](../joint_field/ENERGY.md) reconstructs the inherited free field quadratic from three sets of electric readings. On an equal random launch, one contact increases that field price by .00048519 with unchanged exchange sign and charge frequencies. Neither a change of matching nor a new constant per stock can explain the gain. The [simultaneous alternative](../joint_field/RANGE.md) conserves its generator during that contact but changes the first-count range of the signal. Both are research tests. An independently measured rest reference for the two identified bodies remains open.
+
+## Can a simpler pulse fix the energy?
+
+[Moving the exchange](../local_energy/CONTACT.md) to the middle balances an equal mixture, while the two sharp launches still miss by ±.0045345. The [separate](../local_energy/INVARIANT.md) and [joint](../local_energy/JOINT.md) electric pulses admit only constant conserved readings in the tested operator class on the specified circuit sectors. Even after a [whole change of partners](../local_energy/CYCLE.md), the same A reading rises by .0137592 for a rotation control that conserves it on a fixed pair. [Counting neutral occupants](../local_energy/NEUTRAL.md) on registered v4 fixes one ambiguity of identification but supplies no cost per occupant.

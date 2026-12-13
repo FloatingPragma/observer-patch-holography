@@ -23,3 +23,7 @@ The [Level 3 action check](../../research/observer_clock/VISITOR.md) recovers th
 ## How many frequencies come from propagation?
 
 On the Level 1 path, [26 free field lines](../joint_field/LINES.md) reach both motion links and observer 0. A [random launch](../joint_field/README.md) in a proposed joint operation distinguishes the ensuing motion from an externally prescribed unitary drive. An intrinsic change of coupling with scale requires separating this propagation and the source response in an independent comparison.
+
+## Does removing free propagation isolate an intrinsic coupling?
+
+On the [alternating contacts](../local_energy/PROBE.md) a reconstruction from 0–3 and the idle holder predicts all twelve independent readings on 33–74. On the strict trial it gives −.146270 at count four. Using just the final charge locations gives −.204091. There is frequency dependence even at fixed coupling, and different incident bands can produce identical local inputs for three contacts. This removes a source of confusion in the proposed extension. The intrinsic change and its onset remain open.

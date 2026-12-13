@@ -35,3 +35,7 @@ Compare one against three equal-price contacts on an earlier colour pair before 
 ## Can field feedback hold the groups together?
 
 With both openings on the [two camera layouts](../joint_field/RETENTION.md), even allowing the field to respond during the release gives an upper bound of 38.63% for keeping the original class and all three connected groups after two counts. This is a conditional bound on a proposed extension. A persisting collective object could have a different way of being recognized. Its separation threshold still needs a common energy comparison.
+
+## Could a remote signal be left over from preparing the group?
+
+In a [controlled circuit trial](../local_energy/RANK.md), a single magnetic preparation mimics a second source signal. A receiver using counts two through five can reject that particular explanation for the proposed joint operation. Even a continuing response does not give the energy needed to split the group. The [fixed-contact energy](../local_energy/CONTACT.md) changes when the active pair changes. The two changes [do not cancel over the period](../local_energy/CYCLE.md).

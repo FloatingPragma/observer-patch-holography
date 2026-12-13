@@ -44,3 +44,7 @@ On isolated fresh releases with the six original colour labels, owner 1553016904
 ## What can the field tell us about a neutral neighbour?
 
 On the [three-holder test](../joint_field/README.md), replacing the neutral upper by a vacancy changes the distant electric mean and the [area derivative](../joint_field/AREA.md) even at the same starting charge distribution. The [ten-holder bound](../joint_field/RETENTION.md) limits the original grouping. This proposed extension still needs an identified persistent neutral body, a selected spatial profile and a comparison of masses.
+
+## Can we measure the neutral component directly?
+
+On registered v4 the [known-vacancy test](../local_energy/NEUTRAL.md) separates symmetric neutral preparations that internal charge readings cannot distinguish. The detector at 1553065136 sees a return with probability .510542 for an occupied neutral site and .097799 for a vacancy after 37 detector counts. The inferred profile agrees with the independent load comparison. This is terminal staging with a supplied reference. Neither the identity of a freely moving neutral body nor a mass difference follows.
