@@ -7,3 +7,7 @@ Use the same transfers and product measurements as [row 14](../row_14/README.md)
 Every [released exchange](../../SPEC.md#the-local-comparison) preserves these totals on the full preparation. If the attribution includes a common site price b and upper price a, every full-history amplitude gains the same scalar phase per count from 10b + 2a. Every comparison between branches on this sector cancels it. The attribution to the two nines would instead shift by 9b + a and 9b + 2a. Even their difference is ambiguous by a. This is an identifiability test, without adding those prices to the registered rule.
 
 The [two-setting price probe](../../research/contact_price/README.md) resolves relative field changes. Predicting 938.3 and 939.6 MeV requires identifying the bodies, independently accounting for the companion and fixing a common rest-energy calibration. Neither target is used to set that calibration here.
+
+## What does the common calibration buy?
+
+[On the same minority input](../../research/common_source/README.md#3-one-calibration-for-two-scales-and-the-complete-ten), the full P minus N generator difference on the first matching of the filled ten is positive at zero incoming field for every input. For either strict end pairing it becomes negative at incoming −1. The change between settings, combined with the boundary signs on the zero-sum plane, determines all three launch populations. A common additive offset cancels. The cost of the isolated companion remains unidentified.

@@ -12,3 +12,5 @@ Across 1, 2, 4, 8 and 16 added path links, the [measured sum](../../research/gro
 | −1 | −1 | 3 | 0 | 0 |
 
 For block charge q the increments telescope to (h+q)²−h² at incoming reading h. The charge is fixed by the held [constituent comparison](../row_12/README.md). At the same measured charge CCU loses its slope when h changes. A [different split](../../research/group_records/SEPARATION.md) also loses its electric price while retaining a colour signal. These are electric costs on booked paths. They do not identify a conjugate colour potential, physical separation or tension near 1 GeV/fm.
+
+On [two twelve-holder preparations](../../research/common_source/README.md#what-does-one-more-gap-cost), a single extra gap after the first triple lowers the total generator mean on matching one and raises it on matching three for all minority amplitudes. This includes the local exchange price in addition to the electric square. Neither sign fixes the work along a freely evolving separation.

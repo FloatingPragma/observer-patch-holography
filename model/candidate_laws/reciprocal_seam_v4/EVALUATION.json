@@ -2820,18 +2820,27 @@
       "https://github.com/openwave-labs/openwave/blob/a592cc61258c1f786aa7d8ceec5b17746bc5de3f/MODELS.md"
      ],
      "status": "partial",
-     "note": "After two comparisons the three original colour pairs pass together with no vacancy between the stocks on 13.90% of N and 13.82% of P launches. This measures two prepared sources. Establish persistent identity and a free breakup threshold for both.",
+     "note": "With one vacancy the joint pass after two counts is 13.90% for N and 13.82% for P. With two vacancies a split control outperforms every compact minority input at count 16. Establish persistent identity of the three constituents and a free breakup threshold.",
      "evidence": [
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/README.md",
       "model/candidate_laws/reciprocal_seam_v4/research/group_records/profile.json",
       "model/candidate_laws/reciprocal_seam_v4/research/group_records/profile.py",
       "model/candidate_laws/reciprocal_seam_v4/research/group_records/test_adjacent.py",
       "model/candidate_laws/reciprocal_seam_v4/research/group_records/SEPARATION.md",
-      "model/candidate_laws/reciprocal_seam_v4/research/group_records/separation.json"
+      "model/candidate_laws/reciprocal_seam_v4/research/group_records/separation.json",
+      "model/candidate_laws/reciprocal_seam_v4/research/common_source/README.md",
+      "model/candidate_laws/reciprocal_seam_v4/research/common_source/test_common.py",
+      "model/candidate_laws/reciprocal_seam_v4/research/common_source/Reading.lean",
+      "model/candidate_laws/reciprocal_seam_v4/research/common_source/escape.py",
+      "model/candidate_laws/reciprocal_seam_v4/research/common_source/escape.json",
+      "model/candidate_laws/reciprocal_seam_v4/research/common_source/motion.py",
+      "model/candidate_laws/reciprocal_seam_v4/research/common_source/motion.json",
+      "model/candidate_laws/reciprocal_seam_v4/research/common_source/gap.py",
+      "model/candidate_laws/reciprocal_seam_v4/research/common_source/gap.json"
      ],
      "row_review": {
-      "reading": "After two comparisons the three original colour pairs pass together with no vacancy between the stocks on 13.90% of N and 13.82% of P launches.",
-      "limit": "This measures two prepared sources. Establish persistent identity and a free breakup threshold for both.",
+      "reading": "With one vacancy the joint pass after two counts is 13.90% for N and 13.82% for P. With two vacancies a split control outperforms every compact minority input at count 16.",
+      "limit": "Establish persistent identity of the three constituents and a free breakup threshold.",
       "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/README.md",
       "expected_mark": "🚧"
      }
@@ -2847,18 +2856,27 @@
       "https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L116"
      ],
      "status": "open",
-     "note": "The signed neutral preparation retains a positive centre. Equal weights with the same coherent signs give −0.002817 e at the centre after two comparisons. The source weights and companion still matter. Derive the profile and the heavier neutral mass on one reference.",
+     "note": "Either end pairing of two strict writes gives a positive neutral centre at count two without an even filter. A middle pairing gives −0.167719 e. Recover the pairing distribution, radius and heavier neutral mass on one reference.",
      "evidence": [
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/README.md",
       "model/candidate_laws/reciprocal_seam_v4/research/group_records/profile.json",
       "model/candidate_laws/reciprocal_seam_v4/research/group_records/profile.py",
       "model/candidate_laws/reciprocal_seam_v4/research/group_records/test_adjacent.py",
       "model/candidate_laws/reciprocal_seam_v4/research/group_records/SEPARATION.md",
-      "model/candidate_laws/reciprocal_seam_v4/research/group_records/separation.json"
+      "model/candidate_laws/reciprocal_seam_v4/research/group_records/separation.json",
+      "model/candidate_laws/reciprocal_seam_v4/research/common_source/README.md",
+      "model/candidate_laws/reciprocal_seam_v4/research/common_source/test_common.py",
+      "model/candidate_laws/reciprocal_seam_v4/research/common_source/Reading.lean",
+      "model/candidate_laws/reciprocal_seam_v4/research/common_source/tags.py",
+      "model/candidate_laws/reciprocal_seam_v4/research/common_source/tags.json",
+      "model/candidate_laws/reciprocal_seam_v4/research/common_source/ends.py",
+      "model/candidate_laws/reciprocal_seam_v4/research/common_source/ends.json",
+      "model/candidate_laws/reciprocal_seam_v4/research/common_source/price.py",
+      "model/candidate_laws/reciprocal_seam_v4/research/common_source/price.json"
      ],
      "row_review": {
-      "reading": "The signed neutral preparation retains a positive centre. Equal weights with the same coherent signs give −0.002817 e at the centre after two comparisons.",
-      "limit": "The source weights and companion still matter. Derive the profile and the heavier neutral mass on one reference.",
+      "reading": "Either end pairing of two strict writes gives a positive neutral centre at count two without an even filter. A middle pairing gives −0.167719 e.",
+      "limit": "Recover the pairing distribution, radius and heavier neutral mass on one reference.",
       "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/README.md",
       "expected_mark": "🚧"
      }
@@ -2880,7 +2898,12 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/README.md",
       "model/candidate_laws/reciprocal_seam_v4/research/group_records/adjacent.json",
       "model/candidate_laws/reciprocal_seam_v4/research/group_records/adjacent.py",
-      "model/candidate_laws/reciprocal_seam_v4/research/group_records/test_adjacent.py"
+      "model/candidate_laws/reciprocal_seam_v4/research/group_records/test_adjacent.py",
+      "model/candidate_laws/reciprocal_seam_v4/research/common_source/README.md",
+      "model/candidate_laws/reciprocal_seam_v4/research/common_source/test_common.py",
+      "model/candidate_laws/reciprocal_seam_v4/research/common_source/Reading.lean",
+      "model/candidate_laws/reciprocal_seam_v4/research/common_source/price.py",
+      "model/candidate_laws/reciprocal_seam_v4/research/common_source/price.json"
      ],
      "row_review": {
       "reading": "The compensated ten keeps two uppers in both preparations. The nine has one or two, so an upper price shifts their assigned difference invisibly.",
@@ -3001,7 +3024,12 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_22/README.md",
       "model/candidate_laws/reciprocal_seam_v4/research/group_records/adjacent.json",
       "model/candidate_laws/reciprocal_seam_v4/research/group_records/adjacent.py",
-      "model/candidate_laws/reciprocal_seam_v4/research/group_records/test_adjacent.py"
+      "model/candidate_laws/reciprocal_seam_v4/research/group_records/test_adjacent.py",
+      "model/candidate_laws/reciprocal_seam_v4/research/common_source/README.md",
+      "model/candidate_laws/reciprocal_seam_v4/research/common_source/test_common.py",
+      "model/candidate_laws/reciprocal_seam_v4/research/common_source/Reading.lean",
+      "model/candidate_laws/reciprocal_seam_v4/research/common_source/gap.py",
+      "model/candidate_laws/reciprocal_seam_v4/research/common_source/gap.json"
      ],
      "row_review": {
       "reading": "At zero incoming flux the electric price grows linearly with a booked gap. Shifting the incoming flux makes that slope zero for the +2 triple.",
@@ -3021,7 +3049,7 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L127"
      ],
      "status": "open",
-     "note": "One transition predicts four gains on the isolated bridge. The normalized electric price stays constant over five booked gap lengths. Separate intrinsic running from the prepared response and predict its onset on an independent scale.",
+     "note": "The Level 1 transfer and sign calibration predicts all four timing gains on the Level 3 bridge. The normalized electric price stays constant over five booked gap lengths. Separate intrinsic running from the prepared response and predict its onset on an independent scale.",
      "evidence": [
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/README.md",
       "model/candidate_laws/reciprocal_seam_v4/research/group_records/adjacent.json",
@@ -3029,10 +3057,17 @@
       "model/candidate_laws/reciprocal_seam_v4/research/group_records/test_adjacent.py",
       "model/candidate_laws/reciprocal_seam_v4/research/scale/README.md",
       "model/candidate_laws/reciprocal_seam_v4/research/scale/test_scale.py",
-      "model/candidate_laws/reciprocal_seam_v4/research/scale/test_second.py"
+      "model/candidate_laws/reciprocal_seam_v4/research/scale/test_second.py",
+      "model/candidate_laws/reciprocal_seam_v4/research/common_source/README.md",
+      "model/candidate_laws/reciprocal_seam_v4/research/common_source/test_common.py",
+      "model/candidate_laws/reciprocal_seam_v4/research/common_source/Reading.lean",
+      "model/candidate_laws/reciprocal_seam_v4/research/common_source/clock.py",
+      "model/candidate_laws/reciprocal_seam_v4/research/common_source/clock.json",
+      "model/candidate_laws/reciprocal_seam_v4/research/common_source/price.py",
+      "model/candidate_laws/reciprocal_seam_v4/research/common_source/price.json"
      ],
      "row_review": {
-      "reading": "One transition predicts four gains on the isolated bridge. The normalized electric price stays constant over five booked gap lengths.",
+      "reading": "The Level 1 transfer and sign calibration predicts all four timing gains on the Level 3 bridge. The normalized electric price stays constant over five booked gap lengths.",
       "limit": "Separate intrinsic running from the prepared response and predict its onset on an independent scale.",
       "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/README.md",
       "expected_mark": "🚧"
