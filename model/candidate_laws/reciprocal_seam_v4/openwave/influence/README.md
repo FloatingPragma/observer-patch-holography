@@ -2,6 +2,8 @@
 
 **A charge comes back to its original holder. What did it leave behind?** The holders compare three experiments. Leave it at home, send it out and back, or delay the same trip by one record. The phase around these three alternatives measures the conserved quadratic price of the field displacement. On this calibrated reader the first trip also gives the electric coefficient 1/108. A different charge on a third link then predicts a price of 44/1215.
 
+**[A check using electric readings alone](ELECTRIC.md)** With χ calibrated separately, two sharp returns predict the field response and fluctuations for a specified preparation. Three sets of electric records test this preparation. A different input passes the first two stops and fails the third.
+
 [Terminal comparisons](meter.json) · [Collider replay](meter.py) · [Effective action](ACTION.md) · [Three face coefficients](geometry.json) · [Independent checks](test_influence.py) · [Lean algebra](Work.lean)
 
 ## The preparation

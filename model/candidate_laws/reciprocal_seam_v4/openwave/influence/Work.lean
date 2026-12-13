@@ -60,6 +60,30 @@ theorem jump (y prev old new : ℝ) :
     (new-old)*(y+prev) + (new^2-old^2) := by
   ring
 
+/-- On one normalized axis the means are taken around the intended target.
+n is the mean occupation and a,b are the unknown pair moments. -/
+theorem threeStops (c s n a b : ℝ) (hc : c^2 + s^2 = 1) :
+    let v := 1 + 2*n
+    let u := c^2 - s^2
+    let w := 2*c*s
+    let v₀ := v + 2*a
+    let v₁ := v + 2*(u*a-w*b)
+    let v₂ := v + 2*((u^2-w^2)*a-2*u*w*b)
+    v₀ + (2 - 4*c^2)*v₁ + v₂ = 4*s^2*(1 + 2*n) := by
+  dsimp
+  have he : s^2 = 1-c^2 := by rw [← hc]; ring
+  ring_nf
+  simp only [show s^4 = (s^2)^2 by ring, show s^3 = s^2*s by ring, he]
+  ring
+
+/-- Two copies with the same first two normalized variances and
+    opposite symmetrized cross term have distinct third readings. -/
+theorem contrast (c : ℝ) :
+    (4*c^2+1-4*c*(-c)) - (4*c^2+1-4*c*c) = 8*c^2 := by
+  ring
+
+assert_no_sorry threeStops
+assert_no_sorry contrast
 assert_no_sorry free
 assert_no_sorry delay
 assert_no_sorry total
