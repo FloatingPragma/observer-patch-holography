@@ -75,8 +75,8 @@ def isolation(window, ldc):
         initial=yes,
         return_modulus=jump,
         chord=float(chord),
-        bound20=lower(20),
-        bound40=lower(40),
+        bound20=p.reported_lower(lower(20)),
+        bound40=p.reported_lower(lower(40)),
         direct40=reply,
         omitted=tail,
     )

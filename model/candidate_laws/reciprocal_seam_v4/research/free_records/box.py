@@ -15,7 +15,7 @@ from ..continuous_repair.law import G, PHASE_DENOMINATOR as DEN
 from ..tie_code.path import path, prefix, source
 
 
-def cli(run, filename):
+def cli(run, filename, *, verify=check):
     if not __debug__:
         raise RuntimeError("Enable assertions")
     p = argparse.ArgumentParser()
@@ -26,7 +26,7 @@ def cli(run, filename):
     out = Path(filename).with_suffix(".json")
     if args.write:
         out.write_text(json.dumps(record, indent=2) + "\n")
-    check(record, json.loads(out.read_text()))
+    verify(record, json.loads(out.read_text()))
     print(out.name, "verified")
 
 

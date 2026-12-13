@@ -21,6 +21,15 @@ def test_native():
         check(m.read(), stored(m))
 
 
+def test_shift_ratio_reporting():
+    for row in stored(p)["trials"]:
+        dx, dy = row["shifts"]
+        ratio = -dy * p.q(1, 0.5 + row["d"]) / dx
+        assert row["inferred"] == round(float(ratio), 8)
+    # The split control from a second BLAS replay has the same reported ratio.
+    assert stored(p)["trials"][6]["inferred"] == round(8.009149246226865, 8)
+
+
 def test_templates():
     for n in (1, 2):
         loc = p.coordinates(n)
