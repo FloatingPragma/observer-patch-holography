@@ -2,7 +2,7 @@
 
 **Observer 346 first resolves the echo after four of its own counts. Its local response points halfway between two reference returns, at 30° from each.** The references both take two counts, yet the receiver can distinguish them by direction. Removing one spring moves the return to 0° without changing its count. A change of the launch alone can delay the return by one count.
 
-**[Calibrate the direction against the cap sky](echo_sky.md)** and check [one more receiving face](late_face.md). [Two continuing pulses](echo_clocks.md) test a clock based on local field measurements.
+**[Compare the direction with incoming energy](front_current.md), [test the beacon geometry](centre_beacons.md), [calibrate against the cap sky](echo_sky.md)** and check [one more receiving face](late_face.md). [Two continuing pulses](echo_clocks.md) test a clock based on local field measurements.
 
 [Exact responses](triangle_echo.json) · [Calculation](triangle_echo.py) · [Independent field replay](test_triangle_echo.py) · [Earlier one-way signal](pilot.md) · [Source comparisons](../row_26/flux_pair.json)
 

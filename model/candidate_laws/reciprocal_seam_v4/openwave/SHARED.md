@@ -2,6 +2,8 @@
 
 14 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
 
+**[What has to agree between observers?](GRAVITY.md#when-is-the-shared-history-enough)** Four local clock records test direct travel without needing a sky map. [Three colour measurements](row_26/area_ratio.md) remove an unknown common area zero from a test of the boundary response. On a different guide the [electric reading](row_26/odd_blank.md) detects active work hidden from the sign of a contact. A regional stress measurement needs additional spatial and conservation checks.
+
 **[A clock consequence of extra volume](row_26/lapse_volume.md)** links the entropy, gravity and light tests. The [collective return](row_26/group_return.md) is sensitive to many bridges between repairs. [A vacancy control](row_26/neutral_control.md) separates a response to motion from a response to the whole stock. The [two-guide experiment](row_13/paid_gap.md) and [first opening](threshold_readout/first_open.md) trace what keeping or discarding a record changes.
 
 **[A modular charge from three observers](row_26/patch_charge.md)** sets a common scale for [two first-arrival comparisons](row_26/prompt_balance.md). The inferred entropy ceiling survives a controlled change in the preparation. The [reply clock](row_27/return_time.md) tests which delays are visible. On the mobile guide [recording a split](row_13/modular_split.md) has a measurable cost. In a separate [coupling trial](threshold_readout/modular_current.md) retaining a bystander's answer changes the inferred gain.

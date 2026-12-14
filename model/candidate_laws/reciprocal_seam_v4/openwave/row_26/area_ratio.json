@@ -1,0 +1,155 @@
+{
+  "source": {
+    "release": "20261203-electric-seams-v1",
+    "seed": 2026120113,
+    "level": 1,
+    "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+    "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+    "enrolled": 105,
+    "central_gateways": [
+      16,
+      3,
+      4
+    ],
+    "home_loads_12_16_0": [
+      2,
+      1,
+      0
+    ],
+    "contacts": [
+      {
+        "edge": [
+          16,
+          12
+        ],
+        "priority": 6
+      },
+      {
+        "edge": [
+          0,
+          16
+        ],
+        "priority": 25
+      }
+    ]
+  },
+  "follow_up": {
+    "reference": {
+      "branch_weights": [
+        0.5146483056440905,
+        0.2924154475546994,
+        0.19293624680121002
+      ],
+      "repeat_at_0": [
+        0.6940309886665329,
+        0.4598445660016951,
+        0.45313004380406374
+      ],
+      "predicted_contrast": 0.20895351700020065,
+      "measured_contrasts": [
+        0.208953517000201,
+        0.208953517000201
+      ]
+    },
+    "uniform": {
+      "branch_weights": [
+        0.38461538461538464,
+        0.3076923076923077,
+        0.3076923076923077
+      ],
+      "repeat_at_0": [
+        0.6730769230769232,
+        0.42788461538461553,
+        0.44831730769230793
+      ],
+      "predicted_contrast": 0.24038461538461514,
+      "measured_contrasts": [
+        0.24038461538461556,
+        0.24038461538461556
+      ]
+    },
+    "high_mix": {
+      "branch_weights": [
+        0.1029296611288181,
+        0.058483089510939876,
+        0.8385872493602421
+      ],
+      "repeat_at_0": [
+        0.6010097504323839,
+        0.3986635841517232,
+        0.5512609097897346
+      ],
+      "predicted_contrast": 0.3484853743514241,
+      "measured_contrasts": [
+        0.34848537435142446,
+        0.34848537435142457
+      ]
+    }
+  },
+  "assumed_absolute_contrast_error": 0.0003,
+  "conditional_area_predictions": {
+    "reciprocal": {
+      "predicted_fraction": 0.32656081346544297,
+      "fraction_with_contrast_error": [
+        0.32100334338079006,
+        0.33209370974009084
+      ],
+      "synthetic_flat_radar_radius_intervals": [
+        [
+          0.9988288448333599,
+          1.000728931682519
+        ],
+        [
+          0.9312420617745171,
+          0.9330135772890261
+        ],
+        [
+          0.7734346781955845,
+          0.7749059943958773
+        ]
+      ],
+      "synthetic_flat_radar_fraction": [
+        0.318293213501405,
+        0.3347970478039718
+      ]
+    },
+    "product": {
+      "predicted_fraction": 0.2739641186444172,
+      "fraction_with_contrast_error": [
+        0.26901967680210365,
+        0.2788977363734682
+      ],
+      "synthetic_flat_radar_radius_intervals": [
+        [
+          0.9988288448333599,
+          1.000728931682519
+        ],
+        [
+          0.9530826175486208,
+          0.9548956806746344
+        ],
+        [
+          0.8195919909154905,
+          0.8211511128528173
+        ]
+      ],
+      "synthetic_flat_radar_fraction": [
+        0.2633504715121208,
+        0.2845374997161042
+      ]
+    }
+  },
+  "synthetic_radar_design": {
+    "launch_sines": [
+      0.46,
+      0.5
+    ],
+    "control_minimum_sine": 0.79,
+    "absolute_sine_error": 2e-05,
+    "relative_error_each_in_half_delay_and_separation": 0.0002,
+    "scope": "Separate flat annuli with outer radii twice inner radii. Instrument control only."
+  },
+  "v4_angular_radar": null,
+  "proper_volume": null,
+  "calibrated_area": null
+}

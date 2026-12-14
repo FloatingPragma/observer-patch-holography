@@ -2,7 +2,7 @@
 
 **Only with an extra rule about which records survive.** Two readings of the same colour trials both satisfy the entropy test. They predict different accelerations and disagree on whether the held ray can pass.
 
-[Independent checks](test_product_zero.py) · [Colour records](prompt_balance.md) · [Flat calibration](flat_strength.md)
+[Three readings that cancel the area zero](area_ratio.md) · [A second equilibrium](unique_reference.md) · [Independent checks](test_product_zero.py) · [Colour records](prompt_balance.md) · [Flat calibration](flat_strength.md)
 
 ## Add records, or multiply contrasts?
 

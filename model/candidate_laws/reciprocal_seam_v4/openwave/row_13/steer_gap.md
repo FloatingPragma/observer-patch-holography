@@ -9,6 +9,8 @@ the two answers have **identical distributions of conserved duration
 price**. Thus even measuring that entire distribution cannot decide
 which guide paid active work.
 
+[An additional electric measurement](../row_26/odd_blank.md) predicts work even in a comparison that leaves the odd sign unchanged on average. The chosen detector supplies the conversion to the electric price.
+
 [Calculation](steer_gap.py) · [Readings](steer_gap.json) · [Checks](test_steer_gap.py)
 · [Earlier selected return](paid_gap.md)
 

@@ -2,6 +2,16 @@
 
 **The first question is whether different observers can assemble one geometry from the reports they share.** A field comparison can help identify the source. Gravity is inferred from how the same observers compare clocks, distances, volumes, free releases and directions of light. Give each observer their own ordered history. On an overlap, match the events and require agreement after the stated change of coordinates and units. A shared history has branching causal order. It need not put all reports in one sequence.
 
+## When is the shared history enough?
+
+**The consensus history is already shared. The gravity test asks which predictions are fixed by it.** It suffices to prove that all admissible reconstructions give the required readings within the stated uncertainty. There is no need to select a unique global metric. For example, the [seven-clock order](row_27/resolution.md) is compatible with different predictions for falling probes. Other comparisons can narrow the set.
+
+On Level 3, [six seam readers](row_27/front_current.md) measure the incoming energy of a tagged pulse under a specified local allocation. The [five beacons](row_27/centre_beacons.md) give ten comparisons between stations. Two fail if the measured directions are full angular separations in flat space. Reading them as [azimuths](row_27/elevation.md) permits a three-dimensional flat example for all 15 pairs including the centre. It would require both 47 and 7 to lie more than 41.76° out of the detector plane on the same side.
+
+**[Four clocks test the interpretation without any bearings](row_27/four_clocks.md).** Bring two more stations into the comparison. Now even extra dimensions and fixed station delays cannot reconcile flat direct flights with the six timing bins of this loop. A flat square with a turn at the next count and a curved surface with an immediate turn both work. This is a test of the range prescription. Neither control measures a source.
+
+On the separate Level 1 path, [three changes of colour statistics](row_26/area_ratio.md) give distinct predictions for a ratio of area changes without knowing the area zero. This needs only [one stationary reference](row_26/unique_reference.md). A local [phase measurement](row_26/phase_ruler.md) detects the order of the visits and fails as an independent optical distance. The missing calibration is a surveyed area or equivalent clock and light comparison for the **same** region. The [paper's premises](../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L274-L292) specify how that evidence combines with the source and errors.
+
 ## Can the same source account for both gravity readings?
 
 **OW-26 and OW-27 remain open.** The [one-percent trial](row_26/flat_strength.md) starts with one measured action change and predicts an inverse-square release acceleration, a clock ratio and a bend at the same strength, conditional on the area, clock and static geometry assumptions. Two [area prescriptions](row_26/product_zero.md) pass the entropy test but imply different strengths. An independent flat radius ratio of 1.10 would test normalized signal contrasts .17269 against .15040. The test needs to measure the two radii independently of that signal.

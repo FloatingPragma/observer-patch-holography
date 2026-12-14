@@ -2,6 +2,8 @@
 
 14 December 2026 · [Rule](../SPEC.md) · [Local scorecard](../SCORECARD.md) · [OpenWave tests](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L114-L128) · [Assessment rules](../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#readings-routes-and-theorem-led-rows)
 
+**[Four radar clocks](row_27/four_clocks.md)** exclude interpreting every measured bin as a direct flat flight with fixed endpoint delays. A sampled reflection still fits on a flat square. On the separate Level 1 trial [three signal readings](row_26/area_ratio.md) would separate the proposed area rules with a calibrated radius measurement. Neither OW-26 nor OW-27 has a source and a physical geometry established together.
+
 **[Clock and volume test](row_26/lapse_volume.md).** A geometric area assignment now entails a quantitative prediction for the next clock under stated radial and exterior conditions. [Two tags](row_27/tag_intervals.md) and [six directions of transmission](row_27/reciprocity.md) exclude two proposed identifications. [Two extra home reports](row_27/shell_ray.md) also reject the exact spherical optical reading. Rows 26 and 27 remain Open.
 
 **[Linked groups](row_26/group_return.md)** have a bound on preparation energy above their own least mode. A [neutral substitution](row_26/neutral_control.md) survives this detector. The [selected split](row_13/paid_gap.md) and [delayed crossing](threshold_readout/first_open.md) also depend on the recorded alternatives. These results leave the particle grades unchanged.

@@ -1,0 +1,73 @@
+{
+  "source": {
+    "release": "20261203-electric-seams-v1",
+    "seed": 2026120113,
+    "level": 1,
+    "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+    "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+    "enrolled": 105,
+    "central_gateways": [
+      16,
+      3,
+      4
+    ],
+    "home_loads_12_16_0": [
+      2,
+      1,
+      0
+    ],
+    "contacts": [
+      {
+        "edge": [
+          16,
+          12
+        ],
+        "priority": 6
+      },
+      {
+        "edge": [
+          0,
+          16
+        ],
+        "priority": 25
+      }
+    ]
+  },
+  "inputs": {
+    "patch_charge.json": "ba576eddea4c5174d821443d6589e0b0049b3507076f4e65c1e4ee72fb16fad0",
+    "prompt_balance.json": "63f6ee01324c15a390098eecc05d0d82c2a1d57a25d821165e0fe06f4a01681d"
+  },
+  "contrast_error": 0.0003,
+  "reference_contrast": 0.20895351700020132,
+  "reference_odd": 0.22387604533386973,
+  "tests": {
+    "reciprocal": {
+      "whole_hessian_ratio_upper": 0.6275719839269521,
+      "pair_hessian_ratio_upper": 0.4554340813710875,
+      "proposed_contrast": 0.17268885702495976,
+      "proposed_odd": 0.1271702853998927,
+      "odd_upper_with_two_errors": 0.12863144242468608,
+      "whole_slope_lower": 0.02846866067043459,
+      "pair_derivative_lower": 0.4196919021155757,
+      "constrained_control": [
+        0.713701323705845,
+        0.18542593790251197,
+        0.10087273839164303
+      ]
+    },
+    "product": {
+      "whole_hessian_ratio_upper": 0.3167653439388242,
+      "pair_hessian_ratio_upper": 0.22987918059096654,
+      "proposed_contrast": 0.1504042537843599,
+      "proposed_odd": 0.06774467675829306,
+      "odd_upper_with_two_errors": 0.0692415458970923,
+      "whole_slope_lower": 0.13766597477711212,
+      "pair_derivative_lower": 1.1438886669907542,
+      "constrained_control": [
+        0.8484062346365999,
+        0.09710101706051621,
+        0.0544927483028839
+      ]
+    }
+  }
+}
