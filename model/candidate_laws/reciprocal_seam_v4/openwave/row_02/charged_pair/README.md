@@ -10,9 +10,14 @@ to the name electron.
 
 [Preparations](modes.py) · [Registered flight](guide.py) · [Terminal experiment](weigh.py) · [Reader](meter.py) · [Readings](weigh.json) · [Independent replay](test_weigh.py) · [Algebra](Reading.lean)
 
+**[Separate charged motion from neutral exchange](sharp_scale.md).**
+With neutral exchange cancelled, the first two returns of the lower
+predict the third on all four fields. With exchange active the same
+prediction misses by over .036 on each field.
+
 **[Weigh the response to a pulse with uneven spacings](recoil_work.md).**
 The first recoil predicts the change of incident energy at
-three crossings. On every fixed assignment of positions to
+three crossings. On every fixed nonconstant assignment of positions to
 the eight holders, the recoil per sweep drops by over 6% at
 the second stop on the lowest prepared doublet.
 
@@ -567,6 +572,7 @@ python -B -W error -m "$p.level_202"
 python -B -W error -m "$p.return_sign"
 python -B -W error -m "$p.displacement"
 python -B -W error -m "$p.recoil_work"
+python -B -W error -m "$p.sharp_scale"
 python -B -W error -m "$p.donor_turn"
 python -B -W error -m "$p.charge_order"
 python -B -W error -m "$p.duration"

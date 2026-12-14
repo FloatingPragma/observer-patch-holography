@@ -1,5 +1,11 @@
 # Row 02 · What could an observer use as a rest energy?
 
+**[Can one rest energy explain the returns?](charged_pair/sharp_scale.md)**
+After cancelling neutral exchange, observers infer the inertia of
+the charged motion from two returns and check it on a third. The
+inferred branch requires incompatible rest energies at two pitches
+if energy and momentum scale with cycle phase and cell pitch.
+
 **[How much work does the pulse supply?](charged_pair/recoil_work.md)**
 The charge kick predicts the incident exchange cost at every
 cell crossing. Even with unequal spacings and unequal elapsed

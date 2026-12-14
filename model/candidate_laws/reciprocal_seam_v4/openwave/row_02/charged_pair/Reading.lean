@@ -247,4 +247,21 @@ theorem two_intervals (a b v : F) (same : a^2*v = b^2*v) :
     (a-b)*((a+b)*v) = 0 := by
   grind
 
+/-- The two-cycle return determines the squared real stay coefficient
+    on the refocused arm. The complex stay amplitude is x + i y. -/
+theorem two_cycle_return (x y z p : F) (stay : x^2+y^2 = z^2) :
+    (x^2-y^2-2*p*z)^2 + (2*x*y)^2 = (z^2+2*p*z)^2-8*p*z*x^2 := by
+  have h : (x^2+y^2)^2 = (z^2)^2 := by rw [stay]
+  have k : p*z*(x^2+y^2) = p*z*z^2 := by rw [stay]
+  grind
+
+/-- Eliminate the rest phase from the fourth and sixth coefficients
+    of the mass shell. The reader checks the residual with intervals. -/
+theorem shell_residual (e a b c : F)
+    (four : 2*e*b + a^2 = 0) (six : 2*e*c + 2*a*b = 0) :
+    a*(a*c-2*b^2) = 0 := by
+  have h : (2*e*b+a^2)*c = 0 := by rw [four, Semiring.zero_mul]
+  have k : (2*e*c+2*a*b)*b = 0 := by rw [six, Semiring.zero_mul]
+  grind
+
 end ReciprocalSeam.ChargedPair
