@@ -2,6 +2,12 @@
 
 **[Reciprocal Seam (v3)](../../reciprocal_seam/README.md) is the active reference. [Reciprocal Seam v4](../README.md) is the lead research candidate.** Each experiment below names its own preparation and operation. The [registered v4 exchange](../SPEC.md) and reference data are unchanged.
 
+**[What does blocking a reversible pair conversion cost?](pair_conversion/README.md)**
+A charge and a neutral occupant suppress the same local energy lowering.
+Changing the pair coupling changes that gap while preserving the charge
+arrival probabilities. The five input amplitudes survive on a receiver
+that reads both holders of each station.
+
 ## Registered release
 
 [Row 04](../openwave/row_04/README.md) has a general result for one excitation on registered trees. The [identity proof](registered_persistence/README.md) covers every wait and any priority. The [quartet bound](registered_persistence/SIZE.md) covers a finite window and includes all initial colour orders in the alternating combination. The [local test on three holders](../openwave/row_04/SCOPE.md) now checks spatial contrast and coherence from separate terminal reports. The [switching counterexample](switch_work/WORK.md) excludes uniform 94% quartet retention over unrestricted orders and apparatus sizes.
