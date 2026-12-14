@@ -524,4 +524,53 @@ for (const row of send.panels) {
 }
 assert.equal(comparisons,4008+4*(4*19+4));
 console.log('Localized launches, marks and terminal comparisons verified');
+
+// The pulse at 1950 and the record choice at a distant inner holder.
+// Sum final probabilities on the two recorded branches separately.
+const echo = JSON.parse(readFileSync(new URL('round_trip.json', import.meta.url)));
+assert.equal(echo.inputs.send_line,
+  digest(readFileSync(new URL('send_line.json', import.meta.url),'utf8').replaceAll('\r\n','\n')));
+assert.equal(echo.sender,path[8]);
+assert.equal(echo.manifest_sha256,data.manifest_sha256);
+for (const [i,row] of send.panels.entries()) {
+  const panel = echo.panels[i];
+  assert.equal(panel.field,row.field);
+  const {visit} = apparatus(path.slice(1).map((_,j)=>j%2 ? -3-row.field : row.field));
+  const place = j=>packed^(1<<7)^(1<<j);
+  const hit = (v,j)=>prob(v.get(place(j))??[0,0]);
+  const a = even.filter(j=>j>7), b = odd.filter(j=>j>7);
+  let launch = new Map([[place(8+row.lower_start),[1,0]]]);
+  for (const n of row.waits) {
+    launch = visit(launch,[8]);
+    for (let j=0;j<n;j++) launch = visit(launch,[]);
+  }
+  for (const [index,trial] of panel.trials.entries()) {
+    const n = index+1, site = 8+2*n;
+    assert.equal(trial.receiver,path[site]);
+    assert.equal(trial.counts,4*n+3);
+    function leg(v) {
+      for (let j=0;j<n;j++) v = visit(visit(v,a),b);
+      return v;
+    }
+    const home = v=>hit(visit(leg(visit(v,[])),a),8);
+    for (const [k,sign] of [-1,1].entries()) {
+      let cell = launch;
+      const out = [0,0,0];
+      for (const weight of [1,3,6,10,12,12,10,6,3,1]) {
+        const pulse = new Map(cell);
+        pulse.set(place(8),mul(cell.get(place(8)),[0,sign]));
+        const arrived = leg(visit(pulse,[]));
+        const yes = new Map([[place(site),arrived.get(place(site))]]);
+        const no = new Map(arrived);
+        no.delete(place(site));
+        const rates = [hit(arrived,site),home(arrived),home(yes)+home(no)];
+        rates.forEach((v,j)=>{ out[j]+=weight*v/64; });
+        cell = visit(cell,[8]);
+      }
+      check(out,trial.rates[k]);
+    }
+  }
+}
+assert.equal(comparisons,4328+4*3*2*3);
+console.log('Outward signal and return to 1950 verified');
 console.log(comparisons,'probability comparisons, maximum absolute difference',worst);

@@ -1,5 +1,11 @@
 # Row 02 · What could an observer use as a rest energy?
 
+**[Can sphere scaling explain the two readings?](charged_pair/round_trip.md)**
+On Level 4 a round trip rules out equating the held shift with
+the rest energy under one causal speed and translation ruler.
+Levels 1, 4 and 202 agree on a ratio of local prices. The initial
+Level 202 reports leave the epoch of particle formation open.
+
 **[Check every colour-singlet inventory at charge −1](charged_pair/singlet.md).**
 On eight receiving holders, adding the only possible colour
 singlet triple with a second lower raises the minimum above

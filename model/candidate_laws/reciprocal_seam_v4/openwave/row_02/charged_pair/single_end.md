@@ -107,7 +107,10 @@ comparison with both waits. It is neither sharp price alone.
 
 ## Does this shift give 511 keV on the declared clock?
 
-**No.** Under the [declared clock and phase conversion](../slow_release.md#what-the-clock-converts),
+**No.** This is a conditional unit check on Level 4. The
+[round trip](round_trip.md) tests the two readings even if
+the conversion varies across levels.
+Under the [declared clock and phase conversion](../slow_release.md#what-the-clock-converts),
 one continuing interval at 1950 takes one Planck time. A 511 keV
 energy then corresponds to 4.1855 × 10⁻²³ radians per interval.
 The [calculation](test_single_end.py) converts the measured shift

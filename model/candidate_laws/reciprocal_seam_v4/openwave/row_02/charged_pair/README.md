@@ -10,6 +10,12 @@ to the name electron.
 
 [Preparations](modes.py) · [Registered flight](guide.py) · [Terminal experiment](weigh.py) · [Reader](meter.py) · [Readings](weigh.json) · [Independent replay](test_weigh.py) · [Algebra](Reading.lean)
 
+**[Time a charge signal in both directions](round_trip.md).**
+At 1950 the local clock shift and slow recoil fail a common
+rest-energy test even if the units depend on sphere level.
+Three levels agree on a local ratio of electric and exchange
+prices. The Level 202 primary gives no cosmic age of formation.
+
 **[Check the other colour singlet](singlet.md).** Two lowers
 and three positive colours carry the same charge. Their minimum
 duration response lies above .347 radians per count.
@@ -518,6 +524,7 @@ python -B -W error -m "$p.single_end"
 python -B -W error -m "$p.two_lowers"
 python -B -W error -m "$p.source_push"
 python -B -W error -m "$p.send_line"
+python -B -W error -m "$p.round_trip"
 python -B -W error -m "$p.neutral_seats"
 python -B -W error -m "$p.duration"
 python -B -W error -m "$p.singlet"
