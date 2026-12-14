@@ -1,0 +1,162 @@
+{
+  "chart": {
+    "level": 4,
+    "release": "20261203-electric-seams-v1",
+    "seed": 2026120113,
+    "manifest_sha256": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6",
+    "archive_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+    "holders": [
+      291,
+      290,
+      481,
+      483,
+      480,
+      482
+    ],
+    "edges": [
+      [
+        481,
+        483
+      ],
+      [
+        291,
+        290
+      ],
+      [
+        483,
+        480
+      ],
+      [
+        290,
+        481
+      ],
+      [
+        483,
+        482
+      ]
+    ],
+    "priorities": [
+      1,
+      21,
+      2,
+      24,
+      3
+    ],
+    "negative": [
+      401,
+      494
+    ],
+    "field": [
+      3,
+      1,
+      -1,
+      2,
+      5
+    ]
+  },
+  "exact": {
+    "local": [
+      {
+        "sites": 3,
+        "operators": 21,
+        "remaining_upper": [
+          21,
+          6,
+          1
+        ]
+      },
+      {
+        "sites": 4,
+        "operators": 74,
+        "remaining_upper": [
+          70,
+          19,
+          7,
+          1
+        ]
+      },
+      {
+        "sites": 5,
+        "operators": 294,
+        "remaining_upper": [
+          246,
+          119,
+          34,
+          8,
+          2
+        ]
+      }
+    ],
+    "history_lower": 511
+  },
+  "samples": {
+    "211323": {
+      "first_sweep": [
+        0.5,
+        0.5,
+        0.5,
+        0.375,
+        0.375
+      ],
+      "estimates": [
+        1.7840856,
+        1.7840856,
+        1.7840856,
+        1.7840856
+      ],
+      "reading_sha256": "ed4b54db73ce2ad403f786424e136a6d7bc2fe3ff3e55012bc337ae5939984a8"
+    },
+    "312312": {
+      "first_sweep": [
+        0.5,
+        0.5,
+        0.5,
+        0.375,
+        0.375
+      ],
+      "estimates": [
+        2.3249893,
+        2.3249893,
+        2.3249893,
+        2.3249893
+      ],
+      "reading_sha256": "375441b87061e69088d33d38071b45ec5bb1a288d22e4a631c997f464e18c55d"
+    },
+    "111222": {
+      "first_sweep": [
+        0.5,
+        0.0,
+        0.25,
+        0.25,
+        0.125
+      ],
+      "estimates": [
+        0.8136336,
+        0.8136336,
+        0.8136336,
+        0.8136336
+      ],
+      "reading_sha256": "a9f19f04a762d1c6fbd2900b3b760ba7bbe78e1c0487523d691748831048d6a3"
+    },
+    "221211": {
+      "first_sweep": [
+        0.5,
+        0.0,
+        0.25,
+        0.25,
+        0.125
+      ],
+      "estimates": [
+        1.5879522,
+        1.5879522,
+        1.5879522,
+        1.5879522
+      ],
+      "reading_sha256": "edd08553bc5b58232fdab4b526c24c272999dfcdadef5d8d2bc190e76d53c3ce"
+    }
+  },
+  "scale": 10000000000000,
+  "weights_sha256": "b443f6c1e7f4162444d81929f48af3e7f04917b58915156503631be203555e8e",
+  "shift_squared_numerator": 217562933020852224,
+  "error_squared_numerator": 285099689508864
+}

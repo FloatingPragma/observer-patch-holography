@@ -4,6 +4,8 @@
 
 **[What does a v4 experiment test?](../../../docs/INTERPRETATION_AND_TERMS.md#what-an-experiment-tests)** A protected journal **(1)** can preserve the evidence for a detector comparison **(2a)**. Turning that comparison into a statement about a common spacetime **(2b)** requires a further inference. See the [worked examples](openwave/SHARED.md#what-does-each-test-establish).
 
+**[Does the conserved reading survive a junction?](openwave/row_26/junction.md)** Opening a third arm at 483 changes what the observers must compare. Four records of local comparisons on matched copies recover the conserved mean of the exchange cost. A [pulse at a random holder](openwave/row_26/tree_work.md) calibrates one conditional entropy slope on equal-charge trees. The [gravity comparison](openwave/row_26/shell_action.md) exposes a limitation of using the first contact alone to weigh a pulse at a known address.
+
 **[Can observers locate the source of an entropy change?](openwave/row_26/regional.md)** Yes for three nested colour measurements on a five-holder release. [First signals](openwave/row_26/first_replies.md) locate a conserved correlation that the first four active sign comparisons miss. They predict observer 291's fifth repeat rate. Identifying this source with physical stress and the corresponding boundary change with area remains open. The [optical control](openwave/row_27/beam_chain.md) excludes the simplest inverse-area interpretation even when the beam can shear.
 
 **[Which Einstein premises already hold?](openwave/row_26/code_stationarity.md)** Six local sign rates recover an existing entropy balance on the inherited primary operation. A separate first-variation test limits how boundary information could specify proper area at two scales.
