@@ -2,6 +2,13 @@
 
 **[Reciprocal Seam (v3)](../../reciprocal_seam/README.md) is the active reference. [Reciprocal Seam v4](../README.md) is the lead research candidate.** Each experiment below names its own preparation and operation. The [registered v4 exchange](../SPEC.md) and reference data are unchanged.
 
+**[Can three chart contacts set the work and clock together?](chart_links/README.md)**
+On sixty port maps two five-step neighbours and one half-turn
+partner suffice. Reversing the field separates electrical work
+from the .2999954 excess of one lower. Motion on six receivers
+predicts a joint spin reading. The upper shares the same price.
+Disjoint visits fail the simultaneous clock comparison.
+
 **[Can charge select a spatial pair on all 120 addresses?](electric_frame/README.md)**
 The charge-controlled return selects two lowest modes without
 a right-sign filter. A colour store and two motion readings

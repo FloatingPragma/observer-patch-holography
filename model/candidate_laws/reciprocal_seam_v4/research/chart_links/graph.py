@@ -1,6 +1,8 @@
 """Three contacts from the actual port permutations and the electric stabilizer."""
 
+from collections import Counter
 from functools import lru_cache
+from itertools import combinations
 
 import networkx as nx
 import numpy as np
@@ -62,6 +64,17 @@ def primitive():
     return next(j for j, period in choices().items() if period == 3)
 
 
+def smaller():
+    """Component bounds for every simple left-covariant graph of degree one or two."""
+    w = group()
+    reps = list(map(int, section()[0]))
+    orders = Counter(order(k) for k in reps)
+    flips = [k for k in reps if order(k) == 2]
+    sizes = Counter(2*order(w.table[j, k]) for j, k in combinations(flips, 2))
+    return dict(orders=dict(orders), two_flips=dict(sizes),
+                largest=max(max(orders), max(sizes)))
+
+
 def contacts(k=None, *, label=5, hand=1):
     """The ring follows one lift. Resolve the real and imaginary half-turn signs."""
     if hand not in (1, -1):
@@ -112,7 +125,7 @@ def audit():
         labels.append(dict(label=label, charge=int(cell.Q[label-1]), minimum=float(e[0]),
                            multiplicity=int(sum(e < e[0]+1e-9))))
     native = np.linalg.eigvalsh(price(w.table[w.central, primitive()]))
-    return dict(layouts=[layout(j) for j in choices()], stocks=labels,
+    return dict(layouts=[layout(j) for j in choices()], stocks=labels, smaller=smaller(),
                 other_lift=float(native[0]), charges=axis.fixed(),
                 ring_sign=float(np.linalg.matrix_power(p, 5)[0, 0]),
                 lower_inner=float(abs(b[1, 0])**2))
