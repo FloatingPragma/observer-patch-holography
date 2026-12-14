@@ -1,0 +1,270 @@
+{
+  "chart": {
+    "level": 4,
+    "manifest_sha256": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6",
+    "archive_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+    "holders": [
+      288,
+      291,
+      290,
+      481,
+      483,
+      480
+    ],
+    "priorities": [
+      22,
+      21,
+      24,
+      1,
+      2
+    ],
+    "bridges": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "field": [
+      1,
+      2,
+      3,
+      4,
+      -1
+    ],
+    "sum_squares": 85,
+    "positive": [
+      288,
+      290,
+      291,
+      480,
+      481,
+      483
+    ],
+    "negative": [
+      401,
+      494
+    ],
+    "release": "20261203-electric-seams-v1",
+    "seed": 2026120113,
+    "run_index_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a"
+  },
+  "guide_sha256": "af176337f2ba61ebe7b725147b9e20243a6248bd53bfbbe067ada5180474740f",
+  "units_per_one": 1728,
+  "rows": {
+    "dephased": {
+      "hits": [
+        792,
+        792,
+        792,
+        792,
+        576,
+        576
+      ],
+      "rates": [
+        288,
+        288,
+        288
+      ],
+      "regions_from_dephased": [
+        0,
+        0,
+        0
+      ]
+    },
+    "outer": {
+      "hits": [
+        828,
+        810,
+        810,
+        810,
+        576,
+        576
+      ],
+      "rates": [
+        432,
+        288,
+        288
+      ],
+      "regions_from_dephased": [
+        1296,
+        12528,
+        47952
+      ]
+    },
+    "middle": {
+      "hits": [
+        792,
+        810,
+        792,
+        810,
+        576,
+        576
+      ],
+      "rates": [
+        288,
+        432,
+        288
+      ],
+      "regions_from_dephased": [
+        1296,
+        9504,
+        26784
+      ]
+    },
+    "inner": {
+      "hits": [
+        792,
+        792,
+        828,
+        792,
+        576,
+        576
+      ],
+      "rates": [
+        288,
+        288,
+        576
+      ],
+      "regions_from_dephased": [
+        2592,
+        12960,
+        30240
+      ]
+    },
+    "even_inner": {
+      "hits": [
+        792,
+        792,
+        756,
+        792,
+        576,
+        576
+      ],
+      "rates": [
+        288,
+        288,
+        0
+      ],
+      "regions_from_dephased": [
+        -2592,
+        -12960,
+        -30240
+      ]
+    },
+    "three": {
+      "hits": [
+        936,
+        936,
+        828,
+        936,
+        576,
+        576
+      ],
+      "rates": [
+        864,
+        864,
+        0
+      ],
+      "regions_from_dephased": [
+        7776,
+        75168,
+        268704
+      ]
+    },
+    "diluted_three": {
+      "hits": [
+        792,
+        792,
+        756,
+        792,
+        576,
+        576
+      ],
+      "rates": [
+        288,
+        288,
+        0
+      ],
+      "regions_from_dephased": [
+        -2592,
+        -12960,
+        -30240
+      ]
+    },
+    "unmoved_marker_at_288": {
+      "hits": [
+        936,
+        828,
+        720,
+        720,
+        576,
+        576
+      ],
+      "rates": [
+        864,
+        0,
+        -864
+      ],
+      "regions_from_dephased": [
+        -7776,
+        -20736,
+        17280
+      ]
+    },
+    "interchanged": {
+      "hits": [
+        792,
+        792,
+        828,
+        792,
+        576,
+        576
+      ],
+      "rates": [
+        288,
+        288,
+        576
+      ],
+      "regions_from_dephased": [
+        2592,
+        12960,
+        30240
+      ]
+    },
+    "third": {
+      "hits": [
+        792,
+        792,
+        828,
+        792,
+        576,
+        576
+      ],
+      "rates": [
+        288,
+        288,
+        576
+      ],
+      "regions_from_dephased": [
+        2592,
+        12960,
+        30240
+      ]
+    }
+  },
+  "xy_change_at_288": {
+    "inner": [
+      -54,
+      54
+    ],
+    "interchanged": [
+      -54,
+      -54
+    ],
+    "third": [
+      -27,
+      27
+    ]
+  }
+}
