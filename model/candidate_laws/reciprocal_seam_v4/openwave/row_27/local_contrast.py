@@ -2,6 +2,7 @@
 
 from hashlib import sha256
 import json
+from math import fsum
 from pathlib import Path
 
 import numpy as np
@@ -12,6 +13,12 @@ OUT = Path(__file__).with_suffix(".json")
 UNIT = 2**20 * 27
 W = pulse.wall
 T = pulse.d.T
+
+
+def hit(arm):
+    # Sum incoherent weights directly. BLAS norm reductions can drift
+    # across the packing tolerance on the 243-word environment.
+    return fsum((arm.real**2 + arm.imag**2).ravel()) / 2
 
 
 def trials(z):
@@ -31,7 +38,7 @@ def trials(z):
                 )
                 ends.append(
                     [
-                        [np.linalg.norm(a + j * r * b) ** 2 / 2 for j in pulse.SIGNS]
+                        [hit(a + j * r * b) for j in pulse.SIGNS]
                         for r in (1, -1j)
                     ]
                 )
