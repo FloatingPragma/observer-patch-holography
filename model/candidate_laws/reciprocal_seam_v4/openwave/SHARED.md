@@ -2,6 +2,8 @@
 
 14 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
 
+**One preparation supports a clock test and an entropy balance.** [Two leaders and one waiting observer](row_26/contact_clock.md) give a complete joint record with a saturated bound. On separate copies [eight terms of the longitudinal response](row_26/contact_tensor.md) give opposite first variations at the local and receiving ends. [Rotations of colour tags](row_26/word_angles.md) pass the linear test. Identifying the spatial angles, proper volume and time from the same observers remains the [gravity question](GRAVITY.md#what-do-the-new-measurements-prove).
+
 **Which part of the source is shared?** For arbitrary colours on one guide the [overlapping entropy comparisons](row_26/edge_calibration.md) recover the longitudinal source. At a [three-way junction](row_26/branch_stress.md) even identical end pairs can conceal a difference in action. One unread mark exposes it. Verify the geometry and the [reference calibration](row_26/edge_coherence.md) before using either result for a mass.
 
 **One conserved source in motion.** The [ordered interaction](row_26/stress_balance.md) gives a local pressure, which is also [readable from the interior](row_26/lapse_action.md) on stationary preparations. For neutral ordered groups [the two sign readings](row_26/stress_motion.md) predict the group speed and response to a change of duration. On the [finite three-upper packet](row_26/stress_packet.md) the correction follows exactly from the change of spatial spread. The resulting energy and momentum have no common constant relativistic mass on the branch. This limits their use for weighing the groups in rows 04, 13 and 15.
