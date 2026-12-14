@@ -4,6 +4,16 @@
 
 **The observer measurement and objective reality are two different claims.** The [field probes at 73](row_27/marked_clock.md) resolve both the direction of arrival and the launch correlation. The observers can agree on those events. A gravitational claim concerns the geometry they reconstruct together. The same source must predict a free release, a clock interval and a bearing there.
 
+## What fits in a short history?
+
+**Observer 0 has 13,952 primary intervals.** The [seven-observer audit](slice202/window.md) allows one full dependency round and 2,781 intervals in which all observers bracket each other's records. Only observer 0 and its three suppliers can repeat the round as a group of four. A dependency opportunity does not certify a fresh signal. Use the short histories to test order and compare identified initial readings. Charge every preparation, apparatus window and repetition separately when testing motion or clock drift.
+
+**Two end observers recover the central source.** On a separate six-holder guide [288 and 480](row_26/boundary_read.md) read both central colour scores in three counts. On the stationary family one visit gives three regional entropy comparisons. Two ways of recording the very same experiment balance the inner entropy slope with different gains. To identify the area coefficient one still needs an independent proper survey. A [local change of the sweep action](row_26/holder_action.md) recovers longitudinal energy and flux under a specified variation. Identifying that variation with a clock change in the surveyed geometry is open.
+
+**What the observers keep matters.** The [three-bit entropy record](row_26/short_sort.md) permits at most 50.11% average success on the weak source against uniform even given 13,952 independent attempts. A supplied terminal detector reaches 95% average success in 850 trials with hidden launch choices. The [first clock test](row_27/flag_clock.md) transmits only on trials blind to this change. A [joint test](row_27/score_clock_link.md) carries both readings and preserves the preparation with coherent local memory. The long clock bound is an inference from conservation on this guide. It lies beyond the primary window.
+
+## Which source readings are available?
+
 **One shared visit measures the stationary profile.** [Three frequencies of agreement](row_26/one_visit.md) at 290 and 481 determine every longitudinal colour score, the pressure and the [mean integrated phase](row_26/stationary_action.md) on the six-holder guide. This holds for arbitrary correlations in the three-colour sector when the preparation is stationary through each layer. A sharp unprepared launch breaks that inference. [Adjacent comparisons at three stops](row_26/one_visit.md#the-score-without-stationarity) recover the whole score even on changing inputs. The identification with gravitational stress and proper volume is still open.
 
 ## Can a localized launch give the required source?

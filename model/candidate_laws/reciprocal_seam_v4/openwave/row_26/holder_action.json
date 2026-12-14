@@ -1,0 +1,206 @@
+{
+  "chart": {
+    "level": 4,
+    "manifest_sha256": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6",
+    "archive_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+    "holders": [
+      288,
+      291,
+      290,
+      481,
+      483,
+      480
+    ],
+    "priorities": [
+      22,
+      21,
+      24,
+      1,
+      2
+    ],
+    "bridges": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "field": [
+      1,
+      2,
+      3,
+      4,
+      -1
+    ],
+    "sum_squares": 85,
+    "positive": [
+      288,
+      290,
+      291,
+      480,
+      481,
+      483
+    ],
+    "negative": [
+      401,
+      494
+    ],
+    "release": "20261203-electric-seams-v1",
+    "seed": 2026120113,
+    "run_index_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a"
+  },
+  "changes_times_16": [
+    [
+      0,
+      8,
+      0,
+      0,
+      -12,
+      4,
+      0,
+      0
+    ],
+    [
+      -8,
+      -8,
+      4,
+      0,
+      -4,
+      12,
+      2,
+      2
+    ],
+    [
+      8,
+      -8,
+      4,
+      0,
+      12,
+      -4,
+      -14,
+      2
+    ],
+    [
+      0,
+      4,
+      -8,
+      8,
+      2,
+      -14,
+      -4,
+      12
+    ],
+    [
+      0,
+      4,
+      -8,
+      -8,
+      2,
+      2,
+      12,
+      -4
+    ],
+    [
+      4,
+      -8,
+      2,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      -6,
+      2
+    ]
+  ],
+  "minor": -4194304,
+  "units_per_one": 192,
+  "receiver": 290,
+  "cases": {
+    "dephased": {
+      "active_A": 32,
+      "active_B": 32,
+      "outward": 96,
+      "returning": 96,
+      "energy": 96,
+      "flux": 0,
+      "ordinary": 32,
+      "omit_active": 32,
+      "both_offsets": 32
+    },
+    "outer": {
+      "active_A": 32,
+      "active_B": 32,
+      "outward": 112,
+      "returning": 112,
+      "energy": 112,
+      "flux": 0,
+      "ordinary": 32,
+      "omit_active": 32,
+      "both_offsets": 24
+    },
+    "middle": {
+      "active_A": 48,
+      "active_B": 32,
+      "outward": 112,
+      "returning": 112,
+      "energy": 112,
+      "flux": 0,
+      "ordinary": 32,
+      "omit_active": 32,
+      "both_offsets": 40
+    },
+    "inner": {
+      "active_A": 32,
+      "active_B": 64,
+      "outward": 128,
+      "returning": 128,
+      "energy": 128,
+      "flux": 0,
+      "ordinary": 32,
+      "omit_active": 32,
+      "both_offsets": 32
+    },
+    "even_inner": {
+      "active_A": 32,
+      "active_B": 0,
+      "outward": 64,
+      "returning": 64,
+      "energy": 64,
+      "flux": 0,
+      "ordinary": 32,
+      "omit_active": 32,
+      "both_offsets": 32
+    },
+    "plus_i": {
+      "active_A": 48,
+      "active_B": 0,
+      "outward": 96,
+      "returning": 96,
+      "energy": 96,
+      "flux": 0,
+      "ordinary": 48,
+      "omit_active": 0,
+      "both_offsets": 24
+    },
+    "minus_i": {
+      "active_A": 48,
+      "active_B": 96,
+      "outward": 288,
+      "returning": 96,
+      "energy": 192,
+      "flux": 96,
+      "ordinary": 48,
+      "omit_active": 0,
+      "both_offsets": 120
+    }
+  }
+}
