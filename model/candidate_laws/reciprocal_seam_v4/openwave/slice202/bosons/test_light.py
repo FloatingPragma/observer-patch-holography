@@ -30,7 +30,7 @@ def test_fixture():
     same(light.report(), saved)
 
 
-def test_source_timing_and_coverage():
+def test_isolated_ten_face_timing_and_coverage():
     for trial in load()["light"]:
         result = light.read(trial)
         room = light.shape(trial)

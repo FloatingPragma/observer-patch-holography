@@ -4,11 +4,13 @@
 
 | Lead | Strongest new comparison | Alternative still consistent | Checklist |
 |---|---|---|---:|
-| [Photon](light.md) | A separately controlled source gives a nonclassical reading at both disjoint receiving pairs. | A single quantized field without a photon polarization pair. A classical wave already predicts the original delayed means. | 2/5 |
+| [Photon](light.md) | With coherent route control and a calibrated vacuum, both disjoint pairs can detect a nonclassical signal on every compatible chart. | A single quantized field without a photon polarization pair. A classical wave already predicts the original delayed means. | 2/5 |
 | [Gluon](colour.md) | In four bases B recovers D's unknown colour with probability 7/8. A joint B,C reading detects coherence. | Matter exchange alone gives the same answers. | 0/5 |
 | [Higgs](scalar.md) | On all 117 bright marks the proposed line changes sign at the opposite port. Its uniform amplitude vanishes. | A directional response of the auxiliary apparatus. | 0/5 |
 
 The [checklist](https://github.com/muellerberndt/large-defect-collider/blob/42d5c50/science/electric_catalogue/RANKING.md) counts source, receiver, controlled response, representation and species on one preparation. The photon retains source and controlled response. The new receiver test changes the source preparation. The colour relay supplies the colour reference. The marked bond supplies the line. Removing any one of these follow-ups leaves the previous scores unchanged. Each pair of windows repeats one design. The numbers measure coverage of the questions, with no probability of particle identity assigned.
+
+**Which light results travel beyond ten faces?** Adding the missing side of the source seam changes the sharp signals at count three. Both apparent cancellations break by count four. See the [receiver histories](seam_extent.md) and the [separate quantum test](route_bound.md). The original numerical occupations and vacuum noise are specific to the ten faces. The sign of the quantum comparison survives under its stated controls.
 
 ## What came from the run?
 

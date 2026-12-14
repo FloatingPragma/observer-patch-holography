@@ -10,6 +10,13 @@ from .....reciprocal_seam.electric import swap_term
 from .....reciprocal_seam.openwave.row_04.quantum_flight.launch import Field
 
 
+SCOPE = (
+    "Isolated ten faces with fixed exterior. The face across the source seam is omitted. "
+    "Sharp receiver values through count two agree with the declared chart. "
+    "Later responses, permanent zeros and quantum calibration do not transfer by that check."
+)
+
+
 def shape(trial):
     loops = [
         list(zip(face, face[1:] + face[:1], strict=True)) for face in trial["faces"]
@@ -150,6 +157,7 @@ def report():
     d = load()
     return dict(
         manifest_sha256=d["manifest_sha256"],
+        scope=SCOPE,
         arms=["dark", "bright", "dephased"],
         readings=[read(trial) for trial in d["light"]],
     )

@@ -1,4 +1,6 @@
-# Can a separate pair detect a quantum light signal?
+# Can a separate pair detect a quantum light signal on ten faces?
+
+**Scope correction, 14 December 2026.** All tables here use the isolated ten faces. The face on the other side of the source seam was omitted. The [declared chart](seam_extent.md) agrees on the first two sharp readings. On count three the signal pairs read 32e/729 and 7e/162 in charge units, replacing 11e/243 at both. The first cancellation pair responds on count three, the second on count four. Even an early local mean cannot calibrate the vacuum of the larger field. See the [separate route test](route_bound.md) for what follows without the ten-face spectrum.
 
 **In the prepared calculation a receiver can distinguish two coherent routes from every classical mixture of displaced vacua.** The ordinary sharp write alone passes the classical test. The coherent route, calibrated vacuum and comparison of the two routes are additional apparatus. This result does not identify a photon in the archive.
 
@@ -13,7 +15,7 @@ Use the [two windows and manifest](README.md) with the published ten hexagons of
 | 1358954742 → 1358954748 | 1358954730 → 1358954733 | +1/27 in thirds at count 2 |
 | 3740017086 → 3740017087 | 3740017061 → 3740017069 | +1/27 in thirds at count 2 |
 
-The two cancellation examples instead give zero at their selected receivers for twelve counts, despite exciting the field. Both strict zero controls give zero as well. For an electric impulse on a reference vacuum the field is displaced coherently. Its Poisson mean N is .024510 on the two signals and .027582 on the cancellations. The chance of exactly one quantum on the signal examples is .023916. In any positive mixture of such displacements this probability is at most 1/e, by maximizing N exp(−N). The delayed mean by itself also follows from the classical field step.
+On the isolated patch the two cancellation examples give zero at their selected receivers for twelve counts, despite exciting the field. Both strict zero controls give zero as well. For an electric impulse on a reference vacuum the field is displaced coherently. Its Poisson mean N is .024510 on the two signals and .027582 on the cancellations. The chance of exactly one quantum on the signal examples is .023916. In any positive mixture of such displacements this probability is at most 1/e, by maximizing N exp(−N). The delayed mean by itself also follows from the classical field step.
 
 ## Separate experiment with two routes
 
