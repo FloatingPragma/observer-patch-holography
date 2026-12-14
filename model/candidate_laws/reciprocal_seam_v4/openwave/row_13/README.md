@@ -1,5 +1,7 @@
 # Row 13 · Do three tagged groups persist together?
 
+**[The seven-to-nine-holder case is settled](last_price.md)** for the two mobile preparations under the full-sector conservation assumption. Even preserving one binary zero-charge question prevents transfer of the stationary price. Reaching all ten allows a whole-guide exchange.
+
 **[One untouched holder suffices](rim_price.md)** to protect the two-line information if the receiver conserves the total duration price exactly. A certain split at the vacancy then costs more than .867 on N and 1.076 on P in the four-count units.
 
 **[How far must the receiver reach?](frozen_end.md)** Exact conservation of the total duration price over the sector prevents a pulse on six consecutive active holders from reading either of the two low lines. Exchanging whole copies works.

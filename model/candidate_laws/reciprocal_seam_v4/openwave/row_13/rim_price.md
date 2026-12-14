@@ -8,7 +8,7 @@
 | Forcing a certain contiguous singlet split | .572 | .655 |
 | Forcing such a split across the vacancy | .867 | 1.076 |
 
-These are necessary prices conditional on the apparatus below. The earlier [six-holder result](frozen_end.md) rules out *any* transfer on that smaller support. This comparison leaves open whether more expensive translations exist on seven through nine holders.
+These are necessary prices conditional on the apparatus below. The earlier [six-holder result](frozen_end.md) rules out *any* transfer on that smaller support. The [subsequent full-sector check](last_price.md) also rules out the more expensive translations on seven through nine holders for these two preparations.
 
 [Vacancy readings](rim_price.json) · [Source](rim_price.py) · [Checks](test_rim_price.py)
 

@@ -2,6 +2,8 @@
 
 **No nondecreasing scale factor makes these journal dependencies exactly the light-cone order of fixed comoving receivers in spatially flat FLRW.** Only observer 0 needs equal proper durations per record. The other clocks can run at arbitrary positive rates and start at arbitrary epochs. The obstruction uses the order of two reports at four receivers. Allowing one additional causal relation suffices for the seven histories and those two home events in three spatial dimensions, both for a static example and for a strictly expanding example.
 
+A [static de Sitter comparison](optical_patch.md) tests the same four receivers and two reports using the relation between angular spread and station clock rate.
+
 This tests a proposed decoding of the records. It leaves gravitational expansion of the effective universe undecided. A physical light path might connect events without a journal dependency. The late observers need not follow the specified comoving worldlines. No equality between the productive clock and a proper clock is assumed outside this test.
 
 [Receipts](expansion.json) · [Bounds](expansion.py) · [Independent tests](test_expansion.py) · [Seven journals](../slice202/ranges.md) · [Stationary comparison on different reports](../slice202/ranges_limit.md)

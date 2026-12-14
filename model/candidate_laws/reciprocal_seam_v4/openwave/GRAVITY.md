@@ -1,4 +1,37 @@
-# What observers can carry from Reciprocal Seam v3 to v4
+# Gravity in the spacetime observers reconstruct together
+
+**The first question is whether different observers can assemble one geometry from the reports they share.** A field comparison can help identify the source. Gravity is inferred from how the same observers compare clocks, distances, volumes, free releases and directions of light. Give each observer their own ordered history. On an overlap, match the events and require agreement after the stated change of coordinates and units. A shared history has branching causal order. It need not put all reports in one sequence.
+
+## A common time on the overlaps
+
+The [virtual clock](row_27/common_time.md) uses only the participants' own records. Each receiver places a peer event halfway between the last local entry that can precede it and the first one it can precede. All 340,196 available placements agree with the peer's index. Each observer can use one Planck time per tick as declared in c6. The common coordinate fixes no fractional timing shift. Even with those units fixed the [resolution experiment](row_27/resolution.md) leaves both flat and curved readings possible on the receiver-only order.
+
+## What the seven histories settle
+
+On the Level 202 primary, [observer 0 and B](row_27/clock_window.md) identify **152,773,438** common initial reports from other origins. They agree on each load. Under a static earliest-arrival interpretation two of those reports give the tightest clock constraints on that pair. A flat survey and a positive mass example both reproduce those arrival bins. Matching all journal dependencies to possible light paths is a stronger assumption.
+
+The [seven receivers](row_27/threshold_clock.md) predict a held threshold of 3,727 entries along three separate routes. If dependencies give exact static accessibility, B's mean entry duration in central time differs from one by less than 1/10,224. [Three tied routes](row_27/overlap.md) still need a travel-time detour on at least one route under the stated optical convexity assumption. Counting entries along a route misses that detour. [Both flat and curved examples](row_27/resolution.md) reproduce the full order on these seven histories with equal proper units. A stronger gravity control exceeds the clock bound. The measurement leaves the sign and magnitude of gravity undecided. [Adding two other home reports](row_28/optical_patch.md) can reject a proposed geometry.
+
+A [calibrated clock ratio](row_26/path_clock.md) bounds the **signed** acceleration integrated along any path in a static geometry. A [split volume measurement](row_26/volume_glue.md) distinguishes two reconstructions under which every stationary clock and all 127 intersection volumes in a coarser survey agree. The two control geometries predict opposite initial accelerations. Which regions the observers compare matters.
+
+## Can observers weigh a body without resolving its pull?
+
+[Two band volumes suffice](row_26/volume_mass.md) in a specified static vacuum exterior. Survey how long light takes across the region. Mark an inner and an outer band from that survey alone. Compare each band's proper volume with its optical volume. Their ratio determines the relative clock rate and, with the surveyed optical scale, the active mass length. A known mass and a flat control separate even at an absolute ratio error of .0001. These two are geometry controls. The journals lack an independent calibration of those proper volumes.
+
+| Link in the comparison | Evidence and remaining condition |
+|---|---|
+| Agree on events and elapsed records | The histories agree on the common reports. Identify proper intervals and signal paths, including any forwarding delay. |
+| Survey the same region | Determine optical distances and measure the two proper volumes independently. Check whether the proposed boundaries have constant clock rate. |
+| Predict gravity from a source | [Two directions](row_26/directions.md) can suffice under spherical symmetry with the stated static conditions. Check the matched stress, area and stationarity estimates below. Fix the coupling before reading the effect. |
+| Test releases, clocks and bearings | The [exterior implication](row_27/exterior.md) predicts the release and the clock shift and bending of one tagged oblique ray. It needs a common source and a measured or derived geometry. A radial timing path alone misses the bending test. |
+
+**Rows 26 and 27 remain open on v4.** Inferring mass under an assumed vacuum equation and deriving that equation on v4 are separate directions of inference. The latter would let a measured local premise establish the gravitational prediction even below direct detection sensitivity. The [replayed v3 appointments](row_26/inherited.md) establish the inherited source and detector controls, with no free release between bookings. A change of the repair law has not been deduced from any of these tests.
+
+## Source and detector controls
+
+[Four nested field readers](row_26/cap_mix.md) agree exactly on two Gaussian preparations whose full energy derivatives differ. [Aperture uncertainty](row_26/aperture.md) cannot reconcile the sharp trial with the tested positive spherical kernel. [Smooth stationary sources](row_26/smooth_cap.md) also distinguish a candidate local energy assignment. [A tagged pilot](row_27/pilot.md) distinguishes modified propagation from a change in background intensity. These tests concern the proposed source and instrument. They do not measure spacetime curvature.
+
+## What carries over from Reciprocal Seam v3
 
 **[A late return to the contact](joint_field/coast.md)** is possible even after holding all charges. This free field control on the joint proposal limits the use of a late local reading as evidence of sustained dressing.
 

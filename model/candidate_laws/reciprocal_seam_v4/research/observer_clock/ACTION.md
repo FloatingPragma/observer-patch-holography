@@ -1,5 +1,7 @@
 # What action follows from the source?
 
+**[One stationary optical survey](../../openwave/row_26/volume_mass.md)** gives a finite boundary comparison and an inferred mass under a specified vacuum equation. Its physical optical weights and volumes remain open. The [projected joint action](../../openwave/joint_field/fixed.md) is a separate fixed-contact hypothesis with an exact energy balance.
+
 **[The two-channel inverse action](../../openwave/threshold_readout/charged_ports.md)** has a measurable direction at two charged transitions. On live faces, [a bound on split actions](../../openwave/joint_field/split_price.md) constrains which extensions can keep the exact magnetic step and a conserved field price.
 
 **[A charged transfer action](../../openwave/threshold_readout/transfer_action.md)** predicts a later end reading from the released N reference and an exchange question. Changing the phase of a companion shifts this frequency without changing any internal reading.

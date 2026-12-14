@@ -2,6 +2,8 @@
 
 [Measurements](README.md) · [Registered exchange](../../SPEC.md#the-local-comparison) · [Inherited c2–c6 conventions](../../../reciprocal_seam/SPEC.md#electric-seams) · [Earlier separate actions](../../research/observer_clock/ACTION.md)
 
+The [fixed-contact alternative](fixed.md) changes the coupling in the electric part of the action. It gives an exact invariant on a fixed contact and a separately measurable relative phase. The action below describes the earlier split.
+
 **[Changing this first factor](split_price.md)** while keeping the magnetic shear cannot conserve a positively weighted free field quadratic plus a bounded term on every continuous input with nonzero charge transfer. A [one-contact test](neighbour.md) gives a finite comparison on the Level 3 chart.
 
 ## Choices and consequences

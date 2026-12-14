@@ -1,0 +1,40 @@
+{
+  "manifest_sha256": "da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07",
+  "panel_sha256": "a5e86b452c1ed78188ec8dc4837a34b5af91ecea6ae314af08c95a1dd912fe18",
+  "receivers": [
+    1597151118,
+    1597151106,
+    1597151119,
+    1597151113,
+    1565594273,
+    1565594284,
+    1565594275
+  ],
+  "optical_radii": [
+    1,
+    2,
+    2,
+    2,
+    3729,
+    3728,
+    3730
+  ],
+  "half_width": "1/32",
+  "control": "supplied static reconstruction of the receiver order only",
+  "profiles": [
+    {
+      "sign": 1,
+      "acceleration_x": "-1/8",
+      "scalar_curvature": "-9/2",
+      "G00": "-95/64",
+      "half_box_difference": "3020766793/257698037760"
+    },
+    {
+      "sign": -1,
+      "acceleration_x": "1/8",
+      "scalar_curvature": "9/2",
+      "G00": "97/64",
+      "half_box_difference": "-3019046473/257698037760"
+    }
+  ]
+}

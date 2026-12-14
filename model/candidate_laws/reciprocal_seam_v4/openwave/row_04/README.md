@@ -1,5 +1,7 @@
 # Row 04 · Does a released excitation persist under registered v4?
 
+**[A receiver acting on nine holders](../row_13/last_price.md)** cannot take stationary price from either mobile low pair while conserving the total exactly. This extends the control on persistence. Repeated switching and mechanical separation are separate tests.
+
 **[Any one untouched vacancy measurement](../row_13/rim_price.md)** protects the two mobile lines against leakage of their identity to an exactly conserving receiver. Recovering the label can require a collective comparison even when the spatial profile has changed.
 
 **[Where does the exchange price lie?](travelling_price.md)** On eight charged launches, over 95.6% of the exchange contribution from contacts without the lower lies within seven links of it in each of the first twelve sweep averages. At counts 600–604 the share is below 9.2%. A [separate six-holder experiment](../row_26/transfer.md) transmits three labels coherently on arrival. Both comparisons have a finite duration.

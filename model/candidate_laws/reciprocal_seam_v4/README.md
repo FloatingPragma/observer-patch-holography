@@ -2,6 +2,8 @@
 
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
+**[Gravity in a shared spacetime](openwave/GRAVITY.md)** begins with the records that different receivers can identify as the same event. Seven histories constrain relative timing. A [two-region comparison](openwave/row_26/volume_mass.md) would measure gravitational mass from independently reconstructed volumes under explicit exterior conditions. The Level 202 journals do not yet supply those volumes.
+
 **[A single protected question](openwave/row_13/rim_price.md)** gives a lower bound on the cost of separating the mobile preparations. [A three-holder register](openwave/row_26/bridge_region.md) separates entropy from exchange prices in both directions. On the experimental joint rule [opposite pulses](openwave/joint_field/neighbour.md) reveal a failure of energy conservation that [changing the electric gate alone](openwave/joint_field/split_price.md) cannot generally repair.
 
 **[Can a quiet field hide a matter frequency?](openwave/rest_reference/field_blind.md)** Holder 288 sees a beat while the field readings stay unchanged. A [test on two faces](openwave/joint_field/pair_region.md) separates transverse energy from a local entropy response under an experimental extension. [Three particle tests](openwave/slice202/bosons/README.md) distinguish what the Level 202 sources and the added apparatus each provide.

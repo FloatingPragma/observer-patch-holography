@@ -1,0 +1,53 @@
+{
+  "manifest_sha256": "da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07",
+  "panel_sha256": "a5e86b452c1ed78188ec8dc4837a34b5af91ecea6ae314af08c95a1dd912fe18",
+  "receivers": [
+    1597151118,
+    1565594273
+  ],
+  "home": 3728,
+  "common": {
+    "count": 152773438,
+    "bins": 10238,
+    "bounds_digest": "d2cc7bf03ec06b1fff7fc62656f7de8a2deeca4d43e3b19d9796d7bfc0569428",
+    "witnesses": [
+      [
+        1904607654,
+        13952,
+        10236,
+        0,
+        0
+      ],
+      [
+        1545289782,
+        6512,
+        10238,
+        1,
+        1
+      ]
+    ]
+  },
+  "alpha_open": [
+    "10223/10236",
+    "6512/6509"
+  ],
+  "compactness_limit": "531934/105041663",
+  "examples": [
+    {
+      "h": 0.0,
+      "alpha": 1.0,
+      "offset": 0.0,
+      "range": 3728.0,
+      "radius": 3728.0,
+      "mass_length": 0.0
+    },
+    {
+      "h": 0.0025320143684320765,
+      "alpha": 0.999365993022525,
+      "offset": 1.1817890060133154,
+      "range": 3726.8182109939867,
+      "radius": 3724.9958190443845,
+      "mass_length": 4.715871468084896
+    }
+  ]
+}

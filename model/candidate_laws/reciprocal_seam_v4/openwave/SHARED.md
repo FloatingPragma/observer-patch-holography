@@ -2,6 +2,8 @@
 
 14 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
 
+**[A shared clock and volume survey](GRAVITY.md)** tests the common geometry in rows 26 and 27. [The last vacancy question](row_13/last_price.md) settles the nine-holder transfer test. [Two calibrated excursions](threshold_readout/matched_return.md) isolate one crossing strength. A [separate fixed-contact proposal](joint_field/fixed.md) preserves energy and a sharp beat, with switching still open.
+
 **[One to eight neutral uppers](rest_reference/cluster_flight.md)** give a size-dependent travelling fringe on the Level 202 guide. A [late return on a complete field chart](joint_field/coast.md) occurs during free propagation alone. These are separate timing controls for mass inference.
 
 **[Can a local price pay for motion?](joint_field/neighbour.md)** On a live face, keeping the magnetic step and varying the electric gate cannot conserve the inherited field quadratic plus [any bounded addition](joint_field/split_price.md) for all inputs with charge transfer. This constrains proposed extensions. On registered v4 [exact duration conservation](row_13/rim_price.md) protects a pair of lines while the [regional entropy](row_26/bridge_turn.md) can miss a paid exchange.

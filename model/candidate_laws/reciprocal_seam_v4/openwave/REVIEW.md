@@ -2,6 +2,8 @@
 
 14 December 2026 · [Rule](../SPEC.md) · [Local scorecard](../SCORECARD.md) · [OpenWave tests](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L114-L128) · [Assessment rules](../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#readings-routes-and-theorem-led-rows)
 
+**[Seven receivers](row_27/threshold_clock.md)** predict a held comparison and constrain the time assigned to one remote interval. The [static volume instrument](row_26/volume_mass.md) requires two independent surveys. The [booked controls](row_26/inherited.md) reproduce the parent readings. Rows 26 and 27 remain Open. [Collective transfer](row_13/last_price.md) and [crossing calibration](threshold_readout/matched_return.md) retain their earlier grades.
+
 **[One untouched vacancy question](row_13/rim_price.md)** rules out reading the low-line identity with an exactly conserving pulse. [Two end channels](threshold_readout/charged_ports.md) measure a change of inverse response with frequency. [Three holders](row_26/bridge_region.md) can distinguish regional entropy from the prices of all visits. These tests retain the assessments. [The pulse comparison on a live face](joint_field/neighbour.md) concerns the separate joint proposal.
 
 **[An end exchange from N alone](threshold_readout/transfer_action.md)** gives a charged response whose frequency shifts with the companion. [Exact conservation](row_13/frozen_end.md) limits how locally a receiver can read the mobile lines. [A neutral control](rest_reference/field_blind.md) distinguishes relative phase from rest energy. No grade changes follow.

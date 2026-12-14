@@ -1,5 +1,7 @@
 # Row 15 · Can the two nines be weighed separately?
 
+**[The collective price test](../row_13/last_price.md)** forbids transfer through any proper subset on the low pair. It concerns the stationary duration price. A separation experiment must still account for contact changes and their work.
+
 **[A receiver that preserves one vacancy question](../row_13/rim_price.md)** cannot learn the low-line label under exact duration conservation across the full sector. The result bounds the price of a complete separation on both mobile preparations.
 
 **[A small receiver has a strict limit](../row_13/frozen_end.md)** when the combined duration price is conserved exactly on the full sector. [A neutral calibration](../rest_reference/field_blind.md) shows how relative vibrations survive an undetermined common rest price.

@@ -2,6 +2,8 @@
 
 13 December 2026 · [Research question](PLAN.md) · [Registered v4](../../SPEC.md) · [Earlier stopped experiment](../../research/observer_clock/RECEIVER.md) · [Derivation](ACTION.md) · [Area test](AREA.md)
 
+**[Conserving energy on a continuing contact](fixed.md)** requires a different force in this experimental construction. A sharp launch predicts a persistent beat. [Two adjacent faces](fixed_region.md) can distinguish prepared branches with the same entropy and covariance. Neither result changes the registered rule.
+
 **[Follow the field through count 50](coast.md)** with exchange disabled after four visits. A late rise of the local electric second moment is reproducible on the freely evolving field.
 
 **[Opposite pulses on a neighbouring face](neighbour.md)** leave all of the pair's incident electric and matter readings unchanged while their field work differs. A [structural bound](split_price.md) rules out an exact cure by changing the electric matrix alone with the final shear fixed and a bounded correction to the field price.

@@ -1,0 +1,132 @@
+{
+  "source": {
+    "release": "20261203-electric-seams-v1",
+    "level": 3,
+    "seed": 2026120113,
+    "manifest_sha256": "3d219cfc680b34b9ac5a66d3b6e870b5d0a23f1e7370322791dee0dac3801135",
+    "archive_sha256": "61bfc1810eefd91ab2fdd49aaba7e90a5ba15c5ad3598ba4e42c86052848d130",
+    "electric_sha256": "232b8adbd9b1aac8d497e4462799ffc944527d787fea9af06c4c81ad02ed8dcb",
+    "owners": 1278,
+    "seams": 1671,
+    "faces": 395,
+    "bridges": 76,
+    "link": [
+      84,
+      87
+    ],
+    "seam": 123,
+    "priority": 31,
+    "sides": [
+      [
+        40,
+        1
+      ],
+      [
+        41,
+        -1
+      ]
+    ],
+    "colours": [
+      116,
+      344,
+      119
+    ],
+    "paths": [
+      [
+        116,
+        84
+      ],
+      [
+        344,
+        84
+      ],
+      [
+        119,
+        116,
+        84
+      ]
+    ],
+    "link_mean": -0.598089964609,
+    "square": 4.303371918968
+  },
+  "caps": [
+    {
+      "angle": 0.15,
+      "faces": [
+        40,
+        47
+      ],
+      "entropy_slope": 0.042571864854311,
+      "central_slope": 0.0026078676520057613,
+      "least_symplectic": 0.5036242138564452
+    },
+    {
+      "angle": 0.175,
+      "faces": [
+        40,
+        41,
+        47
+      ],
+      "entropy_slope": 0.21517716146364396,
+      "central_slope": 8.272269710501866e-35,
+      "least_symplectic": 0.5013451915049154
+    },
+    {
+      "angle": 0.225,
+      "faces": [
+        7,
+        39,
+        40,
+        41,
+        47
+      ],
+      "entropy_slope": 0.2673816715457112,
+      "central_slope": 9.05043599946844e-36,
+      "least_symplectic": 0.5000580801064519
+    },
+    {
+      "angle": 0.3,
+      "faces": [
+        7,
+        33,
+        37,
+        39,
+        40,
+        41,
+        47,
+        49
+      ],
+      "entropy_slope": 0.2829907868643504,
+      "central_slope": 4.1700135228552905e-36,
+      "least_symplectic": 0.5000446894718809
+    },
+    {
+      "angle": 0.35,
+      "faces": [
+        7,
+        24,
+        33,
+        37,
+        38,
+        39,
+        40,
+        41,
+        46,
+        47,
+        49,
+        127
+      ],
+      "entropy_slope": 0.30955684862024335,
+      "central_slope": 4.438867950095418e-37,
+      "least_symplectic": 0.500026604727537
+    }
+  ],
+  "R_over_c": 4.241219631063733,
+  "negative_radius": 0.0014750682232231864,
+  "global_energy_slope": 0.08042189578105938,
+  "signed_energy_slope": 0,
+  "signed_cost_at_minus_plus_milli": [
+    3.771934035637955e-05,
+    1.758849602850776e-05
+  ]
+}

@@ -1,5 +1,7 @@
 # Row 23 · Does the measured interaction run with scale?
 
+**[A matched return](../threshold_readout/matched_return.md)** removes a 30.66-fold difference between two lines. Both give a crossing strength of .499698 against a booked exchange. This control distinguishes a change of the crossing from a change of the line being selected.
+
 **[Two measured charged lines](../threshold_readout/charged_ports.md)** give normalized inverse responses .938631 apart on the two positive-charge channels. Changing the detector to an upper question changes the distance. The contribution of the probe remains unresolved.
 
 **[The charged response from one prepared line](../threshold_readout/transfer_action.md)** predicts the count-12 end contrast. A companion phase can move that frequency with no change in the internal response.
