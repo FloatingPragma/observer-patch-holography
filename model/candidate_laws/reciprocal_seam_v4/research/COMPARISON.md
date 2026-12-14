@@ -2,6 +2,12 @@
 
 **[Reciprocal Seam (v3)](../../reciprocal_seam/README.md) is the active reference. [Reciprocal Seam v4](../README.md) is the lead research candidate.** Each experiment below names its own preparation and operation. The [registered v4 exchange](../SPEC.md) and reference data are unchanged.
 
+**[Can motion predict the work of making a pair?](filled_arms/README.md)**
+On two occupied arms the end charges, clock and store agree on one
+gap. Five parallel electric records and an alternating superposition of
+their orders are supplied. A different electric preparation triples
+the gap.
+
 **[What does blocking a reversible pair conversion cost?](pair_conversion/README.md)**
 A charge and a neutral occupant suppress the same local energy lowering.
 Changing the pair coupling changes that gap while preserving the charge
