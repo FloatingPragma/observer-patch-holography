@@ -16,13 +16,13 @@ ROUTES = tuple(product(range(0, 8, 2), repeat=2))
 SURCHARGE = .0002
 
 
-def matching(f, b, rate=RATE, equal=0.):
+def matching(f, b, rate=RATE, equal=0., *, active=range(0, 15, 2)):
     """The packed word and every single transfer. Keep all fifteen link prices."""
     words, fields = m.preparation(f, b)
     index = {w: i for i, w in enumerate(words)}
     price = np.sum(np.square(fields), axis=1)/m.PHASE_DENOMINATOR
     h = np.diag(price-price[0])
-    for j in range(0, 15, 2):
+    for j in active:
         for i, (word, field) in enumerate(zip(words, fields, strict=True)):
             x = m.swap_term(word[j], word[j+1], field[j])
             k = index[word[:j]+(x.left, x.right)+word[j+2:]]

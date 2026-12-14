@@ -10,6 +10,12 @@ to the name electron.
 
 [Preparations](modes.py) · [Registered flight](guide.py) · [Terminal experiment](weigh.py) · [Reader](meter.py) · [Readings](weigh.json) · [Independent replay](test_weigh.py) · [Algebra](Reading.lean)
 
+**[Weigh just the receiving arm](single_end.md).** Two matched
+exchange-sign readings give the stabilization energy of one lower.
+The independently measured donor price adds to it on the balanced
+guide. [Which sign arrives?](reception.md) A second contact converts
+a neutral phase into coherence between charged positions.
+
 **[Measure a charge gap and predict motion](gap.md).** Holder 1950
 reads the same gap at 16 placements on the alternating preparation.
 All 12,870 arrangements enter the test for lower lines. The gap
@@ -480,6 +486,8 @@ python -B -W error -m "$p.formation"
 python -B -W error -m "$p.gap"
 python -B -W error -m "$p.gap_motion"
 python -B -W error -m "$p.gap_sign"
+python -B -W error -m "$p.single_end"
+python -B -W error -m "$p.reception"
 python -B -W error -m "$p.fork"
 python -B -W error -m "$p.dispersion"
 python -B -W error -m "$p.opening"
