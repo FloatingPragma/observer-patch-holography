@@ -1,0 +1,56 @@
+{
+  "sources": {
+    "boundary_signals.json": "3770f355b3b8758f4ca74683e55451ee9eae47bd4f161d16eca2cbced494ab89",
+    "nested_stress.json": "504600dd01356b3e18c0a31bcb060a920678443d90db252de65fa62bb8281755",
+    "history_entropy.json": "80ffcab7d5c1fa49ce5f1f08a03d5955038ba996498dcab1aa8155046c8e66fc"
+  },
+  "rank_reset_then_returns": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    9,
+    10
+  ],
+  "J_selection": [
+    "-68067087/50000000000",
+    "-147740787/100000000000"
+  ],
+  "scale": 10000000000,
+  "columns": [
+    "whole_modular",
+    "return4",
+    "signed18"
+  ],
+  "error": [
+    71000,
+    20100,
+    40100
+  ],
+  "J": [
+    71398757,
+    -13613417,
+    38297570
+  ],
+  "Y": [
+    5221798,
+    -1312500,
+    2472630
+  ],
+  "ratio_intervals": [
+    [
+      "23775919/1764266",
+      "71469757/5150798"
+    ],
+    [
+      "13593317/1332600",
+      "13633517/1292400"
+    ],
+    [
+      "3825747/251273",
+      "3833767/243253"
+    ]
+  ],
+  "physical_volume_changes": null
+}

@@ -4,6 +4,8 @@
 
 **[What does a v4 experiment test?](../../../docs/INTERPRETATION_AND_TERMS.md#what-an-experiment-tests)** A protected journal **(1)** can preserve the evidence for a detector comparison **(2a)**. Turning that comparison into a statement about a common spacetime **(2b)** requires a further inference. See the [worked examples](openwave/SHARED.md#what-does-each-test-establish).
 
+**[Can one source explain gravity at two scales?](openwave/GRAVITY.md#which-premise-fails-when-we-change-the-source)** On the five-holder preparation the proposed instantaneous costs fail that test, even with all three colours. Two local measurements per trial recover information the instantaneous costs miss. The stress and optical geometry still need to be identified together.
+
 **[What would establish a contraction?](openwave/row_26/nested_contraction.md)** A 1% change on a prepared Level 4 path raises two measured entropies. The finite proof gives the remaining calibration required to infer less volume at the same proper radius. [Observer 699](openwave/row_27/optical_control.md) also distinguishes travel from waiting for a reply on a separate Level 3 field test.
 
 **[Does a 3+1D fit determine volume?](openwave/row_26/dimension_volume.md)** The same Level 202 records that require a third spatial direction within the stationary flat model admit volumes differing by 7.84% at identical clock rates. [One observer's delayed readings](openwave/row_26/single_history.md) on Level 4 give a separate test of what could source gravity.

@@ -1,0 +1,17 @@
+{
+  "inputs": {
+    "boundary_signals.json": "3770f355b3b8758f4ca74683e55451ee9eae47bd4f161d16eca2cbced494ab89",
+    "cost_history.json": "c65df2ee3192e9597c8d2f080f2165cf3a3d2b4d690ede89db1e66466a3444ec",
+    "branch_bounds.json": "06390699a467c12f87b2af6fe2ceb462d104de0b17dd113866b056aee2ddd6ea"
+  },
+  "measurement": "481 and 483, sign product at 0 and 2",
+  "line_error": "11/1000000",
+  "unit": 1000000000,
+  "measured": 482057549,
+  "lower_at_most_rate": {
+    "1.66": 750673521,
+    "3.31": 554995504,
+    "3.9": 490262716
+  },
+  "proper_time": null
+}

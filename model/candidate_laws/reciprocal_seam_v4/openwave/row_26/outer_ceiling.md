@@ -2,6 +2,8 @@
 
 **A single boundary suffices for a conditional prediction of attraction, clock shift and bend.** The area argument needs only a nearly saturated reference and a bound on the comparison. The five-holder measurement gives a numerical tolerance for those assumptions. A separate test rejects using the early transmissions as that area meter.
 
+**Follow-up.** [Every later transmission after sender replacement](boundary_signals.md) still leaves an ambiguity. The resulting [minimum unused capacity](reserve.md) exceeds the allowance for the stated mass floor if the matched trials represent the same proper volume and that reader determines the area.
+
 [Replay](outer_ceiling.py) · [Readings](outer_ceiling.json) · [Independent signal and entropy checks](test_outer_ceiling.py) · [Nested experiment](nested_contraction.md)
 
 ## 2a · What reaches the opposite observer?

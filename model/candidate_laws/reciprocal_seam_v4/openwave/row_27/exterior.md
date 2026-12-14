@@ -2,6 +2,8 @@
 
 On a static spherical annulus the **rest and one radial boost** comparisons suffice for the exterior calculation below. They constrain how the rate of a clock changes relative to the radial survey. That relation would otherwise be a separate assumption.
 
+**Extension.** [Two source preparations](contrast_exterior.md) separate an added attraction from a change in vacuum curvature. Their clock and angular readings bound both parameters independently of a free release.
+
 This is a conditional implication for [the v4 gravity programme](../GRAVITY.md#what-would-suffice-for-gravity). The [intervals](exterior.json) use illustrative allowances. No v4 contact has been identified with this exterior.
 
 ## The records

@@ -1,0 +1,23 @@
+{
+  "lag_reserve_sha256": "5a3c1f83d8213e814a2c8d89ce1d0f15c251ca7687a572ae31cd6b8cc6742f24",
+  "manifest_sha256": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6",
+  "gain_interval_nats": [
+    "32129507/10000000000",
+    "8032377/2500000000"
+  ],
+  "gain_floor_nats": "32129/10000000",
+  "assumed_slack_and_error_limit_nats": "30117/50000000",
+  "radial_slope_floor": "99/100",
+  "R_peak_mass_difference_lower": "447237007173/554687500000000",
+  "matched_volume_control": {
+    "a": "1/125",
+    "b": "25013/3125000",
+    "c": "2614229101708480350880663138529144871980831087225893/289665327004010525802350297529063276881342738606250000",
+    "R_A": "2491847747083044/2490568056942419",
+    "R": "1",
+    "M_A": "156956900169/19845163800338",
+    "M_B": "156956900169/19845163800338"
+  },
+  "measured_mass_difference": null,
+  "measured_proper_volume": null
+}

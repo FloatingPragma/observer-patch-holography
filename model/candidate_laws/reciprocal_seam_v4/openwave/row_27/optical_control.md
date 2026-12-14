@@ -2,6 +2,8 @@
 
 **One extra electric reading distinguishes two counts spent at a mirror from two extra counts of travel.** The clock, the first six electric differences and the first returning flux agree. On this chart the test locates a single remote reply even with unknown signed gain and response history. Changing one link defeats the inference.
 
+**[Several replies can now be separated](aperture_paths.md).** Additional measurements distinguish five specified writers and predict a direction-sensitive reading by 697.
+
 [Replay](optical_control.py) · [Exact readings](optical_control.json) · [Four-arm checks](test_optical_control.py) · [Original leading-edge ambiguity](rim_bearing.md#a-test-without-any-step-angle)
 
 ## 2a · The records at one aperture
