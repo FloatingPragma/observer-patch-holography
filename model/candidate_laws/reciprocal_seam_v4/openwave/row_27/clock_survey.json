@@ -1,0 +1,26 @@
+{
+  "input_sha256": "487b86cc4ce0ef3b9ff9c5d9e435a4792e2b932f64c7fbd35f3630f97bc066c9",
+  "unit": 100000000,
+  "bins": 2048,
+  "seed": 2026120113,
+  "curvature": 66000000,
+  "per_score_error": 0.25,
+  "synthetic": {
+    "base": {
+      "estimate": 92699434,
+      "lower": 42699434,
+      "upper": 142699434
+    },
+    "old": {
+      "estimate": -2274849631,
+      "lower": -2324849631,
+      "upper": -2224849631
+    },
+    "blind": {
+      "estimate": -2213719452,
+      "lower": -2263719452,
+      "upper": -2163719452
+    }
+  },
+  "observed_survey": null
+}
