@@ -41,4 +41,26 @@ theorem fixed_transfer (a b w m : F) :
     (a+m-(a+w)) + (b+w-(b-m)) = 2*m := by
   grind
 
+/-- In a split the two assignments interfere. Either joint arrival ends the trial. -/
+theorem split_balance (p x y : F) :
+    ((1-p)*x-p*y)^2 + ((1-p)*y-p*x)^2 + 2*p*(1-p)*(x+y)^2 = x^2 + y^2 := by
+  grind
+
+/-- Two moving clock cosines fix the intercept at the alternating pitch. -/
+theorem layer_intercept (x y b p : F)
+    (one : x = 1-2*b^2-p) (two : 2*y = 2-4*b^2-p) :
+    2*y-x = 1-2*b^2 ∧ 2*(y-x) = p := by
+  constructor
+  · rw [one, two]
+    grind
+  · grind
+
+/-- Eliminate both signed amplitudes from the quadrature and in-phase counts. -/
+theorem weak_arrival (p b c x y z r : F)
+    (plus : x = p*(c+b)^2) (minus : y = p*(c-b)^2)
+    (bright : z = 2*p*c^2) (dark : r = 2*p*b^2) :
+    (x-y)^2 = 4*z*r ∧ x+y = z+r := by
+  rw [plus, minus, bright, dark]
+  constructor <;> grind
+
 end ReciprocalSeam.FilledArms

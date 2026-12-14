@@ -17,6 +17,16 @@ undetermined. No electron mass or OpenWave grade follows.
 [Construction and derivation](MODEL.md) · [Detector](compare.py) ·
 [Reader](meter.py) · [Store](reservoir.py) · [Scalar identities](Reading.lean)
 
+### What survives the ordinary v4 schedule?
+
+The [source and separation test](PREPARATION.md) produce both field
+orientations from zero link readings and prepare the signed order with
+about one success in 120 attempts. Independent tracks reproduce the
+simultaneous release on that order. On the [disjoint release](CLOCK.md)
+two arrival tests agree on a phase gap of .0250086. The work difference
+is .0196410. The comparison rules out treating this phase gap as the
+energy paid by the holders.
+
 ## What do the holders compare?
 
 A comprises holders 0 through 4 and B comprises 5 through 9. They count
@@ -132,5 +142,6 @@ calculation of the store transition.
 
     m=model.candidate_laws.reciprocal_seam_v4.research.filled_arms
     python -B -W error -m "$m"
+    python -B -W error -m "$m.screen"
     python -B -W error -m pytest -q -p no:cacheprovider -o consider_namespace_packages=true --pyargs "$m"
     lean -DwarningAsError=true model/candidate_laws/reciprocal_seam_v4/research/filled_arms/Reading.lean

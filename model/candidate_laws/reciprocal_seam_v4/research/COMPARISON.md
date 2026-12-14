@@ -2,6 +2,12 @@
 
 **[Reciprocal Seam (v3)](../../reciprocal_seam/README.md) is the active reference. [Reciprocal Seam v4](../README.md) is the lead research candidate.** Each experiment below names its own preparation and operation. The [registered v4 exchange](../SPEC.md) and reference data are unchanged.
 
+**[Does a phase gap measure work on the disjoint schedule?](filled_arms/CLOCK.md)**
+Five independent tracks give a gap of .0250086 from two arrival tests.
+The first two live work comparisons give .0196410. A
+[load detector](filled_arms/PREPARATION.md) selects the exchange sign
+with about one success in 120 attempts.
+
 **[Can motion predict the work of making a pair?](filled_arms/README.md)**
 On two occupied arms the end charges, clock and store agree on one
 gap. Five parallel electric records and an alternating superposition of
