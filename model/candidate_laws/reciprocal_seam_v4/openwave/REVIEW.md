@@ -2,6 +2,8 @@
 
 14 December 2026 · [Rule](../SPEC.md) · [Local scorecard](../SCORECARD.md) · [OpenWave tests](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L114-L128) · [Assessment rules](../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#readings-routes-and-theorem-led-rows)
 
+**[Catalogue clocks](row_26/gravity_index.md)** give conditional limits on mass length. [Occupancy](row_26/catalogue_volume.md) distinguishes an added neutral upper, and a [two-way response](row_27/catalogue_echo.md) changes strength with the gate. No test establishes that the upper caused an exterior pull or changed a light signal. Rows 26 and 27 remain Open.
+
 **[The first signal between three observers](row_26/prompt_balance.md)** supplies an entropy bound with one calibration. Its geometric reading would predict a longer return on one specified comparison. [Five counts on each trial](row_27/return_time.md) leave the physical delay unresolved. [Weighing an excitation against a blank](row_26/weigh.md) needs an independently established exterior. Rows 26 and 27 remain Open. The [cost of recording a split](row_13/modular_split.md) and [gain dependence on the detector](threshold_readout/modular_current.md) leave the particle assessments unchanged.
 
 **[Seven receivers](row_27/threshold_clock.md)** predict a held comparison and constrain the time assigned to one remote interval. The [static volume instrument](row_26/volume_mass.md) requires two independent surveys. The [booked controls](row_26/inherited.md) reproduce the parent readings. Rows 26 and 27 remain Open. [Collective transfer](row_13/last_price.md) and [crossing calibration](threshold_readout/matched_return.md) retain their earlier grades.

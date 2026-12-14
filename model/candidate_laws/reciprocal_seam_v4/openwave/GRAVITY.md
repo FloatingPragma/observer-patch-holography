@@ -2,6 +2,12 @@
 
 **The first question is whether different observers can assemble one geometry from the reports they share.** A field comparison can help identify the source. Gravity is inferred from how the same observers compare clocks, distances, volumes, free releases and directions of light. Give each observer their own ordered history. On an overlap, match the events and require agreement after the stated change of coordinates and units. A shared history has branching causal order. It need not put all reports in one sequence.
 
+## How heavy could a catalogue entry be?
+
+[Every catalogue address](row_26/gravity_index.md) now has a lookup for the measured central receipt and conditional limits for an isolated static source at that home. Of 11,435,610 footprints, 11,151,231 have dates usable with the exterior-neighbour assumption. [A four-observer control](row_26/catalogue_clock.md#how-close-a-nonzero-source-can-come) fits both zero mass and more than 99.6% of one ceiling. The clocks constrain possible interpretations without weighing a particle.
+
+On [all twelve release settings](row_26/catalogue_volume.md) adding an upper changes local occupancy entropy while the charge and electric observations at that stop agree. A [six-count reply](row_27/catalogue_echo.md) resolves the effect of leaving a record. Both gate settings have the same response time despite different duration costs. Identifying an independent geometric response to the same addition remains the priority.
+
 ## The shortest current test
 
 **Can the observers measure something that plays the role of boundary area?** On a prepared Level 1 path, 0 and 12 each send a colour tag through 16. Compare how often the other end reports a match on first arrival with how often it matches a blank. The more reliably the signal gets through, the smaller the proposed boundary. This is a hypothesis that can be tested.

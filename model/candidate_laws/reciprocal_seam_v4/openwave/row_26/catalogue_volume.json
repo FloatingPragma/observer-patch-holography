@@ -1,0 +1,288 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r13952",
+  "sha256": {
+    "slice202/receipts/level202-r13952/manifest.json": "da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07",
+    "slice202/long_13952.json": "3b9f6b78abb80d0eb0d364e60d69673ba41d49c9c839cb3e36a2fa37007496f1",
+    "rest_reference/eligible.json": "47e2ad1880d9ad02844b761a89a9951e41159c99b4591e516d841ede081353a9",
+    "rest_reference/neutral_order.json": "e6c068b2a9dac9acb1928333384fbbd0ac6d8904843d7a49b3f4e16e6f4df9a0"
+  },
+  "unit": 1000000000,
+  "inventory_A_at_2": [
+    "lower",
+    "upper",
+    "vacancy"
+  ],
+  "gain_unit": "nats",
+  "issuers_earlier_equal": 164592,
+  "later_increase": 102962,
+  "later_decrease": 61630,
+  "panels": {
+    "panel_00": {
+      "owners_A_H_B": [
+        1358958105,
+        1358958110,
+        1358958107
+      ],
+      "issuers": 20758,
+      "field": 0,
+      "loaded": [
+        250302015,
+        499848947,
+        249849038
+      ],
+      "blank": [
+        250302015,
+        0,
+        749697985
+      ],
+      "gain": 477158523,
+      "later_count": 3,
+      "later_lower_shift": 44289680
+    },
+    "panel_01": {
+      "owners_A_H_B": [
+        1358958105,
+        1358958110,
+        1358958107
+      ],
+      "issuers": 20758,
+      "field": -1,
+      "loaded": [
+        250167749,
+        499849028,
+        249983223
+      ],
+      "blank": [
+        250167749,
+        0,
+        749832251
+      ],
+      "gain": 477305976,
+      "later_count": 3,
+      "later_lower_shift": 12939922
+    },
+    "panel_02": {
+      "owners_A_H_B": [
+        1358955817,
+        1358956006,
+        1358955819
+      ],
+      "issuers": 20656,
+      "field": 0,
+      "loaded": [
+        499698076,
+        250150962,
+        250150962
+      ],
+      "blank": [
+        499698076,
+        0,
+        500301924
+      ],
+      "gain": 346782868,
+      "later_count": 4,
+      "later_lower_shift": 44289680
+    },
+    "panel_03": {
+      "owners_A_H_B": [
+        1358955817,
+        1358956006,
+        1358955819
+      ],
+      "issuers": 20656,
+      "field": -1,
+      "loaded": [
+        499698076,
+        250150962,
+        250150962
+      ],
+      "blank": [
+        499698076,
+        0,
+        500301924
+      ],
+      "gain": 346782868,
+      "later_count": 4,
+      "later_lower_shift": 46142377
+    },
+    "panel_04": {
+      "owners_A_H_B": [
+        1358956292,
+        1358956336,
+        1358956295
+      ],
+      "issuers": 30909,
+      "field": 0,
+      "loaded": [
+        249999909,
+        250150962,
+        499849129
+      ],
+      "blank": [
+        249999909,
+        0,
+        750000091
+      ],
+      "gain": 477490234,
+      "later_count": 3,
+      "later_lower_shift": 44289680
+    },
+    "panel_05": {
+      "owners_A_H_B": [
+        1358956292,
+        1358956336,
+        1358956295
+      ],
+      "issuers": 30909,
+      "field": -1,
+      "loaded": [
+        249865805,
+        250150962,
+        499983233
+      ],
+      "blank": [
+        249865805,
+        0,
+        750134195
+      ],
+      "gain": 477544643,
+      "later_count": 3,
+      "later_lower_shift": 46142377
+    },
+    "panel_06": {
+      "owners_A_H_B": [
+        1358954856,
+        1358954868,
+        1358954859
+      ],
+      "issuers": 30639,
+      "field": 0,
+      "loaded": [
+        250302015,
+        249849038,
+        499848947
+      ],
+      "blank": [
+        250302015,
+        0,
+        749697985
+      ],
+      "gain": 477158523,
+      "later_count": 3,
+      "later_lower_shift": 49878401
+    },
+    "panel_07": {
+      "owners_A_H_B": [
+        1358954856,
+        1358954868,
+        1358954859
+      ],
+      "issuers": 30639,
+      "field": -1,
+      "loaded": [
+        250167749,
+        249849038,
+        499983213
+      ],
+      "blank": [
+        250167749,
+        0,
+        749832251
+      ],
+      "gain": 477212944,
+      "later_count": 3,
+      "later_lower_shift": 48005861
+    },
+    "panel_08": {
+      "owners_A_H_B": [
+        1358977285,
+        1358977293,
+        1358977287
+      ],
+      "issuers": 30692,
+      "field": 0,
+      "loaded": [
+        249999909,
+        250150962,
+        499849129
+      ],
+      "blank": [
+        249999909,
+        0,
+        750000091
+      ],
+      "gain": 477490234,
+      "later_count": 3,
+      "later_lower_shift": -49878401
+    },
+    "panel_09": {
+      "owners_A_H_B": [
+        1358977285,
+        1358977293,
+        1358977287
+      ],
+      "issuers": 30692,
+      "field": -1,
+      "loaded": [
+        249865805,
+        250150962,
+        499983233
+      ],
+      "blank": [
+        249865805,
+        0,
+        750134195
+      ],
+      "gain": 477544643,
+      "later_count": 3,
+      "later_lower_shift": -48005861
+    },
+    "panel_10": {
+      "owners_A_H_B": [
+        1358955158,
+        1358955241,
+        1358955159
+      ],
+      "issuers": 30938,
+      "field": 0,
+      "loaded": [
+        250302015,
+        249849038,
+        499848947
+      ],
+      "blank": [
+        250302015,
+        0,
+        749697985
+      ],
+      "gain": 477158523,
+      "later_count": 3,
+      "later_lower_shift": -44289680
+    },
+    "panel_11": {
+      "owners_A_H_B": [
+        1358955158,
+        1358955241,
+        1358955159
+      ],
+      "issuers": 30938,
+      "field": -1,
+      "loaded": [
+        250167749,
+        249849038,
+        499983213
+      ],
+      "blank": [
+        250167749,
+        0,
+        749832251
+      ],
+      "gain": 477212944,
+      "later_count": 3,
+      "later_lower_shift": -46142377
+    }
+  },
+  "proper_volume": null,
+  "gravitational_mass": null
+}

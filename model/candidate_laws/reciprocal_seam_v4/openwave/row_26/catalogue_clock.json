@@ -1,0 +1,89 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "seed": 2026120202,
+  "manifest_sha256": "da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07",
+  "journal_sha256": "1149c7e00e865daa0860f4cf26e9dc2edfe14a392c60ebd287142cba84d4be6a",
+  "index_sha256": "f03216855d00dced0e2d637e95d991e4eb291bc70132589d116fdcbc8f301eef",
+  "seven_history_panel_sha256": "a5e86b452c1ed78188ec8dc4837a34b5af91ecea6ae314af08c95a1dd912fe18",
+  "observer_0": 1597151118,
+  "horizon": 13952,
+  "issuers": 164592,
+  "unheard": 4035,
+  "last_only": 23,
+  "conditional": 160534,
+  "conditional_below_central_light_ticks": {
+    "0.0001": 12928,
+    "0.001": 138431,
+    "0.01": 158262,
+    "0.1": 160292
+  },
+  "examples": [
+    {
+      "group": "release/0",
+      "entry": 4967,
+      "owners": [
+        1442341204,
+        1442341236,
+        1442341207
+      ],
+      "arrivals": [
+        6785,
+        6784,
+        6786
+      ],
+      "J": 7167,
+      "open_bounds": {
+        "lapse_upper": "7168/7167",
+        "optical_distance_lower": "6784",
+        "compactness_upper": "151951/544398153",
+        "mass_length_upper": "151951/1088796306"
+      }
+    },
+    {
+      "group": "release/0",
+      "entry": 14437,
+      "owners": [
+        1597154774,
+        1597154780,
+        1597154775
+      ],
+      "arrivals": [
+        123,
+        124,
+        122
+      ],
+      "J": 13829,
+      "open_bounds": {
+        "lapse_upper": "13830/13829",
+        "optical_distance_lower": "122",
+        "compactness_upper": "1687199/11570088166",
+        "mass_length_upper": "1687199/23140176332"
+      }
+    },
+    {
+      "group": "release/2",
+      "entry": 18373,
+      "owners": [
+        1565594273,
+        1565594284,
+        1565594275
+      ],
+      "arrivals": [
+        3728,
+        3727,
+        3729
+      ],
+      "J": 10224,
+      "open_bounds": {
+        "lapse_upper": "10225/10224",
+        "optical_distance_lower": "3727",
+        "compactness_upper": "76213423/389479425552",
+        "mass_length_upper": "76213423/778958851104"
+      }
+    }
+  ],
+  "panel_four_events": 44670,
+  "scope": "Separate hypothetical static central sources at issuers, one neighbour at or outside the rim. Total mass length only. No identification with a later release.",
+  "measured_mass": null,
+  "rest_energy": null
+}

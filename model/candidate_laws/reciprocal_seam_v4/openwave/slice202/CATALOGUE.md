@@ -1,5 +1,7 @@
 # Which entries can the observers follow?
 
+**[Check the gravity comparison for any address](../row_26/gravity_index.md).** Observer 0's primary receipt dates give conditional upper limits on an assumed static source at the anchor. [Two geometries](../row_26/catalogue_clock.md#how-close-a-nonzero-source-can-come) can reproduce the same recorded order with different masses. [Adding a neutral occupant](../row_26/catalogue_volume.md) and [timing a reply](../row_27/catalogue_echo.md) test all twelve prepared release settings. No gravitational mass has been assigned.
+
 **[Look up the twelve release panels in the Collider](https://ldc.floatingpragma.ai/v4/catalogue.html#rest)** or open [one prepared triple](https://ldc.floatingpragma.ai/v4/catalogue.html?group=release%2F0&entry=4967#lookup). The conserved duration response and the return probabilities refer to the selected simulated comparison. A [separate test of two energy scales](../row_02/three_cells.md) shows why assigning a rest mass to these entries would be premature.
 
 **[Find the energy comparison for any v4 entry](../rest_reference/energy_index.md)**. Each complete footprint now has the sharp outcomes of its members. Each prepared release has its original arrival records and two conditional launch bounds. The [paired scan](../rest_reference/contact_refine.md) also finds 14,376,321 quiet contacts where exchanging loads can be read even though both homes remain neutral. These predictions require fresh copies. The archive does not give a rest energy.
