@@ -10,6 +10,11 @@ to the name electron.
 
 [Preparations](modes.py) · [Registered flight](guide.py) · [Terminal experiment](weigh.py) · [Reader](meter.py) · [Readings](weigh.json) · [Independent replay](test_weigh.py) · [Algebra](Reading.lean)
 
+**[Turn the doublet with and without the donor](donor_turn.md).**
+Two orders give opposite signs on a transfer of the donor's
+neutral label. Releasing the donor along with the charge gives
+630 distinct frequencies at the same inventory.
+
 **[Weigh a charge against a moving neutral background](displacement.md).**
 On the lowest neutral doublet the donor's odd comparison succeeds
 with probability .26 inside the charged cell and .81 at the
@@ -550,6 +555,7 @@ python -B -W error -m "$p.companion"
 python -B -W error -m "$p.level_202"
 python -B -W error -m "$p.return_sign"
 python -B -W error -m "$p.displacement"
+python -B -W error -m "$p.donor_turn"
 python -B -W error -m "$p.duration"
 python -B -W error -m "$p.singlet"
 python -B -W error -m "$p.transfer_clock"

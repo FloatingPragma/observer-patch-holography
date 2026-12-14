@@ -191,4 +191,26 @@ theorem fixed_charge_even (c d l u : Nat) (target : Int)
   unfold thirds at *
   omega
 
+/-- With 2r neutral labels including the donor, there are r two-step
+    returns and (r-1)^2 equal pairs on the arm. For spin j = h-1/2
+    the transposition sum is j(j+1)+(2r-1)(2r-5)/4. -/
+theorem donor_count (r h : F) :
+    (2*h-1)*(2*h+1) + (2*r-1)*(2*r-5) +
+      4*(r-(r-1)^2) = 4*h^2 := by
+  grind
+
+/-- Sum and difference at the two order ports, before normalization.
+    The unchanged path sum a commutes with the phase z. -/
+theorem donor_orders {R : Type} [Ring R] (a f z : R)
+    (even : a*z = z*a) (odd : f*z = -(z*f)) :
+    ((a+f)*z + z*(a+f) = a*z + a*z) ∧
+    ((a+f)*z - z*(a+f) = f*z + f*z) := by
+  rw [Semiring.right_distrib, Semiring.left_distrib, even, odd]
+  grind
+
+/-- Squared moduli in the leakage test for two unitary orders. -/
+theorem order_leakage (a b : F) :
+    (1-a)*(1-b) - a*b = 1-(a+b) := by
+  grind
+
 end ReciprocalSeam.ChargedPair

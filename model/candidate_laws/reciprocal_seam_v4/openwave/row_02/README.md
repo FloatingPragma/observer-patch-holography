@@ -1,5 +1,11 @@
 # Row 02 · What could an observer use as a rest energy?
 
+**[Can observers turn both directions at fixed charge?](charged_pair/donor_turn.md)**
+Exchanging a neutral label with the donor permits a signed
+two-state comparison. With the donor isolated, the two weights
+of that doublet have different arm loads. Including the donor
+in the ordinary release separates all 630 lines.
+
 **[Where is the second quantum reading on the lowest charged doublet?](charged_pair/displacement.md)**
 On the Level 202 replica the fourth neutral in path order gives
 an odd answer on 81% of that line. Keeping the reader inside

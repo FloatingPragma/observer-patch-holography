@@ -8,6 +8,8 @@ on this line. Looking one step toward the middle gives 52%. The
 fourth neutral in path order gives 81% overall and over 75%
 at each charge position. The middle of this guide predicts where
 to read that label better than the cell reporting charge.
+The [two-order test](donor_turn.md) measures which operation
+requires transferring a neutral label to the donor.
 
 [Two-sign experiment](displacement.py) · [Probabilities](displacement.json) ·
 [All stationary alternatives](displacement_scan.py) ·
