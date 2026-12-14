@@ -45,11 +45,11 @@ def launch(row):
     return send_line.age(a, np.outer(v, v.conj()))
 
 
-def turn(f, j, neutral):
-    """Exponentiate disjoint two-order orbits. This link pays on every visit."""
+def turn(f, j, neutral, index=INDEX):
+    """Two-order orbits in word order. Upper addresses beyond the arm stay parked."""
     _, fields = m.preparation(f, -3-f)
     columns = []
-    for i, u in WORDS:
+    for i, u in index:
         def label(k):
             return 5 if i == k else 4 if k in u else 0
 
@@ -58,7 +58,7 @@ def turn(f, j, neutral):
 
         e = fields[1+i][8+j]
         t = m.swap_term(label(j), label(j+1), e)
-        dest = INDEX[(flip(i), tuple(sorted(map(flip, u))))]
+        dest = index[(flip(i), tuple(sorted(map(flip, u))))]
         assert t.flux == fields[1+flip(i)][8+j]
         rate = m.RATE if neutral or i != flip(i) else 0.
         d = (t.flux**2-e**2)/(2*m.PHASE_DENOMINATOR)

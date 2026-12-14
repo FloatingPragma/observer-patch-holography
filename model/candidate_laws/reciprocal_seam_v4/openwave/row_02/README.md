@@ -1,5 +1,11 @@
 # Row 02 · What could an observer use as a rest energy?
 
+**[Weigh the charge with its neutral companion](charged_pair/companion.md).**
+The two labels from one repair give the original held price.
+A second quantum reading can reach the far cell even when the
+charge is absent. Its high recovery rate on charge arrivals
+excludes the lowest stationary line on this guide.
+
 **[Can sphere scaling explain the two readings?](charged_pair/round_trip.md)**
 On Level 4 a round trip rules out equating the held shift with
 the rest energy under one causal speed and translation ruler.

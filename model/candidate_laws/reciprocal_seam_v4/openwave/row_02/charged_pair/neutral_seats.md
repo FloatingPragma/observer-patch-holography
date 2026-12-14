@@ -153,7 +153,7 @@ charge history and the table loses its separation. The
 
 The result concerns this held line, a fixed inventory and a
 code carried by upper and vacancy positions on this path.
-Coherence between different inventories, extra references,
-a different charged bound state and spin-dependent motion
-remain distinct possibilities. A calibrated spatial rotation
-and a free electron rest energy remain open.
+An [isolated reference](companion.md) permits a coherent comparison
+between different arm inventories at fixed total stock. The
+charge-only bound above imposes no spatial spin interpretation
+or free electron rest energy on that comparison.

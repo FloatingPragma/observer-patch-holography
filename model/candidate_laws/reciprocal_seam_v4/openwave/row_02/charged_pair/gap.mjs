@@ -63,7 +63,8 @@ function check(actual,receipt) {
   actual.forEach((v,i)=>check(v,receipt[i]));
 }
 const inside = (x,[lo,hi]) => assert.ok(lo<=x && x<=hi, x+' outside '+[lo,hi]);
-const label = (word,j) => (word>>j & 1)*5;
+// Low 16 bits place lowers. High 16 bits place neutral uppers.
+const label = (word,j) => (word>>>j & 1)*5+(word>>>(16+j) & 1)*4;
 const electricPrice = fields => fields.reduce((s,e)=>s+e*e,0)/108;
 
 // Delete the guide edges. Route each local deficit separately to the root
@@ -133,7 +134,9 @@ function apparatus(base,initial=packed) {
       assert.equal(k.electric_term_count(1,x,y),1);
       const [a,b,t,,,delta] = column(1,x,y);
       assert.deepEqual([a,b,t],[y,x,2]);
-      const dest = x===y ? bits : bits^(3<<j);
+      let dest = bits;
+      if ((x===5)!==(y===5)) dest ^= 3<<j;
+      if ((x===4)!==(y===4)) dest ^= 3<<(16+j);
       const after = fields.slice();
       after[j] += delta;
       assert.deepEqual(after,word(dest).fields);
@@ -573,4 +576,69 @@ for (const [i,row] of send.panels.entries()) {
 }
 assert.equal(comparisons,4328+4*3*2*3);
 console.log('Outward signal and return to 1950 verified');
+// Include the neutral upper at 1948. Its occupation follows by conservation.
+// Read its sign with the neutral end at the receiver after the charge question.
+const tag = JSON.parse(readFileSync(new URL('companion.json', import.meta.url)));
+assert.equal(tag.launch_sha256,
+  digest(readFileSync(new URL('send_line.json', import.meta.url),'utf8').replaceAll('\r\n','\n')));
+assert.equal(tag.reference,donor);
+assert.deepEqual(tag.receiver,path.slice(-2));
+assert.deepEqual(tag.stops,[3,6,8,25,27]);
+for (const [i,row] of send.panels.entries()) {
+  const panel = tag.panels[i];
+  assert.equal(panel.field,row.field);
+  const {visit} = apparatus(path.slice(1).map((_,j)=>j%2 ? -3-row.field : row.field));
+  const recipe = row.waits.flatMap(n=>[true,...Array(n).fill(false)]);
+  const reverse = recipe.slice().reverse();
+  for (const trial of panel.trials) {
+    const n = trial.uppers;
+    const patterns = n===1 ? [[0,0,0,1]] :
+      [[0,1,2,1],[1,2,0,1],[2,0,1,1],[1,0,2,-1],[0,2,1,-1],[2,1,0,-1]];
+    let cell = new Map();
+    for (const [a,b,c,sign] of patterns) for (const side of n===1 ? [1] : [1,2]) {
+      const pair = [0,side,3];
+      const tail = (pair[a]<<26)|(pair[b]<<28)|(pair[c]<<30);
+      const word = tail|127|(1<<(8+row.lower_start));
+      const amp = sign/Math.sqrt(n===1 ? 2 : 24);
+      cell.set(word,[amp,0]);
+      cell.set(word|(1<<(25-row.lower_start)),[-amp,0]);
+    }
+    for (const active of recipe) cell = visit(cell,active ? [8] : []);
+    const records = tag.stops.map(()=>[0,0,0,0]);
+    function sign(v,j) {
+      let total = 0, minus = 0;
+      for (const [bits,z] of v) {
+        total += prob(z);
+        let ref = n;
+        for (let k=8;k<16;k++) if (label(bits,k)===4) ref--;
+        assert.ok(ref===0 || ref===1);
+        assert.notEqual(label(bits,j),5);
+        if (ref===1 && label(bits,j)===0) {
+          const other = v.get(bits^(1<<(16+j)))??[0,0];
+          minus += prob(add(z,mul(other,[-1,0])))/2;
+        }
+      }
+      return [total,minus];
+    }
+    for (const weight of [1,3,6,10,12,12,10,6,3,1]) {
+      let v = cell;
+      for (let t=1;t<=tag.stops.at(-1);t++) {
+        v = visit(visit(v,[8,10,12,14]),[9,11,13]);
+        const stop = tag.stops.indexOf(t);
+        if (stop===-1) continue;
+        const here = new Map(), away = new Map();
+        for (const [bits,z] of v) (bits & (3<<14) ? here : away).set(bits,z);
+        let w = here;
+        for (const active of reverse) w = visit(w,active ? [14] : []);
+        const hit = new Map([...w].filter(([bits])=>label(bits,14+row.lower_start)===5));
+        const values = [...sign(hit,15-row.lower_start),...sign(away,15)];
+        values.forEach((value,k)=>{ records[stop][k]+=weight*value/64; });
+      }
+      cell = visit(cell,[8]);
+    }
+    check(records,trial.records);
+  }
+}
+assert.equal(comparisons,4400+4*2*5*4);
+console.log('Reference signs on arrivals and misses verified');
 console.log(comparisons,'probability comparisons, maximum absolute difference',worst);

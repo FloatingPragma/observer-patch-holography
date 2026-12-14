@@ -10,6 +10,11 @@ to the name electron.
 
 [Preparations](modes.py) · [Registered flight](guide.py) · [Terminal experiment](weigh.py) · [Reader](meter.py) · [Readings](weigh.json) · [Independent replay](test_weigh.py) · [Algebra](Reading.lean)
 
+**[Read a second label with the charge](companion.md).** The upper
+from the repair lets a distant observer recover a quantum signal
+both with the lower and on separate trials without it. The same
+held price allows opposite responses to a second sweep after a push.
+
 **[Time a charge signal in both directions](round_trip.md).**
 At 1950 the local clock shift and slow recoil fail a common
 rest-energy test even if the units depend on sphere level.
@@ -526,6 +531,7 @@ python -B -W error -m "$p.source_push"
 python -B -W error -m "$p.send_line"
 python -B -W error -m "$p.round_trip"
 python -B -W error -m "$p.neutral_seats"
+python -B -W error -m "$p.companion"
 python -B -W error -m "$p.duration"
 python -B -W error -m "$p.singlet"
 python -B -W error -m "$p.transfer_clock"
