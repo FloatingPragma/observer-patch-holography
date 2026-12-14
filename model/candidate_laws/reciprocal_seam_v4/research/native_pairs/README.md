@@ -16,6 +16,13 @@ six v4 work units. One visit advances the rest phase once and
 requires several bookings. The [count and clock rules](MOTION.md)
 give the coverage and timing assumptions.
 
+**When A moves the same lower to B's differently biased contact,**
+the change in endpoint work equals the change in electric work.
+The [transfer test](TRANSFER.md) predicts B's tip readings in both
+directions. The received lower carries at least .000421 phase units
+above a fresh preparation at B in the two crossed comparisons.
+A common cost on all seats including storage is invisible here.
+
 **Inertia distinguishes this sequence from a continuous release.**
 The neutral launch moves one receiver per visit. In those units
 the inverse curvature of the moving line is tan m for rest angle m.

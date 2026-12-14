@@ -4,7 +4,41 @@ import numpy as np
 import pytest
 
 from ... import cell
-from . import cable, frequency, routing, spin, visit
+from . import cable, clocks, frequency, routing, spin, transfer, visit
+
+
+def test_same_charge_different_contact():
+    clock = clocks.sample()
+    result = transfer.sample(clock)
+    assert len(result["rows"]) == 4
+    for pair in result["rows"]:
+        a, b = pair["prediction"], pair["observed"]
+        f, h = a["source"], a["destination"]
+        assert b["flux"][-1] == [[f, 2, 1, h], [f, 2, 1, h+3]]
+        assert b["before"]["exchange"] == pytest.approx(b["after"]["exchange"], abs=1e-14)
+        lo, hi = b["switch_interval"]
+        assert lo <= b["switch"] <= hi
+        x, start = visit.prepare(f)
+        _, end = visit.prepare(h)
+        m, u, _ = cable.block(5, h, 1, 1)
+        energy = np.vdot(x, m @ x).real
+        assert abs(energy-start["energy"]-b["switch"]) < 1e-12
+        assert b["excess"][0] <= energy-end["energy"] <= b["excess"][1]
+        for target, row in zip(a["rows"], b["rows"], strict=True):
+            low, high = row["interval"]
+            p, e = target["tip"], target["error"]
+            assert low < p-e <= row["tip"] <= p+e < high
+            standalone = np.linalg.matrix_power(u, row["wait"]) @ x
+            assert abs(abs(standalone[1])**2-row["tip"]) < 1e-12
+            if row["wait"] == 2:
+                assert not low <= row["dephased"] <= high
+                if f != h:
+                    assert b["excess"][0] > .0004
+                    for other in (a["frozen"], a["reset"]):
+                        assert other+e < low or other-e > high
+                else:
+                    assert b["switch"] == 0
+                    assert low < a["frozen"] < high
 
 
 @pytest.mark.parametrize("f", frequency.FIELDS)

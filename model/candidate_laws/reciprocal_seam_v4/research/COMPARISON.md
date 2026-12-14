@@ -7,7 +7,9 @@ Two cables and neutral comparisons preserve the five-input
 delivery and predict 96 local rates from motion. The work
 and phase readings agree. A finite impulse separates the
 discrete clock from continuous inertia. Short timing changes
-introduce competing low modes.
+introduce competing low modes. Moving the same lower between
+different biases [predicts the receiving tip](native_pairs/TRANSFER.md)
+and resolves excess work above a fresh launch at the destination.
 
 **[Does a push measure the price of a charged return?](opposed_tips/README.md)**
 Current and transfer readings predict the work of a second
