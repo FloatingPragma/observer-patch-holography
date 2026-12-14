@@ -1,5 +1,11 @@
 # Row 02 · What could an observer use as a rest energy?
 
+**[Where is the second quantum reading on the lowest charged doublet?](charged_pair/displacement.md)**
+On the Level 202 replica the fourth neutral in path order gives
+an odd answer on 81% of that line. Keeping the reader inside
+the charged cell gives 26%. The doublet concerns upper and
+vacancy labels. Its spatial rotation is undetermined.
+
 **[Do the received labels give the electron sign?](charged_pair/return_sign.md)**
 After flight between Level 202 observers, a two-charge return
 has a negative sign with the original reference. Substituting

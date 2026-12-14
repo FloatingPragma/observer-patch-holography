@@ -10,6 +10,12 @@ to the name electron.
 
 [Preparations](modes.py) · [Registered flight](guide.py) · [Terminal experiment](weigh.py) · [Reader](meter.py) · [Readings](weigh.json) · [Independent replay](test_weigh.py) · [Algebra](Reading.lean)
 
+**[Weigh a charge against a moving neutral background](displacement.md).**
+On the lowest neutral doublet the donor's odd comparison succeeds
+with probability .26 inside the charged cell and .81 at the
+fourth neutral seat. Of 280 stationary frequencies, 276 admit
+a pulse to a lower duration price on the eight-holder arm.
+
 **[Return the charge to a second opening](return_sign.md).**
 The sign in the two-charge comparison reverses when a vacancy
 replaces the parked reference or the weak centre acts on the
@@ -543,6 +549,7 @@ python -B -W error -m "$p.neutral_seats"
 python -B -W error -m "$p.companion"
 python -B -W error -m "$p.level_202"
 python -B -W error -m "$p.return_sign"
+python -B -W error -m "$p.displacement"
 python -B -W error -m "$p.duration"
 python -B -W error -m "$p.singlet"
 python -B -W error -m "$p.transfer_clock"
