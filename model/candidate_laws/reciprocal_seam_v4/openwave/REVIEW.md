@@ -4,6 +4,8 @@
 
 **OW-26 and OW-27 remain open.** A [conditional release, clock and bearing bound](row_26/local_pull.md) uses one proper-length survey. A [matched control](row_26/same_interior.md) keeps every interior observation but gives no far pull. The [phase and direction comparison](row_27/marked_clock.md) measures a response to changing the propagation rule. Changing the source alone leaves these channels fixed.
 
+**The new interior test.** A [conditional stress bound](row_26/interior_stress.md) and [one path through the source](row_27/rim_chord.md) connect a change in entropy to a predicted bend and delay. A [two-station experiment](row_26/strength_sweep.md) separates two proposed mass calibrations. A [different radial ruler](row_27/harmonic_probe.md) fails its echo test on Level 3. For OW-13 a [second end reading](row_13/split_cost.md) puts a lower bound on the change in the stationary price of each lowest launch. Mechanical work remains uncalibrated.
+
 **Two clock controls.** [Different tick units](row_27/paired_lapse.md) can cancel in a comparison across preparations, while [allowing messages to wait](row_27/positive_order.md) keeps both flat and positive-mass geometries compatible with the seven Level 202 histories.
 
 **[What was tested](SHARED.md#what-does-each-test-establish).** Changing the launch correlation at fixed mean field energy tests an [entropy ceiling](row_26/two_ceilings.md). The shared [arrival marks](row_27/direct_marks.md) constrain propagation and [expansion](row_28/near_limit.md), with routing still possible. The [return comparison](row_13/low_return.md) bounds disturbance on both prepared lines. The [charge control](threshold_readout/fork_mixture.md) resolves a false change in transmission.

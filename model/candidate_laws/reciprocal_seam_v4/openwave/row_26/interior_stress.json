@@ -1,0 +1,79 @@
+{
+  "source": {
+    "release": "20261203-electric-seams-v1",
+    "seed": 2026120113,
+    "level": 1,
+    "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+    "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+    "enrolled": 105,
+    "central_gateways": [
+      16,
+      3,
+      4
+    ],
+    "home_loads_12_16_0": [
+      2,
+      1,
+      0
+    ],
+    "contacts": [
+      {
+        "edge": [
+          16,
+          12
+        ],
+        "priority": 6
+      },
+      {
+        "edge": [
+          0,
+          16
+        ],
+        "priority": 25
+      }
+    ]
+  },
+  "inputs": {
+    "finite_surplus.json": "34412db2003f21f3df88c86b7e1c38b719e25d2c5bd45f02d1d201f25e92ce48",
+    "flat_strength.json": "a680e0c922a076cbcd87a5264934f97b13046ad49c9c6f0a911d5a23104162d7",
+    "paired_lapse.json": "337a2a95ed6dcae2ba58e92e4e47ddf2e928cbadd15350ef28f86ed127e4cf93"
+  },
+  "mixture": 0.01,
+  "entropy_gain_lower": 0.0008997827502455577,
+  "assumed_net_after_ceiling_errors": 0.00089,
+  "clock_excess_cap": 3.353e-08,
+  "minimum_flat_area_for_no_tension": 13271.696987772144,
+  "conditional": [
+    {
+      "flat_area_cap": 0.614,
+      "volume_excess_lower": 0.0021742671009771985,
+      "signed_radial_tension_lower": 0.0007247221703257329,
+      "positive_anisotropy_lower_if_y_above_097": 0.0017047276679891866
+    },
+    {
+      "flat_area_cap": 1.0,
+      "volume_excess_lower": 0.001335,
+      "signed_radial_tension_lower": 0.00044496647,
+      "positive_anisotropy_lower_if_y_above_097": 0.0010466723439625763
+    },
+    {
+      "flat_area_cap": 20.0,
+      "volume_excess_lower": 6.675e-05,
+      "signed_radial_tension_lower": 2.221647e-05,
+      "positive_anisotropy_lower_if_y_above_097": 5.225868980526613e-05
+    }
+  ],
+  "synthetic": {
+    "a": 0.005240348708967733,
+    "b": 0.004495006339739447,
+    "power": 67108865,
+    "GM_over_R": 0.00973535504870718,
+    "volume_excess": 0.0022571705651690537,
+    "J": 0.00978474743332171,
+    "relative_lapse_excess": 1.479487623314832e-10,
+    "drift_in_counts": 0.07942938696217464,
+    "scaled_inward_release_at_twice_radius_if_vacuum": 0.002433838762176795
+  },
+  "measured_stress": null,
+  "measured_mass": null
+}

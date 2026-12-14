@@ -12,6 +12,8 @@
 
 **Connecting 2a and 2b.** The [regional entropy test](row_26/area_reversal.md) predicts a sign change in the required area response under stationarity. To establish the premise on these observers, identify the proper volumes independently and test the calibrated area response or prove it from other measured records. Keep all three [questions](../../../../docs/INTERPRETATION_AND_TERMS.md#what-an-experiment-tests) separate from whether a result came from the archive, a new trial or a proof.
 
+**A practical distinction.** The [18-count replay](row_26/strength_sweep.md#two-signals-at-full-strength) on 0–16–12 compares a prepared signal at the centre and rim under the proposed geometry. A comparison of two exterior clocks has different station roles. In the [interior experiment](row_27/rim_chord.md), the same rim clock would time a returned signal, while a second rim station would identify its bearing. These placements must be established in the shared reconstruction.
+
 ## Other shared comparisons
 
 **[What has to agree between observers?](GRAVITY.md#when-is-the-shared-history-enough)** Four local clock records test direct travel without needing a sky map. [Three colour measurements](row_26/area_ratio.md) remove an unknown common area zero from a test of the boundary response. On a different guide the [electric reading](row_26/odd_blank.md) detects active work hidden from the sign of a contact. A regional stress measurement needs additional spatial and conservation checks.

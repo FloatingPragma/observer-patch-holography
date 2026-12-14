@@ -4,6 +4,16 @@
 
 **The observer measurement and objective reality are two different claims.** The [field probes at 73](row_27/marked_clock.md) resolve both the direction of arrival and the launch correlation. The observers can agree on those events. A gravitational claim concerns the geometry they reconstruct together. The same source must predict a free release, a clock interval and a bearing there.
 
+## Can one comparison test the source and the geometry?
+
+**OW-27 can be tested inside the proposed source.** Imagine a rim observer timing a tagged signal sent across the ball and reflected back. A second observer marks the direction where it arrives. [One path through the ball](row_27/rim_chord.md) would give both a delay and a bend, conditional on an independently calibrated volume excess, a range for interior clock rates and radial order. The two endpoint rates alone allow a counterexample to that range. The [same interior test](row_26/interior_stress.md) requires radial tension under the stated area and clock assumptions. A static example satisfies the timing bound with positive mass.
+
+**OW-26 needs an independent strength.** Two interpretations of the [same source at full strength](row_26/strength_sweep.md) predict at least 20 versus at most 19 received ticks for signals emitted 18 apart by an exterior station. This comparison tolerates 1% placement error with the stated delay and gain bounds. The existing centre and rim give 18. They cannot also stand for the two exterior stations. Even a successful exterior comparison would still require independent justification of the strength and radial field equations.
+
+**A direct calibration attempt fails.** On the separate Level 3 preparation, [observer 84](row_27/harmonic_probe.md) detects both returns in four counts. One proposed radial interpretation of the free action would need over 5.42 counts. This excludes using that conversion to supply a missing optical distance.
+
+## The exterior test
+
 **The shortest conditional route to OW-26 and OW-27.** A [radial length and two integrated curvature bounds](row_26/local_pull.md) would force pointwise inward acceleration within .737% of GM/r², a clock ratio above 1.00217 and a bend above .00201 radians on the stated example. [One echo](row_26/one_echo.md) can replace some assumptions for a weaker conclusion about average releases. [The finite proof](row_26/rigidity.md) covers sampled stations. [A control with identical interior](row_26/same_interior.md) loses the pull farther out. These geometric records and the independent normalization of the source remain open. Neither row is demonstrated.
 
 **Two clock comparisons test the interpretation.** [A pair of tags](row_27/paired_lapse.md) separated by 536,870,912 counts on the Level 1 path tests a change in lapse without equating the two observers’ clock units. It excludes one narrow static profile under the latency and calibration assumptions. In the independent [seven Level 202 histories](row_27/positive_order.md), even allowing arbitrary message waits, two neighbouring clocks must agree within .02% under the stationary calibration. Both zero mass and a positive mass near the conditional ceiling fit those dependencies.

@@ -1,0 +1,71 @@
+{
+  "source": {
+    "release": "20261203-electric-seams-v1",
+    "seed": 2026120113,
+    "level": 1,
+    "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+    "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+    "enrolled": 105,
+    "central_gateways": [
+      16,
+      3,
+      4
+    ],
+    "home_loads_12_16_0": [
+      2,
+      1,
+      0
+    ],
+    "contacts": [
+      {
+        "edge": [
+          16,
+          12
+        ],
+        "priority": 6
+      },
+      {
+        "edge": [
+          0,
+          16
+        ],
+        "priority": 25
+      }
+    ]
+  },
+  "inputs": {
+    "interior_stress.json": "b5d9a9bc07be75d3c3f90b550ffe8af8d1eac5353b0025bebe9f2ac61af0e2a0"
+  },
+  "launch_sine": 0.75,
+  "conditional": [
+    {
+      "flat_area_cap": 0.614,
+      "bend_lower_rad": 0.0004269386197068404,
+      "one_way_delay_over_R_lower": 0.0005174675725418856
+    },
+    {
+      "flat_area_cap": 1.0,
+      "bend_lower_rad": 6.14203125e-05,
+      "one_way_delay_over_R_lower": 0.00031772200920678105
+    },
+    {
+      "flat_area_cap": 20.0,
+      "bend_lower_rad": -0.000490928984375,
+      "one_way_delay_over_R_lower": 1.5878519327593247e-05
+    }
+  ],
+  "flat_control": {
+    "angular_sweep": 1.4454684956268313,
+    "bend": 0.0,
+    "time_over_R": 1.3228756555322956,
+    "delay_over_R": 2.220446049250313e-16
+  },
+  "tension_control": {
+    "angular_sweep": 1.4491674456207926,
+    "bend": 0.0036989499939612536,
+    "time_over_R": 1.32648866225789,
+    "delay_over_R": 0.0008410582973350511
+  },
+  "measured_delay": null,
+  "measured_bend": null
+}
