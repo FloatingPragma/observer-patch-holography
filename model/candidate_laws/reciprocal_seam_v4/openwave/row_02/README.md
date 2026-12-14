@@ -1,5 +1,10 @@
 # Row 02 · What could an observer use as a rest energy?
 
+**[Two negative arrivals on one guide](charged_pair/two_lowers.md)**
+give twice the measured single-contact stabilization energy on
+matched preparations. A donor moved through the first cell changes
+that result. The 511 keV scale is supplied.
+
 **[Single-arm weighing](charged_pair/single_end.md)** uses the
 two exchange signs to price a lower against two sharp waits.
 Its price predicts an independent inertia reading. The detector

@@ -68,7 +68,7 @@ const electricPrice = fields => fields.reduce((s,e)=>s+e*e,0)/108;
 
 // Delete the guide edges. Route each local deficit separately to the root
 // of the exterior breadth-first tree. Positive writes point from child to parent.
-function prepare(base,strict) {
+function prepare(base,strict,initial=packed) {
   const parent = new Map([[path[0],null]]), held = new Map();
   for (const [a] of parent) for (const b of [...peers[a].keys()].sort((x,y)=>x-y)) {
     const j = path.indexOf(a);
@@ -80,7 +80,7 @@ function prepare(base,strict) {
   assert.ok(!held.has(donor));
   const demand = new Int32Array(peers.length);
   for (const [a,t] of held) demand[a] = charge(t);
-  path.forEach((a,i)=>{ demand[a] = charge(label(packed,i))+(base[i-1]??0)-(base[i]??0); });
+  path.forEach((a,i)=>{ demand[a] = charge(label(initial,i))+(base[i-1]??0)-(base[i]??0); });
   const out = new Int32Array(peers.length);
   for (const [site,q] of demand.entries()) if (q) {
     assert.ok(parent.has(site));
@@ -112,16 +112,16 @@ function prepare(base,strict) {
 
 // A sparse map holds amplitudes of actual 16-bit charge placements. Applying
 // the last contact can create a second transfer outside the flight sector.
-function apparatus(base) {
+function apparatus(base,initial=packed) {
   const cache = new Map();
   function word(bits) {
     if (!cache.has(bits)) {
       let q = 0;
       const fields = base.map((e,j)=>{
-        q += charge(label(bits,j))-charge(label(packed,j));
+        q += charge(label(bits,j))-charge(label(initial,j));
         return e+q;
       });
-      assert.equal(q+charge(label(bits,15)),0);
+      assert.equal(q+charge(label(bits,15))-charge(label(initial,15)),0);
       cache.set(bits,{fields,prepay:phase(-electricPrice(fields)),moves:[]});
     }
     return cache.get(bits);
@@ -185,7 +185,7 @@ function apparatus(base) {
       return yes;
     });
   }
-  return {visit,transpose,read};
+  return {visit,transpose,read,word};
 }
 
 const even = [0,2,4,6,8,10,12,14], odd = [1,3,5,9,11,13];
@@ -347,4 +347,47 @@ assert.deepEqual(data.panels.map(row=>row.field),[-1,-2,0,-3]);
 data.panels.forEach(panel);
 assert.equal(comparisons,4*(34+144*4+8)+5*16*12);
 console.log('Collider charge gap verified on four fields, 16 placements and the equal-price control');
+
+// Two negative arrivals. Use conditioned first signs (+,+) and recover the
+// joint return from its two extreme amplitudes independently of the pulses.
+const joint = JSON.parse(readFileSync(new URL('two_lowers.json', import.meta.url)));
+assert.equal(joint.manifest_sha256,data.manifest_sha256);
+assert.equal(joint.archive_sha256,data.archive_sha256);
+assert.deepEqual(joint.path,path);
+const ready = packed^(1<<6)^(1<<11);
+assert.deepEqual(path.map((_,j)=>label(ready,j)),joint.labels);
+const conj = ([x,y])=>[x,-y];
+for (const setup of joint.settings) {
+  const base = path.slice(1).map((_,i)=>i%2 ? -3-setup.field : setup.field);
+  const initial = setup.routed ? packed : ready;
+  prepare(base,setup.strict,initial);
+  const {visit,transpose,word} = apparatus(base,initial);
+  if (setup.routed) assert.ok(transpose(start,6,11).has(ready));
+  assert.deepEqual(word(ready).fields,setup.writes);
+  const cases = setup.trials.map(t=>[t,0]);
+  if (setup.field===-1 && !setup.routed) cases.push([joint.changed,joint.extra]);
+  for (const [t,extra] of cases) for (let k=0;k<4;k++) {
+    const [a,b] = t.sites, left = a+(k>>1), right = b+(k&1);
+    const change = (1<<7)^(1<<left)^(1<<11)^(1<<right);
+    const state = new Map([ready,ready^(3<<7),ready^(3<<11),ready^(3<<7)^(3<<11)]
+      .map(bits=>[bits,[.5,0]]));
+    let active = transpose(transpose(state,8,left),12,right), idle = active;
+    const overlap = v=>mul([4,0],mul(v.get(ready^change),conj(v.get(ready))));
+    let series = [];
+    for (let n=0;n<=joint.lag+3*joint.delay_sums;n++) {
+      series.push(mul(overlap(active),conj(overlap(idle))));
+      active = visit(active,t.sites);
+      if (extra) for (const [bits,v] of active) {
+        if (!label(bits,7) && !label(bits,11)) active.set(bits,mul(v,phase(-extra)));
+      }
+      idle = visit(idle,[]);
+    }
+    for (let i=0;i<joint.delay_sums;i++) {
+      series = series.slice(3).map((_,j)=>mul([.25,0],series.slice(j,j+4).reduce(add)));
+    }
+    check([0,1,joint.lag].map(n=>series[n].map(x=>.5+x/16)),t.banks[k]);
+  }
+}
+assert.equal(comparisons,3432+9*4*3*2);
+console.log('Two negative arrivals verified on both exterior preparations');
 console.log(comparisons,'probability comparisons, maximum absolute difference',worst);

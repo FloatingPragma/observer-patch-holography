@@ -10,6 +10,11 @@ to the name electron.
 
 [Preparations](modes.py) · [Registered flight](guide.py) · [Terminal experiment](weigh.py) · [Reader](meter.py) · [Readings](weigh.json) · [Independent replay](test_weigh.py) · [Algebra](Reading.lean)
 
+**[Test two negative arrivals](two_lowers.md).** Using 511 keV as
+an input, the joint detector gives 1021.998 to 1022.002 keV on
+matched contacts. Delivering a donor through the first receiving
+cell changes the electric cost and breaks that doubling.
+
 **[Weigh just the receiving arm](single_end.md).** Two matched
 exchange-sign readings give the stabilization energy of one lower.
 The independently measured donor price adds to it on the balanced
@@ -487,6 +492,7 @@ python -B -W error -m "$p.gap"
 python -B -W error -m "$p.gap_motion"
 python -B -W error -m "$p.gap_sign"
 python -B -W error -m "$p.single_end"
+python -B -W error -m "$p.two_lowers"
 python -B -W error -m "$p.transfer_clock"
 python -B -W error -m "$p.reception"
 python -B -W error -m "$p.fork"

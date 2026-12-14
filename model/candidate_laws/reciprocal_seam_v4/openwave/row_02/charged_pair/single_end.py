@@ -49,22 +49,24 @@ def paired(active, idle):
     return rates.round(11).tolist()
 
 
-def line(rates):
+def line(rates, *, joint=False):
+    """Lift the one- or two-receiver signed clock on the calibrated short branch."""
     if np.shape(rates) != (3, 2):
         raise ValueError("Expected three matched delays")
     for p in np.ravel(rates):
         probability(p)
-    a, b, c = (np.array(rates)-.5) @ np.array([4, 4j])
-    if min(abs(a), abs(b), abs(c)) < .42 or np.ptp(np.abs([a, b, c])) > 2e-8:
-        raise ValueError("Unresolved single-end line")
+    scale, contrast, spread = (16, .12, 5e-8) if joint else (4, .42, 2e-8)
+    a, b, c = (np.array(rates)-.5) @ np.array([scale, scale*1j])
+    if min(abs(a), abs(b), abs(c)) < contrast or np.ptp(np.abs([a, b, c])) > spread:
+        raise ValueError("Unresolved return line")
     coarse = np.angle(b/a)
     fine = np.angle(c/a)
     turns = round((LAG*coarse-fine)/(2*pi))
     value = (fine+2*pi*turns)/LAG
-    error = 6*EPS+1e-12
+    error = (23 if joint else 6)*EPS+1e-12
     radius = (asin(error/abs(a))+asin(error/abs(c))+1e-11)/LAG
     if abs(coarse-value) > asin(error/abs(a))+asin(error/abs(b))+radius+1e-11:
-        raise ValueError("Unmatched single-end delay")
+        raise ValueError("Unmatched return delay")
     return iv.mpf(value)+iv.mpf([-radius, radius])
 
 

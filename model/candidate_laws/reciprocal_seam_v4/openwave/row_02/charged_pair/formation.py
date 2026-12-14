@@ -39,7 +39,7 @@ def preparation(f, bridge, neutral=0):
     return words, fields
 
 
-def exterior(links, base):
+def exterior(links, base, *, labels=BLANK):
     """Route the fixed compensation without using a guide edge."""
     outside = nx.Graph(sorted(links))
     outside.remove_edges_from(EDGES)
@@ -48,7 +48,7 @@ def exterior(links, base):
     held = [[i, 1+j % 3] for j, i in enumerate(sites)]
     demand = dict.fromkeys(outside, 0)
     demand.update({i: CHARGE_THIRDS[z] for i, z in held})
-    demand.update({i: CHARGE_THIRDS[z] for i, z in zip(PATH, BLANK, strict=True)})
+    demand.update({i: CHARGE_THIRDS[z] for i, z in zip(PATH, labels, strict=True)})
     for (a, b), e in zip(EDGES, base, strict=True):
         demand[a] -= e
         demand[b] += e
