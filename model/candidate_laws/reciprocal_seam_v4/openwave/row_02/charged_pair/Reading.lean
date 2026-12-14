@@ -170,4 +170,25 @@ theorem three_neutral_seats (a b e : F) :
     (2*a*b + e^2) + (2*a*e + b^2) + (2*b*e + a^2) = (a+b+e)^2 := by
   grind
 
+/-- In thirds of the positive unit charge. The other weak singles
+    and the vacancies are neutral. -/
+def thirds (colours doubles lowers : Nat) : Int :=
+  (colours : Int) - 3*doubles - 3*lowers
+
+/-- The 2,6,6 code word interchanges upper and lower. Its square
+    contributes minus once per weak single. -/
+theorem turn_parity (c d l u : Nat) :
+    (thirds c d u - thirds c d l) % 6 = if (l+u)%2 = 1 then 3 else 0 := by
+  unfold thirds
+  split <;> omega
+
+/-- A fixed target before and after the word excludes a minus sign.
+    The tolerance on either reading is strictly less than half a charge. -/
+theorem fixed_charge_even (c d l u : Nat) (target : Int)
+    (before : -3 < 2*(thirds c d l-target) ∧ 2*(thirds c d l-target) < 3)
+    (after : -3 < 2*(thirds c d u-target) ∧ 2*(thirds c d u-target) < 3) :
+    (l+u)%2 = 0 := by
+  unfold thirds at *
+  omega
+
 end ReciprocalSeam.ChargedPair

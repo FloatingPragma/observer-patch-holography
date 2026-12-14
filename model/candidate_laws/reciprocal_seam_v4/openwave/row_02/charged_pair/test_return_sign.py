@@ -81,3 +81,37 @@ def test_two_openings_and_separate_compensators():
         assert not any(demand.values())
         assert sum(e if a == r.D else -e for a, b, e in row["exterior"]
                    if {a, b} == {r.D, r.SECOND}) == row["second_incoming"]-3
+
+
+def test_exact_turn_and_charge_readings(monkeypatch):
+    """Use the registered vertex generators and the certificate's actual port map."""
+    import sys
+
+    import sympy as sp
+
+    # The standalone certificate script adds its repository root to the path.
+    monkeypatch.setattr(sys, "path", sys.path.copy())
+    from .....reciprocal_seam.openwave.premises.spin_and_exchange import lifts
+
+    frame, conjugate = lifts.oriented_cell_frames()
+    turns = lifts.exact_vertex_turns(frame, conjugate)
+    cert = json.loads(lifts.CERT.read_bytes())
+    word = [2, 6, 6]
+    port_map, = [r["map"] for r in cert["port_maps_and_native_word_witnesses"]
+                 if word in r["vertex_generator_words"]]
+    u = sp.eye(3), sp.eye(2)
+    for j in word:
+        u = lifts.mul(turns[j], u)
+    assert u[0] == sp.diag(1, -1, -1)
+    assert u[1] == sp.Matrix([[0, -sp.I], [-sp.I, 0]])
+    assert u[0]*frame == frame[:, port_map]
+    assert lifts.mul(u, u) == (sp.eye(3), -sp.eye(2))
+    assert u[1].det() == 1
+    charge = sp.diag(*map(int, r.guide.CHARGE_THIRDS))
+    half = sp.diag(1, *u, 1)
+    assert half.H*charge*half-charge == sp.diag(0, 0, 0, 0, -3, 3, 0)
+    for row in DATA["panels"]:
+        # With the lower at C and only A left to read, A vacant is
+        # exactly the branch that would change the total code charge.
+        a = row["upper"][0]
+        assert abs(1-a/row["hit"]-row["ratios"][2]) < 1e-7

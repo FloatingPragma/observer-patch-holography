@@ -124,6 +124,53 @@ return probability unchanged. The weak centre fails that test.
 The charge-sensitive reader can see the change even though the
 turn leaves initial charge and field answers intact.
 
+### One word tests every size of the same code
+
+The [one-cell charge average](../../../../reciprocal_seam/openwave/premises/spin_and_exchange/README.md)
+can be replaced here by a single half-turn test. Use the same
+calibrated chart on every stock in the measured region. Compose
+the registered vertex turns 2, 6, 6 in that order. The
+[exact product](test_return_sign.py) acts by diag(1,−1,−1) on
+the colour block and −iX on the two weak labels, where X
+interchanges upper and lower. The certificate's port map squares
+to identity. The vacancy is fixed and the weak determinant
+on the double is one. Squaring the code action gives the weak
+centre used above.
+
+Allow arbitrary entanglement, additional records unchanged by
+the full turn, and permutations of the sites within the region.
+For c colours, d doubles, l lowers and u uppers, charge in thirds
+before and after this word and the sign of its square are
+
+    Q = c − 3d − 3l,     Q′ = c − 3d − 3u,     Z = (−1)^(l+u).
+
+Thus Z is negative exactly when Q′−Q is 3 modulo 6.
+[Lean](Reading.lean) checks this parity identity for arbitrary
+counts. In particular a minus sign requires a change of at least
+one unit of charge. The initial charge, the final charge pulled
+back by the word and Z are diagonal in the same counting basis.
+The identity therefore holds on their joint projections, including
+for coherent inputs and after tracing out passive references.
+
+On matched copies let ε and ε′ bound the probabilities of missing
+the same charge window before and after the word. Take the window
+width strictly below one unit. The minus projection has weight at
+most ε+ε′ by the union bound. This also bounds the dark probability
+of a balanced path comparison of the square against identity,
+since the dark operator is (I−Z)/2. An exact charge-preserving
+doublet with scalar full turn −1 is impossible for this action,
+even with more cells.
+
+On the hit at C,A the predicted charge-changing fraction is
+1−a/p. This is precisely the fresh-vacancy ratio in the table.
+The calculation tests the proposed code action. No unbalanced
+charge-changing half-turn was executed on the closed electric tree.
+A physical operation that also moves compensating charge across
+the cut, changes the charge reader or gives another part of the
+record its own full-turn sign requires a separate analysis.
+
+### Independent neutral inputs
+
 For independent neutral outputs with density matrices X and Y
 the ratio is tr(XY) ≥ 0, by the swap identity. It is at least
 1/2 for two identical independent qubits. Mixing product
