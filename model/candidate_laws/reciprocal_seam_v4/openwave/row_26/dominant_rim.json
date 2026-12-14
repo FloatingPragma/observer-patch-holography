@@ -1,0 +1,194 @@
+{
+  "source": {
+    "release": "20261203-electric-seams-v1",
+    "seed": 2026120113,
+    "level": 1,
+    "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+    "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+    "enrolled": 105,
+    "central_gateways": [
+      16,
+      3,
+      4
+    ],
+    "home_loads_12_16_0": [
+      2,
+      1,
+      0
+    ],
+    "contacts": [
+      {
+        "edge": [
+          16,
+          12
+        ],
+        "priority": 6
+      },
+      {
+        "edge": [
+          0,
+          16
+        ],
+        "priority": 25
+      }
+    ]
+  },
+  "inputs": {
+    "strength_sweep.json": "352d7b0eeaa82e2acb4ff502989f7340725cb4116f4461a7a55f787f3ce91372",
+    "lapse_volume.json": "333f3cb650e98e2d3a8ff128e51cc48582cb80fc1fa6b289da794813eea6a455",
+    "echo_energy.json": "c29cf1222320d27288c79ed395cbe5e6648844485365b4703005b80b7b0233b6",
+    "paired_lapse.json": "337a2a95ed6dcae2ba58e92e4e47ddf2e928cbadd15350ef28f86ed127e4cf93"
+  },
+  "sends": [
+    0,
+    536870912
+  ],
+  "full_receptions": [
+    3,
+    536870915
+  ],
+  "full_tag": {
+    "first_match": 0.49359,
+    "second_after_hit": 0.22927,
+    "second_after_miss": 0.27079,
+    "second_match": 0.50006,
+    "omitting_first_test": 0.50034
+  },
+  "if_zero_offset_and_dominant_energy": {
+    "rim_y_open": [
+      0.2915,
+      0.315
+    ],
+    "minimum_active_mass_share": 0.58,
+    "minimum_shell_density_relative_to_mean": 4800,
+    "minimum_integrated_positive_tangential_excess_above_095": 0.001,
+    "minimum_boosted_excess_fraction": 0.00243,
+    "minimum_proper_energy_share_above_095": 0.0274,
+    "flat_radius_upper_in_ticks": 1.022,
+    "flat_nonflight_lower": 1.956
+  },
+  "controls": [
+    {
+      "fraction": 0.01,
+      "flat_radius": 1.001,
+      "offset": 0.0,
+      "k": 0.9992487400097001,
+      "J": 0.006759119667499328,
+      "plateau_interval": [
+        0.9977469127798145,
+        0.9977489127798146
+      ],
+      "rim_interval": [
+        0.9932234220049925,
+        0.9932634220049925
+      ],
+      "one_way_interval": [
+        1.002465719067785,
+        1.0025457190677851
+      ],
+      "upper_tangential_fraction": 1.0
+    },
+    {
+      "fraction": 1,
+      "flat_radius": 1.001,
+      "offset": 0.0,
+      "k": 0.9323339695199552,
+      "J": 0.7244230106515415,
+      "plateau_interval": [
+        0.8104271617118043,
+        0.8104291617118043
+      ],
+      "rim_interval": [
+        0.2977289001789373,
+        0.2977689001789373
+      ],
+      "one_way_interval": [
+        1.1515319067785221,
+        1.1516119067785222
+      ],
+      "upper_tangential_fraction": 1.0
+    },
+    {
+      "fraction": 0.01,
+      "flat_radius": 1.001,
+      "offset": 2.534867832247048,
+      "k": 0.9998537455124136,
+      "J": 0.0013154598947930944,
+      "plateau_interval": [
+        0.9995603007052377,
+        0.9995623007052378
+      ],
+      "rim_interval": [
+        0.9986646363759765,
+        0.9987046363759765
+      ],
+      "one_way_interval": [
+        1.001252865731973,
+        1.001332865731973
+      ],
+      "upper_tangential_fraction": 0.5
+    },
+    {
+      "fraction": 1,
+      "flat_radius": 1.001,
+      "offset": 2.534867832247048,
+      "k": 0.9871865940649276,
+      "J": 0.13323393072675124,
+      "plateau_interval": [
+        0.9620492285615647,
+        0.9620512285615648
+      ],
+      "rim_interval": [
+        0.8674945671736041,
+        0.8675345671736041
+      ],
+      "one_way_interval": [
+        1.0271140417764746,
+        1.0271940417764747
+      ],
+      "upper_tangential_fraction": 0.5
+    },
+    {
+      "fraction": 0.01,
+      "flat_radius": 1.35,
+      "offset": 5.112541462924821,
+      "k": 0.9999195926925849,
+      "J": 0.0009753249198307477,
+      "plateau_interval": [
+        0.9997577974732401,
+        0.9997597974732402
+      ],
+      "rim_interval": [
+        0.9990047041765168,
+        0.9990447041765168
+      ],
+      "one_way_interval": [
+        1.3501771259174353,
+        1.3502571259174354
+      ],
+      "upper_tangential_fraction": 0.5
+    },
+    {
+      "fraction": 1,
+      "flat_radius": 1.35,
+      "offset": 5.112541462924821,
+      "k": 0.9929757195312173,
+      "J": 0.09821453610572693,
+      "plateau_interval": [
+        0.9790738335603407,
+        0.9790758335603408
+      ],
+      "rim_interval": [
+        0.9019890742739493,
+        0.9020290742739493
+      ],
+      "one_way_interval": [
+        1.369127274469145,
+        1.369207274469145
+      ],
+      "upper_tangential_fraction": 0.5
+    }
+  ],
+  "measured_stress": null,
+  "measured_radius": null
+}

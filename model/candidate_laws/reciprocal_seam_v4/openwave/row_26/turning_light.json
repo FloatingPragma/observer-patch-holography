@@ -1,0 +1,155 @@
+{
+  "source": {
+    "release": "20261203-electric-seams-v1",
+    "seed": 2026120113,
+    "level": 1,
+    "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+    "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+    "enrolled": 105,
+    "central_gateways": [
+      16,
+      3,
+      4
+    ],
+    "home_loads_12_16_0": [
+      2,
+      1,
+      0
+    ],
+    "contacts": [
+      {
+        "edge": [
+          16,
+          12
+        ],
+        "priority": 6
+      },
+      {
+        "edge": [
+          0,
+          16
+        ],
+        "priority": 25
+      }
+    ]
+  },
+  "inputs": {
+    "interior_stress.json": "b5d9a9bc07be75d3c3f90b550ffe8af8d1eac5353b0025bebe9f2ac61af0e2a0",
+    "local_pull.json": "547dcf9bd2a0adcb3521c3afe3d1cda07f77fadeb399c966ad1054f378916585",
+    "same_interior.json": "5e0815f19ea0f5ebf513cf22c50c9c75512467214350a2a0f47b8e39ac35ea08",
+    "strength_sweep.json": "352d7b0eeaa82e2acb4ff502989f7340725cb4116f4461a7a55f787f3ce91372"
+  },
+  "conditional_u": [
+    0.00657738,
+    0.01692114
+  ],
+  "conditional": {
+    "vacuum_score_above": 0.0009158977922077922,
+    "both_tension_scores_below": -0.0012592710414577259,
+    "allowed_integral_excess": 5e-07,
+    "mass_change_through_1p5": 3e-06,
+    "held_interval_ratio_above": 1.0022,
+    "held_bend_above_rad": 0.0018293966666666666,
+    "with_integrated_pressure_limits": {
+      "max_abs_x2p": 2.6947471639612285e-05,
+      "max_scaled_error": 4.842120745941843e-05,
+      "max_relative_error": 0.007361777403680254,
+      "min_clock_ratio": 1.0021763195975135,
+      "max_clock_ratio": 1.0058892322389317,
+      "min_bend_radians": 0.0020123472582066807
+    }
+  },
+  "finite_angular_test": {
+    "intervals": 4096,
+    "angle_error_per_node": 0.0002,
+    "integral_uncertainty": 0.000260070412022293,
+    "log_q_error": 0.0004,
+    "score_error_below": 0.0006
+  },
+  "full_strength": {
+    "outer_radius_in_flat_radii": [
+      1.9,
+      2.1
+    ],
+    "allowed_sine": [
+      0.58,
+      0.68
+    ],
+    "zero_threshold_above": 0.6906529527654706,
+    "unit_threshold_below": 0.5697018040376138,
+    "zero_prediction": "inner detection first",
+    "unit_prediction": "outer return first",
+    "detected_event": null
+  },
+  "synthetic_u": 0.00973535504870718,
+  "synthetic": {
+    "flat": {
+      "grazing_sine": 0.5,
+      "angle_integral": 0.6931471805599456,
+      "time_integral": 0.6931471805599463,
+      "normalized_radius": 1.0000000000000009,
+      "branch_score": -2.3314683517128283e-16,
+      "launch_count": 72,
+      "example_sine_sweep_time_over_outer_radius": [
+        0.8745351132179472,
+        1.0126398891484467,
+        0.9699244006599119
+      ]
+    },
+    "vacuum": {
+      "grazing_sine": 0.5024760375802854,
+      "angle_integral": 0.6980688523647688,
+      "time_integral": 0.6980688523647692,
+      "normalized_radius": 1.0000000000000007,
+      "branch_score": 0.001494683703237435,
+      "launch_count": 72,
+      "example_sine_sweep_time_over_outer_radius": [
+        0.8745375585886367,
+        1.023593285924827,
+        0.980382466162961
+      ]
+    },
+    "matched": {
+      "grazing_sine": 0.5013909918700687,
+      "angle_integral": 0.6999953828444402,
+      "time_integral": 0.6999953828470642,
+      "normalized_radius": 1.0000000000037486,
+      "branch_score": -0.0020156204137228386,
+      "launch_count": 72,
+      "example_sine_sweep_time_over_outer_radius": [
+        0.8745364867957105,
+        1.0226393284562554,
+        0.979502482718181
+      ]
+    },
+    "constant": {
+      "grazing_sine": 0.5,
+      "angle_integral": 0.6999953828472081,
+      "time_integral": 0.6999953828472083,
+      "normalized_radius": 1.0000000000000002,
+      "branch_score": -0.004793741601083956,
+      "launch_count": 72,
+      "example_sine_sweep_time_over_outer_radius": [
+        0.8745351132179472,
+        1.0226446370570181,
+        0.9795071252029228
+      ]
+    },
+    "clock_control": {
+      "grazing_sine": 0.5,
+      "angle_integral": 0.6980688523647687,
+      "time_integral": 0.6980688523647693,
+      "normalized_radius": 1.0000000000000009,
+      "branch_score": -0.0034451702633763732,
+      "launch_count": 72,
+      "example_sine_sweep_time_over_outer_radius": [
+        0.8745351132179472,
+        1.0180821322340423,
+        0.9751203285021794
+      ]
+    }
+  },
+  "measured_angular_integral": null,
+  "measured_clock_ratio": null,
+  "measured_release": null
+}

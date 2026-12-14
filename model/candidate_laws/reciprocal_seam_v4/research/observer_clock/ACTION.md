@@ -2,6 +2,8 @@
 
 **From action to geometry.** [One calibrated field current](../../openwave/row_26/crossing_action.md) is an observer measurement. A [common radial metric](../../openwave/row_26/local_pull.md) would predict the motion of a free probe and the path and clock rate of light. The same-source link between them remains open.
 
+**Which region carries the action?** [Two repeat rates](../../openwave/row_26/live_source.md) predict the duration price and three regional modular comparisons on the same active preparation. A stationary control lowers the price while raising the entropy derivative of the whole five-holder register. [Identifying the price with complete ball energy](../../openwave/row_26/overlapping_balls.md) also constrains the nonlinear area response. The [free field action](../../openwave/row_27/front_ruler.md) separately predicts remote returns from two local differences.
+
 **A check of the radial action.** At Level 3, [observer 84 and four nearby stations](../../openwave/row_27/harmonic_probe.md) constrain the kinetic and spatial terms separately. With a common normalization and nondecreasing area, the proposed radial scalar action conflicts with both observed returns. The discrete current remains valid. Applying it to a gravitational stress requires an independently justified geometry and coupling.
 
 **[A local time variation of the free action](../../openwave/row_26/crossing_action.md)** yields an energy balance at each face. Observer 124 infers a directed current from local squares. The [equal-energy comparison](../../openwave/row_19/equal_action.md) tests the further identification of this price with regional stress. Deriving the free current leaves its coupling to a measured metric open.

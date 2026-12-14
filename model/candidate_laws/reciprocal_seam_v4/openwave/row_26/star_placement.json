@@ -1,0 +1,190 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "level": 4,
+  "seed": 2026120113,
+  "manifest_sha256": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6",
+  "archive_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+  "dominant_rim_sha256": "bbea995e13642b437e6890a3323470a0823bc2582c6e7b35f49a352d75ea3acb",
+  "star": {
+    "sites": [
+      483,
+      481,
+      480,
+      482,
+      290
+    ],
+    "archive_settled_loads": [
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "archive_settled_thirds": [
+      0,
+      1,
+      -3,
+      1,
+      0
+    ],
+    "hub_priorities": [
+      1,
+      2,
+      3
+    ],
+    "held_link_priority": 24
+  },
+  "mounts": [
+    {
+      "active_leaves": [
+        481,
+        480
+      ],
+      "outward_from_483": [
+        2,
+        -1
+      ],
+      "observations": {
+        "reference": {
+          "repeat": 0.694030988667,
+          "contrast": 0.208953517,
+          "first_leaf": [
+            0,
+            2,
+            5
+          ],
+          "second_leaf": [
+            1,
+            3,
+            6
+          ],
+          "reply_contrast": 0.029694775792
+        },
+        "uniform": {
+          "repeat": 0.673076923077,
+          "contrast": 0.240384615385,
+          "first_leaf": [
+            0,
+            2,
+            5
+          ],
+          "second_leaf": [
+            1,
+            3,
+            6
+          ],
+          "reply_contrast": 0.038862179487
+        }
+      }
+    },
+    {
+      "active_leaves": [
+        481,
+        482
+      ],
+      "outward_from_483": [
+        2,
+        -1
+      ],
+      "observations": {
+        "reference": {
+          "repeat": 0.694030988667,
+          "contrast": 0.208953517,
+          "first_leaf": [
+            0,
+            2,
+            5
+          ],
+          "second_leaf": [
+            1,
+            3,
+            6
+          ],
+          "reply_contrast": 0.029694775792
+        },
+        "uniform": {
+          "repeat": 0.673076923077,
+          "contrast": 0.240384615385,
+          "first_leaf": [
+            0,
+            2,
+            5
+          ],
+          "second_leaf": [
+            1,
+            3,
+            6
+          ],
+          "reply_contrast": 0.038862179487
+        }
+      }
+    },
+    {
+      "active_leaves": [
+        480,
+        482
+      ],
+      "outward_from_483": [
+        -1,
+        -1
+      ],
+      "observations": {
+        "reference": {
+          "repeat": 0.694030988667,
+          "contrast": 0.208953517,
+          "first_leaf": [
+            0,
+            2,
+            5
+          ],
+          "second_leaf": [
+            1,
+            3,
+            6
+          ],
+          "reply_contrast": 0.029694775792
+        },
+        "uniform": {
+          "repeat": 0.673076923077,
+          "contrast": 0.240384615385,
+          "first_leaf": [
+            0,
+            2,
+            5
+          ],
+          "second_leaf": [
+            1,
+            3,
+            6
+          ],
+          "reply_contrast": 0.038862179487
+        }
+      }
+    }
+  ],
+  "conditional": {
+    "twice_corner_residuals_in_basis_one_sqrt3": [
+      [
+        -6,
+        0
+      ],
+      [
+        8,
+        -6
+      ],
+      [
+        10,
+        -6
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "necessary_maximum_radius_above": 1.183,
+    "zero_radius_below": 1.022,
+    "absolute_distance_error_per_pair": 0.035
+  },
+  "measured_distances": null,
+  "measured_lag": null
+}
