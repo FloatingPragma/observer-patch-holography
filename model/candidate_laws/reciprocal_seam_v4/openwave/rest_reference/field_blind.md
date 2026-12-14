@@ -2,6 +2,8 @@
 
 **Yes. Holder 288 sees a relative phase of π/2 per two local records while the face detector sees no change.** A small impulse gives a signed motion of the mean address. These measurements fix neither the energy of a single upper relative to the vacuum nor its gravitational response.
 
+**[What can the same register contribute to gravity?](../row_26/bridge_region.md)** Two stationary variations distinguish the entropy of three holders from the cost of their visits. An [independent boundary comparison](../row_26/bridge_turn.md) tests which correlations survive the next contact.
+
 [Calculation](field_blind.py) · [Predicted reports](field_blind.json) · [Checks](test_field_blind.py) · [Registered release](../../SPEC.md) · [Experimental joint evolution](../joint_field/README.md)
 
 ## Which apparatus can see the difference?

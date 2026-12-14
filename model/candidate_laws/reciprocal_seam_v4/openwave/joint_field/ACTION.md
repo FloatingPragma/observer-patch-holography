@@ -2,6 +2,8 @@
 
 [Measurements](README.md) · [Registered exchange](../../SPEC.md#the-local-comparison) · [Inherited c2–c6 conventions](../../../reciprocal_seam/SPEC.md#electric-seams) · [Earlier separate actions](../../research/observer_clock/ACTION.md)
 
+**[Changing this first factor](split_price.md)** while keeping the magnetic shear cannot conserve a positively weighted free field quadratic plus a bounded term on every continuous input with nonzero charge transfer. A [one-contact test](neighbour.md) gives a finite comparison on the Level 3 chart.
+
 ## Choices and consequences
 
 Use the inherited face incidence C, diagonal areas A, flux Φ = A B, bracket [Eᵢ,Φ_f] = iκ Cᵢf and regular oscillator representation with fixed central flux. Set h = 1/3, κ = 18, χ = h/(2κ) = 1/108 and g = π/4. The participating observers compare equal numbers of records. Neither the calendar nor the action unit follows from the ordering of their records.

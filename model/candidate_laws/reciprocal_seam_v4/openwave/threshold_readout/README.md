@@ -1,5 +1,7 @@
 # When does a measured charge line first affect a probe?
 
+**[Two channels suffice to infer a change of direction](charged_ports.md)** in the charged inverse action. The comparison is invariant under common changes of basis and depends on which response the third holder keeps.
+
 **[One preparation and a terminal comparison](transfer_action.md)** resolve a charged transition. An action retaining the three signs predicts a later contrast. A phase control moves the transfer line while preserving every internal reading.
 
 **[A direct action for a larger set of readings](sign_action.md)** uses the full charge layout and three commuting exchange signs. It predicts a withheld lower frequency response after three sweeps in two sign bases. Dropping the signs reverses the prediction on both preparations.

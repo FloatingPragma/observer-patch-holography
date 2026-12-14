@@ -1,5 +1,7 @@
 # What action follows from the source?
 
+**[The two-channel inverse action](../../openwave/threshold_readout/charged_ports.md)** has a measurable direction at two charged transitions. On live faces, [a bound on split actions](../../openwave/joint_field/split_price.md) constrains which extensions can keep the exact magnetic step and a conserved field price.
+
 **[A charged transfer action](../../openwave/threshold_readout/transfer_action.md)** predicts a later end reading from the released N reference and an exchange question. Changing the phase of a companion shifts this frequency without changing any internal reading.
 
 **[A quadratic action on the measured probabilities](../../openwave/threshold_readout/sign_action.md)** follows from the calibrated four-visit sweep about each of two held lines. Its 1,259 independent coordinates are the joint frequencies of charge layouts and three exchange signs, less normalization. Two alternative pairings predict the count-12 response from two earlier stops. The action is local in sweep time and can mix distant layouts. A spacetime action still needs independently identified regions, stress and geometry.

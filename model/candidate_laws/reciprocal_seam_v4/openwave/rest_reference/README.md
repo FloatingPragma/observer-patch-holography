@@ -1,5 +1,7 @@
 # What can a stationary charge and an extra upper weigh together?
 
+**[A travelling coincidence](cluster_flight.md)** crosses a two-link cell between 7n and 7(n+1) matched records on each of eight neutral preparations with n uppers. The timing measures a fringe on a prepared guide.
+
 **[Two stationary patterns on the same six holders](field_blind.md)** give identical face and occupancy readings. Their relative phase advances by π/2 per sweep. A third frequency defeats the simple mass inference with a path ruler.
 
 **[The neutral exchange price stays near the charge for twelve sweeps](../row_04/travelling_price.md)** on eight launches, then largely separates in the late test. A [calibrated second contact](../row_13/matched_receiver.md) independently measures a relative transfer. [Local entropy at fixed mean work](../row_26/local_entropy.md) tests why a proposed weighing needs the complete source.

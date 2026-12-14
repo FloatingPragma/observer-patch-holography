@@ -1,7 +1,7 @@
 {
   "OW-02": {
     "status": "open",
-    "note": "On 164,592 eligible issuers, five charge frequencies separate the bounded sweep excess from the duration excess on all twelve settings under their shared calibration. The sweep excess is higher in ten settings and lower in two. A separate receiver recovers relative visit prices while preserving the common offset. An independent two-holder receiver resolves both signs of a work transfer. A local exchange contribution separates from the charge on longer releases. On a Level 4 path the interference frequency changes between two inputs with the same occupancies and identical face readings. A common price per upper is invisible. A common price per load cancels. Identify a localized excitation and measure its rest energy against an independent reference.",
+    "note": "On 164,592 eligible issuers, five charge frequencies separate the bounded sweep excess from the duration excess on all twelve settings under their shared calibration. The sweep excess is higher in ten settings and lower in two. A separate receiver recovers relative visit prices while preserving the common offset. An independent two-holder receiver resolves both signs of a work transfer. A local exchange contribution separates from the charge on longer releases. On a Level 4 path the interference frequency changes between two inputs with the same occupancies and identical face readings. A common price per upper is invisible. A calibrated phase comparison times neutral groups of one to eight uppers. It measures a travelling fringe with a size-dependent speed. A common price per load cancels. Identify a localized excitation and measure its rest energy against an independent reference.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/coherent_cost.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/coherent_cost.md",
@@ -426,10 +426,14 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/field_blind.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/field_blind.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/field_blind.py",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/test_field_blind.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/test_field_blind.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/cluster_flight.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/cluster_flight.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/cluster_flight.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/test_cluster_flight.py"
     ],
     "row_review": {
-      "reading": "On 164,592 eligible issuers, five charge frequencies separate the bounded sweep excess from the duration excess on all twelve settings under their shared calibration. The sweep excess is higher in ten settings and lower in two. A separate receiver recovers relative visit prices while preserving the common offset. An independent two-holder receiver resolves both signs of a work transfer. A local exchange contribution separates from the charge on longer releases. On a Level 4 path the interference frequency changes between two inputs with the same occupancies and identical face readings. A common price per upper is invisible.",
+      "reading": "On 164,592 eligible issuers, five charge frequencies separate the bounded sweep excess from the duration excess on all twelve settings under their shared calibration. The sweep excess is higher in ten settings and lower in two. A separate receiver recovers relative visit prices while preserving the common offset. An independent two-holder receiver resolves both signs of a work transfer. A local exchange contribution separates from the charge on longer releases. On a Level 4 path the interference frequency changes between two inputs with the same occupancies and identical face readings. A common price per upper is invisible. A calibrated phase comparison times neutral groups of one to eight uppers. It measures a travelling fringe with a size-dependent speed.",
       "limit": "A common price per load cancels. Identify a localized excitation and measure its rest energy against an independent reference.",
       "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/README.md",
       "expected_mark": "🚧"
@@ -437,7 +441,7 @@
   },
   "OW-04": {
     "status": "demonstrated",
-    "note": "Two position records on 48 holders give three adjacent signals displaced by at least twelve places twice on .5056% to .9520% of releases across all 46 sharp starts. Every rate exceeds the independent amplitude bound by a factor over 35.9. On the three-holder guide two endpoint launches at count four certify coherent motion under repeatable contacts. On eight charged launches the neutral partner answers a local impulse at all 61 stops. Over 93.66% pass all proximity checks on separate copies. At count 600 the unchecked proximity rate falls below 9.8%. In the first twelve sweep averages over 95.6% of the exchange contribution without the lower lies within seven links of it. At counts 600–604 less than 9.2% does. Two quiet layouts also admit a simulated neutral transfer with a supplied field. A separate six-holder control shows a signed impulse response with zero electric writes. Its ruler is the path index. The prepared guide, detector and partial exchange limit the forecast. The address comparison permits separation between stops and does not establish binding.",
+    "note": "Two position records on 48 holders give three adjacent signals displaced by at least twelve places twice on .5056% to .9520% of releases across all 46 sharp starts. Every rate exceeds the independent amplitude bound by a factor over 35.9. On the three-holder guide two endpoint launches at count four certify coherent motion under repeatable contacts. On eight charged launches the neutral partner answers a local impulse at all 61 stops. Over 93.66% pass all proximity checks on separate copies. At count 600 the unchecked proximity rate falls below 9.8%. In the first twelve sweep averages over 95.6% of the exchange contribution without the lower lies within seven links of it. At counts 600–604 less than 9.2% does. Two quiet layouts also admit a simulated neutral transfer with a supplied field. A separate six-holder control shows a signed impulse response with zero electric writes. Its ruler is the path index. On the mobile pair of lines an exactly conserving receiver that preserves one vacancy question learns no line information. Recovery is collective. The prepared guide, detector and partial exchange limit the forecast. The address comparison permits separation between stops and does not establish binding.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_04/README.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_04/DESIGN.md",
@@ -796,10 +800,14 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/field_blind.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/field_blind.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/field_blind.py",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/test_field_blind.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/test_field_blind.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/rim_price.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/rim_price.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/rim_price.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_rim_price.py"
     ],
     "row_review": {
-      "reading": "Two position records on 48 holders give three adjacent signals displaced by at least twelve places twice on .5056% to .9520% of releases across all 46 sharp starts. Every rate exceeds the independent amplitude bound by a factor over 35.9. On the three-holder guide two endpoint launches at count four certify coherent motion under repeatable contacts. On eight charged launches the neutral partner answers a local impulse at all 61 stops. Over 93.66% pass all proximity checks on separate copies. At count 600 the unchecked proximity rate falls below 9.8%. In the first twelve sweep averages over 95.6% of the exchange contribution without the lower lies within seven links of it. At counts 600–604 less than 9.2% does. Two quiet layouts also admit a simulated neutral transfer with a supplied field. A separate six-holder control shows a signed impulse response with zero electric writes. Its ruler is the path index.",
+      "reading": "Two position records on 48 holders give three adjacent signals displaced by at least twelve places twice on .5056% to .9520% of releases across all 46 sharp starts. Every rate exceeds the independent amplitude bound by a factor over 35.9. On the three-holder guide two endpoint launches at count four certify coherent motion under repeatable contacts. On eight charged launches the neutral partner answers a local impulse at all 61 stops. Over 93.66% pass all proximity checks on separate copies. At count 600 the unchecked proximity rate falls below 9.8%. In the first twelve sweep averages over 95.6% of the exchange contribution without the lower lies within seven links of it. At counts 600–604 less than 9.2% does. Two quiet layouts also admit a simulated neutral transfer with a supplied field. A separate six-holder control shows a signed impulse response with zero electric writes. Its ruler is the path index. On the mobile pair of lines an exactly conserving receiver that preserves one vacancy question learns no line information. Recovery is collective.",
       "limit": "The prepared guide, detector and partial exchange limit the forecast. The address comparison permits separation between stops and does not establish binding.",
       "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_04/README.md",
       "expected_mark": "⚠️"
@@ -827,7 +835,7 @@
   },
   "OW-13": {
     "status": "partial",
-    "note": "With one vacancy a one-link shift of the occupied median retains three ordered charges and even signs above .0256 per direction on N and .0157 on P. Requiring rejection of every contiguous colour-singlet division at both readings gives above .0104 on N and .0063 on P per release. Fixed positive outer pairs protect the ordered tag and exclude those divisions throughout one central visit. The protection can end at the next visit. On the two low lines the conserved duration response lies below every complete contiguous singlet split in the signed inventory by over .184 radians per sweep on N and .061 on P. An unread split mark increases the end odd rate by over .120 on N and .138 on P. An independently read pair transfers work and increases the singlet split rate on both mobile preparations with a supplied coupling. On the two mobile lines a receiver restricted to six consecutive active holders cannot transfer the conserved duration price under exact conservation on the whole sector. A whole second copy can. The signs compare present ranks. A finite guide, selected sectors and duration costs leave constituent identity and work of unconstrained dissociation open.",
+    "note": "With one vacancy a one-link shift of the occupied median retains three ordered charges and even signs above .0256 per direction on N and .0157 on P. Requiring rejection of every contiguous colour-singlet division at both readings gives above .0104 on N and .0063 on P per release. Fixed positive outer pairs protect the ordered tag and exclude those divisions throughout one central visit. The protection can end at the next visit. On the two low lines the conserved duration response lies below every complete contiguous singlet split in the signed inventory by over .184 radians per sweep on N and .061 on P. An unread split mark increases the end odd rate by over .120 on N and .138 on P. An independently read pair transfers work and increases the singlet split rate on both mobile preparations with a supplied coupling. On the two mobile lines a receiver restricted to six consecutive active holders cannot transfer the conserved duration price under exact conservation on the whole sector. A whole second copy can. Preserving even one vacancy question under full-sector duration conservation forces any certain split across the vacancy to cost more than .867 on N or 1.076 on P. The signs compare present ranks. A finite guide, selected sectors and duration costs leave constituent identity and work of unconstrained dissociation open.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/README.md",
       "model/candidate_laws/reciprocal_seam_v4/research/group_records/profile.json",
@@ -1405,10 +1413,14 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/frozen_end.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/frozen_end.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/frozen_end.py",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_frozen_end.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_frozen_end.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/rim_price.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/rim_price.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/rim_price.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_rim_price.py"
     ],
     "row_review": {
-      "reading": "With one vacancy a one-link shift of the occupied median retains three ordered charges and even signs above .0256 per direction on N and .0157 on P. Requiring rejection of every contiguous colour-singlet division at both readings gives above .0104 on N and .0063 on P per release. Fixed positive outer pairs protect the ordered tag and exclude those divisions throughout one central visit. The protection can end at the next visit. On the two low lines the conserved duration response lies below every complete contiguous singlet split in the signed inventory by over .184 radians per sweep on N and .061 on P. An unread split mark increases the end odd rate by over .120 on N and .138 on P. An independently read pair transfers work and increases the singlet split rate on both mobile preparations with a supplied coupling. On the two mobile lines a receiver restricted to six consecutive active holders cannot transfer the conserved duration price under exact conservation on the whole sector. A whole second copy can.",
+      "reading": "With one vacancy a one-link shift of the occupied median retains three ordered charges and even signs above .0256 per direction on N and .0157 on P. Requiring rejection of every contiguous colour-singlet division at both readings gives above .0104 on N and .0063 on P per release. Fixed positive outer pairs protect the ordered tag and exclude those divisions throughout one central visit. The protection can end at the next visit. On the two low lines the conserved duration response lies below every complete contiguous singlet split in the signed inventory by over .184 radians per sweep on N and .061 on P. An unread split mark increases the end odd rate by over .120 on N and .138 on P. An independently read pair transfers work and increases the singlet split rate on both mobile preparations with a supplied coupling. On the two mobile lines a receiver restricted to six consecutive active holders cannot transfer the conserved duration price under exact conservation on the whole sector. A whole second copy can. Preserving even one vacancy question under full-sector duration conservation forces any certain split across the vacancy to cost more than .867 on N or 1.076 on P.",
       "limit": "The signs compare present ranks. A finite guide, selected sectors and duration costs leave constituent identity and work of unconstrained dissociation open.",
       "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/README.md",
       "expected_mark": "⚠️"
@@ -1416,7 +1428,7 @@
   },
   "OW-14": {
     "status": "partial",
-    "note": "On the mobile nine the mean central charge exceeds .081 e and the two-link shell is below −.291 e on N, compared with above −.030 e on P. All four clock offsets and all inputs on each prepared pair of lines pass without selecting a charge after release. Uniform N gives zero throughout. Copying charges and vacancy after every visit reverses the neutral centre by count 40. Recording a singlet split answer changes an end exchange frequency while preserving the initial electric reading. Opposite coupler phases preserve the split frequency on each first line while reversing the sign of the transfer. The six-holder exclusion holds for both charge preparations. It does not select the profile. The outer rim is positive. Enlarging the core by one link can reverse its sign. The duration ordering reverses between held and mobile preparations. The partial forecast covers the resolved profile alone, with no absolute mass or species identification.",
+    "note": "On the mobile nine the mean central charge exceeds .081 e and the two-link shell is below −.291 e on N, compared with above −.030 e on P. All four clock offsets and all inputs on each prepared pair of lines pass without selecting a charge after release. Uniform N gives zero throughout. Copying charges and vacancy after every visit reverses the neutral centre by count 40. Recording a singlet split answer changes an end exchange frequency while preserving the initial electric reading. Opposite coupler phases preserve the split frequency on each first line while reversing the sign of the transfer. The six-holder exclusion holds for both charge preparations. It does not select the profile. The two preparations have separate bounds on a certain split, in the same four-count units. These bounds do not give a mass ordering. The outer rim is positive. Enlarging the core by one link can reverse its sign. The duration ordering reverses between held and mobile preparations. The partial forecast covers the resolved profile alone, with no absolute mass or species identification.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/README.md",
       "model/candidate_laws/reciprocal_seam_v4/research/group_records/profile.json",
@@ -1839,10 +1851,14 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/frozen_end.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/frozen_end.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/frozen_end.py",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_frozen_end.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_frozen_end.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/rim_price.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/rim_price.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/rim_price.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_rim_price.py"
     ],
     "row_review": {
-      "reading": "On the mobile nine the mean central charge exceeds .081 e and the two-link shell is below −.291 e on N, compared with above −.030 e on P. All four clock offsets and all inputs on each prepared pair of lines pass without selecting a charge after release. Uniform N gives zero throughout. Copying charges and vacancy after every visit reverses the neutral centre by count 40. Recording a singlet split answer changes an end exchange frequency while preserving the initial electric reading. Opposite coupler phases preserve the split frequency on each first line while reversing the sign of the transfer. The six-holder exclusion holds for both charge preparations. It does not select the profile.",
+      "reading": "On the mobile nine the mean central charge exceeds .081 e and the two-link shell is below −.291 e on N, compared with above −.030 e on P. All four clock offsets and all inputs on each prepared pair of lines pass without selecting a charge after release. Uniform N gives zero throughout. Copying charges and vacancy after every visit reverses the neutral centre by count 40. Recording a singlet split answer changes an end exchange frequency while preserving the initial electric reading. Opposite coupler phases preserve the split frequency on each first line while reversing the sign of the transfer. The six-holder exclusion holds for both charge preparations. It does not select the profile. The two preparations have separate bounds on a certain split, in the same four-count units. These bounds do not give a mass ordering.",
       "limit": "The outer rim is positive. Enlarging the core by one link can reverse its sign. The duration ordering reverses between held and mobile preparations. The partial forecast covers the resolved profile alone, with no absolute mass or species identification.",
       "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/README.md",
       "expected_mark": "⚠️"
@@ -1850,7 +1866,7 @@
   },
   "OW-15": {
     "status": "open",
-    "note": "After reconnecting a companion the stationary N minus P cost falls from +.18970 to +.04392 per sweep. Reselecting the lowest mobile lines reverses the ordering. Three relative beats predict a fourth. Independent central charges confirm both mobile internal angles. No common multiplier of magnitude at most 2,600 converts all four held and mobile cost gaps to the measured internal angles within the tested errors. A split mark raises the next four-count response by over .465 on N and .389 on P. These are relative action readings on one guide per preparation. On each first mobile line the entire conserved duration histogram is identical after two pulses with opposite transfers on the separate receiver. A six-holder receiver with exact total duration conservation cannot compare the mobile lines by that price. A common energy shift is also invisible to a separate neutral interference trial. The comparison includes the apparatus. Separate each body from its companion and predict both rest masses on one independent scale.",
+    "note": "After reconnecting a companion the stationary N minus P cost falls from +.18970 to +.04392 per sweep. Reselecting the lowest mobile lines reverses the ordering. Three relative beats predict a fourth. Independent central charges confirm both mobile internal angles. No common multiplier of magnitude at most 2,600 converts all four held and mobile cost gaps to the measured internal angles within the tested errors. A split mark raises the next four-count response by over .465 on N and .389 on P. These are relative action readings on one guide per preparation. On each first mobile line the entire conserved duration histogram is identical after two pulses with opposite transfers on the separate receiver. A six-holder receiver with exact total duration conservation cannot compare the mobile lines by that price. A common energy shift is also invisible to a separate neutral interference trial. An untouched vacancy question on the full sector prevents an exactly conserving price receiver from learning the two-line label. The comparison includes the apparatus. Separate each body from its companion and predict both rest masses on one independent scale.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/README.md",
       "model/candidate_laws/reciprocal_seam_v4/research/group_records/adjacent.json",
@@ -2517,10 +2533,14 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/frozen_end.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/frozen_end.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/frozen_end.py",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_frozen_end.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_frozen_end.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/rim_price.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/rim_price.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/rim_price.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_rim_price.py"
     ],
     "row_review": {
-      "reading": "After reconnecting a companion the stationary N minus P cost falls from +.18970 to +.04392 per sweep. Reselecting the lowest mobile lines reverses the ordering. Three relative beats predict a fourth. Independent central charges confirm both mobile internal angles. No common multiplier of magnitude at most 2,600 converts all four held and mobile cost gaps to the measured internal angles within the tested errors. A split mark raises the next four-count response by over .465 on N and .389 on P. These are relative action readings on one guide per preparation. On each first mobile line the entire conserved duration histogram is identical after two pulses with opposite transfers on the separate receiver. A six-holder receiver with exact total duration conservation cannot compare the mobile lines by that price. A common energy shift is also invisible to a separate neutral interference trial.",
+      "reading": "After reconnecting a companion the stationary N minus P cost falls from +.18970 to +.04392 per sweep. Reselecting the lowest mobile lines reverses the ordering. Three relative beats predict a fourth. Independent central charges confirm both mobile internal angles. No common multiplier of magnitude at most 2,600 converts all four held and mobile cost gaps to the measured internal angles within the tested errors. A split mark raises the next four-count response by over .465 on N and .389 on P. These are relative action readings on one guide per preparation. On each first mobile line the entire conserved duration histogram is identical after two pulses with opposite transfers on the separate receiver. A six-holder receiver with exact total duration conservation cannot compare the mobile lines by that price. A common energy shift is also invisible to a separate neutral interference trial. An untouched vacancy question on the full sector prevents an exactly conserving price receiver from learning the two-line label.",
       "limit": "The comparison includes the apparatus. Separate each body from its companion and predict both rest masses on one independent scale.",
       "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/README.md",
       "expected_mark": "🚧"
@@ -2528,7 +2548,7 @@
   },
   "OW-19": {
     "status": "open",
-    "note": "On six released pairs an unread stock record changes conserved work with opposite signs on the two placements. A fair reference gives zero first entropy response despite the signed work change. Pooling a common launch gives a joint entropy peak incompatible with a compact source in concentric proper balls. Keeping the launch label removes the peak. On two boundary-resolved pairs the entropy changes at fixed mean switch work. Establish a common active source and predict the galactic excess with amount and profile independent of the test data.",
+    "note": "On six released pairs an unread stock record changes conserved work with opposite signs on the two placements. A fair reference gives zero first entropy response despite the signed work change. Pooling a common launch gives a joint entropy peak incompatible with a compact source in concentric proper balls. Keeping the launch label removes the peak. On two boundary-resolved pairs the entropy changes at fixed mean switch work. A regional entropy slope can change with identical exchange frequencies and face distributions on a neutral Level 4 preparation. Establish a common active source and predict the galactic excess with amount and profile independent of the test data.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v4/openwave/GRAVITY.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/stress.json",
@@ -2580,10 +2600,18 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/transfer.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/transfer.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/transfer.mjs",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/transfer.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/transfer.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/bridge_region.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/bridge_region.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/bridge_region.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/bridge_turn.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/bridge_turn.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/bridge_turn.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_bridge_region.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_bridge_turn.py"
     ],
     "row_review": {
-      "reading": "On six released pairs an unread stock record changes conserved work with opposite signs on the two placements. A fair reference gives zero first entropy response despite the signed work change. Pooling a common launch gives a joint entropy peak incompatible with a compact source in concentric proper balls. Keeping the launch label removes the peak. On two boundary-resolved pairs the entropy changes at fixed mean switch work.",
+      "reading": "On six released pairs an unread stock record changes conserved work with opposite signs on the two placements. A fair reference gives zero first entropy response despite the signed work change. Pooling a common launch gives a joint entropy peak incompatible with a compact source in concentric proper balls. Keeping the launch label removes the peak. On two boundary-resolved pairs the entropy changes at fixed mean switch work. A regional entropy slope can change with identical exchange frequencies and face distributions on a neutral Level 4 preparation.",
       "limit": "Establish a common active source and predict the galactic excess with amount and profile independent of the test data.",
       "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_19/shared.md",
       "expected_mark": "🚧"
@@ -2615,7 +2643,7 @@
   },
   "OW-23": {
     "status": "open",
-    "note": "Ten two-charge distance increments agree at 1/36 per count. A quadratic action with auxiliary variables reproduces the measured eight-cut linear response on a finite window. An action with only the directly driven fluxes and finite memory fails inverse symmetry. A common ratio across two probe placements misses by over 6.97% on N and 11.87% on P at one or more placements. A cancellation in all eight mean fluxes leaves a nonzero response in one mean square on both stationary preparations. On the two held lines a discrete action with three exchange signs and the charge layout predicts both count-12 response slopes. A direct quadratic action on charge probabilities alone gives both signs wrong. An end exchange on N alone resolves a charged transfer phase and predicts a later contrast. Changing a companion phase moves that line with the internal response fixed. The signal depends on position. Establish an onset at an independently identified core radius that survives changes of apparatus.",
+    "note": "Ten two-charge distance increments agree at 1/36 per count. A quadratic action with auxiliary variables reproduces the measured eight-cut linear response on a finite window. An action with only the directly driven fluxes and finite memory fails inverse symmetry. A common ratio across two probe placements misses by over 6.97% on N and 11.87% on P at one or more placements. A cancellation in all eight mean fluxes leaves a nonzero response in one mean square on both stationary preparations. On the two held lines a discrete action with three exchange signs and the charge layout predicts both count-12 response slopes. A direct quadratic action on charge probabilities alone gives both signs wrong. An end exchange on N alone resolves a charged transfer phase and predicts a later contrast. Changing a companion phase moves that line with the internal response fixed. Two charged lines give different inverse response directions after removing overall strength. The distance survives rotating the two channels but changes with the physical question at the third holder. The signal depends on position. Establish an onset at an independently identified core radius that survives changes of apparatus.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/README.md",
       "model/candidate_laws/reciprocal_seam_v4/research/group_records/adjacent.json",
@@ -2923,10 +2951,14 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/test_transfer_action.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/transfer_action.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/transfer_action.md",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/transfer_action.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/transfer_action.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/charged_ports.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/charged_ports.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/charged_ports.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/threshold_readout/test_charged_ports.py"
     ],
     "row_review": {
-      "reading": "Ten two-charge distance increments agree at 1/36 per count. A quadratic action with auxiliary variables reproduces the measured eight-cut linear response on a finite window. An action with only the directly driven fluxes and finite memory fails inverse symmetry. A common ratio across two probe placements misses by over 6.97% on N and 11.87% on P at one or more placements. A cancellation in all eight mean fluxes leaves a nonzero response in one mean square on both stationary preparations. On the two held lines a discrete action with three exchange signs and the charge layout predicts both count-12 response slopes. A direct quadratic action on charge probabilities alone gives both signs wrong. An end exchange on N alone resolves a charged transfer phase and predicts a later contrast. Changing a companion phase moves that line with the internal response fixed.",
+      "reading": "Ten two-charge distance increments agree at 1/36 per count. A quadratic action with auxiliary variables reproduces the measured eight-cut linear response on a finite window. An action with only the directly driven fluxes and finite memory fails inverse symmetry. A common ratio across two probe placements misses by over 6.97% on N and 11.87% on P at one or more placements. A cancellation in all eight mean fluxes leaves a nonzero response in one mean square on both stationary preparations. On the two held lines a discrete action with three exchange signs and the charge layout predicts both count-12 response slopes. A direct quadratic action on charge probabilities alone gives both signs wrong. An end exchange on N alone resolves a charged transfer phase and predicts a later contrast. Changing a companion phase moves that line with the internal response fixed. Two charged lines give different inverse response directions after removing overall strength. The distance survives rotating the two channels but changes with the physical question at the third holder.",
       "limit": "The signal depends on position. Establish an onset at an independently identified core radius that survives changes of apparatus.",
       "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/README.md",
       "expected_mark": "🚧"
@@ -2950,7 +2982,7 @@
   },
   "OW-26": {
     "status": "open",
-    "note": "The electric difference reverses while a joint exchange and electric reading recovers the initial work on six independent pairs. The pair entropy slope alone fails a three-radius test with an unchanged independent exterior. At a live junction positive visit weights cannot match the full stationary entropy derivative and also balance every mean switch. The receiver resolves opposite switching contributions at identical mean prices. On two quiet templates a pre-return intervention changes mean work at zero whole-guide entropy slope. With all individual boundary reports the pair instead admits a nonzero entropy slope at fixed mean work on each template. Identify stress on the surveyed regions and derive an attractive inverse-square force between masses and its strength without fitting G.",
+    "note": "The electric difference reverses while a joint exchange and electric reading recovers the initial work on six independent pairs. The pair entropy slope alone fails a three-radius test with an unchanged independent exterior. At a live junction positive visit weights cannot match the full stationary entropy derivative and also balance every mean switch. The receiver resolves opposite switching contributions at identical mean prices. On two quiet templates a pre-return intervention changes mean work at zero whole-guide entropy slope. With all individual boundary reports the pair instead admits a nonzero entropy slope at fixed mean work on each template. A three-holder register on a six-holder path has a stationary entropy slope invisible to every visit price. The converse separation holds for suitable variations around every faithful stationary reference. Identify stress on the surveyed regions and derive an attractive inverse-square force between masses and its strength without fitting G.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v4/openwave/GRAVITY.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/stress.json",
@@ -3011,10 +3043,18 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/transfer.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/transfer.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/transfer.mjs",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/transfer.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/transfer.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/bridge_region.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/bridge_region.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/bridge_region.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/bridge_turn.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/bridge_turn.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/bridge_turn.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_bridge_region.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_bridge_turn.py"
     ],
     "row_review": {
-      "reading": "The electric difference reverses while a joint exchange and electric reading recovers the initial work on six independent pairs. The pair entropy slope alone fails a three-radius test with an unchanged independent exterior. At a live junction positive visit weights cannot match the full stationary entropy derivative and also balance every mean switch. The receiver resolves opposite switching contributions at identical mean prices. On two quiet templates a pre-return intervention changes mean work at zero whole-guide entropy slope. With all individual boundary reports the pair instead admits a nonzero entropy slope at fixed mean work on each template.",
+      "reading": "The electric difference reverses while a joint exchange and electric reading recovers the initial work on six independent pairs. The pair entropy slope alone fails a three-radius test with an unchanged independent exterior. At a live junction positive visit weights cannot match the full stationary entropy derivative and also balance every mean switch. The receiver resolves opposite switching contributions at identical mean prices. On two quiet templates a pre-return intervention changes mean work at zero whole-guide entropy slope. With all individual boundary reports the pair instead admits a nonzero entropy slope at fixed mean work on each template. A three-holder register on a six-holder path has a stationary entropy slope invisible to every visit price. The converse separation holds for suitable variations around every faithful stationary reference.",
       "limit": "Identify stress on the surveyed regions and derive an attractive inverse-square force between masses and its strength without fitting G.",
       "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/entropy.md",
       "expected_mark": "🚧"
@@ -3022,7 +3062,7 @@
   },
   "OW-27": {
     "status": "open",
-    "note": "Both neutral signals first reach holder 950 at count two. The phase contrast depends on the probe. Matching the launch price eliminates the original interference reading. With a supplied local phase at 925 and at most 14 counts per trial the receiver at 950 separates opposite changes of work and predicts two count-20 rates despite identical unpulsed position tables through count 17. A one-bit record changes first arrival rates on two prepared neutral transfers. The endpoints have identical face sums. Recover a bent light bearing and gravitational time dilation or a propagation delay on one calibrated geometry.",
+    "note": "Both neutral signals first reach holder 950 at count two. The phase contrast depends on the probe. Matching the launch price eliminates the original interference reading. With a supplied local phase at 925 and at most 14 counts per trial the receiver at 950 separates opposite changes of work and predicts two count-20 rates despite identical unpulsed position tables through count 17. A one-bit record changes first arrival rates on two prepared neutral transfers. The endpoints have identical face sums. Identical incoming half registers and paid rates can predict different regional purity after the boundary contact when the preparations have different cross-boundary correlations. Recover a bent light bearing and gravitational time dilation or a propagation delay on one calibrated geometry.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v4/openwave/GRAVITY.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/screening.json",
@@ -3075,10 +3115,18 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/transfer.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/transfer.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/transfer.mjs",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/transfer.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/transfer.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/bridge_region.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/bridge_region.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/bridge_region.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/bridge_turn.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/bridge_turn.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/bridge_turn.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_bridge_region.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_bridge_turn.py"
     ],
     "row_review": {
-      "reading": "Both neutral signals first reach holder 950 at count two. The phase contrast depends on the probe. Matching the launch price eliminates the original interference reading. With a supplied local phase at 925 and at most 14 counts per trial the receiver at 950 separates opposite changes of work and predicts two count-20 rates despite identical unpulsed position tables through count 17. A one-bit record changes first arrival rates on two prepared neutral transfers. The endpoints have identical face sums.",
+      "reading": "Both neutral signals first reach holder 950 at count two. The phase contrast depends on the probe. Matching the launch price eliminates the original interference reading. With a supplied local phase at 925 and at most 14 counts per trial the receiver at 950 separates opposite changes of work and predicts two count-20 rates despite identical unpulsed position tables through count 17. A one-bit record changes first arrival rates on two prepared neutral transfers. The endpoints have identical face sums. Identical incoming half registers and paid rates can predict different regional purity after the boundary contact when the preparations have different cross-boundary correlations.",
       "limit": "Recover a bent light bearing and gravitational time dilation or a propagation delay on one calibrated geometry.",
       "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/neighbour_phase.md",
       "expected_mark": "🚧"
@@ -3108,7 +3156,7 @@
   },
   "OW-30": {
     "status": "partial",
-    "note": "Squared frequencies follow massive dispersion within .035% in the small-gradient band and miss by over .59% at the wider setting. The finite action predicts an end mode below the gap. Equal wave energies can have different duration responses. On a separate neutral six-holder path a massive dispersion with a constant link ruler misses the third frequency by .01875 radians per sweep. The guide, field, carrier and clock calibration are supplied. The continued pattern change does not extend the two interior dispersion stops or identify a physical rest energy.",
+    "note": "Squared frequencies follow massive dispersion within .035% in the small-gradient band and miss by over .59% at the wider setting. The finite action predicts an end mode below the gap. Equal wave energies can have different duration responses. On a separate neutral six-holder path a massive dispersion with a constant link ruler misses the third frequency by .01875 radians per sweep. The two neutral branches predict a held sign change of the moving coincidence for each size from one to eight. The guide, field, carrier and clock calibration are supplied. The continued pattern change does not extend the two interior dispersion stops or identify a physical rest energy.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/step.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/test_three_cells.py",
@@ -3180,10 +3228,14 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/field_blind.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/field_blind.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/field_blind.py",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/test_field_blind.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/test_field_blind.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/cluster_flight.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/cluster_flight.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/cluster_flight.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/test_cluster_flight.py"
     ],
     "row_review": {
-      "reading": "Squared frequencies follow massive dispersion within .035% in the small-gradient band and miss by over .59% at the wider setting. The finite action predicts an end mode below the gap. Equal wave energies can have different duration responses. On a separate neutral six-holder path a massive dispersion with a constant link ruler misses the third frequency by .01875 radians per sweep.",
+      "reading": "Squared frequencies follow massive dispersion within .035% in the small-gradient band and miss by over .59% at the wider setting. The finite action predicts an end mode below the gap. Equal wave energies can have different duration responses. On a separate neutral six-holder path a massive dispersion with a constant link ruler misses the third frequency by .01875 radians per sweep. The two neutral branches predict a held sign change of the moving coincidence for each size from one to eight.",
       "limit": "The guide, field, carrier and clock calibration are supplied. The continued pattern change does not extend the two interior dispersion stops or identify a physical rest energy.",
       "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_30/README.md",
       "expected_mark": "⚠️"

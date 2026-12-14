@@ -2,6 +2,8 @@
 
 **A local comparison recovers the change of field energy over the complete Level 3 chart.** On the sharp launch the lower is back at holder 84 on 98.17% of trials after four counts. The field still carries .166280 above vacuum in the specified energy units. One face alone can give the wrong sign. The difference of the two driven faces, with neighbouring fluxes to undo the last field step, works on all four visits and six preparations.
 
+**[Hold both stocks after the fourth visit](coast.md)** and keep the correlations of every outcome. The transverse energy remains constant through count 50 while the local signal falls and then rises again.
+
 This is a test of the [experimental joint matter and field operation](ACTION.md). The registered v4 tree release holds the exterior fixed. Its scorecard grades and specification stay unchanged. Both the local readings and the complete comparison below are predictions of the same simulation. The checks distinguish what local information suffices for this calculation.
 
 [Source and calibration](sphere_input.py) · [Full field](sphere_field.py) · [Readings](sphere_field.json) · [Local balance](two_faces.py) · [Local records](two_faces.json) · [Scalar reduction in Lean](TwoFaces.lean) · [Numerical checks](test_two_faces.py)

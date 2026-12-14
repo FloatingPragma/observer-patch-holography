@@ -1,5 +1,7 @@
 # Row 14 · Does a neutral centre become positive on its own?
 
+**[The vacancy test](../row_13/rim_price.md)** compares the two mobile preparations under exact price conservation. Different bounds for forcing separation cannot decide their rest-mass ordering.
+
 **[The same local conservation test](../row_13/frozen_end.md)** rules out reading either low line with six consecutive holders on both mobile preparations. It leaves selection of the charge profile open.
 
 **[A separate receiver](../row_13/matched_receiver.md)** changes the division frequency on both mobile preparations. A sign control gives the same frequency while reversing the work. The preparation and coupling matter when comparing the charge profile with a disturbed copy. The reading leaves the choice of core open.

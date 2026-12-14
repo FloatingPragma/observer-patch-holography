@@ -2,6 +2,8 @@
 
 14 December 2026 · [Rule](../SPEC.md) · [Local scorecard](../SCORECARD.md) · [OpenWave tests](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L114-L128) · [Assessment rules](../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#readings-routes-and-theorem-led-rows)
 
+**[One untouched vacancy question](row_13/rim_price.md)** rules out reading the low-line identity with an exactly conserving pulse. [Two end channels](threshold_readout/charged_ports.md) measure a change of inverse response with frequency. [Three holders](row_26/bridge_region.md) can distinguish regional entropy from the prices of all visits. These tests retain the assessments. [The pulse comparison on a live face](joint_field/neighbour.md) concerns the separate joint proposal.
+
 **[An end exchange from N alone](threshold_readout/transfer_action.md)** gives a charged response whose frequency shifts with the companion. [Exact conservation](row_13/frozen_end.md) limits how locally a receiver can read the mobile lines. [A neutral control](rest_reference/field_blind.md) distinguishes relative phase from rest energy. No grade changes follow.
 
 **[Three exchange signs restore a prediction](threshold_readout/sign_action.md)** for a held guide. The [mobile guide](row_13/matched_receiver.md) can transfer work in opposite directions at the same separation frequency. [Two six-holder releases](row_26/relay.md) test which measurement preserves a moving group. Their [local entropy and work](row_26/local_entropy.md) vary independently. The new comparisons retain the existing assessments. The [joint field on Level 3](joint_field/SPHERE.md) tests a separate extension and earns no credit here.

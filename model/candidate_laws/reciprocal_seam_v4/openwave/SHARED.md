@@ -2,6 +2,10 @@
 
 14 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
 
+**[One to eight neutral uppers](rest_reference/cluster_flight.md)** give a size-dependent travelling fringe on the Level 202 guide. A [late return on a complete field chart](joint_field/coast.md) occurs during free propagation alone. These are separate timing controls for mass inference.
+
+**[Can a local price pay for motion?](joint_field/neighbour.md)** On a live face, keeping the magnetic step and varying the electric gate cannot conserve the inherited field quadratic plus [any bounded addition](joint_field/split_price.md) for all inputs with charge transfer. This constrains proposed extensions. On registered v4 [exact duration conservation](row_13/rim_price.md) protects a pair of lines while the [regional entropy](row_26/bridge_turn.md) can miss a paid exchange.
+
 **[A receiver on six consecutive holders](row_13/frozen_end.md)** cannot transfer the conserved duration price on either mobile line under exact sector conservation. [Interference without any electric write](rest_reference/field_blind.md) measures a relative frequency. [A charged comparison](threshold_readout/transfer_action.md) also measures the companion phase. None fixes a mass scale.
 
 **[Two quiet junctions](row_26/relay.md)** let the same release test motion, colour order and work. [One local reading](row_26/singlet_port.md) constrains the colour preparation. [Resolving the boundary](row_26/local_entropy.md) still allows the local entropy to change at fixed mean work. On the mobile nine a [second pair](row_13/matched_receiver.md) independently measures a transfer during a separation attempt. On the held nine [three signs and the charges](threshold_readout/sign_action.md) give a tested discrete action.

@@ -1,5 +1,7 @@
 # Row 15 · Can the two nines be weighed separately?
 
+**[A receiver that preserves one vacancy question](../row_13/rim_price.md)** cannot learn the low-line label under exact duration conservation across the full sector. The result bounds the price of a complete separation on both mobile preparations.
+
 **[A small receiver has a strict limit](../row_13/frozen_end.md)** when the combined duration price is conserved exactly on the full sector. [A neutral calibration](../rest_reference/field_blind.md) shows how relative vibrations survive an undetermined common rest price.
 
 **[A receiver reads a transfer during separation](../row_13/matched_receiver.md)** from three terminal frequencies. On each first line two pulse signs give exactly the same distribution of conserved duration prices and opposite signs of active work. The controls still require a matched apparatus and a common rest reference.

@@ -1,5 +1,7 @@
 # Row 13 · Do three tagged groups persist together?
 
+**[One untouched holder suffices](rim_price.md)** to protect the two-line information if the receiver conserves the total duration price exactly. A certain split at the vacancy then costs more than .867 on N and 1.076 on P in the four-count units.
+
 **[How far must the receiver reach?](frozen_end.md)** Exact conservation of the total duration price over the sector prevents a pulse on six consecutive active holders from reading either of the two low lines. Exchanging whole copies works.
 
 **[A second contact supplies work during a separation attempt](matched_receiver.md)** on the same mobile N and P preparations. Its three position readings measure the transfer independently. Reversing a smaller pulse reverses the work at unchanged separation frequency. The coupling is supplied. On a smaller neutral group a [single terminal reading](../row_26/singlet_port.md) bounds the singlet weight before transfer.

@@ -2,6 +2,10 @@
 
 13 December 2026 · [Research question](PLAN.md) · [Registered v4](../../SPEC.md) · [Earlier stopped experiment](../../research/observer_clock/RECEIVER.md) · [Derivation](ACTION.md) · [Area test](AREA.md)
 
+**[Follow the field through count 50](coast.md)** with exchange disabled after four visits. A late rise of the local electric second moment is reproducible on the freely evolving field.
+
+**[Opposite pulses on a neighbouring face](neighbour.md)** leave all of the pair's incident electric and matter readings unchanged while their field work differs. A [structural bound](split_price.md) rules out an exact cure by changing the electric matrix alone with the final shear fixed and a bounded correction to the field price.
+
 **[What can these field readings weigh?](pair_region.md)** Two preparations at the same transverse energy predict different entropy responses on faces 40 and 41. A [registered neutral control](../rest_reference/field_blind.md) has a matter frequency even with no transverse signal.
 
 **[A complete Level 3 field test](SPHERE.md)** follows one active pair on 395 faces for four matched records. A [single face](one_face.md) detects an energy change invisible in all the mean fields and recovers its size on the first comparison. Repeating that inference at the next count gives the wrong sign. This test belongs to the experimental joint proposal.
