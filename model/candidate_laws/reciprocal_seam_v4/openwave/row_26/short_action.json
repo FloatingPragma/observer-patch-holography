@@ -1,0 +1,106 @@
+{
+  "chart": {
+    "level": 4,
+    "manifest_sha256": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6",
+    "archive_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+    "holders": [
+      288,
+      291,
+      290,
+      481,
+      483,
+      480
+    ],
+    "priorities": [
+      22,
+      21,
+      24,
+      1,
+      2
+    ],
+    "bridges": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "field": [
+      1,
+      2,
+      3,
+      4,
+      -1
+    ],
+    "sum_squares": 85,
+    "positive": [
+      288,
+      290,
+      291,
+      480,
+      481,
+      483
+    ],
+    "negative": [
+      401,
+      494
+    ],
+    "release": "20261203-electric-seams-v1",
+    "seed": 2026120113,
+    "run_index_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a"
+  },
+  "physical_scale": 0.3926990817,
+  "trials": {
+    "marker": {
+      "dimension": 1,
+      "repeats": [
+        "2/3",
+        "3/4",
+        "2/3"
+      ],
+      "Q": "4",
+      "D3": "146",
+      "pressure": "2",
+      "ticket_slope": 0.0140554845,
+      "required_slope": 10.00668224,
+      "snapshot_ceiling": 13.1806020964,
+      "snapshot_scale_ceiling": 0.5172553915,
+      "minimum_answers": 32,
+      "minimum_positive_bits_lower": 4.9268158391
+    },
+    "signed": {
+      "dimension": 35,
+      "repeats": [
+        "2/3",
+        "3/4",
+        "2/3"
+      ],
+      "Q": "4",
+      "D3": "146",
+      "pressure": "2",
+      "ticket_slope": 0.0140554845,
+      "required_slope": 10.00668224,
+      "snapshot_ceiling": 9.5774249472,
+      "snapshot_scale_ceiling": 0.3758534439,
+      "minimum_answers": 1120,
+      "minimum_positive_bits_lower": 10.056098856
+    },
+    "triples": {
+      "dimension": 5,
+      "repeats": [
+        "3/5",
+        "3/5",
+        "3/5"
+      ],
+      "Q": "48/5",
+      "D3": "1872/5",
+      "pressure": "18/5",
+      "ticket_slope": 0.0360436534,
+      "required_slope": 25.6609714428,
+      "snapshot_ceiling": 11.5656545281,
+      "snapshot_scale_ceiling": 0.1769933739,
+      "minimum_answers": 963051998,
+      "minimum_positive_bits_lower": 29.8331093355
+    }
+  }
+}

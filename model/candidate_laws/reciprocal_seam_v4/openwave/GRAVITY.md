@@ -4,6 +4,12 @@
 
 **The observer measurement and objective reality are two different claims.** The [field probes at 73](row_27/marked_clock.md) resolve both the direction of arrival and the launch correlation. The observers can agree on those events. A gravitational claim concerns the geometry they reconstruct together. The same source must predict a free release, a clock interval and a bearing there.
 
+## Can the cost of sharing a record fix the area scale?
+
+**The same information can have different costs.** On a [prepared six-holder guide](row_26/letter_cost.md), five recipients recover a missing colour after three continuing visits. With a chosen reference, the change in the reader’s score cancels the entropy slope at all three trial radii. Randomizing the reference preserves every answer and removes the score change. At the first radius the [three later choices](row_26/late_choice.md) force a worst error of at least 1.5 times the entropy slope in magnitude for any single earlier area estimate in the same units. [Observers 290 and 291](row_19/letter_mark.md) can independently detect the effect of an earlier mark at 481. These are simulated comparisons. The delivery apparatus consumes the original preparation.
+
+A proof must fix which alternatives the actual boundary can carry under the permitted operations and relate their cost to an independently surveyed area. On [Level 202](row_28/relay_capacity.md), changing the preparation changes the number of messages the same five recipients can distinguish. Even a [snapshot of all six colour readings](row_26/short_action.md) has too few outcomes for the proposed conversion from phase to stress on the extended stationary family. No universal area per answer or stress per visit follows from these tests.
+
 ## The three comparisons that can close the gravity argument
 
 **Measure shape independently.** The [shell experiment](row_26/angular_area.md) pairs the proper distance between neighbouring shells with the separation of two fixed bearings. Inner and middle preparations have the same total score, sweep-mean pressure and mean phase. At matched volumes their required area slopes are in ratios 2, 15/11 and 35/31. The calculation removes first-order rim motion about a flat reference. These are predictions. [Even perfect radial timing](row_26/RadialBlind.lean) admits arbitrary values of all three slopes in the smooth comparison family. A transverse measurement at 291 separates two examples.
