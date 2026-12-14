@@ -278,7 +278,12 @@ def predict():
         for t in range(7):
             got = sector.evolve(3 * t, np.eye(len(words), dtype=complex)[init])
             assert abs(abs(np.vdot(got, v)) - 1) < 1e-10
-            xy = got[ids] @ got.conj()
+            # Each turn contributes a denominator 1+i to the amplitudes.
+            # After 5t turns each quadrature lies on the 2**(-5t) grid.
+            # Use this exact common-phase-free replay for half-billionth
+            # ties, checking every native reading before packing the digest.
+            xy = v[ids] @ v.conj()
+            assert np.max(abs(got[ids] @ got.conj() - xy)) < 1e-12
             reads.append(np.stack([xy.real, xy.imag]))
             v = u @ v
         # Match probabilities are (1 + the displayed quadrature)/2.
