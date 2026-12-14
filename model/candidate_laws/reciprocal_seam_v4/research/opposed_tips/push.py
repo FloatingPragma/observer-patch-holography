@@ -19,17 +19,17 @@ DURATION = 32768
 WAITS = (8, 64, 512, 4096, 32768)
 
 
-def spin(f, hand, j=0):
+def spin(f, hand, j=0, *, prepared=None):
     """Project onto a half-turn flag while retaining the two probabilities."""
     if hand not in (1, -1):
         raise ValueError("Invalid flag")
-    x = tip.cool(f=f)[0]
+    x = tip.cool(f=f)[0] if prepared is None else prepared
     v = (x+hand*contacts.axis(j) @ x)/2
     weight = float(np.linalg.norm(v)**2)
     return v/sqrt(weight), weight
 
 
-def pulse(f, angle=ANGLE, counts=COUNTS, **settings):
+def pulse(f, angle=ANGLE, counts=COUNTS, *, prepared=None, **settings):
     """Evolve all occupied columns, with a second bank for one additional lower."""
     p = (angle, 0., 0.)
     h = contacts.release(p, f, **settings)
@@ -39,7 +39,7 @@ def pulse(f, angle=ANGLE, counts=COUNTS, **settings):
     full = step[:, contacts.N:]
     rows = []
     for hand in (1, -1):
-        x, prob = spin(f, hand)
+        x, prob = spin(f, hand, prepared=prepared)
         home = np.r_[x, 0*x]
         away = np.r_[0*x, x]
         # Positive flag of the signed link current divided by the contact gain.

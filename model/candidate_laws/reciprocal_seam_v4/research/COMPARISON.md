@@ -2,6 +2,13 @@
 
 **[Reciprocal Seam (v3)](../../reciprocal_seam/README.md) is the active reference. [Reciprocal Seam v4](../README.md) is the lead research candidate.** Each experiment below names its own preparation and operation. The [registered v4 exchange](../SPEC.md) and reference data are unchanged.
 
+**[Does a push measure the price of a charged return?](opposed_tips/README.md)**
+Current and transfer readings predict the work of a second
+push at two electric biases. A parked charge measures the
+same recoil. On three receivers the same fit predicts 144
+rates after a local electric intervention. The comparison
+uses a filled array with coherent terminal routing.
+
 **[Does a charged return keep its price while moving?](charged_tip/README.md)**
 One electric link costs .007592 phase units for a lower and
 zero for the upper on the same prepared spatial pair. The

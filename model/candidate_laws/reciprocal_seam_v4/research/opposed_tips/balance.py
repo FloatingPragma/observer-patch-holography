@@ -88,7 +88,10 @@ def sample(trials=2_000_000, seed=811, risk=.01):
         a, b = intervals["rest"]
         c, d = intervals["moving"]
         w, z = intervals["withdrawal"]
+        # If both signs have a common offset relative to the store, the two
+        # signed frequencies are m+offset and -m+offset.
         rows.append(dict(**r, hits=hits, rest=(a, b), moving=(c, d),
-                         vacancy=(-z, -w), recoil=(c-b, d-a)))
+                         vacancy=(-z, -w), recoil=(c-b, d-a),
+                         offset=((a+w)/2, (b+z)/2)))
     return dict(trials=trials, seed=seed, risk=risk, rates=rates, error=error,
                 waits=push.WAITS, rows=rows)
