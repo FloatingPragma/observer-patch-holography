@@ -186,6 +186,36 @@ last electric coefficient by 25% gives four discrepancies above
 This tests transfer of a local price between preparations. It
 does not transfer a rest energy or a species label.
 
+### Can Level 202 alone predict the Level 4 recoil?
+
+Use the [two price changes](../../row_23/turn_scale.md) at the
+same pair on radius 7,904. This time the initial order is recorded.
+The common exchange rate g is positive and at most 1700π. For
+the squared-cut changes −3 and 5, use the two tag frequencies,
+the two flip frequencies and just the −3 signed mean. Retain the
+10⁻⁸ allowance per reading. The second price resolves the
+rotation ambiguity within this range. As in the
+[star and guide test](../../row_23/price_transfer.md), assume the
+generator per continuing count transfers. The targets were known
+when designing the comparison. None enter the calibration.
+
+Use t as above and w = g√(1+t²). The predicted push is 72rg,
+between .6666652 and .6666682 radians per cell. The predicted
+shift is w−g per count and the inverse curvature is
+sin(2w) [w/(g sin w)]² in sweeps per squared cell. Propagate
+the two fitted intervals with 10⁻¹³ extra outward padding.
+
+| Level 4 f | Predicted shift | Predicted inertia |
+|---|---:|---:|
+| −1, −2 | .0001227946 to .0001227957 | 2.0001333 to 2.0001350 |
+| 0, −3 | .0011044613 to .0011044708 | 2.0012027 to 2.0012044 |
+
+All twelve measured intervals lie inside the respective forecasts.
+The high-field control misses the push. The reduced gain control
+misses the inertia. This identifies a common local calibration
+for these tests while leaving the conversion to laboratory units
+and the rest interpretation separate.
+
 ## 2b · What could the primary history resolve?
 
 [Observer 0](../../slice202/window.md) has 13,952 elapsed intervals

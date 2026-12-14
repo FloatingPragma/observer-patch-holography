@@ -10,6 +10,7 @@ import pytest
 
 from ....runner import check
 from ...row_23 import held_scale as held
+from ...row_23 import turn_scale
 from ...slice202 import window
 from .. import one_calibration, planck
 from . import catalogue
@@ -155,6 +156,39 @@ def test_hidden_age_transfer_in_both_directions():
                     assert max(delta) < 1e-9 < min(radius)
                 else:
                     assert min(delta) > .000066 > 2*max(radius)
+
+
+def test_two_prices_at_level_202_predict_level_4_recoil_and_clock():
+    calibration = json.loads(turn_scale.OUT.read_bytes())
+    assert calibration["manifest"] == json.loads(held.OUT.read_bytes())["manifest"]
+    fit = turn_scale.infer(calibration["rows"])
+    # Outward padding in addition to the stated 1e-8 resolution per mean.
+    pad = iv.mpf([-1, 1])*1e-13
+    ratio = iv.mpf(list(fit["ratio"]))+pad
+    gain = iv.mpf(list(fit["g"]))+pad
+    impulse = 72*ratio*gain
+    assert .6666652 < impulse.a < impulse.b < .6666682
+    data = json.loads((ROOT / "source_push.json").read_bytes())
+    clocks = json.loads((ROOT / "single_end.json").read_bytes())
+    for push, row in zip(data["panels"], clocks["panels"], strict=True):
+        f = push["field"]
+        assert f == row["field"]
+        t = (3*f+4.5)*ratio
+        h = gain*t**2/(1+iv.sqrt(1+t**2))
+        w = gain+h
+        inertia = iv.sin(2*w)*(w/(gain*iv.sin(w)))**2
+        if f in (-1, -2):
+            assert .0001227946 < h.a < h.b < .0001227957
+            assert 2.0001333 < inertia.a < inertia.b < 2.0001350
+        else:
+            assert .0011044613 < h.a < h.b < .0011044708
+            assert 2.0012027 < inertia.a < inertia.b < 2.0012044
+        obs = trip.send.push.estimate(push["blank"], push["readings"])
+        for prediction, observed in ((inertia, obs["inertia"]), (impulse, obs["push"]),
+                                     (h, row["ends"]["receiver"]["mean"])):
+            assert prediction.a < observed[0] < observed[1] < prediction.b
+    assert data["high"]["measured"]["push"][0] > impulse.b
+    assert data["reduced"]["measured"]["inertia"][0] > inertia.b
 
 
 def test_relative_phase_resolution_even_with_an_ideal_reference():
