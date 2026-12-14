@@ -102,11 +102,10 @@ main candidate native repair law, which must supply the observations used to
 identify particles, clocks, geometry and gravity. Its creator supplies the
 architecture before execution. The
 [flagship synthesis](../flagship/from_observer_consensus_to_standard_physics.pdf)
-lists what its observers record and the links that remain. Every test compares
-distributions of admissible observer records with what observers in our world
-record: the state of the simulation is no physical space, and its field
-theorem approximates admissible readouts on a supplied radial interval with a
-supplied hyperbolic evolution.
+lists what its observers record and the links that remain. A test of physical
+agreement compares distributions of admissible observer records with what
+observers in our world record. The field theorem approximates admissible
+readouts on a supplied radial interval with a supplied hyperbolic evolution.
 
 **The construction target is an executable realization of OPH's observer
 algebra whose shared measurement statistics reproduce the observable
@@ -216,6 +215,51 @@ measurements and their agreed operational meanings. Those meanings must
 predict the correlations and intervention responses observers actually find.
 The claim that OPH achieves this for nature requires the construction and
 evidence specified above; the interpretation alone supplies no verdict.
+
+## What an experiment tests
+
+An experiment can address any subset of 1, 2a and 2b. State the conclusion
+separately for each scope it addresses.
+
+**1. Substrate.** Specify a defect in the computational substrate and the
+operations under which it is protected. Give the precise invariant, its
+domain and the boundary conditions. Conservation of total charge, for
+example, permits a localized charge to disperse. Claiming localization
+requires a bound on where the charge can go and for how long.
+
+**2. Observer perspective.** Start from what named observers measure,
+compare and record. Identify which records the law supplies and which
+require an added instrument.
+
+**2a. Effective quantum field.** One or more observers measure detector
+responses to a specified preparation. Give the outcome probabilities and
+the correlations or changes under intervention that identify the proposed
+field description. For an effective quantum field in three spatial dimensions
+and one time dimension, say which spatial and temporal comparisons the
+experiment establishes and which it assumes. A protected defect acquires a particle interpretation
+only through a demonstrated link to such readings.
+
+**2b. Emergent consensus universe (“objective reality”).** This term refers
+to the shared causal history and the spacetime geometry justified by it.
+The detector readings in 2a supply evidence. A geometric conclusion is
+shared to the extent that it holds across reconstructions consistent with
+the agreed comparisons and calibration. Specify the observers and the causal
+history they agree on. Their records can establish which events precede
+others while leaving elapsed durations undetermined. A claim of effective
+3+1 spacetime must establish how a geometry with three spatial dimensions
+and one time dimension predicts their calibrated clock and signal
+comparisons wherever their descriptions overlap.
+
+**Reporting an experiment.** Give the scope and claim, law and preparation,
+observer or substrate test, comparison and uncertainty. Include a control
+whose predicted result differs and state which alternatives survive.
+
+To connect claims, give the map between the tested quantities on the same
+domain, including references, units and errors. A finite theorem can supply
+the implication. Cite it beside the measurement of its exact premise and
+account for every other hypothesis. Once the chain closes, the predicted
+reading follows within the propagated error even when direct detection is
+out of reach. A supplied identification keeps that inference conditional.
 
 ## Terms with different mathematical roles
 

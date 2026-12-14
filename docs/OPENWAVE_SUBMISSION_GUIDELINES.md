@@ -2,6 +2,8 @@
 
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
+State what each experiment tests. Use any combination of **1 · Substrate** (protected defects, allowed operations and invariant), **2a · Observer measurements** (named detectors, clocks and the effective quantum field description) and **2b · Emergent consensus universe (“objective reality”)** (agreed events and causal order, then any calibrated 3+1D spacetime geometry). Both 2a and 2b are observer perspectives. Name the comparison or finite implication linking the claims, its domain and any open premise. [What an experiment tests](INTERPRETATION_AND_TERMS.md#what-an-experiment-tests)
+
 A finite theorem can establish a row's observable consequence from an experimentally accessible precursor. Name what each observer records, how their comparison establishes the exact premise, and which theorem forces the claimed shared records to follow. When every premise on that construction and domain is established, the chain is complete even if the final effect is below the local detector's sensitivity. Include the propagated uncertainty and address the actual published criterion, including any explicitly requested platform experiment. [Research instructions](../AGENTS.md#closing-a-physical-premise)
 
 These guidelines bind every contributor and agent who works toward a row of the OpenWave comparison table from this

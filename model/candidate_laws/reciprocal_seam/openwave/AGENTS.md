@@ -2,6 +2,8 @@
 
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
+State what each experiment tests. Use any combination of **1 · Substrate** (protected defects, allowed operations and invariant), **2a · Observer measurements** (named detectors, clocks and the effective quantum field description) and **2b · Emergent consensus universe (“objective reality”)** (agreed events and causal order, then any calibrated 3+1D spacetime geometry). Both 2a and 2b are observer perspectives. Name the comparison or finite implication linking the claims, its domain and any open premise. [What an experiment tests](../../../../docs/INTERPRETATION_AND_TERMS.md#what-an-experiment-tests)
+
 ## Start with an observable excitation
 
 Choose a named comparison from the [Collider catalogue](https://ldc.floatingpragma.ai/catalogue.html). Use [the field witnesses](row_09/quiet_witness/README.md) and [their exported readings](https://ldc.floatingpragma.ai/LSS/data/observer-readings/quiet-witness.json) to check the location of a sharp product without using its archived outcome in the inference. Separate disjoint observers, later simulated measurements, any local answer and the withheld check. Use the indistinguishable alternatives as controls for a proposed identification. Add further discriminating records to the catalogue and its data alongside the research result.
