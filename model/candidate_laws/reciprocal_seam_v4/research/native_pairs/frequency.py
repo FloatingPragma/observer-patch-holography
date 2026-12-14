@@ -35,7 +35,7 @@ def launches(f):
     return np.clip(rates, 0., 1.), float(drift)
 
 
-def fit(data, error):
+def half_angle(data, error):
     """The unknown half-frequency lies in (0, pi/2). Resolve each wrap from the last."""
     if len(data) != len(TIMES):
         raise ValueError("Missing or repeated visits")
@@ -63,6 +63,11 @@ def fit(data, error):
         hi = min(hi, (angle+2*pi*j+half)/(2*t))
         if lo > hi:
             raise ValueError("No consistent winding")
+    return lo, hi
+
+
+def fit(data, error):
+    lo, hi = half_angle(data, error)
     if 2*cos(lo) >= 1:
         raise ValueError("Motion compatible with zero rest price")
     m = (acos(2*cos(lo)), acos(2*cos(hi)))

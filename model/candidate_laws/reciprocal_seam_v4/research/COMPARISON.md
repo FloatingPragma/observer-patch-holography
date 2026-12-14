@@ -2,6 +2,13 @@
 
 **[Reciprocal Seam (v3)](../../reciprocal_seam/README.md) is the active reference. [Reciprocal Seam v4](../README.md) is the lead research candidate.** Each experiment below names its own preparation and operation. The [registered v4 exchange](../SPEC.md) and reference data are unchanged.
 
+**[Can ordinary v4 releases supply the charged clock?](native_pairs/README.md)**
+Two cables and neutral comparisons preserve the five-input
+delivery and predict 96 local rates from motion. The work
+and phase readings agree. A finite impulse separates the
+discrete clock from continuous inertia. Short timing changes
+introduce competing low modes.
+
 **[Does a push measure the price of a charged return?](opposed_tips/README.md)**
 Current and transfer readings predict the work of a second
 push at two electric biases. A parked charge measures the
