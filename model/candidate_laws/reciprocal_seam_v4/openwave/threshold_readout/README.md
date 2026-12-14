@@ -1,5 +1,7 @@
 # When does a measured charge line first affect a probe?
 
+**[The fork comparison](fork_price.md)** predicts one receiver's static response from another even when the sign changes between preparations. [An average of two phase settings](fork_mixture.md) recovers the crossing probability with the stationary lines unresolved. The altered interaction gives a distinct value.
+
 **[A common return path](matched_return.md)** measures the same strength on two charged lines after calibration. A change at the crossing breaks the prediction.
 
 **[Two channels suffice to infer a change of direction](charged_ports.md)** in the charged inverse action. The comparison is invariant under common changes of basis and depends on which response the third holder keeps.

@@ -1,5 +1,7 @@
 # Row 15 · Can the two nines be weighed separately?
 
+[Two local repeat readings](../row_13/price_disturbance.md) bound the price of a certain separation if the guide and receiver conserve their combined stationary price. [The return comparison](../row_13/low_return.md) constrains the change of that price even without a high launch. Neither test fixes the energy of the isolated bodies.
+
 **[The collective price test](../row_13/last_price.md)** forbids transfer through any proper subset on the low pair. It concerns the stationary duration price. A separation experiment must still account for contact changes and their work.
 
 **[A receiver that preserves one vacancy question](../row_13/rim_price.md)** cannot learn the low-line label under exact duration conservation across the full sector. The result bounds the price of a complete separation on both mobile preparations.

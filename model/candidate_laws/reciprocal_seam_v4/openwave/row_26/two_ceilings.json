@@ -1,0 +1,109 @@
+{
+  "source": {
+    "release": "20261203-electric-seams-v1",
+    "level": 3,
+    "seed": 2026120113,
+    "manifest_sha256": "3d219cfc680b34b9ac5a66d3b6e870b5d0a23f1e7370322791dee0dac3801135",
+    "archive_sha256": "61bfc1810eefd91ab2fdd49aaba7e90a5ba15c5ad3598ba4e42c86052848d130",
+    "electric_sha256": "232b8adbd9b1aac8d497e4462799ffc944527d787fea9af06c4c81ad02ed8dcb",
+    "owners": 1278,
+    "seams": 1671,
+    "faces": 395,
+    "bridges": 76,
+    "link": [
+      84,
+      87
+    ],
+    "seam": 123,
+    "priority": 31,
+    "sides": [
+      [
+        40,
+        1
+      ],
+      [
+        41,
+        -1
+      ]
+    ],
+    "colours": [
+      116,
+      344,
+      119
+    ],
+    "paths": [
+      [
+        116,
+        84
+      ],
+      [
+        344,
+        84
+      ],
+      [
+        119,
+        116,
+        84
+      ]
+    ],
+    "link_mean": -0.598089964609,
+    "square": 4.303371918968
+  },
+  "compact_action_sha256": "fc13dcfb346b8998153e65dffc5cfd603811897c7a70854f1a5ba4ad7d1e68d4",
+  "variance_millionths": 1000,
+  "cut_millionths": -5,
+  "face7_square_tolerance": 4e-08,
+  "controls": [
+    {
+      "faces": [
+        7,
+        33,
+        37,
+        39,
+        40,
+        41,
+        47,
+        49
+      ],
+      "covariance_millionths": 30,
+      "costs_millionths": [
+        3003042,
+        2657998,
+        5674351,
+        5647730
+      ],
+      "slope": 0.0133105,
+      "ideal_nats": 4.620175e-07,
+      "guaranteed_nats": 4.356165e-07
+    },
+    {
+      "faces": [
+        7,
+        24,
+        33,
+        37,
+        38,
+        39,
+        40,
+        41,
+        46,
+        47,
+        49,
+        127,
+        128
+      ],
+      "covariance_millionths": -30,
+      "costs_millionths": [
+        3304723,
+        2809892,
+        6095995,
+        6133236
+      ],
+      "slope": -0.0186205,
+      "ideal_nats": 4.627625e-07,
+      "guaranteed_nats": 4.257415e-07
+    }
+  ],
+  "measured_proper_volume": null,
+  "measured_area": null
+}

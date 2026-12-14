@@ -1,0 +1,105 @@
+{
+  "compact_action_sha256": "fc13dcfb346b8998153e65dffc5cfd603811897c7a70854f1a5ba4ad7d1e68d4",
+  "source": {
+    "release": "20261203-electric-seams-v1",
+    "level": 3,
+    "seed": 2026120113,
+    "manifest_sha256": "3d219cfc680b34b9ac5a66d3b6e870b5d0a23f1e7370322791dee0dac3801135",
+    "archive_sha256": "61bfc1810eefd91ab2fdd49aaba7e90a5ba15c5ad3598ba4e42c86052848d130",
+    "electric_sha256": "232b8adbd9b1aac8d497e4462799ffc944527d787fea9af06c4c81ad02ed8dcb",
+    "owners": 1278,
+    "seams": 1671,
+    "faces": 395,
+    "bridges": 76,
+    "link": [
+      84,
+      87
+    ],
+    "seam": 123,
+    "priority": 31,
+    "sides": [
+      [
+        40,
+        1
+      ],
+      [
+        41,
+        -1
+      ]
+    ],
+    "colours": [
+      116,
+      344,
+      119
+    ],
+    "paths": [
+      [
+        116,
+        84
+      ],
+      [
+        344,
+        84
+      ],
+      [
+        119,
+        116,
+        84
+      ]
+    ],
+    "link_mean": -0.598089964609,
+    "square": 4.303371918968
+  },
+  "cap_sizes": [
+    8,
+    12,
+    13
+  ],
+  "same_minus_opposite_millionths": [
+    60382,
+    89497,
+    -93017
+  ],
+  "if_common_nonnegative_kernel": [
+    {
+      "flat_y_inside_middle_over_x_total_maximum": [
+        9057988678,
+        3375534097617
+      ],
+      "flat_total_factor_minimum": [
+        1685425553322786341,
+        5880849330253771
+      ],
+      "error_millionths": 110,
+      "maximum_radius_factor": [
+        2998860,
+        2995838
+      ],
+      "minimum_fractional_shell_reversal": [
+        545744640546,
+        6769843587859
+      ]
+    },
+    {
+      "flat_y_inside_middle_over_x_total_maximum": [
+        33036780678,
+        3383621141617
+      ],
+      "flat_total_factor_minimum": [
+        5061623154546561023,
+        64412918020049313
+      ],
+      "error_millionths": 4110,
+      "maximum_radius_factor": [
+        3002860,
+        2991838
+      ],
+      "minimum_fractional_shell_reversal": [
+        497801136546,
+        6857954047859
+      ]
+    }
+  ],
+  "measured_radii": null,
+  "galactic_source": null
+}

@@ -1,0 +1,334 @@
+{
+  "source": {
+    "release": "20261203-electric-seams-v1",
+    "level": 3,
+    "seed": 2026120113,
+    "manifest_sha256": "3d219cfc680b34b9ac5a66d3b6e870b5d0a23f1e7370322791dee0dac3801135",
+    "archive_sha256": "61bfc1810eefd91ab2fdd49aaba7e90a5ba15c5ad3598ba4e42c86052848d130",
+    "electric_sha256": "232b8adbd9b1aac8d497e4462799ffc944527d787fea9af06c4c81ad02ed8dcb",
+    "owners": 1278,
+    "seams": 1671,
+    "faces": 395,
+    "bridges": 76,
+    "link": [
+      84,
+      87
+    ],
+    "seam": 123,
+    "priority": 31,
+    "sides": [
+      [
+        40,
+        1
+      ],
+      [
+        41,
+        -1
+      ]
+    ],
+    "colours": [
+      116,
+      344,
+      119
+    ],
+    "paths": [
+      [
+        116,
+        84
+      ],
+      [
+        344,
+        84
+      ],
+      [
+        119,
+        116,
+        84
+      ]
+    ],
+    "link_mean": -0.598089964609,
+    "square": 4.303371918968
+  },
+  "flux_pair_sha256": "0fcef59c8748c9c9f2950a4637752360a4d0435de52bfdf5f22396dbfcebe829",
+  "launches_per_sender": [
+    0,
+    3,
+    5,
+    6,
+    9,
+    10,
+    12,
+    15,
+    18,
+    20,
+    21,
+    24,
+    25,
+    27
+  ],
+  "arms": 64,
+  "threshold": 5e-06,
+  "groups": {
+    "near": {
+      "faces": [
+        36,
+        59,
+        82,
+        71
+      ],
+      "owners": [
+        73,
+        148,
+        213,
+        193
+      ],
+      "tags": [
+        {
+          "sender": 36,
+          "receiver": 59,
+          "first": 3,
+          "contrast": 0.00082304526749
+        },
+        {
+          "sender": 36,
+          "receiver": 82,
+          "first": 6,
+          "contrast": 9.81077138e-06
+        },
+        {
+          "sender": 36,
+          "receiver": 71,
+          "first": 3,
+          "contrast": 0.00411522633745
+        },
+        {
+          "sender": 59,
+          "receiver": 36,
+          "first": 3,
+          "contrast": 0.00082304526749
+        },
+        {
+          "sender": 59,
+          "receiver": 82,
+          "first": 3,
+          "contrast": 0.00037986704653
+        },
+        {
+          "sender": 59,
+          "receiver": 71,
+          "first": 6,
+          "contrast": 9.760593344e-05
+        },
+        {
+          "sender": 82,
+          "receiver": 36,
+          "first": 6,
+          "contrast": 9.81077138e-06
+        },
+        {
+          "sender": 82,
+          "receiver": 59,
+          "first": 3,
+          "contrast": 0.00037986704653
+        },
+        {
+          "sender": 82,
+          "receiver": 71,
+          "first": 3,
+          "contrast": 0.00411522633745
+        },
+        {
+          "sender": 71,
+          "receiver": 36,
+          "first": 3,
+          "contrast": 0.00411522633745
+        },
+        {
+          "sender": 71,
+          "receiver": 59,
+          "first": 6,
+          "contrast": 9.760593344e-05
+        },
+        {
+          "sender": 71,
+          "receiver": 82,
+          "first": 3,
+          "contrast": 0.00411522633745
+        }
+      ]
+    },
+    "far": {
+      "faces": [
+        243,
+        248,
+        260,
+        324
+      ],
+      "owners": [
+        661,
+        673,
+        706,
+        905
+      ],
+      "tags": [
+        {
+          "sender": 243,
+          "receiver": 248,
+          "first": 3,
+          "contrast": 0.00411522633745
+        },
+        {
+          "sender": 243,
+          "receiver": 260,
+          "first": 6,
+          "contrast": 4.864747144e-05
+        },
+        {
+          "sender": 243,
+          "receiver": 324,
+          "first": 3,
+          "contrast": 0.01234567901235
+        },
+        {
+          "sender": 248,
+          "receiver": 243,
+          "first": 3,
+          "contrast": 0.00411522633745
+        },
+        {
+          "sender": 248,
+          "receiver": 260,
+          "first": 3,
+          "contrast": 0.00205761316872
+        },
+        {
+          "sender": 248,
+          "receiver": 324,
+          "first": 6,
+          "contrast": 0.00031010845574
+        },
+        {
+          "sender": 260,
+          "receiver": 243,
+          "first": 6,
+          "contrast": 4.864747144e-05
+        },
+        {
+          "sender": 260,
+          "receiver": 248,
+          "first": 3,
+          "contrast": 0.00205761316872
+        },
+        {
+          "sender": 260,
+          "receiver": 324,
+          "first": 3,
+          "contrast": 0.00071569153695
+        },
+        {
+          "sender": 324,
+          "receiver": 243,
+          "first": 3,
+          "contrast": 0.01234567901235
+        },
+        {
+          "sender": 324,
+          "receiver": 248,
+          "first": 6,
+          "contrast": 0.00031010845574
+        },
+        {
+          "sender": 324,
+          "receiver": 260,
+          "first": 3,
+          "contrast": 0.00071569153695
+        }
+      ]
+    }
+  },
+  "source_measurement": {
+    "face": 36,
+    "counts": [
+      23,
+      28,
+      30
+    ],
+    "unit_flux_readings": [
+      [
+        0.07467948971640104,
+        0.5848977863683391
+      ],
+      [
+        -0.05816802888359656,
+        0.08941860710131339
+      ],
+      [
+        0.13956623161042228,
+        0.39146063097898387
+      ]
+    ],
+    "weights": [
+      -47.89532210241915,
+      586.8064289696316,
+      94.4329729379972
+    ],
+    "slope_error_bound": 0.007358684028569755,
+    "trials": {
+      "same": {
+        "excess_squares": [
+          0.43504218312736564,
+          0.0009765986389416255,
+          0.28198952879154815
+        ],
+        "inferred_moments": [
+          0.9999999999999973,
+          1.0000000000000004,
+          1.0000000000000009
+        ],
+        "entropy_slope": 6.365698411999993
+      },
+      "opposite": {
+        "excess_squares": [
+          0.26032271023840514,
+          0.021781815121342255,
+          0.06345078843324847
+        ],
+        "inferred_moments": [
+          0.9999999999999905,
+          0.9999999999999996,
+          -0.9999999999999973
+        ],
+        "entropy_slope": 6.30531567739997
+      },
+      "independent": {
+        "excess_squares": [
+          0.3476824466828854,
+          0.011379206880141941,
+          0.1727201586123983
+        ],
+        "inferred_moments": [
+          0.9999999999999938,
+          1.0,
+          1.7763568394002505e-15
+        ],
+        "entropy_slope": 6.335507044699984
+      },
+      "held": {
+        "excess_squares": [
+          0.11731130224229194,
+          0.0022616589358275944,
+          0.09056990046129507
+        ],
+        "inferred_moments": [
+          1.0000000000000018,
+          0.2500000000000001,
+          0.2999999999999999
+        ],
+        "entropy_slope": 4.261278355790006
+      }
+    }
+  },
+  "direct_flat_fractional_error_limit": 0.0819418755438783,
+  "calibrated_flight_time": null,
+  "gravitational_curvature": null
+}

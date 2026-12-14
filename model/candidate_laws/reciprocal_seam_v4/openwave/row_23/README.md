@@ -1,5 +1,7 @@
 # Row 23 · Does the measured interaction run with scale?
 
+[A static charge response](../threshold_readout/fork_price.md) changes sign between two preparations. [Four local probabilities](../threshold_readout/fork_mixture.md) recover .49976143 for the crossing even when the two lines are mixed. This corrects an apparent shift without supplying a probe scale.
+
 **[A matched return](../threshold_readout/matched_return.md)** removes a 30.66-fold difference between two lines. Both give a crossing strength of .499698 against a booked exchange. This control distinguishes a change of the crossing from a change of the line being selected.
 
 **[Two measured charged lines](../threshold_readout/charged_ports.md)** give normalized inverse responses .938631 apart on the two positive-charge channels. Changing the detector to an upper question changes the distance. The contribution of the probe remains unresolved.

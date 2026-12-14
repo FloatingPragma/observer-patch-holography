@@ -1,0 +1,125 @@
+{
+  "fork_price_sha256": "3c6d357127df5770d4f94604a67b6660894248b150d7c0aaac50e3759f2b0a86",
+  "eps": 1e-09,
+  "chord_floor": 0.219,
+  "registered": {
+    "lines": [
+      {
+        "crossing": 0.4997614320814351,
+        "crossing_error": 1.193630515421951e-07,
+        "variance": 5.452912260404078e-11,
+        "variance_error": 2.475865585891384e-07,
+        "other_weight_bound": 6.360502362598006e-05
+      },
+      {
+        "crossing": 0.49976143112618193,
+        "crossing_error": 4.816459769616688e-08,
+        "variance": -3.339913860404115e-11,
+        "variance_error": 1.0462285122969524e-07,
+        "other_weight_bound": 1.9627803438552074e-05
+      },
+      {
+        "crossing": 0.4997614307900259,
+        "crossing_error": 9.74370313805864e-09,
+        "variance": -1.069491639463029e-11,
+        "variance_error": 1.964489343749206e-08,
+        "other_weight_bound": 7.2564800552450755e-06
+      },
+      {
+        "crossing": 0.49976143095848286,
+        "crossing_error": 9.898493826273272e-09,
+        "variance": 6.476442996102348e-11,
+        "variance_error": 2.06238367666822e-08,
+        "other_weight_bound": 8.029120643964125e-06
+      },
+      {
+        "crossing": 0.49976142973590465,
+        "crossing_error": 1.0776627697267329e-07,
+        "variance": -2.1961723025201355e-10,
+        "variance_error": 2.402938714982281e-07,
+        "other_weight_bound": 2.2284180884264753e-05
+      },
+      {
+        "crossing": 0.4997614308707184,
+        "crossing_error": 1.474410068811234e-08,
+        "variance": 8.905628966558502e-10,
+        "variance_error": 5.552086325860949e-08,
+        "other_weight_bound": 4.702531357902143e-06
+      },
+      {
+        "crossing": 0.49976143091597647,
+        "crossing_error": 7.197500934971566e-09,
+        "variance": 3.3410227485952986e-10,
+        "variance_error": 6.049316835866813e-08,
+        "other_weight_bound": 6.5378459347630635e-06
+      }
+    ],
+    "pooled": {
+      "crossing": 0.49976143047996857,
+      "crossing_error": 1.6149435767783259e-07,
+      "variance": 0.0063788909373294215,
+      "variance_error": 3.3224798135866515e-07,
+      "other_weight_bound": 1.0
+    }
+  },
+  "changed": {
+    "lines": [
+      {
+        "crossing": 0.3085138028903148,
+        "crossing_error": 9.02290721246449e-08,
+        "variance": 7.795182590324015e-10,
+        "variance_error": 2.2762538229101771e-07,
+        "other_weight_bound": 0.0001099350279106987
+      },
+      {
+        "crossing": 0.30851380158812,
+        "crossing_error": 3.061905443506784e-08,
+        "variance": 2.106143729757559e-10,
+        "variance_error": 7.293676328296777e-08,
+        "other_weight_bound": 2.896520281810936e-05
+      },
+      {
+        "crossing": 0.30851380121799127,
+        "crossing_error": 5.333626810814971e-09,
+        "variance": -7.964729716210304e-12,
+        "variance_error": 1.0866733271771308e-08,
+        "other_weight_bound": 1.2725625573436871e-05
+      },
+      {
+        "crossing": 0.3085138015950474,
+        "crossing_error": 1.8936410970496486e-08,
+        "variance": 1.0900530709651258e-10,
+        "variance_error": 4.2408017809385874e-08,
+        "other_weight_bound": 1.7245956737766307e-05
+      },
+      {
+        "crossing": 0.3085138013901376,
+        "crossing_error": 1.9689339107023318e-08,
+        "variance": -4.946914435646028e-10,
+        "variance_error": 8.344314304886822e-08,
+        "other_weight_bound": 1.580743994450419e-05
+      },
+      {
+        "crossing": 0.3085138011220842,
+        "crossing_error": 8.034870595964443e-09,
+        "variance": -1.2058595352309895e-09,
+        "variance_error": 6.919717804429238e-08,
+        "other_weight_bound": 8.967117125992354e-06
+      },
+      {
+        "crossing": 0.30851380112170507,
+        "crossing_error": 1.154360099825737e-08,
+        "variance": 2.347038141498986e-09,
+        "variance_error": 2.2489178579995238e-07,
+        "other_weight_bound": 1.3703794280878154e-05
+      }
+    ],
+    "pooled": {
+      "crossing": 0.30851380091923947,
+      "crossing_error": 9.269345100630988e-08,
+      "variance": 0.008586005667979187,
+      "variance_error": 2.2326002040514618e-07,
+      "other_weight_bound": 1.0
+    }
+  }
+}

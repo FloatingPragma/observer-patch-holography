@@ -2,6 +2,8 @@
 
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
+**[What does a v4 experiment test?](../../../docs/INTERPRETATION_AND_TERMS.md#what-an-experiment-tests)** A protected journal **(1)** can preserve the evidence for a detector comparison **(2a)**. Turning that comparison into a statement about a common spacetime **(2b)** requires a further inference. See the [worked examples](openwave/SHARED.md#what-does-each-test-establish).
+
 **[What the clocks agree on](openwave/GRAVITY.md#when-is-the-shared-history-enough).** In a Level 3 follow-up four observers time a signal around a loop. A flat square with reflection at the next tick and a curved surface with prompt reflection both fit their timing records. The experiment identifies which timing assumption needs checking. Three separate Level 1 preparations now [distinguish two predictions for proper area](openwave/row_26/area_ratio.md) without fitting gravity.
 
 **[One source for the pull, time and direction tests](openwave/GRAVITY.md#can-the-same-source-account-for-both-gravity-readings).** The Level 1 tags arrive a million counts apart. With the proposed energy and clock interpretation this rules out an ordinary smooth static source under the stated density and pressure bounds. On Level 3, an observer measures a four-count echo and a local direction. A separate sky calibration disagrees with that direction. Both gravity rows remain open.

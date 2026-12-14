@@ -2,6 +2,8 @@
 
 **One flat calibration suffices for a conditional prediction.** At twice the flat radius the initial inward area-radius acceleration, multiplied by one proper tick, would be between .001627 and .001706. A different zero for the area reading allows less than .000157 with the same material readings and the same flat radius. The experiment still needs an independent test of that zero.
 
+[Relaxing exterior vacuum](one_echo.md) gives a timing and distance test. [A different continuation](same_interior.md) keeps the entire interior fixed and removes the far pull.
+
 **Two follow-ups.** [The long clock comparison](rim_tide.md) tests how smoothly this source can join a vacuum exterior. [Combining independent copies](product_zero.md) explains why the entropy test alone does not fix the strength.
 
 [Calculation](flat_strength.py) · [Receipt](flat_strength.json) · [Checks](test_flat_strength.py) · [Static comparison](../row_27/exterior.md#predict-the-boundary-from-the-source)

@@ -1,5 +1,7 @@
 # Row 14 · Does a neutral centre become positive on its own?
 
+[The same three-phase comparison](../row_13/low_return.md) detects a return at 135 sweeps for the mobile neutral and positive preparations. The test uses a reference for each guide. The ambiguity over the rim and the ordering of the two rest energies remains.
+
 **[A common transfer test](../row_13/last_price.md)** protects both low pairs under exact stationary price conservation with one untouched holder. This gives no ordering of their masses.
 
 **[The vacancy test](../row_13/rim_price.md)** compares the two mobile preparations under exact price conservation. Different bounds for forcing separation cannot decide their rest-mass ordering.

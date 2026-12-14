@@ -2,6 +2,18 @@
 
 14 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
 
+## What does each test establish?
+
+| Scope | Example on this law | Limit |
+|---|---|---|
+| 1 · Substrate | The [protected records](../SPEC.md#protected-records) survive changes of service order under the stated rules. | A reproducible history alone gives no survival time for a localized defect. |
+| 2a · Observer measurements | [Three phases](row_13/low_return.md) test a prepared return. [One flux square](row_26/two_ceilings.md) selects an entropy comparison. | These are separate experiments. Neither reading alone weighs an excitation. |
+| 2b · Emergent consensus universe | [Four observers](row_27/direct_marks.md) can compare signals without a common tick. [Two different histories of expansion](row_28/comoving_marks.md) fit their arrival bins. | Shared records constrain the geometry. They leave the scale factor undetermined. |
+
+**Connecting 2a and 2b.** The [regional entropy test](row_26/area_reversal.md) predicts a sign change in the required area response under stationarity. To establish the premise on these observers, identify the proper volumes independently and test the calibrated area response or prove it from other measured records. Keep all three [questions](../../../../docs/INTERPRETATION_AND_TERMS.md#what-an-experiment-tests) separate from whether a result came from the archive, a new trial or a proof.
+
+## Other shared comparisons
+
 **[What has to agree between observers?](GRAVITY.md#when-is-the-shared-history-enough)** Four local clock records test direct travel without needing a sky map. [Three colour measurements](row_26/area_ratio.md) remove an unknown common area zero from a test of the boundary response. On a different guide the [electric reading](row_26/odd_blank.md) detects active work hidden from the sign of a contact. A regional stress measurement needs additional spatial and conservation checks.
 
 **[A clock consequence of extra volume](row_26/lapse_volume.md)** links the entropy, gravity and light tests. The [collective return](row_26/group_return.md) is sensitive to many bridges between repairs. [A vacancy control](row_26/neutral_control.md) separates a response to motion from a response to the whole stock. The [two-guide experiment](row_13/paid_gap.md) and [first opening](threshold_readout/first_open.md) trace what keeping or discarding a record changes.

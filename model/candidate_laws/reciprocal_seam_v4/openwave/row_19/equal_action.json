@@ -1,0 +1,165 @@
+{
+  "source": {
+    "release": "20261203-electric-seams-v1",
+    "level": 3,
+    "seed": 2026120113,
+    "manifest_sha256": "3d219cfc680b34b9ac5a66d3b6e870b5d0a23f1e7370322791dee0dac3801135",
+    "archive_sha256": "61bfc1810eefd91ab2fdd49aaba7e90a5ba15c5ad3598ba4e42c86052848d130",
+    "electric_sha256": "232b8adbd9b1aac8d497e4462799ffc944527d787fea9af06c4c81ad02ed8dcb",
+    "owners": 1278,
+    "seams": 1671,
+    "faces": 395,
+    "bridges": 76,
+    "link": [
+      84,
+      87
+    ],
+    "seam": 123,
+    "priority": 31,
+    "sides": [
+      [
+        40,
+        1
+      ],
+      [
+        41,
+        -1
+      ]
+    ],
+    "colours": [
+      116,
+      344,
+      119
+    ],
+    "paths": [
+      [
+        116,
+        84
+      ],
+      [
+        344,
+        84
+      ],
+      [
+        119,
+        116,
+        84
+      ]
+    ],
+    "link_mean": -0.598089964609,
+    "square": 4.303371918968
+  },
+  "inputs": {
+    "crossing_action.json": "5041d091a483a95e937a01d59848b6b09fa66faa2fb91b2b5d2f4601fa6c5dc5",
+    "direct_marks.json": "fd7c5478f1c2b252cf19f958b63d4365197b8b7bbc6ca7825e31e5de4ec136f9",
+    "flux_pair.json": "0fcef59c8748c9c9f2950a4637752360a4d0435de52bfdf5f22396dbfcebe829"
+  },
+  "column_order": [
+    "same",
+    "opposite",
+    "independent",
+    "held"
+  ],
+  "row_faces": [
+    [
+      7,
+      33,
+      37,
+      39,
+      40,
+      41,
+      47,
+      49
+    ],
+    [
+      7,
+      24,
+      33,
+      37,
+      38,
+      39,
+      40,
+      41,
+      46,
+      47,
+      49,
+      127
+    ]
+  ],
+  "slopes": [
+    [
+      6.3656984119999995,
+      6.305315677399999,
+      6.3355070447,
+      4.261278355790001
+    ],
+    [
+      6.936053132800001,
+      6.8465561809999995,
+      6.891304656899999,
+      4.657768123095002
+    ]
+  ],
+  "reader_73_weights": [
+    [
+      -47.89532210241915,
+      586.8064289696316,
+      94.4329729379972
+    ],
+    [
+      -52.64036524778983,
+      641.7017936405458,
+      103.58592951207528
+    ]
+  ],
+  "error_73_with_tighter_squares": [
+    0.0007964715124793232,
+    0.0008717016838808699
+  ],
+  "reader_124": {
+    "error_per_slope": 0.0022,
+    "sign_contrast_interval": [
+      1.3135745554032374,
+      1.677248395793815
+    ],
+    "redistribution_interval": [
+      1.1375214965314966,
+      1.1888056956920052
+    ],
+    "if_common_gain": {
+      "inferred_fractional_difference": [
+        0.012344512121976146,
+        0.06876021288653852
+      ],
+      "radius_ratio_floor_if_nonnegative": 0.9203299855945039,
+      "inferred_fractional_difference_if_nonnegative": [
+        0.023925734338269687,
+        0.06876021288653852
+      ]
+    }
+  },
+  "reader_73": {
+    "error_per_slope": 0.00088,
+    "sign_contrast_interval": [
+      1.4118617786090657,
+      1.5566819327459573
+    ],
+    "redistribution_interval": [
+      1.152652634022207,
+      1.1731638923169887
+    ],
+    "if_common_gain": {
+      "inferred_fractional_difference": [
+        0.012729918910719765,
+        0.05890253022789943
+      ],
+      "radius_ratio_floor_if_nonnegative": 0.9207001731382765,
+      "inferred_fractional_difference_if_nonnegative": [
+        0.02879737994191754,
+        0.05890253022789943
+      ]
+    }
+  },
+  "surveyed_radii": null,
+  "measured_gravitating_mass": null
+}

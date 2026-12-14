@@ -6,6 +6,8 @@ One further square reading at face 7 after a free field step recovers the
 missing correlation. The test separates a measurable part of the entropy
 premise from an assignment of energy to individual faces.
 
+[Observer 124 reads the directed current](crossing_action.md). [Three nested regions](compact_action.md) test whether one compact source can explain all the entropy readings.
+
 [Measurements](flux_pair.json) · [Replay](flux_pair.py) ·
 [Independent tests](test_flux_pair.py) · [Reference and cap calibration](cap_mix.md)
 

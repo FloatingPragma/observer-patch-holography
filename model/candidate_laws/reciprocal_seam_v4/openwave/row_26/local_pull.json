@@ -1,0 +1,55 @@
+{
+  "source": {
+    "release": "20261203-electric-seams-v1",
+    "seed": 2026120113,
+    "level": 1,
+    "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+    "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+    "enrolled": 105,
+    "central_gateways": [
+      16,
+      3,
+      4
+    ],
+    "home_loads_12_16_0": [
+      2,
+      1,
+      0
+    ],
+    "contacts": [
+      {
+        "edge": [
+          16,
+          12
+        ],
+        "priority": 6
+      },
+      {
+        "edge": [
+          0,
+          16
+        ],
+        "priority": 25
+      }
+    ]
+  },
+  "one_echo_sha256": "a16c0040b79bb47145ce66892e7cca260739bb160cccb2e03f6dc0ac117ad8aa",
+  "conditional_u": [
+    0.00657738,
+    0.01692114
+  ],
+  "assumed_length_error": 1e-06,
+  "if_annular_bounds_hold": {
+    "max_abs_x2p": 2.6947471639612285e-05,
+    "max_scaled_error": 4.842120745941843e-05,
+    "max_relative_error": 0.007361777403680254,
+    "min_clock_ratio": 1.0021763195975135,
+    "max_clock_ratio": 1.0058892322389317,
+    "min_bend_radians": 0.0020123472582066807
+  },
+  "measured_length": null,
+  "measured_exterior_curvature": null,
+  "measured_acceleration": null,
+  "measured_clock_ratio": null,
+  "measured_bend": null
+}

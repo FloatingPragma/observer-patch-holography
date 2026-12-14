@@ -1,0 +1,96 @@
+{
+  "source": {
+    "release": "20261203-electric-seams-v1",
+    "level": 3,
+    "seed": 2026120113,
+    "manifest_sha256": "3d219cfc680b34b9ac5a66d3b6e870b5d0a23f1e7370322791dee0dac3801135",
+    "archive_sha256": "61bfc1810eefd91ab2fdd49aaba7e90a5ba15c5ad3598ba4e42c86052848d130",
+    "electric_sha256": "232b8adbd9b1aac8d497e4462799ffc944527d787fea9af06c4c81ad02ed8dcb",
+    "owners": 1278,
+    "seams": 1671,
+    "faces": 395,
+    "bridges": 76,
+    "link": [
+      84,
+      87
+    ],
+    "seam": 123,
+    "priority": 31,
+    "sides": [
+      [
+        40,
+        1
+      ],
+      [
+        41,
+        -1
+      ]
+    ],
+    "colours": [
+      116,
+      344,
+      119
+    ],
+    "paths": [
+      [
+        116,
+        84
+      ],
+      [
+        344,
+        84
+      ],
+      [
+        119,
+        116,
+        84
+      ]
+    ],
+    "link_mean": -0.598089964609,
+    "square": 4.303371918968
+  },
+  "direct_marks_sha256": "fd7c5478f1c2b252cf19f958b63d4365197b8b7bbc6ca7825e31e5de4ec136f9",
+  "if_direct_closed_unit_sphere": {
+    "fractional_time_allowance": 0.05,
+    "conformal_span_exceeds": 3.8
+  },
+  "if_exponential_exact_comoving": {
+    "excluded_at_and_above": 0.008294
+  },
+  "illustrative_controls": [
+    {
+      "rate_per_tick": 0.0,
+      "route": "side",
+      "delay_range": [
+        2.8229333835433006,
+        2.8229333835433006
+      ]
+    },
+    {
+      "rate_per_tick": 0.0,
+      "route": "diagonal",
+      "delay_range": [
+        5.4747916919608555,
+        5.4747916919608555
+      ]
+    },
+    {
+      "rate_per_tick": 0.001,
+      "route": "side",
+      "delay_range": [
+        2.8269253745069665,
+        2.9044045701326193
+      ]
+    },
+    {
+      "rate_per_tick": 0.001,
+      "route": "diagonal",
+      "delay_range": [
+        5.489833288856296,
+        5.640502478373305
+      ]
+    }
+  ],
+  "measured_expansion": null,
+  "horizon_area": null
+}

@@ -1,5 +1,9 @@
 # What action follows from the source?
 
+**From action to geometry.** [One calibrated field current](../../openwave/row_26/crossing_action.md) is an observer measurement. A [common radial metric](../../openwave/row_26/local_pull.md) would predict the motion of a free probe and the path and clock rate of light. The same-source link between them remains open.
+
+**[A local time variation of the free action](../../openwave/row_26/crossing_action.md)** yields an energy balance at each face. Observer 124 infers a directed current from local squares. The [equal-energy comparison](../../openwave/row_19/equal_action.md) tests the further identification of this price with regional stress. Deriving the free current leaves its coupling to a measured metric open.
+
 **[A closed charge comparison](../../openwave/threshold_readout/closed_route.md)** isolates the sign of the end exchange across three charges when the two schedules share a calibrated phase reference. The [new transition](../../openwave/threshold_readout/third_route.md) shifts with the companion. A [local sign on two prepared guides](../../openwave/row_13/steer_gap.md) distinguishes transfers hidden from every function of the stationary sweep on the selected inputs.
 
 **[A test of the action as proper source energy](../../openwave/row_26/echo_energy.md)** yields a bound on flight time without an assumed radius. A return delay can conceal the effect. The optical transfer and directional geometry remain hypotheses.

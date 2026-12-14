@@ -2,6 +2,8 @@
 
 **Yes, for a specific reading of the first echo.** The four sides of a loop all return in two counts. Both diagonals return in four. No placement in flat space of any dimension gives those bins for direct round trips timed continuously until final reception. This survives arbitrary clock rates for prompt mirrors. A second experiment also rules out fixed nonnegative delays at the stations. Waiting for the next local count before reflecting can reproduce all the timings on a flat square.
 
+[A second test removes the reflector](direct_marks.md). The new timing comparison allows a different duration for every tick.
+
 [Pulse experiment](four_clocks.py) · [All twelve directions and the three pairs of marks](four_clocks.json) · [Checks](test_four_clocks.py) · [Earlier six-station comparison](elevation.md)
 
 ## Add two stations and set the angle readings aside

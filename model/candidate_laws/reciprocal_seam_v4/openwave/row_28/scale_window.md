@@ -6,6 +6,8 @@ comparisons suffice. The bound requires no exponential law or distant clock
 calibration. A [separate bearing comparison](expansion.md) already rejects
 using this interpretation for *all* dependencies and misses.
 
+[A separate Level 3 comparison](comoving_marks.md) uses deliberately sent marks to bound growth without calibrating the distant clock.
+
 [Inputs](../slice202/ranges.json) · [Exact thresholds](scale_window.json) ·
 [Calculation](scale_window.py) · [Checks](test_scale_window.py)
 
