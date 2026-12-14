@@ -4,6 +4,14 @@
 
 **The observer measurement and objective reality are two different claims.** The [field probes at 73](row_27/marked_clock.md) resolve both the direction of arrival and the launch correlation. The observers can agree on those events. A gravitational claim concerns the geometry they reconstruct together. The same source must predict a free release, a clock interval and a bearing there.
 
+## Which comparisons would identify the area and stress?
+
+**Measure the area without using the proposed gravitational source.** On the six-holder guide the measured currents calibrate a local dispersion relation. On a stationary spherical region with the same proper standards, [four frequencies](row_26/phase_volume.md) would separate radius, clock ratio and frequency offset. A fifth frequency and two unused radial bands test that interpretation. A varying local wavelength standard can pass every such test. A separately calibrated [radial round trip](row_27/phase_range.md) distinguishes two examples even with finite sampling. A simultaneous rescaling of local lengths and clock periods still passes. All the extended paths here are synthetic.
+
+**Measure the response to changing a length.** [Standing modes](row_26/standing_strain.md) give pressure equal to the conserved score times speed squared. A [work comparison](row_26/momentum_work.md) rules out identifying the score with energy by simply recalibrating momentum under the stated group and length relations. The [quadratic action for two-time readings](row_26/response_action.md) fixes the temporal response but leaves its overall scale free. It supplies no independent work calibration.
+
+**Predict a second reading without fitting the strength.** Keep the same observer set and matched regions for the two [source changes](row_26/short_echo.md). At equal volume, the first region should show twice the shape change on the inner preparation as on the middle one. That ratio alone cannot fix the coupling. The absolute response requires the independent area and action units. Clock ratios and [optical spacings](row_27/optical_spacing.md) must agree with that geometry before using it to predict light bearings. The shared stress, stationarity and ordinary strength remain open.
+
 ## One sender and two counts
 
 **Observer 290 can test the source on fresh copies using one other receiver.** Compare averaged colour matches at 288 and 290 after two continuing records, using both starting orders. [Two null differences and one amplitude](row_26/short_echo.md) select the stationary inner response. A fourth match at 483 checks the interpretation. [A phase comparison](row_27/local_contrast.md) detects additional correlations. Changing only the source's colour orientation can reverse that phase with no change to the measured source scores.
