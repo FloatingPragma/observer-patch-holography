@@ -2,6 +2,13 @@
 
 **[Reciprocal Seam (v3)](../../reciprocal_seam/README.md) is the active reference. [Reciprocal Seam v4](../README.md) is the lead research candidate.** Each experiment below names its own preparation and operation. The [registered v4 exchange](../SPEC.md) and reference data are unchanged.
 
+**[Can a charge acquire a rest price at one address?](contact_order/README.md)**
+Opposite orders of a v4 transfer and an electric comparison give
+different signed arrivals. On a prepared guide their interference
+gives a rest energy of .03266732 with the neutral speed coefficient.
+The timing of the comparison sets the value. A midpoint route
+reversal recovers the disjoint v4 release.
+
 **[Can an impulse and a store weigh the same charge?](internal_charge/README.md)**
 On a tree, an extra lower costs 1/24 above ordinary loading. A
 signed recoil clock and two current measurements give the same
