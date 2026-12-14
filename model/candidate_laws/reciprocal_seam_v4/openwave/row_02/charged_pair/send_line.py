@@ -57,7 +57,7 @@ def age(a, rho):
 
 
 def controller(a, wait, schedule):
-    unit = np.eye(2)
+    unit = np.eye(len(a))
     for count in schedule:
         unit = np.linalg.matrix_power(wait, count) @ a @ unit
     return unit

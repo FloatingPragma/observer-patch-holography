@@ -10,6 +10,10 @@ to the name electron.
 
 [Preparations](modes.py) · [Registered flight](guide.py) · [Terminal experiment](weigh.py) · [Reader](meter.py) · [Readings](weigh.json) · [Independent replay](test_weigh.py) · [Algebra](Reading.lean)
 
+**[Repeat the weighing on Level 202](level_202.md).** On matched
+guides 352 probabilities agree. Seven local tests determine which
+charge phases restore the reading after a change of electric field.
+
 **[Read a second label with the charge](companion.md).** The upper
 from the repair lets a distant observer recover a quantum signal
 both with the lower and on separate trials without it. The same
@@ -532,6 +536,7 @@ python -B -W error -m "$p.send_line"
 python -B -W error -m "$p.round_trip"
 python -B -W error -m "$p.neutral_seats"
 python -B -W error -m "$p.companion"
+python -B -W error -m "$p.level_202"
 python -B -W error -m "$p.duration"
 python -B -W error -m "$p.singlet"
 python -B -W error -m "$p.transfer_clock"

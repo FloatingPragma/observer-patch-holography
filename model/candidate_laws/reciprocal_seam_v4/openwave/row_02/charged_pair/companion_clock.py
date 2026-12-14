@@ -12,21 +12,23 @@ LAG = 1024
 OFFSETS = (1, 4, LAG, 2*LAG)
 
 
-def clock(f, donor, *, extra=0.):
+def clock(f, donor, *, extra=0., sites=(1951, 1948, 1950, 1938), bridge=None):
     """The other six seats are even during every live visit. Their prices cancel."""
-    edges = [(1951, 1948), (1951, 1950), (1950, 1938)]
-    path = Sector(edges, {1951: 5, 1948: 4, 1950: 0, 1938: 0}, [donor, -3-f, f])
+    home, ref, left, right = sites
+    edges = [(home, ref), (home, left), (left, right)]
+    path = Sector(edges, {home: 5, ref: 4, left: 0, right: 0},
+                  [donor, -3-f if bridge is None else bridge, f])
     initial = path.launch()
     a, join, cell = path.swaps
-    # Transpose 1948 and 1938 via 1951 and 1950.
+    # Transpose the reference and the outer seat through the join.
     odd = (initial-initial[a][join][cell][join][a])/np.sqrt(2)
     signs = np.array([1., -1.])
     launch = (odd[:, None]+odd[join, None]*signs)/2
     labels = np.array(path.words)
-    inner = labels[:, path.owners.index(1950)]
-    source = labels[:, path.owners.index(1951)]
+    inner = labels[:, path.owners.index(left)]
+    source = labels[:, path.owners.index(home)]
     yes = (source == 5) & (inner == 0)
-    inside = (inner == 5) | (labels[:, path.owners.index(1938)] == 5)
+    inside = (inner == 5) | (labels[:, path.owners.index(right)] == 5)
 
     def reports(v):
         # Both signed initial outcomes, both terminal signs, zero for every miss.

@@ -1,5 +1,10 @@
 # Row 02 · What could an observer use as a rest energy?
 
+**[What changes from Level 4 to Level 202?](charged_pair/level_202.md)**
+On a replica of a recorded strict opening, observers reproduce
+352 probabilities with the same preparation. A changed guide
+can preserve the local clock while suppressing distant arrivals.
+
 **[Weigh the charge with its neutral companion](charged_pair/companion.md).**
 The two labels from one repair give the original held price.
 A second quantum reading can reach the far cell even when the
