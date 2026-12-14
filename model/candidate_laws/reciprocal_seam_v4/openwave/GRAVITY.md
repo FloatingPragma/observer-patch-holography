@@ -4,6 +4,14 @@
 
 **The observer measurement and objective reality are two different claims.** The [field probes at 73](row_27/marked_clock.md) resolve both the direction of arrival and the launch correlation. The observers can agree on those events. A gravitational claim concerns the geometry they reconstruct together. The same source must predict a free release, a clock interval and a bearing there.
 
+## Can one observer measure the source, and what would the shared sky show?
+
+**288 alone distinguishes all three changes.** At counts 1, 3 and 5 [local pulses](row_27/echo_depth.md) recover the same three contact responses and thus the change in the [generator of a continuous interpolation](row_26/action_probe.md) of the exact sweep. For the central intervention the first informative local history spans one record at 290, three at 291 and five at 288. Even an adaptive local experiment cannot shorten those windows on this preparation. These are durations needed to distinguish a correlation. Their interpretation as spatial radii needs independent evidence.
+
+**The two exterior clocks have a test.** Two-way tags bound relative drift without a measured propagation delay. For arbitrarily long stationary comparisons that transfer to the unprobed source, the change in the inferred lapse ratio must equal the change in relative proper duration per sweep. Under the radial assumptions the latter needs a nonzero slope. Any calibration using only either half's undisturbed marginal or the shorter isolated histories would give zero. This restricts the calibration and leaves longer or shared comparisons open.
+
+**The prepared Maxwell sky gives a control.** [Four identified emitters](row_27/sky_shape.md) on an independently surveyed cross would let a single receiver test a distortion that no boost or conformal rescaling of a flat sky produces on a regular pencil. On the proposed exterior, the log width ratio changes by .10989225 times the bend in radians. This prediction eliminates the unknown source strength. The supplied current list tests a change of frame and carries no such measured image. The proper regions, physical clock calibration, stress and ordinary coupling still require a common construction.
+
 ## Can observers distinguish three scales independently?
 
 **Three source changes are distinguishable.** Let 288 join the earlier five holders on the same Level 4 wiring. In the [six-holder experiment](row_26/six_radii.md), every holder reports the same distribution of its own colour at every undisturbed stop across the preparations. Yet changing a pair correlation changes only the outer, middle or central contact reading. Observer 288 recovers all three from signals sent by 290, 481 and 483.
