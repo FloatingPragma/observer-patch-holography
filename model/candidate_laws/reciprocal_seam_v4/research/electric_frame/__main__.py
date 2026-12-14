@@ -5,7 +5,7 @@ import json
 import numpy as np
 
 from . import (axis, baseline, certificate, contact, exchange, impulse, occupied, partner,
-               ramp, receiver, supply)
+               pulse, ramp, receiver, supply)
 
 
 def replay():
@@ -22,7 +22,7 @@ def replay():
                 ramp=ramp.run(), short=ramp.run(32), cycle=ramp.cycle(),
                 bound=[bound.numerator, bound.denominator],
                 filled=occupied.sample(lower), partner=partner.sample(lower),
-                booked=baseline.table(), unsorted=baseline.table(False))
+                booked=baseline.table(), unsorted=baseline.table(False), pulse=pulse.sample())
 
 
 if __name__ == "__main__":

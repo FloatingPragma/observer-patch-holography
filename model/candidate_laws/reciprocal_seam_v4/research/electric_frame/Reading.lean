@@ -45,4 +45,20 @@ theorem undo (m gap overlap wave : F) :
 theorem norm (e m b : F) (h : e^2 = m^2+b^2) :
     (e+m)^2 + b^2 = 2*e*(e+m) := by grind
 
+/-- The two half-swap quadratures and orthogonal return exhaust the input.
+At c strictly between -1 and 1 the third term is positive over the reals. -/
+theorem live_return (c : F) :
+    (1+c)^2 + (1-c)^2 + 2*(1-c^2) = 4 := by grind
+
+/-- In the plane of the launch and the refused direction, either sign of
+the swap has equal disagreement rates on successive projections. -/
+theorem flip_pair (c d : F) (unit : c^2 + d^2 = 1) :
+    (1+c)^2 + d^2 = 2*(1+c) ∧ (1-c)^2 + d^2 = 2*(1-c) := by
+  constructor <;> grind
+
+/-- A partial return at one visit gives a nonzero second clock component.
+Here s and b are the sine and cosine of the exchange angle. -/
+theorem two_lines (s b c : F) (unit : s^2+b^2 = 1) :
+    (1-(s*c)^2) - b^2 = s^2*(1-c^2) := by grind
+
 end ReciprocalSeam.ElectricFrame

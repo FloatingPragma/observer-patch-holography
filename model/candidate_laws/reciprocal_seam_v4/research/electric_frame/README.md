@@ -10,6 +10,15 @@ on 30 addresses](../turn_pairs/README.md) is the restriction to
 the measured right response. The extra charge control and the
 joint vertex route are design choices.
 
+**The static generator is a separate premise.** An ordinary
+equal-price v4 exchange can reproduce its initial work on
+every input. On the low pair the controller fails to return
+in 17.27% of trials after one such contact. The static release
+predicts zero failures there. The [clock test](CLOCK.md)
+gives the two observed phases of the pulsed alternative and
+the limits of exact synthesis by finite bookings. The table
+uses the static generator.
+
 | Simulated observer test | Rest energy, 99% interval per family |
 | --- | ---: |
 | Two kicks with one lower and otherwise empty seats | .1499552 to .1500350 |

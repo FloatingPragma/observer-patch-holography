@@ -8,8 +8,8 @@ a right-sign filter. A colour store and two motion readings
 agree on the price of one lower. The material reaching a neutral
 contact retains its address. Two mechanisms with identical
 lower readings then predict transfer probabilities .00643 and
-.86222. The charged return and the occupied routing are supplied
-operations.
+.86222. An [ordinary equal-price pulse](electric_frame/CLOCK.md)
+matches the work operator but fails the static clock test.
 
 **[Can motion tell a store how much one charge costs?](turn_pairs/README.md)**
 On a filled array two moving launches predict the work of adding
