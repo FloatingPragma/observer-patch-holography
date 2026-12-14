@@ -4,6 +4,18 @@
 
 **The observer measurement and objective reality are two different claims.** The [field probes at 73](row_27/marked_clock.md) resolve both the direction of arrival and the launch correlation. The observers can agree on those events. A gravitational claim concerns the geometry they reconstruct together. The same source must predict a free release, a clock interval and a bearing there.
 
+## One sender and two counts
+
+**Observer 290 can test the source on fresh copies using one other receiver.** Compare averaged colour matches at 288 and 290 after two continuing records, using both starting orders. [Two null differences and one amplitude](row_26/short_echo.md) select the stationary inner response. A fourth match at 483 checks the interpretation. [A phase comparison](row_27/local_contrast.md) detects additional correlations. Changing only the source's colour orientation can reverse that phase with no change to the measured source scores.
+
+On the same regions an independent [nested survey](row_27/nested_rays.md) would predict a clock ratio, bend and echo without specifying a pressure profile. The lapse gradient controls free fall. Three sampled radii alone still allow different light paths. A fourth radius distinguishes the two explicit synthetic alternatives. These controls determine which records to seek. A shared geometry, stress and ordinary strength remain to be established.
+
+## One rim clock and the exit bearings
+
+**There is now a test for equal volume that uses no clock inside the ball.** On the same six holders, [four local currents](row_27/cell_current.md) agree with the [wave dispersion](row_27/dispersion_survey.md). To turn these into a survey, time the return of a localized signal and compare where it first exits the region. [Two pitches](row_26/speed_area.md) separate refraction from the fractional change in volume divided by radius cubed. [Three pitch intervals](row_26/rim_action.md) would measure the volume change itself without a momentum origin or an absolute energy. The trajectories so far are synthetic controls with a specified ray law.
+
+Use these checks on fresh matched copies. [Holding one end](row_26/mechanical_wall.md) gives opposite changes in the restored score for two preparations with equal pressure and identical unperturbed pair readings. This control tests the effect of changing the apparatus. The physical stress still needs a calibrated variation of the same geometry.
+
 ## Can the cost of sharing a record fix the area scale?
 
 **The same information can have different costs.** On a [prepared six-holder guide](row_26/letter_cost.md), five recipients recover a missing colour after three continuing visits. With a chosen reference, the change in the reader’s score cancels the entropy slope at all three trial radii. Randomizing the reference preserves every answer and removes the score change. At the first radius the [three later choices](row_26/late_choice.md) force a worst error of at least 1.5 times the entropy slope in magnitude for any single earlier area estimate in the same units. [Observers 290 and 291](row_19/letter_mark.md) can independently detect the effect of an earlier mark at 481. These are simulated comparisons. The delivery apparatus consumes the original preparation.
