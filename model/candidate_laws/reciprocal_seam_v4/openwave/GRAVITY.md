@@ -4,6 +4,14 @@
 
 **The observer measurement and objective reality are two different claims.** The [field probes at 73](row_27/marked_clock.md) resolve both the direction of arrival and the launch correlation. The observers can agree on those events. A gravitational claim concerns the geometry they reconstruct together. The same source must predict a free release, a clock interval and a bearing there.
 
+## Can a change in clock rate masquerade as a change of volume?
+
+**Light alone can miss a change in proper volume.** Two [static spherical examples](row_26/timelike_volume.md) return the same light times and angles despite a 22% difference in volume at the same rim radius. Adding a fixed-mass body at 1/√2 of light speed separates them. [Four launch directions](row_26/timelike_sampling.md) suffice under the two specified ray models. This comparison uses one rim clock. The first-order shape test only needs the two average angles after setting the speeds.
+
+**Test the slower body before using it as a ruler.** On a different Level 4 guide, [three measured velocities in each direction](row_26/timelike_probe.md) reject the exact massive velocity curve. [Changing both origins](row_26/timelike_offsets.md) still fails. The [actual dispersion](row_26/timelike_band.md) admits corrected bounds under common standards and a fixed momentum convention. The projected paths remain synthetic.
+
+**The closest comparison to the entropy experiment uses [the same six holders](row_26/bearing_drift.md).** Five pitch settings would separate the change in shape from changes in relative clock rate, energy offset, gap and transfer. A sixth tests the answer. A local change of the length represented by one pitch unit can still mimic volume. The next physical comparison must fix that length and the momentum origin independently on the proposed region. The [local work comparison](row_26/strain_probe.md) also leaves the identification of the conserved score with physical stress open.
+
 ## Which comparisons would identify the area and stress?
 
 **Measure the area without using the proposed gravitational source.** On the six-holder guide the measured currents calibrate a local dispersion relation. On a stationary spherical region with the same proper standards, [four frequencies](row_26/phase_volume.md) would separate radius, clock ratio and frequency offset. A fifth frequency and two unused radial bands test that interpretation. A varying local wavelength standard can pass every such test. A separately calibrated [radial round trip](row_27/phase_range.md) distinguishes two examples even with finite sampling. A simultaneous rescaling of local lengths and clock periods still passes. All the extended paths here are synthetic.
