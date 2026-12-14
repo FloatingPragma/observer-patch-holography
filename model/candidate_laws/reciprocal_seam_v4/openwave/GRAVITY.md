@@ -4,6 +4,20 @@
 
 **The observer measurement and objective reality are two different claims.** The [field probes at 73](row_27/marked_clock.md) resolve both the direction of arrival and the launch correlation. The observers can agree on those events. A gravitational claim concerns the geometry they reconstruct together. The same source must predict a free release, a clock interval and a bearing there.
 
+## How close is the Newton test?
+
+**The inverse-square shape now has a conditional proof on a specified interval.** Put one distinguishable colour among five holders and compare two stationary preparations. [Two zero receiver readings](row_26/end_dark.md) force every positive subdivision of the measured moments to have zero source change between radii L and 2L, under a common radial calibration. The enclosed change is then 9.6 in survey units. The [radial balance](row_27/equal_shells.md) gives an inward acceleration slope proportional to 1/r² there. A [three-count echo](row_27/relay_phase.md) measures the same source combination through transmission strength. Its phase alone fails as a clock comparison.
+
+**The central gap is identifying what the measurements mean in the shared spacetime.** In particular the measured area and volume of a signal response pass a [finite entropy bound](row_26/three_gains.md), yet their direct interpretation as proper area and volume [fails a separate source test](row_26/gain_stress.md). The detector resolves this discrepancy. Waiting for more hits on the same settings would leave this identification unjustified.
+
+| Route | What observers have established | Condition for a gravitational inference |
+|---|---|---|
+| [Recording an extra mark](row_26/odd_marks.md) | Six bright trials and one common mixture certify the sign of any genuine refinement of the odd report in the one-marker experiment. [A spectator](row_26/pair_marks.md) can reverse it on a different preparation. | Identify the radial stress with the same positive records, calibrated on matched proper regions. |
+| [Energy transfer](row_26/source_ward.md) | Two preparations with the same currents expose an extra contact cost in a proposed energy reading. | Test conservation and trace calibration on the same spatial instrument. |
+| [Weighing outside 2L](row_26/outer_mass.md) | Two moments fix a lower bound on the total of a mixture. The guide score tracks the bound algebraically. | A single independently weighed upper bound and pressure control would locate a vacuum exterior. The ordinary exposure ratio fails. |
+
+OW-26 needs an independent ordinary energy scale and a gravitational coupling derived in the same units without fitting the pull. OW-27 needs the proper clock or delay and bearing on that same geometry. A complete proof from calibrated premises would establish the readings even below direct resolution. Both remain open.
+
 ## How can observers test the step from a local source to a gravitational field?
 
 **Two colour preparations isolate the required comparisons.** At the first visit prepare 11222 on the five holders. On another trial arrange 22211 for the second visit. Compare each to 11111. The [two controls](row_26/shell_signs.md) separate the part of the source unchanged by a longitudinal change of frame from the part moving in one light direction. On the guide the exact comparison works. Its transfer to proper regions requires an independent energy and flux calibration in the same two frames and signs on the ordinary controls. [Averaging over both visits](row_26/mixed_shell.md) can hide failure.

@@ -148,3 +148,9 @@ def test_midpoint_excludes_two_aliases_on_their_respective_controls():
             mid, 6 * (1.25 * (panel[1] - 4 * panel[0]) / 18 + 2.25 * panel[0] / 6)
         )
     assert (7 * 4 + 5 * 28) / 12 == 14 and (7 * 6 + 5 * 42) / 12 == 21
+
+
+def test_scale_sequence_elementwise(monkeypatch):
+    # Use a small scale even on regression so Python list repetition is bounded.
+    monkeypatch.setattr(m, "UNIT", 4)
+    assert m.pack([0.25, -0.5, 1.0]) == [1, -2, 4]

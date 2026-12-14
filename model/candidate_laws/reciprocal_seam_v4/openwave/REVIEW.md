@@ -2,7 +2,9 @@
 
 14 December 2026 · [Rule](../SPEC.md) · [Local scorecard](../SCORECARD.md) · [OpenWave tests](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L114-L128) · [Assessment rules](../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#readings-routes-and-theorem-led-rows)
 
-**OW-26 and OW-27 remain Open.** [Two timed colour steps](row_26/shell_signs.md) reduce the sign question to ordinary comparisons in two frames. [Three regional readings](row_26/snapshot_split.md) and total mass still allow different clock predictions. [An observed timing shift](row_27/first_answer.md) at fixed contact rates separates recognition from gravitational delay.
+**OW-26 and OW-27 remain Open.** [Two dark probes](row_26/end_dark.md) fix a conditional inverse-square interval for a stationary marker contrast. [One independent mass bound](row_26/outer_mass.md) would test a different exterior. The [signal-volume control](row_26/gain_stress.md) blocks a direct identification with the spatial volume. [Relay phase and gain](row_27/relay_phase.md) separate clock and source questions.
+
+[Two timed colour steps](row_26/shell_signs.md) reduce the sign question to ordinary comparisons in two frames. [Three regional readings](row_26/snapshot_split.md) and total mass still allow different clock predictions. [An observed timing shift](row_27/first_answer.md) at fixed contact rates separates recognition from gravitational delay.
 
 [One receiver](row_26/end_receiver.md) can infer which stationary changes make the two shell means equal. With monotonicity and a common pressure and geometry assignment, [that equality](row_27/equal_shells.md) gives a constant mass change across the annulus, inverse-square acceleration and a fixed ratio of bending to clock shift. [Three beat frequencies](row_27/word_beat.md) still require a proper-duration calibration. The [field survey](row_26/word_ranges.md) leaves the area response unresolved and a [finite entropy bound](row_26/entropy_limit.md) excludes one absolute calibration.
 

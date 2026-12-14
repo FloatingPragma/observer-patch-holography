@@ -22,7 +22,7 @@ def mono(word):
 
 
 def pack(x):
-    return np.rint(x * UNIT).astype(np.int64).tolist()
+    return np.rint(np.asarray(x) * UNIT).astype(np.int64).tolist()
 
 
 def read():
