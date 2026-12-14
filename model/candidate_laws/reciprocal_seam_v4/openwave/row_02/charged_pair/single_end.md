@@ -105,6 +105,69 @@ f = −1 the two observed increments are about −.01376609 and
 +.01401168. Their signs matter. The local mean is a specified
 comparison with both waits. It is neither sharp price alone.
 
+## 2a · Can one arm predict the Level 202 comparisons?
+
+**All 960 probabilities at the published stops lie within the
+propagated bounds.** This is a retrospective cross-check against
+simulated comparisons on the same law. It uses no laboratory data.
+[Calculation](transfer_clock.py) · [Input hashes and errors](transfer_clock.json) ·
+[Independent contact calculation](test_transfer_clock.py)
+
+Use just the six receiving-arm binary rates per starting position
+at f = 0. This setting gives the larger h and hence the tighter
+gain calibration. On its first right contact the outward reading
+changes from 0 to 3. For an electric price χ times the squared
+reading, 2d = 9χ. The two measured intervals imply
+
+    .7853981277 < g < .7853981991
+    .00925925924 < χ < .00925925928.
+
+Use these constants without recalibration on the [eligible triples](../../rest_reference/eligible.md)
+at Level 202, radius 13,952, seed 2026120202, shot zero, manifest
+SHA-256 `da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07`.
+The [address index](../../rest_reference/energy_index.md) selects
+two gate settings for each of 164,592 issuers. They share twelve
+distinct panels. For example issuer A = 1442341204 compares with
+strict partner H = 1442341236 and booked holder B = 1442341207.
+The [source and stop table](../../slice202/long_13952.json) supplies
+initial charge, electric writes, gate setting and order. The
+alignment and visits are supplied local operations. The two clocks
+need no common origin. The test assumes identical count-normalized
+contact coefficients on both preparations.
+
+Enumerate the six orders of lower, upper and vacancy. Relative to
+the lower at A, the two other sharp prices are χ(6e+9), using
+the corresponding link reading e when the lower is at A. For AH
+subtract three from the starting write if the lower starts at H.
+Add the active exchange g(I−S) and alternate contacts in the given
+order. Compare the three lower probabilities, occupancy at B and
+odd sign on AB. On separate copies mark every word at every visit
+and compare the lower and occupancy at B and the odd sign on AB.
+Each of these eight numbers is tested at ten stops through local
+count 13,952. Repeated addresses give no extra independent tests.
+
+Use the full interval diameters G and X for g and χ as bounds on
+their midpoint errors. The exchange norm is two and the diagonal
+coefficients have magnitude at most nine. Integrating the difference
+of the two unitary actions bounds the one-count error by 2G+9X.
+For an outcome with operator norm at most one, the expectation
+error after n visits is at most 2n(2G+9X). The same bound holds
+with records copied at each visit by trace-norm contraction.
+Allow 2 × 10⁻⁸ more for numerical error. The largest radius is
+below .004. The checks reconstruct each native contact from its
+actual electric writes at all four calibration corners.
+
+**A control that every charge count misses.** Reverse χ globally
+on the Level 202 trials. In the six-word basis let D have entries
+given by permutation parity. Each swap reverses parity. Thus the
+changed generator equals 2gI−DHD, where H is the registered one.
+Starting sharply, every amplitude is conjugated and rephased by
+parity and a common phase. All sharp rates and marked histories
+agree. The odd AB sign instead changes from p to 1−p. Every panel
+has a stop that rejects the reversed price by more than .18 after
+the error allowance. This distinguishes the signed response even
+when the charge histories alone are identical.
+
 ## What makes the sum fail?
 
 At all four balanced settings the predicted sum encloses the
