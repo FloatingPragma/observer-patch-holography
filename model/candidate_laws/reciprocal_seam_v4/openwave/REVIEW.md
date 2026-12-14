@@ -2,6 +2,8 @@
 
 14 December 2026 · [Rule](../SPEC.md) · [Local scorecard](../SCORECARD.md) · [OpenWave tests](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L114-L128) · [Assessment rules](../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#readings-routes-and-theorem-led-rows)
 
+**A common reading for three registers.** [Local fluxes](row_26/source_transport.md) and [time-resolved tags](row_26/first_replies.md) independently recover one conserved exchange score on the equal-charge release. [One set of regional entropy measurements](row_26/regional.md) has the predicted first variations. Their spatial weights are supplied. For OW-26 a [matched cost control](row_26/exposure.md) blocks a universal conversion from the uniform exposure. For OW-27 [directed tags](row_27/beam_chain.md) fail the proposed inverse-area transport test on every station order. No gravitational strength, bend or clock shift has been established.
+
 **OW-26 and OW-27 remain open.** A [conditional release, clock and bearing bound](row_26/local_pull.md) uses one proper-length survey. A [matched control](row_26/same_interior.md) keeps every interior observation but gives no far pull. The [phase and direction comparison](row_27/marked_clock.md) measures a response to changing the propagation rule. Changing the source alone leaves these channels fixed.
 
 **Premises shared with OW-19.** The [six-owner balance and nested first variations](row_26/code_stationarity.md) separate record stationarity from geometric stationarity. With the stated register assignments the two area responses must share one ratio for the same leading stress. A galactic source still needs its own amount and spatial profile.

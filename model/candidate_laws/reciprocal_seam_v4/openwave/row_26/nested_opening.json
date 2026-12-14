@@ -1,0 +1,114 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifests": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "sha256": {
+    "rim_capacity/full-cut.json": "f6a32f1da5905ef1cd7eabdc5f819c24910c89a7342fbfaffbc534d0563f8e7d",
+    "rim_capacity/crossings.json": "840585d27b09959e3e2f6fff8ec87fb7278e5304284e7f9c44825a343d91f8a4",
+    "instrumented_survey/ordinary-stress.json": "b6a4c674ea53ec30b7393fc8242d8e1ff1f4dec9b0a4151fef96cac0239c4107"
+  },
+  "holders": [
+    1597173349,
+    1597173351,
+    1597173354,
+    1597173357,
+    1597173365,
+    1597173370
+  ],
+  "cuts": [
+    [
+      1597173349,
+      1597173351,
+      1597173357
+    ],
+    [
+      1597173349,
+      1597173351,
+      1597173354,
+      1597173357,
+      1597173365
+    ],
+    [
+      1597173349,
+      1597173351,
+      1597173354,
+      1597173357,
+      1597173365,
+      1597173370
+    ]
+  ],
+  "reference": "6/11",
+  "held": "25/44",
+  "records": {
+    "3": {
+      "multiplicities": {
+        "020": 24,
+        "021": 240,
+        "201": 240,
+        "202": 24
+      },
+      "modular_change": 0.008721913231,
+      "entropy_change": 0.008636170444,
+      "relative_entropy": 8.5742788e-05
+    },
+    "5": {
+      "multiplicities": {
+        "02002": 24,
+        "02012": 120,
+        "02210": 120,
+        "20012": 120,
+        "20210": 120,
+        "20220": 24
+      },
+      "modular_change": 0.006096355729,
+      "entropy_change": 0.005051417782,
+      "relative_entropy": 0.001044937946
+    },
+    "6": {
+      "multiplicities": {
+        "020020": 4,
+        "020021": 20,
+        "020120": 20,
+        "020121": 100,
+        "022100": 20,
+        "022101": 100,
+        "200121": 100,
+        "200122": 20,
+        "202101": 100,
+        "202102": 20,
+        "202201": 20,
+        "202202": 4
+      },
+      "modular_change": 0.006096355729,
+      "entropy_change": 0.005051417782,
+      "relative_entropy": 0.001044937946
+    }
+  },
+  "retained_centres": {
+    "reference_y": [
+      264,
+      264
+    ],
+    "partitions": 900,
+    "match_five": 4,
+    "match_six": 1,
+    "biased_y_bulk_loss": 0.130812035941
+  },
+  "three_erase_second_opening": {
+    "020": 24,
+    "021": 120,
+    "201": 120,
+    "202": 24
+  },
+  "changes_extreme_guard": [
+    "1/264",
+    "0"
+  ],
+  "positive_bond_changes_from_1597173357": {
+    "1597173349": "27/880",
+    "1597173354": "27/880",
+    "1597173359": "27/880"
+  }
+}
