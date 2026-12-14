@@ -4,6 +4,21 @@
 
 **The observer measurement and objective reality are two different claims.** The [field probes at 73](row_27/marked_clock.md) resolve both the direction of arrival and the launch correlation. The observers can agree on those events. A gravitational claim concerns the geometry they reconstruct together. The same source must predict a free release, a clock interval and a bearing there.
 
+## How can observers test the step from a local source to a gravitational field?
+
+**Two colour preparations isolate the required comparisons.** At the first visit prepare 11222 on the five holders. On another trial arrange 22211 for the second visit. Compare each to 11111. The [two controls](row_26/shell_signs.md) separate the part of the source unchanged by a longitudinal change of frame from the part moving in one light direction. On the guide the exact comparison works. Its transfer to proper regions requires an independent energy and flux calibration in the same two frames and signs on the ordinary controls. [Averaging over both visits](row_26/mixed_shell.md) can hide failure.
+
+**A fourth radius gives a practical way to distinguish two explanations.** Two [smooth assignments](row_26/snapshot_split.md) give identical results at the three existing radii and agree on total mass and pressure. They predict different clock shifts. At radius 1.5L, the mean of the two moving energy readings less the rest reading on the specified contrast would be zero or 21/640 in survey units. The [same radius](row_26/shell_signs.md#one-additional-radius-tests-both-failures) also tests the averaging error. The region has to be calibrated independently. The current five-site weighting interpolates the old readings.
+
+| Observer comparison | Result on the tested v4 releases | Physical identification still needed |
+|---|---|---|
+| [Three visits](row_26/diary_pairs.md) | The labels of the pairs contributing to a reply recover all ten launch pair rates. [Total diary entropy](row_26/diary.md) fails an equal-stress control at every length above one. | A regional entropy with the correct physical normalization |
+| [Varying the contact action](row_26/metric_contact.md) | Four visits separate energy, pressure and flux at 481. No sum of positive increases of active contact times suffices for every directional reading. | How proper duration and strain change those exposures |
+| [Two electric phases](row_26/idle_link.md) | Both increments stay fixed. [A radial tube with equal solid angles](row_26/radial_link.md) predicts a nonzero ratio change under the stated assumptions. | Cross sections and the disturbance caused by opening a sixth contact |
+| [First answer at 291](row_27/first_answer.md) | The mean recognition time changes by .13642 local records with all four unmonitored contact rates fixed at every count. | A calibrated path time separated from the receiver's response |
+
+These checks narrow the hypotheses of the [finite Einstein argument](../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L254-L293). A proof carrying the measured premises to the full observer comparisons would suffice even where the final gravitational signal was unresolved.
+
 ## What do the new measurements prove?
 
 **One observer can check the source.** In a stationary Level 4 trial, [291 receives three signals](row_26/end_receiver.md) by count three. Their hit rates predict the [two local colour repeats](row_26/stationary_pair.md), the pressure at all five holders averaged over a sweep and both radial shell comparisons. An exact calculation checks every input, including the boundary correction for a release that is still changing. A [test on the full guide](row_26/test_end_native.py) reconstructs the signals independently.
