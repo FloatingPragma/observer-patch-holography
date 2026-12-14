@@ -1,5 +1,7 @@
 # Row 04 · Does a released excitation persist under registered v4?
 
+**[A phase on the charge changes the neutral partner’s next report](partner_kick.md)** at each of 61 tested stops. Over 93.66% of launches pass all 61 proximity checks in a separate experiment. By count 600 fewer than 9.8% of unchecked trials remain close. [Comparing two challenged copies](mutual_sign.md) detects an unread position record without a clean reference.
+
 **[One fixed holder remembers a launch](islands.md)** on all 68 complete Level 8 trees with one single and at least one vacancy. Every window of sixteen continuing counts can separate different starting seats, a sweep of age and a position mark on repeated releases.
 
 **[Two address records on one release](sharp_history.md)** distinguish three moving signals from products of single-marker paths. All 46 sharp starts exceed that independent bound by a factor greater than 35.9. Even the successful trials allow separation between records.

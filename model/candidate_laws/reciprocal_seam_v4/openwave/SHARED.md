@@ -2,6 +2,8 @@
 
 14 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
 
+**[A local work measurement](row_27/pulse_time.md)** separates two launches with identical positional records and sweep populations. The [entropy comparison](row_26/visit_balance.md) needs an independent constraint on the work of switching. On the [mobile charges](row_13/slot_floor.md), the two low lines cost less in stationary duration than any complete contiguous split in the tested sectors. A [four-count comparison](row_13/split_mark.md) detects the disturbance caused by recording the split answer. [Two copies](row_04/mutual_sign.md) also detect an unread mark on the charged pair.
+
 **[What changes when a contact switches?](row_15/nine_cycle.md)** Opposite pulses reverse the work with identical conserved sweep readings on each tested preparation. A [positive entropy response](row_26/entropy.md) prices the work on a single contact. [A neighbouring probe](row_27/probe_work.md) can match the launch price and fails to preserve it at the second visit. The [rest-energy comparison](rest_reference/stress.md) asks which part would weigh as a common source.
 
 **[A tagged move with no detected split](row_13/whole_move.md)** connects motion and the three charge records in one trial. A [local clock](row_15/mobile_clock.md) on the same preparations predicts a fourth beat from three others. [Removing a common companion price](row_15/companion_gap.md) leaves a discrepancy between preparations. On the held guide, [an action for eight readings](threshold_readout/causal_action.md) needs more freedom than a finite-memory action of the measured fluxes with direct sources.

@@ -52,6 +52,8 @@ I is the energy variation's second radial moment. The inversion eliminates I. Fo
 
 This is a constraint on the reconstruction. A physical region must have a radius-dependent response if that kernel and a nonzero source both apply. Keeping the same local entropy and appending independent observers cannot supply it. A correlated exterior, a different region or different modular weights require their own check.
 
+[Three regional readings](../row_26/shell.md) also bound the enclosed energy of a positive source when its support extends into the measurement shells. For a signed comparison use separate bounds on the two preparations.
+
 ## From a whole source to one rest mass
 
 For an isolated conserved total in an effectively flat domain, denote the energy recovered from two enclosing radii by E in the reference frame and Eᵢ± on complete slices of observers moving at ±4c/5 along axis i. Require observer correspondence, independently calibrated boosts, closed supports and negligible boundary flux. Four-momentum transformation predicts

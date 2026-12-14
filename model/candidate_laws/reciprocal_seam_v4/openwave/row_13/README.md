@@ -1,5 +1,7 @@
 # Row 13 · Do three tagged groups persist together?
 
+**[Every complete contiguous split costs more in stationary duration](slot_floor.md)** on the two low lines of each mobile charge. The bound covers 12,600 directions per inventory. [One end contact](split_mark.md) detects a binary record of the split within four counts. [The shorter proof](band_cost.md) uses symmetric vacancy order. [Two copies](../row_04/mutual_sign.md) test the disturbance at arbitrary later stops. Mechanical breakup work remains open.
+
 **[A repeated move](whole_sweep.md)** can keep the three charge answers and reject every contiguous singlet division for any finite number of reversals, with losses. Two freely completed sweeps exclude perfect retention of those answers. A [two-copy comparison](move_memory.md) detects a private quantum signal after the first tagged move.
 
 **[Three ordered readings survive one step with no detected division](whole_move.md).** On the same trial the centre moves and observers reject every contiguous colour-singlet cut at both records. Some tagged moves instead admit a division twice. With the two outer pairs positive and the vacancy in the two central seats, one visit preserves the ordered tag and prevents every such division. The next visit can leave that space.

@@ -17,6 +17,16 @@ The v3 [primary](../../reciprocal_seam/SPEC.md#material-repair-and-booked-measur
 
 The [v3 inverse-square boundary trial](../../reciprocal_seam/openwave/row_26/vacuum_release/README.md) uses an extended boundary and a commissioned simultaneous exposure. The ordered free v4 visits are different operations. The [joint field proposal](joint_field/README.md) also has its own dynamics. The registered free tree keeps spectators fixed and omits simultaneous transverse radiation. The source changes at the first active probe when the reference arm is parked. A proof using the conserved price on one isolated link must account for that change before using a multi-contact probe.
 
+## Which work can a receiver distinguish?
+
+A parked reference means the arm keeps its stock and counts but takes no part in the selected exchange. Its price can matter. A [six-stop test](row_27/remote_work.md) uses only live contacts. At 950 a receiver recovers a stationary price difference of .00570844 radians per count between launches with identical individual charge and occupancy tables. A second pair has equal price and different pulse responses. A single pulse response is ambiguous.
+
+[Varying the time of the pulse](row_27/pulse_time.md) distinguishes a change of +.30895 from −.30895 at a switch even with identical conserved sweep populations and first mean prices. Each trial needs at most fourteen matched counts. The frequencies come from repeated fresh preparations. These comparisons use the same source action and supply the pulse. They leave an additive price per count unmeasured.
+
+On this junction [an entropy slope proportional to a positive average of the visit prices](row_26/visit_balance.md) cannot describe all population variations while also maintaining mean balance at every switch. Constraining the work restores balance in the tested family. Across [six separate pairs](row_19/regions.md) pooling a common launch produces an apparent source that fails the compact radial kernel. Keeping the launch label removes it.
+
+An experiment on physical regions can therefore compare equal stationary prices with opposite switching contributions. Retain every launch setting and outcome, account for work outside the source, and survey the same proper balls independently. [Three concentric measurements](row_26/shell.md) bracket the energy inside the middle region under the positive kernel even with spill into the exterior. Test the regional entropy and fixed-volume area derivatives against each source contrast. Only a calibrated common response could turn the work comparison into a gravitational mass comparison.
+
 ## What would suffice for gravity?
 
 The [finite Einstein comparison](../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1159-L1182) asks for three independently controlled readings on the same proper regions. In the paper's natural units, with C = 4πℓ⁴/15, they are

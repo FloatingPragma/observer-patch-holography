@@ -2,6 +2,8 @@
 
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
+**[Can one observer read the work of changing contacts?](openwave/row_27/pulse_time.md)** Two releases give the same joint position frequencies at each of eighteen stops. A pulse and a distant receiver distinguish opposite changes in work within fourteen matched counts per trial. [The regional entropy test](openwave/row_19/regions.md) checks whether pooling records can imitate a source. On a mobile nine, [one end contact](openwave/row_13/split_mark.md) detects a record of separation.
+
 **[Can gravity help weigh an excitation?](openwave/rest_reference/stress.md)** On six released pairs a [two-copy entropy measurement](openwave/row_26/entropy.md) predicts a change in work. Adding a common price per occupied single preserves five sets of readings. A [comparison of v3 and v4 gravity experiments](openwave/GRAVITY.md) separates these readings from a measurement of gravitational stress. [Seven Level 202 histories](openwave/row_28/expansion.md) constrain one proposed expansion model.
 
 **[Can one sweep action price two independent copies?](openwave/row_15/bridge_path.md)** On six holders two preparations with identical local readings expose a failure of additivity. [A second clock calibration](openwave/row_15/history_bridge.md) passes that test and fails on a different input. On twelve holders [one parked link](openwave/row_13/stationary_tag.md) reveals motion within a low-cost sweep, and [an endpoint charge](openwave/row_14/companion_memory.md) remembers an early label for a finite time.

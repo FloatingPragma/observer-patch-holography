@@ -1,5 +1,7 @@
 # When does a measured charge line first affect a probe?
 
+**[A local mean square reveals a missed drive](hidden_cut.md)** at a frequency where all eight mean flux changes vanish. [Fresh pulses on an undriven start](cold_cut.md) give a finite test of the cancellation. The long windows are spectral calculations with explicit precision requirements.
+
 **[Use the actual contact times](staggered_action.md)** to derive a positive oscillator action for the eight electric records. The [charge-transfer clock](sector_clock.md) detects an end phase that these internal records miss.
 
 **[An action for eight measured fluxes](causal_action.md)** reproduces the linear response on a finite window with auxiliary multipliers. The inverse inferred from the first four response matrices violates the symmetry required of a finite-range action using only the directly driven fluxes. A common delay ratio misses by over 6.97% on N and 11.87% on P at one of two probe positions.

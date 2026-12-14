@@ -1,5 +1,7 @@
 # What action follows from the source?
 
+**[Three visit derivatives of one action](../../openwave/row_26/visit_balance.md)** provide an observable way to price the work of switching contacts. [A pulse and one receiver](../../openwave/row_27/pulse_time.md) recover that work even for launches with the same conserved readings. In the electric field comparison [a mean square](../../openwave/threshold_readout/hidden_cut.md) removes a singularity of the inverse response built from eight mean fluxes alone.
+
 **[An electric response Lagrangian from the ordered visits](../../openwave/threshold_readout/cut_action.md)** predicts a three-pulse experiment at twelve sweeps. [Matching the observers’ delays](../../openwave/threshold_readout/reciprocal_clock.md) restores reciprocity on the two stationary preparations. [Positive discrete kinetic models](../../openwave/threshold_readout/positive_action.md) fail a measured moment test. A positive continuous interpolation still exists.
 
 **[The regional volume comparison](../../openwave/consensus/volume_test.md)** tests a separate link from the material action to entropy. Symmetric sharing of stress at the specified clock scale fails. The area response and an independent stress calibration remain open.
