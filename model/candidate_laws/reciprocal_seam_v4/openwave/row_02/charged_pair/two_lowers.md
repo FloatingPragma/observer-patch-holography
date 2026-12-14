@@ -6,7 +6,8 @@ count. The [single-end measurement](single_end.md) predicts this
 interval to contain twice its price. Supplying 511 keV as the unit
 anchor gives **1021.998 to 1022.002 keV** for the measured double
 response. This is a calibration test. The experiment does not
-predict 511 keV.
+predict 511 keV. The [direct clock comparison](single_end.md#does-this-shift-give-511-kev-on-the-declared-clock)
+excludes that assignment under the model's declared time convention.
 
 [All settings](two_lowers.json) · [Detector](two_lowers.py) ·
 [Separate spectral and field checks](test_two_lowers.py) ·

@@ -8,10 +8,34 @@ import numpy as np
 import pytest
 
 from ....runner import check
+from .. import planck
 from . import single_end as m
 
 DATA = json.loads(Path(m.__file__).with_suffix(".json").read_bytes())
 JOINT = json.loads(Path(m.gap.__file__).with_suffix(".json").read_bytes())
+
+
+def test_direct_clock_scale_excludes_the_contact_anchor():
+    target = 511000/planck.ev(1., 1)
+    assert 4.185e-23 < target < 4.186e-23
+    for row in DATA["panels"]:
+        first = row["field"] in (-1, -2)
+        floor = hypot(pi/4, 1/72)-pi/4
+        low, high = row["ends"]["receiver"]["mean"]
+        assert high >= floor and (low < floor) == first
+        for price in (low, high):
+            seconds = planck.PLANCK_TIME*price/target
+            assert abs(planck.ev(price, 1, tick_seconds=seconds)-511000) < 1e-8
+            if first:
+                assert 1.581e-25 < seconds < 1.582e-25
+            for sign in (-1, 1):
+                time = planck.PLANCK_TIME+sign*planck.TIME_UNCERTAINTY
+                energy = planck.ev(price, 1, tick_seconds=time)
+                assert energy/511000 > 2.93e18
+                if first:
+                    assert 1.499e24 < energy < 1.500e24
+                else:
+                    assert 1.348e25 < energy < 1.349e25
 
 
 def test_complete_reading():

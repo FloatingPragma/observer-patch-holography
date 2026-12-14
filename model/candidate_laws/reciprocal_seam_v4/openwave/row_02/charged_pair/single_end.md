@@ -105,6 +105,31 @@ f = −1 the two observed increments are about −.01376609 and
 +.01401168. Their signs matter. The local mean is a specified
 comparison with both waits. It is neither sharp price alone.
 
+## Does this shift give 511 keV on the declared clock?
+
+**No.** Under the [declared clock and phase conversion](../slow_release.md#what-the-clock-converts),
+one continuing interval at 1950 takes one Planck time. A 511 keV
+energy then corresponds to 4.1855 × 10⁻²³ radians per interval.
+The [calculation](test_single_end.py) converts the measured shift
+with the [same constants](../planck.py), including the nominal
+time plus and minus one standard uncertainty. It gives
+1.499 to 1.500 × 10²⁴ eV on the first two fields and 1.348 to
+1.349 × 10²⁵ eV on the other two. These are energy equivalents
+of a difference between two local preparations.
+
+The smallest shift exceeds the proposed anchor by a factor
+above 2.93 × 10¹⁸. In fact |2f+3| ≥ 1 for every integer f,
+so the unwrapped shift √(g²+d²)−g has its minimum at −1 and −2.
+Moving the held contact farther down an alternating arm cannot
+reduce it. This bound concerns that generator and reference.
+It gives no bound on a different collective frequency or an
+arbitrarily aliased angle.
+
+Using 511 keV to set the first shift would require about
+1.582 × 10⁻²⁵ seconds per continuing count. The [two-arrival
+test](two_lowers.md) uses that separate anchor only to compare
+ratios. It cannot simultaneously use the declared time conversion.
+
 ## 2a · Can one arm predict the Level 202 comparisons?
 
 **All 960 probabilities at the published stops lie within the
