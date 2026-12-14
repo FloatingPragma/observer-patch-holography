@@ -2,6 +2,14 @@
 
 **[Reciprocal Seam (v3)](../../reciprocal_seam/README.md) is the active reference. [Reciprocal Seam v4](../README.md) is the lead research candidate.** Each experiment below names its own preparation and operation. The [registered v4 exchange](../SPEC.md) and reference data are unchanged.
 
+**[Can crossings give two independent charges the exchange sign?](flux_turns/README.md)**
+Two local turn controls give the permutation sign for aligned
+lowers on every finite tree with at most three gateways per holder.
+A single lower costs at least .006898596 above its cheapest parking
+in the static comparison. A four-holder fork attains the bound.
+The scheduled comparison has a different work bound per complete
+round of visits.
+
 **[What does one opened charge weigh on two v4 contacts?](charged_words/README.md)**
 Three readings recover the .00110447 difference without a filled
 guide. A field test identifies the electric detuning. Whole address
