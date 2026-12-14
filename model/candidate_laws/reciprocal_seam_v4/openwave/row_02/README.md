@@ -1,5 +1,11 @@
 # Row 02 · What could an observer use as a rest energy?
 
+**[How much work does the pulse supply?](charged_pair/recoil_work.md)**
+The charge kick predicts the incident exchange cost at every
+cell crossing. Even with unequal spacings and unequal elapsed
+times a constant velocity fails the two displacement tests
+on the prepared Level 202 line.
+
 **[Can a coarse clock hide the doublet?](charged_pair/charge_order.md)**
 At the tested resolution only one close frequency pair belongs
 to the four-pair sector. The lower probabilities differ by

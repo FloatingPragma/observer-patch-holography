@@ -10,6 +10,12 @@ to the name electron.
 
 [Preparations](modes.py) · [Registered flight](guide.py) · [Terminal experiment](weigh.py) · [Reader](meter.py) · [Readings](weigh.json) · [Independent replay](test_weigh.py) · [Algebra](Reading.lean)
 
+**[Weigh the response to a pulse with uneven spacings](recoil_work.md).**
+The first recoil predicts the change of incident energy at
+three crossings. On every fixed assignment of positions to
+the eight holders, the recoil per sweep drops by over 6% at
+the second stop on the lowest prepared doublet.
+
 **[Read the neutral order with the charge](charge_order.md).**
 Observers distinguish the paired input from a turn by asking
 where the lower returns. At a chord resolution of .0003 all
@@ -560,6 +566,7 @@ python -B -W error -m "$p.companion"
 python -B -W error -m "$p.level_202"
 python -B -W error -m "$p.return_sign"
 python -B -W error -m "$p.displacement"
+python -B -W error -m "$p.recoil_work"
 python -B -W error -m "$p.donor_turn"
 python -B -W error -m "$p.charge_order"
 python -B -W error -m "$p.duration"

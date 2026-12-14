@@ -90,14 +90,20 @@ def readers(swaps, site):
         yield (np.eye(14)-order)/2
 
 
-def measure(setup, tune, offsets, width):
+def delay_banks(setup, tune, width):
     """The two independent delay banks act on the two sides of the inserted questions."""
-    dimer, swaps, prices, (wn, n, _, _), (wc, c, _, u) = setup
+    dimer, _, _, (wn, n, _, _), (wc, c, _, _) = setup
     link = c[:14].conj().T @ n
     window = filter_factor(wc[:, None]-wn-tune, width)
     # Columns label the stationary components of the untransferred return.
     left = c @ (link*window.conj()*(n.conj().T @ dimer))
     right = c @ ((c[:14].conj().T @ dimer)[:, None]*window)
+    return left, right
+
+
+def measure(setup, tune, offsets, width):
+    _, swaps, prices, (wn, *_), (wc, c, _, u) = setup
+    left, right = delay_banks(setup, tune, width)
     cell = np.arange(112)//28
     data = []
     for t in (0, *STOPS):

@@ -227,4 +227,24 @@ theorem three_contrasts (a b x y : F) :
       (2*a*b-2*(x^2-y^2)) = (a+b)^2 + 2*(a*b-x^2-y^2) := by
   grind
 
+/-- On a stationary charged cut, the change in right probability
+    vanishes. The signed recoil r then fixes twice the incident
+    transfer coherence x, with the displayed calibration factors. -/
+theorem incident_transfer (c s d x y z r : F)
+    (unit : c^2 + d^2 + s^2 = 1)
+    (balance : s*z = 2*(d*x+c*y))
+    (recoil : r = 2*s*(c*x-d*y)) :
+    c*r + d*s^2*z = 2*s*(1-s^2)*x := by
+  have h : d*s*(s*z) = d*s*(2*(d*x+c*y)) := by rw [balance]
+  have u : 2*s*x*(c^2+d^2+s^2) = 2*s*x := by rw [unit, Semiring.mul_one]
+  rw [recoil]
+  grind
+
+/-- In a constant-velocity description let a,b be the elapsed
+    lengths of two intervals, and v the mean square velocity.
+    Equal displacements in mean square imply this factorization. -/
+theorem two_intervals (a b v : F) (same : a^2*v = b^2*v) :
+    (a-b)*((a+b)*v) = 0 := by
+  grind
+
 end ReciprocalSeam.ChargedPair
