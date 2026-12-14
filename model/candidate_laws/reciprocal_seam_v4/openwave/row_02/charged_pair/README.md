@@ -10,6 +10,10 @@ to the name electron.
 
 [Preparations](modes.py) · [Registered flight](guide.py) · [Terminal experiment](weigh.py) · [Reader](meter.py) · [Readings](weigh.json) · [Independent replay](test_weigh.py) · [Algebra](Reading.lean)
 
+**[Check the other colour singlet](singlet.md).** Two lowers
+and three positive colours carry the same charge. Their minimum
+duration response lies above .347 radians per count.
+
 **[Select the lowest stationary line](duration.md).** Two visits
 separate the measured line from every orthogonal input at fixed
 inventory. Its duration response and sweep clock differ.
@@ -516,6 +520,7 @@ python -B -W error -m "$p.source_push"
 python -B -W error -m "$p.send_line"
 python -B -W error -m "$p.neutral_seats"
 python -B -W error -m "$p.duration"
+python -B -W error -m "$p.singlet"
 python -B -W error -m "$p.transfer_clock"
 python -B -W error -m "$p.reception"
 python -B -W error -m "$p.fork"

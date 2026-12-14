@@ -173,6 +173,8 @@ The selected mode depends on the finite ends. It is distinct
 from the [moving interior](source_push.md). This separates
 two meanings of a price on a free release without forcing a
 common energy zero. A two-state spin degeneracy at this
-stationary minimum within one inventory is excluded. No
+stationary minimum within one inventory is excluded. The
+[other colour singlet](singlet.md) allowed at net charge −1
+has strictly positive response on every input. No
 absolute electron rest energy or physical time per count
 follows from that exclusion.

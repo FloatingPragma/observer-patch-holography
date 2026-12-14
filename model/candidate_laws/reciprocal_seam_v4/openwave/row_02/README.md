@@ -1,5 +1,10 @@
 # Row 02 · What could an observer use as a rest energy?
 
+**[Check every colour-singlet inventory at charge −1](charged_pair/singlet.md).**
+On eight receiving holders, adding the only possible colour
+singlet triple with a second lower raises the minimum above
+.347 radians per count against the same reference.
+
 **[Which free line has lowest duration response?](charged_pair/duration.md)**
 Two visits separate the finite-end line from every orthogonal
 input in each fixed neutral inventory. Its clock and duration
