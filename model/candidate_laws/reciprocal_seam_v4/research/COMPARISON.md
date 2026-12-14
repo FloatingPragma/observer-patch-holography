@@ -2,6 +2,17 @@
 
 **[Reciprocal Seam (v3)](../../reciprocal_seam/README.md) is the active reference. [Reciprocal Seam v4](../README.md) is the lead research candidate.** Each experiment below names its own preparation and operation. The [registered v4 exchange](../SPEC.md) and reference data are unchanged.
 
+## Which charge readings survive a change of apparatus?
+
+**[Can a battery measure creation and activation separately?](electric_source/README.md)**
+A reversible source changes the inventory. It resolves a test cost on
+every created stock that cancels on fixed-inventory transfers. The
+one-contact work banks predict 48 two-contact settings. The measured
+activation depends on the field. A charge-odd offset remains invisible.
+
+The experiments below compare different proposed changes to v4.
+Their results cannot be combined into one particle identification.
+
 **[Can ordinary v4 releases supply the charged clock?](native_pairs/README.md)**
 Two cables and neutral comparisons preserve the five-input
 delivery and predict 96 local rates from motion. The work

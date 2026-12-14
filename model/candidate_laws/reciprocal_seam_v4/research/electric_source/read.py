@@ -8,15 +8,20 @@ import numpy as np
 def solve(a, b, da, db):
     """Bound a square solve by a componentwise residual and an inverse majorant."""
     a, b, da, db = map(np.asarray, (a, b, da, db))
-    r = np.linalg.inv(a)
+    if not all(np.isfinite(v).all() for v in (a, b, da, db)):
+        raise ValueError("Nonfinite work bank")
+    try:
+        r = np.linalg.inv(a)
+    except np.linalg.LinAlgError as exc:
+        raise ValueError("Singular work bank") from exc
     x = r @ b
     error = abs(np.eye(len(x))-r @ a)+abs(r) @ da+1e-12
-    if np.max(error.sum(axis=1)) >= 1:
+    if not np.isfinite(error).all() or np.max(error.sum(axis=1)) >= 1:
         raise ValueError("The observations do not resolve this response")
     cost = abs(r) @ (abs(b-a @ x)+db+da @ abs(x))+1e-12
     bound = np.linalg.solve(np.eye(len(x))-error, cost)
     bound += 1e-10
-    if np.any(bound < cost+error @ bound):
+    if not np.isfinite(bound).all() or np.any(bound < cost+error @ bound):
         raise ValueError("Insufficient roundoff allowance")
     return x, bound
 
@@ -27,9 +32,12 @@ def reconstruct(bank, trials, error, unit, coupling=None):
     z, dz = sum(unit)/2, (unit[1]-unit[0])/2
     for row in bank["rows"]:
         n = row["range"]
-        rates = np.asarray(row["hits"])/trials
-        if not np.allclose(rates.sum(axis=1), 1, atol=1e-12, rtol=0) or rates.min() < 0:
+        hits = np.asarray(row["hits"])
+        if (hits.shape != (2 if coupling is None else 4, 3)
+                or not np.issubdtype(hits.dtype, np.integer)
+                or hits.min() < 0 or np.any(hits.sum(axis=1) != trials)):
             raise ValueError("Unaccounted outcome")
+        rates = hits/trials
         home, tip, _ = rates[0]
         sign = rates[1:, 0]-rates[1:, 1]
         power = n*z
@@ -65,6 +73,8 @@ def activate(estimate, idle):
 
 def analyse(data):
     trials = data["trials"]
+    if type(trials) is not int or trials < 1:
+        raise ValueError("Invalid trial count")
     unit = [v/9 for v in data["colour"]["field"]]
     rates = sum(3*len(r["hits"]) for p in data["panels"]
                 for bank in (p["idle"], *p["live"]) for r in bank["rows"])

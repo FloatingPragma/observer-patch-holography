@@ -20,8 +20,10 @@ def forecast(report):
         base, gain = idle["value"]
         db, dk = idle["radius"]
         unit = report["unit"]
-        left = [b for b in panel["live"] if b["active"] == (1, 0)]
-        right = [b for b in panel["live"] if b["active"] == (0, 1)]
+        left = [b for b in panel["live"] if tuple(b["active"]) == (1, 0)]
+        right = [b for b in panel["live"] if tuple(b["active"]) == (0, 1)]
+        if not left or not right:
+            raise ValueError("Need both contact readings")
         for a, b in product(left, right):
             m = np.kron(read.matrix(a["work"]["value"]), np.eye(2))
             m += np.kron(np.eye(2), read.matrix(b["work"]["value"]))
