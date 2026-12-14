@@ -2,6 +2,12 @@
 
 **[Reciprocal Seam (v3)](../../reciprocal_seam/README.md) is the active reference. [Reciprocal Seam v4](../README.md) is the lead research candidate.** Each experiment below names its own preparation and operation. The [registered v4 exchange](../SPEC.md) and reference data are unchanged.
 
+**[Can the same charged signal be weighed, moved and turned?](charged_ring/README.md)**
+An extra lower and a hole on a prepared ring each cost 1/324 above
+their reference transfers. A fixed-charge route code co-rotates with
+the spatial chart. The reading depends on the donor wiring and the
+construction supplies a circulation-preserving exchange.
+
 **[Can a fixed release separate bulk and end prices?](filled_arms/PASSIVE.md)**
 Two splittings predict the work of two stationary promotions and
 the mean cost of a reflected signal. On ten holders the latter is
