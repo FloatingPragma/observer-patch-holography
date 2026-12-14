@@ -1,5 +1,10 @@
 # Row 02 · What could an observer use as a rest energy?
 
+**[Which free line has lowest duration response?](charged_pair/duration.md)**
+Two visits separate the finite-end line from every orthogonal
+input in each fixed neutral inventory. Its clock and duration
+readings differ on all four electric settings.
+
 **[Can neutral labels carry a second state?](charged_pair/neutral_seats.md)**
 For every fixed number of neutral uppers only the uniform input
 preserves the full measured charge history on the held lower line.

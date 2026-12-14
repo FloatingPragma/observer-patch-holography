@@ -135,6 +135,13 @@ alignment and visits are supplied local operations. The two clocks
 need no common origin. The test assumes identical count-normalized
 contact coefficients on both preparations.
 
+The [certified Level 202 window](../../slice202/window.md)
+counts 13,952 elapsed intervals for observer 0. Its origin
+reports carry initial readings. The ten stops here belong
+to the subsequent simulated triple comparisons. They are
+neither a series of fresh replies in that journal nor an
+independent physical calibration of elapsed time.
+
 Enumerate the six orders of lower, upper and vacancy. Relative to
 the lower at A, the two other sharp prices are χ(6e+9), using
 the corresponding link reading e when the lower is at A. For AH

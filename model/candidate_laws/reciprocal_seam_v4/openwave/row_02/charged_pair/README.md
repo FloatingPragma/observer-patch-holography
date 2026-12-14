@@ -10,6 +10,10 @@ to the name electron.
 
 [Preparations](modes.py) · [Registered flight](guide.py) · [Terminal experiment](weigh.py) · [Reader](meter.py) · [Readings](weigh.json) · [Independent replay](test_weigh.py) · [Algebra](Reading.lean)
 
+**[Select the lowest stationary line](duration.md).** Two visits
+separate the measured line from every orthogonal input at fixed
+inventory. Its duration response and sweep clock differ.
+
 **[Test neutral companions](neutral_seats.md).** At fixed upper
 count only the uniform neutral preparation preserves every
 tested charge frequency. No two-state code on this held line
@@ -511,6 +515,7 @@ python -B -W error -m "$p.two_lowers"
 python -B -W error -m "$p.source_push"
 python -B -W error -m "$p.send_line"
 python -B -W error -m "$p.neutral_seats"
+python -B -W error -m "$p.duration"
 python -B -W error -m "$p.transfer_clock"
 python -B -W error -m "$p.reception"
 python -B -W error -m "$p.fork"
