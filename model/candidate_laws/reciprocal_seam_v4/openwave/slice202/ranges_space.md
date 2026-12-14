@@ -2,6 +2,8 @@
 
 **The seven histories alone fit a plane. Add one shared home event and an exact stationary flat representation of this order requires three spatial dimensions.** The result permits arbitrary clock origins and different positive constant tick sizes. It assumes the seven receivers stay at rest in one inertial frame and the representation reflects every causal comparison in both directions. It tests this precise class of effective descriptions. Relative motion, time-varying clock rates, curvature, timing error or restricting the implication to one direction changes the question.
 
+**[How much volume do these four receivers enclose?](../row_26/dimension_volume.md)** Keeping the seven histories, the extra home event and the same clock units, two exact placements give volumes differing by 7.84%. A proposed echo comparison would distinguish them.
+
 [Measured thresholds](ranges.json) · [Record order and acquisition](ranges.md) · [Integer checks](ranges_space.py) · [Tests](ranges_test.py)
 
 ## The observation and the comparison

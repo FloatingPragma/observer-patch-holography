@@ -2,6 +2,8 @@
 
 **There is a conflict even if the strength of gravity and the duration of a tick are left free.** On one live five-holder preparation, take the first two triples to describe complete overlapping spherical regions in one static geometry. Make the energy and area identifications below. Increasing the measured excess price 100-fold would require the fractional area loss to increase **more** than 100-fold. The reciprocal signal instrument gives **less than 87.313-fold** for every fixed nonnegative offset. The logarithmic alternative also falls short.
 
+[One observer](single_history.md) can now predict the local readings on the stationary family. See [the independent volume survey](lens_ruler.md), [the three-region test](lens_energy.md), [static clocks](static_clocks.md) and [the moving alternative](../row_28/moving_balls.md) for checks of the geometric assumptions.
+
 This excludes a joint interpretation. It leaves the registered v4 evolution intact. In particular, two local readings can agree without either local register covering the entire interior of a ball.
 
 [Receipt](overlapping_balls.json) · [Replay](overlapping_balls.py) · [Tests](test_overlapping_balls.py) · [Slope algebra](VolumeConvexity.lean) · [Endpoint algebra](OverlappingBalls.lean) · [Control that passes](volume_control.md)

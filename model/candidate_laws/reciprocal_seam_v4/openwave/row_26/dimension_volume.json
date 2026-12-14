@@ -1,0 +1,126 @@
+{
+  "manifest_sha256": "da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07",
+  "panel_sha256": "a5e86b452c1ed78188ec8dc4837a34b5af91ecea6ae314af08c95a1dd912fe18",
+  "receivers": [
+    1597151118,
+    1597151106,
+    1597151119,
+    1597151113,
+    1565594273,
+    1565594284,
+    1565594275
+  ],
+  "extra_origin": 1510014976,
+  "first_receipts": [
+    9279,
+    9278,
+    9280,
+    9280,
+    7395,
+    7394,
+    7396
+  ],
+  "extra_position_milli": [
+    4561776,
+    4314548,
+    0
+  ],
+  "extra_time": 3000,
+  "tetrahedron": [
+    1597151118,
+    1565594273,
+    1597151119,
+    1597151113
+  ],
+  "control": "supplied stationary flat placements on seven histories plus one home",
+  "round_trips": 6,
+  "cases": [
+    {
+      "positions_milli": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          530,
+          847,
+          0
+        ],
+        [
+          530,
+          -645,
+          510
+        ],
+        [
+          530,
+          -645,
+          -510
+        ],
+        [
+          3727270,
+          0,
+          0
+        ],
+        [
+          3726528,
+          670,
+          0
+        ],
+        [
+          3728002,
+          -681,
+          0
+        ]
+      ],
+      "volume": "817390311/2000000",
+      "return_ticks": "306/25",
+      "by_tick_13": true
+    },
+    {
+      "positions_milli": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          530,
+          847,
+          0
+        ],
+        [
+          530,
+          -645,
+          550
+        ],
+        [
+          530,
+          -645,
+          -550
+        ],
+        [
+          3727270,
+          0,
+          0
+        ],
+        [
+          3726528,
+          670,
+          0
+        ],
+        [
+          3728002,
+          -681,
+          0
+        ]
+      ],
+      "volume": "176299871/400000",
+      "return_ticks": "66/5",
+      "by_tick_13": false
+    }
+  ],
+  "ratio": "55/51",
+  "measured_echo": null,
+  "measured_volume": null
+}

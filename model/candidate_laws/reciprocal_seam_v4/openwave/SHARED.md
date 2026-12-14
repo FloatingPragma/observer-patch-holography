@@ -2,6 +2,8 @@
 
 14 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
 
+**One history tests several source assignments.** [Observer 481's two colour records](row_26/history_control.md) separate preparations that look identical to every consecutive triple at a single stop. [Compare the regional and whole-register responses](row_26/history_entropy.md) before assigning either to stress. A [survey of the same regions](row_26/lens_ruler.md) would separately test the shared spacetime interpretation.
+
 **Two tests with the same appointments.** On [five communicating holders](row_26/shared_relays.md) the same preparation works for three regional comparisons, while a [single conversion to the whole entropy](row_26/live_source.md) fails. On the separate [charged guide](threshold_readout/folded_gain.md), a superposition of two opening times bounds a monotone change in relative transfer. The latter uses supplied controls and a held companion. It does not set a free mass threshold.
 
 ## What does each test establish?

@@ -1,0 +1,118 @@
+{
+  "chart": {
+    "level": 4,
+    "manifest_sha256": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6",
+    "archive_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+    "holders": [
+      291,
+      290,
+      481,
+      483,
+      480
+    ],
+    "priorities": [
+      21,
+      24,
+      1,
+      2
+    ],
+    "bridges": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "field": [
+      2,
+      3,
+      4,
+      -1
+    ],
+    "sum_squares": 85,
+    "positive": [
+      288,
+      290,
+      291,
+      480,
+      481,
+      483
+    ],
+    "negative": [
+      401,
+      494
+    ]
+  },
+  "receiver": 481,
+  "returns_sha256": "f43ea4f8dea0fb2601394bc40b72c64be0be0473512faf436cf3ca8da4f460cb",
+  "unit": 1000000000,
+  "stops": [
+    0,
+    2,
+    7,
+    9,
+    10,
+    11,
+    13,
+    14,
+    18,
+    19
+  ],
+  "held": 8,
+  "modular_coefficients": [
+    9475771388,
+    -10960804882,
+    2678591694,
+    -6965446232,
+    4182995256,
+    1130969679,
+    2148692992,
+    -1635843865,
+    -495948285,
+    4316027240
+  ],
+  "held_coefficients": [
+    296589251,
+    -255791037,
+    319414421,
+    550369879,
+    -167353217,
+    131397343,
+    33004280,
+    -22767985,
+    -46151186,
+    -130420804
+  ],
+  "reference_score": 5145379908,
+  "trials": {
+    "reference": {
+      "hold_residual": 0,
+      "modular_change": 0,
+      "active_change": 0
+    },
+    "one_percent": {
+      "hold_residual": 0,
+      "modular_change": 5513152,
+      "active_change": 2633166
+    },
+    "uniform": {
+      "hold_residual": 0,
+      "modular_change": 551315169,
+      "active_change": 263316554
+    },
+    "second_harmonic": {
+      "hold_residual": 0,
+      "modular_change": 143686455,
+      "active_change": -49258049
+    },
+    "same_triples": {
+      "hold_residual": -3996977,
+      "modular_change": null,
+      "active_change": null
+    },
+    "odd_second_link": {
+      "hold_residual": -80739161,
+      "modular_change": null,
+      "active_change": null
+    }
+  }
+}

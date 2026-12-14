@@ -1,0 +1,89 @@
+{
+  "inputs": {
+    "overlapping_balls.json": "c0eff6a57eed8c7ae41368c169d2054ac9a58bdf9c66b23a7690e1c5b5d57c62",
+    "volume_control.json": "cdacc39c3e95bf007350962cd4a996c2ec41c7f1301a40e23a029d4f8dcf4719"
+  },
+  "separation": 1,
+  "full_strength": {
+    "reciprocal": [
+      {
+        "increment": 0.147,
+        "angular_radius": 0.8134221133,
+        "lens": 0.3526179604,
+        "rim": 0.2963813366,
+        "half_angle_degrees": 65.96859427
+      },
+      {
+        "increment": 0.1504214853,
+        "angular_radius": 0.8218896148,
+        "lens": 0.3535235156,
+        "rim": 0.2974705945,
+        "half_angle_degrees": 66.10518741
+      },
+      {
+        "increment": 0.154,
+        "angular_radius": 0.8306130056,
+        "lens": 0.3544693075,
+        "rim": 0.2986102778,
+        "half_angle_degrees": 66.24794965
+      }
+    ],
+    "linear_curvature": [
+      {
+        "increment": 0.147,
+        "angular_radius": 0.9056875977,
+        "lens": 0.3631657474,
+        "rim": 0.3091869287,
+        "half_angle_degrees": 67.5655539
+      },
+      {
+        "increment": 0.1504214853,
+        "angular_radius": 0.9174916332,
+        "lens": 0.3646268696,
+        "rim": 0.3109812629,
+        "half_angle_degrees": 67.78782784
+      },
+      {
+        "increment": 0.154,
+        "angular_radius": 0.9297539314,
+        "lens": 0.3661726462,
+        "rim": 0.3128850015,
+        "half_angle_degrees": 68.02327006
+      }
+    ]
+  },
+  "unknown_placement": {
+    "reciprocal": [
+      {
+        "rim": 0.319,
+        "angular_radius": 0.8306130056,
+        "half_separation": 0.3773215281,
+        "lens": 0.4076129898
+      },
+      {
+        "rim": 0.321,
+        "angular_radius": 0.8134221133,
+        "half_separation": 0.3619661478,
+        "lens": 0.4167950394
+      }
+    ],
+    "linear_curvature": [
+      {
+        "rim": 0.319,
+        "angular_radius": 0.9297539314,
+        "half_separation": 0.4516949034,
+        "lens": 0.382423471
+      },
+      {
+        "rim": 0.321,
+        "angular_radius": 0.9056875977,
+        "half_separation": 0.4282000843,
+        "lens": 0.3945184002
+      }
+    ]
+  },
+  "near_bound": 0.4865122268,
+  "far_bound": 0.056,
+  "measured_overlap": null,
+  "measured_angle": null
+}

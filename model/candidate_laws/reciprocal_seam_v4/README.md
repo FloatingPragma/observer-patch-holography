@@ -4,6 +4,10 @@
 
 **[What does a v4 experiment test?](../../../docs/INTERPRETATION_AND_TERMS.md#what-an-experiment-tests)** A protected journal **(1)** can preserve the evidence for a detector comparison **(2a)**. Turning that comparison into a statement about a common spacetime **(2b)** requires a further inference. See the [worked examples](openwave/SHARED.md#what-does-each-test-establish).
 
+**[What would establish a contraction?](openwave/row_26/nested_contraction.md)** A 1% change on a prepared Level 4 path raises two measured entropies. The finite proof gives the remaining calibration required to infer less volume at the same proper radius. [Observer 699](openwave/row_27/optical_control.md) also distinguishes travel from waiting for a reply on a separate Level 3 field test.
+
+**[Does a 3+1D fit determine volume?](openwave/row_26/dimension_volume.md)** The same Level 202 records that require a third spatial direction within the stationary flat model admit volumes differing by 7.84% at identical clock rates. [One observer's delayed readings](openwave/row_26/single_history.md) on Level 4 give a separate test of what could source gravity.
+
 **[Can the neighbouring observers agree on gravity?](openwave/row_26/overlapping_balls.md)** Two colour repeats predict three overlapping regional readings on a live Level 4 path. Treating each region as a complete spherical ball produces a conflict between energy and area. A [different area prediction](openwave/row_26/volume_control.md) passes the same entropy test. A common ruler is needed to distinguish them. OW-26 and OW-27 remain open.
 
 **[Gravity in the observers’ shared spacetime](openwave/GRAVITY.md).** A conditional test now predicts the [delay and bend of one signal](openwave/row_27/rim_chord.md) from an interior volume comparison. [Two exterior clocks](openwave/row_26/strength_sweep.md) would distinguish two area calibrations. The [Level 3 echo](openwave/row_27/harmonic_probe.md) rules out one proposed conversion from the field action to a radial distance. The calibrated geometry remains open.
