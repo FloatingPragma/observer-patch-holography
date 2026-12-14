@@ -1,0 +1,81 @@
+{
+  "shell_sha256": "36caed9319e8c86adbb60a899080f1c4e945a7b5a7a891e5b91b2ad45c1722ad",
+  "chart": {
+    "level": 4,
+    "manifest_sha256": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6",
+    "archive_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+    "holders": [
+      291,
+      290,
+      481,
+      483,
+      480
+    ],
+    "priorities": [
+      21,
+      24,
+      1,
+      2
+    ],
+    "bridges": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "field": [
+      2,
+      3,
+      4,
+      -1
+    ],
+    "sum_squares": 85,
+    "positive": [
+      288,
+      290,
+      291,
+      480,
+      481,
+      483
+    ],
+    "negative": [
+      401,
+      494
+    ]
+  },
+  "unit": 1000000000000,
+  "eta_L2_times_residual": {
+    "480": 11261659,
+    "291": 11261659,
+    "290": 18343171,
+    "matched": 0
+  },
+  "ratio_290_over_480": 1628816014338,
+  "synthetic_per_mu": {
+    "-30": {
+      "scores": [
+        277983536498,
+        -53383404516,
+        -90521601159
+      ],
+      "radial": 555761314276,
+      "tilted": 536090486553,
+      "azimuth": -25024502151,
+      "bend": -25024502151
+    },
+    "30": {
+      "scores": [
+        277983536498,
+        -24657476098,
+        -40110272823
+      ],
+      "radial": 555761314276,
+      "tilted": 564816414971,
+      "azimuth": 25386826185,
+      "bend": 25386826185
+    }
+  },
+  "surveyed_radial_scores": null,
+  "observed_tilted_delay": null,
+  "observed_bearing": null
+}

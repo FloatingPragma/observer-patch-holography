@@ -1,5 +1,7 @@
 # Row 15 · Can the two nines be weighed separately?
 
+[Energy and momentum on the neutral moving family](../row_26/stress_motion.md) predict its ordered contact response for any tag count. The square of the proposed relativistic mass varies with the launch even after adding a common stock price. This excludes one weighing method on those modes.
+
 [Two local repeat readings](../row_13/price_disturbance.md) bound the price of a certain separation if the guide and receiver conserve their combined stationary price. [The return comparison](../row_13/low_return.md) constrains the change of that price even without a high launch. Neither test fixes the energy of the isolated bodies.
 
 **[The collective price test](../row_13/last_price.md)** forbids transfer through any proper subset on the low pair. It concerns the stationary duration price. A separation experiment must still account for contact changes and their work.

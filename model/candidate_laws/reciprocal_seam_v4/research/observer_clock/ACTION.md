@@ -1,5 +1,7 @@
 # What action follows from the source?
 
+**[A local stress from the ordered action](../../openwave/row_26/stress_balance.md)** conserves momentum with wall exchange. The contact derivative sets the longitudinal energy minus pressure. [One locality constraint](../../openwave/row_26/stress_unique.md) suffices for uniqueness on five holders with the stated balance equations. The identification of that derivative with a geometric variation remains open.
+
 **From action to geometry.** [One calibrated field current](../../openwave/row_26/crossing_action.md) is an observer measurement. A [common radial metric](../../openwave/row_26/local_pull.md) would predict the motion of a free probe and the path and clock rate of light. The same-source link between them remains open.
 
 **Does the exchange action have a conserved part at a branch?** The [third arm at 483](../../openwave/row_26/junction.md) permits a measured response to a uniform change of exchange exposure averaged over sweeps. The observers recover that response with a certified error below 2.001 × 10⁻⁷ in summed odd units through count nine. On the [five-holder path](../../openwave/row_26/mechanical.md) incoming current explains why identical first-contact work can give opposite changes in the path score. The [shell test](../../openwave/row_26/shell_action.md) shows why a physical source also needs the costs of switching and control or an independent argument for omitting them.

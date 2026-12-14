@@ -1,5 +1,7 @@
 # Row 13 · Do three tagged groups persist together?
 
+**[A moving triple](../row_26/stress_packet.md)** carries a measurable pressure. Its departure from the ideal translating mode follows from the recorded spread at three stops. A separated control agrees for one sweep, so the pressure comparison alone cannot establish binding.
+
 **[Two local calibrations](price_disturbance.md)** give a conditional price for a certain separation. **[Three phase settings](low_return.md)** avoid the need to launch a high line to bound leakage. Both guides pass at 135 sweeps. The delay was selected by inspecting the phase differences.
 
 **[The seven-to-nine-holder case is settled](last_price.md)** for the two mobile preparations under the full-sector conservation assumption. Even preserving one binary zero-charge question prevents transfer of the stationary price. Reaching all ten allows a whole-guide exchange.

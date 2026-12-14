@@ -1,5 +1,7 @@
 # What can a stationary charge and an extra upper weigh together?
 
+**[Can the two sign currents give a rest mass?](../row_26/stress_motion.md)** They predict a moving group's pressure and velocity on the neutral ordered family. Their inferred mass changes even near compact rest. A common per-stock offset leaves the disagreement. [Finite packets](../row_26/stress_packet.md) also need a correction for their changing spread.
+
 **[A travelling coincidence](cluster_flight.md)** crosses a two-link cell between 7n and 7(n+1) matched records on each of eight neutral preparations with n uppers. The timing measures a fringe on a prepared guide.
 
 **[Two stationary patterns on the same six holders](field_blind.md)** give identical face and occupancy readings. Their relative phase advances by π/2 per sweep. A third frequency defeats the simple mass inference with a path ruler.

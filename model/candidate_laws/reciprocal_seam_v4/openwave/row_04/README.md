@@ -1,5 +1,7 @@
 # Row 04 · Does a released excitation persist under registered v4?
 
+**[The spread of a three-upper packet](../row_26/stress_packet.md)** gives an exact finite correction to the active cost predicted for steady translation. A separated control shows why one matching sweep alone cannot identify a persistent group.
+
 **[Three phases test a return](../row_13/low_return.md).** At 135 free sweeps both prepared pairs pass the comparison with an independent reference. At 136 they fail. This bounds leakage and disturbance after the completed interval. It cannot exclude an intermediate departure and return.
 
 **[A receiver acting on nine holders](../row_13/last_price.md)** cannot take stationary price from either mobile low pair while conserving the total exactly. This extends the control on persistence. Repeated switching and mechanical separation are separate tests.

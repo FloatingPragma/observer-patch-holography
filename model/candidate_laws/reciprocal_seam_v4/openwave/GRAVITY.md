@@ -4,6 +4,14 @@
 
 **The observer measurement and objective reality are two different claims.** The [field probes at 73](row_27/marked_clock.md) resolve both the direction of arrival and the launch correlation. The observers can agree on those events. A gravitational claim concerns the geometry they reconstruct together. The same source must predict a free release, a clock interval and a bearing there.
 
+## How much of the stress can observers already recover?
+
+**What does one observer need?** On a specified three-mode family [291 recovers the source and the pressure](row_26/history_stress.md) by comparing its own colour at counts 0, 1 and 3. Two of these preparations become indistinguishable forever if everyone records their colour at the first stop. The local read leaves enough alternatives for the later comparison.
+
+**One path has a full longitudinal balance.** On the Level 4 release [energy and momentum transfer](row_26/stress_balance.md) account for the pressure at both ends and the motion between them. On a stationary input [observer 481](row_26/lapse_action.md) can infer this pressure from an intervention inside the guide. The [uniqueness test](row_26/stress_unique.md) fixes the preparation-dependent part once the action trace, symmetry, locality and boundary conditions hold. These are path measurements. The [absolute conversion](row_26/stress_scale.md) fails when one sampled sign is treated as the entire entropy of the ball and the contact derivative as the longitudinal physical trace with no other contributions.
+
+**One early message cannot fix both area and volume.** [Two preparations](row_26/boundary_volume.md) give exactly the same first transmission between the ends and require different area changes at fixed volume. Two more counts distinguish them. A [separate radial survey](row_27/clock_bearing.md) could predict an oblique echo and bearing from the shell response even with unknown radial profiles. The inner clock readings and independent fixed-volume calibration remain open.
+
 ## Does a pulse supply the gravitational source?
 
 **An independent local calibration.** At a waiting end on a stationary five-holder guide the [first exchange gain](row_26/mechanical.md) is π/8 times the change in the conserved score. The incoming current gives an exact correction for moving inputs. The same multiplier fails at an interior holder. On a [six-holder junction](row_26/junction.md) four stops recover the long-run mean exchange action through count nine. A [uniform choice of pulsed holder](row_26/tree_work.md) gives one transferable calibration for the conditional pair entropy in the equal-charge sector.

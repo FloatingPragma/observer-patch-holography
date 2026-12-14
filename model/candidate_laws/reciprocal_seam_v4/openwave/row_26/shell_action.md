@@ -56,6 +56,8 @@ For the 480 pulse the products of ηL² with μ, spacing change and bend change 
 
 ## A calibration we can test already
 
+The [pressure correction](stress_balance.md) accounts for the difference between contact response and conserved score. A [common strength test](stress_scale.md) then addresses the absolute scale. A [radial survey](../row_27/clock_bearing.md) could replace the vacuum lapse hypothesis for an oblique ray.
+
 Could Q itself supply the missing clock? A [two-observer comparison](score_clock.md) excludes every single conversion from Q to the generator of a sweep, even allowing arbitrary additional turns. The ordered local action still predicts the clock readings.
 
 Suppose the entire added active mass is the first-contact gain W divided by a common proper tick duration τ, with no further work, stress, losses or controller terms. Then μ = G W/(τ L), with [G = 1/(4η)](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1208). Combining gives
