@@ -2,6 +2,14 @@
 
 **[Reciprocal Seam (v3)](../../reciprocal_seam/README.md) is the active reference. [Reciprocal Seam v4](../README.md) is the lead research candidate.** Each experiment below names its own preparation and operation. The [registered v4 exchange](../SPEC.md) and reference data are unchanged.
 
+**[Does a charged return keep its price while moving?](charged_tip/README.md)**
+One electric link costs .007592 phase units for a lower and
+zero for the upper on the same prepared spatial pair. The
+single-link readings predict all six words after two transfers.
+Moving only the home changes the excess work. Moving the
+whole link preserves it but leaves every trunk arrival
+independent of the price.
+
 **[Can three chart contacts set the work and clock together?](chart_links/README.md)**
 On sixty port maps two five-step neighbours and one half-turn
 partner suffice. Reversing the field separates electrical work

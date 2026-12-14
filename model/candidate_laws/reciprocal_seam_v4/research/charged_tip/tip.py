@@ -108,16 +108,17 @@ def spectrum(label=5, f=0, hole=False, **settings):
     keep = l < l[0]+1e-9
     c = np.kron(np.eye(2), spatial())
     ground = u[:, keep]
+    reference = cable(label, f, hole).electric[0]
     return dict(label=label, field=f, hole=hole, dimension=int(keep.sum()),
-                price=float(l[0]-cable(label, f, hole).electric[0]), next=float(l[keep.sum()]),
+                price=float(l[0]-reference), next=float(l[keep.sum()]-reference),
                 spatial_weight=float(np.linalg.norm(c.conj().T @ ground)**2)
                 if label in (4, 5) else None)
 
 
-def leakage():
+def leakage(label=5):
     """A copied address destroys the coherent comparison at fixed tip occupation."""
-    v, _ = cool(4)
-    h = release(4)
+    v, _ = cool(label)
+    h = release(label)
     z = np.kron(np.eye(2), spatial())
     marked = np.zeros_like(h)
     for j in range(graph.N):
@@ -136,4 +137,4 @@ def audit():
     return dict(stocks=[spectrum(j) for j in range(1, 6)], vacancy=spectrum(hole=True),
                 no_bridge=spectrum(bridge=False), other_lift=spectrum(lift=other),
                 bias=[spectrum(f=f) for f in (-1, -2, 1)],
-                mark=leakage())
+                mark=leakage(), neutral_mark=leakage(4))
