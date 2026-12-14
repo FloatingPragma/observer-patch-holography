@@ -1,5 +1,7 @@
 # Row 15 · Can the two nines be weighed separately?
 
+**[A receiver reads a transfer during separation](../row_13/matched_receiver.md)** from three terminal frequencies. On each first line two pulse signs give exactly the same distribution of conserved duration prices and opposite signs of active work. The controls still require a matched apparatus and a common rest reference.
+
 **[The two low lines lie below every complete contiguous split](../row_13/slot_floor.md)** by over .184 radians per sweep on N and .061 on P in the conserved duration reading. [Recording the split answer](../row_13/split_mark.md) also raises the next four-count cost. Neither comparison fixes a common rest-energy reference. [A separate junction](../row_27/pulse_time.md) measures the switching contribution directly.
 
 **[The sign of work over four visits](nine_cycle.md)** reverses when the holders reverse a phase pulse on N or P. Every conserved sweep reading on the prepared sector has the same distribution on both pulse signs. A stationary line alone misses the work of switching.

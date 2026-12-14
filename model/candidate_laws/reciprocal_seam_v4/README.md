@@ -2,6 +2,8 @@
 
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
+**[Which comparisons predict the next reading?](openwave/threshold_readout/sign_action.md)** Keeping three exchange signs with the charge layout gives a discrete action that predicts two later readings. On a [complete Level 4 contact survey](openwave/row_26/quiet_stars.md), two starting stock arrangements support a [simulated neutral transfer](openwave/row_26/relay.md). [The two returning holders](openwave/row_26/local_entropy.md) can change their joint entropy at fixed mean switching work.
+
 **[Can one observer read the work of changing contacts?](openwave/row_27/pulse_time.md)** Two releases give the same joint position frequencies at each of eighteen stops. A pulse and a distant receiver distinguish opposite changes in work within fourteen matched counts per trial. [The regional entropy test](openwave/row_19/regions.md) checks whether pooling records can imitate a source. On a mobile nine, [one end contact](openwave/row_13/split_mark.md) detects a record of separation.
 
 **[Can gravity help weigh an excitation?](openwave/rest_reference/stress.md)** On six released pairs a [two-copy entropy measurement](openwave/row_26/entropy.md) predicts a change in work. Adding a common price per occupied single preserves five sets of readings. A [comparison of v3 and v4 gravity experiments](openwave/GRAVITY.md) separates these readings from a measurement of gravitational stress. [Seven Level 202 histories](openwave/row_28/expansion.md) constrain one proposed expansion model.

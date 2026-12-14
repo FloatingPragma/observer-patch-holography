@@ -1,5 +1,7 @@
 # Row 23 · Does the measured interaction run with scale?
 
+**[Keeping three exchange signs predicts a later charge reading](../threshold_readout/sign_action.md)** on both held lines. A direct quadratic action for joint charge probabilities alone predicts the opposite sign. Both sign pairings give the same measured response at count 12. The action describes motion inside a fixed charge sector. A coupling threshold needs an independently measured scale.
+
 **[A drive invisible in eight mean fluxes](../threshold_readout/hidden_cut.md)** is visible in the mean square on a single link. [A weighted sum of impulse responses](../threshold_readout/cold_cut.md) checks the cancellation under stated resolution requirements. The singularity of this restricted inverse response cannot by itself locate a physical onset of running.
 
 **[A positive oscillator action](../threshold_readout/staggered_action.md)** predicts all eight delayed electric readings on a held guide. [A change at the end](../threshold_readout/sector_clock.md) moves a charge-transfer line through zero without changing the internal pulse experiments. Identifying that transfer with the onset of running fails this control.

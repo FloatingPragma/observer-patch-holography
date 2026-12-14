@@ -1,5 +1,7 @@
 # Row 04 · Does a released excitation persist under registered v4?
 
+**[Where does the exchange price lie?](travelling_price.md)** On eight charged launches, over 95.6% of the exchange contribution from contacts without the lower lies within seven links of it in each of the first twelve sweep averages. At counts 600–604 the share is below 9.2%. A [separate six-holder experiment](../row_26/transfer.md) transmits three labels coherently on arrival. Both comparisons have a finite duration.
+
 **[A phase on the charge changes the neutral partner’s next report](partner_kick.md)** at each of 61 tested stops. Over 93.66% of launches pass all 61 proximity checks in a separate experiment. By count 600 fewer than 9.8% of unchecked trials remain close. [Comparing two challenged copies](mutual_sign.md) detects an unread position record without a clean reference.
 
 **[One fixed holder remembers a launch](islands.md)** on all 68 complete Level 8 trees with one single and at least one vacancy. Every window of sixteen continuing counts can separate different starting seats, a sweep of age and a position mark on repeated releases.

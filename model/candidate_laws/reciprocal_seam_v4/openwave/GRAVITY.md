@@ -19,6 +19,12 @@ The [v3 inverse-square boundary trial](../../reciprocal_seam/openwave/row_26/vac
 
 ## Which work can a receiver distinguish?
 
+On the complete Level 4 sphere, [two quiet contact neighbourhoods](row_26/quiet_stars.md) have the right stocks for a [six-holder transfer](row_26/relay.md). The field and coherent release are supplied. [Every face can read zero at either end](row_26/transfer.md) while the centre changes. [A local frequency](row_26/singlet_port.md) tests the preparation. Before the marked contact returns, sharp records agree under two interventions that change the impending work.
+
+The [whole six-holder entropy](row_26/opposite.md) has zero first variation along one intervention. Keep just the [active pair and every boundary reading](row_26/local_entropy.md), and the entropy now changes along a direction with constant mean work at each junction. This rules out scalar proportionality for those records, even with a separate gain per site. The proper region, complete source including apparatus, and fixed-volume area response still need independent identification.
+
+In the **separate joint proposal**, [one Level 3 face](joint_field/one_face.md) recovers the change of transverse field energy on the first visit from a second moment. The next visit gives the wrong sign with that same conversion. [A corrected measurement](joint_field/SPHERE.md) recovers all 24 field changes from a local neighbourhood. The proposed sum of field and exchange prices changes even with a single active contact. Its field-only energy omits matter and apparatus. Its matched records do not give a gravitational time delay or a horizon scale.
+
 A parked reference means the arm keeps its stock and counts but takes no part in the selected exchange. Its price can matter. A [six-stop test](row_27/remote_work.md) uses only live contacts. At 950 a receiver recovers a stationary price difference of .00570844 radians per count between launches with identical individual charge and occupancy tables. A second pair has equal price and different pulse responses. A single pulse response is ambiguous.
 
 [Varying the time of the pulse](row_27/pulse_time.md) distinguishes a change of +.30895 from −.30895 at a switch even with identical conserved sweep populations and first mean prices. Each trial needs at most fourteen matched counts. The frequencies come from repeated fresh preparations. These comparisons use the same source action and supply the pulse. They leave an additive price per count unmeasured.

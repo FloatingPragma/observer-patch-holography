@@ -2,6 +2,8 @@
 
 14 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
 
+**[Two quiet junctions](row_26/relay.md)** let the same release test motion, colour order and work. [One local reading](row_26/singlet_port.md) constrains the colour preparation. [Resolving the boundary](row_26/local_entropy.md) still allows the local entropy to change at fixed mean work. On the mobile nine a [second pair](row_13/matched_receiver.md) independently measures a transfer during a separation attempt. On the held nine [three signs and the charges](threshold_readout/sign_action.md) give a tested discrete action.
+
 **[A local work measurement](row_27/pulse_time.md)** separates two launches with identical positional records and sweep populations. The [entropy comparison](row_26/visit_balance.md) needs an independent constraint on the work of switching. On the [mobile charges](row_13/slot_floor.md), the two low lines cost less in stationary duration than any complete contiguous split in the tested sectors. A [four-count comparison](row_13/split_mark.md) detects the disturbance caused by recording the split answer. [Two copies](row_04/mutual_sign.md) also detect an unread mark on the charged pair.
 
 **[What changes when a contact switches?](row_15/nine_cycle.md)** Opposite pulses reverse the work with identical conserved sweep readings on each tested preparation. A [positive entropy response](row_26/entropy.md) prices the work on a single contact. [A neighbouring probe](row_27/probe_work.md) can match the launch price and fails to preserve it at the second visit. The [rest-energy comparison](rest_reference/stress.md) asks which part would weigh as a common source.

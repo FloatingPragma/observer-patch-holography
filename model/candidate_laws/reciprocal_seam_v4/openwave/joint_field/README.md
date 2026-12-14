@@ -2,6 +2,8 @@
 
 13 December 2026 · [Research question](PLAN.md) · [Registered v4](../../SPEC.md) · [Earlier stopped experiment](../../research/observer_clock/RECEIVER.md) · [Derivation](ACTION.md) · [Area test](AREA.md)
 
+**[A complete Level 3 field test](SPHERE.md)** follows one active pair on 395 faces for four matched records. A [single face](one_face.md) detects an energy change invisible in all the mean fields and recovers its size on the first comparison. Repeating that inference at the next count gives the wrong sign. This test belongs to the experimental joint proposal.
+
 **A small extension of v4 predicts a signal that an externally prescribed field misses.** Put a negative charge at random at one of three places. Leave the other two empty. Allow four contacts. Each of the three observers asks whether the charge is there at the end. For any common preselected sequence of reversible three-place quantum drives, each should see it one time in three. In the joint calculation observer 10 sees it **32.4262%** of the time. The initial electric differences follow the charge. The answer depends on what the field carries forward.
 
 This is a simulated prediction for a proposed rule. The archived release supplies the wiring, priority and initial comparison. No archive contains this four-contact trial. The earlier rule restricts release to a tree with fixed exterior. Here only the matter contacts are restricted to a path. The complete field is allowed to respond while the charge moves. The original registration, settled records, scores and submissions stay as they were.
