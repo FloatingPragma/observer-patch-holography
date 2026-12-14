@@ -2,6 +2,12 @@
 
 **[Reciprocal Seam (v3)](../../reciprocal_seam/README.md) is the active reference. [Reciprocal Seam v4](../README.md) is the lead research candidate.** Each experiment below names its own preparation and operation. The [registered v4 exchange](../SPEC.md) and reference data are unchanged.
 
+**[Can an impulse and a store weigh the same charge?](internal_charge/README.md)**
+On a tree, an extra lower costs 1/24 above ordinary loading. A
+signed recoil clock and two current measurements give the same
+energy. Its value depends on the internal cable. Directed comparisons
+of the spin routes predict four detector rates under a supplied phase.
+
 **[Can the same charged signal be weighed, moved and turned?](charged_ring/README.md)**
 An extra lower and a hole on a prepared ring each cost 1/324 above
 their reference transfers. A fixed-charge route code co-rotates with
