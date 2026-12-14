@@ -2,6 +2,15 @@
 
 **[Reciprocal Seam (v3)](../../reciprocal_seam/README.md) is the active reference. [Reciprocal Seam v4](../README.md) is the lead research candidate.** Each experiment below names its own preparation and operation. The [registered v4 exchange](../SPEC.md) and reference data are unchanged.
 
+**[Can charge select a spatial pair on all 120 addresses?](electric_frame/README.md)**
+The charge-controlled return selects two lowest modes without
+a right-sign filter. A colour store and two motion readings
+agree on the price of one lower. The material reaching a neutral
+contact retains its address. Two mechanisms with identical
+lower readings then predict transfer probabilities .00643 and
+.86222. The charged return and the occupied routing are supplied
+operations.
+
 **[Can motion tell a store how much one charge costs?](turn_pairs/README.md)**
 On a filled array two moving launches predict the work of adding
 one lower. Five steps around a vertex fix the minimum for the

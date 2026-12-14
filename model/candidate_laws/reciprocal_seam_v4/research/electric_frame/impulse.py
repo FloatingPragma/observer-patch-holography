@@ -3,9 +3,9 @@
 from math import asin, atan2, cos, log, pi, sin, sqrt
 
 import numpy as np
-from scipy.linalg import block_diag, eigh, expm
+from scipy.linalg import eigh, expm
 
-from ..charged_words.words import N, group
+from ..charged_words.words import N
 from . import contact
 
 PITCHES = ((pi, 0., 0.), (pi, pi, 0.))
