@@ -1,0 +1,162 @@
+{
+  "chart": {
+    "level": 4,
+    "manifest_sha256": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6",
+    "archive_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+    "holders": [
+      288,
+      291,
+      290,
+      481,
+      483,
+      480
+    ],
+    "priorities": [
+      22,
+      21,
+      24,
+      1,
+      2
+    ],
+    "bridges": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "field": [
+      1,
+      2,
+      3,
+      4,
+      -1
+    ],
+    "sum_squares": 85,
+    "positive": [
+      288,
+      290,
+      291,
+      480,
+      481,
+      483
+    ],
+    "negative": [
+      401,
+      494
+    ],
+    "release": "20261203-electric-seams-v1",
+    "seed": 2026120113,
+    "run_index_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a"
+  },
+  "units": "marked minus unmarked per t/6",
+  "records": [
+    {
+      "marked": [],
+      "Q": "0",
+      "signed_291_at_three": "0",
+      "passive_288_at_four": "0",
+      "letters": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "marked": [
+        480
+      ],
+      "Q": "0",
+      "signed_291_at_three": "0",
+      "passive_288_at_four": "0",
+      "letters": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "marked": [
+        483
+      ],
+      "Q": "0",
+      "signed_291_at_three": "0",
+      "passive_288_at_four": "-1/8",
+      "letters": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "marked": [
+        483,
+        480
+      ],
+      "Q": "0",
+      "signed_291_at_three": "0",
+      "passive_288_at_four": "-1/8",
+      "letters": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "marked": [
+        481
+      ],
+      "Q": "-2",
+      "signed_291_at_three": "1/2",
+      "passive_288_at_four": "1/8",
+      "letters": [
+        "9/800",
+        "9/320",
+        "7/160"
+      ]
+    },
+    {
+      "marked": [
+        481,
+        480
+      ],
+      "Q": "-2",
+      "signed_291_at_three": "1/2",
+      "passive_288_at_four": "1/8",
+      "letters": [
+        "9/800",
+        "9/320",
+        "7/160"
+      ]
+    },
+    {
+      "marked": [
+        481,
+        483
+      ],
+      "Q": "-2",
+      "signed_291_at_three": "1/2",
+      "passive_288_at_four": "0",
+      "letters": [
+        "9/800",
+        "9/320",
+        "7/160"
+      ]
+    },
+    {
+      "marked": [
+        481,
+        483,
+        480
+      ],
+      "Q": "-2",
+      "signed_291_at_three": "1/2",
+      "passive_288_at_four": "0",
+      "letters": [
+        "9/800",
+        "9/320",
+        "7/160"
+      ]
+    }
+  ]
+}
