@@ -1,5 +1,7 @@
 # When does a measured charge line first affect a probe?
 
+**[One preparation and a terminal comparison](transfer_action.md)** resolve a charged transition. An action retaining the three signs predicts a later contrast. A phase control moves the transfer line while preserving every internal reading.
+
 **[A direct action for a larger set of readings](sign_action.md)** uses the full charge layout and three commuting exchange signs. It predicts a withheld lower frequency response after three sweeps in two sign bases. Dropping the signs reverses the prediction on both preparations.
 
 **[A local mean square reveals a missed drive](hidden_cut.md)** at a frequency where all eight mean flux changes vanish. [Fresh pulses on an undriven start](cold_cut.md) give a finite test of the cancellation. The long windows are spectral calculations with explicit precision requirements.

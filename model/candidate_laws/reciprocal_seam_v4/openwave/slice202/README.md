@@ -4,6 +4,8 @@
 
 13 December 2026 · [Explore the histories and download the data](https://floatingpragma.ai/experiments/lss202-data.html?law=v4) · [Observer catalogue](https://ldc.floatingpragma.ai/catalogue.html?law=reciprocal_seam_v4) · [v4 assessment](../REVIEW.md) · [Rule](../../SPEC.md)
 
+**[Photon, gluon and Higgs comparisons](bosons/README.md)** use the two published windows and all 39 marked pairs. The trials separate archived inputs, prepared releases and additional detectors.
+
 **Observer 0 learned 284,099,809 initial readings, including its own, through 13,952 productive comparisons.** Each new page of its notebook adds a batch of reports. A person reading only that notebook could tell when the news arrived. To know whether two of those neighbours actually exchanged anything, ask both neighbours for their local records.
 
 The [primary settlement](receipts/level202-r13952/registration.json) is common to the v3 reference and the v4 research candidate. The v4 exchange experiments start from identified contacts on separate copies. Publishing both under one campaign lets the same observers check which comparisons depend on the extra release. These runs give no evidence that such a release starts spontaneously.

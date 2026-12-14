@@ -2,6 +2,8 @@
 
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
+**[Can a quiet field hide a matter frequency?](openwave/rest_reference/field_blind.md)** Holder 288 sees a beat while the field readings stay unchanged. A [test on two faces](openwave/joint_field/pair_region.md) separates transverse energy from a local entropy response under an experimental extension. [Three particle tests](openwave/slice202/bosons/README.md) distinguish what the Level 202 sources and the added apparatus each provide.
+
 **[Which comparisons predict the next reading?](openwave/threshold_readout/sign_action.md)** Keeping three exchange signs with the charge layout gives a discrete action that predicts two later readings. On a [complete Level 4 contact survey](openwave/row_26/quiet_stars.md), two starting stock arrangements support a [simulated neutral transfer](openwave/row_26/relay.md). [The two returning holders](openwave/row_26/local_entropy.md) can change their joint entropy at fixed mean switching work.
 
 **[Can one observer read the work of changing contacts?](openwave/row_27/pulse_time.md)** Two releases give the same joint position frequencies at each of eighteen stops. A pulse and a distant receiver distinguish opposite changes in work within fourteen matched counts per trial. [The regional entropy test](openwave/row_19/regions.md) checks whether pooling records can imitate a source. On a mobile nine, [one end contact](openwave/row_13/split_mark.md) detects a record of separation.

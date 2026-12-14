@@ -1,5 +1,7 @@
 # Row 13 · Do three tagged groups persist together?
 
+**[How far must the receiver reach?](frozen_end.md)** Exact conservation of the total duration price over the sector prevents a pulse on six consecutive active holders from reading either of the two low lines. Exchanging whole copies works.
+
 **[A second contact supplies work during a separation attempt](matched_receiver.md)** on the same mobile N and P preparations. Its three position readings measure the transfer independently. Reversing a smaller pulse reverses the work at unchanged separation frequency. The coupling is supplied. On a smaller neutral group a [single terminal reading](../row_26/singlet_port.md) bounds the singlet weight before transfer.
 
 **[Every complete contiguous split costs more in stationary duration](slot_floor.md)** on the two low lines of each mobile charge. The bound covers 12,600 directions per inventory. [One end contact](split_mark.md) detects a binary record of the split within four counts. [The shorter proof](band_cost.md) uses symmetric vacancy order. [Two copies](../row_04/mutual_sign.md) test the disturbance at arbitrary later stops. Mechanical breakup work remains open.

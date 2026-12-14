@@ -2,6 +2,8 @@
 
 14 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
 
+**[A receiver on six consecutive holders](row_13/frozen_end.md)** cannot transfer the conserved duration price on either mobile line under exact sector conservation. [Interference without any electric write](rest_reference/field_blind.md) measures a relative frequency. [A charged comparison](threshold_readout/transfer_action.md) also measures the companion phase. None fixes a mass scale.
+
 **[Two quiet junctions](row_26/relay.md)** let the same release test motion, colour order and work. [One local reading](row_26/singlet_port.md) constrains the colour preparation. [Resolving the boundary](row_26/local_entropy.md) still allows the local entropy to change at fixed mean work. On the mobile nine a [second pair](row_13/matched_receiver.md) independently measures a transfer during a separation attempt. On the held nine [three signs and the charges](threshold_readout/sign_action.md) give a tested discrete action.
 
 **[A local work measurement](row_27/pulse_time.md)** separates two launches with identical positional records and sweep populations. The [entropy comparison](row_26/visit_balance.md) needs an independent constraint on the work of switching. On the [mobile charges](row_13/slot_floor.md), the two low lines cost less in stationary duration than any complete contiguous split in the tested sectors. A [four-count comparison](row_13/split_mark.md) detects the disturbance caused by recording the split answer. [Two copies](row_04/mutual_sign.md) also detect an unread mark on the charged pair.

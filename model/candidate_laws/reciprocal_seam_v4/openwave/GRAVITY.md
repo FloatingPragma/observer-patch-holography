@@ -1,5 +1,7 @@
 # What observers can carry from Reciprocal Seam v3 to v4
 
+**[Two faces at equal transverse energy](joint_field/pair_region.md)** have different entropy slopes even when the final charge frequencies match. This tests the experimental joint rule with different controllers. [On a registered neutral path](rest_reference/field_blind.md) all face readings agree while holder 288 sees a changing interference signal. A gravitational source still needs a link from the chosen readings to the response of a fixed region.
+
 **The settlement histories and matched booked comparisons have the same rules. V4 adds a test of what happens when a stock is free to leave a contact.** That helps separate the energy of a moving source from an electric reading. An expanding display of incoming records does not measure expansion of the distances between observers.
 
 [Law and scope](../SPEC.md#what-stays-fixed) · [Measurements and local assessments](REVIEW.md) · [Rest-energy test](rest_reference/stress.md) · [OpenWave criteria](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L121-L132)

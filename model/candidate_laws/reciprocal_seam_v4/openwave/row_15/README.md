@@ -1,5 +1,7 @@
 # Row 15 · Can the two nines be weighed separately?
 
+**[A small receiver has a strict limit](../row_13/frozen_end.md)** when the combined duration price is conserved exactly on the full sector. [A neutral calibration](../rest_reference/field_blind.md) shows how relative vibrations survive an undetermined common rest price.
+
 **[A receiver reads a transfer during separation](../row_13/matched_receiver.md)** from three terminal frequencies. On each first line two pulse signs give exactly the same distribution of conserved duration prices and opposite signs of active work. The controls still require a matched apparatus and a common rest reference.
 
 **[The two low lines lie below every complete contiguous split](../row_13/slot_floor.md)** by over .184 radians per sweep on N and .061 on P in the conserved duration reading. [Recording the split answer](../row_13/split_mark.md) also raises the next four-count cost. Neither comparison fixes a common rest-energy reference. [A separate junction](../row_27/pulse_time.md) measures the switching contribution directly.
