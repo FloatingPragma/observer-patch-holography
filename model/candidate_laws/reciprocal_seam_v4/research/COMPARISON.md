@@ -2,6 +2,13 @@
 
 **[Reciprocal Seam (v3)](../../reciprocal_seam/README.md) is the active reference. [Reciprocal Seam v4](../README.md) is the lead research candidate.** Each experiment below names its own preparation and operation. The [registered v4 exchange](../SPEC.md) and reference data are unchanged.
 
+**[Can motion tell a store how much one charge costs?](turn_pairs/README.md)**
+On a filled array two moving launches predict the work of adding
+one lower. Five steps around a vertex fix the minimum for the
+chosen turn comparison. A separate site replay distinguishes
+the two spin directions. The reading depends on the odd turn
+sector and the relative calibration of the store.
+
 **[Can crossings give two independent charges the exchange sign?](flux_turns/README.md)**
 Two local turn controls give the permutation sign for aligned
 lowers on every finite tree with at most three gateways per holder.

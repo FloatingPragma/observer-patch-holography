@@ -104,13 +104,26 @@ class Array:
         field = ElectricField(self.links, initial=initial)
         old = field.divergence()
         history = [edge for key in self.selected(word) for edge in self.paths[key]]
-        changes = []
+        changes, signs = [], []
+        slots = {u: [] for e in self.links for u in e}
+        for a, b in self.links:
+            slots[a].append(b)
+            slots[b].append(a)
+        ports = turns.sparse()
 
         def move(a, b):
             if a not in occupied or b in occupied:
                 raise ValueError("The lower needs a vacancy")
             f = field.read(a, b)
             term = swap_term(5, 0, f)
+            parity = 1
+            for u, v, change in ((a, b, 3), (b, a, -3)):
+                peers = slots[u]
+                flux = tuple(int(field.read(u, y)) for y in peers)
+                action = turns.difference(flux, ports[:len(peers)], peers.index(v), change)
+                if action != turns.group().unit:
+                    parity *= -1
+            signs.append(parity)
             field.apply_term(a, b, term)
             occupied.remove(a)
             occupied.add(b)
@@ -122,20 +135,24 @@ class Array:
             move(a, b)
         readings = field.divergence()
         cut = [int(readings.get(x, 0)-old.get(x, 0)) for x in self.readers]
-        if cut != [-3*y for y in word] or occupied != {x for x in self.readers if x in occupied}:
+        if cut != [-3*y for y in word] or not occupied.issubset(self.readers):
             raise ValueError("A parked seat lost its charge")
+        for x in readings:
+            delta = -3*(int(x in occupied)-int(x in self.donors[:sum(word)]))
+            if readings[x]-old[x] != delta:
+                raise ValueError("A local boundary changed")
         charge = sum(int(field.read(*e))**2 for e in self.links)
         base = sum(f*f for f in initial.values())
         if charge != base+sum(changes):
             raise ValueError("An unpriced link was left in the array")
         for a, b in reversed(history):
             move(b, a)
-        if (occupied != set(self.donors[:sum(word)])
+        if (occupied != set(self.donors[:sum(word)]) or signs != signs[::-1]
                 or any(field.read(*e) != initial.get(e, 0) for e in self.links)):
             raise ValueError("The reversal left a path record")
         return dict(cut=cut, price=charge/PHASE_DENOMINATOR, base=base/PHASE_DENOMINATOR,
                     steps=len(history), max_bill=int(max(np.cumsum([0, *changes]))),
-                    net=sum(changes))
+                    sign=int(np.prod(signs[:len(history)])), net=sum(changes))
 
 
 def interchange(ports):
