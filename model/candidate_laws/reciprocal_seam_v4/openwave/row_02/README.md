@@ -1,5 +1,11 @@
 # Row 02 · What could an observer use as a rest energy?
 
+**[A charge gap predicts the motion of both ends](charged_pair/gap.md).**
+On a Level 4 guide the measured separation between the lowest held
+line and the packed word predicts the mobile interior phase and
+inertia. An independent charge price per lower cancels. The
+finite guide has a lower stationary line.
+
 **[One source, two ways to weigh it](../rest_reference/stress.md)** gives a falsifiable relation between the work of a record and an exterior measurement. The [charged packet](charged_pair/README.md) supplies a relative rest frequency and recoil on a separate preparation. The two calibrations need a common source.
 
 **[Local charge and occupancy readings](../rest_reference/local_meter.md)** give the difference between two calibrated visit costs on all twelve catalogue settings. An additive constant still cancels. The [held nine comparison](../row_15/nine_meter.md) also depends on whether a companion and its electric cut are included.

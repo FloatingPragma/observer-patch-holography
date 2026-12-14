@@ -67,7 +67,9 @@ def supply(links, balance):
     home = PATH[MIDDLE]
     assert links[home, DONOR] == links[DONOR, home] == 21
     assert DONOR not in {a for a, _ in balance["held"]}
-    target = next(e for a, b, e in balance["fixed"] if (a, b) == (home, DONOR))
+    # The sparse exterior omits zero writes and stores just one orientation.
+    target = sum(e if a == home else -e for a, b, e in balance["fixed"]
+                 if {a, b} == {home, DONOR})
     fields = []
     for t in repair_terms(0, 6, target+3):
         a, b, e = t.left, t.right, t.flux

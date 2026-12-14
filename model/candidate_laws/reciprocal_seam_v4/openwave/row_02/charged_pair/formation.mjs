@@ -8,6 +8,8 @@ const prob = ([a,b]) => a*a+b*b;
 const check = (a,b) => assert.ok(Math.abs(a-b)<2e-10, a+' vs '+b);
 const g = Math.PI/4;
 
+export {add, mul, phase, prob, turn};
+
 function turn(d, rate=g) {
   const w = Math.hypot(rate,d/2), t = Math.sin(w)/w;
   const z = phase(-rate-d/2), c = Math.cos(w);

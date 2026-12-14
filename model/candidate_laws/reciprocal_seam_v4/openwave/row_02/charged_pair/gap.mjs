@@ -1,0 +1,350 @@
+// 2a. Verify the simulated charge reports of holder 1950 from Collider columns.
+// Run node gap.mjs PATH_TO_LDC. No Python matrices or fitted frequencies enter flight.
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+import {readFileSync} from 'node:fs';
+import {resolve} from 'node:path';
+import {pathToFileURL} from 'node:url';
+import {add, mul, phase, prob, turn} from './formation.mjs';
+
+assert.ok(process.argv[2], 'node gap.mjs PATH_TO_LDC');
+const local = file => resolve(process.argv[2], 'docs/LSS', file);
+const {nativeRegion, settle} = await import(pathToFileURL(local('native-settlement.js')));
+const digest = data => createHash('sha256').update(data).digest('hex');
+const bytes = readFileSync(local('engine/lss.wasm'));
+assert.equal(digest(bytes), '2942b3a5d670dceea255782c1ec41f2b06817da0b794d75f14c83c35918f5916');
+const {instance:{exports:k}} = await WebAssembly.instantiate(bytes);
+assert.equal(k.electric_abi_version(), 1);
+const charge = x => k.electric_charge_thirds(x);
+const column = (op,x,y,i=0) => Array.from({length:6}, (_,j)=>k.electric_term_value(op,x,y,i,j));
+
+const text = readFileSync(new URL('gap.json', import.meta.url),'utf8').replaceAll('\r\n','\n');
+const data = JSON.parse(text);
+const motion = JSON.parse(readFileSync(new URL('gap_motion.json', import.meta.url)));
+assert.equal(motion.gap_sha256,digest(text));
+assert.equal(data.release, '20261203-electric-seams-v1');
+assert.equal(data.manifest_sha256, 'c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6');
+assert.equal(data.archive_sha256, 'bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593');
+const archive = new URL('../../../../reciprocal_seam/runs/level4-seed2026120113.npz', import.meta.url);
+assert.equal(digest(readFileSync(archive)),data.archive_sha256);
+assert.deepEqual([data.level,data.seed,data.delay_sums,data.lag,data.equal_price],
+  [4,2026120113,6,512,.0002]);
+assert.equal(data.resolution,1e-9);
+assert.deepEqual([0,1,2,3,4,5,6].map(charge),[0,1,1,1,0,-3,-3]);
+const path = [2004,2036,2024,1940,1943,1941,1949,1951,1950,1938,4129,4131,4130,4142,4137,4139];
+const donor = 1948, middle = 7, packed = 255, g = Math.PI/4;
+assert.deepEqual(data.holders,path);
+const sphere = nativeRegion({level:4,seed:2026120113});
+const {ranks} = settle(sphere);
+const peers = Array.from({length:sphere.owners},()=>new Map());
+for (const [j,r] of ranks.entries()) if (r) peers[Math.floor(j/3)].set(sphere.peers[j],r);
+assert.equal(peers.length,5120);
+for (const [i,row] of peers.entries()) for (const [j,r] of row) assert.equal(peers[j].get(i),r);
+assert.equal(peers[path[middle]].get(donor),21);
+assert.deepEqual(path.slice(1).map((b,j)=>peers[path[j]].get(b)),data.priorities);
+const routes = [];
+for (let i=7;i>=1;i-=2) for (let j=8;j<=14;j+=2) routes.push([path[i],path[j]]);
+assert.deepEqual(routes,data.routes);
+for (let i=1;i<15;i+=2) if (i!==middle) {
+  assert.ok(data.priorities[i]>Math.max(data.priorities[i-1],data.priorities[i+1]));
+}
+
+const near = (x,y) => assert.ok(Math.abs(x-y)<2e-10, x+' vs '+y);
+let comparisons = 0, worst = 0;
+function check(actual,receipt) {
+  if (!Array.isArray(actual)) {
+    assert.ok(Number.isFinite(receipt));
+    near(actual,receipt);
+    worst = Math.max(worst,Math.abs(actual-receipt));
+    comparisons++;
+    return;
+  }
+  assert.equal(actual.length,receipt.length);
+  actual.forEach((v,i)=>check(v,receipt[i]));
+}
+const inside = (x,[lo,hi]) => assert.ok(lo<=x && x<=hi, x+' outside '+[lo,hi]);
+const label = (word,j) => (word>>j & 1)*5;
+const electricPrice = fields => fields.reduce((s,e)=>s+e*e,0)/108;
+
+// Delete the guide edges. Route each local deficit separately to the root
+// of the exterior breadth-first tree. Positive writes point from child to parent.
+function prepare(base,strict) {
+  const parent = new Map([[path[0],null]]), held = new Map();
+  for (const [a] of parent) for (const b of [...peers[a].keys()].sort((x,y)=>x-y)) {
+    const j = path.indexOf(a);
+    if (parent.has(b) || (j>=0 && (path[j+1]===b || path[j-1]===b))) continue;
+    parent.set(b,a);
+    if (!path.includes(b) && held.size<24) held.set(b,1+held.size%3);
+  }
+  assert.equal(held.size,24);
+  assert.ok(!held.has(donor));
+  const demand = new Int32Array(peers.length);
+  for (const [a,t] of held) demand[a] = charge(t);
+  path.forEach((a,i)=>{ demand[a] = charge(label(packed,i))+(base[i-1]??0)-(base[i]??0); });
+  const out = new Int32Array(peers.length);
+  for (const [site,q] of demand.entries()) if (q) {
+    assert.ok(parent.has(site));
+    for (let a=site; a!==path[0]; a=parent.get(a)) out[a] += q;
+  }
+  const home = path[middle], balance = new Int32Array(peers.length);
+  let target = 0;
+  for (const [a,b] of parent) if (b!==null) {
+    balance[a] += out[a];
+    balance[b] -= out[a];
+    if (a===home && b===donor) target += out[a];
+    if (b===home && a===donor) target -= out[a];
+  }
+  assert.deepEqual(balance,demand);
+  const incoming = target-charge(5), reports = [];
+  assert.equal(target-incoming,charge(6));
+  assert.equal(k.electric_term_count(0,0,6),4);
+  for (let i=0; i<4; i++) {
+    const [x,y,t,coin,contrast,write] = column(0,0,6,i);
+    assert.deepEqual([x,y].sort(),[4,5]);
+    assert.deepEqual([contrast,write],[-2,charge(x)]);
+    reports.push([coin,x,incoming+write,t*t/4]);
+    const [a,b,,,,delta] = column(1,x,y);
+    const final = x===5 ? [x,y,incoming+write] : [a,b,incoming+write+delta];
+    assert.deepEqual(final,[5,4,target]);
+  }
+  assert.deepEqual({incoming,reports,final:target},strict);
+}
+
+// A sparse map holds amplitudes of actual 16-bit charge placements. Applying
+// the last contact can create a second transfer outside the flight sector.
+function apparatus(base) {
+  const cache = new Map();
+  function word(bits) {
+    if (!cache.has(bits)) {
+      let q = 0;
+      const fields = base.map((e,j)=>{
+        q += charge(label(bits,j))-charge(label(packed,j));
+        return e+q;
+      });
+      assert.equal(q+charge(label(bits,15)),0);
+      cache.set(bits,{fields,prepay:phase(-electricPrice(fields)),moves:[]});
+    }
+    return cache.get(bits);
+  }
+  function swap(bits,j) {
+    const {fields,moves} = word(bits);
+    if (!moves[j]) {
+      const x = label(bits,j), y = label(bits,j+1);
+      assert.equal(k.electric_term_count(1,x,y),1);
+      const [a,b,t,,,delta] = column(1,x,y);
+      assert.deepEqual([a,b,t],[y,x,2]);
+      const dest = x===y ? bits : bits^(3<<j);
+      const after = fields.slice();
+      after[j] += delta;
+      assert.deepEqual(after,word(dest).fields);
+      moves[j] = {dest,d:(after[j]**2-fields[j]**2)/108};
+    }
+    return moves[j];
+  }
+  // Pay every field once. Disjoint exchanges then change only their own link.
+  function visit(v,edges,rate=g,equal=0) {
+    let z = new Map();
+    for (const [bits,a] of v) z.set(bits,mul(a,word(bits).prepay));
+    for (const j of edges) {
+      const out = new Map();
+      const push = (bits,a) => out.set(bits,add(out.get(bits)??[0,0],a));
+      for (const [bits,a] of z) {
+        const {dest,d} = swap(bits,j);
+        if (bits===dest) push(bits,mul(a,phase(-equal)));
+        else {
+          const [stay,hop] = turn(d,rate)[0];
+          push(bits,mul(a,stay));
+          push(dest,mul(a,hop));
+        }
+      }
+      z = out;
+    }
+    return z;
+  }
+  function transpose(v,start,end) {
+    const edges = Array.from({length:Math.abs(start-end)},(_,i)=>Math.min(start,end)+i);
+    for (const j of [...edges,...edges.slice(0,-1).reverse()]) {
+      const out = new Map();
+      for (const [bits,a] of v) out.set(swap(bits,j).dest,a);
+      assert.equal(v.size,out.size);
+      v = out;
+    }
+    return v;
+  }
+  function read(v,angle=0) {
+    return [[1,0],[-1,0],[0,-1],[0,1]].map(z=>{
+      const pulse = new Map();
+      const applied = mul(z,phase(angle));
+      for (const [bits,a] of v) pulse.set(bits,label(bits,8) ? mul(a,applied) : a);
+      let yes = 0, no = 0;
+      for (const [bits,a] of visit(pulse,[middle])) {
+        if (label(bits,8)) yes += prob(a);
+        else no += prob(a);
+      }
+      near(yes+no,1);
+      return yes;
+    });
+  }
+  return {visit,transpose,read};
+}
+
+const even = [0,2,4,6,8,10,12,14], odd = [1,3,5,9,11,13];
+const start = new Map([[packed,[1,0]]]);
+function filtered(device,source,equal,expected) {
+  const {visit,transpose,read} = device;
+  for (const [left,right] of routes) {
+    const place = v => transpose(transpose(v,7,path.indexOf(left)),8,path.indexOf(right));
+    let state = place(source);
+    const moved = packed^(1<<path.indexOf(left))^(1<<path.indexOf(right));
+    assert.ok(state.size===2 && state.has(packed) && state.has(moved));
+    const rows = new Map();
+    for (let t=0; t<=530; t++) {
+      if (t<=19 || t>=512) rows.set(t,read(place(state)));
+      if (t<530) state = visit(state,even,g,equal);
+    }
+    // Six fair four-way choices. Sum raw terminal probabilities over all
+    // 4^6 histories rather than applying a frequency-space window.
+    const banks = [0,1,512].map(offset=>{
+      const answer = [0,0,0,0];
+      for (let toss=0; toss<4096; toss++) {
+        let delay = offset;
+        for (let j=0; j<12; j+=2) delay += (toss>>j)&3;
+        rows.get(delay).forEach((p,i)=>{ answer[i] += p/4096; });
+      }
+      return answer;
+    });
+    check(banks,expected);
+  }
+}
+
+// Find the finite ends without the measured moment pencil. Compute the eight
+// power traces on sharp placements. The characteristic polynomial on the unit
+// circle, divided by its central phase, is real and has eight sign changes.
+function bottom(device,arm) {
+  const {visit} = device;
+  const trace = Array.from({length:9},()=>[0,0]);
+  for (let site=0; site<8; site++) {
+    const bits = packed^(1<<(arm ? 7 : 7-site))^(1<<(arm ? 8+site : 8));
+    let state = new Map([[bits,[1,0]]]);
+    for (let n=1; n<=8; n++) {
+      for (const layer of [even,odd]) state = visit(state,layer.filter(i=>Number(i>7)===arm));
+      trace[n] = add(trace[n],state.get(bits));
+    }
+  }
+  const coeff = [[1,0]];
+  for (let n=1; n<=8; n++) {
+    let c = [0,0];
+    for (let j=1; j<=n; j++) c = add(c,mul(coeff[n-j],trace[j]));
+    coeff.push(mul(c,[-1/n,0]));
+  }
+  near(prob(coeff[8]),1);
+  const arg = Math.atan2(coeff[8][1],coeff[8][0])/2;
+  function value(theta) {
+    const z = phase(-theta);
+    const p = coeff.reduce((s,c)=>add(mul(s,z),c));
+    const [real,imag] = mul(p,phase(4*theta-arg));
+    near(imag,0);
+    return real;
+  }
+  // The trace includes two counts of the bridge and the packed price.
+  const transfer = packed^(3<<middle);
+  const ref = visit(visit(new Map([[transfer,[1,0]]]),[]),[]).get(transfer);
+  const origin = -Math.atan2(ref[1],ref[0]);
+  const roots = [];
+  let a = origin-.17;
+  for (let i=0; i<360; i++) {
+    const b = a+.01;
+    if (value(a)*value(b)<0) {
+      let l = a, h = b;
+      for (let j=0; j<38; j++) {
+        const mid = (l+h)/2;
+        if (value(mid)*value(a)>0) l = mid;
+        else h = mid;
+      }
+      roots.push((h+l)/2-origin);
+    }
+    a = b;
+  }
+  assert.equal(roots.length,8);
+  return roots[0];
+}
+
+function released(device,source,row,bank) {
+  const {visit,read,transpose} = device;
+  assert.equal(bank.field,row.field);
+  const sweep = v=>visit(visit(v,even),odd);
+  const move = (v,i,j)=>transpose(transpose(v,7,7-i),8,8+j);
+  let index = 0;
+  for (let i=0;i<6;i++) for (let j=0;j<6;j++) {
+    const v = sweep(move(source,i,j));
+    for (const a of [2,3]) for (const b of [2,3]) {
+      check(read(move(v,a,b)),bank.rates[bank.index[index++]]);
+    }
+  }
+  assert.equal(index,bank.index.length);
+  // Average the terminal probabilities directly over each 64-way choice.
+  let state = source, reports = [];
+  for (let n=0;n<=16*63+32;n++) {
+    reports.push(read(state,n*row.lowest_finite_transfer_per_sweep));
+    state = sweep(state);
+  }
+  for (let t=0;t<16;t++) {
+    reports = Array.from({length:reports.length-63},(_,i)=>
+      reports[i].map((_,j)=>reports.slice(i,i+64).reduce((s,r)=>s+r[j]/64,0)));
+  }
+  check([reports[0],reports[32]],row.delayed);
+}
+
+function panel(row,index) {
+  const f = row.field, b = row.bridge;
+  assert.equal(b,-3-f);
+  const base = Array.from({length:15},(_,j)=>j%2 ? b : f);
+  prepare(base,row.strict);
+  const device = apparatus(base);
+  const {visit,read,transpose} = device;
+  const source = visit(start,[middle]);
+  check(read(source),row.opening);
+  check(read(visit(visit(source,[]),[])),row.wait);
+  check(read(visit(source,even)),row.held_one);
+  check(read(visit(source,even,g/2)),row.half_exchange_one);
+
+  // The one-link detector uses an actual crossing and an odd exchange sign.
+  const delta = column(1,5,0)[5];
+  const d = e=>((e+delta)**2-e**2)/108;
+  const first = packed^(3<<middle);
+  const localTurn = visit(new Map([[first,[1,0]]]),[8]);
+  const stay = localTurn.get(first), hop = localTurn.get(first^(3<<8));
+  check([prob(hop),prob(add(stay,mul([-1,0],hop)))/2],row.local);
+  const ports = [[2,2],[3,3],[2,4],[3,1]].map(([i,j])=>{
+    let v = transpose(source,8,8+i);
+    for (const layer of [even,odd]) v = visit(v,layer.filter(t=>t>middle));
+    return read(transpose(v,8,8+j));
+  });
+  check(ports,row.ports);
+  filtered(device,source,0,row.filtered);
+  const lowest = bottom(device,0)+bottom(device,1)+2*d(b);
+  assert.ok(Math.abs(lowest-row.lowest_finite_transfer_per_sweep)<1e-8);
+  inside(lowest,row.finite.angle);
+  released(device,source,row,motion.panels[index]);
+
+  const w = Math.hypot(g,d(f)/2), h = w-g;
+  const inertia = Math.sin(2*w)/prob(hop);
+  const r = row.reading;
+  for (const interval of [r.local_gap,r.clock_gap,r.mobile_gap]) inside(2*h,interval);
+  inside(d(b),r.bridge);
+  inside(h,r.half_gap);
+  inside(0,r.extra_pair_price);
+  inside(inertia,r.predicted_inertia);
+  inside(inertia,r.transferred_inertia);
+  if (f===-1) {
+    filtered(device,source,data.equal_price,data.equal_filtered);
+    inside(2*(h+data.equal_price),data.equal_gap);
+    assert.ok(data.equal_gap[0]>r.clock_gap[1]);
+  }
+}
+
+assert.deepEqual(data.panels.map(row=>row.field),[-1,-2,0,-3]);
+data.panels.forEach(panel);
+assert.equal(comparisons,4*(34+144*4+8)+5*16*12);
+console.log('Collider charge gap verified on four fields, 16 placements and the equal-price control');
+console.log(comparisons,'probability comparisons, maximum absolute difference',worst);

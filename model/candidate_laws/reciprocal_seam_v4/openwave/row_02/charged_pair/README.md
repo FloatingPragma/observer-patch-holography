@@ -10,6 +10,13 @@ to the name electron.
 
 [Preparations](modes.py) · [Registered flight](guide.py) · [Terminal experiment](weigh.py) · [Reader](meter.py) · [Readings](weigh.json) · [Independent replay](test_weigh.py) · [Algebra](Reading.lean)
 
+**[Measure a charge gap and predict motion](gap.md).** Holder 1950
+reads the same gap at 16 placements on the alternating preparation.
+All 12,870 arrangements enter the test for lower lines. The gap
+predicts both mobile arms on the repeated interior. Releasing the
+finite ends reveals a lower line. The price belongs to the joint
+comparison of a charge and a deficit.
+
 **[Test the exchange sign of the weighed lower](fork.md).**
 Two copies return to the same holders by eleven routes. Three
 local pulses isolate a pair with opposite permutations. On all
@@ -470,6 +477,8 @@ python -B -W error -m "$p.emission"
 python -B -W error -m "$p.exchange"
 python -B -W error -m "$p.impulse"
 python -B -W error -m "$p.formation"
+python -B -W error -m "$p.gap"
+python -B -W error -m "$p.gap_motion"
 python -B -W error -m "$p.fork"
 python -B -W error -m "$p.dispersion"
 python -B -W error -m "$p.opening"
@@ -478,5 +487,7 @@ python -B -W error -m "$p.catalogue"
 python -B -W error -m "$p.charge_clock"
 python -B -W error -m pytest -q -p no:cacheprovider -o consider_namespace_packages=true --pyargs "$p"
 node model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/launch.mjs ../large-defect-collider
+node model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/gap.mjs ../large-defect-collider
 (cd Lean && lake env lean ../model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/Reading.lean)
+(cd Lean && lake env lean ../model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/Gap.lean)
 ~~~
