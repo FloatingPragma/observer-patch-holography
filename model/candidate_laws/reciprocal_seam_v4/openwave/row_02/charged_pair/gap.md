@@ -235,6 +235,61 @@ signed angles per sweep. These modes carry more than .007 of
 the transfer weight. The interior result concerns motion with
 complete predecessors. It cannot replace this finite minimum.
 
+## 2a · Does the negative exchange sign select a different mass?
+
+**The charge clock predicts the sign at a separate fork.** The odd
+preparation adds π/2 per count to the price of the packed reference.
+The transferred arm has exactly the same motion in both comparisons.
+The [calculation](gap_sign.py), [reports](gap_sign.json) and
+[operator tests](test_gap_sign.py) use the same four settings and
+the nearest pair of cells. This follow-up keeps the neutral upper.
+
+Use the [fork preparation](fork.md#can-this-same-law-produce-the-minus-sign)
+with D = 1949, C = 1951, A = 1950, B = 1948 and E = 1938.
+Compare two fresh copies. On the first use the eight fork visits.
+On the second exchange B with E before the launch, restoring the
+other labels and writes. This presents the same pair of neutral
+seats at A and E that the first apparatus sees at A and B. B waits.
+Use the C–A launch and terminal detector around n simultaneous
+C–D and A–E visits. A reads the four unconditional charge rates.
+
+Let s be the expectation of the swap on the selected neutral seats.
+Use the even input for the reference Z₊. In the transferred arm each
+cell has one lower. Every return restores the neutral labels to
+their original order, and both neutral types give the same electric
+writes. In the packed arm the neutral pair is free to exchange.
+Its even part costs zero, its odd part 2g. Conjugation of the
+packed amplitude in the charge quadrature therefore gives
+
+    Z(n) = Z₊(n) [(1+s)/2 + iⁿ (1−s)/2].
+
+At one count take real minus imaginary part of Z/Z₊ to predict
+the real ratio H/H₊ in the [fork test](fork.md). The measured
+|Z₊| exceeds .46. With the stated rate allowance the ratio error
+is below 1.31 × 10⁻⁸ and the sign error below 2 × 10⁻⁸. The seven
+fork rates have |H₊| above .0077, giving error below 1.31 × 10⁻⁷
+at the stated calibration. Separate preparations give the following
+values on all four fields.
+
+| Input on the original seats | Charge prediction | Fork ratio |
+|---|---:|---:|
+| Even | 1 | 1 |
+| Odd | −1 | −1 |
+| Quarter turn or sharp upper at B | 0 | 0 |
+| Odd presented on AE or BE | .5 | .5 |
+
+For the pure odd input rotate the terminal pulse by −π/2 for
+each delay count before the same six delay averages. At f = −1
+the lifted price is 1.57104191703 to 1.57104191713 radians per
+count. The one-count complex comparison checks this reference
+rotation independently. Suppressing neutral-neutral exchange
+during the hold leaves the transferred amplitudes unchanged and
+makes all six charge banks agree with the even bank at one count.
+The coherent test checks the three by three effect, including
+off-diagonal entries, at seven stops. Thus the price increment
+can be located in the reference even when the exchange sign is
+negative. This control says nothing about other dressed signals.
+
 ## Which mass interpretation fails?
 
 Let a and b be the measured increases in lower-branch energy per
