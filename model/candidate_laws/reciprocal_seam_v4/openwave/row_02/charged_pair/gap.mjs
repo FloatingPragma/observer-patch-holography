@@ -473,4 +473,55 @@ for (const row of [...push.panels,push.high,push.reduced]) {
 }
 assert.equal(comparisons,3648+6*(24+36));
 console.log('Charge-only recoil verified at both stops and both impulse signs');
+
+// Replay all waiting counts and the physical receiver in reverse order.
+const send = JSON.parse(readFileSync(new URL('send_line.json', import.meta.url)));
+assert.equal(send.charge_sha256,
+  digest(readFileSync(new URL('source_push.json', import.meta.url),'utf8').replaceAll('\r\n','\n')));
+assert.equal(send.manifest_sha256,data.manifest_sha256);
+assert.equal(send.archive_sha256,data.archive_sha256);
+for (const row of send.panels) {
+  const {visit} = apparatus(path.slice(1).map((_,i)=>i%2 ? -3-row.field : row.field));
+  const place = j=>packed^(1<<7)^(1<<j);
+  const hits = (v,j)=>prob(v.get(place(j))??[0,0]);
+  const recipe = row.waits.flatMap(n=>[true,...Array(n).fill(false)]);
+  const reverse = recipe.slice().reverse();
+  function observe(start,marked,equal) {
+    const initial = visit(new Map([[place(start),[1,0]]]),[8],g,equal);
+    const parts = marked ? Array.from(initial,pair=>new Map([pair])) : [initial];
+    const held = [0,1,2,64,512].map(()=>0);
+    const far = send.sweeps.map(()=>[0,0]);
+    for (let cell of parts) {
+      for (const active of recipe.slice(1)) cell = visit(cell,active ? [8] : [],g,equal);
+      for (const weight of [1,3,6,10,12,12,10,6,3,1]) {
+        let v = cell;
+        if (!equal) for (let i=0;i<=512;i++) {
+          const index = [0,1,2,64,512].indexOf(i);
+          if (index!==-1) held[index]+=hits(v,8)*weight/64;
+          v = visit(v,[8]);
+        }
+        v = cell;
+        for (let t=1;t<=64;t++) {
+          for (const group of [even,odd]) v = visit(v,group.filter(j=>j>7),g,equal);
+          const index = send.sweeps.indexOf(t);
+          if (index===-1 || (equal && t<64)) continue;
+          let last = v;
+          for (const active of reverse) last = visit(last,active ? [14] : [],g,equal);
+          for (let j=0;j<2;j++) far[index][j]+=hits(last,14+j)*weight/64;
+        }
+        cell = visit(cell,[8],g,equal);
+      }
+    }
+    return {held,far};
+  }
+  for (const [j,report] of row.reports.entries()) {
+    const site = 8+(row.lower_start^(j%2));
+    const {held,far} = observe(site,j>=2,0);
+    check(held,report.inner);
+    check(far,report.far);
+    if (j<2) check(observe(site,false,.2).far.at(-1),row.equal_price[j]);
+  }
+}
+assert.equal(comparisons,4008+4*(4*19+4));
+console.log('Localized launches, marks and terminal comparisons verified');
 console.log(comparisons,'probability comparisons, maximum absolute difference',worst);

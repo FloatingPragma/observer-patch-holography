@@ -10,6 +10,11 @@ to the name electron.
 
 [Preparations](modes.py) · [Registered flight](guide.py) · [Terminal experiment](weigh.py) · [Reader](meter.py) · [Readings](weigh.json) · [Independent replay](test_weigh.py) · [Algebra](Reading.lean)
 
+**[Send the weighed line](send_line.md).** From a sharp lower,
+six charged turns and integer waits prepare either stationary
+comparison. After 64 free sweeps the far detector recovers the
+lower line on over 38% of lower launches.
+
 **[Weigh one lower from its response to a second](source_push.md).**
 Charge counts at two stops recover the impulse and inertia and
 predict the localized clock reading. A fourth impulse tests
@@ -499,6 +504,7 @@ python -B -W error -m "$p.gap_sign"
 python -B -W error -m "$p.single_end"
 python -B -W error -m "$p.two_lowers"
 python -B -W error -m "$p.source_push"
+python -B -W error -m "$p.send_line"
 python -B -W error -m "$p.transfer_clock"
 python -B -W error -m "$p.reception"
 python -B -W error -m "$p.fork"

@@ -1,5 +1,10 @@
 # Row 02 · What could an observer use as a rest energy?
 
+**[Send the weighed line](charged_pair/send_line.md).** A sharp
+start and six exchange visits separated by integer waits prepare
+either held line. A second receiver tests the prediction after
+64 sweeps and distinguishes a law that passes the short tests.
+
 **[One lower pushes another](charged_pair/source_push.md).** Two
 charge stops measure an inertia of 2.0001337 to 2.0001346 sweeps
 per squared cell on the first setting. They also predict the
