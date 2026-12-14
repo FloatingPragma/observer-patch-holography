@@ -1,0 +1,99 @@
+{
+  "chart": {
+    "level": 4,
+    "manifest_sha256": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6",
+    "archive_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+    "holders": [
+      288,
+      291,
+      290,
+      481,
+      483,
+      480
+    ],
+    "priorities": [
+      22,
+      21,
+      24,
+      1,
+      2
+    ],
+    "bridges": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "field": [
+      1,
+      2,
+      3,
+      4,
+      -1
+    ],
+    "sum_squares": 85,
+    "positive": [
+      288,
+      290,
+      291,
+      480,
+      481,
+      483
+    ],
+    "negative": [
+      401,
+      494
+    ],
+    "release": "20261203-electric-seams-v1",
+    "seed": 2026120113,
+    "run_index_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a"
+  },
+  "guides": [
+    {
+      "holders": 5,
+      "permutations": 120,
+      "balanced_words": 30,
+      "bernstein_count": 40,
+      "detector": null
+    },
+    {
+      "holders": 6,
+      "permutations": 720,
+      "balanced_words": 90,
+      "bernstein_count": 48,
+      "detector": {
+        "record_counts": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "hit_denominator": 12,
+        "coherent": [
+          4,
+          2,
+          0,
+          2,
+          4
+        ],
+        "full_exchange": [
+          4,
+          0,
+          4,
+          0,
+          4
+        ],
+        "incoherent": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    }
+  ],
+  "physical_clock": null
+}
