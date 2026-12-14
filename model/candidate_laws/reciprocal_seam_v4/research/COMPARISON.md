@@ -2,6 +2,13 @@
 
 **[Reciprocal Seam (v3)](../../reciprocal_seam/README.md) is the active reference. [Reciprocal Seam v4](../README.md) is the lead research candidate.** Each experiment below names its own preparation and operation. The [registered v4 exchange](../SPEC.md) and reference data are unchanged.
 
+**[What does one opened charge weigh on two v4 contacts?](charged_words/README.md)**
+Three readings recover the .00110447 difference without a filled
+guide. A field test identifies the electric detuning. Whole address
+swaps give a spatial turn sign of −1, while two independent aligned
+charges exchange with +1. One shared neutral mode changes the exchange
+sign and the predicted pair arrivals.
+
 **[Can two exchanges set a small rest price?](paired_contacts/README.md)**
 The charge cut and two comparison signs force an odd number of
 net lowers on five independent occupied guides. The least excess
