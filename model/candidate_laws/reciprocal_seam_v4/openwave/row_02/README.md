@@ -1,5 +1,10 @@
 # Row 02 · What could an observer use as a rest energy?
 
+**[One lower pushes another](charged_pair/source_push.md).** Two
+charge stops measure an inertia of 2.0001337 to 2.0001346 sweeps
+per squared cell on the first setting. They also predict the
+local clock and a fourth response without a supplied impulse.
+
 **[Two negative arrivals on one guide](charged_pair/two_lowers.md)**
 give twice the measured single-contact stabilization energy on
 matched preparations. A donor moved through the first cell changes
@@ -127,7 +132,7 @@ isolated lower and over 9% for the compact pair.
 
 ## Which observation would count?
 
-Observers must recover a localized excitation selected by the dynamics. They must recognize the same excitation in a rest comparison and a second, independently calibrated measurement. One anchor may set its rest energy to 511 keV. The resulting prediction of the second measured quantity is the test. We have used no keV input.
+Observers must recover a localized excitation selected by the dynamics. They must recognize the same excitation in a rest comparison and a second, independently calibrated measurement. One anchor may set its rest energy to 511 keV. The resulting prediction of the second measured quantity is the test. The [two-arrival calibration](charged_pair/two_lowers.md) assigns that energy to a held contact shift. Identifying that shift with the rest energy of a free electron remains open.
 
 ## Two measurements and their limitations
 

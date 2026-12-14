@@ -45,6 +45,21 @@ times the first squared momentum. The denominator must be tested separately. -/
 theorem intercept (e a b u r : F)
     (first : (e+a)^2 = e^2+u) (other : (e+b)^2 = e^2+r*u) :
     2*(r*a-b)*e = b^2-r*a^2 := by grind
+
+/-- Two lower writes crossing the same link. -/
+theorem shared (a : F) :
+    (a+6)^2 - 2*(a+3)^2 + a^2 = 18 := by grind
+
+/-- The two launch imbalances recover the lower current without
+preparing its eigenvector. The squared imbalances sum to one. -/
+theorem polarize (x z j : F) (unit : x^2+z^2 = 1) :
+    x*(x*j) + z*(z*j) = j := by grind
+
+/-- Eliminate the line curvature k between the two impulse slopes.
+The branch of the square root is a separate calibration. -/
+theorem recoil (a b k q : F)
+    (first : a = k*(1+q)) (change : b-a = -4*k*(1-q^2)*q) :
+    b = a*(1-2*q)^2 := by grind
 end
 
 inductive Rise where

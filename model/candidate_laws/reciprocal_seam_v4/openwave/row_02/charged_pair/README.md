@@ -10,6 +10,11 @@ to the name electron.
 
 [Preparations](modes.py) · [Registered flight](guide.py) · [Terminal experiment](weigh.py) · [Reader](meter.py) · [Readings](weigh.json) · [Independent replay](test_weigh.py) · [Algebra](Reading.lean)
 
+**[Weigh one lower from its response to a second](source_push.md).**
+Charge counts at two stops recover the impulse and inertia and
+predict the localized clock reading. A fourth impulse tests
+the predictions from the first three.
+
 **[Test two negative arrivals](two_lowers.md).** Using 511 keV as
 an input, the joint detector gives 1021.998 to 1022.002 keV on
 matched contacts. Delivering a donor through the first receiving
@@ -493,6 +498,7 @@ python -B -W error -m "$p.gap_motion"
 python -B -W error -m "$p.gap_sign"
 python -B -W error -m "$p.single_end"
 python -B -W error -m "$p.two_lowers"
+python -B -W error -m "$p.source_push"
 python -B -W error -m "$p.transfer_clock"
 python -B -W error -m "$p.reception"
 python -B -W error -m "$p.fork"

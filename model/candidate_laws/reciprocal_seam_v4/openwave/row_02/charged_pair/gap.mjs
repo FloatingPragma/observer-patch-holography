@@ -390,4 +390,87 @@ for (const setup of joint.settings) {
 }
 assert.equal(comparisons,3432+9*4*3*2);
 console.log('Two negative arrivals verified on both exterior preparations');
+
+// The pulse and the two free sweeps. Apply each whole swap to the actual
+// launch columns, including the reversal used for a positive increment.
+const push = JSON.parse(readFileSync(new URL('source_push.json', import.meta.url)));
+assert.equal(push.manifest_sha256,data.manifest_sha256);
+assert.equal(push.archive_sha256,data.archive_sha256);
+assert.deepEqual(push.path,path);
+assert.deepEqual(push.pulses,[1,2,3,4]);
+assert.equal(push.high_price,.01);
+for (const row of [...push.panels,push.high,push.reduced]) {
+  const base = path.slice(1).map((_,i)=>i%2 ? -3-row.field : row.field);
+  prepare(base,push.panels.find(p=>p.field===row.field).strict);
+  const {visit,transpose,word} = apparatus(base);
+  const rate = row===push.reduced ? Math.PI/5 : g;
+  const place = j=>packed^(1<<7)^(1<<j);
+  function kick(v,n) {
+    const route = [];
+    if (n>0) for (const j of [8,9,10,11]) route.push([j,22-j+2*(j%2)]);
+    for (let j=7;j<15;j++) route.push([j,j+1]);
+    if (n) route.push([6,15]);
+    for (const [a,b] of route) v = transpose(v,a,b);
+    for (let i=0;i<2*Math.max(1,Math.abs(n));i++) {
+      v = visit(v,[]);
+      if (row===push.high) for (const [bits,z] of v) {
+        const cost = word(bits).fields.reduce((s,x)=>s+Math.max(0,Math.abs(x)-3),0);
+        v.set(bits,mul(z,phase(-.01*cost)));
+      }
+      for (let j=7;j<15;j+=2) v = transpose(v,j,j+1);
+    }
+    for (const [a,b] of route.reverse()) v = transpose(v,a,b);
+    return v;
+  }
+  for (const [n,record] of [[0,row.blank_signs],[1,row.push_signs]]) {
+    for (let j=8;j<14;j++) {
+      const v = kick(new Map([j,j+2].map(i=>[place(i),[Math.SQRT1_2,0]])),n);
+      check([[1,0],[0,-1]].map(z=>
+        prob(add(v.get(place(j)),mul(z,v.get(place(j+2)))))/2),record);
+    }
+  }
+  // Average the raw detector frequencies. Preserve the integer delay
+  // multiplicities independently of the Python density calculation.
+  assert.equal(push.delay_sums,24);
+  let weights = [1];
+  for (let j=0;j<24;j++) {
+    const next = Array(weights.length+3).fill(0);
+    weights.forEach((v,i)=>{ for (let l=0;l<4;l++) next[i+l]+=v; });
+    weights = next;
+  }
+  assert.equal(weights.reduce((a,b)=>a+b),4**24);
+  function flight(n) {
+    const out = [];
+    for (const size of [1,2]) {
+      let cell = new Map([[place(8),[1/Math.sqrt(size),0]]]);
+      if (size===2) cell.set(place(9),[Math.SQRT1_2,0]);
+      const readings = [0,0];
+      for (const weight of weights) {
+        const state = new Map();
+        for (const [bits,z] of cell) {
+          const site = label(bits,8) ? 8 : 9;
+          for (let j=0;j<4;j++) state.set(place(site+2*j),mul([.5,0],z));
+        }
+        let v = kick(state,n);
+        for (let t=0;t<2;t++) {
+          for (const group of [even,odd]) v = visit(v,group.filter(j=>j>7),rate);
+          let yes=0, no=0;
+          for (const [bits,z] of v) {
+            if (bits>>12) yes+=prob(z);
+            else no+=prob(z);
+          }
+          near(yes+no,1);
+          readings[t]+=yes*weight/4**24;
+        }
+        cell = visit(cell,[8],rate);
+      }
+      out.push(readings);
+    }
+    return [out[0][0],out[1][0],out[0][1],out[1][1]];
+  }
+  check(flight(0),row.blank);
+  push.pulses.forEach((n,j)=>check([flight(n),flight(-n)],row.readings[j]));
+}
+assert.equal(comparisons,3648+6*(24+36));
+console.log('Charge-only recoil verified at both stops and both impulse signs');
 console.log(comparisons,'probability comparisons, maximum absolute difference',worst);
