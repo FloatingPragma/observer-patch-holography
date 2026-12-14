@@ -1,0 +1,102 @@
+{
+  "source": {
+    "release": "20261203-electric-seams-v1",
+    "seed": 2026120113,
+    "level": 1,
+    "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+    "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+    "enrolled": 105,
+    "central_gateways": [
+      16,
+      3,
+      4
+    ],
+    "home_loads_12_16_0": [
+      2,
+      1,
+      0
+    ],
+    "contacts": [
+      {
+        "edge": [
+          16,
+          12
+        ],
+        "priority": 6
+      },
+      {
+        "edge": [
+          0,
+          16
+        ],
+        "priority": 25
+      }
+    ]
+  },
+  "supplied_absolute_frequency_error": 0.0001,
+  "reference": {
+    "repeat_16": 0.6940309886665326,
+    "match_0_12": 0.3598622745669367,
+    "inferred": [
+      0.5146483056440893,
+      0.29241544755469945,
+      0.1929362468012113
+    ],
+    "entropy": 3.21315273275602,
+    "min_entropy": 3.212710954591748,
+    "max_entropy": 3.2135927907822133
+  },
+  "uniform": {
+    "repeat_16": 0.673076923076923,
+    "match_0_12": 0.34615384615384615,
+    "inferred": [
+      0.3846153846153843,
+      0.30769230769230754,
+      0.3076923076923081
+    ],
+    "entropy": 3.2580965380214826,
+    "min_entropy": 3.2580952894729416,
+    "max_entropy": 3.258096538021582,
+    "change": 0.04494380526546271,
+    "modular_change": 0.09221004741995688,
+    "relative_entropy": 0.04726624215449468,
+    "relative_action_per_sweep": 0.26331655407662413,
+    "interval": [
+      0.04450249869072831,
+      0.04538558342983423
+    ]
+  },
+  "same_adjacent": {
+    "repeat_16": 0.6730769230769231,
+    "match_0_12": 0.46009047538139475,
+    "inferred": [
+      0.5365308902521164,
+      0.03076923076923066,
+      0.4326998789786529
+    ],
+    "entropy": 3.0028182800846066,
+    "min_entropy": 3.0019424062648876,
+    "max_entropy": 3.0036916239192126,
+    "change": -0.21033445267141326,
+    "modular_change": 0.09221004741995639,
+    "relative_entropy": 0.30254450009136996,
+    "relative_action_per_sweep": 0.26331655407662274,
+    "interval": [
+      -0.21165038451732565,
+      -0.2090193306725352
+    ]
+  },
+  "geometry_control_only": {
+    "fractional_deficit": 0.01,
+    "floor": 0.81,
+    "bounds": {
+      "peak": 0.029700999999999977,
+      "linear": 0.0171,
+      "integral": 0.017316272116668394,
+      "envelope": 0.019752192001776678
+    }
+  },
+  "physical_area": null,
+  "proper_volume": null,
+  "exterior_mass": null
+}

@@ -1,0 +1,28 @@
+{
+  "weak_exterior_sha256": "3929e5e0a8c5be039d6cb317991dc7dd65378feae4c3336ed7f3a737ab858972",
+  "unit": 10000000000,
+  "constant_moment_interval": [
+    99600000,
+    100400000
+  ],
+  "signed_control": {
+    "radius_ratio": 1.5,
+    "half_width": 0.001,
+    "amplitude": 0.0001,
+    "total_variation_bound": "1/62500",
+    "total_variation": 55785,
+    "rj_reference": 22222222,
+    "rj_control": -35980343,
+    "azimuth": 2723283623,
+    "constant": {
+      "normalization": 5037794030,
+      "moment": 0,
+      "average": 100000000
+    },
+    "angular_tail": {
+      "normalization": 764039475,
+      "moment": 0,
+      "average": 100000000
+    }
+  }
+}

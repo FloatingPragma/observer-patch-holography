@@ -1,0 +1,37 @@
+{
+  "scope": "illustrative static spatial surveys only",
+  "unit": 1000000000,
+  "normalized_error": 10000,
+  "reference": {
+    "h": 10000000,
+    "core_radius": 1000000000,
+    "ball_inner": 2009775,
+    "ball_outer": 8538555,
+    "annulus": 7534171,
+    "excess": 22613154,
+    "ball_interval": [
+      9980023,
+      10019903
+    ],
+    "annulus_interval": [
+      9986631,
+      10013294
+    ]
+  },
+  "matched_outer": {
+    "h": 9000000,
+    "core_radius": 609833416,
+    "ball_inner": 3522053,
+    "ball_outer": 8538555,
+    "annulus": 6777664,
+    "excess": 20341601,
+    "ball_interval": [
+      8980043,
+      9019906
+    ],
+    "annulus_interval": [
+      8986664,
+      9013285
+    ]
+  }
+}

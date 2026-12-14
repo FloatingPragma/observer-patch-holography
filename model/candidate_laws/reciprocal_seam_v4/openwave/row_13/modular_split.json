@@ -1,0 +1,59 @@
+{
+  "manifest": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "end_holders": [
+    1557806850,
+    1557806862
+  ],
+  "inputs_sha256": {
+    "split_mark": "7439b640e385811c2565e1308ef2225ee1b7c472cfb936929864e1fe801765be",
+    "singlet_cuts": "95831229528f01b8c6526c3aaa603b02a297f5bd4162608adb063d6db7c09e0c",
+    "slot_floor": "d874213d0296a77ba96bc6d327a27f27ed4c3c117060bf020d18132ee242df36",
+    "band_cost": "25c43f7d7f9d86f5e58b5c53dde96ff178b232107cf8d7a3031bee1750dd487e"
+  },
+  "first_line_offset_zero": {
+    "N": {
+      "split": 0.360144528,
+      "blank": 0.07054013,
+      "complete_copy": 0.218051063,
+      "cmi_nats": 0.061905220103,
+      "total_variation": 0.944,
+      "from_cmi": 0.003996154295,
+      "from_variation": 0.670054549963,
+      "from_table": 0.784,
+      "phase_models": [
+        {
+          "fraction": 0.784,
+          "odd": 0.186188701472,
+          "modular_nats": 0.29819080531
+        },
+        {
+          "fraction": 1.216,
+          "odd": 0.249913424528,
+          "modular_nats": 0.462500024563
+        }
+      ]
+    },
+    "P": {
+      "split": 0.306740686,
+      "blank": 0.099489217,
+      "complete_copy": 0.277637277,
+      "cmi_nats": 0.060749293772,
+      "total_variation": 0.944,
+      "from_cmi": 0.003848025508,
+      "from_variation": 0.670054549963,
+      "from_table": 0.784,
+      "phase_models": [
+        {
+          "fraction": 0.784,
+          "odd": 0.23915729604,
+          "modular_nats": 0.307676609204
+        },
+        {
+          "fraction": 1.216,
+          "odd": 0.31611725796,
+          "modular_nats": 0.47721269999
+        }
+      ]
+    }
+  }
+}

@@ -4,6 +4,8 @@
 
 [Calculation](stress.py) · [Results](stress.json) · [Controls](test_stress.py) · [OPH weighing framework](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L5459-L5535) · [Finite identities](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/RecordMass.lean#L44-L66)
 
+[A loaded apparatus and its blank](../row_26/weigh.md) give a second route. Given a calibrated static exterior, observers could compare two volumes, clock intervals and released probes. A control resolves total gravitating mass while leaving the contribution of an excitation compatible with zero.
+
 ## A measurement that would fix the missing zero
 
 Use the [screened donor and receiver](../row_26/screening.md) 1553752919 and 1553752917, then the five other pairs separately. The recorded wiring is from Level 202 radius 7,904, manifest SHA-256 `c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac`. All later comparisons are simulations. For matched exterior observers let X be an inferred mass length, or another independently calibrated linear reading of the complete stationary source. The local count is measured from release. The exterior observers would use identified pulse spacings and round trips on their own clocks, or a finite implication with the same calibration. A raw phase shift is insufficient.

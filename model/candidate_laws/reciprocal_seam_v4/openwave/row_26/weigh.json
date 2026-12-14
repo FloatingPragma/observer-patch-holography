@@ -1,0 +1,31 @@
+{
+  "scope": "Synthetic matched-radius surveys with supplied exterior and controls",
+  "scale": 1000000000,
+  "blank": {
+    "ball_inner": 1807913,
+    "ball_outer": 7681212,
+    "z": 1002267862,
+    "release": [
+      4500000,
+      1125000
+    ]
+  },
+  "loaded": {
+    "ball_inner": 2009775,
+    "ball_outer": 8538555,
+    "z": 1002522072,
+    "release": [
+      5000000,
+      1250000
+    ]
+  },
+  "delta_mu_over_R": [
+    "249999/500000000",
+    "250001/500000000"
+  ],
+  "if_support_could_pay_whole_change": [
+    "-1/500000000",
+    "250001/500000000"
+  ],
+  "v4_excitation_mass": null
+}
