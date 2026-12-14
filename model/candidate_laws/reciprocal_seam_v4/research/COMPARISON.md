@@ -2,6 +2,13 @@
 
 **[Reciprocal Seam (v3)](../../reciprocal_seam/README.md) is the active reference. [Reciprocal Seam v4](../README.md) is the lead research candidate.** Each experiment below names its own preparation and operation. The [registered v4 exchange](../SPEC.md) and reference data are unchanged.
 
+**[Can two exchanges set a small rest price?](paired_contacts/README.md)**
+The charge cut and two comparison signs force an odd number of
+net lowers on five independent occupied guides. The least excess
+is .0011044661 per matched interval. A colour experiment predicts
+that reading. The branch exchange on the fork changes the native
+release.
+
 **[Can a charge acquire a rest price at one address?](contact_order/README.md)**
 Opposite orders of a v4 transfer and an electric comparison give
 different signed arrivals. On a prepared guide their interference
