@@ -81,9 +81,13 @@ jobs:
             paths: >-
               model/candidate_laws/reciprocal_seam '--ignore-glob=*/reciprocal_seam/openwave/row_[01]*'
               '--ignore-glob=*/reciprocal_seam/openwave/row_2[0-6]*'
+          - part: reciprocal seam v4 rows 1-19
+            collider: true
+            paths: model/candidate_laws/reciprocal_seam_v4/openwave/row_[01]*
           - part: reciprocal seam v4
             collider: true
-            paths: model/candidate_laws/reciprocal_seam_v4
+            paths: >-
+              model/candidate_laws/reciprocal_seam_v4 '--ignore-glob=*/reciprocal_seam_v4/openwave/row_[01]*'
           - part: other laws
             paths: >-
               model/candidate_laws --ignore=model/candidate_laws/reciprocal_seam
