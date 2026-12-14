@@ -1,5 +1,10 @@
 # Row 02 · What could an observer use as a rest energy?
 
+**[Can a coarse clock hide the doublet?](charged_pair/charge_order.md)**
+At the tested resolution only one close frequency pair belongs
+to the four-pair sector. The lower probabilities differ by
+.05447 at one holder. A charge-only return reads the sector.
+
 **[Can observers turn both directions at fixed charge?](charged_pair/donor_turn.md)**
 Exchanging a neutral label with the donor permits a signed
 two-state comparison. With the donor isolated, the two weights

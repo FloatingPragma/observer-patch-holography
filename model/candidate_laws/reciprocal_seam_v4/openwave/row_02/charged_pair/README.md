@@ -10,6 +10,11 @@ to the name electron.
 
 [Preparations](modes.py) · [Registered flight](guide.py) · [Terminal experiment](weigh.py) · [Reader](meter.py) · [Readings](weigh.json) · [Independent replay](test_weigh.py) · [Algebra](Reading.lean)
 
+**[Read the neutral order with the charge](charge_order.md).**
+Observers distinguish the paired input from a turn by asking
+where the lower returns. At a chord resolution of .0003 all
+59 close frequency pairs have distinct charge profiles.
+
 **[Turn the doublet with and without the donor](donor_turn.md).**
 Two orders give opposite signs on a transfer of the donor's
 neutral label. Releasing the donor along with the charge gives
@@ -556,6 +561,7 @@ python -B -W error -m "$p.level_202"
 python -B -W error -m "$p.return_sign"
 python -B -W error -m "$p.displacement"
 python -B -W error -m "$p.donor_turn"
+python -B -W error -m "$p.charge_order"
 python -B -W error -m "$p.duration"
 python -B -W error -m "$p.singlet"
 python -B -W error -m "$p.transfer_clock"

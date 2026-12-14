@@ -209,7 +209,8 @@ Each input would need squared projection greater than
 1−(.28/.4)² onto it, contradicting orthogonality.
 
 This excludes an exactly stationary doublet under the specified
-nine-holder release at this inventory. It permits a coarser
-unresolved pair, other guides and a different physical rotation
+nine-holder release at this inventory. A [coarser clock comparison](charge_order.md)
+tests whether the near pairs share one charge profile.
+The result permits other guides and a different physical rotation
 of a composite signal. The experiment does not establish a
 spatial spin or an electron mass.

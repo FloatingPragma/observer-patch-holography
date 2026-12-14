@@ -213,4 +213,18 @@ theorem order_leakage (a b : F) :
     (1-a)*(1-b) - a*b = 1-(a+b) := by
   grind
 
+/-- Two charged contacts with the intermediate phase t on the first
+    order. The unwanted outgoing amplitude vanishes. -/
+theorem conditional_swap (a b h t : F) (pulse : t*a = -b) :
+    h*t*a + b*h = 0 ∧ a*t*a + h*h = h*h-a*b := by
+  constructor <;> grind
+
+/-- Sum of the three squared contrasts after restricting a two-state
+    code to one position and one neutral representation. The Gram
+    matrix has diagonal a,b and off-diagonal x+i y. -/
+theorem three_contrasts (a b x y : F) :
+    (a^2+b^2-2*(x^2+y^2)) + (2*a*b+2*(x^2-y^2)) +
+      (2*a*b-2*(x^2-y^2)) = (a+b)^2 + 2*(a*b-x^2-y^2) := by
+  grind
+
 end ReciprocalSeam.ChargedPair

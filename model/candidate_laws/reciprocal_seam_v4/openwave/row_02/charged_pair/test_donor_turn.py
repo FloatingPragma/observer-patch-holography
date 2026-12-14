@@ -5,10 +5,9 @@ from itertools import combinations
 from pathlib import Path
 
 import numpy as np
-from scipy.linalg import eigvals, expm, null_space
 
 from ....runner import check
-from . import donor_turn as m
+from . import charge_order, donor_turn as m
 
 DATA = json.loads(Path(m.__file__).with_suffix(".json").read_bytes())
 
@@ -67,43 +66,12 @@ def test_both_interference_ports_and_misses():
                                        atol=1e-10, rtol=0)
 
 
-def reduced_spectrum(k, f):
-    """Keep the eight neutral seats in order and work at a fixed extremal weight."""
-    stocks = list(combinations(range(8), k))
-    if k:
-        remove = [[set(a) < set(b) for b in stocks] for a in combinations(range(8), k-1)]
-        basis = null_space(np.array(remove, float))
-    else:
-        basis = np.eye(1)
-    dim = basis.shape[1]
-    assert dim == [1, 7, 20, 28, 14][k]
-    turns = []
-    for j in range(7):
-        flip = [stocks.index(tuple(sorted(2*j+1-i if j <= i <= j+1 else i for i in u)))
-                for u in stocks]
-        turns.append(basis.T@basis[flip])
-    eye = np.eye(9*dim)
-    sweep = eye
-    for group in DATA["joined"]:
-        h = np.diag(np.repeat(-(2*f+3)/36*(np.arange(9) % 2), dim))
-        for j in group:
-            move = np.zeros_like(eye).reshape(9, dim, 9, dim)
-            for x in range(9):
-                if x in (j, j+1):
-                    move[2*j+1-x, :, x, :] = np.eye(dim)
-                else:
-                    move[x, :, x, :] = turns[j-int(x < j)]
-            h += np.pi/4*(eye-move.reshape(eye.shape))
-        sweep = expm(-1j*h)@sweep
-    return eigvals(sweep)
-
-
 def test_mobile_reference_independent_decomposition_and_first_arrival():
     assert DATA["joined"] == [[7, 5, 0, 3], [6, 1, 4], [2]]
     for panel in DATA["panels"]:
         f = panel["field"]
         record = panel["released"]
-        z = np.hstack([reduced_spectrum(k, f) for k in range(5)])
+        z = np.hstack([charge_order.reduced_spectrum(k, f, DATA["joined"])[0] for k in range(5)])
         assert len(z) == 630
         gap = (abs(z[:, None]-z)+np.eye(630)).min()
         assert abs(gap-record["minimum_chord"]) < 1e-10
