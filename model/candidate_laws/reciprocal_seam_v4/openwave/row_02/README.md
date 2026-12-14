@@ -1,5 +1,9 @@
 # Row 02 · What could an observer use as a rest energy?
 
+**[Can neutral labels carry a second state?](charged_pair/neutral_seats.md)**
+For every fixed number of neutral uppers only the uniform input
+preserves the full measured charge history on the held lower line.
+
 **[Send the weighed line](charged_pair/send_line.md).** A sharp
 start and six exchange visits separated by integer waits prepare
 either held line. A second receiver tests the prediction after

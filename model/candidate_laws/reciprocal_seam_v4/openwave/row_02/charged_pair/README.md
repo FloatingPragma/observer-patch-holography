@@ -10,6 +10,11 @@ to the name electron.
 
 [Preparations](modes.py) · [Registered flight](guide.py) · [Terminal experiment](weigh.py) · [Reader](meter.py) · [Readings](weigh.json) · [Independent replay](test_weigh.py) · [Algebra](Reading.lean)
 
+**[Test neutral companions](neutral_seats.md).** At fixed upper
+count only the uniform neutral preparation preserves every
+tested charge frequency. No two-state code on this held line
+can hide all of its directions from the motion test.
+
 **[Send the weighed line](send_line.md).** From a sharp lower,
 six charged turns and integer waits prepare either stationary
 comparison. After 64 free sweeps the far detector recovers the
@@ -505,6 +510,7 @@ python -B -W error -m "$p.single_end"
 python -B -W error -m "$p.two_lowers"
 python -B -W error -m "$p.source_push"
 python -B -W error -m "$p.send_line"
+python -B -W error -m "$p.neutral_seats"
 python -B -W error -m "$p.transfer_clock"
 python -B -W error -m "$p.reception"
 python -B -W error -m "$p.fork"
