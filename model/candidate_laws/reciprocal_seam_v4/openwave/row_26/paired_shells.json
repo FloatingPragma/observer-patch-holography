@@ -1,0 +1,44 @@
+{
+  "phase_capacity_sha256": "1ea381996ba74e65a44a4259eae6fe1575fc19d5caa187736c1f972a9ea18b54",
+  "inner_unit": 10000000000,
+  "inner_entropy_information": {
+    "A": [
+      32131527327,
+      538101246
+    ],
+    "B": [
+      32131527328,
+      538101245
+    ]
+  },
+  "assumed_information_error": "1/1000000",
+  "assumed_shell_tolerance": "1/10000",
+  "assumed_slope_floor": "9/10",
+  "affine": {
+    "area_contrast": [
+      "321095073/10728972578",
+      "321495073/10728572578"
+    ],
+    "inner_drift": "100005/5364286289",
+    "compactness": [
+      "3116006751983521930913691/71941600619027978802500000",
+      "2052804075994/30174110375625"
+    ],
+    "at_outer_lower": "3116006751983521930913691/73020724628313398484537500",
+    "clock_lower_per_fraction": "4/625",
+    "numerator_floor": "1011742656328550532300068824575963923/77183068361873139839526677784500000000"
+  },
+  "zero_offset": {
+    "proper_shell_length_ratio_lower": "21768998337/21605000000",
+    "clock_ratio_squared_lower": "98836377834155026383/96516870490000000000"
+  },
+  "clock_upper_if_gain_bound": "1.0024",
+  "loss_lower_zero_half_exact": [
+    "115430520881199739122688366/4696751984455874750921538011",
+    "5297860304236939/875685657310546950",
+    "132154658810969/6684623338248450"
+  ],
+  "proper_volume_observed": null,
+  "proper_area_observed": null,
+  "mass_observed": null
+}

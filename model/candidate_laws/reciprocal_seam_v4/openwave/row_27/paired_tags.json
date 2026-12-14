@@ -1,0 +1,145 @@
+{
+  "chart": {
+    "level": 4,
+    "manifest_sha256": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6",
+    "archive_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+    "holders": [
+      291,
+      290,
+      481,
+      483,
+      480
+    ],
+    "priorities": [
+      21,
+      24,
+      1,
+      2
+    ],
+    "bridges": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "field": [
+      2,
+      3,
+      4,
+      -1
+    ],
+    "sum_squares": 85,
+    "positive": [
+      288,
+      290,
+      291,
+      480,
+      481,
+      483
+    ],
+    "negative": [
+      401,
+      494
+    ]
+  },
+  "inputs": {
+    "lag_reserve.json": "5a3c1f83d8213e814a2c8d89ce1d0f15c251ca7687a572ae31cd6b8cc6742f24",
+    "boundary_signals.json": "3770f355b3b8758f4ca74683e55451ee9eae47bd4f161d16eca2cbced494ab89"
+  },
+  "unit": 1000000000000,
+  "signs": [
+    1,
+    -1
+  ],
+  "eps": "1/500",
+  "separation": 1024,
+  "emitter": 290,
+  "receiver": 291,
+  "arrivals": [
+    1,
+    1025
+  ],
+  "delayed_arrivals": [
+    1,
+    1027
+  ],
+  "readings": {
+    "A": {
+      "odd": 223876045321,
+      "first_plus": [
+        499223879150,
+        499442792850
+      ],
+      "joint_plus": [
+        [
+          [
+            249214365541,
+            249319611356
+          ],
+          [
+            249987029832,
+            250092502316
+          ]
+        ],
+        [
+          [
+            249354144472,
+            249458866318
+          ],
+          [
+            249908042136,
+            250013141440
+          ]
+        ]
+      ],
+      "second_plus": [
+        499231790991,
+        499442060715
+      ],
+      "delayed_second_plus": [
+        499229613560,
+        499442600647
+      ],
+      "averaged_disturbance_frobenius": 3047044349
+    },
+    "B": {
+      "odd": 223876045346,
+      "first_plus": [
+        499223879150,
+        499442792850
+      ],
+      "joint_plus": [
+        [
+          [
+            249214789347,
+            249320223437
+          ],
+          [
+            249987442007,
+            250093111090
+          ]
+        ],
+        [
+          [
+            249353581574,
+            249458110752
+          ],
+          [
+            249907478840,
+            250012372734
+          ]
+        ]
+      ],
+      "second_plus": [
+        499231645884,
+        499441909007
+      ],
+      "delayed_second_plus": [
+        499229490201,
+        499442602689
+      ],
+      "averaged_disturbance_frobenius": 3072465462
+    }
+  },
+  "measured_proper_ratio": null
+}

@@ -1,0 +1,157 @@
+{
+  "source_sha256": {
+    "receipt.json": "beb6c37592b5415bc0687dc60079a8c80e4dd9734bb059f1d7fe7e261754c628",
+    "full-cut.json": "f6a32f1da5905ef1cd7eabdc5f819c24910c89a7342fbfaffbc534d0563f8e7d",
+    "crossings.json": "840585d27b09959e3e2f6fff8ec87fb7278e5304284e7f9c44825a343d91f8a4"
+  },
+  "manifests": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "readings": [
+    {
+      "guards": [
+        0,
+        0
+      ],
+      "squared": "9",
+      "hits": "0",
+      "five_owner_squared": "45/2",
+      "all_guard_ports": "27/2",
+      "exterior_words": 4
+    },
+    {
+      "guards": [
+        0,
+        1
+      ],
+      "squared": "57/5",
+      "hits": "3/10",
+      "five_owner_squared": "249/10",
+      "all_guard_ports": "183/10",
+      "exterior_words": 20
+    },
+    {
+      "guards": [
+        1,
+        0
+      ],
+      "squared": "57/5",
+      "hits": "3/10",
+      "five_owner_squared": "249/10",
+      "all_guard_ports": "159/10",
+      "exterior_words": 20
+    },
+    {
+      "guards": [
+        1,
+        1
+      ],
+      "squared": "69/5",
+      "hits": "3/5",
+      "five_owner_squared": "273/10",
+      "all_guard_ports": "207/10",
+      "exterior_words": 100
+    },
+    {
+      "guards": [
+        1,
+        0
+      ],
+      "squared": "57/5",
+      "hits": "3/10",
+      "five_owner_squared": "249/10",
+      "all_guard_ports": "159/10",
+      "exterior_words": 20
+    },
+    {
+      "guards": [
+        1,
+        1
+      ],
+      "squared": "69/5",
+      "hits": "3/5",
+      "five_owner_squared": "273/10",
+      "all_guard_ports": "207/10",
+      "exterior_words": 100
+    },
+    {
+      "guards": [
+        1,
+        1
+      ],
+      "squared": "69/5",
+      "hits": "3/5",
+      "five_owner_squared": "273/10",
+      "all_guard_ports": "207/10",
+      "exterior_words": 100
+    },
+    {
+      "guards": [
+        1,
+        2
+      ],
+      "squared": "57/5",
+      "hits": "3/10",
+      "five_owner_squared": "249/10",
+      "all_guard_ports": "159/10",
+      "exterior_words": 20
+    },
+    {
+      "guards": [
+        1,
+        1
+      ],
+      "squared": "69/5",
+      "hits": "3/5",
+      "five_owner_squared": "273/10",
+      "all_guard_ports": "207/10",
+      "exterior_words": 100
+    },
+    {
+      "guards": [
+        1,
+        2
+      ],
+      "squared": "57/5",
+      "hits": "3/10",
+      "five_owner_squared": "249/10",
+      "all_guard_ports": "159/10",
+      "exterior_words": 20
+    },
+    {
+      "guards": [
+        2,
+        1
+      ],
+      "squared": "57/5",
+      "hits": "3/10",
+      "five_owner_squared": "249/10",
+      "all_guard_ports": "183/10",
+      "exterior_words": 20
+    },
+    {
+      "guards": [
+        2,
+        2
+      ],
+      "squared": "9",
+      "hits": "0",
+      "five_owner_squared": "45/2",
+      "all_guard_ports": "27/2",
+      "exterior_words": 4
+    }
+  ],
+  "ordinary": {
+    "squared": "145/11",
+    "hits": "23/44",
+    "exit_given_hit": "34/69"
+  },
+  "held": {
+    "squared": "1449/110",
+    "hits": "459/880",
+    "exit_given_hit": "679/1377"
+  },
+  "proper_area": null,
+  "proper_volume": null
+}

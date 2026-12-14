@@ -2,6 +2,8 @@
 
 14 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
 
+**One clock question affects both gravity rows.** [Ordered local modular steps](row_26/pair_clock.md) reproduce the colour evolution. On the same preparations, [observer 291 records a wait](row_26/local_gain.md) while 290 exchanges again. Assigning that wait 2% more proper duration can mimic a 1% shift in their relative clock rate. Compare [signals](row_27/paired_tags.md) and [local beats](row_26/pair_beat.md) on explicitly calibrated clocks before inferring [a change in geometry](row_26/paired_shells.md).
+
 **What can the same observer interface establish?** Two [local exchange readings](row_26/cost_history.md) predict a signed phase effect with no adjustment to the release. The [boundary experiment](row_26/boundary_signals.md) predicts a repeat at 481. These provide checks on the matter record used to seek a gravitational source. [An instantaneous cost alone](row_26/nested_stress.md) cannot give the required scale dependence on these preparations.
 
 **One history tests several source assignments.** [Observer 481's two colour records](row_26/history_control.md) separate preparations that look identical to every consecutive triple at a single stop. [Compare the regional and whole-register responses](row_26/history_entropy.md) before assigning either to stress. A [survey of the same regions](row_26/lens_ruler.md) would separately test the shared spacetime interpretation.

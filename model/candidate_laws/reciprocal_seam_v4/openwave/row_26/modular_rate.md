@@ -1,6 +1,6 @@
 # Does the whole modular reading run the observers' clock?
 
-**The simplest identification fails on a single pair of records.** At counts zero and two the sign correlation is .482058. Making the five-holder modular operator generate one sweep with phase spread at most one turn requires a correlation above .75067. Even two turns require more than .55499.
+**The [ordered local modular steps](pair_clock.md) reproduce the records.** Replacing all those steps by one exponential of the whole five-holder reference fails on the tested phase interval. At counts zero and two the sign correlation is .482058. Making the five-holder modular operator generate one sweep with phase spread at most one turn requires a correlation above .75067. Even two turns require more than .55499.
 
 [Interval calculation](modular_rate.py) · [Receipt](modular_rate.json) · [Full colour replay](test_modular_rate.py) · [Source action](../../research/observer_clock/ACTION.md)
 

@@ -1,5 +1,7 @@
 # What a shared comparison adds at fixed electric readings
 
+**[What the Einstein premise test supplies](../row_26/code_stationarity.md).** The inherited six-owner comparison links local exchange signs to a change of exterior completion count. A geometric identification would be one step toward a calibrated coupling. The excess contribution from shared records would still need an independently predicted amount and radial profile.
+
 **Reading the stock once and ignoring the answer changes the conserved
 price.** The same intervention raises it on one preparation and lowers it
 on the other. The local charges and the two electric readings at the

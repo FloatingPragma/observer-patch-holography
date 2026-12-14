@@ -1,0 +1,131 @@
+{
+  "chart": {
+    "level": 4,
+    "manifest_sha256": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6",
+    "archive_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+    "holders": [
+      291,
+      290,
+      481,
+      483,
+      480
+    ],
+    "priorities": [
+      21,
+      24,
+      1,
+      2
+    ],
+    "bridges": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "field": [
+      2,
+      3,
+      4,
+      -1
+    ],
+    "sum_squares": 85,
+    "positive": [
+      288,
+      290,
+      291,
+      480,
+      481,
+      483
+    ],
+    "negative": [
+      401,
+      494
+    ]
+  },
+  "inputs": {
+    "lag_reserve.json": "5a3c1f83d8213e814a2c8d89ce1d0f15c251ca7687a572ae31cd6b8cc6742f24",
+    "boundary_signals.json": "3770f355b3b8758f4ca74683e55451ee9eae47bd4f161d16eca2cbced494ab89"
+  },
+  "unit": 100000000000,
+  "elapsed": 18,
+  "turns": [
+    0,
+    4,
+    6
+  ],
+  "twelfths": [
+    1,
+    8,
+    3
+  ],
+  "results": {
+    "A": {
+      "encoded": [
+        514537990841,
+        514537990841,
+        514537990841
+      ],
+      "pool": 530969070952,
+      "full_information": 16431080111,
+      "hit_480": [
+        33333333333,
+        33333333333,
+        33069566386
+      ],
+      "information_480": 1561312,
+      "same_label_even": 50301614711,
+      "independent_labels_even": 50257314356
+    },
+    "B": {
+      "encoded": [
+        514859285920,
+        514859285920,
+        514859285920
+      ],
+      "pool": 530969070957,
+      "full_information": 16109785038,
+      "hit_480": [
+        33333333333,
+        33333333333,
+        33079580489
+      ],
+      "information_480": 1445152,
+      "same_label_even": 50303378838,
+      "independent_labels_even": 50257314356
+    },
+    "weak": {
+      "encoded": [
+        515063791517,
+        515063791517,
+        515063791517
+      ],
+      "pool": 531169802954,
+      "full_information": 16106011437,
+      "hit_480": [
+        33333333333,
+        33333333333,
+        33069879094
+      ],
+      "information_480": 1557617,
+      "same_label_even": 50300337636,
+      "independent_labels_even": 50256659284
+    },
+    "shifted": {
+      "encoded": [
+        514659107088,
+        514659107088,
+        514659107088
+      ],
+      "pool": 531169802951,
+      "full_information": 16510695863,
+      "hit_480": [
+        33333333333,
+        33333333333,
+        33064872043
+      ],
+      "information_480": 1617307,
+      "same_label_even": 50299942685,
+      "independent_labels_even": 50256659284
+    }
+  }
+}
