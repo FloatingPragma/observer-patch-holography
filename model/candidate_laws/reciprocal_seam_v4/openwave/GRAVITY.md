@@ -10,8 +10,20 @@
 
 **The central gap is identifying what the measurements mean in the shared spacetime.** In particular the measured area and volume of a signal response pass a [finite entropy bound](row_26/three_gains.md), yet their direct interpretation as proper area and volume [fails a separate source test](row_26/gain_stress.md). The detector resolves this discrepancy. Waiting for more hits on the same settings would leave this identification unjustified.
 
+**The five observers now have a way to test the energy conversion.** They each prepare a random colour and record whether it returns, after one visit or two on different copies. The [complete return probability](row_26/return_cost.md) is 16/81 at two. The [two sets of match patterns](row_26/mask_cost.md) require more than .26136 radians of action on the blind mixture W for any common closed evolution with positive generators after the reference subtraction.
+
+Two proposed ways to give these records physical units run into trouble. Keep the [one-register upper bound](row_26/outer_mass.md) that would place the whole source inside 2L. Write z = L/τ in light units for link length over one proper tick.
+
+* Identifying accumulated action with twice the tick times the gravitating energy requires **z < .02111**. [Four round trips](row_27/crossed_echo.md) give z ≥ .75 under a one-tick limit on delay variation across partners. [An explicit storage control](row_27/port_range.md) shows why the limit needs its own measurement.
+* Independently, identifying the exposure derivative with the complete **longitudinal trace** of the guide stress [forces z = 1](row_26/trace_ruler.md) and exceeds the cap by a factor of about 712. This test needs no echo-delay bound. It assumes there is no missing work or stress.
+
+The cap is one sufficient way to infer a vacuum exterior. It is no premise of the separate two-zero argument above. Neither discrepancy establishes zero gravity. [Repeating contact reports](row_26/ticket_copies.md) can add apparatus entropy, so the entropy normalization needs an independent justification.
+
+**The next comparison must distinguish spatial scales.** A [colour measurement by 291](row_26/marked_volume.md) brings six transmissions into exact agreement with the central source slope at fixed signal volume. The same measurement also disturbs the next contact. In a [three-radius test](row_26/marked_rings.md) the inner and outer entropy derivatives have opposite signs. One fractional area change cannot serve all three. A decisive test needs radius-specific area and volume responses from a separate survey on the same material, with the disturbance and the matter stress accounted for.
+
 | Route | What observers have established | Condition for a gravitational inference |
 |---|---|---|
+| [A conserved derivative](row_26/folded_action.md) | Six launches fix seven relative weights. [Two sharp launches](row_26/folded_positions.md) rule out a nearby family of interchangeable sweeps in this order. | Connect the derivative to the same properly normalized regional stress. |
 | [Recording an extra mark](row_26/odd_marks.md) | Six bright trials and one common mixture certify the sign of any genuine refinement of the odd report in the one-marker experiment. [A spectator](row_26/pair_marks.md) can reverse it on a different preparation. | Identify the radial stress with the same positive records, calibrated on matched proper regions. |
 | [Energy transfer](row_26/source_ward.md) | Two preparations with the same currents expose an extra contact cost in a proposed energy reading. | Test conservation and trace calibration on the same spatial instrument. |
 | [Weighing outside 2L](row_26/outer_mass.md) | Two moments fix a lower bound on the total of a mixture. The guide score tracks the bound algebraically. | A single independently weighed upper bound and pressure control would locate a vacuum exterior. The ordinary exposure ratio fails. |
