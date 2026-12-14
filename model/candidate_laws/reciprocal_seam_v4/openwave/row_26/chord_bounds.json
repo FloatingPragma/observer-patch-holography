@@ -1,0 +1,90 @@
+{
+  "scope": "Synthetic geometric controls only",
+  "radial_returns": [
+    2,
+    2
+  ],
+  "optical_slope_bound": 1,
+  "absolute_error": "1/1000000000",
+  "interval_scale": 1000000000000,
+  "tests": [
+    {
+      "theta": "1/2500",
+      "flat_chord": [
+        399999997,
+        399999998
+      ],
+      "round_chord": [
+        399993330,
+        399993331
+      ],
+      "flat_radius": [
+        999984991408,
+        1000015002076
+      ],
+      "round_radius": [
+        999968324908,
+        999998335413
+      ],
+      "separated": false
+    },
+    {
+      "theta": "1/250",
+      "flat_chord": [
+        3999997333,
+        3999997334
+      ],
+      "round_chord": [
+        3999930667,
+        3999930669
+      ],
+      "flat_radius": [
+        999997831334,
+        1000001502001
+      ],
+      "round_radius": [
+        999981164770,
+        999984835810
+      ],
+      "separated": true
+    },
+    {
+      "theta": "1/25",
+      "flat_chord": [
+        39997333386,
+        39997333387
+      ],
+      "round_chord": [
+        39996666767,
+        39996668368
+      ],
+      "flat_radius": [
+        999933182670,
+        1000000153334
+      ],
+      "round_radius": [
+        999916517198,
+        999983526742
+      ],
+      "separated": false
+    }
+  ],
+  "equal_optical_metric": {
+    "lapse_at_shell": [
+      "1",
+      "101/100"
+    ],
+    "proper_radii": [
+      "1",
+      "101/100"
+    ],
+    "proper_radial_distances": [
+      "1",
+      "301/300"
+    ],
+    "proper_areas_over_4pi": [
+      "1",
+      "10201/10000"
+    ]
+  }
+}

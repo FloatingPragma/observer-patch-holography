@@ -4,6 +4,18 @@
 
 **The observer measurement and objective reality are two different claims.** The [field probes at 73](row_27/marked_clock.md) resolve both the direction of arrival and the launch correlation. The observers can agree on those events. A gravitational claim concerns the geometry they reconstruct together. The same source must predict a free release, a clock interval and a bearing there.
 
+## The three comparisons that can close the gravity argument
+
+**Measure shape independently.** The [shell experiment](row_26/angular_area.md) pairs the proper distance between neighbouring shells with the separation of two fixed bearings. Inner and middle preparations have the same total score, sweep-mean pressure and mean phase. At matched volumes their required area slopes are in ratios 2, 15/11 and 35/31. The calculation removes first-order rim motion about a flat reference. These are predictions. [Even perfect radial timing](row_26/RadialBlind.lean) admits arbitrary values of all three slopes in the smooth comparison family. A transverse measurement at 291 separates two examples.
+
+**A single clock can test a crossing.** On Level 4 [observer 482](row_26/chord_spokes.md) can distinguish two mirror settings together even when their direct echoes agree. [Observer 346](row_27/chord_loop.md) checks repeated detector angles on Level 3. Together with 104’s clock, the crossings exclude one common spherical rim on the proposed prompt calibration. Neither experiment calibrates the instrument as a proper survey. [Timing, bearing and rate errors](row_26/chord_bounds.md) determine what a surveyed triangle could resolve.
+
+**Identify stress with material work.** A [joint variation at all six holders](row_26/patch_action.md) recovers the local score and conserves its sum. The [two-arm scale test](row_26/SixScale.lean) excludes taking the mean phase per count as the entire longitudinal trace at the required entropy normalization. One residual exceeds .0560996 radians per count per unit change even with the spacing free. Measure the work of changing proper time and separation, including supports, on the same material.
+
+**Fix the strength independently.** A physical area cost for distinguishable records would calibrate η. [Two completions](row_26/ReportCapacity.lean) of a short report cannot by themselves encode a freely chosen binary message at fixed short frequencies on either tested instrument. The same coefficient must predict different sources and sizes. The [regional theorem](../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L254-L293) then carries the measured errors on its domain once all its premises hold.
+
+**Check what the clock changes.** [288 and 291](row_27/material_clock.md) can influence one another twice on the material itself. A [balanced first read](row_27/pulse_balance.md) leaves the pooled total unchanged, yet [at every eligible gap](row_27/pulse_profile.md) at least one mirror pair disagrees. [Sharp nondisturbing flags](row_27/flag_pressure.md) restrict pressure on the specified stationary sector. A shared proper clock and optical comparison remain open.
+
 ## What fits in a short history?
 
 **Observer 0 has 13,952 primary intervals.** The [seven-observer audit](slice202/window.md) allows one full dependency round and 2,781 intervals in which all observers bracket each other's records. Only observer 0 and its three suppliers can repeat the round as a group of four. A dependency opportunity does not certify a fresh signal. Use the short histories to test order and compare identified initial readings. Charge every preparation, apparatus window and repetition separately when testing motion or clock drift.

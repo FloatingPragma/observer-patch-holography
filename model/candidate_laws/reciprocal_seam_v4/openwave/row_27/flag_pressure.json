@@ -1,0 +1,130 @@
+{
+  "chart": {
+    "level": 4,
+    "manifest_sha256": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6",
+    "archive_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+    "holders": [
+      288,
+      291,
+      290,
+      481,
+      483,
+      480
+    ],
+    "priorities": [
+      22,
+      21,
+      24,
+      1,
+      2
+    ],
+    "bridges": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "field": [
+      1,
+      2,
+      3,
+      4,
+      -1
+    ],
+    "sum_squares": 85,
+    "positive": [
+      288,
+      290,
+      291,
+      480,
+      481,
+      483
+    ],
+    "negative": [
+      401,
+      494
+    ],
+    "release": "20261203-electric-seams-v1",
+    "seed": 2026120113,
+    "run_index_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a"
+  },
+  "sectors": [
+    {
+      "flags": 0,
+      "patterns": 1,
+      "block_size": 64,
+      "forced_compressed_swaps": []
+    },
+    {
+      "flags": 1,
+      "patterns": 6,
+      "block_size": 32,
+      "forced_compressed_swaps": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "flags": 2,
+      "patterns": 15,
+      "block_size": 16,
+      "forced_compressed_swaps": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "flags": 3,
+      "patterns": 20,
+      "block_size": 8,
+      "forced_compressed_swaps": [
+        0,
+        1
+      ]
+    },
+    {
+      "flags": 4,
+      "patterns": 15,
+      "block_size": 4,
+      "forced_compressed_swaps": [
+        0
+      ]
+    },
+    {
+      "flags": 5,
+      "patterns": 6,
+      "block_size": 2,
+      "forced_compressed_swaps": []
+    },
+    {
+      "flags": 6,
+      "patterns": 1,
+      "block_size": 1,
+      "forced_compressed_swaps": []
+    }
+  ],
+  "pooled": {
+    "plus": {
+      "pressure_4": "4/15",
+      "pressure_0": "1/6",
+      "central_odd_0": "1/6",
+      "pressure": "13/60",
+      "central_score": "13/20",
+      "Q": "52/15",
+      "central_repeat": "167/240"
+    },
+    "minus": {
+      "pressure_4": "1/3",
+      "pressure_0": "1/10",
+      "central_odd_0": "1/5",
+      "pressure": "13/60",
+      "central_score": "7/10",
+      "Q": "107/30",
+      "central_repeat": "41/60"
+    }
+  }
+}

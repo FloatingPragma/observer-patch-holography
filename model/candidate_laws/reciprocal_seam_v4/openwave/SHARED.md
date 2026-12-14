@@ -2,6 +2,10 @@
 
 14 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
 
+**Which physical calibration survives?** The [six-holder variation](row_26/patch_action.md) links the total generator to the local comparisons. A [joint test of stress and area](row_26/angular_area.md) rules out one interpretation of the phase as a duration response and gives three geometric predictions independent of the coupling. [Timing through the material](row_27/material_clock.md) can conserve the [total](row_27/pulse_balance.md) while [changing local readings](row_27/pulse_profile.md). Use fresh matched copies for the spatial survey.
+
+**Two controls on the mobile guide.** [Prepared fragments](row_13/free_division.md) also lose certain separation after four A-start visits, limiting a binding claim. [One extra local setting](row_23/held_scale.md) calibrates the electric to exchange ratio across both launch mixtures. A changed final interaction breaks the prediction.
+
 **How much time is available?** The [seven Level 202 histories](slice202/window.md) allow a single full dependency round from observer 0. The [short detector](row_26/short_sort.md) distinguishes the prepared source from uniform on equivalent copies. A [joint timing test](row_27/score_clock_link.md) preserves the source with coherent local storage. These are separate guide experiments. Neither series is present in the primary history.
 
 **One interaction, different readings.** A [local action variation](row_26/holder_action.md) gives the ordered colour score that [the two ends recover](row_26/boundary_read.md). Changing the end record changes the conversion between its entropy and the source. On the two mobile guides [four visits](row_13/finite_threshold.md) separate the low lines from a specified space of singlet divisions. Establishing gravitational stress and mechanical breakup work still requires an independent physical comparison.
