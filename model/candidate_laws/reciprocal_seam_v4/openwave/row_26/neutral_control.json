@@ -1,0 +1,92 @@
+{
+  "run": "level202-r13952",
+  "manifest_sha256": "da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07",
+  "catalogue_sha256": {
+    "collective.json": "e048af98dd2c6a7c78dd24956ee67547c4366ae9d2cef8554b99d2bfc7afcabc",
+    "collective-patterns.json": "83da5be14bcc281d3703c7884c29510457f1253e1f915c16c8a2bff3ffc20454"
+  },
+  "group": 4085446856,
+  "archive_rows": [
+    2861122,
+    2861134,
+    2872449,
+    2872461,
+    2872460,
+    2872463
+  ],
+  "patterns": 15979,
+  "counts": {
+    "all": {
+      "groups": 139530,
+      "neutral_slots": 442715,
+      "bridges": 307890,
+      "direct_groups": 68137,
+      "direct_bridges": 76996,
+      "slots_distance_1": 146400,
+      "slots_distance_2": 220746,
+      "slots_distance_3": 75569
+    },
+    "closed_tree": {
+      "groups": 134809,
+      "neutral_slots": 426536,
+      "bridges": 291727,
+      "direct_groups": 64506,
+      "direct_bridges": 72936,
+      "slots_distance_1": 138555,
+      "slots_distance_2": 212897,
+      "slots_distance_3": 75084
+    },
+    "open_tree": {
+      "groups": 23,
+      "neutral_slots": 72,
+      "bridges": 49,
+      "direct_groups": 13,
+      "direct_bridges": 18,
+      "slots_distance_1": 31,
+      "slots_distance_2": 24,
+      "slots_distance_3": 17
+    },
+    "one_ring": {
+      "groups": 4691,
+      "neutral_slots": 16066,
+      "bridges": 16066,
+      "direct_groups": 3611,
+      "direct_bridges": 4029,
+      "slots_distance_1": 7790,
+      "slots_distance_2": 7808,
+      "slots_distance_3": 468
+    },
+    "two_rings": {
+      "groups": 7,
+      "neutral_slots": 41,
+      "bridges": 48,
+      "direct_groups": 7,
+      "direct_bridges": 13,
+      "slots_distance_1": 24,
+      "slots_distance_2": 17,
+      "slots_distance_3": 0
+    }
+  },
+  "fresh": {
+    "symmetric_one": {
+      "odd_45_at_release": 0.0,
+      "lower_4_at_3": 0.625736646235,
+      "field_24_at_3": -1.122790061294
+    },
+    "intact": {
+      "odd_45_at_release": 0.0,
+      "lower_4_at_3": 0.625736646235,
+      "field_24_at_3": -1.122790061294
+    },
+    "all": {
+      "odd_45_at_release": 0.0,
+      "lower_4_at_3": 0.625736646235,
+      "field_24_at_3": -1.122790061294
+    },
+    "sharp_4": {
+      "odd_45_at_release": 0.5,
+      "lower_4_at_3": 0.655018283582,
+      "field_24_at_3": -1.034945149253
+    }
+  }
+}

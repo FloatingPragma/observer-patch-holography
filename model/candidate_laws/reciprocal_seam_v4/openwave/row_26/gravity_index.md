@@ -2,6 +2,8 @@
 
 **There is no measured gravitational mass for any v4 entry.** The lookup reports a different quantity. If an isolated static source were centred at the listed home, how large could its exterior effect be before it contradicted the order of the records? The two tests below use different size assumptions. A ceiling measures the resolving power of a comparison. A higher ceiling gives no evidence that one excitation is heavier than another.
 
+**[Larger groups](collective_index.md)** have a separate lookup for all 885,430 member homes. Use [the combined query](group_return.md#reproduce) to see their clock limits alongside the energy needed to excite motion. The stricter [seven-station test](../row_27/shell_order.md) and [two extra reports](../row_27/shell_ray.md) illustrate how enlarging an observer set can disqualify a geometric interpretation.
+
 [Lookup and builder](gravity_index.py) · [All group counts and digests](gravity_index.json) · [Checks](test_gravity_index.py) · [Clock proof and a four-observer control](catalogue_clock.md) · [Loaded and empty apparatus](weigh.md)
 
 ## Which records were used?

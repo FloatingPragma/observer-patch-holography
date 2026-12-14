@@ -2,6 +2,10 @@
 
 14 December 2026 · [Rule](../SPEC.md) · [Local scorecard](../SCORECARD.md) · [OpenWave tests](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L114-L128) · [Assessment rules](../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#readings-routes-and-theorem-led-rows)
 
+**[Clock and volume test](row_26/lapse_volume.md).** A geometric area assignment now entails a quantitative prediction for the next clock under stated radial and exterior conditions. [Two tags](row_27/tag_intervals.md) and [six directions of transmission](row_27/reciprocity.md) exclude two proposed identifications. [Two extra home reports](row_27/shell_ray.md) also reject the exact spherical optical reading. Rows 26 and 27 remain Open.
+
+**[Linked groups](row_26/group_return.md)** have a bound on preparation energy above their own least mode. A [neutral substitution](row_26/neutral_control.md) survives this detector. The [selected split](row_13/paid_gap.md) and [delayed crossing](threshold_readout/first_open.md) also depend on the recorded alternatives. These results leave the particle grades unchanged.
+
 **[Catalogue clocks](row_26/gravity_index.md)** give conditional limits on mass length. [Occupancy](row_26/catalogue_volume.md) distinguishes an added neutral upper, and a [two-way response](row_27/catalogue_echo.md) changes strength with the gate. No test establishes that the upper caused an exterior pull or changed a light signal. Rows 26 and 27 remain Open.
 
 **[The first signal between three observers](row_26/prompt_balance.md)** supplies an entropy bound with one calibration. Its geometric reading would predict a longer return on one specified comparison. [Five counts on each trial](row_27/return_time.md) leave the physical delay unresolved. [Weighing an excitation against a blank](row_26/weigh.md) needs an independently established exterior. Rows 26 and 27 remain Open. The [cost of recording a split](row_13/modular_split.md) and [gain dependence on the detector](threshold_readout/modular_current.md) leave the particle assessments unchanged.

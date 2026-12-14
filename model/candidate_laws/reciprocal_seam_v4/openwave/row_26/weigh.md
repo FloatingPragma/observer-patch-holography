@@ -2,6 +2,8 @@
 
 **Only after establishing what the observers are enclosing.** A static exterior measures the total active mass length of a preparation. The difference between two preparations can include changes in the supports, internal motion, radiation and binding as well as the tested excitation.
 
+**[A second sufficient comparison](lapse_volume.md)** combines a calibrated volume excess with the ratio between two clocks and a radial null inequality. [The collective measurements](group_return.md) expose the need for a source control even where the relative price is tightly bounded.
+
 [The catalogue lookup](gravity_index.md) uses the actual central history. Under the stated assumptions it bounds the total mass length that could coexist with that history. The two synthetic loaded and blank measurements below test what a more complete survey could determine.
 
 [Calculator](weigh.py) · [Synthetic controls](weigh.json) · [Checks](test_weigh.py) · [Whole energy versus rest mass](../rest_reference/stress.md#from-a-whole-source-to-one-rest-mass)

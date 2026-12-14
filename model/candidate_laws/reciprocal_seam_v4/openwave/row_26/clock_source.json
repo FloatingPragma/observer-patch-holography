@@ -1,0 +1,55 @@
+{
+  "source": {
+    "release": "20261203-electric-seams-v1",
+    "seed": 2026120113,
+    "level": 1,
+    "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+    "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+    "enrolled": 105,
+    "central_gateways": [
+      16,
+      3,
+      4
+    ],
+    "home_loads_12_16_0": [
+      2,
+      1,
+      0
+    ],
+    "contacts": [
+      {
+        "edge": [
+          16,
+          12
+        ],
+        "priority": 6
+      },
+      {
+        "edge": [
+          0,
+          16
+        ],
+        "priority": 25
+      }
+    ]
+  },
+  "lapse_volume_sha256": "333f3cb650e98e2d3a8ff128e51cc48582cb80fc1fa6b289da794813eea6a455",
+  "assumed_clock_limit": "129/128",
+  "comparisons": {
+    "if_long_contrast_gives_area": {
+      "n": 25,
+      "volume_lower": 1.22895,
+      "volume_upper_if_envelope": 1.2001335605855827,
+      "required_sup_negative_radial_gt": 0.04449237387454581,
+      "required_sup_negative_boost_difference_gt": 0.13347712162363745
+    },
+    "if_only_ceiling_with_declared_reference_scale": {
+      "n": 50,
+      "volume_lower": 1.11968,
+      "volume_upper_if_envelope": 1.1139977023295757,
+      "required_sup_negative_radial_gt": 0.009921623067425169,
+      "required_sup_negative_boost_difference_gt": 0.029764869202275508
+    }
+  },
+  "measured_radial_contraction": null
+}

@@ -2,6 +2,16 @@
 
 **The first question is whether different observers can assemble one geometry from the reports they share.** A field comparison can help identify the source. Gravity is inferred from how the same observers compare clocks, distances, volumes, free releases and directions of light. Give each observer their own ordered history. On an overlap, match the events and require agreement after the stated change of coordinates and units. A shared history has branching causal order. It need not put all reports in one sequence.
 
+## What would make the same observers infer gravity?
+
+**[One volume excess would force a clock shift](row_26/lapse_volume.md)** under a radial inequality and a calibrated exterior. There is now a [finite proof](row_26/LapseVolume.lean) without a separately measured lower bound on the spacing of all interior shells. For the proposed boundary reading this predicts at least a 12% change from the centre to twice the radius. That number is conditional. The three holders have no independent volume calibration or identified outer station.
+
+**Two tests narrow that interpretation.** On the Level 1 follow-up, [two tags](row_27/tag_intervals.md) sent 128 counts apart arrive 128 counts apart. With matched proper ticks and one-bin accuracy this conflicts with the area interpretation for nonnegative enclosed mass and nonnegative radial Einstein contraction. The [reverse signals](row_27/reciprocity.md) independently exclude using the same beam-area interpretation for all six paths in that class. Allowing radial tension changes the inference. [Two directional readings](row_26/clock_source.md) would test whether the effective pressure is negative enough. Neither tag result measures a physical pressure.
+
+On Level 202 the [seven-clock bound](row_27/shell_order.md) allows both flat and curved examples. [Two further origin reports](row_27/shell_ray.md) exclude that static interpretation if each missing dependency means light could not arrive. Allowing one earlier optical arrival restores both examples. The distinction between an unreceived message and an impossible path matters for every gravity lookup below.
+
+**[Groups of linked repairs](row_26/collective_index.md)** now have separate comparisons at every member home. [Their collective return](row_26/group_return.md) changes on 103,742 closed trees. [The charge counts of individual repairs](row_26/member_correlation.md) reveal a correlation on another 30,500. [Removing all the neutral occupants](row_26/neutral_control.md) can leave these same prices unchanged.
+
 ## How heavy could a catalogue entry be?
 
 [Every catalogue address](row_26/gravity_index.md) now has a lookup for the measured central receipt and conditional limits for an isolated static source at that home. Of 11,435,610 footprints, 11,151,231 have dates usable with the exterior-neighbour assumption. [A four-observer control](row_26/catalogue_clock.md#how-close-a-nonzero-source-can-come) fits both zero mass and more than 99.6% of one ceiling. The clocks constrain possible interpretations without weighing a particle.

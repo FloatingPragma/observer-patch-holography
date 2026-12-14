@@ -2,6 +2,8 @@
 
 **One calibration makes the entropy bound hold for both neighbouring pairs and the whole supported register.** The receiver uses the reciprocal of a measured first-arrival contrast. This is an information measurement with a concrete test for a geometric interpretation. No measurement of a physical radius enters the calibration.
 
+**Follow-up.** [Reverse signals](../row_27/reciprocity.md) test the common beam interpretation directly. [Two continuing tags](../row_27/tag_intervals.md) and [a volume bound](lapse_volume.md) test the long contrast alone under additional clock and stress assumptions.
+
 [Calculation](prompt_balance.py) · [Predictions](prompt_balance.json) · [Checks](test_prompt_balance.py) · [Conditional curvature proof](finite_surplus.md)
 
 ## Fix the instrument before the trial

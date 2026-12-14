@@ -1,5 +1,7 @@
 # How much energy does each catalogue preparation put into motion?
 
+**[Collective returns](../row_26/group_return.md)** now bound the mean preparation energy above the least mode on a whole enrolled tree, including the bridges, from one repeated question. [Two-repair groups](../row_26/pair_return.md) use two terminal charge readings. [A neutral removal](../row_26/neutral_control.md) explains which stock changes these comparisons can miss.
+
 [Gravity lookup by the same address](../row_26/gravity_index.md) · [Occupancy against a blank](../row_26/catalogue_volume.md) · [Time a return](../row_27/catalogue_echo.md). The bounds on a hypothetical static exterior have separate assumptions from the energy comparisons below.
 
 Pick an entry in the [v4 catalogue](https://ldc.floatingpragma.ai/v4/catalogue.html#rest). The two homes can ask which one carries the charge or which one is occupied. Their reports select an experiment. The index predicts how far a sharp launch sits above its **own lowest mode** when the observers repeat that experiment in isolation. A mass measurement would need an independent rest reference.

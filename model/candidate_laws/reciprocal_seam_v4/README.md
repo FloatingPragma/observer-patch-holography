@@ -2,6 +2,8 @@
 
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
+**[What a group of repairs costs to prepare](openwave/row_26/group_return.md).** The first return gives a lower bound above the group’s own lowest mode. A [vacancy comparison](openwave/row_26/neutral_control.md) explains why the bound cannot weigh a neutral occupant. A [new volume and clock test](openwave/row_26/lapse_volume.md) predicts how a separate gravity measurement could distinguish the preparations once the region and source are calibrated.
+
 **[Three observers test a boundary measurement](openwave/row_26/prompt_balance.md).** A single calibration bounds the entropy of both neighbouring pairs and of the whole register on a prepared Level 1 path. [A reply reaches observer 12](openwave/row_27/return_time.md) at the same count with two different strengths. The physical area and propagation needed for gravity remain open.
 
 **[Gravity in a shared spacetime](openwave/GRAVITY.md)** begins with the records that different receivers can identify as the same event. Seven histories constrain relative timing. A [two-region comparison](openwave/row_26/volume_mass.md) would measure gravitational mass from independently reconstructed volumes under explicit exterior conditions. The Level 202 journals do not yet supply those volumes.
