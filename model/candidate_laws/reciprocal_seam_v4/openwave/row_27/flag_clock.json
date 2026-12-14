@@ -1,0 +1,241 @@
+{
+  "chart": {
+    "level": 4,
+    "manifest_sha256": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6",
+    "archive_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+    "holders": [
+      288,
+      291,
+      290,
+      481,
+      483,
+      480
+    ],
+    "priorities": [
+      22,
+      21,
+      24,
+      1,
+      2
+    ],
+    "bridges": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "field": [
+      1,
+      2,
+      3,
+      4,
+      -1
+    ],
+    "sum_squares": 85,
+    "positive": [
+      288,
+      290,
+      291,
+      480,
+      481,
+      483
+    ],
+    "negative": [
+      401,
+      494
+    ],
+    "release": "20261203-electric-seams-v1",
+    "seed": 2026120113,
+    "run_index_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a"
+  },
+  "step": "1/128",
+  "sectors": [
+    {
+      "thirds": 0,
+      "probability": "64/729",
+      "Q_reference": "4",
+      "Q_slope": "243/64",
+      "Q_at_positive_step": "33011/8192",
+      "local_flag_rate": "0",
+      "directed_crossing_per_sweep": "0"
+    },
+    {
+      "thirds": 1,
+      "probability": "64/243",
+      "Q_reference": "16/3",
+      "Q_slope": "0",
+      "Q_at_positive_step": "16/3",
+      "local_flag_rate": "1/6",
+      "directed_crossing_per_sweep": "1/12"
+    },
+    {
+      "thirds": 2,
+      "probability": "80/243",
+      "Q_reference": "88/15",
+      "Q_slope": "0",
+      "Q_at_positive_step": "88/15",
+      "local_flag_rate": "1/3",
+      "directed_crossing_per_sweep": "2/15"
+    },
+    {
+      "thirds": 3,
+      "probability": "160/729",
+      "Q_reference": "28/5",
+      "Q_slope": "0",
+      "Q_at_positive_step": "28/5",
+      "local_flag_rate": "1/2",
+      "directed_crossing_per_sweep": "3/20"
+    },
+    {
+      "thirds": 4,
+      "probability": "20/243",
+      "Q_reference": "68/15",
+      "Q_slope": "0",
+      "Q_at_positive_step": "68/15",
+      "local_flag_rate": "2/3",
+      "directed_crossing_per_sweep": "2/15"
+    },
+    {
+      "thirds": 5,
+      "probability": "4/243",
+      "Q_reference": "8/3",
+      "Q_slope": "0",
+      "Q_at_positive_step": "8/3",
+      "local_flag_rate": "5/6",
+      "directed_crossing_per_sweep": "1/12"
+    },
+    {
+      "thirds": 6,
+      "probability": "1/729",
+      "Q_reference": "0",
+      "Q_slope": "0",
+      "Q_at_positive_step": "0",
+      "local_flag_rate": "1",
+      "directed_crossing_per_sweep": "0"
+    }
+  ],
+  "sweeps_per_block": 64,
+  "sweeps_per_window": 320,
+  "missing_crossing": [
+    {
+      "sender": 288,
+      "receiver": 291,
+      "upper_per_count_1e9": [
+        14710584,
+        100958,
+        1523,
+        156494,
+        16986319
+      ]
+    },
+    {
+      "sender": 291,
+      "receiver": 290,
+      "upper_per_count_1e9": [
+        1900641,
+        2581,
+        117,
+        5099,
+        3075291
+      ]
+    },
+    {
+      "sender": 290,
+      "receiver": 481,
+      "upper_per_count_1e9": [
+        490029,
+        1921,
+        101,
+        1921,
+        490029
+      ]
+    },
+    {
+      "sender": 481,
+      "receiver": 483,
+      "upper_per_count_1e9": [
+        3075291,
+        5099,
+        117,
+        2581,
+        1900641
+      ]
+    },
+    {
+      "sender": 483,
+      "receiver": 480,
+      "upper_per_count_1e9": [
+        16986319,
+        156494,
+        1523,
+        100958,
+        14710584
+      ]
+    },
+    {
+      "sender": 291,
+      "receiver": 288,
+      "upper_per_count_1e9": [
+        16986319,
+        156494,
+        1523,
+        100958,
+        14710584
+      ]
+    },
+    {
+      "sender": 290,
+      "receiver": 291,
+      "upper_per_count_1e9": [
+        3075291,
+        5099,
+        117,
+        2581,
+        1900641
+      ]
+    },
+    {
+      "sender": 481,
+      "receiver": 290,
+      "upper_per_count_1e9": [
+        490029,
+        1921,
+        101,
+        1921,
+        490029
+      ]
+    },
+    {
+      "sender": 483,
+      "receiver": 481,
+      "upper_per_count_1e9": [
+        1900641,
+        2581,
+        117,
+        5099,
+        3075291
+      ]
+    },
+    {
+      "sender": 480,
+      "receiver": 483,
+      "upper_per_count_1e9": [
+        14710584,
+        100958,
+        1523,
+        156494,
+        16986319
+      ]
+    }
+  ],
+  "windows_start": [
+    0,
+    320,
+    1049215
+  ],
+  "min_separation": 1048576,
+  "conditional_failure_upper": "4259571/100000000000000",
+  "overall_success_lower": "8299999646455607/9112500000000000",
+  "adjacent_rate_ratio_upper": "1048577/1048575"
+}

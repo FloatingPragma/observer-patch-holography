@@ -1,0 +1,95 @@
+{
+  "pins": {
+    "receipts/level202-r13952/manifest.json": "da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07",
+    "receipts/level202-r13952/level202-central.json": "f2e8ed75e0f4d2d4a1f8f7c642e890257711da709d4f973a49dcca38e531a7b1",
+    "ranges.json": "a5e86b452c1ed78188ec8dc4837a34b5af91ecea6ae314af08c95a1dd912fe18",
+    "../row_27/common_time.json": "432046b324952599d4bc932f2933b2c35cccd850f77a92c2a7d1f57d586fd2ff",
+    "../row_27/score_clock_link.json": "83ea613f6795bac8dc9a4afe5cc9d3b484caf7cd947cab19ddab47e579226b21"
+  },
+  "offsets": [
+    1597151118,
+    1597151106,
+    1597151119,
+    1597151113,
+    1565594273,
+    1565594284,
+    1565594275
+  ],
+  "last_entries": [
+    13952,
+    13951,
+    13951,
+    13951,
+    10238,
+    10237,
+    10239
+  ],
+  "initial_reports": 284099809,
+  "observer_zero": {
+    "intervals": 13952,
+    "seconds": "7.5218678144E-40",
+    "standard_uncertainty": "8.37120E-45"
+  },
+  "common_inclusive": [
+    3729,
+    6510
+  ],
+  "common": {
+    "intervals": 2781,
+    "seconds": "1.4993057907E-40",
+    "standard_uncertainty": "1.66860E-45"
+  },
+  "all_peers": {
+    "period": {
+      "intervals": 7458,
+      "seconds": "4.0207920126E-40",
+      "standard_uncertainty": "4.47480E-45"
+    },
+    "latest_start": 6494,
+    "rounds": 1,
+    "bottleneck_offset": 1565594275,
+    "bottleneck_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357517066915",
+    "relay_first": [
+      1,
+      1,
+      1,
+      3728,
+      3727,
+      3729
+    ],
+    "relay_last": [
+      13951,
+      13951,
+      13951,
+      10224,
+      10225,
+      10223
+    ],
+    "extra_for_two": [
+      964,
+      0,
+      0,
+      0,
+      948,
+      948,
+      948
+    ]
+  },
+  "subset_counts": {
+    "1": 56,
+    "6976": 7
+  },
+  "largest_repeatable": [
+    [
+      1597151118,
+      1597151106,
+      1597151119,
+      1597151113
+    ]
+  ],
+  "clock_test": {
+    "intervals": 2097152,
+    "seconds": "1.1306264428544E-37",
+    "standard_uncertainty": "1.25829120E-42"
+  }
+}
