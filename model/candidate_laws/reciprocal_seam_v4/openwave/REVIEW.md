@@ -4,6 +4,8 @@
 
 **OW-26 and OW-27 remain Open.** [Two dark probes](row_26/end_dark.md) fix a conditional inverse-square interval for a stationary marker contrast. [One independent mass bound](row_26/outer_mass.md) would test a different exterior. The [signal-volume control](row_26/gain_stress.md) blocks a direct identification with the spatial volume. [Relay phase and gain](row_27/relay_phase.md) separate clock and source questions.
 
+[Observer 288](row_26/six_radii.md) now distinguishes three independent source responses. A [fourth sender](row_26/fourth_signal.md) separates the central response from a four-colour correlation that all local triples miss. The area ratios at fixed proper volume are predictions. [Six-holder optical checks](row_27/six_beams.md) exclude using the first strengths directly as areas on the specified ray.
+
 [Five colour comparisons](row_26/return_cost.md) constrain the action of a closed positive evolution. [Two stops](row_26/mask_cost.md) sharpen the bound. The [trace calibration](row_26/trace_ruler.md) fails the one-register exterior test under its own assumptions. [Crossed echoes](row_27/crossed_echo.md) cancel fixed station delays but [unmeasured storage](row_27/port_range.md) prevents an absolute calibration. [One marked survey](row_26/marked_volume.md) works at the centre and [fails across three radii](row_26/marked_rings.md) if one fractional area is reused. The [gravity assessment](GRAVITY.md) separates the two independent source tests.
 
 **OW-13 remains Partial.** A [five-guide comparison](row_13/split_meter.md) transfers both action and duration from prepared donors. Three exchange signs distinguish it from a random swap with the same sharp layouts. The cost of preparing the donors and the work for escape remain open.

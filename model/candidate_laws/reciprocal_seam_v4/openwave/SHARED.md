@@ -2,6 +2,8 @@
 
 14 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
 
+**Can the measurements separate three scales?** [Three senders](row_26/six_radii.md) distinguish three stationary changes on the six-holder marker preparation. An [exact ambiguity](row_26/fourth_signal.md) survives all three readings once more general correlations are allowed. A fourth sender resolves it for the enlarged class in the experiment. The [beam comparison](row_27/six_beams.md) still needs independent spatial records before these signals can support a gravitational claim.
+
 **Which measurements can carry a common energy scale?** On the five-holder guide, [six launches](row_26/folded_action.md) force the relative weights of a conserved derivative in the stated order. The [two-stop match records](row_26/mask_cost.md) constrain a positive phase cost. [A separate trace test](row_26/trace_ruler.md) disagrees with the proposed single-register exterior bound. On two mobile groups a [comparison with four donors](row_13/split_meter.md) lets observers balance active action and conserved duration separately. The preparations supply the donors. These tests distinguish conserved readings from a calibrated gravitational source.
 
 **Can observers locate the change without choosing an interpolation?** [Two zero measurements](row_26/end_dark.md) determine a region with zero change on every positive common subdivision under the stated assumptions. [A marked contact](row_26/odd_marks.md) supplies a sign check and the [current comparison](row_26/source_ward.md) tests a proposed energy assignment. [Physical area and volume](row_26/gain_stress.md) still need a separate survey.

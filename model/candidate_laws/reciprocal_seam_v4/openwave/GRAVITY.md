@@ -4,6 +4,14 @@
 
 **The observer measurement and objective reality are two different claims.** The [field probes at 73](row_27/marked_clock.md) resolve both the direction of arrival and the launch correlation. The observers can agree on those events. A gravitational claim concerns the geometry they reconstruct together. The same source must predict a free release, a clock interval and a bearing there.
 
+## Can observers distinguish three scales independently?
+
+**Three source changes are distinguishable.** Let 288 join the earlier five holders on the same Level 4 wiring. In the [six-holder experiment](row_26/six_radii.md), every holder reports the same distribution of its own colour at every undisturbed stop across the preparations. Yet changing a pair correlation changes only the outer, middle or central contact reading. Observer 288 recovers all three from signals sent by 290, 481 and 483.
+
+**A fourth signal tests a real ambiguity.** Four-colour correlations [imitate the central change exactly](row_26/fourth_signal.md) on all three incoming frequencies while leaving every local triple unchanged. Adding the signal from 480 recovers the correct reading throughout the stated enlarged preparation class. This comparison uses the known contact procedure. It gives no independent measure of metres or proper volume.
+
+**The geometry must pass a different test.** Under the proper-ball assumptions, the central intervention predicts fractional area changes at fixed volume in the ratio **1 to 5/8 to 35/81**. The mass response would be 4 in the calibrated shell units from radius L to 3L. On that exterior 291 and 288 could compare clocks and a light bearing. Directly using the colour signal strengths as optical areas [fails a four-station identity](row_27/six_beams.md), even after separate fixed efficiency corrections. A separate comparison of areas on those same preparations remains necessary. This is a test of the physical premises, with no requirement to detect an extremely small pull directly.
+
 ## How close is the Newton test?
 
 **The inverse-square shape now has a conditional proof on a specified interval.** Put one distinguishable colour among five holders and compare two stationary preparations. [Two zero receiver readings](row_26/end_dark.md) force every positive subdivision of the measured moments to have zero source change between radii L and 2L, under a common radial calibration. The enclosed change is then 9.6 in survey units. The [radial balance](row_27/equal_shells.md) gives an inward acceleration slope proportional to 1/r² there. A [three-count echo](row_27/relay_phase.md) measures the same source combination through transmission strength. Its phase alone fails as a clock comparison.
@@ -19,7 +27,7 @@ Two proposed ways to give these records physical units run into trouble. Keep th
 
 The cap is one sufficient way to infer a vacuum exterior. It is no premise of the separate two-zero argument above. Neither discrepancy establishes zero gravity. [Repeating contact reports](row_26/ticket_copies.md) can add apparatus entropy, so the entropy normalization needs an independent justification.
 
-**The next comparison must distinguish spatial scales.** A [colour measurement by 291](row_26/marked_volume.md) brings six transmissions into exact agreement with the central source slope at fixed signal volume. The same measurement also disturbs the next contact. In a [three-radius test](row_26/marked_rings.md) the inner and outer entropy derivatives have opposite signs. One fractional area change cannot serve all three. A decisive test needs radius-specific area and volume responses from a separate survey on the same material, with the disturbance and the matter stress accounted for.
+**Why a single survey was insufficient.** A [colour measurement by 291](row_26/marked_volume.md) brings six transmissions into exact agreement with the central source slope at fixed signal volume. The same measurement also disturbs the next contact. In a [three-radius test](row_26/marked_rings.md) the inner and outer entropy derivatives have opposite signs. One fractional area change cannot serve all three. A decisive test needs radius-specific area and volume responses from a separate survey on the same material, with the disturbance and the matter stress accounted for.
 
 | Route | What observers have established | Condition for a gravitational inference |
 |---|---|---|
