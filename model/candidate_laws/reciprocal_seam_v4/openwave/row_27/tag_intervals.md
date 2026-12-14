@@ -6,6 +6,8 @@ It survives retaining every first outcome and continuing the disturbed
 path. With a second send at 128, first detection is at 131. These are
 statistical comparisons across copies. A hit by itself cannot identify a tag.
 
+**[The longer trial](long_tags.md)** keeps the first measurement and checks the return of a second tag up to 1,048,576 counts later on a 1% mixture.
+
 [Protocol](tag_intervals.py) · [Joint frequencies](tag_intervals.json) · [Independent checks](test_tag_intervals.py)
 
 ## Two records per trial

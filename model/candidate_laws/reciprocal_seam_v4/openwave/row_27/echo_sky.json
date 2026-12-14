@@ -1,0 +1,108 @@
+{
+  "source": {
+    "release": "20261203-electric-seams-v1",
+    "level": 3,
+    "seed": 2026120113,
+    "manifest_sha256": "3d219cfc680b34b9ac5a66d3b6e870b5d0a23f1e7370322791dee0dac3801135",
+    "archive_sha256": "61bfc1810eefd91ab2fdd49aaba7e90a5ba15c5ad3598ba4e42c86052848d130",
+    "electric_sha256": "232b8adbd9b1aac8d497e4462799ffc944527d787fea9af06c4c81ad02ed8dcb",
+    "owners": 1278,
+    "seams": 1671,
+    "faces": 395,
+    "bridges": 76,
+    "link": [
+      84,
+      87
+    ],
+    "seam": 123,
+    "priority": 31,
+    "sides": [
+      [
+        40,
+        1
+      ],
+      [
+        41,
+        -1
+      ]
+    ],
+    "colours": [
+      116,
+      344,
+      119
+    ],
+    "paths": [
+      [
+        116,
+        84
+      ],
+      [
+        344,
+        84
+      ],
+      [
+        119,
+        116,
+        84
+      ]
+    ],
+    "link_mean": -0.598089964609,
+    "square": 4.303371918968
+  },
+  "triangle_echo_sha256": "3a9d1b7c7f57225e7a91c6895bc7afdf36f92c7463d6a75483bf91e1267783b6",
+  "aperture": [
+    126,
+    127,
+    128
+  ],
+  "targets": [
+    39,
+    40,
+    41
+  ],
+  "round_trip_counts": [
+    2,
+    4,
+    2
+  ],
+  "detector_degrees": [
+    30.0,
+    30.0,
+    60.0
+  ],
+  "sites": {
+    "centroid": {
+      "degrees": [
+        31.328152,
+        12.706544,
+        44.034696
+      ],
+      "distances": [
+        0.266970824,
+        0.38493286,
+        0.243404226
+      ],
+      "one_way_scale_bracket": [
+        3.8967835,
+        3.7457277
+      ]
+    },
+    "send": {
+      "degrees": [
+        32.365636,
+        22.243164,
+        54.6088
+      ],
+      "distances": [
+        0.186938405,
+        0.340403065,
+        0.224777005
+      ],
+      "one_way_scale_bracket": [
+        4.4065408,
+        4.4488536
+      ]
+    }
+  },
+  "least_cubic": 0.0002200704
+}

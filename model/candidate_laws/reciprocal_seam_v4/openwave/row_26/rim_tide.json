@@ -1,0 +1,91 @@
+{
+  "source": {
+    "release": "20261203-electric-seams-v1",
+    "seed": 2026120113,
+    "level": 1,
+    "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+    "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+    "enrolled": 105,
+    "central_gateways": [
+      16,
+      3,
+      4
+    ],
+    "home_loads_12_16_0": [
+      2,
+      1,
+      0
+    ],
+    "contacts": [
+      {
+        "edge": [
+          16,
+          12
+        ],
+        "priority": 6
+      },
+      {
+        "edge": [
+          0,
+          16
+        ],
+        "priority": 25
+      }
+    ]
+  },
+  "inputs": {
+    "flat_strength.json": "a680e0c922a076cbcd87a5264934f97b13046ad49c9c6f0a911d5a23104162d7",
+    "long_tags.json": "2d30ab474cc03417ca422ab996366b8cc5c2929bff842403311004885ae042cc"
+  },
+  "fraction": 0.01,
+  "conditional_GM_over_R": [
+    0.006508559105447033,
+    0.01706677247317386
+  ],
+  "profiles": [
+    null,
+    {
+      "send_interval": 16384,
+      "allowed_delay_change": 0.0,
+      "proper_depth_over_R": 0.018754206637221424,
+      "required_radial_tide_times_R2": 0.3470452912963811,
+      "vacuum_tide_magnitude_at_rim_upper": 0.03413354494634772,
+      "required_tide_over_exterior": 10.167279485382455,
+      "required_density_over_radial_mean_if_dominant": 1.6945465808970757
+    },
+    {
+      "send_interval": 1048576,
+      "allowed_delay_change": 0.0,
+      "proper_depth_over_R": 0.00029305208463553277,
+      "required_radial_tide_times_R2": 22.209564260707072,
+      "vacuum_tide_magnitude_at_rim_upper": 0.03413354494634772,
+      "required_tide_over_exterior": 650.6667940765259,
+      "required_density_over_radial_mean_if_dominant": 108.44446567942099
+    }
+  ],
+  "one_extra_tick": {
+    "send_interval": 1048576,
+    "allowed_delay_change": 1,
+    "proper_depth_over_R": 0.0005861036103196386,
+    "required_radial_tide_times_R2": 11.104792720688943,
+    "vacuum_tide_magnitude_at_rim_upper": 0.03413354494634772,
+    "required_tide_over_exterior": 325.3337073000721,
+    "required_density_over_radial_mean_if_dominant": 54.22228455001201
+  },
+  "synthetic": {
+    "rim_y": 0.9902175311724218,
+    "mixture": 0.06515135010129784,
+    "power": 262144,
+    "z": 1.0000000378719693,
+    "one_way_bounds": [
+      1.4479953636070009,
+      1.4623003257991243
+    ],
+    "dimensionless_rim_tide": 2551.8617465132893,
+    "GM_over_R": 0.009734620479396883,
+    "proper_energy_integral": 0.009784747433321805,
+    "flat_one_way": 1.4490840024406182
+  },
+  "measured_tide": null,
+  "measured_density": null
+}

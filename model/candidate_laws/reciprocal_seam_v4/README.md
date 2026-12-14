@@ -2,6 +2,8 @@
 
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
+**[One source for the pull, time and direction tests](openwave/GRAVITY.md#can-the-same-source-account-for-both-gravity-readings).** The Level 1 tags arrive a million counts apart. With the proposed energy and clock interpretation this rules out an ordinary smooth static source under the stated density and pressure bounds. On Level 3, an observer measures a four-count echo and a local direction. A separate sky calibration disagrees with that direction. Both gravity rows remain open.
+
 **[Can one weigh a repair from the time a reply takes?](openwave/row_26/echo_energy.md)** A reply reaches observer 12 on the fifth count. Waiting for a relay can account for enough of that time to change the gravity test. Two measured bearings on a calibrated path could bound the energy. The [local comparison](openwave/row_26/modular_current.md) also distinguishes the two visits even when the mean over complete sweeps vanishes.
 
 **[The same duration readings can hide opposite active energy transfers](openwave/row_13/steer_gap.md)** on prepared stationary lines. A [third charge](openwave/threshold_readout/third_route.md) reveals a closer transition. A [closed comparison](openwave/threshold_readout/closed_route.md) detects the interaction sign even when the three charge probabilities cannot.

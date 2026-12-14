@@ -2,6 +2,16 @@
 
 **The first question is whether different observers can assemble one geometry from the reports they share.** A field comparison can help identify the source. Gravity is inferred from how the same observers compare clocks, distances, volumes, free releases and directions of light. Give each observer their own ordered history. On an overlap, match the events and require agreement after the stated change of coordinates and units. A shared history has branching causal order. It need not put all reports in one sequence.
 
+## Can the same source account for both gravity readings?
+
+**OW-26 and OW-27 remain open.** The [one-percent trial](row_26/flat_strength.md) starts with one measured action change and predicts an inverse-square release acceleration, a clock ratio and a bend at the same strength, conditional on the area, clock and static geometry assumptions. Two [area prescriptions](row_26/product_zero.md) pass the entropy test but imply different strengths. An independent flat radius ratio of 1.10 would test normalized signal contrasts .17269 against .15040. The test needs to measure the two radii independently of that signal.
+
+**[A million counts](row_27/long_tags.md)** put pressure on the reciprocal prescription. The emission and reception intervals agree exactly in record counts. With equal proper units and fixed response lag, that leaves less than .954 parts per million for a centre-to-rim clock difference. [A smooth static source](row_26/rim_tide.md) with nonincreasing density and principal pressures no larger than the energy density cannot also supply the proposed pull. A static example with concentrated tidal curvature still fits. The conclusion tests the calibration assumptions together.
+
+**[An echo with a direction](row_27/triangle_echo.md)** at observer 346 in the separate Level 3 field trial arrives four counts after launch. Three local responses put it at 30° to each reference. The [independent sky](row_27/echo_sky.md) and the [later return](row_27/late_face.md) fail to identify that reading with direct optical travel on the proposed chart. Two [local modular frequencies](row_27/echo_clocks.md) also fail a common clock test. [Two changes to the field](row_26/flux_pair.md) can have identical readings on individual contacts at launch, yet one later comparison resolves a difference in the regional entropy response. Neither has constant energy in that region through the return.
+
+A viable test must place the **independently priced source and the calibrated signal on the same comparison**. The Level 3 pulse cannot supply a missing light measurement on the Level 1 colour path.
+
 ## What would make the same observers infer gravity?
 
 **[How to test the proposed energy with a direction of light](row_26/echo_energy.md).** If the matched flat reply contains at most two counts of delay, the proposed area and duration readings predict that a direct ray launched at sine .8 cannot reach twice the rim radius. An arrival would be decisive. The bound is conditional. We have neither a calibrated launch angle nor a verified path. A [two-contact comparison](row_26/modular_current.md) detects alternating responses on the same preparation. It does not calibrate a radial pressure.
