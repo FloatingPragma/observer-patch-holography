@@ -27,6 +27,11 @@ two arrival tests agree on a phase gap of .0250086. The work difference
 is .0196410. The comparison rules out treating this phase gap as the
 energy paid by the holders.
 
+With the same path and every contact [held active](PASSIVE.md), two
+moving splittings predict a mean work difference of 1/36 to within
+.000008. The first stationary promotion costs .4857242. An exact
+width bound separates the mean from a sharp rest reading.
+
 ## What do the holders compare?
 
 A comprises holders 0 through 4 and B comprises 5 through 9. They count
@@ -143,5 +148,6 @@ calculation of the store transition.
     m=model.candidate_laws.reciprocal_seam_v4.research.filled_arms
     python -B -W error -m "$m"
     python -B -W error -m "$m.screen"
+    python -B -W error -m "$m.passive"
     python -B -W error -m pytest -q -p no:cacheprovider -o consider_namespace_packages=true --pyargs "$m"
     lean -DwarningAsError=true model/candidate_laws/reciprocal_seam_v4/research/filled_arms/Reading.lean

@@ -2,6 +2,11 @@
 
 **[Reciprocal Seam (v3)](../../reciprocal_seam/README.md) is the active reference. [Reciprocal Seam v4](../README.md) is the lead research candidate.** Each experiment below names its own preparation and operation. The [registered v4 exchange](../SPEC.md) and reference data are unchanged.
 
+**[Can a fixed release separate bulk and end prices?](filled_arms/PASSIVE.md)**
+Two splittings predict the work of two stationary promotions and
+the mean cost of a reflected signal. On ten holders the latter is
+too broad to identify a sharp rest energy.
+
 **[Does a phase gap measure work on the disjoint schedule?](filled_arms/CLOCK.md)**
 Five independent tracks give a gap of .0250086 from two arrival tests.
 The first two live work comparisons give .0196410. A

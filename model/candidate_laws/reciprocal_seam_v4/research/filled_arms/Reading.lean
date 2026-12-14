@@ -63,4 +63,25 @@ theorem weak_arrival (p b c x y z r : F)
   rw [plus, minus, bright, dark]
   constructor <;> grind
 
+/-- The two-step transfer applied to equal ghost and end values. -/
+theorem end_factor (d g x : F) :
+    ((-d-x)*((d-x)-g) - g^2) - g*((d-x)-g) = (x+g)^2-(g^2+d^2) := by
+  grind
+
+/-- Cayley-Hamilton at determinant one, with a left and right boundary. -/
+theorem boundary_step (a b c d u v : F) (unit : a*d-b*c = 1) :
+    let x := a*u+b*v
+    let y := c*u+d*v
+    (a*x+b*y)-(c*x+d*y) = (a+d)*(x-y)-(u-v) := by
+  have hu : (a*d-b*c)*u = u := by rw [unit, Semiring.one_mul]
+  have hv : (a*d-b*c)*v = v := by rw [unit, Semiring.one_mul]
+  grind
+
+/-- Two moving squared half-splittings determine the passive intercept. -/
+theorem passive_intercept (x y u v d g : F) (one : u^2 = d^2+x*g^2)
+    (two : v^2 = d^2+y*g^2) :
+    u^2-v^2 = (x-y)*g^2 ∧ x*v^2-y*u^2 = (x-y)*d^2 := by
+  rw [one, two]
+  constructor <;> grind
+
 end ReciprocalSeam.FilledArms
