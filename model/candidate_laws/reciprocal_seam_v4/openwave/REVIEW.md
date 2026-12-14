@@ -4,6 +4,8 @@
 
 **OW-26 and OW-27 remain open.** A [conditional release, clock and bearing bound](row_26/local_pull.md) uses one proper-length survey. A [matched control](row_26/same_interior.md) keeps every interior observation but gives no far pull. The [phase and direction comparison](row_27/marked_clock.md) measures a response to changing the propagation rule. Changing the source alone leaves these channels fixed.
 
+**Two clock controls.** [Different tick units](row_27/paired_lapse.md) can cancel in a comparison across preparations, while [allowing messages to wait](row_27/positive_order.md) keeps both flat and positive-mass geometries compatible with the seven Level 202 histories.
+
 **[What was tested](SHARED.md#what-does-each-test-establish).** Changing the launch correlation at fixed mean field energy tests an [entropy ceiling](row_26/two_ceilings.md). The shared [arrival marks](row_27/direct_marks.md) constrain propagation and [expansion](row_28/near_limit.md), with routing still possible. The [return comparison](row_13/low_return.md) bounds disturbance on both prepared lines. The [charge control](threshold_readout/fork_mixture.md) resolves a false change in transmission.
 
 **[Four radar clocks](row_27/four_clocks.md)** exclude interpreting every measured bin as a direct flat flight with fixed endpoint delays. A sampled reflection still fits on a flat square. On the separate Level 1 trial [three signal readings](row_26/area_ratio.md) would separate the proposed area rules with a calibrated radius measurement. Neither OW-26 nor OW-27 has a source and a physical geometry established together.

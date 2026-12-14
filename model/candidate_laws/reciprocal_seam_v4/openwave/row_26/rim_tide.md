@@ -2,6 +2,8 @@
 
 **A smooth static ball with outward-decreasing density and each principal pressure bounded above by the density fails the joint test below.** The long signal fixes the possible lapse change to less than one part per million, while the proposed strength requires a positive acceleration at the rim. Accommodating both demands a very sharp change in the acceleration just inside the rim. A smooth example shows how a finite timing experiment can still miss it.
 
+[Two preparations at a longer separation](../row_27/paired_lapse.md) test the thin layer below even when the observers keep different units. The result relies on an unchanged unit ratio across preparations.
+
 [Calculation](rim_tide.py) · [Bounds and control](rim_tide.json) · [Checks](test_rim_tide.py) · [Scalar inequalities in Lean](RimTide.lean)
 
 ## The joint hypotheses

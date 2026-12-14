@@ -2,6 +2,8 @@
 
 **The seven journals constrain optical timing much more tightly than they constrain proper time.** On one static interpretation, observer 0 assigns B a mean of 1 ± .000098 central ticks per entry. The [shared time coordinate](common_time.md) uses c6 ticks. Taking them as equal local proper durations fixes q = 1 by declaration and leaves a finite interval for the lapse.
 
+[A weaker set of assumptions](positive_order.md) uses only the dependencies observers have. It permits arbitrary nonnegative waiting and supplies controls for all seven histories.
+
 [Seven histories](../slice202/ranges.md) · [Thresholds and limits](threshold_clock.json) · [Exact calculation](threshold_clock.py) · [Tests](test_threshold_clock.py) · [A static horizon comparison](../row_28/optical_patch.md)
 
 See the [flat and curved controls](resolution.md) for a direct test of which timing shifts would change this order.

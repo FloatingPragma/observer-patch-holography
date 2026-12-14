@@ -6,6 +6,8 @@
 
 **The shortest conditional route to OW-26 and OW-27.** A [radial length and two integrated curvature bounds](row_26/local_pull.md) would force pointwise inward acceleration within .737% of GM/r², a clock ratio above 1.00217 and a bend above .00201 radians on the stated example. [One echo](row_26/one_echo.md) can replace some assumptions for a weaker conclusion about average releases. [The finite proof](row_26/rigidity.md) covers sampled stations. [A control with identical interior](row_26/same_interior.md) loses the pull farther out. These geometric records and the independent normalization of the source remain open. Neither row is demonstrated.
 
+**Two clock comparisons test the interpretation.** [A pair of tags](row_27/paired_lapse.md) separated by 536,870,912 counts on the Level 1 path tests a change in lapse without equating the two observers’ clock units. It excludes one narrow static profile under the latency and calibration assumptions. In the independent [seven Level 202 histories](row_27/positive_order.md), even allowing arbitrary message waits, two neighbouring clocks must agree within .02% under the stationary calibration. Both zero mass and a positive mass near the conditional ceiling fit those dependencies.
+
 ## When is the shared history enough?
 
 **The consensus history is already shared. The gravity test asks which predictions are fixed by it.** It suffices to prove that all admissible reconstructions give the required readings within the stated uncertainty. There is no need to select a unique global metric. For example, the [seven-clock order](row_27/resolution.md) is compatible with different predictions for falling probes. Other comparisons can narrow the set.

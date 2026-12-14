@@ -2,6 +2,8 @@
 
 **Yes on the continuing three-holder comparison.** When 0 sends at counts 0 and 1,048,576, observer 12 first detects the two tags at counts 3 and 1,048,579. Their separation is unchanged. The second match rate oscillates. The test supplies the record horizon and does not establish a natural lifetime for the path.
 
+[The two-preparation comparison](paired_lapse.md) advances both trials to a separation of 2²⁹ counts and cancels a fixed difference of tick units.
+
 [Probabilities](long_tags.json) · [Integer calculation](long_tags.py) · [Native cross-check](test_long_tags.py) · [Clock assumptions](tag_intervals.md#what-bounds-a-clock-ratio)
 
 ## Record both results
