@@ -1,5 +1,10 @@
 # Row 02 · What could an observer use as a rest energy?
 
+**[Do the received labels give the electron sign?](charged_pair/return_sign.md)**
+After flight between Level 202 observers, a two-charge return
+has a negative sign with the original reference. Substituting
+a vacancy reverses it. The weak centre also changes the return.
+
 **[What changes from Level 4 to Level 202?](charged_pair/level_202.md)**
 On a replica of a recorded strict opening, observers reproduce
 352 probabilities with the same preparation. A changed guide

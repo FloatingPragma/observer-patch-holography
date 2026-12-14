@@ -56,9 +56,9 @@ def wiring(mounted=False):
                 opening=opening, layers=layers), tree
 
 
-def prepare(tree, fields, opening):
+def prepare(tree, fields, opening, *, reserved=()):
     """Correct both charge branches to a lower at PATH[1]. Pay the reference link once."""
-    colours = [b for _, b in tree if b not in (*PATH, REF)][:6]
+    colours = [b for _, b in tree if b not in (*PATH, REF, *reserved)][:6]
     held = {b: 1+i % 3 for i, b in enumerate(colours)}
     labels = dict.fromkeys(PATH, 0)
     labels.update({PATH[0]: 5, PATH[1]: 5, REF: 4})
@@ -112,7 +112,7 @@ def kick(s, start, n):
     return np.exp(-1j*max(1, abs(n))*cost[start])
 
 
-def release(s, layers, row, *, echo=False):
+def release(s, layers, row, *, echo=False, on_hit=None):
     """Restrict the actual tree to one parked lower and a mobile charge and upper."""
     labels = np.array(s.words)[:, [s.owners.index(a) for a in (*PATH, REF)]]
     ix = np.flatnonzero((labels[:, 0] == 5) & (labels[:, 1] == 0) & (labels[:, -1] != 5))
@@ -166,6 +166,9 @@ def release(s, layers, row, *, echo=False):
         rho = sweep @ rho @ sweep.conj().T
         if stop in companion.STOPS:
             records.append([np.trace(x @ rho @ x.conj().T).real for x in detectors])
+            if on_hit is not None:
+                # On separate copies continue after the charge line, before the sign.
+                on_hit(stop, ix[pos == 6+side], h @ rho @ h.conj().T)
 
     u = sweep[np.ix_(bare, bare)]
     starts = push.launch(hold[np.ix_(bare[:2], bare[:2])])
