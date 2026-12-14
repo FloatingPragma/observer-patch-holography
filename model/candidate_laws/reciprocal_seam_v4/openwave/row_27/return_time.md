@@ -2,6 +2,8 @@
 
 **Observer 12 detects the first reply at count five on both preparations.** The reply strength changes. Giving 0 an entire sweep before answering moves the first signal to count seven. Waiting just one visit leaves the arrival unchanged. This is a test of the actual comparison schedule on two contacts between three observers.
 
+**[How much of that interval could be travel?](../row_26/echo_energy.md)** The duration action and the boundary hypothesis give two upper bounds. A sampled relay can reproduce every timing bin even on a curved control.
+
 [Recorded probabilities](return_time.json) · [Simulation](return_time.py) · [Integer trace checks](test_return_time.py) · [Conditional radius prediction](../row_26/prompt_balance.md#one-held-test-with-a-ruler-or-clock)
 
 ## What 12, 16 and 0 do

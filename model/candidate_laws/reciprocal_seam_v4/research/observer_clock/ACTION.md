@@ -1,5 +1,9 @@
 # What action follows from the source?
 
+**[A closed charge comparison](../../openwave/threshold_readout/closed_route.md)** isolates the sign of the end exchange across three charges when the two schedules share a calibrated phase reference. The [new transition](../../openwave/threshold_readout/third_route.md) shifts with the companion. A [local sign on two prepared guides](../../openwave/row_13/steer_gap.md) distinguishes transfers hidden from every function of the stationary sweep on the selected inputs.
+
+**[A test of the action as proper source energy](../../openwave/row_26/echo_energy.md)** yields a bound on flight time without an assumed radius. A return delay can conceal the effect. The optical transfer and directional geometry remain hypotheses.
+
 **[One stationary optical survey](../../openwave/row_26/volume_mass.md)** gives a finite boundary comparison and an inferred mass under a specified vacuum equation. Its physical optical weights and volumes remain open. The [projected joint action](../../openwave/joint_field/fixed.md) is a separate fixed-contact hypothesis with an exact energy balance.
 
 **[The two-channel inverse action](../../openwave/threshold_readout/charged_ports.md)** has a measurable direction at two charged transitions. On live faces, [a bound on split actions](../../openwave/joint_field/split_price.md) constrains which extensions can keep the exact magnetic step and a conserved field price.

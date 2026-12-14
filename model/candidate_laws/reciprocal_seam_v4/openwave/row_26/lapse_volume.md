@@ -2,6 +2,8 @@
 
 **One measurement can replace an assumed lower limit on every interior radial spacing.** If observers establish a proper volume excess and a bound on their centre-to-rim clock ratio, a radial null inequality gives a lower bound on exterior mass length. Even without that clock measurement, a calibrated vacuum annulus would force a single centre-to-outer clock shift. The v4 tag experiment tests one proposed identification of the inputs.
 
+**[Add the energy and a timed reply](echo_energy.md)** to test the same interpretation with a held light direction. [Comparing the two visits](modular_current.md) identifies a local response that averages away.
+
 [Calculation](lapse_volume.py) · [Numbers and input hashes](lapse_volume.json) · [Finite proof in Lean](LapseVolume.lean) · [Checks](test_lapse_volume.py) · [Two sends](../row_27/tag_intervals.md)
 
 ## What the finite implication needs

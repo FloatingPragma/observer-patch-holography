@@ -2,6 +2,10 @@
 
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
+**[Can one weigh a repair from the time a reply takes?](openwave/row_26/echo_energy.md)** A reply reaches observer 12 on the fifth count. Waiting for a relay can account for enough of that time to change the gravity test. Two measured bearings on a calibrated path could bound the energy. The [local comparison](openwave/row_26/modular_current.md) also distinguishes the two visits even when the mean over complete sweeps vanishes.
+
+**[The same duration readings can hide opposite active energy transfers](openwave/row_13/steer_gap.md)** on prepared stationary lines. A [third charge](openwave/threshold_readout/third_route.md) reveals a closer transition. A [closed comparison](openwave/threshold_readout/closed_route.md) detects the interaction sign even when the three charge probabilities cannot.
+
 **[What a group of repairs costs to prepare](openwave/row_26/group_return.md).** The first return gives a lower bound above the group’s own lowest mode. A [vacancy comparison](openwave/row_26/neutral_control.md) explains why the bound cannot weigh a neutral occupant. A [new volume and clock test](openwave/row_26/lapse_volume.md) predicts how a separate gravity measurement could distinguish the preparations once the region and source are calibrated.
 
 **[Three observers test a boundary measurement](openwave/row_26/prompt_balance.md).** A single calibration bounds the entropy of both neighbouring pairs and of the whole register on a prepared Level 1 path. [A reply reaches observer 12](openwave/row_27/return_time.md) at the same count with two different strengths. The physical area and propagation needed for gravity remain open.

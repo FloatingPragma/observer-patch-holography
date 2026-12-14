@@ -2,6 +2,8 @@
 
 **No, if the missing dependencies are exact optical misses.** Two recorded home events force bearings incompatible with the [seven-clock shell comparison](shell_order.md), including its flat control. Allow **one** additional accessible event and both flat and positive-mass examples work. The obstruction concerns the conversion of records to light paths. It neither measures nor excludes gravity.
 
+**[Testing station delays](service_time.md)** allows separate waits before each dispatch. A fifth home tests the particular chart that passes the first four reports.
+
 [Bounds](shell_ray.py) · [Records](shell_ray.json) · [Independent geodesic and timing checks](test_shell_ray.py) · [Earlier expanding](../row_28/expansion.md) and [de Sitter](../row_28/optical_patch.md) tests
 
 ## Keep the clocks, add the reports
