@@ -13,6 +13,11 @@ They require the supplied arm controls and local stop registers.
 They give a correspondence within a receiving group. Each group
 still has its own time origin and unit.
 
+On a [separate Level 4 guide](GUIDE.md), two homes at a time
+can register their clocks with 96 shared copies per stop.
+The registered labels recover a held charge signal. The
+half splitting depends on the electric preparation.
+
 [Design](PLAN.md) · [Reader](alignment.py) · [Idle contacts](contact.py) ·
 [Additional test](EXTRA.md) · [Independent checks](test_alignment.py) ·
 [Signed rates](contrasts.json)
