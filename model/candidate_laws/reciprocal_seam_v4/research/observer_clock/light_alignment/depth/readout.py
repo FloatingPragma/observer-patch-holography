@@ -17,7 +17,7 @@ NAMES = ("flat", "line", "higher_bound")
 
 def experiment(step=sf.H):
     """Two separate releases, on the full chart. Report in units of one write."""
-    chart, _, _ = loops.geometry()
+    chart, d, _ = loops.geometry()
     curl, area = pulse.faces(chart)
     pulse.certificate(chart, curl)
     lap = curl.T @ curl
@@ -36,19 +36,17 @@ def experiment(step=sf.H):
         if stop == 1:
             v = (u+fields)/2
         returns.append(fields[indices, range(len(indices))])
-    return chart, np.stack((u, v)), np.stack(returns)
+    return chart, d, np.stack((u, v)), np.stack(returns)
 
 
-def vacuum(chart, readers, occupation=None):
-    """Independent no-write variances from the inherited oscillator preparation."""
+def instrument(chart, readers):
+    """Electric creation coefficients from the inherited oscillator preparation."""
     seam = chart.index[tuple(sorted(LINKS[0]))]
     modes, _ = sf.coordinates(chart, seam)
     curl = modes["curl"]
     sample = (readers.transpose(2, 0, 1) @ curl / np.sqrt(modes["area"])) @ modes["axes"]
-    power = sf.KAPPA/(2*modes["omega"])
-    if occupation is not None:
-        power *= 1 + 2*occupation(modes["eigenvalues"])
-    return (sample**2) @ power
+    phase = 1 - sf.H**2*modes["eigenvalues"]/2 + 1j*sf.H*modes["omega"]
+    return sample*np.sqrt(sf.KAPPA/(2*modes["omega"])), phase
 
 
 def _walk(row):
@@ -61,18 +59,19 @@ def _walk(row):
 
 
 @cache
-def filters():
-    """Only these six fixed linear combinations of the local return are needed."""
+def cosine_weights():
+    """Coefficients of cos(n theta) for the three comparisons and two readers."""
     # Keep every position to avoid absorbing at the observation cutoff.
     row = np.zeros(2*TERMS+3)
     row[0] = 1
     line = np.zeros((2, WINDOW+1))
     first = np.zeros_like(line)
-    flat = np.zeros_like(line)
+    endpoints = {}
     p = 1.
+    previous = 0.
     for j in range(TERMS+1):
         if j in (0, 1, TERMS):
-            flat[int(j == 1)] += (2 if j < TERMS else -2)*row[:WINDOW+1]
+            endpoints[j] = row[:WINDOW+1]
         odd = _walk(row)
         part = 2*(row[:WINDOW+1]-odd[:WINDOW+1])
         if j < TERMS:
@@ -84,19 +83,35 @@ def filters():
         row = _walk(odd)
         previous = p
         p *= (2*j+1)/(2*j+2)
-    flat[1] -= 2*row[:WINDOW+1]
-    # cos(n theta) is the mean of the two adjacent normalized reports.
+    flat = 2*np.stack([endpoints[0]-endpoints[TERMS], endpoints[1]-row[:WINDOW+1]])
     weights = np.stack((flat, line, (first+line)/2))
+    weights.setflags(write=False)
+    return weights
+
+
+@cache
+def filters(lag=0):
+    """Optionally predict a symmetrized two-stop covariance."""
+    if not 0 <= lag < WINDOW:
+        raise ValueError("Lag outside the response window")
+    coeff = cosine_weights()
+    weights = np.zeros_like(coeff)
+    for k in range(WINDOW-lag+1):
+        weights[..., abs(k-lag)] += coeff[..., k]/2
+        weights[..., k+lag] += coeff[..., k]/2
+    # cos(n theta) is the mean of the two adjacent normalized reports for n > 0.
     weights[..., 1:] *= .5
     weights[..., :-1] += weights[..., 1:]
     weights.setflags(write=False)
     return weights
 
 
-def errors():
+def errors(lag=0):
     """Operator norm bias bounds in units of 4 chi times the variance."""
     tail = exp(-2*TERMS/800)
-    cutoff = 8*TERMS*exp(-WINDOW**2/(2*(2*TERMS+2)))
+    if not 0 <= lag < WINDOW:
+        raise ValueError("Lag outside the response window")
+    cutoff = 8*TERMS*exp(-(WINDOW-lag)**2/(2*(2*TERMS+2)))
     return np.array([2*tail, 2*tail/sqrt(pi*TERMS), tail/sqrt(pi*TERMS)]) + cutoff
 
 
@@ -108,9 +123,9 @@ def forecast(returns):
 
 
 def run():
-    chart, readers, returns = experiment()
+    chart, _, readers, returns = experiment()
     result = forecast(returns)
-    held = vacuum(chart, readers)
+    held = (instrument(chart, readers)[0]**2).sum(axis=-1)
     return dict(manifest_sha256=source.waves.step.PIN, links=LINKS,
                 window=WINDOW, terms=TERMS, comparisons=NAMES,
                 bias_bound=errors().tolist(), forecast_scaled=result.tolist(),

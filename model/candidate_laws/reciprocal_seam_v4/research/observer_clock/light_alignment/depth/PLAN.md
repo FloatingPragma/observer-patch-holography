@@ -55,3 +55,17 @@ payment and the excess over that minimum for displacements
 u and v. The v preparation adds a controlled circulation.
 Test equality of their ratios to the noise ratio independently
 of any overall work conversion.
+
+## Can an extra direction carry a signal?
+
+Inspect the same normalized first column and local second
+return. In a reciprocal linear recurrence they bound the
+squared amplitude leaving the observed screen. Keep every
+first-stop reading on that screen fixed. Couple the same
+face updates to neighbouring copies with coefficients
+cos(π/12) and −sin(π/12), transposing the coupling on
+the other shear. Compare the second return with the
+uncoupled prediction and with the squared amplitude.
+Use seven layers with periodic ends, beyond the range of
+the two stops. This test concerns propagation. It leaves
+open a static extension or a change of observer coordinates.
