@@ -1,6 +1,6 @@
 """Check the spectral reduction, the controller, joint payment and symmetry limits."""
 
-from itertools import combinations, product
+from itertools import combinations, permutations, product
 from math import pi
 
 import numpy as np
@@ -54,6 +54,17 @@ def test_all_poles_and_charges():
     assert np.array_equal(guide.graph(1), guide.graph(-3))
     assert np.array_equal(guide.graph(0), guide.graph(unwind=True))
     assert not np.array_equal(guide.graph(1, depth=1), guide.graph(-3, depth=1))
+
+
+def test_three_scheduled_contacts_change_the_arrival():
+    a = guide.port(0)*guide.mark(4)
+    target = expm(-1j*guide.graph()) @ a
+    expected = np.linalg.norm(target[:32])**2
+    assert .36242 < expected < .36243
+    pulses = [expm(-1j*guide.links(N, [e])) for e in guide.edges()]
+    for first, second, third in permutations(pulses):
+        y = third @ second @ first @ a
+        assert abs(np.linalg.norm(y[:32])**2-expected) > .13
 
 
 def test_switches_charge_and_ledger(launch):
