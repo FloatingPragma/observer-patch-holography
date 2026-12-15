@@ -1,0 +1,89 @@
+{
+  "selector": {
+    "scope": "Selector from spin directions. Physical addresses are an additional premise.",
+    "release": "20261203-electric-seams-v1",
+    "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "untilted_forward": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "balanced_forward_quarter_total": [
+      [
+        1.0,
+        0.25,
+        1.0
+      ],
+      [
+        1.0,
+        0.25,
+        1.0
+      ],
+      [
+        1.0,
+        0.25,
+        1.0
+      ],
+      [
+        0.9999999999999999,
+        0.25,
+        1.0
+      ]
+    ],
+    "fixed_rim_p1": "4/27",
+    "drive_dp1": "13/141000",
+    "naive_area_log_slope": -0.0006223404255319149,
+    "cap_area_change": "-31/7520000"
+  },
+  "scope": "Conditional stationary pulse in the common unit horizon chart. No physical echoes supplied.",
+  "pulse_sha256": "315b439006d8c48a8c891ea70942cc4665a5984958fd7b92d141b82090c34d33",
+  "eta_times_T": [
+    3.550541574448464,
+    7.101083148896928
+  ],
+  "endpoints": [
+    {
+      "r": 0.25,
+      "log_early_per_T": -4.2312108322647095,
+      "log_spacing_per_T": -1.3046767247118538,
+      "signed_volume_over_4pi_and_newton_per_T": [
+        -0.045924220952543005,
+        -1.6264056206305277
+      ],
+      "reconstructed": [
+        -0.04592422095254284,
+        -1.6264056206305277
+      ],
+      "lapse_residual": [
+        1.734723475976807e-16,
+        1.0944335510224028
+      ],
+      "spatial_residual": [
+        -0.013306084875522796,
+        0.0
+      ]
+    },
+    {
+      "r": 0.5,
+      "log_early_per_T": 1.199949655033827,
+      "log_spacing_per_T": 0.636355245535941,
+      "signed_volume_over_4pi_and_newton_per_T": [
+        0.07598075843806429,
+        1.0144343780460614
+      ],
+      "reconstructed": [
+        0.07598075843806419,
+        1.0144343780460616
+      ],
+      "lapse_residual": [
+        -1.1102230246251565e-16,
+        1.268740877480971
+      ],
+      "spatial_residual": [
+        0.028472482184460954,
+        0.0
+      ]
+    }
+  ]
+}

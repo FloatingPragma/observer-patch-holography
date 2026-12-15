@@ -1,5 +1,7 @@
 # Four short tests of the Newton limit
 
+**Two timing profiles recover the proper area and volume change** on the [stationary shell](shell_cone.md). With a [single local entropy sign](gate_ratio.md), a tag interval removes the local clock unit. The [oblique flight](../row_27/cone_ray.md) then tests a prediction for light. These routes use a calibrated source. The [finite entropy maximum](angular_caps.md) uses different preparations and gives only angular means.
+
 **One deadline per shell suffices with an independent area survey.** Compare [Middle's radial return and one yes rate](one_threshold.md). The [physical calibration](common_area.md) would require two conditional differences for a perfectly shared local instrument. A [weighted clock comparison](rim_mean.md) tests just the mean sign within the prepared ball.
 
 **A timing test can bypass the local entropy signs.** Compare the [fraction of returns before a deadline](rim_threshold.md) over a range of deadlines and rims with the prediction from the independently weighed source. An exact match determines the profile. The [two echo averages](rim_echo.md) use the signs and give [finite error bounds](rim_error.md). Both require physical returns on the same preparation. [A fixed list of responders](rim_resolution.md) cannot replace the limiting survey without another geometric premise.

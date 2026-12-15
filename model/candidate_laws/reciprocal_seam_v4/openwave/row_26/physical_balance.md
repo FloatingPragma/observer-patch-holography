@@ -1,5 +1,7 @@
 # Does the measured entropy force the geometry to change?
 
+**The [angular experiment](angular_caps.md) gives an exact maximum at fixed mean cap volume.** A gain of .00000307 nats accompanies a decrease of .00000412 in mean area fraction at GHI. Changing the probabilities of fixed caps suffices. The [change of region](angular_collar.md) can reverse the sign. To test physical geometry use [echoes and tag intervals](shell_cone.md), with [one local entropy sign](gate_ratio.md) if receiver clocks can drift.
+
 **The information balance is proved on the prepared triples. The physical implication has one precise additional test on any admitted fixed-volume direction.** At the positive gain η fixed before the trial, the whole proper boundary must change by the amount predicted below. A shared account using only the initial electric field, its later readings and the continuing write counts on these nine holders fails that test.
 
 **[Three shared answers](common_area.md) would reduce the geometric check to two differences on one reference** for independently agreeing local readouts. The [five-preparation comparison](two_units.md) allows a survey of all nine holders. It predicts an area ratio after volume correction and fixes the magnitudes in entropy units. [Crossing scores](traffic_units.md) and [timing contrasts](../row_27/return_fringe.md) fail as direct area readings under the stated controls. The independent physical measurement is still missing.

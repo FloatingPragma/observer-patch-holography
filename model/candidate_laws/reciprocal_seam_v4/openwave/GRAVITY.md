@@ -6,6 +6,8 @@
 
 ## Which observations could settle OW-26?
 
+**Can an entropy increase force the boundary to shrink?** At a [uniform triple](row_26/angular_caps.md), yes for the mean cap area at fixed mean cap volume. A [change of the cut](row_26/angular_collar.md) can give the opposite sign. To test the physical boundary, time [returns and two tags](row_26/shell_cone.md). A [ratio of intervals](row_26/gate_ratio.md) cancels the receiving clock unit. The same geometry predicts a [held bend and delay](row_27/cone_ray.md). The predictions still require an independently weighed source and area gain on the same experiment.
+
 **What could decide the entropy question on a single preparation?** The [three shared answers](row_26/common_area.md) divide copies into groups. A physical area survey with an independent volume correction would have to give two specified differences between those groups. For more general detectors the [five-preparation test](row_26/two_units.md) makes four predictions at each end. [Crossings](row_26/traffic_units.md) and [two timing signals](row_27/return_fringe.md) reject several simple interpretations.
 
 **What would that prove about attraction?** A spatial change plus [one clock average](row_26/rim_mean.md) can establish an inward change somewhere on a stationary ball. For the radial law compare [one deadline per surveyed shell](row_26/one_threshold.md) with an independent source prediction. The shell and source calibrations remain open.
