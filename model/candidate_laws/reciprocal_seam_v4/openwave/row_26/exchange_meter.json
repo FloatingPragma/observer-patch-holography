@@ -1,0 +1,202 @@
+{
+  "manifest_sha256": "da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07",
+  "orders_sha256": "e296a8f0fc5dd6e1a40520b2167f46900f63e5b1beaf69a53dc6d57951e2ff6a",
+  "ordered_patterns": 1040,
+  "groups": 115986,
+  "tolerance": 1e-05,
+  "budget": 0.01,
+  "fields": {
+    "0": {
+      "active": 115792,
+      "zero": 194,
+      "home": {
+        "small_residual": 90035,
+        "qualified": 91070,
+        "gain_on_pass": [
+          5.113166877,
+          969.243457258
+        ],
+        "largest_bound_on_pass": 0.009692435
+      },
+      "count": {
+        "small_residual": 69278,
+        "qualified": 71501,
+        "gain_on_pass": [
+          4.86405583,
+          740.367513849
+        ],
+        "largest_bound_on_pass": 0.009888241
+      },
+      "gram": {
+        "small_residual": 115422,
+        "qualified": 115370,
+        "gain_on_pass": [
+          2.144098559,
+          383.655221074
+        ],
+        "largest_bound_on_pass": 0.003836552
+      },
+      "word": {
+        "small_residual": 115792,
+        "qualified": 115792,
+        "gain_on_pass": [
+          5.347628492,
+          214.254415096
+        ],
+        "largest_bound_on_pass": 0.002142544,
+        "all_contacts": {
+          "qualified": 115792,
+          "largest_bound": 0.002083085,
+          "worst_gain": 208.30853958,
+          "residual_over_1e_8": 0
+        }
+      },
+      "selected": {
+        "small_residual": 115792,
+        "qualified": 115792,
+        "gain_on_pass": [
+          3.786071851,
+          385.271408115
+        ],
+        "largest_bound_on_pass": 0.003852714,
+        "all_contacts": {
+          "qualified": 115792,
+          "largest_bound": 0.003813848,
+          "worst_gain": 381.38477144,
+          "residual_over_1e_8": 0
+        }
+      },
+      "pair": {
+        "small_residual": 115792,
+        "qualified": 115792,
+        "gain_on_pass": [
+          4.582735852,
+          157.861805234
+        ],
+        "largest_bound_on_pass": 0.001578618,
+        "all_contacts": {
+          "qualified": 115792,
+          "largest_bound": 0.001609665,
+          "worst_gain": 160.96649187,
+          "residual_over_1e_8": 0
+        }
+      },
+      "short": {
+        "small_residual": 115792,
+        "qualified": 115792,
+        "gain_on_pass": [
+          3.06341834,
+          164.543946995
+        ],
+        "largest_bound_on_pass": 0.001645439,
+        "all_contacts": {
+          "qualified": 115792,
+          "largest_bound": 0.001611071,
+          "worst_gain": 161.10709244,
+          "residual_over_1e_8": 0
+        }
+      }
+    },
+    "-1": {
+      "active": 115792,
+      "zero": 194,
+      "home": {
+        "small_residual": 90035,
+        "qualified": 90750,
+        "gain_on_pass": [
+          4.803311601,
+          880.959611927
+        ],
+        "largest_bound_on_pass": 0.009088501
+      },
+      "count": {
+        "small_residual": 69278,
+        "qualified": 73186,
+        "gain_on_pass": [
+          4.134134776,
+          773.945122126
+        ],
+        "largest_bound_on_pass": 0.008945591
+      },
+      "gram": {
+        "small_residual": 115422,
+        "qualified": 115337,
+        "gain_on_pass": [
+          2.832833983,
+          402.331021356
+        ],
+        "largest_bound_on_pass": 0.00402331
+      },
+      "word": {
+        "small_residual": 115792,
+        "qualified": 115792,
+        "gain_on_pass": [
+          6.229742609,
+          228.089690456
+        ],
+        "largest_bound_on_pass": 0.002280897,
+        "all_contacts": {
+          "qualified": 115792,
+          "largest_bound": 0.002809068,
+          "worst_gain": 280.90680265,
+          "residual_over_1e_8": 0
+        }
+      },
+      "selected": {
+        "small_residual": 115792,
+        "qualified": 115792,
+        "gain_on_pass": [
+          4.578522677,
+          212.873018347
+        ],
+        "largest_bound_on_pass": 0.00212873,
+        "all_contacts": {
+          "qualified": 115792,
+          "largest_bound": 0.002899083,
+          "worst_gain": 289.90833556,
+          "residual_over_1e_8": 0
+        }
+      },
+      "pair": {
+        "small_residual": 115792,
+        "qualified": 115792,
+        "gain_on_pass": [
+          5.729654702,
+          173.633659957
+        ],
+        "largest_bound_on_pass": 0.001736337,
+        "all_contacts": {
+          "qualified": 115792,
+          "largest_bound": 0.001913536,
+          "worst_gain": 191.35359367,
+          "residual_over_1e_8": 0
+        }
+      },
+      "short": {
+        "small_residual": 115792,
+        "qualified": 115792,
+        "gain_on_pass": [
+          4.21356434,
+          225.018438274
+        ],
+        "largest_bound_on_pass": 0.002250184,
+        "all_contacts": {
+          "qualified": 115792,
+          "largest_bound": 0.002233563,
+          "worst_gain": 223.35634593,
+          "residual_over_1e_8": 0
+        }
+      }
+    }
+  },
+  "both": {
+    "home": 89152,
+    "count": 70234,
+    "gram": 115285,
+    "word": 115792,
+    "selected": 115792,
+    "pair": 115792,
+    "short": 115792
+  },
+  "absolute_rest_energy": null
+}

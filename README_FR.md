@@ -172,7 +172,9 @@ La recherche poursuit trois objectifs.
    ces champs, d’après ce que les observateurs mesurent sur elles, comme la
    charge, la couleur et le spin. Le
    [tableau du Modèle standard](https://ldc.floatingpragma.ai/standard-model.html)
-   (en anglais) donne l’état de chaque particule.
+   (en anglais) donne l’état de chaque particule, et le
+   [tableau v4](https://ldc.floatingpragma.ai/v4/standard-model.html) (en
+   anglais) son état pour le candidat principal de la recherche.
 3. **Évaluer les 31 critères d’OpenWave.**
    [OpenWave](https://github.com/openwave-labs/openwave) est un simulateur de
    physique open source qui fait tourner côte à côte des modèles candidats de

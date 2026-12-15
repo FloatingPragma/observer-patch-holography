@@ -48,7 +48,7 @@ At six subtract u from C and add it to D, subtract v from B and add it to F. At 
 
     V = (X₇−X₅)/2 = (w+u+2v−t, w+u+t, w+u−v−t)/2.
 
-The second chart gives −V. Both teams agree on the displacement after converting their axes. This is a velocity of a mean over trials. It assigns no path to a single mark between reports and no inertial velocity to the apparatus.
+The second chart gives −V. Both teams agree on the displacement after converting their axes. V is the change in mean position over trials, in chart units per continuing record. It assigns no path to a single mark between reports and no inertial velocity to the apparatus.
 
 ## 1 · Derivation from the action
 
@@ -65,7 +65,7 @@ The exchange part of the source generator is 2g times this projector, with g=π/
 
 * **Definite launch mixtures.** Equal choices B or C and D or F give exactly the same sighting probabilities at five. The velocities are (3,19,9)/128 and (−9,−17,−3)/128. The [six-reading test](seven_price.md) suffices under that preparation assumption.
 * **Missing orientation.** At five, prepare the normalized B±iF superposition with probability 2/7 and each remaining site alone with probability 1/7. These prescriptions can be pulled back through the known turns to prepare at launch. The single sightings are uniform and every odd probability is 1/7. V is ±(5,1,−1)/28. Reversing all detector angles without changing the decoder reverses that answer.
-* **Even earlier sightings can agree.** At five let K=i(|D⟩⟨E|−|E⟩⟨D|+|E⟩⟨G|−|G⟩⟨E|). The two prepared mixtures (2I±K)/14 are positive since the extreme eigenvalues of K are ±√2. Every holder has probability 1/7 at each stop from zero through six on both arms. At five all 21 pair odd rates also agree. At seven D and E shift oppositely by 1/28 and V=±(1,−1,1)/56. A six-frequency sighting calibration that assumes definite launches would assign zero. Among imaginary variations at five leaving those odd rates fixed, the single-site histories through five have rank seven. Adding V gives rank ten. Thus all three velocity coordinates can vary locally at fixed earlier readings.
+* **Even earlier sightings can agree.** At five let K=i(|D⟩⟨E|−|E⟩⟨D|+|E⟩⟨G|−|G⟩⟨E|). The two prepared mixtures (2I±K)/14 are positive since the extreme eigenvalues of K are ±√2. Every holder has probability 1/7 at each stop from zero through six on both arms. At five all 21 pair odd rates also agree. At seven D and E shift oppositely by 1/28 and V=±(1,−1,1)/56 in chart units per continuing record. A six-frequency sighting calibration that assumes definite launches would assign zero. Among imaginary variations at five leaving those odd rates fixed, the single-site histories through five have rank seven. Adding V gives rank ten. Thus all three velocity coordinates can vary locally at fixed earlier readings.
 * **Accuracy.** With absolute error ε on each sign mean and each same-trial product mean, the component errors on V are at most (3.943,3.277,2.777)ε. The seventh-count sighting costs at most 3.553ε per holder. The alternate tilt (Z+cos φ X+sin φ Y)/√2 works with a largest velocity gain below 5.713. These are deterministic bounds with exact settings. No sample count, measured laboratory precision or Planck time is assumed.
 
 The receipt stores ordinary launch columns, both mixtures and coherent controls. Probabilities are rounded in units of 10⁻¹². Sign words are in lexicographic order with − first. Pair means follow CD,BF,AB,AF,DE,CE. The current order is CD,BF,AB,DE.

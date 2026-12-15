@@ -156,7 +156,9 @@ The research has three goals.
    Model among the excitations of those fields, by what observers measure on
    them, such as charge, colour and spin. The
    [Standard Model table](https://ldc.floatingpragma.ai/standard-model.html)
-   gives the status of each particle.
+   gives the status of each particle, and the
+   [v4 table](https://ldc.floatingpragma.ai/v4/standard-model.html) its status
+   on the lead candidate.
 3. **Assessing the 31 OpenWave criteria.**
    [OpenWave](https://github.com/openwave-labs/openwave) is an open-source
    physics simulator that runs candidate models of fundamental physics side by

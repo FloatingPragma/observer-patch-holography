@@ -1,0 +1,93 @@
+{
+  "scope": "Conditional mode forecasts in the prepared scalar field. Gap is no-click minus click in area entropy units.",
+  "compact_sha256": "068fe2b61ca71a82d80e772fd300dde62e9b46221948da7d3c4425c8b6885c18",
+  "wide": [
+    {
+      "cap": 0.25,
+      "width": 0.0125,
+      "A": 11.306255689012739,
+      "D": 1127.0358491694233,
+      "DN": 0.00023210204504745086,
+      "vacuum_mean": 2.059402504529914e-07,
+      "blank_click": 2.059402080416134e-07,
+      "click_slope": 0.11342262550768639,
+      "required_gap": 99.68254251217749,
+      "entropy_of_bit_slope": 1.74621841946606,
+      "phase_edge": 15.241998455109973,
+      "phase_flip_fraction": 0.0007395662926801001
+    },
+    {
+      "cap": 0.375,
+      "width": 0.0125,
+      "A": 17.34723802637322,
+      "D": 2652.962531292372,
+      "DN": 9.887503445020524e-05,
+      "vacuum_mean": 3.726966863796563e-08,
+      "blank_click": 3.726966724893748e-08,
+      "click_slope": 0.11343041643568995,
+      "required_gap": 152.93286026335218,
+      "entropy_of_bit_slope": 1.9402370297755902,
+      "phase_edge": 23.35206051617348,
+      "phase_flip_fraction": 0.0006480896663107649
+    },
+    {
+      "cap": 0.5,
+      "width": 0.0125,
+      "A": 23.89785724887238,
+      "D": 5034.754108568571,
+      "DN": 5.2150758940896524e-05,
+      "vacuum_mean": 1.0358154105707356e-08,
+      "blank_click": 1.0358153998416e-08,
+      "click_slope": 0.11343306086870908,
+      "required_gap": 210.67806039839215,
+      "entropy_of_bit_slope": 2.0855226094426897,
+      "phase_edge": 32.15390309173472,
+      "phase_flip_fraction": 0.0006174769248475478
+    }
+  ],
+  "narrow": [
+    {
+      "cap": 0.25,
+      "width": 0.00625,
+      "A": 22.654594510012437,
+      "D": 4524.004498553069,
+      "DN": 5.80164576604133e-05,
+      "vacuum_mean": 1.2824137924480168e-08,
+      "blank_click": 1.2824137760021655e-08,
+      "click_slope": 0.11344609392270788,
+      "required_gap": 199.6947953575843,
+      "entropy_of_bit_slope": 2.0615352338267274,
+      "phase_edge": 30.483996910219947,
+      "phase_flip_fraction": 0.0006228998555861731
+    },
+    {
+      "cap": 0.375,
+      "width": 0.00625,
+      "A": 34.72133707364217,
+      "D": 10626.646554611129,
+      "DN": 2.4716000565730383e-05,
+      "vacuum_mean": 2.3258513811213175e-09,
+      "blank_click": 2.325851375711733e-09,
+      "click_slope": 0.11344794770184542,
+      "required_gap": 306.0552242416402,
+      "entropy_of_bit_slope": 2.2552521366364218,
+      "phase_edge": 46.70412103234696,
+      "phase_flip_fraction": 0.0006014447694954044
+    },
+    {
+      "cap": 0.5,
+      "width": 0.00625,
+      "A": 47.81453464651056,
+      "D": 20152.12063696903,
+      "DN": 1.3036438520841027e-05,
+      "vacuum_mean": 6.469015720819825e-10,
+      "blank_click": 6.469015716635007e-10,
+      "click_slope": 0.1134485924181271,
+      "required_gap": 421.4643269462957,
+      "entropy_of_bit_slope": 2.4004391361374635,
+      "phase_edge": 64.30780618346944,
+      "phase_flip_fraction": 0.0005940112472695826
+    }
+  ],
+  "measured_area_gap": null
+}

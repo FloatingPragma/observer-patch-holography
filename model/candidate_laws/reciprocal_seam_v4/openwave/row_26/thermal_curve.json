@@ -1,0 +1,115 @@
+{
+  "scope": "Uniform bound for thermal restrictions of the supplied scalar diamond. Single bands use their own finite basis.",
+  "group": 4077605815,
+  "manifest_sha256": "da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07",
+  "beam_sha256": "4e5d07784624736981476aef9ab9c1bddfda433c4393d2970b62b08cd4f27b46",
+  "arms": [
+    {
+      "speed": 0.0,
+      "costs": [
+        0.00013954861312374963,
+        0.013762133139019448,
+        0.013809255822151518
+      ],
+      "slope": 9.24259299916793e-05,
+      "band16_linear_radius": 0.4008767664203463,
+      "band16_softened_fraction": 2.1810876576568207e-44,
+      "band16_control_bound": 0.013855468787147357,
+      "trials": [
+        {
+          "step": 0.001,
+          "whitened_bound": 0.0005542187514858944,
+          "relative_entropy_per_step_bound": 0.0001535792122492918,
+          "projected_fraction": 0.521264485687615,
+          "projected_modular_slope": 2.1612643233079098e-05
+        },
+        {
+          "step": 1e-09,
+          "whitened_bound": 5.542187514858947e-08,
+          "relative_entropy_per_step_bound": 1.5357921224929196e-06,
+          "projected_fraction": 0.9908994612858618,
+          "projected_modular_slope": 4.108462618237112e-05
+        },
+        {
+          "step": 1e-15,
+          "whitened_bound": 5.54218751485895e-12,
+          "relative_entropy_per_step_bound": 1.535792122492921e-08,
+          "projected_fraction": 0.9999081672425701,
+          "projected_modular_slope": 4.145814471889144e-05
+        }
+      ]
+    },
+    {
+      "speed": 0.6,
+      "costs": [
+        3.4822575925387804e-05,
+        0.013903992478725404,
+        0.013915638024685477
+      ],
+      "slope": 2.3177029965314178e-05,
+      "band16_linear_radius": 1.5986262262207593,
+      "band16_softened_fraction": 2.1810876576568207e-44,
+      "band16_control_bound": 0.013927226539668134,
+      "trials": [
+        {
+          "step": 0.001,
+          "whitened_bound": 0.0005570890615867255,
+          "relative_entropy_per_step_bound": 0.00015517411126978923,
+          "projected_fraction": 0.521264485687615,
+          "projected_modular_slope": 5.419657447729694e-06
+        },
+        {
+          "step": 1e-09,
+          "whitened_bound": 5.570890615867258e-08,
+          "relative_entropy_per_step_bound": 1.5517411126978937e-06,
+          "projected_fraction": 0.9908994612858618,
+          "projected_modular_slope": 1.030251588735246e-05
+        },
+        {
+          "step": 1e-15,
+          "whitened_bound": 5.570890615867261e-12,
+          "relative_entropy_per_step_bound": 1.5517411126978952e-08,
+          "projected_fraction": 0.9999081672425701,
+          "projected_modular_slope": 1.0396180623150212e-05
+        }
+      ]
+    },
+    {
+      "speed": -0.6,
+      "costs": [
+        0.0005881028235595413,
+        0.013808249547271079,
+        0.014014311301864368
+      ],
+      "slope": 0.0003820410689662525,
+      "band16_linear_radius": 0.09698278786810578,
+      "band16_softened_fraction": 2.1810876576568207e-44,
+      "band16_control_bound": 0.014205331836347495,
+      "trials": [
+        {
+          "step": 0.001,
+          "whitened_bound": 0.0005682132734538999,
+          "relative_entropy_per_step_bound": 0.0001614331620645982,
+          "projected_fraction": 0.521264485687615,
+          "projected_modular_slope": 8.933550708870283e-05
+        },
+        {
+          "step": 1e-09,
+          "whitened_bound": 5.6821327345390024e-08,
+          "relative_entropy_per_step_bound": 1.614331620645984e-06,
+          "projected_fraction": 0.9908994612858618,
+          "projected_modular_slope": 0.0001698226299286865
+        },
+        {
+          "step": 1e-15,
+          "whitened_bound": 5.682132734539006e-12,
+          "relative_entropy_per_step_bound": 1.6143316206459856e-08,
+          "projected_fraction": 0.9999081672425701,
+          "projected_modular_slope": 0.000171366562686342
+        }
+      ]
+    }
+  ],
+  "measured_area": null,
+  "physical_preparation": null
+}

@@ -1,0 +1,94 @@
+{
+  "scope": "Conditional predictions for a scalar number detector on a prepared beam. No physical area measurement.",
+  "source_sha256": "4e5d07784624736981476aef9ab9c1bddfda433c4393d2970b62b08cd4f27b46",
+  "group": 4077605815,
+  "manifest_sha256": "da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07",
+  "per_unit_R4_lambda2": {
+    "4": {
+      "bins": 112,
+      "largest_overflow": 32,
+      "scalar_bins_of_negative_sign": 45,
+      "counts": 1.4458602408194896,
+      "entropy": 5.25509922394572,
+      "required_mean_loss": 3.6345831191590254,
+      "channel_difference_multiplier": 1.5361932152275701,
+      "residual_ignoring_overflow": -2.0360016032447e-06,
+      "fixed_area_residual": 5.25509922394572,
+      "one_bit_loss_residual": 4.252905274537968,
+      "one_bit_added_residual": 6.257293173353473
+    },
+    "6": {
+      "bins": 704,
+      "largest_overflow": 185,
+      "scalar_bins_of_negative_sign": 306,
+      "counts": 1.460541071499497,
+      "entropy": 5.26343486415449,
+      "required_mean_loss": 3.603756831535499,
+      "channel_difference_multiplier": 2.7776076716349647,
+      "residual_ignoring_overflow": -9.783651882479752e-09,
+      "fixed_area_residual": 5.26343486415449,
+      "one_bit_loss_residual": 4.251064938352613,
+      "one_bit_added_residual": 6.275804789956368
+    },
+    "8": {
+      "bins": 3840,
+      "largest_overflow": 979,
+      "scalar_bins_of_negative_sign": 1738,
+      "counts": 1.461464362169646,
+      "entropy": 5.2637698706349525,
+      "required_mean_loss": 3.601709358701377,
+      "channel_difference_multiplier": 4.040066149286245,
+      "residual_ignoring_overflow": -3.383385993359683e-11,
+      "fixed_area_residual": 5.2637698706349525,
+      "one_bit_loss_residual": 4.250759968508223,
+      "one_bit_added_residual": 6.276779772761682
+    }
+  },
+  "continuum": {
+    "count_slope": 1.4615259388028772,
+    "entropy_slope": 5.263789013914324,
+    "required_mean_loss_nats": 3.601570710558751,
+    "required_mean_loss_bits": 5.195968203534051,
+    "constant_rank_ratio_residual_per_count": {
+      "2": 2.9084235299988057,
+      "36": 0.018051772102641195,
+      "37": -0.009347202085473238
+    }
+  },
+  "views": [
+    {
+      "speed": 0.0,
+      "count_slope": 2.5662672600239294e-05,
+      "required_eta_area_slope": -9.242592999168042e-05,
+      "level_8_count_slope": 2.5661591387147905e-05,
+      "level_8_required_eta_area_slope": -9.242559385826126e-05
+    },
+    {
+      "speed": 0.6,
+      "count_slope": 6.435256122382234e-06,
+      "required_eta_area_slope": -2.3177029965315733e-05,
+      "level_8_count_slope": 6.434984993833997e-06,
+      "level_8_required_eta_area_slope": -2.317694567539483e-05
+    },
+    {
+      "speed": -0.6,
+      "count_slope": 0.00010607623719457097,
+      "required_eta_area_slope": -0.0003820410689662496,
+      "level_8_count_slope": 0.00010607176801795298,
+      "level_8_required_eta_area_slope": -0.0003820396795642627
+    }
+  ],
+  "matched_click": {
+    "reference_click_probability": 0.11882693288214946,
+    "gap_empty_minus_click_nats": 3.3810735508254415,
+    "reference_nonnegative_mean_floor": 2.9793109509318962,
+    "required_count_covariance": -0.40176259989354546,
+    "one_bit_fraction": 0.2050080159867339,
+    "required_gap_finite_filter": {
+      "4": 3.8944280904812416,
+      "6": 3.4967120011093233,
+      "8": 3.4092446510493404,
+      "10": 3.388070971097169
+    }
+  }
+}
