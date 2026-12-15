@@ -1,5 +1,11 @@
 # Row 02 · What could an observer use as a rest energy?
 
+**[Can a distant observer predict the cost of a transfer?](recorded_transfer/README.md)**
+On a six-home Level 202 replica each of two receivers predicts the
+recurring action from its own charge reports. Two preparations with
+the same depth, weight and immediate payment give different prices.
+The transfer leaves the total number of charges fixed.
+
 **[Can one rest energy explain the returns?](charged_pair/sharp_scale.md)**
 After cancelling neutral exchange, observers infer the inertia of
 the charged motion from two returns and check it on a third. The
