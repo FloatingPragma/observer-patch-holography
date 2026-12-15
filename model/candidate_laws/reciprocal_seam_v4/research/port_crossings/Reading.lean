@@ -41,4 +41,29 @@ theorem crossing (aa : ∀ x, a (a x) = x) (bb : ∀ x, b (b x) = x)
 theorem reset (x y : Nat) (hx : x ≤ 1) (hy : y ≤ 1) :
     x + y - (y+x) = 0 ∧ x+y + (1-y) + (1-x) = 2 := by omega
 
+/-- On descent count each right sibling of a left child. The first split
+separating the selected leaf from a later stock counts that stock once. -/
+def later : List (Bool × Nat) → Nat
+  | [] => 0
+  | (left, n) :: rest => (if left then n else 0) + later rest
+
+def parity : List (Bool × Nat) → Nat
+  | [] => 0
+  | (left, n) :: rest => ((if left then n % 2 else 0) + parity rest) % 2
+
+theorem leg (path : List (Bool × Nat)) : parity path = later path % 2 := by
+  induction path with
+  | nil => rfl
+  | cons pair path h =>
+    obtain ⟨left,n⟩ := pair
+    cases left <;> simp only [parity, later, h, Bool.false_eq_true, ↓reduceIte] <;> omega
+
+/-- For ordered seats i before j, m counts the intervening spectators and r
+those beyond j. First remove i, then transfer j, then return the spare to j. -/
+theorem spare (i j : Bool) (m r : Nat) :
+    ((if i then m+r+(if j then 1 else 0) else 0) +
+     (if j then r + (m+r) else 0) + (if i then r else 0)) % 2 =
+    (if i != j then m % 2 else if i then 1 else 0) := by
+  cases i <;> cases j <;> simp <;> omega
+
 end ReciprocalSeam.PortCrossings

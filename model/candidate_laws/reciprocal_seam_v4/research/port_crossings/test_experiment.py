@@ -4,7 +4,8 @@ import json
 
 import numpy as np
 
-from ..port_motion import handover, handover_plan, ports, replay
+from ..pair_guide import source
+from ..port_motion import handover, handover_plan, ports, release, replay
 from . import experiment, forecast
 
 
@@ -16,6 +17,10 @@ def test_exchange_and_the_receiver(monkeypatch):
         raise AssertionError("A projected spin or price selector entered the detector")
 
     monkeypatch.setattr(ports, "selection", forbidden)
+    monkeypatch.setattr(source, "Pair", forbidden)
+    monkeypatch.setattr(source, "create", forbidden)
+    monkeypatch.setattr(source, "rotate", forbidden)
+    monkeypatch.setattr(release, "generator", forbidden)
     result = experiment.run()
     json.dumps(result, allow_nan=False)
     assert result["feeds"] == dict(words=15, moves=120, price=573, holders=60)

@@ -70,11 +70,22 @@ rates but gives mean work .824471. Omitting the meter echo also
 preserves the sign and gives 1.480507. A successful exchange test
 alone can therefore miss a change of the transmitted quantity.
 
+## Can the same order rule support the occupied source?
+
+The [binary tree construction](TREE.md) gives the occupation
+signs on both the source and the 72-seat guide. Its joint
+generator agrees on all 625 columns of the paired source.
+Repeating an axis throughout that source preserves the
+one-stock guide but gives an invalid near output on 11.5%
+to 26.1% of emissions. The single-stock test misses this
+change.
+
 The phase law, ordered junction, paid transfers, matching of
 clocks and coherent switches are construction choices. The
-[occupied source](../pair_guide/SOURCE.md) and the [flight on
-an occupied background](../port_motion/BANK.md) use signed
-operations outside the junction. The experiment establishes
+guide uses simultaneous terms built from the whole routes.
+The [meter account](METER.md) covers the separate pulsed
+junction. It gives no implementation of that simultaneous
+generator by scheduled pulses. The experiment establishes
 neither general spin and statistics nor invariance of the line
 under a change of apparatus. An additive energy proportional
 to conserved charge is invisible. This separate construction
@@ -95,5 +106,6 @@ The [JSON output](__main__.py) includes the seeds, flags, counts,
 prices and controls. [Tests of the paths](test_transport.py),
 [complete junction actions](test_junction.py) and [receiver
 predictions](test_experiment.py) cover different parts of the
-argument. [Lean](Reading.lean) checks the reordering step and
-the meter count identity.
+argument. The [occupied checks](test_occupied.py) compare the
+two generators. [Lean](Reading.lean) checks reordering, the
+meter count identity and the path parities.

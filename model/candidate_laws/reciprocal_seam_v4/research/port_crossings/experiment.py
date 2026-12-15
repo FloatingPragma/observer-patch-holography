@@ -2,9 +2,9 @@
 
 import numpy as np
 
-from ..pair_guide import plan, source
-from ..port_motion import exterior, handover, ports, release
-from . import forecast, junction, payment, transport
+from ..pair_guide import plan
+from ..port_motion import exterior, handover, ports
+from . import forecast, junction, occupied, payment, transport
 
 
 def alternatives(gates, frame):
@@ -26,9 +26,9 @@ def counts(paths, gates, x, rng):
 
 def receiver(side, z, gates, rng, cal, ref):
     links = ports.links(3 if side else -3)
-    op = release.generator(side, links=links, settings=((-2, 1, 3), (-1, 0, 2))[side])
+    op = occupied.guide(side, settings=((-2, 1, 3), (-1, 0, 2))[side])
     h = op[:24, :24]
-    prep, book = handover.prepare(release.generator(side, links=links)[:24, :24], z)
+    prep, book = handover.prepare(occupied.guide(side)[:24, :24], z)
     x = handover.send(prep)
     a, b, _ = transport.frames()[0]
     paths = alternatives(gates, (a, b))
@@ -57,15 +57,21 @@ def receiver(side, z, gates, rng, cal, ref):
 
 def run():
     rng = np.random.default_rng(forecast.SEED)
-    pair = source.Pair()
+    pair, control = occupied.Launch(), occupied.Launch(repeated=True)
     cal = plan.calibrate()
     ref = exterior.reference(rng)
     gates = [transport.turns(ports.links(q)) for q in (-3, 3)]
     rows = []
     for load in plan.LOADS:
+        emitted = pair.emit(load)[1]
+        changed = control.emit(load)[1]
         for side in range(2):
-            z = release.launch(pair, load, side)[1]
+            z, missed = pair.receive(emitted, side)
+            if missed > 1e-20 or abs(np.linalg.norm(z)-1) > 1e-10:
+                raise ValueError("The launch did not isolate a single stock")
             record = receiver(side, z, gates[side], rng, cal, ref["unit"])
-            rows.append(dict(load=load, side=side, **record))
+            rows.append(dict(load=load, side=side, emission=float(np.linalg.norm(emitted)**2),
+                             missed=missed, control_emission=float(np.linalg.norm(changed)**2),
+                             control_missed=control.receive(changed, side)[1], **record))
     return dict(trials=handover.TRIALS, seed=forecast.SEED, error=handover.ERROR,
                 exposure=payment.duration(), feeds=payment.feeds(), reference=ref, rows=rows)
