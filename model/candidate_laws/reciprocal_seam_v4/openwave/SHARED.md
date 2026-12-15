@@ -2,6 +2,8 @@
 
 15 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
 
+**What can the same source predict?** Four [colour and exchange readings](row_26/colour_action.md) predict a late signed response. The [clock test](row_26/clock_balance.md) would compare a change in the same material with a proper ranging response. The [first tagged echoes](row_27/paired_returns.md) use a separate field evolution after the handoff. On the charged guide a [position record](row_13/gap_witness.md) changes a later arrival even at zero immediate cost.
+
 **Which measurements agree across probes?** The [electric impulse](row_23/charged_edge.md) has one strength on two resolved lines. The [clock for the second contact](row_27/visit_clock.md) agrees with the first even when the interference changes. The [relative directional changes](row_26/all_labels.md) of the source information differ between markers. A physical spacetime action must use the geometry of common observations. [Ten independently calibrated ranges](row_26/tetra_ranges.md) could test its spatial response. A [single gap](row_13/fragment_flight.md) can open with either sign of the work, so it cannot price the entire composite.
 
 **Which measurement would connect gravity and the field?** In the supplied geometry the [same scalar energy](row_26/moving_pulse.md) determines a pair of [whole-boundary targets](row_26/paired_surveys.md). Meeting them on the actual records would determine two mean changes in free release. An [independent pilot](row_27/early_pilot.md) on a different preparation separates the charge source from the geometry. The same signed optical contrast can survive a zero electric-price contrast.
