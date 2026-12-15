@@ -1,5 +1,18 @@
 # Four short tests of the Newton limit
 
+## Shortest comparisons on one prepared source
+
+| Trial | Independent geometric inputs | What follows with the stated premises |
+|---|---|---|
+| [Two launches](two_launch.md) | Four landing azimuths on three measured rims and one-sided entropy bounds in two frames. | The inward response and proper volume change throughout a stationary band. [One track and an endpoint ratio](three_rims.md) give a second test. |
+| [Two rims](turn_band.md) | One oblique optical profile and the sign of one [local contrast](tangent_sign.md). | Two positive-weight means from the track alone. The full profile, endpoint registration and sign fix both responses pointwise. |
+| [One grazing comparison](turn_slope.md) | A first angular derivative at the pitch selected on the blank, with independent propagation and unit calibration. | Local release even on a changing spherical chart. [Two pitches](turn_pair.md) cancel one gradient in the registered exchange family. |
+| [Two moments](turn_balance.md) | Two independent estimates at the same randomized pitch and radius, with calibration across the band. | Matching moments force both profiles on their support and bound their mean square errors. |
+
+All four compare against a source weighed separately and a strength fixed before looking at motion. A static first variation gives the attraction of a test body on this domain. Extending it to interacting sources or outside these preparations needs further evidence.
+
+## Current experiments
+
 **What has been discharged?** On one registered family [P can recover the source](joined_probes.md) and [a conserved score](singlet_modes.md) gives the same entropy slope. [Fixed-volume stationarity](remote_volume.md) requires an independent spatial survey. The [light control](../row_27/joined_light.md) detects changing emission at constant transfer.
 
 **The [current comparison](physical_balance.md) isolates the proper-area premise.** Use [one charged return](field_survey.md) or two local flags for the source and [weighted crossings](rim_balance.md) or a [complete wave survey](proper_trace.md) for area and volume. A [landing azimuth and a volume moment](band_optics.md) can then test the mean release around a compact source. [Two launches](radial_beam.md) suffice on the class with at most one sign change of the release residual. The [general result](angle_completeness.md) explains when more angles are needed.

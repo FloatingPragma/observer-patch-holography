@@ -1,8 +1,15 @@
 # Gravity from shared records · experiment plan and prior work
 
-15 December 2026 · Reciprocal Seam v4 · [Results by comparison](GRAVITY.md) · [Row assessments](REVIEW.md) · [Spacetime paper](../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex)
+16 December 2026 · Reciprocal Seam v4 · [Results by comparison](GRAVITY.md) · [Row assessments](REVIEW.md) · [Spacetime paper](../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex)
 
 **Target.** On one identified family of small balls, prove that changing a material comparison forces a nonzero curvature change in the reconstructed spacetime. Use a finite implication from measured premises. A direct detection of a weak gravitational pull is unnecessary. A stationary mass, an inverse-square law with a predicted strength and a light-bearing prediction require additional results.
+
+## Smallest stationary trial
+
+1. Identify the same weighed pulse, blank and independently calibrated area gain on three physical rims at 1/4, 3/8 and 1/2 of the reference horizon. Preserve each station's own emission and reception records. Check the [flight window](row_27/pulse_window.md) separately from stationarity.
+2. Prove the two [one-sided entropy bounds](row_26/three_rims.md) in the empty collar or establish the equivalent signs with controlled small-ball errors. A bound on the number of colour records still needs a proof that it applies to proper area in each frame.
+3. Start with [four landing azimuths](row_26/two_launch.md) at launch sines 1/3 and 1/2. The [finite implication](row_26/TwoLaunch.lean) uses the two computed combinations. Hold out both arrival directions and the clock ratios. Alternatively compare two [weighted angular means](row_26/spatial_band.md) and the endpoint sine or tagged clock ratio under [ThreeRims.lean](row_26/ThreeRims.lean). [Two-rim alternatives](row_26/turn_band.md) require different signs or a physical anchor.
+4. On the [registered guide](row_26/turn_pitch.md) first distinguish [the pitch origins](row_26/pitch_origin.md) and [separate refraction](row_26/turn_medium.md). Match a crossing and verify the [independent clock comparison](row_27/turn_clock.md) before treating the local calibration as evidence of geometry.
 
 ## First test on a common source
 
