@@ -23,6 +23,11 @@ the banks recover that price using pulses on the charged
 links. Reversing the plane order reverses the signed tap
 on the same trials that measure charge and exchange.
 
+The [neutral visitor](electric/README.md) weighs a moving
+charge from energy returned to a square on the other sheet.
+The [v4 end receivers](electric/CUT.md) reject independent
+motion at four counts on the registered two-charge path.
+
 ## What is measured?
 
 Use the [filled guide](../packet/WORK.md) with eight
