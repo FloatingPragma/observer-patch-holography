@@ -4,6 +4,25 @@
 
 **The observer measurement and objective reality are two different claims.** The [field probes at 73](row_27/marked_clock.md) resolve both the direction of arrival and the launch correlation. The observers can agree on those events. A gravitational claim concerns the geometry they reconstruct together. The same source must predict a free release, a clock interval and a bearing there.
 
+## Can one calibration connect clock phase and regional entropy?
+
+**Yes for the four tested changes on a prepared reference.** In the [six-holder comparison](row_26/joint_clock.md), an odd-exchange probability of .20800082 fixes the contact phase conversion and the entropy change per score unit on each interior triple. The central triple responds to the outer change even though both adjacent pairs individually miss it. A three-colour control gives only five sixths of the predicted response. No positive common scale works for *all* variations of these complete pair and triple registers. The choice of physical regions, observables and permitted variations therefore matters. The calibrated contact phase still leaves [proper duration per record](row_27/weak_area.md#what-a-second-standard-would-fix) open.
+
+## How could we prove that the source gravitates?
+
+**Ask whether the same quantity predicts what it costs to change a measured length.** At 290 the dephased and outer preparations give identical one-visit pulse responses. The [two-visit detector](row_26/work_metric.md) reads 1/6 and 1/4. It recovers the pressure in the local conservation law on the stationary arms. There is a way to distinguish this pressure from the work predicted by the simplest scalar action for the same wave.
+
+| Change from dephased at 290 | Pressure change from two visits | Predicted work derivative for the static scalar |
+|---|---:|---:|
+| Outer | +1/12 | 0 |
+| Inner | 0 | +1/(6√2) |
+
+Use a small, independently calibrated change in log proper length at fixed local proper duration and cross section. Account for the support and compare both signs of the change. The table uses the action sign convention in the detector calculation. A common nonzero gain and a background offset preserve the **different zeroes**. The first column of numbers is obtained on simulated preparations. The work column is a prediction from varying the static scalar action. Its failure to reproduce the pressure excludes that coupling for this source. The physical work measurement is open. One can recover the pressure from a [spatial variation of the measured waves](row_26/work_second.md), but that variation still needs a physical interpretation as strain.
+
+**Survey the same regions separately.** In a [two-way clock experiment](row_27/weak_clock.md) all five pairs can exchange weak signals twice while retaining distinguishable source readings across repeated trials. [Four contrasts per pair](row_27/weak_gains.md) remove stable detector gains. The contacts constrain the chart duration per count. Each holder's proper duration and lapse can still change together. A [second clock standard](row_27/weak_area.md#what-a-second-standard-would-fix) would measure the relative drift with five ratios. The resulting area bounds assume a static tube, fixed volume and a known mass coefficient. They do not survey a sphere or establish the sign of a change. Proper radial spacing and transverse separation must be tested together.
+
+**Fix the coupling before predicting the pull.** On independently surveyed balls of matched proper volume, derive the positive boundary entropy cost η per area from ordinary material, with the record and boundary convention fixed. Test δS + η δA = 0 on other variations and sizes. Saturation of the appropriate bound for two-sided variations is one sufficient route. Establish that the regional modular response uses the same conserved material stress in enough observer directions, in the same units. Under [G1–G6 and the regional error bounds](../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L254-L293), the limiting relation gives G_N = 1/(4η) in the paper's units. Using the measured pull to choose η would lose the strength prediction. The exterior solution must then predict the observers' release, light and clock comparisons. The current calculations stop short of these premises.
+
 ## What has been proved about the source?
 
 **The six holders can recover a wave equation and a conserved source from separate records.** On 288–291–290–481–483–480, two colour changes cancel exactly on a [shared active contact](row_26/pair_increment.md). A [phase comparison](row_26/pair_sign.md) gives its orientation. The resulting [wave action](row_26/pair_ruler.md) predicts every launch column through eight visits. Its conserved charge agrees with the independently read total on any one-marker launch. The [local boundary correction](row_26/pair_flux.md) vanishes on four stationary changes. All twelve regional entropy slopes agree in the registered comparison units.
