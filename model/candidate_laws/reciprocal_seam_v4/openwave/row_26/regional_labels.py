@@ -1,5 +1,6 @@
 """Feasibility and obstruction using only the ordered triple's four distinct scores."""
 
+from functools import lru_cache
 from flint import acb_mat, arb, ctx
 
 from . import regional_scale as rs
@@ -21,11 +22,15 @@ def labels(column):
     return [sum(column[:3]), *column[3:]]
 
 
-def combination():
-    """Select stationary modes before B. Match the four labels at LOW."""
+MODES = (("000012", -17431), ("000001", 46825), ("001122", 200000))
+
+
+@lru_cache(maxsize=1)
+def columns():
+    """Four fixed columns including the uniform reference, at 1024 bits."""
     with ctx.workprec(1024):
         entries = []
-        for word, centre in (("000012", -17431), ("000001", 46825), ("001122", 200000)):
+        for word, centre in MODES:
             eye, h, obs = rs.ref.support(tuple(map(int, word)))
             if centre == 200000:
                 # Reduce the exact eigenvalue 2 to the helper's checked root 1.
@@ -33,14 +38,27 @@ def combination():
             (v,) = rs.ref.traces(eye, h, obs[:6], (centre,), rounds=630)
             entries.append(v)
         entries.append([arb(1) / 3] * 3 + [arb(0), arb(1) / 27, arb(1)])
-        a = acb_mat([labels(v) for v in entries]).transpose()
-        assert abs(a.det()) > arb("1e-6")
-        weights = a.solve(acb_mat([[v] for v in labels(rs.target(arb(LOW)))]))
+        return entries
+
+
+def solve(beta):
+    """Stationary weights and the independently predicted signs at beta."""
+    entries = columns()
+    a = acb_mat([labels(v) for v in entries]).transpose()
+    assert abs(a.det()) > arb("1e-6")
+    weights = a.solve(acb_mat([[v] for v in labels(rs.target(beta))]))
+    signs = acb_mat([v[:3] for v in entries]).transpose() * weights
+    return weights, signs
+
+
+def combination():
+    """Select stationary modes before B. Match the four labels at LOW."""
+    with ctx.workprec(1024):
+        weights, signs = solve(arb(LOW))
         assert all(
             z.imag.contains(0) and z.real > arb("1e-7") and z.real.rad() < arb("1e-20")
             for z in weights.entries()
         )
-        signs = acb_mat([v[:3] for v in entries]).transpose() * weights
         assert (signs[2, 0] - signs[0, 0]).real > arb(".13")
         return [float(z.real) for z in weights.entries()]
 
