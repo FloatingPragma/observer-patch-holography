@@ -16,6 +16,10 @@ ladder matches the calibration and misses the split. Encoding all
 [Predictions](compare.py) · [Direct checks](test_points.py) ·
 [Scalar implications in Lean](Point.lean) · [Calibration at 1950](CLOCK.md)
 
+The [Level 202 comparison](STAR.md) recovers both exchange
+and electric coefficients at D without supplying either.
+It checks the scale transfer on a second set of charged records.
+
 The [two-offer comparison](PAIR.md) uses exchange on these
 same lines. Both supplies select the same resting doublet
 as the plane-order detector. Joint transfer probabilities
