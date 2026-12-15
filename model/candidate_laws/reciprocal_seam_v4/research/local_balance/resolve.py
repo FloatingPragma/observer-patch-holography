@@ -49,7 +49,10 @@ def isolate(early, later):
 
 def solve(hits):
     t, u, v = moments(hits)
-    _, q = eigh(t, subset_by_index=[WIDTH-LINES, WIDTH-1])
+    values, basis = eigh(t)
+    if values[0] < -RADIUS or values[-LINES-1] > RADIUS:
+        raise ValueError("Incompatible with ten positive lines")
+    q = basis[:, -LINES:]
     b, a, late = (q.conj().T @ x @ q for x in (t, u, v))
     floor = float(np.linalg.eigvalsh(b)[0])-RADIUS
     if floor <= 0:

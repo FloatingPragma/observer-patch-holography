@@ -1,0 +1,87 @@
+# Can an observer at one address weigh a charge?
+
+**A local release and comparison with a store put the lowest
+price between .3926906 and .3927075 radians per count.** Four
+independent simulations give overlapping intervals. A directed
+transfer gives the same price from its acceptance fraction and
+current. Neither inversion uses a known charged frequency.
+
+This is the [four-seat comparison law](../turning_scale/README.md)
+with a different instrument. The addresses form a periodic
+array with four sites on each of three axes. The observer at
+address zero operates a source and a stationary store there.
+Other receivers are needed for the spatial test. They match
+release and port labels, phase settings and numbers of continuing
+records after their own release, including waits. The comparison
+uses a supplied common calibration. No laboratory mass fixes it.
+
+[Decisions](PLAN.md) · [Local inference](CLOCK.md) ·
+[Frozen arrival comparison](FORECAST.md) · [Current and work](CURRENT.md)
+
+## What is localized?
+
+The observer offers one extra lower or removes one lower at
+address zero. On accepted additions or vacancies about 92.62%
+of the absolute excess is there at release. The other occupied
+ports constrain the emitted packet. At count seven only
+.0117% remains at that address. The local receiver can weigh
+the lowest contributing line because the interfering records
+also carry its phase.
+
+The mean excess work of an accepted packet is about 1.3144
+with energy standard deviation .4269. The lowest line is a
+uniform mode. The packet and this line answer different
+questions. A persistent localized rest object would require
+other evidence.
+
+| Local booking | Lowest line | From directed current |
+| --- | ---: | ---: |
+| Addition on line 1 | .3926907 to .3927075 | .392658 to .392746 |
+| Addition on line 2 | .3926906 to .3927075 | .392655 to .392744 |
+| Vacancy on line 1 | .3926906 to .3927075 | .392654 to .392743 |
+| Vacancy on line 2 | .3926907 to .3927075 | .392655 to .392744 |
+
+The local interval and a neutral measurement predict all
+1,024 held-out address differences. A changed route with
+the same spatial symmetries gives the same ideal local
+record at every count. It misses 352 address differences.
+The price does not determine the routing.
+
+## What makes the work test different?
+
+A phase impulse on the entire guide excites both frequency
+branches. Two preparations with the same clock reading give
+currents of −.11817 and +.32528 at one count. Exchanging a
+single rest port with the moving port instead gives +.22672
+on both accepted channels at counts zero, one, three and
+seven. About 21.13% of attempts fail and heat the guide.
+
+A [separate six-site supply](CURRENT.md#who-pays-for-the-refusals)
+covers the work on both outcomes. It uses an ideal coherent
+average of contacts and a path selected after the prices
+were known. The calculation checks their consequences. It
+provides no implementation of these controls by scheduled v4
+and no independent calibration from a measured particle.
+
+## Scope and replay
+
+These comparisons use a prepared finite array. They leave
+open whether the registered law selects such a localized
+charge, whether it has the electron's laboratory identity
+and how to calibrate a physical rest mass independently.
+They use no 511 keV anchor and request no OpenWave credit.
+The [preparation, spatial turn test and battery](../turning_scale/README.md)
+retain their stated domain.
+
+From the repository root run
+
+```sh
+python -m model.candidate_laws.reciprocal_seam_v4.research.local_balance
+python -m pytest -q model/candidate_laws/reciprocal_seam_v4/research/local_balance
+```
+
+Append `--raw` to the first command for all marginal counts.
+The [tests](test_local.py) include an independent propagation
+on all active occupation words, a wrong-support input and
+alternative controllers. All frequencies are on the local
+continuing-record scale.

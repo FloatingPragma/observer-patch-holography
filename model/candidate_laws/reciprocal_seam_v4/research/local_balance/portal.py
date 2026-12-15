@@ -48,10 +48,10 @@ class Receiver:
         """One coherent arm contains a successful transfer and a reverse contact."""
         v, selected, p = self.release(bank, line)
         a = selected.reshape(64, 4)
-        pulse = self.step.conj().transpose(0, 2, 1) if bank else self.step
         for _ in range(length):
-            yield p, np.vdot(v, a.ravel())
-            a = np.einsum("kij,kj->ki", pulse, a)
+            overlap = np.vdot(v, a.ravel())
+            yield p, overlap.conjugate() if bank else overlap
+            a = np.einsum("kij,kj->ki", self.step, a)
 
     def positions(self, bank, line, t):
         """Work in the actual 256 seats after collecting the local delivery bit."""
