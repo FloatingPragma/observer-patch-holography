@@ -1,0 +1,179 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r3000",
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "holders": {
+    "A": 1549354427,
+    "B": 1549354425,
+    "C": 1549354378,
+    "D": 1549354381,
+    "E": 1549354383,
+    "F": 1549354430,
+    "G": 1549354373,
+    "H": 1549354375,
+    "I": 1549354418
+  },
+  "roles": {
+    "HGI": [
+      1,
+      3
+    ],
+    "FBA": [
+      3,
+      5
+    ]
+  },
+  "order": "left, centre, right. Rows at start, columns at end.",
+  "baseline_and_slope_per_switch": [
+    [
+      [
+        "1/2",
+        "1/4",
+        "1/4"
+      ],
+      [
+        "1/2",
+        "1/4",
+        "1/4"
+      ],
+      [
+        "0",
+        "1/2",
+        "1/2"
+      ]
+    ],
+    [
+      [
+        "0",
+        "-9/16",
+        "9/16"
+      ],
+      [
+        "0",
+        "9/16",
+        "-9/16"
+      ],
+      [
+        "0",
+        "0",
+        "0"
+      ]
+    ]
+  ],
+  "middle_recorded": [
+    [
+      [
+        "1/2",
+        "1/4",
+        "1/4"
+      ],
+      [
+        "1/2",
+        "1/4",
+        "1/4"
+      ],
+      [
+        "0",
+        "1/2",
+        "1/2"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0"
+      ]
+    ]
+  ],
+  "centre_binary_records": [
+    [
+      [
+        "1/2",
+        "1/6"
+      ],
+      [
+        "1/6",
+        "1/6"
+      ]
+    ],
+    [
+      [
+        "1/5",
+        "-1/5"
+      ],
+      [
+        "-1/20",
+        "1/20"
+      ]
+    ]
+  ],
+  "high_minus_low": {
+    "both": {
+      "HGI": {
+        "central_mismatch": "-4500145/8973275136",
+        "outer_mismatch": "-4500145/8973275136",
+        "determinant": "13500435/11964366848",
+        "middle_recorded_mismatch": "0"
+      },
+      "FBA": {
+        "central_mismatch": "-4500145/8973275136",
+        "outer_mismatch": "-4500145/8973275136",
+        "determinant": "13500435/11964366848",
+        "middle_recorded_mismatch": "0"
+      }
+    },
+    "opposite": {
+      "HGI": {
+        "central_mismatch": "-900029/3888955392",
+        "outer_mismatch": "-900029/3888955392",
+        "determinant": "2700087/5185273856",
+        "middle_recorded_mismatch": "0"
+      },
+      "FBA": {
+        "central_mismatch": "900029/3888955392",
+        "outer_mismatch": "900029/3888955392",
+        "determinant": "-2700087/5185273856",
+        "middle_recorded_mismatch": "0"
+      }
+    },
+    "GHI_only": {
+      "HGI": {
+        "central_mismatch": "-4500145/14209026048",
+        "outer_mismatch": "-4500145/14209026048",
+        "determinant": "4500145/6315122688",
+        "middle_recorded_mismatch": "0"
+      },
+      "FBA": {
+        "central_mismatch": "0",
+        "outer_mismatch": "0",
+        "determinant": "0",
+        "middle_recorded_mismatch": "0"
+      }
+    },
+    "BFA_only": {
+      "HGI": {
+        "central_mismatch": "0",
+        "outer_mismatch": "0",
+        "determinant": "0",
+        "middle_recorded_mismatch": "0"
+      },
+      "FBA": {
+        "central_mismatch": "-4500145/5235750912",
+        "outer_mismatch": "-4500145/5235750912",
+        "determinant": "13500435/6981001216",
+        "middle_recorded_mismatch": "0"
+      }
+    }
+  }
+}

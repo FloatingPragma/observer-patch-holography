@@ -1,0 +1,215 @@
+{
+  "scope": "Prepared v4 mismatch rates. Proper area and wave responses are predictions to test.",
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r3000",
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "holders": {
+    "A": 1549354427,
+    "B": 1549354425,
+    "C": 1549354378,
+    "D": 1549354381,
+    "E": 1549354383,
+    "F": 1549354430,
+    "G": 1549354373,
+    "H": 1549354375,
+    "I": 1549354418
+  },
+  "roles": {
+    "HGI": [
+      1,
+      3
+    ],
+    "FBA": [
+      3,
+      5
+    ]
+  },
+  "source_and_required_responses": {
+    "both": {
+      "HGI": {
+        "mismatch_per_unit_dial": "-4500145/1121659392",
+        "logical_entropy_slope": -0.005289214854045479,
+        "required_eta_area_slope_at_fixed_volume": 0.005289214854045479,
+        "required_eta_times_limit_s_delta_H_D_at_fixed_volume": -0.00010522558613705196
+      },
+      "FBA": {
+        "mismatch_per_unit_dial": "-4500145/1121659392",
+        "logical_entropy_slope": -0.005289214854045479,
+        "required_eta_area_slope_at_fixed_volume": 0.005289214854045479,
+        "required_eta_times_limit_s_delta_H_D_at_fixed_volume": -0.00010522558613705196
+      }
+    },
+    "opposite": {
+      "HGI": {
+        "mismatch_per_unit_dial": "-900029/486119424",
+        "logical_entropy_slope": -0.002440839523970974,
+        "required_eta_area_slope_at_fixed_volume": 0.002440839523970974,
+        "required_eta_times_limit_s_delta_H_D_at_fixed_volume": -4.855895944175616e-05
+      },
+      "FBA": {
+        "mismatch_per_unit_dial": "900029/486119424",
+        "logical_entropy_slope": 0.002440839523970974,
+        "required_eta_area_slope_at_fixed_volume": -0.002440839523970974,
+        "required_eta_times_limit_s_delta_H_D_at_fixed_volume": 4.855895944175616e-05
+      }
+    },
+    "GHI_only": {
+      "HGI": {
+        "mismatch_per_unit_dial": "-4500145/1776128256",
+        "logical_entropy_slope": -0.0033402416167326717,
+        "required_eta_area_slope_at_fixed_volume": 0.0033402416167326717,
+        "required_eta_times_limit_s_delta_H_D_at_fixed_volume": -6.645199555303361e-05
+      },
+      "FBA": {
+        "mismatch_per_unit_dial": "0",
+        "logical_entropy_slope": 0.0,
+        "required_eta_area_slope_at_fixed_volume": -0.0,
+        "required_eta_times_limit_s_delta_H_D_at_fixed_volume": 0.0
+      }
+    },
+    "BFA_only": {
+      "HGI": {
+        "mismatch_per_unit_dial": "0",
+        "logical_entropy_slope": 0.0,
+        "required_eta_area_slope_at_fixed_volume": -0.0,
+        "required_eta_times_limit_s_delta_H_D_at_fixed_volume": 0.0
+      },
+      "FBA": {
+        "mismatch_per_unit_dial": "-4500145/654468864",
+        "logical_entropy_slope": -0.009064904143928871,
+        "required_eta_area_slope_at_fixed_volume": 0.009064904143928871,
+        "required_eta_times_limit_s_delta_H_D_at_fixed_volume": -0.0001803405378950607
+      }
+    }
+  },
+  "static_band_scope": "Separate analytic controls per unit M in unit de Sitter radius. No v4 geometry supplied.",
+  "controls": {
+    "exact": {
+      "clock_ratio_log_derivative": 1.5999999999999988,
+      "profile": [
+        {
+          "radius": 0.25,
+          "m": 1,
+          "H": 64.0,
+          "D": 1.0,
+          "inward": 16.0,
+          "error_weights": {
+            "m": 1.3226195716071203,
+            "H": 0.0623800841895769,
+            "delta_Z": 0.13237712429686813
+          }
+        },
+        {
+          "radius": 0.375,
+          "m": 1,
+          "H": 18.962962962962962,
+          "D": 1.0,
+          "inward": 7.111111111111111,
+          "error_weights": {
+            "m": 2.208625862417507,
+            "H": 0.21989432138932286,
+            "delta_Z": 0.4666389648700359
+          }
+        },
+        {
+          "radius": 0.5,
+          "m": 1,
+          "H": 8.0,
+          "D": 1.0,
+          "inward": 4.0,
+          "error_weights": {
+            "m": 4.148548632608141,
+            "H": 0.5579444347602155,
+            "delta_Z": 1.184016994374945
+          }
+        }
+      ]
+    },
+    "same_shear": {
+      "clock_ratio_log_derivative": 1.721904979390606,
+      "profile": [
+        {
+          "radius": 0.25,
+          "m": 1,
+          "H": 64.0,
+          "D": 1.0161374306091975,
+          "inward": 16.25819888974716,
+          "error_weights": {
+            "m": 1.3226195716071203,
+            "H": 0.0623800841895769,
+            "delta_Z": 0.13237712429686813
+          }
+        },
+        {
+          "radius": 0.375,
+          "m": 1,
+          "H": 18.962962962962962,
+          "D": 1.0568856133953362,
+          "inward": 7.515631028589057,
+          "error_weights": {
+            "m": 2.208625862417507,
+            "H": 0.21989432138932286,
+            "delta_Z": 0.4666389648700359
+          }
+        },
+        {
+          "radius": 0.5,
+          "m": 1,
+          "H": 8.0,
+          "D": 1.1443375672974065,
+          "inward": 4.577350269189626,
+          "error_weights": {
+            "m": 4.148548632608141,
+            "H": 0.5579444347602155,
+            "delta_Z": 1.184016994374945
+          }
+        }
+      ]
+    },
+    "same_clock_ratio_isotropic": {
+      "clock_ratio_log_derivative": 1.5999999999999943,
+      "profile": [
+        {
+          "radius": 0.25,
+          "m": 1,
+          "H": 0.0,
+          "D": -0.3454915028125276,
+          "inward": -5.527864045000442,
+          "error_weights": {
+            "m": 1.3226195716071203,
+            "H": 0.0623800841895769,
+            "delta_Z": 0.13237712429686813
+          }
+        },
+        {
+          "radius": 0.375,
+          "m": 1,
+          "H": 0.0,
+          "D": 1.147805859480144,
+          "inward": 8.16217500074769,
+          "error_weights": {
+            "m": 2.208625862417507,
+            "H": 0.21989432138932286,
+            "delta_Z": 0.4666389648700359
+          }
+        },
+        {
+          "radius": 0.5,
+          "m": 1,
+          "H": 0.0,
+          "D": 4.23606797749978,
+          "inward": 16.94427190999912,
+          "error_weights": {
+            "m": 4.148548632608141,
+            "H": 0.5579444347602155,
+            "delta_Z": 1.184016994374945
+          }
+        }
+      ]
+    }
+  },
+  "v4_proper_area": null,
+  "v4_proper_volume": null,
+  "v4_optical_shear": null,
+  "v4_coupling": null
+}

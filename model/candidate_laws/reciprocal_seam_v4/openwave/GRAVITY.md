@@ -6,6 +6,10 @@
 
 ## Which observations could settle OW-26?
 
+**[The missing equality](row_26/physical_balance.md) now has two local tests.** Two answers on G's own clock and one [charged return](row_26/field_survey.md) at D on separately prepared copies predict the same required whole-area slope. B and C have the opposite sign on the paired drive. The original field and write histories cannot distinguish either change. The [weighted crossings](row_26/rim_balance.md) and [proper wave trace](row_26/proper_trace.md) would test the geometric prediction independently.
+
+**[One oblique ray](row_26/band_optics.md) and one measured volume moment determine a mean release.** [Two angles](row_26/radial_beam.md) decide the full profile if its difference from inverse square changes sign at most once. An explicit smooth alternative passes both angles and fails a third when that restriction is removed. The band geometry and strength inputs remain open on v4.
+
 **Start with the [two independent entropy responses](row_26/matched_sources.md).** On repeated, prepared copies G and B each compare two local exchange records. Either group can change alone while every unprobed pair keeps the same distribution. The [finite entropy balance](row_26/nested_screen.md) holds on both groups. If that balance applies to their proper boundaries, no single smooth number can supply both areas and both volumes. A single field can still give distinct readings at different places.
 
 The [connected boundaries](row_26/overlap_cuts.md) reject every tested additive colour total. [Individual class reports](row_26/class_screen.md) pass that narrower inequality and predict a [specific exit fraction](row_26/interface_exits.md) if they give the ordinary areas. A [positive cut with free offsets](row_26/hub_cuts.md) can reproduce all local slopes by construction. The decisive measurement needs independently located regions. At the same visits, [local waiting statistics](row_27/singlet_clock.md) change while the first possible arrival stays fixed.
