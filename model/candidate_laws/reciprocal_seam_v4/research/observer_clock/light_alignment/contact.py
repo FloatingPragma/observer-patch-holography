@@ -27,9 +27,22 @@ def paired(records):
     return clean, left, list(map(int, scores))
 
 
-def audit(records, offsets, stride):
+def end_budget(first, last):
+    """Uniform half-unit allowance from two complete local end runs, with no central data."""
+    bound = int(max(a.TOL))
+    for curve in (first, last):
+        diff = abs(np.diff(curve, axis=0))
+        bound += min(int(diff[parity::2].max()) for parity in (0, 1))
+    return bound
+
+
+def audit(records, offsets, stride, *, use_ends=False):
     clean, phase, scores = paired(records)
     width = int(abs(clean-2*records).max())
+    if use_ends:
+        width = end_budget(records[0], records[2])
+        if abs(clean-2*records).max() > width:
+            raise ValueError("Endpoint allowance does not cover this control")
     channels = a.CHANNELS["both"]
     _, raw = a.align(*a.windows(records, offsets, stride), channels)
     matches, _ = a.align(*a.windows(clean, offsets, stride), channels, exact=True)
@@ -38,5 +51,35 @@ def audit(records, offsets, stride):
     if correct not in matches or correct not in nearby:
         raise ValueError("Lost true alignment")
     return dict(left_idle_start=phase, idle_max_micro=scores, width_half_micro=width,
-                pooled=matches, possible=len(nearby),
+                pooled=matches, possible=nearby,
                 cadence=sorted({(v, w) for (_, v), (_, w) in nearby}))
+
+
+def choose(left, right, candidates, width):
+    """Pick a single intervening packet using endpoint predictions alone."""
+    if len(candidates) < 2 or any(v != 2 or w != 2 for (_, v), (_, w) in candidates):
+        raise ValueError("Require competing double-stride assignments")
+    times = np.arange(63, 94, 2)
+    forecast = np.array([-left[x+times]-right[y+times] for (x, _), (y, _) in candidates])
+    i, j = np.triu_indices(len(candidates), 1)
+    difference = abs(forecast[i]-forecast[j])
+    separation = difference.max(axis=2).min(axis=0)
+    selected = int(separation.argmax())
+    # Residual in half-millionths. Each prediction box includes all three homes.
+    margins = 2*difference[:, selected]-2*(a.TOL+3*width)
+    return int(times[selected]), forecast[:, selected], int(margins.max(axis=1).min())
+
+
+def extra(records, offsets, audit_result):
+    width = audit_result["width_half_micro"]
+    candidates = audit_result["possible"]
+    left = records[0, a.START-offsets[0]:]
+    right = records[2, a.START-offsets[1]:]
+    n, forecast, margin = choose(left, right, candidates, width)
+    clean, _, _ = paired(records)
+    targets = (2*records[1, a.START+n], clean[1, a.START+n])
+    accepted = []
+    for middle in targets:
+        ok = (abs(2*forecast-middle) <= a.TOL+3*width).all(axis=1)
+        accepted.append([candidates[j] for j in np.flatnonzero(ok)])
+    return dict(stop=n, margin_half_micro=margin, accepted=accepted)
