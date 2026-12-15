@@ -2,6 +2,10 @@
 
 16 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
 
+**What survives the clock calibration?** An [interval ratio](row_26/gate_ratio.md) tests the optical change that [a held ray](row_27/cone_ray.md) should see. A [logarithmic clock score](row_27/rim_log.md) can agree under different propagation laws. [Direct echo means](row_27/cap_delay.md) and [local face readings](row_27/face_scale.md) do not independently identify physical area. On the same nine, [two measured parity bits](row_26/price_angles.md) predict the angular means.
+
+**How tightly do the charges travel?** A [charged triple](row_13/charged_span.md) can fit five places through write 14. The next stop forces a tail on every tested launch. [Two separated probes](row_23/alternating_price.md) distinguish exposure order even at matched total work. Neither test gives a breakup energy.
+
 **Can the same clock change mean different things?** One [bare receiver](row_04/tap_clock.md) separates collision phases from a common delay. [A charged pulse](row_23/idle_work.md) calibrates [two relative frequencies](row_13/locked_pair.md) across preparations, while a [triple](row_13/triple_front.md) cannot avoid every meeting on the stated guides. A supplied clock scale and a relative line leave the rest energy open.
 
 **Can a shared answer test geometry?** A [three-valued answer](row_26/common_area.md) predicts the two conditional differences of an independent, volume-corrected area observation. The [six-write source detector](row_26/two_doors.md) can distinguish both entropy directions. Its [timing contrasts](row_27/return_fringe.md) cannot simply be used as the area on the fixed-volume tests.

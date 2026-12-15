@@ -6,6 +6,8 @@
 
 ## First compare the same boundary from both sides
 
+Start with the [early return relative to two received tags](row_26/gate_ratio.md). Its predicted changes have opposite signs near Inner and Outer. Keep the [angular selection control](row_26/shell_cone.md) and the [oblique pulse](row_27/cone_ray.md) independent. Record the signed radial change at Inner and the proper shell volume separately. The [guide](row_27/middle_guide.md) checks tag spacing but has no calibrated round rim. The [nine-holder entropy result](row_26/angular_caps.md) supplies a separate test of any proposed area detector.
+
 At a common stop measure the proposed area and volume independently of the colour labels. Test whether both sides can report the same calibrated score. If so, compare [three conditional means](row_26/common_area.md) before changing any preparation. Otherwise use [four blind contrasts](row_26/two_units.md) on the whole release. Reject any rule that defines area by the answer it should predict. A calibrated [rim shift](row_26/RimShift.lean) tests the volume correction.
 
 Then test [a mean sign with one clock average](row_26/rim_mean.md) or, on an independently weighed compact pulse, [a radial profile with one deadline per shell](row_26/one_threshold.md). These calculations assume a common stationary geometry for clocks and signals. No link between the colour sectors and the full pulse has been established.

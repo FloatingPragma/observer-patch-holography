@@ -1,0 +1,32 @@
+{
+  "scope": "Supplied stationary profiles, Middle launch sine 1/3, conditional predictions only",
+  "mass_step": 0.0001,
+  "blank": {
+    "radar": 0.15507746415191975,
+    "landing": 0.09380696239312991,
+    "incidence": 0.23572673404939676,
+    "bend": -0.010303213011595258,
+    "proper_excess": 0.011975911914555755,
+    "chart_return": 0.32307358136890413
+  },
+  "trial": {
+    "radar": 0.15511747783979307,
+    "landing": 0.09383625805273227,
+    "incidence": 0.2357372214578578,
+    "bend": -0.010263429943531854,
+    "proper_excess": 0.011979662762540259,
+    "chart_return": 0.3231576548585632
+  },
+  "bulge": {
+    "radar": 0.15511747783979307,
+    "landing": 0.09379225122883916,
+    "incidence": 0.2357372214578578,
+    "bend": -0.01030743676742496,
+    "proper_excess": 0.011973937302770346,
+    "chart_return": 0.3231514786918602
+  },
+  "per_unit_mass": {
+    "bend": 0.39763057323887735,
+    "proper_excess": 0.0374908659322806
+  }
+}
