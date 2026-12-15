@@ -10,6 +10,94 @@ to the name electron.
 
 [Preparations](modes.py) · [Registered flight](guide.py) · [Terminal experiment](weigh.py) · [Reader](meter.py) · [Readings](weigh.json) · [Independent replay](test_weigh.py) · [Algebra](Reading.lean)
 
+**[Separate charged motion from neutral exchange](sharp_scale.md).**
+With neutral exchange cancelled, the first two returns of the lower
+predict the third on all four fields. With exchange active the same
+prediction misses by over .036 on each field.
+
+**[Weigh the response to a pulse with uneven spacings](recoil_work.md).**
+The first recoil predicts the change of incident energy at
+three crossings. On every fixed nonconstant assignment of positions to
+the eight holders, the recoil per sweep drops by over 6% at
+the second stop on the lowest prepared doublet.
+
+**[Read the neutral order with the charge](charge_order.md).**
+Observers distinguish the paired input from a turn by asking
+where the lower returns. At a chord resolution of .0003 all
+59 close frequency pairs have distinct charge profiles.
+
+**[Turn the doublet with and without the donor](donor_turn.md).**
+Two orders give opposite signs on a transfer of the donor's
+neutral label. Releasing the donor along with the charge gives
+630 distinct frequencies at the same inventory.
+
+**[Weigh a charge against a moving neutral background](displacement.md).**
+On the lowest neutral doublet the donor's odd comparison succeeds
+with probability .26 inside the charged cell and .81 at the
+fourth neutral seat. Of 280 stationary frequencies, 276 admit
+a pulse to a lower duration price on the eight-holder arm.
+
+**[Return the charge to a second opening](return_sign.md).**
+The sign in the two-charge comparison reverses when a vacancy
+replaces the parked reference or the weak centre acts on the
+received pair. The charge readings at the start are identical.
+
+**[Repeat the weighing on Level 202](level_202.md).** On matched
+guides 352 probabilities agree. Seven local tests determine which
+charge phases restore the reading after a change of electric field.
+
+**[Read a second label with the charge](companion.md).** The upper
+from the repair lets a distant observer recover a quantum signal
+both with the lower and on separate trials without it. The same
+held price allows opposite responses to a second sweep after a push.
+
+**[Time a charge signal in both directions](round_trip.md).**
+At 1950 the local clock shift and slow recoil fail a common
+rest-energy test even if the units depend on sphere level.
+Three levels agree on a local ratio of electric and exchange
+prices. The Level 202 primary gives no cosmic age of formation.
+
+**[Check the other colour singlet](singlet.md).** Two lowers
+and three positive colours carry the same charge. Their minimum
+duration response lies above .347 radians per count.
+
+**[Select the lowest stationary line](duration.md).** Two visits
+separate the measured line from every orthogonal input at fixed
+inventory. Its duration response and sweep clock differ.
+
+**[Test neutral companions](neutral_seats.md).** At fixed upper
+count only the uniform neutral preparation preserves every
+tested charge frequency. No two-state code on this held line
+can hide all of its directions from the motion test.
+
+**[Send the weighed line](send_line.md).** From a sharp lower,
+six charged turns and integer waits prepare either stationary
+comparison. After 64 free sweeps the far detector recovers the
+lower line on over 38% of lower launches.
+
+**[Weigh one lower from its response to a second](source_push.md).**
+Charge counts at two stops recover the impulse and inertia and
+predict the localized clock reading. A fourth impulse tests
+the predictions from the first three.
+
+**[Test two negative arrivals](two_lowers.md).** Using 511 keV as
+an input, the joint detector gives 1021.998 to 1022.002 keV on
+matched contacts. Delivering a donor through the first receiving
+cell changes the electric cost and breaks that doubling.
+
+**[Weigh just the receiving arm](single_end.md).** Two matched
+exchange-sign readings give the stabilization energy of one lower.
+The independently measured donor price adds to it on the balanced
+guide. [Which sign arrives?](reception.md) A second contact converts
+a neutral phase into coherence between charged positions.
+
+**[Measure a charge gap and predict motion](gap.md).** Holder 1950
+reads the same gap at 16 placements on the alternating preparation.
+All 12,870 arrangements enter the test for lower lines. The gap
+predicts both mobile arms on the repeated interior. Releasing the
+finite ends reveals a lower line. The price belongs to the joint
+comparison of a charge and a deficit.
+
 **[Test the exchange sign of the weighed lower](fork.md).**
 Two copies return to the same holders by eleven routes. Three
 local pulses isolate a pair with opposite permutations. On all
@@ -470,6 +558,27 @@ python -B -W error -m "$p.emission"
 python -B -W error -m "$p.exchange"
 python -B -W error -m "$p.impulse"
 python -B -W error -m "$p.formation"
+python -B -W error -m "$p.gap"
+python -B -W error -m "$p.gap_motion"
+python -B -W error -m "$p.gap_sign"
+python -B -W error -m "$p.single_end"
+python -B -W error -m "$p.two_lowers"
+python -B -W error -m "$p.source_push"
+python -B -W error -m "$p.send_line"
+python -B -W error -m "$p.round_trip"
+python -B -W error -m "$p.neutral_seats"
+python -B -W error -m "$p.companion"
+python -B -W error -m "$p.level_202"
+python -B -W error -m "$p.return_sign"
+python -B -W error -m "$p.displacement"
+python -B -W error -m "$p.recoil_work"
+python -B -W error -m "$p.sharp_scale"
+python -B -W error -m "$p.donor_turn"
+python -B -W error -m "$p.charge_order"
+python -B -W error -m "$p.duration"
+python -B -W error -m "$p.singlet"
+python -B -W error -m "$p.transfer_clock"
+python -B -W error -m "$p.reception"
 python -B -W error -m "$p.fork"
 python -B -W error -m "$p.dispersion"
 python -B -W error -m "$p.opening"
@@ -478,5 +587,7 @@ python -B -W error -m "$p.catalogue"
 python -B -W error -m "$p.charge_clock"
 python -B -W error -m pytest -q -p no:cacheprovider -o consider_namespace_packages=true --pyargs "$p"
 node model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/launch.mjs ../large-defect-collider
+node model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/gap.mjs ../large-defect-collider
 (cd Lean && lake env lean ../model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/Reading.lean)
+(cd Lean && lake env lean ../model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/Gap.lean)
 ~~~

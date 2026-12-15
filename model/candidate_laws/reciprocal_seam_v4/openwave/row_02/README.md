@@ -1,5 +1,96 @@
 # Row 02 · What could an observer use as a rest energy?
 
+**[Can one rest energy explain the returns?](charged_pair/sharp_scale.md)**
+After cancelling neutral exchange, observers infer the inertia of
+the charged motion from two returns and check it on a third. The
+inferred branch requires incompatible rest energies at two pitches
+if energy and momentum scale with cycle phase and cell pitch.
+
+**[How much work does the pulse supply?](charged_pair/recoil_work.md)**
+The charge kick predicts the incident exchange cost at every
+cell crossing. Even with unequal spacings and unequal elapsed
+times a constant velocity fails the two displacement tests
+on the prepared Level 202 line.
+
+**[Can a coarse clock hide the doublet?](charged_pair/charge_order.md)**
+At the tested resolution only one close frequency pair belongs
+to the four-pair sector. The lower probabilities differ by
+.05447 at one holder. A charge-only return reads the sector.
+
+**[Can observers turn both directions at fixed charge?](charged_pair/donor_turn.md)**
+Exchanging a neutral label with the donor permits a signed
+two-state comparison. With the donor isolated, the two weights
+of that doublet have different arm loads. Including the donor
+in the ordinary release separates all 630 lines.
+
+**[Where is the second quantum reading on the lowest charged doublet?](charged_pair/displacement.md)**
+On the Level 202 replica the fourth neutral in path order gives
+an odd answer on 81% of that line. Keeping the reader inside
+the charged cell gives 26%. The doublet concerns upper and
+vacancy labels. Its spatial rotation is undetermined.
+
+**[Do the received labels give the electron sign?](charged_pair/return_sign.md)**
+After flight between Level 202 observers, a two-charge return
+has a negative sign with the original reference. Substituting
+a vacancy reverses it. The weak centre also changes the return.
+
+**[What changes from Level 4 to Level 202?](charged_pair/level_202.md)**
+On a replica of a recorded strict opening, observers reproduce
+352 probabilities with the same preparation. A changed guide
+can preserve the local clock while suppressing distant arrivals.
+
+**[Weigh the charge with its neutral companion](charged_pair/companion.md).**
+The two labels from one repair give the original held price.
+A second quantum reading can reach the far cell even when the
+charge is absent. Its high recovery rate on charge arrivals
+excludes the lowest stationary line on this guide.
+
+**[Can sphere scaling explain the two readings?](charged_pair/round_trip.md)**
+On Level 4 a round trip rules out equating the held shift with
+the rest energy under one causal speed and translation ruler.
+Levels 1, 4 and 202 agree on a ratio of local prices. The initial
+Level 202 reports leave the epoch of particle formation open.
+
+**[Check every colour-singlet inventory at charge −1](charged_pair/singlet.md).**
+On eight receiving holders, adding the only possible colour
+singlet triple with a second lower raises the minimum above
+.347 radians per count against the same reference.
+
+**[Which free line has lowest duration response?](charged_pair/duration.md)**
+Two visits separate the finite-end line from every orthogonal
+input in each fixed neutral inventory. Its clock and duration
+readings differ on all four electric settings.
+
+**[Can neutral labels carry a second state?](charged_pair/neutral_seats.md)**
+For every fixed number of neutral uppers only the uniform input
+preserves the full measured charge history on the held lower line.
+
+**[Send the weighed line](charged_pair/send_line.md).** A sharp
+start and six exchange visits separated by integer waits prepare
+either held line. A second receiver tests the prediction after
+64 sweeps and distinguishes a law that passes the short tests.
+
+**[One lower pushes another](charged_pair/source_push.md).** Two
+charge stops measure an inertia of 2.0001337 to 2.0001346 sweeps
+per squared cell on the first setting. They also predict the
+local clock and a fourth response without a supplied impulse.
+
+**[Two negative arrivals on one guide](charged_pair/two_lowers.md)**
+give twice the measured single-contact stabilization energy on
+matched preparations. A donor moved through the first cell changes
+that result. The 511 keV scale is supplied.
+
+**[Single-arm weighing](charged_pair/single_end.md)** uses the
+two exchange signs to price a lower against two sharp waits.
+Its price predicts an independent inertia reading. The detector
+can also [resolve coherence between charged positions](charged_pair/reception.md).
+
+**[A charge gap predicts the motion of both ends](charged_pair/gap.md).**
+On a Level 4 guide the measured separation between the lowest held
+line and the packed word predicts the mobile interior phase and
+inertia. An independent charge price per lower cancels. The
+finite guide has a lower stationary line.
+
 **[One source, two ways to weigh it](../rest_reference/stress.md)** gives a falsifiable relation between the work of a record and an exterior measurement. The [charged packet](charged_pair/README.md) supplies a relative rest frequency and recoil on a separate preparation. The two calibrations need a common source.
 
 **[Local charge and occupancy readings](../rest_reference/local_meter.md)** give the difference between two calibrated visit costs on all twelve catalogue settings. An additive constant still cancels. The [held nine comparison](../row_15/nine_meter.md) also depends on whether a companion and its electric cut are included.
@@ -111,7 +202,7 @@ isolated lower and over 9% for the compact pair.
 
 ## Which observation would count?
 
-Observers must recover a localized excitation selected by the dynamics. They must recognize the same excitation in a rest comparison and a second, independently calibrated measurement. One anchor may set its rest energy to 511 keV. The resulting prediction of the second measured quantity is the test. We have used no keV input.
+Observers must recover a localized excitation selected by the dynamics. They must recognize the same excitation in a rest comparison and a second, independently calibrated measurement. One anchor may set its rest energy to 511 keV. The resulting prediction of the second measured quantity is the test. The [two-arrival calibration](charged_pair/two_lowers.md) assigns that energy to a held contact shift. Identifying that shift with the rest energy of a free electron remains open.
 
 ## Two measurements and their limitations
 
