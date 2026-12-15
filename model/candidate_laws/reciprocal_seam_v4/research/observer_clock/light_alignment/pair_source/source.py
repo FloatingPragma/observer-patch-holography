@@ -17,15 +17,19 @@ RIGHT = (1197, 1189, 1210, 1211, 1208, 1188)
 JOIN = (LEFT[0], 1205, 1194, RIGHT[0])
 ARM = (LEFT, RIGHT)
 CHARGES = CHARGE_THIRDS[1:6]
-FIELDS = (-1, 0, -2, 1)
+FIELDS = (-1, 0, -2, 1, None)
 RUNG = 64
 
 
+def connector(f):
+    return (0, 0, 0) if f is None else (0, f+3, -f)
+
+
 def blank(f):
-    links = dict(zip(pairwise(JOIN), (0, f+3, -f), strict=True))
+    links = dict(zip(pairwise(JOIN), connector(f), strict=True))
     for sign, path in zip((1, -1), ARM, strict=True):
         for j, edge in enumerate(pairwise(path)):
-            links[edge] = sign*(f if j % 2 == 0 else -3-f)
+            links[edge] = 0 if f is None else sign*(f if j % 2 == 0 else -3-f)
     return links
 
 
@@ -88,7 +92,7 @@ def positions(f, q, i, j):
 
 def payments(f, q):
     """Electric payments in integer rungs, from the first pulse through routing."""
-    paid = [(v+q)**2-v**2 for v in (0, f+3, -f)]
+    paid = [(v+q)**2-v**2 for v in connector(f)]
     n = RUNG
     for step in paid:
         n -= step

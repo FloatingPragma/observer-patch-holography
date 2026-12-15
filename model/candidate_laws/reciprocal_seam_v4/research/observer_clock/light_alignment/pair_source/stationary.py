@@ -12,7 +12,7 @@ WINDOW = 64
 EPS = 1e-9
 
 
-def signs(n):
+def signs(n, cuts):
     odd = np.diag([(-1.)**i for i in range(n)])
     swap = []
     for visit in (0, 1):
@@ -22,6 +22,11 @@ def signs(n):
         swap.append(np.eye(n)[p])
     controls = dict(field_a=(0, odd), field_b=(1, odd),
                     swap_a=(0, swap[0]), swap_b=(1, swap[1]))
+    if cuts:
+        for i in range(1, n):
+            op = np.diag(np.where(np.arange(n) >= i, -1., 1.))
+            controls[f"cut{i}_a"] = (0, op)
+            controls[f"cut{i}_b"] = (1, op)
     for k in (0, n//2, n-1):
         controls[f"hit_{k}"] = (0, np.diag(1-2*(np.arange(n) == k)))
     return controls
@@ -39,7 +44,7 @@ def signals(f, side, q):
     left = rows[:WINDOW, 0, :]
     right = rows[:WINDOW, :, 0].T
     out = dict(ordinary=rows[:, 0, 0])
-    for key, (visit, op) in signs(n).items():
+    for key, (visit, op) in signs(n, f is None).items():
         inserted = u @ op if visit == 0 else b @ op @ a
         out[key] = left @ inserted @ right
     return out
@@ -132,7 +137,10 @@ def infer(data, size, tilt, eps=EPS):
         (x, dx), (y, dy) = (responses[name+"_"+tag] for tag in ("a", "b"))
         return unit*(1-(x+y)/2), abs(unit)*(dx+dy)/2
 
-    field, fe = mean("field", tilt)
+    if tilt is None:
+        field, fe = np.sum([mean(f"cut{i}", 9/(2*s.UNIT)) for i in range(1, size)], axis=0)
+    else:
+        field, fe = mean("field", tilt)
     swap, se = mean("swap", s.RATE)
     cost = field+swap
     order = np.argsort(cost)
@@ -160,7 +168,7 @@ def run():
     for f in s.FIELDS:
         for side, arm in enumerate(s.ARM):
             measured = records(f, side)
-            tilt = (6*f+9)/(2*s.UNIT)
+            tilt = None if f is None else (6*f+9)/(2*s.UNIT)
             row = infer(measured, len(arm), tilt)
             fine = infer(measured, len(arm), tilt, 1e-11)
             rows.append(dict(field=f, arm=arm, fine_error=fine["lines"][0]["error"], **row))
