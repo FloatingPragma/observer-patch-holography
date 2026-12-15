@@ -6,6 +6,8 @@ in expectation at every setting. This order has a cone with one
 scalar and three independent directional components. A specific
 choice of reference and of which event counts as a click gives
 this result. A clock interpretation of the scalar is open.
+The [three-home return monitor](monitored.md) gives the same order
+without staging the contacts.
 
 [Six homes and launches](README.md) · [Full sector replay](directions.py)
 · [Controls](test_directions.py) · [Why the clock matters](front.md)
