@@ -39,3 +39,22 @@ of these neutral trials remains undetermined. Test this
 ambiguity. Report separately what the experiment can
 weigh, whether the charged preparation is free, and which
 parts of an electron identification are still missing.
+
+## Checks after comparing the joint prices
+
+The static prediction misses by less than the first
+allowance. Increase the field subspace and propagate
+the deviation of each tip probability. Split the transverse
+field into two independent copies while retaining the
+original four static prices. This comparison was chosen
+after inspecting the energy residuals. Use both exchange
+rates and compare at equal occupation cutoffs.
+
+Avoid requiring a remote field preparation in the phase
+reader. Repeat with the same local exchanges from the
+held field, leaving the incident transverse vacuum in
+place. Charge the change in preparation separately. Bound
+the phase from the full overlap, increasing the exposure
+by powers of two. Keep the two coherent controls separate
+and count every failed return. Check a sharp launch on
+the joint action against two incompatible release rules.

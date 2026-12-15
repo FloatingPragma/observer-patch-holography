@@ -75,6 +75,13 @@ def cost(b):
     return b.static + np.sum(b.shift*h, axis=0), h
 
 
+def independent(data):
+    """Keep the original static prices, give each contact its own transverse copy."""
+    b = booking(data, (0, 1))
+    shift = np.vstack([data.alpha[:, k+1, None]*(b.positions[:, k]-.5) for k in (0, 1)])
+    return Booking(np.tile(b.theta, 2), b.positions, b.static, shift, b.flips)
+
+
 def threshold(b, g=G):
     """Lower bound on the second spectral value by one excluded vector."""
     potential, h = cost(b)

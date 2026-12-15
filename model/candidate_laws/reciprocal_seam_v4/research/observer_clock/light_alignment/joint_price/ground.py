@@ -16,6 +16,7 @@ from . import bath
 class Line:
     booking: bath.Booking
     g: float
+    cap: int
     frame: np.ndarray
     lower: np.ndarray
     state: np.ndarray
@@ -124,7 +125,7 @@ def solve(b, steps=4, cap=5, g=bath.G):
         c = force[:, i]
         ceiling += (c @ c)*(x[top:] @ x[top:]) + np.linalg.norm(
             sum(v*(a[:, top:] @ x[top:]) for v, a in zip(c, ops, strict=True)))**2
-    return Line(b, g, frame, lowered, state, energy, floor, (internal, exterior, ceiling))
+    return Line(b, g, cap, frame, lowered, state, energy, floor, (internal, exterior, ceiling))
 
 
 def accounts(line):
