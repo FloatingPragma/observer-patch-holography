@@ -1,0 +1,521 @@
+{
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "stations": {
+    "G": 1549354373,
+    "D": 1549354381,
+    "H": 1549354375,
+    "I": 1549354418
+  },
+  "tip_ports": {
+    "D": 8,
+    "H": 0,
+    "I": 2
+  },
+  "reading": "Expected terminal frequencies on fresh copies. Null distance denotes zero visibility.",
+  "invariant_initial_odd": {
+    "0": {
+      "local_active_odd": 0.16666666666666652,
+      "from_remote_comparisons": 0.16666666666666652,
+      "paths": {
+        "GD": {
+          "unturned_plus_minus_zero": [
+            0.6666666666666665,
+            0.16666666666666655,
+            0.16666666666666693
+          ],
+          "unturned_sign": 0.5,
+          "mixed_sign": 0.16666666666666674,
+          "squared_distance": 0.9999999999999996,
+          "full_gain": 0.49999999999999933
+        },
+        "GH": {
+          "unturned_plus_minus_zero": [
+            0.5,
+            0.25,
+            0.25
+          ],
+          "unturned_sign": 0.25,
+          "mixed_sign": 0.08333333333333337,
+          "squared_distance": 0.9999999999999996,
+          "full_gain": 0.25
+        },
+        "GI": {
+          "unturned_plus_minus_zero": [
+            0.41666666666666663,
+            0.29166666666666663,
+            0.29166666666666674
+          ],
+          "unturned_sign": 0.125,
+          "mixed_sign": 0.04166666666666674,
+          "squared_distance": 0.9999999999999978,
+          "full_gain": 0.12499999999999978
+        },
+        "DH": {
+          "unturned_plus_minus_zero": [
+            0.41666666666666663,
+            0.29166666666666663,
+            0.29166666666666674
+          ],
+          "unturned_sign": 0.125,
+          "mixed_sign": -0.021480906366663798,
+          "squared_distance": 2.894427190999914,
+          "full_gain": 0.12499999999999978
+        },
+        "DI": {
+          "unturned_plus_minus_zero": [
+            0.45833333333333326,
+            0.27083333333333326,
+            0.2708333333333335
+          ],
+          "unturned_sign": 0.1875,
+          "mixed_sign": -0.032221359549995776,
+          "squared_distance": 2.8944271909999157,
+          "full_gain": 0.18749999999999956
+        },
+        "HI": {
+          "unturned_plus_minus_zero": [
+            0.5,
+            0.25,
+            0.25
+          ],
+          "unturned_sign": 0.25,
+          "mixed_sign": -0.042961812733327664,
+          "squared_distance": 2.894427190999915,
+          "full_gain": 0.25
+        }
+      }
+    },
+    "1/6": {
+      "local_active_odd": 0.24999999999999978,
+      "from_remote_comparisons": 0.24999999999999933,
+      "paths": {
+        "GD": {
+          "unturned_plus_minus_zero": [
+            0.6666666666666665,
+            0.16666666666666663,
+            0.16666666666666685
+          ],
+          "unturned_sign": 0.4999999999999999,
+          "mixed_sign": 0.16666666666666669,
+          "squared_distance": 0.9999999999999996,
+          "full_gain": 0.49999999999999956
+        },
+        "GH": {
+          "unturned_plus_minus_zero": [
+            0.5,
+            0.25,
+            0.25
+          ],
+          "unturned_sign": 0.25,
+          "mixed_sign": 0.08333333333333336,
+          "squared_distance": 0.9999999999999996,
+          "full_gain": 0.25
+        },
+        "GI": {
+          "unturned_plus_minus_zero": [
+            0.41666666666666663,
+            0.29166666666666663,
+            0.29166666666666674
+          ],
+          "unturned_sign": 0.125,
+          "mixed_sign": 0.041666666666666685,
+          "squared_distance": 0.9999999999999996,
+          "full_gain": 0.12499999999999978
+        },
+        "DH": {
+          "unturned_plus_minus_zero": [
+            0.45833333333333326,
+            0.27083333333333326,
+            0.2708333333333335
+          ],
+          "unturned_sign": 0.1875,
+          "mixed_sign": -0.032221359549995776,
+          "squared_distance": 2.8944271909999157,
+          "full_gain": 0.18749999999999956
+        },
+        "DI": {
+          "unturned_plus_minus_zero": [
+            0.4375,
+            0.28125,
+            0.28125
+          ],
+          "unturned_sign": 0.15625,
+          "mixed_sign": -0.02685113295832984,
+          "squared_distance": 2.894427190999916,
+          "full_gain": 0.15625
+        },
+        "HI": {
+          "unturned_plus_minus_zero": [
+            0.5,
+            0.25,
+            0.25
+          ],
+          "unturned_sign": 0.25,
+          "mixed_sign": -0.04296181273332772,
+          "squared_distance": 2.8944271909999157,
+          "full_gain": 0.25
+        }
+      }
+    },
+    "1/3": {
+      "local_active_odd": 0.33333333333333326,
+      "from_remote_comparisons": 0.3333333333333333,
+      "paths": {
+        "GD": {
+          "unturned_plus_minus_zero": [
+            0.6666666666666665,
+            0.16666666666666655,
+            0.16666666666666693
+          ],
+          "unturned_sign": 0.5,
+          "mixed_sign": 0.16666666666666674,
+          "squared_distance": 0.9999999999999996,
+          "full_gain": 0.49999999999999933
+        },
+        "GH": {
+          "unturned_plus_minus_zero": [
+            0.5,
+            0.25,
+            0.25
+          ],
+          "unturned_sign": 0.25,
+          "mixed_sign": 0.08333333333333337,
+          "squared_distance": 0.9999999999999996,
+          "full_gain": 0.25
+        },
+        "GI": {
+          "unturned_plus_minus_zero": [
+            0.41666666666666663,
+            0.29166666666666663,
+            0.29166666666666674
+          ],
+          "unturned_sign": 0.125,
+          "mixed_sign": 0.04166666666666674,
+          "squared_distance": 0.9999999999999978,
+          "full_gain": 0.12499999999999978
+        },
+        "DH": {
+          "unturned_plus_minus_zero": [
+            0.5,
+            0.25,
+            0.25
+          ],
+          "unturned_sign": 0.25,
+          "mixed_sign": -0.04296181273332772,
+          "squared_distance": 2.8944271909999157,
+          "full_gain": 0.25
+        },
+        "DI": {
+          "unturned_plus_minus_zero": [
+            0.41666666666666663,
+            0.29166666666666663,
+            0.29166666666666674
+          ],
+          "unturned_sign": 0.125,
+          "mixed_sign": -0.021480906366663888,
+          "squared_distance": 2.8944271909999166,
+          "full_gain": 0.12499999999999978
+        },
+        "HI": {
+          "unturned_plus_minus_zero": [
+            0.5,
+            0.25,
+            0.25
+          ],
+          "unturned_sign": 0.25,
+          "mixed_sign": -0.042961812733327664,
+          "squared_distance": 2.894427190999915,
+          "full_gain": 0.25
+        }
+      }
+    },
+    "1/2": {
+      "local_active_odd": 0.41666666666666663,
+      "from_remote_comparisons": 0.4166666666666672,
+      "paths": {
+        "GD": {
+          "unturned_plus_minus_zero": [
+            0.6666666666666665,
+            0.16666666666666655,
+            0.16666666666666693
+          ],
+          "unturned_sign": 0.5,
+          "mixed_sign": 0.16666666666666674,
+          "squared_distance": 0.9999999999999996,
+          "full_gain": 0.49999999999999933
+        },
+        "GH": {
+          "unturned_plus_minus_zero": [
+            0.5,
+            0.25,
+            0.25
+          ],
+          "unturned_sign": 0.25,
+          "mixed_sign": 0.08333333333333337,
+          "squared_distance": 0.9999999999999996,
+          "full_gain": 0.25
+        },
+        "GI": {
+          "unturned_plus_minus_zero": [
+            0.41666666666666663,
+            0.29166666666666663,
+            0.29166666666666674
+          ],
+          "unturned_sign": 0.125,
+          "mixed_sign": 0.04166666666666674,
+          "squared_distance": 0.9999999999999978,
+          "full_gain": 0.12499999999999978
+        },
+        "DH": {
+          "unturned_plus_minus_zero": [
+            0.5416666666666667,
+            0.22916666666666666,
+            0.2291666666666666
+          ],
+          "unturned_sign": 0.3125000000000001,
+          "mixed_sign": -0.05370226591665965,
+          "squared_distance": 2.8944271909999157,
+          "full_gain": 0.3125000000000002
+        },
+        "DI": {
+          "unturned_plus_minus_zero": [
+            0.39583333333333326,
+            0.30208333333333326,
+            0.3020833333333335
+          ],
+          "unturned_sign": 0.09375,
+          "mixed_sign": -0.01611067977499785,
+          "squared_distance": 2.894427190999914,
+          "full_gain": 0.09374999999999956
+        },
+        "HI": {
+          "unturned_plus_minus_zero": [
+            0.5,
+            0.25,
+            0.25
+          ],
+          "unturned_sign": 0.25,
+          "mixed_sign": -0.042961812733327664,
+          "squared_distance": 2.894427190999915,
+          "full_gain": 0.25
+        }
+      }
+    },
+    "2/3": {
+      "local_active_odd": 0.4999999999999999,
+      "from_remote_comparisons": 0.5000000000000008,
+      "paths": {
+        "GD": {
+          "unturned_plus_minus_zero": [
+            0.6666666666666666,
+            0.16666666666666669,
+            0.16666666666666669
+          ],
+          "unturned_sign": 0.49999999999999994,
+          "mixed_sign": 0.16666666666666674,
+          "squared_distance": 0.9999999999999993,
+          "full_gain": 0.5
+        },
+        "GH": {
+          "unturned_plus_minus_zero": [
+            0.5,
+            0.25000000000000006,
+            0.24999999999999994
+          ],
+          "unturned_sign": 0.24999999999999994,
+          "mixed_sign": 0.08333333333333336,
+          "squared_distance": 0.9999999999999993,
+          "full_gain": 0.25
+        },
+        "GI": {
+          "unturned_plus_minus_zero": [
+            0.41666666666666663,
+            0.29166666666666674,
+            0.29166666666666663
+          ],
+          "unturned_sign": 0.12499999999999989,
+          "mixed_sign": 0.04166666666666672,
+          "squared_distance": 0.9999999999999973,
+          "full_gain": 0.125
+        },
+        "DH": {
+          "unturned_plus_minus_zero": [
+            0.5833333333333333,
+            0.2083333333333333,
+            0.20833333333333345
+          ],
+          "unturned_sign": 0.375,
+          "mixed_sign": -0.06444271909999162,
+          "squared_distance": 2.894427190999916,
+          "full_gain": 0.3749999999999998
+        },
+        "DI": {
+          "unturned_plus_minus_zero": [
+            0.3749999999999999,
+            0.31249999999999994,
+            0.31250000000000017
+          ],
+          "unturned_sign": 0.062499999999999944,
+          "mixed_sign": -0.010740453183331911,
+          "squared_distance": 2.8944271909999153,
+          "full_gain": 0.062499999999999556
+        },
+        "HI": {
+          "unturned_plus_minus_zero": [
+            0.5,
+            0.25000000000000006,
+            0.24999999999999994
+          ],
+          "unturned_sign": 0.24999999999999994,
+          "mixed_sign": -0.042961812733327706,
+          "squared_distance": 2.8944271909999157,
+          "full_gain": 0.25
+        }
+      }
+    },
+    "1": {
+      "local_active_odd": 0.6666666666666666,
+      "from_remote_comparisons": 0.6666666666666679,
+      "paths": {
+        "GD": {
+          "unturned_plus_minus_zero": [
+            0.6666666666666665,
+            0.16666666666666655,
+            0.16666666666666693
+          ],
+          "unturned_sign": 0.5,
+          "mixed_sign": 0.16666666666666674,
+          "squared_distance": 0.9999999999999996,
+          "full_gain": 0.49999999999999933
+        },
+        "GH": {
+          "unturned_plus_minus_zero": [
+            0.5,
+            0.25,
+            0.25
+          ],
+          "unturned_sign": 0.25,
+          "mixed_sign": 0.08333333333333337,
+          "squared_distance": 0.9999999999999996,
+          "full_gain": 0.25
+        },
+        "GI": {
+          "unturned_plus_minus_zero": [
+            0.41666666666666663,
+            0.29166666666666663,
+            0.29166666666666674
+          ],
+          "unturned_sign": 0.125,
+          "mixed_sign": 0.04166666666666674,
+          "squared_distance": 0.9999999999999978,
+          "full_gain": 0.12499999999999978
+        },
+        "DH": {
+          "unturned_plus_minus_zero": [
+            0.6666666666666666,
+            0.16666666666666663,
+            0.16666666666666674
+          ],
+          "unturned_sign": 0.5,
+          "mixed_sign": -0.08592362546665541,
+          "squared_distance": 2.8944271909999157,
+          "full_gain": 0.5
+        },
+        "DI": {
+          "unturned_plus_minus_zero": [
+            0.33333333333333326,
+            0.33333333333333326,
+            0.3333333333333335
+          ],
+          "unturned_sign": 0.0,
+          "mixed_sign": 0.0,
+          "squared_distance": null,
+          "full_gain": -4.440892098500626e-16
+        },
+        "HI": {
+          "unturned_plus_minus_zero": [
+            0.5,
+            0.25,
+            0.25
+          ],
+          "unturned_sign": 0.25,
+          "mixed_sign": -0.042961812733327664,
+          "squared_distance": 2.894427190999915,
+          "full_gain": 0.25
+        }
+      }
+    }
+  },
+  "same_price_twisted_pair": {
+    "local_active_odd": 0.16666666666666652,
+    "from_remote_comparisons": 0.16666666666666644,
+    "paths": {
+      "GD": {
+        "unturned_plus_minus_zero": [
+          0.6666666666666665,
+          0.16666666666666655,
+          0.16666666666666693
+        ],
+        "unturned_sign": 0.5,
+        "mixed_sign": 0.16666666666666674,
+        "squared_distance": 0.9999999999999996,
+        "full_gain": 0.49999999999999933
+      },
+      "GH": {
+        "unturned_plus_minus_zero": [
+          0.5,
+          0.25,
+          0.25
+        ],
+        "unturned_sign": 0.25,
+        "mixed_sign": 0.08333333333333337,
+        "squared_distance": 0.9999999999999996,
+        "full_gain": 0.25
+      },
+      "GI": {
+        "unturned_plus_minus_zero": [
+          0.41666666666666663,
+          0.29166666666666663,
+          0.29166666666666674
+        ],
+        "unturned_sign": 0.125,
+        "mixed_sign": 0.04166666666666674,
+        "squared_distance": 0.9999999999999978,
+        "full_gain": 0.12499999999999978
+      },
+      "DH": {
+        "unturned_plus_minus_zero": [
+          0.42222222222222217,
+          0.28333333333333344,
+          0.2944444444444444
+        ],
+        "unturned_sign": 0.13888888888888873,
+        "mixed_sign": 0.019012729088890755,
+        "squared_distance": 1.736656314599949,
+        "full_gain": 0.125
+      },
+      "DI": {
+        "unturned_plus_minus_zero": [
+          0.45555555555555555,
+          0.27499999999999997,
+          0.26944444444444454
+        ],
+        "unturned_sign": 0.18055555555555558,
+        "mixed_sign": -0.037726982252666096,
+        "squared_distance": 3.033560400632296,
+        "full_gain": 0.1875
+      },
+      "HI": {
+        "unturned_plus_minus_zero": [
+          0.5,
+          0.25,
+          0.25
+        ],
+        "unturned_sign": 0.25,
+        "mixed_sign": -0.042961812733327664,
+        "squared_distance": 2.894427190999915,
+        "full_gain": 0.25
+      }
+    }
+  }
+}
