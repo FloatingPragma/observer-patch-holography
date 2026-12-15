@@ -67,10 +67,12 @@ def tree(word):
     return ((len(word), sum(word)), *tree(word[:n]), *tree(word[n:]))
 
 
-def price(word):
+def price(word, *, limit=33):
     """Check a complete word against the tree and its independently routed rails."""
     total = 0
     for capacity, k in tree(word):
-        _, fields = rail(min(capacity, 33))[k]
+        if k > limit:
+            raise ValueError("Exceeded the booked supply")
+        _, fields = rail(min(capacity, limit))[k]
         total += (k*CHARGE_THIRDS[5])**2+sum(v*v for v in fields)
     return total

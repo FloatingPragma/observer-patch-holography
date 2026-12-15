@@ -39,8 +39,9 @@ def comparisons(wave, q=Q, *, reverse=False, scalar=False):
     for angle, a in zip(2*np.pi*np.array(wave)/SIDE, AXES, strict=True):
         yield B
         if scalar:
-            a = 1j*LEFT[0]
-        yield -np.cos(angle)*B+np.sin(angle)*a
+            yield -np.exp(1j*angle)*B
+        else:
+            yield -np.cos(angle)*B+np.sin(angle)*a
 
 
 def block(wave, q=Q, **opts):

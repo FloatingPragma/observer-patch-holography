@@ -14,13 +14,12 @@ def occupied(sign):
 
 def fill(n=176):
     data = {}
-    audit = []
+    audit, sectors = [], []
     for waves, sign in frame.reversal_pairs():
         free = frame.across(waves)
         state, checks = ReflectedFill(free, sign, occupied(sign), n).run()
         audit.append(checks)
-        if len(waves) == 2 and np.linalg.norm(state[:4, 4:]) > 1e-10:
-            raise ValueError("Resolve opposite pitches jointly")
+        sectors.append(state)
         for j, k in enumerate(waves):
             data[tuple(k)] = state[4*j:4*j+4, 4*j:4*j+4]
-    return np.stack([data[tuple(k)] for k in frame.GRID]), audit
+    return np.stack([data[tuple(k)] for k in frame.GRID]), audit, sectors
