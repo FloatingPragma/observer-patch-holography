@@ -1,6 +1,6 @@
 # A field comparison that the charge and duration detectors fail
 
-**Halve the step. The proposed inverse field response doubles its signed difference. Both tested material readings halve theirs.** This is a discriminating test for a separate field detector. The two gain choices predict different slopes on exactly the same preparations. The field prediction remains unmeasured.
+**Halve the step. The proposed inverse field response doubles its signed difference. Both tested material readings halve theirs.** This is a discriminating test for a separate field detector. The two gain choices predict different slopes on exactly the same preparations. A [follow-up on supplied guides](surface_readout.md) now reads the slope from independently evolved signs. A [refinement](refined_lags.md) resolves these settings at the stated numerical precision. The physical choice of clock and gain remains open.
 
 [Record](field_contrast.json) · [Calculation](field_contrast.py) · [Checks](test_field_contrast.py) · [Ten probes](ten_rays.md) · [Finite-copy controls](../row_26/finite_scores.md)
 

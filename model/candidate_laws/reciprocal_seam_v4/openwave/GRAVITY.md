@@ -4,11 +4,19 @@
 
 **The observer measurement and objective reality are two different claims.** The [field probes at 73](row_27/marked_clock.md) resolve both the direction of arrival and the launch correlation. The observers can agree on those events. A gravitational claim concerns the geometry they reconstruct together. The same source must predict a free release, a clock interval and a bearing there.
 
+## What does the surface field now determine?
+
+**On prepared paths the v4 turns supply a free scalar field in a controlled limit.** The [colour signs](row_28/guide_current.md) fix a time correlation including its shortest lag. A [second preparation](row_28/wedge_current.md) gives the same limit on one path per direction. Pooling many independent directions at specified delays gives the [field and scalar action](row_28/current_field.md). On six homes a [timed readout](row_28/surface_readout.md) gives slope 1.99989 or 2.99981 depending on which exchange sign gates the signal. A [refined timing comparison](row_28/refined_lags.md) recovers the centred forecast on the replay. The apparatus supplies angular delivery, timing and gain.
+
+**The matter and geometry tests now use the same two preparations.** In the [effective scalar experiment](row_26/current_ball.md), C counts a clock signal and its three spatial gradients. D compares the gradients independently. A boundary contribution cancels between the preparations, making the entropy slope agree with conserved radiation stress. At fixed calibration this change is smooth. It leaves the metric inferred from the short-distance singularity unchanged. That [fixed ruler](row_26/ball_metric.md) fails the proposed area balance for this contrast.
+
+**The next measurement is a duration and a volume.** At the same spatial volume the response required by balance is a smaller boundary. At the same elapsed time the [homogeneous prediction](row_26/diamond_response.md) gives a larger causal four-volume. The two statements compare different regions. Calibrated [short intervals in ten frames](row_26/diamond_frames.md) would test the tensor even without assuming a homogeneous response. Contact counts alone give no source contrast. A [delayed pulse](row_27/angular_pulse.md) also separates two-operator order from actual elapsed flight. No gravitational strength or light bending has been inferred.
+
 ## Can the observers obtain a gain independent of direction?
 
 **Yes, on a monitored release.** After each pair of local writes, record the lower charges. At the first return to the starting pattern, compare a single exchange sign. The [complete six reports](row_28/return_gain.md) and a [three-home version](row_28/local_gain.md) both recover the weight m and three directional contrasts within three sweeps. A fourth sweep permits a nonnegative score for m alone. These are frequencies on independent copies. The two instruments differ because measuring the other three flags affects the answers even if the extra records are discarded.
 
-[Repeated returns](row_28/return_limit.md) also remove orientation from the mean action without changing the initial weight. For a centred gain A=m the [independent field test](row_28/field_contrast.md) predicts slope 2. The two unsymmetrized action calibrations below predict about 2.77 and 3. These predictions differ even when the detector background and overall gain are unknown. None is yet a field reading.
+[Repeated returns](row_28/return_limit.md) also remove orientation from the mean action without changing the initial weight. For a centred gain A=m the [independent field test](row_28/field_contrast.md) predicts slope 2. The two unsymmetrized action calibrations below predict about 2.77 and 3. These predictions differ even when the detector background and overall gain are unknown. The supplied guide experiment above tests which answers the different instruments give.
 
 ## When would a surface comparison imply de Sitter geometry?
 

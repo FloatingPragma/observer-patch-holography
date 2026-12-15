@@ -18,9 +18,9 @@ Vary just i, m or o, the central, next or outer pair rate, respectively. The [st
 
 The actual marker rates change by 1/6, 1/12 and 1/12 per unit admixture. In each column the entries describe that holder's exchange score. Both central entropy derivatives, divided by the corresponding rate change and multiplied by 8/π², are **2/5 on every arm**. Errors below concern these normalized coefficients. A finite-difference test would propagate frequency error and the entropy remainder as in the [record comparison](outside_history.md).
 
-## 2b · A test on the measured bearings
+## 2b · A test in the calibrated port chart
 
-Independently use the [signed colour chart](../row_27/folded_guide.md). With a²=(1+1/√5)/2, b²=(1−1/√5)/2, a,b positive, its relative positions in the common plane are
+Independently use the [signed colour chart](../row_27/folded_guide.md). The colour reports identify the ports. Their directions come from the declared code and aligned pilot frame. The test has no independent optical bearing measurement. With a²=(1+1/√5)/2, b²=(1−1/√5)/2, a,b positive, its relative positions in the common plane are
 
     (0,0), (a,−b), (2a,−2b), (3a,−b), (2a,0), (a,0).
 
