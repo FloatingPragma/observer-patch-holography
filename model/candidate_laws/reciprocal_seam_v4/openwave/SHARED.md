@@ -2,6 +2,10 @@
 
 15 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
 
+**Can an entropy comparison determine a volume?** On the [six-holder guide](row_26/dual_face.md) four regions bound the volume of a three-dimensional comparison space. A single region does not. [The inverse response](row_26/dual_meter.md) has a measurable statistical cost. Its identification with proper distance needs a further argument. [One common calibration of pair frequencies](row_26/curvature_sign.md) fails even the area sign test.
+
+**Which part of the action survives a change of preparation?** [Keeping second moments](row_26/action_second.md) recovers a regional comparison missed by mean pressures. A [timed intervention](row_23/line_vertex.md) recovers ordering missed by a whole-sweep spectrum. [Moving a group](row_13/gap_gradient.md) while reversing the outer groups changes the work despite identical displacement. The [mobile entropy experiment](row_26/colour_edge.md) tests the corresponding sector counts.
+
 **Do field and surface readings determine one another?** The [effective Maxwell comparison](row_26/strip_limit.md) gives a precise local entropy response. A [fixed two-sector encoding](row_26/sector_area.md) separates field recovery from the required area response. Use the [pulse contrasts](row_26/pulse_contrast.md) to test a proposed common reading before extending the argument to a material source, light or a horizon.
 
 **Which gravity premise comes next?** [The experiment plan](GRAVITY_PLAN.md) lists the closest prior work, what can be reused and the remaining tests. A [compact field comparison](row_26/sky_pair.md) changes local stress even at zero first derivative of the whole energy. [One positive contraction](row_26/first_curvature.md) would certify a change from the same vacuum given the matched boundary and error bounds.

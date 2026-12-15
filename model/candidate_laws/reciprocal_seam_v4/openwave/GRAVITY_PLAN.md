@@ -4,6 +4,19 @@
 
 **First target.** On one identified family of small balls, prove that changing a material comparison forces a nonzero curvature change in the reconstructed spacetime. Use a finite implication from measured premises. A direct detection of a weak gravitational pull is unnecessary. A stationary mass, an inverse-square law with a predicted strength and a light-bearing prediction require additional results.
 
+## Decision on the six-holder comparison
+
+The [entropy dial](row_26/dual_face.md) changes a regional reading and measures two volumes. Four overlapping regions bound the survey volume in the [dual statistical metric](row_26/dual_meter.md). At the reference determinant they satisfy a common positive entropy and area ceiling. The [Lean proof](row_26/ColourBalance.lean) derives the ceiling and volume inequalities from finite comparison formulas. These are results on a chosen measurement protocol. The following controls keep the geometric and stress identifications open.
+
+| Premise | Result and smallest discrimination |
+|---|---|
+| G1 · Proper geometry | [Inverting each distance](row_26/reverse_ranges.md) fails all fifteen pairings. Inverting the response matrix has an operational meaning. At the higher setting, compare 288 with 291 and 483 on the [same scalar field](row_26/field_shape.md). The two predictions for the sign are opposite. Hold out 291–483. All three currently share the same face, so transverse differences alone cannot deliver the test. |
+| G2–G3 · Common material stress | The [ordered response](row_26/ordered_sign.md) can vary at fixed half readings. The [pressure means](row_26/held_pressure.md) can also miss a regional response. [Joint second moments](row_26/action_second.md) recover that change on recurring trials. [Four labelled cuts](row_26/face_score.md) recover the conserved score over five matched stops. Establish whether this score is the stress from the material action and normalize it on a surveyed region. |
+| G4 · Area at fixed proper volume | [Two adjacent stops](row_26/pair_balance.md) exclude persistent maxima on every pair. The [three-holder ceiling](row_26/three_balance.md) lasts at a supplied [mirror weight](row_26/mirror_sector.md). With [recurring transfers](row_26/steady_dual.md) the scalar area response still vanishes. Distinguish the [change of shape](row_26/shape_clock.md) from curvature on matched proper balls. The [mobile endpoint](row_26/colour_edge.md) and [volume control](row_26/end_volume.md) rule out transferring a local label multiplier without further calibration. |
+| G5–G6 · Extension and coupling | The [common ruler](row_26/curvature_sign.md) gives the wrong sign on the stated survey. Bound the errors on calibrated balls before combining directions. The [relative mass test](row_26/relative_weight.md) can cancel the unknown common gain under its stated conditions. The [catalogue audit](row_26/catalogue_shape.md) finds no matched gravitational mass in the checked records. A mass ratio alone cannot establish the OW-26 strength. |
+
+The [steady guide](row_27/steady_light.md), [comparison of directions](row_27/triangle_light.md) and [prompt trips on another guide](row_27/prompt_pair.md) test different hypotheses about light. Each has a control that fails a direct timing or attenuation interpretation. Use the same records and clock calibration when comparing material and geometric changes. No claim of a massless excitation, zero gravity or altered repair law follows.
+
 ## What has to be true on the same records?
 
 C names an event on its own clock and a ball on its local rest slice. D identifies the same comparison on the common part of their records. Before varying the preparation, fix the correspondence, the accessible field questions, the boundary convention, the ordinary area unit and the reference. Keep the volume comparison independent of the entropy measurement.
