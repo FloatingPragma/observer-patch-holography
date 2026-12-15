@@ -1,0 +1,69 @@
+{
+  "scope": "Conditional predictions. No calibrated radial or angular bits on v4.",
+  "source_sha256": "315b439006d8c48a8c891ea70942cc4665a5984958fd7b92d141b82090c34d33",
+  "radii": [
+    0.25,
+    0.375,
+    0.5
+  ],
+  "impact": 0.125,
+  "inner_replacement_max_round_trip": 0.3205520500252581,
+  "eta_strength": [
+    3.550541574448464,
+    7.101083148896928
+  ],
+  "bands": [
+    {
+      "radius": 0.25,
+      "blank_round_trip": 0.30139269731735163,
+      "blank_angle": 0.1820380746421023,
+      "blank_yes": 0.008261612955931837,
+      "per_unit": [
+        0.5641614443019612,
+        -0.38458148208684273
+      ],
+      "eta_slopes": [
+        [
+          2.003078662695005,
+          -1.3654725409123423
+        ],
+        [
+          4.00615732539001,
+          -2.7309450818246845
+        ]
+      ],
+      "radial_null_delta_yes": 0.026609422906769917,
+      "oblique_null_delta_radial": 0.03299541365091841,
+      "mean_error_ceiling": [
+        1005,
+        14022
+      ]
+    },
+    {
+      "radius": 0.5,
+      "blank_round_trip": 0.32115421610175127,
+      "blank_angle": 0.08642111648138615,
+      "blank_yes": 0.0018659905467813718,
+      "per_unit": [
+        0.399983218344609,
+        -0.13240049319641617
+      ],
+      "eta_slopes": [
+        [
+          1.4201570458142316,
+          -0.47009345557135657
+        ],
+        [
+          2.8403140916284633,
+          -0.9401869111427131
+        ]
+      ],
+      "radial_null_delta_yes": 0.0029219248313773444,
+      "oblique_null_delta_radial": 0.008217146445859825,
+      "mean_error_ceiling": [
+        3631,
+        32060
+      ]
+    }
+  ]
+}

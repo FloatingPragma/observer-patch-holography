@@ -1,0 +1,44 @@
+{
+  "manifest": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "active_ends": [
+    1557807086,
+    1557804864
+  ],
+  "gap_ceiling_per_slot": [
+    10,
+    9,
+    9,
+    9,
+    9,
+    10,
+    10
+  ],
+  "CL": {
+    "sweep_error": 0.0165709362,
+    "relative_angle": 0.3888888889,
+    "layout_bit_at_28": {
+      "initial": 0.0991071682,
+      "observed": 0.1306111239,
+      "ideal": 0.1305415927,
+      "reversed_phase": 0.0180783021
+    },
+    "beyond_10_at_70": {
+      "coherent": 4.0273e-06,
+      "parity_flip": 0.4757540777
+    }
+  },
+  "CC": {
+    "sweep_error": 0.0165714304,
+    "relative_angle": -0.1296296296,
+    "layout_bit_at_28": {
+      "initial": 0.011509451,
+      "observed": 0.007127144,
+      "ideal": 0.0071384874,
+      "reversed_phase": 0.0322915908
+    },
+    "beyond_10_at_70": {
+      "coherent": 3.9331e-06,
+      "parity_flip": 0.4687845088
+    }
+  }
+}

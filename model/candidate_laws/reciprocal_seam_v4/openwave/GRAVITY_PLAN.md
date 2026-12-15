@@ -4,6 +4,12 @@
 
 **Target.** On one identified family of small balls, prove that changing a material comparison forces a nonzero curvature change in the reconstructed spacetime. Use a finite implication from measured premises. A direct detection of a weak gravitational pull is unnecessary. A stationary mass, an inverse-square law with a predicted strength and a light-bearing prediction require additional results.
 
+## First compare the same boundary from both sides
+
+At a common stop measure the proposed area and volume independently of the colour labels. Test whether both sides can report the same calibrated score. If so, compare [three conditional means](row_26/common_area.md) before changing any preparation. Otherwise use [four blind contrasts](row_26/two_units.md) on the whole release. Reject any rule that defines area by the answer it should predict. A calibrated [rim shift](row_26/RimShift.lean) tests the volume correction.
+
+Then test [a mean sign with one clock average](row_26/rim_mean.md) or, on an independently weighed compact pulse, [a radial profile with one deadline per shell](row_26/one_threshold.md). These calculations assume a common stationary geometry for clocks and signals. No link between the colour sectors and the full pulse has been established.
+
 ## First test with one timing question per trial
 
 At each rim record whether a prompt reply arrived before a given deadline on the sender's clock. First check the [angular coverage and timing resolution](row_26/rim_resolution.md). The [prepared pulse](row_26/interval_memory.md) fixes the source for a [prediction at all short deadlines](row_26/rim_threshold.md), given an independent physical area gain. This test needs the clock, the pulse and the light paths on the same construction. Do not transfer a duration from another release.
