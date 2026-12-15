@@ -101,3 +101,18 @@ def test_reject_edited_probabilities_even_after_recomputing_summaries():
     row["reading"] = w.decode(LOW[row["field"]]["records"], row["record"])
     with pytest.raises((AssertionError, ValueError)):
         w.verify(DATA, altered)
+
+
+def test_replay_across_a_rounding_boundary():
+    replay = deepcopy(DATA)
+    row = replay["panels"][0]
+    row["record"]["echoes"][0][1][1] += 5e-10
+    row["reading"] = w.decode(LOW[row["field"]]["records"], row["record"])
+    original = DATA["panels"][0]["reading"]["predicted"][0]
+    assert row["reading"]["predicted"][0] != original
+    w.verify(replay, DATA)
+
+    # Matching the stored summary is wrong if the replay rounded differently.
+    row["reading"]["predicted"][0] = original
+    with pytest.raises(ValueError, match="Reading changed"):
+        w.verify(replay, DATA)
