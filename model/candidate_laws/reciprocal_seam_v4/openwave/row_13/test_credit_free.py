@@ -10,6 +10,11 @@ import pytest
 from . import credit_free as cf
 
 DATA = json.loads(cf.OUT.read_bytes())
+# credit_free.md allows 1e-13 per probability, stored in units of 1/SCALE.
+# The centre and half-difference cost one such error each. Each other
+# component costs two, so centre + Euclidean radius costs at most four.
+RATE_UNITS = cf.SCALE // 10**13
+FORM_ERROR = 4 * RATE_UNITS / cf.SCALE
 
 
 def test_all_extra_vacancies_and_single_step():
@@ -56,6 +61,21 @@ def minimum(data):
     return m - np.linalg.norm([a - m, x - m, y - m])
 
 
+def check_rates(actual, reference):
+    assert cf.SCALE == DATA["scale"] == 10**18
+    assert len(actual) == len(reference) == 4
+    assert max(abs(x - y) for x, y in zip(actual, reference, strict=True)) <= RATE_UNITS
+    assert abs(minimum(actual) - minimum(reference)) <= FORM_ERROR
+
+
+def test_rate_resolution():
+    # A common offset shifts the minimum by the entire per-rate error.
+    ref = DATA["N"]["original"]["least"]
+    check_rates([x + RATE_UNITS for x in ref], ref)
+    with pytest.raises(AssertionError):
+        check_rates([x + RATE_UNITS + 1 for x in ref], ref)
+
+
 def check_energies(side, w, r, y):
     """Read the whole D generator on the indicated event, without the edge formula."""
     pairs = [tuple(row) for row in cf.words(side)]
@@ -91,13 +111,9 @@ def test_terminal_reader(side):
         check_energies(side, w, r, y), low.conj().T @ low, atol=1e-14, rtol=0
     )
     for key, z in obs.items():
-        np.testing.assert_allclose(
-            cf.probe(z[:, :2]), DATA[side]["original"][key], atol=200, rtol=0
-        )
+        check_rates(cf.probe(z[:, :2]), DATA[side]["original"][key])
         if side == "N":
-            np.testing.assert_allclose(
-                cf.probe(z[:, 2:] @ source), DATA[side]["G16"][key], atol=200, rtol=0
-            )
+            check_rates(cf.probe(z[:, 2:] @ source), DATA[side]["G16"][key])
             assert (
                 abs(np.linalg.norm(z[:, 2:]) - DATA[side]["G16_transfer"][key]) < 1e-10
             )
@@ -105,13 +121,13 @@ def test_terminal_reader(side):
         ("least", "upper"), ((2.7, 3.0) if side == "N" else (5.7, 1.4)), strict=True
     ):
         assert (
-            sqrt(minimum(DATA[side]["original"][key]) - 4e-13) - 1e-5
+            sqrt(minimum(DATA[side]["original"][key]) - FORM_ERROR) - 1e-5
         ) ** 2 > limit * 1e-6
         if side == "N":
             norm = DATA["N"]["G16_transfer"][key] + 1e-10
-            assert (sqrt(minimum(DATA["N"]["G16"][key]) - 4e-13) - norm * 1e-5) ** 2 > (
-                7.8e-11 if key == "least" else 9e-10
-            )
+            assert (
+                sqrt(minimum(DATA["N"]["G16"][key]) - FORM_ERROR) - norm * 1e-5
+            ) ** 2 > (7.8e-11 if key == "least" else 9e-10)
 
 
 def test_held_high_frequency_and_phases():

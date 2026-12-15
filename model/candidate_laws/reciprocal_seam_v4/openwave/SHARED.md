@@ -2,6 +2,10 @@
 
 16 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
 
+**Which information survives separation?** At the specified opening [four of six colours](row_13/colour_memory.md) suffice for a heralded recovery with the supplied detector. [Fixed pair signs](row_13/rank_meeting.md) can already fail by the second visit. Information recovery alone gives no binding energy.
+
+**What can the same receiver check?** [Two electric histograms](row_26/outside_words.md) predict the later vacancy rate and the local entropy slope. [Probing the active contact](row_26/contact_light.md) separates material response from fixed face weights. To connect to geometry test the [return times](row_26/rim_threshold.md) and [the clock and bending prediction](row_27/pencil_shape.md) on the same independently weighed source.
+
 **Can the field test the same geometry?** [Two pulses and a return](row_27/middle_guide.md) test arrival and spacing. [Three angles](row_27/pencil_shape.md) distinguish a rescaling of the free field's light paths from a gravitational tide. [A changing modular generator](row_26/clock_mixing.md) alone need not correspond to a common change of speed.
 
 **When can an instrument change the answer?** On the same [tagged N release](row_13/credit_free.md), both gaps can open with a lower terminal reading than the launch price. With [repeated price checks](row_13/credit_sector.md) a strict ceiling of 16 excludes the opening at every age. On a separate experiment, [skipping one vacancy check](row_26/return_clock.md) can reverse a delay. Separate a clock effect from a change in the observations made during the flight.

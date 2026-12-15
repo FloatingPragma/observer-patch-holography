@@ -1,5 +1,7 @@
 # Four short tests of the Newton limit
 
+**A timing test can bypass the local entropy signs.** Compare the [fraction of returns before a deadline](rim_threshold.md) over a range of deadlines and rims with the prediction from the independently weighed source. An exact match determines the profile. The [two echo averages](rim_echo.md) use the signs and give [finite error bounds](rim_error.md). Both require physical returns on the same preparation. [A fixed list of responders](rim_resolution.md) cannot replace the limiting survey without another geometric premise.
+
 ## Shortest comparisons on one prepared source
 
 | Trial | Independent geometric inputs | What follows with the stated premises |

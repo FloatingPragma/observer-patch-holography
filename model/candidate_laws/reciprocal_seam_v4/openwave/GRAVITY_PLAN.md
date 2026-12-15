@@ -4,7 +4,13 @@
 
 **Target.** On one identified family of small balls, prove that changing a material comparison forces a nonzero curvature change in the reconstructed spacetime. Use a finite implication from measured premises. A direct detection of a weak gravitational pull is unnecessary. A stationary mass, an inverse-square law with a predicted strength and a light-bearing prediction require additional results.
 
-## First test using only clocks for the response
+## First test with one timing question per trial
+
+At each rim record whether a prompt reply arrived before a given deadline on the sender's clock. First check the [angular coverage and timing resolution](row_26/rim_resolution.md). The [prepared pulse](row_26/interval_memory.md) fixes the source for a [prediction at all short deadlines](row_26/rim_threshold.md), given an independent physical area gain. This test needs the clock, the pulse and the light paths on the same construction. Do not transfer a duration from another release.
+
+With [the two local entropy bounds](row_26/collar_area.md), reduce the target to [two averages](row_26/rim_echo.md). Reserve the [outgoing rays and interval ratio](row_27/pencil_shape.md) for an independent check. For a changing geometry, compare [the causal order survey](row_26/order_area.md) with a [second launch speed](row_26/order_tracks.md). A time-symmetric section alone does not validate the stationary test.
+
+## Alternative with radial clocks
 
 Use [Middle's two radial returns](row_26/middle_clock.md) with matched light clocks on the blank and the weighed pulse. Establish the two local entropy signs at rest and speed 3/5. Compare the two band means against one another before comparing either with the separately predicted strength. Reserve [two angular landings and one bearing](row_27/pencil_shape.md) for a check. A [common change of modular rate](row_26/clock_mixing.md) must pass the finite rank test on any claimed invariant span. The [error limits](row_26/middle_error.md) apply to interior averages. The [guide](row_27/middle_guide.md) tests the marking procedure. Its tap labels do not supply areal radii.
 

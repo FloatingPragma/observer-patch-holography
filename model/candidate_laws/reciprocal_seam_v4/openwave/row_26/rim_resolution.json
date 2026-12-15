@@ -1,0 +1,55 @@
+{
+  "pilot_multiplicities": [
+    1,
+    5,
+    5,
+    1
+  ],
+  "blank": [
+    {
+      "radius": 0.25,
+      "half_echo": [
+        0.26206490779,
+        0.421977926202,
+        0.494604783415
+      ],
+      "clock_ratio": 0.68767998599,
+      "flat_ratio": 0.685095954079,
+      "first_integer_span_over_threshold": 774
+    },
+    {
+      "radius": 0.375,
+      "half_echo": [
+        0.391385026995,
+        0.626024675481,
+        0.730919535384
+      ],
+      "clock_ratio": 0.691062742339,
+      "flat_ratio": 0.685095954079,
+      "first_integer_span_over_threshold": 336
+    },
+    {
+      "radius": 0.5,
+      "half_echo": [
+        0.517975826851,
+        0.819707519526,
+        0.951426150896
+      ],
+      "clock_ratio": 0.696115969781,
+      "flat_ratio": 0.685095954079,
+      "first_integer_span_over_threshold": 182
+    }
+  ],
+  "scope": "Pilot angles only. Conditional geometry, no physical timing data.",
+  "control": {
+    "area_factor": 1.00000020000001,
+    "numerical_residual_below": 1e-12,
+    "inner_coefficient": -2.579e-07,
+    "coefficients": [
+      -1.339e-07,
+      3.155e-07,
+      -2.542e-07,
+      4.365e-07
+    ]
+  }
+}

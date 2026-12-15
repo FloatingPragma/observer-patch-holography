@@ -6,6 +6,12 @@
 
 ## Which observations could settle OW-26?
 
+**The same clock can probe area and motion.** Compare the [frequency of short light returns](row_26/rim_echo.md) at neighbouring rims. The [complete comparison](row_26/rim_threshold.md) works without the two local entropy bounds. The [two averages](row_26/rim_error.md) retain an error guarantee under those bounds. Test the source on [two incoming field questions](row_26/interval_memory.md). The assumption of a stationary exterior during the flights is [testable](row_26/rim_series.md).
+
+**Two independent checks concern the meaning of these records.** [Order and counts](row_26/order_area.md) can replace angular timing if marker density is calibrated. [Timelike tracks](row_26/order_tracks.md) can test that calibration. In contrast, the [electric reply](row_26/outside_words.md) can reveal every colour comparison in a triple even when a signed light pulse is unchanged. During a [proposed joint interaction](row_26/contact_light.md) the electrical bias can reverse the sign.
+
+**For OW-27**, the [relative frequencies of two neutral labels](row_27/fork_marker.md) change between receiving ports while the [early contact calibration](row_27/fork_ticks.md) is unchanged. An independent change in the preparation can copy the redistribution. These tags check transport and detector assignment. The [same two receivers](row_27/rim_bearings.md) can test the predicted change of angle and clock interval independently.
+
 **One independent check needs only [three angles](row_27/pencil_shape.md).** A change of the original free scalar preparation preserves its commutator. Holding its light cones fixed gives zero beam distortion. The predicted attractive exterior gives a positive contrast even when the stationary rim positions are recalibrated. This distinguishes which light geometry observers would infer. It does not measure the coupling.
 
 **[Middle can do the timing](row_26/middle_clock.md).** Compare one radial echo and the mean of local interval changes in each adjacent band. With the two local entropy signs, equal results force the inverse-square form. The common value must then agree with the strength from the pulse and independent area gain. [Finite precision](row_26/middle_error.md) limits this test to interior averages. A [fixed optical geometry](row_27/lapse_survey.md) can pass all three central entropy comparisons and still predict the wrong sign for free fall.

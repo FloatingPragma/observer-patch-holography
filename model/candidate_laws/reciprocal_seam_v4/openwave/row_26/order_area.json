@@ -1,0 +1,49 @@
+{
+  "scope": "Synthetic controls and scalar targets. No gravity or marker calibration measured.",
+  "controls": {
+    "same_counts": {
+      "shell_estimate": -0.07137613360835614,
+      "release_estimate": -0.027258978476977214
+    },
+    "same_section": {
+      "shell_estimate": 0.0,
+      "release_estimate": -2.2197284955454375
+    },
+    "density_drift": {
+      "shell_estimate": -0.18794095129838795,
+      "release_estimate": 0.09714506048497233
+    },
+    "unit_mass": {
+      "shell_estimate": 1.5319031507581853,
+      "release_estimate": 1.0000000000010523
+    }
+  },
+  "targets": [
+    {
+      "width": 0.0125,
+      "eta_volume": [
+        5.439085824795539,
+        9.413693564181443
+      ],
+      "eta_release": [
+        3.550541574448464,
+        6.1450970706093955
+      ]
+    },
+    {
+      "width": 0.00625,
+      "eta_volume": [
+        10.878171649591078,
+        18.827387128362886
+      ],
+      "eta_release": [
+        7.101083148896928,
+        12.290194141218791
+      ]
+    }
+  ],
+  "blank_order": [
+    0.001500050000666672,
+    0.00030001000013333423
+  ]
+}

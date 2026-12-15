@@ -1,0 +1,76 @@
+{
+  "scope": "Effective scalar clock, incoming limb only. Calculated slopes, no physical metric response.",
+  "radius": 0.25,
+  "slope_error": 1e-13,
+  "pulses": [
+    {
+      "width": 0.0125,
+      "energy": 14.202166297793855,
+      "late_slopes": [
+        0.0023952721464153143,
+        0.0026988810075824466,
+        0.0028561423980033194
+      ],
+      "estimates": [
+        {
+          "intervals": 27,
+          "estimated": 9.243971010944529,
+          "with_errors": 9.243163856006934
+        },
+        {
+          "intervals": 99,
+          "estimated": 13.757169607907366,
+          "with_errors": 13.756256174668064
+        },
+        {
+          "intervals": 387,
+          "estimated": 14.172456819069211,
+          "with_errors": 14.166316892322726
+        }
+      ],
+      "control": {
+        "extra_energy": 10.378221984643904,
+        "blank_variance": 9.2394653166142e-06,
+        "nominal_yes_slope": -8.181306301931668e-05,
+        "rotated_yes_slope": -7.602900690331782e-05,
+        "error_constant": 4301.652088294609,
+        "clock_norm": 3.646050909307712e-05
+      }
+    },
+    {
+      "width": 0.00625,
+      "energy": 28.40433259558771,
+      "late_slopes": [
+        0.0012023548321545303,
+        0.0013530857764141992,
+        0.0014311604339937029
+      ],
+      "estimates": [
+        {
+          "intervals": 27,
+          "estimated": 13.40841185354036,
+          "with_errors": 13.407285063546592
+        },
+        {
+          "intervals": 99,
+          "estimated": 25.409297552667745,
+          "with_errors": 25.40567906324781
+        },
+        {
+          "intervals": 387,
+          "estimated": 28.169569421676727,
+          "with_errors": 28.160684797512566
+        }
+      ],
+      "control": {
+        "extra_energy": 20.756443969287808,
+        "blank_variance": 9.157504203617384e-06,
+        "nominal_yes_slope": -2.074796700886625e-05,
+        "rotated_yes_slope": -1.9271957310179915e-05,
+        "error_constant": 11949.939135486293,
+        "clock_norm": 1.8279500324786385e-05
+      }
+    }
+  ],
+  "measured_area_change": null
+}

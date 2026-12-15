@@ -1,0 +1,96 @@
+{
+  "scope": "Conditional static effective geometry. Synthetic controls. No physical v4 echo inferred.",
+  "source_sha256": "315b439006d8c48a8c891ea70942cc4665a5984958fd7b92d141b82090c34d33",
+  "reference_radii": [
+    0.25,
+    0.375,
+    0.5
+  ],
+  "predictions": [
+    {
+      "width": 0.0125,
+      "eta_times_both_means": 3.550541574448464,
+      "eta_times_release": [
+        56.80866519117542,
+        25.24829564052241,
+        14.202166297793855
+      ],
+      "eta_times_P_and_J": [
+        [
+          -58.57604588601199,
+          -280.4917323691103
+        ],
+        [
+          -40.46404537694302,
+          -211.55666424528465
+        ],
+        [
+          -31.560369550653014,
+          -191.46624194062827
+        ]
+      ],
+      "eta_times_shell_volume": 5.43908582479554
+    },
+    {
+      "width": 0.00625,
+      "eta_times_both_means": 7.101083148896928,
+      "eta_times_release": [
+        113.61733038235084,
+        50.49659128104482,
+        28.40433259558771
+      ],
+      "eta_times_P_and_J": [
+        [
+          -117.15209177202398,
+          -560.9834647382206
+        ],
+        [
+          -80.92809075388604,
+          -423.1133284905693
+        ],
+        [
+          -63.12073910130603,
+          -382.93248388125653
+        ]
+      ],
+      "eta_times_shell_volume": 10.87817164959108
+    }
+  ],
+  "control": {
+    "readings": {
+      "unit": [
+        1.0,
+        1.0
+      ],
+      "unchanged": [
+        0.0,
+        0.0
+      ],
+      "quartic_match": [
+        0.0,
+        0.02241327014
+      ],
+      "rest_only": [
+        1.0,
+        1.0
+      ],
+      "moving_only": [
+        1.0,
+        1.0
+      ]
+    },
+    "rest_only_coefficient": 0.123115363781
+  },
+  "error_coefficients_P_J": [
+    [
+      6,
+      1
+    ],
+    [
+      5,
+      1
+    ]
+  ],
+  "measured_means": null,
+  "physical_eta": null
+}
