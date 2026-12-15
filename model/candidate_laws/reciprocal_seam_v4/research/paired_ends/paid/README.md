@@ -19,6 +19,13 @@ infer how many directions the response needs. They
 distinguish the two guides while finding the same
 symmetric price.
 
+On a [separate spherical comparison](RIM.md) a rim
+observer can recover the injected mass from bearings
+and known increments of work. Two angular surveys
+bound the [proper volume](VOLUME.md) for a fixed
+free tracer. In a flat control a varying rest energy
+reproduces all the same exit angles and times.
+
 ## Who measures what?
 
 S connects two neutral supplies A and B to two charged
@@ -92,7 +99,8 @@ assessment.
 The first command includes both source designs and all
 controls. The second includes the independent ruler and
 the entry and exit work. The third compares the two
-dimensions. The raw output retains the
+dimensions. The last two test the rim inference.
+The raw output retains the
 attempts, admissions and detector counts. Omit
 `--raw` for the readings alone.
 
@@ -101,5 +109,7 @@ p=model.candidate_laws.reciprocal_seam_v4.research.paired_ends.paid
 python -B -m "$p" --raw
 python -B -m "$p.spatial" --raw
 python -B -m "$p.plane" --raw
+python -B -m "$p.rim" --raw
+python -B -m "$p.survey" --raw
 python -B -W error -m pytest -q -o consider_namespace_packages=true --pyargs "$p"
 ~~~
