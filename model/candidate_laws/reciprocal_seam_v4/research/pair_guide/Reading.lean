@@ -37,4 +37,8 @@ theorem mixture (m h w lo hi energy arrival : F)
 theorem purity (p x y : F) :
     2*(p^2+(1-p)^2+2*(x^2+y^2)) = 1+(2*p-1)^2+(2*x)^2+(2*y)^2 := by grind
 
+/-- The four reversal readings isolate the part that needs both active contacts. -/
+theorem four_settings (base left right joint : F) :
+    (base+left+right+joint)-(base+left)-(base+right)+base = joint := by grind
+
 end ReciprocalSeam.PairGuide

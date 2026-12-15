@@ -6,7 +6,7 @@ import pytest
 from ...dynamics import PHASE_DENOMINATOR, RATE
 from ..electric_source import source as pump
 from ..native_pairs.cable import target
-from . import audit, balance, exchange, flight, orientation, plan, receiver, source
+from . import audit, balance, exchange, flight, orientation, plan, receiver, return_line, source
 
 
 @pytest.fixture(scope="module")
@@ -131,3 +131,42 @@ def test_exchange_uses_two_whole_outputs():
             assert .23 < r["aligned"] < .24
         else:
             assert r["aligned"] < .003
+
+
+def test_source_reversal_and_ambiguity(records):
+    results = return_line.sample(records)
+    m = np.linalg.eigvalsh(target(5, 0))[0]
+    d = 1/PHASE_DENOMINATOR
+    for r in results["rows"]:
+        case = r["case"]
+        shifts = d if case == "active" else 0
+        joint = d if case == "joint" else 0
+        expected = dict(parked=2*d if case == "even" else 0, left=m+shifts, right=m-shifts,
+                        both=2*m+joint, interaction=joint)
+        for key, (a, b) in r["readings"].items():
+            assert a < expected[key] < b and b-a < 2e-8
+        rejected = {key for key, passed in r["passed"].items() if not passed}
+        assert rejected == {"active": {"left", "right"},
+                            "joint": {"both", "interaction"}}.get(case, set())
+        for block in r["blocks"]:
+            assert np.all(np.sum(block["counts"], axis=-1) == results["trials"])
+    for row in return_line.controls():
+        assert row["copied"] == row["odd"] == 0
+        assert row["phase"] < 1e-10
+
+
+def test_direct_return_from_the_five_source_amplitudes():
+    from scipy.stats import binom
+
+    pair = source.Pair()
+    trial = return_line.prepare(pair, "ordinary")
+    raw = pump.evolve(0, plan.COUNT, pump.LINKS, (0, 0), (1, 1))
+    y = np.array([raw[pump.words().index((5, *s))] for s in pump.ARMS]).reshape(2, 2)
+    e, v = np.linalg.eigh(target(5, 0))
+    t = np.arange(return_line.plan.DELAYS+1)
+    home = (np.exp(-1j*np.outer(t, e))*v[0]) @ v.T
+    equal = np.einsum("ni,ij,nj->n", home, y, home)
+    weights = binom.pmf(t, t[-1], .5)
+    for s, p in zip((1, 1j), return_line.rates(pair, "ordinary", (1, 1), trial)[0], strict=True):
+        for sign, value in zip((s, -s), p[:2], strict=True):
+            assert abs(value-weights @ (abs(raw[0]+sign*equal)**2/2)) < 1e-10

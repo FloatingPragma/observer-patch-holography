@@ -58,6 +58,13 @@ The ordinary creation forecasts fail at all three settings.
 The lower delay line stays fixed. A [separate signed receiver
 calibration](READINGS.md) also resolves the added price.
 
+For an independent check keep the source coherent. [Four reversal
+measurements](RETURN.md) resolve the left and right contributions
+and bound the interaction between the two exposures within
+7 × 10⁻⁹ phase units on the ordinary booking. Opposite costs paid
+only during active comparisons escape the joint line. The two
+single exposures detect them.
+
 ## What remains free?
 
 The residual constrains a sum. Opposite price shifts on the
