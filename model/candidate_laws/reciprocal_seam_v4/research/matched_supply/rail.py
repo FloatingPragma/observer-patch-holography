@@ -20,7 +20,7 @@ class Rail:
     """One movable lower, parked compensators, zero exterior and three gateways at most."""
 
     def __init__(self, length, offset=0):
-        if not (1 <= length and offset in (0, 1)):
+        if not (1 <= length and -3 <= offset <= 1):
             raise ValueError("Invalid rail")
         self.length = length
         # The outward field before the kth forward transfer is offset - 3k.
@@ -29,9 +29,15 @@ class Rail:
         for home in range(1, length):
             edges.append((home, len(initial)))
             initial.append(5)
-        if offset:
+        if offset > 0:
             edges.append((0, len(initial)))
             initial.append(1)
+        if offset < 0:
+            home = 0
+            for label in (5, *range(1, 4+offset)):
+                edges.append((home, len(initial)))
+                initial.append(label)
+                home = len(initial)-1
         home = length
         for j in range(3*length-offset):
             edges.append((home, len(initial)))

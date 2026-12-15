@@ -63,16 +63,24 @@ def lengths(size, offers):
 
 
 class Machine:
-    def __init__(self, size, added, f, offers=1, *, unplug=None, graded=True):
+    def __init__(self, size, added, f, offers=1, *, unplug=None, graded=True, phase=1.,
+                 other=None):
+        if abs(abs(phase)-1) > 1e-12:
+            raise ValueError("Bridge phases must have modulus one")
+        self.phase = phase
         self.book = b = Book(size, added, offers)
         self.f = f
-        spine, tail, loc = wires.records(b, added, f)
+        spine, tail, loc = wires.records(b, added, 0)
+        sites = np.arange(b.contacts) % 2
+        biases = np.where(sites, f if other is None else other, f)
+        # A matched exterior pair at home and tip leaves the spine fields unchanged.
+        tail += np.where(sites, -biases, biases)
         self.spine = [Meter(v, length) for v, length in zip(spine.T, lengths(size, offers))]
-        self.tips = [Meter(v, 1, -f) for v in tail.T]
+        self.tips = [Meter(v, 1, -int(q)) for v, q in zip(tail.T, biases, strict=True)]
         self.unplug = unplug
         self.prices = sum((x.fields**2 if k == unplug else x.costs+x.fields**2-x.total)
                           for k, x in enumerate(self.spine))
-        self.raw = tail**2-np.where(np.arange(b.contacts) % 2, -3-f, f)**2
+        self.raw = tail**2-np.where(sites, -3-biases, biases)**2
         self.offset = sum(x.total for x in self.spine)
         self.exchanges = []
         self.moves = 0
@@ -93,7 +101,7 @@ class Machine:
         self.common += 2*RATE*(size-1)
         a, c, data = (np.concatenate(z) for z in zip(*self.exchanges))
         self.release = coo_matrix((data, (a, c)), shape=(len(b.words),)*2).tocsr()
-        if (self.release-self.release.T).nnz:
+        if (self.release-self.release.conjugate().T).nnz:
             raise ValueError("A local comparison has no reverse")
 
     def contact(self, i, j, sign, parity, spine, tips):
@@ -114,19 +122,26 @@ class Machine:
         self.exchanges.append((src, src, np.full(len(src), RATE)))
         for hand in phases:
             factor = np.where(diff, sign, hand*(1-2*b.occupied[:, i]))
-            if np.any(factor*factor[dst] != 1):
+            if not parity and self.phase != 1:
+                z = self.phase if hand == 1 else self.phase.conjugate()
+                factor = factor*np.where(~diff, 1, np.where(b.occupied[:, i], z, z.conjugate()))
+            if max(abs(factor*factor[dst]-1)) > 1e-12:
                 raise ValueError("Broken signed involution")
             self.exchanges.append((src, dst, -RATE*factor/len(phases)))
 
-    def generator(self, mask):
-        """Select attached tips before preparation. Remove common prices only."""
+    def electric(self, mask):
+        """Only the field price during a hold, relative to each empty contact."""
         if not 0 <= mask < 1 << self.book.contacts:
             raise ValueError("Unknown tip")
         bill = self.prices.copy()
         for j, x in enumerate(self.tips):
             bill += x.costs+x.fields**2-x.total if mask >> j & 1 else self.raw[:, j]
+        return bill/PHASE_DENOMINATOR
+
+    def generator(self, mask):
+        """Select attached tips before preparation. Remove common prices only."""
         h = self.release.copy()
-        h.setdiag(h.diagonal()+bill/PHASE_DENOMINATOR-self.common)
+        h.setdiag(h.diagonal()+self.electric(mask)-self.common)
         return h
 
     def resource(self):
