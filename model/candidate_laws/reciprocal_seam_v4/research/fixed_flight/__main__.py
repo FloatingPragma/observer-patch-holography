@@ -2,9 +2,10 @@
 
 import json
 
-from . import arrival, ground, parking, replay, turns
+from . import arrival, bearings, ground, parking, replay, turns
 
 if __name__ == "__main__":
     result = dict(**replay.run(), parking=parking.run(), arrival=arrival.run(),
-                  ground=ground.run(), rotations=[turns.census(q) for q in (-3, 3)])
+                  ground=ground.run(), bearings=bearings.run(),
+                  rotations=[turns.census(q) for q in (-3, 3)])
     print(json.dumps(result, allow_nan=False, indent=2))

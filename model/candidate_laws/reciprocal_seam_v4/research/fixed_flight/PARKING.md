@@ -47,3 +47,33 @@ A relative phase error on the parked arm can imitate the missing
 price. Test it separately. The experiment measures prices relative
 to the parked reference. A term proportional to total charge
 also shifts the reference and escapes all these comparisons.
+
+## What do the eight comparisons establish?
+
+The [replay](parking.py) assigns each occupied extra rail
+the high endpoint. Its vacancy has the low endpoint.
+Only one lower moves. The squared field change is nine
+and the exterior is neutral. Switching the guide on with
+the B contacts full therefore adds 32 phase units to the
+blank bill when B has this extra supply. Switching off
+returns the energy of the evolving blank. The uniform
+donor adds its own measured amount, or half that mean
+on the split against a parked copy.
+
+| Extra supply | From motion alone | With parked path | Independent stationary delay |
+| --- | ---: | ---: | ---: |
+| Neither | .11510 to .11964 | .11022 to .12429 | .11410 to .12036 |
+| B | .07356 to .07772 | .11066 to .12460 | .11448 to .12045 |
+| A | .15670 to .16167 | .19324 to .20873 | .19761 to .20332 |
+| Both | .11510 to .11952 | .19386 to .20776 | .19790 to .20351 |
+
+All corrected intervals include the [signed work readings](REVERSAL.md).
+An extra phase π/12 in the reference shifts the inferred
+price by more than .24. The [reversal comparison](REVERSAL.md)
+tests how to remove that error. Use the same binary trial
+plan as for [motion](READING.md), in a separate family.
+Each doubled coherence component has radius 48ε + 10⁻⁶.
+Convert its complex disk to a phase interval by the tangent
+from zero. Reject a disk containing zero or crossing the
+branch cut. On the ordinary stationary input, the unwanted
+weight contributes less than this allowance.

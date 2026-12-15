@@ -40,10 +40,13 @@ def tag_calibration(step, rng):
     return int(rng.binomial(TRIALS, p @ (distance/SIZE)**2))
 
 
-def route(side):
+def route(side, *, scale=1.):
     """Repeat an actual A,B,A contact at full gain, counting every shared A once."""
     free = occupied.guide(side, settings=(0, 0, 0))
     h = compensation.supplied(free, 1)
+    # Compensated electric increments vanish. Scale the signed contacts alone.
+    h[:24, :24] *= scale
+    h[24:48, 24:48] *= scale
     here = csr_matrix(h[:48, :48])
     hop = np.zeros((48, 48), complex)
     hop[24:, :24] = h[24:48, 48:]

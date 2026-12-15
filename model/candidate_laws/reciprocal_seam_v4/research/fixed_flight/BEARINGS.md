@@ -46,3 +46,29 @@ The inverse then assigns twice the actual price. Require
 the same prediction to miss all three readings and the
 halved prediction to agree. The comparison tests equality
 of the angular and bridge rates on this contact family.
+
+## What did the independent comparisons report?
+
+| Receiver contact gain | Predicted by equal rates | Motion | Stationary phase | Work |
+| --- | ---: | ---: | ---: | ---: |
+| Full | .11606 to .11852 | .11485 to .11963 | .11424 to .12030 | .11720 to .11740 |
+| Half | .11604 to .11847 | .05665 to .06062 | .05583 to .06201 | .05858 to .05871 |
+
+These are enclosing intervals across the four preparations
+for each gain. The [test](test_bearings.py) compares each
+preparation separately. At half strength the halved forecast
+agrees in all cases. The work meter calibrates the charged
+gain separately by running one isolated contact edge for
+five counts and reading its transfer probability. The
+neutral transit readings also enter the motion estimate.
+The [implementation](bearings.py) uses separate draws for
+the charged motion, delay and work. These are checks on a
+shared calibrated construction.
+
+Each of the two order statistics changes by at most the
+largest individual rate error, including ties. Evaluate
+the extreme ratios at opposite interval ends and multiply
+by the positive speed interval. Use separate error families
+as in the [arrival](ARRIVAL.md) and [motion](READING.md)
+tests. The charge is angularly filtered before the release.
+No inference about an arbitrary unfiltered stock follows.

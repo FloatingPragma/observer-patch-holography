@@ -43,4 +43,10 @@ theorem twoInputs (a b c d e f g h i j k l : F) :
   unfold det
   grind
 
+/-- Peak p and runner-up q eliminate the angular coupling with equal rates. -/
+theorem visibility (p q c g z : F) (bearing : q = p*c^2)
+    (lower : z = g-g*c) : p*(g-z)^2 = q*g^2 := by
+  rw [lower, bearing]
+  grind
+
 end ReciprocalSeam.FixedFlight

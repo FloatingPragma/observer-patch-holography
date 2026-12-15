@@ -10,9 +10,9 @@ from ..port_motion import handover
 from . import circuit, plan, reader
 
 
-def source():
+def source(drop=plan.DROP):
     law = occupied.Launch()
-    emitted = law.emit(plan.DROP)[1]
+    emitted = law.emit(drop)[1]
     for side in range(2):
         device = bank.Bank(side)
         raw, flags = device.inputs(emitted, law)

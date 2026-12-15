@@ -4,6 +4,13 @@
 
 ## Which charge readings survive a change of apparatus?
 
+**[Can bearings and a colour signal predict a charged price?](fixed_flight/README.md)**
+Two bearing rates and the neutral range distribution predict
+.11606 to .11852 phase units at equal angular and bridge
+strength. Halving the angular rate preserves the pattern and
+halves the price. A parked reference distinguishes a payment
+that escapes every motion record on the circuit.
+
 **[What does an addition cost with the bridges active?](active_recoil/README.md)**
 Two impulse records give .157667215 to .157667221 phase
 units from motion alone. All 36 third-turn predictions agree.
