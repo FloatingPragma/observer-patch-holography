@@ -1,0 +1,30 @@
+{
+  "scope": "Signed pair calibration on the five pilot stations. Perturbations are controls.",
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "stations": {
+    "A": 1549354427,
+    "B": 1549354425,
+    "C": 1549354378,
+    "D": 1549354381,
+    "F": 1549354430
+  },
+  "finite_step": 0.018,
+  "displaced_chord_volume_ratio": 1.018,
+  "displacement_centre_scalar": 0,
+  "scalar_slope_per_closure": 2.8647450844,
+  "closure_coefficients": {
+    "AB": 1,
+    "AC": 1,
+    "AD": -1,
+    "AF": 0,
+    "BC": -1,
+    "BD": 1,
+    "BF": 0,
+    "CD": 1,
+    "CF": 0,
+    "DF": 0
+  },
+  "lift": 0.01,
+  "lifted_centre_scalar": 0.2206006258,
+  "lift_initial_slope": 24
+}
