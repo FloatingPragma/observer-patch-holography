@@ -43,6 +43,10 @@ all simply connected complete surfaces of constant
 curvature for those distances. Two receiver groups
 decode the same [interior signal](INTERIOR.md) while
 retaining readings that the three coordinates omit.
+At H the [electric return](FORK.md) depends on the
+aperture chosen at the other station. Two choices
+share a field face with H. Their first returns
+cannot calibrate a distance between point probes.
 
 On a [separate spherical comparison](RIM.md) a rim
 observer can recover the injected mass from bearings
