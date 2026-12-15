@@ -16,9 +16,27 @@ records after their own release, including waits. The comparison
 uses a supplied common calibration. No laboratory mass fixes it.
 
 [Decisions](PLAN.md) · [Local inference](CLOCK.md) ·
-[Frozen arrival comparison](FORECAST.md) · [Current and work](CURRENT.md)
+[Hidden lines](WINDOWS.md) · [Frozen arrival comparison](FORECAST.md) ·
+[Current and work](CURRENT.md) · [Two local stores](CONTACT.md)
 
-## What is localized?
+## Can another holder collect the charge?
+
+**L records a launch at (0,0,0) and R recovers it at (1,2,3)
+on over 99.994% of attempts.** Their [local contacts](CONTACT.md)
+use the lower neutral tag spacing. Both remain connected
+for 8,192 counts each, with a separate free interval between
+them. The conditional launch price lies between .39260 and
+.39278. Both switch costs are resolved. A perpendicular
+receiver and a blank each give fewer than six hits per
+million attempts. Copying the input line halves recovery
+of a coherent combination.
+
+The [positive window test](WINDOWS.md) permits arbitrarily
+many lines. It puts more than .01417 weight within .001
+of .39270 and less than .000061 between zero and .35.
+A faint lower excitation remains possible.
+
+## What is localized by a short contact?
 
 The observer offers one extra lower or removes one lower at
 address zero. On accepted additions or vacancies about 92.62%
@@ -78,6 +96,7 @@ From the repository root run
 ```sh
 python -m model.candidate_laws.reciprocal_seam_v4.research.local_balance
 python -m pytest -q model/candidate_laws/reciprocal_seam_v4/research/local_balance
+lean -DwarningAsError=true model/candidate_laws/reciprocal_seam_v4/research/local_balance/Balance.lean
 ```
 
 Append `--raw` to the first command for all marginal counts.

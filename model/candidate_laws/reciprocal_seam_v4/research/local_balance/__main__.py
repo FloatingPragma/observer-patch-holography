@@ -6,7 +6,7 @@ import json
 import numpy as np
 
 from ..two_lane import counts
-from . import current, path, portal, resolve, sight
+from . import current, path, portal, resolve, sight, stores, windows
 
 
 def replay():
@@ -20,7 +20,7 @@ def replay():
         gain = counts.scales(**item["calibration"])["gain"]
         calibration[item["bank"], item["line"]] = lines[0], gain
         local.append(dict(bank=item["bank"], line=item["line"], intervals=lines))
-    report = dict(local=local)
+    report = dict(local=local, windows=[windows.measure(x["hits"]) for x in raw["local"]])
     rng = np.random.default_rng(1823)
     for name in ("original_steps", "altered_steps"):
         detector = app if name == "original_steps" else portal.Receiver(filled, changed=True)
@@ -32,6 +32,8 @@ def replay():
         for row in raw["directed"]]
     report["supply"] = dict(matched=path.attempt(0, 0), forward=path.attempt(0, 0, adjoint=False),
                             unfiltered=path.attempt(0, 0, filter_contact=False)[0])
+    raw["stores"] = stores.sample(filled, np.random.default_rng(1847))
+    report["stores"] = stores.report(raw["stores"])
     return report, raw
 
 

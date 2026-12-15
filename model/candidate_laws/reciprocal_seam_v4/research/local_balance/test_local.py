@@ -9,8 +9,8 @@ import pytest
 from scipy.linalg import block_diag, expm
 
 from ..turning_scale import frame as f
-from ..two_lane import counts
-from . import current, path, portal, resolve
+from ..two_lane import counts, guide
+from . import current, handoff, path, portal, resolve, stores, windows
 from .__main__ import replay
 
 
@@ -112,6 +112,51 @@ def test_count_budget(result):
         return 1
     assert size(result[1]) < counts.BUDGET
     json.dumps(result, allow_nan=False)
+
+
+def test_positive_windows_without_a_rank_bound(result):
+    for r in result[0]["windows"]:
+        a, b = r["near"]
+        assert .01417 < a < 1/64 < b < .01566
+        assert 0 < r["below_035"] < .000061
+    with pytest.raises(ValueError):
+        windows.measure([[0]*4]*383)
+    # More than ten lines, including a weak lower one and one at the arc edge.
+    angles = np.r_[.34999, .39270, np.linspace(.7, 2.8, 41)]
+    weights = np.r_[.001, .02, np.full(41, .5/41)]
+    z = np.exp(-1j*np.outer(np.arange(384), angles)) @ weights
+    hits = [[round(counts.TRIALS*(1+sum(weights)+s*2*x)/4)
+             for x in (v.real, v.imag) for s in (1, -1)] for v in z]
+    r = windows.measure(hits)
+    assert r["near"][0] < .02 < r["near"][1]
+    assert .001 < r["below_035"] < .003
+
+
+def test_retained_launch_and_local_recovery(result):
+    report, raw = result
+    assert len(report["stores"]["trials"]) == 12
+    for item in report["stores"]["trials"]:
+        bank = item["bank"]
+        price = report["local"][2*bank+item["line"]]["intervals"][0]
+        assert item["outcomes"][0][0] > .99994
+        assert item["perpendicular"][1] < .000006 and item["blank"][1] < .000006
+        assert counts.overlap(item["accepted"], item["per_launch"], price)
+        assert .39260 < item["accepted"][0] < item["accepted"][1] < .39278
+        assert counts.overlap(item["residual"], (0, 0))
+        assert item["left"]["switch"][0] > .0000024
+        assert item["right"]["switch"][0] > .000002
+        recovered = item["recovered"]
+        charge = (-1)**bank*f.Q
+        assert counts.overlap(recovered["delivered"], (charge, charge))
+        assert len(recovered["faces"]) == 20
+        for face, limits in zip(guide.triangles(), recovered["faces"], strict=True):
+            assert 2*limits[0]-1 < guide.loop(face, f.Q).real < 2*limits[1]-1
+            assert guide.loop(face, 1).real < 2*limits[0]-1
+    for row in report["stores"]["phase"]:
+        assert row["coherent"][0] > .99994
+        assert .4999 < row["copied"][0] < row["copied"][1] < .5001
+    with pytest.raises(ValueError):
+        stores.joint(raw["stores"]["trials"][0]["joint"][:3])
 
 
 def many(h, words):
