@@ -1,0 +1,82 @@
+{
+  "scope": "Algebraic controls only. R and gain equal one, support fractions 1/2 and 1/3.",
+  "equal_signal_bounds": [
+    "8/9",
+    "4/3"
+  ],
+  "controls": {
+    "centre": {
+      "radius_and_weight": [
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "mass": "1",
+      "Y": "1",
+      "Y2": "2",
+      "two_radius_estimate": "1",
+      "held_residual": "0"
+    },
+    "first_limit": {
+      "radius_and_weight": [
+        [
+          "1/2",
+          "4/3"
+        ]
+      ],
+      "mass": "4/3",
+      "Y": "1",
+      "Y2": "5/2",
+      "two_radius_estimate": "4/3",
+      "held_residual": "0"
+    },
+    "second_limit": {
+      "radius_and_weight": [
+        [
+          "1/3",
+          "9/8"
+        ]
+      ],
+      "mass": "9/8",
+      "Y": "1",
+      "Y2": "35/16",
+      "two_radius_estimate": "9/8",
+      "held_residual": "0"
+    },
+    "signed": {
+      "radius_and_weight": [
+        [
+          "0",
+          "-2"
+        ],
+        [
+          "1/2",
+          "4"
+        ]
+      ],
+      "mass": "2",
+      "Y": "1",
+      "Y2": "7/2",
+      "two_radius_estimate": "2",
+      "held_residual": "0"
+    },
+    "outside_both": {
+      "radius_and_weight": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "3",
+          "1"
+        ]
+      ],
+      "mass": "2",
+      "Y": "1",
+      "Y2": "2",
+      "two_radius_estimate": "1",
+      "held_residual": "32"
+    }
+  }
+}
