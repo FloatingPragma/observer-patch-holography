@@ -54,4 +54,38 @@ theorem mixture (p m x y : F) (unit : p+m = 1) :
   rw [h]
   grind
 
+/-- The first preparation can only succeed if the affected modes
+are vacant. Here s is their amplitude and r the refusal rate. -/
+theorem edgeAllowance (s r : F) :
+    r-(1-s)*(1+s) = s^2-(1-r) := by grind
+
+/-- Sum a link loss over the six placements. The six weights are
+the squared norms on the placements and p is their sum. -/
+theorem sixCycle (a b c d e f p k : F) (unit : a+b+c+d+e+f = p) :
+    k*(a+b)+k*(b+c)+k*(c+d)+k*(d+e)+k*(e+f)+k*(f+a) = 2*k*p := by
+  rw [← unit]
+  grind
+
+/-- After clearing denominators the exchange loss on one link is
+at most its coefficient times the endpoint weights. -/
+theorem edgeLoss (x y coefficient cap : Int)
+    (pos : 0 ≤ coefficient) (bound : coefficient ≤ cap) :
+    coefficient*(2*x*y) ≤ cap*(x^2+y^2) := by
+  have square : ∀ a : Int, 0 ≤ a*a := by
+    intro a
+    rcases Int.le_total 0 a with h | h
+    · exact Int.mul_nonneg h h
+    · have h₁ : 0 ≤ -a := by omega
+      have h₂ := Int.mul_nonneg h₁ h₁
+      grind
+  have first : 2*x*y ≤ x^2+y^2 := by
+    have h := square (x-y)
+    grind
+  have sum : 0 ≤ x^2+y^2 := by
+    have hx := square x
+    have hy := square y
+    grind
+  exact Int.le_trans (Int.mul_le_mul_of_nonneg_left first pos)
+    (Int.mul_le_mul_of_nonneg_right bound sum)
+
 end ReciprocalSeam.Guide.Interchange

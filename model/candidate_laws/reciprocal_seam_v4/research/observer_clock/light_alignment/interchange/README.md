@@ -18,6 +18,14 @@ cost difference between two joint preparations. The
 free rest energy of either charge and its identification
 with a physical electron remain open.
 
+The [delayed electric readings](PORT_WORK.md) predict the
+work of 24 sharp routes under the principal generator.
+An independent [credit test](EXTRA_TURNS.md) bounds the
+effect of missed oscillator turns on the lowest mobile
+price. In the simulated sample the allowed increase at
+either contact is below .034% of its activation increment
+at 99% simultaneous confidence within this class.
+
 [Design](PLAN.md) · [Free release](RELEASE_PLAN.md) ·
 [Sign proof](PROOF.md) · [Energy and uncertainty](WORK.md) ·
 [Combined comparison](comparison.py) · [Tests](test_interchange.py)
@@ -169,7 +177,7 @@ From the repository root in a POSIX shell
 ```sh
 export OPENBLAS_NUM_THREADS=1
 m=model.candidate_laws.reciprocal_seam_v4.research.observer_clock.light_alignment.interchange
-for test in directions comparison receiver release spectrum
+for test in directions port_work extra_turns comparison receiver release spectrum
 do
     python -B -m "$m.$test"
 done

@@ -14,9 +14,8 @@ memory with zero intrinsic price. At most three enrolled
 ports meet. Assign distinct axes of an orthonormal analyzer
 frame to those ports in increasing peer order. The
 [construction](DIRECTIONS.md) takes two measured lines at
-the hub, builds a normal and completes the triad. Repeating
-the same frame at
-different holders is unnecessary. The choice of axes
+the hub, builds a normal and completes the triad. Each
+holder can use a separate frame. The choice of axes
 for the memory is an additional design decision.
 
 On moving one charge across a vacancy, carry the
