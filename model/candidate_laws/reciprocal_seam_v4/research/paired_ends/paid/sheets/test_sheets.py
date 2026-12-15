@@ -87,8 +87,8 @@ def test_falsifiers(panels):
 
 def test_price_without_a_speed(panels):
     exact = T*float(guide.modes(8)[2][0][0])
-    for change, banks in panels.items():
-        for panel in banks.values():
+    for change in bench.CHANGES:
+        for panel in panels[change].values():
             trial = panel["independent"]
             assert intersects(trial["rest"], [exact]*2)
             assert intersects(trial["stationary"], panel["measured"][0][0])
@@ -216,3 +216,35 @@ def test_line_separation_and_price_error():
                 assert bench.window(modes.ravel()[order[1:]]-.125).max() < 1e-9
                 ref = T*float(guide.modes(8)[2][0][0])
                 assert abs(rest.ravel()[order[0]]-ref) < reader.DRIFT
+
+
+def test_local_clock_gain_and_origin(panels):
+    from . import clocks
+
+    report = panels["clocks"]
+    assert report["matched"] and not report["unstable"] and not report["unchanged"]
+    assert [s["raw"] for s in report["timing"]] == [132, 135, 133]
+    for expected, data in zip(report["timing"], report["records"]["time"], strict=True):
+        assert expected["intervals"] == [14, 7, 14] and expected["corrected"] == 132
+        moved = deepcopy(data)
+        moved["send"] = [s+317 for s in data["send"]]
+        moved["l_start"] += 317
+        moved["turn"] = [s-59 for s in data["turn"]]
+        moved["r_start"] -= 59
+        assert clocks.intervals(moved) == expected
+        moved["turn"][1] += 1
+        with pytest.raises(Unresolved, match="turnaround"):
+            clocks.intervals(moved)
+
+
+def test_joint_budget(panels):
+    def count(value):
+        if isinstance(value, dict):
+            return sum(map(count, value.values()))
+        if isinstance(value, list):
+            if len(value) == 2 and value[0] == bench.TRIALS:
+                return 1
+            return sum(map(count, value))
+        return 0
+
+    assert 65000 < count(panels) <= 65536

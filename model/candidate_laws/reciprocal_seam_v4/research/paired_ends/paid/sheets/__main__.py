@@ -6,7 +6,7 @@ import json
 import numpy as np
 
 from ..read import Unresolved
-from . import bench, delivery, echo, independent, reader
+from . import bench, clocks, delivery, echo, independent, reader
 
 
 def run(seed=bench.SEED, raw=False):
@@ -48,6 +48,10 @@ def run(seed=bench.SEED, raw=False):
             bank["echo"] = echo.infer(wave, bank["frame"])
             if raw:
                 bank["echo"]["records"] = wave
+    comparison, times = clocks.replay(np.random.default_rng(seed+4))
+    out["clocks"] = comparison
+    if raw:
+        comparison["records"] = times
     return out
 
 

@@ -314,6 +314,59 @@ L and R resolve selected fractions about .001664 and .002999.
   on spin. Both banks resolve the difference. Graded
   exchange is a design input here.
 
+### Can the work clocks differ?
+
+Apply the [six local marks](../../../../openwave/row_26/clock_balance.md)
+to the [sheet pilot](clocks.py). This uses the interval rule
+from the [two tagged returns](../../../../openwave/row_27/paired_returns.md)
+on a different apparatus. Both sheet axes and the cut are
+at zero phase. Two independent tags start seven sweeps
+apart. L marks each contact and holds the preceding full
+sweep answer on intervening counts. R marks each completed
+pair. Use independent origins on the two clocks.
+
+On each path take the first absolute trace above .1 with
+the complete interval separated from threshold. The trace
+is the mean of cos(nω) cos(ph) over the neutral pitches
+at sweep n, with ω = 2x/T. The relay uses this mark on
+a calibration ensemble and launches a fresh pilot at the
+corresponding mark on matched copies. Its recorded wait
+is w in R units. L measures a unit exposure through the
+return detector separately. Scale the threshold by this
+gain with its count error. Weakening that detector to .7
+costs a count if its calibration is omitted.
+
+| Setting | Between sends, turns, receipts | Raw half trip at L | Corrected |
+| --- | --- | ---: | ---: |
+| Prompt | 14, 7, 14 | 132 | 132 |
+| Three R counts waiting | 14, 7, 14 | 135 | 132 |
+| Return detector at .7 | 14, 7, 14 | 133 | 132 |
+
+Require equal waits and stationary paths. For intervals
+l, m, r the local count ratio is ρ = m/√(lr) = 1/2.
+After gain calibration subtract w/(2ρ) from the half
+trip. The result is a threshold time. It differs from
+the group delay. This calculation gives no response
+of propagation to a source.
+
+Use fresh work trials at 0−10 and 101. The meter on R
+resolves radians per 256 of its own ticks. Each energy
+before pointer convolution is twice the value per 256
+L ticks. This conversion is supplied at the meter and
+withheld from the price fit. Doubling these particular
+vacancy lines keeps them in the first quadrant. For
+other lines folded above πT/2, the absolute sine ratio
+uses distance to πT, at least πT−512. The link bound
+below also covers twice the correction.
+
+L reads .29224 to .29693 and R reads .54910 to .62513.
+The intervals first overlap after converting R by ρ.
+Keeping the same pulse records and changing only the
+R meter to read per 256 single contacts gives .29326 to
+.29560. Conversion by ρ then fails. Stable attachment
+of each meter to its clock is a physical premise.
+This comparison constrains relative rates only.
+
 ## Resolution
 
 Use 2⁵⁰ independent trials per binary marginal with at

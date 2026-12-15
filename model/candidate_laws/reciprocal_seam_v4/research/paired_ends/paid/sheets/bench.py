@@ -98,13 +98,13 @@ def meter(loss):
     return selected @ amounts, (selected*np.exp(1j*reading)) @ amounts
 
 
-def work(array, word, side, change):
+def work(array, word, side, change, unit=1):
     """One unit turn with a filled or empty zero-price outside port."""
     p, weight, energy, rest, y = bands(array, word, change)
     fee = side*array.fee
     share = (1+rest/energy)/2
     report = accounts(weight, energy, share, fee)
-    phasor = weight*meter(energy+fee)[1]
+    phasor = weight*meter(unit*(energy+fee))[1]
     line = np.sum(share*phasor)
     cross = np.sin(p*array.separation) @ (share*phasor.real).sum(axis=1)
     spin = (1+side*y.T[:, :, None]/energy)/2
