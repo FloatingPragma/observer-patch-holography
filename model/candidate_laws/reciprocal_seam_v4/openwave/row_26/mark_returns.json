@@ -1,0 +1,115 @@
+{
+  "scope": "Matched D reports including every failure. One prepared pair, no spherical assignment.",
+  "sender": 1545,
+  "centre": 360,
+  "width": 0.0125,
+  "weight_one_E": 13.812193302516574,
+  "after_second": [
+    3,
+    6,
+    9
+  ],
+  "corrected_after_second": [
+    3,
+    5,
+    7
+  ],
+  "monitors": [
+    {
+      "monitor": "deadlines only",
+      "blank": [
+        "1/1024",
+        "19/16384",
+        "725/524288"
+      ],
+      "slope": [
+        0.0,
+        1.0809471783062324e-06,
+        2.4537280251969744e-06
+      ],
+      "polynomial": -1.3168901205062866e-06,
+      "derivative": -2.000364095050915e-09,
+      "third_over_first": 1.416015625
+    },
+    {
+      "monitor": "each write",
+      "blank": [
+        "1/1024",
+        "11/8192",
+        "883/524288"
+      ],
+      "slope": [
+        0.0,
+        2.161894356612465e-06,
+        4.262660019742032e-06
+      ],
+      "polynomial": -1.5106052160263062e-06,
+      "derivative": -2.579335207307308e-09,
+      "third_over_first": 1.724609375
+    },
+    {
+      "monitor": "corrected prompt",
+      "blank": [
+        "1/16",
+        "1/4",
+        "9/16"
+      ],
+      "slope": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "polynomial": 0.0,
+      "derivative": 0.0,
+      "third_over_first": 9.0
+    },
+    {
+      "monitor": "corrected include late",
+      "blank": [
+        "1/16",
+        "1/4",
+        "157/256"
+      ],
+      "slope": [
+        0.0,
+        0.00013836123882319775,
+        0.0003933342637735652
+      ],
+      "polynomial": -0.003173828125,
+      "derivative": 2.7302073072851332e-05,
+      "third_over_first": 9.8125
+    },
+    {
+      "monitor": "corrected plus nearest at five",
+      "blank": [
+        "1/16",
+        "1/4",
+        "9/16"
+      ],
+      "slope": [
+        0.0,
+        0.00013836123882319775,
+        0.00013836123882319775
+      ],
+      "polynomial": 0.0,
+      "derivative": 4.32378871322493e-05,
+      "third_over_first": 9.0
+    },
+    {
+      "monitor": "hyperbolic lottery plus nearest at five",
+      "blank": [
+        "0.06227826153662348",
+        "0.249290235195926",
+        "0.56156799225009"
+      ],
+      "slope": [
+        0.0,
+        0.00013787035868739495,
+        0.00013787035868739847
+      ],
+      "polynomial": -6.938893903907228e-18,
+      "derivative": 4.298048951800949e-05,
+      "third_over_first": 9.017078807183037
+    }
+  ]
+}
