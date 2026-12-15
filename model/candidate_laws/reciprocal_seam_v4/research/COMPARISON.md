@@ -4,6 +4,13 @@
 
 ## Which charge readings survive a change of apparatus?
 
+**[Can the same source move a charge and measure its recoil?](source_motion/README.md)**
+Two kinetic shifts on a prepared stationary reference predict four
+frequency differences on a shorter guide. At zero initial tip field
+one charge gives .04056219 to .04056222 in phase units. The pulse
+work agrees. A different field changes this value. The comparison
+measures the part shared by the charge and its conjugate.
+
 **[Can a battery measure creation and activation separately?](electric_source/README.md)**
 A reversible source changes the inventory. It resolves a test cost on
 every created stock that cancels on fixed-inventory transfers. The

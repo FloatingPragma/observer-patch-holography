@@ -27,7 +27,7 @@ def basis(size, net):
 
 
 def operator(f, size, net, *, hand=1, home=False, graded=True, flags=True, even=0., odd=0.,
-             phase=1.):
+             phase=1., enabled=True):
     """Couple actual blank words and pairs. Keep the electric cost of each tip."""
     w, index, parity = basis(size, net)
     n = 2*size
@@ -57,7 +57,7 @@ def operator(f, size, net, *, hand=1, home=False, graded=True, flags=True, even=
             if flags:
                 diag += 2*RATE*a*b
             term(i, i+1, False, -RATE)
-    strength = RATE*source.contact.CONVERT[0, source.contact.BASIS.index(5)]
+    strength = RATE*source.contact.CONVERT[0, source.contact.BASIS.index(5)] if enabled else 0.
     for site in range(size):
         for slot in range(1 if home else 2):
             term(2*site+slot, n+2*site+slot, True, strength)
