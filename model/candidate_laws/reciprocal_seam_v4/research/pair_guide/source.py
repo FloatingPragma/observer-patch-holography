@@ -10,6 +10,7 @@ from ...dynamics import PHASE_DENOMINATOR, RATE
 from ..balanced_tip.contact import Tip
 from ..electric_source import source
 from ..matched_supply.machine import Machine
+from ..open_guide.balance import pairs
 from ..pair_conversion import contact
 from . import plan
 
@@ -34,6 +35,8 @@ class Arm(Machine):
 
 def create(off, on, r, sign=1):
     """Insert a lower in the sum of the two outer homes or tips with its ordering sign."""
+    if r not in (0, 1) or sign not in (-1, 1):
+        raise ValueError("Invalid source port or relative sign")
     a, b = off.book, on.book
     v = np.zeros((len(b.words), len(a.words)))
     for i, weight in ((r, 1), (4+r, sign)):
@@ -51,6 +54,17 @@ def create(off, on, r, sign=1):
                         or ra.move(y.positions[w], y.fields[w], x.fields[u]) != x.positions[u]):
                     raise ValueError("Unfunded insertion on the path")
     return v
+
+
+def rotate(device):
+    """Recombine the outer modes at the near contact, on both blank and loaded arms."""
+    b = device.book
+    u = np.eye(len(b.words))
+    for j in (0, 1):
+        a, c, signs = pairs(b, j, j+4)
+        s = signs[:, None]
+        u[a], u[c] = (u[a]+s*u[c])/sqrt(2), (u[c]-s*u[a])/sqrt(2)
+    return u
 
 
 def connector():
@@ -78,8 +92,9 @@ class Pair:
             left, right = [arm[j].generator(0) for arm in self.arms]
             self.blocks.append(kronsum(right, left, format="csr"))
         inputs = [arm[0].book.labels[12] for arm in self.arms]
-        self.initial = np.zeros(sum(len(b.indptr)-1 for b in self.blocks))
-        self.initial[inputs[0]*15+inputs[1]] = 1.
+        self.widths = [len(d.book.words) for d in self.arms[0]]
+        self.initial = np.zeros(sum(b.shape[0] for b in self.blocks))
+        self.initial[inputs[0]*self.widths[0]+inputs[1]] = 1.
 
     def generator(self, n, *, even=0., odd=0., blocked=False):
         a, b = self.blocks
@@ -95,7 +110,8 @@ class Pair:
         y = expm_multiply(-1j*plan.COUNT*h, self.initial)
         if abs(np.linalg.norm(y)-1) > 1e-10:
             raise ValueError("Incomplete preparation")
-        return y[:225].reshape(15, 15), y[225:].reshape(20, 20)
+        a, b = self.widths
+        return y[:a*a].reshape(a, a), y[a*a:].reshape(b, b)
 
 
 def outcomes(pair, trial):

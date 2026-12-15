@@ -5,7 +5,7 @@ from math import log, sqrt
 import numpy as np
 from scipy.stats import binom
 
-from ...dynamics import PHASE_DENOMINATOR, RATE
+from ..balanced_tip.echo import exposure
 from ..open_guide import return_clock
 from . import plan, source
 
@@ -41,12 +41,13 @@ def pulses(modes, y):
     return np.array([np.linalg.norm(a-b)**2/2, np.linalg.norm(b)**2])
 
 
-def delays(modes, y):
+def delays(device, y):
     """Compare one occupied arm with storage. The other arm has no measured outcome."""
-    v = np.stack([m.T @ y for m in modes]).reshape(2, -1)
-    if abs(np.linalg.norm(v)-1) > 1e-10:
+    v = source.rotate(device) @ y
+    other = device.book.occupied[:, :2].sum(axis=1) != 1
+    if np.linalg.norm(v[other]) > 1e-10:
         raise ValueError("More than one uniform input or a missing output")
-    h = np.array([[RATE, -RATE], [-RATE, RATE+9/PHASE_DENOMINATOR]])
+    h = exposure(device, 0, 0).toarray()
     e, u = np.linalg.eigh(h)
     weight = (abs(u.T @ v)**2).sum(axis=1)
     # Mix integer holds on fresh copies. Include the high line in every draw.
@@ -80,9 +81,9 @@ def measure(pair, rng, cal, load, even, eps):
     mark = rng.binomial(plan.TRIALS, signs(pair, (x, y)))
     y = y/np.linalg.norm(y)
     arms = []
-    for modes, z in zip(pair.modes, (y, y.T), strict=True):
+    for modes, arm, z in zip(pair.modes, pair.arms, (y, y.T), strict=True):
         clicks = rng.binomial(plan.TRIALS, pulses(modes, z))
-        waits = rng.binomial(plan.TRIALS, delays(modes, z))
+        waits = rng.binomial(plan.TRIALS, delays(arm[1], z))
         price = return_clock.line(waits, plan.TRIALS, eps+1e-7)
         bill = work(clicks, eps, cal)
         arms.append(dict(meters=clicks.tolist(), work=bill, counts=waits.tolist(), rest=price,
