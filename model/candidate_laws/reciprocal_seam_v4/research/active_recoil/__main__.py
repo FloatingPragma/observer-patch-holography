@@ -2,7 +2,8 @@
 
 import json
 
-from . import controls, replay
+from . import compensation, controls, replay
 
 if __name__ == "__main__":
-    print(json.dumps(dict(**replay.run(), challenges=controls.run()), indent=2, allow_nan=False))
+    result = dict(**replay.run(), challenges=controls.run(), supply=compensation.run())
+    print(json.dumps(result, indent=2, allow_nan=False))

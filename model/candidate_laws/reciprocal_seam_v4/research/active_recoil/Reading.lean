@@ -36,4 +36,17 @@ theorem reserve (m g a b c : F) (one : a^2 = m^2+2*g^2)
 /-- A common charge price drops out of a comparison with the same inventory. -/
 theorem uniform (k q a b : F) : (a+k*q)-(b+k*q) = a-b := by grind
 
+/-- The two opposite field readings determine the squared exchange contribution. -/
+theorem compensation (g a b z d : F) (flip : b = a-d)
+    (same : (g-a)*(g+d-a) = (g-z)^2) :
+    (g-z)^2 = (g-a)*(g-b) := by
+  rw [← same, flip]
+  grind
+
+/-- The arithmetic mean cannot give the compensated line at a resolved split. -/
+theorem split (g a b z : F) (pair : (g-z)^2 = (g-a)*(g-b)) :
+    (2*g-a-b)^2 - 4*(g-z)^2 = (a-b)^2 := by
+  rw [pair]
+  grind
+
 end ReciprocalSeam.ActiveRecoil

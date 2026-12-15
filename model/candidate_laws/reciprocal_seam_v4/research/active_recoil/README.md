@@ -74,6 +74,14 @@ lowest addition price to .621451 while the motion intercept
 stays near .157667. A separate colour on the supply side can
 change the total cost without changing any guide motion.
 
+A [matched supply](SUPPLY.md) changes the price measured by
+motion itself. Using two opposite electric costs L and R
+predict .117298576 to .117298585 when a moving supply cancels
+the cost. Both receivers find .117298577 to .117298585.
+On a fixed donor input the net work even changes sign between
+three and four supplies. An intrinsic mass cannot be inferred
+from the original price alone.
+
 ## Scope of the price
 
 The model chooses the charge alphabet, the contact phases

@@ -7,7 +7,7 @@ from scipy.linalg import block_diag, expm
 from ...dynamics import PHASE_DENOMINATOR, RATE
 from ..port_crossings import occupied
 from ..port_motion import ports
-from . import bank, meters, reader, replay
+from . import bank, compensation, meters, reader, replay
 
 
 @pytest.mark.parametrize("side", [0, 1])
@@ -66,12 +66,13 @@ def test_energy_offset_escapes_the_entire_motion_record():
 
 
 @pytest.mark.parametrize("side", [0, 1])
-def test_long_exposures_from_an_independent_contact_column(side):
+@pytest.mark.parametrize("rails", [0, 1, 2])
+def test_long_exposures_from_an_independent_contact_column(side, rails):
     """Audit the numerical allowance using the analytical lower line only in this test."""
-    h = occupied.guide(side)
+    h = compensation.supplied(occupied.guide(side, settings=(0, 0, 0)), rails)
     m = np.linalg.eigvalsh(h[:24, :24])[0]
     c = np.sqrt((1+1/np.sqrt(5))/2)
-    d = 9/PHASE_DENOMINATOR
+    d = (1-rails)*9/PHASE_DENOMINATOR
     predicted = RATE+d/2-np.hypot(RATE*c, d/2)
     assert abs(m-predicted) < 1e-12
     x = bank.A @ np.linalg.eigh(h[:24, :24])[1][:, :2]
