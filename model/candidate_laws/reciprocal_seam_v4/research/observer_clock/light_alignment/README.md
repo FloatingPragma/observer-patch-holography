@@ -45,6 +45,9 @@ At three [remote apertures](remote/README.md) an observer
 can recover the positions of both charges within a
 calibrated set. The correlation distinguishes two
 fields that give the same four static prices.
+With [seven observers](isolation/README.md) at a time,
+the pair prices bound the extra cost of holding either
+sign even with an unknown passive electric interior.
 
 [Design](PLAN.md) · [Reader](alignment.py) · [Idle contacts](contact.py) ·
 [Additional test](EXTRA.md) · [Independent checks](test_alignment.py) ·

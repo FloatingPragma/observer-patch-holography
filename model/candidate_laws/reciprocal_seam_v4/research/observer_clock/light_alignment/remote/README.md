@@ -104,7 +104,7 @@ approximation misses the magnitude at all three rates.
 
 For g = π/4 on the shared field the total price includes
 .12764192 in mean static energy, .00975041 in exchange
-and .00636325–.00636338 in oscillator energy. Units are
+and .00636324–.00636338 in oscillator energy. Units are
 radians per matched count. Turning off exchange returns
 its contribution on average for the ideal sudden switch.
 Combining the simulated remote counts, exchange records
