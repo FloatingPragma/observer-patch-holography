@@ -26,7 +26,9 @@ A separate [reversible source](pair_source/README.md)
 compares the two arms against a blank. Its [finite modes](pair_source/LINES.md)
 resolve different costs at the same local contact price.
 The [field comparison](pair_source/FIELD.md) measures the
-extra work of a sharp local move.
+extra work of a sharp local move. The [depth test](depth/README.md)
+compares that payment with the fluctuations inferred from
+two closed excursions at the same charged contact.
 
 [Design](PLAN.md) · [Reader](alignment.py) · [Idle contacts](contact.py) ·
 [Additional test](EXTRA.md) · [Independent checks](test_alignment.py) ·
