@@ -8,7 +8,7 @@ import pytest
 from scipy.linalg import expm
 
 from ..joint_price import bath, ground, turns
-from . import controls, flight, reading, records
+from . import controls, flight, reading, records, rest
 
 
 def test_residual_and_propagation_with_every_omission_visible():
@@ -129,6 +129,17 @@ def test_both_purchases_and_the_reserved_contact():
         assert row["phase_work"][0]-row["phase_work"][1] > .0095
         assert .499 < row["dephased_tip"]/lo < .501
         slow = case["half_rate"]
+        for setting in (row, slow):
+            probe = setting["weak"]
+            inference = probe["inference"]
+            a, b = inference["cost"]
+            assert inference["inferred_floor"] < probe["phase_work"]
+            assert a < probe["phase_work"]-probe["work_error"]
+            assert probe["phase_work"]+probe["work_error"] < b < setting["purchase"]["price"][0]
+            assert probe["radius"] < .000095
+        assert row["weak"]["inference"]["cut_floor"] > .12
+        assert slow["weak"]["inference"]["cut_floor"] < 0
+        assert slow["weak"]["contrast"]+.002 < np.sqrt(3)-1
         assert sum(slow["arrivals"])+2*slow["radius"] < 1.5*slow["mark"][0]
         # An independently routed neutral tag succeeds at the terminal but
         # only meets the charge half the time on the first stop.
@@ -138,3 +149,30 @@ def test_both_purchases_and_the_reserved_contact():
             assert case["signs"]["prediction"][key+"_floor"] > width
             assert case["signs"]["scores"][key] > width
         assert case["signs"]["access_floor"] > .8
+
+
+def test_unmarked_derivative_and_price_with_many_excited_lines():
+    rng = np.random.default_rng(128)
+    for _ in range(12):
+        x = rng.normal(size=(8, 8))
+        h = x+x.T
+        e, v = np.linalg.eigh(h)
+        psi = v[:, 0]
+        root = np.r_[np.ones(4), np.zeros(4)]
+        first = flight.Wave((expm(-1j*h) @ (root*psi)).reshape(2, 4), 0.)
+        p = (v.T @ (root*psi))**2
+        gaps = e-e[0]
+        signal = 4*p @ np.sin(gaps)
+        for angle in (.0005, rest.ANGLE, .51):
+            tip = []
+            for phase in (-angle, angle):
+                kicked = psi*np.exp(1j*phase*root)
+                out = expm(-1j*h) @ kicked
+                tip.append(np.linalg.norm(out[4:])**2)
+                ideal = np.exp(-1j*e[0])*psi[4:]+np.expm1(1j*phase)*first.state[1]
+                np.testing.assert_allclose(ideal, out[4:], atol=1e-14)
+                work = np.vdot(kicked, h @ kicked).real-e[0]
+                assert abs(work-4*np.sin(phase/2)**2*(p @ gaps)) < 3e-14
+                assert work+1e-14 >= rest.price_floor(abs(signal), abs(np.sin(angle)))
+            assert abs(tip[0]-tip[1]-np.sin(angle)*signal) < 1e-14
+            assert abs(rest.calibration(-angle)-rest.calibration(angle)-np.sin(angle)) < 1e-14

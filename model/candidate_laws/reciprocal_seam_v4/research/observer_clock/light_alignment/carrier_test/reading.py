@@ -13,8 +13,8 @@ def compare():
         b = bath.booking(data, (side,))
         line = ground.solve(b, 10, 5)
         bound = flight.forecast(line)
-        route = flight.route(line)
-        slow = flight.route(ground.solve(b, 10, 5, bath.G/2))
+        route = flight.route(line, root)
+        slow = flight.route(ground.solve(b, 10, 5, bath.G/2), tip)
         contacts.append(dict(address=[root, tip], lower=bound.tolist(), standard=route,
                              half_rate=slow, signs=records.replay(route, root)))
     return dict(manifest_sha256=bath.source.waves.step.PIN, contacts=contacts,

@@ -5,6 +5,7 @@ from dataclasses import dataclass
 import numpy as np
 
 from ..joint_price import bath, ground, meters, supplier
+from . import rest
 
 
 def forecast(line):
@@ -92,8 +93,8 @@ class Contact:
         return Wave(value, float(error))
 
 
-def route(line):
-    """At the first clock report change only the phase of a root occupation."""
+def route(line, seed):
+    """Compare the marked launch and a weak phase on the original line."""
     step = Contact(line)
     start = line.state.astype(complex)
     start[1] = 0.
@@ -105,6 +106,7 @@ def route(line):
     phase_work = 2*line.g*first.exchange().real
     mark_work = 2*line.g*(line.state[0] @ line.state[1])
     return dict(purchase=supplier.bank(line), mark=supplier.release(line)["root"],
+                weak=rest.replay(line, first, seed),
                 first_tip=first.report(1), first_radius=first.tolerance(),
                 arrivals=[plain.report(1), echo.report(0)],
                 radius=max(plain.tolerance(), echo.tolerance()), dephased_tip=mixed,

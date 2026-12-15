@@ -18,6 +18,12 @@ components nor the three sign axes establish spatial spin.
 [Replay](reading.py) · [Tests](test_carrier.py) ·
 [Scalar implications](Carrier.lean)
 
+The [weak phase test](REST.md) addresses the same
+question on the stationary line before a position
+mark. Its mean intervention costs less than .00378
+at either contact. Opposite pulses resolve a positive
+work bound from arrival rates alone after calibration.
+
 ## What do the observers measure?
 
 Use the [paid pair](../joint_price/README.md) on the Level 4
