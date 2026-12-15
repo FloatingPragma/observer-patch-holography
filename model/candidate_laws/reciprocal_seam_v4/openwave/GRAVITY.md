@@ -4,6 +4,14 @@
 
 **The observer measurement and objective reality are two different claims.** The [field probes at 73](row_27/marked_clock.md) resolve both the direction of arrival and the launch correlation. The observers can agree on those events. A gravitational claim concerns the geometry they reconstruct together. The same source must predict a free release, a clock interval and a bearing there.
 
+## What the surface argument can establish
+
+A 2+1D observer history has the right dimensionality for a 3+1D bulk. The [comparison with AdS/CFT](row_26/sector_area.md) isolates a further requirement. When the same field change is read on three preparations of a fixed code, the surface entropy rises on two and falls on one. Both sides must independently identify the shared labels that account for the area change. The [experiment plan and prior work](GRAVITY_PLAN.md) track those requirements.
+
+**Field comparison.** For a [compact pulse](row_26/steady_packet.md) that is uniform during the observation, [three electric components along C’s clock](row_26/angular_strip.md) carry the full relative entropy change on the open diamond. Two proofs give the [same regional entropy slope](row_26/strip_limit.md) for a sign-symmetric preparation in the free Maxwell limit. This is a result for a prepared continuum field. The [number readings](row_26/field_entropy.md) and [survey of the area at fixed volume](row_26/ball_survey.md) need a common finite realization.
+
+**A comparison that can fail.** The [six-owner completion reading](row_26/quantum_guard.md) has too little variation to account for the full effect as a fixed one-copy measurement of that field. A survey with additional varying records remains possible. [Four preparation types](row_26/pulse_contrast.md) would test a candidate boundary reading independently of the tiny force. The [measurement assumptions](row_26/area_covariance.md) specify which unmatched responses could affect that inference. OW-26 and OW-27 remain open.
+
 ## What has been measured together?
 
 **Start with the [experiment plan and prior work](GRAVITY_PLAN.md).** The [prepared Maxwell packet](row_26/sky_pair.md) supplies a two-sided local stress variation. A [one-frame calculation](row_26/first_curvature.md) predicts a positive modular response and bounds the curvature implication conditionally. The local field algebra, the ordinary area calibration and fixed-volume stationarity still have to hold on this same region. The [archived interval test](row_26/diamond_capacity.md) separately excludes a fixed four-volume per commit for the specified static diamonds.

@@ -1,0 +1,107 @@
+{
+  "domain": "Supplied finite code, equal volume labels, entropy in nats",
+  "controls": [
+    {
+      "c": 0,
+      "edge_entropy_slope": 0,
+      "entropy_A_slope": 1.098612288668,
+      "readings": [
+        {
+          "t": -0.125,
+          "field_one_A": 0.125,
+          "flag_one_B": 0.5,
+          "edge_one_A": 0.25,
+          "edge_one_B": 0.25,
+          "entropy_A": 1.416490932096,
+          "entropy_B": 1.03972077084
+        },
+        {
+          "t": 0,
+          "field_one_A": 0.25,
+          "flag_one_B": 0.5,
+          "edge_one_A": 0.25,
+          "edge_one_B": 0.25,
+          "entropy_A": 1.602055915459,
+          "entropy_B": 1.03972077084
+        },
+        {
+          "t": 0.125,
+          "field_one_A": 0.375,
+          "flag_one_B": 0.5,
+          "edge_one_A": 0.25,
+          "edge_one_B": 0.25,
+          "entropy_A": 1.701284008998,
+          "entropy_B": 1.03972077084
+        }
+      ]
+    },
+    {
+      "c": 1,
+      "edge_entropy_slope": -0.69314718056,
+      "entropy_A_slope": 0.405465108108,
+      "readings": [
+        {
+          "t": -0.125,
+          "field_one_A": 0.125,
+          "flag_one_B": 0.625,
+          "edge_one_A": 0.3125,
+          "edge_one_B": 0.3125,
+          "entropy_A": 1.471550387264,
+          "entropy_B": 1.094780226008
+        },
+        {
+          "t": 0,
+          "field_one_A": 0.25,
+          "flag_one_B": 0.5,
+          "edge_one_A": 0.25,
+          "edge_one_B": 0.25,
+          "entropy_A": 1.602055915459,
+          "entropy_B": 1.03972077084
+        },
+        {
+          "t": 0.125,
+          "field_one_A": 0.375,
+          "flag_one_B": 0.375,
+          "edge_one_A": 0.1875,
+          "edge_one_B": 0.1875,
+          "entropy_A": 1.583056669026,
+          "entropy_B": 0.921493430868
+        }
+      ]
+    },
+    {
+      "c": 2,
+      "edge_entropy_slope": -1.38629436112,
+      "entropy_A_slope": -0.287682072452,
+      "readings": [
+        {
+          "t": -0.125,
+          "field_one_A": 0.125,
+          "flag_one_B": 0.75,
+          "edge_one_A": 0.375,
+          "edge_one_B": 0.375,
+          "entropy_A": 1.458965691295,
+          "entropy_B": 1.082195530039
+        },
+        {
+          "t": 0,
+          "field_one_A": 0.25,
+          "flag_one_B": 0.5,
+          "edge_one_A": 0.25,
+          "edge_one_B": 0.25,
+          "entropy_A": 1.602055915459,
+          "entropy_B": 1.03972077084
+        },
+        {
+          "t": 0.125,
+          "field_one_A": 0.375,
+          "flag_one_B": 0.25,
+          "edge_one_A": 0.125,
+          "edge_one_B": 0.125,
+          "entropy_A": 1.397185177917,
+          "entropy_B": 0.735621939759
+        }
+      ]
+    }
+  ]
+}

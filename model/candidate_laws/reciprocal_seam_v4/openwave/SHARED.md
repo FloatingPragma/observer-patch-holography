@@ -2,6 +2,8 @@
 
 15 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
 
+**Do field and surface readings determine one another?** The [effective Maxwell comparison](row_26/strip_limit.md) gives a precise local entropy response. A [fixed two-sector encoding](row_26/sector_area.md) separates field recovery from the required area response. Use the [pulse contrasts](row_26/pulse_contrast.md) to test a proposed common reading before extending the argument to a material source, light or a horizon.
+
 **Which gravity premise comes next?** [The experiment plan](GRAVITY_PLAN.md) lists the closest prior work, what can be reused and the remaining tests. A [compact field comparison](row_26/sky_pair.md) changes local stress even at zero first derivative of the whole energy. [One positive contraction](row_26/first_curvature.md) would certify a change from the same vacuum given the matched boundary and error bounds.
 
 **An energy measurement from a local history.** [Coherent memory](row_26/branch_meter.md) at any one of seven holders yields the whole distribution of relative phases. In steady mixtures [a few sweeps](row_26/short_meter.md) suffice for the mean. The [regional test](row_26/mode_regions.md) shows why this result alone cannot assign the energy to a spatial ball. The [echo test](row_27/guide_echo.md) measures a change whose shape depends on which colour is sent.

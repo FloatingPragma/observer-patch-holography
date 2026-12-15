@@ -123,7 +123,7 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/4
 | [OW-01](../../evaluation/EVIDENCE.md#ow-01) Charge quantization (static) |  |
 | [OW-02](../../evaluation/EVIDENCE.md#ow-02) Electron rest energy (mass) (static) | **Open**. Observers resolve energy differences, but a common offset cancels. Weigh one localized excitation against an independent reference. [Evidence](openwave/row_02/README.md) · Expected 🚧 |
 | [OW-03](../../evaluation/EVIDENCE.md#ow-03) de Broglie clock (Zitterbewegung) (dynamic) |  |
-| [OW-04](../../evaluation/EVIDENCE.md#ow-04) Particle stability (Derrick escape) (dynamic) | **Demonstrated**. The released colour signal persists at every tested wait on the prepared guide. Test whether it stays localized without the guide. [Evidence](openwave/row_04/README.md) · Expected ⚠️ |
+| [OW-04](../../evaluation/EVIDENCE.md#ow-04) Particle stability (Derrick escape) (dynamic) | **Demonstrated**. The released colour signal persists at every wait on the prepared guide. Test whether it stays localized without the guide. [Evidence](openwave/row_04/README.md) · Expected ⚠️ |
 | [OW-05](../../evaluation/EVIDENCE.md#ow-05) Magnetic moment μ (g ≈ 2, magnetostatics) (dynamic) |  |
 | [OW-06](../../evaluation/EVIDENCE.md#ow-06) Angular momentum J (spin ℏ/2) (dynamic) |  |
 | [OW-07](../../evaluation/EVIDENCE.md#ow-07) Spin-½ statistics (720° double cover) (static) |  |
@@ -152,10 +152,10 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/4
 | [OW-20](../../evaluation/EVIDENCE.md#ow-20) Electric force (Coulomb 1/r, electrostatics) (static) |  |
 | [OW-21](../../evaluation/EVIDENCE.md#ow-21) Lorentz covariance (+ Coulomb = EM) (dynamic) |  |
 | [OW-22](../../evaluation/EVIDENCE.md#ow-22) Strong force: confinement (static) | **Open**. Changing the incoming field can erase the linear increase in electric energy. Measure colour confinement with independently calibrated work and distance. [Evidence](openwave/row_22/README.md) · Expected 🚧 |
-| [OW-23](../../evaluation/EVIDENCE.md#ow-23) Running coupling (static) | **Open**. Observers resolve charged spectral lines, but detector resonances shift. Test how coupling varies with momentum transfer and predict the threshold from the lightest charge. [Evidence](openwave/row_23/join_lines.md) · Expected 🚧 |
+| [OW-23](../../evaluation/EVIDENCE.md#ow-23) Running coupling (static) | **Open**. Observers resolve charged spectral lines, but detector resonances shift. Test coupling against momentum transfer and predict the threshold from the lightest charged excitation. [Evidence](openwave/row_23/join_lines.md) · Expected 🚧 |
 | [OW-24](../../evaluation/EVIDENCE.md#ow-24) Weak force: muon decay (dynamic) | **Open**. A pre-existing neutral can mimic a decay signal. Track a muon through decay and identify the electron and newly produced neutrals. [Evidence](openwave/row_24/README.md) · Expected 🚧 |
 | [OW-25](../../evaluation/EVIDENCE.md#ow-25) Weak force: beta decay (n → p) (dynamic) |  |
-| [OW-26](../../evaluation/EVIDENCE.md#ow-26) Gravity: Newton limit (GEM) (both) | **Open**. A prepared field predicts a local entropy change. Verify the area response at fixed volume, then derive inverse-square attraction and its strength without fitting G. [Evidence](openwave/row_26/first_curvature.md) · Expected 🚧 |
+| [OW-26](../../evaluation/EVIDENCE.md#ow-26) Gravity: Newton limit (GEM) (both) | **Open**. The prepared Maxwell pulse gives a calculable entropy change. Verify the area response at fixed volume and derive inverse-square attraction without fitting G. [Evidence](openwave/GRAVITY_PLAN.md) · Expected 🚧 |
 | [OW-27](../../evaluation/EVIDENCE.md#ow-27) Gravity: local metric phenomena (both) | **Open**. Two colours return together but respond differently to the same intervention. Predict light bending and a clock shift or delay from one calibrated geometry. [Evidence](openwave/row_27/guide_echo.md) · Expected 🚧 |
 | [OW-28](../../evaluation/EVIDENCE.md#ow-28) Cosmology: Λ / cosmic acceleration (static) | **Open**. The recorded timings leave the horizon scale undetermined. Establish a physical horizon independently and predict the cosmological constant without fitting it. [Evidence](openwave/row_28/static_marks.md) · Expected 🚧 |
 
