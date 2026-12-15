@@ -203,6 +203,10 @@ def scorecard(results, directory=HERE, *, template=False, scopes=None):
                         if 'row_review' in case:
                             grade += (' <details><summary>Measurements and controls</summary>'
                                       f"{case['note']} {links(case['evidence'], directory)}</details>")
+                        elif summary := case.get('scorecard_summary'):
+                            # Keep the full note and the complete source list in the evidence ledger.
+                            source = local_link(case['evidence'][0], directory)
+                            grade += f". {summary} [Evidence]({source})"
                         else:
                             cited = case.get('demonstrated_measurement', {}).get('source')
                             sources = [entry for entry in case['evidence'] if entry != cited]
