@@ -13,13 +13,22 @@ def record():
     saved = json.loads(p.OUT.read_bytes())
     live = p.report()
 
-    def compare(a, b):
+    def compare(a, b, path=()):
         if isinstance(a, dict):
             assert a.keys() == b.keys()
             for key in a:
-                compare(a[key], b[key])
+                compare(a[key], b[key], (*path, key))
         elif a is None or isinstance(a, str):
             assert a == b
+        elif path[:-1] == ("null", "delayed") and path[-1] in ("shape", "halving"):
+            # The delayed null divides by about 7e-9. Check each ratio's
+            # residual in reading units. Keep the raw receipt checks below.
+            null = live["null"]["delayed"]
+            v = null["phase_sum"]
+            assert np.min(abs(v)) > 1e-10
+            weight = v if path[-1] == "shape" else v[0]
+            scale = np.max(abs(null["readings"]))
+            assert np.max(abs((a - b) * weight)) <= 8 * np.finfo(float).eps * scale
         else:
             np.testing.assert_allclose(a, b, atol=2e-9, rtol=0)
 
