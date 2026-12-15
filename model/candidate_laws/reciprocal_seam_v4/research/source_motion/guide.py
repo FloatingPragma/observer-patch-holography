@@ -82,4 +82,4 @@ def work(f, t, size=SIZE, **settings):
 
     return dict(contacts=reading(clean), creation=reading(h-clean),
                 input=float(np.vdot(start[:, -1], h @ start[:, -1]).real),
-                total=reading(h), receivers=reading(np.eye(2*n)))
+                total=reading(h), receivers=reading(np.eye(len(h))))
