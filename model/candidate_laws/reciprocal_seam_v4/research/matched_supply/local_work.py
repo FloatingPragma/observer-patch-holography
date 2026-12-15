@@ -13,7 +13,7 @@ from .closed_plan import SETTINGS
 STOPS = (1, 23)
 
 
-def prepare(c, fields):
+def prepare(c, fields, *, spread=True):
     """The lower at A and the remaining single at B use the same local delay comparison."""
     (a, pa), (b, pb) = [visit.prepare(f) for f in fields]
     blank = c.inputs((1, 1))[0]
@@ -22,8 +22,9 @@ def prepare(c, fields):
     for i, u in enumerate(a):
         for j, v in enumerate(b[::-1]):
             pair[c.book.labels[base+(1 << (4+i))+(1 << (6+j))]] = u*v
-    for r in range(2):
-        c.fork(pair, (1, 1), seat=r)
+    if spread:
+        for r in range(2):
+            c.fork(pair, (1, 1), seat=r)
     paid = pa["kept"]*pb["kept"]
     refused = 1-pa["kept"]+pa["kept"]*(1-pb["kept"])
     if abs(paid+refused-1) > 1e-10 or abs(np.linalg.norm(pair)-1) > 1e-10:

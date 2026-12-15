@@ -23,7 +23,7 @@ class Inventory:
 
 
 class Closed(Machine):
-    def __init__(self, f, other, *, graded=True, phase=1.):
+    def __init__(self, f, other, *, graded=True, phase=1., mask=0):
         b = Inventory()
         trunk, _, loc = wires.records(b, 0, 0)
         limits = (abs(trunk).max(axis=0)//3).tolist()
@@ -31,7 +31,7 @@ class Closed(Machine):
         self.cut = tuple(range(loc[2]+1, loc[3]+1))
         self.graded = graded
         self.parts = []
-        h = self.generator(0)
+        h = self.generator(mask)
         for k in (0, 1, 2):
             ids = np.flatnonzero(b.left == k)
             if h[ids][:, b.left != k].nnz:
