@@ -148,6 +148,11 @@ of records only the archived assignment survives. One extra
 packet is minimal for these four candidates on the conservative
 curves if middle packets are the only extra input.
 
+The [joint detector](JOINT.md) keeps the correspondence of
+the three answers within each accepted copy. Under that
+additional assumption 7,123 copies per stop suffice for both
+cadences without opening the intervening packet.
+
 The last column uses no ordering. For each middle packet
 enumerate every pair from the two other lists, allowing reuse.
 Of 1,928 queries, T₂ alone has seven unique matches and L₃ alone
