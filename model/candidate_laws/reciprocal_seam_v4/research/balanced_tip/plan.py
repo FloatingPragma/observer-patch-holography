@@ -1,6 +1,6 @@
 """Forecast a new instrument from the zero-bias middle counters on the original guide."""
 
-from math import sqrt
+from math import comb, sin, sqrt
 
 from ..matched_supply import arrival
 
@@ -13,6 +13,16 @@ TRIALS = 64_000_000
 SEED = 1163
 PROBE_SEED = 1171
 PROBE_COUNTS = (1, 2, TURN, 307, 308)
+CHARGE_SEED = 1181
+CHARGE_TRIALS = 2**29
+STEP = 4
+ORDER = 6
+LIMIT = .64
+
+
+def weights():
+    return [2*(-1)**(j+1)*comb(2*ORDER, ORDER-j)/(j*comb(2*ORDER, ORDER))
+            for j in range(1, ORDER+1)]
 
 
 def forecast():
@@ -43,8 +53,6 @@ def forecast():
 
 def driver(cal):
     """The colour has two more squared field units at R, regardless of occupancy."""
-    from math import sin
-
     x, y = cal["gain"]
     a, b = [v/9 for v in cal["colour"]["field"]]
     g, z = (x+y)/2, (a+b)/2
