@@ -4,6 +4,12 @@
 
 ## Which charge readings survive a change of apparatus?
 
+**[What does an addition cost with the bridges active?](active_recoil/README.md)**
+Two impulse records give .157667215 to .157667221 phase
+units from motion alone. All 36 third-turn predictions agree.
+A change to the middle electric branch preserves the price
+and breaks the impulse prediction.
+
 **[Can charged paths produce the exchange sign?](port_crossings/README.md)**
 Two copies cross a junction by moving into vacancies. At the
 junction the sign follows from the order of the port transfers.
