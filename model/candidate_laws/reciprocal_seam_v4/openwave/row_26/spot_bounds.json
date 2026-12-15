@@ -1,0 +1,33 @@
+{
+  "scope": "Sufficient bounds on dR/ds for model frequencies, not sampling errors achieved.",
+  "source": "spot_counts.json",
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "terminal_cut": 16,
+  "gain_abs_error": "1e-8",
+  "cases": [
+    {
+      "tag": 4,
+      "frequency_abs_error": "4e-9",
+      "full_slope": [
+        "-2.03",
+        "-0.27"
+      ],
+      "merged_slope": [
+        "4.48",
+        "5.39"
+      ]
+    },
+    {
+      "tag": 5,
+      "frequency_abs_error": "1e-8",
+      "full_slope": [
+        "-9.47",
+        "-6.86"
+      ],
+      "merged_slope": [
+        "0.25",
+        "1.86"
+      ]
+    }
+  ]
+}

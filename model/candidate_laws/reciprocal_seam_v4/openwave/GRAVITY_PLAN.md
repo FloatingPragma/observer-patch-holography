@@ -4,6 +4,12 @@
 
 **First target.** On one identified family of small balls, prove that changing a material comparison forces a nonzero curvature change in the reconstructed spacetime. Use a finite implication from measured premises. A direct detection of a weak gravitational pull is unnecessary. A stationary mass, an inverse-square law with a predicted strength and a light-bearing prediction require additional results.
 
+## First test on the calibrated tetrahedra
+
+1. Verify the [three self comparisons](row_26/rim_refocus.md). A launch interval in which these fail does not establish two moving point positions. With fixed Euclidean station distances the corrected pair survey is [necessarily flat](row_26/pair_flat.md). Increasing the number of launches cannot change this result.
+2. Identify independent signals for [the ten squared ranges](row_26/tetra_ranges.md) after both members of the source can affect reception. Keep the [one-bit transfer](row_27/visit_clock.md) and [quiet receiver](row_26/rim_receivers.md) controls. A source-blind [first arrival](row_26/first_six.md) cannot calibrate a later response by itself. Verify proper lengths including any lapse conversion, the same rest section and the [error bound](row_26/range_precision.md).
+3. Test the change of the corrected Gram combination against the regional entropy on the same two volumes. If a finite statement fixes one physical reading from the other, use that implication. On the smooth small-ball branch the predicted matter entropy slope is 9πη/20 times the geometric slope to leading order. Check the factor of sixteen between radii and the [moving observer](row_26/moving_shell.md) independently. Resolve or bound the finite-size correction. The central observers' clocks and η need their own calibrations.
+
 ## Two finite comparisons for the mean pull
 
 1. Weigh the [same pulse](row_26/moving_pulse.md) on D's calibrated release records. Keep the unit de Sitter reference explicit. Fix the common area coefficient [independently](row_26/shell_scale.md) and test transfer of the regional subtraction to admitted volume-matched variations.

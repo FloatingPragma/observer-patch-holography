@@ -1,0 +1,40 @@
+{
+  "scope": "Fixed reports of the preparation lottery on the same terminal positions.",
+  "source": "source_metric.json",
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "tag": 5,
+  "initial_GH": 0,
+  "cut": 12,
+  "probability_abs_error": "1e-10",
+  "gain_abs_error": "5e-9",
+  "reports": [
+    {
+      "given_same": 0.0,
+      "given_different": 1.0,
+      "scalar": -331.821558,
+      "slope": -497.325533,
+      "slope_interval": [
+        -820,
+        -170
+      ],
+      "recalibrated_slope_interval": [
+        1100,
+        1900
+      ]
+    },
+    {
+      "given_same": 0.25,
+      "given_different": 0.625,
+      "scalar": -204.901733,
+      "slope": 1469.670044,
+      "slope_interval": [
+        900,
+        2040
+      ],
+      "recalibrated_slope_interval": [
+        3200,
+        4650
+      ]
+    }
+  ]
+}
