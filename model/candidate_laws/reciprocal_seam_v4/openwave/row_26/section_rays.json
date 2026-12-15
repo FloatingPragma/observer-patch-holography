@@ -1,0 +1,136 @@
+{
+  "scope": "Supplied scalar targets, analytic rivals and prescribed metrics only.",
+  "source_sha256": "f8bf3ae2beb2a9758a144b18810bbbed163e6ad1835f0dfcffb8783a2c357eca",
+  "targets": [
+    {
+      "width": 0.0125,
+      "rims": [
+        0.25,
+        0.375
+      ],
+      "energy": 14.202166297793855,
+      "expected_eta_normalized_volume": 3.5505415744484514,
+      "expected_eta_mean_negative_bend": 10.651624723345353,
+      "expected_eta_bearing_at_v": 18.755587006640877,
+      "expected_eta_frequency_at_v": -12.05971278135527,
+      "measured_bearing_at_v": null,
+      "measured_frequency_at_v": null,
+      "measured_volume": null,
+      "measured_mean_negative_bend": null
+    },
+    {
+      "width": 0.0125,
+      "rims": [
+        0.375,
+        0.5
+      ],
+      "energy": 14.202166297793855,
+      "expected_eta_normalized_volume": 3.5505415744484603,
+      "expected_eta_mean_negative_bend": 10.651624723345382,
+      "expected_eta_bearing_at_v": 13.666040891845178,
+      "expected_eta_frequency_at_v": -10.257120103962226,
+      "measured_bearing_at_v": null,
+      "measured_frequency_at_v": null,
+      "measured_volume": null,
+      "measured_mean_negative_bend": null
+    },
+    {
+      "width": 0.00625,
+      "rims": [
+        0.25,
+        0.375
+      ],
+      "energy": 28.40433259558771,
+      "expected_eta_normalized_volume": 7.101083148896905,
+      "expected_eta_mean_negative_bend": 21.303249446690714,
+      "expected_eta_bearing_at_v": 37.51117401328177,
+      "expected_eta_frequency_at_v": -24.119425562710546,
+      "measured_bearing_at_v": null,
+      "measured_frequency_at_v": null,
+      "measured_volume": null,
+      "measured_mean_negative_bend": null
+    },
+    {
+      "width": 0.00625,
+      "rims": [
+        0.375,
+        0.5
+      ],
+      "energy": 28.40433259558771,
+      "expected_eta_normalized_volume": 7.101083148896919,
+      "expected_eta_mean_negative_bend": 21.303249446690756,
+      "expected_eta_bearing_at_v": 27.33208178369034,
+      "expected_eta_frequency_at_v": -20.51424020792443,
+      "measured_bearing_at_v": null,
+      "measured_frequency_at_v": null,
+      "measured_volume": null,
+      "measured_mean_negative_bend": null
+    }
+  ],
+  "optically_degenerate": [
+    {
+      "shift": 0,
+      "shell": 1.0,
+      "mean_negative_bend": 3,
+      "release_at_half": 1.0
+    },
+    {
+      "shift": 4,
+      "shell": 1.1334956709968098,
+      "mean_negative_bend": 3,
+      "release_at_half": 0.0
+    },
+    {
+      "shift": 8,
+      "shell": 1.2669913419936196,
+      "mean_negative_bend": 3,
+      "release_at_half": -1.0
+    }
+  ],
+  "numerical_band": [
+    0.25,
+    0.375
+  ],
+  "controls": [
+    {
+      "chart": "static",
+      "mean_negative_bend_change": 3.0000022500022063,
+      "normalized_shell_change": 1.0000003162061721,
+      "inferred_mean_release": 1.000001617589862,
+      "probe_mean_release": 0.9999999999999544,
+      "max_clock_error_at_nodes": 9.251525239228897e-07
+    },
+    {
+      "chart": "radial_change",
+      "mean_negative_bend_change": 0.0,
+      "normalized_shell_change": 0.0,
+      "inferred_mean_release": 0.0,
+      "probe_mean_release": 0.0,
+      "max_clock_error_at_nodes": 0.0
+    },
+    {
+      "chart": "both",
+      "mean_negative_bend_change": 3.000002042614226,
+      "normalized_shell_change": 1.0000003162061721,
+      "inferred_mean_release": 1.000001410201882,
+      "probe_mean_release": 0.9999999999999544,
+      "max_clock_error_at_nodes": 7.128483393570306e-07
+    },
+    {
+      "chart": "lapse_only",
+      "mean_negative_bend_change": 0.0,
+      "normalized_shell_change": 0.0,
+      "inferred_mean_release": 0.0,
+      "probe_mean_release": 0.0,
+      "max_clock_error_at_nodes": 0.0
+    },
+    {
+      "chart": "wave",
+      "mean_negative_bend_change": -0.611682945387271,
+      "normalized_shell_change": 0.06801564323071925,
+      "inferred_mean_release": -0.7477142318487093,
+      "probe_mean_release": -0.7477136263680424,
+      "max_clock_error_at_nodes": 6.991713805137856e-07
+    }
+  ]
+}
