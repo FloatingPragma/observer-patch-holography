@@ -12,6 +12,11 @@ separate test of its limits.
 [Charge test](CONTACT.md) · [Controls](screen.py) ·
 [Checks](test_readout.py) · [Finite identities](Depth.lean)
 
+The [surface survey](../bearings/README.md) tests a
+different construction. It groups the slow electric
+responses by their measured frequencies and reconstructs
+a closed surface from their signed overlaps.
+
 ## What the two observers compare
 
 Use the [matched pulse experiment](../pair_source/PULSE.md)

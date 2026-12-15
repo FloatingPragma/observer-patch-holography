@@ -37,6 +37,10 @@ In a [two-state extension](carrier_test/README.md)
 the observers can exclude a messenger traveling separately
 from the charge. Exchanging local memories on every
 charge transfer gives the same readings.
+On the [screen survey](bearings/README.md), three slow
+responses reconstruct a surface and a candidate volume.
+First arrivals exclude a point ruler based on straight
+distances between the assigned apertures.
 
 [Design](PLAN.md) · [Reader](alignment.py) · [Idle contacts](contact.py) ·
 [Additional test](EXTRA.md) · [Independent checks](test_alignment.py) ·
