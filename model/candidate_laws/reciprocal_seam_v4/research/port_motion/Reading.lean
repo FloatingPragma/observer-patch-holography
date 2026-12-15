@@ -32,6 +32,16 @@ theorem roots (g d x m : F) (eq : (2*m-2*g-d)^2 = d^2+4*x^2) :
 theorem travel (m k x y : F) :
     m*(m*x+k*y)+k*(k*x-m*y) = (m^2+k^2)*x := by grind
 
+/-- Filter branch energy after splitting the drive equally between active and idle. -/
+theorem echo_bill (eBefore eAfter drive kept lost : F)
+    (split : 2*drive = eAfter-eBefore)
+    (complete : 2*(kept+lost) = eBefore+eAfter) :
+    2*(eBefore+drive) = 2*(kept+lost) := by grind
+
+/-- In the echoed reference the mean one-count price is half a tip increment. -/
+theorem two_counts (price delta freq : F) (signal : freq = 2*price-delta) :
+    freq + delta = 2*price := by grind
+
 /-- The two sources together are insensitive to opposite permanent offsets. -/
 theorem neutral (l r q eta : F) : (l+q*eta)+(r-q*eta) = l+r := by grind
 

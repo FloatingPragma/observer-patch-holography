@@ -15,6 +15,16 @@ with two coherent orders of measurements on the charge itself.
 
 ## Which records distinguish the rules?
 
+**A second receiver can weigh a selected output.** A
+[finite preparation and transfer](HANDOVER.md) uses 128
+two-count comparisons in place of the ideal port selector.
+After emission, 1.49% to 2.95% of attempts reach a separate
+bank with different electric settings. There the clocks read
+.15766687 to .15766745 and the work meters give intervals
+inside .15759 to .15774. The increased selectivity costs
+many refusals. The receiver can also repeat the two orders
+on the transferred input.
+
 * **1 · Substrate.** The [coupled source](../pair_guide/SOURCE.md)
   emits a lower and its conjugate on two occupied guides. After
   eleven counts each side opens [twelve paths](BANK.md) from
@@ -72,8 +82,9 @@ the resolved port arrivals. Establishing that free physical
 rotations implement these paths and generate the exchange rule
 remains open.
 
-The spatial filter keeps both orbital energies. Isolating a
-low line in a time record does not prepare a pure low stock.
+The spatial filter alone keeps both orbital energies. The
+finite preparation bounds contamination on the three tested
+inputs. Its coherent controls and resets are supplied.
 An offset proportional to conserved charge cancels in the
 transfer and in neutral creation. These readings establish
 neither an absolute electron mass nor a laboratory calibration.

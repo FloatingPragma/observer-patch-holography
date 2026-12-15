@@ -42,7 +42,7 @@ def wires():
                 holders=sum(paid[j]["holders"] for j in lengths))
 
 
-def generator(side, *, held=False, links=None, reverse=False):
+def generator(side, *, held=False, links=None, reverse=False, settings=None):
     """Seat-major order. Connect every home to the five neighbouring tips."""
     u = ports.prepare(side)[0] if links is None else links
     degree = np.count_nonzero(u, axis=0)
@@ -52,7 +52,10 @@ def generator(side, *, held=False, links=None, reverse=False):
         raise ValueError("Require a regular reversible port comparison")
     edge = RATE/degree[0]
     h = np.zeros((72, 72), complex)
-    settings = ((1, -2, 0), (3, 1, -1))[side]
+    if settings is None:
+        settings = ((1, -2, 0), (3, 1, -1))[side]
+    if len(settings) != 3:
+        raise ValueError("Require three branch settings")
     for j, f in enumerate(settings):
         i = 24*j
         step = Tip(np.array([0, 1]), j % 2, f, 3).delta.sum()

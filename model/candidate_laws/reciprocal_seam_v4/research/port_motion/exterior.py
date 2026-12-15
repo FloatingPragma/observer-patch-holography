@@ -31,9 +31,9 @@ def rates(op, blank, full, side, v):
     return w @ charge.fringes(phases)
 
 
-def reading(k):
+def reading(k, trials=meters.TRIALS):
     # Six output pairs, one reference pair. No seat counts enter the slope.
-    n, m = meters.TRIALS, plan.ORDER
+    n, m = trials, plan.ORDER
     w = np.array(plan.weights())
     value = float(2*(k[1]-k[0]) @ w/n)
     rem = plan.LIMIT**(2*m+1)/((2*m+1)*comb(2*m, m))
