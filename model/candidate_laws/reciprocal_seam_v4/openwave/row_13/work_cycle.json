@@ -1,0 +1,81 @@
+{
+  "manifest": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "CL": {
+    "path": [
+      1557804393,
+      1557804395,
+      1557804394,
+      1557804405,
+      1557804407,
+      1557804404
+    ],
+    "stops": [
+      {
+        "links": 1.0,
+        "electric": 0.074074074074,
+        "total": 1.644870400869
+      },
+      {
+        "links": 1.999932891562,
+        "electric": 0.101849987729,
+        "total": 1.644870400869
+      },
+      {
+        "links": 2.249882563612,
+        "electric": 0.108793034174,
+        "total": 1.476270419368
+      }
+    ]
+  },
+  "CC": {
+    "path": [
+      1557804393,
+      1557804395,
+      1557804394,
+      1557804405,
+      1557804407,
+      1557804404
+    ],
+    "stops": [
+      {
+        "links": 1.0,
+        "electric": 0.037037037037,
+        "total": 1.607833363832
+      },
+      {
+        "links": 1.999992543331,
+        "electric": 0.027777846821,
+        "total": 1.607833363832
+      },
+      {
+        "links": 2.24998695087,
+        "electric": 0.025463083788,
+        "total": 1.205869235441
+      }
+    ]
+  },
+  "alternating_extension_CL": [
+    {
+      "radius": 80,
+      "column_defect": "1e-16",
+      "min_phase_chord_lower": "1/500",
+      "gram_error": "323/5000000000000",
+      "writes": 10000000,
+      "separation_links": 323,
+      "outside_times_10pow30": 17050292646437,
+      "mean_links_times_10pow6": 323000001,
+      "max_signed_debit_times_10pow6": 12086038
+    },
+    {
+      "radius": 196,
+      "column_defect": "1e-33",
+      "min_phase_chord_lower": "1/500",
+      "gram_error": "787/500000000000000000000000000000",
+      "writes": 100000000000000000000,
+      "separation_links": 787,
+      "outside_times_10pow30": 160001,
+      "mean_links_times_10pow6": 787000033,
+      "max_signed_debit_times_10pow6": 24974928
+    }
+  ]
+}

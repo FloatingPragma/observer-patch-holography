@@ -1,5 +1,7 @@
 # What would make a shared geometry gravitate?
 
+**For a spherical source, use [two whole-boundary comparisons](paired_surveys.md).** A resting observer surveys spatial lengths. A moving observer also tests the clock response. The [same scalar pulse](moving_pulse.md) predicts the two entropy readings. If each weighted boundary balance holds on the same proper-volume variations, the mean inward changes are in a ratio of four. The [family of these measurements](moving_shell.md) fixes both metric coefficients through first order, including the light prediction, without assuming the exterior field equations. Establishing those balances and their independent strength on v4 is the open step.
+
 **One comparison could set the strength for the entire radiation sector, if the same local response law applies.** The two new results are a two-sided entropy variation on overlapping regions and a conservation argument for why differently directed beams would share a coefficient. The missing observation is on the boundary of the same region. A fixed ruler still permits zero response.
 
 **What is already stationary?** The [GH comparison](relay_entropy.md) selects a maximum on two accessible sectors without referring to a force. The [three-dimensional survey](frame_average.md) fixes all six distances across the variation. Its boundary cannot carry the required entropy change. This is a direct control on the second step below. The GH experiment and the continuum beam use different preparations.
