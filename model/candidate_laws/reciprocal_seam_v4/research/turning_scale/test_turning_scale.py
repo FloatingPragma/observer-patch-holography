@@ -9,7 +9,7 @@ from scipy.linalg import expm
 
 from ..charged_words import words
 from ..two_lane import counts, guide, reader, supply
-from . import arrival, frame, locality, meter, predict, source, witness
+from . import arrival, frame, joint, locality, meter, predict, source, witness
 from .__main__ import replay
 
 
@@ -161,6 +161,21 @@ def test_budget(result):
         return 1
     assert size(result[1])+16 < counts.BUDGET
     json.dumps(result, allow_nan=False)
+
+
+def test_joint_field_control(result):
+    report, data = result
+    for row in report["joint"]:
+        unit = 1/108 if row["shared"] else 0
+        assert counts.overlap(row["unit"], [unit]*2)
+        assert reader.half(row["unit"]) < .000001
+    for separate, shared in zip(data["joint"][::2], data["joint"][1::2], strict=True):
+        x, y = separate["rates"], shared["rates"]
+        for r, s in zip(x[:3], y[:3], strict=True):
+            assert max(abs(i-j) for i, j in zip(r, s, strict=True)) < 2*counts.ERROR*counts.TRIALS
+        assert np.linalg.norm(np.subtract(x[3], y[3])) > .3*counts.TRIALS
+    with pytest.raises(ValueError):
+        joint.phase([counts.TRIALS//2]*2)
 
 
 def test_spread_commuting_control():

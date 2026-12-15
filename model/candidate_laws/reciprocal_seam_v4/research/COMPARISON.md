@@ -20,6 +20,12 @@ all 60 reserved fringe differences and 512 later position readings.
 A field change separates the two single prices. The twofold
 minimum fails a test for noncommuting cell-preserving turns.
 
+**[Can the same delivered charge turn with the apparatus?](turning_scale/README.md)**
+On three axes, a work reading near .3927 per count predicts
+480 moving differences. Local arrival and motion comparisons
+exclude commuting half turns within the four-seat instrument.
+A competing turn preserves the motion and spreads an origin input.
+
 **[Can ordinary v4 releases supply the charged clock?](native_pairs/README.md)**
 Two cables and neutral comparisons preserve the five-input
 delivery and predict 96 local rates from motion. The work

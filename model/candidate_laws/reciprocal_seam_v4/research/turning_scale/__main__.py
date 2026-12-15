@@ -6,7 +6,7 @@ import json
 import numpy as np
 
 from ..two_lane import supply
-from . import arrival, audit, locality, meter, predict, source, witness
+from . import arrival, audit, joint, locality, meter, predict, source, witness
 
 
 def replay():
@@ -47,6 +47,9 @@ def replay():
         data[name] = locality.hold(rng, spread=name == "spread")
         turn = out["distributed" if name == "spread" else "witness"]
         out[name] = dict(origin=data[name], anticommutator=locality.limit(turn, data[name]))
+    data["joint"] = joint.sample(filled, np.random.default_rng(1759))
+    out["joint"] = [dict(field=r["field"], shared=r["shared"], unit=joint.mixed(r["rates"]))
+                    for r in data["joint"]]
     return out, data
 
 
