@@ -4,6 +4,74 @@
 
 ## Which charge readings survive a change of apparatus?
 
+**[What does the moving controller cost?](moving_hand/README.md)**
+With equal positive exchanges, two clocks and a work meter
+resolve about 1.253 millionths of a phase unit per count
+above matched storage. The supply field reverses the order
+of two charge prices. Three travelling waves exclude a common
+speed in the squared-chord test at every nonnegative rest offset.
+
+**[Can bearings and a colour signal predict a charged price?](fixed_flight/README.md)**
+Two bearing rates and the neutral range distribution predict
+.11606 to .11852 phase units at equal angular and bridge
+strength. Halving the angular rate preserves the pattern and
+halves the price. A parked reference distinguishes a payment
+that escapes every motion record on the circuit.
+
+**[What does an addition cost with the bridges active?](active_recoil/README.md)**
+Two impulse records give .157667215 to .157667221 phase
+units from motion alone. All 36 third-turn predictions agree.
+A change to the middle electric branch preserves the price
+and breaks the impulse prediction.
+
+**[Can charged paths produce the exchange sign?](port_crossings/README.md)**
+Two copies cross a junction by moving into vacancies. At the
+junction the sign follows from the order of the port transfers.
+Receivers recover the line near .1576672 phase units. A copy
+of the meter reading preserves the exchange signal and changes
+the mean to .824471.
+
+**[Can a charge supply its own spatial response?](port_motion/README.md)**
+On twelve occupied guides the phase of a tip transfer depends on
+the native weak overlap and the moving charge. The lowest pair
+gives opposite signs for perpendicular bearing comparisons in
+opposite orders. A middle receiver using only motion recovers
+the local line near .1576672 phase units. Removing the phase
+restores .0405622 and leaves a single lowest mode.
+
+**[Can a receiver weigh what a reversible source emits?](pair_guide/README.md)**
+One calibrated source changes the inventory on two occupied guides
+with conjugate labels. Each arm measures a lower line near .0405622
+in phase units. The measured upper fraction predicts unfiltered
+delivery. A separate local comparison predicts two-copy exchange
+even when the other charge retains information.
+
+**[When do motion and storage agree?](matched_supply/README.md)**
+On two contacts with a common bridge the prices agree exactly for
+matched tip costs. A separate electric supply on one side breaks
+that equality. The donor predicts the remote cost in eleven trials.
+On the [joined guide](matched_supply/JOINED.md) each side measures
+its own kinetic price after a single transfer. Together the two
+local spectra predict 80 signals when the bridge reopens.
+With the bridge held, the [middle counter](matched_supply/ARRIVAL.md)
+predicts both the arrival and the work reading at the far end.
+A [second lower following each tip](balanced_tip/README.md) keeps
+this prediction through six changing biases at the specified ports.
+An exterior colour reads the extra charge and its opposite.
+
+**[Can a local counter and a parked charge agree on a rest energy?](open_guide/README.md)**
+Two local traces on short guides predict 140 unfiltered occupation
+readings. A separate donor clock resolves a surcharge invisible in
+motion. Two copies of the guide give 240 tests of how a supplied
+spatial frame and exchange sign affect the same charged inputs.
+
+**[Can the same source move a charge and measure its recoil?](source_motion/README.md)**
+Two kinetic shifts on a prepared stationary reference predict four
+frequency differences on a shorter guide. At zero initial tip field
+one charge gives .04056219 to .04056222 in phase units. The pulse
+work agrees. A different field changes this value. The comparison
+measures the part shared by the charge and its conjugate.
+
 **[Can a battery measure creation and activation separately?](electric_source/README.md)**
 A reversible source changes the inventory. It resolves a test cost on
 every created stock that cancels on fixed-inventory transfers. The
