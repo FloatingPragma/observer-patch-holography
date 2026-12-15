@@ -1,0 +1,135 @@
+{
+  "sources": {
+    "manifest_sha256": "da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07",
+    "ldc_sha256": {
+      "directory.json": "cb346a79850179dd246fe8419dc19dfe1db83d5835869ab0b5098ef9e2414c17",
+      "census.json": "bfe296ce5df2dce8ae805242cc3c267fb09baa9ba4fac5b541c16d941eaa7434",
+      "energy_index.json": "f03216855d00dced0e2d637e95d991e4eb291bc70132589d116fdcbc8f301eef",
+      "collective.json": "e048af98dd2c6a7c78dd24956ee67547c4366ae9d2cef8554b99d2bfc7afcabc",
+      "collective-patterns.json": "83da5be14bcc281d3703c7884c29510457f1253e1f915c16c8a2bff3ffc20454",
+      "collective-measures.json": "a00e8a5bcce37e07b9d1c762a36ec29b56a2d80ff1411562e692d037d214c923"
+    },
+    "rer_sha256": {
+      "gravity_index.json": "e7758f26aecaaecdd79c512c4db283dc6495e3734fa5f4361aab68de405d78f5",
+      "collective_index.json": "6ddd16a178f21f65e6090a07c446963830b3d867c3d55dd8076e6a4d8851d161",
+      "collective_dates.bin": "a52a388e12a91b83ca17f46da4700716be957c73cc49d46794ca88ed9e11032b",
+      "group_return.json": "7bea00ec9f586ee64665279248c2d3b62e17b7cf877a2c1b102c05bbbf9d9e96",
+      "group_returns.bin": "38c5fdd82d0e78ed6b6fbf6e68d62fa3f2e710e0ca2270fb9b3287d0565d9c34",
+      "pair_return.json": "0fc21122c35708fdcb30181fa6fc816ec4c6b0fc85c190aabf0719403da27a03",
+      "catalogue_volume.json": "924d1a755cb107ad2fc9605d18a8be7f80adfd286b132bf4fed0c2c115f69967",
+      "dual_face.json": "4705646bfc6a680c6bff5ac375980cf272c478ea929daecbc3f4741c0884f015"
+    },
+    "footprint_classes": 104,
+    "footprints": 11435610,
+    "singles": 10469382,
+    "strict": 12501370,
+    "by_repairs": {
+      "2": 912518,
+      "3": 119168,
+      "4": 17213,
+      "5": 2638,
+      "6": 420,
+      "7": 79,
+      "8": 12
+    },
+    "six_home_topologies": {
+      "2": 73378,
+      "3": 42628,
+      "4": 3162
+    },
+    "path_pattern_ids": {
+      "0000": [
+        305,
+        329,
+        330,
+        340,
+        341,
+        350,
+        365,
+        381
+      ],
+      "1111": [
+        292,
+        293,
+        296,
+        300,
+        302,
+        307,
+        309,
+        312,
+        315,
+        320,
+        324,
+        328,
+        331,
+        336,
+        338,
+        339,
+        343,
+        348,
+        349,
+        353,
+        355,
+        357,
+        358,
+        360,
+        368,
+        370,
+        373,
+        377,
+        378,
+        380,
+        383,
+        389
+      ]
+    },
+    "labels": {
+      "A": [
+        2,
+        -3
+      ],
+      "B": [
+        2,
+        0
+      ],
+      "C": [
+        0,
+        -3
+      ],
+      "D": [
+        0,
+        0
+      ]
+    },
+    "return_units": "mean excess above own generator floor in radians per whole sweep, from one return",
+    "measured_rest_energy": null
+  },
+  "audit": {
+    "six_home_path_flags": {
+      "0000": 663,
+      "1111": 2696
+    },
+    "missing_colour_inventory": 119168,
+    "three_home_issuers": 164592,
+    "settings": 12,
+    "control": {
+      "level": 4,
+      "holders": [
+        288,
+        291,
+        290,
+        481,
+        483,
+        480
+      ],
+      "transfers": [
+        "-146307/8774176",
+        "0",
+        "146307/8843264"
+      ],
+      "dual_volume_squared": "4913/288"
+    },
+    "matched_gravitational_masses": 0,
+    "gravitational_mass": null
+  }
+}

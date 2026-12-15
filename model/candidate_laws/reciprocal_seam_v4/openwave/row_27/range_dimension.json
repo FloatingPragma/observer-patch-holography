@@ -1,0 +1,52 @@
+{
+  "group": 4077605815,
+  "manifest_sha256": "da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07",
+  "inputs_sha256": {
+    "response_ranges.json": "ecff01899ca6afaeb6be14d8e1a9451cf559fe73aca400004fe407df1f40b2e6",
+    "neutral_collision.json": "e23e324657f65e7233384961b34faae911288855005eafa8ed83d824b101b0f4",
+    "conformal_echo.json": "2ca26ba7d5e389f939c1452e40489a9fa433ddbe205949c2017fa7392c914beb"
+  },
+  "labels": [
+    "plus",
+    "phase",
+    "twinA",
+    "twinB"
+  ],
+  "terminal_sigma4_fields_zero_minus_one": [
+    [
+      0.0019830409,
+      0.0017401371
+    ],
+    [
+      0.0007756189,
+      0.0006768947
+    ]
+  ],
+  "control_labels": [
+    "minus",
+    "centre",
+    "plus",
+    "phase"
+  ],
+  "control_max_sigma4": 1e-10,
+  "sign_eigenvalues": [
+    -0.3816553062,
+    -0.0304346372,
+    -0.0062565963,
+    1.4333465397
+  ],
+  "cosh_eigenvalues": [
+    -1.2390246103,
+    -0.1634755634,
+    -0.0266414191,
+    5.4291415928
+  ],
+  "cosh_determinant": -0.029296875,
+  "response_minimum": 0.4098360656,
+  "euclidean_gram_eigenvalues": [
+    0.1372036032,
+    0.4254426567,
+    0.8646436587
+  ],
+  "euclidean_gram_determinant": 0.0504712092
+}
