@@ -136,9 +136,9 @@ def episode(guide, k, sign, marked=False):
             local_pair = np.zeros(10, complex)
             seats = guide.ix[2*cell:2*cell+2]
             local_pair[seats] = z[seats]
-            mass = np.linalg.norm(local_pair)**2
-            if mass:
-                local[j] += weight*mass*guide.work(local_pair/sqrt(mass), 0)
+            prob = np.linalg.norm(local_pair)**2
+            if prob:
+                local[j] += weight*prob*guide.work(local_pair/sqrt(prob), 0)
     resting = np.zeros(10, complex)
     resting[guide.ix[:2]] = basis[:, 0]
     bills[5] = guide.work(resting, 0)

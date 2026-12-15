@@ -17,6 +17,10 @@ On a [separate Level 4 guide](GUIDE.md), two homes at a time
 can register their clocks with 96 shared copies per stop.
 The registered labels recover a held charge signal. The
 half splitting depends on the electric preparation.
+Two [work receivers](TRANSFER.md) can infer a stationary
+deposit from moving signals with a [dispersive reference](REFERENCE.md).
+The reference speed changes with pitch. The first return
+time over a fixed path stays the same.
 
 [Design](PLAN.md) · [Reader](alignment.py) · [Idle contacts](contact.py) ·
 [Additional test](EXTRA.md) · [Independent checks](test_alignment.py) ·

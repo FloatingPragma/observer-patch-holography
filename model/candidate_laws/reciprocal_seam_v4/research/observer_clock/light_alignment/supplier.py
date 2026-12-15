@@ -13,8 +13,8 @@ def ladder(width):
     """Empty guard rungs on both sides. One translation in either direction."""
     if width not in (1, 3, 5):
         raise ValueError("Choose the sharp, check or coherent bank")
-    return np.sin(pi*np.arange(width+2)/(width+1))*sqrt(2/(width+1)) * (
-        np.arange(width+2) < width+1)
+    core = np.sin(pi*np.arange(1, width+1)/(width+1))*sqrt(2/(width+1))
+    return np.pad(core, 1)
 
 
 def overlap(width):
@@ -64,7 +64,7 @@ def paid(guide, k, sign, a, b):
     y, bill_ab = switch(rho, first, second, a, b)
     u = expm(-1j*g)
     z = u @ y @ u.conj().T
-    # Final A refund/buy coherence cannot affect any A energy projector.
+    # Final A purchase coherence cannot affect any A energy projector.
     last, bill_ba = switch(z, second, first, b, 1)
     deposits = np.zeros((5, 3))
     probs, vectors = np.linalg.eigh(last)

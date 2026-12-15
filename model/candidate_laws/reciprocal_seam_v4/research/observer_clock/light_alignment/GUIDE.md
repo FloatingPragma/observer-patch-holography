@@ -11,6 +11,10 @@ different inverse band curvatures on the same registered path.
 [Design](GUIDE_PLAN.md) · [Calculation](guide.py) ·
 [Tests](test_guide.py) · [Earlier three-home comparison](JOINT.md)
 
+The [work comparison](TRANSFER.md) uses these labels for
+charged current and energy readings. A [reference pulse](REFERENCE.md)
+lets each receiver predict its deposit at zero current.
+
 ## Which apparatus?
 
 Use [the charged guide](../../../openwave/row_30/README.md)
