@@ -1,5 +1,7 @@
 # Four short tests of the Newton limit
 
+**On the restricted [two-response family](sky_clock.md)** three calibrated rates at one home suffice. One [combination](three_deadlines.md) separates a tidal change from a uniform clock drift. A [later scattering event](mark_returns.md) can counterfeit that combination. Use the broader tests below unless the restricted response and the physical interpretation of the signals have independent support.
+
 **Two timing profiles recover the proper area and volume change** on the [stationary shell](shell_cone.md). With a [single local entropy sign](gate_ratio.md), a tag interval removes the local clock unit. The [oblique flight](../row_27/cone_ray.md) then tests a prediction for light. These routes use a calibrated source. The [finite entropy maximum](angular_caps.md) uses different preparations and gives only angular means.
 
 **One deadline per shell suffices with an independent area survey.** Compare [Middle's radial return and one yes rate](one_threshold.md). The [physical calibration](common_area.md) would require two conditional differences for a perfectly shared local instrument. A [weighted clock comparison](rim_mean.md) tests just the mean sign within the prepared ball.

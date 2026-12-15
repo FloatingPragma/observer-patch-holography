@@ -1,5 +1,7 @@
 # Does the measured entropy force the geometry to change?
 
+**The [weighted clock score](sky_clock.md) fixes the source on a spherical pulse.** If clocks and rulers each respond only to this score through a common calibration across the band, two entropy signs at one location would force their responses to match. One [tidal reading](three_deadlines.md) would then test the strength. The calibration is open. [Angular occupancy](mark_channels.md) can stay fixed while the energy nearly doubles.
+
 **The [angular experiment](angular_caps.md) gives an exact maximum at fixed mean cap volume.** A gain of .00000307 nats accompanies a decrease of .00000412 in mean area fraction at GHI. Changing the probabilities of fixed caps suffices. The [change of region](angular_collar.md) can reverse the sign. To test physical geometry use [echoes and tag intervals](shell_cone.md), with [one local entropy sign](gate_ratio.md) if receiver clocks can drift.
 
 **On the [signed pulse](six_marks.md), identical central readings allow either sign of physical area change.** The [conformal shell comparison](mark_geometry.md) gives explicit geometries and a way to distinguish them. The [three averages](mark_profile.md) and the two local entropy inequalities would determine the inverse-square change and the difference of the enclosing balances. The physical clock and area correspondence, the two signs and an independent area coefficient are open on v4.

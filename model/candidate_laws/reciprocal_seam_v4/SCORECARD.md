@@ -137,13 +137,13 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/4
 | [OW-10](../../evaluation/EVIDENCE.md#ow-10) Neutrino oscillations (PMNS) (both) |  |
 | [OW-11](../../evaluation/EVIDENCE.md#ow-11) Lepton mass spectrum (μ, τ) (static) |  |
 | [OW-12](../../evaluation/EVIDENCE.md#ow-12) Quarks (static) | **Partial**. The supplied charge map gives −⅓ and +⅔ on prepared triples. Derive those charges independently and test confinement. [Evidence](openwave/row_12/README.md) · Expected 🚧 |
-| [OW-13](../../evaluation/EVIDENCE.md#ow-13) Baryons: bound state (p, n) (static) | **Partial**. Two touching triples cannot separate with certainty at unchanged electric price. Test partial breakup and energy exchange. [Evidence](openwave/row_13/fringe_gap.md) · Expected ⚠️ |
+| [OW-13](../../evaluation/EVIDENCE.md#ow-13) Baryons: bound state (p, n) (static) | **Partial**. Wide breakup near the launch price stays below half on two selected tests. Check positive escape and whole-composite binding. [Evidence](openwave/row_13/lower_escape.md) · Expected ⚠️ |
 | [OW-14](../../evaluation/EVIDENCE.md#ow-14) Baryons: mass ordering + charge profile (static) | **Partial**. N has a positive centre and a negative shell. The uniform control gives zero. Weigh N and P with one rest reference. [Evidence](openwave/row_14/mobile_review.md) · Expected ⚠️ |
 | [OW-15](../../evaluation/EVIDENCE.md#ow-15) Baryons: exact masses (static) | **Open**. One electric calibration predicts two relative frequencies. Determine absolute rest energies of both composites. [Evidence](openwave/row_13/locked_pair.md) · Expected 🚧 |
 | [OW-16](../../evaluation/EVIDENCE.md#ow-16) Deuteron (binding + quadrupole) (static) |  |
 | [OW-17](../../evaluation/EVIDENCE.md#ow-17) Nuclear structure (levels, halos) (both) |  |
 | [OW-18](../../evaluation/EVIDENCE.md#ow-18) Mesons (π, K) (static) |  |
-| [OW-19](../../evaluation/EVIDENCE.md#ow-19) Dark matter candidate (static) | **Open**. Shared information and fresh transmission can vary independently. Test an unfitted source for excess motion and bending. [Evidence](openwave/row_26/optical_budget.md) · Expected 🚧 |
+| [OW-19](../../evaluation/EVIDENCE.md#ow-19) Dark matter candidate (static) | **Open**. One radius can hide a factor of two in enclosed energy. Predict excess motion and bending without a fitted profile. [Evidence](openwave/row_19/sky_source.md) · Expected 🚧 |
 
 ### FORCES
 
@@ -152,11 +152,11 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/4
 | [OW-20](../../evaluation/EVIDENCE.md#ow-20) Electric force (Coulomb 1/r, electrostatics) (static) |  |
 | [OW-21](../../evaluation/EVIDENCE.md#ow-21) Lorentz covariance (+ Coulomb = EM) (dynamic) |  |
 | [OW-22](../../evaluation/EVIDENCE.md#ow-22) Strong force: confinement (static) | **Open**. Changing the incoming field can erase the linear increase in electric energy. Measure colour confinement with independently calibrated work and distance. [Evidence](openwave/row_22/README.md) · Expected 🚧 |
-| [OW-23](../../evaluation/EVIDENCE.md#ow-23) Running coupling (static) | **Open**. At zero bias the active price changes cancel on the selected reversal. Test running across a physical threshold. [Evidence](openwave/row_23/price_swap.md) · Expected 🚧 |
+| [OW-23](../../evaluation/EVIDENCE.md#ow-23) Running coupling (static) | **Open**. Two pulse widths change occupancy at fixed exchange phase. Test running across a measured charged threshold. [Evidence](openwave/row_23/price_router.md) · Expected 🚧 |
 | [OW-24](../../evaluation/EVIDENCE.md#ow-24) Weak force: muon decay (dynamic) | **Open**. A pre-existing neutral can mimic a decay signal. Track a muon through decay and identify the electron and newly produced neutrals. [Evidence](openwave/row_24/README.md) · Expected 🚧 |
 | [OW-25](../../evaluation/EVIDENCE.md#ow-25) Weak force: beta decay (n → p) (dynamic) |  |
-| [OW-26](../../evaluation/EVIDENCE.md#ow-26) Gravity: Newton limit (GEM) (both) | **Open**. A signed pulse gives a conserved current and a conditional energy. Test three return averages and two entropy signs on one shell. [Evidence](openwave/row_26/mark_profile.md) · Expected 🚧 |
-| [OW-27](../../evaluation/EVIDENCE.md#ow-27) Gravity: local metric phenomena (both) | **Open**. Changing mirror selection can shift return rates at fixed flight time. Test bending and delay on the weighed pulse. [Evidence](openwave/row_27/cone_selector.md) · Expected 🚧 |
+| [OW-26](../../evaluation/EVIDENCE.md#ow-26) Gravity: Newton limit (GEM) (both) | **Open**. Clock-weighted signs recover the pulse energy per reference radius. Establish its effect on proper clocks and rulers. [Evidence](openwave/row_26/sky_clock.md) · Expected 🚧 |
+| [OW-27](../../evaluation/EVIDENCE.md#ow-27) Gravity: local metric phenomena (both) | **Open**. A late scattered return can imitate a tidal signal. Check bending and delay on the same weighed pulse. [Evidence](openwave/row_26/mark_returns.md) · Expected 🚧 |
 | [OW-28](../../evaluation/EVIDENCE.md#ow-28) Cosmology: Λ / cosmic acceleration (static) | **Open**. The angular ruler fails a round reference test. Establish proper lengths and a horizon independently. [Evidence](openwave/row_26/angular_cotton.md) · Expected 🚧 |
 
 ### WAVES + QUANTUM EMERGENCE

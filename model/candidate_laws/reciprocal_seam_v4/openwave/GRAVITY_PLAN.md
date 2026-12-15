@@ -6,6 +6,10 @@
 
 ## Priority on the prepared pulse
 
+**First identify the clock and ruler independently.** Use the [weighted sky draw](row_26/sky_clock.md) on both widths, the two time translations and a different observation epoch. Keep the source clock labels and direction weights when comparing observers. Require a proper reference for the reply interval, the same areal rim and a checked rule for sampling respondents. A [late click](row_26/mark_returns.md) can fake a tide despite an unchanged blank. [Exchange phase slopes](row_26/crossing_clock.md) and [a transported tag](row_27/shifted_tag.md) distinguish contact and background effects.
+
+**Use the shorter proof only if the two homogeneous responses are established independently.** One local [rest and tangential comparison](row_26/sky_clock.md#route-2--entropy-signs-at-one-location) would then force equal gains. A [three-deadline observation](row_26/three_deadlines.md) or the shell balance fixes their common value. Hold the measured area coefficient and source calibration fixed. For unrestricted radial responses use the following programme.
+
 1. Keep C’s [four-mark control](row_26/clock_rectangle.md), D’s independent stress comparison and the [sign calibration](row_26/mark_limit.md) on one family. Fix the physical clock, source interpretation and [area coefficient](row_26/shell_scale.md) independently.
 2. Establish the reference rim addresses and test the two fixed-volume entropy bounds on an empty collar, at rest and for one radial boost. Use [three averages](row_26/mark_profile.md) from Middle’s two tags and each relay’s same-rim return. The [volume score](row_26/mark_volume.md) tests the relative clock calibration. Keep the [oblique bend and delay](row_27/cone_ray.md) separate.
 3. Test for [routing bias](row_27/cone_selector.md), [limited access to the pulse](row_26/early_weight.md) and [a change inside the receiver](row_26/smooth_tag.md). A [sharp first arrival](row_26/deadline_floor.md) cannot shift as predicted on a fixed measurement of one signed preparation across arbitrarily fine deadlines. Compare inferred intervals and document the temporal resolution, delays and number of records used.
