@@ -68,4 +68,4 @@ def run():
             record = receiver(side, z, gates[side], rng, cal, ref["unit"])
             rows.append(dict(load=load, side=side, **record))
     return dict(trials=handover.TRIALS, seed=forecast.SEED, error=handover.ERROR,
-                exposure=payment.duration(), reference=ref, rows=rows)
+                exposure=payment.duration(), feeds=payment.feeds(), reference=ref, rows=rows)

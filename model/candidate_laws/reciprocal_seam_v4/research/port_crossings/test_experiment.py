@@ -18,6 +18,7 @@ def test_exchange_and_the_receiver(monkeypatch):
     monkeypatch.setattr(ports, "selection", forbidden)
     result = experiment.run()
     json.dumps(result, allow_nan=False)
+    assert result["feeds"] == dict(words=15, moves=120, price=573, holders=60)
     n, err = result["trials"], result["error"]
     assert n == 2**32 and err == handover.ERROR
     for r, prediction in zip(result["rows"], expected["loads"], strict=True):

@@ -1,5 +1,7 @@
 """Trade the tip work for two reversible meter positions. Return the meter coherently."""
 
+from itertools import permutations, product
+
 import numpy as np
 
 from ...dynamics import PHASE_DENOMINATOR
@@ -9,6 +11,35 @@ from . import transport
 TIP = np.arange(24)//12
 VISITS = 6
 SLOTS = 6
+
+
+def feeds():
+    """Two admitted sources join a trunk, then split to A,B and C,H respectively."""
+    lengths = (1, 1, 2, 2, 2, 1, 1, 1, 1)
+    supplies = [rail.supply(j) for j in lengths]
+    fields = {}
+    for word in product((0, 1), repeat=6):
+        x, y, a, b, c, h = word
+        if x+y != a+b+c+h:
+            continue
+        readings = (x, y, x+y, a+b, c+h, a, b, c, h)
+        if any(f > end for f, end in zip(readings, lengths, strict=True)):
+            raise ValueError("Exceeded the feed reserve")
+        fields[word] = readings
+    bills = {sum(9*f*f+s.states[f].cost for s, f in zip(supplies, row, strict=True))
+             for row in fields.values()}
+    if len(bills) != 1:
+        raise ValueError("An uncompensated field changes the price")
+    moves = 0
+    for start, end in permutations(fields, 2):
+        if sum(i != j for i, j in zip(start, end, strict=True)) != 2:
+            continue
+        for r, f, g in zip(supplies, fields[start], fields[end], strict=True):
+            if f != g and any(r.move(f, sign*f, sign*g) != g for sign in (-3, 3)):
+                raise ValueError("Missing or irreversible feed payment")
+        moves += 1
+    return dict(words=len(fields), moves=moves, price=bills.pop(),
+                holders=sum(len(r.initial) for r in supplies))
 
 
 def duration():

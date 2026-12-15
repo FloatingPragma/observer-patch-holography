@@ -4,6 +4,13 @@
 
 ## Which charge readings survive a change of apparatus?
 
+**[Can charged paths produce the exchange sign?](port_crossings/README.md)**
+Two copies cross a junction by moving into vacancies. At the
+junction the sign follows from the order of the port transfers.
+Receivers recover the line near .1576672 phase units. A copy
+of the meter reading preserves the exchange signal and changes
+the mean to .824471.
+
 **[Can a charge supply its own spatial response?](port_motion/README.md)**
 On twelve occupied guides the phase of a tip transfer depends on
 the native weak overlap and the moving charge. The lowest pair
