@@ -2,6 +2,8 @@
 
 15 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
 
+**Which observations would distinguish actions?** On the [same vacuum](row_26/shared_metric.md) different curvature couplings can have identical matter and exterior predictions. A [pressure comparison or a two-sided interior variation](row_26/coupling_choice.md) would distinguish them. The [surface term](row_26/rim_pulse.md) has the correct coefficient on the prepared conformal branch. A [separate tensor calibration](row_26/shear_gain.md) would be needed to obtain the strength from changes of distance. The [clock comparison](row_26/modular_dial.md) alone cannot establish it.
+
 **What does the repair law contribute to a field action?** On prepared paths the exchange fixes the [ordered current](row_28/guide_current.md) and a [separate local pulse](row_28/wedge_current.md). The [scalar action](row_28/current_field.md) follows under the angular and timing assumptions. A [local phase experiment](row_26/contact_transport.md) gives an indefinite response on the six-home tree. Treating it directly as a positive gradient energy fails.
 
 **Which field reading matters to gravity?** A [difference of two untagged preparations](row_26/current_ball.md) has matching entropy and stress slopes in the effective field. The [three cap predictions](row_26/diamond_response.md) require calibrated clock and volume changes absent from the fixed count. [Ten moving frames](row_26/diamond_frames.md) could distinguish the tensor under the stated error assumptions. On the matter paths [a separation bound](row_13/diffuse_flight.md) and [an arrival phase](row_23/phase_flight.md) give neither a rest energy nor this clock calibration.
