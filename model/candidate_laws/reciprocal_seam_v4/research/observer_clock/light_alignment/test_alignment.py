@@ -8,7 +8,7 @@ import json
 import numpy as np
 import pytest
 
-from . import alignment as a, contact
+from . import alignment as a, contact, counts
 from .__main__ import compare
 
 
@@ -106,3 +106,31 @@ def test_a_fixed_charge_price_cannot_set_the_scale():
             vector[:] = v @ (np.exp(-1j*e)*(v.conj().T @ vector))
         assert np.max(abs(state*np.exp(-1j*.631*(step+1))-other)) < 1e-12
         assert np.max(abs(abs(state)**2-abs(other)**2)) < 1e-12
+
+
+def test_finite_counters_and_reservation(data, results):
+    replay = counts.run(data, raw=True)
+    assert json.loads(json.dumps(replay, allow_nan=False))["max_error_micro"] == 136
+    assert counts.error(replay["sufficient"]) <= replay["max_error_micro"] == 136
+    high, low = replay["panels"]
+    assert high["accepted"] == 794946906882048
+    assert (high["error_micro"], low["error_micro"]) == (45, 2796)
+    for group, row, measured in zip(data["groups"], results, high["groups"], strict=True):
+        x, y = row["offsets"]
+        assert measured["regular_fit"] == ((x, 1), (y, 1))
+        assert measured["held"] == 16 and measured["slow"] == 4
+        assert measured["gap_half_micro"] > 0
+        assert measured["remaining"] == [((x, 2), (y, 2))]
+        sign = np.asarray(measured["positive"])/high["trials"]*2-1
+        assert np.max(abs(2*sign*1e6-a.packets(group))) <= high["error_micro"]
+    assert sum(m["regular"] == 1 for m in low["groups"]) == 2
+    assert sum(m.get("remaining") is not None for m in low["groups"]) == 1
+
+
+def test_four_arm_law_and_budget():
+    # Sum over the selected arm and yes/no outcome without using the pooled formula.
+    chance = np.array([.32, .55, .28, .4])
+    signs = np.array([1, -1, -1, 1])
+    expected = sum(p if s > 0 else 1-p for p, s in zip(chance, signs, strict=True))/4
+    assert abs(expected-(.5+chance @ signs/4)) < 1e-14
+    assert counts.error(2**33) <= 136 < counts.error(2**32)

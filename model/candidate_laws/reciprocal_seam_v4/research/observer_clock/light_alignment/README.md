@@ -157,6 +157,55 @@ other queries are tied. The calculation excludes no candidate
 within the allowance and quotes no statistical coverage for
 these rounded simulation rates.
 
+## What if the rates have to be estimated?
+
+The [finite-count test](counts.py) uses the [reserved
+sample sizes](COUNTS.md). Each contrast D combines four
+conditional yes probabilities with coefficients +1, −1, −1,
++1. Choose one arm uniformly and encode yes as +1, no as −1.
+Multiply by the arm coefficient. The chance of a positive sign
+is 1/2+D/4. The code samples this exact marginal at the rounded
+centres. It simulates the accepted records directly. Each arm
+requires the conditional distribution used in the original
+calculation. Rejected preparations and preparation costs
+cannot be estimated from these pooled counters.
+
+For N signs use 4 times the positive fraction minus two.
+With at least 99% joint coverage over both panels, bound the
+error in millionths by
+
+    e = ceil(10⁶ √(8 log(2 × 65536/.01)/N) + .5).
+
+This follows from the two-sided Hoeffding bound and a union
+bound over 23,136 counters including all held and adaptive
+choices. The half unit covers rounding the estimate. Allow
+3(E+e) beyond the three-home rounding tolerance for any sum.
+The same draws serve both cadences.
+
+| Accepted per local contrast | e | Unique full-cadence fits | Groups resolved with the extra stop |
+| ---: | ---: | ---: | ---: |
+| 2²⁴ | 2796 | 2 of 8 | 1 of 8 |
+| 2³⁶ | 45 | 8 of 8 | 8 of 8 |
+
+The high panel uses 794,946,906,882,048 accepted trials. All
+128 reserved full-cadence packets pass. The small panel leaves
+as many as 797 assignments on one group. An unresolved rate
+or an endpoint request outside the available records stays
+unresolved. These are sample counts for a synthetic detector.
+
+For a sufficient bound at full cadence let r be the local rounding
+radius of a channel. Each trial estimate can be displaced from the
+archive by E+e+r in the stated envelope. A competing assignment
+is impossible if some original sum has absolute value above
+6(E+e+r). The first factor of three bounds the movement of
+the sum and the other three cover the allowed residual. For
+each wrong assignment maximize twice the absolute sum minus
+6r over the 32 packets and both channels. After subtracting
+12E and another 6 for the largest rounding term, every such
+maximum exceeds 12 × 136. Thus e ≤ 136 suffices on this finite
+family, achieved at 7,140,936,428 accepted trials per local
+contrast. This is an upper bound on the required sample size.
+
 ## Can this weigh a lower?
 
 Any common permutation of each triple's matched packets preserves
@@ -186,5 +235,6 @@ stored contrasts byte for byte after extraction.
 $mod = "model.candidate_laws.reciprocal_seam_v4.research.observer_clock.light_alignment"
 python -B -m $mod
 python -B -m $mod --source quantum_flight.json
+python -B -m "$mod.counts" --raw
 python -B -W error -m pytest -q -o consider_namespace_packages=true --pyargs $mod
 ```
