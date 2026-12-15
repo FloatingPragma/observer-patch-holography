@@ -20,6 +20,12 @@ class Rail:
     """One movable lower, parked compensators, zero exterior and three gateways at most."""
 
     def __init__(self, length, offset=0):
+        if length == 0 and offset == 0:
+            # A closed end has no incoming link or supply.
+            self.length = 0
+            self.edges = self.initial = ()
+            self.states = (Record((), ()),)
+            return
         if not (1 <= length and -3 <= offset <= 1):
             raise ValueError("Invalid rail")
         self.length = length

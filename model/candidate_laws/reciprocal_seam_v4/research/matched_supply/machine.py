@@ -65,17 +65,21 @@ def lengths(size, offers):
 class Machine:
     def __init__(self, size, added, f, offers=1, *, unplug=None, graded=True, phase=1.,
                  other=None):
+        self.assemble(Book(size, added, offers), lengths(size, offers), f, other, unplug,
+                      graded, phase)
+
+    def assemble(self, b, capacities, f, other, unplug, graded, phase, held=None):
         if abs(abs(phase)-1) > 1e-12:
             raise ValueError("Bridge phases must have modulus one")
         self.phase = phase
-        self.book = b = Book(size, added, offers)
+        self.book = b
         self.f = f
-        spine, tail, loc = wires.records(b, added, 0)
+        spine, tail, loc = wires.records(b, b.added, 0)
         sites = np.arange(b.contacts) % 2
         biases = np.where(sites, f if other is None else other, f)
         # A matched exterior pair at home and tip leaves the spine fields unchanged.
         tail += np.where(sites, -biases, biases)
-        self.spine = [Meter(v, length) for v, length in zip(spine.T, lengths(size, offers))]
+        self.spine = [Meter(v, length) for v, length in zip(spine.T, capacities, strict=True)]
         self.tips = [Meter(v, 1, -int(q)) for v, q in zip(tail.T, biases, strict=True)]
         self.unplug = unplug
         self.prices = sum((x.fields**2 if k == unplug else x.costs+x.fields**2-x.total)
@@ -89,7 +93,7 @@ class Machine:
             self.contact(2*j, 2*j+1, 1, (-1)**j, (), (j,))
             if j+1 < b.contacts:
                 segment = tuple(range(loc[j]+1, loc[j+1]+1))
-                if unplug in segment:
+                if unplug in segment or j == held:
                     continue
                 for r in (0, 1):
                     i = 2*j+r
@@ -98,7 +102,7 @@ class Machine:
                         sign *= 1-2*b.occupied[:, i+1]
                     self.contact(i, i+2, sign, 0, segment, (j, j+1) if r else ())
                     self.common += RATE
-        self.common += 2*RATE*(size-1)
+        self.common += 2*RATE*(b.contacts//2)
         a, c, data = (np.concatenate(z) for z in zip(*self.exchanges))
         self.release = coo_matrix((data, (a, c)), shape=(len(b.words),)*2).tocsr()
         if (self.release-self.release.conjugate().T).nnz:
