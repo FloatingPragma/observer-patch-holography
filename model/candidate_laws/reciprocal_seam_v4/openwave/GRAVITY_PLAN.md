@@ -4,7 +4,15 @@
 
 **First target.** On one identified family of small balls, prove that changing a material comparison forces a nonzero curvature change in the reconstructed spacetime. Use a finite implication from measured premises. A direct detection of a weak gravitational pull is unnecessary. A stationary mass, an inverse-square law with a predicted strength and a light-bearing prediction require additional results.
 
-## Use observations as constraints on the reconstruction
+## Test the same beam and boundary first
+
+1. **G2 and G3 · Establish the source.** On the [three profiles](row_26/null_beam.md), compare the fractional two-tip response with a longitudinal mode count. Check the transverse pair before interpreting either. The central and displaced readings agree within 10⁻¹² on the specified drive. A rival requires a difference of at least 7.68×10⁻⁶. A discrepancy blocks applying the beam inference. The scalar clock and the independent angular limit are supplied. The finite sign tape tests the displacement response.
+2. **G1 and G4 · Establish the actual geometric comparison.** Use one shared pair of ends and the same decoded region. Identify the proper volume and boundary independently of the source. At the fixed reference volume the required change of area entropy is −δC/(60 C₀). Check whether an independent constraint forces this whole-boundary relation. The moving-frame ratio 16.48361 cancels one common area coefficient. It is a held prediction and does not determine that coefficient. A fixed area would fail this prediction at adequate resolution. An entropy maximum only on a one-sided family does not establish equality.
+3. **G5 and G6 · Test the common response.** The [light-pencil test](row_27/beam_optics.md) predicts .09974345 times a specified diamond coefficient difference where a constant convergence gives .0625. Calibrate affine distance, the same signal and coverage independently. Angular area alone cannot identify a bent bearing. Retain the [static exterior](row_26/shared_metric.md) for the separate inverse-square strength test.
+
+For other sources compare [three finite caps](row_26/rim_free.md) or [matched local boosts](row_26/matched_boost.md). To select an action outside these comparisons, the [single-vacuum intervention](row_26/inside_metric.md) needs one interior response for a harmonic variance contrast. The [two-curvature route](row_26/two_tails.md) needs the same matter field at physically distinct curvatures. The de Sitter [scalar propagation theorem](https://arxiv.org/abs/1206.0239) fixes the effective mass condition once the operator and background are known. It cannot identify a detector setting with curvature.
+
+## If the objective is to identify the action separately
 
 Treat de Sitter as a **supplied vacuum comparison**. Keep C's own clock, D's independent readout and the agreed events explicit. The [common metric calculation](row_26/shared_metric.md) lists what this shortcut supplies and what must later be derived. The order below minimizes the number of new instruments.
 

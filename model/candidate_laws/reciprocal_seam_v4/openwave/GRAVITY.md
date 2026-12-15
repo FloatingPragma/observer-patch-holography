@@ -4,6 +4,14 @@
 
 **The observer measurement and objective reality are two different claims.** The [field probes at 73](row_27/marked_clock.md) resolve both the direction of arrival and the launch correlation. The observers can agree on those events. A gravitational claim concerns the geometry they reconstruct together. The same source must predict a free release, a clock interval and a bearing there.
 
+## The smallest current test
+
+On a [prepared scalar beam](row_26/null_beam.md) compare the same two events before and after the field preparation. If the correlation changes by a fraction f per unit drive, the entire region's entropy slope is f/60. This requires the beam profile. The transverse check catches an alternative invisible both at the two ends and in one longitudinal mode. The result removes an uncertain matter contribution to the area comparison.
+
+The new question for the geometry is precise. At the same proper volume, does the *whole boundary* lose f/60 in area entropy? If it does, the [curvature identity](row_26/cap_curvature.md) fixes a weighted geometric response. Terms built only from a fixed survey that ignores the drive would give zero. An [optical comparison](row_27/beam_optics.md) supplies an independent prediction for the same field if it sources a common metric.
+
+For sources with nonzero variance change the [matched velocities](row_26/matched_boost.md) isolate a local response. [Three frames](row_26/rim_free.md) cancel the two disputed contributions at finite radius. The [interior pulse test](row_26/inside_metric.md) could determine the coefficient itself if a physical local change of the metric can be identified.
+
 ## What if we take our own observations as the target?
 
 Use the [common metric comparison](row_26/shared_metric.md) to work backwards. A de Sitter vacuum gives the reference clock and cap geometry. A single second-order metric action and the same matter stress throughout would give a release, a round-trip delay and two angles. Those assumptions still need independent support on v4. Keep matter and radiation when comparing with the actual universe.

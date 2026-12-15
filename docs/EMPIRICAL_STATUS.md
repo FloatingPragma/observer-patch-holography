@@ -61,7 +61,8 @@ response to weighed energy, a regional observable map of sufficient rank for
 the 3+1-dimensional field, a two-valued spatial record at fixed charge, and
 the identification of the screen with the observers' horizon. The
 identification of each Standard Model particle is work in progress
-([Standard Model table](https://ldc.floatingpragma.ai/standard-model.html)).
+([Standard Model table](https://ldc.floatingpragma.ai/standard-model.html),
+[v4 table](https://ldc.floatingpragma.ai/v4/standard-model.html)).
 No laboratory dataset is compared with the model's records.
 
 ## Comparisons of the theory with public data
