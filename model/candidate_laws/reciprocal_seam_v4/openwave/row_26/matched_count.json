@@ -1,0 +1,116 @@
+{
+  "scope": "Conditional single oscillator on the effective scalar field. Variances are per blank observation.",
+  "beam_sha256": "4e5d07784624736981476aef9ab9c1bddfda433c4393d2970b62b08cd4f27b46",
+  "group": 4077605815,
+  "manifest_sha256": "da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07",
+  "per_unit_R4_lambda2": {
+    "4": {
+      "A": 4.739938439803176,
+      "D": 13.700052563202973,
+      "gain": 2.8903439859383204,
+      "vacuum_mean": 0.10149921625804723,
+      "vacuum_variance": 0.11180130715904507,
+      "count_slope": 1.6399219133996619,
+      "click_slope": 1.3516205439201903,
+      "calibrated_count_variance": 0.9339979984403289,
+      "calibrated_click_variance": 1.0287980632686071,
+      "mode_entropy_slope": 3.910191071850508,
+      "bins": 112,
+      "scalar_residual": 0.5151664156432438,
+      "raw_joint": 5.25510485544642,
+      "coherent_score": 4.739938439803175,
+      "dephased_score": 0.07927661428121924,
+      "dephased_fraction_bound": 0.1104653113638415
+    },
+    "6": {
+      "A": 5.132796372989329,
+      "D": 13.811499097859846,
+      "gain": 2.6908332406368305,
+      "vacuum_mean": 0.12567836974192592,
+      "vacuum_variance": 0.14147342236291416,
+      "count_slope": 1.9075118797679813,
+      "click_slope": 1.5053538902387156,
+      "calibrated_count_variance": 1.024350131740308,
+      "calibrated_click_variance": 1.153088786342357,
+      "mode_entropy_slope": 4.182057859834466,
+      "bins": 704,
+      "scalar_residual": 0.13063851646239794,
+      "raw_joint": 5.263434889451727,
+      "coherent_score": 5.132796372989329,
+      "dephased_score": 0.018580505915375706,
+      "dephased_fraction_bound": 0.025502608010794518
+    },
+    "8": {
+      "A": 5.231057074333353,
+      "D": 13.818498364063913,
+      "gain": 2.6416263802330904,
+      "vacuum_mean": 0.13250174535312262,
+      "vacuum_variance": 0.15005845787474636,
+      "count_slope": 1.980241079312578,
+      "click_slope": 1.543975147777725,
+      "calibrated_count_variance": 1.0471364200645517,
+      "calibrated_click_variance": 1.1858838233459252,
+      "mode_entropy_slope": 4.248782646787781,
+      "bins": 3840,
+      "scalar_residual": 0.03271279638759947,
+      "raw_joint": 5.263769870720953,
+      "coherent_score": 5.231057074333355,
+      "dephased_score": 0.004562173758232344,
+      "dephased_fraction_bound": 0.00625589111528938
+    },
+    "10": {
+      "A": 5.255607325692576,
+      "D": 13.818935952276952,
+      "gain": 2.6293699464040365,
+      "vacuum_mean": 0.13426000880150973,
+      "vacuum_variance": 0.1522857587648912,
+      "count_slope": 1.9988086244311944,
+      "click_slope": 1.5536241887547402,
+      "calibrated_count_variance": 1.0528407377743787,
+      "calibrated_click_variance": 1.1941951444945549,
+      "mode_entropy_slope": 4.265372572413136,
+      "bins": 19456,
+      "scalar_residual": 0.008180538566152999,
+      "raw_joint": 5.263787864258729,
+      "coherent_score": 5.2556073256925755,
+      "dephased_score": 0.0011352826131103436,
+      "dephased_fraction_bound": 0.0015566670722770007
+    }
+  },
+  "continuum": {
+    "A": 5.263789013914324,
+    "D": 13.818965125385493,
+    "gain": 2.625288568530459,
+    "vacuum_mean": 0.1348508452156961,
+    "vacuum_variance": 0.1530355956710837,
+    "count_slope": 2.005032542712362,
+    "click_slope": 1.5568395466076874,
+    "calibrated_count_variance": 1.0547427607636015,
+    "calibrated_click_variance": 1.19697571353771,
+    "mode_entropy_slope": 4.270894134736085
+  },
+  "views": [
+    {
+      "speed": 0.0,
+      "count_slope": 3.520600786503904e-05,
+      "click_slope": 2.733626719510906e-05,
+      "calibrated_score": 9.242592999168042e-05,
+      "mode_entropy_slope": 7.499186636385591e-05
+    },
+    {
+      "speed": 0.6,
+      "count_slope": 8.828374237842124e-06,
+      "click_slope": 6.854932203310806e-06,
+      "calibrated_score": 2.3177029965315733e-05,
+      "mode_entropy_slope": 1.8805206872427392e-05
+    },
+    {
+      "speed": -0.6,
+      "count_slope": 0.00014552345732419893,
+      "click_slope": 0.00011299401306220612,
+      "calibrated_score": 0.00038204106896624955,
+      "mode_entropy_slope": 0.00030997765228870874
+    }
+  ],
+  "measured_area": null
+}

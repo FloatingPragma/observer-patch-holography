@@ -4,6 +4,15 @@
 
 **First target.** On one identified family of small balls, prove that changing a material comparison forces a nonzero curvature change in the reconstructed spacetime. Use a finite implication from measured premises. A direct detection of a weak gravitational pull is unnecessary. A stationary mass, an inverse-square law with a predicted strength and a light-bearing prediction require additional results.
 
+## Four routes sharing one preparation
+
+Start with the [short proof](row_26/short_proof.md). Stop before interpreting a count as area or a prepared cone as a clock.
+
+1. **Geometry.** Test [three proper round trips](row_28/ray_clocks.md) and one shifted midpoint. A score of 1.25 excludes equal rates at sufficient accuracy. Check the axial rates separately to distinguish flat geometry from de Sitter. Do not pool the two hidden-field calibrations.
+2. **Entropy.** The [finite thermal path](row_26/thermal_path.md) has a shrinking allowed range. The [positive variation](row_26/thermal_curve.md) and [stress proof](row_26/thermal_stress.md) give an alternative on three fixed free-field regions. Identify an admitted variation of the actual register at fixed proper volume.
+3. **Surface.** Combine amplitudes [before counting](row_26/matched_count.md). Compare the [two conditional area means](row_26/area_counts.md) on blanks and bound the change within each group. The fixed survey and [phase erasure](row_26/area_noise.md) are controls. Derive η independently. Saturation of the total entropy on the same physical path would give a separate proof.
+4. **Curvature.** The [five-reading comparison](row_26/tetra_probe.md) isolates the time projection, ten give the full tensor. The [conservation shortcut](row_26/beam_response.md) is available if the response is pointwise and linear in the measured stress. Test its scope using equal local sources with different histories and the [trace controls](row_26/trace_gradients.md). Keep the static exterior and light tests for the final readings.
+
 ## Test the same beam and boundary first
 
 1. **G2 and G3 · Establish the source.** On the [three profiles](row_26/null_beam.md), compare the fractional two-tip response with a longitudinal mode count. Check the transverse pair before interpreting either. The central and displaced readings agree within 10⁻¹² on the specified drive. A rival requires a difference of at least 7.68×10⁻⁶. A discrepancy blocks applying the beam inference. The scalar clock and the independent angular limit are supplied. The finite sign tape tests the displacement response.

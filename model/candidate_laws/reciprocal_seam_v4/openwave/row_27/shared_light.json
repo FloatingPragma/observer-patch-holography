@@ -1,0 +1,70 @@
+{
+  "scope": "Registered field follow-up, supplied kicks and clock alignment",
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "run": "level202-r3000",
+  "seed": 2026120202,
+  "emitter": 1549354373,
+  "monitors": [
+    {
+      "home": 1549354375,
+      "port": 8,
+      "neighbour": 1549354372
+    },
+    {
+      "home": 1549354375,
+      "port": 2,
+      "neighbour": 1549354374
+    },
+    {
+      "home": 1549354418,
+      "port": 8,
+      "neighbour": 1549354419
+    }
+  ],
+  "signed_apertures_F_center_U": [
+    [
+      0,
+      -1,
+      1
+    ],
+    [
+      1,
+      0,
+      -1
+    ],
+    [
+      -1,
+      1,
+      0
+    ]
+  ],
+  "first": [
+    "1/3",
+    "1/48",
+    "-17/48"
+  ],
+  "inferred_F": "16",
+  "predicted_I_first": "-17/48",
+  "predicted_I_second": "-403/864",
+  "predicted_I_ratio": "403/306",
+  "alternative_P_first": [
+    "1/3",
+    "0",
+    "-1/3"
+  ],
+  "through_bridge_first": [
+    "0",
+    "0",
+    "0"
+  ],
+  "conditional_gaussian": {
+    "launches": 12,
+    "minimum_pulse_per_sigma_max": 13,
+    "margin_sigmas": 4,
+    "two_reader_word_error_bound": 0.000760109803994879,
+    "blind_guess_success": 0.000244140625,
+    "independent_same_code_pass_bound": 5.824973519056683e-11
+  },
+  "measured_noise": null,
+  "physical_light_velocity": null
+}
