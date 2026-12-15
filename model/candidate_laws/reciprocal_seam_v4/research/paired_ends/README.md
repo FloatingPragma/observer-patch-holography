@@ -7,6 +7,11 @@ electron at every integer depth.** The line must exceed
 cannot close the gap. This excludes one construction and
 one clock identification.
 
+Even allowing a common offset and an arbitrary positive
+scale, the [three charged lepton spacings](FAMILY.md)
+exclude assigning three such rest lines to the electron,
+muon and tau. This separate test needs no Planck clock.
+
 [Decisions](PLAN.md) · [Local rule and readout](TRANSFER.md) ·
 [Exclusion](SCALE.md) · [Exact arithmetic](Scale.lean)
 
@@ -77,6 +82,14 @@ this guide no inherited particle identification. The
 [registered v4 contacts](../../SPEC.md) supply a calibrated
 gain and an electric comparison. Their own releases and
 scorecard remain separate.
+
+The [fifteen-port wall](../../../../benchmarks/eight_slot_torus/electron_wall/README.md#the-wall-pole-and-its-full-spectrum)
+already gives the same triangular matrix at rest, its
+interlacing argument and an integer determinant test.
+This construction uses continuous evolution, a spatial
+correction of fourth order and a different end detector.
+The earlier walk uses an arcsine rate and a correction of
+second order. Its magnetic bound retains those hypotheses.
 
 ## Replay
 

@@ -96,6 +96,32 @@ def test_depth_independent_exclusion():
         assert reading > limit if n == 72 else reading < limit
 
 
+def test_common_offset_exclusion():
+    report = audit.spacing_test()
+    assert report["boxes"] == 288
+    assert report["largest_below"] < 16.791 < report["reference"][0]
+    assert report["smallest_above"] > 16.998 > report["reference"][1]
+    # Independently diagonalize the inverse, scaled to keep the largest value finite.
+    # Its largest singular value gives the reciprocal normalized price.
+    def value(n):
+        i = np.arange(n)
+        a = i[:, None]-i
+        inv = np.where(a >= 0, np.exp2(a-n), 0.)
+        return np.exp2(-n)/np.linalg.svd(inv, compute_uv=False)[0]
+    lines = {n: value(n) for n in range(1, 40)}
+    boxes = dict(audit.spacing_boxes())
+    for a in range(1, 21):
+        for b in range(1, 9):
+            for c in range(1, 12):
+                x, y, z = (lines[j] for j in (a, a+b, a+b+c))
+                ratio = (x-z)/(y-z)
+                if b >= 5:
+                    assert ratio >= 24
+                else:
+                    lo, hi = boxes[min(a, 8), b, min(c, 9)]
+                    assert float(lo)-1e-10 <= ratio <= float(hi)+1e-10
+
+
 def test_parity_and_push():
     n = 8
     parity = np.kron(np.eye(2*n)[::-1], np.eye(2))
