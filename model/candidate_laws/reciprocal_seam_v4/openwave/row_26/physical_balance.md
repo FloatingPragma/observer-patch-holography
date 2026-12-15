@@ -1,5 +1,7 @@
 # Does the measured entropy force the geometry to change?
 
+**A proposed metric now passes the [absolute volume comparison](sky_volume.md), including a boundary that cuts the pulse.** One term uses the two radial endpoints and the other requires signs across directions. The [pressure comparison](sky_pressure.md) fixes a further clock response in this family. Choosing the response to satisfy these equalities leaves a separate [common propagation test](sky_tide.md). The tested [guide currents](mark_tail.md) lose the required response in the field limit.
+
 **The [weighted clock score](sky_clock.md) fixes the source on a spherical pulse.** If clocks and rulers each respond only to this score through a common calibration across the band, two entropy signs at one location would force their responses to match. One [tidal reading](three_deadlines.md) would then test the strength. The calibration is open. [Angular occupancy](mark_channels.md) can stay fixed while the energy nearly doubles.
 
 **The [angular experiment](angular_caps.md) gives an exact maximum at fixed mean cap volume.** A gain of .00000307 nats accompanies a decrease of .00000412 in mean area fraction at GHI. Changing the probabilities of fixed caps suffices. The [change of region](angular_collar.md) can reverse the sign. To test physical geometry use [echoes and tag intervals](shell_cone.md), with [one local entropy sign](gate_ratio.md) if receiver clocks can drift.

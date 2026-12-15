@@ -6,6 +6,12 @@
 
 ## Which observations could settle OW-26?
 
+**[One test links the entropy prediction to an observer's clock and free release](row_26/sky_tide.md).** At fixed positive exterior mass, a zero response of a canonical scalar probe would make attraction more than double on doubling the radius from 1/4 to 1/2. The inverse-square prediction is a quarter. The [same and different colour probes](row_26/mark_tail.md) both lose their response in the specified field limit. This excludes that propagation interpretation on these preparations.
+
+**[Three directions](row_27/cone_front.md) test this same tide using first arrivals.** The [regular light-front argument](row_27/field_front.md) requires many local clock comparisons but avoids choosing the wave equation. [One shell volume and an outer bearing](row_26/tide_mean.md) would suffice together with a weighted tidal measurement to infer mean attraction, even with a varying mass profile.
+
+**[A spherical metric](row_26/sky_volume.md) satisfies the absolute first-order entropy balance on all central balls** with a specified gain and scalar boundary subtraction. Its [pressure correction](row_26/sky_pressure.md) supplies the remaining tensor components. These are constructed responses. The independent test is which physical intervals, areas and signals change with the source. [Four comparisons](row_26/four_paths.md) separate those claims.
+
 **The [clock-weighted sign comparison](row_26/sky_clock.md) recovers energy per reference radius.** The weight distinguishes earlier and later copies of the pulse. [Two neighbouring marks](row_26/mark_channels.md) also weigh a centred pulse through their exchange. A [phase readout](row_23/price_router.md) requires extra routing. The response of physical rulers and clocks to that same energy is open.
 
 **Three deadlines on one clock test [a tidal change](row_26/three_deadlines.md).** In the restricted [two-response family](row_26/sky_clock.md#route-1--one-station-three-probabilities), the rates at one fixed radius would separately determine the clock and ruler responses. The [actual replies](row_26/mark_returns.md) can imitate a positive tide through scattering. Keep a second radius and the [light path](row_27/cone_ray.md) independent. [Changing the directional routing](row_27/signed_cone.md) has a finite access limit.

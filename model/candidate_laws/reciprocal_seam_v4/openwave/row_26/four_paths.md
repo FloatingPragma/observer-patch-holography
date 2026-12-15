@@ -1,5 +1,20 @@
 # Four short tests of the Newton limit
 
+## Four tests on the same signed pulse
+
+| Route | Smallest comparison in the stated class | Current finding |
+|---|---|---|
+| [Exterior shape](sky_tensor.md) | Three repeats across two physical rims for a constant linear angular response. | The shape would follow. The strength can still be zero. |
+| [Absolute volume](sky_volume.md) | Change the relative sign of two separated pulses at fixed calibrated power. | The proposed normalized volume changes by .005192 on the crossing rim. An independent survey is open. |
+| [Pressure](sky_pressure.md) | Compare two short clock gradients at different stages of the pulse. | Two terms restore the scalar stress in the constructed metric. Their timing predictions differ. |
+| [Propagation](sky_tide.md) | Weight central clock pairs across the same band. | The [guide response](mark_tail.md) vanishes in the specified limit, incompatible with a canonical probe on the proposed positive-mass exterior. |
+
+For the fourth test, [three short flight directions](../row_27/cone_front.md) also give the geometric input without assuming a scalar equation. With just one shell-volume reading, [one grazing bearing and the weighted tide](tide_mean.md) would establish mean attraction if the combination is positive. This weaker conclusion still needs an identified metric response.
+
+All four use a declared reference chart. None determines the [physical entropy per area](shell_scale.md). The [two-rim obstruction](sky_derivatives.md) explains why adding derivatives of directional power alone cannot restore the balance with constant gains.
+
+## Earlier timing comparisons
+
 **On the restricted [two-response family](sky_clock.md)** three calibrated rates at one home suffice. One [combination](three_deadlines.md) separates a tidal change from a uniform clock drift. A [later scattering event](mark_returns.md) can counterfeit that combination. Use the broader tests below unless the restricted response and the physical interpretation of the signals have independent support.
 
 **Two timing profiles recover the proper area and volume change** on the [stationary shell](shell_cone.md). With a [single local entropy sign](gate_ratio.md), a tag interval removes the local clock unit. The [oblique flight](../row_27/cone_ray.md) then tests a prediction for light. These routes use a calibrated source. The [finite entropy maximum](angular_caps.md) uses different preparations and gives only angular means.
