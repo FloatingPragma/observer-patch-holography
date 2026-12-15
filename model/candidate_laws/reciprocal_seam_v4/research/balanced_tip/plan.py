@@ -1,0 +1,39 @@
+"""Forecast a new instrument from the zero-bias middle counters on the original guide."""
+
+from math import sqrt
+
+from ..matched_supply import arrival
+
+
+# In order from the far left to the far right. Change all fields at count 73.
+FIRST = (1, -2, 0, 3, 1, -1)
+SECOND = (-2, 1, 3, -1, 0, 2)
+TURN = 73
+TRIALS = 64_000_000
+SEED = 1163
+
+
+def forecast():
+    middle = arrival.clocks()
+    targets = arrival.forecast(middle)
+    rows = []
+    for r in targets:
+        if r["field"]:
+            continue
+        side = r["side"]
+        paid, = [a for a in middle["rows"] if a["paid"] and not a["field"] and a["side"] == side]
+        lo, hi = r["price"]
+        a, b = [v/sqrt(2) for v in paid["price"]]
+        # The lower line obeys (g-m)home = g tip.
+        u, v = 1-hi/a, 1-lo/b
+        if not (0 < u < v < 1 and r["reached"]):
+            raise ValueError("Missing or unresolved lower mode")
+        p = u*u/(1+u*u), v*v/(1+v*v)
+        end = r["checks"][-1]
+        q, eps = end["occupancy"][-1], end["tolerance"]
+        if end["tick"] <= TURN:
+            raise ValueError("No second exposure")
+        rows.append(dict(side=side, tick=end["tick"], price=r["price"], far=(q-eps, q+eps),
+                         tip=(p[0]*(q-eps), p[1]*(q+eps)),
+                         work=(lo*(q-eps), hi*(q+eps))))
+    return rows
