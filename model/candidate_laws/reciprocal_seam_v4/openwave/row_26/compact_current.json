@@ -1,0 +1,128 @@
+{
+  "scope": "Untagged compact scalar pulse. Effective flat chart, c=hbar=1. Alternate unit de Sitter calibration.",
+  "radius": 0.025,
+  "wide": {
+    "width": 0.0125,
+    "energy": 28.40433259558771,
+    "second_moment": 0.001152899092301709,
+    "central_slopes": [
+      2.085993492562271,
+      4.389303344246864,
+      8.887264868054894,
+      35.68488219667102
+    ],
+    "inferred": 28.4043325955877,
+    "delayed": 28.40433259558787,
+    "escaped": 0.0,
+    "escaped_held": 3.867804971106205,
+    "modes": [
+      {
+        "bins": 1535,
+        "max_overflow": 93,
+        "slope": 2.0850533614405897,
+        "binary": 2.0808944840332475
+      },
+      {
+        "bins": 1535,
+        "max_overflow": 93,
+        "slope": 4.388363765299154,
+        "binary": 4.387341719357313
+      }
+    ],
+    "counted": 28.400347242181404,
+    "binary": 28.409322670705933,
+    "contacts": [
+      28.29122860793477,
+      28.375937171893884,
+      28.397226126624137
+    ],
+    "frozen": 0.0,
+    "caps": {
+      "static_energy": 14.202166297793848,
+      "normal_integral": 14.20331919688615,
+      "slopes": [
+        11.306255689012685,
+        17.347238026373137,
+        23.89785724887227
+      ],
+      "held": 23.89785724887227,
+      "wrong_flat_intercept": 15.486607307087407,
+      "exterior_forecast": {
+        "clearance": 0.014452745863385696,
+        "max_travel_time": 0.3393587892073109,
+        "eta_mean_mu": 3.5505415744484563,
+        "eta_delta_log_ratio": 5.680866519117526,
+        "eta_inward_corrections": [
+          56.8086651911753,
+          14.202166297793825
+        ]
+      }
+    }
+  },
+  "narrow": {
+    "width": 0.00625,
+    "energy": 56.80866519117542,
+    "second_moment": 0.0005764495461508545,
+    "central_slopes": [
+      4.389303344246864,
+      8.887264868054894,
+      17.828858825890364,
+      71.38334666578717
+    ],
+    "inferred": 56.80866519117545,
+    "delayed": 56.80866519117543,
+    "escaped": 0.0,
+    "escaped_held": 7.789939031992888,
+    "modes": [
+      {
+        "bins": 1535,
+        "max_overflow": 93,
+        "slope": 4.388363765299154,
+        "binary": 4.387341719357313
+      },
+      {
+        "bins": 1535,
+        "max_overflow": 93,
+        "slope": 8.885649052462878,
+        "binary": 8.885394595490391
+      }
+    ],
+    "counted": 56.79893741935583,
+    "binary": 56.801115219189434,
+    "contacts": [
+      56.58245721586954,
+      56.75187434378777,
+      56.794452253248274
+    ],
+    "frozen": 0.0,
+    "caps": {
+      "static_energy": 28.404332595587697,
+      "normal_integral": 28.404909045133845,
+      "slopes": [
+        22.654594510012323,
+        34.72133707364201,
+        47.814534646510324
+      ],
+      "held": 47.814534646510346,
+      "wrong_flat_intercept": 30.97132901666838,
+      "exterior_forecast": {
+        "clearance": 0.020702745863385698,
+        "max_travel_time": 0.3393587892073109,
+        "eta_mean_mu": 7.1010831488969135,
+        "eta_delta_log_ratio": 11.361733038235053,
+        "eta_inward_corrections": [
+          113.61733038235062,
+          28.404332595587654
+        ]
+      }
+    }
+  },
+  "narrow_over_wide": {
+    "energy": 2.0,
+    "inferred": 2.0000000000000018,
+    "counted": 1.9999381322702856,
+    "binary": 1.9993829447317126
+  },
+  "measured_area_loss": null,
+  "measured_pull": null
+}

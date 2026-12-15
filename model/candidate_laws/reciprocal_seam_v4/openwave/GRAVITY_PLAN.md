@@ -4,6 +4,14 @@
 
 **First target.** On one identified family of small balls, prove that changing a material comparison forces a nonzero curvature change in the reconstructed spacetime. Use a finite implication from measured premises. A direct detection of a weak gravitational pull is unnecessary. A stationary mass, an inverse-square law with a predicted strength and a light-bearing prediction require additional results.
 
+## Use observations as constraints on the reconstruction
+
+Treat de Sitter as a **supplied vacuum comparison**. Keep C's own clock, D's independent readout and the agreed events explicit. The [common metric calculation](row_26/shared_metric.md) lists what this shortcut supplies and what must later be derived. The order below minimizes the number of new instruments.
+
+1. **G2 and G3 · Measure pressure first.** The two [equal-density preparations](row_26/coupling_choice.md) have the same conformal pressure. One alternative action changes their pressure difference by −4λm★⁴ at release. Test the sign reversal of strain work on the same guide. Validate the strain and duration separately. A changed gain alone cannot serve as a deformation.
+2. **G1 and G4 · Use an interior comparison.** A [compact squeeze](row_26/coupling_choice.md) leaves the field entropy and the local field marginal at the rim unchanged. A fixed-volume area comparison for both signs selects the curvature coupling in the stated action family. A one-sided upper bound and an exterior mass cannot make this selection. Where the pulse crosses the rim include the independently predicted [surface term](row_26/rim_pulse.md). Establish a ceiling or a physical derivative independently of the equation it is intended to prove.
+3. **G5 and G6 · Normalize and test the response.** Use calibrated distance changes, the [rotation test](row_26/strain_span.md) and the [separated two-arm comparison](row_26/shear_distance.md) before extracting any [tensor normalization](row_26/shear_gain.md). This route assumes a common quantized metric action. The [clock variance](row_28/screen_variance.md) is a different hypothesis and fails on the specified registers. Keep the [pulse return](row_26/annular_light.md) and free release as predictions. If a complete finite chain gives them with controlled errors, a tiny final signal need not be directly resolved.
+
 ## First test the same source on the same regions
 
 1. **G2 and G3.** The [ordered colour returns](row_28/guide_current.md) give the [scalar limit and action](row_28/current_field.md) under independent angular delivery. Use the [two untagged preparations](row_26/current_ball.md) to cancel the scalar boundary contribution in all frames. On the specified field the four-channel entropy and gradient stress agree. Hold out a radius and retain the constant-wave control. Identify the field operations, reference, local algebra and subtraction on the actual regions before using this as a physical premise.
